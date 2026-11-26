@@ -12,6 +12,7 @@ import { FACTION, FACTIONS } from '../data/factions';
 import type { FactionsState, GameEvent, GameState, RelationEvent, RelationKind, RelationStance } from '../types';
 import { chance, int, pick, seedRng } from '../rng';
 import { hash } from '../util';
+import { postEvent } from '../events/post';
 
 export const RELATION_KINDS: readonly RelationKind[] = ['military', 'trade', 'intelligence'];
 export const RELATION_STANCES: readonly RelationStance[] = ['conflict', 'alliance'];
@@ -58,6 +59,10 @@ export function postRelation(s: GameState, e: RelationEvent, phase: 'forecast' |
     : phase === 'start' ? `News: the ${shape.toLowerCase()} between ${names(e)} begins next week (to week ${e.ends}).`
     : e.stance === 'conflict' ? `News: the ${shape.toLowerCase()} between ${names(e)} is over; ${w} came out on top.` : `News: the ${shape.toLowerCase()} between ${names(e)} has ended.`;
   ev.push({ t: 'info', text });
+  // D-1126 (the Event list's factions rows): routed into the events, the paper's Abroad: the forecast a headline (3★), the start news (3★),
+  // a conflict's end news (2★), an alliance's news (1★); before the Embassy too
+  const star = phase === 'end' ? (e.stance === 'conflict' ? 2 : 1) : 3;
+  postEvent(s, { id: `rel.${phase}`, poster: 'factions', class: phase === 'forecast' ? 'headline' : 'news', star, title: phase === 'forecast' ? `${shape} between ${names(e)}` : text.replace(/^News: /, ''), line: text.replace(/^News: /, ''), faction: e.a });
   return text;
 }
 

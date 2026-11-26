@@ -13,6 +13,7 @@ export const STUB_TITLE: Record<ScreenName, string> = {
   board: 'Quest board', base: 'Base', run: 'Quest run', reward: 'Reward', report: 'Base report',
   jobs: 'Job board', building: 'Building card', dorm: 'Dormitory', cells: 'Prison', roster: 'Roster', merc: 'Merc card',
   unknowns: 'Unknowns', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research', prestige: 'Prestige sources', training: 'Training Ground', contracts: 'Contracts Office', weekplan: 'Week plan', forge: 'Forge', pens: 'Pens', inventory: 'Inventory', chronicle: 'Chronicle', factions: 'Factions',
+  paper: "The week's paper", conditions: 'Conditions', calendar: 'Calendar',
 };
 
 export function Stub({ s, cs, send }: ScreenProps) {

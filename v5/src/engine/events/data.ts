@@ -1,110 +1,203 @@
-// engine/events/data.ts: the event tables (D-0406, docs/design/events.md): about 85 events from 8 shapes, each with its own fixed
-// title (the AI-free fallback; names come from here) and a plain flavour line. The weights, week gates and magnitudes are
-// P.events's (the balancer's); this file holds only what an event is.
+// engine/events/data.ts: the event and condition tables (D-0406, D-1126; docs/design/events.artifact.html, its "Event list" tab, the
+// list as data in tools/event-list.py). An event row holds what it is: its fixed title and line, its star (its size and its memory's
+// rarity) and class (how loudly it shows), its forecast, the condition it spawns and what it gives. Adding an event is adding a row.
+// The weights, week gates and magnitudes are P.events's (the balancer's).
+
+import { P } from '../params';
+import type { EventClass } from '../types';
 
 export type EventKey =
-  | 'outputMild' | 'outputStrong' | 'needDrain' | 'needFree' | 'marketBad' | 'marketGood' | 'foulWeather' | 'bloodMoon' | 'dreadFog'
-  | 'questBoon' | 'freeGoods' | 'freeRecruit' | 'freeUnknown';
+  | 'outputMild' | 'outputStrong' | 'outputHuge' | 'outputDisaster' | 'needDrain' | 'needFree' | 'marketBad' | 'bloodMoon' | 'dreadFog'
+  | 'regionBad' | 'regionBoon' | 'freeGoods' | 'freeTicket' | 'freeTicketRare' | 'freeTicketTop' | 'refugees';
 
-export type EventEffect =
-  | { kind: 'output'; building: string; dir: 1 | -1; tier: 'mild' | 'strong' } // a production building's goods ×(1 ± P.events[tier]); work output is exempt
-  | { kind: 'drain'; need: string }          // the need's baskets draw ×P.events.drainMult
-  | { kind: 'free'; need: string }           // the need is met free: every item ON, no stock drawn, this week only
-  | { kind: 'freeRecruit' } | { kind: 'freeGoods' } | { kind: 'freeUnknown' } | { kind: 'freeItem' } // D-0970: the Warehouse's key event's consumable
-  | { kind: 'foulWeather' } | { kind: 'bloodMoon' } | { kind: 'dreadFog' } // Quest Danger
-  | { kind: 'omens' } | { kind: 'hero' }    // Quest Boon
-  | { kind: 'washedRoad' } | { kind: 'merchant' } | { kind: 'caravan' } | { kind: 'quietRoad' }; // Market and Inn (D-0672: the Visiting Surgeon went with the heal work it doubled)
+/**
+ * D-1126 (D-1103 points 472-476): what a condition changes, in the engine's terms. Percents of the same kind add up (never below 0);
+ * a need's use rates multiply.
+ *   output: a production building's goods ×(1 + pct) (its work, its labour, is exempt) · drain: a need's baskets ×mult · free: the need
+ *   met free · marketClosed: no stall this week · quest: the quests' foes, rewards (the loot budget), gold and the squad's starting HP,
+ *   all quests or one region's (a biome group) · halt: winter, the gatherers' food goods −100% and the Market's food ×foodPrice ·
+ *   work: a relation event, +deals a week of the two factions' work (factions/deals.ts applies it; listed here so the one list shows it).
+ */
+export type CondEffect =
+  | { kind: 'output'; building: string; pct: number }
+  | { kind: 'drain'; need: string; mult: number }
+  | { kind: 'free'; need: string }
+  | { kind: 'marketClosed' }
+  | { kind: 'quest'; region?: string; foes?: number; rewards?: number; gold?: number; startHp?: number }
+  | { kind: 'halt'; buildings: readonly string[]; foodPrice: number }
+  | { kind: 'work'; deals: number; what: string };
+
+/** D-1126: a condition's row: its name (the player's), buff or debuff, what it changes and how many weeks it lasts when spawned. */
+export interface ConditionDef { id: string; name: string; good: boolean; effect: CondEffect; weeks: number }
+
+/** D-1126: what an event gives (one-shot, when it happens). `step`: how many difficulties above the board's hardest the ticket's star odds sit. */
+export type EventGive =
+  | { kind: 'ticket'; ticket: 'recruit' | 'material' | 'captive'; step: number }
+  | { kind: 'refugees' } | { kind: 'goods' } | { kind: 'item' } | { kind: 'recruits'; n: number } | { kind: 'favour' };
 
 export interface EventDef {
   id: string;
   title: string;
   good: boolean;
   key: EventKey;           // the type the director weighs (P.events.weights)
-  target: string;          // what it bends: `building:<name>`, `need:<name>`, `quest`, `market`, `inn`, `infirmary`, `free:<what>`; one event per target a week, none repeated within P.events.targetRepeatWeeks
-  effect: EventEffect;
-  flavor: string;          // the fallback flavour line (the AI may write one later)
-  times?: number;          // D-0603: a free recruit's count (default 1): the Inn's opening gives two
+  target: string;          // what it bends: `building:<name>`, `need:<name>`, `quest`, `region:<group>`, `market`, `free:<what>`; one event per target a week, none repeated within P.events.targetRepeatWeeks
+  star: number;            // D-1126 (point 469): its size on the game's one star scale, and its memory's rarity
+  class: EventClass;       // D-1126 (point 470): how loudly it shows, set apart from the star
+  forecast: number;        // D-1126 (point 478): how many weeks ahead its Rumour is posted (0: none; every bad event has one)
+  condition?: ConditionDef; // what it spawns (its id is the event's)
+  give?: EventGive;        // what it gives when it happens
+  flavor: string;          // its fixed line
+  tier?: number;           // D-1126 (point 478): the Prestige tier it is locked behind (a rarer ticket's "drawn by your name")
+  thralls?: boolean;       // D-1126 (point 478): a thrall need's event, only while the company holds thralls
 }
 
-/** D-0603: a key event: fires once a game, the week after its milestone (the building first stands), on top of the week's draw. */
+/** D-0603: a key event (a milestone): fires once a game, the week after its milestone (the building first stands), on top of the week's draw. */
 export interface KeyEventDef extends EventDef { milestone: { built: string } }
 
-/** [building, down mild, down strong, up mild, up strong] (design/events.md "Names: production buildings"). */
-const BUILDING_NAMES: [string, string, string, string, string][] = [
-  ['Farm', 'Scarecrow Toppled', 'Locust Summer', 'Kind Rains', 'Bumper Harvest'],
-  ['Pasture', 'Broken Fence', 'Stampede', 'Green Grass', 'Calving Season'],
-  ["Hunter's Lodge", 'Scarce Game', 'Empty Woods', 'Fresh Tracks', 'Great Migration'],
-  ['Work Yard', 'Rotted Timber', 'Flooded Yard', 'Dry Logs', 'Windfall Grove'],
-  ['Mine', 'Loose Rubble', 'Shaft Collapse', 'Shallow Vein', 'Rich Seam'],
-  ['Workshop', 'Warped Boards', 'Woodworm Scare', 'Seasoned Lumber', "Master Joiner's Visit"],
-  ['Tailor', 'Moth Season', 'Dye Spill', 'Fine Flax', 'Silk Caravan'],
-  ['Smithy', 'Damp Coal', 'Cracked Anvil', 'Good Draught', 'Forge Fever'],
-  ['Alchemy Lab', 'Cloudy Vials', 'Volatile Batch', 'Clear Spring', 'Inspired Brew'],
-  ['Apothecary', 'Spoiled Tinctures', 'Mislabelled Jars', 'Fresh Herbs', 'Steady Hands'], // D-1070
-  ['Kitchen', 'Smoky Hearth', 'Grease Fire Scare', 'Sharp Knives', "Cook's Inspiration"],
-  ['Shrine', 'Quiet Prayers', 'Doubt Among the Faithful', 'Pilgrim Visit', 'Blessed Week'],
-  ['Laboratory', 'Static Haze', 'Short-Circuited Coils', 'Charged Air', 'Storm Overhead'],
+/** [building, −10%, −50%, +10%, +50%, −100%, +100%, −100% for 4 weeks] (the Event list tab; tools/event-list.py `B`). */
+const BUILDING_NAMES: [string, string, string, string, string, string, string, string][] = [
+  ['Farm', 'Scarecrow Toppled', 'Locust Summer', 'Kind Rains', 'Bumper Harvest', 'Blight', 'Miracle Harvest', 'The Great Blight'],
+  ['Pasture', 'Broken Fence', 'Stampede', 'Green Grass', 'Calving Season', 'Wolves in the Fold', 'Fat Herds', 'The Cattle Plague'],
+  ["Hunter's Lodge", 'Scarce Game', 'Empty Woods', 'Fresh Tracks', 'Great Migration', 'Game Fled', 'Teeming Woods', 'The Silent Forest'],
+  ['Work Yard', 'Rotted Timber', 'Flooded Yard', 'Dry Logs', 'Windfall Grove', 'Yard Fire', 'Timber Bonanza', 'The Great Fire'],
+  ['Mine', 'Loose Rubble', 'Shaft Collapse', 'Shallow Vein', 'Rich Seam', 'Flooded Shafts', 'Mother Lode', 'The Deep Collapse'],
+  ['Workshop', 'Warped Boards', 'Woodworm Scare', 'Seasoned Lumber', "Master Joiner's Visit", 'Tools Stolen', 'Guild Commission', 'The Workshop Burns'],
+  ['Tailor', 'Moth Season', 'Dye Spill', 'Fine Flax', 'Silk Caravan', 'Bolt Rot', 'Royal Order', 'The Moth Plague'],
+  ['Smithy', 'Damp Coal', 'Cracked Anvil', 'Good Draught', 'Forge Fever', 'Bellows Burst', 'Star-Metal Week', 'The Forge Goes Cold'],
+  ['Alchemy Lab', 'Cloudy Vials', 'Volatile Batch', 'Clear Spring', 'Inspired Brew', 'Tainted Reagents', "Philosopher's Week", 'The Lab Explosion'],
+  // D-1070's Apothecary is a production building the Event list leaves out: it keeps its four and takes the same three new shapes (D-1126, Claude's names)
+  ['Apothecary', 'Spoiled Tinctures', 'Mislabelled Jars', 'Fresh Herbs', 'Steady Hands', 'Poisoned Stock', "Herbalist's Year", 'The Apothecary Burns'],
+  ['Kitchen', 'Smoky Hearth', 'Grease Fire Scare', 'Sharp Knives', "Cook's Inspiration", 'Spoiled Larder', 'Feast Masters', 'The Kitchen Fire'],
+  ['Shrine', 'Quiet Prayers', 'Doubt Among the Faithful', 'Pilgrim Visit', 'Blessed Week', 'Desecration', 'Divine Favour', 'The Gods Turn Away'],
+  ['Laboratory', 'Static Haze', 'Short-Circuited Coils', 'Charged Air', 'Storm Overhead', 'Coil Meltdown', 'Lightning Harvest', 'The Great Burnout'],
 ];
-/** [need, Drain ×2, Met free] (design/events.md "Names: needs"). */
-const NEED_NAMES: [string, string, string][] = [
-  ['Hygiene', 'Mud Season', 'Bath Day'], ['Food', 'Hungry Week', 'Feast Day'], ['Drink', 'Heat Wave', 'Open Cellar'],
-  ['Clothing', 'Cold Snap', 'Clothing Drive'], ['Entertainment', 'Dull Week', 'Festival Week'], ['Medicine', 'Cough Season', "Healer's Fair"],
+/** [need key, name shown, used ×2, met free] (the Event list tab; the thralls' three after the mercs' six). */
+const NEED_NAMES: [string, string, string, string][] = [
+  ['Hygiene', 'Hygiene', 'Mud Season', 'Bath Day'], ['Food', 'Food', 'Hungry Week', 'Feast Day'], ['Drink', 'Drink', 'Heat Wave', 'Open Cellar'],
+  ['Clothing', 'Clothing', 'Cold Snap', 'Clothing Drive'], ['Entertainment', 'Entertainment', 'Dull Week', 'Festival Week'], ['Medicine', 'Medicine', 'Cough Season', "Healer's Fair"],
+  ['ThrallFood', "thralls' Food", 'Lean Rations', 'Charity Bread'], ['Discipline', "thralls' Discipline", 'Restless Cells', 'Iron Calm'], ['Wellbeing', "thralls' Wellbeing", 'Damp Cells', 'Fresh Straw'],
 ];
+const THRALL_NEEDS = new Set(['ThrallFood', 'Discipline', 'Wellbeing']);
+
+/** D-1126 (the Event list's regional dangers and boons): the regions, each a group of LOCATION biomes, with [danger, boon]. */
+export const REGIONS: readonly { id: string; name: string; biomes: readonly string[]; bad: string; good: string }[] = [
+  { id: 'north', name: 'the north', biomes: ['tundra', 'taiga'], bad: 'Blizzard', good: 'Thaw Roads' },
+  { id: 'mountains', name: 'the mountains', biomes: ['mountains', 'volcanic'], bad: 'Rockfall Season', good: 'Ore Rush' },
+  { id: 'woods', name: 'the woods', biomes: ['forest', 'jungle'], bad: 'Overgrowth', good: 'Hunting Season' },
+  { id: 'dry', name: 'the dry lands', biomes: ['desert', 'savanna'], bad: 'Sandstorm', good: 'Caravan Season' },
+  { id: 'waters', name: 'the waters', biomes: ['riverlands', 'marsh', 'waterside'], bad: 'Floods', good: 'Fishing Fair' },
+  { id: 'open', name: 'the open lands', biomes: ['plains', 'hills'], bad: 'Bandit Summer', good: 'Harvest Fair' },
+];
+export const REGION: Readonly<Record<string, (typeof REGIONS)[number]>> = Object.fromEntries(REGIONS.map(r => [r.id, r]));
+/** The region a LOCATION's biome is in (undefined: none). */
+export const regionOfBiome = (biome: string | undefined): string | undefined => REGIONS.find(r => !!biome && r.biomes.includes(biome))?.id;
 
 const lower = (s: string): string => s.toLowerCase();
-const OUT_FLAVOR = {
-  'down.mild': (b: string) => `Something is off at the ${b}: a little less comes out of it this week.`,
-  'down.strong': (b: string) => `The ${b} is in real trouble this week: half of what it would make is gone.`,
-  'up.mild': (b: string) => `The ${b} has a good week: a little more comes out of it.`,
-  'up.strong': (b: string) => `The ${b} is blessed this week: half again as much comes out of it.`,
+const OUT_FLAVOR: Record<string, (b: string) => string> = {
+  'down.mild': b => `Something is off at the ${b}: a little less comes out of it this week.`,
+  'down.strong': b => `The ${b} is in real trouble this week: half of what it would make is gone.`,
+  'down.huge': b => `The ${b} makes nothing at all this week.`,
+  'down.disaster': b => `Disaster at the ${b}: it makes nothing for a month.`,
+  'up.mild': b => `The ${b} has a good week: a little more comes out of it.`,
+  'up.strong': b => `The ${b} is blessed this week: half again as much comes out of it.`,
+  'up.huge': b => `The ${b} has its best week in years: twice as much comes out of it.`,
 };
+const cond = (id: string, name: string, good: boolean, effect: CondEffect, weeks = 1): ConditionDef => ({ id, name, good, effect, weeks });
 
 function build(): EventDef[] {
-  const out: EventDef[] = [];
-  for (const [b, dm, ds, um, us] of BUILDING_NAMES) {
-    const t = `building:${b}`;
-    out.push({ id: `out.${lower(b)}.down.mild`, title: dm, good: false, key: 'outputMild', target: t, effect: { kind: 'output', building: b, dir: -1, tier: 'mild' }, flavor: OUT_FLAVOR['down.mild'](b) });
-    out.push({ id: `out.${lower(b)}.down.strong`, title: ds, good: false, key: 'outputStrong', target: t, effect: { kind: 'output', building: b, dir: -1, tier: 'strong' }, flavor: OUT_FLAVOR['down.strong'](b) });
-    out.push({ id: `out.${lower(b)}.up.mild`, title: um, good: true, key: 'outputMild', target: t, effect: { kind: 'output', building: b, dir: 1, tier: 'mild' }, flavor: OUT_FLAVOR['up.mild'](b) });
-    out.push({ id: `out.${lower(b)}.up.strong`, title: us, good: true, key: 'outputStrong', target: t, effect: { kind: 'output', building: b, dir: 1, tier: 'strong' }, flavor: OUT_FLAVOR['up.strong'](b) });
+  const E = P.events, out: EventDef[] = [];
+  // the director: production, seven a building (point 478); stars 1/2/3/4½ bad and 1/2/3 good, the bad ones forecast
+  const shapes: [string, EventKey, number, number, number, number][] = [ // [id part, key, pct, star, weeks, forecast]
+    ['down.mild', 'outputMild', -E.mild, 1, 1, E.forecast.bad], ['down.strong', 'outputStrong', -E.strong, 2, 1, E.forecast.bad],
+    ['down.huge', 'outputHuge', -E.huge, 3, 1, E.forecast.bad], ['down.disaster', 'outputDisaster', -E.huge, 4.5, E.disasterWeeks, E.forecast.disaster],
+    ['up.mild', 'outputMild', E.mild, 1, 1, 0], ['up.strong', 'outputStrong', E.strong, 2, 1, 0], ['up.huge', 'outputHuge', E.huge, 3, 1, 0],
+  ];
+  for (const [b, dm, ds, um, us, dx, ux, cat] of BUILDING_NAMES) {
+    const title: Record<string, string> = { 'down.mild': dm, 'down.strong': ds, 'down.huge': dx, 'down.disaster': cat, 'up.mild': um, 'up.strong': us, 'up.huge': ux };
+    for (const [part, key, pct, star, weeks, forecast] of shapes) {
+      const id = `out.${lower(b)}.${part}`, good = pct > 0;
+      out.push({ id, title: title[part]!, good, key, target: `building:${b}`, star, class: 'headline', forecast, flavor: OUT_FLAVOR[part]!(b), condition: cond(id, title[part]!, good, { kind: 'output', building: b, pct }, weeks) });
+    }
   }
-  for (const [n, drain, free] of NEED_NAMES) {
-    out.push({ id: `need.${lower(n)}.drain`, title: drain, good: false, key: 'needDrain', target: `need:${n}`, effect: { kind: 'drain', need: n }, flavor: `${n} runs down twice as fast this week: everyone draws double.` });
-    out.push({ id: `need.${lower(n)}.free`, title: free, good: true, key: 'needFree', target: `need:${n}`, effect: { kind: 'free', need: n }, flavor: `${n} is seen to for free this week: every item is out and nothing is drawn from the stock.` });
+  // the director: needs (point 478: the thralls' three only while thralls are held), 1½★
+  for (const [n, shown, drain, free] of NEED_NAMES) {
+    const th = THRALL_NEEDS.has(n), idD = `need.${lower(n)}.drain`, idF = `need.${lower(n)}.free`;
+    out.push({ id: idD, title: drain, good: false, key: 'needDrain', target: `need:${n}`, star: 1.5, class: 'headline', forecast: E.forecast.bad, ...(th ? { thralls: true } : {}),
+      flavor: `${shown.charAt(0).toUpperCase()}${shown.slice(1)} runs down twice as fast this week: everyone draws double.`, condition: cond(idD, drain, false, { kind: 'drain', need: n, mult: E.drainMult }) });
+    out.push({ id: idF, title: free, good: true, key: 'needFree', target: `need:${n}`, star: 1.5, class: 'headline', forecast: 0, ...(th ? { thralls: true } : {}),
+      flavor: `${shown.charAt(0).toUpperCase()}${shown.slice(1)} is seen to for free this week: every item is out and nothing is drawn from the stock.`, condition: cond(idF, free, true, { kind: 'free', need: n }) });
   }
+  // the director: quests (point 478: every danger that makes foes stronger raises the rewards by the same share; Blood Moon's extra foe cut)
   out.push(
-    { id: 'free.recruit', title: 'Wandering Sellsword', good: true, key: 'freeRecruit', target: 'free:recruit', effect: { kind: 'freeRecruit' }, flavor: 'A sellsword turns up at the gate and asks for no fee to be met.' },
-    { id: 'free.goods', title: 'Windfall Cart', good: true, key: 'freeGoods', target: 'free:goods', effect: { kind: 'freeGoods' }, flavor: 'A cart overturned on the road and its load is yours for the taking.' },
-    { id: 'free.unknown', title: 'Found Cache', good: true, key: 'freeUnknown', target: 'free:unknown', effect: { kind: 'freeUnknown' }, flavor: 'Someone has found a sealed cache near the fort and left it at your door.' },
-    { id: 'danger.foul', title: 'Foul Weather', good: false, key: 'foulWeather', target: 'quest', effect: { kind: 'foulWeather' }, flavor: 'Storms roll over the roads and the foes press harder for it.' },
-    { id: 'danger.moon', title: 'Blood Moon', good: false, key: 'bloodMoon', target: 'quest', effect: { kind: 'bloodMoon' }, flavor: 'A red moon rises and more of them come out, and angrier.' },
-    { id: 'danger.fog', title: 'Dread Fog', good: false, key: 'dreadFog', target: 'quest', effect: { kind: 'dreadFog' }, flavor: 'A cold fog lies on the road; whoever goes out is worn thin before the first blow.' },
-    { id: 'boon.omens', title: 'Favourable Omens', good: true, key: 'questBoon', target: 'quest', effect: { kind: 'omens' }, flavor: 'The signs are good: patrons pay more for work done this week.' },
-    { id: 'boon.hero', title: "Hero's Welcome", good: true, key: 'questBoon', target: 'quest', effect: { kind: 'hero' }, flavor: 'The roads cheer your name and the foes lose their nerve.' },
-    { id: 'market.washed', title: 'Washed-Out Road', good: false, key: 'marketBad', target: 'market', effect: { kind: 'washedRoad' }, flavor: 'The road to market is mud and half the traders stayed home.' },
-    { id: 'market.merchant', title: 'Travelling Merchant', good: true, key: 'marketGood', target: 'market', effect: { kind: 'merchant' }, flavor: 'A merchant sets up a stall for the week, no Trader needed.' },
-    { id: 'inn.caravan', title: 'Mercenary Caravan', good: true, key: 'marketGood', target: 'inn', effect: { kind: 'caravan' }, flavor: 'A caravan of sellswords passes by and one wants a word.' },
-    { id: 'inn.quiet', title: 'Quiet Road', good: false, key: 'marketBad', target: 'inn', effect: { kind: 'quietRoad' }, flavor: 'Nobody travels this week and nobody comes to the Inn.' },
+    { id: 'danger.moon', title: 'Blood Moon', good: false, key: 'bloodMoon', target: 'quest', star: 2.5, class: 'headline', forecast: E.forecast.bad,
+      flavor: 'A red moon rises and the foes come out angrier, and their hoards with them.', condition: cond('danger.moon', 'Blood Moon', false, { kind: 'quest', foes: E.bloodMoon, rewards: E.bloodMoon }) },
+    { id: 'danger.fog', title: 'Dread Fog', good: false, key: 'dreadFog', target: 'quest', star: 2, class: 'headline', forecast: E.forecast.bad,
+      flavor: 'A cold fog lies on the road; whoever goes out is worn thin before the first blow, and paid more for it.', condition: cond('danger.fog', 'Dread Fog', false, { kind: 'quest', startHp: E.dreadFogHp, rewards: E.dreadFogRewards }) },
   );
+  for (const r of REGIONS) {
+    const bad = `region.${r.id}.bad`, good = `region.${r.id}.good`;
+    out.push(
+      { id: bad, title: r.bad, good: false, key: 'regionBad', target: `region:${r.id}`, star: 1.5, class: 'headline', forecast: E.forecast.bad,
+        flavor: `Hard going in ${r.name} (${r.biomes.join(', ')}): the foes there are stronger this week, and pay better.`, condition: cond(bad, r.bad, false, { kind: 'quest', region: r.id, foes: E.regionFoes, rewards: E.regionFoes }) },
+      { id: good, title: r.good, good: true, key: 'regionBoon', target: `region:${r.id}`, star: 1.5, class: 'headline', forecast: 0,
+        flavor: `Good roads in ${r.name} (${r.biomes.join(', ')}): work there pays more gold this week.`, condition: cond(good, r.good, true, { kind: 'quest', region: r.id, gold: E.regionGold }) },
+    );
+  }
+  // the director: the Market and visitors (point 478)
+  out.push(
+    { id: 'market.closed', title: 'Market Closed', good: false, key: 'marketBad', target: 'market', star: 1, class: 'headline', forecast: E.forecast.bad,
+      flavor: 'The road to market is washed out: no stall this week, nothing to buy.', condition: cond('market.closed', 'Market Closed', false, { kind: 'marketClosed' }) },
+    { id: 'free.goods', title: 'Windfall Cart', good: true, key: 'freeGoods', target: 'free:goods', star: 1, class: 'headline', forecast: 0, give: { kind: 'goods' },
+      flavor: 'A cart overturned on the road and its load is yours for the taking.' },
+    { id: 'free.refugees', title: 'Refugees', good: true, key: 'refugees', target: 'free:refugees', star: 2, class: 'headline', forecast: 0, give: { kind: 'refugees' },
+      flavor: 'A ragged band reaches the gate with nowhere else to go. A few would work for a roof.' },
+  );
+  const tickets: [string, string, string, string, string][] = [ // [ticket, 2★, 3★, 4★, needs]
+    ['recruit', 'Wandering Sellsword', 'A Veteran Seeks Work', 'A Famed Blade Arrives', 'a free room'],
+    ['material', "Peddler's Find", "Salvager's Prize", "A Relic Hunter's Gift", 'the Forge'],
+    ['captive', 'A Deserter Caught', 'A Bounty Delivered', 'A Notorious Prisoner', 'a free cell'],
+  ];
+  const what: Record<string, string> = { recruit: 'a sellsword', material: 'a Material', captive: 'a captive' };
+  for (const [t, plain, rare, top] of tickets) {
+    const ticket = t as 'recruit' | 'material' | 'captive';
+    out.push(
+      { id: `free.${t}`, title: plain, good: true, key: 'freeTicket', target: `free:${t}`, star: 2, class: 'headline', forecast: 0, give: { kind: 'ticket', ticket, step: 0 },
+        flavor: t === 'recruit' ? 'A sellsword turns up at the gate and asks for no fee to be met.' : t === 'material' ? 'A peddler leaves an odd find at the gate, asking nothing for it.' : 'A deserter was caught near the fort and handed over to you.' },
+      { id: `free.${t}.rare`, title: rare, good: true, key: 'freeTicketRare', target: `free:${t}`, star: 3, class: 'headline', forecast: 0, give: { kind: 'ticket', ticket, step: E.ticketSteps.rare }, tier: E.ticketTier.rare,
+        flavor: `Drawn by your company's name, ${what[t]} of the better sort comes your way.` },
+      { id: `free.${t}.top`, title: top, good: true, key: 'freeTicketTop', target: `free:${t}`, star: 4, class: 'headline', forecast: 0, give: { kind: 'ticket', ticket, step: E.ticketSteps.top }, tier: E.ticketTier.top,
+        flavor: `Your fame reached far: ${what[t]} of real note comes to you.` },
+    );
+  }
   return out;
 }
 
 export const EVENTS: readonly EventDef[] = build();
 
 /**
- * D-0603 (designer: "a one time event that happens when inn is first opened (free recruits)", "same with market", "(it happens
- * the next week)"): the key events, one row each. Never in the weekly draw (EVENTS); the director fires each once (keysDone).
- * Its `target` keeps the week's draw off the same target that week (one event per target a week).
+ * D-0603, D-1126 (the Event list's milestones, point 478; Market Day cut, point 479): the key events, one row each, headlines of 3★. Never
+ * in the weekly draw (EVENTS); the director fires each once (keysDone), the week after its building first stands. Its `target` keeps
+ * the week's draw off the same target that week (one event per target a week).
  */
 export const KEY_EVENTS: readonly KeyEventDef[] = [
-  { id: 'key.inn', title: 'The Inn Opens', good: true, key: 'freeRecruit', target: 'inn', milestone: { built: 'Inn' }, effect: { kind: 'freeRecruit' }, times: 2,
+  { id: 'key.inn', title: 'The Inn Opens', good: true, key: 'freeTicket', target: 'free:recruit', star: 3, class: 'headline', forecast: 0, milestone: { built: 'Inn' }, give: { kind: 'recruits', n: 2 },
     flavor: 'Word of a new Inn travels the roads, and two sellswords are first through the door, asking no fee to be met.' },
-  { id: 'key.market', title: 'Market Day', good: true, key: 'marketGood', target: 'market', milestone: { built: 'Market' }, effect: { kind: 'merchant' },
-    flavor: 'The new Market opens with a fair: a visiting merchant sets up a stall for the week, no Trader needed.' },
   // D-0970 (the designer: "when it open should instead spawn an event next week like market that give a free consumable"): one
   // Uncommon consumable (the artifact), once a game; its line explains the Inventory
-  { id: 'key.warehouse', title: 'The Warehouse Opens', good: true, key: 'freeUnknown', target: 'free:item', milestone: { built: 'Warehouse' }, effect: { kind: 'freeItem' },
+  { id: 'key.warehouse', title: 'The Warehouse Opens', good: true, key: 'freeTicket', target: 'free:item', star: 3, class: 'headline', forecast: 0, milestone: { built: 'Warehouse' }, give: { kind: 'item' },
     flavor: 'The new Warehouse opens its doors, and a trader leaves a gift on its first shelf. The Inventory holds your consumables now: rare things used up in one click to grow a unit you have, or to steer an Unknown before it is opened. Pick one in the Inventory, then its target.' },
+  // D-1126 (point 478): +10 favour with the faction of the race most of the mercs are (a random one on a tie)
+  { id: 'key.embassy', title: 'The Embassy Opens', good: true, key: 'freeTicket', target: 'free:favour', star: 3, class: 'headline', forecast: 0, milestone: { built: 'Embassy' }, give: { kind: 'favour' },
+    flavor: 'The new Embassy flies its flags, and the people most of your company come from send their envoy first.' },
 ];
+
+/** D-1126: the calendar's events (point 478): Winter Comes spawns the winter condition (events/conditions.ts reads it off the calendar). */
+export const CALENDAR_EVENTS = {
+  winter: { id: 'cal.winter', title: 'Winter Comes', star: 2, class: 'headline' as EventClass, flavor: 'The first snow falls. The fields, the pastures and the woods give no food until spring.' },
+  spring: { id: 'cal.spring', title: 'Spring Returns', star: 1, class: 'news' as EventClass, flavor: 'The thaw comes: the gatherers bring in food again.' },
+  newYear: { id: 'cal.year', title: 'The New Year', star: 1, class: 'news' as EventClass, flavor: 'A new year begins.' },
+};
+/** D-1126: the winter condition's row (point 478): the gatherers' food −100% and the Market's food dearer, for the halt season. */
+export const WINTER = cond('cal.winter', 'Winter', false, { kind: 'halt', buildings: P.calendar.haltBuildings, foodPrice: P.calendar.winterFoodMult }, 3);
 
 export const EVENT_BY_ID: Readonly<Record<string, EventDef>> = Object.fromEntries([...EVENTS, ...KEY_EVENTS].map(e => [e.id, e]));

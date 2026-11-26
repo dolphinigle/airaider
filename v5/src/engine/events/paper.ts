@@ -1,0 +1,183 @@
+// engine/events/paper.ts: the week's paper and the calendar view (D-1126; D-1103 points 468, 469; the Events page "Seeing it"), both
+// UIs' reads. The paper opens each week after the one headline popup, set out like a newspaper: the front page (the headlines, each
+// with one merc's comment, and the news; a new year's first paper leads with the year just ended in review), This week (the conditions
+// in force with their answer), Coming up (the next 6 weeks' announced events), Abroad (the factions' relation events, before the Embassy
+// too) and In the company (the notices). The week's report stays as it is. The calendar: the year as 12 weeks in four season bands,
+// past weeks with their headline from the chronicle, the announced events and the long conditions' spans.
+
+import { P } from '../params';
+import type { GameState, PostedEvent } from '../types';
+import { FOOD_GOODS, dateShort, dateText, isHalt, nextHalt, seasonAt, yearOf, yearWeek } from '../calendar';
+import { FACTION } from '../data/factions';
+import { NEED_BUILDING } from '../data';
+import { servedItems, unlockedGoods } from '../base';
+import { relationText, relationsOf, shapeName } from '../factions/relations';
+import { CALENDAR_EVENTS, EVENT_BY_ID, WINTER } from './data';
+import { conditions, effectText, leftText, questRegion, rumoured, type ConditionView } from './read';
+
+const r1 = (x: number): number => Math.round(x * 10) / 10;
+const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
+const nameOf = (s: GameState, id: string): string => s.roster.mercs.find(m => m.id === id)?.name ?? s.roster.thralls.find(m => m.id === id)?.name ?? id;
+const names = (xs: string[]): string => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`);
+
+/** One paper item: an event as posted, with its comment's speaker named. */
+export interface PaperItem { id: string; title: string; line: string; star: number; good?: boolean; gave?: string; comment?: { unit: string; name: string; line: string } }
+export interface PaperCondition { name: string; good: boolean; text: string; left: string; source: string; answer: string }
+export interface PaperComing { week: number; date: string; in: number; title: string; text: string; bad: boolean }
+export interface PaperView {
+  week: number; date: string;
+  review: { year: number; lines: string[] } | null;  // a new year's first paper: the year just ended in review (its rarest memories)
+  front: PaperItem[];      // the headlines (the popup's), the lead first
+  news: PaperItem[];       // the news items (not the rumours, which are Coming up; not the factions', which are Abroad)
+  thisWeek: PaperCondition[];
+  coming: PaperComing[];
+  abroad: string[];
+  company: string[];
+}
+
+const item = (s: GameState, e: PostedEvent): PaperItem => ({
+  id: e.id, title: e.title, line: e.line, star: e.star, ...(e.good != null ? { good: e.good } : {}), ...(e.gave ? { gave: e.gave } : {}),
+  ...(e.comment ? { comment: { ...e.comment, name: nameOf(s, e.comment.unit) } } : {}),
+});
+
+/** A condition's answer (point 468: every bad event shows its answer): what the company has against it this week, in plain numbers. */
+export function conditionAnswer(s: GameState, c: ConditionView): string {
+  const e = c.effect, stock = (gs: string[]): string => [...new Set(gs)].map(g => `${r1(s.stock[g] ?? 0)} ${g}`).join(', ');
+  switch (e.kind) {
+    case 'output': {
+      const b = s.base.buildings[e.building];
+      if (!b) return `No ${e.building} built.`;
+      const who = b.jobs.flatMap(j => j.workers).map(id => nameOf(s, id));
+      const goods = unlockedGoods(s, b);
+      return `${who.length ? `Your ${e.building} is staffed by ${names(who)}` : `Nobody works your ${e.building}`}${goods.length ? `; stock ${stock(goods)}` : ''}.`;
+    }
+    case 'drain': case 'free': {
+      const goods = servedItems(s, e.need).flatMap(i => i.goods), nb = NEED_BUILDING[e.need as keyof typeof NEED_BUILDING];
+      return `${nb ? `Served by the ${nb}` : 'Its building is not built'}${goods.length ? `; stock ${stock(goods)}` : ''}.`;
+    }
+    case 'marketClosed': return 'Nothing to buy this week; relics, Materials and Unknowns still sell.';
+    case 'quest': {
+      const qs = s.quest.board.filter(q => !e.region || questRegion(q) === e.region);
+      if (!e.region) return `Every quest on the board (${qs.length}).`;
+      return qs.length ? `${qs.length} of this week's quests ${qs.length === 1 ? 'is' : 'are'} there: ${qs.map(q => `"${q.title}"`).join(', ')}.` : "None of this week's quests are there.";
+    }
+    case 'halt': { const food = [...FOOD_GOODS].filter(g => (s.stock[g] ?? 0) > 1e-9); return food.length ? `Food in stock: ${stock(food)}; the Market sells food at ×${e.foodPrice}.` : 'No food in stock: buy at the Market.'; }
+    case 'work': return 'Their quests and requests come more often (see the board, the Contracts Office and Factions).';
+  }
+}
+
+/** The announced events of one week ahead: rumoured director events, the calendar's, relation events starting or ending. */
+function comingAt(s: GameState, wk: number): PaperComing[] {
+  const out: PaperComing[] = [], at = (title: string, text: string, bad: boolean): void => { out.push({ week: wk, date: dateShort(s, wk), in: wk - s.week, title, text, bad }); };
+  for (const p of s.events?.ahead ?? []) if (p.week === wk && rumoured(p, s.week)) { const d = EVENT_BY_ID[p.id]!, c = d.condition; at(d.title, c ? `${effectText(c.effect)}, ${c.weeks === 1 ? '1 week' : `${c.weeks} weeks`}` : d.flavor, !d.good); }
+  if (isHalt(s, wk) && !isHalt(s, wk - 1)) { const h = nextHalt(s, wk)!; at(CALENDAR_EVENTS.winter.title, `${effectText(WINTER.effect)}, weeks ${h.from} to ${h.to}`, true); }
+  if (!isHalt(s, wk) && isHalt(s, wk - 1)) at(CALENDAR_EVENTS.spring.title, "Winter's condition ends", false);
+  if (yearWeek(s, wk) === 1) at(CALENDAR_EVENTS.newYear.title, `Year ${yearOf(s, wk)} begins; Year ${yearOf(s, wk) - 1} in review`, false);
+  for (const r of relationsOf(s)) {
+    const sides = `${FACTION[r.a]?.name ?? r.a} and ${FACTION[r.b]?.name ?? r.b}`;
+    if (r.starts === wk) at(`${shapeName(r)} between ${sides}`, `begins, to week ${r.ends}: more of their work`, false);
+    if (r.ends + 1 === wk) at(`${shapeName(r)} between ${sides}`, 'ends', false);
+  }
+  return out;
+}
+
+/** D-1126: the week's paper. */
+export function paperView(s: GameState): PaperView {
+  const now = (s.events?.log ?? []).filter(e => e.paper === s.week);
+  const year = now.find(e => e.id === CALENDAR_EVENTS.newYear.id);
+  const coming: PaperComing[] = [];
+  for (let wk = s.week + 1; wk <= s.week + P.events.paperWeeks; wk++) coming.push(...comingAt(s, wk));
+  const abroad = [...now.filter(e => e.poster === 'factions' && e.id.startsWith('rel.')).map(e => e.line),
+    ...relationsOf(s).filter(r => r.starts <= s.week && s.week <= r.ends).map(r => `Running: ${relationText(s, r)}`)];
+  return {
+    week: s.week, date: dateText(s, s.week),
+    review: year ? { year: yearOf(s, s.week) - 1, lines: year.review ?? [] } : null,
+    front: now.filter(e => e.class === 'headline').map(e => item(s, e)),
+    news: now.filter(e => e.class === 'news' && e.id !== 'rumour' && !(e.poster === 'factions' && e.id.startsWith('rel.')) && e.id !== CALENDAR_EVENTS.newYear.id).map(e => item(s, e)),
+    thisWeek: conditions(s).map(c => ({ name: c.name, good: c.good, text: effectText(c.effect), left: leftText(c, s.week), source: c.source, answer: conditionAnswer(s, c) })),
+    coming, abroad,
+    company: now.filter(e => e.class === 'notice').map(e => `${STAR(e.star)} ${e.title}`),
+  };
+}
+
+/** The paper as text lines (the text game's screen; the web shows the same reads). */
+export function paperLines(s: GameState): string[] {
+  const v = paperView(s), out: string[] = [`THE WEEK'S PAPER · ${v.date} (week ${v.week})`];
+  if (v.review) out.push('', `YEAR ${v.review.year} IN REVIEW`, ...(v.review.lines.length ? v.review.lines.map(l => `  ${l}`) : ['  A quiet year.']));
+  out.push('', 'FRONT PAGE');
+  if (!v.front.length && !v.news.length) out.push('  A quiet week: no headlines.');
+  for (const f of v.front) {
+    out.push(`  ${f.good === false ? '[BAD]' : '[GOOD]'} ${f.title} ${STAR(f.star)}: ${f.line}${f.gave ? ` ${f.gave}` : ''}`);
+    if (f.comment) out.push(`    ${f.comment.name}: "${f.comment.line}"`);
+  }
+  for (const n of v.news) out.push(`  News: ${n.title}: ${n.line}${n.gave ? ` ${n.gave}` : ''}`);
+  out.push('', 'THIS WEEK (the conditions in force)');
+  if (!v.thisWeek.length) out.push('  No conditions in force.');
+  for (const c of v.thisWeek) out.push(`  ${c.good ? '+' : '-'} ${c.name}: ${c.text} (${c.left}; from ${c.source})`, `      ${c.answer}`);
+  out.push('', `COMING UP (the next ${P.events.paperWeeks} weeks)`);
+  if (!v.coming.length) out.push('  Nothing announced.');
+  for (const c of v.coming) out.push(`  ${c.date} (${c.in === 1 ? 'next week' : `in ${c.in} weeks`}): ${c.title}: ${c.text}`);
+  out.push('', 'ABROAD');
+  out.push(...(v.abroad.length ? v.abroad.map(a => `  ${a}`) : ['  All quiet between the factions.']));
+  out.push('', 'IN THE COMPANY');
+  out.push(...(v.company.length ? v.company.map(a => `  ${a}`) : ['  Nothing new.']));
+  return out;
+}
+
+/** D-1126: the soonest announced threat (a rumoured bad event or winter), for the top bar; null with none in the paper's weeks. */
+export function nextThreat(s: GameState): string | null {
+  for (let wk = s.week + 1; wk <= s.week + P.events.paperWeeks; wk++) {
+    const c = comingAt(s, wk).find(x => x.bad);
+    if (c) return `${c.title} ${c.in === 1 ? 'next week' : `in ${c.in} weeks`}`;
+  }
+  return null;
+}
+
+// ------------------------------------------------------------ the calendar view (point 469)
+
+export interface CalendarCell {
+  week: number; date: string; season: string; seasonIndex: number;
+  when: 'before' | 'past' | 'now' | 'coming';
+  headline: string | null;        // a past week's from the chronicle (its rarest event memory), this week's from the paper
+  coming: string[];               // the announced events of a week ahead
+  spans: string[];                // the long conditions in force that week (over a week long), with their weeks
+}
+/** D-1126: the year the date falls in, its 12 weeks in order (the season bands are the cells' seasons). */
+export function yearView(s: GameState): { year: number; cells: CalendarCell[] } {
+  const first = s.week - (yearWeek(s, s.week) - 1), cells: CalendarCell[] = [];
+  for (let wk = first; wk < first + P.calendar.yearWeeks; wk++) {
+    const se = seasonAt(s, wk), when: CalendarCell['when'] = wk < 1 ? 'before' : wk < s.week ? 'past' : wk === s.week ? 'now' : 'coming';
+    let headline: string | null = null;
+    if (when === 'past') {
+      const mem = (s.chronicle ?? []).filter(e => e.week === wk && e.kind === 'event').sort((a, b) => b.rarity - a.rarity)[0];
+      headline = mem?.about?.name ?? null;
+    } else if (when === 'now') headline = (s.events?.log ?? []).find(e => e.paper === s.week && e.class === 'headline')?.title ?? null;
+    const spans = wk < 1 ? [] : conditions(s, wk).filter(c => c.to > c.from).map(c => `${c.name} (weeks ${c.from}-${c.to})`);
+    cells.push({ week: wk, date: dateShort(s, wk), season: se.name, seasonIndex: se.index, when, headline, coming: when === 'coming' ? comingAt(s, wk).map(c => `${c.title}: ${c.text}`) : [], spans });
+  }
+  return { year: yearOf(s, s.week), cells };
+}
+
+/** The year as a 12-line list (the text game's calendar). */
+export function calendarLines(s: GameState): string[] {
+  const v = yearView(s), threat = nextThreat(s);
+  return [
+    `CALENDAR · Year ${v.year} (${dateText(s, s.week)}, week ${s.week})${threat ? ` · next threat: ${threat}` : ''}`,
+    ...v.cells.map(c => {
+      const tag = c.when === 'now' ? '> ' : '  ', wk = c.week >= 1 ? `week ${String(c.week).padStart(2)}` : '(before the game)';
+      const bits = [c.headline ? `headline: ${c.headline}` : '', ...c.coming.map(x => `coming: ${x}`), ...c.spans].filter(Boolean);
+      return `${tag}${c.date.padEnd(14)} ${wk.padEnd(17)} ${bits.join(' · ') || (c.when === 'past' ? 'quiet' : '')}`.trimEnd();
+    }),
+  ];
+}
+
+/** The Conditions panel (point 472): the list, buffs and debuffs apart, each line its name, what it changes, where it came from and the weeks left. */
+export function conditionLines(s: GameState): string[] {
+  const cs = conditions(s), row = (c: ConditionView): string => `  ${c.name}${c.target && !c.name.includes(c.target) ? ` (${c.target})` : ''}: ${effectText(c.effect)} · from ${c.source} · ${leftText(c, s.week)}`;
+  const good = cs.filter(c => c.good), bad = cs.filter(c => !c.good);
+  return [
+    `CONDITIONS (the buffs and debuffs in force, ${dateText(s, s.week)})`,
+    'Buffs:', ...(good.length ? good.map(row) : ['  none']),
+    'Debuffs:', ...(bad.length ? bad.map(row) : ['  none']),
+  ];
+}

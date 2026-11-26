@@ -8,7 +8,7 @@ import type { Merc, RosterCommand, RosterEvent, RosterState, Ticket } from './ro
 import type { Lootbox, Quest, QuestCommand, QuestEvent, QuestState, Ware } from './quest';
 import type { FightEvent } from './fight';
 import type { AiState, TextCommand } from './text';
-import type { EventsState } from './events';
+import type { EventsState, PostedEvent } from './events';
 import type { BrokerState, ContractsCommand, ContractsEvent, ContractsState } from './contracts';
 import type { InventoryCommand, InventoryEvent, InventoryState } from './inventory';
 import type { FactionsCommand, FactionsState } from './factions';
@@ -24,7 +24,8 @@ import type { RelationsState } from './relations';
 export type ScreenName =
   | 'board' | 'base' | 'run' | 'reward' | 'report'
   | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'forge' | 'pens' | 'inventory'
-  | 'chronicle' | 'factions'; // D-1122: the factions' favour; D-1121: the company's chronicle and the memorial of everyone gone
+  | 'chronicle' | 'factions' // D-1122: the factions' favour; D-1121: the company's chronicle and the memorial of everyone gone
+  | 'paper' | 'conditions' | 'calendar'; // D-1126: the week's paper, the Conditions panel, the calendar view
 /** `id`: the open building's name (building), the merc's or thrall's id (merc), the research tab or building tree (research). `forge` (D-0427, D-0802): the Forge building's screen (its Forger, Material place and order). `pens` (D-0428): the captives in the Captive Yard. */
 export interface Screen { name: ScreenName; id?: string; from?: ScreenName } // from: where `back` returns (board or base)
 
@@ -76,7 +77,8 @@ export interface PrepWeek {
   week: number;            // the week it is for
   key: string;             // the copy's resolved week (week/prep.ts prepKey); the real week must resolve to the same key
   nextId: number;          // the copy's id counter after the start: the real counter jumps to it, so the prepared ids stay unique
-  events: EventsState;     // drawEvents' result
+  events: EventsState;     // drawEvents' result (its log empty: `posted` holds the events the start posted)
+  posted?: PostedEvent[];  // D-1126: the events the start posted (the paper's), added to the real state's log on adopting
   board: Quest[];          // the three quests (their AI calls are asked at the click)
   market: Ware[];
   contracts: ContractsState;

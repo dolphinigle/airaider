@@ -5,7 +5,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { speak } from './voice';
 import { sfx } from './sound';
-import { aiRequests, choices, newGame, prepPending, reportPending, step } from '../engine/index';
+import { aiRequests, choices, eventBanner, newGame, prepPending, reportPending, step } from '../engine/index';
 import type { Choice, Command, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
 import { FindBanner, ResourcePanel, TopBar, StartScreen, stepToasts, type Find } from './shell';
@@ -26,6 +26,7 @@ import { EndGroup, Tray } from './tray/Tray';
 import { TrayDragProvider } from './tray/drag';
 import { MercCard } from './screens/Merc';
 import { Chronicle } from './screens/Chronicle';
+import { CalendarScreen, Conditions, Paper } from './screens/Paper';
 import { Unknowns } from './screens/Unknowns';
 import { Needs } from './screens/Needs';
 import { Stock } from './screens/Stock';
@@ -43,7 +44,7 @@ import { TipLayer } from './icons';
 import { PullScreen } from './pull';
 import { Gallery } from './kit/Gallery';
 import { UnitCardHost } from './unitcard';
-import { EventIntro, KeyEventPopup, NoticePopup, keyPending, type Notice } from './screens/common';
+import { EventIntro, NoticePopup, type Notice } from './screens/common';
 import { BoxReveals } from './BoxReveal';
 import { SpeechBubble } from './ui';
 
@@ -70,7 +71,7 @@ export function loadSave(): GameState | null {
 /** The GUI's screen per engine screen (the run is drawn apart: it plays its events out). Stub covers any screen without its own file. */
 const SCREENS: Partial<Record<ScreenName, (p: ScreenProps) => JSX.Element>> = {
   board: Board, base: BaseGrid, reward: Reward, report: Report,
-  jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, stock: Stock, market: Market, research: Research, prestige: Prestige, training: Training, contracts: Contracts, weekplan: WeekPlan, forge: Forge, pens: Pens, chronicle: Chronicle, inventory: Inventory, factions: Factions,
+  jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, stock: Stock, market: Market, research: Research, prestige: Prestige, training: Training, contracts: Contracts, weekplan: WeekPlan, forge: Forge, pens: Pens, chronicle: Chronicle, inventory: Inventory, factions: Factions, paper: Paper, conditions: Conditions, calendar: CalendarScreen,
 };
 
 /** The page's hash: `#kit` opens the kit gallery (ui-language.md section 3) in place of the game. */
@@ -193,11 +194,17 @@ export function App() {
   // D-0547: the week the event card was put away for (the shell's own state, not the save: a reload shows it again)
   const [introDone, setIntroDone] = useState('');
   const introKey = game ? `${game.seed}:${game.week}` : '';
-  const closeIntro = useCallback(() => setIntroDone(introKey), [introKey]);
-  const [, setKeyTick] = useState(0); // D-0603: a key event's popup closed (its show-once mark is view state in common.tsx)
+  // D-1126 (point 468): the week's paper opens after the one headline popup (once a week; straight away on a week with no headline)
+  const closeIntro = useCallback(() => {
+    setIntroDone(introKey);
+    const g = gameRef.current, door = g && g.phase === 'plan' ? choices(g).find(c => c.cmd.t === 'open' && c.cmd.screen === 'paper') : undefined;
+    if (door) sendNow(door);
+  }, [introKey, sendNow]);
   const begin = (seed: number): void => { setRunHold(false); setFinds([]); setGame(newGame({ seed })); setPrefs(p => ({ ...p, seed })); };
   const resume = (g: GameState): void => { setRunHold(false); setFinds([]); setGame(g); };
 
+  const quietRef = useRef(false);
+  useEffect(() => { if (quietRef.current) closeIntro(); });
   // a new screen opens at its top (the page keeps its scroll otherwise: a row clicked low on the Roster opened the card mid-page)
   const screenKey = game ? `${game.phase === 'run' || runHold ? 'run' : game.screen.name}:${game.screen.id ?? ''}` : '';
   useEffect(() => { window.scrollTo(0, 0); }, [screenKey]);
@@ -215,7 +222,8 @@ export function App() {
   const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off', aiWait, prepping: ai.enabled && ai.mode !== 'off' ? prepPending(game) > 0 : null, reportWriting: ai.enabled && ai.mode !== 'off' ? reportPending(game) > 0 : null };
   const showRun = game.phase === 'run' || runHold;
   const trayOn = !showRun && game.phase === 'plan', endC = cs.find(c => c.id === 'end');
-  const weekOpen = !showRun && !pull && game.phase === 'plan', keyEv = weekOpen ? keyPending(game) : undefined;
+  const weekOpen = !showRun && !pull && game.phase === 'plan';
+  quietRef.current = weekOpen && !notice && introDone !== introKey && !eventBanner(game).length; // D-1126: no headline: the paper opens by itself
   const View = SCREENS[game.screen.name];
   if (!showRun) runBar.current = null;
   else if (!runBar.current) runBar.current = game;
@@ -243,9 +251,9 @@ export function App() {
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}
       {!showRun && !pull && <BoxReveals s={game} />}{/* D-1099: each lootbox opened this week, revealed once */}
       {weekOpen && notice && <NoticePopup s={game} n={notice} act={act} onClose={() => setNotice(null)} />}
-      {weekOpen && keyEv && !notice && <KeyEventPopup key={keyEv.id} s={game} b={keyEv} cs={cs} send={send} onDone={() => setKeyTick(x => x + 1)} />}{/* D-0603: a key event first */}
+
       {asking && weekOpen && <EndWeekConfirm s={game} cs={cs} send={send} act={act} onConfirm={confirmEnd} onClose={closeAsk} />}
-      <EventIntro s={game} open={weekOpen && !keyEv && introDone !== introKey} onClose={closeIntro} />{/* D-0547: the week's event card, once a week */}
+      <EventIntro s={game} open={weekOpen && !notice && introDone !== introKey} onClose={closeIntro} />{/* D-0547, D-1126: all the week's headlines (the milestones' too) in one popup, once a week; then the paper */}
       <TipLayer />
     </div>
     </TrayDragProvider>

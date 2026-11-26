@@ -12,7 +12,7 @@ import {
   OFFICE, officeLines, PIT, YARD, penCap, wardLines, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
   choices, buildingTree, basePlots, tileView, healFeeText, injuryLabel, worstInjury, forgeOpen,
   assignAdd, buildingKey, jobWho, whoRefusedText, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
-  assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, studentsOf, teachable, trainerOutput, trainersOf,
+  assignEffect, conditions, effectText, needFree, outputMult, outputWhy, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, studentsOf, teachable, trainerOutput, trainersOf,
   supported, placeBuys, placeBuyName, ladderView,
 } from '../../engine/index';
 import { PORTIONS_NAME, SUPPLIES_NAME, goodLevel, levelCap, levelText, slotScore, tileLabel, toggleCap, toggleLevel, toggleText, toggleUnits, toggleWork } from '../../engine/base';
@@ -174,6 +174,7 @@ const BUILDING: Render = s => {
   const out = [
     `${b.name} (${def.category}) ${pips(b.tier)}${tier < b.tier ? ` (runs at ${pips(tier)})` : ''}${b.eff < 1 ? ` · efficiency ${pct(b.eff)}` : ''}${k.workText ? ` · ${k.workText} this week (${r1(s.base.output[b.name] ?? 0)} last week)` : ''}`,
     ...(note ? [`  ${note}`] : []),
+    ...(() => { const why = outputWhy(s, b.name), was = s.base.output[b.name] ?? 0; return why ? [`  CONDITIONS on its goods: ${why}${was > 0 ? ` (its goods ${r1(was)} → ${r1(was * outputMult(s, b.name))} at last week's work)` : ''}`] : []; })(), // D-1126: the "why"
     ...(b.name === P.inventory.building ? warehouseLines(s) : []), // D-0968: the Warehouse's decay and combinator
     ...(b.name === P.items.building ? arsenalLines(s) : []), // D-0978: the Arsenal's effectiveness and its items
     // buildingKey: the key number this week and last, the workers, the efficiency the week runs at (the GUI tile's tip)
@@ -315,7 +316,9 @@ const NEEDS_SCREEN: Render = s => {
     const items = b ? servedItems(s, need, free).map(i => `T${i.tier} ${i.label}${i.goods.length ? ` (${i.goods.map(g => `${g} ${r1(s.stock[g] ?? 0)}`).join('/')})` : ''}`).join(', ') : '';
     // D-0449..D-0451: the ration, leave and Medicine notes (the engine's needNotes, the GUI's Needs row says the same)
     const notes = needNotes(s, need, unmet[need]).map(x => ` · ${x}`).join(''); // D-0546: the mercs it leaves unmet this week
-    const ev = needFree(s, need) ? ' · EVENT: met free this week, every item on, nothing drawn' : drainMult(s, need) > 1 ? ` · EVENT: draws ×${drainMult(s, need)} this week` : '';
+    // D-1126 (the "why"): the conditions on this need, by name
+    const cs = conditions(s).filter(c => (c.effect.kind === 'drain' || c.effect.kind === 'free') && c.effect.need === need);
+    const ev = cs.length ? ` · CONDITION: ${cs.map(c => `${c.name} (${effectText(c.effect)})`).join(', ')}` : '';
     return `${needName(need)} · ${bname}: ${state}${items ? ` · ${items}` : ''}${notes}${ev}`;
   };
   // D-0591: the base's mean Morale (Terror) and the sources it adds up from, after this week as planned (the GUI's Needs head)

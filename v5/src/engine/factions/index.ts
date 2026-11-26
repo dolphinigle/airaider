@@ -21,6 +21,7 @@ import { ticketLine } from '../text';
 import { CAPTIVE_MARKET } from '../base/tree';
 import { EMBASSY, favourKey, factionsOpen, hasBlueprint, raceBlueprint, raceSearched, t5Blueprint } from './keys';
 import { forecastRelations, relationText, runningRelations } from './relations';
+import { postEvent } from '../events/post';
 import { dealOdds, dealWeight } from './deals';
 
 export * from './keys';
@@ -196,6 +197,9 @@ export function deliverReward(s: GameState, f: FactionDef, r: LaneReward, ev: Ga
     text = `${f.name} sends a ${Math.floor(star)}${star % 1 ? '½' : ''}★ ${raceWord(f.race)} ${kind} Unknown (favour ${r.step}): it waits on Unknowns.`;
   }
   ev.push({ t: 'info', text });
+  // D-1126 (points 468, 381): a lane's gift arrives as an event, news (never a popup), its star the prize's (a unit's star; a blueprint 3★, the T5 one 5★; a pull 1★ to its best piece's)
+  const star = r.kind === 'unit' ? r.star ?? 1 : r.kind === 'race' ? 3 : r.kind === 't5' ? 5 : 1;
+  postEvent(s, { id: `faction.gift.${r.kind}`, poster: 'factions', class: 'news', star, title: `A gift from ${f.name}`, line: text, good: true, faction: f.id });
   return text;
 }
 

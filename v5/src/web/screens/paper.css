@@ -1,0 +1,23 @@
+/* D-1126: the week's paper, the Conditions panel and the calendar, plain (layout goes to playtest). */
+.pp-sec { margin: 12px 0; padding: var(--s3); background: var(--panel); border: 1px solid var(--hair); border-radius: var(--r); }
+.pp-h { margin: 0 0 6px; font-size: var(--t-md); }
+.pp-list { margin: 0; padding-left: 1.2em; }
+.pp-list li { padding: 2px 0; }
+.pp-list li.bad, .pp-head.bad h4 { color: var(--bad); }
+.pp-list li.good, .pp-head.good h4 { color: var(--ok); }
+.pp-head { padding: 6px 0; border-bottom: 1px solid var(--hair); }
+.pp-head h4 { margin: 0 0 2px; font-size: var(--t-lg); }
+.pp-head p { margin: 2px 0; color: var(--ink); }
+.pp-star { color: var(--gold); font-size: var(--t-sm); }
+.pp-comment { font-style: italic; color: var(--muted); }
+.pp-answer { color: var(--muted); }
+.cal-bands { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--s3); }
+.cal-band { padding: var(--s2); background: var(--panel); border: 1px solid var(--hair); border-radius: var(--r); }
+.cal-cells { display: grid; gap: var(--s2); }
+.cal-cell { padding: 6px; border: 1px solid var(--hair); border-radius: var(--r-sm); background: var(--card); color: var(--ink); font-size: var(--t-sm); }
+.cal-cell.now { border-color: var(--edge); background: var(--sunk); }
+.cal-cell.before { opacity: 0.5; }
+.cal-date { font-weight: 600; }
+.cal-head { color: var(--ink); }
+.cal-coming { color: var(--bad); }
+.cal-span { color: var(--muted); }

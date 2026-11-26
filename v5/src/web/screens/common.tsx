@@ -103,7 +103,7 @@ function goChoice(b: EventBanner, cs: Choice[]): Choice | undefined {
  * The shell decides when it shows (once per week, on the first plan screen); the banner box stays as the reminder.
  */
 export function EventIntro({ s, open, onClose }: { s: GameState; open: boolean; onClose: () => void }) {
-  const banner = eventBanner(s).filter(b => !isKey(b.id)); // D-0603: a key event has its own popup
+  const banner = eventBanner(s); // D-1126 (point 468): all the week's headlines share this one popup, the milestones' too
   return (
     <Modal open={open && banner.length > 0} onClose={onClose} title={`Week ${s.week}`} icon="📅" narrow testid="event-intro">
       {banner.map(b => (

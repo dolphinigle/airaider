@@ -153,6 +153,7 @@ function Poster({ s, q, picked, c, send, wide, brief }: { s: GameState; q: Quest
       <span className="qb-hook" {...tip([q.hook])}>{q.hook}</span>
       {fd && <span className="qb-slotsline" data-testid="faction-foot"><i>{broughtBy(fd)}</i> · free favour on a win: {favourWords(fd)}</span>}
       {fd?.weird && <span className="qb-elite" data-testid="weird-mod" {...tip(['Weird mod', weirdText(fd.weird)])}>✦ {weirdNeeds(fd.weird)}: {weirdText(fd.weird)}</span>}
+      {q.conds?.length ? <span className="qb-elite" data-testid="card-conds">⚖ {q.conds.join(', ')}: {[q.foeMult ? `foes ×${q.foeMult}` : '', q.rewardMult ? `rewards ×${q.rewardMult}` : '', q.goldMult ? `gold ×${q.goldMult}` : ''].filter(Boolean).join(', ')}</span> : null}{/* D-1126: the card's conditions (the "why") */}
       {q.stands != null && <Stays s={s} q={q} />}
       {el && <span className="qb-elite" data-testid="elite">☠ {el.mod}: {el.text} · {el.softener} ({el.who}) answers it: {el.answered}</span>}
       <span className="qb-slotsline">{itemSlots(q) ? `🎒 one battle item a merc${arsenalOpen(s) ? '' : ' (build the Arsenal)'}${q.difficulty === 'easy' ? ' · rarely needed' : ''}` : '🎒 no items'}</span>

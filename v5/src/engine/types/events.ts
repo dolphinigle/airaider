@@ -1,14 +1,46 @@
-// Weekly events (D-0406, design/events.md): the state the director keeps. The event tables are code (events/data.ts); state holds
-// only ids and what happened, so a save is plain JSON and the rules read the table by id.
+// Events and conditions (D-0406, D-1126; docs/design/events.artifact.html): the state the director and the posters keep. The event and
+// condition tables are code (events/data.ts); state holds ids and what happened, so a save is plain JSON and the rules read the tables.
+//
+// Two mechanisms (D-1103 point 472). A CONDITION is a buff or debuff in force for some weeks; the one list the player reads is
+// events/conditions.ts `conditions(s)`: the conditions the week's director and milestone events spawned (read off `active` and `past`
+// with their table rows, so the same one again refreshes), the other systems' conditions (`conds`), the calendar's winter and the
+// factions' running relation events. An EVENT happens on one week (`log`): a star, a class, a poster, its words, what it spawned and gave.
 
-/** One event in force this week. `note`: what a one-shot event did when it was dealt (the free recruit, goods, Unknown, the Caravan's ticket). */
+/** One director or milestone event that happened this week. `note`: what a one-shot gift gave when it was dealt (the recruits, goods, a ticket). */
 export interface ActiveEvent { id: string; week: number; note?: string }
 
-/** A past event, for the director's cooldowns and spacing. `target` is what it bends (a building, a need, `quest`, `market` …). */
+/** A director event that happened (or is planned ahead, `ahead`), for the director's cooldowns and spacing. `target` is what it bends. */
 export interface PastEvent { week: number; id: string; target: string; good: boolean }
 
+/** D-1126: a condition another system spawned (events/conditions.ts spawnCondition): a row of CONDITIONS by id, in force weeks `week` to `to`. */
+export interface Condition { id: string; week: number; to: number; target?: string; source?: string }
+
+/** D-1126 (D-1103 points 468, 470): how loudly an event shows. A headline pops up as the week opens and leads the paper; news is an item in the paper; a notice a line in its "In the company" column. */
+export type EventClass = 'headline' | 'news' | 'notice';
+/** D-1126: who posted an event, each on its own clock. */
+export type Poster = 'director' | 'calendar' | 'milestone' | 'relations' | 'factions' | 'company';
+
+/**
+ * D-1126: one event that happened (the paper's and the calendar's source). `paper` the week whose paper carries it (the week it was
+ * posted in for an event of a week's start, else the next week's); `about` a Rumour's foretold event and its week; `conds` the conditions
+ * it spawned (CONDITIONS ids); `gave` what it gave in words; `flavor` and `comment` the words written ahead (the AI's; with the AI off, the
+ * templates); `start` posted at a week's start (its memory is written once the week is adopted, events/post.ts rememberStart).
+ */
+export interface PostedEvent {
+  id: string; week: number; paper: number; poster: Poster; class: EventClass; star: number;
+  title: string; line: string; good?: boolean;
+  conds?: string[]; gave?: string; people?: string[]; faction?: string;
+  about?: { event: string; week: number };
+  flavor?: string; comment?: { unit: string; line: string };
+  start?: boolean; memory?: boolean; review?: string[];
+}
+
 export interface EventsState {
-  active: ActiveEvent[];   // this week's events (empty in weeks 1-2 and on a quiet week); replaced when the next week begins
-  past: PastEvent[];       // the last events dealt (trimmed to P.events.keepWeeks)
-  keysDone?: string[];     // D-0603: the key events already fired (once a game; absent on an old save: none)
+  active: ActiveEvent[];   // this week's director and milestone events (empty on a quiet week); replaced when the next week begins
+  past: PastEvent[];       // the director's events that happened (trimmed to P.events.keepWeeks)
+  keysDone?: string[];     // D-0603: the key events (milestones) already fired (once a game; absent on an old save: none)
+  ahead?: PastEvent[];     // D-1126: the director's draw ahead (P.events.leadWeeks): the weeks to come, hidden but for their rumours
+  drawn?: number;          // D-1126: the last week the director has drawn
+  conds?: Condition[];     // D-1126: the conditions other systems spawned (spawnCondition)
+  log?: PostedEvent[];     // D-1126: the events posted (the paper's; trimmed to P.events.keepWeeks)
 }

@@ -5,7 +5,7 @@
 import type { Choice, GameEvent, GameState } from '../engine/types';
 import { NEED_OF, P, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelNote, levelSummary, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
 import { BATTLE_ITEMS, BUILDINGS, JOBS } from '../engine/data';
-import { factionLines } from '../engine/index';
+import { calendarLines, conditionLines, factionLines, nextThreat, paperLines } from '../engine/index';
 import { r1, skillXpLines, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
 import { RESEARCH_INLINE } from './screens/research';
@@ -27,7 +27,8 @@ export function header(s: GameState): string {
   const pres = p ? `Prestige ${p.held} (${p.inUse} in use, ${p.held - p.inUse} free)${plan ? ` → ${prestigeBar(s).projected}` : ''}` : 'Prestige closed (build the Library)';
   const goal = `next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward}${b.goal.prize ? ' (a prize!)' : ''}, ${manpowerWords(b.goal.manpower)} (to ${mpText(b.goal.limit)})${b.goal.next ? ` · prize at ◆${b.goal.next.at}: ${b.goal.next.reward}` : ''}`;
   const lv = levelSummary(s).ready.length, mp = manpowerView(s); // D-0813, D-0815: manpower used against the limit
-  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres}; ${goal} · ${mp.cost ? `👥 ${mpText(mp.used)} / ${mpText(mp.limit)} manpower: ${mp.cost} (OVER the limit; ${mp.breakdown})` : `${mp.text} (${mp.breakdown})${mp.full ? ' at the limit' : ''}`}${mp.next ? `, ${nextManpowerText(mp.next)}` : ''} · Morale ${r1(b.morale)} · ${lv} can level${b.terror == null ? '' : ` · Terror ${r1(b.terror)}`} · Level cap ${b.levelCap}\n${b.calendar.label}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${rationLine(s)}\n${goodsLine(s)}`;
+  const threat = nextThreat(s); // D-1126 (point 469): the date and the next threat on the top bar
+  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres}; ${goal} · ${mp.cost ? `👥 ${mpText(mp.used)} / ${mpText(mp.limit)} manpower: ${mp.cost} (OVER the limit; ${mp.breakdown})` : `${mp.text} (${mp.breakdown})${mp.full ? ' at the limit' : ''}`}${mp.next ? `, ${nextManpowerText(mp.next)}` : ''} · Morale ${r1(b.morale)} · ${lv} can level${b.terror == null ? '' : ` · Terror ${r1(b.terror)}`} · Level cap ${b.levelCap}\n${b.calendar.short} (${b.calendar.label})${threat ? ` · next threat: ${threat}` : ''}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${rationLine(s)}\n${goodsLine(s)}`;
 }
 
 /**
@@ -134,7 +135,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   },
 };
 
-const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_SCREENS, ...BASE_SCREENS, ...ROSTER_SCREENS, ...QUEST_SCREENS, ...CONTRACT_SCREENS, ...CHRONICLE_SCREENS, factions: factionLines }; // D-1122: the engine words the Factions screen
+const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_SCREENS, ...BASE_SCREENS, ...ROSTER_SCREENS, ...QUEST_SCREENS, ...CONTRACT_SCREENS, ...CHRONICLE_SCREENS, factions: factionLines, paper: paperLines, conditions: conditionLines, calendar: calendarLines }; // D-1122: the engine words the Factions screen; D-1126: the paper, the Conditions panel and the calendar
 
 /** The whole screen: header, the screen's lines (generic fallback: the screen name), numbered choices. */
 export function renderScreen(s: GameState, cs: Choice[], view?: string[]): string {
@@ -144,8 +145,9 @@ export function renderScreen(s: GameState, cs: Choice[], view?: string[]): strin
   const list = cs.flatMap((c, i) => (s.screen.name === 'research' && (RESEARCH_INLINE.has(c.cmd.t) || (c.cmd.t === 'open' && c.cmd.screen === 'building')) ? [] : [`${String(i + 1).padStart(2)}. [${c.id}] ${c.label}`]));
   const guide = !s.base.buildings.Library && ['board', 'base'].includes(s.screen.name)
     ? ['Build the Library next. It opens Prestige and research for more rooms.'] : [];
-  // D-0406: the week's event banner, on the screens where the week is planned
-  const banner = s.phase === 'plan' && ['board', 'base'].includes(s.screen.name) ? bannerLines(s) : [];
+  // D-0406: the week's event banner, on the screens where the week is planned; D-1126: all the week's headlines (the popup), then the paper's door
+  const heads = s.phase === 'plan' && ['board', 'base'].includes(s.screen.name) ? bannerLines(s) : [];
+  const banner = heads.length ? ['HEADLINES', ...heads, "(the week's paper: show paper · the conditions in force: show conditions · the year: show calendar)"] : [];
   return [header(s), ...guide, ...banner, ...body, '', ...(list.length ? list : ['(no choices)'])].join('\n');
 }
 

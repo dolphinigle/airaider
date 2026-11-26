@@ -83,9 +83,11 @@ export interface Quest {
   eased?: number;          // D-0750: threat levels taken off the world level for this board (no quest sent for that many weeks; never below Lv 1)
   deal?: QuestDeal;        // what the engine dealt for the quest card call (D-0310); the engine's own picks stand without the AI
   // D-0406: the week's event stamped on the card when the board is made (Quest Danger / Boon); absent = no change
-  foeMult?: number;        // foes' HP and damage factor (Foul Weather 1.25, Blood Moon 1.4, Hero's Welcome 0.85)
-  foeExtra?: number;       // extra foes in every fight (Blood Moon 1), at the same strength each
-  goldMult?: number;       // the quest's gold factor (Favourable Omens 1.25)
+  foeMult?: number;        // foes' HP and damage factor (D-1126: the quest conditions' shares added: Blood Moon 1.4, a regional danger 1.25)
+  foeExtra?: number;       // extra foes in every fight, at the same strength each (D-1126: none deal one now; Blood Moon's was cut, D-1103 point 478)
+  goldMult?: number;       // the quest's gold factor (D-1126: a regional boon 1.25)
+  rewardMult?: number;     // D-1126 (point 478): the card's reward (its loot budget) factor: a danger raises it by its foes' share (Blood Moon 1.4, Dread Fog 1.3)
+  conds?: string[];        // D-1126: the conditions stamped on the card, by name (the card's "why")
   elite?: EliteMod;        // D-0982: a nightmare quest's one elite mod (softened by its T4 item, never removed)
   faction?: DealFaction;   // D-1124: a faction quest's faction, envoy, weird mod and free favour (absent: "No faction")
 }

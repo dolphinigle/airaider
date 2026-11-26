@@ -35,6 +35,10 @@ export function seasonAt(s: Pick<GameState, 'calendar'>, week: number): SeasonAt
 export const seasonLabel = (s: Pick<GameState, 'calendar'>, week: number): string => `Y${yearOf(s, week)} ${seasonAt(s, week).name.slice(0, 3)}`;
 export const seasonKey = (s: Pick<GameState, 'calendar'>, week: number): number => yearOf(s, week) * P.calendar.seasons.length + seasonAt(s, week).index;
 
+/** D-1126 (D-1103 point 469): a week's date, "Year 2, Winter, week 3", short "Y2 Winter 3" (the season's own week). The game opens Year 1, Spring, week 2. */
+export const dateText = (s: Pick<GameState, 'calendar'>, week: number): string => { const se = seasonAt(s, week); return `Year ${yearOf(s, week)}, ${se.name}, week ${se.week}`; };
+export const dateShort = (s: Pick<GameState, 'calendar'>, week: number): string => { const se = seasonAt(s, week); return `Y${yearOf(s, week)} ${se.name} ${se.week}`; };
+
 /** A halt week (winter): food gathering stops. */
 export const isHalt = (s: Pick<GameState, 'calendar' | 'week'>, week = s.week): boolean => seasonAt(s, week).halt;
 
@@ -61,7 +65,8 @@ export interface CalendarView {
   season: string; seasonWeek: number; seasonWeeks: number; halt: boolean;
   next: { from: number; to: number; inWeeks: number; name: string } | null;
   forecast: string | null;  // the top bar's line: the halt now, or the next one within P.calendar.forecastWeeks (null otherwise)
-  label: string;            // "Spring, week 2 of 12 (year 1)"
+  label: string;            // D-1126 (point 469): the date, "Year 1, Spring, week 2"
+  short: string;            // "Y1 Spring 2"
 }
 /** Both UIs' calendar: the top bar, the CLI header, the Week plan. */
 export function calendarView(s: Pick<GameState, 'calendar' | 'week'>, week = s.week): CalendarView {
@@ -74,7 +79,7 @@ export function calendarView(s: Pick<GameState, 'calendar' | 'week'>, week = s.w
   return {
     year: yearOf(s, week), weekInYear: yearWeek(s, week), yearWeeks: n,
     season: se.name, seasonWeek: se.week, seasonWeeks: se.weeks, halt: se.halt, next, forecast,
-    label: `${se.name}, week ${yearWeek(s, week)} of ${n} (year ${yearOf(s, week)})`,
+    label: dateText(s, week), short: dateShort(s, week),
   };
 }
 const haltNames = (): string => P.calendar.haltBuildings.join(', ');

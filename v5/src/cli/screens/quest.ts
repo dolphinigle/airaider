@@ -2,7 +2,7 @@
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardText, rareDrops, starText, targetingOpen, ticketShown, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
+import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardText, rareDrops, starText, targetingOpen, ticketShown, wareOffer, marketTicketText, placeTier, marketClosed, isHalt, projectDims, placeBonus, slotName, unplacePreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { foeText, makeFoes, HAZARD_WORD, hazardText, placeText, roomName } from '../../engine/index';
 import { NO_FACTION, answersWeird, broughtBy, dealFactionName, factionsOpen, favourWords, relationsOf, shapeName, weirdNeeds, weirdText } from '../../engine/index';
@@ -55,6 +55,7 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
     ...q.nodes.flatMap((n, k) => (n.kind === 'fight' ? [`     node ${k + 1} foes: ${makeFoes(q, k).map(foeText).join(' | ')}`] : [])),
     `     mods: ${modChips(q).map(c => `${c.mod} (${c.text})`).join(' · ') || 'none'} · budget ${q.budget}`, // R99: the counter mods, on every foe, no stars
     `     REWARD on a win: ${rewardText(q)} (the reward check's prize if passed; the fights' gold as won, the rest at the treasure after the last fight; gold × the squad's CHA)`,
+    ...(q.conds?.length ? [`     CONDITIONS: ${q.conds.join(', ')}: ${[q.foeMult ? `foes ×${q.foeMult}` : '', q.rewardMult ? `rewards ×${q.rewardMult}` : '', q.goldMult ? `gold ×${q.goldMult}` : ''].filter(Boolean).join(', ') || 'see the paper'}`] : []), // D-1126: the card's "why"
     `     INJURY: ${downCostText(q)} (a held kind stacks a star over; a bed heals it for that fee)`, // D-1112
     ...(traitWants(q).length ? [`     wants: ${traitWants(q).map(w => `${w.trait} ${w.wants}`).join(' · ')}`] : []), // D-0556 item 7
     `     place: ${placeText(q)}`, // D-1114: the LOCATION, its type, the one weather and the hour it starts
@@ -164,8 +165,8 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
   market: s => {
     const m = s.quest.market, b = s.base.buildings.Market;
     // D-1122 (D-1103 point 356): no Trader: every ware on the stall sells to whoever looks; the Market's tier sets its goods' tiers and its Unknowns' stars
-    const out = [merchantStall(s) ? `Travelling Merchant's stall (event${b ? '' : ', no Market built'}); goods ${P.quest.goodsMarkup.join('/')}× value by tier, Unknowns ${P.quest.marketMarkup}×` : b ? `Market stall, tier ${b.tier} (goods up to tier ${Math.min(4, b.tier + 1)}); goods ${P.quest.goodsMarkup.join('/')}× value by tier, Unknowns ${P.quest.marketMarkup}×` : 'No Market built: selling only.'];
-    if (b || merchantStall(s)) out.push(marketTicketText(s));
+    const out = [b && marketClosed(s) ? 'MARKET CLOSED this week (condition Market Closed): no goods to buy; selling still works.' : b ? `Market stall, tier ${b.tier} (goods up to tier ${Math.min(4, b.tier + 1)}); goods ${P.quest.goodsMarkup.join('/')}× value by tier, Unknowns ${P.quest.marketMarkup}×` : 'No Market built: selling only.'];
+    if (b && !marketClosed(s)) out.push(marketTicketText(s));
     if (isHalt(s)) out.push(`Winter: food costs ×${P.calendar.winterFoodMult} this week (no food is gathered).`);
     out.push(...m.map((w, i) => {
       const o = wareOffer(s, w);

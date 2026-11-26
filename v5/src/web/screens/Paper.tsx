@@ -1,0 +1,100 @@
+// D-1126: the week's paper, the Conditions panel and the calendar, plain and readable (the layout goes to playtest). Each reads the
+// engine's views only (paperView, conditions, yearView); the CLI prints the same reads (paperLines, conditionLines, calendarLines).
+
+import { P, conditions, effectText, nextThreat, paperView, yearView, type ConditionView } from '../../engine/index';
+import { ScreenHead } from './common';
+import type { ScreenProps } from './props';
+import './paper.css';
+
+const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
+
+/** The week's paper: front page, this week, coming up, abroad, in the company. */
+export function Paper({ s, cs, send }: ScreenProps) {
+  const v = paperView(s);
+  return (
+    <section className="screen paper" data-testid="paper">
+      <ScreenHead title="The week's paper" icon="📰" cs={cs} send={send} right={<span className="note">{v.date} · week {v.week}</span>} />
+      {v.review && (
+        <div className="pp-sec pp-review" data-testid="paper-review">
+          <h3 className="pp-h">Year {v.review.year} in review</h3>
+          {v.review.lines.length ? <ul className="pp-list">{v.review.lines.map((l, i) => <li key={i}>{l}</li>)}</ul> : <p className="note">A quiet year.</p>}
+        </div>
+      )}
+      <div className="pp-sec" data-testid="paper-front">
+        <h3 className="pp-h">Front page</h3>
+        {!v.front.length && !v.news.length && <p className="note">A quiet week: no headlines.</p>}
+        {v.front.map((f, i) => (
+          <article key={i} className={`pp-head ${f.good === false ? 'bad' : 'good'}`}>
+            <h4>{f.title} <span className="pp-star">{STAR(f.star)}</span></h4>
+            <p>{f.line}{f.gave ? ` ${f.gave}` : ''}</p>
+            {f.comment && <p className="pp-comment"><b>{f.comment.name}:</b> “{f.comment.line}”</p>}
+          </article>
+        ))}
+        {v.news.length > 0 && <ul className="pp-list">{v.news.map((n, i) => <li key={i}><b>{n.title}:</b> {n.line}{n.gave ? ` ${n.gave}` : ''}</li>)}</ul>}
+      </div>
+      <div className="pp-sec" data-testid="paper-week">
+        <h3 className="pp-h">This week</h3>
+        {v.thisWeek.length ? <ul className="pp-list">{v.thisWeek.map((c, i) => (
+          <li key={i} className={c.good ? 'good' : 'bad'}><b>{c.good ? '▲' : '▼'} {c.name}:</b> {c.text} <span className="note">({c.left}; from {c.source})</span><br /><span className="pp-answer">{c.answer}</span></li>
+        ))}</ul> : <p className="note">No conditions in force.</p>}
+      </div>
+      <div className="pp-sec" data-testid="paper-coming">
+        <h3 className="pp-h">Coming up (the next {P.events.paperWeeks} weeks)</h3>
+        {v.coming.length ? <ul className="pp-list">{v.coming.map((c, i) => <li key={i} className={c.bad ? 'bad' : ''}><b>{c.date}</b> ({c.in === 1 ? 'next week' : `in ${c.in} weeks`}): {c.title}: {c.text}</li>)}</ul> : <p className="note">Nothing announced.</p>}
+      </div>
+      <div className="pp-sec" data-testid="paper-abroad">
+        <h3 className="pp-h">Abroad</h3>
+        {v.abroad.length ? <ul className="pp-list">{v.abroad.map((a, i) => <li key={i}>{a}</li>)}</ul> : <p className="note">All quiet between the factions.</p>}
+      </div>
+      <div className="pp-sec" data-testid="paper-company">
+        <h3 className="pp-h">In the company</h3>
+        {v.company.length ? <ul className="pp-list">{v.company.map((a, i) => <li key={i}>{a}</li>)}</ul> : <p className="note">Nothing new.</p>}
+      </div>
+    </section>
+  );
+}
+
+function CondRow({ c, week }: { c: ConditionView; week: number }) {
+  return <li className={c.good ? 'good' : 'bad'}><b>{c.name}</b>{c.target && !c.name.includes(c.target) ? ` (${c.target})` : ''}: {effectText(c.effect)} <span className="note">· from {c.source} · {c.to <= week ? 'this week' : `${c.to - week + 1} weeks left`}</span></li>;
+}
+
+/** The Conditions panel (point 472): the buffs and debuffs in force, apart. */
+export function Conditions({ s, cs, send }: ScreenProps) {
+  const all = conditions(s), good = all.filter(c => c.good), bad = all.filter(c => !c.good);
+  return (
+    <section className="screen paper" data-testid="conditions">
+      <ScreenHead title="Conditions" icon="⚖️" cs={cs} send={send} right={<span className="note">the buffs and debuffs in force</span>} />
+      <div className="pp-sec"><h3 className="pp-h">Buffs</h3>{good.length ? <ul className="pp-list">{good.map((c, i) => <CondRow key={i} c={c} week={s.week} />)}</ul> : <p className="note">None.</p>}</div>
+      <div className="pp-sec"><h3 className="pp-h">Debuffs</h3>{bad.length ? <ul className="pp-list">{bad.map((c, i) => <CondRow key={i} c={c} week={s.week} />)}</ul> : <p className="note">None.</p>}</div>
+    </section>
+  );
+}
+
+const SEASON_ICON = ['🌱', '☀️', '🍂', '❄️'];
+/** The calendar (point 469): the year's 12 weeks in four season bands; past weeks with their headline, coming ones with what is announced. */
+export function CalendarScreen({ s, cs, send }: ScreenProps) {
+  const v = yearView(s), threat = nextThreat(s);
+  const bands = [0, 1, 2, 3].map(i => v.cells.filter(c => c.seasonIndex === i)).filter(b => b.length);
+  return (
+    <section className="screen paper" data-testid="calendar-view">
+      <ScreenHead title={`Calendar · Year ${v.year}`} icon="📅" cs={cs} send={send} right={<span className="note">{threat ? `next threat: ${threat}` : 'no threat announced'}</span>} />
+      <div className="cal-bands">
+        {bands.map((b, i) => (
+          <div key={i} className="cal-band">
+            <h3 className="pp-h">{SEASON_ICON[b[0]!.seasonIndex]} {b[0]!.season}</h3>
+            <div className="cal-cells">
+              {b.map(c => (
+                <div key={c.week} className={`cal-cell ${c.when}`} data-testid="calendar-cell">
+                  <div className="cal-date">{c.date}{c.week >= 1 ? ` · week ${c.week}` : ''}</div>
+                  {c.headline && <div className="cal-head">{c.headline}</div>}
+                  {c.coming.map((x, k) => <div key={k} className="cal-coming">{x}</div>)}
+                  {c.spans.map((x, k) => <div key={k} className="cal-span">{x}</div>)}
+                </div>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}

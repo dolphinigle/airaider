@@ -1,62 +1,87 @@
-// engine/events/director.ts: the weekly events' director (D-0406, design/events.md "Director and weights").
+// engine/events/director.ts: the director (D-0406, design/events.md "Director and weights"; D-1126, the Events page "Who posts events")
+// and the week's start: the director's events, the milestones (key events) and the calendar's, all posted through postEvent.
 //
-// When it runs: `startNextWeek` calls `drawEvents` right after the week number advances and before the board, the Inn and the
-// Market are made, so every effect (the board's foes and gold, the Inn and Market stock, the home work and needs when the week
-// resolves, Dread Fog at departure) sees the same events. All randomness is s.rng, drawn in a fixed order
-// (the bad roll, then the good roll, then a forced pick), so a seed and its commands replay the same weeks. Nothing is drawn
-// in weeks 1 and 2.
-//   weeks 1-2   nothing · week 3 a scripted good event · week 4 nothing · week 5 a scripted bad event
-//   week 6 on   two independent rolls: bad (skipped for P.events.calmWeeks after a hard week, and within the spacing of the
-//               last bad event), good; each deals an event with its perRollChance, picking a type among the weights and a
-//               "none" entry (noneWeight), then a target by fit. No three weeks without an event: the third forces a good one.
-// Scarier is rarer and later: the type weights, the week gates (minWeek) and the scariness curve are P.events's.
+// When it runs: `startNextWeek` (week/dealWeek) calls `drawEvents` right after the week number advances and before the board, the Inn and
+// the Market are made, so every condition (the board's foes and pay, the Market, the home work and needs when the week resolves, Dread
+// Fog at departure) sees the same events.
+// D-1126 (point 468, the forecast): the director draws ahead, P.events.leadWeeks weeks (the longest forecast), each drawn week on its own
+// dice stream (the seed and that week), so the draw is the same whenever it is made. Every bad event posts a Rumour as far ahead as its
+// forecast, and forecasts always come true: an event drawn happens on its week. Good surprises need no forecast and stay hidden.
+// The pacing (D-0406, kept): nothing in weeks 1 and 2 · week 3 a scripted good event · week 4 nothing · week 5 a scripted bad one ·
+// from week 6 two independent rolls a week: bad (skipped for P.events.calmWeeks after a hard week, as known when the week is drawn, and
+// within the spacing of the last bad event), good; each deals an event with its perRollChance, picking a type among the weights and a
+// "none" entry (noneWeight), then a target by fit. No three weeks without an event: the third forces a good one. Scarier is rarer and
+// later: the type weights, the week gates (minWeek) and the scariness curve are P.events's.
 
 import { P } from '../params';
-import { chance, pick, weighted } from '../rng';
+import { chance, float, int, pick, seedRng, weighted } from '../rng';
 import { NEED_BUILDING } from '../data';
-import type { GameEvent, GameState, Ticket } from '../types';
-import { buildingOutput, goodValue, joinBlock, manpowerFits, needServing, ownGoods } from '../base';
-import { drawKind, drawStarAtOdds, innLeans, newTicket, promiseLean, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
-import { difficultyOdds } from '../loot/table';
-import { hardOpen, mediumOpen, nightmareOpen } from '../quest/board';
-import { tally } from '../util';
+import { FACTION_OF_RACE } from '../data/factions';
+import type { GameEvent, GameState, PastEvent, Ticket } from '../types';
+import { goodValue, joinBlock, manpowerFits, needServing, ownGoods } from '../base';
+import { rungsPaid } from '../base/ladder';
+import { drawStarAtOdds, innLeans, newTicket, promiseLean, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
+import { freePens } from '../roster/captives';
+import { forgeOpen } from '../roster/forge';
+import { difficultyOdds, levelTier } from '../loot/table';
+import { hardOpen, mediumOpen, nightmareOpen, worldFromRungs } from '../quest/board';
+import { hash, tally } from '../util';
 import { giftItem, giveItem, itemLabel } from '../inventory';
-import { isHalt } from '../calendar';
-import { EVENTS, EVENT_BY_ID, KEY_EVENTS, type EventDef, type EventKey } from './data';
+import { addFavour } from '../factions';
+import { raceOf } from '../relations/kin';
+import { isHalt, yearOf, yearWeek } from '../calendar';
+import { memoryText } from '../chronicle';
+import { CALENDAR_EVENTS, EVENTS, EVENT_BY_ID, KEY_EVENTS, WINTER, type EventDef, type EventKey } from './data';
+import { effectText } from './read';
+import { postEvent, pruneLog } from './post';
 
 const staffed = (s: GameState, building: string): boolean => (s.base.output[building] ?? 0) > 0;
+const DIFFS = ['easy', 'medium', 'hard', 'nightmare'] as const;
+/** The board's hardest open difficulty, as an index of DIFFS (D-1101 point 3: an event's free ticket's star odds). */
+const hardest = (s: GameState): number => (nightmareOpen(s) ? 3 : hardOpen(s) ? 2 : mediumOpen(s) ? 1 : 0);
+/** D-1126 (point 478): the company's Prestige tier, the tier (P.quest.tierStart) of the world level its Prestige rungs reach. */
+export const prestigeTier = (s: GameState): number => levelTier(Math.max(1, worldFromRungs(rungsPaid(s))));
+const roomFree = (s: GameState): boolean => !joinBlock(s, 'merc') && manpowerFits(s, 'merc'); // D-0813, D-0839: a free room under the manpower limit
 
 /**
- * How well an event fits the base now, 0 (cannot happen) to 1. A bad event needs something to bend (a staffed building, a
- * built need, a Market, an Inn that recruits, someone hurt); a good one wants a use (an idle building is only a quarter as likely).
+ * How well an event fits the base now, 0 (cannot happen) to 1, for the week it is drawn for. A bad event needs something to bend (a
+ * built and staffed building, a built need, a Market, a squad to send); a good one wants a use (an idle building is only a quarter as
+ * likely); a gift its room, the Forge or a free cell; D-1126 (point 478): a production event only on a built building, a thrall need's
+ * only while thralls are held, a rarer ticket only at its Prestige tier.
  */
-export function fit(s: GameState, d: EventDef): number {
-  const e = d.effect, b = s.base.buildings;
-  switch (e.kind) {
+export function fit(s: GameState, d: EventDef, week = s.week): number {
+  const b = s.base.buildings, e = d.condition?.effect, g = d.give;
+  if (d.tier && prestigeTier(s) < d.tier) return 0;
+  if (d.thralls && !s.roster.thralls.length) return 0;
+  if (e) switch (e.kind) {
     // D-0426: in a halt week (winter) the calendar already stops a halt building's food: no output event lands on it (no double halt, no wasted Bumper Harvest)
-    case 'output': return !b[e.building] || (isHalt(s) && P.calendar.haltBuildings.includes(e.building)) ? 0 : staffed(s, e.building) ? 1 : e.dir > 0 ? 0.25 : 0;
+    case 'output': return !b[e.building] || (isHalt(s, week) && P.calendar.haltBuildings.includes(e.building)) ? 0 : staffed(s, e.building) ? 1 : e.pct > 0 ? 0.25 : 0;
     case 'drain': { const nb = NEED_BUILDING[e.need as keyof typeof NEED_BUILDING]; return nb && b[nb] && needServing(s, e.need) ? 1 : 0; }
     case 'free': { const nb = NEED_BUILDING[e.need as keyof typeof NEED_BUILDING]; return nb && b[nb] ? (needServing(s, e.need) ? 1 : 0.5) : 0; }
-    case 'freeRecruit': return !joinBlock(s, 'merc') && manpowerFits(s, 'merc') ? 1 : 0; // a free room under the manpower limit (D-0813; D-0839: the limit no longer blocks a hire, but a free recruit is still not dealt to a company it would put over)
-    case 'foulWeather': case 'bloodMoon': case 'dreadFog': return s.roster.mercs.length ? 1 : 0;
-    case 'washedRoad': return b.Market ? 1 : 0;
-    case 'merchant': return b.Market ? 0.5 : 1;
-    case 'caravan': return !joinBlock(s, 'merc') && manpowerFits(s, 'merc') ? 1 : 0.3; // as before D-0839 (joinBlock held the manpower limit then)
-    case 'quietRoad': return b.Inn && buildingOutput(s, 'Inn') > 0 ? 1 : 0;
+    case 'quest': return s.roster.mercs.length ? 1 : 0;
+    // D-1126 (D-0426's "no double halt", one rule): the Market is winter's answer for food, so it does not close in a halt week
+    case 'marketClosed': return b.Market && !isHalt(s, week) ? 1 : 0;
     default: return 1;
   }
+  if (g?.kind === 'ticket') return g.ticket === 'recruit' ? (roomFree(s) ? 1 : 0) : g.ticket === 'material' ? (forgeOpen(s) ? 1 : 0) : freePens(s) > 0 ? 1 : 0;
+  if (g?.kind === 'refugees') return roomFree(s) ? 1 : 0;
+  return 1;
 }
 
+/** The director's events that happened and those drawn ahead (its spacing, cooldowns and target rule read both). */
+const history = (s: GameState): PastEvent[] => [...(s.events?.past ?? []), ...(s.events?.ahead ?? [])];
+
 /**
- * Deal one event of a pool, or null. Types are weighed first (P.events.weights; a bad type's weight also by the scariness
- * curve; a type before its week gate or with no target left is out), with a "none" entry when `withNone`; then a target among
- * the type's events by fit, cut by the cooldown. `taken`: targets already hit this week.
+ * Deal one event of a pool for `week`, or null. Types are weighed first (P.events.weights; a bad type's weight also by the scariness
+ * curve; a type before its week gate or with no target left is out), with a "none" entry when `withNone`; then a target among the
+ * type's events by fit, cut by the cooldown. `taken`: targets already hit that week. D-1126: a bad event is drawn only as far ahead as
+ * its forecast reaches (`lead`, the weeks from now), so its rumour always comes in time.
  */
-export function pickEvent(s: GameState, good: boolean, taken: ReadonlySet<string>, withNone: boolean): EventDef | null {
-  const E = P.events, pool = good ? 'good' : 'bad', past = s.events.past;
-  const cands = EVENTS.filter(d => d.good === good && s.week >= (E.minWeek[pool][d.key] ?? 0) && !taken.has(d.target)
-    && !past.some(p => p.target === d.target && s.week - p.week < E.targetRepeatWeeks))
-    .map(d => ({ d, w: fit(s, d) * (past.some(p => p.id === d.id && s.week - p.week < E.cooldownWeeks) ? E.cooldownCut : 1) }))
+export function pickEvent(s: GameState, good: boolean, taken: ReadonlySet<string>, withNone: boolean, week = s.week, lead = P.events.leadWeeks): EventDef | null {
+  const E = P.events, pool = good ? 'good' : 'bad', past = history(s);
+  const cands = EVENTS.filter(d => d.good === good && week >= (E.minWeek[pool][d.key] ?? 0) && d.forecast <= lead && !taken.has(d.target)
+    && !past.some(p => p.target === d.target && p.week <= week && week - p.week < E.targetRepeatWeeks))
+    .map(d => ({ d, w: fit(s, d, week) * (past.some(p => p.id === d.id && p.week <= week && week - p.week < E.cooldownWeeks) ? E.cooldownCut : 1) }))
     .filter(x => x.w > 0);
   const keys = [...new Set(cands.map(x => x.d.key))];
   const typeW = (k: EventKey | 'none'): number => (k === 'none' ? E.noneWeight : (E.weights[pool][k] ?? 0) * (good ? 1 : (E.scarinessWeightCurve[E.scariness[k] ?? 0] ?? 1)));
@@ -73,15 +98,37 @@ export function isHardWeek(s: GameState): boolean {
   return !!run && (run.result === 'wipe' || run.result === 'failed' || Object.keys(run.injuries).length > 0) || s.gold < 0;
 }
 
+/** Draw one week ahead (`wk`) on that week's own stream: the pacing above, against the events already drawn and happened. */
+function drawWeek(s: GameState, wk: number, taken: Set<string>): void {
+  const E = P.events, main = s.rng, ahead = (s.events.ahead ??= []), lead = wk - s.week;
+  s.rng = seedRng(hash(`${s.seed}:director:${wk}`));
+  for (const p of ahead) if (p.week === wk) taken.add(p.target);
+  const picks: EventDef[] = [];
+  const add = (d: EventDef | null): void => { if (d) { picks.push(d); taken.add(d.target); } };
+  if (wk === E.firstGoodWeek) add(pickEvent(s, true, taken, false, wk, lead));
+  else if (wk === E.firstBadWeek) add(pickEvent(s, false, taken, false, wk, lead));
+  else if (wk >= E.rollsFrom) {
+    const hist = history(s).filter(p => p.week < wk);
+    const lastOf = (good?: boolean): number => hist.filter(p => good === undefined || p.good === good).reduce((a, p) => Math.max(a, p.week), 0);
+    const calm = s.history.slice(-E.calmWeeks).some(h => h.hard);
+    if (!calm && wk - lastOf(false) >= E.spacing.badGapWeeks && chance(s.rng, E.perRollChance.bad)) add(pickEvent(s, false, taken, true, wk, lead));
+    if (chance(s.rng, E.perRollChance.good)) add(pickEvent(s, true, taken, true, wk, lead));
+    if (!picks.length && wk - lastOf() >= E.spacing.maxQuietWeeks) add(pickEvent(s, true, taken, false, wk, lead));
+  }
+  for (const d of picks) ahead.push({ week: wk, id: d.id, target: d.target, good: d.good });
+  s.rng = main;
+}
+
 const median = (xs: number[]): number => { const a = xs.slice().sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)]! : 1; };
 
 /**
- * The one-shot events act when dealt; the others are read by the other systems all week (events/read.ts). Returns the note
- * shown with the event. Every Unknown an event gives free goes through `free`, so a rare one (rareTicket: D-0442 item 5) lands
- * in `finds` and gets its find moment after the event's line (D-0426 item 4).
+ * What an event gives, when it happens (the conditions are read off it all its weeks, events/read.ts). Returns the note shown with the
+ * event. Every Unknown an event gives free goes through `free`, so a rare one (rareTicket: D-0442 item 5) lands in `finds` and gets its
+ * find moment after the event's line (D-0426 item 4).
  */
 export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | undefined {
-  const E = P.events, e = d.effect;
+  const E = P.events, g = d.give;
+  if (!g) return undefined;
   const free = (t: Ticket): string => {
     s.roster.tickets.push(t);
     prepareUnit(s, t); // D-0721 part 3: the recruit rolled now, its AI calls asked
@@ -89,66 +136,109 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
     if (rareTicket(t)) finds.push(t);
     return ticketShown(t);
   };
-  // D-1101 point 3 (the designer: "i just got a ticket with guaranteed 4.5 star on intimidation from an event, that seems too OP for starting out
-  // (im still in T1)"; "quick and dirty since itll be redone later"): an event's free Unknown draws its star at the rarity odds of the
-  // hardest quest the board deals now (easy in T1: Common or Uncommon; medium, hard, nightmare as the War Room opens them), the loot's
-  // own odds by difficulty, no longer the Inn's (D-1095, D-1099 point 5), which have no cap by tier.
-  const odds = difficultyOdds(nightmareOpen(s) ? 'nightmare' : hardOpen(s) ? 'hard' : mediumOpen(s) ? 'medium' : 'easy');
-  const freeKindTicket = (s0: typeof s) => { const k = drawKind(s0), star = drawStarAtOdds(s0, k === 'captive' ? 'captive' : 'recruit', odds); return newTicket(s0, k, star, median(s0.roster.mercs.map(m => m.level)), 'market', k !== 'material' && star >= 1.5 ? [promiseLean(s0.rng, star)] : [], k === 'material'); };
-  const eventRecruit = (): Ticket => { const star = drawStarAtOdds(s, 'recruit', odds); return newTicket(s, 'recruit', star, 1, 'inn', [...(star >= 1.5 ? [promiseLean(s.rng, star)] : []), ...innLeans(s)], false); };
-  const give = (n: number): string[] => Array.from({ length: n }, () => free(eventRecruit()));
-  switch (e.kind) {
-    case 'freeRecruit': { const n = d.times ?? 1, got = give(n); return n === 1 ? `Free recruit: ${got[0]} (see Unknowns).` : `${n} free recruits: ${got.join('; ')} (see Unknowns).`; }
-    case 'caravan': return `${E.caravanTickets} recruit Stranger${E.caravanTickets === 1 ? '' : 's'} on top of the Inn's: ${give(E.caravanTickets).join('; ')} (see Unknowns).`;
-    case 'freeUnknown': return `Free Unknown: ${free(freeKindTicket(s))} (see Unknowns).`;
-    case 'freeItem': { const it = giftItem(s); giveItem(s, it); return `Free consumable: ${itemLabel(it)} (see the Inventory).`; } // D-0970
-    case 'freeGoods': {
-      const own = [...ownGoods(s)], g = own.length ? pick(s.rng, own) : 'wood', qty = Math.max(1, Math.round(E.freeGoodsWp / Math.max(0.5, goodValue(g))));
-      s.stock[g] = (s.stock[g] ?? 0) + qty;
-      return `${qty} ${g} added to the stock.`;
+  // D-1101 point 3: an event's free Unknown draws its star at the rarity odds of the hardest quest the board deals now (easy in T1); D-1126
+  // (point 478): a rarer version that many difficulties higher, up to the nightmare's
+  const oddsAt = (step: number): number[] => difficultyOdds(DIFFS[Math.min(DIFFS.length - 1, hardest(s) + step)]!);
+  const recruit = (odds: number[]): Ticket => { const star = drawStarAtOdds(s, 'recruit', odds); return newTicket(s, 'recruit', star, 1, 'inn', [...(star >= 1.5 ? [promiseLean(s.rng, star)] : []), ...innLeans(s)], false); };
+  const other = (kind: 'material' | 'captive', odds: number[]): Ticket => {
+    const star = drawStarAtOdds(s, kind === 'captive' ? 'captive' : 'recruit', odds);
+    return newTicket(s, kind, star, median(s.roster.mercs.map(m => m.level)), 'market', kind !== 'material' && star >= 1.5 ? [promiseLean(s.rng, star)] : [], kind === 'material');
+  };
+  const recruits = (n: number, odds: number[]): string => { const got = Array.from({ length: n }, () => free(recruit(odds))); return n === 1 ? `Free recruit: ${got[0]} (see Unknowns).` : `${n} free recruits: ${got.join('; ')} (see Unknowns).`; };
+  switch (g.kind) {
+    case 'ticket': {
+      const odds = oddsAt(g.step);
+      if (g.ticket === 'recruit') return recruits(1, odds);
+      return `Free ${g.ticket === 'material' ? 'Material' : 'captive'} Unknown: ${free(other(g.ticket, odds))} (see Unknowns).`;
     }
-    default: return undefined;
+    case 'recruits': return recruits(g.n, oddsAt(0)); // D-0603: the Inn's opening gives two
+    case 'refugees': return recruits(int(s.rng, E.refugees[0]!, E.refugees[1]!), difficultyOdds('easy')); // "low-star": the easy quests' odds
+    case 'item': { const it = giftItem(s); giveItem(s, it); return `Free consumable: ${itemLabel(it)} (see the Inventory).`; } // D-0970
+    case 'goods': {
+      // point 478: worth about one or two mercs' WP a week (rolled), a merc's WP at the world level its Prestige rungs reach (it grows with Prestige)
+      const own = [...ownGoods(s)], good = own.length ? pick(s.rng, own) : 'wood';
+      const share = E.windfallMercs[0]! + (E.windfallMercs[1]! - E.windfallMercs[0]!) * float(s.rng);
+      const level = Math.max(1, worldFromRungs(rungsPaid(s))), wp = share * (P.base.wpBase + P.quest.wpPerLevel * (level - 1));
+      const qty = Math.max(1, Math.round(wp / Math.max(0.5, goodValue(good))));
+      s.stock[good] = (s.stock[good] ?? 0) + qty;
+      return `${qty} ${good} added to the stock.`;
+    }
+    case 'favour': {
+      // point 478: +10 favour with the faction of the race most of the mercs are (a random one on a tie)
+      const n = new Map<string, number>();
+      for (const m of s.roster.mercs) { const r = raceOf(m); if (FACTION_OF_RACE[r as keyof typeof FACTION_OF_RACE]) n.set(r, (n.get(r) ?? 0) + 1); }
+      const top = Math.max(0, ...n.values()), races = [...n.keys()].filter(r => n.get(r) === top).sort();
+      if (!races.length) return undefined;
+      const f = FACTION_OF_RACE[pick(s.rng, races) as keyof typeof FACTION_OF_RACE]!;
+      return addFavour(s, f.id, E.embassyFavour, d.title) ?? undefined;
+    }
   }
 }
 
+/** One event happens now (a director's or a milestone's): what it gives, this week's `active`, and its post (a headline). */
+function happen(s: GameState, d: EventDef, poster: 'director' | 'milestone', ev: GameEvent[]): void {
+  const found: Ticket[] = [], note = dealNow(s, d, found);
+  s.events.active.push({ id: d.id, week: s.week, ...(note ? { note } : {}) });
+  const c = d.condition;
+  postEvent(s, { id: d.id, poster, class: d.class, star: d.star, title: d.title, line: d.flavor, good: d.good, start: true,
+    ...(c ? { conds: [c.id] } : {}), ...(note ? { gave: note } : {}) }, ev);
+  for (const t of found) pushFind(ev, 'drop', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}; see Unknowns).`);
+}
+
+/** D-1126 (point 478): a bad event's Rumour, news only, posted as far ahead as its forecast: "word is, next week: Shaft Collapse". */
+function rumour(s: GameState, d: EventDef, week: number, ev: GameEvent[]): void {
+  const n = week - s.week, c = d.condition, when = n === 1 ? 'next week' : `in ${n} weeks (week ${week})`;
+  postEvent(s, { id: 'rumour', poster: 'director', class: 'news', star: 1, title: 'Rumour', good: false, start: true, memory: false, about: { event: d.id, week },
+    line: `Word is, ${when}: ${d.title}${c ? ` (${effectText(c.effect)}, ${c.weeks === 1 ? '1 week' : `${c.weeks} weeks`})` : ''}.` }, ev);
+}
+
 /**
- * Deal this week's events (see the file header). Replaces `s.events.active`; the one-shot gifts are given now. Called by
- * week's `startNextWeek` after the week number advances, before the board is made.
+ * D-1126 (point 478): the calendar's events, on its own clock: Winter Comes (the winter condition, read off the calendar), Spring Returns,
+ * The New Year (its first paper leads with the year just ended in review: its rarest memories).
+ */
+function calendarWeek(s: GameState, ev: GameEvent[]): void {
+  const w = s.week, C = CALENDAR_EVENTS;
+  if (w > 1 && yearWeek(s, w) === 1) {
+    const y = yearOf(s, w) - 1, mem = (s.chronicle ?? []).filter(e => yearOf(s, e.week) === y && e.kind !== 'event');
+    const top = [...mem].sort((a, b) => b.rarity - a.rarity || a.week - b.week).slice(0, P.events.reviewLines);
+    postEvent(s, { id: C.newYear.id, poster: 'calendar', class: C.newYear.class, star: C.newYear.star, title: C.newYear.title, start: true,
+      line: `Year ${y + 1} begins. Year ${y} in review: ${top.length ? `${top.length} moments to remember` : 'a quiet year'}.`, review: top.map(e => memoryText(s, e)) }, ev);
+  }
+  if (isHalt(s, w) && !isHalt(s, w - 1)) postEvent(s, { id: C.winter.id, poster: 'calendar', class: C.winter.class, star: C.winter.star, title: C.winter.title, line: C.winter.flavor, good: false, start: true, conds: [WINTER.id] }, ev);
+  if (w > 1 && !isHalt(s, w) && isHalt(s, w - 1)) postEvent(s, { id: C.spring.id, poster: 'calendar', class: C.spring.class, star: C.spring.star, title: C.spring.title, line: C.spring.flavor, good: true, start: true }, ev);
+}
+
+/**
+ * The week's start (see the file header): draws the weeks ahead, posts the rumours due, then the director's events of this week, the
+ * milestones due (the building first stood last week or before, not yet fired) and the calendar's. Replaces `s.events.active`. Called
+ * by week's `startNextWeek` after the week number advances, before the board is made.
  */
 export function drawEvents(s: GameState, ev: GameEvent[]): void {
-  const E = P.events, w = s.week;
-  s.events ??= { active: [], past: [] };
-  s.events.past = s.events.past.filter(p => w - p.week < E.keepWeeks);
-  s.events.active = [];
-  // D-0603: the key events due this week (the milestone reached last week or before, not yet fired): their targets are taken first
-  const done = (s.events.keysDone ??= []), keys = KEY_EVENTS.filter(k => !done.includes(k.id) && !!s.base.buildings[k.milestone.built]);
-  const picks: EventDef[] = [], taken = new Set<string>(keys.map(k => k.target));
-  const add = (d: EventDef | null): void => { if (d) { picks.push(d); taken.add(d.target); } };
-  if (w === E.firstGoodWeek) add(pickEvent(s, true, taken, false));
-  else if (w === E.firstBadWeek) add(pickEvent(s, false, taken, false));
-  else if (w >= E.rollsFrom) {
-    const lastOf = (good?: boolean): number => s.events.past.filter(p => good === undefined || p.good === good).reduce((a, p) => Math.max(a, p.week), 0);
-    const calm = s.history.slice(-E.calmWeeks).some(h => h.hard);
-    if (!calm && w - lastOf(false) >= E.spacing.badGapWeeks && chance(s.rng, E.perRollChance.bad)) add(pickEvent(s, false, taken, true));
-    if (chance(s.rng, E.perRollChance.good)) add(pickEvent(s, true, taken, true));
-    if (!picks.length && w - lastOf() >= E.spacing.maxQuietWeeks) add(pickEvent(s, true, taken, false));
+  const E = P.events, w = s.week, st = (s.events ??= { active: [], past: [] });
+  st.past = st.past.filter(p => w - p.week < E.keepWeeks);
+  if (st.conds) st.conds = st.conds.filter(c => c.to >= w);
+  pruneLog(s);
+  st.active = [];
+  const done = (st.keysDone ??= []), keys = KEY_EVENTS.filter(k => !done.includes(k.id) && !!s.base.buildings[k.milestone.built]);
+  // D-0603: the milestones due this week take their targets first; D-1126: the director draws up to P.events.leadWeeks ahead
+  const from = Math.max((st.drawn ?? 0) + 1, w);
+  for (let wk = from; wk <= w + E.leadWeeks; wk++) drawWeek(s, wk, wk === w ? new Set(keys.map(k => k.target)) : new Set());
+  st.drawn = Math.max(st.drawn ?? 0, w + E.leadWeeks);
+  const ahead = st.ahead ?? [];
+  for (const p of ahead) { const d = EVENT_BY_ID[p.id]; if (d && d.forecast > 0 && p.week - d.forecast === w) rumour(s, d, p.week, ev); }
+  const now = ahead.filter(p => p.week === w);
+  st.ahead = ahead.filter(p => p.week > w);
+  const keyTargets = new Set(keys.map(k => k.target));
+  for (const p of now) {
+    const d = EVENT_BY_ID[p.id];
+    if (!d || (d.good && keyTargets.has(d.target))) continue; // a hidden good one gives way to a milestone on its target (one event a target a week)
+    happen(s, d, 'director', ev);
+    st.past.push(p);
   }
-  for (const d of picks) {
-    const found: Ticket[] = [], note = dealNow(s, d, found);
-    s.events.active.push({ id: d.id, week: w, ...(note ? { note } : {}) });
-    s.events.past.push({ week: w, id: d.id, target: d.target, good: d.good });
-    ev.push({ t: 'event', event: d.id, text: `${d.good ? 'Good' : 'Bad'} news, ${d.title}: ${d.flavor}${note ? ` ${note}` : ''}` });
-    for (const t of found) pushFind(ev, 'drop', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}; see Unknowns).`);
-  }
-  // D-0603: each due key event, on top of the draw: in force this week like a dealt one (banner, report, text UI), remembered as done;
-  // not in `past` (the draw's spacing and cooldowns count only its own events)
-  for (const d of keys) {
-    const found: Ticket[] = [], note = dealNow(s, d, found);
-    s.events.active.push({ id: d.id, week: w, ...(note ? { note } : {}) });
-    done.push(d.id);
-    ev.push({ t: 'event', event: d.id, text: `Good news, ${d.title}: ${d.flavor}${note ? ` ${note}` : ''}` });
-    for (const t of found) pushFind(ev, 'drop', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}; see Unknowns).`);
-  }
+  // D-0603: each due milestone, on top of the draw: in force this week like a dealt one, remembered as done; not in `past` (the
+  // draw's spacing and cooldowns count only its own events)
+  for (const d of keys) { happen(s, d, 'milestone', ev); done.push(d.id); }
+  calendarWeek(s, ev);
 }
 
 export { EVENT_BY_ID };

@@ -14,7 +14,7 @@ import { power, restOfRun } from '../fight';
 import { buyWare, dealtStar, downText, captiveMarketTicket, lookFor, isLocked, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, restockMarket, sellables, sellThing, wareOffer } from '../roster';
 import { CAPTIVE_MARKET, awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
-import { eventMarket, merchantStall, quietRoad } from '../events/read';
+import { marketClosed } from '../events/read';
 import { isLoaned } from '../contracts/read';
 import { TARGET_KINDS, checkStakeText, makeBoard, questGold, rewardText, targetingOpen } from './board';
 import { advanceRun, checkChance, checker, goldMult, nodeWords } from './run';
@@ -209,7 +209,7 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
   s.quest.board = makeBoard(s, last); // quests.md Open details: unpicked quests vanish; the board rerolls every week (an unsent standing nightmare stays)
   ev.push({ t: 'board', text: `Week ${s.week}: ${s.quest.board.length} quests on the board.` });
   // D-1095: a staffed Inn (output last week) gives a recruit ticket; its Effectiveness raises the ticket's rarity (D-1099 point 5), never the count
-  if (buildingOutput(s, 'Inn') > 0 && !quietRoad(s)) { // D-0406: Quiet Road, nobody comes
+  if (buildingOutput(s, 'Inn') > 0) {
     for (let i = 0; i < P.quest.innRecruits; i++) {
       const t = innTicket(s), seek = innSeek(s); // D-0939: the notices' leans on every recruit, free
       s.roster.tickets.push(t);
@@ -228,7 +228,7 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
     ev.push({ t: 'info', text: `The ${CAPTIVE_MARKET}${seek ? ` (looking for ${seek})` : ''}: ${ticketShown(ct)}.` });
   }
   // D-0320: the Market restocks weekly once built (quests.md Open details: no stall before the Market stands)
-  // D-0406: Washed-Out Road halves the stall; the Travelling Merchant sets one up even with no Market, open to all
-  s.quest.market = s.base.buildings.Market || merchantStall(s) ? eventMarket(s, restockMarket(s)) : [];
+  // D-1126 (point 478, was Washed-Out Road): Market Closed, no stall this week
+  s.quest.market = s.base.buildings.Market && !marketClosed(s) ? restockMarket(s) : [];
   if (s.quest.market.length) ev.push({ t: 'market', text: `The Market restocks: ${s.quest.market.length} wares.` });
 }

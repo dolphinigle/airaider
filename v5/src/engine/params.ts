@@ -120,7 +120,8 @@ export const P = {
     minShare: 0.2,           // D-0857 point 4: under this share the Captive place refuses the captive ("too strong for this worker: needs work N")
   },
 
-  // ------------------------------------------------------------ weekly events (D-0406, design/events.md; every number a placeholder for the balancer)
+  // ------------------------------------------------------------ weekly events (D-0406, design/events.md; D-1126, docs/design/events.artifact.html and its
+  // Event list tab, D-1103 points 467-497; every number a placeholder for the final paper balance pass unless it names its point)
   events: {
     firstGoodWeek: 3,        // D-0406: nothing in weeks 1 and 2; a scripted good event in week 3
     firstBadWeek: 5,         // D-0406: a scripted bad event in week 5 (week 4 is quiet)
@@ -128,32 +129,49 @@ export const P = {
     perRollChance: { bad: 0.3, good: 0.45 }, // D-0406: a roll deals an event with this chance (the balancer's density knob)
     noneWeight: 2,           // D-0406: the roll's "none" entry against the type weights below (more none: fewer events)
     spacing: { badGapWeeks: 2, maxQuietWeeks: 3 }, // D-0406: at least 2 weeks between bad events; no 3 empty weeks in a row (a good one is forced)
-    calmWeeks: 1,            // D-0406: the bad slot is skipped this many weeks after a hard week (a lost quest, an injury, a death, debt)
+    calmWeeks: 1,            // D-0406: the bad slot is skipped this many weeks after a hard week (a lost quest, an injury, a death, debt); D-1126: read when the week is drawn
     cooldownWeeks: 8,        // D-0406: an event dealt within this many weeks has its weight cut ...
     cooldownCut: 0.1,        //   ... to this factor
     targetRepeatWeeks: 4,    // D-0406: no event on the same target (a building, a need, the quest, the Market ...) within this many weeks
-    keepWeeks: 12,           // sketch: how many weeks of past events the state keeps
-    // D-0406 weights per type (scarier is rarer): the roll picks a type by these, then a target by fit
+    keepWeeks: 12,           // sketch: how many weeks of past events the state keeps (the director's and the posted ones)
+    // D-1126 (point 468: the forecast): the director draws this many weeks ahead, the longest forecast (the 4½★ catastrophes' 2), so every
+    // rumour can be posted as far ahead as its event's forecast and always comes true
+    leadWeeks: 2,
+    forecast: { bad: 1, disaster: 2 }, // D-1103 point 478: a bad event's rumour 1 week ahead, a 4½★ catastrophe's 2
+    paperWeeks: 6,           // D-1103 point 468: the paper's "Coming up" covers the next 6 weeks
+    // D-0406 weights per type (scarier is rarer): the roll picks a type by these, then a target by fit. D-1126 (point 478): Foul Weather's
+    // 3 goes to the regional dangers and the Quest Boon's 3 to the regional boons; the free Unknown's 1.5 joins the free recruit's 2 as the
+    // three free tickets' 3.5 (recruit, Material, captive, picked by fit); the Merchant's and Caravan's Market-good 4 is cut with them,
+    // Refugees taking the Caravan's half (2). The new shapes go one step scarier each at the strong step's 3/8 (8 -> 3): -100% 3 x 3/8,
+    // the 4½★ catastrophe a step more; the good +100% and the rarer tickets one step under their plain ones ("occasional good ones")
     weights: {
-      bad: { outputMild: 8, needDrain: 6, marketBad: 4, outputStrong: 3, foulWeather: 3, bloodMoon: 1.5, dreadFog: 1 },
-      good: { outputMild: 8, needFree: 6, marketGood: 4, outputStrong: 3, questBoon: 3, freeGoods: 3, freeRecruit: 2, freeUnknown: 1.5 },
-    } as Record<'bad' | 'good', Record<string, number>>,
-    minWeek: { bad: { outputStrong: 10, bloodMoon: 15, dreadFog: 20 }, good: { outputStrong: 10 } } as Record<'bad' | 'good', Record<string, number>>, // D-0406: heavier events come later (default: from the first deal)
-    scariness: { outputMild: 0, needDrain: 0, marketBad: 0, outputStrong: 1, foulWeather: 1, bloodMoon: 2, dreadFog: 2 } as Record<string, number>, // sketch: a bad type's scariness tier
-    scarinessWeightCurve: [1, 1, 1], // sketch: a bad type's weight factor by scariness tier (the balancer's "how scary" knob)
-    // magnitudes (D-0406 families)
+      bad: { outputMild: 8, needDrain: 6, marketBad: 4, outputStrong: 3, regionBad: 3, bloodMoon: 1.5, dreadFog: 1, outputHuge: 1.125, outputDisaster: 0.42 },
+      good: { outputMild: 8, needFree: 6, outputStrong: 3, regionBoon: 3, freeGoods: 3, freeTicket: 3.5, refugees: 2, freeTicketRare: 1.3, freeTicketTop: 0.49, outputHuge: 0.42 },
+    } as Record<'bad' | 'good', Record<string, number>>, // D-1126: Claude's placeholders, no formula (the 3/8 step is the existing mild-to-strong ratio)
+    // D-0406: heavier events come later (default: from the first deal); D-1126: -100% from week 15 and the 4½★ catastrophe from 20, Blood
+    // Moon's and Dread Fog's gates (Claude's placeholders: the existing gates' 10 / 15 / 20 steps)
+    minWeek: { bad: { outputStrong: 10, bloodMoon: 15, dreadFog: 20, outputHuge: 15, outputDisaster: 20 }, good: { outputStrong: 10, outputHuge: 15 } } as Record<'bad' | 'good', Record<string, number>>,
+    scariness: { outputMild: 0, needDrain: 0, marketBad: 0, regionBad: 0, outputStrong: 1, bloodMoon: 2, dreadFog: 2, outputHuge: 2, outputDisaster: 3 } as Record<string, number>, // sketch: a bad type's scariness tier
+    scarinessWeightCurve: [1, 1, 1, 1], // sketch: a bad type's weight factor by scariness tier (the balancer's "how scary" knob)
+    // magnitudes (D-0406 families; D-1103 point 478)
     mild: 0.1,               // Output down/up, mild: ±10% of the building's goods
     strong: 0.5,             // Output down/up, strong: ±50%
+    huge: 1,                 // D-1103 point 478: −100% and +100% (3★); the 4½★ catastrophe −100% ...
+    disasterWeeks: 4,        //   ... for 4 weeks (point 478)
     drainMult: 2,            // Need Drain: the need's baskets draw ×2
-    foulWeather: 0.25,       // Quest Danger: foes +25%
-    bloodMoon: 0.4,          // foes +40% ...
-    bloodMoonExtraFoes: 1,   // ... and this many extra foes a fight (each as strong as the others)
-    dreadFogHp: 0.5,         // the squad starts a quest at this share of its HP
-    omensGold: 0.25,         // Quest Boon: quest gold +25%
-    heroFoes: -0.15,         // Hero's Welcome: foes -15%
-    washedRoadKeep: 0.5,     // Washed-Out Road: the Market keeps this share of its stock (every other ware), no premium tickets
-    caravanTickets: 1,       // Mercenary Caravan: recruit Strangers (Inn odds) on top of the Inn's
-    freeGoodsWp: 8,          // Windfall Cart: the bundle's worth in WP (a base good, as the Market's own-goods ware)
+    bloodMoon: 0.4,          // Blood Moon: foes +40%, rewards +40% (point 478: its extra foe cut; a danger that strengthens foes raises the rewards by the same share)
+    dreadFogHp: 0.5,         // Dread Fog: the squad starts a quest at this share of its HP ...
+    dreadFogRewards: 0.3,    //   ... rewards +30% (the Event list, point 478)
+    regionFoes: 0.25,        // D-1126 (the Event list): a regional danger, foes +25%, rewards +25% on its region's quests (Foul Weather's 25%)
+    regionGold: 0.25,        // D-1126 (the Event list): a regional boon, gold +25% on its region's quests (Favourable Omens' 25%)
+    windfallMercs: [1, 2],   // D-1103 point 478: the Windfall Cart's goods are worth "about one or two mercs' WP a week" (a merc's WP at the world level, quest/board questWp), rolled
+    refugees: [2, 3],        // D-1126 (the Event list): Refugees bring 2 or 3 free recruits, at the easy quests' star odds ("low-star")
+    // D-1103 point 478: the rarer free tickets: their star at the odds of this many difficulties above the board's hardest open one (the
+    // plain ticket's, D-1101 point 3), from this Prestige tier (P.quest.tierStart of the world level from the rungs: "mid" and "high" Prestige)
+    ticketSteps: { rare: 1, top: 2 }, // D-1126: Claude's placeholder, no formula
+    ticketTier: { rare: 2, top: 3 },  // D-1126: Claude's placeholder, no formula
+    embassyFavour: 10,       // D-1103 point 478: The Embassy Opens gives +10 favour with the faction of the race most of the mercs are
+    reviewLines: 5,          // D-1126 (point 469): "Year N in review", the year's rarest memories on the new year's front page, this many (display only, Claude's)
   },
 
   // ------------------------------------------------------------ the week (loop.md)

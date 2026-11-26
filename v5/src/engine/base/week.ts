@@ -403,7 +403,7 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
     for (const need of u.thrall ? DREADS : NEEDS) {
       const nb = s.base.buildings[NEED_BUILDING[need]];
       // D-0406 Need Met Free: the built need is met this week with every owned item ON and nothing drawn from the stock
-      const free = !u.thrall && needFree(s, need) && !!nb && nb.eff > 0;
+      const free = needFree(s, need) && !!nb && nb.eff > 0; // D-1126 (point 478): the thralls' three needs have their met-free events too (their keys are their own)
       const served = free || serving(s, need);
       if (!served && !u.thrall && !isBasic(need)) continue; // D-0903: a thrall's dreads draw their tier-1 basics as a ration too
       const items: Basket['items'] = [];

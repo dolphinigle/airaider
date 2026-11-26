@@ -7,7 +7,7 @@
 
 import { useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, Ticket, Ware } from '../../engine/types';
-import { P, TYPE_GLYPH, choices, isHalt, marketMult, merchantStall, projectDims, slotName, ticketNo, unitStar, unplacePreview, starColor } from '../../engine/index';
+import { P, TYPE_GLYPH, choices, isHalt, marketClosed, marketMult, projectDims, slotName, ticketNo, unitStar, unplacePreview, starColor } from '../../engine/index';
 import { wareOffer } from '../../engine/roster';
 import { KIND_ICON, buildingImg, cap, findChoice, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -183,7 +183,7 @@ export function Market({ s, cs, send, act }: ScreenProps) {
       <div className="mk-head">
         <span className="mk-hl">
           {isHalt(s) && <span data-testid="market-winter"><Chip icon="❄️" text={`🍞 ×${num(P.calendar.winterFoodMult)}`} tone="warn" tip={['Winter', `food costs ×${num(P.calendar.winterFoodMult)} this week`, 'no food is gathered']} /></span>}
-          {merchantStall(s) && <Chip icon="🧳" text="Merchant" tip={['Travelling Merchant', 'a stall stands this week, Market or not']} />}
+          {marketClosed(s) && <Chip icon="🚫" text="Closed" tone="bad" tip={['Market Closed', 'a condition this week: no goods to buy; selling still works']} />}
           {(b || s.quest.market.length > 0) && <Chip icon="↻" tip={['Restock', 'new wares when the week turns']} />}
         </span>
         <Fan s={s} cs={cs} send={send} act={act} />

@@ -5,7 +5,7 @@
 
 import { Fragment, useEffect, useRef, useState, type Dispatch, type ReactNode, type SetStateAction } from 'react';
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_GLYPH, choices, findView, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
+import { NEED_GLYPH, choices, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { SoundControl } from './sound';
@@ -80,14 +80,15 @@ const SEASON_ICON: Record<string, string> = { Spring: '🌱', Summer: '☀️', 
 
 /** The calendar medallion: the week number and the season's glyph, the year's weeks as pips (the coming winter's in blue while the
  * forecast names it); the label and the forecast sentence in the tip. */
-function Calendar({ week, c }: { week: number; c: CalendarView }) {
+function Calendar({ week, c, threat }: { week: number; c: CalendarView; threat: string | null }) {
   const n = c.next;
   // a year pip is a winter week when its game week (or the same week next year) falls in the halt now or the next one
   const winter = (i: number): boolean => !!n && [week + i - c.weekInYear, week + i - c.weekInYear + c.yearWeeks].some(w => w >= n.from && w <= n.to);
   let first = true;
   return (
-    <div className={`tb-cal${c.forecast ? ' near' : ''}${c.halt ? ' now' : ''}`} data-testid="calendar" tabIndex={0} {...tip([`Week ${week}`, c.label, c.forecast])}>
+    <div className={`tb-cal${c.forecast || threat ? ' near' : ''}${c.halt ? ' now' : ''}`} data-testid="calendar" tabIndex={0} {...tip([`Week ${week} · ${c.short}`, c.label, threat ? `Next threat: ${threat}` : null, c.forecast])}>
       <span className="tb-med"><b>{week}</b><span className="tb-sea" aria-hidden="true" data-glyph={SEASON_ICON[c.season] ?? (c.halt ? '❄️' : '🌱')} /></span>
+      <span className="tb-date">{c.short}{threat ? <span className="tb-threat"> · ⚠ {threat}</span> : null}</span>
       <span className="tb-pips" aria-hidden="true">
         {Array.from({ length: c.yearWeeks }, (_, k) => {
           const i = k + 1, w = winter(i), flag = w && first;
@@ -199,7 +200,7 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, o
   const close = (): void => setMenu(false);
   return (
     <header className="gamebar on-dark" ref={bar} data-testid="topbar">
-      <Calendar week={b.week} c={b.calendar} />
+      <Calendar week={b.week} c={b.calendar} threat={nextThreat(s)} />{/* D-1126 (point 469): the date and the next threat */}
       <Chip icon="🪙" n={b.gold} tone="gold" short={b.gold < 0} tip={['Gold', b.gold < 0 ? 'In debt: wages were paid into debt' : null]} />
       <PrestigeBlock pb={pb} live={live} onPrestige={onPrestige} />
       <MoraleBlock s={s} live={live} mean={b.morale} levelCap={b.levelCap} lv={lv} onMorale={onMorale} />

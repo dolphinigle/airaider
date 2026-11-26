@@ -17,6 +17,7 @@ import { allUnits, hash } from '../util';
 import { chance, int, seedRng, weighted, type RngState } from '../rng';
 import { PERSONALITY_PAIRS } from '../data/content';
 import { memoryText, personName, remember } from '../chronicle';
+import { postEvent } from '../events/post';
 import { starTier } from '../inventory';
 import { giveMoodlet, dropMoodlet, pruneMoodlets } from './moodlets';
 import { familyOf, genderOf, joinKin, kinName, kinOffset, kinTie, kinWord, raceOf, rel } from './kin';
@@ -134,6 +135,8 @@ export function postRelationshipNotice(s: GameState, kind: string, who: string[]
   const e = remember(s, { kind: 'tie', people: [...who.map(id => ({ id, role: 'who' as const })), ...withs.map(id => ({ id, role: 'with' as const }))], about: { ref: kind, star, ...(about ? { name: about } : {}) }, rarity: starTier(star) });
   const n: RelNotice = { week: s.week, kind, star, class: NOTICE_CLASS[kind] ?? 'notice', text: memoryText(s, e), people: [...who, ...withs] };
   rel(s).notices.push(n);
+  // D-1126: routed into the events (the next paper's "In the company"; the wedding a headline, news in the paper); its memory is the tie above
+  postEvent(s, { id: `rel.${kind}`, poster: 'relations', class: n.class, star, title: n.text, line: n.text, people: n.people, memory: false });
   return n;
 }
 const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');

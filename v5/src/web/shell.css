@@ -25,6 +25,8 @@
 .tb-sea { position: absolute; right: -6px; top: -6px; font-family: "Game Emoji", var(--body); font-size: var(--t-xs); line-height: 1; }
 .tb-sea::after { content: attr(data-glyph); } /* the season's glyph is a picture on the medallion (the tip names the season) */
 .tb-pips { display: grid; grid-template-columns: repeat(6, 8px); gap: 3px; }
+.tb-date { font-size: var(--t-xs); white-space: nowrap; color: var(--dark-ink); } /* D-1126: the date and the next threat (on the dark bar) */
+.tb-threat { color: var(--gold-l); }
 .tb-pip { position: relative; width: 8px; height: 8px; border-radius: var(--r-pill); border: 1.5px solid var(--dark-muted); }
 .tb-pip.past { background: var(--dark-muted); }
 .tb-pip.on { background: var(--gold-l); border-color: var(--gold-l); }

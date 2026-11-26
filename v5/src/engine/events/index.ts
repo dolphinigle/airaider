@@ -1,9 +1,13 @@
-// engine/events: weekly events (D-0406, docs/design/events.md). data.ts the tables, read.ts what the other systems read,
-// director.ts the weekly deal, banner.ts the start-of-week banner. Base, quest and roster import `./read` directly (no cycle).
+// engine/events: events and conditions (D-0406, D-1126; docs/design/events.artifact.html). data.ts the tables, read.ts the conditions in
+// force (the one list) and what the other systems read, director.ts the director and the week's start, post.ts postEvent (every
+// system's one door), paper.ts the week's paper, the calendar view and the Conditions panel, banner.ts the headlines' popup.
+// Base, quest and roster import `./read` directly (no cycle).
 
-export { EVENTS, EVENT_BY_ID, KEY_EVENTS } from './data';
-export type { EventDef, EventEffect, EventKey, KeyEventDef } from './data';
-export { drawEvents, fit, isHardWeek, pickEvent } from './director';
-export { activeDefs, drainMult, eventMarket, merchantStall, needFree, outputMult, questStamp, quietRoad, startHpShare } from './read';
+export { CALENDAR_EVENTS, EVENTS, EVENT_BY_ID, KEY_EVENTS, REGION, REGIONS, WINTER, regionOfBiome } from './data';
+export type { CondEffect, ConditionDef, EventDef, EventGive, EventKey, KeyEventDef } from './data';
+export { dealNow, drawEvents, fit, isHardWeek, pickEvent, prestigeTier } from './director';
+export { CONDITIONS, activeDefs, conditionLine, conditions, drainMult, effectText, leftText, marketClosed, needFree, outputMult, outputParts, outputWhy, questConds, questRegion, questSky, questStamp, rumoured, spawnCondition, startHpShare, type ConditionView } from './read';
+export { postEvent, pruneLog, rememberStart, type PostInput } from './post';
+export { calendarLines, conditionAnswer, conditionLines, nextThreat, paperLines, paperView, yearView, type CalendarCell, type PaperComing, type PaperCondition, type PaperItem, type PaperView } from './paper';
 export { bannerLines, eventBanner, eventTitles } from './banner';
 export type { EventBanner, EventChip } from './banner';

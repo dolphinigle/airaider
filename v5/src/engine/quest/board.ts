@@ -413,18 +413,20 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
  */
 function fillRewards(s: GameState, q: Quest, tilt: readonly string[], squad: Merc[]): void {
   // D-1100 (D-1099 point 16): the card pays its difficulty's share of the budget in gold (70 / 60 / 50 / 40%), the rest goes to the loot engine (its own gold on top)
-  const half = Math.round(q.budget * goldShare(q.difficulty)), odds = difficultyOdds(q.difficulty);
+  // D-1126 (point 478): a danger's "rewards +N%" raises the card's whole reward (its budget, both halves)
+  const budget = Math.round(q.budget * (q.rewardMult ?? 1));
+  const half = Math.round(budget * goldShare(q.difficulty)), odds = difficultyOdds(q.difficulty);
   // D-1124 (D-1103 point 398): a faction quest pulls from its faction's own table, with the Favour row (point 399)
-  const pull = q.faction ? factionLoot(s, q.faction.id, q.budget - half, { difficulty: q.difficulty, level: q.level, deal: true, lean: tilt, leanMult: leanMult(s), from: 'quest' })
-    : loot(s, q.budget - half, { odds, gold: goldChance(q.difficulty), level: q.level, from: 'quest', lean: tilt, leanMult: leanMult(s) }); // D-1100 point 28: its difficulty's Gold chance // D-1099 point 6: each ticked kind leans its own row
+  const pull = q.faction ? factionLoot(s, q.faction.id, budget - half, { difficulty: q.difficulty, level: q.level, deal: true, lean: tilt, leanMult: leanMult(s), from: 'quest' })
+    : loot(s, budget - half, { odds, gold: goldChance(q.difficulty), level: q.level, from: 'quest', lean: tilt, leanMult: leanMult(s) }); // D-1100 point 28: its difficulty's Gold chance // D-1099 point 6: each ticked kind leans its own row
   q.targeted = tilt.length > 0;
   const drops = [...pull.drops];
   let left = Math.max(0, half + pull.gold), prize: CheckPrize | null = null;
   if (q.nodes.some(n => n.kind === 'check')) {
     // the prize: the most valuable piece worth at most P.quest.prizeCap of the budget (D-1103 point 212), else gold (point 154)
-    const top = drops.filter(d => d.value <= q.budget * P.quest.prizeCap).reduce<Drop | null>((a, d) => (!a || d.value > a.value ? d : a), null);
+    const top = drops.filter(d => d.value <= budget * P.quest.prizeCap).reduce<Drop | null>((a, d) => (!a || d.value > a.value ? d : a), null);
     if (top) { drops.splice(drops.indexOf(top), 1); prize = { kind: 'drop', drop: top }; }
-    else { const amount = Math.min(left, Math.round(q.budget * P.quest.prizeGold)); left -= amount; prize = { kind: 'gold', amount }; }
+    else { const amount = Math.min(left, Math.round(budget * P.quest.prizeGold)); left -= amount; prize = { kind: 'gold', amount }; }
     dealChecks(s, q, squad, prize);
   }
   dealRooms(s, q);
@@ -468,11 +470,11 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   if (fresh) fresh.stands = s.week + P.quest.nightmareWeeks - 1;
   const made = fresh ? [...weekly, fresh] : weekly;
   const tilt = targetingOpen(s) ? s.quest.target.kinds : [];
+  // D-0406, D-1126: the quest conditions (all quests', and the card's region's by its LOCATION's biome), stamped on each card before its
+  // rewards are filled, so the odds, the foes, the loot budget and the gold all read the same
+  for (const q of made) Object.assign(q, questStamp(s, q));
   for (const q of made) fillRewards(s, q, tilt, q.difficulty === 'easy' ? two : squad);
-  const stamp = questStamp(s); // D-0406: Quest Danger / Boon, stamped on each card so the odds, the foes and the gold all read the same
-  for (const q of made) Object.assign(q, stamp);
-  const sky = questSky(s); // D-1103 point 248 (D-1114): a quest event's weather wins over the deal (Foul Weather a storm, Dread Fog fog, Blood Moon night)
-  for (const q of made) Object.assign(q.place, sky);
+  for (const q of made) Object.assign(q.place, questSky(s, q)); // D-1103 point 248 (D-1114): a quest condition's weather wins over the deal (Dread Fog fog, Blood Moon night, a region's storm)
   for (const q of made) questRequest(s, q); // ui-ai.md: one quest card call per new board quest (a standing nightmare keeps its card)
   return standing ? [...weekly, standing] : made;
 }
