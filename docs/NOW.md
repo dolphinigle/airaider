@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1121, E-0409, FT-046 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1131, E-0409, E-0411, FT-046 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -20,9 +20,7 @@
     - **Done (points 250-271): unit effects, approved for v5** (E-0399; system https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR).
     - **Now (points 287-333): the presentation is in v5** (engine D-1114, stage D-1115, quest player D-1116, board/homecoming D-1117, sound D-1118, battle items shown D-1119), plus the designer's playtest fixes (points 306-331). Each checkout needs its gitignored links: `v5/public/loc`, `v5/public/sound`, `v5/public/img/units/foes/arch` (to /home/irvan/airaider-assets). **Enemy art:** E-0403's 352 normal foe sheets drawn, read and wired (bosses borrow theirs; boss art waits on the designer). **The Prestige ladder's rewards are built** (point 333, E-0406, https://claude.ai/artifact/B6kPRT6k6rLGPeX2Roezpg): a fixed table of 18 potions, 110 Skill XP, 55 gold, 13 raises at the cusps (best skill first) and 12 rares. Re-run E-0406 rewards.mts when the rungs are re-applied (the paper has 353 rungs, params 278). Balance: math only, never a bench (point 324); BT-020/021: the auto-player never builds the Warehouse or packs items. E-0401 waits on the dragon pick.
 
-- **NOW, overnight (D-1103 point 498): build the designed systems in v5**, in order: factions, relationships, memories, the world map, events (every category, the numbers Claude's on paper), then the final balance pass on paper; point 497's three small fixes along the way. **No image generation, no new artifacts.** Each system: airaider-fix, typecheck, golden tests, text-playable, merged; a short sample for the morning. Designs: factions (342-431), relationships (431-450), world map (451-464), memories (464-466), events (467-497); pages in docs/README.md.
-
-- **v5 is the final prototype (D-1103 point 334).** What is left in it: factions, relationships, the world map, then the events rebalancing (point 342), then a final balance pass. The real game's frame and reminders: the Final Game Blueprint (docs/design/final-game.artifact.html, https://claude.ai/artifact/DG8pxWvjQD1NGC1St7ysiJ). Core idea pools (linked in docs/README.md): Relationships, Factions, World Map, Events (point 337).
+- **Built overnight 2026-11-27 (D-1103 point 498), on main, for the designer's morning look:** memories and the chronicle D-1121; factions D-1122 (favour, the Embassy, the ladder and lanes, faction loot, blueprints, the Market without a Trader) and D-1124 (faction deals, weird mods, relation events); relationships and Morale moodlets D-1123; the world map D-1125; events D-1126 (conditions, the week's paper, rumours, the calendar with years, the director's pools) and D-1127 (threats, faction and relationship events, merc moments, company mood); point 497's fixes (Food's rule kept, point 499); the auto-player stocks its winter D-1130; the paper pass D-1128, D-1129 (rules R103-R117; E-0410's audit fixed the paper's quest fights). Each record has a CLI sample. Not built: AI lines for the paper's flavour and comment (templates; a tone pass first), browser checks of the new web screens. Pages' repo copies updated (factions, events list); the published pages wait on a republish. v5 is the final prototype (point 334); the real game's frame: the Final Game Blueprint (https://claude.ai/artifact/DG8pxWvjQD1NGC1St7ysiJ).
 
 - **First: the loot and values rework,** step by step per [design/loot-and-values-plan.md](design/loot-and-values-plan.md).
 
@@ -31,6 +29,8 @@
 3. **Then feature completion.**
 
 ## Waiting on the designer
+
+- **Overnight build's questions:** balance.md section 6 points 10-20 (the moodlet floor at T1, Embassy toggles or smaller steps, couples' pace, the calm on injuries, a raid one level up unwinnable, Raided's 8 weeks, no "scary late" ramp, the Cart's size, dangers on 2-3 fights, War Room toggles); the best-skill raise now ties the specific raise's rarity (D-1120 vs point 399); the open questions in D-1121 to D-1127.
 
 - **The quest-play playthrough, then these (balance.md section 6, points 5-9):** (5) `edgeMargin` 0.85, one injury at the balanced squad (the bare edge costs 2-3; Claude's reading of "a slight multiplier"); (6) a failed deterrent eats about all of that margin; (7) a failed reward check lowers the expected pay, outside the table (the auto-player's company empties on 1 of 6 seeds, 2-3 before tonight); (8) the Map fills a fight-pack slot; (9) a dealt line lasts 0.93-0.96 × its length. Also easy's variance, nightmare's Ironclad / Undying losses, and the economy around the new quests (the paper still models one fight a quest and is not re-applied: `--check` 24 keys differ).
 
@@ -53,4 +53,3 @@ Claude's own small debts (not the designer's): with Prestige held below Prestige
 - `fix/inline` (`/home/irvan/airaider-fix`): the merge worktree.
 - The v3 reference: tag `v3-final` (check it out in a worktree when needed).
 - Cleaned 2026-11-24 (disk): 13 sibling worktrees and 10 merged agent worktrees removed, 12 merged `code/*` branches deleted; a worktree costs ~1.3 GB because `v5/public` art is tracked, so remove each one once merged.
-- Cleaned 2026-11-18: 19 merged worktrees and 67 merged branches removed; the old stash kept as tag `archive/stash-night-2026-11-07`; the abandoned v3/v4 scratch diffs of `.claude/worktrees/` saved in `/home/irvan/airaider-old-worktree-patches/`.
