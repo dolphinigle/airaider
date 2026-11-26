@@ -17,6 +17,7 @@ import { activeNodes, activeSlots, jobWho, materialWp, prestigeCovers, prestigeF
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
 import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
+import { goodsMult } from '../base/wp';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
 import { buildingEff } from '../base/index';
 import { controlNow } from '../base/manpower';
@@ -126,7 +127,7 @@ export function goodsWeek(s: GameState, name: string, good: string): { units: nu
   if (!b || target == null || (s.stock[good] ?? 0) + made + 0.05 < target) return { units: made, atTarget: false };
   // D-0549: the work its tiles of that good could take this week (the workers' work, capped at those tiles), at its effectiveness;
   // D-0871, D-0894: each recipe tile at its own work, capped by its own inputs in stock (the work shared by tile count)
-  const w = p.base.wp[name], keys = b.tiles.filter((x): x is string => !!x && tileGood(x) === good), per = (w?.eff ?? 0) + (boostMods(s, b)[good] ?? 0) * b.eff;
+  const w = p.base.wp[name], keys = b.tiles.filter((x): x is string => !!x && tileGood(x) === good), per = ((w?.eff ?? 0) + (boostMods(s, b)[good] ?? 0) * b.eff) * goodsMult(s, name); // D-1125: the Output event and the base's biome, as the tile plan reads them
   const share = keys.length ? Math.min(w?.tiles?.raw ?? 0, keys.length) / keys.length : 0;
   let all = 0;
   for (const k of new Set(keys)) {

@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { unmetPenaltyOf } from '../src/engine/base/week';
 import { openBeds } from './unlock-helpers';
 import { makeBuilding as mkBuilding } from '../src/engine/base/actions';
-import { FOOD_GOODS, choices, effLevel, newGame, P, rung, rungFor, step, workW } from '../src/engine';
+import { FOOD_GOODS, MAP_BIO, choices, effLevel, newGame, P, rung, rungFor, step, workW } from '../src/engine';
 import {
   activeNodes, applyBaseCommand, baseChoices, buildCost, buildingOutput, consumeNeeds, freeRooms, goodValue, moraleLevelFor, needItems, nodeCost,
   noFed, prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, toggleUnits, toggleWork, treeOf, unitWork,
@@ -29,6 +29,7 @@ const RICH = new WeakSet<GameState>(), PLAIN = new WeakSet<Merc>();
 /** A new game with plenty of gold, building goods and Prestige (kept through weeks), the Library built. */
 function rich(seed = 1): GameState {
   const s = newGame({ seed });
+  s.map = { base: MAP_BIO.indexOf('plains'), moved: null }; // D-1125: a Plains base (no biome effect), so the tile sums read their own formula (the biome's: world-map.test.ts)
   s.gold = 1e6;
   s.phase = 'plan';
   for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'water', 'herbs', 'linen']) s.stock[g] = 1e4; // D-1049: the basics a test's weeks draw (the opening holds little)

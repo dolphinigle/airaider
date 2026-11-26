@@ -15,6 +15,7 @@ import { applyInventoryCommand, inventoryChoices, newInventory } from './invento
 import { applyFactionsCommand, factionsChoices } from './factions';
 import { chronicleStep, rememberFounders } from './chronicle';
 import { newRelations, relationsStep, seedPairs } from './relations';
+import { settleBase } from './world/map';
 
 export * from './types';
 export { P, levelRow, levelValue, workW } from './params';
@@ -115,6 +116,8 @@ export {
   broughtBy, dealFactionName, dealLine, dealOdds, dealWeight, dealingFactions, factionOf, factionsInDebt, favourPoints, favourStamp, favourWords, forecastRelations, relationLines, relationOf,
   relationText, relationsOf, rollDeal, rollWeird, runningRelations, shapeName, weirdNeeds, weirdText, WEIRD_ANSWERS,
 } from './factions';
+// D-1125 (engine/world): the world map: the base's biome and its effect, each quest's place (biome, region), the pins, the homes, both UIs' views
+export { BIOMES, FACTION_HOMES, GATHERERS, MAP_BIO, MAP_H, MAP_OWNER, MAP_W, REGIONS, FACTION_LAND, baseBiome, baseBiomeLine, baseCell, biomeEffectText, biomeMult, biomeWhy, cellX, cellY, homeAt, homeOf, isWater, mapLines, mapView, middleCell, ownerAt, placeCell, placeOf, questBiome, questPlace, questRegion, regionOf, settleBase, territoryCells, wonPlaces, type Biome, type BiomeDef, type FactionHome, type MapPin, type MapPlace, type MapView, type Region } from './world';
 // D-1121 (engine/chronicle): memories and the chronicle: the kinds table, remember() (other systems' writer), the reads both UIs show
 export { MEMORY_KINDS, chronicleView, memoriesOf, memoryRarity, memoryRows, memoryText, namesText, personName, remember, sharedMemories, type ChronicleView, type MemorialCard, type MemoryInput, type MemoryKind, type MemoryRow } from './chronicle';
 // D-1123 (engine/relations): relationships and the Morale moodlets: the reads both UIs show (the card's Relations, the blurb, the moodlet rows)
@@ -145,6 +148,7 @@ export function newGame(opts: NewGameOpts): GameState {
     v: 5, seed: opts.seed, rng: seedRng(opts.seed), week: 1, phase: 'plan', screen: { name: 'board' },
     gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] }, events: { active: [], past: [], keysDone: [] }, contracts: newContracts(), calendar: { startAt: P.calendar.startAt }, inv: newInventory(),
     report: null, history: [], tally: {}, nextId: 1,
+    map: settleBase(opts.seed), // D-1125: the base's random spot on the world map (hashed from the seed, no s.rng draw)
   };
   s.roster.mercs = starters(s);
   for (const m of s.roster.mercs) houseUnit(s, m.id, false);

@@ -14,6 +14,7 @@ import type { InventoryCommand, InventoryEvent, InventoryState } from './invento
 import type { FactionsCommand, FactionsState } from './factions';
 import type { Memory } from './chronicle';
 import type { RelationsState } from './relations';
+import type { MapState } from './world';
 
 // ------------------------------------------------------------ the weekly path (loop.md, ui-ai.md, D-0320)
 
@@ -24,7 +25,7 @@ import type { RelationsState } from './relations';
 export type ScreenName =
   | 'board' | 'base' | 'run' | 'reward' | 'report'
   | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'forge' | 'pens' | 'inventory'
-  | 'chronicle' | 'factions' // D-1122: the factions' favour; D-1121: the company's chronicle and the memorial of everyone gone
+  | 'chronicle' | 'factions' | 'map' // D-1125: the world map (a picture; the text UI lists this week's places); D-1122: the factions' favour; D-1121: the company's chronicle and the memorial of everyone gone
   | 'paper' | 'conditions' | 'calendar'; // D-1126: the week's paper, the Conditions panel, the calendar view
 /** `id`: the open building's name (building), the merc's or thrall's id (merc), the research tab or building tree (research). `forge` (D-0427, D-0802): the Forge building's screen (its Forger, Material place and order). `pens` (D-0428): the captives in the Captive Yard. */
 export interface Screen { name: ScreenName; id?: string; from?: ScreenName } // from: where `back` returns (board or base)
@@ -66,6 +67,7 @@ export interface GameState {
   prep?: PrepWeek;         // D-0720, D-0721: next week, prepared at the End week click and hidden until the report is left (week/prep.ts)
   opened?: Lootbox[];      // D-1099: the lootboxes opened this week, in order (both UIs' gacha reveal shows each once); reset each week
   factions?: FactionsState; // D-1122: the factions' lanes and blueprints (engine/factions); favour itself is a good in `stock`
+  map?: MapState;          // D-1125: the base's cell on the world map (engine/world); set at a new game
 }
 
 /**

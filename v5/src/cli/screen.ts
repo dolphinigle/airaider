@@ -5,7 +5,7 @@
 import type { Choice, GameEvent, GameState } from '../engine/types';
 import { NEED_OF, P, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelNote, levelSummary, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
 import { BATTLE_ITEMS, BUILDINGS, JOBS } from '../engine/data';
-import { calendarLines, conditionLines, factionLines, nextThreat, paperLines } from '../engine/index';
+import { calendarLines, conditionLines, factionLines, mapLines, nextThreat, paperLines } from '../engine/index';
 import { r1, skillXpLines, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
 import { RESEARCH_INLINE } from './screens/research';
@@ -135,7 +135,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   },
 };
 
-const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_SCREENS, ...BASE_SCREENS, ...ROSTER_SCREENS, ...QUEST_SCREENS, ...CONTRACT_SCREENS, ...CHRONICLE_SCREENS, factions: factionLines, paper: paperLines, conditions: conditionLines, calendar: calendarLines }; // D-1122: the engine words the Factions screen; D-1126: the paper, the Conditions panel and the calendar
+const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_SCREENS, ...BASE_SCREENS, ...ROSTER_SCREENS, ...QUEST_SCREENS, ...CONTRACT_SCREENS, ...CHRONICLE_SCREENS, factions: factionLines, map: mapLines, paper: paperLines, conditions: conditionLines, calendar: calendarLines }; // D-1122: the engine words the Factions screen; D-1125: the world map's places; D-1126: the paper, the Conditions panel and the calendar
 
 /** The whole screen: header, the screen's lines (generic fallback: the screen name), numbered choices. */
 export function renderScreen(s: GameState, cs: Choice[], view?: string[]): string {

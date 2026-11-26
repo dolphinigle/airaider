@@ -14,13 +14,14 @@ import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { payRule } from '../contracts';
 import { arsenalE } from '../quest/items';
-import { needFree, outputMult } from '../events/read';
+import { needFree } from '../events/read';
 import { boostMods, keysCheapFirst, lastGood, recipesAt, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
 import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, needName, traitGlyph, type SkillName } from '../data';
 import { controlView, manpowerLimit, manpowerUsed, nextManpower, mpText, type ManpowerNext } from '../base/manpower';
 import { standingAt } from '../base/ladder';
 import { allUnits, clone, moraleArrowText, round1 } from '../util';
-import { figText } from '../base/wp';
+import { figText, goodsMult } from '../base/wp';
+import { biomeWhy } from '../world/map';
 import { previewWeek, projectHome, stockView, unmetByNeed, type HomeProjection, type WeekPreview } from './index';
 import { moodletRows, type MoodletRow } from '../relations/moodlets';
 
@@ -304,6 +305,7 @@ export interface BuildingKey {
   effMult: number;
   parts: WpPart[];            // ... and the lines that make them up, base first, for the tooltip
   workText: string;           // "work 2.8: base 2.4 x effectiveness 1.15" (housing: ''), the same words in the tile's tip, the card and the text UI
+  goodsWhy?: string;          // D-1125: a gatherer the base's biome touches: "×1.10 goods: the base's biome, Forest (Hunter's Lodge +10%)" (the tip, the card, the text card)
   lastWp: number;             // last week's (buildingOutput)
   goods: { good: string; icon: string; units: number; last: number }[]; // a goods building's goods this week, most first (ticked goods it makes none of: 0)
   need: string | null;        // a need building's need (dread)
@@ -408,13 +410,13 @@ export function tileView(s: GameState, name: string): TileView | null {
   const jobs = jobsOf(name), wi = jobs.findIndex(j => j.kind === 'worker'), skill = jobs[wi]?.skill ?? null;
   const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(activeNodes(s, b), wi, name)).filter(id => !p.gone.has(id)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m);
   const lv = (m: Merc): number => (skill ? Math.round(skillLevel(m, skill as SkillName) * 10) / 10 : 0), best = Math.max(0, ...present.map(lv));
-  const eff = w.eff * outputMult(s, name), mods = boostMods(s, b), cells = plan.tiles.map((r, i) => tileCell(r, i, b, skill, best));
+  const eff = w.eff * goodsMult(s, name), mods = boostMods(s, b), cells = plan.tiles.map((r, i) => tileCell(r, i, b, skill, best));
   const inputsOf = (xs: string[]): TilePick['inputs'] => [...new Set(xs)].map(x => ({ good: x, icon: goodGlyph(x), have: s.stock[x] ?? 0 }));
   const goods = unlockedGoods(s, b).map((g): TileGood => {
     const gate = tileGate(name, g), gateText = gate > 1 && skill ? `${skill} ${gate}` : null, met = gate <= 1 || best + 1e-9 >= gate;
     const picks = keysCheapFirst(name, g).map((key): TilePick => {
       const rc = tileRecipe(name, key) ?? [];
-      return { key, good: g, label: tileLabel(key), icon: goodGlyph(g), perTile: tileYield(g, eff, (mods[g] ?? 0) * b.eff * outputMult(s, name), rc), tiles: plan.tiles.filter(x => x.key === key).length,
+      return { key, good: g, label: tileLabel(key), icon: goodGlyph(g), perTile: tileYield(g, eff, (mods[g] ?? 0) * b.eff * goodsMult(s, name), rc), tiles: plan.tiles.filter(x => x.key === key).length,
         ratio: rc.length ? `${rc.map(x => `${figText(inputUnits(g, rc, x))} ${x}`).join(' + ')} → 1 ${g}` : null, inputs: inputsOf(rc), gate, gateText, met }; // E-0363: each input at its share
     });
     return {
@@ -481,6 +483,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
   const short = serves === false ? need : null;
   const blocked = kind === 'goods' ? blockedGoods(p.projected, name) : [];
   const unit = kind === 'goods' ? '' : kind === 'prestige' ? ' Prestige' : kind === 'housing' ? '' : ' work';
+  const why = kind === 'goods' ? biomeWhy(s, name) : null;
   const tip = [
     name,
     kind === 'housing' ? `${value} of ${slots} ${name === 'Dormitory' ? 'rooms' : 'cells'} filled`
@@ -488,11 +491,12 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
     ...(kind === 'housing' ? [] : [kind === 'goods' && goods.length > 1 ? `last week ${goods.map(g => `${g.icon} ${n1(g.last)}`).join(' · ')}` : `last week ${icon} ${n1(last)}${unit}`]),
     ...(kind === 'prestige' ? [`part of ${RESOURCE_GLYPH.prestige} held`] : []),
     ...(kind === 'housing' ? [] : [workText(w), ...w.parts.slice(0, 6).map(partLine)]),
+    ...(why ? [why] : []), // D-1125: the base's biome on this gatherer's goods
     ...(jobs.length ? [`${working} of ${slots} working${away.length ? ` · ${away.length} away` : ''}`] : []),
     ...(ran < 1 - EPS ? [`efficiency ${Math.round(ran * 100)}%`] : []),
     ...(short ? [`${short} not served this week`] : []),
   ];
-  return { name, kind, icon, value, last, wp, base: w.base, effMult: w.eff, parts: w.parts, workText: kind === 'housing' || name === P.inventory.building || name === P.items.building ? '' : workText(w), lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
+  return { name, kind, icon, value, last, wp, base: w.base, effMult: w.eff, parts: w.parts, ...(why ? { goodsWhy: why } : {}), workText: kind === 'housing' || name === P.inventory.building || name === P.items.building ? '' : workText(w), lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
 }
 
 /**

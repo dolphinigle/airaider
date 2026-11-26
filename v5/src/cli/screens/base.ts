@@ -19,7 +19,7 @@ import { PORTIONS_NAME, SUPPLIES_NAME, goodLevel, levelCap, levelText, slotScore
 import { gateText, r1, unitName, type Render } from './common';
 import { RESEARCH_SCREEN } from './research';
 import { INVENTORY, warehouseLines } from './inventory';
-import { inventoryLine, arsenalE, unlockedItems, raceLabel, CAPTIVE_MARKET, kinOf, kinOpen, kinStrength, gendersWord, ticketShown } from '../../engine/index';
+import { baseBiomeLine, inventoryLine, arsenalE, unlockedItems, raceLabel, CAPTIVE_MARKET, kinOf, kinOpen, kinStrength, gendersWord, ticketShown } from '../../engine/index';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
 const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
@@ -88,6 +88,7 @@ const BASE: Render = s => {
     const plot = b.pos !== i ? ` (plot ${b.pos + 1})` : ''; // a plot shows only off the list's own order (D-0317, show only)
     return `b${i + 1} ${b.name}${plot} ${pips(b.tier)}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''}${jobs ? ' · ' + jobs : ''}${extra}${idle ? ' · IDLE (no worker: makes nothing)' : ''}${key ? ` · ${key}` : ''}`;
   });
+  out.unshift(`${baseBiomeLine(s)} · \`show map\`: this week's quests by region and biome`); // D-1125: the base's biome and its effect
   const idle = idleUnits(s);
   if (idle.length) out.push(`No Job: ${idle.map(id => unitName(s, id)).join(', ')}`);
   const free = basePlots(s).filter(p => !p.building).map(p => p.plot + 1);

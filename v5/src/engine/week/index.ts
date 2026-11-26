@@ -144,9 +144,9 @@ export function prestigeBreakdown(s: GameState) {
 }
 
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
-const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'forge', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'inventory', 'needs', 'stock', 'market', 'research', 'chronicle', 'factions', 'paper', 'conditions', 'calendar']; // D-1121: the chronicle; D-1122: the factions; D-1126: the paper, the conditions, the calendar
+const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'forge', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'inventory', 'needs', 'stock', 'market', 'research', 'chronicle', 'factions', 'map', 'paper', 'conditions', 'calendar']; // D-1121: the chronicle; D-1122: the factions; D-1125: the world map; D-1126: the paper, the conditions, the calendar
 const LABEL: Partial<Record<ScreenName, string>> = {
-  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', forge: 'Forge', dorm: 'Dormitory', cells: 'Prison', pens: 'Pens (Prison)', roster: 'Roster', unknowns: 'Unknowns', inventory: 'Inventory (consumables)', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research', chronicle: 'Chronicle (the company\'s story and the memorial)', factions: 'Factions (favour)',
+  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', forge: 'Forge', dorm: 'Dormitory', cells: 'Prison', pens: 'Pens (Prison)', roster: 'Roster', unknowns: 'Unknowns', inventory: 'Inventory (consumables)', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research', chronicle: 'Chronicle (the company\'s story and the memorial)', factions: 'Factions (favour)', map: 'World map (this week\'s quests, the faction homes, the base\'s biome)',
   paper: "The week's paper (headlines, this week, coming up, abroad, the company)", conditions: 'Conditions (the buffs and debuffs in force)', calendar: 'Calendar (the year)',
 };
 
@@ -194,6 +194,7 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'building' && s.base.buildings[s.screen.id ?? '']) out.push({ id: 'research', label: `Research (buy ${s.screen.id}'s upgrades and gold levels)`, group: 'open', cmd: { t: 'open', screen: 'research' } });
     if (sc === 'board') out.push({ id: 'roster', label: 'Roster', group: 'open', cmd: { t: 'open', screen: 'roster' } });
     if (sc === 'board' || sc === 'roster') out.push({ id: 'chronicle', label: LABEL.chronicle!, group: 'open', cmd: { t: 'open', screen: 'chronicle' } }); // D-1121: also from the board and the Roster
+    if (sc === 'board') out.push({ id: 'map', label: LABEL.map!, group: 'open', cmd: { t: 'open', screen: 'map' } }); // D-1125: the map shows the board's quests as pins
     if (sc === 'board' || sc === 'paper' || sc === 'conditions' || sc === 'calendar') for (const n of ['paper', 'conditions', 'calendar'] as const) if (n !== sc) out.push({ id: n, label: LABEL[n]!, group: 'open', cmd: { t: 'open', screen: n } }); // D-1126: from the board too, and from each other
     if (sc === 'board') out.push({ id: 'weekplan', label: 'Week plan: who does what this week', group: 'open', cmd: { t: 'open', screen: 'weekplan' } });
     // the Week plan's fix links: one open choice per warning that says where it is fixed (D-0405 slice B)
