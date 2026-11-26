@@ -78,8 +78,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h1>Memories and Chronicle</h1>
   <p class="lede">One long list of what happened to the company: joined, fought, was hurt, fell in love, found a relic. Each entry names the people in it. A merc's memories are that list filtered to the entries that include them. It exists for the player to look back, and later for the game to bring the past up as flavour ("remember the Drowned Temple?"). Each entry has a rarity word, so the big moments stand out. In v5 it is only viewable.</p>
   <div class="meta">
-    <span class="chip">Status <b>goals revised; model proposed</b></span>
-    <span class="chip">Records <b>FT-038 · D-1103 points 336-338, 449, 464-465</b></span>
+    <span class="chip">Status <b>designed, for the designer's last look</b></span>
+    <span class="chip">Records <b>FT-038 · D-1103 points 336-338, 449, 464-466</b></span>
     <span class="chip">With <b>Relationships, World Map, Events</b></span>
   </div>
   <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#games">Games</a><a href="#sketch">The model</a><a href="#questions">Questions</a><a href="#pool">Idea dump</a></nav>
@@ -143,26 +143,38 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <thead><tr><th>Field</th><th>What it holds</th><th>Example: a wedding</th></tr></thead>
     <tbody>
       <tr><td><b>week</b></td><td>When it happened. The screens show it as year and season.</td><td>week 61 (Y2 Winter)</td></tr>
-      <tr><td><b>kind</b></td><td>What happened, from a fixed list (below). Each kind has one plain sentence template, so the text is never stored and reads the same in both UIs.</td><td>married</td></tr>
+      <tr><td><b>kind</b></td><td>What happened: a row of the kinds table (below). A kind is data, so adding one is adding a row. Its sentence template writes the text, so the text is never stored and reads the same in both UIs.</td><td>married</td></tr>
       <tr><td><b>people</b></td><td>The participants, if any, each a unit id with a role: <i>who</i> (it happened to them) or <i>with</i> (they were there). A merc's memories are the entries that name them.</td><td>Bera (who), Tomas (who); the whole company (with)</td></tr>
       <tr><td><b>place</b></td><td>The LOCATION, if any. The world map can mark it later.</td><td>the base</td></tr>
       <tr><td><b>about</b></td><td>The thing it was about, if any: the quest, the boss, the relic, the skill, the injury, the event.</td><td>none</td></tr>
-      <tr><td><b>rarity</b></td><td>A tier of the rarity table, 0 Common to 12 Mythic++, from the first readings (Relationships page).</td><td>Legendary</td></tr>
+      <tr><td><b>line</b></td><td>Free text, optional: one sentence for a moment no template covers. The <i>moment</i> kind always has one. It is the only stored text, and the fields above still hold the facts, so the entry can be filtered and referenced like any other.</td><td>none</td></tr>
+      <tr><td><b>rarity</b></td><td>A tier of the rarity table, 0 Common to 12 Mythic++: the kind's rule (below).</td><td>Legendary</td></tr>
     </tbody>
   </table></div>
   <p><b>"The whole company" is one flag,</b> not a list of every merc, so a wedding the company attended does not write ten names. Every merc in the company that week counts as there (the entry stores who that was, once).</p>
   <h3>People who are gone</h3>
   <p>An entry points at people by id, so the people must outlive the roster. When a merc dies, leaves or is sold, or a thrall or captive goes, the company keeps a small card for them: name, race, portrait, star, and how and when they went. v5 already keeps one for mercs who leave (<code>fallen</code>). It grows to cover every unit that goes, and the chronicle's memorial reads from it.</p>
-  <h3>The kinds, a first list</h3>
-  <ul>
-    <li><b>Joining and going:</b> joined (a recruit, by its star), became a thrall, was captured, died, left, was sold or freed.</li>
-    <li><b>Quests:</b> a quest won or lost (by difficulty), a boss beaten (one tier up), the company's firsts (first nightmare, the ending: the Mythic tiers).</li>
-    <li><b>Body:</b> was injured (the wound's star), was healed.</li>
-    <li><b>Growth:</b> a skill reached a new star, a raise.</li>
-    <li><b>Ties:</b> became friends or rivals, fell in love, engaged, married, broke up, divorced (each by its weight, a wedding Legendary).</li>
-    <li><b>Things:</b> found or was given a relic or a Material, a relic forged (the thing's own rarity).</li>
-    <li><b>Events:</b> a key event such as a raid beaten at the gates (the event's rarity).</li>
-  </ul>
+  <h3>The kinds table: extendable (point 466)</h3>
+  <p>Each kind is one row: an id, a sentence template, and how its rarity is set. A new feature, an event or a scenario adds a kind by adding a row. Nothing else changes: the screens, the filters and later the flavour prompts read any kind the same way. The rarities are the first readings from the Relationships page.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Kind</th><th>Sentence</th><th>Rarity</th></tr></thead>
+    <tbody>
+      <tr><td>joined</td><td>{who} joined the company: a {star} recruit from {place}.</td><td>the recruit's star (5★ Legendary)</td></tr>
+      <tr><td>enthralled</td><td>{who} became a thrall.</td><td>the unit's star</td></tr>
+      <tr><td>captured</td><td>{with} captured {who} at {place}.</td><td>the captive's star</td></tr>
+      <tr><td>quest_won, quest_lost</td><td>{who} won / lost {about} at {place}, on {difficulty}.</td><td>easy Common to nightmare Epic</td></tr>
+      <tr><td>boss_beaten</td><td>{who} beat {about} at {place}.</td><td>the quest's, one tier up</td></tr>
+      <tr><td>injured, healed</td><td>{who} was hurt: {about}. / {who} recovered.</td><td>the wound's star</td></tr>
+      <tr><td>skill_star</td><td>{who}'s {about} reached {star}.</td><td>the new star's</td></tr>
+      <tr><td>tie</td><td>{who} became {status}.</td><td>by weight: friends Uncommon to married Legendary</td></tr>
+      <tr><td>found</td><td>{who} found {about}.</td><td>the thing's own</td></tr>
+      <tr><td>event</td><td>{about}: {line}</td><td>the event's own</td></tr>
+      <tr><td>died, left, sold, freed</td><td>{who} died at {place} / left / was sold / was freed.</td><td>the unit's star</td></tr>
+      <tr><td>first</td><td>The company's first {about}.</td><td>Mythic tiers</td></tr>
+      <tr><td><b>moment</b></td><td>{line}</td><td>set by whoever writes it</td></tr>
+    </tbody>
+  </table></div>
+  <p><b>The free text, and whether it is needed:</b> yes, as the <i>moment</i> kind. Events are one-off scenes, and no template can say "Bera won the arm-wrestling at the harvest fair". The event writes its own line, plain and short, and puts its people, place and rarity in the fields. Everything with a template stays a template, so the list stays clean data. In v5 the lines come from the event's own text; an AI-written line comes later.</p>
   <h3>In v5: viewable only</h3>
   <ul>
     <li><b>The engine writes entries</b> as things happen, mostly from what the week's report already holds.</li>
@@ -186,9 +198,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <section id="questions">
   <h2>Questions for the designer</h2>
   <ul>
-    <li><b>The goals and the model:</b> anything to change?</li>
-    <li><b>Thralls and captives:</b> do they keep memories too, or mercs only? Claude's lean: thralls yes (they are units the player keeps), captives in the pens no.</li>
-    <li><b>Sold or freed units</b> (point 449's open question on kin links): their page stays as a record, like the fallen. Claude's lean: yes, per goal 6.</li>
+    <li><b>Nothing left for the designer</b> on this stage beyond a look at the kinds table's rarities. The rest (folding, screens) is Claude's and goes to playtest.</li>
+    <li><i>Settled:</i> thralls keep memories (point 466). Claude's details: a captive in the pens has no page of its own until it becomes a thrall, though its capture is an entry naming it; a sold or freed unit keeps its page, like the fallen (goal 6), which also answers point 449's question on kin links: the tie stays as a record.</li>
   </ul>
 </section>
 
@@ -198,6 +209,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><span class="d">2026-11-26</span>Page started (point 464): goals proposed, games surveyed.</li>
     <li><span class="d">2026-11-26</span>Later: the world map marks a won quest's pin (World Map page, "Coming home"), read from the entries' places.</li>
+    <li><span class="d">2026-11-26</span>Point 466: kinds are an extendable table; free text as the <i>moment</i> kind; thralls keep memories.</li>
     <li><span class="d">2026-11-26</span>Point 465: one long list naming its participants, a merc's memories a filter of it; the past referenced later as flavour; viewable only in v5. Goals revised, the model proposed.</li>
     <li><span class="d">2026-11-26</span>Later: mercs recall memories in their bubbles and events ("remember the Drowned Temple?").</li>
   </ul>
