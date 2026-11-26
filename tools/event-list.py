@@ -92,13 +92,20 @@ r += [('A conflict ends', N, '2★', 'none', 'the winner, told as flavour', 'new
       ('In debt', H, '3★', 'none', 'below −10, mostly from taking the other side\'s work in a conflict: "they may come to collect" (Debt Collectors), and only the Embassy repays it', 'new'),
       ('Debt settled', N, '2★', 'none', 'back above −10: no more Debt Collectors', 'new')]
 G.append(('factions', 'Factions', 'Relation events about one in 24 weeks, 8-12 weeks each; nobody picks a side: a conflict side\'s quest gives 30% free favour and costs the other side 20%, an alliance\'s gives each ally 10% (point 489); gifts are one event; standing changes are small notices; raids only from −10 (point 488).', r, 'reviewed'))
-r = [('Became friends', O, '2★', 'none', 'none', ''), ('Became good friends / best friends', O, '2½★ / 3★', 'none', 'none', ''),
-     ('Became rivals / nemeses', O, '2★ / 3★', 'none', 'none', ''), ('Fell in love', O, '3★', 'none', 'gives both: Fell in love (+10, 6 weeks)', ''),
-     ('Engaged', N, '3★', 'none', 'none', ''), ('Wedding', N, '5★', 'none', 'gives both: Got married (+20, 24 weeks); the rest: At the wedding (+3, 4 weeks)', ''),
+r = [('Became friends / good friends / best friends', O, '2★ / 2½★ / 3★', 'none', 'none; a step up only, a step down is silent', ''),
+     ('Became rivals / nemeses', O, '2★ / 3★', 'none', 'none', ''),
+     ('Drifted apart', O, '1★', 'none', 'a friendship lost; none', 'new'),
+     ('Buried the hatchet', O, '2★', 'none', 'a rivalry ended; none', 'new'),
+     ('Fell in love', O, '3★', 'none', 'gives both: Fell in love (+10, 6 weeks)', ''),
+     ('Engaged', N, '3★', 'none', 'sets the wedding 4 weeks later', ''),
+     ('Wedding', H, '5★', '4 weeks (the engagement)', 'gives both: Got married (+20, 24 weeks); the rest: At the wedding (+3, 4 weeks)', ''),
+     ('A couple in trouble', O, '1★', 'none', 'once, when a couple falls under its break-up line; none', 'new'),
      ('Broke up', O, '3★', 'none', 'gives Dumped (−15, 12 weeks) to the one left, Broke it off (−5, 6 weeks) to the other', ''),
      ('Divorced', N, '4★', 'none', 'gives Divorced (−20, 24 weeks) to the one left, Broke it off to the other', ''),
-     ('Made up', O, '3★', 'none', 'none (exes back together, once)', ''), ('Kin found', O, '2★', 'none', 'a new hire or captive is kin of someone in the company', '')]
-G.append(('rel', 'Relationships', 'To go through later (point 478).', r, 'later'))
+     ('Made up', O, '3★', 'none', 'none (exes back together, once)', ''),
+     ('Kin found', O, '2★', 'none', 'a new hire is kin of a merc', ''),
+     ('Kin in chains', N, '3★', 'none', 'a new captive is kin of a merc: gives that merc Kin in chains (−5, while held)', 'new')]
+G.append(('rel', 'Relationships', 'Only status changes post an event, each naming the interaction that tipped it; a step down within a tie is silent; only the wedding pops up (point 491). About one notice every 2-3 weeks.', r, 'reviewed'))
 r = [("Rivals' Brawl", N, '2★', 'none', 'two rivals: gives both "Bruised" (−3, 2 weeks)', 'new'),
      ('Drinking Contest', N, '2★', 'none', 'two friends: gives both "Good Night" (+3, 2 weeks)', 'new'),
      ('Letter from Home', N, '1½★', 'none', 'a merc with off-screen kin: gives "Letter from Home" (+3, 3 weeks)', 'new'),
