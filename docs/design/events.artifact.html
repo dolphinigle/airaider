@@ -69,7 +69,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="lede">The week's happenings: good and bad conditions, raids at the gates, faction visits, relationship moments and the seasons. Events touch almost every system, so this page is designed last, after relationships, factions and the world map.</p>
   <div class="meta">
     <span class="chip">Status <b>system rekeyed: conditions and events (points 472, 473)</b></span>
-    <span class="chip">Records <b>FT-003, FT-013, FT-018, FT-023, FT-024, FT-041, FT-044 · D-1103 points 345-392, 434, 467-473</b></span>
+    <span class="chip">Records <b>FT-003, FT-013, FT-018, FT-023, FT-024, FT-041, FT-044 · D-1103 points 345-392, 434, 467-474</b></span>
     <span class="chip">Order <b>after Relationships, Factions, World Map</b></span>
   </div>
   <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#games">Games</a><a href="#today">What exists</a><a href="#storyteller">RimWorld's storytellers</a><a href="#system">The system</a><a href="#notes">Every note answered</a><a href="#v5">In v5</a><a href="#questions">Last pieces</a><a href="#pool">Idea dump</a></nav>
@@ -173,46 +173,29 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p><b>Two mechanisms, kept apart</b> (point 472). <b>Conditions</b> are the buffs and debuffs in force: one list the player can read. <b>Events</b> are things that happen on a week: they <i>spawn</i> conditions, put work on the board, hand things over and write memories. An event is over when its week is; the conditions it spawned run their own weeks. Events are not the only spawner: relationships, the seasons, raids and factions spawn conditions too.</p>
 
   <h3>1. Conditions: the buffs and debuffs in force (point 472)</h3>
-  <p>A condition is one timed change to one number of the game. In the engine it is the Final Game Blueprint's modifier (section 3.3: source, target, stat, op, value, duration) with weeks attached. The moodlets are the conditions on a unit's Morale; they keep that name.</p>
+  <p>A condition is one buff or debuff on the company, a building, a merc or the quests, for some weeks. The game keeps one list of them, and the player can always read it. The moodlets are the conditions on a merc's Morale; they keep that name.</p>
   <div class="scroll"><table>
-    <thead><tr><th>A condition</th><th>What it holds</th><th>Example: Shaft Collapse</th></tr></thead>
+    <thead><tr><th>A condition has</th><th>Example</th></tr></thead>
     <tbody>
-      <tr><td><b>kind</b> (data)</td><td>Its definition row: name, buff or debuff, the stat it moves, the op (add a percent, multiply, add points, set), its fade, its icon.</td><td>"Shaft Collapse", debuff, <code>goods.output</code>, add %</td></tr>
-      <tr><td><b>target</b></td><td>What it applies to: the company, a building, a need, the Market, the Inn, the quests (all, a region's, a faction's), a unit, a pair of units.</td><td>the Mine</td></tr>
-      <tr><td><b>value</b></td><td>The size.</td><td>−50%</td></tr>
-      <tr><td><b>weeks</b></td><td>Weeks left, or <i>while</i> a test holds (while a lover is in the company).</td><td>1</td></tr>
-      <tr><td><b>fade</b></td><td><i>Flat</i>: full size, then gone. <i>Even</i>: shrinks week by week to 0 (moodlets).</td><td>flat</td></tr>
-      <tr><td><b>source</b></td><td>What spawned it, shown on its line.</td><td>the event Shaft Collapse</td></tr>
+      <tr><td><b>A name,</b> and whether it is a buff or a debuff</td><td>Shaft Collapse, a debuff</td></tr>
+      <tr><td><b>What it changes,</b> in plain numbers</td><td>Mine goods −50%</td></tr>
+      <tr><td><b>How long</b>, or "while" something holds</td><td>1 week; Heartbroken 12 weeks; My love, while the lover stays</td></tr>
+      <tr><td><b>Whether it fades:</b> full size then gone, or shrinking week by week (the moodlets)</td><td>full size</td></tr>
+      <tr><td><b>Where it came from</b></td><td>the event Shaft Collapse</td></tr>
     </tbody>
   </table></div>
-
-  <h3>Where each game system reads them: the stat keys</h3>
-  <p>Each number a condition can move is a named stat key, and each is read in one place in the engine. Today v5's events apply their effects through seven separate read functions; they become reads of the one list. A new kind of effect is a new stat key.</p>
-  <div class="scroll"><table>
-    <thead><tr><th>Stat key</th><th>Read by</th><th>Op</th><th>Examples</th></tr></thead>
-    <tbody>
-      <tr><td><code>goods.output</code> (a building; a goods tag such as food)</td><td>production (v5's <code>outputMult</code>)</td><td>add %</td><td>Shaft Collapse, Mine −50%; Bumper Harvest, Farm +50%; Winter, the gatherers' food −100%</td></tr>
-      <tr><td><code>need.drain</code></td><td>needs (<code>drainMult</code>)</td><td>multiply</td><td>Cold Snap, Clothing ×2</td></tr>
-      <tr><td><code>need.free</code></td><td>needs (<code>needFree</code>)</td><td>set</td><td>Feast Day, Food met free</td></tr>
-      <tr><td><code>market.stock</code>, <code>market.stall</code></td><td>the Market (<code>eventMarket</code>, <code>merchantStall</code>)</td><td>multiply, set</td><td>Washed-Out Road, stock ×½; Travelling Merchant</td></tr>
-      <tr><td><code>inn.tickets</code></td><td>the Inn (<code>quietRoad</code>)</td><td>add</td><td>Mercenary Caravan +1; Quiet Road −all</td></tr>
-      <tr><td><code>quest.foes</code>, <code>quest.foeCount</code>, <code>quest.startHp</code>, <code>quest.gold</code> (all quests, a biome region's, a faction's)</td><td>the quest card (<code>questStamp</code>, <code>startHpShare</code>)</td><td>add %, add, set</td><td>Blood Moon, foes +40% and +1; a blizzard in the north, those quests' foes +25%</td></tr>
-      <tr><td><code>board.factionDeals</code> (a faction)</td><td>the board's faction deals</td><td>add</td><td>a war between A and B, +0.5 of their quests a week</td></tr>
-      <tr><td><code>unit.morale</code></td><td>Morale (the moodlets)</td><td>add points</td><td>Heartbroken −15 for 12 weeks; Raided, everyone</td></tr>
-      <tr><td><code>pair.opinion</code></td><td>relationships</td><td>add points</td><td>an interaction, ±6 for 24 weeks</td></tr>
-    </tbody>
-  </table></div>
+  <p><b>What a condition can change:</b> a building's goods, how fast a need is used, the Market's stock, the Inn's recruits, the quests' foes and pay (all quests, one region's, or one faction's), how often a faction's work comes, a merc's Morale, and what two mercs think of each other.</p>
   <ul>
-    <li><b>Stacking:</b> the same kind on the same target refreshes (the larger value, the longer time). Different kinds on one stat combine: percents add, multipliers multiply, and nothing goes below zero.</li>
-    <li><b>Time:</b> weeks count down at the week's end; a <i>while</i> condition ends when its test fails. Morale moodlets keep the settled size rule (point 444).</li>
-    <li><b>The "why":</b> every number the player sees lists the conditions behind it (the Blueprint's rule), so "Mine 12 → 6" says "Shaft Collapse −50%".</li>
-    <li><b>The list the player sees:</b> a Conditions panel for the company, buffs and debuffs apart, each line its name, its effect in plain numbers, its source and its weeks left. Each unit's card lists its own (its moodlets in the Morale list). The board and the base show a slim strip of icons; the week's paper reads the same list for "This week".</li>
+    <li><b>Stacking:</b> the same condition again refreshes it. Different conditions add up; nothing drops below zero.</li>
+    <li><b>The why:</b> every number the player sees names the conditions behind it, so the Mine's 12 → 6 says "Shaft Collapse −50%".</li>
+    <li><b>The Conditions panel:</b> the company's list, buffs and debuffs apart, each line with its name, what it changes, where it came from and the weeks left. Each merc's card lists its own (its moodlets in the Morale list). The board and the base show a slim strip of icons, and the week's paper reads the same list for "This week".</li>
   </ul>
+
   <h3>Who spawns conditions</h3>
   <div class="scroll"><table>
     <thead><tr><th>Spawner</th><th>Conditions</th></tr></thead>
     <tbody>
-      <tr><td><b>Events</b></td><td>Each row lists what it spawns. Shaft Collapse spawns "Mine −50%, 1 week"; a war breaking out spawns "War between A and B: +0.5 of their quests a week, 10 weeks".</td></tr>
+      <tr><td><b>Events</b></td><td>Each event lists what it spawns. Shaft Collapse spawns "Mine −50%, 1 week"; a war breaking out spawns "War between A and B: +0.5 of their quests a week, 10 weeks".</td></tr>
       <tr><td><b>Relationships</b></td><td>The moodlets and opinion conditions (the Relationships page's table).</td></tr>
       <tr><td><b>The calendar</b></td><td>Winter: the gatherers' food −100% for its 3 weeks.</td></tr>
       <tr><td><b>Raids</b></td><td>A raid left or lost: "Raided" on everyone (point 470), with the gold taken.</td></tr>
@@ -221,7 +204,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   </table></div>
 
   <h3>2. Events: what happens, one table</h3>
-  <p>An event is one row; adding an event is adding a row, and a scenario adds, removes or reweights rows (FT-017). An event happens on one week. It has no duration of its own: what lasts is the conditions it spawns. Any system may post an event (a war's end, with its winner, is posted by the faction system when its condition runs out).</p>
+  <p>An event happens on one week. Adding an event to the game is adding one entry to the list; a scenario adds, removes or reweights them (FT-017). It has no duration of its own: what lasts is the conditions it spawns. Any system may post an event (a war's end, with its winner, is posted by the faction system when its condition runs out).</p>
   <div class="scroll"><table>
     <thead><tr><th>Field</th><th>What it holds</th></tr></thead>
     <tbody>
@@ -416,8 +399,9 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h2>Idea dump</h2>
   <p class="note">New ideas land here first, dated, then move up once settled.</p>
   <ul>
+    <li><span class="d">2026-11-26</span>Point 474: the engine detail (stat keys, read functions) taken off the page; conditions described as the player and the design see them.</li>
     <li><span class="d">2026-11-26</span>Point 473: special quests have their own slot, a deadline (sometimes one week), harder, about an ordinary quest's rewards, a printed consequence.</li>
-    <li><span class="d">2026-11-26</span>Point 472: the system rekeyed: conditions (the buff and debuff list, the Blueprint's modifiers with weeks, read by stat keys) and events (which spawn them) are two mechanisms.</li>
+    <li><span class="d">2026-11-26</span>Point 472: the system rekeyed: conditions (the buff and debuff list) and events (which spawn them) are two mechanisms.</li>
     <li><span class="d">2026-11-26</span>Point 471: no chains, no shared bad-week budget; choices only through the board. The system is settled.</li>
     <li><span class="d">2026-11-26</span>Point 470: star and class are separate (the random conditions pop up, faction gifts do not); an ignored or lost raid costs gold and a bad moodlet.</li>
     <li><span class="d">2026-11-26</span>Point 469: events have a star, which sets the class and the memory's rarity; moodlet items later; the calendar designed: year numbers, everything dated on it, the top bar, Coming up and a year view, a new-year review.</li>
