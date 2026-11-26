@@ -1,0 +1,222 @@
+// D-1124: factions, part 2: faction quests and requests, weird mods, relation events (docs/design/factions.artifact.html "Faction quests",
+// "How a faction deal is rolled", "Weird mods", "Relation events: six shapes"; D-1103 points 386-408, 488-490). Golden tests on fixed
+// seeds: the faction-or-not odds and the faction weights, no faction deal below 10 or before the Embassy, the free favour (10 / 30 /
+// a request's 10%) and a relation event's split, the weird mod's damage (x0.6 the squad, x2.4 its answer), relation events' forecast,
+// length and cap of 2, the board's and the office's faction deals, and a win paying the favour.
+import { describe, expect, it } from 'vitest';
+import { P, newGame, workW } from '../src/engine';
+import type { GameState, Merc, Quest, RelationEvent } from '../src/engine/types';
+import { makeBuilding } from '../src/engine/base';
+import { seedRng } from '../src/engine/rng';
+import { fightLine, fightMerc } from '../src/engine/fight';
+import { makeBoard } from '../src/engine/quest/board';
+import { dealBoard, OFFICE } from '../src/engine/contracts';
+import { factionLoot } from '../src/engine/factions';
+import { bankRun } from '../src/engine/quest/run';
+import {
+  EMBASSY, FACTION, broughtBy, dealOdds, dealWeight, dealingFactions, factionsInDebt, favourKey, favourStamp, relationWeek, relationsOf, rollDeal, rollWeird,
+  runningRelations, stampDeal, weirdNeeds,
+} from '../src/engine/factions';
+
+/** A game with the Embassy built (factions open) and some factions' favour set. */
+function withFavour(fav: Record<string, number>, seed = 5): GameState {
+  const s = newGame({ seed });
+  s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20);
+  s.factions = { lanes: {}, blueprints: [], searches: [] };
+  for (const [id, n] of Object.entries(fav)) s.stock[favourKey(id)] = n;
+  return s;
+}
+const r3 = (x: number): number => Math.round(x * 1000) / 1000;
+/** `n` faction-or-not rolls of a slot on a fixed rng: how many came up a faction deal, by faction id. */
+function tallyRolls(s: GameState, slot: 'quest' | 'offer', n: number, slots: number, kinds: string[] = ['supply', 'loan']): Record<string, number> {
+  s.rng = seedRng(42);
+  const out: Record<string, number> = {};
+  for (let i = 0; i < n; i++) { const d = rollDeal(s, slot, slots, kinds); if (d) out[d.faction.id] = (out[d.faction.id] ?? 0) + 1; }
+  return out;
+}
+
+describe('the faction-or-not roll (D-1103 points 402, 405, 407)', () => {
+  it('weighs a faction 1 from favour 10, +1 at each value step (40, 160, 640): 4 at the top', () => {
+    const s = withFavour({ woods: 9.9, horde: 10, isles: 40, throne: 160, kingdom: 640, empire: 1000 });
+    expect(['woods', 'horde', 'isles', 'throne', 'kingdom', 'empire'].map(id => dealWeight(s, id))).toEqual([0, 1, 2, 3, 4, 4]);
+  });
+  it('reaches about one deal a week at the cap (0.17 a card, 0.11 an offer), scaled by the weights below it', () => {
+    const cap = withFavour({ empire: 1000 });
+    expect(r3(dealOdds(cap, 'quest'))).toBe(0.167);
+    expect(r3(dealOdds(cap, 'offer'))).toBe(0.111);
+    expect(r3(4 * dealOdds(cap, 'quest') + 3 * dealOdds(cap, 'offer'))).toBe(1);
+    const four = withFavour({ woods: 10, horde: 10, isles: 10, throne: 10 });
+    expect(r3(dealOdds(four, 'quest'))).toBe(0.167); // four at 10 reach the cap too (point 407)
+    const one = withFavour({ woods: 10 });
+    expect(r3(dealOdds(one, 'quest'))).toBe(0.042);  // a quarter of the cap
+    const over = withFavour({ empire: 1000, woods: 1000 });
+    expect(r3(dealOdds(over, 'quest'))).toBe(0.167); // capped
+  });
+  it('at a fixed seed: 1200 card rolls with one faction at 1000 and seven at 10 give it about 4 / 11 of the deals', () => {
+    const s = withFavour({ empire: 1000, jarldom: 10, kingdom: 10, isles: 10, tribes: 10, bazaar: 10, woods: 10, throne: 10 });
+    const t = tallyRolls(s, 'quest', 1200, 4);
+    expect(t).toEqual({ empire: 67, bazaar: 27, isles: 19, jarldom: 19, kingdom: 19, throne: 16, tribes: 17, woods: 19 });
+    // 203 deals of 1200 (0.17 a card); the empire's 67 of 203 = 0.33, about its 4 / 11
+  });
+  it('deals nothing before the Embassy or below 10, and draws nothing then (a game without factions plays as before)', () => {
+    const none = newGame({ seed: 5 });
+    none.stock[favourKey('woods')] = 500;
+    const before = [...none.rng];
+    expect(rollDeal(none, 'quest', 4)).toBeNull();
+    expect(none.rng).toEqual(before);
+    expect(dealingFactions(none)).toEqual([]);
+    const low = withFavour({ woods: 9.9, horde: -30 });
+    const r0 = [...low.rng];
+    expect(rollDeal(low, 'offer', 3, ['supply'])).toBeNull();
+    expect(low.rng).toEqual(r0);
+    expect(factionsInDebt(low).map(f => f.id)).toEqual(['horde']);
+  });
+});
+
+describe('the free favour (D-1103 points 402, 489)', () => {
+  it('a quest 10% of its budget (30% with a weird mod), a request 10% of its surplus, at 5 gold a point', () => {
+    const s = withFavour({ woods: 40 });
+    expect(favourStamp(s, 'woods', P.factionDeals.bonus.quest, 684)).toEqual({ woods: 13.7 });  // medium at Lv 11: 68.4 WP → 14 (the page)
+    expect(favourStamp(s, 'woods', P.factionDeals.bonus.weird, 684)).toEqual({ woods: 41 });    // → 41
+    expect(favourStamp(s, 'woods', P.factionDeals.bonus.request, 300)).toEqual({ woods: 6 });
+  });
+  it('a conflict side x1.5 and the other side x-1; an alliance x0.5 to each ally', () => {
+    const s = withFavour({ woods: 40, horde: 40, isles: 40, empire: 40 });
+    s.week = 10;
+    s.factions!.relations = [
+      { id: 'rel1', a: 'woods', b: 'horde', kind: 'military', stance: 'conflict', announced: 3, starts: 7, ends: 16 },
+      { id: 'rel2', a: 'isles', b: 'empire', kind: 'trade', stance: 'alliance', announced: 3, starts: 7, ends: 16 },
+    ];
+    expect(favourStamp(s, 'woods', 0.1, 1000)).toEqual({ woods: 30, horde: -20 });  // 15% / -10%
+    expect(favourStamp(s, 'horde', 0.3, 1000)).toEqual({ horde: 90, woods: -60 });  // 45% / -30%
+    expect(favourStamp(s, 'empire', 0.1, 1000)).toEqual({ empire: 10, isles: 10 }); // 5% each
+    expect(favourStamp(s, 'empire', 0.3, 1000)).toEqual({ empire: 30, isles: 30 }); // 15% each
+  });
+});
+
+describe('weird mods (D-1103 points 402-407)', () => {
+  it('rolls one of 26 answers, the faction\'s skills and race x5', () => {
+    const r = seedRng(3), seen: Record<string, number> = {};
+    for (let i = 0; i < 2000; i++) { const w = rollWeird(r, FACTION.woods!); const k = w.kind === 'skill' ? w.skill : w.race; seen[k] = (seen[k] ?? 0) + 1; }
+    expect(Object.keys(seen).length).toBe(26);
+    // the elves' Nature, Lore and elf at 5 / 38 each (263 of 2000), any other answer 1 / 38 (53)
+    expect({ Nature: seen.Nature, Lore: seen.Lore, elf: seen.elf, Cooking: seen.Cooking, orc: seen.orc }).toEqual({ Nature: 229, Lore: 279, elf: 259, Cooking: 43, orc: 56 });
+    expect(weirdNeeds({ kind: 'skill', skill: 'Negotiation' })).toBe('needs: Negotiation');
+    expect(weirdNeeds({ kind: 'race', race: 'elf' })).toBe('needs: an elf');
+    expect(weirdNeeds({ kind: 'race', race: 'orc' })).toBe('needs: an orc');
+  });
+  it('the squad deals x0.6; a merc with the answer hits x4 on top (x2.4 net); a skill answer fights at its level in X', () => {
+    const s = newGame({ seed: 5 }), ms = s.roster.mercs.slice(0, 3), hp = Object.fromEntries(ms.map(m => [m.id, 100]));
+    const plain = fightLine(s, ms, hp);
+    const raceOf = (m: Merc): string => m.traits.find(t => t.kind === 'race')!.name;
+    const race = raceOf(ms[0]!), w = { kind: 'race' as const, race };
+    const weird = fightLine(s, ms, hp, undefined, undefined, w);
+    ms.forEach((m, i) => expect(r3(weird[i]!.dps / plain[i]!.dps)).toBe(raceOf(m) === race ? 2.4 : 0.6));
+    // a skill answer: its damage read at its ability level in X, x2.4
+    const m = ms[0]!, skill = Object.keys(m.skills).find(k => !['Melee', 'Ranged', 'Magic', 'Spirit'].includes(k))!;
+    const f = fightLine(s, [m], hp, undefined, undefined, { kind: 'skill', skill })[0]!, base = fightMerc(s, m, 100);
+    expect(f.skill).toBe(skill);
+    expect(r3(f.dps / base.dps)).toBe(r3(2.4 * workW(f.level) / workW(base.level) / (base.improvised ? P.fight.improvised : 1)));
+    expect({ skill, level: f.level, ratio: r3(f.dps / base.dps) }).toEqual({ skill: 'Nature', level: 1.085, ratio: 2.327 });
+  });
+});
+
+describe('relation events (D-1103 points 387-393, 488)', () => {
+  it('a 1-in-24 chance a week while fewer than 2 run; forecast 3 weeks ahead, 8-12 weeks long; a conflict ends with a winner', () => {
+    const s = newGame({ seed: 5 }), news: string[] = [], seen: RelationEvent[] = [];
+    for (let w = 1; w <= 400; w++) {
+      s.week = w;
+      for (const l of relationWeek(s, [])) news.push(`week ${w}: ${l}`);
+      for (const e of relationsOf(s)) if (!seen.includes(e)) seen.push(e);
+      expect(relationsOf(s).length).toBeLessThanOrEqual(2);
+      const busy = relationsOf(s).flatMap(e => [e.a, e.b]);
+      expect(new Set(busy).size).toBe(busy.length); // a faction is in one event at most
+    }
+    for (const e of seen) {
+      expect(e.starts - e.announced).toBe(1 + P.factionDeals.relation.forecast);
+      expect(e.ends - e.starts + 1).toBeGreaterThanOrEqual(8);
+      expect(e.ends - e.starts + 1).toBeLessThanOrEqual(12);
+    }
+    expect(seen.filter(e => e.stance === 'conflict' && e.ends < 400).every(e => e.winner === e.a || e.winner === e.b)).toBe(true);
+    expect({ events: seen.length, first: news.slice(0, 3) }).toEqual({ events: 17, first: [
+      'week 14: News: Northern Jarldom and Western Kingdom are heading for a military alliance; it starts in week 18 and lasts to week 27. Both sides will bring combat quests.',
+      'week 17: News: the military alliance between Northern Jarldom and Western Kingdom begins next week (to week 27).',
+      'week 27: News: the military alliance between Northern Jarldom and Western Kingdom has ended.',
+    ] });
+  });
+  it('a running event adds 0.5 deals a week from its sides past 10, its kind deciding the slot', () => {
+    const s = withFavour({ woods: 10, horde: 10 });
+    s.week = 10;
+    s.factions!.relations = [{ id: 'rel1', a: 'woods', b: 'horde', kind: 'military', stance: 'conflict', announced: 3, starts: 7, ends: 16 }];
+    // the plain odds (2 factions at 10: half the cap) plus the event's 0.5 over 4 cards
+    const t = tallyRolls(s, 'quest', 1200, 4);
+    expect(t).toEqual({ woods: 119, horde: 131 }); // 250 of 1200: 0.083 (half the cap) + 0.125 (0.5 over 4 cards) a card
+    expect(runningRelations(s).length).toBe(1);
+    // a military event adds nothing to the office's offers
+    const o = tallyRolls(s, 'offer', 1200, 3);
+    expect(o).toEqual({ horde: 44, woods: 30 }); // 74 of 1200: the plain 0.056 an offer only
+    // a trade event deals Supply offers (an office that deals only Supply still takes them); an intelligence event Merc loans (none at a Supply-only office)
+    s.factions!.relations = [{ id: 'rel1', a: 'woods', b: 'horde', kind: 'trade', stance: 'alliance', announced: 3, starts: 7, ends: 16 }];
+    s.rng = seedRng(7);
+    const ev = Array.from({ length: 600 }, () => rollDeal(s, 'offer', 3, ['supply'])).filter(d => d?.event).length;
+    expect(ev).toBe(104); // 600 x 0.5 / 3 = 100 expected
+    s.factions!.relations[0]!.kind = 'intelligence';
+    expect(Array.from({ length: 600 }, () => rollDeal(s, 'offer', 3, ['supply'])).filter(d => d?.event).length).toBe(0);
+  });
+});
+
+describe('the board and the office (D-1103 points 397-402)', () => {
+  it('a faction card: the envoy, its free favour, a weird mod half the time, its reward from the faction\'s table with a Favour row', () => {
+    const s = withFavour({ empire: 1000, woods: 1000, horde: 1000, isles: 1000 });
+    let cards: Quest[] = [];
+    for (let w = 0; w < 20 && cards.filter(q => q.faction).length < 3; w++) { s.rng = seedRng(100 + w); cards = [...cards, ...makeBoard(s)]; }
+    const f = cards.filter(q => q.faction).slice(0, 3);
+    expect(f.map(q => ({ d: q.difficulty, f: q.faction!.id, weird: q.faction!.weird ?? null, favour: q.faction!.favour, foot: broughtBy(q.faction), hook: q.hook }))).toEqual([
+      { d: 'easy', f: 'empire', favour: { empire: 0.4 }, foot: 'Brought by Yuki, court scribe of Eastern Empire', weird: null,
+        hook: 'To the honoured captain, greetings. Her Radiance wonders, humbly, whether you might look into the demons near the volcano.' },
+      { d: 'easy', f: 'woods', favour: { woods: 1.1 }, foot: 'Brought by Bryn, emissary of Elven Woods', weird: { kind: 'race', race: 'easterner' },
+        hook: 'Where the town on trial lies grey and still, / the inquisitors wake. The fort shall bring them ill.' },
+      { d: 'easy', f: 'isles', favour: { isles: 1.1 }, foot: 'Brought by Dariush, trade captain of Southern Isles', weird: { kind: 'race', race: 'wolfkin' },
+        hook: 'Ahoy, friend! There be vampires at the empty chapel, and the Prince wants ’em gone. What say ye?' },
+    ]); // Lv 1 easy cards: tiny budgets, so tenths of a point (10%; 30% with a weird mod)
+  });
+  it('a faction pull: its own table with the Favour row at Common, the budget left at 5 gold a point', () => {
+    const s = withFavour({ woods: 40 }), kinds: Record<string, number> = {};
+    s.rng = seedRng(9);
+    for (let i = 0; i < 400; i++) for (const d of factionLoot(s, 'woods', 684, { difficulty: 'medium', level: 11, deal: true }).drops) {
+      const k = d.kind === 'goods' ? (d.good === favourKey('woods') ? 'favour' : 'goods') : d.kind === 'item' ? `${d.item.kind}${d.item.form ? `:${d.item.form}` : ''}` : d.kind === 'ticket' ? d.ticket.kind : d.kind;
+      kinds[k] = (kinds[k] ?? 0) + 1;
+      if (k === 'favour' && d.kind === 'goods') expect(d.value).toBe(d.qty * 5);
+    }
+    // the elves lean XP items (every Skill XP form x5) and deal their own specific raise and Skill XP; the Favour row takes the budget left
+    expect(kinds).toEqual({ 'addSkill:martial': 1, annul: 1, box: 23, favour: 44, goods: 80, heal: 6, 'raise:best': 2, 'raise:specific': 12, 'raise:volatile': 1, recruit: 5,
+      rerollAttack: 1, 'skillXp:generic': 15, 'skillXp:random': 83, 'skillXp:specific': 34 });
+  });
+  it('a won faction quest pays its free favour; a lost one pays none', () => {
+    const s = withFavour({ woods: 40 }), q = makeBoard(s)[0]!;
+    q.faction = stampDeal(s, { faction: FACTION.woods! }, q.id, q.budget, true);
+    const pay = (result: 'win' | 'wipe'): number => {
+      const t = structuredClone(s);
+      t.quest.run = { quest: q, squad: [], at: 0, hp: {}, banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, skillUse: {}, log: [], result } as never;
+      bankRun(t, []);
+      return t.stock[favourKey('woods')]!;
+    };
+    expect(pay('win')).toBe(40 + q.faction.favour.woods!);
+    expect(pay('wipe')).toBe(40);
+  });
+  it('the office: a faction offer leans the faction\'s goods, is sent by its envoy and pays its surplus as a faction pull', () => {
+    const s = withFavour({ isles: 1000, empire: 1000 });
+    s.base.buildings[OFFICE] = makeBuilding(OFFICE, 21);
+    const got: unknown[] = [];
+    for (let w = 0; w < 30 && got.length < 3; w++) {
+      s.rng = seedRng(200 + w);
+      dealBoard(s, []);
+      for (const o of s.contracts.offers) if (o.faction) got.push({ kind: o.kind, f: o.faction.id, text: o.text, favour: o.faction.favour });
+    }
+    expect(got).toEqual([
+      { f: 'isles', favour: { isles: 0.1 }, kind: 'supply', text: 'Tiare, trade captain of Southern Isles, wants 1 wood for 13 gold.' },
+      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'Ren, court scribe of Eastern Empire, wants 1 water for 13 gold.' },
+      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'Jian, court scribe of Eastern Empire, wants 1 vegetables for 13 gold.' },
+    ]); // a tier-1 office at threat Lv 1: one Supply a week, S about 3 gold (paid in gold: under a favour point)
+  });
+});

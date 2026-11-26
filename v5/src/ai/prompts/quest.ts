@@ -32,12 +32,12 @@ export function questPrompt(r: QuestReq): AiPrompt {
   }
   // D-1124 (D-1103 point 397): a faction quest is brought by the faction's envoy, in the faction's voice (the roster's story, form, voice, sample)
   const f = r.faction;
-  if (f) lines.splice(1, 0, `It comes from ${f.name}: ${f.story} ${f.form}`);
+  if (f) lines.splice(1, 0, `It comes from ${f.name}: ${f.story.split('. ')[0]!.replace(/\.?$/, '.')} ${f.form}`); // the story's first sentence (cheap models: short)
   lines.push(
     `foes: ${num(r.foes)} different foe names, singular, one to three words each, as "Bone Hound".`,
     ...(r.boss !== false ? [`boss: the boss's name, one to three words, built on the word ${r.bossWord}.`] : []), // E-0387 section 9: easy has no boss
     "title: the card's headline, two to four words naming the foes, the place or the prize.",
-    f ? `hook: the ${f.envoy}'s words giving the job, under thirty words: the foes, the place and the job: ${r.goal}. ${f.voice} As: "${f.line}"`
+    f ? `hook: the ${f.envoy}'s words giving this job, under thirty words: the foes, the place and the job: ${r.goal}. Voice: ${f.voice} The voice in another job: "${f.line}"`
       : `hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: ${r.goal}. As: "${CRIER[hash(r.id) % CRIER.length]}"`,
     ...(f ? [`envoy: the ${f.envoy}'s first name, one word.`] : []),
   );

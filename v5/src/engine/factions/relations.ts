@@ -41,10 +41,10 @@ const names = (e: RelationEvent): string => `${FACTION[e.a]?.name ?? e.a} and ${
 /** An event in words, both UIs: "War: Northern Jarldom and Orc Horde, weeks 14-23 (combat quests from both sides)". */
 export function relationText(s: GameState, e: RelationEvent): string {
   const when = e.starts > s.week ? `starts week ${e.starts} (in ${e.starts - s.week} week${e.starts - s.week === 1 ? '' : 's'}), runs to week ${e.ends}` : `weeks ${e.starts}-${e.ends}, ${e.ends - s.week + 1} left`;
-  const F = P.factionDeals.stance[e.stance]!, pc = (x: number): string => `${x > 0 ? '+' : '−'}${Math.round(Math.abs(x) * 100)}%`;
+  const D = P.factionDeals, F = D.stance[e.stance]!, pc = (k: number): string => `${Math.round(Math.abs(k) * D.bonus.quest * 100)}% of a quest's budget (${Math.round(Math.abs(k) * D.bonus.weird * 100)}% with a weird mod)`;
   const favour = e.stance === 'conflict'
-    ? `a side's work pays its faction ${pc(F.side)} of the usual free favour and costs the other side ${pc(F.other).slice(1)} of it`
-    : `an ally's work pays each ally ${pc(F.side).slice(1)} of the usual free favour`;
+    ? `a side's quest pays its faction ${pc(F.side)} as free favour and costs the other side ${pc(F.other)}`
+    : `an ally's quest pays each ally ${pc(F.side)} as free favour`;
   return `${shapeName(e)}: ${names(e)}, ${when}. Both sides bring ${KIND_DEALS[e.kind]}; ${favour}.`;
 }
 

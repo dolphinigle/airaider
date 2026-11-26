@@ -92,13 +92,13 @@ export const favourPoints = (gold: number): number => gold / (P.factions.favourW
 /**
  * Points 402, 489: the free favour a won deal pays, by faction: `share` of `gold` (a quest's 10%, 30% with a weird mod, of its budget; a
  * request's 10% of its surplus); while its faction is a side of a running relation event, a conflict's x1.5 to it and x-1 to the other side,
- * an alliance's x0.5 to each ally. Whole points.
+ * an alliance's x0.5 to each ally. To a tenth of a point (favour is fractional, as the Embassy makes it).
  */
 export function favourStamp(s: GameState, id: string, share: number, gold: number): Record<string, number> {
-  const pts = favourPoints(share * gold), e = relationOf(s, id);
-  if (!e) return { [id]: Math.round(pts) };
+  const pts = favourPoints(share * gold), e = relationOf(s, id), r1 = (x: number): number => Math.round(x * 10) / 10;
+  if (!e) return { [id]: r1(pts) };
   const k = P.factionDeals.stance[e.stance]!;
-  return { [id]: Math.round(pts * k.side), [otherSide(e, id)]: Math.round(pts * k.other) };
+  return { [id]: r1(pts * k.side), [otherSide(e, id)]: r1(pts * k.other) };
 }
 /** Pay a won deal's free favour (outside its budget); before the Embassy nothing moves (addFavour). Returns the report lines. */
 export function payFavour(s: GameState, d: DealFaction | undefined, why: string): string[] {

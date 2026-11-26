@@ -125,7 +125,7 @@ function dealSupply(s: GameState, pay: OfficePay, dealt: DealPick | null = null)
   const qty = Math.max(1, Math.round(wp / goodValue(good))), price = Math.round(qty * supplyUnit(good));
   const o: SupplyOffer = { id, kind: 'supply', status: 'open', client: clientOf(s, id), good, qty, price, text: '' };
   if (dealt) { o.faction = stampDeal(s, dealt, id, Math.max(0, price - qty * goldValue(good)), false); o.client = senderOf(o.faction, o.client); }
-  o.text = `${o.client} wants ${qty} ${good} for ${price} gold.`;
+  o.text = `${o.client}${o.faction ? ',' : ''} wants ${qty} ${good} for ${price} gold.`;
   return o;
 }
 function dealLoan(s: GameState, pay: OfficePay, dealt: DealPick | null = null): LoanOffer {
@@ -142,7 +142,7 @@ function dealLoan(s: GameState, pay: OfficePay, dealt: DealPick | null = null): 
     const pull = factionLoot(s, dealt.faction.id, pay.gold, { difficulty: 'easy', level: pay.level, deal: true, from: 'contract' });
     o.pay = { gold: week + pull.gold, drops: pull.drops };
   }
-  o.text = `${o.client} needs a hand with ${skill} (Lv ${level} or better) for the week: ${payWords(o)} and ${xp} ${skill} XP for whoever goes.`;
+  o.text = `${o.client}${o.faction ? ',' : ''} needs a hand with ${skill} (Lv ${level} or better) for the week: ${payWords(o)} and ${xp} ${skill} XP for whoever goes.`;
   return o;
 }
 
