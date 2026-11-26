@@ -5,11 +5,11 @@
 import { P, levelValue } from '../params';
 import { chance, float, int, pick, shuffle, weighted } from '../rng';
 import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, ENEMY_TYPES, LOCATIONS, LOCATION_TYPES, LOCATION_TYPE_NAMES, STARRED_MODS, WEATHER_LABEL, elementType, locationOf, type BattleMod, type Curio, type DamageType, type HazardKind, type HoldKind, type Location, locationAt, locationsFor, type SkillName, type StarredMod } from '../data';
-import type { CheckPrize, Difficulty, Drop, GameState, Merc, Quest, QuestNode, QuestPlace, Run, TargetKind } from '../types';
+import type { CheckPrize, Difficulty, Drop, GameState, Merc, Quest, QuestNode, QuestPlace, QuestThreat, Run, TargetKind } from '../types';
 import { HAZARD_WORD, prizeKind } from '../data/checks';
 import { hash, hashPick, newId } from '../util';
 import { questDeal, questFoes, questPlace, questRequest, questText } from '../text';
-import { factionHook, factionLoot, factionOf, leanPick, rollDeal, stampDeal, type DealPick } from '../factions';
+import { FACTION, envoyName, factionHook, factionLoot, factionOf, leanPick, rollDeal, rollWeird, stampDeal, type DealPick } from '../factions';
 import { edgeState, power } from '../fight';
 import { dealLine, fightSlots } from '../fight/foes';
 import { abilityLevel } from '../roster';
@@ -340,14 +340,15 @@ export const targetingOpen = (s: GameState): boolean => (s.base.buildings['War R
 export const questTier = levelTier;
 
 /** One quest's skeleton: level, enemy type, mods, the node line with each fight's foes (D-0305, D-0310, E-0387). Drops and gold come after (fillRewards). */
-function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, squad: Merc[], used?: Set<string>, dealt: DealPick | null = null): Quest {
+function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, squad: Merc[], used?: Set<string>, dealt: DealPick | null = null, o: { foe?: string; payLevel?: number } = {}): Quest {
   const r = s.rng, q = P.quest;
   const id = newId(s, 'q'), level = Math.max(1, baseLevel); // R88 (D-1103 point 51): every card at the squad's level, no level offset
   // E-0387 (D-1103 points 144-152): the enemy type fixes Weak and Resist (Storm = Lightning, Dark = Chaos); Bandits have none; Unknown
   // keeps D-0310's deal of about 3 ordered pairs or none, of Physical, Fire, Frost, Lightning and Chaos (never Spirit, point 144)
   // D-1103 point 338: an enemy type with no leaned LOCATION left free this week is not dealt (only then does the pick differ)
   const leanFree = (e: string): boolean => LOCATION_TYPE_NAMES.some(t => (LOCATION_TYPES[t]?.lean[e] ?? 0) > 0 && locationsFor(t, e).some(l => !used?.has(l.dir)));
-  let type = pick(r, ENEMY_TYPES);
+  // D-1127: a threat card names its foes (the raid's bandits, the debtor's soldiers)
+  let type = (o.foe ? ENEMY_TYPES.find(t => t.name === o.foe) : undefined) ?? pick(r, ENEMY_TYPES);
   if (used?.size && !leanFree(type.name)) { const ok = ENEMY_TYPES.filter(t => leanFree(t.name)); if (ok.length) type = pick(r, ok); }
   let weak: DamageType | null, resist: DamageType | null;
   const pairs: ([DamageType, DamageType] | null)[] = [];
@@ -369,7 +370,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
   const gaps = Math.max(1, len.fights - 1), after = Array<number>(len.fights).fill(0); // checks after fight i (never after the boss)
   shuffle(r, Array.from({ length: gaps }, (_, i) => i)).forEach((g, k) => { if (k < checks) after[g]!++; });
   if (checks > gaps) after[gaps - 1]! += checks - gaps;
-  const wp = questWp(s, level), budget = Math.round(questBudget(s, size, difficulty, wp) * hazardPay(difficulty, len.fights, Math.max(0, checks - 1))); // D-1103 point 317
+  const wp = questWp(s, o.payLevel ?? level), budget = Math.round(questBudget(s, size, difficulty, wp) * hazardPay(difficulty, len.fights, Math.max(0, checks - 1))); // D-1103 point 317
   const nodes: QuestNode[] = [];
   const check = (): void => { nodes.push({ kind: 'check', skill: 'Athletics', place: '', prize: null, ends: false }); };
   // D-1102 point 7 (the designer: "for easy quests, just make it a skill check and boss battles"): a one-fight quest's checks come before its boss
@@ -412,12 +413,13 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
  * point 154) and the last fight's share going with every other piece to the treasure node after it. The paid total is unchanged.
  */
 function fillRewards(s: GameState, q: Quest, tilt: readonly string[], squad: Merc[]): void {
+  // D-1127: a debtor's raid carries its faction for the weird mod only: it pays from the general table (no Favour row; the debt stays)
   // D-1100 (D-1099 point 16): the card pays its difficulty's share of the budget in gold (70 / 60 / 50 / 40%), the rest goes to the loot engine (its own gold on top)
   // D-1126 (point 478): a danger's "rewards +N%" raises the card's whole reward (its budget, both halves)
   const budget = Math.round(q.budget * (q.rewardMult ?? 1));
   const half = Math.round(budget * goldShare(q.difficulty)), odds = difficultyOdds(q.difficulty);
   // D-1124 (D-1103 point 398): a faction quest pulls from its faction's own table, with the Favour row (point 399)
-  const pull = q.faction ? factionLoot(s, q.faction.id, budget - half, { difficulty: q.difficulty, level: q.level, deal: true, lean: tilt, leanMult: leanMult(s), from: 'quest' })
+  const pull = q.faction && !q.threat ? factionLoot(s, q.faction.id, budget - half, { difficulty: q.difficulty, level: q.level, deal: true, lean: tilt, leanMult: leanMult(s), from: 'quest' })
     : loot(s, budget - half, { odds, gold: goldChance(q.difficulty), level: q.level, from: 'quest', lean: tilt, leanMult: leanMult(s) }); // D-1100 point 28: its difficulty's Gold chance // D-1099 point 6: each ticked kind leans its own row
   q.targeted = tilt.length > 0;
   const drops = [...pull.drops];
@@ -461,8 +463,10 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   const level = world;
   const two = boardSquad(s, squadSize(s));
   const standing = standingNightmare(s, last);
-  // D-1103 point 338: no two cards of a week at one LOCATION (a standing nightmare's place counts)
-  const used = new Set<string>(standing?.place ? [questLocation(standing).dir] : []);
+  // D-1127: the live threat cards stand to their deadline, one try: a squad sent on one, won or lost, ends it
+  const threats = s.quest.board.filter(q => q.threat && (q.stands ?? 0) >= s.week && last?.quest.id !== q.id);
+  // D-1103 point 338: no two cards of a week at one LOCATION (a standing nightmare's and a threat's place count)
+  const used = new Set<string>([...(standing?.place ? [questLocation(standing).dir] : []), ...threats.filter(q => q.place).map(q => questLocation(q).dir)]);
   // D-1124 (D-1103 point 402): each card first rolls faction-or-not (no draw while no faction deals work)
   const diffs = weeklyDiffs(s), n = diffs.length + (!standing && nightmareOpen(s) ? 1 : 0);
   const weekly = diffs.map(d => { const deal = rollDeal(s, 'quest', n); return makeQuest(s, d, cardSize(d, s), level, d === 'easy' ? two : squad, used, deal); }); // D-0991, D-1105
@@ -476,7 +480,31 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   for (const q of made) fillRewards(s, q, tilt, q.difficulty === 'easy' ? two : squad);
   for (const q of made) Object.assign(q.place, questSky(s, q)); // D-1103 point 248 (D-1114): a quest condition's weather wins over the deal (Dread Fog fog, Blood Moon night, a region's storm)
   for (const q of made) questRequest(s, q); // ui-ai.md: one quest card call per new board quest (a standing nightmare keeps its card)
-  return standing ? [...weekly, standing] : made;
+  return [...(standing ? [...weekly, standing] : made), ...threats];
+}
+
+/**
+ * D-1127 (D-1103 points 481-487; the Events page "Threats"): a threat card, an extra card on the board (never one of its places). Its
+ * level comes from Prestige like every quest's: a raid (or a debtor's) at the board's top open difficulty, the nightmare aside, a level
+ * above the world (P.threats.raidLevelUp), paid as the time's ordinary quests (its budget at the world level: "about the same rewards");
+ * the escape attempt at that difficulty held to medium, at the world level. A debtor's raid carries its faction for its weird mod, half
+ * the time (P.factionDeals.weirdChance), and pays no favour. It stands to `t.due` (its deadline); the conditions stamp it as any card.
+ */
+export function makeThreatQuest(s: GameState, t: QuestThreat): Quest {
+  const world = worldLevel(s, worldSquad(s)), top: Difficulty = hardOpen(s) ? 'hard' : mediumOpen(s) ? 'medium' : 'easy';
+  const d: Difficulty = t.kind === 'escape' && top === 'hard' ? 'medium' : top;
+  const level = t.kind === 'escape' ? world : Math.min(P.fight.table.length, world + P.threats.raidLevelUp);
+  const squad = d === 'easy' ? boardSquad(s, squadSize(s)) : boardSquad(s, 3);
+  const used = new Set(s.quest.board.filter(q => q.place).map(q => questLocation(q).dir));
+  const q = makeQuest(s, d, cardSize(d, s), level, squad, used, null, { ...(t.kind === 'raid' ? { foe: 'Bandits' } : t.kind === 'debt' ? { foe: 'Soldiers' } : {}), payLevel: world });
+  q.threat = t;
+  q.stands = t.due;
+  const f = t.faction ? FACTION[t.faction] : undefined;
+  if (f) q.faction = { id: f.id, envoy: envoyName(s, f, q.id), ...(float(s.rng) < P.factionDeals.weirdChance ? { weird: rollWeird(s.rng, f) } : {}), favour: {} };
+  Object.assign(q, questStamp(s, q));
+  fillRewards(s, q, targetingOpen(s) ? s.quest.target.kinds : [], squad);
+  Object.assign(q.place, questSky(s, q));
+  return q;
 }
 
 /**

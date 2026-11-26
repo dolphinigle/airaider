@@ -17,6 +17,7 @@ export interface FactionsState {
   blueprints: string[];    // owned for good: 'race:<race>' (a race's search, point 385), 't5:<building>' (its T5 upgrade, point 368)
   searches: string[];      // the races whose free search upgrade was clicked (the Kin notice may tick them)
   relations?: RelationEvent[]; // D-1124: the relation events forecast or running (at most P.factionDeals.relation.max)
+  standing?: Record<string, { best: number; band: 'ok' | 'out' | 'debt' }>; // D-1127: each faction's highest ladder step reached and its band (10 up, under 10, −10 down), for the standing notices
 }
 
 /**

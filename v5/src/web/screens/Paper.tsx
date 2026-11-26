@@ -46,6 +46,10 @@ export function Paper({ s, cs, send }: ScreenProps) {
         <h3 className="pp-h">Abroad</h3>
         {v.abroad.length ? <ul className="pp-list">{v.abroad.map((a, i) => <li key={i}>{a}</li>)}</ul> : <p className="note">All quiet between the factions.</p>}
       </div>
+      {v.moment && <div className="pp-sec" data-testid="paper-moment">{/* D-1127 (point 492): the moment of the week */}
+        <h3 className="pp-h">Moment of the week · {v.moment.names.join(' and ')}</h3>
+        <p>{v.moment.line}</p>
+      </div>}
       <div className="pp-sec" data-testid="paper-company">
         <h3 className="pp-h">In the company</h3>
         {v.company.length ? <ul className="pp-list">{v.company.map((a, i) => <li key={i}>{a}</li>)}</ul> : <p className="note">Nothing new.</p>}

@@ -24,12 +24,12 @@ import {
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Lean, Material, Merc, Quest, QuestDeal, Relic, Run, Ticket,
+  AbilityMod, AiRequest, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, Material, MomentReq, Merc, Quest, QuestDeal, Relic, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
 import { attackOf, bestSkill, handStars, improvisedAttack, rollCombat, skillLeans, styleOf, typeLeans, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, INITIALS, QUIRKS, STUFF, hashDeal } from './atoms';
-import { tiesAmong } from '../relations';
+import { blurb, tiesAmong } from '../relations';
 import { bossWord, materialLead, materialName, questPlace, ticketPrefix } from './index';
 import { FACTION } from '../data/factions';
 import { envoyTitle } from '../factions/deals';
@@ -296,6 +296,22 @@ export function reportRequest(s: GameState): void {
   put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: s.week, speakers, fallback: { lines: r.notes.map(n => n.line) } });
 }
 
+/**
+ * D-1127 (D-1103 point 492): the paper's moment of the week, one call a week, asked as the week resolves and written ahead of the paper
+ * that shows it (its request lives through that week). The model gets the two mercs' data (persona, personality traits, sample lines,
+ * how each stands to the other: the blurb) and the place, good or bad; no featured trait. With the AI off the template stands.
+ */
+/** D-1127: where an interaction happened, in words: "at the Farm", "on the quest "X"", "around the fort" (the call's and the template's). */
+export const momentPlace = (i: Pick<Interaction, 'where' | 'at'>): string =>
+  i.where === 'quest' ? `on the quest "${i.at ?? ''}"` : i.where === 'building' ? `at the ${i.at ?? 'base'}` : 'around the fort';
+
+export function momentRequest(s: GameState, i: Interaction, fallback: string): void {
+  const a = findMerc(s, i.a), b = findMerc(s, i.b);
+  if (!a || !b) return;
+  const who = (x: Merc, y: Merc): MomentReq['pair'][number] => ({ name: x.name, persona: x.persona ?? '', traits: x.traits.filter(t => t.kind === 'personality').map(t => t.name), examples: voiceExamples(x), tie: blurb(s, x.id, y.id) });
+  put(s, { id: `moment:${s.week}`, kind: 'moment', ref: String(s.week), week: s.week + 1, good: i.good, place: momentPlace(i), pair: [who(a, b), who(b, a)], fallback: { line: fallback } });
+}
+
 // ------------------------------------------------------------ checking a reply against its request (request-only, pure)
 
 /** a clean line or null: a string within length, no digit (the engine prints every number), no markup; `m`: must hold {m} */
@@ -435,6 +451,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       const face = pickOne(o.face, FACE_NAMES);
       f(`n${i + 1}`, text ? { text, ...(face ? { face } : {}) } : null);
     }); break;
+    case 'moment': f('line', line(out.line, 160, { min: 10 })); break; // D-1127: one plain sentence
     case 'theme': {
       f('title', nameOf(out.title, 28, 3));
       f('flavor', line(out.flavor, 150, { min: 8 }));
@@ -481,7 +498,16 @@ export function applyAiText(s: GameState, cmd: Extract<Command, { t: 'aiText' }>
     case 'material': case 'forge': return applyFind(s, req, ok, ev);
     case 'theme': return applyTheme(s, req, ok, ev);
     case 'report': return applyReport(s, req, ok);
+    case 'moment': return applyMoment(s, req, ok);
   }
+}
+
+/** D-1127: the moment's line lands on its paper item and its memory (the week it was picked). */
+function applyMoment(s: GameState, req: Req<'moment'>, ok: Record<string, unknown>): void {
+  if (typeof ok.line !== 'string') return;
+  const wk = Number(req.ref), e = s.events?.log?.find(x => x.id === 'moment' && x.week === wk), m = (s.chronicle ?? []).find(x => x.kind === 'moment' && x.week === wk);
+  if (e) e.line = ok.line;
+  if (m) m.line = ok.line;
 }
 
 /** D-0720, D-0721: a quest of the prepared week takes the AI's picks (twists, checks, the Unknown pair); a quest on the shown board
@@ -672,5 +698,6 @@ function alive(s: GameState, r: AiRequest): boolean {
     case 'forge': return s.roster.relics.some(x => x.id === r.ref) || s.roster.forgeAhead?.relic === r.ref || s.inv?.combineAhead?.relic === r.ref; // D-0802: the relic being made this week
     case 'theme': return s.base.buildings[r.building]?.theme?.text === r.theme;
     case 'report': return s.report?.week === Number(r.ref);
+    case 'moment': return !!s.events?.log?.some(x => x.id === 'moment' && x.week === Number(r.ref));
   }
 }

@@ -29,10 +29,12 @@ import { hash, tally } from '../util';
 import { giftItem, giveItem, itemLabel } from '../inventory';
 import { addFavour } from '../factions';
 import { raceOf } from '../relations/kin';
-import { isHalt, yearOf, yearWeek } from '../calendar';
+import { isHalt, seasonAt, yearOf, yearWeek } from '../calendar';
 import { memoryText } from '../chronicle';
-import { CALENDAR_EVENTS, EVENTS, EVENT_BY_ID, KEY_EVENTS, WINTER, type EventDef, type EventKey } from './data';
+import { CALENDAR_EVENTS, POSTS, EVENTS, EVENT_BY_ID, KEY_EVENTS, WINTER, moodText, type EventDef, type EventKey } from './data';
 import { effectText } from './read';
+import { genderOf } from '../relations/kin';
+import { raceWord } from '../data';
 import { postEvent, pruneLog } from './post';
 
 const staffed = (s: GameState, building: string): boolean => (s.base.output[building] ?? 0) > 0;
@@ -53,6 +55,10 @@ export function fit(s: GameState, d: EventDef, week = s.week): number {
   const b = s.base.buildings, e = d.condition?.effect, g = d.give;
   if (d.tier && prestigeTier(s) < d.tier) return 0;
   if (d.thralls && !s.roster.thralls.length) return 0;
+  // D-1127 (point 487): the escape only while captives or thralls are held, one escape card at a time; (point 494) a mood event needs
+  // mercs to feel it, and its season (Warm Spell not in winter, Blossom Week in spring)
+  if (d.key === 'escape') return (s.roster.pens?.length ?? 0) + s.roster.thralls.length > 0 && !s.quest.board.some(q => q.threat?.kind === 'escape') ? 1 : 0;
+  if (d.mood) { const se = seasonAt(s, week).name; return !s.roster.mercs.length || (d.mood.season === 'spring' && se !== 'Spring') || (d.mood.season === 'notWinter' && se === 'Winter') ? 0 : 1; }
   if (e) switch (e.kind) {
     // D-0426: in a halt week (winter) the calendar already stops a halt building's food: no output event lands on it (no double halt, no wasted Bumper Harvest)
     case 'output': return !b[e.building] || (isHalt(s, week) && P.calendar.haltBuildings.includes(e.building)) ? 0 : staffed(s, e.building) ? 1 : e.pct > 0 ? 0.25 : 0;
@@ -70,6 +76,8 @@ export function fit(s: GameState, d: EventDef, week = s.week): number {
 
 /** The director's events that happened and those drawn ahead (its spacing, cooldowns and target rule read both). */
 const history = (s: GameState): PastEvent[] => [...(s.events?.past ?? []), ...(s.events?.ahead ?? [])];
+/** D-1127: a company mood event (its own roll: never counted in the bad and good rolls' spacing). */
+const isMood = (p: PastEvent): boolean => !!EVENT_BY_ID[p.id]?.mood;
 
 /**
  * Deal one event of a pool for `week`, or null. Types are weighed first (P.events.weights; a bad type's weight also by the scariness
@@ -77,9 +85,10 @@ const history = (s: GameState): PastEvent[] => [...(s.events?.past ?? []), ...(s
  * type's events by fit, cut by the cooldown. `taken`: targets already hit that week. D-1126: a bad event is drawn only as far ahead as
  * its forecast reaches (`lead`, the weeks from now), so its rumour always comes in time.
  */
-export function pickEvent(s: GameState, good: boolean, taken: ReadonlySet<string>, withNone: boolean, week = s.week, lead = P.events.leadWeeks): EventDef | null {
+export function pickEvent(s: GameState, good: boolean, taken: ReadonlySet<string>, withNone: boolean, week = s.week, lead = P.events.leadWeeks, mood = false): EventDef | null {
   const E = P.events, pool = good ? 'good' : 'bad', past = history(s);
-  const cands = EVENTS.filter(d => d.good === good && week >= (E.minWeek[pool][d.key] ?? 0) && d.forecast <= lead && !taken.has(d.target)
+  // D-1127: `mood` the mood roll's pool (company mood only); the bad and good rolls never deal one
+  const cands = EVENTS.filter(d => d.good === good && !!d.mood === mood && week >= (E.minWeek[pool][d.key] ?? 0) && d.forecast <= lead && !taken.has(d.target)
     && !past.some(p => p.target === d.target && p.week <= week && week - p.week < E.targetRepeatWeeks))
     .map(d => ({ d, w: fit(s, d, week) * (past.some(p => p.id === d.id && p.week <= week && week - p.week < E.cooldownWeeks) ? E.cooldownCut : 1) }))
     .filter(x => x.w > 0);
@@ -108,12 +117,15 @@ function drawWeek(s: GameState, wk: number, taken: Set<string>): void {
   if (wk === E.firstGoodWeek) add(pickEvent(s, true, taken, false, wk, lead));
   else if (wk === E.firstBadWeek) add(pickEvent(s, false, taken, false, wk, lead));
   else if (wk >= E.rollsFrom) {
-    const hist = history(s).filter(p => p.week < wk);
+    const hist = history(s).filter(p => p.week < wk && !isMood(p));
     const lastOf = (good?: boolean): number => hist.filter(p => good === undefined || p.good === good).reduce((a, p) => Math.max(a, p.week), 0);
     const calm = s.history.slice(-E.calmWeeks).some(h => h.hard);
     if (!calm && wk - lastOf(false) >= E.spacing.badGapWeeks && chance(s.rng, E.perRollChance.bad)) add(pickEvent(s, false, taken, true, wk, lead));
     if (chance(s.rng, E.perRollChance.good)) add(pickEvent(s, true, taken, true, wk, lead));
     if (!picks.length && wk - lastOf() >= E.spacing.maxQuietWeeks) add(pickEvent(s, true, taken, false, wk, lead));
+    // D-1127 (point 494): company mood, the third roll (after the two, so their draws stay as they were): good or bad evenly, the bad
+    // side skipped in the calm as the bad roll is
+    if (chance(s.rng, E.mood.chance)) { const good = chance(s.rng, E.mood.goodShare); if (good || !calm) add(pickEvent(s, good, taken, false, wk, lead, true)); }
   }
   for (const d of picks) ahead.push({ week: wk, id: d.id, target: d.target, good: d.good });
   s.rng = main;
@@ -175,10 +187,22 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
   }
 }
 
+/**
+ * D-1127 (point 494): a mood event's people: everyone, one race present among the mercs or one gender (picked now); the moodlet itself is
+ * given when the week resolves (events/threats.ts moodWeek), so it is felt this week. Returns the pick and the line it adds.
+ */
+function moodPick(s: GameState, d: EventDef): { who?: string; note: string } {
+  const m = d.mood!, k = P.moodlets.kinds[m.moodlet]!, of = m.who === 'race' ? raceOf : genderOf;
+  if (!s.roster.mercs.length) return { note: 'Nobody in the company to feel it.' }; // drawn ahead while mercs were here; all gone since
+  const who = m.who === 'all' ? undefined : pick(s.rng, [...new Set(s.roster.mercs.map(x => of(x)))].sort());
+  const whom = m.who === 'all' ? 'Everyone' : m.who === 'race' ? `Every ${raceWord(who!)}` : `Every ${who}`;
+  return { ...(who ? { who } : {}), note: `${whom}: ${k.label} (${k.points > 0 ? '+' : '−'}${Math.abs(k.points)} Morale points, ${k.weeks === 1 ? '1 week' : `${k.weeks} weeks`}).` };
+}
+
 /** One event happens now (a director's or a milestone's): what it gives, this week's `active`, and its post (a headline). */
 function happen(s: GameState, d: EventDef, poster: 'director' | 'milestone', ev: GameEvent[]): void {
-  const found: Ticket[] = [], note = dealNow(s, d, found);
-  s.events.active.push({ id: d.id, week: s.week, ...(note ? { note } : {}) });
+  const found: Ticket[] = [], mood = d.mood ? moodPick(s, d) : null, note = mood?.note ?? dealNow(s, d, found);
+  s.events.active.push({ id: d.id, week: s.week, ...(note ? { note } : {}), ...(mood?.who ? { who: mood.who } : {}) });
   const c = d.condition;
   postEvent(s, { id: d.id, poster, class: d.class, star: d.star, title: d.title, line: d.flavor, good: d.good, start: true,
     ...(c ? { conds: [c.id] } : {}), ...(note ? { gave: note } : {}) }, ev);
@@ -189,7 +213,7 @@ function happen(s: GameState, d: EventDef, poster: 'director' | 'milestone', ev:
 function rumour(s: GameState, d: EventDef, week: number, ev: GameEvent[]): void {
   const n = week - s.week, c = d.condition, when = n === 1 ? 'next week' : `in ${n} weeks (week ${week})`;
   postEvent(s, { id: 'rumour', poster: 'director', class: 'news', star: 1, title: 'Rumour', good: false, start: true, memory: false, about: { event: d.id, week },
-    line: `Word is, ${when}: ${d.title}${c ? ` (${effectText(c.effect)}, ${c.weeks === 1 ? '1 week' : `${c.weeks} weeks`})` : ''}.` }, ev);
+    line: `Word is, ${when}: ${d.title}${c ? ` (${effectText(c.effect)}, ${c.weeks === 1 ? '1 week' : `${c.weeks} weeks`})` : d.mood ? ` (${moodText(d)})` : ''}.` }, ev);
 }
 
 /**
@@ -206,6 +230,14 @@ function calendarWeek(s: GameState, ev: GameEvent[]): void {
   }
   if (isHalt(s, w) && !isHalt(s, w - 1)) postEvent(s, { id: C.winter.id, poster: 'calendar', class: C.winter.class, star: C.winter.star, title: C.winter.title, line: C.winter.flavor, good: false, start: true, conds: [WINTER.id] }, ev);
   if (w > 1 && !isHalt(s, w) && isHalt(s, w - 1)) postEvent(s, { id: C.spring.id, poster: 'calendar', class: C.spring.class, star: C.spring.star, title: C.spring.title, line: C.spring.flavor, good: true, start: true }, ev);
+  // D-1127 (point 493, the company's events): A year with the company, a 2★ notice, one per merc per year of service
+  for (const m of s.roster.mercs) {
+    const served = w - m.joined, years = served / P.calendar.yearWeeks;
+    if (served > 0 && Number.isInteger(years)) {
+      const text = `${m.name}: ${years === 1 ? 'a year' : `${years} years`} with the company.`;
+      postEvent(s, { id: 'co.year', poster: 'company', class: 'notice', star: POSTS.year.star, title: text, line: text, good: true, people: [m.id], start: true }, ev);
+    }
+  }
 }
 
 /**

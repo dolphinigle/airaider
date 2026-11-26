@@ -5,6 +5,7 @@ import { typeLabel } from '../../engine/data';
 import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardText, rareDrops, starText, targetingOpen, ticketShown, wareOffer, marketTicketText, placeTier, marketClosed, isHalt, projectDims, placeBonus, slotName, unplacePreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { foeText, makeFoes, HAZARD_WORD, hazardText, placeText, roomName } from '../../engine/index';
+import { threatLine } from '../../engine/events';
 import { NO_FACTION, answersWeird, broughtBy, dealFactionName, factionsOpen, favourWords, relationsOf, shapeName, weirdNeeds, weirdText } from '../../engine/index';
 import { metLines } from './roster';
 import { chipText } from './fight';
@@ -37,7 +38,8 @@ function factionCard(s: GameState, q: Quest): string[] {
   const d = q.faction;
   if (!d) return factionsOpen(s) ? [`     ${NO_FACTION}`] : [];
   return [
-    `     ${broughtBy(d)}. FACTION ${dealFactionName(d)} · free favour on a win: ${favourWords(d)}${d.event ? ` (${shapeName(relationsOf(s).find(e => e.id === d.event) ?? { kind: 'military', stance: 'conflict' })})` : ''}`,
+    q.threat ? `     FACTION ${dealFactionName(d)}, collecting its debt: no favour either way` // D-1127: a debtor's raid carries its faction for the weird mod only
+      : `     ${broughtBy(d)}. FACTION ${dealFactionName(d)} · free favour on a win: ${favourWords(d)}${d.event ? ` (${shapeName(relationsOf(s).find(e => e.id === d.event) ?? { kind: 'military', stance: 'conflict' })})` : ''}`,
     ...(d.weird ? [`     WEIRD MOD (${weirdNeeds(d.weird)}): ${weirdText(d.weird)}${s.quest.plan.quest === q.id && s.quest.plan.squad.length ? ` · your answers: ${s.quest.plan.squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m && answersWeird(m, d.weird!)).map(m => m.name).join(', ') || 'none'}` : ''}`] : []),
   ];
 }
@@ -48,7 +50,7 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
   const type = q.weak || q.resist ? ` · ${q.weak ? `weak ${typeLabel(q.weak)} (x${P.fight.typeWeak})` : ''}${q.weak && q.resist ? ', ' : ''}${q.resist ? `resists ${typeLabel(q.resist)} ${starWord(rs)} (${modText('Resist', rs)})` : ''}` : ' · no weak/resist';
   const out = [
     `${picked ? '▶' : ' '}Q${i + 1} ${q.difficulty.toUpperCase()} · ${q.title} · Lv ${q.level} · squad ${q.size} · target Power ${targetPower(q)} · ${q.foeType}${type}${q.targeted ? ' · TARGETED' : ''}`,
-    ...(q.stands != null ? [`     STAYS on the board: ${standsText(s, q)}`] : []), // D-0804
+    ...(q.threat ? [`     ${threatLine(s, q)}`] : q.stands != null ? [`     STAYS on the board: ${standsText(s, q)}`] : []), // D-0804; D-1127: a threat card's deadline and stakes
     `     ${q.hook}`,
     ...factionCard(s, q), // D-1124: who brought it, its weird mod and the free favour it pays
     // E-0387: each fight's foes as dealt: name, version and archetype, ability, mods, HP and hit

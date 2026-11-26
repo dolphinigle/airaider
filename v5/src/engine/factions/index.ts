@@ -22,6 +22,7 @@ import { CAPTIVE_MARKET } from '../base/tree';
 import { EMBASSY, favourKey, factionsOpen, hasBlueprint, raceBlueprint, raceSearched, t5Blueprint } from './keys';
 import { forecastRelations, relationText, runningRelations } from './relations';
 import { postEvent } from '../events/post';
+import { POSTS } from '../events/data';
 import { dealOdds, dealWeight } from './deals';
 
 export * from './keys';
@@ -157,6 +158,40 @@ export function factionWeek(s: GameState, ev: GameEvent[]): string[] {
     advance(s, f, ln.free, fr?.step ?? 0, 1, st => startFree(s, f, st), ev, lines);
   }
   return lines;
+}
+
+/** D-1127: what a ladder step starts, in words (the New standing notice names it): quests at 10, a lane's reward at its steps. */
+function stepStarts(step: number): string {
+  const F = P.factions, v = F.value.find(x => x.step === step), fr = F.free.find(x => x.step === step), out: string[] = [];
+  if (step === F.questsAt) out.push('their quests and requests open');
+  if (v) out.push(`their value lane: a gift worth ${F.valueWeeks} weeks of ${v.wp} WP at ${v.difficulty} odds`);
+  if (fr) out.push(`their free lane: a ${Math.floor(fr.star)}${fr.star % 1 ? '½' : ''}★ unit of their people every ${F.freeWeeks.usual} weeks, or a blueprint`);
+  return out.join('; ') || 'more of their work';
+}
+
+/**
+ * D-1127 (the Event list's factions rows; D-1103 points 488, 490), week step 7h: each faction's standing changes posted as events, read
+ * off its favour against what was seen: a ladder step higher than any before (New standing, a notice naming what starts), falling under
+ * 10 (Out of favour, a notice), reaching −10 (In debt, a headline: "they may come to collect"), climbing back above it (Debt settled, news).
+ * A step lost and regained is silent (only a new highest step posts). Nothing before the Embassy stands (favour never moves).
+ */
+export function standingWeek(s: GameState, ev: GameEvent[]): void {
+  if (!factionsOpen(s)) return;
+  const st = (factionsState(s).standing ??= {}), D = P.factionDeals.debtLine;
+  for (const f of FACTIONS) {
+    const fav = favour(s, f.id), step = stepAt(fav), band = fav <= D + EPS ? 'debt' : fav + EPS >= P.factions.questsAt ? 'ok' : 'out';
+    const was = st[f.id] ?? { best: 0, band: 'out' as const };
+    const post = (k: 'standing' | 'out' | 'inDebt' | 'settled', line: string): void => {
+      const x = POSTS[k];
+      postEvent(s, { id: x.id, poster: 'factions', class: x.class, star: x.star, title: `${x.title} ${k === 'inDebt' ? 'to' : 'with'} ${f.name}`, line, good: k === 'standing' || k === 'settled', faction: f.id }, ev);
+    };
+    // one notice, naming what each step passed starts (a jump from 0 to 22 opens the quests at 10 and the free lane at 20)
+    if (step > was.best) post('standing', `${f.name} favour reached ${step}: ${P.factions.ladder.filter(x => x > was.best && x <= step).map(stepStarts).join('; ')}.`);
+    if (band === 'debt' && was.band !== 'debt') post('inDebt', `${f.name} favour is ${r1(fav)}, at or below ${D}: they may come to collect (Debt Collectors). Only the Embassy's lobbying repays it.`);
+    if (band !== 'debt' && was.band === 'debt') post('settled', `${f.name} favour is back above ${D} (${r1(fav)}): no more Debt Collectors.`);
+    if (band === 'out' && was.band === 'ok') post('out', `${f.name} favour fell below ${P.factions.questsAt} (${r1(fav)}): they post no work until it is back at ${P.factions.questsAt}.`);
+    st[f.id] = { best: Math.max(was.best, step), band };
+  }
 }
 
 /** Point 429: a free unit is a recruit or a captive, 2 : 1, its loot lean 5; with no pens always a recruit. */

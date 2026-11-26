@@ -15,6 +15,7 @@ import { starTier } from '../inventory';
 import { locationAt } from '../data/locations';
 import { STAR_NUM } from '../roster';
 import { seasonKey, seasonLabel } from '../calendar';
+import { postEvent } from '../events/post';
 
 // ------------------------------------------------------------ the kinds table (the page's "The kinds table: extendable")
 
@@ -59,6 +60,7 @@ export const MEMORY_KINDS: Record<string, MemoryKind> = {
   event: { text: ['{about}: {line}', '{line}'], rarity: 'given', rule: "the event's own" },
   died: { text: ['{who} died[ at {place}].'], rarity: 'star', rule: "the unit's star" }, // D-1112: no deaths in v5, so no writer; the row stays
   left: { text: ['{who} left the company: {how}.'], rarity: 'star', rule: "the unit's star", how: { dismissed: 'dismissed', hunger: 'Food was short', thirst: 'Drink was short', '*': 'gone' } },
+  escaped: { text: ['{who} escaped and is gone for good.'], rarity: 'star', rule: "the unit's star" }, // D-1127 (point 482): an escape attempt not stopped
   sold: { text: ['{who} was sold[ to {about}].'], rarity: 'star', rule: "the unit's star" },
   freed: { text: ['{who} was freed.'], rarity: 'star', rule: "the unit's star" }, // no way to free a unit in v5: no writer; the row stays
   first: {
@@ -121,7 +123,7 @@ export function chronicleStep(input: GameState, s: GameState, ev: GameEvent[]): 
     if (!was) continue;
     for (const [k, v] of Object.entries(u.skills)) {
       const from = was.skills[k as keyof typeof was.skills]?.star ?? 0;
-      if (v && v.star > from && v.star > 1) remember(s, { kind: 'skill_star', people: who(u.id), about: { ref: k, name: k, star: v.star } });
+      if (v && v.star > from && v.star > 1) notice(s, remember(s, { kind: 'skill_star', people: who(u.id), about: { ref: k, name: k, star: v.star } }));
     }
     for (const i of u.injuries) {
       const old = was.injuries.find(x => x.kind === i.kind);
@@ -131,21 +133,21 @@ export function chronicleStep(input: GameState, s: GameState, ev: GameEvent[]): 
   }
   const gone = (id: string): GoneCard | undefined => lastOf(s.roster.fallen, f => f.id === id && f.week === s.week);
   const left = (c: GoneCard | undefined, kind: 'left' | 'sold', name?: string): void => {
-    if (c) remember(s, { kind, people: who(c.id), about: { ref: c.cause, star: c.star, ...(name ? { name } : {}) } });
+    if (c) notice(s, remember(s, { kind: c.cause === 'escaped' ? 'escaped' : kind, people: who(c.id), about: { ref: c.cause, star: c.star, ...(name ? { name } : {}) } }));
   };
   for (const e of ev) {
     switch (e.t) {
-      case 'hire': { const m = s.roster.mercs.find(x => x.id === e.unit); if (m) remember(s, { kind: 'joined', people: who(m.id), about: { ...(m.origin ? { ref: m.origin.from } : {}), star: starOf(m) } }); break; }
+      case 'hire': { const m = s.roster.mercs.find(x => x.id === e.unit); if (m) notice(s, remember(s, { kind: 'joined', people: who(m.id), about: { ...(m.origin ? { ref: m.origin.from } : {}), star: starOf(m) } })); break; }
       case 'winOver': case 'enthrall': {
         const m = [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === e.unit), w = input.roster.ward?.captive === e.unit ? input.roster.ward.warden : null;
-        if (m) remember(s, { kind: e.t === 'winOver' ? 'joined' : 'enthralled', people: [...who(m.id), ...(w ? withs(w) : [])], about: { ...(e.t === 'winOver' ? { ref: 'pens' } : {}), star: starOf(m) } });
+        if (m) notice(s, remember(s, { kind: e.t === 'winOver' ? 'joined' : 'enthralled', people: [...who(m.id), ...(w ? withs(w) : [])], about: { ...(e.t === 'winOver' ? { ref: 'pens' } : {}), star: starOf(m) } }), e.t === 'winOver' ? 'wonOver' : undefined);
         break;
       }
       case 'keep': { // a captive into the pens: its quest's squad and place when it came from one (that week's quest entry)
         const m = s.roster.pens.find(x => x.id === e.unit);
         if (!m) break;
         const q = m.origin?.from === 'quest' ? lastOf(s.chronicle ?? [], x => x.week === m.origin!.week && (x.kind === 'quest_won' || x.kind === 'quest_lost')) : undefined;
-        remember(s, { kind: 'captured', people: [...who(m.id), ...withs(...(q?.people.filter(p => p.role === 'who').map(p => p.id) ?? []))], ...(q?.place ? { place: q.place } : {}), about: { star: starOf(m) } });
+        notice(s, remember(s, { kind: 'captured', people: [...who(m.id), ...withs(...(q?.people.filter(p => p.role === 'who').map(p => p.id) ?? []))], ...(q?.place ? { place: q.place } : {}), about: { star: starOf(m) } }));
         break;
       }
       case 'questEnd': if (run) questEntries(s, run.quest, run.squad, e.result === 'win'); break;
@@ -161,6 +163,16 @@ export function chronicleStep(input: GameState, s: GameState, ev: GameEvent[]): 
       default: break;
     }
   }
+}
+
+/**
+ * D-1127 (the Event list's company rows, D-1103 point 493): the company's notices, one a memory the step wrote: Joined (a hire), Won over
+ * (a captive become a merc), A captive taken, Became a thrall, A skill's new star, Left, sold, escaped; its star the unit's or the skill's.
+ * Posted for the next paper's "In the company" (the memory is this entry, so the event writes none).
+ */
+function notice(s: GameState, e: Memory, kind = e.kind): void {
+  const text = memoryText(s, e);
+  postEvent(s, { id: `co.${kind}`, poster: 'company', class: 'notice', star: e.about?.star ?? 1, title: text, line: text, people: e.people.map(p => p.id), memory: false });
 }
 
 /** A quest's end: won or lost; on a win, its boss when that memory reaches the chronicle (P.memories.chronicleFrom), and the company's firsts. */
