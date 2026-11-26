@@ -1,0 +1,40 @@
+[
+ {
+  "at": "2026-11-26T10:29:26.539Z",
+  "tag": "paint-1-medium",
+  "usage": {
+   "input_tokens": 2162,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 626
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2505
+  },
+  "cost": 0.02571,
+  "secs": 29
+ },
+ {
+  "at": "2026-11-26T10:29:49.632Z",
+  "tag": "paint-1-high",
+  "usage": {
+   "input_tokens": 2162,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 626
+   },
+   "output_tokens": 1372,
+   "output_tokens_details": {
+    "image_tokens": 1372,
+    "text_tokens": 0
+   },
+   "total_tokens": 3534
+  },
+  "cost": 0.05658,
+  "secs": 52
+ }
+]

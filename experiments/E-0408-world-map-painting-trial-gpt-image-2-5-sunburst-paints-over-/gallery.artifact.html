@@ -1,0 +1,63 @@
+<title>World Map Painting Trial</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root { --bg: #f2f3ef; --surface: #fff; --ink: #1e2327; --muted: #5b646b; --line: #d6dad5; --accent: #2f5d7c; --brass: #8a6a1f;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif; --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40; --accent: #8cb8d6; --brass: #d8b763; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #15191c; --surface: #1d2226; --ink: #e6e9e7; --muted: #9aa3a9; --line: #343b40; --accent: #8cb8d6; --brass: #d8b763; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font: 400 15.5px/1.6 var(--body); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-block: 28px 60px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 26px; }
+.eyebrow { font: 500 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--brass); }
+h1 { font: 800 clamp(28px, 4vw, 40px)/1.05 var(--display); margin: 6px 0 8px; text-wrap: balance; }
+h2 { font: 700 20px/1.2 var(--display); margin: 0; }
+p, li { max-width: 78ch; margin: 0; }
+ul { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
+figure { margin: 0; display: grid; gap: 8px; }
+figure img { width: 100%; height: auto; border-radius: 4px; border: 1px solid var(--line); background: var(--surface); }
+figcaption { font-size: 14px; color: var(--muted); }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+pre { white-space: pre-wrap; font: 500 12.5px/1.5 var(--mono); background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 14px; margin: 0; overflow-x: auto; }
+details summary { cursor: pointer; font-weight: 600; }
+a { color: var(--accent); }
+</style>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">airaider · E-0408 · world map painting trial</div>
+    <h1>World Map Painting Trial</h1>
+    <p>gpt-image-2.5-sunburst got the code layout of world #1 from the World Map Grid mock as a reference image, plus the prompt below. It painted at 1536 × 1024, one image at high quality and one at medium. The cost was $0.057 for high and $0.026 for medium, $0.08 in all.</p>
+  </header>
+
+  <section style="display:grid;gap:12px">
+    <h2>High quality</h2>
+    <figure><img src="paint-1-high.jpg" alt="Painted fantasy world map, high quality"><figcaption>Each home landmark is in its spot: the bonfire lodges, the Nordic town on the ice, the elven tree city, the castle, the volcano fortress, the Japanese castle town, the orc war camp, the stilt harbour and the oasis city. The spider-web jungle and the glowing ooze marsh are inside their outlines.</figcaption></figure>
+  </section>
+
+  <section style="display:grid;gap:12px">
+    <h2>Medium quality</h2>
+    <figure><img src="paint-1-medium.jpg" alt="Painted fantasy world map, medium quality"><figcaption>The same layout. It is a little softer and less busy, with clearer separations, at half the price.</figcaption></figure>
+  </section>
+
+  <section style="display:grid;gap:12px">
+    <h2>How closely it kept the layout</h2>
+    <p>The layout's biome borders are drawn in white and each home's dot as a red ring, both over the painting.</p>
+    <div class="pair">
+      <figure><img src="overlay-1-high.jpg" alt="High quality painting with layout borders"><figcaption>High: the coast and regions follow the layout to within about a cell. The homes sit 0 to 1.5 cells from their dots: the bonfire lodges and the Nordic town are painted a little north of theirs.</figcaption></figure>
+      <figure><img src="overlay-1-medium.jpg" alt="Medium quality painting with layout borders"><figcaption>Medium: about the same fit.</figcaption></figure>
+    </div>
+    <ul>
+      <li>The drift is small enough for the design's step 4: Haiku reads the painting, and where it drifted the painting wins, moving the cell to a neighbouring territory.</li>
+      <li>A home landmark painted a cell off can be found by the same read, and the home's territory shifts to it.</li>
+      <li>No text, borders, dots or outlines were painted. A few extras appeared: small islands, clouds over the sea corners and waterfalls on the cliffs.</li>
+    </ul>
+  </section>
+
+  <section style="display:grid;gap:12px">
+    <h2>The input</h2>
+    <figure><img src="layout-1.jpg" alt="Colour layout: biome patches, red home dots, magenta region outlines"><figcaption>The code layout: one flat colour per biome, red dots for the 9 homes and magenta outlines for the 2 themed regions.</figcaption></figure>
+    <details><summary>The prompt</summary><pre id="prompt"></pre></details>
+  </section>
+</div>
+<script>
+document.getElementById("prompt").textContent = "Paint this colour layout as a beautiful hand-painted fantasy world map for a video game, seen from high above at a slight angle. Soft painterly brushwork, rich natural colour, the feel of a storybook atlas. The painting fills the whole image, edge to edge.\n\nKeep the layout: every coloured area becomes that kind of land, in the same place, shape and size. The colours mean:\n- dark blue is open sea\n- white is snowy tundra and ice\n- slate blue-green is snowy pine forest\n- pale sand is beaches and coastal dunes\n- olive green is marshland with reeds and pools\n- green is deep forest\n- light blue is a lake\n- brown is rolling hills\n- bright green is farmland and meadows with winding rivers\n- grey is high rocky mountains\n- dark red is a great volcano of black rock and glowing lava\n- pale yellow-green is open grassland\n- orange is a sand desert with dunes\n- yellow-olive is dry savanna with lone acacia trees\n- very dark green is dense jungle\n\nSpecial places, each marked on the layout. Paint each one where its mark is, in place of the mark:\n- The red dot in the north-west: a ring of fur-hung lodges around a great bonfire among snowy pines, small, seen from above.\n- The red dot in the north: a Nordic longhouse town of dark timber and snowy roofs beside a frozen fjord, small, seen from above.\n- The red dot in the north-east: a city of pale towers grown into giant trees, small, seen from above.\n- The red dot in the west: a European walled city with a stone castle on a hill, small, seen from above.\n- The red dot in the centre: a fortress carved into a volcano, with lava falls, small, seen from above.\n- The red dot in the east: a Japanese castle town with curved tiled roofs beside a wide river, small, seen from above.\n- The red dot in the south-west: a sprawling war camp of hide tents and spiked palisades, small, seen from above.\n- The red dot in the south: a tropical harbour town of white domes and stilt houses, boats in the bay, small, seen from above.\n- The red dot in the south-east: a domed oasis city of sandstone and silk awnings, small, seen from above.\n- Inside the magenta outline in the south: the trees are hung with giant spider webs, dark and eerie.\n- Inside the magenta outline in the north-east: the pools glow with sickly green ooze.\n\nSmall details everywhere: dirt roads linking the settlements, tiny villages and farms, old ruins, lone towers, bridges, a few ships on the sea.\n\nThe finished painting shows only the land, the sea and the places: no text, letters, numbers, labels, borders, grid lines, compass rose, frame, legend, dots or outlines.";
+</script>
