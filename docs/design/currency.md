@@ -58,7 +58,7 @@ The volatile forms and Annul are chosen risks on a unit. The plain forms stay ri
 
 **Shards**: the more valuable items can also come as fragments that make up a whole item (D-0966); cheap ones, such as the healing potion, never do (D-0968).
 
-Elsewhere: battle tonics, the items a unit carries on a quest, are FT-015. Timed base buffs, designed with the weekly events, are FT-016 (D-0965).
+Elsewhere: battle tonics, the items a unit carries on a quest, are FT-015. Timed base buffs (FT-016) were dropped (D-1103 point 468).
 
 Cut:
 - add or remove a trait, lock before a gamble, see before use, corrupt, jackpot, respec, raise the ceiling, inherit from fodder, duplicate (D-0962);

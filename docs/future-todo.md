@@ -141,9 +141,9 @@ While the currency items were being brainstormed (design/currency.md), I propose
 - **The designer's starting idea for the quest rework (2026-11-18, verbatim; designed and built as the Quest Rework, quests.md):** "ok quest: create an artifact for this. my starting idea: we want, starting from medium quests, to make players bring a "combat item" with them. This can be healing draught, shuriken, basically things with effect of "when x, do y" to tilt the battle in their favor. the balancer should later balance itself so without this item, the quests likely fail, and with GOOD item selection and ok merc they can pass it. To minimize micro management, these items should take from GOODS instead, and the amount it take scales with (threat level? but scales with the reward and i think reward scales with threat level times number of mercs?). for hard quests you want two items, for nightmare you want three items AND good mercs combinations. For example, we can make the healight draught costs POTIONs. what do you think?" Then: "player are encouraged to bring the "correct" items depending on the fight. for example, if the enemies are weak to fire, they might want to bring the Fire Bomb. things like that?" Then, on the artifact's v1: "ok i think there should be an item slot per merc going to quest. the item they carry apply to them. for example, fire bomb can be adding a new [cooldown] attack based on their ranged skills, on ranged units only, dealing fire damage. healing draught is when they < 50% use  it, etc. what do you think?"
 - To design then: how many items a unit carries, when they are used in the fight; what tonics exist (Power, a second wind, against a quest's twist or foe class), how they show on the win ring (`estimateQuest`, which simulates the real fight), where they come from and what they cost, and whether the auto-player uses them. Combat: [design/combat.md](design/combat.md); quests: [design/quests.md](design/quests.md).
 
-## FT-016 — Timed base buffs as currency items, designed with the weekly events
+## FT-016 — Timed base buffs as currency items (dropped)
 
-**Status:** postponed, not designed · **Reported:** 2026-11-17 · **When:** within v5, together with the events system; separate from the currency items' last layer (designer 2026-11-17)
+**Status:** dropped (D-1103 point 468: "buff items are deprecated, remove them") · **Reported:** 2026-11-17 · The history below is kept as the record.
 
 In the currency brainstorm (design/currency.md, D-0965) the designer kept items for the base, but as timed buffs: "base ones are good but should instead give a base "buff" for one week (need designing). e.g, buff "+20%" workyard effectiveness for 3 weeks." Then, verbatim: "base ones need thinking and designing later together with the "events" system, should be on the same wavelength. so just postpone but put in the v5 todolist."
 
@@ -414,7 +414,7 @@ The designer, verbatim: "i think we are at the point where we need to add MOODLE
   - How a moodlet scales with level: **settled for Morale moodlets (D-1103 point 444):** Morale = points × 1% × the Morale the merc's level expects (P.morale.forLevel), rounded to the nearest whole, at least 1. To check in the rework: whether the other temporary effects use the same rule.
   - How moodlets stack and refresh.
   - Items that act on them, such as halving moodlet effects for a few weeks.
-  - How they sit beside the week's events and the timed base buffs (FT-016), which are the base's own temporary effects. One system for both is the aim.
+  - How they sit beside the week's events: one effects list (Events page, point 467). The timed base buffs (FT-016) were dropped (point 468).
 - **Two targets** (D-1103 point 437, Claude's proposal): a moodlet works on Morale, or on one unit's opinion of another. Relationships make opinion from fixed parts plus opinion moodlets, one per interaction.
 - **Fading** (Claude's lean, "decay like in rimworld"): a moodlet fades evenly to 0 over its weeks; it does not sit at full size and then stop. To be settled for both targets.
 - **First users:** relationships (the Relationships page lists its moodlets by size and weeks).
