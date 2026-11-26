@@ -28,13 +28,32 @@ a { color: var(--accent); }
     <p>gpt-image-2.5-sunburst paints over the code layout of world #1 from the World Map Grid mock. Round 3, on top, names every place on the input and sizes each city. Round 2 asks for a vast scale with a word on every region, and round 1 is the first try. Eight paintings, $0.39 in all.</p>
   </header>
 
+  <section style="display:grid;gap:12px;border:1px solid var(--line);background:var(--surface);border-radius:4px;padding:16px 18px">
+    <h2>The round 3 input, and why it was weak</h2>
+    <p>The designer: "how come your names are different than the one in the world map grid? can you first show me the "input", your input is really weird. its missing a lot, like the spider infested forests, etc???? also instead of jargons cant you just put plain names there? like icy castle, etc??? why? explain first" (D-1103 point 458).</p>
+    <figure><img src="layout-3.jpg" alt="Round 3 input: every place outlined and named"><figcaption>The whole input, as the painter got it (3072 × 2048; open it full size to read the names).</figcaption></figure>
+    <figure><img src="input-3-crop.jpg" alt="Full-size crop of the input, south-west"><figcaption>The south-west at full size. "Ooze swamp" sits in brown hills, "Sun pyramid" and "Cursed city" in desert, "Hive world" and "Glasshouse" in jungle, and the volcano holds "Pit desert" and "Crusade camp".</figcaption></figure>
+    <ul>
+      <li><b>Why the names differ from the World Map Grid:</b> the grid mock deals LOCATION names at random. For this trial they were re-sorted so places of one enemy type sit together, standing in for Haiku's grouping. The land is the same, but each cell got a different name.</li>
+      <li><b>Why the spider forests and other themes are missing:</b> round 2 gave each group a theme word (GIANT WEBS, BONE FIELDS). Round 3 swapped those for the LOCATIONs' own names, and the names do not say the enemy: "Black woods" never says spiders.</li>
+      <li><b>Why it reads weird:</b> no LOCATION has a biome yet, since that pass has not been run. The names were placed only by their location type, so "Ooze swamp" landed in the hills and "Pit desert" on the volcano. The painter got land and names that contradict each other.</li>
+      <li><b>Why jargon:</b> these are the quest places' names ("Dreaming god", "Hive world", "Town on trial"). They name a place; they do not say what it looks like from above.</li>
+    </ul>
+    <h3>The fix (proposed)</h3>
+    <ul>
+      <li><b>One pass over the 230 LOCATIONs,</b> stored in <code>locations.json</code>. It gives each place its <b>biome</b>, from its name, rooms and the enemy it was painted for, and a <b>plain map look of 2 to 4 words</b>: "icy castle", "spider-infested forest", "sunken temple in a swamp", "burning forest", "statue garden".</li>
+      <li><b>The input then shows the plain looks,</b> each on land of the right biome, with same-enemy places grouped (spider-infested forests next to each other). The quest names stay for the game's own screens.</li>
+      <li><b>The World Map Grid mock</b> uses the same data, so its names and the input match.</li>
+      <li>It is one Sonnet run on our side, a few cents. The new input is shown before any painting.</li>
+    </ul>
+  </section>
+
   <section style="display:grid;gap:12px">
     <h2>Round 3: every place named, cities sized</h2>
     <p>The input is now drawn at the painting's own size, 3072 × 2048. Every territory is outlined and carries its LOCATION's own name in tiny text: 230 names, such as "Ooze swamp", "Sunken engines" or "Hive village". Each faction city is a red circle sized to the city: the castle capital and the Japanese castle city are large, the orc camp and the wolfkin village small. The prompt explains what the colours, lines, words and circles mean, gives each city its size word, and asks for one scale throughout.</p>
     <figure><img src="paint-3-high-v5-3072x2048.jpg" alt="Round 3 painting, high quality"><figcaption><b>High, $0.112.</b> The cities now differ in size: the orc camp (south-west) and the wolfkin village (north-west) are small, and the castle capital (west), the Japanese castle city (east) and the elven city (north-east) are large. Many small places are scattered over the land, so it reads more like a continent.</figcaption></figure>
     <figure><img src="crop-3-high.jpg" alt="Full-size crop of the south-west"><figcaption>A crop at full size (south-west): small ruins, a lighthouse, jungle temples, the modest orc camp and the harbour town. One scale slip remains: the savanna's acacia trees are drawn big, almost a quarter of the camp.</figcaption></figure>
     <figure><img src="paint-3-medium-v5-3072x2048.jpg" alt="Round 3 painting, medium quality"><figcaption><b>Medium, $0.040.</b> The city sizes are right too: the orc camp is a small ring and the castle a great walled city. It shows fewer small places than high, and the Nordic town sits on a ring of ice.</figcaption></figure>
-    <figure><img src="layout-3.jpg" alt="Round 3 input: every place outlined and named"><figcaption>The round 3 input. Open it full size to read the names.</figcaption></figure>
     <details><summary>The round 3 prompt</summary><pre id="prompt3"></pre></details>
   </section>
 
