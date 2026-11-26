@@ -42,9 +42,9 @@ def mid(cells):
     return min(cells, key=lambda c: (c % W - cx) ** 2 + (c // W - cy) ** 2)
 inCity = lambda c: any(((c % W) - (h['cell'] % W)) ** 2 + ((c // W) - (h['cell'] // W)) ** 2 <= (SIZE[h['name']][0] + .6) ** 2 for h in j['homes'])
 for t in j['terr']:
-    if t['home'] or not t['name']: continue
+    if t['home'] or not (t.get('look') or t['name']): continue
     free = [c for c in t['cells'] if not inCity(c)] or t['cells']
-    c = mid(free); x, y = c % W, c // W; lines = wrap(t['name'], F, cw - 10); top = (y + .5) * ch - 8 * len(lines)
+    c = mid(free); x, y = c % W, c // W; lines = wrap(t.get('look') or t['name'], F, cw - 10); top = (y + .5) * ch - 8 * len(lines)
     for k, l in enumerate(lines):
         d.text(((x + .5) * cw - d.textlength(l, font=F) / 2, top + 16 * k), l, font=F, fill='#111', stroke_width=2, stroke_fill='white')
 for h in j['homes']:

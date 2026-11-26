@@ -28,6 +28,17 @@ a { color: var(--accent); }
     <p>gpt-image-2.5-sunburst paints over the code layout of world #1 from the World Map Grid mock. Round 3, on top, names every place on the input and sizes each city. Round 2 asks for a vast scale with a word on every region, and round 1 is the first try. Eight paintings, $0.39 in all.</p>
   </header>
 
+  <section style="display:grid;gap:12px;border:2px solid var(--accent);background:var(--surface);border-radius:4px;padding:16px 18px">
+    <h2>Round 4 input: plain looks on the right land (not painted yet)</h2>
+    <p>The fix below was run. One Sonnet pass gave each of the 230 LOCATIONs its biome and a plain map look, now stored in <code>locations.json</code> as <code>biome</code> and <code>mapLook</code>. The World Map Grid mock now builds its map from that data: each biome gets land in proportion to the places it holds and exactly that many territories, and places of one enemy type are dealt next to each other. On 30 generated worlds every place lands on its own biome. This input is the mock's world #1, so it matches the mock cell for cell.</p>
+    <figure><img src="layout-4.jpg" alt="Round 4 input: every territory with its plain look"><figcaption>The whole input (3072 × 2048; open it full size to read the looks).</figcaption></figure>
+    <div class="pair">
+      <figure><img src="input-4-crop.jpg" alt="Full-size crop of the round 4 input, south-west"><figcaption>South-west at full size. The jungle holds "web-covered hive temple", "giant insect hive mound" and "overgrown thorn-choked jungle". The insect places sit together ("insect hive beach", "webbed fort with anthills", "termite-mound ruined city"), and so do the orc ones. The volcano has "demon forge lava chasm".</figcaption></figure>
+      <figure><img src="input-4-crop-ne.jpg" alt="Full-size crop of the round 4 input, north-east"><figcaption>North-east at full size.</figcaption></figure>
+    </div>
+    <p class="note">Some looks run to 5 words and wrap to 3 or 4 lines in a cell, and a few long words are clipped at the cell edge. Shall I paint this input next?</p>
+  </section>
+
   <section style="display:grid;gap:12px;border:1px solid var(--line);background:var(--surface);border-radius:4px;padding:16px 18px">
     <h2>The round 3 input, and why it was weak</h2>
     <p>The designer: "how come your names are different than the one in the world map grid? can you first show me the "input", your input is really weird. its missing a lot, like the spider infested forests, etc???? also instead of jargons cant you just put plain names there? like icy castle, etc??? why? explain first" (D-1103 point 458).</p>

@@ -24,6 +24,10 @@ const input = JSON.parse(readFileSync(join(E, 'curios', 'input.json'), 'utf8'));
 const hostsExp = readdirSync(join(REPO, 'experiments')).find(d => d.startsWith('E-0404-'));
 if (!hostsExp) throw new Error('E-0404 not found');
 const HOSTS_DIR = join(REPO, 'experiments', hostsExp, 'narrow');
+// D-1103 point 459: each LOCATION's world-map biome and plain map look, from one Sonnet pass (E-0408 looks/<type slug>__<enemy slug>.json)
+const looksExp = readdirSync(join(REPO, 'experiments')).find(d => d.startsWith('E-0408-'));
+if (!looksExp) throw new Error('E-0408 not found');
+const LOOKS_DIR = join(REPO, 'experiments', looksExp, 'looks');
 const HOLDS = ['gold', 'lootbox', 'recruit', 'captive', 'material', 'goods', 'item', 'healing', 'injure', 'strengthen', 'weaken', 'gate', 'wound'];
 const HOSTS = ['curio', 'fight', 'boss'], COVERS = ['outdoor', 'sheltered', 'indoor'];
 const types = {}, locations = [], problems = [];
@@ -49,7 +53,10 @@ for (const [type, cells] of Object.entries(input)) {
     const hf = join(HOSTS_DIR, `${dir.replace('/', '__')}.json`);
     if (!existsSync(hf)) problems.push(`${dir}: no E-0404 hosts file`);
     const others = existsSync(hf) ? JSON.parse(readFileSync(hf, 'utf8')).enemies.filter(e => e !== c.enemy && cells.some(x => x.enemy === e)) : [];
-    locations.push({ type, enemy: c.enemy, enemies: [c.enemy, ...others], name: d.location ?? c.location, dir, rooms, curios });
+    const lf = join(LOOKS_DIR, `${dir.replace('/', '__')}.json`);
+    if (!existsSync(lf)) problems.push(`${dir}: no E-0408 map look`);
+    const map = existsSync(lf) ? JSON.parse(readFileSync(lf, 'utf8')) : {};
+    locations.push({ type, enemy: c.enemy, enemies: [c.enemy, ...others], name: d.location ?? c.location, dir, biome: map.biome, mapLook: map.look, rooms, curios });
   }
 }
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }

@@ -25,13 +25,7 @@ const HOME_LABEL = { Wolfkin: 'WOLFKIN LODGES', Northerners: 'NORDIC TOWN', Elve
 const out = new Function('THEME', 'HOME_LABEL', js + `
   const w = generate(${seed});
   const { comp } = components(w.bio, isLand);
-  // regroup: per biome, deal its LOCATIONs sorted by enemy over its territories sorted by patch then position
-  const byBiome = {};
-  for (const t of w.T) if (!t.home && t.loc) (byBiome[t.biome] = byBiome[t.biome] || []).push(t);
-  for (const ts of Object.values(byBiome)) {
-    const locs = ts.map(t => t.loc).sort((a, b) => a.enemy.localeCompare(b.enemy));
-    ts.sort((a, b) => comp[a.seed] - comp[b.seed] || Y(a.seed) - Y(b.seed) || X(a.seed) - X(b.seed)).forEach((t, k) => t.loc = locs[k]);
-  }
+  // round 4: no regrouping here; the mock itself deals each LOCATION to its own biome, grouped by enemy
   // one label per enemy group (2+ territories of one enemy in one patch), at the group's middle cell
   const groups = {};
   for (const t of w.T) if (t.loc) { const k = comp[t.seed] + '|' + t.loc.enemy; (groups[k] = groups[k] || []).push(t); }
@@ -43,7 +37,7 @@ const out = new Function('THEME', 'HOME_LABEL', js + `
     const enemy = k.split('|')[1];
     labels.push({ cell, enemy, text: THEME[enemy][0], phrase: THEME[enemy][1], n: ts.length });
   }
-  const terr = w.T.map(t => ({ cells: t.cells, seed: t.seed, biome: t.biome, home: t.home ? t.home.name : null, name: t.loc ? t.loc.name : null, enemy: t.loc ? t.loc.enemy : null }));
+  const terr = w.T.map(t => ({ cells: t.cells, seed: t.seed, biome: t.biome, home: t.home ? t.home.name : null, name: t.loc ? t.loc.name : null, look: t.loc ? t.loc.look : null, enemy: t.loc ? t.loc.enemy : null }));
   return { W, H, bio: w.bio, regions: [], labels, terr,
     homes: w.homes.map(h => ({ ...h, label: HOME_LABEL[h.name], where: HOMES.find(k => k[0] === h.name)[4], landmark: HOMES.find(k => k[0] === h.name)[5] })) };`)(THEME, HOME_LABEL);
 if (import.meta.url === 'file://' + process.argv[1]) process.stdout.write(JSON.stringify(out));

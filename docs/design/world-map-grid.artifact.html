@@ -78,12 +78,12 @@ tr:last-child td { border-bottom: 0; }
   <section style="display:grid;gap:10px">
     <h2>Biomes</h2>
     <div class="scroll"><table id="legend"></table></div>
-    <p class="note">The names are dealt to territories at random within each location type's leaning (Mountains / Frozen North go to Mountains, Tundra or Taiga; Waterside to Waterside, Marsh or Riverlands; Wastes to Desert, Volcanic or Savanna; Wilderness to the wild biomes; the rest anywhere). In the real map each LOCATION's biome comes from its own look, and Haiku assigns the territories, grouping each enemy type's places. The layout is sized so every biome fits its places, and "off its leaning" counts the places this random demo could not fit.</p>
+    <p class="note">Each LOCATION has its own biome and a plain map look ("spider-infested forest", "icy castle"), from one Sonnet pass over its name, rooms and enemy (E-0408 round 4). Each biome gets land in proportion to the places it hosts, and exactly that many territories. Within a biome, places of one enemy type are dealt next to each other, standing in for Haiku's grouping. Click a territory to see its look, its quest name and its enemy.</p>
   </section>
 </div>
 
 <script>
-const LOCS = [[["war camp in the woods","Greenskins"],["black woods","Vampires"],["barrow woods","Skeletons"],["fog woods","Ghosts"],["sunken engines","Constructs"],["statue garden","Gargoyles"],["sacred grove","Spirits"],["ooze swamp","Slimes"],["burning forest","Demons"],["standing stones","Cultists"],["warped forest","Eldritch"],["logging camp","Ensorcelled thralls"],["forest camp","Soldiers"],["jungle village","Tribesmen"],["witch hunt","Inquisitors"],["webbed forest","Insects"],["strangling jungle","Plants"],["flooded mangroves","Mermen"],["hunting woods","Beasts"],["scorched forest","Dragons"],["robbers' woods","Bandits"],["silent woods","Unknown"],["netting woods","Slavers"]],[["pass stockade","Greenskins"],["ice palace","Vampires"],["frozen battlefield","Skeletons"],["lost camp","Ghosts"],["sealed gate","Constructs"],["carved cliffs","Gargoyles"],["peak shrine","Spirits"],["ice crevasse","Slimes"],["volcano","Demons"],["summit cairn","Cultists"],["impossible peak","Eldritch"],["pilgrim road","Ensorcelled thralls"],["border wall","Soldiers"],["frost camp","Tribesmen"],["penitents' road","Inquisitors"],["nest cliffs","Insects"],["frost-bloom slopes","Plants"],["frozen fjord","Mermen"],["snow wastes","Beasts"],["scorched peak","Dragons"],["toll pass","Bandits"],["empty pass","Unknown"],["frozen quarry","Slavers"]],[["warrens","Greenskins"],["blood cellars","Vampires"],["catacombs","Skeletons"],["flooded mine","Ghosts"],["deep mine","Constructs"],["carved underhall","Gargoyles"],["holy grotto","Spirits"],["sewers","Slimes"],["red depths","Demons"],["temple under the town","Cultists"],["breathing deep","Eldritch"],["thrall mines","Ensorcelled thralls"],["siege tunnels","Soldiers"],["painted caves","Tribesmen"],["dungeons","Inquisitors"],["web caves","Insects"],["fungal caverns","Plants"],["underground sea","Mermen"],["great den","Beasts"],["hoard cavern","Dragons"],["smugglers' caves","Bandits"],["empty mine","Unknown"],["thrall mines","Slavers"]],[["raider beach","Greenskins"],["misty lake isle","Vampires"],["wreck shore","Skeletons"],["ghost ship","Ghosts"],["waterworks","Constructs"],["lighthouse cliffs","Gargoyles"],["holy lake","Spirits"],["tide pools","Slimes"],["boiling lake","Demons"],["drowning cove","Cultists"],["black cove","Eldritch"],["river barges","Ensorcelled thralls"],["river crossing","Soldiers"],["stilt village","Tribesmen"],["ducking river","Inquisitors"],["burrow beach","Insects"],["lily lake","Plants"],["tide grotto","Mermen"],["river banks","Beasts"],["serpent cove","Dragons"],["pirate cove","Bandits"],["fog shore","Unknown"],["galley docks","Slavers"]],[["horde camp","Greenskins"],["desert caravanserai","Vampires"],["bone flats","Skeletons"],["mirage road","Ghosts"],["buried colossus","Constructs"],["valley of statues","Gargoyles"],["cairn wastes","Spirits"],["tar pits","Slimes"],["ash waste","Demons"],["sun pyramid","Cultists"],["fallen star","Eldritch"],["quarry","Ensorcelled thralls"],["desert fort","Soldiers"],["nomad tents","Tribesmen"],["crusade camp","Inquisitors"],["pit desert","Insects"],["hungry oasis","Plants"],["dead oasis","Mermen"],["canyon lands","Beasts"],["glass desert","Dragons"],["raiders' oasis","Bandits"],["Footprints in the sand","Unknown"],["slavers' camp","Slavers"]],[["junk town","Greenskins"],["old noble quarter","Vampires"],["necropolis","Skeletons"],["plague city","Ghosts"],["city of gears","Constructs"],["statue plaza","Gargoyles"],["old gods' shrine","Spirits"],["flooded ruins","Slimes"],["cursed city","Demons"],["reclaimed temple","Cultists"],["elder ruins","Eldritch"],["dig site","Ensorcelled thralls"],["dug-in ruins","Soldiers"],["giants' halls","Tribesmen"],["burned city","Inquisitors"],["mound ruins","Insects"],["overgrown city","Plants"],["sunken city","Mermen"],["den ruins","Beasts"],["razed city","Dragons"],["outlaw ruins","Bandits"],["silent ruins","Unknown"],["dig of the bound","Slavers"]],[["raided village","Greenskins"],["shuttered town","Vampires"],["open churchyard","Skeletons"],["quiet village","Ghosts"],["mill town","Constructs"],["rooftops","Gargoyles"],["festival village","Spirits"],["spill town","Slimes"],["possessed town","Demons"],["masked town","Cultists"],["fishing village","Eldritch"],["smiling town","Ensorcelled thralls"],["occupied town","Soldiers"],["frontier post","Tribesmen"],["town on trial","Inquisitors"],["hive village","Insects"],["wild orchard","Plants"],["harbour town","Mermen"],["farmstead","Beasts"],["burned town","Dragons"],["thieves' quarter","Bandits"],["empty village","Unknown"],["emptied village","Slavers"]],[["captured fort","Greenskins"],["dark castle","Vampires"],["fallen keep","Skeletons"],["feast hall","Ghosts"],["turret fort","Constructs"],["watchtower","Gargoyles"],["ancestral hillfort","Spirits"],["moat and drains","Slimes"],["black iron keep","Demons"],["patron's manor","Cultists"],["asylum keep","Eldritch"],["puppet castle","Ensorcelled thralls"],["fort","Soldiers"],["hillfort","Tribesmen"],["chapter house","Inquisitors"],["hollowed fort","Insects"],["thorn castle","Plants"],["sea fort","Mermen"],["broken menagerie","Beasts"],["roosted castle","Dragons"],["outlaw fort","Bandits"],["abandoned fort","Unknown"],["thrall prison","Slavers"]],[["looted temple","Greenskins"],["desecrated cathedral","Vampires"],["crypt","Skeletons"],["empty abbey","Ghosts"],["artificer's tower","Constructs"],["cathedral spires","Gargoyles"],["bell temple","Spirits"],["broken laboratory","Slimes"],["summoning temple","Demons"],["hijacked cathedral","Cultists"],["forbidden library","Eldritch"],["mesmerist's temple","Ensorcelled thralls"],["garrisoned abbey","Soldiers"],["ancestor mound","Tribesmen"],["white cathedral","Inquisitors"],["swarmed temple","Insects"],["glasshouse","Plants"],["drowned temple","Mermen"],["beast idol","Beasts"],["dragon idol","Dragons"],["robbed crypt","Bandits"],["empty chapel","Unknown"],["taken temple","Slavers"]],[["mushroom wild","Greenskins"],["red-moon ballroom","Vampires"],["grey shore","Skeletons"],["Veil","Ghosts"],["great clock","Constructs"],["petrified realm","Gargoyles"],["spirit tree","Spirits"],["primordial sea","Slimes"],["Abyss","Demons"],["dreaming god","Cultists"],["Beyond the stars","Eldritch"],["puppet stage","Ensorcelled thralls"],["endless war","Soldiers"],["ancestors' hunting grounds","Tribesmen"],["white heaven","Inquisitors"],["hive world","Insects"],["fey garden","Plants"],["deep","Mermen"],["primal wilds","Beasts"],["sky isles","Dragons"],["stolen market","Bandits"],["blank","Unknown"],["demon bazaar","Slavers"]]];
+const LOCS = [{"n":"War camp in the woods","e":"Greenskins","t":0,"b":"forest","l":"orc war camp clearing"},{"n":"Black woods","e":"Vampires","t":0,"b":"forest","l":"vampire lodge in black pines"},{"n":"Barrow woods","e":"Skeletons","t":0,"b":"forest","l":"haunted barrow woods"},{"n":"Fog woods","e":"Ghosts","t":0,"b":"forest","l":"foggy haunted manor"},{"n":"Sunken engines","e":"Constructs","t":0,"b":"marsh","l":"rusty clockwork foundry in swamp"},{"n":"Statue garden","e":"Gargoyles","t":0,"b":"hills","l":"overgrown statue garden ruins"},{"n":"Sacred grove","e":"Spirits","t":0,"b":"forest","l":"glowing ancient spirit grove"},{"n":"Ooze swamp","e":"Slimes","t":0,"b":"marsh","l":"slime-filled bubbling swamp"},{"n":"Burning forest","e":"Demons","t":0,"b":"forest","l":"burning demon-infested forest"},{"n":"Standing stones","e":"Cultists","t":0,"b":"hills","l":"cultist standing stone circle"},{"n":"Warped forest","e":"Eldritch","t":0,"b":"forest","l":"twisted violet tentacle forest"},{"n":"Logging camp","e":"Ensorcelled thralls","t":0,"b":"forest","l":"spellbound logging camp"},{"n":"Forest camp","e":"Soldiers","t":0,"b":"plains","l":"palisaded army camp"},{"n":"Jungle village","e":"Tribesmen","t":0,"b":"jungle","l":"tribal jungle village"},{"n":"Witch hunt","e":"Inquisitors","t":0,"b":"forest","l":"witch-burning village with pyres"},{"n":"Webbed forest","e":"Insects","t":0,"b":"forest","l":"spider-webbed forest"},{"n":"Strangling jungle","e":"Plants","t":0,"b":"jungle","l":"overgrown thorn-choked jungle"},{"n":"Flooded mangroves","e":"Mermen","t":0,"b":"marsh","l":"flooded mangrove fishing village"},{"n":"Hunting woods","e":"Beasts","t":0,"b":"forest","l":"wild wolf-prowled woods"},{"n":"Scorched forest","e":"Dragons","t":0,"b":"volcanic","l":"dragon-burned forest"},{"n":"Robbers' woods","e":"Bandits","t":0,"b":"forest","l":"outlaw camp in woods"},{"n":"Silent woods","e":"Unknown","t":0,"b":"forest","l":"abandoned camp in woods"},{"n":"Netting woods","e":"Slavers","t":0,"b":"forest","l":"slaver camp with cages"},{"n":"Pass stockade","e":"Greenskins","t":1,"b":"mountains","l":"snowy goblin pass fort"},{"n":"Ice palace","e":"Vampires","t":1,"b":"tundra","l":"frozen vampire ice palace"},{"n":"Frozen battlefield","e":"Skeletons","t":1,"b":"tundra","l":"frozen skeleton battlefield"},{"n":"Lost camp","e":"Ghosts","t":1,"b":"tundra","l":"haunted frozen expedition camp"},{"n":"Sealed gate","e":"Constructs","t":1,"b":"mountains","l":"sealed clockwork mountain gate"},{"n":"Carved cliffs","e":"Gargoyles","t":1,"b":"mountains","l":"gargoyle-carved cliff face"},{"n":"Peak shrine","e":"Spirits","t":1,"b":"mountains","l":"prayer-flag mountain shrine"},{"n":"Ice crevasse","e":"Slimes","t":1,"b":"tundra","l":"ooze-filled ice crevasse"},{"n":"Volcano","e":"Demons","t":1,"b":"volcanic","l":"horned demon volcano fortress"},{"n":"Summit cairn","e":"Cultists","t":1,"b":"mountains","l":"cultist summit shrine"},{"n":"Impossible peak","e":"Eldritch","t":1,"b":"mountains","l":"eye-covered twisted peak observatory"},{"n":"Pilgrim road","e":"Ensorcelled thralls","t":1,"b":"mountains","l":"thread-strung mountain pilgrim road"},{"n":"Border wall","e":"Soldiers","t":1,"b":"mountains","l":"walled mountain pass fortress"},{"n":"Frost camp","e":"Tribesmen","t":1,"b":"tundra","l":"tribal ice fishing camp"},{"n":"Penitents' road","e":"Inquisitors","t":1,"b":"mountains","l":"pilgrim road with pyres"},{"n":"Nest cliffs","e":"Insects","t":1,"b":"mountains","l":"insect-nest covered cliffs"},{"n":"Frost-bloom slopes","e":"Plants","t":1,"b":"mountains","l":"frost-bloom thorn garden"},{"n":"Frozen fjord","e":"Mermen","t":1,"b":"tundra","l":"frozen fjord fishing village"},{"n":"Snow wastes","e":"Beasts","t":1,"b":"tundra","l":"snowy wolf den"},{"n":"Scorched peak","e":"Dragons","t":1,"b":"mountains","l":"scorched dragon peak"},{"n":"Toll pass","e":"Bandits","t":1,"b":"mountains","l":"bandit toll-gate mountain pass"},{"n":"Empty pass","e":"Unknown","t":1,"b":"tundra","l":"snowy clawed mountain pass"},{"n":"Frozen quarry","e":"Slavers","t":1,"b":"tundra","l":"frozen slave quarry pit"},{"n":"Warrens","e":"Greenskins","t":2,"b":"hills","l":"goblin cave war camp"},{"n":"Blood cellars","e":"Vampires","t":2,"b":"hills","l":"vampire vineyard manor"},{"n":"Catacombs","e":"Skeletons","t":2,"b":"hills","l":"skull-strewn burial barrow"},{"n":"Flooded mine","e":"Ghosts","t":2,"b":"mountains","l":"haunted flooded mine"},{"n":"Deep mine","e":"Constructs","t":2,"b":"mountains","l":"smoking clockwork mine entrance"},{"n":"Carved underhall","e":"Gargoyles","t":2,"b":"mountains","l":"gargoyle-guarded cliff gate"},{"n":"Holy grotto","e":"Spirits","t":2,"b":"forest","l":"mossy spirit-wisp cave grove"},{"n":"Sewers","e":"Slimes","t":2,"b":"riverlands","l":"slime-oozing sewer outfall"},{"n":"Red depths","e":"Demons","t":2,"b":"volcanic","l":"demon lava fortress"},{"n":"Temple under the town","e":"Cultists","t":2,"b":"plains","l":"town hiding cult temple"},{"n":"Breathing deep","e":"Eldritch","t":2,"b":"waterside","l":"tentacled sea cave"},{"n":"Thrall mines","e":"Ensorcelled thralls","t":2,"b":"hills","l":"spellbound thrall mine pit"},{"n":"Siege tunnels","e":"Soldiers","t":2,"b":"hills","l":"besieged hill fort"},{"n":"Painted caves","e":"Tribesmen","t":2,"b":"hills","l":"painted tribal cave camp"},{"n":"Dungeons","e":"Inquisitors","t":2,"b":"hills","l":"grim witch-hunter prison fortress"},{"n":"Web caves","e":"Insects","t":2,"b":"forest","l":"web-covered cave mouth"},{"n":"Fungal caverns","e":"Plants","t":2,"b":"forest","l":"giant mushroom forest"},{"n":"Underground sea","e":"Mermen","t":2,"b":"waterside","l":"shipwreck cove with mermen"},{"n":"Great den","e":"Beasts","t":2,"b":"hills","l":"bone-strewn wolf den cave"},{"n":"Hoard cavern","e":"Dragons","t":2,"b":"volcanic","l":"smoking dragon cave mountain"},{"n":"Smugglers' caves","e":"Bandits","t":2,"b":"waterside","l":"smugglers' sea cave cove"},{"n":"Empty mine","e":"Unknown","t":2,"b":"hills","l":"abandoned misty mine entrance"},{"n":"Thrall mines","e":"Slavers","t":2,"b":"hills","l":"slavers' mine camp"},{"n":"Raider beach","e":"Greenskins","t":3,"b":"waterside","l":"orc raider beach camp"},{"n":"Misty lake isle","e":"Vampires","t":3,"b":"waterside","l":"misty vampire manor isle"},{"n":"Wreck shore","e":"Skeletons","t":3,"b":"waterside","l":"skeleton-haunted shipwreck beach"},{"n":"Ghost ship","e":"Ghosts","t":3,"b":"waterside","l":"foggy ghost ship harbour"},{"n":"Waterworks","e":"Constructs","t":3,"b":"riverlands","l":"clockwork dam and waterworks"},{"n":"Lighthouse cliffs","e":"Gargoyles","t":3,"b":"waterside","l":"gargoyle lighthouse on cliffs"},{"n":"Holy lake","e":"Spirits","t":3,"b":"forest","l":"lantern-lit spirit lake"},{"n":"Tide pools","e":"Slimes","t":3,"b":"waterside","l":"slime-covered tide pools"},{"n":"Boiling lake","e":"Demons","t":3,"b":"volcanic","l":"demon-horned boiling lake"},{"n":"Drowning cove","e":"Cultists","t":3,"b":"waterside","l":"cultist drowning cove"},{"n":"Black cove","e":"Eldritch","t":3,"b":"waterside","l":"eye-covered black cove"},{"n":"River barges","e":"Ensorcelled thralls","t":3,"b":"riverlands","l":"thread-webbed river barge fleet"},{"n":"River crossing","e":"Soldiers","t":3,"b":"riverlands","l":"army camp at river bridge"},{"n":"Stilt village","e":"Tribesmen","t":3,"b":"marsh","l":"reedy tribal stilt village"},{"n":"Ducking river","e":"Inquisitors","t":3,"b":"riverlands","l":"witch-hunter chapter house, pyres"},{"n":"Burrow beach","e":"Insects","t":3,"b":"waterside","l":"insect hive beach"},{"n":"Lily lake","e":"Plants","t":3,"b":"marsh","l":"overgrown lily lake garden"},{"n":"Tide grotto","e":"Mermen","t":3,"b":"waterside","l":"flooded merfolk sea cave"},{"n":"River banks","e":"Beasts","t":3,"b":"riverlands","l":"beast-prowled river banks"},{"n":"Serpent cove","e":"Dragons","t":3,"b":"waterside","l":"wreck-strewn dragon cove"},{"n":"Pirate cove","e":"Bandits","t":3,"b":"waterside","l":"hidden pirate cove"},{"n":"Fog shore","e":"Unknown","t":3,"b":"waterside","l":"foggy haunted fishing village"},{"n":"Galley docks","e":"Slavers","t":3,"b":"waterside","l":"slaver galley harbour"},{"n":"Horde camp","e":"Greenskins","t":4,"b":"savanna","l":"orc war camp"},{"n":"Desert caravanserai","e":"Vampires","t":4,"b":"desert","l":"moonlit walled caravanserai, bats"},{"n":"Bone flats","e":"Skeletons","t":4,"b":"desert","l":"giant skeleton boneyard"},{"n":"Mirage road","e":"Ghosts","t":4,"b":"desert","l":"ghostly caravan road ruins"},{"n":"Buried colossus","e":"Constructs","t":4,"b":"desert","l":"half-buried giant clockwork statue"},{"n":"Valley of statues","e":"Gargoyles","t":4,"b":"desert","l":"ruined statue valley"},{"n":"Cairn wastes","e":"Spirits","t":4,"b":"desert","l":"stone cairns, totem poles"},{"n":"Tar pits","e":"Slimes","t":4,"b":"desert","l":"bubbling black tar pits"},{"n":"Ash waste","e":"Demons","t":4,"b":"volcanic","l":"demon slave-camp lava rift"},{"n":"Sun pyramid","e":"Cultists","t":4,"b":"desert","l":"cultist sun pyramid"},{"n":"Fallen star","e":"Eldritch","t":4,"b":"desert","l":"glowing fallen star crater"},{"n":"Quarry","e":"Ensorcelled thralls","t":4,"b":"hills","l":"giant stone face quarry"},{"n":"Desert fort","e":"Soldiers","t":4,"b":"desert","l":"walled army tent camp"},{"n":"Nomad tents","e":"Tribesmen","t":4,"b":"desert","l":"nomad tent camp"},{"n":"Crusade camp","e":"Inquisitors","t":4,"b":"desert","l":"witch-burning crusade camp"},{"n":"Pit desert","e":"Insects","t":4,"b":"desert","l":"giant insect hive in dunes"},{"n":"Hungry oasis","e":"Plants","t":4,"b":"desert","l":"overgrown carnivorous oasis"},{"n":"Dead oasis","e":"Mermen","t":4,"b":"desert","l":"dried-up fishers' oasis"},{"n":"Canyon lands","e":"Beasts","t":4,"b":"desert","l":"red canyon wolf dens"},{"n":"Glass desert","e":"Dragons","t":4,"b":"volcanic","l":"glassy lava dragon roost"},{"n":"Raiders' oasis","e":"Bandits","t":4,"b":"desert","l":"bandit camp at an oasis"},{"n":"Footprints in the sand","e":"Unknown","t":4,"b":"desert","l":"wrecked caravan in sand"},{"n":"Slavers' camp","e":"Slavers","t":4,"b":"desert","l":"slaver tents and pens"},{"n":"Junk town","e":"Greenskins","t":5,"b":"savanna","l":"ruined orc war camp"},{"n":"Old noble quarter","e":"Vampires","t":5,"b":"plains","l":"ruined vampire mansions"},{"n":"Necropolis","e":"Skeletons","t":5,"b":"plains","l":"skeleton-haunted tomb city"},{"n":"Plague city","e":"Ghosts","t":5,"b":"riverlands","l":"walled plague ghost city"},{"n":"City of gears","e":"Constructs","t":5,"b":"hills","l":"walled clockwork gear city"},{"n":"Statue plaza","e":"Gargoyles","t":5,"b":"plains","l":"ruined statue city"},{"n":"Old gods' shrine","e":"Spirits","t":5,"b":"forest","l":"wisp-lit forest shrine"},{"n":"Flooded ruins","e":"Slimes","t":5,"b":"marsh","l":"flooded slime-filled city ruins"},{"n":"Cursed city","e":"Demons","t":5,"b":"volcanic","l":"burning demon-infested city"},{"n":"Reclaimed temple","e":"Cultists","t":5,"b":"hills","l":"scaffolded temple, cult fires"},{"n":"Elder ruins","e":"Eldritch","t":5,"b":"mountains","l":"tentacled ruins by chasm"},{"n":"Dig site","e":"Ensorcelled thralls","t":5,"b":"desert","l":"sandy ruin dig site"},{"n":"Dug-in ruins","e":"Soldiers","t":5,"b":"plains","l":"trench-scarred army camp"},{"n":"Giants' halls","e":"Tribesmen","t":5,"b":"hills","l":"giant ruins with hide huts"},{"n":"Burned city","e":"Inquisitors","t":5,"b":"plains","l":"burned city with pyres"},{"n":"Mound ruins","e":"Insects","t":5,"b":"savanna","l":"termite-mound ruined city"},{"n":"Overgrown city","e":"Plants","t":5,"b":"forest","l":"vine-choked ruined city"},{"n":"Sunken city","e":"Mermen","t":5,"b":"waterside","l":"half-sunken merfolk city"},{"n":"Den ruins","e":"Beasts","t":5,"b":"forest","l":"wolf-overrun ruined city"},{"n":"Razed city","e":"Dragons","t":5,"b":"volcanic","l":"dragon-burnt ruined city"},{"n":"Outlaw ruins","e":"Bandits","t":5,"b":"waterside","l":"ruined smugglers' port town"},{"n":"Silent ruins","e":"Unknown","t":5,"b":"plains","l":"silent misty ruined city"},{"n":"Dig of the bound","e":"Slavers","t":5,"b":"desert","l":"slave-worked ruin dig"},{"n":"Raided village","e":"Greenskins","t":6,"b":"riverlands","l":"burning goblin-raided farm village"},{"n":"Shuttered town","e":"Vampires","t":6,"b":"taiga","l":"gothic vampire castle town"},{"n":"Open churchyard","e":"Skeletons","t":6,"b":"plains","l":"skeleton-haunted village churchyard"},{"n":"Quiet village","e":"Ghosts","t":6,"b":"hills","l":"misty haunted manor village"},{"n":"Mill town","e":"Constructs","t":6,"b":"riverlands","l":"smoking clockwork mill town"},{"n":"Rooftops","e":"Gargoyles","t":6,"b":"plains","l":"gargoyle-covered city rooftops"},{"n":"Festival village","e":"Spirits","t":6,"b":"riverlands","l":"ribbon-decked festival village"},{"n":"Spill town","e":"Slimes","t":6,"b":"riverlands","l":"slime-flooded canal town"},{"n":"Possessed town","e":"Demons","t":6,"b":"plains","l":"burning demon-possessed town"},{"n":"Masked town","e":"Cultists","t":6,"b":"plains","l":"masked town, ritual bonfires"},{"n":"Fishing village","e":"Eldritch","t":6,"b":"waterside","l":"eye-haunted drowned fishing village"},{"n":"Smiling town","e":"Ensorcelled thralls","t":6,"b":"riverlands","l":"town on puppet strings"},{"n":"Occupied town","e":"Soldiers","t":6,"b":"plains","l":"walled town, army camp"},{"n":"Frontier post","e":"Tribesmen","t":6,"b":"plains","l":"tribal frontier trading stockade"},{"n":"Town on trial","e":"Inquisitors","t":6,"b":"riverlands","l":"witch-burning town with pyres"},{"n":"Hive village","e":"Insects","t":6,"b":"riverlands","l":"webbed farming village"},{"n":"Wild orchard","e":"Plants","t":6,"b":"riverlands","l":"overgrown thorny orchard village"},{"n":"Harbour town","e":"Mermen","t":6,"b":"waterside","l":"busy sea-folk harbour town"},{"n":"Farmstead","e":"Beasts","t":6,"b":"riverlands","l":"wolf-ravaged farmstead"},{"n":"Burned town","e":"Dragons","t":6,"b":"plains","l":"burned town with dragons"},{"n":"Thieves' quarter","e":"Bandits","t":6,"b":"riverlands","l":"crooked canal-side slum"},{"n":"Empty village","e":"Unknown","t":6,"b":"riverlands","l":"empty misty village"},{"n":"Emptied village","e":"Slavers","t":6,"b":"riverlands","l":"burned village with cage carts"},{"n":"Captured fort","e":"Greenskins","t":7,"b":"hills","l":"orc-held ruined fort"},{"n":"Dark castle","e":"Vampires","t":7,"b":"mountains","l":"bat-circled black castle"},{"n":"Fallen keep","e":"Skeletons","t":7,"b":"hills","l":"ruined fortress with graveyard"},{"n":"Feast hall","e":"Ghosts","t":7,"b":"taiga","l":"haunted snowbound manor"},{"n":"Turret fort","e":"Constructs","t":7,"b":"hills","l":"smoking clockwork turret fort"},{"n":"Watchtower","e":"Gargoyles","t":7,"b":"mountains","l":"gargoyle-covered cliff watchtower"},{"n":"Ancestral hillfort","e":"Spirits","t":7,"b":"hills","l":"ancient spirit-haunted hillfort"},{"n":"Moat and drains","e":"Slimes","t":7,"b":"riverlands","l":"slime-filled castle moat"},{"n":"Black iron keep","e":"Demons","t":7,"b":"volcanic","l":"black iron demon fortress"},{"n":"Patron's manor","e":"Cultists","t":7,"b":"riverlands","l":"cultist manor with topiary garden"},{"n":"Asylum keep","e":"Eldritch","t":7,"b":"hills","l":"bleak tentacle-wrapped asylum"},{"n":"Puppet castle","e":"Ensorcelled thralls","t":7,"b":"hills","l":"puppet-string hilltop castle"},{"n":"Fort","e":"Soldiers","t":7,"b":"plains","l":"palisaded army fort camp"},{"n":"Hillfort","e":"Tribesmen","t":7,"b":"hills","l":"tribal totem hillfort"},{"n":"Chapter house","e":"Inquisitors","t":7,"b":"plains","l":"walled abbey, smoking pyres"},{"n":"Hollowed fort","e":"Insects","t":7,"b":"savanna","l":"webbed fort with anthills"},{"n":"Thorn castle","e":"Plants","t":7,"b":"forest","l":"thorn-covered overgrown castle"},{"n":"Sea fort","e":"Mermen","t":7,"b":"waterside","l":"tide-washed merfolk sea fort"},{"n":"Broken menagerie","e":"Beasts","t":7,"b":"forest","l":"overgrown ruined menagerie"},{"n":"Roosted castle","e":"Dragons","t":7,"b":"mountains","l":"scorched dragon-roost castle"},{"n":"Outlaw fort","e":"Bandits","t":7,"b":"hills","l":"ramshackle bandit fort"},{"n":"Abandoned fort","e":"Unknown","t":7,"b":"hills","l":"misty abandoned hill fort"},{"n":"Thrall prison","e":"Slavers","t":7,"b":"marsh","l":"grim causeway prison fort"},{"n":"Looted temple","e":"Greenskins","t":8,"b":"hills","l":"orc-camped ruined temple"},{"n":"Desecrated cathedral","e":"Vampires","t":8,"b":"hills","l":"ruined vampire cathedral"},{"n":"Crypt","e":"Skeletons","t":8,"b":"hills","l":"bone-strewn burial mounds"},{"n":"Empty abbey","e":"Ghosts","t":8,"b":"taiga","l":"frost-bound haunted abbey"},{"n":"Artificer's tower","e":"Constructs","t":8,"b":"hills","l":"clockwork wizard tower"},{"n":"Cathedral spires","e":"Gargoyles","t":8,"b":"plains","l":"gargoyle-covered spired cathedral"},{"n":"Bell temple","e":"Spirits","t":8,"b":"forest","l":"spirit-lit bell temple"},{"n":"Broken laboratory","e":"Slimes","t":8,"b":"forest","l":"slime-flooded ruined laboratory"},{"n":"Summoning temple","e":"Demons","t":8,"b":"volcanic","l":"demon temple, burning rift"},{"n":"Hijacked cathedral","e":"Cultists","t":8,"b":"plains","l":"red-bannered cult cathedral"},{"n":"Forbidden library","e":"Eldritch","t":8,"b":"marsh","l":"sunken library with tentacles"},{"n":"Mesmerist's temple","e":"Ensorcelled thralls","t":8,"b":"hills","l":"violet-spiral hilltop temple"},{"n":"Garrisoned abbey","e":"Soldiers","t":8,"b":"riverlands","l":"fortified abbey army camp"},{"n":"Ancestor mound","e":"Tribesmen","t":8,"b":"savanna","l":"tribal burial mound village"},{"n":"White cathedral","e":"Inquisitors","t":8,"b":"plains","l":"white cathedral, smoking pyres"},{"n":"Swarmed temple","e":"Insects","t":8,"b":"jungle","l":"web-covered hive temple"},{"n":"Glasshouse","e":"Plants","t":8,"b":"jungle","l":"overgrown glass greenhouse dome"},{"n":"Drowned temple","e":"Mermen","t":8,"b":"waterside","l":"half-drowned sea temple"},{"n":"Beast idol","e":"Beasts","t":8,"b":"forest","l":"overgrown bear-idol temple"},{"n":"Dragon idol","e":"Dragons","t":8,"b":"volcanic","l":"golden dragon idol temple"},{"n":"Robbed crypt","e":"Bandits","t":8,"b":"desert","l":"looted tomb, bandit camp"},{"n":"Empty chapel","e":"Unknown","t":8,"b":"forest","l":"lonely haunted woodland chapel"},{"n":"Taken temple","e":"Slavers","t":8,"b":"hills","l":"caged hilltop temple"},{"n":"Mushroom wild","e":"Greenskins","t":9,"b":"forest","l":"giant mushroom goblin camp"},{"n":"Red-moon ballroom","e":"Vampires","t":9,"b":"mountains","l":"red-moon vampire castle"},{"n":"Grey shore","e":"Skeletons","t":9,"b":"waterside","l":"bone-strewn shipwreck shore"},{"n":"Veil","e":"Ghosts","t":9,"b":"tundra","l":"frosted haunted manor"},{"n":"Great clock","e":"Constructs","t":9,"b":"hills","l":"giant brass clock tower"},{"n":"Petrified realm","e":"Gargoyles","t":9,"b":"hills","l":"gargoyle-guarded petrified town"},{"n":"Spirit tree","e":"Spirits","t":9,"b":"forest","l":"giant wisp-lit spirit tree"},{"n":"Primordial sea","e":"Slimes","t":9,"b":"waterside","l":"slime-covered rocky shore"},{"n":"Abyss","e":"Demons","t":9,"b":"volcanic","l":"demon forge lava chasm"},{"n":"Dreaming god","e":"Cultists","t":9,"b":"mountains","l":"cloud-wrapped cult temple"},{"n":"Beyond the stars","e":"Eldritch","t":9,"b":"tundra","l":"floating starlit tentacle isles"},{"n":"Puppet stage","e":"Ensorcelled thralls","t":9,"b":"forest","l":"giant puppet theatre"},{"n":"Endless war","e":"Soldiers","t":9,"b":"plains","l":"trenched army war camp"},{"n":"Ancestors' hunting grounds","e":"Tribesmen","t":9,"b":"savanna","l":"tribal spirit hunting camp"},{"n":"White heaven","e":"Inquisitors","t":9,"b":"mountains","l":"white cloud-top holy fortress"},{"n":"Hive world","e":"Insects","t":9,"b":"jungle","l":"giant insect hive mound"},{"n":"Fey garden","e":"Plants","t":9,"b":"forest","l":"overgrown thorny fey garden"},{"n":"Deep","e":"Mermen","t":9,"b":"waterside","l":"sunken reef with merfolk"},{"n":"Primal wilds","e":"Beasts","t":9,"b":"savanna","l":"wild beast hunting grounds"},{"n":"Sky isles","e":"Dragons","t":9,"b":"mountains","l":"floating dragon sky islands"},{"n":"Stolen market","e":"Bandits","t":9,"b":"forest","l":"lantern-lit outlaw night market"},{"n":"Blank","e":"Unknown","t":9,"b":"plains","l":"half-drawn village in mist"},{"n":"Demon bazaar","e":"Slavers","t":9,"b":"desert","l":"demon tent bazaar"}];
 const TYPES = ["Wilderness","Mountains / Frozen North","Caves / Undercity","Waterside","Wastes","Ruins","Settlement","Stronghold","Sanctum","Otherworld"];
 const W = 30, H = 20, N = W * H;
 const BIOMES = {
@@ -102,12 +102,6 @@ const BIOMES = {
   volcanic:   { name: "Volcanic",   col: "#6e3c33", eff: "Mine +10% · Farm −10%" },
   sea:        { name: "Sea",        col: "#2f5f86", eff: "decoration, cannot be chosen", water: true },
   lake:       { name: "Lake",       col: "#4f8ab3", eff: "decoration, cannot be chosen", water: true },
-};
-const LEAN = {
-  "Wilderness": ["forest","jungle","plains","savanna","hills","taiga"],
-  "Mountains / Frozen North": ["mountains","tundra","taiga"],
-  "Waterside": ["waterside","marsh","riverlands"],
-  "Wastes": ["desert","volcanic","savanna"],
 };
 const TAG = { Northerners: "No", Westerners: "We", Easterners: "Ea", Southerners: "So", Elves: "El", Wolfkin: "Wf", Catfolk: "Ca", Dragonkin: "Dr", Orcs: "Or" };
 const HOMES = [
@@ -173,59 +167,97 @@ function generate(seed) {
   for (let L = 0; L < 2 && L < deep.length; L++) { let c = [deep[L * 7 % deep.length]], size = 2 + Math.floor(r() * 3);
     for (let k = 0; k < c.length && c.length < size; k++) for (const j of shuffle(nb4(c[k]), r)) if (bio[j] === "land" && seaDist[j] >= 2 && c.length < size && !c.includes(j)) c.push(j);
     c.forEach(i => bio[i] = "lake"); }
-  // biomes
-  const landEl = [...Array(N).keys()].filter(i => bio[i] === "land").map(i => el[i]).sort((a, b) => a - b);
-  const mtnT = landEl[Math.floor(landEl.length * .89)], hillT = landEl[Math.floor(landEl.length * .74)];
-  for (let i = 0; i < N; i++) {
-    if (bio[i] !== "land") continue;
-    const x = X(i), y = Y(i), t = y / (H - 1) * .95 + (T(x, y) - .5) * .4 + .07, m = M(x, y);
-    const coast = nb4(i).some(j => bio[j] === "sea"), byLake = nb8(i).some(j => bio[j] === "lake");
-    let b;
-    if (el[i] >= mtnT) b = "mountains";
-    else if (coast && r() < .62 && t > .12) b = "waterside";
-    else if (t < .15) b = "tundra";
-    else if (t < .27) b = "taiga";
-    else if (t < .63) b = el[i] >= hillT ? "hills" : (m > .6 || byLake) ? "marsh" : m > .49 ? "forest" : m > .42 ? "riverlands" : "plains";
-    else b = m > .6 ? "jungle" : m > .47 ? "savanna" : el[i] >= hillT && r() < .5 ? "hills" : "desert";
-    bio[i] = b;
-  }
-  // tidy: single-cell specks take the neighbours' biome
-  for (let pass = 0; pass < 3; pass++) {
-    const { list } = components(bio, isLand);
-    for (const c of list) if (c.cells.length === 1) {
-      const i = c.cells[0], cnt = {};
-      for (const j of nb8(i)) if (isLand(bio[j]) && bio[j] !== bio[i]) cnt[bio[j]] = (cnt[bio[j]] || 0) + 1;
-      const best = Object.entries(cnt).sort((a, b) => b[1] - a[1])[0];
-      if (best) bio[i] = best[0];
+  // biomes sized by demand: each biome gets land in proportion to the places it hosts (its LOCATIONs plus faction homes), grown as
+  // blobs from climate-fitting seeds; a home's biome is seeded at the home's compass point
+  const landCells = [...Array(N).keys()].filter(i => bio[i] === "land"), land = landCells.length;
+  const elRank = new Array(N).fill(0); [...landCells].sort((a, b) => el[a] - el[b]).forEach((c, k) => elRank[c] = k / (land - 1));
+  const coastal = i => nb4(i).some(j => bio[j] === "sea"), byLake = i => nb8(i).some(j => bio[j] === "lake");
+  const tOf = i => Y(i) / (H - 1) * .9 + (T(X(i), Y(i)) - .5) * .3 + .05, mOf = i => M(X(i), Y(i));
+  const g = (x, mu, s) => Math.exp(-(((x - mu) / s) ** 2));
+  const homes = [];
+  HOMES.forEach(([name, biome, ax, ay]) => {
+    const tx = ax * (W - 1), ty = ay * (H - 1); let pick = null, best = 1e9;
+    for (let pass = 0; pass < 2 && pick === null; pass++) for (const i of landCells) {
+      if (homes.some(h => h.cell === i)) continue;
+      if (pass === 0 && (biome === "waterside" ? !coastal(i) : nb4(i).filter(j => bio[j] === "land").length < 4)) continue;
+      const d = Math.hypot(X(i) - tx, Y(i) - ty) + r() * .3; if (d < best) { best = d; pick = i; }
     }
-  }
-  // faction homes at their compass points; each paints its homeland patch in its biome
-  const homes = [], owner = new Array(N).fill(-1), landCell = i => isLand(bio[i]);
-  HOMES.forEach(([name, biome, ax, ay], hi) => {
-    const tx = ax * (W - 1), ty = ay * (H - 1), coastal = i => nb4(i).some(j => bio[j] === "sea");
-    let pick = null, best = 1e9;
-    for (let pass = 0; pass < 2 && pick === null; pass++) for (let i = 0; i < N; i++) {
-      if (!landCell(i) || owner[i] >= 0) continue;
-      if (pass === 0 && (biome === "waterside" ? !coastal(i) : nb4(i).filter(landCell).length < 4)) continue;
-      const d = Math.hypot(X(i) - tx, Y(i) - ty) + r() * .3;
-      if (d < best) { best = d; pick = i; }
-    }
-    const R = biome === "waterside" ? 3.2 : 2.3;
-    for (let i = 0; i < N; i++) {
-      if (!landCell(i) || owner[i] >= 0 || dist(i, pick) > R) continue;
-      if (biome === "waterside" && !coastal(i)) continue;
-      bio[i] = biome; owner[i] = hi;
-    }
-    bio[pick] = biome; owner[pick] = hi;
     homes.push({ name, cell: pick, biome });
   });
-  // territories: seeds per same-biome patch, exactly PLACES in all, every patch at least one
-  const { list } = components(bio, isLand);
-  const land = list.reduce((s, c) => s + c.cells.length, 0), avg = land / PLACES;
-  list.forEach(c => { c.homes = homes.filter(h => c.cells.includes(h.cell)); c.q = c.cells.length / avg; c.n = Math.max(1, c.homes.length, Math.floor(c.q)); });
-  let sum = list.reduce((s, c) => s + c.n, 0);
-  while (sum < PLACES) { const c = list.filter(c => c.n < c.cells.length).sort((a, b) => (b.q - b.n) - (a.q - a.n))[0]; if (!c) break; c.n++; sum++; }
-  while (sum > PLACES) { const c = list.filter(c => c.n > Math.max(1, c.homes.length)).sort((a, b) => (a.q - a.n) - (b.q - b.n))[0]; if (!c) break; c.n--; sum--; }
+  const dragon = homes.find(h => h.biome === "volcanic");
+  const PREF = {
+    tundra: i => g(tOf(i), 0, .2), taiga: i => g(tOf(i), .25, .14),
+    forest: i => g(tOf(i), .45, .22) * (.5 + mOf(i)), plains: i => g(tOf(i), .5, .22) * (1.4 - mOf(i)),
+    riverlands: i => g(tOf(i), .5, .25) * (byLake(i) ? 1.5 : 1) * (.6 + mOf(i) * .6),
+    hills: i => g(elRank[i], .78, .14), mountains: i => g(elRank[i], .97, .12),
+    marsh: i => (1 - elRank[i]) * (byLake(i) || coastal(i) ? 1.3 : .8) * g(tOf(i), .55, .3) * (.4 + mOf(i)),
+    jungle: i => g(tOf(i), .85, .2) * (.4 + mOf(i)), savanna: i => g(tOf(i), .72, .18), desert: i => g(tOf(i), .92, .2) * (1.4 - mOf(i)),
+    volcanic: i => dragon ? g(dist(i, dragon.cell), 0, 4) : 0, waterside: i => coastal(i) ? 1 : -1,
+  };
+  const KEYS = Object.keys(PREF), demand = {}, quota = {};
+  KEYS.forEach(b => demand[b] = 0); LOCS.forEach(l => demand[l.b]++); homes.forEach(h => demand[h.biome]++);
+  const coastN = landCells.filter(coastal).length;
+  KEYS.forEach(b => quota[b] = demand[b] ? Math.max(demand[b], Math.round(demand[b] / PLACES * land)) : 0);
+  quota.waterside = Math.min(quota.waterside, coastN);
+  let qs = KEYS.reduce((s, b) => s + quota[b], 0);
+  while (qs > land) { const b = KEYS.filter(k => quota[k] > demand[k]).sort((x, y) => quota[y] / demand[y] - quota[x] / demand[x])[0]; if (!b) break; quota[b]--; qs--; }
+  while (qs < land) { const b = KEYS.filter(k => demand[k] && k !== "waterside").sort((x, y) => quota[x] / demand[x] - quota[y] / demand[y])[0]; quota[b]++; qs++; }
+  // fair growth: the biome furthest from its quota grows next, by its cheapest frontier cell; a blocked biome starts a new patch at
+  // the free cell that suits it best. Waterside (coast only) grows first, so the coast is not taken by others.
+  const filled = {}, asg = new Array(N).fill(null), front = {};
+  const cost = (b, i) => 1 + 3 * (1 - Math.min(1, Math.max(0, PREF[b](i))));
+  const take = (b, i, c) => { asg[i] = b; filled[b]++; for (const j of nb4(i)) if (bio[j] === "land" && !asg[j] && PREF[b](j) >= 0) front[b].push({ c: c + cost(b, j), i: j }); };
+  const seedOf = b => { let best = -1e9, pick = null; const own = landCells.filter(i => asg[i] === b);
+    for (const i of landCells) { if (asg[i]) continue; const p2 = PREF[b](i); if (p2 < 0) continue;
+      const md = own.length ? Math.min(...own.map(o => dist(o, i))) : 6; const sc = p2 + Math.min(md, 8) * .03 + r() * .05; if (sc > best) { best = sc; pick = i; } }
+    return pick; };
+  KEYS.forEach(b => { filled[b] = 0; front[b] = []; });
+  homes.forEach(h => take(h.biome, h.cell, 0));
+  const grow = b => {
+    while (front[b].length) { let k = 0; for (let z = 1; z < front[b].length; z++) if (front[b][z].c < front[b][k].c) k = z;
+      const f = front[b][k]; front[b][k] = front[b][front[b].length - 1]; front[b].pop(); if (!asg[f.i]) { take(b, f.i, f.c); return true; } }
+    const sd = seedOf(b); if (sd === null) return false; take(b, sd, 0); return true;
+  };
+  for (const b of KEYS) if (quota[b] && !homes.some(h => h.biome === b)) { const sd = seedOf(b); if (sd !== null) take(b, sd, 0); }
+  while (filled.waterside < quota.waterside && grow("waterside"));
+  for (;;) {
+    const open = KEYS.filter(b => b !== "waterside" && filled[b] < quota[b]).sort((x, y) => filled[x] / quota[x] - filled[y] / quota[y]);
+    if (!open.length) break;
+    let moved = false; for (const b of open) if (grow(b)) { moved = true; break; }
+    if (!moved) break;
+  }
+  for (let pass = 0; pass < 40; pass++) {  // any cell left: a neighbour's biome
+    let left = 0;
+    for (const i of landCells) { if (asg[i]) continue; left++; const nb = nb4(i).map(j => asg[j]).filter(b2 => b2 && b2 !== "waterside"); if (nb.length) { asg[i] = nb[0]; filled[nb[0]]++; } }
+    if (!left) break;
+  }
+  for (const i of landCells) bio[i] = asg[i] || "plains";
+  // territories: each biome gets exactly as many as the places it hosts, spread over its patches (a patch with no place to hold
+  // joins its neighbour's biome)
+  let list;
+  for (let it = 0; it < 80; it++) {
+    list = components(bio, isLand).list;
+    let merged = false;
+    for (const b of KEYS) {
+      const cs = list.filter(c => c.biome === b && !homes.some(h => c.cells.includes(h.cell))).sort((x, y) => x.cells.length - y.cells.length);
+      const all = list.filter(c => c.biome === b);
+      if (all.length > demand[b] && cs.length) {
+        const c = cs[0], cnt = {};
+        for (const i of c.cells) for (const j of nb4(i)) if (isLand(bio[j]) && bio[j] !== b && (bio[j] !== "waterside" || coastal(i))) cnt[bio[j]] = (cnt[bio[j]] || 0) + 1;
+        const to = Object.entries(cnt).sort((x, y) => y[1] - x[1])[0];
+        if (to) { c.cells.forEach(i => bio[i] = to[0]); merged = true; break; }
+      }
+    }
+    if (!merged) break;
+  }
+  for (const b of KEYS) {
+    const cs = list.filter(c => c.biome === b); if (!cs.length) continue;
+    const tot = cs.reduce((s2, c) => s2 + c.cells.length, 0);
+    cs.forEach(c => { c.homes = homes.filter(h => c.cells.includes(h.cell)); c.q = c.cells.length / tot * demand[b]; c.n = Math.min(c.cells.length, Math.max(1, c.homes.length, Math.floor(c.q))); });
+    let sum = cs.reduce((s2, c) => s2 + c.n, 0);
+    while (sum < demand[b]) { const c = cs.filter(c2 => c2.n < c2.cells.length).sort((x, y) => (y.q - y.n) - (x.q - x.n))[0]; if (!c) break; c.n++; sum++; }
+    while (sum > demand[b]) { const c = cs.filter(c2 => c2.n > Math.max(1, c2.homes.length)).sort((x, y) => (x.q - x.n) - (y.q - y.n))[0]; if (!c) break; c.n--; sum--; }
+  }
   const terr = new Array(N).fill(-1), T2 = [];
   for (const c of list) {
     const seeds = c.homes.map(h => h.cell);
@@ -236,17 +268,24 @@ function generate(seed) {
     const qq = [...seeds];
     for (let k = 0; k < qq.length; k++) for (const j of shuffle(nb4(qq[k]), r)) if (terr[j] < 0 && bio[j] === c.biome && c.cells.includes(j)) { terr[j] = terr[qq[k]]; T2[terr[j]].cells.push(j); qq.push(j); }
   }
-  // deal names by leaning
-  const locs = [];
-  LOCS.forEach((arr, ti) => arr.forEach(([name, enemy]) => locs.push({ name: name[0].toUpperCase() + name.slice(1), enemy, type: TYPES[ti], lean: LEAN[TYPES[ti]] || null })));
-  shuffle(locs, r).sort((a, b) => (a.lean ? a.lean.length : 99) - (b.lean ? b.lean.length : 99));
-  const free = T2.filter(t => !t.home); let off = 0;
-  for (const L of locs) {
-    let opts = free.filter(t => !t.loc && (!L.lean || L.lean.includes(t.biome)));
-    if (!opts.length) { opts = free.filter(t => !t.loc); L.off = true; off++; }
-    if (opts.length) opts[Math.floor(r() * opts.length)].loc = L;
+  // deal: each LOCATION to a territory of its own biome; within a biome, sorted by enemy over territories walked patch by patch, so
+  // places of one enemy sit together (a stand-in for Haiku's grouping)
+  let off = 0;
+  const comp = components(bio, isLand).comp;
+  for (const b of KEYS) {
+    const locs = LOCS.filter(l => l.b === b).map(l => ({ name: l.n, enemy: l.e, type: TYPES[l.t], look: l.l, biome: l.b }));
+    const order = shuffle([...new Set(locs.map(l => l.enemy))], r); locs.sort((x, y) => order.indexOf(x.enemy) - order.indexOf(y.enemy));
+    const ts = T2.filter(t => t.biome === b && !t.home), walk = [], seen = new Set();
+    for (const t of [...ts].sort((x, y) => comp[x.seed] - comp[y.seed] || (X(x.seed) + Y(x.seed)) - (X(y.seed) + Y(y.seed)))) {
+      if (seen.has(t.id)) continue; const q2 = [t]; seen.add(t.id);
+      for (let k = 0; k < q2.length; k++) { walk.push(q2[k]);
+        for (const c of q2[k].cells) for (const j of nb4(c)) { const o = terr[j] >= 0 ? T2[terr[j]] : null; if (o && o.biome === b && !o.home && !seen.has(o.id)) { seen.add(o.id); q2.push(o); } } }
+    }
+    walk.forEach((t, k) => { if (locs[k]) t.loc = locs[k]; });
+    if (locs.length > walk.length) off += locs.length - walk.length;
   }
-  return { seed, bio, terr, T: T2, homes, land, off, base: null, moved: null };
+  const empty = T2.filter(t => !t.home && !t.loc).length;
+  return { seed, bio, terr, T: T2, homes, land, off, empty, base: null, moved: null };
 }
 
 // base: takes the clicked cell; a one-cell territory there moves its LOCATION to the nearest free cell of its biome
@@ -312,8 +351,8 @@ function info() {
   const p = document.getElementById("info"); p.replaceChildren(); const w = world, c = sel !== null ? sel : hover;
   if (w.base) { const t = w.T[w.base.from], b = BIOMES[w.bio[w.base.cell]];
     p.append(el("div", { className: "eyebrow", textContent: "Your base" }), el("div", { className: "big" }, sw(w.bio[w.base.cell]), b.name), el("div", { className: "eff", textContent: b.eff }));
-    if (w.moved) { const m = w.T[w.moved.t]; p.append(el("div", { className: "msg" + (w.moved.same ? "" : " warn"), textContent: `${m.loc ? m.loc.name : "A place"} had only this cell, so it moved to the nearest free ${w.moved.same ? BIOMES[m.biome].name + " " : ""}cell (dashed).` })); }
-    else p.append(el("div", { className: "note", textContent: `The base took one cell from ${t.loc ? t.loc.name : "a territory"}, which keeps ${t.cells.length}.` }));
+    if (w.moved) { const m = w.T[w.moved.t]; p.append(el("div", { className: "msg" + (w.moved.same ? "" : " warn"), textContent: `${m.loc ? m.loc.look : "A place"} had only this cell, so it moved to the nearest free ${w.moved.same ? BIOMES[m.biome].name + " " : ""}cell (dashed).` })); }
+    else p.append(el("div", { className: "note", textContent: `The base took one cell from ${t.loc ? t.loc.look : "a territory"}, which keeps ${t.cells.length}.` }));
     p.append(el("hr", { style: "border:0;border-top:1px solid var(--line);margin:4px 0;width:100%" })); }
   if (c === null) { p.append(el("div", { className: "note", textContent: "Click a cell to see its biome and territory." })); return; }
   const b = w.bio[c], B = BIOMES[b];
@@ -321,7 +360,7 @@ function info() {
   if (w.terr[c] === -2) p.append(el("div", { textContent: "The company's base." }));
   else if (w.terr[c] >= 0) { const t = w.T[w.terr[c]];
     if (t.home) p.append(el("div", { textContent: `Home of the ${t.home.name} · ${t.cells.length} cell${t.cells.length > 1 ? "s" : ""}` }));
-    else if (t.loc) { p.append(el("div", { textContent: t.loc.name }), el("div", { className: "note", textContent: `${t.loc.type} · painted for ${t.loc.enemy} · ${t.cells.length} cell${t.cells.length > 1 ? "s" : ""}${t.loc.off ? " · off its leaning" : ""}` })); }
+    else if (t.loc) { p.append(el("div", { className: "big", textContent: t.loc.look }), el("div", { textContent: t.loc.name }), el("div", { className: "note", textContent: `${t.loc.type} · painted for ${t.loc.enemy} · ${t.cells.length} cell${t.cells.length > 1 ? "s" : ""}` })); }
     const home = w.homes.some(h => h.cell === c);
     if (!home) { const btn = el("button", { textContent: "Settle the base here" }); btn.onclick = () => { settle(w, c); sel = c; render(); }; p.append(btn); }
     else p.append(el("div", { className: "note", textContent: "A faction home cannot hold the base." }));
@@ -331,7 +370,7 @@ function stats() {
   const w = world, sizes = w.T.map(t => t.cells.length), s = document.getElementById("stats"); s.replaceChildren();
   const chip = (k, v) => el("span", { className: "chip" }, k + " ", el("b", { textContent: v }));
   s.append(chip("grid", `${W} × ${H} = ${N}`), chip("land cells", w.land), chip("territories", w.T.length), chip("cells per place", (w.land / w.T.length).toFixed(2)),
-    chip("smallest", Math.min(...sizes)), chip("largest", Math.max(...sizes)), chip("off its leaning", w.off), chip("world", "#" + w.seed));
+    chip("smallest", Math.min(...sizes)), chip("largest", Math.max(...sizes)), chip("places without room", w.off), chip("empty territories", w.empty), chip("world", "#" + w.seed));
 }
 function legend() {
   const w = world, t = document.getElementById("legend"); t.replaceChildren();

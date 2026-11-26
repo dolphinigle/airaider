@@ -64,10 +64,22 @@ Round 3 results:
 - **No text, lines or circles painted.**
 - **One scale slip left:** at full size the savanna's acacia trees are drawn big, almost a quarter of the orc camp.
 
+## Round 4: a biome and a plain look per LOCATION (D-1103 points 458-459)
+
+The designer found the round 3 input weak (point 458: names differing from the mock, themes missing, jargon names, names on the wrong land) and approved the fix: "go ahead."
+
+- `looks.mjs`: one Sonnet call per LOCATION (`claude -p --model sonnet`, no tools, single shot, 3 at a time) with its name, type, enemy (and the enemy's look), rooms and curios, and the 13 land biomes. It answers the biome where the place most naturally sits and a plain look of 2 to 4 words ("icy castle", "spider-infested forest"). Answers in `looks/`, log in `looks.log`. All 230 answered (3 in a trial, 227 in the run), none failed.
+- Counts: hills 34, forest 32, waterside 26, mountains 24, desert 23, plains 22, riverlands 22, volcanic 13, tundra 11, marsh 8, savanna 7, jungle 5, taiga 3.
+- Samples: "frozen vampire ice palace", "termite-mound ruined city", "smoking clockwork mill town", "wreck-strewn dragon cove", "witch-burning town with pyres", "orc war camp".
+- `v5/scripts/port-locations.mjs` now reads `looks/` into `locations.json` as each LOCATION's `biome` and `mapLook`. The file is otherwise unchanged (checked), the engine does not read the fields yet, and tsc passes.
+- **The World Map Grid mock** (docs/design/world-map-grid.artifact.html) now embeds each LOCATION's biome and look and builds its map from them. Each biome's land quota is in proportion to its places plus homes. The biomes grow fairly: the one furthest from its quota grows next by its cheapest frontier cell, a blocked one starts a new patch where it fits best, and waterside grows first along the coast. Each biome gets exactly as many territories as its places. Within a biome, places are sorted by enemy over territories walked patch by patch, so one enemy's places sit together. On 30 worlds: 239 territories every time, every place on its own biome, none without room, about 32 patches a map. A tweak that seeded blocked biomes near their own land gave 43.5 patches, so it was dropped.
+- `layout-labels.mjs` no longer regroups (the mock does), and `draw3.py` writes each territory's plain look. `layout-4.png` is the mock's world #1: in the south-west the jungle holds "web-covered hive temple" and "giant insect hive mound", insect places sit together, and the volcano has "demon forge lava chasm". Some looks wrap to 3 or 4 lines, and a few long words are clipped at the cell edge.
+- Not painted yet: the input is shown to the designer first (gallery v5).
+
 ## Verdict
 
 The layout-guided painting works: one call per map, about $0.03-0.06, best at 3072 × 2048 for scale, keeps the layout well enough for the Haiku read to correct the drift, and paints the special places where they are marked. The art style is a generic painterly fantasy atlas; the designer judges whether it fits the game's look (the mercs' style strip, E-0393, could be added as a second input).
 
 ## Next
 
-The designer's look at round 3. Then the Haiku read (step 4) on one painting, to see how many cells drift.
+Painting the round 4 input, once the designer has seen it. Then the Haiku read (step 4) on one painting, to see how many cells drift.
