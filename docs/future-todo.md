@@ -418,3 +418,11 @@ The designer, verbatim: "i think we are at the point where we need to add MOODLE
 - **Two targets** (D-1103 point 437, Claude's proposal): a moodlet works on Morale, or on one unit's opinion of another. Relationships make opinion from fixed parts plus opinion moodlets, one per interaction.
 - **Fading** (Claude's lean, "decay like in rimworld"): a moodlet fades evenly to 0 over its weeks; it does not sit at full size and then stop. To be settled for both targets.
 - **First users:** relationships (the Relationships page lists its moodlets by size and weeks).
+
+## FT-045 — Personal quests: a merc's own story as a special quest
+
+**Status:** future, after 1.0 · **Reported:** 2026-11-26 (D-1103 point 480)
+
+The designer, verbatim: "personal quest is a FUTURE TODO after 1.0."
+
+Claude's idea from the event categories (point 479): a merc's own story turns up as a special quest, built from their kin, their origin faction or their past ("Avenge my Brother", "Bring Back my Father's Sword"), and winning it rewards that merc most. It would read the relationships' family tree, the merc's origin faction and the memories.

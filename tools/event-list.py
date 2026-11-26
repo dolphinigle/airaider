@@ -106,24 +106,19 @@ r = [('Joined the company', O, 'the recruit\'s star', 'none', 'none', ''), ('A c
      ('Became a thrall', O, 'the unit\'s star', 'none', 'none', ''), ("A skill's new star", O, 'the star\'s', 'none', 'none', ''),
      ('Left, sold, freed or died', O, 'the unit\'s star', 'none', 'gives A friend is gone, Heartbroken or Family is gone to those tied; Good riddance to rivals', '')]
 G.append(('company', 'The company', 'Notices. To go through later (point 478).', r, 'later'))
+r = [('Payday Grumbles', N, '1½★', R1, 'after a short pay week: gives everyone "Grumbling" (−3, 2 weeks)', 'new'),
+     ('A Good Season', N, '2★', 'none', 'after many wins in a row: gives everyone "In High Spirits" (+3, 3 weeks)', 'new')]
+G.append(('mood', 'Company mood', 'Kept (point 480): company-wide moodlets from the life of the base. Claude\'s first two; to flesh out later.', r, 'later'))
 
 PROPOSED = '''<section>
-<h2>Event categories: ideas</h2>
-<p class="note">Point 479: as many category ideas as possible now. Each is one family of events, with a first example or two. Claude's, for the designer to keep or cut.</p>
+<h2>Event categories: ideas and their fate</h2>
+<p class="note">Point 480 settled Claude's ideas (point 479). The categories above are fleshed out one by one next.</p>
 <div class="scroll"><table>
-<thead><tr><th>Category</th><th>What it is</th><th>First examples</th><th>Status</th></tr></thead><tbody>
-<tr><td><b>Great events</b></td><td>Rare, 4★ to 5★, company-wide for several weeks; mostly scary.</td><td>The Long Night; Famine Year; A Golden Age</td><td>postponed (point 479)</td></tr>
-<tr><td><b>Monster outbreaks</b></td><td>An enemy type spreads for some weeks: more of its quests on the board, paying more, and tougher.</td><td>The Spider Brood Spreads; The Dead Walk in the North</td><td>idea</td></tr>
-<tr><td><b>Personal quests</b></td><td>A merc's own story turns up as a special quest: their kin, their origin, their past. Winning rewards that merc most.</td><td>Avenge my Brother; Bring Back my Father's Sword</td><td>idea</td></tr>
-<tr><td><b>The board</b></td><td>Changes to the week's work itself.</td><td>A Busy Season (one more quest card); A Rich Contract (one card pays double); A Nightmare Bounty (a nightmare special quest with a big prize, no consequence)</td><td>idea</td></tr>
-<tr><td><b>Festivals</b></td><td>Fixed dates on the calendar, one or two a season, each a company-wide good week.</td><td>Midsummer Fair (Entertainment met free); Harvest Festival (Food met free); the Winter Vigil</td><td>idea</td></tr>
-<tr><td><b>Fame</b></td><td>The world answers your Prestige, good and bad: the gated tickets are one; more of the same kind.</td><td>A Bard Sings of You (better recruits for some weeks); Challengers at the Gate (a duel special quest); Pilgrims of the Famous</td><td>idea</td></tr>
-<tr><td><b>Rival companies</b></td><td>Another mercenary company works the same land.</td><td>A Rival Takes the Contract (a quest card gone); A Rival Hires Away (a merc gets an offer to leave, kept by a raise, as an offer on the board)</td><td>idea</td></tr>
-<tr><td><b>Market prices</b></td><td>One good's price moves for a few weeks.</td><td>Iron Shortage (iron sells ×2); A Glut of Grain (grain sells ×½)</td><td>idea (price moves were dropped once for trade events, point 391)</td></tr>
-<tr><td><b>Teachers and training</b></td><td>Someone passes through who teaches.</td><td>A Master Swordsman Visits (Skill XP in one skill for everyone in training, 1 week)</td><td>idea</td></tr>
-<tr><td><b>Finds</b></td><td>Things turn up around the base or on the road.</td><td>An Old Map (a quest's loot one tier up); A Buried Strongbox (gold)</td><td>idea</td></tr>
-<tr><td><b>Company mood</b></td><td>Company-wide moodlets from the life of the base.</td><td>Payday Grumbles (everyone −3 after a short pay week); A Good Season (everyone +3 after many wins)</td><td>idea</td></tr>
-<tr><td><b>Omens</b></td><td>Strange signs that foretell something, flavour first, sometimes a rumour of a great event.</td><td>A Comet Over the Hills; The Wells Run Red</td><td>idea</td></tr>
+<thead><tr><th>Category</th><th>What it is</th><th>Status</th></tr></thead><tbody>
+<tr><td><b>Company mood</b></td><td>Company-wide moodlets from the life of the base: Payday Grumbles (everyone −3 after a short pay week); A Good Season (everyone +3 after many wins).</td><td><span class="tag new">kept</span> to flesh out with the others</td></tr>
+<tr><td><b>Personal quests</b></td><td>A merc's own story as a special quest (their kin, origin, past).</td><td>future, after 1.0 (FT-045)</td></tr>
+<tr><td><b>Great events</b></td><td>Rare, 4★ to 5★, company-wide for several weeks; mostly scary.</td><td>postponed (point 479)</td></tr>
+<tr class=cut><td><b>Monster outbreaks, the board, festivals, fame, rival companies, market prices, teachers, finds, omens</b></td><td>Claude's other ideas.</td><td>cut (point 480)</td></tr>
 </tbody></table></div>
 </section>
 '''
