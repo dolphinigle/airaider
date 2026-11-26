@@ -5,7 +5,7 @@ date: 2026-11-26
 status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Does gpt-image-2.5-sunburst, given the code's colour layout as a reference image, paint a good-looking world map that keeps the layout's regions, faction homes and themed regions?
-verdict: Yes. Both paintings look good and keep the layout to within about a cell; all 9 home landmarks and both region moods appear where marked, with no text or marks painted. High is richer, medium is softer; $0.057 and $0.026.
+verdict: Yes. The paintings keep the layout to within about a cell, with the home landmarks and region themes where marked and no text painted. For scale, the larger canvas (3072x2048, $0.041 at medium) is what works; scale words alone barely help, and landmarks stay drawn large.
 decisions: [D-1103]
 commit:
 ---
@@ -32,10 +32,27 @@ The designer asked to try "gpt 2.5" on the World Map page's painting step (D-110
 - **Not painted:** no text, borders, dots or outlines. Extras: small islands, clouds over the sea corners (high), waterfalls on the cliffs.
 - **High vs medium:** high is busier and richer, with more small villages and ruins. Medium is softer, with cleaner separations between regions.
 
+## Round 2 (D-1103 point 456)
+
+The designer: "good but can you ask to make its scale better, right now its scale looks bad, e.g., the forest looks tiny" / "and give hints on all regions i think. i think you can just, in the "input" image, write down what the cells / group of cells are directly".
+
+- `layout-labels.mjs 1 > layout-2.json`: the same world, with each biome's LOCATIONs regrouped by enemy type (a stand-in for Haiku's grouping). Every group of 2 or more territories of one enemy in one patch gets a word: the theme its places were painted for (`THEME`, 23 enemy types, such as GIANT WEBS, BONE FIELDS, WARPED LAND). Homes get a short red name.
+- `draw.py` writes the words on the layout (`layout-2.png`): 9 home names and 35 region words. 11 groups had no room and were dropped, and the JSON keeps only the drawn words so the prompt's key matches.
+- `prompt.mjs` v4: the scale of a whole continent (forests as one canopy of countless tiny trees, everything the size of a few brushstrokes), what the words are (notes to paint, never text), one line per home and one line per region word.
+- `paint.mjs 2 medium|high v4`, and with `SIZE=2304x1536` or `SIZE=3072x2048`.
+- A first run of scale-only prompts (v2, v3) was stopped by the designer before any image came back; its prompts are in `raw/`.
+
+Round 2 results:
+- **Cost:** 1536 high $0.058, 1536 medium $0.027, 2304 medium $0.033, 3072 medium $0.041. With round 1, $0.24 in all.
+- **No words painted** in any of the four.
+- **Themes:** many region words show where written: tentacles and purple rifts, a skull and bone arches, a broken machine wheel, spider webs, man-eating plants, standing stones, vampire spires. Not every one of the 35; high at 1536 shows the most.
+- **Scale:** the scale words alone changed little at 1536 × 1024, and the extra themes crowd the land. **The 3072 × 2048 canvas is what helps:** forests read as one dense canopy of small trees, and the taiga and jungle look like real forests. Cities and themed landmarks are still drawn large.
+- Not measured this round: the fit to the layout (no overlay); by eye it is like round 1.
+
 ## Verdict
 
-The layout-guided painting works: one call per map, about $0.03-0.06, keeps the layout well enough for the Haiku read to correct the drift, and paints the special places where they are marked. The art style is a generic painterly fantasy atlas; the designer judges whether it fits the game's look (the mercs' style strip, E-0393, could be added as a second input).
+The layout-guided painting works: one call per map, about $0.03-0.06, best at 3072 × 2048 for scale, keeps the layout well enough for the Haiku read to correct the drift, and paints the special places where they are marked. The art style is a generic painterly fantasy atlas; the designer judges whether it fits the game's look (the mercs' style strip, E-0393, could be added as a second input).
 
 ## Next
 
-The designer's look at the gallery. Then the Haiku read (step 4) on one painting, to see how many cells drift.
+The designer's look at round 2. Open levers for scale: fewer region words (themes crowd the land), and asking for landmarks smaller than their area. Then the Haiku read (step 4) on one painting, to see how many cells drift.

@@ -36,5 +36,81 @@
   },
   "cost": 0.05658,
   "secs": 52
+ },
+ {
+  "at": "2026-11-26T10:37:53.850Z",
+  "tag": "paint-2-medium-v4",
+  "usage": {
+   "input_tokens": 2420,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 884
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 2763
+  },
+  "cost": 0.027,
+  "secs": 31
+ },
+ {
+  "at": "2026-11-26T10:38:59.131Z",
+  "tag": "paint-2-high-v4",
+  "usage": {
+   "input_tokens": 2420,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 884
+   },
+   "output_tokens": 1372,
+   "output_tokens_details": {
+    "image_tokens": 1372,
+    "text_tokens": 0
+   },
+   "total_tokens": 3792
+  },
+  "cost": 0.05787,
+  "secs": 96
+ },
+ {
+  "at": "2026-11-26T10:39:48.337Z",
+  "tag": "paint-2-medium-v4-2304x1536",
+  "usage": {
+   "input_tokens": 2420,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 884
+   },
+   "output_tokens": 532,
+   "output_tokens_details": {
+    "image_tokens": 532,
+    "text_tokens": 0
+   },
+   "total_tokens": 2952
+  },
+  "cost": 0.03267,
+  "secs": 34
+ },
+ {
+  "at": "2026-11-26T10:39:51.617Z",
+  "tag": "paint-2-medium-v4-3072x2048",
+  "usage": {
+   "input_tokens": 2420,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 884
+   },
+   "output_tokens": 796,
+   "output_tokens_details": {
+    "image_tokens": 796,
+    "text_tokens": 0
+   },
+   "total_tokens": 3216
+  },
+  "cost": 0.04059,
+  "secs": 37
  }
 ]
