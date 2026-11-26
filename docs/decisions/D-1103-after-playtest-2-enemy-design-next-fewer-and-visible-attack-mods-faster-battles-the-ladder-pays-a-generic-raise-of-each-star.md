@@ -851,3 +851,5 @@ So:
   - So moodlets have two targets, Morale or an opinion, and they fade rather than stop (added to FT-044).
 - **The AI** gets one phrase a pair: the family word, then the status, or with no status *just met*, *distant colleague*, *on good terms* or *on bad terms* ("father, good friend").
 - **Orientation** at real-life rates, about Straight 90, Bisexual 5, Gay 4, Asexual 1 (rounded from Gallup 2024's 9.3% LGBTQ+ US adults, over half bisexual, and Bogaert 2004's about 1% asexual).
+
+438. **Affairs off.** The designer, verbatim: "leave affairs off for now." So affairs stay out; they wait in the page's left-out list.
