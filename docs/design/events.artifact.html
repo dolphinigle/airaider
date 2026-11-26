@@ -64,15 +64,15 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 </style>
 <div class="wrap">
 <header class="top">
-  <div class="eyebrow">airaider · core page · idea pool</div>
+  <div class="eyebrow">airaider · core page · system proposed</div>
   <h1>Events</h1>
   <p class="lede">The week's happenings: good and bad conditions, raids at the gates, faction visits, relationship moments and the seasons. Events touch almost every system, so this page is designed last, after relationships, factions and the world map.</p>
   <div class="meta">
-    <span class="chip">Status <b>built once (D-0406, D-0417); rebalancing next in v5</b></span>
-    <span class="chip">Records <b>FT-003, FT-013, FT-016, FT-018, FT-023, FT-024</b></span>
+    <span class="chip">Status <b>goals and system proposed, for the designer</b></span>
+    <span class="chip">Records <b>FT-003, FT-013, FT-016, FT-018, FT-023, FT-024, FT-041, FT-044 · D-1103 points 345-392, 434, 467</b></span>
     <span class="chip">Order <b>after Relationships, Factions, World Map</b></span>
   </div>
-  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#today">What exists</a><a href="#storyteller">RimWorld's storytellers</a><a href="#kinds">Kinds of events</a><a href="#ties">What events touch</a><a href="#questions">Open questions</a><a href="#pool">Idea dump</a></nav>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#games">Games</a><a href="#today">What exists</a><a href="#storyteller">RimWorld's storytellers</a><a href="#system">The system</a><a href="#notes">Every note answered</a><a href="#v5">In v5</a><a href="#questions">Questions</a><a href="#pool">Idea dump</a></nav>
 </header>
 
 <section id="decided" class="decided">
@@ -93,6 +93,40 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><b>Moodlets are designed here</b> (D-1103 point 434, FT-044): one proper system for temporary effects on a unit, such as a Morale penalty for some weeks after a merc's lover is dismissed (RimWorld's moodlets). To design: how they scale with level (a share of the level's Morale need?), items that act on them (halve moodlet effects for a few weeks), and one system with the timed base buffs (FT-016). Relationships assume it exists.</li>
     <li><b>Bad favour triggers events</b> (D-1103 point 357): "bad favour should not have penalties. instead bad favour will trigger events." A faction's favour below 0 takes nothing away directly; it raises the odds of that faction's hostile events (raids, ambushes on quests in its land, bounty hunters, tribute demanded, sabotage), the worse the favour the likelier.</li>
   </ul>
+</section>
+
+<section id="goals">
+  <h2>Goals, proposed</h2>
+  <p>Claude's proposal, for the designer to cut, change or add to. They gather what the notes below already ask for.</p>
+  <div class="grid">
+    <div class="card"><b>1. The world moves every week</b><span>Something happens out there that the company did not cause: a war, a blizzard in the north, a caravan, raiders eyeing a rich company. The week has a story before the player does anything.</span></div>
+    <div class="card"><b>2. Choices, never chores</b><span>An event changes what the week's choices are worth: which quest, which building, what to stock. When it adds something to do, it is optional, and its stakes are printed on it.</span></div>
+    <div class="card"><b>3. Seen coming</b><span>A forecast and a calendar. Nothing worse than a mild condition lands unannounced, so the player can stock up, staff up or send the right squad. Every bad event shows its answer.</span></div>
+    <div class="card"><b>4. One system for everything temporary</b><span>A merc's heartbreak, a week of Bumper Harvest, a three-week buff from an item, a ten-week war: all are the same timed effect on a target, shown the same way.</span></div>
+    <div class="card"><b>5. Every system adds rows</b><span>Events are one data table. Factions, relationships, attention and scenarios each add their own rows; nothing needs its own event engine.</span></div>
+    <div class="card"><b>6. Fair pacing</b><span>Calm after a hard week, scarier things later in the game, threats sized by the company's level rather than its stockpile, so building a nice base is never punished.</span></div>
+    <div class="card"><b>7. The engine decides, the AI tells it</b><span>Every effect, target and number is the engine's. The AI writes a flavour line and a merc's comment, prepared ahead.</span></div>
+  </div>
+</section>
+
+<section id="games">
+  <h2>Games surveyed</h2>
+  <p>The full lists are in <code>docs/reference/weekly-events-games.md</code> (29 games), <code>rimworld-quests-events.md</code>, <code>songs-of-syx-factions-world.md</code> and <code>world-alive-factions-games.md</code>. What each key one gives this design:</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Game</th><th>Its events</th><th>What we take</th></tr></thead>
+    <tbody>
+      <tr><td>RimWorld</td><td>Storytellers; conditions (cold snap, eclipse); raids sized by wealth; moodlets that fade.</td><td>Separate clocks for threats and for the rest; moodlets; not the wealth scaling, which players game.</td></tr>
+      <tr><td>Darkest Dungeon</td><td>One town event a week from a weighted deck, with cooldowns.</td><td>Re-price the week's choices; every bad event has a way around it (v5 is built on this).</td></tr>
+      <tr><td>XCOM 2</td><td>Dark Events shown ahead; a mission can cancel one.</td><td>The forecast, and a quest as the counter to a threat.</td></tr>
+      <tr><td>Songs of Syx</td><td>Raiders grow with the city; beating them invites stronger ones, paying them off buys quiet.</td><td>The raid ladder: it balances itself.</td></tr>
+      <tr><td>Starsector</td><td>Colony crises announced months ahead, with what will happen.</td><td>A big threat announced, with its stakes.</td></tr>
+      <tr><td>Battle Brothers</td><td>Wars and situations between factions change the contracts on offer.</td><td>Faction relation events that deal their own work (already decided).</td></tr>
+      <tr><td>Frostpunk, Timberborn, Stardew Valley</td><td>A weather forecast; droughts and whiteouts on a calendar; festivals on fixed dates.</td><td>The calendar: dates known, preparation rewarded.</td></tr>
+      <tr><td>Crusader Kings III, Wildermyth</td><td>Events that cast named characters, picked by fit; chains by stored flags.</td><td>Merc moments cast by relationships, traits and origin.</td></tr>
+      <tr><td>Two Point Hospital</td><td>Opt-in emergencies with a deadline and a payout.</td><td>Special quests: optional, timed, stakes shown.</td></tr>
+      <tr><td>Left 4 Dead</td><td>The AI Director relaxes after a peak.</td><td>Calm after a hard week (v5 has it).</td></tr>
+    </tbody>
+  </table></div>
 </section>
 
 <section id="today">
@@ -134,42 +168,159 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <p class="note">What fits us: a narrator the player picks, pacing by the company's own key numbers (its level and WP, not its stockpile, which avoids the wealth trap), quiet weeks after a hard one (v5 already skips the bad slot), and joiners when the company is small. Full numbers: docs/reference/rimworld-social-factions-map.md.</p>
 </section>
 
-<section id="kinds">
-  <h2>Kinds of events, old and new</h2>
+<section id="system">
+  <h2>The system, proposed</h2>
+  <p><b>Three pieces, one engine.</b> <b>Effects</b> are everything temporary. <b>Events</b> are everything that happens, one table. <b>The calendar</b> says when, and shows it ahead. Every kind of event in the notes is a row of the table, started by one of four sources.</p>
+
+  <h3>1. Effects: one list for everything temporary (FT-044, FT-016)</h3>
+  <p>An effect is a timed change on one target. The game keeps one list of them. Moodlets, the week's conditions, item buffs and a war's price on quests are all effects.</p>
   <div class="scroll"><table>
-    <thead><tr><th>Kind</th><th>What it is</th><th>Comes from</th></tr></thead>
+    <thead><tr><th>Field</th><th>What it holds</th><th>Examples</th></tr></thead>
     <tbody>
-      <tr><td>Conditions</td><td>Today's one-week output, need, quest and market effects, rebalanced.</td><td>v5</td></tr>
-      <tr><td>Special quests</td><td>A quest an event puts on the board: Enemy at the Gates (a raid), a faction's request, a rescue. Leaving it undone has a cost.</td><td>FT-013, FT-024, Factions</td></tr>
-      <tr><td>Visitors</td><td>Guests, refugees, wanderers, traders, a faction's envoy. A visitor might join, trade, ask for shelter or bring trouble.</td><td>D-1103 point 336, Factions</td></tr>
-      <tr><td>Merc moments</td><td>Events about certain mercs: two friends' rivalry, a wedding, a merc's old enemy turning up. Mercs comment on the week's event.</td><td>FT-018, Relationships</td></tr>
-      <tr><td>Map events</td><td>A region-wide condition, such as a flood on the Waterside places or a blizzard in the north, shown on the map.</td><td>World Map</td></tr>
-      <tr><td>Buffs and curses</td><td>Timed effects lasting some weeks, from items, quests or events.</td><td>FT-016</td></tr>
-      <tr><td>Scenario events</td><td>A scenario's own events and its time limits, such as the yearly rent payment.</td><td>FT-017</td></tr>
-      <tr><td>Key events</td><td>Once-a-game milestones, today's kind, extended to new buildings and faction firsts.</td><td>v5</td></tr>
+      <tr><td><b>target</b></td><td>A unit, a pair of units, a building, a need, the Market or Inn, quests (all, a region's, or a faction's), or the company.</td><td>Bera; the Farm; quests in the north</td></tr>
+      <tr><td><b>what</b></td><td>The number it moves: Morale, opinion, goods output, work, a need's drain, foes' strength, quest gold.</td><td>Morale; Farm output</td></tr>
+      <tr><td><b>size</b></td><td>Points for Morale and opinion; a percent or flat work for the base; a multiplier for quests.</td><td>−15 points; +50%</td></tr>
+      <tr><td><b>weeks</b></td><td>How long, or "while" a condition holds (a lover in the company).</td><td>12; 1; while</td></tr>
+      <tr><td><b>fade</b></td><td><i>Even</i>: shrinks week by week to 0 (moodlets, settled for relationships). <i>Flat</i>: full size, then gone (conditions, buffs).</td><td>even; flat</td></tr>
+      <tr><td><b>source</b></td><td>What made it: an event, an item, a relationship. Shown on the line.</td><td>"Heartbroken: Tomas left"</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><b>Morale moodlets</b> keep the settled rule (point 444): points × 1% × the Morale the merc's level expects. They show in the merc's Morale list.</li>
+    <li><b>Stacking:</b> the same source on the same target refreshes, keeping the larger size and the longer time. Different sources add up.</li>
+    <li><b>Items act on effects</b> by tag: an effect can scale others ("Calming Draught: bad moodlets halved for 4 weeks"). That is the items the designer asked for (point 434).</li>
+    <li><b>Timed base buffs from items</b> (FT-016) are flat work, not a percent: an item's star value, spread over its weeks ("+12 work at the Work Yard for 3 weeks"). Claude's lean, for the reason in point 358: a percent of a building's output does not convert cleanly to an item's value, flat work does.</li>
+    <li><b>Shown:</b> a unit's effects in its Morale list; the base's in one Conditions strip (buildings, needs, Market, quests), each with its weeks left.</li>
+  </ul>
+
+  <h3>2. Events: one table, every system adds rows</h3>
+  <p>An event is one row. Adding an event is adding a row, as with the memory kinds; a scenario adds, removes or reweights rows (FT-017).</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Field</th><th>What it holds</th></tr></thead>
+    <tbody>
+      <tr><td><b>source</b></td><td>Who starts it: the director, the calendar, a milestone, or another system (below).</td></tr>
+      <tr><td><b>forecast</b></td><td>How many weeks ahead it is announced (0 for mild ones).</td></tr>
+      <tr><td><b>weeks</b></td><td>How long it runs: 1 for a condition, about 10 for a war.</td></tr>
+      <tr><td><b>faction, place, people</b></td><td>Who it belongs to ("no faction" before the Embassy), where (a LOCATION or a biome region of the world map), and which units it casts, by a fit rule.</td></tr>
+      <tr><td><b>effects</b></td><td>The effects it applies (above).</td></tr>
+      <tr><td><b>deals</b></td><td>Work it puts on the board: special quests and requests, each with a deadline and an "if left" line.</td></tr>
+      <tr><td><b>gives</b></td><td>What it hands over: a recruit, an item, a blueprint, a favour lane's reward.</td></tr>
+      <tr><td><b>memory</b></td><td>The memory entry it writes, with its kind and rarity (Memories page).</td></tr>
+      <tr><td><b>text</b></td><td>A fixed title and fallback line; the AI's flavour line and a merc's comment, prepared ahead.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>3. The calendar: when, and seen ahead (FT-023)</h3>
+  <ul>
+    <li><b>The director deals a week ahead.</b> Next week's conditions are drawn now and shown as "next week". A shortage is seen a week before it bites.</li>
+    <li><b>Bigger events are forecast further:</b> a raid 2 weeks ahead, a faction relation event 3 weeks ahead (the designer's example: "in three weeks, kingdom A and B likely go to war"). Winter and a scenario's dates are always on the calendar.</li>
+    <li><b>The rule:</b> nothing worse than a mild condition lands unannounced.</li>
+    <li><b>Forecasts come true</b> (Claude's lean): planning works only if the calendar can be trusted. The text may still say "likely" for the feel.</li>
+    <li><b>The calendar view:</b> the next 6 weeks, a row a week, each event with its effects and its answer. The week's banner is its first row.</li>
+  </ul>
+
+  <h3>The four sources</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Source</th><th>What it starts</th><th>Rule</th></tr></thead>
+    <tbody>
+      <tr><td><b>The director</b></td><td>The week's conditions: v5's 85, in 8 families, plus map events.</td><td>v5's pacing, kept: two rolls a week, spacing, scarier is rarer and later, calm after a hard week, a good one after three quiet. Now dealt a week ahead.</td></tr>
+      <tr><td><b>The calendar</b></td><td>Seasons (winter's halt, built); later a scenario's dates (a yearly rent).</td><td>Fixed dates, always shown.</td></tr>
+      <tr><td><b>Milestones</b></td><td>Key events, once a game (v5's three, more as buildings and faction firsts come).</td><td>Built; unchanged.</td></tr>
+      <tr><td><b>Other systems</b></td><td>Raids (attention), faction relation events, favour lane rewards, weddings and merc moments, a special quest's consequence.</td><td>Each system starts its own rows by its own rule, on its own clock (below).</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Special quests: Enemy at the Gates (FT-024, FT-013)</h3>
+  <ul>
+    <li>An event can put <b>one special quest</b> on the board: harder than the week's usual, marked, with a deadline and its stakes printed: "If left undone: the raiders take goods worth about 400 gold."</li>
+    <li><b>Left undone or lost,</b> its consequence fires the next week as a bad event. <b>Won,</b> it pays as usual and writes a memory.</li>
+    <li><b>A raid's consequence</b> (Claude's lean, the open question below): raiders take goods worth about the raid's pay from stock, highest stocks first. Never units or buildings.</li>
+    <li>The reward side of FT-013 ("quests can reward events") is the buff items: an item is already a quest reward, and a buff item is an event in the pocket.</li>
+  </ul>
+
+  <h3>Attention: raids that grow with the company (point 345)</h3>
+  <ul>
+    <li><b>Its own clock,</b> as RimWorld separates threats: raids start once the company holds a set Prestige (about week 10), then come every 6 to 8 weeks, each announced 2 weeks ahead.</li>
+    <li><b>A ladder</b> (Songs of Syx): the first raid sits at the company's difficulty band. Beat one, and the next is a step harder. Lose or ignore one, and the next is a step easier and later: it buys quiet. It balances itself, and it reads the company's level, never its stockpile.</li>
+    <li><b>Who raids:</b> a faction in debt, if any, by the size of its debt (point 357: bad favour triggers events). Otherwise bandits, with no faction, since the hostile factions are shelved.</li>
+  </ul>
+
+  <h3>Faction events</h3>
+  <ul>
+    <li><b>Relation events</b> (the six shapes, points 387-393): when fewer than 2 run, a new one starts with about a 15% chance a week (one every 6 to 7 weeks), forecast 3 weeks ahead. It ends with a winner told as news (flavour). <b>Before the Embassy</b> they still run, as news in the weekly report, and their work comes as no-faction notices (flavour only, point 349). So the world moves from early on, and the Embassy turns it into favour.</li>
+    <li><b>Favour lane rewards</b> arrive as events (point 381): "The Elves send a gift". Their prize is the lane's.</li>
+    <li><b>Debt</b> picks the raider (above). Nothing else for now.</li>
+    <li><b>Later:</b> crises, feasts and changes of leader (FT-041, the leaders need FT-042), and the peoples' demands.</li>
+  </ul>
+
+  <h3>People: merc moments and comments (FT-018)</h3>
+  <ul>
+    <li><b>Merc moments</b> are rows that cast mercs by fit: a relationship (the wedding, already a week's event; two rivals' brawl), a trait, the merc's origin faction (an old comrade brings news), their kin. They apply moodlets and write memories. Rare, as drama should be.</li>
+    <li><b>Comments:</b> the week's start screen shows one merc's bubble about the week's event, written ahead by the AI.</li>
+  </ul>
+
+  <h3>Map events (the World Map)</h3>
+  <ul>
+    <li>Today's Quest Danger and Quest Boon hit every quest. Proposed: most become regional, using each place's biome. "Blizzard in the north: quests in the tundra and taiga, foes +25%." "Floods on the rivers: quests in the riverlands pay +25%." So they re-price which quest to pick, instead of taxing all of them. Shown on the quest cards and, later, the map.</li>
+  </ul>
+
+  <h3>Visitors (point 336)</h3>
+  <ul>
+    <li>Folded into rows that exist: the Wandering Sellsword (a wanderer), the Travelling Merchant (a trader), a faction's envoy (its work). One new row: <b>Refugees</b>, a few low-star free recruits who need rooms. No new mechanic.</li>
+  </ul>
+
+  <h3>The rules, revised from D-0406</h3>
+  <ul>
+    <li><b>Kept:</b> the engine decides, the AI tells it; every bad event shows its answer; selling always works; no disease, no betrayal, no unit lost to an event.</li>
+    <li><b>Changed:</b> "it never adds a task" becomes "it may add an optional task, with its stakes printed". Raids come back as special quests.</li>
+    <li><b>New:</b> nothing worse than a mild condition lands unannounced.</li>
+  </ul>
+  <p class="note">Balance: the director's good and bad weeks, the raids' expected loss against their pay, and the buff items by star are worked out on paper after the design (the balance rules: math, no bench).</p>
+</section>
+
+<section id="notes">
+  <h2>Every note, answered</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Note</th><th>Where the proposal takes it</th></tr></thead>
+    <tbody>
+      <tr><td>Design events last (point 337)</td><td>Now, after relationships, factions, the world map and memories.</td></tr>
+      <tr><td>Forecasts and a calendar (FT-023)</td><td>The calendar: the director deals a week ahead; big events forecast further; nothing big unannounced.</td></tr>
+      <tr><td>Enemy at the Gates; raids as special quests (FT-024, point 336)</td><td>Special quests, with a deadline and printed stakes; raids are one.</td></tr>
+      <tr><td>Quests reward events; ignored quests cause bad ones (FT-013)</td><td>A special quest's consequence; the reward side is the buff items.</td></tr>
+      <tr><td>Timed base buffs as items (FT-016)</td><td>Effects, flat work by the item's star.</td></tr>
+      <tr><td>Events with certain mercs; mercs comment (FT-018)</td><td>Merc moments cast by fit; one comment bubble a week.</td></tr>
+      <tr><td>Guests, refugees, wanderers (point 336)</td><td>Visitors, folded into existing rows plus Refugees.</td></tr>
+      <tr><td>Factions bring events (point 336)</td><td>Relation events, lane rewards, debt picking the raider.</td></tr>
+      <tr><td>Attention (point 345)</td><td>Raids on their own clock and ladder, announced 2 weeks ahead.</td></tr>
+      <tr><td>Long-lasting world events (FT-041, point 346)</td><td>Relation events now; crises, feasts and leaders later. The price moves in the designer's example were dropped for trade events (point 391).</td></tr>
+      <tr><td>Relation events' forecast, start rate, before the Embassy (point 392)</td><td>3 weeks ahead; about 15% a week while fewer than 2 run; news and no-faction work before the Embassy.</td></tr>
+      <tr><td>Moodlets: scaling, items, one system with buffs (FT-044, point 434)</td><td>Effects: the settled scaling, stacking by source, items by tag, one list with the buffs and conditions.</td></tr>
+      <tr><td>Bad favour triggers events (point 357)</td><td>A faction in debt becomes the raider.</td></tr>
+      <tr><td>D-0406's rules to revisit</td><td>The revised rules above.</td></tr>
+      <tr><td>Open: storyteller pacing, pick a storyteller</td><td>v5 keeps one director, sized by level, not wealth. Picking a storyteller comes with scenarios and difficulty (final game).</td></tr>
+      <tr><td>Open: how far and how sure the forecast is</td><td>A week for conditions, 2 for raids, 3 for relation events; forecasts come true (a question below).</td></tr>
+      <tr><td>Open: how hard an ignored raid hits</td><td>Goods worth about its pay (a question below).</td></tr>
+      <tr><td>Open: one banner for buffs and events?</td><td>Yes: one Conditions strip for every effect on the base, and the calendar for what is coming.</td></tr>
+      <tr><td>What events touch: memories, relationships, world map, scenarios</td><td>Each row names its memory; merc moments read relationships; events have a place; scenarios add rows.</td></tr>
     </tbody>
   </table></div>
 </section>
 
-<section id="ties">
-  <h2>What events touch</h2>
-  <div class="grid">
-    <div class="card"><b>Memories</b><span>Every event leaves an entry with its memorability star; a raid beaten is a high one.</span></div>
-    <div class="card"><b>Relationships</b><span>Shared events build opinion; some events exist because of a relationship.</span></div>
-    <div class="card"><b>Factions</b><span>Envoys, requests and raids come from factions; the outcome moves standing.</span></div>
-    <div class="card"><b>World map</b><span>Events have a place; forecasts show on the map.</span></div>
-    <div class="card"><b>Quests and loot</b><span>Special quests, rewards that are events, and the loot budget behind them.</span></div>
-    <div class="card"><b>Scenarios</b><span>A scenario adds, removes or reweights events, and sets its storyteller.</span></div>
-  </div>
+<section id="v5">
+  <h2>In v5, and later</h2>
+  <ul>
+    <li><b>In v5:</b> the effects list (relationships need its moodlets), the director dealing a week ahead with the calendar, special quests with consequences, raids on the attention ladder, relation events with their forecast, lane rewards by event, regional quest conditions, Refugees, the weekly comment bubble, memory entries.</li>
+    <li><b>Later:</b> picking a storyteller, scenario dates (rent), crises, feasts and leaders, the peoples' demands, buff items beyond a first few, events shown on the map.</li>
+  </ul>
 </section>
 
 <section id="questions">
-  <h2>Open questions</h2>
+  <h2>Questions for the designer</h2>
   <ul>
-    <li>Pacing: fixed weights by week, as today, or a storyteller that reads the company's strength? Can the player pick the storyteller, as in RimWorld?</li>
-    <li>How far ahead the forecast sees, and how sure it is ("likely" or certain).</li>
-    <li>How hard a raid ignored should hit, since there is no death: lost goods, injured mercs at home, a building damaged, Prestige lost?</li>
-    <li>Do timed buffs and events share one banner and one list?</li>
+    <li><b>The goals and the system:</b> anything to cut, change or add?</li>
+    <li><b>An ignored or lost raid:</b> raiders take goods worth about its pay (Claude's lean), or something else, such as a building closed for a week or mercs at home hurt?</li>
+    <li><b>Forecasts:</b> always come true (Claude's lean), or sometimes not ("likely")?</li>
+    <li><b>Buff items:</b> flat work by their star (Claude's lean), or a percent as in the first example ("+20% Work Yard for 3 weeks")?</li>
   </ul>
 </section>
 
@@ -177,6 +328,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h2>Idea dump</h2>
   <p class="note">New ideas land here first, dated, then move up once settled.</p>
   <ul>
+    <li><span class="d">2026-11-26</span>Point 467: goals and the system proposed: effects, one event table, the calendar; every note answered.</li>
     <li><span class="d">2026-11-25</span>Page started from D-1103 points 336 and 337.</li>
     <li><span class="d">2026-11-25</span>Attention moved here from the Factions page (point 345).</li>
     <li><span class="d">2026-11-25</span>The factions' wars and crises are long-lasting events, forecast ahead (point 346, FT-041).</li>
