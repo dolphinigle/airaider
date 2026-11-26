@@ -86,7 +86,7 @@ tr.cut td:last-child { text-decoration: none; }
   <p class="lede">Two mechanisms. <b>Conditions</b> are the buffs and debuffs in force, one list the player can always read. <b>Events</b> are what happens on a week: they spawn conditions, put work on the board, hand things over and write memories. The week's paper shows them as the week opens, and the calendar shows what is coming.</p>
   <div class="meta">
     <span class="chip">Status <b>system proposed, for the designer's review</b></span>
-    <span class="chip">Records <b>FT-003, FT-013, FT-018, FT-023, FT-024, FT-041, FT-044 · D-1103 points 345-392, 434, 467-477</b></span>
+    <span class="chip">Records <b>FT-003, FT-013, FT-018, FT-023, FT-024, FT-041, FT-044 · D-1103 points 345-392, 434, 467-478</b></span>
     <span class="chip">Built today <b>design/events.md (D-0406, D-0417)</b></span>
   </div>
   <nav class="jump" aria-label="On this page"><a href="#glance">At a glance</a><a href="#conditions">Conditions</a><a href="#events">Events</a><a href="#seeing">Seeing it</a><a href="#kinds">What events do</a><a href="#rules">Rules</a><a href="#goals">The goals</a><a href="#v5">In v5</a><a href="#notes">Notes and decisions</a><a href="#background">Background</a><a href="#pool">Idea dump</a></nav>
@@ -200,7 +200,8 @@ tr.cut td:last-child { text-decoration: none; }
   <ul>
     <li><b>The director draws a week ahead,</b> so next week's conditions show as "next week": a shortage is seen before it bites.</li>
     <li><b>Bigger events further ahead:</b> a raid 2 weeks, a relation event 3 weeks ("in three weeks, kingdom A and B likely go to war").</li>
-    <li><b>Nothing worse than a mild condition lands unannounced,</b> and <b>forecasts always come true.</b> Good surprises, such as a gift, need no forecast.</li>
+    <li><b>Every bad event is forecast,</b> and <b>forecasts always come true.</b> Good surprises, such as a gift, need no forecast.</li>
+    <li><b>A forecast is itself an event:</b> a <i>Rumour</i>, news only, never a popup ("word is, next week: Shaft Collapse"), posted as far ahead as the bad event's forecast (point 478).</li>
   </ul>
   <h3>The week's paper: the new start-of-week screen (point 468)</h3>
   <p>Opened as each week begins, after the headline popup, set out like a newspaper. The week's report stays as it is: the report is what the company did; the paper is the world and the week ahead.</p>
@@ -266,7 +267,7 @@ tr.cut td:last-child { text-decoration: none; }
   <h2>5. Rules</h2>
   <ul>
     <li><b>Choices only through the board</b> (point 471): an event never asks yes or no. Anything the player chooses is work on the board or an offer, with its stakes printed, and doing nothing is always an answer.</li>
-    <li><b>Nothing worse than a mild condition lands unannounced;</b> forecasts always come true.</li>
+    <li><b>Every bad event is forecast,</b> by a rumour; forecasts always come true (point 478).</li>
     <li><b>Every bad event shows its answer;</b> selling always works; no disease, no betrayal, no unit lost to an event (kept from D-0406).</li>
     <li><b>An event may add an optional task,</b> with its stakes printed (replacing D-0406's "never adds a task").</li>
     <li><b>No chains, no shared budget</b> (point 471): a special quest's consequence is its own rule, and each poster keeps its own clock.</li>
@@ -378,6 +379,7 @@ tr.cut td:last-child { text-decoration: none; }
   <h2>Idea dump</h2>
   <p class="note">New ideas land here first, dated, then move up once settled.</p>
   <ul>
+    <li><span class="d">2026-11-26</span>Point 478: the director's events reviewed: production at −100%/+100% (3★) and a 4-week −100% (4½★), scary late; thralls' needs; only built buildings; every bad event forecast by a Rumour event (news); Blood Moon without its extra foe, dangers raise rewards; Market Closed; Merchant, Caravan, Quiet Road and Found Cache out; free recruit, Material and captive tickets in rarer, Prestige-gated versions; the cart scaled by Prestige; the Embassy gives +10 favour. Later, one by one: raids and special quests, factions, relationships, merc moments, the company.</li>
     <li><span class="d">2026-11-26</span>Point 477: the event list moved into this page as its own tab; the separate page deleted.</li>
     <li><span class="d">2026-11-26</span>Point 476: conditions do not fade; moodlets are not conditions, an event gives them; the full event list next (Event List page).</li>
     <li><span class="d">2026-11-26</span>Point 475: the page rewritten to open with the system, then how it serves the goals; notes and decisions in one table; the background last.</li>
@@ -395,155 +397,212 @@ tr.cut td:last-child { text-decoration: none; }
 
 </div>
 <div class="tabpane" id="list" role="tabpanel" hidden>
-<p class="lede">Every event in the game, by who posts it: 123 events, 35 of them new. Each has a class (how loudly it shows), a star (how big; its memory's rarity), a forecast, and what it does: the condition it spawns, the work it deals, or what it gives (moodlets included).</p>
-
+<p class="lede">Every event in the game, by who posts it: 170 events, 86 of them new. Each has a class (how loudly it shows), a star (how big; its memory's rarity), a forecast (a rumour, for bad events), and what it does. The director's groups, the calendar and the milestones are reviewed (point 478); the rest is to go through one category at a time.</p>
 <section>
-<h2>The director: production <span class="n">48</span></h2>
-<p class="note">v5, kept. Each building has four: mild and strong, down and up.</p>
+<h2>The director: production <span class="n">84</span> <span class="tag new">reviewed</span></h2>
+<p class="note">Only for buildings that are built (point 478). Seven a building: −10%, −50%, −100% and the 4-week −100% catastrophe; +10%, +50%, +100%. The higher the star, the later it can come and the more of them are bad: the late game is mostly scary, with an occasional good one (RimWorld&#x27;s way).</p>
 <div class="scroll"><table>
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
-<tr><td><b>Scarecrow Toppled</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Farm goods −10%, 1 week</td></tr>
-<tr><td><b>Locust Summer</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Farm goods −50%, 1 week</td></tr>
-<tr><td><b>Kind Rains</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Farm goods +10%, 1 week</td></tr>
-<tr><td><b>Bumper Harvest</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Farm goods +50%, 1 week</td></tr>
-<tr><td><b>Broken Fence</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Pasture goods −10%, 1 week</td></tr>
-<tr><td><b>Stampede</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Pasture goods −50%, 1 week</td></tr>
-<tr><td><b>Green Grass</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Pasture goods +10%, 1 week</td></tr>
-<tr><td><b>Calving Season</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Pasture goods +50%, 1 week</td></tr>
-<tr><td><b>Scarce Game</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Hunter&#x27;s Lodge goods −10%, 1 week</td></tr>
-<tr><td><b>Empty Woods</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Hunter&#x27;s Lodge goods −50%, 1 week</td></tr>
-<tr><td><b>Fresh Tracks</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Hunter&#x27;s Lodge goods +10%, 1 week</td></tr>
-<tr><td><b>Great Migration</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Hunter&#x27;s Lodge goods +50%, 1 week</td></tr>
-<tr><td><b>Rotted Timber</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Work Yard goods −10%, 1 week</td></tr>
-<tr><td><b>Flooded Yard</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Work Yard goods −50%, 1 week</td></tr>
-<tr><td><b>Dry Logs</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Work Yard goods +10%, 1 week</td></tr>
-<tr><td><b>Windfall Grove</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Work Yard goods +50%, 1 week</td></tr>
-<tr><td><b>Loose Rubble</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Mine goods −10%, 1 week</td></tr>
-<tr><td><b>Shaft Collapse</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Mine goods −50%, 1 week</td></tr>
-<tr><td><b>Shallow Vein</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Mine goods +10%, 1 week</td></tr>
-<tr><td><b>Rich Seam</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Mine goods +50%, 1 week</td></tr>
-<tr><td><b>Warped Boards</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Workshop goods −10%, 1 week</td></tr>
-<tr><td><b>Woodworm Scare</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Workshop goods −50%, 1 week</td></tr>
-<tr><td><b>Seasoned Lumber</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Workshop goods +10%, 1 week</td></tr>
-<tr><td><b>Master Joiner&#x27;s Visit</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Workshop goods +50%, 1 week</td></tr>
-<tr><td><b>Moth Season</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Tailor goods −10%, 1 week</td></tr>
-<tr><td><b>Dye Spill</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Tailor goods −50%, 1 week</td></tr>
-<tr><td><b>Fine Flax</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Tailor goods +10%, 1 week</td></tr>
-<tr><td><b>Silk Caravan</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Tailor goods +50%, 1 week</td></tr>
-<tr><td><b>Damp Coal</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Smithy goods −10%, 1 week</td></tr>
-<tr><td><b>Cracked Anvil</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Smithy goods −50%, 1 week</td></tr>
-<tr><td><b>Good Draught</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Smithy goods +10%, 1 week</td></tr>
-<tr><td><b>Forge Fever</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Smithy goods +50%, 1 week</td></tr>
-<tr><td><b>Cloudy Vials</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Alchemy Lab goods −10%, 1 week</td></tr>
-<tr><td><b>Volatile Batch</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Alchemy Lab goods −50%, 1 week</td></tr>
-<tr><td><b>Clear Spring</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Alchemy Lab goods +10%, 1 week</td></tr>
-<tr><td><b>Inspired Brew</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Alchemy Lab goods +50%, 1 week</td></tr>
-<tr><td><b>Smoky Hearth</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Kitchen goods −10%, 1 week</td></tr>
-<tr><td><b>Grease Fire Scare</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Kitchen goods −50%, 1 week</td></tr>
-<tr><td><b>Sharp Knives</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Kitchen goods +10%, 1 week</td></tr>
-<tr><td><b>Cook&#x27;s Inspiration</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Kitchen goods +50%, 1 week</td></tr>
-<tr><td><b>Quiet Prayers</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Shrine goods −10%, 1 week</td></tr>
-<tr><td><b>Doubt Among the Faithful</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Shrine goods −50%, 1 week</td></tr>
-<tr><td><b>Pilgrim Visit</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Shrine goods +10%, 1 week</td></tr>
-<tr><td><b>Blessed Week</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Shrine goods +50%, 1 week</td></tr>
-<tr><td><b>Static Haze</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Laboratory goods −10%, 1 week</td></tr>
-<tr><td><b>Short-Circuited Coils</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Laboratory goods −50%, 1 week</td></tr>
-<tr><td><b>Charged Air</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Laboratory goods +10%, 1 week</td></tr>
-<tr><td><b>Storm Overhead</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: Laboratory goods +50%, 1 week</td></tr>
+<tr><td><b>Scarecrow Toppled</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>a rumour 1 week ahead</td><td>Farm goods −10%, 1 week</td></tr>
+<tr><td><b>Locust Summer</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>a rumour 1 week ahead</td><td>Farm goods −50%, 1 week</td></tr>
+<tr><td><b>Blight</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>a rumour 1 week ahead</td><td>Farm goods −100%, 1 week</td></tr>
+<tr><td><b>The Great Blight</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>4½★</td><td>a rumour 2 weeks ahead</td><td>Farm goods −100%, 4 weeks</td></tr>
+<tr><td><b>Kind Rains</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>none</td><td>Farm goods +10%, 1 week</td></tr>
+<tr><td><b>Bumper Harvest</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>Farm goods +50%, 1 week</td></tr>
+<tr><td><b>Miracle Harvest</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>Farm goods +100%, 1 week</td></tr>
+<tr><td><b>Broken Fence</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>a rumour 1 week ahead</td><td>Pasture goods −10%, 1 week</td></tr>
+<tr><td><b>Stampede</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>a rumour 1 week ahead</td><td>Pasture goods −50%, 1 week</td></tr>
+<tr><td><b>Wolves in the Fold</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>a rumour 1 week ahead</td><td>Pasture goods −100%, 1 week</td></tr>
+<tr><td><b>The Cattle Plague</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>4½★</td><td>a rumour 2 weeks ahead</td><td>Pasture goods −100%, 4 weeks</td></tr>
+<tr><td><b>Green Grass</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>none</td><td>Pasture goods +10%, 1 week</td></tr>
+<tr><td><b>Calving Season</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>Pasture goods +50%, 1 week</td></tr>
+<tr><td><b>Fat Herds</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>Pasture goods +100%, 1 week</td></tr>
+<tr><td><b>Scarce Game</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>a rumour 1 week ahead</td><td>Hunter&#x27;s Lodge goods −10%, 1 week</td></tr>
+<tr><td><b>Empty Woods</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>a rumour 1 week ahead</td><td>Hunter&#x27;s Lodge goods −50%, 1 week</td></tr>
+<tr><td><b>Game Fled</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>a rumour 1 week ahead</td><td>Hunter&#x27;s Lodge goods −100%, 1 week</td></tr>
+<tr><td><b>The Silent Forest</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>4½★</td><td>a rumour 2 weeks ahead</td><td>Hunter&#x27;s Lodge goods −100%, 4 weeks</td></tr>
+<tr><td><b>Fresh Tracks</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>none</td><td>Hunter&#x27;s Lodge goods +10%, 1 week</td></tr>
+<tr><td><b>Great Migration</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>Hunter&#x27;s Lodge goods +50%, 1 week</td></tr>
+<tr><td><b>Teeming Woods</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>Hunter&#x27;s Lodge goods +100%, 1 week</td></tr>
+<tr><td><b>Rotted Timber</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>a rumour 1 week ahead</td><td>Work Yard goods −10%, 1 week</td></tr>
+<tr><td><b>Flooded Yard</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>a rumour 1 week ahead</td><td>Work Yard goods −50%, 1 week</td></tr>
+<tr><td><b>Yard Fire</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>a rumour 1 week ahead</td><td>Work Yard goods −100%, 1 week</td></tr>
+<tr><td><b>The Great Fire</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>4½★</td><td>a rumour 2 weeks ahead</td><td>Work Yard goods −100%, 4 weeks</td></tr>
+<tr><td><b>Dry Logs</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>none</td><td>Work Yard goods +10%, 1 week</td></tr>
+<tr><td><b>Windfall Grove</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>Work Yard goods +50%, 1 week</td></tr>
+<tr><td><b>Timber Bonanza</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>Work Yard goods +100%, 1 week</td></tr>
+<tr><td><b>Loose Rubble</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>a rumour 1 week ahead</td><td>Mine goods −10%, 1 week</td></tr>
+<tr><td><b>Shaft Collapse</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>a rumour 1 week ahead</td><td>Mine goods −50%, 1 week</td></tr>
+<tr><td><b>Flooded Shafts</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>a rumour 1 week ahead</td><td>Mine goods −100%, 1 week</td></tr>
+<tr><td><b>The Deep Collapse</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>4½★</td><td>a rumour 2 weeks ahead</td><td>Mine goods −100%, 4 weeks</td></tr>
+<tr><td><b>Shallow Vein</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>none</td><td>Mine goods +10%, 1 week</td></tr>
+<tr><td><b>Rich Seam</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>Mine goods +50%, 1 week</td></tr>
+<tr><td><b>Mother Lode</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>Mine goods +100%, 1 week</td></tr>
+<tr><td><b>Warped Boards</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>a rumour 1 week ahead</td><td>Workshop goods −10%, 1 week</td></tr>
+<tr><td><b>Woodworm Scare</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>a rumour 1 week ahead</td><td>Workshop goods −50%, 1 week</td></tr>
+<tr><td><b>Tools Stolen</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>a rumour 1 week ahead</td><td>Workshop goods −100%, 1 week</td></tr>
+<tr><td><b>The Workshop Burns</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>4½★</td><td>a rumour 2 weeks ahead</td><td>Workshop goods −100%, 4 weeks</td></tr>
+<tr><td><b>Seasoned Lumber</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>none</td><td>Workshop goods +10%, 1 week</td></tr>
+<tr><td><b>Master Joiner&#x27;s Visit</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>Workshop goods +50%, 1 week</td></tr>
+<tr><td><b>Guild Commission</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>Workshop goods +100%, 1 week</td></tr>
+<tr><td><b>Moth Season</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>a rumour 1 week ahead</td><td>Tailor goods −10%, 1 week</td></tr>
+<tr><td><b>Dye Spill</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>a rumour 1 week ahead</td><td>Tailor goods −50%, 1 week</td></tr>
+<tr><td><b>Bolt Rot</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>a rumour 1 week ahead</td><td>Tailor goods −100%, 1 week</td></tr>
+<tr><td><b>The Moth Plague</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>4½★</td><td>a rumour 2 weeks ahead</td><td>Tailor goods −100%, 4 weeks</td></tr>
+<tr><td><b>Fine Flax</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>none</td><td>Tailor goods +10%, 1 week</td></tr>
+<tr><td><b>Silk Caravan</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>Tailor goods +50%, 1 week</td></tr>
+<tr><td><b>Royal Order</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>Tailor goods +100%, 1 week</td></tr>
+<tr><td><b>Damp Coal</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>a rumour 1 week ahead</td><td>Smithy goods −10%, 1 week</td></tr>
+<tr><td><b>Cracked Anvil</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>a rumour 1 week ahead</td><td>Smithy goods −50%, 1 week</td></tr>
+<tr><td><b>Bellows Burst</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>a rumour 1 week ahead</td><td>Smithy goods −100%, 1 week</td></tr>
+<tr><td><b>The Forge Goes Cold</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>4½★</td><td>a rumour 2 weeks ahead</td><td>Smithy goods −100%, 4 weeks</td></tr>
+<tr><td><b>Good Draught</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>none</td><td>Smithy goods +10%, 1 week</td></tr>
+<tr><td><b>Forge Fever</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>Smithy goods +50%, 1 week</td></tr>
+<tr><td><b>Star-Metal Week</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>Smithy goods +100%, 1 week</td></tr>
+<tr><td><b>Cloudy Vials</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>a rumour 1 week ahead</td><td>Alchemy Lab goods −10%, 1 week</td></tr>
+<tr><td><b>Volatile Batch</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>a rumour 1 week ahead</td><td>Alchemy Lab goods −50%, 1 week</td></tr>
+<tr><td><b>Tainted Reagents</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>a rumour 1 week ahead</td><td>Alchemy Lab goods −100%, 1 week</td></tr>
+<tr><td><b>The Lab Explosion</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>4½★</td><td>a rumour 2 weeks ahead</td><td>Alchemy Lab goods −100%, 4 weeks</td></tr>
+<tr><td><b>Clear Spring</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>none</td><td>Alchemy Lab goods +10%, 1 week</td></tr>
+<tr><td><b>Inspired Brew</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>Alchemy Lab goods +50%, 1 week</td></tr>
+<tr><td><b>Philosopher&#x27;s Week</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>Alchemy Lab goods +100%, 1 week</td></tr>
+<tr><td><b>Smoky Hearth</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>a rumour 1 week ahead</td><td>Kitchen goods −10%, 1 week</td></tr>
+<tr><td><b>Grease Fire Scare</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>a rumour 1 week ahead</td><td>Kitchen goods −50%, 1 week</td></tr>
+<tr><td><b>Spoiled Larder</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>a rumour 1 week ahead</td><td>Kitchen goods −100%, 1 week</td></tr>
+<tr><td><b>The Kitchen Fire</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>4½★</td><td>a rumour 2 weeks ahead</td><td>Kitchen goods −100%, 4 weeks</td></tr>
+<tr><td><b>Sharp Knives</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>none</td><td>Kitchen goods +10%, 1 week</td></tr>
+<tr><td><b>Cook&#x27;s Inspiration</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>Kitchen goods +50%, 1 week</td></tr>
+<tr><td><b>Feast Masters</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>Kitchen goods +100%, 1 week</td></tr>
+<tr><td><b>Quiet Prayers</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>a rumour 1 week ahead</td><td>Shrine goods −10%, 1 week</td></tr>
+<tr><td><b>Doubt Among the Faithful</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>a rumour 1 week ahead</td><td>Shrine goods −50%, 1 week</td></tr>
+<tr><td><b>Desecration</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>a rumour 1 week ahead</td><td>Shrine goods −100%, 1 week</td></tr>
+<tr><td><b>The Gods Turn Away</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>4½★</td><td>a rumour 2 weeks ahead</td><td>Shrine goods −100%, 4 weeks</td></tr>
+<tr><td><b>Pilgrim Visit</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>none</td><td>Shrine goods +10%, 1 week</td></tr>
+<tr><td><b>Blessed Week</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>Shrine goods +50%, 1 week</td></tr>
+<tr><td><b>Divine Favour</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>Shrine goods +100%, 1 week</td></tr>
+<tr><td><b>Static Haze</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>a rumour 1 week ahead</td><td>Laboratory goods −10%, 1 week</td></tr>
+<tr><td><b>Short-Circuited Coils</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>a rumour 1 week ahead</td><td>Laboratory goods −50%, 1 week</td></tr>
+<tr><td><b>Coil Meltdown</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>a rumour 1 week ahead</td><td>Laboratory goods −100%, 1 week</td></tr>
+<tr><td><b>The Great Burnout</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>4½★</td><td>a rumour 2 weeks ahead</td><td>Laboratory goods −100%, 4 weeks</td></tr>
+<tr><td><b>Charged Air</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>none</td><td>Laboratory goods +10%, 1 week</td></tr>
+<tr><td><b>Storm Overhead</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>Laboratory goods +50%, 1 week</td></tr>
+<tr><td><b>Lightning Harvest</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>Laboratory goods +100%, 1 week</td></tr>
 </tbody></table></div>
 </section>
 <section>
-<h2>The director: needs <span class="n">12</span></h2>
-<p class="note">v5, kept.</p>
+<h2>The director: needs <span class="n">18</span> <span class="tag new">reviewed</span></h2>
+<p class="note">The mercs&#x27; six needs, and the thralls&#x27; three, which come only once the company holds thralls (point 478).</p>
 <div class="scroll"><table>
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
-<tr><td><b>Mud Season</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: Hygiene used ×2, 1 week</td></tr>
-<tr><td><b>Bath Day</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: Hygiene met free, 1 week</td></tr>
-<tr><td><b>Hungry Week</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: Food used ×2, 1 week</td></tr>
-<tr><td><b>Feast Day</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: Food met free, 1 week</td></tr>
-<tr><td><b>Heat Wave</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: Drink used ×2, 1 week</td></tr>
-<tr><td><b>Open Cellar</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: Drink met free, 1 week</td></tr>
-<tr><td><b>Cold Snap</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: Clothing used ×2, 1 week</td></tr>
-<tr><td><b>Clothing Drive</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: Clothing met free, 1 week</td></tr>
-<tr><td><b>Dull Week</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: Entertainment used ×2, 1 week</td></tr>
-<tr><td><b>Festival Week</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: Entertainment met free, 1 week</td></tr>
-<tr><td><b>Cough Season</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: Medicine used ×2, 1 week</td></tr>
-<tr><td><b>Healer&#x27;s Fair</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: Medicine met free, 1 week</td></tr>
+<tr><td><b>Mud Season</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>a rumour 1 week ahead</td><td>Hygiene used ×2, 1 week</td></tr>
+<tr><td><b>Bath Day</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>Hygiene met free, 1 week</td></tr>
+<tr><td><b>Hungry Week</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>a rumour 1 week ahead</td><td>Food used ×2, 1 week</td></tr>
+<tr><td><b>Feast Day</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>Food met free, 1 week</td></tr>
+<tr><td><b>Heat Wave</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>a rumour 1 week ahead</td><td>Drink used ×2, 1 week</td></tr>
+<tr><td><b>Open Cellar</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>Drink met free, 1 week</td></tr>
+<tr><td><b>Cold Snap</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>a rumour 1 week ahead</td><td>Clothing used ×2, 1 week</td></tr>
+<tr><td><b>Clothing Drive</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>Clothing met free, 1 week</td></tr>
+<tr><td><b>Dull Week</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>a rumour 1 week ahead</td><td>Entertainment used ×2, 1 week</td></tr>
+<tr><td><b>Festival Week</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>Entertainment met free, 1 week</td></tr>
+<tr><td><b>Cough Season</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>a rumour 1 week ahead</td><td>Medicine used ×2, 1 week</td></tr>
+<tr><td><b>Healer&#x27;s Fair</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>Medicine met free, 1 week</td></tr>
+<tr><td><b>Lean Rations</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>a rumour 1 week ahead</td><td>thralls&#x27; Food (the Thrall Mess) used ×2, 1 week</td></tr>
+<tr><td><b>Charity Bread</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>thralls&#x27; Food (the Thrall Mess) met free, 1 week</td></tr>
+<tr><td><b>Restless Cells</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>a rumour 1 week ahead</td><td>thralls&#x27; Discipline used ×2, 1 week</td></tr>
+<tr><td><b>Iron Calm</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>thralls&#x27; Discipline met free, 1 week</td></tr>
+<tr><td><b>Damp Cells</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>a rumour 1 week ahead</td><td>thralls&#x27; Wellbeing used ×2, 1 week</td></tr>
+<tr><td><b>Fresh Straw</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>thralls&#x27; Wellbeing met free, 1 week</td></tr>
 </tbody></table></div>
 </section>
 <section>
-<h2>The director: quests <span class="n">14</span></h2>
-<p class="note">Blood Moon and Dread Fog stay as the rare scary ones for all quests. The everyday dangers and boons become regional, by each place&#x27;s biome, so they change which quest to pick.</p>
+<h2>The director: quests <span class="n">14</span> <span class="tag new">reviewed</span></h2>
+<p class="note">Blood Moon loses its extra foe (point 478). Every danger that makes foes stronger also raises the rewards, by the same share (point 478; Claude&#x27;s reading of &quot;extra rewards&quot;); the balance pass checks it on paper.</p>
 <div class="scroll"><table>
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
-<tr><td><b>Blood Moon</b></td><td><span class="c headline">headline</span></td><td>2½★</td><td>next week</td><td>condition: all quests, foes +40% and one more a fight, 1 week</td></tr>
-<tr><td><b>Dread Fog</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>next week</td><td>condition: all quests, the squad starts at half HP, 1 week</td></tr>
-<tr><td><b>Blizzard</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: quests in the north (tundra, taiga), foes +25%, 1 week</td></tr>
-<tr><td><b>Thaw Roads</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: quests in the north (tundra, taiga) pay +25% gold, 1 week</td></tr>
-<tr><td><b>Rockfall Season</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: quests in the mountains (mountains, volcanic), foes +25%, 1 week</td></tr>
-<tr><td><b>Ore Rush</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: quests in the mountains (mountains, volcanic) pay +25% gold, 1 week</td></tr>
-<tr><td><b>Overgrowth</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: quests in the woods (forest, jungle), foes +25%, 1 week</td></tr>
-<tr><td><b>Hunting Season</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: quests in the woods (forest, jungle) pay +25% gold, 1 week</td></tr>
-<tr><td><b>Sandstorm</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: quests in the dry lands (desert, savanna), foes +25%, 1 week</td></tr>
-<tr><td><b>Caravan Season</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: quests in the dry lands (desert, savanna) pay +25% gold, 1 week</td></tr>
-<tr><td><b>Floods</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: quests in the waters (riverlands, marsh, waterside), foes +25%, 1 week</td></tr>
-<tr><td><b>Fishing Fair</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: quests in the waters (riverlands, marsh, waterside) pay +25% gold, 1 week</td></tr>
-<tr><td><b>Bandit Summer</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: quests in the open lands (plains, hills), foes +25%, 1 week</td></tr>
-<tr><td><b>Harvest Fair</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>next week</td><td>condition: quests in the open lands (plains, hills) pay +25% gold, 1 week</td></tr>
+<tr><td><b>Blood Moon</b></td><td><span class="c headline">headline</span></td><td>2½★</td><td>a rumour 1 week ahead</td><td>all quests: foes +40%, rewards +40%, 1 week</td></tr>
+<tr><td><b>Dread Fog</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>a rumour 1 week ahead</td><td>all quests: the squad starts at half HP, rewards +30%, 1 week</td></tr>
+<tr><td><b>Blizzard</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>a rumour 1 week ahead</td><td>quests in the north (tundra, taiga): foes +25%, rewards +25%, 1 week</td></tr>
+<tr><td><b>Thaw Roads</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>quests in the north (tundra, taiga): gold +25%, 1 week</td></tr>
+<tr><td><b>Rockfall Season</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>a rumour 1 week ahead</td><td>quests in the mountains (mountains, volcanic): foes +25%, rewards +25%, 1 week</td></tr>
+<tr><td><b>Ore Rush</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>quests in the mountains (mountains, volcanic): gold +25%, 1 week</td></tr>
+<tr><td><b>Overgrowth</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>a rumour 1 week ahead</td><td>quests in the woods (forest, jungle): foes +25%, rewards +25%, 1 week</td></tr>
+<tr><td><b>Hunting Season</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>quests in the woods (forest, jungle): gold +25%, 1 week</td></tr>
+<tr><td><b>Sandstorm</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>a rumour 1 week ahead</td><td>quests in the dry lands (desert, savanna): foes +25%, rewards +25%, 1 week</td></tr>
+<tr><td><b>Caravan Season</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>quests in the dry lands (desert, savanna): gold +25%, 1 week</td></tr>
+<tr><td><b>Floods</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>a rumour 1 week ahead</td><td>quests in the waters (riverlands, marsh, waterside): foes +25%, rewards +25%, 1 week</td></tr>
+<tr><td><b>Fishing Fair</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>quests in the waters (riverlands, marsh, waterside): gold +25%, 1 week</td></tr>
+<tr><td><b>Bandit Summer</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>a rumour 1 week ahead</td><td>quests in the open lands (plains, hills): foes +25%, rewards +25%, 1 week</td></tr>
+<tr><td><b>Harvest Fair</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>quests in the open lands (plains, hills): gold +25%, 1 week</td></tr>
 <tr class=cut><td><b>Foul Weather</b> <span class="tag cut">cut</span></td><td>—</td><td>—</td><td>—</td><td>replaced by the regional dangers</td></tr>
 <tr class=cut><td><b>Favourable Omens</b> <span class="tag cut">cut</span></td><td>—</td><td>—</td><td>—</td><td>replaced by the regional boons</td></tr>
 <tr class=cut><td><b>Hero&#x27;s Welcome</b> <span class="tag cut">cut</span></td><td>—</td><td>—</td><td>—</td><td>replaced by the regional boons</td></tr>
 </tbody></table></div>
 </section>
 <section>
-<h2>The director: Market, Inn and visitors <span class="n">8</span></h2>
-<p class="note">v5, kept, plus Refugees (point 336). Good surprises need no forecast.</p>
+<h2>The director: Market and visitors <span class="n">12</span> <span class="tag new">reviewed</span></h2>
+<p class="note">Each free ticket has rarer versions, rarer to happen and locked behind higher Prestige; their text says your Prestige drew them (point 478). Each needs its own: a free room, the Forge, a free cell.</p>
 <div class="scroll"><table>
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
-<tr><td><b>Washed-Out Road</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: Market stock halved, no premium tickets, 1 week</td></tr>
-<tr><td><b>Travelling Merchant</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: a merchant&#x27;s stall this week, even with no Market</td></tr>
-<tr><td><b>Mercenary Caravan</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: the Inn +1 recruit ticket, 1 week</td></tr>
-<tr><td><b>Quiet Road</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>next week</td><td>condition: the Inn has no recruits, 1 week</td></tr>
-<tr><td><b>Wandering Sellsword</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>gives: a free recruit (needs a free room)</td></tr>
-<tr><td><b>Windfall Cart</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>none</td><td>gives: a bundle of goods</td></tr>
-<tr><td><b>Found Cache</b></td><td><span class="c headline">headline</span></td><td>1½★</td><td>none</td><td>gives: a free Unknown</td></tr>
-<tr><td><b>Refugees</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>gives: 2 or 3 low-star free recruits (each needs a free room)</td></tr>
+<tr><td><b>Market Closed</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>a rumour 1 week ahead</td><td>the Market is closed: no goods to buy or sell, 1 week (was Washed-Out Road)</td></tr>
+<tr><td><b>Windfall Cart</b></td><td><span class="c headline">headline</span></td><td>1★</td><td>none</td><td>gives goods worth about one or two mercs&#x27; WP a week, growing with Prestige</td></tr>
+<tr><td><b>Wandering Sellsword</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>gives a recruit ticket (needs a free room)</td></tr>
+<tr><td><b>A Veteran Seeks Work</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>gives a rarer recruit ticket; from mid Prestige, &quot;drawn by your company&#x27;s name&quot;; rarer</td></tr>
+<tr><td><b>A Famed Blade Arrives</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>4★</td><td>none</td><td>gives a rare recruit ticket; high Prestige only, &quot;your fame reached them&quot;; rare</td></tr>
+<tr><td><b>Peddler&#x27;s Find</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>gives a Material ticket (needs the Forge)</td></tr>
+<tr><td><b>Salvager&#x27;s Prize</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>gives a rarer Material ticket; from mid Prestige; rarer</td></tr>
+<tr><td><b>A Relic Hunter&#x27;s Gift</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>4★</td><td>none</td><td>gives a rare Material ticket; high Prestige only; rare</td></tr>
+<tr><td><b>A Deserter Caught</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>gives a captive ticket (needs a free cell)</td></tr>
+<tr><td><b>A Bounty Delivered</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>gives a rarer captive ticket; from mid Prestige; rarer</td></tr>
+<tr><td><b>A Notorious Prisoner</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>4★</td><td>none</td><td>gives a rare captive ticket; high Prestige only; rare</td></tr>
+<tr><td><b>Refugees</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>2★</td><td>none</td><td>gives 2 or 3 low-star free recruits (each needs a free room)</td></tr>
+<tr class=cut><td><b>Travelling Merchant</b> <span class="tag cut">cut</span></td><td>—</td><td>—</td><td>—</td><td>obsolete: the Market has no worker now</td></tr>
+<tr class=cut><td><b>Mercenary Caravan</b> <span class="tag cut">cut</span></td><td>—</td><td>—</td><td>—</td><td>removed</td></tr>
+<tr class=cut><td><b>Quiet Road</b> <span class="tag cut">cut</span></td><td>—</td><td>—</td><td>—</td><td>removed</td></tr>
+<tr class=cut><td><b>Found Cache</b> <span class="tag cut">cut</span></td><td>—</td><td>—</td><td>—</td><td>removed (a free Unknown); replaced by the Material and captive gifts</td></tr>
 </tbody></table></div>
 </section>
 <section>
-<h2>The calendar <span class="n">3</span></h2>
-<p class="note">Winter is built; the other two are new.</p>
+<h2>Rumours: the forecast as an event <span class="n">1</span> <span class="tag new">reviewed</span></h2>
+<p class="note">A forecast is itself an event, news only, never a popup (point 478). Every bad event has one.</p>
+<div class="scroll"><table>
+<thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
+<tr><td><b>Rumour</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>1★</td><td>—</td><td>news only: &quot;word is, next week: Shaft Collapse&quot;. Posted for every bad event, as far ahead as its forecast (point 478)</td></tr>
+</tbody></table></div>
+</section>
+<section>
+<h2>The calendar <span class="n">3</span> <span class="tag new">reviewed</span></h2>
+<p class="note">Winter as an event and a condition (point 478: &quot;a good idea&quot;).</p>
 <div class="scroll"><table>
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
 <tr><td><b>Winter Comes</b></td><td><span class="c headline">headline</span></td><td>2★</td><td>on the calendar all year</td><td>condition: Winter, the gatherers&#x27; food −100%, 3 weeks</td></tr>
-<tr><td><b>Spring Returns</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>1★</td><td>on the calendar</td><td>none: winter&#x27;s condition ends</td></tr>
-<tr><td><b>The New Year</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>1★</td><td>on the calendar</td><td>the paper&#x27;s front page: &quot;Year N in review&quot;, the year&#x27;s rarest memories</td></tr>
+<tr><td><b>Spring Returns</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>1★</td><td>on the calendar</td><td>Winter&#x27;s condition ends</td></tr>
+<tr><td><b>The New Year</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>1★</td><td>on the calendar</td><td>the front page: &quot;Year N in review&quot;, the year&#x27;s rarest memories</td></tr>
 </tbody></table></div>
 </section>
 <section>
-<h2>Milestones (key events, once a game) <span class="n">4</span></h2>
-<p class="note">v5&#x27;s three, plus the Embassy.</p>
+<h2>Milestones (once a game) <span class="n">4</span> <span class="tag new">reviewed</span></h2>
+<p class="note">v5&#x27;s three, plus the Embassy (point 478).</p>
 <div class="scroll"><table>
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
-<tr><td><b>The Inn Opens</b></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>gives: two free recruits</td></tr>
-<tr><td><b>Market Day</b></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>condition: the Travelling Merchant&#x27;s stall this week</td></tr>
-<tr><td><b>The Warehouse Opens</b></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>gives: one Uncommon consumable</td></tr>
-<tr><td><b>The Embassy Opens</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>none: factions open; the first envoys&#x27; letters in the paper</td></tr>
+<tr><td><b>The Inn Opens</b></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>gives two recruit tickets</td></tr>
+<tr><td><b>Market Day</b></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>its gift was the Travelling Merchant&#x27;s stall, now obsolete: cut it, or give a Market ticket? (open)</td></tr>
+<tr><td><b>The Warehouse Opens</b></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>gives one Uncommon consumable</td></tr>
+<tr><td><b>The Embassy Opens</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>gives +10 favour with the faction of the race your mercs are most of (a random one on a tie)</td></tr>
 </tbody></table></div>
 </section>
 <section>
-<h2>Raids (attention) <span class="n">3</span></h2>
-<p class="note">New. Raids start about week 10 and come every 6 to 8 weeks, on their own ladder.</p>
+<h2>Raids and special quests <span class="n">3</span> <span class="tag">later</span></h2>
+<p class="note">To go through later, one category at a time (point 478).</p>
 <div class="scroll"><table>
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
-<tr><td><b>Raiders Sighted</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>2 weeks</td><td>deals: the raid, a special quest due in 2 weeks; the raider is a faction in debt, or bandits</td></tr>
-<tr><td><b>Raid Beaten</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>3★</td><td>none</td><td>the next raid comes a step harder; a memory for the squad</td></tr>
-<tr><td><b>Raided</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>the raid left or lost: gold taken (about the raid&#x27;s pay); gives everyone the &quot;Raided&quot; moodlet</td></tr>
+<tr><td><b>Raiders Sighted</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>2 weeks</td><td>deals the raid, a special quest due in 2 weeks; the raider is a faction in debt, or bandits</td></tr>
+<tr><td><b>Raid Beaten</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>3★</td><td>none</td><td>the next raid comes a step harder</td></tr>
+<tr><td><b>Raided</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>the raid left or lost: gold taken; gives everyone the &quot;Raided&quot; moodlet</td></tr>
 </tbody></table></div>
 </section>
 <section>
-<h2>Factions <span class="n">11</span></h2>
-<p class="note">New. At most 2 relation events at once; before the Embassy they run as news only. Gifts arrive quietly (point 470).</p>
+<h2>Factions <span class="n">11</span> <span class="tag">later</span></h2>
+<p class="note">To go through later (point 478).</p>
 <div class="scroll"><table>
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
 <tr><td><b>War between A and B</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>3 weeks</td><td>condition: War, 10 weeks: +0.5 of the two factions&#x27; work a week (combat quests)</td></tr>
@@ -554,14 +613,14 @@ tr.cut td:last-child { text-decoration: none; }
 <tr><td><b>Intelligence Alliance between A and B</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>3 weeks</td><td>condition: Intelligence Alliance, 10 weeks: +0.5 of the two factions&#x27; work a week (loans and captive sales)</td></tr>
 <tr><td><b>A conflict ends</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>2★</td><td>none</td><td>the winner, told as flavour</td></tr>
 <tr><td><b>An alliance ends</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>1★</td><td>none</td><td>none</td></tr>
-<tr><td><b>A gift from a faction (the value lane)</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>the prize&#x27;s</td><td>none</td><td>gives: the value lane&#x27;s prize (goods, gold, items)</td></tr>
-<tr><td><b>A gift from a faction (the second lane)</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>the prize&#x27;s</td><td>none</td><td>gives: recruits or captives of the faction&#x27;s kind</td></tr>
-<tr><td><b>A blueprint from a faction</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>4★</td><td>none</td><td>gives: a race&#x27;s search, or the faction&#x27;s T5 blueprint</td></tr>
+<tr><td><b>A gift from a faction (the value lane)</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>the prize&#x27;s</td><td>none</td><td>gives the value lane&#x27;s prize (goods, gold, items)</td></tr>
+<tr><td><b>A gift from a faction (the second lane)</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>the prize&#x27;s</td><td>none</td><td>gives recruits or captives of the faction&#x27;s kind</td></tr>
+<tr><td><b>A blueprint from a faction</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>4★</td><td>none</td><td>gives a race&#x27;s search, or the faction&#x27;s T5 blueprint</td></tr>
 </tbody></table></div>
 </section>
 <section>
-<h2>Relationships <span class="n">10</span></h2>
-<p class="note">From the Relationships page; each status change is an event. Moodlet sizes are the settled table (points 445, 447).</p>
+<h2>Relationships <span class="n">10</span> <span class="tag">later</span></h2>
+<p class="note">To go through later (point 478).</p>
 <div class="scroll"><table>
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
 <tr><td><b>Became friends</b></td><td><span class="c notice">notice</span></td><td>2★</td><td>none</td><td>none</td></tr>
@@ -570,15 +629,15 @@ tr.cut td:last-child { text-decoration: none; }
 <tr><td><b>Fell in love</b></td><td><span class="c notice">notice</span></td><td>3★</td><td>none</td><td>gives both: Fell in love (+10, 6 weeks)</td></tr>
 <tr><td><b>Engaged</b></td><td><span class="c news">news</span></td><td>3★</td><td>none</td><td>none</td></tr>
 <tr><td><b>Wedding</b></td><td><span class="c news">news</span></td><td>5★</td><td>none</td><td>gives both: Got married (+20, 24 weeks); the rest: At the wedding (+3, 4 weeks)</td></tr>
-<tr><td><b>Broke up</b></td><td><span class="c notice">notice</span></td><td>3★</td><td>none</td><td>gives: Dumped (−15, 12 weeks) to the one left, Broke it off (−5, 6 weeks) to the other</td></tr>
-<tr><td><b>Divorced</b></td><td><span class="c news">news</span></td><td>4★</td><td>none</td><td>gives: Divorced (−20, 24 weeks) to the one left, Broke it off to the other</td></tr>
+<tr><td><b>Broke up</b></td><td><span class="c notice">notice</span></td><td>3★</td><td>none</td><td>gives Dumped (−15, 12 weeks) to the one left, Broke it off (−5, 6 weeks) to the other</td></tr>
+<tr><td><b>Divorced</b></td><td><span class="c news">news</span></td><td>4★</td><td>none</td><td>gives Divorced (−20, 24 weeks) to the one left, Broke it off to the other</td></tr>
 <tr><td><b>Made up</b></td><td><span class="c notice">notice</span></td><td>3★</td><td>none</td><td>none (exes back together, once)</td></tr>
 <tr><td><b>Kin found</b></td><td><span class="c notice">notice</span></td><td>2★</td><td>none</td><td>a new hire or captive is kin of someone in the company</td></tr>
 </tbody></table></div>
 </section>
 <section>
-<h2>Merc moments <span class="n">5</span></h2>
-<p class="note">New, Claude&#x27;s draft. Rare: they cast mercs by a relationship, kin or origin.</p>
+<h2>Merc moments <span class="n">5</span> <span class="tag">later</span></h2>
+<p class="note">To go through later (point 478).</p>
 <div class="scroll"><table>
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
 <tr><td><b>Rivals&#x27; Brawl</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>2★</td><td>none</td><td>two rivals: gives both &quot;Bruised&quot; (−3, 2 weeks)</td></tr>
@@ -589,18 +648,26 @@ tr.cut td:last-child { text-decoration: none; }
 </tbody></table></div>
 </section>
 <section>
-<h2>The company <span class="n">5</span></h2>
-<p class="note">Notices: the paper&#x27;s &quot;In the company&quot; column and the memories.</p>
+<h2>The company <span class="n">5</span> <span class="tag">later</span></h2>
+<p class="note">Notices. To go through later (point 478).</p>
 <div class="scroll"><table>
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
 <tr><td><b>Joined the company</b></td><td><span class="c notice">notice</span></td><td>the recruit&#x27;s star</td><td>none</td><td>none</td></tr>
 <tr><td><b>A captive taken</b></td><td><span class="c notice">notice</span></td><td>the captive&#x27;s star</td><td>none</td><td>none</td></tr>
 <tr><td><b>Became a thrall</b></td><td><span class="c notice">notice</span></td><td>the unit&#x27;s star</td><td>none</td><td>none</td></tr>
 <tr><td><b>A skill&#x27;s new star</b></td><td><span class="c notice">notice</span></td><td>the star&#x27;s</td><td>none</td><td>none</td></tr>
-<tr><td><b>Left, sold, freed or died</b></td><td><span class="c notice">notice</span></td><td>the unit&#x27;s star</td><td>none</td><td>gives: A friend is gone (−5, 12 weeks), Heartbroken (−15, 12 weeks) or Family is gone (−10, 12 weeks) to those tied; Good riddance (+3, 6 weeks) to rivals</td></tr>
+<tr><td><b>Left, sold, freed or died</b></td><td><span class="c notice">notice</span></td><td>the unit&#x27;s star</td><td>none</td><td>gives A friend is gone, Heartbroken or Family is gone to those tied; Good riddance to rivals</td></tr>
 </tbody></table></div>
 </section>
-
+<section>
+<h2>Proposed new categories</h2>
+<p class="note">Claude's proposals, for the designer (point 478 asked for any others).</p>
+<div class="scroll"><table>
+<thead><tr><th>Category</th><th>What it is</th><th>First examples</th></tr></thead><tbody>
+<tr><td><b>Great events</b></td><td>Rare, 4★ to 5★, several weeks, company-wide: the late game's scary events, with an occasional good one. They carry the "high tiers are scary" rule beyond one building.</td><td>The Long Night (all quests foes +30% and rewards +30%, 4 weeks); Famine Year (all food goods −50%, 6 weeks); A Golden Age (all production +25%, 4 weeks, the rare good one)</td></tr>
+<tr><td><b>Captives and thralls</b></td><td>Events about the cells, only once the company holds captives or thralls.</td><td>An escape attempt (a special quest to catch them); a ransom offer for a captive (an offer on the board); a thrall's kin come looking</td></tr>
+</tbody></table></div>
+</section>
 </div>
 <footer>Source: <code>docs/design/events.artifact.html</code> (the built rules: <code>docs/design/events.md</code>). Linked from <code>docs/README.md</code>. Related: Relationships, Factions, World Map, Memories, the Final Game Blueprint.</footer>
 <script>
