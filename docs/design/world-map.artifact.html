@@ -72,13 +72,14 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <span class="chip">Records <b>FT-037 · D-1103 points 335, 337, 338, 451</b></span>
     <span class="chip">With <b>Factions, Events, the base's rooms</b></span>
   </div>
-  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#games">Games</a><a href="#biomes">Biomes</a><a href="#making">Making a map</a><a href="#pins">Pins</a><a href="#homes">Faction homes</a><a href="#base">The base</a><a href="#play">In play</a><a href="#v5">In v5</a><a href="#cut">Left out</a><a href="#questions">Open question</a><a href="#pool">Idea dump</a></nav>
+  <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#games">Games</a><a href="#biomes">Biomes</a><a href="#making">Making a map</a><a href="#pins">Territories</a><a href="#homes">Faction homes</a><a href="#base">The base</a><a href="#play">In play</a><a href="#v5">In v5</a><a href="#cut">Left out</a><a href="#questions">Open question</a><a href="#pool">Idea dump</a></nav>
 </header>
 
 <section id="decided" class="decided">
   <h2>Decided by the designer</h2>
   <blockquote>"each LOCATION should be a POINT in the world map. AI draws the world map in a relatively large canvas, then haiku is asked to pinpoint the 220+ locations,a s well as the home bases for each faction. idea is dispatching a merc shows a cute animation of them walking from your base to there. your base is also a point there. for now just ask ai to pick too, later can maek you pick it. the map is different per scenario."<cite>the designer, 2026-11-25 (D-1103 point 337)</cite></blockquote>
   <blockquote>"(1) goal: its mainly for RP ing. (2) distance doesnot matter. (3) once per scenario. (4) player is fre to click a base spot,t hen HAIKU determines what biome it is. have a fixed set of biome list, e.g., "waterside", etc. plains have no effect. other biomes have bonus/penalty combination to certain production buildings. for example, forest can add +10% to hunting grounds but -10% to mines. Plains +10% to farms but -10% to hunting grounds, etc. (5) once player determines the location, ask haiku/sonnet to place the other 220 locations as points in the map, including the home locations of the factions (which should be LOCATIONs as well, need to be added later, used only for special quests from events such as a war asking u to raid another faction by another faction). (6) for v5 just pick the base location randomly, we dont have character creator in v5." / "the main goal is for visuals, looks nice. gameplay wise its minimal."<cite>the designer, 2026-11-26 (D-1103 point 451)</cite></blockquote>
+  <blockquote>"(1) for painting the map, what kind of instrucitons do you give? how to make it naturally have bases for the factions? (2) yup sounds good. i think its better, if you can gridify it, instead make haiku assign a LOCATION to each grid cell, in such way that each location has at least one cell. (3) biomes and locations do they have relationship? what biomes do you propose?" / "how many grid cells do you plan to have"<cite>the designer, 2026-11-26 (D-1103 point 452)</cite></blockquote>
   <ul>
     <li><b>The goal:</b> visuals and roleplay. The map should look good; its effect on play is minimal.</li>
     <li><b>Distance does not matter.</b></li>
@@ -87,6 +88,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><b>The pins are placed after the base:</b> the AI places the other locations and the faction homes around the chosen spot.</li>
     <li><b>Faction homes are LOCATIONs,</b> added later. They are used only by event quests, such as a war in which one faction asks you to raid another.</li>
     <li><b>In v5</b> the base's spot is picked at random, since v5 has no character creator.</li>
+    <li><b>A grid of territories</b> (point 452): the map is cut into cells, Haiku gives every land cell to a LOCATION, and each LOCATION gets at least one cell.</li>
   </ul>
 </section>
 
@@ -122,7 +124,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
 <section id="biomes">
   <h2>Biomes: the one effect</h2>
-  <p>A fixed list of 8 land biomes. Every land cell of a map is one of them, and so is the base's spot. A biome other than Plains gives +10% to one gatherer and −10% to another. Only the five gatherers are touched (Farm, Pasture, Hunter's Lodge, Work Yard, Mine), so the effect stays small and easy to read.</p>
+  <p>A fixed list of 9 land biomes. Every land cell of a map is one of them, and so is the base's spot. A biome other than Plains gives +10% to one gatherer and −10% to another. Only the five gatherers are touched (Farm, Pasture, Hunter's Lodge, Work Yard, Mine), so the effect stays small and easy to read.</p>
   <div class="scroll"><table>
     <thead><tr><th>Biome</th><th>Bonus</th><th>Penalty</th><th>Location types it hosts</th></tr></thead>
     <tbody>
@@ -137,42 +139,48 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <tr><td><b>Wastes</b> (desert, badlands)</td><td>Mine +10%</td><td>Farm −10%</td><td>Wastes</td></tr>
     </tbody>
   </table></div>
-  <p class="note">Ruins, Settlement, Stronghold and Sanctum go on any land biome, and so do Caves / Undercity (under hills, mountains or a town) and Otherworld (rifts). Water, the sea and lakes, is not a biome and holds no pin. In balance terms the effect is a multiplier on that building's yield (the designer's ±10%), so the base budget is unchanged: a player who builds into the bonus gains about 10% on one of roughly 15 production buildings.</p>
+  <p><b>Each LOCATION has one biome,</b> set once from its own name and rooms by a single pass (like E-0404's host lists) and stored in <code>locations.json</code>. The location type only gives a leaning: Mountains / Frozen North places are Mountains or Frozen, Waterside places are Waterside, Marsh or Riverlands, and Wastes places are Wastes. Ruins, Settlements, Strongholds, Sanctums, Caves and Otherworld places can be in any biome, and their look decides which: a sunken shrine is Marsh, a glass spire in the dunes is Wastes. The rightmost column above shows only the types each biome mostly hosts. The pass's counts then set each biome's share of the painting, so every location fits (point 338).</p>
+  <p class="note">Water, the sea and lakes, is not a biome and holds no territory. In balance terms the effect is a multiplier on that building's yield (the designer's ±10%), so the base budget is unchanged: a player who builds into the bonus gains about 10% on one of roughly 15 production buildings.</p>
   <p class="note">The base's rooms could take the biome's look later (a timber hall in the Forest, sandstone in the Wastes). That costs extra images per biome, so it stays an idea.</p>
 </section>
 
 <section id="making">
   <h2>Making a map: once per scenario, by us</h2>
-  <p>Each map is made once, when the scenario is made, and ships with the game. Every player sees the same painting.</p>
+  <p>Each map is made once, when the scenario is made, and ships with the game. Every player sees the same painting. The key move is that <b>code draws the layout and the image model paints over it</b>. Asked in words alone, an image model gets neither the region sizes nor nine named towns in the right places, but it follows a colour layout given as a reference image well.</p>
   <div class="scroll"><table>
     <thead><tr><th>Step</th><th>What happens</th><th>Who</th></tr></thead>
     <tbody>
-      <tr><td>1. Brief</td><td>The scenario lists its biomes and how much land each needs. Code works this out from the places each biome must host (the location-type column above, plus the 9 faction homes) multiplied by the pin spacing, then writes the painting prompt with each biome's share. <b>The brief leaves room for every location</b> (point 338), including future ones: FT-040 adds 100 more.</td><td>code</td></tr>
-      <tr><td>2. Paint</td><td>The image model paints the map at its largest landscape size, with no text, then it is upscaled for full screen.</td><td>image model</td></tr>
-      <tr><td>3. Read</td><td>Haiku reads the painting into a biome grid fine enough for every pin to have a cell (for example 48 × 32), crop by crop, with each cell labelled one of the 8 biomes or water. The grid is stored with the map. <b>This is where Haiku determines the biome:</b> it reads the whole map once, ahead of time, so a player's click is an instant lookup and the same spot is always the same biome.</td><td>Haiku</td></tr>
-      <tr><td>4. Check</td><td>Code checks that every biome has room for what it hosts, and the read rejects a map whose biomes came out too small. The designer sees one overlay of the grid on the painting.</td><td>code, then the designer</td></tr>
+      <tr><td>1. Layout</td><td>Code draws a rough colour map on the grid: one colour per biome, plus water (a coastline, a lake or two, rivers through the Riverlands). Each biome's area is sized from how many places it hosts, with every faction home and spare room for future places (FT-040 adds 100), so every location fits (point 338). Biomes sit where they make sense: Frozen to the north, Wastes to the south, Mountains between them, Waterside along the coast. <b>The 9 faction homes are dots</b> placed in their homelands and spread apart.</td><td>code</td></tr>
+      <tr><td>2. Paint</td><td>The image model gets the layout as a reference image, and the prompt below. It paints at its largest landscape size, then the painting is upscaled for full screen.</td><td>image model</td></tr>
+      <tr><td>3. Read</td><td>Haiku checks the painting crop by crop: each cell's biome as painted, and each home's landmark found. Where the painting drifted from the layout, the painting wins, since it is what the player sees. <b>This is where Haiku determines the biome:</b> once, ahead of time, so a player's click is an instant lookup.</td><td>Haiku</td></tr>
+      <tr><td>4. Assign</td><td>Haiku gives every land cell to a LOCATION of that cell's biome (see Territories).</td><td>Haiku, then code</td></tr>
+      <tr><td>5. Check</td><td>The designer sees one overlay of the territories on the painting.</td><td>the designer</td></tr>
     </tbody>
   </table></div>
+  <h3>The painting prompt</h3>
+  <p>The prompt is short and in plain words, with the layout image doing the placing:</p>
+  <blockquote style="font-style:normal">Paint this colour layout as a hand-painted fantasy world map, seen from high above at a slight angle, in the game's painted style (the art-style line). Each colour is one kind of land: white is snowy tundra, grey is high mountains, dark green is deep forest, light green is open grassland, yellow-green is farmland with rivers, brown is rolling hills, teal is marsh, sand is desert and badlands, blue is sea and lakes. Keep the shapes of the layout. At each red dot, paint a small settlement seen from above: (one line per home, for example "a walled stone city on a hill", "an elven city in giant trees", "an orc war camp of hide tents and spikes"). Small scattered details: roads, villages, ruins, lone towers. No text, letters, labels, borders, grid, compass rose, frame or legend.</blockquote>
+  <p class="note">This is how the faction homes come out naturally: each is a dot in its homeland on the layout and a named landmark in the prompt, so it gets painted where its territory is and in a fitting look. The game draws the name, the border tint and the pin. The small scattered ruins and towers have no meaning; they make the map feel lived in. Claude would trial this on two or three paintings within the gpt-image cap (point 200).</p>
 </section>
 
 <section id="pins">
-  <h2>Pins: placed once per game, after the base</h2>
-  <p>When the base's spot is chosen, one Sonnet call places every LOCATION and faction home. It reads the stored biome grid as text, never the image, along with each place's name, type and short look. It answers with a cell for each place, so the Drowned Temple goes to a marsh cell and the Frost Barrow to a frozen one. Then code:</p>
+  <h2>Territories: every land cell belongs to a LOCATION</h2>
+  <p><b>The grid is 36 × 24, or 864 cells.</b> That matches the painting's 3:2 shape, with each cell about 43 px of a 1536 px painting, or about 107 px on a 4K screen, easy to click. About two thirds is land, roughly 560 cells, for 240 places today (230 LOCATIONs, 9 faction homes and the base): about 2.3 cells each. After FT-040's 100 new places it is still about 1.6 each, so every place keeps at least one cell. The grid size is worked out from the place count, so a scenario with more places gets a finer grid.</p>
+  <p>Haiku gets the grid as text (rows of biome letters) and the list of LOCATIONs with their biomes, and gives each land cell to a LOCATION of the same biome. It keeps each territory in one piece and puts places of one enemy type near each other. The homes' cells are fixed by the layout. Then code makes it always valid:</p>
   <ul>
-    <li>keeps each pin on a cell of a biome its type allows, and moves a wrong one to the nearest allowed cell;</li>
-    <li>keeps the base's cell and its ring clear, so the base is never crowded;</li>
-    <li>keeps a minimum spacing between pins, nudging each one inside its cell;</li>
-    <li>places any place the answer missed using the same rules, so the map is always complete.</li>
+    <li>every LOCATION has at least one cell: a missing one takes a cell from the largest neighbouring territory of its biome;</li>
+    <li>every land cell is taken: a leftover cell joins a neighbouring territory of its biome;</li>
+    <li>no territory is on a cell of the wrong biome, or split in two.</li>
   </ul>
-  <p class="note">The AI gives the map its story sense (which marsh suits a temple, where a faction's home looks right), and code makes it always valid. The placement is stored with the save and done during the opening, so the map opens finished (the preload rule). It costs one call per game.</p>
-  <p class="note">Pin style: a small icon by location type. This week's quests light up with their enemy's portrait.</p>
+  <p class="note">On the map: hovering highlights a territory and shows its name, and the pin sits at the territory's middle. This week's quests light up as their territories, with the enemy's portrait. Clicking anywhere on land picks a place, so no tiny pins have to be hit.</p>
+  <p class="note"><b>When it runs:</b> Claude's suggestion is once per scenario, with the designer checking the overlay once, rather than after each game's base pick. The base then takes the clicked cell from its territory. If that territory had only one cell, its LOCATION moves to the nearest free cell of its biome. This needs no AI call per game, and every player's map is one the designer has seen.</p>
 </section>
 
 <section id="homes">
   <h2>Faction homes</h2>
   <ul>
     <li><b>Nine homes,</b> one per race faction, each a LOCATION with its own image, made later with the factions build. Hostile factions are shelved (Factions page), so they have no home yet.</li>
-    <li><b>In a fitting biome:</b> the placer is told each race's leaning, such as elves in the Forest, orcs in the Wastes, dragonkin in the Mountains and northerners in the Frozen lands.</li>
+    <li><b>In a fitting homeland,</b> placed by the layout (Claude's draft): northerners in the Frozen north, westerners in the western Hills, easterners on the eastern Riverlands, southerners on the southern Waterside, elves in the deep Forest, wolfkin at the Forest's edge, catfolk in the warm Marsh, dragonkin in the high Mountains, and orcs in the Wastes.</li>
     <li><b>Never on the weekly board.</b> A home is used only by event quests, such as one faction at war asking you to raid another's home. What those quests are is for the Events stage.</li>
     <li><b>Faction lands:</b> code tints the ground around each home, so a border can move with no new image.</li>
   </ul>
@@ -181,7 +189,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <section id="base">
   <h2>The company's base</h2>
   <ul>
-    <li><b>The pick</b> (later, in character creation): the player moves over the map, and the spot under the cursor shows its biome and effect ("Forest: Hunter's Lodge +10%, Mine −10%"), Dwarf Fortress style. A click settles it, and a water cell cannot be picked. Then the pins are placed.</li>
+    <li><b>The pick</b> (later, in character creation): the player moves over the map, and the spot under the cursor shows its biome and effect ("Forest: Hunter's Lodge +10%, Mine −10%"), Dwarf Fortress style. A click settles it, and a water cell cannot be picked. The base takes that cell from its territory (see Territories).</li>
     <li><b>A point on the map</b> like any other place, with one room per building (point 338). Clicking a building opens its room full screen.</li>
     <li><b>The mercs' bedrooms are rooms too</b> (point 449). They are designed with the base's room images, and whether there is one image per merc or a set of styles is still open.</li>
     <li><b>Scenarios restyle the base:</b> a prison scenario's rooms are cells and yards.</li>
@@ -203,7 +211,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><b>One map</b> for the one scenario, painted and read once by us (steps 1 to 4).</li>
     <li><b>The base's spot is random:</b> a random land cell at game start (point 451), at least a few cells from the map's edge. The opening shows the biome and its effect.</li>
-    <li><b>Pins</b> are placed by the Sonnet call during the opening. Faction homes are added with the factions build.</li>
+    <li><b>Territories</b> are assigned once for the scenario's map. The random base takes its cell at game start. Faction homes are added with the factions build.</li>
     <li><b>The biome effect</b> is one multiplier on the two gatherers' yield.</li>
     <li><b>The text game</b> keeps parity: the base's biome and effect are shown on the base screen, and the map itself is a picture only (text-UI parity).</li>
   </ul>
@@ -232,6 +240,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><span class="d">2026-11-25</span>Page started from D-1103 points 335 and 337.</li>
     <li><span class="d">2026-11-25</span>The painting must fit every location; no repeated location on a board (built); the base is a location with a room per building (point 338).</li>
+    <li><span class="d">2026-11-26</span>Point 452: code draws a colour layout with the homes as dots, and the image model paints over it; a 36 × 24 grid of territories, with Haiku giving every land cell to a LOCATION; each LOCATION has one biome from its look; 9 biomes.</li>
     <li><span class="d">2026-11-26</span>Point 451: the goal is visuals and roleplay, distance does not matter, one map per scenario, biomes from the base's spot, pins placed after the base, faction homes as event-only LOCATIONs, a random base in v5.</li>
   </ul>
 </section>
