@@ -21,7 +21,7 @@ export function reportPrompt(r: ReportReq): AiPrompt {
     'text: the spoken words only. face: the one that fits the line.',
     'Lines from another company, for the level only: We earned this one. / Pay me first, Hale!',
     '',
-    ...r.speakers.map((x, i) => `n${i + 1}: ${x.who}${x.ties ? `, ${x.ties},` : ''} who ${x.about}.`), // D-1123: the speaker's ties to the others
+    ...r.speakers.map((x, i) => `n${i + 1}: ${x.who}, who ${x.about}.${x.ties ? ` To the others: ${x.ties}.` : ''}`), // D-1123: the speaker's ties to the others, a sentence of its own
   ].join('\n');
   return { name: 'report', system: SYSTEM, user, schema: obj(Object.fromEntries(r.speakers.map((_, i) => [`n${i + 1}`, obj({ text: str, face: strEnum(FACES) })]))) };
 }

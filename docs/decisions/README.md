@@ -978,4 +978,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1119](D-1119-battle-items-show-when-they-act-an-item-pop-on-the-carrier-a.md) | Battle items show when they act: an item pop on the carrier, a stage look, a sound and a log line; packed items on the squad strip | accepted | claude | 2026-11-25 |
 | [D-1120](D-1120-the-best-skill-raise-a-fifth-raise-form-half-a-star-to-the-u.md) | "The best-skill raise: a fifth Raise form, +half a star to the unit's highest skill, a tier under the specific raise" | accepted | designer | 2026-11-25 |
 | [D-1121](D-1121-memories-and-the-chronicle-built-one-list-of-entries-naming-.md) | Memories and the chronicle built: one list of entries naming their people, a kinds table, gone units keep cards | accepted | designer | 2026-11-26 |
+| [D-1123](D-1123-relationships-and-the-morale-moodlets-built-chemistry-opinio.md) | Relationships and the Morale moodlets built: chemistry, opinion and status per pair, romance with its guards, one family tree, one blurb, notices through one door | accepted | designer | 2026-11-26 |
 <!-- index:end -->

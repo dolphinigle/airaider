@@ -27,7 +27,7 @@ export function runPrompt(r: RunReq): AiPrompt {
 function mercLine(m: RunReq['party'][number]): string {
   const [tone = '', quirk = ''] = m.speech.split(';').map(x => x.trim()), who = [m.persona, m.traits.join(', ')].filter(Boolean).join('; ');
   const says = (m.speechExamples ?? []).map(x => `"${x}"`).join(' ');
-  return `${m.id} ${m.name}${who ? `: ${who}` : ''}.${m.ties?.length ? ` To the squad: ${m.ties.join('; ')}.` : ''}${tone ? ` Talks: ${tone}.` : ''}${quirk ? ` Habit, used in just one of their lines: ${quirk}.` : ''}${says ? ` Says things like: ${says}` : ''}`;
+  return `${m.id} ${m.name}${who ? `: ${who}` : ''}.${m.ties?.length ? ` ${m.name} to the squad: ${m.ties.join('; ')}.` : ''}${tone ? ` Talks: ${tone}.` : ''}${quirk ? ` Habit, used in just one of their lines: ${quirk}.` : ''}${says ? ` Says things like: ${says}` : ''}`;
 }
 const header = (r: RunReq): string[] => [
   `Quest: ${r.title}. ${r.hook}`,
