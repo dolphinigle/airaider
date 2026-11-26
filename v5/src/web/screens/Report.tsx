@@ -150,6 +150,8 @@ function weekScenes(s: GameState): Scene[] {
   for (const k of SCENE_KINDS) {
     const of = all.filter(x => x.kind === k);
     if (!of.length || pick.length >= STRIP_CAP) continue;
+    // D-1103 point 497: a failed quest shows its whole squad (all of them came back from it), up to the cap
+    if (k === 'quest' && r.quest && r.quest.outcome !== 'win') { for (const sc of of.slice(0, STRIP_CAP - pick.length)) { pick.push(sc); used.add(sc.unit); } continue; }
     const framed = of.filter(x => mercPlay(unitById(s, x.unit), x.act)), pool = framed.length ? framed : of;
     const sc = pool[hash(`${s.seed}:${r.week}:${k}`) % pool.length]!;
     pick.push(sc); used.add(sc.unit);

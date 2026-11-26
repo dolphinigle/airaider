@@ -70,8 +70,8 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     expect(s.roster.mercs.every(m => fed.Food[m.id] === 1 && fed.Drink[m.id] === 1)).toBe(true); // but the mercs are fed and watered
     setMorale(s, ev);
     const m = s.roster.mercs[0]!, traits = traitMoraleOf(m);
-    expect(m.morale).toBeCloseTo(traits - unmetPenaltyOf('Food', m.level) - unmetPenaltyOf('Clothing', m.level), 6); // D-0307 as it was: no Food Morale, the penalty; D-1046: no linen, Clothing unmet
-    expect(m.unmet).toEqual(['Food', 'Clothing']); // D-0546: a ration drawn meets Drink and Hygiene (no penalty), not Food; Clothing has no linen (D-1046)
+    expect(m.morale).toBeCloseTo(traits - unmetPenaltyOf('Clothing', m.level), 6); // D-1103 point 497: a ration drawn meets Food too (no Morale, no penalty); D-1046: no linen, Clothing unmet
+    expect(m.unmet).toEqual(['Clothing']); // D-0546 rule 2 for every need (point 497): a ration drawn meets Food, Drink and Hygiene; Clothing has no linen (D-1046)
   });
   it('a need with none of its goods in stock draws nothing and leaves the merc short; no stock goes negative', () => {
     const s = newGame({ seed: 2 }), fed = noFed();

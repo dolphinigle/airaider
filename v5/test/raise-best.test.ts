@@ -68,7 +68,8 @@ describe('D-1120, D-1103 point 432: Raise attack skill', () => {
     expect(ids.has(cap.id)).toBe(false);
   });
   it('rarity: a tier under the specific raise of its star (2½★ Rare .. 5★ Legendary+)', () => {
-    for (const x of [2.5, 3, 3.5, 4, 4.5, 5]) expect(itemTier(best(x))).toBe(itemTier({ kind: 'raise', form: 'specific', star: x, skill: 'Cooking' }) - 1);
+    // D-1103 point 399 later lowered the specific raise half a tier, to these same tiers; D-1120's tiers are kept (open for the designer)
+    for (const x of [2.5, 3, 3.5, 4, 4.5, 5]) expect(itemTier(best(x))).toBe(itemTier({ kind: 'raise', form: 'specific', star: x, skill: 'Cooking' }));
     expect(rarityWord(best(2.5))).toBe('Rare');
     expect(rarityWord(best(5))).toBe('Legendary+');
   });

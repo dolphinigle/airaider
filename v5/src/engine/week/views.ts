@@ -577,7 +577,8 @@ export function ladderView(s: GameState, ahead = LADDER_AHEAD): LadderView {
 /** One chip of a cost: the kit's Cost part (v5/src/web/kit/chips.tsx) takes these. `need` and `have` in the item's own unit. */
 export interface CostItem { kind: 'gold' | 'prestige' | 'goods' | 'seed'; icons: string[]; need: number; have: number; short: boolean; tip: string[] }
 const haveLine = (have: number, need: number, word = 'have'): string => `${word} ${n1(have)}${need > have + EPS ? ` · short ${n1(need - have)}` : ''}`;
-const anyOf = (goods: string[]): string => `any of ${goods.slice(0, -1).join(', ')} or ${goods.at(-1)}`;
+// D-1103 point 497: the materials part is one work value paid in any mix of the listed goods
+const anyOf = (goods: string[]): string => (goods.length > 1 ? `any mix of ${goods.slice(0, -1).join(', ')} and ${goods.at(-1)}` : goods[0] ?? '');
 
 /**
  * A cost as chips: Prestige (against free), gold (the seed's Market price for its missing units included, as pay() takes it), the

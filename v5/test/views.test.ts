@@ -139,13 +139,14 @@ describe('week/views: moraleSources, the Morale list (D-0541)', () => {
       expect(ms.short, m.name).toBeCloseTo(ms.need == null ? 0 : Math.max(0, Math.round((ms.need - p.total) * 10) / 10), 9);
     }
   });
-  it('a need whose building is missing is a 0 row with the reason; Food at zero is the penalty row', () => {
+  it('a need whose building is missing is a 0 row with the reason; a ration drawn leaves Food with no penalty', () => {
     const s = newGame({ seed: 7 }), ms = moraleSources(s, s.roster.mercs[0]!);
     const food = ms.rows.find(r => r.label === 'Food')!;
     expect(food.value).toBe(0);
     expect(food.tip[0]).toBe('Mess Hall not built');
-    expect(ms.rows.find(r => r.kind === 'penalty' && r.label === 'Mess Hall not built')).toMatchObject({ label: 'Mess Hall not built', value: -unmetPenaltyOf('Food', s.roster.mercs[0]!.level) }); // the row names its cause, never a bare "No Food"
-    expect(ms.rows.at(-1)!.kind).toBe('penalty'); // the negative last
+    // D-1103 point 497: Food follows D-0546 rule 2 (unmet only when the merc got none of its goods): the ration meets it, so no penalty row
+    expect(ms.rows.find(r => r.kind === 'penalty' && r.label === 'Mess Hall not built')).toBeUndefined();
+    expect(unmetPenaltyOf('Food', s.roster.mercs[0]!.level)).toBeGreaterThan(0); // the penalty itself stays, for a merc with none of its goods
   });
   it.skip('a served need whose goods are all out is a 0 row naming the good', () => {
     const s = clone(s0), m = s.roster.mercs.find(x => (moraleParts(s0, x).needs.Food ?? 0) > 0)!;
