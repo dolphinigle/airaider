@@ -354,6 +354,8 @@ The designer, verbatim: "memories is a good idea. putting them into morale is no
 
 **2026-11-25 (D-1103 point 338):** "for memory: i think use RARITY instead of STARs. so use the rarity table for most thigns. also things like injury, relationship etc are memory." So each memory takes a rarity word from the rarity table, and injuries and relationship moments are memories too.
 
+**2026-11-26 (D-1103 point 449):** "memory ledger should be postponed, its its own system." So it is designed on its own later, not with relationships. The Relationships page keeps its notes and first rarity readings.
+
 ## FT-039 — An ending
 
 **Status:** wanted; the simple form any time · **Reported:** 2026-11-25 (D-1103 point 336)

@@ -163,19 +163,20 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     </tbody>
   </table></div>
   <h3>How kin are made <span class="tag ok">designer</span></h3>
-  <p>Point 448: the chance falls as a family grows, the family tree is always correct, and a new member may join anywhere on the tree up to 3 steps from a merc. The rest is Claude's. RimWorld is the starting point: there, family is set when a pawn is made, linked to pawns that already exist, so a raider can turn out to be a colonist's sister. Its wiki's pages on it are still rate-limited, so its numbers are not checked.</p>
+  <p>Points 448 and 449: one fixed chance, rolled only when a merc is hired or a captive is taken; the family tree is always correct, big trees are fine, and a new member may join anywhere on the tree up to 3 steps from a merc. The rest is Claude's. RimWorld is the starting point: there, family is set when a pawn is made, linked to pawns that already exist, so a raider can turn out to be a colonist's sister. Its wiki's pages on it are still rate-limited, so its numbers are not checked.</p>
   <div class="scroll"><table>
     <thead><tr><th>Piece</th><th>Rule</th></tr></thead>
     <tbody>
       <tr><td><b>The tree</b></td><td>One family tree for the whole game: people joined by parent and child. Siblings share their parents; cousins share grandparents. Every tie between two units is read off the tree, never stored on its own, so it can never contradict itself. Relatives who are not in the company are <b>off-screen kin</b>: a name and a gender, nothing more ("son of Hela, who is not in the company"). They hold the tree together.</td></tr>
-      <tr><td><b>When</b></td><td>When a unit is made for the company to meet: an Inn recruit, a captive ticket, a faction's free-lane unit. The reveal shows its blurb: "sister of Bera".</td></tr>
-      <tr><td><b>Linked to whom</b></td><td>A family: the company's mercs who are kin to each other (a merc with no kin here is a family of one). Only mercs of the new unit's race. Thralls and captives can be kin, but are never the anchor.</td></tr>
-      <tr><td><b>The chance falls as a family grows</b></td><td>Each family of the new unit's race gives <b>4% × ½ for each member past the first</b>: a lone merc 4%, a pair 2%, three 1%, four ½%. All the families together give at most 20%. So a company of lone mercs makes the first kin often, and a family of four almost never grows again.</td></tr>
+      <tr><td><b>When</b></td><td>Only at two moments (point 449): <b>when the player hires a merc</b> (from the Inn or anywhere else), and <b>when the company takes a captive</b> (from a quest or a ticket). Never on a unit merely shown, so the board can't be shopped for kin. The new unit's card shows its blurb from then on: "sister of Bera".</td></tr>
+      <tr><td><b>The chance: fixed</b></td><td><b>8%</b> for each hire and each captive (the designer's range is 5 to 10%). It does not change with the size of a family. Big trees are fine.</td></tr>
+      <tr><td><b>Which tree</b></td><td>At random (point 449): a merc of the new unit's race is picked evenly from the company. If that merc has no kin yet, a new tree starts with the two of them. If it does, its tree grows. A big family is picked more often because it has more members. With no merc of that race in the company, there is no kin. Thralls and captives can be kin, but are never picked as the merc.</td></tr>
       <tr><td><b>Where on the tree</b></td><td>Any spot up to <b>3 steps</b> from a member of the family, counting a step for each generation up or down and one for a sibling beside: parent or child 1, sibling 1, grandparent or grandchild 2, uncle, aunt, nephew or niece 2, cousin 3. The weights (Claude's): <b>sibling 5, cousin 4, parent or child 2, uncle, aunt, nephew or niece 2, grandparent or grandchild 1</b>. Mostly the same generation, since every unit is a grown adult and units show no age.</td></tr>
       <tr><td><b>Building the spot</b></td><td>The off-screen kin the tie needs are made on the way: a cousin needs the shared grandparents and a parent who is the merc's uncle or aunt. A sibling shares the merc's parents, made if missing. The new unit joins the tree <b>through one branch only</b>, so no tie that already exists ever changes.</td></tr>
       <tr><td><b>Ties to the rest</b></td><td>The new unit's ties to every other member are read off the tree: Bera's new sister is also the niece of Bera's uncle, if he is in the company.</td></tr>
       <tr><td><b>A captive kin</b></td><td>RimWorld's best drama: your merc's sister in the pens. Keep her, sell her (Family is gone) or free her into the company.</td></tr>
-      <tr><td><b>Writing</b></td><td>The recruit's Bio call gets the blurb ("sister of Bera"), so the Bio can mention it. Kin share a family name along the father's or mother's line, where the race's names carry one.</td></tr>
+      <tr><td><b>When a unit leaves</b></td><td>The link never disappears (Claude's answer to point 449). A unit that is sold, dismissed or leaves stays on the tree as off-screen kin, with its fate kept: "sister of Bera, sold". The tree stays correct, the merc's card still shows the tie, and the quest calls can mention it. It is a historical record, kept for good. A captive's sale gives the merc Family is gone.</td></tr>
+      <tr><td><b>Writing</b></td><td>The Bio is written before the hire (the preload rule), so it never mentions the tie. The quest and report calls get it through the blurb. Kin share a family name along the father's or mother's line, where the race's names carry one.</td></tr>
     </tbody>
   </table></div>
   <h3>RimWorld's romance, for reference</h3>
@@ -203,6 +204,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
 <section id="memories">
   <h2>The memory ledger (the simple form)</h2>
+  <p class="note"><b>Postponed: its own system</b> (point 449; FT-038). These notes stay for when it is designed.</p>
   <p>Each merc keeps a list of what happened to them. The player reads it on the merc's card, and it never touches Morale. The company's chronicle is the same entries, seen for the whole company.</p>
   <blockquote>"for memory: i think use RARITY instead of STARs. so use the rarity table for most thigns. also things like injury, relationship etc are memory."<cite>the designer, 2026-11-25 (D-1103 point 338)</cite></blockquote>
   <p><b>Each entry has a rarity word from the rarity table:</b> Common, Common+, Uncommon, Uncommon+, Rare, Rare+, Epic, Epic+, Legendary, Legendary+, Mythic, Mythic+, Mythic++. That is the same 13-tier scale and colours as the consumables.</p>
@@ -231,6 +233,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
 <section id="rooms">
   <h2>Each merc's room</h2>
+  <p class="note"><b>Folded into the base's rooms</b> (point 449): the merc bedrooms are designed together with each building's own room image, on the World Map page's "The company's base is a location".</p>
   <blockquote>"also need a background image for each merc room, so we can animate them etc, for example, when we add relationship and we want to make two lovers talk in their room. it also personalize the bedrooms so more fun"<cite>the designer, 2026-11-25 (D-1103 point 338)</cite></blockquote>
   <ul>
     <li><b>Every merc's bedroom has a background image,</b> made in the same way as the location rooms: real transparency for anything cut out, effect points read once.</li>
@@ -288,16 +291,9 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
 <section id="questions">
   <h2>Open questions</h2>
-  <p><b>What is left in relationship design</b> (point 447), in order:</p>
+  <p><b>The relationship design is done</b> (point 449): goals, system, moodlets, kin and the blurb. Its engine build comes with the factions build.</p>
   <ul>
-    <li><b>How kin are made:</b> settled (point 448).</li>
-    <li><b>The memory ledger:</b> are the first rarity readings right, and do memories fade or stay?</li>
-    <li><b>Each merc's room:</b> one image per merc made when it joins, or a set of room styles dealt by race and background?</li>
-    <li><b>Claude's details:</b> set (point 448), checked against the no-loops test.</li>
-  </ul>
-  <p class="note">Older questions, still open:</p>
-  <ul>
-    <li>Memory rarities: are the first readings above right? Do memories fade, as in Dwarf Fortress, or stay forever?</li>
+    <li><b>Postponed:</b> the memory ledger, its own system (FT-038); each merc's room, with the base's rooms (World Map page).</li>
   </ul>
 </section>
 
@@ -307,6 +303,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <ul>
     <li><span class="d">2026-11-25</span>Page started from D-1103 points 334, 336 and 337, with the RimWorld research sweep.</li>
     <li><span class="d">2026-11-25</span>Memories by rarity, not stars; injuries and relationship moments are memories; each merc's room gets a background image (point 338).</li>
+    <li><span class="d">2026-11-26</span>Point 449: kin at a fixed 8%, rolled only on a hire or a captive; the tree picked at random (new or existing); a unit who leaves stays on the tree with its fate. Memories postponed; merc rooms folded into the base's rooms.</li>
     <li><span class="d">2026-11-26</span>Point 448: kin on one family tree with off-screen kin, the chance halving as a family grows, up to 3 steps; one relationship blurb everywhere; the romance numbers and the no-loops guards.</li>
     <li><span class="d">2026-11-26</span>Point 447: the big moodlets stronger and longer (married +20 and divorced −20 for 24 weeks; heartbroken, family gone and a friend gone for 12); they fade weekly.</li>
     <li><span class="d">2026-11-26</span>Point 445: moodlets bigger: 15 points cost about a level (Heartbroken, Divorced, Got married); everyday ones 2; My love opinion ÷ 10.</li>
