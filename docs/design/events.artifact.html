@@ -237,7 +237,7 @@ tr.cut td:last-child { text-decoration: none; }
     <li><b>Harder</b> than the ordinary quests of the time, with <b>about the same rewards</b>.</li>
     <li><b>A consequence if not done,</b> printed on the card. Left by its deadline or lost, it lands; won, it pays as usual and writes a memory.</li>
     <li><b>Its level comes from Prestige,</b> as every quest's: Prestige is the game's ladder (point 485).</li>
-    <li><b>The warning is the deadline</b> (point 486): the card appears when the threat is announced, with no warning before it. A raid's is about 4 weeks; an escape's 1.</li>
+    <li><b>The warning is the deadline</b> (point 486): the card appears when the threat is announced, with no warning before it. A raid's is about 4 weeks; an escape's 3 (point 487: 2-3 weeks, Claude's pick 3).</li>
     <li><b>One try,</b> like the nightmare quest: won, it pays and writes a memory; lost or left, the consequence lands.</li>
     <li><b>Difficulty:</b> a raid takes the board's top open difficulty (the nightmare aside), a level above the world. The escape attempt is easy or medium only, its level from Prestige like every quest.</li>
     <li><b>A debtor's raid carries its faction's weird mod</b> half the time (points 481, 486). That is meant to swing: with the answering merc it is easy, without one it can be impossible.</li>
@@ -246,7 +246,9 @@ tr.cut td:last-child { text-decoration: none; }
   <ul>
     <li><b>The cost:</b> left or lost, the raiders take 2 to 3 times the raid's pay in gold, so it bites, and the event gives everyone the "Raided" moodlet (points 470, 486). Never units or buildings.</li>
     <li><b>Its own clock:</b> raids start once the company holds a set Prestige (about week 10), then come every 6 to 8 weeks; each one's card is its announcement, due in about 4 weeks.</li>
-    <li><b>Who raids:</b> a faction in debt, by the size of its debt (point 357), otherwise bandits (the hostile factions are shelved).</li>
+    <li><b>The escape attempt</b> is drawn from the director's pool with the other events, about once every 24 weeks or rarer, only while the company holds captives or thralls (point 487).</li>
+    <li><b>Who raids:</b> bandits on the raid clock (the hostile factions are shelved). <b>A faction in debt</b> raids on top of it, about once every 18 weeks whatever the size of its debt: a 1-in-18 chance each week, no roll while its own raid card is up (point 487). The raid leaves the debt untouched.</li>
+    <li><b>The "Raided" moodlet:</b> −10 points for everyone, about two thirds of a level's step (15 points cost about a level, Relationships page), fading evenly over 8 weeks (Claude's length).</li>
   </ul>
   <h3>Faction events (points 381, 387-393)</h3>
   <ul>
@@ -387,6 +389,7 @@ tr.cut td:last-child { text-decoration: none; }
   <ul>
     <li><span class="d">2026-11-26</span>Point 480: company mood kept; personal quests after 1.0 (FT-045); the other category ideas cut. Next: flesh out each category, one by one.</li>
     <li><span class="d">2026-11-26</span>Point 479: Market Day cut; Great events postponed; Captives and thralls with the escape attempt only; category ideas listed in the Event list tab.</li>
+    <li><span class="d">2026-11-26</span>Point 487: threats done: the escape attempt due in 2-3 weeks and drawn from the director's pool (once in 24 weeks or rarer); a debtor raids about once in 18 weeks whatever its debt, leaving the debt untouched; Raided −10 points.</li>
     <li><span class="d">2026-11-26</span>Point 486: the threat card settled: the warning is the deadline (a raid about 4 weeks), one try, a raid a level above the world at the top open difficulty; the escape attempt easy or medium, levelled by Prestige; a lost raid takes 2-3 times its pay; a debtor's weird mod swings it from easy to impossible.</li>
     <li><span class="d">2026-11-26</span>Points 481-485: threats are special quests with a consequence, from three sources (raids, a debtor's raid, the escape attempt, whose unit loss is accepted); an extra card on the board; answering one is the week's send; the level from Prestige, the ladder cut; a debtor's raid sometimes carries its weird mod.</li>
     <li><span class="d">2026-11-26</span>Point 478: the director's events reviewed: production at −100%/+100% (3★) and a 4-week −100% (4½★), scary late; thralls' needs; only built buildings; every bad event forecast by a Rumour event (news); Blood Moon without its extra foe, dangers raise rewards; Market Closed; Merchant, Caravan, Quiet Road and Found Cache out; free recruit, Material and captive tickets in rarer, Prestige-gated versions; the cart scaled by Prestige; the Embassy gives +10 favour. Later, one by one: raids and special quests, factions, relationships, merc moments, the company.</li>
@@ -602,12 +605,12 @@ tr.cut td:last-child { text-decoration: none; }
 </section>
 <section>
 <h2>Threats (raids) <span class="n">3</span> <span class="tag new">reviewed</span></h2>
-<p class="note">Threats are special quests with a consequence: raids, a debtor&#x27;s raid and the escape attempt, nothing else (points 481-485). An extra card on the board, one per live threat; answering one is the week&#x27;s one send. Its level comes from Prestige, as every quest&#x27;s; the ladder is cut. The card is the warning, one try (point 486).</p>
+<p class="note">Threats are special quests with a consequence: raids, a debtor&#x27;s raid and the escape attempt, nothing else (points 481-485). An extra card on the board, one per live threat; answering one is the week&#x27;s one send. Its level comes from Prestige, as every quest&#x27;s; the ladder is cut. The card is the warning, one try (point 486). Done (point 487).</p>
 <div class="scroll"><table>
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
 <tr><td><b>Raiders Sighted</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>the card is the warning</td><td>deals the raid: a threat card due in about 4 weeks, one try. Bandits, on the raid clock (from about week 10, every 6-8 weeks)</td></tr>
-<tr><td><b>Debt Collectors</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>the card is the warning</td><td>a faction in debt takes the raid&#x27;s turn: the same threat card, half the time with that faction&#x27;s weird mod (easy with the answering merc, maybe impossible without)</td></tr>
-<tr><td><b>Raided</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>the raid left or lost: 2-3 times its pay in gold taken; gives everyone the &quot;Raided&quot; moodlet</td></tr>
+<tr><td><b>Debt Collectors</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>the card is the warning</td><td>a faction in debt takes the raid&#x27;s turn: the same threat card, half the time with that faction&#x27;s weird mod (easy with the answering merc, maybe impossible without). About once in 18 weeks a debtor, whatever its debt; the debt stays</td></tr>
+<tr><td><b>Raided</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>the raid left or lost: 2-3 times its pay in gold taken; gives everyone the &quot;Raided&quot; moodlet (−10, fading over 8 weeks)</td></tr>
 <tr class=cut><td><b>Raid Beaten</b> <span class="tag cut">cut</span></td><td>—</td><td>—</td><td>—</td><td>cut (point 485): its only effect was the ladder; a win writes its memory like any quest</td></tr>
 </tbody></table></div>
 </section>
@@ -616,7 +619,7 @@ tr.cut td:last-child { text-decoration: none; }
 <p class="note">Accepted with the escape attempt only (point 479; the ransom offer is out). Its threat is the one event that can cost a unit, accepted (point 482).</p>
 <div class="scroll"><table>
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
-<tr><td><b>Escape Attempt</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>a rumour 1 week ahead</td><td>a captive or thrall breaks out: deals a threat card to catch them, easy or medium, due in 1 week; left or lost, they are gone. Only while the company holds captives or thralls</td></tr>
+<tr><td><b>Escape Attempt</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>a rumour 1 week ahead</td><td>a captive or thrall breaks out: deals a threat card to catch them, easy or medium, due in 3 weeks; from the director&#x27;s pool, about once in 24 weeks; left or lost, they are gone. Only while the company holds captives or thralls</td></tr>
 </tbody></table></div>
 </section>
 <section>
