@@ -282,15 +282,15 @@ describe('D-1123 a seeded game: the week step', () => {
       '18 Pell Fallow and Gale Vale became good friends (a good time at the base).',
       '19 Pell Fallow and Vera Moroz became rivals (a bad time at the base).',
       '23 Pell Fallow and Lian Zhao drifted apart.',
-      '23 Pell Fallow and Gale Vale became good friends (a good time at the base).',
       '24 Lian Zhao and Gale Vale buried the hatchet.', // the opinion faded back over the line: no interaction tipped it
-      '26 Gale Vale and Pell Fallow fell in love.',
+      // D-1127: from week 23 the company's play moves (part 2's events: the mood events', solo moments' and threats' Morale and gold): Pell and Gale's climb comes later, their romance after week 30
+      '29 Pell Fallow and Gale Vale became good friends (a good time at the base).',
     ]);
     expect(s.report!.company).toBeUndefined(); // week 30 posted nothing
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      'lover of Gale Vale · 100 · 7 · good at the base (week 30)',
-      'rival of Vera Moroz · -21 · -2 · bad on the quest "Hunt in the grey shore" (week 30)',
-      'on good terms with Lian Zhao · 12 · -4 · good at the base (week 30)',
+      'good friend of Gale Vale · 56 · 6 · good at the base (week 30)', // D-1127: the later climb above
+      'on good terms with Lian Zhao · 17 · -4 · good at the base (week 30)',
+      'rival of Vera Moroz · -15 · -2 · good at the base (week 29)',
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

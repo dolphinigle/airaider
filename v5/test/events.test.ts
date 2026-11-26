@@ -48,14 +48,16 @@ function starts(s: GameState, to: number, hard = false): Record<number, string[]
 const condOf = (id: string) => EVENT_BY_ID[id]!.condition!;
 
 describe('D-1126: the tables (the Event list tab, as reviewed)', () => {
-  it('the director pools: production 91 (13 built-able buildings x 7), needs 18, quests 14, the Market and visitors 12', () => {
+  it('the director pools: production 91 (13 built-able buildings x 7), needs 18, quests 14, the Market and visitors 12; D-1127: the escape and company mood 9', () => {
     const out = EVENTS.filter(e => e.condition?.effect.kind === 'output');
     expect(out).toHaveLength(91); // the Event list's 12 x 7, and D-1070's Apothecary
     expect(EVENTS.filter(e => ['drain', 'free'].includes(e.condition?.effect.kind ?? ''))).toHaveLength(18);
     expect(EVENTS.filter(e => e.condition?.effect.kind === 'quest')).toHaveLength(14);
     expect(EVENTS.filter(e => e.target === 'market' || e.target.startsWith('free:'))).toHaveLength(12);
-    expect(EVENTS).toHaveLength(135);
-    expect(new Set(EVENTS.map(e => e.title)).size).toBe(135);
+    expect(EVENTS.filter(e => e.mood)).toHaveLength(9); // D-1127 (point 494): company mood
+    expect(EVENTS.filter(e => e.key === 'escape')).toHaveLength(1); // D-1127 (point 487): the escape attempt shares the bad pool
+    expect(EVENTS).toHaveLength(145);
+    expect(new Set(EVENTS.map(e => e.title)).size).toBe(145);
     for (const cut of ['Foul Weather', 'Favourable Omens', "Hero's Welcome", 'Travelling Merchant', 'Mercenary Caravan', 'Quiet Road', 'Found Cache', 'Washed-Out Road', 'Market Day'])
       expect(EVENTS.some(e => e.title === cut), cut).toBe(false);
   });
@@ -129,7 +131,9 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
       const w = starts(mid(seed, 2), 200);
       let lastBad = 0, lastAny = 0;
       for (let wk = 3; wk <= 200; wk++) {
-        const act = w[wk]!.map(id => EVENT_BY_ID[id]!);
+        // D-1127: the mood roll is its own (point 494): its events never count in the bad and good rolls' spacing
+        const all = w[wk]!.map(id => EVENT_BY_ID[id]!), act = all.filter(e => !e.mood);
+        expect(new Set(all.map(e => e.target)).size).toBe(all.length);
         if (wk >= 6) expect(wk - lastAny, `seed ${seed} week ${wk}`).toBeLessThanOrEqual(P.events.spacing.maxQuietWeeks);
         if (act.some(e => !e.good)) { if (wk > 5) expect(wk - lastBad).toBeGreaterThanOrEqual(P.events.spacing.badGapWeeks); lastBad = wk; }
         if (act.length) lastAny = wk;

@@ -145,8 +145,12 @@ export const P = {
     // Refugees taking the Caravan's half (2). The new shapes go one step scarier each at the strong step's 3/8 (8 -> 3): -100% 3 x 3/8,
     // the 4½★ catastrophe a step more; the good +100% and the rarer tickets one step under their plain ones ("occasional good ones")
     weights: {
-      bad: { outputMild: 8, needDrain: 6, marketBad: 4, outputStrong: 3, regionBad: 3, bloodMoon: 1.5, dreadFog: 1, outputHuge: 1.125, outputDisaster: 0.42 },
-      good: { outputMild: 8, needFree: 6, outputStrong: 3, regionBoon: 3, freeGoods: 3, freeTicket: 3.5, refugees: 2, freeTicketRare: 1.3, freeTicketTop: 0.49, outputHuge: 0.42 },
+      // D-1127 (point 487, the escape "from the director's pool ... about once in 24 weeks or rarer"): its weight so the bad roll deals it
+      // at 1 in 24 weeks with every bad type in the pool: 0.3 x w / (28.045 + 2 none + w) = 1/24, w = 4.85 (from perRollChance.bad, the
+      // weights above and noneWeight; the bad roll's spacing and the calm make it rarer, "or rarer"). moodBad and moodGood: the mood roll's
+      // one type each (its own roll, no "none": their weight is never weighed against another)
+      bad: { outputMild: 8, needDrain: 6, marketBad: 4, outputStrong: 3, regionBad: 3, bloodMoon: 1.5, dreadFog: 1, outputHuge: 1.125, outputDisaster: 0.42, escape: 4.85, moodBad: 1 },
+      good: { outputMild: 8, needFree: 6, outputStrong: 3, regionBoon: 3, freeGoods: 3, freeTicket: 3.5, refugees: 2, freeTicketRare: 1.3, freeTicketTop: 0.49, outputHuge: 0.42, moodGood: 1 },
     } as Record<'bad' | 'good', Record<string, number>>, // D-1126: Claude's placeholders, no formula (the 3/8 step is the existing mild-to-strong ratio)
     // D-0406: heavier events come later (default: from the first deal); D-1126: -100% from week 15 and the 4½★ catastrophe from 20, Blood
     // Moon's and Dread Fog's gates (Claude's placeholders: the existing gates' 10 / 15 / 20 steps)
@@ -172,6 +176,32 @@ export const P = {
     ticketTier: { rare: 2, top: 3 },  // D-1126: Claude's placeholder, no formula
     embassyFavour: 10,       // D-1103 point 478: The Embassy Opens gives +10 favour with the faction of the race most of the mercs are
     reviewLines: 5,          // D-1126 (point 469): "Year N in review", the year's rarest memories on the new year's front page, this many (display only, Claude's)
+    // D-1127 (point 494): company mood, minor headlines "about one every 4-6 weeks, good and bad evenly": the director's third roll a week
+    // (after the bad and good rolls, so their draws and rates stay as they were), this chance (one in 5, the middle of 4-6), then good
+    // or bad at even odds, then an event by fit; the bad side skipped in the calm, as the bad roll is
+    mood: { chance: 0.2, goodShare: 0.5 },
+  },
+
+  // ------------------------------------------------------------ D-1127: threats (D-1103 points 481-487; the Events page "Threats")
+  threats: {
+    // point 487 ("raids start once the company holds a set Prestige (about week 10)"): the Prestige rungs paid at about week 10 of the
+    // paper's T1 walkthrough (balance.md: Prestige held 38 at week 7 and 54 at week 12.6, so the third rung's 43 is held about week 9,
+    // the fourth's 52 about week 12; P.prestige.ladder.rungs)
+    raidFromRungs: 3,
+    raidEvery: [6, 8],       // point 487: then a raid every 6-8 weeks (rolled), on the bandits' own clock
+    raidWeeks: 4,            // point 486: a raid's card is due in about 4 weeks (it stands this many weeks, its first one counted)
+    raidLevelUp: 1,          // point 486: a raid sits a level above the world, at the board's top open difficulty (the nightmare aside)
+    raidTake: [2, 3],        // point 486: left or lost, the raiders take 2-3x the raid's pay in gold (rolled), never units or buildings
+    debtChance: 1 / 18,      // point 487: a faction at or below -10 raids about once in 18 weeks: a 1-in-18 chance a week, none while its card is up
+    escapeWeeks: 3,          // point 487: the escape attempt's card is due in 2-3 weeks (Claude's pick 3)
+    // the escape's weight is P.events.weights.bad.escape (the director's pool, point 487)
+  },
+  // D-1127 (point 492): merc moments. A pair moment is D-1123's interaction (relations); one a week is the paper's moment of the week.
+  // Solo moments: "1 in 3 a week, a merc not again within 6 weeks, ±3 Morale" (the moodlets in P.moodlets.kinds)
+  moments: {
+    soloChance: 1 / 3,
+    soloGapWeeks: 6,
+    homesickWeeks: 12,       // the Event list: Homesick, "the only one of their race, 12 weeks or more in the company"
   },
 
   // ------------------------------------------------------------ the week (loop.md)
@@ -709,6 +739,23 @@ export const P = {
       familyGone: { label: 'Family is gone', points: -10, weeks: 12 },
       kinChains: { label: 'Kin in chains', points: -5, weeks: 0 },
       riddance: { label: 'Good riddance', points: 3, weeks: 6 },
+      // D-1127, the Events page's Event list: threats (point 486: "Raided" −10, Claude's 8 weeks), merc moments (point 492: ±3 for 3 weeks;
+      // Worried "while" its faction's conflict runs) and company mood (point 494: everyone ±3 for 1 week, a race +5 or a gender −5 for 2)
+      raided: { label: 'Raided', points: -10, weeks: 8 },
+      letter: { label: 'Letter from Home', points: 3, weeks: 3 },
+      badNews: { label: 'Bad News', points: -3, weeks: 3 },
+      homesick: { label: 'Homesick', points: -3, weeks: 3 },
+      newsHome: { label: 'News from Home', points: 3, weeks: 3 },
+      worried: { label: 'Worried', points: -3, weeks: 0 },
+      lights: { label: 'Lights in the Sky', points: 3, weeks: 1 },
+      song: { label: 'A Good Song', points: 3, weeks: 1 },
+      warm: { label: 'Warm Spell', points: 3, weeks: 1 },
+      blossom: { label: 'Blossom Week', points: 3, weeks: 1 },
+      holyDay: { label: 'Holy Day', points: 5, weeks: 2 },
+      grey: { label: 'Grey Week', points: -3, weeks: 1 },
+      howling: { label: 'Howling Nights', points: -3, weeks: 1 },
+      dreams: { label: 'Bad Dreams', points: -3, weeks: 1 },
+      hum: { label: 'Dread Hum', points: -5, weeks: 2 },
     } as Record<string, { label: string; points: number; weeks: number; perOpinion?: number }>,
   },
   // The chain chemistry → opinion → status (point 435). Every number is the page's (points 440-449); Claude's ones are marked.

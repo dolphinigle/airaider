@@ -29,7 +29,7 @@ export interface Memory {
 /** D-1121 (point 465): a unit that went keeps a small card, so every entry's id resolves: who it was and how and when it went. */
 export interface GoneCard {
   id: string; name: string; week: number;
-  cause: 'dismissed' | 'hunger' | 'thirst' | 'sold'; // D-0426: 'hunger', a merc who left over Food; D-0449: 'thirst', over Drink (not deaths, D-1112); D-1121: 'sold', a thrall or a captive from the pens
+  cause: 'dismissed' | 'hunger' | 'thirst' | 'sold' | 'escaped'; // D-1127: 'escaped', a captive or thrall whose escape attempt was not stopped // D-0426: 'hunger', a merc who left over Food; D-0449: 'thirst', over Drink (not deaths, D-1112); D-1121: 'sold', a thrall or a captive from the pens
   was: 'merc' | 'thrall' | 'captive';
   race: string;            // its race trait's name
   art: string | null;      // its portrait (roster's artKey); null when it has none

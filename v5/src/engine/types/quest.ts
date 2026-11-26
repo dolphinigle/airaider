@@ -8,6 +8,7 @@ import type { Ticket } from './roster';
 import type { Foe } from './fight';
 import type { HazardKind } from '../data/locations';
 import type { DealFaction } from './factions';
+import type { QuestThreat } from './events';
 
 export type Difficulty = 'easy' | 'medium' | 'hard' | 'nightmare'; // D-0804: nightmare, the War Room's standing quest
 
@@ -90,6 +91,7 @@ export interface Quest {
   conds?: string[];        // D-1126: the conditions stamped on the card, by name (the card's "why")
   elite?: EliteMod;        // D-0982: a nightmare quest's one elite mod (softened by its T4 item, never removed)
   faction?: DealFaction;   // D-1124: a faction quest's faction, envoy, weird mod and free favour (absent: "No faction")
+  threat?: QuestThreat;    // D-1127: a threat card (a raid, a debtor's raid, the escape attempt): one try, a deadline, a consequence
 }
 
 /** D-0310: the quest card's deals (the AI picks from these) and its word atoms (variety, hashed from the id, never the rng). */

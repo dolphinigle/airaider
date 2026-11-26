@@ -12,7 +12,8 @@ import { FACTION } from '../data/factions';
 import { NEED_BUILDING } from '../data';
 import { servedItems, unlockedGoods } from '../base';
 import { relationText, relationsOf, shapeName } from '../factions/relations';
-import { CALENDAR_EVENTS, EVENT_BY_ID, WINTER } from './data';
+import { CALENDAR_EVENTS, EVENT_BY_ID, POSTS, WINTER, moodText } from './data';
+import { threatStakes } from './threats';
 import { conditions, effectText, leftText, questRegion, rumoured, type ConditionView } from './read';
 
 const r1 = (x: number): number => Math.round(x * 10) / 10;
@@ -33,6 +34,7 @@ export interface PaperView {
   coming: PaperComing[];
   abroad: string[];
   company: string[];
+  moment: { names: string[]; line: string } | null; // D-1127 (point 492): the moment of the week (its line the AI's, written ahead; a template with the AI off)
 }
 
 const item = (s: GameState, e: PostedEvent): PaperItem => ({
@@ -69,10 +71,13 @@ export function conditionAnswer(s: GameState, c: ConditionView): string {
 /** The announced events of one week ahead: rumoured director events, the calendar's, relation events starting or ending. */
 function comingAt(s: GameState, wk: number): PaperComing[] {
   const out: PaperComing[] = [], at = (title: string, text: string, bad: boolean): void => { out.push({ week: wk, date: dateShort(s, wk), in: wk - s.week, title, text, bad }); };
-  for (const p of s.events?.ahead ?? []) if (p.week === wk && rumoured(p, s.week)) { const d = EVENT_BY_ID[p.id]!, c = d.condition; at(d.title, c ? `${effectText(c.effect)}, ${c.weeks === 1 ? '1 week' : `${c.weeks} weeks`}` : d.flavor, !d.good); }
+  for (const p of s.events?.ahead ?? []) if (p.week === wk && rumoured(p, s.week)) { const d = EVENT_BY_ID[p.id]!, c = d.condition; at(d.title, c ? `${effectText(c.effect)}, ${c.weeks === 1 ? '1 week' : `${c.weeks} weeks`}` : d.mood ? moodText(d) : d.flavor, !d.good); }
   if (isHalt(s, wk) && !isHalt(s, wk - 1)) { const h = nextHalt(s, wk)!; at(CALENDAR_EVENTS.winter.title, `${effectText(WINTER.effect)}, weeks ${h.from} to ${h.to}`, true); }
   if (!isHalt(s, wk) && isHalt(s, wk - 1)) at(CALENDAR_EVENTS.spring.title, "Winter's condition ends", false);
   if (yearWeek(s, wk) === 1) at(CALENDAR_EVENTS.newYear.title, `Year ${yearOf(s, wk)} begins; Year ${yearOf(s, wk) - 1} in review`, false);
+  // D-1127 (point 486): a threat card's deadline (on the card and the calendar); (point 491) a wedding, forecast by the engagement
+  for (const q of s.quest.board) if (q.threat && q.stands === wk) at(`Deadline: ${q.title}`, threatStakes(s, q).replace(/^if left by [^:]*: /, 'if left or lost: '), true);
+  for (const p of Object.values(s.relations?.pairs ?? {})) if (p.romance === 'engaged' && p.wedding === wk) at(`The wedding of ${nameOf(s, p.a)} and ${nameOf(s, p.b)}`, 'both: Got married; everyone else: At the wedding', false);
   for (const r of relationsOf(s)) {
     const sides = `${FACTION[r.a]?.name ?? r.a} and ${FACTION[r.b]?.name ?? r.b}`;
     if (r.starts === wk) at(`${shapeName(r)} between ${sides}`, `begins, to week ${r.ends}: more of their work`, false);
@@ -84,7 +89,7 @@ function comingAt(s: GameState, wk: number): PaperComing[] {
 /** D-1126: the week's paper. */
 export function paperView(s: GameState): PaperView {
   const now = (s.events?.log ?? []).filter(e => e.paper === s.week);
-  const year = now.find(e => e.id === CALENDAR_EVENTS.newYear.id);
+  const year = now.find(e => e.id === CALENDAR_EVENTS.newYear.id), moment = now.find(e => e.id === POSTS.moment.id);
   const coming: PaperComing[] = [];
   for (let wk = s.week + 1; wk <= s.week + P.events.paperWeeks; wk++) coming.push(...comingAt(s, wk));
   const abroad = [...now.filter(e => e.poster === 'factions' && e.id.startsWith('rel.')).map(e => e.line),
@@ -92,11 +97,12 @@ export function paperView(s: GameState): PaperView {
   return {
     week: s.week, date: dateText(s, s.week),
     review: year ? { year: yearOf(s, s.week) - 1, lines: year.review ?? [] } : null,
-    front: now.filter(e => e.class === 'headline').map(e => item(s, e)),
+    front: now.filter(e => e.class === 'headline').sort((a, b) => b.star - a.star).map(e => item(s, e)), // D-1127: the biggest leads
     news: now.filter(e => e.class === 'news' && e.id !== 'rumour' && !(e.poster === 'factions' && e.id.startsWith('rel.')) && e.id !== CALENDAR_EVENTS.newYear.id).map(e => item(s, e)),
     thisWeek: conditions(s).map(c => ({ name: c.name, good: c.good, text: effectText(c.effect), left: leftText(c, s.week), source: c.source, answer: conditionAnswer(s, c) })),
     coming, abroad,
-    company: now.filter(e => e.class === 'notice').map(e => `${STAR(e.star)} ${e.title}`),
+    company: now.filter(e => e.class === 'notice' && e.id !== POSTS.moment.id).map(e => `${STAR(e.star)} ${e.title}`),
+    moment: moment ? { names: (moment.people ?? []).map(id => nameOf(s, id)), line: moment.line } : null,
   };
 }
 
@@ -119,6 +125,7 @@ export function paperLines(s: GameState): string[] {
   for (const c of v.coming) out.push(`  ${c.date} (${c.in === 1 ? 'next week' : `in ${c.in} weeks`}): ${c.title}: ${c.text}`);
   out.push('', 'ABROAD');
   out.push(...(v.abroad.length ? v.abroad.map(a => `  ${a}`) : ['  All quiet between the factions.']));
+  if (v.moment) out.push('', `MOMENT OF THE WEEK (${v.moment.names.join(' and ')})`, `  ${v.moment.line}`);
   out.push('', 'IN THE COMPANY');
   out.push(...(v.company.length ? v.company.map(a => `  ${a}`) : ['  Nothing new.']));
   return out;
@@ -149,8 +156,10 @@ export function yearView(s: GameState): { year: number; cells: CalendarCell[] } 
     const se = seasonAt(s, wk), when: CalendarCell['when'] = wk < 1 ? 'before' : wk < s.week ? 'past' : wk === s.week ? 'now' : 'coming';
     let headline: string | null = null;
     if (when === 'past') {
+      // D-1127: the week's headline from the log while it holds the week (a notice's memory is never the week's headline), else the chronicle
+      const logged = (s.events?.log ?? []).filter(e => e.paper === wk && e.class === 'headline').sort((a, b) => b.star - a.star)[0];
       const mem = (s.chronicle ?? []).filter(e => e.week === wk && e.kind === 'event').sort((a, b) => b.rarity - a.rarity)[0];
-      headline = mem?.about?.name ?? null;
+      headline = logged?.title ?? mem?.about?.name ?? null;
     } else if (when === 'now') headline = (s.events?.log ?? []).find(e => e.paper === s.week && e.class === 'headline')?.title ?? null;
     const spans = wk < 1 ? [] : conditions(s, wk).filter(c => c.to > c.from).map(c => `${c.name} (weeks ${c.from}-${c.to})`);
     cells.push({ week: wk, date: dateShort(s, wk), season: se.name, seasonIndex: se.index, when, headline, coming: when === 'coming' ? comingAt(s, wk).map(c => `${c.title}: ${c.text}`) : [], spans });

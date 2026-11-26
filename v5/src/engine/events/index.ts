@@ -3,11 +3,12 @@
 // system's one door), paper.ts the week's paper, the calendar view and the Conditions panel, banner.ts the headlines' popup.
 // Base, quest and roster import `./read` directly (no cycle).
 
-export { CALENDAR_EVENTS, EVENTS, EVENT_BY_ID, KEY_EVENTS, REGION, REGIONS, WINTER, regionOfBiome } from './data';
-export type { CondEffect, ConditionDef, EventDef, EventGive, EventKey, KeyEventDef } from './data';
+export { CALENDAR_EVENTS, ESCAPE, EVENTS, EVENT_BY_ID, KEY_EVENTS, POSTS, REGION, REGIONS, SOLO, WINTER, moodText, regionOfBiome } from './data';
+export type { CondEffect, ConditionDef, EventDef, EventGive, EventKey, EventMood, KeyEventDef } from './data';
 export { dealNow, drawEvents, fit, isHardWeek, pickEvent, prestigeTier } from './director';
 export { CONDITIONS, activeDefs, conditionLine, conditions, drainMult, effectText, leftText, marketClosed, needFree, outputMult, outputParts, outputWhy, questConds, questRegion, questSky, questStamp, rumoured, spawnCondition, startHpShare, type ConditionView } from './read';
 export { postEvent, pruneLog, rememberStart, type PostInput } from './post';
 export { calendarLines, conditionAnswer, conditionLines, nextThreat, paperLines, paperView, yearView, type CalendarCell, type PaperComing, type PaperCondition, type PaperItem, type PaperView } from './paper';
 export { bannerLines, eventBanner, eventTitles } from './banner';
+export { eventsWeek, moodWeek, momentTemplate, soloFits, takeRange, threatLine, threatStakes, threatStart } from './threats';
 export type { EventBanner, EventChip } from './banner';

@@ -1437,6 +1437,20 @@ export function removeUnit(s: GameState, id: string, cause: 'dismissed' | 'hunge
   if (s.screen.name === 'merc' && s.screen.id === id) s.screen = { name: s.screen.from ?? 'base' };
 }
 
+/**
+ * D-1127 (D-1103 point 482): a captive or thrall whose escape attempt was not stopped is gone for good (the one event that can cost a
+ * unit): out of the pens (its Warden's work with it) or out of its Job and room; its card kept. False when it is no longer held.
+ */
+export function escapeUnit(s: GameState, id: string, ev: GameEvent[]): boolean {
+  const ro = s.roster, c = ro.pens.find(x => x.id === id), th = ro.thralls.find(x => x.id === id), m = c ?? th;
+  if (!m) return false;
+  ro.fallen.push(goneCard(s, m, 'escaped'));
+  if (th) { evictUnit(s, id); ro.thralls = ro.thralls.filter(x => x.id !== id); s.quest.plan.squad = s.quest.plan.squad.filter(x => x !== id); }
+  if (c) { ro.pens = ro.pens.filter(x => x.id !== id); dropLessons(s, id); if (ro.ward?.captive === id) ro.ward = null; }
+  ev.push({ t: 'leave', unit: id, text: `${m.name} escaped and is gone for good.` });
+  return true;
+}
+
 // ------------------------------------------------------------ week hooks (called by engine/week in loop.md's order)
 
 /**

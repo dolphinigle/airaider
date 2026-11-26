@@ -26,7 +26,8 @@ describe('D-0721 part 1: the prepared week', () => {
       expect(s1.prep).toBeUndefined();
       expect(s1.quest.board).toEqual(p.board);
       expect(s1.quest.market).toEqual(p.market);
-      expect(s1.events).toEqual(p.events);
+      const { log: _log, ...events } = s1.events; void _log; // D-1127: the real week's own posts (its moment of the week) sit in the log, not the prepared start's
+      expect(events).toEqual(p.events);
       expect(s1.rng).toEqual(s0.rng);
     }
   });
@@ -48,7 +49,7 @@ describe('D-0721 part 1: the prepared week', () => {
     const s = go(d, { t: 'goAll' });
     expect(s.phase).toBe('reward');
     expect(s.prep).toBeUndefined();
-    expect(aiRequests(s).some(r => r.week === s.week + 1)).toBe(false); // its calls dropped with it
+    expect(aiRequests(s).some(r => r.week === s.week + 1 && r.kind !== 'moment')).toBe(false); // its calls dropped with it (D-1127: the moment of the week's call is the real week's, living to its paper)
     const next = go(s, { t: 'continue' }, { t: 'continue' });
     expect(next.week).toBe(2);
     expect(next.quest.board).toHaveLength(3); // D-0991: three easy cards as built
