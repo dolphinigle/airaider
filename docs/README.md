@@ -25,10 +25,77 @@ Every piece of knowledge has exactly one home. If you are about to write somethi
 | Core page, idea pool: merc relationships and the memory ledger (D-1103 point 337; RimWorld the starting point) | [design/relationships.artifact.html](design/relationships.artifact.html), published at claude.ai/artifact/J9gJxHN4RFrJfSMwTcpdgK | idea pool | ideas dumped in, settled ones move up |
 | Core page, idea pool: factions, their reward specializations, special quests with weird mods, standing (D-1103 points 336, 337) | [design/factions.artifact.html](design/factions.artifact.html), published at claude.ai/artifact/QztaQRoBSBiGsmb7xiwtLk | idea pool | ideas dumped in, settled ones move up |
 | Core page: the world map, visuals and roleplay; biomes by the base spot, pins placed after it (D-1103 points 335, 337, 451) | [design/world-map.artifact.html](design/world-map.artifact.html), published at claude.ai/artifact/2hdnUXFu8h1xyTAo61fTp7; the grid mock [design/world-map-grid.artifact.html](design/world-map-grid.artifact.html), claude.ai/artifact/DmDqpAbLqcPKHxL3ninZsf | idea pool | ideas dumped in, settled ones move up |
-| Core page: memories and the chronicle, one record for reminiscing (D-1103 points 336-338, 464; FT-038) | [design/memories.artifact.html](design/memories.artifact.html), published at claude.ai/artifact/X3KLmcpimJLiysXriHD4d1 | goals proposed | ideas dumped in, settled ones move up |
+| Core page: memories and the chronicle, one record for reminiscing (D-1103 points 336-338, 464; FT-038) | [design/memories.artifact.html](design/memories.artifact.html), published at claude.ai/artifact/X3KLmcpimJLiysXriHD4d1 | designed | ideas dumped in, settled ones move up |
 | Core page, idea pool: the events redesign, designed last because events touch everything (D-1103 point 337; the built rules stay in design/events.md) | [design/events.artifact.html](design/events.artifact.html), published at claude.ai/artifact/KxhVDYd6LoNg5pK9AswFXZ | idea pool | ideas dumped in, settled ones move up |
 | Outside material (other games, research, sample texts we study) and agents' read-only reviews | [reference/](reference/README.md) | notes + sources | add freely |
 | Anything from v1–v4 (marked ARCHIVED, not v5 design) | [archive/](archive/README.md) (catalog by topic) | frozen | never edited; reuse an idea through a v5 decision with `sources:` |
+
+## Published pages (the artifact directory)
+
+Every live page, at claude.ai/artifact/&lt;id&gt;; the same list as one page with share ticks: [page-directory.artifact.html](page-directory.artifact.html), claude.ai/artifact/XK3BgjMJGndr3NXmQxG8XH. A page's source is in the repo, so an agent reads the file and needs no access to the page. Updated 2026-11-26. Superseded trial pages are left off; their experiment records keep the links.
+
+**Core design pages** (the spec for the build; source in `docs/design/`)
+
+| Page | Link | Source |
+|---|---|---|
+| Final Game Blueprint | [DG8pxWvjQD1NGC1St7ysiJ](https://claude.ai/artifact/DG8pxWvjQD1NGC1St7ysiJ) | design/final-game.artifact.html |
+| Factions and Standing | [QztaQRoBSBiGsmb7xiwtLk](https://claude.ai/artifact/QztaQRoBSBiGsmb7xiwtLk) | design/factions.artifact.html |
+| Merc Relationships | [J9gJxHN4RFrJfSMwTcpdgK](https://claude.ai/artifact/J9gJxHN4RFrJfSMwTcpdgK) | design/relationships.artifact.html |
+| World Map | [2hdnUXFu8h1xyTAo61fTp7](https://claude.ai/artifact/2hdnUXFu8h1xyTAo61fTp7) | design/world-map.artifact.html |
+| World Map Grid (mock) | [DmDqpAbLqcPKHxL3ninZsf](https://claude.ai/artifact/DmDqpAbLqcPKHxL3ninZsf) | design/world-map-grid.artifact.html |
+| Memories and Chronicle | [X3KLmcpimJLiysXriHD4d1](https://claude.ai/artifact/X3KLmcpimJLiysXriHD4d1) | design/memories.artifact.html |
+| Events Redesign | [KxhVDYd6LoNg5pK9AswFXZ](https://claude.ai/artifact/KxhVDYd6LoNg5pK9AswFXZ) | design/events.artifact.html |
+| Quest Play | [9vTR4x1u9P2BFGgMpFFnka](https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka) | design/quest-play.artifact.html |
+| Foe Archetypes | [WBVCxrsRuj9LB9Z81KsYk7](https://claude.ai/artifact/WBVCxrsRuj9LB9Z81KsYk7) | design/foe-archetypes.artifact.html |
+| Enemy Mods | [PwsoTFfzSgQnbsFKBcdMxG](https://claude.ai/artifact/PwsoTFfzSgQnbsFKBcdMxG) | design/enemy-mods.artifact.html |
+| Enemy Concepts | [BoHo26HZus33A5KR8j7aUK](https://claude.ai/artifact/BoHo26HZus33A5KR8j7aUK) | design/enemy-concepts.artifact.html |
+| Quest Rework | [R8vjg8Nqgz79xNqdFC8QYB](https://claude.ai/artifact/R8vjg8Nqgz79xNqdFC8QYB) | design/quest-rework.artifact.html |
+| Loot Catalogue | [VdGhCdUWc6PUMQniHyZ3b4](https://claude.ai/artifact/VdGhCdUWc6PUMQniHyZ3b4) | design/loot-catalogue.artifact.html |
+| Inventory System | [GEYcpE5DyhhJgc5nnpkxHd](https://claude.ai/artifact/GEYcpE5DyhhJgc5nnpkxHd) | design/inventory-system.artifact.html |
+| Prestige Ladder Rewards | [B6kPRT6k6rLGPeX2Roezpg](https://claude.ai/artifact/B6kPRT6k6rLGPeX2Roezpg) | design/prestige-ladder.artifact.html |
+| Unit Effects System | [TNVFvjzDNunAumXZtJTQWR](https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR) | design/unit-effects-system.artifact.html |
+| Unit Effects | [FaG48FXj9XuNG9ZTHj7ajj](https://claude.ai/artifact/FaG48FXj9XuNG9ZTHj7ajj) | design/unit-effects.artifact.html |
+| Particle System | [LihtHssQDyXZNB1XMSwJkL](https://claude.ai/artifact/LihtHssQDyXZNB1XMSwJkL) | design/particles.page.html |
+
+**Reference views and mocks**
+
+| Page | Link | Source |
+|---|---|---|
+| Airaider Production Chains | [Lvj5kjWmbtN85Yg2YMHoZq](https://claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq) | production-chains.html |
+| Prestige Research Mock | [Hfuo9RdbQRkyz3jCXAkiep](https://claude.ai/artifact/Hfuo9RdbQRkyz3jCXAkiep) | research-mock.html |
+| v5 Screen Map (UI mock) | [Go5S8KKqys9GzEgaSt8gAv](https://claude.ai/artifact/Go5S8KKqys9GzEgaSt8gAv) | ui-mock.html |
+| v5 acceptance digest | [PsMSRta6oMkZbay5sbBHrA](https://claude.ai/artifact/PsMSRta6oMkZbay5sbBHrA) | v5-digest.html |
+| Loot System | [VwrCiT7wv5emkjL8F9FFcV](https://claude.ai/artifact/VwrCiT7wv5emkjL8F9FFcV) | cited in design/loot-and-values-plan.md |
+| Quest Drop Table | [ACTBHRP4AhxsgKNZc2cZAQ](https://claude.ai/artifact/ACTBHRP4AhxsgKNZc2cZAQ) | cited in design/loot-and-values-plan.md |
+| Captive Orders | [94n5MndonVCKdoHvj5gVuj](https://claude.ai/artifact/94n5MndonVCKdoHvj5gVuj) | cited in design/captives.md |
+| Captive Request Difficulties | [LqCkHzB5wzvA6q7zmGk7NQ](https://claude.ai/artifact/LqCkHzB5wzvA6q7zmGk7NQ) | cited in design/captives.md |
+| Broker's Hall and Training Pit | [2Gct2VYCJ6nA3t2negopfJ](https://claude.ai/artifact/2Gct2VYCJ6nA3t2negopfJ) | cited in design/captives.md |
+
+**Presentation: mocks, labs and galleries** (source in the experiment named)
+
+| Page | Link | Experiment |
+|---|---|---|
+| Quest Presentation | [5tFEAZjrZxVT2zbYNTSH8M](https://claude.ai/artifact/5tFEAZjrZxVT2zbYNTSH8M) | E-0395 |
+| Quest Run Mock | [CVL9wYfSEs6jniZ5W3NH2E](https://claude.ai/artifact/CVL9wYfSEs6jniZ5W3NH2E) | E-0394 |
+| Quest Locations | [KDdizXRfpkNVwTi889waX1](https://claude.ai/artifact/KDdizXRfpkNVwTi889waX1) | E-0398 |
+| Quest Location Samples | [St2DH29J34cKsr4B2bmDkW](https://claude.ai/artifact/St2DH29J34cKsr4B2bmDkW) | E-0398 |
+| Quest Sound Board | [KgcwReQzBf3sMGNfrhKf6L](https://claude.ai/artifact/KgcwReQzBf3sMGNfrhKf6L) | E-0405 |
+| Battle VFX | [2GfFQAarbCSRSGRxsUZY1W](https://claude.ai/artifact/2GfFQAarbCSRSGRxsUZY1W) | E-0397 |
+| Effects Lab | [JuQ8YnQjRfjeUWfyP55KMV](https://claude.ai/artifact/JuQ8YnQjRfjeUWfyP55KMV) | E-0396 |
+| Sprite Effects Lab | [FNT6bBXKtDQQLYWU93E2VS](https://claude.ai/artifact/FNT6bBXKtDQQLYWU93E2VS) | E-0389 |
+| Unit Effects Trial | [7iJN9y8dsnLMtoyLLDE2gM](https://claude.ai/artifact/7iJN9y8dsnLMtoyLLDE2gM) | E-0399 |
+| World Map Painting Trial | [GTonsN5UCF53LcnhR72GKM](https://claude.ai/artifact/GTonsN5UCF53LcnhR72GKM) | E-0408 |
+
+**Art and voices** (source in the experiment named)
+
+| Page | Link | Experiment |
+|---|---|---|
+| Unit Art Roster | [5QZxedoXwV5zCT3rWi5xei](https://claude.ai/artifact/5QZxedoXwV5zCT3rWi5xei) | E-0208 (rebuilt by E-0359) |
+| Unit Art Set | [UfooRLWT5iWWEVJSZjwq2x](https://claude.ai/artifact/UfooRLWT5iWWEVJSZjwq2x) | E-0213 |
+| Thrall Art Full Set | [Kq6doEhhrHS3vjFy91qQRR](https://claude.ai/artifact/Kq6doEhhrHS3vjFy91qQRR) | E-0359 |
+| Merc Voices: Men | [Dh9q9KEx2F6v6XvniwhdSh](https://claude.ai/artifact/Dh9q9KEx2F6v6XvniwhdSh) | E-0365 |
+| Merc Voices: Women | [MSUGLiuBYUeMKnTyoEZqNb](https://claude.ai/artifact/MSUGLiuBYUeMKnTyoEZqNb) | E-0365 |
+| Thrall Voices | [T6dhscQLYUpuDwPeuuWpmh](https://claude.ai/artifact/T6dhscQLYUpuDwPeuuWpmh) | E-0365 |
 
 ## The flow
 
