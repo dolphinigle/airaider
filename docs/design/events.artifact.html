@@ -68,8 +68,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h1>Events</h1>
   <p class="lede">The week's happenings: good and bad conditions, raids at the gates, faction visits, relationship moments and the seasons. Events touch almost every system, so this page is designed last, after relationships, factions and the world map.</p>
   <div class="meta">
-    <span class="chip">Status <b>system settled (points 467-471); the event rows next</b></span>
-    <span class="chip">Records <b>FT-003, FT-013, FT-018, FT-023, FT-024, FT-041, FT-044 · D-1103 points 345-392, 434, 467-471</b></span>
+    <span class="chip">Status <b>system rekeyed: conditions and events (points 472, 473)</b></span>
+    <span class="chip">Records <b>FT-003, FT-013, FT-018, FT-023, FT-024, FT-041, FT-044 · D-1103 points 345-392, 434, 467-473</b></span>
     <span class="chip">Order <b>after Relationships, Factions, World Map</b></span>
   </div>
   <nav class="jump" aria-label="On this page"><a href="#decided">Decided</a><a href="#goals">Goals</a><a href="#games">Games</a><a href="#today">What exists</a><a href="#storyteller">RimWorld's storytellers</a><a href="#system">The system</a><a href="#notes">Every note answered</a><a href="#v5">In v5</a><a href="#questions">Last pieces</a><a href="#pool">Idea dump</a></nav>
@@ -102,7 +102,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <div class="card"><b>1. The world moves every week</b><span>Something happens out there that the company did not cause: a war, a blizzard in the north, a caravan, raiders eyeing a rich company. The week has a story before the player does anything.</span></div>
     <div class="card"><b>2. Choices, never chores</b><span>An event changes what the week's choices are worth: which quest, which building, what to stock. When it adds something to do, it is optional, and its stakes are printed on it.</span></div>
     <div class="card"><b>3. Seen coming</b><span>A forecast that always comes true, in the week's paper. Nothing worse than a mild condition lands unannounced, so the player can stock up, staff up or send the right squad. Every bad event shows its answer.</span></div>
-    <div class="card"><b>4. One system for everything that happens</b><span>A merc's heartbreak, a week of Bumper Harvest, a ten-week war, a faction's gift arriving, a raid at the gates: all are events, with the effects they apply and the things they give, shown the same way (point 468).</span></div>
+    <div class="card"><b>4. Two mechanisms, each one system</b><span>Everything in force is a condition: a merc's heartbreak, a week of Bumper Harvest, a ten-week war, winter, all in one list of buffs and debuffs. Everything that happens is an event, a faction's gift arriving included, and events spawn conditions (points 468, 472).</span></div>
     <div class="card"><b>5. Every system adds rows</b><span>Events are one data table. Factions, relationships, attention and scenarios each add their own rows; nothing needs its own event engine.</span></div>
     <div class="card"><b>6. Big things loud, small things quiet</b><span>A raid or a war gets the front page; two mercs becoming lovers is a line in the paper, never a popup. Every event has a class that sets how loudly it shows (point 468).</span></div>
     <div class="card"><b>7. The engine decides, the AI tells it</b><span>Every effect, target and number is the engine's. The AI writes a flavour line and a merc's comment, prepared ahead.</span></div>
@@ -169,46 +169,83 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 </section>
 
 <section id="system">
-  <h2>The system, proposed</h2>
-  <p><b>One engine.</b> <b>Effects</b> are everything temporary. <b>Events</b> are everything that happens or arrives, one table, faction gifts included. <b>The calendar</b> says when. <b>Classes</b> say how loudly each shows, and <b>the week's paper</b> shows them. Every kind of event in the notes is a row of the table, started by one of four sources.</p>
+  <h2>The system</h2>
+  <p><b>Two mechanisms, kept apart</b> (point 472). <b>Conditions</b> are the buffs and debuffs in force: one list the player can read. <b>Events</b> are things that happen on a week: they <i>spawn</i> conditions, put work on the board, hand things over and write memories. An event is over when its week is; the conditions it spawned run their own weeks. Events are not the only spawner: relationships, the seasons, raids and factions spawn conditions too.</p>
 
-  <h3>1. Effects: one list for everything temporary (FT-044)</h3>
-  <p>An effect is a timed change on one target. The game keeps one list of them. Moodlets, the week's conditions and a war's price on quests are all effects.</p>
+  <h3>1. Conditions: the buffs and debuffs in force (point 472)</h3>
+  <p>A condition is one timed change to one number of the game. In the engine it is the Final Game Blueprint's modifier (section 3.3: source, target, stat, op, value, duration) with weeks attached. The moodlets are the conditions on a unit's Morale; they keep that name.</p>
   <div class="scroll"><table>
-    <thead><tr><th>Field</th><th>What it holds</th><th>Examples</th></tr></thead>
+    <thead><tr><th>A condition</th><th>What it holds</th><th>Example: Shaft Collapse</th></tr></thead>
     <tbody>
-      <tr><td><b>target</b></td><td>A unit, a pair of units, a building, a need, the Market or Inn, quests (all, a region's, or a faction's), or the company.</td><td>Bera; the Farm; quests in the north</td></tr>
-      <tr><td><b>what</b></td><td>The number it moves: Morale, opinion, goods output, work, a need's drain, foes' strength, quest gold.</td><td>Morale; Farm output</td></tr>
-      <tr><td><b>size</b></td><td>Points for Morale and opinion; a percent or flat work for the base; a multiplier for quests.</td><td>−15 points; +50%</td></tr>
-      <tr><td><b>weeks</b></td><td>How long, or "while" a condition holds (a lover in the company).</td><td>12; 1; while</td></tr>
-      <tr><td><b>fade</b></td><td><i>Even</i>: shrinks week by week to 0 (moodlets, settled for relationships). <i>Flat</i>: full size, then gone (conditions).</td><td>even; flat</td></tr>
-      <tr><td><b>source</b></td><td>What made it: an event, an item, a relationship. Shown on the line.</td><td>"Heartbroken: Tomas left"</td></tr>
+      <tr><td><b>kind</b> (data)</td><td>Its definition row: name, buff or debuff, the stat it moves, the op (add a percent, multiply, add points, set), its fade, its icon.</td><td>"Shaft Collapse", debuff, <code>goods.output</code>, add %</td></tr>
+      <tr><td><b>target</b></td><td>What it applies to: the company, a building, a need, the Market, the Inn, the quests (all, a region's, a faction's), a unit, a pair of units.</td><td>the Mine</td></tr>
+      <tr><td><b>value</b></td><td>The size.</td><td>−50%</td></tr>
+      <tr><td><b>weeks</b></td><td>Weeks left, or <i>while</i> a test holds (while a lover is in the company).</td><td>1</td></tr>
+      <tr><td><b>fade</b></td><td><i>Flat</i>: full size, then gone. <i>Even</i>: shrinks week by week to 0 (moodlets).</td><td>flat</td></tr>
+      <tr><td><b>source</b></td><td>What spawned it, shown on its line.</td><td>the event Shaft Collapse</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Where each game system reads them: the stat keys</h3>
+  <p>Each number a condition can move is a named stat key, and each is read in one place in the engine. Today v5's events apply their effects through seven separate read functions; they become reads of the one list. A new kind of effect is a new stat key.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Stat key</th><th>Read by</th><th>Op</th><th>Examples</th></tr></thead>
+    <tbody>
+      <tr><td><code>goods.output</code> (a building; a goods tag such as food)</td><td>production (v5's <code>outputMult</code>)</td><td>add %</td><td>Shaft Collapse, Mine −50%; Bumper Harvest, Farm +50%; Winter, the gatherers' food −100%</td></tr>
+      <tr><td><code>need.drain</code></td><td>needs (<code>drainMult</code>)</td><td>multiply</td><td>Cold Snap, Clothing ×2</td></tr>
+      <tr><td><code>need.free</code></td><td>needs (<code>needFree</code>)</td><td>set</td><td>Feast Day, Food met free</td></tr>
+      <tr><td><code>market.stock</code>, <code>market.stall</code></td><td>the Market (<code>eventMarket</code>, <code>merchantStall</code>)</td><td>multiply, set</td><td>Washed-Out Road, stock ×½; Travelling Merchant</td></tr>
+      <tr><td><code>inn.tickets</code></td><td>the Inn (<code>quietRoad</code>)</td><td>add</td><td>Mercenary Caravan +1; Quiet Road −all</td></tr>
+      <tr><td><code>quest.foes</code>, <code>quest.foeCount</code>, <code>quest.startHp</code>, <code>quest.gold</code> (all quests, a biome region's, a faction's)</td><td>the quest card (<code>questStamp</code>, <code>startHpShare</code>)</td><td>add %, add, set</td><td>Blood Moon, foes +40% and +1; a blizzard in the north, those quests' foes +25%</td></tr>
+      <tr><td><code>board.factionDeals</code> (a faction)</td><td>the board's faction deals</td><td>add</td><td>a war between A and B, +0.5 of their quests a week</td></tr>
+      <tr><td><code>unit.morale</code></td><td>Morale (the moodlets)</td><td>add points</td><td>Heartbroken −15 for 12 weeks; Raided, everyone</td></tr>
+      <tr><td><code>pair.opinion</code></td><td>relationships</td><td>add points</td><td>an interaction, ±6 for 24 weeks</td></tr>
     </tbody>
   </table></div>
   <ul>
-    <li><b>Morale moodlets</b> keep the settled rule (point 444): points × 1% × the Morale the merc's level expects. They show in the merc's Morale list.</li>
-    <li><b>Stacking:</b> the same source on the same target refreshes, keeping the larger size and the longer time. Different sources add up.</li>
-    <li><b>Items act on effects</b> by tag: an effect can scale others ("Calming Draught: bad moodlets halved for 4 weeks"). The moodlet items the designer asked for (point 434) come later (point 469); timed base buff items are dropped (point 468).</li>
-
-    <li><b>Shown:</b> a unit's effects in its Morale list; the base's in one Conditions strip (buildings, needs, Market, quests), each with its weeks left.</li>
+    <li><b>Stacking:</b> the same kind on the same target refreshes (the larger value, the longer time). Different kinds on one stat combine: percents add, multipliers multiply, and nothing goes below zero.</li>
+    <li><b>Time:</b> weeks count down at the week's end; a <i>while</i> condition ends when its test fails. Morale moodlets keep the settled size rule (point 444).</li>
+    <li><b>The "why":</b> every number the player sees lists the conditions behind it (the Blueprint's rule), so "Mine 12 → 6" says "Shaft Collapse −50%".</li>
+    <li><b>The list the player sees:</b> a Conditions panel for the company, buffs and debuffs apart, each line its name, its effect in plain numbers, its source and its weeks left. Each unit's card lists its own (its moodlets in the Morale list). The board and the base show a slim strip of icons; the week's paper reads the same list for "This week".</li>
   </ul>
+  <h3>Who spawns conditions</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Spawner</th><th>Conditions</th></tr></thead>
+    <tbody>
+      <tr><td><b>Events</b></td><td>Each row lists what it spawns. Shaft Collapse spawns "Mine −50%, 1 week"; a war breaking out spawns "War between A and B: +0.5 of their quests a week, 10 weeks".</td></tr>
+      <tr><td><b>Relationships</b></td><td>The moodlets and opinion conditions (the Relationships page's table).</td></tr>
+      <tr><td><b>The calendar</b></td><td>Winter: the gatherers' food −100% for its 3 weeks.</td></tr>
+      <tr><td><b>Raids</b></td><td>A raid left or lost: "Raided" on everyone (point 470), with the gold taken.</td></tr>
+      <tr><td><b>Later</b></td><td>Items (the moodlet items, point 469), scenario rules, difficulty.</td></tr>
+    </tbody>
+  </table></div>
 
-  <h3>2. Events: one table, every system adds rows</h3>
-  <p>An event is one row. Adding an event is adding a row, as with the memory kinds; a scenario adds, removes or reweights rows (FT-017).</p>
+  <h3>2. Events: what happens, one table</h3>
+  <p>An event is one row; adding an event is adding a row, and a scenario adds, removes or reweights rows (FT-017). An event happens on one week. It has no duration of its own: what lasts is the conditions it spawns. Any system may post an event (a war's end, with its winner, is posted by the faction system when its condition runs out).</p>
   <div class="scroll"><table>
     <thead><tr><th>Field</th><th>What it holds</th></tr></thead>
     <tbody>
-      <tr><td><b>star</b></td><td>How big it is, on the one star scale the rest of the game uses (1★ to 5★, half stars between; point 469). It sets the memory's rarity. It does not set the class (point 470).</td></tr>
-      <tr><td><b>class</b></td><td>How loudly it shows: headline, news or notice (below). Set per row, apart from the star (point 470).</td></tr>
-      <tr><td><b>source</b></td><td>Who starts it: the director, the calendar, a milestone, or another system (below).</td></tr>
+      <tr><td><b>star</b></td><td>How big it is, on the one star scale (point 469). It sets the memory's rarity, not the class.</td></tr>
+      <tr><td><b>class</b></td><td>How loudly it shows: headline, news or notice (point 470).</td></tr>
+      <tr><td><b>source</b></td><td>Who posts it: the director, the calendar, a milestone, or another system.</td></tr>
       <tr><td><b>forecast</b></td><td>How many weeks ahead it is announced (0 for mild ones).</td></tr>
-      <tr><td><b>weeks</b></td><td>How long it runs: 1 for a condition, about 10 for a war.</td></tr>
-      <tr><td><b>faction, place, people</b></td><td>Who it belongs to ("no faction" before the Embassy), where (a LOCATION or a biome region of the world map), and which units it casts, by a fit rule.</td></tr>
-      <tr><td><b>effects</b></td><td>The effects it applies (above).</td></tr>
+      <tr><td><b>faction, place, people</b></td><td>Who it belongs to ("no faction" before the Embassy), where (a LOCATION or a biome region), and which units it casts, by a fit rule.</td></tr>
+      <tr><td><b>spawns</b></td><td>The conditions it starts: kind, target, value, weeks.</td></tr>
       <tr><td><b>deals</b></td><td>Work it puts on the board: special quests and requests, each with a deadline and an "if left" line.</td></tr>
-      <tr><td><b>gives</b></td><td>What it hands over: a recruit, an item, a blueprint, a faction's gift (a favour lane's reward, point 381). Gifts are events like any other (point 468).</td></tr>
-      <tr><td><b>memory</b></td><td>The memory entry it writes, with its kind; its rarity is the event's star (Memories page).</td></tr>
+      <tr><td><b>gives</b></td><td>What it hands over: a recruit, an item, a blueprint, a faction's gift (point 381).</td></tr>
+      <tr><td><b>memory</b></td><td>The memory entry it writes; its rarity is the star.</td></tr>
       <tr><td><b>text</b></td><td>A fixed title and fallback line; the AI's flavour line and a merc's comment, prepared ahead.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="scroll"><table>
+    <thead><tr><th>Event</th><th>spawns</th><th>deals</th><th>gives</th></tr></thead>
+    <tbody>
+      <tr><td>Shaft Collapse</td><td>Mine −50%, 1 week</td><td>none</td><td>none</td></tr>
+      <tr><td>Wandering Sellsword</td><td>none</td><td>none</td><td>a free recruit</td></tr>
+      <tr><td>Raiders sighted (forecast 2 weeks)</td><td>none</td><td>the raid, a special quest due in 2 weeks</td><td>none</td></tr>
+      <tr><td>War breaks out (forecast 3 weeks)</td><td>War between A and B, 10 weeks</td><td>none (the condition raises their deals)</td><td>none</td></tr>
+      <tr><td>A gift from the Elves</td><td>none</td><td>none</td><td>the lane's prize</td></tr>
+      <tr><td>Bera and Tomas marry</td><td>Got married on both (+20, 24 weeks); At the wedding on the rest (+3, 4 weeks)</td><td>none</td><td>none</td></tr>
     </tbody>
   </table></div>
 
@@ -239,8 +276,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <thead><tr><th>Section</th><th>What it holds</th></tr></thead>
     <tbody>
       <tr><td><b>Front page</b></td><td>The week's headline, with the AI's flavour line and one merc's comment on it (FT-018). With no headline, the biggest news item takes the front.</td></tr>
-      <tr><td><b>This week</b></td><td>What is in force: each condition and effect on the base and the quests, with its answer ("Your Farm is staffed by Bera; stock 40 Food").</td></tr>
-      <tr><td><b>Coming up</b></td><td>The forecast: every announced event of the coming weeks, with its week and its effects. Always comes true.</td></tr>
+      <tr><td><b>This week</b></td><td>What is in force: the company's conditions, buffs and debuffs, with their answers ("Your Farm is staffed by Bera; stock 40 Food").</td></tr>
+      <tr><td><b>Coming up</b></td><td>The forecast: every announced event of the coming weeks, with its week and the conditions it will spawn. Always comes true.</td></tr>
       <tr><td><b>Abroad</b></td><td>The factions: relation events starting, running and ending (with the winner, as flavour), lane gifts on their way. Shown before the Embassy too, as news.</td></tr>
       <tr><td><b>In the company</b></td><td>The notices: new friends and lovers, skill stars, arrivals and departures.</td></tr>
     </tbody>
@@ -279,8 +316,11 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
   <h3>Special quests: Enemy at the Gates (FT-024, FT-013)</h3>
   <ul>
-    <li>An event can put <b>one special quest</b> on the board: harder than the week's usual, marked, with a deadline and its stakes printed: "If left undone: the raiders take goods worth about 400 gold."</li>
-    <li><b>Left undone or lost,</b> its consequence fires the next week as a bad event. <b>Won,</b> it pays as usual and writes a memory.</li>
+    <li><b>Its own slot</b> (point 473): special quests sit in a separate special quest slot on the board, beside the ordinary quests, never taking one of theirs.</li>
+    <li><b>A deadline,</b> not the week's end: it stays on the board until its deadline, often a few weeks, sometimes only one. The deadline is on the card and on the calendar.</li>
+    <li><b>Harder</b> than the ordinary quests of the time, with <b>about the same rewards</b> as an ordinary quest otherwise (point 473). What it adds is the cost of leaving it.</li>
+    <li><b>A bad consequence if not done,</b> printed on the card: "If left undone: the raiders take gold, and the company is Raided."
+    <li><b>Left undone by its deadline, or lost,</b> the consequence lands. <b>Won,</b> it pays as usual and writes a memory.</li>
     <li><b>A raid's consequence</b> (point 470): <b>lost gold and a bad moodlet</b>. Left undone or lost, the raiders take gold (Claude's reading: about the raid's pay) and everyone in the company gets a "Raided" moodlet for some weeks. Never units or buildings.</li>
     <li>The reward side of FT-013 ("quests can reward events") stays an idea for later.</li>
   </ul>
@@ -341,7 +381,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <tr><td>Attention (point 345)</td><td>Raids on their own clock and ladder, announced 2 weeks ahead.</td></tr>
       <tr><td>Long-lasting world events (FT-041, point 346)</td><td>Relation events now; crises, feasts and leaders later. The price moves in the designer's example were dropped for trade events (point 391).</td></tr>
       <tr><td>Relation events' forecast, start rate, before the Embassy (point 392)</td><td>3 weeks ahead; about 15% a week while fewer than 2 run; news and no-faction work before the Embassy.</td></tr>
-      <tr><td>Moodlets: scaling, items, one system with buffs (FT-044, point 434)</td><td>Effects: the settled scaling, stacking by source, items by tag, one list with the conditions.</td></tr>
+      <tr><td>Moodlets: scaling, items, one system with buffs (FT-044, point 434)</td><td>Conditions: the settled scaling, stacking by kind, items later, one list with the conditions.</td></tr>
       <tr><td>Bad favour triggers events (point 357)</td><td>A faction in debt becomes the raider.</td></tr>
       <tr><td>D-0406's rules to revisit</td><td>The revised rules above.</td></tr>
       <tr><td>Open: storyteller pacing, pick a storyteller</td><td>v5 keeps one director, sized by level, not wealth. Picking a storyteller comes with scenarios and difficulty (final game).</td></tr>
@@ -357,7 +397,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <section id="v5">
   <h2>In v5, and later</h2>
   <ul>
-    <li><b>In v5:</b> event stars and classes (separate), the week's paper, the calendar (year numbers, the calendar view, the new-year review), the effects list (relationships need its moodlets), the director dealing a week ahead with the calendar, special quests with consequences, raids on the attention ladder, relation events with their forecast, lane rewards by event, regional quest conditions, Refugees, the weekly comment bubble, memory entries.</li>
+    <li><b>In v5:</b> event stars and classes (separate), the week's paper, the calendar (year numbers, the calendar view, the new-year review), the conditions list and its panel (relationships need its moodlets), the director dealing a week ahead with the calendar, special quests with consequences, raids on the attention ladder, relation events with their forecast, lane rewards by event, regional quest conditions, Refugees, the weekly comment bubble, memory entries.</li>
     <li><b>Later:</b> picking a storyteller, scenario dates (rent), crises, feasts and leaders, the peoples' demands, events shown on the map.</li>
   </ul>
 </section>
@@ -369,13 +409,15 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <li><b>One bad-week budget across sources: no</b> (point 471). The director keeps its own spacing for its own events; other systems run on their own clocks.</li>
     <li><b>Choices only through the board: yes</b> (point 471). An event never asks yes or no. Anything the player chooses is work on the board or an offer, with its stakes printed, and doing nothing is always an answer.</li>
   </ul>
-  <p class="note">The system is settled. Next: the event rows (the new ones, and v5's 85 given a star and a class), then their numbers on paper. The paper's layout is shaped in playtests.</p>
+  <p class="note">Rekeyed in point 472: conditions and events are two mechanisms (top of "The system"), for the designer's review. After it: the event rows (the new ones, and v5's 85 as events spawning conditions, each with a star and a class), then their numbers on paper.</p>
 </section>
 
 <section id="pool" class="pool">
   <h2>Idea dump</h2>
   <p class="note">New ideas land here first, dated, then move up once settled.</p>
   <ul>
+    <li><span class="d">2026-11-26</span>Point 473: special quests have their own slot, a deadline (sometimes one week), harder, about an ordinary quest's rewards, a printed consequence.</li>
+    <li><span class="d">2026-11-26</span>Point 472: the system rekeyed: conditions (the buff and debuff list, the Blueprint's modifiers with weeks, read by stat keys) and events (which spawn them) are two mechanisms.</li>
     <li><span class="d">2026-11-26</span>Point 471: no chains, no shared bad-week budget; choices only through the board. The system is settled.</li>
     <li><span class="d">2026-11-26</span>Point 470: star and class are separate (the random conditions pop up, faction gifts do not); an ignored or lost raid costs gold and a bad moodlet.</li>
     <li><span class="d">2026-11-26</span>Point 469: events have a star, which sets the class and the memory's rarity; moodlet items later; the calendar designed: year numbers, everything dated on it, the top bar, Coming up and a year view, a new-year review.</li>
