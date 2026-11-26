@@ -855,3 +855,10 @@ So:
 438. **Affairs off.** The designer, verbatim: "leave affairs off for now." So affairs stay out; they wait in the page's left-out list.
 
 439. **Opinion moodlets fade over 24 weeks; the interaction sizes halved.** On point 437, the designer, verbatim: "i dont get it, so interactions have "weights"? some +- 6 etc? what does the "6" means? - opinion moodlet good idea but i suggest 24 weeks." Claude's answer: the number is an interaction's size, the opinion points it leaves, +size if it rolls good on the chemistry odds and −size if bad. The pairing weight is separate and only picks which pairs the random pairings choose. Opinion moodlets fade over 24 weeks. To keep the same targets, Claude halved the sizes: a quest together 3 (any difficulty), a week on the same building 1, a random pairing 2. A pair on a quest every week with good chemistry settles near +36 (Good friend). The first friendship comes after about eight quests together.
+
+440. **Opinion's range: the sizes back up, neutral pairs drift warm.** On point 439, the designer, verbatim: "huh so reaching 100 is really hard, looks so small? esp. since it decays?" Claude's answer: yes. With the halved sizes and the 50% + 4% odds, an unrelated pair could not get past about +58 even meeting every way every week, and a chemistry-0 pair netted nothing. So, Claude's numbers:
+- **Sizes back up:** a quest together 6, a week on the same building 2, a random pairing 4.
+- **Odds:** 60% + 3% × chemistry (+10 is 90%, 0 is 60%, −10 is 30%).
+- **Where a weekly squad pair settles** (weekly gain × 12, held to ±100): +58 at chemistry +10 (+77 with a shared building, Best friend); +36 / +48 at +5; +14 / +19 at 0; −29 / −38 at −10 (Rival).
+- **100 is for couples and kin,** through their fixed parts (lovers +35, a sibling +20).
+- **The first friendship** comes after about five quests together.
