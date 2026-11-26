@@ -920,3 +920,5 @@ Below about Lv 7, every moodlet is 1 Morale, to tune later. The rule is in FT-04
 - **My love:** opinion ÷ 10, −10 to +10 (RimWorld's 1 mood per 10 opinion).
 - **The others:** fell in love +5 for 2 weeks; got married +15 for 4; at the wedding +3 for 1; dumped −12 for 6 and divorced −15 for 8; broke it off −3 for 2; a friend gone −5 for 4; heartbroken −15 for 8; family gone −8 for 6; kin in chains −5 while held; good riddance +3 for 2.
 - **In Morale:** 15 points are 7 at Lv 10, 13 at Lv 14, 20 at Lv 18 and 29 at Lv 21.
+
+446. **The relationship system stands for now.** The designer, verbatim: "ok sounds good for now. pls record and save then prepare for /compact". So the Relationships page (points 431-445) holds the goals and the system: chemistry → opinion → status, the pairing bias, statuses, romance to marriage and break-ups, the slight effects and the Morale moodlets (point 445's points, 1% of the level's Morale each). Next, after the compaction: how kin are made (the page's proposal is still open).
