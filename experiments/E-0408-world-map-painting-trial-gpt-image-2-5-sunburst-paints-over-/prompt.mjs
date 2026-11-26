@@ -65,8 +65,32 @@ function promptPlaces(j) {
     'The lines, circles and words are notes for you only. The finished painting shows only the land, the sea and the places: no words, letters, numbers, labels, lines, circles, borders, grid, compass rose, frame or legend.',
   ].join('\n');
 }
+// v6 (round 5, point 460): v5 on the round 4 input (plain looks), with the scale spelled out as a ladder from specks to cities.
+function promptLooks(j) {
+  const used = [...new Set(j.bio)];
+  return [
+    'Paint this planning sketch as a beautiful hand-painted fantasy world map for a video game: a whole continent, hundreds of miles across, seen from very high above at a slight angle. Soft painterly brushwork, rich natural colour. The painting fills the whole image, edge to edge.',
+    '',
+    'Keep the sketch: every coloured area becomes that kind of land, in the same place, shape and size. The colours mean:',
+    ...used.map(b => '- ' + LAND[b]),
+    '',
+    'Thin dark lines divide the land into places, and the tiny black words inside each place say what is there, for example "spider-infested forest", "frozen vampire ice palace" or "orc war camp". Paint each place as its words say, inside its own area and blended into the land around it, so the whole map reads as one natural landscape dotted with these places.',
+    '',
+    'The red circles are the great cities. Each city fills its circle and no more:',
+    ...j.homes.map(h => `- ${h.label}: ${h.size}, ${h.landmark}.`),
+    '',
+    'Scale, from smallest to largest. Keep it the same everywhere on the map:',
+    '- A single tree, house, rock or tent is a tiny speck, a few brushstrokes. Trees are never drawn large: forests, jungles and savanna are textures of countless tiny trees.',
+    '- Each place in an area (a ruin, a camp, a tower, a village, a temple) is a small cluster that covers about a third of its area, with open land around it.',
+    '- The great cities are the largest buildings on the map, each filling its red circle; a small camp or village circle stays small.',
+    '- Mountain ranges, forests, deserts and lakes are the largest features, spanning many areas.',
+    '',
+    'The lines, circles and words are notes for you only. The finished painting shows only the land, the sea and the places: no words, letters, numbers, labels, lines, circles, borders, grid, compass rose, frame or legend.',
+  ].join('\n');
+}
 export function prompt(j, v = 'v1') {
   if (v === 'v4') return promptLabelled(j);
+  if (v === 'v6') return promptLooks(j);
   if (v === 'v5') return promptPlaces(j);
   const used = [...new Set(j.bio)], big = v !== 'v1';
   return [

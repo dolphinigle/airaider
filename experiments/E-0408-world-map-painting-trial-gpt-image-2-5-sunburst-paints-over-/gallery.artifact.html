@@ -25,18 +25,27 @@ a { color: var(--accent); }
   <header>
     <div class="eyebrow">airaider · E-0408 · world map painting trial</div>
     <h1>World Map Painting Trial</h1>
-    <p>gpt-image-2.5-sunburst paints over the code layout of world #1 from the World Map Grid mock. Round 3, on top, names every place on the input and sizes each city. Round 2 asks for a vast scale with a word on every region, and round 1 is the first try. Eight paintings, $0.39 in all.</p>
+    <p>gpt-image-2.5-sunburst paints over the code layout of world #1 from the World Map Grid mock. Round 5, on top, paints the round 4 input: each place's plain look on its own land, with a scale ladder in the prompt. Below it are the input, round 3 (every place named, cities sized), round 2 (a word on every region) and round 1 (the first try). Ten paintings, $0.54 in all.</p>
   </header>
 
+  <section style="display:grid;gap:12px">
+    <h2>Round 5: the round 4 input painted, with a scale ladder</h2>
+    <p>The round 4 input below was painted at 3072 × 2048. The prompt now spells out the scale from smallest to largest. A tree, house or tent is a tiny speck, and trees are never drawn large. Each place is a small cluster covering about a third of its area, with open land around it. The great cities are the largest buildings, each filling its red circle. Mountain ranges, forests, deserts and lakes span many areas.</p>
+    <figure><img src="paint-4-high-v6-3072x2048.jpg" alt="Round 5 painting, high quality"><figcaption><b>High, $0.112.</b> The scale reads right: forests and jungle are canopies of tiny trees, places are small clusters spread over open land, and the city sizes differ (the orc camp in the south-west jungle edge is small, the castle capital in the west large). The volcano runs as a lava ridge through the central mountains.</figcaption></figure>
+    <figure><img src="crop-4-high.jpg" alt="Full-size crop of the south-west, high"><figcaption>South-west at full size: the modest orc camp, jungle temples and towers, ruins and buttes on the hills, waterfalls, and the harbour town's edge. Weak point: the looks often became generic towers and temples. The webs of "web-covered hive temple" and the insect mounds did not show here.</figcaption></figure>
+    <figure><img src="paint-4-medium-v6-3072x2048.jpg" alt="Round 5 painting, medium quality"><figcaption><b>Medium, $0.040.</b> The same scale, with more places drawn and busier land. The orc camp is a little larger than in high.</figcaption></figure>
+    <figure><img src="overlay-4-high.jpg" alt="High painting with the layout's borders"><figcaption>Fit (white: the layout's biome borders, red rings: the city spots). Looser than round 1. Most borders are within 1 to 2 cells and the cities are within about a cell, but the volcano spreads further than its area and the north-west coast moved.</figcaption></figure>
+  </section>
+
   <section style="display:grid;gap:12px;border:2px solid var(--accent);background:var(--surface);border-radius:4px;padding:16px 18px">
-    <h2>Round 4 input: plain looks on the right land (not painted yet)</h2>
+    <h2>Round 4 input: plain looks on the right land</h2>
     <p>The fix below was run. One Sonnet pass gave each of the 230 LOCATIONs its biome and a plain map look, now stored in <code>locations.json</code> as <code>biome</code> and <code>mapLook</code>. The World Map Grid mock now builds its map from that data: each biome gets land in proportion to the places it holds and exactly that many territories, and places of one enemy type are dealt next to each other. On 30 generated worlds every place lands on its own biome. This input is the mock's world #1, so it matches the mock cell for cell.</p>
     <figure><img src="layout-4.jpg" alt="Round 4 input: every territory with its plain look"><figcaption>The whole input (3072 × 2048; open it full size to read the looks).</figcaption></figure>
     <div class="pair">
       <figure><img src="input-4-crop.jpg" alt="Full-size crop of the round 4 input, south-west"><figcaption>South-west at full size. The jungle holds "web-covered hive temple", "giant insect hive mound" and "overgrown thorn-choked jungle". The insect places sit together ("insect hive beach", "webbed fort with anthills", "termite-mound ruined city"), and so do the orc ones. The volcano has "demon forge lava chasm".</figcaption></figure>
       <figure><img src="input-4-crop-ne.jpg" alt="Full-size crop of the round 4 input, north-east"><figcaption>North-east at full size.</figcaption></figure>
     </div>
-    <p class="note">Some looks run to 5 words and wrap to 3 or 4 lines in a cell, and a few long words are clipped at the cell edge. Shall I paint this input next?</p>
+    <p class="note">Some looks run to 5 words and wrap to 3 or 4 lines in a cell, and a few long words are clipped at the cell edge. Painted in round 5, above.</p>
   </section>
 
   <section style="display:grid;gap:12px;border:1px solid var(--line);background:var(--surface);border-radius:4px;padding:16px 18px">

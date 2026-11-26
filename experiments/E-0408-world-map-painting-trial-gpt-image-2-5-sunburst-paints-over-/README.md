@@ -76,10 +76,20 @@ The designer found the round 3 input weak (point 458: names differing from the m
 - `layout-labels.mjs` no longer regroups (the mock does), and `draw3.py` writes each territory's plain look. `layout-4.png` is the mock's world #1: in the south-west the jungle holds "web-covered hive temple" and "giant insect hive mound", insect places sit together, and the volcano has "demon forge lava chasm". Some looks wrap to 3 or 4 lines, and a few long words are clipped at the cell edge.
 - Not painted yet: the input is shown to the designer first (gallery v5).
 
+## Round 5: the round 4 input painted (D-1103 point 460)
+
+The designer: "ok go ahead and try. do tell in prompt to make the saling good."
+
+- `prompt.mjs` v6: the round 4 input's marks explained (plain looks as the tiny words), and the scale as a ladder from smallest to largest. A tree, house or tent is a speck and trees are never drawn large. Each place is a small cluster covering about a third of its area. The cities are the largest buildings, each filling its circle. Ranges, forests, deserts and lakes span many areas.
+- `SIZE=3072x2048 node paint.mjs 4 medium|high v6`. Cost: high $0.112, medium $0.040; all rounds $0.54.
+- **Scale reads right** in high: forests and jungle are canopies of tiny trees, places are small clusters on open land, the orc camp is small and the castle capital large. Medium draws more places, its land is busier, and its orc camp is a little larger.
+- **Looks:** many places came out as generic towers, temples and ruins. At full size in the south-west, the webs of "web-covered hive temple" and the insect mounds do not show.
+- **Fit (`overlay-4-high.jpg`):** looser than round 1. Most borders are within 1 to 2 cells and the cities within about a cell, but the volcano spreads beyond its area and the north-west coast moved.
+
 ## Verdict
 
 The layout-guided painting works: one call per map, about $0.03-0.06, best at 3072 × 2048 for scale, keeps the layout well enough for the Haiku read to correct the drift, and paints the special places where they are marked. The art style is a generic painterly fantasy atlas; the designer judges whether it fits the game's look (the mercs' style strip, E-0393, could be added as a second input).
 
 ## Next
 
-Painting the round 4 input, once the designer has seen it. Then the Haiku read (step 4) on one painting, to see how many cells drift.
+The designer's look at round 5. Open: whether the places' themes need to show more (they came out generic), and the looser fit. Then the Haiku read (step 4) on one painting, to see how many cells drift.
