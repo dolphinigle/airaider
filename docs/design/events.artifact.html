@@ -258,7 +258,7 @@ tr.cut td:last-child { text-decoration: none; }
   </ul>
   <h3>People (FT-018)</h3>
   <ul>
-    <li><b>Merc moments:</b> events that cast mercs by a relationship, a trait, their origin faction or their kin. They give moodlets and write memories. Rare.</li>
+    <li><b>Merc moments:</b> a pair's moment is the relationship interaction itself, one event that moves opinion only, its line written by the AI from the mercs' data and the place; one a week reaches the paper. Solo moments (a letter from home, homesickness, worry for an origin faction at war) give ±3 Morale, about one every 3 weeks (point 492).</li>
     <li><b>Comments:</b> the paper's front page carries one merc's comment on the week's headline.</li>
   </ul>
   <h3>Regional conditions (the World Map)</h3>
@@ -389,6 +389,7 @@ tr.cut td:last-child { text-decoration: none; }
   <ul>
     <li><span class="d">2026-11-26</span>Point 480: company mood kept; personal quests after 1.0 (FT-045); the other category ideas cut. Next: flesh out each category, one by one.</li>
     <li><span class="d">2026-11-26</span>Point 479: Market Day cut; Great events postponed; Captives and thralls with the escape attempt only; category ideas listed in the Event list tab.</li>
+    <li><span class="d">2026-11-26</span>Point 492: merc moments: a pair's moment is the relationship interaction, one AI-written event (opinion only); brawls and drinking cut into it; five solo moments kept.</li>
     <li><span class="d">2026-11-26</span>Point 491: relationships done: only status changes post, each naming its cause; steps down silent; the wedding the one headline, forecast by the engagement; new: Drifted apart, Buried the hatchet, A couple in trouble, Kin in chains.</li>
     <li><span class="d">2026-11-26</span>Point 490: factions done (In debt and Debt settled at −10); relationships next.</li>
     <li><span class="d">2026-11-26</span>Point 489: during a conflict a side's quest gives 30% free favour and costs the other side 20%; during an alliance each ally gets 10%.</li>
@@ -414,7 +415,7 @@ tr.cut td:last-child { text-decoration: none; }
 
 </div>
 <div class="tabpane" id="list" role="tabpanel" hidden>
-<p class="lede">Every event in the game, by who posts it: 177 events, 95 of them new. Each has a class (how loudly it shows), a star (how big; its memory's rarity), a forecast (a rumour, for bad events), and what it does. The director's groups, the calendar and the milestones are reviewed (point 478); the rest is to go through one category at a time.</p>
+<p class="lede">Every event in the game, by who posts it: 178 events, 96 of them new. Each has a class (how loudly it shows), a star (how big; its memory's rarity), a forecast (a rumour, for bad events), and what it does. The director's groups, the calendar and the milestones are reviewed (point 478); the rest is to go through one category at a time.</p>
 <section>
 <h2>The director: production <span class="n">84</span> <span class="tag new">reviewed</span></h2>
 <p class="note">Only for buildings that are built (point 478). Seven a building: −10%, −50%, −100% and the 4-week −100% catastrophe; +10%, +50%, +100%. The higher the star, the later it can come and the more of them are bad: the late game is mostly scary, with an occasional good one (RimWorld&#x27;s way).</p>
@@ -667,15 +668,17 @@ tr.cut td:last-child { text-decoration: none; }
 </tbody></table></div>
 </section>
 <section>
-<h2>Merc moments <span class="n">5</span> <span class="tag">later</span></h2>
-<p class="note">To go through later (point 478).</p>
+<h2>Merc moments <span class="n">6</span> <span class="tag new">reviewed</span></h2>
+<p class="note">Pair moments are the relationship interactions, one event that moves opinion only; the AI writes the shown ones from the mercs&#x27; data (examples, traits) and the place. Solo moments: 1 in 3 a week, a merc not again within 6 weeks, ±3 Morale (point 492).</p>
 <div class="scroll"><table>
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
-<tr><td><b>Rivals&#x27; Brawl</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>2★</td><td>none</td><td>two rivals: gives both &quot;Bruised&quot; (−3, 2 weeks)</td></tr>
-<tr><td><b>Drinking Contest</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>2★</td><td>none</td><td>two friends: gives both &quot;Good Night&quot; (+3, 2 weeks)</td></tr>
+<tr><td><b>An interaction</b> <span class="tag new">new</span></td><td><span class="c notice">notice</span></td><td>1★</td><td>none</td><td>the relationship interaction itself (±6 opinion, rolled on chemistry; no Morale): the one that tips a status is named in its notice, and one a week is the paper&#x27;s moment of the week; the AI writes its line from the two mercs&#x27; data and the place</td></tr>
 <tr><td><b>Letter from Home</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>1½★</td><td>none</td><td>a merc with off-screen kin: gives &quot;Letter from Home&quot; (+3, 3 weeks)</td></tr>
+<tr><td><b>Bad News from Home</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>1½★</td><td>none</td><td>a merc with off-screen kin: gives &quot;Bad News&quot; (−3, 3 weeks)</td></tr>
+<tr><td><b>Homesick</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>1½★</td><td>none</td><td>the only one of their race, 12 weeks or more in the company: gives &quot;Homesick&quot; (−3, 3 weeks)</td></tr>
 <tr><td><b>An Old Comrade</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>2★</td><td>none</td><td>a merc&#x27;s origin faction sends word: gives &quot;News from Home&quot; (+3, 3 weeks)</td></tr>
-<tr><td><b>Homesick</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>1½★</td><td>none</td><td>a merc long away from their people: gives &quot;Homesick&quot; (−3, 3 weeks)</td></tr>
+<tr><td><b>Worried for Home</b> <span class="tag new">new</span></td><td><span class="c news">news</span></td><td>2★</td><td>none</td><td>a merc whose origin faction enters a conflict: gives &quot;Worried&quot; (−3, while the conflict runs)</td></tr>
+<tr class=cut><td><b>Rivals&#x27; Brawl, Drinking Contest</b> <span class="tag cut">cut</span></td><td>—</td><td>—</td><td>—</td><td>cut (point 492): they are interactions, one event written by the AI</td></tr>
 </tbody></table></div>
 </section>
 <section>

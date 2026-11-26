@@ -106,12 +106,14 @@ r = [('Became friends / good friends / best friends', O, '2★ / 2½★ / 3★',
      ('Kin found', O, '2★', 'none', 'a new hire is kin of a merc', ''),
      ('Kin in chains', N, '3★', 'none', 'a new captive is kin of a merc: gives that merc Kin in chains (−5, while held)', 'new')]
 G.append(('rel', 'Relationships', 'Only status changes post an event, each naming the interaction that tipped it; a step down within a tie is silent; only the wedding pops up (point 491). About one notice every 2-3 weeks.', r, 'reviewed'))
-r = [("Rivals' Brawl", N, '2★', 'none', 'two rivals: gives both "Bruised" (−3, 2 weeks)', 'new'),
-     ('Drinking Contest', N, '2★', 'none', 'two friends: gives both "Good Night" (+3, 2 weeks)', 'new'),
+r = [('An interaction', O, '1★', 'none', 'the relationship interaction itself (±6 opinion, rolled on chemistry; no Morale): the one that tips a status is named in its notice, and one a week is the paper\'s moment of the week; the AI writes its line from the two mercs\' data and the place', 'new'),
      ('Letter from Home', N, '1½★', 'none', 'a merc with off-screen kin: gives "Letter from Home" (+3, 3 weeks)', 'new'),
+     ('Bad News from Home', N, '1½★', 'none', 'a merc with off-screen kin: gives "Bad News" (−3, 3 weeks)', 'new'),
+     ('Homesick', N, '1½★', 'none', 'the only one of their race, 12 weeks or more in the company: gives "Homesick" (−3, 3 weeks)', 'new'),
      ('An Old Comrade', N, '2★', 'none', 'a merc\'s origin faction sends word: gives "News from Home" (+3, 3 weeks)', 'new'),
-     ('Homesick', N, '1½★', 'none', 'a merc long away from their people: gives "Homesick" (−3, 3 weeks)', 'new')]
-G.append(('moments', 'Merc moments', 'To go through later (point 478).', r, 'later'))
+     ('Worried for Home', N, '2★', 'none', 'a merc whose origin faction enters a conflict: gives "Worried" (−3, while the conflict runs)', 'new'),
+     ("Rivals' Brawl, Drinking Contest", '—', '—', '—', 'cut (point 492): they are interactions, one event written by the AI', 'cut')]
+G.append(('moments', 'Merc moments', 'Pair moments are the relationship interactions, one event that moves opinion only; the AI writes the shown ones from the mercs\' data (examples, traits) and the place. Solo moments: 1 in 3 a week, a merc not again within 6 weeks, ±3 Morale (point 492).', r, 'reviewed'))
 r = [('Joined the company', O, 'the recruit\'s star', 'none', 'none', ''), ('A captive taken', O, 'the captive\'s star', 'none', 'none', ''),
      ('Became a thrall', O, 'the unit\'s star', 'none', 'none', ''), ("A skill's new star", O, 'the star\'s', 'none', 'none', ''),
      ('Left, sold, freed or died', O, 'the unit\'s star', 'none', 'gives A friend is gone, Heartbroken or Family is gone to those tied; Good riddance to rivals', '')]
