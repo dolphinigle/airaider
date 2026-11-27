@@ -378,7 +378,7 @@ export const P = {
     // when the merc got none of their goods (a ration drawn counts as met, D-0451). Medicine is not listed (no penalty).
     unmetPenalty: { Food: 3.79, Drink: 3.79, Hygiene: 1.9, Clothing: 1.9 } as Record<string, number>, // balance-numbers.md "misc": UNMET_ITEMS of a tier-1 item's Morale (D-0546); was { Food: 4.05, Drink: 4.05, Hygiene: 2.02, Clothing: 2.02 }
     cellRelicPerPoint: 1.24, // balance-numbers.md "misc": 5% of Lv 16's Terror for its 3★ anchor relic, a thrall's cell (D-1062); was 1.22
-    roomRelicPerPoint: 1.59, // balance-numbers.md "misc": 5% of Lv 16's Morale for its 3★ anchor relic; was 1.55
+    roomRelicPerPoint: 1.56, // balance-numbers.md "misc": 5% of Lv 16's Morale for its 3★ anchor relic; was 1.59
     // balance.md: Morale needed to reach level L (index L). Every need through T1/2/3/4 ≈ Lv 9/14/18/20 (D-0300). Terror uses it too.
     // E-0039 r3: Lv 10–13 smoothed (12/18/25/34 → 8/14/21/31): the first tier-2 items now lift a level, where 5 → 12 was a
     // cliff the top fighter sat at for weeks (playtest 2); the anchors (Lv 9 / 14 / 18 / 20, D-0300) stay
@@ -394,7 +394,7 @@ export const P = {
     // E-0368 x3: the 1.36x-a-level curve left Lv 10-15 too cheap (Morale 31 / 87 at weeks 60 / 120 for a mean Lv 8 / 11): the middle
     // rises toward main's and past it, the top keeps 220 (the Lv 19 -> 20 step, 60, is 120x the Lv 4 -> 5 one and 9x the Lv 9 -> 10 one)
     // E-0368 x5: at the gate 21-24% and Morale-walled 9% (windows 25-40%, 10-40%): Lv 10-17 up about 15%
-    forLevel: [0, 0, 1, 5, 9, 13, 17, 22, 30, 38, 46, 55, 64, 73, 84, 95, 107, 119, 136, 154, 172, 191], // balance-numbers.md "morale": the Morale to reach L = the greatest convex minorant of 10 x what a merc on the row below gets on the walkthrough (Lv 1 at 0), floored, its steps never shrinking (D-1057)
+    forLevel: [0, 0, 0, 4, 8, 12, 16, 21, 29, 37, 45, 54, 63, 72, 83, 94, 105, 117, 134, 152, 170, 189], // balance-numbers.md "morale": the Morale to reach L = the greatest convex minorant of 10 x what a merc on the row below gets on the walkthrough less one everyday moodlet's Morale at its level (at most 2: the leeway, D-1103 point 504; D-1132) (Lv 1 at 0), floored, its steps never shrinking (D-1057); was [0, 0, 1, 5, 9, 13, 17, 22, 30, 38, 46, 55, 64, 73, 84, 95, 107, 119, 136, 154, 172, 191]
     traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } as Record<string, number>, // balance-numbers.md "misc": the traits' old Morale points (D-0298); a point is morale.traitShare of the Morale to reach the merc's next level (D-1054)
     pointsPerWp: 10, // balance-numbers.md "morale": Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served
     levelWp: [0.379, 1.239, 2.664, 5.513], // balance-numbers.md "morale": an item's whole draw at spending level t (D-1048): X1 = the T1 middle row's Morale goods a merc / the basic needs drawn there (4, D-1053); X_t = X1 x P(mid_t) / P(mid_1); was [0.405, 1.323, 2.844, 5.885]
@@ -1205,17 +1205,17 @@ innRows: [
     // D-1103 point 375 (the ladder) and the page's table (total decay in favour a week, points 370-382); point 425: from 10, 1 a week,
     // never below 10. A fixed amount of the reached step, never a share (point 377); below 0 none (debt, point 380)
     ladder: [10, 20, 40, 80, 160, 320, 640, 1000] as number[],
-    decay: [1, 0.8, 15.8, 16.5, 27, 28.1, 49.9, 52] as number[], // balance-numbers.md "factions": a step's decay in favour a week = (one Embassy worker's WP at its value step's row, at the row's Effectiveness less the toggles' share + 0.1 of one at its free step's row) / favourWp; at 10 the designer's 1 (D-1103 points 366, 370, 379, 382, 425; D-1128); was [1, 0.8, 18.8, 19.8, 39.2, 41.1, 80.7, 84.7]
+    decay: [1, 0.8, 18.8, 19.8, 39.2, 41.1, 80.7, 84.7] as number[], // balance-numbers.md "factions": a step's decay in favour a week = (one Embassy worker's WP at its value step's row, the row's Merc WP (its toggles in) + 0.1 of one at its free step's row) / favourWp; at 10 the designer's 1 (D-1103 points 366, 370, 379, 382, 425, 500; D-1132); was [1, 0.8, 15.8, 16.5, 27, 28.1, 49.9, 52]
     floor: 10,               // D-1103 point 375: decay never takes favour below 10
     questsAt: 10,            // D-1103 point 375: at 10 the faction's quests open (part 2 reads it)
     // D-1103 points 375, 381-382, 427: the value lane (40 / 160 / 640, T2 / T3 / T4): its meter fills by the step's WP a week toward one
-    // loot pull worth `weeks` of it (60 / 102 / 189 WP), at the difficulty's odds and gold chance; Lv the tier's jump row (the pull's goods and Unknowns).
-    // D-1128 (balance.md R106): wp = one Embassy worker's WP at the row, base x (1 + the row's Effectiveness less the toggles' share: the
-    // Embassy has none); was the row's Merc WP 9 / 18.7 / 38.5, which one worker could not reach (83 / 68 / 61%)
+    // loot pull worth `weeks` of it (72 / 150 / 308 WP), at the difficulty's odds and gold chance; Lv the tier's jump row (the pull's goods and Unknowns).
+    // D-1132 (balance.md R106; D-1103 point 500): wp = one Embassy worker's WP at the row, the row's Merc WP (the Embassy has a toggle a tier
+    // like every production building, so it runs the full row); D-1128's toggle-less 7.5 / 12.75 / 23.65 undone
     value: [
-      { step: 40, wp: 7.5, difficulty: 'medium', level: 11 },
-      { step: 160, wp: 12.75, difficulty: 'hard', level: 16 },
-      { step: 640, wp: 23.65, difficulty: 'nightmare', level: 21 },
+      { step: 40, wp: 9, difficulty: 'medium', level: 11 },
+      { step: 160, wp: 18.7, difficulty: 'hard', level: 16 },
+      { step: 640, wp: 38.5, difficulty: 'nightmare', level: 21 },
     ] as { step: number; wp: number; difficulty: string; level: number }[],
     valueWeeks: 8,           // D-1103 point 382: a value reward is 8 weeks of its step's WP
     // D-1103 points 383, 429-430: the free lane (20 / 80 / 320 / 1000) counts weeks: a unit of the faction's race at the step's usual star,

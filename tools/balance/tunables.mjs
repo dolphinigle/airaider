@@ -60,6 +60,9 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // D-1102 point 10 (the designer: "seems like some traits are too OP, specifically the ones that increre or drop morale by 20%??? thats huge?????"
   // / "yes halve trait morale."): 0.1 -> 0.05, so +-1 / +-2 old points are +-5% / +-10% of the next level's Morale
   TRAIT_SHARE: 0.05,
+  // D-1132 (D-1103 point 504, the designer: "if neede you can give 1-2 morale leeways to the leveling requirements"): a level asks the
+  // walkthrough's merc's Morale less one everyday moodlet's (Beside a rival, the engine's pointsMorale), at most this (derive.mjs, R34)
+  LEEWAY_MAX: 2,
   OLD_MORALE_POINTS: { traits: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 }, blessed: 1 },                                         // the display scale: 1 WP = 10 Morale = 10 Terror = 10 Prestige = 10 gold
   // RATION_WP (a token 0.025 WP) was a tunable: deleted, D-1045. The designer: "ration use is incredibly low? i thought the balancer says
   // we do soemthing like: 1.0 WP spent on consumption for merc, dividied by T1 needs shouldnt it be 0.2 per goods?" A tier-1 item (and the

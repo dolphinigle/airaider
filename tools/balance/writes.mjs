@@ -50,7 +50,7 @@ export function writes(D, C) {
     { path: 'morale.unmetPenalty', value: D.morale.unmet, cite: `${doc('misc')}: UNMET_ITEMS of a tier-1 item's Morale (D-0546)` },
     { path: 'morale.roomRelicPerPoint', value: D.morale.roomRelicPerPoint, cite: `${doc('misc')}: ${Math.round(T.ROOM_RELIC_SHARE * 100)}% of Lv 16's Morale for its ${T.RELIC_ANCHORS[16].star}★ anchor relic` },
     { path: 'morale.cellRelicPerPoint', value: D.thralls.cellRelicPerPoint, cite: `${doc('misc')}: ${Math.round(T.ROOM_RELIC_SHARE * 100)}% of Lv 16's Terror for its ${T.RELIC_ANCHORS[16].star}★ anchor relic, a thrall's cell (D-1062)` },
-    { path: 'morale.forLevel', value: D.morale.forLevel, cite: `${doc('morale')}: the Morale to reach L = the greatest convex minorant of 10 x what a merc on the row below gets on the walkthrough (Lv 1 at 0), floored, its steps never shrinking (D-1057)` },
+    { path: 'morale.forLevel', value: D.morale.forLevel, cite: `${doc('morale')}: the Morale to reach L = the greatest convex minorant of 10 x what a merc on the row below gets on the walkthrough less one everyday moodlet's Morale at its level (at most ${T.LEEWAY_MAX}: the leeway, D-1103 point 504; D-1132) (Lv 1 at 0), floored, its steps never shrinking (D-1057)` },
     // the old points are tunables (T.OLD_MORALE_POINTS): rescaling the values in params (written at an earlier scale) froze them at x5 once forLevel moved
     { path: 'morale.traitMorale', value: T.OLD_MORALE_POINTS.traits, cite: `${doc('misc')}: the traits' old Morale points (D-0298); a point is morale.traitShare of the Morale to reach the merc's next level (D-1054)` },
     { path: 'morale.traitShare', value: T.TRAIT_SHARE, cite: `${doc('misc')}: TRAIT_SHARE, an old point's share of the next level's Morale: D-0298's points on a level step of about 10 (D-1054)` },
@@ -107,9 +107,9 @@ export function writes(D, C) {
     { path: 'quest.worldClampDown', value: 0, cite: `${doc('quests')}: the budget is read at the squad's level, never under it` },
     { path: 'contracts.surplusWp', value: D.surplusWp, cite: `${doc('office')}: S an offer by the board's level: SIDE_PEG x the weekly quest's whole surplus over its 1x part / the tier's offers (D-1058)`, from: A },
     { path: 'contracts.effTarget', value: D.effTarget, cite: `${doc('key-table')}: the Effectiveness row`, from: A },
-    // ---- factions (D-1128, balance.md R106: one Embassy worker holds a step, at the Embassy's own Effectiveness, which has no toggles)
-    { path: 'factions.decay', value: D.factions.decay, cite: `${doc('factions')}: a step's decay in favour a week = (one Embassy worker's WP at its value step's row, at the row's Effectiveness less the toggles' share + ${D.factions.free0} of one at its free step's row) / favourWp; at 10 the designer's 1 (D-1103 points 366, 370, 379, 382, 425; D-1128)` },
-    { path: 'factions.value', value: D.factions.value, perLine: 1, cite: `${doc('factions')}: a value step's WP a week = one Embassy worker's WP at its jump row (D-1103 points 366, 370; D-1128)` },
+    // ---- factions (D-1132, balance.md R106: one Embassy worker holds a step on the full row, the Embassy's toggles in)
+    { path: 'factions.decay', value: D.factions.decay, cite: `${doc('factions')}: a step's decay in favour a week = (one Embassy worker's WP at its value step's row, the row's Merc WP (its toggles in) + ${D.factions.free0} of one at its free step's row) / favourWp; at 10 the designer's 1 (D-1103 points 366, 370, 379, 382, 425, 500; D-1132)` },
+    { path: 'factions.value', value: D.factions.value, perLine: 1, cite: `${doc('factions')}: a value step's WP a week = one Embassy worker's WP at its jump row, the row's Merc WP (D-1103 points 366, 370, 500; D-1132)` },
     // ---- events (D-1129, balance.md R110, R112, R113, R117): the director's star scheme, the escape's and the debtors' paces, Dread Fog's pay
     ...['outputHuge', 'outputDisaster'].map(k => ({ path: `events.weights.bad.${k}`, value: D.events.scheme.bad[k], cite: `${doc('events')}: R110` })),
     ...['outputHuge', 'freeTicketRare', 'freeTicketTop'].map(k => ({ path: `events.weights.good.${k}`, value: D.events.scheme.good[k], cite: `${doc('events')}: R110` })),

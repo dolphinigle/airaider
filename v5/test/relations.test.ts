@@ -216,7 +216,7 @@ describe('D-1123 the Morale moodlets', () => {
   it('a point is 1% of the Morale the level needs, rounded, at least 1; the page table by level', () => {
     const f = P.morale.forLevel;
     expect([7, 10, 14, 18, 21].map(L => [f[L], ...[2, 5, 10, 15].map(p => pointsMorale(p, L))])).toEqual([
-      [22, 1, 1, 2, 3], [46, 1, 2, 5, 7], [84, 2, 4, 8, 13], [136, 3, 7, 14, 20], [191, 4, 10, 19, 29],
+      [21, 1, 1, 2, 3], [45, 1, 2, 5, 7], [83, 2, 4, 8, 12], [134, 3, 7, 13, 20], [189, 4, 9, 19, 28], // D-1132: the thresholds less the leeway (balance.md R34)
     ]);
     expect([pointsMorale(-2, 3), pointsMorale(-15, 1), pointsMorale(0, 10)]).toEqual([-1, -1, 0]);
   });
@@ -276,21 +276,27 @@ describe('D-1123 a seeded game: the week step', () => {
     // week 10, the 3★ shapes from 20, the 4½★ from 35; the escape's weight, a debtor's chance, a quest danger's foes on HP only): seed 2's
     // director draws differently from week 3 (no Refugees before week 10), so its company and its ties differ: a rivalry, Quin Crane and Daphne Doukas.
     // D-1131 (the director's calm removed, the Windfall Cart at the row's Merc WP): from its first changed draw the late weeks differ: the
-    // rivals bury the hatchet at week 27, a friendship with Cecily Doukas at week 30 (posted that week)
+    // rivals bury the hatchet at week 27, a friendship with Cecily Doukas at week 30 (posted that week).
+    // D-1132 (the Morale thresholds less one everyday moodlet's leeway): mercs reach Lv 3 a week sooner (Morale 4), so the auto-player's
+    // company and its squads differ from week 9: Sigrid Vik joins the ties (friends at week 18, good friends at 25), the hatchet is buried at
+    // week 25, and week 30's notice is Pell Fallow's rivalry with Quin Crane
     expect(ties).toEqual([
       '5 Pell Fallow and Lian Zhao became friends (a good time at the base).',
       '6 Pell Fallow and Gale Vale became friends (a good time at the base).',
       '8 Lian Zhao and Gale Vale became rivals (a bad time at the base).',
       '12 Gale Vale and Quin Crane became friends (a good time at the base).',
+      '18 Lian Zhao and Sigrid Vik became friends (a good time at the base).',
       '20 Pell Fallow and Lian Zhao drifted apart.',
-      '27 Lian Zhao and Gale Vale buried the hatchet.',
-      '30 Lian Zhao and Cecily Doukas became friends (a good time at the base).',
+      '25 Lian Zhao and Gale Vale buried the hatchet.',
+      '25 Lian Zhao and Sigrid Vik became good friends (a good time at the base).',
+      '30 Pell Fallow and Quin Crane became rivals (a bad time on the quest "Escort through the holy grotto").',
     ]);
-    expect(s.report!.company).toEqual(['★★ Lian Zhao and Cecily Doukas became friends (a good time at the base).']); // week 30's notice
+    expect(s.report!.company).toEqual(['★★ Pell Fallow and Quin Crane became rivals (a bad time on the quest "Escort through the holy grotto").']); // week 30's notice
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      'friend of Gale Vale · 26 · 6 · bad at the base (week 30)',
-      'on bad terms with Quin Crane · -16 · 0 · bad on the quest "Scout the holy grotto" (week 30)',
-      'on bad terms with Lian Zhao · -7 · -4 · bad at the base (week 30)',
+      'friend of Gale Vale · 26 · 6 · good at the base (week 30)',
+      'rival of Quin Crane · -22 · 0 · bad on the quest "Escort through the holy grotto" (week 30)',
+      'on good terms with Lian Zhao · 5 · -4 · good at the base (week 30)',
+      'on bad terms with Sigrid Vik · -5 · -1 · bad on the quest "Raid the underground sea" (week 24)',
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

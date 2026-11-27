@@ -50,9 +50,14 @@
 // the calm's removal then moves seed 1 and 2 first at week 12 done, 3 week 10 done (wood 0.41 -> 0.21: a bad output event the calm had
 // skipped), 4 week 17 done, 5 week 18 done, 6 week 31 end; the raid's level moved no first change (the same with its level up kept);
 // regenerated.
+// And for D-1132 (2026-11-27): the Embassy's toggles (Guest Linens, Travelling Cloaks, Jewelled Gifts) and its favour steps back on the full
+// row: checked alone (the old Morale thresholds), every seed matched the old golden on every snapshot (no seed runs an Embassy toggle in 60
+// weeks). The Morale leeway (P.morale.forLevel one everyday moodlet lower, Lv 2 asks 0, Lv 3 4) moves every seed: seeds 1, 3, 4 and 6 first at
+// week 1 done (a trait's Morale at Lv 1 is 5% of Lv 2's threshold, now 0: m1 -1.95 -> -1.9), seed 2 week 13 done (a merc reaching its
+// level sooner at the lower threshold), seed 5 week 3 done; checked and regenerated on top of D-1131 (after its merge); no seed stuck.
 // unstaffed base value, D-0490) is the only reason to regenerate: `npx tsx test/wp-golden-gen.ts --write`, with a decision saying why.
 // Subset while working: WP_GOLDEN_SEEDS=1,2 npx vitest run test/wp-golden.test.ts (the full check takes ~4 min).
-// And for D-1103 point 515 (2026-11-27: a lost or left raid takes its full 2-3x, into debt when the gold held is short; the raid clock 10-14 weeks, was 6-8): the first change is the week the next raid is drawn on the longer clock or a raid's take lands in full, seed 1 week 34 done, 3 week 48 done, 4 week 45 done, 5 week 17 done, 6 week 32 done; seed 2 unchanged; no seed stuck.
+// And for D-1103 point 515 (2026-11-27: a lost or left raid takes its full 2-3x, into debt when the gold held is short; the raid clock 10-14 weeks, was 6-8): the first change is the week the next raid is drawn on the longer clock or a raid's take lands in full, seed 1 week 34 done, 3 week 48 done, 4 week 45 done, 5 week 17 done, 6 week 32 done; seed 2 unchanged; no seed stuck. Merged after D-1132 (the Morale leeway), the golden regenerated on both: against D-1132's own golden the first change is seed 1 week 31 done, 2 week 59 done, 3 week 40 done, 4 week 55 done, 5 week 17 done, 6 week 30 done (the raid clock and the full take).
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { KINDS, hashOf, playGolden, type Kind, type SeedGolden, type Snap } from './wp-golden-gen';

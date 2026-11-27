@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1131, E-0409, E-0411, FT-046 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1133, E-0409, E-0411, FT-046 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -14,7 +14,7 @@
 
 ## Next
 
-- **NOW (D-1103 points 500-507):** two fix agents running, to merge when they report: D-1131 (raids at the world level, the calm removed, the Windfall Cart's bug; the paper re-derived) and D-1132 (the Embassy's toggles Guest Linens / Travelling Cloaks / Jewelled Gifts, the favour ladder back on the full row undoing D-1128's toggle-less steps, the T1 moodlet leeway). Beside them, with the designer: the production chains made ready for the real game, not v5 only (point 507; page https://claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq, writer access, source docs/production-chains.html; its published copy is older than the repo's).
+- **NOW: the goods for the real game (D-1103 points 507-514), with the designer.** Scenarios differ by their goods; the default scenario, a mercenary company, is decided first. The Production Chains page's Key Design tab (https://claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq, source docs/production-chains.html) holds Claude's draft for review: four rules, the default company (fruit, mushrooms, fish to T1; Food T2 soup, porridge, smoked fish), the pools, three candidate workshops (only if useful), six questions. Survey: docs/reference/production-games-goods.md. Data unchanged until the list is settled; then the factions' favoured goods (point 411) and a paper pass. Merged today: D-1131, D-1132, point 515 (raids into debt, every 10-14 weeks).
 - **The presentation is designed and approved; the plan is next (D-1103 points 175-197).**
   - **The page:** [design/presentation.md](design/presentation.md), with links to every mock. **The plan:** [design/presentation-plan.md](design/presentation-plan.md).
   - **The order (point 199):** locations, then skill-check places, then the effects system (tried on enemies first). Claude does not look at generated images (point 197); Claude's own gpt-image spend is capped at $2 (point 200).
