@@ -19,7 +19,7 @@ import { needFree } from '../events/read';
 import { calendarView, type CalendarView } from '../calendar';
 import { bankRun, nextWeekQuest, planUpkeep, startRun } from '../quest';
 import { reportRequest } from '../text';
-import { drawEvents, eventTitles, eventsWeek, isHardWeek, moodWeek, rememberStart, threatStart } from '../events';
+import { drawEvents, eventTitles, eventsWeek, moodWeek, rememberStart, threatStart } from '../events';
 import { weekPlan } from './plan';
 import { controlWarning } from '../base/manpower';
 import { BROKER, awayIds, dealBoard, dealBroker, loanedOut, resolveContracts } from '../contracts';
@@ -623,7 +623,7 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     stockUnits: Object.values(s.stock).reduce((a, b) => a + b, 0), wages: r.wages, treatment: r.treatment ?? 0,
     quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '', gold: run.paid ?? run.banked.gold, ...(run.items ? { items: Object.keys(run.items).length, right: run.right ?? 0 } : {}), ...(run.quest.elite ? { elite: run.quest.elite } : {}) } : null, // D-0600: gold, the rich quest's yardstick
     tally: { ...s.tally },
-    events: (s.events?.active ?? []).map(a => a.id), hard: isHardWeek(s),
+    events: (s.events?.active ?? []).map(a => a.id),
     ...(s.contracts && s.contracts.taken.gold + s.contracts.taken.supply + s.contracts.taken.loan > 0 ? { contracts: { ...s.contracts.taken } } : {}),
     ...(s.broker && s.broker.taken.captive + (s.broker.taken.relic ?? 0) > 0 ? { broker: { captive: s.broker.taken.captive, relic: s.broker.taken.relic ?? 0, gold: s.broker.taken.gold } } : {}), // D-1094 point 25: the Broker's Hall's sales
   };

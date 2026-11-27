@@ -40,9 +40,9 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     threatStart(s, ev);
     const q = s.quest.board.find(x => x.threat)!;
     expect(q.threat).toEqual({ kind: 'raid', due: 15 });
-    expect([q.stands, q.difficulty, q.foeType, q.level, worldLevel(s, worldSquad(s)) + 1]).toEqual([15, 'easy', 'Bandits', q.level, q.level]);
+    expect([q.stands, q.difficulty, q.foeType, q.level, worldLevel(s, worldSquad(s))]).toEqual([15, 'easy', 'Bandits', q.level, q.level]);
     expect(s.events.raidNext).toBe(RAID_NEXT);
-    // paid as the time's ordinary card ("about the same rewards"): its budget is the world level's, its foes a level above
+    // at the world level (D-1131, point 501), paid as the time's ordinary card ("about the same rewards"): its budget is the world level's
     const easy = s.quest.board.find(x => !x.threat && x.difficulty === 'easy')!;
     expect(q.budget).toBe(easy.budget);
     expect(posts(s, /^threat\.raid$/).map(e => [e.class, e.star, e.title, e.deals])).toEqual([['headline', 3, 'Raiders Sighted', [q.id]]]);
@@ -219,7 +219,7 @@ describe('D-1127 company mood (point 494)', () => {
     for (let seed = 1; seed <= 4; seed++) {
       const s = newGame({ seed });
       for (let w = 2; w <= 150; w++) {
-        s.history.push({ week: w - 1, hard: false } as never);
+        s.history.push({ week: w - 1 } as never);
         s.week = w; drawEvents(s, []); weeks++;
         for (const a of s.events.active) {
           const d = EVENT_BY_ID[a.id]!;

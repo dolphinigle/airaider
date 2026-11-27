@@ -44,11 +44,17 @@
 // with E-0410's audit, Refugees from week 10: the first change is seed 1 week 9 start, 2 week 7 start, 3 week 6 start, 5 week 6 start (the
 // director's draw for a week before 10 without Refugees), 4 week 49 done (a draw past a moved gate), 6 week 8 done (a quest under a regional
 // danger, its foes' hits no longer scaled); regenerated.
+// And for D-1131 (2026-11-27, D-1103 points 501, 502, 505: a raid at the world level, the director's calm removed, the Windfall Cart a merc's
+// WP at the row's Effectiveness at the board's world level): the first change on every seed is the first Windfall Cart's goods at a week's
+// start (seed 1 week 3 start: water 6.90 -> 7.90; 2 week 7, 3 week 9, 4 week 9, 5 week 12, 6 week 9 start). Checked with the cart as before:
+// the calm's removal then moves seed 1 and 2 first at week 12 done, 3 week 10 done (wood 0.41 -> 0.21: a bad output event the calm had
+// skipped), 4 week 17 done, 5 week 18 done, 6 week 31 end; the raid's level moved no first change (the same with its level up kept);
+// regenerated.
 // And for D-1132 (2026-11-27): the Embassy's toggles (Guest Linens, Travelling Cloaks, Jewelled Gifts) and its favour steps back on the full
 // row: checked alone (the old Morale thresholds), every seed matched the old golden on every snapshot (no seed runs an Embassy toggle in 60
 // weeks). The Morale leeway (P.morale.forLevel one everyday moodlet lower, Lv 2 asks 0, Lv 3 4) moves every seed: seeds 1, 3, 4 and 6 first at
-// week 1 done (a trait's Morale at Lv 1 is 5% of Lv 2's threshold, now 0: m1 -1.95 -> -1.9), seed 2 week 9 done (mercs reach Lv 3 a week
-// earlier at Morale 4), seed 5 week 3 done; regenerated.
+// week 1 done (a trait's Morale at Lv 1 is 5% of Lv 2's threshold, now 0: m1 -1.95 -> -1.9), seed 2 week 13 done (a merc reaching its
+// level sooner at the lower threshold), seed 5 week 3 done; checked and regenerated on top of D-1131 (after its merge); no seed stuck.
 // unstaffed base value, D-0490) is the only reason to regenerate: `npx tsx test/wp-golden-gen.ts --write`, with a decision saying why.
 // Subset while working: WP_GOLDEN_SEEDS=1,2 npx vitest run test/wp-golden.test.ts (the full check takes ~4 min).
 import { readFileSync } from 'node:fs';

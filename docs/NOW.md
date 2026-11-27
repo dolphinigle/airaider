@@ -12,12 +12,13 @@
 
 ## Next
 
+## Next
+
+- **NOW (D-1103 points 500-507):** two fix agents running, to merge when they report: D-1131 (raids at the world level, the calm removed, the Windfall Cart's bug; the paper re-derived) and D-1132 (the Embassy's toggles Guest Linens / Travelling Cloaks / Jewelled Gifts, the favour ladder back on the full row undoing D-1128's toggle-less steps, the T1 moodlet leeway). Beside them, with the designer: the production chains made ready for the real game, not v5 only (point 507; page https://claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq, writer access, source docs/production-chains.html; its published copy is older than the repo's).
 - **The presentation is designed and approved; the plan is next (D-1103 points 175-197).**
   - **The page:** [design/presentation.md](design/presentation.md), with links to every mock. **The plan:** [design/presentation-plan.md](design/presentation-plan.md).
   - **The order (point 199):** locations, then skill-check places, then the effects system (tried on enemies first). Claude does not look at generated images (point 197); Claude's own gpt-image spend is capped at $2 (point 200).
   - **Now, step 1 (quest locations, with the skill checks folded in):** the Quest Locations page (E-0398, https://claude.ai/artifact/KDdizXRfpkNVwTi889waX1; D-1103 points 199-214).
-    - **Done (points 199-249), awaiting the re-roll pick:** E-0398 v34, all 230 LOCATIONs drawn and read; samples https://claude.ai/artifact/St2DH29J34cKsr4B2bmDkW; flags in its `flags.txt`.
-    - **Done (points 250-271): unit effects, approved for v5** (E-0399; system https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR).
     - **Now (points 287-333): the presentation is in v5** (engine D-1114, stage D-1115, quest player D-1116, board/homecoming D-1117, sound D-1118, battle items shown D-1119), plus the designer's playtest fixes (points 306-331). Each checkout needs its gitignored links: `v5/public/loc`, `v5/public/sound`, `v5/public/img/units/foes/arch` (to /home/irvan/airaider-assets). **Enemy art:** E-0403's 352 normal foe sheets drawn, read and wired (bosses borrow theirs; boss art waits on the designer). **The Prestige ladder's rewards are built** (point 333, E-0406, https://claude.ai/artifact/B6kPRT6k6rLGPeX2Roezpg): a fixed table of 18 potions, 110 Skill XP, 55 gold, 13 raises at the cusps (best skill first) and 12 rares. Re-run E-0406 rewards.mts when the rungs are re-applied (the paper has 353 rungs, params 278). Balance: math only, never a bench (point 324); BT-020/021: the auto-player never builds the Warehouse or packs items. E-0401 waits on the dragon pick.
 
 - **Built overnight 2026-11-27 (D-1103 point 498), on main, for the designer's morning look:** memories and the chronicle D-1121; factions D-1122 (favour, the Embassy, the ladder and lanes, faction loot, blueprints, the Market without a Trader) and D-1124 (faction deals, weird mods, relation events); relationships and Morale moodlets D-1123; the world map D-1125; events D-1126 (conditions, the week's paper, rumours, the calendar with years, the director's pools) and D-1127 (threats, faction and relationship events, merc moments, company mood); point 497's fixes (Food's rule kept, point 499); the auto-player stocks its winter D-1130; the paper pass D-1128, D-1129 (rules R103-R117; E-0410's audit fixed the paper's quest fights). Each record has a CLI sample. Not built: AI lines for the paper's flavour and comment (templates; a tone pass first), browser checks of the new web screens. Pages' repo copies updated (factions, events list); the published pages wait on a republish. v5 is the final prototype (point 334); the real game's frame: the Final Game Blueprint (https://claude.ai/artifact/DG8pxWvjQD1NGC1St7ysiJ).
@@ -44,7 +45,6 @@
 - **Re-roll picks, by id:** thralls (gallery https://claude.ai/artifact/Kq6doEhhrHS3vjFy91qQRR), frames (E-0213, https://claude.ai/artifact/UfooRLWT5iWWEVJSZjwq2x), skill icons (E-0212). 3 human images show a bare breast; they pass under D-0907 unless the designer says otherwise.
 - **The dialogue branch `code/quest-lines`** waits on the designer's read of `experiments/E-0330-*/samples.md` (see below).
 
-Claude's own small debts (not the designer's): with Prestige held below Prestige in use, every cost may read "short of Prestige" (unverified); D-0664's formulas in the open cover buildings only; the GUI check's Reward step still expects the unit card (D-0609); skill names reach the model as game words ("failing Athletics"); rain is still a common recruit remark; the human races never had a browser look or AI samples against their masks (D-0823).
 
 ## Branches and worktrees
 
@@ -52,4 +52,4 @@ Claude's own small debts (not the designer's): with Prestige held below Prestige
 - `code/quest-lines` (branch only, b51613b00; D-0751, D-0752, E-0330): built, not merged; main has moved far, so it likely needs a rebuild rather than a merge.
 - `fix/inline` (`/home/irvan/airaider-fix`): the merge worktree.
 - The v3 reference: tag `v3-final` (check it out in a worktree when needed).
-- Cleaned 2026-11-24 (disk): 13 sibling worktrees and 10 merged agent worktrees removed, 12 merged `code/*` branches deleted; a worktree costs ~1.3 GB because `v5/public` art is tracked, so remove each one once merged.
+- A worktree costs ~1.3 GB (`v5/public` art is tracked): remove each once merged.

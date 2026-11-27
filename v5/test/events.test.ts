@@ -4,12 +4,15 @@
 import { describe, expect, it } from 'vitest';
 import { choices, eventBanner, makeFoes, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
-import { makeBuilding, runHomeWork, consumeNeeds, setMorale } from '../src/engine/base';
+import { goodValue, makeBuilding, runHomeWork, consumeNeeds, setMorale } from '../src/engine/base';
 import {
-  CONDITIONS, EVENTS, EVENT_BY_ID, calendarLines, conditionLines, conditions, drawEvents, fit, outputMult, outputWhy, paperLines, paperView, pickEvent,
+  CONDITIONS, EVENTS, EVENT_BY_ID, calendarLines, conditionLines, conditions, dealNow, drawEvents, fit, outputMult, outputWhy, paperLines, paperView, pickEvent,
   postEvent, questStamp, spawnCondition, startHpShare, yearView,
 } from '../src/engine/events';
 import { makeBoard } from '../src/engine/quest';
+import { worldLevel, worldSquad } from '../src/engine/quest/board';
+import { effTarget } from '../src/engine/contracts';
+import { workW } from '../src/engine/params';
 import { LOCATIONS } from '../src/engine/data/locations';
 import { dateShort, dateText } from '../src/engine/calendar';
 import { postRelationshipNotice } from '../src/engine/relations';
@@ -35,10 +38,10 @@ function mid(seed = 1, week = 40): GameState {
   return s;
 }
 /** The week starts from s.week + 1 to `to`, as the game makes them (the director draws ahead each start); each week's events that happened. */
-function starts(s: GameState, to: number, hard = false): Record<number, string[]> {
+function starts(s: GameState, to: number): Record<number, string[]> {
   const out: Record<number, string[]> = {};
   for (let w = s.week + 1; w <= to; w++) {
-    s.history.push({ week: w - 1, hard } as WeekLog);
+    s.history.push({ week: w - 1 } as WeekLog);
     s.week = w;
     drawEvents(s, []);
     out[w] = s.events.active.map(a => a.id);
@@ -113,7 +116,7 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
       // the log keeps P.events.keepWeeks: read the rumours as they are posted, week by week
       const t = mid(seed, 1);
       for (let wk = 2; wk <= 120; wk++) {
-        t.history.push({ week: wk - 1, hard: false } as WeekLog); t.week = wk; drawEvents(t, []);
+        t.history.push({ week: wk - 1 } as WeekLog); t.week = wk; drawEvents(t, []);
         for (const r of (t.events.log ?? []).filter(e => e.id === 'rumour' && e.paper === wk)) rumours.set(`${r.about!.week}:${r.about!.event}`, wk);
         for (const id of t.events.active.map(a => a.id)) {
           const d = EVENT_BY_ID[id]!;
@@ -141,22 +144,22 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
       }
     }
   });
-  it('the calm: a hard week skips the bad roll of the week drawn then (P.events.leadWeeks ahead); the scripted week-5 event is not skipped', () => {
-    const bad = (hard: boolean): number => {
-      let n = 0;
+  it('no calm (D-1131, D-1103 point 502): a hard week (a lost quest, an injury, debt) draws the same events as any week', () => {
+    const ahead = (hard: boolean): string[] => {
+      const out: string[] = [];
       for (let seed = 1; seed <= 120; seed++) {
         const s = mid(seed, 17);
         s.events.drawn = 19; // weeks to 19 drawn: the week-18 start draws week 20
-        s.history = [{ week: 17, hard } as WeekLog];
+        s.history = [{ week: 17 } as WeekLog];
+        if (hard) { s.gold = -50; s.quest.run = { result: 'wipe', injuries: { [s.roster.mercs[0]!.id]: 1 } } as never; }
         s.week = 18; drawEvents(s, []);
-        n += (s.events.ahead ?? []).filter(p => p.week === 20 && !p.good).length;
+        out.push(...(s.events.ahead ?? []).filter(p => p.week === 20).map(p => `${seed}:${p.id}`));
       }
-      return n;
+      return out;
     };
-    expect(bad(true)).toBe(0);
-    expect(bad(false)).toBeGreaterThan(10);
-    const s = newGame({ seed: 1 });
-    expect(starts(s, 5, true)[5]).toHaveLength(1);
+    const hard = ahead(true);
+    expect(hard).toEqual(ahead(false));
+    expect(hard.filter(x => !EVENT_BY_ID[x.split(':')[1]!]!.good).length).toBeGreaterThan(10);
   });
   it('scarier is rarer and later: the type weights order the picks; -100% from week 20, the 4½★ catastrophe from 35 (D-1129, balance.md R110: 10 weeks a star)', () => {
     const count = (week: number, good: boolean): Record<string, number> => {
@@ -413,5 +416,21 @@ describe('D-1126: the week\'s paper and the calendar', () => {
     expect(p.review!.lines[0]).toMatch(/joined the company: a [\d½]+★/);
     expect(paperLines(s).slice(0, 4)).toEqual(["THE WEEK'S PAPER · Year 2, Spring, week 1 (week 12)", '', 'YEAR 1 IN REVIEW', `  ${p.review!.lines[0]}`]);
     expect(p.news.map(n => n.title)).toEqual(['Spring Returns']);
+  });
+});
+
+describe('D-1131 (D-1103 point 505): the Windfall Cart pays one or two mercs\' WP as the Core Balancing Table reads it', () => {
+  it('base WP x (1 + the row\'s Effectiveness) at the board\'s world level, x 1-2 rolled (was base WP at the raw rungs\' level)', () => {
+    const cart = (lv: number): [number, number, string] => {
+      const s = newGame({ seed: 1 });
+      for (const m of s.roster.mercs) { m.level = lv; m.moraleLevel = lv; for (const k of Object.values(m.skills)) if (k) k.level = lv; }
+      s.rng = seedRng(7);
+      const wood = s.stock.wood ?? 0, note = dealNow(s, EVENT_BY_ID['free.goods']!, [])!, L = worldLevel(s, worldSquad(s)), merc = workW(L) * (1 + effTarget(L));
+      const share = (((s.stock.wood ?? 0) - wood) * goodValue('wood')) / merc;
+      expect(share, `Lv ${lv}`).toBeGreaterThanOrEqual(1 - 0.5 / merc); expect(share, `Lv ${lv}`).toBeLessThanOrEqual(2 + 0.5 / merc);
+      return [L, Math.round(merc * 100) / 100, note];
+    };
+    expect(cart(9)).toEqual([9, 6.7, '9 wood added to the stock.']);
+    expect(cart(14)).toEqual([15, 16.48, '22 wood added to the stock.']);
   });
 });

@@ -50,7 +50,7 @@ r += [('Foul Weather', '—', '—', '—', 'replaced by the regional dangers', 
       ("Hero's Welcome", '—', '—', '—', 'replaced by the regional boons', 'cut')]
 G.append(('quests', 'The director: quests', 'Blood Moon loses its extra foe (point 478). Every danger that makes foes stronger also raises the rewards, by the same share (point 478; Claude\'s reading of "extra rewards"); the balance pass checks it on paper.', r, 'reviewed'))
 r = [('Market Closed', H, '1★', R1, 'the Market is closed: no goods to buy or sell, 1 week (was Washed-Out Road)', ''),
-     ('Windfall Cart', H, '1★', 'none', 'gives goods worth about one or two mercs\' WP a week, growing with Prestige', ''),
+     ('Windfall Cart', H, '1★', 'none', 'gives goods worth about one or two mercs\' WP a week (a merc\'s WP at the quests\' world level, point 505)', ''),
      ('Wandering Sellsword', H, '2★', 'none', 'gives a recruit ticket (needs a free room)', ''),
      ('A Veteran Seeks Work', H, '3★', 'none', 'gives a rarer recruit ticket; from mid Prestige, "drawn by your company\'s name"; rarer', 'new'),
      ('A Famed Blade Arrives', H, '4★', 'none', 'gives a rare recruit ticket; high Prestige only, "your fame reached them"; rare', 'new'),
@@ -79,7 +79,7 @@ r = [('Raiders Sighted', H, '3★', 'the card is the warning', 'deals the raid: 
      ('Debt Collectors', H, '3★', 'the card is the warning', 'a faction in debt takes the raid\'s turn: the same threat card, half the time with that faction\'s weird mod (easy with the answering merc, maybe impossible without). About once in 18 weeks a debtor, whatever its debt; the debt stays', 'new'),
      ('Raided', H, '3★', 'none', 'the raid left or lost: 2-3 times its pay in gold taken; gives everyone the "Raided" moodlet (−10, fading over 8 weeks)', 'new'),
      ('Raid Beaten', '—', '—', '—', 'cut (point 485): its only effect was the ladder; a win writes its memory like any quest', 'cut')]
-G.append(('raids', 'Threats (raids)', 'Threats are special quests with a consequence: raids, a debtor\'s raid and the escape attempt, nothing else (points 481-485). An extra card on the board, one per live threat; answering one is the week\'s one send. Its level comes from Prestige, as every quest\'s; the ladder is cut. The card is the warning, one try (point 486). Done (point 487).', r, 'reviewed'))
+G.append(('raids', 'Threats (raids)', 'Threats are special quests with a consequence: raids, a debtor\'s raid and the escape attempt, nothing else (points 481-485). An extra card on the board, one per live threat; answering one is the week\'s one send. Its level comes from Prestige, as every quest\'s; the ladder is cut. A raid sits at the world level, at the board\'s top open difficulty (point 501). The card is the warning, one try (point 486). Done (point 487).', r, 'reviewed'))
 r = [('Escape Attempt', H, '3★', R1, 'a captive or thrall breaks out: deals a threat card to catch them, easy or medium, due in 3 weeks; from the director\'s pool, about once in 24 weeks; left or lost, they are gone. Only while the company holds captives or thralls', 'new')]
 G.append(('cells', 'Captives and thralls', 'Accepted with the escape attempt only (point 479; the ransom offer is out). Its threat is the one event that can cost a unit, accepted (point 482).', r, 'reviewed'))
 r = []
