@@ -30,6 +30,8 @@
 .ew-gic { font-size: var(--i-sm); line-height: 1; font-family: "Game Emoji", var(--body); }
 .ew-gname { font: 600 var(--t-sm) var(--body); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .ew-after { font: 600 var(--t-sm) var(--mono); color: var(--muted); }
+.ew-good.low { border: 2px solid var(--warn); background: var(--warn-soft); }
+.ew-good.low .ew-short { color: var(--warn); }
 .ew-short { font: 700 var(--t-xs) var(--body); color: var(--bad); text-transform: uppercase; letter-spacing: .04em; }
 .ew-none { margin: 0; color: var(--muted); }
 .ew-acts { display: flex; justify-content: flex-end; gap: var(--s2); padding-top: var(--s3); }

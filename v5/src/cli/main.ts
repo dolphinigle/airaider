@@ -75,7 +75,7 @@ const printEvent = (e: GameEvent): void => {
 async function play(s: GameState, c: Choice, print = true): Promise<GameState> {
   const r = step(s, c.cmd);
   if (!print) { for (const e of r.events) if (e.t === 'error') console.log(`! ERROR: ${e.text}`); return settled(r.state, false); }
-  console.log(`> [${c.id}] ${c.label}`);
+  console.log(`> ${s.phase}/${s.screen.name}: [${c.id}] ${c.label}`); // D-1142: the screen each choice runs on, so a `do` row from the wrong screen shows
   // X2 (E-0127, text-UI parity): a reveal prints as the GUI shows it: one ticket step by step, several as the result screen
   const pulled = r.events.some(e => e.t === 'reveal');
   for (const e of r.events) if (!pulled || e.t !== 'reveal') printEvent(e);
@@ -133,6 +133,7 @@ async function main(): Promise<void> {
         if (!t) { console.log(`! Can't open "${name}" from ${s.phase}/${s.screen.name}.`); return; }
         s = t;
         save(path, s);
+        console.log(`(now on ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''}: \`do\` runs from this screen until you open another; \`show ${s.screen.from ?? (s.phase === 'plan' ? 'base' : s.phase)}\` goes back)`); // D-1142
       }
       console.log(flags.json === 'true' ? JSON.stringify(s, null, 1) : renderScreen(s, textChoices(s), view));
       return;
@@ -142,7 +143,7 @@ async function main(): Promise<void> {
       if (!rest.length) throw new Error('do <choice id or number> [...]');
       for (let i = 0; i < rest.length; i++) {
         const c = find(textChoices(s), rest[i]!);
-        if (!c) { console.log(`! No choice "${rest[i]}" now.`); break; }
+        if (!c) { console.log(`! No choice "${rest[i]}" on ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''}${i ? ' (the choices before it ran; the screen below is where they left you)' : ''}.`); break; }
         // D-0628: End week asks first: `do end` prints the week's summary and stops; `do end yes` ends it
         if (c.cmd.t === 'endWeek') {
           if (rest[i + 1] !== 'yes') { save(path, s); console.log(endWeekText(s).join('\n')); return; }

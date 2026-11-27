@@ -89,7 +89,8 @@
   .bwrap { display: flex; flex-direction: column; gap: var(--s2); }
   .bmain { order: 1; width: 100%; }
   .bdoors { order: 2; position: sticky; top: auto; bottom: var(--k-dock-h, 64px); z-index: var(--z-dock); flex-direction: row; justify-content: space-between; width: 100%;
-    box-sizing: border-box; padding: var(--s1) var(--s2); background: var(--dark); border-color: var(--dark-2); border-radius: var(--r-lg) var(--r-lg) 0 0; }
+    box-sizing: border-box; padding: var(--s1) var(--s2); background: var(--dark); border-color: var(--dark-2); border-radius: var(--r-lg) var(--r-lg) 0 0;
+    flex-wrap: wrap; justify-content: center; gap: var(--s1) var(--s2); } /* D-1142: eleven doors wrap to a second row, not past the screen's edge */
   .bmap { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: var(--s2); gap: var(--s1); }
   .bmap .bcell { width: auto; height: auto; aspect-ratio: 1; }
   .bc-badges { flex-direction: column; } /* down the left edge, clear of the output chip at the top right */

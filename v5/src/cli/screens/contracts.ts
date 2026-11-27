@@ -71,7 +71,7 @@ const WEEKPLAN: Render = s => {
 };
 
 /** D-0628: what `do end` prints before the week ends (the GUI popup's content): each lane with its units' names, the warnings, the
- *  expected gold, every good that changes (short ones first, marked SHORT, then the biggest change), and how to confirm. */
+ *  expected gold, every good that changes (short ones first, marked SHORT when the week runs out of it, then LOW ones, then the biggest change), and how to confirm. */
 export function endWeekText(s: GameState): string[] {
   const w = endWeekSummary(s), g = w.gold, sg = (n: number): string => `${n > 0.05 ? '+' : n < -0.05 ? '-' : ''}${r1(Math.abs(n))}`;
   return [
@@ -82,7 +82,7 @@ export function endWeekText(s: GameState): string[] {
     `Expected (quest pay and casualties not counted): Gold ${r1(g.before)} -> ${r1(g.after)} (${sg(g.change)}: income ${sg(g.income)}, wages -${r1(g.wages)}${g.treatment ? `, treatment -${r1(g.treatment)}` : ''})`,
     ...g.treatShort.map(x => `  ! ${x}`),
     `Prestige held ${r1(w.prestige.before)} -> ${r1(w.prestige.after)} (${sg(w.prestige.change) || '0'})${w.prestige.dims.length ? `; dims ${w.prestige.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`,
-    ...(w.goods.length ? w.goods.map(x => `  ${x.good}: made ${r1(x.made)} · used ${r1(x.used)} · net ${sg(x.net)} · after ${r1(x.after)}${x.short ? ' · SHORT' : ''}`) : ['  No goods change this week.']),
+    ...(w.goods.length ? w.goods.map(x => `  ${x.good}: made ${r1(x.made)} · used ${r1(x.used)} · net ${sg(x.net)} · after ${r1(x.after)}${x.short ? ' · SHORT (runs out this week: each gets part of its share)' : x.low ? ` · LOW (${x.stock <= 1e-9 ? 'none in stock' : `lasts ${x.weeks} wk`})` : ''}`) : ['  No goods change this week.']),
     'Confirm: do end yes (or the end number then yes) · anything else keeps planning.',
   ];
 }

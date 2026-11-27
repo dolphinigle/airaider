@@ -186,6 +186,12 @@ button.rp-good { font: inherit; cursor: pointer; }
   .respanel.strip .rp-head { flex: none; min-height: 36px; margin: 0; }
   .respanel.strip [data-testid="goods-btn"] { flex: none; }
   .start-box { padding: var(--s4); }
+  /* D-1142 (D-1137: the phone width scrolled sideways): the bar wraps to a second row instead (the date and threat may break; the
+     End week group takes its own row, right-aligned), so nothing sits past the screen's edge */
+  .gamebar { flex-wrap: wrap; row-gap: var(--s1); }
+  .tb-date { white-space: normal; max-width: 150px; line-height: 1.15; }
+  .tb-end { flex: 1 1 100%; justify-content: flex-end; flex-wrap: wrap; }
+  .tb-week { flex-wrap: wrap; justify-content: flex-end; }
 }
 /* the coming winter's first week carries a ❄ (an icon, drawn by CSS so the bar's text stays its numbers) */
 .tb-pip.flag::after { content: '❄'; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font: var(--t-xs)/1 "Game Emoji", var(--body); color: var(--dark-muted); }

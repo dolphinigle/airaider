@@ -135,7 +135,7 @@ function PrestigeBlock({ pb, live, onPrestige }: { pb: PrestigeBar; live: boolea
 /** Morale: the mercs' mean with this week's projection as the gauge's ghost, and "▲N can level" (the tip: who, and for the blocked
  * the Morale each needs). The lowest level cap is one tip line. D-0591: it opens the Needs screen (its breakdown), as Prestige's opens
  * the Prestige screen. */
-function MoraleBlock({ s, live, mean, levelCap, lv, onMorale }: { s: GameState; live: boolean; mean: number; levelCap: number; lv: LevelSummary; onMorale?: () => void }) {
+function MoraleBlock({ s, live, mean, levelCap, capOf, lv, onMorale }: { s: GameState; live: boolean; mean: number; levelCap: number; capOf: string[]; lv: LevelSummary; onMorale?: () => void }) {
   const ms = s.roster.mercs, pm: Record<string, number> = live ? previewMorale(s) : {}; // live: as PrestigeBlock
   // display only: the mean of the engine's per-merc projection (previewMorale), as topBar takes the mean of the Morale now
   const proj = ms.length ? Math.round(ms.reduce((a, m) => a + (pm[m.id] ?? m.morale), 0) / ms.length * 10) / 10 : 0;
@@ -148,7 +148,7 @@ function MoraleBlock({ s, live, mean, levelCap, lv, onMorale }: { s: GameState; 
     ...lv.ready.map(id => `⤒ ${name(id)}`),
     ...lv.blocked.map(b => `${name(b.id)}: 🙂 ${num(b.morale)} → needs ${num(b.need)}`),
   ];
-  const lines = ['Morale', "the mercs' mean", live && `after this week ${num(mean)} → ${num(proj)}`, `lowest level cap Lv ${levelCap}`,
+  const lines = ['Morale', "the mercs' mean", live && `after this week ${num(mean)} → ${num(proj)}`, capOf.length ? `lowest level cap Lv ${levelCap} (${capOf.join(', ')})` : `every merc's level cap Lv ${levelCap}`,
     ...lv.blocked.map(b => `${name(b.id)}: 🙂 ${num(b.morale)} → needs ${num(b.need)}`), onMorale && 'Press: where it comes from'];
   // the "can level" chip keeps its own tip; inside the button it is not a second focus stop
   const body = <>
@@ -203,7 +203,7 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, o
       <Calendar week={b.week} c={b.calendar} threat={nextThreat(s)} />{/* D-1126 (point 469): the date and the next threat */}
       <Chip icon="🪙" n={b.gold} tone="gold" short={b.gold < 0} tip={['Gold', b.gold < 0 ? 'In debt: wages were paid into debt' : null]} />
       <PrestigeBlock pb={pb} live={live} onPrestige={onPrestige} />
-      <MoraleBlock s={s} live={live} mean={b.morale} levelCap={b.levelCap} lv={lv} onMorale={onMorale} />
+      <MoraleBlock s={s} live={live} mean={b.morale} levelCap={b.levelCap} capOf={b.levelCapOf} lv={lv} onMorale={onMorale} />
       <ManpowerBlock s={s} onManpower={onManpower} />
       {b.terror != null && <Chip icon="⛓" n={b.terror} tone="terror" tip={['Terror', "the thralls' mean"]} />}
       <span className="tb-end">

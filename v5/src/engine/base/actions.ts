@@ -5,7 +5,7 @@
 
 import { P } from '../params';
 import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, parentsMet, type RelicType, type SkillName } from '../data';
-import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want } from '../types';
+import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want, Wp } from '../types';
 import { pick, seedRng } from '../rng';
 import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, slotTypeOf, openForge, effLevel, effLevelText, roomEffectText, minStar, timesText, traitMorale, traitTerror, valueBonus } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
@@ -24,7 +24,7 @@ import { figText, toggleCap, toggleLevel, toggleText } from './wp';
 import { PORTIONS_NAME, buildTier as nodeBuildTier, isDread, itemDrawShare, itemPoints } from './tree';
 import { NEED_BUILDING, needName } from '../data';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
-import { autoNodeReady, autoOn, boostMods, lastGood, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
+import { AUTO_NEXT, autoNodeReady, autoOn, boostMods, lastGood, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
 import { T5_NODE, hasBlueprint, raceSearched, t5Blueprint } from '../factions/keys';
 import { FACTION_OF_RACE } from '../data/factions';
 
@@ -385,16 +385,24 @@ export function jobOutput(s: GameState, unit: string, building: string, job: num
 /** Assign choices for one building's free slots: every eligible unit not already there, best in the Job's skill first (D-0320). */
 function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNodes(s, b)): Choice[] {
   // the building's work now and after the assign, read as the tile reads it: the squad's slots idle (D-0504, D-0505); toggles the stock covers count on both sides
-  const out: Choice[] = [], ctx = wpCtx(s, awayNow(s)), staff = staffOf(s, b, ctx, act), now = round1(buildingWp(s, b.name, { ctx, act, staff }).wp);
+  const out: Choice[] = [], ctx = wpCtx(s, awayNow(s)), staff = staffOf(s, b, ctx, act), w0 = buildingWp(s, b.name, { ctx, act, staff }), now = round1(w0.wp);
   jobsOf(b.name).forEach((j, k) => {
     if (b.jobs[k]!.workers.length >= activeSlots(act, k, b.name)) return;
-    const after = (m: Merc): number => {
-      if (j.kind !== 'worker' || ctx.gone.has(m.id) || ctx.taught.has(m.id)) return now; // a worker away or taught this week adds nothing
+    const sim = (m: Merc): Wp | null => {
+      if (j.kind !== 'worker' || ctx.gone.has(m.id) || ctx.taught.has(m.id)) return null; // a worker away or taught this week adds nothing
       const jw = workJob(s, b.name, j, m), power = workerW(m, jw) * (1 + workerMods(m, jw, b, s));
-      return round1(buildingWp(s, b.name, { ctx, act, staff: { present: [...staff.present, m], powers: [...staff.powers, power], raw: staff.raw + power } }).wp);
+      return buildingWp(s, b.name, { ctx, act, staff: { present: [...staff.present, m], powers: [...staff.powers, power], raw: staff.raw + power } });
     };
+    const after = (w: Wp | null): number => (w ? round1(w.wp) : now);
+    // D-1142 (E-0409: the Work Yard's 2 starting tiles took 1.1 of a Lv 4 laborer's 2.6): the worker's work no tile takes, said on the assign itself
+    const unused = (w: Wp | null): number => (w?.tiles ? round1(Math.max(0, w.tiles.unused - (w0.tiles?.unused ?? 0))) : 0);
+    const why = (w: Wp): string => {
+      const skips = [...new Set(w.tiles!.tiles.filter(r => r.state === 'skip').map(r => r.why))];
+      return skips.length ? `the other tiles skip (${skips.map(x => (x === 'input' ? 'inputs short' : x === 'skill' ? 'a skill gate' : x === 'target' ? 'at target' : x === 'locked' ? 'not made now' : x)).join(', ')}): buy a tile or repaint` : 'no tile left for it: buy a tile';
+    };
+    const unusedText = (w: Wp | null): string => { const u = unused(w); return u > 0.05 ? `; ${u} WP of its work unused, ${why(w!)}` : ''; };
     units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id) && !((b.name === TRAINING || b.name === PIT) && lessonsFor(s, m.id).some(l => l.building === b.name)) && !isLocked(s, m.id)).sort((x, y) => skillOf(s, y, b.name, k) - skillOf(s, x, b.name, k)) // D-0859: a locked Warden stays
-      .forEach(m => out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k }, preview: { level: round1(skillOf(s, m, b.name, k)), wp: jobOutput(s, m.id, b.name, k), from: now, to: after(m) } }));
+      .forEach(m => { const w = sim(m); out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}${unusedText(w)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k }, preview: { level: round1(skillOf(s, m, b.name, k)), wp: jobOutput(s, m.id, b.name, k), from: now, to: after(w), ...(unused(w) > 0.05 ? { unused: unused(w), unusedWhy: why(w!) } : {}) } }); });
   });
   return out;
 }
@@ -454,7 +462,7 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
     // D-0549: the dashed "+ Tile" plot buys a tile in place (gold only); painting is the free `paint` command (any tile, any good)
     if (s.base.autoTiles) out.push({ id: 'ta', label: `Switch ${b.name}'s tiles to ${b.auto ? 'Manual' : 'Auto (lowest stock first until its target)'}`, group: 'production', cmd: { t: 'tileMode', building: b.name, auto: !b.auto } });
     const price = tilePrice(b);
-    if (price <= s.gold) out.push({ id: 'tb', label: `Buy tile ${b.tiles.length + 1} at ${b.name} (${price} g; it starts as ${lastGood(b) ? tileLabel(lastGood(b)!) : 'empty'})`, group: 'production', cmd: { t: 'buyTile', building: b.name }, preview: { gold: price, prestige: 0 } });
+    if (price <= s.gold) out.push({ id: 'tb', label: `Buy tile ${b.tiles.length + 1} at ${b.name} (${price} g; it starts as ${autoOn(s, b) ? AUTO_NEXT : lastGood(b) ? tileLabel(lastGood(b)!) : 'empty'})`, group: 'production', cmd: { t: 'buyTile', building: b.name }, preview: { gold: price, prestige: 0 } });
     // D-0324: make-until targets: raise a good's by a step (mk<n>), clear one (mk<n>x); any number: the free `makeUntil` command
     unlockedGoods(s, b, act).forEach((g, i) => {
       const cur = b.targets?.[g];
@@ -876,7 +884,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (price > s.gold) return err(ev, `Tile ${b.tiles.length + 1} at ${b.name}: ${price} g (have ${s.gold}).`);
       s.gold -= price;
       b.tiles = [...b.tiles, good];
-      ev.push({ t: 'upgraded', building: b.name, node: 'tile', text: `${b.name}: bought tile ${b.tiles.length} (${price} g), ${good ? tileLabel(good) : 'empty'}.` });
+      ev.push({ t: 'upgraded', building: b.name, node: 'tile', text: `${b.name}: bought tile ${b.tiles.length} (${price} g), ${autoOn(s, b) ? AUTO_NEXT : good ? tileLabel(good) : 'empty'}.` });
       return;
     }
     case 'assign': {

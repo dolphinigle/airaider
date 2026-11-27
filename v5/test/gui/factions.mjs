@@ -111,12 +111,12 @@ await page.waitForTimeout(400);
 await page.locator('[data-testid="roster-card"] [role="button"]').first().click().catch(e => fails.push(`roster: no card to click (${String(e).slice(0, 80)})`));
 await page.locator('[data-testid="unit-popup"] button:has-text("Open card")').first().click().catch(e => fails.push(`roster: no Open card (${String(e).slice(0, 80)})`));
 await page.waitForTimeout(400);
-if (await page.locator('[data-testid="relations"]').count()) {
+if (await page.locator('[data-testid="merc-relations"]').count()) {
   console.log(`merc: ${await page.locator('[data-testid="relation"]').count()} relation rows, ${await page.locator('[data-testid="memory"]').count()} memories; ${await page.locator('[data-testid="merc-origin"]').innerText().catch(() => 'no origin line')}`);
-  await check('merc-relations', '[data-testid="relations"]');
+  await check('merc-relations', '[data-testid="merc-relations"]');
   await check('merc-memories', '[data-testid="memories"]');
   await shot('merc');
-  await page.locator('[data-testid="relations"]').screenshot({ path: join(OUT, `f${String(++n).padStart(2, '0')}-merc-relations.png`) });
+  await page.locator('[data-testid="merc-relations"]').screenshot({ path: join(OUT, `f${String(++n).padStart(2, '0')}-merc-relations.png`) });
 } else fails.push('merc: no Relations section');
 await back(`${BASE}, [data-testid="roster"]`);
 if (!(await page.locator(BASE).count())) await back();

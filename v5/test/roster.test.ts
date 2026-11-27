@@ -592,7 +592,7 @@ describe('D-0334: INT raises non-battle skills 1% a point, not merc XP', () => {
     expect(effLevel(m, 'Melee')).toBeCloseTo(5, 6);
     m.attrs.STR = 120; // Mining's own attribute (D-0325) and INT's 1% multiply
     expect(effLevel(m, 'Mining')).toBeCloseTo(5 * 1.1 * (1 + 4 * P.roster.intSkill), 6);
-    expect(effLevelText(m, 'Mining')).toBe('5 (5.7 with STR 12.0, INT 14.0)');
+    expect(effLevelText(m, 'Mining')).toBe('Lv 5 (works at Lv 5.7 with STR 12.0, INT 14.0)');
     m.attrs.INT = 70;
     expect(effLevel(m, 'Mining')).toBeCloseTo(5 * 1.1 * (1 - 3 * P.roster.intSkill), 6);
   });

@@ -11,7 +11,7 @@ const sg = (n: number): string => (n > 0 ? `+${n}` : `${n}`);
 export function Relations({ s, id }: { s: GameState; id: string }) {
   const v = relationsView(s, id);
   return (
-    <div className="chr-mem" data-testid="relations">
+    <div className="chr-mem" data-testid="merc-relations">
       <h3 className="chr-h">Relations <span className="note small">({v.orientation})</span></h3>
       {v.rows.length ? (
         <ul className="chr-list">{v.rows.map(r => (

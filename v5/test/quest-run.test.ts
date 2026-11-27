@@ -91,7 +91,7 @@ describe('injuries and HP in a run (quests.md "Injuries and healing")', () => {
     m.skills[node.skill] = { ...(m.skills[node.skill] ?? { star: 1, level: 1, xp: 0 }), level: 2 };
     m.attrs[SKILL_ATTR[node.skill as keyof typeof SKILL_ATTR]!] = 140;
     const c = checkPreview(s, q, [m.id]).find(x => x.skill === node.skill)!;
-    expect(c.level).toMatch(/^\d+(\.\d)? \([\d.]+ with [A-Z]{3} \d+\.\d(, INT \d+\.\d)?\)$/); // D-0457: attributes with one decimal // D-0334: INT's 1% on a non-battle skill
+    expect(c.level).toMatch(/^Lv \d+(\.\d)? \(works at Lv [\d.]+ with [A-Z]{3} \d+\.\d(, INT \d+\.\d)?\)$/); // D-0457: attributes with one decimal // D-0334: INT's 1% on a non-battle skill
   });
 
   it('15. D-1112: a merc with three injuries goes down, stacks one, and fights on', () => {

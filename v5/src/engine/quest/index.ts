@@ -114,7 +114,7 @@ export function questChoices(s: GameState): Choice[] {
         const n = mercNo(s, m.id), at = plan.squad.indexOf(m.id);
         if (at >= 0) {
           out.push({ id: `x${n}`, label: `Remove ${m.name}`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'remove' } });
-          if (at > 0) out.push({ id: `u${n}`, label: `Move ${m.name} up to ${at}`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'up' } });
+          if (at > 0) out.push({ id: `u${n}`, label: `Move ${m.name} up to slot ${at}`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'up' } });
         } else if (plan.squad.length < sel.size) {
           out.push({ id: `a${n}`, label: `Add ${m.name} (Power ${power(s, m)}, HP ${m.hp}/${maxHp(m)}, injuries ${m.injuries.length}/${P.roster.maxInjuries}; a down: ${downText(m, dealtStar(sel))})`, group: 'squad', cmd: { t: 'squad', unit: m.id, op: 'add' }, preview: { power: power(s, m), injuries: m.injuries.length, hp: m.hp, maxHp: maxHp(m) } });
         }

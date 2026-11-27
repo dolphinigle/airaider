@@ -45,10 +45,16 @@ export function threatStakes(s: GameState, q: Quest): string {
   const [lo, hi] = takeRange(q);
   return `if left by ${by} or lost: the ${t.kind === 'debt' ? 'debt collectors' : 'raiders'} take ${lo}-${hi} gold (2-3x its pay) and everyone is "${k.label}" (−${Math.abs(k.points)} Morale points, fading over ${k.weeks} weeks)${t.kind === 'debt' ? '; the debt stays either way' : ''}`;
 }
-/** The card's threat line: what it is, the weeks left, one try, the stakes. */
+/** D-1142: a threat card's deadline counted as the paper's COMING UP counts it (its due week from now), so the board and the paper
+ *  read one number: "due this week", "due next week", "due in 3 weeks". */
+export function dueText(s: GameState, q: Quest): string {
+  const n = (q.stands ?? s.week) - s.week;
+  return n <= 0 ? 'due this week (its last chance)' : n === 1 ? 'due next week' : `due in ${n} weeks`;
+}
+/** The card's threat line: what it is, its deadline (dueText), one try, the stakes. */
 export function threatLine(s: GameState, q: Quest): string {
-  const t = q.threat!, left = (q.stands ?? s.week) - s.week + 1, what = t.kind === 'raid' ? 'RAID' : t.kind === 'debt' ? `DEBT COLLECTORS (${FACTION[t.faction ?? '']?.name ?? t.faction})` : `ESCAPE (${t.name ?? t.unit})`;
-  return `THREAT ${what}: ${left <= 1 ? 'its last week' : `${left} weeks left`}, one try; ${threatStakes(s, q)}`;
+  const t = q.threat!, what = t.kind === 'raid' ? 'RAID' : t.kind === 'debt' ? `DEBT COLLECTORS (${FACTION[t.faction ?? '']?.name ?? t.faction})` : `ESCAPE (${t.name ?? t.unit})`;
+  return `THREAT ${what}: ${dueText(s, q)}, one try; ${threatStakes(s, q)}`;
 }
 
 /** The card's title and hook (fixed words: the card is the warning, its stakes must read exactly; no AI card call). */

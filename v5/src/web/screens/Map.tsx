@@ -5,7 +5,7 @@
 // chronicle, D-1121), and the hovered territory outlined with its name. `MapWalk`: the dispatch walk, a dotted path base → pin that a
 // token walks in a few seconds (a click skips). The engine's mapView is the data; the text UI's `map` screen lists the same places.
 
-import { useEffect, useRef, useState, type MouseEvent } from 'react';
+import { createContext, useContext, useEffect, useRef, useState, type MouseEvent, type RefObject } from 'react';
 import { BIOMES, FACTIONS, FACTION_LAND, MAP_BIO, MAP_H, MAP_W, cellX, cellY, homeAt, mapView, ownerAt, placeOf, questPlace, territoryCells, type MapPin } from '../../engine/index';
 import { locationAt } from '../../engine/data';
 import type { GameState } from '../../engine/types';
@@ -35,10 +35,42 @@ const LAND_RECTS = FACTION_LAND.flatMap((f, c) => (f ? [{ c, f }] : []));
 /** The name a territory shows on hover. */
 const nameOf = (s: GameState, id: string): string => (id === 'base' ? "The company's base" : homeAt(id)?.name ?? locationAt(id)?.name ?? id);
 
-/** A text label drawn over the painting, with a dark halo for contrast on any ground. */
-const Label = ({ x, y, text, size = 0.42, bold = false }: { x: number; y: number; text: string; size?: number; bold?: boolean }) => {
+/** D-1142 (D-1137's browser check: about 7 px at 1024 wide): the screen pixels a map cell spans, so a label never drops under
+ *  LABEL_MIN_PX however narrow the frame (at wide frames the cell-sized label is bigger and stays); `placed`: the labels drawn so far
+ *  this render, in cell units, so a grown label that would sit on an earlier one moves down below it. */
+type Box = { l: number; r: number; t: number; b: number };
+const MapText = createContext<{ k: number; placed: Box[] | null }>({ k: 30, placed: null });
+const LABEL_MIN_PX = 11;
+function useCellPx(el: RefObject<SVGSVGElement | null>): number {
+  const [k, setK] = useState(30);
+  useEffect(() => {
+    const node = el.current;
+    if (!node || typeof ResizeObserver === 'undefined') return;
+    const read = (): void => { const w = node.getBoundingClientRect().width; if (w > 0) setK(w / MAP_W); };
+    read();
+    const ro = new ResizeObserver(read);
+    ro.observe(node);
+    return () => ro.disconnect();
+  }, [el]);
+  return k;
+}
+
+/** A text label drawn over the painting, with a dark halo for contrast on any ground; at least LABEL_MIN_PX on screen, clear of the labels before it. */
+const Label = ({ x, y: y0, text, size: cells = 0.42, bold = false }: { x: number; y: number; text: string; size?: number; bold?: boolean }) => {
+  const { k, placed } = useContext(MapText), size = Math.max(cells, LABEL_MIN_PX / k);
   const half = Math.min(MAP_W / 2, text.length * size * 0.28); // about half its width, so a label near the edge stays on the map
-  return <text x={Math.max(half + 0.1, Math.min(MAP_W - half - 0.1, x))} y={y} className={`wm-label${bold ? ' b' : ''}`} fontSize={size} textAnchor="middle">{text}</text>;
+  const cx = Math.max(half + 0.1, Math.min(MAP_W - half - 0.1, x));
+  let y = y0;
+  if (placed) {
+    const box = (yy: number): Box => ({ l: cx - half, r: cx + half, t: yy - size * 0.85, b: yy + size * 0.3 });
+    for (let i = 0; i < 4; i++) {
+      const a = box(y), hit = placed.find(o => a.l < o.r && o.l < a.r && a.t < o.b && o.t < a.b);
+      if (!hit) break;
+      y = hit.b + size * 0.85 + 0.02;
+    }
+    placed.push(box(y));
+  }
+  return <text x={cx} y={y} className={`wm-label${bold ? ' b' : ''}`} fontSize={size} textAnchor="middle">{text}</text>;
 };
 
 /** A quest's pin: the enemy's portrait in a ring at its territory's middle; a won mark beside it. */
@@ -61,6 +93,7 @@ const WonMark = ({ x, y, n }: { x: number; y: number; n: number }) => (
 
 export function WorldMap({ s, cs, send }: ScreenProps) {
   const v = mapView(s), [hover, setHover] = useState<string | null>(null), box = useRef<SVGSVGElement>(null);
+  const cellPx = useCellPx(box);
   const onMove = (e: MouseEvent<SVGSVGElement>): void => {
     const r = box.current?.getBoundingClientRect();
     if (!r) return;
@@ -73,6 +106,7 @@ export function WorldMap({ s, cs, send }: ScreenProps) {
       <ScreenHead title="World map" icon="🗺️" cs={cs} send={send} right={<span className="wm-base" data-testid="map-biome">{v.base.line}</span>} />
       <div className="wm-frame">
         <img src={IMG} alt="The world map" className="wm-img" draggable={false} />
+        <MapText.Provider value={{ k: cellPx, placed: [] }}>
         <svg ref={box} className="wm-over" viewBox={`0 0 ${MAP_W} ${MAP_H}`} preserveAspectRatio="none" onMouseMove={onMove} onMouseLeave={() => setHover(null)}>
           {LAND_RECTS.map(({ c, f }) => <rect key={c} x={cellX(c)} y={cellY(c)} width={1} height={1} fill={BANNER[f]} className="wm-tint" />)}
           {hc.length > 0 && <path d={outline(hc)} className="wm-hover" />}
@@ -90,6 +124,7 @@ export function WorldMap({ s, cs, send }: ScreenProps) {
           {v.quests.map(p => <QuestPin key={p.quest!.id} p={p} />)}
           {hp && hover && (() => { const [x, y] = mid(hp.cell); return <Label x={x} y={Math.max(0.6, y - 0.8)} text={`${nameOf(s, hover)} · ${hp.biomeName}`} size={0.44} bold />; })()}
         </svg>
+        </MapText.Provider>
       </div>
       <p className="note wm-foot">
         {v.base.line}, at the {v.base.region}{v.moved ? `; the base took the only cell of ${v.moved.name}, which moved next door` : ''}.
