@@ -1,7 +1,8 @@
 // engine/relations/moodlets: D-1123, the Morale moodlets (D-1103 points 434, 443-445, 447; design/relationships.artifact.html "The Morale
 // moodlets"). A general system for temporary Morale: a moodlet has points and a length in weeks and fades evenly week by week (a 6-week
 // moodlet counts 6/6, 5/6 ... 1/6 of its points); length 0 is "while", held at full points until its writer drops it. A point is 1% of the
-// Morale the merc's level needs (P.morale.forLevel): Morale = points × 1% × that, rounded, at least 1. Each kind is counted once: a new
+// Morale the merc's level needs (P.morale.forLevel): Morale = points × 1% × that, rounded, at least 1; a kind with a fixed `morale` gives
+// that at every level instead (Beside a rival −1, D-1103 point 516; moodletMoraleOf). Each kind is counted once: a new
 // one of a kind replaces the old. setMorale adds moodletMorale as one more term. Pure: params and types only.
 
 import { P } from '../params';
@@ -19,6 +20,15 @@ export function pointsMorale(points: number, level: number): number {
   if (Math.abs(points) < 1e-9) return 0;
   const f = P.morale.forLevel, need = f[Math.max(0, Math.min(f.length - 1, Math.round(level)))] ?? 0;
   return Math.sign(points) * Math.max(1, Math.round(Math.abs(points) * P.moodlets.pointShare * need));
+}
+
+/** A moodlet's Morale this week at a level, its points `pts` faded: a kind with a fixed Morale (D-1103 point 516: Beside a rival, −1 at every
+ *  level) gives that, faded by the same share as its points (rounded, at least 1, its sign kept); every other kind pointsMorale. */
+export function moodletMoraleOf(md: Moodlet, pts: number, level: number): number {
+  const fixed = P.moodlets.kinds[md.kind]?.morale;
+  if (fixed == null) return pointsMorale(pts, level);
+  if (Math.abs(pts) < 1e-9 || Math.abs(md.points) < 1e-9) return 0;
+  return Math.sign(fixed) * Math.max(1, Math.round(Math.abs(fixed * (pts / md.points))));
 }
 
 /** A kind's label (P.moodlets.kinds), or the kind itself. */
@@ -43,7 +53,7 @@ export function moodletRows(m: Pick<Merc, 'moodlets' | 'level'>, week: number): 
   return (m.moodlets ?? []).flatMap(md => {
     const pts = moodletPoints(md, week);
     if (Math.abs(pts) < 1e-9) return [];
-    return [{ kind: md.kind, label: moodletLabel(md.kind), points: Math.round(pts * 100) / 100, morale: pointsMorale(pts, m.level), left: md.weeks <= 0 ? null : md.weeks - (week - md.week) }];
+    return [{ kind: md.kind, label: moodletLabel(md.kind), points: Math.round(pts * 100) / 100, morale: moodletMoraleOf(md, pts, m.level), left: md.weeks <= 0 ? null : md.weeks - (week - md.week) }];
   });
 }
 /** The moodlets' Morale this week (setMorale's term; mercs only). */

@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { P, choices, memoryText, newGame, step } from '../src/engine';
 import {
-  attracted, blurb, breakupChance, chemParts, chemistry, fixedOpinion, giveMoodlet, goodChance, joinKin, kinTie, kinWord, moodletMorale, moodletPoints,
+  attracted, blurb, breakupChance, chemParts, chemistry, fixedOpinion, giveMoodlet, goodChance, joinKin, kinTie, kinWord, moodletMorale, moodletPoints, moodletRows,
   nextStatus, opinion, opinionMoodlets, pairKey, pointsMorale, relationsStep, relationsView, relationsWeek, rollOrientation, romanceChance, seedPairs, spark, tieDamage, unitGone,
 } from '../src/engine/relations';
 import { newMerc } from '../src/engine/roster';
@@ -216,9 +216,18 @@ describe('D-1123 the Morale moodlets', () => {
   it('a point is 1% of the Morale the level needs, rounded, at least 1; the page table by level', () => {
     const f = P.morale.forLevel;
     expect([7, 10, 14, 18, 21].map(L => [f[L], ...[2, 5, 10, 15].map(p => pointsMorale(p, L))])).toEqual([
-      [21, 1, 1, 2, 3], [45, 1, 2, 5, 7], [83, 2, 4, 8, 12], [134, 3, 7, 13, 20], [189, 4, 9, 19, 28], // D-1132: the thresholds less the leeway (balance.md R34)
+      [21, 1, 1, 2, 3], [45, 1, 2, 5, 7], [83, 2, 4, 8, 12], [135, 3, 7, 14, 20], [190, 4, 10, 19, 29], // D-1133: the thresholds less the leeway, 1 at every level (balance.md R34)
     ]);
     expect([pointsMorale(-2, 3), pointsMorale(-15, 1), pointsMorale(0, 10)]).toEqual([-1, -1, 0]);
+  });
+  it('D-1133 (D-1103 point 516): Beside a rival is a fixed −1 Morale at every level; With a friend still reads its points', () => {
+    const m = newGame({ seed: 7 }).roster.mercs[0]!;
+    giveMoodlet(m, 'rival', 5);
+    giveMoodlet(m, 'friend', 5);
+    const at = (L: number) => { m.level = L; return moodletRows(m, 5).map(r => [r.kind, r.morale]); };
+    expect([1, 7, 14, 19, 21].map(at)).toEqual([1, 7, 14, 19, 21].map(L => [['rival', -1], ['friend', pointsMorale(2, L)]]));
+    expect([pointsMorale(2, 14), pointsMorale(2, 21)]).toEqual([2, 4]); // the friend's 2 points grow with the level; the rival's 1 does not
+    expect(moodletRows(m, 6)).toEqual([]); // both last the week they are given
   });
   it('fades evenly week by week; "while" ones hold; each kind counted once', () => {
     const md = { kind: 'married', points: 20, week: 10, weeks: 24 };

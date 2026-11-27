@@ -55,6 +55,10 @@
 // weeks). The Morale leeway (P.morale.forLevel one everyday moodlet lower, Lv 2 asks 0, Lv 3 4) moves every seed: seeds 1, 3, 4 and 6 first at
 // week 1 done (a trait's Morale at Lv 1 is 5% of Lv 2's threshold, now 0: m1 -1.95 -> -1.9), seed 2 week 13 done (a merc reaching its
 // level sooner at the lower threshold), seed 5 week 3 done; checked and regenerated on top of D-1131 (after its merge); no seed stuck.
+// And for D-1133 (2026-11-27, D-1103 point 516: Beside a rival a fixed 1 Morale, the leeway re-derived to 1 at every level so Lv 16-21 ask 1
+// more, R63's loot.ticketWeights written to the paper's fit): checked alone, the rival and the thresholds moved no snapshot (the rival differs
+// only from Lv 15, where it was 2, and the thresholds only from Lv 16). The ticket weights move only seed 1, first at week 30 end (a Prestige entry's id
+// pe494 -> pe493: one id fewer drawn before it, a pull that dealt another ticket); seeds 2-6 unchanged; regenerated; no seed stuck.
 // unstaffed base value, D-0490) is the only reason to regenerate: `npx tsx test/wp-golden-gen.ts --write`, with a decision saying why.
 // Subset while working: WP_GOLDEN_SEEDS=1,2 npx vitest run test/wp-golden.test.ts (the full check takes ~4 min).
 // And for D-1103 point 515 (2026-11-27: a lost or left raid takes its full 2-3x, into debt when the gold held is short; the raid clock 10-14 weeks, was 6-8): the first change is the week the next raid is drawn on the longer clock or a raid's take lands in full, seed 1 week 34 done, 3 week 48 done, 4 week 45 done, 5 week 17 done, 6 week 32 done; seed 2 unchanged; no seed stuck. Merged after D-1132 (the Morale leeway), the golden regenerated on both: against D-1132's own golden the first change is seed 1 week 31 done, 2 week 59 done, 3 week 40 done, 4 week 55 done, 5 week 17 done, 6 week 30 done (the raid clock and the full take).

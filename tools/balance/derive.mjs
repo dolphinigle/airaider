@@ -797,9 +797,11 @@ function deriveOnce(C) {
   // leeway. The walkthrough's merc sits within a Morale of most thresholds (the hull touches them), so one everyday moodlet against it
   // (Beside a rival, P.moodlets.kinds.rival: its points x pointShare x the Morale its level needs, rounded, at least 1: the engine's
   // pointsMorale) held it a level. So the level asks what the merc on the row below gets less that moodlet's Morale at its level, at most
-  // the designer's LEEWAY_MAX; read on the hull without it (no loop), checked on the written table (R34)
-  { const MD = C.P.moodlets, pts = Math.abs(MD.kinds.rival.points), raw = convexMinorant(mo.getsAt);
-    mo.moodletAt = (f, L) => Math.max(1, Math.round(pts * MD.pointShare * (f[Math.max(0, Math.min(f.length - 1, L))] ?? 0)));
+  // the designer's LEEWAY_MAX; read on the hull without it (no loop), checked on the written table (R34). D-1133 (D-1103 point 516: "rival
+  // should cost fixed moral at 1 i think"): the kind's fixed Morale where it has one (P.moodlets.kinds.rival.morale, the engine's
+  // moodletMoraleOf), at every level
+  { const MD = C.P.moodlets, rv = MD.kinds.rival, pts = Math.abs(rv.points), raw = convexMinorant(mo.getsAt);
+    mo.moodletAt = (f, L) => (rv.morale != null ? Math.abs(rv.morale) : Math.max(1, Math.round(pts * MD.pointShare * (f[Math.max(0, Math.min(f.length - 1, L))] ?? 0))));
     mo.leeway = mo.getsAt.map((_, L) => (L < 2 ? 0 : Math.min(T.LEEWAY_MAX, mo.moodletAt(raw, L - 1))));
     mo.rawForLevel = raw; }
   mo.forLevel = convexMinorant(mo.getsAt.map((g, L) => Math.max(0, g - mo.leeway[L])));
