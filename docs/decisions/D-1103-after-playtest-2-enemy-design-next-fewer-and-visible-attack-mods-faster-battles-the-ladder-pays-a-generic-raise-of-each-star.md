@@ -1262,3 +1262,9 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - Lotions: proposals follow.
 
 576. **Lotions are milk + honey + oil + salve; the Hygiene and Wellbeing T2 slots wait.** The designer, verbatim: "we can figure out the hygiene/wellbeing thing later." and, after Claude offered salve + oil with glassware, milk, honey or flowers: "lotion: milk + honey + oil + salve?" Claude agreed. So: lotions are a rich cream, milk + honey + oil + salve (was oil + fragrance), a route through the Pasture and the Apothecary apart from fragrance's still. Hygiene T2 (three goods after soap left) and Wellbeing T2 (lye scrub in soap's place for now) are settled later.
+
+577. **Gruel, soup, tea and opium.** Claude offered recipes for tea and opium. The designer, verbatim: "gruel: grain + water or vegetables + water. soup: fish + water or mushroom + water. - tea: flowers + sugar + honey + milk. opium: sweet resin + glassware + flowers". So:
+    - gruel: grain + water, or vegetables + water;
+    - soup: fish + water, or mushrooms + water;
+    - tea: flowers + sugar + honey + milk (a sweet blossom milk tea);
+    - opium: sweet resin + glassware + flowers (poppy milk in the resin, smoked from a glass lamp).
