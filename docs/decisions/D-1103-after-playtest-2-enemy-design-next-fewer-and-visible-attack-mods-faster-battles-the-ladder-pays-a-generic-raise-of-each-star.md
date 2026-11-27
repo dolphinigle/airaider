@@ -1234,3 +1234,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - lightning essence: steel + glassware (steel is T3 now; was iron);
     - frost essence: potion + water + salt (salt and water are the old freezing mix);
     - medicines: bandages + salve + potion (the physician's kit; was moonshine).
+
+568. **Eggs take no input.** The designer, verbatim: "i think its fine eggs dont take input, what do you think?" Claude agreed: hens forage for themselves around the yard, while cows, sheep and goats are fed. So: eggs are gathered at the Pasture with no input (was grain); milk, meat and wool keep their fodder (vegetables or grain).
