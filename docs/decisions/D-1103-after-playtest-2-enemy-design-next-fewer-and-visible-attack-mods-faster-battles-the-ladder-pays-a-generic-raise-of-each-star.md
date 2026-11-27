@@ -1280,3 +1280,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 580. **Bread is T2.** The designer, verbatim: "bread should be T2 i think." So: bread is T2 (was T3), still grain + salt; it can still fill the Food and thralls' Food T3 slots.
 
 581. **Preserved food in jars; bread T3 again, grain + eggs.** The designer, verbatim: "preserved food should be fish + salt + pottery or vegi + salt + pottery. change so bread is back to T3, and now grain + egg". So: preserved food is fish + salt + pottery or vegetables + salt + pottery (salted fish or pickles in jars; was smoked over wood for fish); bread is T3 again (point 580 undone) and made from grain + eggs (an egg-enriched loaf; was grain + salt).
+
+582. **Sweets and feast.** The designer, verbatim: "sweets should use bread + cheese + sugar + fruit. feast is meal + soup + jerky OR meal + soup + preserved food". So: sweets are bread + cheese + sugar + fruit (was grain + sugar + eggs + fruit); the feast is meal + soup + jerky, or meal + soup + preserved food (was meal + bread + cheese).
