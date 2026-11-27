@@ -176,7 +176,7 @@ describe('the board and the office (D-1103 points 397-402)', () => {
         hook: 'To the honoured captain, greetings. Her Radiance wonders, humbly, whether you might look into the demons near the volcano.' },
       { d: 'easy', f: 'woods', favour: { woods: 1.1 }, foot: 'Brought by Bryn, emissary of Elven Woods', weird: { kind: 'race', race: 'easterner' },
         hook: 'Where the town on trial lies grey and still, / the inquisitors wake. The fort shall bring them ill.' },
-      { d: 'easy', f: 'isles', favour: { isles: 1.1 }, foot: 'Brought by Dariush, trade captain of Southern Isles', weird: { kind: 'race', race: 'wolfkin' },
+      { d: 'easy', f: 'isles', favour: { isles: 1.1 }, foot: 'Brought by Dariush, trade captain of Southern Isles', weird: { kind: 'race', race: 'catfolk' },
         hook: 'Ahoy, friend! There be vampires at the empty chapel, and the Prince wants ’em gone. What say ye?' },
     ]); // Lv 1 easy cards: tiny budgets, so tenths of a point (10%; 30% with a weird mod)
   });

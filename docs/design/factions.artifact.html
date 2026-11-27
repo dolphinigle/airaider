@@ -421,7 +421,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <tr><td><b>Loot lean</b> <span class="tag ok">designer, point 411</span></td><td>One a faction, none shared (point 412): six factions lean one of the plain loot rows (Gold, Goods, Recruit ticket, Captive ticket, Material ticket, Lootbox); one leans <b>XP items</b> (the Skill XP row, every form: random, specific, generic); one leans <b>items</b> (the item rows: Raise and Add a skill, Healing potion, Attribute trade, Reroll an attack, Annul a skill); one has no loot lean. Which faction takes which of the three is Claude's pick.</td></tr>
       <tr><td><b>Item lean</b> <span class="tag ok">designer, point 411</span></td><td>The same for every faction: <b>Raise a skill</b> and <b>Skill XP</b>, in the specific form for its favoured skills.</td></tr>
       <tr><td><b>Style</b> <span class="tag">Claude's, point 411</span></td><td>One a faction: its race's Style (D-0299). Classical and Gothic are the two Styles with no race ("tastes beyond race", D-0299; no Demonkin or Celestial race, D-0826), so no faction favours them.</td></tr>
-      <tr><td><b>Favoured goods</b> <span class="tag ok">designer, point 599</span></td><td>Kept simple: a faction favours every good its production buildings make, the buildings its favoured skills work (each of the 16 has one home). The Northern Jarldom works none (Melee, Leadership), so it shares the Brewery with the Catfolk Bazaar: mead halls (Claude's pick). A tier with none of its goods draws its lower goods as the pool expands (point 378): the Wolfkin and the Orcs have no T3 good, the Elves no T4.</td></tr>
+      <tr><td><b>Favoured goods</b> <span class="tag ok">designer, point 599</span></td><td>Kept simple: a faction favours every good its production buildings make, the buildings its favoured skills work (each of the 16 has one home). Animal Handling moved from the Southern Isles to the Northern Jarldom, so every faction works one (point 600): northern herders, sheep and wool. A tier with none of its goods draws its lower goods as the pool expands (point 378): the Northern Jarldom has no T3 or T4 good, the Wolfkin and the Orcs no T3, the Elves no T4.</td></tr>
     </tbody>
   </table></div>
   <h3>Who they are</h3>
@@ -445,9 +445,9 @@ const ROSTER = [
     voice: 'Short and blunt. The job, the danger, the pay; nothing else.',
     line: 'Jarl Hrolf sends me. Raiders at the east pass. Bring blades. Silver when it is done.',
     banner: ['#4a5560', '#f1f1ec'], mark: 'crossed white axes on slate',
-    lean: 'Recruit ticket', skills: ['Melee', 'Leadership'], traits: ['Tough', 'Brave'],
+    lean: 'Recruit ticket', skills: ['Melee', 'Leadership', 'Animal Handling'], traits: ['Tough', 'Brave'],
     backgrounds: ['Soldier', 'Officer', 'Sailor'], styles: ['Rustic'],
-    goodsFrom: ['Brewery'],
+    goodsFrom: ['Pasture'],
     t5: 'Training Ground' },
   { name: 'Western Kingdom', race: 'westerner', home: 'The royal castle',
     leader: 'King', envoy: 'A knight of the court',
@@ -478,9 +478,9 @@ const ROSTER = [
     voice: 'A pirate captain, for fun: "ahoy", "ye", "be", loud and cheerful.',
     line: 'Ahoy, friend! There be smugglers in the north cove, and the Prince wants ’em gone. Fair pay, and a barrel of rum for yer trouble. What say ye?',
     banner: ['#d99a2b', '#1f7a73'], mark: 'a sun over waves on saffron',
-    lean: 'Goods', skills: ['Cooking', 'Crafting', 'Animal Handling'], traits: ['Diligent', 'Kind'],
+    lean: 'Goods', skills: ['Cooking', 'Crafting'], traits: ['Diligent', 'Kind'],
     backgrounds: ['Farmer', 'Cook', 'Artisan'], styles: ['Tropical'],
-    goodsFrom: ['Kitchen','Workshop','Pasture'],
+    goodsFrom: ['Kitchen','Workshop'],
     t5: 'Kitchen' },
   { name: 'Wolfkin Tribes', race: 'wolfkin', home: 'The hunting camps of the deep forest',
     leader: 'Chieftain', envoy: 'A warrior',
@@ -576,7 +576,7 @@ const sk = count(SKILLS, f => f.skills), st = count(STYLES, f => f.styles), bg =
 const t5 = ROSTER.map(f => [f.t5, ROSTER.filter(g => g.t5 === f.t5).length]);
 const work = count(SKILLS.filter(s => !BATTLE.includes(s)), f => f.skills);
 const pb = count(Object.keys(PROD), f => f.goodsFrom);
-const skillHome = ROSTER.every(f => f.goodsFrom.every(b => f.skills.includes(PROD[b].skill.split(' (')[0]) || f.name === 'Northern Jarldom'));
+const skillHome = ROSTER.every(f => f.goodsFrom.length === f.skills.filter(s => Object.values(PROD).some(p => p.skill.split(' (')[0] === s)).length && f.goodsFrom.every(b => f.skills.includes(PROD[b].skill.split(' (')[0])));
 const sizes = ROSTER.map(f => [short(f), f.skills.length >= 2 && f.skills.length <= 3 && f.backgrounds.length >= 2 && f.backgrounds.length <= 3 && f.styles.length === 1 && f.goodsFrom.length >= 1 ? 1 : 0]);
 const knownSkill = ROSTER.every(f => f.skills.every(s => SKILLS.includes(s))) && ROSTER.every(f => f.goodsFrom.every(b => PROD[b])) && ROSTER.every(f => f.backgrounds.every(b => BACKGROUNDS.includes(b)) && f.styles.every(s => STYLES.includes(s)) && [...PLAIN_ROWS, 'XP items', 'Items', null].includes(f.lean));
 const rows = [
@@ -588,7 +588,7 @@ const rows = [
   ['T5 blueprints: one building each, never shared', verdict(t5, n => n === 1) + ` (${ROSTER.length} of 45 buildings; the rest come from other sources, point 410)`],
   ['Loot leans: the 6 plain rows, XP items, items and none, exactly one faction each (point 412)', verdict(lr, n => n === 1)],
   ['Backgrounds: at most one home', verdict(bg, n => n <= 1) + `; without a home: ${homeless(bg).join(', ') || 'none'} (28 backgrounds, 27 places; the Courtier waits for the shelved hostile factions\u2019 vampire court)`],
-  ['Favoured goods: every production building has one home, the faction whose skill works it; the Northern Jarldom (no production skill) shares the Catfolk Bazaar\u2019s Brewery (point 599)', verdict(pb, n => n === 1 || n === 2) + (skillHome ? '' : '; a building off its faction\u2019s skills') + `; shared: ${pb.filter(([, n]) => n > 1).map(([b]) => b).join(', ')}`],
+  ['Favoured goods: every production building has one home, the faction whose skill works it; every faction works at least one (points 599-600)', verdict(pb, n => n === 1) + (skillHome ? '' : '; a faction\u2019s buildings are not exactly its skills\u2019')],
   ['Sizes: 2-3 skills, 2-3 backgrounds, one style, one loot lean, at least one production building', verdict(sizes, n => n === 1)],
   ['Every name is one the game has', knownSkill ? 'yes' : 'no'],
 ];
