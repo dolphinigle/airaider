@@ -1228,3 +1228,9 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - Claude's picks: moonshine stays T3 (it needs a still; grog T2 → moonshine T3 → liqueur T4), and incense goes to T3 (a costly temple luxury; its slot is Hygiene T3), moving from Luxury's T2 pool to the T3 one;
     - bricks T2 as a T2 building material, glassware the T3 one;
     - gloves and boots stay: boots T2 must sit two tiers below fine boots T4, and gloves (leather lined with wool) are the finer work; gloves were a status item.
+
+567. **Smokeleaf back to T1; the tiers settled; the recipes reassessed.** The designer, verbatim: "oh right smokeleaf needed for entertainment. move smokeleaf to t1 then, all farm is t1 is ifne. ok i think with that changes the tiers sems correct. pls reassess the recipes." So: smokeleaf is T1 again, so the whole Farm is T1 and smokeleaf is back among Entertainment's T1 options (smokeleaf or stone). The tiers are settled: 31 goods at T1, 29 at T2, 27 at T3 and 26 at T4. Claude reassessed every recipe against them; four change and the rest hold:
+    - incense: smokeleaf + herbs + honey (leaf and herbs bound with honey, as old temple incense was), so the T3 good no longer rests on two T1 inputs;
+    - lightning essence: steel + glassware (steel is T3 now; was iron);
+    - frost essence: potion + water + salt (salt and water are the old freezing mix);
+    - medicines: bandages + salve + potion (the physician's kit; was moonshine).

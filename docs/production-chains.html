@@ -229,7 +229,7 @@ td .chips + .chips { margin-top: 4px; }
         <tr><td class="name">Hygiene · Bathhouse</td><td>hot bath (wood), <span class="chg">sand scrub (sand)</span></td><td>soap, very hot bath (coal), bath oil, <span class="chg">lye</span></td><td>towels (wool), bath salts, wash basins (pottery), <span class="chg">incense</span></td><td>steam room, hair dye, perfume, <span class="chg">lotions</span></td></tr>
         <tr><td class="name">Clothing · Laundry</td><td>linen, <span class="chg">rags</span></td><td>basic clothes, boots, leather, <span class="chg">hats</span></td><td>belts, cloak, gloves, <span class="chg">winterwear, armaments</span></td><td>fine clothes, jewelry, fine boots, <span class="chg">mail</span></td></tr>
         <tr><td class="name">Medicine · Infirmary</td><td>herbs, <span class="chg">mushrooms, linen</span></td><td>bandages, salve, splints (planks), <span class="chg">candles</span></td><td>potions, surgery (iron tools), <span class="chg">wound wash (moonshine)</span>, <span class="chg">holy water</span></td><td>medicines, spirit essence, <span class="chg">fine surgery (steel tools), prosthetics (machinery)</span> <span class="was">anaesthetic</span></td></tr>
-        <tr><td class="name">Entertainment · Common Room</td><td><span class="was">Common Room</span> <span class="chg">stone</span></td><td><span class="was">Den, Drums</span> games, <span class="chg">instruments, pipeweed</span></td><td><span class="was">Brawling Cage</span> <span class="chg">reading (books), fireworks (bombs), sweet resin, art, figurines</span>, fortune telling (charms)</td><td><span class="was">Theatre, Painting</span> magicians, gem lights, <span class="chg">opium den, fine art</span></td></tr>
+        <tr><td class="name">Entertainment · Common Room</td><td><span class="was">Common Room</span> <span class="chg">smokeleaf, stone</span></td><td><span class="was">Den, Drums</span> games, <span class="chg">instruments, pipeweed</span></td><td><span class="was">Brawling Cage</span> <span class="chg">reading (books), fireworks (bombs), sweet resin, art, figurines</span>, fortune telling (charms)</td><td><span class="was">Theatre, Painting</span> magicians, gem lights, <span class="chg">opium den, fine art</span></td></tr>
         <tr><td class="name">Luxury · Dormitory (new)</td><td><span class="chg">hides</span> (fixed)</td><td><span class="chg">furniture</span> + 2 of the merc's own picks</td><td><span class="chg">cushions</span> + 2 picks</td><td><span class="chg">luxury furniture</span> + 2 picks</td></tr>
         <tr><td class="name">Thralls' Food · Thrall Mess</td><td><span class="was">Turnips</span> <span class="chg">raw vegetables</span>, water</td><td>gruel, <span class="was">wooden bowls</span> <span class="chg">grog</span>, milk, fish</td><td>bread, meat scraps, cheese, beer</td><td>roast reward, meal, glassware, wine</td></tr>
         <tr><td class="name">Thralls' Discipline · Discipline Yard</td><td>hauling wood, scutching flax</td><td>rope binds, breaking stone, hauling planks, leather straps</td><td>irons (iron tools), venom (poison), cages, cudgels (practice weapons)</td><td>steel irons (steel tools), beasts, dark rites (dark essence), brands (fire essence)</td></tr>
@@ -237,7 +237,7 @@ td .chips + .chips { margin-top: 4px; }
       </tbody>
     </table></div>
     <div class="open">
-      <div class="pt ok"><p><b>The T1 variants</b> (points 546, 549, 552, 555). Several needs offer more than one T1 good, and a scenario picks one: Hygiene wood or sand; Medicine herbs, mushrooms or linen; Entertainment's T1 is stone alone (smokeleaf is T2, point 566). Luxury's T1 is fixed: hides. A pick that takes a good another need also offers must give that need a different good.</p></div>
+      <div class="pt ok"><p><b>The T1 variants</b> (points 546, 549, 552, 555). Several needs offer more than one T1 good, and a scenario picks one: Hygiene wood or sand; Medicine herbs, mushrooms or linen; Entertainment smokeleaf or stone. Luxury's T1 is fixed: hides. A pick that takes a good another need also offers must give that need a different good.</p></div>
       <div class="pt ok"><p><b>Luxury, the special need</b> (points 531-540). The Dormitory serves it and becomes a need building: one Maid slot (Athletics), Effectiveness and tier steps, with its rooms and room relics kept. Its four fixed goods are hides (point 549), furniture, cushions and luxury furniture. At T2, T3 and T4 each merc also has 2 goods of its own, picked once by the game's AI from that tier's fixed pool to fit the merc (its bio, traits and background). The picks may overlap with other needs, and they show as chips on the recruit and merc cards. They are optional extras: every level is reachable without them. Later, each merc's bedroom is drawn from these goods (FT-046).</p></div>
       <div class="pt ok"><p><b>Buildings.</b> Every production building unlocks at T1 except the Laboratory, which keeps T3 (points 526, 547, 548). The Common Room has one Entertainer slot, like every need building (point 532). The new Atelier (Job: Artist, Artistry; point 553) makes games, instruments, figurines, art and fine art. The new Scriptorium (Job: Scribe, Lore; points 561-562; the Library's job is renamed Librarian) makes parchment, ink and books. The new <b>Brewery</b> (Job: Brewer, Roguery: the moonshiner and bootlegger; point 558) makes the drinks, so Cooking is narrower. Grog is also a Drink option for scenarios (point 522). The thralls keep three needs, re-derived on paper later (point 543).</p></div>
       <div class="pt ok"><p><b>The goods list is complete</b> (point 555). The recipes shown are for now: every recipe and toggle is reworked later, with the paper's balance of the goods economy.</p></div>
@@ -773,7 +773,7 @@ const PLAN = [
   ["Farm", "Nature", [
     ["vegetables", 1, null, "the first crop"], ["grain", 1, null, "the first crop"], ["flax", 1, null, "the first fibre"],
     ["fruit", 1, null, "orchard; a Food T1 option"], ["flowers", 1, null, "wild and garden flowers"],
-    ["smokeleaf", 2, null, "a cured leaf crop: pipeweed, incense and resin"]]],
+    ["smokeleaf", 1, null, "a cured leaf crop; an Entertainment T1 option"]]],
   ["Pasture", "Animal Handling", [
     ["eggs", 1, [["grain"]], "hens are the cheapest animal"], ["milk", 1, [["vegetables"], ["grain"]], "goats"],
     ["meat", 2, [["vegetables"], ["grain"]], "fed up for slaughter"], ["wool", 2, [["vegetables"], ["grain"]], "sheep"],
@@ -816,7 +816,7 @@ const PLAN = [
     ["bandages", 1, [["linen"]], "linen strips, boiled"],
     ["salve", 2, [["herbs", "oil"]], "rubbed on"], ["pipeweed", 2, [["smokeleaf", "woodenware"]], "cured and smoked in a pipe"],
     ["potion", 3, [["herbs", "moonshine", "glassware"]], "drunk; glassware is the bottle"], ["sweet resin", 3, [["smokeleaf", "honey"]], "the leaf's resin pressed with honey"],
-    ["medicines", 4, [["bandages", "salve", "moonshine"]], "the physician's kit"], ["tea", 4, [["herbs", "water", "honey", "milk"]], "milk tea with honey (D-1043: a hard recipe); the pot is a tool, not used up"],
+    ["medicines", 4, [["bandages", "salve", "potion"]], "the physician's kit"], ["tea", 4, [["herbs", "water", "honey", "milk"]], "milk tea with honey (D-1043: a hard recipe); the pot is a tool, not used up"],
     ["opium", 4, [["flowers", "sweet resin"]], "poppy milk worked into the resin, smoked in the den"]]],
   ["Kitchen", "Cooking", [
     ["gruel", 1, [["grain", "water"], ["mushrooms", "water"]], "the thralls' bowl"],
@@ -834,10 +834,10 @@ const PLAN = [
     ["mulled wine", 4, [["wine", "honey", "herbs"]], "served hot"], ["liqueur", 4, [["moonshine", "juice", "sugar"]], "the refined one"]]],
   ["Shrine", "Spirit", [
     ["charms", 1, [["wood", "herbs"]], "carved wood stuffed with herbs"],
-    ["incense", 3, [["smokeleaf", "oil"]], "a costly temple luxury"], ["candles", 2, [["honey"]], "beeswax"],
+    ["incense", 3, [["smokeleaf", "herbs", "honey"]], "leaf and herbs bound with honey: a costly temple luxury"], ["candles", 2, [["honey"]], "beeswax"],
     ["holy water", 3, [["water", "salt"]], "salted and blessed"], ["spirit essence", 4, [["charms", "holy water"]], "charms steeped in holy water (was oil)"]]],
   ["Laboratory", "Magic (opens at T3)", [
-    ["magic scrolls", 3, [["parchment", "ink", "potion"]], "a spell inked with a potion (D-0989)"], ["lightning essence", 4, [["iron", "glassware"]], "a charged jar"], ["frost essence", 4, [["potion", "water"]], "chilled water"],
+    ["magic scrolls", 3, [["parchment", "ink", "potion"]], "a spell inked with a potion (D-0989)"], ["lightning essence", 4, [["steel", "glassware"]], "a charged jar with a steel core"], ["frost essence", 4, [["potion", "water", "salt"]], "a potion in salted water: the old freezing mix"],
     ["fire essence", 4, [["moonshine", "coal"]], "liquid fire"], ["dark essence", 4, [["beasts", "ink"]], "a beast's blood in ink"], ["strong fertilizer", 4, [["lightning essence", "fertilizer"]], "charged manure"]]],
   ["Scriptorium", "Lore", [
     ["parchment", 1, [["hides"], ["flax"]], "scraped hide or flax paper"], ["ink", 2, [["coal", "oil"]], "soot ink"],
