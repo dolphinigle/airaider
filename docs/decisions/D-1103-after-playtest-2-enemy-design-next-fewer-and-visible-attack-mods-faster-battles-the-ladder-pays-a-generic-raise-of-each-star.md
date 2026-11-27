@@ -1400,3 +1400,7 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - the pass starts from the Core Balancing Table and the opening walkthrough (the paper's "golden" playthrough), re-derived with the new goods;
     - the new goods' decay and the building materials (FT-048: not always wood, no "a or b") are Claude's, on the existing rules;
     - still open for the designer before the pass: the thralls' Terror per good at 2 / 4 / 4 / 4 goods a tier (Claude's lean: the same rule as Quarters, the table holds).
+
+607. **With Quarters, T1 still asks 5 goods.** The designer, verbatim: "so for example, with the seventh need, prior to it we need 5/6 of the T1 goods to advance to T2 i think? with 7 we still want to require 5/7 instead for starters, but for T2 -> T3 youll have to see if its better to +1 or just keep same as b4." So (balance.md R36, target completeness):
+    - at T1 a merc turns on 5 Morale goods to reach T2, as before: now 5 of 7 (71%), was 5 of 6 (83%); the seventh need does not make the opening harder;
+    - from T2 on, the goods pass decides on paper whether a tier asks one more good than before or the same count, with the Core Balancing Table holding (point 606).

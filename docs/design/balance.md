@@ -334,7 +334,8 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - Designer: "i told you earlier right we have this number the "target completeness", for each tier. This is the "how much of maximum if we do all the previous tier morale stuffs we need to complete to advance to next tier"." (2026-11-18); "target completeness: i mean its should e the same right? there is a % on each levela s a ROUGH GUIDELINE?" (D-1100 point 20).
 - **Reads:** the tier peaks: a merc's Morale goods there over the tier's full set.
 - **Check:** none (a guideline, shown in the morale block, not an indicator).
-- **Status:** holds (a guideline, D-1100 point 20).
+- **The seventh need, Quarters** (D-1103 point 607): the designer, verbatim: "so for example, with the seventh need, prior to it we need 5/6 of the T1 goods to advance to T2 i think? with 7 we still want to require 5/7 instead for starters, but for T2 -> T3 youll have to see if its better to +1 or just keep same as b4." So at T1 a merc still turns on 5 goods to reach T2, now 5 of 7 (71%; was 5 of 6, 83%); from T2 on, the goods pass decides on paper whether the count is one more or the same, with the Core Balancing Table holding (point 606).
+- **Status:** holds (a guideline, D-1100 point 20); the seventh need's counts are set in the goods pass.
 
 **R37. Thralls are pegged to mercs:** one master to four thralls at equal levels, a thrall works by the merc's formula, and its upkeep T = ¾ × (a merc's Morale goods + its share of the staff service + its wage); a thrall gets the same staff service share a merc gets (D-1067).
 - Designer: "ok good. lets put z = 3/4 then. so this PEGS one thing right, where a thrall UPKEEP is only 3/4 what a merc upkeep would be? this is the key PEG?" (D-1060); "btw for the quantity you suggest (the 4/1/1), merc needs have entertainer slots right? did you put that into calculation?" (D-1064); "make entertainer provide BOTH MORALE AND TERROR" (D-1067).
