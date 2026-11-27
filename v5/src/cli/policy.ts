@@ -41,6 +41,7 @@ import {
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, tierMaterials, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
 import { rumoured, takeRange } from '../engine/events';
+import { levelTier } from '../engine/loot/table';
 import { EMBASSY, decayAt, favourKey } from '../engine/factions';
 import { TOGGLE_LIFT, baseSlots, goodLevel, levelCap, hasWorkerJob, workerW, workerWp, itemDrawShare, rationDraw, needItems, needServing, openSlots, seedGold, servedItems, toggleCap, toggleLevel, toggleUnits, unlockedGoods } from '../engine/base';
 
@@ -214,6 +215,12 @@ export const HABITS = {
   // made like the next tier's. false: the habit before D-1140 (seeds 2 and 3 spent the opening's clay on seven buildings in week 2, never
   // bought the clay yield, built nothing more and lost every merc over Drink and Food with 250-390 gold idle)
   materialSource: true,
+  // D-1140: a company whose Prestige dipped gets its Prestige buildings back first: re-enabling a standing, staffed Prestige building's
+  // research is freed for like a Prestige research (prestigeAct); a building worked while dimmed is staffed (unstaffedPrestige); a
+  // researched Prestige building a dip switched off still waits to be staffed (prestigeOpenBlocked); and the Prestige the staffing
+  // holds counts a building whose workers go on this week's quest at one new hand's (neededPrestige). false: the habits before D-1140
+  prestigeRevive: true,
+  feedFirst: true,        // D-1140: the stall's price of this week's Food and Drink shortfall is kept from every other buy (feedKeep)
   // D-0449 to D-0452: the five basic rations (every merc draws Food, Drink, Hygiene, Clothing and Medicine from the stock from week 1;
   // Food and Drink short three weeks in a row and a merc leaves; every Medicine good out and the wounded stay wounded)
   rationPush: { Drink: 70, Medicine: 45, Hygiene: 30, Clothing: 25 } as Record<string, number>, // the research, build or yield node that first makes a need's ration good scores this much more (Food: foodBasePush)
@@ -292,7 +299,21 @@ const feesDue = (s: GameState): number => {
   const beds = inf && k >= 0 ? inf.jobs[k]?.workers ?? [] : [];
   return s.roster.mercs.reduce((a, m) => a + (m.injuries.length && beds.includes(m.id) ? healFee(m) : 0), 0);
 };
-export const goldReserve = (s: GameState): number => Math.max(5, HABITS.wageReserveWeeks * weeklyWages(s) + feesDue(s)) + winterKeep(s);
+export const goldReserve = (s: GameState): number => Math.max(5, HABITS.wageReserveWeeks * weeklyWages(s) + feesDue(s)) + winterKeep(s) + feedKeep(s);
+/**
+ * D-1140: this week's Food and Drink at the stall: what the week's draw of each leave ration good lacks past its stock and this week's
+ * making (last week's), at the stall's price, is kept from every other buy (D-1130's rule, the food that keeps the company
+ * fed first, for this week): seed 7 built the Laundry, the Common Room, the Infirmary, its beds and a room in weeks 13-16 while its water
+ * was out and its mercs Thirsty, the stall's water unbought, and emptied by week 20. rationAct spends it.
+ */
+const FEED = new WeakMap<GameState, number>();
+function feedKeep(s: GameState): number {
+  if (!HABITS.feedFirst || !stallGoods(s).length) return 0;
+  return memo(FEED, s, () => leaveDraws(s).reduce((a, [g, d]) => {
+    const short = d - (s.stock[g] ?? 0) - (isHalt(s) && halted(g) ? 0 : s.base.flows[g]?.made ?? 0); // last week's making (the Week plan's projection is too slow to read here)
+    return a + (short > 1e-9 && onStall(s, g) ? stallCost(s, g, Math.ceil(short - 1e-9)) : 0);
+  }, 0));
+}
 /**
  * E-0376: the first winter's Food bundle (the opening gold carries it, balance-numbers.md "opening"): from the forecast until the halt
  * ends, while the halted food in stock cannot feed one week, a player keeps one T1 food bundle's winter price; one fed week in the halt
@@ -1014,7 +1035,7 @@ function prestigeAct(s: GameState): Act | null {
   }
   // D-1140: or the re-enable of a standing Prestige building's research (a dip switched it off, so its worker earns nothing): seed 5 sat at
   // held 12 of 12 from week 37 to 60 with the Garden and the Guild Hall dark and staffed, every free point gone, no entry left to free
-  const enablesPrestige = (c: Candidate): boolean => { if (!HABITS.materialSource || c.kind !== 'enable') return false; const e = es.find(x => x.id === c.building); return !!e && e.kind === 'research' && category(e.building) === 'Prestige' && !!s.base.buildings[e.building]; };
+  const enablesPrestige = (c: Candidate): boolean => { if (!HABITS.prestigeRevive || c.kind !== 'enable') return false; const e = es.find(x => x.id === c.building); return !!e && e.kind === 'research' && category(e.building) === 'Prestige' && !!s.base.buildings[e.building]; };
   const target = (c: Candidate | null | undefined): c is Candidate => !!c && ((c.kind === 'research' && category(c.building) === 'Prestige') || enablesPrestige(c));
   const walled = (c: Candidate | null | undefined): c is Candidate => target(c) && c.short.join() === 'Prestige';
   const free = s.base.prestige.held - inUse, freeing = es.some(e => e.disabled && e.week === s.week && e.cost <= free);
@@ -1030,7 +1051,10 @@ function prestigeAct(s: GameState): Act | null {
   const g = walled(g0) ? g0 : freeing ? rawCandidates(s).find(walled) : null;
   const gap = g ? g.prestige - free : 0;
   if (!g || gap <= 0) return null;
-  const pool = [...es].reverse().filter(x => !x.disabled && x.cost > 0 && x.week !== s.week && !essential(s, x) && !NEED_OF[x.building]);
+  // D-1140: for a dark Prestige building's re-enable a need building's upgrade may go too, the Mess Hall's and the Infirmary's included (a
+  // tier step's Morale for a week against the building's Prestige from next week; seed 5 had only those left on and sat dark from week 49 to 60)
+  const needUp = enablesPrestige(g);
+  const pool = [...es].reverse().filter(x => !x.disabled && x.cost > 0 && x.week !== s.week && (needUp && x.kind !== 'research' && !!NEED_OF[x.building] ? true : !essential(s, x) && !NEED_OF[x.building]));
   if (pool.reduce((a, x) => a + x.cost, 0) < gap) return null; // the purchase cannot follow: free nothing
   // exactly what it needs: the newest first, then drop any the rest covers without
   const pick: PrestigeEntry[] = [];
@@ -1204,7 +1228,12 @@ function neededPrestige(s: GameState): Set<string> {
   return memo(NEEDED_PR, s, () => {
     const pr = s.base.prestige, inUse = pr.entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0);
     const bs = Object.values(s.base.buildings).filter(b => category(b.name) === 'Prestige' && (JOBS[b.name] ?? []).length);
-    const worth = (b: (typeof bs)[number]): number => pr.sources[b.name] || P.prestige.buildingPerW;
+    // D-1140: a building whose every worker goes on this week's quest earns one new hand's Prestige, not last week's: the squad took the
+    // Library's Scribe (53 of held 115) while the staffing, counting the Library, moved the Garden's, Guild Hall's and Museum's hands to
+    // the Work Yard, and held fell to 19 of 45 in use (seed 4, week 58: every building dimmed, Morale 1 through week 60)
+    const goers = HABITS.prestigeRevive ? new Set([...s.quest.plan.squad, ...loanedOut(s)]) : new Set<string>();
+    const gone = (b: (typeof bs)[number]): boolean => { const ws = b.jobs.flatMap((j, k) => (JOBS[b.name]?.[k]?.kind === 'worker' ? j.workers : [])); return ws.length > 0 && ws.every(w => goers.has(w)); };
+    const worth = (b: (typeof bs)[number]): number => (gone(b) ? P.prestige.buildingPerW : pr.sources[b.name] || P.prestige.buildingPerW);
     let held = pr.held - bs.reduce((a, b) => a + (pr.sources[b.name] ?? 0), 0);
     const out = new Set<string>(), want = inUse + HABITS.prestigeMargin * pr.held;
     for (const b of bs.sort((x, y) => worth(y) - worth(x))) { if (held >= want) break; out.add(b.name); held += worth(b); }
@@ -2085,7 +2114,7 @@ function wantedGoodsNow(s: GameState): Set<string> {
     for (const i of needItems(need)) if (i.tier <= bs.tier + 1) i.goods.forEach(g => out.add(g));
   }
   for (const g of tierMaterials(Math.min(4, top + 1))) out.add(g); // D-1136: the next cost tier's materials over every line
-  if (HABITS.materialSource) for (const g of tierMaterials(top)) out.add(g); // D-1140: and this tier's (every purchase at hand pays them)
+  if (HABITS.materialSource) for (const g of tierMaterials(costTier(s))) out.add(g); // D-1140: and the company's own tier's (every purchase at hand pays them)
   for (const g of itemGoods(s)) out.add(g); // D-0993: the battle items' goods, so their makers are researched
   return out;
 }
@@ -2098,7 +2127,7 @@ const servedGoods = (s: GameState): Set<string> => memo(SERVED, s, () => new Set
 function nowGoods(s: GameState): Set<string> {
   const out = servedGoods(s), top = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
   for (const g of tierMaterials(Math.min(4, top + 1))) out.add(g); // D-1136: the next cost tier's materials over every line
-  if (HABITS.materialSource) for (const g of tierMaterials(top)) out.add(g); // D-1140: and this tier's
+  // (D-1140 tried: this tier's materials here too, made to HABITS.materialStock: the Work Yard painted clay over water while Drink ran short)
   return out;
 }
 /**
@@ -2106,12 +2135,14 @@ function nowGoods(s: GameState): Set<string> {
  * and yields) and the stall does not sell it. Their source is a top buy (materialSource) and its materials are kept (keepsGoods).
  */
 const UNMADE = new WeakMap<GameState, Set<string>>();
+/** D-1140: the company's own price tier, by its best merc's level (T1 to Lv 6: a T1 company buys T1-priced purchases, whose materials are T1's; a building's tier step to T3 is a T2 purchase). */
+const costTier = (s: GameState): number => levelTier(Math.max(1, ...s.roster.mercs.map(m => m.level)));
 /** D-1140: the cost tier's materials no standing building makes: a yield of one at a standing building is a top buy (nodeScore), the
  *  stall or not (the walkthrough buys the clay yield at Lv 1: a unit at the stall is 15 gold, the yield makes it for a hand's week). */
 function unmade(s: GameState): Set<string> {
   if (!HABITS.materialSource) return new Set();
   return memo(UNMADE, s, () => {
-    const top = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
+    const top = costTier(s);
     const made = new Set(Object.values(s.base.buildings).flatMap(b => (b.jobs.length ? unlockedGoods(s, b) : [])));
     return new Set(tierMaterials(top).filter(g => !made.has(g)));
   });
@@ -2663,7 +2694,10 @@ function unstaffedPrestige(s: GameState): string[] {
     if (!(JOBS[b.name] ?? []).some(j => j.kind === 'worker')) continue;
     // nobody worked it last week (read from the week's resolution, not the Jobs as they stand: the plan moving a worker in or out
     // must not flip the goal and move the worker back, E-0350 R6: seed 1 week 47 looped a Curator between the Museum and the Tavern)
-    if ((s.base.output[b.name] ?? 0) <= 0) out.push(b.name);
+    // D-1140: a worker who worked it while the base was dimmed made nothing, but it is staffed: read the week's work lines (seed 5, week
+    // 49: the dip took the Garden's, Guild Hall's and Museum's research as unstaffed, their staffed buildings stayed dark to week 60)
+    const worked = HABITS.prestigeRevive && s.report ? s.report.work.some(w => w.building === b.name) : (s.base.output[b.name] ?? 0) > 0;
+    if (!worked) out.push(b.name);
   }
   return out;
 }
@@ -2674,7 +2708,11 @@ function unstaffedPrestige(s: GameState): string[] {
  */
 function prestigeOpenBlocked(s: GameState, cost: number, heldAway: number): boolean {
   if (!HABITS.staffBeforePrestige) return false;
-  if (unstaffedPrestige(s).length > HABITS.prestigeAhead) return true; // one unstaffed Prestige building may stand ahead (E-0350 R6: none slowed the healthy ladders, rungs 22 / 32 at 60 / 120)
+  // D-1140: a researched Prestige building a dip switched off is still one it opened and has not staffed (seed 6 researched seven, two
+  // a winter: each dip switched the waiting ones off, so the next spring's research saw none waiting; the seven held every other
+  // research 315 down, "finish what it started", from week 33 to 60)
+  const off = HABITS.prestigeRevive ? s.base.prestige.entries.filter(e => e.kind === 'research' && e.disabled && category(e.building) === 'Prestige' && !s.base.buildings[e.building]).length : 0;
+  if (unstaffedPrestige(s).length + off > HABITS.prestigeAhead) return true; // one unstaffed Prestige building may stand ahead (E-0350 R6: none slowed the healthy ladders, rungs 22 / 32 at 60 / 120)
   if (!HABITS.prestigeAwayCheck) return false;
   const inUse = s.base.prestige.entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0);
   return inUse + cost > heldAway;
@@ -3076,7 +3114,8 @@ function rationAct(s: GameState): Act | null {
     // D-1126: a Food or Drink short of this very week's draw is bought with the winter keep too: the keep is for food, and a merc short now
     // walks before winter comes (seed 7: 128 gold held for a 150-gold winter bundle while the company starved; its free-Food weeks had saved it)
     const starving = (need === 'Food' || need === 'Drink') && (s.stock[g] ?? 0) + made < draw;
-    const keep = (need === 'Food' && isHalt(s) && halted(g)) || starving || winter ? goldReserve(s) - winterKeep(s) : goldReserve(s) * (need === 'Food' || need === 'Drink' ? 1 : 2); // E-0376: the winter bundle's own gold
+    const res = goldReserve(s) - feedKeep(s); // D-1140: the week's Food and Drink keep is this buy's own
+    const keep = (need === 'Food' && isHalt(s) && halted(g)) || starving || winter ? res - winterKeep(s) : res * (need === 'Food' || need === 'Drink' ? 1 : 2); // E-0376: the winter bundle's own gold
     if (!c || s.gold - cost < keep) continue;
     // B5 (E-0148): before paying the stall, the Jobs settle (a new maker's hand) and this week's making is read as the Week plan
     // projects it (last week's making knows nothing of a maker built this week)

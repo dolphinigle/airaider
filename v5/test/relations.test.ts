@@ -301,11 +301,22 @@ describe('D-1123 a seeded game: the week step', () => {
       // D-1136 (the goods rework: the new goods, Quarters, the required materials; merged over D-1138's stall): the company and its squads differ from week 9 on
       // D-1139 (the goods paper pass: the opening, the prices and the auto-player's clay): the company and its squads differ from week 9 on
       '12 Pell Fallow and Gale Vale became good friends (a good time at the base).',
+      // D-1140 (the auto-player buys its clay yield and the Market, so seed 2's company lives past week 13; it emptied by week 18 under D-1139):
+      // Tamsin Blackwell joins the ties, the rivals bury the hatchet, Pell Fallow and Gale Vale fall in love
+      '13 Lian Zhao and Tamsin Blackwell became friends (a good time at the base).',
+      '15 Lian Zhao and Gale Vale buried the hatchet (a good time at the base).',
+      '19 Pell Fallow and Lian Zhao drifted apart.',
+      '26 Gale Vale and Pell Fallow fell in love.',
+      '27 Pell Fallow and Tamsin Blackwell became friends (a good time on the quest "Scout the glass desert").',
+      '30 Lian Zhao and Tamsin Blackwell drifted apart.',
     ]);
-    expect(s.report!.company).toBeUndefined(); // D-1076: no tie notice in week 30
-    // D-1139: on the re-derived opening seed 2's auto-player researches no Market and its company leaves over Drink and Food in weeks 13-18
-    // with 230-280 gold idle (an auto-player habit, E-0411; balancer-todo), so m1 holds no ties at week 30 (it had three)
-    expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([]);
+    expect(s.report!.company).toEqual(['★ Lian Zhao and Tamsin Blackwell drifted apart.']); // D-1140: week 30's tie is posted that week
+    // D-1140: the company lives (D-1139's emptied in weeks 13-18, an auto-player habit), so m1 holds three ties at week 30 again
+    expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
+      'lover of Gale Vale · 96 · 7 · good at the base (week 30)',
+      'friend of Tamsin Blackwell · 19 · 4 · good on the quest "Clear the grey shore" (week 30)',
+      'on good terms with Lian Zhao · 16 · -4 · good at the base (week 30)',
+    ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {
     const s = company(s => unit(s, 'a', 'elf', 'woman', 'Monk', ['Very Beautiful']), s => unit(s, 'b', 'elf', 'man', 'Monk', []));
