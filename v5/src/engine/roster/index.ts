@@ -48,6 +48,7 @@ import { RARITY, lootTable, tierOdds } from '../loot/table';
 import { applyWardCommand, isLocked, wardChoices, wardOf } from './ward';
 import { rollOrientation } from '../relations';
 import { PENS, YARD, captivePrice, freePens, penCap as penCapOf, pensFull, pensOpen } from './captives';
+import { FACTION } from '../data/factions';
 import { CAPTIVE_MARKET, EXACT_NODE, KIN_NODE, SHARP_NODE, FORGE, NEED_OF, activeNodes, activeSlots, buildingEff, buildingWp, buildingOutput, evictUnit, dropLessons, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, slotName, stallGold } from '../base';
 
 export function newRoster(): RosterState {
@@ -320,7 +321,10 @@ export function climbStar(r: RngState, floor: number): number {
 export interface NewMercOpts {
   thrall?: boolean; captive?: boolean; leans?: readonly Lean[]; battle?: 0 | 1; ticket?: string | null; dropLevel?: number;
   id?: string; rng?: RngState; // D-0721 part 3: a ticket's recruit: its id and dice from the ticket (ticketUnit); else a new id and s.rng
+  favour?: Favours;            // D-1137: a faction reward's unit: its traits and background lean the faction's favoured ones
 }
+/** D-1137: a faction's favoured traits and backgrounds (data/factions.ts), each weighing P.factions.leanWeight in a unit's trait and background picks. */
+export interface Favours { traits: readonly string[]; backgrounds: readonly string[] }
 
 /**
  * D-0464 item 2: a unit's star, its best skill star: a readout for display and flavor only. No rule, price, odds, cap or board
@@ -334,6 +338,18 @@ function pickSome<T>(r: RngState, xs: readonly T[], n: number): T[] {
   while (out.length < n && pool.length) out.push(pool.splice(int(r, 0, pool.length - 1), 1)[0]!);
   return out;
 }
+/** pickSome with weights (no repeats): D-1137's leaned picks. */
+function weightedSome<T>(r: RngState, xs: readonly T[], n: number, w: (x: T) => number): T[] {
+  const pool = xs.slice(), out: T[] = [];
+  while (out.length < n && pool.length) { const x = weighted(r, pool, w); out.push(x); pool.splice(pool.indexOf(x), 1); }
+  return out;
+}
+/** D-1137: a pick that leans the favoured names x P.factions.leanWeight (a plain pick with no favours, so every other roll draws as before). */
+const leanTo = <T extends string>(r: RngState, xs: readonly T[], fav: readonly string[] | undefined): T =>
+  fav ? weighted(r, xs, x => (fav.includes(x) ? P.factions.leanWeight : 1)) : pick(r, xs);
+/** The same over a subset: groups holding a favoured name weigh P.factions.leanWeight. */
+const leanSome = <T extends readonly string[]>(r: RngState, xs: readonly T[], n: number, fav: readonly string[] | undefined): T[] =>
+  fav ? weightedSome(r, xs, n, g => (g.some(x => fav.includes(x)) ? P.factions.leanWeight : 1)) : pickSome(r, xs, n);
 
 /**
  * D-0298 step 5: deal up to n skills from the pool, plain random with the background's skills ×1.5 (mercs.md Open details),
@@ -473,20 +489,21 @@ export function bestSkill(m: Pick<Merc, 'skills'>): WorkSkill {
  * D-0298 Traits: race, gender, background, 0–2 body (one per axis), a mark at 40%, 1–3 personality (never both ends), a mood.
  * D-0466: `body` holds the body leans that applied: each on its axis, the count at least theirs, the rest rolled.
  */
-function rollTraits(r: RngState, race: Race, gender: string, background: string, body: readonly string[] = []): Trait[] {
+function rollTraits(r: RngState, race: Race, gender: string, background: string, body: readonly string[] = [], fav?: readonly string[]): Trait[] {
   const p = P.roster, traits: Trait[] = [{ kind: 'race', name: race }, { kind: 'gender', name: gender }, { kind: 'background', name: background }];
   for (const name of body) traits.push({ kind: 'body', name });
   const free = BODY_AXES.filter(a => !a.some(x => body.includes(x)));
-  for (const axis of pickSome(r, free, Math.max(0, weighted(r, [0, 1, 2], n => p.bodyCount[n]!) - body.length))) {
-    let name = pick(r, axis);
+  // D-1137: a faction reward's unit leans its favoured traits (fav): the axes, pairs and marks holding one, and that end of each
+  for (const axis of leanSome(r, free, Math.max(0, weighted(r, [0, 1, 2], n => p.bodyCount[n]!) - body.length), fav)) {
+    let name = leanTo(r, axis, fav);
     if (axis[0] === 'Handsome') { // Looks: four steps, Beautiful by gender (D-0298)
       const very = chance(r, p.veryLooksChance);
       name = name === 'Ugly' ? (very ? 'Very Ugly' : 'Ugly') : `${very ? 'Very ' : ''}${gender === 'woman' ? 'Beautiful' : 'Handsome'}`;
     }
     traits.push({ kind: 'body', name });
   }
-  if (chance(r, p.markChance)) traits.push({ kind: 'mark', name: pick(r, MARKS) });
-  for (const pair of pickSome(r, PERSONALITY_PAIRS, weighted(r, [1, 2, 3], n => p.personalityCount[n - 1]!))) traits.push({ kind: 'personality', name: pick(r, pair) });
+  if (chance(r, p.markChance)) traits.push({ kind: 'mark', name: leanTo(r, MARKS, fav) });
+  for (const pair of leanSome(r, PERSONALITY_PAIRS, weighted(r, [1, 2, 3], n => p.personalityCount[n - 1]!), fav)) traits.push({ kind: 'personality', name: leanTo(r, pair, fav) });
   if (chance(r, p.moodChance)) traits.push({ kind: 'mood', name: pick(r, MOODS) });
   return traits;
 }
@@ -612,7 +629,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const leans = rollLeans(r, opts.leans ?? []), hit = leans.filter(l => l.hit);                             // D-0466: the leans first
   const trait = (k: string): string | undefined => hit.find(l => l.group === 'Trait' && l.kind === k)?.name;
   const attrs = Object.fromEntries(ATTRS.map(a => [a, rollAttr(r)])) as Record<Attr, number>;
-  const race = (trait('race') as Race | undefined) ?? pickRace(r), gender = trait('gender') ?? pick(r, GENDERS), background = pick(r, Object.keys(BACKGROUNDS));
+  const race = (trait('race') as Race | undefined) ?? pickRace(r), gender = trait('gender') ?? pick(r, GENDERS), background = leanTo(r, Object.keys(BACKGROUNDS), opts.favour?.backgrounds); // D-1137
   const skew = BACKGROUNDS[background] ?? [];
   const lw = hit.filter(l => l.group === 'Skill' && isWorkSkill(l.name)).map(l => l.name as WorkSkill);
   const lb = hit.filter(l => l.group === 'Skill' && isBattleSkill(l.name)).map(l => l.name as BattleSkill).slice(0, 2); // D-0585: 0, 1 or 2 combat skills
@@ -640,7 +657,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   picked.forEach((b, i) => { skills[b] = { star: pStars[i]!, level: 1, xp: 0 }; });
   const body = hit.filter(l => l.group === 'Trait' && l.kind === 'body').map(l => l.name);
   // the draws keep their order: abilities, then traits, then the room's wants
-  const combat = rollCombat(r, skills, battle, background, race), battleStates = combat.battle, traits = rollTraits(r, race, gender, background, body), wants = rollWants(r, race);
+  const combat = rollCombat(r, skills, battle, background, race), battleStates = combat.battle, traits = rollTraits(r, race, gender, background, body, opts.favour?.traits), wants = rollWants(r, race);
   // D-0427: its room's (a thrall's cell's) slot Type, dealt last so the earlier draws keep their order (D-1022: no equipped slot)
   const roomAsk = dealAsk(r, held ? 'cell' : 'room');
 
@@ -1094,7 +1111,8 @@ export function buyWare(s: GameState, wareId: string, ev: GameEvent[]): boolean 
  */
 export function ticketUnit(s: GameState, t: Ticket): Merc {
   // the designer (2026-11-20): a recruit joins at Lv 1 (its skills at their starting level), whatever the ticket's level
-  return newMerc(s, { captive: t.kind === 'captive', leans: t.leans ?? [], ticket: t.text, dropLevel: t.kind === 'recruit' ? 1 : t.level, id: `${t.kind === 'captive' ? 'c' : 'm'}${idNum(t.id) || t.id}`, rng: seedRng(hash(`${s.seed}:${t.id}:unit`)) });
+  const f = t.faction ? FACTION[t.faction] : undefined; // D-1137: a faction reward's unit leans the faction's favoured traits and backgrounds
+  return newMerc(s, { captive: t.kind === 'captive', leans: t.leans ?? [], ticket: t.text, dropLevel: t.kind === 'recruit' ? 1 : t.level, id: `${t.kind === 'captive' ? 'c' : 'm'}${idNum(t.id) || t.id}`, rng: seedRng(hash(`${s.seed}:${t.id}:unit`)), ...(f ? { favour: { traits: f.traits, backgrounds: f.backgrounds } } : {}) });
 }
 
 /**

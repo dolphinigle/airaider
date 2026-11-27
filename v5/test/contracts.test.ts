@@ -131,7 +131,7 @@ describe('D-0405: the weekly board', () => {
     expect(p.wp).toBeCloseTo((S * (1 + p.eff)) / (1 + effTarget(p.level)));
     expect(p.gold).toBe(Math.round(p.wp * P.base.wpToGold));
     expect(officePay(rich).wp).toBeCloseTo((S * 3) / (1 + effTarget(p.level)));
-    const gold = (x: GameState): number => x.contracts.offers.reduce((a, o) => a + (o.kind === 'loan' ? o.fee : o.price), 0);
+    const gold = (x: GameState): number => x.contracts.offers.reduce((a, o) => a + (o.kind === 'loan' ? o.fee : o.kind === 'supply' ? o.price : 0), 0); // D-1137: a captive sale or relic request has no price (none dealt here)
     expect(gold(staffed)).toBe(gold(base));
     expect(gold(rich)).toBeGreaterThan(gold(base));
     // whatever the Effectiveness, a Supply pays supplyMult x the good's value, under the Market's price

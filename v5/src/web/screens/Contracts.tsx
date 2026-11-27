@@ -10,7 +10,7 @@
 // forged). Every number is the engine's (the stamped terms, officePay, loanCandidates, relicMatches, relicPay, requestMatches,
 // requestNear, requestPay, the choices' previews); every press a listed choice.
 
-import { OFFICE, BROKER, P, askedLevel, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, relicDiffs, relicMatches, relicMenuOf, relicNear, relicPay, requestMatches, requestNear, requestPay, requestWeeksLeft, sliderTop, openRequests, traitGlyph, dropLabel, dropWords, brokerEff, forgeOpen, qualityGlyph, valueStar, dealFactionName, favourWords } from '../../engine/index';
+import { OFFICE, BROKER, P, askedLevel, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, relicDiffs, relicMatches, relicMenuOf, relicNear, relicPay, requestMatches, requestNear, requestPay, requestWeeksLeft, sliderTop, openRequests, traitGlyph, dropLabel, dropWords, brokerEff, forgeOpen, qualityGlyph, valueStar, dealFactionName, favourWords, saleMatches, relicOfferMatches, captivePrice, thingPrice } from '../../engine/index';
 import { RELIC_TYPES, raceWord, type SkillName } from '../../engine/data';
 import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
 import { SKILL_ICON, goodIcon, r1 } from '../look';
@@ -30,17 +30,21 @@ type Cs = Pick<ScreenProps, 's' | 'cs' | 'send'>;
 const KIND: Record<Offer['kind'], { icon: string; name: string; rule: string }> = {
   supply: { icon: '📦', name: 'Supply', rule: 'Deliver the stock: paid on the spot.' },
   loan: { icon: '🧑‍🔧', name: 'Merc loan', rule: 'A merc with the BASE skill level goes for the whole week (their home Job idles); the fee and the XP come at End week.' },
+  captive: { icon: '⛓', name: 'Captive sale', rule: 'A faction buys a captive with the skill level and the trait, for good: its worth in gold and the loot, paid on the spot.' }, // D-1137
+  relic: { icon: '🏺', name: 'Relic request', rule: 'A faction buys a relic with the Style, for good: its worth in gold and the loot, paid on the spot (a placed one leaves its slot).' }, // D-1137
 };
 const gold = (n: number, tipLines?: string[]) => <Chip size="sm" icon="🪙" n={n} tone="gold" tip={tipLines ?? ['Pays', `${n} gold`]} />;
 /** D-1097 point 14: a request's pay: half its price in gold, the other half its loot (each thing with its rarity word in the tip). */
-const pays = (o: Offer) => (o.pay
+const pays = (o: Offer) => (o.kind === 'captive' || o.kind === 'relic'
+  ? <><Chip size="sm" icon="🪙" text="its worth" tone="gold" tip={['Pays', `the ${o.kind}'s worth in gold`]} />{o.pay?.gold ? gold(o.pay.gold) : null}{(o.pay?.drops ?? []).map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : d.kind === 'goods' ? goodIcon(d.good) : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}</>
+  : o.pay
   ? <>{gold(o.pay.gold, ['Pays', `${o.pay.gold} gold`, `and loot worth about ${(o.kind === 'loan' ? o.fee : o.price) - o.pay.gold} gold`])}{o.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : d.kind === 'goods' ? goodIcon(d.good) : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}</>
   : gold(o.kind === 'loan' ? o.fee : o.price));
 
 /** One notice: the kind icon, the client, WANT, GET and the way to fill it; ✕ declines. */
 function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
   const k = KIND[o.kind], decline = cs.find(c => c.id === `cd${n}`), open = o.status === 'open';
-  const pick = (t: 'unit', id: string): Choice | undefined => cs.find(c => c.cmd.t === 'offer' && c.cmd.offer === o.id && (c.cmd as Record<string, unknown>)[t] === id);
+  const pick = (t: 'unit' | 'relic', id: string): Choice | undefined => cs.find(c => c.cmd.t === 'offer' && c.cmd.offer === o.id && (c.cmd as Record<string, unknown>)[t] === id);
   let want: JSX.Element = <></>, get: JSX.Element = <></>, fill: JSX.Element | null = null, ready = false;
   if (o.kind === 'supply') {
     const have = s.stock[o.good] ?? 0, accept = cs.find(c => c.id === `ca${n}`), short = have + 1e-9 < o.qty;
@@ -74,6 +78,28 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
         : <Slot state="ghost" size="sm" icon={icon} label="Nobody qualifies" tip={['Nobody qualifies', `${o.skill} ${o.level} as a BASE level`, 'training spreads a skill, work raises it']} />;
     }
   }
+  else if (o.kind === 'captive') { // D-1137: the captives in the pens that fill it (a tap sells)
+    const fits = saleMatches(s, o).map(m => ({ m, c: pick('unit', m.id) })).filter(x => x.c);
+    ready = fits.length > 0;
+    want = <><Chip size="md" icon={<SkillIcon skill={o.skill} />} n={`Lv ${o.level}`} tip={[o.skill, `BASE level ${o.level} or better`]} />
+      <span className="ct-tic" {...tip([o.trait.kind === 'race' ? raceWord(o.trait.value) : o.trait.value, o.trait.kind])}><TraitArt kind={o.trait.of} name={o.trait.value} /></span></>;
+    get = pays(o);
+    if (open) fill = fits.length
+      ? <span className="ct-fill">{fits.map(({ m, c }) => <PortraitCard key={m.id} m={m} size="sm" name={false} stars c={c} send={send} testid="sale-pick" tip={[m.name, `worth ${captivePrice(m)} gold`, 'Tap to sell for good']} />)}</span>
+      : <Slot state="ghost" size="sm" icon="⛓" label="No captive fills it" tip={['No captive fills it', `${o.skill} ${o.level} and the trait`]} />;
+  } else if (o.kind === 'relic') { // D-1137: the relics with the Style (a tap sells)
+    const fits = relicOfferMatches(s, o).map(x => ({ x, c: pick('relic', x.id) })).filter(y => y.c);
+    ready = fits.length > 0;
+    want = <Chip size="md" icon={qualityGlyph('Style', o.style)} text={o.style} tip={[`Style: ${o.style}`, 'any Type, any Value']} />;
+    get = pays(o);
+    if (open) fill = fits.length
+      ? <span className="ct-fill">{fits.map(({ x, c }) => (
+        <button key={x.id} type="button" className="ct-tile" data-testid="sale-relic" {...tip([x.name, `worth ${thingPrice(x)} gold`, x.slot ? 'it leaves its slot' : null, 'Tap to sell for good'], { named: true })} onClick={() => send(c!)}>
+          <TypeIcon type={x.type} className="ct-tic" /><ValueChip value={x.value} /><b>Sell: {thingPrice(x)}🪙</b>
+          {x.slot && <span className="k-corner"><Badge kind="pin" tip={['Placed', 'it leaves its slot']} /></span>}
+        </button>))}</span>
+      : <Slot state="ghost" size="sm" icon="🏺" label="No relic fills it" tip={['No relic fills it', `Style: ${o.style}`]} />;
+  }
   const state: NodeState = o.status === 'done' ? 'owned' : o.status === 'declined' ? 'short' : o.status === 'accepted' ? 'current' : ready ? 'ready' : 'short';
   const kindIcon = <span className="ct-kind" tabIndex={0} {...tip([k.name, k.rule])}>{k.icon}<span className="ct-q" aria-hidden="true">?</span></span>;
   return (
@@ -94,12 +120,12 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
 /** The head: the pay factor, this week's takings as stamps and their gold. */
 function Head({ s }: { s: GameState }) {
   const c = s.contracts, pay = officePay(s);
-  const taken = (['supply', 'loan'] as const).filter(k => (c.taken[k] ?? 0) > 0);
+  const taken = (['supply', 'loan', 'captive', 'relic'] as const).filter(k => (c.taken[k] ?? 0) > 0);
   return (
     <span className="ct-head">
       <Chip size="sm" n={`+${pay.gold} gold an offer`} tone={pay.eff >= pay.target ? 'ok' : 'plain'} tip={['Pay', payRule(s), `${boardSize(s)} notices a week`]} />
       {taken.length > 0 && <span className="ct-stamps" data-testid="taken">
-        {taken.map(k => <span key={k} className="ct-stamp" {...tip([`${KIND[k].name} taken`, `${c.taken[k]} this week`])}>{KIND[k].icon}{c.taken[k] > 1 ? `×${c.taken[k]}` : ''}</span>)}
+        {taken.map(k => <span key={k} className="ct-stamp" {...tip([`${KIND[k].name} taken`, `${c.taken[k]} this week`])}>{KIND[k].icon}{(c.taken[k] ?? 0) > 1 ? `×${c.taken[k]}` : ''}</span>)}
         {c.taken.gold > 0 && gold(c.taken.gold, ['Taken this week', `${c.taken.gold} gold`])}
       </span>}
     </span>

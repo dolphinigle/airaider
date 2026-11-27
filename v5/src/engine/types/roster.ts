@@ -147,6 +147,7 @@ export interface Ticket {
   from: 'inn' | 'quest' | 'market' | 'start' | 'prestige' | 'forge' | 'captiveMarket' | 'contract' | 'faction'; // captiveMarket: D-1068's candidate // forge: D-0797's Material, with the Forge's build (D-0802) // contract: a request's loot (D-1097 point 14)
   week: number;
   value?: number;          // D-1098 point 24: a Material ticket from loot carries the budget it took as its value (relics.md: its Value quality)
+  faction?: string;        // D-1137: a faction reward's unit ticket (a lane's gift, a faction pull): its unit leans the faction's traits and backgrounds
 }
 
 /** A quality on a Material or a relic: "Group: Value" with stars (D-0299, D-0427). */

@@ -12,16 +12,18 @@
 
 import { P, workW } from '../params';
 import { GOODS, type SkillName } from '../data';
-import type { Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, SupplyOffer } from '../types';
+import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, OfferKind, Relic, RelicOffer, SupplyOffer } from '../types';
 import { chance, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
-import { activeNodes, activeTier, buildingEff, goodValue, homeJobsOf, lessonsOf, ownGoods, resting, unlockedGoods } from '../base';
+import { activeNodes, activeTier, buildingEff, dropLessons, goodValue, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
 import { worldLevel, worldSquad } from '../quest/board';
-import { isLocked, baseLevel, gainSkillXp, organicXp } from '../roster';
+import { isLocked, baseLevel, captivePrice, gainSkillXp, goneCard, organicXp, pensOpen, thingPrice } from '../roster';
 import { OFFICE, loansOf, offerById } from './read';
 import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
 import { goldShare } from '../loot/table';
 import { factionLoot, leanPick, payFavour, relationSlot, rollDeal, senderOf, stampDeal, type DealPick } from '../factions';
+import { FACTION } from '../data/factions';
+import { raceWord } from '../data';
 
 export { OFFICE, awayIds, isLoaned, loanedOut, loansOf, offerById } from './read';
 export * from './broker';
@@ -147,6 +149,66 @@ function dealLoan(s: GameState, pay: OfficePay, dealt: DealPick | null = null): 
 }
 
 
+// ------------------------------------------------------------ D-1137: a relation event's one-off captive sale and relic request
+
+/** The captive sale's ask kinds: its race, a trait (personality, body, mark) or its background (the page's "a captive request's race and trait", "background"). */
+const ASK_KIND: Record<string, CaptiveOffer['trait']['kind']> = { race: 'race', background: 'background', personality: 'trait', body: 'trait', mark: 'trait' };
+/** The captives in the pens a sale could ask about (not locked by the Warden, D-0859). */
+const saleCaptives = (s: GameState): Merc[] => (pensOpen(s) ? s.roster.pens ?? [] : []).filter(c => !isLocked(s, c.id));
+/** The relics held with a Style quality (a relic request asks one Style). */
+const styledRelics = (s: GameState): Relic[] => s.roster.relics.filter(x => x.qualities.some(q => q.group === 'Style'));
+/** The extra offer kinds a relation event can deal this week (D-1137): a captive sale while a captive sits in the pens, a relic request while a relic with a Style is held. */
+export const eventKinds = (s: GameState): OfferKind[] => [...(saleCaptives(s).length ? ['captive' as const] : []), ...(styledRelics(s).length ? ['relic' as const] : [])];
+/** A captive holds a sale's trait (its kind and name; a trait ask matches any of the plain trait kinds). */
+const holdsAsk = (c: Merc, t: CaptiveOffer['trait']): boolean => c.traits.some(x => x.name === t.value && ASK_KIND[x.kind] === t.kind);
+/** The captives that fill a captive sale now: the skill at its level or more (BASE), the trait, not locked. */
+export const saleMatches = (s: GameState, o: CaptiveOffer): Merc[] => saleCaptives(s).filter(c => baseLevel(c, o.skill as SkillName) >= o.level && holdsAsk(c, o.trait));
+/** The relics that fill a relic request now: any Type and Value, with its Style. */
+export const relicOfferMatches = (s: GameState, o: RelicOffer): Relic[] => s.roster.relics.filter(x => x.qualities.some(q => q.group === 'Style' && q.value === o.style));
+/** What a captive sale or relic request pays for one thing: the thing's price in gold (what it takes) + the stamped surplus pull. */
+export const salePay = (o: CaptiveOffer | RelicOffer, price: number): { gold: number; total: number } => ({ gold: price + (o.pay?.gold ?? 0), total: price + (o.pay?.gold ?? 0) });
+const traitAskWords = (t: CaptiveOffer['trait']): string => (t.kind === 'race' ? `${/^[aeiou]/i.test(raceWord(t.value)) ? 'an' : 'a'} ${raceWord(t.value)}` : t.kind === 'background' ? `a former ${t.value}` : `one who is ${t.value}`);
+/** The sale's ask in words: "Nature 3, an elf". */
+export const saleAskText = (o: CaptiveOffer): string => `${o.skill} ${o.level}, ${traitAskWords(o.trait)}`;
+/** The surplus pull's words (its gold and drops), "" when it is nothing. */
+const pullWords = (o: Offer): string => (o.pay ? [...(o.pay.gold ? [`${o.pay.gold} gold`] : []), ...o.pay.drops.map(dropWords)].join(' + ') : '');
+
+/**
+ * D-1137 (D-1103 point 390: intelligence "buying captives"): a faction's captive sale, dealt as a loan is (D-1124's machinery): a captive
+ * from the pens picked at random, the ask's skill among its skills and its trait among its race, traits and background, each leaning the
+ * faction's favoured rows x P.factionDeals.lean (its skills; its race, traits and backgrounds), the level from Lv 1 to its BASE level (so
+ * that captive fills it). Pays the captive's price in gold at the sale (what it takes) + the surplus S as a pull from the faction's table.
+ */
+function dealCaptiveSale(s: GameState, pay: OfficePay, dealt: DealPick): CaptiveOffer {
+  const id = newId(s, 'o'), f = dealt.faction, c = pick(s.rng, saleCaptives(s));
+  const skill = leanPick(s.rng, (Object.keys(c.skills) as SkillName[]).filter(k => k !== 'Intimidation'), f.skills); // never Intimidation, as the Broker's (D-1096 point 22)
+  const level = int(s.rng, 1, Math.max(1, baseLevel(c, skill)));
+  const asks = c.traits.filter(x => ASK_KIND[x.kind]), t = leanPick(s.rng, asks.map(x => x.name), [f.race, ...f.traits, ...f.backgrounds]);
+  const o: CaptiveOffer = { id, kind: 'captive', status: 'open', client: clientOf(s, id), skill, level, trait: { kind: ASK_KIND[asks.find(x => x.name === t)!.kind]!, value: t, of: asks.find(x => x.name === t)!.kind }, text: '' };
+  o.faction = stampDeal(s, dealt, id, pay.gold, false);
+  o.client = senderOf(o.faction, o.client);
+  const pull = factionLoot(s, f.id, pay.gold, { difficulty: 'easy', level: pay.level, deal: true, from: 'contract' });
+  o.pay = { gold: pull.gold, drops: pull.drops };
+  o.text = `${o.client}, wants a captive with ${saleAskText(o)}, for good: the captive's worth in gold${pullWords(o) ? ` + ${pullWords(o)}` : ''}.`;
+  return o;
+}
+/**
+ * D-1137 (D-1103 point 391: trade "goods and relic requests"): a faction's relic request: any relic with a Style, the Style among the Styles
+ * of the relics held, leaning the faction's Style x P.factionDeals.lean. Pays the relic's price in gold (what it takes) + S as a faction pull.
+ */
+function dealRelicSale(s: GameState, pay: OfficePay, dealt: DealPick): RelicOffer {
+  const id = newId(s, 'o'), f = dealt.faction;
+  const styles = [...new Set(styledRelics(s).flatMap(x => x.qualities.filter(q => q.group === 'Style').map(q => q.value)))].sort();
+  const o: RelicOffer = { id, kind: 'relic', status: 'open', client: clientOf(s, id), style: leanPick(s.rng, styles, f.styles), text: '' };
+  o.faction = stampDeal(s, dealt, id, pay.gold, false);
+  o.client = senderOf(o.faction, o.client);
+  const pull = factionLoot(s, f.id, pay.gold, { difficulty: 'easy', level: pay.level, deal: true, from: 'contract' });
+  o.pay = { gold: pull.gold, drops: pull.drops };
+  o.text = `${o.client}, wants a relic with Style: ${o.style}, for good: the relic's worth in gold${pullWords(o) ? ` + ${pullWords(o)}` : ''}.`;
+  return o;
+}
+
+
 /**
  * Week start (startNextWeek, after the events): the old board goes and the new one is dealt (D-0508; D-1019: each offer's surplus from
  * officePay). Draws from s.rng only when it deals, so a game with no office plays as it did without this module.
@@ -156,13 +218,15 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
   s.contracts = { ...newContracts(), week: s.week, offers: [], closed: s.base.buildings[OFFICE] ? closed : '' };
   if (closed || !s.base.buildings[OFFICE]) return;
   // D-0644: the kinds the office's tier deals (P.contracts.byTier)
-  const pay = officePay(s), allowed = officeRow(officeTier(s)).kinds, kinds = Object.keys(P.contracts.kindWeights).filter(k => allowed.includes(k));
+  const pay = officePay(s), allowed = officeRow(officeTier(s)).kinds, kinds = Object.keys(P.contracts.kindWeights).filter(k => allowed.includes(k)) as OfferKind[];
   for (let i = 0, n = boardSize(s); i < n; i++) {
-    // D-1124 (D-1103 point 402): each offer first rolls faction-or-not; a relation event's offer is its kind's (trade Supply, intelligence a loan)
-    const dealt = rollDeal(s, 'offer', n, kinds), forced = dealt?.event ? relationSlot(dealt.event).kind : undefined;
-    const kind = forced ?? weighted(s.rng, kinds, k => P.contracts.kindWeights[k]!);
-    const o = kind === 'supply' ? dealSupply(s, pay, dealt) : dealLoan(s, pay, dealt);
-    if (o.kind !== 'loan') stampPay(s, o, pay.level);
+    // D-1124 (D-1103 point 402): each offer first rolls faction-or-not; a relation event's offer is one of its kinds (trade a Supply or a relic
+    // request, intelligence a loan or a captive sale; D-1137: the event's captive and relic kinds at any office tier, while the base holds one)
+    const can = [...kinds, ...eventKinds(s)], dealt = rollDeal(s, 'offer', n, can);
+    const ek = dealt?.event ? (relationSlot(dealt.event).kinds ?? []).filter(k => can.includes(k)) : [];
+    const kind = ek.length ? (ek.length > 1 ? pick(s.rng, ek) : ek[0]!) : weighted(s.rng, kinds, k => P.contracts.kindWeights[k]!); // D-1137: an event's kinds at even odds
+    const o = kind === 'captive' ? dealCaptiveSale(s, pay, dealt!) : kind === 'relic' ? dealRelicSale(s, pay, dealt!) : kind === 'supply' ? dealSupply(s, pay, dealt) : dealLoan(s, pay, dealt);
+    if (o.kind === 'supply') stampPay(s, o, pay.level);
     s.contracts.offers.push(o);
   }
   ev.push({ t: 'info', text: `The Contracts Office: ${s.contracts.offers.length} offers on the board.` });
@@ -187,9 +251,11 @@ function stampPay(s: GameState, o: SupplyOffer, level: number): void {
   o.text = o.text.replace(`${o.price} gold`, payWords(o));
 }
 /** An offer's pay in words: "60 gold + 3 wood + a 1★ recruit Unknown" (the whole price in gold on an offer with no pay stamped). */
-export const payWords = (o: Offer): string => (o.pay ? [`${o.pay.gold} gold`, ...o.pay.drops.map(dropWords)].join(' + ') : o.kind === 'loan' ? `${o.fee} gold` : `${o.price} gold`);
+export const payWords = (o: Offer): string =>
+  o.kind === 'captive' || o.kind === 'relic' ? [`the ${o.kind}'s worth in gold`, ...(pullWords(o) ? [pullWords(o)] : [])].join(' + ')
+    : o.pay ? [`${o.pay.gold} gold`, ...o.pay.drops.map(dropWords)].join(' + ') : o.kind === 'loan' ? `${o.fee} gold` : `${o.price} gold`;
 /** Pay an accepted request: its gold, then its loot to the base (a lootbox opened at once, D-1099 point 8). Returns the gold paid. */
-function payOffer(s: GameState, o: Offer, ev: GameEvent[]): number {
+function payOffer(s: GameState, o: SupplyOffer | LoanOffer, ev: GameEvent[]): number {
   if (!o.pay) { const g = o.kind === 'loan' ? o.fee : o.price; s.gold += g; return g; }
   const gold = o.pay.gold + grantDrops(s, o.pay.drops, ev);
   s.gold += gold;
@@ -235,6 +301,24 @@ export function contractsChoices(s: GameState): Choice[] {
           preview: { gold: o.fee, xp: o.xp, skill: o.skill, away: m.name, unit: m.id, idles: homeJobsOf(s, m.id), cost },
         });
       }
+    } else if (o.kind === 'captive') { // D-1137: sell a matching captive from the pens, for good
+      for (const c of saleMatches(s, o)) {
+        const p = salePay(o, captivePrice(c));
+        out.push({
+          id: `cc${n}u${idNum(c.id)}`, group: 'contracts', cmd: { t: 'offer', offer: o.id, unit: c.id },
+          label: `Sell ${c.name} (${o.skill} ${baseLevel(c, o.skill as SkillName)}) to ${o.client} for ${captivePrice(c)} gold (its worth)${pullWords(o) ? ` + ${pullWords(o)}` : ''}, for good`,
+          preview: { gold: p.gold, total: p.total, captive: c.id, worth: captivePrice(c) },
+        });
+      }
+    } else if (o.kind === 'relic') { // D-1137: sell a relic with the Style, for good; a placed one leaves its slot
+      for (const x of relicOfferMatches(s, o)) {
+        const p = salePay(o, thingPrice(x)), where = x.slot ? slotName(s, x.slot) : null;
+        out.push({
+          id: `cr${n}r${idNum(x.id)}`, group: 'contracts', cmd: { t: 'offer', offer: o.id, relic: x.id },
+          label: `Sell ${x.name} (${x.type}, Style: ${o.style}) to ${o.client} for ${thingPrice(x)} gold (its worth)${pullWords(o) ? ` + ${pullWords(o)}` : ''}, for good${where ? `; it leaves ${where}` : ''}`,
+          preview: { gold: p.gold, total: p.total, relic: x.id, worth: thingPrice(x), placedIn: where },
+        });
+      }
     }
     out.push({ id: `cd${n}`, label: `Decline offer ${n} (${o.kind})`, group: 'contracts', cmd: { t: 'declineOffer', offer: o.id } });
   }
@@ -271,6 +355,7 @@ export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: G
     ev.push({ t: 'contract', offer: o.id, kind: 'supply', gold: o.price, text: `${o.result} (gold ${s.gold})` });
     return;
   }
+  if (o.kind === 'captive' || o.kind === 'relic') return sellToOffer(s, o, cmd, ev);
   if (o.kind === 'loan') {
     const m = findMerc(s, cmd.unit ?? '');
     if (!m || !loanCandidates(s, o).some(x => x.id === m.id)) return err(ev, 'That merc cannot take this loan.');
@@ -279,6 +364,35 @@ export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: G
     ev.push({ t: 'info', text: `${m.name} will go to ${o.client} for the week (${payWords(o)} and ${o.xp} ${o.skill} XP at End week).` });
     return;
   }
+}
+
+/**
+ * D-1137: fill a faction's captive sale (a captive from the pens, for good: its card kept, D-1121) or relic request (a relic, for good; a
+ * placed one leaves its slot): paid the thing's price in gold, then the stamped pull, then the free favour (10% of S) on delivery.
+ */
+function sellToOffer(s: GameState, o: CaptiveOffer | RelicOffer, cmd: Extract<ContractsCommand, { t: 'offer' }>, ev: GameEvent[]): void {
+  let name: string, price: number, unit: string | undefined;
+  if (o.kind === 'captive') {
+    const c = saleMatches(s, o).find(x => x.id === cmd.unit);
+    if (!c) return err(ev, 'That captive does not fill this sale.');
+    name = c.name; price = captivePrice(c); unit = c.id;
+    s.roster.fallen.push(goneCard(s, c, 'sold'));
+    s.roster.pens = s.roster.pens.filter(x => x.id !== c.id);
+    dropLessons(s, c.id);
+  } else {
+    const x = relicOfferMatches(s, o).find(r => r.id === cmd.relic);
+    if (!x) return err(ev, 'That relic does not fill this request.');
+    name = x.name; price = thingPrice(x);
+    s.roster.relics = s.roster.relics.filter(r => r.id !== x.id); // for good; a placed relic leaves its slot with it (Relic.slot is the only record)
+    if (s.roster.draft?.relic === x.id) s.roster.draft = null;
+  }
+  const gold = price + (o.pay?.gold ?? 0) + grantDrops(s, o.pay?.drops ?? [], ev);
+  s.gold += gold;
+  o.status = 'done';
+  const fav = payFavour(s, o.faction, `${o.client}'s ${o.kind === 'captive' ? 'captive sale' : 'relic request'}`);
+  o.result = `Sold ${name} to ${o.client} for ${price} gold${pullWords(o) ? ` + ${pullWords(o)}` : ''}.${fav.length ? ` ${fav.join(' ')}` : ''}`;
+  take(s, o.kind, gold);
+  ev.push({ t: 'contract', offer: o.id, kind: o.kind, gold, ...(unit ? { unit } : {}), text: `${o.result} (gold ${s.gold})` });
 }
 
 // ------------------------------------------------------------ the week

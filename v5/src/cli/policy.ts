@@ -1410,6 +1410,10 @@ function contractsAct(s: GameState): Act | null {
     if (pv.good) { // Supply
       const g = String(pv.good), keep = Math.max(HABITS.contractKeepWeeks * (s.base.flows[g]?.used ?? 0), wantedGoods(s).has(g) || nowGoods(s).has(g) ? HABITS.materialStock : 0);
       if ((s.stock[g] ?? 0) - Number(pv.qty) >= keep) v = gold;
+    } else if (pv.captive) { // D-1137: a faction's captive sale: any captive no Broker's request wants (its worth and the faction's pull beat the Market's half)
+      if (!buyerWants(s).has(String(pv.captive)) && !busy.has(String(pv.captive))) v = gold;
+    } else if (cmd.relic) { // D-1137: a faction's relic request: a relic lying loose (a placed one keeps its slot's Prestige)
+      if (!pv.placedIn) v = gold;
     } else if (cmd.unit) { // Merc loan: a unit no lesson needs, with no wanted Job or only a slot under HABITS.loanSlot (staffing's spare line)
       // B2 (E-0111): was only a unit with no wanted Job at all; hands are never idle past week 30 (E-0107), so a loan never went
       if (!busy.has(cmd.unit) && (!want.has(cmd.unit) || (staff.prio.get(cmd.unit) ?? 100) < HABITS.loanSlot)) v = gold;
