@@ -58,7 +58,7 @@ describe('expected weekly home results (D-0350)', () => {
       expect(r1(source.details.reduce((n, d) => n + (d.now ?? 0), 0))).toBe(source.now);
       expect(r1(source.details.reduce((n, d) => n + d.expected, 0))).toBe(source.expected);
     }
-    expect(p.sources.find(x => x.name === 'Library')!.details.some(d => d.name === 'Scribe work')).toBe(true);
+    expect(p.sources.find(x => x.name === 'Library')!.details.some(d => d.name === 'Librarian work')).toBe(true);
   });
   it('D-0354: old saves recover complete building snapshots but leave ambiguous current detail unavailable', () => {
     const s = newGame({ seed: 1 });

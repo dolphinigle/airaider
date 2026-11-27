@@ -435,3 +435,9 @@ Claude's idea from the event categories (point 479): a merc's own story turns up
 **Status:** for the real game, not designed · **Reported:** 2026-11-27 (D-1103 point 541)
 
 The designer, verbatim: "this also ties in that later we want to make individual bedroom images with gpt, the goods can help make the bedrooms distinct". The Luxury need (points 538-540) gives every merc its own goods: the fixed flax, furniture, cushions and luxury furniture, plus six goods the AI picked from fixed pools (velvet, books, honey, exotic pets and the like). A merc's bedroom image is drawn with gpt-image from those goods, so each room is distinct and grows richer as its Luxury goods are supplied.
+
+## FT-047 — The base view in several styles: the grid, and a zoomable view of rooms with the workers inside
+
+**Status:** for the real game, not designed · **Reported:** 2026-11-27 (D-1103 point 563)
+
+The designer, verbatim: "add to todo for the real game to make the base view has several options, eg the cute grid like now, and a "zoomable" wher eyou replace each building with the room image and you cutely put the worker sprites inside (for zooming around)". So the base view offers a choice of styles: the cute grid as now, and a zoomable view where each building is drawn as its room image with its workers' sprites placed inside, for zooming and panning around the base.

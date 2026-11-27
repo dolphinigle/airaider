@@ -87,7 +87,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
   it('B1: all 45 buildings exist with the table\'s Job, skill and max', () => {
     expect(LEDGER.buildings).toHaveLength(45); // D-1122: the Embassy joined, last; D-1094 point 34: the Broker's Hall joined; D-1070: the Apothecary joined; D-1068: the Captive Market joined; D-1063: the Thrall Mess and the Discipline Yard joined; // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
     const job = (b: string, k = 0) => JOBS[b]![k]!;
-    expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Scribe', 'Lore', 1]); // D-1017
+    expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Librarian', 'Lore', 1]); // D-1017; D-1103 pt 562: Librarian
     expect([job('Apothecary').name, job('Apothecary').skill, job('Apothecary').max]).toEqual(['Apothecary', 'Doctor', null]); // D-1070: the Doctor skill's workshop
     expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Melee', 2, 'thrall']); // D-0866; D-1017: 2
     expect(job('Torture Chamber').who).toBe('merc');

@@ -244,7 +244,7 @@ export function Gallery() {
           <Row cap="ready, short, locked, owned, current">
             <NodeCard art={U.nodes.art} title="Farm" effect={<Chip size="sm" icon="🌾" n={12} delta={3} tip={['Grain this week']} />} cost={SAMPLE.costOk} state="ready" c={demo('build-farm', 'Build the Farm')} send={send} />
             <NodeCard art={U.nodes.artShort} title="Library" effect={<Chip size="sm" icon="◆" n={4.9} tone="prestige" tip={['Prestige']} />} cost={SAMPLE.costShort.slice(0, 2)} state="short" send={send} why="Not enough gold" />
-            <NodeCard icon="📚" title="Scribes" effect={<Chip size="sm" icon="◆" n={2} tone="prestige" tip={['Prestige']} />} cost={SAMPLE.costOk} state="locked" why="Needs the Library" size="sm" />
+            <NodeCard icon="📚" title="Librarians" effect={<Chip size="sm" icon="◆" n={2} tone="prestige" tip={['Prestige']} />} cost={SAMPLE.costOk} state="locked" why="Needs the Library" size="sm" />
             <NodeCard icon="🍲" title="Mess Hall" effect={<Chip size="sm" icon="🍲" n={3.3} text="served" tone="ok" tip={['Meals served']} />} state="owned" size="sm" />
             <NodeCard icon="🎓" title="Drills" effect={<Chip size="sm" icon="✦" n={1.5} tone="xp" tip={['XP a week']} />} state="current" badge={{ kind: 'new' }} size="sm" onClick={() => setSent('drills')} />
           </Row>

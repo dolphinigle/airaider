@@ -217,7 +217,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   },
   // ---------------------------------------------------------------- Prestige
   Library: {
-    icon: '📚', gold: 'Gilded Shelves', role: "Scribes keep the company's records. Your first Prestige, and it opens research.", build: 'Shelves, a desk, a lamp.',
+    icon: '📚', gold: 'Gilded Shelves', role: "Librarians keep the company's records. Your first Prestige, and it opens research.", build: 'Shelves, a desk, a lamp.',
     steps: [s('Reading Room', 'Chairs, a fire, quiet.'), s('Scriptorium', 'Desks in rows; the scratch of pens.'), s('Grand Archive', 'Every deed of the company, shelved.')],
     card: 'Opens research and Prestige', items: { Copying: 'Copy Desks', 'Arcane Archive': 'Arcane Archive', Annals: 'The Annals' },
   },

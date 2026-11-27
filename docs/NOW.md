@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1134, E-0409, E-0411, FT-047 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1134, E-0409, E-0411, FT-048 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -14,7 +14,7 @@
 
 ## Next
 
-- **NOW: the goods for the real game (D-1103 points 507-558).** The goods list is complete (point 555): 113 goods by building, and the needs table is the common pool most scenarios pick from (point 550; the default picks 1/3/3/3 a merc need, 2/4/4/4 a thrall need). A seventh need Luxury at the Dormitory (four goods fixed, six AI picks a merc), Entertainment goods only, the new Atelier (Artistry), Brewery (Roguery) and Scriptorium (Lore), every production building at T1 but the Laboratory. Page: https://claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq. Goods mapped to buildings (points 558-561; the Trafficker to Leadership). Step now: tier each good by sense (point 529); then Luxury's pools, the default's picks, recipes and toggles reworked with the paper rebalance, the build (it also opens research with any Prestige building, point 557). Republish later: Factions, Relationships.
+- **NOW: the goods for the real game (D-1103 points 507-563).** 113 goods by building (points 555-562); the needs table is the common pool most scenarios pick from (point 550; the default picks 1/3/3/3 a merc need, 2/4/4/4 a thrall need). A seventh need Luxury at the Dormitory (four goods fixed, six AI picks a merc), Entertainment goods only, the new Atelier (Artistry), Brewery (Roguery) and Scriptorium (Lore), every production building at T1 but the Laboratory. Page: https://claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq. Step now (point 563): tier and recipe of each good together, lore-friendly, a fine good two tiers above its basic one; then Luxury's pools, the default's picks, recipes and toggles reworked with the paper rebalance, the build (it also opens research with any Prestige building, point 557). Republish later: Factions, Relationships.
 - **The presentation is designed and approved; the plan is next (D-1103 points 175-197).**
   - **The page:** [design/presentation.md](design/presentation.md), with links to every mock. **The plan:** [design/presentation-plan.md](design/presentation-plan.md).
   - **The order (point 199):** locations, then skill-check places, then the effects system (tried on enemies first). Claude does not look at generated images (point 197); Claude's own gpt-image spend is capped at $2 (point 200).
