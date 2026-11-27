@@ -1274,3 +1274,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - flour is a new good (114 goods), T2, milled from grain at the Kitchen; it leaves the dropped list;
     - flour goes where the grain is baked: bread (flour + salt) and sweets (flour + sugar + eggs + fruit);
     - grain stays where the whole grain is used: gruel (boiled cracked grain, and T1, below flour), beer (malted whole grain), hats (the straw) and the Pasture's fodder.
+
+579. **Flour dropped again.** The designer, verbatim: "ok nvm too thin, revert it". So: flour is out again (back to 113 goods): bread is grain + salt and sweets grain + sugar + eggs + fruit, as before point 578. Meal keeps its eggs (point 578).

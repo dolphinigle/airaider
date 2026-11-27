@@ -255,7 +255,7 @@ td .chips + .chips { margin-top: 4px; }
     </table></div>
 
     <h3>The goods by building</h3>
-    <p class="gnote">The full set, 113 goods by building (114 with flour, point 578) and skill (points 544-561); spirits are renamed moonshine (point 560), which fire essence also draws. The recipes are for now (point 555). <span class="chg">Orange</span> marks a new good, a move or a new recipe.</p>
+    <p class="gnote">The full set, 113 goods by building and skill (points 544-561); spirits are renamed moonshine (point 560), which fire essence also draws. The recipes are for now (point 555). <span class="chg">Orange</span> marks a new good, a move or a new recipe.</p>
     <div class="tablebox"><table>
       <thead><tr><th>Building · skill</th><th>Goods (new ones: made from)</th></tr></thead>
       <tbody>
@@ -269,7 +269,7 @@ td .chips + .chips { margin-top: 4px; }
         <tr><td class="name">Smithy · Smithing</td><td>iron, steel, jewelry, iron tools, steel tools, glassware, cages, <span class="chg">armaments</span>: iron + planks · <span class="chg">mail</span>: steel + leather · <span class="chg">machinery</span>: steel + oil</td></tr>
         <tr><td class="name">Alchemy Lab · Alchemy</td><td>oil, <span class="chg">soap: oil + lye</span>, dye, fragrance, <span class="chg">poison</span> (from the Apothecary), <span class="chg">lye</span>: wood ash + water · <span class="chg">lotions</span>: oil + fragrance</td></tr>
         <tr><td class="name">Apothecary · Doctor</td><td>bandages, salve, potion, medicines, tea, <span class="chg">pipeweed</span>: smokeleaf + woodenware · <span class="chg">sweet resin</span>: smokeleaf, pressed · <span class="chg">opium</span>: sweet resin + moonshine</td></tr>
-        <tr><td class="name">Kitchen · Cooking</td><td>meal, feast, roast, bread, cheese, sweets, gruel, <span class="chg">flour</span>: grain, milled (point 578) · <span class="chg">soup</span>: mushrooms or fish + water · <span class="chg">preserved food</span>: fish or vegetables + wood (smoked), decays slower · <span class="chg">jerky</span>: meat + salt · <span class="chg">sugar</span>: vegetables (sugar beets), boiled down · <span class="chg">sweets: bread + cheese + sugar + dye</span> (sugar in place of honey)</td></tr>
+        <tr><td class="name">Kitchen · Cooking</td><td>meal, feast, roast, bread, cheese, sweets, gruel, <span class="chg">soup</span>: mushrooms or fish + water · <span class="chg">preserved food</span>: fish or vegetables + wood (smoked), decays slower · <span class="chg">jerky</span>: meat + salt · <span class="chg">sugar</span>: vegetables (sugar beets), boiled down · <span class="chg">sweets: bread + cheese + sugar + dye</span> (sugar in place of honey)</td></tr>
         <tr><td class="name"><span class="chg">Brewery</span> · Roguery (new)</td><td>juice, beer, wine (from the Kitchen) · <span class="chg">mead</span>: honey + water + pottery · <span class="chg">grog</span>: grain or vegetables + water · <span class="chg">mulled wine</span>: wine + honey + herbs, served hot · <span class="chg">moonshine</span> (was spirits, from the Alchemy Lab): sugar + coal, distilled · <span class="chg">liqueur</span> (from the Alchemy Lab): moonshine + juice + sugar, the refined one</td></tr>
         <tr><td class="name">Shrine · Spirit (now T1)</td><td>charms, spirit essence, <span class="chg">incense</span>: smokeleaf + oil · <span class="chg">candles</span>: honey · <span class="chg">holy water</span>: water + salt, blessed</td></tr>
         <tr><td class="name">Laboratory · Magic (T3)</td><td>magic scrolls, lightning, frost, fire and dark essence, strong fertilizer</td></tr>
@@ -279,7 +279,7 @@ td .chips + .chips { margin-top: 4px; }
     </table></div>
     <div class="open">
       <div class="pt"><p><b>Toggles that change.</b> At the Guild Hall, Carpets draws rugs (was linen), Furnished Halls draws furniture at T3 (was Guest Ale, beer), and Grand Hall draws luxury furniture at T4 (was Sweetmeats, sweets). At the Library, Annals draws fine art, since ink moves down. At the Shrine, Votive Candles draws candles (was honey). Bricks and furniture become T3 build materials, and machinery a T4 one.</p></div>
-      <div class="pt"><p><b>Dropped along the way:</b> nuts, silk, cut stone, restraints, feathers, trophies, porridge, smoked fish, mirrors, beds, clocks, porcelain, lamps, curtains, tapestries, chandeliers, leeches, sutures, eyeglasses, the anaesthetic, knucklebones and toys (point 558). The scenario pools from the survey are set aside (point 522). The final survey of other games found no good we lack (point 546; <code>docs/reference/production-games-goods.md</code> section 5).</p></div>
+      <div class="pt"><p><b>Dropped along the way:</b> nuts, silk, cut stone, restraints, flour (dropped again, point 579), feathers, trophies, porridge, smoked fish, mirrors, beds, clocks, porcelain, lamps, curtains, tapestries, chandeliers, leeches, sutures, eyeglasses, the anaesthetic, knucklebones and toys (point 558). The scenario pools from the survey are set aside (point 522). The final survey of other games found no good we lack (point 546; <code>docs/reference/production-games-goods.md</code> section 5).</p></div>
       <div class="pt"><p><b>Next.</b> Each good's tier and recipe: Claude's draft is on the Goods tab (points 563-564). Then Luxury's pools and the default company's picks from the pool (1 / 3 / 3 / 3 for merc needs, 2 / 4 / 4 / 4 for thrall needs). Then recipes and toggles are reworked with the paper's balance pass, a build agent puts it all into the game, and finally the factions' favoured goods.</p></div>
       <div class="pt"><p><b>Also in the build: research opens with any Prestige building</b> (point 557), not only the Library. Each scenario names the first Prestige building it owns at the start and guarantees that building's job skill; the mercenary company keeps the Library and Lore. The Captive Market's Trafficker moves to Leadership (was Negotiation; point 561), like the Inn's Recruiter: both bring a free ticket a week.</p></div>
     </div>
@@ -821,12 +821,12 @@ const PLAN = [
     ["opium", 4, [["sweet resin", "glassware", "flowers"]], "poppy milk in the resin, smoked from a glass lamp in the den"]]],
   ["Kitchen", "Cooking", [
     ["gruel", 1, [["grain", "water"], ["vegetables", "water"]], "the thralls' bowl"],
-    ["soup", 2, [["fish", "water"], ["mushrooms", "water"]], "the stock pot: fish or mushroom soup"], ["sugar", 2, [["vegetables"]], "sugar beets boiled down"], ["flour", 2, [["grain"]], "milled: bread and cakes start here"],
+    ["soup", 2, [["fish", "water"], ["mushrooms", "water"]], "the stock pot: fish or mushroom soup"], ["sugar", 2, [["vegetables"]], "sugar beets boiled down"],
     ["meal", 2, [["vegetables", "eggs", "fish"], ["vegetables", "mushrooms", "fish"], ["vegetables", "eggs", "mushrooms"], ["eggs", "fish", "mushrooms"]], "a hot dish: any three of vegetables, eggs, fish and mushrooms"],
-    ["bread", 3, [["flour", "salt"]], "the bakery oven"], ["cheese", 3, [["milk", "salt"]], "salted and aged"], ["jerky", 3, [["meat", "salt"]], "salted and dried"],
+    ["bread", 3, [["grain", "salt"]], "the bakery oven"], ["cheese", 3, [["milk", "salt"]], "salted and aged"], ["jerky", 3, [["meat", "salt"]], "salted and dried"],
     ["preserved food", 3, [["fish", "salt", "wood"], ["vegetables", "salt", "pottery"]], "smoked fish or pickles in jars; keeps"],
     ["feast", 4, [["meal", "bread", "cheese"]], "the long table"], ["roast", 4, [["meat", "salt", "herbs", "mushrooms"]], "D-0896"],
-    ["sweets", 4, [["flour", "sugar", "eggs", "fruit"]], "cakes and fruit tarts"]]],
+    ["sweets", 4, [["grain", "sugar", "eggs", "fruit"]], "cakes and fruit tarts"]]],
   ["Brewery", "Roguery", [
     ["juice", 1, [["fruit"]], "pressed"],
     ["grog", 2, [["sugar", "water"], ["fruit", "water"]], "a rough brew of sugar or fruit"], ["mead", 2, [["honey", "water", "pottery"]], "the oldest drink, sealed in jars"],
