@@ -1120,4 +1120,6 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 
 526. **Every production building starts at T1.** On Claude's note that wool can't come before T2 while the Pasture opens at tier 2, the designer, verbatim: "you can move pasture to T1, you should in fact. all production buildigns should start at T1." So every gatherer and workshop can be built from tier 1: the Pasture, Mine, Workshop, Smithy, Alchemy Lab, Apothecary, Kitchen, Shrine, Laboratory and the new Artistry workshop. Wool can then be a T1 good.
 
-527. **Lye is added.** On Claude's three optional goods (butter, lye, carpets), the designer, verbatim: "Lye good idea, addi t." So lye (wood ash + water, at the Work Yard) is added as a second Hygiene T1 option. Butter and carpets are not picked.
+527. **Lye is added.** On Claude's three optional goods (butter, lye, carpets), the designer, verbatim: "Lye good idea, addi t." So lye (wood ash + water, at the Work Yard) is added as a second Hygiene T1 option. Butter is not picked.
+
+528. **Carpets, as rugs.** The designer, verbatim: "carpets good idea, change to thing that cover rugs etc. whats the name for it? rugs?" So the carpets good (wool + dye, at the Tailor) is added under a name that covers rugs and carpets alike. Claude's pick: "rugs". It replaces linen on the Guild Hall's Carpets toggle.
