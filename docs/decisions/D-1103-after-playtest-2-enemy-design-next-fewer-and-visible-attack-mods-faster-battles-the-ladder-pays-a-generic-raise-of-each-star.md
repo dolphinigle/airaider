@@ -1260,3 +1260,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - machinery: steel + planks + rope (winches, pulleys and cranes);
     - soap: oil + lye + flowers, T3 (was oil + lye, T2). A good serves only its own tier or higher, so soap leaves the Hygiene and thralls' Wellbeing T2 slots for their T3 slots. Hygiene T2 keeps three goods (very hot bath, bath oil, lye). Wellbeing T2 takes a lye scrub (lye) in soap's place, keeping the four goods the thralls' picks need (Claude's choice).
     - Lotions: proposals follow.
+
+576. **Lotions are milk + honey + oil + salve; the Hygiene and Wellbeing T2 slots wait.** The designer, verbatim: "we can figure out the hygiene/wellbeing thing later." and, after Claude offered salve + oil with glassware, milk, honey or flowers: "lotion: milk + honey + oil + salve?" Claude agreed. So: lotions are a rich cream, milk + honey + oil + salve (was oil + fragrance), a route through the Pasture and the Apothecary apart from fragrance's still. Hygiene T2 (three goods after soap left) and Wellbeing T2 (lye scrub in soap's place for now) are settled later.
