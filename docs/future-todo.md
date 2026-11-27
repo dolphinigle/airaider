@@ -442,6 +442,8 @@ The designer, verbatim: "this also ties in that later we want to make individual
 
 The designer, verbatim: "add to todo for the real game to make the base view has several options, eg the cute grid like now, and a "zoomable" wher eyou replace each building with the room image and you cutely put the worker sprites inside (for zooming around)". So the base view offers a choice of styles: the cute grid as now, and a zoomable view where each building is drawn as its room image with its workers' sprites placed inside, for zooming and panning around the base.
 
+**Merc bedrooms too** (2026-11-28, D-1103 point 597). The designer, verbatim: "btw for the real game, pls add note next to the one saying building should have multiple views: should also allow you to view merc bedrooms in a similar "room" views." So the same room view also shows the Dormitory's merc bedrooms: each merc's own bedroom image (FT-046, drawn from its Quarters goods), with the merc's sprite inside, to zoom and pan around like the buildings' rooms.
+
 ## FT-048 — Building materials: not always wood, and no "a or b" options
 
 **Status:** for the real game, not designed · **Reported:** 2026-11-27 (D-1103 point 566)

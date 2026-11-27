@@ -47,16 +47,7 @@ D-0426 item 4: "The Prestige ladder (D-0366/D-0367, D-0422) is where the big pri
 
 All take the building shape: tiers 1–4, one Job, one relic slot, toggles at tiers 2–4 (one good each, none at tier 1), and a unique bonus (D-0300, D-0303). The ledger's cards are the source; the build ports them (D-0323).
 
-| Building | Job (skill, max slots) | T2 toggle | T3 toggle | T4 toggle | Bonus grows with |
-|---|---|---|---|---|---|
-| Library | Scribe (Lore, 1; D-1017) | Lamplight (oil) | Copying (parchment) | Annals (ink) | Prestige spent |
-| Colosseum | Gladiator (Melee since D-0866, thralls only, any thrall (no Melee: the unskilled floor), 1; D-0428, D-1134) | Cutmen (bandages) | Armed Bouts (practice weapons) | Beast Fights (beasts) | average Craftsmanship of the relics in the thralls' cells |
-| Salon | Courtier (Roguery, 1; D-1017) | Gaming Tables (games) | Wine Service (wine) | Banquet (feast) | none in v5 |
-| Armory | Quartermaster (Smithing, 1) | Oiling (oil) | Scouring (soap) | Refitting (belts and clasps) | average Craftsmanship of the mercs' room relics (D-1022) |
-| Museum | Curator (Lore, 1) | Draping (linen) | Talismans (charms; D-1009, was Preserving on soap, spirits before D-0791) | Vitrines (glassware) | average quality of relics in use (an empty slot counts 0) |
-| Garden | Gardener (Nature, 1) | Running Water (water) | Fertilizing (fertilizer) | Rich Soil (strong fertilizer) | total value of goods produced |
-| Zoo | Keeper (Animal Handling, 1) | Grazing (vegetables) | Feeding (meat) | New Stock (beasts) | none in v5 |
-| Guild Hall | Steward (Leadership, 1) | Carpets (linen) | Guest Ale (beer) | Sweetmeats (sweets) | quests completed |
+Their Jobs, toggles and bonuses: the Production Chains page's Buildings tab (https://claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq#buildings), the only source (D-1135).
 
 - **The Armory and Colosseum read relics** (D-0427): the Armory the average Craftsmanship of the relics in the mercs' rooms (D-1022; was their equipped slots), the Colosseum that of the relics in the thralls' cells (D-0428); an empty slot counts 0, as at the Museum. Claude's reading.
 - **The unique bonus is noticeable and soft-capped, about 20% of the building's maximum, never its biggest source** (D-0300). Sketch (Claude's draft in D-0300): bonus = 20% × building max × x / (x + k), with k the stat's value around week 120.

@@ -200,7 +200,7 @@ td .chips + .chips { margin-top: 4px; }
   <header>
     <span class="eyebrow">airaider · goods ledger · 2026-11-27 · Key Design tab for the real game (D-1103 points 508-514) · goods as built in v5 (D-1026, D-1042, D-1043)</span>
     <h1>Production Chains</h1>
-    <p class="lede">Every good in the records so far (the six Morale needs and the Prestige toggles in D-0300, the thralls' three Terror needs in D-1063): where it comes from, what it is made of, and what consumes it each week. The Key Design tab is the plan for the real game's goods: scenarios differ by their goods, starting with the default scenario, a mercenary company. Click any good to trace its chain. The Buildings tab lists every building on the D-0300 shape (tiers 1–4, plus tier 5 for the postgame) and how far each is designed.</p>
+    <p class="lede">Every good in the records so far (the six Morale needs and the Prestige toggles in D-0300, the thralls' three Terror needs in D-1063): where it comes from, what it is made of, and what consumes it each week. The Key Design tab is the plan for the real game's goods: scenarios differ by their goods, starting with the default scenario, a mercenary company. Click any good to trace its chain. The Buildings tab is the one source for the real game's buildings: Jobs, slots, goods, toggles and upgrades (D-1135).</p>
     <div class="stats" id="stats"></div>
   </header>
 
@@ -289,8 +289,6 @@ td .chips + .chips { margin-top: 4px; }
       <div class="pt"><p><b>Next.</b> Each good's tier and recipe: Claude's draft is on the Goods tab (points 563-564). Then Quarters' pools and the default company's picks from the pool (1 / 3 / 3 / 3 for merc needs, 2 / 4 / 4 / 4 for thrall needs). Then recipes and toggles are reworked with the paper's balance pass, a build agent puts it all into the game, and finally the factions' favoured goods.</p></div>
       <div class="pt"><p><b>Also in the build: research opens with any Prestige building</b> (point 557), not only the Library. Each scenario names the first Prestige building it owns at the start and guarantees that building's job skill; the mercenary company keeps the Library and Lore. The Captive Market's Trafficker moves to Leadership (was Negotiation; point 561), like the Inn's Recruiter: both bring a free ticket a week.</p></div>
     </div>
-  </section>
-  </div>
   </section>
   </div>
 
@@ -507,6 +505,7 @@ const PRESTIGE = {
   "Guild Hall": {2: ["Carpets", "linen"], 3: ["Guest Ale", "beer"], 4: ["Sweetmeats", "sweets"]},
 };
 
+// v5 AS BUILT: the port's input (port-data.mjs) until the build, not shown on the page. The design is BLD, the Buildings tab (D-1135).
 // Building cards (D-0303). Build = the Job (first slot comes with the building) + base output.
 // Every other unlock is its own upgrade: ["y", good, tier] yield or recipe · ["t", label, tier, goods] toggle · ["s", text, tier] special.
 // Each building also has one effectiveness-only upgrade per tier (not listed; the balancer's). Tier 5 is after v5.
@@ -732,49 +731,9 @@ function select(n) {
   mark();
 }
 document.addEventListener("click", e => { const c = e.target.closest(".chip"); if (c && c.dataset.g) { if (!goods.has(c.dataset.g)) return;
-    if (c.closest("#tab-buildings")) { showTab("goods"); window.scrollTo(0, 0); } select(c.dataset.g); return; }
+    select(c.dataset.g); return; }
   const tr = e.target.closest("tbody tr[data-g]"); if (tr) select(tr.dataset.g); });
 tbody.addEventListener("keydown", e => { if (e.key === "Enter") { const tr = e.target.closest("tr[data-g]"); if (tr) select(tr.dataset.g); } });
-
-// buildings tab
-const STATUS = {settled: ["Ruled", "ok"], draft: ["Claude's draft", "draft"], partial: ["Partly ruled", "part"], todo: ["To design", "todo"]};
-const allB = BUILDINGS.flatMap(g => g[2]);
-const bpane = document.getElementById("tab-buildings");
-const count = s => allB.filter(b => b[1] === s).length;
-const bviol = [], blow = [];
-bpane.append(el("div", "stats", `<span><b>${allB.length}</b> buildings</span>` + Object.entries(STATUS).map(([s, [l]]) => `<span><b>${count(s)}</b> ${l.toLowerCase()}</span>`).join("")));
-bpane.append(el("p", "gnote", "Each building is a card (D-0303). <b>Build</b> unlocks its Job (the first slot comes with the building; every further slot is an upgrade, up to the max; unlimited Jobs can buy slots from the start) and its base output. <b>Every other unlock is its own upgrade</b>, at the tier it opens: yields and recipes, toggles (consume a good weekly for more output; none at tier 1; one a tier from tier 2; a tier-N toggle draws a good of tier N, D-1043) and special effects. Each building also has one effectiveness-only upgrade per tier, not listed (the balancer sets amounts and costs). <b>Relics:</b> one slot per building, opened for all by one upgrade at tier 2; one per merc room and captive cell; Type and qualities are wants. <b>Theme</b> sets the Job's title, flavor, wanted traits and relic Style. Tier 5 is after v5. Click a good to trace it in the Goods tab."));
-const goodChip = g => { if (!goods.has(g)) missing.add(g); return chip(g); };
-BUILDINGS.forEach(([group, gnote, list]) => {
-  const s = el("section"); s.style.cssText = "display:grid;gap:10px"; s.append(el("h2", "", esc(group)), el("p", "gnote", esc(gnote)));
-  const grid = el("div", "cards");
-  list.forEach(([name, st, j, base, baseText, ups, bonus, note]) => {
-    const c = el("div", "bld bcard");
-    c.append(el("div", "bld-h", `<h3>${esc(name)}</h3><span class="badge ${STATUS[st][1]}">${STATUS[st][0]}</span>`));
-    (Array.isArray(j) ? j : [j]).forEach(j => c.append(el("div", "jl", j ? `<span class="k">Job</span><b>${esc(j.name)}</b> <span class="muted">(${esc(j.skill)})</span> · ${j.max ? "max " + j.max : "unlimited"}${j.at ? ` <span class="muted">· ${esc(j.at)}</span>` : ""}` : `<span class="k">Job</span><span class="muted">none</span>`)));
-    const b = el("div", "trow"); b.append(el("span", "tn", "Build")); const bc = el("div", "chips"); base.forEach(g => bc.append(goodChip(g))); if (baseText) bc.append(el("span", "lbl", esc(baseText))); b.append(bc); c.append(b);
-    for (let t = 1; t <= 4; t++) {
-      const here = ups.filter(u => u[2] === t); if (!here.length) continue;
-      const r = el("div", "trow"); r.append(el("span", "tn", "T" + t)); const cs = el("div", "chips");
-      here.forEach(u => {
-        if (u[0] === "y") cs.append(goodChip(u[1]));
-        else if (u[0] === "t") { cs.append(el("span", "tag", "⟳ " + esc(u[1]))); u[3].forEach(g => { cs.append(goodChip(g)); if (goods.has(g)) { const gt = GOOD_TIER[g]; if (gt != null && gt > t) bviol.push(`${name} T${t} ${u[1]}: ${g} is T${gt}`); if (gt != null && gt < t && !["Morale", "Captives"].includes(group)) blow.push(`${name} T${t} ${u[1]} (${g}, T${gt})`); } }); }
-        else cs.append(el("span", "tag", esc(u[1])));
-      });
-      r.append(cs); c.append(r);
-    }
-    if (bonus) c.append(el("div", "slot", `<span class="k">Bonus Prestige from</span>${esc(bonus)}`));
-    if (note) c.append(el("div", "muted", esc(note)));
-    grid.append(c);
-  });
-  s.append(grid); bpane.append(s);
-});
-const bp = el("div", "open"); bpane.append(el("h2", "", "Building checks"), bp);
-[{ok: !bviol.length, text: bviol.length ? "Tier rule broken in a toggle: " + bviol.join("; ") : "Tier rule holds: no toggle consumes a good of a later tier."},
- {ok: !blow.length, text: blow.length ? "A toggle draws a good below its own tier (D-1043 wants its own tier; the tier-1 goods on tier-2 toggles are left for now, since toggles start at tier 2): " + blow.join("; ") + "." : "Every toggle draws a good of its own tier (D-1043)."},
- {ok: !allB.some(b => b[1] === "partial" || b[1] === "todo"), text: "To design as cards: " + (allB.filter(b => b[1] === "partial" || b[1] === "todo").map(b => b[0]).join(", ") || "none") + "."},
- {text: "Claude's drafts awaiting the designer's review: " + (allB.filter(b => b[1] === "draft").map(b => b[0]).join(", ") || "none") + "."},
- {ok: true, text: "Tier 5 (postgame) waits until after v5 for every building and need (designer)."}].forEach(p => bp.append(el("div", "pt" + (p.ok ? " ok" : ""), `<p>${esc(p.text)}</p>`)));
 
 function showTab(id) {
   document.querySelectorAll(".tabpane").forEach(p => p.hidden = p.id !== "tab-" + id);
@@ -1152,5 +1111,153 @@ const DEFAULT = {
     const tr = e.target.closest("tr[data-c]"); if (tr) select(tr.dataset.c); });
   tbody.addEventListener("keydown", e => { if (e.key === "Enter") { const tr = e.target.closest("tr[data-c]"); if (tr) select(tr.dataset.c); } });
   render(); select(sel);
+  window.chainSelect = g => { if (!(g in T)) return; showTab("chains"); select(g); insp.scrollIntoView({block: "nearest"}); };
+})();
+
+// BLD-START
+// The real game's buildings for the default company: the one source for each building's Jobs, slots, Build, opening tier and special upgrades
+// (D-1135). Goods come from PLAN, need goods from DEFAULT.needs, toggles from DEFAULT.toggles: never repeated here.
+// card: [name, status (settled | draft), jobs [[name, skill, max (0 = unlimited), note]], build good or text, opens tier or null, specials [[label, tier]], bonus Prestige from, note]
+const BLD = [
+  ["Prestige", "One Job slot each (D-1134 made the Colosseum's 1 as well). One relic slot each (the tier-2 global upgrade). A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed (point 557): each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore.", [
+    ["Library", "settled", [["Librarian", "Lore", 1]], "", null, [], "Prestige spent", "The default company's first Prestige building: owned at the start (point 557)."],
+    ["Colosseum", "settled", [["Gladiator", "Melee; thralls only", 1]], "", null, [], "average Craftsmanship of the relics in the thralls' cells (D-0427, D-0428)", ""],
+    ["Salon", "settled", [["Courtier", "Roguery", 1]], "", null, [], "none yet", ""],
+    ["Armory", "settled", [["Quartermaster", "Smithing", 1]], "", null, [], "average Craftsmanship of the relics in the mercs' rooms (D-1022)", ""],
+    ["Museum", "settled", [["Curator", "Lore", 1]], "", null, [], "average quality of relics in use (an empty slot counts as zero)", "Displays the company's history."],
+    ["Garden", "settled", [["Gardener", "Nature", 1]], "", null, [], "total value of goods produced", ""],
+    ["Zoo", "settled", [["Keeper", "Animal Handling", 1]], "", null, [], "none yet", ""],
+    ["Guild Hall", "settled", [["Steward", "Leadership; mercs only", 1]], "", null, [], "quests completed", ""],
+  ]],
+  ["Gatherers", "Unlimited Job slots; every one opens at T1 (point 526). Build gives the first good; every other good is a yield upgrade at its tier. One toggle a tier from T2.", [
+    ["Farm", "settled", [["Farmer", "Nature", 0]], "vegetables", 1, [], "", ""],
+    ["Pasture", "settled", [["Herder", "Animal Handling", 0]], "milk", 1, [], "", ""],
+    ["Hunter's Lodge", "settled", [["Hunter", "Survival", 0]], "herbs", 1, [], "", ""],
+    ["Work Yard", "settled", [["Laborer", "Athletics", 0]], "wood", 1, [], "", ""],
+    ["Mine", "settled", [["Miner", "Mining", 0]], "stone", 1, [], "", "Coal is a deeper seam, at T2."],
+  ]],
+  ["Workshops", "Unlimited Job slots; every one opens at T1 except the Laboratory, at T3 (points 526, 547, 548). Build gives the first good; every other good is a recipe upgrade at its tier. One toggle a tier from T2 (the Laboratory's from T3).", [
+    ["Workshop", "settled", [["Carpenter", "Crafting", 0]], "rope", 1, [], "", ""],
+    ["Tailor", "settled", [["Tailor", "Tailoring", 0]], "linen", 1, [], "", ""],
+    ["Smithy", "settled", [["Smith", "Smithing", 0]], "iron", 1, [], "", "Iron is smelted over wood at T1, over coal once the Mine has it."],
+    ["Alchemy Lab", "settled", [["Alchemist", "Alchemy", 0]], "oil", 1, [], "", ""],
+    ["Apothecary", "settled", [["Apothecary", "Doctor", 0]], "bandages", 1, [], "", ""],
+    ["Kitchen", "settled", [["Cook", "Cooking", 0]], "gruel", 1, [], "", "The drinks moved to the Brewery (point 558)."],
+    ["Brewery", "settled", [["Brewer", "Roguery", 0]], "juice", 1, [], "", "New (points 558-559): the moonshiner and bootlegger."],
+    ["Shrine", "settled", [["Priest", "Spirit", 0]], "charms", 1, [], "", "Opens at T1 (point 548)."],
+    ["Laboratory", "settled", [["Mage", "Magic", 0]], "magic scrolls", 3, [], "", "Any Magic merc, whatever its element, makes every element's essence here."],
+    ["Scriptorium", "settled", [["Scribe", "Lore", 0]], "parchment", 1, [], "", "New (points 561-562)."],
+    ["Atelier", "settled", [["Artist", "Artistry", 0]], "games", 1, [], "", "New (point 553)."],
+  ]],
+  ["Morale", "One core building per need, built from tier 1. One staff Job each, max 1 (point 532). Mercs consume a need's goods only through its building: the T1 goods come with it, every later good is a toggle bought at its tier.", [
+    ["Mess Hall", "settled", [["Server", "Cooking", 1]], "", null, [], "", ""],
+    ["Tavern", "settled", [["Barkeep", "Lore", 1]], "", null, [], "", ""],
+    ["Bathhouse", "settled", [["Attendant", "Doctor", 1]], "", null, [], "", ""],
+    ["Laundry", "settled", [["Launderer", "Tailoring", 1]], "", null, [], "", ""],
+    ["Infirmary", "settled", [["Doctor", "Doctor", 1], ["Patient", "any injured merc", 2, "none until Patient beds"]], "", null, [["Patient beds", 1]], "", "A bed heals one injury a week for its treatment fee (D-0671)."],
+    ["Common Room", "settled", [["Entertainer", "Artistry", 1]], "", null, [], "", "One Entertainer slot, like every need building (point 532; was 2)."],
+    ["Dormitory", "settled", [["Maid", "Athletics", 1]], "5 rooms", null, [["Rooms up to 10", 1], ["Room relics (each room gets a relic slot)", 2], ["Rooms up to 15", 2], ["Rooms up to 20", 3], ["Rooms up to 25", 4]], "",
+      "Serves Quarters (points 531-542, 594): a need building with Effectiveness and tier steps, its rooms and room relics kept. Each room adds 1 to the fort's max mercs and holds no Prestige. At T2-T4 each merc also wants 2 goods of its own, picked once by the game's AI from that tier's pool (the Chains tab), optional extras."],
+  ]],
+  ["Captives", "The thrall rework (D-1063): the Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control against the thralls' summed Defiance; three thrall needs, Food, Discipline and Wellbeing, each with one core building (2 / 4 / 4 / 4 goods a tier).", [
+    ["Prison", "draft", [], "5 cells; the pens, 4 captives", null, [["Cells up to 10", 1], ["Cell relics (each cell gets a relic slot)", 2], ["Cells up to 15", 2], ["Cells up to 20", 3], ["Cells up to 25", 4]], "",
+      "Housing for captives and thralls, mirroring the Dormitory, no consumption. Each cell adds 1 to the fort's max thralls and holds no Prestige; the cell relic acts as the room relic, with Terror for Morale. The pens' ladder is the balancer's."],
+    ["Torture Chamber", "draft", [["Thrall master", "Intimidation; mercs only", 0]], "Control", null, [], "", "The masters serve no need: their WP (at the Chamber's Effectiveness) x 4 is the company's Control, the cap on its thralls' summed Defiance. Research: the Captive Yard comes after it."],
+    ["Thrall Mess", "settled", [], "", null, [], "", "Where the thralls eat."],
+    ["Discipline Yard", "settled", [], "", null, [], "", ""],
+    ["Captive Yard", "settled", [["Warden", "the order's skill: Intimidation to break, Negotiation to win over; mercs only", 1, "with the Interrogation Room"]], "", null, [["Interrogation Room", 1]], "",
+      "The Interrogation Room opens the Warden and the Captive place beside it: a merc breaks a captive into a thrall or wins it over into a merc over the weeks. The Warden's work is not Wellbeing's: the Yard serves Wellbeing with nobody in it."],
+    ["Captive Market", "draft", [["Trafficker", "Leadership; mercs only", 1]], "sells captives", null, [["Wanted notice", 1], ["Kin notice", 2], ["Sharp notice", 3], ["Exact notice", 4]], "",
+      "The Inn for captives: built, it sells captives (at half their price). A Trafficker at work brings one captive Unknown a week, free; its Effectiveness raises the ticket's rarity. The Trafficker moved from Negotiation to Leadership (point 561)."],
+    ["Broker's Hall", "draft", [], "two requests", null, [["Medium Requests", 1], ["Reward targeting", 2], ["Hard Requests", 3], ["Nightmare Requests", 4]], "",
+      "The captive requests' War Room (D-1094): buyers who want a trained captive; a request stands for weeks and pays the captive's full price plus a bonus, half gold, half loot."],
+  ]],
+  ["Quest and other", "Each building has one effectiveness number (the balancer's math). Here effectiveness raises quality, never counts or prices.", [
+    ["War Room", "settled", [], "three easy quests a week", null, [["Medium quests", 2], ["Reward targeting", 2], ["Hard quests", 3], ["Nightmare quests", 4], ["Super lean", 4]], "",
+      "Its output raises the quality of the quests offered, not their number (D-1006, D-1105). Its toggles are quest supplies, on its squad's base work (D-1026)."],
+    ["Arsenal", "settled", [], "battle items", null, [["Bandages", 1], ["Whetstone", 1], ["Padded jack", 1], ["Map", 2], ["Healing draught", 2], ["Smelling salts", 2], ["Bombs", 3], ["Scrolls", 3], ["Poisons", 3], ["Blessings", 3], ["Turn undead scroll", 4], ["Coating: Melting", 4], ["Chilling incense", 4], ["Blinding smoke", 4]], "",
+      "No Job; works from the week it is built. Each upgrade unlocks one battle item a merc packs on a medium or harder quest; its effectiveness divides every packed item's goods (x 1/E)."],
+    ["Inn", "settled", [["Recruiter", "Leadership; mercs only", 1]], "a recruit Unknown each staffed week", null, [["Wanted notice", 1], ["Kin notice", 2], ["Sharp notice", 3], ["Exact notice", 4]], "",
+      "Its Effectiveness raises the ticket's rarity, never the count. Balanced on its own (D-1090)."],
+    ["Training Ground", "settled", [["Trainer", "Leadership; works at the skill it teaches; mercs only", 2, "slot 2 at T3"]], "one merc trainee", null, [], "",
+      "Each Trainer works at the skill it teaches (10 skill XP a point of its work) and teaches only up to its own level; the trainee's home Job idles."],
+    ["Training Pit", "settled", [["Trainer", "Intimidation; works at the skill it teaches (Obedience on Intimidation); mercs only", 2, "slot 2 at T3"]], "one captive or thrall trainee", null, [], "",
+      "Captives and thralls never learn Intimidation."],
+    ["Market", "settled", [], "buy Unknowns and goods", null, [], "", "No Job, no toggles, no Effectiveness (D-1122); its tier steps raise the tiers of the goods it offers and the stars of its Unknowns. Selling relics, thralls and Materials always works. For the real game: no purchase limit, each upgrade unlocks more goods (FT-049)."],
+    ["Contracts Office", "draft", [], "a board of offers a week", null, [], "", "Supply, Merc loan and Relic buyer offers (D-0405); each tier step adds offers, dearer goods and the other kinds. No Job; its Effectiveness raises what the offers pay."],
+    ["Forge", "settled", [["Forger", "the ordered Type's skill (forge.md rule 2)", 1]], "one Material place", null, [["Master's Bench", 2], ["Pattern Library", 3], ["Master Forge", 4]], "", "A Material with an order and a Forger at work make one relic as the week ends. No toggles: each tier's named upgrade raises its work for good."],
+    ["Warehouse", "settled", [], "the Inventory", null, [["Combinator", 3]], "", "No Job; its effectiveness divides every decay rate (x 1/E). The Combinator combines two loose relics into one, for gold."],
+    ["Embassy", "draft", [["Envoy", "Negotiation", 0, "at most half the factions"]], "favour tiles", null, [], "", "Its tiles make favour, one tile set to each faction it lobbies; workers, Effectiveness, tiers, gold levels and Auto as at any workshop. Building it opens factions (D-1122)."],
+  ]],
+];
+// BLD-END
+
+// ---------- the buildings tab: the real game's buildings for the default company (D-1135) ----------
+(() => {
+  const T = {}, MADE = {};
+  PLAN.forEach(([b, , list]) => { MADE[b] = list; list.forEach(([g, t]) => { T[g] = t; }); });
+  const NEED_OF = {"Mess Hall": "Food", Tavern: "Drink", Bathhouse: "Hygiene", Laundry: "Clothing", Infirmary: "Medicine", "Common Room": "Entertainment",
+    Dormitory: "Quarters", "Thrall Mess": "Thralls' Food", "Discipline Yard": "Thralls' Discipline", "Captive Yard": "Thralls' Wellbeing"};
+  const STATUS = {settled: ["Ruled", "ok"], draft: ["Claude's draft", "draft"]};
+  const chip = (g, label) => `<button type="button" class="chip" data-c="${esc(g)}">${label && label !== g ? `${esc(label)} <span class="ti">${esc(g)}</span>` : esc(g)}</button>`;
+  const all = BLD.flatMap(g => g[2]);
+  const pane = document.getElementById("tab-buildings");
+  const errs = [];
+  let html = `<div class="stats"><span><b>${all.length}</b> buildings</span><span><b>${all.filter(b => b[1] === "settled").length}</b> ruled</span><span><b>${all.filter(b => b[1] === "draft").length}</b> Claude's drafts</span><span><b>${DEFAULT.toggles.length}</b> toggles</span></div>`;
+  html += `<p class="gnote"><b>The one source for the real game's buildings</b>, for the default company (D-1135): every building's Jobs and slots, what Build gives, its goods by tier, its toggles and its special upgrades. Goods and toggles are drawn from the Chains tab's data, so the two tabs cannot disagree; the build ports the game from here. <b>Build</b> gives the Job's first slot and the base output; every further slot is an upgrade up to the max (unlimited Jobs buy slots from the start). Every good past the first, every toggle and every special is its own upgrade at its tier. Each building also has one effectiveness-only upgrade a tier (the balancer's, not listed). Tier 5 comes after v5. Click a good to follow it on the Chains tab.</p>`;
+  html += `<div class="bld"><div class="bld-h"><h3>Building materials</h3><small>a building draws its own tier's and lower; no "a or b" costs (FT-048)</small></div>` +
+    [1, 2, 3, 4].map(t => `<div class="trow"><span class="tn">T${t}</span><div class="chips">${DEFAULT.materials.filter(x => x[1] === t).map(x => chip(x[0])).join("")}</div></div>`).join("") + `</div>`;
+  for (const [group, gnote, list] of BLD) {
+    html += `<section style="display:grid;gap:10px"><h2>${esc(group)}</h2><p class="gnote">${esc(gnote)}</p><div class="cards">`;
+    for (const [name, st, jobs, build, opens, specials, bonus, note] of list) {
+      const need = NEED_OF[name], made = MADE[name], togs = DEFAULT.toggles.filter(x => x[0] === name);
+      if (made && !T[build]) errs.push(`${name}: its Build good ${build} is not a good`);
+      if (made && T[build] !== 1 && T[build] !== opens) errs.push(`${name}: its Build good ${build} is T${T[build]}`);
+      if (!made && opens) errs.push(`${name}: opens at T${opens} but makes nothing`);
+      let c = `<div class="bld bcard"><div class="bld-h"><h3>${esc(name)}</h3><span class="badge ${STATUS[st][1]}">${STATUS[st][0]}</span></div>`;
+      c += jobs.length ? jobs.map(([j, skill, max, at]) => `<div class="jl"><span class="k">Job</span><b>${esc(j)}</b> <span class="muted">(${esc(skill)})</span> · ${max ? "max " + max : "unlimited"}${at ? ` <span class="muted">· ${esc(at)}</span>` : ""}</div>`).join("")
+        : `<div class="jl"><span class="k">Job</span><span class="muted">none</span></div>`;
+      if (opens) c += `<div class="jl"><span class="k">Opens</span>T${opens}</div>`;
+      const buildBits = [];
+      if (made) buildBits.push(chip(build)); else if (build) buildBits.push(`<span class="lbl">${esc(build)}</span>`);
+      if (need) (DEFAULT.needs[need][1] || []).forEach(([g, l]) => buildBits.push(chip(g, l)));
+      if (need) buildBits.push(`<span class="lbl">${esc(need)} from T1</span>`);
+      c += `<div class="trow"><span class="tn">Build</span><div class="chips">${buildBits.join("") || `<span class="muted">—</span>`}</div></div>`;
+      for (let t = 1; t <= 4; t++) {
+        const bits = [];
+        if (made) made.filter(([g, gt]) => gt === t && g !== build).forEach(([g]) => bits.push(chip(g)));
+        if (need && t > 1) (DEFAULT.needs[need][t] || []).forEach(([g, l]) => bits.push(chip(g, l)));
+        if (need === "Quarters" && t > 1) bits.push(`<span class="lbl">+ 2 of the merc's own picks (a pool of ${DEFAULT.luxPool[t].length})</span>`);
+        togs.filter(x => x[1] === t).forEach(([, , l, g]) => bits.push(`<span class="tag">⟳ ${esc(l)}</span>` + chip(g)));
+        specials.filter(x => x[1] === t).forEach(([l]) => bits.push(`<span class="tag">${esc(l)}</span>`));
+        if (bits.length) c += `<div class="trow"><span class="tn">T${t}</span><div class="chips">${bits.join("")}</div></div>`;
+      }
+      if (bonus) c += `<div class="slot"><span class="k">Bonus Prestige from</span>${esc(bonus)}</div>`;
+      if (note) c += `<div class="muted">${esc(note)}</div>`;
+      html += c + `</div>`;
+    }
+    html += `</div></section>`;
+  }
+  // checks: the catalogue against PLAN and DEFAULT, and what the build changes from v5 (the port's input, BUILDINGS)
+  const names = new Set(all.map(b => b[0]));
+  PLAN.forEach(([b]) => { if (!names.has(b)) errs.push(`${b} makes goods but has no card`); });
+  new Set(DEFAULT.toggles.map(x => x[0])).forEach(b => { if (!names.has(b)) errs.push(`${b} has toggles but no card`); });
+  Object.values(NEED_OF).forEach(n => { if (!DEFAULT.needs[n]) errs.push(`no goods for ${n}`); });
+  const morale = BLD.find(g => g[0] === "Morale")[2].filter(b => b[2][0] && b[2][0][2] !== 1);
+  if (morale.length) errs.push("A need building's staff Job is not max 1: " + morale.map(b => b[0]).join(", "));
+  const v5 = new Map(BUILDINGS.flatMap(g => g[2]).map(c => [c[0], c]));
+  const jobsOf = c => (Array.isArray(c[2]) ? c[2] : c[2] ? [c[2]] : []).map(j => `${j.name} (${j.skill.split(";")[0]}, ${j.max || "unlimited"})`).join(" + ") || "none";
+  const fresh = all.filter(b => !v5.has(b[0])).map(b => b[0]);
+  const jobChg = all.filter(b => v5.has(b[0])).map(b => [b[0], jobsOf(v5.get(b[0])), b[2].map(([j, s, m]) => `${j} (${s.split(";")[0]}, ${m || "unlimited"})`).join(" + ") || "none"]).filter(([, a, z]) => a !== z);
+  const gone = [...v5.keys()].filter(n => !names.has(n));
+  const checks = [
+    {ok: !errs.length, text: errs.length ? "The catalogue disagrees with the goods: " + errs.join("; ") : "The catalogue agrees with the Chains tab: every building that makes goods or draws toggles has a card, each need building has its goods, each Build good opens with its building, and every need building's staff Job is max 1."},
+    {ok: true, text: "New for the build: " + (fresh.join(", ") || "none") + (gone.length ? "; gone: " + gone.join(", ") : "") + "."},
+    {ok: true, text: "Jobs the build changes from v5: " + (jobChg.map(([n, a, z]) => `${n}: ${a} → ${z}`).join("; ") || "none") + "."},
+    {ok: true, text: "Also in the build: every production building opens at T1 but the Laboratory (T3); research opens with any Prestige building (point 557); the goods and toggles of the Chains tab replace v5's (point 596)."},
+  ];
+  html += `<h2>Building checks</h2><div class="open">${checks.map(p => `<div class="pt${p.ok ? " ok" : ""}"><p>${esc(p.text)}</p></div>`).join("")}</div>`;
+  pane.innerHTML = html;
+  pane.addEventListener("click", e => { const c = e.target.closest(".chip[data-c]"); if (c && window.chainSelect) window.chainSelect(c.dataset.c); });
 })();
 </script>

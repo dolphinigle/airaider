@@ -9,7 +9,7 @@ The Contracts Office unlocks the weekly [board](requests.md) of Supply and Merc 
 
 ## The data
 
-- **The ledger** ([production-chains.html](../production-chains.html)) holds every good, recipe, consumer and building card. The build ports its data into the engine's data file; every number lives in data tables, none in code (D-0302, D-0321).
+- **The ledger** ([production-chains.html](../production-chains.html)) holds every good, recipe, consumer and building card. Its Chains and Buildings tabs (`PLAN`, `DEFAULT`, `BLD`) are the real game's design; the arrays below are v5 as built, the port's input until the goods rework's build (D-1135). The build ports its data into the engine's data file; every number lives in data tables, none in code (D-0302, D-0321).
 - Its shape: `GATHER` (gatherers and their yields, some with feed recipes), `MAKE` (workshops, goods and recipe alternatives), `GOOD_TIER` (each good's tier), `NEEDS` (six needs, tiers 1–4, items with the goods they consume), `TERROR` (two dreads, same shape), `PRESTIGE` (each Prestige building's toggles by tier), `BUILDINGS` (the cards: category, Job, starting goods, upgrades as yield/toggle/special with a tier), `BUILD_MATERIALS` (a rough cost ladder) (D-0300, D-0303).
 
 ## Buildings
@@ -22,51 +22,7 @@ The Contracts Office unlocks the weekly [board](requests.md) of Supply and Merc 
 - **An upgrade costs about 4–8 weeks of the base's slack at its phase** (sketch) (D-0302). Nothing refunds goods or gold; Disable frees only Prestige ([prestige.md](prestige.md); D-0307, D-0308).
 - **Six groups** (D-0300's four categories, with production split in two and the captive buildings apart): Prestige, Gatherers, Workshops, Morale, Captives, Quest.
 
-| Group | Building | Job (skill, max slots) | Build gives |
-|---|---|---|---|
-| Prestige | Library | Scribe (Lore, 1; D-1017) | Prestige and research open once built, even unstaffed |
-| Prestige | Colosseum | Gladiator (Melee, 1, D-1134; thralls only, D-0428; Melee since D-0866, the first Job on a battle skill: any thrall may take it, one without Melee works at the unskilled floor) | |
-| Prestige | Salon | Courtier (Roguery, 1; D-1017) | |
-| Prestige | Armory | Quartermaster (Smithing, 1) | |
-| Prestige | Museum | Curator (Lore, 1) | |
-| Prestige | Garden | Gardener (Nature, 1) | |
-| Prestige | Zoo | Keeper (Animal Handling, 1) | |
-| Prestige | Guild Hall | Steward (Leadership, 1; mercs only, D-0845) | |
-| Gatherer | Farm | Farmer (Nature, unlimited) | vegetables |
-| Gatherer | Pasture | Herder (Animal Handling, unlimited) | milk (fed vegetables or grain) |
-| Gatherer | Hunter's Lodge | Hunter (Survival, unlimited) | herbs |
-| Gatherer | Work Yard | Laborer (Athletics, unlimited) | wood |
-| Gatherer | Mine | Miner (Mining, unlimited) | coal |
-| Workshop | Workshop | Carpenter (Crafting, unlimited) | woodenware |
-| Workshop | Tailor | Tailor (Tailoring, unlimited) | linen |
-| Workshop | Smithy | Smith (Smithing, unlimited) | no good until its metal upgrades |
-| Workshop | Alchemy Lab | Alchemist (Alchemy, unlimited) | oil |
-| Workshop | Apothecary | Apothecary (Doctor, unlimited) | bandages (tier 2, D-1070); salve, potion, poison, medicines and tea its recipe upgrades; toggles Wooden Mortars (woodenware, T2), Tinctures (spirits, T3), Blessed Remedies (spirit essence, T4) |
-| Workshop | Kitchen | Cook (Cooking, unlimited) | gruel |
-| Workshop | Shrine | Priest (Spirit, unlimited) | charms (tier 3, D-1009); spirit essence (charms + oil) its tier-4 recipe upgrade; toggles Votive Candles (honey, T3), Libations (wine, T3), Incense (fragrance, T4) |
-| Workshop | Laboratory | Mage (Magic, unlimited) | magic scrolls (tier 3, D-0992); the four element essences and strong fertilizer are its tier-4 recipe upgrades (D-0574: the one Magic building, any Magic merc whatever its element); toggles Reagents, Spellbooks, Focus Crystals (D-0993) |
-| Morale | Bathhouse | Attendant (Doctor, 1) | Hygiene: hot bath (wood) |
-| Morale | Mess Hall | Server (Cooking, 1) | Food: raw vegetables |
-| Morale | Tavern | Barkeep (Lore, 1) | Drink: water |
-| Morale | Laundry | Launderer (Tailoring, 1) | Clothing: linen |
-| Morale | Infirmary | Doctor (Doctor, 1) + Patient (injured merc, 2; none until its tier-1 Patient beds upgrade, D-0799) | Medicine: herbs; a bed heals one injury a week, the worst first, for its star's fee (D-1112) |
-| Morale | Common Room | Entertainer (Artistry, 2; D-1015) | Entertainment: the Common Room |
-| Morale | Dormitory | none | 5 rooms |
-| Captives | Prison | none | 5 cells, one thrall each (D-0428; the dorms' table, D-0852, E-0357); the pens, 4 captives (+4 a tier, sketch; D-1063: moved here from the Yard) |
-| Captives | Captive Yard | Warden (Intimidation to break, Negotiation to win over, 1; mercs only) + Captive (one captive from the pens; captives only); both none until its tier-1 Interrogation Room upgrade (D-0857) | the thralls' Wellbeing: herbs, linen, with nobody in it (D-1063) |
-| Captives | Captive Market | Trafficker (Negotiation, 1; mercs only; included with Build; D-1068) | one captive Unknown each staffed week, free; its Effectiveness the ticket's increased rarity (D-1095, D-1099 point 5); opens selling captives at half their worth |
-| Captives | Broker's Hall | none (D-1094 point 35) | the captive requests' board: two requests at the start, the War Room's ladder; pays a captive's full price and a bonus, half gold half loot ([captives.md](captives.md) section 4) |
-| Captives | Torture Chamber | Thrall master (Intimidation, unlimited; mercs only) | Control (D-1063) |
-| Captives | Thrall Mess | none | the thralls' Food: vegetables, water (D-1063) |
-| Captives | Discipline Yard | none | the thralls' Discipline: wood, flax (D-1063) |
-| Quest | War Room | none | quest quality; reward targeting at T2 |
-| Quest | Inn | Recruiter (Leadership, 1; mercs only, D-0845; included with Build, D-0349) | recruit tickets each week |
-| Quest | Contracts Office | none (D-1096 point 38) | a board dealt each week (D-0508; the office's Effectiveness raises the pay, D-1019): Supply, Merc loan (D-1096 point 8: the Relic buyer went to the Broker's Hall); D-0644: as built 1 Supply of tier-1 goods a week, each tier step more |
-| Quest | Training Ground | Trainer (works at the skill it teaches; 1, a second at tier 3; mercs only) (D-1094 point 36a, D-1096 point 40) | one merc trainee's lessons, 10 skill XP a point of each Trainer's work ([captives.md](captives.md) section 3) |
-| Quest | Training Pit | Trainer (works at the skill it teaches, Obedience on Intimidation; 1, a second at tier 3; mercs only) (D-1096 points 22, 40) | one captive or thrall trainee's lessons ([captives.md](captives.md) section 3); the Trainee Job is gone |
-| Quest | Market | Trader (Negotiation, 1; mercs only, D-0845; the place opens at tier 2, D-0780) | the full stall and its premium tickets (a small stock sells without one, D-0329) |
-| Quest and other | Warehouse | none (no staff, no relic slot, no gold levels; D-0968, built D-0976) | its Effectiveness divides every decay rate (× 1 / E); +10% a tier step; Guild Vaults (its repeatable T4 research); the relic combinator at T3; opens the Inventory ([currency.md](currency.md)); research a root in the Prestige tab, built at the tier-2 price |
-| Quest and other | Forge | Forger (the skill the ordered Type reads, 1, never more; D-0802, D-0803) | one Material place; a relic as the week ends; no toggles, one named upgrade a tier ([forge.md](forge.md)) |
+**Every building, in one place:** the [Production Chains page](../production-chains.html)'s Buildings tab (https://claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq#buildings) is the only source for the real game's buildings in the default company: each one's Jobs and slots, what Build gives, its goods by tier, its toggles and its special upgrades (D-1135). The v5 game's buildings as built are its data file, `v5/src/engine/data/ledger.json`, until the goods rework's build ports the tab.
 
 Sources: D-0300 (Jobs, slots, groups), D-0303 (card), D-0305 (Patient Job, Market goods), D-0307 (Library).
 

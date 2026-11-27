@@ -1362,3 +1362,6 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - Claude's final checks pass: 112 goods, no recipe input above its good's tier (iron's ore + coal excepted), no shared multi-input recipe, no slot above its good's tier, no good in two merc needs, no pool duplicate or essence, one toggle a tier everywhere, every good used but winterwear (not made in the default);
     - next: the paper rebalance of the goods economy (recipe and toggle amounts), then the build.
 
+
+597. **Merc bedrooms in the room view.** The designer, verbatim: "btw for the real game, pls add note next to the one saying building should have multiple views: should also allow you to view merc bedrooms in a similar "room" views." So:
+    - FT-047's zoomable room view of the base also shows each merc's bedroom (FT-046's image, drawn from its Quarters goods), with the merc inside.
