@@ -293,6 +293,7 @@ function deriveOnce(C) {
   // with no linen, D-1046; the Common Room's room at Lv 6). Every merc draws the basic needs whose good it has at X1 from week 1 (a ration
   // as its item, no Morale): food, water, wood at Lv 1-2, herbs from Lv 3, linen from Lv 5 (the designer, D-1052).
   mo.served = LEVELS.map(L => Math.min(L, T.WALK_ORDER.length));
+  D.leftNeeds = Object.keys(C.needs).filter(n => !T.WALK_ORDER.includes(n)).map(n => `${n} (${C.needs[n].find(i => i.tier === 1)?.goods[0]})`); // the T1 needs the walkthrough leaves (R36)
   // the basic needs whose good the opening holds none of (OPENING_OUT, the designer's rulings: no linen, no herbs) are out, their rations
   // undrawn, until the walkthrough serves them (its building and maker); only an out need with an unmet penalty costs Morale (Clothing)
   mo.outNeeds = LEVELS.map((L, i) => (row(L).tier === 1 ? T.OPENING_OUT.filter(n => !T.WALK_ORDER.slice(0, mo.served[i]).includes(n)) : []));
@@ -329,7 +330,7 @@ function deriveOnce(C) {
     r.surplus = 0; r.carry = 0; r.sShare = 0; mo.drawn[r.L - 1] = r.goodsMerc; } // D-1054: the goods part is paid by the quest's materials, so the Morale share is the key table's
   for (const r of rows) if (r.L > 1 && r.moraleMerc < row(r.L - 1).moraleMerc - 1e-9) bad('R35', `Lv ${r.L}: a merc's Morale WP ${r2(r.moraleMerc)} falls under Lv ${r.L - 1}'s`, 'the staff rows');
   // the no-upkeep rooms past T1 give Morale with no draw (a purchase's lasting gain, like a relic): outside the thresholds, slack
-  mo.roomsWp = LEVELS.map(L => sum(mo.options.map((o, i) => (i + 1 < tierOf(L) || (i === 0 && L >= T.WALK_ORDER.length) || (i > 0 && i + 1 === tierOf(L)) ? o.rooms * mo.inc[i] : 0))));
+  mo.roomsWp = LEVELS.map(L => sum(mo.options.map((o, i) => (i + 1 <= tierOf(L) ? o.rooms * mo.inc[i] : 0)))); // a no-good room's Morale from its tier (none in the content since D-1136)
   mo.cover = rows.map((r, i) => (r.L <= 2 ? 1 : Math.min(1, mo.homeGoods[i] / r.mGoods)));                 // T1 set to 1 by the opening (section 10)
   mo.unmetAt = LEVELS.map((L, i) => sum(mo.outNeeds[i].map(n => T.UNMET_ITEMS[n] ?? 0)) * X1); // the out needs' unmet penalty a merc at L, in WP
   // forLevel[L + 1] = 10 x what a merc at L gets on the walkthrough: staff service + its served items x the home cover, less the unmet
@@ -515,7 +516,11 @@ function deriveOnce(C) {
   { const needItemsAll = Object.values(C.needs).flat().filter(i => i.goods.length);
     const workAt = L => { const at = {}, r = row(L), opts = needItemsAll.filter(i => i.tier <= r.tier);
       const spread = (g, units, depth = 0) => { const src = (G[g]?.sources ?? [])[0]; if (!src || depth > 8) return; const rec = src.recipes.find(x => x.length) ?? [];
-        at[src.building] = (at[src.building] ?? 0) + units * (rec.length ? 1 : std(g)); for (const i of rec) spread(i, units, depth + 1); };
+        // a made unit's own work on that recipe (data/balance.json's work, a standard unit): 1 WP on the dearest recipe, more on a cheaper one
+        // (R80: every recipe makes the same value; D-1139, E-0411's audit: it counted 1 WP on every recipe, so hats from grain, cloaks, moonshine
+        // and feasts undercounted their makers)
+        const own = rec.length ? (goods[g]?.sources.find(x => x.building === src.building && x.recipe.join('+') === rec.join('+'))?.work ?? goods[g].size) / goods[g].size : std(g);
+        at[src.building] = (at[src.building] ?? 0) + units * own; for (const i of rec) spread(i, units, depth + 1); };
       for (const i of opts) spread(i.goods[0], r.mGoods / opts.length / std(i.goods[0]));
       return at; };
     D.placesGoods = T.TIER_PEAK.map(L => row(L).mGoods); // R10: the Morale goods the places read (the squad's WP in, R1)

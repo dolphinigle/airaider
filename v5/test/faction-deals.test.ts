@@ -189,8 +189,9 @@ describe('the board and the office (D-1103 points 397-402)', () => {
       if (k === 'favour' && d.kind === 'goods') expect(d.value).toBe(d.qty * 5);
     }
     // the elves lean XP items (every Skill XP form x5) and deal their own specific raise and Skill XP; the Favour row takes the budget left
-    expect(kinds).toEqual({ 'addSkill:martial': 1, annul: 1, box: 23, favour: 44, goods: 80, heal: 6, 'raise:best': 2, 'raise:specific': 12, 'raise:volatile': 1, recruit: 5,
-      rerollAttack: 1, 'skillXp:generic': 15, 'skillXp:random': 83, 'skillXp:specific': 34 });
+    // D-1139 (the goods paper pass: the ticket and box weights refitted, the Skill XP scales and easy rewards re-derived): the 400 pulls' kinds moved
+    expect(kinds).toEqual({ 'addSkill:martial': 2, attrTrade: 1, box: 21, favour: 42, goods: 78, heal: 3, 'raise:best': 2, 'raise:specific': 9, 'raise:volatile': 2, recruit: 2,
+      'skillXp:generic': 15, 'skillXp:random': 93, 'skillXp:specific': 32 });
   });
   it('a won faction quest pays its free favour; a lost one pays none', () => {
     const s = withFavour({ woods: 40 }), q = makeBoard(s)[0]!;
@@ -217,7 +218,7 @@ describe('the board and the office (D-1103 points 397-402)', () => {
       { f: 'isles', favour: { isles: 0.1 }, kind: 'supply', text: 'Tiare, trade captain of Southern Isles, wants 1 wood for 13 gold.' },
       // D-1136: the base's own goods (ownGoods) hold every line's build materials now, so the Supplies' goods moved
       { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'Ren, court scribe of Eastern Empire, wants 1 stone for 13 gold.' },
-      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'Jian, court scribe of Eastern Empire, wants 1 iron for 34 gold + 1 Eastern Empire favour.' },
+      { f: 'empire', favour: { empire: 0.2 }, kind: 'supply', text: 'Jian, court scribe of Eastern Empire, wants 1 iron for 34 gold + 1 Eastern Empire favour.' }, // D-1139: S an offer re-derived (contracts.surplusWp), its favour 0.2
     ]); // a tier-1 office at threat Lv 1: one Supply a week, S about 3 gold (paid in gold: under a favour point)
   });
 });

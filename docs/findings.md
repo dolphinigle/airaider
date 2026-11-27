@@ -278,6 +278,7 @@ Rules:
 - **Scaling a figure drawn to the 2 m line up inside the cut clips it on the fixed foe canvas.** The 1.35x drake's tail and fire breath left the 640/1280 x 768 canvas by up to 1,122 px; cut it at 2 m and record the scale (foe-art.json) for the game to enlarge the whole sprite, as it does a boss. (E-0391)
 - **Corpse words alone ("dead, limp and lifeless", "a twisted heap", "eyes shut tight") still draw a big curled body as asleep.** The orc (slumped sitting) and the drake (curled, head down) read as sleeping in E-0393; the skeleton's bone pile and the slime's deflated puddle read dead. The narrow corpses also filled their box's width, past "no wider than the figure standing". (E-0393)
 - **An input reference image makes the image model copy the room.** Rooms 2-12 drawn with room 1 as an input image repeated its tents, banners and tower; text-only rooms with one shared palette line came out distinct and still matched. (E-0398)
+- **A required building material with no free maker soft-locks the opening.** Under D-1136 every Halls and Yard cost pays half in clay and the clay yield and the Market both cost clay, so an opening holding only the paper's bare minimum of clay strands a company that spends it early; the walkthrough must buy the material's maker first (the Work Yard's clay yield at Lv 1) and the opening hold that plan's draw (E-0411)
 
 ## Open
 

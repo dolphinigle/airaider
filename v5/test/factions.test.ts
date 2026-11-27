@@ -112,7 +112,7 @@ describe('the value lane (points 375, 381-382, 427)', () => {
     const gifts = lines.filter(l => l.includes('sends a gift'));
     expect(gifts).toEqual([
       // D-1136: the seed's draws moved with the goods rework (the goods pool and the faction goods by goodsFrom)
-      'week 8: Elven Woods sends a gift (favour 40): Lore XP 2★ (Uncommon) + 147 gold.', // point 399: its own Skill XP at Uncommon
+      'week 8: Elven Woods sends a gift (favour 40): Lore XP 2★ (Uncommon) + 188 gold.', // point 399: its own Skill XP at Uncommon; D-1139: the Skill XP scale fell (3.24), so more of the pull is gold (was 147)
       'week 16: Elven Woods sends a gift (favour 40): 46 pottery (Common+) + 3 gold.',
     ]);
     const v = s.factions!.lanes.woods!.value.cur!;

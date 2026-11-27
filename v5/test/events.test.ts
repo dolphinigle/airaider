@@ -373,7 +373,7 @@ describe('D-1126: the week\'s paper and the calendar', () => {
       '  + War: +0.5 of the two factions\' work a week (combat quests) (10 weeks left; from War between Elven Woods and Orc Horde)',
       '      Their quests and requests come more often (see the board, the Contracts Office and Factions).',
       '  - Shaft Collapse: Mine goods −50% (this week; from Shaft Collapse)',
-      `      Your Mine is staffed by ${m}; stock 5.6 stone.`, // D-1136: the Mine's T1 good is stone, which the start stock holds
+      `      Your Mine is staffed by ${m}; stock 0 stone.`, // D-1136: the Mine's T1 good is stone; D-1139: the opening holds none (its lowest point: no Works building before the stall)
       '  - Winter: Farm, Pasture, Hunter\'s Lodge: food goods −100%; the Market\'s food ×2 (3 weeks left; from Winter Comes)',
       paperView(s).thisWeek[2]!.answer.replace(/^/, '      '),
       '',

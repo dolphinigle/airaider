@@ -2074,9 +2074,7 @@ function wantedGoodsNow(s: GameState): Set<string> {
     if (!bs) continue;
     for (const i of needItems(need)) if (i.tier <= bs.tier + 1) i.goods.forEach(g => out.add(g));
   }
-  // D-1136: the materials of the cost tiers it buys at, over every line: its own top tier's (a T1 company's purchases and its T2 steps pay
-  // T1's wood, clay and stone; D-1139: wanting only the next tier's left clay unmade, the Work Yard's clay yield never bought) and the next
-  for (const t of [top, top + 1]) for (const g of tierMaterials(Math.min(4, t))) out.add(g);
+  for (const g of tierMaterials(Math.min(4, top + 1))) out.add(g); // D-1136: the next cost tier's materials over every line
   for (const g of itemGoods(s)) out.add(g); // D-0993: the battle items' goods, so their makers are researched
   return out;
 }
@@ -2088,7 +2086,7 @@ const servedGoods = (s: GameState): Set<string> => memo(SERVED, s, () => new Set
 /** Goods wanted now: the items served now and the next cost rung's materials. */
 function nowGoods(s: GameState): Set<string> {
   const out = servedGoods(s), top = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
-  for (const t of [top, top + 1]) for (const g of tierMaterials(Math.min(4, t))) out.add(g); // D-1136, D-1139: its own cost tier's materials and the next's, over every line
+  for (const g of tierMaterials(Math.min(4, top + 1))) out.add(g); // D-1136: the next cost tier's materials over every line
   return out;
 }
 /** Can the base make (or does it hold) this good? */
