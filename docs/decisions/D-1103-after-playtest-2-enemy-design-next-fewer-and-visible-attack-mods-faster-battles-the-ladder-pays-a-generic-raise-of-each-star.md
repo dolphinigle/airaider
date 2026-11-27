@@ -1219,3 +1219,12 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     The choices for the designer's eye: salt T3 (so bread, cheese, jerky, holy water and bath salts are T3), steel T4, gems T4, mead T2 below beer T3, and dye fixed with lye instead of salt.
 
 565. **Salt is T1.** On point 564, the designer, verbatim: "salt T3 is weird? why not make it T1?" So: salt is T1, mined from the start; it sat at T3 only to give the Mine a T3 good. Bread, cheese, jerky, preserved food, roast and holy water keep their tiers, which their own buildings' upgrades set, and the Mine now has nothing at T3: stone, ore and salt at T1, coal at T2, gems at T4.
+
+566. **Tier changes to the draft; building materials to the todo.** The designer, verbatim: "ok its fine. btw add todo later to update the "building materials" to not always wood, and to remove the "a or b" option there and just have mandatory ones. (2) woodenware why not T2? same with lye. move figurines to T3 i think? why flowers T2? i think smokeleaf makes more sense for T2. meal should be T2. moonshine: better T2 or T3? incense: better T2 or T3? bricks: probably T2 building material (glassworrk can serve as T3 materials). probably swap gloves and boots, depending which recipe is "easier". lightning esesnece and frost essence should be T4. steel move T3." ("its fine" answers point 565's question: iron and ore stay T1, so the Smithy has a T1 good.) So:
+    - the building materials go to future-todo as FT-048;
+    - woodenware T2, lye T2, meal T2, steel T3 (steel tools stay T4, two tiers above iron tools), lightning and frost essence T4 (the Laboratory's T3 good is magic scrolls);
+    - figurines T3, painted (clay + dye); they move from the Entertainment and Luxury T2 pools to the T3 ones;
+    - flowers T1 and smokeleaf T2, so stone is Entertainment's only T1 good;
+    - Claude's picks: moonshine stays T3 (it needs a still; grog T2 → moonshine T3 → liqueur T4), and incense goes to T3 (a costly temple luxury; its slot is Hygiene T3), moving from Luxury's T2 pool to the T3 one;
+    - bricks T2 as a T2 building material, glassware the T3 one;
+    - gloves and boots stay: boots T2 must sit two tiers below fine boots T4, and gloves (leather lined with wool) are the finer work; gloves were a status item.

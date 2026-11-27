@@ -441,3 +441,9 @@ The designer, verbatim: "this also ties in that later we want to make individual
 **Status:** for the real game, not designed · **Reported:** 2026-11-27 (D-1103 point 563)
 
 The designer, verbatim: "add to todo for the real game to make the base view has several options, eg the cute grid like now, and a "zoomable" wher eyou replace each building with the room image and you cutely put the worker sprites inside (for zooming around)". So the base view offers a choice of styles: the cute grid as now, and a zoomable view where each building is drawn as its room image with its workers' sprites placed inside, for zooming and panning around the base.
+
+## FT-048 — Building materials: not always wood, and no "a or b" options
+
+**Status:** for the real game, not designed · **Reported:** 2026-11-27 (D-1103 point 566)
+
+The designer, verbatim: "add todo later to update the "building materials" to not always wood, and to remove the "a or b" option there and just have mandatory ones." So: building and upgrade costs draw on different materials by building and tier, not wood every time (the new tiers: bricks are a T2 material and glassware a T3 one), and a cost never offers a choice between two goods: every material it lists is required.
