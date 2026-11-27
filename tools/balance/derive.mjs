@@ -1099,7 +1099,7 @@ function deriveOnce(C) {
   // The designer (point 370): "for the embassy worker we want exactly 1.0": one Embassy worker at a value step's jump row (Lv 11 / 16 / 21,
   // point 366: "thresholds are the usual, at T11 (T2 price), T16 (T3 price), T21 (T4 price)") holds the step; the free lane's upkeep is FREE
   // of a worker at its step's row (point 382: "adjust the table so its like 1.1"). The Embassy has a toggle a tier like every production
-  // building (D-1103 points 500, 503: Guest Linens, Sealed Letters, Jewelled Gifts; D-1132), so its worker runs the full row: the row's
+  // building (D-1103 points 500, 503: Guest Linens, Travelling Cloaks, Jewelled Gifts; 506; D-1132), so its worker runs the full row: the row's
   // Merc WP, base x (1 + the row's Effectiveness), the toggles' share in (R1, R16-R18). D-1128 had read it toggle-less (the row less the
   // toggles' share, R12's reading); the toggles undo that reading
   { const F = C.P.factions, FREE = 0.1, embWp = L => P(L);

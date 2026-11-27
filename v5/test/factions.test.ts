@@ -82,10 +82,10 @@ describe('the Embassy (D-1103 points 351-355, 364, 379)', () => {
     expect(favour(r.state, 'woods')).toBeCloseTo(made, 9); // under 10: no decay
     expect(r.state.report!.net?.[favourKey('woods')]).toBeUndefined(); // not a goods line
   });
-  // D-1132 (D-1103 points 500, 503): a toggle a tier like every production building, so one worker runs the full row (balance.md R106)
-  it('has a toggle a tier, linen / parchment / gems, each paying twice the goods it draws in favour', () => {
+  // D-1132 (D-1103 points 500, 503, 506): a toggle a tier like every production building, so one worker runs the full row (balance.md R106)
+  it('has a toggle a tier, linen / cloak / gems, each paying twice the goods it draws in favour', () => {
     expect(treeOf(EMBASSY).filter(n => n.kind === 'toggle').map(n => [n.label, n.tier, n.consumes])).toEqual([
-      ['Guest Linens', 2, ['linen']], ['Sealed Letters', 3, ['parchment']], ['Jewelled Gifts', 4, ['gems']],
+      ['Guest Linens', 2, ['linen']], ['Travelling Cloaks', 3, ['cloak']], ['Jewelled Gifts', 4, ['gems']],
     ]);
     expect(treeOf(EMBASSY).filter(n => /^special:supplies/.test(n.id)).map(n => n.label)).toEqual(['Fine supplies', 'Lavish supplies']); // its -/+ steps (D-1023)
     let s = withEmbassy(7);

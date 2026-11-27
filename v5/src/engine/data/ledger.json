@@ -6324,7 +6324,7 @@
    ],
    "base": {
     "goods": [],
-    "text": "A T2 production building whose tiles make favour, a good shown as each faction's favour: each tile is set to the faction it lobbies, one WP makes 2 favour, no penalty; workers, tiles, Effectiveness, tiers, toggles (one a tier points 500, 503), gold levels, bought tiles, make-until targets and Auto as at any workshop. At most half the factions in workers (4 of 9). Building it opens factions (points 351-355, 364, 379)."
+    "text": "A T2 production building whose tiles make favour, a good shown as each faction's favour: each tile is set to the faction it lobbies, one WP makes 2 favour, no penalty; workers, tiles, Effectiveness, tiers, toggles (one a tier points 500, 503, 506), gold levels, bought tiles, make-until targets and Auto as at any workshop. At most half the factions in workers (4 of 9). Building it opens factions (points 351-355, 364, 379)."
    },
    "upgrades": [
     {
@@ -6337,10 +6337,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Sealed Letters",
+     "name": "Travelling Cloaks",
      "tier": 3,
      "consumes": [
-      "parchment"
+      "cloak"
      ]
     },
     {
@@ -6353,7 +6353,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Its research sits under the Market. It is listed last so the other buildings keep their places. points 500, 503: one toggle a tier like every production building, the designer's goods linen, parchment and gems (parchment, a tier-2 good, on the tier-3 toggle is the designer's pick)."
+   "note": "Its research sits under the Market. It is listed last so the other buildings keep their places. points 500, 503, 506: one toggle a tier like every production building, the designer's goods linen, cloak and gems."
   }
  ]
 }
