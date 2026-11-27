@@ -66,8 +66,9 @@ export function checkRules(D, C, ops) {
   for (const [L, v] of Object.entries(SRC)) if (!eqJ([T.STEPS, T.TOGGLES, T.RELICS, T.GOLD_LEVELS].map(x => r2(lerp(x, +L))), v)) bad('R17', `Lv ${L}: the split is not the designer's ${v.join(' / ')}`, 'STEPS, TOGGLES, RELICS, GOLD_LEVELS');
   // R18: toggles
   if (!eqJ(T.TOGGLE_NET, [0.25, 0.35, 0.45]) || T.TOGGLE_SHOWN !== 2) bad('R18', 'a toggle step is not net 25 / 35 / 45%, shown twice', 'TOGGLE_NET, TOGGLE_SHOWN');
-  // R19: a toggle draws a good of its own tier (a lower tier's on a T2 toggle is fine)
-  for (const t of D.eff.toggles) if (t.goodTier != null && (t.goodTier > t.tier || (t.tier >= 3 && t.goodTier !== t.tier))) bad('R19', `${t.building}'s ${t.name} (T${t.tier}) draws ${t.good}, a tier-${t.goodTier} good`, 'the toggle\'s good');
+  // R19 (D-1132, the rule's text): a toggle draws a good of its own tier or lower, never a higher tier's (the Embassy's Sealed Letters, T3,
+  // draws parchment, a T2 good: the designer's pick, D-1103 point 503)
+  for (const t of D.eff.toggles) if (t.goodTier != null && t.goodTier > t.tier) bad('R19', `${t.building}'s ${t.name} (T${t.tier}) draws ${t.good}, a tier-${t.goodTier} good`, 'the toggle\'s good');
   // R20: gold levels
   if (lerp(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 1.5 || !near(T.GOLD_LEVELS[21], 4 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, x1.5, four by Lv 21', 'GOLD_LEVELS');
   // R21: the split has no trait source
@@ -254,11 +255,14 @@ export function checkRules(D, C, ops) {
   if (C.P.worldMap.bonus !== 0.1 || C.P.worldMap.penalty !== 0.1) bad('R105', `the biome is +${C.P.worldMap.bonus} / -${C.P.worldMap.penalty}, not the designer's 10%`, 'P.worldMap');
   for (const g of ['vegetables', 'water', 'wood']) { const need = Math.max(...D.winter.lows.map(l => l[g])), have = (D.start.stock[g] ?? 0) * (D.goods[g]?.value ?? 1);
     if (have + 1e-6 < need) bad('R105', `the opening holds ${r2(have)} WP of ${g}, under its lowest point on some biome (${r2(need)})`, 'the opening'); }
-  // R106 (D-1103 points 366, 370, 379, 382; D-1128): one Embassy worker at a step's jump row holds its value step, at the Embassy's own
-  // Effectiveness (no toggles: the row's less the toggles' share); a tier's two lanes total 1 to 1.1 workers; a point is 0.5 WP
+  // R106 (D-1103 points 366, 370, 379, 382, 500, 503; D-1132): one Embassy worker at a step's jump row holds its value step on the full row
+  // (the Embassy has a toggle a tier, T2-T4, like every production building, so it runs the row's Merc WP); a tier's two lanes total 1 to
+  // 1.1 workers; a point is 0.5 WP
   { const F = D.factions, val = W('factions.value'), dec = W('factions.decay'), fw = C.P.factions.favourWp;
     if (fw !== 0.5) bad('R106', `a favour point is worth ${fw} WP, not the designer's 0.5`, 'P.factions.favourWp');
-    for (const v of val) { const L = v.level, e = BASE(L) * (1 + row(L).mEff); if (!near(v.wp, Math.round(e * 100) / 100, 1e-6)) bad('R106', `the ${v.step} step pays ${v.wp} WP a week, one Embassy worker at Lv ${L} makes ${r2(e)}`, 'balance-apply (factions.value)'); }
+    const emb = C.buildings.find(b => b.name === 'Embassy'), et = (emb?.nodes ?? []).filter(n => n.kind === 'toggle' && !n.item).map(n => n.tier).sort();
+    if (!eqJ(et, [2, 3, 4])) bad('R106', `the Embassy's toggles sit at tiers [${et.join(', ')}], not one a tier T2-T4 (R18): its worker would not run the full row`, 'docs/production-chains.html (the Embassy card)');
+    for (const v of val) { const L = v.level, e = P(L); if (!near(v.wp, Math.round(e * 100) / 100, 1e-6)) bad('R106', `the ${v.step} step pays ${v.wp} WP a week, one Embassy worker at Lv ${L} makes ${r2(e)} (the row's Merc WP)`, 'balance-apply (factions.value)'); }
     F.workers.forEach((n, i) => { if (i >= 2 && (n < 1 - 1e-6 || n > 1.1 + 0.01)) bad('R106', `step ${F.ladder[i]}: its decay takes ${r2(n)} Embassy workers at its row (1 to 1.1)`, 'factions.decay'); });
     if (!eqJ(dec, F.decay)) bad('R106', `params.ts's factions.decay ${JSON.stringify(dec)} is not the derivation's ${JSON.stringify(F.decay)}`, 'balance-apply (factions.decay)');
   // R107 (D-1103 point 402): quest favour is free, outside the budget: 10% of a quest's budget, 30% with a weird mod, a request 10% of its S;

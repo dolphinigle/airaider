@@ -207,10 +207,10 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Status:** holds.
 
 **R19. A toggle draws a good of its own tier;** a lower-tier good on a higher toggle is fine.
-- Designer: "T2 on T3 is a mistake in general." and "T1 as T2 is fine" (D-1043).
+- Designer: "T2 on T3 is a mistake in general." and "T1 as T2 is fine" (D-1043); on the Embassy's toggles: "bbut parchment fits better yea" / "actually linen, parchment, gems" (D-1103 point 503: parchment, a T2 good, on its T3 toggle).
 - **Reads:** the toggles block.
-- **Check:** `R19` (a T3 or T4 toggle draws its own tier's good; a T2 toggle a T1 or T2 good).
-- **Status:** holds.
+- **Check:** `R19` (a toggle's good is of its tier or lower, the rule's text; D-1132: the check had asked a T3 or T4 toggle for its own tier's good, which the designer's Sealed Letters breaks; it follows the rule's text rather than exempting one building).
+- **Status:** holds. Every other T3 and T4 toggle still draws its own tier's good; the Embassy's Sealed Letters (T3, parchment) is the one lower-tier good on a T3 toggle, the designer's pick.
 
 **R20. Gold levels open only in T4, +10% each, each next ×1.5 in gold;** off production a level also holds Prestige (one system, D-1018). Four levels by Lv 21 (40%: they give the 10 points the tier steps no longer give; Claude's, D-1100 point 17).
 - Designer: "(1) gold levels should only appear in T4." (2026-11-18); "gold upgrades should be +10% each." (D-1023).
@@ -318,11 +318,11 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** `R33` (a tier's goods options = every lower tier's own once + its own).
 - **Status:** holds.
 
-**R34. The Morale to reach a level = the greatest convex minorant of 10 × what a merc on the row below gets on the walkthrough,** floored, its steps never shrinking.
-- Designer: "lv 1 morale couldnt be met they should have made level 1 morale met by just building mess hall for example? like adjust the morale threshold??" (2026-11-19); "60 -> 70 -> 90 would be much beter because the graph isnt snaky, just convex (convex is fine)." (D-1057).
-- **Reads:** every row below the level.
-- **Check:** `R34` (what a merc gets reads the row's Morale goods; the hull's three checks).
-- **Status:** holds (E-0383): the thresholds read the Morale goods with the squad in (Lv 3 asks 5, Lv 11 55, Lv 21 191; D-1101 point 5).
+**R34. The Morale to reach a level = the greatest convex minorant of 10 × what a merc on the row below gets on the walkthrough, less the leeway,** floored, its steps never shrinking. The leeway is one everyday moodlet's Morale at the row below (Beside a rival, −2 points: a point 1% of that level's Morale, rounded, at least 1, R109), at most 2 (`LEEWAY_MAX`, the designer's "1-2"), read on the hull without it: 1 Morale for the level-ups to Lv 2-14, 2 from Lv 15.
+- Designer: "lv 1 morale couldnt be met they should have made level 1 morale met by just building mess hall for example? like adjust the morale threshold??" (2026-11-19); "60 -> 70 -> 90 would be much beter because the graph isnt snaky, just convex (convex is fine)." (D-1057); on the moodlets' floor: "5) its fine. if neede you can give 1-2 morale leeways to the leveling requirements." (D-1103 point 504).
+- **Reads:** every row below the level; `P.moodlets` (the rival's points, the 1% a point).
+- **Check:** `R34` (what a merc gets reads the row's Morale goods; the hull's three checks; on the written table the walkthrough's merc with one everyday moodlet against it, up to 2 of it, still reaches each level).
+- **Status:** holds (D-1132): `morale.forLevel` [0, 0, 1, 5, 9, 13, 17, 22, 30, 38, 46, 55, 64, 73, 84, 95, 107, 119, 136, 154, 172, 191] → [0, 0, 0, 4, 8, 12, 16, 21, 29, 37, 45, 54, 63, 72, 83, 94, 105, 117, 134, 152, 170, 189] (Lv 3 asks 4, Lv 11 54, Lv 21 189), and with it `morale.roomRelicPerPoint` 1.59 → 1.56 (5% of Lv 16's 105). Without the leeway the merc cleared its next level by 0.90 / 0.69 / 0.48 / 0.27 / 1.96 / 0.75 at Lv 2-7, 9.4 / 3.9 / 3.4 / 1.7 at Lv 8-11, 0.29 / 0.65 / 1.44 / 1.50 / 0.99 at Lv 12-16 and 0.94 / 0.86 / 0.32 / 0.31 / 0.42 at Lv 17-21, so one everyday moodlet against it (1 Morale on the level-ups to Lv 2-14, 2 to Lv 15-18, 3 to Lv 19-21) held 14 of the 20 level-ups (all but Lv 6, 8, 9, 10, 11, 14). With it: 1.90 / 1.69 / 1.48 / 1.27 / 2.96 / 1.75, then 10.4 / 4.9 / 4.4 / 2.7, 1.29 / 1.65 / 2.44 / 2.50 / 2.99, 2.94 / 2.86 / 2.32 / 2.31 / 2.42: one rival along holds none to Lv 18; at Lv 19-21 the rival is 3 Morale (2% of 134-170, past the designer's 2) and still holds by 0.6-0.7. Lv 2 asks 0: a merc's −1.9 before the Mess Hall (Clothing unmet, R103) still holds it at Lv 1, so the Mess Hall stays Lv 2's gate. Two everyday moodlets still hold the levels with a margin under 2 (Lv 2-5, 7, 12, 13).
 
 **R35. No row falls behind the one before it:** the progress a week, the quest surplus and the Morale a merc only rise.
 - Designer: "actually it DECREASES from 6 -> 7???" (D-1058).
@@ -354,11 +354,11 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** `R39` (Defiance = the row's Merc WP in the engine; `captives.controlPerWp` 4).
 - **Status:** holds.
 
-**R109. Moodlets are Morale outside the table:** a point is 1% of the Morale to reach the merc's level (`P.morale.forLevel`), rounded, at least 1 (D-1123); they draw no WP, so production and consumption are untouched, and the thresholds stay the walkthrough's (a merc with no ties reaches every level). In steady state a merc carries about +1 to +2½ points on average (With a friend +2 on a quest or at a building together, about 1 friend a merc at the page's 4-6 friendships in 10, along most weeks; Beside a rival −2, about 0.3 rivals a merc; a couple's My love about +5 for the 2 in 10 coupled; Got married +20 over 24 weeks, about 250 point-weeks a wedding, and its mirror Divorced), so 1-2½% of the level's Morale, positive-leaning: inside the trait band (a trait point is 5% of the next level's Morale; the walkthrough shows the gloomy merc) and never counted. A heartbreak (−15, 12 weeks) holds a merc about a level while it lasts, as designed (D-1103 point 445).
-- Designer: "the mood penatly should be slight btw so its not "annoying" to micromanage. the moodlet penalty is mostly just flavor." (D-1103 point 442); "Say at level 10 the morale is expected at 50. each "point" of morale penalty/bonus is a PERCENTAGE of this. so for example, 1 point is 0.01 * 50 = 0.5, rounded to 1. etc." (point 444).
-- **Reads:** `P.morale.forLevel`; the T1 walkthrough's margins.
-- **Check:** none (outside the table, like a room relic's Morale).
-- **Status:** holds from Lv 8; **below it, open (section 6, point 10)**: the "at least 1" (Claude's reading of point 444's example) makes the everyday ±2 a ±1 Morale, 100 / 20 / 11 / 8 / 6% of the Morale to reach Lv 2 / 3 / 4 / 5 / 6, while the walkthrough's merc clears its next level by 0.9 / 0.7 / 0.5 / 0.3 / 2.0 / 0.8 at Lv 1-6: a rival along holds a T1 merc a level, a friend along carries a gloomy one.
+**R109. Moodlets are Morale outside the table:** a point is 1% of the Morale to reach the merc's level (`P.morale.forLevel`), rounded, at least 1 (D-1123); they draw no WP, so production and consumption are untouched, and the thresholds stay the walkthrough's less the leeway (R34: a merc with no ties reaches every level, and with one everyday moodlet against it every level to Lv 18). In steady state a merc carries about +1 to +2½ points on average (With a friend +2 on a quest or at a building together, about 1 friend a merc at the page's 4-6 friendships in 10, along most weeks; Beside a rival −2, about 0.3 rivals a merc; a couple's My love about +5 for the 2 in 10 coupled; Got married +20 over 24 weeks, about 250 point-weeks a wedding, and its mirror Divorced), so 1-2½% of the level's Morale, positive-leaning: inside the trait band (a trait point is 5% of the next level's Morale; the walkthrough shows the gloomy merc) and never counted. A heartbreak (−15, 12 weeks) holds a merc about a level while it lasts, as designed (D-1103 point 445).
+- Designer: "the mood penatly should be slight btw so its not "annoying" to micromanage. the moodlet penalty is mostly just flavor." (D-1103 point 442); "Say at level 10 the morale is expected at 50. each "point" of morale penalty/bonus is a PERCENTAGE of this. so for example, 1 point is 0.01 * 50 = 0.5, rounded to 1. etc." (point 444); on the floor at T1: "5) its fine. if neede you can give 1-2 morale leeways to the leveling requirements." (point 504).
+- **Reads:** `P.morale.forLevel`; the walkthrough's margins (R34).
+- **Check:** none for the moodlets themselves (outside the table, like a room relic's Morale); the leeway is R34's.
+- **Status:** holds (D-1132). The "at least 1" floor stays (point 504): below Lv 8 the everyday ±2 points is ±1 Morale, 6-100% of a T1 level's Morale. It held a T1 merc a level on the walkthrough's margins (0.27-0.90 at Lv 2-5 and 7); the thresholds now carry one everyday moodlet's Morale of leeway (R34), so a rival along no longer holds a level to Lv 18, a friend along still carries a gloomy merc, and two rivals or a bigger moodlet still bite (a heartbreak, Raided).
 
 ### 3.5 Prestige
 
@@ -776,17 +776,17 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 
 ### 3.13 Factions and postgame (D-1128)
 
-**R106. One Embassy worker at a value step's jump row holds the step, at the Embassy's own Effectiveness; a tier's two lanes take 1 to 1.1 workers.** A favour point is a good worth 0.5 WP (an Embassy tile makes 2 a WP). The value steps 40 / 160 / 640 read the jump rows Lv 11 / 16 / 21; the free lane's upkeep is 0.1 of a worker at its step's row (20 / 80 / 320 / 1000: Lv 6 / 11 / 16 / 21); a step's decay is the value lane's WP plus the free lane's upkeep reached, over 0.5 (the first step's 1 a week is the designer's). The Embassy has no toggles (tier steps, relics, gold levels and tiles, D-1122), so its worker makes the row's base WP at the row's Effectiveness less the toggles' share (R12's no-toggle reading): 7.5 / 12.75 / 23.65 WP at Lv 11 / 16 / 21, so the value steps pay 7.5 / 12.75 / 23.65 WP a week and a value reward (8 weeks) is 60 / 102 / 189 WP (600 / 1,020 / 1,892 gold).
-- Designer: "(1) faction favor are GOODS. meaning they have value. negative standing is similarly negative value. so balancing balance them with respect to the core bablancing table." (D-1103 point 358); "thresholds are the usual, at T11 (T2 price), T16 (T3 price), T21 (T4 price)." (point 366); "^ for the embassy worker we want exactly 1.0" (point 370); "so DECAY for favor works differently than goods, its not FRACTIONAL its fixed value." (point 377); "remove the 0.8 penatly, seems pretty moot now" (point 379); "yes adjust the table so its like 1.1 -- the exxtra "0.1" is from things like quset rewards etc." (point 382); "ok ready for /compact. but before that: (2) that placeholder is fine." (point 425, the first step's 1 a week).
-- **Reads:** Lv 6 / 11 / 16 / 21 (base WP, Effectiveness, the toggles' share); the factions block.
-- **Check:** `R106` (favour 0.5 WP; each value step's WP is one Embassy worker's at its row; every step from 40 takes 1 to 1.1 workers at its row; the written decay is the derivation's).
-- **Status:** holds (D-1128): `factions.value` wp 9 / 18.7 / 38.5 → 7.5 / 12.75 / 23.65, `factions.decay` [1, 0.8, 18.8, 19.8, 39.2, 41.1, 80.7, 84.7] → [1, 0.8, 15.8, 16.5, 27, 28.1, 49.9, 52]. Point 379's reading took the row's Merc WP (the toggles in), which one Embassy worker reaches 83 / 68 / 61% of: a step needed 1.25 / 1.5 / 1.75 workers (the Embassy's 4 held about 2 factions at the top, not 4). The other choice is the designer's: give the Embassy toggles, and the old numbers hold (section 6, point 11).
+**R106. One Embassy worker at a value step's jump row holds the step, on the full row; a tier's two lanes take 1 to 1.1 workers.** A favour point is a good worth 0.5 WP (an Embassy tile makes 2 a WP). The value steps 40 / 160 / 640 read the jump rows Lv 11 / 16 / 21; the free lane's upkeep is 0.1 of a worker at its step's row (20 / 80 / 320 / 1000: Lv 6 / 11 / 16 / 21); a step's decay is the value lane's WP plus the free lane's upkeep reached, over 0.5 (the first step's 1 a week is the designer's). The Embassy has a toggle a tier like every production building (R18, R19: Guest Linens T2 linen, Sealed Letters T3 parchment, Jewelled Gifts T4 gems; D-1103 points 500, 503), so its worker runs the row's Effectiveness, toggles in: the row's Merc WP, 9 / 18.7 / 38.5 WP at Lv 11 / 16 / 21, so the value steps pay 9 / 18.7 / 38.5 WP a week and a value reward (8 weeks) is 72 / 149.6 / 308 WP (720 / 1,496 / 3,080 gold).
+- Designer: "(1) faction favor are GOODS. meaning they have value. negative standing is similarly negative value. so balancing balance them with respect to the core bablancing table." (D-1103 point 358); "thresholds are the usual, at T11 (T2 price), T16 (T3 price), T21 (T4 price)." (point 366); "^ for the embassy worker we want exactly 1.0" (point 370); "so DECAY for favor works differently than goods, its not FRACTIONAL its fixed value." (point 377); "remove the 0.8 penatly, seems pretty moot now" (point 379); "yes adjust the table so its like 1.1 -- the exxtra "0.1" is from things like quset rewards etc." (point 382); "ok ready for /compact. but before that: (2) that placeholder is fine." (point 425, the first step's 1 a week); "(1) embassy should have toggles. wtf pls fix it. pls propose the toggles. then fix the balance" (point 500); "actually linen, parchment, gems" (point 503).
+- **Reads:** Lv 6 / 11 / 16 / 21 (the row's Merc WP); the Embassy's tree (its toggles); the factions block.
+- **Check:** `R106` (favour 0.5 WP; the Embassy has one toggle a tier, T2-T4; each value step's WP is the row's Merc WP; every step from 40 takes 1 to 1.1 workers at its row; the written decay is the derivation's).
+- **Status:** holds (D-1132): `factions.value` wp 7.5 / 12.75 / 23.65 → 9 / 18.7 / 38.5, `factions.decay` [1, 0.8, 15.8, 16.5, 27, 28.1, 49.9, 52] → [1, 0.8, 18.8, 19.8, 39.2, 41.1, 80.7, 84.7]: D-1128's toggle-less reading undone, and on today's table the full row gives the page's numbers back exactly (1.04 / 1.10 / 1.05 / 1.10 / 1.05 / 1.10 workers from 40 to 1000).
 
 **R107. Quest favour is free, outside the budget, and pays the free lane's extra 0.1:** a faction quest's win gives 10% of its budget in favour (30% with a weird mod, half of them: 20% on average), a request 10% of its surplus S; one faction's share of the faction deals at the cap (1 a week over 9 factions, quests 2 : requests 1) pays at least the free lane's 0.1 worker at Lv 11 / 16 / 21.
 - Designer: "in general, i suggest for faction quests, it rewards the usual budget, but it has a free, out-of-calc bonus of like 20% as FAVOUR." (D-1103 point 365); "for requests, the favor bonus should be reduced to 10% since it does not add difficulties. for quest, it should be 10%, but ones with weird mods gets increased to 30% (so average stays at 20%)." (point 402); "so on average, should have ONE non relation event quest/contract per day is good." (point 407).
 - **Reads:** the quest budgets at Lv 11 / 16 / 21 (medium 68.4, hard 185.3, nightmare 656.9 WP), S (the office block), the factions block.
 - **Check:** `R107` (the shares 10 / 30 / 10%; one faction's deals a week at least the 0.1 worker).
-- **Status:** holds (D-1128): a quest's favour 6.8 / 20.5 WP at Lv 11, 18.5 / 55.6 at Lv 16 (the page had 21.8 / 65.5 on the old hard budget 218.2), 65.7 / 197 at Lv 21; a request 0.6 / 0.9 / 1.6 WP; one faction's deals 1.0 / 2.8 / 9.8 WP a week against the 0.1 worker's 0.75 / 1.28 / 2.37 (relation events add 0.5 deals a week each, more).
+- **Status:** holds (D-1128): a quest's favour 6.8 / 20.5 WP at Lv 11, 18.5 / 55.6 at Lv 16 (the page had 21.8 / 65.5 on the old hard budget 218.2), 65.7 / 197 at Lv 21; a request 0.6 / 1.1 / 2.0 WP; one faction's deals 1.0 / 2.8 / 9.8 WP a week against the 0.1 worker's 0.9 / 1.87 / 3.85 on the full row (D-1132; 0.75 / 1.28 / 2.37 on D-1128's toggle-less reading) (relation events add 0.5 deals a week each, more).
 
 **R108. The T5 upgrade is postgame: no purchase of the table, outside the split.** Its blueprint comes only from a faction's 1000 step (the T4 cap; one building a faction, the rest have no source), so like the ladder's prizes (R41) it sits outside the table: the purchases do not count it (R51) and its +10% is no source in R17.
 - Designer: "(wait im wrong. blueprint should be for T5 buldings, which is "future todo")", "for POSTGAME buildings" and "i think for now, we can IMPLEMENT T5 upgrade on all buidlings, which just adds a flat 10% effectiveness. they are LOCKED behind blueprints" (D-1103 point 368).
@@ -858,7 +858,7 @@ The designer, verbatim (2026-11-22, on the 11-17 lessons): "the rest are kinda m
 
 `balance-table.mjs --check` flags a tunable in `tools/balance/tunables.mjs` missing from this list. A tunable added in a pass is flagged to the designer. Today's values are the "tunables" block (section 5).
 - **Fixed by the design** (a pass never moves them): `TIER_START` `TIER_PEAK` `TIER_MID` `SQUAD` (its Lv 1 value Claude's, section 6 point 4) `START_BUILDINGS` `STARTERS` `BASIC_NEEDS` `PRESTIGE_BUILDINGS` `MAX_LEVEL`.
-- **The designer's:** `INJURY_FIRST` (the fee ladder's 1★ at 20 gold, D-1112; geometric up to the Lv 21 weekly quest's cap, D-1113) `TRAIT_SHARE` (0.05: ±1 / ±2 points ±5% / ±10% of the next level's Morale, D-1102 point 10) `INCREMENT` (D-1051) `EFF` (2026-11-18; Lv 21 250%, D-1100 point 17) `STEPS` `TOGGLES` `RELICS` `GOLD_LEVELS` (2026-11-18; Lv 21 40%, four levels, Claude's, D-1100 point 17) `TOGGLE_NET` `TOGGLE_SHOWN` (D-1024) `GOLD_LEVEL_PCT` `GOLD_LEVEL_GROWTH` (D-1023) `QUEST` `ITEM_WP` (2026-11-18) `PURCHASES` (2026-11-19) `SIDE_PEG` (2026-11-18) `GOODS_MARKUP` (D-1085) `MANPOWER` (D-1046, D-1070, D-1073) `MANPOWER_LIMIT` (D-1081) `WP_TO_GOLD` (accepted 2026-11-19) `OPENING_OUT` `RAW_VALUE` (D-1046) `RELIC_ANCHORS` (D-1046; the Lv 21 5★ Claude's) `LEVEL_WEEKS` (D-1079) `THRALL_UPKEEP_SHARE` `THRALLS_PER_MASTER` (D-1060) `INN_IR_TOP` (D-1099 point 15) `COIN_SHARE` (D-1100 point 1) `START_WOOD` (D-1100 point 5) `BOX_SHARE` (D-1100 point 14) `ESCAPE_WEEKS` (the escape attempt "1 every 24 weeks, can be less", D-1103 point 487) `DEBT_RAID_WEEKS` (a debtor "on average maybe one raid every 18 weeks", point 487).
+- **The designer's:** `INJURY_FIRST` (the fee ladder's 1★ at 20 gold, D-1112; geometric up to the Lv 21 weekly quest's cap, D-1113) `TRAIT_SHARE` (0.05: ±1 / ±2 points ±5% / ±10% of the next level's Morale, D-1102 point 10) `INCREMENT` (D-1051) `EFF` (2026-11-18; Lv 21 250%, D-1100 point 17) `STEPS` `TOGGLES` `RELICS` `GOLD_LEVELS` (2026-11-18; Lv 21 40%, four levels, Claude's, D-1100 point 17) `TOGGLE_NET` `TOGGLE_SHOWN` (D-1024) `GOLD_LEVEL_PCT` `GOLD_LEVEL_GROWTH` (D-1023) `QUEST` `ITEM_WP` (2026-11-18) `PURCHASES` (2026-11-19) `SIDE_PEG` (2026-11-18) `GOODS_MARKUP` (D-1085) `MANPOWER` (D-1046, D-1070, D-1073) `MANPOWER_LIMIT` (D-1081) `WP_TO_GOLD` (accepted 2026-11-19) `OPENING_OUT` `RAW_VALUE` (D-1046) `RELIC_ANCHORS` (D-1046; the Lv 21 5★ Claude's) `LEVEL_WEEKS` (D-1079) `THRALL_UPKEEP_SHARE` `THRALLS_PER_MASTER` (D-1060) `INN_IR_TOP` (D-1099 point 15) `COIN_SHARE` (D-1100 point 1) `START_WOOD` (D-1100 point 5) `BOX_SHARE` (D-1100 point 14) `ESCAPE_WEEKS` (the escape attempt "1 every 24 weeks, can be less", D-1103 point 487) `DEBT_RAID_WEEKS` (a debtor "on average maybe one raid every 18 weeks", point 487) `LEEWAY_MAX` (2: "if neede you can give 1-2 morale leeways to the leveling requirements", point 504; R34's leeway is one everyday moodlet's Morale, at most this; D-1132).
 - **Claude's** (open to the designer): `INJURY_CAP_SHARE` (⅔ of a won quest's profit share, accepted by the designer, D-1112) `SOFT_CAP` (the designer's 20) `GRIND` `POINTS_PER_WP` `TOGGLE_MIN` `TILE_STEP_GOLD` (D-1066) `WALK_MEDIUM` `WALK_OFFICE` `WALK_MARKET` `WALK_ORDER` `WALK_MAKERS` (the walkthrough's plan, D-1045, D-1050, D-1055; `WALK_MARKET` E-0383) `MORALE_STAFF` `PRESTIGE_STAFF` (beyond the designer's Lv 16 / 21 splits) `OLD_MORALE_POINTS` (D-1054) `UNMET_ITEMS` `ROOM_RELIC_SHARE` `PRODUCTION_BONUS` (from the designer's "eg 5%/10%") `DRAW_MIN` `SIZE_OVERRIDE` `PROGRESS_SHARE` (a check target only) `BOUGHT` `GOODS_SHARE` `UNLIMITED_COUNT` `OFFERS` `SUPPLY_SPREAD` `RUNG_WEEKS` (from "every few weeks") `HEAL_WEEKS` `WAGE_SHARE` `WORK_XP` `WORK_XP_PER_LEVEL` `SKILL_XP_WORK`.
 
 ## 4. The Core Balancing Table
@@ -1064,14 +1064,14 @@ The options and item sizes by tier (R30, R31-R33), the Morale and Terror to reac
 
 | Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Morale to reach it | 0 | 1 | 5 | 9 | 13 | 17 | 22 | 30 | 38 | 46 | 55 | 64 | 73 | 84 | 95 | 107 | 119 | 136 | 154 | 172 | 191 |
+| Morale to reach it | 0 | 0 | 4 | 8 | 12 | 16 | 21 | 29 | 37 | 45 | 54 | 63 | 72 | 83 | 94 | 105 | 117 | 134 | 152 | 170 | 189 |
 | Terror to reach it (a thrall: ¾ of a merc's Morale goods, staff service and wage, D-1060, D-1064) | 0 | 2 | 4 | 6 | 8 | 11 | 14 | 21 | 28 | 35 | 42 | 49 | 57 | 65 | 74 | 83 | 92 | 105 | 118 | 132 | 146 |
 | A thrall's upkeep T: its staff service + its dread goods (WP, D-1067) | 0.85: 0 + 0.85 | 0.93: 0 + 0.93 | 1.21: 0 + 1.21 | 1.21: 0 + 1.21 | 1.50: 0 + 1.50 | 1.50: 0 + 1.50 | 2.77: 0 + 2.77 | 3.29: 0 + 3.29 | 3.86: 0 + 3.86 | 4.40: 0.42 + 3.99 | 4.97: 0.83 + 4.14 | 5.75: 0.89 + 4.86 | 6.63: 0.90 + 5.73 | 7.46: 1.37 + 6.09 | 8.32: 1.86 + 6.47 | 9.22: 2.36 + 6.86 | 10.56: 2.62 + 7.94 | 11.87: 2.88 + 8.99 | 13.22: 3.15 + 10.07 | 14.66: 3.98 + 10.68 | 16.14: 4.87 + 11.27 |
 | Its Defiance (the row's Merc WP, D-1063) | 1 | 1.50 | 2.05 | 2.63 | 3.22 | 3.85 | 4.72 | 5.67 | 6.70 | 7.81 | 9 | 10.66 | 12.46 | 14.40 | 16.48 | 18.70 | 22.14 | 25.84 | 29.80 | 34.02 | 38.50 |
 | Thralls a master handles, the Chamber's toggles off / on (its row's E holds their net) | 4 / 4 | 4 / 4 | 4 / 4 | 4 / 4 | 4 / 4 | 4 / 4 | 3.83 / 4 | 3.68 / 4 | 3.55 / 4 | 3.44 / 4 | 3.33 / 4 | 3.17 / 4 | 3.03 / 4 | 2.92 / 4 | 2.82 / 4 | 2.73 / 4 | 2.65 / 4 | 2.59 / 4 | 2.54 / 4 | 2.49 / 4 | 2.46 / 4 |
 | The group's net a manpower point over a merc's, toggles off / on (the peg 4/3 = 1.333) | 1.33 / 1.333 | 1.33 / 1.333 | 1.33 / 1.333 | 1.33 / 1.333 | 1.33 / 1.333 | 1.33 / 1.333 | 1.26 / 1.333 | 1.20 / 1.333 | 1.15 / 1.333 | 1.11 / 1.333 | 1.08 / 1.333 | 1.02 / 1.333 | 0.97 / 1.333 | 0.94 / 1.333 | 0.92 / 1.333 | 0.90 / 1.333 | 0.89 / 1.333 | 0.88 / 1.333 | 0.88 / 1.333 | 0.88 / 1.333 | 0.88 / 1.333 |
 | Staff service a merc at the row | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4.2 | 8.3 | 8.9 | 9 | 13.7 | 18.6 | 23.6 | 26.2 | 28.8 | 31.5 | 39.8 | 48.7 |
-| Tier-1 items that reach it | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + |
+| Tier-1 items that reach it | 0 | 0 | 2 | 3 | 4 | 5 | 6 | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + | 6 + |
 <!-- balance:morale:end -->
 
 **The thrall walkthrough:** a company that builds the Prison when T2 opens, every captive broken into a thrall (an upper bound), against the same manpower in mercs.
@@ -1461,12 +1461,12 @@ R18, R19.
 | Training Pit | Ropes | T2 | rope (T2) | 5 | 0.60 | 1.25 | 2.14 |
 | Training Pit | Cage Fights | T3 | cages (T3) | 7.5 | - | 0.40 | 0.69 |
 | Training Pit | Beast Bouts | T4 | beasts (T4) | 10 | - | - | 0.44 |
-| Market | Awnings | T2 | linen (T1) | 5 | 0.60 | 1.25 | 2.14 |
-| Market | Scales | T3 | iron tools (T3) | 7.5 | - | 0.40 | 0.69 |
-| Market | Dyed Banners | T4 | dye (T4) | 10 | - | - | 1.05 |
-| Contracts Office | Hospitality | T2 | juice (T2) | 7.1 | 0.85 | 2.43 | 6.81 |
-| Contracts Office | Client wine | T3 | wine (T3) | 14.6 | - | 1.19 | 3.32 |
-| Contracts Office | Tea service | T4 | tea (T4) | 31.8 | - | - | 1.64 |
+| Contracts Office | Hospitality | T2 | juice (T2) | 7.1 | 0.85 | 2.17 | 5.74 |
+| Contracts Office | Client wine | T3 | wine (T3) | 13 | - | 1.06 | 2.80 |
+| Contracts Office | Tea service | T4 | tea (T4) | 26.8 | - | - | 1.38 |
+| Embassy | Guest Linens | T2 | linen (T1) | 5 | 0.60 | 1.25 | 2.14 |
+| Embassy | Sealed Letters | T3 | parchment (T2) | 7.5 | - | 1.25 | 2.14 |
+| Embassy | Jewelled Gifts | T4 | gems (T4) | 10 | - | - | 1.13 |
 <!-- balance:toggles:end -->
 
 ### Factions
@@ -1474,36 +1474,35 @@ R18, R19.
 One Embassy worker at a step's row, the ladder's decay, the value lane's rewards and quest favour (R106, R107).
 
 <!-- balance:factions:start -->
-
-| Lv | Base WP | The Embassy's Effectiveness (the row less its toggles' share) | **One Embassy worker (WP a week)** | The row's Merc WP (toggles in) | Of the Merc WP |
-|---|---|---|---|---|---|
-| 6 | 3.50 | 10% | 3.85 | 3.85 | 100% |
-| 11 | 6 | 25% | 7.50 | 9 | 83% |
-| 16 | 8.50 | 50% | 12.75 | 18.70 | 68% |
-| 21 | 11 | 115% | 23.65 | 38.50 | 61% |
+| Lv | Base WP | The row's Effectiveness (its toggles' net share) | **One Embassy worker: the row's Merc WP (WP a week)** |
+|---|---|---|---|
+| 6 | 3.50 | 10% (0%) | 3.85 |
+| 11 | 6 | 50% (25%) | 9 |
+| 16 | 8.50 | 120% (70%) | 18.70 |
+| 21 | 11 | 250% (135%) | 38.50 |
 
 | Step | Decay (favour a week) | (WP) | Embassy workers at its row |
 |---|---|---|---|
 | 10 | 1 | 0.50 | 0 |
-| 20 | 0.8 | 0.40 | 0.05 |
-| 40 | 15.8 | 7.90 | 1.05 |
-| 80 | 16.5 | 8.25 | 1.10 |
-| 160 | 27 | 13.50 | 1.06 |
-| 320 | 28.1 | 14.05 | 1.10 |
-| 640 | 49.9 | 24.95 | 1.05 |
-| 1000 | 52 | 26 | 1.10 |
+| 20 | 0.8 | 0.40 | 0.04 |
+| 40 | 18.8 | 9.40 | 1.04 |
+| 80 | 19.8 | 9.90 | 1.10 |
+| 160 | 39.2 | 19.60 | 1.05 |
+| 320 | 41.1 | 20.55 | 1.10 |
+| 640 | 80.7 | 40.35 | 1.05 |
+| 1000 | 84.7 | 42.35 | 1.10 |
 
 | Value step | Its row | WP a week | A reward (8 weeks) | gold |
 |---|---|---|---|---|
-| 40 | Lv 11 (medium) | 7.50 | 60 | 600 |
-| 160 | Lv 16 (hard) | 12.75 | 102 | 1020 |
-| 640 | Lv 21 (nightmare) | 23.65 | 189.2 | 1892 |
+| 40 | Lv 11 (medium) | 9 | 72 | 720 |
+| 160 | Lv 16 (hard) | 18.70 | 149.6 | 1496 |
+| 640 | Lv 21 (nightmare) | 38.50 | 308 | 3080 |
 
 | Lv | Quest (its budget, WP) | Quest favour 10% (WP) | 30% with a weird mod | A request 10% of S | One faction a week at the cap (taking all its deals) | The free lane's 0.1 worker |
 |---|---|---|---|---|---|---|
-| 11 | medium 68.4 | 6.8 | 20.5 | 0.57 | 1.03 | 0.75 |
-| 16 | hard 185.3 | 18.5 | 55.6 | 0.89 | 2.78 | 1.28 |
-| 21 | nightmare 656.9 | 65.7 | 197.1 | 1.61 | 9.79 | 2.36 |
+| 11 | medium 68.4 | 6.8 | 20.5 | 0.63 | 1.04 | 0.90 |
+| 16 | hard 185.3 | 18.5 | 55.6 | 1.06 | 2.78 | 1.87 |
+| 21 | nightmare 656.9 | 65.7 | 197.1 | 2.04 | 9.81 | 3.85 |
 <!-- balance:factions:end -->
 
 ### Events
@@ -1630,6 +1629,7 @@ Wages, tiles, training, an injury's treatment and the minor numbers.
 | `PRESTIGE_BUILDINGS` | 8 |
 | `POINTS_PER_WP` | 10 |
 | `TRAIT_SHARE` | 0.05 |
+| `LEEWAY_MAX` | 2 |
 | `OLD_MORALE_POINTS` | {traits:{Diligent:-1, Lazy:1, Depressive:-2, Pessimist:-1, Optimist:1, Sanguine:2}, blessed:1} |
 | `BASIC_NEEDS` | 5 |
 | `OPENING_OUT` | [Clothing, Medicine] |
@@ -1706,8 +1706,8 @@ Only what no ruling settles yet (E-0383's fix pass):
 7. **A failed reward check lowers the quest's expected pay** (R96 keeps the table's rewards; R45 the whole expected pay): the prize is now at most 40% of the budget (R101's cap, D-1103 point 212), and a check at the quest level fails 30%. Count the prize at its odds in the table, or raise the pull? Not ruled.
 8. **The Map fills a pack slot that assumes fight Effectiveness** (R93's medium × 1.1 and nightmare's T1 / T2 slot): it helps only a check. Whether it counts in the balanced pack (R42) is not ruled.
 9. **A dealt line lasts 0.93-0.96 × its length on average** (0.85-1.16, E-0387): the plain line is exact; matching each dealt line's length would take a walk of that line, a per-fight solve (point 143). Fine as a tendency?
-10. **The moodlets' "at least 1" at T1** (R109, D-1128): below Lv 8 the everyday ±2 points is ±1 Morale, 6-100% of a T1 level's Morale, and the walkthrough's merc clears its next level by 0.3-0.9: a rival along holds a T1 merc a level. Keep it (flavour that bites early), drop the floor below Lv 8 (plain rounding: the ±2 is 0 there, but your Lv 10 example's 0.46 would round to 0 too), or keep the floor only for the big moodlets?
-11. **The Embassy has no toggles** (R106, D-1128): so one worker at Lv 11 / 16 / 21 makes 7.5 / 12.75 / 23.65 WP, not the row's 9 / 18.7 / 38.5, and the steps were re-derived to it (smaller value rewards: 60 / 102 / 189 WP). Or give the Embassy toggles like a workshop, and the old numbers hold.
+10. *(settled: the "at least 1" floor stays, with a leeway of one everyday moodlet's Morale, at most 2, in the thresholds; R34, R109, D-1103 point 504, D-1132)*
+11. *(settled: the Embassy has toggles, Guest Linens / Sealed Letters / Jewelled Gifts, and its steps are back on the full row; R106, D-1103 points 500, 503, D-1132)*
 12. **Couples come slower than the page's pace** (D-1123's observation, D-1128's paper): Good friend (40) takes chemistry about +3 or more and an interaction most weeks, which only the core squad's 3 pairs get, so a company holds about 0.6 Good-friend pairs and, with the orientation match about half the time, about 0.3 couples in the long run, against the page's 1 couple in 10 mercs by week 40. Friendships are on pace or ahead (5 in 8 mercs at week 80 on seed 3, about 8 in a company of 10 at the same rate per pair, against 4-6 by week 40); the notices (one every 2.6 weeks) are the Events page's "one every 2-3 weeks". Claude's romance numbers (from Good friend, 10% a good interaction) are the levers; not moved.
 13. **The calm and the injuries** (R111, D-1129): D-0406's calm skips the bad roll the week after a lost quest, an injury or debt; since R95 and R100 step 5 a balanced quest costs about one down (easy's too: its leeway still leaves the front merc at 1.02-1.28 of its HP), so every week is calm and the director deals no bad event at all from the first quest (the escape and the bad mood events included). Keep it (the director turns all good: +0.6 / +2.3 / +5.5 / +11.9 WP a week at T1-T4), or calm only after a lost quest or debt (bad events 0.21 / 0.18 / 0.17 / 0.15 a week, still fewer as the weekly quest's unwinnable share grows)?
 14. **A raid a level above** (R114): × 1.45 / 1.32 / 1.24-1.33 / 1.18-1.25 the threat over the card's fights at T1-T4 (a level is a bigger step low down, and each normal fight wears more), so the table's squad wins none and leaves them all: raids are a tax unless the company is well over the table. Keep, or a fixed threat (for instance × 1 ÷ edgeMargin on the whole quest, +18%: won at the bare edge by the table's squad at every tier)?

@@ -793,13 +793,24 @@ function deriveOnce(C) {
   // steps only grow. gets itself snakes where whole staff are hired (a Morale or Prestige staff takes a producer's place) and where T1's
   // need buildings land a level apart (herbs at Lv 3, linen at Lv 5).
   mo.getsAt = [0, 0, ...LEVELS.slice(1).map(L => T.POINTS_PER_WP * mo.gets[L - 2])];
-  mo.forLevel = convexMinorant(mo.getsAt);
+  // D-1132 (D-1103 point 504, the designer: "its fine. if neede you can give 1-2 morale leeways to the leveling requirements"): the
+  // leeway. The walkthrough's merc sits within a Morale of most thresholds (the hull touches them), so one everyday moodlet against it
+  // (Beside a rival, P.moodlets.kinds.rival: its points x pointShare x the Morale its level needs, rounded, at least 1: the engine's
+  // pointsMorale) held it a level. So the level asks what the merc on the row below gets less that moodlet's Morale at its level, at most
+  // the designer's LEEWAY_MAX; read on the hull without it (no loop), checked on the written table (R34)
+  { const MD = C.P.moodlets, pts = Math.abs(MD.kinds.rival.points), raw = convexMinorant(mo.getsAt);
+    mo.moodletAt = (f, L) => Math.max(1, Math.round(pts * MD.pointShare * (f[Math.max(0, Math.min(f.length - 1, L))] ?? 0)));
+    mo.leeway = mo.getsAt.map((_, L) => (L < 2 ? 0 : Math.min(T.LEEWAY_MAX, mo.moodletAt(raw, L - 1))));
+    mo.rawForLevel = raw; }
+  mo.forLevel = convexMinorant(mo.getsAt.map((g, L) => Math.max(0, g - mo.leeway[L])));
   // ROOM_RELIC_SHARE of Lv 16's Morale for its anchor relic (the first room relic in the anchors), read from the table as WRITTEN (E-0378 audit:
   // it read the pre-hull table, 112 at Lv 16 against the 107 written, so the room and cell relics did not mirror)
   mo.roomRelicPerPoint = r2((T.ROOM_RELIC_SHARE * mo.forLevel[16]) / T.RELIC_ANCHORS[16].star / D.relicValue(16).bonus); // the average score (0-5): a matching anchor relic scores its star; its Value bonus in the share (E-0382)
   mo.forLevel.forEach((x, L) => { if (L >= 2 && x > mo.getsAt[L] + 1e-9) bad('R34', `Lv ${L} asks ${x} Morale, over the ${r1(mo.getsAt[L])} a merc gets on the row below`, 'the hull'); });
   mo.forLevel.forEach((x, L) => { if (L > 2 && L < mo.forLevel.length - 1 && mo.forLevel[L + 1] - x < x - mo.forLevel[L - 1]) bad('R34', `Lv ${L}: the step to Lv ${L + 1} shrinks`, 'the hull'); });
   mo.forLevel.forEach((x, L) => { if (L > 2 && x <= mo.forLevel[L - 1]) bad('R34', `Lv ${L} asks ${x} Morale, not more than Lv ${L - 1}'s ${mo.forLevel[L - 1]}`, 'WALK_ORDER or the staff rows'); });
+  // D-1132: on the table as written, the walkthrough's merc with one everyday moodlet against it (up to LEEWAY_MAX of it) still reaches each level
+  mo.forLevel.forEach((x, L) => { if (L >= 2 && mo.getsAt[L] - Math.min(T.LEEWAY_MAX, mo.moodletAt(mo.forLevel, L - 1)) + 1e-9 < x) bad('R34', `Lv ${L}: one everyday moodlet (${mo.moodletAt(mo.forLevel, L - 1)} Morale at Lv ${L - 1}) holds the walkthrough's merc (${r1(mo.getsAt[L])} against ${x})`, 'LEEWAY_MAX'); });
   // Terror's table, Morale's three checks (D-1062)
   { const tf = th.forLevel, ga = th.getsAt;
     tf.forEach((x, L) => { if (L >= 2 && x > ga[L] + 1e-9) bad('R38', `Lv ${L} asks ${x} Terror, over the ${r1(ga[L])} a thrall gets on the row below`, 'the hull'); });
@@ -1083,15 +1094,15 @@ function deriveOnce(C) {
   // a reroll's gold: the formality price (D-1066's tile base: a Lv 1 merc's week, 1 base WP x WP_TO_GOLD)
   lo.reroll = T.WP_TO_GOLD * BASE(1);
 
-  // ---------------------------------------------------------- 13b. factions (D-1122, D-1124; docs/design/factions.artifact.html "The math"; D-1128)
+  // ---------------------------------------------------------- 13b. factions (D-1122, D-1124; docs/design/factions.artifact.html "The math"; D-1132)
   // A favour point is a good worth favourWp (0.5 WP, D-1103 point 377), so an Embassy tile makes 1 / favourWp a WP (point 379: no penalty).
   // The designer (point 370): "for the embassy worker we want exactly 1.0": one Embassy worker at a value step's jump row (Lv 11 / 16 / 21,
   // point 366: "thresholds are the usual, at T11 (T2 price), T16 (T3 price), T21 (T4 price)") holds the step; the free lane's upkeep is FREE
-  // of a worker at its step's row (point 382: "adjust the table so its like 1.1"). The Embassy has no toggles (D-1122: tier steps, relics,
-  // gold levels and tiles only), so its worker makes the row's base WP at the row's Effectiveness less the toggles' share, as a Morale
-  // building's staff (R12's reading of a no-toggle building, mEff). Point 379's reading took the row's Merc WP, toggles in: there one worker
-  // held 83 / 68 / 61% of its value step
-  { const F = C.P.factions, FREE = 0.1, embWp = L => BASE(L) * (1 + row(L).mEff);
+  // of a worker at its step's row (point 382: "adjust the table so its like 1.1"). The Embassy has a toggle a tier like every production
+  // building (D-1103 points 500, 503: Guest Linens, Sealed Letters, Jewelled Gifts; D-1132), so its worker runs the full row: the row's
+  // Merc WP, base x (1 + the row's Effectiveness), the toggles' share in (R1, R16-R18). D-1128 had read it toggle-less (the row less the
+  // toggles' share, R12's reading); the toggles undo that reading
+  { const F = C.P.factions, FREE = 0.1, embWp = L => P(L);
     const value = F.value.map(v => ({ step: v.step, wp: r2(embWp(v.level)), difficulty: v.difficulty, level: v.level }));
     const free = F.free.map(v => ({ step: v.step, L: v.level, upkeep: FREE * embWp(v.level) }));
     // a step's decay (favour a week) = the value lane's WP at the highest value step reached + the free lane's upkeep at the highest free step
@@ -1106,7 +1117,7 @@ function deriveOnce(C) {
     const atRow = [11, 16, 21].map((L, i) => { const d = ['medium', 'hard', 'nightmare'][i], q = quest(d, L), S = D.surplusWp?.[L - 1] ?? 0, n = C.factionCount ?? 9; // the engine's factions (9)
       const perWeek = (B.perWeek / n) * (B.questShare * wMean * q.budget + (1 - B.questShare) * B.bonus.request * S);
       return { L, d, budget: q.budget, quest: B.bonus.quest * q.budget, weird: B.bonus.weird * q.budget, request: B.bonus.request * S, perWeek, freeUpkeep: FREE * embWp(L) }; });
-    D.factions = { ladder: F.ladder, embWp: [6, 11, 16, 21].map(L => ({ L, base: BASE(L), eff: row(L).mEff, wp: embWp(L), merc: P(L), held: embWp(L) / P(L) })), value, free, decay, workers, pull: value.map(v => v.wp * F.valueWeeks), atRow, wMean, free0: FREE }; }
+    D.factions = { ladder: F.ladder, embWp: [6, 11, 16, 21].map(L => ({ L, base: BASE(L), eff: EFF(L), tog: row(L).tog, wp: embWp(L) })), value, free, decay, workers, pull: value.map(v => v.wp * F.valueWeeks), atRow, wMean, free0: FREE }; }
 
   // ---------------------------------------------------------- 13c. events (D-1126, D-1127; docs/design/events.artifact.html; D-1129)
   // Pen and paper on the engine's own director (events/director.ts) and its rows (C.events): the pools' weights and gates (P.events), the
