@@ -1290,3 +1290,9 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - strong fertilizer is removed (112 goods); fertilizer keeps the Farm's Fertilizing toggle;
     - figurines: stone + dye (carved stone, painted; was clay + dye);
     - incense, spirit essence, the four Laboratory essences, games and fine art (with velvet): Claude's proposals follow.
+
+584. **Holy water, incense, spirit essence, games and fine art; the essences each their own.** Claude flagged holy water matching mead and offered recipes. The designer, verbatim: "holy water: water + charms. incense: sweet resin + herbs. spirit essence: charms + hly water + incense. lightning: should be each its own thing, not potion based. they should be reasonably end game stutfs. pls reprpose. games: parchment + wood i think. fine art: velvet + dye + oil". So:
+    - holy water: water + charms; incense: sweet resin + herbs; spirit essence: charms + holy water + incense (the Shrine's line all feeds it);
+    - games: parchment + wood (cards, dice and boards);
+    - fine art: velvet + dye + oil (an oil painting on velvet);
+    - the four Laboratory essences: each its own recipe, not potion-based, and reasonably end-game; Claude re-proposes.
