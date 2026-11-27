@@ -1303,3 +1303,8 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - fire essence: bombs + moonshine + jewelry (powder and spirit kindled in a set jewel);
     - dark essence: poison + books + a third input, Claude proposes;
     - the Market change goes to future-todo as FT-049.
+
+586. **Dark essence is poison + books + opium; relics need the new skills.** The designer, verbatim: "(btw also pls remind me to fix relics too -- need to add missing skills to it now we have more production buildings, for example artistry if not yet there already and doctoring)" and, after Claude offered beasts, spirit essence, opium or holy water as the third input: "dark essence: poison + books + opium". So:
+    - dark essence is poison + books + opium (a poisoned dream read from forbidden pages; was beasts + ink);
+    - beasts keep exotic pets and the Discipline Yard.
+    - Relics, for later (NOW.md carries the reminder): the forge's Type-to-skill map (TYPE_SKILLS in v5/src/engine/data/content.ts) already reads Artistry (Decor, Baubles) and Doctor (Provision). Skills that no relic Type reads include Roguery (the new Brewery), Spirit (the Shrine), Mining, Nature, Animal Handling, Survival and Athletics. The relic fix adds the new production buildings' skills.
