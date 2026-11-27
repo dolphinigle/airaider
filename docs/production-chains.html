@@ -208,128 +208,58 @@ td .chips + .chips { margin-top: 4px; }
 
   <section class="kd">
     <h2>The default scenario: the mercenary company</h2>
-    <p class="gnote"><span class="badge ok">settled</span> The goods list, D-1103 points 517-521. Your rulings: fruit, mushrooms and fish move to T1; the new goods are eggs, soup, preserved food (it decays slower), jerky, grog (the thralls' cheap alcohol), rags, winterwear, sweetleaf with pipeweed, incense and opium, candles, bricks, furniture, machinery and instruments. Nuts, silk and cut stone were dropped. Entertainment consumes goods only, with no more rooms, and an Artistry workshop is added. <span class="chg">Orange</span> marks a change from today; a struck-through good is today's. <span class="k2">(C)</span> marks a placement you didn't name, which is Claude's pick.</p>
+    <p class="gnote"><span class="badge ok">list complete</span> D-1103 points 517-542. This table shows the goods each need offers by tier. <span class="chg">Orange</span> means new or moved; <span class="was">struck</span> means today's, and it goes. A good may serve its own tier or a higher one, never a lower one. The key rule is <b>no overlaps</b>: one good serves one need, except for Luxury's personal picks. Each good's own tier is set next, by what makes sense (point 529: linen, rags and gruel are T1).</p>
     <div class="tablebox"><table>
-      <thead><tr><th>Need</th><th>T1 (comes with the building)</th><th>T2</th><th>T3</th><th>T4</th></tr></thead>
+      <thead><tr><th>Need · building</th><th>T1 (comes with the building)</th><th>T2</th><th>T3</th><th>T4</th></tr></thead>
       <tbody>
-        <tr><td class="name">Food</td><td>Raw food: vegetables, <span class="chg">fruit, mushrooms, fish</span></td><td><span class="was">Fish, Fruit, Mushrooms</span> → <span class="chg">Soup, Eggs, Preserved food</span></td><td>Meal, Bread, Cheese, <span class="chg">Jerky</span></td><td>Sweets, Feast, Roast</td></tr>
-        <tr><td class="name">Drink</td><td>Water</td><td>Milk, Juice, Woodenware</td><td>Beer, Wine, Glassware</td><td>Liqueur, Tea, Iced drinks</td></tr>
-        <tr><td class="name">Hygiene</td><td>Hot bath (wood)</td><td>Soap, Very hot bath (coal), Bath oil, <span class="chg">Incense</span> <span class="k2">(C)</span></td><td>Towels (wool), Bath salts, Wash basins (pottery)</td><td>Steam room, Hair dye, Perfume</td></tr>
-        <tr><td class="name">Clothing</td><td>Linen, <span class="chg">Rags</span></td><td>Basic clothes, Boots, Leather</td><td>Belts and clasps, Cloak, Gloves, <span class="chg">Winterwear</span></td><td>Fine clothes, Jewelry, Fine boots</td></tr>
-        <tr><td class="name">Medicine</td><td>Herbs</td><td>Bandages, Salve, Splints (planks)</td><td>Potions, Surgery (iron tools), Spirits</td><td>Medicines, Spirit essence, Prosthetics</td></tr>
-        <tr><td class="name">Entertainment</td><td><span class="was">Common Room</span> → <span class="chg">Knucklebones (stone)</span> <span class="k2">(C: the name)</span></td><td><span class="was">Den, Drums</span> → Games, <span class="chg">Instruments, Pipeweed</span></td><td><span class="was">Brawling Cage</span> → <span class="chg">Reading (books</span>; was magic scrolls), <span class="chg">Figurines</span>, Fortune Telling (charms)</td><td><span class="was">Theatre, Painting (ink)</span> → <span class="chg">Art</span>, Magicians, Gem Lights, <span class="chg">Opium den</span></td></tr>
-        <tr><td class="name">Thralls' Food</td><td>Turnips, Water</td><td>Gruel, <span class="was">Wooden bowls</span> → <span class="chg">Grog</span> <span class="k2">(C)</span>, Milk, Fish</td><td>Bread, Meat scraps, Cheese, Beer</td><td>Roast reward, Meal, Glassware, Wine</td></tr>
-        <tr><td class="name">Thralls' Wellbeing</td><td>Herbs, <span class="was">Linen rags</span> → <span class="chg">Rags</span> <span class="k2">(C)</span></td><td colspan="3" class="muted">unchanged</td></tr>
-      </tbody>
-    </table></div>
-
-    <h3>The new goods and the moves</h3>
-    <div class="tablebox"><table>
-      <thead><tr><th>Good</th><th>Tier</th><th>Made from</th><th>Where · skill</th><th>Fills</th></tr></thead>
-      <tbody>
-        <tr class="group-row"><td colspan="5">Gathered</td></tr>
-        <tr><td class="name">fruit, mushrooms, fish</td><td class="tier">T1 (was T2)</td><td>gathered</td><td>Farm orchard; Hunter's Lodge</td><td>Food T1</td></tr>
-        <tr><td class="name">hides</td><td class="tier">T1 (was T2)</td><td>gathered</td><td>Hunter's Lodge · Survival</td><td>rags, so it is needed at T1 <span class="k2">(C)</span></td></tr>
-        <tr><td class="name">stone</td><td class="tier">T1 (was T2)</td><td>gathered</td><td>Work Yard · Athletics <span class="k2">(C: the Mine opens at T2, so stone needs a T1 home; the Work Yard already digs sand and clay)</span></td><td>Entertainment T1</td></tr>
-        <tr><td class="name">eggs</td><td class="tier">T2</td><td>gathered (hens)</td><td>Pasture · Animal Handling</td><td>Food T2</td></tr>
-        <tr><td class="name">sweetleaf</td><td class="tier">T2</td><td>gathered: a fragrant leaf, the plant for what is not health</td><td>Farm · Nature</td><td>pipeweed, incense, opium</td></tr>
-        <tr class="group-row"><td colspan="5">Made</td></tr>
-        <tr><td class="name">soup</td><td class="tier">T2</td><td>mushrooms + water, or fish + water</td><td>Kitchen · Cooking</td><td>Food T2</td></tr>
-        <tr><td class="name">preserved food</td><td class="tier">T2</td><td>fish or vegetables + wood (smoked) <span class="k2">(C)</span>; it decays slower than other food</td><td>Kitchen · Cooking</td><td>Food T2</td></tr>
-        <tr><td class="name">jerky</td><td class="tier">T3</td><td>meat + salt</td><td>Kitchen · Cooking</td><td>Food T3</td></tr>
-        <tr><td class="name">grog</td><td class="tier">T2</td><td>grain or vegetables + water, a cheap brew <span class="k2">(C)</span></td><td>Kitchen, Brewery · Cooking</td><td>the thralls' Food T2: their alcohol</td></tr>
-        <tr><td class="name">rags</td><td class="tier">T1</td><td>hides</td><td>Tailor · Tailoring</td><td>Clothing T1; the thralls' Wellbeing T1</td></tr>
-        <tr><td class="name">winterwear</td><td class="tier">T3</td><td>hides + wool</td><td>Tailor · Tailoring</td><td>Clothing T3</td></tr>
-        <tr><td class="name">pipeweed</td><td class="tier">T2</td><td>sweetleaf + woodenware (the pipes)</td><td>Alchemy Lab · Alchemy</td><td>Entertainment T2</td></tr>
-        <tr><td class="name">incense</td><td class="tier">T2</td><td>sweetleaf + oil</td><td>Shrine · Spirit</td><td>Hygiene T2 <span class="k2">(C)</span></td></tr>
-        <tr><td class="name">opium</td><td class="tier">T4</td><td>sweetleaf + spirits</td><td>Alchemy Lab · Alchemy</td><td>Entertainment T4 (Opium den)</td></tr>
-        <tr><td class="name">candles</td><td class="tier">T3</td><td>honey</td><td>Workshop · Crafting</td><td>the Shrine's Votive Candles toggle (was honey) <span class="k2">(C)</span></td></tr>
-        <tr><td class="name">bricks</td><td class="tier">T3</td><td>clay</td><td>Workshop · Crafting</td><td>T3 build material</td></tr>
-        <tr><td class="name">furniture</td><td class="tier">T3</td><td>planks</td><td>Workshop · Crafting</td><td>T3 build material; the Guild Hall's T3 toggle, Furnished Halls (was Guest Ale, beer) <span class="k2">(C)</span></td></tr>
-        <tr><td class="name">machinery</td><td class="tier">T4</td><td>steel + oil</td><td>Smithy · Smithing</td><td>T4 build material</td></tr>
-        <tr class="group-row"><td colspan="5">The Artistry workshop (new; Job: Artist, Artistry)</td></tr>
-        <tr><td class="name">games</td><td class="tier">T2</td><td>planks</td><td>moved from the Workshop</td><td>Entertainment T2; the Salon's Gaming Tables</td></tr>
-        <tr><td class="name">parchment</td><td class="tier">T2</td><td>hides or flax</td><td>moved from the Workshop</td><td>books; the Library, Manuals, Blueprints, magic scrolls</td></tr>
-        <tr><td class="name">instruments</td><td class="tier">T2</td><td>planks + hides <span class="k2">(C)</span></td><td>new</td><td>Entertainment T2 (in place of Drums)</td></tr>
-        <tr><td class="name">figurines</td><td class="tier">T3</td><td>clay <span class="k2">(C)</span></td><td>new</td><td>Entertainment T3</td></tr>
-        <tr><td class="name">ink</td><td class="tier">T3 (was T4)</td><td>coal + oil</td><td>moved from the Alchemy Lab</td><td>books</td></tr>
-        <tr><td class="name">books</td><td class="tier">T3</td><td>parchment + ink</td><td>new</td><td>Entertainment T3, Reading</td></tr>
-        <tr><td class="name">art</td><td class="tier">T4</td><td>linen + dye + oil (paintings) <span class="k2">(C)</span></td><td>new</td><td>Entertainment T4; the Library's T4 toggle Annals (was ink, now T3) <span class="k2">(C)</span></td></tr>
+        <tr><td class="name">Food · Mess Hall</td><td>vegetables, <span class="chg">fruit, mushrooms, fish</span></td><td><span class="was">fish, fruit, mushrooms</span> <span class="chg">soup, eggs, preserved food</span></td><td>meal, bread, cheese, <span class="chg">jerky</span></td><td>sweets, feast, roast</td></tr>
+        <tr><td class="name">Drink · Tavern</td><td>water</td><td>milk, juice, woodenware</td><td>beer, wine, glassware, <span class="chg">mead</span></td><td>liqueur, tea, iced drinks</td></tr>
+        <tr><td class="name">Hygiene · Bathhouse</td><td>hot bath (wood), <span class="chg">lye</span></td><td>soap, very hot bath (coal), bath oil, <span class="chg">incense</span></td><td>towels (wool), bath salts, wash basins (pottery)</td><td>steam room, hair dye, perfume, <span class="chg">lotions</span></td></tr>
+        <tr><td class="name">Clothing · Laundry</td><td>linen, <span class="chg">rags</span></td><td>basic clothes, boots, leather, <span class="chg">hats</span></td><td>belts and clasps, cloak, gloves, <span class="chg">winterwear, armaments</span></td><td>fine clothes, jewelry, fine boots, <span class="chg">mail</span></td></tr>
+        <tr><td class="name">Medicine · Infirmary</td><td>herbs</td><td>bandages, salve, splints (planks)</td><td>potions, surgery (iron tools), spirits</td><td>medicines, spirit essence, prosthetics, <span class="chg">anaesthetic</span></td></tr>
+        <tr><td class="name">Entertainment · Common Room</td><td><span class="was">Common Room</span> <span class="chg">knucklebones (stone)</span></td><td><span class="was">Den, Drums</span> games, <span class="chg">instruments, pipeweed, dolls, figurines</span></td><td><span class="was">Brawling Cage</span> <span class="chg">reading (books), fireworks (bombs), sweet resin, art</span>, fortune telling (charms)</td><td><span class="was">Theatre, Painting</span> magicians, gem lights, <span class="chg">opium den, fine art</span></td></tr>
+        <tr><td class="name">Luxury · Dormitory (new)</td><td><span class="chg">flax</span></td><td><span class="chg">furniture</span> + 2 of the merc's own picks</td><td><span class="chg">cushions</span> + 2 picks</td><td><span class="chg">luxury furniture</span> + 2 picks</td></tr>
+        <tr><td class="name">Thralls' Food · Thrall Mess</td><td><span class="was">Turnips</span> <span class="chg">raw vegetables</span>, water</td><td>gruel, <span class="was">wooden bowls</span> <span class="chg">grog</span>, milk, fish</td><td colspan="2" class="muted">unchanged</td></tr>
+        <tr><td class="name">Thralls' Wellbeing · Captive Yard</td><td>herbs, <span class="was">linen rags</span> <span class="chg">rags</span></td><td class="muted">unchanged</td><td><span class="was">wool blankets</span> <span class="chg">cushions</span>, potions, chamber pots, boots</td><td class="muted">unchanged</td></tr>
       </tbody>
     </table></div>
     <div class="open">
-      <div class="pt"><p><b>Option counts.</b> Food T3, Hygiene T2, Clothing T1 and T3, and Entertainment T4 now hold one option more than before. Entertainment's four rooms were "items with no WP drawn" on the balance paper; now every option draws a good. The paper re-derives the item sizes and the opening for the new counts (math, no bench).</p></div>
-      <div class="pt"><p><b>What follows.</b> First a build agent puts the list into the game: the goods, recipes and tiers; Entertainment with goods only; the Artistry workshop; preserved food's slower decay; stone and hides at T1. Then the paper's balance pass. Then the factions' favoured goods are redone (D-1103 point 411), since they were temporary until this reshuffle.</p></div>
+      <div class="pt ok"><p><b>Luxury, the special need</b> (points 531-540). The Dormitory serves it and becomes a need building: one Maid slot (Athletics), Effectiveness and tier steps, with its rooms and room relics kept. Its four fixed goods are flax, furniture, cushions and luxury furniture. At T2, T3 and T4 each merc also has 2 goods of its own, picked once by the game's AI from that tier's fixed pool to fit the merc (its bio, traits and background). The picks may overlap with other needs, and they show as chips on the recruit and merc cards. They are optional extras: every level is reachable without them. Later, each merc's bedroom is drawn from these goods (FT-046).</p></div>
+      <div class="pt ok"><p><b>Buildings.</b> Every production building can be built from T1 (point 526). The Common Room has one Entertainer slot, like every need building (point 532). The new Artistry workshop (Job: Artist, Artistry) makes games, parchment, instruments, dolls, figurines, ink, books, art and fine art. Roguery is not taken up. Grog is also a Drink option for scenarios (point 522).</p></div>
     </div>
-  </section>
 
-  <section class="kd">
-    <h2>The pools: goods for other scenarios</h2>
-    <p class="gnote">Candidates from the survey for the other scenarios, for later (the default company's goods are above).  Each has a slot it fills and the scenarios it suits. A scenario deals a few of these into its tiers in place of the default's goods. "New raw" is a good gathered at an existing gatherer's new yield; "trade only" has no building and is bought.</p>
+    <h3>Luxury's pools (fixed; the AI picks 2 a tier for each merc)</h3>
     <div class="tablebox"><table>
-      <thead><tr><th>Good</th><th>Tier</th><th>Made from</th><th>Where · skill</th><th>Fills</th><th>Scenarios</th><th>From</th></tr></thead>
+      <thead><tr><th>Tier</th><th>Fixed</th><th>The pool</th></tr></thead>
       <tbody>
-        <tr class="group-row"><td colspan="7">Food</td></tr>
-        <tr><td class="name">flatbread</td><td class="tier">T2</td><td>grain + oil</td><td>Kitchen · Cooking</td><td>Food T2 (bread stays T3)</td><td>desert nomads, cave dwellers</td><td>Anno 1800 tortillas</td></tr>
-        <tr><td class="name">dates</td><td class="tier">T1</td><td>new raw</td><td>Farm, orchard · Nature</td><td>Food T1</td><td>desert nomads only</td><td>Anno 1404 nomads, Pharaoh</td></tr>
-        <tr><td class="name">seaweed</td><td class="tier">T1</td><td>new raw</td><td>Hunter's Lodge, fishing · Survival</td><td>Food T1; thrall Food T1</td><td>sea raiders only</td><td>Oxygen Not Included, Timberborn</td></tr>
-        <tr><td class="name">grubs</td><td class="tier">T1</td><td>new raw</td><td>Hunter's Lodge · Survival</td><td>Food T1; thrall Food T1</td><td>cave dwellers, prison</td><td>Against the Storm insects, RimWorld</td></tr>
-        <tr><td class="name">sausage</td><td class="tier">T3</td><td>meat + grain</td><td>Kitchen · Cooking</td><td>Food T3</td><td>nobles' guard, default</td><td>Anno 1800, Anno 117</td></tr>
-        <tr><td class="name">pickles</td><td class="tier">T3</td><td>vegetables + salt + pottery</td><td>Kitchen · Cooking</td><td>Food T3; they keep</td><td>cave dwellers, sea raiders</td><td>Against the Storm</td></tr>
-        <tr><td class="name">pie</td><td class="tier">T3</td><td>grain + meat + fruit</td><td>Kitchen · Cooking</td><td>Food T3</td><td>default, nobles' guard</td><td>Against the Storm</td></tr>
-        <tr><td class="name">oysters</td><td class="tier">T3</td><td>new raw (diving)</td><td>Hunter's Lodge · Survival</td><td>Food T3</td><td>sea raiders, nobles' guard</td><td>Anno 117</td></tr>
-        <tr><td class="name">spices</td><td class="tier">T3</td><td>trade only</td><td>—</td><td>Food T3; roast and feast</td><td>desert nomads, nobles' guard</td><td>Anno 1404</td></tr>
-        <tr class="group-row"><td colspan="7">Drink</td></tr>
-        <tr><td class="name">cider</td><td class="tier">T2</td><td>fruit + woodenware</td><td>Kitchen, Brewery · Cooking</td><td>Drink T2</td><td>default, forest elves</td><td>Anno 1404</td></tr>
-        <tr><td class="name">mead</td><td class="tier">T3</td><td>honey + water + pottery</td><td>Kitchen, Brewery · Cooking</td><td>Drink T3</td><td>sea raiders, forest elves</td><td>Settlers III</td></tr>
-        <tr><td class="name">mushroom wine</td><td class="tier">T3</td><td>mushrooms + pottery (a second wine recipe)</td><td>Kitchen, Brewery · Cooking</td><td>Drink T3</td><td>cave dwellers</td><td>Dwarf Fortress</td></tr>
-        <tr><td class="name">coffee</td><td class="tier">T3</td><td>trade only</td><td>—</td><td>Drink T3</td><td>desert nomads, nobles' guard</td><td>Anno 1404, Anno 1800</td></tr>
-        <tr class="group-row"><td colspan="7">Clothing</td></tr>
-        <tr><td class="name">straw hats</td><td class="tier">T2</td><td>grain</td><td>Tailor · Tailoring</td><td>Clothing T2</td><td>desert, farmers</td><td>Anno 117, Anno 1800</td></tr>
-        <tr><td class="name">sandals</td><td class="tier">T2</td><td>leather</td><td>Tailor · Tailoring</td><td>Clothing T2, in place of boots</td><td>desert nomads only</td><td>Anno 117</td></tr>
-        <tr><td class="name">gambeson</td><td class="tier">T3</td><td>linen + wool</td><td>Tailor · Tailoring</td><td>Clothing T3</td><td>default (a merc's padded coat)</td><td>Battle Brothers</td></tr>
-        <tr><td class="name">fur coat</td><td class="tier">T3</td><td>hides + wool</td><td>Tailor · Tailoring</td><td>Clothing T3</td><td>cold settings, sea raiders</td><td>Anno 1404, Banished</td></tr>
-        <tr><td class="name">silk robes</td><td class="tier">T4</td><td>silk (trade only) + dye</td><td>Tailor · Tailoring</td><td>Clothing T4</td><td>nobles' guard, forest elves</td><td>Anno 1404, RimWorld</td></tr>
-        <tr><td class="name">pearls</td><td class="tier">T4</td><td>new raw (diving)</td><td>Hunter's Lodge · Survival</td><td>a second jewelry recipe; Museum T4</td><td>sea raiders</td><td>Anno 1404</td></tr>
-        <tr class="group-row"><td colspan="7">Entertainment and the rest</td></tr>
-        <tr><td class="name">marble</td><td class="tier">T4</td><td>new raw (quarried)</td><td>Mine · Mining</td><td>T4 build material for Prestige buildings</td><td>nobles' guard</td><td>Caesar III, Anno</td></tr>
-        <tr class="group-row"><td colspan="7">A changed need (FT-017)</td></tr>
-        <tr><td class="name">Blood: beast blood · thrall blood · blood wine · blood elixir</td><td class="tier">T1-T4</td><td>livestock · thralls · + wine · + dark essence</td><td>Pasture · Captive Yard · Kitchen · Laboratory</td><td>the vampires' Blood need, in place of Hygiene</td><td>vampires only</td><td>RimWorld sanguophages (blood drawn from prisoners)</td></tr>
-        <tr><td class="name">embalming oil</td><td class="tier">T3</td><td>oil + salt + herbs</td><td>Apothecary · Doctor</td><td>the undead's Upkeep need, in place of Food and Medicine</td><td>undead only</td><td>Kenshi skeletons' repair kits</td></tr>
+        <tr><td class="name">T2</td><td>furniture</td><td>rugs, candles, flowers, honey, incense, pipeweed, figurines, dolls, instruments, games, hats, juice, parchment, eggs</td></tr>
+        <tr><td class="name">T3</td><td>cushions</td><td>velvet, art, books, wine, mead, cheese, sweet resin, spirits, charms, armaments, cloak, gloves, glassware, ink</td></tr>
+        <tr><td class="name">T4</td><td>luxury furniture</td><td>fine art, jewelry, gems, fine clothes, fine boots, mail, perfume, lotions, liqueur, tea, sweets, opium, exotic pets (beasts), roast</td></tr>
       </tbody>
     </table></div>
-    <p class="gnote">Trade-only goods (spices, coffee, silk) give a scenario a reason to buy, with no building to design (Anno's cross-region luxuries, Pharaoh's ebony and ivory). A people that dislikes luxury, such as monks or a prison, can invert a need's ladder instead of needing new goods (Going Medieval's Austere trait).</p>
-  </section>
 
-  <section class="kd">
-    <h2>The candidate workshops: outcome</h2>
-    <div class="open">
-      <div class="pt ok"><span class="verdict">Artistry: added</span><p>It makes games, parchment, instruments, figurines, ink, books and art (point 517). It absorbs the Lore candidate, so there is no Lore workshop.</p></div>
-      <div class="pt"><span class="verdict">Roguery: not taken up</span><p>Bombs and poison stay where they are. It could come back if battle items grow into a line the player plans for.</p></div>
-      <div class="pt ok"><span class="verdict">Dropped</span><p>Restraints (cages stand for them), nuts, silk and cut stone (points 514, 518, 520).</p></div>
-    </div>
-  </section>
-
-  <section class="kd">
-    <h2>A sample deal: Food and Drink in three scenarios</h2>
-    <p class="gnote">How the same slots would differ. The default column is the proposal above; the other two are illustrations, not designed scenarios.</p>
+    <h3>The new goods</h3>
     <div class="tablebox"><table>
-      <thead><tr><th>Slot</th><th>Mercenary company (default)</th><th>Cave dwellers</th><th>Sea raiders</th></tr></thead>
+      <thead><tr><th>Where · skill</th><th>Good: made from</th></tr></thead>
       <tbody>
-        <tr><td class="name">Food T1</td><td>vegetables, fruit, mushrooms, fish</td><td>mushrooms, grubs, vegetables</td><td>fish, seaweed, vegetables</td></tr>
-        <tr><td class="name">Food T2</td><td>soup, eggs, preserved food</td><td>soup, eggs, flatbread</td><td>smoked fish, soup, eggs</td></tr>
-        <tr><td class="name">Food T3</td><td>meal, bread, cheese, jerky</td><td>meal, pickles, jerky</td><td>jerky, pickles, oysters</td></tr>
-        <tr><td class="name">Drink T2</td><td>milk, juice, woodenware</td><td>milk, woodenware, juice</td><td>cider, milk, woodenware</td></tr>
-        <tr><td class="name">Drink T3</td><td>beer, wine, glassware</td><td>mushroom beer, mushroom wine, mead</td><td>mead, grog, beer</td></tr>
+        <tr><td class="name">Farm · Nature</td><td>sweetleaf: gathered, a fragrant leaf for the goods that are not for health · fruit moves to T1</td></tr>
+        <tr><td class="name">Pasture · Animal Handling</td><td>eggs: gathered (hens). Wool and milk are T1 now that the Pasture opens at T1.</td></tr>
+        <tr><td class="name">Hunter's Lodge · Survival</td><td>fish, mushrooms and hides become tier-1 yields</td></tr>
+        <tr><td class="name">Work Yard · Athletics</td><td>stone: dug at T1 (the Mine still quarries it too) · lye: wood ash + water</td></tr>
+        <tr><td class="name">Kitchen · Cooking</td><td>soup: mushrooms or fish + water · preserved food: fish or vegetables + wood (smoked); it decays slower · jerky: meat + salt · mead: honey + water + pottery · grog: grain or vegetables + water</td></tr>
+        <tr><td class="name">Tailor · Tailoring</td><td>rags: hides · winterwear: hides + wool · hats: grain (straw) or wool · cushions: wool + linen · rugs: wool · velvet: wool + dye</td></tr>
+        <tr><td class="name">Smithy · Smithing</td><td>armaments: iron + planks · mail: steel + leather · machinery: steel + oil</td></tr>
+        <tr><td class="name">Alchemy Lab · Alchemy</td><td>pipeweed: sweetleaf + woodenware · sweet resin: sweetleaf, pressed · opium: sweet resin + spirits · lotions: oil + fragrance</td></tr>
+        <tr><td class="name">Apothecary · Doctor</td><td>anaesthetic: opium + spirits</td></tr>
+        <tr><td class="name">Shrine · Spirit</td><td>incense: sweetleaf + oil</td></tr>
+        <tr><td class="name">Workshop · Crafting</td><td>candles: honey · bricks: clay · furniture: planks · luxury furniture: furniture + cushions + dye</td></tr>
+        <tr><td class="name">Artistry workshop · Artistry (new)</td><td>games (moved): planks · parchment (moved): hides or flax · instruments: planks + hides · dolls: wool + linen · figurines: clay · ink (moved from the Alchemy Lab): coal + oil · books: parchment + ink · art: linen + ink · fine art: art + dye + oil</td></tr>
       </tbody>
     </table></div>
-  </section>
-
-  <section class="kd">
-    <h2>For you to check</h2>
     <div class="open">
-      <div class="pt"><p><b>Claude's picks, marked (C) above.</b> Incense in Hygiene; grog in place of the thralls' Wooden bowls; rags in place of the thralls' Linen rags; stone dug at the Work Yard; hides at T1; preserved food smoked with wood; candles for the Shrine's Votive Candles; furniture as the Guild Hall's T3 toggle; instruments from planks and hides; figurines from clay; art as paintings, which also take the Library's Annals; the T1 name Knucklebones. Change any of them.</p></div>
-      <div class="pt"><p><b>The pools above are for later.</b> The scenario-only goods wait until the scenarios are designed (point 517: "the scenario specific for later").</p></div>
+      <div class="pt"><p><b>Toggles that change.</b> At the Guild Hall, Carpets draws rugs (was linen), Furnished Halls draws furniture at T3 (was Guest Ale, beer), and Grand Hall draws luxury furniture at T4 (was Sweetmeats, sweets). At the Library, Annals draws fine art, since ink moves down. At the Shrine, Votive Candles draws candles (was honey). Bricks and furniture become T3 build materials, and machinery a T4 one.</p></div>
+      <div class="pt"><p><b>Dropped along the way:</b> nuts, silk, cut stone, restraints, flour, feathers, trophies, porridge, smoked fish, mirrors, beds, clocks, porcelain, lamps, curtains, tapestries, chandeliers, leeches, sutures and eyeglasses. The scenario pools from the survey are set aside (point 522).</p></div>
+      <div class="pt"><p><b>Next.</b> First, each good's own tier, by what makes sense. Then a build agent puts the list into the game. Then the paper's balance pass for seven needs and the new option counts, and finally the factions' favoured goods.</p></div>
     </div>
   </section>
   </div>
