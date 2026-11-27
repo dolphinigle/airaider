@@ -429,3 +429,9 @@ Claude's idea from the event categories (point 479): a merc's own story turns up
 
 <!-- moved from NOW.md 2026-11-27 -->
 - Claude's own small debts (not the designer's): with Prestige held below Prestige in use, every cost may read "short of Prestige" (unverified); D-0664's formulas in the open cover buildings only; the GUI check's Reward step still expects the unit card (D-0609); skill names reach the model as game words ("failing Athletics"); rain is still a common recruit remark; the human races never had a browser look or AI samples against their masks (D-0823).
+
+## FT-046 — Each merc's bedroom, drawn by gpt-image from its Luxury goods
+
+**Status:** for the real game, not designed · **Reported:** 2026-11-27 (D-1103 point 541)
+
+The designer, verbatim: "this also ties in that later we want to make individual bedroom images with gpt, the goods can help make the bedrooms distinct". The Luxury need (points 538-540) gives every merc its own goods: the fixed flax, furniture, cushions and luxury furniture, plus six goods the AI picked from fixed pools (velvet, books, honey, exotic pets and the like). A merc's bedroom image is drawn with gpt-image from those goods, so each room is distinct and grows richer as its Luxury goods are supplied.
