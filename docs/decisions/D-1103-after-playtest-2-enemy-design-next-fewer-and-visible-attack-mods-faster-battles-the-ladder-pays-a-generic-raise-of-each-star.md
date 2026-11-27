@@ -1276,3 +1276,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - grain stays where the whole grain is used: gruel (boiled cracked grain, and T1, below flour), beer (malted whole grain), hats (the straw) and the Pasture's fodder.
 
 579. **Flour dropped again.** The designer, verbatim: "ok nvm too thin, revert it". So: flour is out again (back to 113 goods): bread is grain + salt and sweets grain + sugar + eggs + fruit, as before point 578. Meal keeps its eggs (point 578).
+
+580. **Bread is T2.** The designer, verbatim: "bread should be T2 i think." So: bread is T2 (was T3), still grain + salt; it can still fill the Food and thralls' Food T3 slots.
