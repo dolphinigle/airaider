@@ -1238,3 +1238,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 568. **Eggs take no input.** The designer, verbatim: "i think its fine eggs dont take input, what do you think?" Claude agreed: hens forage for themselves around the yard, while cows, sheep and goats are fed. So: eggs are gathered at the Pasture with no input (was grain); milk, meat and wool keep their fodder (vegetables or grain).
 
 569. **Pottery is clay alone.** The designer, verbatim: "pottery probably better just clay right?" Claude agreed: the kiln's fuel is implied, as it is in the other workshops. So: pottery takes clay only (was clay + wood); bricks keep clay + coal, fired hard in a hotter kiln.
+
+570. **Furniture is planks alone.** The designer, verbatim: "furniture better as just planks". So: furniture takes planks only (was planks + rope). Games also take planks alone; two goods sharing one single input is fine, as wood makes planks and woodenware.
