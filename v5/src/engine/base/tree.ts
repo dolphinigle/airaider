@@ -57,46 +57,12 @@ export function recipeText(rs: readonly RecipeView[], named = false): string {
 // (its dearest recipe's inputs + work) x 1.05, and every recipe of a good makes the same value, a cheaper one with more work.
 interface GoodBalance { value: number; size?: number; sources: { building: string; recipe: string[]; inputs: Record<string, number>; work: number }[] }
 const PAPER = balanceJson as unknown as { productionBonus: number; goods: Record<string, GoodBalance> };
-/**
- * D-1136 (the goods rework's build, no balancing): a good's paper row stands when it still describes the good: the same recipes at the
- * same building, worth what R80 makes of today's inputs. A good the paper has not seen yet (a new good, a renamed one, a changed recipe or
- * a changed input) takes balance.md R80's own rule until
- * the paper pass re-derives it: a good gathered from nothing 1 WP (gems 4 as gathered, RAW_VALUE), a made one (its dearest recipe's
- * inputs + 1 WP of work) x (1 + productionBonus), every recipe the same value (a cheaper one more work), one standard unit of each
- * input; the paper's unit size kept (magic scrolls 0.5). PLACEHOLDER_GOODS lists them (the record's placeholders).
- */
-const RAW_VALUE: Record<string, number> = { gems: 4 };
-const sameRecipes = (good: string, row: GoodBalance): boolean => {
-  const own = (GOODS[good]?.sources ?? []).flatMap(x => (x.recipes.length ? x.recipes : [[]]).map(r => `${x.building}:${r.join('+')}`)).sort();
-  const paper = row.sources.map(x => `${x.building}:${x.recipe.join('+')}`).sort();
-  return own.length === paper.length && own.every((k, i) => k === paper[i]);
-};
-const BALANCE: Record<string, GoodBalance> = {};
-const DERIVED: string[] = [];
-function rowOf(good: string, seen: Set<string> = new Set()): GoodBalance | undefined {
-  if (BALANCE[good] || !GOODS[good]) return BALANCE[good];
-  const paper = PAPER.goods[good];
-  if (seen.has(good)) return undefined; // a recipe loop: none in the ledger
-  seen.add(good);
-  const size = paper?.size ?? 1, src = GOODS[good]!.sources;
-  const recs = src.flatMap(x => x.recipes.map(r => ({ building: x.building, recipe: r })));
-  const std = (g: string): number => { const r = rowOf(g, seen); return r ? r.value / (r.size ?? 1) : 1; };
-  const sum = (r: string[]): number => r.reduce((a, g) => a + std(g), 0);
-  const value = recs.length ? (Math.max(...recs.map(x => sum(x.recipe))) + 1) * (1 + PAPER.productionBonus) : RAW_VALUE[good] ?? 1;
-  const sources = recs.length
-    ? recs.map(x => ({ building: x.building, recipe: x.recipe, inputs: Object.fromEntries(x.recipe.map(g => [g, size])), work: (value / (1 + PAPER.productionBonus) - sum(x.recipe)) * size }))
-    : src.map(x => ({ building: x.building, recipe: [] as string[], inputs: {}, work: value * size }));
-  // the paper's row stands where it still describes the good: the same recipes, and the same value R80 makes from today's inputs
-  if (paper && sameRecipes(good, paper) && Math.abs(paper.value - value * size) < 1e-3) return (BALANCE[good] = paper);
-  DERIVED.push(good);
-  return (BALANCE[good] = { value: value * size, size, sources });
-}
-for (const g of Object.keys(GOODS)) rowOf(g);
-/** D-1136: the goods valued by R80 here, not yet by the paper (data/balance.json); the paper pass replaces them. */
-export const PLACEHOLDER_GOODS: readonly string[] = DERIVED;
+// D-1139 (the goods paper pass): data/balance.json covers every good the ledger holds, so the engine reads it alone (D-1136's placeholder
+// path, R80 in code for the goods the paper had not seen, is gone; test/goods.test.ts checks the coverage)
+const BALANCE: Record<string, GoodBalance> = PAPER.goods;
 const recipeRow = (good: string, recipe: string[]) => BALANCE[good]?.sources.find(x => x.recipe.length === recipe.length && x.recipe.every((g, i) => g === recipe[i]));
 
-/** A good's value in WP a unit (data/balance.json, else R80: PLACEHOLDER_GOODS). Every price in WP or gold reads it. */
+/** A good's value in WP a unit (data/balance.json, the paper's). Every price in WP or gold reads it. */
 export function goodValue(good: string): number {
   if (isFavourKey(good)) return P.factions.favourWp; // D-1122 (D-1103 point 377): a favour point is worth 0.5 WP, so a tile makes 2 a WP
   return BALANCE[good]?.value ?? 1;

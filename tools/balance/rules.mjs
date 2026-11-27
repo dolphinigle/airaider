@@ -105,6 +105,12 @@ export function checkRules(D, C, ops) {
   for (let L = 2; L <= T.MAX_LEVEL; L++) { const a = row(L - 1), b = row(L);
     if (b.progress < a.progress - 1e-9) bad('R35', `Lv ${L}: the progress ${r2(b.progress)} falls under Lv ${L - 1}'s ${r2(a.progress)}`, 'the quest rows');
     if (b.wq.expected < a.wq.expected - 1e-9) bad('R35', `Lv ${L}: the quest surplus ${r2(b.wq.expected)} falls under Lv ${L - 1}'s`, 'the quest rows'); }
+  // R36 (D-1103 point 607, the designer: "with 7 we still want to require 5/7 instead for starters"): the T1 walkthrough's merc reaches T2
+  // on 5 T1 goods of the 7 needs' (its Morale less the leeway: the T1 items the Lv 7 threshold asks); and Quarters' per-merc picks (point
+  // 540: optional extras) are not among the options the thresholds read (Quarters' items are its fixed goods, one a tier)
+  { const ask = Math.ceil((mo.forLevel[T.TIER_START[1]] - 1e-9) / (T.POINTS_PER_WP * mo.inc[0])), opts = mo.options[0].goods;
+    if (ask !== 5 || opts !== Object.keys(C.needs).length) bad('R36', `T1: the Lv ${T.TIER_START[1]} threshold asks ${ask} T1 goods of ${opts}, the designer's 5 of 7`, 'WALK_ORDER');
+    const q = C.needs.Quarters ?? []; if ([1, 2, 3, 4].some(t => q.filter(i => i.tier === t).length !== 1)) bad('R36', `Quarters has ${q.length} items, not one fixed good a tier (its picks would enter the options)`, 'the content (ledger needs.Quarters)'); }
   // R37 (also derive.mjs): the thrall's U has the squad's goods in
   for (const r of D.rows) if (!near(th.U[r.L - 1], r.goodsMerc + r.staffMerc)) bad('R37', `Lv ${r.L}: a thrall's U is not the merc's Morale goods and service`, 'derive.mjs thralls');
   if (T.THRALL_UPKEEP_SHARE !== 0.75 || T.THRALLS_PER_MASTER !== 4) bad('R37', 'the peg is not 3/4 and 1 : 4', 'THRALL_UPKEEP_SHARE');
@@ -214,6 +220,9 @@ export function checkRules(D, C, ops) {
   // R76: a Material made outside loot (where the Forge does not stand: T1) is worth the easy card's loot part, 1 - its gold share, at its level
   for (const L of LEVELS.filter(x => tierOf(x) < (C.buildings.find(b => b.name === 'Forge')?.buildTier ?? 2))) { const v = D.relicValue(L), want = Math.round(quest('easy', L).budget * T.WP_TO_GOLD * (1 - W('loot.questGold').easy));
     if (v.fromLoot || v.raw !== want) bad('R76', `Lv ${L}: an outside Material is worth ${v.raw}, not the easy card's loot part ${want}`, 'relicValue'); }
+  // R41 with D-1076 (the designer: "manpower limit falls when prestige falls: should be yes"): a rung's manpower counts only while the Prestige
+  // held (with everyone home) reaches it; on the table held never falls, so the limit at a level's reach is the rungs paid by then
+  for (let L = 2; L <= T.MAX_LEVEL; L++) if (row(L).prestige < row(L - 1).prestige - 1e-9) bad('R41', `Lv ${L}: the Prestige held ${r2(row(L).prestige)} WP falls under Lv ${L - 1}'s: the limit would drop (D-1076)`, 'PRESTIGE_STAFF');
   // R77: the manpower limit 5 -> 8 by Lv 4
   if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 8 }) || D.prestige.manpowerBase !== 5 || D.prestige.limitAt[3] < 8) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${D.prestige.limitAt[3]} at Lv 4`, 'MANPOWER_LIMIT');
   // R78: the ladder's prizes: two recruits, later recruit prizes boxes worth a week of progress where they land

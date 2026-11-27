@@ -32,6 +32,20 @@ describe('every good in use has a maker', () => {
   });
 });
 
+// D-1139 (the goods paper pass): data/balance.json, the paper's goods table, covers every good with each of its recipes (the engine's
+// placeholder path is gone, so a good the paper has not valued would price at 1 WP)
+describe('D-1139: the paper values every good', () => {
+  it('every good has a balance.json row whose recipes are the good\'s own', async () => {
+    const paper = (await import('../src/engine/data/balance.json')).default as unknown as { goods: Record<string, { sources: { building: string; recipe: string[] }[] }> };
+    const off = Object.values(GOODS).filter(g => {
+      const row = paper.goods[g.name]; if (!row) return true;
+      const own = g.sources.flatMap(x => (x.recipes.length ? x.recipes : [[]]).map(r => `${x.building}:${r.join('+')}`)).sort(), its = row.sources.map(x => `${x.building}:${x.recipe.join('+')}`).sort();
+      return JSON.stringify(own) !== JSON.stringify(its);
+    }).map(g => g.name);
+    expect(off).toEqual([]);
+  });
+});
+
 // D-1136: the real game's recipes (PLAN): oil from fish or flax, gruel from grain or vegetables, meal any three of four
 describe('D-0871: one tile, one recipe', () => {
   it('a good with several recipes at a building is one tile key a recipe; one recipe is the good alone', () => {

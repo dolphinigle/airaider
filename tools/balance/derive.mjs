@@ -680,7 +680,14 @@ function deriveOnce(C) {
   // the ledger's goods (D-1136): each basic need's ration good (data BASIC_NEEDS, its tier-1 good) and the tier-1 building materials every
   // line's T1 cost pays (wood, clay, stone), each its own good; NEED_GOOD read from the content (was a fixed map of the old goods)
   const NEED_GOOD = (D.needGood = Object.fromEntries(C.basicNeeds.map(n => [n, C.needs[n].find(i => i.tier === 1).goods[0]])));
-  const MATS1 = [...new Set(Object.values(LINES).flatMap(l => l.tiers[0]))], mix1 = D.matMix[0];
+  const MATS1 = [...new Set(Object.values(LINES).flatMap(l => l.tiers[0]))];
+  // the materials a T1 week's purchases pay (D-1136): before the stall stands (WALK_MARKET, R25) the walkthrough's own buys, its plan's
+  // buildings by name (the Library, each served need's building and maker, the Contracts Office, the Market: Halls and Yard, wood + clay;
+  // no Works building, so no stone), each its line's T1 materials; from the stall the tree's T1 purchases' mix (D.matMix), all at the T1 markup
+  const walkBuys = L => ['Library', ...T.WALK_ORDER.slice(0, mo.served[L - 1]).flatMap(n => [C.needBuilding[n], T.WALK_MAKERS[n]]).filter(b => b && b !== T.WALK_MAKERS.start && C.buildings.some(x => x.name === b)), ...(L >= T.WALK_OFFICE ? ['Contracts Office'] : []), ...(L >= T.WALK_MARKET - 1 ? ['Market'] : [])];
+  const mixOf = bs => { const m = {}; for (const b of bs) { const ms = matsAt(b, 1); for (const g of ms) m[g] = (m[g] ?? 0) + 1 / ms.length / bs.length; } return m; };
+  const mixAt = L => (L < T.WALK_MARKET ? mixOf(walkBuys(L)) : D.matMix[0]);
+  D.walkMix = t1 => mixAt(t1);
   const ration = (D.ledgerGoods = [...new Set([...Object.values(NEED_GOOD), ...MATS1])]);
   // a good is made on the walkthrough once its need is served (its maker and its yield bought with the need building, WALK_MAKERS), or as the
   // start maker's own Build good (the Work Yard's wood from week 1); the materials with no maker (clay, stone) come from the stock and the stall
@@ -703,6 +710,7 @@ function deriveOnce(C) {
     const standing = new Set([T.WALK_MAKERS.start, ...T.WALK_ORDER.slice(0, mo.served[i]).map(n => T.WALK_MAKERS[n]).filter(Boolean)]);
     const hands = (r.producers - openScribe(L) + r.squad) * r.p - r.pGoods, need = {}, pull = {}; // the producers and the squad (its 1x part as goods, R1)
     for (const n of drawn) need[NEED_GOOD[n]] = r.m * X1;
+    const mix1 = mixAt(L);
     for (const g of MATS1) need[g] = (need[g] ?? 0) + buyGoods * (mix1[g] ?? 0); // D-1136: the purchases' goods part in its lines' T1 materials (wood, clay, stone), drawn as a purchase is made
     // R80: the pull's goods of each kind (won or banked, R64). The stall (D-1087 point 2: "player buy the missing goods in market"; from
     // WALK_MARKET, R25): the row's stall buys (the purchases' goods part past the pull's goods, keyRow), first the materials no standing maker
@@ -1330,7 +1338,8 @@ function deriveOnce(C) {
     ...(D.loot.matNotes ?? []),
     ...(D.loot.atFloor ?? []).map(x => `The ${x.kind} ticket row's weight is under a thousandth of a plain row's (its tickets come almost only from lootboxes) and loot still deals ${r1(x.game)} ${x.kind} tickets a game against the ${r1(x.target)} the rows need: a lootbox's contents have no gold or box row, so above Uncommon+ a ticket is drawn wherever no item fits, whatever its weight (${r1(x.game - x.target)} over, a rule of the box, not a number).`),
     `The star cap (D-0298: a skill stops at ${C.P.roster.starCap.perStar} levels a star + ${C.P.roster.starCap.plus}) holds a Job skill under the merc's level for low-star workers: skill = level needs ${r1(capStar(11))}★ at Lv 11, ${r1(capStar(16))}★ at Lv 16, ${r1(capStar(21))}★ at Lv 21. By design (D-1100 point 7): 4★ workers carry the table to Lv 16-17, and 5★ workers for Lv 18-21 are the endgame's find.`,
-    `The four no-upkeep Entertainment rooms (Common Room, Den, Brawling Cage, Theatre) give their tier's item Morale with no WP drawn (${Math.round((100 * sum(mo.options.map((o, i) => o.rooms * mo.inc[i]))) / mo.max[3])}% of the full Morale): a purchase's lasting gain, like a relic's Morale.`,
+    ...(sum(mo.options.map(o => o.rooms)) ? [`The no-upkeep rooms give their tier's item Morale with no WP drawn (${Math.round((100 * sum(mo.options.map((o, i) => o.rooms * mo.inc[i]))) / mo.max[3])}% of the full Morale): a purchase's lasting gain, like a relic's Morale.`] : []),
+    `Quarters' per-merc picks (D-1103 point 540: "optional extras"; ${C.quarters?.picks ?? 2} a tier at T2-T4 from pools of ${Object.values(C.quarters?.pools ?? {}).map(p => p.length).join(' / ')}) sit outside the options and the walkthrough, so every threshold is reached without them; a merc's pick drawn is Morale over its row, like a room relic's.`,
     'A Prestige building\'s unique bonus (up to 20% of a maxed building) and a relic\'s star in Prestige sit outside the table, as the ladder\'s prizes do.',
   ];
   return D;
