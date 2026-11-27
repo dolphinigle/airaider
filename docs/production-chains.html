@@ -179,6 +179,7 @@ td .chips + .chips { margin-top: 4px; }
 .v5old > summary { cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; list-style-position: inside; }
 .v5old > summary h2 { display: inline; }
 .chip.pool { border-style: dotted; font-size: .74rem; }
+.chip.off { opacity: .5; text-decoration: line-through; }
 .tag.chgtag { color: var(--out); border-color: var(--out); }
 .lbl.was { text-decoration: line-through; text-decoration-thickness: 1px; }
 .v5in { display: grid; gap: 28px; margin-top: 18px; }
@@ -300,8 +301,9 @@ td .chips + .chips { margin-top: 4px; }
     <p class="gnote"><span class="badge draft">Claude's draft</span> D-1103 point 590. The old chain view, rebuilt on the real game's 112 goods (the Goods tab's tiers and recipes): what each good is made from, what it feeds, and what consumes it in the <b>default scenario, the mercenary company</b>. That is each need's goods (merc needs pick 1 / 3 / 3 / 3 from the common pool, thrall needs 2 / 4 / 4 / 4) and every building's toggles (one a tier from T2). A slot draws a good of its own tier where one fits; a lower-tier good may fill a higher slot, never the reverse. <span class="chg">Orange</span> labels mark a toggle that changed from v5. Click any good to trace it.</p>
     <div class="stats" id="chain-stats"></div>
     <div class="open">
-      <div class="pt"><p><b>Where the default leaves the common pool.</b> Drink T2 takes <b>grog</b> (a Drink option for scenarios, point 522) in place of woodenware and sugar, which feed four recipes each. The thralls' Food T4 takes <b>preserved food</b> in place of glassware. The thralls' Wellbeing T2 takes <b>cots</b> (furniture) in place of the lye scrub placeholder: lye is the mercs' Hygiene T2. Luxury's pools: mead moves to T2 (its tier); magic scrolls and winterwear join T3; mulled wine joins T4.</p></div>
-      <div class="pt"><p><b>The picks, by principle.</b> Each need climbs a ladder a player can read: Entertainment smokes up from smokeleaf to pipeweed, sweet resin and the opium den; the Captive Market washes and dresses its captives (smocks, soap, fine clothes); tools are the general productivity sink (Workshop, Tailor, Farm, Hunter's Lodge). Thin goods got a believable toggle where one fits: hats for the Farm, winterwear for the Hunter's Lodge, figurines for the War Room's table and the Garden's statuary, armaments for the Colosseum and Training Pit. A fresh critic reviewed the first draft; most of its swaps are in.</p></div>
+      <div class="pt"><p><b>Where the default leaves the common pool</b> (point 592). Drink T2 takes <b>grog</b> in place of woodenware and sugar, which feed four recipes each. The thralls' Food T4 takes <b>preserved food</b> in place of glassware; their Wellbeing T2 takes <b>cots</b> (furniture) in place of the lye scrub, and T4 a <b>balm for the lash</b> (lotions) in place of herbal tea. <b>Winterwear</b> is not made here: it is for winter scenarios, as sand scrub is for desert ones.</p></div>
+      <div class="pt"><p><b>Luxury's three pools</b> (point 592): 20 goods each, no good in two pools, each at or below its pool's tier. The game's AI picks 2 a tier for each merc from its bio. T2 leans on small pleasures (flowers, sweets, a pipe, a game), T3 on keepsakes and drink (books, figurines, wine, a cloak), T4 on treasures (jewelry, fine art, an exotic pet, an essence for a mage).</p></div>
+      <div class="pt"><p><b>Building materials</b> (point 592): 17 goods, from wood, planks, stone, clay and rope at T1 to machinery, luxury furniture and fine art at T4. A building draws materials of its own tier and lower; the amounts are the paper rebalance's.</p></div>
     </div>
   </section>
   <section class="inspector" id="chain-inspector" aria-live="polite"></section>
@@ -937,45 +939,45 @@ const PLAN = [
 // needs: {need: {tier: [[good, label]]}} · luxPool: Luxury's personal picks by tier · toggles: [building, tier, label, good]
 const DEFAULT = {
   needs: {
-    "Food": {1: [["vegetables"]], 2: [["soup"],["eggs"],["meat"]], 3: [["bread"],["jerky"],["preserved food"]], 4: [["sweets"],["feast"],["roast"]]},
+    "Food": {1: [["vegetables"]], 2: [["soup"],["meal"],["meat"]], 3: [["bread"],["jerky"],["preserved food"]], 4: [["sweets"],["feast"],["roast"]]},
     "Drink": {1: [["water"]], 2: [["milk"],["juice"],["grog"]], 3: [["beer"],["wine"],["mead"]], 4: [["liqueur"],["mulled wine"],["frost essence","iced drinks"]]},
-    "Hygiene": {1: [["sand","sand scrub"]], 2: [["coal","very hot bath"],["oil","bath oil"],["lye","lye wash"]], 3: [["soap"],["incense"],["wool","towels"]], 4: [["fragrance","perfume"],["lotions"],["fire essence","steam room"]]},
-    "Clothing": {1: [["linen"]], 2: [["basic clothes"],["boots"],["hats"]], 3: [["cloak"],["gloves"],["winterwear"]], 4: [["fine clothes"],["fine boots"],["mail"]]},
+    "Hygiene": {1: [["wood","hot bath"]], 2: [["coal","very hot bath"],["oil","bath oil"],["lye","lye wash"]], 3: [["soap"],["incense"],["wool","towels"]], 4: [["fragrance","perfume"],["lotions"],["fire essence","steam room"]]},
+    "Clothing": {1: [["linen"]], 2: [["basic clothes"],["boots"],["hats"]], 3: [["cloak"],["gloves"],["buckles"]], 4: [["fine clothes"],["fine boots"],["mail"]]},
     "Medicine": {1: [["herbs"]], 2: [["bandages"],["salve"],["planks","splints"]], 3: [["potion"],["moonshine","wound wash"],["holy water"]], 4: [["medicines"],["spirit essence"],["machinery","prosthetics"]]},
-    "Entertainment": {1: [["smokeleaf"]], 2: [["games"],["instruments"],["pipeweed"]], 3: [["sweet resin"],["art"],["figurines"]], 4: [["opium","opium den"],["fine art"],["lightning essence","magicians"]]},
+    "Entertainment": {1: [["smokeleaf"]], 2: [["games"],["art"],["pipeweed"]], 3: [["sweet resin"],["instruments"],["figurines"]], 4: [["opium","opium den"],["fine art"],["lightning essence","magicians"]]},
     "Luxury": {1: [["hides"]], 2: [["furniture"]], 3: [["cushions"]], 4: [["luxury furniture"]]},
     "Thralls' Food": {1: [["vegetables","raw vegetables"],["water"]], 2: [["gruel"],["grog"],["milk"],["fish"]], 3: [["bread"],["meat","meat scraps"],["cheese"],["beer"]], 4: [["roast","roast reward"],["meal"],["wine"],["preserved food"]]},
     "Thralls' Discipline": {1: [["wood","hauling wood"],["flax","scutching flax"]], 2: [["rope","rope binds"],["stone","breaking stone"],["planks","hauling planks"],["leather","leather straps"]], 3: [["iron tools","irons"],["poison","venom"],["cages"],["practice weapons","cudgels"]], 4: [["steel tools","steel irons"],["beasts"],["dark essence","dark rites"],["fire essence","brands"]]},
-    "Thralls' Wellbeing": {1: [["herbs"],["rags"]], 2: [["basic clothes"],["furniture","cots"],["bandages"],["salve"]], 3: [["cushions"],["potion"],["pottery","chamber pots"],["soap"]], 4: [["medicines"],["tea","herbal tea"],["cloak"],["gloves"]]},
+    "Thralls' Wellbeing": {1: [["herbs"],["rags"]], 2: [["basic clothes"],["furniture","cots"],["bandages"],["salve"]], 3: [["cushions"],["potion"],["pottery","chamber pots"],["soap"]], 4: [["medicines"],["lotions","balm for the lash"],["cloak"],["gloves"]]},
   },
   luxPool: {
-    2: ["rugs","candles","flowers","honey","pipeweed","instruments","games","hats","juice","parchment","eggs","mead"],
-    3: ["velvet","art","books","wine","cheese","sweet resin","moonshine","charms","armaments","cloak","gloves","glassware","ink","incense","figurines","magic scrolls","winterwear"],
-    4: ["fine art","jewelry","gems","fine clothes","fine boots","mail","fragrance","lotions","liqueur","tea","sweets","opium","beasts","roast","mulled wine"],
+    2: ["flowers","fruit","juice","eggs","smokeleaf","games","charms","parchment","rugs","candles","honey","sugar","pipeweed","instruments","art","ink","hats","woodenware","grog","mead"],
+    3: ["velvet","books","magic scrolls","figurines","wine","beer","cheese","bread","moonshine","sweet resin","incense","soap","cloak","gloves","buckles","armaments","glassware","potion","holy water","bombs"],
+    4: ["fine art","jewelry","gems","fine clothes","fine boots","mail","fragrance","lotions","liqueur","tea","mulled wine","sweets","roast","feast","opium","beasts","spirit essence","dark essence","fire essence","lightning essence"],
   },
   toggles: [
-    ["Library",2,"Copying","ink"], ["Library",3,"Arcane Archive","magic scrolls"], ["Library",4,"Forbidden Stacks","dark essence"],
+    ["Library",2,"Copying","parchment"], ["Library",3,"Reading Room","books"], ["Library",4,"Arcane Archive","magic scrolls"],
     ["Colosseum",2,"Arena Sand","sand"], ["Colosseum",3,"Armed Bouts","armaments"], ["Colosseum",4,"Beast Fights","beasts"],
     ["Salon",2,"Gaming Tables","games"], ["Salon",3,"Musicians","instruments"], ["Salon",4,"Perfumed Rooms","fragrance"],
     ["Armory",2,"Oiling","oil"], ["Armory",3,"Refitting","buckles"], ["Armory",4,"Mail Coats","mail"],
     ["Museum",2,"Sketches","art"], ["Museum",3,"Talismans","charms"], ["Museum",4,"Portrait Gallery","fine art"],
-    ["Garden",2,"Compost","fertilizer"], ["Garden",3,"Statuary","figurines"], ["Garden",4,"Blessed Grove","spirit essence"],
+    ["Garden",2,"Compost","fertilizer"], ["Garden",3,"Statuary","figurines"], ["Garden",4,"Crystal Grotto","gems"],
     ["Zoo",2,"Feeding","meat"], ["Zoo",3,"Enclosures","cages"], ["Zoo",4,"New Stock","beasts"],
     ["Guild Hall",2,"Carpets","rugs"], ["Guild Hall",3,"Velvet Banners","velvet"], ["Guild Hall",4,"Grand Hall","luxury furniture"],
-    ["Farm",2,"Straw Hats","hats"], ["Farm",3,"Fertilizing","fertilizer"], ["Farm",4,"Steel Ploughs","steel tools"],
+    ["Farm",2,"Fertilizing","fertilizer"], ["Farm",3,"Straw Hats","hats"], ["Farm",4,"Steel Ploughs","steel tools"],
     ["Pasture",2,"Mash","gruel"], ["Pasture",3,"Salt Lick","salt"], ["Pasture",4,"Blessed Herd","spirit essence"],
-    ["Hunter's Lodge",2,"Snares","rope"], ["Hunter's Lodge",3,"Winter Gear","winterwear"], ["Hunter's Lodge",4,"Steel Traps","steel tools"],
+    ["Hunter's Lodge",2,"Snares","rope"], ["Hunter's Lodge",3,"Cage Traps","cages"], ["Hunter's Lodge",4,"Steel Traps","steel tools"],
     ["Work Yard",2,"Work Boots","boots"], ["Work Yard",3,"Work Gloves","gloves"], ["Work Yard",4,"Hobnailed Boots","fine boots"],
     ["Mine",2,"Candles","candles"], ["Mine",3,"Blasting","bombs"], ["Mine",4,"Hoists","machinery"],
     ["Workshop",2,"Blueprints","parchment"], ["Workshop",3,"Iron Tools","iron tools"], ["Workshop",4,"Steel Tools","steel tools"],
-    ["Tailor",2,"Fulling","lye"], ["Tailor",3,"Dye Vats","dye"], ["Tailor",4,"Steel Needles","steel tools"],
+    ["Tailor",2,"Fulling","lye"], ["Tailor",3,"Dye Vats","dye"], ["Tailor",4,"Mechanical Looms","machinery"],
     ["Smithy",2,"Coal Hearth","coal"], ["Smithy",3,"Smith's Gloves","gloves"], ["Smithy",4,"Fire Forge","fire essence"],
     ["Alchemy Lab",2,"Crucibles","pottery"], ["Alchemy Lab",3,"Glassware","glassware"], ["Alchemy Lab",4,"Catalysts","dark essence"],
     ["Apothecary",2,"Wooden Mortars","woodenware"], ["Apothecary",3,"Tinctures","moonshine"], ["Apothecary",4,"Blessed Remedies","spirit essence"],
     ["Kitchen",2,"Firewood","wood"], ["Kitchen",3,"Crockery","pottery"], ["Kitchen",4,"Ice Cellar","frost essence"],
     ["Brewery",2,"Priming Sugar","sugar"], ["Brewery",3,"Bottling","glassware"], ["Brewery",4,"Lagering","frost essence"],
     ["Shrine",2,"Votive Candles","candles"], ["Shrine",3,"Incense","incense"], ["Shrine",4,"Holy Unguents","lotions"],
-    ["Laboratory",3,"Spellbooks","books"], ["Laboratory",4,"Focus Gems","gems"],
+    ["Laboratory",3,"Reagents","potion"], ["Laboratory",4,"Focus Gems","gems"],
     ["Scriptorium",2,"Candlelight","candles"], ["Scriptorium",3,"Book Clasps","buckles"], ["Scriptorium",4,"Jeweled Covers","jewelry"],
     ["Atelier",2,"Egg Tempera","eggs"], ["Atelier",3,"Pigments","dye"], ["Atelier",4,"Lapis Blue","gems"],
     ["Torture Chamber",2,"Whips","leather"], ["Torture Chamber",3,"Truth Serum","poison"], ["Torture Chamber",4,"Shock","lightning essence"],
@@ -983,11 +985,15 @@ const DEFAULT = {
     ["Broker's Hall",2,"Pipe Smoke","pipeweed"], ["Broker's Hall",3,"Resin Hookahs","sweet resin"], ["Broker's Hall",4,"Fine Liqueur","liqueur"],
     ["War Room",2,"Maps","parchment"], ["War Room",3,"War Table","figurines"], ["War Room",4,"Field Surgeons","medicines"],
     ["Inn",2,"Free Grog","grog"], ["Inn",3,"Ale","beer"], ["Inn",4,"Feast","feast"],
-    ["Training Ground",2,"Sparring","practice weapons"], ["Training Ground",3,"Manuals","books"], ["Training Ground",4,"Training Machines","machinery"],
+    ["Training Ground",2,"Sparring","practice weapons"], ["Training Ground",3,"Manuals","books"], ["Training Ground",4,"Armoured Drill","mail"],
     ["Training Pit",2,"Leashes","rope"], ["Training Pit",3,"Weapons Drill","armaments"], ["Training Pit",4,"Opium Haze","opium"],
     ["Contracts Office",2,"Ink and Seals","ink"], ["Contracts Office",3,"Wine","wine"], ["Contracts Office",4,"Tea","tea"],
-    ["Embassy",2,"(the designer's)","linen"], ["Embassy",3,"(the designer's)","cloak"], ["Embassy",4,"(the designer's)","gems"],
+    ["Embassy",2,"Sealed Letters","ink"], ["Embassy",3,"Diplomatic Wine","wine"], ["Embassy",4,"Gifts of State","jewelry"],
   ],
+  // building materials: [good, the building tier that first draws it]; a building draws its own tier's and lower
+  materials: [["wood",1],["planks",1],["stone",1],["clay",1],["rope",1],["bricks",2],["iron",2],["pottery",2],["furniture",2],["glassware",3],["steel",3],["dye",3],["rugs",3],["velvet",3],["machinery",4],["luxury furniture",4],["fine art",4]],
+  // goods of the common list this scenario never makes
+  notMade: ["winterwear"],
 };
 // DEFAULT-END
 // ---------- the chains tab: the real game's goods, end to end, for the default company (point 590) ----------
@@ -1005,7 +1011,7 @@ const DEFAULT = {
     ["Workshops", ["Workshop", "Tailor", "Smithy", "Alchemy Lab", "Apothecary", "Kitchen", "Brewery", "Shrine", "Laboratory", "Scriptorium", "Atelier"]],
     ["Captives", ["Torture Chamber", "Captive Market", "Broker's Hall"]],
     ["Quest and other", ["War Room", "Inn", "Training Ground", "Training Pit", "Contracts Office", "Embassy"]]];
-  const MATERIALS = [["bricks", 2], ["glassware", 3], ["machinery", 4]];
+  const MATERIALS = DEFAULT.materials, OFF = new Set(DEFAULT.notMade || []);
 
   // v5's goods for the same slot, to mark what changed
   const newName = n => Object.keys(OLD).find(k => OLD[k] === n) || n;
@@ -1023,10 +1029,10 @@ const DEFAULT = {
     items.forEach(([g, label]) => use(g, {kind: n.startsWith("Thralls") ? "thrall" : "need", text: `${n} T${t}${label ? " · " + label : ""}`, owner: n}));
   for (const [t, list] of Object.entries(DEFAULT.luxPool)) list.forEach(g => use(g, {kind: "pool", text: `Luxury T${t} pool (a merc's own pick)`}));
   DEFAULT.toggles.forEach(([b, t, label, g]) => use(g, {kind: "tog", text: `${b} T${t} · ${label}`}));
-  MATERIALS.forEach(([g, t]) => use(g, {kind: "build", text: `building material (T${t} buildings)`}));
+  MATERIALS.forEach(([g, t]) => use(g, {kind: "build", text: `building material (from T${t} buildings)`}));
   const finals = g => USERS[g].filter(u => u.kind !== "pool").length;
 
-  const chip = (g, text) => `<button type="button" class="chip" data-c="${esc(g)}">${text != null ? text : esc(g)}</button>`;
+  const chip = (g, text) => `<button type="button" class="chip${OFF.has(g) ? " off" : ""}" data-c="${esc(g)}"${OFF.has(g) ? ' title="not made in this scenario"' : ""}>${text != null ? text : esc(g)}</button>`;
   const lchip = (g, label) => chip(g, label && label !== g ? `${esc(label)} <span class="ti">${esc(g)}</span>` : esc(g));
   const pane = document.getElementById("tab-chains");
   const rowsets = []; // [element, Set of goods]
@@ -1035,8 +1041,8 @@ const DEFAULT = {
   // stats
   const nMade = Object.keys(T).filter(g => R[g].length).length;
   const nTog = DEFAULT.toggles.length, nTogB = new Set(DEFAULT.toggles.map(x => x[0])).size;
-  const recOnly = Object.keys(T).filter(g => !finals(g) && FEEDS[g].length);
-  const unused = Object.keys(T).filter(g => !finals(g) && !FEEDS[g].length);
+  const recOnly = Object.keys(T).filter(g => !OFF.has(g) && !finals(g) && FEEDS[g].length);
+  const unused = Object.keys(T).filter(g => !OFF.has(g) && !finals(g) && !FEEDS[g].length);
   document.getElementById("chain-stats").innerHTML = `<span><b>${Object.keys(T).length}</b> goods</span><span><b>${Object.keys(T).length - nMade}</b> gathered</span><span><b>${nMade}</b> made</span>` +
     `<span><b>${nTog}</b> toggles on <b>${nTogB}</b> buildings</span><span><b>${recOnly.length}</b> only feed recipes</span><span><b>${unused.length}</b> unused</span>`;
 
@@ -1070,7 +1076,8 @@ const DEFAULT = {
           return trow("T" + t, `<span class="tag${chg ? " chgtag" : ""}">${esc(label)}</span>${chip(g)}${chg && was ? `<span class="lbl was">v5: ${esc(was)}</span>` : ""}`, new Set([g])); }).join("") + `</div>`;
     }).join("") + `</div>`;
   }
-  cons += `<div class="sub">Building materials</div><div class="bld">${trow("all", MATERIALS.map(([g, t]) => chip(g, `${esc(g)} <span class="ti">T${t} buildings</span>`)).join(""), new Set(MATERIALS.map(x => x[0])))}</div>`;
+  cons += `<div class="sub">Building materials</div><div class="bld"><div class="bld-h"><h3>Construction</h3><small>a building draws its tier's and lower</small></div>` +
+    [1, 2, 3, 4].map(t => { const gs = MATERIALS.filter(x => x[1] === t).map(x => x[0]); return trow("T" + t, gs.map(g => chip(g)).join(""), new Set(gs)); }).join("") + `</div>`;
   cons += `<p class="gnote">No toggles, by design: the Market, Forge, Warehouse and Prison; the Arsenal packs battle items instead (bombs, scrolls, poisons, bandages and more, as built); the Dormitory serves Luxury.</p>`;
   document.getElementById("chain-consume").innerHTML = cons;
 
@@ -1090,9 +1097,10 @@ const DEFAULT = {
   const togBad = TOG_GROUPS.flatMap(([, ns]) => ns).filter(b => DEFAULT.toggles.filter(x => x[0] === b).map(x => x[1]).join() !== (b === "Laboratory" ? "3,4" : "2,3,4"));
   checks.push({ok: !togBad.length, text: togBad.length ? "Toggle tiers off at: " + togBad.join(", ") : "Every toggle building has one toggle a tier from T2 (the Laboratory from T3)."});
   const below = DEFAULT.toggles.filter(([, t, , g]) => T[g] < t).map(([b, t, , g]) => `${b} T${t} (${g}, T${T[g]})`);
-  checks.push({text: `Toggles on a lower-tier good (allowed): ${below.length} of ${nTog}: ${below.join("; ")}.`});
+  checks.push({ok: true, text: `Toggles on a lower-tier good (allowed): ${below.length} of ${nTog}: ${below.join("; ")}.`});
   checks.push({ok: !unused.length, text: unused.length ? "Unused goods: " + unused.join(", ") : "Every good is used: each is a need, a toggle, a building material or a recipe input."});
-  checks.push({text: "Only feed recipes (no need or toggle of their own; fine for inputs): " + recOnly.join(", ") + "."});
+  if (OFF.size) checks.push({ok: true, text: "Not made in this scenario (kept for others): " + [...OFF].join(", ") + "."});
+  checks.push({ok: true, text: "Only feed recipes (no need or toggle of their own; fine for inputs): " + recOnly.join(", ") + "."});
   document.getElementById("chain-checks").innerHTML = checks.map(p => `<div class="pt${p.ok ? " ok" : ""}"><p>${esc(p.text)}</p></div>`).join("");
 
   // table
