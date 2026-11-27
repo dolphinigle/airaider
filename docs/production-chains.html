@@ -249,13 +249,14 @@ td .chips + .chips { margin-top: 4px; }
       <div class="pt ok"><p><b>The goods list is complete</b> (point 555). The recipes shown are for now: every recipe and toggle is reworked later, with the paper's balance of the goods economy.</p></div>
     </div>
 
-    <h3>Quarters' pools: what a merc keeps in its room (point 594)</h3>
+    <h3>Quarters' pools: what a merc keeps in its room (points 594-595)</h3>
+    <p class="gnote">The game's AI picks from these by name, so every good here must read plainly as something kept in a room (point 595): no essences.</p>
     <div class="tablebox"><table>
       <thead><tr><th>Tier</th><th>Fixed</th><th>The pool (the AI picks 2 a merc)</th></tr></thead>
       <tbody>
         <tr><td class="name">T2</td><td>furniture</td><td>rugs, candles, wool, linen, pottery, woodenware, flowers, fruit, parchment, ink, games, charms, instruments, art, hats, boots, practice weapons, leather, pipeweed, mead</td></tr>
-        <tr><td class="name">T3</td><td>cushions</td><td>velvet, books, magic scrolls, figurines, glassware, armaments, cloak, gloves, buckles, incense, soap, wine, moonshine, sweet resin, holy water, potion, cages, dye, iron tools, honey</td></tr>
-        <tr><td class="name">T4</td><td>luxury furniture</td><td>fine art, jewelry, gems, fine clothes, fine boots, mail, fragrance, lotions, liqueur, tea, sweets, opium, beasts, spirit essence, dark essence, fire essence, lightning essence, frost essence, steel tools, medicines</td></tr>
+        <tr><td class="name">T3</td><td>cushions</td><td>velvet, figurines, glassware, armaments, cloak, gloves, buckles, incense, soap, wine, moonshine, sweet resin, holy water, potion, cages, poison, bombs, dye, iron tools, honey</td></tr>
+        <tr><td class="name">T4</td><td>luxury furniture</td><td>fine art, jewelry, gems, fine clothes, fine boots, mail, fragrance, lotions, liqueur, tea, sweets, opium, beasts, steel tools, medicines, books, magic scrolls</td></tr>
       </tbody>
     </table></div>
 
@@ -302,7 +303,7 @@ td .chips + .chips { margin-top: 4px; }
     <div class="stats" id="chain-stats"></div>
     <div class="open">
       <div class="pt"><p><b>Where the default leaves the common pool</b> (point 592). Drink T2 takes <b>grog</b> in place of woodenware and sugar, which feed four recipes each. The thralls' Food T4 takes <b>preserved food</b> in place of glassware; their Wellbeing T2 takes <b>cots</b> (furniture) in place of the lye scrub, and T4 a <b>balm for the lash</b> (lotions) in place of herbal tea. <b>Winterwear</b> is not made here: it is for winter scenarios, as sand scrub is for desert ones.</p></div>
-      <div class="pt"><p><b>Quarters' three pools</b> (point 594): what a merc keeps in its room, 20 goods a tier, no good in two pools, each at or below its pool's tier. The game's AI picks 2 a tier for each merc from its bio, and the picks later draw its bedroom (FT-046). T2 is everyday room things (a rug, candles, a lute, sketches, a practice sword on the wall); T3 keepsakes and a personal stash (books, a weapon rack, a caged songbird, a hidden bottle); T4 treasures (jewelry, fine art, an exotic pet, a mage's essences, a fine tool kit). Meals and feasts stay out: they are eaten at the table, not kept.</p></div>
+      <div class="pt"><p><b>Quarters' three pools</b> (points 594-595): what a merc keeps in its room, about 20 goods a tier (17 at T4), named plainly for the AI that picks them, no good in two pools, each at or below its pool's tier. The game's AI picks 2 a tier for each merc from its bio, and the picks later draw its bedroom (FT-046). T2 is everyday room things (a rug, candles, a lute, sketches, a practice sword on the wall); T3 keepsakes and a personal stash (a weapon rack, figurines, cages as a sadist's decoration, a hidden bottle, a poisoner's vial); T4 treasures (jewelry, fine art, books and spell scrolls, an exotic pet, a fine tool kit). Meals and feasts stay out: they are eaten at the table, not kept.</p></div>
       <div class="pt"><p><b>Building materials</b> (points 592-594): 13 goods: T1 wood, stone, clay; T2 bricks, iron, planks, furniture; T3 glassware, steel, rugs, velvet; T4 machinery, luxury furniture. A building draws materials of its own tier and lower; the amounts are the paper rebalance's.</p></div>
     </div>
   </section>
@@ -952,8 +953,8 @@ const DEFAULT = {
   },
   luxPool: {
     2: ["rugs","candles","wool","linen","pottery","woodenware","flowers","fruit","parchment","ink","games","charms","instruments","art","hats","boots","practice weapons","leather","pipeweed","mead"],
-    3: ["velvet","books","magic scrolls","figurines","glassware","armaments","cloak","gloves","buckles","incense","soap","wine","moonshine","sweet resin","holy water","potion","cages","dye","iron tools","honey"],
-    4: ["fine art","jewelry","gems","fine clothes","fine boots","mail","fragrance","lotions","liqueur","tea","sweets","opium","beasts","spirit essence","dark essence","fire essence","lightning essence","frost essence","steel tools","medicines"],
+    3: ["velvet","figurines","glassware","armaments","cloak","gloves","buckles","incense","soap","wine","moonshine","sweet resin","holy water","potion","cages","poison","bombs","dye","iron tools","honey"],
+    4: ["fine art","jewelry","gems","fine clothes","fine boots","mail","fragrance","lotions","liqueur","tea","sweets","opium","beasts","steel tools","medicines","books","magic scrolls"],
   },
   toggles: [
     ["Library",2,"Copying","parchment"], ["Library",3,"Reading Room","books"], ["Library",4,"Arcane Archive","magic scrolls"],
