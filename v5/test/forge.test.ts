@@ -441,9 +441,9 @@ describe('D-0426 item 5: the relic assignment (forge reveal and Stock, both UIs)
 });
 
 describe('the auto-player forges by listed steps', () => {
-  // D-1136: skipped until the goods paper pass: on the unbalanced new opening every hand is held at a maker (wood, water and the new
-  // materials run short), so seed 3's auto-player never frees a Forger; the forge steps themselves are unchanged. Re-enable after the pass.
-  it.skip('puts a Material on the Forge as its best-staffed Type lean, staffs it with the best unit for it, and the week makes it', async () => {
+  // D-1136 skipped it until the goods paper pass (on the unbalanced opening every hand was held at a maker, so seed 3's auto-player never
+  // freed a Forger); D-1139: back on after the pass
+  it('puts a Material on the Forge as its best-staffed Type lean, staffs it with the best unit for it, and the week makes it', async () => {
     const { autoPick } = await import('../src/cli/policy');
     const made = forgeGame(3, { leans: [T('Metalwork'), T('Literature')] }), g = made.g;
     let s = made.s;
