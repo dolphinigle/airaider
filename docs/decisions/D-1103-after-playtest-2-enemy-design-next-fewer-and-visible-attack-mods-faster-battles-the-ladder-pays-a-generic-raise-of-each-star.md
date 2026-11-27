@@ -1365,3 +1365,7 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 
 597. **Merc bedrooms in the room view.** The designer, verbatim: "btw for the real game, pls add note next to the one saying building should have multiple views: should also allow you to view merc bedrooms in a similar "room" views." So:
     - FT-047's zoomable room view of the base also shows each merc's bedroom (FT-046's image, drawn from its Quarters goods), with the merc inside.
+
+598. **The page shows only the real game.** On Claude's offer to clean up the Goods tab's v5 chain and the header's v5 counts, the designer, verbatim: "yup clean it up." So:
+    - the Production Chains page drops its v5 views and marks: the Goods tab's "As built in v5" block, the "changed from v5" marks on the Goods and Chains tabs, and v5's counts in the header (now 112 goods, 16 production buildings, 48 buildings, 98 toggles);
+    - v5's arrays stay unshown in the page as the data port's input until the build (D-1135); the Buildings tab's checks still list what the build changes.

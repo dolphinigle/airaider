@@ -198,9 +198,9 @@ td .chips + .chips { margin-top: 4px; }
 
 <div class="wrap">
   <header>
-    <span class="eyebrow">airaider · goods ledger · 2026-11-27 · Key Design tab for the real game (D-1103 points 508-514) · goods as built in v5 (D-1026, D-1042, D-1043)</span>
+    <span class="eyebrow">airaider · goods ledger · 2026-11-28 · the real game, default scenario: the mercenary company (D-1103 points 508-597, D-1135)</span>
     <h1>Production Chains</h1>
-    <p class="lede">Every good in the records so far (the six Morale needs and the Prestige toggles in D-0300, the thralls' three Terror needs in D-1063): where it comes from, what it is made of, and what consumes it each week. The Key Design tab is the plan for the real game's goods: scenarios differ by their goods, starting with the default scenario, a mercenary company. Click any good to trace its chain. The Buildings tab is the one source for the real game's buildings: Jobs, slots, goods, toggles and upgrades (D-1135).</p>
+    <p class="lede">The real game's goods and buildings for the default scenario, a mercenary company. <b>Key design</b>: why scenarios differ by their goods, and the common pool. <b>Goods</b>: each good's tier and recipe. <b>Chains</b>: what the company gathers, makes and consumes each week. <b>Buildings</b>: the one source for every building's Jobs, slots, goods, toggles and upgrades. Click any good to trace its chain.</p>
     <div class="stats" id="stats"></div>
   </header>
 
@@ -339,7 +339,7 @@ td .chips + .chips { margin-top: 4px; }
   <div class="tabpane" id="tab-goods" hidden>
   <section class="kd" id="plan">
     <h2>Tiers and recipes for the real game</h2>
-    <p class="gnote"><span class="badge draft">Claude's draft</span> D-1103 point 563: each good's tier and recipe, set together. A good's <b>tier</b> is the building tier that opens it, so a building's upgrades open its later goods. Every production building has a T1 good, except the Laboratory (it opens at T3). The rules: a recipe's inputs sit at or below its tier (a second recipe may open later); a good sits at or below every pool slot it serves; a <b>fine good sits two tiers above its basic one</b> (linen → velvet, basic clothes → fine clothes, boots → fine boots, art → fine art, furniture → luxury furniture, iron tools → steel tools). In the second table, <span class="chg">orange</span> marks a tier or recipe that changed from v5. Click a good to see what it is made from (green) and what it feeds (amber).</p>
+    <p class="gnote"><span class="badge ok">Ruled</span> D-1103 points 563-596: each good's tier and recipe, set together. A good's <b>tier</b> is the building tier that opens it, so a building's upgrades open its later goods. Every production building has a T1 good, except the Laboratory (it opens at T3). The rules: a recipe's inputs sit at or below its tier (a second recipe may open later); a good sits at or below every pool slot it serves; a <b>fine good sits two tiers above its basic one</b> (linen → velvet, basic clothes → fine clothes, boots → fine boots, art → fine art, furniture → luxury furniture, iron tools → steel tools). Click a good to see what it is made from (green) and what it feeds (amber).</p>
     <div class="stats" id="plan-stats"></div>
     <div class="pdetail" id="plan-detail" aria-live="polite"></div>
     <div class="tablebox"><table class="ptable">
@@ -352,42 +352,6 @@ td .chips + .chips { margin-top: 4px; }
     </table></div>
   </section>
 
-  <details class="v5old"><summary><h2>As built in v5 today</h2> <span class="k2">the chain the game runs now; the build replaces it with the table above</span></summary>
-  <div class="v5in">
-  <section class="inspector" id="inspector" aria-live="polite"></section>
-
-  <section style="display:grid;gap:14px">
-    <h2>The chain</h2>
-    <div class="map">
-      <div class="col" id="col-gather"></div>
-      <div class="col" id="col-make"></div>
-      <div class="col consume" id="col-consume"></div>
-    </div>
-  </section>
-
-  <section style="display:grid;gap:12px">
-    <h2>All goods</h2>
-    <div class="tools">
-      <div class="seg" role="group" aria-label="Filter goods" id="seg">
-        <button type="button" data-f="all" aria-pressed="true">All</button>
-        <button type="button" data-f="raw" aria-pressed="false">Gathered</button>
-        <button type="button" data-f="made" aria-pressed="false">Made</button>
-        <button type="button" data-f="flag" aria-pressed="false">Open points</button>
-      </div>
-      <input type="search" id="q" placeholder="Search goods, buildings, users" aria-label="Search goods">
-    </div>
-    <div class="tablebox"><table>
-      <thead><tr><th>Good</th><th>Tier</th><th>Made at</th><th>Made from</th><th>Feeds into</th><th>Consumed by</th></tr></thead>
-      <tbody id="tbody"></tbody>
-    </table></div>
-  </section>
-
-  <section style="display:grid;gap:12px">
-    <h2>Open points</h2>
-    <div class="open" id="open"></div>
-  </section>
-  </div>
-  </details>
   </div>
 </div>
 
@@ -597,143 +561,9 @@ const BUILDINGS = [
   ]],
 ];
 
-// ---------- model ----------
-const goods = new Map();
-const add = (name, o) => { const x = goods.get(name); if (x) { x.makers.push(o.maker); x.raw = x.raw || o.raw; o.recipes.forEach(r => x.recipes.push(r)); return; } goods.set(name, {name, recipes: [], users: [], feeds: [], makers: [o.maker], ...o}); };
-GATHER.forEach(([b, skill, list]) => list.forEach(([n, note, flag, rec]) => add(n, {maker: b, raw: !rec, note: note || "", flag: !!flag, recipes: rec || []})));
-MAKE.forEach(([b, skill, list]) => list.forEach(([n, rec, note, flag]) => add(n, {maker: b, raw: false, note: note || "", flag: !!flag, recipes: rec})));
-const missing = new Set();
-const use = (g, u) => { const x = goods.get(g); if (!x) { missing.add(g); return; } x.users.push(u); };
-for (const [need, tiers] of Object.entries(NEEDS)) for (const [t, items] of Object.entries(tiers))
-  items.forEach(([label, gs]) => gs.forEach(g => use(g, {kind: "Morale", owner: need, tier: +t, label})));
-for (const [dread, tiers] of Object.entries(TERROR)) for (const [t, items] of Object.entries(tiers)) items.forEach(([label, gs]) => gs.forEach(g => use(g, {kind: "Terror", owner: dread + " (thralls)", tier: +t, label})));
-for (const [b, tiers] of Object.entries(PRESTIGE)) for (const [t, [label, g]] of Object.entries(tiers)) use(g, {kind: "Prestige", owner: b, tier: +t, label});
-// Building toggles outside the needs and Prestige (their cards repeat NEEDS, TERROR and PRESTIGE): gatherers, workshops, quest and other.
-BUILDINGS.filter(([grp]) => !["Prestige", "Morale"].includes(grp)).forEach(([grp, , cards]) => cards.filter(([name]) => grp !== "Captives" || name === "Torture Chamber").forEach(([name, , , , , ups]) => ups.filter(u => u[0] === "t").forEach(([, label, t, gs]) => gs.forEach(g => use(g, {kind: "Upgrade", owner: name, tier: +t, label})))));
-for (const x of goods.values()) x.recipes.flat().forEach(i => { const y = goods.get(i); if (!y) missing.add(i); else if (!y.feeds.includes(x.name)) y.feeds.push(x.name); });
-
-const memo = {};
-function needTier(n, seen = new Set()) { // lowest Morale tier that uses it, directly or through what it feeds
-  if (n in memo) return memo[n]; if (seen.has(n)) return null; seen.add(n);
-  const x = goods.get(n); let t = null;
-  x.users.filter(u => u.kind === "Morale" || u.kind === "Terror").forEach(u => t = t == null ? u.tier : Math.min(t, u.tier));
-  x.feeds.forEach(f => { const ft = needTier(f, seen); if (ft != null) t = t == null ? ft : Math.min(t, ft); });
-  return memo[n] = t;
-}
-const pmemo = {};
-function anyTier(n, seen = new Set()) {
-  if (n in pmemo) return pmemo[n]; if (seen.has(n)) return null; seen.add(n);
-  const x = goods.get(n); let t = needTier(n);
-  x.users.filter(u => u.kind === "Prestige" || u.kind === "Upgrade").forEach(u => t = t == null ? u.tier : Math.min(t, u.tier));
-  x.feeds.forEach(f => { const ft = anyTier(f, seen); if (ft != null) t = t == null ? ft : Math.min(t, ft); });
-  return pmemo[n] = t;
-}
-const tierLabel = n => GOOD_TIER[n] ? "T" + GOOD_TIER[n] : "—";
-
-function upstream(n, acc = new Set()) { goods.get(n).recipes.flat().forEach(i => { if (!acc.has(i) && goods.has(i)) { acc.add(i); upstream(i, acc); } }); return acc; }
-function downstream(n, acc = new Set()) { goods.get(n).feeds.forEach(f => { if (!acc.has(f)) { acc.add(f); downstream(f, acc); } }); return acc; }
-
-// ---------- render ----------
+// ---------- helpers ----------
 const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
-const chip = n => { const x = goods.get(n); const b = el("button", "chip" + (x && x.flag ? " flag" : ""), esc(n)); b.type = "button"; b.dataset.g = n; return b; };
-
-const nRaw = [...goods.values()].filter(x => x.raw).length;
-const nUsers = Object.values(NEEDS).reduce((a, t) => a + Object.values(t).flat().length, 0) + Object.values(TERROR).length + Object.values(PRESTIGE).reduce((a, t) => a + Object.keys(t).length, 0);
-document.getElementById("stats").innerHTML =
-  `<span><b>${goods.size}</b> goods</span><span><b>${nRaw}</b> gathered</span><span><b>${goods.size - nRaw}</b> made</span>` +
-  `<span><b>${GATHER.length + MAKE.length}</b> producing buildings</span><span><b>${[...goods.values()].filter(x => x.flag).length}</b> with open points</span>`;
-
-const cg = document.getElementById("col-gather");
-cg.append(el("div", "col-head", `<h3>Gather</h3><small>raw goods</small>`));
-GATHER.forEach(([b, skill, list]) => { const c = el("div", "bld"); c.append(el("div", "bld-h", `<h3>${esc(b)}</h3><small>${esc(skill)}</small>`));
-  const cs = el("div", "chips"); list.forEach(([n]) => cs.append(chip(n))); c.append(cs); cg.append(c); });
-
-const cm = document.getElementById("col-make");
-cm.append(el("div", "col-head", `<h3>Make</h3><small>workshops</small>`));
-MAKE.forEach(([b, skill, list]) => { const c = el("div", "bld"); c.append(el("div", "bld-h", `<h3>${esc(b)}</h3><small>${esc(skill)}</small>`));
-  const cs = el("div", "chips"); list.forEach(([n]) => cs.append(chip(n))); c.append(cs); cm.append(c); });
-
-const cc = document.getElementById("col-consume");
-cc.append(el("div", "col-head", `<h3>Consume</h3><small>weekly upkeep</small>`));
-const rows = []; // {el, goods:Set}
-const trow = (label, items) => {
-  const r = el("div", "trow"); r.append(el("span", "tn", label)); const cs = el("div", "chips"); const set = new Set();
-  items.forEach(([lbl, gs]) => { if (!gs.length) cs.append(el("span", "tag", esc(lbl))); gs.forEach(g => { const c = chip(g); if (lbl.toLowerCase() !== g) c.title = lbl; cs.append(c); set.add(g); }); });
-  r.append(cs); rows.push({el: r, goods: set}); return r;
-};
-cc.append(el("div", "sub", "Morale · six needs"));
-const ng = el("div", "need-grid");
-for (const [need, tiers] of Object.entries(NEEDS)) { const c = el("div", "bld"); c.append(el("div", "bld-h", `<h3>${need}</h3><small>T5 postgame</small>`));
-  for (const [t, items] of Object.entries(tiers)) c.append(trow("T" + t, items)); ng.append(c); }
-cc.append(ng);
-cc.append(el("div", "sub", "Terror · three thrall needs (draft, D-1063)"));
-const tg = el("div", "pres-grid");
-for (const [d, tiers] of Object.entries(TERROR)) { const c = el("div", "bld"); c.append(el("div", "bld-h", `<h3>${d}</h3><small>${DREAD_BUILDING[d]}</small>`));
-  for (const [t, items] of Object.entries(tiers)) c.append(trow("T" + t, items)); tg.append(c); }
-cc.append(tg);
-cc.append(el("div", "sub", "Prestige · toggles"));
-const pg = el("div", "pres-grid");
-for (const [b, tiers] of Object.entries(PRESTIGE)) { const c = el("div", "bld"); c.append(el("div", "bld-h", `<h3>${b}</h3><small>T1 has no toggle</small>`));
-  for (const [t, [label, g]] of Object.entries(tiers)) c.append(trow("T" + t, [[label, [g]]])); pg.append(c); }
-cc.append(pg);
-
-// table
-const tbody = document.getElementById("tbody");
-const userText = u => u.kind === "Morale" ? `${u.owner} T${u.tier} · ${u.label}` : u.kind === "Terror" ? `${u.owner} T${u.tier} · ${u.label}` : `${u.owner} T${u.tier} · ${u.label}`;
-const recText = x => x.recipes.length ? x.recipes.map(r => r.join(" + ")).join(" <span class=muted>or</span> ") : (x.raw ? "<span class=muted>gathered</span>" : "<span class=note>open</span>");
-const order = [...GATHER.map(g => g[0]), ...MAKE.map(m => m[0])];
-let filter = "all", q = "";
-function renderTable() {
-  tbody.innerHTML = "";
-  for (const b of order) {
-    const list = [...goods.values()].filter(x => x.makers.includes(b)).filter(x =>
-      filter === "all" || (filter === "raw" && x.raw) || (filter === "made" && !x.raw) || (filter === "flag" && x.flag)).filter(x => {
-      if (!q) return true; const hay = [x.name, x.makers.join(" "), x.note, ...x.users.map(userText), ...x.feeds, ...x.recipes.flat()].join(" ").toLowerCase(); return hay.includes(q); });
-    if (!list.length) continue;
-    const gr = el("tr", "group-row"); gr.append(el("td", "", esc(b))); gr.firstChild.colSpan = 6; tbody.append(gr);
-    list.forEach(x => {
-      const tr = el("tr"); tr.dataset.g = x.name; tr.tabIndex = 0;
-      tr.innerHTML = `<td class="name">${esc(x.name)}</td><td class="tier">${tierLabel(x.name)}</td><td>${esc(x.makers.join(" or "))}</td>` +
-        `<td>${recText(x)}${x.note ? `<div class="${x.flag ? "note" : "muted"}">${esc(x.note)}</div>` : ""}</td>` +
-        `<td>${x.feeds.map(esc).join(", ") || "<span class=muted>—</span>"}</td>` +
-        `<td>${x.users.map(u => esc(userText(u))).join("<br>") || "<span class=muted>only as an input</span>"}</td>`;
-      tbody.append(tr);
-    });
-  }
-  mark();
-}
-document.getElementById("seg").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return;
-  filter = b.dataset.f; document.querySelectorAll("#seg button").forEach(x => x.setAttribute("aria-pressed", x === b)); renderTable(); });
-document.getElementById("q").addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); renderTable(); });
-
-// selection
-let sel = "linen";
-const insp = document.getElementById("inspector");
-function mark() {
-  const up = upstream(sel), down = downstream(sel), x = goods.get(sel);
-  const direct = new Set(x.recipes.flat()), feeds = new Set(x.feeds);
-  document.querySelectorAll(".chip").forEach(c => { const g = c.dataset.g; c.classList.remove("sel", "in", "up", "out", "down");
-    if (g === sel) c.classList.add("sel"); else if (direct.has(g)) c.classList.add("in"); else if (up.has(g)) c.classList.add("up");
-    else if (feeds.has(g)) c.classList.add("out"); else if (down.has(g)) c.classList.add("down"); });
-  rows.forEach(r => { r.el.classList.toggle("uses", r.goods.has(sel)); r.el.classList.toggle("uses2", !r.goods.has(sel) && [...r.goods].some(g => down.has(g))); });
-  tbody.querySelectorAll("tr[data-g]").forEach(tr => tr.classList.toggle("sel", tr.dataset.g === sel));
-}
-function select(n) {
-  sel = n; const x = goods.get(n);
-  const mk = list => list.length ? `<div class="chips">${list.map(g => `<button type="button" class="chip${goods.get(g).flag ? " flag" : ""}" data-g="${esc(g)}">${esc(g)}</button>`).join("")}</div>` : `<span class="muted">—</span>`;
-  insp.innerHTML = `<div class="insp-head"><span class="insp-name">${esc(n)}</span><span class="eyebrow">${tierLabel(n)} · ${esc(x.makers.join(" or "))}${x.raw ? " · gathered" : ""}</span>` +
-    (x.note ? `<span class="${x.flag ? "note" : "muted"}" style="font-size:.8rem">${esc(x.note)}</span>` : "") + `</div>` +
-    `<div class="insp-grid"><div><span class="k">Made from</span>${x.recipes.length ? x.recipes.map(r => mk(r)).join(`<span class="muted" style="font-size:.75rem">or</span>`) : (x.raw ? `<span class="muted">gathered</span>` : `<span class="note">open</span>`)}</div>` +
-    `<div><span class="k">Feeds into</span>${mk(x.feeds)}</div>` +
-    `<div style="grid-column: span 2"><span class="k">Consumed by</span>${x.users.length ? x.users.map(u => `<div>${esc(userText(u))}</div>`).join("") : `<span class="muted">only as an input</span>`}</div></div>` +
-    `<div class="legend"><span><i class="sw sel"></i>selected</span><span><i class="sw in"></i>made from (dashed: further up)</span><span><i class="sw out"></i>feeds into (dashed: further down)</span><span><i class="sw use"></i>upkeep row that consumes it</span><span><span style="color:var(--warn)">•</span> open point</span></div>`;
-  mark();
-}
-document.addEventListener("click", e => { const c = e.target.closest(".chip"); if (c && c.dataset.g) { if (!goods.has(c.dataset.g)) return;
-    select(c.dataset.g); return; }
-  const tr = e.target.closest("tbody tr[data-g]"); if (tr) select(tr.dataset.g); });
-tbody.addEventListener("keydown", e => { if (e.key === "Enter") { const tr = e.target.closest("tr[data-g]"); if (tr) select(tr.dataset.g); } });
 
 function showTab(id) {
   document.querySelectorAll(".tabpane").forEach(p => p.hidden = p.id !== "tab-" + id);
@@ -743,39 +573,10 @@ function showTab(id) {
 document.getElementById("tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) showTab(b.dataset.t); });
 if (location.hash === "#buildings") showTab("buildings"); else if (location.hash === "#goods") showTab("goods"); else if (location.hash === "#chains") showTab("chains");
 
-// open points
-const pts = [];
-const viol = [];
-for (const [b, tiers] of Object.entries(PRESTIGE)) for (const [t, [label, g]] of Object.entries(tiers)) {
-  const nt = GOOD_TIER[g]; if (nt != null && nt > +t) viol.push(`${b} T${t} ${label}: ${g} is T${nt}`); }
-const prestigeOnly = [...goods.values()].filter(x => needTier(x.name) == null && x.users.some(u => u.kind === "Prestige")).map(x => x.name);
-const untiered = [...goods.keys()].filter(g => !GOOD_TIER[g]);
-const lateIn = [...goods.values()].flatMap(x => x.recipes.flatMap(r => r.filter(i => GOOD_TIER[i] > GOOD_TIER[x.name]).map(i => `${x.name} needs ${i} (T${GOOD_TIER[i]})`)));
-pts.push({ok: !untiered.length && !lateIn.length, text: untiered.length ? "Goods without a tier: " + untiered.join(", ") : lateIn.length ? "An input comes later than its good: " + lateIn.join("; ") : "Every good has an approximate tier, and no recipe needs a later-tier input.", goods: untiered});
-pts.push({ok: !viol.length, text: viol.length ? "Tier rule broken: " + viol.join("; ") : "Tier rule holds: every Prestige toggle consumes goods of its own tier or lower.", goods: []});
-pts.push({text: "Prestige-only goods: no need uses them.", goods: prestigeOnly});
-const dutyOf = g => [...new Set(goods.get(g).users.filter(u => u.kind === "Morale").map(u => u.owner))];
-const doubles = [...goods.keys()].filter(g => dutyOf(g).length > 1);
-pts.push({ok: !doubles.length, text: doubles.length ? "Goods serving two Morale needs (D-0877 wants none): " + doubles.map(g => `${g} (${dutyOf(g).join(", ")})`).join("; ") : "No good serves two Morale needs (D-0877).", goods: doubles});
-const openSlots = Object.entries(NEEDS).flatMap(([n, tiers]) => Object.entries(tiers).flatMap(([t, items]) => items.filter(([l]) => l === "open slot").map(() => `${n} T${t}`)));
-if (openSlots.length) pts.push({text: "Open slots to fill (D-0877 removed their goods): " + openSlots.join(", ") + ".", goods: []});
-const tierBreak = [...Object.entries(NEEDS), ...Object.entries(TERROR)].flatMap(([n, tiers]) => Object.entries(tiers).flatMap(([t, items]) => items.flatMap(([l, gs]) => gs.filter(g => GOOD_TIER[g] > +t).map(g => `${n} T${t} ${l}: ${g} is T${GOOD_TIER[g]}`))));
-pts.push({ok: !tierBreak.length, text: tierBreak.length ? "A need or dread row uses a later-tier good: " + tierBreak.join("; ") : "Every need and dread row uses goods of its own tier or lower.", goods: []});
-const single = [...goods.values()].filter(x => x.raw && !x.users.length && x.feeds.length === 1 && goods.get(x.feeds[0]).recipes.length > 1).map(x => x.name);
-if (single.length) pts.push({text: "Gathered goods that only serve as an alternative recipe for one good. Keep them or cut them?", goods: single});
-pts.push({text: "Tier 5 (postgame) luxury goods are to be designed for every need and building.", goods: []});
-pts.push({text: "To do with the goods reshuffle (many more T1 goods, to support scenarios): redo each faction's favoured goods, which are temporary until then (D-1103 point 411). The roster's goods: the Factions page, https://claude.ai/artifact/QztaQRoBSBiGsmb7xiwtLk#roster (docs/design/factions.artifact.html).", goods: []});
-if (missing.size) pts.push({text: "Named but not defined: " + [...missing].join(", "), goods: []});
-const op = document.getElementById("open");
-pts.forEach(p => { const d = el("div", "pt" + (p.ok ? " ok" : "")); d.append(el("p", "", esc(p.text)));
-  if (p.goods.length) { const cs = el("div", "chips"); p.goods.forEach(g => cs.append(chip(g))); d.append(cs); } op.append(d); });
-
-renderTable();
-select(sel);
 </script>
 <script>
 // PLAN-START
-// The real game's goods: each good's tier and recipe (Claude's draft, D-1103 point 563).
+// The real game's goods: each good's tier and recipe (D-1103 points 563-596, ruled).
 // [building, skill, [[good, tier, recipes (alternatives; null = gathered), why], ...]]
 const PLAN = [
   ["Farm", "Nature", [
@@ -858,30 +659,21 @@ const PLAN = [
 // PLAN-END
 // ---------- the tiers-and-recipes view (point 563) ----------
 (() => {
-  const OLD = {"ore": "iron ore", "moonshine": "spirits", "buckles": "belts and clasps"};
-  const old = n => OLD[n] || n;
   const T = {}, B = {}, R = {}, WHY = {}, FEEDS = {};
   PLAN.forEach(([b, , list]) => list.forEach(([g, t, recs, why]) => { T[g] = t; B[g] = b; R[g] = recs; WHY[g] = why; FEEDS[g] = []; }));
   for (const g in R) (R[g] || []).flat().forEach(i => { if (FEEDS[i] && !FEEDS[i].includes(g)) FEEDS[i].push(g); });
-  const key = recs => (recs || []).map(r => r.map(i => i).sort().join("+")).sort().join("|");
-  const oldKey = g => { const x = goods.get(old(g)); if (!x) return null; return x.raw && !x.recipes.length ? "" : key(x.recipes.map(r => r.map(i => Object.keys(OLD).find(k => OLD[k] === i) || i))); };
-  const wasT = g => GOOD_TIER[old(g)] || null;
-  const isNew = g => !goods.has(old(g));
-  const recChg = g => { if (isNew(g)) return true; const o = oldKey(g); return o !== null && o !== key(R[g]); };
-  const tierChg = g => !isNew(g) && wasT(g) !== T[g];
   const recHtml = g => R[g] ? R[g].map(r => r.map(i => `${esc(i)}<span class="ti">T${T[i]}</span>`).join(" + ")).join(" <span class=muted>or</span> ") : "<span class=muted>gathered</span>";
   const per = [1, 2, 3, 4].map(t => Object.values(T).filter(x => x === t).length);
   document.getElementById("plan-stats").innerHTML = `<span><b>${Object.keys(T).length}</b> goods</span>` + per.map((n, i) => `<span><b>${n}</b> at T${i + 1}</span>`).join("") +
-    `<span><b>${Object.keys(T).filter(g => isNew(g) || tierChg(g) || recChg(g)).length}</b> changed from v5</span>`;
+    `<span><b>${PLAN.length}</b> production buildings</span>`;
   const pchip = g => `<button type="button" class="chip" data-p="${esc(g)}">${esc(g)}</button>`;
   const grid = document.getElementById("plan-grid");
   grid.innerHTML = PLAN.map(([b, skill, list]) => `<tr><td class="name">${esc(b)} <span class="k2">· ${esc(skill)}</span></td>` +
     [1, 2, 3, 4].map(t => `<td><div class="chips">${list.filter(x => x[1] === t).map(x => pchip(x[0])).join("")}</div></td>`).join("") + `</tr>`).join("");
   const rows = document.getElementById("plan-rows");
   rows.innerHTML = PLAN.map(([b, skill, list]) => `<tr class="group-row"><td colspan="4">${esc(b)} · ${esc(skill)}</td></tr>` +
-    [...list].sort((x, y) => x[1] - y[1]).map(([g, t]) => `<tr data-p="${esc(g)}"><td class="name">${esc(g)}${isNew(g) ? ` <span class="chg">new</span>` : ""}</td>` +
-      `<td class="tier"><span class="${tierChg(g) ? "chg" : ""}">T${t}</span>${tierChg(g) && wasT(g) ? `<span class="was">was T${wasT(g)}</span>` : ""}</td>` +
-      `<td><span class="${recChg(g) && !isNew(g) ? "chg" : ""}">${recHtml(g)}</span></td><td class="muted">${esc(WHY[g] || "")}</td></tr>`).join("")).join("");
+    [...list].sort((x, y) => x[1] - y[1]).map(([g, t]) => `<tr data-p="${esc(g)}"><td class="name">${esc(g)}</td><td class="tier">T${t}</td>` +
+      `<td>${recHtml(g)}</td><td class="muted">${esc(WHY[g] || "")}</td></tr>`).join("")).join("");
   const detail = document.getElementById("plan-detail");
   detail.innerHTML = `<p class="muted">Click a good.</p>`;
   const pick = g => {
@@ -889,13 +681,13 @@ const PLAN = [
     document.querySelectorAll("#plan .chip[data-p]").forEach(c => { const n = c.dataset.p; c.classList.remove("sel", "in", "out");
       if (n === g) c.classList.add("sel"); else if (ins.has(n)) c.classList.add("in"); else if (outs.has(n)) c.classList.add("out"); });
     rows.querySelectorAll("tr[data-p]").forEach(tr => tr.classList.toggle("psel", tr.dataset.p === g));
-    detail.innerHTML = `<p><b>${esc(g)}</b> · T${T[g]} · ${esc(B[g])}${tierChg(g) && wasT(g) ? ` <span class="muted">(was T${wasT(g)})</span>` : ""} — ${recHtml(g)}. <span class="muted">${esc(WHY[g] || "")}.</span> ` +
+    detail.innerHTML = `<p><b>${esc(g)}</b> · T${T[g]} · ${esc(B[g])} — ${recHtml(g)}. <span class="muted">${esc(WHY[g] || "")}.</span> ` +
       `<span class="k2">Feeds:</span> ${FEEDS[g].length ? FEEDS[g].map(esc).join(", ") : "<span class=muted>nothing; it is used directly</span>"}</p>`;
   };
   document.getElementById("plan").addEventListener("click", e => { const c = e.target.closest(".chip[data-p]"); if (c) pick(c.dataset.p); });
 })();
 // DEFAULT-START
-// The default scenario (the mercenary company): each need's goods and every building's toggles (Claude's draft, D-1103 point 590).
+// The default scenario (the mercenary company): each need's goods and every building's toggles (D-1103 points 590-596, ruled).
 // needs: {need: {tier: [[good, label]]}} · luxPool: Luxury's personal picks by tier · toggles: [building, tier, label, good]
 const DEFAULT = {
   needs: {
@@ -973,15 +765,6 @@ const DEFAULT = {
     ["Quest and other", ["War Room", "Inn", "Training Ground", "Training Pit", "Contracts Office", "Embassy"]]];
   const MATERIALS = DEFAULT.materials, OFF = new Set(DEFAULT.notMade || []);
 
-  // v5's goods for the same slot, to mark what changed
-  const newName = n => Object.keys(OLD).find(k => OLD[k] === n) || n;
-  const v5Need = {}; // "Food 2" -> Set
-  [[NEEDS, ""], [TERROR, "Thralls' "]].forEach(([src, pre]) => { for (const [n, tiers] of Object.entries(src)) for (const [t, items] of Object.entries(tiers))
-    v5Need[pre + n + " " + t] = new Set(items.flatMap(([, gs]) => gs.map(newName))); });
-  const v5Tog = {}; // "Zoo 2" -> good
-  BUILDINGS.forEach(([, , cards]) => cards.forEach(([name, , , , , ups]) => (ups || []).filter(u => u[0] === "t").forEach(u => { v5Tog[name + " " + u[2]] = u[3].map(newName).join(", "); })));
-  for (const [b, tiers] of Object.entries(PRESTIGE)) for (const [t, [, g]] of Object.entries(tiers)) v5Tog[b + " " + t] = newName(g);
-
   // every final use in the default company
   const USERS = {}; for (const g in T) USERS[g] = [];
   const use = (g, u) => { if (USERS[g]) USERS[g].push(u); };
@@ -1016,11 +799,9 @@ const DEFAULT = {
 
   const needCard = n => { const tiers = DEFAULT.needs[n];
     return `<div class="bld"><div class="bld-h"><h3>${esc(n)}</h3><small>${esc(NEED_BLD[n] || "")}</small></div>` +
-      Object.entries(tiers).map(([t, items]) => { const was = v5Need[n + " " + t];
+      Object.entries(tiers).map(([t, items]) => {
         let html = items.map(([g, label]) => lchip(g, label)).join("");
         if (n === "Quarters" && DEFAULT.luxPool[t]) html += `<span class="lbl">+ 2 of:</span>` + DEFAULT.luxPool[t].map(g => `<button type="button" class="chip pool" data-c="${esc(g)}">${esc(g)}</button>`).join("");
-        const gone = was ? [...was].filter(g => !items.some(([x]) => x === g)) : [];
-        if (gone.length) html += `<span class="lbl was">v5: ${gone.map(esc).join(", ")}</span>`;
         return trow("T" + t, html, new Set(items.map(([g]) => g).concat(n === "Quarters" ? DEFAULT.luxPool[t] || [] : [])));
       }).join("") + `</div>`; };
   const merc = Object.keys(DEFAULT.needs).filter(n => !n.startsWith("Thralls"));
@@ -1032,8 +813,7 @@ const DEFAULT = {
     cons += `<div class="sub">Toggles · ${esc(grp)}</div><div class="pres-grid">` + names.map(b => {
       const ts = DEFAULT.toggles.filter(x => x[0] === b);
       return `<div class="bld"><div class="bld-h"><h3>${esc(b)}</h3><small>${b === "Laboratory" ? "opens at T3" : "one a tier"}</small></div>` +
-        ts.map(([, t, label, g]) => { const was = v5Tog[b + " " + t]; const chg = was !== g;
-          return trow("T" + t, `<span class="tag${chg ? " chgtag" : ""}">${esc(label)}</span>${chip(g)}${chg && was ? `<span class="lbl was">v5: ${esc(was)}</span>` : ""}`, new Set([g])); }).join("") + `</div>`;
+        ts.map(([, t, label, g]) => trow("T" + t, `<span class="tag">${esc(label)}</span>${chip(g)}`, new Set([g]))).join("") + `</div>`;
     }).join("") + `</div>`;
   }
   cons += `<div class="sub">Building materials</div><div class="bld"><div class="bld-h"><h3>Construction</h3><small>a building draws its tier's and lower</small></div>` +
@@ -1258,6 +1038,7 @@ const BLD = [
   ];
   html += `<h2>Building checks</h2><div class="open">${checks.map(p => `<div class="pt${p.ok ? " ok" : ""}"><p>${esc(p.text)}</p></div>`).join("")}</div>`;
   pane.innerHTML = html;
+  document.getElementById("stats").innerHTML = `<span><b>${Object.keys(T).length}</b> goods</span><span><b>${Object.keys(T).length - Object.values(MADE).flat().filter(x => x[2]).length}</b> gathered</span><span><b>${PLAN.length}</b> production buildings</span><span><b>${all.length}</b> buildings</span><span><b>${DEFAULT.toggles.length}</b> toggles</span>`;
   pane.addEventListener("click", e => { const c = e.target.closest(".chip[data-c]"); if (c && window.chainSelect) window.chainSelect(c.dataset.c); });
 })();
 </script>
