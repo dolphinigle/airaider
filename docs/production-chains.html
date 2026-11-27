@@ -170,6 +170,7 @@ td .chips + .chips { margin-top: 4px; }
 .ptable { min-width: 760px; }
 .ptable td { cursor: default; }
 .ptable tbody tr:hover td { background: none; }
+.ti { font: 500 .66rem var(--f-mono); color: var(--muted); margin-left: 3px; vertical-align: 1px; }
 .ptable td.tier .was { color: var(--muted); font-size: .75rem; margin-left: 4px; }
 .ptable tr.psel td { background: var(--accent-soft); }
 .pdetail { background: var(--panel); border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 4px; padding: 10px 14px; min-height: 2.6em; }
@@ -861,7 +862,7 @@ const PLAN = [
   const isNew = g => !goods.has(old(g));
   const recChg = g => { if (isNew(g)) return true; const o = oldKey(g); return o !== null && o !== key(R[g]); };
   const tierChg = g => !isNew(g) && wasT(g) !== T[g];
-  const recHtml = g => R[g] ? R[g].map(r => r.map(esc).join(" + ")).join(" <span class=muted>or</span> ") : "<span class=muted>gathered</span>";
+  const recHtml = g => R[g] ? R[g].map(r => r.map(i => `${esc(i)}<span class="ti">T${T[i]}</span>`).join(" + ")).join(" <span class=muted>or</span> ") : "<span class=muted>gathered</span>";
   const per = [1, 2, 3, 4].map(t => Object.values(T).filter(x => x === t).length);
   document.getElementById("plan-stats").innerHTML = `<span><b>${Object.keys(T).length}</b> goods</span>` + per.map((n, i) => `<span><b>${n}</b> at T${i + 1}</span>`).join("") +
     `<span><b>${Object.keys(T).filter(g => isNew(g) || tierChg(g) || recChg(g)).length}</b> changed from v5</span>`;
