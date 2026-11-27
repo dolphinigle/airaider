@@ -1107,3 +1107,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 519. **Sweetleaf; furniture from planks; machinery from steel and oil.** On Claude's suggestions (point 518), the designer, verbatim: "sweetleaf is good. furniture should just be planks. machinery should be steel + oil." So the new non-health plant is sweetleaf, a T2 Farm crop. It makes pipeweed (sweetleaf + woodenware, at the Alchemy Lab) and incense (sweetleaf + oil, at the Shrine). Furniture is made from planks alone, machinery from steel + oil.
 
 520. **No cut stone.** The designer, verbatim: "cut stone isnt needed i think". So cut stone is not added.
+
+521. **Opium, from sweetleaf and spirits.** On Claude's three drug names (opium, dreamdust, poppy tar), the designer, verbatim: "Opium is good. can you just use sweetleaf for it but make the recipe harder?" / "for example sweetleaf + spirits". So Entertainment's second drug is opium: sweetleaf + spirits at the Alchemy Lab, a T4 good, with no poppy crop. The goods list for the default company is settled (points 517-521).
