@@ -455,3 +455,9 @@ The designer, verbatim: "add todo later to update the "building materials" to no
 **Status:** for the real game, not designed · **Reported:** 2026-11-28 (D-1103 point 585)
 
 The designer, verbatim: "pls add todo to change market: no longer has purchasing limit, can buy as many as you want and no goods restriction: each upgrade unlocks more goods to buy, now that markets can only be used to purchase goods". So: the Market only buys goods now; it has no purchase limit (buy as many as you want), and instead of a goods restriction, each Market upgrade unlocks more goods to buy.
+
+## FT-050 — Mercs recall their memories in bubbles and events
+
+**Status:** after v5 (D-1103 point 609) · **Reported:** 2026-11-28
+
+The designer, verbatim: "merc dont recall memories: future todo, not in v5." D-1121 built memories and the chronicle; its page's "later" items, a merc recalling a memory in a speech bubble or an event, wait for after v5.

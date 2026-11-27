@@ -3,7 +3,8 @@
 // after it small frequent rungs (D-1103 point 333: a fixed table of consumables and gold, P.prestige.ladder.rewards; was drawn by rarity, D-0976) and, every few rungs, a big prize at a known milestone: a relic, a captive, a recruit,
 // at 3★ and rising (D-0426: "the big prizes (a 3-star+ ticket, a relic) land at known milestones; quests give the small frequent
 // rewards"). D-1027: the first relic prize is a relic, the later ones a Material; D-1028: the first two unit tickets are recruits.
-// Held is never accumulated and a rung is paid once (the claimed count only grows), so a fall in held takes nothing back. The rungs
+// Held is never accumulated and a rung is paid once (the claimed count only grows), so a fall in held takes no prize back; the manpower
+// a rung adds lasts only while held still reaches it (D-1076: no rushing high to bank the limit). The rungs
 // (the Prestige each needs, the manpower it adds) are a table the balancer fills: P.prestige.ladder.rungs; the cycle is prestige.md's.
 
 import { P } from '../params';
@@ -114,6 +115,18 @@ export function rungsPaid(s: GameState): number {
   const p = s.base.prestige;
   if (p.rungs == null) { let k = 0; while (rungAt(k) <= p.held && k < RUNG_GUARD()) k++; return k; }
   return p.rungs;
+}
+
+/** D-1076 (designer: "if prestige fell under the threshold for manpower, then manpower should decrease accordingly. otherwise player
+ *  can just "rush high" then return down. the prizes can stay though."): the rungs whose manpower counts now: paid and still reached
+ *  by the Prestige held. */
+export function rungsHeld(s: GameState): number {
+  // D-1103 point 609 (option 1, Claude's pick: "should be yes"): the held read is the company's capacity with everyone home (the recount's
+  // `homeHeld`), so a Librarian away on a quest does not cut the limit for the week; a Prestige building unstaffed or dimmed does
+  const held = Math.max(s.base.prestige.held, s.base.prestige.homeHeld ?? 0), paid = rungsPaid(s);
+  let k = 0;
+  while (k < paid && rungAt(k) <= held) k++;
+  return k;
 }
 
 /** D-0629: the company's standing at `rungs` rungs paid: its name, its place (0 the lowest) and how high it is in words (no digits:

@@ -10,7 +10,7 @@
 
 import { P } from '../params';
 import type { GameState, Merc } from '../types';
-import { manpowerAt, rungAt, rungManpower, rungsPaid } from './ladder';
+import { manpowerAt, rungAt, rungManpower, rungsHeld, rungsPaid } from './ladder';
 import { buildingWp, figText, staffOf, wpCtx } from './wp';
 import { awayIds } from '../contracts/read';
 import { housingFull } from './actions';
@@ -22,8 +22,8 @@ const EPS = 1e-9;
 export const mpText = (x: number): string => String(Math.round(x * 100) / 100);
 /** What one more merc or thrall takes of the overall limit. */
 export const manpowerTake = (kind: ManKind): number => (kind === 'merc' ? 1 : P.base.thrallHousing);
-/** The overall limit at `rungs` rungs paid (default: the game's now). */
-export const manpowerLimit = (s: GameState, rungs = rungsPaid(s)): number => manpowerAt(rungs);
+/** The overall limit with `rungs` rungs counted (default: the game's now, D-1076: the paid rungs the Prestige held still reaches). */
+export const manpowerLimit = (s: GameState, rungs = rungsHeld(s)): number => manpowerAt(rungs);
 /** Manpower used: mercs + thrallHousing x thralls (captives in the pens take none). */
 export const manpowerUsed = (s: GameState): number => s.roster.mercs.length + P.base.thrallHousing * s.roster.thralls.length;
 /** Does one more merc (thrall) fit under the overall limit? (Nothing is blocked by it, D-0839: the warning and the auto-player read this.) */
@@ -49,10 +49,10 @@ export function syncOver(s: GameState): void {
 /** The first rung not yet paid whose payment brings `need` manpower within the limit (no need: the next rung): its Prestige level,
  *  the limit after it, and how many rungs away it is. `kind`: one more merc (thrall) on top of what is used now. */
 export function manpowerRung(s: GameState, kind?: ManKind, need = kind ? manpowerUsed(s) + manpowerTake(kind) : -Infinity): { at: number; limit: number; rungs: number } {
-  const paid = rungsPaid(s);
-  let k = paid;
-  while (manpowerLimit(s, k + 1) + EPS < need && k < paid + 400) k++;
-  return { at: rungAt(k), limit: manpowerLimit(s, k + 1), rungs: k + 1 - paid };
+  const held = rungsHeld(s); // D-1076: a rung fallen under counts again once held reaches it
+  let k = held;
+  while (manpowerLimit(s, k + 1) + EPS < need && k < held + 400) k++;
+  return { at: rungAt(k), limit: manpowerLimit(s, k + 1), rungs: k + 1 - held };
 }
 /** The next rung not yet paid that adds manpower to the limit (most rungs add none): its place on the ladder, its Prestige level, how
  *  far held is from it, what it adds, the limit after it and how many rungs away it is; null when no rung left adds any. */

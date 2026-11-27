@@ -8,7 +8,7 @@ import { choices, estimateQuest, newGame, P, step, moraleSources, weekPlan } fro
 import { JOBS } from '../src/engine/data';
 import {
   applyBaseCommand, canWork, workerWp, claimRungs, consumeNeeds, houseUnit, joinBlock, levelsLost, levelsLostAt, limitLines, makeBuilding, manpowerFits, manpowerLimit, manpowerUsed,
-  manpowerView, manpowerWarn, nextRung, nodeCost, nodeState, overLine, overWarning, pastCapText, rungAt, runHomeWork, syncOver, treeOf,
+  manpowerView, manpowerWarn, nextRung, nodeCost, nodeState, overLine, overWarning, pastCapText, rungAt, rungManpower, runHomeWork, syncOver, treeOf,
 } from '../src/engine/base';
 import { YARD, effLevel, newMerc, skillXpNeed, supportLevel, trainedLevel, workingLevel, xpBar } from '../src/engine/roster';
 import { WARD_NODE } from '../src/engine/base';
@@ -45,6 +45,26 @@ function strong(m: Merc): Merc {
   for (const k of Object.values(m.skills)) if (k) k.level = 12;
   return m;
 }
+
+describe('D-1076: the limit follows the Prestige held, the prizes stay', () => {
+  it('a rung paid raises the limit; held falling under it takes its manpower back (not its prize); climbing again restores it', () => {
+    const s = game(), base = manpowerLimit(s);
+    let k = 0, add = 0;
+    while (add <= 0 && k < 40) { add = rungManpower(k); k++; } // the first rung that adds manpower
+    const top = k - 1;
+    s.base.prestige.held = rungAt(top);
+    claimRungs(s, []);
+    const paid = s.base.prestige.rungs!, up = manpowerLimit(s);
+    expect(up).toBeGreaterThan(base);
+    s.base.prestige.held = rungAt(top) - 1;
+    expect(manpowerLimit(s)).toBeCloseTo(up - rungManpower(top));
+    expect(s.base.prestige.rungs).toBe(paid); // the prizes stay paid
+    claimRungs(s, []);
+    expect(s.base.prestige.rungs).toBe(paid); // nothing is paid twice
+    s.base.prestige.held = rungAt(top);
+    expect(manpowerLimit(s)).toBeCloseTo(up);
+  });
+});
 
 describe('D-0815: the overall manpower limit follows the Prestige ladder', () => {
   it.skip('8 at no rung, +0.4 a rung paid (D-0847); the ladder says it and a rung paid reports the new limit', () => {

@@ -289,6 +289,8 @@ describe('D-1123 a seeded game: the week step', () => {
     // D-1132 (the Morale thresholds less one everyday moodlet's leeway): mercs reach Lv 3 a week sooner (Morale 4), so the auto-player's
     // company and its squads differ from week 9: Sigrid Vik joins the ties (friends at week 18, good friends at 25), the hatchet is buried at
     // week 25, and week 30's notice is Pell Fallow's rivalry with Quin Crane
+    // D-1076 (the manpower limit follows the Prestige held with everyone home): the company's hires differ, so Lian Zhao and Quin Crane
+    // become friends at week 23 and the late notices move
     expect(ties).toEqual([
       '5 Pell Fallow and Lian Zhao became friends (a good time at the base).',
       '6 Pell Fallow and Gale Vale became friends (a good time at the base).',
@@ -296,16 +298,14 @@ describe('D-1123 a seeded game: the week step', () => {
       '12 Gale Vale and Quin Crane became friends (a good time at the base).',
       '18 Lian Zhao and Sigrid Vik became friends (a good time at the base).',
       '20 Pell Fallow and Lian Zhao drifted apart.',
+      '23 Lian Zhao and Quin Crane became friends (a good time at the base).',
       '25 Lian Zhao and Gale Vale buried the hatchet.',
-      '25 Lian Zhao and Sigrid Vik became good friends (a good time at the base).',
-      '30 Pell Fallow and Quin Crane became rivals (a bad time on the quest "Escort through the holy grotto").',
     ]);
-    expect(s.report!.company).toEqual(['★★ Pell Fallow and Quin Crane became rivals (a bad time on the quest "Escort through the holy grotto").']); // week 30's notice
+    expect(s.report!.company).toBeUndefined(); // D-1076: no tie notice in week 30 now
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      'friend of Gale Vale · 26 · 6 · good at the base (week 30)',
-      'rival of Quin Crane · -22 · 0 · bad on the quest "Escort through the holy grotto" (week 30)',
-      'on good terms with Lian Zhao · 5 · -4 · good at the base (week 30)',
-      'on bad terms with Sigrid Vik · -5 · -1 · bad on the quest "Raid the underground sea" (week 24)',
+      'friend of Gale Vale · 35 · 6 · good at the base (week 30)',
+      'on bad terms with Lian Zhao · -11 · -4 · bad at the base (week 30)',
+      'on bad terms with Sigrid Vik · -9 · -1 · good at the base (week 29)',
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

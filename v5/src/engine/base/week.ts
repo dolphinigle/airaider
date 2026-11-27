@@ -278,6 +278,8 @@ export function recountPrestige(s: GameState, ev: GameEvent[]): void {
   s.base.prestige.sources = Object.fromEntries(Object.entries(src).map(([k, v]) => [k, round1(v)]));
   const before = s.base.prestige.held;
   s.base.prestige.held = Math.floor(Object.values(src).reduce((a, b) => a + b, 0) + EPS);
+  // D-1076, D-1103 point 609: the capacity with everyone home, which the manpower limit follows (a quest week does not cut it)
+  s.base.prestige.homeHeld = Math.max(s.base.prestige.held, Math.floor(Object.values(prestigeSources(s, projectedPrestigeWp(s, []))).reduce((a, b) => a + b, 0) + EPS));
   claimRungs(s, ev); // D-0367: the Prestige ladder pays every rung held now reaches
   applyEff(s);
   const inUse = prestigeInUse(s);

@@ -74,6 +74,7 @@ export interface PrestigeDetail { id: string; name: string; amount: number }
 
 export interface PrestigeState {
   held: number;            // the level the base holds, recomputed at End week (D-0292, D-0300); buys check free = held − in use
+  homeHeld?: number;       // D-1076, D-1103 point 609: the held the staff would hold with everyone home (the recount's projection); the manpower limit reads it
   entries: PrestigeEntry[];
   sourceDetails?: Record<string, PrestigeDetail[]>; // D-0354: itemized snapshot from the same recount; optional on old saves
   sources: Record<string, number>; // last count by source ('relics', 'Library' …; D-0606: no 'upgrades'), for the bar's tooltip
