@@ -447,3 +447,9 @@ The designer, verbatim: "add to todo for the real game to make the base view has
 **Status:** for the real game, not designed · **Reported:** 2026-11-27 (D-1103 point 566)
 
 The designer, verbatim: "add todo later to update the "building materials" to not always wood, and to remove the "a or b" option there and just have mandatory ones." So: building and upgrade costs draw on different materials by building and tier, not wood every time (the new tiers: bricks are a T2 material and glassware a T3 one), and a cost never offers a choice between two goods: every material it lists is required.
+
+## FT-049 — The Market: no purchase limit, more goods with each upgrade
+
+**Status:** for the real game, not designed · **Reported:** 2026-11-28 (D-1103 point 585)
+
+The designer, verbatim: "pls add todo to change market: no longer has purchasing limit, can buy as many as you want and no goods restriction: each upgrade unlocks more goods to buy, now that markets can only be used to purchase goods". So: the Market only buys goods now; it has no purchase limit (buy as many as you want), and instead of a goods restriction, each Market upgrade unlocks more goods to buy.

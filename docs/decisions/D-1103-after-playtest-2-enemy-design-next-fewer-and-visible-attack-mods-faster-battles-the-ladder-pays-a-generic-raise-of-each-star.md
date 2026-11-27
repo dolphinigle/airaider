@@ -1296,3 +1296,10 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - games: parchment + wood (cards, dice and boards);
     - fine art: velvet + dye + oil (an oil painting on velvet);
     - the four Laboratory essences: each its own recipe, not potion-based, and reasonably end-game; Claude re-proposes.
+
+585. **Lightning, frost and fire essence; the Market to the todo.** The designer, verbatim: "(btw pls add todo to change market: no longer has purchasing limit, can buy as many as you want and no goods restriction: each upgrade unlocks more goods to buy, now that markets can only be used to purchase goods) - lighting: machinery + glassware. frost: gems + salt + water. fire: bombs + moonshine + jewelry. dark: poison + books + ?" So:
+    - lightning essence: machinery + glassware (a spark engine sealed in glass);
+    - frost essence: gems + salt + water (a frost crystal grown in brine);
+    - fire essence: bombs + moonshine + jewelry (powder and spirit kindled in a set jewel);
+    - dark essence: poison + books + a third input, Claude proposes;
+    - the Market change goes to future-todo as FT-049.
