@@ -81,21 +81,21 @@ A captive gains value by training; a relic does not. A relic carries the value i
 | A request's ask and pay at its row | derived: the key table's row (§53) |
 | +3% a Value star below 5★, a missing want 0, no forging gold, the Hall's Effectiveness on relic pay | Claude's |
 
-## 10. Types and subtypes (D-1103 points 601-604; replaces forge.md rule 2's eight Types)
+## 10. Types and subtypes (D-1103 points 601-605; replaces forge.md rule 2's eight Types)
 
 **One Type per refinement building** (point 602, the designer: "one type per REFINEMENT building not the base ones like mine etc"): forging shapes a Material, so only a workshop's skill forges, and each forges one Type. Its Craftsmanship reads that one skill. Spirit and Magic forge no Type (point 603: "spirit/magic dont need too"); nor do the gatherers' Nature, Animal Handling, Survival, Athletics and Mining. Nine Types, the designer's names (points 603-604):
 
 | Type | Skill (Craftsmanship) | Workshop | Subtypes (flavour) |
 |---|---|---|---|
-| Furniture | Crafting | Workshop | Chair, Bed, Storage, Table, Throne; Claude's: Lighting |
+| Furniture | Crafting | Workshop | Chair, Bed, Storage, Table, Throne, Lighting |
 | Wearable | Tailoring | Tailor | Cloak, Coat, Robe, Hat, Boots, Gloves, Clothes |
 | Metalwork | Smithing | Smithy | Weapon, Armour, Shield, Tool, Restraints, Jewelry |
-| Curio | Alchemy | Alchemy Lab | Elixir, Apparatus; Claude's: Reagents, Specimens, Stones |
-| Medicine | Doctor | Apothecary | Healer's Tools, Tonic, Salve; Claude's: Herbal, Anatomy |
-| Food | Cooking | Kitchen | Spices, Recipes, Cookware; Claude's: Condiments, Delicacies, Tableware |
-| Drink | Roguery | Brewery | Drinkware; Claude's: Vintages, Brewing Gear, Bar Tools |
-| Literature | Lore | Scriptorium | Tome, Scroll, Map, Book, Journal; Claude's: Letters, Charts |
-| Artwork | Artistry | Atelier | Painting, Statue, Tapestry, Valuables; Claude's: Instruments, Ornaments, Carvings |
+| Curio | Alchemy | Alchemy Lab | Elixir, Apparatus, Reagents |
+| Medicine | Doctor | Apothecary | Healer's Tools, Tonic, Salve, Medicinal Textbook |
+| Food | Cooking | Kitchen | Spices, Recipes, Cookware, Tableware, Delicacies |
+| Drink | Roguery | Brewery | Drinkware, Vintages, Brewing Gear |
+| Literature | Lore | Scriptorium | Tome, Scroll, Map, Book, Journal, Letters |
+| Artwork | Artistry | Atelier | Painting, Statue, Tapestry, Valuables, Instruments |
 
 - **No subtype in the rules** (D-0427 stands): a relic has one Type, and the slot fit, the Craftsmanship skill and a relic request read only the Type.
 - **A subtype is flavour, as a merc's combat style** (point 604, the designer: "i want subtype as FLAVOR, like how we have "combat styles" for mercs. when ai is asked to generate the relic, it is also asked to pick a subtype"): the AI writing a relic picks one of its Type's subtypes, which sets its name, text and picture; with the AI off the engine deals one.
