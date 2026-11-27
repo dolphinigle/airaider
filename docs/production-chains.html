@@ -302,8 +302,8 @@ td .chips + .chips { margin-top: 4px; }
     <div class="stats" id="chain-stats"></div>
     <div class="open">
       <div class="pt"><p><b>Where the default leaves the common pool</b> (point 592). Drink T2 takes <b>grog</b> in place of woodenware and sugar, which feed four recipes each. The thralls' Food T4 takes <b>preserved food</b> in place of glassware; their Wellbeing T2 takes <b>cots</b> (furniture) in place of the lye scrub, and T4 a <b>balm for the lash</b> (lotions) in place of herbal tea. <b>Winterwear</b> is not made here: it is for winter scenarios, as sand scrub is for desert ones.</p></div>
-      <div class="pt"><p><b>Luxury's three pools</b> (point 592): 20 goods each, no good in two pools, each at or below its pool's tier. The game's AI picks 2 a tier for each merc from its bio. T2 leans on small pleasures (flowers, sweets, a pipe, a game), T3 on keepsakes and drink (books, figurines, wine, a cloak), T4 on treasures (jewelry, fine art, an exotic pet, an essence for a mage).</p></div>
-      <div class="pt"><p><b>Building materials</b> (point 592): 17 goods, from wood, planks, stone, clay and rope at T1 to machinery, luxury furniture and fine art at T4. A building draws materials of its own tier and lower; the amounts are the paper rebalance's.</p></div>
+      <div class="pt"><p><b>Luxury's three pools</b> (points 592-593): 20 goods each (21 at T4, with all five essences), no good in two pools, each at or below its pool's tier. The game's AI picks 2 a tier for each merc from its bio. T2 leans on small pleasures (flowers, sweets, a pipe, a game), T3 on keepsakes and drink (books, figurines, wine, a cloak), T4 on treasures (jewelry, fine art, an exotic pet, an essence for a mage).</p></div>
+      <div class="pt"><p><b>Building materials</b> (points 592-593): 14 goods, from wood, planks, stone and clay at T1 to machinery and luxury furniture at T4. A building draws materials of its own tier and lower; the amounts are the paper rebalance's.</p></div>
     </div>
   </section>
   <section class="inspector" id="chain-inspector" aria-live="polite"></section>
@@ -953,7 +953,7 @@ const DEFAULT = {
   luxPool: {
     2: ["flowers","fruit","juice","eggs","smokeleaf","games","charms","parchment","rugs","candles","honey","sugar","pipeweed","instruments","art","ink","hats","woodenware","grog","mead"],
     3: ["velvet","books","magic scrolls","figurines","wine","beer","cheese","bread","moonshine","sweet resin","incense","soap","cloak","gloves","buckles","armaments","glassware","potion","holy water","bombs"],
-    4: ["fine art","jewelry","gems","fine clothes","fine boots","mail","fragrance","lotions","liqueur","tea","mulled wine","sweets","roast","feast","opium","beasts","spirit essence","dark essence","fire essence","lightning essence"],
+    4: ["fine art","jewelry","gems","fine clothes","fine boots","mail","fragrance","lotions","liqueur","tea","mulled wine","sweets","roast","feast","opium","beasts","spirit essence","dark essence","fire essence","lightning essence","frost essence"],
   },
   toggles: [
     ["Library",2,"Copying","parchment"], ["Library",3,"Reading Room","books"], ["Library",4,"Arcane Archive","magic scrolls"],
@@ -991,7 +991,7 @@ const DEFAULT = {
     ["Embassy",2,"Sealed Letters","ink"], ["Embassy",3,"Diplomatic Wine","wine"], ["Embassy",4,"Gifts of State","jewelry"],
   ],
   // building materials: [good, the building tier that first draws it]; a building draws its own tier's and lower
-  materials: [["wood",1],["planks",1],["stone",1],["clay",1],["rope",1],["bricks",2],["iron",2],["pottery",2],["furniture",2],["glassware",3],["steel",3],["dye",3],["rugs",3],["velvet",3],["machinery",4],["luxury furniture",4],["fine art",4]],
+  materials: [["wood",1],["planks",1],["stone",1],["clay",1],["bricks",2],["iron",2],["pottery",2],["furniture",2],["glassware",3],["steel",3],["rugs",3],["velvet",3],["machinery",4],["luxury furniture",4]],
   // goods of the common list this scenario never makes
   notMade: ["winterwear"],
 };

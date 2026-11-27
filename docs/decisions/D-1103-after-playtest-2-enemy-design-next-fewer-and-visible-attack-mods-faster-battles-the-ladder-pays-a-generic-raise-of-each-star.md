@@ -1342,3 +1342,8 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - Luxury's pools: 20 goods each, none in two pools, each at or below its pool tier (listed on the Chains tab with tiers);
     - building materials, 17 by the tier that first draws them: T1 wood, planks, stone, clay, rope; T2 bricks, iron, pottery, furniture; T3 glassware, steel, dye, rugs, velvet; T4 machinery, luxury furniture, fine art.
 
+593. **Luxury's T4 pool and the building materials.** The designer, verbatim: "thrall: ok. garden: ok. embassy: ok. luxury T2: i notice you skip some even though you include things, fkor example, missing frost seensce in t4 choices. why? -- construction: remove rope, fine art, dye. the rest are ok." So:
+    - the thralls' balm for the lash (lotions), the Garden's crystal grotto (gems) and the Embassy's letters, wine and gifts are kept;
+    - frost essence was cut only to hold the T4 pool at 20; it joins, so the T4 pool has all five essences (21 goods);
+    - building materials are 14: T1 wood, planks, stone, clay; T2 bricks, iron, pottery, furniture; T3 glassware, steel, rugs, velvet; T4 machinery, luxury furniture.
+
