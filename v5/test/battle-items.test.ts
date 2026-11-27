@@ -340,7 +340,7 @@ describe('D-1097, D-1098: consumable values by level and the rarity scale', () =
     const xp = (star: number) => ({ kind: 'skillXp' as const, form: 'specific' as const, star, skill: 'Nature' as const });
     const k = P.loot.skillXpScale.specific!, er = (L: number) => P.loot.easyReward[L - 1]!; // D-1100 point 29: the form's derived scale (4★ = a nightmare's mean loot part at Lv 19)
     expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([1, 6, 11, 16, 21].map((L, i) => Math.round(er(L) * k * (i === 0 ? P.loot.skillXpOneStar : 1)))); // the 1★ half (D-1100 point 25)
-    expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([38, 480, 1158, 2448, 5054]); // D-1105 (easy at 2 from Lv 12: the easy reward at the 4★ level fell, the scale rose): was 25 / 320 / 773 / 2448 / 5055; E-0383 (D-1100 point 29, Lv 17's lowest nightmare draw): was 45 / 565 / 1365 / 4325 / 8930
+    expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([29, 437, 1019, 2119, 4362]); // D-1139 (the goods paper pass applied the quest keys: the easy and nightmare cards priced at their own levels, E-0410's dropped level offset): was 38 / 480 / 1158 / 2448 / 5054; D-1105 (easy at 2 from Lv 12: the easy reward at the 4★ level fell, the scale rose): was 25 / 320 / 773 / 2448 / 5055; E-0383 (D-1100 point 29, Lv 17's lowest nightmare draw): was 45 / 565 / 1365 / 4325 / 8930
     expect(itemGold(xp(2.5))).toBe(Math.round(k * er(Math.round((6 + 11) / 2))));
     expect([1, 2.5, 5].map(star => itemGold({ kind: 'heal', star }))).toEqual([20, 124, 2627]); // D-1112, D-1113: a potion's value is its star's injury fee
     expect(itemGold({ kind: 'raise', form: 'specific', star: 2.5, skill: 'Nature' })).toBe(273); // Lv 11 (point 25)

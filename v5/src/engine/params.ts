@@ -7,7 +7,7 @@
 export const P = {
   // ------------------------------------------------------------ the opening (loop.md "The opening", D-0309; balance.md "Starting state")
   start: {
-    gold: 110, // balance-numbers.md "opening": the lowest point of T1's gold: two T1 purchases a week's gold part (as written) against the progress, Lv 1-6 (D-1053); was 85
+    gold: 130, // balance-numbers.md "opening": the lowest point of T1's gold: two T1 purchases a week's gold part (as written) against the progress, Lv 1-6 (D-1053); was 110
     // D-0452: one tier-1 ration good per basic need (data RATION_GOOD), a clock that runs down on purpose. Placeholders for the balancer
     // (BT-005, BT-006): a ration is P.morale.basketQ (0.15) a merc a week, so the 3 starters draw 0.45 of each a week: vegetables and
     // water about 4 weeks (they run out first: mercs leave over them), herbs and linen about 7; wood is the 6 WP build wood
@@ -22,7 +22,7 @@ export const P = {
     // rations); wood (the builds) and herbs (the wounded) stay
     // D-1136 PLACEHOLDER (the paper pass re-derives the opening): every T1 cost now pays half its WP in clay (Yard, Halls) or stone (Works),
     // which no starting building makes; each starts at half of wood's row so the first purchases can be paid
-    stock: { vegetables: 5.79, water: 9.31, wood: 10, linen: 0, herbs: 0, clay: 2.06, stone: 0 } as Record<string, number>, // balance-numbers.md "opening": each basic good's and T1 building material's lowest point over T1 on the level ledger or the weekly whole-producer ledger, rounded up (its draw and the purchases' goods part in their lines' T1 materials, less its maker's work, the quest's goods and the stall's from Lv 3; D-1050, D-1053, D-1054, D-1055, D-1139); the weekly ledger through the winter halts on every base's biome (D-1128); wood at least START_WOOD (R26)
+    stock: { vegetables: 7.15, water: 9.42, wood: 10.1, linen: 0, herbs: 0, clay: 3.05, stone: 0 } as Record<string, number>, // balance-numbers.md "opening": each basic good's and T1 building material's lowest point over T1 on the level ledger or the weekly whole-producer ledger, rounded up (its draw and the purchases' goods part in their lines' T1 materials, less its maker's work, the quest's goods and the stall's from Lv 3; D-1050, D-1053, D-1054, D-1055, D-1139); the weekly ledger through the winter halts on every base's biome (D-1128); wood at least START_WOOD (R26)
     starters: 3,             // D-0298: 3 starter mercs
     // D-0464 item 6, D-0466: the player's character (first in the roster) rolls with a Guaranteed 4★ combat skill lean (was a 4★ unit);
     // the other starters are plain recruits (no leans). D-0561 item 3: the lean's class is Melee, Ranged or Magic, never Spirit (D-0556 item 12)

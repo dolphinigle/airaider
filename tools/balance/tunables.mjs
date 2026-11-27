@@ -80,6 +80,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   OPENING_OUT: ['Clothing', 'Medicine'],
   // the walkthrough's makers (its plan, D-1050): the Work Yard (water, wood) stands from the start; each basic need's maker comes with its need building
   WALK_MAKERS: { start: 'Work Yard', Food: 'Farm', Drink: 'Work Yard', Hygiene: 'Work Yard', Medicine: "Hunter's Lodge", Clothing: 'Tailor (+ the Farm\'s flax)' },
+  // D-1139 (Claude's plan): the walkthrough's makers of the T1 building materials. Every Halls and Yard cost pays half its goods part in clay
+  // (D-1136) and nothing the company starts with makes it, so a sensible player buys the Work Yard's clay yield at Lv 1 (from week 2); stone
+  // (the Works line) has no maker in T1's plan: no Works building before the stall, which sells it from Lv 3
+  WALK_MATERIALS: { clay: { maker: 'Work Yard', at: 1 } },
   // D-1100 point 26, the designer: "medium is not doable at those levels anyways isnt it?" / "(1) easy through T1.": the weekly quest is easy
   // through T1 and medium from T2 (Lv 7); medium's odds assume a battle item the T1 walkthrough never buys (no Arsenal). Was 2 (D-1055)
   WALK_MEDIUM: 7,

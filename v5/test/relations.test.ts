@@ -217,7 +217,7 @@ describe('D-1123 the Morale moodlets', () => {
   it('a point is 1% of the Morale the level needs, rounded, at least 1; the page table by level', () => {
     const f = P.morale.forLevel;
     expect([7, 10, 14, 18, 21].map(L => [f[L], ...[2, 5, 10, 15].map(p => pointsMorale(p, L))])).toEqual([
-      [21, 1, 1, 2, 3], [45, 1, 2, 5, 7], [83, 2, 4, 8, 12], [135, 3, 7, 14, 20], [190, 4, 10, 19, 29], // D-1133: the thresholds less the leeway, 1 at every level (balance.md R34)
+      [17, 1, 1, 2, 3], [44, 1, 2, 4, 7], [83, 2, 4, 8, 12], [135, 3, 7, 14, 20], [190, 4, 10, 19, 29], // D-1139: Lv 7 asks 17 (five T1 goods of seven), Lv 10 44 (were 21, 45); D-1133: the thresholds less the leeway, 1 at every level (balance.md R34)
     ]);
     expect([pointsMorale(-2, 3), pointsMorale(-15, 1), pointsMorale(0, 10)]).toEqual([-1, -1, 0]);
   });

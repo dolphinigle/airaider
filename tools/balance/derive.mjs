@@ -684,18 +684,28 @@ function deriveOnce(C) {
   // the materials a T1 week's purchases pay (D-1136): before the stall stands (WALK_MARKET, R25) the walkthrough's own buys, its plan's
   // buildings by name (the Library, each served need's building and maker, the Contracts Office, the Market: Halls and Yard, wood + clay;
   // no Works building, so no stone), each its line's T1 materials; from the stall the tree's T1 purchases' mix (D.matMix), all at the T1 markup
-  const walkBuys = L => ['Library', ...T.WALK_ORDER.slice(0, mo.served[L - 1]).flatMap(n => [C.needBuilding[n], T.WALK_MAKERS[n]]).filter(b => b && b !== T.WALK_MAKERS.start && C.buildings.some(x => x.name === b)), ...(L >= T.WALK_OFFICE ? ['Contracts Office'] : []), ...(L >= T.WALK_MARKET - 1 ? ['Market'] : [])];
+  const startGoods = new Set(C.buildings.find(b => b.name === T.WALK_MAKERS.start)?.baseGoods ?? []), NEED_OF_GOOD = Object.fromEntries(Object.entries(NEED_GOOD).map(([n, g]) => [g, n]));
+  // a maker on the start building that is not its Build good is a yield bought with its need (the Work Yard's water with the Tavern, D-1136)
+  // or as a material's maker (WALK_MATERIALS: the Work Yard's clay at Lv 1); each a purchase on the start building's line
+  const isBld = b => C.buildings.some(x => x.name === b);
+  const walkBuys = L => ['Library', ...T.WALK_ORDER.slice(0, mo.served[L - 1]).flatMap(n => [C.needBuilding[n], T.WALK_MAKERS[n] === T.WALK_MAKERS.start ? (startGoods.has(NEED_GOOD[n]) ? null : T.WALK_MAKERS.start) : T.WALK_MAKERS[n]]),
+    ...Object.values(T.WALK_MATERIALS).filter(m => L >= m.at).map(m => m.maker), ...(L >= T.WALK_OFFICE ? ['Contracts Office'] : []), ...(L >= T.WALK_MARKET - 1 ? ['Market'] : [])].filter(b => b && isBld(b));
   const mixOf = bs => { const m = {}; for (const b of bs) { const ms = matsAt(b, 1); for (const g of ms) m[g] = (m[g] ?? 0) + 1 / ms.length / bs.length; } return m; };
   const mixAt = L => (L < T.WALK_MARKET ? mixOf(walkBuys(L)) : D.matMix[0]);
   D.walkMix = t1 => mixAt(t1);
   const ration = (D.ledgerGoods = [...new Set([...Object.values(NEED_GOOD), ...MATS1])]);
   // a good is made on the walkthrough once its need is served (its maker and its yield bought with the need building, WALK_MAKERS), or as the
-  // start maker's own Build good (the Work Yard's wood from week 1); the materials with no maker (clay, stone) come from the stock and the stall
-  const startGoods = new Set(C.buildings.find(b => b.name === T.WALK_MAKERS.start)?.baseGoods ?? []), NEED_OF_GOOD = Object.fromEntries(Object.entries(NEED_GOOD).map(([n, g]) => [g, n]));
-  const madeOn = (g, i) => startGoods.has(g) || T.WALK_ORDER.slice(0, mo.served[i]).includes(NEED_OF_GOOD[g]);
+  // start maker's own Build good (the Work Yard's wood from week 1), or as a material its maker makes (WALK_MATERIALS: clay from Lv 1); the
+  // materials with no maker (stone) come from the stock and the stall
+  const madeOn = (g, i) => startGoods.has(g) || T.WALK_ORDER.slice(0, mo.served[i]).includes(NEED_OF_GOOD[g]) || i + 1 >= (T.WALK_MATERIALS[g]?.at ?? Infinity);
+  const makerOf = g => (NEED_OF_GOOD[g] ? T.WALK_MAKERS[NEED_OF_GOOD[g]] : T.WALK_MATERIALS[g]?.maker);
   const openScribe = L => Math.max(0, lerp(T.PRESTIGE_STAFF, 2) - row(L).pStaff);
   // the T1 purchase as written (section 9's price row, D-1053): its goods part in wood, its gold part in gold, PURCHASES[0] a week
   const buyGoods = D.treePer[0] * D.cost.row[0][0], buyGold = (D.treePer[0] * D.cost.row[0][1]) / T.WP_TO_GOLD;
+  // before the stall the walkthrough buys its named purchases (walkBuys) when they are more than the tree's rate (D-1139: the water and clay
+  // yields are purchases now, 8 by Lv 2 against the rate's 6): the purchases a week at a level, and its goods and gold parts a week
+  const buysAt = L => { const rate = D.weeks[L - 1] * D.treePer[0], named = walkBuys(L).length - (L > 1 ? walkBuys(L - 1).length : 0); return L < T.WALK_MARKET ? Math.max(rate, named) : rate; };
+  const perWeek = L => buysAt(L) / D.weeks[L - 1], buyGoodsAt = L => perWeek(L) * D.cost.row[0][0], buyGoldAt = L => (perWeek(L) * D.cost.row[0][1]) / T.WP_TO_GOLD;
   const t1 = LEVELS.filter(L => tierOf(L) === 1), mk1 = T.GOODS_MARKUP[0];
   // D-1050, D-1053: the goods by maker. Each basic need's good is made only once its maker stands (the walkthrough's plan, WALK_MAKERS: the
   // Work Yard from the start, each need's maker with its need building in WALK_ORDER). The producers (the Scribe the game opens with off
@@ -711,19 +721,19 @@ function deriveOnce(C) {
     const hands = (r.producers - openScribe(L) + r.squad) * r.p - r.pGoods, need = {}, pull = {}; // the producers and the squad (its 1x part as goods, R1)
     for (const n of drawn) need[NEED_GOOD[n]] = r.m * X1;
     const mix1 = mixAt(L);
-    for (const g of MATS1) need[g] = (need[g] ?? 0) + buyGoods * (mix1[g] ?? 0); // D-1136: the purchases' goods part in its lines' T1 materials (wood, clay, stone), drawn as a purchase is made
+    for (const g of MATS1) need[g] = (need[g] ?? 0) + buyGoodsAt(L) * (mix1[g] ?? 0); // D-1136: the purchases' goods part in its lines' T1 materials (wood, clay, stone), drawn as a purchase is made
     // R80: the pull's goods of each kind (won or banked, R64). The stall (D-1087 point 2: "player buy the missing goods in market"; from
     // WALK_MARKET, R25): the row's stall buys (the purchases' goods part past the pull's goods, keyRow), first the materials no standing maker
     // makes (D-1136: clay and stone; the walkthrough builds no clay yield and no Mine) for their draw past the pull's of them, the rest wood;
     // more where those gaps are larger
     for (const g of ration) pull[g] = r.wq.t1?.[g] ?? 0;
-    const unmade = MATS1.filter(g => !madeOn(g, i) || !standing.has(T.WALK_MAKERS[NEED_OF_GOOD[g]])), gap = g => (r.stall ? Math.max(0, (need[g] ?? 0) - pull[g]) : 0);
+    const unmade = MATS1.filter(g => !madeOn(g, i) || !standing.has(makerOf(g))), gap = g => (r.stall ? Math.max(0, (need[g] ?? 0) - pull[g]) : 0);
     const gaps = sum(unmade.map(gap)), stallWood = Math.max(0, r.stallGoods - gaps);
     for (const g of unmade) pull[g] += gap(g);
     for (const g of MATS1.filter(x => !unmade.includes(x))) pull[g] += stallWood * (mix1[g] ?? 0) / Math.max(1e-9, sum(MATS1.filter(x => !unmade.includes(x)).map(x => mix1[x] ?? 0)));
     const stallBuy = gaps + (MATS1.some(x => !unmade.includes(x)) ? stallWood : 0);
     const looted = Object.fromEntries(ration.map(g => [g, r.wq.t1?.[g] ?? 0])), stallBy = Object.fromEntries(ration.map(g => [g, pull[g] - looted[g]]));
-    const staffed = drawn.filter(n => standing.has(T.WALK_MAKERS[n]) && madeOn(NEED_GOOD[n], i)).map(n => NEED_GOOD[n]);
+    const staffed = [...drawn.filter(n => standing.has(T.WALK_MAKERS[n]) && madeOn(NEED_GOOD[n], i)).map(n => NEED_GOOD[n]), ...MATS1.filter(g => !NEED_OF_GOOD[g] && madeOn(g, i) && standing.has(makerOf(g)))];
     const alloc = (h, from, need) => { const made = {}, net = {}, want = g => Math.max(0, need[g] - from[g]);
       // a good the opening holds none of (OPENING_OUT: herbs, linen, D-1046) is staffed first once its maker stands: it has no stock to draw on
       const first = staffed.filter(g => T.OPENING_OUT.some(n => NEED_GOOD[n] === g)), rest = staffed.filter(g => !first.includes(g));
@@ -736,7 +746,7 @@ function deriveOnce(C) {
     // the gold a week: the quest's surplus gold over its 1x part (the 1x part is the squad's goods above: counted once, R83) and the side
     // incomes, less the purchases' gold part, the row's stall wood at the markup (D-1087 point 2) and the wages (D-1045's opening pays the
     // early rows' wages too). A week's spending comes before its pay (a purchase is made in the week, the quest pays at its end)
-    const spend = buyGold + stallBuy * r.mk + wagesWp(r), goldIn = r.wq.goldPart + r.side - spend;
+    const spend = buyGoldAt(L) + stallBuy * r.mk + wagesWp(r), goldIn = r.wq.goldPart + r.side - spend;
     return { L, w, made: sum(Object.values(madeBy)), hands, quest: sum(Object.values(fromQuest)), need, pull, fromQuest, madeBy, netBy, standing: [...standing], stallBuy, stallBy, unmade,
       spend, goldIn, short: sum(ration.map(g => Math.max(0, -netBy[g]))) }; });
   // D-1054 (E-0376 round 5's final run: the water and wood ran out in week 3 and Morale fell under Lv 2's support): the level ledger
@@ -746,7 +756,7 @@ function deriveOnce(C) {
   // by draw (the squad's members among them, its 1x part as goods); the pull's goods arrive as on the level ledger. Each good's opening is
   // the lowest point of either ledger.
   const tEnd = Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9);
-  const makerGoods = mk => Object.keys(NEED_GOOD).filter(n => T.WALK_MAKERS[n] === mk).map(n => NEED_GOOD[n]);
+  const makerGoods = mk => [...Object.keys(NEED_GOOD).filter(n => T.WALK_MAKERS[n] === mk).map(n => NEED_GOOD[n]), ...Object.entries(T.WALK_MATERIALS).filter(([, m]) => m.maker === mk).map(([g]) => g)];
   // D-1128 (principle 5: D-1126's seed 7 emptied in its first winter; the ledger had no calendar): the engine's calendar (P.calendar,
   // calendar.ts): in a halt week (winter, game weeks 9-11, 21-23, ...) the halt buildings make none of their Food-group goods (haltsGood: the
   // Farm's vegetables; the Hunter's Lodge's herbs and the Farm's flax go on). The forecast names the halt forecastWeeks ahead ("stock Food
@@ -763,7 +773,7 @@ function deriveOnce(C) {
     for (let wk = 0; wk < tEnd; wk++) {
       const L = Math.min(t1.at(-1), LEVELS.filter(x => D.reach[x - 1] <= wk + 1e-9).at(-1)), o = opening[L - 1], r = row(L), n0 = Math.floor(r.producers - openScribe(L) + 1e-9) + r.squad; // whole hands, never more than the row's company (D-1101: the Prestige staff are fractional; a part-Scribe is a Scribe, not a hand)
       const standing = o.standing.filter(mk => mk === T.WALK_MAKERS.start || wk >= 1), drawnG = Object.keys(o.need);
-      const gw = wk + 1, ahead = haltAhead(gw), goodsOf = mk => makerGoods(mk).filter(g => drawnG.includes(g) && madeOn(g, L - 1) && !(isHalt(gw) && halts(mk, g))); // D-1128: a halted good is made by none; D-1136: a good once its yield stands
+      const gw = wk + 1, ahead = haltAhead(gw), goodsOf = mk => makerGoods(mk).filter(g => drawnG.includes(g) && madeOn(g, L - 1) && (wk >= 1 || startGoods.has(g)) && !(isHalt(gw) && halts(mk, g))); // a yield bought in week 1 makes from week 2 // D-1128: a halted good is made by none; D-1136: a good once its yield stands
       const week = (n, from, need) => { const work = {}, net = g => (need[g] ?? 0) - (from[g] ?? 0);
         for (let k = 0; k < n; k++) { // each hand to the standing maker whose drawn goods hold the fewest weeks of net draw (plus the work already sent there; a good the opening holds none of, herbs and linen, first until its week is covered; D-1128: less the coming halt's weeks of a good it stops)
           // the work already sent there at the base's biome (R105: a sensible player sees what a hand makes there)
@@ -876,7 +886,7 @@ function deriveOnce(C) {
   // bought as the Prestige comes (the tier's hold is read at its peak, the jump level, so the early levels of a tier wait; D-1100 point 16)
   const pg = { inUse: 0, wait: 0 }, presStep = (want, held) => { const tot = want + pg.wait, add = Math.min(tot, Math.max(0, held - pg.inUse)); pg.inUse += add; pg.wait = tot - add; return { inUse: pg.inUse, wait: pg.wait }; };
   D.walk = LEVELS.filter(L => tierOf(L) === 1).map(L => {
-    const r = row(L), w = D.weeks[L - 1], scribe = r.pStaff + openScribe(L), buys = w * D.treePer[0];
+    const r = row(L), w = D.weeks[L - 1], scribe = r.pStaff + openScribe(L), buys = buysAt(L);
     const drawMerc = mo.drawn[L - 1], made = opening[L - 1].made, short = opening[L - 1].short;
     const out = { L, week: D.reach[L - 1], weeks: w, m: r.m, squad: r.squad, scribe, producers: r.producers - openScribe(L), served: mo.served[L - 1], out: mo.out[L - 1], outNeeds: mo.outNeeds[L - 1], unmet: T.POINTS_PER_WP * mo.unmetAt[L - 1], buys, boughtBefore: bought,
       made, drawMerc, itemWp: X1, noLinen: T.POINTS_PER_WP * ((mo.served[L - 1] - (mo.outNeeds[L - 1].includes('Clothing') ? 0 : 1)) * X1 * mo.cover[L - 1] - T.UNMET_ITEMS.Clothing * X1), gets: T.POINTS_PER_WP * mo.gets[L - 1], next: mo.forLevel[L + 1], cover: mo.cover[L - 1],
