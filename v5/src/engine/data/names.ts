@@ -290,7 +290,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Forge: {
     icon: '🔨', gold: 'Steadier Hands', role: 'One Forger turns a Material into a relic as the week ends, by the craft the relic Type needs.', build: 'A long bench, a hearth and good light.',
     steps: [s('Workroom', 'Tools of every trade on the walls.'), s('Atelier', 'Apprentices hand over what is needed.'), s('Masterworks', 'Patrons come to watch the work.')],
-    card: 'Relics from Materials · one Forger', items: { "Master's Bench": "Master's Bench", 'Pattern Library': 'Pattern Library', 'Grand Atelier': 'Grand Atelier' },
+    card: 'Relics from Materials · one Forger', items: { "Master's Bench": "Master's Bench", 'Pattern Library': 'Pattern Library', 'Master Forge': 'Master Forge' },
   },
   // D-0968: the Warehouse, no staff: its tiers raise the effectiveness that slows decay; the Combinator at tier 3, Guild Vaults at tier 4
   Warehouse: {
