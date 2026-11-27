@@ -1193,3 +1193,27 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 562. **The Scriptorium's job is the Scribe; the Library's is the Librarian.** On point 561, the designer, verbatim: "it should be scribe. library one should be renamed ot librarian." So: the Scriptorium's Job is the Scribe (Lore), and the Library's Job, the Scribe until now, is renamed the Librarian (Lore). Renamed now in the ledger, names.ts, the UI kit's sample card, the Production Chains page and the Final Game Blueprint; old comments and records keep "Scribe" as history.
 
 563. **Next: tiering and recipes together; lore-friendly; clothes two tiers below fine clothes; a base view todo.** The designer, verbatim: "ok ready for /compact. next: two things done at the same time: TIERING and creating RECIPES for each goods. Key goals: we want to make them lore-friendly so it makes sense. we want things like clothes and fine clothes to have 2 tier differences. BTW before you compact pls add to todo for the real game to make the base view has several options, eg the cute grid like now, and a "zoomable" wher eyou replace each building with the room image and you cutely put the worker sprites inside (for zooming around)". So: after the compaction, each good's tier and its recipe are set together, in one pass: lore-friendly (a recipe and tier that make sense in the world), with a basic good and its fine version two tiers apart (basic clothes and fine clothes, boots and fine boots, art and fine art, iron tools and steel tools and the like). The base view's styles go to future-todo as FT-047.
+
+564. **The tiers and recipes, Claude's draft (awaiting the designer).** The designer, verbatim: "compacted. realign yourself. then go ahead, think and do your best an diterate over your proposed list of goods recipes and its tiers in that artifact, probably just update the goods tab." So: the Production Chains page's Goods tab opens with the draft: a grid of the 16 production buildings by tier, and a table of all 113 goods with tier, recipe and a one-line reason. The v5 chain moves below it into a closed block. The draft lives in its own `PLAN` block; the v5 data blocks that `port-data` reads stay as they are until the build. The rules it meets:
+    - a good's tier is the building tier that opens it;
+    - every production building has a T1 good except the Laboratory (T3);
+    - a recipe's inputs sit at or below its tier (iron's coal recipe opens at T2);
+    - a good sits at or below every pool slot it serves;
+    - fine goods two tiers up (linen → velvet, basic clothes → fine clothes, boots → fine boots, art → fine art, furniture → luxury furniture, iron tools → steel tools); vessels climb woodenware T1 → pottery T2 → glassware T3;
+    - no two goods share a recipe of two or more inputs.
+
+    Counts: 31 goods at T1, 28 at T2, 29 at T3, 25 at T4. A fresh Opus critic found no rule break; its lore fixes are taken:
+    - oil from fish or linseed (flax), not flowers;
+    - moonshine distilled from grog or juice;
+    - bombs as fire pots (pottery, oil, rope);
+    - glassware with lye as the ash flux;
+    - scrolls take ink; opium takes flowers (the poppy);
+    - velvet is wool pile on linen;
+    - art on parchment, fine art as oil paint on linen;
+    - sweets from grain, not bread;
+    - tea from water, not a pot;
+    - jewelry set in steel;
+    - charms from wood;
+    - clay at T1.
+    
+    The choices for the designer's eye: salt T3 (so bread, cheese, jerky, holy water and bath salts are T3), steel T4, gems T4, mead T2 below beer T3, and dye fixed with lye instead of salt.
