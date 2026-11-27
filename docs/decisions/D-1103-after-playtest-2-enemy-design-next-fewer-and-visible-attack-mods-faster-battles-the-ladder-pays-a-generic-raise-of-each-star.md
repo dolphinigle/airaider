@@ -1268,3 +1268,9 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - soup: fish + water, or mushrooms + water;
     - tea: flowers + sugar + honey + milk (a sweet blossom milk tea);
     - opium: sweet resin + glassware + flowers (poppy milk in the resin, smoked from a glass lamp).
+
+578. **Meal takes eggs, not meat; flour is back, T2.** The designer, verbatim: "meal should have a fourth recipe: meat + fish + mushroom. -- actually replace all meat in meal with eggs. - ok i think we want flour, weird using grains for stuffs. pls add it as a T2, then fix the grain recipes to either use grain or flour and tell me which ones and why." So:
+    - meal is any three of vegetables, eggs, fish and mushrooms: four recipes, with eggs in every place meat had;
+    - flour is a new good (114 goods), T2, milled from grain at the Kitchen; it leaves the dropped list;
+    - flour goes where the grain is baked: bread (flour + salt) and sweets (flour + sugar + eggs + fruit);
+    - grain stays where the whole grain is used: gruel (boiled cracked grain, and T1, below flour), beer (malted whole grain), hats (the straw) and the Pasture's fodder.
