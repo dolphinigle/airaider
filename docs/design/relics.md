@@ -81,6 +81,44 @@ A captive gains value by training; a relic does not. A relic carries the value i
 | A request's ask and pay at its row | derived: the key table's row (§53) |
 | +3% a Value star below 5★, a missing want 0, no forging gold, the Hall's Effectiveness on relic pay | Claude's |
 
+## 10. Types and subtypes (D-1103 points 601-604; replaces forge.md rule 2's eight Types)
+
+**One Type per refinement building** (point 602, the designer: "one type per REFINEMENT building not the base ones like mine etc"): forging shapes a Material, so only a workshop's skill forges, and each forges one Type. Its Craftsmanship reads that one skill. Spirit and Magic forge no Type (point 603: "spirit/magic dont need too"); nor do the gatherers' Nature, Animal Handling, Survival, Athletics and Mining. Nine Types, the designer's names (points 603-604):
+
+| Type | Skill (Craftsmanship) | Workshop | Subtypes (flavour) |
+|---|---|---|---|
+| Furniture | Crafting | Workshop | Chair, Bed, Storage, Table, Throne; Claude's: Lighting |
+| Wearable | Tailoring | Tailor | Cloak, Coat, Robe, Hat, Boots, Gloves, Clothes |
+| Metalwork | Smithing | Smithy | Weapon, Armour, Shield, Tool, Restraints, Jewelry |
+| Curio | Alchemy | Alchemy Lab | Elixir, Apparatus; Claude's: Reagents, Specimens, Stones |
+| Medicine | Doctor | Apothecary | Healer's Tools, Tonic, Salve; Claude's: Herbal, Anatomy |
+| Food | Cooking | Kitchen | Spices, Recipes, Cookware; Claude's: Condiments, Delicacies, Tableware |
+| Drink | Roguery | Brewery | Drinkware; Claude's: Vintages, Brewing Gear, Bar Tools |
+| Literature | Lore | Scriptorium | Tome, Scroll, Map, Book, Journal; Claude's: Letters, Charts |
+| Artwork | Artistry | Atelier | Painting, Statue, Tapestry, Valuables; Claude's: Instruments, Ornaments, Carvings |
+
+- **No subtype in the rules** (D-0427 stands): a relic has one Type, and the slot fit, the Craftsmanship skill and a relic request read only the Type.
+- **A subtype is flavour, as a merc's combat style** (point 604, the designer: "i want subtype as FLAVOR, like how we have "combat styles" for mercs. when ai is asked to generate the relic, it is also asked to pick a subtype"): the AI writing a relic picks one of its Type's subtypes, which sets its name, text and picture; with the AI off the engine deals one.
+- Today's eight fold in: Restraint, Tool and Baubles become Metalwork's Restraints, Tool and Jewelry; Equipment splits into Metalwork and Wearable; Decor into Artwork and Wearable; Provision into Food, Drink, Medicine and Curio; Literature stays.
+
+**Which Type a slot asks** (point 603: the designer left it to Claude; Claude's table). Every building with Effectiveness has one relic slot (D-1069); the Market has none.
+
+| Asks | Buildings |
+|---|---|
+| Furniture | Workshop, Guild Hall, Dormitory, Warehouse |
+| Wearable | Tailor, Hunter's Lodge, Work Yard, Laundry, Captive Market |
+| Metalwork | Smithy, Mine, Colosseum, Armory, Prison, Discipline Yard, Training Pit, Forge |
+| Curio | Alchemy Lab, Laboratory, Zoo, Torture Chamber, Arsenal |
+| Medicine | Apothecary, Bathhouse, Infirmary, Captive Yard |
+| Food | Kitchen, Farm, Pasture, Mess Hall, Thrall Mess |
+| Drink | Brewery, Salon, Tavern, Inn, Broker's Hall |
+| Literature | Scriptorium, Library, War Room, Training Ground, Contracts Office |
+| Artwork | Atelier, Shrine, Museum, Garden, Common Room, Embassy |
+
+- A workshop's slot asks its own Type, so its best worker can re-forge the relic it holds.
+- **A merc's room** asks one Type the AI picks to fit the merc (any of the nine; D-0589 as today). **A thrall's cell** asks Metalwork or Wearable (restraints or clothes), dealt.
+- To build (the goods rework's build): `RELIC_TYPES` and `TYPE_SKILLS` (one skill each) in `content.ts`, a relic's subtype field and the AI's pick, the fallback names from the subtypes (`RELIC_NOUN`), the slot table, Material Type leans and relic requests over the nine, the nine slot pictures.
+
 ## Built (2026-11-22)
 
 Where: `v5/src/engine/roster/value.ts` (`valueStar`, `valueRow`, `thingPrice`, `craftOf`, `effStar`, `valueBonus`, `forgedValue`, `outsideValue`), `roster/forge.ts` (`rollMaterial`, `forgePreview`, `forgeWeek`, the re-forge, `prizeRelic`, `marketPrice`), `roster/index.ts` (`slotScore`, `wantStars`, `roomEffect`), `base/rules.ts` and `base/week.ts` (Value's bonus on a building relic and a room's or cell's Morale or Terror), `contracts/broker.ts` (the relic request), `inventory/combine.ts` (the combine's value); `P.relic` (`valueRows`, `pickCut`, `extraQuality`, `valueBonus`), `P.broker.relicMult`; the Forge screen and the requests screen in both UIs; the auto-player (`cli/policy.ts`: `forgeAct`, `relicRequestAct`).
