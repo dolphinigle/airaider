@@ -69,7 +69,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // we do soemthing like: 1.0 WP spent on consumption for merc, dividied by T1 needs shouldnt it be 0.2 per goods?" A tier-1 item (and the
   // ration that stands in for it) draws a merc's WP over the tier-1 basic needs, capped at the T1 peak's item: 0.2 at Lv 1, the peak's
   // size from Lv 5 on. A ration gives no Morale (D-0451).
-  BASIC_NEEDS: 5,
+  // BASIC_NEEDS (5) deleted (D-1139): the basic needs, a ration each, are read from the content (data BASIC_NEEDS)
   // the T1 item's anchor is the T1 middle row (Lv 3): X1 = its Morale goods a merc / the basic needs drawn there (D-1052, D-1053). The
   // designer, verbatim: "you can do the level 3 anchor, i think its fine." and "the idea is 1-6 starts with just food, water, wood. then
   // add herbs. then add linen (the order of herb/linen doesnt matter)"
@@ -87,7 +87,11 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // the walkthrough's plan (Claude's, E-0383, R25: "the Market's stall only once the Market stands"): the Market is bought at Lv 2 (after the
   // Library, the Mess Hall and the Contracts Office), its stall from Lv 3; the Lv 1-2 shortfall is the opening's (R24)
   WALK_MARKET: 3,
-  WALK_ORDER: ['Food', 'Drink', 'Medicine', 'Hygiene', 'Clothing', 'Entertainment'], // Entertainment: the Common Room's room (no draw), T1's sixth option                                            // Food, Drink, Hygiene, Clothing, Medicine: the five rations
+  // D-1139 (D-1103 point 607, the designer: "with 7 we still want to require 5/7 instead for starters"): the T1 walkthrough turns on the
+  // five basic needs' goods, one need building a level from Lv 1 (Food with the Library), so its merc reaches T2 on 5 of the 7 T1 goods;
+  // Entertainment (smokeleaf) and Quarters (hides) are the two it leaves for later (no ration, no unmet penalty; R27: a path a player can
+  // take, not the paper's). Was six with the Common Room's no-good room at Lv 6 (gone with the goods rework, D-1136)
+  WALK_ORDER: ['Food', 'Drink', 'Medicine', 'Hygiene', 'Clothing'],
   UNMET_ITEMS: { Food: 1, Drink: 1, Hygiene: 0.5, Clothing: 0.5 }, // an unmet basic need costs this many tier-1 items' Morale (D-0546 kept its 2 : 1)
   ROOM_RELIC_SHARE: 0.05,                                    // an expected room relic gives this share of the Morale its level needs, at the tier the slots open (as the split's 5% at Lv 11)
 

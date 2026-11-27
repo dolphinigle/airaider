@@ -14,9 +14,10 @@
 // that leaves two or more (E-0383, R64: the engine puts one drop on the boss node, banked only on a win, the others on the nodes before it);
 // t1..: the tier-1 goods by name (the opening's ledger credits each looted good as itself, R80, D-1100 point 11), in goods value
 export const K = { gold: 0, g1: 1, g2: 2, g3: 3, g4: 4, rec: 5, recV: 6, cap: 7, capV: 8, mat: 9, matV: 10, item: 11, itemV: 12, box: 13, boxV: 14, n: 15, mv: 16, boxF: 17, t1: 18 };
-const T1N = 8, NK = 18 + T1N; // up to eight tier-1 goods tracked by name
+// the tier-1 goods tracked by name: every one the model's goods list holds (D-1136: 31 tier-1 goods; was up to eight)
+let T1N = 8, NK = 18 + T1N;
 const zero = () => new Array(NK).fill(0);
-const addTo = (a, b, w) => { for (let i = 0; i < NK; i++) a[i] += w * b[i]; };
+const addTo = (a, b, w) => { for (let i = 0; i < NK; i++) a[i] += w * (b[i] ?? 0); };
 const sum = xs => xs.reduce((a, x) => a + x, 0);
 
 /** engine/loot/table.ts tierOdds, ported: the base odds capped, then increased rarity on the six words, pool-adjacent averaging. */
@@ -53,6 +54,7 @@ export function lootModel(C, o) {
   const ticketValue = star => Math.round(PL.ticketValue.base + PL.ticketValue.perStar * (star - 1));
   const goodsGold = o.goodGold; // [tier] -> sorted gold values of the tier's goods
   const t1Names = o.goodNames?.[1] ?? []; // the tier-1 goods' names, in goodGold[1]'s order (each tracked at K.t1 + its index)
+  T1N = Math.max(8, t1Names.length); NK = 18 + T1N;
   // each row's cells as options with their cost: 'all' (takes the budget left) or a fixed cost; a budget-star item its stars' costs
   const rows = C.loot.rows.map(r => ({ row: r.row, price: r.price, weight: o.weights[r.row] ?? r.weight, unlock: r.unlock,
     cells: Object.fromEntries(Object.entries(r.cells).map(([t, xs]) => [t, xs.map(x => {

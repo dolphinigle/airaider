@@ -46,6 +46,10 @@ export const ARSENAL_E = L => 1 + lerp(T.STEPS, L) + lerp({ 1: 0, 6: 0, ...Objec
 // the engine's quest rules the table models (D-1055; read from params.ts by derive(), absent: none): the card's level offset, the fights
 // (a loss keeps the gold banked so far)
 let QP = null, FIGHTS = null, DEC = null; // DEC: the decay share at a level (E-0380)
+// D-1136 (FT-048): a purchase's goods part is paid in its building's line's materials (every one required, an even split), each bought at
+// the stall at its own good's tier markup (base/tree.ts stallGold); MKMAT is that markup by purchase tier over the tree's purchases, the
+// previous pass's mix (the derivation is iterated to a fixed point; the first pass reads the tier's markup)
+let MKMAT = null;
 // E-0382 step 4: the loot engine's expectation (tools/balance/loot.mjs, the engine's own table): LM the model of this pass (built from the
 // previous pass's goods values and the fitted ticket weights), BT the build tiers that unlock the captive and Material rows
 let LM = null, BT = {}, LGP = 0.8, PREVFIT = null, QG = null; // QG: each difficulty's gold part (D-1099 point 16), the previous pass's fit
@@ -135,7 +139,7 @@ function keyRow(L) {
     // (the surplus column, the stock carried): the gold pays the gold part, S = G / (1 - GOODS_SHARE). Goods past the goods part are no
     // progress (E-0383: goods cannot be sold; a looted good frees producer work, D-1100 point 11, which is the Morale budget's, not a
     // purchase): they are shown, not counted. Progress = S + K, K the things in kind (tickets, items: purchases paid in kind, R51; R47)
-    stall = L >= T.WALK_MARKET, mk = T.GOODS_MARKUP[tier - 1], G = wq.goldPart + side, qGot = wq.goods, qMat = qGot * LGP;
+    stall = L >= T.WALK_MARKET, mk = MKMAT?.[tier - 1] ?? T.GOODS_MARKUP[tier - 1], G = wq.goldPart + side, qGot = wq.goods, qMat = qGot * LGP;
   let S = G / (1 - T.GOODS_SHARE); const K = wq.kind;
   if (stall && T.GOODS_SHARE * S > qGot) S = (G + qGot * mk) / (1 + T.GOODS_SHARE * (mk - 1));
   const progress = S + K, stallGoods = stall ? Math.max(0, T.GOODS_SHARE * S - qGot) : 0, stallOverhead = stallGoods * (mk - 1),
@@ -150,7 +154,7 @@ function keyRow(L) {
   const morale = mGoods + mStaffWp - dM, prestige = pStaffWp + pGoods - dP, company = production;
   const needMult = ((T.PROGRESS_SHARE / (1 + T.SIDE_PEG)) * company + wq.oneX) / (wq.odds * wq.oneX);
   return { L, tier, m, mRaw: lerp(T.MANPOWER, L), base, eff, p, tog, gap: L === 1 ? 0 : p - P(L - 1), squad, mStaff, pStaff, producers, mEff, mStaffWp, pStaffWp, pGoods, prestige, prestigeMade: pStaffWp + pGoods, mGoods, mGoodsRow: mGoods, moraleRow: morale, morale, company, production,
-    goodsOver, share: morale / company, pShare: prestige / company, decay, dM, dP, dShare: decay / company, sShare: 0, surplus: 0, moraleMerc: morale / m, goodsMerc: (mGoods - dM) / m, staffMerc: mStaffWp / m, wq, side, progress, qMat, qGot, stall, stallGoods, stallOverhead, homeBuild, per, price: progress / per, needMult, inKind: K, spendable: S };
+    goodsOver, mk, share: morale / company, pShare: prestige / company, decay, dM, dP, dShare: decay / company, sShare: 0, surplus: 0, moraleMerc: morale / m, goodsMerc: (mGoods - dM) / m, staffMerc: mStaffWp / m, wq, side, progress, qMat, qGot, stall, stallGoods, stallOverhead, homeBuild, per, price: progress / per, needMult, inKind: K, spendable: S };
 }
 
 // ------------------------------------------------------------ content helpers
@@ -168,7 +172,7 @@ function innWork(C) {
   return star => { if (star <= mean(0)) return 1; let lo = 0, hi = 200; for (let k = 0; k < 60; k++) { const m = (lo + hi) / 2; if (mean(m) < star) lo = m; else hi = m; } return 1 + lo / per; };
 }
 export function derive(C) {
-  LM = null; PREVFIT = null; QG = null; BT = Object.fromEntries(C.buildings.map(b => [b.name, b.buildTier ?? 1]));
+  LM = null; PREVFIT = null; QG = null; MKMAT = null; BT = Object.fromEntries(C.buildings.map(b => [b.name, b.buildTier ?? 1]));
   LGP = C.loot.rows.find(r => r.row === 'goods')?.price ?? 1;
   // E-0382 step 4: the derivation iterated to a fixed point. The loot model of a pass reads the previous pass's goods values (a good's unit
   // fits a budget and leaves its part unit in gold) and ticket weights (fitted to the counts the rows need, section 6c); the prices read the
@@ -296,14 +300,15 @@ function deriveOnce(C) {
   // D-1052 (designer), D-1053: the T1 item X1 = the T1 middle row's (Lv 3, the designer's anchor) Morale goods a merc / the basic needs DRAWN there on the
   // walkthrough (4: linen is out until Lv 5). The designer, verbatim: "the idea is 1-6 starts with just food, water, wood. then add herbs.
   // then add linen". Dividing by all 5 sized items for needs not yet on and left the T1 rows a surplus the walkthrough never ate.
-  mo.drawnAtMid = T.BASIC_NEEDS - mo.out[T.TIER_MID[0] - 1];
+  const BASIC = C.basicNeeds.length; // the basic needs, a ration each (data BASIC_NEEDS: 5 of the 7 needs; Entertainment and Quarters have none)
+  mo.drawnAtMid = BASIC - mo.out[T.TIER_MID[0] - 1];
   // D-1048: an item at spending level t draws X_t, the T1 item scaled by the merc WP at the tiers' middle rows (a merc at a higher level
   // spends more a week, and a higher-tier item never draws less than a lower one): X_t = X1 x P(mid_t) / P(mid_1). The engine reads
   // morale.levelWp[t - 1] as the whole draw at spending level t (not slices). A tier's full set = its options at X_t.
   mo.inc = T.TIER_MID.map(L => (mo.t1Made / mo.drawnAtMid) * (P(L) / P(T.TIER_MID[0])));
   mo.max = mo.options.map((o, i) => mo.inc[i] * (o.goods + o.rooms));
   const X1 = mo.inc[0];
-  mo.drawn = LEVELS.map((L, i) => (T.BASIC_NEEDS - mo.out[i]) * X1);              // a T1 merc's draw a week (items and rations)
+  mo.drawn = LEVELS.map((L, i) => (BASIC - mo.out[i]) * X1);              // a T1 merc's draw a week (items and rations)
   for (const r of rows) if (r.tier === 1) {                                       // the T1 rows: Morale = the walkthrough's draw; the rest is surplus
     r.made = r.morale; r.morale = r.m * mo.drawn[r.L - 1]; r.mGoods = r.morale; r.moraleMerc = r.goodsMerc = mo.drawn[r.L - 1];
     r.share = r.morale / r.company; r.surplus = r.company - r.morale - r.prestige - r.decay; r.sShare = r.surplus / r.company; // E-0380: decay its own share
@@ -412,14 +417,19 @@ function deriveOnce(C) {
   th.oldPoint = r2((T.POINTS_PER_WP * th.inc[0]) / 2);
   // "a worker that alone makes more than its kind's budget is a balancing failure": one staff's service a merc against its need's goods
   for (const r of rows) if (r.mStaff) {
-    const one = (r.base * (1 + r.mEff)) / r.m, kind = mo.max[r.tier - 1] / 6;
+    const one = (r.base * (1 + r.mEff)) / r.m, kind = mo.max[r.tier - 1] / Object.keys(C.needs).length; // the tier's options over the needs (7, D-1136)
     if (one > kind) bad('R12', `Lv ${r.L}: one Morale staff gives ${r2(one)} WP a merc, over its need's goods budget ${r2(kind)}`, 'MORALE_STAFF or MANPOWER');
   }
 
   // ---------------------------------------------------------- 3. goods: values, unit sizes, recipes
   const G = Object.fromEntries(C.goods.map(g => [g.name, g]));
-  // the materials a tier's price is paid in: the goods the ledger's build-materials guide lists one tier below (tier 1 and 2: the tier-1 material)
-  D.costMaterials = [1, 2, 3, 4].map(t => Object.keys(C.buildMaterials).filter(g => C.buildMaterials[g] === Math.max(1, t - 1)));
+  // D-1136 (FT-048; D-1103 points 566, 594): a cost is paid in its building's line's materials at its tier (Yard, Works, Halls: data
+  // materialLines, the page's DEFAULT.materialLines), every material it lists required, each an even share of its WP; a building's line is
+  // data costLine (a cost with no building of its own, the Relic slots research, takes the Halls line). The engine reads the lines from the
+  // ledger, so the paper no longer writes them (base.costMaterials is gone); it reads them for the opening and the stall
+  const LINES = C.materialLines, HALLS = Object.keys(LINES).find(k => !LINES[k].buildings), lineOf = b => C.costLine?.[b] ?? HALLS;
+  const matsAt = (b, t) => LINES[lineOf(b)].tiers[Math.min(4, Math.max(1, t)) - 1];
+  D.lines = LINES;
   const durable = new Set(C.P.base.durableGoods), material = new Set(Object.keys(C.buildMaterials));
   const v0 = {}, walking = new Set();
   const std = g => { // the standard unit: a gathered unit is its work; a made unit (inputs + 1 work) x (1 + bonus) at its dearest recipe
@@ -515,6 +525,16 @@ function deriveOnce(C) {
       for (let k = 0; k < n; k++) add('Production', 'Worker place', i + 1, 'slot', false); return want; }); }
   add('Research', 'Relic slots', 2, 'special', true); add('Research', 'Auto tiles', 2, 'special', false);
   D.buys = buys;
+  // D-1136: the materials a tier's purchases pay, each a share of the goods part: a purchase its building's line at its tier, a worker place
+  // its tier's makers' lines by their producers (D.placesAt), a research node with no building the Halls line; and the stall's markup on them,
+  // each material at its own good's tier (base/tree.ts stallGold), the next pass's MKMAT
+  D.matMix = [1, 2, 3, 4].map(t => { const mix = {}, put = (b, w) => { const ms = matsAt(b, t); for (const g of ms) mix[g] = (mix[g] ?? 0) + w / ms.length; };
+    const bs = buys.filter(x => x.tier === t);
+    for (const x of bs) { if (x.building === 'Production') { const at = D.placesAt[t - 1], tot = sum(Object.values(at)) || 1; for (const [b, w] of Object.entries(at)) put(b, w / tot); } else put(x.building, 1); }
+    for (const g of Object.keys(mix)) mix[g] /= Math.max(1, bs.length);
+    return mix; });
+  D.matMarkup = D.matMix.map(mix => sum(Object.entries(mix).map(([g, w]) => w * T.GOODS_MARKUP[(G[g]?.tier ?? 1) - 1])));
+  MKMAT = D.matMarkup;
   D.count = [1, 2, 3, 4].map(t => ({ all: buys.filter(x => x.tier === t).length, holding: buys.filter(x => x.tier === t && x.holds).length, need: buys.filter(x => x.tier === t && x.kind === 'need').length,
     kinds: Object.fromEntries([...new Set(buys.map(x => x.kind))].map(k => [k, buys.filter(x => x.tier === t && x.kind === k).length])) }));
 
@@ -645,7 +665,7 @@ function deriveOnce(C) {
   pr.manpowerBase = Math.max(T.MANPOWER[1], T.MANPOWER_LIMIT[1] ?? 0); // D-1081: the starting limit
 
   // ---------------------------------------------------------- 9. prices: one a tier (goods included), by kind
-  D.cost.materials = D.costMaterials.map((ms, i) => ms.map(g => ({ good: g, units: r1(D.cost.row[i][0] / val(g)) })));
+  D.cost.materials = [0, 1, 2, 3].map(i => Object.entries(LINES).map(([line, l]) => ({ line, mats: l.tiers[i].map(g => ({ good: g, units: r2(D.cost.row[i][0] / l.tiers[i].length / val(g)) })) })));
   D.goldLevel = { first: D.priceGold[3], growth: T.GOLD_LEVEL_GROWTH, prestige: pr.purchase[3], prestigeStep: Math.round(pr.purchase[3] / 2), threeCost: Math.round(D.priceGold[3] * (1 + T.GOLD_LEVEL_GROWTH + T.GOLD_LEVEL_GROWTH ** 2)) };
 
   // ---------------------------------------------------------- 10. the opening (R24-R26, R80): the T1 ledger by good, the Lv 1-2 shortfall
@@ -657,7 +677,15 @@ function deriveOnce(C) {
   // part), and the quest's surplus over 1x is progress every week (its gold on the gold ledger). The gold-to-goods question is not modelled
   // (D-1100 point 23, the designer: "DO NOT FACTOR THIS IN ... player has agency so if theyre short on goods theyll just not go on quests"):
   // no stall purchase of Morale goods, no markup, no week at home
-  const ration = ['vegetables', 'water', 'wood', 'herbs', 'linen'];
+  // the ledger's goods (D-1136): each basic need's ration good (data BASIC_NEEDS, its tier-1 good) and the tier-1 building materials every
+  // line's T1 cost pays (wood, clay, stone), each its own good; NEED_GOOD read from the content (was a fixed map of the old goods)
+  const NEED_GOOD = (D.needGood = Object.fromEntries(C.basicNeeds.map(n => [n, C.needs[n].find(i => i.tier === 1).goods[0]])));
+  const MATS1 = [...new Set(Object.values(LINES).flatMap(l => l.tiers[0]))], mix1 = D.matMix[0];
+  const ration = (D.ledgerGoods = [...new Set([...Object.values(NEED_GOOD), ...MATS1])]);
+  // a good is made on the walkthrough once its need is served (its maker and its yield bought with the need building, WALK_MAKERS), or as the
+  // start maker's own Build good (the Work Yard's wood from week 1); the materials with no maker (clay, stone) come from the stock and the stall
+  const startGoods = new Set(C.buildings.find(b => b.name === T.WALK_MAKERS.start)?.baseGoods ?? []), NEED_OF_GOOD = Object.fromEntries(Object.entries(NEED_GOOD).map(([n, g]) => [g, n]));
+  const madeOn = (g, i) => startGoods.has(g) || T.WALK_ORDER.slice(0, mo.served[i]).includes(NEED_OF_GOOD[g]);
   const openScribe = L => Math.max(0, lerp(T.PRESTIGE_STAFF, 2) - row(L).pStaff);
   // the T1 purchase as written (section 9's price row, D-1053): its goods part in wood, its gold part in gold, PURCHASES[0] a week
   const buyGoods = D.treePer[0] * D.cost.row[0][0], buyGold = (D.treePer[0] * D.cost.row[0][1]) / T.WP_TO_GOLD;
@@ -666,7 +694,6 @@ function deriveOnce(C) {
   // Work Yard from the start, each need's maker with its need building in WALK_ORDER). The producers (the Scribe the game opens with off
   // Lv 1's) work the standing makers in proportion to each good's draw net of the pull's goods of it (a sensible player staffs what runs
   // short; "the producers shift", D-1100 point 11), a good with no opening stock first.
-  const NEED_GOOD = { Food: 'vegetables', Drink: 'water', Hygiene: 'wood', Medicine: 'herbs', Clothing: 'linen' };
   // D-1055: a made good's maker needs its inputs (the Tailor's linen takes the Farm's flax): a hand on it makes (1 + PRODUCTION_BONUS) WP
   // of it with the input's hands counted (WALK_MAKERS' Clothing is the Tailor with the Farm's flax), a gathered good 1 WP a hand
   const perHand = g => (goods[g] && !goods[g].raw ? 1 + T.PRODUCTION_BONUS : 1);
@@ -675,9 +702,20 @@ function deriveOnce(C) {
     const drawn = Object.keys(NEED_GOOD).filter(n => !mo.outNeeds[i].includes(n));
     const standing = new Set([T.WALK_MAKERS.start, ...T.WALK_ORDER.slice(0, mo.served[i]).map(n => T.WALK_MAKERS[n]).filter(Boolean)]);
     const hands = (r.producers - openScribe(L) + r.squad) * r.p - r.pGoods, need = {}, pull = {}; // the producers and the squad (its 1x part as goods, R1)
-    for (const n of drawn) need[NEED_GOOD[n]] = r.m * X1 + (NEED_GOOD[n] === 'wood' ? buyGoods : 0); // the purchases' goods part is wood in T1, drawn as a purchase is made
-    for (const g of ration) pull[g] = (r.wq.t1?.[g] ?? 0) + (g === 'wood' ? r.stallGoods : 0); // R80: the pull's goods of each kind (won or banked, R64); the row's stall wood (D-1087 point 2)
-    const staffed = drawn.filter(n => standing.has(T.WALK_MAKERS[n])).map(n => NEED_GOOD[n]);
+    for (const n of drawn) need[NEED_GOOD[n]] = r.m * X1;
+    for (const g of MATS1) need[g] = (need[g] ?? 0) + buyGoods * (mix1[g] ?? 0); // D-1136: the purchases' goods part in its lines' T1 materials (wood, clay, stone), drawn as a purchase is made
+    // R80: the pull's goods of each kind (won or banked, R64). The stall (D-1087 point 2: "player buy the missing goods in market"; from
+    // WALK_MARKET, R25): the row's stall buys (the purchases' goods part past the pull's goods, keyRow), first the materials no standing maker
+    // makes (D-1136: clay and stone; the walkthrough builds no clay yield and no Mine) for their draw past the pull's of them, the rest wood;
+    // more where those gaps are larger
+    for (const g of ration) pull[g] = r.wq.t1?.[g] ?? 0;
+    const unmade = MATS1.filter(g => !madeOn(g, i) || !standing.has(T.WALK_MAKERS[NEED_OF_GOOD[g]])), gap = g => (r.stall ? Math.max(0, (need[g] ?? 0) - pull[g]) : 0);
+    const gaps = sum(unmade.map(gap)), stallWood = Math.max(0, r.stallGoods - gaps);
+    for (const g of unmade) pull[g] += gap(g);
+    for (const g of MATS1.filter(x => !unmade.includes(x))) pull[g] += stallWood * (mix1[g] ?? 0) / Math.max(1e-9, sum(MATS1.filter(x => !unmade.includes(x)).map(x => mix1[x] ?? 0)));
+    const stallBuy = gaps + (MATS1.some(x => !unmade.includes(x)) ? stallWood : 0);
+    const looted = Object.fromEntries(ration.map(g => [g, r.wq.t1?.[g] ?? 0])), stallBy = Object.fromEntries(ration.map(g => [g, pull[g] - looted[g]]));
+    const staffed = drawn.filter(n => standing.has(T.WALK_MAKERS[n]) && madeOn(NEED_GOOD[n], i)).map(n => NEED_GOOD[n]);
     const alloc = (h, from, need) => { const made = {}, net = {}, want = g => Math.max(0, need[g] - from[g]);
       // a good the opening holds none of (OPENING_OUT: herbs, linen, D-1046) is staffed first once its maker stands: it has no stock to draw on
       const first = staffed.filter(g => T.OPENING_OUT.some(n => NEED_GOOD[n] === g)), rest = staffed.filter(g => !first.includes(g));
@@ -686,12 +724,12 @@ function deriveOnce(C) {
       for (const g of rest) made[g] = wantRest > 0 ? (left * want(g)) / wantRest : 0;
       for (const g of ration) { made[g] = (made[g] ?? 0) * perHand(g); net[g] = made[g] + from[g] - (need[g] ?? 0); } // a made good (linen) counts its inputs' hands too (D-1055)
       return { made, net }; };
-    const { made: madeBy, net: netBy } = alloc(hands, pull, need), fromQuest = pull;
+    const { made: madeBy, net: netBy } = alloc(hands, pull, need), fromQuest = looted;
     // the gold a week: the quest's surplus gold over its 1x part (the 1x part is the squad's goods above: counted once, R83) and the side
     // incomes, less the purchases' gold part, the row's stall wood at the markup (D-1087 point 2) and the wages (D-1045's opening pays the
     // early rows' wages too). A week's spending comes before its pay (a purchase is made in the week, the quest pays at its end)
-    const spend = buyGold + r.stallGoods * mk1 + wagesWp(r), goldIn = r.wq.goldPart + r.side - spend;
-    return { L, w, made: sum(Object.values(madeBy)), hands, quest: sum(Object.values(fromQuest)), need, pull, fromQuest, madeBy, netBy, standing: [...standing],
+    const spend = buyGold + stallBuy * r.mk + wagesWp(r), goldIn = r.wq.goldPart + r.side - spend;
+    return { L, w, made: sum(Object.values(madeBy)), hands, quest: sum(Object.values(fromQuest)), need, pull, fromQuest, madeBy, netBy, standing: [...standing], stallBuy, stallBy, unmade,
       spend, goldIn, short: sum(ration.map(g => Math.max(0, -netBy[g]))) }; });
   // D-1054 (E-0376 round 5's final run: the water and wood ran out in week 3 and Morale fell under Lv 2's support): the level ledger
   // averages a producer over the makers; the game has WHOLE producers, one maker each a week, and a researched maker stands from week 2
@@ -717,10 +755,11 @@ function deriveOnce(C) {
     for (let wk = 0; wk < tEnd; wk++) {
       const L = Math.min(t1.at(-1), LEVELS.filter(x => D.reach[x - 1] <= wk + 1e-9).at(-1)), o = opening[L - 1], r = row(L), n0 = Math.floor(r.producers - openScribe(L) + 1e-9) + r.squad; // whole hands, never more than the row's company (D-1101: the Prestige staff are fractional; a part-Scribe is a Scribe, not a hand)
       const standing = o.standing.filter(mk => mk === T.WALK_MAKERS.start || wk >= 1), drawnG = Object.keys(o.need);
-      const gw = wk + 1, ahead = haltAhead(gw), goodsOf = mk => makerGoods(mk).filter(g => drawnG.includes(g) && !(isHalt(gw) && halts(mk, g))); // D-1128: a halted good is made by none
+      const gw = wk + 1, ahead = haltAhead(gw), goodsOf = mk => makerGoods(mk).filter(g => drawnG.includes(g) && madeOn(g, L - 1) && !(isHalt(gw) && halts(mk, g))); // D-1128: a halted good is made by none; D-1136: a good once its yield stands
       const week = (n, from, need) => { const work = {}, net = g => (need[g] ?? 0) - (from[g] ?? 0);
         for (let k = 0; k < n; k++) { // each hand to the standing maker whose drawn goods hold the fewest weeks of net draw (plus the work already sent there; a good the opening holds none of, herbs and linen, first until its week is covered; D-1128: less the coming halt's weeks of a good it stops)
-          const score = mk => Math.min(...goodsOf(mk).map(g => (T.OPENING_OUT.some(x => NEED_GOOD[x] === g) && st[g] + (work[mk] ?? 0) < net(g) ? -1e9 : (st[g] + (work[mk] ?? 0) - (halts(mk, g) ? ahead * net(g) : 0)) / Math.max(1e-9, net(g)))), Infinity);
+          // the work already sent there at the base's biome (R105: a sensible player sees what a hand makes there)
+          const score = mk => { const wk = (work[mk] ?? 0) * (bio[mk] ?? 1); return Math.min(...goodsOf(mk).map(g => (T.OPENING_OUT.some(x => NEED_GOOD[x] === g) && st[g] + wk < net(g) ? -1e9 : (st[g] + wk - (halts(mk, g) ? ahead * net(g) : 0)) / Math.max(1e-9, net(g)))), Infinity); };
           const pick = standing.filter(mk => goodsOf(mk).length).sort((a, b) => score(a) - score(b) || (work[a] ?? 0) - (work[b] ?? 0))[0];
           if (pick) work[pick] = (work[pick] ?? 0) + r.p;
         }
@@ -782,7 +821,7 @@ function deriveOnce(C) {
   // D-1055: the T1 leftover (the surplus column at Lv 4-6: the goods the level ledger holds at the T1 peak) has a consumer: the company at
   // T2's first level draws it over that level's weeks, on top of its row's goods (its T1 items stay on), so it counts in what a Lv 7 merc gets
   const L7 = T.TIER_START[1];
-  D.carryGoods = sum(ration.map(g => Math.max(0, opening.at(-1).stockEnd[g] ?? 0)));
+  D.carryGoods = sum(Object.values(NEED_GOOD).map(g => Math.max(0, opening.at(-1).stockEnd[g] ?? 0))); // the Morale goods (the materials left are the next purchases')
   D.carryDraw = D.carryGoods / (D.weeks[L7 - 1] * row(L7).m);
   mo.drawn[L7 - 1] += D.carryDraw;
   mo.gets = rows.map((r, i) => r.staffMerc + (r.tier === 1 ? mo.served[i] * X1 : r.goodsMerc + (r.L === L7 ? D.carryDraw : 0)) * mo.cover[i] - mo.unmetAt[i]);
@@ -820,7 +859,7 @@ function deriveOnce(C) {
     tf.forEach((x, L) => { if (L > 2 && x <= tf[L - 1]) bad('R38', `Lv ${L} asks ${x} Terror, not more than Lv ${L - 1}'s ${tf[L - 1]}`, 'the thrall peg'); }); }
   // fed: a merc that eats a fifth of its Food (Drink) item is fed: one basic need of the Lv 1 row's five (the designer's "0.2 per goods").
   // The T1 rows' home cover is 53-70%, so a company playing the table is never short; one well under it is.
-  mo.fedShare = r2(1 / T.BASIC_NEEDS);
+  mo.fedShare = r2(1 / BASIC);
 
   // the paper walkthrough of T1 (balance.md section 0): what a company that plays the table has and gets at each level, and the old numbers' stall
   const qXp = L => D.questXp[L === 1 ? 'easy' : weeklyQuest(L).d] * (1 + D.questXpPerLevel * (L - 1));
@@ -840,7 +879,7 @@ function deriveOnce(C) {
       gloomy: [1, 2].map(k => T.POINTS_PER_WP * (mo.gets[L - 1] + (mo.served[L - 1] < T.WALK_ORDER.length ? X1 : 0)) - k * T.TRAIT_SHARE * mo.forLevel[L + 1]), // D-1054: a trait is a share of the next level's Morale
       gloomyBare: [1, 2].map(k => T.POINTS_PER_WP * mo.gets[L - 1] - k * T.TRAIT_SHARE * mo.forLevel[L + 1]) };
     const o = opening[L - 1]; bought += buys; gold += o.gold * T.WP_TO_GOLD; stockWp = sum(Object.values(o.stockEnd));
-    out.goldEnd = gold; out.stockEnd = stockWp; out.ledger = { need: o.need, made: o.madeBy, quest: o.fromQuest, pull: o.pull, start: o.stockStart, end: o.stockEnd };
+    out.goldEnd = gold; out.stockEnd = stockWp; out.ledger = { need: o.need, made: o.madeBy, quest: o.fromQuest, pull: o.pull, stall: o.stallBy, start: o.stockStart, end: o.stockEnd };
     return out; });
   // the old numbers (pass 1's first write): every tier-1 item drew the peak's 1.2 WP from Lv 1, a ration 0.025 on top, Lv 2 asked 10 Morale;
   // the game's Lv 1: a quester, a Scribe and one producer of 3, the 15 vegetables' bridge
@@ -865,10 +904,10 @@ function deriveOnce(C) {
       const gp = D.cost.row[t - 1][1]; let backlog = 0;
       D.walks[t] = lv.map(L => {
         const r = row(L), w = D.weeks[L - 1], planned = w * D.treePer[t - 1], draw = mo.drawn[L - 1];
-        const lower = sum(mo.options.slice(0, t - 1).map((o, i) => T.BASIC_NEEDS * mo.inc[0] + 0 * i)) / (t - 1); // the T1 basics a merc keeps on
+        const lower = BASIC * mo.inc[0]; // the T1 basics a merc keeps on
         const rungs = Math.floor((D.reach[L - 1] + w) / T.RUNG_WEEKS) - rungAt; rungAt += rungs;
         // the gold in less the stall's goods for the purchases' goods part past the pull's goods, at the markup (D-1087 point 2; E-0383: as the T1 ledger pays it)
-        const goldStart = gold; gold += w * (r.goldIn - r.stallGoods * T.GOODS_MARKUP[t - 1]) * T.WP_TO_GOLD;
+        const goldStart = gold; gold += w * (r.goldIn - r.stallGoods * r.mk) * T.WP_TO_GOLD;
         const want = planned + backlog, buys = Math.min(want, Math.max(0, gold / gp)); backlog = want - buys; gold -= buys * gp;
         const heldEnd = (L < T.MAX_LEVEL ? row(L + 1) : r).prestige * T.POINTS_PER_WP, ps = presStep((buys * pr.purchase[t - 1] * ct.holding) / ct.all, heldEnd);
         return { L, week: D.reach[L - 1], weeks: w, m: r.m, mNext: L < T.MAX_LEVEL ? row(L + 1).m : r.m, rungs, squad: r.squad, mStaff: r.mStaff, pStaff: r.pStaff, producers: r.producers,
@@ -1205,7 +1244,7 @@ function deriveOnce(C) {
     const DIFFS = Object.keys(T.QUEST), REGIONS = 6;
     const ticketWp = (t, step, L) => { const d = DIFFS[Math.min(3, t - 1 + step)], u = ticketV(meanStar(d)) / T.WP_TO_GOLD, mat = u + (C.P.loot.easyReward[L - 1] * (1 - T.COIN_SHARE.easy)) / T.WP_TO_GOLD; return (2 * u + mat) / 3; };
     const nBuild = t => (t === 1 ? (D.walkMakers[T.TIER_MID[0] - 1] ?? []).length : Object.values(D.placesAt[t - 1]).filter(x => Math.round(x) >= 1).length);
-    const nNeeds = t => (t === 1 ? D.walk[T.TIER_MID[0] - 1].drawMerc / D.walk[T.TIER_MID[0] - 1].itemWp : 6);
+    const nNeeds = t => (t === 1 ? D.walk[T.TIER_MID[0] - 1].drawMerc / D.walk[T.TIER_MID[0] - 1].itemWp : Object.keys(C.needs).length);
     const sameD = t => (t === 1 ? 3 : t === 2 ? 2 : 1); // the board's cards at the weekly difficulty (quest/board.ts weeklyDiffs: easy 3, medium 2, hard 1, the nightmare 1)
     const dangerPower = { built: f => 1 / (1 + f) ** 2, budget: f => 1 / (1 + f) }; // R101: the outcome rests on HP x damage; the budget is the foes' HP (R95)
     const effect = t => { const L = T.TIER_MID[t - 1], r = row(L), wq = r.wq, bWp = (r.producers * r.p) / nBuild(t), needWp = r.mGoods / nNeeds(t);

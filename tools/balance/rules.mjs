@@ -66,8 +66,9 @@ export function checkRules(D, C, ops) {
   for (const [L, v] of Object.entries(SRC)) if (!eqJ([T.STEPS, T.TOGGLES, T.RELICS, T.GOLD_LEVELS].map(x => r2(lerp(x, +L))), v)) bad('R17', `Lv ${L}: the split is not the designer's ${v.join(' / ')}`, 'STEPS, TOGGLES, RELICS, GOLD_LEVELS');
   // R18: toggles
   if (!eqJ(T.TOGGLE_NET, [0.25, 0.35, 0.45]) || T.TOGGLE_SHOWN !== 2) bad('R18', 'a toggle step is not net 25 / 35 / 45%, shown twice', 'TOGGLE_NET, TOGGLE_SHOWN');
-  // R19: a toggle draws a good of its own tier (a lower tier's on a T2 toggle is fine)
-  for (const t of D.eff.toggles) if (t.goodTier != null && (t.goodTier > t.tier || (t.tier >= 3 && t.goodTier !== t.tier))) bad('R19', `${t.building}'s ${t.name} (T${t.tier}) draws ${t.good}, a tier-${t.goodTier} good`, 'the toggle\'s good');
+  // R19 (D-1103 point 591, the designer: "it is okay forlower tier goods to fill higher tier ones"; the DEFAULT toggles ruled, point 596):
+  // a toggle draws a good of its own tier or lower
+  for (const t of D.eff.toggles) if (t.goodTier != null && t.goodTier > t.tier) bad('R19', `${t.building}'s ${t.name} (T${t.tier}) draws ${t.good}, a tier-${t.goodTier} good`, 'the toggle\'s good');
   // R20: gold levels
   if (lerp(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 1.5 || !near(T.GOLD_LEVELS[21], 4 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, x1.5, four by Lv 21', 'GOLD_LEVELS');
   // R21: the split has no trait source
@@ -227,7 +228,7 @@ export function checkRules(D, C, ops) {
   // sums to its tier-1 goods (K.g1, kept apart), and the ledger's credit is that split at the drops' keep
   for (const w of D.walk) { const L = w.L, q = row(L).wq, lt = q.loot, t1 = Object.values(lt.t1 ?? {}).reduce((a, x) => a + x, 0);
     if (!near(t1, lt.goodsBy[0], 1e-6)) bad('R80', `Lv ${L}: the pull's goods by name ${r2(t1)} are not its tier-1 goods ${r2(lt.goodsBy[0])}`, 'loot.mjs K.t1');
-    for (const g of Object.keys(w.ledger.pull)) if (!near(w.ledger.pull[g] - (g === 'wood' ? row(L).stallGoods : 0), (lt.t1?.[g] ?? 0) * q.dropF)) bad('R80', `Lv ${L}: the ledger credits ${r2(w.ledger.pull[g])} ${g}`, 'the opening ledger'); }
+    for (const g of Object.keys(w.ledger.pull)) if (!near(w.ledger.pull[g] - (w.ledger.stall?.[g] ?? 0), (lt.t1?.[g] ?? 0) * q.dropF)) bad('R80', `Lv ${L}: the ledger credits ${r2(w.ledger.pull[g])} ${g}`, 'the opening ledger'); }
   // R81: the markup and a Supply's pay
   if (!eqJ(T.GOODS_MARKUP, [1.5, 2, 3, 4]) || !eqJ(D.supplyMult, T.GOODS_MARKUP.map(m => (1 + m) / 2))) bad('R81', 'the markup or a Supply\'s pay moved', 'GOODS_MARKUP');
   // R82: the blocking prices
@@ -246,13 +247,13 @@ export function checkRules(D, C, ops) {
   // in T1, and from the written opening no good goes under 0 through it (R24's check reads the same ledger)
   { const hw = D.weekly.filter((w, k) => D.haltWeeks[k]);
     if (!hw.length) bad('R104', 'no winter (halt week) falls in the T1 weekly ledger', 'P.calendar');
-    const food = new Set(C.foodGoods ?? []), halted = Object.entries(T.WALK_MAKERS).filter(([, mk]) => C.P.calendar.haltBuildings.includes(mk)).map(([n]) => ({ Food: 'vegetables', Drink: 'water', Hygiene: 'wood', Medicine: 'herbs', Clothing: 'linen' })[n]).filter(g => g && food.has(g));
+    const food = new Set(C.foodGoods ?? []), halted = Object.entries(T.WALK_MAKERS).filter(([, mk]) => C.P.calendar.haltBuildings.includes(mk)).map(([n]) => D.needGood[n]).filter(g => g && food.has(g));
     for (const w of hw) for (const g of halted) if ((w.made[g] ?? 0) > 1e-9) bad('R104', `week ${w.week}: ${g} is made in a halt week`, 'derive.mjs runWeekly');
     if (D.weekly.some(w => Object.values(w.stock).some(x => x < -1e-6))) bad('R104', 'a good goes under 0 on the weekly ledger from the written opening', 'the opening'); }
   // R105 (D-1125, D-1128): the biome is +-10% on two gatherers' goods (the designer's), the work and the table's WP unchanged; the opening
   // holds each good's lowest point over every land biome a base can settle on
   if (C.P.worldMap.bonus !== 0.1 || C.P.worldMap.penalty !== 0.1) bad('R105', `the biome is +${C.P.worldMap.bonus} / -${C.P.worldMap.penalty}, not the designer's 10%`, 'P.worldMap');
-  for (const g of ['vegetables', 'water', 'wood']) { const need = Math.max(...D.winter.lows.map(l => l[g])), have = (D.start.stock[g] ?? 0) * (D.goods[g]?.value ?? 1);
+  for (const g of D.ledgerGoods.filter(x => !T.OPENING_OUT.some(n => D.needGood[n] === x))) { const need = Math.max(...D.winter.lows.map(l => l[g])), have = (D.start.stock[g] ?? 0) * (D.goods[g]?.value ?? 1);
     if (have + 1e-6 < need) bad('R105', `the opening holds ${r2(have)} WP of ${g}, under its lowest point on some biome (${r2(need)})`, 'the opening'); }
   // R106 (D-1103 points 366, 370, 379, 382, 500, 503, 506; D-1132): one Embassy worker at a step's jump row holds its value step on the full
   // row (the Embassy has a toggle a tier, T2-T4, like every production building, so it runs the row's Merc WP); a tier's two lanes total

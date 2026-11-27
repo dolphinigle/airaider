@@ -24,7 +24,7 @@ export function writes(D, C) {
     { path: 'base.toggleShown', value: D.eff.toggleShown, cite: `${doc('effectiveness')}: a toggle shows twice its net (D-1024)`, from: B },
     { path: 'base.officeW', value: D.office.map(o => o.officeW), cite: `${doc('office')}: the office's side income at 0 Effectiveness by its tier (its toggles' W, D-1026)`, from: B },
     { path: 'base.relicModByStar', value: D.eff.relicByStar, cite: `${doc('effectiveness')}: a building relic's Effectiveness by star (1 to 5★): the quadratic through the anchors' relics' share / relics (D-1046)` },
-    { path: 'base.costMaterials', value: D.costMaterials, cite: `${doc('prices')}: a tier's price is paid in the build materials one tier below (the goods ledger's guide; D-1043: clay is tier 2)` },
+    // base.costMaterials is gone (D-1136, FT-048): the engine reads the materials by line and tier from the ledger (data costMaterials)
     { path: 'base.cost.build', value: price, cite: `${doc('prices')}: one price a tier, goods included ([WP of materials, gold])` },
     { path: 'base.cost.tierStep', value: price, cite: `${doc('prices')}: one price a tier (index 0: a tier-1 purchase)` },
     { path: 'base.cost.other', value: price, cite: `${doc('prices')}: one price a tier` },
@@ -73,7 +73,7 @@ export function writes(D, C) {
     { path: 'roster.wagePerLevel', value: 0, cite: `${doc('misc')}: the wage follows base work alone` },
     { path: 'roster.injuryFee', value: D.misc.injuryFee, cite: `${doc('misc')}: geometric from T.INJURY_FIRST to the weekly quest's injury cap (injuryCapShare x (1 - 1/mult) x its reward) at T.MAX_LEVEL (D-1112, D-1113)` },
     { path: 'roster.injuryCapShare', value: T.INJURY_CAP_SHARE, cite: `${doc('misc')}: INJURY_CAP_SHARE (D-1112)` },
-    { path: 'food.fedShare', value: D.morale.fedShare, cite: `${doc('misc')}: fed = 1 / BASIC_NEEDS of the Food (Drink) item (one basic need of the Lv 1 row's five)` },
+    { path: 'food.fedShare', value: D.morale.fedShare, cite: `${doc('misc')}: fed = 1 / the basic needs (data BASIC_NEEDS, five) of the Food (Drink) item (one basic need of the Lv 1 row's five)` },
     // relics.md section 8: the Forge's need table goes; the Warden's Resistance keeps its numbers (P.captives.resistance)
     { path: 'captives.resistance', value: D.misc.forgeNeed, cite: `${doc('misc')}: 1★ a skill-3 worker in a bare building, 5★ a skill-15 one with every step and upgrade, at base WP 1 + INCREMENT x (skill - 1) (the old Forge need table)` },
     { path: 'forge.traits.Blessed', value: { ...P0.forge.traits.Blessed, morale: T.OLD_MORALE_POINTS.blessed * D.misc.traitScale, terror: T.OLD_MORALE_POINTS.blessed * D.thralls.oldPoint }, cite: `${doc('misc')}: old Morale points x${D.misc.traitScale} (half a tier-1 item's Morale); on a cell relic the same rule in Terror, x${D.thralls.oldPoint} (half a tier-1 dread item's Terror; D-1063: the cell relic mirrors the room relic)` },

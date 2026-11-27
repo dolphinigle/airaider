@@ -21,6 +21,9 @@ const buildings = LEDGER.buildings.map((b: any) => ({
 }));
 process.stdout.write(JSON.stringify({
   P, buildings, goods: LEDGER.goods, needs: LEDGER.needs, buildMaterials: LEDGER.buildMaterials, dreads: LEDGER.dreads, needBuilding: NEED_BUILDING, research: RESEARCH.sections,
+  // D-1136 (FT-048): the building materials by line and tier (every material required, an even split), each building's line; the basic needs
+  // (a ration each, data BASIC_NEEDS); Quarters' per-merc pools (optional picks, D-1103 point 540)
+  materialLines: LEDGER.materialLines, costLine: Object.fromEntries(LEDGER.buildings.map((b: any) => [b.name, D.costLine(b.name)])), basicNeeds: [...D.BASIC_NEEDS], quarters: LEDGER.quarters,
   battleItems: D.BATTLE_ITEMS ?? [], foodGoods: [...STOCK.FOOD_GOODS], factionCount: FACT.FACTIONS.length,
   biomes: Object.entries(WMAP.BIOMES).filter(([, b]: [string, any]) => !b.water).map(([id, b]: [string, any]) => ({ id, name: b.name, up: b.up ?? null, down: b.down ?? null })),
   events: EVD.EVENTS.map((e: any) => ({ id: e.id, key: e.key, good: e.good, star: e.star, target: e.target, forecast: e.forecast, tier: e.tier ?? null, thralls: !!e.thralls, mood: e.mood ?? null, give: e.give ?? null })),
