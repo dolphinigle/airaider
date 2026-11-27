@@ -1328,3 +1328,9 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - a new tab on the Production Chains page, the old chain view rebuilt on the new goods (points 563-589): each good, what it is made from and what it feeds;
     - then Claude drafts, critiques and iterates, and proposes for the default merc scenario every need's goods (merc needs pick 1/3/3/3 from the common pool, thrall needs 2/4/4/4, Luxury's fixed goods and pools) and every building's toggles (one a tier from T2, a tier-N toggle draws a tier-N good), for all buildings and needs.
 
+591. **The Chains tab and the default company's goods (Claude's draft, for the designer's review).** The designer, verbatim: "pls rmb to try and match the tier to the goods, BUT, it is okay forlower tier goods to fill higher tier ones. pls keep the core principles: believability too". So:
+    - the Production Chains page has a Chains tab: the old chain view on the 112 goods, each good's recipe, what it feeds and what consumes it in the default company, with checks (tier rule, no merc-need overlaps, pick counts, one toggle a tier);
+    - the default's picks and all 98 toggles (33 buildings) are the page's DEFAULT table; a fresh Opus critic reviewed draft 3, and most of its swaps are in (Museum fine art, Library dark essence, Colosseum arena sand, Captive Market smocks, soap, fine clothes, Guild Hall velvet, Hygiene towels);
+    - off the common pool: Drink T2 grog, the thralls' Food T4 preserved food (not glassware), the thralls' Wellbeing T2 cots (furniture, not the lye scrub); Luxury's pools add magic scrolls and winterwear (T3) and mulled wine (T4), mead moves to T2;
+    - 17 toggles draw a lower-tier good; every good is used; one-use goods left: rags, rugs, sweets, mulled wine, magic scrolls (also the Arsenal and Luxury picks).
+

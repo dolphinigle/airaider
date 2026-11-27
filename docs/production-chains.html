@@ -178,6 +178,9 @@ td .chips + .chips { margin-top: 4px; }
 .v5old { display: grid; gap: 28px; }
 .v5old > summary { cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; list-style-position: inside; }
 .v5old > summary h2 { display: inline; }
+.chip.pool { border-style: dotted; font-size: .74rem; }
+.tag.chgtag { color: var(--out); border-color: var(--out); }
+.lbl.was { text-decoration: line-through; text-decoration-thickness: 1px; }
 .v5in { display: grid; gap: 28px; margin-top: 18px; }
 @media (max-width: 1020px) {
   .map { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
@@ -203,6 +206,7 @@ td .chips + .chips { margin-top: 4px; }
   <nav class="tabs" id="tabs" role="tablist">
     <button type="button" role="tab" data-t="key" aria-selected="true">Key design</button>
     <button type="button" role="tab" data-t="goods" aria-selected="false">Goods</button>
+    <button type="button" role="tab" data-t="chains" aria-selected="false">Chains</button>
     <button type="button" role="tab" data-t="buildings" aria-selected="false">Buildings</button>
   </nav>
 
@@ -278,7 +282,7 @@ td .chips + .chips { margin-top: 4px; }
       </tbody>
     </table></div>
     <div class="open">
-      <div class="pt"><p><b>Toggles that change.</b> At the Guild Hall, Carpets draws rugs (was linen), Furnished Halls draws furniture at T3 (was Guest Ale, beer), and Grand Hall draws luxury furniture at T4 (was Sweetmeats, sweets). At the Library, Annals draws fine art, since ink moves down. At the Shrine, Votive Candles draws candles (was honey). Bricks and furniture become T3 build materials, and machinery a T4 one.</p></div>
+      <div class="pt"><p><b>Toggles that change</b> (superseded by the Chains tab's full proposal, point 591). At the Guild Hall, Carpets draws rugs (was linen), Furnished Halls draws furniture at T3 (was Guest Ale, beer), and Grand Hall draws luxury furniture at T4 (was Sweetmeats, sweets). At the Library, Annals draws fine art, since ink moves down. At the Shrine, Votive Candles draws candles (was honey). Bricks and furniture become T3 build materials, and machinery a T4 one.</p></div>
       <div class="pt"><p><b>Dropped along the way:</b> nuts, silk, cut stone, restraints, flour (dropped again, point 579), feathers, trophies, porridge, smoked fish, mirrors, beds, clocks, porcelain, lamps, curtains, tapestries, chandeliers, leeches, sutures, eyeglasses, the anaesthetic, knucklebones and toys (point 558). The scenario pools from the survey are set aside (point 522). The final survey of other games found no good we lack (point 546; <code>docs/reference/production-games-goods.md</code> section 5).</p></div>
       <div class="pt"><p><b>Next.</b> Each good's tier and recipe: Claude's draft is on the Goods tab (points 563-564). Then Luxury's pools and the default company's picks from the pool (1 / 3 / 3 / 3 for merc needs, 2 / 4 / 4 / 4 for thrall needs). Then recipes and toggles are reworked with the paper's balance pass, a build agent puts it all into the game, and finally the factions' favoured goods.</p></div>
       <div class="pt"><p><b>Also in the build: research opens with any Prestige building</b> (point 557), not only the Library. Each scenario names the first Prestige building it owns at the start and guarantees that building's job skill; the mercenary company keeps the Library and Lore. The Captive Market's Trafficker moves to Leadership (was Negotiation; point 561), like the Inn's Recruiter: both bring a free ticket a week.</p></div>
@@ -289,6 +293,47 @@ td .chips + .chips { margin-top: 4px; }
   </div>
 
   <div class="tabpane" id="tab-buildings" hidden></div>
+
+  <div class="tabpane" id="tab-chains" hidden>
+  <section class="kd">
+    <h2>The chains: the default company</h2>
+    <p class="gnote"><span class="badge draft">Claude's draft</span> D-1103 point 590. The old chain view, rebuilt on the real game's 112 goods (the Goods tab's tiers and recipes): what each good is made from, what it feeds, and what consumes it in the <b>default scenario, the mercenary company</b>. That is each need's goods (merc needs pick 1 / 3 / 3 / 3 from the common pool, thrall needs 2 / 4 / 4 / 4) and every building's toggles (one a tier from T2). A slot draws a good of its own tier where one fits; a lower-tier good may fill a higher slot, never the reverse. <span class="chg">Orange</span> labels mark a toggle that changed from v5. Click any good to trace it.</p>
+    <div class="stats" id="chain-stats"></div>
+    <div class="open">
+      <div class="pt"><p><b>Where the default leaves the common pool.</b> Drink T2 takes <b>grog</b> (a Drink option for scenarios, point 522) in place of woodenware and sugar, which feed four recipes each. The thralls' Food T4 takes <b>preserved food</b> in place of glassware. The thralls' Wellbeing T2 takes <b>cots</b> (furniture) in place of the lye scrub placeholder: lye is the mercs' Hygiene T2. Luxury's pools: mead moves to T2 (its tier); magic scrolls and winterwear join T3; mulled wine joins T4.</p></div>
+      <div class="pt"><p><b>The picks, by principle.</b> Each need climbs a ladder a player can read: Entertainment smokes up from smokeleaf to pipeweed, sweet resin and the opium den; the Captive Market washes and dresses its captives (smocks, soap, fine clothes); tools are the general productivity sink (Workshop, Tailor, Farm, Hunter's Lodge). Thin goods got a believable toggle where one fits: hats for the Farm, winterwear for the Hunter's Lodge, figurines for the War Room's table and the Garden's statuary, armaments for the Colosseum and Training Pit. A fresh critic reviewed the first draft; most of its swaps are in.</p></div>
+    </div>
+  </section>
+  <section class="inspector" id="chain-inspector" aria-live="polite"></section>
+  <section style="display:grid;gap:14px">
+    <h2>The chain</h2>
+    <div class="map">
+      <div class="col" id="chain-gather"></div>
+      <div class="col" id="chain-make"></div>
+      <div class="col consume" id="chain-consume"></div>
+    </div>
+  </section>
+  <section style="display:grid;gap:12px">
+    <h2>Checks</h2>
+    <div class="open" id="chain-checks"></div>
+  </section>
+  <section style="display:grid;gap:12px">
+    <h2>All goods</h2>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Filter goods" id="chain-seg">
+        <button type="button" data-f="all" aria-pressed="true">All</button>
+        <button type="button" data-f="raw" aria-pressed="false">Gathered</button>
+        <button type="button" data-f="made" aria-pressed="false">Made</button>
+        <button type="button" data-f="thin" aria-pressed="false">One use or none</button>
+      </div>
+      <input type="search" id="chain-q" placeholder="Search goods, buildings, needs" aria-label="Search goods">
+    </div>
+    <div class="tablebox"><table>
+      <thead><tr><th>Good</th><th>Tier</th><th>Made from</th><th>Feeds into</th><th>Consumed by (default company)</th><th>Uses</th></tr></thead>
+      <tbody id="chain-rows"></tbody>
+    </table></div>
+  </section>
+  </div>
 
   <div class="tabpane" id="tab-goods" hidden>
   <section class="kd" id="plan">
@@ -734,7 +779,7 @@ function showTab(id) {
   try { history.replaceState(null, "", "#" + id); } catch (e) {}
 }
 document.getElementById("tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) showTab(b.dataset.t); });
-if (location.hash === "#buildings") showTab("buildings"); else if (location.hash === "#goods") showTab("goods");
+if (location.hash === "#buildings") showTab("buildings"); else if (location.hash === "#goods") showTab("goods"); else if (location.hash === "#chains") showTab("chains");
 
 // open points
 const pts = [];
@@ -886,5 +931,217 @@ const PLAN = [
       `<span class="k2">Feeds:</span> ${FEEDS[g].length ? FEEDS[g].map(esc).join(", ") : "<span class=muted>nothing; it is used directly</span>"}</p>`;
   };
   document.getElementById("plan").addEventListener("click", e => { const c = e.target.closest(".chip[data-p]"); if (c) pick(c.dataset.p); });
+})();
+// DEFAULT-START
+// The default scenario (the mercenary company): each need's goods and every building's toggles (Claude's draft, D-1103 point 590).
+// needs: {need: {tier: [[good, label]]}} · luxPool: Luxury's personal picks by tier · toggles: [building, tier, label, good]
+const DEFAULT = {
+  needs: {
+    "Food": {1: [["vegetables"]], 2: [["soup"],["eggs"],["meat"]], 3: [["bread"],["jerky"],["preserved food"]], 4: [["sweets"],["feast"],["roast"]]},
+    "Drink": {1: [["water"]], 2: [["milk"],["juice"],["grog"]], 3: [["beer"],["wine"],["mead"]], 4: [["liqueur"],["mulled wine"],["frost essence","iced drinks"]]},
+    "Hygiene": {1: [["sand","sand scrub"]], 2: [["coal","very hot bath"],["oil","bath oil"],["lye","lye wash"]], 3: [["soap"],["incense"],["wool","towels"]], 4: [["fragrance","perfume"],["lotions"],["fire essence","steam room"]]},
+    "Clothing": {1: [["linen"]], 2: [["basic clothes"],["boots"],["hats"]], 3: [["cloak"],["gloves"],["winterwear"]], 4: [["fine clothes"],["fine boots"],["mail"]]},
+    "Medicine": {1: [["herbs"]], 2: [["bandages"],["salve"],["planks","splints"]], 3: [["potion"],["moonshine","wound wash"],["holy water"]], 4: [["medicines"],["spirit essence"],["machinery","prosthetics"]]},
+    "Entertainment": {1: [["smokeleaf"]], 2: [["games"],["instruments"],["pipeweed"]], 3: [["sweet resin"],["art"],["figurines"]], 4: [["opium","opium den"],["fine art"],["lightning essence","magicians"]]},
+    "Luxury": {1: [["hides"]], 2: [["furniture"]], 3: [["cushions"]], 4: [["luxury furniture"]]},
+    "Thralls' Food": {1: [["vegetables","raw vegetables"],["water"]], 2: [["gruel"],["grog"],["milk"],["fish"]], 3: [["bread"],["meat","meat scraps"],["cheese"],["beer"]], 4: [["roast","roast reward"],["meal"],["wine"],["preserved food"]]},
+    "Thralls' Discipline": {1: [["wood","hauling wood"],["flax","scutching flax"]], 2: [["rope","rope binds"],["stone","breaking stone"],["planks","hauling planks"],["leather","leather straps"]], 3: [["iron tools","irons"],["poison","venom"],["cages"],["practice weapons","cudgels"]], 4: [["steel tools","steel irons"],["beasts"],["dark essence","dark rites"],["fire essence","brands"]]},
+    "Thralls' Wellbeing": {1: [["herbs"],["rags"]], 2: [["basic clothes"],["furniture","cots"],["bandages"],["salve"]], 3: [["cushions"],["potion"],["pottery","chamber pots"],["soap"]], 4: [["medicines"],["tea","herbal tea"],["cloak"],["gloves"]]},
+  },
+  luxPool: {
+    2: ["rugs","candles","flowers","honey","pipeweed","instruments","games","hats","juice","parchment","eggs","mead"],
+    3: ["velvet","art","books","wine","cheese","sweet resin","moonshine","charms","armaments","cloak","gloves","glassware","ink","incense","figurines","magic scrolls","winterwear"],
+    4: ["fine art","jewelry","gems","fine clothes","fine boots","mail","fragrance","lotions","liqueur","tea","sweets","opium","beasts","roast","mulled wine"],
+  },
+  toggles: [
+    ["Library",2,"Copying","ink"], ["Library",3,"Arcane Archive","magic scrolls"], ["Library",4,"Forbidden Stacks","dark essence"],
+    ["Colosseum",2,"Arena Sand","sand"], ["Colosseum",3,"Armed Bouts","armaments"], ["Colosseum",4,"Beast Fights","beasts"],
+    ["Salon",2,"Gaming Tables","games"], ["Salon",3,"Musicians","instruments"], ["Salon",4,"Perfumed Rooms","fragrance"],
+    ["Armory",2,"Oiling","oil"], ["Armory",3,"Refitting","buckles"], ["Armory",4,"Mail Coats","mail"],
+    ["Museum",2,"Sketches","art"], ["Museum",3,"Talismans","charms"], ["Museum",4,"Portrait Gallery","fine art"],
+    ["Garden",2,"Compost","fertilizer"], ["Garden",3,"Statuary","figurines"], ["Garden",4,"Blessed Grove","spirit essence"],
+    ["Zoo",2,"Feeding","meat"], ["Zoo",3,"Enclosures","cages"], ["Zoo",4,"New Stock","beasts"],
+    ["Guild Hall",2,"Carpets","rugs"], ["Guild Hall",3,"Velvet Banners","velvet"], ["Guild Hall",4,"Grand Hall","luxury furniture"],
+    ["Farm",2,"Straw Hats","hats"], ["Farm",3,"Fertilizing","fertilizer"], ["Farm",4,"Steel Ploughs","steel tools"],
+    ["Pasture",2,"Mash","gruel"], ["Pasture",3,"Salt Lick","salt"], ["Pasture",4,"Blessed Herd","spirit essence"],
+    ["Hunter's Lodge",2,"Snares","rope"], ["Hunter's Lodge",3,"Winter Gear","winterwear"], ["Hunter's Lodge",4,"Steel Traps","steel tools"],
+    ["Work Yard",2,"Work Boots","boots"], ["Work Yard",3,"Work Gloves","gloves"], ["Work Yard",4,"Hobnailed Boots","fine boots"],
+    ["Mine",2,"Candles","candles"], ["Mine",3,"Blasting","bombs"], ["Mine",4,"Hoists","machinery"],
+    ["Workshop",2,"Blueprints","parchment"], ["Workshop",3,"Iron Tools","iron tools"], ["Workshop",4,"Steel Tools","steel tools"],
+    ["Tailor",2,"Fulling","lye"], ["Tailor",3,"Dye Vats","dye"], ["Tailor",4,"Steel Needles","steel tools"],
+    ["Smithy",2,"Coal Hearth","coal"], ["Smithy",3,"Smith's Gloves","gloves"], ["Smithy",4,"Fire Forge","fire essence"],
+    ["Alchemy Lab",2,"Crucibles","pottery"], ["Alchemy Lab",3,"Glassware","glassware"], ["Alchemy Lab",4,"Catalysts","dark essence"],
+    ["Apothecary",2,"Wooden Mortars","woodenware"], ["Apothecary",3,"Tinctures","moonshine"], ["Apothecary",4,"Blessed Remedies","spirit essence"],
+    ["Kitchen",2,"Firewood","wood"], ["Kitchen",3,"Crockery","pottery"], ["Kitchen",4,"Ice Cellar","frost essence"],
+    ["Brewery",2,"Priming Sugar","sugar"], ["Brewery",3,"Bottling","glassware"], ["Brewery",4,"Lagering","frost essence"],
+    ["Shrine",2,"Votive Candles","candles"], ["Shrine",3,"Incense","incense"], ["Shrine",4,"Holy Unguents","lotions"],
+    ["Laboratory",3,"Spellbooks","books"], ["Laboratory",4,"Focus Gems","gems"],
+    ["Scriptorium",2,"Candlelight","candles"], ["Scriptorium",3,"Book Clasps","buckles"], ["Scriptorium",4,"Jeweled Covers","jewelry"],
+    ["Atelier",2,"Egg Tempera","eggs"], ["Atelier",3,"Pigments","dye"], ["Atelier",4,"Lapis Blue","gems"],
+    ["Torture Chamber",2,"Whips","leather"], ["Torture Chamber",3,"Truth Serum","poison"], ["Torture Chamber",4,"Shock","lightning essence"],
+    ["Captive Market",2,"Clean Smocks","basic clothes"], ["Captive Market",3,"Washed for Sale","soap"], ["Captive Market",4,"Dressed for Sale","fine clothes"],
+    ["Broker's Hall",2,"Pipe Smoke","pipeweed"], ["Broker's Hall",3,"Resin Hookahs","sweet resin"], ["Broker's Hall",4,"Fine Liqueur","liqueur"],
+    ["War Room",2,"Maps","parchment"], ["War Room",3,"War Table","figurines"], ["War Room",4,"Field Surgeons","medicines"],
+    ["Inn",2,"Free Grog","grog"], ["Inn",3,"Ale","beer"], ["Inn",4,"Feast","feast"],
+    ["Training Ground",2,"Sparring","practice weapons"], ["Training Ground",3,"Manuals","books"], ["Training Ground",4,"Training Machines","machinery"],
+    ["Training Pit",2,"Leashes","rope"], ["Training Pit",3,"Weapons Drill","armaments"], ["Training Pit",4,"Opium Haze","opium"],
+    ["Contracts Office",2,"Ink and Seals","ink"], ["Contracts Office",3,"Wine","wine"], ["Contracts Office",4,"Tea","tea"],
+    ["Embassy",2,"(the designer's)","linen"], ["Embassy",3,"(the designer's)","cloak"], ["Embassy",4,"(the designer's)","gems"],
+  ],
+};
+// DEFAULT-END
+// ---------- the chains tab: the real game's goods, end to end, for the default company (point 590) ----------
+(() => {
+  const OLD = {"ore": "iron ore", "moonshine": "spirits", "buckles": "belts and clasps"};
+  const T = {}, B = {}, R = {}, WHY = {}, FEEDS = {}, GROUP = {};
+  const GATHERERS = ["Farm", "Pasture", "Hunter's Lodge", "Work Yard", "Mine"];
+  PLAN.forEach(([b, , list]) => list.forEach(([g, t, recs, why]) => { T[g] = t; B[g] = b; R[g] = recs || []; WHY[g] = why; FEEDS[g] = []; }));
+  for (const g in R) R[g].flat().forEach(i => { if (FEEDS[i] && !FEEDS[i].includes(g)) FEEDS[i].push(g); });
+  const NEED_BLD = {Food: "Mess Hall", Drink: "Tavern", Hygiene: "Bathhouse", Clothing: "Laundry", Medicine: "Infirmary", Entertainment: "Common Room",
+    Luxury: "Dormitory", "Thralls' Food": "Thrall Mess", "Thralls' Discipline": "Discipline Yard", "Thralls' Wellbeing": "Captive Yard"};
+  const TOG_GROUPS = [
+    ["Prestige", ["Library", "Colosseum", "Salon", "Armory", "Museum", "Garden", "Zoo", "Guild Hall"]],
+    ["Gatherers", GATHERERS],
+    ["Workshops", ["Workshop", "Tailor", "Smithy", "Alchemy Lab", "Apothecary", "Kitchen", "Brewery", "Shrine", "Laboratory", "Scriptorium", "Atelier"]],
+    ["Captives", ["Torture Chamber", "Captive Market", "Broker's Hall"]],
+    ["Quest and other", ["War Room", "Inn", "Training Ground", "Training Pit", "Contracts Office", "Embassy"]]];
+  const MATERIALS = [["bricks", 2], ["glassware", 3], ["machinery", 4]];
+
+  // v5's goods for the same slot, to mark what changed
+  const newName = n => Object.keys(OLD).find(k => OLD[k] === n) || n;
+  const v5Need = {}; // "Food 2" -> Set
+  [[NEEDS, ""], [TERROR, "Thralls' "]].forEach(([src, pre]) => { for (const [n, tiers] of Object.entries(src)) for (const [t, items] of Object.entries(tiers))
+    v5Need[pre + n + " " + t] = new Set(items.flatMap(([, gs]) => gs.map(newName))); });
+  const v5Tog = {}; // "Zoo 2" -> good
+  BUILDINGS.forEach(([, , cards]) => cards.forEach(([name, , , , , ups]) => (ups || []).filter(u => u[0] === "t").forEach(u => { v5Tog[name + " " + u[2]] = u[3].map(newName).join(", "); })));
+  for (const [b, tiers] of Object.entries(PRESTIGE)) for (const [t, [, g]] of Object.entries(tiers)) v5Tog[b + " " + t] = newName(g);
+
+  // every final use in the default company
+  const USERS = {}; for (const g in T) USERS[g] = [];
+  const use = (g, u) => { if (USERS[g]) USERS[g].push(u); };
+  for (const [n, tiers] of Object.entries(DEFAULT.needs)) for (const [t, items] of Object.entries(tiers))
+    items.forEach(([g, label]) => use(g, {kind: n.startsWith("Thralls") ? "thrall" : "need", text: `${n} T${t}${label ? " · " + label : ""}`, owner: n}));
+  for (const [t, list] of Object.entries(DEFAULT.luxPool)) list.forEach(g => use(g, {kind: "pool", text: `Luxury T${t} pool (a merc's own pick)`}));
+  DEFAULT.toggles.forEach(([b, t, label, g]) => use(g, {kind: "tog", text: `${b} T${t} · ${label}`}));
+  MATERIALS.forEach(([g, t]) => use(g, {kind: "build", text: `building material (T${t} buildings)`}));
+  const finals = g => USERS[g].filter(u => u.kind !== "pool").length;
+
+  const chip = (g, text) => `<button type="button" class="chip" data-c="${esc(g)}">${text != null ? text : esc(g)}</button>`;
+  const lchip = (g, label) => chip(g, label && label !== g ? `${esc(label)} <span class="ti">${esc(g)}</span>` : esc(g));
+  const pane = document.getElementById("tab-chains");
+  const rowsets = []; // [element, Set of goods]
+  const trow = (label, html, goods) => { const id = rowsets.length; rowsets.push(goods); return `<div class="trow" data-row="${id}"><span class="tn">${label}</span><div class="chips">${html}</div></div>`; };
+
+  // stats
+  const nMade = Object.keys(T).filter(g => R[g].length).length;
+  const nTog = DEFAULT.toggles.length, nTogB = new Set(DEFAULT.toggles.map(x => x[0])).size;
+  const recOnly = Object.keys(T).filter(g => !finals(g) && FEEDS[g].length);
+  const unused = Object.keys(T).filter(g => !finals(g) && !FEEDS[g].length);
+  document.getElementById("chain-stats").innerHTML = `<span><b>${Object.keys(T).length}</b> goods</span><span><b>${Object.keys(T).length - nMade}</b> gathered</span><span><b>${nMade}</b> made</span>` +
+    `<span><b>${nTog}</b> toggles on <b>${nTogB}</b> buildings</span><span><b>${recOnly.length}</b> only feed recipes</span><span><b>${unused.length}</b> unused</span>`;
+
+  // columns
+  const bld = (b, skill, list) => `<div class="bld"><div class="bld-h"><h3>${esc(b)}</h3><small>${esc(skill)}</small></div>` +
+    [1, 2, 3, 4].map(t => { const gs = list.filter(x => x[1] === t); return gs.length ? trow("T" + t, gs.map(x => chip(x[0])).join(""), new Set()) : ""; }).join("") + `</div>`;
+  document.getElementById("chain-gather").innerHTML = `<div class="col-head"><h3>Gather</h3><small>gatherers</small></div>` +
+    PLAN.filter(([b]) => GATHERERS.includes(b)).map(([b, s, l]) => bld(b, s, l)).join("");
+  document.getElementById("chain-make").innerHTML = `<div class="col-head"><h3>Make</h3><small>workshops</small></div>` +
+    PLAN.filter(([b]) => !GATHERERS.includes(b)).map(([b, s, l]) => bld(b, s, l)).join("");
+
+  const needCard = n => { const tiers = DEFAULT.needs[n];
+    return `<div class="bld"><div class="bld-h"><h3>${esc(n)}</h3><small>${esc(NEED_BLD[n] || "")}</small></div>` +
+      Object.entries(tiers).map(([t, items]) => { const was = v5Need[n + " " + t];
+        let html = items.map(([g, label]) => lchip(g, label)).join("");
+        if (n === "Luxury" && DEFAULT.luxPool[t]) html += `<span class="lbl">+ 2 of:</span>` + DEFAULT.luxPool[t].map(g => `<button type="button" class="chip pool" data-c="${esc(g)}">${esc(g)}</button>`).join("");
+        const gone = was ? [...was].filter(g => !items.some(([x]) => x === g)) : [];
+        if (gone.length) html += `<span class="lbl was">v5: ${gone.map(esc).join(", ")}</span>`;
+        return trow("T" + t, html, new Set(items.map(([g]) => g).concat(n === "Luxury" ? DEFAULT.luxPool[t] || [] : [])));
+      }).join("") + `</div>`; };
+  const merc = Object.keys(DEFAULT.needs).filter(n => !n.startsWith("Thralls"));
+  const thr = Object.keys(DEFAULT.needs).filter(n => n.startsWith("Thralls"));
+  let cons = `<div class="col-head"><h3>Consume</h3><small>the default company, weekly</small></div>`;
+  cons += `<div class="sub">Morale · six needs and Luxury</div><div class="need-grid">${merc.map(needCard).join("")}</div>`;
+  cons += `<div class="sub">Thralls · three needs</div><div class="need-grid">${thr.map(needCard).join("")}</div>`;
+  for (const [grp, names] of TOG_GROUPS) {
+    cons += `<div class="sub">Toggles · ${esc(grp)}</div><div class="pres-grid">` + names.map(b => {
+      const ts = DEFAULT.toggles.filter(x => x[0] === b);
+      return `<div class="bld"><div class="bld-h"><h3>${esc(b)}</h3><small>${b === "Laboratory" ? "opens at T3" : "one a tier"}</small></div>` +
+        ts.map(([, t, label, g]) => { const was = v5Tog[b + " " + t]; const chg = was !== g;
+          return trow("T" + t, `<span class="tag${chg ? " chgtag" : ""}">${esc(label)}</span>${chip(g)}${chg && was ? `<span class="lbl was">v5: ${esc(was)}</span>` : ""}`, new Set([g])); }).join("") + `</div>`;
+    }).join("") + `</div>`;
+  }
+  cons += `<div class="sub">Building materials</div><div class="bld">${trow("all", MATERIALS.map(([g, t]) => chip(g, `${esc(g)} <span class="ti">T${t} buildings</span>`)).join(""), new Set(MATERIALS.map(x => x[0])))}</div>`;
+  cons += `<p class="gnote">No toggles, by design: the Market, Forge, Warehouse and Prison; the Arsenal packs battle items instead (bombs, scrolls, poisons, bandages and more, as built); the Dormitory serves Luxury.</p>`;
+  document.getElementById("chain-consume").innerHTML = cons;
+
+  // checks
+  const checks = [];
+  const tierBreak = [];
+  for (const [n, tiers] of Object.entries(DEFAULT.needs)) for (const [t, items] of Object.entries(tiers)) items.forEach(([g]) => { if (T[g] > +t) tierBreak.push(`${n} T${t}: ${g} is T${T[g]}`); });
+  DEFAULT.toggles.forEach(([b, t, , g]) => { if (T[g] > t) tierBreak.push(`${b} T${t}: ${g} is T${T[g]}`); });
+  checks.push({ok: !tierBreak.length, text: tierBreak.length ? "A slot draws a good of a later tier: " + tierBreak.join("; ") : "Tier rule holds: every need slot and toggle draws a good of its own tier or lower."});
+  const owner = {}, overlap = [];
+  merc.forEach(n => Object.values(DEFAULT.needs[n]).flat().forEach(([g]) => { if (owner[g] && owner[g] !== n) overlap.push(`${g} (${owner[g]}, ${n})`); owner[g] = n; }));
+  checks.push({ok: !overlap.length, text: overlap.length ? "A good serves two merc needs: " + overlap.join("; ") : "No overlaps: each good serves one merc need (Luxury's own picks and the thralls reuse goods)."});
+  const counts = {1: 1, 2: 3, 3: 3, 4: 3}, tcounts = {1: 2, 2: 4, 3: 4, 4: 4}, bad = [];
+  for (const [n, tiers] of Object.entries(DEFAULT.needs)) if (n !== "Luxury") for (const t of [1, 2, 3, 4]) { const want = (n.startsWith("Thralls") ? tcounts : counts)[t];
+    if ((tiers[t] || []).length !== want) bad.push(`${n} T${t} has ${(tiers[t] || []).length}, wants ${want}`); }
+  checks.push({ok: !bad.length, text: bad.length ? "Pick counts off: " + bad.join("; ") : "Pick counts hold: merc needs 1 / 3 / 3 / 3, thrall needs 2 / 4 / 4 / 4."});
+  const togBad = TOG_GROUPS.flatMap(([, ns]) => ns).filter(b => DEFAULT.toggles.filter(x => x[0] === b).map(x => x[1]).join() !== (b === "Laboratory" ? "3,4" : "2,3,4"));
+  checks.push({ok: !togBad.length, text: togBad.length ? "Toggle tiers off at: " + togBad.join(", ") : "Every toggle building has one toggle a tier from T2 (the Laboratory from T3)."});
+  const below = DEFAULT.toggles.filter(([, t, , g]) => T[g] < t).map(([b, t, , g]) => `${b} T${t} (${g}, T${T[g]})`);
+  checks.push({text: `Toggles on a lower-tier good (allowed): ${below.length} of ${nTog}: ${below.join("; ")}.`});
+  checks.push({ok: !unused.length, text: unused.length ? "Unused goods: " + unused.join(", ") : "Every good is used: each is a need, a toggle, a building material or a recipe input."});
+  checks.push({text: "Only feed recipes (no need or toggle of their own; fine for inputs): " + recOnly.join(", ") + "."});
+  document.getElementById("chain-checks").innerHTML = checks.map(p => `<div class="pt${p.ok ? " ok" : ""}"><p>${esc(p.text)}</p></div>`).join("");
+
+  // table
+  const tbody = document.getElementById("chain-rows");
+  const recText = g => R[g].length ? R[g].map(r => r.map(i => `${esc(i)}<span class="ti">T${T[i]}</span>`).join(" + ")).join(" <span class=muted>or</span> ") : "<span class=muted>gathered</span>";
+  let filter = "all", q = "";
+  const render = () => {
+    tbody.innerHTML = PLAN.map(([b, skill, list]) => {
+      const gs = [...list].sort((x, y) => x[1] - y[1]).map(x => x[0]).filter(g => filter === "all" || (filter === "thin" && finals(g) <= 1) || (filter === "raw" && !R[g].length) || (filter === "made" && R[g].length))
+        .filter(g => !q || [g, b, ...R[g].flat(), ...FEEDS[g], ...USERS[g].map(u => u.text)].join(" ").toLowerCase().includes(q));
+      if (!gs.length) return "";
+      return `<tr class="group-row"><td colspan="6">${esc(b)} · ${esc(skill)}</td></tr>` + gs.map(g => `<tr data-c="${esc(g)}" tabindex="0"><td class="name">${esc(g)}</td><td class="tier">T${T[g]}</td>` +
+        `<td>${recText(g)}</td><td>${FEEDS[g].map(esc).join(", ") || "<span class=muted>—</span>"}</td>` +
+        `<td>${USERS[g].map(u => `<div class="${u.kind === "pool" ? "muted" : ""}">${esc(u.text)}</div>`).join("") || "<span class=muted>only as an input</span>"}</td>` +
+        `<td class="tier">${FEEDS[g].length + finals(g)}</td></tr>`).join("");
+    }).join("");
+    mark();
+  };
+  pane.querySelector("#chain-seg").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; filter = b.dataset.f;
+    pane.querySelectorAll("#chain-seg button").forEach(x => x.setAttribute("aria-pressed", x === b)); render(); });
+  pane.querySelector("#chain-q").addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); render(); });
+
+  // selection
+  const up = (g, acc = new Set()) => { R[g].flat().forEach(i => { if (!acc.has(i)) { acc.add(i); up(i, acc); } }); return acc; };
+  const down = (g, acc = new Set()) => { FEEDS[g].forEach(f => { if (!acc.has(f)) { acc.add(f); down(f, acc); } }); return acc; };
+  let sel = "flax";
+  const insp = document.getElementById("chain-inspector");
+  function mark() {
+    const u = up(sel), d = down(sel), direct = new Set(R[sel].flat()), feeds = new Set(FEEDS[sel]);
+    pane.querySelectorAll(".chip[data-c]").forEach(c => { const g = c.dataset.c; c.classList.remove("sel", "in", "up", "out", "down");
+      if (g === sel) c.classList.add("sel"); else if (direct.has(g)) c.classList.add("in"); else if (u.has(g)) c.classList.add("up");
+      else if (feeds.has(g)) c.classList.add("out"); else if (d.has(g)) c.classList.add("down"); });
+    pane.querySelectorAll(".trow[data-row]").forEach(r => { const s = rowsets[+r.dataset.row]; r.classList.toggle("uses", s.has(sel)); r.classList.toggle("uses2", !s.has(sel) && [...s].some(g => d.has(g))); });
+    tbody.querySelectorAll("tr[data-c]").forEach(tr => tr.classList.toggle("sel", tr.dataset.c === sel));
+  }
+  function select(g) {
+    sel = g;
+    const mk = list => list.length ? `<div class="chips">${list.map(x => chip(x)).join("")}</div>` : `<span class="muted">—</span>`;
+    insp.innerHTML = `<div class="insp-head"><span class="insp-name">${esc(g)}</span><span class="eyebrow">T${T[g]} · ${esc(B[g])}${R[g].length ? "" : " · gathered"}</span>` +
+      `<span class="muted" style="font-size:.8rem">${esc(WHY[g] || "")}</span></div>` +
+      `<div class="insp-grid"><div><span class="k">Made from</span>${R[g].length ? R[g].map(r => mk(r)).join(`<span class="muted" style="font-size:.75rem">or</span>`) : `<span class="muted">gathered</span>`}</div>` +
+      `<div><span class="k">Feeds into</span>${mk(FEEDS[g])}</div>` +
+      `<div style="grid-column: span 2"><span class="k">Consumed by (the default company)</span>${USERS[g].length ? USERS[g].map(u => `<div class="${u.kind === "pool" ? "muted" : ""}">${esc(u.text)}</div>`).join("") : `<span class="muted">only as an input</span>`}</div></div>` +
+      `<div class="legend"><span><i class="sw sel"></i>selected</span><span><i class="sw in"></i>made from (dashed: further up)</span><span><i class="sw out"></i>feeds into (dashed: further down)</span><span><i class="sw use"></i>a need or toggle that uses it</span></div>`;
+    mark();
+  }
+  pane.addEventListener("click", e => { const c = e.target.closest(".chip[data-c]"); if (c) { select(c.dataset.c); return; }
+    const tr = e.target.closest("tr[data-c]"); if (tr) select(tr.dataset.c); });
+  tbody.addEventListener("keydown", e => { if (e.key === "Enter") { const tr = e.target.closest("tr[data-c]"); if (tr) select(tr.dataset.c); } });
+  render(); select(sel);
 })();
 </script>
