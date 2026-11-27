@@ -546,3 +546,31 @@ Syx gives each species its own goods in five places:
 
   wiki.gg confirms in general terms that "some species" furnish their homes with clay or fabric.
 - **Lesson for us.** Syx differentiates its peoples with the same shared goods, not exotic ones: which foods, which drink, and what goes in the home. Only one good, Sithilon, exists for a single species.
+
+## 5. The final pass (2026-11-27, D-1103 point 545)
+
+Two more agents read the complete goods lists, mostly through each wiki's API. Their full reports, with every game's list of goods we lack and the full map from each game's item to our good:
+- [production-games-goods-final-A.md](production-games-goods-final-A.md): RimWorld and its DLCs, Against the Storm, Dwarf Fortress, Going Medieval and Kenshi.
+- [production-games-goods-final-B.md](production-games-goods-final-B.md): Anno 1800, 1404 and 117, Farthest Frontier, Manor Lords, Foundation, Medieval Dynasty and Settlers: Rise of an Empire.
+
+**Verdict: the 112-good set is complete.** Every staple of the genre maps to a good we have.
+
+**The candidates and why they fail:**
+- **Silver.** Six of the eight games in one pass, and three of the five in the other, have a precious metal. The designer removed silver in D-0300 ("remove silver"), and gold is our currency.
+- **Bones.** Removed in D-0300 ("remove bones").
+- **Tallow and wax.** Oil and honey stand for them.
+- **Sausage.** Jerky.
+- **Pie.** Meal or sweets.
+- **Cider.** Wine.
+- **Mortar and lime.** Stone and bricks.
+- **War rations.** Preserved food.
+- **Arrows.** Battle items are not goods (D-0993); an arrows battle item could draw planks and iron.
+- **Banners and coffins.** Too narrow; no rule would use them.
+- **Hay and animal feed, vinegar, waterskins, sleeping bags, plaster, pearls.** No use.
+
+**What the games do suggest are recipes, not goods:**
+- Oil rendered from meat, the games' tallow.
+- Soap from oil and lye, its real recipe. Ours is oil and flowers.
+- Basic clothes from wool, in four games.
+- Preserved food from fruit and honey (jam).
+- Dye from fruit (berries).
