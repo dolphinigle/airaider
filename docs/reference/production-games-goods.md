@@ -7,27 +7,28 @@ It builds on [crafting-and-economy-games.md](crafting-and-economy-games.md), whi
 **How to read this**
 
 - **Markers.** **[M]** means the fact is from the researcher's memory, not a fetched page. **[S]** means it came only from a search snippet, because the page refused the fetch. Treat both as unverified. Facts without a marker came from a fetched page or its wiki source.
-- **Access.** Fandom pages refuse direct fetches (HTTP 402), so they were read through the MediaWiki API. The Hooded Horse Against the Storm wiki, the Songs of Syx wiki.gg and the Farthest Frontier wiki refused all fetches; their facts come from guide sites that copy them, or from search snippets.
+- **Access.** Fandom pages refuse direct fetches (HTTP 402), so they were read through the MediaWiki API. The Hooded Horse Against the Storm wiki, the Songs of Syx wiki.gg and the Farthest Frontier wiki refused all fetches; their facts come from guide sites that copy them, or from search snippets. In a later check on the same day, the Songs of Syx wiki.gg's MediaWiki API (`songsofsyx.wiki.gg/api.php`) did answer. Section 4 uses it, together with game-data extracts on GitHub.
 - **Our goods.** Our goods, tiers and toggles are those in `docs/production-chains.html` (GATHER, MAKE, GOOD_TIER, NEEDS, TERROR, PRESTIGE) as of 2026-11-27.
 
 ## 1. The games
 
 ### Songs of Syx (Gamatron)
 
-- **Goods.** The foods are bread, eggs, fish, fruit, grain, meat, mushroom, ration and vegetable. The drinks are made at the Brewery. Herbs and opiates come from farms. The consumer goods are fabric, clothes, furniture, pottery and jewelry. The war goods are bows, falcatas, flanxes, plate and leather armour, shields, spears, warhammers and tools ([wiki.gg Resources](https://songsofsyx.wiki.gg/wiki/Resources)). There are no tiers as such: the better homes and the nobles consume more of the consumer goods [M].
-- **The race rule.** Each species has 3 or 4 preferred foods:
-  - **Cretonians**, who are vegetarian: fruit, vegetable, bread and mushroom.
+- **Goods.** Syx has 42 resources; the full list, checked against game-data extracts, is in [section 4](#4-songs-of-syx-the-full-resource-list-checked-2026-11-27). The foods are bread, eggs, fish, fruit, meat, mushroom, ration and vegetable; grain is a crop that is not edible raw. The drinks are Piva (grain beer) and Shedeh (fruit wine), both made at the Brewery. Herbs and opiates come from farms. The consumer goods are clothes and jewelry, both worn, plus fabric, furniture and pottery, which furnish homes and buildings. The war goods are bows, falcatas, flanxes, plate and leather armour, shields, spears, warhammers and war-beasts. Tools are a work good that workers equip ([wiki.gg Resources](https://songsofsyx.wiki.gg/wiki/Resources)). There are no tiers as such. The better homes and the nobles consume more of the consumer goods: for example, worn jewelry gives a citizen 0.5 standing and a noble 3 (section 4).
+- **The race rule.** Each species has 2 to 4 preferred foods. This list comes from game data (section 4) and replaces an earlier list taken from wikis that listed mushroom for Cretonians:
+  - **Cretonians**, who are vegetarian: vegetable, bread and fruit.
   - **Dondorians:** meat, fish and mushroom.
   - **Humans:** bread, meat, mushroom and eggs.
-  - **Amevia:** fish, eggs and vegetables.
-  - **Garthimi:** fish and meat.
-
-  The lists differ a little between wiki versions ([fandom Cretonian](https://songs-of-syx.fandom.com/wiki/Cretonian), [fandom Dondorian](https://songs-of-syx.fandom.com/wiki/Dondorian), [bloxodes races](https://bloxodes.com/wiki/songs-of-syx/races), [official wiki Food](https://songsofsyx.com/wiki/index.php/Food) [S]).
+  - **Amevia:** fish, vegetable and eggs.
+  - **Garthimi:** meat and fish.
+  - **Tilapi:** meat, fruit and eggs.
+  - **Argonosh** (not playable): meat, fish and eggs.
+  - **Cantor** (not playable): eggs, meat and fish.
   - **Food Stalls.** A species gets its extra fulfilment for its preferred foods only at a Food Stall. Having several of its preferred foods adds a health bonus and a variety bonus ([wiki.gg Food](https://songsofsyx.wiki.gg/wiki/Food)). A player reports that stocking only one or two of the liked foods left the score at 50% ([Steam](https://steamcommunity.com/app/1162750/discussions/0/6297799115131047674) [S]).
   - **Structures.** Each species also rates building materials. Dondorians: mountain 5.5×, grand 0.7, stone 0.5, wood 0. Cretonians: wood 1.0, grand 1.0, mountain 0.5. Each species also has its own religion and climate.
   - **Odd needs.** Some species have a need nobody else has: Cantors are recruited only above 5% Sculpture fulfilment, and Argonosh need four times the temple service ([bloxodes](https://bloxodes.com/wiki/songs-of-syx/races)).
 - **Lessons.**
-  - A people is defined by 3-4 liked goods drawn from one shared pool, and the pools overlap. Mushroom is liked by Cretonians, Dondorians and Humans, so a mushroom chain pays off for three peoples at once.
+  - A people is defined by 2-4 liked goods drawn from one shared pool, and the pools overlap. Meat is liked by six of the eight species and eggs by five, so a meat or egg chain pays off for most peoples at once. Mushroom (Humans and Dondorians) and vegetable (Cretonians and Amevia) each serve only two.
   - Full marks need all of the liked goods, not just one, so breadth is the goal.
   - A people can carry one odd need (Sculpture) that pulls in a chain nobody else uses.
 
@@ -284,12 +285,12 @@ It builds on [crafting-and-economy-games.md](crafting-and-economy-games.md), whi
 | Good | Tier | From | Building · skill | Serves | Scenario | Games |
 |---|---|---|---|---|---|---|
 | fruit (move) | 1 (was 2) | gathered | Farm, orchard · Nature | Food T1 | default; forest elves | Banished, Caesar III, Syx (Cretonians) |
-| mushrooms (move) | 1 (was 2) | gathered | Hunter's Lodge · Survival | Food T1; thrall Food T1 | default; cave dwellers' staple | DF plump helmet, Syx (3 species), Timberborn Iron Teeth, ATS |
+| mushrooms (move) | 1 (was 2) | gathered | Hunter's Lodge · Survival | Food T1; thrall Food T1 | default; cave dwellers' staple | DF plump helmet, Syx (Humans, Dondorians), Timberborn Iron Teeth, ATS |
 | fish (move) | 1 (was 2) | gathered | Hunter's Lodge, fishing · Survival | Food T1 | default; sea raiders | Anno 1800 Farmers, Anno 1404 Peasants, Anno 117 Sardines |
 | soup | 2 | mushrooms + water; or fish + water (fish soup) | Kitchen · Cooking | Food T2; thrall Food T2 | default; cave dwellers (mushroom soup) | designer; Frostpunk soup; ATS porridge takes mushrooms; ONI mushroom ladder |
 | porridge | 2 | grain + milk | Kitchen · Cooking | Food T2 | default; nobles' guard (breakfast) | ATS (Humans, Foxes, Frogs); Anno 117 Liberti |
 | flatbread | 2 | grain + oil | Kitchen · Cooking | Food T2 (bread, with salt and an oven, stays T3) | desert nomads; default | Anno 1800 Tortillas (Obreros) |
-| eggs | 2 | new raw: Pasture hens, fed grain | Pasture · Animal Handling | Food T2; input for pie and sweets | default | Syx (Humans, Amevia), ATS, Banished, ONI omelette |
+| eggs | 2 | new raw: Pasture hens, fed grain | Pasture · Animal Handling | Food T2; input for pie and sweets | default | Syx (5 of 8 species), ATS, Banished, ONI omelette |
 | smoked fish | 2 | fish + wood | Kitchen, smokehouse upgrade · Cooking | Food T2; it keeps, so it is not perishable | sea raiders; default | ONI smoked fish, Kenshi dried fish |
 | nuts | 1 | new raw: gathered | Farm, orchard · Nature | Food T1 | forest elves | Banished (walnut, pecan), Timberborn chestnuts |
 | dates | 1 | new raw: gathered | Farm, orchard · Nature | Food T1 | desert nomads only | Anno 1404 Nomads, Anno 117 Aegyptus, Pharaoh figs |
@@ -450,3 +451,98 @@ To show how scenarios would differ by their goods:
 5. **A people may drop, rename or invert a need** (the Orient has no Clothing; the Arctic's "Heat"; RimWorld's hemogen; Kenshi's Skeletons need repair; Going Medieval's Austere perk inverts the food ladder). For us, a scenario's need swap gets its own small 4-tier ladder: vampires' Blood (beast blood, thrall blood, blood wine, blood elixir) and the undead's Upkeep (embalming oil). An inverted ladder (monks, a prison) needs no new goods at all.
 6. **Top-tier goods come from outside** (Anno's cross-region luxuries, Pharaoh's ebony and ivory, Caesar's second wine). For us, a few T3-T4 goods can be trade-only in a scenario (coffee, spices, silk). This gives that scenario a reason to buy, with no building to design.
 7. **Higher tiers drop the lowest goods** (Anno 1800: Artisans stop wanting Fish). This is optional for us. It is a way to cap the toggle count as tiers grow, if the lists get long.
+
+## 4. Songs of Syx: the full resource list (checked 2026-11-27)
+
+**Sources.** The designer pasted the in-game resource table, and that paste is the authoritative list. It has 43 rows. One of them, "Garthimi" from the Garthimi Breeder, is the species itself, bred as a unit, so it is not a good. That leaves **42 resources**. Four fetched sources agree on the same 42:
+- the [wiki.gg Resources](https://songsofsyx.wiki.gg/wiki/Resources) page, read through its API;
+- a game-data extract made on 2026-01-17 for V70 ([schneiderlin/sos-mod `resources.edn`](https://github.com/schneiderlin/sos-mod/tree/main/output/wiki/data));
+- [nobody0/syx-vis `data/resources.js`](https://github.com/nobody0/syx-vis/tree/main/data), auto-generated from the game files, February 2026;
+- the `STORED_*` list in the modding guide [4rg0n race.md](https://github.com/4rg0n/songs-of-syx-mod-example/blob/main/doc/config/race.md), updated July 2026, after V71.
+
+The uses below come from the recipes and building data in those extracts, plus the wiki.gg page for each resource. **[mod]** marks a fact taken from a mod's copy of the V71 game files ([Songs of Anbennar](https://github.com/Amazonys/Songs-of-Anbennar) `V71/assets/init/race/home`, commit "V71 Init"). It matches wiki.gg's statements but was not checked against an install. Goods such as glass, salt, rope, planks, gold and rice, which players mention, come from mods (for example Songs of Spirit). They are not in vanilla.
+
+### 4a. The resources and their uses
+
+| Category | Resource (made by) | Use in Syx |
+|---|---|---|
+| Food | Bread (Bakery: grain + wood or coal) | Food Stall food; Ration input |
+| Food | Egg (Globdien Pasture) | food; keeps a long time |
+| Food | Fish (Fishery) | food; Ration input; fed at the Amevia nursery |
+| Food | Fruit (farm, orchard) | food; Shedeh input; fed at the Human and Tilapi nurseries |
+| Food | Meat (pastures, Hunter) | food; Ration input; fed at the Garthimi nursery |
+| Food | Mushroom (Mushroom Farm) | food |
+| Food | Vegetable (Vegetable Farm) | food; Ration input; fed at the Cretonian nursery |
+| Food | Ration (Rationmaker: bread, meat or fish + herb; fruit or vegetable + Shedeh) | army supply; the Asylum; also edible |
+| Drink | Piva (Brewery: grain + pottery + coal) | the Tavern (Thirst need); army supply |
+| Drink | Shedeh (Brewery: fruit + pottery + coal) | the Tavern; army supply; preserves Rations |
+| Material | Wood (Woodcutter) | building; bakery fuel; charcoal; furniture; paper; bows; shields |
+| Material | Stone (Stone Mine) | building; cut stone; makeshift spears and hammers |
+| Material | Cut Stone (Masonry) | fancy buildings; house upgrades; most later upgrades |
+| Material | Clay (Claypit) | pottery; consumed by the Laboratory (research); building; home furnishing |
+| Material | Coal (Coal Mine, Charcoaler) | fuel for the bakery, brewery, smelter and smithy; consumed by the Bath |
+| Material | Ore (Ore Mine) | metal |
+| Material | Metal (Smelter: ore + coal) | tools, weapons, armour, jewelry, machinery; building |
+| Material | Fibre (Cotton Farm, Onx Pasture) | fabric |
+| Material | Fabric (Weaver) | clothes; consumed by the Hospital; building (Tavern, Library, Stage, Inn); home furnishing; the Embassy |
+| Material | Leather (Auroch Pasture, Hunter) | clothes, leather armour, bows, shields; consumed by the Library (research) |
+| Material | Furniture (Carpenter: wood) | building and upkeep of most rooms; house upgrades; home furnishing; machinery |
+| Material | Pottery (Pottery: clay) | the brewery's jars; building (Food Stall, Market, Tavern, Inn); home furnishing |
+| Material | Paper (Papermaker: wood) | consumed by the School and Administration; builds the Embassy |
+| Material | Machinery (Mechanic: furniture + metal) | late room upgrades; catapults |
+| Material | Gem (Gem Mine) | jewelry; posh building upgrades; Humans like them stored |
+| Material | Sithilon (Sithilon Mine) | no practical use; Dondorians hoard it; the Embassy; Dondorian army supply |
+| Material | Herb (Herb Farm) | Ration preservative; consumed by restaurants |
+| Material | Opiate (Opiate Farm) | consumed by the Hospital (survival odds) |
+| Material | Livestock (pastures) | stocks new pastures; logistics buildings; Tilapi home furnishing |
+| Consumer | Clothes (Tailor: fabric or leather) | worn by citizens (warmth, standing); army supply |
+| Consumer | Jewelry (Jeweller: gem + metal) | worn (nobles get the most standing); home furnishing; the Embassy |
+| Consumer | Tool (Smithy: metal + coal) | equipped by workers for faster production |
+| Military | Bow; Leather Armour; Plate Armour; Shield; Spear; Warhammer; Falcata; Flanx; War-Beast | soldiers' equipment, through army supply; the War-Beast is a mount |
+
+### 4b. Compared with our goods
+
+Our side is GATHER, MAKE and GOOD_TIER in `docs/production-chains.html`, plus the goods the designer added in D-1103 point 517.
+
+| Syx resource | Our equivalent | Suggestion |
+|---|---|---|
+| Bread, Fish, Fruit, Meat, Mushroom, Vegetable | same | already have |
+| Egg | eggs (point 517) | already have |
+| Ration | preserved food, jerky (point 517) | covered |
+| Piva, Shedeh | beer, wine | already have |
+| Wood, Stone, Clay, Coal, Gem, Grain, Herb, Leather, Pottery | same (gems, herbs) | already have |
+| Ore, Metal | iron ore, iron, steel | already have |
+| Fibre, Fabric | flax, linen (wool, silk) | covered |
+| Cut Stone | bricks (point 517) | covered |
+| Paper | parchment, books (point 517) | covered |
+| Clothes | basic clothes, winterwear (point 517), and the rest | already have |
+| Jewelry | jewelry | already have |
+| Tool | iron tools, steel tools | already have |
+| Livestock | beasts | covered by beasts |
+| **Furniture** | none (planks, woodenware) | **worth adding.** It is Syx's most-used made good. For us it could be a T2-T3 building material between planks and iron, and a furnishing toggle (Salon, Guild Hall) |
+| **Machinery** | none (steel, steel tools) | **worth adding, optional:** a T4 building material ("mechanisms", from iron + planks) for late upgrades; it could also drive a siege battle item |
+| Sithilon | none (gems) | not fitting the default company; at most a scenario good, a hoard ore for a dwarf scenario |
+| Opiate | none | not fitting: the designer ruled "drug bad" (D-1103 point 336) |
+| Bow, armours, Shield, Spear, Warhammer, Falcata, Flanx | relics (gear); practice weapons | not fitting: our gear is relics |
+| War-Beast | beasts | covered by beasts; mounts are not a good for us |
+
+### 4c. Species preferences
+
+Syx gives each species its own goods in five places:
+
+- **Foods.** Section 1 lists each species' foods. Meat is liked by 6 of the 8 species and eggs by 5. Fish is liked by Amevia, Argonosh, Cantor, Dondorians and Garthimi; fruit by Cretonians and Tilapi; bread by Humans and Cretonians; mushroom by Humans and Dondorians; vegetable by Cretonians and Amevia.
+- **Drinks.** Dondorians want only Piva, and Tilapi only Shedeh. Every other species takes both. Both game extracts agree.
+- **Stored goods.** Humans want gems stored in warehouses, about 2-3 per human (wiki.gg Gem). Dondorians want Sithilon stored, and their army supply uses it (wiki.gg Sithilon; syx-vis races).
+- **Worn goods.** Clothes give citizens the most standing (7), and jewelry gives nobles the most (3) (syx-vis equipment).
+- **Home furnishings [mod]:**
+  - Humans: wood, furniture, fabric, jewelry and pottery.
+  - Dondorians: stone, wood, furniture, fabric, cut stone and Sithilon.
+  - Cretonians: wood, clay, furniture, fabric, pottery and gems.
+  - Amevia: cut stone, fish, leather and furniture.
+  - Tilapi: wood, leather, fabric, furniture, pottery and livestock (wiki.gg confirms the livestock).
+  - Garthimi: clay and stone.
+  - Cantor: cut stone and gems.
+  - Argonosh: clay and cut stone.
+
+  wiki.gg confirms in general terms that "some species" furnish their homes with clay or fabric.
+- **Lesson for us.** Syx differentiates its peoples with the same shared goods, not exotic ones: which foods, which drink, and what goes in the home. Only one good, Sithilon, exists for a single species.
