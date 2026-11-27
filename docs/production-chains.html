@@ -792,11 +792,11 @@ const PLAN = [
     ["woodenware", 2, [["wood"]], "turned cups, bowls and barrels"], ["planks", 1, [["wood"]], "sawn"], ["rope", 1, [["flax"]], "twisted"],
     ["pottery", 2, [["clay"]], "fired jugs, jars and pots"], ["furniture", 2, [["planks"]], "plain chairs, tables and cots"],
     ["practice weapons", 2, [["planks", "leather"]], "wooden swords with leather grips, worn out weekly"],
-    ["cushions", 3, [["linen", "wool"]], "linen stuffed with wool"], ["bombs", 3, [["pottery", "coal", "salt"]], "black powder in a clay pot: fireworks, blasting and battle bombs"],
+    ["cushions", 3, [["linen", "wool"]], "linen stuffed with wool"], ["bombs", 3, [["pottery", "coal", "fertilizer"]], "black powder in a clay pot, its saltpetre from manure beds: fireworks, blasting and battle bombs"],
     ["luxury furniture", 4, [["furniture", "cushions", "velvet"]], "upholstered in velvet: furniture two tiers up"]]],
   ["Tailor", "Tailoring", [
     ["linen", 1, [["flax"]], "woven"], ["rags", 1, [["hides"]], "hide wraps"],
-    ["leather", 2, [["hides", "wood"]], "tanned with bark"], ["basic clothes", 2, [["linen"], ["wool"]], "tunics and trousers"],
+    ["leather", 2, [["hides"]], "tanned hides"], ["basic clothes", 2, [["linen"], ["wool"]], "tunics and trousers"],
     ["boots", 2, [["leather"]], "stitched leather"], ["hats", 2, [["grain"], ["wool"]], "straw or felt"], ["rugs", 2, [["wool"]], "woven"],
     ["buckles", 3, [["leather", "iron"]], "belts, buckles and clasps: the fittings fine boots wear"], ["cloak", 3, [["wool", "oil"], ["velvet"]], "heavy wool oiled against the rain, or a velvet cloak"],
     ["gloves", 3, [["leather", "wool"]], "lined"], ["winterwear", 3, [["hides", "wool"]], "fur-lined"], ["velvet", 3, [["linen", "dye"]], "a dyed pile cloth woven from linen: linen two tiers up"],
@@ -804,7 +804,7 @@ const PLAN = [
   ["Smithy", "Smithing", [
     ["iron", 1, [["ore", "wood"], ["ore", "coal"]], "a bloomery over wood; coal once the Mine has it"],
     ["iron tools", 2, [["iron", "planks"]], "hafted"],
-    ["cages", 3, [["steel"]], "steel bars nothing breaks out of"], ["armaments", 3, [["iron", "planks", "leather"]], "blades, spear shafts and shields with leather grips"], ["glassware", 3, [["sand", "lye", "coal"]], "sand and ash in the furnace: the fine vessel; a T3 building material"],
+    ["cages", 3, [["steel", "rope"]], "steel bars lashed shut: nothing breaks out"], ["armaments", 3, [["iron", "planks", "leather"]], "blades, spear shafts and shields with leather grips"], ["glassware", 3, [["sand", "lye", "coal"]], "sand and ash in the furnace: the fine vessel; a T3 building material"],
     ["steel", 3, [["iron", "coal"]], "iron worked hotter with coal"], ["steel tools", 4, [["steel", "planks"]], "iron tools two tiers up"],
     ["mail", 4, [["steel", "linen", "buckles"]], "steel rings over a padded linen coat, buckled on"], ["machinery", 4, [["steel", "planks", "rope"]], "winches, pulleys and cranes; a T4 building material"],
     ["jewelry", 4, [["gems", "steel"]], "gems set in polished steel"]]],
@@ -829,8 +829,8 @@ const PLAN = [
     ["sweets", 4, [["bread", "cheese", "sugar", "fruit"]], "cheesecakes and fruit tarts"]]],
   ["Brewery", "Roguery", [
     ["juice", 1, [["fruit"]], "pressed"],
-    ["grog", 2, [["sugar", "water"]], "a rough sugar brew"], ["mead", 2, [["honey", "water"]], "the oldest drink"],
-    ["beer", 3, [["grain", "water", "herbs"]], "herbs are the gruit"], ["wine", 3, [["fruit", "woodenware"]], "aged in casks"],
+    ["grog", 2, [["sugar", "water"]], "a rough sugar brew"], ["mead", 2, [["honey", "woodenware"]], "honey wine aged in casks"],
+    ["beer", 3, [["grain", "herbs", "woodenware"]], "herbs are the gruit; brewed and kept in casks"], ["wine", 3, [["fruit", "woodenware"]], "aged in casks"],
     ["moonshine", 3, [["grog", "coal"], ["mead", "coal"]], "grog or mead distilled over a coal fire"],
     ["mulled wine", 4, [["wine", "honey", "herbs"]], "served hot"], ["liqueur", 4, [["moonshine", "juice", "sugar"]], "the refined one"]]],
   ["Shrine", "Spirit", [
