@@ -1317,3 +1317,10 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - leather is hides alone; bombs are pottery + coal + fertilizer (saltpetre from manure beds), so fertilizer has a recipe use and salt one fewer; cages are steel + rope;
     - water is now in 6 recipes (lye, gruel, soup, grog, holy water, frost essence);
     - still open: frost essence without water (and without another essence's input), incense without herbs, machinery without planks.
+
+589. **Frost essence and machinery; incense stays.** Claude proposed frost essence gems + salt + fertilizer or gems + salt + steel, incense sweet resin + wood, coal, flowers or alone, machinery steel + rope + oil or + leather, and charms wood + rope as rope's optional third use. The designer, verbatim: "gems + salt + fertilizer is good. incense being resin + herbs is fine then. machinery: steel + rope + oil is good." So:
+    - frost essence is gems + salt + fertilizer (saltpetre and salt, the old freezing mix); fertilizer is now in bombs and frost essence;
+    - machinery is steel + rope + oil (greased winches); planks drop to 6 recipes, oil rises to 7;
+    - incense keeps sweet resin + herbs; charms keep wood + herbs; rope stays in cages and machinery;
+    - water is in 5 recipes now (lye, gruel, soup, grog, holy water).
+
