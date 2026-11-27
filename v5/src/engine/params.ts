@@ -128,8 +128,8 @@ export const P = {
     rollsFrom: 6,            // D-0406: from here two independent rolls a week, bad then good
     perRollChance: { bad: 0.3, good: 0.45 }, // D-0406: a roll deals an event with this chance (the balancer's density knob)
     noneWeight: 2,           // D-0406: the roll's "none" entry against the type weights below (more none: fewer events)
-    spacing: { badGapWeeks: 2, maxQuietWeeks: 3 }, // D-0406: at least 2 weeks between bad events; no 3 empty weeks in a row (a good one is forced)
-    calmWeeks: 1,            // D-0406: the bad slot is skipped this many weeks after a hard week (a lost quest, an injury, a death, debt); D-1126: read when the week is drawn
+    spacing: { badGapWeeks: 2, maxQuietWeeks: 3 }, // D-0406: at least 2 weeks between bad events; no 3 empty weeks in a row (a good one is forced);
+    // D-1131 (D-1103 point 502): D-0406's calm after a hard week is removed, the bad roll runs every week its spacing allows
     cooldownWeeks: 8,        // D-0406: an event dealt within this many weeks has its weight cut ...
     cooldownCut: 0.1,        //   ... to this factor
     targetRepeatWeeks: 4,    // D-0406: no event on the same target (a building, a need, the quest, the Market ...) within this many weeks
@@ -149,8 +149,8 @@ export const P = {
     weights: {
       // D-1129 (balance.md R112; point 487, the escape "1 every 24 weeks, can be less" from the director's pool): the bad roll deals an event
       // on an eligible week at q = 0.3 W / (W + 2) and its 2-week spacing makes the next week ineligible, so the escape comes at
-      // 0.3 w / (1.3 (W0 + w) + 2) a week (W0 the other bad types, Market Closed out of its halt weeks): 1 in 24 at w = 6.26. The calm and its
-      // own 4-week target rule make it rarer ("can be less"). Was 4.85 (D-1127: the spacing left out, 1 in 30 with it). moodBad and moodGood:
+      // 0.3 w / (1.3 (W0 + w) + 2) a week (W0 the other bad types, Market Closed out of its halt weeks): 1 in 24 at w = 6.26. Its own 4-week
+      // target rule makes it rarer ("can be less"). Was 4.85 (D-1127: the spacing left out, 1 in 30 with it). moodBad and moodGood:
       // the mood roll's one type each (its own roll, no "none": their weight is never weighed against another)
       bad: { outputMild: 8, needDrain: 6, marketBad: 4, outputStrong: 3, regionBad: 3, bloodMoon: 1.5, dreadFog: 1, outputHuge: 1.125, outputDisaster: 0.258, escape: 6.26, moodBad: 1 },
       good: { outputMild: 8, needFree: 6, outputStrong: 3, regionBoon: 3, freeGoods: 3, freeTicket: 3.5, refugees: 2, freeTicketRare: 1.313, freeTicketTop: 0.492, outputHuge: 1.125, moodGood: 1 },
@@ -176,7 +176,10 @@ export const P = {
     dreadFogRewards: 1,      //   ... rewards +(1 / dreadFogHp - 1) = +100% (D-1129, balance.md R117: half HP is x 2 the threat, R101's HP x damage, so x 2 the pay keeps the share a budget, point 478); was 0.3
     regionFoes: 0.25,        // D-1126 (the Event list): a regional danger, foes +25%, rewards +25% on its region's quests (Foul Weather's 25%)
     regionGold: 0.25,        // D-1126 (the Event list): a regional boon, gold +25% on its region's quests (Favourable Omens' 25%)
-    windfallMercs: [1, 2],   // D-1103 point 478: the Windfall Cart's goods are worth "about one or two mercs' WP a week" (a merc's WP at the world level, quest/board questWp), rolled
+    // D-1103 point 478: the Windfall Cart's goods are worth "about one or two mercs' WP a week", rolled; D-1131 (point 505): a merc's WP as the
+    // Core Balancing Table reads it, base WP x (1 + the row's Effectiveness, P.contracts.effTarget) at the board's world level (was base WP at
+    // the raw Prestige rungs' level, a third to a half of it)
+    windfallMercs: [1, 2],
     refugees: [2, 3],        // D-1126 (the Event list): Refugees bring 2 or 3 free recruits, at the easy quests' star odds ("low-star")
     // D-1103 point 478: the rarer free tickets: their star at the odds of this many difficulties above the board's hardest open one (the
     // plain ticket's, D-1101 point 3), from this Prestige tier (P.quest.tierStart of the world level from the rungs: "mid" and "high" Prestige)
@@ -186,7 +189,7 @@ export const P = {
     reviewLines: 5,          // D-1126 (point 469): "Year N in review", the year's rarest memories on the new year's front page, this many (display only, Claude's)
     // D-1127 (point 494): company mood, minor headlines "about one every 4-6 weeks, good and bad evenly": the director's third roll a week
     // (after the bad and good rolls, so their draws and rates stay as they were), this chance (one in 5, the middle of 4-6), then good
-    // or bad at even odds, then an event by fit; the bad side skipped in the calm, as the bad roll is
+    // or bad at even odds, then an event by fit
     mood: { chance: 0.2, goodShare: 0.5 },
   },
 
@@ -198,7 +201,8 @@ export const P = {
     raidFromRungs: 3,
     raidEvery: [6, 8],       // point 487: then a raid every 6-8 weeks (rolled), on the bandits' own clock
     raidWeeks: 4,            // point 486: a raid's card is due in about 4 weeks (it stands this many weeks, its first one counted)
-    raidLevelUp: 1,          // point 486: a raid sits a level above the world, at the board's top open difficulty (the nightmare aside)
+    // point 501 (D-1131): a raid (and a debtor's) sits at the world level, at the board's top open difficulty (the nightmare aside); point
+    // 486's level above the world is dropped
     raidTake: [2, 3],        // point 486: left or lost, the raiders take 2-3x the raid's pay in gold (rolled), never units or buildings
     // point 487 ("on average maybe one raid every 18 weeks"): a faction at or below -10 rolls this chance a week, none while its own card
     // stands; left to its deadline the card blocks raidWeeks - 1 weeks, so the mean gap is 1 / p + 3 = 18 at p = 1 / 15 (D-1129, balance.md

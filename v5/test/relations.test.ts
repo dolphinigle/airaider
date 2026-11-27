@@ -274,20 +274,23 @@ describe('D-1123 a seeded game: the week step', () => {
     // D-1130: the real opening (D-1128's 6.34 / 7.14 / 11.24): the auto-player stocks its first winter (7.2 vegetables at week 9) and the
     // company lives (it emptied by week 15 before; D-1128 had pinned the old opening here). D-1129 (the director's star scheme: Refugees from
     // week 10, the 3★ shapes from 20, the 4½★ from 35; the escape's weight, a debtor's chance, a quest danger's foes on HP only): seed 2's
-    // director draws differently from week 3 (no Refugees before week 10), so its company and its ties differ: a rivalry, Quin Crane and Daphne Doukas
+    // director draws differently from week 3 (no Refugees before week 10), so its company and its ties differ: a rivalry, Quin Crane and Daphne Doukas.
+    // D-1131 (the director's calm removed, the Windfall Cart at the row's Merc WP): from its first changed draw the late weeks differ: the
+    // rivals bury the hatchet at week 27, a friendship with Cecily Doukas at week 30 (posted that week)
     expect(ties).toEqual([
       '5 Pell Fallow and Lian Zhao became friends (a good time at the base).',
       '6 Pell Fallow and Gale Vale became friends (a good time at the base).',
       '8 Lian Zhao and Gale Vale became rivals (a bad time at the base).',
       '12 Gale Vale and Quin Crane became friends (a good time at the base).',
       '20 Pell Fallow and Lian Zhao drifted apart.',
-      '23 Lian Zhao and Quin Crane became friends (a good time at the base).',
-      '24 Lian Zhao and Daphne Doukas became friends (a good time at the base).',
+      '27 Lian Zhao and Gale Vale buried the hatchet.',
+      '30 Lian Zhao and Cecily Doukas became friends (a good time at the base).',
     ]);
-    expect(s.report!.company).toBeUndefined(); // week 30 posted nothing
+    expect(s.report!.company).toEqual(['★★ Lian Zhao and Cecily Doukas became friends (a good time at the base).']); // week 30's notice
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      'friend of Gale Vale · 40 · 6 · good at the base (week 30)',
-      'on bad terms with Daphne Doukas · -12 · -3 · bad on the quest "Hunt in the crusade camp" (week 30)',
+      'friend of Gale Vale · 26 · 6 · bad at the base (week 30)',
+      'on bad terms with Quin Crane · -16 · 0 · bad on the quest "Scout the holy grotto" (week 30)',
+      'on bad terms with Lian Zhao · -7 · -4 · bad at the base (week 30)',
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

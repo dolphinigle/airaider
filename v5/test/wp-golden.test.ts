@@ -44,6 +44,12 @@
 // with E-0410's audit, Refugees from week 10: the first change is seed 1 week 9 start, 2 week 7 start, 3 week 6 start, 5 week 6 start (the
 // director's draw for a week before 10 without Refugees), 4 week 49 done (a draw past a moved gate), 6 week 8 done (a quest under a regional
 // danger, its foes' hits no longer scaled); regenerated.
+// And for D-1131 (2026-11-27, D-1103 points 501, 502, 505: a raid at the world level, the director's calm removed, the Windfall Cart a merc's
+// WP at the row's Effectiveness at the board's world level): the first change on every seed is the first Windfall Cart's goods at a week's
+// start (seed 1 week 3 start: water 6.90 -> 7.90; 2 week 7, 3 week 9, 4 week 9, 5 week 12, 6 week 9 start). Checked with the cart as before:
+// the calm's removal then moves seed 1 and 2 first at week 12 done, 3 week 10 done (wood 0.41 -> 0.21: a bad output event the calm had
+// skipped), 4 week 17 done, 5 week 18 done, 6 week 31 end; the raid's level moved no first change (the same with its level up kept);
+// regenerated.
 // unstaffed base value, D-0490) is the only reason to regenerate: `npx tsx test/wp-golden-gen.ts --write`, with a decision saying why.
 // Subset while working: WP_GOLDEN_SEEDS=1,2 npx vitest run test/wp-golden.test.ts (the full check takes ~4 min).
 import { readFileSync } from 'node:fs';

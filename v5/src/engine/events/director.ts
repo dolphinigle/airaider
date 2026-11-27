@@ -8,12 +8,12 @@
 // dice stream (the seed and that week), so the draw is the same whenever it is made. Every bad event posts a Rumour as far ahead as its
 // forecast, and forecasts always come true: an event drawn happens on its week. Good surprises need no forecast and stay hidden.
 // The pacing (D-0406, kept): nothing in weeks 1 and 2 · week 3 a scripted good event · week 4 nothing · week 5 a scripted bad one ·
-// from week 6 two independent rolls a week: bad (skipped for P.events.calmWeeks after a hard week, as known when the week is drawn, and
-// within the spacing of the last bad event), good; each deals an event with its perRollChance, picking a type among the weights and a
+// from week 6 two independent rolls a week: bad (skipped within the spacing of the last bad event; D-1131, D-1103 point 502: D-0406's
+// calm after a hard week removed), good; each deals an event with its perRollChance, picking a type among the weights and a
 // "none" entry (noneWeight), then a target by fit. No three weeks without an event: the third forces a good one. Scarier is rarer and
 // later: the type weights, the week gates (minWeek) and the scariness curve are P.events's.
 
-import { P } from '../params';
+import { P, workW } from '../params';
 import { chance, float, int, pick, seedRng, weighted } from '../rng';
 import { NEED_BUILDING } from '../data';
 import { FACTION_OF_RACE } from '../data/factions';
@@ -24,7 +24,8 @@ import { drawStarAtOdds, innLeans, newTicket, promiseLean, prepareUnit, pushFind
 import { freePens } from '../roster/captives';
 import { forgeOpen } from '../roster/forge';
 import { difficultyOdds, levelTier } from '../loot/table';
-import { hardOpen, mediumOpen, nightmareOpen, worldFromRungs } from '../quest/board';
+import { hardOpen, mediumOpen, nightmareOpen, worldFromRungs, worldLevel, worldSquad } from '../quest/board';
+import { effTarget } from '../contracts';
 import { hash, tally } from '../util';
 import { giftItem, giveItem, itemLabel } from '../inventory';
 import { addFavour } from '../factions';
@@ -101,12 +102,6 @@ export function pickEvent(s: GameState, good: boolean, taken: ReadonlySet<string
   return weighted(s.rng, cands.filter(x => x.d.key === key), x => x.w).d;
 }
 
-/** A hard week: a quest lost, someone hurt or dead, or the gold in debt (the history line of a resolved week). */
-export function isHardWeek(s: GameState): boolean {
-  const run = s.quest.run;
-  return !!run && (run.result === 'wipe' || run.result === 'failed' || Object.keys(run.injuries).length > 0) || s.gold < 0;
-}
-
 /** Draw one week ahead (`wk`) on that week's own stream: the pacing above, against the events already drawn and happened. */
 function drawWeek(s: GameState, wk: number, taken: Set<string>): void {
   const E = P.events, main = s.rng, ahead = (s.events.ahead ??= []), lead = wk - s.week;
@@ -119,13 +114,11 @@ function drawWeek(s: GameState, wk: number, taken: Set<string>): void {
   else if (wk >= E.rollsFrom) {
     const hist = history(s).filter(p => p.week < wk && !isMood(p));
     const lastOf = (good?: boolean): number => hist.filter(p => good === undefined || p.good === good).reduce((a, p) => Math.max(a, p.week), 0);
-    const calm = s.history.slice(-E.calmWeeks).some(h => h.hard);
-    if (!calm && wk - lastOf(false) >= E.spacing.badGapWeeks && chance(s.rng, E.perRollChance.bad)) add(pickEvent(s, false, taken, true, wk, lead));
+    if (wk - lastOf(false) >= E.spacing.badGapWeeks && chance(s.rng, E.perRollChance.bad)) add(pickEvent(s, false, taken, true, wk, lead));
     if (chance(s.rng, E.perRollChance.good)) add(pickEvent(s, true, taken, true, wk, lead));
     if (!picks.length && wk - lastOf() >= E.spacing.maxQuietWeeks) add(pickEvent(s, true, taken, false, wk, lead));
-    // D-1127 (point 494): company mood, the third roll (after the two, so their draws stay as they were): good or bad evenly, the bad
-    // side skipped in the calm as the bad roll is
-    if (chance(s.rng, E.mood.chance)) { const good = chance(s.rng, E.mood.goodShare); if (good || !calm) add(pickEvent(s, good, taken, false, wk, lead, true)); }
+    // D-1127 (point 494): company mood, the third roll (after the two, so their draws stay as they were): good or bad evenly
+    if (chance(s.rng, E.mood.chance)) add(pickEvent(s, chance(s.rng, E.mood.goodShare), taken, false, wk, lead, true));
   }
   for (const d of picks) ahead.push({ week: wk, id: d.id, target: d.target, good: d.good });
   s.rng = main;
@@ -167,10 +160,11 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
     case 'refugees': return recruits(int(s.rng, E.refugees[0]!, E.refugees[1]!), difficultyOdds('easy')); // "low-star": the easy quests' odds
     case 'item': { const it = giftItem(s); giveItem(s, it); return `Free consumable: ${itemLabel(it)} (see the Inventory).`; } // D-0970
     case 'goods': {
-      // point 478: worth about one or two mercs' WP a week (rolled), a merc's WP at the world level its Prestige rungs reach (it grows with Prestige)
+      // point 478: worth about one or two mercs' WP a week (rolled); D-1131 (point 505): a merc's WP as the Core Balancing Table reads it,
+      // base WP x (1 + the row's Effectiveness) at the board's world level (the level the quests and the Contracts Office read)
       const own = [...ownGoods(s)], good = own.length ? pick(s.rng, own) : 'wood';
       const share = E.windfallMercs[0]! + (E.windfallMercs[1]! - E.windfallMercs[0]!) * float(s.rng);
-      const level = Math.max(1, worldFromRungs(rungsPaid(s))), wp = share * (P.base.wpBase + P.quest.wpPerLevel * (level - 1));
+      const level = worldLevel(s, worldSquad(s)), wp = share * workW(level) * (1 + effTarget(level));
       const qty = Math.max(1, Math.round(wp / Math.max(0.5, goodValue(good))));
       s.stock[good] = (s.stock[good] ?? 0) + qty;
       return `${qty} ${good} added to the stock.`;
