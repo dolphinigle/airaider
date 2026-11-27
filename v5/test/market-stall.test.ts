@@ -42,9 +42,9 @@ describe('D-1138: the stall\'s families', () => {
     m.nodes[STALL_NODE('Cloth and Remedies', 1)] = 1;
     expect(stallGoods(s)).toContain('linen');
     m.nodes[STALL_NODE('Materials', 2)] = 1;
-    expect(stallGoods(s)).not.toContain('planks'); // no tier step yet: the T2 upgrade is dark
+    expect(stallGoods(s)).not.toContain('bricks'); // no tier step yet: the T2 upgrade is dark (D-1136: bricks, a T2 good; planks are T1 now)
     m.nodes.t2 = 1; m.tier = 2;
-    expect(stallGoods(s)).toContain('planks');
+    expect(stallGoods(s)).toContain('bricks');
   });
 });
 

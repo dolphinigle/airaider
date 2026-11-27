@@ -117,7 +117,7 @@ A captive gains value by training; a relic does not. A relic carries the value i
 
 - A workshop's slot asks its own Type, so its best worker can re-forge the relic it holds.
 - **A merc's room** asks one Type the AI picks to fit the merc (any of the nine; D-0589 as today). **A thrall's cell** asks Metalwork or Wearable (restraints or clothes), dealt.
-- To build (the goods rework's build): `RELIC_TYPES` and `TYPE_SKILLS` (one skill each) in `content.ts`, a relic's subtype field and the AI's pick, the fallback names from the subtypes (`RELIC_NOUN`), the slot table, Material Type leans and relic requests over the nine, the nine slot pictures.
+- Built (D-1136): `RELIC_TYPES`, `TYPE_SKILLS` (one skill each), `RELIC_SUBTYPES` and `SLOT_TYPE` in `content.ts`; `Relic.subtype` (hashed, the forge call's `kind` picks from the Type's list); the fallback names from the subtypes; Material Type leans and relic requests over the nine. The table's Prison entry is unused (the Prison has no building slot, only its cells'). The nine pictures stand in with the old eight's until drawn.
 
 ## Built (2026-11-22)
 

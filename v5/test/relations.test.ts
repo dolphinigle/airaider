@@ -298,19 +298,19 @@ describe('D-1123 a seeded game: the week step', () => {
       '5 Pell Fallow and Lian Zhao became friends (a good time at the base).',
       '6 Pell Fallow and Gale Vale became friends (a good time at the base).',
       '8 Lian Zhao and Gale Vale became rivals (a bad time at the base).',
-      // D-1136 (the goods rework: the new goods, Quarters, the required materials): the company and its squads differ from week 9 on
+      // D-1136 (the goods rework: the new goods, Quarters, the required materials; merged over D-1138's stall): the company and its squads differ from week 9 on
       '18 Pell Fallow and Lian Zhao drifted apart.',
-      '23 Edda Greaves and Isabel Doukas became friends (a good time at the base).',
+      '23 Lian Zhao and Gale Vale buried the hatchet (a good time at the base).',
+      '25 Pell Fallow and Maud Crane became friends (a good time at the base).',
+      '25 Gale Vale and Bogdan Lund became friends (a good time at the base).',
       '26 Pell Fallow and Gale Vale drifted apart.',
-      '26 Edda Greaves and Isabel Doukas became good friends (a good time at the base).',
-      '29 Pell Fallow and Gale Vale became friends (a good time at the base).',
-      '30 Lian Zhao and Isabel Doukas became friends (a good time at the base).',
+      '26 Gale Vale and Maud Crane became friends (a good time at the base).',
     ]);
-    expect(s.report!.company?.length).toBe(1); // D-1136: week 30's friendship (Lian Zhao and Isabel Doukas) is posted that week
+    expect(s.report!.company).toBeUndefined(); // D-1076: no tie notice in week 30
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      'friend of Gale Vale · 29 · 6 · bad at the base (week 30)', // D-1136: the company moved (above)
-      'on good terms with Isabel Doukas · 10 · -1 · good at the base (week 29)',
-      'on bad terms with Lian Zhao · -8 · -4 · bad at the base (week 29)',
+      'friend of Maud Crane · 29 · 3 · good at the base (week 30)', // D-1136: the company moved (above)
+      'on good terms with Gale Vale · 18 · 6 · good at the base (week 29)',
+      'on good terms with Bogdan Lund · 6 · 2 · good on the quest "Clear the holy grotto" (week 30)',
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {
