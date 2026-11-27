@@ -291,21 +291,25 @@ describe('D-1123 a seeded game: the week step', () => {
     // week 25, and week 30's notice is Pell Fallow's rivalry with Quin Crane
     // D-1076 (the manpower limit follows the Prestige held with everyone home): the company's hires differ, so Lian Zhao and Quin Crane
     // become friends at week 23 and the late notices move
+    // D-1138 (the stall sells goods only, any amount, no weekly wares drawn): seed 2's dice move from week 5 (its Market stands from week 4),
+    // so its hires and ties differ from week 12: Edda Rook joins the ties, and the late notices move
     expect(ties).toEqual([
       '5 Pell Fallow and Lian Zhao became friends (a good time at the base).',
       '6 Pell Fallow and Gale Vale became friends (a good time at the base).',
       '8 Lian Zhao and Gale Vale became rivals (a bad time at the base).',
-      '12 Gale Vale and Quin Crane became friends (a good time at the base).',
-      '18 Lian Zhao and Sigrid Vik became friends (a good time at the base).',
-      '20 Pell Fallow and Lian Zhao drifted apart.',
-      '23 Lian Zhao and Quin Crane became friends (a good time at the base).',
-      '25 Lian Zhao and Gale Vale buried the hatchet.',
+      '17 Gale Vale and Edda Rook became friends (a good time at the base).',
+      '19 Pell Fallow and Lian Zhao drifted apart.',
+      '19 Pell Fallow and Edda Rook became rivals (a bad time at the base).',
+      '25 Pell Fallow and Edda Rook buried the hatchet (a good time at the base).',
+      '26 Pell Fallow and Gale Vale drifted apart.',
+      '29 Pell Fallow and Gale Vale became friends (a good time at the base).',
+      '29 Lian Zhao and Gale Vale buried the hatchet.',
     ]);
     expect(s.report!.company).toBeUndefined(); // D-1076: no tie notice in week 30 now
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      'friend of Gale Vale · 35 · 6 · good at the base (week 30)',
-      'on bad terms with Lian Zhao · -11 · -4 · bad at the base (week 30)',
-      'on bad terms with Sigrid Vik · -9 · -1 · good at the base (week 29)',
+      'friend of Gale Vale · 20 · 6 · good at the base (week 29)',
+      'on good terms with Edda Rook · 18 · 2 · good at the base (week 30)',
+      'on bad terms with Lian Zhao · -8 · -4 · bad at the base (week 30)',
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {
