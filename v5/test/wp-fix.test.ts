@@ -18,7 +18,7 @@ function rich(): GameState {
   const s = newGame({ seed: 2 });
   s.phase = 'plan';
   s.gold = 1e6;
-  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) s.stock[g] = 1e3;
+  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e3;
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1000;
   for (const b of ['Garden', 'Mess Hall', 'Farm']) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
@@ -70,9 +70,9 @@ describe('the assign preview reads the tile\'s projection (review fix 1, 4)', ()
 
   it('a running toggle the stock covers counts in "to" as it does in the real week', () => withP(() => P.base, { toggleNet: [0.5, 0.5, 0.5] }, () => {
     const s = rich();
-    s.stock.water = 1e3;
-    for (const node of ['t2', 'toggle:Watering']) { const c = choices(onCard(s, 'Farm')).find(x => x.cmd.t === 'buy' && x.cmd.node === node); if (c) run(s, c.cmd as BaseCommand); }
-    s.base.buildings.Farm!.toggles['toggle:Watering'] = true;
+    s.stock.fertilizer = 1e3; // D-1136: the Farm's T2 toggle is Fertilizing (DEFAULT)
+    for (const node of ['t2', 'toggle:Fertilizing']) { const c = choices(onCard(s, 'Farm')).find(x => x.cmd.t === 'buy' && x.cmd.node === node); if (c) run(s, c.cmd as BaseCommand); }
+    s.base.buildings.Farm!.toggles['toggle:Fertilizing'] = true;
     expect(buildingWp(s, 'Farm').parts.some(p => p.label === 'Switched-on goods')).toBe(false); // nobody works it yet: the toggle idles
     const c = assigns(s, 'Farm')[0]!, pv = c.preview as Pv;
     run(s, c.cmd as BaseCommand);
@@ -80,7 +80,7 @@ describe('the assign preview reads the tile\'s projection (review fix 1, 4)', ()
     expect(real.parts.some(p => p.label === 'Switched-on goods' && p.value > 0)).toBe(true);
     expect(pv.to).toBeCloseTo(real.wp, 1);
     expect(pv.to).toBeCloseTo(real.wp, 1);
-    s.base.buildings.Farm!.toggles['toggle:Watering'] = false;
+    s.base.buildings.Farm!.toggles['toggle:Fertilizing'] = false;
     expect(buildingWp(s, 'Farm').wp).toBeLessThan(real.wp - 0.05); // the toggle is a real share of the figure the preview carries
   }));
 });

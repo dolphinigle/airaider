@@ -9,7 +9,7 @@ import { openRooms } from './unlock-helpers';
 import type { GameState, Merc, Relic } from '../src/engine/types';
 
 const relic = (id: string, extra: Partial<Relic> = {}): Relic => ({
-  id, name: `Relic ${id}`, type: 'Equipment', star: 2, value: 0, craftsmanship: 5, qualities: [], traits: [], slot: null, text: '', ...extra,
+  id, name: `Relic ${id}`, type: 'Wearable', star: 2, value: 0, craftsmanship: 5, qualities: [], traits: [], slot: null, text: '', ...extra,
 });
 /** A merc with no trait or injury shifts, so its attribute reads as rolled. */
 function plain(s: GameState): Merc {

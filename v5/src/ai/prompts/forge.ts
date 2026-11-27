@@ -12,7 +12,7 @@ export function forgePrompt(r: ForgeReq): AiPrompt {
     ...(r.traits.length ? [`It came out ${list(r.traits)}.`] : []),
     '',
     `kind: what it is, one of ${list(r.kinds)}.`,
-    'name: two to four words naming it, with its look.',
+    'name: two to four words naming it as that kind, with its look.',
     LINE,
   ].join('\n');
   // relics.md section 10 (D-1136): the model picks the relic's subtype (flavour) from its Type's list, before it names it

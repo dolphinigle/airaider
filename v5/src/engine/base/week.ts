@@ -415,6 +415,9 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
           const eff = i.node ? (ne[i.node] ?? 1) : 1;
           if (!i.goods.length) { items.push({ tier: i.tier, own: i.tier, good: null, cover: 1, eff }); continue; } // a room or service (Common Room, Den)
           const g = free ? i.goods[0]! : itemGood(s, u, i.goods);
+          // D-1136 (D-1103 points 531, 540): Quarters starts at zero stock with no penalty and its goods are extras: a good the stock lacks is
+          // left out of the basket (no shortage named, nothing scored), as the merc's own picks are
+          if (g && need === 'Quarters' && !free && !((s.stock[g] ?? 0) > EPS)) continue;
           if (g) items.push({ tier: goodLevel(s, need, g, i.tier), own: i.tier, good: g, cover: 1, eff }); // D-0931: drawn and scored at its spending level
         }
         // D-1103 points 538-540 (D-1136): a merc's own Quarters goods, beside the fixed ones: a tier's picks once that tier's fixed item is

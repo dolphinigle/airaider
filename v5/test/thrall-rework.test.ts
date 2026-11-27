@@ -70,7 +70,7 @@ describe('D-1063: the buildings', () => {
     for (const k of [0, 1, 5]) expect(nodeCost(TORTURE, slot, k).prestige).toBe(0);
     expect(JOBS[TORTURE]![0]).toMatchObject({ name: 'Thrall master', skill: 'Intimidation', who: 'merc', max: null });
     const toggles = treeOf(TORTURE).filter(n => n.kind === 'toggle').map(n => [n.label, n.tier, n.consumes, n.item ?? null]);
-    expect(toggles).toEqual([['Rawhide Whips', 2, ['hides'], null], ['Chains', 3, ['iron'], null], ['Shock Collars', 4, ['lightning essence'], null]]);
+    expect(toggles).toEqual([['Whips', 2, ['leather'], null], ['Truth Serum', 3, ['poison'], null], ['Shock', 4, ['lightning essence'], null]]); // D-1136: DEFAULT.toggles
     expect(treeOf(TORTURE).some(n => n.id === 'special:supplies3')).toBe(true);
   });
 });
@@ -148,7 +148,7 @@ describe('D-1063, D-1064: three thrall needs from goods only', () => {
     }
     expect(needItems('ThrallFood').filter(i => i.tier === 1).map(i => i.goods[0])).toEqual(['vegetables', 'water']);
     expect(needItems('Discipline').filter(i => i.tier === 1).map(i => i.goods[0])).toEqual(['wood', 'flax']);
-    expect(needItems('Wellbeing').filter(i => i.tier === 1).map(i => i.goods[0])).toEqual(['herbs', 'linen']);
+    expect(needItems('Wellbeing').filter(i => i.tier === 1).map(i => i.goods[0])).toEqual(['herbs', 'rags']); // D-1136: DEFAULT
   });
   it('a dread item draws one whole size at its spending level (as a merc item), not its tiers\' slices', () => {
     for (let l = 1; l <= 4; l++) for (let own = 1; own <= l; own++) expect(itemWp('Discipline', l, own)).toBe(P.morale.dreadLevelWp[l - 1]);
@@ -179,7 +179,7 @@ describe('D-1063: the cell relic mirrors the room relic', () => {
     b.tier = 2; b.nodes.t2 = 1; b.nodes.relic = 1;
     const slot = { kind: 'cell', index: b.rooms.findIndex(r => r.occupant === t!.id) } as const;
     expect(slotOpen(s, slot)).toBe(true);
-    const r: Relic = { id: 'r1', name: 'Old Chain', type: 'Restraint', star: 2, value: 0, craftsmanship: 2, qualities: [], traits: [], slot, text: '' };
+    const r: Relic = { id: 'r1', name: 'Old Chain', type: 'Metalwork', star: 2, value: 0, craftsmanship: 2, qualities: [], traits: [], slot, text: '' };
     s.roster.relics.push(r);
     const plain = roomRelicMorale(s, t!);
     expect(plain).toBeCloseTo(slotScore(r, slotWants(s, slot)) * P.morale.cellRelicPerPoint * valueBonus(r) * slotEff(s, slot)); // Value's bonus (relics.md section 4)

@@ -18,7 +18,7 @@ a.skills.Smithing = { star: 3, level: 9, xp: 0 };
 b.skills.Crafting = { star: 2, level: 5, xp: 0 };
 b.skills.Cooking = { star: 3, level: 5, xp: 0 };
 s.base.buildings.Forge!.jobs[0]!.workers = [a.id];
-for (const [star, value] of [[4, 120], [3, 300], [2, 40]] as const) s.roster.materials.push(newMaterial(s, star, value, `Unidentified material ${'★'.repeat(star)}: a strange find`, [{ group: 'Trait', kind: 'Type', name: 'Tool', strength: 'probably' }, { group: 'Skill', name: 'Smithing', strength: 'guaranteed' }]));
+for (const [star, value] of [[4, 120], [3, 300], [2, 40]] as const) s.roster.materials.push(newMaterial(s, star, value, `Unidentified material ${'★'.repeat(star)}: a strange find`, [{ group: 'Trait', kind: 'Type', name: 'Metalwork', strength: 'probably' }, { group: 'Skill', name: 'Smithing', strength: 'guaranteed' }]));
 // a loose relic of the first building slot's Type, for the Stock screen's placement panel and a re-forge
 const ask = s.base.buildings['Work Yard']!.relicAsk[0]!;
 const loose: Relic = {

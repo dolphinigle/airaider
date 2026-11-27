@@ -129,7 +129,7 @@ describe('loop.md checklist: the week', () => {
     const s0 = newGame({ seed: 5 }), ev: GameEvent[] = [];
     s0.screen = { name: 'base' };
     s0.gold = 1e6;
-    for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) s0.stock[g] = 1e4;
+    for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s0.stock[g] = 1e4;
     applyBaseCommand(s0, { t: 'build', building: 'Library' }, ev);
     s0.base.prestige.held = 1000;
     s0.base.buildings.Forge = forgeBuilding(9);

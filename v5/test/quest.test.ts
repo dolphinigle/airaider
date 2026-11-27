@@ -347,7 +347,7 @@ describe('a run (quests.md "A run")', () => {
     const s = hardGame(24);
     const q = clone(s.quest.board.find(q => q.difficulty === 'hard')!);
     const m = s.roster.mercs[0]!, clamp = P.quest.checkClamp;
-    const drop = s.quest.board.flatMap(questDrops).find(d => d.kind !== 'box')!; // a box's gold comes home with the quest's
+    const drop = s.quest.board.flatMap(questDrops).find(d => d.kind !== 'box') ?? { kind: 'goods' as const, good: 'wood', qty: 2, value: 2, tier: 1 }; // a box's gold comes home with the quest's (D-1136: this seed's board may hold none, then a goods drop)
     const rest = { kind: 'goods' as const, good: 'stone', qty: 3, value: 3, tier: 0 };
     // the reward check holding the piece, a fight, then the treasure
     q.nodes = [{ kind: 'check', skill: 'Athletics', place: 'Sunken chest', prize: { kind: 'drop', drop }, ends: false }, { kind: 'fight', foes: 2, boss: true, gold: 11 }, { kind: 'treasure', gold: 50, drops: [rest] }];

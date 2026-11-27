@@ -29,7 +29,7 @@ function rich(s: GameState): GameState {
   s.gold = 1e6; s.base.prestige.held = 1e4;
   s.base.buildings.Library ??= makeBuilding('Library', 21);
   for (const g of Object.keys(s.stock)) s.stock[g] = 1e4;
-  for (const g of ['wood', 'stone', 'planks', 'bricks', 'tools', 'iron']) s.stock[g] = 1e4;
+  for (const g of ['wood', 'stone', 'clay', 'planks', 'bricks', 'furniture', 'tools', 'iron']) s.stock[g] = 1e4; // D-1136: every line's T1-T2 materials
   return s;
 }
 
@@ -82,20 +82,19 @@ describe('D-1016: a Morale building\'s worker place is an upgrade at its place t
     expect(activeSlots(activeNodes(t, t.base.buildings['Torture Chamber']!), 0, 'Torture Chamber')).toBe(1);
   });
 
-  it('the tier step opens no place; the upgrade does; the Common Room\'s second Entertainer place is bought after it', () => {
+  it('the tier step opens no place; the upgrade does; the Common Room has one Entertainer place', () => {
     const s = rich(withBuilding('Mess Hall', 1)), ev: GameEvent[] = [];
     applyBaseCommand(s, { t: 'buy', building: 'Mess Hall', node: 't2' }, ev);
     expect(s.base.buildings['Mess Hall']!.jobs[0]!.slots).toBe(0);
     applyBaseCommand(s, { t: 'buy', building: 'Mess Hall', node: PLACE_NODE }, ev);
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
     expect(s.base.buildings['Mess Hall']!.jobs[0]!.slots).toBe(1);
-    const c = rich(withBuilding('Common Room', 2)), cr = c.base.buildings['Common Room']!, slot = treeOf('Common Room').find(x => x.id === 'slot0')!;
-    expect(nodeState(c, cr, slot).blocked).toBe(`needs ${placeName('Common Room')}`);
+    // D-1136 (D-1103 point 532): the Common Room has one Entertainer like every need building: its place upgrade, and no second slot
+    const c = rich(withBuilding('Common Room', 2)), cr = c.base.buildings['Common Room']!;
+    expect(treeOf('Common Room').some(x => x.id === 'slot0')).toBe(false);
     applyBaseCommand(c, { t: 'buy', building: 'Common Room', node: PLACE_NODE }, ev);
-    expect(nodeState(c, cr, slot).blocked).toBeNull();
-    applyBaseCommand(c, { t: 'buy', building: 'Common Room', node: 'slot0' }, ev);
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
-    expect(activeSlots(activeNodes(c, cr), 0, 'Common Room')).toBe(2);
+    expect(activeSlots(activeNodes(c, cr), 0, 'Common Room')).toBe(1);
   });
 });
 

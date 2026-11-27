@@ -30,7 +30,7 @@ function openBuildingSlots(s: GameState): void {
 /** The merc's room slot. */
 const roomOf = (s: GameState, m: { id: string }): Extract<RelicSlotRef, { kind: 'room' }> => ({ kind: 'room', index: s.base.buildings.Dormitory!.rooms.findIndex(r => r.occupant === m.id) });
 /** A Type the slot does not take. */
-const offType = (ask: RelicType[]): RelicType => (['Restraint', 'Provision', 'Furniture', 'Equipment'] as RelicType[]).find(t => !ask.includes(t))!;
+const offType = (ask: RelicType[]): RelicType => (['Metalwork', 'Food', 'Furniture', 'Wearable'] as RelicType[]).find(t => !ask.includes(t))!;
 
 describe('the dealt Types (D-0427 rule 10, D-0431)', () => {
   it('every slot asks exactly one Type from its kind\'s list, the same for the same seed (D-0589)', () => {
@@ -42,7 +42,8 @@ describe('the dealt Types (D-0427 rule 10, D-0431)', () => {
     }
     for (const name of Object.keys(a.base.buildings)) expect(a.base.buildings[name]!.relicAsk).toEqual(b.base.buildings[name]!.relicAsk);
     expect(a.base.buildings['Work Yard']!.relicAsk.length).toBeGreaterThan(0);
-    expect(a.base.buildings.Dormitory!.relicAsk).toEqual([]); // housing: its slots are its rooms'
+    expect(a.base.buildings.Dormitory!.relicAsk).toEqual(['Furniture']); // D-1136: Quarters' building has a slot (the slot table); the Prison's are its cells'
+    expect(a.base.buildings['Work Yard']!.relicAsk).toEqual(['Wearable']); // relics.md section 10: the table, not dealt
     const r1 = seedRng(5), r2 = seedRng(5), lens = new Set<number>(), seen = new Set<string>();
     for (let i = 0; i < 60; i++) {
       const x = dealAsk(r1, 'cell');
@@ -65,7 +66,7 @@ describe('the dealt Types (D-0427 rule 10, D-0431)', () => {
   it('a thrall\'s cell asks from the cell list; nobody has an equipped slot (D-1022); the ask never changes by itself', () => {
     let s = openRooms(newGame({ seed: 3 }));
     const t = newMerc(s, { thrall: true });
-    expect(Object.keys(P.slots.askTypes)).toEqual(['building', 'room', 'cell']);
+    expect(Object.keys(P.slots.askTypes)).toEqual(['room', 'cell']); // D-1136: a building's slot reads the slot table (SLOT_TYPE)
     expect('equipAsk' in t || 'equipAsk' in s.roster.mercs[0]!).toBe(false);
     expect(t.roomAsk.every(x => P.slots.askTypes.cell.includes(x))).toBe(true);
     const before = JSON.stringify(s.roster.mercs.map(m => m.roomAsk));
@@ -81,7 +82,7 @@ describe('the dealt Types (D-0427 rule 10, D-0431)', () => {
     const { s: t } = run(s, { t: 'build', building: 'Library' });
     expect(t.rng).not.toEqual(before);
     expect(t.base.buildings.Library!.relicAsk.length).toBeGreaterThan(0);
-    expect(t.base.buildings.Library!.relicAsk.every(x => P.slots.askTypes.building.includes(x))).toBe(true);
+    expect(t.base.buildings.Library!.relicAsk).toEqual(['Literature']); // relics.md section 10 (D-1136): the slot table, not dealt
     expect(step(s, { t: 'build', building: 'Library' }).state.base.buildings.Library!.relicAsk).toEqual(t.base.buildings.Library!.relicAsk); // same state, same deal
   });
 });
@@ -123,8 +124,8 @@ describe('placing a relic: only a Type the slot asks for fits (D-0427)', () => {
     const i = h.rooms.findIndex(r => !r.occupant);
     expect(i).toBeGreaterThanOrEqual(0);
     const a = newMerc(s), b = newMerc(s);
-    a.roomAsk = ['Decor']; b.roomAsk = ['Tool'];
-    s.roster.relics.push(relic('r821', 'Decor', { slot: { kind: 'room', index: i } }));
+    a.roomAsk = ['Artwork']; b.roomAsk = ['Metalwork'];
+    s.roster.relics.push(relic('r821', 'Artwork', { slot: { kind: 'room', index: i } }));
     s.roster.mercs.push(a);
     expect(houseUnit(s, a.id, false)).toBeNull();
     expect(s.roster.relics[0]!.slot).toEqual({ kind: 'room', index: i });
@@ -137,7 +138,7 @@ describe('placing a relic: only a Type the slot asks for fits (D-0427)', () => {
 
 describe('the room relic\'s skill and attribute bonus, folded with its Morale (D-1022; was the equipped relic\'s, D-0431)', () => {
   it('a Skill quality raises a held skill\'s working level 0.4 a star, an Attribute quality its attribute 0.5 a star, with no cap; Combat Melee and Ranged (D-0561 item 12)', () => {
-    const r = relic('r831', 'Decor', { qualities: [{ group: 'Skill', value: 'Cooking', star: 2 }, { group: 'Attribute', value: 'STR', star: 1.5 }, { group: 'Skill', value: 'Combat', star: 5 }, { group: 'Style', value: 'Gothic', star: 3 }] });
+    const r = relic('r831', 'Artwork', { qualities: [{ group: 'Skill', value: 'Cooking', star: 2 }, { group: 'Attribute', value: 'STR', star: 1.5 }, { group: 'Skill', value: 'Combat', star: 5 }, { group: 'Style', value: 'Gothic', star: 3 }] });
     const e = roomEffect(r), vb = (x: number): number => Math.round(x * (1 + P.relic.valueBonus)); // relics.md section 4: x Value's bonus (1★: x1.03)
     expect(P.slots.attrPerStarTenths).toBe(5); // D-1048: a Skill quality's tenths come from the relic star table (roomSkillTenths)
     expect(e.skills.Cooking).toBe(vb(roomSkillTenths(2, 1))); // D-0457: tenths (0.8 is 8)
@@ -149,13 +150,13 @@ describe('the room relic\'s skill and attribute bonus, folded with its Morale (D
     expect(e.fight?.Ranged).toBeCloseTo(share(5), 9);
     expect(e.fight?.Magic).toBeUndefined();
     expect(e.fight?.Spirit).toBeUndefined();
-    const mg = roomEffect(relic('r833', 'Decor', { qualities: [{ group: 'Skill', value: 'Magic', star: 1 }] }));
+    const mg = roomEffect(relic('r833', 'Artwork', { qualities: [{ group: 'Skill', value: 'Magic', star: 1 }] }));
     expect([mg.fight?.Magic, mg.fight?.Spirit, mg.fight?.Melee]).toEqual([share(1), share(1), undefined]);
     // D-1022: no cap: two Cooking qualities of 5★ and 4★ add 3.6 levels (was capped at 2), a 5★ CON quality 2.5 (was 2)
-    expect(roomEffect(relic('r834', 'Decor', { qualities: [{ group: 'Skill', value: 'Cooking', star: 5 }, { group: 'Skill', value: 'Cooking', star: 4 }] })).skills.Cooking).toBe(vb(roomSkillTenths(5, 1)) + vb(roomSkillTenths(4, 1)));
-    expect(roomEffect(relic('r832', 'Decor', { qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(vb(25));
+    expect(roomEffect(relic('r834', 'Artwork', { qualities: [{ group: 'Skill', value: 'Cooking', star: 5 }, { group: 'Skill', value: 'Cooking', star: 4 }] })).skills.Cooking).toBe(vb(roomSkillTenths(5, 1)) + vb(roomSkillTenths(4, 1)));
+    expect(roomEffect(relic('r832', 'Artwork', { qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(vb(25));
     // relics.md section 4: a quality works at most at the Craftsmanship
-    expect(roomEffect(relic('r835', 'Decor', { craftsmanship: 2, qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(vb(10));
+    expect(roomEffect(relic('r835', 'Artwork', { craftsmanship: 2, qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(vb(10));
   });
   it('a relic in its room moves the merc\'s effLevel, attributes and Power through step, and still gives its Morale; taking it out undoes it; a dismissed merc leaves it in the room', () => {
     let s = openRooms(newGame({ seed: 9 }));

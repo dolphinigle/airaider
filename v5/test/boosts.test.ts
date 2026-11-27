@@ -21,7 +21,7 @@ function base(seed = 1): GameState {
   const s = newGame({ seed });
   s.phase = 'plan';
   s.gold = 1e7;
-  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) s.stock[g] = 1e4;
+  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e4;
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1000;
   for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = [];
@@ -114,7 +114,7 @@ describe('D-1018 (amends D-0453, D-0549): a production good\'s gold levels, +10%
     const s = newGame({ seed: 2 });
     s.phase = 'plan';
     s.gold = 1e5;
-    expect(boostView(s).every(v => v.blocked === 'build the Library first')).toBe(true);
+    expect(boostView(s).every(v => v.blocked === 'build a Prestige building first (the Library)')).toBe(true); // D-1136 (D-1103 point 557): any Prestige building opens it
     expect(choices(research(s)).some(c => c.cmd.t === 'boost')).toBe(false);
     run(s, { t: 'build', building: 'Library' });
     s.base.prestige.held = 100;
@@ -209,7 +209,7 @@ describe('D-0491, D-1018: no Effectiveness node; a building-wide gold level, gol
     const c0 = choices(research(s)).find(c => c.cmd.t === 'goldLevel' && c.cmd.building === 'Library')!;
     expect(c0.id).toMatch(/^gb\d+$/);
     expect(c0.preview).toMatchObject({ gold: g.baseGold, prestige: g.prestige });
-    expect(choices(research(s)).some(c => c.cmd.t === 'goldLevel' && ['Farm', 'Work Yard', 'Dormitory'].includes(c.cmd.building))).toBe(false);
+    expect(choices(research(s)).some(c => c.cmd.t === 'goldLevel' && ['Farm', 'Work Yard', 'Prison'].includes(c.cmd.building))).toBe(false); // D-1136: the Dormitory (Quarters' building) has gold levels now
     const before = buildingMods(s, lib, activeNodes(s, lib), 0), gold = s.gold, inUse = prestigeInUse(s);
     run(s, { t: 'goldLevel', building: 'Library' });
     expect(lib.goldLevels).toBe(1);
@@ -341,7 +341,7 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
   it('before the Library: Ready now points to the Base; the cards list only their place buys (rooms, Job places) and point to Research', () => {
     const shut = show(research(newGame({ seed: 1 })));
     expect(shut).toMatch(/◆ closed \(build the Library\)/);
-    expect(shut).toMatch(/^READY NOW: build the Library first \(on the Base screen\)$/m); // a building is built on the Base screen only (the designer, 2026-11-14)
+    expect(shut).toMatch(/^READY NOW: build a Prestige building first \(the Library, on the Base screen\)$/m); // D-1136: any Prestige building opens research (point 557) // a building is built on the Base screen only (the designer, 2026-11-14)
     expect(shut).not.toMatch(/\[bd\d+\]/);
     const s = late();
     const card = { ...s, screen: { name: 'building' as const, id: 'Work Yard', from: 'base' as const } };
@@ -373,7 +373,7 @@ describe('the Research outline (D-0462, engine read helpers)', () => {
       expect(rows.findIndex(x => x.name === r.parent)).toBeLessThan(rows.findIndex(x => x.name === r.name));
       expect(r.depth).toBe(rows.find(x => x.name === r.parent)!.depth + 1);
     }
-    expect(1 + groups.length + rows.length + 1).toBeLessThanOrEqual(53); // relic, groups, buildings, in use (D-1122: the Embassy; D-1063: the Thrall Mess and the Discipline Yard joined; D-1070: the Apothecary; D-1094: the Broker's Hall)
+    expect(1 + groups.length + rows.length + 1).toBeLessThanOrEqual(56); // D-1136: the Brewery, Scriptorium and Atelier joined; relic, groups, buildings, in use (D-1122: the Embassy; D-1063: the Thrall Mess and the Discipline Yard joined; D-1070: the Apothecary; D-1094: the Broker's Hall)
   });
   it('folds a tier whose step is not bought; a node\'s state is bought, buy, short or locked', () => {
     const s = base(), b = s.base.buildings['Work Yard']!;

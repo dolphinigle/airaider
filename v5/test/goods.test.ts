@@ -23,33 +23,34 @@ function made(): Set<string> {
 describe('every good in use has a maker', () => {
   it('each good a need, dread, Prestige toggle, building toggle, recipe or build cost names is made by some building', () => {
     const mk = made(), uses: [string, string][] = [];
-    for (const [k, rows] of Object.entries({ ...LEDGER.needs, ...LEDGER.dreads, ...LEDGER.prestige })) for (const r of rows) for (const g of r.goods) uses.push([g, `${k} T${r.tier} ${r.label}`]);
+    for (const [k, rows] of Object.entries({ ...LEDGER.needs, ...LEDGER.dreads })) for (const r of rows) for (const g of r.goods) uses.push([g, `${k} T${r.tier} ${r.label}`]); // D-1136: the Prestige toggles are building toggles (below)
     for (const b of LEDGER.buildings) for (const u of b.upgrades) if (u.kind === 'toggle') for (const g of u.consumes) uses.push([g, `${b.name} ${u.name}`]);
     for (const g of Object.values(GOODS)) for (const src of g.sources) for (const r of src.recipes) for (const i of r) uses.push([i, `recipe of ${g.name}`]);
-    for (const tier of P.base.costMaterials) for (const g of tier) uses.push([g, 'build cost']);
+    for (const l of Object.values(LEDGER.materialLines)) for (const tier of l.tiers) for (const g of tier) uses.push([g, 'build cost']); // D-1136: by line
     const missing = uses.filter(([g]) => !mk.has(g)).map(([g, where]) => `${g} (${where})`);
     expect(missing).toEqual([]);
   });
 });
 
+// D-1136: the real game's recipes (PLAN): oil from fish or flax, gruel from grain or vegetables, meal any three of four
 describe('D-0871: one tile, one recipe', () => {
   it('a good with several recipes at a building is one tile key a recipe; one recipe is the good alone', () => {
-    expect(tileKeys('Alchemy Lab', 'oil')).toEqual(['oil/flowers', 'oil/fish']);
-    expect(tileKeys('Kitchen', 'meal')).toHaveLength(3);
+    expect(tileKeys('Alchemy Lab', 'oil')).toEqual(['oil/fish', 'oil/flax']);
+    expect(tileKeys('Kitchen', 'meal')).toHaveLength(4);
     expect(tileKeys('Kitchen', 'cheese')).toEqual(['cheese']);
-    expect(tileKeys("Hunter's Lodge", 'meat')).toEqual(['meat']);
+    expect(tileKeys('Pasture', 'meat')).toEqual(['meat/vegetables', 'meat/grain']);
     expect(tileRecipe('Alchemy Lab', 'oil/fish')).toEqual(['fish']);
     expect(tileRecipe('Alchemy Lab', 'oil')).toBeNull(); // a bare good with several recipes names none
-    expect(tileLabel('meal/vegetables+meat+fish')).toBe('meal ← vegetables + meat + fish');
+    expect(tileLabel('meal/vegetables+eggs+fish')).toBe('meal ← vegetables + eggs + fish');
   });
   it('a tile draws only its own recipe; short of its inputs it is skipped though another recipe could run', () => {
     const s = newGame({ seed: 1 }), b = makeBuilding('Alchemy Lab', 20);
     s.base.buildings['Alchemy Lab'] = b;
-    s.stock = { flowers: 10, fish: 0 };
-    b.tiles = ['oil/fish', 'oil/flowers'];
+    s.stock = { flax: 10, fish: 0 };
+    b.tiles = ['oil/fish', 'oil/flax'];
     const p = planTiles(s, b, { goods: b.tiles, workers: W(2), eff: 1 });
     expect(p.tiles[0]).toMatchObject({ state: 'skip', why: 'input', needs: ['fish'], key: 'oil/fish' });
-    expect(p.tiles[1]).toMatchObject({ state: 'worked', recipe: ['flowers'], key: 'oil/flowers' });
+    expect(p.tiles[1]).toMatchObject({ state: 'worked', recipe: ['flax'], key: 'oil/flax' });
     expect(p.drawn.fish ?? 0).toBe(0);
   });
   it('paint takes a recipe key, and refuses a bare good with several recipes', () => {
@@ -57,39 +58,40 @@ describe('D-0871: one tile, one recipe', () => {
     s.phase = 'plan';
     s.base.buildings.Kitchen = makeBuilding('Kitchen', 20);
     expect(run(s, { t: 'paint', building: 'Kitchen', tile: 0, good: 'gruel' }).some(e => e.t === 'error')).toBe(true);
-    expect(run(s, { t: 'paint', building: 'Kitchen', tile: 0, good: 'gruel/mushrooms+water' }).some(e => e.t === 'error')).toBe(false);
-    expect(s.base.buildings.Kitchen!.tiles[0]).toBe('gruel/mushrooms+water');
+    expect(run(s, { t: 'paint', building: 'Kitchen', tile: 0, good: 'gruel/vegetables+water' }).some(e => e.t === 'error')).toBe(false);
+    expect(s.base.buildings.Kitchen!.tiles[0]).toBe('gruel/vegetables+water');
   });
   it('the Auto planner paints the recipe whose inputs are in stock, the cheaper first', () => {
     const s = newGame({ seed: 1 }), b = makeBuilding('Kitchen', 20);
     s.base.buildings.Kitchen = b;
     b.tiles = [null];
-    s.stock = { grain: 5, mushrooms: 5, water: 5 };
+    s.stock = { grain: 5, vegetables: 5, water: 5 };
     expect(autoPaint(s, b, { workers: W(1), eff: 1 }).tiles).toEqual(['gruel/grain+water']); // a tie in cost: the ledger's first
-    s.stock = { grain: 0, mushrooms: 5, water: 5 };
-    expect(autoPaint(s, b, { workers: W(1), eff: 1 }).tiles).toEqual(['gruel/mushrooms+water']);
+    s.stock = { grain: 0, vegetables: 5, water: 5 };
+    expect(autoPaint(s, b, { workers: W(1), eff: 1 }).tiles).toEqual(['gruel/vegetables+water']);
   });
 });
 
 describe('D-0894: a tile\'s unit work is the frame less its own recipe\'s inputs', () => {
-  it('the Hunter\'s Lodge\'s meat (no inputs) pays the whole tier-3 frame; the Pasture\'s the frame less its feed', () => {
-    expect(unitWork('meat', [])).toBeCloseTo(goodValue('meat'));
-    expect(unitWork('meat', ['vegetables'])).toBeLessThan(unitWork('meat', []));
-    expect(tileYield('meat', 1, 0, [])).toBeLessThan(tileYield('meat', 1, 0, ['vegetables']));
+  // D-1136: meat is the Pasture's alone (PLAN), fed vegetables or grain; a gathered good (eggs) pays its whole value as work
+  it('eggs (no inputs) pay their whole value as work; the Pasture\'s meat the value less its feed', () => {
+    expect(unitWork('eggs', [])).toBeCloseTo(goodValue('eggs'));
+    expect(unitWork('meat', ['vegetables'])).toBeLessThan(goodValue('meat'));
+    expect(tileYield('meat', 1, 0, ['vegetables'])).toBeGreaterThan(0);
   });
 });
 
 describe('D-0903, D-1064: thralls draw their needs\' tier-1 basics', () => {
-  it('with no Thrall Mess, Discipline Yard or Captive Yard a thrall draws vegetables, water, wood, flax, herbs and linen as a ration, no Terror', () => {
+  it('with no Thrall Mess, Discipline Yard or Captive Yard a thrall draws vegetables, water, wood, flax, herbs and rags as a ration, no Terror', () => {
     const s = newGame({ seed: 1 });
     const m = s.roster.mercs.pop()!;
     m.thrall = true;
     s.roster.thralls.push(m);
     for (const n of ['Thrall Mess', 'Discipline Yard', 'Captive Yard']) delete s.base.buildings[n];
-    s.stock = { water: 10, vegetables: 10, herbs: 10, linen: 10, wood: 10, flax: 10 };
+    s.stock = { water: 10, vegetables: 10, herbs: 10, rags: 10, wood: 10, flax: 10 }; // D-1136: Wellbeing's T1 is herbs and rags
     consumeNeeds(s, []);
     const lines = (s.base.flowLines ?? []).filter(l => l.how.includes('thrall'));
-    expect(new Set(lines.map(l => l.good))).toEqual(new Set(['water', 'vegetables', 'herbs', 'linen', 'wood', 'flax']));
+    expect(new Set(lines.map(l => l.good))).toEqual(new Set(['water', 'vegetables', 'herbs', 'rags', 'wood', 'flax']));
     expect(lines.every(l => l.who === 'Ration')).toBe(true);
     expect(m.needs).toEqual({});
   });

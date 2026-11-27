@@ -7,7 +7,6 @@ import {
 } from '../src/engine';
 import { applyBaseCommand, buildCost, goodValue, makeBuilding, shortOf, treeOf } from '../src/engine/base';
 import type { GameEvent, Relic, Want } from '../src/engine/types';
-import { materialWp } from '../src/engine/base/rules';
 import { BUILDINGS, DREADS, GOOD_GLYPH, GOOD_NAMES, JOBS, LEDGER } from '../src/engine/data';
 import { allUnits } from '../src/engine/util';
 import { autoPick } from '../src/cli/policy';
@@ -133,7 +132,7 @@ describe('week/views: moraleSources, the Morale list (D-0541)', () => {
       const ms = moraleSources(s0, m), p = moraleParts(s0, m);
       expect(ms.total, m.name).toBe(p.total);
       expect(ms.rows.reduce((a, r) => a + r.value, 0), m.name).toBeCloseTo(p.total, 1); // setMorale rounds to two decimals
-      expect(ms.rows.filter(r => r.kind === 'need').map(r => r.label).sort(), m.name).toEqual([...(m.thrall ? DREADS : ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine', 'Entertainment'])].sort());
+      expect(ms.rows.filter(r => r.kind === 'need').map(r => r.label).sort(), m.name).toEqual([...(m.thrall ? DREADS : ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine', 'Entertainment', 'Quarters'])].sort()); // D-1136: Quarters, the seventh need
       for (let i = 1; i < ms.rows.length; i++) expect(ms.rows[i - 1]!.value, m.name).toBeGreaterThanOrEqual(ms.rows[i]!.value);
       for (const r of ms.rows) if (r.kind === 'need' && r.value > 0) expect(r.tip.length, `${m.name} ${r.label}: the items it got`).toBeGreaterThan(0);
       expect(ms.short, m.name).toBeCloseTo(ms.need == null ? 0 : Math.max(0, Math.round((ms.need - p.total) * 10) / 10), 9);
@@ -167,32 +166,31 @@ describe('week/views: moraleBreakdown, the base Morale list (D-0591)', () => {
     expect(b.now).toBe(topBar(s).morale);
     expect(b.after).toBeCloseTo(s.roster.mercs.reduce((a, m) => a + moraleParts(s, m).total, 0) / b.n, 9);
     expect(Math.abs(b.rows.reduce((a, r) => a + r.value, 0) - b.after)).toBeLessThan(0.06);
-    expect(b.rows.filter(r => r.kind === 'need').length).toBe(6);
+    expect(b.rows.filter(r => r.kind === 'need').length).toBe(7); // D-1136: with Quarters
     const main = b.rows.filter(r => r.kind !== 'other');
     for (let i = 1; i < main.length; i++) expect(main[i - 1]!.value).toBeGreaterThanOrEqual(main[i]!.value);
   });
 });
 
 describe('week/views: costs, the level gate, the Pit', () => {
-  it("a one-good cost's units times the good's value are the work it asks; several goods show the work", () => {
+  // D-1136 (FT-048): every listed material is required and pays an even share, one chip a material in its units
+  it("each material's chip: its units times the good's value are its share of the work", () => {
     const s = clone(s0);
     s.stock = { wood: 3, planks: 1, stone: 2 };
     // no Prestige dip: with held under in use shortOf reads a 0-Prestige cost as short of Prestige, a chip costView does not draw
     // (the fixture's game moved with D-0813's auto-player; the dip case is not what this test reads)
     s.base.prestige.held = Math.max(s.base.prestige.held, s.base.prestige.entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0));
-    let one = 0, several = 0;
+    let several = 0;
     for (const n of Object.keys(BUILDINGS)) {
-      const c = buildCost(n), items = costView(s, c), mats = items.find(i => i.kind === 'goods');
+      const c = buildCost(n), items = costView(s, c), mats = items.filter(i => i.kind === 'goods');
       if (c.wp > 0) {
-        expect(mats, n).toBeDefined();
-        if (c.materials.length === 1) { one++; expect(mats!.need * goodValue(c.materials[0]!)).toBeCloseTo(c.wp, 9); expect(mats!.have).toBe(s.stock[c.materials[0]!] ?? 0); }
-        else { several++; expect(mats!.need).toBe(c.wp); expect(mats!.have).toBeCloseTo(materialWp(s, c.materials), 9); expect(mats!.icons.length).toBe(c.materials.length); }
-        if (mats!.short) expect(mats!.tip.join(' ')).toMatch(/short/);
+        expect(mats.length, n).toBe(c.materials.length);
+        if (c.materials.length > 1) several++;
+        c.materials.forEach((g, k) => { expect(mats[k]!.need * goodValue(g)).toBeCloseTo(c.wp / c.materials.length, 9); expect(mats[k]!.have).toBe(s.stock[g] ?? 0); if (mats[k]!.short) expect(mats[k]!.tip.join(' ')).toMatch(/short/); });
       }
       // red as shortOf reads it, every chip (the seed's missing units the Market sells: red only when that gold is short)
       expect(items.some(i => i.short), n).toBe(shortOf(s, c).length > 0);
     }
-    expect(one).toBeGreaterThan(0);
     expect(several).toBeGreaterThan(0);
     // a seed the stock lacks (a research yield step's cost): the Market sells the rest, so its chip is red only when that gold is short
     const seeded = { prestige: 0, gold: 0, wp: 0, materials: [], seed: { good: 'wood', units: 5 }, tier: 1 };

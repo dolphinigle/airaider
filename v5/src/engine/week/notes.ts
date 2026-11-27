@@ -104,7 +104,7 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   if (shop && shop.star >= 3) raw.push({ kind: rare(shop.star) ? 'rare' : 'ticket', why: `${findWords(shop.kind, shop.star, shop.from === 'inn' ? 'heard of' : 'bought')} ${shop.from === 'inn' ? 'at the Inn' : 'at the Market'}`, who: all });
   // D-0630: a relic forged this week at the rare star, the smith first
   const forged = s.roster.relics.filter(x => x.forged?.week === r.week && rare(x.craftsmanship)).sort((a, b) => b.craftsmanship - a.craftsmanship)[0];
-  if (forged) raw.push({ kind: 'forged', why: `saw a fine ${forged.type.toLowerCase()} forged, ${forged.name}`, who: [...(forged.forged?.by && findMerc(s, forged.forged.by) ? [forged.forged.by] : []), ...all.filter(id => id !== forged.forged?.by)] });
+  if (forged) raw.push({ kind: 'forged', why: `saw a fine ${(forged.subtype ?? forged.type).toLowerCase()} forged, ${forged.name}`, who: [...(forged.forged?.by && findMerc(s, forged.forged.by) ? [forged.forged.by] : []), ...all.filter(id => id !== forged.forged?.by)] });
   // D-0629: a good the base needed ran out; D-0630: one that runs out in a week or two at this week's use and making
   const out = [...new Set(evs.flatMap(e => (e.t === 'shortage' ? [e.good.split('/')[0]!] : [])))][0];
   if (out) raw.push({ kind: 'shortage', why: `saw the company run out of ${out}`, who: all });

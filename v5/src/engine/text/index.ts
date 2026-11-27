@@ -113,7 +113,7 @@ const TYPE_FLAVOR: Record<string, string> = {
   Furniture: 'cut for a joiner', Wearable: 'cut to be worn', Metalwork: 'heavy, cold and forged', Curio: 'strange glass and stoppered things', Medicine: 'smells of a sickroom',
   Food: 'packed in salt and wax', Drink: 'sloshes when shaken', Literature: 'pages waiting for ink', Artwork: 'made to catch the light',
 };
-const ELEMENT_FLAVOR: Record<string, string> = { Fire: 'warm to the touch', Frost: 'cold as a winter well', Lightning: 'it crackles faintly', Spirit: 'it hums like a bell', Dark: 'it drinks the lamplight', Physical: 'dense and unyielding' };
+const ELEMENT_FLAVOR: Record<string, string> = { Fire: 'warm to the touch', Frost: 'cold as a winter well', Lightning: 'it crackles faintly', Spirit: 'it hums like a bell', Dark: 'it swallows the lamplight', Physical: 'dense and unyielding' };
 const ATTR_FLAVOR: Record<string, string> = { STR: 'a weight that steadies the arm', DEX: 'light and quick in the hand', INT: 'patterns that pull at the mind', CHA: 'it catches every glance', CON: 'hard as old roots' };
 /** Every lean's template flavor by the lean's name (a test checks no line names another trait, skill, race, gender or quality). */
 export const LEAN_FLAVOR: Record<string, string>[] = [SKILL_FLAVOR, RACE_FLAVOR, BODY_FLAVOR, TYPE_FLAVOR, ELEMENT_FLAVOR, ATTR_FLAVOR];

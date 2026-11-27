@@ -215,8 +215,9 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     }
     expect(got).toEqual([
       { f: 'isles', favour: { isles: 0.1 }, kind: 'supply', text: 'Tiare, trade captain of Southern Isles, wants 1 wood for 13 gold.' },
-      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'Ren, court scribe of Eastern Empire, wants 1 water for 13 gold.' },
-      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'Jian, court scribe of Eastern Empire, wants 1 vegetables for 13 gold.' },
+      // D-1136: the base's own goods (ownGoods) hold every line's build materials now, so the Supplies' goods moved
+      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'Ren, court scribe of Eastern Empire, wants 1 stone for 13 gold.' },
+      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'Jian, court scribe of Eastern Empire, wants 1 iron for 34 gold + 1 Eastern Empire favour.' },
     ]); // a tier-1 office at threat Lv 1: one Supply a week, S about 3 gold (paid in gold: under a favour point)
   });
 });

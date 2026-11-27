@@ -47,7 +47,7 @@ describe('D-0405, D-0409: the office and the research gate', () => {
     expect(BUILDINGS[OFFICE]).toBeDefined();
     expect(JOBS[OFFICE]).toEqual([]);
     expect(treeOf(OFFICE).filter(n => n.kind === 'special').map(n => n.label)).toEqual(['Fine supplies', 'Lavish supplies', 'T5 upgrade']); // D-1026: its toggles' step upgrades (D-1079: no tier-1 step); D-1122: every building's T5 upgrade
-    expect(treeOf(OFFICE).filter(n => n.kind === 'toggle').map(n => n.label)).toEqual(['Hospitality', 'Client wine', 'Tea service']); // D-1026
+    expect(treeOf(OFFICE).filter(n => n.kind === 'toggle').map(n => n.label)).toEqual(['Ink and Seals', 'Wine', 'Tea']); // D-1026; D-1136: DEFAULT.toggles
     expect(buildCost(OFFICE).gold).toBe(P.base.cost.build![0]![1]);
     const node = RESEARCH_NODES[OFFICE]!;
     expect(node.section).toBe('Quest');
@@ -66,7 +66,7 @@ describe('D-0405, D-0409: the office and the research gate', () => {
     let t = step({ ...s, screen: { name: 'research' } }, r!.cmd).state;
     expect(t.base.research).toContain(OFFICE);
     expect(t.base.prestige.entries.some(e => e.kind === 'research' && e.building === OFFICE && e.cost > 0)).toBe(true);
-    t = { ...t, screen: { name: 'base' }, gold: 500, stock: { wood: 50 } };
+    t = { ...t, screen: { name: 'base' }, gold: 500, stock: { wood: 50, clay: 50 } }; // D-1136: a Halls building pays wood and clay
     expect(choices(t).some(c => c.cmd.t === 'build' && c.cmd.building === OFFICE)).toBe(true);
   });
 
@@ -114,7 +114,7 @@ describe('D-0405: the weekly board', () => {
     expect(s.contracts.offers).toHaveLength(3);
     let t = newGame({ seed: 1 });
     t.base.buildings.Library = makeBuilding('Library', 9);
-    t.base.prestige.held = 200; t.base.research.push(OFFICE); t.gold = 900; t.stock = { wood: 50, planks: 30, stone: 30 };
+    t.base.prestige.held = 200; t.base.research.push(OFFICE); t.gold = 900; t.stock = { wood: 50, planks: 30, stone: 30, clay: 30 }; // D-1136: wood and clay (the Halls line)
     t = { ...t, screen: { name: 'base' } };
     const built = step(t, { t: 'build', building: OFFICE });
     expect(built.events.filter(e => e.t === 'error')).toEqual([]);

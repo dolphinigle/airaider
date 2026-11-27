@@ -21,7 +21,7 @@ function hall(seed = 5): GameState {
   s.screen = { name: 'contracts', from: 'base' };
   return s;
 }
-const R = (x: Partial<Relic>): Relic => ({ id: 'r900', name: 'Bench', type: 'Tool', star: 1, value: 0, craftsmanship: 2, qualities: [], traits: [], slot: null, text: '', ...x });
+const R = (x: Partial<Relic>): Relic => ({ id: 'r900', name: 'Bench', type: 'Metalwork', star: 1, value: 0, craftsmanship: 2, qualities: [], traits: [], slot: null, text: '', ...x });
 const ok = (s: GameState, cmd: Parameters<typeof step>[1]): { s: GameState; ev: GameEvent[] } => {
   const r = step(s, cmd);
   expect(r.events.filter(e => e.t === 'error'), JSON.stringify(cmd)).toEqual([]);
@@ -50,7 +50,7 @@ describe('the relic request (relics.md section 6)', () => {
     const s = hall();
     dealBroker(s, []);
     const r = s.broker!.relic!;
-    const x = R({ type: r.type, value: 500, star: 2, slot: { kind: 'building', building: 'War Room' } }), low = R({ id: 'r901', type: 'Decor', value: 500 });
+    const x = R({ type: r.type, value: 500, star: 2, slot: { kind: 'building', building: 'War Room' } }), low = R({ id: 'r901', type: 'Artwork', value: 500 });
     s.roster.relics.push(x, low);
     expect(relicMatches(s, r).map(y => y.id)).toEqual([x.id]);
     const p = relicPay(r, x);
@@ -72,24 +72,24 @@ describe('the relic request (relics.md section 6)', () => {
     dealBroker(s, []);
     expect(relicDiffs(s)).toEqual(['easy']);
     const ids = choices(s).map(c => c.id);
-    expect(ids.filter(i => i.startsWith('hyt'))).toHaveLength(7);
+    expect(ids.filter(i => i.startsWith('hyt'))).toHaveLength(8); // D-1136: the nine Types, less the menu's own
     expect(ids.filter(i => i.startsWith('hys'))).toHaveLength(4);
     expect(ids.some(i => i.startsWith('hyd'))).toBe(false);
-    const g0 = s.gold, t = ok(ok(s, { t: 'relicMenu', type: 'Tool' }).s, { t: 'relicMenu', star: 3 }).s;
+    const g0 = s.gold, t = ok(ok(s, { t: 'relicMenu', type: 'Metalwork' }).s, { t: 'relicMenu', star: 3 }).s;
     expect(t.gold).toBe(g0);
-    expect(relicMenuOf(t)).toEqual({ type: 'Tool', difficulty: 'easy', star: 3 });
+    expect(relicMenuOf(t)).toEqual({ type: 'Metalwork', difficulty: 'easy', star: 3 });
     expect(t.broker!.relic!.type).toBe('Furniture'); // the standing one this week
     t.week++;
     dealBroker(t, []);
-    expect(t.broker!.relic).toMatchObject({ type: 'Tool', star: 3, rowPrice: relicRowPrice(3) });
+    expect(t.broker!.relic).toMatchObject({ type: 'Metalwork', star: 3, rowPrice: relicRowPrice(3) });
     // a relic under the asked Value does not fill it
-    t.roster.relics.push(R({ type: 'Tool', value: valueRow(3) - 1 }), R({ id: 'r902', type: 'Tool', value: valueRow(3) }));
+    t.roster.relics.push(R({ type: 'Metalwork', value: valueRow(3) - 1 }), R({ id: 'r902', type: 'Metalwork', value: valueRow(3) }));
     expect(relicMatches(t, t.broker!.relic!).map(y => y.id)).toEqual(['r902']);
   });
   it('the difficulties stack: medium + a quality (from what is held), hard + a trait, nightmare + a second quality', () => {
     const s = hall();
     s.roster.relics.push(R({ qualities: [{ group: 'Style', value: 'Tribal', star: 2 }], traits: ['Sturdy'] }));
-    const at = (difficulty: RelicRequest['difficulty']): RelicRequest => newRelicRequest(s, { type: 'Tool', difficulty, star: 1 });
+    const at = (difficulty: RelicRequest['difficulty']): RelicRequest => newRelicRequest(s, { type: 'Metalwork', difficulty, star: 1 });
     const m = at('medium'), h = at('hard'), n = at('nightmare');
     expect(m.qualities).toEqual([{ group: 'Style', value: 'Tribal' }]); expect(m.trait).toBeNull();
     expect(h.qualities).toHaveLength(1); expect(h.trait).toBe('Sturdy');

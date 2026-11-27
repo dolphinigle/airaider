@@ -32,7 +32,7 @@ function rich(seed = 1): GameState {
   s.map = { base: MAP_BIO.indexOf('plains'), moved: null }; // D-1125: a Plains base (no biome effect), so the tile sums read their own formula (the biome's: world-map.test.ts)
   s.gold = 1e6;
   s.phase = 'plan';
-  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'water', 'herbs', 'linen']) s.stock[g] = 1e4; // D-1049: the basics a test's weeks draw (the opening holds little)
+  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'water', 'herbs', 'linen']) s.stock[g] = 1e4; // D-1049: the basics a test's weeks draw (the opening holds little)
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1000;
   for (const building of ['Farm', 'Inn']) { run(s, { t: 'research', building }); run(s, { t: 'build', building }); }
@@ -80,12 +80,12 @@ function plain(m: Merc, skills: Record<string, number> = {}): Merc {
 const research = (s: GameState, b: string): void => { run(s, { t: 'research', building: b }); };
 const build = (s: GameState, b: string): void => { if (!s.base.research.includes(b)) research(s, b); run(s, { t: 'build', building: b }); };
 const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => ({
-  id, name: `Relic ${id}`, type: 'Decor', star, value: 0, craftsmanship: star, qualities: [], traits: [], slot: null, text: '', ...extra,
+  id, name: `Relic ${id}`, type: 'Artwork', star, value: 0, craftsmanship: star, qualities: [], traits: [], slot: null, text: '', ...extra,
 });
 
 describe('buildings and the card (base.md B1–B8, B33)', () => {
-  it('B1: all 45 buildings exist with the table\'s Job, skill and max', () => {
-    expect(LEDGER.buildings).toHaveLength(45); // D-1122: the Embassy joined, last; D-1094 point 34: the Broker's Hall joined; D-1070: the Apothecary joined; D-1068: the Captive Market joined; D-1063: the Thrall Mess and the Discipline Yard joined; // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
+  it('B1: all 48 buildings exist with the table\'s Job, skill and max', () => {
+    expect(LEDGER.buildings).toHaveLength(48); // D-1136: the Brewery, Scriptorium and Atelier joined (D-1103 points 553, 558-562); // D-1122: the Embassy joined, last; D-1094 point 34: the Broker's Hall joined; D-1070: the Apothecary joined; D-1068: the Captive Market joined; D-1063: the Thrall Mess and the Discipline Yard joined; // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
     const job = (b: string, k = 0) => JOBS[b]![k]!;
     expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Librarian', 'Lore', 1]); // D-1017; D-1103 pt 562: Librarian
     expect([job('Apothecary').name, job('Apothecary').skill, job('Apothecary').max]).toEqual(['Apothecary', 'Doctor', null]); // D-1070: the Doctor skill's workshop
@@ -95,12 +95,14 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(job('Infirmary', 1).kind).toBe('patient');
     expect([job('Laboratory').name, job('Laboratory').skill]).toEqual(['Mage', 'Magic']); // D-0574: the one Magic building
     expect([job('Shrine').name, job('Shrine').skill]).toEqual(['Priest', 'Spirit']);
-    expect(BUILDINGS.Laboratory!.upgrades.filter(u => u.kind === 'yield').map(u => u.good)).toEqual(['lightning essence', 'frost essence', 'fire essence', 'dark essence', 'strong fertilizer']); // D-0992: magic scrolls first, every essence a tier-4 recipe
+    expect(BUILDINGS.Laboratory!.upgrades.filter(u => u.kind === 'yield').map(u => u.good)).toEqual(['lightning essence', 'frost essence', 'fire essence', 'dark essence']); // D-0992: magic scrolls first, every essence a tier-4 recipe; D-1103 point 583: strong fertilizer removed
     for (const b of ['Icehouse', 'Pyre', 'Ritual Site']) expect(BUILDINGS[b], b).toBeUndefined();
-    for (const b of ['War Room', 'Dormitory', 'Prison', 'Thrall Mess', 'Discipline Yard', "Broker's Hall", 'Contracts Office', 'Market']) expect(JOBS[b]).toEqual([]); // D-1094 point 35, D-1096 point 38: no Job; D-1122 (D-1103 point 356): the Market's Trader is gone
+    for (const b of ['War Room', 'Prison', 'Thrall Mess', 'Discipline Yard', "Broker's Hall", 'Contracts Office', 'Market']) expect(JOBS[b]).toEqual([]); // D-1094 point 35, D-1096 point 38: no Job; D-1122 (D-1103 point 356): the Market's Trader is gone
     expect([job('Embassy').name, job('Embassy').skill, job('Embassy').max]).toEqual(['Envoy', 'Negotiation', null]); // D-1122: Negotiation's Job, capped at half the factions in its tree
     expect([job('Torture Chamber').name, job('Torture Chamber').max]).toEqual(['Thrall master', null]); // D-1063: unlimited places
-    expect([job('Captive Market').name, job('Captive Market').skill, job('Captive Market').max, job('Captive Market').who]).toEqual(['Trafficker', 'Negotiation', 1, 'merc']); // D-1068: the Inn for captives
+    expect([job('Captive Market').name, job('Captive Market').skill, job('Captive Market').max, job('Captive Market').who]).toEqual(['Trafficker', 'Leadership', 1, 'merc']); // D-1068: the Inn for captives; D-1103 point 561: Leadership
+    expect([job('Dormitory').name, job('Dormitory').skill, job('Dormitory').max]).toEqual(['Maid', 'Athletics', 1]); // D-1103 point 542
+    expect([job('Common Room').max, job('Brewery').skill, job('Scriptorium').name, job('Atelier').skill]).toEqual([1, 'Roguery', 'Scribe', 'Artistry']); // points 532, 559, 562, 553
     expect(JOBS['Captive Yard']!.map(j => [j.name, j.kind, j.who])).toEqual([['Warden', 'warden', 'merc']]); // D-0857: no worker Job, its Warden works a captive
     expect([job('Forge').name, job('Forge').skill, job('Forge').max, job('Forge').kind]).toEqual(['Forger', null, 1, 'worker']); // D-0802: any craft, the ordered Type's skill
   });
@@ -111,7 +113,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     run(s, { t: 'build', building: 'Mess Hall' });
     expect(s.base.buildings['Mess Hall']).toBeDefined();
     expect(s.gold).toBe(gold - buildCost('Mess Hall').gold);
-    expect(s.stock.wood).toBeCloseTo(wood - buildCost('Mess Hall').wp);
+    expect(s.stock.wood).toBeCloseTo(wood - buildCost('Mess Hall').wp / 2); // D-1136: wood pays half (its line's two materials, both required)
     expect(prestigeInUse(s)).toBe(inUse);
     const g2 = s.gold;
     s.stock.flax = 10; // its seed (D-0305)
@@ -143,14 +145,14 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     research(s, 'Mess Hall');
     run(s, { t: 'build', building: 'Mess Hall' });
   });
-  it('B5: Build gives the first Job slot and the one starting good (Smithy: none); other yields are tiered upgrades', () => {
+  it('B5: Build gives the first Job slot and the one starting good; other yields are tiered upgrades', () => {
     const s = rich();
-    build(s, 'Smithy');
+    build(s, 'Mine'); build(s, 'Smithy'); // D-1136: the Smithy's research follows the Mine (its first input, ore)
     expect(s.base.buildings.Smithy!.jobs[0]!.slots).toBe(1);
-    expect(s.base.buildings.Smithy!.tiles).toEqual([null, null]); // D-0549, D-0555: P.base.tile.start (2) tiles, painted with its starting goods
+    expect(s.base.buildings.Smithy!.tiles).toEqual(['iron/ore+wood', 'iron/ore+wood']); // D-0549, D-0555: P.base.tile.start (2) tiles, painted with its starting good (D-1136: BLD's iron)
     expect(s.base.buildings.Farm!.tiles).toEqual(['vegetables', 'vegetables']);
     const ys = treeOf('Farm').filter(n => n.kind === 'yield');
-    expect(ys.map(n => [n.good, n.tier])).toEqual([['flax', 1], ['grain', 2], ['fruit', 2], ['flowers', 2]]);
+    expect(ys.map(n => [n.good, n.tier])).toEqual([['grain', 1], ['flax', 1], ['fruit', 1], ['flowers', 1], ['smokeleaf', 1]]); // D-1136: the whole Farm is T1 (point 567)
   });
   it('D-0349: building the Inn includes its only Recruiter slot at T1', () => {
     const s = rich(), inn = s.base.buildings.Inn!, m = s.roster.mercs.find(m => m.skills.Leadership)!;
@@ -196,7 +198,8 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(s.base.output.Farm).toBe(0);
     expect(s.base.flows.vegetables?.made ?? 0).toBe(0); // (the Food ration still draws vegetables, D-0451)
     expect(buildingOutput(s, 'War Room')).toBe(1);
-    expect(buildingOutput(s, 'Dormitory')).toBe(1);
+    expect(buildingOutput(s, 'Dormitory')).toBe(0); // D-1136: the Dormitory has a Job now (the Maid, point 542): unstaffed it makes no work, as a Mess Hall
+    expect(s.base.buildings.Dormitory!.eff).toBeGreaterThan(0); // and still serves Quarters, built and lit (D-0495)
     build(s, 'Prison');
     research(s, 'Torture Chamber'); // D-1063: the Captive Yard comes after it
     build(s, 'Captive Yard');
@@ -218,7 +221,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(refused(s, { t: 'assign', unit: a!.id, building: 'Mess Hall', job: 0 })).toBe(true);
     run(s, { t: 'assign', unit: b!.id, building: 'Mess Hall', job: 0 });
     run(s, { t: 'assign', unit: a!.id, building: 'Farm', job: 0 });
-    build(s, 'Smithy'); build(s, 'Laboratory');
+    build(s, 'Mine'); build(s, 'Smithy'); build(s, 'Laboratory'); // D-1136: the Smithy follows the Mine
     delete a!.skills.Magic; // D-0574: the Laboratory's Mage needs the Magic class
     expect(refused(s, { t: 'assign', unit: a!.id, building: 'Laboratory', job: 0 })).toBe(true);
     delete a!.skills.Athletics; // a common skill: anyone, even without the entry
@@ -377,18 +380,18 @@ describe('work and production (B9–B14, B28)', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 5 });
     run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 });
     run(s, { t: 'buy', building: 'Farm', node: 't2' });
-    run(s, { t: 'buy', building: 'Farm', node: 'toggle:Watering' });
-    s.stock.water = 0;
+    run(s, { t: 'buy', building: 'Farm', node: 'toggle:Fertilizing' }); // D-1136: the Farm's T2 toggle (DEFAULT)
+    s.stock.fertilizer = 0;
     const ev = week(s);
-    expect(ev.some(e => e.t === 'shortage' && /Watering did not run/.test(e.text))).toBe(true);
+    expect(ev.some(e => e.t === 'shortage' && /Fertilizing did not run/.test(e.text))).toBe(true);
     const off = s.base.output.Farm!;
-    s.stock.water = 10;
+    s.stock.fertilizer = 10;
     week(s);
     // D-1024: the toggle adds the Effectiveness it shows (twice its net: +50% at its first step) ...
     expect(toggleShown(2)).toBeCloseTo(0.5);
     expect(s.base.output.Farm! / off).toBeCloseTo((1 + P.base.tierStepMod + toggleShown(2)) / (1 + P.base.tierStepMod));
     // ... and draws goods worth its net of the base work, never x the Effectiveness (the Drink ration takes the rest of `used`), on the work the Farm's tiles take (D-0800)
-    expect(s.base.flows.water!.drawn).toBeCloseTo((P.base.toggleNet[0]! * Math.min(workW(5), s.base.buildings.Farm!.tiles.filter(Boolean).length)) / goodValue('water'));
+    expect(s.base.flows.fertilizer!.drawn).toBeCloseTo((P.base.toggleNet[0]! * Math.min(workW(5), s.base.buildings.Farm!.tiles.filter(Boolean).length)) / goodValue('fertilizer'));
   });
   it('B28: grid position never changes a number', () => {
     const play = (flip: boolean): GameState => {
@@ -415,7 +418,7 @@ describe('Morale and Terror (B21–B26)', () => {
     const s = newGame({ seed: 2 });
     expect(s.base.research.filter(r => ['Mess Hall', 'Tavern', 'Bathhouse', 'Laundry', 'Infirmary', 'Common Room'].includes(r))).toEqual([]);
     week(s);
-    for (const m of s.roster.mercs) expect(m.needs).toEqual({});
+    for (const m of s.roster.mercs) expect(m.needs).toEqual({ Quarters: 0 }); // D-1136: the starting Dormitory serves Quarters, with no hides yet (point 531)
   });
   it('B22, B25, D-0495: Food Morale comes from the goods once the Mess Hall stands, a worker adds its service points; zero Food gives the penalty, other needs none', () => {
     const { s, ms } = fed();
@@ -432,12 +435,12 @@ describe('Morale and Terror (B21–B26)', () => {
   it('B23, D-0927: each item draws its own tier\'s X whatever else is on; a new good raises Morale and adds only its own draw', () => {
     const { s, ms } = fed();
     run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
-    run(s, { t: 'buy', building: 'Mess Hall', node: 'toggle:Mushrooms' });
-    s.stock.mushrooms = 100;
+    run(s, { t: 'buy', building: 'Mess Hall', node: 'toggle:Meat' });
+    s.stock.meat = 100;
     week(s);
-    // D-0791, D-0927: each item draws its tier's X over its good's value, the vegetables as much as before the mushrooms came on
+    // D-0791, D-0927: each item draws its tier's X over its good's value, the vegetables as much as before the meat came on
     expect(s.stock.vegetables).toBeCloseTo(100 - ms.length * itemDrawShare('Food', 'vegetables', 1));
-    expect(s.stock.mushrooms).toBeCloseTo(100 - ms.length * itemDrawShare('Food', 'mushrooms', 2));
+    expect(s.stock.meat).toBeCloseTo(100 - ms.length * itemDrawShare('Food', 'meat', 2));
     expect(ms[1]!.needs.Food).toBeCloseTo((itemPoints('Food', 1) + itemPoints('Food', 2)) + servicePoints(s, 'Mess Hall'));
   });
   it.skip('P8, D-0292: a dimmed upgrade scales only what it unlocked; at 0% it goes dark as Disable does, and its building keeps serving', () => {
@@ -446,8 +449,8 @@ describe('Morale and Terror (B21–B26)', () => {
     const at = (short: (e: Record<string, { cost: number; id: string }>) => number, disable?: string): { food: number; eff: number; act: Record<string, number>; morale: number } => {
       const { s, ms } = fed();
       run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
-      run(s, { t: 'buy', building: 'Mess Hall', node: 'toggle:Mushrooms' });
-      s.stock.mushrooms = 100;
+      run(s, { t: 'buy', building: 'Mess Hall', node: 'toggle:Meat' });
+      s.stock.meat = 100;
       const e = Object.fromEntries(s.base.prestige.entries.filter(x => x.building === 'Mess Hall').map(x => [x.node ?? 'research', x]));
       if (disable) run(s, { t: 'disable', entry: e[disable]!.id });
       s.base.prestige.held = prestigeInUse(s) - short(e);
@@ -458,16 +461,16 @@ describe('Morale and Terror (B21–B26)', () => {
       return { food: ms[1]!.needs.Food ?? 0, eff: mh.eff, act: activeNodes(s, mh), morale: ms[1]!.morale };
     };
     const T1 = itemPoints('Food', 1), T2 = itemPoints('Food', 2);
-    const full = at(() => 0), half = at(e => e['toggle:Mushrooms']!.cost / 2), none = at(e => e['toggle:Mushrooms']!.cost);
-    const offed = at(() => 0, 'toggle:Mushrooms'), t2gone = at(e => e['toggle:Mushrooms']!.cost + e.t2!.cost);
+    const full = at(() => 0), half = at(e => e['toggle:Meat']!.cost / 2), none = at(e => e['toggle:Meat']!.cost);
+    const offed = at(() => 0, 'toggle:Meat'), t2gone = at(e => e['toggle:Meat']!.cost + e.t2!.cost);
     for (const r of [full, half, none, offed, t2gone]) {
       expect(r.eff).toBe(1); // the research entry is whole: the building runs and serves
       expect(r.morale).toBeGreaterThan(0); // Food served: no penalty
     }
     const service = (r: typeof full): number => r.food - (r === full ? T1 + T2 : r === half ? T1 + T2 / 2 : T1);
     expect(service(full)).toBeGreaterThan(0);
-    expect(service(half)).toBeCloseTo(service(full)); // the Mushrooms item counts for its half
-    expect(none.act['toggle:Mushrooms']).toBeUndefined(); // dark at 0%
+    expect(service(half)).toBeCloseTo(service(full)); // the Meat item counts for its half
+    expect(none.act['toggle:Meat']).toBeUndefined(); // dark at 0%
     expect(none.food).toBeCloseTo(offed.food); // 0% is Disable
     expect(t2gone.act.t2).toBeUndefined();
     expect(service(t2gone)).toBeGreaterThan(0); // tier 1 serves on, without the tier step's mod
@@ -479,16 +482,16 @@ describe('Morale and Terror (B21–B26)', () => {
     const { s, ms } = fed();
     expect(refused(s, { t: 'access', unit: ms[1]!.id, good: 'vegetables', on: false })).toBe(true); // the last Food good
     run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
-    run(s, { t: 'buy', building: 'Mess Hall', node: 'toggle:Mushrooms' });
-    s.stock.mushrooms = 100;
+    run(s, { t: 'buy', building: 'Mess Hall', node: 'toggle:Meat' });
+    s.stock.meat = 100;
     run(s, { t: 'access', unit: ms[1]!.id, good: 'vegetables', on: false });
-    expect(refused(s, { t: 'access', unit: ms[1]!.id, good: 'mushrooms', on: false })).toBe(true); // now mushrooms is its last Food good
+    expect(refused(s, { t: 'access', unit: ms[1]!.id, good: 'meat', on: false })).toBe(true); // now meat is its last Food good
     week(s);
     const m1 = s.roster.mercs.find(x => x.id === ms[1]!.id)!; // `refused` restores the state into new objects
-    expect(m1.needs.Food).toBeCloseTo(itemPoints('Food', 2) + servicePoints(s, 'Mess Hall')); // the Mushrooms item alone
-    const sm = itemDrawShare('Food', 'mushrooms', 2); // D-0791
+    expect(m1.needs.Food).toBeCloseTo(itemPoints('Food', 2) + servicePoints(s, 'Mess Hall')); // the Meat item alone
+    const sm = itemDrawShare('Food', 'meat', 2); // D-0791
     expect(s.stock.vegetables).toBeCloseTo(100 - (ms.length - 1) * itemDrawShare('Food', 'vegetables', 1)); // D-0927: each item its own X
-    expect(s.stock.mushrooms).toBeCloseTo(100 - ms.length * sm);
+    expect(s.stock.meat).toBeCloseTo(100 - ms.length * sm);
   });
   it('shortage: a good the stock can\'t cover for everyone is shared out, each item counting for its part (base.md Open details, E-0043 r8b)', () => {
     const { s, ms } = fed();
@@ -501,12 +504,12 @@ describe('Morale and Terror (B21–B26)', () => {
     for (const m of ms) expect(m.needs.Food).toBeCloseTo(itemPoints('Food', 1) * 0.5 + service, 1);
   });
   describe('D-0531, D-0927: an item with none in stock leaves the basket; the fed share is read on the stocked goods', () => {
-    /** The Mess Hall serving vegetables, mushrooms, fish and fruit (four Food items); then one consumption step with the fed shares. */
-    const four = (stock: Record<string, number>, items = ['Mushrooms', 'Fish', 'Fruit']) => {
+    /** The Mess Hall serving vegetables, meat, soup and meal (four Food items; D-1136: the page's Food T2, was mushrooms, fish and fruit); then one consumption step with the fed shares. */
+    const four = (stock: Record<string, number>, items = ['Meat', 'Soup', 'Meal']) => {
       const { s, ms } = fed();
       run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
       for (const i of items) run(s, { t: 'buy', building: 'Mess Hall', node: `toggle:${i}` });
-      Object.assign(s.stock, { vegetables: 0, mushrooms: 0, fish: 0, fruit: 0 }, stock);
+      Object.assign(s.stock, { vegetables: 0, meat: 0, soup: 0, meal: 0 }, stock);
       const ev: GameEvent[] = [], f = noFed(), before = { ...s.stock };
       consumeNeeds(s, ev, f);
       const used = (g: string): number => (before[g] ?? 0) - (s.stock[g] ?? 0);
@@ -521,25 +524,25 @@ describe('Morale and Terror (B21–B26)', () => {
     it('Morale: the served item scores as before and the out items score nothing (the same as a Mess Hall serving vegetables alone)', () => {
       const r = four({ vegetables: 100 }), alone = four({ vegetables: 100 }, []);
       for (const m of r.ms) expect(m.needs.Food).toBeCloseTo(alone.ms.find(x => x.id === m.id)!.needs.Food!);
-      const all = four({ vegetables: 100, mushrooms: 100, fish: 100, fruit: 100 });
+      const all = four({ vegetables: 100, meat: 100, soup: 100, meal: 100 });
       for (const m of all.ms) expect(m.needs.Food!).toBeCloseTo(r.ms.find(x => x.id === m.id)!.needs.Food! + 3 * itemPoints('Food', 2) * all.s.base.buildings['Mess Hall']!.eff);
     });
     it('every Food good out: the need is out as before (fed 0, nothing drawn, the shortage named)', () => {
       const r = four({});
       for (const m of r.ms) expect(r.f.Food[m.id]).toBe(0);
-      for (const g of ['vegetables', 'mushrooms', 'fish', 'fruit']) expect(r.used(g)).toBe(0);
+      for (const g of ['vegetables', 'meat', 'soup', 'meal']) expect(r.used(g)).toBe(0);
       expect(r.ev.some(e => e.t === 'shortage' && e.good === 'vegetables' && /0%/.test(e.text))).toBe(true);
     });
     it('the stock draw adds up: a thin item is shared out, the out items draw nothing', () => {
       const k = four({ vegetables: 100 }).ms.length;
-      const hv = k * itemDrawShare('Food', 'vegetables', 1), hm = k * itemDrawShare('Food', 'mushrooms', 2); // D-0791, D-0927: each item its own X in its good's units
-      const r = four({ vegetables: 100, mushrooms: hm / 4 }); // fish and fruit out; mushrooms covers a quarter of its draw
+      const hv = k * itemDrawShare('Food', 'vegetables', 1), hm = k * itemDrawShare('Food', 'meat', 2); // D-0791, D-0927: each item its own X in its good's units
+      const r = four({ vegetables: 100, meat: hm / 4 }); // soup and meal out; meat covers a quarter of its draw
       expect(r.used('vegetables')).toBeCloseTo(hv);
-      expect(r.used('mushrooms')).toBeCloseTo(hm / 4);
-      expect(r.s.stock.mushrooms).toBeCloseTo(0);
-      expect(r.used('vegetables') + r.used('mushrooms') + r.used('fish') + r.used('fruit')).toBeCloseTo(hv + hm / 4);
+      expect(r.used('meat')).toBeCloseTo(hm / 4);
+      expect(r.s.stock.meat).toBeCloseTo(0);
+      expect(r.used('vegetables') + r.used('meat') + r.used('soup') + r.used('meal')).toBeCloseTo(hv + hm / 4);
       for (const m of r.ms) expect(r.f.Food[m.id]).toBeCloseTo((1 + 0.25) / 2);
-      expect(r.ev.some(e => e.t === 'shortage' && e.good === 'mushrooms' && /25%/.test(e.text))).toBe(true);
+      expect(r.ev.some(e => e.t === 'shortage' && e.good === 'meat' && /25%/.test(e.text))).toBe(true);
     });
   });
   it('B26: thralls have no needs of their own; Terror comes from Food, Discipline and Wellbeing goods (D-1063); a dread item draws its X like a merc\'s (D-0927)', () => {
@@ -547,7 +550,7 @@ describe('Morale and Terror (B21–B26)', () => {
     c.thrall = true;
     s.roster.thralls.push(c);
     build(s, 'Prison'); research(s, 'Torture Chamber'); build(s, 'Captive Yard'); build(s, 'Mess Hall');
-    s.stock.water = 100; s.stock.vegetables = 100; s.stock.herbs = 0; s.stock.linen = 100;
+    s.stock.water = 100; s.stock.vegetables = 100; s.stock.herbs = 0; s.stock.rags = 100; // D-1136: Wellbeing's T1 is herbs and rags
     week(s);
     expect(Object.keys(c.needs)).toEqual(['Wellbeing']); // D-0903: Food's and Discipline's tier-1 goods are drawn as a ration with no Thrall Mess or Discipline Yard, no Terror
     expect(c.needs.Wellbeing).toBeCloseTo(itemPoints('Wellbeing', 1)); // herbs out: one of the two items scores; no service (D-1063)
@@ -570,7 +573,8 @@ describe('housing, relics, theme (B15–B17, B27)', () => {
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
     expect(freeRooms(s)).toBe(free + 1);
     expect(treeOf('Dormitory').some(n => n.id === 'eff')).toBe(false);
-    expect(JOBS.Dormitory).toEqual([]);
+    expect(JOBS.Prison).toEqual([]); // D-1136: the Prison is housing only; the Dormitory serves Quarters with its Maid (point 542)
+    expect(JOBS.Dormitory!.map(j => j.name)).toEqual(['Maid']);
     while (s.base.buildings.Dormitory!.rooms.length < P.base.dormRooms[1]!) run(s, { t: 'buy', building: 'Dormitory', node: 'room' }); // the T1 max
     expect(refused(s, { t: 'buy', building: 'Dormitory', node: 'room' })).toBe(true);
     run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
@@ -578,8 +582,8 @@ describe('housing, relics, theme (B15–B17, B27)', () => {
   });
   it('B15, B16: one upgrade opens every building\'s slot (none on housing); rooms open with the room-relic node; a slot takes only its asked Type', () => {
     const s = rich();
-    s.base.buildings.Farm!.relicAsk = ['Restraint', 'Tool'];
-    s.roster.relics.push(relic('r1', 2, { type: 'Restraint' }), relic('r2', 1));
+    s.base.buildings.Farm!.relicAsk = ['Metalwork', 'Metalwork'];
+    s.roster.relics.push(relic('r1', 2, { type: 'Metalwork' }), relic('r2', 1));
     expect(refused(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } })).toBe(true);
     expect(refused(s, { t: 'research', building: 'Relic slots' })).toBe(true); // opens once a building is at tier 2
     run(s, { t: 'buy', building: 'Farm', node: 't2' });
@@ -587,7 +591,7 @@ describe('housing, relics, theme (B15–B17, B27)', () => {
     expect(refused(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'building', building: 'Farm' } })).toBe(true); // a Decor: the Farm takes Restraint or Tool (D-0427)
     run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
     run(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'building', building: 'Inn' } });
-    expect(refused(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'building', building: 'Dormitory' } })).toBe(true);
+    expect(refused(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'building', building: 'Dormitory' } })).toBe(false); // D-1136: the Dormitory has a building slot now (Quarters' building, relics.md section 10)
     expect(refused(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'room', index: 0 } })).toBe(true);
     run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
     run(s, { t: 'buy', building: 'Dormitory', node: 'relic' });
@@ -742,7 +746,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 3 });
     run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 });
     run(s, { t: 'buy', building: 'Farm', node: 't2' });
-    run(s, { t: 'buy', building: 'Farm', node: 'toggle:Watering' });
+    run(s, { t: 'buy', building: 'Farm', node: 'toggle:Fertilizing' }); // D-1136: the Farm's T2 toggle
     s.stock.flax = 10; // its seed (D-0305)
     run(s, { t: 'buy', building: 'Farm', node: 'yield:flax' });
     const t2 = s.base.prestige.entries.find(e => e.node === 't2')!, inUse = prestigeInUse(s), gold = s.gold;
@@ -751,13 +755,13 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(s.gold).toBe(gold);
     const act = activeNodes(s, s.base.buildings.Farm!);
     expect(act.t2).toBeUndefined();
-    expect(act['toggle:Watering']).toBeUndefined(); // after t2 in the tree: dark
+    expect(act['toggle:Fertilizing']).toBeUndefined(); // after t2 in the tree: dark
     expect(act['yield:flax']).toBe(1); // under Build, not t2: lit
     expect(s.base.buildings.Farm!.tier).toBe(2); // stays built
     run(s, { t: 'enable', entry: t2.id });
     expect(s.gold).toBe(gold);
     expect(s.base.prestige.entries.at(-1)!.id).toBe(t2.id);
-    expect(activeNodes(s, s.base.buildings.Farm!)['toggle:Watering']).toBe(1);
+    expect(activeNodes(s, s.base.buildings.Farm!)['toggle:Fertilizing']).toBe(1);
     research(s, 'Mess Hall'); run(s, { t: 'build', building: 'Mess Hall' });
     run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Mess Hall')!.id });
     expect(s.base.buildings['Mess Hall']!.eff).toBe(0); // disabled research darkens its building
@@ -791,7 +795,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     research(s, 'Laundry');
     expect(researchCost(s, 'Tavern')).toBe(P.prestige.purchase[0]);
     expect(researchCost(s, 'Mess Hall')).toBe(researchCost(s, 'Tavern'));
-    expect(researchCost(s, 'Smithy')).toBe(P.prestige.purchase[2]); // a tier-3 building
+    expect(researchCost(s, 'Laboratory')).toBe(P.prestige.purchase[2]); // a tier-3 building (D-1136: the Smithy opens at T1 now)
   });
   it('P15, P17: research edges match the section table', () => {
     const parent = (id: string) => RESEARCH.sections.flatMap(s => s.nodes).find(n => n.id === id)!.parents;
@@ -804,8 +808,8 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     // the whole section table (prestige.md "Section edges")
     const EDGES: Record<string, string[]> = {
       Prison: ['Torture Chamber', 'Thrall Mess', 'Discipline Yard', 'Training Pit'], 'Torture Chamber': ['Captive Yard'], // D-1063
-      Farm: ['Tailor', 'Kitchen', 'Pasture', 'Alchemy Lab'], Kitchen: ['Shrine'],
-      'Work Yard': ['Hunter\'s Lodge', 'Smithy', 'Workshop', 'Mine'], Smithy: ['Laboratory'],
+      Farm: ['Tailor', 'Kitchen', 'Brewery', 'Pasture', 'Alchemy Lab', 'Scriptorium'], Kitchen: ['Shrine'], Scriptorium: ['Atelier'], // D-1136: the new workshops
+      'Work Yard': ['Hunter\'s Lodge', 'Workshop', 'Mine'], Mine: ['Smithy'], Smithy: ['Laboratory'], // D-1136: the Smithy follows the Mine (ore)
       Library: ['Garden', 'Guild Hall', 'Museum', 'Armory', 'Salon', 'Zoo', 'Colosseum'], 'War Room': ['Market'], Inn: ['Training Ground'],
     };
     for (const [p, kids] of Object.entries(EDGES)) for (const k of kids) expect(parent(k), k).toEqual([p]);
@@ -853,11 +857,11 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     build(s, 'Garden');
     run(s, { t: 'assign', unit: m.id, building: 'Garden', job: 0 });
     run(s, { t: 'buy', building: 'Garden', node: 't2' });
-    run(s, { t: 'buy', building: 'Garden', node: 'toggle:Running Water' });
-    s.stock.water = 0;
+    run(s, { t: 'buy', building: 'Garden', node: 'toggle:Compost' }); // D-1136: the Garden's T2 toggle (fertilizer)
+    s.stock.fertilizer = 0;
     week(s);
     const dry = s.base.prestige.sources.Garden!;
-    s.stock.water = 50;
+    s.stock.fertilizer = 50;
     week(s);
     expect(s.base.prestige.sources.Garden!).toBeGreaterThan(dry);
   });
@@ -1032,7 +1036,7 @@ describe('D-0800: one value for every price, the cheapest recipe, toggles charge
   });
   it('the Market prices every goods ware at the markup over its value, so the stall never sells at or below the making cost', () => {
     const s = rich();
-    for (const b of ['Smithy', 'Laboratory', 'Workshop']) if (!s.base.buildings[b]) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
+    for (const b of ['Mine', 'Smithy', 'Laboratory', 'Workshop']) if (!s.base.buildings[b]) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
     s.base.buildings.Market ??= mkBuilding('Market', 30); // D-1122: the Market's own tier is the top tier of the goods it sells
     for (const b of Object.values(s.base.buildings)) b.tier = 4; // every tier's goods on the stall
     const seen = new Set<string>();
@@ -1053,18 +1057,18 @@ describe('D-0800: one value for every price, the cheapest recipe, toggles charge
     for (const c of cases) {
       const s = rich(), farm = s.base.buildings.Farm!;
       run(s, { t: 'buy', building: 'Farm', node: 't2' });
-      run(s, { t: 'buy', building: 'Farm', node: 'toggle:Watering' });
+      run(s, { t: 'buy', building: 'Farm', node: 'toggle:Fertilizing' }); // D-1136: the Farm's T2 toggle
       if (c.levels.length > 1) run(s, { t: 'buy', building: 'Farm', node: 'slot0' });
       c.levels.forEach((lv, i) => { const m = plain(s.roster.mercs[i]!, { Nature: lv }); if (c.lazy) m.traits.push({ kind: 'personality', name: 'Lazy' }); run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 }); });
       farm.tiles = Array(c.tiles).fill('vegetables');
-      s.stock.water = 1e3;
+      s.stock.fertilizer = 1e3;
       const raw = c.levels.reduce((a, lv) => a + workW(lv) * (c.lazy ? 1 + P.base.lazyMod : 1), 0), used = Math.min(raw, c.tiles);
       expect(toggleWork(s, 'Farm'), JSON.stringify(c)).toBeCloseTo(used, 9);
-      const at = (on: boolean): GameState => { const t = clone(s); t.base.buildings.Farm!.toggles['toggle:Watering'] = on; week(t); return t; };
+      const at = (on: boolean): GameState => { const t = clone(s); t.base.buildings.Farm!.toggles['toggle:Fertilizing'] = on; week(t); return t; };
       const off = at(false), on = at(true);
-      const gain = on.base.output.Farm! - off.base.output.Farm!, cost = on.base.flows.water!.drawn! * goodValue('water');
+      const gain = on.base.output.Farm! - off.base.output.Farm!, cost = on.base.flows.fertilizer!.drawn! * goodValue('fertilizer');
       expect(gain / cost, JSON.stringify(c)).toBeCloseTo(P.base.toggleShown, 9); // D-0302, D-1024: it pays 2x its input
-      expect(on.base.flows.water!.drawn!).toBeCloseTo(toggleUnits('water', used, 2), 9);
+      expect(on.base.flows.fertilizer!.drawn!).toBeCloseTo(toggleUnits('fertilizer', used, 2), 9);
       expect(on.base.wp.Farm!.toggleWork).toBeCloseTo(used, 9); // what the auto-player's toggleDraws reads
       // the goods made say the same: the extra vegetables at their own work
       const madeGain = (on.base.flows.vegetables!.made - off.base.flows.vegetables!.made) * unitWork('vegetables');

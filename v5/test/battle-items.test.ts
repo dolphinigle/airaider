@@ -47,10 +47,11 @@ const foe = (id: string, o: Partial<Foe> = {}): Foe => ({ id, name: id, hp: 200,
 const fight = (o: Partial<FightInput>): FightInput => ({ level: 5, mercs: [plainMerc('a')], foes: [foe('f')], mods: [], weak: null, resist: null, immune: false, ...o });
 
 describe('D-0989, D-0992, D-0993: the new goods and the goods page changes', () => {
-  it('bombs (Workshop, pottery + coal), poison (the Apothecary, D-1070; flowers or mushrooms + spirits), magic scrolls (Laboratory, parchment + potion) are tier-3 goods with values on the frame', () => {
-    expect(GOODS.bombs).toMatchObject({ tier: 3, sources: [{ building: 'Workshop', recipes: [['pottery', 'coal']] }] });
-    expect(GOODS.poison).toMatchObject({ tier: 3, sources: [{ building: 'Apothecary', recipes: [['flowers', 'spirits'], ['mushrooms', 'spirits']] }] });
-    expect(GOODS['magic scrolls']).toMatchObject({ tier: 3, sources: [{ building: 'Laboratory', recipes: [['parchment', 'potion']] }] });
+  // D-1136: rewritten to the real game's goods (the Production Chains page's PLAN, D-1103 points 563-589): the v5 recipes are gone
+  it('bombs (Workshop, pottery + coal + fertilizer), poison (the Alchemy Lab; flowers or mushrooms + moonshine), magic scrolls (Laboratory, parchment + ink + potion) are tier-3 goods with values', () => {
+    expect(GOODS.bombs).toMatchObject({ tier: 3, sources: [{ building: 'Workshop', recipes: [['pottery', 'coal', 'fertilizer']] }] });
+    expect(GOODS.poison).toMatchObject({ tier: 3, sources: [{ building: 'Alchemy Lab', recipes: [['flowers', 'moonshine'], ['mushrooms', 'moonshine']] }] });
+    expect(GOODS['magic scrolls']).toMatchObject({ tier: 3, sources: [{ building: 'Laboratory', recipes: [['parchment', 'ink', 'potion']] }] });
     // more than a gathered unit at its standard unit (value a unit / unit size): its inputs and work (data/balance.json; E-0376 shrank the units)
     for (const g of ['bombs', 'poison', 'magic scrolls']) expect(goodValue(g) / (balanceJson.goods as Record<string, { size: number }>)[g]!.size).toBeGreaterThan(1);
   });
@@ -59,11 +60,11 @@ describe('D-0989, D-0992, D-0993: the new goods and the goods page changes', () 
     expect(buildTier('Laboratory')).toBe(3);
     expect(lab.base.goods).toEqual(['magic scrolls']);
     expect(lab.upgrades.filter(u => u.kind === 'yield').every(u => u.tier === 4)).toBe(true);
-    expect(lab.upgrades.filter(u => u.kind === 'toggle').map(u => [u.name, u.tier, u.kind === 'toggle' ? u.consumes : []])).toEqual([['Reagents', 3, ['potion']], ['Spellbooks', 3, ['magic scrolls']], ['Focus Crystals', 4, ['gems']]]);
+    expect(lab.upgrades.filter(u => u.kind === 'toggle').map(u => [u.name, u.tier, u.kind === 'toggle' ? u.consumes : []])).toEqual([['Reagents', 3, ['potion']], ['Focus Gems', 4, ['gems']]]); // D-1136: DEFAULT.toggles
   });
   it('the Mine has Blasting (bombs, T3) in place of Iron Tools; the Torture Chamber has Venom (poison) in place of Practice weapons in Discipline tier 3', () => {
     const mine = BUILDINGS.Mine!.upgrades.filter(u => u.kind === 'toggle').map(u => u.name);
-    expect(mine).toEqual(['Lamps', 'Blasting', 'Steel Tools']);
+    expect(mine).toEqual(['Candles', 'Blasting', 'Hoists']); // D-1136: DEFAULT.toggles
     expect(BUILDINGS.Mine!.upgrades.find(u => u.name === 'Blasting')).toMatchObject({ tier: 3, consumes: ['bombs'] });
     const d3 = LEDGER.dreads.Discipline!.filter(i => i.tier === 3).map(i => i.label);
     expect(d3).toContain('Venom');
@@ -74,21 +75,22 @@ describe('D-0989, D-0992, D-0993: the new goods and the goods page changes', () 
 describe('D-1009: charms, the Shrine at tier 3, Talismans, Salt Lick', () => {
   const toggles = (b: string): [string, number, string[]][] => BUILDINGS[b]!.upgrades.flatMap(u => (u.kind === 'toggle' ? [[u.name, u.tier, u.consumes] as [string, number, string[]]] : []));
   it('charms are a tier-3 good made in the Shrine from woodenware + herbs, valued on the T3 frame; spirit essence is made from charms + oil', () => {
-    expect(GOODS.charms).toMatchObject({ tier: 3, raw: false, sources: [{ building: 'Shrine', recipes: [['woodenware', 'herbs']] }] });
+    // D-1136: the real game's (charms T1 from wood + herbs; spirit essence from charms + holy water + incense, point 584)
+    expect(GOODS.charms).toMatchObject({ tier: 1, raw: false, sources: [{ building: 'Shrine', recipes: [['wood', 'herbs']] }] });
     expect(goodValue('charms')).toBeGreaterThan(0);
-    expect(GOODS['spirit essence']).toMatchObject({ tier: 4, sources: [{ building: 'Shrine', recipes: [['charms', 'oil']] }] });
+    expect(GOODS['spirit essence']).toMatchObject({ tier: 4, sources: [{ building: 'Shrine', recipes: [['charms', 'holy water', 'incense']] }] });
   });
   it('the Shrine comes at tier 3 with charms; spirit essence a tier-4 recipe; its toggles Votive Candles, Libations, Incense', () => {
     const shrine = BUILDINGS.Shrine!;
-    expect(buildTier('Shrine')).toBe(3);
+    // D-1136: the Shrine opens at T1 (D-1103 point 548), its goods and toggles the page's
+    expect(buildTier('Shrine')).toBe(1);
     expect(shrine.base.goods).toEqual(['charms']);
-    expect(shrine.upgrades.filter(u => u.kind === 'yield').map(u => [u.name, u.tier])).toEqual([['spirit essence', 4]]);
-    expect(toggles('Shrine')).toEqual([['Votive Candles', 3, ['honey']], ['Libations', 3, ['wine']], ['Incense', 4, ['fragrance']]]);
-    expect(treeOf('Shrine').filter(n => n.kind === 'toggle').map(n => [n.label, n.tier])).toEqual([['Votive Candles', 3], ['Libations', 3], ['Incense', 4]]);
+    expect(shrine.upgrades.filter(u => u.kind === 'yield').map(u => [u.name, u.tier])).toEqual([['candles', 2], ['incense', 3], ['holy water', 3], ['spirit essence', 4]]);
+    expect(toggles('Shrine')).toEqual([['Votive Candles', 2, ['candles']], ['Incense', 3, ['incense']], ['Holy Unguents', 4, ['lotions']]]);
+    expect(treeOf('Shrine').filter(n => n.kind === 'toggle').map(n => [n.label, n.tier])).toEqual([['Votive Candles', 2], ['Incense', 3], ['Holy Unguents', 4]]);
   });
   it.skip('the Museum\'s tier-3 toggle is Talismans (charms); the Pasture\'s Salt Lick is tier 3', () => {
     expect(toggles('Museum')).toEqual([['Draping', 2, ['linen']], ['Talismans', 3, ['charms']], ['Vitrines', 4, ['glassware']]]);
-    expect(LEDGER.prestige.Museum!.find(r => r.tier === 3)).toMatchObject({ label: 'Talismans', goods: ['charms'] });
     expect(toggles('Pasture').find(x => x[0] === 'Salt Lick')).toEqual(['Salt Lick', 3, ['salt']]);
   });
   it('charms go to the Museum\'s Talismans, the Common Room\'s Fortune Telling (D-1015), spirit essence and the three Spirit charms only (R99)', () => {
@@ -96,12 +98,13 @@ describe('D-1009: charms, the Shrine at tier 3, Talismans, Salt Lick', () => {
     expect(blessings.map(d => d.id)).toEqual(['withering', 'nullward', 'vigil']);
     for (const d of blessings) expect(d).toMatchObject({ who: 'Spirit', goods: ['charms'], unlock: 'Blessings' });
     expect(BATTLE_ITEMS.filter(d => d.goods.includes('charms')).map(d => d.id)).toEqual(blessings.map(d => d.id));
-    expect(BATTLE_ITEMS.some(d => d.goods.includes('belts and clasps'))).toBe(false);
+    expect(BATTLE_ITEMS.some(d => d.goods.includes('buckles'))).toBe(false);
     expect(BUILDING_NAMES_DATA.Arsenal!.specials!.Blessings).toContain('(charms)'); // D-1010: the Arsenal's lines are read off the items
     const rows = [...Object.values(LEDGER.needs), ...Object.values(LEDGER.dreads)].flat();
-    expect(rows.filter(r => r.goods.includes('charms')).map(r => r.label)).toEqual(['Fortune Telling']); // D-1015: Entertainment tier 3
-    expect(LEDGER.buildings.flatMap(b => b.upgrades.flatMap(u => (u.kind === 'toggle' && u.consumes.includes('charms') ? [`${b.name}:${u.name}`] : []))).sort()).toEqual(['Common Room:Fortune Telling', 'Museum:Talismans']);
-    expect(LEDGER.goods.filter(g => g.sources.some(x => x.recipes.some(r => r.includes('charms')))).map(g => g.name)).toEqual(['spirit essence']);
+    // D-1136: the default company's (DEFAULT): no need draws charms, the Museum's Talismans does; holy water and spirit essence are made of them
+    expect(rows.filter(r => r.goods.includes('charms')).map(r => r.label)).toEqual([]);
+    expect(LEDGER.buildings.flatMap(b => b.upgrades.flatMap(u => (u.kind === 'toggle' && u.consumes.includes('charms') ? [`${b.name}:${u.name}`] : []))).sort()).toEqual(['Museum:Talismans']);
+    expect(LEDGER.goods.filter(g => g.sources.some(x => x.recipes.some(r => r.includes('charms')))).map(g => g.name)).toEqual(['holy water', 'spirit essence']);
   });
   it('a Spirit merc packs a blessing from charms once the Arsenal\'s Blessings stand', () => {
     const { s, q } = picked();

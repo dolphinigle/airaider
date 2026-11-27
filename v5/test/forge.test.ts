@@ -235,7 +235,7 @@ describe('relics.md sections 2, 3: forging and re-forging as the week resolves',
   it('re-forging raises a relic\'s Craftsmanship to the Forger\'s, nothing else; it never lowers it (the order is refused)', () => {
     const { s } = forgeGame(5);
     skillAll(s, 17);
-    const r: Relic = { id: 'r700', name: 'Old Tool', type: 'Tool', star: 2, value: 300, craftsmanship: 1, qualities: [{ group: 'Skill', value: 'Mining', star: 4 }], traits: ['Sturdy'], slot: null, text: '' };
+    const r: Relic = { id: 'r700', name: 'Old Tool', type: 'Metalwork', star: 2, value: 300, craftsmanship: 1, qualities: [{ group: 'Skill', value: 'Mining', star: 4 }], traits: ['Sturdy'], slot: null, text: '' };
     s.roster.relics.push(r);
     const c = choices(s).find(x => x.id === 'fr700')!;
     expect(c).toBeTruthy();
@@ -315,7 +315,7 @@ describe('the Forge screen (choice ids fm fr fcl fty, the Forger place)', () => 
 });
 
 describe('relics.md section 4: what a relic does in a slot', () => {
-  const R = (x: Partial<Relic>): Relic => ({ id: 'r1', name: 'R', type: 'Tool', star: 1, value: 0, craftsmanship: 5, qualities: [], traits: [], slot: null, text: '', ...x });
+  const R = (x: Partial<Relic>): Relic => ({ id: 'r1', name: 'R', type: 'Metalwork', star: 1, value: 0, craftsmanship: 5, qualities: [], traits: [], slot: null, text: '', ...x });
   const wants: Want[] = [{ group: 'Skill', value: 'Mining' }, { group: 'Style', value: 'Tribal' }, { group: 'Element', value: 'Fire' }];
   it('the score = the average effective stars of the wanted qualities (held to the Craftsmanship; a missing one 0), plus the traits', () => {
     const q = [{ group: 'Skill' as const, value: 'Mining', star: 4 }, { group: 'Style' as const, value: 'Tribal', star: 2 }];
@@ -444,7 +444,7 @@ describe('D-0426 item 5: the relic assignment (forge reveal and Stock, both UIs)
 describe('the auto-player forges by listed steps', () => {
   it('puts a Material on the Forge as its best-staffed Type lean, staffs it with the best unit for it, and the week makes it', async () => {
     const { autoPick } = await import('../src/cli/policy');
-    const made = forgeGame(3, { leans: [T('Tool'), T('Literature')] }), g = made.g;
+    const made = forgeGame(3, { leans: [T('Metalwork'), T('Literature')] }), g = made.g;
     let s = made.s;
     staff(s, null);
     for (const m of s.roster.mercs) { m.skills.Lore = { star: 3, level: 9, xp: 0 }; m.skills.Smithing = { star: 3, level: 1, xp: 0 }; m.roomAsk = []; m.level = 9; m.moraleLevel = 9; }

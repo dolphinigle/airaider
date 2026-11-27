@@ -59,7 +59,8 @@ interface GoodBalance { value: number; size?: number; sources: { building: strin
 const PAPER = balanceJson as unknown as { productionBonus: number; goods: Record<string, GoodBalance> };
 /**
  * D-1136 (the goods rework's build, no balancing): a good's paper row stands when it still describes the good: the same recipes at the
- * same building. A good the paper has not seen yet (a new good, a renamed one, a changed recipe) takes balance.md R80's own rule until
+ * same building, worth what R80 makes of today's inputs. A good the paper has not seen yet (a new good, a renamed one, a changed recipe or
+ * a changed input) takes balance.md R80's own rule until
  * the paper pass re-derives it: a good gathered from nothing 1 WP (gems 4 as gathered, RAW_VALUE), a made one (its dearest recipe's
  * inputs + 1 WP of work) x (1 + productionBonus), every recipe the same value (a cheaper one more work), one standard unit of each
  * input; the paper's unit size kept (magic scrolls 0.5). PLACEHOLDER_GOODS lists them (the record's placeholders).
@@ -75,7 +76,6 @@ const DERIVED: string[] = [];
 function rowOf(good: string, seen: Set<string> = new Set()): GoodBalance | undefined {
   if (BALANCE[good] || !GOODS[good]) return BALANCE[good];
   const paper = PAPER.goods[good];
-  if (paper && sameRecipes(good, paper)) return (BALANCE[good] = paper);
   if (seen.has(good)) return undefined; // a recipe loop: none in the ledger
   seen.add(good);
   const size = paper?.size ?? 1, src = GOODS[good]!.sources;
@@ -86,6 +86,8 @@ function rowOf(good: string, seen: Set<string> = new Set()): GoodBalance | undef
   const sources = recs.length
     ? recs.map(x => ({ building: x.building, recipe: x.recipe, inputs: Object.fromEntries(x.recipe.map(g => [g, size])), work: (value / (1 + PAPER.productionBonus) - sum(x.recipe)) * size }))
     : src.map(x => ({ building: x.building, recipe: [] as string[], inputs: {}, work: value * size }));
+  // the paper's row stands where it still describes the good: the same recipes, and the same value R80 makes from today's inputs
+  if (paper && sameRecipes(good, paper) && Math.abs(paper.value - value * size) < 1e-3) return (BALANCE[good] = paper);
   DERIVED.push(good);
   return (BALANCE[good] = { value: value * size, size, sources });
 }

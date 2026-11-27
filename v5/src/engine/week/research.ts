@@ -263,7 +263,7 @@ function shortWhy(s: GameState, c: Cost): string[] {
     const gap = n1(it.need - it.have);
     if (it.kind === 'prestige') out.push(`Need ${gap} more ◆ free`);
     else if (it.kind === 'gold') out.push(`Need ${gap} more gold`);
-    else if (it.kind === 'goods') out.push(c.materials.length === 1 ? `Need ${gap} more ${c.materials[0]}` : `Need ${list(c.materials)} worth ${gap} more`);
+    else if (it.kind === 'goods') out.push(`Need ${gap} more ${it.tip[0] ?? 'goods'}`); // D-1136: one chip a material, each required
     else out.push(`Need more ${c.seed?.good ?? 'goods'}`);
   }
   if (!out.length && shortOf(s, c).length) out.push(`Short of ${shortOf(s, c).join(', ')}`);

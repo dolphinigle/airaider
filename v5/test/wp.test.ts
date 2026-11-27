@@ -17,7 +17,7 @@ function base(seed = 1): GameState {
   const s = newGame({ seed });
   s.phase = 'plan';
   s.gold = 1e6;
-  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) s.stock[g] = 1e4;
+  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e4;
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1000;
   for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = [];

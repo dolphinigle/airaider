@@ -3,28 +3,65 @@ Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad
 
 intro: one bubble as the squad sets out, about the quest itself: the place, the foes or the job.
 
-speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. For a check, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story.
 
-An example from another quest:
+Examples from another quest:
 intro: Lior: Bandits again? Easy money.
 n1 (room "Forest track": fight with a bandit captain): Lior: Stay close, Isolde.
+n2 (room "Old mill": Jammed winch, a Crafting check to get past it): actor: Rusted solid. I can free it.
 
 === user
-Quest: Hunt in the primordial sea. Slimes gather near the primordial sea.
-Place: the primordial sea. Weather: cold snap. Foes: Slimes (oozes and jellies: engulfing blobs, acid spitters).
+Quest: Hunt in the old gods' shrine. Insects gather near the old gods' shrine.
+Place: the old gods' shrine. Weather: cold snap. Foes: Insects (insects and arachnids: carapace walls, stingers, venom sacs).
 Mercs:
 m1 Ines Ashford: Hot-blooded; Brave, Proud.
-n2: room "Mother-slime basin": fight with Elite Slime Thrower, Slime Support Mage.
+n1: room "Shrine stairway": Coin-filled stone lantern, a Lore check to win the prize there; a fail loses it.
+n2: room "Inner sanctum": fight with Elite Insect Balanced Fighter.
 
 === schema
 {
  "type": "object",
  "additionalProperties": false,
  "required": [
+  "n1",
   "n2",
   "intro"
  ],
  "properties": {
+  "n1": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "before"
+   ],
+   "properties": {
+    "before": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "speaker",
+       "text"
+      ],
+      "properties": {
+       "speaker": {
+        "type": "string",
+        "enum": [
+         "actor",
+         "m1"
+        ]
+       },
+       "text": {
+        "type": "string"
+       }
+      }
+     },
+     "minItems": 1,
+     "maxItems": 1
+    }
+   }
+  },
   "n2": {
    "type": "object",
    "additionalProperties": false,

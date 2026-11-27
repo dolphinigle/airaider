@@ -208,18 +208,18 @@ describe('D-0466 items 5, 8: Materials', () => {
   it('relics.md section 2: a Type lean names a Type the Material suits: the Forge orders it first; the Type pick cuts the value the same', () => {
     const s = newGame({ seed: 17 });
     s.base.buildings.Forge = forgeBuilding(9);
-    const mat = newMaterial(s, 3, 500, 'x', [{ group: 'Trait', kind: 'Type', name: 'Tool', strength: 'probably' }]);
+    const mat = newMaterial(s, 3, 500, 'x', [{ group: 'Trait', kind: 'Type', name: 'Metalwork', strength: 'probably' }]);
     s.roster.materials.push(mat);
-    expect(firstDraft(mat).type).toBe('Tool');
-    expect(forgePreview(s, firstDraft(mat))!.value).toBe(forgePreview(s, { ...firstDraft(mat), type: 'Decor' })!.value);
+    expect(firstDraft(mat).type).toBe('Metalwork');
+    expect(forgePreview(s, firstDraft(mat))!.value).toBe(forgePreview(s, { ...firstDraft(mat), type: 'Artwork' })!.value);
   });
   it('a found-quality lean that applies is a found quality at its floor or above (no level cap); the Material\'s star is its ticket\'s (no ladder)', () => {
     const s = newGame({ seed: 18 });
     for (let i = 0; i < 300; i++) {
-      const g = newMaterial(s, 2, 20, 'x', [{ group: 'Element', name: 'Fire', star: 3, strength: 'guaranteed' }, { group: 'Trait', kind: 'Type', name: 'Tool', strength: 'maybe' }]);
+      const g = newMaterial(s, 2, 20, 'x', [{ group: 'Element', name: 'Fire', star: 3, strength: 'guaranteed' }, { group: 'Trait', kind: 'Type', name: 'Metalwork', strength: 'maybe' }]);
       expect(g.qualities.find(q => q.group === 'Element')!.value).toBe('Fire');
       expect(g.qualities.find(q => q.group === 'Element')!.star).toBeGreaterThanOrEqual(3);
-      expect(g.leans[1]).toMatchObject({ name: 'Tool', strength: 'maybe' }); // a Type lean: kept for the forge, unchanged
+      expect(g.leans[1]).toMatchObject({ name: 'Metalwork', strength: 'maybe' }); // a Type lean: kept for the forge, unchanged
       expect(g.star).toBe(2);
     }
     const low = newMaterial(s, 2, 3, 'x', [{ group: 'Style', name: 'Tribal', star: 4, strength: 'guaranteed' }]);

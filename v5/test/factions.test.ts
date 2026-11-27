@@ -83,24 +83,24 @@ describe('the Embassy (D-1103 points 351-355, 364, 379)', () => {
     expect(r.state.report!.net?.[favourKey('woods')]).toBeUndefined(); // not a goods line
   });
   // D-1132 (D-1103 points 500, 503, 506): a toggle a tier like every production building, so one worker runs the full row (balance.md R106)
-  it('has a toggle a tier, linen / cloak / gems, each paying twice the goods it draws in favour', () => {
+  it('has a toggle a tier, ink / wine / jewelry (D-1136: DEFAULT.toggles, D-1103 points 592-593), each paying twice the goods it draws in favour', () => {
     expect(treeOf(EMBASSY).filter(n => n.kind === 'toggle').map(n => [n.label, n.tier, n.consumes])).toEqual([
-      ['Guest Linens', 2, ['linen']], ['Travelling Cloaks', 3, ['cloak']], ['Jewelled Gifts', 4, ['gems']],
+      ['Sealed Letters', 2, ['ink']], ['Diplomatic Wine', 3, ['wine']], ['Gifts of State', 4, ['jewelry']],
     ]);
     expect(treeOf(EMBASSY).filter(n => /^special:supplies/.test(n.id)).map(n => n.label)).toEqual(['Fine supplies', 'Lavish supplies']); // its -/+ steps (D-1023)
     let s = withEmbassy(7);
     const m = s.roster.mercs[2]!, b = s.base.buildings[EMBASSY]!;
     for (const x of Object.values(s.base.buildings)) for (const j of x.jobs) j.workers = j.workers.filter(id => id !== m.id);
     b.jobs[0]!.workers = [m.id];
-    b.nodes['t2'] = 1; b.nodes['toggle:Guest Linens'] = 1;
-    s.stock.linen = 50;
+    b.nodes['t2'] = 1; b.nodes['toggle:Sealed Letters'] = 1;
+    s.stock.ink = 50;
     s = step(s, { t: 'paint', building: EMBASSY, tile: 0, good: favourKey('woods') }).state;
     s.screen = { name: 'base' };
-    const at = (on: boolean): GameState => { const t = structuredClone(s); t.base.buildings[EMBASSY]!.toggles['toggle:Guest Linens'] = on; return step(t, { t: 'endWeek' }).state; };
+    const at = (on: boolean): GameState => { const t = structuredClone(s); t.base.buildings[EMBASSY]!.toggles['toggle:Sealed Letters'] = on; return step(t, { t: 'endWeek' }).state; };
     const off = at(false), on = at(true), k = favourKey('woods');
-    const gain = (on.report!.made[k]! - off.report!.made[k]!) * goodValue(k), cost = (on.base.flows.linen!.drawn! - (off.base.flows.linen?.drawn ?? 0)) * goodValue('linen');
+    const gain = (on.report!.made[k]! - off.report!.made[k]!) * goodValue(k), cost = (on.base.flows.ink!.drawn! - (off.base.flows.ink?.drawn ?? 0)) * goodValue('ink');
     expect(cost).toBeGreaterThan(0);
-    expect(gain / cost).toBeCloseTo(P.base.toggleShown, 6); // +50% Effectiveness for linen worth 25% of its work (R18)
+    expect(gain / cost).toBeCloseTo(P.base.toggleShown, 6); // +50% Effectiveness for ink worth 25% of its work (R18)
   });
 });
 
@@ -111,8 +111,9 @@ describe('the value lane (points 375, 381-382, 427)', () => {
     for (let w = 1; w <= 16; w++) lines.push(...week(s, 'woods', 18.8).map(l => `week ${w}: ${l}`)); // favour held at 40 by its decay
     const gifts = lines.filter(l => l.includes('sends a gift'));
     expect(gifts).toEqual([
-      'week 8: Elven Woods sends a gift (favour 40): 678 gold.',
-      'week 16: Elven Woods sends a gift (favour 40): Ranged XP 2★ (Uncommon) + 178 gold.', // point 399: its own Skill XP at Uncommon
+      // D-1136: the seed's draws moved with the goods rework (the goods pool and the faction goods by goodsFrom)
+      'week 8: Elven Woods sends a gift (favour 40): Lore XP 2★ (Uncommon) + 147 gold.', // point 399: its own Skill XP at Uncommon
+      'week 16: Elven Woods sends a gift (favour 40): 46 pottery (Common+) + 3 gold.',
     ]);
     const v = s.factions!.lanes.woods!.value.cur!;
     expect(v.step).toBe(40);

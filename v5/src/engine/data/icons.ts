@@ -30,7 +30,7 @@ export const TRAIT_GLYPH: Record<string, string> = {
 };
 /** A trait kind's glyph, for a trait with none of its own (a background, an injury). */
 export const TRAIT_KIND_GLYPH: Record<string, string> = { race: '🧬', gender: '⚥', background: '🎒', body: '🧍', mark: '✳️', personality: '💭', mood: '🌤️', injury: '✚', style: '🤺' };
-export const TYPE_GLYPH: Record<string, string> = { Furniture: '🪑', Wearable: '🧥', Metalwork: '⚒️', Curio: '⚗️', Medicine: '🩺', Food: '🍲', Drink: '🍺', Literature: '📖', Artwork: '🖼️' }; // relics.md section 10 (D-1136)
+export const TYPE_GLYPH: Record<string, string> = { Furniture: '🪑', Wearable: '🧥', Metalwork: '⚒️', Curio: '🧿', Medicine: '💊', Food: '🍲', Drink: '🍺', Literature: '📖', Artwork: '🖼️' }; // relics.md section 10 (D-1136)
 export const ELEMENT_GLYPH: Record<string, string> = { Fire: '🔥', Frost: '🧊', Lightning: '🌩️', Spirit: '💫', Dark: '🌚', Physical: '🪨' }; // D-0635: one glyph per damage-type name
 export const STYLE_GLYPH: Record<string, string> = {
   Elven: '🌙', Tribal: '🥁', Arabesque: '🕌', Ancient: '🏛️', Martial: '🥋', Rustic: '🌾', Medieval: '🏰', Japanese: '⛩️', Tropical: '🌴', Classical: '🎻', Gothic: '🦇',

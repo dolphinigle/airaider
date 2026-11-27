@@ -41,7 +41,7 @@ describe('X2: lean words for both UIs (D-0467: the facts beside the flavor)', ()
     expect(leanTip(l)).toEqual(['Skill: Doctor, 4★ or better', 'based on INT (Intelligence)', 'Probably (75%)']); // D-1102 point 3: a skill lean names its attribute
     expect(leanTip({ ...l, hit: true, got: 4.5 })[3]).toBe('Hit: landed 4½★, above the floor');
     expect(leanTip({ ...l, hit: false })[3]).toBe('Missed');
-    expect(leanTip({ group: 'Trait', kind: 'Type', name: 'Tool', strength: 'guaranteed', hit: true }, true)[0]).toBe('Material Type: Tool');
+    expect(leanTip({ group: 'Trait', kind: 'Type', name: 'Metalwork', strength: 'guaranteed', hit: true }, true)[0]).toBe('Material Type: Metalwork'); // D-1136: the nine Types
   });
   it('the flavor line is the words after the kind and star prefix', () => {
     expect(ticketFlavor({ text: 'Stranger (recruit) ★★: a drifter' })).toBe('a drifter');

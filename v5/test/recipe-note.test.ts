@@ -19,18 +19,19 @@ function base(): GameState {
   const s = newGame({ seed: 2 });
   s.phase = 'plan';
   s.gold = 5000;
-  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'grain', 'fruit', 'salt']) s.stock[g] = 200;
+  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'grain', 'fruit', 'salt']) s.stock[g] = 200;
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 200;
   for (const b of ['Farm', 'Kitchen']) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
-  run(s, { t: 'buy', building: 'Kitchen', node: 't2' }); // opens the juice yield
+  run(s, { t: 'buy', building: 'Kitchen', node: 't2' }); // opens the sugar yield (D-1136)
   return { ...s, screen: { name: 'research' } };
 }
 
 describe('recipe materials beside the buys that open them (D-1103 point 318)', () => {
   it('says a recipe in words, alternatives with "or", the good first when named; nothing for a good gathered from nothing', () => {
-    expect(recipeText(recipeViews('Kitchen', ['gruel']))).toBe('from grain + water or mushrooms + water');
+    expect(recipeText(recipeViews('Kitchen', ['gruel']))).toBe('from grain + water or vegetables + water'); // D-1136: the page's recipes (PLAN)
     expect(recipeText(recipeViews('Workshop', ['woodenware']), true)).toBe('woodenware from wood');
+    expect(nodeRecipes('Smithy', 'build')).toEqual([{ good: 'iron', from: [['ore', 'wood'], ['ore', 'coal']] }]); // D-1136: the Smithy starts with iron (BLD)
     expect(recipeText(recipeViews('Workshop', ['rope']), true)).toBe('rope from flax');
     expect(recipeText(recipeViews('Pasture', ['milk']))).toBe('from vegetables or grain'); // gathered, but fed: it has inputs
     expect(recipeViews('Farm', ['vegetables'])).toEqual([]);
@@ -49,8 +50,8 @@ describe('recipe materials beside the buys that open them (D-1103 point 318)', (
     const s = base();
     const kitchen = treeNodes(buildingTree(s, 'Kitchen'));
     const bread = kitchen.find(n => n.key === 'yield:bread')!;
-    expect(bread.recipes).toEqual([{ good: 'bread', from: [['grain', 'salt']] }]);
-    expect(bread.recipeLine).toBe('from grain + salt');
+    expect(bread.recipes).toEqual([{ good: 'bread', from: [['grain', 'eggs']] }]); // D-1136: an egg-enriched loaf (point 581)
+    expect(bread.recipeLine).toBe('from grain + eggs');
     expect(kitchen.filter(n => n.branch === 'step').every(n => n.recipeLine === '')).toBe(true);
     const ws = treeNodes(buildingTree(s, 'Workshop'));
     for (const k of ['research', 'build']) expect(ws.find(n => n.key === k)!.recipeLine, k).toBe('rope from flax');
@@ -70,7 +71,7 @@ describe('recipe materials beside the buys that open them (D-1103 point 318)', (
       expect(c.label).toContain(`Yield: ${n.label} ${recipeText(nodeRecipes('Kitchen', n))}`);
     }
     const text = renderScreen(s, textChoices(s), ['Kitchen']);
-    expect(text).toMatch(/Bread: also cooks bread[^\n]* · from grain \+ salt · /);
-    expect(text).toMatch(/Juice: also cooks juice · from fruit · /);
+    expect(text).toMatch(/Bread: also cooks bread[^\n]* · from grain \+ eggs · /); // D-1136: the page's recipes
+    expect(text).toMatch(/Sugar: also cooks sugar · from vegetables · /); // (juice moved to the Brewery)
   });
 });

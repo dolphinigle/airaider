@@ -2,9 +2,9 @@
 You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A quest card on the company's board. Foes: Slimes (oozes and jellies: engulfing blobs, acid spitters). Place: the primordial sea. The card may mention cradle or reeds, as things found there.
+A quest card on the company's board. Foes: Insects (insects and arachnids: carapace walls, stingers, venom sacs). Place: the old gods' shrine. The card may mention cradle or reeds, as things found there.
 
-foes: two different foe names, singular, one to three words each, as "Bone Hound".
+foes: one different foe names, singular, one to three words each, as "Bone Hound".
 title: the card's headline, two to four words naming the foes, the place or the prize.
 hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: escort someone through. As: "Bandits infest a deep cave rumoured full of riches!"
 drops: a line for the find: a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness). Under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
@@ -25,8 +25,8 @@ drops: a line for the find: a fine wolfkin recruit (a woman) known for Doctor (w
    "items": {
     "type": "string"
    },
-   "minItems": 2,
-   "maxItems": 2
+   "minItems": 1,
+   "maxItems": 1
   },
   "title": {
    "type": "string"

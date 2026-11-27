@@ -2,21 +2,20 @@
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: an East Asian human woman, once a physician. How they were met: a drifter from the salt marsh.
-Traits: Scarred, Stubborn, Diligent, Craven.
-They already know Doctor (wounds and sickness), Lore (old writing and riddles).
+A character's card: an East Asian human man, once a physician. How they were met: a drifter from the salt marsh.
+Traits: Greedy, Honest.
+They already know Doctor (wounds and sickness), Smithing (metal and forges).
 They fight with Magic (battle spells).
-work: the other skill that fits them best, from: Cooking (food), Intimidation (threats).
-room: their room's style, from: Gothic, Rustic, Martial.
+room: their room's style, from: Rustic, Ancient, Japanese.
 background: their exact former trade in one or two words, a specific kind of physician.
 name: a given name that fits them, starting with Ya.
 Archetypes that fit them, and how each talks:
-- zealot: fervent; brings their god into everything
-- know-it-all: lecturing, "actually"; corrects the small things you say
-- obsessive: intense, keeps coming back to one thing; asks if you have any
-- team mom: fussing; keeps after your meals, your sleep and your posture
-- coward: nervous and quick; always looking for the way out
-- nervous wreck: jittery, rushes words; jumps at every noise
+- gambler: quick grin, restless; will bet on anything
+- drunkard: merry and a bit slurred; never far from a drink
+- snob: sniffy and short; judges people by their birth and family
+- idealist: bright and hopeful; sure people are good, even the bandits
+- blunt: plain and direct; says exactly what they think of you, no softening
+- dumb muscle: short, simple words; offers to lift or smash whatever is in the way
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 voice: the one of the archetypes you took that leads how they talk.
@@ -37,7 +36,6 @@ Remark: My feet hurt from all that walking.
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "work",
   "room",
   "background",
   "name",
@@ -51,24 +49,12 @@ Remark: My feet hurt from all that walking.
   "lines"
  ],
  "properties": {
-  "work": {
-   "type": "array",
-   "items": {
-    "type": "string",
-    "enum": [
-     "Cooking",
-     "Intimidation"
-    ]
-   },
-   "minItems": 1,
-   "maxItems": 1
-  },
   "room": {
    "type": "string",
    "enum": [
-    "Gothic",
     "Rustic",
-    "Martial"
+    "Ancient",
+    "Japanese"
    ]
   },
   "background": {
@@ -82,12 +68,12 @@ Remark: My feet hurt from all that walking.
    "items": {
     "type": "string",
     "enum": [
-     "zealot",
-     "know-it-all",
-     "obsessive",
-     "team mom",
-     "coward",
-     "nervous wreck"
+     "gambler",
+     "drunkard",
+     "snob",
+     "idealist",
+     "blunt",
+     "dumb muscle"
     ]
    },
    "minItems": 1,
@@ -99,12 +85,12 @@ Remark: My feet hurt from all that walking.
   "voice": {
    "type": "string",
    "enum": [
-    "zealot",
-    "know-it-all",
-    "obsessive",
-    "team mom",
-    "coward",
-    "nervous wreck"
+    "gambler",
+    "drunkard",
+    "snob",
+    "idealist",
+    "blunt",
+    "dumb muscle"
    ]
   },
   "speech": {

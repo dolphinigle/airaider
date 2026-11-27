@@ -46,7 +46,7 @@ describe('E-0039 playtest r2 fixes', () => {
     expect(ok).toContain('wood 4'); // one material in its units, not "4 WP of wood"
     expect(ok).not.toContain('have');
     expect(costText(c)).toContain('any short at the Market price'); // without the state: the old line
-    expect(costText({ ...c, materials: ['iron', 'clay'] })).toContain('iron/clay worth 4'); // several: their work worth
+    expect(costText({ ...c, materials: ['iron', 'clay'] })).toContain('iron 0.6 · clay 2'); // D-1136: several, each required: each its share in its units
   });
 
   it('a research choice names the build it opens', () => {
@@ -139,7 +139,7 @@ describe('E-0039 playtest r4 fixes', () => {
 
   it('relic placement ids name the relic and the slot, so a chain of placements stays on target', () => {
     let s = planBase(4);
-    s.gold = 1e6; for (const g of ['wood', 'planks', 'stone']) s.stock[g] = 1e4;
+    s.gold = 1e6; for (const g of ['wood', 'planks', 'stone', 'clay', 'bricks', 'furniture']) s.stock[g] = 1e4;
     for (const cmd of [{ t: 'build', building: 'Library' }, { t: 'buy', building: 'Dormitory', node: 't2' }, { t: 'buy', building: 'Dormitory', node: 'relic' }] as const) {
       s.base.prestige.held = 1000;
       const ev: GameEvent[] = []; applyBaseCommand(s, cmd, ev);
@@ -281,9 +281,9 @@ describe('E-0042 playtest round 6 fixes', () => {
   it('the research screen shows the Relic slots cost and what it is short of (its choice is listed only once affordable)', async () => {
     const { renderScreen } = await import('../src/cli/screen');
     let s = planBase(4);
-    s.gold = 1e4; s.stock.wood = 100;
+    s.gold = 1e4; s.stock.wood = 100; s.stock.clay = 100;
     run(s, [{ t: 'build', building: 'Library' }, { t: 'buy', building: 'Dormitory', node: 't2' }]);
-    s.gold = 5;
+    s.gold = 5; s.stock.planks = 100; s.stock.furniture = 100; // D-1136: the Relic slots research pays the Halls line's T2 planks and furniture
     s = step(s, { t: 'open', screen: 'research' }).state;
     const line = renderScreen(s, choices(s), ['map']).split('\n').find(l => l.includes('Relic Shelves'))!;
     expect(line).toMatch(/\[\$\] 🏺 Relic Shelves: every building holds a relic · ◆\d+ · 🪙 \d+ \(have 5\) .* · Need \d+ more gold$/);
@@ -338,14 +338,15 @@ describe('E-0042 playtest round 6 fixes', () => {
     const draw = s.roster.mercs.length * itemDrawShare('Food', 'vegetables', 1), ate = 5 - draw / 2; // E-0368 (D-0927): half the draw left
     s.base.flows.vegetables = { made: 0, used: ate, drawn: ate }; // a Pasture ate it last week
     expect(end().label).toMatch(/vegetables [\d.]+ of [\d.]+ \(after recipes take [\d.]+\)/);
-    // no cascade: with Fruit served and fruit short, vegetables still draw only their own X (D-0927: each item its own; fruit out moves nothing)
+    // no cascade: with Meat served and meat short, vegetables still draw only their own X (D-0927: each item its own; meat out moves nothing)
     s.base.flows = {};
-    run(s, [{ t: 'buy', building: 'Mess Hall', node: 't2' }, { t: 'buy', building: 'Mess Hall', node: 'toggle:Fruit' }]);
+    s.stock.planks = 100; s.stock.furniture = 100; // D-1136: the Mess Hall's T2 step pays planks and furniture (the Halls line)
+    run(s, [{ t: 'buy', building: 'Mess Hall', node: 't2' }, { t: 'buy', building: 'Mess Hall', node: 'toggle:Meat' }]); // D-1136: meat, a Food T2 good (was fruit)
     const need = s.roster.mercs.length * itemDrawShare('Food', 'vegetables', 1);
-    s.stock.vegetables = need * 1.05; s.stock.fruit = 0.001; // enough for vegetables' own draw, not for fruit's
+    s.stock.vegetables = need * 1.05; s.stock.meat = 0.001; // enough for vegetables' own draw, not for meat's
     const short = (): string[] => (end().preview as { short: { good: string }[] }).short.map(x => x.good);
-    expect(short()).toEqual(['fruit']);
-    s.stock.fruit = 0; // D-0531: fruit out leaves the basket; the vegetables' draw does not grow
+    expect(short()).toEqual(['meat']);
+    s.stock.meat = 0; // D-0531: meat out leaves the basket; the vegetables' draw does not grow
     expect(short()).toEqual([]);
   });
 

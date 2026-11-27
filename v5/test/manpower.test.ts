@@ -283,7 +283,7 @@ describe('D-0809 point 3: past the top tier the rooms and cells go on, at the st
       const s = game();
       s.base.buildings.Library = makeBuilding('Library', 7);
       s.base.prestige.held = 1000; s.gold = 1e7;
-      for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) s.stock[g] = 1e5;
+      for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e5;
       const b = s.base.buildings[name] ?? (s.base.buildings[name] = makeBuilding(name, 8));
       Object.assign(b.nodes, { t2: 1, t3: 1, t4: 1, room: L }); b.tier = 4;
       const caps = name === 'Dormitory' ? P.base.dormRooms : P.base.cells;

@@ -29,11 +29,11 @@ function rich(): GameState {
   const s = newGame({ seed: 2 });
   s.phase = 'plan';
   s.gold = 5000;
-  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) s.stock[g] = 200;
+  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 200;
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 200;
   for (const b of ['Mess Hall', 'Farm']) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
-  s.stock.mushrooms = 30;
+  s.stock.mushrooms = 30; s.stock.meat = 30; // D-1136: meat is a Food T2 good (the page's DEFAULT)
   return { ...s, screen: { name: 'research' } };
 }
 
@@ -68,7 +68,7 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
     // a base short of building materials with a named step owned: two-material costs ("planks or stone") come up short too
     const poor = rich();
     run(poor, { t: 'buy', building: 'Mess Hall', node: 't2' });
-    for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) poor.stock[g] = 0.5;
+    for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) poor.stock[g] = 0.5;
     const whys = everyNode(poor).flatMap(n => [n.line, n.gate ?? '', ...n.why]);
     expect(whys.some(l => /^Need planks or stone worth [\d.]+ more$/.test(l))).toBe(true);
     for (const l of whys) for (const re of BANNED) expect(l).not.toMatch(re);
@@ -141,7 +141,7 @@ describe('the buy preview (research-screen.md "Honesty": the engine\'s own numbe
     }
   });
 
-  it('Fried Mushrooms with meat in stock raises Food a merc and the mercs\' mean Morale; a short buy previews with the gold lent', () => {
+  it('Grilled Meat with meat in stock raises Food a merc and the mercs\' mean Morale; a short buy previews with the gold lent', () => {
     const s = rich();
     const server = s.roster.mercs.find(m => canWork(m, JOBS['Mess Hall']![0]!))!;
     for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== server.id);
@@ -153,7 +153,7 @@ describe('the buy preview (research-screen.md "Honesty": the engine\'s own numbe
     run(s, { t: 'assign', unit: scribe.id, building: 'Library', job: 0 });
     const lore = scribe.skills[JOBS.Library![0]!.skill as keyof typeof scribe.skills]!;
     lore.level = 9; lore.star = 5; scribe.level = 9; scribe.morale = 1e9; scribe.moraleLevel = 9; // a seasoned Scribe: Prestige is 10 a point of work (balance-numbers.md "Engine units"), so a Lv 1 one no longer holds this buy
-    const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Mushrooms')!;
+    const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Meat')!; // D-1136: Food T2 is soup, meal, meat
     expect(meat.state).toBe('ready');
     expect(meat.note).toBeNull();
     const p = previewBuy(s, meat);
@@ -161,7 +161,7 @@ describe('the buy preview (research-screen.md "Honesty": the engine\'s own numbe
     expect(p.key.after).toBeGreaterThan(p.key.before);
     expect(p.morale.after).toBeGreaterThan(p.morale.before);
     const poor = { ...s, gold: 10 };
-    const short = treeNodes(buildingTree(poor, 'Mess Hall')).find(n => n.key === 'toggle:Fish')!;
+    const short = treeNodes(buildingTree(poor, 'Mess Hall')).find(n => n.key === 'toggle:Soup')!;
     expect(short.state).toBe('short');
     expect(short.why.join(' ')).toMatch(/Need \d+ more gold/);
     const q = previewBuy(poor, short);
@@ -209,7 +209,7 @@ describe('the map and the needs bar', () => {
   });
   it('the needs bar has the six needs, a lowest, and the Morale now and after', () => {
     const nb = needsBar(rich());
-    expect(nb.needs.map(n => n.need)).toEqual(['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine', 'Entertainment']);
+    expect(nb.needs.map(n => n.need)).toEqual(['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine', 'Entertainment', 'Quarters']); // D-1136: the seventh need
     expect(nb.needs.filter(n => n.lowest)).toHaveLength(1);
     expect(nb.needs.find(n => n.need === 'Drink')!.line).toMatch(/^Drink: research ◆\d+$/);
   });
@@ -225,7 +225,7 @@ describe('the key-number gauge (research-screen.md "The WP gauge")', () => {
     for (const e of s.base.prestige.entries) e.cost = 0; // the mark is the undimmed value: no Prestige shortage (the standing base of D-0500 moved a knife-edge one)
     const full = gaugeScale(s, 'Mess Hall');
     expect(full).toBeGreaterThanOrEqual(keyValue(s, 'Mess Hall'));
-    const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Mushrooms')!;
+    const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Meat')!; // D-1136: Food T2 is soup, meal, meat
     const after = step(s, meat.cmd!).state;
     for (const e of after.base.prestige.entries) e.cost = 0; // D-0606: the unstaffed Library is the fixture's only Prestige now, so the dish's own ◆ would dim it
     expect(keyValue(after, 'Mess Hall')).toBeGreaterThan(keyValue(s, 'Mess Hall'));

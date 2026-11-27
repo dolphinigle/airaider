@@ -12,7 +12,7 @@ function game(stock: Record<string, number> = {}): GameState {
   s.gold = 1000;
   s.stock = { ...stock };
   const k = makeBuilding('Kitchen', 20);
-  for (const id of ['t2', 't3', 'yield:juice', 'yield:bread']) k.nodes[id] = 1;
+  for (const id of ['t2', 't3', 'yield:sugar', 'yield:bread']) k.nodes[id] = 1; // D-1136: sugar, a Kitchen good (juice moved to the Brewery)
   s.base.buildings.Kitchen = k;
   return s;
 }
@@ -149,7 +149,7 @@ describe('D-0549: the Auto planner (lowest stock first until the target)', () =>
 describe('D-0549: Auto tiles, a paid Research node', () => {
   /** A game with the Library (Research opens with it). */
   function lib(): GameState {
-    const s = game({ wood: 50, water: 0 });
+    const s = game({ wood: 50, clay: 50, water: 0 }); // D-1136: the Library pays wood and clay (the Halls line)
     run(s, { t: 'build', building: 'Library' });
     s.base.prestige.held = 100;
     return s;
@@ -190,10 +190,11 @@ describe('D-0549: Auto tiles, a paid Research node', () => {
 
 describe('D-0552: skill gates and the greedy assignment', () => {
   const gated = <T,>(m: Record<string, number>, f: () => T): T => { const old = P.base.tile.minSkill; P.base.tile.minSkill = m; try { return f(); } finally { P.base.tile.minSkill = old; } };
+  // D-1136: the Kitchen's gated good is sugar now (juice moved to the Brewery)
   it('fills a gated tile with the qualified workers only, lowest skill first; work below every gate stays unused', () => {
-    gated({ juice: 3 }, () => {
-      const s = game({ fruit: 50 }), b = s.base.buildings.Kitchen!;
-      b.tiles = ['juice', 'gruel/grain+water', 'juice'];
+    gated({ sugar: 3 }, () => {
+      const s = game({ vegetables: 50 }), b = s.base.buildings.Kitchen!;
+      b.tiles = ['sugar', 'gruel/grain+water', 'sugar'];
       s.stock.grain = 50; s.stock.water = 50;
       // w1 skill 2 (below the gate) 1.5 WP, w2 skill 4 1.0 WP, w3 skill 3 0.8 WP
       const p = planTiles(s, b, { goods: b.tiles, workers: [{ id: 'w1', power: 1.5, skill: 2 }, { id: 'w2', power: 1, skill: 4 }, { id: 'w3', power: 0.8, skill: 3 }], eff: 1 });
@@ -205,20 +206,20 @@ describe('D-0552: skill gates and the greedy assignment', () => {
     });
   });
   it('skips a tile whose gate no present worker meets (why skill), and Auto offers a gated good only to a qualified worker', () => {
-    gated({ juice: 3 }, () => {
-      const s = game({ fruit: 50, gruel: 0, juice: 0 }), b = s.base.buildings.Kitchen!;
+    gated({ sugar: 3 }, () => {
+      const s = game({ vegetables: 50, gruel: 0, sugar: 0 }), b = s.base.buildings.Kitchen!;
       s.stock.grain = 50; s.stock.water = 50;
-      b.tiles = ['juice', 'gruel/grain+water'];
+      b.tiles = ['sugar', 'gruel/grain+water'];
       const p = planTiles(s, b, { goods: b.tiles, workers: [{ id: 'w1', power: 2, skill: 2 }], eff: 1 });
       expect(p.tiles[0]).toMatchObject({ state: 'skip', why: 'skill', gate: 3 });
       expect(p.tiles[1]!.state).toBe('worked');
-      expect(autoPaint(s, b, { workers: [{ id: 'w1', power: 2, skill: 2 }], eff: 1, goods: ['juice', 'gruel'] }).tiles).toEqual(['gruel/grain+water', 'gruel/grain+water']);
+      expect(autoPaint(s, b, { workers: [{ id: 'w1', power: 2, skill: 2 }], eff: 1, goods: ['sugar', 'gruel'] }).tiles).toEqual(['gruel/grain+water', 'gruel/grain+water']);
     });
   });
   it('E-0362: a gated tile with nobody working the building idles for want of hands, not for the gate', () => {
-    gated({ juice: 3 }, () => {
-      const s = game({ fruit: 50 }), b = s.base.buildings.Kitchen!;
-      b.tiles = ['juice'];
+    gated({ sugar: 3 }, () => {
+      const s = game({ vegetables: 50 }), b = s.base.buildings.Kitchen!;
+      b.tiles = ['sugar'];
       expect(planTiles(s, b, { goods: b.tiles, workers: [], eff: 1 }).tiles[0]).toMatchObject({ state: 'idle', gate: 3 });
     });
   });

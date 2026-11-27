@@ -164,13 +164,14 @@ describe('D-1123 kin: a fixed 8% on a hire or a captive, one family tree', () =>
       const anchor = joinKin(t, u);
       if (anchor) hits.push(`${u.id} ${u.name}: ${kinWord(t, u.id, anchor)} of ${t.roster.mercs.find(m => m.id === anchor)!.name} / ${blurb(t, anchor, u.id)}`);
     }
-    // 5 of 60 (8%); the newcomer takes the family's name unless a unit holds it already (h35 keeps Greaves)
+    // 5 of 60 (8%); the newcomer takes the family's name unless a unit holds it already
     expect(hits).toEqual([
-      'h23 Fenn Ashford: grandmother of Ines Ashford / grandson of Fenn Ashford',
-      'h35 Ines Greaves: sister of Ines Ashford / brother of Ines Greaves',
-      'h37 Quin Ashford: sister of Ines Ashford / brother of Quin Ashford',
-      'h44 Gale Ashford: aunt of Ines Ashford / nephew of Gale Ashford',
-      'h56 Pell Ashford: cousin of Ines Ashford / cousin of Pell Ashford',
+      // D-1136: the same five units roll kin; their dealt names moved (newGame no longer draws the starting buildings' slot Types from s.rng)
+      'h23 Matilda Ashford: grandmother of Ines Ashford / grandson of Matilda Ashford',
+      'h35 Maud Ashford: sister of Ines Ashford / brother of Maud Ashford',
+      'h37 Aurelia Ashford: sister of Ines Ashford / brother of Aurelia Ashford',
+      'h44 Maud Ashford: aunt of Ines Ashford / nephew of Maud Ashford',
+      'h56 Thalia Ashford: cousin of Ines Ashford / cousin of Thalia Ashford',
     ]);
   });
 
@@ -202,8 +203,8 @@ describe('D-1123 kin: a fixed 8% on a hire or a captive, one family tree', () =>
     t.roster.pens.push(c);
     relationsStep(s, t, [{ t: 'hire', unit: 'h37', text: '' }, { t: 'keep', unit: 'h56', text: '' }]);
     expect(t.relations!.notices.map(n => `${n.kind} ${n.star} ${n.class}: ${n.text}`)).toEqual([
-      'kinFound 2 notice: Quin Ashford turned out to be kin of Ines Ashford (sister).',
-      'kinChains 3 news: Malia Ashford was taken captive, kin of Quin Ashford (cousin).', // the anchor drawn from the mercs of its race, the new sister among them
+      'kinFound 2 notice: Aurelia Ashford turned out to be kin of Ines Ashford (sister).', // D-1136: the dealt names moved (no slot-Type draw at newGame)
+      'kinChains 3 news: Pell Ashford was taken captive, kin of Aurelia Ashford (cousin).', // the anchor drawn from the mercs of its race, the new sister among them
     ]);
     expect(t.chronicle!.slice(-2).map(e => memoryText(t, e))).toEqual(t.relations!.notices.map(n => n.text));
     relationsWeek(t, [], []);
@@ -295,17 +296,19 @@ describe('D-1123 a seeded game: the week step', () => {
       '5 Pell Fallow and Lian Zhao became friends (a good time at the base).',
       '6 Pell Fallow and Gale Vale became friends (a good time at the base).',
       '8 Lian Zhao and Gale Vale became rivals (a bad time at the base).',
-      '12 Gale Vale and Quin Crane became friends (a good time at the base).',
-      '18 Lian Zhao and Sigrid Vik became friends (a good time at the base).',
-      '20 Pell Fallow and Lian Zhao drifted apart.',
-      '23 Lian Zhao and Quin Crane became friends (a good time at the base).',
-      '25 Lian Zhao and Gale Vale buried the hatchet.',
+      // D-1136 (the goods rework: the new goods, Quarters, the required materials): the company and its squads differ from week 9 on
+      '18 Pell Fallow and Lian Zhao drifted apart.',
+      '23 Edda Greaves and Isabel Doukas became friends (a good time at the base).',
+      '26 Pell Fallow and Gale Vale drifted apart.',
+      '26 Edda Greaves and Isabel Doukas became good friends (a good time at the base).',
+      '29 Pell Fallow and Gale Vale became friends (a good time at the base).',
+      '30 Lian Zhao and Isabel Doukas became friends (a good time at the base).',
     ]);
-    expect(s.report!.company).toBeUndefined(); // D-1076: no tie notice in week 30 now
+    expect(s.report!.company?.length).toBe(1); // D-1136: week 30's friendship (Lian Zhao and Isabel Doukas) is posted that week
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      'friend of Gale Vale · 35 · 6 · good at the base (week 30)',
-      'on bad terms with Lian Zhao · -11 · -4 · bad at the base (week 30)',
-      'on bad terms with Sigrid Vik · -9 · -1 · good at the base (week 29)',
+      'friend of Gale Vale · 29 · 6 · bad at the base (week 30)', // D-1136: the company moved (above)
+      'on good terms with Isabel Doukas · 10 · -1 · good at the base (week 29)',
+      'on bad terms with Lian Zhao · -8 · -4 · bad at the base (week 29)',
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

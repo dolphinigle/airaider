@@ -306,12 +306,12 @@ describe('D-1126: the quest conditions (all quests, and a region\'s by biome gro
     let seen = 0;
     for (let seed = 1; seed <= 40; seed++) {
       const s = newGame({ seed }); openHard(s);
-      const plain = makeBoard(copy(s)), hit = makeBoard(force(s, 'region.woods.bad'));
-      hit.forEach((q, i) => {
+      const hit = makeBoard(force(s, 'region.woods.bad'));
+      hit.forEach(q => {
         const biome = (LOCATIONS as (typeof LOCATIONS[number] & { biome?: string })[]).find(l => l.dir === q.place.dir)!.biome!;
         const inWoods = ['forest', 'jungle'].includes(biome);
         expect(q.foeMult, `seed ${seed} ${biome}`).toBe(inWoods ? 1.25 : undefined);
-        if (inWoods) { seen++; const f = q.nodes.findIndex(n => n.kind === 'fight'); expect(makeFoes(q, f)[0]!.hp).toBeGreaterThan(makeFoes(plain[i]!, f)[0]!.hp); }
+        if (inWoods) { seen++; const f = q.nodes.findIndex(n => n.kind === 'fight'); expect(makeFoes(q, f)[0]!.hp).toBeGreaterThan(makeFoes({ ...q, foeMult: undefined }, f)[0]!.hp); } // D-1136: the same card without its condition (the two boards' draws part after a bigger reward)
       });
     }
     expect(seen).toBeGreaterThan(3);
@@ -373,7 +373,7 @@ describe('D-1126: the week\'s paper and the calendar', () => {
       '  + War: +0.5 of the two factions\' work a week (combat quests) (10 weeks left; from War between Elven Woods and Orc Horde)',
       '      Their quests and requests come more often (see the board, the Contracts Office and Factions).',
       '  - Shaft Collapse: Mine goods −50% (this week; from Shaft Collapse)',
-      `      Your Mine is staffed by ${m}; stock 12 coal.`,
+      `      Your Mine is staffed by ${m}; stock 5.6 stone.`, // D-1136: the Mine's T1 good is stone, which the start stock holds
       '  - Winter: Farm, Pasture, Hunter\'s Lodge: food goods −100%; the Market\'s food ×2 (3 weeks left; from Winter Comes)',
       paperView(s).thisWeek[2]!.answer.replace(/^/, '      '),
       '',
@@ -425,12 +425,14 @@ describe('D-1131 (D-1103 point 505): the Windfall Cart pays one or two mercs\' W
       const s = newGame({ seed: 1 });
       for (const m of s.roster.mercs) { m.level = lv; m.moraleLevel = lv; for (const k of Object.values(m.skills)) if (k) k.level = lv; }
       s.rng = seedRng(7);
-      const wood = s.stock.wood ?? 0, note = dealNow(s, EVENT_BY_ID['free.goods']!, [])!, L = worldLevel(s, worldSquad(s)), merc = workW(L) * (1 + effTarget(L));
-      const share = (((s.stock.wood ?? 0) - wood) * goodValue('wood')) / merc;
+      // D-1136: the cart's good is one of the base's own goods (ownGoods: every line's build materials since FT-048), read off its note
+      const note = dealNow(s, EVENT_BY_ID['free.goods']!, [])!, L = worldLevel(s, worldSquad(s)), merc = workW(L) * (1 + effTarget(L));
+      const [, qty, good] = /^(\d+) (.+) added to the stock\.$/.exec(note)!;
+      const share = (Number(qty) * goodValue(good!)) / merc;
       expect(share, `Lv ${lv}`).toBeGreaterThanOrEqual(1 - 0.5 / merc); expect(share, `Lv ${lv}`).toBeLessThanOrEqual(2 + 0.5 / merc);
       return [L, Math.round(merc * 100) / 100, note];
     };
-    expect(cart(9)).toEqual([9, 6.7, '9 wood added to the stock.']);
-    expect(cart(14)).toEqual([15, 16.48, '22 wood added to the stock.']);
+    expect(cart(9).slice(0, 2)).toEqual([9, 6.7]);
+    expect(cart(14).slice(0, 2)).toEqual([15, 16.48]);
   });
 });

@@ -41,9 +41,10 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
       '1 joined 2: Xiu Li joined the company: a 2★ founder.',
       '1 joined 3: Sela Thorne joined the company: a 2½★ founder.',
       // D-1127 (point 492): each week's moment of the week is a memory, and a solo moment (news) writes its event memory
+      // D-1136: the seed's board moved with the goods rework (the first quest's place)
       '1 moment 0: Ines said something that stung Xiu around the fort.',
-      '1 quest_won 0: Ines Ashford won the quest "Hunt in the strangling jungle" at the strangling jungle, on easy.',
-      "1 first 10: The company's first quest won: Ines Ashford at the strangling jungle.",
+      '1 quest_won 0: Ines Ashford won the quest "Hunt in the old gods\' shrine" at the old gods\' shrine, on easy.',
+      "1 first 10: The company's first quest won: Ines Ashford at the old gods' shrine.",
       '2 event 2: An Old Comrade: An old comrade from Catfolk Bazaar sends Sela Thorne word from home.',
       '2 moment 0: Ines said something that stung Xiu around the fort.',
       '2 quest_won 0: Ines Ashford won the quest "Secure the primal wilds" at the primal wilds, on easy.',
@@ -55,9 +56,9 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
       '3 quest_lost 0: Ines Ashford lost the quest "Secure the red-moon ballroom" at the red-moon ballroom, on easy.',
     ]);
     const first = s.chronicle![5]!;
-    expect(first).toEqual({ week: 1, kind: 'first', people: [{ id: 'm1', role: 'who' }], all: ['m1', 'm2', 'm3'], place: 'wilderness/plants', about: { ref: 'won', difficulty: 'easy' }, rarity: P.memories.firstTier.won });
+    expect(first).toEqual({ week: 1, kind: 'first', people: [{ id: 'm1', role: 'who' }], all: ['m1', 'm2', 'm3'], place: 'ruins/spirits', about: { ref: 'won', difficulty: 'easy' }, rarity: P.memories.firstTier.won });
     // no text is stored: the entry holds facts and the template writes the sentence
-    expect(s.chronicle![4]).toEqual({ week: 1, kind: 'quest_won', people: [{ id: 'm1', role: 'who' }], place: 'wilderness/plants', about: { ref: 'q4', name: 'Hunt in the strangling jungle', difficulty: 'easy' }, rarity: 0 });
+    expect(s.chronicle![4]).toEqual({ week: 1, kind: 'quest_won', people: [{ id: 'm1', role: 'who' }], place: 'ruins/spirits', about: { ref: 'q4', name: 'Hunt in the old gods\' shrine', difficulty: 'easy' }, rarity: 0 });
   });
 
   it("a merc's memories fold its Common entries by season; the chronicle shows Rare and up by season", () => {
@@ -66,7 +67,7 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
       'Y1 Spr | Ines Ashford joined the company: a 4½★ founder. | Epic+ | 1',
       'Y1 Spr | Ines said something that stung Xiu around the fort. | Common | 1', // D-1127: the moments of the week (a moment never folds)
       'Y1 Spr | Won 2 quests. | Common | 2',
-      "Y1 Spr | The company's first quest won: Ines Ashford at the strangling jungle. | Mythic | 1",
+      "Y1 Spr | The company's first quest won: Ines Ashford at the old gods' shrine. | Mythic | 1",
       'Y1 Spr | Ines said something that stung Xiu around the fort. | Common | 1',
       'Y1 Sum | Dry Logs: The Work Yard has a good week: a little more comes out of it. | Common | 1', // D-1126: the week's event, the whole company's
       'Y1 Sum | An Old Comrade: An old comrade from Orc Horde sends Ines Ashford word from home. | Uncommon | 1', // D-1127: a solo moment
@@ -74,7 +75,7 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
       'Y1 Sum | Ines Ashford lost the quest "Secure the red-moon ballroom" at the red-moon ballroom, on easy. | Common | 1',
     ]);
     // Xiu Li never went: only its joining and, as one of the whole company, the first win and (D-1126) the week's event; D-1127: its moments of the week
-    expect(memoryRows(s, 'm2').map(r => r.text)).toEqual(['Xiu Li joined the company: a 2★ founder.', 'Ines said something that stung Xiu around the fort.', "The company's first quest won: Ines Ashford at the strangling jungle.",
+    expect(memoryRows(s, 'm2').map(r => r.text)).toEqual(['Xiu Li joined the company: a 2★ founder.', 'Ines said something that stung Xiu around the fort.', "The company's first quest won: Ines Ashford at the old gods' shrine.",
       'Ines said something that stung Xiu around the fort.', 'Dry Logs: The Work Yard has a good week: a little more comes out of it.', "Xiu and Sela got in each other's way around the fort."]);
     const v = chronicleView(s);
     expect(v.seasons.map(x => [x.when, x.rows.map(r => r.word)])).toEqual([['Y1 Spr', ['Epic+', 'Mythic']]]);
@@ -205,7 +206,7 @@ describe('D-1121 both screens in the text game', () => {
     s = go(s, c => c.id === 'chronicle');
     const chron = renderScreen(s, textChoices(s));
     expect(chron).toContain("Chronicle: the company's story, Rare and up (2 of 14 entries");
-    expect(chron).toContain("    The company's first quest won: Ines Ashford at the strangling jungle. (Mythic)");
+    expect(chron).toContain("    The company's first quest won: Ines Ashford at the old gods' shrine. (Mythic)");
     expect(chron).toContain('Memorial (0):');
     s = go(s, c => c.cmd.t === 'back');
     s = go(s, c => c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === 'm1');
