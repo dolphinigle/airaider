@@ -1278,3 +1278,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 579. **Flour dropped again.** The designer, verbatim: "ok nvm too thin, revert it". So: flour is out again (back to 113 goods): bread is grain + salt and sweets grain + sugar + eggs + fruit, as before point 578. Meal keeps its eggs (point 578).
 
 580. **Bread is T2.** The designer, verbatim: "bread should be T2 i think." So: bread is T2 (was T3), still grain + salt; it can still fill the Food and thralls' Food T3 slots.
+
+581. **Preserved food in jars; bread T3 again, grain + eggs.** The designer, verbatim: "preserved food should be fish + salt + pottery or vegi + salt + pottery. change so bread is back to T3, and now grain + egg". So: preserved food is fish + salt + pottery or vegetables + salt + pottery (salted fish or pickles in jars; was smoked over wood for fish); bread is T3 again (point 580 undone) and made from grain + eggs (an egg-enriched loaf; was grain + salt).
