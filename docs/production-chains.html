@@ -227,14 +227,14 @@ td .chips + .chips { margin-top: 4px; }
       <tbody>
         <tr><td class="name">Food · Mess Hall</td><td>vegetables, <span class="chg">fruit, mushrooms, fish</span></td><td><span class="was">fish, fruit, mushrooms</span> <span class="chg">soup, eggs, meat</span></td><td>meal, bread, <span class="chg">jerky, preserved food</span> <span class="was">cheese</span></td><td>sweets, feast, roast, <span class="chg">cheese</span></td></tr>
         <tr><td class="name">Drink · Tavern</td><td>water</td><td>milk, juice, woodenware, <span class="chg">sugar</span></td><td>beer, wine, glassware, <span class="chg">mead</span></td><td>liqueur, tea, iced drinks, <span class="chg">mulled wine</span></td></tr>
-        <tr><td class="name">Hygiene · Bathhouse</td><td>hot bath (wood), <span class="chg">sand scrub (sand)</span></td><td>soap, very hot bath (coal), bath oil, <span class="chg">lye</span></td><td>towels (wool), bath salts, wash basins (pottery), <span class="chg">incense</span></td><td>steam room, hair dye, perfume, <span class="chg">lotions</span></td></tr>
+        <tr><td class="name">Hygiene · Bathhouse</td><td>hot bath (wood), <span class="chg">sand scrub (sand)</span></td><td>very hot bath (coal), bath oil, <span class="chg">lye</span></td><td>towels (wool), bath salts, wash basins (pottery), <span class="chg">incense, soap</span></td><td>steam room, hair dye, perfume, <span class="chg">lotions</span></td></tr>
         <tr><td class="name">Clothing · Laundry</td><td>linen, <span class="chg">rags</span></td><td>basic clothes, boots, leather, <span class="chg">hats</span></td><td><span class="chg">buckles</span>, cloak, gloves, <span class="chg">winterwear, armaments</span></td><td>fine clothes, jewelry, fine boots, <span class="chg">mail</span></td></tr>
         <tr><td class="name">Medicine · Infirmary</td><td>herbs, <span class="chg">mushrooms, linen</span></td><td>bandages, salve, splints (planks), <span class="chg">candles</span></td><td>potions, surgery (iron tools), <span class="chg">wound wash (moonshine)</span>, <span class="chg">holy water</span></td><td>medicines, spirit essence, <span class="chg">fine surgery (steel tools), prosthetics (machinery)</span> <span class="was">anaesthetic</span></td></tr>
         <tr><td class="name">Entertainment · Common Room</td><td><span class="was">Common Room</span> <span class="chg">smokeleaf, stone</span></td><td><span class="was">Den, Drums</span> games, <span class="chg">instruments, pipeweed</span></td><td><span class="was">Brawling Cage</span> <span class="chg">reading (books), fireworks (bombs), sweet resin, art, figurines</span>, fortune telling (charms)</td><td><span class="was">Theatre, Painting</span> magicians, gem lights, <span class="chg">opium den, fine art</span></td></tr>
         <tr><td class="name">Luxury · Dormitory (new)</td><td><span class="chg">hides</span> (fixed)</td><td><span class="chg">furniture</span> + 2 of the merc's own picks</td><td><span class="chg">cushions</span> + 2 picks</td><td><span class="chg">luxury furniture</span> + 2 picks</td></tr>
         <tr><td class="name">Thralls' Food · Thrall Mess</td><td><span class="was">Turnips</span> <span class="chg">raw vegetables</span>, water</td><td>gruel, <span class="was">wooden bowls</span> <span class="chg">grog</span>, milk, fish</td><td>bread, meat scraps, cheese, beer</td><td>roast reward, meal, glassware, wine</td></tr>
         <tr><td class="name">Thralls' Discipline · Discipline Yard</td><td>hauling wood, scutching flax</td><td>rope binds, breaking stone, hauling planks, leather straps</td><td>irons (iron tools), venom (poison), cages, cudgels (practice weapons)</td><td>steel irons (steel tools), beasts, dark rites (dark essence), brands (fire essence)</td></tr>
-        <tr><td class="name">Thralls' Wellbeing · Captive Yard</td><td>herbs, <span class="was">linen rags</span> <span class="chg">rags</span></td><td>basic clothes, soap, bandages, salve</td><td><span class="was">wool blankets</span> <span class="chg">cushions</span>, potions, chamber pots, boots</td><td>medicines, herbal tea, cloak, gloves</td></tr>
+        <tr><td class="name">Thralls' Wellbeing · Captive Yard</td><td>herbs, <span class="was">linen rags</span> <span class="chg">rags</span></td><td>basic clothes, <span class="chg">lye scrub (lye)</span>, bandages, salve</td><td><span class="was">wool blankets</span> <span class="chg">cushions</span>, potions, chamber pots, boots, <span class="chg">soap</span></td><td>medicines, herbal tea, cloak, gloves</td></tr>
       </tbody>
     </table></div>
     <div class="open">
@@ -787,7 +787,7 @@ const PLAN = [
     ["clay", 1, null, "dug beside the sand pit"], ["bricks", 2, [["clay", "coal"]], "fired hard in a coal kiln; a T2 building material"]]],
   ["Mine", "Mining", [
     ["stone", 1, null, "quarried at the surface"], ["ore", 1, null, "surface ore"],
-    ["coal", 2, null, "a deeper seam: the hot fuel"], ["salt", 1, null, "rock salt: a staple from the start"], ["gems", 4, null, "the deepest veins"]]],
+    ["coal", 2, null, "a deeper seam: the hot fuel"], ["salt", 1, null, "rock salt: a staple from the start"], ["gems", 4, [["stone", "bombs"]], "blasted out of the deep rock"]]],
   ["Workshop", "Crafting", [
     ["woodenware", 2, [["wood"]], "turned cups, bowls and barrels"], ["planks", 1, [["wood"]], "sawn"], ["rope", 1, [["flax"]], "twisted"],
     ["pottery", 2, [["clay"]], "fired jugs, jars and pots"], ["furniture", 2, [["planks"]], "plain chairs, tables and cots"],
@@ -804,13 +804,13 @@ const PLAN = [
   ["Smithy", "Smithing", [
     ["iron", 1, [["ore", "wood"], ["ore", "coal"]], "a bloomery over wood; coal once the Mine has it"],
     ["iron tools", 2, [["iron", "planks"]], "hafted"],
-    ["cages", 3, [["iron", "rope"]], "bars lashed and riveted"], ["armaments", 3, [["iron", "planks", "leather"]], "blades, spear shafts and shields with leather grips"], ["glassware", 3, [["sand", "lye", "coal"]], "sand and ash in the furnace: the fine vessel; a T3 building material"],
+    ["cages", 3, [["steel"]], "steel bars nothing breaks out of"], ["armaments", 3, [["iron", "planks", "leather"]], "blades, spear shafts and shields with leather grips"], ["glassware", 3, [["sand", "lye", "coal"]], "sand and ash in the furnace: the fine vessel; a T3 building material"],
     ["steel", 3, [["iron", "coal"]], "iron worked hotter with coal"], ["steel tools", 4, [["steel", "planks"]], "iron tools two tiers up"],
-    ["mail", 4, [["steel", "leather"]], "rings on a leather jack"], ["machinery", 4, [["steel", "planks", "oil"]], "gears, frames and grease; a T4 building material"],
+    ["mail", 4, [["steel", "linen", "buckles"]], "steel rings over a padded linen coat, buckled on"], ["machinery", 4, [["steel", "planks", "rope"]], "winches, pulleys and cranes; a T4 building material"],
     ["jewelry", 4, [["gems", "steel"]], "gems set in polished steel"]]],
   ["Alchemy Lab", "Alchemy", [
     ["oil", 1, [["fish"], ["flax"]], "rendered from fish, or linseed pressed from flax"], ["lye", 2, [["wood", "water"]], "ash leached in water"],
-    ["soap", 2, [["oil", "lye"]], "the oldest recipe"],
+    ["soap", 3, [["oil", "lye", "flowers"]], "scented with flowers"],
     ["dye", 3, [["flowers", "lye"], ["mushrooms", "lye"]], "lye fixes the colour (was salt)"], ["poison", 3, [["flowers", "moonshine"], ["mushrooms", "moonshine"]], "nightshade or toadstool steeped in moonshine"],
     ["fragrance", 4, [["flowers", "moonshine", "glassware"]], "perfume: flowers steeped in moonshine, bottled"], ["lotions", 4, [["oil", "fragrance"]], "scented oil"]]],
   ["Apothecary", "Doctor", [

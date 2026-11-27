@@ -1252,3 +1252,11 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - the cloak is wool + oil, or velvet (a velvet cloak);
     - fine clothes stay velvet + linen + hides;
     - fine boots are leather + buckles + dye (the v5 recipe).
+
+575. **Cages, mail, gems, machinery and soap.** Claude offered recipes for cages, mail, gems and machinery. The designer, verbatim: "cages: steel. mail: steel + linen + buckles. gems consumes bombs. machinery: steel +planks + rope. - soal: oil + lye + flower, upgrade soap to T3. lotions recipe pls propose so its a different "route" from fragrance." So:
+    - cages: steel (steel bars; was iron + rope);
+    - mail: steel + linen + buckles (steel rings over a padded linen coat, buckled on);
+    - gems: stone + bombs (blasted out of the deep rock; were gathered), still T4;
+    - machinery: steel + planks + rope (winches, pulleys and cranes);
+    - soap: oil + lye + flowers, T3 (was oil + lye, T2). A good serves only its own tier or higher, so soap leaves the Hygiene and thralls' Wellbeing T2 slots for their T3 slots. Hygiene T2 keeps three goods (very hot bath, bath oil, lye). Wellbeing T2 takes a lye scrub (lye) in soap's place, keeping the four goods the thralls' picks need (Claude's choice).
+    - Lotions: proposals follow.
