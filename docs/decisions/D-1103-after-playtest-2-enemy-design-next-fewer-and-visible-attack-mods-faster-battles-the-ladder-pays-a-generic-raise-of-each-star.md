@@ -1246,3 +1246,9 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 572. **Boots are leather alone.** The designer, verbatim: "boots can just atke leather i think? its hard enough?" Claude agreed: leather is already a worked T2 good (hides tanned with bark). So: boots take leather only (was leather + rope). Rope keeps cages and the thralls' rope binds.
 
 573. **Velvet is linen + dye.** The designer, verbatim: "velvet i think dont need wool?" So: velvet is a dyed pile cloth woven from linen, linen + dye (was linen + wool + dye), still linen's fine version two tiers up. Wool keeps basic clothes, hats, rugs, cushions, the cloak, gloves, winterwear and the towels.
+
+574. **Belts renamed buckles; the cloak gets a velvet recipe; fine boots take buckles.** Claude offered recipes for the cloak, fine clothes and fine boots, and the rename the designer floated. The designer, verbatim: "cloak: wool + oil is good, maybe another velvet recipe for it? fine clothes: curent is fine. boots: leather + buckles + dye is good. yes rename belts to buckles." So:
+    - belts are renamed buckles (leather + iron at the Tailor; belts, buckles and clasps), in the Clothing T3 slot;
+    - the cloak is wool + oil, or velvet (a velvet cloak);
+    - fine clothes stay velvet + linen + hides;
+    - fine boots are leather + buckles + dye (the v5 recipe).

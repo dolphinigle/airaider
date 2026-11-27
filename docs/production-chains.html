@@ -228,7 +228,7 @@ td .chips + .chips { margin-top: 4px; }
         <tr><td class="name">Food · Mess Hall</td><td>vegetables, <span class="chg">fruit, mushrooms, fish</span></td><td><span class="was">fish, fruit, mushrooms</span> <span class="chg">soup, eggs, meat</span></td><td>meal, bread, <span class="chg">jerky, preserved food</span> <span class="was">cheese</span></td><td>sweets, feast, roast, <span class="chg">cheese</span></td></tr>
         <tr><td class="name">Drink · Tavern</td><td>water</td><td>milk, juice, woodenware, <span class="chg">sugar</span></td><td>beer, wine, glassware, <span class="chg">mead</span></td><td>liqueur, tea, iced drinks, <span class="chg">mulled wine</span></td></tr>
         <tr><td class="name">Hygiene · Bathhouse</td><td>hot bath (wood), <span class="chg">sand scrub (sand)</span></td><td>soap, very hot bath (coal), bath oil, <span class="chg">lye</span></td><td>towels (wool), bath salts, wash basins (pottery), <span class="chg">incense</span></td><td>steam room, hair dye, perfume, <span class="chg">lotions</span></td></tr>
-        <tr><td class="name">Clothing · Laundry</td><td>linen, <span class="chg">rags</span></td><td>basic clothes, boots, leather, <span class="chg">hats</span></td><td>belts, cloak, gloves, <span class="chg">winterwear, armaments</span></td><td>fine clothes, jewelry, fine boots, <span class="chg">mail</span></td></tr>
+        <tr><td class="name">Clothing · Laundry</td><td>linen, <span class="chg">rags</span></td><td>basic clothes, boots, leather, <span class="chg">hats</span></td><td><span class="chg">buckles</span>, cloak, gloves, <span class="chg">winterwear, armaments</span></td><td>fine clothes, jewelry, fine boots, <span class="chg">mail</span></td></tr>
         <tr><td class="name">Medicine · Infirmary</td><td>herbs, <span class="chg">mushrooms, linen</span></td><td>bandages, salve, splints (planks), <span class="chg">candles</span></td><td>potions, surgery (iron tools), <span class="chg">wound wash (moonshine)</span>, <span class="chg">holy water</span></td><td>medicines, spirit essence, <span class="chg">fine surgery (steel tools), prosthetics (machinery)</span> <span class="was">anaesthetic</span></td></tr>
         <tr><td class="name">Entertainment · Common Room</td><td><span class="was">Common Room</span> <span class="chg">smokeleaf, stone</span></td><td><span class="was">Den, Drums</span> games, <span class="chg">instruments, pipeweed</span></td><td><span class="was">Brawling Cage</span> <span class="chg">reading (books), fireworks (bombs), sweet resin, art, figurines</span>, fortune telling (charms)</td><td><span class="was">Theatre, Painting</span> magicians, gem lights, <span class="chg">opium den, fine art</span></td></tr>
         <tr><td class="name">Luxury · Dormitory (new)</td><td><span class="chg">hides</span> (fixed)</td><td><span class="chg">furniture</span> + 2 of the merc's own picks</td><td><span class="chg">cushions</span> + 2 picks</td><td><span class="chg">luxury furniture</span> + 2 picks</td></tr>
@@ -265,7 +265,7 @@ td .chips + .chips { margin-top: 4px; }
         <tr><td class="name">Work Yard · Athletics</td><td>wood, water, sand, clay, <span class="chg">bricks</span>: clay</td></tr>
         <tr><td class="name">Mine · Mining</td><td><span class="chg">ore</span> (was iron ore), gems, coal, stone (its only source), <span class="chg">salt</span> (mined, no longer ground from stone)</td></tr>
         <tr><td class="name">Workshop · Crafting</td><td>woodenware, planks, rope, practice weapons, pottery, bombs, <span class="chg">cushions</span>: wool + linen · <span class="chg">furniture</span>: planks · <span class="chg">luxury furniture</span>: furniture + cushions + dye</td></tr>
-        <tr><td class="name">Tailor · Tailoring</td><td>linen, leather, <span class="chg">basic clothes: linen or wool</span>, boots, cloak, gloves, <span class="chg">belts</span> (was belts and clasps), fine clothes, fine boots, <span class="chg">rags</span>: hides · <span class="chg">winterwear</span>: hides + wool · <span class="chg">hats</span>: grain (straw) or wool · <span class="chg">rugs</span>: wool · <span class="chg">velvet</span>: wool + dye</td></tr>
+        <tr><td class="name">Tailor · Tailoring</td><td>linen, leather, <span class="chg">basic clothes: linen or wool</span>, boots, cloak, gloves, <span class="chg">buckles</span> (was belts and clasps), fine clothes, fine boots, <span class="chg">rags</span>: hides · <span class="chg">winterwear</span>: hides + wool · <span class="chg">hats</span>: grain (straw) or wool · <span class="chg">rugs</span>: wool · <span class="chg">velvet</span>: wool + dye</td></tr>
         <tr><td class="name">Smithy · Smithing</td><td>iron, steel, jewelry, iron tools, steel tools, glassware, cages, <span class="chg">armaments</span>: iron + planks · <span class="chg">mail</span>: steel + leather · <span class="chg">machinery</span>: steel + oil</td></tr>
         <tr><td class="name">Alchemy Lab · Alchemy</td><td>oil, <span class="chg">soap: oil + lye</span>, dye, fragrance, <span class="chg">poison</span> (from the Apothecary), <span class="chg">lye</span>: wood ash + water · <span class="chg">lotions</span>: oil + fragrance</td></tr>
         <tr><td class="name">Apothecary · Doctor</td><td>bandages, salve, potion, medicines, tea, <span class="chg">pipeweed</span>: smokeleaf + woodenware · <span class="chg">sweet resin</span>: smokeleaf, pressed · <span class="chg">opium</span>: sweet resin + moonshine</td></tr>
@@ -798,9 +798,9 @@ const PLAN = [
     ["linen", 1, [["flax"]], "woven"], ["rags", 1, [["hides"]], "hide wraps"],
     ["leather", 2, [["hides", "wood"]], "tanned with bark"], ["basic clothes", 2, [["linen"], ["wool"]], "tunics and trousers"],
     ["boots", 2, [["leather"]], "stitched leather"], ["hats", 2, [["grain"], ["wool"]], "straw or felt"], ["rugs", 2, [["wool"]], "woven"],
-    ["belts", 3, [["leather", "iron"]], "buckled"], ["cloak", 3, [["wool", "oil"]], "heavy wool, oiled against the rain"],
+    ["buckles", 3, [["leather", "iron"]], "belts, buckles and clasps: the fittings fine boots wear"], ["cloak", 3, [["wool", "oil"], ["velvet"]], "heavy wool oiled against the rain, or a velvet cloak"],
     ["gloves", 3, [["leather", "wool"]], "lined"], ["winterwear", 3, [["hides", "wool"]], "fur-lined"], ["velvet", 3, [["linen", "dye"]], "a dyed pile cloth woven from linen: linen two tiers up"],
-    ["fine clothes", 4, [["velvet", "linen", "hides"]], "a velvet doublet, a linen shirt, fur trim: basic clothes two tiers up"], ["fine boots", 4, [["leather", "iron", "dye"]], "dyed leather, iron buckles: boots two tiers up"]]],
+    ["fine clothes", 4, [["velvet", "linen", "hides"]], "a velvet doublet, a linen shirt, fur trim: basic clothes two tiers up"], ["fine boots", 4, [["leather", "buckles", "dye"]], "dyed and buckled: boots two tiers up (the v5 recipe)"]]],
   ["Smithy", "Smithing", [
     ["iron", 1, [["ore", "wood"], ["ore", "coal"]], "a bloomery over wood; coal once the Mine has it"],
     ["iron tools", 2, [["iron", "planks"]], "hafted"],
@@ -851,7 +851,7 @@ const PLAN = [
 // PLAN-END
 // ---------- the tiers-and-recipes view (point 563) ----------
 (() => {
-  const OLD = {"ore": "iron ore", "moonshine": "spirits", "belts": "belts and clasps"};
+  const OLD = {"ore": "iron ore", "moonshine": "spirits", "buckles": "belts and clasps"};
   const old = n => OLD[n] || n;
   const T = {}, B = {}, R = {}, WHY = {}, FEEDS = {};
   PLAN.forEach(([b, , list]) => list.forEach(([g, t, recs, why]) => { T[g] = t; B[g] = b; R[g] = recs; WHY[g] = why; FEEDS[g] = []; }));
