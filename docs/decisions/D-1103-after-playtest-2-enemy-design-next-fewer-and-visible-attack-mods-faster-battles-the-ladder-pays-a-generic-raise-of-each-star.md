@@ -1282,3 +1282,11 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 581. **Preserved food in jars; bread T3 again, grain + eggs.** The designer, verbatim: "preserved food should be fish + salt + pottery or vegi + salt + pottery. change so bread is back to T3, and now grain + egg". So: preserved food is fish + salt + pottery or vegetables + salt + pottery (salted fish or pickles in jars; was smoked over wood for fish); bread is T3 again (point 580 undone) and made from grain + eggs (an egg-enriched loaf; was grain + salt).
 
 582. **Sweets and feast.** The designer, verbatim: "sweets should use bread + cheese + sugar + fruit. feast is meal + soup + jerky OR meal + soup + preserved food". So: sweets are bread + cheese + sugar + fruit (was grain + sugar + eggs + fruit); the feast is meal + soup + jerky, or meal + soup + preserved food (was meal + bread + cheese).
+
+583. **The Brewery's line, holy water, figurines; strong fertilizer removed.** The designer, verbatim: "grog just sugar + water, no second recipe. mead just honey + water. moonshine should be grog + coal OR mead + coal. incense pls propose. holy water should be water + honey. spirit essence pls propose. for all tehe essences pls rpopse. strong fertilizer was a remnant from old, i think just remove. we have better alternatives now. games pls propose. figurines should be stone + dye. fine art should use velvet, pls propose". So:
+    - grog: sugar + water only; mead: honey + water (no pottery);
+    - moonshine: grog + coal, or mead + coal;
+    - holy water: water + honey (was water + salt). Its recipe is now the same as mead's; Claude flagged this;
+    - strong fertilizer is removed (112 goods); fertilizer keeps the Farm's Fertilizing toggle;
+    - figurines: stone + dye (carved stone, painted; was clay + dye);
+    - incense, spirit essence, the four Laboratory essences, games and fine art (with velvet): Claude's proposals follow.

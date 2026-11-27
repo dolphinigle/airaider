@@ -255,7 +255,7 @@ td .chips + .chips { margin-top: 4px; }
     </table></div>
 
     <h3>The goods by building</h3>
-    <p class="gnote">The full set, 113 goods by building and skill (points 544-561); spirits are renamed moonshine (point 560), which fire essence also draws. The recipes are for now (point 555). <span class="chg">Orange</span> marks a new good, a move or a new recipe.</p>
+    <p class="gnote">The full set, 112 goods by building and skill (points 544-561); spirits are renamed moonshine (point 560), which fire essence also draws. The recipes are for now (point 555). <span class="chg">Orange</span> marks a new good, a move or a new recipe.</p>
     <div class="tablebox"><table>
       <thead><tr><th>Building · skill</th><th>Goods (new ones: made from)</th></tr></thead>
       <tbody>
@@ -272,7 +272,7 @@ td .chips + .chips { margin-top: 4px; }
         <tr><td class="name">Kitchen · Cooking</td><td>meal, feast, roast, bread, cheese, sweets, gruel, <span class="chg">soup</span>: mushrooms or fish + water · <span class="chg">preserved food</span>: fish or vegetables + wood (smoked), decays slower · <span class="chg">jerky</span>: meat + salt · <span class="chg">sugar</span>: vegetables (sugar beets), boiled down · <span class="chg">sweets: bread + cheese + sugar + dye</span> (sugar in place of honey)</td></tr>
         <tr><td class="name"><span class="chg">Brewery</span> · Roguery (new)</td><td>juice, beer, wine (from the Kitchen) · <span class="chg">mead</span>: honey + water + pottery · <span class="chg">grog</span>: grain or vegetables + water · <span class="chg">mulled wine</span>: wine + honey + herbs, served hot · <span class="chg">moonshine</span> (was spirits, from the Alchemy Lab): sugar + coal, distilled · <span class="chg">liqueur</span> (from the Alchemy Lab): moonshine + juice + sugar, the refined one</td></tr>
         <tr><td class="name">Shrine · Spirit (now T1)</td><td>charms, spirit essence, <span class="chg">incense</span>: smokeleaf + oil · <span class="chg">candles</span>: honey · <span class="chg">holy water</span>: water + salt, blessed</td></tr>
-        <tr><td class="name">Laboratory · Magic (T3)</td><td>magic scrolls, lightning, frost, fire and dark essence, strong fertilizer</td></tr>
+        <tr><td class="name">Laboratory · Magic (T3)</td><td>magic scrolls, lightning, frost, fire and dark essence (strong fertilizer removed, point 583)</td></tr>
         <tr><td class="name"><span class="chg">Scriptorium</span> · Lore (new)</td><td><span class="chg">parchment</span> (moved): hides or flax · <span class="chg">ink</span> (moved from the Alchemy Lab): coal + oil · <span class="chg">books</span>: parchment + ink</td></tr>
         <tr><td class="name">Atelier · Artistry (new)</td><td><span class="chg">games</span> (moved): planks · <span class="chg">instruments</span>: planks + hides · <span class="chg">figurines</span>: clay · <span class="chg">art</span>: linen + ink (from the Scriptorium) · <span class="chg">fine art</span>: art + dye + oil</td></tr>
       </tbody>
@@ -829,23 +829,23 @@ const PLAN = [
     ["sweets", 4, [["bread", "cheese", "sugar", "fruit"]], "cheesecakes and fruit tarts"]]],
   ["Brewery", "Roguery", [
     ["juice", 1, [["fruit"]], "pressed"],
-    ["grog", 2, [["sugar", "water"], ["fruit", "water"]], "a rough brew of sugar or fruit"], ["mead", 2, [["honey", "water", "pottery"]], "the oldest drink, sealed in jars"],
+    ["grog", 2, [["sugar", "water"]], "a rough sugar brew"], ["mead", 2, [["honey", "water"]], "the oldest drink"],
     ["beer", 3, [["grain", "water", "herbs"]], "herbs are the gruit"], ["wine", 3, [["fruit", "woodenware"]], "aged in casks"],
-    ["moonshine", 3, [["grog", "coal"], ["juice", "coal"]], "grog or juice distilled over a coal fire"],
+    ["moonshine", 3, [["grog", "coal"], ["mead", "coal"]], "grog or mead distilled over a coal fire"],
     ["mulled wine", 4, [["wine", "honey", "herbs"]], "served hot"], ["liqueur", 4, [["moonshine", "juice", "sugar"]], "the refined one"]]],
   ["Shrine", "Spirit", [
     ["charms", 1, [["wood", "herbs"]], "carved wood stuffed with herbs"],
     ["incense", 3, [["smokeleaf", "herbs", "honey"]], "leaf and herbs bound with honey: a costly temple luxury"], ["candles", 2, [["honey"]], "beeswax"],
-    ["holy water", 3, [["water", "salt"]], "salted and blessed"], ["spirit essence", 4, [["charms", "holy water"]], "charms steeped in holy water (was oil)"]]],
+    ["holy water", 3, [["water", "honey"]], "honeyed and blessed"], ["spirit essence", 4, [["charms", "holy water"]], "charms steeped in holy water (was oil)"]]],
   ["Laboratory", "Magic (opens at T3)", [
     ["magic scrolls", 3, [["parchment", "ink", "potion"]], "a spell inked with a potion (D-0989)"], ["lightning essence", 4, [["steel", "glassware"]], "a charged jar with a steel core"], ["frost essence", 4, [["potion", "water", "salt"]], "a potion in salted water: the old freezing mix"],
-    ["fire essence", 4, [["moonshine", "coal"]], "liquid fire"], ["dark essence", 4, [["beasts", "ink"]], "a beast's blood in ink"], ["strong fertilizer", 4, [["lightning essence", "fertilizer"]], "charged manure"]]],
+    ["fire essence", 4, [["moonshine", "coal"]], "liquid fire"], ["dark essence", 4, [["beasts", "ink"]], "a beast's blood in ink"]]],
   ["Scriptorium", "Lore", [
     ["parchment", 1, [["hides"], ["flax"]], "scraped hide or flax paper"], ["ink", 2, [["coal", "oil"]], "soot ink"],
     ["books", 3, [["parchment", "ink", "leather"]], "bound in leather"]]],
   ["Atelier", "Artistry", [
     ["games", 1, [["planks"]], "dice and boards"],
-    ["figurines", 3, [["clay", "dye"]], "modelled, fired and painted"], ["instruments", 2, [["planks", "hides"]], "drums and lutes"], ["art", 2, [["parchment", "ink"]], "ink drawings on parchment"],
+    ["figurines", 3, [["stone", "dye"]], "carved stone, painted"], ["instruments", 2, [["planks", "hides"]], "drums and lutes"], ["art", 2, [["parchment", "ink"]], "ink drawings on parchment"],
     ["fine art", 4, [["linen", "dye", "oil"]], "oil paint on linen canvas: art two tiers up"]]],
 ];
 // PLAN-END
