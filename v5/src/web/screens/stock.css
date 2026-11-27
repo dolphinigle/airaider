@@ -124,8 +124,9 @@
 .mk-fam { margin: 0 0 var(--s3); }
 .mk-fam .uh { display: flex; align-items: center; gap: var(--s2); flex-wrap: wrap; }
 .mk-fam .uh small { font: 400 var(--t-sm) var(--body); color: var(--muted); }
-.mk-buy { display: inline-flex; align-items: center; gap: var(--s1); }
-.mk-n { width: 4.5em; font: 700 var(--t-sm) var(--mono); color: var(--ink); background: var(--sunk); border: 1px solid var(--edge); border-radius: var(--r-sm); padding: 2px 4px; }
+.mk-buy { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1); min-width: 0; }
+.mk-buy .btn { min-width: 0; }
+.mk-n { width: 3.2em; min-width: 0; font: 700 var(--t-sm) var(--mono); color: var(--ink); background: var(--sunk); border: 1px solid var(--edge); border-radius: var(--r-sm); padding: 2px 4px; }
 .mk-shelf.dim { display: flex; flex-wrap: wrap; gap: var(--s2); }
 .mk-lockgood { display: inline-flex; align-items: center; gap: var(--s1); padding: 2px var(--s2); border-radius: var(--r-sm); background: var(--sunk); color: var(--muted); font: 400 var(--t-sm) var(--body); }
 .mk-lock { display: flex; align-items: center; gap: var(--s2); margin-top: var(--s3); padding: var(--s2) var(--s3); border-radius: var(--r); background: var(--sunk); border: 1px dashed var(--edge);

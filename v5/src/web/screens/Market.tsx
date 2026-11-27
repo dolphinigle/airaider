@@ -76,7 +76,7 @@ function GoodCard({ s, good, send }: { s: GameState; good: string; send: Send })
 
 /** D-1138 (FT-049): the stall, one shelf a family tier: the open ones' goods to buy in any amount, the locked ones dimmed with the upgrade that opens them. */
 function Stall({ s, send }: { s: GameState; send: Send }) {
-  const fams = stallFamilies(s), closed = marketClosed(s);
+  const all = stallFamilies(s), fams = [...all.filter(f => f.open), ...all.filter(f => !f.open)], closed = marketClosed(s); // the open shelves first
   return (
     <Panel testid="market-stall">
       {fams.map(f => (

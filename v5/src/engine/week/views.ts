@@ -693,7 +693,7 @@ export function workDoes(s: GameState, name: string): string[] | null {
   return [
     `Goods only, in any amount, at ${P.quest.goodsMarkup.map(x => `${x}x`).join(' / ')} their value by tier (food x${P.calendar.winterFoodMult} in winter). Each upgrade opens a family's goods of its tier.`,
     `Open: ${open.map(f => `${f.family} T${f.tier}`).join(', ') || 'nothing (build the Market)'}.`,
-    ...(shut.length ? [`Locked: ${shut.map(f => `${f.family} T${f.tier} (${f.label})`).join(', ')}.`] : []),
+    ...(shut.length ? [`Locked: ${shut.map(f => `${f.family} T${f.tier}`).join(', ')} (each opens with its own stall upgrade on the Market's research).`] : []),
   ];
 }
 

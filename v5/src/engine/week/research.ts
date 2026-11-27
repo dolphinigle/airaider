@@ -398,7 +398,7 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       if (n.id === T5_NODE) return { effect: e('eff', 'building', Math.round(P.factions.t5Mod * 100), '%'), line: `${raisesText(rs)}, for good · needs its blueprint (a faction's gift at favour 1000)` };
       // D-1138: a stall upgrade opens a family's goods of its tier on the stall, in any amount
       const fam = name === MARKET ? STALL_FAMILIES.find(f => n.id === STALL_NODE(f.name, n.tier)) : undefined;
-      if (fam) return { effect: e('special', 'building', 0, ''), line: `the stall sells ${list(familyGoods(fam.name, n.tier))}, in any amount (${fam.name}, tier ${n.tier})` };
+      if (fam) return { effect: e('special', 'building', 0, ''), line: `the stall sells ${familyGoods(fam.name, n.tier).join(', ')}, in any amount (${fam.name}, tier ${n.tier})` };
       if (n.kind === 'special') return { effect: e('special', 'building', 0, ''), line: nm.specials?.[n.label] ?? cap(n.label) };
       // D-1024: a toggle shows twice its net and says what its goods are worth (its own tier's step; the supplies upgrades raise it)
       return { effect: e('eff', 'building', rs[0]!.amount, '%', 'stock'), line: `uses ${list(n.consumes ?? [])} worth ${toggleCostText(n.tier)}: ${raisesText(rs)}` };
