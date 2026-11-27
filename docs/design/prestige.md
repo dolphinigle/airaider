@@ -50,7 +50,7 @@ All take the building shape: tiers 1–4, one Job, one relic slot, toggles at ti
 | Building | Job (skill, max slots) | T2 toggle | T3 toggle | T4 toggle | Bonus grows with |
 |---|---|---|---|---|---|
 | Library | Scribe (Lore, 1; D-1017) | Lamplight (oil) | Copying (parchment) | Annals (ink) | Prestige spent |
-| Colosseum | Gladiator (Melee since D-0866, thralls only, any thrall (no Melee: the unskilled floor), 2; slot 2 at T2; D-0428, D-1017) | Cutmen (bandages) | Armed Bouts (practice weapons) | Beast Fights (beasts) | average Craftsmanship of the relics in the thralls' cells |
+| Colosseum | Gladiator (Melee since D-0866, thralls only, any thrall (no Melee: the unskilled floor), 1; D-0428, D-1134) | Cutmen (bandages) | Armed Bouts (practice weapons) | Beast Fights (beasts) | average Craftsmanship of the relics in the thralls' cells |
 | Salon | Courtier (Roguery, 1; D-1017) | Gaming Tables (games) | Wine Service (wine) | Banquet (feast) | none in v5 |
 | Armory | Quartermaster (Smithing, 1) | Oiling (oil) | Scouring (soap) | Refitting (belts and clasps) | average Craftsmanship of the mercs' room relics (D-1022) |
 | Museum | Curator (Lore, 1) | Draping (linen) | Talismans (charms; D-1009, was Preserving on soap, spirits before D-0791) | Vitrines (glassware) | average quality of relics in use (an empty slot counts 0) |

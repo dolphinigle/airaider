@@ -89,7 +89,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     const job = (b: string, k = 0) => JOBS[b]![k]!;
     expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Librarian', 'Lore', 1]); // D-1017; D-1103 pt 562: Librarian
     expect([job('Apothecary').name, job('Apothecary').skill, job('Apothecary').max]).toEqual(['Apothecary', 'Doctor', null]); // D-1070: the Doctor skill's workshop
-    expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Melee', 2, 'thrall']); // D-0866; D-1017: 2
+    expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Melee', 1, 'thrall']); // D-0866; D-1134: 1 (was 2, D-1017)
     expect(job('Torture Chamber').who).toBe('merc');
     expect([job('Farm').skill, job('Farm').max]).toEqual(['Nature', null]);
     expect(job('Infirmary', 1).kind).toBe('patient');
@@ -818,10 +818,10 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
       expect(b.upgrades.filter(u => u.kind === 'toggle').map(u => u.tier)).toEqual([2, 3, 4]);
       expect(BUILDINGS[b.name]!.jobs).toHaveLength(1);
     }
-    // prestige.md's table: Job (skill, max slots, slot tiers) and the T2–T4 toggles with their goods (D-1017: Scribe 1, Gladiator 2, Courtier 1; 9 places in all)
+    // prestige.md's table: Job (skill, max slots, slot tiers) and the T2–T4 toggles with their goods (D-1017, D-1134: every Prestige Job max 1; 8 places in all)
     const TABLE: Record<string, [string, string, number, number[], string[]]> = {
       Library: ['Scribe', 'Lore', 1, [], ['Lamplight:oil', 'Copying:parchment', 'Annals:ink']],
-      Colosseum: ['Gladiator', 'Melee', 2, [2], ['Cutmen:bandages', 'Armed Bouts:practice weapons', 'Beast Fights:beasts']],
+      Colosseum: ['Gladiator', 'Melee', 1, [], ['Cutmen:bandages', 'Armed Bouts:practice weapons', 'Beast Fights:beasts']],
       Salon: ['Courtier', 'Roguery', 1, [], ['Gaming Tables:games', 'Wine Service:wine', 'Perfumed Rooms:fragrance']],
       Armory: ['Quartermaster', 'Smithing', 1, [], ['Oiling:oil', 'Scouring:soap', 'Refitting:belts and clasps']],
       Museum: ['Curator', 'Lore', 1, [], ['Draping:linen', 'Talismans:charms', 'Vitrines:glassware']], // D-1009: Talismans (charms) replaced Preserving (soap)
