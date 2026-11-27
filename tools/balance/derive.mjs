@@ -1214,9 +1214,8 @@ function deriveOnce(C) {
 
     // R114 raids: the board's top open difficulty (the nightmare aside) at the world level (the squad's level on paper; D-1131, D-1103 point
     // 501: point 486's level above dropped), paid at it: the table's squad is the card's balanced squad (x 1 the threat, over edgeMargin, R100
-    // step 5), so it wins at the difficulty's odds and a win costs the balanced quest's one down, its fee inside the table's pay (R95). Left or lost the raiders take 2-3x the card's value, never more than the gold held: on paper the held gold at the deadline is the T1
-    // ledger's (T1) or none past the week's quest gold (T2-T4: the walkthroughs spend as the gold comes, purchases waiting; the 4-week card
-    // lets a player spend first), and the threat lands after the week's quest is banked (week/index.ts resolveWeek)
+    // step 5), so it wins at the difficulty's odds and a win costs the balanced quest's one down, its fee inside the table's pay (R95). Left or lost the raiders take 2-3x the card's value, all of it, into debt when the gold held is short (D-1103 point 515; D-1127's
+    // "never into debt" dropped), so the purse no longer caps the take; the clock is point 515's 10-14 weeks (P.threats.raidEvery)
     // E-0410: a condition that strengthens every fight also wears the squad more in the normal fights, and that wear moves into the boss's edge
     // state (R101's S ÷ S′, the closed form linear in the state): a threat x f on every fight is x f x S(s) ÷ S(f s) at the boss, S = Σ (n - j + 1) h_j
     // over the plain line's state (fight/edge.ts state: each normal fight deals its share x N to the front, the survivors heal 15%)
@@ -1231,7 +1230,7 @@ function deriveOnce(C) {
       // raid), its quest gold already in it
       const win = rq.odds;
       const held = t === 1 ? Math.max(0, (D.weekly[due - 1]?.gold ?? 0) - row(L).side) : 0;
-      const takeLeft = Math.min(takeMean * V, held + (t === 1 ? 0 : goldIn)), keep = rq.lossKeep * rq.budget * rq.share, takeLost = Math.min(takeMean * V, held + keep);
+      const takeLeft = takeMean * V, keep = rq.lossKeep * rq.budget * rq.share, takeLost = takeMean * V;
       // the downs past the balanced quest's one (R95; its fee inside the table's pay): a win none, a loss the rest of the squad, each at the fee its
       // reward deals (D-1112: the highest star whose fee is at most the cap's share of the reward)
       const fees = D.misc.injuryFee, fee = fees[(dealtStar(fees, d, V * T.WP_TO_GOLD) - 1) * 2] / T.WP_TO_GOLD, n3 = T.SQUAD(d, L);

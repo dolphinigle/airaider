@@ -199,11 +199,12 @@ export const P = {
     // paper's T1 walkthrough (balance.md: Prestige held 38 at week 7 and 54 at week 12.6, so the third rung's 43 is held about week 9,
     // the fourth's 52 about week 12; P.prestige.ladder.rungs)
     raidFromRungs: 3,
-    raidEvery: [6, 8],       // point 487: then a raid every 6-8 weeks (rolled), on the bandits' own clock
+    raidEvery: [10, 14],     // point 515 (was point 487's 6-8): then a raid every 10-14 weeks (rolled), on the bandits' own clock
     raidWeeks: 4,            // point 486: a raid's card is due in about 4 weeks (it stands this many weeks, its first one counted)
     // point 501 (D-1131): a raid (and a debtor's) sits at the world level, at the board's top open difficulty (the nightmare aside); point
     // 486's level above the world is dropped
-    raidTake: [2, 3],        // point 486: left or lost, the raiders take 2-3x the raid's pay in gold (rolled), never units or buildings
+    raidTake: [2, 3],        // point 486: left or lost, the raiders take 2-3x the raid's pay in gold (rolled), never units or buildings;
+                             // point 515: all of it, into debt when the gold held is short (D-1127's "never into debt" dropped)
     // point 487 ("on average maybe one raid every 18 weeks"): a faction at or below -10 rolls this chance a week, none while its own card
     // stands; left to its deadline the card blocks raidWeeks - 1 weeks, so the mean gap is 1 / p + 3 = 18 at p = 1 / 15 (D-1129, balance.md
     // R113; was 1 / 18, a debtor every 21 weeks)

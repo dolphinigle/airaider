@@ -150,6 +150,22 @@ td .chips + .chips { margin-top: 4px; }
 .bcard .jl { font-size: .85rem; }
 .bcard .k { display: inline; margin-right: 6px; }
 
+
+/* key design tab */
+.kd-rules { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 10px; }
+.kd-rule { background: var(--panel); border: 1px solid var(--rule); border-top: 3px solid var(--accent); border-radius: 4px; padding: 12px 14px; display: grid; gap: 6px; align-content: start; }
+.kd-rule p, .kd p { margin: 0; }
+.kd-rule .n { font-family: var(--f-mono); font-size: .72rem; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+.kd { display: grid; gap: 12px; }
+.kd table { min-width: 720px; }
+.kd td { cursor: default; }
+.kd tbody tr:hover td { background: none; }
+.kd .was { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1px; }
+.kd .chg { color: var(--out); font-weight: 600; }
+.kd .k2 { color: var(--muted); font-size: .78rem; }
+.quote { border-left: 3px solid var(--accent); background: var(--accent-soft); padding: 10px 14px; border-radius: 0 4px 4px 0; max-width: 90ch; }
+.verdict { font-family: var(--f-display); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; font-size: .95rem; }
+
 @media (max-width: 1020px) {
   .map { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .col.consume { grid-column: 1 / -1; }
@@ -165,20 +181,139 @@ td .chips + .chips { margin-top: 4px; }
 
 <div class="wrap">
   <header>
-    <span class="eyebrow">airaider · prototype v5 · goods ledger · 2026-11-19 · with D-1026, D-1042, D-1043 (toggles one a tier, each drawing a good of its own tier)</span>
+    <span class="eyebrow">airaider · goods ledger · 2026-11-27 · Key Design tab for the real game (D-1103 points 508-514) · goods as built in v5 (D-1026, D-1042, D-1043)</span>
     <h1>Production Chains</h1>
-    <p class="lede">Every good in the records so far (the six Morale needs and the Prestige toggles in D-0300, the thralls' three Terror needs in D-1063): where it comes from, what it is made of, and what consumes it each week. Click any good to trace its chain. The Buildings tab lists every building on the D-0300 shape (tiers 1–4, plus tier 5 for the postgame) and how far each is designed.</p>
+    <p class="lede">Every good in the records so far (the six Morale needs and the Prestige toggles in D-0300, the thralls' three Terror needs in D-1063): where it comes from, what it is made of, and what consumes it each week. The Key Design tab is the plan for the real game's goods: scenarios differ by their goods, starting with the default scenario, a mercenary company. Click any good to trace its chain. The Buildings tab lists every building on the D-0300 shape (tiers 1–4, plus tier 5 for the postgame) and how far each is designed.</p>
     <div class="stats" id="stats"></div>
   </header>
 
   <nav class="tabs" id="tabs" role="tablist">
-    <button type="button" role="tab" data-t="goods" aria-selected="true">Goods</button>
+    <button type="button" role="tab" data-t="key" aria-selected="true">Key design</button>
+    <button type="button" role="tab" data-t="goods" aria-selected="false">Goods</button>
     <button type="button" role="tab" data-t="buildings" aria-selected="false">Buildings</button>
   </nav>
 
+  <div class="tabpane" id="tab-key">
+  <section class="kd">
+    <h2>The key design</h2>
+    <div class="quote"><p>"The KEY DESIGN here is that scenarios will have different goods for the morale etc. For now, we just want to decide for the DEFAULT scenario which is a mercenary company. To support this, we want to tier and make a lot more goods etc available, the idea is that some goods may only be useful in certain scenarios etc." <span class="k2">(the designer, D-1103 point 508)</span></p></div>
+    <div class="kd-rules">
+      <div class="kd-rule"><span class="n">Rule 1 · the slots stay</span><p><b>Every scenario keeps the same need slots:</b> six Morale needs × tiers 1-4, about three toggles a tier, each drawing a good of its own tier. The thralls' three needs and the Prestige toggles work the same way. A scenario may still drop or add a need (FT-017: vampires need blood, not Hygiene).</p></div>
+      <div class="kd-rule"><span class="n">Rule 2 · the goods change</span><p><b>A scenario deals which goods fill the slots.</b> Each tier of each need gets a <b>pool</b> of about 5-7 goods. A scenario deals about 3 of them, and its chains follow. Neighbouring scenarios share 1-2 goods per tier.</p></div>
+      <div class="kd-rule"><span class="n">Rule 3 · some goods are scenario-only</span><p><b>Goods can exist only where a scenario uses them:</b> grubs and mushroom wine for cave dwellers, seaweed and oysters for sea raiders, blood for vampires. Outside those scenarios they are never made.</p></div>
+      <div class="kd-rule"><span class="n">Rule 4 · the default first</span><p><b>Only the default scenario, a mercenary company, is decided now.</b> The pools for the other scenarios are collected as candidates. Each scenario gets its own balance pass later (FT-017).</p></div>
+    </div>
+    <p class="gnote">The games behind this: Anno 1800 fills the same slots with each region's goods (Fish, Plantains, Goat Milk), and Timberborn does the same for each faction. In Against the Storm each species likes 2-4 of the 7 cooked foods, and every food is liked by 3-4 species. Our toggles already add up within a tier, and our recipes already accept alternatives (dye, beer, gruel). So re-dealing the goods per scenario needs no new rule. The survey: <code>docs/reference/production-games-goods.md</code> (17 games, with sources).</p>
+  </section>
+
+  <section class="kd">
+    <h2>The default scenario: the mercenary company</h2>
+    <p class="gnote">Your first moves: <b>fruit, mushrooms and fish go to tier 1</b>, and <b>soup</b> (made from mushrooms) joins the goods. Moving those three empties Food T2, which held exactly those three toggles, so Food T2 needs three cooked foods. Below: what each need draws today, and what changes. <span class="chg">Orange</span> marks a change; a struck-through good is today's.</p>
+    <div class="tablebox"><table>
+      <thead><tr><th>Need</th><th>T1 (comes with the building)</th><th>T2</th><th>T3</th><th>T4</th></tr></thead>
+      <tbody>
+        <tr><td class="name">Food</td><td>Raw food: vegetables, <span class="chg">fruit, mushrooms, fish</span> (any of them; a tier-1 slot, so no toggles)</td><td><span class="was">Fish, Fruit, Mushrooms</span> → <span class="chg">Soup</span> (mushrooms or fish + water), <span class="chg">Porridge</span> (grain + milk), <span class="chg">Smoked fish</span> (fish + wood; it keeps)</td><td>Meal, Bread, Cheese</td><td>Sweets, Feast, Roast</td></tr>
+        <tr><td class="name">Drink</td><td>Water</td><td>Milk, Juice, Woodenware</td><td>Beer, Wine, Glassware</td><td>Liqueur, Tea, Iced drinks</td></tr>
+        <tr><td class="name">Hygiene</td><td>Hot bath (wood)</td><td>Soap, Very hot bath (coal), Bath oil</td><td>Towels (wool), Bath salts, Wash basins (pottery)</td><td>Steam room, Hair dye, Perfume</td></tr>
+        <tr><td class="name">Clothing</td><td>Linen</td><td>Basic clothes, Boots, Leather</td><td>Belts and clasps, Cloak, Gloves</td><td>Fine clothes, Jewelry, Fine boots</td></tr>
+        <tr><td class="name">Medicine</td><td>Herbs</td><td>Bandages, Salve, Splints (planks)</td><td>Potions, Surgery (iron tools), Spirits</td><td>Medicines, Spirit essence, Prosthetics</td></tr>
+        <tr><td class="name">Entertainment</td><td>Common Room</td><td>Den, Games, Drums (hides)</td><td>Brawling Cage, Reading <span class="k2">(magic scrolls; books if a Lore workshop is built)</span>, Fortune Telling</td><td>Theatre, Magicians, Painting <span class="k2">(ink; paintings if an Artistry workshop is built)</span>, Gem Lights</td></tr>
+      </tbody>
+    </table></div>
+    <div class="open">
+      <div class="pt"><p><b>What the move changes elsewhere.</b> The Farm's fruit and the Hunter's Lodge's fish and mushrooms become tier-1 yield upgrades (now tier 2). Juice, wine, oil, dye and poison keep their tiers; only their inputs come sooner. The thralls' Food T2 "Fish" can stay, because a need may use a lower-tier good. The meal's recipe (vegetables and two of meat, fish and mushrooms) is unchanged.</p></div>
+      <div class="pt"><p><b>Numbers come after the list.</b> With four raw foods, T1 Food is no longer one good. The opening's stock, the T1 item and the Kitchen's yields are re-derived on paper once you settle the list (math, no bench).</p></div>
+    </div>
+  </section>
+
+  <section class="kd">
+    <h2>The pools: goods for other scenarios</h2>
+    <p class="gnote">Candidates from the survey, for review. Each has a slot it fills and the scenarios it suits. A scenario deals a few of these into its tiers in place of the default's goods. "New raw" is a good gathered at an existing gatherer's new yield; "trade only" has no building and is bought.</p>
+    <div class="tablebox"><table>
+      <thead><tr><th>Good</th><th>Tier</th><th>Made from</th><th>Where · skill</th><th>Fills</th><th>Scenarios</th><th>From</th></tr></thead>
+      <tbody>
+        <tr class="group-row"><td colspan="7">Food</td></tr>
+        <tr><td class="name">eggs</td><td class="tier">T2</td><td>new raw (hens fed grain)</td><td>Pasture · Animal Handling</td><td>Food T2; pie and sweets</td><td>cave dwellers, sea raiders, default</td><td>Syx, Against the Storm, Banished</td></tr>
+        <tr><td class="name">flatbread</td><td class="tier">T2</td><td>grain + oil</td><td>Kitchen · Cooking</td><td>Food T2 (bread stays T3)</td><td>desert nomads, cave dwellers</td><td>Anno 1800 tortillas</td></tr>
+        <tr><td class="name">nuts</td><td class="tier">T1</td><td>new raw</td><td>Farm, orchard · Nature</td><td>Food T1</td><td>forest elves</td><td>Banished, Timberborn</td></tr>
+        <tr><td class="name">dates</td><td class="tier">T1</td><td>new raw</td><td>Farm, orchard · Nature</td><td>Food T1</td><td>desert nomads only</td><td>Anno 1404 nomads, Pharaoh</td></tr>
+        <tr><td class="name">seaweed</td><td class="tier">T1</td><td>new raw</td><td>Hunter's Lodge, fishing · Survival</td><td>Food T1; thrall Food T1</td><td>sea raiders only</td><td>Oxygen Not Included, Timberborn</td></tr>
+        <tr><td class="name">grubs</td><td class="tier">T1</td><td>new raw</td><td>Hunter's Lodge · Survival</td><td>Food T1; thrall Food T1</td><td>cave dwellers, prison</td><td>Against the Storm insects, RimWorld</td></tr>
+        <tr><td class="name">sausage</td><td class="tier">T3</td><td>meat + grain</td><td>Kitchen · Cooking</td><td>Food T3</td><td>nobles' guard, default</td><td>Anno 1800, Anno 117</td></tr>
+        <tr><td class="name">jerky</td><td class="tier">T3</td><td>meat + salt</td><td>Kitchen · Cooking</td><td>Food T3; it keeps</td><td>desert nomads, sea raiders</td><td>Against the Storm, Kenshi</td></tr>
+        <tr><td class="name">pickles</td><td class="tier">T3</td><td>vegetables + salt + pottery</td><td>Kitchen · Cooking</td><td>Food T3; they keep</td><td>cave dwellers, sea raiders</td><td>Against the Storm</td></tr>
+        <tr><td class="name">pie</td><td class="tier">T3</td><td>grain + meat + fruit</td><td>Kitchen · Cooking</td><td>Food T3</td><td>default, nobles' guard</td><td>Against the Storm</td></tr>
+        <tr><td class="name">oysters</td><td class="tier">T3</td><td>new raw (diving)</td><td>Hunter's Lodge · Survival</td><td>Food T3</td><td>sea raiders, nobles' guard</td><td>Anno 117</td></tr>
+        <tr><td class="name">spices</td><td class="tier">T3</td><td>trade only</td><td>—</td><td>Food T3; roast and feast</td><td>desert nomads, nobles' guard</td><td>Anno 1404</td></tr>
+        <tr class="group-row"><td colspan="7">Drink</td></tr>
+        <tr><td class="name">cider</td><td class="tier">T2</td><td>fruit + woodenware</td><td>Kitchen, Brewery · Cooking</td><td>Drink T2</td><td>default, forest elves</td><td>Anno 1404</td></tr>
+        <tr><td class="name">mead</td><td class="tier">T3</td><td>honey + water + pottery</td><td>Kitchen, Brewery · Cooking</td><td>Drink T3</td><td>sea raiders, forest elves</td><td>Settlers III</td></tr>
+        <tr><td class="name">grog</td><td class="tier">T3</td><td>spirits + water</td><td>Alchemy Lab · Alchemy</td><td>Drink T3; thrall Food T3</td><td>sea raiders, prison</td><td>Kenshi</td></tr>
+        <tr><td class="name">mushroom wine</td><td class="tier">T3</td><td>mushrooms + pottery (a second wine recipe)</td><td>Kitchen, Brewery · Cooking</td><td>Drink T3</td><td>cave dwellers</td><td>Dwarf Fortress</td></tr>
+        <tr><td class="name">coffee</td><td class="tier">T3</td><td>trade only</td><td>—</td><td>Drink T3</td><td>desert nomads, nobles' guard</td><td>Anno 1404, Anno 1800</td></tr>
+        <tr class="group-row"><td colspan="7">Clothing</td></tr>
+        <tr><td class="name">straw hats</td><td class="tier">T2</td><td>grain</td><td>Tailor · Tailoring</td><td>Clothing T2</td><td>desert, farmers</td><td>Anno 117, Anno 1800</td></tr>
+        <tr><td class="name">sandals</td><td class="tier">T2</td><td>leather</td><td>Tailor · Tailoring</td><td>Clothing T2, in place of boots</td><td>desert nomads only</td><td>Anno 117</td></tr>
+        <tr><td class="name">gambeson</td><td class="tier">T3</td><td>linen + wool</td><td>Tailor · Tailoring</td><td>Clothing T3</td><td>default (a merc's padded coat)</td><td>Battle Brothers</td></tr>
+        <tr><td class="name">fur coat</td><td class="tier">T3</td><td>hides + wool</td><td>Tailor · Tailoring</td><td>Clothing T3</td><td>cold settings, sea raiders</td><td>Anno 1404, Banished</td></tr>
+        <tr><td class="name">silk robes</td><td class="tier">T4</td><td>silk (trade only) + dye</td><td>Tailor · Tailoring</td><td>Clothing T4</td><td>nobles' guard, forest elves</td><td>Anno 1404, RimWorld</td></tr>
+        <tr><td class="name">pearls</td><td class="tier">T4</td><td>new raw (diving)</td><td>Hunter's Lodge · Survival</td><td>a second jewelry recipe; Museum T4</td><td>sea raiders</td><td>Anno 1404</td></tr>
+        <tr class="group-row"><td colspan="7">Entertainment and the rest</td></tr>
+        <tr><td class="name">pipeweed</td><td class="tier">T2</td><td>herbs + woodenware</td><td>Apothecary · Doctor</td><td>Entertainment T2 (gives the Den a good)</td><td>default, prison</td><td>RimWorld smokeleaf, Anno cigars</td></tr>
+        <tr><td class="name">incense</td><td class="tier">T2</td><td>herbs + oil</td><td>Shrine · Spirit</td><td>a temple scenario's Faith need; Fortune Telling</td><td>monastery, undead</td><td>Against the Storm, Pharaoh</td></tr>
+        <tr><td class="name">candles</td><td class="tier">T3</td><td>honey (wax) or meat (tallow)</td><td>Workshop · Crafting</td><td>Library toggle; the Light need of a dark scenario</td><td>cave dwellers, vampires</td><td>Farthest Frontier, Anno 1404, Stronghold</td></tr>
+        <tr><td class="name">bricks</td><td class="tier">T3</td><td>clay + coal</td><td>Workshop, kiln · Crafting</td><td>T3 build material</td><td>default</td><td>Anno 1800, Against the Storm</td></tr>
+        <tr><td class="name">marble</td><td class="tier">T4</td><td>new raw (quarried)</td><td>Mine · Mining</td><td>T4 build material for Prestige buildings</td><td>nobles' guard</td><td>Caesar III, Anno</td></tr>
+        <tr class="group-row"><td colspan="7">A changed need (FT-017)</td></tr>
+        <tr><td class="name">Blood: beast blood · thrall blood · blood wine · blood elixir</td><td class="tier">T1-T4</td><td>livestock · thralls · + wine · + dark essence</td><td>Pasture · Captive Yard · Kitchen · Laboratory</td><td>the vampires' Blood need, in place of Hygiene</td><td>vampires only</td><td>RimWorld sanguophages (blood drawn from prisoners)</td></tr>
+        <tr><td class="name">embalming oil</td><td class="tier">T3</td><td>oil + salt + herbs</td><td>Apothecary · Doctor</td><td>the undead's Upkeep need, in place of Food and Medicine</td><td>undead only</td><td>Kenshi skeletons' repair kits</td></tr>
+      </tbody>
+    </table></div>
+    <p class="gnote">Trade-only goods (spices, coffee, silk) give a scenario a reason to buy, with no building to design (Anno's cross-region luxuries, Pharaoh's ebony and ivory). A people that dislikes luxury, such as monks or a prison, can invert a need's ladder instead of needing new goods (Going Medieval's Austere trait).</p>
+  </section>
+
+  <section class="kd">
+    <h2>Three candidate workshops</h2>
+    <p class="gnote">Your candidates, built only if useful (D-1103 points 510, 511). Artistry, Lore and Roguery are the skills with no production job. Here is the survey's honest read on each.</p>
+    <div class="open">
+      <div class="pt"><span class="verdict">Artistry: worth having, if each art good fills a Morale toggle</span><p>Entertainment has the fewest goods: 4 of its 12 options are rooms with no good. The Prestige toggles borrow goods made for other needs: the Museum and Guild Hall use linen, the Salon wine, the Guild Hall beer and sweets. The goods: <b>games</b> (moved from the Workshop), <b>carvings</b> (wood) and <b>trophies</b> (hides + planks, the company showing its kills) at T2; <b>instruments</b> (planks + iron) and <b>statues</b> (stone + iron tools) at T3; <b>paintings</b> (linen + dye + oil) and <b>tapestries</b> or <b>banners</b> (wool or linen + dye) at T4. It earns its place if Games, a T3 "Minstrels" and Painting draw on it, not the Prestige slots alone. Precedent: RimWorld's sculptures and the instruments its nobles demand.</p></div>
+      <div class="pt"><span class="verdict">Lore: marginal as it stands</span><p>Parchment and ink would move in, plus <b>books</b> (parchment + ink). Books are the one strong new good: Reading and the Library want them, and Anno 1404, Against the Storm, Timberborn and Anno 117 all have one. Maps have no use today. It earns its place if books replace magic scrolls at Reading and the Library's three toggles all draw on its goods (parchment, books, ink). Without that, books can be made at the Workshop or the Laboratory instead.</p></div>
+      <div class="pt"><span class="verdict">Roguery: worth having only as the battle-tricks shop</span><p><b>Bombs</b> and <b>poison</b> would move in, plus <b>traps</b> (rope + planks: a snare battle item and a Hunter's Lodge trapping toggle) and <b>smoke bombs</b> (pottery + herbs + coal). It reaches the Discipline need (Venom), the Mine's Blasting and the battle items. No production game has a rogue workshop, so it is justified only if the battle items are a line the player plans for. Practice weapons fit the Workshop better (training gear, not rogue gear).</p></div>
+      <div class="pt ok"><span class="verdict">Dropped: restraints</span><p>Cages stand for them (D-1103 point 514), and Rope binds and Irons already fill the Discipline ladder.</p></div>
+    </div>
+  </section>
+
+  <section class="kd">
+    <h2>A sample deal: Food and Drink in three scenarios</h2>
+    <p class="gnote">How the same slots would differ. The default column is the proposal above; the other two are illustrations, not designed scenarios.</p>
+    <div class="tablebox"><table>
+      <thead><tr><th>Slot</th><th>Mercenary company (default)</th><th>Cave dwellers</th><th>Sea raiders</th></tr></thead>
+      <tbody>
+        <tr><td class="name">Food T1</td><td>vegetables, fruit, mushrooms, fish</td><td>mushrooms, grubs, vegetables</td><td>fish, seaweed, vegetables</td></tr>
+        <tr><td class="name">Food T2</td><td>soup, porridge, smoked fish</td><td>soup, eggs, flatbread</td><td>smoked fish, soup, eggs</td></tr>
+        <tr><td class="name">Food T3</td><td>meal, bread, cheese</td><td>meal, pickles, jerky</td><td>jerky, pickles, oysters</td></tr>
+        <tr><td class="name">Drink T2</td><td>milk, juice, woodenware</td><td>milk, woodenware, juice</td><td>cider, milk, woodenware</td></tr>
+        <tr><td class="name">Drink T3</td><td>beer, wine, glassware</td><td>mushroom beer, mushroom wine, mead</td><td>mead, grog, beer</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="kd">
+    <h2>For you to decide</h2>
+    <div class="open">
+      <div class="pt"><p><b>1. Food T1 as one slot of four raw foods.</b> Tier 1 has no toggles, so the Mess Hall would serve any mix of vegetables, fruit, mushrooms and fish from the start. A scenario changes which raw foods exist. OK?</p></div>
+      <div class="pt"><p><b>2. Food T2: soup, porridge, smoked fish.</b> These replace the three that moved down. The alternatives are eggs (a new Pasture yield) and flatbread.</p></div>
+      <div class="pt"><p><b>3. The pools.</b> About 5-7 goods for each need and tier, with a scenario dealing 3. Is that the right size? And should the default company take any pool goods now (gambeson, cider, pipeweed for the Den)?</p></div>
+      <div class="pt"><p><b>4. The three workshops.</b> Artistry looks worth it if its goods take Morale toggles; Lore is marginal; Roguery is worth it only for battle items. Which do you want to pursue?</p></div>
+      <div class="pt"><p><b>5. Trade-only goods.</b> Spices, coffee and silk would be bought, never made, in the scenarios that use them. Is that a scenario mechanic you want?</p></div>
+      <div class="pt"><p><b>6. After the list is settled.</b> The factions' favoured goods get redone (they are temporary, D-1103 point 411), and then the paper's balance pass for the new tiers.</p></div>
+    </div>
+  </section>
+  </div>
+
   <div class="tabpane" id="tab-buildings" hidden></div>
 
-  <div class="tabpane" id="tab-goods">
+  <div class="tabpane" id="tab-goods" hidden>
   <section class="inspector" id="inspector" aria-live="polite"></section>
 
   <section style="display:grid;gap:14px">
@@ -603,7 +738,7 @@ function showTab(id) {
   try { history.replaceState(null, "", "#" + id); } catch (e) {}
 }
 document.getElementById("tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) showTab(b.dataset.t); });
-if (location.hash === "#buildings") showTab("buildings");
+if (location.hash === "#buildings") showTab("buildings"); else if (location.hash === "#goods") showTab("goods");
 
 // open points
 const pts = [];

@@ -31,7 +31,7 @@ function raidReady(seed: number, w: number): GameState {
 }
 
 describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
-  it('raids open at the third rung: a card the week the clock is met, then every 6-8 weeks; the card stands 4 weeks, one try', () => {
+  it('raids open at the third rung: a card the week the clock is met, then every 10-14 weeks (point 515); the card stands 4 weeks, one try', () => {
     const s = raidReady(3, 12), ev: GameEvent[] = [];
     const before = newGame({ seed: 3 });
     before.week = 12; before.quest.board = makeBoard(before, null);
@@ -60,7 +60,7 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     expect(t.quest.board.some(x => x.id === r.id)).toBe(false);
   });
 
-  it('left by its deadline: Raided takes 2-3x the pay in gold (what is held) and gives every merc "Raided" (−10, fading over 8 weeks)', () => {
+  it('left by its deadline: Raided takes 2-3x the pay in gold (into debt if short, point 515) and gives every merc "Raided" (−10, fading over 8 weeks)', () => {
     const s = raidReady(3, 12); threatStart(s, []);
     const q = s.quest.board.find(x => x.threat)!;
     expect(takeRange(q)).toEqual(RAID_RANGE);
@@ -77,9 +77,10 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     // fading evenly: none the week it lands, −10 the next (the paper's), −5 four weeks on, gone after eight
     const m = s.roster.mercs[0]!;
     expect([15, 16, 20, 23, 24].map(w => moodletRows(m, w).find(r => r.kind === 'raided')?.points ?? 0)).toEqual([0, -10, -5, -1.25, 0]);
-    // a poor company loses what it holds, never more (no debt)
+    // point 515: a poor company pays it all, into debt
     const p = raidReady(3, 12); threatStart(p, []); p.gold = 40; p.week = 15; eventsWeek(p, [], []);
-    expect(p.gold).toBe(0);
+    expect(p.gold).toBe(40 - RAIDED_TAKE);
+    expect(posts(p, /^threat\.raided$/)[0]!.line).toBe(`The raiders came unopposed and took ${RAIDED_TAKE} gold (the company held 40: it is ${RAIDED_TAKE - 40} gold in debt). Everyone is Raided (−10 Morale points, fading over 8 weeks).`);
   });
   it('sent on: lost, it lands at once; won, it pays as usual and nothing lands', () => {
     const lost = raidReady(3, 12); threatStart(lost, []);
@@ -278,7 +279,7 @@ describe('D-1127 text-playable: the threat card on the board and the paper', () 
 });
 
 // ------------------------------------------------------------ the golden values (fixed seeds)
-const RAID_NEXT = 18; // week 12 + int(6, 8) on the threats' stream
+const RAID_NEXT = 23; // week 12 + int(10, 14) on the threats' stream (point 515)
 const RAID_LINE = 'THREAT RAID: 4 weeks left, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 36-54 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)';
 const RAID_RANGE: [number, number] = [36, 54];
 const RAIDED_TAKE = 42; // its pay 18 x 2.33

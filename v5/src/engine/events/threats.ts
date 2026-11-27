@@ -3,7 +3,7 @@
 //
 // Threats (points 481-487): an extra card on the board, one per live threat (quest/board makeThreatQuest), answering it is the week's one
 // send, one try, a deadline (its card's `stands`), a consequence printed on the card that lands when it is left by the deadline or lost.
-// Three sources: the bandits' raid clock (from P.threats.raidFromRungs, every 6-8 weeks), a faction in debt (1 in 18 a week), the escape
+// Three sources: the bandits' raid clock (from P.threats.raidFromRungs, every 10-14 weeks), a faction in debt (1 in 18 a week), the escape
 // attempt (the director's bad pool, while captives or thralls are held). `threatStart` deals the cards at the week's start, after the
 // board, on its own dice stream (the seed and the week), so no other system's rolls move; `eventsWeek` lands what is due as the week
 // resolves (before Morale is set, so the moodlets count this week): the threats' consequences, the mood events' moodlets, a solo moment
@@ -63,7 +63,7 @@ function threatText(s: GameState, q: Quest): { title: string; hook: string } {
 
 /**
  * D-1127: the week's threats, at its start after the board is made (week/index.ts dealWeek), on their own dice stream: the bandits'
- * raid clock (point 487: from a set Prestige, P.threats.raidFromRungs, then every 6-8 weeks, due in 4), each faction in debt (1 in 18 a
+ * raid clock (point 487: from a set Prestige, P.threats.raidFromRungs, then every 10-14 weeks, point 515; due in 4), each faction in debt (1 in 18 a
  * week, none while its own card is up; its weird mod half the time), and the escape attempt the director dealt this week (a captive or
  * thrall picked, its card due in 3). Each card is an extra card on the board, announced by its headline (the card is the warning).
  */
@@ -129,16 +129,16 @@ function threatEnd(s: GameState, away: string[], ev: GameEvent[]): string[] {
   return out;
 }
 
-/** The consequence (point 486): a raid takes 2-3x its pay in gold (what is held, never into debt) and everyone gets Raided; an escape's unit is gone. */
+/** The consequence (point 486): a raid takes 2-3x its pay in gold (all of it, into debt when the gold held is short: point 515) and everyone gets Raided; an escape's unit is gone. */
 function land(s: GameState, q: Quest, lost: boolean, ev: GameEvent[]): string {
   const t = q.threat!;
   if (t.kind === 'escape') return escapeUnit(s, t.unit ?? '', ev) ? `${t.name} got away: the escape was ${lost ? 'not stopped (the quest was lost)' : 'never answered'}. They are gone for good.` : '';
   const T = P.threats, r = seedRng(hash(`${s.seed}:raided:${q.id}`)), mult = T.raidTake[0]! + (T.raidTake[1]! - T.raidTake[0]!) * float(r);
-  const want = Math.round(mult * questValue(q)), taken = Math.max(0, Math.min(want, s.gold)), k = P.moodlets.kinds.raided!;
+  const taken = Math.round(mult * questValue(q)), had = s.gold, k = P.moodlets.kinds.raided!;
   s.gold -= taken;
   for (const m of s.roster.mercs) giveMoodlet(m, 'raided', s.week + 1); // felt from next week, when its headline is read (in full once, as D-1123's leaving moodlets)
   const who = t.kind === 'debt' ? `The debt collectors of ${FACTION[t.faction!]?.name ?? t.faction}` : 'The raiders';
-  const line = `${who} ${lost ? 'beat the squad sent against them' : 'came unopposed'} and took ${taken} gold${taken < want ? ` (all there was; they came for ${want})` : ''}. Everyone is ${k.label} (−${Math.abs(k.points)} Morale points, fading over ${k.weeks} weeks).${t.kind === 'debt' ? ' The debt stays.' : ''}`;
+  const line = `${who} ${lost ? 'beat the squad sent against them' : 'came unopposed'} and took ${taken} gold${s.gold < 0 ? ` (the company held ${Math.max(0, Math.round(had))}: it is ${Math.round(-s.gold)} gold in debt)` : ''}. Everyone is ${k.label} (−${Math.abs(k.points)} Morale points, fading over ${k.weeks} weeks).${t.kind === 'debt' ? ' The debt stays.' : ''}`;
   postEvent(s, { id: POSTS.raided.id, poster: 'threats', class: POSTS.raided.class, star: POSTS.raided.star, title: POSTS.raided.title, line, good: false, ...(t.faction ? { faction: t.faction } : {}) }, ev);
   return line;
 }

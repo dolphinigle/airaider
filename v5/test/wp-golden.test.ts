@@ -52,6 +52,7 @@
 // regenerated.
 // unstaffed base value, D-0490) is the only reason to regenerate: `npx tsx test/wp-golden-gen.ts --write`, with a decision saying why.
 // Subset while working: WP_GOLDEN_SEEDS=1,2 npx vitest run test/wp-golden.test.ts (the full check takes ~4 min).
+// And for D-1103 point 515 (2026-11-27: a lost or left raid takes its full 2-3x, into debt when the gold held is short; the raid clock 10-14 weeks, was 6-8): the first change is the week the next raid is drawn on the longer clock or a raid's take lands in full, seed 1 week 34 done, 3 week 48 done, 4 week 45 done, 5 week 17 done, 6 week 32 done; seed 2 unchanged; no seed stuck.
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { KINDS, hashOf, playGolden, type Kind, type SeedGolden, type Snap } from './wp-golden-gen';

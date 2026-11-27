@@ -898,7 +898,7 @@ export function chooseQuest(s: GameState): Chosen | null {
 
 /**
  * D-1127: a simple habit, not tuned: a threat card counts what a win saves (sent at the usual odds, so a raid it can win goes and one it
- * would likely lose is left): a raid the gold the raiders would take (the middle of 2-3x its pay, what is held), an escape the unit's
+ * would likely lose is left): a raid the gold the raiders would take (the middle of 2-3x its pay, into debt if short: point 515), an escape the unit's
  * sale price.
  */
 function threatStake(s: GameState, q: GameState['quest']['board'][number]): number {
@@ -906,7 +906,7 @@ function threatStake(s: GameState, q: GameState['quest']['board'][number]): numb
   if (!t) return 0;
   if (t.kind === 'escape') return sellables(s).find(x => x.id === t.unit)?.price ?? 0;
   const [lo, hi] = takeRange(q);
-  return Math.min(Math.max(0, s.gold), (lo + hi) / 2);
+  return (lo + hi) / 2;
 }
 
 /** D-1124: a simple habit, not tuned: a faction quest of the faction it lobbies (HABITS.embassyFaction) counts its free favour's worth in
