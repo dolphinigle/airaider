@@ -187,7 +187,7 @@ export function nextRung(s: GameState): RungView & { held: number; next: RungVie
   return { ...view(r), held, next: r.prize ? null : view(rungFor(s, j)) };
 }
 
-/** The roster's median level: a prize ticket's and relic's level (the Market's wares' level, roster's restockMarket). */
+/** The roster's median level: a prize ticket's and relic's level (the Forge's opening Materials' level). */
 const medianLevel = (s: GameState): number => { const xs = s.roster.mercs.map(m => m.level).sort((a, b) => a - b); return xs.length ? xs[Math.floor(xs.length / 2)]! : 1; };
 
 /** Step 3b, after the recount: pay every rung held now reaches (a big jump pays each rung it crosses, in order). */

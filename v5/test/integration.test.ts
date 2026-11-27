@@ -93,12 +93,12 @@ describe('seams', () => {
 
 describe('bench', () => {
   it('--set overrides P by path and refuses an unknown path', () => {
-    const before = P.quest.marketMarkup;
+    const before = P.base.wpToGold; // D-1138: was quest.marketMarkup (the stall's Unknown markup, gone with the Unknowns)
     try {
-      expect(applySets('quest.marketMarkup=0.4')).toEqual(['quest.marketMarkup=0.4']);
-      expect(P.quest.marketMarkup).toBe(0.4);
+      expect(applySets('base.wpToGold=0.4')).toEqual(['base.wpToGold=0.4']);
+      expect(P.base.wpToGold).toBe(0.4);
       expect(() => applySets('quest.nope=1')).toThrow();
-    } finally { P.quest.marketMarkup = before; }
+    } finally { P.base.wpToGold = before; }
   });
 
   it('plays a seed offline and logs a week line per week with the goal and walls', () => {

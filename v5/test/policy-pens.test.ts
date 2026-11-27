@@ -11,7 +11,7 @@ import { OBEDIENCE, PIT, YARD, newMaterial, newMerc, newTicket, skillXpTo } from
 import { HABITS, autoPick, candidates, setIgnoreOptional } from '../src/cli/policy';
 import { promptFor } from '../src/ai';
 import { clone } from '../src/engine/util';
-import type { CaptiveRequest, Command, GameState, Merc, Ware } from '../src/engine/types';
+import type { CaptiveRequest, Command, GameState, Merc } from '../src/engine/types';
 
 const QUARTERS = 'Prison';
 
@@ -60,14 +60,7 @@ function playUntil(s: GameState, want: (c: Command) => boolean, n = 120): { s: G
   return { s, cmd: null, picked };
 }
 
-/** One ticket on the stall (the only ware), cheap, the gold plenty. */
-function stall(s: GameState, kind: 'captive' | 'material', premium: boolean): Ware {
-  const w: Ware = { id: 'm900', kind: 'ticket', ticket: newTicket(s, kind, 2, 3, 'market'), good: null, qty: 1, price: 5, sold: false, needsTrader: false, premium, small: null };
-  s.quest.market = [w]; s.gold = 3000;
-  return w;
-}
-const bought = (picked: Command[]): boolean => picked.some(c => c.t === 'buyWare' && c.ware === 'm900');
-
+// D-1138: the stall sells goods only, so the tests of the auto-player buying a captive or Material ticket there are gone
 afterEach(() => setIgnoreOptional(false));
 
 describe('D-0428 S5: the auto-player with the pens', () => {
@@ -126,15 +119,6 @@ describe('D-0428 S5: the auto-player with the pens', () => {
     expect(r.cmd).toMatchObject({ t: 'ward', order: 'break' });
     expect(caps.map(c => c.id)).toContain((r.cmd as { unit: string }).unit);
   });
-
-  it('buys a plain captive ticket at the Market only with a free pen (a Stranger kept into full pens sells back at its floor)', () => {
-    const { s } = pensBase([]);
-    stall(s, 'captive', false);
-    expect(freePens(s)).toBeGreaterThan(0);
-    expect(bought(playUntil(clone(s), () => false, 200).picked)).toBe(true);
-    while (freePens(s) > 0) s.roster.pens.push(newMerc(s, { captive: true, leans: [{ group: 'Skill', name: 'Smithing', star: 3, strength: 'guaranteed' }], dropLevel: 3 }));
-    expect(bought(playUntil(s, () => false, 200).picked)).toBe(false);
-  });
 });
 
 describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens and the forge)', () => {
@@ -169,18 +153,6 @@ describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens and the
     for (const b of [QUARTERS, YARD, PIT]) expect(s.base.buildings[b]).toBeUndefined();
   });
 
-  it('buys no material ticket at the Market, plain or premium (the normal player buys the premium one)', () => {
-    for (const premium of [false, true]) {
-      const s = newGame({ seed: 5 });
-      s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 12;
-      s.base.buildings.Forge = forgeBuilding(14);
-      stall(s, 'material', premium);
-      expect(bought(playUntil(clone(s), () => false, 200).picked)).toBe(true);
-      setIgnoreOptional(true);
-      expect(bought(playUntil(s, () => false, 200).picked)).toBe(false);
-      setIgnoreOptional(false);
-    }
-  });
 });
 
 describe('D-0428 S5: the Pens door and the captive reveal call', () => {

@@ -64,13 +64,16 @@ describe('week/views: the projection agrees with End week', () => {
     expect(after.phase).toBe('report');
     expect(after.week).toBe(s.week);
   });
+  // D-1123: End week's relationship dice can give a moodlet (two mercs became friends) the projection cannot foresee, as it cannot foresee a
+  // leaving; a unit given one this week is left out (D-1138's auto-play reached such a week on this fixture: two friends, +1 Morale each)
+  const fresh = (m: { moodlets?: { week: number }[] }): boolean => (m.moodlets ?? []).some(x => x.week === s.week);
   it("every merc's and thrall's previewMorale is its Morale (Terror) after the week", () => {
-    const units = allUnits(after);
+    const units = allUnits(after).filter(m => !fresh(m));
     expect(units.length).toBeGreaterThan(0);
     for (const m of units) expect(morale[m.id], m.name).toBeCloseTo(m.morale, 9);
   });
   it("moraleParts' need scores and own modifiers add up to the Morale (Terror) after the week", () => {
-    for (const m of allUnits(after)) {
+    for (const m of allUnits(after).filter(x => !fresh(x))) {
       const p = moraleParts(s, allUnits(s).find(u => u.id === m.id)!), needs = Object.values(p.needs).reduce((a, b) => a + b, 0);
       expect(p.total, m.name).toBeCloseTo(m.morale, 9);
       expect(needs + p.own, m.name).toBeCloseTo(m.morale, 1); // setMorale rounds to two decimals

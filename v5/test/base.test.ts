@@ -10,7 +10,8 @@ import {
   noFed, prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, toggleUnits, toggleWork, treeOf, unitWork,
 } from '../src/engine/base';
 import { BUILDINGS, GOODS, JOBS, LEDGER, RELIC_TYPES, RESEARCH } from '../src/engine/data';
-import { injuryFee, newInjury, restockMarket, sellables } from '../src/engine/roster';
+import { injuryFee, newInjury, sellables } from '../src/engine/roster';
+import { stallCost, stallGoods, stallUnit } from '../src/engine/base';
 import { healFee } from '../src/engine/base/week';
 import { clone } from '../src/engine/util';
 import { applyEff, buildingMods, entryEffs, relicMod } from '../src/engine/base/rules';
@@ -1017,8 +1018,9 @@ describe('goods (B19, B20, B31)', () => {
     s.stock.vegetables = 500;
     expect(sellables(s).map(x => String(x.kind))).not.toContain('goods');
     expect(sellables(s).some(x => x.name.includes('vegetables') || x.name.includes('wood'))).toBe(false);
-    const ware = restockMarket(s).find(x => x.kind === 'goods' && x.good === 'wood')!; // the stall always stocks wood
-    expect(ware.price).toBe(Math.round(P.quest.goodsMarkup[0]! * ware.qty * goodValue('wood') * P.base.wpToGold)); // D-0800: the one value; D-1085: wood's tier-1 markup
+    s.base.buildings.Market ??= mkBuilding('Market', 30);
+    expect(stallGoods(s)).toContain('wood'); // D-1138: T1 Materials come with the Market
+    expect(stallCost(s, 'wood', 5)).toBe(Math.round(P.quest.goodsMarkup[0]! * 5 * goodValue('wood') * P.base.wpToGold)); // D-0800: the one value; D-1085: wood's tier-1 markup
   });
   it('B20: stock has no cap and never spoils', () => {
     const s = rich();
@@ -1039,11 +1041,13 @@ describe('D-0800: one value for every price, the cheapest recipe, toggles charge
     for (const b of ['Mine', 'Smithy', 'Laboratory', 'Workshop']) if (!s.base.buildings[b]) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
     s.base.buildings.Market ??= mkBuilding('Market', 30); // D-1122: the Market's own tier is the top tier of the goods it sells
     for (const b of Object.values(s.base.buildings)) b.tier = 4; // every tier's goods on the stall
+    const m = s.base.buildings.Market!; // D-1138: every family's upgrade bought
+    for (const n of treeOf('Market')) m.nodes[n.id] = 1;
     const seen = new Set<string>();
-    for (let i = 0; i < 5; i++) for (const w of restockMarket(s)) if (w.kind === 'goods' && !FOOD_GOODS.has(w.good!)) {
-      seen.add(w.good!);
-      expect(w.price, w.good!).toBe(Math.round(w.qty * stallGold(w.good!))); // D-1025: the markup by the good's tier
-      expect(w.price / w.qty / P.base.wpToGold / goodValue(w.good!), w.good!).toBeGreaterThan(P.quest.goodsMarkup[GOODS[w.good!]!.tier - 1]! * 0.97); // D-1085: by the good's tier
+    for (const g of stallGoods(s)) if (!FOOD_GOODS.has(g)) {
+      seen.add(g);
+      expect(stallCost(s, g, 10), g).toBe(Math.round(10 * stallGold(g))); // D-1025: the markup by the good's tier
+      expect(stallUnit(s, g) / P.base.wpToGold / goodValue(g), g).toBeGreaterThan(P.quest.goodsMarkup[GOODS[g]!.tier - 1]! * 0.97); // D-1085: by the good's tier
     }
     expect(seen.size).toBeGreaterThan(5);
   });

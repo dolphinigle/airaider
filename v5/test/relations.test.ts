@@ -292,6 +292,8 @@ describe('D-1123 a seeded game: the week step', () => {
     // week 25, and week 30's notice is Pell Fallow's rivalry with Quin Crane
     // D-1076 (the manpower limit follows the Prestige held with everyone home): the company's hires differ, so Lian Zhao and Quin Crane
     // become friends at week 23 and the late notices move
+    // D-1138 (the stall sells goods only, any amount, no weekly wares drawn): seed 2's dice move from week 5 (its Market stands from week 4),
+    // so its hires and ties differ from week 12: Edda Rook joins the ties, and the late notices move
     expect(ties).toEqual([
       '5 Pell Fallow and Lian Zhao became friends (a good time at the base).',
       '6 Pell Fallow and Gale Vale became friends (a good time at the base).',

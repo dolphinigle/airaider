@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { newGame } from '../../src/engine';
 import { makeBuilding } from '../../src/engine/base';
-import { newTicket, promiseLean, restockMarket } from '../../src/engine/roster';
+import { newTicket, promiseLean } from '../../src/engine/roster';
 import type { GameState } from '../../src/engine/types';
 
 const dir = process.argv[2] ?? '.';
@@ -19,7 +19,6 @@ const make = (): GameState => {
   s.base.buildings.Smithy = makeBuilding('Smithy', 5);
   s.base.buildings.Market = makeBuilding('Market', 6);
   s.events.active = [];
-  s.quest.market = restockMarket(s);
   return s;
 };
 const u = make();

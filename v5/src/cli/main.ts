@@ -4,7 +4,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { P, choices, inventoryView, newGame, pullCards, pullOrRevealText, step } from '../engine/index';
+import { P, choices, inventoryView, newGame, pullCards, pullOrRevealText, stallGoods, step } from '../engine/index';
 import type { Choice, Command, GameEvent, GameState } from '../engine/types';
 import { autoPick, setIgnoreOptional } from './policy';
 import { applySets, bench } from './bench';
@@ -29,6 +29,7 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest)
        cli target <building> <good> <n|off>  make a good until n in stock (quote a building name with spaces)
+       cli buy <good|w<n>> <n>               buy n units of a good on the Market's stall (any amount)
        cli move <building> <plot>            move a building to a base plot, swapping with the one there (show only)
        cli tile <building> <n|a-b|all> <good|recipe key|none>   paint tiles (free; a good with several recipes is painted by one key, "oil/fish": the card lists them) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once researched)
        cli inv [n]                           the Inventory (consumables, rarest first); n opens one: its targets, lit or dimmed with the reason, and the odds
@@ -176,6 +177,19 @@ async function main(): Promise<void> {
       s = load(path);
       const [building, ...words] = rest;
       const r = step(s, { t: 'theme', building: building ?? '', text: words.join(' ') });
+      for (const e of r.events) printEvent(e);
+      s = await settled(r.state);
+      save(path, s);
+      console.log(renderScreen(s, textChoices(s)));
+      return;
+    }
+    case 'buy': { // D-1138: any amount of a good on the stall, outside choices (text parity with the Market's amount box): buy <good|w<n>> <n>
+      s = load(path);
+      const [what, n] = rest, open = stallGoods(s), m = /^w(\d+)$/.exec(what ?? '');
+      const good = m ? open[Number(m[1]) - 1] ?? '' : (rest.length > 2 ? rest.slice(0, -1).join(' ') : what ?? '');
+      const qty = Number(rest.length > 2 ? rest.at(-1) : n ?? 1);
+      if (s.screen.name !== 'market' && s.phase === 'plan') s = { ...s, screen: { name: 'market', from: 'base' } };
+      const r = step(s, { t: 'buyGoods', good, qty });
       for (const e of r.events) printEvent(e);
       s = await settled(r.state);
       save(path, s);

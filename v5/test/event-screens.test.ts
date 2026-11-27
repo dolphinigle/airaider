@@ -11,6 +11,7 @@ import { renderScreen } from '../src/cli/screen';
 import { Market } from '../src/web/screens/Market';
 import { Needs } from '../src/web/screens/Needs';
 import type { GameState, ScreenName } from '../src/engine/types';
+import { stallGoods } from '../src/engine/base';
 
 const force = (s: GameState, ...ids: string[]): GameState => { s.events.active = ids.map(id => ({ id, week: s.week })); return s; };
 const gui = (C: typeof Market, s: GameState): string => {
@@ -30,17 +31,18 @@ describe('D-1126: Market Closed on both UIs (D-1103 point 478: was Washed-Out Ro
   };
   it('closed: no stall, no Buy choice; the GUI shows the Closed chip and the text UI says so', () => {
     const s = week(true);
-    expect(s.quest.market).toEqual([]);
-    expect(choices(s).some(c => c.cmd.t === 'buyWare')).toBe(false);
+    expect(stallGoods(s)).toEqual([]); // D-1138: the stall is read from the state; closed, it sells nothing
+    expect(choices(s).some(c => c.cmd.t === 'buyGoods')).toBe(false);
     expect(gui(Market, s)).toContain('Market Closed');
     expect(renderScreen(s, choices(s))).toContain('MARKET CLOSED this week');
   });
-  it("open: the stall's own wording (D-1122: no Trader, no locked shelf) and its wares", () => {
+  it("open: the stall's own wording (D-1122: no Trader; D-1138: goods only, any amount, its families) and its goods", () => {
     const t = week(false);
-    expect(t.quest.market.length).toBeGreaterThan(5);
+    expect(stallGoods(t).length).toBeGreaterThanOrEqual(5); // T1 Food and Drink and T1 Materials
     expect(gui(Market, t)).not.toContain('Needs the Trader');
-    expect(renderScreen(t, choices(t))).toContain('An Unknown turns up on the stall some weeks'); // D-0795
-    const buy = choices(t).find(c => c.cmd.t === 'buyWare');
+    expect(renderScreen(t, choices(t))).toContain('Market stall: goods in any amount'); // D-1138
+    expect(renderScreen(t, choices(t))).toContain('LOCKED Cloth and Remedies T1');
+    const buy = choices(t).find(c => c.cmd.t === 'buyGoods');
     expect(step(t, buy!.cmd).events.some(e => e.t === 'error')).toBe(false);
   });
 });

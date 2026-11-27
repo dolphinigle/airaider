@@ -6938,12 +6938,12 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "buy Unknowns and goods"
+    "text": "buy goods"
    },
    "opens": null,
    "upgrades": [],
    "prestigeBonus": "",
-   "note": "No Job, no toggles, no Effectiveness; its tier steps raise the tiers of the goods it offers and the stars of its Unknowns. Selling relics, thralls and Materials always works. For the real game: no purchase limit, each upgrade unlocks more goods (FT-049)."
+   "note": "No Job, no toggles, no Effectiveness. Goods only, in any amount (FT-049): each stall upgrade opens one goods family's tier (Food and Drink, Materials, Cloth and Remedies, Arts and Rites). Selling relics, thralls and Materials always works."
   },
   {
    "category": "Quest and other",

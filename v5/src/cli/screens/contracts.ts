@@ -3,11 +3,12 @@
 import type { GameState, Offer } from '../../engine/types';
 import {
   OFFICE, BROKER, brokerLines, baseLevel, boardSize, closedReason, officeLines, workDoes, loanCandidates, loanCost, officePay, supplyUnit, weekPlan, effLevelText, endWeekSummary,
+  captivePrice, relicOfferMatches, saleMatches, thingPrice,
 } from '../../engine/index';
 import { NO_FACTION, broughtBy, dealFactionName, factionsOpen, favourWords } from '../../engine/index';
 import { r1, type Render } from './common';
 
-const KIND = { supply: 'Supply', loan: 'Merc loan' } as const;
+const KIND = { supply: 'Supply', loan: 'Merc loan', captive: 'Captive sale', relic: 'Relic request' } as const;
 
 /** One offer as the board lists it: its place, kind, ask and pay, and what the player holds toward it. */
 export function offerLines(s: GameState, o: Offer, n: number): string[] {
@@ -19,6 +20,14 @@ function offerBody(s: GameState, o: Offer, n: number): string[] {
   if (o.kind === 'supply') {
     const have = s.stock[o.good] ?? 0, per = Math.round(supplyUnit(o.good));
     return [`${head}: ${o.text} (about ${per} gold a unit; you have ${r1(have)}${o.status === 'open' ? have + 1e-9 >= o.qty ? ': ca' + n + ' delivers' : `: short ${r1(o.qty - have)}` : ''})${state}`];
+  }
+  if (o.kind === 'captive') { // D-1137: a faction's captive sale (an intelligence event's)
+    const fits = o.status === 'open' ? saleMatches(s, o) : [];
+    return [`${head}: ${o.text}${state}`, ...(o.status === 'open' ? [`       ${fits.length ? `fills it: ${fits.map(c => `${c.name} (worth ${captivePrice(c)} gold)`).join(', ')} (cc${n}u<captive> sells)` : `no captive in the pens holds ${o.skill} ${o.level} and the trait`}`] : [])];
+  }
+  if (o.kind === 'relic') { // D-1137: a faction's relic request (a trade event's)
+    const fits = o.status === 'open' ? relicOfferMatches(s, o) : [];
+    return [`${head}: ${o.text}${state}`, ...(o.status === 'open' ? [`       ${fits.length ? `fills it: ${fits.map(x => `${x.name} (worth ${thingPrice(x)} gold${x.slot ? ', placed' : ''})`).join(', ')} (cr${n}r<relic> sells)` : `no relic held has Style: ${o.style}`}`] : [])];
   }
   {
     const who = s.roster.mercs.find(m => m.id === o.unit);
@@ -41,7 +50,7 @@ const CONTRACTS: Render = s => {
     );
     if (c.closed) out.push(c.closed);
     c.offers.forEach((o, i) => out.push(...offerLines(s, o, i + 1)));
-    if (c.taken.gold) out.push(`Taken this week: ${c.taken.supply} supply, ${c.taken.loan} loan · ${c.taken.gold} gold`);
+    if (c.taken.gold) out.push(`Taken this week: ${c.taken.supply} supply, ${c.taken.loan} loan${c.taken.captive ? `, ${c.taken.captive} captive` : ''}${c.taken.relic ? `, ${c.taken.relic} relic` : ''} · ${c.taken.gold} gold`);
   } else if (!s.base.buildings[BROKER]) out.push(closedReason(s));
   if (s.base.buildings[BROKER]) out.push(...(b ? [''] : []), ...brokerLines(s), '  hf<n>u<captive> sells a captive to request n · hr<n> rerolls it · hl<L> sets the asked level · ht<kind> leans the loot (tier 2)', '  hy<relic> sells a relic to the relic request · hyt<n> its Type · hyd<difficulty> · hys<star> its Value star (a change: a new request next week)');
   return out;

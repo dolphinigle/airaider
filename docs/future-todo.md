@@ -452,7 +452,7 @@ The designer, verbatim: "add todo later to update the "building materials" to no
 
 ## FT-049 — The Market: no purchase limit, more goods with each upgrade
 
-**Status:** for the real game, not designed · **Reported:** 2026-11-28 (D-1103 point 585)
+**Status:** built (D-1138) · **Reported:** 2026-11-28 (D-1103 point 585)
 
 The designer, verbatim: "pls add todo to change market: no longer has purchasing limit, can buy as many as you want and no goods restriction: each upgrade unlocks more goods to buy, now that markets can only be used to purchase goods". So: the Market only buys goods now; it has no purchase limit (buy as many as you want), and instead of a goods restriction, each Market upgrade unlocks more goods to buy.
 

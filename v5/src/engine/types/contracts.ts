@@ -6,7 +6,7 @@ import type { RelicType } from '../data/content';
 import type { Drop } from './quest';
 import type { DealFaction } from './factions';
 
-export type OfferKind = 'supply' | 'loan';
+export type OfferKind = 'supply' | 'loan' | 'captive' | 'relic';
 /** open: on the board; accepted: a Merc loan waiting for End week (the merc is away); done: resolved; declined: turned down. */
 export type OfferStatus = 'open' | 'accepted' | 'done' | 'declined';
 
@@ -28,19 +28,27 @@ interface OfferBase {
 export interface SupplyOffer extends OfferBase { kind: 'supply'; good: string; qty: number; price: number }
 /** Merc loan: a merc whose BASE `skill` is at least `level` is away the whole week; paid `fee` gold at End week and `xp` skill XP in that skill. */
 export interface LoanOffer extends OfferBase { kind: 'loan'; skill: string; level: number; fee: number; xp: number; unit?: string }
-export type Offer = SupplyOffer | LoanOffer;
+/**
+ * D-1137: a faction's captive sale (an intelligence event's, D-1103 point 390): a captive from the pens holding `skill` at `level` or more and
+ * the `trait` (its race, a trait or its background), sold for good: paid the captive's price in gold at the sale, plus `pay` (the surplus S
+ * as a pull from the faction's table, stamped when dealt). One-off: it stands one week like any offer.
+ */
+export interface CaptiveOffer extends OfferBase { kind: 'captive'; skill: string; level: number; trait: { kind: 'race' | 'background' | 'trait'; value: string; of: string } } // of: the trait's kind on a unit (its picture)
+/** D-1137: a faction's relic request (a trade event's, D-1103 point 391): any relic with the Style quality `style`, sold for good at its price plus `pay`. */
+export interface RelicOffer extends OfferBase { kind: 'relic'; style: string }
+export type Offer = SupplyOffer | LoanOffer | CaptiveOffer | RelicOffer;
 
 export interface ContractsState {
   week: number;            // the week this board was dealt for (0: never)
   offers: Offer[];         // this week's board, in the order dealt (choice ids number them 1..)
   /** The week's takings, for the history line: offers taken by kind and the gold they paid (a loan's fee counts when it resolves). */
-  taken: { supply: number; loan: number; gold: number };
+  taken: { supply: number; loan: number; gold: number; captive?: number; relic?: number };
   /** Why the board is empty (no office, dark), for both screens; '' when it holds offers. */
   closed: string;
 }
 
 export type ContractsCommand =
-  | { t: 'offer'; offer: string; unit?: string }                // accept: a Supply as is, a Merc loan with `unit`
+  | { t: 'offer'; offer: string; unit?: string; relic?: string } // accept: a Supply as is, a Merc loan or a captive sale with `unit`, a relic request with `relic`
   | { t: 'declineOffer'; offer: string }
   | { t: 'cancelLoan'; offer: string }                           // take back an accepted Merc loan before End week
   // the Broker's Hall (contracts/broker.ts)

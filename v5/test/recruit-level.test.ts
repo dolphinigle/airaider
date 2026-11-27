@@ -2,7 +2,7 @@
 // line (D-1094). The Level lesson (D-1093) is gone: training a skill is how a unit levels (D-1094 point 33).
 import { describe, expect, it } from 'vitest';
 import { newGame } from '../src/engine';
-import { innTicket, newTicket, plainTicketValue, restockMarket, ticketUnit, ticketValue } from '../src/engine/roster';
+import { innTicket, newTicket, plainTicketValue, ticketUnit, ticketValue } from '../src/engine/roster';
 import { makeBoard } from '../src/engine/quest/board';
 import { dealNow } from '../src/engine/events/director';
 import { EVENTS } from '../src/engine/events/data';
@@ -26,11 +26,9 @@ describe('every recruit starts at Lv 1', () => {
     expect(innTicket(s).level).toBe(1);
   });
 
-  it('the Market, quest drops and events bring Lv 1 recruits', () => {
+  it('quest drops and events bring Lv 1 recruits (D-1138: the Market sells no Unknowns now)', () => {
     const s = levelled(4);
-    s.base.output.Market = 1;
     const got: Ticket[] = [];
-    for (let i = 0; i < 300; i++) for (const w of restockMarket(s)) if (w.ticket) got.push(w.ticket);
     for (let i = 0; i < 40; i++) for (const q of makeBoard(s)) for (const d of questDrops(q)) if (d.kind === 'ticket') got.push(d.ticket);
     const free = EVENTS.find(e => e.id === 'free.material')!, rec = EVENTS.find(e => e.id === 'free.recruit')!; // D-1126: the free Unknown became the Material and captive gifts
     for (let i = 0; i < 40; i++) { dealNow(s, free, []); dealNow(s, rec, []); }

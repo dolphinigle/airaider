@@ -2,7 +2,7 @@
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardText, rareDrops, starText, targetingOpen, ticketShown, wareOffer, marketTicketText, placeTier, marketClosed, isHalt, projectDims, placeBonus, slotName, unplacePreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
+import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardText, rareDrops, starText, targetingOpen, ticketShown, stallFamilies, stallGoods, stallUnit, placeTier, marketClosed, isHalt, projectDims, placeBonus, slotName, unplacePreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { foeText, makeFoes, HAZARD_WORD, hazardText, placeText, roomName } from '../../engine/index';
 import { threatLine } from '../../engine/events';
@@ -165,15 +165,17 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     ];
   },
   market: s => {
-    const m = s.quest.market, b = s.base.buildings.Market;
-    // D-1122 (D-1103 point 356): no Trader: every ware on the stall sells to whoever looks; the Market's tier sets its goods' tiers and its Unknowns' stars
-    const out = [b && marketClosed(s) ? 'MARKET CLOSED this week (condition Market Closed): no goods to buy; selling still works.' : b ? `Market stall, tier ${b.tier} (goods up to tier ${Math.min(4, b.tier + 1)}); goods ${P.quest.goodsMarkup.join('/')}× value by tier, Unknowns ${P.quest.marketMarkup}×` : 'No Market built: selling only.'];
-    if (b && !marketClosed(s)) out.push(marketTicketText(s));
-    if (isHalt(s)) out.push(`Winter: food costs ×${P.calendar.winterFoodMult} this week (no food is gathered).`);
-    out.push(...m.map((w, i) => {
-      const o = wareOffer(s, w);
-      return `  ${i + 1}. ${w.ticket ? `${ticketShown(w.ticket)} · Lv ${w.ticket.level}` : `${o.qty} ${w.good}`} · ${o.price} gold${o.why ? ` · ${o.why.toUpperCase()}` : ''}`;
-    }));
+    const b = s.base.buildings.Market;
+    // D-1138 (FT-049): the stall sells goods only, in any amount; its families open with the Market (T1 Food and Drink, T1 Materials) and its upgrades
+    const out = [b && marketClosed(s) ? 'MARKET CLOSED this week (condition Market Closed): no goods to buy; selling still works.' : b ? `Market stall: goods in any amount at ${P.quest.goodsMarkup.join('/')}x value by tier · w<n> buys one · buy <good> <n> buys any amount` : 'No Market built: selling only.'];
+    if (isHalt(s)) out.push(`Winter: food costs x${P.calendar.winterFoodMult} this week (no food is gathered).`);
+    if (b) {
+      const open = stallGoods(s);
+      for (const f of stallFamilies(s)) {
+        if (!f.open) { out.push(`  LOCKED ${f.family} T${f.tier}: ${f.goods.join(', ')} · opens with the upgrade "${f.label}" (Research)`); continue; }
+        out.push(`  ${f.family} T${f.tier}: ${f.goods.map(g => `w${open.indexOf(g) + 1} ${g} ${Math.round(stallUnit(s, g) * 100) / 100}g (have ${Math.round((s.stock[g] ?? 0) * 10) / 10})`).join(' · ')}`);
+      }
+    }
     // D-0292: a placed relic's sale takes it out of its slot; its projected effect is shown before the sale, as the GUI's confirm does
     const held = projectDims(s, 0).held;
     for (const r of s.roster.relics.filter(x => x.slot)) {

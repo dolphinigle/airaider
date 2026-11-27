@@ -8,7 +8,7 @@
 import { P } from '../params';
 import { FACTION, FACTIONS, NO_FACTION, type FactionDef } from '../data/factions';
 import { RACES, WORK_SKILLS, raceLabel, raceWord } from '../data';
-import type { DealFaction, GameState, RelationEvent, WeirdMod } from '../types';
+import type { DealFaction, GameState, OfferKind, RelationEvent, WeirdMod } from '../types';
 import { float, pick, weighted, type RngState } from '../rng';
 import { hash } from '../util';
 import { fallbackName } from '../text';
@@ -31,23 +31,26 @@ export function dealOdds(s: GameState, slot: 'quest' | 'offer'): number {
   const per = slot === 'quest' ? (D.perWeek * D.questShare) / D.cards : (D.perWeek * (1 - D.questShare)) / D.offers;
   return per * Math.min(1, sum / D.cap);
 }
-/** D-1103 points 387, 390-391: the slot a relation event's work comes in (military: quest cards; trade: Supply offers; intelligence: Merc loans). */
-export const relationSlot = (e: Pick<RelationEvent, 'kind'>): { slot: 'quest' | 'offer'; kind?: 'supply' | 'loan' } =>
-  e.kind === 'military' ? { slot: 'quest' } : { slot: 'offer', kind: e.kind === 'trade' ? 'supply' : 'loan' };
+/**
+ * D-1103 points 387, 390-391: the slot a relation event's work comes in and the offer kinds it deals: military quest cards; trade Supply and
+ * relic requests; intelligence Merc loans and captive sales (D-1137: the relic and captive kinds as one-off faction offers).
+ */
+export const relationSlot = (e: Pick<RelationEvent, 'kind'>): { slot: 'quest' | 'offer'; kinds?: readonly OfferKind[] } =>
+  e.kind === 'military' ? { slot: 'quest' } : { slot: 'offer', kinds: e.kind === 'trade' ? ['supply', 'relic'] : ['loan', 'captive'] };
 
 /** A faction deal as rolled: its faction, and the relation event that dealt it (absent: the plain roll). */
 export interface DealPick { faction: FactionDef; event?: RelationEvent }
 /**
  * Point 402: a card or an offer first rolls whether it is a faction one. One draw: under the plain odds (dealOdds) a faction by weight;
  * else under each running relation event's P.factionDeals.relation.deals a week spread over the slots of its kind (`n`, this week's), one of
- * its sides past 10 (point 405: an event's own odds ignore favour); else none. `kinds`: the offer kinds the office deals (an event whose kind
- * it cannot deal adds nothing). No draw at all when nothing can be dealt, so a game with no faction past 10 plays as before.
+ * its sides past 10 (point 405: an event's own odds ignore favour); else none. `kinds`: the offer kinds the office can deal now (an event
+ * none of whose kinds it can deal adds nothing). No draw at all when nothing can be dealt, so a game with no faction past 10 plays as before.
  */
 export function rollDeal(s: GameState, slot: 'quest' | 'offer', n: number, kinds: readonly string[] = []): DealPick | null {
   const open = dealingFactions(s), base = dealOdds(s, slot), per = Math.min(1, P.factionDeals.relation.deals / Math.max(1, n));
   const evs = runningRelations(s).flatMap(e => {
     const at = relationSlot(e), sides = [e.a, e.b].filter(id => questsOpen(s, id));
-    return at.slot === slot && (!at.kind || kinds.includes(at.kind)) && sides.length ? [{ e, sides }] : [];
+    return at.slot === slot && (!at.kinds || at.kinds.some(k => kinds.includes(k))) && sides.length ? [{ e, sides }] : [];
   });
   if (base + per * evs.length <= 0) return null;
   const u = float(s.rng);

@@ -19,7 +19,7 @@ import {
   type WorkSkill, quartersPool, SLOT_TYPE,
 } from '../data';
 import type {
-  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, GoneCard, Lean, Merc, Relic, RosterCommand, RosterState, SkillXpWhy, Strength, Ticket, TicketKind, Trait, Want, Ware, WorkLine, WornEffect,
+  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, GoneCard, Lean, Merc, Relic, RosterCommand, RosterState, SkillXpWhy, Strength, Ticket, TicketKind, Trait, Want, WorkLine, WornEffect,
 } from '../types';
 import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
 import { modFits } from '../fight/abilities';
@@ -48,6 +48,7 @@ import { RARITY, lootTable, tierOdds } from '../loot/table';
 import { applyWardCommand, isLocked, wardChoices, wardOf } from './ward';
 import { rollOrientation } from '../relations';
 import { PENS, YARD, captivePrice, freePens, penCap as penCapOf, pensFull, pensOpen } from './captives';
+import { FACTION } from '../data/factions';
 import { CAPTIVE_MARKET, EXACT_NODE, KIN_NODE, SHARP_NODE, FORGE, NEED_OF, activeNodes, activeSlots, buildingEff, buildingWp, buildingOutput, evictUnit, dropLessons, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, slotName, stallGold } from '../base';
 
 export function newRoster(): RosterState {
@@ -320,7 +321,10 @@ export function climbStar(r: RngState, floor: number): number {
 export interface NewMercOpts {
   thrall?: boolean; captive?: boolean; leans?: readonly Lean[]; battle?: 0 | 1; ticket?: string | null; dropLevel?: number;
   id?: string; rng?: RngState; // D-0721 part 3: a ticket's recruit: its id and dice from the ticket (ticketUnit); else a new id and s.rng
+  favour?: Favours;            // D-1137: a faction reward's unit: its traits and background lean the faction's favoured ones
 }
+/** D-1137: a faction's favoured traits and backgrounds (data/factions.ts), each weighing P.factions.leanWeight in a unit's trait and background picks. */
+export interface Favours { traits: readonly string[]; backgrounds: readonly string[] }
 
 /**
  * D-0464 item 2: a unit's star, its best skill star: a readout for display and flavor only. No rule, price, odds, cap or board
@@ -334,6 +338,18 @@ function pickSome<T>(r: RngState, xs: readonly T[], n: number): T[] {
   while (out.length < n && pool.length) out.push(pool.splice(int(r, 0, pool.length - 1), 1)[0]!);
   return out;
 }
+/** pickSome with weights (no repeats): D-1137's leaned picks. */
+function weightedSome<T>(r: RngState, xs: readonly T[], n: number, w: (x: T) => number): T[] {
+  const pool = xs.slice(), out: T[] = [];
+  while (out.length < n && pool.length) { const x = weighted(r, pool, w); out.push(x); pool.splice(pool.indexOf(x), 1); }
+  return out;
+}
+/** D-1137: a pick that leans the favoured names x P.factions.leanWeight (a plain pick with no favours, so every other roll draws as before). */
+const leanTo = <T extends string>(r: RngState, xs: readonly T[], fav: readonly string[] | undefined): T =>
+  fav ? weighted(r, xs, x => (fav.includes(x) ? P.factions.leanWeight : 1)) : pick(r, xs);
+/** The same over a subset: groups holding a favoured name weigh P.factions.leanWeight. */
+const leanSome = <T extends readonly string[]>(r: RngState, xs: readonly T[], n: number, fav: readonly string[] | undefined): T[] =>
+  fav ? weightedSome(r, xs, n, g => (g.some(x => fav.includes(x)) ? P.factions.leanWeight : 1)) : pickSome(r, xs, n);
 
 /**
  * D-0298 step 5: deal up to n skills from the pool, plain random with the background's skills ×1.5 (mercs.md Open details),
@@ -473,20 +489,21 @@ export function bestSkill(m: Pick<Merc, 'skills'>): WorkSkill {
  * D-0298 Traits: race, gender, background, 0–2 body (one per axis), a mark at 40%, 1–3 personality (never both ends), a mood.
  * D-0466: `body` holds the body leans that applied: each on its axis, the count at least theirs, the rest rolled.
  */
-function rollTraits(r: RngState, race: Race, gender: string, background: string, body: readonly string[] = []): Trait[] {
+function rollTraits(r: RngState, race: Race, gender: string, background: string, body: readonly string[] = [], fav?: readonly string[]): Trait[] {
   const p = P.roster, traits: Trait[] = [{ kind: 'race', name: race }, { kind: 'gender', name: gender }, { kind: 'background', name: background }];
   for (const name of body) traits.push({ kind: 'body', name });
   const free = BODY_AXES.filter(a => !a.some(x => body.includes(x)));
-  for (const axis of pickSome(r, free, Math.max(0, weighted(r, [0, 1, 2], n => p.bodyCount[n]!) - body.length))) {
-    let name = pick(r, axis);
+  // D-1137: a faction reward's unit leans its favoured traits (fav): the axes, pairs and marks holding one, and that end of each
+  for (const axis of leanSome(r, free, Math.max(0, weighted(r, [0, 1, 2], n => p.bodyCount[n]!) - body.length), fav)) {
+    let name = leanTo(r, axis, fav);
     if (axis[0] === 'Handsome') { // Looks: four steps, Beautiful by gender (D-0298)
       const very = chance(r, p.veryLooksChance);
       name = name === 'Ugly' ? (very ? 'Very Ugly' : 'Ugly') : `${very ? 'Very ' : ''}${gender === 'woman' ? 'Beautiful' : 'Handsome'}`;
     }
     traits.push({ kind: 'body', name });
   }
-  if (chance(r, p.markChance)) traits.push({ kind: 'mark', name: pick(r, MARKS) });
-  for (const pair of pickSome(r, PERSONALITY_PAIRS, weighted(r, [1, 2, 3], n => p.personalityCount[n - 1]!))) traits.push({ kind: 'personality', name: pick(r, pair) });
+  if (chance(r, p.markChance)) traits.push({ kind: 'mark', name: leanTo(r, MARKS, fav) });
+  for (const pair of leanSome(r, PERSONALITY_PAIRS, weighted(r, [1, 2, 3], n => p.personalityCount[n - 1]!), fav)) traits.push({ kind: 'personality', name: leanTo(r, pair, fav) });
   if (chance(r, p.moodChance)) traits.push({ kind: 'mood', name: pick(r, MOODS) });
   return traits;
 }
@@ -615,7 +632,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const leans = rollLeans(r, opts.leans ?? []), hit = leans.filter(l => l.hit);                             // D-0466: the leans first
   const trait = (k: string): string | undefined => hit.find(l => l.group === 'Trait' && l.kind === k)?.name;
   const attrs = Object.fromEntries(ATTRS.map(a => [a, rollAttr(r)])) as Record<Attr, number>;
-  const race = (trait('race') as Race | undefined) ?? pickRace(r), gender = trait('gender') ?? pick(r, GENDERS), background = pick(r, Object.keys(BACKGROUNDS));
+  const race = (trait('race') as Race | undefined) ?? pickRace(r), gender = trait('gender') ?? pick(r, GENDERS), background = leanTo(r, Object.keys(BACKGROUNDS), opts.favour?.backgrounds); // D-1137
   const skew = BACKGROUNDS[background] ?? [];
   const lw = hit.filter(l => l.group === 'Skill' && isWorkSkill(l.name)).map(l => l.name as WorkSkill);
   const lb = hit.filter(l => l.group === 'Skill' && isBattleSkill(l.name)).map(l => l.name as BattleSkill).slice(0, 2); // D-0585: 0, 1 or 2 combat skills
@@ -643,7 +660,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   picked.forEach((b, i) => { skills[b] = { star: pStars[i]!, level: 1, xp: 0 }; });
   const body = hit.filter(l => l.group === 'Trait' && l.kind === 'body').map(l => l.name);
   // the draws keep their order: abilities, then traits, then the room's wants
-  const combat = rollCombat(r, skills, battle, background, race), battleStates = combat.battle, traits = rollTraits(r, race, gender, background, body), wants = rollWants(r, race);
+  const combat = rollCombat(r, skills, battle, background, race), battleStates = combat.battle, traits = rollTraits(r, race, gender, background, body, opts.favour?.traits), wants = rollWants(r, race);
   // D-0427: its room's (a thrall's cell's) slot Type, dealt last so the earlier draws keep their order (D-1022: no equipped slot)
   const roomAsk = dealAsk(r, held ? 'cell' : 'room');
 
@@ -974,79 +991,13 @@ export function rowMeanStar(steps: number, rows: number[][] = P.quest.innRows): 
   return w > 0 ? row.reduce((a, x, i) => a + (1 + 0.5 * i) * x, 0) / w : 1;
 }
 
-/** D-1122 (D-1103 point 356): the Market has no Trader: with the Market built (or a Travelling Merchant's stall) every ware sells. */
-export const stallOpen = (s: GameState): boolean => !!s.base.buildings.Market;
-
-/** D-1122 (D-1103 point 356: no Effectiveness; "its upgrades raise the tiers of the items it offers"): the table and steps a Market
- *  Unknown's star is read from, by the Market's tier: tier 1 the old stall row (P.quest.marketNoTrader), each tier step above it a row
+/** D-1122 (D-1103 point 356: no Effectiveness; "its upgrades raise the tiers of the items it offers"): the table and steps the Forge's
+ *  opening Materials' star is read from (D-0797; D-1138: the stall sells goods only, no Unknowns), by the Market's tier: tier 1 the old stall row (P.quest.marketNoTrader), each tier step above it a row
  *  of the Inn's table (D-0770's Trader rows, now read at the tier: tier 2 the first). Was the Trader's work (D-0770). */
 export function marketTable(s: GameState): { steps: number; rows: number[][] } {
   const mt = s.base.buildings.Market?.tier ?? 1;
   return mt >= 2 ? { steps: mt - 2, rows: P.quest.innRows } : { steps: 0, rows: [P.quest.marketNoTrader] };
 }
-
-/**
- * The week's stall (D-0300, D-0305, D-0320, D-0795; balance.md "Market"; D-1122, D-1103 point 356: no Trader, no toggles, no
- * Effectiveness, no premium Unknowns): P.start.marketWares goods bundles (goods of tier <= the Market's tier + 1, most of them goods the base
- * uses or builds with) and the standing goods (the tier-1 goods, the build materials and the built need buildings' goods up to its tier,
- * in the tier's bundle). By chance one of the week's wares is instead a plain Unknown of any kind at the roster's median level:
- * P.roster.marketTicket.none at tier 1, .trader by tier from tier 2 (D-0811's staffed odds, now the tier's). A good's price is its
- * tier's P.quest.goodsMarkup x value (D-1025), an Unknown's P.quest.marketMarkup x value, so a bought Unknown always costs more than
- * it sells for (D-0300). Every ware sells to whoever looks (`needsTrader` false, `premium` false, `small` null).
- */
-export function restockMarket(s: GameState): Ware[] {
-  const r = s.rng, q = P.quest, ro = P.roster, levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b);
-  const level = levels.length ? levels[Math.floor(levels.length / 2)]! : 1;
-  const mt = s.base.buildings.Market?.tier ?? 1;
-  const goods = Object.values(GOODS).filter(g => g.tier <= mt + 1); // D-1122 (point 356): the Market's own tier steps raise the goods' tiers, one tier ahead of it (was the base's top tier + 1)
-  // E-0039 round 2: the base's own goods fill most goods wares, so gold can buy the bulk it builds with (D-0308: the Market replaces day labor)
-  const own = ownGoods(s), mine = goods.filter(g => own.has(g.name));
-  const ware = (w: Pick<Ware, 'kind' | 'ticket' | 'good' | 'qty' | 'price'> & Partial<Ware>): Ware => ({ id: newId(s, 'w'), sold: false, needsTrader: false, premium: false, small: null, ...w });
-  const ticketWare = (t: Ticket, markup = q.marketMarkup): Ware => ware({ kind: 'ticket', ticket: t, good: null, qty: 1, price: Math.round(markup * ticketValue(t)) });
-  // D-0426: food costs P.calendar.winterFoodMult times as much in a halt week (winter), the week the stall is stocked; D-0800: on goodValue, the one value
-  const goodsPrice = (g: string, qty: number): number => Math.round(qty * stallGold(g) * marketMult(s, g)); // D-1025: the tier's markup
-  const out: Ware[] = [];
-  // quests.md Open details "Market stock" (Claude's reading, E-0039 r4, ruling e): the stall always stocks the tier-1 goods,
-  // wood first, and the build materials up to its own tier, each a bundle that deepens with its tier, so gold always has a use
-  const qty = ro.marketStandingQty[Math.min(ro.marketStandingQty.length, mt) - 1]!;
-  // E-0039 r5: from Market T2, also the goods of the built need buildings' items up to its tier, so gold buys Morale without a
-  // production chain (playtest 4: gold piled from week 20 while tier-2 items waited on a Farm or a Workshop)
-  const needGoods = Object.keys(s.base.buildings).filter(b => NEED_OF[b]).flatMap(b => needItems(NEED_OF[b]!)).filter(i => i.tier >= 2 && i.tier <= mt && mt >= ro.marketNeedFrom).flatMap(i => i.goods).filter(g => (GOODS[g]?.tier ?? 9) <= mt);
-  // E-0371 (the Quest Rework artifact section 4: "The Market sells goods, so gold can still pack a quest"): the goods of the battle items the
-  // Arsenal has unlocked stand on the stall too, so a company that does not make them can buy a quest's pack at the markup
-  const ars = s.base.buildings[P.items.building], arsAct = ars ? activeNodes(s, ars) : {};
-  const itemGoods = BATTLE_ITEMS.filter(d => (arsAct[`special:${d.unlock}`] ?? 0) > 0).flatMap(d => d.goods);
-  const standing = [...new Set(['wood', ...Object.values(GOODS).filter(g => g.tier === 1).map(g => g.name), ...Object.entries(LEDGER.buildMaterials).filter(([, t]) => t <= mt).map(([g]) => g), ...needGoods])];
-  for (const g of standing) out.push(ware({ kind: 'goods', ticket: null, good: g, qty, price: goodsPrice(g, qty) }));
-  // E-0371: an unlocked item's good not already standing: a pack's small bundle (P.roster.marketItemQty)
-  for (const g of [...new Set(itemGoods)].filter(x => !standing.includes(x))) { standing.push(g); out.push(ware({ kind: 'goods', ticket: null, good: g, qty: ro.marketItemQty, price: goodsPrice(g, ro.marketItemQty) })); }
-  // D-0795: at most one plain Unknown a week, by chance; it takes the last of the week's wares' places
-  const ticketAt = chance(r, marketTicketChance(mt)) ? P.start.marketWares - 1 : -1;
-  // E-0353 (D-0802): the week's wares are distinct goods, none already on the stall (the standing goods included); a repeat only
-  // when fewer goods are eligible than wares (a tier-3 stall had sold "Water x5" three times)
-  const onStall = new Set<string>(standing), fresh = (xs: typeof goods): typeof goods => xs.filter(g => !onStall.has(g.name));
-  for (let i = 0; i < P.start.marketWares; i++) {
-    if (i === ticketAt) {
-      const kind = drawKind(s); // D-0427: no relic kind; a Material only once the forge is open
-      const t = marketTable(s);
-      out.push(ticketWare(newTicket(s, kind, rowStar(s, t.steps, t.rows), level, 'market')));
-    } else if (goods.length) {
-      const pool = mine.length && chance(r, ro.marketOwnGoods) ? (fresh(mine).length ? fresh(mine) : fresh(goods)) : fresh(goods);
-      const g = pick(r, pool.length ? pool : goods);
-      onStall.add(g.name);
-      out.push(ware({ kind: 'goods', ticket: null, good: g.name, qty: ro.marketGoodsQty, price: goodsPrice(g.name, ro.marketGoodsQty) }));
-    }
-  }
-  return out;
-}
-/** D-0795, D-0811, D-1122: the chance the week's plain Unknown turns up, by the Market's tier (P.roster.marketTicket: `none` at tier 1, `trader` for tiers 2 / 3 / 4). */
-export const marketTicketChance = (tier: number): number => { const o = P.roster.marketTicket; return tier < 2 ? o.none : o.trader[Math.min(o.trader.length - 1, tier - 2)]!; };
-/** D-0795, D-0811: the stall's line on how often an Unknown turns up, for both UIs (the numbers are P.roster.marketTicket's; with a state, this Market tier's chance). */
-export const marketTicketText = (s?: GameState): string => {
-  const o = P.roster.marketTicket, pc = (x: number): string => `${Math.round(x * 100)}%`, tier = s?.base.buildings.Market?.tier;
-  const byTier = [o.none, ...o.trader].map((x, k) => `${pc(x)} at tier ${k + 1}`).join(', ');
-  return `An Unknown turns up on the stall some weeks: ${byTier}${tier != null ? ` (this Market, tier ${tier}: ${pc(marketTicketChance(tier))})` : ''}; each tier step also raises its star and the tier of the goods sold. Anyone can buy one that shows.`;
-};
 
 /**
  * D-0797, D-0802: the Forge is built: P.roster.forgeMaterial Material Unknowns join the Unknowns, each dealt
@@ -1072,31 +1023,6 @@ export function openForge(s: GameState, ev: GameEvent[]): void {
   ev.push(forgeNotice(s, got));
 }
 
-/**
- * What a ware sells for now (D-0300; D-1122: every ware sells, no Trader), for both UIs and the buy: `why` names what stops the buy
- * (null: it can be bought). Loop.md checklist 16: gold >= 0 and >= the price.
- */
-export function wareOffer(s: GameState, w: Ware): { qty: number; price: number; why: string | null } {
-  // a ware marked needsTrader (no stall deals one now) waits on the Market being built
-  const why = w.sold ? 'sold' : w.needsTrader && !stallOpen(s) ? 'needs the Market' : s.gold < 0 ? 'in debt' : s.gold < w.price ? 'not enough gold' : null;
-  return { qty: w.qty, price: w.price, why };
-}
-/** Buy one ware (D-0300, D-0329). An Unknown joins the Unknowns; goods the stock. */
-export const canBuyWare = (s: GameState, w: Ware): boolean => wareOffer(s, w).why === null;
-export function buyWare(s: GameState, wareId: string, ev: GameEvent[]): boolean {
-  const w = s.quest.market.find(x => x.id === wareId);
-  if (!w) return false;
-  const o = wareOffer(s, w);
-  if (o.why) return false;
-  s.gold -= o.price;
-  w.sold = true;
-  if (w.ticket) { s.roster.tickets.push(w.ticket); tally(s, 'unknown'); prepareUnit(s, w.ticket); } // D-0721: rolled on the buy
-  if (w.good) s.stock[w.good] = (s.stock[w.good] ?? 0) + o.qty;
-  tally(s, 'buy');
-  ev.push({ t: 'market', text: `Bought ${w.ticket ? ticketShown(w.ticket) : `${o.qty} ${w.good}`} for ${o.price} gold (gold ${s.gold}).` });
-  return true;
-}
-
 // ------------------------------------------------------------ the reveal (D-0304: instant, one picker)
 
 /**
@@ -1106,7 +1032,8 @@ export function buyWare(s: GameState, wareId: string, ev: GameEvent[]): boolean 
  */
 export function ticketUnit(s: GameState, t: Ticket): Merc {
   // the designer (2026-11-20): a recruit joins at Lv 1 (its skills at their starting level), whatever the ticket's level
-  return newMerc(s, { captive: t.kind === 'captive', leans: t.leans ?? [], ticket: t.text, dropLevel: t.kind === 'recruit' ? 1 : t.level, id: `${t.kind === 'captive' ? 'c' : 'm'}${idNum(t.id) || t.id}`, rng: seedRng(hash(`${s.seed}:${t.id}:unit`)) });
+  const f = t.faction ? FACTION[t.faction] : undefined; // D-1137: a faction reward's unit leans the faction's favoured traits and backgrounds
+  return newMerc(s, { captive: t.kind === 'captive', leans: t.leans ?? [], ticket: t.text, dropLevel: t.kind === 'recruit' ? 1 : t.level, id: `${t.kind === 'captive' ? 'c' : 'm'}${idNum(t.id) || t.id}`, rng: seedRng(hash(`${s.seed}:${t.id}:unit`)), ...(f ? { favour: { traits: f.traits, backgrounds: f.backgrounds } } : {}) });
 }
 
 /**

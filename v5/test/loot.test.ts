@@ -160,7 +160,7 @@ describe('a request pays half gold, half loot (D-1097 point 14)', () => {
     for (let w = 0; w < 30; w++) {
       dealBoard(s, []);
       for (const o of s.contracts.offers) {
-        if (o.kind === 'loan') { expect(o.pay).toBeUndefined(); continue; }
+        if (o.kind !== 'supply') { expect(o.pay).toBeUndefined(); continue; } // D-1137: captive and relic offers are faction-only (none here)
         if (!o.pay) continue;
         seen++;
         const total = o.pay.gold + o.pay.drops.reduce((a, d) => a + d.value, 0);

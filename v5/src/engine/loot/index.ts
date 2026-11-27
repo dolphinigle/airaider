@@ -40,6 +40,7 @@ export interface LootOpts {
   rows?: readonly LootRow[];
   goods?: readonly string[];
   race?: string;
+  faction?: string;        // D-1137: the faction whose table this is: its unit tickets carry it (their units lean its traits and backgrounds)
   favour?: string;         // D-1124 (D-1103 point 399): a faction quest's or request's favour key: its Favour row converts the budget left at favour's value
 }
 /** A pull: the things and the gold the rest was paid in. */
@@ -107,6 +108,7 @@ function make(s: GameState, row: LootRow, o: LootOption, tier: number, left: num
       const race: Lean[] = opts.race ? [{ group: 'Trait', kind: 'race', name: opts.race, strength: 'guaranteed' }] : []; // D-1122: a faction's tickets are of its race
       const t = newTicket(s, o.thing, o.star, opts.level, opts.from, [...(o.star >= 1.5 ? [promiseLean(r, o.star)] : []), ...race], false), v = unitTicketValue(o.star);
       if (race.length) { t.star = o.star; t.text = ticketLine(s, t); } // the race lean is the faction's promise, not a star of its own
+      if (opts.faction) t.faction = opts.faction; // D-1137
       return { drop: { kind: 'ticket', ticket: t, value: Math.round(v * price), tier }, took: v * price, ends: false };
     }
     case 'favour': {

@@ -5,7 +5,7 @@
 import type { RngState } from '../rng';
 import type { BaseCommand, BaseEvent, BaseState, RungPaid, Stock } from './base';
 import type { Merc, RosterCommand, RosterEvent, RosterState, Ticket } from './roster';
-import type { Lootbox, Quest, QuestCommand, QuestEvent, QuestState, Ware } from './quest';
+import type { Lootbox, Quest, QuestCommand, QuestEvent, QuestState } from './quest';
 import type { FightEvent } from './fight';
 import type { AiState, TextCommand } from './text';
 import type { EventsState, PostedEvent } from './events';
@@ -82,7 +82,6 @@ export interface PrepWeek {
   events: EventsState;     // drawEvents' result (its log empty: `posted` holds the events the start posted)
   posted?: PostedEvent[];  // D-1126: the events the start posted (the paper's), added to the real state's log on adopting
   board: Quest[];          // the three quests (their AI calls are asked at the click)
-  market: Ware[];
   contracts: ContractsState;
   broker?: BrokerState;
   tickets: Ticket[];       // the Unknowns the start gave (the Inn's, an event's), in order

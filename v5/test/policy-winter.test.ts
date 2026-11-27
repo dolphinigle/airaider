@@ -5,9 +5,8 @@
 // water yield) is bought early and the Food and Drink rations are bought at the Market when short, so few mercs leave over Drink.
 import { describe, expect, it } from 'vitest';
 import { P, awayIds, choices, isHalt, newGame, step } from '../src/engine';
-import { autoPick } from '../src/cli/policy';
-import { makeBuilding } from '../src/engine/base';
-import type { Ware } from '../src/engine/types';
+import { autoPick, stallLot } from '../src/cli/policy';
+import { STALL_NODE, makeBuilding, stallCost } from '../src/engine/base';
 
 describe('D-0426: the auto-player survives the first winter', () => {
   for (const seeds of [[1, 2, 3], [4, 5, 6]]) {
@@ -100,17 +99,17 @@ describe('W1 review: a maker held back by the leave makers\' gold does not hold 
     it(`seed ${seed}: with the Hunter's Lodge researched and the leave makers' gold not spare, the herbs are bought and the Lodge waits`, () => {
       let s = newGame({ seed });
       s.screen = { name: 'base' }; s.base.research.push("Hunter's Lodge"); s.stock.wood = 10; s.stock.herbs = 0; s.gold = 2 * P.base.cost.build![0]![1] + 2; // the Farm's and the water yield's gold and the herbs' (E-0376: priced from the table)
-      const w: Ware = { id: 'm901', kind: 'goods', ticket: null, good: 'herbs', qty: 3, price: 2, sold: false, needsTrader: false, premium: false, small: null };
-      s.quest.market = [w];
+      s.base.buildings.Market = makeBuilding('Market', 30); // D-1138: herbs (T1 Food and Drink) come with the Market; was a herbs ware at 2 gold
+      s.gold += stallCost(s, 'herbs', stallLot(s)) - 2; // the herbs lot's real price in place of the old ware's 2
       const bought: string[] = [];
       for (let i = 0; i < 120; i++) {
         const c = autoPick(s, choices(s));
         if (!c || c.cmd.t === 'endWeek') break;
-        if (c.cmd.t === 'buyWare') bought.push(c.cmd.ware);
+        if (c.cmd.t === 'buyGoods') bought.push(c.cmd.good);
         if (c.cmd.t === 'build') bought.push(c.cmd.building);
         s = step(s, c.cmd).state;
       }
-      expect(bought).toContain('m901');
+      expect(bought).toContain('herbs');
       expect(bought).not.toContain("Hunter's Lodge");
     });
   }
@@ -135,12 +134,13 @@ describe('D-0458 review, D-0546: the Hygiene and Clothing rations are bought, bu
     let s = newGame({ seed: 1 });
     s.screen = { name: 'base' }; s.gold = 40; s.stock.linen = 0; // gold for the ration's two reserves, short of a pile (spare gold buys goods anyway)
     if (laundry) s.base.buildings.Laundry = makeBuilding('Laundry', 9);
-    const w: Ware = { id: 'm900', kind: 'goods', ticket: null, good: 'linen', qty: 5, price: 1, sold: false, needsTrader: false, premium: false, small: null };
-    s.quest.market = [w];
+    s.base.buildings.Market = makeBuilding('Market', 30); // D-1138: linen is T1 Cloth and Remedies: its upgrade is bought (was a linen ware)
+    s.base.buildings.Market.nodes[STALL_NODE('Cloth and Remedies', 1)] = 1;
+    s.gold += stallCost(s, 'linen', stallLot(s)) - 1; // the linen lot's real price in place of the old ware's 1
     for (let i = 0; i < 120; i++) {
       const c = autoPick(s, choices(s));
       if (!c || c.cmd.t === 'endWeek') return false;
-      if (c.cmd.t === 'buyWare' && c.cmd.ware === 'm900') return true;
+      if (c.cmd.t === 'buyGoods' && c.cmd.good === 'linen') return true;
       s = step(s, c.cmd).state;
     }
     return false;

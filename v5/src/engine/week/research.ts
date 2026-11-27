@@ -25,7 +25,9 @@ import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, pres
 import { OFFICE, officeText } from '../contracts/index';
 import { lessonFor } from '../base/training';
 import { awayNow, trainerOutput, trainersOf } from '../base/training';
-import { INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, marketTable, meanTicketStar, rowMeanStar, ticketIr, timesText } from '../roster/index';
+import { INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, meanTicketStar, ticketIr, timesText } from '../roster/index';
+import { stallFamilies } from '../base/stall';
+import { MARKET, STALL_FAMILIES, STALL_NODE, familyGoods } from '../base/tree';
 import { choices, step } from '../index';
 
 const EPS = 1e-9;
@@ -77,7 +79,7 @@ export interface KeyInfo { kind: KeyKind; label: string; icon: string; unit: str
 const SERVICE_KEY: Record<string, Omit<KeyInfo, 'kind'>> = {
   'War Room': { label: 'quest pay', icon: '🪙', unit: '% more' }, // D-1019: its Effectiveness raises the reward budget
   Inn: { label: 'recruit ★', icon: '⭐', unit: 'on average' },
-  Market: { label: 'Unknowns ★', icon: '⭐', unit: 'on average' },
+  Market: { label: 'goods', icon: '🛒', unit: 'kinds on the stall' }, // D-1138: the stall sells goods only
   'Training Ground': { label: 'XP', icon: '✦', unit: 'a student a week' },
   'Training Pit': { label: 'XP', icon: '✦', unit: 'a captive a week' },
   'Contracts Office': { label: 'Broker gold', icon: '🪙', unit: 'a week' }, // D-1019, D-1035: the Broker's work, paid as gold
@@ -101,7 +103,7 @@ function serviceValue(s: GameState, name: string): number {
     case 'War Room': return Math.round(buildingEff(p, 'War Room') * 100);
     case 'Inn': return r1(meanTicketStar('recruit', ticketIr(p, 'Inn'))); // D-1099 point 5: the ticket's mean star at its Effectiveness
     case 'Captive Market': return r1(meanTicketStar('captive', ticketIr(p, 'Captive Market')));
-    case 'Market': { const t = marketTable(p); return r1(rowMeanStar(t.steps, t.rows)); } // D-0770
+    case 'Market': return stallFamilies(p).filter(f => f.open).reduce((a, f) => a + f.goods.length, 0); // D-1138: the goods kinds the stall sells
     case 'Training Ground': {
       const away = new Set(awayNow(s)), ts = trainersOf(s).filter(m => !away.has(m.id));
       return ts.length ? r1(ts.reduce((a, m) => a + P.training.xpPerWp * trainerOutput(s, m, lessonFor(s, m.id, true)?.skill ?? 'Leadership'), 0) / ts.length) : 0;
@@ -394,6 +396,9 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       if (n.id === TOGGLE_LIFT(n.tier)) return { effect: e('eff', 'building', rs[0]!.amount, '%', 'stock'), line: `each switched-on good's bar on the ${name}'s card goes up to step ${n.tier}: ${raisesText(rs)} each, its goods then worth ${toggleCostText(n.tier)}` };
       // D-1122 (D-1103 point 368): the T5 upgrade, behind its blueprint
       if (n.id === T5_NODE) return { effect: e('eff', 'building', Math.round(P.factions.t5Mod * 100), '%'), line: `${raisesText(rs)}, for good · needs its blueprint (a faction's gift at favour 1000)` };
+      // D-1138: a stall upgrade opens a family's goods of its tier on the stall, in any amount
+      const fam = name === MARKET ? STALL_FAMILIES.find(f => n.id === STALL_NODE(f.name, n.tier)) : undefined;
+      if (fam) return { effect: e('special', 'building', 0, ''), line: `the stall sells ${familyGoods(fam.name, n.tier).join(', ')}, in any amount (${fam.name}, tier ${n.tier})` };
       if (n.kind === 'special') return { effect: e('special', 'building', 0, ''), line: nm.specials?.[n.label] ?? cap(n.label) };
       // D-1024: a toggle shows twice its net and says what its goods are worth (its own tier's step; the supplies upgrades raise it)
       return { effect: e('eff', 'building', rs[0]!.amount, '%', 'stock'), line: `uses ${list(n.consumes ?? [])} worth ${toggleCostText(n.tier)}: ${raisesText(rs)}` };

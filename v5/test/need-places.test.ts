@@ -7,7 +7,8 @@ import type { GameEvent, GameState } from '../src/engine/types';
 import { JOBS, type SkillName } from '../src/engine/data';
 import { BEDS_NODE, PLACE_NODE, applyBaseCommand, makeBuilding, needServing, nodeCost, placeName, treeOf } from '../src/engine/base';
 import { buildingWp } from '../src/engine/base/wp';
-import { canBuyWare, marketTable, restockMarket, starRow, stallOpen } from '../src/engine/roster';
+import { marketTable, starRow } from '../src/engine/roster';
+import { stallSelling } from '../src/engine/base';
 
 const NEEDS = ['Mess Hall', 'Tavern', 'Bathhouse', 'Laundry', 'Infirmary', 'Common Room'];
 /** a game with `name` standing at `tier` (its tier steps bought; with `place`, its place upgrade too, the place as the engine stores it), its screen open */
@@ -113,25 +114,13 @@ describe('D-0770, D-1122: the Market\'s rarity follows the Inn\'s table, by its 
 });
 
 describe('D-1122: the Market has no Trader place (D-1103 point 356; was D-0780)', () => {
-  it('no Job, no toggles; every ware sells; its card says its tier sets its goods and Unknowns', () => {
+  it('no Job, no toggles; the stall sells; its card says it sells goods only, any amount (D-1138)', () => {
     const s = newGame({ seed: 12 });
     s.base.buildings.Market = makeBuilding('Market', 22);
     expect(s.base.buildings.Market.jobs).toEqual([]);
     expect(P.base.placeTier.Market).toBeUndefined();
-    expect(stallOpen(s)).toBe(true);
-    expect(workDoes(s, 'Market')!.join('\n')).toContain('No Trader: every ware sells to whoever looks');
+    expect(stallSelling(s)).toBe(true);
+    expect(workDoes(s, 'Market')!.join('\n')).toContain('Goods only, in any amount');
   });
 });
-
-describe('D-0795: the Market rarely sells an Unknown, and anyone can buy one', () => {
-  it('at a tier-1 Market an Unknown turns up now and then, never a premium, and sells to anyone', () => {
-    const s = newGame({ seed: 12 });
-    s.base.buildings.Market = makeBuilding('Market', 22);
-    let ws = restockMarket(s);
-    for (let i = 0; i < 200 && !ws.some(w => w.ticket); i++) ws = restockMarket(s);
-    expect(ws.filter(w => w.ticket).length).toBe(1);
-    expect(ws.some(w => w.premium)).toBe(false);
-    s.gold = 1e6;
-    expect(ws.filter(w => w.ticket).every(w => canBuyWare(s, w))).toBe(true);
-  });
-});
+// D-1138: the stall sells goods only, so D-0795's test of a rare Unknown on it is gone

@@ -94,7 +94,7 @@ export function factionLoot(s: GameState, id: string, budget: number, o: { diffi
   const f = FACTION[id]!;
   return loot(s, budget, {
     odds: difficultyOdds(o.difficulty), gold: factionGoldChance(f, o.difficulty), level: o.level, from: o.from ?? 'faction', rows: [...factionLootRows(f), ...(o.deal ? [FAVOUR_ROW] : [])],
-    goods: Object.values(f.goods).flat(), race: f.race, ...(o.deal ? { favour: favourKey(f) } : {}), ...(o.lean?.length ? { lean: o.lean, leanMult: o.leanMult } : {}),
+    goods: Object.values(f.goods).flat(), race: f.race, faction: f.id, ...(o.deal ? { favour: favourKey(f) } : {}), ...(o.lean?.length ? { lean: o.lean, leanMult: o.leanMult } : {}),
   });
 }
 
@@ -226,6 +226,7 @@ export function deliverReward(s: GameState, f: FactionDef, r: LaneReward, ev: Ga
     const raceLean: Lean = { group: 'Trait', kind: 'race', name: f.race, strength: 'guaranteed' };
     const t = newTicket(s, kind, star, row.level, 'faction', [promiseLean(s.rng, star), raceLean], false);
     t.star = star; t.text = ticketLine(s, t); // the race is the faction's promise, not a star of its own
+    t.faction = f.id; // D-1137: its unit leans the faction's favoured traits and backgrounds
     s.roster.tickets.push(t);
     prepareUnit(s, t);
     tally(s, 'unknown');

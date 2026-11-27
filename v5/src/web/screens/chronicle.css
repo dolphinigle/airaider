@@ -5,3 +5,5 @@
 .chr-when { flex: none; width: 5.5em; opacity: 0.75; font-variant-numeric: tabular-nums; }
 .chr-text { flex: 1; }
 .chr-mem { margin-top: 10px; }
+.chr-rel { flex-wrap: wrap; row-gap: 2px; } /* a relation: the blurb on its own line, the chips and the last interaction under it (a narrow card column squeezed the blurb to a word a line) */
+.chr-rel > .chr-text { flex-basis: 100%; }

@@ -36,7 +36,7 @@ export function keepPrep(s: GameState, c: GameState, mark: PrepMark, ev: GameEve
   const hidden = Object.fromEntries(Object.entries(c.roster.hidden ?? {}).filter(([id]) => !mark.hidden.has(id)));
   const prep: PrepWeek = {
     // D-1126: the events state without its log, and apart the events its start posted (the real week posts its own resolution's)
-    week: c.week, key: mark.key, nextId: c.nextId, events: noLog(c.events), posted: (c.events?.log ?? []).filter(e => e.start && e.paper === c.week), board: c.quest.board, market: c.quest.market, contracts: c.contracts, ...(c.broker ? { broker: c.broker } : {}),
+    week: c.week, key: mark.key, nextId: c.nextId, events: noLog(c.events), posted: (c.events?.log ?? []).filter(e => e.start && e.paper === c.week), board: c.quest.board, contracts: c.contracts, ...(c.broker ? { broker: c.broker } : {}),
     tickets: c.roster.tickets.filter(t => !mark.tickets.has(t.id)), hidden, stock, tally: { ...c.tally }, ev,
   };
   s.prep = prep;
@@ -58,7 +58,6 @@ export function adoptPrep(s: GameState, p: PrepWeek, ev: GameEvent[]): void {
   s.quest.run = null;
   s.quest.plan = { quest: null, squad: [] };
   s.quest.board = p.board;
-  s.quest.market = p.market;
   s.contracts = p.contracts;
   if (p.broker) s.broker = p.broker;
   s.roster.tickets.push(...p.tickets);

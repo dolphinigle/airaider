@@ -1,14 +1,13 @@
-// Market (D-0300, D-0304, D-0320; D-1122: no Trader, no premium; ui-language.md): a shop. The head row: the Unknowns fan with Pull all
-// (rvall, or the one rv). The stall: one shelf of ware NodeCards (a good's icon and ×qty, or an Unknown's card back), each with its price
-// button (w<n>, wareOffer's price; greyed with the engine's reason in its tip); the line on how often an Unknown turns up (in the work
-// box above the stall); ↻ the weekly restock. The bag: Tabs of what sells now (relics, thralls and captives, Materials, Unknowns),
+// Market (D-0300, D-0304, D-0320; D-1122: no Trader, no premium; D-1138: goods only, any amount; ui-language.md): a shop. The head row:
+// the Unknowns fan with Pull all (rvall, or the one rv). The stall: one shelf a goods family's tier (base/stall.ts stallFamilies): an open
+// one's goods as NodeCards (icon, unit price, an amount box and the Buy button: the buyGoods command, greyed with buyWhy's reason), a
+// locked one dimmed with the upgrade that opens it. The bag: Tabs of what sells now (relics, thralls and captives, Materials, Unknowns),
 // each a tile with its price button (sell<n>); a placed relic shows 📌 and asks to confirm in a Popover. No Market built: a locked
 // shop sign, and the bag still sells. Goods never sell. In winter a ❄ Chip in the head says food costs more (the CLI's winter line).
 
 import { useRef, useState, type ReactNode } from 'react';
-import type { Choice, GameState, Merc, Ticket, Ware } from '../../engine/types';
-import { P, TYPE_GLYPH, choices, isHalt, marketClosed, marketMult, projectDims, slotName, ticketNo, unitStar, unplacePreview, starColor } from '../../engine/index';
-import { wareOffer } from '../../engine/roster';
+import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
+import { P, TYPE_GLYPH, buyWhy, choices, isHalt, marketClosed, marketMult, projectDims, slotName, stallCost, stallFamilies, stallUnit, ticketNo, unitStar, unplacePreview, starColor } from '../../engine/index';
 import { KIND_ICON, buildingImg, cap, findChoice, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TypeIcon } from '../TypeIcon';
@@ -56,30 +55,40 @@ function Fan({ s, cs, send, act }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'
 
 // ------------------------------------------------------------ the stall
 
-function WareCard({ s, w, c, send }: { s: GameState; w: Ware; c: Choice | undefined; send: Send }) {
-  const o = wareOffer(s, w), t = w.ticket;
-  const state: NodeState = w.sold ? 'owned' : c ? 'ready' : 'short';
-  const winter = w.good ? marketMult(s, w.good) : 1;
-  const lines: TipLines = t ? ticketTip(t) : [
-    `${cap(w.good ?? '')} ×${num(o.qty)}`, winter > 1 ? `winter price ×${num(winter)}` : null,
-  ];
+/** D-1138: one good on the stall: its icon, name, unit price and stock, an amount box and the Buy button (the buyGoods command, any amount). */
+function GoodCard({ s, good, send }: { s: GameState; good: string; send: Send }) {
+  const [n, setN] = useState(5);
+  const qty = Math.max(1, Math.floor(n) || 1), why = buyWhy(s, good, qty), cost = stallCost(s, good, qty), winter = marketMult(s, good);
+  const c: Choice | undefined = why ? undefined : { id: 'buyGoods', label: `Buy ${qty} ${good} for ${cost} gold`, cmd: { t: 'buyGoods', good, qty } };
   return (
-    <span className="mk-ware">
-      <NodeCard size="sm" state={state} testid={`ware-${w.kind}`} tip={lines}
-        icon={t ? <TicketBack t={t} /> : <GoodIcon good={w.good ?? ''} />}
-        title={t ? <><span className="mk-wname" data-testid="ware-name">{cap(t.kind)} Unknown</span><LeanChips leans={t.leans} material={t.kind === 'material'} /></> : <><span className="mk-wname" data-testid="ware-name">{cap(w.good ?? '')}</span><span className="mk-qty">×{num(o.qty)}</span></>}
-        effect={w.sold ? undefined : <ChoiceBtn c={c} send={send} kind={`small${c ? ' go' : ''}`} why={o.why ?? 'Not now'}>🪙{o.price}</ChoiceBtn>} />
+    <span className="mk-ware" data-testid="stall-good" data-good={good}>
+      <NodeCard size="sm" state={c ? 'ready' : 'short'} testid="ware-goods"
+        tip={[cap(good), `${num(Math.round(stallUnit(s, good) * 100) / 100)} gold a unit`, `in stock: ${num(Math.round((s.stock[good] ?? 0) * 10) / 10)}`, winter > 1 ? `winter price x${num(winter)}` : null]}
+        icon={<GoodIcon good={good} />}
+        title={<><span className="mk-wname" data-testid="ware-name">{cap(good)}</span><span className="mk-qty">🪙{num(Math.round(stallUnit(s, good) * 100) / 100)}</span></>}
+        effect={<span className="mk-buy">
+          <input type="number" min={1} step={1} value={n} aria-label={`How many ${good}`} data-testid="stall-qty" className="mk-n" onChange={e => setN(Number(e.currentTarget.value))} />
+          <ChoiceBtn c={c} send={send} kind={`small${c ? ' go' : ''}`} why={why ?? 'Not now'}>🪙{cost}</ChoiceBtn>
+        </span>} />
     </span>
   );
 }
 
-// D-1122 (D-1103 point 356): no Trader: every ware sells, one shelf
-function Stall({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
-  const ws = s.quest.market;
-  const card = (w: Ware) => <WareCard key={w.id} s={s} w={w} c={findChoice(cs, 'buyWare', x => x.ware === w.id)} send={send} />;
+/** D-1138 (FT-049): the stall, one shelf a family tier: the open ones' goods to buy in any amount, the locked ones dimmed with the upgrade that opens them. */
+function Stall({ s, send }: { s: GameState; send: Send }) {
+  const all = stallFamilies(s), fams = [...all.filter(f => f.open), ...all.filter(f => !f.open)], closed = marketClosed(s); // the open shelves first
   return (
     <Panel testid="market-stall">
-      {ws.length ? <div className="mk-shelf">{ws.map(card)}</div> : <p className="st-empty">🛒 Empty until the week turns</p>}
+      {fams.map(f => (
+        <div key={`${f.family}${f.tier}`} className={`mk-fam${f.open ? '' : ' locked'}`} data-testid="stall-family" data-open={f.open ? 'yes' : 'no'}>
+          <h3 className="uh" {...tip([`${f.family}, tier ${f.tier}`, f.open ? 'on the stall: buy any amount' : `opens with the upgrade ${f.label} (Research, the Market's tree)`])}>
+            {f.icon} {f.family} T{f.tier}{!f.open && <> <Badge kind="lock" tip={['Locked', `${f.label} on the Market's research tree`]} /> <small>{f.label}</small></>}
+          </h3>
+          {f.open && !closed
+            ? <div className="mk-shelf">{f.goods.map(g => <GoodCard key={g} s={s} good={g} send={send} />)}</div>
+            : <div className="mk-shelf dim">{f.goods.map(g => <span key={g} className="mk-lockgood" {...tip([cap(g), f.open ? 'the Market is closed this week' : `opens with ${f.label}`])}><GoodIcon good={g} /> {cap(g)}</span>)}</div>}
+        </div>
+      ))}
     </Panel>
   );
 }
@@ -178,17 +187,16 @@ export function Market({ s, cs, send, act }: ScreenProps) {
   return (
     <section className="screen mk-screen">
       <ScreenHead title="Market" cs={cs} send={send}
-        right={<><IconKey /><MoreMenu cs={cs} send={send} handled={['buyWare', 'sell', 'reveal']} skip={open ? [open.id] : []} testid="market-more" /></>} />
+        right={<><IconKey /><MoreMenu cs={cs} send={send} handled={['buyGoods', 'sell', 'reveal']} skip={open ? [open.id] : []} testid="market-more" /></>} />
       <WorkDoes s={s} name="Market" />
       <div className="mk-head">
         <span className="mk-hl">
           {isHalt(s) && <span data-testid="market-winter"><Chip icon="❄️" text={`🍞 ×${num(P.calendar.winterFoodMult)}`} tone="warn" tip={['Winter', `food costs ×${num(P.calendar.winterFoodMult)} this week`, 'no food is gathered']} /></span>}
           {marketClosed(s) && <Chip icon="🚫" text="Closed" tone="bad" tip={['Market Closed', 'a condition this week: no goods to buy; selling still works']} />}
-          {(b || s.quest.market.length > 0) && <Chip icon="↻" tip={['Restock', 'new wares when the week turns']} />}
         </span>
         <Fan s={s} cs={cs} send={send} act={act} />
       </div>
-      {b || s.quest.market.length ? <Stall s={s} cs={cs} send={send} /> : <Sign />}
+      {b ? <Stall s={s} send={send} /> : <Sign />}
       <Bag s={s} cs={cs} send={send} />
     </section>
   );

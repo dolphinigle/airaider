@@ -1,7 +1,7 @@
 // Every tunable (ARCHITECTURE.md rule 4, D-0321 principle 12): one object, grouped by system, each entry citing its decision
 // or `sketch` (a placeholder for the balancer). Starting values are docs/design/balance.md's (E-0038's paper walk); where
 // balance.md is silent, the design page's sketch stands (cited). Never inline a tunable in code; content tables are data/*.json.
-// The bench may override entries by path (`--set quest.marketMarkup=1.5`), so keep every value a plain number, array or object.
+// The bench may override entries by path (`--set base.wpToGold=8`), so keep every value a plain number, array or object.
 // Several system agents edit this file: change only your own section, and re-read before each edit.
 
 export const P = {
@@ -30,7 +30,6 @@ export const P = {
     founderClasses: ['Melee', 'Ranged', 'Magic'] as readonly string[],
     starterSkills: ['Lore', 'Cooking', 'Leadership'], // loop.md Open details (Claude, D-0309): the starters cover the opening Jobs (Mess Hall Server, Inn Recruiter); D-0363/BT-001: Lore too, the Library's Scribe is the opening's one Prestige source once no building gives it for standing (a roster with no Scribe could earn none)
     buildings: ['Dormitory', 'Work Yard', 'War Room'], // D-0349: built at tier 1
-    marketWares: 7,          // D-0320 / balance.md: about seven wares (D-0788: no always-stocked plain recruit)
   },
 
   // ------------------------------------------------------------ the Training Ground: trainer slots and student places (D-0405, D-0385, D-0386; design/training.md)
@@ -621,19 +620,10 @@ export const P = {
     raceWeight: { northerner: 1, westerner: 1, easterner: 1, southerner: 1, wolfkin: 1, catfolk: 1, elf: 1, dragonkin: 1, orc: 1 } as Record<string, number>,
     wantRaceStyle: 0.5,      // mercs.md: a room's Style want is the merc's race's Style about half the time (D-0299)
     wantSkillShare: 0.5,     // sketch: a room's quality want is a Skill this often, else an Element (D-0299, D-0303)
-    marketGoodsQty: 5,       // sketch: units in one goods ware
-    marketItemQty: 2,        // E-0371 (the Quest Rework artifact: "gold can still pack a quest"): units in each standing ware of an unlocked battle item's good (about two packs of a medium quest), no Trader needed
-    marketStandingQty: [5, 6, 8, 10], // E-0368 (D-0916: home goods the norm; the guide's first lever, the stall's stock): was 5 / 8 / 12 / 16 by Market tier // E-0039 r4 (ruling e): units in each always-stocked ware (T1 goods, build materials up to the Market's tier), by Market tier
-                             // r5: from Market T2 also the need items' goods up to its tier (gold buys Morale without a production chain)
-    marketNeedFrom: 2,       // E-0039 r5: the Market tier from which it stocks the built need buildings' item goods (up to its tier)
-    // D-0795 (designer: "make market RARELY sell tickets, especially when unstaffed"): the week's wares are goods; at most one of them
-    // is a plain Unknown, with chance `none` when no Trader worked the stall that week, `trader` when one did; each Market tier's
-    // premium shows with chance `premium`, only when a Trader worked the stall. A ticket on the stall is bought by whoever looks.
-    // D-0811 (the designer: "35% with one is too harsh. with one should be 50% to 100% of one ticket i think."): with a Trader at work the
-    // chance by Market tier 2 / 3 / 4 (the Trader place opens at tier 2); was 0.35 at every tier
-    marketTicket: { none: 0.10, trader: [0.5, 0.75, 1.0] as number[] }, // D-1122 (D-1103 point 356): by the Market's tier now (none at tier 1, trader at 2 / 3 / 4); the premium chance, the small stock's marketSmallWares and marketSmallGoodTier, premiumRows, premiumStarUp and quest.premiumMarkup retired with the Trader
+    // D-1138 (FT-049): the stall sells goods only, in any amount (base/stall.ts): the standing quantity, the week's wares, the plain Unknown's
+    // chance and the Unknown markup are gone (marketStandingQty, marketGoodsQty, marketItemQty, marketNeedFrom, marketTicket, marketOwnGoods,
+    // start.marketWares, quest.marketMarkup)
     forgeMaterial: 1,        // D-0797, D-0802: Material Unknowns that join the Unknowns when the Forge is built (once a game)
-    marketOwnGoods: 0.75,    // E-0039 r2 sketch: a goods ware is one the base uses or builds with this often (quests.md Open details "Market quality")
   },
 
   // ------------------------------------------------------------ Skill Star-up (D-0308, D-0468; readings D-0474; roster/starup.ts; mercs.md "Skill Star-up")
@@ -923,7 +913,8 @@ innRows: [
     ] as number[][],
     // D-0770 (the designer: "market rarity increase should follow inn. but since it has a 0 WP, the 0 WP should stay like current"): with a
     // Trader at work the Market's Unknowns read innRows at the Trader's work as the Inn reads its own (innRowPerOutput); with no Trader
-    // (work 0) the stall keeps its old odds, this row (% for 1 / 1½ / 2★; the first of D-0668's old Market table)
+    // (work 0) the stall keeps its old odds, this row (% for 1 / 1½ / 2★; the first of D-0668's old Market table). D-1138: the stall sells
+    // no Unknowns now; the row is the Forge's opening Materials' at Market tier 1 (roster marketTable)
     marketNoTrader: [90, 8, 2] as number[],
     innRecruits: 1,          // balance.md: 1 recruit Stranger per staffed week
     innRowPerOutput: 1, // the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8": one row a point of work (D-1057); was 1.43
@@ -931,7 +922,6 @@ innRows: [
     // full work, the skill rolled from its lowest star up as any skill lean); D-1068: the Captive Market's the same on its captives. The race
     // and gender leans are the Kin notices' (roster's KIN_STRENGTHS: 80 / 95 / 99%, P.tickets.strength)
     innSeekStrength: 'probably' as 'guaranteed' | 'likely' | 'probably' | 'maybe',
-    marketMarkup: 2,         // balance.md, D-1025 point 2: an Unknown on the stall costs 2 × its value
     goodsMarkup: [1.5, 2, 3, 4] as number[], // D-1025, D-1085: the Market's goods markup by tier; was [2, 3, 4, 5]
     tierStart: [1, 7, 12, 17], // balance-numbers.md "quests": the level each tier starts at (TIER_START): a quest's materials are its level's tier's (D-1054)
     // D-1097 points 13, 14: half a card's value is gold, the other half a loot pull (P.loot; engine/loot): the drop slots, their kinds and the

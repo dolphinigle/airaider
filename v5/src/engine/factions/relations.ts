@@ -22,8 +22,8 @@ export const SHAPE: Record<RelationKind, Record<RelationStance, string>> = {
   trade: { conflict: 'Trade war', alliance: 'Trade alliance' },
   intelligence: { conflict: 'Cold war', alliance: 'Intelligence alliance' },
 };
-/** D-1103 points 387, 390-391: what a running event deals: military combat quests; trade Supply requests; intelligence Merc loans. */
-export const KIND_DEALS: Record<RelationKind, string> = { military: 'combat quests', trade: 'Supply requests', intelligence: 'Merc loan requests' };
+/** D-1103 points 387, 390-391: what a running event deals: military combat quests; trade Supply and relic requests; intelligence Merc loans and captive sales (D-1137). */
+export const KIND_DEALS: Record<RelationKind, string> = { military: 'combat quests', trade: 'Supply and relic requests', intelligence: 'Merc loan requests and captive sales' };
 
 const stateOf = (s: GameState): FactionsState => (s.factions ??= { lanes: {}, blueprints: [], searches: [] });
 /** The relation events forecast or running. */

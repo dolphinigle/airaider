@@ -278,9 +278,9 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     specials: { 'Medium quests': "the board holds four quests, two easy and two medium (War Room tier 2)", 'Reward targeting': 'choose what quests pay (gold, relic, captive or material)', 'Hard quests': "adds the week's hard quest: one easy, two medium and one hard", 'Super lean': 'a ticked reward kind weighs 5x in the loot instead of 3x', 'Nightmare quests': 'adds a nightmare quest, the richest, that stays on the board up to 4 weeks (one try, a new one once a squad is sent), and a second hard quest in place of a medium: five quests in all' },
   },
   Market: {
-    icon: '🛒', gold: 'Louder Criers', role: 'Goods and Unknowns for sale; each step sells goods of a higher tier.', build: 'A stall and an awning.', // D-1122: no Trader, no toggles
+    icon: '🛒', gold: 'Louder Criers', role: 'Goods for sale, as many as you want; each stall upgrade opens more goods.', build: 'A stall and an awning.', // D-1122: no Trader, no toggles; D-1138: goods only
     steps: [s('Bazaar', 'Stalls in a row.'), s('Trading Post', 'Wagons from three kingdoms.'), s('Merchant Quarter', 'Gold changes hands by the hour.')],
-    card: 'Buy goods and Unknowns',
+    card: 'Buy goods',
   },
   // D-1122 (D-1103 points 351-355, 364): the Embassy, the Envoys' house; its tiles make favour with the factions they lobby
   Embassy: {
