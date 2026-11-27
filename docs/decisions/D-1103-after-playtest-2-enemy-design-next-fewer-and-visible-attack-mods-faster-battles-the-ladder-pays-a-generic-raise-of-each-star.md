@@ -1357,3 +1357,8 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - books and magic scrolls move up to the T4 pool (a library, spell scrolls), which has 17 goods: fine art, jewelry, gems, fine clothes, fine boots, mail, perfume, lotions, liqueur, tea, sweets, opium, beasts, steel tools, medicines, books, magic scrolls;
     - the T3 pool takes poison (a poisoner's vial) and bombs (a sapper's fireworks); T2 is unchanged.
 
+596. **The default company's goods are settled.** The designer, verbatim: "it looks good now. pls do final checks, then ready for /compact afte ryou report. whats next?" So:
+    - the Chains tab's DEFAULT table (points 591-595) is ruled: every need's goods, Quarters' fixed goods and pools (20 / 20 / 17), all 98 toggles on 33 buildings and the 13 building materials;
+    - Claude's final checks pass: 112 goods, no recipe input above its good's tier (iron's ore + coal excepted), no shared multi-input recipe, no slot above its good's tier, no good in two merc needs, no pool duplicate or essence, one toggle a tier everywhere, every good used but winterwear (not made in the default);
+    - next: the paper rebalance of the goods economy (recipe and toggle amounts), then the build.
+
