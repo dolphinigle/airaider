@@ -47,7 +47,7 @@ export {
   metLastWeek, metWeeksLeft, // D-0605
   INJURY_STARS, dealtStar, downCostText, downText, injuryCap, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, // D-1112 (roster/injury.ts)
   INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, captiveMarketOpen, captiveMarketTicket, buildingTicketOdds, meanTicketStar, ticketIr, gendersWord, innLookFor, innLooks, innSeek, innSeekOpen, innLeans, kinLeans, kinOf, kinOpen, kinStrength, kinStrengths, kinWords, lookFor, looksLines, seekLeans, seekOf, seekOpen, timesText, // D-0669, D-0690, D-0939: the Inn's notices
-  attackOf, bestSkill, improvisedAttack, improvisedClass, styleOf, styleText, ticketValue, topSkill, stallOpen, marketTicketChance, trainedLevel, baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach, unitSummary, wage, wareOffer, marketTicketText, openForge, relicSlotGuide, relicSlotState, forgeStep, ticketFrom, forgeNotice, workingLevel, xpBar, skillBar, supportLevel, supported, moraleNeed, overLost,
+  attackOf, bestSkill, improvisedAttack, improvisedClass, styleOf, styleText, ticketValue, topSkill, trainedLevel, baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach, unitSummary, wage, openForge, relicSlotGuide, relicSlotState, forgeStep, ticketFrom, forgeNotice, workingLevel, xpBar, skillBar, supportLevel, supported, moraleNeed, overLost,
 } from './roster';
 export { LESSON_BUILDINGS, TRAINING, activeLessons, capNote, isTrainer, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonsFor, lessonsOf, paceRule, studentsOf, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText } from './base';
 export type { LessonStatus } from './base';
@@ -61,6 +61,7 @@ export { HAZARD_FAMILY, HAZARD_KINDS, HAZARD_WORD, LOCATIONS, LOCATION_TYPES, PR
 export { limitAfter, manpowerWords, nextRung, rung, rungAt, rungFor, rungManpower, rungsPaid, standingAt, standingOf } from './base';
 export { DECAY_NODE, warehouseE, decayFactor, decayLevels, decayRate, decayText, goldDecay, goodDecay } from './base'; // D-0790
 export { CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES } from './base'; // D-1068
+export { MARKET, STALL_FAMILIES, STALL_NODE, STALL_START, buyGoods, buyWhy, familyGoods, familyOpen, goodFamily, onStall, stallCost, stallFamilies, stallFree, stallGoods, stallLabel, stallSelling, stallUnit, type StallFamilyView } from './base'; // D-1138
 export type { Rung, RungView } from './base';
 export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, levelsLost, levelsLostAt, manpowerFits, manpowerOver, manpowerWarn, overLine, overWarning, pastCapText, syncOver, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './base'; // D-0813, D-0815, D-0812 point 3
 export type { ControlView, ManKind, ManpowerView } from './base';
@@ -133,14 +134,14 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   lesson: 'base', endLesson: 'base', access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base', place: 'base',
   dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forgeDraft: 'roster', forgeClear: 'roster', ward: 'roster', unward: 'roster', toPens: 'roster', starUp: 'roster',
   selectQuest: 'quest', squad: 'quest', packItem: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',
-  target: 'quest', buyWare: 'quest', sell: 'quest',
+  target: 'quest', buyGoods: 'quest', sell: 'quest',
   aiText: 'text',
   offer: 'contracts', declineOffer: 'contracts', cancelLoan: 'contracts', brokerFill: 'contracts', brokerReroll: 'contracts', brokerLevel: 'contracts', brokerLean: 'contracts', relicMenu: 'contracts', relicFill: 'contracts',
   useItem: 'inventory', combine: 'inventory', sellItem: 'inventory',
   raceSearch: 'factions',
 };
 /** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */
-const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'place', 'paint']); // free text; D-0324's make-until target, a base plot and D-0549's tile paint take any number (any tile, any good)
+const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'place', 'paint', 'buyGoods']); // free text; D-0324's make-until target, a base plot and D-0549's tile paint take any number (any tile, any good)
 
 /** loop.md "The opening" (D-0298, D-0307, D-0309): the starting base, 3 starters (2 fighters), gold and goods, the first board. */
 export function newGame(opts: NewGameOpts): GameState {

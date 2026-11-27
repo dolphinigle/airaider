@@ -1,5 +1,5 @@
 // The balance bench (D-0321, D-0323; balance.md §2 "Progress metrics"): plays seeds offline with the auto-player and prints
-// the progress metrics. `npm run -s cli -- bench --seeds 4 --weeks 120 [--set quest.marketMarkup=1.5,base.wpToGold=8]`.
+// the progress metrics. `npm run -s cli -- bench --seeds 4 --weeks 120 [--set base.wpToGold=8]`.
 // Reads the engine's history lines (one per week) plus what it sees between steps (gold in and out, the goal at End week).
 //
 // Speed (E-0199): `--quick` is seeds 1-3 x 60 weeks, the default for prototype balance passes (designer 2026-11-13: "its fine to
@@ -128,7 +128,7 @@ function spendCat(s: GameState, cmd: Command): string {
     case 'boost': return 'boosts';
     case 'buyTile': return 'tiles';
     case 'research': return 'research';
-    case 'buyWare': { const w = s.quest.market.find(x => x.id === cmd.ware); return !w?.ticket ? 'mktGoods' : w.premium ? 'premiums' : 'tickets'; }
+    case 'buyGoods': return 'mktGoods'; // D-1138: the stall sells goods only
     case 'starUp': return 'starUps';
     default: return 'other';
   }
@@ -257,7 +257,6 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   let woundedGoer = false;
   const unlocks: SeedRun['unlocks'] = { beds: null, forge: null }; // E-0353: the week each unlock was first open (D-0799 beds; D-0802 the Forge built)
   let spend: Record<string, number> = {}, tix: WeekSeen['tix'] = [0, 0, 0, 0], injuries = 0, boughtMorale = 0;
-  const waresSeen = new Set<string>();
   const units: UnitsSeen = { starUps: 0, gold: 0, to: [], firstWeek: null, starters: s.roster.mercs.map(m => m.id), went: {} }; // D-0468, D-0474 (BT-012)
   const matSeen = new Map<string, number>(); // a Material's id → the week it was first held (BT-010: how long Materials wait for the forge)
   const finds: FindsSeen = { tickets: {}, firstMaterial: null, forgeWeek: null, hardWeek: null, nightmareWeek: null, pensWeek: null, captivesAfterPens: 0, captivesBefore: 0, events: {}, leans: { tickets: 0, leans: 0, rolls: {}, hired: [] } }, ticketSeen = new Set<string>(), metSeen = new Set<string>();
@@ -272,18 +271,14 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     if (++guard > P.week.maxStepsPerWeek) { stuck = `week ${s.week} did not end after ${guard} picks (${s.phase}/${s.screen.name})`; break; }
     if (c.id === 'end') goal = goalGap(s, seen);
     const before = s.gold, hist = s.history.length, stock0 = s.stock;
-    const cat = spendCat(s, c.cmd), bw = c.cmd.t === 'buyWare' ? s.quest.market.find(x => x.id === (c.cmd as { ware: string }).ware) : undefined;
+    const cat = spendCat(s, c.cmd), bw = c.cmd.t === 'buyGoods' ? c.cmd.good : undefined;
     const r = step(s, c.cmd, cs); // cs is choices(s): step's legality check reuses it
     steps++;
     // E-0353: the gold a non-resolving step spent, by what spent it; a ticket bought; injuries; the stall's Unknowns as they show
     if (r.state.history.length === s.history.length && r.state.gold < s.gold) spend[cat] = (spend[cat] ?? 0) + s.gold - r.state.gold;
-    if (bw?.ticket && r.events.some(e => e.t === 'market')) tix[bw.premium ? 3 : 2]++;
-    if (bw && !bw.ticket && bw.good && MORALE_GOODS.has(bw.good) && r.state.gold < s.gold) boughtMorale += ((r.state.stock[bw.good] ?? 0) - (s.stock[bw.good] ?? 0)) * wpOf(bw.good); // E-0363
+    if (bw && MORALE_GOODS.has(bw) && r.state.gold < s.gold) boughtMorale += ((r.state.stock[bw] ?? 0) - (s.stock[bw] ?? 0)) * wpOf(bw); // E-0363
     for (const e of r.events) if (e.t === 'injury' && !e.healed && e.short == null) injuries++;
-    for (const w of r.state.quest.market) if (w.ticket && !waresSeen.has(w.id)) { waresSeen.add(w.id); tix[w.premium ? 1 : 0]++; }
     // BT-011: a captive ticket bought at the Market is the captive gold's cost (its Stranger's floor sale counts in sold)
-    const cw = c.cmd.t === 'buyWare' ? s.quest.market.find(x => x.id === (c.cmd as { ware: string }).ware) : undefined;
-    if (cw?.ticket?.kind === 'captive' && r.events.some(e => e.t === 'market')) { pens.bought++; pens.boughtGold += before - r.state.gold; }
     for (const e of r.events) if (e.t === 'forge') { // D-0802, D-1096: the Forge makes (or re-forges) its relic as the week resolves; its event carries the Craftsmanship and value
       forges.push({ craft: e.craftsmanship, value: e.value, held: e.material ? s.week - (matSeen.get(e.material) ?? s.week) : 0, reforged: e.reforged });
       forged++; forgeGold += e.value;

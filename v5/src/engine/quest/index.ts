@@ -11,10 +11,9 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { err, findMerc, idNum, tally } from '../util';
 import { power, restOfRun } from '../fight';
-import { buyWare, dealtStar, downText, captiveMarketTicket, lookFor, isLocked, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, restockMarket, sellables, sellThing, wareOffer } from '../roster';
-import { CAPTIVE_MARKET, awayCost, buildingOutput, resting } from '../base';
+import { dealtStar, downText, captiveMarketTicket, lookFor, isLocked, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, sellables, sellThing } from '../roster';
+import { CAPTIVE_MARKET, awayCost, buildingOutput, buyGoods, buyWhy, resting, stallCost, stallGoods, stallUnit } from '../base';
 import { starText } from '../text';
-import { marketClosed } from '../events/read';
 import { isLoaned } from '../contracts/read';
 import { TARGET_KINDS, checkStakeText, makeBoard, questGold, rewardText, targetingOpen } from './board';
 import { advanceRun, checkChance, checker, goldMult, nodeWords } from './run';
@@ -77,7 +76,7 @@ export function restClear(s: GameState, rest: QuestEstimate | null = restOfRun(s
 }
 
 export function newQuestState(): QuestState {
-  return { board: [], plan: { quest: null, squad: [] }, run: null, target: { kinds: [] }, market: [], completed: 0 };
+  return { board: [], plan: { quest: null, squad: [] }, run: null, target: { kinds: [] }, completed: 0 };
 }
 
 const mercNo = (s: GameState, id: string): number => s.roster.mercs.findIndex(m => m.id === id) + 1;
@@ -130,16 +129,16 @@ export function questChoices(s: GameState): Choice[] {
     out.push({ id: 'goall', label: 'Play the rest of the quest', cmd: { t: 'goAll' } });
   }
   if (s.phase === 'plan' && sc === 'market') {
-    q.market.forEach((w, i) => {
-      const o = wareOffer(s, w); // D-0329: the small stock without a Trader, the full stall with one
-      if (!o.why) out.push({ id: `w${i + 1}`, label: `Buy ${w.premium ? 'premium ' : ''}${w.ticket ? ticketShown(w.ticket) : `${o.qty} ${w.good}`} for ${o.price} gold`, group: 'buy', cmd: { t: 'buyWare', ware: w.id }, preview: { price: o.price, qty: o.qty } });
+    // D-1138: one unit of each good on the stall (w<n>, its place among the open goods); any amount is the buyGoods command outside the choices
+    stallGoods(s).forEach((g, i) => {
+      if (!buyWhy(s, g, 1)) out.push({ id: `w${i + 1}`, label: `Buy 1 ${g} for ${stallCost(s, g, 1)} gold (${Math.round(stallUnit(s, g) * 100) / 100} a unit; any amount: buy ${g} <n>)`, group: 'buy', cmd: { t: 'buyGoods', good: g, qty: 1 }, preview: { price: stallCost(s, g, 1), qty: 1, good: g, unit: stallUnit(s, g) } });
     });
   }
   if (s.phase === 'plan' && (sc === 'market' || sc === 'unknowns' || sc === 'pens')) {
     // D-0428: the pens screen sells its captives (the Market and Unknowns sell everything that sells)
     sellables(s).filter(x => sc !== 'pens' || (x.kind === 'captive' && s.roster.pens.some(c => c.id === x.id))).forEach(x => out.push({ id: `sell${idNum(x.id)}`, label: `Sell ${x.name} for ${x.price} gold`, group: 'sell', cmd: { t: 'sell', kind: x.kind, id: x.id }, preview: { price: x.price } }));
   }
-  // D-1068: the Captive Market's candidate on its card: buy it (cmb, the buyWare command; no markup) or let it go (cmp)
+  // D-1068: the Captive Market's candidate on its card: buy it (cmb; no markup) or let it go (cmp)
   // D-0305: War Room T2 targeting on its building card: tick reward kinds; D-1099 point 6: each ticked kind leans its loot row (x P.loot.leanMult, D-1099 point 17)
   if (s.phase === 'plan' && sc === 'building' && s.screen.id === 'War Room' && targetingOpen(s)) {
     const t = q.target;
@@ -192,7 +191,7 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
       ev.push({ t: 'info', text: `War Room: ${KIND_LABEL[cmd.kind]} ${cmd.on ? 'ticked' : 'unticked'} for next week's board.` });
       return;
     }
-    case 'buyWare': if (!buyWare(s, cmd.ware, ev)) err(ev, 'Cannot buy that ware.'); return;
+    case 'buyGoods': { const why = buyWhy(s, cmd.good, cmd.qty); if (why || !buyGoods(s, cmd.good, cmd.qty, ev)) err(ev, `Cannot buy ${cmd.qty} ${cmd.good}: ${why ?? 'no'}.`); return; } // D-1138
     case 'sell': if (!sellThing(s, cmd.kind, cmd.id, ev)) err(ev, 'That does not sell.'); return;
     default: err(ev, `quest: unknown command`);
   }
@@ -227,8 +226,4 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
     const seek = lookFor(s, CAPTIVE_MARKET);
     ev.push({ t: 'info', text: `The ${CAPTIVE_MARKET}${seek ? ` (looking for ${seek})` : ''}: ${ticketShown(ct)}.` });
   }
-  // D-0320: the Market restocks weekly once built (quests.md Open details: no stall before the Market stands)
-  // D-1126 (point 478, was Washed-Out Road): Market Closed, no stall this week
-  s.quest.market = s.base.buildings.Market && !marketClosed(s) ? restockMarket(s) : [];
-  if (s.quest.market.length) ev.push({ t: 'market', text: `The Market restocks: ${s.quest.market.length} wares.` });
 }

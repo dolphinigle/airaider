@@ -6,10 +6,11 @@
 
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P } from '../params';
+import { stallFamilies } from '../base/stall';
 import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier, prestigeCovers } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding } from '../base/tree';
-import { buildingTicketOdds, ticketIr, overLost, innLookFor, looksLines, marketTable, marketTicketText, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+import { buildingTicketOdds, ticketIr, overLost, innLookFor, looksLines, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { payRule } from '../contracts';
@@ -686,15 +687,13 @@ export function workDoes(s: GameState, name: string): string[] | null {
     ];
   }
   if (name !== 'Market') return null;
-  // D-1122 (D-1103 point 356): no Trader and no Effectiveness: the Market's tier sets its Unknowns' star row (roster marketTable) and its goods' tiers
-  const t = marketTable(s), tier = s.base.buildings.Market?.tier ?? 1;
-  const star = (k: number): string => `${1 + Math.floor(k / 2)}${k % 2 ? '½' : ''}★`;
-  const pc = (x: number): string => `${x >= 1 ? Math.round(x * 10) / 10 : Math.round(x * 100) / 100}%`; // a tiny chance keeps two decimals (0.01%), never "0%"
-  const odds = (st: number, rows: number[][]): string => starRow(st, rows).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ');
+  // D-1138 (FT-049): the stall sells goods only, in any amount; building the Market opens T1 Food and Drink and T1 Materials, each other
+  // family's tier its own upgrade
+  const fams = stallFamilies(s), open = fams.filter(f => f.open), shut = fams.filter(f => !f.open);
   return [
-    `No Trader: every ware sells to whoever looks. Each tier step raises the tier of the goods it sells (tier ${tier}: goods up to tier ${Math.min(4, tier + 1)}) and the star of its Unknowns. ${marketTicketText(s)}`, // D-0795
-    `An Unknown's star at tier ${tier}: ${odds(t.steps, t.rows)}.`,
-    ...(tier < 4 ? [`At tier ${tier + 1}: ${odds(tier + 1 - 2, P.quest.innRows)}.`] : []),
+    `Goods only, in any amount, at ${P.quest.goodsMarkup.map(x => `${x}x`).join(' / ')} their value by tier (food x${P.calendar.winterFoodMult} in winter). Each upgrade opens a family's goods of its tier.`,
+    `Open: ${open.map(f => `${f.family} T${f.tier}`).join(', ') || 'nothing (build the Market)'}.`,
+    ...(shut.length ? [`Locked: ${shut.map(f => `${f.family} T${f.tier} (${f.label})`).join(', ')}.`] : []),
   ];
 }
 

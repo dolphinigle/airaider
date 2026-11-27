@@ -22,7 +22,8 @@ import { COMBINE_NODE, combinatorOpen, combineCost, inventoryOpen, itemKey, item
 import { MEDIUM_NODE, SUPER_LEAN_NODE, answers, questDrops, hardOpen, arsenalOpen, canCarry, canPack, itemCost, itemSlots, mediumOpen, nightmareOpen, unlockedItems } from '../engine/index';
 import { BATTLE_ITEMS, type BattleItemDef } from '../engine/data';
 import type { Stack } from '../engine/types';
-import { isDread, stallGold } from '../engine/base/tree';
+import { MARKET, goodFamily, isDread, stallGold } from '../engine/base/tree';
+import { buyWhy, familyOpen, onStall, stallCost, stallFamilies, stallGoods, stallUnit } from '../engine/base/stall';
 import {
   P, CAPTIVE_MARKET, DECAY_NODE, sellables, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, worldSquad, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, FORGE, forgeSkill, forgerOf,
@@ -133,6 +134,7 @@ export const HABITS = {
   step1Want: 40,          // the tier-1 step (Fittings, +10% for a tier-1 price) on a staffed building: above a plain building's tier step (35), below a toggle
   wantedSlot: 60,         // a Job slot at this priority or above that no hand is left for makes housing a top buy
   materialStock: 20,      // spare gold buys a build material at the Market while the stock holds fewer units than this
+  stallLot: [5, 6, 8, 10] as number[], // D-1138: the auto-player buys at the stall in lots of this many units, by Market tier (the old standing bundle; the stall itself has no limit)
   reachCost: 3,           // a goal's score falls this much for each week it is off (a player prefers what it can reach; E-0039 r4: 2 → 3)
   reachCap: 20,           // ... counted up to this many weeks (nothing coming in counts as this far)
   prestigeRiseFloor: 2,   // ... Prestige reckoned to rise at least this much a week (it comes in steps)
@@ -303,14 +305,14 @@ function winterKeep(s: GameState): number {
   const left = h ? h.to - Math.max(s.week, h.from) + 1 : 0;
   if (foods.reduce((a, [g]) => a + (s.stock[g] ?? 0), 0) >= foods.reduce((a, [, d]) => a + d, 0) * P.food.fedShare * left) return 0;
   const g = foods.sort((a, b) => stallGold(a[0]) - stallGold(b[0]))[0]![0];
-  return Math.round(P.roster.marketStandingQty[0]! * stallGold(g) * P.calendar.winterFoodMult);
+  return Math.round(HABITS.stallLot[0]! * stallGold(g) * P.calendar.winterFoodMult);
 }
 const KEEP = new WeakMap<GameState, number>();
 /** D-1130: the stall bundles (the Market's standing quantity at its tier) a good's winter lack takes, and their gold at this week's price; none for a good the stall does not stand (tier 1 only before Market T2). */
 function winterBundles(s: GameState, g: string): { n: number; gold: number } {
   const lack = winterLack(s, g), mt = s.base.buildings.Market?.tier ?? 1;
   if (!HABITS.winterStock || lack <= 1e-9 || (GOODS[g]?.tier ?? 9) > 1) return { n: 0, gold: 0 };
-  const qty = P.roster.marketStandingQty[Math.min(P.roster.marketStandingQty.length, mt) - 1]!, n = Math.ceil(lack / qty - 1e-9);
+  const qty = stallLot(s), n = Math.ceil(lack / qty - 1e-9);
   return { n, gold: n * Math.round(qty * stallGold(g) * marketMult(s, g)) };
 }
 const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
@@ -641,6 +643,8 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
   const here = s.screen, at = act.at;
   // D-0324: a make-until target takes any number, outside choices (as the GUI's box and the CLI's `target` send it)
   if (here.name === at.screen && (here.id ?? '') === (at.id ?? '') && act.cmd.t === 'makeUntil' && act.cmd.n != null) return { id: 'makeUntil', label: `Make ${act.cmd.good} until ${act.cmd.n}`, cmd: act.cmd };
+  // D-1138: a stall buy takes any amount, outside choices (as the GUI's amount box and the CLI's `buy` send it), on the market screen
+  if (here.name === at.screen && act.cmd.t === 'buyGoods') return { id: 'buyGoods', label: `Buy ${act.cmd.qty} ${act.cmd.good}`, cmd: act.cmd };
   // D-0549: a tile's paint is free and outside choices (any tile, any good), from any plan screen
   if (act.cmd.t === 'paint') return { id: 'paint', label: `Paint ${act.cmd.building} tile ${act.cmd.tile + 1} ${act.cmd.good ?? 'empty'}`, cmd: act.cmd };
   if (here.name === at.screen && (here.id ?? '') === (at.id ?? '')) return find(cs, act.cmd);
@@ -655,7 +659,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return prestigeAct(s) ?? rationAct(s) ?? itemAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? brokerAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? levelAct(s) ?? toggleAct(s) ?? seekAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? combineAct(s) ?? sellAct(s) ?? materialTicketAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? (HABITS.goldLevels ? goldLevelAct(s) : null) ?? targetAct(s);
+  return prestigeAct(s) ?? rationAct(s) ?? itemAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? brokerAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? levelAct(s) ?? toggleAct(s) ?? seekAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? combineAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? (HABITS.goldLevels ? goldLevelAct(s) : null) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -2480,6 +2484,7 @@ export function candidates(s: GameState): Candidate[] {
   const idlePrestige = Object.keys(s.base.buildings).some(b => category(b) === 'Prestige' && (JOBS[b] ?? []).length && !staffedBuildings(s).has(b));
   const pinch = foodPinch(s), base = foodBaseDue(s);
   const held = moraleHeld(s);
+  let stallWanted: Set<string> | undefined;
   for (const c of raw) {
     // D-0440: D-0449: Food counts from week 1: the Mess Hall and its first item's maker come first (saved for in buyAct)
     // D-1045 (the paper walkthrough: the Library and the Mess Hall first): with the opening's food in stock (2 weeks or more of the draw)
@@ -2509,8 +2514,9 @@ export function candidates(s: GameState): Candidate[] {
     // built it, one purchase a week against the paper's two)
     if (c.kind === 'build' && c.building === 'Contracts Office') { c.score += HABITS.officeBuildPush; c.serves = true; }
     if (wall.includes('goods') && c.building === 'Market' && c.kind !== 'node') { c.score += 20; c.serves = true; }
-    // the Market's next tier stocks the next build materials (E-0039 r4): worth it while spare gold could buy the wall's goods
-    if (wall.includes('goods') && c.building === 'Market' && c.kind === 'node' && marketTierServes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
+    // D-1138: a stall upgrade (or the Market tier step that opens one) is worth it when it opens a good the company wants and does not make:
+    // the wall's goods, a ration it draws with no maker at work, the food pinch's, a pack's
+    if (c.building === MARKET && c.kind === 'node' && marketTierServes(s, c, stallWanted ??= stallWants(s, wallGoods))) { c.score += HABITS.wallPush; c.serves = true; }
   }
   const out = raw.filter(c => c.score + far.get(c)! >= HABITS.minScore).sort((a, b) => b.score - a.score || a.gold - b.gold);
   if (!wardDepth) CANDS.set(s, out); // D-0857: not one made inside the Warden's reads (their staffing leaves its place out)
@@ -2567,10 +2573,19 @@ function pushes(s: GameState, c: Candidate, goods: Set<string>): boolean {
 }
 /** The buildings that make what a goal lacks in goods (its cost materials or its seed). */
 /** A Market tier step toward the tier whose standing stock holds a wall good (gold can then buy what the hands make slowly). */
+/** D-1138: a Market node opens a wanted good on the stall: its family upgrade's goods, or for a tier step a locked family's goods of that tier. */
 function marketTierServes(s: GameState, c: Candidate, goods: Set<string>): boolean {
-  const n = treeOf('Market').find(x => x.id === c.node), next = (s.base.buildings.Market?.tier ?? 0) + 1;
-  // D-1122 (D-1103 point 356): the next tier also sells the goods a tier above it on the stall's wares
-  return n?.kind === 'tier' && (Object.entries(LEDGER.buildMaterials).some(([g, t]) => t >= next && goods.has(g)) || [...goods].some(g => GOODS[g]?.tier === next + 1));
+  const n = treeOf(MARKET).find(x => x.id === c.node);
+  if (!n) return false;
+  const opens = (family: string, tier: number): boolean => !familyOpen(s, family, tier) && stallFamilies(s).some(f => f.family === family && f.tier === tier && f.goods.some(g => goods.has(g)));
+  if (n.kind === 'tier') return stallFamilies(s).some(f => f.tier === n.tier && opens(f.family, f.tier));
+  const f = stallFamilies(s).find(x => x.node === n.id);
+  return !!f && opens(f.family, f.tier);
+}
+/** D-1138: the goods the auto-player would buy at the stall: the wall's, the rations it draws and makes none of, the food pinch's, the packs'. */
+function stallWants(s: GameState, wall: Set<string>): Set<string> {
+  const rations = [...rationDraws(s).keys()].filter(g => (s.base.flows[g]?.made ?? 0) <= 1e-9);
+  return new Set([...wall, ...rations, ...foodPinch(s), ...itemGoodsNeed(s).keys()].filter(g => goodFamily(g)));
 }
 function wallMakers(s: GameState, goals: Candidate[]): Set<string> {
   const out = new Set<string>();
@@ -2711,16 +2726,21 @@ function candidateAct(c: Candidate): Act {
   return { at: { screen: 'research' }, cmd: { t: 'buy', building: c.building, node: c.node! } }; // D-0453: every purchase is on Research
 }
 
-/** D-0329: does this week's small stock (what sells without a Trader) hold the goods WP a goal lacks? Then no Trader is needed for it. */
+/** D-1138: does the stall sell one of the goods a goal lacks (it has no limit, so any of them on the stall covers the shortfall)? */
 function smallStockCovers(s: GameState, c: Candidate): boolean {
-  const have = s.quest.market.filter(w => !w.sold && !w.needsTrader && w.good && c.materials.includes(w.good)).reduce((a, w) => a + (w.small?.qty ?? w.qty) * goodValueOf(w.good!), 0);
-  return have > 0 && have >= goodsShortWp(s, c);
+  return goodsShortWp(s, c) > 0 && c.materials.some(g => onStall(s, g));
+}
+/** D-1138: the auto-player's lot at the stall: HABITS.stallLot by the Market's tier. */
+export const stallLot = (s: GameState): number => HABITS.stallLot[Math.min(HABITS.stallLot.length, s.base.buildings[MARKET]?.tier ?? 1) - 1]!;
+/** A buy of `qty` units at the stall as an act (the buyGoods command, outside the choices), or null when it cannot be bought. */
+function stallBuy(s: GameState, good: string, qty: number): Act | null {
+  return qty >= 1 && !buyWhy(s, good, qty) ? { at: { screen: 'market' }, cmd: { t: 'buyGoods', good, qty } } : null;
 }
 
-/** Gold a WP of `materials` costs at this week's stall (its cheapest unsold ware), or null when the stall has none. */
+/** Gold a WP of `materials` costs at the stall now (its cheapest open good), or null when the stall sells none of them. */
 export function stallGoldPerWp(s: GameState, materials: string[]): number | null {
   let best: number | null = null;
-  for (const w of s.quest.market) if (!w.sold && w.good && materials.includes(w.good)) { const v = w.price / (w.qty * goodValueOf(w.good)); if (best == null || v < best) best = v; }
+  for (const g of materials) if (onStall(s, g)) { const v = stallUnit(s, g) / goodValueOf(g); if (best == null || v < best) best = v; }
   return best;
 }
 /** WP of materials a candidate still lacks. */
@@ -2921,16 +2941,6 @@ function goldLevelAct(s: GameState): Act | null {
  * locker place).
  */
 /**
- * E-0357 (D-0795: an Unknown on the stall is rare and gone at the week's end): a plain Material on the stall is bought before the goal
- * spends the week's gold (it was bought only from what the goal left: 1 of 5 seen in two 120-week games, at 76-124 gold against
- * 600-1,100 gold of income a week), while the Forge stands, fewer than keepMaterials wait and the gold covers two reserves.
- */
-function materialTicketAct(s: GameState): Act | null {
-  if (HABITS.ignoreOptional || !forgeOpen(s) || s.roster.materials.length >= HABITS.keepMaterials) return null;
-  const w = s.quest.market.find(x => !x.sold && !x.premium && x.ticket?.kind === 'material');
-  return w && s.gold - w.price >= 2 * goldReserve(s) ? listed(s, { screen: 'market' }, { t: 'buyWare', ware: w.id }) : null;
-}
-/**
  * E-0371: the goods a player keeps for battle items: for each item a roster fighter can carry (a softener only for a nightmare on the
  * board), twice its upkeep on the board's dearest medium or harder card (HABITS.itemPacks packs' worth).
  */
@@ -2946,54 +2956,31 @@ function itemGoodsNeed(s: GameState): Map<string, number> {
   return out;
 }
 function marketAct(s: GameState): Act | null {
-  const at: Target = { screen: 'market' }, cs = peek(s, at).filter(c => c.cmd.t === 'buyWare');
-  if (!cs.length) return null;
-  const spare = s.gold - HABITS.pileWeeks * weeklyWages(s), used = usedGoods(s);
+  const goods = stallGoods(s); // D-1138: the stall's open goods, any amount (the auto-player buys in lots of HABITS.stallLot)
+  if (!goods.length) return null;
+  const spare = s.gold - HABITS.pileWeeks * weeklyWages(s), used = usedGoods(s), lot = stallLot(s);
   // the goods the top goal lacks (E-0039 r2: gold buys the bulk the base builds with, D-0308), keeping the goal's own gold
   const goal = wantedGoal(s), lacks = new Set(goal?.short.includes('goods') ? goal.materials : []);
   const saving = goal?.short.includes('gold') ? goal.gold : 0;
   const low = (g: string): boolean => (s.stock[g] ?? 0) < HABITS.stockWeeks * Math.max(0.5, useOf(s, g));
   const packNeed = itemGoodsNeed(s);
-  for (const c of cs) {
-    if (c.cmd.t !== 'buyWare') continue;
-    const id = c.cmd.ware, w = s.quest.market.find(x => x.id === id)!, price = Number(c.preview?.price ?? w.price);
+  for (const g of goods) {
+    const price = stallCost(s, g, lot), have = s.stock[g] ?? 0;
     // E-0371 (the artifact: "gold can still pack a quest"): the goods of the items this board's packs would take, up to two packs' worth
-    if (w.good && (s.stock[w.good] ?? 0) < (packNeed.get(w.good) ?? 0) && s.gold - price >= goldReserve(s)) return { at, cmd: c.cmd }; // ahead of the goal's saving: a pack turns a lost card into a won one
+    const pack = Math.ceil((packNeed.get(g) ?? 0) - have - 1e-9);
+    if (pack >= 1 && s.gold - stallCost(s, g, pack) >= goldReserve(s)) { const a = stallBuy(s, g, pack); if (a) return a; } // ahead of the goal's saving: a pack turns a lost card into a won one
     // E-0376 round 5 gate: a build material the top goal lacks while the stock holds under one price's worth (wood at 0 held every T1 buy
     // for 7 weeks while gold piled, seed 3) is bought with the gold past the reserve: the goal cannot be bought without it, so its gold waits
-    const out = !!w.good && (s.stock[w.good] ?? 0) * goodValueOf(w.good) < (goal?.wp ?? 0);
-    if (w.good && lacks.has(w.good) && s.gold - price >= (out ? goldReserve(s) : goldReserve(s) * 2 + (goal?.gold ?? 0))) return { at, cmd: c.cmd };
-    // a used good the base is out of, keeping the gold a gold-short goal saves (E-0044: with the small stock open every week
-    // this bought ~110 g of goods a week while Tier 4 steps waited on gold); D-0458 (D-0456 item 1): a good only a ration whose
-    // shortage costs nothing draws (linen before the Laundry) is not a use (X1: the rule held only while the goal saved gold)
-    if (w.good && used.has(w.good) && !freeRationOnly(s, w.good) && (s.stock[w.good] ?? 0) < 1 && s.gold - price >= goldReserve(s) * 2 + saving) return { at, cmd: c.cmd };
+    const out = have * goodValueOf(g) < (goal?.wp ?? 0);
+    const act = (): Act | null => stallBuy(s, g, lot);
+    if (lacks.has(g) && s.gold - price >= (out ? goldReserve(s) : goldReserve(s) * 2 + (goal?.gold ?? 0))) { const a = act(); if (a) return a; }
+    // a used good the base is out of, keeping the gold a gold-short goal saves (E-0044); D-0458 (D-0456 item 1): a good only a ration
+    // whose shortage costs nothing draws (linen before the Laundry) is not a use (X1: the rule held only while the goal saved gold)
+    if (used.has(g) && !freeRationOnly(s, g) && have < 1 && s.gold - price >= goldReserve(s) * 2 + saving) { const a = act(); if (a) return a; }
     // spare gold stocks what the base uses and builds with (a cost material up to a few builds' worth)
-    if (w.good && price <= spare && ((used.has(w.good) && low(w.good)) || (nowGoods(s).has(w.good) && (s.stock[w.good] ?? 0) < HABITS.materialStock))) return { at, cmd: c.cmd };
-    // E-0353 (D-0795: an Unknown turns up rarely): a plain one is bought as a premium is, from the gold past the goal's and a few weeks of wages
-    // (at pileWeeks of wages it bought none: 0 of 17 shown in two games, D-0801)
-    if (w.ticket && premiumBuys(s, w.ticket, price, goal?.gold ?? 0)) return { at, cmd: c.cmd };
+    if (price <= spare && ((used.has(g) && low(g)) || (nowGoods(s).has(g) && have < HABITS.materialStock))) { const a = act(); if (a) return a; }
   }
   return null;
-}
-
-/**
- * B2 (E-0110): a premium ticket a player buys: gold past the goal's own and HABITS.premiumWeeks of wages pays for it (was gold past
- * HABITS.pileWeeks of wages plus the goal's: at 15 weeks the Trader almost never worked and premium tickets sold 0.8 gold a week,
- * E-0107), for what the base can house: a recruit into a free room or, with the rooms full, over the weakest merc it would
- * replace (a recruit joins at Lv 1; the ticket's level, the roster's top, only prices it); a captive into a free pen; a Material under HABITS.keepMaterials.
- * The ignoring player (BT-011) houses no captive and no Material. Reads the stall and the roster, never the Jobs.
- */
-function premiumBuys(s: GameState, t: { kind: string; star: number; level: number }, price: number, goalGold: number): boolean {
-  if (price > s.gold - goalGold - HABITS.premiumWeeks * weeklyWages(s)) return false;
-  if (t.kind === 'recruit') {
-    if (freeRooms(s) > 0 && fitsMine(s, 'merc')) return true; // D-0813
-    const weakest = s.roster.mercs.filter(m => !s.quest.plan.squad.includes(m.id) && !keptStarter(m)).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
-    // mercScore's level and star part: a recruit joins at Lv 1 whatever the ticket's level (the level prices the ticket, E-0113: at the
-    // ticket's level the bot bought 3-star premiums at 1,152 gold and let them go)
-    return !!weakest && keepScore(s, weakest) + HABITS.replaceMargin < 1.5 + 3 * t.star;
-  }
-  if (HABITS.ignoreOptional) return false;
-  return t.kind === 'captive' ? freePens(s) > 0 : s.roster.materials.length < HABITS.keepMaterials;
 }
 
 /**
@@ -3005,8 +2992,7 @@ function premiumBuys(s: GameState, t: { kind: string; star: number; level: numbe
  */
 function rationAct(s: GameState): Act | null {
   const draws = rationDraws(s);
-  if (!draws.size || !s.quest.market.length) return null;
-  const at: Target = { screen: 'market' };
+  if (!draws.size || !stallGoods(s).length) return null;
   // W1 (E-0128): a need whose first maker can be bought now buys the maker, not a stall bundle (seed 13 paid 100 gold for 5
   // vegetables in week 3 with the Farm's research free and its build 25 gold, and could not buy the water yield until week 8)
   // "can be bought now" is buyAct's own rule (keepsGold): a maker held back by the leave makers' gold does not hold back its stall bundle
@@ -3026,12 +3012,12 @@ function rationAct(s: GameState): Act | null {
     // week's price (before the halt: no ×2), with the gold kept for it
     const winter = winterKeep(s) > 0 && winterBundles(s, g).n > 0;
     if (((s.stock[g] ?? 0) + made >= want && !winter) || (need === 'Medicine' && rationWeeks(s, need) >= weeks)) continue;
-    const c = peek(s, at).find(x => x.cmd.t === 'buyWare' && s.quest.market.find(w => w.id === (x.cmd as { ware: string }).ware)?.good === g);
+    const c = stallBuy(s, g, stallLot(s)), cost = stallCost(s, g, stallLot(s)); // D-1138: a lot of the good, when the stall sells it
     // D-1126: a Food or Drink short of this very week's draw is bought with the winter keep too: the keep is for food, and a merc short now
     // walks before winter comes (seed 7: 128 gold held for a 150-gold winter bundle while the company starved; its free-Food weeks had saved it)
     const starving = (need === 'Food' || need === 'Drink') && (s.stock[g] ?? 0) + made < draw;
     const keep = (need === 'Food' && isHalt(s) && halted(g)) || starving || winter ? goldReserve(s) - winterKeep(s) : goldReserve(s) * (need === 'Food' || need === 'Drink' ? 1 : 2); // E-0376: the winter bundle's own gold
-    if (!c || s.gold - Number(c.preview?.price ?? 0) < keep) continue;
+    if (!c || s.gold - cost < keep) continue;
     // B5 (E-0148): before paying the stall, the Jobs settle (a new maker's hand) and this week's making is read as the Week plan
     // projects it (last week's making knows nothing of a maker built this week)
     if (jobsAct(s)) continue;
@@ -3040,8 +3026,8 @@ function rationAct(s: GameState): Act | null {
     // ... a bundle that only stocks ahead (this week's draw is covered) keeps the gold the other leave need's first maker still
     // costs (seed 101: the Food bundle took the water yield's gold, the yield waited three weeks and a starter left over Drink)
     const other = need === 'Food' ? drinkBaseGold(s) : need === 'Drink' ? (foodBaseGoal(s) ? foodMakerGold(s) : 0) : 0;
-    if (now >= draw && s.gold - Number(c.preview?.price ?? 0) < keep + other) continue;
-    return { at, cmd: c.cmd };
+    if (now >= draw && s.gold - cost < keep + other) continue;
+    return c;
   }
   return null;
 }

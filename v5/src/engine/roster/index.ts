@@ -19,7 +19,7 @@ import {
   type WorkSkill,
 } from '../data';
 import type {
-  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, GoneCard, Lean, Merc, Relic, RosterCommand, RosterState, SkillXpWhy, Strength, Ticket, TicketKind, Trait, Want, Ware, WorkLine, WornEffect,
+  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, GoneCard, Lean, Merc, Relic, RosterCommand, RosterState, SkillXpWhy, Strength, Ticket, TicketKind, Trait, Want, WorkLine, WornEffect,
 } from '../types';
 import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
 import { modFits } from '../fight/abilities';
@@ -979,79 +979,13 @@ export function rowMeanStar(steps: number, rows: number[][] = P.quest.innRows): 
   return w > 0 ? row.reduce((a, x, i) => a + (1 + 0.5 * i) * x, 0) / w : 1;
 }
 
-/** D-1122 (D-1103 point 356): the Market has no Trader: with the Market built (or a Travelling Merchant's stall) every ware sells. */
-export const stallOpen = (s: GameState): boolean => !!s.base.buildings.Market;
-
-/** D-1122 (D-1103 point 356: no Effectiveness; "its upgrades raise the tiers of the items it offers"): the table and steps a Market
- *  Unknown's star is read from, by the Market's tier: tier 1 the old stall row (P.quest.marketNoTrader), each tier step above it a row
+/** D-1122 (D-1103 point 356: no Effectiveness; "its upgrades raise the tiers of the items it offers"): the table and steps the Forge's
+ *  opening Materials' star is read from (D-0797; D-1138: the stall sells goods only, no Unknowns), by the Market's tier: tier 1 the old stall row (P.quest.marketNoTrader), each tier step above it a row
  *  of the Inn's table (D-0770's Trader rows, now read at the tier: tier 2 the first). Was the Trader's work (D-0770). */
 export function marketTable(s: GameState): { steps: number; rows: number[][] } {
   const mt = s.base.buildings.Market?.tier ?? 1;
   return mt >= 2 ? { steps: mt - 2, rows: P.quest.innRows } : { steps: 0, rows: [P.quest.marketNoTrader] };
 }
-
-/**
- * The week's stall (D-0300, D-0305, D-0320, D-0795; balance.md "Market"; D-1122, D-1103 point 356: no Trader, no toggles, no
- * Effectiveness, no premium Unknowns): P.start.marketWares goods bundles (goods of tier <= the Market's tier + 1, most of them goods the base
- * uses or builds with) and the standing goods (the tier-1 goods, the build materials and the built need buildings' goods up to its tier,
- * in the tier's bundle). By chance one of the week's wares is instead a plain Unknown of any kind at the roster's median level:
- * P.roster.marketTicket.none at tier 1, .trader by tier from tier 2 (D-0811's staffed odds, now the tier's). A good's price is its
- * tier's P.quest.goodsMarkup x value (D-1025), an Unknown's P.quest.marketMarkup x value, so a bought Unknown always costs more than
- * it sells for (D-0300). Every ware sells to whoever looks (`needsTrader` false, `premium` false, `small` null).
- */
-export function restockMarket(s: GameState): Ware[] {
-  const r = s.rng, q = P.quest, ro = P.roster, levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b);
-  const level = levels.length ? levels[Math.floor(levels.length / 2)]! : 1;
-  const mt = s.base.buildings.Market?.tier ?? 1;
-  const goods = Object.values(GOODS).filter(g => g.tier <= mt + 1); // D-1122 (point 356): the Market's own tier steps raise the goods' tiers, one tier ahead of it (was the base's top tier + 1)
-  // E-0039 round 2: the base's own goods fill most goods wares, so gold can buy the bulk it builds with (D-0308: the Market replaces day labor)
-  const own = ownGoods(s), mine = goods.filter(g => own.has(g.name));
-  const ware = (w: Pick<Ware, 'kind' | 'ticket' | 'good' | 'qty' | 'price'> & Partial<Ware>): Ware => ({ id: newId(s, 'w'), sold: false, needsTrader: false, premium: false, small: null, ...w });
-  const ticketWare = (t: Ticket, markup = q.marketMarkup): Ware => ware({ kind: 'ticket', ticket: t, good: null, qty: 1, price: Math.round(markup * ticketValue(t)) });
-  // D-0426: food costs P.calendar.winterFoodMult times as much in a halt week (winter), the week the stall is stocked; D-0800: on goodValue, the one value
-  const goodsPrice = (g: string, qty: number): number => Math.round(qty * stallGold(g) * marketMult(s, g)); // D-1025: the tier's markup
-  const out: Ware[] = [];
-  // quests.md Open details "Market stock" (Claude's reading, E-0039 r4, ruling e): the stall always stocks the tier-1 goods,
-  // wood first, and the build materials up to its own tier, each a bundle that deepens with its tier, so gold always has a use
-  const qty = ro.marketStandingQty[Math.min(ro.marketStandingQty.length, mt) - 1]!;
-  // E-0039 r5: from Market T2, also the goods of the built need buildings' items up to its tier, so gold buys Morale without a
-  // production chain (playtest 4: gold piled from week 20 while tier-2 items waited on a Farm or a Workshop)
-  const needGoods = Object.keys(s.base.buildings).filter(b => NEED_OF[b]).flatMap(b => needItems(NEED_OF[b]!)).filter(i => i.tier >= 2 && i.tier <= mt && mt >= ro.marketNeedFrom).flatMap(i => i.goods).filter(g => (GOODS[g]?.tier ?? 9) <= mt);
-  // E-0371 (the Quest Rework artifact section 4: "The Market sells goods, so gold can still pack a quest"): the goods of the battle items the
-  // Arsenal has unlocked stand on the stall too, so a company that does not make them can buy a quest's pack at the markup
-  const ars = s.base.buildings[P.items.building], arsAct = ars ? activeNodes(s, ars) : {};
-  const itemGoods = BATTLE_ITEMS.filter(d => (arsAct[`special:${d.unlock}`] ?? 0) > 0).flatMap(d => d.goods);
-  const standing = [...new Set(['wood', ...Object.values(GOODS).filter(g => g.tier === 1).map(g => g.name), ...Object.entries(LEDGER.buildMaterials).filter(([, t]) => t <= mt).map(([g]) => g), ...needGoods])];
-  for (const g of standing) out.push(ware({ kind: 'goods', ticket: null, good: g, qty, price: goodsPrice(g, qty) }));
-  // E-0371: an unlocked item's good not already standing: a pack's small bundle (P.roster.marketItemQty)
-  for (const g of [...new Set(itemGoods)].filter(x => !standing.includes(x))) { standing.push(g); out.push(ware({ kind: 'goods', ticket: null, good: g, qty: ro.marketItemQty, price: goodsPrice(g, ro.marketItemQty) })); }
-  // D-0795: at most one plain Unknown a week, by chance; it takes the last of the week's wares' places
-  const ticketAt = chance(r, marketTicketChance(mt)) ? P.start.marketWares - 1 : -1;
-  // E-0353 (D-0802): the week's wares are distinct goods, none already on the stall (the standing goods included); a repeat only
-  // when fewer goods are eligible than wares (a tier-3 stall had sold "Water x5" three times)
-  const onStall = new Set<string>(standing), fresh = (xs: typeof goods): typeof goods => xs.filter(g => !onStall.has(g.name));
-  for (let i = 0; i < P.start.marketWares; i++) {
-    if (i === ticketAt) {
-      const kind = drawKind(s); // D-0427: no relic kind; a Material only once the forge is open
-      const t = marketTable(s);
-      out.push(ticketWare(newTicket(s, kind, rowStar(s, t.steps, t.rows), level, 'market')));
-    } else if (goods.length) {
-      const pool = mine.length && chance(r, ro.marketOwnGoods) ? (fresh(mine).length ? fresh(mine) : fresh(goods)) : fresh(goods);
-      const g = pick(r, pool.length ? pool : goods);
-      onStall.add(g.name);
-      out.push(ware({ kind: 'goods', ticket: null, good: g.name, qty: ro.marketGoodsQty, price: goodsPrice(g.name, ro.marketGoodsQty) }));
-    }
-  }
-  return out;
-}
-/** D-0795, D-0811, D-1122: the chance the week's plain Unknown turns up, by the Market's tier (P.roster.marketTicket: `none` at tier 1, `trader` for tiers 2 / 3 / 4). */
-export const marketTicketChance = (tier: number): number => { const o = P.roster.marketTicket; return tier < 2 ? o.none : o.trader[Math.min(o.trader.length - 1, tier - 2)]!; };
-/** D-0795, D-0811: the stall's line on how often an Unknown turns up, for both UIs (the numbers are P.roster.marketTicket's; with a state, this Market tier's chance). */
-export const marketTicketText = (s?: GameState): string => {
-  const o = P.roster.marketTicket, pc = (x: number): string => `${Math.round(x * 100)}%`, tier = s?.base.buildings.Market?.tier;
-  const byTier = [o.none, ...o.trader].map((x, k) => `${pc(x)} at tier ${k + 1}`).join(', ');
-  return `An Unknown turns up on the stall some weeks: ${byTier}${tier != null ? ` (this Market, tier ${tier}: ${pc(marketTicketChance(tier))})` : ''}; each tier step also raises its star and the tier of the goods sold. Anyone can buy one that shows.`;
-};
 
 /**
  * D-0797, D-0802: the Forge is built: P.roster.forgeMaterial Material Unknowns join the Unknowns, each dealt
@@ -1075,31 +1009,6 @@ export function openForge(s: GameState, ev: GameEvent[]): void {
     }
   } finally { s.rng = main; }
   ev.push(forgeNotice(s, got));
-}
-
-/**
- * What a ware sells for now (D-0300; D-1122: every ware sells, no Trader), for both UIs and the buy: `why` names what stops the buy
- * (null: it can be bought). Loop.md checklist 16: gold >= 0 and >= the price.
- */
-export function wareOffer(s: GameState, w: Ware): { qty: number; price: number; why: string | null } {
-  // a ware marked needsTrader (no stall deals one now) waits on the Market being built
-  const why = w.sold ? 'sold' : w.needsTrader && !stallOpen(s) ? 'needs the Market' : s.gold < 0 ? 'in debt' : s.gold < w.price ? 'not enough gold' : null;
-  return { qty: w.qty, price: w.price, why };
-}
-/** Buy one ware (D-0300, D-0329). An Unknown joins the Unknowns; goods the stock. */
-export const canBuyWare = (s: GameState, w: Ware): boolean => wareOffer(s, w).why === null;
-export function buyWare(s: GameState, wareId: string, ev: GameEvent[]): boolean {
-  const w = s.quest.market.find(x => x.id === wareId);
-  if (!w) return false;
-  const o = wareOffer(s, w);
-  if (o.why) return false;
-  s.gold -= o.price;
-  w.sold = true;
-  if (w.ticket) { s.roster.tickets.push(w.ticket); tally(s, 'unknown'); prepareUnit(s, w.ticket); } // D-0721: rolled on the buy
-  if (w.good) s.stock[w.good] = (s.stock[w.good] ?? 0) + o.qty;
-  tally(s, 'buy');
-  ev.push({ t: 'market', text: `Bought ${w.ticket ? ticketShown(w.ticket) : `${o.qty} ${w.good}`} for ${o.price} gold (gold ${s.gold}).` });
-  return true;
 }
 
 // ------------------------------------------------------------ the reveal (D-0304: instant, one picker)

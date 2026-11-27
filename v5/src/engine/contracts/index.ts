@@ -99,7 +99,7 @@ export function closedReason(s: GameState): string {
 
 /**
  * D-0800: a good's value in gold: its value (goodValue, the WP to make it the cheapest way) x the WP peg. The Market's stall
- * (roster/restockMarket) sells at its tier's P.quest.goodsMarkup x this, and the Supply is priced on the same value.
+ * (base/stall.ts, D-1138) sells at its tier's P.quest.goodsMarkup x this, and the Supply is priced on the same value.
  */
 export const goldValue = (g: string): number => goodValue(g) * P.base.wpToGold;
 /** One unit of a good as a Supply pays: supplyMult x its value in gold, under every tier's Market price (D-1025 point 3). */

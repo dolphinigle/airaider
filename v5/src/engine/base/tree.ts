@@ -194,11 +194,44 @@ function buildTree(name: string): NodeDef[] {
   if (name === P.base.decaySlow.building) out.push({ id: DECAY_NODE, label: P.base.decaySlow.label, kind: 'special', tier: 4, parent: 't4', max: P.base.decaySlow.levels, copyTiers: [4] });
   // D-1023: the supplies upgrade of tier 3 / 4 lets the building's switched-on goods be raised to that tier's step (their -/+ bars)
   for (let t = 3; t <= 4; t++) if (out.some(n => n.kind === 'toggle' && !n.item && n.tier < t)) out.push({ id: TOGGLE_LIFT(t), label: SUPPLIES_NAME(t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
+  // D-1138 (FT-049): the Market's stall upgrades, one per goods family per tier that has goods, each opening that family's goods of that tier
+  if (name === MARKET) for (let t = 1; t <= 4; t++) for (const f of STALL_FAMILIES) if (!stallFree(f.name, t) && familyGoods(f.name, t).length) {
+    out.push({ id: STALL_NODE(f.name, t), label: stallLabel(f.name, t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
+  }
   // the tier-1 step (balance-numbers.md "The target split over the sources": a step a tier, T1 to T4): a named tier-1 upgrade, last so the other nodes keep their places
   // D-1122 (D-1103 point 368): every building's one T5 upgrade, +P.factions.t5Mod Effectiveness, bought at tier 4 once its blueprint is owned; last, so every other node keeps its place
   out.push({ id: T5_NODE, label: 'T5 upgrade', kind: 'special', tier: 4, parent: 't4', max: 1 });
   return out;
 }
+// ------------------------------------------------------------ the Market's stall (D-1138, FT-049; D-1103 point 585)
+
+export const MARKET = 'Market';
+/**
+ * D-1138 (Claude's, FT-049: "each upgrade unlocks more goods to buy"): the stall's goods families, by the building that makes a good. A
+ * good's family is its first maker's in the ledger that this table names (read generically, so a ported good joins its maker's family);
+ * a good whose makers are all outside it is never on the stall. Brewery, Scriptorium and Atelier come with the goods port.
+ */
+export const STALL_FAMILIES: readonly { name: string; icon: string; makers: readonly string[] }[] = [
+  { name: 'Food and Drink', icon: '🍞', makers: ['Farm', 'Pasture', "Hunter's Lodge", 'Kitchen', 'Brewery'] },
+  { name: 'Materials', icon: '🪵', makers: ['Work Yard', 'Mine', 'Workshop', 'Smithy'] },
+  { name: 'Cloth and Remedies', icon: '🧵', makers: ['Tailor', 'Alchemy Lab', 'Apothecary'] },
+  { name: 'Arts and Rites', icon: '🕯️', makers: ['Shrine', 'Laboratory', 'Scriptorium', 'Atelier'] },
+];
+/** D-1138: the families' tiers that come with building the Market (the opening's needs and wood): T1 Food and Drink, T1 Materials. */
+export const STALL_START: readonly [string, number][] = [['Food and Drink', 1], ['Materials', 1]];
+export const stallFree = (family: string, tier: number): boolean => STALL_START.some(([f, t]) => f === family && t === tier);
+const FAMILY_OF = new Map<string, string | null>();
+/** A good's stall family: its first maker the family table names (null: none). */
+export function goodFamily(good: string): string | null {
+  if (!FAMILY_OF.has(good)) FAMILY_OF.set(good, GOODS[good]?.sources.map(x => STALL_FAMILIES.find(f => f.makers.includes(x.building))?.name).find(Boolean) ?? null);
+  return FAMILY_OF.get(good)!;
+}
+/** A family's goods of one tier, in ledger order. */
+export const familyGoods = (family: string, tier: number): string[] => Object.values(GOODS).filter(g => g.tier === tier && goodFamily(g.name) === family).map(g => g.name);
+/** The upgrade that opens a family's goods of a tier ("Stall: Cloth and Remedies, T1") and its node id. */
+export const stallLabel = (family: string, tier: number): string => `Stall: ${family}, T${tier}`;
+export const STALL_NODE = (family: string, tier: number): string => slug('special', stallLabel(family, tier));
+
 /** The tier-1 step: an upgrade that adds a tier step's Effectiveness (P.base.tierStepMod) without raising the tier. Every building whose
  *  Effectiveness is the building mods' (rules.ts buildingModParts): not housing (none), nor the Warehouse, the Arsenal or the Forge,
  *  which keep their own (P.inventory.tierStep, P.items.tierStep, P.forge.tierStepMod). */

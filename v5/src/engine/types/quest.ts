@@ -208,17 +208,11 @@ export interface WarRoomTarget { kinds: TargetKind[] }
  * A Market ware (D-0300, D-0305): an Unknown or a goods bundle at a markup. D-0329: `needsTrader` wares sell only with a
  * Trader at work (the full stall, premium tickets among them); a standing good's `small` is its bundle without one.
  */
-export interface Ware {
-  id: string; kind: 'ticket' | 'goods'; ticket: Ticket | null; good: string | null; qty: number; price: number; sold: boolean;
-  needsTrader: boolean; premium: boolean; small: { qty: number; price: number } | null;
-}
-
 export interface QuestState {
   board: Quest[];          // easy and medium, the hard with the War Room's Hard quests upgrade, then a standing nightmare (D-0804)
   plan: Plan;
   run: Run | null;         // the quest in progress, or the last one until next week's board (Reward screen)
   target: WarRoomTarget;
-  market: Ware[];          // the week's stall (~7 wares, D-0320)
   completed: number;       // quests won (the Guild Hall's bonus stat)
   skipped?: number;        // D-0750: weeks in a row ended with no quest sent (absent: 0); next week's board eases one threat level a week
 }
@@ -234,7 +228,7 @@ export type QuestCommand =
   | { t: 'skipQuest' }                                          // D-0305: no quest; board → base grid
   | { t: 'go' } | { t: 'goAll' }                                // run: the next node / every node (ui-ai.md Open details)
   | { t: 'target'; kind: TargetKind; on: boolean } // War Room T2 (D-0305; D-0426 item 4: no Material; D-1099 point 6: a lean on its row)
-  | { t: 'buyWare'; ware: string }                              // the small stock, or the full stall with a Trader at work (D-0300, D-0329)
+  | { t: 'buyGoods'; good: string; qty: number }               // D-1138: any amount of a good on the stall (outside the choices: any qty)
   | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'material' | 'ticket'; id: string }; // always works (D-0301, D-0320); captive: D-0428
 
 export type QuestEvent =
