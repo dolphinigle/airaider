@@ -1324,3 +1324,7 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - incense keeps sweet resin + herbs; charms keep wood + herbs; rope stays in cages and machinery;
     - water is in 5 recipes now (lye, gruel, soup, grog, holy water).
 
+590. **Next: a new uses tab, then the default scenario's need goods and toggles.** The designer, verbatim: "ok ready for /compact. after this, i want you to create a new tab, updating the old document that explains what each goods are fed to, ingredient, and THEN, think hard, riterate, then once you have the best version you think of, propose each need goods adn each building toggles for ALL buidlings and needs, for the DEFAULT merc scenario." So, after the compaction:
+    - a new tab on the Production Chains page, the old chain view rebuilt on the new goods (points 563-589): each good, what it is made from and what it feeds;
+    - then Claude drafts, critiques and iterates, and proposes for the default merc scenario every need's goods (merc needs pick 1/3/3/3 from the common pool, thrall needs 2/4/4/4, Luxury's fixed goods and pools) and every building's toggles (one a tier from T2, a tier-N toggle draws a tier-N good), for all buildings and needs.
+
