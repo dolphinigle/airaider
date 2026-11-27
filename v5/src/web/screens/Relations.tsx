@@ -15,7 +15,7 @@ export function Relations({ s, id }: { s: GameState; id: string }) {
       <h3 className="chr-h">Relations <span className="note small">({v.orientation})</span></h3>
       {v.rows.length ? (
         <ul className="chr-list">{v.rows.map(r => (
-          <li key={r.id} className="chr-row" data-testid="relation">
+          <li key={r.id} className="chr-row chr-rel" data-testid="relation">
             <span className="chr-text">{r.blurb}</span>
             {r.opinion != null && <span className="chip" title="Opinion: shared both ways, −100 to +100">opinion {sg(r.opinion)}</span>}
             {r.chem != null && <span className="chip" title="Chemistry: the odds an interaction goes well">chemistry {sg(r.chem)}{r.why ? ` · ${r.why}` : ''}</span>}
