@@ -16,7 +16,7 @@ import {
   ABILITY_MODS, ALL_SKILLS, BATTLE_ITEMS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, ELEMENTS, FIGHT_STYLES, GENDERS, styleFits, GOODS, JOBS, LEDGER,
   ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, PASSIVE_MODS, PERSONALITY_PAIRS, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
   ATTR_NAME, CLASS_ABILITIES, FOE_ABILITIES, SKILL_ATTR, WORK_SKILLS, isBattleSkill, isWorkSkill, raceLabel, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
-  type WorkSkill,
+  type WorkSkill, quartersPool,
 } from '../data';
 import type {
   AbilityMod, BattleSkillState, Choice, GameEvent, GameState, GoneCard, Lean, Merc, Relic, RosterCommand, RosterState, SkillXpWhy, Strength, Ticket, TicketKind, Trait, Want, Ware, WorkLine, WornEffect,
@@ -650,6 +650,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
     morale: 0, needs: {}, moraleLevel: 1, wants, roomAsk, persona: '', backstory: backstoryLine(s, id, background, race, held),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
     orientation: rollOrientation(s.seed, id), // D-1123 (point 436): hashed at the real-life rates, so no s.rng draw moves
+    quarters: dealQuarters(s.seed, id), // D-1136: its own Quarters goods, hashed
     // the result never claims a skill the unit lacks (a third battle lean on an old ticket finds no slot: no)
     ...(leans.length ? { leans: leans.map(l => (l.group !== 'Skill' ? l : skills[l.name as SkillName] ? { ...l, got: skills[l.name as SkillName]!.star } : { ...l, hit: false })) } : {}),
     // ui-ai.md: the deals stay on the merc, so the reveal call picks from them (engine/text/ai.ts); the room's Style deal is hashed.
@@ -668,6 +669,14 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   m.hp = maxHp(m);
   if (held) { const k = artKey(m); if (k) m.art = k; } // D-0911: a held unit's image is fixed now and kept, also if it converts to a merc
   return m;
+}
+
+/** D-1103 points 538-540, 594-595 (D-1136): a unit's own Quarters goods, `picks` a tier at T2-T4 from each tier's fixed pool, hashed from
+ *  the seed and its id (no s.rng draw moves). The designer wants the game's AI to pick them from the merc's bio: not built (AI-off path). */
+export function dealQuarters(seed: number, id: string): Record<string, string[]> {
+  const r = seedRng(hash(`${seed}:${id}:quarters`)), out: Record<string, string[]> = {};
+  for (let t = 2; t <= 4; t++) out[t] = shuffle(r, [...quartersPool(t)]).slice(0, LEDGER.quarters.picks);
+  return out;
 }
 
 /**

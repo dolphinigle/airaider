@@ -15,7 +15,7 @@ import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../bas
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialWp, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { goodsMult } from '../base/wp';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
@@ -171,7 +171,7 @@ export function gaugeScale(s: GameState, name: string, good?: string): number {
   if (hit != null) return hit;
   const now = keyValue(s, name, good);
   let full: number;
-  if (isHousing(name)) full = HOUSING[name]?.[b.tier - 1] ?? b.rooms.length;
+  if (isHousing(name) && !NEED_OF[name]) full = HOUSING[name]?.[b.tier - 1] ?? b.rooms.length;
   else {
     const nodes = { ...b.nodes }, toggles = { ...b.toggles }, entries = [...s.base.prestige.entries];
     for (const n of treeOf(name)) {
@@ -343,7 +343,7 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       const opened = [names.length === 0 ? '' : names.length <= 2 ? `opens ${names.join(', ')}` : `opens ${names.length} ${nm.noun ?? 'upgrades'}`, ...lift.map(o => nodeName(name, o))].filter(Boolean).join(', ');
       if (isHousing(name)) {
         const caps = HOUSING[name]!, word = name === 'Dormitory' ? 'rooms' : 'cells';
-        return { effect: e('place', 'housing', caps[n.tier]! - caps[n.tier - 1]!, 'places', null, opens.map(o => o.id)), line: [`${word} up to ${caps[n.tier]}`, opened].filter(Boolean).join(' · ') };
+        return { effect: e('place', 'housing', caps[n.tier]! - caps[n.tier - 1]!, 'places', null, opens.map(o => o.id)), line: [`${word} up to ${caps[n.tier]}`, raisesText(rs), opened].filter(Boolean).join(' · ') }; // D-1136: the Dormitory's step adds Effectiveness too
       }
       // a step gives a tier step's Effectiveness; it says what else it gives (the War Room's quest pay, D-1019; what it opens). D-0666: no ◆ by itself
       const parts = [raisesText(rs)];
@@ -785,7 +785,7 @@ export function previewBuy(s: GameState, n: RNode): BuyPreview {
     const ms = x.roster.mercs, pm = previewMorale(x);
     const lv = new Set(ms.filter(m => { const g = levelGate(x, m); return g.need != null && g.projected + EPS >= g.need; }).map(m => m.id));
     const bk = name && x.base.buildings[name] && k.kind === 'goods' ? buildingKey(x, name).goods : [];
-    const kk = name && x.base.buildings[name] && !isHousing(name) ? buildingKey(x, name) : null;
+    const kk = name && x.base.buildings[name] && hasEff(name) ? buildingKey(x, name) : null;
     return {
       key: name ? keyValue(x, name, good) : 0, goods: bk, lv, work: kk ? { base: kk.base, eff: kk.effMult, wp: kk.wp } : null,
       morale: ms.length ? ms.reduce((a, m) => a + (pm[m.id] ?? m.morale), 0) / ms.length : 0,

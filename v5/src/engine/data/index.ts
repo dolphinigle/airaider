@@ -15,20 +15,29 @@ export { HAZARD_FAMILY, HAZARD_WORD, prizeKind } from './checks';
 // ------------------------------------------------------------ ledger.json (docs/production-chains.html)
 
 export interface GoodSource { building: string; gathered: boolean; recipes: string[][]; note: string; flagged: boolean }
-export interface GoodDef { name: string; tier: number; raw: boolean; perishable?: boolean; sources: GoodSource[] } // perishable: D-0790, decays faster
+/** perishable: D-0790, decays faster; notMade: a good of the common list the default company never makes (DEFAULT.notMade, winterwear). */
+export interface GoodDef { name: string; tier: number; raw: boolean; perishable?: boolean; notMade?: boolean; sources: GoodSource[] }
 export interface NeedItem { tier: number; label: string; goods: string[] }
 export interface JobRow { name: string; skill: string; slots: number | null; note: string }
 export type UpgradeDef =
   | { kind: 'yield'; name: string; tier: number; good: string }
   | { kind: 'toggle'; name: string; tier: number; consumes: string[] }
   | { kind: 'special'; name: string; tier: number };
+/** `opens`: the tier a production building is built at (BLD: every one T1 but the Laboratory T3; null off production). */
 export interface BuildingDef {
-  category: string; name: string; status: string; jobs: JobRow[]; base: { goods: string[]; text: string };
+  category: string; name: string; status: string; jobs: JobRow[]; base: { goods: string[]; text: string }; opens: number | null;
   upgrades: UpgradeDef[]; prestigeBonus?: string; note: string;
 }
+/** DEFAULT.toggles: one a tier T2-T4 on every building that has them (the Laboratory T3-T4), each drawing one good. */
+export interface ToggleRow { building: string; tier: number; label: string; good: string }
+/** D-1136 (FT-048): a building line's materials by cost tier T1-T4 (both required, the WP split evenly); `buildings` null: every other building. */
+export interface MaterialLine { buildings: string[] | null; tiers: string[][] }
 export interface Ledger {
   goods: GoodDef[]; buildMaterials: Record<string, number>; needs: Record<string, NeedItem[]>; dreads: Record<string, NeedItem[]>;
-  prestige: Record<string, NeedItem[]>; categories: { name: string; note: string }[]; buildings: BuildingDef[];
+  /** D-1103 points 538-540, 594-595: Quarters' per-merc pools by tier (T2-T4), `picks` goods a tier each merc wants from its tier's pool. */
+  quarters: { picks: number; pools: Record<string, string[]> };
+  toggles: ToggleRow[]; materialLines: Record<string, MaterialLine>; notMade: string[];
+  categories: { name: string; note: string }[]; buildings: BuildingDef[];
 }
 // D-1063: the dreads keyed as the engine keys them (the thralls' Food is ThrallFood, apart from the mercs' Food need)
 const RAW_LEDGER = ledgerJson as unknown as Ledger;
@@ -37,6 +46,16 @@ export const GOODS: Record<string, GoodDef> = Object.fromEntries(LEDGER.goods.ma
 export const GOOD_NAMES: string[] = LEDGER.goods.map(g => g.name);
 export const BUILDINGS: Record<string, BuildingDef> = Object.fromEntries(LEDGER.buildings.map(b => [b.name, b]));
 export const BUILDING_NAMES: string[] = LEDGER.buildings.map(b => b.name);
+
+/** D-1136 (FT-048): the material line a building pays its costs in: Yard, Works or Halls (the line with `buildings: null`). */
+export const costLine = (building: string): string =>
+  Object.entries(LEDGER.materialLines).find(([, l]) => l.buildings?.includes(building))?.[0] ?? Object.entries(LEDGER.materialLines).find(([, l]) => !l.buildings)![0];
+/** D-1136 (FT-048): the materials a cost of `tier` (1-4) pays at `building`: both of its line's tier materials, every one required. */
+export const costMaterials = (building: string, tier: number): string[] => LEDGER.materialLines[costLine(building)]!.tiers[Math.min(4, Math.max(1, tier)) - 1]!;
+/** D-1136: a tier's materials over every line (a quest's material drops, the star-up's cost: no building), in line order, no repeats. */
+export const tierMaterials = (tier: number): string[] => [...new Set(Object.values(LEDGER.materialLines).flatMap(l => l.tiers[Math.min(4, Math.max(1, tier)) - 1]!))];
+/** D-1103 points 538-540, 594-595: Quarters' pool at tier t (2-4), the same for every merc; [] at T1. */
+export const quartersPool = (tier: number): string[] => LEDGER.quarters.pools[String(tier)] ?? [];
 
 /**
  * A Job, normalized from the card's `skill` phrase. `skill` null = anyone (the Patient and Trainee Jobs).

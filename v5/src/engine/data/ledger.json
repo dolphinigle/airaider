@@ -11,14 +11,14 @@
      "building": "Farm",
      "gathered": true,
      "recipes": [],
-     "note": "",
+     "note": "the first crop",
      "flagged": false
     }
    ]
   },
   {
    "name": "grain",
-   "tier": 2,
+   "tier": 1,
    "raw": true,
    "perishable": true,
    "sources": [
@@ -26,7 +26,7 @@
      "building": "Farm",
      "gathered": true,
      "recipes": [],
-     "note": "",
+     "note": "the first crop",
      "flagged": false
     }
    ]
@@ -40,14 +40,14 @@
      "building": "Farm",
      "gathered": true,
      "recipes": [],
-     "note": "",
+     "note": "the first fibre",
      "flagged": false
     }
    ]
   },
   {
    "name": "fruit",
-   "tier": 2,
+   "tier": 1,
    "raw": true,
    "perishable": true,
    "sources": [
@@ -55,27 +55,78 @@
      "building": "Farm",
      "gathered": true,
      "recipes": [],
-     "note": "orchard",
+     "note": "orchard; a Food T1 option",
      "flagged": false
     }
    ]
   },
   {
    "name": "flowers",
-   "tier": 2,
+   "tier": 1,
    "raw": true,
    "sources": [
     {
      "building": "Farm",
      "gathered": true,
      "recipes": [],
-     "note": "",
+     "note": "wild and garden flowers",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "smokeleaf",
+   "tier": 1,
+   "raw": true,
+   "sources": [
+    {
+     "building": "Farm",
+     "gathered": true,
+     "recipes": [],
+     "note": "a cured leaf crop; an Entertainment T1 option",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "eggs",
+   "tier": 1,
+   "raw": true,
+   "perishable": true,
+   "sources": [
+    {
+     "building": "Pasture",
+     "gathered": true,
+     "recipes": [],
+     "note": "hens forage around the yard",
      "flagged": false
     }
    ]
   },
   {
    "name": "milk",
+   "tier": 1,
+   "raw": false,
+   "perishable": true,
+   "sources": [
+    {
+     "building": "Pasture",
+     "gathered": true,
+     "recipes": [
+      [
+       "vegetables"
+      ],
+      [
+       "grain"
+      ]
+     ],
+     "note": "goats",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "meat",
    "tier": 2,
    "raw": false,
    "perishable": true,
@@ -91,14 +142,14 @@
        "grain"
       ]
      ],
-     "note": "fed vegetables or grain",
+     "note": "fed up for slaughter",
      "flagged": false
     }
    ]
   },
   {
    "name": "wool",
-   "tier": 3,
+   "tier": 2,
    "raw": false,
    "sources": [
     {
@@ -112,14 +163,14 @@
        "grain"
       ]
      ],
-     "note": "fed vegetables or grain",
+     "note": "sheep",
      "flagged": false
     }
    ]
   },
   {
    "name": "honey",
-   "tier": 3,
+   "tier": 2,
    "raw": false,
    "sources": [
     {
@@ -130,76 +181,35 @@
        "flowers"
       ]
      ],
-     "note": "beehives",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "meat",
-   "tier": 3,
-   "raw": false,
-   "perishable": true,
-   "sources": [
-    {
-     "building": "Pasture",
-     "gathered": true,
-     "recipes": [
-      [
-       "vegetables"
-      ],
-      [
-       "grain"
-      ]
-     ],
-     "note": "Pasture only: fed vegetables or grain",
+     "note": "beehives by the flower beds",
      "flagged": false
     }
    ]
   },
   {
    "name": "fertilizer",
-   "tier": 3,
+   "tier": 2,
    "raw": true,
    "sources": [
     {
      "building": "Pasture",
      "gathered": true,
      "recipes": [],
-     "note": "",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "beasts",
-   "tier": 4,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Pasture",
-     "gathered": true,
-     "recipes": [
-      [
-       "cages",
-       "meat"
-      ]
-     ],
-     "note": "live animals, kept in cages and fed meat",
+     "note": "the herd's manure",
      "flagged": false
     }
    ]
   },
   {
    "name": "hides",
-   "tier": 2,
+   "tier": 1,
    "raw": true,
    "sources": [
     {
      "building": "Hunter's Lodge",
      "gathered": true,
      "recipes": [],
-     "note": "Hunter's Lodge only",
+     "note": "Quarters' T1 good",
      "flagged": false
     }
    ]
@@ -213,14 +223,14 @@
      "building": "Hunter's Lodge",
      "gathered": true,
      "recipes": [],
-     "note": "herb gathering upgrade (the Herb Gatherer folded in)",
+     "note": "gathered in the woods",
      "flagged": false
     }
    ]
   },
   {
    "name": "fish",
-   "tier": 2,
+   "tier": 1,
    "raw": true,
    "perishable": true,
    "sources": [
@@ -228,14 +238,14 @@
      "building": "Hunter's Lodge",
      "gathered": true,
      "recipes": [],
-     "note": "fishing upgrade (the Fishery folded in)",
+     "note": "fishing",
      "flagged": false
     }
    ]
   },
   {
    "name": "mushrooms",
-   "tier": 2,
+   "tier": 1,
    "raw": true,
    "perishable": true,
    "sources": [
@@ -243,7 +253,26 @@
      "building": "Hunter's Lodge",
      "gathered": true,
      "recipes": [],
-     "note": ": new; food, perishable",
+     "note": "gathered in the woods",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "beasts",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Hunter's Lodge",
+     "gathered": true,
+     "recipes": [
+      [
+       "cages",
+       "meat"
+      ]
+     ],
+     "note": "caught live, caged and fed: exotic pets and the Discipline Yard's beasts",
      "flagged": false
     }
    ]
@@ -257,7 +286,7 @@
      "building": "Work Yard",
      "gathered": true,
      "recipes": [],
-     "note": "",
+     "note": "felled",
      "flagged": false
     }
    ]
@@ -271,63 +300,82 @@
      "building": "Work Yard",
      "gathered": true,
      "recipes": [],
-     "note": "",
+     "note": "the well",
      "flagged": false
     }
    ]
   },
   {
    "name": "sand",
-   "tier": 3,
+   "tier": 1,
    "raw": true,
    "sources": [
     {
      "building": "Work Yard",
      "gathered": true,
      "recipes": [],
-     "note": "",
+     "note": "the sand pit",
      "flagged": false
     }
    ]
   },
   {
    "name": "clay",
-   "tier": 3,
+   "tier": 1,
    "raw": true,
    "sources": [
     {
      "building": "Work Yard",
      "gathered": true,
      "recipes": [],
-     "note": ": dug beside the sand pit (was the Workshop's, from stone)",
+     "note": "dug beside the sand pit",
      "flagged": false
     }
    ]
   },
   {
-   "name": "iron ore",
-   "tier": 3,
+   "name": "bricks",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Work Yard",
+     "gathered": true,
+     "recipes": [
+      [
+       "clay",
+       "coal"
+      ]
+     ],
+     "note": "fired hard in a coal kiln; a T2 building material",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "stone",
+   "tier": 1,
    "raw": true,
    "sources": [
     {
      "building": "Mine",
      "gathered": true,
      "recipes": [],
-     "note": "",
+     "note": "quarried at the surface",
      "flagged": false
     }
    ]
   },
   {
-   "name": "gems",
-   "tier": 4,
+   "name": "ore",
+   "tier": 1,
    "raw": true,
    "sources": [
     {
      "building": "Mine",
      "gathered": true,
      "recipes": [],
-     "note": "",
+     "note": "surface ore",
      "flagged": false
     }
    ]
@@ -341,21 +389,40 @@
      "building": "Mine",
      "gathered": true,
      "recipes": [],
-     "note": "replaces charcoal",
+     "note": "a deeper seam: the hot fuel",
      "flagged": false
     }
    ]
   },
   {
-   "name": "stone",
-   "tier": 2,
+   "name": "salt",
+   "tier": 1,
    "raw": true,
    "sources": [
     {
      "building": "Mine",
      "gathered": true,
      "recipes": [],
-     "note": "was hot stones",
+     "note": "rock salt: a staple from the start",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "gems",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Mine",
+     "gathered": true,
+     "recipes": [
+      [
+       "stone",
+       "bombs"
+      ]
+     ],
+     "note": "blasted out of the deep rock",
      "flagged": false
     }
    ]
@@ -373,14 +440,14 @@
        "wood"
       ]
      ],
-     "note": "plates, cups and barrels",
+     "note": "turned cups, bowls and barrels",
      "flagged": false
     }
    ]
   },
   {
    "name": "planks",
-   "tier": 2,
+   "tier": 1,
    "raw": false,
    "sources": [
     {
@@ -391,14 +458,14 @@
        "wood"
       ]
      ],
-     "note": "",
+     "note": "sawn",
      "flagged": false
     }
    ]
   },
   {
    "name": "rope",
-   "tier": 2,
+   "tier": 1,
    "raw": false,
    "sources": [
     {
@@ -409,14 +476,14 @@
        "flax"
       ]
      ],
-     "note": "",
+     "note": "twisted",
      "flagged": false
     }
    ]
   },
   {
-   "name": "practice weapons",
-   "tier": 3,
+   "name": "pottery",
+   "tier": 2,
    "raw": false,
    "sources": [
     {
@@ -424,17 +491,16 @@
      "gathered": false,
      "recipes": [
       [
-       "planks",
-       "rope"
+       "clay"
       ]
      ],
-     "note": "worn out weekly",
+     "note": "fired jugs, jars and pots",
      "flagged": false
     }
    ]
   },
   {
-   "name": "games",
+   "name": "furniture",
    "tier": 2,
    "raw": false,
    "sources": [
@@ -446,13 +512,13 @@
        "planks"
       ]
      ],
-     "note": "dice (the card recipe from parchment went when parchment was tier 3; parchment is tier 2 again, the card recipe stays out)",
+     "note": "plain chairs, tables and cots",
      "flagged": false
     }
    ]
   },
   {
-   "name": "parchment",
+   "name": "practice weapons",
    "tier": 2,
    "raw": false,
    "sources": [
@@ -461,19 +527,17 @@
      "gathered": false,
      "recipes": [
       [
-       "hides"
-      ],
-      [
-       "flax"
+       "planks",
+       "leather"
       ]
      ],
-     "note": "hides make parchment; flax makes linen paper",
+     "note": "wooden swords with leather grips, worn out weekly",
      "flagged": false
     }
    ]
   },
   {
-   "name": "salt",
+   "name": "cushions",
    "tier": 3,
    "raw": false,
    "sources": [
@@ -482,28 +546,11 @@
      "gathered": false,
      "recipes": [
       [
-       "stone"
+       "linen",
+       "wool"
       ]
      ],
-     "note": "ground from rock salt; tier 3",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "pottery",
-   "tier": 3,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Workshop",
-     "gathered": false,
-     "recipes": [
-      [
-       "clay"
-      ]
-     ],
-     "note": "fired jugs, jars and dishes",
+     "note": "linen stuffed with wool",
      "flagged": false
     }
    ]
@@ -519,10 +566,31 @@
      "recipes": [
       [
        "pottery",
-       "coal"
+       "coal",
+       "fertilizer"
       ]
      ],
-     "note": "clay pots packed with coal dust: the Mine's Blasting, and the bomb battle items",
+     "note": "black powder in a clay pot, its saltpetre from manure beds: fireworks, blasting and battle bombs",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "luxury furniture",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Workshop",
+     "gathered": false,
+     "recipes": [
+      [
+       "furniture",
+       "cushions",
+       "velvet"
+      ]
+     ],
+     "note": "upholstered in velvet: furniture two tiers up",
      "flagged": false
     }
    ]
@@ -540,7 +608,25 @@
        "flax"
       ]
      ],
-     "note": "",
+     "note": "woven",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "rags",
+   "tier": 1,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Tailor",
+     "gathered": false,
+     "recipes": [
+      [
+       "hides"
+      ]
+     ],
+     "note": "hide wraps",
      "flagged": false
     }
    ]
@@ -558,7 +644,7 @@
        "hides"
       ]
      ],
-     "note": "Tannery upgrade",
+     "note": "tanned hides",
      "flagged": false
     }
    ]
@@ -576,10 +662,10 @@
        "linen"
       ],
       [
-       "leather"
+       "wool"
       ]
      ],
-     "note": "",
+     "note": "tunics and trousers",
      "flagged": false
     }
    ]
@@ -594,11 +680,68 @@
      "gathered": false,
      "recipes": [
       [
-       "leather",
-       "rope"
+       "leather"
       ]
      ],
-     "note": "",
+     "note": "stitched leather",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "hats",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Tailor",
+     "gathered": false,
+     "recipes": [
+      [
+       "grain"
+      ],
+      [
+       "wool"
+      ]
+     ],
+     "note": "straw or felt",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "rugs",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Tailor",
+     "gathered": false,
+     "recipes": [
+      [
+       "wool"
+      ]
+     ],
+     "note": "woven",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "buckles",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Tailor",
+     "gathered": false,
+     "recipes": [
+      [
+       "leather",
+       "iron"
+      ]
+     ],
+     "note": "belts, buckles and clasps: the fittings fine boots wear",
      "flagged": false
     }
    ]
@@ -613,10 +756,14 @@
      "gathered": false,
      "recipes": [
       [
-       "wool"
+       "wool",
+       "oil"
+      ],
+      [
+       "velvet"
       ]
      ],
-     "note": "",
+     "note": "heavy wool oiled against the rain, or a velvet cloak",
      "flagged": false
     }
    ]
@@ -635,13 +782,33 @@
        "wool"
       ]
      ],
-     "note": "",
+     "note": "lined",
      "flagged": false
     }
    ]
   },
   {
-   "name": "belts and clasps",
+   "name": "winterwear",
+   "tier": 3,
+   "raw": false,
+   "notMade": true,
+   "sources": [
+    {
+     "building": "Tailor",
+     "gathered": false,
+     "recipes": [
+      [
+       "hides",
+       "wool"
+      ]
+     ],
+     "note": "fur-lined",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "velvet",
    "tier": 3,
    "raw": false,
    "sources": [
@@ -650,12 +817,11 @@
      "gathered": false,
      "recipes": [
       [
-       "leather",
-       "iron",
-       "rope"
+       "linen",
+       "dye"
       ]
      ],
-     "note": "",
+     "note": "a dyed pile cloth woven from linen: linen two tiers up",
      "flagged": false
     }
    ]
@@ -670,18 +836,12 @@
      "gathered": false,
      "recipes": [
       [
+       "velvet",
        "linen",
-       "dye",
-       "gems",
-       "leather"
-      ],
-      [
-       "wool",
-       "dye",
-       "gems"
+       "hides"
       ]
      ],
-     "note": "",
+     "note": "a velvet doublet, a linen shirt, fur trim: basic clothes two tiers up",
      "flagged": false
     }
    ]
@@ -697,17 +857,59 @@
      "recipes": [
       [
        "leather",
-       "belts and clasps",
+       "buckles",
        "dye"
       ]
      ],
-     "note": "",
+     "note": "dyed and buckled: boots two tiers up (the v5 recipe)",
      "flagged": false
     }
    ]
   },
   {
    "name": "iron",
+   "tier": 1,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Smithy",
+     "gathered": false,
+     "recipes": [
+      [
+       "ore",
+       "wood"
+      ],
+      [
+       "ore",
+       "coal"
+      ]
+     ],
+     "note": "a bloomery over wood; coal once the Mine has it",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "iron tools",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Smithy",
+     "gathered": false,
+     "recipes": [
+      [
+       "iron",
+       "planks"
+      ]
+     ],
+     "note": "hafted",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "cages",
    "tier": 3,
    "raw": false,
    "sources": [
@@ -716,15 +918,51 @@
      "gathered": false,
      "recipes": [
       [
-       "iron ore",
-       "wood"
-      ],
+       "steel",
+       "rope"
+      ]
+     ],
+     "note": "steel bars lashed shut: nothing breaks out",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "armaments",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Smithy",
+     "gathered": false,
+     "recipes": [
       [
-       "iron ore",
+       "iron",
+       "planks",
+       "leather"
+      ]
+     ],
+     "note": "blades, spear shafts and shields with leather grips",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "glassware",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Smithy",
+     "gathered": false,
+     "recipes": [
+      [
+       "sand",
+       "lye",
        "coal"
       ]
      ],
-     "note": "smelted over wood or coal",
+     "note": "sand and ash in the furnace: the fine vessel; a T3 building material",
      "flagged": false
     }
    ]
@@ -743,45 +981,7 @@
        "coal"
       ]
      ],
-     "note": "",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "jewelry",
-   "tier": 4,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Smithy",
-     "gathered": false,
-     "recipes": [
-      [
-       "gems",
-       "dye"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "iron tools",
-   "tier": 3,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Smithy",
-     "gathered": false,
-     "recipes": [
-      [
-       "iron",
-       "planks"
-      ]
-     ],
-     "note": "",
+     "note": "iron worked hotter with coal",
      "flagged": false
     }
    ]
@@ -800,14 +1000,14 @@
        "planks"
       ]
      ],
-     "note": "",
+     "note": "iron tools two tiers up",
      "flagged": false
     }
    ]
   },
   {
-   "name": "glassware",
-   "tier": 3,
+   "name": "mail",
+   "tier": 4,
    "raw": false,
    "sources": [
     {
@@ -815,18 +1015,19 @@
      "gathered": false,
      "recipes": [
       [
-       "sand",
-       "coal"
+       "steel",
+       "linen",
+       "buckles"
       ]
      ],
-     "note": "furnace",
+     "note": "steel rings over a padded linen coat, buckled on",
      "flagged": false
     }
    ]
   },
   {
-   "name": "cages",
-   "tier": 3,
+   "name": "machinery",
+   "tier": 4,
    "raw": false,
    "sources": [
     {
@@ -834,17 +1035,58 @@
      "gathered": false,
      "recipes": [
       [
-       "iron",
-       "rope"
+       "steel",
+       "rope",
+       "oil"
       ]
      ],
-     "note": "",
+     "note": "greased winches, pulleys and cranes; a T4 building material",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "jewelry",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Smithy",
+     "gathered": false,
+     "recipes": [
+      [
+       "gems",
+       "steel"
+      ]
+     ],
+     "note": "gems set in polished steel",
      "flagged": false
     }
    ]
   },
   {
    "name": "oil",
+   "tier": 1,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "fish"
+      ],
+      [
+       "flax"
+      ]
+     ],
+     "note": "rendered from fish, or linseed pressed from flax",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "lye",
    "tier": 2,
    "raw": false,
    "sources": [
@@ -853,20 +1095,18 @@
      "gathered": false,
      "recipes": [
       [
-       "flowers"
-      ],
-      [
-       "fish"
+       "wood",
+       "water"
       ]
      ],
-     "note": "pressed from flowers or rendered from fish",
+     "note": "ash leached in water",
      "flagged": false
     }
    ]
   },
   {
    "name": "soap",
-   "tier": 2,
+   "tier": 3,
    "raw": false,
    "sources": [
     {
@@ -875,39 +1115,17 @@
      "recipes": [
       [
        "oil",
+       "lye",
        "flowers"
       ]
      ],
-     "note": "",
+     "note": "scented with flowers",
      "flagged": false
     }
    ]
   },
   {
    "name": "dye",
-   "tier": 4,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Alchemy Lab",
-     "gathered": false,
-     "recipes": [
-      [
-       "flowers",
-       "salt"
-      ],
-      [
-       "mushrooms",
-       "salt"
-      ]
-     ],
-     "note": ": or mushroom dye",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "spirits",
    "tier": 3,
    "raw": false,
    "sources": [
@@ -916,13 +1134,38 @@
      "gathered": false,
      "recipes": [
       [
-       "beer"
+       "flowers",
+       "lye"
       ],
       [
-       "wine"
+       "mushrooms",
+       "lye"
       ]
      ],
-     "note": "Still upgrade",
+     "note": "lye fixes the colour (was salt)",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "poison",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "flowers",
+       "moonshine"
+      ],
+      [
+       "mushrooms",
+       "moonshine"
+      ]
+     ],
+     "note": "nightshade or toadstool steeped in moonshine",
      "flagged": false
     }
    ]
@@ -938,38 +1181,17 @@
      "recipes": [
       [
        "flowers",
-       "spirits",
+       "moonshine",
        "glassware"
       ]
      ],
-     "note": "perfume: flowers steeped in spirits, bottled",
+     "note": "perfume: flowers steeped in moonshine, bottled",
      "flagged": false
     }
    ]
   },
   {
-   "name": "liqueur",
-   "tier": 4,
-   "raw": false,
-   "perishable": true,
-   "sources": [
-    {
-     "building": "Alchemy Lab",
-     "gathered": false,
-     "recipes": [
-      [
-       "spirits",
-       "juice",
-       "honey"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "ink",
+   "name": "lotions",
    "tier": 4,
    "raw": false,
    "sources": [
@@ -978,18 +1200,20 @@
      "gathered": false,
      "recipes": [
       [
-       "coal",
-       "oil"
+       "milk",
+       "honey",
+       "oil",
+       "salve"
       ]
      ],
-     "note": "carbon ink",
+     "note": "a rich cream: milk and honey in salve and oil, no still",
      "flagged": false
     }
    ]
   },
   {
    "name": "bandages",
-   "tier": 2,
+   "tier": 1,
    "raw": false,
    "sources": [
     {
@@ -1000,7 +1224,7 @@
        "linen"
       ]
      ],
-     "note": "",
+     "note": "linen strips, boiled",
      "flagged": false
     }
    ]
@@ -1025,6 +1249,25 @@
    ]
   },
   {
+   "name": "pipeweed",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Apothecary",
+     "gathered": false,
+     "recipes": [
+      [
+       "smokeleaf",
+       "woodenware"
+      ]
+     ],
+     "note": "cured and smoked in a pipe",
+     "flagged": false
+    }
+   ]
+  },
+  {
    "name": "potion",
    "tier": 3,
    "raw": false,
@@ -1035,11 +1278,30 @@
      "recipes": [
       [
        "herbs",
-       "spirits",
+       "moonshine",
        "glassware"
       ]
      ],
      "note": "drunk; glassware is the bottle",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "sweet resin",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Apothecary",
+     "gathered": false,
+     "recipes": [
+      [
+       "smokeleaf",
+       "honey"
+      ]
+     ],
+     "note": "the leaf's resin pressed with honey",
      "flagged": false
     }
    ]
@@ -1056,33 +1318,10 @@
       [
        "bandages",
        "salve",
-       "spirits"
+       "potion"
       ]
      ],
-     "note": "",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "poison",
-   "tier": 3,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Apothecary",
-     "gathered": false,
-     "recipes": [
-      [
-       "flowers",
-       "spirits"
-      ],
-      [
-       "mushrooms",
-       "spirits"
-      ]
-     ],
-     "note": "nightshade or toadstool steeped in spirits: the Discipline Yard's Venom, the Melee poisons and Coating: Melting",
+     "note": "the physician's kit",
      "flagged": false
     }
    ]
@@ -1098,20 +1337,106 @@
      "gathered": false,
      "recipes": [
       [
-       "herbs",
+       "flowers",
+       "sugar",
        "honey",
-       "milk",
-       "pottery"
+       "milk"
       ]
      ],
-     "note": "milk tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (was herbs with juice or honey, tier 3)",
+     "note": "a sweet blossom milk tea (a hard recipe)",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "opium",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Apothecary",
+     "gathered": false,
+     "recipes": [
+      [
+       "sweet resin",
+       "glassware",
+       "flowers"
+      ]
+     ],
+     "note": "poppy milk in the resin, smoked from a glass lamp in the den",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "gruel",
+   "tier": 1,
+   "raw": false,
+   "perishable": true,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "grain",
+       "water"
+      ],
+      [
+       "vegetables",
+       "water"
+      ]
+     ],
+     "note": "the thralls' bowl",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "soup",
+   "tier": 2,
+   "raw": false,
+   "perishable": true,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "fish",
+       "water"
+      ],
+      [
+       "mushrooms",
+       "water"
+      ]
+     ],
+     "note": "the stock pot: fish or mushroom soup",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "sugar",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "vegetables"
+      ]
+     ],
+     "note": "sugar beets boiled down",
      "flagged": false
     }
    ]
   },
   {
    "name": "meal",
-   "tier": 3,
+   "tier": 2,
    "raw": false,
    "perishable": true,
    "sources": [
@@ -1121,7 +1446,7 @@
      "recipes": [
       [
        "vegetables",
-       "meat",
+       "eggs",
        "fish"
       ],
       [
@@ -1131,11 +1456,100 @@
       ],
       [
        "vegetables",
-       "meat",
+       "eggs",
+       "mushrooms"
+      ],
+      [
+       "eggs",
+       "fish",
        "mushrooms"
       ]
      ],
-     "note": ": vegetables and two of meat, fish and mushrooms",
+     "note": "a hot dish: any three of vegetables, eggs, fish and mushrooms",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "bread",
+   "tier": 3,
+   "raw": false,
+   "perishable": true,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "grain",
+       "eggs"
+      ]
+     ],
+     "note": "an egg-enriched loaf from the bakery oven",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "cheese",
+   "tier": 3,
+   "raw": false,
+   "perishable": true,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "milk",
+       "salt"
+      ]
+     ],
+     "note": "salted and aged",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "jerky",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "meat",
+       "salt"
+      ]
+     ],
+     "note": "salted and dried",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "preserved food",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Kitchen",
+     "gathered": false,
+     "recipes": [
+      [
+       "fish",
+       "salt",
+       "pottery"
+      ],
+      [
+       "vegetables",
+       "salt",
+       "pottery"
+      ]
+     ],
+     "note": "salted fish or pickles in jars; keeps",
      "flagged": false
     }
    ]
@@ -1152,11 +1566,16 @@
      "recipes": [
       [
        "meal",
-       "bread",
-       "cheese"
+       "soup",
+       "jerky"
+      ],
+      [
+       "meal",
+       "soup",
+       "preserved food"
       ]
      ],
-     "note": "",
+     "note": "the long table: a meal, a soup and the stores",
      "flagged": false
     }
    ]
@@ -1178,47 +1597,7 @@
        "mushrooms"
       ]
      ],
-     "note": ": roast with herbs and mushrooms",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "bread",
-   "tier": 3,
-   "raw": false,
-   "perishable": true,
-   "sources": [
-    {
-     "building": "Kitchen",
-     "gathered": false,
-     "recipes": [
-      [
-       "grain",
-       "salt"
-      ]
-     ],
-     "note": "Bakery upgrade; salted",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "cheese",
-   "tier": 3,
-   "raw": false,
-   "perishable": true,
-   "sources": [
-    {
-     "building": "Kitchen",
-     "gathered": false,
-     "recipes": [
-      [
-       "milk",
-       "salt"
-      ]
-     ],
-     "note": "salted",
+     "note": "",
      "flagged": false
     }
    ]
@@ -1234,32 +1613,72 @@
      "gathered": false,
      "recipes": [
       [
-       "honey",
        "bread",
        "cheese",
-       "dye"
+       "sugar",
+       "fruit"
       ]
      ],
-     "note": "dye colors the icing",
+     "note": "cheesecakes and fruit tarts",
      "flagged": false
     }
    ]
   },
   {
    "name": "juice",
-   "tier": 2,
+   "tier": 1,
    "raw": false,
    "perishable": true,
    "sources": [
     {
-     "building": "Kitchen",
+     "building": "Brewery",
      "gathered": false,
      "recipes": [
       [
        "fruit"
       ]
      ],
-     "note": "",
+     "note": "pressed",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "grog",
+   "tier": 2,
+   "raw": false,
+   "perishable": true,
+   "sources": [
+    {
+     "building": "Brewery",
+     "gathered": false,
+     "recipes": [
+      [
+       "sugar",
+       "water"
+      ]
+     ],
+     "note": "a rough sugar brew",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "mead",
+   "tier": 2,
+   "raw": false,
+   "perishable": true,
+   "sources": [
+    {
+     "building": "Brewery",
+     "gathered": false,
+     "recipes": [
+      [
+       "honey",
+       "woodenware"
+      ]
+     ],
+     "note": "honey wine aged in casks",
      "flagged": false
     }
    ]
@@ -1271,19 +1690,16 @@
    "perishable": true,
    "sources": [
     {
-     "building": "Kitchen",
+     "building": "Brewery",
      "gathered": false,
      "recipes": [
       [
        "grain",
-       "pottery"
-      ],
-      [
-       "mushrooms",
-       "pottery"
+       "herbs",
+       "woodenware"
       ]
      ],
-     "note": "Brewery upgrade; pottery is the jar; or mushroom beer",
+     "note": "herbs are the gruit; brewed and kept in casks",
      "flagged": false
     }
    ]
@@ -1295,45 +1711,105 @@
    "perishable": true,
    "sources": [
     {
-     "building": "Kitchen",
+     "building": "Brewery",
      "gathered": false,
      "recipes": [
       [
        "fruit",
-       "pottery"
+       "woodenware"
       ]
      ],
-     "note": "Brewery upgrade; pottery is the jar",
+     "note": "aged in casks",
      "flagged": false
     }
    ]
   },
   {
-   "name": "gruel",
-   "tier": 2,
+   "name": "moonshine",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Brewery",
+     "gathered": false,
+     "recipes": [
+      [
+       "grog",
+       "coal"
+      ],
+      [
+       "mead",
+       "coal"
+      ]
+     ],
+     "note": "grog or mead distilled over a coal fire",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "mulled wine",
+   "tier": 4,
    "raw": false,
    "perishable": true,
    "sources": [
     {
-     "building": "Kitchen",
+     "building": "Brewery",
      "gathered": false,
      "recipes": [
       [
-       "grain",
-       "water"
-      ],
-      [
-       "mushrooms",
-       "water"
+       "wine",
+       "honey",
+       "herbs"
       ]
      ],
-     "note": "or mushroom gruel",
+     "note": "served hot",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "liqueur",
+   "tier": 4,
+   "raw": false,
+   "perishable": true,
+   "sources": [
+    {
+     "building": "Brewery",
+     "gathered": false,
+     "recipes": [
+      [
+       "moonshine",
+       "juice",
+       "sugar"
+      ]
+     ],
+     "note": "the refined one",
      "flagged": false
     }
    ]
   },
   {
    "name": "charms",
+   "tier": 1,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Shrine",
+     "gathered": false,
+     "recipes": [
+      [
+       "wood",
+       "herbs"
+      ]
+     ],
+     "note": "carved wood stuffed with herbs",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "incense",
    "tier": 3,
    "raw": false,
    "sources": [
@@ -1342,11 +1818,48 @@
      "gathered": false,
      "recipes": [
       [
-       "woodenware",
+       "sweet resin",
        "herbs"
       ]
      ],
-     "note": "carved wooden charms stuffed with herbs: the Museum's Talismans, spirit essence, and the Spirit blessings",
+     "note": "burnt resin and herbs: a costly temple luxury",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "candles",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Shrine",
+     "gathered": false,
+     "recipes": [
+      [
+       "honey"
+      ]
+     ],
+     "note": "beeswax",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "holy water",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Shrine",
+     "gathered": false,
+     "recipes": [
+      [
+       "water",
+       "charms"
+      ]
+     ],
+     "note": "water blessed with charms",
      "flagged": false
     }
    ]
@@ -1362,10 +1875,11 @@
      "recipes": [
       [
        "charms",
-       "oil"
+       "holy water",
+       "incense"
       ]
      ],
-     "note": ": charms steeped in oil (was sweets + oil)",
+     "note": "the whole rite distilled",
      "flagged": false
     }
    ]
@@ -1381,10 +1895,11 @@
      "recipes": [
       [
        "parchment",
+       "ink",
        "potion"
       ]
      ],
-     "note": "spells inked on parchment with a potion: the Laboratory's Spellbooks, and the scroll battle items",
+     "note": "a spell inked with a potion",
      "flagged": false
     }
    ]
@@ -1399,11 +1914,11 @@
      "gathered": false,
      "recipes": [
       [
-       "iron",
+       "machinery",
        "glassware"
       ]
      ],
-     "note": "",
+     "note": "a spark engine sealed in glass: storm in a jar",
      "flagged": false
     }
    ]
@@ -1418,11 +1933,12 @@
      "gathered": false,
      "recipes": [
       [
-       "potion",
-       "water"
+       "gems",
+       "salt",
+       "fertilizer"
       ]
      ],
-     "note": "",
+     "note": "a gem frozen in saltpetre and salt, the old freezing mix",
      "flagged": false
     }
    ]
@@ -1437,11 +1953,12 @@
      "gathered": false,
      "recipes": [
       [
-       "spirits",
-       "stone"
+       "bombs",
+       "moonshine",
+       "jewelry"
       ]
      ],
-     "note": "",
+     "note": "powder and spirit kindled in a set jewel",
      "flagged": false
     }
    ]
@@ -1456,1065 +1973,201 @@
      "gathered": false,
      "recipes": [
       [
-       "beasts",
-       "ink"
+       "poison",
+       "books",
+       "opium"
       ]
      ],
-     "note": "",
+     "note": "a poisoned dream read from forbidden pages",
      "flagged": false
     }
    ]
   },
   {
-   "name": "strong fertilizer",
-   "tier": 4,
+   "name": "parchment",
+   "tier": 1,
    "raw": false,
    "sources": [
     {
-     "building": "Laboratory",
+     "building": "Scriptorium",
      "gathered": false,
      "recipes": [
       [
-       "lightning essence",
-       "fertilizer"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    }
-   ]
-  }
- ],
- "gather": [
-  {
-   "building": "Farm",
-   "skill": "Nature",
-   "goods": [
-    {
-     "name": "vegetables",
-     "recipes": [],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "grain",
-     "recipes": [],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "flax",
-     "recipes": [],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "fruit",
-     "recipes": [],
-     "note": "orchard",
-     "flagged": false
-    },
-    {
-     "name": "flowers",
-     "recipes": [],
-     "note": "",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "building": "Pasture",
-   "skill": "Animal Handling",
-   "goods": [
-    {
-     "name": "milk",
-     "recipes": [
-      [
-       "vegetables"
-      ],
-      [
-       "grain"
-      ]
-     ],
-     "note": "fed vegetables or grain",
-     "flagged": false
-    },
-    {
-     "name": "wool",
-     "recipes": [
-      [
-       "vegetables"
-      ],
-      [
-       "grain"
-      ]
-     ],
-     "note": "fed vegetables or grain",
-     "flagged": false
-    },
-    {
-     "name": "honey",
-     "recipes": [
-      [
-       "flowers"
-      ]
-     ],
-     "note": "beehives",
-     "flagged": false
-    },
-    {
-     "name": "meat",
-     "recipes": [
-      [
-       "vegetables"
-      ],
-      [
-       "grain"
-      ]
-     ],
-     "note": "Pasture only: fed vegetables or grain",
-     "flagged": false
-    },
-    {
-     "name": "fertilizer",
-     "recipes": [],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "beasts",
-     "recipes": [
-      [
-       "cages",
-       "meat"
-      ]
-     ],
-     "note": "live animals, kept in cages and fed meat",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "building": "Hunter's Lodge",
-   "skill": "Survival",
-   "goods": [
-    {
-     "name": "hides",
-     "recipes": [],
-     "note": "Hunter's Lodge only",
-     "flagged": false
-    },
-    {
-     "name": "herbs",
-     "recipes": [],
-     "note": "herb gathering upgrade (the Herb Gatherer folded in)",
-     "flagged": false
-    },
-    {
-     "name": "fish",
-     "recipes": [],
-     "note": "fishing upgrade (the Fishery folded in)",
-     "flagged": false
-    },
-    {
-     "name": "mushrooms",
-     "recipes": [],
-     "note": ": new; food, perishable",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "building": "Work Yard",
-   "skill": "Athletics · Woodcutter + Well",
-   "goods": [
-    {
-     "name": "wood",
-     "recipes": [],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "water",
-     "recipes": [],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "sand",
-     "recipes": [],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "clay",
-     "recipes": [],
-     "note": ": dug beside the sand pit (was the Workshop's, from stone)",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "building": "Mine",
-   "skill": "Mining · Quarry merged in",
-   "goods": [
-    {
-     "name": "iron ore",
-     "recipes": [],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "gems",
-     "recipes": [],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "coal",
-     "recipes": [],
-     "note": "replaces charcoal",
-     "flagged": false
-    },
-    {
-     "name": "stone",
-     "recipes": [],
-     "note": "was hot stones",
-     "flagged": false
-    }
-   ]
-  }
- ],
- "make": [
-  {
-   "building": "Workshop",
-   "skill": "Crafting · wood",
-   "goods": [
-    {
-     "name": "woodenware",
-     "recipes": [
-      [
-       "wood"
-      ]
-     ],
-     "note": "plates, cups and barrels",
-     "flagged": false
-    },
-    {
-     "name": "planks",
-     "recipes": [
-      [
-       "wood"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "rope",
-     "recipes": [
-      [
-       "flax"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "practice weapons",
-     "recipes": [
-      [
-       "planks",
-       "rope"
-      ]
-     ],
-     "note": "worn out weekly",
-     "flagged": false
-    },
-    {
-     "name": "games",
-     "recipes": [
-      [
-       "planks"
-      ]
-     ],
-     "note": "dice (the card recipe from parchment went when parchment was tier 3; parchment is tier 2 again, the card recipe stays out)",
-     "flagged": false
-    },
-    {
-     "name": "parchment",
-     "recipes": [
-      [
        "hides"
       ],
       [
        "flax"
       ]
      ],
-     "note": "hides make parchment; flax makes linen paper",
-     "flagged": false
-    },
-    {
-     "name": "salt",
-     "recipes": [
-      [
-       "stone"
-      ]
-     ],
-     "note": "ground from rock salt; tier 3",
-     "flagged": false
-    },
-    {
-     "name": "pottery",
-     "recipes": [
-      [
-       "clay"
-      ]
-     ],
-     "note": "fired jugs, jars and dishes",
-     "flagged": false
-    },
-    {
-     "name": "bombs",
-     "recipes": [
-      [
-       "pottery",
-       "coal"
-      ]
-     ],
-     "note": "clay pots packed with coal dust: the Mine's Blasting, and the bomb battle items",
+     "note": "scraped hide or flax paper",
      "flagged": false
     }
    ]
   },
   {
-   "building": "Tailor",
-   "skill": "Tailoring · cloth",
-   "goods": [
+   "name": "ink",
+   "tier": 2,
+   "raw": false,
+   "sources": [
     {
-     "name": "linen",
-     "recipes": [
-      [
-       "flax"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "leather",
-     "recipes": [
-      [
-       "hides"
-      ]
-     ],
-     "note": "Tannery upgrade",
-     "flagged": false
-    },
-    {
-     "name": "basic clothes",
-     "recipes": [
-      [
-       "linen"
-      ],
-      [
-       "leather"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "boots",
-     "recipes": [
-      [
-       "leather",
-       "rope"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "cloak",
-     "recipes": [
-      [
-       "wool"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "gloves",
-     "recipes": [
-      [
-       "leather",
-       "wool"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "belts and clasps",
-     "recipes": [
-      [
-       "leather",
-       "iron",
-       "rope"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "fine clothes",
-     "recipes": [
-      [
-       "linen",
-       "dye",
-       "gems",
-       "leather"
-      ],
-      [
-       "wool",
-       "dye",
-       "gems"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "fine boots",
-     "recipes": [
-      [
-       "leather",
-       "belts and clasps",
-       "dye"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "building": "Smithy",
-   "skill": "Smithing · metal",
-   "goods": [
-    {
-     "name": "iron",
-     "recipes": [
-      [
-       "iron ore",
-       "wood"
-      ],
-      [
-       "iron ore",
-       "coal"
-      ]
-     ],
-     "note": "smelted over wood or coal",
-     "flagged": false
-    },
-    {
-     "name": "steel",
-     "recipes": [
-      [
-       "iron",
-       "coal"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "jewelry",
-     "recipes": [
-      [
-       "gems",
-       "dye"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "iron tools",
-     "recipes": [
-      [
-       "iron",
-       "planks"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "steel tools",
-     "recipes": [
-      [
-       "steel",
-       "planks"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "glassware",
-     "recipes": [
-      [
-       "sand",
-       "coal"
-      ]
-     ],
-     "note": "furnace",
-     "flagged": false
-    },
-    {
-     "name": "cages",
-     "recipes": [
-      [
-       "iron",
-       "rope"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "building": "Alchemy Lab",
-   "skill": "Alchemy · oils, herbs",
-   "goods": [
-    {
-     "name": "oil",
-     "recipes": [
-      [
-       "flowers"
-      ],
-      [
-       "fish"
-      ]
-     ],
-     "note": "pressed from flowers or rendered from fish",
-     "flagged": false
-    },
-    {
-     "name": "soap",
-     "recipes": [
-      [
-       "oil",
-       "flowers"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "dye",
-     "recipes": [
-      [
-       "flowers",
-       "salt"
-      ],
-      [
-       "mushrooms",
-       "salt"
-      ]
-     ],
-     "note": ": or mushroom dye",
-     "flagged": false
-    },
-    {
-     "name": "spirits",
-     "recipes": [
-      [
-       "beer"
-      ],
-      [
-       "wine"
-      ]
-     ],
-     "note": "Still upgrade",
-     "flagged": false
-    },
-    {
-     "name": "fragrance",
-     "recipes": [
-      [
-       "flowers",
-       "spirits",
-       "glassware"
-      ]
-     ],
-     "note": "perfume: flowers steeped in spirits, bottled",
-     "flagged": false
-    },
-    {
-     "name": "liqueur",
-     "recipes": [
-      [
-       "spirits",
-       "juice",
-       "honey"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "ink",
+     "building": "Scriptorium",
+     "gathered": false,
      "recipes": [
       [
        "coal",
        "oil"
       ]
      ],
-     "note": "carbon ink",
+     "note": "soot ink",
      "flagged": false
     }
    ]
   },
   {
-   "building": "Apothecary",
-   "skill": "Doctor · remedies",
-   "goods": [
+   "name": "books",
+   "tier": 3,
+   "raw": false,
+   "sources": [
     {
-     "name": "bandages",
-     "recipes": [
-      [
-       "linen"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "salve",
-     "recipes": [
-      [
-       "herbs",
-       "oil"
-      ]
-     ],
-     "note": "rubbed on",
-     "flagged": false
-    },
-    {
-     "name": "potion",
-     "recipes": [
-      [
-       "herbs",
-       "spirits",
-       "glassware"
-      ]
-     ],
-     "note": "drunk; glassware is the bottle",
-     "flagged": false
-    },
-    {
-     "name": "medicines",
-     "recipes": [
-      [
-       "bandages",
-       "salve",
-       "spirits"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "poison",
-     "recipes": [
-      [
-       "flowers",
-       "spirits"
-      ],
-      [
-       "mushrooms",
-       "spirits"
-      ]
-     ],
-     "note": "nightshade or toadstool steeped in spirits: the Discipline Yard's Venom, the Melee poisons and Coating: Melting",
-     "flagged": false
-    },
-    {
-     "name": "tea",
-     "recipes": [
-      [
-       "herbs",
-       "honey",
-       "milk",
-       "pottery"
-      ]
-     ],
-     "note": "milk tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (was herbs with juice or honey, tier 3)",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "building": "Kitchen",
-   "skill": "Cooking · food",
-   "goods": [
-    {
-     "name": "meal",
-     "recipes": [
-      [
-       "vegetables",
-       "meat",
-       "fish"
-      ],
-      [
-       "vegetables",
-       "mushrooms",
-       "fish"
-      ],
-      [
-       "vegetables",
-       "meat",
-       "mushrooms"
-      ]
-     ],
-     "note": ": vegetables and two of meat, fish and mushrooms",
-     "flagged": false
-    },
-    {
-     "name": "feast",
-     "recipes": [
-      [
-       "meal",
-       "bread",
-       "cheese"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "roast",
-     "recipes": [
-      [
-       "meat",
-       "salt",
-       "herbs",
-       "mushrooms"
-      ]
-     ],
-     "note": ": roast with herbs and mushrooms",
-     "flagged": false
-    },
-    {
-     "name": "bread",
-     "recipes": [
-      [
-       "grain",
-       "salt"
-      ]
-     ],
-     "note": "Bakery upgrade; salted",
-     "flagged": false
-    },
-    {
-     "name": "cheese",
-     "recipes": [
-      [
-       "milk",
-       "salt"
-      ]
-     ],
-     "note": "salted",
-     "flagged": false
-    },
-    {
-     "name": "sweets",
-     "recipes": [
-      [
-       "honey",
-       "bread",
-       "cheese",
-       "dye"
-      ]
-     ],
-     "note": "dye colors the icing",
-     "flagged": false
-    },
-    {
-     "name": "juice",
-     "recipes": [
-      [
-       "fruit"
-      ]
-     ],
-     "note": "",
-     "flagged": false
-    },
-    {
-     "name": "beer",
-     "recipes": [
-      [
-       "grain",
-       "pottery"
-      ],
-      [
-       "mushrooms",
-       "pottery"
-      ]
-     ],
-     "note": "Brewery upgrade; pottery is the jar; or mushroom beer",
-     "flagged": false
-    },
-    {
-     "name": "wine",
-     "recipes": [
-      [
-       "fruit",
-       "pottery"
-      ]
-     ],
-     "note": "Brewery upgrade; pottery is the jar",
-     "flagged": false
-    },
-    {
-     "name": "gruel",
-     "recipes": [
-      [
-       "grain",
-       "water"
-      ],
-      [
-       "mushrooms",
-       "water"
-      ]
-     ],
-     "note": "or mushroom gruel",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "building": "Shrine",
-   "skill": "Spirit",
-   "goods": [
-    {
-     "name": "charms",
-     "recipes": [
-      [
-       "woodenware",
-       "herbs"
-      ]
-     ],
-     "note": "carved wooden charms stuffed with herbs: the Museum's Talismans, spirit essence, and the Spirit blessings",
-     "flagged": false
-    },
-    {
-     "name": "spirit essence",
-     "recipes": [
-      [
-       "charms",
-       "oil"
-      ]
-     ],
-     "note": ": charms steeped in oil (was sweets + oil)",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "building": "Laboratory",
-   "skill": "Magic (the one Magic building)",
-   "goods": [
-    {
-     "name": "magic scrolls",
+     "building": "Scriptorium",
+     "gathered": false,
      "recipes": [
       [
        "parchment",
-       "potion"
+       "ink",
+       "leather"
       ]
      ],
-     "note": "spells inked on parchment with a potion: the Laboratory's Spellbooks, and the scroll battle items",
+     "note": "bound in leather",
      "flagged": false
-    },
+    }
+   ]
+  },
+  {
+   "name": "games",
+   "tier": 1,
+   "raw": false,
+   "sources": [
     {
-     "name": "lightning essence",
+     "building": "Atelier",
+     "gathered": false,
      "recipes": [
       [
-       "iron",
-       "glassware"
+       "parchment",
+       "wood"
       ]
      ],
-     "note": "",
+     "note": "cards, dice and boards",
      "flagged": false
-    },
+    }
+   ]
+  },
+  {
+   "name": "figurines",
+   "tier": 3,
+   "raw": false,
+   "sources": [
     {
-     "name": "frost essence",
+     "building": "Atelier",
+     "gathered": false,
      "recipes": [
       [
-       "potion",
-       "water"
+       "stone",
+       "dye"
       ]
      ],
-     "note": "",
+     "note": "carved stone, painted",
      "flagged": false
-    },
+    }
+   ]
+  },
+  {
+   "name": "instruments",
+   "tier": 2,
+   "raw": false,
+   "sources": [
     {
-     "name": "fire essence",
+     "building": "Atelier",
+     "gathered": false,
      "recipes": [
       [
-       "spirits",
-       "stone"
+       "planks",
+       "hides"
       ]
      ],
-     "note": "",
+     "note": "drums and lutes",
      "flagged": false
-    },
+    }
+   ]
+  },
+  {
+   "name": "art",
+   "tier": 2,
+   "raw": false,
+   "sources": [
     {
-     "name": "dark essence",
+     "building": "Atelier",
+     "gathered": false,
      "recipes": [
       [
-       "beasts",
+       "parchment",
        "ink"
       ]
      ],
-     "note": "",
+     "note": "ink drawings on parchment",
      "flagged": false
-    },
+    }
+   ]
+  },
+  {
+   "name": "fine art",
+   "tier": 4,
+   "raw": false,
+   "sources": [
     {
-     "name": "strong fertilizer",
+     "building": "Atelier",
+     "gathered": false,
      "recipes": [
       [
-       "lightning essence",
-       "fertilizer"
+       "velvet",
+       "dye",
+       "oil"
       ]
      ],
-     "note": "",
+     "note": "an oil painting on velvet: art two tiers up",
      "flagged": false
     }
    ]
   }
  ],
- "buildMaterials": {
-  "wood": 1,
-  "planks": 2,
-  "stone": 2,
-  "iron": 3,
-  "clay": 3,
-  "steel": 4,
-  "glassware": 4
- },
  "needs": {
-  "Hygiene": [
-   {
-    "tier": 1,
-    "label": "Hot bath",
-    "goods": [
-     "wood"
-    ]
-   },
-   {
-    "tier": 2,
-    "label": "Soap",
-    "goods": [
-     "soap"
-    ]
-   },
-   {
-    "tier": 2,
-    "label": "Very hot bath",
-    "goods": [
-     "coal"
-    ]
-   },
-   {
-    "tier": 2,
-    "label": "Bath oil",
-    "goods": [
-     "oil"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Towels",
-    "goods": [
-     "wool"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Bath salts",
-    "goods": [
-     "salt"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Wash basins",
-    "goods": [
-     "pottery"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Steam room",
-    "goods": [
-     "fire essence"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Hair dye",
-    "goods": [
-     "dye"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Perfume",
-    "goods": [
-     "fragrance"
-    ]
-   }
-  ],
   "Food": [
    {
     "tier": 1,
-    "label": "Raw vegetables",
+    "label": "Vegetables",
     "goods": [
      "vegetables"
     ]
    },
    {
     "tier": 2,
-    "label": "Fish",
+    "label": "Soup",
     "goods": [
-     "fish"
+     "soup"
     ]
    },
    {
     "tier": 2,
-    "label": "Fruit",
-    "goods": [
-     "fruit"
-    ]
-   },
-   {
-    "tier": 2,
-    "label": "Mushrooms",
-    "goods": [
-     "mushrooms"
-    ]
-   },
-   {
-    "tier": 3,
     "label": "Meal",
     "goods": [
      "meal"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Meat",
+    "goods": [
+     "meat"
     ]
    },
    {
@@ -2526,9 +2179,16 @@
    },
    {
     "tier": 3,
-    "label": "Cheese",
+    "label": "Jerky",
     "goods": [
-     "cheese"
+     "jerky"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Preserved food",
+    "goods": [
+     "preserved food"
     ]
    },
    {
@@ -2577,9 +2237,9 @@
    },
    {
     "tier": 2,
-    "label": "Woodenware",
+    "label": "Grog",
     "goods": [
-     "woodenware"
+     "grog"
     ]
    },
    {
@@ -2598,9 +2258,9 @@
    },
    {
     "tier": 3,
-    "label": "Glassware",
+    "label": "Mead",
     "goods": [
-     "glassware"
+     "mead"
     ]
    },
    {
@@ -2612,9 +2272,9 @@
    },
    {
     "tier": 4,
-    "label": "Tea",
+    "label": "Mulled wine",
     "goods": [
-     "tea"
+     "mulled wine"
     ]
    },
    {
@@ -2622,6 +2282,78 @@
     "label": "Iced drinks",
     "goods": [
      "frost essence"
+    ]
+   }
+  ],
+  "Hygiene": [
+   {
+    "tier": 1,
+    "label": "Hot bath",
+    "goods": [
+     "wood"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Very hot bath",
+    "goods": [
+     "coal"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Bath oil",
+    "goods": [
+     "oil"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Lye wash",
+    "goods": [
+     "lye"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Soap",
+    "goods": [
+     "soap"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Incense",
+    "goods": [
+     "incense"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Towels",
+    "goods": [
+     "wool"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Perfume",
+    "goods": [
+     "fragrance"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Lotions",
+    "goods": [
+     "lotions"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Steam room",
+    "goods": [
+     "fire essence"
     ]
    }
   ],
@@ -2649,16 +2381,9 @@
    },
    {
     "tier": 2,
-    "label": "Leather",
+    "label": "Hats",
     "goods": [
-     "leather"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Belts and clasps",
-    "goods": [
-     "belts and clasps"
+     "hats"
     ]
    },
    {
@@ -2676,6 +2401,13 @@
     ]
    },
    {
+    "tier": 3,
+    "label": "Buckles",
+    "goods": [
+     "buckles"
+    ]
+   },
+   {
     "tier": 4,
     "label": "Fine clothes",
     "goods": [
@@ -2684,16 +2416,16 @@
    },
    {
     "tier": 4,
-    "label": "Jewelry",
+    "label": "Fine boots",
     "goods": [
-     "jewelry"
+     "fine boots"
     ]
    },
    {
     "tier": 4,
-    "label": "Fine boots",
+    "label": "Mail",
     "goods": [
-     "fine boots"
+     "mail"
     ]
    }
   ],
@@ -2728,23 +2460,23 @@
    },
    {
     "tier": 3,
-    "label": "Potions",
+    "label": "Potion",
     "goods": [
      "potion"
     ]
    },
    {
     "tier": 3,
-    "label": "Surgery",
+    "label": "Wound wash",
     "goods": [
-     "iron tools"
+     "moonshine"
     ]
    },
    {
     "tier": 3,
-    "label": "Spirits",
+    "label": "Holy water",
     "goods": [
-     "spirits"
+     "holy water"
     ]
    },
    {
@@ -2765,20 +2497,17 @@
     "tier": 4,
     "label": "Prosthetics",
     "goods": [
-     "steel tools"
+     "machinery"
     ]
    }
   ],
   "Entertainment": [
    {
     "tier": 1,
-    "label": "Common Room",
-    "goods": []
-   },
-   {
-    "tier": 2,
-    "label": "Den",
-    "goods": []
+    "label": "Smokeleaf",
+    "goods": [
+     "smokeleaf"
+    ]
    },
    {
     "tier": 2,
@@ -2789,34 +2518,52 @@
    },
    {
     "tier": 2,
-    "label": "Drums",
+    "label": "Art",
     "goods": [
-     "hides"
+     "art"
+    ]
+   },
+   {
+    "tier": 2,
+    "label": "Pipeweed",
+    "goods": [
+     "pipeweed"
     ]
    },
    {
     "tier": 3,
-    "label": "Brawling Cage",
-    "goods": []
-   },
-   {
-    "tier": 3,
-    "label": "Reading",
+    "label": "Sweet resin",
     "goods": [
-     "magic scrolls"
+     "sweet resin"
     ]
    },
    {
     "tier": 3,
-    "label": "Fortune Telling",
+    "label": "Instruments",
     "goods": [
-     "charms"
+     "instruments"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Figurines",
+    "goods": [
+     "figurines"
     ]
    },
    {
     "tier": 4,
-    "label": "Theatre",
-    "goods": []
+    "label": "Opium den",
+    "goods": [
+     "opium"
+    ]
+   },
+   {
+    "tier": 4,
+    "label": "Fine art",
+    "goods": [
+     "fine art"
+    ]
    },
    {
     "tier": 4,
@@ -2824,19 +2571,35 @@
     "goods": [
      "lightning essence"
     ]
+   }
+  ],
+  "Quarters": [
+   {
+    "tier": 1,
+    "label": "Hides",
+    "goods": [
+     "hides"
+    ]
    },
    {
-    "tier": 4,
-    "label": "Painting",
+    "tier": 2,
+    "label": "Furniture",
     "goods": [
-     "ink"
+     "furniture"
+    ]
+   },
+   {
+    "tier": 3,
+    "label": "Cushions",
+    "goods": [
+     "cushions"
     ]
    },
    {
     "tier": 4,
-    "label": "Gem Lights",
+    "label": "Luxury furniture",
     "goods": [
-     "gems"
+     "luxury furniture"
     ]
    }
   ]
@@ -2845,7 +2608,7 @@
   "Food": [
    {
     "tier": 1,
-    "label": "Turnips",
+    "label": "Raw vegetables",
     "goods": [
      "vegetables"
     ]
@@ -2866,9 +2629,9 @@
    },
    {
     "tier": 2,
-    "label": "Fish",
+    "label": "Grog",
     "goods": [
-     "fish"
+     "grog"
     ]
    },
    {
@@ -2880,9 +2643,9 @@
    },
    {
     "tier": 2,
-    "label": "Wooden bowls",
+    "label": "Fish",
     "goods": [
-     "woodenware"
+     "fish"
     ]
    },
    {
@@ -2929,16 +2692,16 @@
    },
    {
     "tier": 4,
-    "label": "Glassware",
+    "label": "Wine",
     "goods": [
-     "glassware"
+     "wine"
     ]
    },
    {
     "tier": 4,
-    "label": "Wine",
+    "label": "Preserved food",
     "goods": [
-     "wine"
+     "preserved food"
     ]
    }
   ],
@@ -3052,9 +2815,9 @@
    },
    {
     "tier": 1,
-    "label": "Linen rags",
+    "label": "Rags",
     "goods": [
-     "linen"
+     "rags"
     ]
    },
    {
@@ -3066,9 +2829,9 @@
    },
    {
     "tier": 2,
-    "label": "Soap",
+    "label": "Cots",
     "goods": [
-     "soap"
+     "furniture"
     ]
    },
    {
@@ -3087,14 +2850,14 @@
    },
    {
     "tier": 3,
-    "label": "Wool blankets",
+    "label": "Cushions",
     "goods": [
-     "wool"
+     "cushions"
     ]
    },
    {
     "tier": 3,
-    "label": "Potions",
+    "label": "Potion",
     "goods": [
      "potion"
     ]
@@ -3108,9 +2871,9 @@
    },
    {
     "tier": 3,
-    "label": "Boots",
+    "label": "Soap",
     "goods": [
-     "boots"
+     "soap"
     ]
    },
    {
@@ -3122,9 +2885,9 @@
    },
    {
     "tier": 4,
-    "label": "Herbal tea",
+    "label": "Balm for the lash",
     "goods": [
-     "tea"
+     "lotions"
     ]
    },
    {
@@ -3143,216 +2906,792 @@
    }
   ]
  },
- "prestige": {
-  "Library": [
-   {
-    "tier": 2,
-    "label": "Copying",
-    "goods": [
-     "parchment"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Arcane Archive",
-    "goods": [
-     "magic scrolls"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Annals",
-    "goods": [
-     "ink"
-    ]
-   }
-  ],
-  "Colosseum": [
-   {
-    "tier": 2,
-    "label": "Cutmen",
-    "goods": [
-     "bandages"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Armed Bouts",
-    "goods": [
-     "practice weapons"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Beast Fights",
-    "goods": [
-     "beasts"
-    ]
-   }
-  ],
-  "Salon": [
-   {
-    "tier": 2,
-    "label": "Gaming Tables",
-    "goods": [
-     "games"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Wine Service",
-    "goods": [
-     "wine"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Perfumed Rooms",
-    "goods": [
-     "fragrance"
-    ]
-   }
-  ],
-  "Armory": [
-   {
-    "tier": 2,
-    "label": "Oiling",
-    "goods": [
-     "oil"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Refitting",
-    "goods": [
-     "belts and clasps"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Tempering",
-    "goods": [
-     "fire essence"
-    ]
-   }
-  ],
-  "Museum": [
-   {
-    "tier": 2,
-    "label": "Draping",
-    "goods": [
-     "linen"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Talismans",
-    "goods": [
-     "charms"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Jewel Cases",
-    "goods": [
-     "jewelry"
-    ]
-   }
-  ],
-  "Garden": [
-   {
-    "tier": 2,
-    "label": "Running Water",
-    "goods": [
-     "water"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Fertilizing",
-    "goods": [
-     "fertilizer"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Rich Soil",
-    "goods": [
-     "strong fertilizer"
-    ]
-   }
-  ],
-  "Zoo": [
-   {
-    "tier": 2,
-    "label": "Grazing",
-    "goods": [
-     "vegetables"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Feeding",
-    "goods": [
-     "meat"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "New Stock",
-    "goods": [
-     "beasts"
-    ]
-   }
-  ],
-  "Guild Hall": [
-   {
-    "tier": 2,
-    "label": "Carpets",
-    "goods": [
-     "linen"
-    ]
-   },
-   {
-    "tier": 3,
-    "label": "Guest Ale",
-    "goods": [
-     "beer"
-    ]
-   },
-   {
-    "tier": 4,
-    "label": "Sweetmeats",
-    "goods": [
-     "sweets"
-    ]
-   }
-  ]
+ "quarters": {
+  "picks": 2,
+  "pools": {
+   "2": [
+    "rugs",
+    "candles",
+    "wool",
+    "linen",
+    "pottery",
+    "woodenware",
+    "flowers",
+    "fruit",
+    "parchment",
+    "ink",
+    "games",
+    "charms",
+    "instruments",
+    "art",
+    "hats",
+    "boots",
+    "practice weapons",
+    "leather",
+    "pipeweed",
+    "mead"
+   ],
+   "3": [
+    "velvet",
+    "figurines",
+    "glassware",
+    "armaments",
+    "cloak",
+    "gloves",
+    "buckles",
+    "incense",
+    "soap",
+    "wine",
+    "moonshine",
+    "sweet resin",
+    "holy water",
+    "potion",
+    "cages",
+    "poison",
+    "bombs",
+    "dye",
+    "iron tools",
+    "honey"
+   ],
+   "4": [
+    "fine art",
+    "jewelry",
+    "gems",
+    "fine clothes",
+    "fine boots",
+    "mail",
+    "fragrance",
+    "lotions",
+    "liqueur",
+    "tea",
+    "sweets",
+    "opium",
+    "beasts",
+    "steel tools",
+    "medicines",
+    "books",
+    "magic scrolls"
+   ]
+  }
  },
+ "toggles": [
+  {
+   "building": "Library",
+   "tier": 2,
+   "label": "Copying",
+   "good": "parchment"
+  },
+  {
+   "building": "Library",
+   "tier": 3,
+   "label": "Reading Room",
+   "good": "books"
+  },
+  {
+   "building": "Library",
+   "tier": 4,
+   "label": "Arcane Archive",
+   "good": "magic scrolls"
+  },
+  {
+   "building": "Colosseum",
+   "tier": 2,
+   "label": "Arena Sand",
+   "good": "sand"
+  },
+  {
+   "building": "Colosseum",
+   "tier": 3,
+   "label": "Armed Bouts",
+   "good": "armaments"
+  },
+  {
+   "building": "Colosseum",
+   "tier": 4,
+   "label": "Beast Fights",
+   "good": "beasts"
+  },
+  {
+   "building": "Salon",
+   "tier": 2,
+   "label": "Gaming Tables",
+   "good": "games"
+  },
+  {
+   "building": "Salon",
+   "tier": 3,
+   "label": "Musicians",
+   "good": "instruments"
+  },
+  {
+   "building": "Salon",
+   "tier": 4,
+   "label": "Perfumed Rooms",
+   "good": "fragrance"
+  },
+  {
+   "building": "Armory",
+   "tier": 2,
+   "label": "Oiling",
+   "good": "oil"
+  },
+  {
+   "building": "Armory",
+   "tier": 3,
+   "label": "Refitting",
+   "good": "buckles"
+  },
+  {
+   "building": "Armory",
+   "tier": 4,
+   "label": "Mail Coats",
+   "good": "mail"
+  },
+  {
+   "building": "Museum",
+   "tier": 2,
+   "label": "Sketches",
+   "good": "art"
+  },
+  {
+   "building": "Museum",
+   "tier": 3,
+   "label": "Talismans",
+   "good": "charms"
+  },
+  {
+   "building": "Museum",
+   "tier": 4,
+   "label": "Portrait Gallery",
+   "good": "fine art"
+  },
+  {
+   "building": "Garden",
+   "tier": 2,
+   "label": "Compost",
+   "good": "fertilizer"
+  },
+  {
+   "building": "Garden",
+   "tier": 3,
+   "label": "Statuary",
+   "good": "figurines"
+  },
+  {
+   "building": "Garden",
+   "tier": 4,
+   "label": "Crystal Grotto",
+   "good": "gems"
+  },
+  {
+   "building": "Zoo",
+   "tier": 2,
+   "label": "Feeding",
+   "good": "meat"
+  },
+  {
+   "building": "Zoo",
+   "tier": 3,
+   "label": "Enclosures",
+   "good": "cages"
+  },
+  {
+   "building": "Zoo",
+   "tier": 4,
+   "label": "New Stock",
+   "good": "beasts"
+  },
+  {
+   "building": "Guild Hall",
+   "tier": 2,
+   "label": "Carpets",
+   "good": "rugs"
+  },
+  {
+   "building": "Guild Hall",
+   "tier": 3,
+   "label": "Velvet Banners",
+   "good": "velvet"
+  },
+  {
+   "building": "Guild Hall",
+   "tier": 4,
+   "label": "Grand Hall",
+   "good": "luxury furniture"
+  },
+  {
+   "building": "Farm",
+   "tier": 2,
+   "label": "Fertilizing",
+   "good": "fertilizer"
+  },
+  {
+   "building": "Farm",
+   "tier": 3,
+   "label": "Straw Hats",
+   "good": "hats"
+  },
+  {
+   "building": "Farm",
+   "tier": 4,
+   "label": "Steel Ploughs",
+   "good": "steel tools"
+  },
+  {
+   "building": "Pasture",
+   "tier": 2,
+   "label": "Mash",
+   "good": "gruel"
+  },
+  {
+   "building": "Pasture",
+   "tier": 3,
+   "label": "Salt Lick",
+   "good": "salt"
+  },
+  {
+   "building": "Pasture",
+   "tier": 4,
+   "label": "Blessed Herd",
+   "good": "spirit essence"
+  },
+  {
+   "building": "Hunter's Lodge",
+   "tier": 2,
+   "label": "Snares",
+   "good": "rope"
+  },
+  {
+   "building": "Hunter's Lodge",
+   "tier": 3,
+   "label": "Cage Traps",
+   "good": "cages"
+  },
+  {
+   "building": "Hunter's Lodge",
+   "tier": 4,
+   "label": "Steel Traps",
+   "good": "steel tools"
+  },
+  {
+   "building": "Work Yard",
+   "tier": 2,
+   "label": "Work Boots",
+   "good": "boots"
+  },
+  {
+   "building": "Work Yard",
+   "tier": 3,
+   "label": "Work Gloves",
+   "good": "gloves"
+  },
+  {
+   "building": "Work Yard",
+   "tier": 4,
+   "label": "Hobnailed Boots",
+   "good": "fine boots"
+  },
+  {
+   "building": "Mine",
+   "tier": 2,
+   "label": "Candles",
+   "good": "candles"
+  },
+  {
+   "building": "Mine",
+   "tier": 3,
+   "label": "Blasting",
+   "good": "bombs"
+  },
+  {
+   "building": "Mine",
+   "tier": 4,
+   "label": "Hoists",
+   "good": "machinery"
+  },
+  {
+   "building": "Workshop",
+   "tier": 2,
+   "label": "Blueprints",
+   "good": "parchment"
+  },
+  {
+   "building": "Workshop",
+   "tier": 3,
+   "label": "Iron Tools",
+   "good": "iron tools"
+  },
+  {
+   "building": "Workshop",
+   "tier": 4,
+   "label": "Steel Tools",
+   "good": "steel tools"
+  },
+  {
+   "building": "Tailor",
+   "tier": 2,
+   "label": "Fulling",
+   "good": "lye"
+  },
+  {
+   "building": "Tailor",
+   "tier": 3,
+   "label": "Dye Vats",
+   "good": "dye"
+  },
+  {
+   "building": "Tailor",
+   "tier": 4,
+   "label": "Mechanical Looms",
+   "good": "machinery"
+  },
+  {
+   "building": "Smithy",
+   "tier": 2,
+   "label": "Coal Hearth",
+   "good": "coal"
+  },
+  {
+   "building": "Smithy",
+   "tier": 3,
+   "label": "Smith's Gloves",
+   "good": "gloves"
+  },
+  {
+   "building": "Smithy",
+   "tier": 4,
+   "label": "Fire Forge",
+   "good": "fire essence"
+  },
+  {
+   "building": "Alchemy Lab",
+   "tier": 2,
+   "label": "Crucibles",
+   "good": "pottery"
+  },
+  {
+   "building": "Alchemy Lab",
+   "tier": 3,
+   "label": "Glassware",
+   "good": "glassware"
+  },
+  {
+   "building": "Alchemy Lab",
+   "tier": 4,
+   "label": "Catalysts",
+   "good": "dark essence"
+  },
+  {
+   "building": "Apothecary",
+   "tier": 2,
+   "label": "Wooden Mortars",
+   "good": "woodenware"
+  },
+  {
+   "building": "Apothecary",
+   "tier": 3,
+   "label": "Tinctures",
+   "good": "moonshine"
+  },
+  {
+   "building": "Apothecary",
+   "tier": 4,
+   "label": "Blessed Remedies",
+   "good": "spirit essence"
+  },
+  {
+   "building": "Kitchen",
+   "tier": 2,
+   "label": "Firewood",
+   "good": "wood"
+  },
+  {
+   "building": "Kitchen",
+   "tier": 3,
+   "label": "Crockery",
+   "good": "pottery"
+  },
+  {
+   "building": "Kitchen",
+   "tier": 4,
+   "label": "Ice Cellar",
+   "good": "frost essence"
+  },
+  {
+   "building": "Brewery",
+   "tier": 2,
+   "label": "Priming Sugar",
+   "good": "sugar"
+  },
+  {
+   "building": "Brewery",
+   "tier": 3,
+   "label": "Bottling",
+   "good": "glassware"
+  },
+  {
+   "building": "Brewery",
+   "tier": 4,
+   "label": "Lagering",
+   "good": "frost essence"
+  },
+  {
+   "building": "Shrine",
+   "tier": 2,
+   "label": "Votive Candles",
+   "good": "candles"
+  },
+  {
+   "building": "Shrine",
+   "tier": 3,
+   "label": "Incense",
+   "good": "incense"
+  },
+  {
+   "building": "Shrine",
+   "tier": 4,
+   "label": "Holy Unguents",
+   "good": "lotions"
+  },
+  {
+   "building": "Laboratory",
+   "tier": 3,
+   "label": "Reagents",
+   "good": "potion"
+  },
+  {
+   "building": "Laboratory",
+   "tier": 4,
+   "label": "Focus Gems",
+   "good": "gems"
+  },
+  {
+   "building": "Scriptorium",
+   "tier": 2,
+   "label": "Candlelight",
+   "good": "candles"
+  },
+  {
+   "building": "Scriptorium",
+   "tier": 3,
+   "label": "Book Clasps",
+   "good": "buckles"
+  },
+  {
+   "building": "Scriptorium",
+   "tier": 4,
+   "label": "Jeweled Covers",
+   "good": "jewelry"
+  },
+  {
+   "building": "Atelier",
+   "tier": 2,
+   "label": "Egg Tempera",
+   "good": "eggs"
+  },
+  {
+   "building": "Atelier",
+   "tier": 3,
+   "label": "Pigments",
+   "good": "dye"
+  },
+  {
+   "building": "Atelier",
+   "tier": 4,
+   "label": "Lapis Blue",
+   "good": "gems"
+  },
+  {
+   "building": "Torture Chamber",
+   "tier": 2,
+   "label": "Whips",
+   "good": "leather"
+  },
+  {
+   "building": "Torture Chamber",
+   "tier": 3,
+   "label": "Truth Serum",
+   "good": "poison"
+  },
+  {
+   "building": "Torture Chamber",
+   "tier": 4,
+   "label": "Shock",
+   "good": "lightning essence"
+  },
+  {
+   "building": "Captive Market",
+   "tier": 2,
+   "label": "Clean Smocks",
+   "good": "basic clothes"
+  },
+  {
+   "building": "Captive Market",
+   "tier": 3,
+   "label": "Washed for Sale",
+   "good": "soap"
+  },
+  {
+   "building": "Captive Market",
+   "tier": 4,
+   "label": "Dressed for Sale",
+   "good": "fine clothes"
+  },
+  {
+   "building": "Broker's Hall",
+   "tier": 2,
+   "label": "Pipe Smoke",
+   "good": "pipeweed"
+  },
+  {
+   "building": "Broker's Hall",
+   "tier": 3,
+   "label": "Resin Hookahs",
+   "good": "sweet resin"
+  },
+  {
+   "building": "Broker's Hall",
+   "tier": 4,
+   "label": "Fine Liqueur",
+   "good": "liqueur"
+  },
+  {
+   "building": "War Room",
+   "tier": 2,
+   "label": "Maps",
+   "good": "parchment"
+  },
+  {
+   "building": "War Room",
+   "tier": 3,
+   "label": "War Table",
+   "good": "figurines"
+  },
+  {
+   "building": "War Room",
+   "tier": 4,
+   "label": "Field Surgeons",
+   "good": "medicines"
+  },
+  {
+   "building": "Inn",
+   "tier": 2,
+   "label": "Free Grog",
+   "good": "grog"
+  },
+  {
+   "building": "Inn",
+   "tier": 3,
+   "label": "Ale",
+   "good": "beer"
+  },
+  {
+   "building": "Inn",
+   "tier": 4,
+   "label": "Feast",
+   "good": "feast"
+  },
+  {
+   "building": "Training Ground",
+   "tier": 2,
+   "label": "Sparring",
+   "good": "practice weapons"
+  },
+  {
+   "building": "Training Ground",
+   "tier": 3,
+   "label": "Manuals",
+   "good": "books"
+  },
+  {
+   "building": "Training Ground",
+   "tier": 4,
+   "label": "Armoured Drill",
+   "good": "mail"
+  },
+  {
+   "building": "Training Pit",
+   "tier": 2,
+   "label": "Leashes",
+   "good": "rope"
+  },
+  {
+   "building": "Training Pit",
+   "tier": 3,
+   "label": "Weapons Drill",
+   "good": "armaments"
+  },
+  {
+   "building": "Training Pit",
+   "tier": 4,
+   "label": "Opium Haze",
+   "good": "opium"
+  },
+  {
+   "building": "Contracts Office",
+   "tier": 2,
+   "label": "Ink and Seals",
+   "good": "ink"
+  },
+  {
+   "building": "Contracts Office",
+   "tier": 3,
+   "label": "Wine",
+   "good": "wine"
+  },
+  {
+   "building": "Contracts Office",
+   "tier": 4,
+   "label": "Tea",
+   "good": "tea"
+  },
+  {
+   "building": "Embassy",
+   "tier": 2,
+   "label": "Sealed Letters",
+   "good": "ink"
+  },
+  {
+   "building": "Embassy",
+   "tier": 3,
+   "label": "Diplomatic Wine",
+   "good": "wine"
+  },
+  {
+   "building": "Embassy",
+   "tier": 4,
+   "label": "Gifts of State",
+   "good": "jewelry"
+  }
+ ],
+ "buildMaterials": {
+  "wood": 1,
+  "stone": 1,
+  "clay": 1,
+  "bricks": 2,
+  "iron": 2,
+  "planks": 2,
+  "furniture": 2,
+  "glassware": 3,
+  "steel": 3,
+  "rugs": 3,
+  "velvet": 3,
+  "machinery": 4,
+  "luxury furniture": 4
+ },
+ "materialLines": {
+  "Yard": {
+   "buildings": [
+    "Farm",
+    "Pasture",
+    "Hunter's Lodge",
+    "Work Yard",
+    "Mine"
+   ],
+   "tiers": [
+    [
+     "wood",
+     "clay"
+    ],
+    [
+     "planks",
+     "bricks"
+    ],
+    [
+     "steel",
+     "glassware"
+    ],
+    [
+     "machinery",
+     "steel"
+    ]
+   ]
+  },
+  "Works": {
+   "buildings": [
+    "Workshop",
+    "Tailor",
+    "Smithy",
+    "Alchemy Lab",
+    "Apothecary",
+    "Kitchen",
+    "Brewery",
+    "Shrine",
+    "Laboratory",
+    "Scriptorium",
+    "Atelier",
+    "Forge",
+    "Arsenal",
+    "Warehouse"
+   ],
+   "tiers": [
+    [
+     "wood",
+     "stone"
+    ],
+    [
+     "bricks",
+     "iron"
+    ],
+    [
+     "steel",
+     "glassware"
+    ],
+    [
+     "machinery",
+     "glassware"
+    ]
+   ]
+  },
+  "Halls": {
+   "buildings": null,
+   "tiers": [
+    [
+     "wood",
+     "clay"
+    ],
+    [
+     "planks",
+     "furniture"
+    ],
+    [
+     "rugs",
+     "velvet"
+    ],
+    [
+     "luxury furniture",
+     "rugs"
+    ]
+   ]
+  }
+ },
+ "notMade": [
+  "winterwear"
+ ],
  "categories": [
   {
    "name": "Prestige",
-   "note": "Capped output: a set slot count. One relic slot each (the tier-2 global upgrade). A unique soft-capped bonus, about 20% of the building's Prestige."
+   "note": "One Job slot each (made the Colosseum's 1 as well). One relic slot each (the tier-2 global upgrade). A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed (point 557): each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore."
   },
   {
    "name": "Gatherers",
-   "note": "Unlimited Job slots. Each starts with one good; every other good is a yield upgrade, at the tier it is first needed."
+   "note": "Unlimited Job slots; every one opens at T1 (point 526). Build gives the first good; every other good is a yield upgrade at its tier. One toggle a tier from T2."
   },
   {
    "name": "Workshops",
-   "note": "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles: the Laboratory (any Magic merc) comes at tier 3 and makes magic scrolls, then the four element essences and strong fertilizer as tier-4 recipe upgrades, with three toggles; the Shrine (any Spirit merc) comes at tier 3 too and makes charms, then spirit essence as a tier-4 recipe upgrade, with three toggles."
+   "note": "Unlimited Job slots; every one opens at T1 except the Laboratory, at T3 (points 526, 547, 548). Build gives the first good; every other good is a recipe upgrade at its tier. One toggle a tier from T2 (the Laboratory's from T3)."
   },
   {
    "name": "Morale",
-   "note": "One core building per need, built from tier 1 (Morale research tree, apart from Production). Mercs consume a need's goods only through its building, and each good is a toggle bought as an upgrade at its need tier (the Goods tab's need tables). Morale Jobs have a set max, never unlimited."
+   "note": "One core building per need, built from tier 1. One staff Job each, max 1 (point 532). Mercs consume a need's goods only through its building: the T1 goods come with it, every later good is a toggle bought at its tier."
   },
   {
    "name": "Captives",
-   "note": "The thrall rework: the Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control against the thralls' summed Defiance (a thrall's Defiance = the key table's Merc WP at its earned level; Control = 4 x the masters' WP; short, every thrall's Terror x Control / Defiance); three thrall needs, Food, Discipline and Wellbeing, each with one core building and no Job. Thralls come around tier 2."
+   "note": "The thrall rework: the Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control against the thralls' summed Defiance; three thrall needs, Food, Discipline and Wellbeing, each with one core building (2 / 4 / 4 / 4 goods a tier)."
   },
   {
    "name": "Quest and other",
-   "note": "Each building has one effectiveness number (the balancer's math). Here effectiveness raises quality, never counts or prices. Until v5 is done, every upgrade besides the listed ones only raises effectiveness (KISS). Tickets: quests.md; the forge: forge.md."
+   "note": "Each building has one effectiveness number (the balancer's math). Here effectiveness raises quality, never counts or prices."
   }
  ],
  "buildings": [
@@ -3370,8 +3709,9 @@
    ],
    "base": {
     "goods": [],
-    "text": "Unlocks Prestige and the research tree once built, even unstaffed."
+    "text": ""
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
@@ -3383,23 +3723,23 @@
     },
     {
      "kind": "toggle",
-     "name": "Arcane Archive",
+     "name": "Reading Room",
      "tier": 3,
      "consumes": [
-      "magic scrolls"
+      "books"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Annals",
+     "name": "Arcane Archive",
      "tier": 4,
      "consumes": [
-      "ink"
+      "magic scrolls"
      ]
     }
    ],
    "prestigeBonus": "Prestige spent",
-   "note": ": Copying (parchment, now tier 2) moved to tier 2 and replaced Lamplight (oil); Arcane Archive (magic scrolls) is the tier-3 toggle."
+   "note": "The default company's first Prestige building: owned at the start (point 557)."
   },
   {
    "category": "Prestige",
@@ -3417,13 +3757,14 @@
     "goods": [],
     "text": ""
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Cutmen",
+     "name": "Arena Sand",
      "tier": 2,
      "consumes": [
-      "bandages"
+      "sand"
      ]
     },
     {
@@ -3431,7 +3772,7 @@
      "name": "Armed Bouts",
      "tier": 3,
      "consumes": [
-      "practice weapons"
+      "armaments"
      ]
     },
     {
@@ -3462,6 +3803,7 @@
     "goods": [],
     "text": ""
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
@@ -3473,10 +3815,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Wine Service",
+     "name": "Musicians",
      "tier": 3,
      "consumes": [
-      "wine"
+      "instruments"
      ]
     },
     {
@@ -3488,7 +3830,7 @@
      ]
     }
    ],
-   "prestigeBonus": "none yet (found in v5 play)",
+   "prestigeBonus": "none yet",
    "note": ""
   },
   {
@@ -3507,6 +3849,7 @@
     "goods": [],
     "text": ""
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
@@ -3521,20 +3864,20 @@
      "name": "Refitting",
      "tier": 3,
      "consumes": [
-      "belts and clasps"
+      "buckles"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Tempering",
+     "name": "Mail Coats",
      "tier": 4,
      "consumes": [
-      "fire essence"
+      "mail"
      ]
     }
    ],
-   "prestigeBonus": "average Craftsmanship of the relics the mercs have equipped",
-   "note": ": a toggle draws a good of its own tier. Refitting moved to tier 3 and replaced Scouring (soap); Tempering (fire essence) is the tier-4 toggle."
+   "prestigeBonus": "average Craftsmanship of the relics in the mercs' rooms",
+   "note": ""
   },
   {
    "category": "Prestige",
@@ -3550,15 +3893,16 @@
    ],
    "base": {
     "goods": [],
-    "text": "Displays the company's history."
+    "text": ""
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Draping",
+     "name": "Sketches",
      "tier": 2,
      "consumes": [
-      "linen"
+      "art"
      ]
     },
     {
@@ -3571,15 +3915,15 @@
     },
     {
      "kind": "toggle",
-     "name": "Jewel Cases",
+     "name": "Portrait Gallery",
      "tier": 4,
      "consumes": [
-      "jewelry"
+      "fine art"
      ]
     }
    ],
    "prestigeBonus": "average quality of relics in use (an empty slot counts as zero)",
-   "note": ": Talismans (charms) replaced Preserving (soap).: Jewel Cases (jewelry) replaced Vitrines (glassware, a tier-3 good)."
+   "note": "Displays the company's history."
   },
   {
    "category": "Prestige",
@@ -3597,29 +3941,30 @@
     "goods": [],
     "text": ""
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Running Water",
+     "name": "Compost",
      "tier": 2,
-     "consumes": [
-      "water"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Fertilizing",
-     "tier": 3,
      "consumes": [
       "fertilizer"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Rich Soil",
+     "name": "Statuary",
+     "tier": 3,
+     "consumes": [
+      "figurines"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Crystal Grotto",
      "tier": 4,
      "consumes": [
-      "strong fertilizer"
+      "gems"
      ]
     }
    ],
@@ -3642,21 +3987,22 @@
     "goods": [],
     "text": ""
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Grazing",
+     "name": "Feeding",
      "tier": 2,
      "consumes": [
-      "vegetables"
+      "meat"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Feeding",
+     "name": "Enclosures",
      "tier": 3,
      "consumes": [
-      "meat"
+      "cages"
      ]
     },
     {
@@ -3668,7 +4014,7 @@
      ]
     }
    ],
-   "prestigeBonus": "none yet (found in v5 play)",
+   "prestigeBonus": "none yet",
    "note": ""
   },
   {
@@ -3678,7 +4024,7 @@
    "jobs": [
     {
      "name": "Steward",
-     "skill": "Leadership",
+     "skill": "Leadership; mercs only",
      "slots": 1,
      "note": ""
     }
@@ -3687,29 +4033,30 @@
     "goods": [],
     "text": ""
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
      "name": "Carpets",
      "tier": 2,
      "consumes": [
-      "linen"
+      "rugs"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Guest Ale",
+     "name": "Velvet Banners",
      "tier": 3,
      "consumes": [
-      "beer"
+      "velvet"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Sweetmeats",
+     "name": "Grand Hall",
      "tier": 4,
      "consumes": [
-      "sweets"
+      "luxury furniture"
      ]
     }
    ],
@@ -3732,9 +4079,16 @@
     "goods": [
      "vegetables"
     ],
-    "text": "Unlocks around tier 1."
+    "text": ""
    },
+   "opens": 1,
    "upgrades": [
+    {
+     "kind": "yield",
+     "name": "grain",
+     "tier": 1,
+     "good": "grain"
+    },
     {
      "kind": "yield",
      "name": "flax",
@@ -3743,44 +4097,44 @@
     },
     {
      "kind": "yield",
-     "name": "grain",
-     "tier": 2,
-     "good": "grain"
-    },
-    {
-     "kind": "yield",
      "name": "fruit",
-     "tier": 2,
+     "tier": 1,
      "good": "fruit"
     },
     {
      "kind": "yield",
      "name": "flowers",
-     "tier": 2,
+     "tier": 1,
      "good": "flowers"
     },
     {
-     "kind": "toggle",
-     "name": "Watering",
-     "tier": 2,
-     "consumes": [
-      "water"
-     ]
+     "kind": "yield",
+     "name": "smokeleaf",
+     "tier": 1,
+     "good": "smokeleaf"
     },
     {
      "kind": "toggle",
      "name": "Fertilizing",
-     "tier": 3,
+     "tier": 2,
      "consumes": [
       "fertilizer"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Rich Soil",
+     "name": "Straw Hats",
+     "tier": 3,
+     "consumes": [
+      "hats"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Steel Ploughs",
      "tier": 4,
      "consumes": [
-      "strong fertilizer"
+      "steel tools"
      ]
     }
    ],
@@ -3803,42 +4157,43 @@
     "goods": [
      "milk"
     ],
-    "text": "Unlocks around tier 2."
+    "text": ""
    },
+   "opens": 1,
    "upgrades": [
     {
      "kind": "yield",
+     "name": "eggs",
+     "tier": 1,
+     "good": "eggs"
+    },
+    {
+     "kind": "yield",
      "name": "meat",
-     "tier": 3,
+     "tier": 2,
      "good": "meat"
     },
     {
      "kind": "yield",
      "name": "wool",
-     "tier": 3,
+     "tier": 2,
      "good": "wool"
     },
     {
      "kind": "yield",
      "name": "honey",
-     "tier": 3,
+     "tier": 2,
      "good": "honey"
     },
     {
      "kind": "yield",
      "name": "fertilizer",
-     "tier": 3,
+     "tier": 2,
      "good": "fertilizer"
     },
     {
-     "kind": "yield",
-     "name": "beasts",
-     "tier": 4,
-     "good": "beasts"
-    },
-    {
      "kind": "toggle",
-     "name": "Animal Treats",
+     "name": "Mash",
      "tier": 2,
      "consumes": [
       "gruel"
@@ -3862,7 +4217,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Honey from flowers; beasts from cages + meat.: Salt Lick at tier 3, with salt."
+   "note": ""
   },
   {
    "category": "Gatherers",
@@ -3880,25 +4235,26 @@
     "goods": [
      "herbs"
     ],
-    "text": "Unlocks around tier 1."
+    "text": ""
    },
+   "opens": 1,
    "upgrades": [
     {
      "kind": "yield",
      "name": "hides",
-     "tier": 2,
+     "tier": 1,
      "good": "hides"
     },
     {
      "kind": "yield",
      "name": "fish",
-     "tier": 2,
+     "tier": 1,
      "good": "fish"
     },
     {
      "kind": "yield",
      "name": "mushrooms",
-     "tier": 2,
+     "tier": 1,
      "good": "mushrooms"
     },
     {
@@ -3918,16 +4274,22 @@
      ]
     },
     {
+     "kind": "yield",
+     "name": "beasts",
+     "tier": 4,
+     "good": "beasts"
+    },
+    {
      "kind": "toggle",
-     "name": "Hunting Hounds",
+     "name": "Steel Traps",
      "tier": 4,
      "consumes": [
-      "beasts"
+      "steel tools"
      ]
     }
    ],
    "prestigeBonus": "",
-   "note": ": one toggle a tier; Hunting Hounds (beasts) at tier 4 replaced Hunting Gloves."
+   "note": ""
   },
   {
    "category": "Gatherers",
@@ -3945,8 +4307,9 @@
     "goods": [
      "wood"
     ],
-    "text": "Unlocks around tier 1."
+    "text": ""
    },
+   "opens": 1,
    "upgrades": [
     {
      "kind": "yield",
@@ -3957,14 +4320,20 @@
     {
      "kind": "yield",
      "name": "sand",
-     "tier": 3,
+     "tier": 1,
      "good": "sand"
     },
     {
      "kind": "yield",
      "name": "clay",
-     "tier": 3,
+     "tier": 1,
      "good": "clay"
+    },
+    {
+     "kind": "yield",
+     "name": "bricks",
+     "tier": 2,
+     "good": "bricks"
     },
     {
      "kind": "toggle",
@@ -3992,7 +4361,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ": Work Boots (boots) moved down to tier 2 and replaced Rope Slings (rope); Work Gloves (gloves) is the tier-3 toggle."
+   "note": ""
   },
   {
    "category": "Gatherers",
@@ -4008,35 +4377,36 @@
    ],
    "base": {
     "goods": [
-     "coal"
+     "stone"
     ],
-    "text": "Unlocks around tier 2."
+    "text": ""
    },
+   "opens": 1,
    "upgrades": [
     {
      "kind": "yield",
-     "name": "stone",
+     "name": "ore",
+     "tier": 1,
+     "good": "ore"
+    },
+    {
+     "kind": "yield",
+     "name": "salt",
+     "tier": 1,
+     "good": "salt"
+    },
+    {
+     "kind": "yield",
+     "name": "coal",
      "tier": 2,
-     "good": "stone"
-    },
-    {
-     "kind": "yield",
-     "name": "iron ore",
-     "tier": 3,
-     "good": "iron ore"
-    },
-    {
-     "kind": "yield",
-     "name": "gems",
-     "tier": 4,
-     "good": "gems"
+     "good": "coal"
     },
     {
      "kind": "toggle",
-     "name": "Lamps",
+     "name": "Candles",
      "tier": 2,
      "consumes": [
-      "oil"
+      "candles"
      ]
     },
     {
@@ -4048,16 +4418,22 @@
      ]
     },
     {
+     "kind": "yield",
+     "name": "gems",
+     "tier": 4,
+     "good": "gems"
+    },
+    {
      "kind": "toggle",
-     "name": "Steel Tools",
+     "name": "Hoists",
      "tier": 4,
      "consumes": [
-      "steel tools"
+      "machinery"
      ]
     }
    ],
    "prestigeBonus": "",
-   "note": ": Blasting (bombs) replaced the Iron Tools toggle.: steel tools are a tier-4 good."
+   "note": "Coal is a deeper seam, at T2."
   },
   {
    "category": "Workshops",
@@ -4075,9 +4451,16 @@
     "goods": [
      "rope"
     ],
-    "text": "Unlocks around tier 2. point 330: starts with rope (was woodenware)."
+    "text": ""
    },
+   "opens": 1,
    "upgrades": [
+    {
+     "kind": "yield",
+     "name": "planks",
+     "tier": 1,
+     "good": "planks"
+    },
     {
      "kind": "yield",
      "name": "woodenware",
@@ -4086,45 +4469,21 @@
     },
     {
      "kind": "yield",
-     "name": "planks",
-     "tier": 2,
-     "good": "planks"
-    },
-    {
-     "kind": "yield",
-     "name": "games",
-     "tier": 2,
-     "good": "games"
-    },
-    {
-     "kind": "yield",
-     "name": "parchment",
-     "tier": 2,
-     "good": "parchment"
-    },
-    {
-     "kind": "yield",
-     "name": "practice weapons",
-     "tier": 3,
-     "good": "practice weapons"
-    },
-    {
-     "kind": "yield",
      "name": "pottery",
-     "tier": 3,
+     "tier": 2,
      "good": "pottery"
     },
     {
      "kind": "yield",
-     "name": "salt",
-     "tier": 3,
-     "good": "salt"
+     "name": "furniture",
+     "tier": 2,
+     "good": "furniture"
     },
     {
      "kind": "yield",
-     "name": "bombs",
-     "tier": 3,
-     "good": "bombs"
+     "name": "practice weapons",
+     "tier": 2,
+     "good": "practice weapons"
     },
     {
      "kind": "toggle",
@@ -4135,12 +4494,30 @@
      ]
     },
     {
+     "kind": "yield",
+     "name": "cushions",
+     "tier": 3,
+     "good": "cushions"
+    },
+    {
+     "kind": "yield",
+     "name": "bombs",
+     "tier": 3,
+     "good": "bombs"
+    },
+    {
      "kind": "toggle",
      "name": "Iron Tools",
      "tier": 3,
      "consumes": [
       "iron tools"
      ]
+    },
+    {
+     "kind": "yield",
+     "name": "luxury furniture",
+     "tier": 4,
+     "good": "luxury furniture"
     },
     {
      "kind": "toggle",
@@ -4152,7 +4529,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ",: one toggle a tier; Blueprints moved to tier 2 with parchment (Leather Aprons is not added)."
+   "note": ""
   },
   {
    "category": "Workshops",
@@ -4170,9 +4547,16 @@
     "goods": [
      "linen"
     ],
-    "text": "Unlocks around tier 1."
+    "text": ""
    },
+   "opens": 1,
    "upgrades": [
+    {
+     "kind": "yield",
+     "name": "rags",
+     "tier": 1,
+     "good": "rags"
+    },
     {
      "kind": "yield",
      "name": "leather",
@@ -4193,6 +4577,32 @@
     },
     {
      "kind": "yield",
+     "name": "hats",
+     "tier": 2,
+     "good": "hats"
+    },
+    {
+     "kind": "yield",
+     "name": "rugs",
+     "tier": 2,
+     "good": "rugs"
+    },
+    {
+     "kind": "toggle",
+     "name": "Fulling",
+     "tier": 2,
+     "consumes": [
+      "lye"
+     ]
+    },
+    {
+     "kind": "yield",
+     "name": "buckles",
+     "tier": 3,
+     "good": "buckles"
+    },
+    {
+     "kind": "yield",
      "name": "cloak",
      "tier": 3,
      "good": "cloak"
@@ -4205,9 +4615,23 @@
     },
     {
      "kind": "yield",
-     "name": "belts and clasps",
+     "name": "winterwear",
      "tier": 3,
-     "good": "belts and clasps"
+     "good": "winterwear"
+    },
+    {
+     "kind": "yield",
+     "name": "velvet",
+     "tier": 3,
+     "good": "velvet"
+    },
+    {
+     "kind": "toggle",
+     "name": "Dye Vats",
+     "tier": 3,
+     "consumes": [
+      "dye"
+     ]
     },
     {
      "kind": "yield",
@@ -4223,31 +4647,15 @@
     },
     {
      "kind": "toggle",
-     "name": "Fulling",
-     "tier": 2,
-     "consumes": [
-      "soap"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Iron Needles",
-     "tier": 3,
-     "consumes": [
-      "iron tools"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Steel Needles",
+     "name": "Mechanical Looms",
      "tier": 4,
      "consumes": [
-      "steel tools"
+      "machinery"
      ]
     }
    ],
    "prestigeBonus": "",
-   "note": ": Fulling (soap) is a tier-2 toggle.: Iron Needles (iron tools) replaced Patterns (parchment, now a tier-2 good)."
+   "note": ""
   },
   {
    "category": "Workshops",
@@ -4262,51 +4670,18 @@
     }
    ],
    "base": {
-    "goods": [],
-    "text": "Metalwork unlocks around tier 3."
+    "goods": [
+     "iron"
+    ],
+    "text": ""
    },
+   "opens": 1,
    "upgrades": [
     {
      "kind": "yield",
-     "name": "iron",
-     "tier": 3,
-     "good": "iron"
-    },
-    {
-     "kind": "yield",
-     "name": "steel",
-     "tier": 3,
-     "good": "steel"
-    },
-    {
-     "kind": "yield",
      "name": "iron tools",
-     "tier": 3,
+     "tier": 2,
      "good": "iron tools"
-    },
-    {
-     "kind": "yield",
-     "name": "steel tools",
-     "tier": 4,
-     "good": "steel tools"
-    },
-    {
-     "kind": "yield",
-     "name": "glassware",
-     "tier": 3,
-     "good": "glassware"
-    },
-    {
-     "kind": "yield",
-     "name": "cages",
-     "tier": 3,
-     "good": "cages"
-    },
-    {
-     "kind": "yield",
-     "name": "jewelry",
-     "tier": 4,
-     "good": "jewelry"
     },
     {
      "kind": "toggle",
@@ -4317,12 +4692,60 @@
      ]
     },
     {
+     "kind": "yield",
+     "name": "cages",
+     "tier": 3,
+     "good": "cages"
+    },
+    {
+     "kind": "yield",
+     "name": "armaments",
+     "tier": 3,
+     "good": "armaments"
+    },
+    {
+     "kind": "yield",
+     "name": "glassware",
+     "tier": 3,
+     "good": "glassware"
+    },
+    {
+     "kind": "yield",
+     "name": "steel",
+     "tier": 3,
+     "good": "steel"
+    },
+    {
      "kind": "toggle",
      "name": "Smith's Gloves",
      "tier": 3,
      "consumes": [
       "gloves"
      ]
+    },
+    {
+     "kind": "yield",
+     "name": "steel tools",
+     "tier": 4,
+     "good": "steel tools"
+    },
+    {
+     "kind": "yield",
+     "name": "mail",
+     "tier": 4,
+     "good": "mail"
+    },
+    {
+     "kind": "yield",
+     "name": "machinery",
+     "tier": 4,
+     "good": "machinery"
+    },
+    {
+     "kind": "yield",
+     "name": "jewelry",
+     "tier": 4,
+     "good": "jewelry"
     },
     {
      "kind": "toggle",
@@ -4334,7 +4757,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ",: one toggle a tier. Coal Hearth (coal) replaced Whetstones (stone); clay stays a tier-3 good, a tier-3 building material (the designer). The Smithy opens in tier 3, so it has its tier-2 toggle from the day it is built."
+   "note": "Iron is smelted over wood at T1, over coal once the Mine has it."
   },
   {
    "category": "Workshops",
@@ -4352,52 +4775,41 @@
     "goods": [
      "oil"
     ],
-    "text": "Unlocks around tier 2."
+    "text": ""
    },
+   "opens": 1,
    "upgrades": [
     {
      "kind": "yield",
-     "name": "soap",
+     "name": "lye",
      "tier": 2,
+     "good": "lye"
+    },
+    {
+     "kind": "toggle",
+     "name": "Crucibles",
+     "tier": 2,
+     "consumes": [
+      "pottery"
+     ]
+    },
+    {
+     "kind": "yield",
+     "name": "soap",
+     "tier": 3,
      "good": "soap"
     },
     {
      "kind": "yield",
-     "name": "spirits",
-     "tier": 3,
-     "good": "spirits"
-    },
-    {
-     "kind": "yield",
      "name": "dye",
-     "tier": 4,
+     "tier": 3,
      "good": "dye"
     },
     {
      "kind": "yield",
-     "name": "ink",
-     "tier": 4,
-     "good": "ink"
-    },
-    {
-     "kind": "yield",
-     "name": "liqueur",
-     "tier": 4,
-     "good": "liqueur"
-    },
-    {
-     "kind": "yield",
-     "name": "fragrance",
-     "tier": 4,
-     "good": "fragrance"
-    },
-    {
-     "kind": "toggle",
-     "name": "Coal Burner",
-     "tier": 2,
-     "consumes": [
-      "coal"
-     ]
+     "name": "poison",
+     "tier": 3,
+     "good": "poison"
     },
     {
      "kind": "toggle",
@@ -4406,6 +4818,18 @@
      "consumes": [
       "glassware"
      ]
+    },
+    {
+     "kind": "yield",
+     "name": "fragrance",
+     "tier": 4,
+     "good": "fragrance"
+    },
+    {
+     "kind": "yield",
+     "name": "lotions",
+     "tier": 4,
+     "good": "lotions"
     },
     {
      "kind": "toggle",
@@ -4417,7 +4841,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ": Coal Burner (coal) moved down to tier 2 and replaced Clean Water (water); Glassware (glassware) moved down to tier 3; Catalysts (dark essence) is the tier-4 toggle."
+   "note": ""
   },
   {
    "category": "Workshops",
@@ -4435,8 +4859,9 @@
     "goods": [
      "bandages"
     ],
-    "text": "Unlocks around tier 2, after the Alchemy Lab."
+    "text": ""
    },
+   "opens": 1,
    "upgrades": [
     {
      "kind": "yield",
@@ -4446,15 +4871,37 @@
     },
     {
      "kind": "yield",
+     "name": "pipeweed",
+     "tier": 2,
+     "good": "pipeweed"
+    },
+    {
+     "kind": "toggle",
+     "name": "Wooden Mortars",
+     "tier": 2,
+     "consumes": [
+      "woodenware"
+     ]
+    },
+    {
+     "kind": "yield",
      "name": "potion",
      "tier": 3,
      "good": "potion"
     },
     {
      "kind": "yield",
-     "name": "poison",
+     "name": "sweet resin",
      "tier": 3,
-     "good": "poison"
+     "good": "sweet resin"
+    },
+    {
+     "kind": "toggle",
+     "name": "Tinctures",
+     "tier": 3,
+     "consumes": [
+      "moonshine"
+     ]
     },
     {
      "kind": "yield",
@@ -4469,20 +4916,10 @@
      "good": "tea"
     },
     {
-     "kind": "toggle",
-     "name": "Wooden Mortars",
-     "tier": 2,
-     "consumes": [
-      "woodenware"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Tinctures",
-     "tier": 3,
-     "consumes": [
-      "spirits"
-     ]
+     "kind": "yield",
+     "name": "opium",
+     "tier": 4,
+     "good": "opium"
     },
     {
      "kind": "toggle",
@@ -4494,7 +4931,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ": split from the Alchemy Lab (salve, potion, medicines, poison), the Tailor (bandages) and the Kitchen (tea), a production home for the Doctor skill."
+   "note": ""
   },
   {
    "category": "Workshops",
@@ -4512,14 +4949,35 @@
     "goods": [
      "gruel"
     ],
-    "text": "Unlocks around tier 2."
+    "text": ""
    },
+   "opens": 1,
    "upgrades": [
     {
      "kind": "yield",
-     "name": "juice",
+     "name": "soup",
      "tier": 2,
-     "good": "juice"
+     "good": "soup"
+    },
+    {
+     "kind": "yield",
+     "name": "sugar",
+     "tier": 2,
+     "good": "sugar"
+    },
+    {
+     "kind": "yield",
+     "name": "meal",
+     "tier": 2,
+     "good": "meal"
+    },
+    {
+     "kind": "toggle",
+     "name": "Firewood",
+     "tier": 2,
+     "consumes": [
+      "wood"
+     ]
     },
     {
      "kind": "yield",
@@ -4535,9 +4993,93 @@
     },
     {
      "kind": "yield",
-     "name": "meal",
+     "name": "jerky",
      "tier": 3,
-     "good": "meal"
+     "good": "jerky"
+    },
+    {
+     "kind": "yield",
+     "name": "preserved food",
+     "tier": 3,
+     "good": "preserved food"
+    },
+    {
+     "kind": "toggle",
+     "name": "Crockery",
+     "tier": 3,
+     "consumes": [
+      "pottery"
+     ]
+    },
+    {
+     "kind": "yield",
+     "name": "feast",
+     "tier": 4,
+     "good": "feast"
+    },
+    {
+     "kind": "yield",
+     "name": "roast",
+     "tier": 4,
+     "good": "roast"
+    },
+    {
+     "kind": "yield",
+     "name": "sweets",
+     "tier": 4,
+     "good": "sweets"
+    },
+    {
+     "kind": "toggle",
+     "name": "Ice Cellar",
+     "tier": 4,
+     "consumes": [
+      "frost essence"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": "The drinks moved to the Brewery (point 558)."
+  },
+  {
+   "category": "Workshops",
+   "name": "Brewery",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Brewer",
+     "skill": "Roguery",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "juice"
+    ],
+    "text": ""
+   },
+   "opens": 1,
+   "upgrades": [
+    {
+     "kind": "yield",
+     "name": "grog",
+     "tier": 2,
+     "good": "grog"
+    },
+    {
+     "kind": "yield",
+     "name": "mead",
+     "tier": 2,
+     "good": "mead"
+    },
+    {
+     "kind": "toggle",
+     "name": "Priming Sugar",
+     "tier": 2,
+     "consumes": [
+      "sugar"
+     ]
     },
     {
      "kind": "yield",
@@ -4553,41 +5095,33 @@
     },
     {
      "kind": "yield",
-     "name": "feast",
-     "tier": 4,
-     "good": "feast"
-    },
-    {
-     "kind": "yield",
-     "name": "sweets",
-     "tier": 4,
-     "good": "sweets"
-    },
-    {
-     "kind": "yield",
-     "name": "roast",
-     "tier": 4,
-     "good": "roast"
+     "name": "moonshine",
+     "tier": 3,
+     "good": "moonshine"
     },
     {
      "kind": "toggle",
-     "name": "Firewood",
-     "tier": 2,
-     "consumes": [
-      "wood"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Crockery",
+     "name": "Bottling",
      "tier": 3,
      "consumes": [
-      "pottery"
+      "glassware"
      ]
     },
     {
+     "kind": "yield",
+     "name": "mulled wine",
+     "tier": 4,
+     "good": "mulled wine"
+    },
+    {
+     "kind": "yield",
+     "name": "liqueur",
+     "tier": 4,
+     "good": "liqueur"
+    },
+    {
      "kind": "toggle",
-     "name": "Ice Cellar",
+     "name": "Lagering",
      "tier": 4,
      "consumes": [
       "frost essence"
@@ -4595,7 +5129,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ": Crockery (pottery) replaced Iron Pots (iron tools)."
+   "note": "New (points 558-559): the moonshiner and bootlegger."
   },
   {
    "category": "Workshops",
@@ -4613,9 +5147,44 @@
     "goods": [
      "charms"
     ],
-    "text": "Comes at tier 3 in the research order."
+    "text": ""
    },
+   "opens": 1,
    "upgrades": [
+    {
+     "kind": "yield",
+     "name": "candles",
+     "tier": 2,
+     "good": "candles"
+    },
+    {
+     "kind": "toggle",
+     "name": "Votive Candles",
+     "tier": 2,
+     "consumes": [
+      "candles"
+     ]
+    },
+    {
+     "kind": "yield",
+     "name": "incense",
+     "tier": 3,
+     "good": "incense"
+    },
+    {
+     "kind": "yield",
+     "name": "holy water",
+     "tier": 3,
+     "good": "holy water"
+    },
+    {
+     "kind": "toggle",
+     "name": "Incense",
+     "tier": 3,
+     "consumes": [
+      "incense"
+     ]
+    },
     {
      "kind": "yield",
      "name": "spirit essence",
@@ -4624,31 +5193,15 @@
     },
     {
      "kind": "toggle",
-     "name": "Votive Candles",
-     "tier": 3,
-     "consumes": [
-      "honey"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Libations",
-     "tier": 3,
-     "consumes": [
-      "wine"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Incense",
+     "name": "Holy Unguents",
      "tier": 4,
      "consumes": [
-      "fragrance"
+      "lotions"
      ]
     }
    ],
    "prestigeBonus": "",
-   "note": ": charms and the Shrine's toggles (had none)."
+   "note": "Opens at T1 (point 548)."
   },
   {
    "category": "Workshops",
@@ -4666,9 +5219,18 @@
     "goods": [
      "magic scrolls"
     ],
-    "text": "Comes at tier 3 in the research order. Any Magic merc, whatever its element, makes every element's essence here."
+    "text": ""
    },
+   "opens": 3,
    "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Reagents",
+     "tier": 3,
+     "consumes": [
+      "potion"
+     ]
+    },
     {
      "kind": "yield",
      "name": "lightning essence",
@@ -4694,30 +5256,8 @@
      "good": "dark essence"
     },
     {
-     "kind": "yield",
-     "name": "strong fertilizer",
-     "tier": 4,
-     "good": "strong fertilizer"
-    },
-    {
      "kind": "toggle",
-     "name": "Reagents",
-     "tier": 3,
-     "consumes": [
-      "potion"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Spellbooks",
-     "tier": 3,
-     "consumes": [
-      "magic scrolls"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Focus Crystals",
+     "name": "Focus Gems",
      "tier": 4,
      "consumes": [
       "gems"
@@ -4725,102 +5265,139 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ": the Laboratory's toggles (had none)."
+   "note": "Any Magic merc, whatever its element, makes every element's essence here."
   },
   {
-   "category": "Morale",
-   "name": "Bathhouse",
+   "category": "Workshops",
+   "name": "Scriptorium",
    "status": "settled",
    "jobs": [
     {
-     "name": "Attendant",
-     "skill": "Doctor",
-     "slots": 1,
+     "name": "Scribe",
+     "skill": "Lore",
+     "slots": null,
      "note": ""
     }
    ],
    "base": {
     "goods": [
-     "wood"
+     "parchment"
     ],
-    "text": "Hygiene from tier 1"
+    "text": ""
    },
+   "opens": 1,
    "upgrades": [
     {
+     "kind": "yield",
+     "name": "ink",
+     "tier": 2,
+     "good": "ink"
+    },
+    {
      "kind": "toggle",
-     "name": "Soap",
+     "name": "Candlelight",
      "tier": 2,
      "consumes": [
-      "soap"
+      "candles"
      ]
     },
     {
-     "kind": "toggle",
-     "name": "Very hot bath",
-     "tier": 2,
-     "consumes": [
-      "coal"
-     ]
+     "kind": "yield",
+     "name": "books",
+     "tier": 3,
+     "good": "books"
     },
     {
      "kind": "toggle",
-     "name": "Bath oil",
-     "tier": 2,
-     "consumes": [
-      "oil"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Towels",
+     "name": "Book Clasps",
      "tier": 3,
      "consumes": [
-      "wool"
+      "buckles"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Bath salts",
-     "tier": 3,
-     "consumes": [
-      "salt"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Wash basins",
-     "tier": 3,
-     "consumes": [
-      "pottery"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Steam room",
+     "name": "Jeweled Covers",
      "tier": 4,
      "consumes": [
-      "fire essence"
+      "jewelry"
      ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": "New (points 561-562)."
+  },
+  {
+   "category": "Workshops",
+   "name": "Atelier",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Artist",
+     "skill": "Artistry",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "games"
+    ],
+    "text": ""
+   },
+   "opens": 1,
+   "upgrades": [
+    {
+     "kind": "yield",
+     "name": "instruments",
+     "tier": 2,
+     "good": "instruments"
+    },
+    {
+     "kind": "yield",
+     "name": "art",
+     "tier": 2,
+     "good": "art"
     },
     {
      "kind": "toggle",
-     "name": "Hair dye",
-     "tier": 4,
+     "name": "Egg Tempera",
+     "tier": 2,
+     "consumes": [
+      "eggs"
+     ]
+    },
+    {
+     "kind": "yield",
+     "name": "figurines",
+     "tier": 3,
+     "good": "figurines"
+    },
+    {
+     "kind": "toggle",
+     "name": "Pigments",
+     "tier": 3,
      "consumes": [
       "dye"
      ]
     },
     {
+     "kind": "yield",
+     "name": "fine art",
+     "tier": 4,
+     "good": "fine art"
+    },
+    {
      "kind": "toggle",
-     "name": "Perfume",
+     "name": "Lapis Blue",
      "tier": 4,
      "consumes": [
-      "fragrance"
+      "gems"
      ]
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": "New (point 553)."
   },
   {
    "category": "Morale",
@@ -4838,39 +5415,32 @@
     "goods": [
      "vegetables"
     ],
-    "text": "Food from tier 1"
+    "text": ""
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Fish",
+     "name": "Soup",
      "tier": 2,
      "consumes": [
-      "fish"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Fruit",
-     "tier": 2,
-     "consumes": [
-      "fruit"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Mushrooms",
-     "tier": 2,
-     "consumes": [
-      "mushrooms"
+      "soup"
      ]
     },
     {
      "kind": "toggle",
      "name": "Meal",
-     "tier": 3,
+     "tier": 2,
      "consumes": [
       "meal"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Meat",
+     "tier": 2,
+     "consumes": [
+      "meat"
      ]
     },
     {
@@ -4883,10 +5453,18 @@
     },
     {
      "kind": "toggle",
-     "name": "Cheese",
+     "name": "Jerky",
      "tier": 3,
      "consumes": [
-      "cheese"
+      "jerky"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Preserved food",
+     "tier": 3,
+     "consumes": [
+      "preserved food"
      ]
     },
     {
@@ -4933,8 +5511,9 @@
     "goods": [
      "water"
     ],
-    "text": "Drink from tier 1"
+    "text": ""
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
@@ -4954,10 +5533,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Woodenware",
+     "name": "Grog",
      "tier": 2,
      "consumes": [
-      "woodenware"
+      "grog"
      ]
     },
     {
@@ -4978,10 +5557,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Glassware",
+     "name": "Mead",
      "tier": 3,
      "consumes": [
-      "glassware"
+      "mead"
      ]
     },
     {
@@ -4994,10 +5573,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Tea",
+     "name": "Mulled wine",
      "tier": 4,
      "consumes": [
-      "tea"
+      "mulled wine"
      ]
     },
     {
@@ -5006,6 +5585,102 @@
      "tier": 4,
      "consumes": [
       "frost essence"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": ""
+  },
+  {
+   "category": "Morale",
+   "name": "Bathhouse",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Attendant",
+     "skill": "Doctor",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [
+     "wood"
+    ],
+    "text": ""
+   },
+   "opens": null,
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Very hot bath",
+     "tier": 2,
+     "consumes": [
+      "coal"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Bath oil",
+     "tier": 2,
+     "consumes": [
+      "oil"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Lye wash",
+     "tier": 2,
+     "consumes": [
+      "lye"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Soap",
+     "tier": 3,
+     "consumes": [
+      "soap"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Incense",
+     "tier": 3,
+     "consumes": [
+      "incense"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Towels",
+     "tier": 3,
+     "consumes": [
+      "wool"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Perfume",
+     "tier": 4,
+     "consumes": [
+      "fragrance"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Lotions",
+     "tier": 4,
+     "consumes": [
+      "lotions"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Steam room",
+     "tier": 4,
+     "consumes": [
+      "fire essence"
      ]
     }
    ],
@@ -5028,8 +5703,9 @@
     "goods": [
      "linen"
     ],
-    "text": "Clothing from tier 1"
+    "text": ""
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
@@ -5049,18 +5725,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Leather",
+     "name": "Hats",
      "tier": 2,
      "consumes": [
-      "leather"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Belts and clasps",
-     "tier": 3,
-     "consumes": [
-      "belts and clasps"
+      "hats"
      ]
     },
     {
@@ -5081,6 +5749,14 @@
     },
     {
      "kind": "toggle",
+     "name": "Buckles",
+     "tier": 3,
+     "consumes": [
+      "buckles"
+     ]
+    },
+    {
+     "kind": "toggle",
      "name": "Fine clothes",
      "tier": 4,
      "consumes": [
@@ -5089,18 +5765,18 @@
     },
     {
      "kind": "toggle",
-     "name": "Jewelry",
-     "tier": 4,
-     "consumes": [
-      "jewelry"
-     ]
-    },
-    {
-     "kind": "toggle",
      "name": "Fine boots",
      "tier": 4,
      "consumes": [
       "fine boots"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Mail",
+     "tier": 4,
+     "consumes": [
+      "mail"
      ]
     }
    ],
@@ -5122,15 +5798,16 @@
      "name": "Patient",
      "skill": "any injured merc",
      "slots": 2,
-     "note": ""
+     "note": "none until Patient beds"
     }
    ],
    "base": {
     "goods": [
      "herbs"
     ],
-    "text": "Medicine from tier 1 · The Doctor serves Medicine; the Patient beds are a tier-1 upgrade: a bed heals one injury a week for its treatment fee."
+    "text": ""
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "special",
@@ -5163,7 +5840,7 @@
     },
     {
      "kind": "toggle",
-     "name": "Potions",
+     "name": "Potion",
      "tier": 3,
      "consumes": [
       "potion"
@@ -5171,18 +5848,18 @@
     },
     {
      "kind": "toggle",
-     "name": "Surgery",
+     "name": "Wound wash",
      "tier": 3,
      "consumes": [
-      "iron tools"
+      "moonshine"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Spirits",
+     "name": "Holy water",
      "tier": 3,
      "consumes": [
-      "spirits"
+      "holy water"
      ]
     },
     {
@@ -5206,12 +5883,12 @@
      "name": "Prosthetics",
      "tier": 4,
      "consumes": [
-      "steel tools"
+      "machinery"
      ]
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": "A bed heals one injury a week for its treatment fee."
   },
   {
    "category": "Morale",
@@ -5221,20 +5898,18 @@
     {
      "name": "Entertainer",
      "skill": "Artistry",
-     "slots": 2,
+     "slots": 1,
      "note": ""
     }
    ],
    "base": {
-    "goods": [],
-    "text": "Entertainment from tier 1 · Common Room · Two Entertainer slots."
+    "goods": [
+     "smokeleaf"
+    ],
+    "text": ""
    },
+   "opens": null,
    "upgrades": [
-    {
-     "kind": "special",
-     "name": "Den",
-     "tier": 2
-    },
     {
      "kind": "toggle",
      "name": "Games",
@@ -5245,37 +5920,59 @@
     },
     {
      "kind": "toggle",
-     "name": "Drums",
+     "name": "Art",
      "tier": 2,
      "consumes": [
-      "hides"
-     ]
-    },
-    {
-     "kind": "special",
-     "name": "Brawling Cage",
-     "tier": 3
-    },
-    {
-     "kind": "toggle",
-     "name": "Reading",
-     "tier": 3,
-     "consumes": [
-      "magic scrolls"
+      "art"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Fortune Telling",
-     "tier": 3,
+     "name": "Pipeweed",
+     "tier": 2,
      "consumes": [
-      "charms"
+      "pipeweed"
      ]
     },
     {
-     "kind": "special",
-     "name": "Theatre",
-     "tier": 4
+     "kind": "toggle",
+     "name": "Sweet resin",
+     "tier": 3,
+     "consumes": [
+      "sweet resin"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Instruments",
+     "tier": 3,
+     "consumes": [
+      "instruments"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Figurines",
+     "tier": 3,
+     "consumes": [
+      "figurines"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Opium den",
+     "tier": 4,
+     "consumes": [
+      "opium"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Fine art",
+     "tier": 4,
+     "consumes": [
+      "fine art"
+     ]
     },
     {
      "kind": "toggle",
@@ -5284,41 +5981,43 @@
      "consumes": [
       "lightning essence"
      ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Painting",
-     "tier": 4,
-     "consumes": [
-      "ink"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Gem Lights",
-     "tier": 4,
-     "consumes": [
-      "gems"
-     ]
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": "One Entertainer slot, like every need building (point 532; was 2)."
   },
   {
    "category": "Morale",
    "name": "Dormitory",
    "status": "settled",
-   "jobs": [],
+   "jobs": [
+    {
+     "name": "Maid",
+     "skill": "Athletics",
+     "slots": 1,
+     "note": ""
+    }
+   ],
    "base": {
-    "goods": [],
-    "text": "Housing, no Job, no consumption, no effectiveness upgrades: only rooms and the room-relic upgrade. Build: 5 rooms. Each room is an upgrade that adds 1 to the fort's max mercs; a room holds no Prestige."
+    "goods": [
+     "hides"
+    ],
+    "text": "5 rooms"
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "special",
      "name": "Rooms up to 10",
      "tier": 1
+    },
+    {
+     "kind": "toggle",
+     "name": "Furniture",
+     "tier": 2,
+     "consumes": [
+      "furniture"
+     ]
     },
     {
      "kind": "special",
@@ -5331,9 +6030,25 @@
      "tier": 2
     },
     {
+     "kind": "toggle",
+     "name": "Cushions",
+     "tier": 3,
+     "consumes": [
+      "cushions"
+     ]
+    },
+    {
      "kind": "special",
      "name": "Rooms up to 20",
      "tier": 3
+    },
+    {
+     "kind": "toggle",
+     "name": "Luxury furniture",
+     "tier": 4,
+     "consumes": [
+      "luxury furniture"
+     ]
     },
     {
      "kind": "special",
@@ -5342,7 +6057,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ": 5 / 10 / 15 / 20 / 25, the same as the cells; past the top a room still buys at a steep price."
+   "note": "Serves Quarters (points 531-542, 594): a need building with Effectiveness and tier steps, its rooms and room relics kept. Each room adds 1 to the fort's max mercs and holds no Prestige. At T2-T4 each merc also wants 2 goods of its own, picked once by the game's AI from that tier's pool (the Chains tab), optional extras."
   },
   {
    "category": "Captives",
@@ -5351,8 +6066,9 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "Housing, mirroring the Dormitory, for captives and thralls (was the Captive Quarters): the thralls' cells and the captives' pens (moved here from the Yard), no Job, no consumption. Each cell is an upgrade that adds 1 to the fort's max thralls; a cell holds no Prestige. The cell relic acts as the room relic, with Terror for Morale."
+    "text": "5 cells; the pens, 4 captives"
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "special",
@@ -5381,7 +6097,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ": 5 / 10 / 15 / 20 / 25 cells, the same as the rooms. The pens' ladder is the balancer's."
+   "note": "Housing for captives and thralls, mirroring the Dormitory, no consumption. Each cell adds 1 to the fort's max thralls and holds no Prestige; the cell relic acts as the room relic, with Terror for Morale. The pens' ladder is the balancer's."
   },
   {
    "category": "Captives",
@@ -5397,28 +6113,29 @@
    ],
    "base": {
     "goods": [],
-    "text": "Unlimited Thrall master places. The masters serve no need: their WP (at the Chamber's Effectiveness) x 4 is the company's Control, the cap on its thralls' summed Defiance. Research: the Captive Yard comes after it, so Control exists before the first thrall."
+    "text": "Control"
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Rawhide Whips",
+     "name": "Whips",
      "tier": 2,
      "consumes": [
-      "hides"
+      "leather"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Chains",
+     "name": "Truth Serum",
      "tier": 3,
      "consumes": [
-      "iron"
+      "poison"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Shock Collars",
+     "name": "Shock",
      "tier": 4,
      "consumes": [
       "lightning essence"
@@ -5426,7 +6143,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ": Shock Collars (lightning essence) replaced Binding Rites (spirit essence).: its own Effectiveness like every building (tier steps, one toggle a tier, relic slot, gold levels). Its old Discipline goods moved to the Discipline Yard."
+   "note": "The masters serve no need: their WP (at the Chamber's Effectiveness) x 4 is the company's Control, the cap on its thralls' summed Defiance. Research: the Captive Yard comes after it."
   },
   {
    "category": "Captives",
@@ -5438,8 +6155,9 @@
      "vegetables",
      "water"
     ],
-    "text": "Food from tier 1 · Where the thralls eat (new)."
+    "text": ""
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
@@ -5451,10 +6169,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Fish",
+     "name": "Grog",
      "tier": 2,
      "consumes": [
-      "fish"
+      "grog"
      ]
     },
     {
@@ -5467,10 +6185,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Wooden bowls",
+     "name": "Fish",
      "tier": 2,
      "consumes": [
-      "woodenware"
+      "fish"
      ]
     },
     {
@@ -5523,23 +6241,23 @@
     },
     {
      "kind": "toggle",
-     "name": "Glassware",
-     "tier": 4,
-     "consumes": [
-      "glassware"
-     ]
-    },
-    {
-     "kind": "toggle",
      "name": "Wine",
      "tier": 4,
      "consumes": [
       "wine"
      ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Preserved food",
+     "tier": 4,
+     "consumes": [
+      "preserved food"
+     ]
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": "Where the thralls eat."
   },
   {
    "category": "Captives",
@@ -5551,8 +6269,9 @@
      "wood",
      "flax"
     ],
-    "text": "Discipline from tier 1 · No workers (the old Torture Chamber's goods)."
+    "text": ""
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
@@ -5663,16 +6382,17 @@
      "name": "Warden",
      "skill": "the order's skill: Intimidation to break, Negotiation to win over; mercs only",
      "slots": 1,
-     "note": ""
+     "note": "with the Interrogation Room"
     }
    ],
    "base": {
     "goods": [
      "herbs",
-     "linen"
+     "rags"
     ],
-    "text": "Wellbeing from tier 1 · The Interrogation Room (a tier-1 upgrade) opens the Warden and the Captive place beside it: a merc breaks a captive from the pens into a thrall or wins it over into a merc over the weeks; both lock in until it converts. The Warden's work is not Wellbeing's: the Yard serves Wellbeing with nobody in it."
+    "text": ""
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "special",
@@ -5689,10 +6409,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Soap",
+     "name": "Cots",
      "tier": 2,
      "consumes": [
-      "soap"
+      "furniture"
      ]
     },
     {
@@ -5713,15 +6433,15 @@
     },
     {
      "kind": "toggle",
-     "name": "Wool blankets",
+     "name": "Cushions",
      "tier": 3,
      "consumes": [
-      "wool"
+      "cushions"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Potions",
+     "name": "Potion",
      "tier": 3,
      "consumes": [
       "potion"
@@ -5737,10 +6457,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Boots",
+     "name": "Soap",
      "tier": 3,
      "consumes": [
-      "boots"
+      "soap"
      ]
     },
     {
@@ -5753,10 +6473,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Herbal tea",
+     "name": "Balm for the lash",
      "tier": 4,
      "consumes": [
-      "tea"
+      "lotions"
      ]
     },
     {
@@ -5777,7 +6497,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": "The Interrogation Room opens the Warden and the Captive place beside it: a merc breaks a captive into a thrall or wins it over into a merc over the weeks. The Warden's work is not Wellbeing's: the Yard serves Wellbeing with nobody in it."
   },
   {
    "category": "Captives",
@@ -5786,15 +6506,16 @@
    "jobs": [
     {
      "name": "Trafficker",
-     "skill": "Negotiation; mercs only",
+     "skill": "Leadership; mercs only",
      "slots": 1,
      "note": ""
     }
    ],
    "base": {
     "goods": [],
-    "text": "The Inn for captives: built, it opens selling captives (at half their price point 13). A Trafficker at work brings one captive Unknown each week, free; its Effectiveness raises the ticket's rarity (point 5). Its notices mirror the Inn's: the Wanted notice (a skill lean), the Kin notice (T2, no Prestige: ticked races and genders on its captives or on every captive Unknown, 80%), the Sharp notice (T3, 95%) and the Exact notice (T4, 99%)."
+    "text": "sells captives"
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "special",
@@ -5802,9 +6523,25 @@
      "tier": 1
     },
     {
+     "kind": "toggle",
+     "name": "Clean Smocks",
+     "tier": 2,
+     "consumes": [
+      "basic clothes"
+     ]
+    },
+    {
      "kind": "special",
      "name": "Kin notice",
      "tier": 2
+    },
+    {
+     "kind": "toggle",
+     "name": "Washed for Sale",
+     "tier": 3,
+     "consumes": [
+      "soap"
+     ]
     },
     {
      "kind": "special",
@@ -5812,37 +6549,21 @@
      "tier": 3
     },
     {
+     "kind": "toggle",
+     "name": "Dressed for Sale",
+     "tier": 4,
+     "consumes": [
+      "fine clothes"
+     ]
+    },
+    {
      "kind": "special",
      "name": "Exact notice",
      "tier": 4
-    },
-    {
-     "kind": "toggle",
-     "name": "Rope Lines",
-     "tier": 2,
-     "consumes": [
-      "rope"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Cage Wagons",
-     "tier": 3,
-     "consumes": [
-      "cages"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Binding Sigils",
-     "tier": 4,
-     "consumes": [
-      "dark essence"
-     ]
     }
    ],
    "prestigeBonus": "",
-   "note": "Its research sits under the Prison."
+   "note": "The Inn for captives: built, it sells captives (at half their price). A Trafficker at work brings one captive Unknown a week, free; its Effectiveness raises the ticket's rarity. The Trafficker moved from Negotiation to Leadership (point 561)."
   },
   {
    "category": "Captives",
@@ -5851,8 +6572,9 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "The captive requests' War Room (points 25 to 35): a board of buyers who want a trained captive, two requests at the start, more and harder ones up its ladder (Medium Requests T1, a request more T2, Hard Requests T3, Nightmare Requests T4; reward targeting T2). The player sets the asked level on a slider up to the highest merc level. A request stands for weeks and pays the captive's full price plus a bonus, half gold, half loot; a reroll costs a little gold. No Job, as the War Room."
+    "text": "two requests"
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "special",
@@ -5860,9 +6582,25 @@
      "tier": 1
     },
     {
+     "kind": "toggle",
+     "name": "Pipe Smoke",
+     "tier": 2,
+     "consumes": [
+      "pipeweed"
+     ]
+    },
+    {
      "kind": "special",
      "name": "Reward targeting",
      "tier": 2
+    },
+    {
+     "kind": "toggle",
+     "name": "Resin Hookahs",
+     "tier": 3,
+     "consumes": [
+      "sweet resin"
+     ]
     },
     {
      "kind": "special",
@@ -5870,37 +6608,21 @@
      "tier": 3
     },
     {
+     "kind": "toggle",
+     "name": "Fine Liqueur",
+     "tier": 4,
+     "consumes": [
+      "liqueur"
+     ]
+    },
+    {
      "kind": "special",
      "name": "Nightmare Requests",
      "tier": 4
-    },
-    {
-     "kind": "toggle",
-     "name": "Washed and Oiled",
-     "tier": 2,
-     "consumes": [
-      "oil"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Buyers' Spirits",
-     "tier": 3,
-     "consumes": [
-      "spirits"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Perfumed Lots",
-     "tier": 4,
-     "consumes": [
-      "fragrance"
-     ]
     }
    ],
    "prestigeBonus": "",
-   "note": "Its research sits under the Training Pit."
+   "note": "The captive requests' War Room: buyers who want a trained captive; a request stands for weeks and pays the captive's full price plus a bonus, half gold, half loot."
   },
   {
    "category": "Quest and other",
@@ -5909,9 +6631,18 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "Quest board: three easy quests each week at the start (the Quest Rework). Output raises the quality of quests offered (richer quests), not their number; the ladder: the tier-2 Medium quests upgrade makes the board four cards, two easy and two medium, the tier-3 Hard quests upgrade adds the weekly hard quest (one easy, two medium, one hard), medium and harder quests ask a squad of three and easy two, the tier-4 Nightmare quests upgrade a standing nightmare quest and a second hard card (five cards: one easy, one medium, two hard, one nightmare). Its toggles draw quest supplies, on its squad's base work."
+    "text": "three easy quests a week"
    },
+   "opens": null,
    "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Maps",
+     "tier": 2,
+     "consumes": [
+      "parchment"
+     ]
+    },
     {
      "kind": "special",
      "name": "Medium quests",
@@ -5919,13 +6650,29 @@
     },
     {
      "kind": "special",
-     "name": "Reward targeting (pick gold, relic, captive or material)",
+     "name": "Reward targeting",
      "tier": 2
+    },
+    {
+     "kind": "toggle",
+     "name": "War Table",
+     "tier": 3,
+     "consumes": [
+      "figurines"
+     ]
     },
     {
      "kind": "special",
      "name": "Hard quests",
      "tier": 3
+    },
+    {
+     "kind": "toggle",
+     "name": "Field Surgeons",
+     "tier": 4,
+     "consumes": [
+      "medicines"
+     ]
     },
     {
      "kind": "special",
@@ -5936,34 +6683,10 @@
      "kind": "special",
      "name": "Super lean",
      "tier": 4
-    },
-    {
-     "kind": "toggle",
-     "name": "Climbing gear",
-     "tier": 2,
-     "consumes": [
-      "rope"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Blade poison",
-     "tier": 3,
-     "consumes": [
-      "poison"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Field medicine",
-     "tier": 4,
-     "consumes": [
-      "medicines"
-     ]
     }
    ],
    "prestigeBonus": "",
-   "note": "Scouting by region is after v5. Its toggles are quest supplies."
+   "note": "Its output raises the quality of the quests offered, not their number. Its toggles are quest supplies, on its squad's base work."
   },
   {
    "category": "Quest and other",
@@ -5972,8 +6695,9 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "No Job and no staff; it works from the week it is built and unlocks the battle items a merc packs on a medium or harder quest. Each upgrade unlocks one item (a whole class group at tier 3), for gold and goods, never Prestige. Its effectiveness divides every packed item's goods (x 1/E, the Warehouse's formula): E is 1 + 10% a tier step. Battle items are not goods: their upkeep comes out of the week's stock."
+    "text": "battle items"
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "special",
@@ -6047,7 +6771,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Its research sits under the War Room."
+   "note": "No Job; works from the week it is built. Each upgrade unlocks one battle item a merc packs on a medium or harder quest; its effectiveness divides every packed item's goods (x 1/E)."
   },
   {
    "category": "Quest and other",
@@ -6056,15 +6780,16 @@
    "jobs": [
     {
      "name": "Recruiter",
-     "skill": "Leadership",
+     "skill": "Leadership; mercs only",
      "slots": 1,
      "note": ""
     }
    ],
    "base": {
     "goods": [],
-    "text": "A recruit Unknown each staffed week, free. Its Effectiveness raises the ticket's rarity (point 5), never the count.: the Kin notice (T2, no Prestige) ticks races and genders, a lean on the Inn's recruits or on every recruit Unknown, 80%; the Sharp notice (T3) adds 95%, the Exact notice (T4) 99%."
+    "text": "a recruit Unknown each staffed week"
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "special",
@@ -6072,9 +6797,25 @@
      "tier": 1
     },
     {
+     "kind": "toggle",
+     "name": "Free Grog",
+     "tier": 2,
+     "consumes": [
+      "grog"
+     ]
+    },
+    {
      "kind": "special",
      "name": "Kin notice",
      "tier": 2
+    },
+    {
+     "kind": "toggle",
+     "name": "Ale",
+     "tier": 3,
+     "consumes": [
+      "beer"
+     ]
     },
     {
      "kind": "special",
@@ -6082,37 +6823,21 @@
      "tier": 3
     },
     {
-     "kind": "special",
-     "name": "Exact notice",
-     "tier": 4
-    },
-    {
      "kind": "toggle",
-     "name": "Hearth",
-     "tier": 2,
-     "consumes": [
-      "wood"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Guest Ale",
-     "tier": 3,
-     "consumes": [
-      "beer"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Fine Rooms",
+     "name": "Feast",
      "tier": 4,
      "consumes": [
       "feast"
      ]
+    },
+    {
+     "kind": "special",
+     "name": "Exact notice",
+     "tier": 4
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": "Its Effectiveness raises the ticket's rarity, never the count. Balanced on its own."
   },
   {
    "category": "Quest and other",
@@ -6121,43 +6846,44 @@
    "jobs": [
     {
      "name": "Trainer",
-     "skill": "Leadership; works at the skill it teaches",
+     "skill": "Leadership; works at the skill it teaches; mercs only",
      "slots": 2,
      "note": "slot 2 at T3"
     }
    ],
    "base": {
     "goods": [],
-    "text": "One lesson (point 36a point 40): a Trainer and one merc trainee; the tier-3 upgrade opens a second Trainer place on the same trainee. Each Trainer works at the skill it teaches (10 skill XP a point of its work) and teaches only up to its own level in it; two Trainers may teach the same skill or two, their XP adds. The trainer's week is teaching and the trainee's home Job idles."
+    "text": "one merc trainee"
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Manuals",
+     "name": "Sparring",
      "tier": 2,
-     "consumes": [
-      "parchment"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Armed Drills",
-     "tier": 3,
      "consumes": [
       "practice weapons"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Steel Drills",
+     "name": "Manuals",
+     "tier": 3,
+     "consumes": [
+      "books"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Armoured Drill",
      "tier": 4,
      "consumes": [
-      "steel tools"
+      "mail"
      ]
     }
    ],
    "prestigeBonus": "",
-   "note": ",: one toggle a tier; Manuals moved to tier 2 with parchment (Training Dummies is not added)."
+   "note": "Each Trainer works at the skill it teaches (10 skill XP a point of its work) and teaches only up to its own level; the trainee's home Job idles."
   },
   {
    "category": "Quest and other",
@@ -6166,19 +6892,20 @@
    "jobs": [
     {
      "name": "Trainer",
-     "skill": "Intimidation; works at the skill it teaches (Obedience on Intimidation)",
+     "skill": "Intimidation; works at the skill it teaches (Obedience on Intimidation); mercs only",
      "slots": 2,
      "note": "slot 2 at T3"
     }
    ],
    "base": {
     "goods": [],
-    "text": "One lesson (points 21 to 24, 40): a Trainer and one captive or thrall trainee; the tier-3 upgrade opens a second Trainer place on the same trainee. A Trainer on Intimidation teaches Obedience (the captive's cap), the others the skill they teach, each up to its own level; captives and thralls never learn Intimidation."
+    "text": "one captive or thrall trainee"
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Ropes",
+     "name": "Leashes",
      "tier": 2,
      "consumes": [
       "rope"
@@ -6186,23 +6913,23 @@
     },
     {
      "kind": "toggle",
-     "name": "Cage Fights",
+     "name": "Weapons Drill",
      "tier": 3,
      "consumes": [
-      "cages"
+      "armaments"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Beast Bouts",
+     "name": "Opium Haze",
      "tier": 4,
      "consumes": [
-      "beasts"
+      "opium"
      ]
     }
    ],
    "prestigeBonus": "",
-   "note": ""
+   "note": "Captives and thralls never learn Intimidation."
   },
   {
    "category": "Quest and other",
@@ -6211,11 +6938,12 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "Buy recruit, captive and material Unknowns, and goods at a markup. point 356: no Trader, no toggles, no Effectiveness and no premium Unknowns; its tier steps raise the tiers of the goods it offers and the stars of its Unknowns. Selling relics, thralls and Materials always works."
+    "text": "buy Unknowns and goods"
    },
+   "opens": null,
    "upgrades": [],
    "prestigeBonus": "",
-   "note": ": built before the Embassy (its research sits under the Market), so Negotiation keeps a Job."
+   "note": "No Job, no toggles, no Effectiveness; its tier steps raise the tiers of the goods it offers and the stars of its Unknowns. Selling relics, thralls and Materials always works. For the real game: no purchase limit, each upgrade unlocks more goods (FT-049)."
   },
   {
    "category": "Quest and other",
@@ -6224,20 +6952,21 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "A board of offers a week: Supply (named home stock for gold above its value, below the Market's price), Merc loan (a merc with the named BASE skill, away the whole week, for a fee and skill XP) and Relic buyer (for a fixed price). As built one Supply of tier-1 goods a week; each tier step adds offers, dearer goods and the other kinds. No Job (point 38): it mirrors the War Room and the Broker's Hall; its Effectiveness raises what the offers pay (research it in the Library tree; every upgrade holds Prestige)."
+    "text": "a board of offers a week"
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Hospitality",
+     "name": "Ink and Seals",
      "tier": 2,
      "consumes": [
-      "juice"
+      "ink"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Client wine",
+     "name": "Wine",
      "tier": 3,
      "consumes": [
       "wine"
@@ -6245,7 +6974,7 @@
     },
     {
      "kind": "toggle",
-     "name": "Tea service",
+     "name": "Tea",
      "tier": 4,
      "consumes": [
       "tea"
@@ -6253,7 +6982,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Offers are dealt at the start of a week."
+   "note": "Supply, Merc loan and Relic buyer offers; each tier step adds offers, dearer goods and the other kinds. No Job; its Effectiveness raises what the offers pay."
   },
   {
    "category": "Quest and other",
@@ -6269,8 +6998,9 @@
    ],
    "base": {
     "goods": [],
-    "text": ",: one Forger and one Material place; a Material with an order and a Forger at work make one relic as the week ends. Any craft works here: the Forger works at the skill the ordered Type reads. Its work is its effectiveness, read against the Material's need. No toggles: each tier has one named upgrade that raises its work for good (P.forge.upgradeMod)."
+    "text": "one Material place"
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "special",
@@ -6289,7 +7019,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Its research is its own root, in the Prestige lane beside the Relic slots."
+   "note": "A Material with an order and a Forger at work make one relic as the week ends. No toggles: each tier's named upgrade raises its work for good."
   },
   {
    "category": "Quest and other",
@@ -6298,8 +7028,9 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "No Job and no staff; it works from the week it is built and opens the Inventory (the consumables). Its effectiveness divides every decay rate (rate x 1/E): E is 1 + 10% a tier step + 10% a Guild Vaults level (its repeatable tier-4 research, moved here from the Market). The tier-3 Combinator holds two loose relics and combines them into one new relic as the week ends, for gold."
+    "text": "the Inventory"
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "special",
@@ -6308,7 +7039,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Its research is its own root, in the Prestige lane beside the Forge."
+   "note": "No Job; its effectiveness divides every decay rate (x 1/E). The Combinator combines two loose relics into one, for gold."
   },
   {
    "category": "Quest and other",
@@ -6319,41 +7050,42 @@
      "name": "Envoy",
      "skill": "Negotiation",
      "slots": null,
-     "note": ""
+     "note": "at most half the factions"
     }
    ],
    "base": {
     "goods": [],
-    "text": "A T2 production building whose tiles make favour, a good shown as each faction's favour: each tile is set to the faction it lobbies, one WP makes 2 favour, no penalty; workers, tiles, Effectiveness, tiers, toggles (one a tier points 500, 503, 506), gold levels, bought tiles, make-until targets and Auto as at any workshop. At most half the factions in workers (4 of 9). Building it opens factions (points 351-355, 364, 379)."
+    "text": "favour tiles"
    },
+   "opens": null,
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Guest Linens",
+     "name": "Sealed Letters",
      "tier": 2,
      "consumes": [
-      "linen"
+      "ink"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Travelling Cloaks",
+     "name": "Diplomatic Wine",
      "tier": 3,
      "consumes": [
-      "cloak"
+      "wine"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Jewelled Gifts",
+     "name": "Gifts of State",
      "tier": 4,
      "consumes": [
-      "gems"
+      "jewelry"
      ]
     }
    ],
    "prestigeBonus": "",
-   "note": "Its research sits under the Market. It is listed last so the other buildings keep their places. points 500, 503, 506: one toggle a tier like every production building, the designer's goods linen, cloak and gems."
+   "note": "Its tiles make favour, one tile set to each faction it lobbies; workers, Effectiveness, tiers, gold levels and Auto as at any workshop. Building it opens factions."
   }
  ]
 }

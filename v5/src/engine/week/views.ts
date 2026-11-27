@@ -7,7 +7,7 @@
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P } from '../params';
 import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
-import { jobsOf, materialWp, placeTier, prestigeCovers } from '../base/rules';
+import { jobsOf, materialUnits, placeTier, prestigeCovers } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding } from '../base/tree';
 import { buildingTicketOdds, ticketIr, overLost, innLookFor, looksLines, marketTable, marketTicketText, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
@@ -452,7 +452,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
   const need = NEED_OF[name] ?? null;
   const kind: BuildingKind = isHousing(name) ? 'housing' : isProduction(name) ? 'goods' : isPrestigeBuilding(name) ? 'prestige' : need ? 'need' : 'service';
   const jobs = jobsOf(name), wi = jobs.findIndex(j => j.kind === 'worker');
-  const slots = isHousing(name) ? b.rooms.length : wi < 0 ? 0 : activeSlots(activeNodes(s, b), wi, name);
+  const slots = wi >= 0 ? activeSlots(activeNodes(s, b), wi, name) : isHousing(name) ? b.rooms.length : 0; // D-1136: the Dormitory's Maid place
   const workers = wi < 0 ? [] : [...b.jobs[wi]!.workers];
   const inSlots = workers.slice(0, slots), away = inSlots.filter(id => p.gone.has(id)), working = inSlots.length - away.length;
   const w = pb.wp[name] ?? buildingWp(p.projected, name), wp = w.wp, lastWp = buildingOutput(s, name), ran = p.ranEff[name] ?? b.eff;
@@ -486,7 +486,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
   const why = kind === 'goods' ? biomeWhy(s, name) : null;
   const tip = [
     name,
-    kind === 'housing' ? `${value} of ${slots} ${name === 'Dormitory' ? 'rooms' : 'cells'} filled`
+    kind === 'housing' ? `${value} of ${b.rooms.length} ${name === 'Dormitory' ? 'rooms' : 'cells'} filled`
       : kind === 'goods' && goods.length > 1 ? `this week ${goods.map(g => `${g.icon} ${n1(g.units)}`).join(' · ')}` : `this week ${icon} ${n1(value)}${unit}`,
     ...(kind === 'housing' ? [] : [kind === 'goods' && goods.length > 1 ? `last week ${goods.map(g => `${g.icon} ${n1(g.last)}`).join(' · ')}` : `last week ${icon} ${n1(last)}${unit}`]),
     ...(kind === 'prestige' ? [`part of ${RESOURCE_GLYPH.prestige} held`] : []),
@@ -588,13 +588,10 @@ export function ladderView(s: GameState, ahead = LADDER_AHEAD): LadderView {
 /** One chip of a cost: the kit's Cost part (v5/src/web/kit/chips.tsx) takes these. `need` and `have` in the item's own unit. */
 export interface CostItem { kind: 'gold' | 'prestige' | 'goods' | 'seed'; icons: string[]; need: number; have: number; short: boolean; tip: string[] }
 const haveLine = (have: number, need: number, word = 'have'): string => `${word} ${n1(have)}${need > have + EPS ? ` · short ${n1(need - have)}` : ''}`;
-// D-1103 point 497: the materials part is one work value paid in any mix of the listed goods
-const anyOf = (goods: string[]): string => (goods.length > 1 ? `any mix of ${goods.slice(0, -1).join(', ')} and ${goods.at(-1)}` : goods[0] ?? '');
 
 /**
  * A cost as chips: Prestige (against free), gold (the seed's Market price for its missing units included, as pay() takes it), the
- * materials (one good: in its units, at the value pay() draws it at; several: their work value with each good's icon, against
- * materialWp), the seed good (its units against the stock; what the stock lacks the Market sells for gold, so it is short only when
+ * materials (D-1136: each good in its units, its even share of the WP at the value pay() draws it at), the seed good (its units against the stock; what the stock lacks the Market sells for gold, so it is short only when
  * that gold is). Short as shortOf reads it.
  */
 export function costView(s: GameState, c: Cost): CostItem[] {
@@ -607,14 +604,10 @@ export function costView(s: GameState, c: Cost): CostItem[] {
     const need = c.gold + sg;
     out.push({ kind: 'gold', icons: [RESOURCE_GLYPH.gold], need, have: s.gold, short: need > s.gold, tip: ['Gold', haveLine(s.gold, need), ...(sg ? [`${sg} of it buys the missing ${c.seed!.good} at the Market`] : [])] });
   }
-  if (c.wp > EPS && c.materials.length) {
-    if (c.materials.length === 1) {
-      const g = c.materials[0]!, need = c.wp / goodValue(g), have = s.stock[g] ?? 0;
-      out.push({ kind: 'goods', icons: [goodGlyph(g)], need, have, short: need > have + EPS, tip: [g, haveLine(have, need)] });
-    } else {
-      const have = materialWp(s, c.materials);
-      out.push({ kind: 'goods', icons: c.materials.map(goodGlyph), need: c.wp, have, short: c.wp > have + EPS, tip: ['Build materials', `${haveLine(have, c.wp)} work`, anyOf(c.materials)] });
-    }
+  // D-1136 (FT-048): every material is required, each its even share of the WP: one chip a good, in its units
+  if (c.wp > EPS && c.materials.length) for (const { good: g, units: need } of materialUnits(c.materials, c.wp)) {
+    const have = s.stock[g] ?? 0;
+    out.push({ kind: 'goods', icons: [goodGlyph(g)], need, have, short: need > have + EPS, tip: [g, haveLine(have, need)] });
   }
   if (c.seed) {
     const { good, units } = c.seed, have = s.stock[good] ?? 0;

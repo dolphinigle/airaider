@@ -17,7 +17,7 @@ import {
   slotAsk, slotOpen, slotScore, slotUnit, slotWants, workJob, workerMods, workerW, relicMod,
 } from './rules';
 import { bark } from '../quest/dialogue';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, placeName, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, placeName, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isHousing, isPrestigeBuilding, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
@@ -43,7 +43,11 @@ const madeHint = (name: string): string => { const t = recipeText(nodeRecipes(na
 /** A node's buy as its listed choice says it: its label, then the materials of the good it opens (D-1103 point 318: "Yield: bread from flour + water"). */
 const buyLabel = (b: BuildingState, n: NodeDef, copies: number): string => { const t = recipeText(nodeRecipes(b.name, n)); return `${nodeLabel(b, n, copies)}${t ? ` ${t}` : ''}`; };
 
-export const libraryOpen = (s: GameState): boolean => !!s.base.buildings.Library; // D-0300, D-0307: unstaffed, any tier
+/** D-1103 point 557 (D-1136): research and Prestige purchases open once ANY Prestige building stands (D-0300, D-0307: unstaffed, any tier;
+ *  was the Library only). The name stays: the default company's first Prestige building is the Library (START_RESEARCH). */
+export const libraryOpen = (s: GameState): boolean => Object.keys(s.base.buildings).some(isPrestigeBuilding);
+/** The words for a shut research: the first Prestige building the company owns (the default company's Library). */
+export const firstPrestigeText = 'build a Prestige building first (the Library)';
 
 /** Buildings research has unlocked and that are not built yet (+ Build lists these, D-0317, D-0320). */
 export const buildable = (s: GameState): string[] => s.base.research.filter(n => BUILDINGS[n] && !s.base.buildings[n]);
@@ -77,7 +81,7 @@ export function nodeState(s: GameState, b: BuildingState, n: NodeDef, act = acti
   else if (n.kind === 'slot' && JOBS[b.name]?.[n.job!]?.kind === 'worker' && hasPlaceNode(b.name) && !act[PLACE_NODE]) blocked = `needs ${placeName(b.name)}`; // D-1016: a second place after the first
   else if (needTier(n, copies) > activeTier(act)) blocked = `opens at T${needTier(n, copies)}`;
   else if (n.id === T5_NODE && !hasBlueprint(s, t5Blueprint(b.name))) blocked = `needs the ${b.name} T5 blueprint (a faction's gift at favour 1000)`; // D-1122 (D-1103 points 368, 409)
-  else if (!libraryOpen(s)) blocked = 'build the Library first'; // D-0307: Prestige opens with the Library
+  else if (!libraryOpen(s)) blocked = firstPrestigeText; // D-0307, D-1136: Prestige opens with any Prestige building
   else { const sh = shortOf(s, cost); if (sh.length) blocked = `short of ${sh.join(', ')}`; }
   return { copies, cost, blocked };
 }
@@ -118,7 +122,7 @@ export function boostView(s: GameState): BoostView[] {
       // D-0894: each tile's extra units at its own recipe's work
       const gainGold = (E + mod > 1e-9 ? rows.filter(r => r.state === 'worked' || (r.state === 'part' && !r.needs?.length)).reduce((a, r) => a + ((r.units * pct) / (E + mod)) * unitWork(good, r.recipe), 0) : 0) * P.base.wpToGold;
       const sh = shortOf(s, cost);
-      const blocked = !libraryOpen(s) ? 'build the Library first' : b.tier < P.base.goldBranch.fromTier ? goldLevelGate : sh.length ? `short of ${sh.join(' and ')} (${costText(cost, s)}; have ${s.gold} g)` : null;
+      const blocked = !libraryOpen(s) ? firstPrestigeText : b.tier < P.base.goldBranch.fromTier ? goldLevelGate : sh.length ? `short of ${sh.join(' and ')} (${costText(cost, s)}; have ${s.gold} g)` : null;
       out.push({
         building: name, good, tier: cost.tier, copies, factor: round2(mod), next: round2(mod + pct), cost, made: round1(made), nextMade: round1(nextMade),
         gainGold: round1(gainGold), payback: gainGold > 1e-9 ? round1(cost.gold / gainGold) : null, capped: bound < made - 1e-9, blocked, id: boostId(name, k),
@@ -146,7 +150,7 @@ export function goldLevelView(s: GameState): GoldLevelView[] {
     if (!b || !hasGoldBranch(name)) continue;
     const levels = b.goldLevels ?? 0, cap = goldLevelCap(name, b.tier), cost = goldLevelCost(levels);
     const sh = shortOf(s, cost);
-    const blocked = !libraryOpen(s) ? 'build the Library first' : b.tier < P.base.goldBranch.fromTier ? goldLevelGate : cap != null && levels >= cap ? 'capped' : sh.length ? `short of ${sh.join(' and ')} (${costText(cost, s)}; ◆${prestigeFree(s)} free, ${s.gold} g)` : null;
+    const blocked = !libraryOpen(s) ? firstPrestigeText : b.tier < P.base.goldBranch.fromTier ? goldLevelGate : cap != null && levels >= cap ? 'capped' : sh.length ? `short of ${sh.join(' and ')} (${costText(cost, s)}; ◆${prestigeFree(s)} free, ${s.gold} g)` : null;
     out.push({ building: name, levels, cap, cost, blocked, id: goldLevelId(name) });
   }
   return out;
@@ -611,7 +615,7 @@ function needsChoices(s: GameState, tab: string | undefined): Choice[] {
  * slot's gate, dealt apart: dealAsk); the theme's Style comes with the AI theme. Housing has none (its slots are its rooms').
  */
 export function rollWants(name: string, rnd: (xs: readonly string[]) => string): Want[] {
-  if (isHousing(name)) return [];
+  if (!hasEff(name)) return []; // D-1136: the Dormitory has a building relic slot (Quarters)
   const j = JOBS[name]?.find(x => x.kind === 'worker'), out: Want[] = [];
   if (j?.skill) out.push({ group: 'Skill', value: isBattleSkill(j.skill) ? 'Magic' : RELIC_SKILLS.includes(j.skill) ? j.skill : 'Combat' });
   const attr = j?.skill && j.skill in SKILL_ATTR ? SKILL_ATTR[j.skill as SkillName] : null;
@@ -624,7 +628,7 @@ export function rollWants(name: string, rnd: (xs: readonly string[]) => string):
 }
 export const hashWants = (name: string): Want[] => { let k = 0; return rollWants(name, xs => hashPick(`${name}:${k++}`, xs)); };
 /** D-0431: a building's slot Type when nothing deals one from s.rng (a test's makeBuilding): hashed from its name. */
-export const hashAsk = (name: string): RelicType[] => (isHousing(name) ? [] : dealAsk(seedRng(hash(`${name}:ask`)), 'building'));
+export const hashAsk = (name: string): RelicType[] => (!hasEff(name) ? [] : dealAsk(seedRng(hash(`${name}:ask`)), 'building'));
 
 function newEntry(s: GameState, e: Omit<PrestigeEntry, 'id' | 'eff' | 'disabled' | 'week'>): PrestigeEntry {
   const entry: PrestigeEntry = { ...e, id: `pe${s.nextId++}`, eff: 1, disabled: false, week: s.week };
@@ -640,7 +644,7 @@ export function makeBuilding(name: string, pos: number, wants: Want[] = hashWant
   return {
     // D-0760, D-1016: a Morale building's worker place is not there until its place upgrade (the Market's Trader until its tier)
     name, tier: 1, nodes: {}, jobs: (JOBS[name] ?? []).map((j, k) => ({ slots: (j.kind === 'worker' && placeTier(name) > 1) || j.kind === 'patient' || j.kind === 'warden' ? 0 : baseSlots(name, k), workers: [] })), toggles: {}, // D-0799: no Patient bed before its upgrade; D-0857: no Warden before the Interrogation Room
-    tiles: startTiles(name), relicWants: wants, relicAsk: isHousing(name) ? [] : ask,
+    tiles: startTiles(name), relicWants: wants, relicAsk: !hasEff(name) ? [] : ask,
     rooms: Array.from({ length: rooms }, (_, i) => ({ variant: i % 4, occupant: null })), theme: null, eff: 1, pos,
   };
 }
@@ -678,7 +682,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       pay(s, cost); // D-0307: goods and gold, no Prestige
       const pos = Math.max(-1, ...Object.values(s.base.buildings).map(b => b.pos)) + 1;
       const wants = rollWants(name, xs => pick(s.rng, xs)); // D-0431: the wants, then the slot's Type, from s.rng as it is built
-      s.base.buildings[name] = makeBuilding(name, pos, wants, isHousing(name) ? [] : dealAsk(s.rng, 'building'));
+      s.base.buildings[name] = makeBuilding(name, pos, wants, !hasEff(name) ? [] : dealAsk(s.rng, 'building'));
       applyEff(s);
       tally(s, 'build');
       (s.raised ??= []).push({ building: name, built: true }); // D-0600: the report's dialogue speaks of it
@@ -687,7 +691,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       return;
     }
     case 'research': {
-      if (!libraryOpen(s)) return err(ev, 'Research opens once the Library is built.'); // D-0300, D-0307
+      if (!libraryOpen(s)) return err(ev, 'Research opens once a Prestige building stands (the Library).'); // D-0300, D-0307, D-1136
       if (cmd.building === AUTO_NODE) { // D-0549: gold only, no Prestige entry (never dims, no Disable)
         const c = autoNodeCost();
         if (!autoNodeReady(s) || shortOf(s, c).length) return err(ev, `${AUTO_NODE}: not available.`);

@@ -23,6 +23,7 @@ import { MEDIUM_NODE, SUPER_LEAN_NODE, answers, questDrops, hardOpen, arsenalOpe
 import { BATTLE_ITEMS, type BattleItemDef } from '../engine/data';
 import type { Stack } from '../engine/types';
 import { isDread, stallGold } from '../engine/base/tree';
+import { coveredWp, materialUnits } from '../engine/base/rules';
 import {
   P, CAPTIVE_MARKET, DECAY_NODE, sellables, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, worldSquad, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, FORGE, forgeSkill, forgerOf,
@@ -36,7 +37,7 @@ import {
   healFee, dealtStar, injuryFee, itemGold, innSeekOpen, INN_SEEK_NODE, PLACE_NODE, placeShut, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
   supported, xpBar, YARD, ORDER_SKILL, defianceOf, defianceSum, mastersAtWork, WARD_NODE, isLocked, wardForecast, wardOf, wardOpen, wardenBusy, wardenOf, manpowerOver,
 } from '../engine/index';
-import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
+import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, tierMaterials, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
 import { rumoured, takeRange } from '../engine/events';
 import { EMBASSY, decayAt, favourKey } from '../engine/factions';
@@ -2065,7 +2066,7 @@ function wantedGoodsNow(s: GameState): Set<string> {
     if (!bs) continue;
     for (const i of needItems(need)) if (i.tier <= bs.tier + 1) i.goods.forEach(g => out.add(g));
   }
-  for (const g of P.base.costMaterials[Math.min(3, top)] ?? []) out.add(g);
+  for (const g of tierMaterials(Math.min(4, top + 1))) out.add(g); // D-1136: the next cost tier's materials over every line
   for (const g of itemGoods(s)) out.add(g); // D-0993: the battle items' goods, so their makers are researched
   return out;
 }
@@ -2077,7 +2078,7 @@ const servedGoods = (s: GameState): Set<string> => memo(SERVED, s, () => new Set
 /** Goods wanted now: the items served now and the next cost rung's materials. */
 function nowGoods(s: GameState): Set<string> {
   const out = servedGoods(s), top = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
-  for (const g of P.base.costMaterials[Math.min(3, top)] ?? []) out.add(g);
+  for (const g of tierMaterials(Math.min(4, top + 1))) out.add(g); // D-1136: the next cost tier's materials over every line
   return out;
 }
 /** Can the base make (or does it hold) this good? */
@@ -2533,7 +2534,7 @@ function reachWeeks(s: GameState, c: Candidate): number {
     w = Math.max(w, need / Math.max(rise, HABITS.prestigeRiseFloor)); // Prestige comes in steps a player can take (staff, build, place)
   }
   if (c.short.includes('goods')) {
-    const have = c.materials.reduce((a, g) => a + (s.stock[g] ?? 0) * goodValueOf(g), 0);
+    const have = coveredWp(s, c.materials, c.wp); // D-1136: each material its share
     const made = c.materials.reduce((a, g) => a + (s.base.flows[g]?.made ?? 0) * goodValueOf(g), 0);
     let gw = made > 0 ? (c.wp - have) / made : HABITS.unmadeWeeks; // nothing made yet: a maker or the Market is a few weeks off
     // E-0039 r5: goods the stall stocks are gold away (the goal's gold plus the shortfall at the stall's price)
@@ -2645,7 +2646,7 @@ function rawCandidates(s: GameState): Candidate[] {
     if (c.prestige && c.prestige > free - (earns ? 0 : margin)) sh.push('Prestige');
     const gold = c.gold + (c.seed ? seedGold(s, c as Parameters<typeof seedGold>[1]) : 0); // a short seed is bought at the Market price
     if (gold && gold > s.gold - reserve + winterOff) sh.push('gold'); // D-1130: the winter's food source and a room may spend the winter's keep (winterSource)
-    if (c.wp > c.materials.reduce((a, g) => a + (s.stock[g] ?? 0) * goodValueOf(g), 0) + 1e-9) sh.push('goods');
+    if (c.wp > coveredWp(s, c.materials, c.wp) + 1e-9) sh.push('goods'); // D-1136: every material its share (shortOf's rule)
     return sh;
   };
   if (libraryOpen(s)) {
@@ -2721,7 +2722,7 @@ export function stallGoldPerWp(s: GameState, materials: string[]): number | null
 }
 /** WP of materials a candidate still lacks. */
 export const goodsShortWp = (s: GameState, c: { wp: number; materials: string[] }): number =>
-  Math.max(0, c.wp - c.materials.reduce((a, g) => a + (s.stock[g] ?? 0) * goodValueOf(g), 0));
+  Math.max(0, c.wp - coveredWp(s, c.materials, c.wp)); // D-1136: every material its share
 
 /**
  * W1 (E-0128): the gold a purchase leaves untouched. What keeps a merc from leaving (the Food ration's maker, a leave need's
@@ -2799,7 +2800,9 @@ function keepsGoods(s: GameState, c: { kind: string; building: string; node?: st
   if (!c.wp || leaveSource(s, c) || leaveMaker(s, c) || (c.building === 'Dormitory' && c.node === 'room')) return true;
   const next = pinchNext(s);
   if (!next || !c.materials.some(g => next.materials.includes(g))) return true;
-  return next.materials.reduce((a, g) => a + (s.stock[g] ?? 0) * goodValueOf(g), 0) - c.wp >= next.wp - 1e-9;
+  // D-1136: what this buy takes of each shared material, against the next goal's share of it
+  const after = { ...s.stock }; for (const { good, units } of materialUnits(c.materials, c.wp)) after[good] = (after[good] ?? 0) - units;
+  return coveredWp({ stock: after }, next.materials, next.wp) >= next.wp - 1e-9;
 }
 
 /** The best affordable purchase; a close top goal holds back what it lacks (the player saves for it). */

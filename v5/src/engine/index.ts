@@ -6,7 +6,7 @@ import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
 import { clone, cmdKey, err } from './util';
 import { applyWeekCommand, settle, weekChoices } from './week';
-import { applyBaseCommand, baseChoices, houseUnit, isHousing, newBase, recountPrestige, syncOver, syncWorn } from './base';
+import { applyBaseCommand, baseChoices, hasEff, houseUnit, isHousing, newBase, recountPrestige, syncOver, syncWorn } from './base';
 import { applyRosterCommand, dealAsk, newRoster, rosterChoices, starters } from './roster';
 import { applyQuestCommand, makeBoard, newQuestState, questChoices } from './quest';
 import { BROKER, OFFICE, applyContractsCommand, brokerChoices, contractsChoices, dealBoard, dealBroker, newContracts } from './contracts';
@@ -153,7 +153,7 @@ export function newGame(opts: NewGameOpts): GameState {
   s.roster.mercs = starters(s);
   for (const m of s.roster.mercs) houseUnit(s, m.id, false);
   // D-0427, D-0431: the starting buildings' relic slots ask a Type dealt from s.rng (newBase has no rng; a built one is dealt as it is built)
-  for (const b of Object.values(s.base.buildings)) if (!isHousing(b.name)) b.relicAsk = dealAsk(s.rng, 'building');
+  for (const b of Object.values(s.base.buildings)) if (hasEff(b.name)) b.relicAsk = dealAsk(s.rng, 'building');
   for (const m of s.roster.mercs) recruitRequest(s, m, true); // ui-ai.md Open details: starters get the reveal call (their skills fixed)
   recountPrestige(s, []); // D-0292: the starting base's small sources (prestige.md Open details)
   s.quest.board = makeBoard(s);

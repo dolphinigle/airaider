@@ -1,5 +1,5 @@
 // npm run port-data: port the v5 design pages' data into clean JSON for the engine.
-//   docs/production-chains.html → src/engine/data/ledger.json   (goods, needs, dreads, Prestige toggles, building cards)
+//   docs/production-chains.html → src/engine/data/ledger.json   (PLAN, DEFAULT, BLD: goods, needs, dreads, Quarters, toggles, materials, building cards)
 //   docs/research-mock.html     → src/engine/data/research.json  (research tree, building trees)
 //   docs/design/foe-archetypes.artifact.html → src/engine/data/foes.json (foe abilities, archetypes, enemy types)
 // How: take each page's inline <script>, cut out the top-level declarations we need (consts and the helpers they call,
@@ -81,94 +81,94 @@ function load(file, names) {
 // vm values come from another realm: JSON round-trip makes them plain (and turns Infinity into null, handled below)
 const plain = v => JSON.parse(JSON.stringify(v, (_, x) => (x === Infinity ? 'Infinity' : x)));
 
-// ---------- production-chains.html → ledger.json ----------
-const P = plain(load('production-chains.html', ['GATHER', 'MAKE', 'BUILD_MATERIALS', 'GOOD_TIER', 'PERISHABLE', 'NEEDS', 'TERROR', 'PRESTIGE', 'job', 'needCard', 'BUILDINGS']));
+// ---------- production-chains.html → ledger.json (D-1135, D-1136: the page's real-game tables PLAN, DEFAULT and BLD) ----------
+// PLAN: every good, its tier, its recipes (OR of AND lists; null = gathered) and its maker. DEFAULT: the default company's need goods,
+// Quarters' fixed goods and pools, the toggles, the building materials and their lines, notMade. BLD: every building card (D-1135).
+const P = plain(load('production-chains.html', ['PLAN', 'PERISHABLE', 'DEFAULT', 'BLD']));
 const PC = 'production-chains.html';
+const cap = t => t.charAt(0).toUpperCase() + t.slice(1);
 
-const gather = P.GATHER.map(([building, skill, list]) => ({
-  building, skill,
-  goods: list.map(([name, note, flagged, recipes]) => ({ name, recipes: recipes ?? [], note: note ?? '', flagged: !!flagged })),
-}));
-const make = P.MAKE.map(([building, skill, list]) => ({
-  building, skill,
-  goods: list.map(([name, recipes, note, flagged]) => ({ name, recipes: recipes ?? [], note: note ?? '', flagged: !!flagged })),
-}));
-
-// the goods index, merged the way the page merges them: one entry per good, every building that makes it
-const goodsMap = new Map();
-for (const [list, gathered] of [[gather, true], [make, false]]) for (const b of list) for (const g of b.goods) {
-  const x = goodsMap.get(g.name) ?? { name: g.name, tier: P.GOOD_TIER[g.name] ?? null, raw: false, ...(P.PERISHABLE.includes(g.name) ? { perishable: true } : {}), sources: [] };
-  if (gathered && !g.recipes.length) x.raw = true;
-  x.sources.push({ building: b.building, gathered, recipes: g.recipes, note: g.note, flagged: g.flagged });
-  goodsMap.set(g.name, x);
+// the goods: one entry a good, its one maker (PLAN lists each good once)
+const goods = [], known = new Set(), tierOf = {}, makerOf = {};
+for (const [building, , list] of P.PLAN) for (const [name, tier, recipes, why] of list) {
+  if (known.has(name)) warn(PC, `good "${name}" listed twice in PLAN`);
+  known.add(name); tierOf[name] = tier; makerOf[name] = building;
+  goods.push({
+    name, tier, raw: !recipes, ...(P.PERISHABLE.includes(name) ? { perishable: true } : {}), ...(P.DEFAULT.notMade.includes(name) ? { notMade: true } : {}),
+    // gathered: a gatherer's good (fed or not: the Pasture's milk eats vegetables or grain); a workshop's good is made
+    sources: [{ building, gathered: false, recipes: recipes ?? [], note: why ?? '', flagged: false }],
+  });
 }
-const goods = [...goodsMap.values()];
-const known = new Set(goodsMap.keys());
+const BLD_CARDS = P.BLD.flatMap(([category, , list]) => list.map(c => [category, ...c]));
+const GATHERERS = new Set(BLD_CARDS.filter(c => c[0] === 'Gatherers').map(c => c[1]));
+for (const g of goods) g.sources[0].gathered = GATHERERS.has(g.sources[0].building);
+for (const g of P.PERISHABLE) if (!known.has(g)) warn(PC, `PERISHABLE "${g}" is not a good`);
 
-const tierList = (tiers, owner) => Object.entries(tiers).flatMap(([t, items]) =>
-  items.map(([label, gs]) => ({ tier: +t, label, goods: gs })));
-const needs = Object.fromEntries(Object.entries(P.NEEDS).map(([k, v]) => [k, tierList(v, k)]));
-const dreads = Object.fromEntries(Object.entries(P.TERROR).map(([k, v]) => [k, tierList(v, k)]));
-const prestige = Object.fromEntries(Object.entries(P.PRESTIGE).map(([b, tiers]) =>
-  [b, Object.entries(tiers).map(([t, [label, good]]) => ({ tier: +t, label, goods: [good] }))]));
+// the needs (D-1103 points 590-596): merc needs 1/3/3/3 (Quarters its four fixed goods), thrall needs 2/4/4/4; a row [good, label?]
+const needRows = tiers => Object.entries(tiers).flatMap(([t, items]) => items.map(([good, label]) => ({ tier: +t, label: cap(label ?? good), goods: [good] })));
+const needs = {}, dreads = {};
+for (const [k, tiers] of Object.entries(P.DEFAULT.needs)) {
+  if (k.startsWith("Thralls' ")) dreads[k.slice("Thralls' ".length)] = needRows(tiers);
+  else needs[k] = needRows(tiers);
+}
+// Quarters' pools (points 538-540, 594-595): each merc's own 2 goods a tier at T2-T4, picked from the tier's fixed pool
+const quarters = { picks: 2, pools: Object.fromEntries(Object.entries(P.DEFAULT.luxPool).map(([t, gs]) => [t, gs])) };
+const toggles = P.DEFAULT.toggles.map(([building, tier, label, good]) => ({ building, tier, label, good }));
 
-const UPGRADE = { y: 'yield', t: 'toggle', s: 'special' };
-const normJob = j => ({ name: j.name, skill: j.skill, slots: j.max === 0 ? null : j.max, note: j.at || '' });
+// the need buildings (the page's NEED_OF): their T1 goods come with Build, every later need good is a toggle at its tier
+const NEED_OF = { 'Mess Hall': 'Food', Tavern: 'Drink', Bathhouse: 'Hygiene', Laundry: 'Clothing', Infirmary: 'Medicine', 'Common Room': 'Entertainment',
+  Dormitory: 'Quarters', 'Thrall Mess': 'Food', 'Discipline Yard': 'Discipline', 'Captive Yard': 'Wellbeing' };
+const THRALL_BLD = new Set(['Thrall Mess', 'Discipline Yard', 'Captive Yard']);
+
 const categories = [], buildings = [];
-for (const [category, note, list] of P.BUILDINGS) {
-  categories.push({ name: category, note });
-  for (const [name, status, j, base, baseText, ups, bonus, cardNote] of list) {
-    buildings.push({
-      category, name, status,
-      jobs: (Array.isArray(j) ? j : j ? [j] : []).map(normJob),
-      base: { goods: base, text: baseText },
-      upgrades: ups.map(u => {
-        const kind = UPGRADE[u[0]];
-        if (!kind) warn(PC, `${name}: unknown upgrade kind ${u[0]}`);
-        if (kind === 'yield') return { kind, name: u[1], tier: u[2], good: u[1] };
-        if (kind === 'toggle') return { kind, name: u[1], tier: u[2], consumes: u[3] };
-        return { kind, name: u[1], tier: u[2] };
-      }),
-      prestigeBonus: bonus || '',
-      note: cardNote || '',
-    });
-  }
+for (const [category, note] of P.BLD) categories.push({ name: category, note });
+for (const [category, name, status, jobs, build, opens, specials, bonus, cardNote] of BLD_CARDS) {
+  const made = P.PLAN.find(([b]) => b === name)?.[2] ?? null;
+  const needKey = NEED_OF[name], rows = needKey ? (THRALL_BLD.has(name) ? dreads : needs)[needKey] : null;
+  if (needKey && !rows) warn(PC, `${name}: no goods for its need ${needKey}`);
+  if (made && !known.has(build)) warn(PC, `${name}: its Build good "${build}" is not one of its goods`);
+  const upgrades = [];
+  if (made) for (const [g, t] of [...made].sort((x, y) => x[1] - y[1])) if (g !== build) upgrades.push({ kind: 'yield', name: g, tier: t, good: g });
+  if (rows) for (const r of rows) if (r.tier > 1) upgrades.push({ kind: 'toggle', name: r.label, tier: r.tier, consumes: r.goods });
+  for (const x of toggles.filter(x => x.building === name)) upgrades.push({ kind: 'toggle', name: x.label, tier: x.tier, consumes: [x.good] });
+  for (const [label, t] of specials) upgrades.push({ kind: 'special', name: label, tier: t });
+  upgrades.sort((x, y) => x.tier - y.tier); // each tier's upgrades together, the page's order within a tier
+  buildings.push({
+    category, name, status,
+    jobs: jobs.map(([n, skill, max, at]) => ({ name: n, skill, slots: max === 0 ? null : max, note: at || '' })),
+    base: { goods: made ? [build] : rows ? rows.filter(r => r.tier === 1).flatMap(r => r.goods) : [], text: made ? '' : build },
+    opens: opens ?? null,
+    upgrades,
+    prestigeBonus: bonus || '',
+    note: cardNote || '',
+  });
 }
 
-// checks (the page's own, plus cross-checks between its tables)
+// the building materials (FT-048, D-1136): by line and tier, every listed material required, the WP split evenly
+const materialLines = Object.fromEntries(Object.entries(P.DEFAULT.materialLines).map(([line, l]) => [line, { buildings: l.buildings, tiers: l.tiers }]));
+const buildMaterials = Object.fromEntries(P.DEFAULT.materials);
+
+// checks (the page's own, plus the port's)
+const cardOf = new Map(buildings.map(b => [b.name, b]));
 const refs = [
   ...goods.flatMap(g => g.sources.flatMap(s => s.recipes.flat().map(i => [i, `recipe of ${g.name}`]))),
-  ...Object.entries({ ...needs, ...dreads, ...prestige }).flatMap(([k, rows]) => rows.flatMap(r => r.goods.map(g => [g, `${k} T${r.tier} ${r.label}`]))),
-  ...buildings.flatMap(b => [...b.base.goods.map(g => [g, `${b.name} base`]),
-    ...b.upgrades.flatMap(u => u.kind === 'yield' ? [[u.good, `${b.name} yield`]] : u.kind === 'toggle' ? u.consumes.map(g => [g, `${b.name} toggle ${u.name}`]) : [])]),
-  ...Object.keys(P.BUILD_MATERIALS).map(g => [g, 'BUILD_MATERIALS']),
-  ...Object.keys(P.GOOD_TIER).map(g => [g, 'GOOD_TIER']),
+  ...Object.entries({ ...needs, ...Object.fromEntries(Object.entries(dreads).map(([k, v]) => [`Thralls' ${k}`, v])) }).flatMap(([k, rows]) => rows.flatMap(r => r.goods.map(g => [g, `${k} T${r.tier} ${r.label}`]))),
+  ...Object.values(quarters.pools).flat().map(g => [g, 'Quarters pool']),
+  ...toggles.map(x => [x.good, `${x.building} T${x.tier} ${x.label}`]),
+  ...Object.keys(buildMaterials).map(g => [g, 'materials']),
+  ...Object.values(materialLines).flatMap(l => l.tiers.flat().map(g => [g, 'materialLines'])),
 ];
 for (const [g, where] of refs) if (!known.has(g)) warn(PC, `"${g}" (${where}) is not a defined good`);
-for (const g of goods) if (g.tier == null) warn(PC, `good "${g.name}" has no GOOD_TIER`);
+for (const x of toggles) if (!cardOf.has(x.building)) warn(PC, `toggle ${x.label}: no building ${x.building}`);
+for (const l of Object.values(materialLines)) for (const b of l.buildings ?? []) if (!cardOf.has(b)) warn(PC, `materialLines: no building ${b}`);
+for (const g of goods) for (const r of g.sources[0].recipes) for (const i of r) if (tierOf[i] > g.tier && !(g.name === 'iron' && i === 'coal'))
+  warn(PC, `${g.name} (T${g.tier}) has input ${i} (T${tierOf[i]})`); // point 596: iron's ore + coal recipe is the one exception
 for (const b of buildings) for (const u of b.upgrades) if (u.kind === 'toggle') for (const g of u.consumes)
-  if ((P.GOOD_TIER[g] ?? 0) > u.tier) warn(PC, `${b.name} T${u.tier} toggle ${u.name} consumes ${g} (T${P.GOOD_TIER[g]})`);
-// a producing building's goods (GATHER/MAKE) vs its card (base + yield upgrades)
-const cardOf = new Map(buildings.map(b => [b.name, b]));
-for (const p of [...gather, ...make]) {
-  const card = cardOf.get(p.building);
-  if (!card) { warn(PC, `GATHER/MAKE building ${p.building} has no card`); continue; }
-  const onCard = new Set([...card.base.goods, ...card.upgrades.filter(u => u.kind === 'yield').map(u => u.good)]);
-  const inTable = new Set(p.goods.map(g => g.name));
-  const onlyTable = [...inTable].filter(g => !onCard.has(g)), onlyCard = [...onCard].filter(g => !inTable.has(g));
-  if (onlyTable.length) warn(PC, `${p.building}: makes ${onlyTable.join(', ')} in GATHER/MAKE but not on its card`);
-  if (onlyCard.length) warn(PC, `${p.building}: card yields ${onlyCard.join(', ')} not in GATHER/MAKE`);
-}
-for (const b of buildings) for (const u of b.upgrades) if (u.kind === 'yield' && (P.GOOD_TIER[u.good] ?? 0) !== u.tier)
-  warn(PC, `${b.name}: yield ${u.good} unlocks at T${u.tier}, GOOD_TIER says T${P.GOOD_TIER[u.good]}`);
-for (const [g, t] of Object.entries(P.BUILD_MATERIALS)) if (P.GOOD_TIER[g] !== t)
-  warn(PC, `BUILD_MATERIALS ${g} T${t} vs GOOD_TIER T${P.GOOD_TIER[g]} (different frames: build-cost guide vs first use)`);
+  if ((tierOf[g] ?? 0) > u.tier) warn(PC, `${b.name} T${u.tier} toggle ${u.name} consumes ${g} (T${tierOf[g]})`);
 
 const ledger = {
   source: 'docs/production-chains.html',
-  goods, gather, make,
-  buildMaterials: P.BUILD_MATERIALS,
-  needs, dreads, prestige,
+  goods, needs, dreads, quarters, toggles, buildMaterials, materialLines, notMade: P.DEFAULT.notMade,
   categories, buildings,
 };
 
@@ -263,7 +263,7 @@ write('ledger.json', ledger);
 write('research.json', research);
 write('foes.json', foes);
 
-console.log(`ledger.json    ${buildings.length} buildings in ${categories.length} categories · ${goods.length} goods (${goods.filter(g => g.raw).length} gathered) · ${Object.keys(needs).length} needs · ${Object.keys(dreads).length} dreads · ${Object.keys(prestige).length} Prestige buildings`);
+console.log(`ledger.json    ${buildings.length} buildings in ${categories.length} categories · ${goods.length} goods (${goods.filter(g => g.raw).length} gathered) · ${Object.keys(needs).length} needs · ${Object.keys(dreads).length} dreads · ${toggles.length} toggles`);
 console.log(`research.json  ${sections.length} sections · ${rIds.length} research nodes · ${Object.keys(trees).length} building trees (${Object.values(trees).reduce((a, t) => a + t.length, 0)} nodes) + generic tree (${genericTree.length})`);
 console.log(`foes.json      ${Object.keys(abilities).length} abilities · ${archetypes.length} archetypes · ${F.TYPES.length} enemy types`);
 if (warnings.length) { console.log(`\n${warnings.length} data notes:`); for (const w of warnings) console.log('  - ' + w); }

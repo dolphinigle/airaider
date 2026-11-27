@@ -95,6 +95,9 @@ export interface Merc {
   deal?: MercDeal;         // D-0298, D-0304: what the reveal dealt; the AI picks from it, the engine's picks stand without
   orientation?: Orientation; // D-1123 (point 436): rolled with the traits (hashed); absent reads Straight
   moodlets?: Moodlet[];    // D-1123 (point 434): its Morale moodlets (engine/relations/moodlets); mercs
+  /** D-1103 points 538-540, 594-595 (D-1136): its own Quarters goods, `picks` a tier at T2-T4 from the tier's fixed pool, optional extras
+   *  beside the fixed goods; dealt when the unit is made from a hashed stream (the AI-off path; the AI's pick from the bio is not built). */
+  quarters?: Record<string, string[]>;
 }
 
 /**

@@ -52,18 +52,20 @@ export const NO_LEANS_GLYPH = '🎲';
  */
 export const GOOD_GLYPH: Record<string, string> = {
   vegetables: '🥕', grain: '🌾', flax: '🌱', fruit: '🍎', flowers: '🌸', milk: '🥛', wool: '🐑', honey: '🍯', meat: '🍖', hides: '🟫', fertilizer: '🪱',
-  beasts: '🐗', herbs: '🌿', fish: '🐟', wood: '🪵', water: '💧', sand: '⏳', 'iron ore': '⛰️', gems: '💎', coal: '⚫', stone: '🪨', woodenware: '🥄',
+  beasts: '🐗', herbs: '🌿', fish: '🐟', wood: '🪵', water: '💧', sand: '⏳', ore: '⛰️', gems: '💎', coal: '⚫', stone: '🪨', woodenware: '🥄',
   planks: '🪜', rope: '🪢', 'practice weapons': '🗡️', games: '🎲', parchment: '📜', salt: '🧂', clay: '🟤', pottery: '🏺', linen: '🧻', leather: '👜',
-  'basic clothes': '👕', boots: '🥾', cloak: '🧥', 'belts and clasps': '🧷', 'fine clothes': '👗', 'fine boots': '👢', bandages: '🩹', iron: '🧲', steel: '🔩',
-  jewelry: '💍', 'iron tools': '🛠️', 'steel tools': '🪛', glassware: '🫙', cages: '🪤', oil: '🫒', soap: '🧼', dye: '🎨', salve: '🧴', spirits: '🥃',
+  'basic clothes': '👕', boots: '🥾', cloak: '🧥', buckles: '🧷', 'fine clothes': '👗', 'fine boots': '👢', bandages: '🩹', iron: '🧲', steel: '🔩',
+  jewelry: '💍', 'iron tools': '🛠️', 'steel tools': '🪛', glassware: '🫙', cages: '🪤', oil: '🫒', soap: '🧼', dye: '🎨', salve: '🧴', moonshine: '🥃',
   potion: '🧪', medicines: '💊', liqueur: '🍸', ink: '🖋️', meal: '🍲', feast: '🍗', bread: '🍞', cheese: '🧀', sweets: '🍬', juice: '🧃', tea: '🫖',
   beer: '🍻', wine: '🍷', gruel: '🍚', 'frost essence': '❄️', 'spirit essence': '💫', 'dark essence': '🌑', 'fire essence': '🔥', 'lightning essence': '⚡',
-  'strong fertilizer': '🪴', mushrooms: '🍄', gloves: '🧤', fragrance: '💐', roast: '🥩', // D-0871, D-0885, D-0888, D-0895
+  mushrooms: '🍄', gloves: '🧤', fragrance: '💐', roast: '🥩', // D-0871, D-0885, D-0888, D-0895
   bombs: '💣', poison: '☠️', 'magic scrolls': '📃', charms: '🧿', // D-0985, D-0989, D-1009
+  // D-1136: the goods rework's new goods
+  smokeleaf: '🍂', eggs: '🥚', bricks: '🧱', furniture: '🪑', cushions: '🛋️', 'luxury furniture': '🛏️', rags: '🩲', hats: '👒', rugs: '🧶', winterwear: '🧣', velvet: '🟪', armaments: '⚔️', mail: '🛡️', machinery: '⚙️', lye: '🪣', lotions: '🫧', pipeweed: '🚬', 'sweet resin': '🟠', opium: '💭', soup: '🥣', sugar: '🍭', jerky: '🥓', 'preserved food': '🥫', grog: '🍹', mead: '🍶', 'mulled wine': '♨️', incense: '🪔', candles: '🕯️', 'holy water': '⛲', books: '📚', figurines: '🗿', instruments: '🪕', art: '🖼️', 'fine art': '🖌️',
 };
 export const goodGlyph = (good: string): string => GOOD_GLYPH[good] ?? '📦';
 /** The six needs and the two dreads (the GUI's Needs screen table). */
-export const NEED_GLYPH: Record<string, string> = { Food: '🍲', Drink: '🍺', Hygiene: '🛁', Clothing: '🧥', Medicine: '💊', Entertainment: '🎻', ThrallFood: '🥣', Discipline: '⛓️', Wellbeing: '🩹' };
+export const NEED_GLYPH: Record<string, string> = { Food: '🍲', Drink: '🍺', Hygiene: '🛁', Clothing: '🧥', Medicine: '💊', Entertainment: '🎻', Quarters: '🛏️', ThrallFood: '🥣', Discipline: '⛓️', Wellbeing: '🩹' };
 /** The resources (ui-language.md "Resource hues"), a building's work, housing's rooms and cells, and the Prestige ladder's prizes. */
 export const RESOURCE_GLYPH = { gold: '🪙', prestige: '◆', morale: '🙂', terror: '⛓', xp: '✦', work: '⚒️', room: '🛏️', cell: '⛓️', materials: '🧱' } as const;
 export const RUNG_GLYPH: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺', material: '💎', gold: '🪙', item: '🧪', box: '🎁' }; // D-0976: a consumable rung
@@ -73,7 +75,7 @@ export const RUNG_GLYPH: Record<string, string> = { recruit: '🧑', captive: '�
  */
 const ITEM_OWN: Record<string, string> = {
   bandages: '🩹', whetstone: '🪨', jack: '🦺', map: '🗺️', draught: '🧪', salts: '🧂',
-  'turn-undead': '☀️', melting: '🔥', incense: '🕯️', smoke: '💨',
+  'turn-undead': '☀️', melting: '🔥', incense: '🪔', smoke: '💨',
 };
 const ITEM_FAMILY: Record<string, string> = { poison: '☠️', charms: '🧿', 'magic scrolls': '📜', bombs: '💣' };
 export const itemGlyph = (id: string): string => ITEM_OWN[id] ?? ITEM_FAMILY[BATTLE_ITEM[id]?.goods[0] ?? ''] ?? '🎒';

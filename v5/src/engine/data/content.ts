@@ -266,7 +266,8 @@ export type RelicTrait = (typeof RELIC_TRAITS)[number];
 
 // ------------------------------------------------------------ needs and dreads (base.md)
 
-export const NEEDS = ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine', 'Entertainment'] as const;
+/** D-1103 points 531-542, 594 (D-1136): Quarters, the seventh need, what a merc keeps in its room (the Dormitory's): no ration, no unmet penalty. */
+export const NEEDS = ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine', 'Entertainment', 'Quarters'] as const;
 export type Need = (typeof NEEDS)[number];
 /** D-0450, D-0451: the five basic needs, always on: every merc draws a weekly ration of each from the stock with no building, and keeps at least one good of each on (Entertainment is exempt). */
 export const BASIC_NEEDS = ['Food', 'Drink', 'Hygiene', 'Clothing', 'Medicine'] as const;
@@ -283,6 +284,6 @@ export const DREAD_KEY: Record<Dread, string> = { ThrallFood: 'Food', Discipline
 export const needName = (need: string): string => (need === 'ThrallFood' ? 'Food' : need);
 /** D-0300, D-1063: each need's (dread's) one core building. */
 export const NEED_BUILDING: Record<Need | Dread, string> = {
-  Food: 'Mess Hall', Drink: 'Tavern', Hygiene: 'Bathhouse', Clothing: 'Laundry', Medicine: 'Infirmary', Entertainment: 'Common Room',
+  Food: 'Mess Hall', Drink: 'Tavern', Hygiene: 'Bathhouse', Clothing: 'Laundry', Medicine: 'Infirmary', Entertainment: 'Common Room', Quarters: 'Dormitory',
   ThrallFood: 'Thrall Mess', Discipline: 'Discipline Yard', Wellbeing: 'Captive Yard',
 };

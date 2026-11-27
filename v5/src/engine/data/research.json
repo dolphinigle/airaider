@@ -9,7 +9,7 @@
     {
      "id": "Dormitory",
      "parents": [],
-     "subtitle": "Merc rooms · start",
+     "subtitle": "Merc rooms, Quarters · start",
      "start": true
     },
     {
@@ -57,7 +57,7 @@
      "parents": [
       "Dormitory"
      ],
-     "subtitle": "Entertainment · 2 Entertainers",
+     "subtitle": "Entertainment · smokeleaf",
      "start": false
     }
    ]
@@ -135,7 +135,7 @@
   },
   {
    "name": "Production",
-   "note": "A building follows the one that makes its first input. T = the tier its goods are first used.",
+   "note": "A building follows the one that makes its first input. Every production building opens at T1 but the Laboratory, at T3 (points 526, 547, 548).",
    "ramp": false,
    "nodes": [
     {
@@ -157,7 +157,15 @@
      "parents": [
       "Farm"
      ],
-     "subtitle": "Gruel from grain · T2",
+     "subtitle": "Gruel from grain · T1",
+     "start": false
+    },
+    {
+     "id": "Brewery",
+     "parents": [
+      "Farm"
+     ],
+     "subtitle": "Juice from fruit (Roguery) · T1",
      "start": false
     },
     {
@@ -165,7 +173,7 @@
      "parents": [
       "Kitchen"
      ],
-     "subtitle": "Charms, spirit essence (Spirit) · T3",
+     "subtitle": "Charms (Spirit) · T1",
      "start": false
     },
     {
@@ -173,7 +181,7 @@
      "parents": [
       "Farm"
      ],
-     "subtitle": "Milk · T2",
+     "subtitle": "Milk · T1",
      "start": false
     },
     {
@@ -181,7 +189,7 @@
      "parents": [
       "Farm"
      ],
-     "subtitle": "Oil from flowers · T2",
+     "subtitle": "Oil from flax · T1",
      "start": false
     },
     {
@@ -189,7 +197,23 @@
      "parents": [
       "Tailor"
      ],
-     "subtitle": "Bandages from linen (Doctor) · T2",
+     "subtitle": "Bandages from linen (Doctor) · T1",
+     "start": false
+    },
+    {
+     "id": "Scriptorium",
+     "parents": [
+      "Farm"
+     ],
+     "subtitle": "Parchment from flax (Lore) · T1",
+     "start": false
+    },
+    {
+     "id": "Atelier",
+     "parents": [
+      "Scriptorium"
+     ],
+     "subtitle": "Games from parchment (Artistry) · T1",
      "start": false
     },
     {
@@ -209,9 +233,9 @@
     {
      "id": "Smithy",
      "parents": [
-      "Work Yard"
+      "Mine"
      ],
-     "subtitle": "Iron, steel, tools · T3",
+     "subtitle": "Iron from ore · T1",
      "start": false
     },
     {
@@ -227,7 +251,7 @@
      "parents": [
       "Work Yard"
      ],
-     "subtitle": "Woodenware, planks · T2",
+     "subtitle": "Rope, planks · T1",
      "start": false
     },
     {
@@ -235,14 +259,14 @@
      "parents": [
       "Work Yard"
      ],
-     "subtitle": "Coal, stone, ore · T2",
+     "subtitle": "Stone, ore, salt · T1",
      "start": false
     }
    ]
   },
   {
    "name": "Prestige",
-   "note": "Opened by building the Library. Pick by playstyle; each costs more than the last, whichever it is.",
+   "note": "Opened by building any Prestige building (point 557); the default company owns the Library at the start. Pick by playstyle; each costs more than the last, whichever it is.",
    "ramp": true,
    "nodes": [
     {

@@ -356,211 +356,6 @@ td .chips + .chips { margin-top: 4px; }
 </div>
 
 <script>
-// ---------- data ----------
-// Gathering buildings and what they yield. note = open point (shown with a red dot).
-const GATHER = [
-  ["Farm", "Nature", [
-    ["vegetables"], ["grain"], ["flax"],
-    ["fruit", "orchard"],
-    ["flowers"]]],
-  ["Pasture", "Animal Handling", [["milk", "fed vegetables or grain", false, [["vegetables"], ["grain"]]], ["wool", "fed vegetables or grain", false, [["vegetables"], ["grain"]]], ["honey", "beehives", false, [["flowers"]]], ["meat", "Pasture only: fed vegetables or grain (D-1015)", false, [["vegetables"], ["grain"]]], ["fertilizer"], ["beasts", "live animals, kept in cages and fed meat", false, [["cages", "meat"]]]]],
-  ["Hunter's Lodge", "Survival", [["hides", "Hunter's Lodge only (D-1015)"], ["herbs", "herb gathering upgrade (the Herb Gatherer folded in)"], ["fish", "fishing upgrade (the Fishery folded in)"], ["mushrooms", "D-0871: new; food, perishable"]]],
-  ["Work Yard", "Athletics · Woodcutter + Well", [["wood"], ["water"], ["sand"], ["clay", "D-0873: dug beside the sand pit (was the Workshop's, from stone)"]]],
-  ["Mine", "Mining · Quarry merged in", [["iron ore"], ["gems"], ["coal", "replaces charcoal"], ["stone", "was hot stones"]]],
-];
-// Workshops: [good, recipes (alternatives), note, flagged]
-const MAKE = [
-  ["Workshop", "Crafting · wood", [
-    ["woodenware", [["wood"]], "plates, cups and barrels"], ["planks", [["wood"]]], ["rope", [["flax"]]], ["practice weapons", [["planks", "rope"]], "worn out weekly"],
-    ["games", [["planks"]], "dice (D-0901: the card recipe from parchment went when parchment was tier 3; parchment is tier 2 again, D-1043, the card recipe stays out)"],
-    ["parchment", [["hides"], ["flax"]], "hides make parchment; flax makes linen paper"], ["salt", [["stone"]], "ground from rock salt; tier 3 (D-0874)"], ["pottery", [["clay"]], "fired jugs, jars and dishes"], ["bombs", [["pottery", "coal"]], "clay pots packed with coal dust: the Mine's Blasting, and the bomb battle items (D-0989, D-0993)"]]],
-  ["Tailor", "Tailoring · cloth", [
-    ["linen", [["flax"]]], 
-    ["leather", [["hides"]], "Tannery upgrade"], ["basic clothes", [["linen"], ["leather"]]], ["boots", [["leather", "rope"]]],
-    ["cloak", [["wool"]]], ["gloves", [["leather", "wool"]], "D-0888"], ["belts and clasps", [["leather", "iron", "rope"]]],
-    ["fine clothes", [["linen", "dye", "gems", "leather"], ["wool", "dye", "gems"]]], ["fine boots", [["leather", "belts and clasps", "dye"]]]]],
-  ["Smithy", "Smithing · metal", [
-    ["iron", [["iron ore", "wood"], ["iron ore", "coal"]], "smelted over wood or coal"], ["steel", [["iron", "coal"]]],
-    ["jewelry", [["gems", "dye"]]],
-    ["iron tools", [["iron", "planks"]]], ["steel tools", [["steel", "planks"]]], ["glassware", [["sand", "coal"]], "furnace"],
-    ["cages", [["iron", "rope"]]]]],
-  ["Alchemy Lab", "Alchemy · oils, herbs", [
-    ["oil", [["flowers"], ["fish"]], "pressed from flowers or rendered from fish"],
-    ["soap", [["oil", "flowers"]]],
-    ["dye", [["flowers", "salt"], ["mushrooms", "salt"]], "D-0872: or mushroom dye"],
-    ["spirits", [["beer"], ["wine"]], "Still upgrade"], ["fragrance", [["flowers", "spirits", "glassware"]], "perfume: flowers steeped in spirits, bottled (D-0885)"],
-    ["liqueur", [["spirits", "juice", "honey"]]],
-    ["ink", [["coal", "oil"]], "carbon ink"]]],
-  ["Apothecary", "Doctor · remedies (D-1070)", [
-    ["bandages", [["linen"]]], ["salve", [["herbs", "oil"]], "rubbed on"],
-    ["potion", [["herbs", "spirits", "glassware"]], "drunk; glassware is the bottle"], ["medicines", [["bandages", "salve", "spirits"]]],
-    ["poison", [["flowers", "spirits"], ["mushrooms", "spirits"]], "nightshade or toadstool steeped in spirits: the Discipline Yard's Venom, the Melee poisons and Coating: Melting (D-0989, D-0993, D-1001)"],
-    ["tea", [["herbs", "honey", "milk", "pottery"]], "milk tea sweetened with honey and brewed in a pot; tier 4 with a harder recipe (D-1043; was herbs with juice or honey, tier 3)"],]],
-  ["Kitchen", "Cooking · food", [
-    ["meal", [["vegetables", "meat", "fish"], ["vegetables", "mushrooms", "fish"], ["vegetables", "meat", "mushrooms"]], "D-0871: vegetables and two of meat, fish and mushrooms"], ["feast", [["meal", "bread", "cheese"]]], ["roast", [["meat", "salt", "herbs", "mushrooms"]], "D-0896: roast with herbs and mushrooms"],
-    ["bread", [["grain", "salt"]], "Bakery upgrade; salted (D-0877)"], ["cheese", [["milk", "salt"]], "salted (D-0875)"], ["sweets", [["honey", "bread", "cheese", "dye"]], "dye colors the icing"],
-    ["juice", [["fruit"]]],
-    ["beer", [["grain", "pottery"], ["mushrooms", "pottery"]], "Brewery upgrade; pottery is the jar; or mushroom beer (D-0871)"], ["wine", [["fruit", "pottery"]], "Brewery upgrade; pottery is the jar"],
-    ["gruel", [["grain", "water"], ["mushrooms", "water"]], "or mushroom gruel (D-0872)"]]],
-  ["Shrine", "Spirit", [["charms", [["woodenware", "herbs"]], "carved wooden charms stuffed with herbs: the Museum's Talismans, spirit essence, and the Spirit blessings (D-1009)"], ["spirit essence", [["charms", "oil"]], "D-1009: charms steeped in oil (was sweets + oil)"]]],
-  ["Laboratory", "Magic (D-0574: the one Magic building)", [["magic scrolls", [["parchment", "potion"]], "spells inked on parchment with a potion: the Laboratory's Spellbooks, and the scroll battle items (D-0989, D-0992)"], ["lightning essence", [["iron", "glassware"]]], ["frost essence", [["potion", "water"]]], ["fire essence", [["spirits", "stone"]]], ["dark essence", [["beasts", "ink"]]], ["strong fertilizer", [["lightning essence", "fertilizer"]]]]],
-];
-// Building materials, a rough guide to what each tier's building costs look like (designer): wood T1 · planks, stone T2 · iron, clay T3 · steel, glassware T4.
-// Not fixed: a building's upgrade can take any good that suits it (a Laboratory's upper tiers want glassware).
-const BUILD_MATERIALS = {"wood": 1, "planks": 2, "stone": 2, "iron": 3, "clay": 3, "steel": 4, "glassware": 4};
-// Each good's approximate tier: when it comes into play (its first use, directly or through what it makes). A balance frame only; tiers are not in the game (designer).
-const GOOD_TIER = {
-  "vegetables": 1, "flax": 1, "herbs": 1, "wood": 1, "water": 1, "linen": 1,
-  "grain": 2, "mushrooms": 2, "fruit": 2, "flowers": 2, "milk": 2, "meat": 3, "hides": 2, "fish": 2, "coal": 2, "woodenware": 2, "planks": 2, "rope": 2, "games": 2, "parchment": 2, "leather": 2, "basic clothes": 2, "boots": 2, "bandages": 2, "oil": 2, "soap": 2, "salve": 2, "juice": 2, "gruel": 2,
-  "wool": 3, "honey": 3, "fertilizer": 3, "sand": 3, "iron ore": 3, "clay": 3, "pottery": 3, "practice weapons": 3, "cloak": 3, "gloves": 3, "belts and clasps": 3, "iron": 3, "steel": 3, "iron tools": 3, "steel tools": 4, "glassware": 3, "cages": 3, "bombs": 3, "poison": 3, "magic scrolls": 3, "spirits": 3, "potion": 3, "meal": 3, "bread": 3, "cheese": 3, "tea": 4, "beer": 3, "wine": 3,
-  "beasts": 4, "gems": 4, "stone": 2, "salt": 3, "fine clothes": 4, "fine boots": 4, "jewelry": 4, "dye": 4, "medicines": 4, "liqueur": 4, "ink": 4, "feast": 4, "sweets": 4, "roast": 4, "fragrance": 4, "frost essence": 4, "spirit essence": 4, "charms": 3, "dark essence": 4, "fire essence": 4, "lightning essence": 4, "strong fertilizer": 4,
-};
-// D-0790: the perishable goods (food and drink and their edible inputs): they decay faster each week (P.base.decay.perishable). Water,
-// the vessels (woodenware, pottery, glassware), herbs, honey and the distilled spirits keep; liqueur is listed with the drinks.
-const PERISHABLE = ["vegetables", "grain", "mushrooms", "fruit", "milk", "meat", "fish", "bread", "meal", "cheese", "sweets", "feast", "roast", "gruel", "juice", "beer", "wine", "tea", "liqueur"];
-// Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
-const NEEDS = {
-  // D-0877: no good serves two Morale needs. Hygiene lost basic clothes (Clothing's), the Barber's tools (Medicine's), cloaks (Clothing's), herbs (Medicine's) and the Spa; stone left it again (D-0887); oil, wool, salt, pottery and fragrance fill it (D-0882, D-0885, D-0886, D-0900).
-  Hygiene: {1: [["Hot bath", ["wood"]]], 2: [["Soap", ["soap"]], ["Very hot bath", ["coal"]], ["Bath oil", ["oil"]]],
-    3: [["Towels", ["wool"]], ["Bath salts", ["salt"]], ["Wash basins", ["pottery"]]],
-    4: [["Steam room", ["fire essence"]], ["Hair dye", ["dye"]], ["Perfume", ["fragrance"]]]},
-  Food: {1: [["Raw vegetables", ["vegetables"]]], 2: [["Fish", ["fish"]], ["Fruit", ["fruit"]], ["Mushrooms", ["mushrooms"]]],
-    3: [["Meal", ["meal"]], ["Bread", ["bread"]], ["Cheese", ["cheese"]]],
-    4: [["Sweets", ["sweets"]], ["Feast", ["feast"]], ["Roast", ["roast"]]]},
-  Drink: {1: [["Water", ["water"]]], 2: [["Milk", ["milk"]], ["Juice", ["juice"]], ["Woodenware", ["woodenware"]]],
-    3: [["Beer", ["beer"]], ["Wine", ["wine"]], ["Glassware", ["glassware"]]],
-    4: [["Liqueur", ["liqueur"]], ["Tea", ["tea"]], ["Iced drinks", ["frost essence"]]]},
-  Clothing: {1: [["Linen", ["linen"]]], 2: [["Basic clothes", ["basic clothes"]], ["Boots", ["boots"]], ["Leather", ["leather"]]],
-    3: [["Belts and clasps", ["belts and clasps"]], ["Cloak", ["cloak"]], ["Gloves", ["gloves"]]],
-    4: [["Fine clothes", ["fine clothes"]], ["Jewelry", ["jewelry"]], ["Fine boots", ["fine boots"]]]},
-  Medicine: {1: [["Herbs", ["herbs"]]], 2: [["Bandages", ["bandages"]], ["Salve", ["salve"]], ["Splints", ["planks"]]],
-    3: [["Potions", ["potion"]], ["Surgery", ["iron tools"]], ["Spirits", ["spirits"]]],
-    4: [["Medicines", ["medicines"]], ["Spirit essence", ["spirit essence"]], ["Prosthetics", ["steel tools"]]]},
-  Entertainment: {1: [["Common Room", []]], 2: [["Den", []], ["Games", ["games"]], ["Drums", ["hides"]]], 3: [["Brawling Cage", []], ["Reading", ["magic scrolls"]], ["Fortune Telling", ["charms"]]],
-    4: [["Theatre", []], ["Magicians", ["lightning essence"]], ["Painting", ["ink"]], ["Gem Lights", ["gems"]]]},
-};
-const TERROR = {
-  // D-1063 (DRAFT, Claude's goods on the designer's counts 2/4/4/4 a need): three thrall needs replace Keep and Discipline. A thrall's goods are 3/4 of a
-  // merc's whole Morale upkeep (goods + staff service + wage; thralls have no service): 4 / 19 / 37 / 56 options' worth to the tier. With 6 / 18 / 30 / 42 options
-  // each draws 0.67x / 1.06x / 1.23x / 1.33x a merc item of its tier (the slice is derived). A need may use a lower-tier good at a higher tier (never a higher one).
-  // The Torture Chamber's toggles (hides, iron, lightning essence) are kept out.
-  Food: {1: [["Turnips", ["vegetables"]], ["Water", ["water"]]],
-    2: [["Gruel", ["gruel"]], ["Fish", ["fish"]], ["Milk", ["milk"]], ["Wooden bowls", ["woodenware"]]],
-    3: [["Bread", ["bread"]], ["Meat scraps", ["meat"]], ["Cheese", ["cheese"]], ["Beer", ["beer"]]],
-    4: [["Roast reward", ["roast"]], ["Meal", ["meal"]], ["Glassware", ["glassware"]], ["Wine", ["wine"]]]},
-  Discipline: {1: [["Hauling wood", ["wood"]], ["Scutching flax", ["flax"]]],
-    2: [["Rope binds", ["rope"]], ["Breaking stone", ["stone"]], ["Hauling planks", ["planks"]], ["Leather straps", ["leather"]]],
-    3: [["Irons", ["iron tools"]], ["Venom", ["poison"]], ["Cages", ["cages"]], ["Cudgels", ["practice weapons"]]],
-    4: [["Steel irons", ["steel tools"]], ["Beasts", ["beasts"]], ["Dark rites", ["dark essence"]], ["Brands", ["fire essence"]]]},
-  Wellbeing: {1: [["Herbs", ["herbs"]], ["Linen rags", ["linen"]]],
-    2: [["Basic clothes", ["basic clothes"]], ["Soap", ["soap"]], ["Bandages", ["bandages"]], ["Salve", ["salve"]]],
-    3: [["Wool blankets", ["wool"]], ["Potions", ["potion"]], ["Chamber pots", ["pottery"]], ["Boots", ["boots"]]],
-    4: [["Medicines", ["medicines"]], ["Herbal tea", ["tea"]], ["Cloak", ["cloak"]], ["Gloves", ["gloves"]]]},
-};
-const DREAD_BUILDING = {Food: "the Thrall Mess", Discipline: "the Discipline Yard", Wellbeing: "the Captive Yard"};
-const PRESTIGE = {
-  Library: {2: ["Copying", "parchment"], 3: ["Arcane Archive", "magic scrolls"], 4: ["Annals", "ink"]},
-  Colosseum: {2: ["Cutmen", "bandages"], 3: ["Armed Bouts", "practice weapons"], 4: ["Beast Fights", "beasts"]},
-  Salon: {2: ["Gaming Tables", "games"], 3: ["Wine Service", "wine"], 4: ["Perfumed Rooms", "fragrance"]},
-  Armory: {2: ["Oiling", "oil"], 3: ["Refitting", "belts and clasps"], 4: ["Tempering", "fire essence"]},
-  Museum: {2: ["Draping", "linen"], 3: ["Talismans", "charms"], 4: ["Jewel Cases", "jewelry"]},
-  Garden: {2: ["Running Water", "water"], 3: ["Fertilizing", "fertilizer"], 4: ["Rich Soil", "strong fertilizer"]},
-  Zoo: {2: ["Grazing", "vegetables"], 3: ["Feeding", "meat"], 4: ["New Stock", "beasts"]},
-  "Guild Hall": {2: ["Carpets", "linen"], 3: ["Guest Ale", "beer"], 4: ["Sweetmeats", "sweets"]},
-};
-
-// v5 AS BUILT: the port's input (port-data.mjs) until the build, not shown on the page. The design is BLD, the Buildings tab (D-1135).
-// Building cards (D-0303). Build = the Job (first slot comes with the building) + base output.
-// Every other unlock is its own upgrade: ["y", good, tier] yield or recipe · ["t", label, tier, goods] toggle · ["s", text, tier] special.
-// Each building also has one effectiveness-only upgrade per tier (not listed; the balancer's). Tier 5 is after v5.
-// card: [name, status (settled | draft | partial | todo), job, base goods, base text, upgrades, bonus, note]
-const job = (name, skill, max, at) => ({name, skill, max, at: at || ""});
-// A need's core building: the tier-1 goods come with it; every later good or room is an upgrade at its need tier.
-const needCard = (name, need, j, text, extra, dread) => { const tiers = dread ? TERROR[need] : NEEDS[need];
-  return [name, "settled", j, tiers[1].flatMap(([, g]) => g), [need + " from tier 1", ...tiers[1].filter(([, g]) => !g.length).map(([l]) => l), text].filter(Boolean).join(" · "),
-    [...(extra || []), ...[2, 3, 4].flatMap(t => (tiers[t] || []).map(([l, g]) => g.length ? ["t", l, t, g] : ["s", l, t]))], "", ""]; };
-const BUILDINGS = [
-  ["Prestige", "Capped output: a set slot count. One relic slot each (the tier-2 global upgrade). A unique soft-capped bonus, about 20% of the building's Prestige.", [
-    ["Library", "settled", job("Librarian", "Lore", 1), [], "Unlocks Prestige and the research tree once built, even unstaffed.",
-      [["t", "Copying", 2, ["parchment"]], ["t", "Arcane Archive", 3, ["magic scrolls"]], ["t", "Annals", 4, ["ink"]]], "Prestige spent", "D-1043: Copying (parchment, now tier 2) moved to tier 2 and replaced Lamplight (oil); Arcane Archive (magic scrolls) is the tier-3 toggle."],
-    ["Colosseum", "settled", job("Gladiator", "Melee; thralls only", 1), [], "",
-      [["t", "Cutmen", 2, ["bandages"]], ["t", "Armed Bouts", 3, ["practice weapons"]], ["t", "Beast Fights", 4, ["beasts"]]], "average Craftsmanship of the relics in the thralls' cells (D-0427, D-0428)", ""],
-    ["Salon", "settled", job("Courtier", "Roguery", 1), [], "",
-      [["t", "Gaming Tables", 2, ["games"]], ["t", "Wine Service", 3, ["wine"]], ["t", "Perfumed Rooms", 4, ["fragrance"]]], "none yet (found in v5 play)", ""],
-    ["Armory", "settled", job("Quartermaster", "Smithing", 1), [], "",
-      [["t", "Oiling", 2, ["oil"]], ["t", "Refitting", 3, ["belts and clasps"]], ["t", "Tempering", 4, ["fire essence"]]], "average Craftsmanship of the relics the mercs have equipped (D-0427)", "D-1043: a toggle draws a good of its own tier. Refitting moved to tier 3 and replaced Scouring (soap); Tempering (fire essence) is the tier-4 toggle."],
-    ["Museum", "settled", job("Curator", "Lore", 1), [], "Displays the company's history.",
-      [["t", "Draping", 2, ["linen"]], ["t", "Talismans", 3, ["charms"]], ["t", "Jewel Cases", 4, ["jewelry"]]], "average quality of relics in use (an empty slot counts as zero)", "D-1009: Talismans (charms) replaced Preserving (soap). D-1043: Jewel Cases (jewelry) replaced Vitrines (glassware, a tier-3 good)."],
-    ["Garden", "settled", job("Gardener", "Nature", 1), [], "",
-      [["t", "Running Water", 2, ["water"]], ["t", "Fertilizing", 3, ["fertilizer"]], ["t", "Rich Soil", 4, ["strong fertilizer"]]], "total value of goods produced", ""],
-    ["Zoo", "settled", job("Keeper", "Animal Handling", 1), [], "",
-      [["t", "Grazing", 2, ["vegetables"]], ["t", "Feeding", 3, ["meat"]], ["t", "New Stock", 4, ["beasts"]]], "none yet (found in v5 play)", ""],
-    ["Guild Hall", "settled", job("Steward", "Leadership", 1), [], "",
-      [["t", "Carpets", 2, ["linen"]], ["t", "Guest Ale", 3, ["beer"]], ["t", "Sweetmeats", 4, ["sweets"]]], "quests completed", ""],
-  ]],
-  ["Gatherers", "Unlimited Job slots. Each starts with one good; every other good is a yield upgrade, at the tier it is first needed.", [
-    ["Farm", "settled", job("Farmer", "Nature", 0), ["vegetables"], "Unlocks around tier 1.",
-      [["y", "flax", 1], ["y", "grain", 2], ["y", "fruit", 2], ["y", "flowers", 2], ["t", "Watering", 2, ["water"]], ["t", "Fertilizing", 3, ["fertilizer"]], ["t", "Rich Soil", 4, ["strong fertilizer"]]], "", ""],
-    ["Pasture", "settled", job("Herder", "Animal Handling", 0), ["milk"], "Unlocks around tier 2.",
-      [["y", "meat", 3], ["y", "wool", 3], ["y", "honey", 3], ["y", "fertilizer", 3], ["y", "beasts", 4], ["t", "Animal Treats", 2, ["gruel"]], ["t", "Salt Lick", 3, ["salt"]], ["t", "Blessed Herd", 4, ["spirit essence"]]], "", "Honey from flowers; beasts from cages + meat. D-1009: Salt Lick at tier 3, with salt (D-0874)."],
-    ["Hunter's Lodge", "settled", job("Hunter", "Survival", 0), ["herbs"], "Unlocks around tier 1.",
-      [["y", "hides", 2], ["y", "fish", 2], ["y", "mushrooms", 2], ["t", "Snares", 2, ["rope"]], ["t", "Cage Traps", 3, ["cages"]], ["t", "Hunting Hounds", 4, ["beasts"]]], "", "D-1042: one toggle a tier; Hunting Hounds (beasts) at tier 4 replaced Hunting Gloves."],
-    ["Work Yard", "settled", job("Laborer", "Athletics", 0), ["wood"], "Unlocks around tier 1.",
-      [["y", "water", 1], ["y", "sand", 3], ["y", "clay", 3], ["t", "Work Boots", 2, ["boots"]], ["t", "Work Gloves", 3, ["gloves"]], ["t", "Hobnailed Boots", 4, ["fine boots"]]], "", "D-1043: Work Boots (boots) moved down to tier 2 and replaced Rope Slings (rope); Work Gloves (gloves) is the tier-3 toggle."],
-    ["Mine", "settled", job("Miner", "Mining", 0), ["coal"], "Unlocks around tier 2.",
-      [["y", "stone", 2], ["y", "iron ore", 3], ["y", "gems", 4], ["t", "Lamps", 2, ["oil"]], ["t", "Blasting", 3, ["bombs"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", "D-0993: Blasting (bombs) replaced the Iron Tools toggle. D-1043: steel tools are a tier-4 good."],
-  ]],
-  ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles (D-0574): the Laboratory (any Magic merc) comes at tier 3 (D-0992) and makes magic scrolls, then the four element essences and strong fertilizer as tier-4 recipe upgrades, with three toggles (D-0993); the Shrine (any Spirit merc) comes at tier 3 too and makes charms, then spirit essence as a tier-4 recipe upgrade, with three toggles (D-1009).", [
-    ["Workshop", "settled", job("Carpenter", "Crafting", 0), ["rope"], "Unlocks around tier 2. D-1103 point 330: starts with rope (was woodenware).",
-      [["y", "woodenware", 2], ["y", "planks", 2], ["y", "games", 2], ["y", "parchment", 2], ["y", "practice weapons", 3], ["y", "pottery", 3], ["y", "salt", 3], ["y", "bombs", 3], ["t", "Blueprints", 2, ["parchment"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", "D-1042, D-1043: one toggle a tier; Blueprints moved to tier 2 with parchment (Leather Aprons is not added)."],
-    ["Tailor", "settled", job("Tailor", "Tailoring", 0), ["linen"], "Unlocks around tier 1.",
-      [["y", "leather", 2], ["y", "basic clothes", 2], ["y", "boots", 2], ["y", "cloak", 3], ["y", "gloves", 3], ["y", "belts and clasps", 3], ["y", "fine clothes", 4], ["y", "fine boots", 4], ["t", "Fulling", 2, ["soap"]], ["t", "Iron Needles", 3, ["iron tools"]], ["t", "Steel Needles", 4, ["steel tools"]]], "", "D-1042: Fulling (soap) is a tier-2 toggle. D-1043: Iron Needles (iron tools) replaced Patterns (parchment, now a tier-2 good)."],
-    ["Smithy", "settled", job("Smith", "Smithing", 0), [], "Metalwork unlocks around tier 3.",
-      [["y", "iron", 3], ["y", "steel", 3], ["y", "iron tools", 3], ["y", "steel tools", 4], ["y", "glassware", 3], ["y", "cages", 3], ["y", "jewelry", 4], ["t", "Coal Hearth", 2, ["coal"]], ["t", "Smith's Gloves", 3, ["gloves"]], ["t", "Fire Forge", 4, ["fire essence"]]], "", "D-1042, D-1043: one toggle a tier. Coal Hearth (coal) replaced Whetstones (stone); clay stays a tier-3 good, a tier-3 building material (the designer). The Smithy opens in tier 3, so it has its tier-2 toggle from the day it is built."],
-    ["Alchemy Lab", "settled", job("Alchemist", "Alchemy", 0), ["oil"], "Unlocks around tier 2.",
-      [["y", "soap", 2], ["y", "spirits", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "liqueur", 4], ["y", "fragrance", 4], ["t", "Coal Burner", 2, ["coal"]], ["t", "Glassware", 3, ["glassware"]], ["t", "Catalysts", 4, ["dark essence"]]], "", "D-1043: Coal Burner (coal) moved down to tier 2 and replaced Clean Water (water); Glassware (glassware) moved down to tier 3; Catalysts (dark essence) is the tier-4 toggle."],
-    ["Apothecary", "settled", job("Apothecary", "Doctor", 0), ["bandages"], "Unlocks around tier 2, after the Alchemy Lab (D-1070).",
-      [["y", "salve", 2], ["y", "potion", 3], ["y", "poison", 3], ["y", "medicines", 4], ["y", "tea", 4], ["t", "Wooden Mortars", 2, ["woodenware"]], ["t", "Tinctures", 3, ["spirits"]], ["t", "Blessed Remedies", 4, ["spirit essence"]]], "", "D-1070: split from the Alchemy Lab (salve, potion, medicines, poison), the Tailor (bandages) and the Kitchen (tea), a production home for the Doctor skill."],
-    ["Kitchen", "settled", job("Cook", "Cooking", 0), ["gruel"], "Unlocks around tier 2.",
-      [["y", "juice", 2], ["y", "bread", 3], ["y", "cheese", 3], ["y", "meal", 3], ["y", "beer", 3], ["y", "wine", 3], ["y", "feast", 4], ["y", "sweets", 4], ["y", "roast", 4], ["t", "Firewood", 2, ["wood"]], ["t", "Crockery", 3, ["pottery"]], ["t", "Ice Cellar", 4, ["frost essence"]]], "", "D-1043: Crockery (pottery) replaced Iron Pots (iron tools)."],
-    ["Shrine", "settled", job("Priest", "Spirit", 0), ["charms"], "Comes at tier 3 in the research order (D-1009).", [["y", "spirit essence", 4], ["t", "Votive Candles", 3, ["honey"]], ["t", "Libations", 3, ["wine"]], ["t", "Incense", 4, ["fragrance"]]], "", "D-1009: charms and the Shrine's toggles (D-0574 had none)."],
-    ["Laboratory", "settled", job("Mage", "Magic", 0), ["magic scrolls"], "Comes at tier 3 in the research order (D-0992). Any Magic merc, whatever its element, makes every element's essence here.", [["y", "lightning essence", 4], ["y", "frost essence", 4], ["y", "fire essence", 4], ["y", "dark essence", 4], ["y", "strong fertilizer", 4], ["t", "Reagents", 3, ["potion"]], ["t", "Spellbooks", 3, ["magic scrolls"]], ["t", "Focus Crystals", 4, ["gems"]]], "", "D-0993: the Laboratory's toggles (D-0574 had none)."],
-  ]],
-  ["Morale", "One core building per need, built from tier 1 (Morale research tree, apart from Production). Mercs consume a need's goods only through its building, and each good is a toggle bought as an upgrade at its need tier (the Goods tab's need tables). Morale Jobs have a set max, never unlimited.", [
-    needCard("Bathhouse", "Hygiene", job("Attendant", "Doctor", 1)),
-    needCard("Mess Hall", "Food", job("Server", "Cooking", 1)),
-    needCard("Tavern", "Drink", job("Barkeep", "Lore", 1)),
-    needCard("Laundry", "Clothing", job("Launderer", "Tailoring", 1)),
-    needCard("Infirmary", "Medicine", [job("Doctor", "Doctor", 1), job("Patient", "any injured merc", 2)], "The Doctor serves Medicine; the Patient beds are a tier-1 upgrade (D-0799): a bed heals one injury a week for its treatment fee (D-0671).", [["s", "Patient beds", 1]]),
-    needCard("Common Room", "Entertainment", job("Entertainer", "Artistry", 2), "Two Entertainer slots (D-1015)."),
-    ["Dormitory", "settled", null, [], "Housing, no Job, no consumption, no effectiveness upgrades: only rooms and the room-relic upgrade. Build: 5 rooms. Each room is an upgrade that adds 1 to the fort's max mercs; a room holds no Prestige.", [["s", "Rooms up to 10", 1], ["s", "Room relics (each room gets a relic slot)", 2], ["s", "Rooms up to 15", 2], ["s", "Rooms up to 20", 3], ["s", "Rooms up to 25", 4]], "", "D-0860 (E-0357): 5 / 10 / 15 / 20 / 25, the same as the cells; past the top a room still buys at a steep price."],
-  ]],
-  ["Captives", "The thrall rework (D-1063): the Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control against the thralls' summed Defiance (a thrall's Defiance = the key table's Merc WP at its earned level; Control = 4 x the masters' WP; short, every thrall's Terror x Control / Defiance); three thrall needs, Food, Discipline and Wellbeing, each with one core building and no Job. Thralls come around tier 2.", [
-    ["Prison", "draft", null, [], "Housing, mirroring the Dormitory, for captives and thralls (D-1063; was the Captive Quarters): the thralls' cells and the captives' pens (moved here from the Yard), no Job, no consumption. Each cell is an upgrade that adds 1 to the fort's max thralls; a cell holds no Prestige. The cell relic acts as the room relic, with Terror for Morale.", [["s", "Cells up to 10", 1], ["s", "Cell relics (each cell gets a relic slot)", 2], ["s", "Cells up to 15", 2], ["s", "Cells up to 20", 3], ["s", "Cells up to 25", 4]], "", "D-0860 (E-0357): 5 / 10 / 15 / 20 / 25 cells, the same as the rooms. The pens' ladder is the balancer's."],
-    ["Torture Chamber", "draft", job("Thrall master", "Intimidation; mercs only", 0), [], "Unlimited Thrall master places (D-1063). The masters serve no need: their WP (at the Chamber's Effectiveness) x 4 is the company's Control, the cap on its thralls' summed Defiance. Research: the Captive Yard comes after it, so Control exists before the first thrall.", [["t", "Rawhide Whips", 2, ["hides"]], ["t", "Chains", 3, ["iron"]], ["t", "Shock Collars", 4, ["lightning essence"]]], "", "D-1070: Shock Collars (lightning essence) replaced Binding Rites (spirit essence). D-1063: its own Effectiveness like every building (tier steps, one toggle a tier, relic slot, gold levels). Its old Discipline goods moved to the Discipline Yard."],
-    needCard("Thrall Mess", "Food", null, "Where the thralls eat (D-1063, new).", [], true),
-    needCard("Discipline Yard", "Discipline", null, "No workers (D-1063; the old Torture Chamber's goods).", [], true),
-    needCard("Captive Yard", "Wellbeing", job("Warden", "the order's skill: Intimidation to break, Negotiation to win over; mercs only", 1), "The Interrogation Room (a tier-1 upgrade, D-0857) opens the Warden and the Captive place beside it: a merc breaks a captive from the pens into a thrall or wins it over into a merc over the weeks; both lock in until it converts. The Warden's work is not Wellbeing's: the Yard serves Wellbeing with nobody in it.", [["s", "Interrogation Room", 1]], true),
-    ["Captive Market", "draft", job("Trafficker", "Negotiation; mercs only", 1), [], "The Inn for captives (D-1068, D-1095): built, it opens selling captives (at half their price, D-1094 point 13). A Trafficker at work brings one captive Unknown each week, free; its Effectiveness raises the ticket's rarity (D-1099 point 5). Its notices mirror the Inn's: the Wanted notice (a skill lean), the Kin notice (T2, no Prestige: ticked races and genders on its captives or on every captive Unknown, 80%), the Sharp notice (T3, 95%) and the Exact notice (T4, 99%).", [["s", "Wanted notice", 1], ["s", "Kin notice", 2], ["s", "Sharp notice", 3], ["s", "Exact notice", 4], ["t", "Rope Lines", 2, ["rope"]], ["t", "Cage Wagons", 3, ["cages"]], ["t", "Binding Sigils", 4, ["dark essence"]]], "", "Its research sits under the Prison."],
-    ["Broker's Hall", "draft", null, [], "The captive requests' War Room (D-1094 points 25 to 35): a board of buyers who want a trained captive, two requests at the start, more and harder ones up its ladder (Medium Requests T1, a request more T2, Hard Requests T3, Nightmare Requests T4; reward targeting T2). The player sets the asked level on a slider up to the highest merc level. A request stands for weeks and pays the captive's full price plus a bonus, half gold, half loot; a reroll costs a little gold. No Job, as the War Room.", [["s", "Medium Requests", 1], ["s", "Reward targeting", 2], ["s", "Hard Requests", 3], ["s", "Nightmare Requests", 4], ["t", "Washed and Oiled", 2, ["oil"]], ["t", "Buyers' Spirits", 3, ["spirits"]], ["t", "Perfumed Lots", 4, ["fragrance"]]], "", "Its research sits under the Training Pit."],
-  ]],
-  ["Quest and other", "Each building has one effectiveness number (the balancer's math). Here effectiveness raises quality, never counts or prices. Until v5 is done, every upgrade besides the listed ones only raises effectiveness (KISS). Tickets: quests.md; the forge: forge.md (D-0427).", [
-    ["War Room", "settled", null, [], "Quest board: three easy quests each week at the start (D-0991, the Quest Rework). Output raises the quality of quests offered (richer quests), not their number; the ladder (D-1006): the tier-2 Medium quests upgrade makes the board four cards, two easy and two medium, the tier-3 Hard quests upgrade adds the weekly hard quest (one easy, two medium, one hard), medium and harder quests ask a squad of three and easy two (D-1105), the tier-4 Nightmare quests upgrade a standing nightmare quest and a second hard card (five cards: one easy, one medium, two hard, one nightmare). Its toggles draw quest supplies, on its squad's base work (D-1026).", [["s", "Medium quests", 2], ["s", "Reward targeting (pick gold, relic, captive or material)", 2], ["s", "Hard quests", 3], ["s", "Nightmare quests", 4], ["s", "Super lean", 4], ["t", "Climbing gear", 2, ["rope"]], ["t", "Blade poison", 3, ["poison"]], ["t", "Field medicine", 4, ["medicines"]]], "", "Scouting by region is after v5. Its toggles are quest supplies (D-1026)."],
-    ["Arsenal", "settled", null, [], "No Job and no staff (D-0978); it works from the week it is built and unlocks the battle items a merc packs on a medium or harder quest (D-0977, D-0991). Each upgrade unlocks one item (a whole class group at tier 3), for gold and goods, never Prestige. Its effectiveness divides every packed item's goods (x 1/E, the Warehouse's formula): E is 1 + 10% a tier step. Battle items are not goods (D-0993): their upkeep comes out of the week's stock.",
-      [["s", "Bandages", 1], ["s", "Whetstone", 1], ["s", "Padded jack", 1], ["s", "Map", 2], ["s", "Healing draught", 2], ["s", "Smelling salts", 2], ["s", "Bombs", 3], ["s", "Scrolls", 3], ["s", "Poisons", 3], ["s", "Blessings", 3], ["s", "Turn undead scroll", 4], ["s", "Coating: Melting", 4], ["s", "Chilling incense", 4], ["s", "Blinding smoke", 4]], "", "Its research sits under the War Room."],
-    ["Inn", "settled", job("Recruiter", "Leadership", 1), [], "A recruit Unknown each staffed week, free (D-1095). Its Effectiveness raises the ticket's rarity (D-1099 point 5), never the count. D-1068: the Kin notice (T2, no Prestige) ticks races and genders, a lean on the Inn's recruits or on every recruit Unknown, 80%; the Sharp notice (T3) adds 95%, the Exact notice (T4) 99%.", [["s", "Wanted notice", 1], ["s", "Kin notice", 2], ["s", "Sharp notice", 3], ["s", "Exact notice", 4], ["t", "Hearth", 2, ["wood"]], ["t", "Guest Ale", 3, ["beer"]], ["t", "Fine Rooms", 4, ["feast"]]], "", ""],
-    ["Training Ground", "settled", job("Trainer", "Leadership; works at the skill it teaches", 2, "slot 2 at T3"), [], "One lesson (D-1094 point 36a, D-1096 point 40): a Trainer and one merc trainee; the tier-3 upgrade opens a second Trainer place on the same trainee. Each Trainer works at the skill it teaches (10 skill XP a point of its work) and teaches only up to its own level in it; two Trainers may teach the same skill or two, their XP adds. The trainer's week is teaching and the trainee's home Job idles.", [["t", "Manuals", 2, ["parchment"]], ["t", "Armed Drills", 3, ["practice weapons"]], ["t", "Steel Drills", 4, ["steel tools"]]], "", "D-1042, D-1043: one toggle a tier; Manuals moved to tier 2 with parchment (Training Dummies is not added)."],
-    ["Training Pit", "settled", job("Trainer", "Intimidation; works at the skill it teaches (Obedience on Intimidation)", 2, "slot 2 at T3"), [], "One lesson (D-1094, D-1096 points 21 to 24, 40): a Trainer and one captive or thrall trainee; the tier-3 upgrade opens a second Trainer place on the same trainee. A Trainer on Intimidation teaches Obedience (the captive's cap), the others the skill they teach, each up to its own level; captives and thralls never learn Intimidation.", [["t", "Ropes", 2, ["rope"]], ["t", "Cage Fights", 3, ["cages"]], ["t", "Beast Bouts", 4, ["beasts"]]], "", ""],
-    ["Market", "settled", null, [], "Buy recruit, captive and material Unknowns, and goods at a markup (D-0305, D-0427). D-1103 point 356 (D-1122): no Trader, no toggles, no Effectiveness and no premium Unknowns; its tier steps raise the tiers of the goods it offers and the stars of its Unknowns. Selling relics, thralls and Materials always works.", [], "", "D-1122: built before the Embassy (its research sits under the Market), so Negotiation keeps a Job."],
-    ["Contracts Office", "draft", null, [], "A board of offers a week (D-0405): Supply (named home stock for gold above its value, below the Market's price), Merc loan (a merc with the named BASE skill, away the whole week, for a fee and skill XP) and Relic buyer (for a fixed price). As built one Supply of tier-1 goods a week; each tier step adds offers, dearer goods and the other kinds (D-0644). No Job (D-1096 point 38): it mirrors the War Room and the Broker's Hall; its Effectiveness raises what the offers pay (D-0409: research it in the Library tree; every upgrade holds Prestige).", [["t", "Hospitality", 2, ["juice"]], ["t", "Client wine", 3, ["wine"]], ["t", "Tea service", 4, ["tea"]]], "", "Offers are dealt at the start of a week (D-0508)."],
-    ["Forge", "settled", job("Forger", "the ordered Type's skill (forge.md rule 2)", 1), [], "D-0802, D-0803: one Forger and one Material place; a Material with an order and a Forger at work make one relic as the week ends. Any craft works here: the Forger works at the skill the ordered Type reads. Its work is its effectiveness, read against the Material's need. No toggles: each tier has one named upgrade that raises its work for good (P.forge.upgradeMod).",
-      [["s", "Master's Bench", 2], ["s", "Pattern Library", 3], ["s", "Master Forge", 4]], "", "Its research is its own root, in the Prestige lane beside the Relic slots (D-0803)."],
-    ["Warehouse", "settled", null, [], "No Job and no staff (D-0968); it works from the week it is built and opens the Inventory (the consumables, D-0970). Its effectiveness divides every decay rate (rate x 1/E): E is 1 + 10% a tier step + 10% a Guild Vaults level (its repeatable tier-4 research, moved here from the Market). The tier-3 Combinator holds two loose relics and combines them into one new relic as the week ends, for gold.",
-      [["s", "Combinator", 3]], "", "Its research is its own root, in the Prestige lane beside the Forge (D-0968)."],
-    ["Embassy", "draft", job("Envoy", "Negotiation", 0), [], "A T2 production building whose tiles make favour, a good shown as each faction's favour: each tile is set to the faction it lobbies, one WP makes 2 favour, no penalty; workers, tiles, Effectiveness, tiers, toggles (one a tier, D-1103 points 500, 503, 506), gold levels, bought tiles, make-until targets and Auto as at any workshop. At most half the factions in workers (4 of 9). Building it opens factions (D-0799; D-1103 points 351-355, 364, 379; D-1122).", [["t", "Guest Linens", 2, ["linen"]], ["t", "Travelling Cloaks", 3, ["cloak"]], ["t", "Jewelled Gifts", 4, ["gems"]]], "", "Its research sits under the Market (D-1122). It is listed last so the other buildings keep their places. D-1103 points 500, 503, 506 (D-1132): one toggle a tier like every production building, the designer's goods linen, cloak and gems."],
-  ]],
-];
-
 // ---------- helpers ----------
 const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
@@ -656,6 +451,10 @@ const PLAN = [
     ["figurines", 3, [["stone", "dye"]], "carved stone, painted"], ["instruments", 2, [["planks", "hides"]], "drums and lutes"], ["art", 2, [["parchment", "ink"]], "ink drawings on parchment"],
     ["fine art", 4, [["velvet", "dye", "oil"]], "an oil painting on velvet: art two tiers up"]]],
 ];
+// The goods that decay at the perishable rate (D-0790: food and drink and their edible inputs; the rest keep). Claude's (point 606: the
+// new goods' decay is Claude's): the v5 list plus eggs, soup, grog, mead and mulled wine; jerky and preserved food keep (point 517).
+const PERISHABLE = ["vegetables", "grain", "mushrooms", "fruit", "milk", "eggs", "meat", "fish", "bread", "meal", "soup", "cheese", "sweets", "feast", "roast",
+  "gruel", "juice", "grog", "mead", "beer", "wine", "mulled wine", "tea", "liqueur"];
 // PLAN-END
 // ---------- the tiers-and-recipes view (point 563) ----------
 (() => {
@@ -744,6 +543,15 @@ const DEFAULT = {
   ],
   // building materials: [good, the building tier that first draws it]; a building draws its own tier's and lower
   materials: [["wood",1],["stone",1],["clay",1],["bricks",2],["iron",2],["planks",2],["furniture",2],["glassware",3],["steel",3],["rugs",3],["velvet",3],["machinery",4],["luxury furniture",4]],
+  // FT-048 (D-1103 points 566, 594; Claude's lines, D-1136): no "a or b". A cost of tier t pays its WP in BOTH of its line's tier-t
+  // materials, split evenly. Yard: the gatherers; Works: every other production building, the Forge, the Arsenal, the Warehouse;
+  // Halls (buildings: null): every other building. A tier step is priced at the tier below and pays that tier's materials.
+  materialLines: {
+    Yard: {buildings: ["Farm", "Pasture", "Hunter's Lodge", "Work Yard", "Mine"], tiers: [["wood","clay"], ["planks","bricks"], ["steel","glassware"], ["machinery","steel"]]},
+    Works: {buildings: ["Workshop", "Tailor", "Smithy", "Alchemy Lab", "Apothecary", "Kitchen", "Brewery", "Shrine", "Laboratory", "Scriptorium", "Atelier", "Forge", "Arsenal", "Warehouse"],
+      tiers: [["wood","stone"], ["bricks","iron"], ["steel","glassware"], ["machinery","glassware"]]},
+    Halls: {buildings: null, tiers: [["wood","clay"], ["planks","furniture"], ["rugs","velvet"], ["luxury furniture","rugs"]]},
+  },
   // goods of the common list this scenario never makes
   notMade: ["winterwear"],
 };
@@ -985,8 +793,9 @@ const BLD = [
   const errs = [];
   let html = `<div class="stats"><span><b>${all.length}</b> buildings</span><span><b>${all.filter(b => b[1] === "settled").length}</b> ruled</span><span><b>${all.filter(b => b[1] === "draft").length}</b> Claude's drafts</span><span><b>${DEFAULT.toggles.length}</b> toggles</span></div>`;
   html += `<p class="gnote"><b>The one source for the real game's buildings</b>, for the default company (D-1135): every building's Jobs and slots, what Build gives, its goods by tier, its toggles and its special upgrades. Goods and toggles are drawn from the Chains tab's data, so the two tabs cannot disagree; the build ports the game from here. <b>Build</b> gives the Job's first slot and the base output; every further slot is an upgrade up to the max (unlimited Jobs buy slots from the start). Every good past the first, every toggle and every special is its own upgrade at its tier. Each building also has one effectiveness-only upgrade a tier (the balancer's, not listed). Tier 5 comes after v5. Click a good to follow it on the Chains tab.</p>`;
-  html += `<div class="bld"><div class="bld-h"><h3>Building materials</h3><small>a building draws its own tier's and lower; no "a or b" costs (FT-048)</small></div>` +
-    [1, 2, 3, 4].map(t => `<div class="trow"><span class="tn">T${t}</span><div class="chips">${DEFAULT.materials.filter(x => x[1] === t).map(x => chip(x[0])).join("")}</div></div>`).join("") + `</div>`;
+  html += `<div class="bld"><div class="bld-h"><h3>Building materials</h3><small>a tier-t cost pays both of its line's tier-t materials, split evenly; no "a or b" (FT-048, D-1136)</small></div>` +
+    Object.entries(DEFAULT.materialLines).map(([line, l]) => `<div class="trow"><span class="tn">${esc(line)}</span><div class="chips"><span class="lbl">${l.buildings ? esc(l.buildings.join(", ")) : "every other building"}</span></div></div>` +
+      l.tiers.map((gs, i) => `<div class="trow"><span class="tn">T${i + 1}</span><div class="chips">${gs.map(g => chip(g)).join("")}</div></div>`).join("")).join("") + `</div>`;
   for (const [group, gnote, list] of BLD) {
     html += `<section style="display:grid;gap:10px"><h2>${esc(group)}</h2><p class="gnote">${esc(gnote)}</p><div class="cards">`;
     for (const [name, st, jobs, build, opens, specials, bonus, note] of list) {
@@ -1018,23 +827,18 @@ const BLD = [
     }
     html += `</div></section>`;
   }
-  // checks: the catalogue against PLAN and DEFAULT, and what the build changes from v5 (the port's input, BUILDINGS)
+  // checks: the catalogue against PLAN and DEFAULT (the game ports from here: v5/scripts/port-data.mjs, D-1136)
   const names = new Set(all.map(b => b[0]));
   PLAN.forEach(([b]) => { if (!names.has(b)) errs.push(`${b} makes goods but has no card`); });
   new Set(DEFAULT.toggles.map(x => x[0])).forEach(b => { if (!names.has(b)) errs.push(`${b} has toggles but no card`); });
   Object.values(NEED_OF).forEach(n => { if (!DEFAULT.needs[n]) errs.push(`no goods for ${n}`); });
   const morale = BLD.find(g => g[0] === "Morale")[2].filter(b => b[2][0] && b[2][0][2] !== 1);
   if (morale.length) errs.push("A need building's staff Job is not max 1: " + morale.map(b => b[0]).join(", "));
-  const v5 = new Map(BUILDINGS.flatMap(g => g[2]).map(c => [c[0], c]));
-  const jobsOf = c => (Array.isArray(c[2]) ? c[2] : c[2] ? [c[2]] : []).map(j => `${j.name} (${j.skill.split(";")[0]}, ${j.max || "unlimited"})`).join(" + ") || "none";
-  const fresh = all.filter(b => !v5.has(b[0])).map(b => b[0]);
-  const jobChg = all.filter(b => v5.has(b[0])).map(b => [b[0], jobsOf(v5.get(b[0])), b[2].map(([j, s, m]) => `${j} (${s.split(";")[0]}, ${m || "unlimited"})`).join(" + ") || "none"]).filter(([, a, z]) => a !== z);
-  const gone = [...v5.keys()].filter(n => !names.has(n));
+  const lined = new Set(Object.values(DEFAULT.materialLines).flatMap(l => l.buildings || []));
+  lined.forEach(b => { if (!names.has(b)) errs.push(`materialLines names ${b}, which has no card`); });
   const checks = [
     {ok: !errs.length, text: errs.length ? "The catalogue disagrees with the goods: " + errs.join("; ") : "The catalogue agrees with the Chains tab: every building that makes goods or draws toggles has a card, each need building has its goods, each Build good opens with its building, and every need building's staff Job is max 1."},
-    {ok: true, text: "New for the build: " + (fresh.join(", ") || "none") + (gone.length ? "; gone: " + gone.join(", ") : "") + "."},
-    {ok: true, text: "Jobs the build changes from v5: " + (jobChg.map(([n, a, z]) => `${n}: ${a} → ${z}`).join("; ") || "none") + "."},
-    {ok: true, text: "Also in the build: every production building opens at T1 but the Laboratory (T3); research opens with any Prestige building (point 557); the goods and toggles of the Chains tab replace v5's (point 596)."},
+    {ok: true, text: "Built into the game (D-1136): every production building opens at T1 but the Laboratory (T3); research opens with any Prestige building (point 557); the goods, needs, toggles and building materials of the Chains tab are the game's, ported from this page."},
   ];
   html += `<h2>Building checks</h2><div class="open">${checks.map(p => `<div class="pt${p.ok ? " ok" : ""}"><p>${esc(p.text)}</p></div>`).join("")}</div>`;
   pane.innerHTML = html;

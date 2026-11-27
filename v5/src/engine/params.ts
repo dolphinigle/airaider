@@ -20,7 +20,9 @@ export const P = {
     // E-0368 (D-0927, D-0932): the tier-1 X fell 0.15 -> 0.019 (a point's cost rises with the tier, so the tier-1 point is the cheapest);
     // vegetables, water and linen 1.8 / 1.8 / 3 -> 0.25 / 0.25 / 0.5 keep D-0452's clock (about 4 weeks of the starters' Food and Drink
     // rations); wood (the builds) and herbs (the wounded) stay
-    stock: { vegetables: 6.34, water: 7.14, wood: 11.24, herbs: 0, linen: 0 } as Record<string, number>, // balance-numbers.md "opening": each basic good's lowest point over T1 on the level ledger or the weekly whole-producer ledger, rounded up (its draw, wood with the purchases' goods part, less its maker's work and the quest's goods and materials; D-1050, D-1053, D-1054, D-1055); the weekly ledger through the winter halts on every base's biome (D-1128); was { vegetables: 3.16, water: 4.54, wood: 10, herbs: 0, linen: 0 }
+    // D-1136 PLACEHOLDER (the paper pass re-derives the opening): every T1 cost now pays half its WP in clay (Yard, Halls) or stone (Works),
+    // which no starting building makes; each starts at half of wood's row so the first purchases can be paid
+    stock: { vegetables: 6.34, water: 7.14, wood: 11.24, clay: 5.62, stone: 5.62, herbs: 0, linen: 0 } as Record<string, number>, // balance-numbers.md "opening": each basic good's lowest point over T1 on the level ledger or the weekly whole-producer ledger, rounded up (its draw, wood with the purchases' goods part, less its maker's work and the quest's goods and materials; D-1050, D-1053, D-1054, D-1055); the weekly ledger through the winter halts on every base's biome (D-1128); was { vegetables: 3.16, water: 4.54, wood: 10, herbs: 0, linen: 0 }
     starters: 3,             // D-0298: 3 starter mercs
     // D-0464 item 6, D-0466: the player's character (first in the roster) rolls with a Guaranteed 4★ combat skill lean (was a 4★ unit);
     // the other starters are plain recruits (no leans). D-0561 item 3: the lean's class is Melee, Ranged or Magic, never Spirit (D-0556 item 12)
@@ -237,7 +239,7 @@ export const P = {
     // D-1066 (the designer: "actually for worker slot it should be T1 T1 T1 T2 T2 T3 T3 T4 T4 T5..."; T5 not made yet, so T4): the tier whose one
     // price an unlimited Job's slot copy k (0-based) costs; every further copy the last
     slotCopyTiers: [1, 1, 1, 2, 2, 3, 3, 4, 4] as number[],
-    placeTier: { 'Mess Hall': 2, Tavern: 2, Bathhouse: 2, Laundry: 2, Infirmary: 2, 'Common Room': 2 } as Record<string, number>, // D-1122: the Market's Trader is gone (D-1103 point 356)
+    placeTier: { 'Mess Hall': 2, Tavern: 2, Bathhouse: 2, Laundry: 2, Infirmary: 2, 'Common Room': 2, Dormitory: 2 } as Record<string, number>, // D-1122: the Market's Trader is gone (D-1103 point 356); D-1136: the Dormitory's Maid (point 542) opens as every Morale building's staff place
     // D-0790 (the designer: "add song of syx style of resource "decay", including gold (inflation decay), with perishable decaying more ...
     // it should be very small so its not noticable early game but becomes more noticable at end game"): a week's share of the stock lost
     // (perishable: GoodDef.perishable, the food and drink) and of the gold held (rounded down; a debt does not decay). First values, the balancer's
@@ -290,8 +292,7 @@ export const P = {
       slotCopy: [[0.2, 3], [0.5, 10], [1.1, 22], [4.3, 86], [8, 160], [20.4, 407], [35.2, 704], [108.4, 2169], [157.5, 3151]] as [number, number][], // balance-numbers.md "prices": D-1066 ("T1 early, T1 mid, T1 late, ..."): the key table's price at Lv 1 / 3 / 6 / 7 / 11 / 12 / 16 / 17 / 21 ([WP of materials, gold], split as a tier's price)
       slot: [[0.5, 10], [6, 121], [26.6, 531], [140.4, 2809]], // balance-numbers.md "prices": one price a tier; was [[0.5, 10], [4, 80], [26.5, 531], [140, 2801]]
     } as Record<string, [number, number][]>,
-    // base.md Open details "Material rung" / balance.md: a tier-N cost is paid in the ladder's tier N−1 materials (T1, T2 wood)
-    costMaterials: [['wood'], ['wood'], ['planks', 'stone'], ['iron', 'clay']] as string[][], // balance-numbers.md "prices": a tier's price is paid in the build materials one tier below (the goods ledger's guide; D-1043: clay is tier 2); was [['wood'], ['wood'], ['planks', 'stone', 'clay'], ['iron']]
+    // D-1136 (FT-048): the build materials moved to the page (production-chains DEFAULT.materialLines, data costMaterials): by line and tier, every one required
     // D-0491, D-0549, D-1018: the gold level, the one endless sink (the designer: "they are the same. its just, for non production
     // buildings, in addition to the gold cost, it ALSO costs prestige"): +pct a level, gold compounding; on a production building one
     // per good it makes (+pct to that good's tiles, gold only; the code's "boost", tiles.ts boostMods), on every other building but
@@ -320,13 +321,12 @@ export const P = {
         flax: 2, flowers: 4, fruit: 4,                                                  // Farm (E-0200: flax 3 -> 2, the Clothing ration's only input waited up to 35 weeks; D-0791 (E-0350): fruit 6 -> 4, the Mess Hall's and Tavern's tier-2 good)
         wool: 3, honey: 6, beasts: 8,                                                   // Pasture
         hides: 3, fish: 4, mushrooms: 3,                               // Hunter's Lodge (D-0871: mushrooms, tier 2, as the Lodge's hides; the builder's, the balancer's to move)
-        'iron ore': 4, gems: 8,                                                         // Mine
+        ore: 4, gems: 8,                                                                // Mine (D-1136: iron ore renamed ore)
         rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 4, games: 5, bombs: 5,   // Workshop (E-0200: games 6 -> 5, made 12-25 weeks later than ungated; D-0791 (E-0350): parchment 6 -> 4, three buildings' tier-2 toggle)
-        leather: 3, bandages: 3, boots: 4, 'belts and clasps': 5, gloves: 5, cloak: 6, 'fine clothes': 10, 'fine boots': 10, // Tailor (D-0888: gloves as belts and clasps)
+        leather: 3, bandages: 3, boots: 4, buckles: 5, gloves: 5, cloak: 6, 'fine clothes': 10, 'fine boots': 10, // Tailor (D-0888: gloves as belts and clasps; D-1136: belts and clasps renamed buckles)
         cages: 4, 'iron tools': 5, steel: 7, glassware: 8, 'steel tools': 9, jewelry: 11, // Smithy
-        soap: 3, dye: 4, salve: 4, ink: 5, spirits: 5, liqueur: 7, potion: 8, fragrance: 8, medicines: 9, poison: 6, // Alchemy Lab (D-0885: fragrance as the potion, its shape; D-0989: poison the builder's, as spirits + 1)
+        soap: 3, dye: 4, salve: 4, ink: 5, moonshine: 5, liqueur: 7, potion: 8, fragrance: 8, medicines: 9, poison: 6, // v5's Alchemy Lab goods, wherever they are made now (D-0885: fragrance as the potion, its shape; D-0989: poison the builder's, as spirits + 1; D-1136: spirits renamed moonshine)
         bread: 3, tea: 3, cheese: 4, beer: 4, wine: 7, sweets: 8, roast: 8, feast: 10, // Kitchen (D-0895: roast as sweets)
-        'strong fertilizer': 7,                                                         // Laboratory
       } as Record<string, number>,
       autoGold: 181, // balance-numbers.md "prices": one T2 purchase; was 120
     },
@@ -342,8 +342,8 @@ export const P = {
     // balance.md: a building's Build node tier is its intro tier: the tier of its starting good by default (need, Prestige and
     // quest buildings 1); these are the stated exceptions.
     buildTier: {
-      Smithy: 3, Shrine: 3, Laboratory: 3, Forge: 2, // D-1099 point 19 (the designer): the Forge moves to tier 2, where the relic slots open
-      // D-0992: the Laboratory comes at tier 3 (was 4); D-1009: the Shrine too (was 4), charms its base good
+      Forge: 2, // D-1099 point 19 (the designer): the Forge moves to tier 2, where the relic slots open
+      // D-1103 points 526, 547, 548 (D-1136): every production building opens at T1 but the Laboratory at T3, as its card's `opens` says (tree.ts buildTier); the Smithy and the Shrine were 3 (D-1009)
       // D-1103 point 311: the Warehouse is tier 1 (was 2, D-0968), so the items a quest brings home can be used from the start
       // D-0802, D-0803: the Forge builds with the tier-3 price (the balancer sets when it is first reached) // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
       Prison: 2, 'Captive Yard': 2, 'Captive Market': 2, // D-1068: the Captive Market builds at the tier-2 price
@@ -644,7 +644,7 @@ export const P = {
     building: 'Library',     // D-0474 (Claude's reading): the Library unlocks it (learning; on every player's path, built in week 1 or 2), not the semi-optional Training Pit (BT-011)
     gold: 80,                // D-0474: the gold of the first step (to 1½★)
     goldGrowth: 1.6,         // D-0474: each half star above it costs this many times the last (×2.56 a whole star: 80, 128, 205, … 2147 g to 5★)
-    wp: 4,                   // D-0474: WP of goods of the first step, paid in the base's cost-rung materials (P.base.costMaterials) of the target's tier
+    wp: 4,                   // D-0474: WP of goods of the first step, paid in the Library's line's materials of the target's tier (data costMaterials, D-1136)
     wpGrowth: 1.6,           // D-0474: the same rise for the goods (4 WP of wood to 1½★ … 107 WP of iron or clay to 5★)
   },
 

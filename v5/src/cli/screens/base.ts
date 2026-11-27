@@ -408,7 +408,7 @@ const PRESTIGE: Render = (s, view) => {
     `Standing: ${standingOf(s).name}, ${standingOf(s).height}`, // D-0629
     `Held ${p.held} · in use ${p.inUse} · free ${p.free} · expected after this week ${p.expected}`,
     `${manpowerView(s).text} (${manpowerView(s).breakdown})`,
-    ...(libraryOpen(s) ? [] : ['Build the Library to use Prestige for research and upgrades.']),
+    ...(libraryOpen(s) ? [] : ['Build a Prestige building (the Library) to use Prestige for research and upgrades.']),
     'Source: held now → expected after this week',
     ...p.sources.flatMap(x => [`  ${x.name}: ${r1(x.now)} → ${r1(x.expected)}`, ...x.details.map(d => `    ${d.name}: ${d.now == null ? '–' : r1(d.now)} → ${r1(d.expected)}`)]),
     'Current sources are from the last recount; expected sources use this week’s Jobs. Figures are rounded; held rounds down after summing. A dash means old-save detail becomes available at the next recount.',

@@ -417,6 +417,11 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
           const g = free ? i.goods[0]! : itemGood(s, u, i.goods);
           if (g) items.push({ tier: goodLevel(s, need, g, i.tier), own: i.tier, good: g, cover: 1, eff }); // D-0931: drawn and scored at its spending level
         }
+        // D-1103 points 538-540 (D-1136): a merc's own Quarters goods, beside the fixed ones: a tier's picks once that tier's fixed item is
+        // bought and lit (its toggle aside), each an item of its tier; optional extras, drawn only while the stock holds the good
+        if (need === 'Quarters' && !u.thrall) for (const i of needItems(need).filter(x => x.tier >= 2 && x.node && (activeNodes(s, nb!)[x.node] ?? 0) > 0))
+          for (const g of u.quarters?.[i.tier] ?? []) if (hasAccess(s, u.id, g) && (free || (s.stock[g] ?? 0) > EPS))
+            items.push({ tier: goodLevel(s, need, g, i.tier), own: i.tier, good: g, cover: 1, eff: ne[i.node!] ?? 1 });
       } else for (const i of needItems(need).filter(x => x.tier === 1 && x.goods.length)) items.push({ tier: 1, own: 1, good: i.goods[0]!, cover: 1, eff: 1 });
       // D-0298: Fat eats +25% food, Skinny −25% (the Food basket only)
       const eats = need === 'Food' ? 1 + u.traits.reduce((a, t) => a + (P.roster.traitFood[t.name] ?? 0), 0) : 1;

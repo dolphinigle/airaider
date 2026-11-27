@@ -1259,6 +1259,31 @@
    }
   },
   {
+   "name": "Slavers",
+   "resist": null,
+   "weak": null,
+   "people": true,
+   "look": "slave-takers of every people with nets, clubs and hounds, and the collared thralls they drive into the fight",
+   "lean": {
+    "Guardian": 2,
+    "Heavyweight": 3,
+    "Rogue": 2,
+    "Balanced Fighter": 3,
+    "Sniper": 1,
+    "Shooter": 2,
+    "Thrower": 3,
+    "Alchemist": 2,
+    "Hexer": 2,
+    "Area Damage Wizard": 1,
+    "Single Target Wizard": 1,
+    "Frontline Mage": 1,
+    "Support Mage": 1,
+    "Witch": 2,
+    "Paladin": 1,
+    "Animal Master": 3
+   }
+  },
+  {
    "name": "Unknown",
    "resist": null,
    "weak": null,

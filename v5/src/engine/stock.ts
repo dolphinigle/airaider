@@ -4,7 +4,7 @@ import { BASIC_NEEDS, BUILDINGS, GOODS, LEDGER, NEED_BUILDING } from './data';
 import type { GameState } from './types';
 
 /** The Food group (D-0348): the top bar's Food sum, D-0426's winter halt (calendar.ts) and the hunger ladder's food goods. */
-export const FOOD_GOODS: ReadonlySet<string> = new Set(['vegetables', 'grain', 'fruit', 'milk', 'honey', 'meat', 'fish', 'mushrooms', 'meal', 'feast', 'roast', 'bread', 'cheese', 'sweets', 'gruel']) // D-0871: mushrooms, not gathered in winter;
+export const FOOD_GOODS: ReadonlySet<string> = new Set(['vegetables', 'grain', 'fruit', 'milk', 'honey', 'meat', 'fish', 'mushrooms', 'eggs', 'meal', 'soup', 'feast', 'roast', 'bread', 'cheese', 'jerky', 'preserved food', 'sweets', 'gruel']) // D-0871: mushrooms, not gathered in winter; D-1136: eggs, soup, jerky, preserved food;
 /** D-0451 (Claude's reading): the Medicine need's goods, every good of the ledger's Medicine items: with all of them at zero stock when the squad comes home, the wounded do not heal (roster's homeComing). */
 export const MEDICINE_GOODS: readonly string[] = [...new Set(LEDGER.needs.Medicine!.flatMap(r => r.goods))];
 /** D-0451: is every Medicine good out of stock? (the shortage: no HP heals this week) */
@@ -20,13 +20,12 @@ const ORDER = ['Food', ...LEDGER.buildings.filter(b => ['Gatherers', 'Workshops'
 /** Where a good is made, from the ledger: its production buildings and the buildings with its yield upgrade, else quest drops and the Market (both UIs' Stock lists). */
 export const madeAt = (g: string): string =>
   LEDGER.buildings.filter(b => (['Gatherers', 'Workshops'].includes(b.category) && b.base.goods.includes(g)) || b.upgrades.some(u => u.kind === 'yield' && u.good === g)).map(b => b.name).join(', ') || 'drops, Market';
-/** The built buildings that draw on a good, from the ledger (their recipes, toggles, Prestige items and need items), after the
+/** The built buildings that draw on a good, from the ledger (their recipes, toggles and need items), after the
  *  basic need whose ration it is; '' when nothing uses it (both UIs' Stock lists, beside madeAt). */
 export function usedAt(s: Pick<GameState, 'base'>, g: string): string {
   const uses = (b: string): boolean =>
     Object.values(GOODS).some(x => x.sources.some(src => src.building === b && src.recipes.some(r => r.includes(g))))
     || !!BUILDINGS[b]?.upgrades.some(u => u.kind === 'toggle' && u.consumes.includes(g))
-    || !!LEDGER.prestige[b]?.some(i => i.goods.includes(g))
     || Object.entries(NEED_BUILDING).some(([n, nb]) => nb === b && (LEDGER.needs[n] ?? LEDGER.dreads[n] ?? []).some(i => i.goods.includes(g)));
   const rations = Object.entries(RATION_GOOD).filter(([, x]) => x === g).map(([n]) => `${n} ration`);
   return [...rations, ...Object.keys(s.base.buildings).filter(uses)].join(', ');

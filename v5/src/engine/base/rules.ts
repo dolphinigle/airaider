@@ -3,13 +3,13 @@
 // Design: base.md ("Work points and output", "Jobs and worker slots", "Relic slots"), prestige.md ("Spending, shortfall and Disable").
 
 import { P, workW } from '../params';
-import { COMMON_SKILLS, JOBS, RELIC_TYPES, TYPE_SKILLS, type JobDef, type RelicType, type SkillName } from '../data';
+import { COMMON_SKILLS, JOBS, RELIC_TYPES, TYPE_SKILLS, tierMaterials, type JobDef, type RelicType, type SkillName } from '../data';
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want, WardOrder } from '../types';
 import { effLevel, roomEffect, hasTrait, maxHp, slotScore, teacherSkill, valueBonus } from '../roster';
 import { allUnits } from '../util';
 import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
-import { BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, baseSlots, copyTier, goodValue, isForgeUpgrade, isHousing, stallGold, treeOf, RELIC_NODE, type Cost } from './tree';
+import { BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, baseSlots, copyTier, goodValue, isForgeUpgrade, hasEff, isHousing, stallGold, treeOf, RELIC_NODE, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
 
@@ -20,7 +20,7 @@ import { BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, baseSlots, copyT
  */
 export function ownGoods(s: GameState): Set<string> {
   const top = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
-  return new Set([...Object.entries(s.base.flows).filter(([, f]) => f.used > 0).map(([g]) => g), ...P.base.costMaterials.slice(0, top + 1).flat()]);
+  return new Set([...Object.entries(s.base.flows).filter(([, f]) => f.used > 0).map(([g]) => g), ...Array.from({ length: Math.min(4, top + 1) }, (_, i) => tierMaterials(i + 1)).flat()]);
 }
 
 // ------------------------------------------------------------ Prestige: in use, free, efficiency (D-0292, D-0307, D-0308)
@@ -132,7 +132,7 @@ export const relicSlotsOpen = (s: GameState): boolean =>
   s.base.relicSlots && s.base.prestige.entries.some(e => e.node === RELIC_NODE && !e.disabled);
 /** Is this slot open? Buildings: the global node (housing has its slots in its rooms); rooms/cells: the housing relic node. */
 export function slotOpen(s: GameState, slot: RelicSlotRef): boolean {
-  if (slot.kind === 'building') return !!s.base.buildings[slot.building] && !isHousing(slot.building) && relicSlotsOpen(s); // D-1069: every building with Effectiveness has a relic slot, the Warehouse and the Arsenal too (D-0968 had none on the Warehouse)
+  if (slot.kind === 'building') return !!s.base.buildings[slot.building] && hasEff(slot.building) && relicSlotsOpen(s); // D-1069: every building with Effectiveness has a relic slot, the Warehouse and the Arsenal too (D-0968 had none on the Warehouse)
   const h = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Prison'];
   return !!h && slot.index < h.rooms.length && (activeNodes(s, h).relic ?? 0) > 0;
 }
@@ -238,7 +238,7 @@ export function buildingRelicMod(s: GameState, name: string): number {
 /** The building mods one by one, in the order they add (gold levels, tier steps, running toggles, relic): wp.ts lists them as the building's Effectiveness parts.
  *  `togglesRun`: the running toggles' shown Effectiveness summed (wp.ts toggleShown at each one's step, D-1023, D-1024), each at its node's efficiency. */
 export function buildingModParts(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): { label: string; value: number; source: string }[] {
-  if (isHousing(b.name)) return []; // D-0300: housing has no effectiveness upgrades
+  if (!hasEff(b.name)) return []; // D-0300: housing has no effectiveness upgrades (D-1136: the Dormitory has, as Quarters' building)
   const relic = relicIn(s, { kind: 'building', building: b.name }), rel = buildingRelicMod(s, b.name);
   const ne = nodeEffs(s, b); // D-0292: each upgrade's mod at its own efficiency
   // D-0803: the Forge's named upgrades, bought for good (no goods drawn), each P.forge.upgradeMod at its node's efficiency
@@ -341,8 +341,16 @@ export function whoRefusedText(s: GameState, j: JobDef): string {
 
 // ------------------------------------------------------------ costs against the stock
 
-/** WP worth of a cost's materials in stock (base.md Open details "Material rung": tier N−1 materials, either listed good). */
+/** WP worth of a cost's materials in stock (every listed good counted). */
 export const materialWp = (s: GameState, mats: string[]): number => mats.reduce((a, g) => a + (s.stock[g] ?? 0) * goodValue(g), 0);
+/** D-1136 (FT-048: no "a or b"): each listed material pays an even share of a cost's WP; the WP the stock covers is each good's
+ *  share or what it holds, the lower, summed (so a cost is met only when every material holds its share). */
+export const materialShare = (mats: readonly string[], wp: number): number => (mats.length ? wp / mats.length : 0);
+export const coveredWp = (s: Pick<GameState, 'stock'>, mats: readonly string[], wp: number): number =>
+  mats.reduce((a, g) => a + Math.min(materialShare(mats, wp), (s.stock[g] ?? 0) * goodValue(g)), 0);
+/** D-1136: the units of each material a cost takes (its WP share over the good's value). */
+export const materialUnits = (mats: readonly string[], wp: number): { good: string; units: number }[] =>
+  mats.map(g => ({ good: g, units: materialShare(mats, wp) / goodValue(g) }));
 
 /**
  * Gold for the part of a seed the stock lacks, at the Market price (balance.md "Seed": 3 units of the good, Market price if
@@ -358,19 +366,13 @@ export function shortOf(s: GameState, c: Cost): string[] {
   const out: string[] = [];
   if (!prestigeCovers(c.prestige, prestigeFree(s))) out.push('Prestige');
   if (c.gold + seedGold(s, c) > s.gold) out.push('gold');
-  if (c.wp > materialWp(s, c.materials) + 1e-9) out.push(c.materials.join('/'));
+  if (c.wp > coveredWp(s, c.materials, c.wp) + 1e-9) out.push(c.materials.join(' + '));
   return out;
 }
-/** Pay gold and goods (never refunded, D-0307, D-0308): materials drawn in their listed order. The Prestige is held by the entry. */
+/** Pay gold and goods (never refunded, D-0307, D-0308): D-1136, each material its even share of the WP. The Prestige is held by the entry. */
 export function pay(s: GameState, c: Cost): void {
   s.gold -= c.gold + seedGold(s, c); // the seed's missing part at the Market price
-  let left = c.wp;
-  for (const g of c.materials) {
-    if (left <= 1e-9) break;
-    const v = goodValue(g), take = Math.min(s.stock[g] ?? 0, left / v);
-    s.stock[g] = (s.stock[g] ?? 0) - take;
-    left -= take * v;
-  }
+  for (const { good: g, units } of materialUnits(c.materials, c.wp)) s.stock[g] = (s.stock[g] ?? 0) - Math.min(s.stock[g] ?? 0, units);
   if (c.seed) s.stock[c.seed.good] = Math.max(0, (s.stock[c.seed.good] ?? 0) - c.seed.units);
   for (const g of Object.keys(s.stock)) if (Math.abs(s.stock[g]!) < 1e-9) s.stock[g] = 0;
 }
@@ -383,13 +385,11 @@ export function pay(s: GameState, c: Cost): void {
 export function costText(c: Cost, s?: GameState): string {
   const parts: string[] = [], r1 = (x: number): number => Math.round(x * 10) / 10;
   if (c.prestige) parts.push(`◆${c.prestige}`);
-  if (c.wp && c.materials.length === 1) {
-    const g = c.materials[0]!, need = c.wp / goodValue(g), have = s ? s.stock[g] ?? 0 : Infinity;
+  // D-1136: every material its own units (both required)
+  if (c.wp && c.materials.length) for (const { good: g, units: need } of materialUnits(c.materials, c.wp)) {
+    const have = s ? s.stock[g] ?? 0 : Infinity;
     parts.push(`${g} ${r1(need)}${have < need - 1e-9 ? ` (have ${r1(have)})` : ''}`);
-  } else if (c.wp) {
-    const have = s ? materialWp(s, c.materials) : Infinity;
-    parts.push(`${c.materials.join('/') || 'work'} worth ${r1(c.wp)}${have < c.wp - 1e-9 ? ` (have ${r1(have)})` : ''}`);
-  }
+  } else if (c.wp) parts.push(`work worth ${r1(c.wp)}`);
   if (c.gold) parts.push(`${c.gold} g`);
   if (c.seed) {
     const sg = s ? seedGold(s, c) : 0;

@@ -17,13 +17,15 @@ export const MOD_ICON: Record<string, string> = {
 };
 const GOOD_ICON: Record<string, string> = {
   vegetables: '🥕', grain: '🌾', flax: '🌱', fruit: '🍎', flowers: '🌸', milk: '🥛', wool: '🐑', honey: '🍯', meat: '🍖', hides: '🟫', fertilizer: '🪱',
-  beasts: '🐂', herbs: '🌿', fish: '🐟', wood: '🪵', water: '💧', sand: '⏳', 'iron ore': '🪨', gems: '💎', coal: '⚫', stone: '🧱', woodenware: '🧺',
+  beasts: '🐂', herbs: '🌿', fish: '🐟', wood: '🪵', water: '💧', sand: '⏳', ore: '🪨', gems: '💎', coal: '⚫', stone: '🧱', woodenware: '🧺',
   planks: '🪜', rope: '🪢', 'practice weapons': '🤺', games: '🎲', parchment: '📜', salt: '🧂', clay: '🟤', pottery: '🏺', linen: '🧻', leather: '👜',
-  'basic clothes': '👕', boots: '🥾', cloak: '🧥', 'belts and clasps': '🔗', 'fine clothes': '👗', 'fine boots': '👢', bandages: '🩹', iron: '⛓️',
+  'basic clothes': '👕', boots: '🥾', cloak: '🧥', buckles: '🔗', 'fine clothes': '👗', 'fine boots': '👢', bandages: '🩹', iron: '⛓️',
   steel: '🔩', jewelry: '💍', 'iron tools': '🔨', 'steel tools': '🛠️', glassware: '🥂', cages: '🪤', oil: '🫒', soap: '🧼', dye: '🎨', salve: '🫙',
-  spirits: '🥃', potion: '🧪', medicines: '💊', liqueur: '🍸', ink: '🖋️', meal: '🍲', feast: '🍗', bread: '🍞', cheese: '🧀', sweets: '🍬', juice: '🧃',
+  moonshine: '🥃', potion: '🧪', medicines: '💊', liqueur: '🍸', ink: '🖋️', meal: '🍲', feast: '🍗', bread: '🍞', cheese: '🧀', sweets: '🍬', juice: '🧃',
   tea: '🍵', beer: '🍺', wine: '🍷', gruel: '🥣', 'frost essence': '🔵', 'spirit essence': '💫', 'dark essence': '🟣', 'fire essence': '🔴',
-  'lightning essence': '🟡', 'strong fertilizer': '🧫', bombs: '💣', poison: '☠️', 'magic scrolls': '📃', charms: '🧿', // D-0985, D-1009
+  'lightning essence': '🟡', bombs: '💣', poison: '☠️', 'magic scrolls': '📃', charms: '🧿', // D-0985, D-1009
+  // D-1136: the goods rework's new goods
+  smokeleaf: '🍂', eggs: '🥚', bricks: '🟥', furniture: '🪑', cushions: '🛋️', 'luxury furniture': '🛏️', rags: '🩲', hats: '👒', rugs: '🧶', winterwear: '🧣', velvet: '🟪', armaments: '⚔️', mail: '🥋', machinery: '⚙️', lye: '🪣', lotions: '🫧', pipeweed: '🚬', 'sweet resin': '🟠', opium: '💭', soup: '🍜', sugar: '🍭', jerky: '🥓', 'preserved food': '🥫', grog: '🍹', mead: '🍶', 'mulled wine': '♨️', incense: '🪔', candles: '🕯️', 'holy water': '⛲', books: '📚', figurines: '🗿', instruments: '🪕', art: '🖼️', 'fine art': '🖌️',
 };
 export const goodIcon = (g: string): string => GOOD_ICON[g] ?? '📦';
 export const KIND_ICON: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺', material: '🪨' };
@@ -32,7 +34,9 @@ export const KIND_ICON: Record<string, string> = { recruit: '🧑', captive: '�
 export const buildingSlug = (name: string): string => name.toLowerCase().replace(/[^a-z0-9]/g, '');
 /** A building's tier panel (D-0317: one 2x2 sheet per building, split by scripts/gen-building-sheets.mjs). A building without
  * art yet fails to load, and BuildingArt shows the mock's patterned placeholder instead. */
-export const buildingImg = (name: string, tier: number): string => `img/buildings/${buildingSlug(name)}-t${tier}.jpg`;
+/** D-1136: the new workshops show a placeholder: an older building's pictures (no image generated). */
+const IMG_FROM: Record<string, string> = { Brewery: 'Kitchen', Scriptorium: 'Library', Atelier: 'Workshop' };
+export const buildingImg = (name: string, tier: number): string => `img/buildings/${buildingSlug(IMG_FROM[name] ?? name)}-t${tier}.jpg`;
 
 // ------------------------------------------------------------ unit art (D-0327: a fixed set, cut by scripts/cut-unit-sheets.py)
 
@@ -208,26 +212,35 @@ const TILE_ART: Record<string, string[]> = {
   Pasture: ['milk', 'meat', 'wool', 'honey', 'fertilizer', 'beasts', 'empty', 'winter'],
   "Hunter's Lodge": ['herbs', 'hides', 'fish', 'mushrooms', 'empty', 'winter'],
   'Work Yard': ['wood', 'water', 'sand', 'clay', 'empty'],
-  Mine: ['coal', 'stone', 'iron ore', 'gems', 'empty'],
+  Mine: ['coal', 'stone', 'ore', 'gems', 'empty'],
   Workshop: ['woodenware', 'rope', 'planks', 'games', 'parchment', 'practice weapons', 'clay', 'pottery', 'salt', 'bombs', 'empty'],
-  Tailor: ['linen', 'leather', 'basic clothes', 'boots', 'bandages', 'cloak', 'belts and clasps', 'fine clothes', 'fine boots', 'gloves', 'empty'],
+  Tailor: ['linen', 'leather', 'basic clothes', 'boots', 'bandages', 'cloak', 'buckles', 'fine clothes', 'fine boots', 'gloves', 'empty'],
   Smithy: ['iron', 'steel', 'iron tools', 'steel tools', 'glassware', 'cages', 'jewelry', 'empty'],
-  'Alchemy Lab': ['oil', 'soap', 'salve', 'spirits', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'fragrance', 'empty'],
+  'Alchemy Lab': ['oil', 'soap', 'salve', 'moonshine', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'fragrance', 'empty'],
   Apothecary: ['bandages', 'salve', 'potion', 'poison', 'medicines', 'tea', 'empty'], // D-1070: its pictures are the ones drawn where these goods were made (TILE_FROM); poison its own (E-0379)
   Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'feast', 'sweets', 'roast', 'empty'],
   Shrine: ['charms', 'spirit essence', 'empty'],
-  Laboratory: ['magic scrolls', 'lightning essence', 'frost essence', 'fire essence', 'dark essence', 'strong fertilizer', 'empty'], // D-0574
+  Laboratory: ['magic scrolls', 'lightning essence', 'frost essence', 'fire essence', 'dark essence', 'empty'], // D-0574; D-1103 point 583: strong fertilizer removed
 };
 /** A tile's top view of the plot (or station), spaces as hyphens; null for a picture not drawn (the GUI draws the good's icon on its ground). */
 /** D-1070: a building drawn with another's pictures, by good (the Apothecary's goods were made in the Tailor, the Alchemy Lab and the Kitchen). */
-const TILE_FROM: Record<string, Record<string, string>> = { Apothecary: { bandages: 'Tailor', salve: 'Alchemy Lab', potion: 'Alchemy Lab', medicines: 'Alchemy Lab', tea: 'Kitchen', empty: 'Alchemy Lab' } };
+/** D-1136: the new workshops (Brewery, Scriptorium, Atelier) are drawn with the pictures of the goods they took over, until their own art. */
+const TILE_FROM: Record<string, Record<string, string>> = {
+  Apothecary: { bandages: 'Tailor', salve: 'Alchemy Lab', potion: 'Alchemy Lab', medicines: 'Alchemy Lab', tea: 'Kitchen', empty: 'Alchemy Lab' },
+  Brewery: { juice: 'Kitchen', beer: 'Kitchen', wine: 'Kitchen', moonshine: 'Alchemy Lab', liqueur: 'Alchemy Lab', empty: 'Kitchen' },
+  Scriptorium: { parchment: 'Workshop', ink: 'Alchemy Lab', empty: 'Workshop' },
+  Atelier: { games: 'Workshop', empty: 'Workshop' },
+};
+TILE_ART.Brewery = Object.keys(TILE_FROM.Brewery!); TILE_ART.Scriptorium = Object.keys(TILE_FROM.Scriptorium!); TILE_ART.Atelier = Object.keys(TILE_FROM.Atelier!);
+/** D-1136 (D-1103 points 544, 560, 574): a renamed good keeps its old picture file until it is redrawn. */
+const OLD_FILE: Record<string, string> = { ore: 'iron ore', moonshine: 'spirits', buckles: 'belts and clasps' };
 export const tileImg = (building: string, key: string): string | null =>
-  TILE_ART[building]?.includes(key) ? `img/tiles/${buildingSlug(TILE_FROM[building]?.[key] ?? building)}-${key.replace(/ /g, '-')}.jpg` : null;
+  TILE_ART[building]?.includes(key) ? `img/tiles/${buildingSlug(TILE_FROM[building]?.[key] ?? building)}-${(OLD_FILE[key] ?? key).replace(/ /g, '-')}.jpg` : null;
 
 // ------------------------------------------------------------ goods icons (D-0551 designer note: one transparent icon a good, a ground added where needed)
 
 /** A good's transparent icon (public/img/goods, spaces as hyphens); the GoodIcon component falls back to the emoji when it is missing. */
-export const goodImg = (good: string): string => `img/goods/${good.replace(/ /g, '-')}.png`;
+export const goodImg = (good: string): string => `img/goods/${(OLD_FILE[good] ?? good).replace(/ /g, '-')}.png`;
 /** A good's ground colour where its icon needs a backing (a tile's chip, a tile with no top view): a light hue from its name. Looks only. */
 export function goodBg(good: string): string {
   let h = 0;

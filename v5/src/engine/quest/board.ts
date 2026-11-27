@@ -336,7 +336,7 @@ export function worldView(s: GameState): { threat: number; full: number; band: n
 /** D-0305: targeting is War Room T2. */
 export const targetingOpen = (s: GameState): boolean => (s.base.buildings['War Room']?.tier ?? 0) >= 2;
 
-/** The tier of a quest's level (P.quest.tierStart): its build materials (P.base.costMaterials) are that tier's. */
+/** The tier of a quest's level (P.quest.tierStart). */
 export const questTier = levelTier;
 
 /** One quest's skeleton: level, enemy type, mods, the node line with each fight's foes (D-0305, D-0310, E-0387). Drops and gold come after (fillRewards). */

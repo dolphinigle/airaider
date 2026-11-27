@@ -41,56 +41,56 @@ const s = (name: string, flavour: string): StepName => ({ name, flavour });
 export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   // ---------------------------------------------------------------- Morale
   Dormitory: {
-    icon: '🛏️', role: 'Mercs sleep here. Each room is one more merc you can hire.', build: 'Bunks, a door, a lamp.',
+    icon: '🛏️', gold: 'Softer Beds', role: 'Mercs sleep here. Each room is one more merc you can hire, and what they keep in their rooms is their Quarters Morale.', build: 'Bunks, a door, a lamp.', noun: 'furnishings', // D-1136: Quarters
     steps: [s('Bunkhouse', 'Proper bunks and a stove in the corner.'), s('Barracks', 'Stone walls and a locker for every blade.'), s("Officers' Quarters", 'A room each, and a key to it.')],
-    card: 'Rooms for your mercs', items: { 'Room relics (each room gets a relic slot)': 'Keepsake Shelves' },
+    card: 'Rooms and Quarters for your mercs', items: { 'Room relics (each room gets a relic slot)': 'Keepsake Shelves', Hides: 'Hide Rugs', Furniture: 'Chairs and Cots', Cushions: 'Cushions', 'Luxury furniture': 'Upholstered Suites' },
   },
   'Mess Hall': {
     icon: '🍲', gold: 'Hearty Portions', role: 'Mercs eat here. What they eat is their Food Morale.', build: 'Lay the tables.', noun: 'dishes',
     steps: [s('Long Tables', 'Room for the whole company at once.'), s('Stone Hall', 'Flagstones and a real hearth.'), s('Feast Hall', 'Banners on the beams, songs every night.')],
     items: {
-      'Raw vegetables': 'Raw Vegetables', Fish: 'Fish Fry', Fruit: 'Fruit Bowls', Mushrooms: 'Fried Mushrooms', Meal: 'Cooked Meals',
-      Bread: 'Fresh Bread', Cheese: 'Cheese Board', Sweets: 'Honey Cakes', Feast: 'Feast Nights', Roast: 'Herb Roast',
+      Vegetables: 'Raw Vegetables', Soup: 'Soup Pot', Meal: 'Cooked Meals', Meat: 'Grilled Meat', Bread: 'Fresh Bread', Jerky: 'Jerky Strips',
+      'Preserved food': 'Pickle Jars', Sweets: 'Cheesecakes', Feast: 'Feast Nights', Roast: 'Herb Roast',
     },
   },
   Tavern: {
     icon: '🍺', gold: 'Deeper Kegs', role: 'Mercs drink here. What they drink is their Drink Morale.', build: 'Roll in a barrel.', noun: 'drinks',
     steps: [s('Taproom', 'A long bar and a lot of stools.'), s('Alehouse', 'Casks in the cellar, a fire in the grate.'), s('Grand Inn Bar', 'Polished brass and a bard on Fridays.')],
     items: {
-      Water: 'Well Water', Milk: 'Fresh Milk', Juice: 'Pressed Juice', Woodenware: 'Wooden Cups', Beer: 'House Ale', Wine: 'Red Wine', Tea: 'Hot Tea',
-      Liqueur: 'Sweet Liqueur', Glassware: 'Glass Goblets', 'Iced drinks': 'Iced Drinks',
+      Water: 'Well Water', Milk: 'Fresh Milk', Juice: 'Pressed Juice', Grog: 'Grog', Beer: 'House Ale', Wine: 'Red Wine', Mead: 'Honey Mead',
+      Liqueur: 'Sweet Liqueur', 'Mulled wine': 'Mulled Wine', 'Iced drinks': 'Iced Drinks',
     },
   },
   Bathhouse: {
     icon: '🛁', gold: 'Hotter Water', role: 'Mercs wash here. Their baths and kit are their Hygiene Morale.', build: 'Heat the first tub.', noun: 'comforts',
     steps: [s('Sauna', 'Hot stones and a cold plunge.'), s('Tiled Baths', 'Warm tiles, clean water.'), s('Marble Thermae', "A bath fit for a lord's guard.")],
     items: {
-      'Hot bath': 'Hot Bath', Soap: 'Soap Bars', 'Very hot bath': 'Coal Stove', 'Bath oil': 'Bath Oil', Towels: 'Wool Towels', 'Bath salts': 'Bath Salts',
-      'Wash basins': 'Wash Basins', 'Steam room': 'Ember Steam Room', 'Hair dye': 'Dye Parlour', Perfume: 'Perfume',
+      'Hot bath': 'Hot Bath', 'Very hot bath': 'Coal Stove', 'Bath oil': 'Bath Oil', 'Lye wash': 'Lye Wash', Soap: 'Soap Bars', Incense: 'Incense Steam',
+      Towels: 'Wool Towels', Perfume: 'Perfume', Lotions: 'Lotions', 'Steam room': 'Ember Steam Room',
     },
   },
   Laundry: {
     icon: '🧥', gold: 'Stronger Lye', role: 'Mercs get their kit mended here. What they wear is their Clothing Morale.', build: 'String a washing line.', noun: 'garments',
     steps: [s('Wash House', 'Tubs, paddles and a drying yard.'), s('Tailor Room', 'Needles, thread and a patient hand.'), s('Outfitters', 'Every merc dressed like a captain.')],
     items: {
-      Linen: 'Linen Shirts', 'Basic clothes': 'Work Clothes', Boots: 'Sturdy Boots', Leather: 'Leather Jerkins', 'Belts and clasps': 'Belts and Clasps',
-      Cloak: 'Travel Cloaks', Gloves: 'Wool-lined Gloves', 'Fine clothes': 'Fine Clothes', Jewelry: 'Rings and Brooches', 'Fine boots': 'Fine Boots',
+      Linen: 'Linen Shirts', 'Basic clothes': 'Work Clothes', Boots: 'Sturdy Boots', Hats: 'Hats', Buckles: 'Belts and Buckles',
+      Cloak: 'Travel Cloaks', Gloves: 'Wool-lined Gloves', 'Fine clothes': 'Fine Clothes', 'Fine boots': 'Fine Boots', Mail: 'Mail Shirts',
     },
   },
   Infirmary: {
     icon: '💊', gold: 'Clean Linens', role: 'Mercs are patched up here. Their care is their Medicine Morale.', build: 'A cot and a bucket.', noun: 'remedies',
     steps: [s('Sick Ward', 'Clean beds in a row.'), s('Surgery', 'A table, a saw, steady hands.'), s('Hospice', 'Quiet halls where wounds close.')],
     items: {
-      Herbs: 'Herb Poultice', Bandages: 'Clean Bandages', Salve: 'Healing Salve', Splints: 'Splints', Potions: 'Potions', Surgery: 'Field Surgery',
-      Spirits: 'Spirits', Medicines: 'Medicines', 'Spirit essence': 'Blessed Water', Prosthetics: 'Steel Limbs', 'Patient beds': 'Patient Beds',
+      Herbs: 'Herb Poultice', Bandages: 'Clean Bandages', Salve: 'Healing Salve', Splints: 'Splints', Potion: 'Potions', 'Wound wash': 'Wound Wash',
+      'Holy water': 'Holy Water', Medicines: 'Medicines', 'Spirit essence': 'Blessed Rites', Prosthetics: 'Prosthetics', 'Patient beds': 'Patient Beds',
     },
     specials: { 'Patient beds': 'opens the Patient beds: a bed heals one injury a week' }, // D-0799
   },
   'Common Room': {
     icon: '🎻', gold: 'Livelier Nights', role: 'Mercs unwind here. The fun on offer is their Entertainment Morale.', build: 'Benches, a fire, a fiddle.', noun: 'pastimes',
-    steps: [s('Gaming Hall', 'Dice, cards and loud arguments.'), s('Fight Club', 'A ring of rope and a lot of shouting.'), s('Playhouse', 'A stage, a curtain, a full house.')],
-    items: { 'Common Room': 'Fireside Songs', Den: 'The Den', Games: 'Dice and Cards', 'Brawling Cage': 'Brawling Cage', Reading: 'Reading Corner', Theatre: 'Theatre Nights', Magicians: 'Magic Shows', Painting: 'Painting', Drums: 'Drum Circle', 'Fortune Telling': 'Fortune Telling', 'Gem Lights': 'Gem Lights' },
-    specials: { Den: 'a back room for the rowdy ones', 'Brawling Cage': 'a ring for bare-knuckle bouts', Theatre: 'a stage for the company\'s players' },
+    steps: [s('Gaming Hall', 'Dice, cards and loud arguments.'), s('Music Hall', 'A fiddle, a drum and a lot of shouting.'), s('Playhouse', 'A stage, a curtain, a full house.')],
+    // D-1103 points 517, 532 (D-1136): every pastime draws a good; the rooms with no good (the Den, the Brawling Cage, the Theatre) are gone
+    items: { Smokeleaf: 'Smoke Breaks', Games: 'Dice and Cards', Art: 'Sketch Corner', Pipeweed: 'Pipe Nights', 'Sweet resin': 'Resin Pipes', Instruments: 'Music Nights', Figurines: 'Painted Figures', 'Opium den': 'Opium Den', 'Fine art': 'Gallery Wall', Magicians: 'Magic Shows' },
   },
   // ---------------------------------------------------------------- Captives
   Prison: {
@@ -120,9 +120,9 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🥣', gold: 'Fuller Troughs', role: 'Thralls eat here. What they eat is their Food Terror.', build: 'A trough and a ladle.', noun: 'rations',
     steps: [s('Slop Hall', 'Benches bolted to the floor.'), s('Ration Hall', 'A cook, a bell, a queue.'), s('Feeding Hall', 'Hot food, and they know who gives it.')],
     items: {
-      Turnips: 'Turnip Sacks', Water: 'Water Trough', Gruel: 'Gruel Pot', Fish: 'Salt Fish', Milk: 'Skimmed Milk', 'Wooden bowls': 'Wooden Bowls',
+      'Raw vegetables': 'Turnip Sacks', Water: 'Water Trough', Gruel: 'Gruel Pot', Grog: 'Rough Grog', Milk: 'Skimmed Milk', Fish: 'Salt Fish',
       Bread: 'Black Bread', 'Meat scraps': 'Meat Scraps', Cheese: 'Cheese Rinds', Beer: 'Small Beer',
-      'Roast reward': 'Roast Reward', Meal: 'Hot Meals', Glassware: 'Glass Cups', Wine: 'Watered Wine',
+      'Roast reward': 'Roast Reward', Meal: 'Hot Meals', Wine: 'Watered Wine', 'Preserved food': 'Pickled Rations',
     },
   },
   'Discipline Yard': {
@@ -137,8 +137,8 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🩹', gold: 'Tighter Watch', role: 'Thralls are kept clothed and patched up here, and captives are broken. Their care is their Wellbeing Terror.', build: 'A fence and a washtub.', noun: 'comforts',
     steps: [s('Work Pen', 'A yard with a gate and a roof.'), s('Labour Camp', 'Huts, a washhouse, a bell.'), s('Thrall Village', 'They almost forget the walls.')],
     items: {
-      Herbs: 'Herb Pouches', 'Linen rags': 'Linen Rags', 'Basic clothes': 'Rough Smocks', Soap: 'Lye Soap', Bandages: 'Bandages', Salve: 'Salve Pots',
-      'Wool blankets': 'Wool Blankets', Potions: 'Tonics', 'Chamber pots': 'Chamber Pots', Boots: 'Clogs', Medicines: 'Medicine Chest', 'Herbal tea': 'Herbal Tea', Cloak: 'Cloaks', Gloves: 'Work Gloves',
+      Herbs: 'Herb Pouches', Rags: 'Hide Rags', 'Basic clothes': 'Rough Smocks', Cots: 'Cots', Bandages: 'Bandages', Salve: 'Salve Pots',
+      Cushions: 'Straw Cushions', Potion: 'Tonics', 'Chamber pots': 'Chamber Pots', Soap: 'Soap', Medicines: 'Medicine Chest', 'Balm for the lash': 'Balm for the Lash', Cloak: 'Cloaks', Gloves: 'Work Gloves',
     },
   },
   'Training Pit': {
@@ -148,33 +148,33 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   },
   // ---------------------------------------------------------------- Production: Gatherers
   Farm: {
-    icon: '🌾', role: 'Farmers grow vegetables here, and later flax, grain and fruit.', build: 'Turn the first furrow.', noun: 'crops', gold: 'Richer Harvest', verb: 'grows',
+    icon: '🌾', role: 'Farmers grow vegetables here, and flax, grain, fruit, flowers and smokeleaf.', build: 'Turn the first furrow.', noun: 'crops', gold: 'Richer Harvest', verb: 'grows',
     steps: [s('Homestead', 'A barn, a cart and a fence.'), s('Orchard Farm', 'Rows of trees beside the fields.'), s('Great Estate', 'Fields as far as the eye can see.')],
     items: { Watering: 'Watering', Fertilizing: 'Manure Carts', 'Rich Soil': 'Rich Soil' },
   },
   Pasture: {
-    icon: '🐄', role: 'Herders raise milk here, and later meat, wool and beasts.', build: 'Fence a meadow.', noun: 'herds', gold: 'Fatter Herds', verb: 'raises',
+    icon: '🐄', role: 'Herders keep goats and hens here, and later meat, wool, honey and manure.', build: 'Fence a meadow.', noun: 'herds', gold: 'Fatter Herds', verb: 'raises',
     steps: [s('Paddock', 'A shelter for the herd.'), s('Ranch', 'Barns, a dairy, a smokehouse.'), s('Grand Ranch', 'Herds that darken the hills.')],
     items: { 'Animal Treats': 'Animal Treats', 'Salt Lick': 'Salt Lick', 'Blessed Herd': 'Blessed Herd' },
   },
   "Hunter's Lodge": {
-    icon: '🏹', role: 'Hunters gather herbs here, and later mushrooms, hides and fish.', build: 'A hut at the forest edge.', gold: 'Keener Eyes', verb: 'brings in',
+    icon: '🏹', role: 'Hunters gather herbs here, and hides, fish and mushrooms, and later catch beasts.', build: 'A hut at the forest edge.', gold: 'Keener Eyes', verb: 'brings in',
     steps: [s('Trapper Camp', 'Snares on every trail.'), s('Hunting Lodge', 'Antlers over the door.'), s("Ranger's Hall", 'The woods have no secrets left.')],
     items: { Snares: 'Snares', 'Cage Traps': 'Cage Traps', 'Hunting Hounds': 'Hunting Hounds' },
   },
   'Work Yard': {
-    icon: '🪓', role: 'Laborers cut wood here, and later draw water and dig sand and clay.', build: 'Clear a yard.', gold: 'Sharper Axes', verb: 'draws',
+    icon: '🪓', role: 'Laborers cut wood here, and draw water, dig sand and clay and fire bricks.', build: 'Clear a yard.', gold: 'Sharper Axes', verb: 'draws',
     steps: [s('Timber Sheds', 'Dry wood stacks faster.'), s('Lumber Camp', 'Saw pits and a log slide.'), s('Great Lumber Yard', "Cranes, carts and a foreman's bell.")],
     items: { 'yield:water': 'Dig a Well', 'yield:sand': 'Sand Pit', 'yield:clay': 'Clay Pit', 'Work Boots': 'Work Boots', 'Work Gloves': 'Work Gloves', 'Hobnailed Boots': 'Hobnailed Boots' },
   },
   Mine: {
-    icon: '⛏️', role: 'Miners dig coal here, and later stone, iron ore and gems.', build: 'Sink the first shaft.', gold: 'Deeper Shafts', verb: 'digs',
+    icon: '⛏️', role: 'Miners quarry stone here, and later ore, salt, coal and gems.', build: 'Sink the first shaft.', gold: 'Deeper Shafts', verb: 'digs',
     steps: [s('Quarry', 'Open cuts in the hillside.'), s('Deep Mine', 'Timbered tunnels and a winch.'), s('Mountain Hold', 'Halls carved into the stone.')],
     items: { Lamps: 'Miner Lamps', Blasting: 'Blasting Charges', 'Steel Tools': 'Steel Picks' }, // D-0993: Blasting (bombs) replaced Iron Tools
   },
   // ---------------------------------------------------------------- Production: Workshops
   Workshop: {
-    icon: '🪚', role: 'Carpenters make rope here, and later woodenware, planks and more.', build: 'A bench and a saw.', gold: 'Steady Hands', verb: 'makes',
+    icon: '🪚', role: 'Carpenters twist rope here, and later planks, furniture, pottery and bombs.', build: 'A bench and a saw.', gold: 'Steady Hands', verb: 'makes',
     steps: [s('Joinery', 'Planes, chisels and a glue pot.'), s('Craft Hall', 'Every trade under one roof.'), s('Guild Works', 'Masters and apprentices by the dozen.')],
     items: { Blueprints: 'Blueprints', 'Iron Tools': 'Iron Chisels', 'Steel Tools': 'Steel Chisels' },
   },
@@ -189,7 +189,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     card: 'Metal from Foundry', items: { "Smith's Gloves": "Smith's Gloves", 'Coal Hearth': 'Coal Hearth', 'Fire Forge': 'Fire Forge' },
   },
   'Alchemy Lab': {
-    icon: '⚗️', role: 'Alchemists press oil here, and later soap, spirits, dyes and ink.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',
+    icon: '⚗️', role: 'Alchemists press oil here, and later lye, soap, dyes, poison and perfume.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',
     steps: [s('Still Room', 'A copper still and a shelf of jars.'), s('Distillery', 'Copper coils and a steady flame.'), s('Arcane Lab', 'Smoke of every colour.')],
     items: { 'Coal Burner': 'Coal Burner', Glassware: 'Glass Retorts', Catalysts: 'Catalysts' },
   },
@@ -200,12 +200,12 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     items: { 'Wooden Mortars': 'Wooden Mortars', Tinctures: 'Tinctures', 'Blessed Remedies': 'Blessed Remedies' },
   },
   Kitchen: {
-    icon: '🍳', role: 'Cooks make gruel here, and later bread, cheese, meals and drink.', build: 'A pot over a fire.', gold: 'Bigger Pots', verb: 'cooks',
-    steps: [s('Bakehouse', 'An oven that never cools.'), s('Brewhouse', 'Vats of ale beside the ovens.'), s('Banquet Kitchen', 'Spits, ovens and a head cook.')],
+    icon: '🍳', role: 'Cooks make gruel here, and later soup, bread, cheese, meals and feasts.', build: 'A pot over a fire.', gold: 'Bigger Pots', verb: 'cooks',
+    steps: [s('Bakehouse', 'An oven that never cools.'), s('Smokehouse', 'Hams and fish hung over the coals.'), s('Banquet Kitchen', 'Spits, ovens and a head cook.')],
     items: { Firewood: 'Firewood', Crockery: 'Crockery', 'Ice Cellar': 'Ice Cellar' },
   },
   Shrine: {
-    icon: '⛩️', role: 'Priests carve charms here, and later steep spirit essence.', build: 'A stone altar.', gold: 'Longer Prayers', verb: 'makes', // D-1009: charms first, tier 3
+    icon: '⛩️', role: 'Priests carve charms here, and later candles, incense, holy water and spirit essence.', build: 'A stone altar.', gold: 'Longer Prayers', verb: 'makes', // D-1009: charms first, tier 3
     steps: [s('Chapel', 'Candles and a bell.'), s('Temple', 'Pillars and a choir.'), s('Sanctum', 'Light that falls from nowhere.')],
     items: { 'Votive Candles': 'Votive Candles', Libations: 'Libations', Incense: 'Incense' }, // D-1009
   },
@@ -215,11 +215,24 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     items: { Reagents: 'Reagents', Spellbooks: 'Spellbooks', 'Focus Crystals': 'Focus Crystals' }, // D-0993
     steps: [s('Workbench', 'Wires, jars and burnt fingers.'), s('Spark Hall', 'The air smells of storms.'), s('Storm Engine', 'It hums all night.')],
   },
+  // D-1103 points 553, 558-562 (D-1136): the three new workshops (names Claude's for the designer to review in play)
+  Brewery: {
+    icon: '🍻', role: 'Brewers press juice here, and later brew grog, mead, beer and wine and distil moonshine.', build: 'A press and a row of casks.', gold: 'Older Casks', verb: 'brews',
+    steps: [s('Brewhouse', 'Mash tuns and a hop loft.'), s('Distillery', 'A copper still that never cools.'), s('Cellar Vaults', 'Barrels to the ceiling, and a key nobody lends.')],
+  },
+  Scriptorium: {
+    icon: '🪶', role: 'Scribes make parchment here, and later ink and bound books.', build: 'A sloped desk and a pot of quills.', gold: 'Sharper Quills', verb: 'makes',
+    steps: [s('Copy Room', 'Three desks and good light.'), s('Bindery', 'Presses, thread and leather.'), s('Great Scriptorium', 'Every desk full from dawn.')],
+  },
+  Atelier: {
+    icon: '🎨', role: 'Artists make games here, and later instruments, art, figurines and fine art.', build: 'An easel by the window.', gold: 'Finer Brushes', verb: 'makes',
+    steps: [s('Studio', 'Canvas, clay and a north window.'), s('Workshop of Masters', 'Apprentices grind the colours.'), s('Grand Atelier', 'Patrons queue at the door.')],
+  },
   // ---------------------------------------------------------------- Prestige
   Library: {
-    icon: '📚', gold: 'Gilded Shelves', role: "Librarians keep the company's records. Your first Prestige, and it opens research.", build: 'Shelves, a desk, a lamp.',
-    steps: [s('Reading Room', 'Chairs, a fire, quiet.'), s('Scriptorium', 'Desks in rows; the scratch of pens.'), s('Grand Archive', 'Every deed of the company, shelved.')],
-    card: 'Opens research and Prestige', items: { Copying: 'Copy Desks', 'Arcane Archive': 'Arcane Archive', Annals: 'The Annals' },
+    icon: '📚', gold: 'Gilded Shelves', role: "Librarians keep the company's records. Your first Prestige building: any Prestige building opens research.", build: 'Shelves, a desk, a lamp.',
+    steps: [s('Reading Room', 'Chairs, a fire, quiet.'), s('Archive Hall', 'Desks in rows; the scratch of pens.'), s('Grand Archive', 'Every deed of the company, shelved.')],
+    card: 'Opens research and Prestige', items: { Copying: 'Copy Desks', 'Reading Room': 'Reading Room', 'Arcane Archive': 'Arcane Archive' },
   },
   Garden: {
     icon: '🌷', gold: 'Trimmed Hedges', role: 'Gardeners tend a garden visitors admire.', build: 'A bed of flowers.',
@@ -260,9 +273,9 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'War Room': {
     icon: '🗺️', gold: 'Better Maps', role: 'Plan quests here. Its work brings harder, richer quests.', build: 'A table and a map.',
     steps: [s('Map Room', 'Pins, string and tired scouts.'), s('Strategy Hall', 'A sand table of the whole region.'), s('High Command', 'Messengers come and go all day.')],
-    card: 'Richer quests', items: { 'Medium quests': 'Medium Quests', 'Reward targeting (pick gold, relic, captive or material)': 'Scout Reports', 'Hard quests': 'Hard Quests', 'Nightmare quests': 'Nightmare Quests', 'Super lean': 'Spymaster' },
+    card: 'Richer quests', items: { 'Medium quests': 'Medium Quests', 'Reward targeting': 'Scout Reports', 'Hard quests': 'Hard Quests', 'Nightmare quests': 'Nightmare Quests', 'Super lean': 'Spymaster' },
     // D-0804, D-0991 (the Quest Rework's ladder): the upgrades that add cards to the board; D-0940: the one that opens quests for three
-    specials: { 'Medium quests': "the board holds four quests, two easy and two medium (War Room tier 2)", 'Reward targeting (pick gold, relic, captive or material)': 'choose what quests pay', 'Hard quests': "adds the week's hard quest: one easy, two medium and one hard", 'Super lean': 'a ticked reward kind weighs 5x in the loot instead of 3x', 'Nightmare quests': 'adds a nightmare quest, the richest, that stays on the board up to 4 weeks (one try, a new one once a squad is sent), and a second hard quest in place of a medium: five quests in all' },
+    specials: { 'Medium quests': "the board holds four quests, two easy and two medium (War Room tier 2)", 'Reward targeting': 'choose what quests pay (gold, relic, captive or material)', 'Hard quests': "adds the week's hard quest: one easy, two medium and one hard", 'Super lean': 'a ticked reward kind weighs 5x in the loot instead of 3x', 'Nightmare quests': 'adds a nightmare quest, the richest, that stays on the board up to 4 weeks (one try, a new one once a squad is sent), and a second hard quest in place of a medium: five quests in all' },
   },
   Market: {
     icon: '🛒', gold: 'Louder Criers', role: 'Goods and Unknowns for sale; each step sells goods of a higher tier.', build: 'A stall and an awning.', // D-1122: no Trader, no toggles
@@ -289,7 +302,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   // one named upgrade a tier, bought for good
   Forge: {
     icon: '🔨', gold: 'Steadier Hands', role: 'One Forger turns a Material into a relic as the week ends, by the craft the relic Type needs.', build: 'A long bench, a hearth and good light.',
-    steps: [s('Workroom', 'Tools of every trade on the walls.'), s('Atelier', 'Apprentices hand over what is needed.'), s('Masterworks', 'Patrons come to watch the work.')],
+    steps: [s('Workroom', 'Tools of every trade on the walls.'), s("Masters' Hall", 'Apprentices hand over what is needed.'), s('Masterworks', 'Patrons come to watch the work.')],
     card: 'Relics from Materials · one Forger', items: { "Master's Bench": "Master's Bench", 'Pattern Library': 'Pattern Library', 'Master Forge': 'Master Forge' },
   },
   // D-0968: the Warehouse, no staff: its tiers raise the effectiveness that slows decay; the Combinator at tier 3, Guild Vaults at tier 4
