@@ -20,7 +20,7 @@ import { makeFoes } from '../fight';
 import { hazardOf, questDrops, roomName, weatherWord } from '../quest/board';
 import { seedRng } from '../rng';
 import {
-  ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, ABILITY_WORDS, CLASS_RULE, ELEMENT_STYLE, FOE_ABILITIES, isBattleSkill, isPassive, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, raceForAi, typeLabel,
+  ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, ABILITY_WORDS, RELIC_SUBTYPES, CLASS_RULE, ELEMENT_STYLE, FOE_ABILITIES, isBattleSkill, isPassive, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, raceForAi, typeLabel,
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
@@ -258,8 +258,8 @@ export function materialRequest(s: GameState, g: Material): void {
 /** D-0427: a forged relic (roster's forge): its name and flavor line; every pick is already made. */
 export function forgeRequest(s: GameState, x: Relic, material: string): void {
   put(s, {
-    id: `forge:${x.id}`, kind: 'forge', ref: x.id, week: s.week, material, type: x.type.toLowerCase(), qualities: x.qualities.map(qualityWords),
-    traits: x.traits.map(t => t.toLowerCase()), fallback: { name: x.name, line: x.text },
+    id: `forge:${x.id}`, kind: 'forge', ref: x.id, week: s.week, material, type: x.type.toLowerCase(), kinds: (RELIC_SUBTYPES[x.type] ?? []).map(k => k.toLowerCase()),
+    qualities: x.qualities.map(qualityWords), traits: x.traits.map(t => t.toLowerCase()), fallback: { kind: (x.subtype ?? '').toLowerCase(), name: x.name, line: x.text },
   });
 }
 
@@ -632,6 +632,9 @@ function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, 
   if (hiddenUnit(s, m.id) !== m) say(ev, `${m.name}'s ${b.skill}${req.uses ? ` (improvised, ${req.uses})` : ''}: ${b.name} (${FOE_ABILITIES[b.ability]?.name ?? b.ability}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''})${st ? `, ${st.name}${st.skin ? `: ${st.skin}` : ''}` : ''}${b.type ? `, ${typeLabel(b.type)}` : ''}.`);
 }
 
+/** relics.md section 10 (D-1136): the subtype the forge call picked, lowercased, if it is one of the Type's (else null: the hashed one stays). */
+const subtypeOf = (kinds: readonly string[] | undefined, v: unknown): string | null => (typeof v === 'string' && (kinds ?? []).includes(v.trim().toLowerCase()) ? v.trim().toLowerCase() : null);
+
 /**
  * D-0427: a Material's or forged relic's name and line land whenever they come. A Material's picks (mercs.md, ui-ai.md: they
  * land before it is forged) land while it is held: forging or selling it removes it, so a late reply finds nothing to change.
@@ -643,6 +646,8 @@ function applyFind(s: GameState, req: Req<'material'> | Req<'forge'>, ok: Record
   if (ahead) { // D-0720, D-0802: the relic the Forge is making this week (the copy's, asked at the End week click): its text waits for it
     if (typeof ok.name === 'string') ahead.name = ok.name;
     if (typeof ok.line === 'string') ahead.text = ok.line;
+    const k = req.kind === 'forge' ? subtypeOf(req.kinds, ok.kind) : null;
+    if (k) ahead.subtype = Object.values(RELIC_SUBTYPES).flat().find(x => x.toLowerCase() === k) ?? ahead.subtype;
     return;
   }
   if (!g) return;
@@ -656,6 +661,7 @@ function applyFind(s: GameState, req: Req<'material'> | Req<'forge'>, ok: Record
   }
   if (typeof ok.name === 'string') g.name = ok.name;
   if (typeof ok.line === 'string') g.text = ok.line;
+  if (req.kind === 'forge') { const k = subtypeOf(req.kinds, ok.kind), r = g as Relic; if (k) r.subtype = RELIC_SUBTYPES[r.type]?.find(x => x.toLowerCase() === k) ?? r.subtype; } // relics.md section 10: the AI's pick
   say(ev, `${req.kind === 'forge' ? 'Forged' : 'The Material is'} ${g.name}: ${g.text}`);
 }
 

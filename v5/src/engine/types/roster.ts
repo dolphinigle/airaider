@@ -178,6 +178,8 @@ export interface Relic {
   id: string;
   name: string;
   type: RelicType;
+  /** relics.md section 10 (D-1103 point 604, D-1136): its subtype, flavour only (RELIC_SUBTYPES[type]): the AI writing it picks one, else hashed. */
+  subtype?: string;
   star: Star;              // the Material's rarity: its base price and the Prestige it gives placed
   value: number;           // its intrinsic value (the Material's after the picks' cut, D-1096 point 52): its price and its Value quality
   craftsmanship: Star;     // the Forger's skill by the star cap (relics.md section 2); re-forging raises it, never lowers it
@@ -215,7 +217,7 @@ export interface RosterState {
   forgeGift?: boolean;      // D-0797, D-0802: the Forge's first Material and notice came (once a game)
   // D-0720, D-0802: the relic the foresee copy forged at the End week click (its id) with its name and line as they stand: its AI call
   // is asked then, so the real week's relic takes the written text; a late answer writes text only
-  forgeAhead?: { relic: string; name: string; text: string } | null;
+  forgeAhead?: { relic: string; name: string; text: string; subtype?: string } | null;
   fallen: GoneCard[];      // D-1121: every unit that went (merc, thrall, captive from the pens) keeps a card; D-0426: 'hunger', a merc who left over Food, D-0449: 'thirst', over Drink (not deaths)
 }
 

@@ -8,7 +8,7 @@ import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp
 import { P } from '../params';
 import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialUnits, placeTier, prestigeCovers } from '../base/rules';
-import { goodValue, inputUnits, isPrestigeBuilding } from '../base/tree';
+import { goodValue, inputUnits, isPrestigeBuilding, needItems } from '../base/tree';
 import { buildingTicketOdds, ticketIr, overLost, innLookFor, looksLines, marketTable, marketTicketText, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
@@ -774,3 +774,24 @@ export function skillXpText(v: SkillXpView): string {
 }
 /** D-1020: the rule in one line, for the quest-finished screen. */
 export const QUEST_XP_RULE = 'A quest trains only what it used: each fight, the skill each fighter attacks with; each check, its skill for the one who took it.';
+
+// ------------------------------------------------------------ Quarters: a merc's own goods (D-1103 points 538-540, 594-595; D-1136)
+
+/** One of a merc's own Quarters goods: its tier, whether the Dormitory serves that tier's goods now (its fixed item bought and lit),
+ *  whether the stock holds it (an extra is drawn only then) and whether the merc has it ticked. Both UIs' merc cards read it. */
+export interface QuartersPick { tier: number; good: string; icon: string; open: boolean; held: boolean; on: boolean }
+export function quartersPicks(s: GameState, m: Merc): QuartersPick[] {
+  if (m.thrall || m.captive) return [];
+  const d = s.base.buildings.Dormitory, act = d ? activeNodes(s, d) : {};
+  const node = (t: number): string | null => needItems('Quarters').find(i => i.tier === t && i.node)?.node ?? null;
+  return [2, 3, 4].flatMap(t => (m.quarters?.[t] ?? []).map(good => ({
+    tier: t, good, icon: goodGlyph(good), open: !!node(t) && (act[node(t)!] ?? 0) > 0, held: (s.stock[good] ?? 0) > 1e-9, on: hasAccess(s, m.id, good),
+  })));
+}
+/** The picks in words, both UIs: "T2 rugs, candles · T3 velvet (in stock), cage · T4 ...", with what serves them. */
+export function quartersText(s: GameState, m: Merc): string {
+  const ps = quartersPicks(s, m);
+  if (!ps.length) return '';
+  const tier = (t: number): string => `T${t} ${ps.filter(p => p.tier === t).map(p => `${p.good}${!p.on ? ' (off)' : p.open && p.held ? ' (served)' : p.held ? ' (in stock)' : ''}`).join(', ')}`;
+  return `${[2, 3, 4].map(tier).join(' · ')} (extras beside the Dormitory's own goods: each served once the Dormitory has its tier's goods, while the stock holds it)`;
+}

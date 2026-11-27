@@ -159,6 +159,10 @@
 
 /* relics */
 .mc-relics { display: flex; flex-wrap: wrap; gap: var(--s4); align-items: center; }
+.mc-quarters { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s4); align-items: center; font-size: 0.85em; } /* D-1136: Quarters picks */
+.mc-qt { display: inline-flex; flex-wrap: wrap; gap: var(--s2); align-items: center; }
+.mc-q { opacity: 0.8; }
+.mc-q.on { opacity: 1; font-weight: 600; }
 .mc-rel { display: inline-flex; align-items: center; gap: var(--s2); }
 .mc-lesson { font-size: var(--i-lg); font-family: "Game Emoji", var(--body); }
 

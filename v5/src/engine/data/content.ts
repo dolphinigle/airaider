@@ -239,8 +239,8 @@ export const MAGIC_OTHER_STYLES = ['Elemental', 'Blood', 'Unorthodox'] as const;
 
 // ------------------------------------------------------------ relics (mercs.md Relics, D-0299)
 
-/** D-0427: eight Types, no subtypes (Type is widened instead); Provision is the new wider Type (a Meal, a brew, a remedy). */
-export const RELIC_TYPES = ['Furniture', 'Decor', 'Tool', 'Literature', 'Baubles', 'Restraint', 'Equipment', 'Provision'] as const;
+/** D-1103 points 601-605 (relics.md section 10; D-1136): nine Types, one per refinement building, each read by its workshop's skill (was D-0427's eight). */
+export const RELIC_TYPES = ['Furniture', 'Wearable', 'Metalwork', 'Curio', 'Medicine', 'Food', 'Drink', 'Literature', 'Artwork'] as const;
 export type RelicType = (typeof RELIC_TYPES)[number];
 export const STYLES = ['Elven', 'Tribal', 'Arabesque', 'Ancient', 'Martial', 'Rustic', 'Medieval', 'Japanese', 'Tropical', 'Classical', 'Gothic'] as const;
 export const ELEMENTS = ['Fire', 'Frost', 'Lightning', 'Spirit', 'Dark', 'Physical'] as const; // D-0635: the damage types' player names (were Ice, Thunder, Holy; same slots)
@@ -252,14 +252,37 @@ export type QualityGroup = 'Skill' | 'Element' | 'Style' | 'Attribute';
 export const FOUND_GROUPS = ['Element', 'Style', 'Attribute'] as const;
 /** Each quality group's values (D-0299, D-0427). */
 export const QUALITY_VALUES: Record<QualityGroup, readonly string[]> = { Skill: RELIC_SKILLS, Element: ELEMENTS, Style: STYLES, Attribute: ATTRS };
-/**
- * forge.md rule 2 (Claude's lean, D-0427): the skills each Type reads; the forge takes the roster's best of them. The ledger's
- * skill is Doctor (forge.md writes Doctoring).
- */
+/** relics.md section 10 (D-1103 points 602-603): the one skill each Type reads (its workshop's), its Craftsmanship's. */
 export const TYPE_SKILLS: Record<RelicType, readonly WorkSkill[]> = {
-  Equipment: ['Smithing', 'Tailoring'], Tool: ['Smithing'], Restraint: ['Smithing'], Decor: ['Artistry', 'Tailoring'], Furniture: ['Crafting'],
-  Baubles: ['Crafting', 'Artistry'], Literature: ['Lore'], Provision: ['Cooking', 'Alchemy', 'Doctor'],
+  Furniture: ['Crafting'], Wearable: ['Tailoring'], Metalwork: ['Smithing'], Curio: ['Alchemy'], Medicine: ['Doctor'], Food: ['Cooking'], Drink: ['Roguery'],
+  Literature: ['Lore'], Artwork: ['Artistry'],
 };
+/** relics.md section 10 (D-1103 points 604-605, the designer's subtypes): flavour only, as a merc's combat style; the AI writing a relic picks one,
+ *  with the AI off the engine deals one (hashed). No rule reads a subtype: the slot, the Craftsmanship and a request read the Type. */
+export const RELIC_SUBTYPES: Record<RelicType, readonly string[]> = {
+  Furniture: ['Chair', 'Bed', 'Storage', 'Table', 'Throne', 'Lighting'],
+  Wearable: ['Cloak', 'Coat', 'Robe', 'Hat', 'Boots', 'Gloves', 'Clothes'],
+  Metalwork: ['Weapon', 'Armour', 'Shield', 'Tool', 'Restraints', 'Jewelry'],
+  Curio: ['Elixir', 'Apparatus', 'Reagents'],
+  Medicine: ["Healer's Tools", 'Tonic', 'Salve', 'Medicinal Textbook'],
+  Food: ['Spices', 'Recipes', 'Cookware', 'Tableware', 'Delicacies'],
+  Drink: ['Drinkware', 'Vintages', 'Brewing Gear'],
+  Literature: ['Tome', 'Scroll', 'Map', 'Book', 'Journal', 'Letters'],
+  Artwork: ['Painting', 'Statue', 'Tapestry', 'Valuables', 'Instruments'],
+};
+/** relics.md section 10 (Claude's slot table, point 603): the one Type each building's relic slot asks. A workshop asks its own Type, so its
+ *  best worker can re-forge the relic it holds. A building not listed has no relic slot (the Market: no Effectiveness, D-1122). */
+export const SLOT_TYPE: Record<string, RelicType> = Object.fromEntries(([
+  ['Furniture', ['Workshop', 'Guild Hall', 'Dormitory', 'Warehouse']],
+  ['Wearable', ['Tailor', "Hunter's Lodge", 'Work Yard', 'Laundry', 'Captive Market']],
+  ['Metalwork', ['Smithy', 'Mine', 'Colosseum', 'Armory', 'Prison', 'Discipline Yard', 'Training Pit', 'Forge']],
+  ['Curio', ['Alchemy Lab', 'Laboratory', 'Zoo', 'Torture Chamber', 'Arsenal']],
+  ['Medicine', ['Apothecary', 'Bathhouse', 'Infirmary', 'Captive Yard']],
+  ['Food', ['Kitchen', 'Farm', 'Pasture', 'Mess Hall', 'Thrall Mess']],
+  ['Drink', ['Brewery', 'Salon', 'Tavern', 'Inn', "Broker's Hall"]],
+  ['Literature', ['Scriptorium', 'Library', 'War Room', 'Training Ground', 'Contracts Office']],
+  ['Artwork', ['Atelier', 'Shrine', 'Museum', 'Garden', 'Common Room', 'Embassy']],
+] as [RelicType, string[]][]).flatMap(([t, bs]) => bs.map(b => [b, t])));
 /** forge.md rule 6 (D-0427, Claude's examples): the unaimed relic traits, binary and mild; weights and effects are P.forge.traits. */
 export const RELIC_TRAITS = ['Sturdy', 'Gleaming', 'Blessed', 'Heirloom', 'Warding', 'Storied'] as const;
 export type RelicTrait = (typeof RELIC_TRAITS)[number];

@@ -7,7 +7,7 @@ import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, St
 import { clone, cmdKey, err } from './util';
 import { applyWeekCommand, settle, weekChoices } from './week';
 import { applyBaseCommand, baseChoices, hasEff, houseUnit, isHousing, newBase, recountPrestige, syncOver, syncWorn } from './base';
-import { applyRosterCommand, dealAsk, newRoster, rosterChoices, starters } from './roster';
+import { applyRosterCommand, slotTypeOf, newRoster, rosterChoices, starters } from './roster';
 import { applyQuestCommand, makeBoard, newQuestState, questChoices } from './quest';
 import { BROKER, OFFICE, applyContractsCommand, brokerChoices, contractsChoices, dealBoard, dealBroker, newContracts } from './contracts';
 import { applyAiText, pruneAi, recruitRequest } from './text';
@@ -86,7 +86,7 @@ export { buildingWp, weekTiles, figText, raisesOf, raisesText, autoPaint, keysCh
 export { innResult, XP_WHY, QUEST_XP_RULE, skillXpGroups, skillXpText, skillXpView } from './week/views';
 export type { SkillXpGroup, SkillXpView } from './week/views';
 export { homecoming, homeCardText, recapText, type HomeBadge, type HomeBadgeKind, type HomeCard } from './week/homecoming'; // D-1117
-export { assignAdd, assignEffect, buildingKey, tileView, workNote, workText, costView, levelGate, levelNote, levelGain, levelSummary, moraleBreakdown, moraleParts, moraleSources, needScore, pitXp, prestigeBar, ladderView, LADDER_AHEAD, MANPOWER_AHEAD, previewMorale, unmetMercs, workDoes, goodsBreakdown, goodsCardText, flowFig } from './week/views';
+export { assignAdd, assignEffect, buildingKey, tileView, workNote, workText, costView, levelGate, levelNote, levelGain, levelSummary, moraleBreakdown, moraleParts, moraleSources, needScore, pitXp, prestigeBar, ladderView, LADDER_AHEAD, MANPOWER_AHEAD, previewMorale, unmetMercs, workDoes, goodsBreakdown, goodsCardText, flowFig, quartersPicks, quartersText } from './week/views';
 export type { AssignEffect, TileCell, TileGood, TilePick, TileView, BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, LevelUpPreview, MoraleBreakdown, MoraleBreakdownRow, MoraleParts, MoraleRow, MoraleSources, NeedScore, PrestigeBar, PrestigeRung, LadderRow, LadderView, GoodsBreakdown, GoodsCard } from './week/views';
 // research-screen.md (week/research.ts): the Research screen's view models (building trees, the map, Ready now, the needs bar, buy previews, upkeep)
 export {
@@ -152,8 +152,8 @@ export function newGame(opts: NewGameOpts): GameState {
   };
   s.roster.mercs = starters(s);
   for (const m of s.roster.mercs) houseUnit(s, m.id, false);
-  // D-0427, D-0431: the starting buildings' relic slots ask a Type dealt from s.rng (newBase has no rng; a built one is dealt as it is built)
-  for (const b of Object.values(s.base.buildings)) if (hasEff(b.name)) b.relicAsk = dealAsk(s.rng, 'building');
+  // relics.md section 10 (D-1136): a building's slot asks its table Type (SLOT_TYPE; was dealt from s.rng, D-0431)
+  for (const b of Object.values(s.base.buildings)) b.relicAsk = slotTypeOf(b.name);
   for (const m of s.roster.mercs) recruitRequest(s, m, true); // ui-ai.md Open details: starters get the reveal call (their skills fixed)
   recountPrestige(s, []); // D-0292: the starting base's small sources (prestige.md Open details)
   s.quest.board = makeBoard(s);

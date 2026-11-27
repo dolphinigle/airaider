@@ -6,7 +6,7 @@ import { originText } from '../../engine/index';
 import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, controlView, defianceOf, joinBlock, manpowerWarn, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
-  roomEffectText, fighterView, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
+  quartersText, roomEffectText, fighterView, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
   healFeeText, injuryFee, injuryLabel, injuryTenths, worstInjury, forgeStep, ticketFrom, relicSlotState, starRarity,
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
@@ -117,6 +117,7 @@ function slotLines(s: GameState, m: Merc): string[] {
   const rr = room && relicIn(s, room);
   out.push(`  ${where} relic slot (${room ? `${where.toLowerCase()} ${i + 1}` : `no ${where.toLowerCase()}`}${room && !slotOpen(s, room) ? `, not open yet: ${relicSlotState(s, m.thrall ? 'cell' : 'room').state}` : ''}; raises ${m.thrall ? 'Terror' : 'Morale'}, and its Skill and Attribute qualities work on ${m.name}): takes ${m.roomAsk.join(' or ') || 'nothing'}; wants ${m.wants.map(w => `${w.group} ${w.value}`).join(', ') || '-'}: ${rr ? `${rr.name} ${starText(rr.star)} ${rr.type}, score ${r1(slotScore(rr, slotWants(s, room!)))} (${roomEffectText(rr, m)})` : 'empty'}`);
   if (room && slotOpen(s, room) && !rr && unfitText(s, room)) out.push(`    ${unfitText(s, room)}`);
+  if (quartersText(s, m)) out.push(`  Quarters, its own room goods: ${quartersText(s, m)}`); // D-1136 (D-1103 points 538-540)
   return out;
 }
 

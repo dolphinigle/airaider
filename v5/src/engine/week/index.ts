@@ -258,12 +258,12 @@ function prepareWeek(s: GameState, c: GameState, away: string[]): void {
     // D-0720, D-0802: the copy's Forge made this week's relic: its AI call is asked now, so the real week's relic is written by the report
     const f = c.report?.forged, r = f && c.roster.relics.find(x => x.id === f.relic);
     if (r) {
-      s.roster.forgeAhead = { relic: r.id, name: r.name, text: r.text };
+      s.roster.forgeAhead = { relic: r.id, name: r.name, text: r.text, ...(r.subtype ? { subtype: r.subtype } : {}) };
       s.ai.requests.push(...c.ai.requests.filter(q => q.id === `forge:${r.id}` && !s.ai.requests.some(x => x.id === q.id)));
     }
     const cb = c.report?.combined, cr = cb && c.roster.relics.find(x => x.id === cb.relic); // D-0968: the combinator's relic, named the same way
     if (cr) {
-      (s.inv ??= { stacks: [], uses: 0, got: [] }).combineAhead = { relic: cr.id, name: cr.name, text: cr.text };
+      (s.inv ??= { stacks: [], uses: 0, got: [] }).combineAhead = { relic: cr.id, name: cr.name, text: cr.text, ...(cr.subtype ? { subtype: cr.subtype } : {}) };
       s.ai.requests.push(...c.ai.requests.filter(q => q.id === `forge:${cr.id}` && !s.ai.requests.some(x => x.id === q.id)));
     }
   }

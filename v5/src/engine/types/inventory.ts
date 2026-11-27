@@ -23,7 +23,7 @@ export interface InventoryState {
   used?: number;           // consumables used, the bench's count
   combine?: string[];      // D-0968: the relics on the Warehouse combinator's two places (ids; loose relics only)
   // D-0720, D-0968: the relic the foresee copy combined at the End week click, with its name and line as they stand (as the Forge's forgeAhead)
-  combineAhead?: { relic: string; name: string; text: string } | null;
+  combineAhead?: { relic: string; name: string; text: string; subtype?: string } | null;
 }
 
 /** The use command's target: a unit (and a skill or an injury place), or an Unknown. */

@@ -16,7 +16,7 @@ import {
   ABILITY_MODS, ALL_SKILLS, BATTLE_ITEMS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, ELEMENTS, FIGHT_STYLES, GENDERS, styleFits, GOODS, JOBS, LEDGER,
   ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, PASSIVE_MODS, PERSONALITY_PAIRS, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
   ATTR_NAME, CLASS_ABILITIES, FOE_ABILITIES, SKILL_ATTR, WORK_SKILLS, isBattleSkill, isWorkSkill, raceLabel, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
-  type WorkSkill, quartersPool,
+  type WorkSkill, quartersPool, SLOT_TYPE,
 } from '../data';
 import type {
   AbilityMod, BattleSkillState, Choice, GameEvent, GameState, GoneCard, Lean, Merc, Relic, RosterCommand, RosterState, SkillXpWhy, Strength, Ticket, TicketKind, Trait, Want, Ware, WorkLine, WornEffect,
@@ -508,6 +508,9 @@ function randomWant(r: RngState, held: readonly Want[] = []): Want | null {
  * D-0427 (forge.md rule 10), D-0431, D-0589: deal the one Type a relic slot asks for, from `r` (s.rng when the slot is made: a
  * building when built, a unit's room or cell slot when the unit is made): one Type of the kind's list (a list of one entry).
  */
+/** relics.md section 10 (D-1136): the one Type a building's relic slot asks (SLOT_TYPE); [] with no building slot: housing without
+ *  Effectiveness (the Prison: its slots are its cells') and the Market. */
+export const slotTypeOf = (name: string): RelicType[] => (SLOT_TYPE[name] && name !== 'Prison' ? [SLOT_TYPE[name]!] : []);
 export function dealAsk(r: RngState, kind: keyof typeof P.slots.askTypes): RelicType[] {
   return [pick(r, P.slots.askTypes[kind] as readonly RelicType[])];
 }

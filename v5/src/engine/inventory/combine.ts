@@ -13,7 +13,7 @@ import type { RelicTrait } from '../data';
 import { err, hash, idNum, newId, tally } from '../util';
 import { activeNodes } from '../base/rules';
 import { marketPrice, valueText } from '../roster';
-import { forgeRequest, relicName, starText } from '../text';
+import { forgeRequest, relicName, relicSubtype, starText } from '../text';
 
 /** D-0968: the combinator's node in the Warehouse's tree (its ledger card's tier-3 special). */
 export const COMBINE_NODE = 'special:Combinator';
@@ -79,7 +79,7 @@ export function combineWeek(s: GameState, ev: GameEvent[]): string[] {
   const tpool = [...new Set<RelicTrait>([...(a.traits ?? []), ...(b.traits ?? [])])], traits = shuffle(r, tpool).slice(0, Math.min(tpool.length, int(r, tlo, thi)));
   const id = newId(s, 'r'), lead = qualities.find(q => q.group === 'Style')?.value ?? qualities.find(q => q.group === 'Element')?.value ?? null;
   const relic: Relic = {
-    id, name: relicName(s, id, type, lead), type, star: Math.floor((a.star + b.star)) / 2, value, craftsmanship, qualities, traits, slot: null,
+    id, name: relicName(s, id, type, lead), type, subtype: relicSubtype(s, id, type), star: Math.floor((a.star + b.star)) / 2, value, craftsmanship, qualities, traits, slot: null,
     text: `Combined from ${a.name} and ${b.name}.`, forged: { week: s.week },
   };
   const ahead = v.combineAhead;
@@ -89,7 +89,7 @@ export function combineWeek(s: GameState, ev: GameEvent[]): string[] {
   const asked = !!ahead && s.ai.requests.some(q => q.id === `forge:${ahead.relic}`);
   forgeRequest(s, relic, `${a.name} and ${b.name}, combined`);
   if (ahead?.relic === relic.id) { // D-0720: the copy's relic, named at the End week click; an answer already in stays in
-    relic.name = ahead.name; relic.text = ahead.text;
+    relic.name = ahead.name; relic.text = ahead.text; if (ahead.subtype) relic.subtype = ahead.subtype;
     if (!asked) s.ai.requests = s.ai.requests.filter(q => q.id !== `forge:${relic.id}`);
   }
   s.gold -= cost;

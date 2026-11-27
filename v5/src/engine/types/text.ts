@@ -91,7 +91,8 @@ export interface MaterialReq extends ReqBase {
 }
 
 /** A forged relic (D-0427): its name and a flavor line. The engine made every pick; the model only words it. */
-export interface ForgeReq extends ReqBase { kind: 'forge'; material: string; type: string; qualities: string[]; traits: string[] }
+/** relics.md section 10 (D-1136): `kinds` its Type's subtypes, the model picks one as `kind` (the fallback's `kind` the hashed one). */
+export interface ForgeReq extends ReqBase { kind: 'forge'; material: string; type: string; kinds: string[]; qualities: string[]; traits: string[] }
 
 /** A building theme (D-0303, D-0308): the Job's title and flavor, 0–2 wanted traits, the relic slot's Style. */
 export interface ThemeReq extends ReqBase {

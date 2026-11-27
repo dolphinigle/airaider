@@ -5,7 +5,7 @@
 import type { GameState, Lean, Quest, Ticket } from '../types';
 import { hash, hashPick } from '../util';
 import { defaultFoeName } from '../fight/foes';
-import { raceWord, typeSingular } from '../data';
+import { RELIC_SUBTYPES, raceWord, typeSingular, type RelicType } from '../data';
 import { BOSS_WORDS } from './atoms';
 
 export {
@@ -108,7 +108,11 @@ const BODY_FLAVOR: Record<string, string> = {
   Strong: 'lifts the bench to sweep under it', Weak: 'thin wrists', Tough: 'shrugs off the cold', Frail: 'a cough in the cold', Nimble: 'never spills a drop', Clumsy: 'already knocked over a stool',
   Clever: 'answers before the question ends', Dim: 'a slow, friendly stare', Tall: 'ducks under every beam', Short: 'feet that do not reach the floor', Fat: 'a third bowl of stew', Skinny: 'all elbows',
 };
-const TYPE_FLAVOR: Record<string, string> = { Furniture: 'cut for a joiner', Decor: 'made to catch the light', Tool: 'heavy, made for working', Literature: 'pages waiting for ink', Baubles: 'small enough to pocket', Restraint: 'cold links and buckles', Equipment: 'cut to be worn', Provision: 'packed in salt and wax' };
+// D-1136: the nine Types (relics.md section 10)
+const TYPE_FLAVOR: Record<string, string> = {
+  Furniture: 'cut for a joiner', Wearable: 'cut to be worn', Metalwork: 'heavy, cold and forged', Curio: 'strange glass and stoppered things', Medicine: 'smells of a sickroom',
+  Food: 'packed in salt and wax', Drink: 'sloshes when shaken', Literature: 'pages waiting for ink', Artwork: 'made to catch the light',
+};
 const ELEMENT_FLAVOR: Record<string, string> = { Fire: 'warm to the touch', Frost: 'cold as a winter well', Lightning: 'it crackles faintly', Spirit: 'it hums like a bell', Dark: 'it drinks the lamplight', Physical: 'dense and unyielding' };
 const ATTR_FLAVOR: Record<string, string> = { STR: 'a weight that steadies the arm', DEX: 'light and quick in the hand', INT: 'patterns that pull at the mind', CHA: 'it catches every glance', CON: 'hard as old roots' };
 /** Every lean's template flavor by the lean's name (a test checks no line names another trait, skill, race, gender or quality). */
@@ -145,15 +149,11 @@ export function backstoryLine(s: GameState, id: string, background: string, race
 }
 
 const RELIC_ADJ = ['Old', 'Worn', 'Fine', 'Carved', 'Gilded', 'Plain', 'Painted', 'Heavy'];
-/** D-0427 (E-0103 mock): a few plain nouns per Type for a forged relic's fallback name. */
-const RELIC_NOUN: Record<string, string[]> = {
-  Furniture: ['Chair', 'Table', 'Bed', 'Lamp'], Decor: ['Tapestry', 'Statue', 'Vase'], Tool: ['Pick', 'Hammer', 'Awl', 'Scythe'],
-  Literature: ['Codex', 'Scroll', 'Map'], Baubles: ['Charm', 'Brooch', 'Curio'], Restraint: ['Chains', 'Cage', 'Collar'],
-  Equipment: ['Cuirass', 'Blade', 'Cloak', 'Shield'], Provision: ['Feast', 'Elixir', 'Salve', 'Stew'],
-};
-/** A forged relic's fallback name (D-0427): its Style (else Element, else a plain adjective) and a noun of its Type. */
-export function relicName(s: GameState, id: string, type: string, lead: string | null): string {
-  return `${lead ?? hashPick(`${s.seed}:${id}:a`, RELIC_ADJ)} ${hashPick(`${s.seed}:${id}:n`, RELIC_NOUN[type] ?? [type])}`;
+/** relics.md section 10 (D-1136): a relic's subtype with the AI off, hashed from its id: one of its Type's subtypes (RELIC_SUBTYPES). */
+export const relicSubtype = (s: GameState, id: string, type: string): string => hashPick(`${s.seed}:${id}:n`, RELIC_SUBTYPES[type as RelicType] ?? [type]);
+/** A forged relic's fallback name (D-0427): its Style (else Element, else a plain adjective) and its subtype (D-1136: the subtypes are the nouns, RELIC_NOUN). */
+export function relicName(s: GameState, id: string, type: string, lead: string | null, subtype = relicSubtype(s, id, type)): string {
+  return `${lead ?? hashPick(`${s.seed}:${id}:a`, RELIC_ADJ)} ${subtype}`;
 }
 
 const MATERIAL_NOUN = ['ironbark slab', 'bone lot', 'silk bolt', 'clay crate', 'glass shards', 'salvage hoard', 'reed bundle', 'ore chunk'];

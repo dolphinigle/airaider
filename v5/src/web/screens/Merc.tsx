@@ -12,7 +12,7 @@ import { ATTRS, ATTR_NAME, JOBS, PASSIVE_MODS, typeLabel, raceLabel, traitGlyph,
 import { originText } from '../../engine/index';
 import {
   controlView, defianceOf,
-  P, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, marketSale, captiveWants, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
+  P, awayIds, jobOf, TYPE_GLYPH, quartersPicks, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, marketSale, captiveWants, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
   tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, healFee, healFeeText, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, relicSlotState, type StarUpRow,
   captiveWardNote, lockText,
@@ -318,9 +318,15 @@ function RoomSocket({ s, cs, send, m }: Cs & { m: Merc }) {
 }
 
 function Relics({ s, cs, send, m }: Cs & { m: Merc }) {
+  const qs = quartersPicks(s, m); // D-1136 (D-1103 points 538-540): its own Quarters goods, two a tier, optional extras
   return (
     <div className="mc-relics">
       <span className="mc-rel" {...tip([m.thrall ? 'Cell relic' : 'Room relic', `raises ${m.thrall ? 'Terror' : 'Morale'}`, `its Skill and Attribute qualities work on ${m.name}`])}><span className="mc-gl" aria-hidden="true">{m.thrall ? '⛓️' : '🛏️'}</span><RoomSocket s={s} cs={cs} send={send} m={m} /></span>
+      {qs.length > 0 && (
+        <span className="mc-quarters" data-testid="quarters-picks" {...tip(['Quarters: its own room goods', 'extras beside the Dormitory\'s own goods', 'each served once the Dormitory has its tier\'s goods, while the stock holds it'])}>
+          {[2, 3, 4].map(t => <span key={t} className="mc-qt">T{t} {qs.filter(q => q.tier === t).map(q => <span key={q.good} className={`mc-q${q.open && q.held && q.on ? ' on' : ''}`} {...tip([q.good, !q.on ? 'switched off for this merc' : q.open ? (q.held ? 'served this week' : 'not in stock') : `opens with the Dormitory's tier ${t} goods`])}>{q.icon} {q.good}</span>)}</span>)}
+        </span>
+      )}
     </div>
   );
 }

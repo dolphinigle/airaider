@@ -13,7 +13,7 @@ import { FOUND_GROUPS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TRAITS, RELIC_TYPES, 
 import type { Choice, ForgeDraft, GameEvent, GameState, Lean, LeanResult, Material, Merc, Quality, Relic, Ticket, TicketKind, WorkLine } from '../types';
 import { allUnits, err, hash, idNum, newId, round1, tally } from '../util';
 import { seedRng } from '../rng';
-import { forgeRequest, materialLead, materialName, relicName, starText, ticketLine } from '../text';
+import { forgeRequest, materialLead, materialName, relicName, relicSubtype, starText, ticketLine } from '../text';
 import { baseLevel } from './index';
 import { STAR_NUM, ticketFlavor, dealMaterialLeans, leanChance, leanResultsText, rollCurve, rollLeans } from './tickets';
 import { FORGE, isForgeUpgrade, activeNodes, activeSlots, buildCost, costText, fitLines, openSlots, relicIn, relicNodeReady, relicSlotsOpen, slotAsk, slotName, treeOf } from '../base';
@@ -318,7 +318,8 @@ function strike(s: GameState, g: Material, type: RelicType, craft: number, picks
     qualities.push({ group, value: pick(r, pool.length ? pool : QUALITY_VALUES[group]), star: rollCurve(r, 1, 5, 1) });
   }
   const id = newId(s, 'r'), lead = qualities.find(q => q.group === 'Style')?.value ?? qualities.find(q => q.group === 'Element')?.value ?? null;
-  const relic: Relic = { id, name: relicName(s, id, type, lead), type, star: g.star, value: forgedValue(g.value, picks, forgeUpgradeShare(s)), craftsmanship: craft, qualities, traits: [...g.traits], slot: null, text: g.text };
+  const subtype = relicSubtype(s, id, type); // relics.md section 10: the AI's forge call may pick another (text/ai.ts applyFind)
+  const relic: Relic = { id, name: relicName(s, id, type, lead, subtype), type, subtype, star: g.star, value: forgedValue(g.value, picks, forgeUpgradeShare(s)), craftsmanship: craft, qualities, traits: [...g.traits], slot: null, text: g.text };
   s.roster.relics.push(relic);
   forgeRequest(s, relic, g.name);
   return { relic, extra };
@@ -360,7 +361,7 @@ export function forgeWeek(s: GameState, work: readonly WorkLine[], ev: GameEvent
   try { made = strike(s, g, d.type, p.forger.craft, p.picks); } finally { s.rng = main; }
   const relic = made.relic;
   if (ahead?.relic === relic.id) { // D-0720: the copy's relic, written at the End week click; an answer already in stays in
-    relic.name = ahead.name; relic.text = ahead.text;
+    relic.name = ahead.name; relic.text = ahead.text; if (ahead.subtype) relic.subtype = ahead.subtype;
     if (!asked) s.ai.requests = s.ai.requests.filter(r => r.id !== `forge:${relic.id}`);
   }
   s.roster.materials = s.roster.materials.filter(x => x.id !== g.id);

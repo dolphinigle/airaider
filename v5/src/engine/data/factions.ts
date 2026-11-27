@@ -5,6 +5,7 @@
 // table is derived from the row (engine/factions loot.ts, points 426-430), never hand-made. "No faction" is the tenth, flavour only.
 
 import type { Race } from './content';
+import ledgerJson from './ledger.json';
 
 /** A faction's loot lean (point 411): one of the six plain loot rows, XP items, Items, or none (null). */
 export type LootLean = 'Gold' | 'Goods' | 'Recruit ticket' | 'Captive ticket' | 'Material ticket' | 'Lootbox' | 'XP items' | 'Items' | null;
@@ -27,11 +28,21 @@ export interface FactionDef {
   traits: string[];
   backgrounds: string[];
   styles: string[];
-  goods: Record<1 | 2 | 3 | 4, string[]>; // favoured goods by tier (temporary until the goods reshuffle, point 411)
+  goodsFrom: string[];     // D-1103 points 599-600: the production buildings whose goods it favours (each of the 16 has one home)
+  goods: Record<1 | 2 | 3 | 4, string[]>; // favoured goods by tier: every good its goodsFrom buildings make (factionGoods; D-1136 replaced point 411's temporary lists)
   t5: string;              // the one building its 1000 step's T5 blueprint opens (point 409)
 }
 
-export const FACTIONS: readonly FactionDef[] = [
+/** D-1103 points 599-600 (D-1136): a faction's favoured goods by tier are every good its goodsFrom production buildings make (the page's PLAN,
+ *  through the ledger), less the goods the default company never makes; a tier with none draws its lower goods (point 378). */
+function factionGoods(from: readonly string[]): Record<1 | 2 | 3 | 4, string[]> {
+  const out: Record<1 | 2 | 3 | 4, string[]> = { 1: [], 2: [], 3: [], 4: [] };
+  for (const g of (ledgerJson as unknown as { goods: { name: string; tier: 1 | 2 | 3 | 4; notMade?: boolean; sources: { building: string }[] }[] }).goods)
+    if (!g.notMade && g.sources.some(x => from.includes(x.building))) out[g.tier].push(g.name);
+  return out;
+}
+
+const ROWS: readonly Omit<FactionDef, 'goods'>[] = [
   { id: 'jarldom', name: 'Northern Jarldom', race: 'northerner', home: 'A snow city in the northern mountains',
     leader: 'Jarl', envoy: 'A shieldbearer',
     story: 'A cold mountain city ruled by its Jarl from a great timber hall. Its people are sailors, soldiers and fighters who settle quarrels with steel and keep their word. The Jarl sends a shieldbearer with each request, and pays in silver and in young fighters who want to see the world.',
@@ -41,7 +52,7 @@ export const FACTIONS: readonly FactionDef[] = [
     banner: ['#4a5560', '#f1f1ec'], mark: 'crossed white axes on slate',
     lean: 'Recruit ticket', skills: ['Melee', 'Leadership', 'Animal Handling'], traits: ['Tough', 'Brave'],
     backgrounds: ['Soldier', 'Officer', 'Sailor'], styles: ['Rustic'],
-    goods: { 1: ['wood'], 2: ['fish', 'rope'], 3: ['beer', 'practice weapons'], 4: ['frost essence', 'liqueur'] },
+    goodsFrom: ['Pasture'],
     t5: 'Training Ground' },
   { id: 'kingdom', name: 'Western Kingdom', race: 'westerner', home: 'The royal castle',
     leader: 'King', envoy: 'A knight of the court',
@@ -52,7 +63,7 @@ export const FACTIONS: readonly FactionDef[] = [
     banner: ['#1f3a5f', '#d9b44a'], mark: 'a gold lion on blue',
     lean: 'Gold', skills: ['Negotiation', 'Tailoring'], traits: ['Gregarious', 'Honest'],
     backgrounds: ['Merchant', 'Noble', 'Knight'], styles: ['Medieval'],
-    goods: { 1: ['flax', 'linen'], 2: ['basic clothes', 'boots'], 3: ['wool', 'gloves'], 4: ['fine clothes', 'dye'] },
+    goodsFrom: ['Tailor'],
     t5: 'Tailor' },
   { id: 'empire', name: 'Eastern Empire', race: 'easterner', home: 'The imperial palace',
     leader: 'Empress', envoy: 'A court scribe',
@@ -63,7 +74,7 @@ export const FACTIONS: readonly FactionDef[] = [
     banner: ['#8e2a2a', '#1b1b1b'], mark: 'a paper lantern on crimson',
     lean: 'Items', skills: ['Alchemy', 'Doctor', 'Magic'], traits: ['Clever', 'Calm'],
     backgrounds: ['Physician', 'Wizard', 'Monk'], styles: ['Japanese'],
-    goods: { 1: ['herbs'], 2: ['bandages', 'salve'], 3: ['potion', 'magic scrolls'], 4: ['medicines', 'tea', 'lightning essence'] },
+    goodsFrom: ['Alchemy Lab', 'Apothecary', 'Laboratory'],
     t5: 'Alchemy Lab' },
   { id: 'isles', name: 'Southern Isles', race: 'southerner', home: 'The great harbour city of the tropics',
     leader: 'Prince of the Isles', envoy: 'A trade captain',
@@ -74,7 +85,7 @@ export const FACTIONS: readonly FactionDef[] = [
     banner: ['#d99a2b', '#1f7a73'], mark: 'a sun over waves on saffron',
     lean: 'Goods', skills: ['Cooking', 'Crafting'], traits: ['Diligent', 'Kind'],
     backgrounds: ['Farmer', 'Cook', 'Artisan'], styles: ['Tropical'],
-    goods: { 1: ['vegetables'], 2: ['grain', 'fruit'], 3: ['bread', 'cheese', 'pottery'], 4: ['sweets', 'feast'] },
+    goodsFrom: ['Kitchen', 'Workshop'],
     t5: 'Kitchen' },
   { id: 'tribes', name: 'Wolfkin Tribes', race: 'wolfkin', home: 'The hunting camps of the deep forest',
     leader: 'Chieftain', envoy: 'A warrior',
@@ -85,7 +96,7 @@ export const FACTIONS: readonly FactionDef[] = [
     banner: ['#6b6f72', '#e8e0cc'], mark: 'a bone fang on grey',
     lean: null, skills: ['Survival', 'Athletics'], traits: ['Nimble', 'Patient'],
     backgrounds: ['Bandit', 'Freed Thrall', 'Witch'], styles: ['Tribal'],
-    goods: { 1: ['water'], 2: ['hides', 'leather'], 3: ['meat', 'bombs'], 4: ['beasts', 'spirit essence'] },
+    goodsFrom: ["Hunter's Lodge", 'Work Yard'],
     t5: "Hunter's Lodge" },
   { id: 'bazaar', name: 'Catfolk Bazaar', race: 'catfolk', home: 'The market at the desert oasis',
     leader: 'Bazaar Master', envoy: 'A fence',
@@ -96,7 +107,7 @@ export const FACTIONS: readonly FactionDef[] = [
     banner: ['#5b2a6e', '#d9b44a'], mark: 'a gold key on violet',
     lean: 'Lootbox', skills: ['Roguery', 'Artistry'], traits: ['Deceitful', 'Handsome'],
     backgrounds: ['Thief', 'Entertainer', 'Assassin'], styles: ['Arabesque'],
-    goods: { 1: ['linen'], 2: ['games', 'oil'], 3: ['charms', 'poison'], 4: ['jewelry', 'fine boots'] },
+    goodsFrom: ['Brewery', 'Atelier'],
     t5: 'Salon' },
   { id: 'woods', name: 'Elven Woods', race: 'elf', home: 'The city in the great trees',
     leader: 'Elder', envoy: 'An emissary',
@@ -107,7 +118,7 @@ export const FACTIONS: readonly FactionDef[] = [
     banner: ['#e9ece4', '#3f6b3a'], mark: 'a green leaf on white',
     lean: 'XP items', skills: ['Nature', 'Lore', 'Ranged'], traits: ['Sharp-eyed', 'Quiet'],
     backgrounds: ['Scholar', 'Shaman', 'Hunter'], styles: ['Elven'],
-    goods: { 1: ['herbs', 'wood'], 2: ['flowers', 'parchment'], 3: ['honey', 'wine'], 4: ['ink', 'fragrance'] },
+    goodsFrom: ['Farm', 'Scriptorium'],
     t5: 'Library' },
   { id: 'throne', name: 'Dragon Throne', race: 'dragonkin', home: 'The vaults inside the mountain',
     leader: 'Hoardlord', envoy: 'An appraiser',
@@ -118,7 +129,7 @@ export const FACTIONS: readonly FactionDef[] = [
     banner: ['#1d1d1d', '#d9672b'], mark: 'an ember in a locked chest on black',
     lean: 'Material ticket', skills: ['Smithing', 'Spirit'], traits: ['Proud', 'Greedy'],
     backgrounds: ['Smith', 'Priest', 'Apprentice'], styles: ['Ancient'],
-    goods: { 1: ['water'], 2: ['planks'], 3: ['steel', 'spirits'], 4: ['gems', 'fire essence', 'steel tools'] },
+    goodsFrom: ['Smithy', 'Shrine'],
     t5: 'Smithy' },
   { id: 'horde', name: 'Orc Horde', race: 'orc', home: 'The war camp, always on the move',
     leader: 'Warchief', envoy: 'A slave trader',
@@ -129,9 +140,10 @@ export const FACTIONS: readonly FactionDef[] = [
     banner: ['#8f2b22', '#3b3b3b'], mark: 'a red tusk on iron',
     lean: 'Captive ticket', skills: ['Intimidation', 'Mining'], traits: ['Scarred', 'Wrathful'],
     backgrounds: ['Thug', 'Mercenary', 'Laborer'], styles: ['Martial'],
-    goods: { 1: ['vegetables'], 2: ['coal', 'stone'], 3: ['iron ore', 'cages'], 4: ['roast', 'dark essence'] },
+    goodsFrom: ['Mine'],
     t5: 'Mine' },
 ];
+export const FACTIONS: readonly FactionDef[] = ROWS.map(f => ({ ...f, goods: factionGoods(f.goodsFrom) }));
 
 /** Point 349, 425: the tenth, flavour only: no favour gained or lost. Every quest, request and event before the Embassy, and a factionless merc. */
 export const NO_FACTION = 'No faction';

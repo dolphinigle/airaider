@@ -3,7 +3,7 @@
 // Design: base.md ("Work points and output", "Jobs and worker slots", "Relic slots"), prestige.md ("Spending, shortfall and Disable").
 
 import { P, workW } from '../params';
-import { COMMON_SKILLS, JOBS, RELIC_TYPES, TYPE_SKILLS, tierMaterials, type JobDef, type RelicType, type SkillName } from '../data';
+import { COMMON_SKILLS, JOBS, RELIC_TYPES, SLOT_TYPE, TYPE_SKILLS, tierMaterials, type JobDef, type RelicType, type SkillName } from '../data';
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want, WardOrder } from '../types';
 import { effLevel, roomEffect, hasTrait, maxHp, slotScore, teacherSkill, valueBonus } from '../roster';
 import { allUnits } from '../util';
@@ -132,7 +132,7 @@ export const relicSlotsOpen = (s: GameState): boolean =>
   s.base.relicSlots && s.base.prestige.entries.some(e => e.node === RELIC_NODE && !e.disabled);
 /** Is this slot open? Buildings: the global node (housing has its slots in its rooms); rooms/cells: the housing relic node. */
 export function slotOpen(s: GameState, slot: RelicSlotRef): boolean {
-  if (slot.kind === 'building') return !!s.base.buildings[slot.building] && hasEff(slot.building) && relicSlotsOpen(s); // D-1069: every building with Effectiveness has a relic slot, the Warehouse and the Arsenal too (D-0968 had none on the Warehouse)
+  if (slot.kind === 'building') return !!s.base.buildings[slot.building] && hasEff(slot.building) && !!SLOT_TYPE[slot.building] && relicSlotsOpen(s); // relics.md section 10: the Market has none // D-1069: every building with Effectiveness has a relic slot, the Warehouse and the Arsenal too (D-0968 had none on the Warehouse)
   const h = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Prison'];
   return !!h && slot.index < h.rooms.length && (activeNodes(s, h).relic ?? 0) > 0;
 }

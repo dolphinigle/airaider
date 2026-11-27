@@ -7,7 +7,7 @@ import { P } from '../params';
 import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, parentsMet, type RelicType, type SkillName } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want } from '../types';
 import { pick, seedRng } from '../rng';
-import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, dealAsk, openForge, effLevel, effLevelText, roomEffectText, minStar, timesText, traitMorale, traitTerror, valueBonus } from '../roster';
+import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, slotTypeOf, openForge, effLevel, effLevelText, roomEffectText, minStar, timesText, traitMorale, traitTerror, valueBonus } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -628,7 +628,7 @@ export function rollWants(name: string, rnd: (xs: readonly string[]) => string):
 }
 export const hashWants = (name: string): Want[] => { let k = 0; return rollWants(name, xs => hashPick(`${name}:${k++}`, xs)); };
 /** D-0431: a building's slot Type when nothing deals one from s.rng (a test's makeBuilding): hashed from its name. */
-export const hashAsk = (name: string): RelicType[] => (!hasEff(name) ? [] : dealAsk(seedRng(hash(`${name}:ask`)), 'building'));
+export const hashAsk = (name: string): RelicType[] => slotTypeOf(name); // relics.md section 10 (D-1136): the slot table, no deal
 
 function newEntry(s: GameState, e: Omit<PrestigeEntry, 'id' | 'eff' | 'disabled' | 'week'>): PrestigeEntry {
   const entry: PrestigeEntry = { ...e, id: `pe${s.nextId++}`, eff: 1, disabled: false, week: s.week };
@@ -644,7 +644,7 @@ export function makeBuilding(name: string, pos: number, wants: Want[] = hashWant
   return {
     // D-0760, D-1016: a Morale building's worker place is not there until its place upgrade (the Market's Trader until its tier)
     name, tier: 1, nodes: {}, jobs: (JOBS[name] ?? []).map((j, k) => ({ slots: (j.kind === 'worker' && placeTier(name) > 1) || j.kind === 'patient' || j.kind === 'warden' ? 0 : baseSlots(name, k), workers: [] })), toggles: {}, // D-0799: no Patient bed before its upgrade; D-0857: no Warden before the Interrogation Room
-    tiles: startTiles(name), relicWants: wants, relicAsk: !hasEff(name) ? [] : ask,
+    tiles: startTiles(name), relicWants: wants, relicAsk: slotTypeOf(name).length ? ask : [],
     rooms: Array.from({ length: rooms }, (_, i) => ({ variant: i % 4, occupant: null })), theme: null, eff: 1, pos,
   };
 }
@@ -682,7 +682,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       pay(s, cost); // D-0307: goods and gold, no Prestige
       const pos = Math.max(-1, ...Object.values(s.base.buildings).map(b => b.pos)) + 1;
       const wants = rollWants(name, xs => pick(s.rng, xs)); // D-0431: the wants, then the slot's Type, from s.rng as it is built
-      s.base.buildings[name] = makeBuilding(name, pos, wants, !hasEff(name) ? [] : dealAsk(s.rng, 'building'));
+      s.base.buildings[name] = makeBuilding(name, pos, wants, slotTypeOf(name));
       applyEff(s);
       tally(s, 'build');
       (s.raised ??= []).push({ building: name, built: true }); // D-0600: the report's dialogue speaks of it

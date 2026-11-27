@@ -41,7 +41,13 @@ export interface Ledger {
 }
 // D-1063: the dreads keyed as the engine keys them (the thralls' Food is ThrallFood, apart from the mercs' Food need)
 const RAW_LEDGER = ledgerJson as unknown as Ledger;
-export const LEDGER: Ledger = { ...RAW_LEDGER, dreads: Object.fromEntries(DREADS.map(d => [d, RAW_LEDGER.dreads[DREAD_KEY[d]] ?? []])) };
+// D-1136: the goods the default company never makes (DEFAULT.notMade: winterwear, for winter scenarios) are left out of its game: no good, no yield
+const MADE = (g: string): boolean => !RAW_LEDGER.notMade.includes(g);
+export const LEDGER: Ledger = {
+  ...RAW_LEDGER, dreads: Object.fromEntries(DREADS.map(d => [d, RAW_LEDGER.dreads[DREAD_KEY[d]] ?? []])),
+  goods: RAW_LEDGER.goods.filter(g => MADE(g.name)),
+  buildings: RAW_LEDGER.buildings.map(b => ({ ...b, upgrades: b.upgrades.filter(u => u.kind !== 'yield' || MADE(u.good)) })),
+};
 export const GOODS: Record<string, GoodDef> = Object.fromEntries(LEDGER.goods.map(g => [g.name, g]));
 export const GOOD_NAMES: string[] = LEDGER.goods.map(g => g.name);
 export const BUILDINGS: Record<string, BuildingDef> = Object.fromEntries(LEDGER.buildings.map(b => [b.name, b]));

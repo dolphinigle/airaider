@@ -665,14 +665,13 @@ export const P = {
 
   // ------------------------------------------------------------ Type-gated relic slots (D-0427, forge.md rule 10; readings D-0431; D-1022: no equipped slot)
   slots: {
-    // D-0431 (Claude's reading), D-0589: a slot asks exactly one Type, dealt from its kind's list from s.rng when the building
-    // is built or the unit is made. Rooms take what furnishes a room, cells what holds a
-    // thrall (D-0299: "Cell relics (Restraint Type)"); a building any but Restraint
+    // D-0431 (Claude's reading), D-0589: a room's or cell's slot asks exactly one Type, dealt from its kind's list from s.rng when the unit
+    // is made. relics.md section 10 (D-1136): a merc's room any of the nine (the AI's pick to fit the merc is D-0589's), a thrall's cell
+    // Metalwork or Wearable (restraints or clothes); a building's slot asks its table Type (data SLOT_TYPE), not dealt
     askTypes: {
-      building: ['Furniture', 'Decor', 'Tool', 'Literature', 'Baubles', 'Equipment', 'Provision'],
-      room: ['Furniture', 'Decor', 'Literature', 'Baubles', 'Provision'],
-      cell: ['Restraint', 'Furniture', 'Decor'],
-    } as Record<'building' | 'room' | 'cell', readonly string[]>,
+      room: ['Furniture', 'Wearable', 'Metalwork', 'Curio', 'Medicine', 'Food', 'Drink', 'Literature', 'Artwork'],
+      cell: ['Metalwork', 'Wearable'],
+    } as Record<'room' | 'cell', readonly string[]>,
     // D-1022 (was the equipped relic's, D-0431): a room's (cell's) relic's Skill quality raises that skill's working level on its
     // unit (a skill it holds; Combat: Melee and Ranged, Magic: Magic and Spirit, D-0561 item 12) by this a star; an Attribute quality
     // raises that attribute by this a star. No cap (D-1022). D-0457: whole tenths (skill +0.4 a star, attribute +0.5 a star)
