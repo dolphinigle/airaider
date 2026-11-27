@@ -1217,3 +1217,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - clay at T1.
     
     The choices for the designer's eye: salt T3 (so bread, cheese, jerky, holy water and bath salts are T3), steel T4, gems T4, mead T2 below beer T3, and dye fixed with lye instead of salt.
+
+565. **Salt is T1.** On point 564, the designer, verbatim: "salt T3 is weird? why not make it T1?" So: salt is T1, mined from the start; it sat at T3 only to give the Mine a T3 good. Bread, cheese, jerky, preserved food, roast and holy water keep their tiers, which their own buildings' upgrades set, and the Mine now has nothing at T3: stone, ore and salt at T1, coal at T2, gems at T4.
