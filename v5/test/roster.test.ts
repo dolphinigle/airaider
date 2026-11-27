@@ -14,10 +14,9 @@ import { canWork, consumeNeeds, makeBuilding, runHomeWork } from '../src/engine/
 import {
   INJURY_KINDS, BACKGROUND_STYLES, BATTLE_SKILLS, COMMON_SKILLS, ELEMENT_STYLE, FIGHT_STYLES, JOBS, MAGIC_OTHER_STYLES, CLASS_ABILITIES, PERSONALITY_PAIRS, RELIC_SKILLS, SKILL_ATTR, SKILL_MIN_STAR, SPECIFIC_SKILLS, TRAIT_ATTRS, isBattleSkill, isWorkSkill, type SkillName,
 } from '../src/engine/data';
-import type { Command, GameEvent, GameState, Merc, Relic, Run, Ware } from '../src/engine/types';
+import type { Command, GameEvent, GameState, Merc, Relic, Run } from '../src/engine/types';
 
 /** D-0780: a Market at tier 2, its Trader place open (these tests read the stall with and without a Trader) */
-const marketAtTier2 = () => { const b = makeBuilding('Market', 9); b.nodes.t2 = 1; b.tier = 2; return b; }; // D-1122: no Trader place any more
 
 const game = (seed = 1): GameState => newGame({ seed });
 /** Many fresh mercs (and thralls) from one game's rng; `star` above 1: each with a Guaranteed Smithing lean, stepping up from it (D-0466). */
@@ -437,99 +436,8 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     expect(meanTicketStar('recruit', 2.5)).toBeGreaterThan(meanTicketStar('recruit', 0) + 0.1);
     for (let i = 0; i < 200; i++) { const st = innTicket(s).star; expect(st).toBeGreaterThanOrEqual(1); expect(st).toBeLessThanOrEqual(5); }
   });
-  it('Q28/Q29/Q30, D-0795: the stall sells every Unknown kind and goods; an Unknown sells to whoever looks; a bought Unknown costs more than it sells for', async () => {
-    const { restockMarket, buyWare, canBuyWare } = await import('../src/engine/roster');
-    const s = game();
-    s.base.buildings.Market = marketAtTier2();
-    s.base.buildings.Forge = forgeBuilding(10); // D-0799: Materials only once the forge is open
-    s.base.buildings.Prison = makeBuilding('Prison', 11); // D-0428, D-1063: captive Unknowns only once the pens (the Prison's) stand
-    const kinds = new Set<string>();
-    for (let i = 0; i < 400; i++) for (const w of restockMarket(s)) kinds.add(w.kind === 'goods' ? 'goods' : w.ticket!.kind);
-    expect([...kinds].sort()).toEqual(['captive', 'goods', 'material', 'recruit']);
-    let w: Ware | undefined;
-    for (let i = 0; i < 200 && !w; i++) { s.quest.market = restockMarket(s); w = s.quest.market.find(x => x.kind === 'ticket'); }
-    expect(s.quest.market.filter(x => x.ticket).every(x => !x.needsTrader)).toBe(true); // D-0795: no Trader needed to buy one
-    s.gold = 1e6;
-    expect(canBuyWare(s, w!)).toBe(true); // D-1122: no Trader
-    expect(buyWare(s, w!.id, [])).toBe(true);
-    expect(s.roster.tickets.map(t => t.id)).toContain(w!.ticket!.id);
-    expect(s.tally).toMatchObject({ unknown: 1, buy: 1 });
-    const sale = sellables(s).find(x => x.id === w!.ticket!.id);
-    if (w!.ticket!.kind === 'recruit') expect(sale).toBeUndefined(); // Q30: recruit Strangers never sell
-    else expect(sale!.price).toBeLessThan(w!.price);
-    s.gold = -1;
-    expect(canBuyWare(s, s.quest.market.find(x => !x.sold)!)).toBe(false); // in debt: no buying
-  });
-  // D-1122 (D-1103 point 356): no Trader: the chance is the Market's tier's (tier 1 the old unstaffed `none`, tiers 2-4 the old staffed `trader`); no premium
-  it('D-0795, D-0811, D-1122: at most one plain Unknown a week, at the Market tier\'s chance (P.roster.marketTicket); never a premium', async () => {
-    const { restockMarket } = await import('../src/engine/roster');
-    const { seedRng } = await import('../src/engine/rng');
-    const s = game();
-    s.base.buildings.Market = marketAtTier2();
-    const weeks = 4000, rate = (tier: number): { plain: number; prem: number; most: number } => {
-      s.base.buildings.Market!.tier = tier as 1 | 2 | 3 | 4;
-      let plain = 0, prem = 0, most = 0;
-      for (let i = 0; i < weeks; i++) {
-        s.rng = seedRng(1000 + i); // a seed a week, as the week's own stream
-        const ws = restockMarket(s), p = ws.filter(w => w.ticket).length;
-        plain += p; most = Math.max(most, p); prem += ws.filter(w => w.premium).length;
-      }
-      return { plain: plain / weeks, prem: prem / weeks, most };
-    };
-    const t1 = rate(1);
-    expect(t1.most).toBe(1);
-    expect(Math.abs(t1.plain - P.roster.marketTicket.none)).toBeLessThan(0.02);
-    for (const [tier, k] of [[2, 0], [3, 1], [4, 2]] as const) { const r = rate(tier); expect(r.most).toBe(1); expect(r.prem).toBe(0); expect(Math.abs(r.plain - P.roster.marketTicket.trader[k]!)).toBeLessThan(0.03); }
-    expect(restockMarket(s).filter(w => w.kind === 'goods').length).toBeGreaterThanOrEqual(P.start.marketWares - 1);
-  });
-  it('E-0039 r4 (ruling e): the stall always stocks wood first and every tier-1 good; its tier adds build materials and depth', async () => {
-    const { restockMarket } = await import('../src/engine/roster');
-    const { GOODS, LEDGER } = await import('../src/engine/data');
-    const s = game();
-    s.base.buildings.Market = marketAtTier2();
-    const goods = (): string[] => restockMarket(s).filter(w => w.kind === 'goods').map(w => w.good!);
-    for (let i = 0; i < 5; i++) {
-      const g = goods();
-      expect(g[0]).toBe('wood');
-      for (const x of Object.values(GOODS).filter(x => x.tier === 1)) expect(g).toContain(x.name);
-    }
-    const qty1 = restockMarket(s).find(w => w.good === 'wood')!.qty;
-    s.base.buildings.Market!.tier = 3;
-    const g3 = goods();
-    for (const [m, t] of Object.entries(LEDGER.buildMaterials)) if (t <= 3) expect(g3).toContain(m);
-    expect(restockMarket(s).find(w => w.good === 'wood')!.qty).toBeGreaterThan(qty1);
-  });
-  // D-1122 (D-1103 point 356: "its upgrades raise the tiers of the items it offers"; was the Trader's output, D-0770)
-  it('Q28, D-1122: a higher Market tier raises the wares\' mean star and the goods\' top tier (its tier + 1); prices stay 2 × value', async () => {
-    const { restockMarket } = await import('../src/engine/roster');
-    const { GOODS } = await import('../src/engine/data');
-    const s = game();
-    s.base.buildings.Market = marketAtTier2();
-    const stalls = (tier: number) => { s.base.buildings.Market!.tier = tier as 1 | 2 | 3 | 4; return Array.from({ length: 600 }, () => restockMarket(s)).flat(); };
-    const mean = (ws: ReturnType<typeof stalls>): number => { const t = ws.filter(w => w.ticket); return t.reduce((a, w) => a + w.ticket!.star, 0) / t.length; };
-    const lo = stalls(1), hi = stalls(4);
-    expect(mean(hi)).toBeGreaterThan(mean(lo));
-    expect(Math.max(...lo.filter(w => w.good).map(w => GOODS[w.good!]!.tier))).toBe(2); // the Market's tier + 1, as the stall was a tier ahead of the base
-    expect(Math.max(...stalls(2).filter(w => w.good).map(w => GOODS[w.good!]!.tier))).toBe(3);
-    expect(Math.max(...hi.filter(w => w.good).map(w => GOODS[w.good!]!.tier))).toBe(4);
-    for (const w of hi) if (w.ticket) expect(w.price).toBe(Math.round(P.quest.marketMarkup * ticketValue(w.ticket)));
-  });
-  it('D-1122: no Trader: every ware sells to whoever looks (no small stock, no locked wares, no premium)', async () => {
-    const { restockMarket, buyWare, canBuyWare, wareOffer } = await import('../src/engine/roster');
-    const s = game();
-    s.base.buildings.Market = marketAtTier2();
-    s.base.buildings.Market.tier = 3;
-    s.quest.market = restockMarket(s);
-    s.gold = 1e6;
-    expect(s.quest.market.every(w => canBuyWare(s, w) && !w.needsTrader && !w.premium && !w.small)).toBe(true);
-    expect(choices({ ...s, screen: { name: 'market' } }).filter(c => c.cmd.t === 'buyWare').length).toBe(s.quest.market.length);
-    const wood = s.quest.market.find(w => w.good === 'wood')!;
-    expect(wood.qty).toBe(P.roster.marketStandingQty[2]); // the tier's bundle
-    expect(wareOffer(s, wood)).toMatchObject({ qty: wood.qty, price: wood.price, why: null });
-    const w0 = s.stock.wood ?? 0;
-    expect(buyWare(s, wood.id, [])).toBe(true);
-    expect(s.stock.wood).toBe(w0 + P.roster.marketStandingQty[2]!);
-  });
+  // D-1138 (FT-049): the stall sells goods only, in any amount, by family (test/market-stall.test.ts); the tests of its Unknowns, its
+  // standing bundles and its tier + 1 goods are gone with them
 });
 
 describe('mercs.md checklist: art (D-0327)', () => {

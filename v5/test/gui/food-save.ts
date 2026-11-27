@@ -7,7 +7,6 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { newGame } from '../../src/engine';
 import { makeBuilding } from '../../src/engine/base';
-import { restockMarket } from '../../src/engine/roster';
 import type { GameState } from '../../src/engine/types';
 
 const dir = process.argv[2] ?? '.';
@@ -30,7 +29,6 @@ writeFileSync(join(dir, 'food-forecast.json'), JSON.stringify(f));
 const w = make(10);
 w.stock = { wood: 6, vegetables: 4 };
 w.base.buildings.Market = makeBuilding('Market', 6);
-w.quest.market = restockMarket(w);
 writeFileSync(join(dir, 'food-winter.json'), JSON.stringify(w));
 const g = newGame({ seed: 7 }); // D-0451: week 6, no Medicine good in stock, a merc carrying a wound: End week says the wounded stay wounded
 g.phase = 'plan'; g.screen = { name: 'base' }; g.week = 6; g.events.active = [];

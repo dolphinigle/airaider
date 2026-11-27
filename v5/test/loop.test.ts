@@ -8,7 +8,7 @@ import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, forgeBuilding, hardGame, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { applyBaseCommand, makeBuilding } from '../src/engine/base';
-import { firstType, forgeNote, injure, maxHp, newMaterial, restockMarket, wage } from '../src/engine/roster';
+import { firstType, forgeNote, injure, maxHp, newMaterial, wage } from '../src/engine/roster';
 import type { Command, GameEvent, GameState } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
 
@@ -136,7 +136,6 @@ describe('loop.md checklist: the week', () => {
     s0.base.buildings.Forge.jobs[0]!.workers = [s0.roster.mercs[1]!.id];
     s0.base.buildings.Farm = makeBuilding('Farm', 8); // D-0352: the Farm needs research, so the opening has no Farm and the rich-buyer case builds it
     s0.base.buildings.Market = makeBuilding('Market', 10);
-    s0.quest.market = restockMarket(s0);
     const mat = newMaterial(s0, 1, 10, 'x');
     s0.roster.materials.push(mat);
     s0.roster.draft = { material: mat.id, relic: null, type: firstType(mat) }; // D-0427: the forge screen's order
@@ -145,17 +144,17 @@ describe('loop.md checklist: the week', () => {
     const screens = (s: GameState): GameState[] => [on(s, 'base'), on(s, 'research'), on(s, 'building', 'Farm'), on(s, 'forge'), on(s, 'market'), on(s, 'unknowns')];
     const tags = (s: GameState): Set<string> => new Set(screens(s).flatMap(x => choices(x).map(c => c.cmd.t)));
     const rich = tags(s0);
-    for (const t of ['build', 'buy', 'buyWare', 'research', 'sell']) expect(rich.has(t), `${t} listed when rich`).toBe(true);
+    for (const t of ['build', 'buy', 'buyGoods', 'research', 'sell']) expect(rich.has(t), `${t} listed when rich`).toBe(true); // D-1138: the stall's w<n> buys one unit (buyGoods)
     const debt = { ...s0, gold: -1 };
     const poor = tags(debt);
-    for (const t of ['build', 'buy', 'buyWare']) expect(poor.has(t), `${t} listed in debt`).toBe(false);
+    for (const t of ['build', 'buy', 'buyGoods']) expect(poor.has(t), `${t} listed in debt`).toBe(false);
     for (const t of ['research', 'sell']) expect(poor.has(t), `${t} listed in debt`).toBe(true);
     // and refused if sent anyway
     const sent = (sc: GameState, t: string): boolean => { const c = choices(screens(s0).find(x => x.screen.name === sc.screen.name && x.screen.id === sc.screen.id)!).find(x => x.cmd.t === t)!; return step(sc, c.cmd).events.some(e => e.t === 'error'); };
     expect(sent(on(debt, 'base'), 'build')).toBe(true);
     expect(sent(on(debt, 'building', 'Farm'), 'buy')).toBe(true);
     expect(forgeNote(debt)).toBeNull(); // relics.md section 2: forging costs no gold (Claude's), so a week in debt still makes the relic
-    expect(sent(on(debt, 'market'), 'buyWare')).toBe(true);
+    expect(sent(on(debt, 'market'), 'buyGoods')).toBe(true);
   });
 
   it('L23: War Room targeting changes nothing on this week\'s board; next week\'s board reads it', () => {

@@ -57,17 +57,19 @@ describe('E-0039 r5: checks', () => {
   });
 });
 
-describe('E-0039 r5: the Market stocks the need items\' goods from its tier 2', () => {
-  it('a T2 Market stocks the tier-2 goods of the built need buildings\' items', async () => {
-    const { restockMarket } = await import('../src/engine/roster');
+// D-1138 (FT-049) replaces E-0039 r5's standing need goods: the stall sells a family's goods once its upgrade is bought, any amount
+describe('D-1138 (was E-0039 r5): a need item\'s tier-2 goods sell once their family\'s T2 upgrade is open', () => {
+  it('a T2 Market with every T2 family upgrade sells the tier-2 goods of the built need buildings\' items', async () => {
+    const { stallGoods, goodFamily, STALL_NODE } = await import('../src/engine/base');
     const s = newGame({ seed: 4 });
     s.base.buildings.Market = makeBuilding('Market', 9);
     s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 10);
     const want = needItems(NEED_OF['Mess Hall']!).filter(i => i.tier === 2).flatMap(i => i.goods).filter(g => GOODS[g]?.tier === 2);
     expect(want.length).toBeGreaterThan(0);
-    s.base.buildings.Market!.tier = 2;
-    const t2 = restockMarket(s).filter(w => w.kind === 'goods').map(w => w.good!);
-    for (const g of want) expect(t2).toContain(g);
+    expect(stallGoods(s).some(g => want.includes(g))).toBe(false); // T1 Food and Drink and T1 Materials only
+    s.base.buildings.Market!.tier = 2; s.base.buildings.Market!.nodes.t2 = 1;
+    for (const g of want) s.base.buildings.Market!.nodes[STALL_NODE(goodFamily(g)!, 2)] = 1;
+    for (const g of want) expect(stallGoods(s)).toContain(g);
   });
 });
 

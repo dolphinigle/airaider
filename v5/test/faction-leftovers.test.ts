@@ -49,7 +49,7 @@ describe('D-1137: a relation event deals one-off relic requests and captive sale
     s.roster.pens.push(c);
     const got = dealt<CaptiveOffer>(s, 'captive', 60);
     expect(got.length).toBeGreaterThan(3);
-    expect(got.every(o => o.faction?.event === 'rel1' && c.traits.some(t => t.name === o.trait.value) && (c.skills[o.skill as never]?.level ?? 0) >= o.level)).toBe(true);
+    expect(got.every(o => o.faction?.event === 'rel1' && c.traits.some(t => t.name === o.trait.value) && ((c.skills as Record<string, { level: number }>)[o.skill]?.level ?? 0) >= o.level)).toBe(true);
     // fill the last one: the captive leaves for good, its worth in gold plus the pull, the free favour on delivery
     const o = got.at(-1)!;
     s.contracts.offers = [o]; o.status = 'open';

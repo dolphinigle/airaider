@@ -11,7 +11,7 @@ import { goodValue } from '../src/engine/base/tree';
 import { tileYield } from '../src/engine/base/tiles';
 import { GOODS, RACES } from '../src/engine/data';
 import { lootTable, factionOnlyRows } from '../src/engine/loot';
-import { restockMarket } from '../src/engine/roster';
+import { goodFamily, stallGoods } from '../src/engine/base';
 import {
   EMBASSY, FACTION, FACTIONS, T5_NODE, addFavour, decayAt, deliverReward, factionGoldChance, factionLoot, factionLootRows, factionWeek, favour, favourKey,
   isFavourKey, originOf, raceBlueprint, stepAt, t5Blueprint,
@@ -233,13 +233,14 @@ describe('a merc\'s origin (point 425) and the Market without a Trader (point 35
     for (let i = 0; i < 1000; i++) if (!originOf(s, { id: `m${i}`, traits: [{ kind: 'race', name: 'orc' }] })) none++;
     expect(Math.abs(none / 1000 - P.factions.factionless)).toBeLessThan(0.04);
   });
-  it('the Market has no Job, no toggles, and every ware sells; its tier + 1 is the top tier of its goods', () => {
+  // D-1138 (FT-049) replaces "its tier + 1 is the top tier of its goods": building it opens T1 Food and Drink and T1 Materials, upgrades the rest
+  it('the Market has no Job and no toggles; built, it sells the T1 goods of Food and Drink and of Materials', () => {
     const s = newGame({ seed: 9 });
     s.base.buildings.Market = makeBuilding('Market', 9);
     expect(s.base.buildings.Market.jobs).toEqual([]);
     expect(treeOf('Market').some(n => n.kind === 'toggle')).toBe(false);
-    const ws = restockMarket(s);
-    expect(ws.every(w => !w.needsTrader && !w.premium && !w.small)).toBe(true);
-    expect(ws.filter(w => w.good).every(w => (GOODS[w.good!]?.tier ?? 9) <= 2)).toBe(true); // a tier-1 Market: goods up to tier 2
+    const gs = stallGoods(s);
+    expect(gs.every(g => GOODS[g]!.tier === 1 && ['Food and Drink', 'Materials'].includes(goodFamily(g)!))).toBe(true);
+    expect(gs).toContain('wood');
   });
 });

@@ -8,7 +8,7 @@ import { canWork, claimRungs, housingCap, makeBuilding, rung, rungFor } from '..
 import { BROKER } from '../src/engine/contracts';
 import { lessonStatus, teachable } from '../src/engine/base';
 import {
-  OBEDIENCE, PIT, YARD, unitStar, bestBase, captivePrice, drawKind, marketSale, newMerc, newTicket, penCap, restockMarket, sellables, skillCap, skillXpTo, ticketKinds,
+  OBEDIENCE, PIT, YARD, unitStar, bestBase, captivePrice, drawKind, marketSale, newMerc, newTicket, penCap, sellables, skillCap, skillXpTo, ticketKinds,
 } from '../src/engine/roster';
 import { makeBoard } from '../src/engine/quest';
 import { idleUnits, resolveWeek } from '../src/engine/week';
@@ -56,7 +56,7 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     expect(ticketKinds(s)).not.toContain('captive');
     for (let i = 0; i < 40; i++) {
       expect(drawKind(s)).not.toBe('captive');
-      for (const w of restockMarket(s)) if (w.ticket) expect(w.ticket.kind).not.toBe('captive');
+      // D-1138: the Market sells goods only (no Unknowns), so it deals no captive either
       for (const q of makeBoard(s)) for (const d of questDrops(q)) if (d.kind === 'ticket') expect(d.ticket.kind).not.toBe('captive');
     }
     const k = Array.from({ length: 24 }, (_, i) => i).find(i => rung(i).kind === 'captive')!; // D-1028: the first captive prize is a recruit, so the second
@@ -74,7 +74,7 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     s.base.buildings.Market = makeBuilding('Market', 10);
     expect(ticketKinds(s)).toContain('captive');
     const kinds = new Set<string>();
-    for (let i = 0; i < 600; i++) for (const w of restockMarket(s)) if (w.ticket) kinds.add(w.ticket.kind); // D-0795: an Unknown on the stall is rare
+    for (let i = 0; i < 600; i++) kinds.add(drawKind(s)); // D-1138: the stall sells no Unknowns now; a free Unknown's kind draw deals the captive
     expect(kinds.has('captive')).toBe(true);
     expect(penCap(s)).toBe(P.captives.pens);
     s.base.buildings.Prison!.tier = 2;

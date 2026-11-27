@@ -4,7 +4,8 @@
 import { describe, expect, it } from 'vitest';
 import { P, calendarView, choices, isHalt, nextHalt, newGame, step, topBar, weekPlan } from '../src/engine';
 import { makeBuilding, runHomeWork } from '../src/engine/base';
-import { hungerStatus, hungerWeek, leavingMercs, restockMarket } from '../src/engine/roster';
+import { hungerStatus, hungerWeek, leavingMercs } from '../src/engine/roster';
+import { stallCost } from '../src/engine/base';
 import type { FedShares } from '../src/engine/base';
 import { fit } from '../src/engine/events/director';
 import { EVENT_BY_ID } from '../src/engine/events/data';
@@ -76,8 +77,8 @@ describe('D-0426: the calendar', () => {
   it('the Market sells food at ×winterFoodMult in a winter week, other goods at their price', () => {
     const s = newGame({ seed: 2 });
     s.base.buildings.Market = makeBuilding('Market', 5);
-    const price = (week: number, good: string): number | undefined => restockMarket({ ...JSON.parse(JSON.stringify(s)), week }).find(w => w.good === good)?.price;
-    expect(price(9, 'vegetables')).toBe(Math.round(price(8, 'vegetables')! * P.calendar.winterFoodMult));
+    const price = (week: number, good: string): number => stallCost({ ...JSON.parse(JSON.stringify(s)), week }, good, 5); // D-1138: any amount; five units
+    expect(price(9, 'vegetables')).toBe(Math.round(price(8, 'vegetables') * P.calendar.winterFoodMult));
     expect(price(9, 'wood')).toBe(price(8, 'wood'));
   });
   it('events: in winter no output event lands on a halt building (no double halt); elsewhere and in autumn it may', () => {

@@ -290,20 +290,20 @@ describe('E-0042 playtest round 6 fixes', () => {
     expect(choices(s).some(c => c.id === 'rsrelic')).toBe(false);
   });
 
-  // D-1122 (D-1103 point 356): the Trader is gone, so nobody away can close the stall: every ware sells (was: a Trader away left the small stock, D-0329)
-  it('with the Market built every ware on the stall sells, whoever is away (D-1122: no Trader)', async () => {
-    const { stallOpen, restockMarket } = await import('../src/engine/roster');
+  // D-1122 (D-1103 point 356): the Trader is gone, so nobody away can close the stall (was: a Trader away left the small stock, D-0329);
+  // D-1138: every open good sells, one w<n> a good, whoever is away
+  it('with the Market built every good on the stall sells, whoever is away (D-1122: no Trader)', async () => {
+    const { stallSelling, stallGoods } = await import('../src/engine/base');
     const { renderScreen } = await import('../src/cli/screen');
     let s = planBase(4);
     s.gold = 1e4; s.stock.wood = 100;
     run(s, [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Market' }, { t: 'build', building: 'Market' }]);
-    expect(stallOpen(s)).toBe(true);
+    expect(stallSelling(s)).toBe(true);
     s.quest.plan.squad = [s.roster.mercs[0]!.id];
-    s.quest.market = restockMarket(s);
     s = step(s, { t: 'open', screen: 'market' }).state;
-    expect(renderScreen(s, choices(s))).toContain('Market stall, tier 1');
-    const ids = new Set(choices(s).flatMap(c => (c.cmd.t === 'buyWare' ? [c.cmd.ware] : [])));
-    expect(s.quest.market.every(w => ids.has(w.id))).toBe(true);
+    expect(renderScreen(s, choices(s))).toContain('Market stall: goods in any amount');
+    const ids = new Set(choices(s).flatMap(c => (c.cmd.t === 'buyGoods' ? [c.cmd.good] : [])));
+    expect(stallGoods(s).every(g => ids.has(g))).toBe(true);
   });
 
   it('Fill leaves a Patient on its Infirmary bed while others can go, as the board odds do', () => {

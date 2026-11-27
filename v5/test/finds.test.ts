@@ -9,7 +9,7 @@ import { P, choices, newGame, nextRung, step, topBar, unitStar } from '../src/en
 import { claimRungs, limitAfter, makeBuilding, openSlots, relicIn, rung, rungAt, rungFor, rungManpower, slotAsk } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
 import { bankRun } from '../src/engine/quest/run';
-import { findHeadline, findView, newTicket, rareDrops, rareReveal, rareTicket, restockMarket, ticketKinds } from '../src/engine/roster';
+import { findHeadline, findView, newTicket, rareDrops, rareReveal, rareTicket, ticketKinds } from '../src/engine/roster';
 import { renderScreen } from '../src/cli/screen';
 import { clone } from '../src/engine/util';
 import { EVENT_BY_ID, dealNow } from '../src/engine/events/director';
@@ -37,7 +37,7 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
     s.base.buildings.Market = makeBuilding('Market', 9);
     expect(ticketKinds(s)).toEqual(['recruit']);
     const { tickets } = boardTickets(s, 60);
-    for (let i = 0; i < 60; i++) for (const w of restockMarket(s)) if (w.ticket) tickets.push(w.ticket);
+    // D-1138: the Market sells goods only, no Unknowns
     expect(tickets.length).toBeGreaterThan(0); // E-0382: the fitted recruit weight deals few Unknowns, most inside lootboxes (the recruits the manpower rows need less the ladder's)
     expect(tickets.every(t => t.kind === 'recruit')).toBe(true);
     for (let k = 0; k < 40; k++) expect(['material', 'captive']).not.toContain(rungFor(s, k).kind);

@@ -25,7 +25,6 @@ describe('D-0721 part 1: the prepared week', () => {
       expect(s1.week).toBe(p.week);
       expect(s1.prep).toBeUndefined();
       expect(s1.quest.board).toEqual(p.board);
-      expect(s1.quest.market).toEqual(p.market);
       const { log: _log, ...events } = s1.events; void _log; // D-1127: the real week's own posts (its moment of the week) sit in the log, not the prepared start's
       expect(events).toEqual(p.events);
       expect(s1.rng).toEqual(s0.rng);

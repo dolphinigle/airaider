@@ -9,7 +9,7 @@ import { RELIC_NODE, buildingRelicMod, isForgeUpgrade, makeBuilding, relicMod, s
 import { makeBoard } from '../src/engine/quest';
 import {
   craftOf, dealMaterialLeans, draftRelic, effStar, firstDraft, forgeLines, forgeNote, forgePreview, forgeUpgradeShare, forgeWeek, forgedValue, lastForged, marketPrice, newMaterial, newTicket, outsideValue,
-  reforgeDraft, restockMarket, sellables, skillLeans, slotScore, thingPrice, ticketKinds, ticketValue, typeLeans, valueBonus, valueRow, valueStar,
+  reforgeDraft, drawKind, sellables, skillLeans, slotScore, thingPrice, ticketKinds, ticketValue, typeLeans, valueBonus, valueRow, valueStar,
 } from '../src/engine/roster';
 import { FOUND_GROUPS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TRAITS, RELIC_TYPES, TYPE_SKILLS } from '../src/engine/data';
 import type { AiRequest, ForgeDraft, GameEvent, GameState, LeanResult, Material, Relic, Strength, Want } from '../src/engine/types';
@@ -131,7 +131,7 @@ describe('D-0427: no Material before the forge stands, no relic Unknown ever', (
     expect(ticketKinds(s)).toEqual(['recruit']); // D-0428: no captive before the pens either
     s.base.buildings.Market = makeBuilding('Market', 9);
     for (let i = 0; i < 40; i++) {
-      for (const w of restockMarket(s)) if (w.ticket) expect(w.ticket.kind).not.toBe('material');
+      // D-1138: the Market sells goods only (no Unknowns)
       for (const q of makeBoard(s)) for (const d of questDrops(q)) if (d.kind === 'ticket') expect(d.ticket.kind).not.toBe('material');
     }
     s.base.buildings.Smithy = makeBuilding('Smithy', 10);
@@ -141,8 +141,7 @@ describe('D-0427: no Material before the forge stands, no relic Unknown ever', (
     s.base.buildings.Prison = makeBuilding('Prison', 11); // D-0428, D-1063: the pens (the Prison's) open captive Unknowns
     expect(ticketKinds(s)).toEqual(['recruit', 'captive', 'material']);
     const kinds = new Set<string>();
-    s.base.output.Market = 3; // a Trader worked the stall: more Unknowns, premiums too (D-0795)
-    for (let i = 0; i < 3000; i++) for (const w of restockMarket(s)) if (w.ticket) kinds.add(w.ticket.kind);
+    for (let i = 0; i < 3000; i++) kinds.add(drawKind(s)); // D-1138: the stall sells no Unknowns now; the free Unknown's kind draw
     expect(kinds.has('material')).toBe(true);
     expect(kinds.has('relic' as never)).toBe(false);
   });
