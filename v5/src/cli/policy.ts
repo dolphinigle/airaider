@@ -207,6 +207,13 @@ export const HABITS = {
   // its gatherers will not make by then is bought at the stall before the winter price, that food's gold is kept from other buys, and no
   // slot copy nobody would fill is bought for it. false: E-0376's fed-share stockpile (one bundle's gold kept), the habit before D-1130
   winterStock: true,
+  // D-1140 (balance.md section 5's walkthrough buys the Work Yard's clay yield at Lv 1 and the Market at Lv 2): every purchase pays two of
+  // its cost tier's materials (wood + clay on the Halls and Yard lines, wood + stone on the Works line), so a player gets a source of each
+  // before it runs out: a material no standing building makes and the stall does not sell has its source (a yield of it at a standing
+  // building, else the Market) bought as a top buy, every other buy leaves that source its materials, and the tier's own materials are
+  // made like the next tier's. false: the habit before D-1140 (seeds 2 and 3 spent the opening's clay on seven buildings in week 2, never
+  // bought the clay yield, built nothing more and lost every merc over Drink and Food with 250-390 gold idle)
+  materialSource: true,
   // D-0449 to D-0452: the five basic rations (every merc draws Food, Drink, Hygiene, Clothing and Medicine from the stock from week 1;
   // Food and Drink short three weeks in a row and a merc leaves; every Medicine good out and the wounded stay wounded)
   rationPush: { Drink: 70, Medicine: 45, Hygiene: 30, Clothing: 25 } as Record<string, number>, // the research, build or yield node that first makes a need's ration good scores this much more (Food: foodBasePush)
@@ -1005,14 +1012,17 @@ function prestigeAct(s: GameState): Act | null {
       ?? [...es].reverse().find(x => !x.disabled && !essential(s, x));
     return e ? listed(s, { screen: 'research' }, { t: 'disable', entry: e.id }) : null;
   }
-  const target = (c: Candidate | null | undefined): c is Candidate => !!c && c.kind === 'research' && category(c.building) === 'Prestige';
+  // D-1140: or the re-enable of a standing Prestige building's research (a dip switched it off, so its worker earns nothing): seed 5 sat at
+  // held 12 of 12 from week 37 to 60 with the Garden and the Guild Hall dark and staffed, every free point gone, no entry left to free
+  const enablesPrestige = (c: Candidate): boolean => { if (!HABITS.materialSource || c.kind !== 'enable') return false; const e = es.find(x => x.id === c.building); return !!e && e.kind === 'research' && category(e.building) === 'Prestige' && !!s.base.buildings[e.building]; };
+  const target = (c: Candidate | null | undefined): c is Candidate => !!c && ((c.kind === 'research' && category(c.building) === 'Prestige') || enablesPrestige(c));
   const walled = (c: Candidate | null | undefined): c is Candidate => target(c) && c.short.join() === 'Prestige';
   const free = s.base.prestige.held - inUse, freeing = es.some(e => e.disabled && e.week === s.week && e.cost <= free);
   // the buy (D-0631): with an entry off (freed this plan, or by a dip), a Prestige building's research the free Prestige covers
   // comes before any re-enable spends it: the building earns the entries back
   if (es.some(e => e.disabled)) {
     const r = rawCandidates(s).find(c => target(c) && !c.short.length);
-    const a = r && listed(s, { screen: 'research' }, { t: 'research', building: r.building });
+    const a = r && (r.kind === 'enable' ? listed(s, { screen: 'research' }, { t: 'enable', entry: r.building }) : listed(s, { screen: 'research' }, { t: 'research', building: r.building }));
     if (a) return a;
   }
   // the free: the goal (or, while freed Prestige is unspent, the purchase it was freed for), only when the entries that may go cover it
@@ -2075,6 +2085,7 @@ function wantedGoodsNow(s: GameState): Set<string> {
     for (const i of needItems(need)) if (i.tier <= bs.tier + 1) i.goods.forEach(g => out.add(g));
   }
   for (const g of tierMaterials(Math.min(4, top + 1))) out.add(g); // D-1136: the next cost tier's materials over every line
+  if (HABITS.materialSource) for (const g of tierMaterials(top)) out.add(g); // D-1140: and this tier's (every purchase at hand pays them)
   for (const g of itemGoods(s)) out.add(g); // D-0993: the battle items' goods, so their makers are researched
   return out;
 }
@@ -2087,7 +2098,39 @@ const servedGoods = (s: GameState): Set<string> => memo(SERVED, s, () => new Set
 function nowGoods(s: GameState): Set<string> {
   const out = servedGoods(s), top = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
   for (const g of tierMaterials(Math.min(4, top + 1))) out.add(g); // D-1136: the next cost tier's materials over every line
+  if (HABITS.materialSource) for (const g of tierMaterials(top)) out.add(g); // D-1140: and this tier's
   return out;
+}
+/**
+ * D-1140: the cost tier's materials the company has no way to get more of: no standing building makes it (a worked building's goods
+ * and yields) and the stall does not sell it. Their source is a top buy (materialSource) and its materials are kept (keepsGoods).
+ */
+const UNMADE = new WeakMap<GameState, Set<string>>();
+/** D-1140: the cost tier's materials no standing building makes: a yield of one at a standing building is a top buy (nodeScore), the
+ *  stall or not (the walkthrough buys the clay yield at Lv 1: a unit at the stall is 15 gold, the yield makes it for a hand's week). */
+function unmade(s: GameState): Set<string> {
+  if (!HABITS.materialSource) return new Set();
+  return memo(UNMADE, s, () => {
+    const top = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
+    const made = new Set(Object.values(s.base.buildings).flatMap(b => (b.jobs.length ? unlockedGoods(s, b) : [])));
+    return new Set(tierMaterials(top).filter(g => !made.has(g)));
+  });
+}
+const unsourced = (s: GameState): Set<string> => new Set([...unmade(s)].filter(g => !onStall(s, g)));
+/** D-1140: can a standing building be given a yield of this good (the Work Yard's clay)? Else the stall is its source. */
+const yieldable = (s: GameState, g: string): boolean => Object.values(s.base.buildings).some(b => b.jobs.length > 0 && treeOf(b.name).some(n => n.kind === 'yield' && n.good === g));
+/** D-1140: a buy that gives an unsourced material a source: its yield at a standing building, or the Market's research and build for one no standing building can yield. */
+function materialSource(s: GameState, c: { kind: string; building: string; node?: string }): boolean {
+  const un = unsourced(s);
+  if (!un.size) return false;
+  if (c.kind === 'node') { const n = treeOf(c.building).find(x => x.id === c.node); return n?.kind === 'yield' && !!n.good && un.has(n.good); }
+  return c.building === MARKET && (c.kind === 'research' || c.kind === 'build') && [...un].some(g => !yieldable(s, g));
+}
+/** D-1140: the cheapest material source the goal list holds, whose materials, Prestige and gold every other buy leaves (buyAct, keepsGoods). */
+function materialNext(s: GameState): Candidate | null {
+  if (!unsourced(s).size) return null;
+  const src = candidates(s).filter(c => (c.kind === 'build' || c.kind === 'node') && materialSource(s, c));
+  return src.sort((a, b) => a.wp - b.wp || a.gold - b.gold)[0] ?? null;
 }
 /** Can the base make (or does it hold) this good? */
 const makes = (s: GameState, g: string): boolean => (s.stock[g] ?? 0) > 0.5 || memo(UNLOCKED, s, () => new Set(Object.values(s.base.buildings).flatMap(b => unlockedGoods(s, b)))).has(g);
@@ -2333,7 +2376,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   // ... or a halt is forecast (the stall sells food all winter: seed 10 had no Market, 150 gold and a merc leaving over Food in week 11)
   // D-1130: whatever the gold idles: the winter's food lacks what the gatherers will make, and only the stall sells it (seed 2 met its
   // first winter with no Market, 0.8 vegetables and 86 gold, and emptied by week 15 with 200 gold)
-  else if (id === 'Market') v = HABITS.winterStock && winterKeep(s) > 0 ? HABITS.marketOutWant : s.gold > HABITS.pileWeeks * weeklyWages(s) ? ([...rationDraws(s).keys()].some(g => (s.stock[g] ?? 0) < 0.05) || winterKeep(s) > 0 ? HABITS.marketOutWant : 45) : 20;
+  else if (id === 'Market') v = (HABITS.winterStock && winterKeep(s) > 0) || materialSource(s, { kind: 'research', building: id }) ? HABITS.marketOutWant : s.gold > HABITS.pileWeeks * weeklyWages(s) ? ([...rationDraws(s).keys()].some(g => (s.stock[g] ?? 0) < 0.05) || winterKeep(s) > 0 ? HABITS.marketOutWant : 45) : 20;
   // E-0355 (D-0808: Materials drop only once it stands): the Forge once two Prestige buildings stand (+ forgeWant): at the default 10 and
   // the no-hands cut it was researched on 1 of 6 seeds by week 120
   else if (id === FORGE) v = prestigeBuilt >= 2 ? 35 : 0;
@@ -2454,7 +2497,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
       if (n.id === PLACE_NODE) return placeWanted(s, b) ? HABITS.placeWant : 0; // D-1016: the place upgrade once the staffing would put a hand there
       if (n.id && /^special:portions\d$/.test(n.id) && need) { const us = isDread(need) ? s.roster.thralls : s.roster.mercs; return us.some(m => m.level < P.roster.maxLevel && xpBar(m).blocked) ? HABITS.liftWant : 25; } // D-0929
       return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : b === FORGE ? forgeUpgradeScore() : n.id === BEDS_NODE ? HABITS.bedsWant : n.id === INN_SEEK_NODE && seekWanted(s) ? 50 : n.id === INN_SEEK_NODE ? 25 : 15; // D-0799: the forge and the beds are upgrades; D-0939: the Race and Gender notices a spare buy (no balance reason)
-    case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && itemGoods(s).has(n.good) ? HABITS.itemYieldWant : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now; D-0993: a battle item's
+    case 'yield': return n.good && (rationMakers(s).has(`${b}|yield:${n.good}`) || unmade(s).has(n.good)) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && itemGoods(s).has(n.good) ? HABITS.itemYieldWant : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now; D-0993: a battle item's
     case 'toggle': {
       // a need item whose goods sit in stock is Morale for everyone next week, for a small price (E-0039 r2: games, coal,
       // planks and water piled while their items waited behind tier steps and rooms)
@@ -2506,6 +2549,7 @@ export function candidates(s: GameState): Candidate[] {
     if (makers.has(c.building) && pushes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
     // D-0426: Food short of the winter stockpile or eaten faster than made: another hand on its maker (a slot copy, the building), or the Market (food all winter)
     if (pinchSource(s, c)) { c.score += HABITS.wallPush; c.serves = true; }
+    if (materialSource(s, c)) c.serves = true; // D-1140: a material's source is never held back by saving for another goal
     if (held && moraleBuy(s, c)) { c.score += HABITS.moraleWallPush; c.serves = true; }
     // E-0376 round 5 gate: the board's Medium card is the row's weekly quest in T1-T2 (balance-numbers.md key table), so saving for another
     // goal never holds its upgrade back (seed 3 quested easy for 15 weeks while its gold waited on other goals)
@@ -2821,7 +2865,14 @@ const pinchGold = (s: GameState): number => { const n = pinchNext(s); return n &
  * hands, the Library stood empty, Prestige fell and dimmed the water yield, and mercs left over Drink).
  */
 function keepsGoods(s: GameState, c: { kind: string; building: string; node?: string; ration?: string; wp: number; materials: string[] }): boolean {
-  if (!c.wp || leaveSource(s, c) || leaveMaker(s, c) || (c.building === 'Dormitory' && c.node === 'room')) return true;
+  if (!c.wp) return true;
+  // D-1140: every buy but the source itself leaves an unsourced material's source its materials (the last clay buys the clay yield)
+  const mat = materialSource(s, c) ? null : materialNext(s);
+  if (mat && c.materials.some(g => mat.materials.includes(g))) {
+    const after = { ...s.stock }; for (const { good, units } of materialUnits(c.materials, c.wp)) after[good] = (after[good] ?? 0) - units;
+    if (coveredWp({ stock: after }, mat.materials, mat.wp) < mat.wp - 1e-9) return false;
+  }
+  if (leaveSource(s, c) || leaveMaker(s, c) || (c.building === 'Dormitory' && c.node === 'room')) return true;
   const next = pinchNext(s);
   if (!next || !c.materials.some(g => next.materials.includes(g))) return true;
   // D-1136: what this buy takes of each shared material, against the next goal's share of it
@@ -2854,9 +2905,11 @@ function buyAct(s: GameState): Act | null {
   // D-0440: the food base is saved for however far off (past HABITS.saveWeeks): its Prestige, and below its gold nothing else buys
   const fb = foodBaseGoal(s);
   if (fb?.short.includes('Prestige')) reserved.add('Prestige');
+  const mat = materialNext(s); // D-1140: an unsourced material's source keeps its Prestige and gold from every other buy (its materials: keepsGoods)
   for (const c of cs) {
     if (c.short.length) continue;
     if ((c.gold > 0 && !keepsGold(s, c, c.gold)) || !keepsGoods(s, c)) continue;
+    if (mat && c !== mat && !materialSource(s, c) && ((c.prestige > 0 && c.prestige > prestigeFree(s) - mat.prestige) || (c.gold > 0 && s.gold - c.gold < mat.gold))) continue;
     // D-1079: a research holds Prestige until its building stands: a player researches what it can build now (its build's gold kept), not
     // every root at once (seed 3 researched nine in week 2, its Prestige full, and the water yield waited to week 10)
     if (c.kind === 'research' && category(c.building) !== 'Prestige' && !keepsGold(s, c, buildCost(c.building).gold)) continue;
@@ -2975,8 +3028,12 @@ function marketAct(s: GameState): Act | null {
     // E-0376 round 5 gate: a build material the top goal lacks while the stock holds under one price's worth (wood at 0 held every T1 buy
     // for 7 weeks while gold piled, seed 3) is bought with the gold past the reserve: the goal cannot be bought without it, so its gold waits
     const out = have * goodValueOf(g) < (goal?.wp ?? 0);
-    const act = (): Act | null => stallBuy(s, g, lot);
-    if (lacks.has(g) && s.gold - price >= (out ? goldReserve(s) : goldReserve(s) * 2 + (goal?.gold ?? 0))) { const a = act(); if (a) return a; }
+    const act = (qty = lot): Act | null => stallBuy(s, g, qty);
+    // D-1140: the units the goal still lacks of it, whole (the stall sells any amount: a lot of five at 15 gold a unit took the whole
+    // week's quest pay for the 0.35 wood a T1 purchase needs, seed 1)
+    const need = (): number => { const u = goal ? materialUnits(goal.materials, goal.wp).find(x => x.good === g)?.units ?? 0 : 0; return Math.max(1, Math.ceil(u - have - 1e-9)); };
+    if (HABITS.materialSource && lacks.has(g)) { const q = need(); if (s.gold - stallCost(s, g, q) >= (out ? goldReserve(s) : goldReserve(s) * 2 + (goal?.gold ?? 0))) { const a = act(q); if (a) return a; } }
+    else if (lacks.has(g) && s.gold - price >= (out ? goldReserve(s) : goldReserve(s) * 2 + (goal?.gold ?? 0))) { const a = act(); if (a) return a; }
     // a used good the base is out of, keeping the gold a gold-short goal saves (E-0044); D-0458 (D-0456 item 1): a good only a ration
     // whose shortage costs nothing draws (linen before the Laundry) is not a use (X1: the rule held only while the goal saved gold)
     if (used.has(g) && !freeRationOnly(s, g) && have < 1 && s.gold - price >= goldReserve(s) * 2 + saving) { const a = act(); if (a) return a; }
@@ -3030,6 +3087,8 @@ function rationAct(s: GameState): Act | null {
     // costs (seed 101: the Food bundle took the water yield's gold, the yield waited three weeks and a starter left over Drink)
     const other = need === 'Food' ? drinkBaseGold(s) : need === 'Drink' ? (foodBaseGoal(s) ? foodMakerGold(s) : 0) : 0;
     if (now >= draw && s.gold - cost < keep + other) continue;
+    // D-1140: the units the rule wants (its weeks of the draw less the stock and this week's making), whole; the winter's lack in lots (winterBundles)
+    if (HABITS.materialSource && !winter) return stallBuy(s, g, Math.max(1, Math.ceil(want - now - 1e-9))) ?? c;
     return c;
   }
   return null;
