@@ -12,9 +12,7 @@
 
 ## Next
 
-## Next
-
-- **NOW: the goods for the real game (D-1103 points 507-605).** Settled: 112 goods, tiers and recipes, the default company's needs, Quarters, 98 toggles, materials (points 555-596). Page: https://claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq; its Buildings tab is the one source for buildings (D-1135). Faction goods = their production buildings' goods (point 599). Next: the paper rebalance, then the build (ports the page and factions.ts goodsFrom; research opens with any Prestige building, point 557). Relic Types reworked: nine, one a workshop, flavour subtypes (points 601-605, relics.md section 10; built with the goods). Republish later: Relationships.
+- **NOW: the goods for the real game (D-1103 points 507-606).** Settled: goods, needs, toggles, faction goods (555-600), relic Types (601-605, relics.md 10). Page: https://claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq (Buildings tab: D-1135). Order: (1) the paper reads PLAN, DEFAULT and BLD from the page; (2) audit the paper for every tunable the new goods touch (open: the thralls' Terror per good); (3) the pass, from the Core Balancing Table and the opening walkthrough: Quarters so the table holds (point 606), units, recipe and toggle amounts, decay and materials (Claude's); (4) zero-context audit, apply; (5) the build: port the page, the Atelier, Scriptorium, Brewery, Quarters and the Maid, renames, workshops at T1, research from any Prestige building, factions' goodsFrom, the nine relic Types, retire the page's v5 arrays; (6) the designer plays. Republish later: Relationships.
 - **The presentation is designed and approved; the plan is next (D-1103 points 175-197).**
   - **The page:** [design/presentation.md](design/presentation.md), with links to every mock. **The plan:** [design/presentation-plan.md](design/presentation-plan.md).
   - **The order (point 199):** locations, then skill-check places, then the effects system (tried on enemies first). Claude does not look at generated images (point 197); Claude's own gpt-image spend is capped at $2 (point 200).
