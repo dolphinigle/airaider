@@ -5,7 +5,7 @@
 // length and cap of 2, the board's and the office's faction deals, and a win paying the favour.
 import { describe, expect, it } from 'vitest';
 import { P, newGame, workW } from '../src/engine';
-import type { GameState, Merc, Quest, RelationEvent } from '../src/engine/types';
+import type { GameEvent, GameState, Merc, Quest, RelationEvent } from '../src/engine/types';
 import { makeBuilding } from '../src/engine/base';
 import { seedRng } from '../src/engine/rng';
 import { fightLine, fightMerc } from '../src/engine/fight';
@@ -122,8 +122,22 @@ describe('weird mods (D-1103 points 402-407)', () => {
 });
 
 describe('relation events (D-1103 points 387-393, 488)', () => {
+  // D-1153 (D-1103 point 645: "faction events should only proc after you build embassy"): none before the Embassy stands
+  it('no relation event before the Embassy (400 weeks, 6 seeds); once it stands they come', () => {
+    for (let seed = 1; seed <= 6; seed++) {
+      const s = newGame({ seed }), ev: GameEvent[] = [];
+      for (let w = 1; w <= 400; w++) { s.week = w; expect(relationWeek(s, ev), `seed ${seed} week ${w}`).toEqual([]); }
+      expect(relationsOf(s)).toEqual([]);
+      expect((s.events?.log ?? []).filter(e => e.poster === 'factions')).toEqual([]);
+      s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20);
+      let n = 0;
+      for (let w = 401; w <= 600; w++) { s.week = w; n += relationWeek(s, ev).length; }
+      expect(n, `seed ${seed}`).toBeGreaterThan(0);
+    }
+  });
   it('a 1-in-24 chance a week while fewer than 2 run; forecast 3 weeks ahead, 8-12 weeks long; a conflict ends with a winner', () => {
     const s = newGame({ seed: 5 }), news: string[] = [], seen: RelationEvent[] = [];
+    s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20); // D-1153 (point 645): relation events only once the Embassy stands
     for (let w = 1; w <= 400; w++) {
       s.week = w;
       for (const l of relationWeek(s, [])) news.push(`week ${w}: ${l}`);

@@ -294,16 +294,19 @@ export function checkRules(D, C, ops) {
   // R110: the director's star scheme (D-0406's own 3/8 a star and 10 weeks a star) on the Event list's stars, as written
   for (const pool of ['bad', 'good']) for (const [k, w] of Object.entries(X.scheme[pool])) if (!close(EP.weights[pool][k], w, 0.005)) bad('R110', `the ${pool} ${k} weight is ${EP.weights[pool][k]}, the star scheme's ${w}`, `balance-apply (events.weights.${pool}.${k})`);
   for (const pool of ['bad', 'good']) for (const [k, g] of Object.entries(X.scheme.gate[pool])) if (EP.minWeek[pool][k] !== g) bad('R110', `the ${pool} ${k} gate is week ${EP.minWeek[pool][k]}, the star scheme's ${g}`, `balance-apply (events.minWeek.${pool}.${k})`);
-  // R111: the director's chain on paper reproduces its own closed form (no gate moving: bad q / (1 + q) a week, at least the good roll's q)
-  { const Wb = sum0(Object.entries(X.badW).filter(([k]) => k !== 'moodBad').map(([k, w]) => (k === 'marketBad' ? w * (1 - X.halt) : w))), qb = (EP.perRollChance.bad * Wb) / (Wb + EP.noneWeight);
-    for (const x of X.tiers.slice(2)) { const cs = x.dir; if (!close(cs.bad, qb / (1 + qb), 0.01) || cs.good < EP.perRollChance.good * 0.9) bad('R111', `T${x.t}: the director's chain deals ${r2(cs.bad)} bad events a week, its closed form ${r2(qb / (1 + qb))}`, 'derive.mjs 13c'); } }
+  // R111 (D-1153): the director's one roll on paper: from FIRST_EVENT_WEEK an event on 1 - NO_EVENT_SHARE of the weeks (bad, good and mood
+  // add to it), bad at pb / (1 + pb) with pb = e sb / (sb + sg + sm), the 0.2 and the 10 as written in P.events
+  { const e = 1 - T.NO_EVENT_SHARE, S = EP.sides, pb = (e * S.bad) / (S.bad + S.good + S.mood);
+    if (EP.noEventShare !== T.NO_EVENT_SHARE || EP.firstWeek !== T.FIRST_EVENT_WEEK) bad('R111', `P.events has noEventShare ${EP.noEventShare} and firstWeek ${EP.firstWeek}, the designer's ${T.NO_EVENT_SHARE} and ${T.FIRST_EVENT_WEEK}`, 'balance-apply (events.noEventShare, events.firstWeek)');
+    for (const x of X.tiers) { const cs = x.dir; if (!close(cs.bad, pb / (1 + pb), 0.01) || !close(cs.bad + cs.good + X.rate.mood, e, 0.01)) bad('R111', `T${x.t}: the director deals ${r2(cs.bad)} bad and ${r2(cs.good + X.rate.mood)} other events a week, its closed form ${r2(pb / (1 + pb))} bad and ${r2(e)} in all`, 'derive.mjs 13c'); } }
   // R112: the escape's weight is the derivation's, and the chain deals it 1 in ESCAPE_WEEKS (5%) from T2
   if (!close(EP.weights.bad.escape, X.escapeW, 0.005)) bad('R112', `the escape's weight is ${EP.weights.bad.escape}, the derivation's ${X.escapeW}`, 'balance-apply (events.weights.bad.escape)');
   for (const x of X.tiers.slice(1)) { const e = x.dir.byBad.escape ?? 0; if (!close(e, 1 / T.ESCAPE_WEEKS, 0.05)) bad('R112', `T${x.t}: the escape comes 1 in ${r2(1 / Math.max(1e-9, e))} weeks, not the designer's ${T.ESCAPE_WEEKS}`, 'events.weights.bad.escape'); }
   // R113: a debtor raids 1 in DEBT_RAID_WEEKS on average, its card standing to its deadline
   if (!close(C.P.threats.debtChance, X.debtChance, 1e-6)) bad('R113', `threats.debtChance is ${r2(C.P.threats.debtChance)}: a debtor every ${r2(1 / C.P.threats.debtChance + C.P.threats.raidWeeks - 1)} weeks, not the designer's ${T.DEBT_RAID_WEEKS}`, 'balance-apply (threats.debtChance)');
-  // R114: the raids start at "about week 10" (the rung P.threats.raidFromRungs pays between weeks 8 and 12 on the paper's ladder)
-  if (X.first.week < 8 || X.first.week > 12) bad('R114', `the raid clock opens at week ${X.first.week} (rung ${X.first.rung}), not about week 10`, 'P.threats.raidFromRungs');
+  // R114 (D-1153, D-1103 points 637-638): the raid clock opens at the Prestige the table holds at Lv 6, and a raid takes RAID_TAKE x its pay
+  if (C.P.threats.raidFromHeld !== X.raidFromHeld) bad('R114', `threats.raidFromHeld is ${C.P.threats.raidFromHeld}, the table's held at Lv ${X.first.level} ${X.raidFromHeld}`, 'balance-apply (threats.raidFromHeld)');
+  if (C.P.threats.raidTake !== T.RAID_TAKE) bad('R114', `threats.raidTake is ${C.P.threats.raidTake}, the designer's ${T.RAID_TAKE}`, 'balance-apply (threats.raidTake)');
   // R116: company mood is about even (good and bad evenly, D-1103 point 494): its expected points a merc-week within +-0.1
   if (Math.abs(X.mood.perMerc) > 0.1) bad('R116', `company mood gives ${r2(X.mood.perMerc)} points a merc-week, not about 0`, 'P.events.mood / the mood rows');
   // R117: every quest danger pays its threat's share on one fight: the threat on R95's budget (the foes' HP) equals its pay (on 2-3 fights the

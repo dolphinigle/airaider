@@ -117,7 +117,11 @@ export function writes(D, C) {
     { path: 'events.minWeek.good.outputHuge', value: D.events.scheme.gate.good.outputHuge, cite: `${doc('events')}: R110` },
     { path: 'events.minWeek.good.refugees', value: D.events.scheme.gate.good.refugees, cite: `${doc('events')}: R110` },
     { path: 'events.weights.bad.escape', value: D.events.escapeW, cite: `${doc('events')}: R112` },
+    { path: 'events.noEventShare', value: T.NO_EVENT_SHARE, cite: `the designer's target (D-1103 point 635, D-1153): "sometimes can be no events too (liek 20% of the time or something?)"` },
+    { path: 'events.firstWeek', value: T.FIRST_EVENT_WEEK, cite: `the designer's target (D-1103 point 635, D-1153): "events should only start from like week 10"` },
     { path: 'threats.debtChance', value: D.events.debtChance, cite: `${doc('events')}: R113` },
+    { path: 'threats.raidFromHeld', value: D.events.raidFromHeld, cite: `${doc('events')}: R114, the Prestige held on the table at Lv 6, the T1 peak (D-1103 point 637, D-1153)` },
+    { path: 'threats.raidTake', value: T.RAID_TAKE, cite: `the designer's target (D-1103 point 638, D-1153): "losing a raid should be 2x its pay"` },
     { path: 'events.dreadFogRewards', value: D.events.dreadFogRewards, cite: `${doc('events')}: R117, rewards +(1 / dreadFogHp - 1): half HP is x 2 the threat (R101: HP x damage), so x 2 the pay a budget keeps the share (D-1129)` },
     { path: 'contracts.supplyMult', value: D.supplyMult, cite: `${doc('office')}: a Supply pays halfway between a good's value and its stall price, (1 + the goods markup) / 2 by the good's tier (D-1085)`, from: A },
   ];

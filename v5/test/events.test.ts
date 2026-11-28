@@ -84,30 +84,33 @@ describe('D-1126: the tables (the Event list tab, as reviewed)', () => {
 });
 
 describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
-  it('weeks 1 and 2 nothing; week 3 one good event; week 4 nothing; week 5 one bad event (never a strong one), forecast at week 4', () => {
+  // D-1153 (D-1103 point 635: "events should only start from like week 10"): D-0406's scripted weeks 3 and 5 are gone; the caused events
+  // (the calendar's Winter Comes at week 9) still come
+  it('no random event before week 10; the first may come at week 10, its rumour at week 9; the calendar still posts before it', () => {
+    let at10 = 0;
     for (let seed = 1; seed <= 20; seed++) {
-      const s = newGame({ seed }), w = starts(s, 5);
-      expect(w[2], `seed ${seed}`).toEqual([]);
-      expect(w[3]).toHaveLength(1); expect(EVENT_BY_ID[w[3]![0]!]!.good).toBe(true);
-      expect(w[4]).toEqual([]);
-      expect(w[5]).toHaveLength(1); expect(EVENT_BY_ID[w[5]![0]!]!.good).toBe(false);
-      expect(EVENT_BY_ID[w[5]![0]!]!.key).not.toBe('outputStrong');
-      const rumour = s.events.log!.find(e => e.id === 'rumour')!;
-      expect([rumour.paper, rumour.about]).toEqual([4, { event: w[5]![0], week: 5 }]); // forecast one week ahead, and it came true
+      const s = newGame({ seed }), w = starts(s, 10);
+      for (let wk = 2; wk <= 9; wk++) expect(w[wk], `seed ${seed} week ${wk}`).toEqual([]);
+      expect(w[10]!.length).toBeLessThanOrEqual(1);
+      if (w[10]!.length) at10++;
+      for (const r of s.events.log!.filter(e => e.id === 'rumour')) expect(r.about!.week, `seed ${seed}`).toBeGreaterThanOrEqual(P.events.firstWeek);
+      expect(s.events.log!.some(e => e.id === 'cal.winter' && e.week === 9), `seed ${seed}: Winter Comes`).toBe(true);
     }
+    expect(at10).toBeGreaterThan(10); // about 80% of the seeds
   });
-  it('played through the real flow: the history lines carry the events of weeks 3 and 5', () => {
+  it('played through the real flow: nothing random in weeks 1-9, the history lines carry the events from week 10', () => {
     let s = newGame({ seed: 4 }), guard = 0, checked = 0;
-    while (s.week <= 6 && guard++ < 3000) {
+    while (s.week <= 16 && guard++ < 8000) {
       s = step(s, autoPick(s, choices(s))!.cmd).state;
       // the prepared week (D-0721) carries the start's posts into the real log: the week's headlines and its memories are there
-      if (s.phase === 'plan' && s.events.active.length) { checked++; expect(eventBanner(s).map(b => b.id)).toEqual(expect.arrayContaining(s.events.active.map(a => a.id))); expect(s.chronicle!.filter(e => e.kind === 'event' && e.week === s.week && !String(e.about?.ref).startsWith('threat.')).map(e => e.about?.ref)).toEqual(s.events.active.map(a => a.id)); } // D-1144: the opening's held reaches the raid clock's rung by week 7, so a raid's threat line (its own post) shares the week
+      if (s.phase === 'plan' && s.events.active.length) { checked++; expect(eventBanner(s).map(b => b.id)).toEqual(expect.arrayContaining(s.events.active.map(a => a.id))); expect(s.chronicle!.filter(e => e.kind === 'event' && e.week === s.week && (EVENT_BY_ID[String(e.about?.ref)] || String(e.about?.ref).startsWith('key.'))).map(e => e.about?.ref)).toEqual(s.events.active.map(a => a.id)); } // the director's and the milestones' memories (D-1153: played to week 16, the calendar's and the threats' posts share their weeks)
     }
     expect(checked).toBeGreaterThan(0);
     const ev = (w: number): string[] => s.history.find(h => h.week === w)!.events!.filter(id => !id.startsWith('key.'));
-    expect(ev(1)).toEqual([]); expect(ev(2)).toEqual([]); expect(ev(4)).toEqual([]);
-    expect(ev(3)).toHaveLength(1); expect(EVENT_BY_ID[ev(3)[0]!]!.good).toBe(true);
-    expect(ev(5)).toHaveLength(1); expect(EVENT_BY_ID[ev(5)[0]!]!.good).toBe(false);
+    for (let w = 1; w <= 9; w++) expect(ev(w), `week ${w}`).toEqual([]);
+    const later = [10, 11, 12, 13, 14, 15, 16].map(ev);
+    for (const e of later) expect(e.length).toBeLessThanOrEqual(1);
+    expect(later.filter(e => e.length).length).toBeGreaterThan(0);
   });
   it('every bad event is forecast by a rumour as far ahead as its forecast, and every forecast comes true (6 seeds x 120 weeks)', () => {
     let bad = 0;
@@ -129,20 +132,34 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
     }
     expect(bad).toBeGreaterThan(100);
   });
-  it('from week 6: bad events keep P.events.spacing apart, no three weeks pass without an event, one event a target a week', () => {
+  // D-1153 (D-1103 point 635: "yes one random event a week AT MOST"): was two rolls a week and a third for company mood, with a forced good
+  // event on the third quiet week
+  it('at most one random event a week (company mood included), none before week 10; bad events keep P.events.spacing apart', () => {
     for (let seed = 1; seed <= 6; seed++) {
       const w = starts(mid(seed, 2), 200);
-      let lastBad = 0, lastAny = 0;
+      let lastBad = 0;
       for (let wk = 3; wk <= 200; wk++) {
-        // D-1127: the mood roll is its own (point 494): its events never count in the bad and good rolls' spacing
+        // D-1127: company mood's events never count in the bad side's spacing
         const all = w[wk]!.map(id => EVENT_BY_ID[id]!), act = all.filter(e => !e.mood);
-        expect(new Set(all.map(e => e.target)).size).toBe(all.length);
-        if (wk >= 6) expect(wk - lastAny, `seed ${seed} week ${wk}`).toBeLessThanOrEqual(P.events.spacing.maxQuietWeeks);
-        if (act.some(e => !e.good)) { if (wk > 5) expect(wk - lastBad).toBeGreaterThanOrEqual(P.events.spacing.badGapWeeks); lastBad = wk; }
-        if (act.length) lastAny = wk;
-        expect(new Set(act.map(e => e.target)).size).toBe(act.length);
+        expect(all.length, `seed ${seed} week ${wk}`).toBeLessThanOrEqual(1);
+        if (wk < P.events.firstWeek) expect(all).toEqual([]);
+        if (act.some(e => !e.good)) { expect(wk - lastBad).toBeGreaterThanOrEqual(P.events.spacing.badGapWeeks); lastBad = wk; }
       }
     }
+  });
+  it('the one roll deals no event on about P.events.noEventShare (0.2) of the weeks from week 10, and the sides in their weights (a statistical unit test of the roll)', () => {
+    let weeks = 0, none = 0, bad = 0, good = 0, mood = 0;
+    for (let seed = 1; seed <= 20; seed++) {
+      const w = starts(mid(seed, 9), 160);
+      for (let wk = 10; wk <= 160; wk++) { weeks++; const e = w[wk]!.map(id => EVENT_BY_ID[id]!); if (!e.length) none++; else if (e[0]!.mood) mood++; else if (e[0]!.good) good++; else bad++; }
+    }
+    expect(none / weeks).toBeGreaterThan(0.17); expect(none / weeks).toBeLessThan(0.23);
+    // the paper's closed form (balance.md R111): the bad side open on 1 / (1 + pb) of the weeks, pb = 0.8 x 0.3 / 0.95
+    const { bad: sb, good: sg, mood: sm } = P.events.sides, e = 1 - P.events.noEventShare, pb = (e * sb) / (sb + sg + sm);
+    expect(bad / weeks).toBeGreaterThan(pb / (1 + pb) - 0.03); expect(bad / weeks).toBeLessThan(pb / (1 + pb) + 0.03);
+    const goodRate = (e * sg / (sb + sg + sm) + pb * (e * sg / (sg + sm))) / (1 + pb);
+    expect(good / weeks).toBeGreaterThan(goodRate - 0.04); expect(good / weeks).toBeLessThan(goodRate + 0.04);
+    expect(mood / weeks).toBeGreaterThan(0.13); expect(mood / weeks).toBeLessThan(0.23);
   });
   it('no calm (D-1131, D-1103 point 502): a hard week (a lost quest, an injury, debt) draws the same events as any week', () => {
     const ahead = (hard: boolean): string[] => {
@@ -164,7 +181,7 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
   it('scarier is rarer and later: the type weights order the picks; -100% from week 20, the 4½★ catastrophe from 35 (D-1129, balance.md R110: 10 weeks a star)', () => {
     const count = (week: number, good: boolean): Record<string, number> => {
       const c: Record<string, number> = {}, s = mid(1, week);
-      for (let i = 0; i < 2000; i++) { s.rng = seedRng(i + 1); const e = pickEvent(s, good, new Set(), false); if (e) c[e.key] = (c[e.key] ?? 0) + 1; }
+      for (let i = 0; i < 2000; i++) { s.rng = seedRng(i + 1); const e = pickEvent(s, good, new Set()); if (e) c[e.key] = (c[e.key] ?? 0) + 1; }
       return c;
     };
     const late = count(40, false);
@@ -184,7 +201,7 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
   });
   it('a bad event is drawn only as far ahead as its forecast reaches (a catastrophe never with one week to go)', () => {
     const s = mid(1, 40);
-    for (let i = 0; i < 500; i++) { s.rng = seedRng(i + 1); expect(pickEvent(s, false, new Set(), false, 41, 1)?.key).not.toBe('outputDisaster'); expect(pickEvent(s, false, new Set(), false, 40, 0)).toBeNull(); }
+    for (let i = 0; i < 500; i++) { s.rng = seedRng(i + 1); expect(pickEvent(s, false, new Set(), 41, 1)?.key).not.toBe('outputDisaster'); expect(pickEvent(s, false, new Set(), 40, 0)).toBeNull(); }
   });
   it('fit: production events only on built buildings; thrall needs only with thralls; gifts need their room, the Forge, a free cell; rarer tickets their Prestige tier', () => {
     const s = newGame({ seed: 1 }); // Dormitory, Work Yard, War Room; the Work Yard staffed
@@ -192,7 +209,7 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
     for (let i = 0; i < 400; i++) {
       s.rng = seedRng(i + 1);
       for (const good of [false, true]) {
-        const e = pickEvent(s, good, new Set(), false)!, k = e.condition?.effect;
+        const e = pickEvent(s, good, new Set())!, k = e.condition?.effect;
         if (k?.kind === 'output') expect(k.building, e.id).toBe('Work Yard');
         expect(['drain', 'free', 'marketClosed'], e.id).not.toContain(k?.kind);
         expect(['free.material', 'free.captive', 'free.recruit.rare', 'free.recruit.top'], e.id).not.toContain(e.id);
@@ -206,7 +223,7 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
   it('determinism: the same seed and commands deal the same events; a saved state draws what the live one does', () => {
     const play = (): string[][] => {
       let s = newGame({ seed: 9 }), guard = 0;
-      while (s.week <= 14 && guard++ < 6000) s = step(s, autoPick(s, choices(s))!.cmd).state;
+      while (s.week <= 20 && guard++ < 9000) s = step(s, autoPick(s, choices(s))!.cmd).state; // D-1153 (point 635): to week 20, the random events start at week 10
       return s.history.map(h => h.events ?? []);
     };
     const a = play();
