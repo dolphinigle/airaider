@@ -47,9 +47,15 @@ const NONE: TrayDrag = {
 };
 export const useTrayDrag = (): TrayDrag => useContext(Ctx) ?? NONE;
 
-/** The drop target under a point (the ghost lets the pointer through). */
+/** The drop target under a point (the ghost lets the pointer through). D-1148: the whole stack under the point is read, so a part
+ *  drawn over a slot (a tile's ▲N or corner badges on a narrow cell, a toast) does not swallow the drop; an overlay layer (a modal,
+ *  a drawer) still ends the search, so nothing under a popup takes it. */
 function targetAt(x: number, y: number): DropAt | null {
-  const el = (document.elementFromPoint(x, y) as HTMLElement | null)?.closest<HTMLElement>('[data-drop]');
+  let el: HTMLElement | null = null;
+  for (const e of document.elementsFromPoint(x, y) as HTMLElement[]) {
+    el = e.closest<HTMLElement>('[data-drop]');
+    if (el || e.closest('.k-layer')) break;
+  }
   if (!el) return null;
   const d = el.dataset;
   if (d.drop === 'bench') return 'bench';
