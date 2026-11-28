@@ -48,6 +48,7 @@ function head(w: PlanWarning): { icon: string; title: string; tone: 'bad' | 'war
     case 'prestige': return { icon: '◆', title: `${w.dims?.length ?? 0} dim`, tone: 'warn' };
     case 'manpower': return { icon: '👥', title: `Over by ${mpText(w.n ?? 0)}: everyone −${w.of ?? 0} Lv`, tone: 'bad' };
     case 'ward': return { icon: '⛓', title: 'No room', tone: 'warn' }; // D-0857: a converted captive waits for a cell or room
+    case 'tiles': return { icon: '⚒️', title: '+ Tile', tone: 'warn' }; // D-1154: work past the tiles
   }
 }
 
@@ -79,6 +80,8 @@ export function Alert({ w, fix, s, cs, act, send, calendar, open }: { w: PlanWar
         <span className="wp-good" aria-hidden="true"><GoodIcon good={g.good} /></span><span className="wp-gname">{cap(g.good)}</span><b className="wp-gnum">{num(g.have)}/{num(g.need)}</b></span>)}</span>}
       {w.unmet && <span className="wp-agoods">{w.unmet.map(u => <span key={u.need} className="wp-goodrow" data-testid="alert-unmet" {...tip([`${u.need} unmet`, `−${u.penalty} Morale each`, u.names.join(', ')])}>
         <span className="wp-good" aria-hidden="true">{NEED_GLYPH[u.need] ?? '📦'}</span><span className="wp-gname">{u.need} unmet</span><b className="wp-gnum bad">🙂−{u.penalty}</b><span className="wp-gwho">{u.names.length > 3 ? `${u.names.length} mercs` : u.names.join(', ')}</span></span>)}</span>}
+      {w.wastes && w.wastes.length > 0 && <span className="wp-agoods">{w.wastes.map(x => <span key={x.building} className="wp-goodrow" data-testid="alert-tile-row" {...tip([x.building, `${num(x.unused)} WP of its work unused: no tile takes it`, 'Buy a tile on its card'])}>
+        <span className="wp-good" aria-hidden="true">⚒️</span><span className="wp-gname">{x.building}</span><b className="wp-gnum">{num(x.unused)} WP unused</b></span>)}</span>}
       {open && w.kind !== 'short' && <span className="wp-atext">{w.text}</span>}
       {w.kind === 'unstaffed' && <span className="wp-down" role="img" {...tip(['Morale falls', `${w.need} not served`])}>🙂▼</span>}
       {fix && <ChoiceBtn c={fix} send={send} kind="small">{fixWord(w)} ▸</ChoiceBtn>}

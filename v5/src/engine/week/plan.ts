@@ -10,6 +10,7 @@ import {
 } from '../base';
 import { OFFICE, loansOf } from '../contracts/read';
 import { hungerPreview, idleUnits, previewWeek, unmetText } from './index';
+import { tileWastes } from './views';
 import { NEED_BUILDING } from '../data';
 import { P } from '../params';
 import { forgeNote, lockText, maxHp, wardWarning } from '../roster';
@@ -23,7 +24,7 @@ export interface PlanRow { unit: string; name: string; thrall: boolean; kind: Pl
 /** Where a warning is fixed: the screen to open (and its id, a building's name). The UIs match it to the listed `open` choice. */
 export interface PlanFix { screen: ScreenName; id?: string; label: string }
 /** What a warning is about, for the GUI's alert cards (the same facts as `text`, as data: D-0467). */
-export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'forge' | 'control' | 'forecast' | 'idle' | 'unstaffed' | 'short' | 'lesson' | 'trainer' | 'squad' | 'offers' | 'prestige' | 'manpower' | 'ward';
+export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'forge' | 'control' | 'forecast' | 'idle' | 'unstaffed' | 'short' | 'lesson' | 'trainer' | 'squad' | 'offers' | 'prestige' | 'manpower' | 'ward' | 'tiles';
 /**
  * A warning: its sentence (`text`, both UIs' words) and the same facts as fields: `units` the unit ids involved, `need` and
  * `building`, `goods` short goods with have and need, `n` of `of` (a hunger streak of the leave ladder, a squad of its size, open
@@ -34,6 +35,8 @@ export interface PlanWarning {
   goods?: { good: string; have: number; need: number }[]; n?: number; of?: number; dims?: { label: string; eff: number }[];
   /** D-0637: on the short warning, each basic need this week leaves unmet: its Morale cost and the mercs (names) */
   unmet?: { need: string; penalty: number; names: string[] }[];
+  /** D-1154: on the tiles warning, each production building whose work runs past its tiles this week, with the WP unused */
+  wastes?: { building: string; unused: number }[];
 }
 export interface WeekPlan { rows: PlanRow[]; warnings: PlanWarning[]; counts: Record<PlanKind, number>; calendar: string; forecast: string | null } // D-0426: the season line and the winter forecast
 
@@ -113,6 +116,9 @@ export function weekPlan(s: GameState): WeekPlan {
     const dims = previewWeek(s).prestige.dims;
     if (dims.length) warnings.push({ text: `Prestige next week dims ${dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}`, fix: { screen: 'prestige', label: 'Prestige sources' }, kind: 'prestige', dims });
   }
+  // D-1154 (D-1103 point 636): the buildings whose work runs past their tiles this week, last so the wf links before it keep their numbers
+  const wastes = tileWastes(s);
+  if (wastes.length) warnings.push({ text: `Work wasted, no tile takes it: ${wastes.map(w => `${w.name} ${w.unused} WP (${w.skips.length ? `tiles skip: ${w.skips.join(', ')}` : `buy a tile, ${w.price} g`})`).join('; ')}`, fix: { screen: 'building', id: wastes[0]!.name, label: `Open ${wastes[0]!.name}` }, kind: 'tiles', building: wastes[0]!.name, n: Math.round(wastes.reduce((a, w) => a + w.unused, 0) * 10) / 10, wastes: wastes.map(w => ({ building: w.name, unused: w.unused })) });
   const counts = { quest: 0, loan: 0, teach: 0, study: 0, work: 0, rest: 0, idle: 0 } as Record<PlanKind, number>;
   for (const r of rows) counts[r.kind]++;
   for (const r of rows) { const hs = hunger.filter(x => x.unit === r.unit).map(h => h.text); if (hs.length) r.note = [r.note, ...hs].filter(Boolean).join(' · '); }

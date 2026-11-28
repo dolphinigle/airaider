@@ -3,7 +3,7 @@
 // engine's state, choices() or its read helpers.
 
 import type { Choice, Command, Foe, GameState, Merc } from '../engine/types';
-import { BATTLE_GLYPH, SKILL_GLYPH, TYPE_GLYPH, artKey, manpowerWarn } from '../engine/index';
+import { BATTLE_GLYPH, SKILL_GLYPH, TYPE_GLYPH, artKey, goodGlyph, manpowerWarn } from '../engine/index';
 import UNIT_ART from './unit-art.json';
 import FOE_ART_JSON from './foe-art.json';
 import FOES_JSON from '../engine/data/foes.json';
@@ -15,19 +15,9 @@ export const MOD_ICON: Record<string, string> = {
   Thorns: '🌵', Regenerating: '💚', Vampiric: '🦇', Ambush: '🕸️', Mirrored: '🪞', Ethereal: '👻', // R99: the T3 counter mods
   'Fire-touched': '🔥', 'Frost-touched': '❄️', 'Storm-touched': '⚡', 'Iron-skinned': '🛡️', 'Hex-skinned': '🔮', 'Radiant-skinned': '🌟',
 };
-const GOOD_ICON: Record<string, string> = {
-  vegetables: '🥕', grain: '🌾', flax: '🌱', fruit: '🍎', flowers: '🌸', milk: '🥛', wool: '🐑', honey: '🍯', meat: '🍖', hides: '🟫', fertilizer: '🪱',
-  beasts: '🐂', herbs: '🌿', fish: '🐟', wood: '🪵', water: '💧', sand: '⏳', ore: '🪨', gems: '💎', coal: '⚫', stone: '🧱', woodenware: '🧺',
-  planks: '🪜', rope: '🪢', 'practice weapons': '🤺', games: '🎲', parchment: '📜', salt: '🧂', clay: '🟤', pottery: '🏺', linen: '🧻', leather: '👜',
-  'basic clothes': '👕', boots: '🥾', cloak: '🧥', buckles: '🔗', 'fine clothes': '👗', 'fine boots': '👢', bandages: '🩹', iron: '⛓️',
-  steel: '🔩', jewelry: '💍', 'iron tools': '🔨', 'steel tools': '🛠️', glassware: '🥂', cages: '🪤', oil: '🫒', soap: '🧼', dye: '🎨', salve: '🫙',
-  moonshine: '🥃', potion: '🧪', medicines: '💊', liqueur: '🍸', ink: '🖋️', meal: '🍲', feast: '🍗', bread: '🍞', cheese: '🧀', sweets: '🍬', juice: '🧃',
-  tea: '🍵', beer: '🍺', wine: '🍷', gruel: '🥣', 'frost essence': '🔵', 'spirit essence': '💫', 'dark essence': '🟣', 'fire essence': '🔴',
-  'lightning essence': '🟡', bombs: '💣', poison: '☠️', 'magic scrolls': '📃', charms: '🧿', // D-0985, D-1009
-  // D-1136: the goods rework's new goods
-  smokeleaf: '🍂', eggs: '🥚', bricks: '🟥', furniture: '🪑', cushions: '🛋️', 'luxury furniture': '🛏️', rags: '🩲', hats: '👒', rugs: '🧶', winterwear: '🧣', velvet: '🟪', armaments: '⚔️', mail: '🥋', machinery: '⚙️', lye: '🪣', lotions: '🫧', pipeweed: '🚬', 'sweet resin': '🟠', opium: '💭', soup: '🍜', sugar: '🍭', jerky: '🥓', 'preserved food': '🥫', grog: '🍹', mead: '🍶', 'mulled wine': '♨️', incense: '🪔', candles: '🕯️', 'holy water': '⛲', books: '📚', figurines: '🗿', instruments: '🪕', art: '🖼️', 'fine art': '🖌️',
-};
-export const goodIcon = (g: string): string => GOOD_ICON[g] ?? '📦';
+/** D-1103 point 632 (one icon per good): a good's emoji is the engine's one registry's (goodGlyph), the text UI's and GoodIcon's fallback;
+ *  the GUI draws the good's picture (GoodIcon) wherever it shows a good, this emoji only in plain-text tips. */
+export const goodIcon = (g: string): string => goodGlyph(g) || '📦';
 export const KIND_ICON: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺', material: '🪨' };
 
 /** A building's file slug: its name, lowercased, letters and digits only ("Hunter's Lodge" → hunterslodge). scripts/gen-building-sheets.mjs uses the same rule. */

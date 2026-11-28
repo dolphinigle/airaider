@@ -416,7 +416,10 @@ function fillRewards(s: GameState, q: Quest, tilt: readonly string[], squad: Mer
   // D-1127: a debtor's raid carries its faction for the weird mod only: it pays from the general table (no Favour row; the debt stays)
   // D-1100 (D-1099 point 16): the card pays its difficulty's share of the budget in gold (70 / 60 / 50 / 40%), the rest goes to the loot engine (its own gold on top)
   // D-1126 (point 478): a danger's "rewards +N%" raises the card's whole reward (its budget, both halves)
-  const budget = Math.round(q.budget * (q.rewardMult ?? 1));
+  // R96 (D-1103 point 83, the designer: "the variance should also vary the enemy strength, not just the rweard"; point 628: "dont we have
+  // quest reward variance like 10%? how come the rewards are exactly the same at 18 gold?"): the quest's one roll (P.foes.questRoll,
+  // ±5%) moves its reward with its foes; the mean is 1, so the table's expected pay is unchanged
+  const budget = rewardBudget(q);
   const half = Math.round(budget * goldShare(q.difficulty)), odds = difficultyOdds(q.difficulty);
   // D-1124 (D-1103 point 398): a faction quest pulls from its faction's own table, with the Favour row (point 399)
   const pull = q.faction && !q.threat ? factionLoot(s, q.faction.id, budget - half, { difficulty: q.difficulty, level: q.level, deal: true, lean: tilt, leanMult: leanMult(s), from: 'quest' })
@@ -526,6 +529,8 @@ export function lockedPlaces(s: GameState): LockedPlace[] {
   return out;
 }
 
+/** The reward's budget as paid (fillRewards): the card's budget × a danger's rewards +N% (D-1126) × the quest's one roll (R96, D-1103 point 628). */
+export const rewardBudget = (q: Quest): number => Math.round(q.budget * (q.rewardMult ?? 1) * (q.foeRoll ?? 1));
 /** A quest's loot pieces in line order: the reward check's prize first, then the treasure's (both UIs' drop chips, the card call's lines). */
 export const questDrops = (q: Quest): Drop[] =>
   q.nodes.flatMap(n => (n.kind === 'check' ? (n.prize?.kind === 'drop' ? [n.prize.drop] : []) : n.kind === 'treasure' ? n.drops : []));

@@ -4,6 +4,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { moraleArrow } from '../../engine/index';
 import { tip } from './tip';
+import { GoodIcon } from '../GoodIcon';
 import './kit.css';
 
 /** A status or resource tone. Resource hues read the tokens' fill (the `-l` fill on a dark surface). */
@@ -82,14 +83,16 @@ export function Chip({ icon, n, text, delta, tone = 'plain', short, size = 'md',
 }
 
 /** One cost line as the engine's `costView(s, cost)` returns it (week/views.ts); the reads stage's helper returns this shape. */
-export interface CostItem { kind: 'gold' | 'prestige' | 'goods' | 'seed'; icons: string[]; need: number; have: number; short: boolean; tip: string[] }
+export interface CostItem { kind: 'gold' | 'prestige' | 'goods' | 'seed'; icons: string[]; goods?: string[]; need: number; have: number; short: boolean; tip: string[] }
 
-/** A cost as a row of Chips, never a sentence: each item red when short, "have 2 · short 4" in its tip (the engine's lines). */
+/** A cost as a row of Chips, never a sentence: each item red when short, "have 2 · short 4" in its tip (the engine's lines). A good is
+ *  drawn as its one picture (GoodIcon, D-1103 point 632); the emoji only as its missing file's fallback. */
 export function Cost({ items, size = 'md' }: { items: readonly CostItem[]; size?: Size }) {
   if (!items.length) return null;
+  const ic = (it: CostItem, k: number): ReactNode => (it.goods?.[k] ? <GoodIcon good={it.goods[k]!} /> : it.icons[k]);
   return <span className="k-cost">{items.map((it, i) => (
     <Chip key={`${it.kind}${i}`} size={size} short={it.short} n={it.need} tip={it.tip}
-      icon={it.icons.length > 1 ? <span className="k-icons">{it.icons.map((g, k) => <span key={k}>{g}</span>)}</span> : it.icons[0]} />
+      icon={it.icons.length > 1 ? <span className="k-icons">{it.icons.map((_, k) => <span key={k}>{ic(it, k)}</span>)}</span> : ic(it, 0)} />
   ))}</span>;
 }
 

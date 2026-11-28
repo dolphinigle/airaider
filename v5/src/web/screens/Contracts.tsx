@@ -13,7 +13,7 @@
 import { OFFICE, BROKER, P, askedLevel, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, relicDiffs, relicMatches, relicMenuOf, relicNear, relicPay, requestMatches, requestNear, requestPay, requestWeeksLeft, sliderTop, openRequests, traitGlyph, dropLabel, dropWords, brokerEff, forgeOpen, qualityGlyph, valueStar, dealFactionName, favourWords, saleMatches, relicOfferMatches, captivePrice, thingPrice } from '../../engine/index';
 import { RELIC_TYPES, raceWord, type SkillName } from '../../engine/data';
 import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
-import { SKILL_ICON, goodIcon, r1 } from '../look';
+import { SKILL_ICON, r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { StarRow, ValueChip } from '../icons';
 import { ChoiceBtn } from '../ui';
@@ -36,9 +36,9 @@ const KIND: Record<Offer['kind'], { icon: string; name: string; rule: string }> 
 const gold = (n: number, tipLines?: string[]) => <Chip size="sm" icon="🪙" n={n} tone="gold" tip={tipLines ?? ['Pays', `${n} gold`]} />;
 /** D-1097 point 14: a request's pay: half its price in gold, the other half its loot (each thing with its rarity word in the tip). */
 const pays = (o: Offer) => (o.kind === 'captive' || o.kind === 'relic'
-  ? <><Chip size="sm" icon="🪙" text="its worth" tone="gold" tip={['Pays', `the ${o.kind}'s worth in gold`]} />{o.pay?.gold ? gold(o.pay.gold) : null}{(o.pay?.drops ?? []).map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : d.kind === 'goods' ? goodIcon(d.good) : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}</>
+  ? <><Chip size="sm" icon="🪙" text="its worth" tone="gold" tip={['Pays', `the ${o.kind}'s worth in gold`]} />{o.pay?.gold ? gold(o.pay.gold) : null}{(o.pay?.drops ?? []).map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'goods' ? <GoodIcon good={d.good} /> : d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}</>
   : o.pay
-  ? <>{gold(o.pay.gold, ['Pays', `${o.pay.gold} gold`, `and loot worth about ${(o.kind === 'loan' ? o.fee : o.price) - o.pay.gold} gold`])}{o.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : d.kind === 'goods' ? goodIcon(d.good) : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}</>
+  ? <>{gold(o.pay.gold, ['Pays', `${o.pay.gold} gold`, `and loot worth about ${(o.kind === 'loan' ? o.fee : o.price) - o.pay.gold} gold`])}{o.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'goods' ? <GoodIcon good={d.good} /> : d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}</>
   : gold(o.kind === 'loan' ? o.fee : o.price));
 
 /** One notice: the kind icon, the client, WANT, GET and the way to fill it; ✕ declines. */
@@ -140,7 +140,7 @@ function RequestCard({ s, cs, send, r, n }: Cs & { r: BrokerRequest; n: number }
   const want = <>{r.asks.map(a => <Chip key={a.skill} size="md" icon={<SkillIcon skill={a.skill} />} n={`Lv ${a.level}`} tip={[a.skill, `level ${a.level} or better`]} />)}
     {r.trait && <span className="ct-tic" {...tip([r.trait.kind === 'race' ? raceWord(r.trait.value) : r.trait.value, r.trait.kind])}><TraitArt kind={r.trait.kind} name={r.trait.value} /></span>}</>;
   const get = <>{gold(r.pay.gold, ['Pays', `${r.pay.gold} gold now`, `and loot worth about ${r.budget - r.pay.gold} gold`, `the ask: ${r.budget} gold (x${P.broker.mult[r.difficulty]})`])}
-    {r.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : d.kind === 'goods' ? goodIcon(d.good) : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}
+    {r.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'goods' ? <GoodIcon good={d.good} /> : d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}
     <Chip size="sm" icon="➕" text="its worth" tip={["And the captive's worth", 'over the ask, in gold, when it is sold']} />
     <Pips n={Math.min(weeks, 12)} max={Math.min(12, Math.max(weeks, Math.ceil(r.weeks * P.broker.leeway)))} icon="⏳" tip={['Weeks left', `${weeks}, through week ${r.until}`]} /></>;
   const kindIcon = <span className="ct-kind" tabIndex={0} {...tip([`${r.difficulty} request, Lv ${r.level}`, 'A captive with every asked skill leaves the pens for good: its full worth and a bonus.'])}>{DIFF_ICON[r.difficulty] ?? '⚖️'}<span className="ct-q" aria-hidden="true">?</span></span>;
@@ -222,7 +222,7 @@ function RelicRequestCard({ s, cs, send }: Cs) {
               </span>
               <span className="ct-row"><span className="ct-arrow" aria-hidden="true">➜</span>
                 {gold(r.pay.gold, ['Pays', `${r.pay.gold} gold now`, `and loot worth about ${r.budget - r.pay.gold} gold`, `the ask: ${r.budget} gold (x${Math.round(r.mult * 100) / 100})`])}
-                {r.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : d.kind === 'goods' ? goodIcon(d.good) : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}
+                {r.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'goods' ? <GoodIcon good={d.good} /> : d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}
                 <Chip size="sm" icon="➕" text="its worth" tip={["And the relic's worth", `over ${r.rowPrice} gold, x${Math.round(r.mult * 100) / 100}, in gold when it is sold`]} />
               </span>
               {(r.type !== m.type || r.difficulty !== m.difficulty || r.star !== m.star) && <span className="ct-row note" data-testid="relic-replaced">↻ The menu changed: a new request replaces this one next week (it can still be filled this week).</span>}

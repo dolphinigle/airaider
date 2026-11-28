@@ -1061,7 +1061,7 @@ innRows: [
     mediumElite: 0.5,        // R100 step 1 (point 136: "sometimes on medium"; Claude's, point 143): a medium quest has an elite (in its first normal fight) this often
     fights: { easy: [1, 1], medium: [2, 2], hard: [2, 3], nightmare: [3, 3] } as Record<string, [number, number]>, // R88 (D-1103 point 49): hard 2 or 3 at random
     leeway: [0.8, 1] as [number, number],   // R95 (D-1103 point 82): easy's budget × uniform(leeway)
-    questRoll: [0.95, 1.05] as [number, number], // R96 (point 83): the quest's ±5% roll on its foes (the reward has no roll of its own, so its own)
+    questRoll: [0.95, 1.05] as [number, number], // R96 (point 83): the quest's ±5% roll on its foes and its reward (quest/board.ts fillRewards, D-1103 point 628)
     // R93: the balanced merc's combat Effectiveness E(d, L) = (1 + relic) × (1 + modWorth × mods) × pack − 1, relic and mods linear between
     // the jump levels (principle 12), clamped at the ends: the room relic 0 / 0 / 2.5 / 10 / 22.5%, the ability mods 0.5 / 0.95 / 1.95 / 3.41 / 4.1
     eLevels: [1, 6, 11, 16, 21] as number[],
