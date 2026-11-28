@@ -199,7 +199,8 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
    the window the cards leave open (.qb-hole), where the base and the pins are framed and the squad walks; the leader lines run under the
    cards, so only their part over the map shows */
 .qb-world { position: relative; isolation: isolate; display: grid; min-width: 0; border-radius: var(--r-lg); overflow: clip; }
-.qb-world > .qb-mapband { position: absolute; inset: 0; z-index: 0; height: auto; border-radius: var(--r-lg); }
+.qb-world > .qb-mapband { position: absolute; inset: 0; z-index: 0; height: auto; border-radius: var(--r-lg); background: var(--panel); } /* past the painting's edge: the page, not open sea */
+.qb-mapband .wm-sea { display: none; }
 .qb-dim { position: absolute; z-index: 0; pointer-events: none; border-radius: var(--r-lg);
   box-shadow: 0 0 0 100vmax color-mix(in srgb, var(--panel) 72%, transparent), inset 0 0 0 2px rgba(232, 194, 90, .55); }
 .qb-leaders { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; overflow: visible; }
@@ -223,13 +224,25 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
    screen, no page scrolling. The screen takes the window's height under the top bar; the map's window takes what the cards leave; the
    cards are compact (smaller art and type, the same facts, nothing moved to a hover). A phone stacks and scrolls down, never sideways. */
 @media (min-width: 1101px) and (min-height: 600px) {
-  .qb-screen { display: flex; flex-direction: column; gap: var(--s2); padding: var(--s2) var(--s3); min-height: calc(100dvh - var(--res-top, 64px) - 36px); box-sizing: border-box; }
+  .screen.qb-screen { display: flex; flex-direction: column; gap: var(--s2); padding: var(--s2) var(--s3); box-sizing: border-box; }
+  /* .screen.qb-screen: styles.css's .screen (display: grid) loads later at the same weight and won, so the grid spread the window's height
+     over every row (the Library line and More actions grew tall, the head a gap); the board's own flex column now applies */
   .qb-screen > * { flex: none; }
-  .qb-screen > .qb-world { flex: 1 0 0; }        /* fills what the head leaves; grows (the page then scrolls) only if the cards cannot fit */
+  /* the board ends where its cards do: the map's window keeps the painting's shape, so a board stretched to the window's height only showed
+     an empty backdrop under the cards (1920 x 1080) */
   .qb-screen > .box { padding-block: var(--s1); gap: var(--s1); }
   /* two columns: the quests (posters, or the picked one and its squad) left; the other cards and the map's window right */
-  .qb-world .qb-cards { grid-template-columns: minmax(0, 1fr) 280px; grid-template-rows: minmax(0, 1fr); padding: var(--s2); gap: var(--s2); }
+  .qb-world .qb-cards, .qb-world.picked .qb-cards { grid-template-columns: minmax(0, 1fr) clamp(280px, 34%, 460px); grid-template-rows: minmax(0, 1fr); padding: var(--s2); gap: var(--s2); }
   .qb-hole, .qb-side .qb-hole { min-height: 0; }
+  /* the map's window keeps the painting's shape (30 x 20 cells): a taller window showed sea past the painting's edge (1920 x 1080); never
+     taller than the column leaves */
+  .qb-side .qb-hole { align-self: start; aspect-ratio: 3 / 2; max-height: 100%; }
+  /* picked, the side holds the other quests' tabs and the locks: the board takes the window's height again and the map's window what the
+     cards leave, up to the painting's shape (1366 x 768 and 1920 x 1080 fit with the pins in it) */
+  .screen.qb-screen:has(> .qb-world.picked) { min-height: calc(100dvh - var(--res-top, 64px) - 36px); }
+  .qb-screen > .qb-world.picked { flex: 1 0 0; }
+  .qb-world.picked .qb-side { container-type: inline-size; }
+  .qb-world.picked .qb-side .qb-hole { align-self: stretch; aspect-ratio: auto; max-height: calc(100cqw * 2 / 3); } /* no taller than the painting's shape */
   .qb-cards > .qb-posters, .qb-cards > .qb-posters.c2, .qb-cards > .qb-posters.c4, .qb-cards > .qb-posters.c5 { grid-template-columns: minmax(0, 1fr); align-content: start; gap: var(--s2); }
   .qb-locks { gap: var(--s1); }
   .qb-locked.small { gap: 0; padding: var(--s1) var(--s2); }

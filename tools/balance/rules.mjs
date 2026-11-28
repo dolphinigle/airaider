@@ -123,7 +123,8 @@ export function checkRules(D, C, ops) {
   const packAt = d => T.QUEST[d].pack.reduce((a, t) => a + T.ITEM_WP[t - 1], 0);
   for (const d of Object.keys(T.QUEST)) for (const L of [3, 9, 14, 19]) { const q = quest(d, L), want = (T.SQUAD(d, L) * P(q.Lc) + packAt(d) * P(q.Lc) / ARSENAL_E(q.Lc)) * T.QUEST[d].mult;
     if (!near(q.budget, want)) bad('R42', `${d} at Lv ${L}: budget ${r2(q.budget)}, the formula ${r2(want)}`, 'quest()'); }
-  if (!eqJ(Object.values(T.QUEST).map(q => q.mult), [1.75, 2, 2.25, 2.5]) || !eqJ(Object.values(T.QUEST).map(q => q.pack), [[], [1, 1, 1], [1, 1, 3], [1, 3, 4]])) bad('R42', 'the quest table moved', 'QUEST');
+  // D-1169: the multipliers were 1.75 / 2 / 2.25 / 2.5
+  if (!eqJ(Object.values(T.QUEST).map(q => q.mult), [2.15, 2.45, 2.75, 3.05]) || !eqJ(Object.values(T.QUEST).map(q => q.pack), [[], [1, 1, 1], [1, 1, 3], [1, 3, 4]])) bad('R42', 'the quest table moved', 'QUEST');
   // R42 (D-1104: "all mercs there are given an item", hard "two mercs with T1 item and one with T3", nightmare "one T1, one T3, and one T4"):
   // a packed difficulty's pack is one item a merc of its squad (R9) at every level it can be packed
   for (const d of Object.keys(T.QUEST)) { const q = T.QUEST[d]; if (!q.pack.length) continue;
@@ -140,7 +141,8 @@ export function checkRules(D, C, ops) {
   for (const r of D.rows) { const q = r.wq, d = q.d, Lc = q.Lc, oneX = T.SQUAD(d, r.L) * P(Lc) + packAt(d) * P(Lc) / ARSENAL_E(Lc);
     const [f0, f1] = C.P.foes.fights[d] ?? [1, 1], fs = Array.from({ length: f1 - f0 + 1 }, (_, i) => f0 + i), keep = fs.reduce((a, f) => a + (f - 1) / (2 * f), 0) / fs.length;
     const odds = T.QUEST[d].odds, payF = odds + (1 - odds) * keep, lt = q.loot, dv = lt.goods + lt.kind;
-    const dropF = dv > 1e-12 ? odds : payF, pay = payF * (oneX * T.QUEST[d].mult * T.COIN_SHARE[d] + lt.gold) + dropF * dv;
+    // D-1169: less the reward check's prize lost at REWARD_CHECK_PASS (the engine's gold prize, P.quest.prizeGold of the budget, on a quest that reaches it)
+    const dropF = dv > 1e-12 ? odds : payF, pay = payF * (oneX * T.QUEST[d].mult * T.COIN_SHARE[d] + lt.gold) + dropF * dv - odds * (1 - T.REWARD_CHECK_PASS) * C.P.quest.prizeGold * oneX * T.QUEST[d].mult;
     if (!near(q.expected, pay - oneX, 1e-6)) bad('R45', `Lv ${r.L}: the quest surplus ${r2(q.expected)}, its pay over the 1x part computed apart ${r2(pay - oneX)}`, 'quest()');
     if (q.expected > q.win + 1e-9 || q.win > T.QUEST[d].mult * oneX * 1.5) bad('R45', `Lv ${r.L}: the expected surplus ${r2(q.expected)} over the win's ${r2(q.win)}, or the win over the budget`, 'quest()'); }
   // R46 (also derive.mjs): side incomes ½ the surplus from the office

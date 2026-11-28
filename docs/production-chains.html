@@ -556,7 +556,8 @@ const DEFAULT = {
     Yard: {buildings: ["Farm", "Pasture", "Hunter's Lodge", "Work Yard", "Mine"],
       halves: [["wood"], ["clay","stone"], ["planks"], ["planks","bricks"], ["bricks","iron"], ["steel","glassware"], ["steel"], ["machinery","steel"]]},
     Works: {buildings: ["Workshop", "Tailor", "Smithy", "Alchemy Lab", "Apothecary", "Kitchen", "Brewery", "Shrine", "Laboratory", "Scriptorium", "Atelier", "Forge", "Arsenal", "Warehouse"],
-      halves: [["wood"], ["wood","stone"], ["planks","iron"], ["bricks","iron"], ["bricks","furniture"], ["steel","glassware"], ["steel","glassware"], ["machinery","glassware"]]},
+      // D-1103 point 677 (the designer: "pls change so iron is a T2.5 goods not a T2 goods" ... "for research"): T2 pays planks only, iron from T2.5
+      halves: [["wood"], ["wood","stone"], ["planks"], ["bricks","iron"], ["bricks","furniture"], ["steel","glassware"], ["steel","glassware"], ["machinery","glassware"]]},
     Halls: {buildings: null,
       halves: [["wood"], ["clay","hides"], ["planks"], ["planks","furniture"], ["furniture","rugs"], ["rugs","velvet"], ["velvet","rugs"], ["luxury furniture","rugs"]]},
   },

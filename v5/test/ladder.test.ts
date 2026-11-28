@@ -120,7 +120,7 @@ describe('BT-003: the odds read as sims, and a small squad meets stronger foes',
     expect(sum(three) / sum(one)).toBeCloseTo((3 * lam(1)) / lam(3), 1);
   });
 
-  it('the board pays for risk: the multiplier 1.75 / 2 / 2.25 / 2.5 by difficulty (D-1019, the one quest table)', () => {
-    expect(P.quest.mult).toEqual({ easy: 1.75, medium: 2, hard: 2.25, nightmare: 2.5 });
+  it('the board pays for risk: the multiplier 2.15 / 2.45 / 2.75 / 3.05 by difficulty (D-1019, the one quest table; D-1169: x1.22 for the reward check at 30%)', () => {
+    expect(P.quest.mult).toEqual({ easy: 2.15, medium: 2.45, hard: 2.75, nightmare: 3.05 });
   });
 });

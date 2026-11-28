@@ -18,6 +18,9 @@ export const T = {
   TOGGLE_NET: [0.25, 0.35, 0.45],                            // a toggle's net by its step (its own tier, +1, +2); it shows TOGGLE_SHOWN x the net
   TOGGLE_SHOWN: 2,
   GOLD_LEVEL_PCT: 0.1, GOLD_LEVEL_GROWTH: 1.5,               // D-1023; "increase exponentially"
+  // D-1167 (D-1103 point 671, the designer: "change skill requirement for T2 goods to be 3, for T3 goods to be 6, and for T4 goods to be 10"):
+  // a good's Job skill gate by its tier (T1 none); the designer's numbers, replacing D-1164's tier-before peaks (6, 11, 16)
+  SKILL_GATE: [1, 3, 6, 10],
   TIER_START: [1, 7, 12, 17], TIER_PEAK: [6, 11, 16, 21], TIER_MID: [3, 9, 14, 19], // fixed: a threshold row is its tier's PEAK; prices are pinned at the middle (designer: "pick elvel 3")
 MAX_LEVEL: 21,                                             // the T4 peak row is a level a merc reaches (roster.maxLevel 20 -> 21, D-1031)
   // designer, 2026-11-19: "level soft cap should remain 20. 21 is achievable with grind": levels to 20 come at the derived pace; the
@@ -132,12 +135,17 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // ---- quests (designer's one quest table)
   // pack: the balanced pack's item tiers, one item a merc of the difficulty's squad (D-1104: medium one T1 a merc; D-1105: medium's squad
   // is always 3, so its pack is three T1 and the per-merc flag went); from: the tier it can be packed
-  QUEST: { easy: { mult: 1.75, pack: [], odds: 0.95, from: 1 }, medium: { mult: 2, pack: [1, 1, 1], odds: 0.8, from: 1 },
-    hard: { mult: 2.25, pack: [1, 1, 3], odds: 0.7, from: 3 }, nightmare: { mult: 2.5, pack: [1, 3, 4], odds: 0.6, from: 4 } },
+  // D-1169 (D-1103 point 675, the designer: "players in general FIALS skill checks and only succeed at like 30%. therefore pls adjust teh budget so
+  // that its assuming 70% of the time the skill check fails" ... "increase the quest MULTIPLIER appropriately"): the multipliers x about 1.22
+  // (was 1.75 / 2 / 2.25 / 2.5), so the expected pay at REWARD_CHECK_PASS stays on the table
+  QUEST: { easy: { mult: 2.15, pack: [], odds: 0.95, from: 1 }, medium: { mult: 2.45, pack: [1, 1, 1], odds: 0.8, from: 1 },
+    hard: { mult: 2.75, pack: [1, 1, 3], odds: 0.7, from: 3 }, nightmare: { mult: 3.05, pack: [1, 3, 4], odds: 0.6, from: 4 } },
+  RECRUIT_FACTOR: 2.5,                                       // D-1169 (D-1103 point 676): loot recruits a game = the manpower the rows add x this, less the ladder's (the designer: "like 2-3")
+  REWARD_CHECK_PASS: 0.3,                                    // D-1169: the reward check's pass rate the pay is booked at (the designer's: "only succeed at like 30%")
   ITEM_WP: [1 / 3, 1 / 3, 1.3, 4.2],                         // a battle item's budget in merc WP by its tier, before the Arsenal's discount
 
   // ---- time and progress (designer)
-  PURCHASES: [2, 1.5, 1, 0.5],                               // purchases a week by tier
+  PURCHASES: [2, 1.5, 1, 0.5],                               // purchases a week by tier (D-1103 point 673's 2 / 2 / 1.5 / 1 withdrawn by point 675: the reward check was the issue)
   SIDE_PEG: 0.5,                                             // side incomes = this x the weekly quest's whole surplus over its 1x part (D-1058); the designer: "for now peg side income to be half or a third of quest surplus", "side income should NEVER exceed quest surplus"
   PROGRESS_SHARE: 0.25,                                      // a check target only
   BOUGHT: 0.8,                                               // the share of a tier's purchases bought by its peak (Claude's)

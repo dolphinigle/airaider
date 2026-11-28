@@ -20,7 +20,7 @@ import {
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
   dealtStar, downCostText, downText, injuryLabel, injuryStarText, baseCell, questRoute, wonPlaces,
 } from '../../engine/index';
-import { broughtBy, factionOf, favourWords, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
+import { broughtBy, factionOf, favourWords, weatherWord, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
 import { dueText, threatLine } from '../../engine/events'; // D-1127
 import { KIND_ICON, SKILL_ICON, byId, findChoice, foeIcon, foeTypeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -55,7 +55,7 @@ function PlaceLine({ s, q, n, short }: { s: GameState; q: Quest; n: number; shor
   const r = questRoute(s, q);
   if (!r) return null;
   return <span className={`qb-where${short ? ' short' : ''}`} data-testid="card-place" data-n={n}>
-    <b className="qb-pinno" aria-label={`pin ${n}`}>{n}</b><span><b>{r.place.name}</b> · {r.where}</span></span>;
+    <b className="qb-pinno" aria-label={`pin ${n}`}>{n}</b><span><b>{r.place.name}</b> · {r.where}{short ? null : <> · {weatherWord(q.place.weather)}, {String(q.place.hour).padStart(2, '0')}:00</>}</span></span>;
 }
 /** D-0804: a place the War Room's upgrades open, while it is not on the board: the upgrade that opens it, written. */
 /** D-1150: `tiny` (beside the picked quest, where the board must fit the window) keeps the upgrade's name in a line; its full line shows

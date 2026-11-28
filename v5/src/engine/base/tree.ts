@@ -304,7 +304,10 @@ export function nodeHalf(building: string, n: NodeDef, copies = 0): number | nul
   const open = buildHalf(building);
   if (n.kind === 'tier') return Math.max(open, tierHalf(n.tier - 1, true));
   if (n.id === T5_NODE) return Math.max(open, tierHalf(4, true));
-  const whole = n.kind === 'yield' || n.kind === 'room' || (building === 'War Room' && BOARD_NODES.includes(n.id)) || GOLD_BUILDINGS.includes(building);
+  // D-1167 (D-1103 point 672, the designer: "is manure cart T2.5? i thought it should be T2 because production building?"): a production
+  // building's toggles are TX with its yields (only its Effectiveness and tier step, and the one-offs, stay TX.5)
+  const prodToggle = n.kind === 'toggle' && ['Gatherers', 'Workshops'].includes(BUILDINGS[building]?.category ?? '');
+  const whole = n.kind === 'yield' || prodToggle || n.kind === 'room' || (building === 'War Room' && BOARD_NODES.includes(n.id)) || GOLD_BUILDINGS.includes(building);
   return Math.max(open, tierHalf(n.kind === 'room' ? copyTier(n, copies) : n.tier, !whole));
 }
 

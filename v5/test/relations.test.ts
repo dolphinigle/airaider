@@ -308,23 +308,21 @@ describe('D-1123 a seeded game: the week step', () => {
     // D-1165 (the half-tier prices, D-1103 point 669's boundary by purchase length: a T1 build 17 gold, was 14; the T1.5 costs in clay, stone
     // and hides): seed 2's buys and company differ from its first purchases: Yara Thorne joins the ties, best friends at 16, the romance stays
     // at week 29, no tie posted in week 30; m1 holds two ties
+    // D-1169, D-1170 (the multipliers x1.22 with the reward check at 30%, loot recruits x2.5, the captive buildings at T1): seed 2's quest pay
+    // and hires differ from its first reward: Zed Crane joins the ties, two rivalries (weeks 8 and 19), no romance by week 30
     expect(ties).toEqual([
       "5 Pell Fallow and Lian Zhao became friends (a good time at the base).",
       "6 Pell Fallow and Gale Vale became friends (a good time at the base).",
-      "12 Pell Fallow and Gale Vale became good friends (a good time at the base).",
-      "16 Pell Fallow and Gale Vale became best friends (a good time at the base).",
-      "16 Pell Fallow and Yara Thorne became friends (a good time at the base).",
-      "18 Pell Fallow and Yara Thorne drifted apart.",
-      "19 Lian Zhao and Yara Thorne became friends (a good time at the base).",
+      "8 Lian Zhao and Gale Vale became rivals (a bad time at the base).",
+      "12 Gale Vale and Zed Crane became friends (a good time at the base).",
+      "19 Pell Fallow and Zed Crane became rivals (a bad time at the base).",
       "20 Pell Fallow and Lian Zhao drifted apart.",
-      "21 Pell Fallow and Lian Zhao became friends (a good time at the base).",
-      "27 Pell Fallow and Lian Zhao drifted apart.",
-      "29 Pell Fallow and Gale Vale fell in love.",
+      "25 Lian Zhao and Zed Crane became friends (a good time at the base).",
     ]);
     expect(s.report!.company ?? []).toEqual([]);
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "lover of Gale Vale · 100 · 7 · good at the base (week 30)",
-      "on good terms with Lian Zhao · 12 · -4 · good at the base (week 30)",
+      "rival of Zed Crane \u00b7 -33 \u00b7 -2 \u00b7 bad on the quest \"Clear the grey shore\" (week 30)",
+      "friend of Gale Vale \u00b7 32 \u00b7 6 \u00b7 good at the base (week 30)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

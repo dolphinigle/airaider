@@ -1555,3 +1555,35 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 669. **A half lasts as long as its purchases take; the clamp reading stands.** On D-1165's paper (TX piled gold and TX.5 ran short: T2 1,296 short, T3 4,750 short, T4 59,055 over, with whole TX levels buying nothing), Claude proposed that the paper set the boundary between TX and TX.5 where the tier's TX purchases run out at the tier's rate, rather than at the middle level, each half priced at its own middle. Claude also proposed that a building opening at T2 or T3 buys its step to that tier with its build (TX), and that its tier-1 one-offs are clamped to that tier. The designer, verbatim: "yup".
 
 670. **A lost raid never puts the company in debt.** The designer, verbatim: "failed raid should NOT put the company at debt -- if company has less gold that it would have taken, it just increase the raided debuff from -10 morale to -20". So a company holding less than the take (2x the raid's pay) loses all it holds, never more, and everyone is Raided at −20 instead of −10, over the same 8 weeks. This reverses point 515's "into debt" (D-1166).
+
+671. **Skill gates: the designer's numbers.** The designer, verbatim: "change skill requirement for T2 goods to be 3, for T3 goods to be 6, and for T4 goods to be 10." So `gateByTier` is [1, 3, 6, 10]. It is the designer's tunable `SKILL_GATE`, replacing point 663's tier-before peaks (6, 11, 16) (D-1167).
+
+672. **A production building's toggles are TX.** The designer, verbatim: "is manure cart T2.5? i thought it should be T2 because production building?" The Manure Carts are the Farm's T2 toggle (they burn fertilizer for more output); point 666's reading had put production toggles with Effectiveness, at TX.5. So every toggle of a production building (Gatherers, Workshops) is TX with its yields. A need building's toggles, Effectiveness, the one-offs and the tier step stay TX.5 (D-1167).
+
+673. **Purchases a week 2 / 2 / 1.5 / 1.** The designer, verbatim: "progression a little too slow at T2. i think you need to increase the "upgrades bought per week" for it. whats the upgrade bought per week numbers for T1, T2, T3, T4 now?" Then, on Claude's numbers (2 / 1.5 / 1 / ½; T2 26 weeks a level, T3 45, T4 112): "ok i think just make purchases per week into: 2, 2, 1.5, 1". So `PURCHASES` is [2, 2, 1.5, 1]. The paper re-derives the weeks a level (T2 about 20, T3 31, T4 63) and the prices (a purchase is the week's progress over the rate, so each is cheaper) (D-1167).
+
+674. **The quest board looked broken.** The designer, verbatim: "quest screen is kinda broken looking?" Claude found:
+    - D-1150's one-screen layout never applied: styles.css's `.screen` (display: grid) won at the same weight, so the window's height spread over every row. The Library line and More actions were tall empty boxes, and there was a gap above the title.
+    - The place caption wrapped into a sliver over the compact art.
+    - A squad tag was covered by the foe icon.
+    - The map's window grew taller than the painting at 1920 x 1080 and showed open sea.
+
+    So, in D-1168:
+    - the layout applies;
+    - the weather and hour move to the place line;
+    - the window keeps the painting's 3:2 shape;
+    - the list view ends where its cards do;
+    - past the painting's edge shows the page.
+
+675. **The pay assumes the reward check fails 70% of the time; the multipliers rise about 1.22x.** The designer, verbatim: "ok i think the core issue isnt the 2 or 1.5 multiplier. its the new mechanic on how we assign lots of the reward to skill checks. i think players in general FIALS skill checks and only succeed at like 30%. therefore pls adjust teh budget so that its assuming 70% of the time the skill check fails" and "i.e., increase the quest MULTIPLIER appropriately. propose". On Claude's proposal (new mult = old ÷ (1 − 0.7 × the prize's share of the reward), the middle at x1.22), the designer, verbatim: "also the above, yes agree, incrase the multipliers to those".
+    - So `QUEST` multipliers are 2.15 / 2.45 / 2.75 / 3.05 (were 1.75 / 2 / 2.25 / 2.5).
+    - The paper books the reward check at the designer's `REWARD_CHECK_PASS` 0.3. This settles section 6 point 7.
+    - Point 673's purchases a week (2 / 2 / 1.5 / 1) are withdrawn, back to 2 / 1.5 / 1 / ½, as Claude recommended (D-1169).
+
+676. **Loot deals 2.5x the recruits.** The designer, verbatim: "loot tables (eg the one used for quests) should give more recruits i think. whats the probability now and why?" On Claude's answer (29 a game, about 1 in 30 quests: exactly the manpower the rows add, nothing for deaths, leavers or choice), the designer, verbatim: "factor is like 2-3 i think". So `RECRUIT_FACTOR` 2.5 (Claude took the middle): loot recruits a game = the manpower the rows add x 2.5, less the ladder's (about 75). The captives stay half the manpower's own count (D-1169).
+    - The designer asked "huh i dont get it, why does it slow it down?" and "isnt recruits really cheap?". Claude had blamed the recruits for a T3-T4 slowdown, and that was wrong: a recruit ticket is 10-100 gold.
+    - The slowdown came from Claude's booking of the lost prize, all of it out of the gold. The engine's prize is the pull's top piece when one fits, so the paper now books the loss out of the drops in that share.
+
+677. **Iron is not asked for before T2.5 (research).** The designer, verbatim: "pls change so iron is a T2.5 goods not a T2 goods." and "(for researcH)". So the Works line's T2 materials are planks only (were planks + iron); iron stays in T2.5 (bricks + iron) (D-1170).
+
+678. **The captive buildings open at T1, but the Training Pit.** The designer, verbatim: "captive buildings all of them should be dropped down to T1." and "except training pit". So the Prison, Torture Chamber, Captive Yard, Thrall Mess, Discipline Yard and Captive Market open at T1 (were 2). The Training Pit stays 2. Claude kept the Broker's Hall at T2, as point 647's ruling, to confirm (D-1170).

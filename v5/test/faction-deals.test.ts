@@ -188,9 +188,9 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     expect(f.map(q => ({ d: q.difficulty, f: q.faction!.id, weird: q.faction!.weird ?? null, favour: q.faction!.favour, foot: broughtBy(q.faction), hook: q.hook }))).toEqual([
       { d: 'easy', f: 'empire', favour: { empire: 0.4 }, foot: 'Brought by Yuki, court scribe of Eastern Empire', weird: null,
         hook: 'To the honoured captain, greetings. Her Radiance wonders, humbly, whether you might look into the demons near the volcano.' },
-      { d: 'easy', f: 'woods', favour: { woods: 1.1 }, foot: 'Brought by Bryn, emissary of Elven Woods', weird: { kind: 'race', race: 'easterner' },
+      { d: 'easy', f: 'woods', favour: { woods: 1.3 }, foot: 'Brought by Bryn, emissary of Elven Woods', weird: { kind: 'race', race: 'easterner' },
         hook: 'Where the town on trial lies grey and still, / the inquisitors wake. The fort shall bring them ill.' },
-      { d: 'easy', f: 'isles', favour: { isles: 1.1 }, foot: 'Brought by Dariush, trade captain of Southern Isles', weird: { kind: 'race', race: 'catfolk' },
+      { d: 'easy', f: 'isles', favour: { isles: 1.3 }, foot: 'Brought by Dariush, trade captain of Southern Isles', weird: { kind: 'race', race: 'catfolk' },
         hook: 'Ahoy, friend! There be vampires at the empty chapel, and the Prince wants ’em gone. What say ye?' },
     ]); // Lv 1 easy cards: tiny budgets, so tenths of a point (10%; 30% with a weird mod)
   });
@@ -204,8 +204,9 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     }
     // the elves lean XP items (every Skill XP form x5) and deal their own specific raise and Skill XP; the Favour row takes the budget left
     // D-1139 (the goods paper pass: the ticket and box weights refitted, the Skill XP scales and easy rewards re-derived): the 400 pulls' kinds moved
-    expect(kinds).toEqual({ 'addSkill:martial': 2, attrTrade: 1, box: 21, favour: 42, goods: 78, heal: 3, 'raise:best': 2, 'raise:specific': 9, 'raise:volatile': 2, recruit: 2,
-      'skillXp:generic': 15, 'skillXp:random': 93, 'skillXp:specific': 32 });
+    // D-1169 (loot recruits x2.5, the multipliers x1.22: the weights refitted): the 400 pulls' kinds moved again
+    expect(kinds).toEqual({ attrTrade: 1, box: 21, favour: 44, goods: 67, heal: 2, 'raise:best': 2, 'raise:generic': 1, 'raise:specific': 9, 'raise:volatile': 1, recruit: 17,
+      'skillXp:generic': 21, 'skillXp:random': 88, 'skillXp:specific': 32 });
   });
   it('a won faction quest pays its free favour; a lost one pays none', () => {
     const s = withFavour({ woods: 40 }), q = makeBoard(s)[0]!;

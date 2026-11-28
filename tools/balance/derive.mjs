@@ -125,10 +125,19 @@ export function quest(d, L) {
   const dropV = lt.goods + lt.kind, dropF = dropV > 1e-12 ? q.odds : payF;
   // E-0383 (R45, D-1058, D-1100 point 10): the surplus is the whole expected pay over its 1x part (budget / mult: the squad's WP at the card's
   // level and its pack), in whatever form it is paid; the 1x part is the squad's week, which the Core Balancing Table counts in consumption (R1)
-  const paid = payF * (half + lt.gold) + dropF * dropV;
-  const goldPart = payF * (half + lt.gold) - oneX, goldGross = payF * (half + lt.gold) - it, goods = dropF * lt.goods, kind = dropF * lt.kind;
-  return { d, p, pc, Lc, n, mult: q.mult, it, spent, oneX, budget, odds: q.odds, payF, dropF, lossKeep, loot: lt, paid,
-    win: half + lt.value - oneX, expected: paid - oneX, excess: dropF * dropV + payF * lt.gold - payF * (budget - half), goldPart, goldGross, goods, kind, unknowns: kind, share, coin: (half + lt.gold) / budget,
+  // D-1169 (D-1103 point 675): the reward check's prize is booked at REWARD_CHECK_PASS (the designer's 30%), not as always passed (was
+  // section 6 point 7): its expected loss is (1 - pass) x the prize, read as the engine's gold prize, P.quest.prizeGold of the budget (a piece
+  // prize is worth up to P.quest.prizeCap; Claude's reading: the gold rule stands for both), on a quest that reaches it (the win odds)
+  // as the engine deals it (quest/board.ts fillRewards): the pull's most valuable piece when one fits, else gold; so the loss comes out of
+  // the drops (goods and in-kind, by their values) in the share of quests whose pull holds a piece (its expected pieces, at most 1), the
+  // rest out of the gold (Claude's reading, point 677's audit: all of it out of the gold had left the in-kind pay whole, slowing T3-T4)
+  const prizeLoss = q.odds * (1 - T.REWARD_CHECK_PASS) * (QP?.prizeGold ?? 0.3) * budget;
+  const pieceF = dropV > 1e-12 ? Math.min(1, lt.n ?? 0) : 0, lossDrop = Math.min(prizeLoss * pieceF, dropF * dropV), lossGold = prizeLoss - lossDrop;
+  const keepDrop = dropF * dropV > 1e-12 ? 1 - lossDrop / (dropF * dropV) : 1;
+  const paid = payF * (half + lt.gold) + dropF * dropV - prizeLoss;
+  const goldPart = payF * (half + lt.gold) - lossGold - oneX, goldGross = payF * (half + lt.gold) - lossGold - it, goods = dropF * lt.goods * keepDrop, kind = dropF * lt.kind * keepDrop;
+  return { d, p, pc, Lc, n, mult: q.mult, it, spent, oneX, budget, odds: q.odds, payF, dropF, lossKeep, loot: lt, paid, prizeLoss,
+    win: half + lt.value - oneX, expected: paid - oneX, excess: dropF * dropV * keepDrop + payF * lt.gold - payF * (budget - half) - lossGold, goldPart, goldGross, goods, kind, unknowns: kind, share, coin: (half + lt.gold) / budget,
     rec: dropF * lt.rec, cap: dropF * lt.cap, mat: dropF * lt.mat, box: dropF * lt.box, t1: Object.fromEntries(Object.entries(lt.t1 ?? {}).map(([g, x]) => [g, dropF * x])) };
 }
 /** R75 (D-1096 point 51: "5* is like a full nightmare gold reward"; D-1099 point 26: "its fine that not even 21 can get 5* materia value"):
@@ -1228,8 +1237,12 @@ function deriveOnce(C) {
   const slotsAt = t => C.buildings.filter(b => !b.housing && (b.buildTier ?? 1) <= t).length * T.BOUGHT;
   lo.relicsAt = [1, 2, 3, 4].map(t => { const Lp = T.TIER_PEAK[t - 1], a = T.RELIC_ANCHORS[Lp]; return a ? slotsAt(t) * Math.min(1, a.n) + row(Lp).m * Math.max(0, a.n - 1) : 0; });
   const fT = BT.Forge ?? 3;
-  lo.target = { rec: Math.max(0, row(T.MAX_LEVEL).m - T.STARTERS - lo.ladder.rec) };
-  lo.target.cap = 0.5 * lo.target.rec;
+  // D-1169 (D-1103 point 676, the designer: "loot tables (eg the one used for quests) should give more recruits" ... "factor is like 2-3"): the
+  // manpower the rows add x RECRUIT_FACTOR (the losses and the choice: a merc who dies or leaves, a recruit that does not fit); the captives
+  // stay half the manpower's own count (D-1099 point 11), not the factored one (Claude's reading)
+  const grow = Math.max(0, row(T.MAX_LEVEL).m - T.STARTERS);
+  lo.target = { rec: Math.max(0, grow * T.RECRUIT_FACTOR - lo.ladder.rec) };
+  lo.target.cap = 0.5 * Math.max(0, grow - lo.ladder.rec);
   lo.target.mat = Math.max(0, sum([1, 2, 3, 4].filter(t => t >= fT).map(t => lo.relicsAt[t - 1] - lo.ladder.byTier[t - 1].mat)));
   // the captive weight fits the ruling's ratio on the recruits loot deals (at the box floor both rows are drawn only in boxes, where their
   // weights' ratio splits the tickets)
@@ -1246,7 +1259,7 @@ function deriveOnce(C) {
   // the weight that brings the highest of the cases a weight can bring under BOX_SHARE to it (the chosen part scales with the weight)
   lo.boxMax.scale = (T.BOX_SHARE - lo.boxMax.forced) / Math.max(1e-9, lo.boxMax.rate - lo.boxMax.forced);
   lo.boxOver = lo.boxAt.filter(x => x.rate > T.BOX_SHARE * 1.03);
-  lo.next = { recruit: W0.recruit * (lo.target.rec / Math.max(1e-9, lo.game.rec)) , captive: W0.captive * ((0.5 * lo.game.rec) / Math.max(1e-9, lo.game.cap)), material: W0.material * (lo.target.mat / Math.max(1e-9, lo.game.mat)), box: W0.box * lo.boxMax.scale };
+  lo.next = { recruit: W0.recruit * (lo.target.rec / Math.max(1e-9, lo.game.rec)) , captive: W0.captive * (lo.target.cap / Math.max(1e-9, lo.game.cap)), material: W0.material * (lo.target.mat / Math.max(1e-9, lo.game.mat)), box: W0.box * lo.boxMax.scale };
   // a weight's floor: a ten-thousandth of a plain row's (1). Inside a lootbox (no gold, no box) the rows above Uncommon+ are only tickets, the
   // Material and items, so where no item fits a ticket is drawn whatever its weight: the box contents alone deal a count no weight lowers
   lo.floor = 1e-4;
@@ -1257,12 +1270,12 @@ function deriveOnce(C) {
   if (!LM) lo.next = { recruit: W0.recruit, captive: W0.captive, material: W0.material, box: W0.box }; // the first pass has no model: no counts yet
   if (LM && Math.abs(lo.boxMax.rate - T.BOX_SHARE) <= 0.03 * T.BOX_SHARE) lo.next.box = W0.box; // the deadband (as the tickets')
   // round 3 (the audit): a deadband, so a fresh apply re-derives the weights it wrote: a count within 3% of its target keeps its weight (the written weights carry 3 figures)
-  if (LM) for (const [k, kk] of [['rec', 'recruit'], ['cap', 'captive'], ['mat', 'material']]) { const tg = k === 'cap' ? 0.5 * lo.game.rec : lo.target[k]; if (Math.abs(lo.game[k] - tg) <= 0.03 * Math.max(1e-9, tg)) lo.next[kk] = W0[kk]; }
+  if (LM) for (const [k, kk] of [['rec', 'recruit'], ['cap', 'captive'], ['mat', 'material']]) { const tg = lo.target[k]; /* D-1169: the captives' own target (half the manpower's count), not half the factored recruits */ if (Math.abs(lo.game[k] - tg) <= 0.03 * Math.max(1e-9, tg)) lo.next[kk] = W0[kk]; }
   D.lootFit = { next: lo.next };
   { const tot = lo.game.rec + lo.game.cap + lo.game.mat; D.unknownKinds = { recruit: r2((100 * lo.game.rec) / tot), captive: r2((100 * lo.game.cap) / tot), material: r2((100 * lo.game.mat) / tot) }; } // the kinds' shares of the tickets loot deals a game (forge.ts drawKind)
   lo.weights = W0;
   lo.atFloor = [];
-  lo.capOf = 0.5 * lo.game.rec; // the captive fit's own target: half the recruits loot deals
+  lo.capOf = lo.target.cap; // D-1169: the captive fit's own target, half the manpower the rows add (not the factored recruits)
   if (LM) for (const [k, kk] of [['rec', 'recruit'], ['cap', 'captive'], ['mat', 'material']]) if (Math.abs(lo.game[k] - (k === 'cap' ? lo.capOf : lo.target[k])) > 0.05 * Math.max(1, lo.target[k])) {
     if (W0[kk] <= 1e-3 && lo.game[k] > (k === 'cap' ? lo.capOf : lo.target[k])) lo.atFloor.push({ kind: kk, game: lo.game[k], target: lo.target[k] });
     else bad('R63', `${kk} tickets a game from loot ${r1(lo.game[k])}, the rows need ${r1(lo.target[k])}`, 'the ticket weights (the fit)'); }

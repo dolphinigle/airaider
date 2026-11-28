@@ -23,12 +23,14 @@ describe('D-1165: the half-tier classification', () => {
     expect(half('Farm', 't3')).toBe('T2.5');
     expect(half('Farm', 'special:T5')).toBe('T4.5');
     const tog = treeOf('Farm').find(n => n.kind === 'toggle')!;
-    expect(halfName(nodeHalf('Farm', tog)!)).toBe(`T${tog.tier}.5`);
+    expect(halfName(nodeHalf('Farm', tog)!)).toBe(`T${tog.tier}`); // D-1167 (point 672): a production building's toggle is TX (the Manure Carts at T2)
+    const mess = treeOf('Mess Hall').find(n => n.kind === 'toggle')!;
+    expect(halfName(nodeHalf('Mess Hall', mess)!)).toBe(`T${mess.tier}.5`); // a need building's toggle stays TX.5
     expect(nodeHalf('Farm', treeOf('Farm').find(n => n.kind === 'slot')!)).toBeNull(); // a worker slot keeps its own ladder (D-1066)
   });
   it('an upgrade is clamped to its building\'s opening tier', () => {
     expect(half("Broker's Hall", 'special:Medium Requests')).toBe('T2'); // a tier-1 node of a T2 building
-    expect(half('Prison', 'room')).toBe('T2');
+    expect(half('Training Pit', 't2')).toBe('T2'); // D-1170: the Prison opens at T1 now; the Training Pit's step to T2 comes with its T2 build
   });
   it('every node but a slot costs its half\'s price and pays its line\'s materials of that half', () => {
     for (const b of Object.keys(BUILDINGS)) {
