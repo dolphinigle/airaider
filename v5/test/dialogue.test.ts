@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, forgeBuilding, hardGame, openBeds, openRooms } from './unlock-helpers';
-import { aiRequests, checkReply, choices, greetingOf, mercCardLine, newGame, planRunRequest, rewardComment, step, type GameEvent, type GameState, type RunReq } from '../src/engine';
+import { aiRequests, checkPreview, checkReply, choices, greetingOf, mercCardLine, newGame, planRunRequest, rewardComment, step, type GameEvent, type GameState, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
-import { barkOf, reportTalk, dialogueNodes, ensureDialogue, shortUtterance, speakNode, speakingLength } from '../src/engine/quest/dialogue';
+import { AFTER, CHECK_BEFORE, barkOf, checkLine, checkOdds, stockAfter, reportTalk, dialogueNodes, ensureDialogue, oddsWord, shortUtterance, speakNode, speakingLength, type OddsWord } from '../src/engine/quest/dialogue';
+import { runPrompt } from '../src/ai/prompts/run';
 import { eventLine } from '../src/cli/screen';
 import { applyAiText, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
 import { unlabel } from '../src/engine/text/ai';
@@ -410,5 +411,86 @@ describe('E-0218 G: the player never reads "ticket" (the designer: "recruit "tic
       walk(src);
       expect(said.filter(x => /\s/.test(x) && /ticket/i.test(x)), f).toEqual([]); // words, not keys ('ticket' the note kind)
     }
+  });
+});
+
+describe('D-1156 (D-1103 point 640): a merc\'s check comment follows its odds', () => {
+  const planned = (seed: number) => {
+    let s = newGame({ seed });
+    const q = s.quest.board.find(x => x.nodes.some(n => n.kind === 'check'))!;
+    for (const cmd of [{ t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }] as const) s = step(s, cmd).state;
+    return { s, q };
+  };
+  const lineOf = (band: OddsWord, place: string, text: string): boolean =>
+    CHECK_BEFORE[band].some(l => { const t = l.replace('{c}', `the ${place.charAt(0).toLowerCase()}${place.slice(1)}`); return t.charAt(0).toUpperCase() + t.slice(1) === text; });
+
+  it('the bands read the pass chance at their floors', () => {
+    expect([0.95, 0.85, 0.84, 0.6, 0.59, 0.4, 0.39, 0.15, 0.14, 0.05].map(oddsWord))
+      .toEqual(['very likely', 'very likely', 'likely', 'likely', 'a toss-up', 'a toss-up', 'unlikely', 'unlikely', 'a long shot', 'a long shot']);
+  });
+
+  it('the run request carries each check\'s band from the engine\'s own odds for its goer; the prompt names the bands once and gives each check its own', () => {
+    const bands = new Set<string>();
+    for (let seed = 1; seed <= 12; seed++) {
+      const { s, q } = planned(seed), req = planRunRequest(s)!;
+      const want = checkPreview(s, q, s.quest.plan.squad).map(c => oddsWord(c.chance));
+      const got = req.nodes.flatMap(n => (n.kind === 'check' ? [n.odds] : []));
+      expect(got, `seed ${seed}`).toEqual(want);
+      const p = runPrompt(req);
+      for (const b of got) expect(p.user).toContain(`Odds: ${b}.`);
+      expect(p.system.split('They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot.').length - 1).toBe(1);
+      expect(p.system.match(/^n2 \(.*Odds: .*\): actor: /gm)).toHaveLength(1); // one dealt check example
+      got.forEach(b => bands.add(b!));
+    }
+    expect(bands.size).toBeGreaterThan(1); // the seeds cover more than one band
+  });
+
+  it('the AI-off before line of a check picks its wording by the band (the request\'s fallback, the merc who faces it)', () => {
+    const seen = new Set<string>();
+    for (let seed = 1; seed <= 12; seed++) {
+      const { s, q } = planned(seed), req = planRunRequest(s)!;
+      for (const [i, n] of q.nodes.entries()) {
+        if (n.kind !== 'check' || !req.speaking.includes(i)) continue;
+        const band = checkOdds(s, { quest: q, squad: s.quest.plan.squad, items: s.quest.plan.items }, n.skill), text = (req.fallback as Record<string, { before: { text: string }[] }>)[`n${i + 1}`]!.before[0]!.text;
+        expect(lineOf(band, n.place, text), `seed ${seed}: ${band}: ${text}`).toBe(true);
+        seen.add(band);
+      }
+    }
+    expect(seen.has('very likely') && seen.has('a long shot')).toBe(true); // a confident and a worried merc both seen
+  });
+
+  it('the departure call gives each check its odds and is dealt one fail and one pass example, varied between calls (the designer: "a bit samey")', () => {
+    const shown = new Set<string>();
+    for (let seed = 1; seed <= 12; seed++) {
+      const { s, q } = planned(seed);
+      const st = step(s, { t: 'endWeek' }).state, req = aiRequests(st).find(r => r.kind === 'run' && r.after) as RunReq | undefined;
+      if (!req) continue;
+      const p = runPrompt(req), checks = req.after!.facts.filter(f => / check\. Odds: /.test(f));
+      expect(checks.length, `seed ${seed}`).toBe(q.nodes.filter((n, i) => n.kind === 'check' && req.speaking.includes(i)).length);
+      expect(p.system.match(/^n2 \(.*tried it and failed/gm)).toHaveLength(1);
+      expect(p.system.match(/^n3 \(.*tried it and pulled it off/gm)).toHaveLength(1);
+      shown.add(p.system.match(/^n2 .*$/m)![0]);
+    }
+    expect(shown.size).toBeGreaterThan(1);
+  });
+
+  it('every check reacts after it (in the departure call\'s speaking steps), and its stock reaction reads the outcome against the odds', () => {
+    let seen = 0;
+    for (let seed = 1; seed <= 12; seed++) {
+      const { s, q } = planned(seed), st = step(s, { t: 'endWeek' }).state, run = st.quest.run;
+      const req = aiRequests(st).find(r => r.kind === 'run' && r.after) as RunReq | undefined;
+      if (!run || !req) continue;
+      for (const f of run.foreseen!.nodes.filter(n => n.kind === 'check')) {
+        expect(req.speaking).toContain(f.index);
+        const band = checkOdds(st, run, f.skill as never), kind = checkLine(st, run, f);
+        expect(kind).toBe(f.ends ? 'ends' : f.passed ? (band === 'unlikely' || band === 'a long shot' ? 'passLucky' : 'pass') : band === 'very likely' || band === 'likely' ? 'failShock' : 'fail');
+        expect(AFTER[kind]!.lines).toContain(stockAfter(st, run, f)[0]!.text);
+        seen++;
+      }
+      void q;
+    }
+    expect(seen).toBeGreaterThan(5);
+    const lens = ['pass', 'passLucky', 'fail', 'failShock', 'ends'].map(k => AFTER[k]!.lines.length);
+    expect(Math.min(...lens)).toBeGreaterThanOrEqual(8);
   });
 });

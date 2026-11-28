@@ -16,8 +16,9 @@
 import { memo, useEffect, useRef, useState, type CSSProperties } from 'react';
 import type { GameState, Merc, Run as RunT } from '../../engine/types';
 import { BATTLE_ITEM, itemGlyph, typeLabel } from '../../engine/data';
-import { checkPreview, checkStakeText, choices, downCostText, dropWords, nextFight, placeText, restClear } from '../../engine/index';
+import { aiRequests, checkPreview, checkStakeText, choices, downCostText, dropWords, nextFight, placeText, restClear } from '../../engine/index';
 import { SKILL_ICON, byId, cap, mercImg, pct } from '../look';
+import { GoodOr } from '../GoodIcon';
 import { Face } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
 import { preloadVoices, speak } from '../voice';
@@ -25,13 +26,16 @@ import { ModChips, TypeChips } from './parts';
 import type { ScreenProps } from './props';
 import { SkillIcon } from '../SkillIcon';
 import { StageView, foeSheet, mercSheet, type Quality, type Stage, type StageBeat } from '../stage';
-import { chimeOf, newMemo, nodeHour, nodeRoom, planNode, questAssets, type BossView, type CheckView, type LootFrom, type LootPiece, type QItem, type UiStep } from '../quest/beats';
+import { chimeOf, newMemo, nodeHour, nodeRoom, planNode, questAssets, type BossView, type CheckView, type LootFrom, type LootPiece, type QItem, type UiStep, pieceHtml } from '../quest/beats';
 import { stageSound } from '../quest/sound';
 import './run.css';
 
 const GFX = 'airaider.v5.gfx';
 const loadGfx = (): Quality => { try { const v = localStorage.getItem(GFX); return v === 'low' || v === 'high' ? v : 'medium'; } catch { return 'medium'; } };
 const BOSS_MS = 3200, CUTIN_MS = 720, END_MS = 2600;
+/** D-1156: how long the run waits, at most, for its departure call (the lines after each node) before it plays a node; the call takes 4-9 s
+ *  (the designer's log, 2026-11-28) and a quest's first node is often its check, whose reaction was the stock line every time */
+const AFTER_WAIT_MS = 12000;
 
 interface Bag { gold: number; pieces: LootPiece[]; lost: LootPiece[] }
 interface Hp { hp: number; max: number; down: boolean }
@@ -85,7 +89,7 @@ const PathBar = memo(function PathBar({ s, run, at, ended, lost }: { s: GameStat
 });
 
 function Piece({ p, lost }: { p: LootPiece; lost?: boolean }) {
-  return <span className={`r-ld qp-piece rc-${p.rc}${lost ? ' lost' : ''}`} data-testid={lost ? 'run-loot-lost' : 'run-loot-item'}><span className="qp-pi" aria-hidden="true">{p.icon}</span>{p.label}</span>;
+  return <span className={`r-ld qp-piece rc-${p.rc}${lost ? ' lost' : ''}`} data-testid={lost ? 'run-loot-lost' : 'run-loot-item'}><span className="qp-pi" aria-hidden="true"><GoodOr good={p.good} icon={p.icon} /></span>{p.label}</span>;
 }
 
 /** The check panel (point 13, E-0394): the checker's face, skill, level against the quest's, the odds bar, the stake; the needle sweeps on the roll. */
@@ -125,9 +129,11 @@ function BossIntro({ b, onClose }: { b: BossView; onClose: () => void }) {
   );
 }
 
-export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProps & { hold: (b: boolean) => void }) {
+export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: ScreenProps & { hold: (b: boolean) => void }) {
   const card = useUnitCard();
   const first = useRef(s);
+  const live = useRef(s); // the state as the AI replies land (act steps the same live state)
+  live.current = s;
   const run0 = first.current.quest.run;
   const squad = run0?.squad ?? [];
   const [view, setView] = useState<GameState>(s);
@@ -268,7 +274,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
       fx.appendChild(row);
       const els = pieces.map((p, k) => {
         const el = document.createElement('span'); el.className = `qp-li rc-${p.rc}`;
-        el.innerHTML = `<span class="qp-lglow"></span><span class="qp-lic">${p.icon}</span><span class="qp-lnm"></span>`;
+        el.innerHTML = `<span class="qp-lglow"></span><span class="qp-lic">${pieceHtml(p)}</span><span class="qp-lnm"></span>`;
         el.querySelector('.qp-lnm')!.textContent = p.label;
         row.appendChild(el);
         const s0 = src[k % Math.max(1, src.length)] ?? o, r = el.getBoundingClientRect();
@@ -282,7 +288,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
         await sleep(k * 150);
         const p = pieces[k]!, r = el.querySelector('.qp-lic')!.getBoundingClientRect();
         el.style.opacity = '0';
-        await fly(p.icon, `rc-${p.rc}`, { x: r.left + r.width / 2, y: r.top + r.height / 2 }, p.gold != null ? goldRef.current : bagRef.current, 700, 44);
+        await fly(pieceHtml(p), `rc-${p.rc}`, { x: r.left + r.width / 2, y: r.top + r.height / 2 }, p.gold != null ? goldRef.current : bagRef.current, 700, 44);
         stageSound({ name: chimeOf(p), kind: 'once' });
         setBag(b => ({ ...b, gold: b.gold + (p.gold ?? 0), pieces: p.gold != null ? b.pieces : [...b.pieces, p] }));
         bagRef.current?.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.05)', boxShadow: '0 0 0 3px var(--gold-l)', offset: 0.4 }, { transform: 'scale(1)' }], { duration: 400, easing: 'ease' }); // the bag bumps
@@ -350,10 +356,13 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
         await Promise.race([st.preload({ rooms: [nodeRoom(q, r0.at)], curios: a.curios, sheets }).catch(() => undefined), new Promise(r => setTimeout(r, 8000))]);
         void st.preload({ rooms: a.rooms }).catch(() => undefined);
       }
-      const memo = newMemo();
+      const memo = newMemo(), afterId = `runAfter:${cur.quest.run?.quest.id ?? ''}`, until = Date.now() + AFTER_WAIT_MS;
       while (!tk.dead && cur.phase === 'run' && cur.quest.run && !cur.quest.run.result) {
         const ch = byId(choices(cur), 'go');
         if (!ch) break;
+        // D-1156: a node's lines are fixed as it plays, so it waits (capped) while the departure call that writes them is still out
+        while (aiOn && !c.all && !tk.dead && Date.now() < until && aiRequests(live.current).some(r => r.id === afterId)) await new Promise(ok => setTimeout(ok, 150));
+        if (tk.dead) return;
         const foes = nextFight(cur)?.foes ?? null;
         const r = act(ch.cmd);
         if (!r || r.state === cur) break;

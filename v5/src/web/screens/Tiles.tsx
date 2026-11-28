@@ -6,7 +6,7 @@
 
 import { useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
-import { AUTO_NODE, RESOURCE_GLYPH, autoNodeCost, autoNodeReady, autoOn, tileView, type TileCell, type TileGood, type TileView } from '../../engine/index';
+import { AUTO_NODE, RESOURCE_GLYPH, autoNodeCost, autoNodeReady, autoOn, tileView, tileWaste, type TileCell, type TileGood, type TileView } from '../../engine/index';
 import { goodBg, goodImg, mercImg, mercPlay, tileImg } from '../look';
 import { Frames } from '../ui';
 import { GoodIcon } from '../GoodIcon';
@@ -53,7 +53,8 @@ function Tile({ s, b, c, v, auto, onPick }: { s: GameState; b: BuildingState; c:
       {c.state === 'skip' && c.why === 'winter' && <span className="tl-badge" aria-hidden="true">❄️</span>}
       {(c.needs?.length || c.why === 'locked' || c.why === 'skill') ? <span className="tl-badge" aria-hidden="true">⚠️</span> : null}
       {(c.workers.length > 0 || ghost) && <span className="tl-faces">{c.workers.map(id => <Face key={id} s={s} id={id} />)}{ghost && <Face s={s} id={v.away[0]!} ghost />}</span>}
-      {c.caption && <span className="tl-cap">{c.caption}</span>}
+      {/* D-1103 point 632: an out-of-inputs caption draws the inputs' pictures (the engine's caption keeps the emoji for the text UI) */}
+      {c.caption && <span className="tl-cap">{c.state === 'part' && c.needs?.length ? <>⚠ Out of {c.needs.map(g => <GoodIcon key={g} good={g} />)}</> : c.caption}</span>}
       {c.share > 0 && <span className="tl-gauge"><i style={{ width: pct(c.share) }} /></span>}
     </button>
   );
@@ -101,12 +102,16 @@ export function TileGrid({ s, b, cs, send }: { s: GameState; b: BuildingState; c
   const v = tileView(s, b.name), [at, setAt] = useState<{ el: HTMLElement; i: number } | null>(null);
   if (!v) return null;
   const auto = autoOn(s, b), n = v.cells.length, cols = n + 1 > 12 ? 8 : 6, total = Math.ceil((n + 1) / cols) * cols, buy = cs.find(c => c.cmd.t === 'buyTile');
+  const waste = tileWaste(s, b.name); // D-1154: the work past its tiles, said at the tiles' head with the buy next to it
   return (
     <Panel className="tl-panel" testid="tiles" title="Hands on the field" icon="⚒️"
       right={<>
         <Chip size="sm" icon={RESOURCE_GLYPH.work} n={`${num(v.used)} / ${n}`} tip={['Work on the tiles', `${num(v.used)} of the workers' ${num(v.raw)} fills ${n} tiles`, 'One tile takes one work a week, in grid order']} />
         <Mode s={s} b={b} cs={cs} send={send} />
       </>}>
+      {waste && <p className="tl-need" data-testid="tile-need-line"><span>⚠ {waste.text}</span>
+        <button type="button" className="btn sm" data-testid="tile-need-buy" disabled={!buy} onClick={() => buy && send(buy)}
+          {...tip(['Buy a tile', `${v.price} gold; it starts as ${v.next ?? 'empty'}`, buy ? null : `short of gold (have ${s.gold})`])}>+ Tile {v.price} g</button></p>}
       <div className="tl-map" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))`, maxWidth: `${cols * 118}px` }}>
         {v.cells.map(c => <Tile key={c.index} s={s} b={b} c={c} v={v} auto={auto} onPick={el => !auto && setAt({ el, i: c.index })} />)}
         <button type="button" className="tl-land buy" data-testid="tile-buy" disabled={!buy} onClick={() => buy && send(buy)}

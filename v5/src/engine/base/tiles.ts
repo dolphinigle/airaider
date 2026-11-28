@@ -113,6 +113,10 @@ export interface PlanInput {
 const pool = (ws: PlanWorker[]): { w: PlanWorker; left: number }[] =>
   ws.map((w, i) => ({ w, i, left: w.power })).sort((a, z) => (a.w.skill ?? Infinity) - (z.w.skill ?? Infinity) || a.i - z.i).map(({ w, left }) => ({ w, left }));
 
+/** D-1143, D-1154: why a plan's skipped tiles let work pass them, in words, each once (show only). */
+const SKIP_WORD: Record<NonNullable<TileRow['why']>, string> = { input: 'inputs short', skill: 'a skill gate', target: 'at target', locked: 'not made now', winter: 'winter' };
+export const skipWords = (plan: TilePlan): string[] => [...new Set(plan.tiles.filter(r => r.state === 'skip' && r.why).map(r => SKIP_WORD[r.why!]))];
+
 /**
  * D-0549, D-0552: the week's tile plan, against the stock as it stands (`s.stock`; the week calls it at the building's turn, after
  * the buildings before it in WORK_ORDER made and drew). Grid order is priority: a tile that cannot start (empty, its good not made

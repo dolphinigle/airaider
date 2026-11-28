@@ -3,7 +3,8 @@
 // Ready now strip, the Prestige gauge and the "I want more" chips; picking a node fills the side panel (a bottom sheet on a phone)
 // with the engine's before and after; a buy flips the node and picks the next one; Morale shows the six needs; the map shows the five
 // lanes and a card opens its building; the Prestige gauge opens the upkeep drawer with its switches; no "Tier", no label cut short,
-// no sideways page scroll; the building card's "Upgrades on Research" and the Dormitory's room tile open Research on that building.
+// no sideways page scroll; the building card's "Upgrades on Research" and the Dormitory's room tile open Research on that building;
+// a cost's good is drawn as the good's picture, not its emoji (D-1103 point 632).
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/research.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a check that failed.
 import { chromium } from 'playwright';
@@ -65,7 +66,13 @@ for (const width of [1280, 1024, 420]) {
   await page.evaluate(s => { localStorage.setItem('airaider.v5.save', s); localStorage.removeItem('airaider.v5.research'); }, SAVE);
   await page.reload();
   await click('button:has-text("Continue")');
+  // the week's paper (D-1126) or its events' modal can open by itself: put them away, back to the Base
+  await page.waitForSelector('[data-testid="paper"], .tile');
+  if (await page.locator('[data-testid="paper"]').count()) await page.locator('.shead button:has-text("←")').first().click();
   await page.waitForSelector('.tile');
+  const begin = page.locator('.k-modal-layer button:has-text("Begin")'); // the week's events (D-0406): 'Begin the week'
+  if (await begin.count()) { await begin.first().click(); await page.locator('.k-modal-layer').first().waitFor({ state: 'detached' }); await page.waitForTimeout(300); }
+  if (await page.locator('[data-testid="paper"]').count()) { await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('.tile'); }
   // research.css loads on every screen: its classes must not restyle another screen's (the relic socket's place row, parts.tsx)
   const pickH = await page.evaluate(() => {
     const b = document.createElement('button'); b.className = 'rs-pick'; b.setAttribute('data-testid', 'relic-pick');
@@ -99,6 +106,16 @@ for (const width of [1280, 1024, 420]) {
   await noClip('first glance');
   await noSideScroll('first glance');
   await shot('open', true);
+  // D-1103 point 632 (one icon per good): a research cost's good is the good's picture (its img/goods file, as the goods list draws
+  // it), never its emoji; only Prestige and gold keep their glyphs
+  const costIcons = await page.evaluate(() => [...document.querySelectorAll('.research .k-cost .k-ic')].map(el => {
+    const img = el.querySelector('img.gi');
+    return img ? `img:${img.getAttribute('src')}` : `text:${(el.textContent ?? '').trim()}`;
+  }));
+  const goodPics = costIcons.filter(x => /^img:img\/goods\/[^/]+\.png$/.test(x));
+  check(goodPics.length > 0, `a research cost shows a good's picture (${goodPics.slice(0, 3).join(', ')})`);
+  const notPic = costIcons.filter(x => x.startsWith('text:') && !['text:◆', 'text:🪙'].includes(x));
+  check(!notPic.length, `no research cost shows a good's emoji${notPic.length ? ` (${[...new Set(notPic)].join(' ')})` : ''}`);
 
   // 2. pick a Ready card: the side panel (a bottom sheet on a phone) shows the engine's before and after and the Buy
   await click('[data-testid="rs-ready"] .rs-rcard .rs-rcpick');
