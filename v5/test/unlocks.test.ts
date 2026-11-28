@@ -11,7 +11,7 @@ import type { GameEvent, GameState } from '../src/engine/types';
 function rich(seed = 3): GameState {
   const s = newGame({ seed });
   s.base.buildings.Library = makeBuilding('Library', 4);
-  s.gold = 5000; for (const g of ['wood', 'planks', 'stone', 'clay', 'bricks', 'iron', 'furniture']) s.stock[g] = 500; s.base.prestige.held = 500; // D-1136: every line's T1-T2 materials
+  s.gold = 5000; for (const g of ['wood', 'planks', 'stone', 'hides', 'clay', 'bricks', 'iron', 'furniture']) s.stock[g] = 500; s.base.prestige.held = 500; // D-1136: every line's T1-T2 materials; hides: the Halls T2 step (D-1103 points 619, 622)
   return s;
 }
 const on = (s: GameState, id: string): GameState => ({ ...s, screen: { name: 'building', id, from: 'base' } });

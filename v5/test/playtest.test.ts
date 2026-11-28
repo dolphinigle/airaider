@@ -142,7 +142,7 @@ describe('E-0039 playtest r4 fixes', () => {
 
   it('relic placement ids name the relic and the slot, so a chain of placements stays on target', () => {
     let s = planBase(4);
-    s.gold = 1e6; for (const g of ['wood', 'planks', 'stone', 'clay', 'bricks', 'furniture']) s.stock[g] = 1e4;
+    s.gold = 1e6; for (const g of ['wood', 'planks', 'stone', 'clay', 'bricks', 'furniture', 'hides']) s.stock[g] = 1e4; // hides: the Halls T2 step (D-1103 points 619, 622)
     for (const cmd of [{ t: 'build', building: 'Library' }, { t: 'buy', building: 'Dormitory', node: 't2' }, { t: 'buy', building: 'Dormitory', node: 'relic' }] as const) {
       s.base.prestige.held = 1000;
       const ev: GameEvent[] = []; applyBaseCommand(s, cmd, ev);
@@ -284,7 +284,7 @@ describe('E-0042 playtest round 6 fixes', () => {
   it('the research screen shows the Relic slots cost and what it is short of (its choice is listed only once affordable)', async () => {
     const { renderScreen } = await import('../src/cli/screen');
     let s = planBase(4);
-    s.gold = 1e4; s.stock.wood = 100; s.stock.clay = 100;
+    s.gold = 1e4; s.stock.wood = 100; s.stock.clay = 100; s.stock.hides = 10; // hides: the Halls T2 step (D-1103 points 619, 622)
     run(s, [{ t: 'build', building: 'Library' }, { t: 'buy', building: 'Dormitory', node: 't2' }]);
     s.gold = 5; s.stock.planks = 100; s.stock.furniture = 100; // D-1136: the Relic slots research pays the Halls line's T2 planks and furniture
     s = step(s, { t: 'open', screen: 'research' }).state;
@@ -343,8 +343,9 @@ describe('E-0042 playtest round 6 fixes', () => {
     expect(end().label).toMatch(/vegetables [\d.]+ of [\d.]+ \(after recipes take [\d.]+\)/);
     // no cascade: with Meat served and meat short, vegetables still draw only their own X (D-0927: each item its own; meat out moves nothing)
     s.base.flows = {};
-    s.stock.planks = 100; s.stock.furniture = 100; // D-1136: the Mess Hall's T2 step pays planks and furniture (the Halls line)
+    s.stock.planks = 100; s.stock.furniture = 100; s.stock.hides = 1; // D-1103 points 619, 622: the Mess Hall's T2 step pays wood + hides (the Halls line); planks and furniture for the toggle
     run(s, [{ t: 'buy', building: 'Mess Hall', node: 't2' }, { t: 'buy', building: 'Mess Hall', node: 'toggle:Meat' }]); // D-1136: meat, a Food T2 good (was fruit)
+    s.stock.hides = 0; // the step's hides only: no Quarters served here
     const need = s.roster.mercs.length * itemDrawShare('Food', 'vegetables', 1);
     s.stock.vegetables = need * 1.05; s.stock.meat = 0.001; // enough for vegetables' own draw, not for meat's
     const short = (): string[] => (end().preview as { short: { good: string }[] }).short.map(x => x.good);

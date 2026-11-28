@@ -30,7 +30,7 @@ function rich(s: GameState): GameState {
   s.gold = 1e6; s.base.prestige.held = 1e4;
   s.base.buildings.Library ??= makeBuilding('Library', 21);
   for (const g of Object.keys(s.stock)) s.stock[g] = 1e4;
-  for (const g of ['wood', 'stone', 'clay', 'planks', 'bricks', 'furniture', 'tools', 'iron']) s.stock[g] = 1e4; // D-1136: every line's T1-T2 materials
+  for (const g of ['wood', 'stone', 'hides', 'clay', 'planks', 'bricks', 'furniture', 'tools', 'iron']) s.stock[g] = 1e4; // D-1136: every line's T1-T2 materials; hides: the Halls T2 step (D-1103 points 619, 622)
   return s;
 }
 
