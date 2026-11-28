@@ -1420,3 +1420,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - the hand-played text-UI checks (E-0409, E-0413) were benching (principle 4 already says a text-UI run is benching), and the provisions rule, the four starters and the manpower grace were new rules invented to fit play, against principle 2 and point 23 (which already says how a short company plays: it keeps the squad home);
     - none of it is merged to main: it stays on `fix/inline` (D-1141, the D-1142 habits on it, E-0413) until the designer says what to keep;
     - balance is by paper and derivation only; a gap between paper and engine goes to the designer as a question, never a new rule.
+
+611. **The manpower limit up by one.** The designer, verbatim: "also i recommend increasing manpower limit, first one from 8 -> 9, susequent ones just +1 to everything" and "tell me why you made this change and why you did not learn from the past." So (Claude's reading, to confirm): the limit's early plateau of 8 (R77: 5 at the start, 8 by Lv 4) becomes 9, and every later limit row is one more than today; the key table's manpower rows follow by the paper, re-derived.
