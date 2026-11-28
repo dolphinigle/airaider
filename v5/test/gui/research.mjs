@@ -66,7 +66,13 @@ for (const width of [1280, 1024, 420]) {
   await page.evaluate(s => { localStorage.setItem('airaider.v5.save', s); localStorage.removeItem('airaider.v5.research'); }, SAVE);
   await page.reload();
   await click('button:has-text("Continue")');
+  // the week's paper (D-1126) or its events' modal can open by itself: put them away, back to the Base
+  await page.waitForSelector('[data-testid="paper"], .tile');
+  if (await page.locator('[data-testid="paper"]').count()) await page.locator('.shead button:has-text("←")').first().click();
   await page.waitForSelector('.tile');
+  const begin = page.locator('.k-modal-layer button:has-text("Begin")'); // the week's events (D-0406): 'Begin the week'
+  if (await begin.count()) { await begin.first().click(); await page.locator('.k-modal-layer').first().waitFor({ state: 'detached' }); await page.waitForTimeout(300); }
+  if (await page.locator('[data-testid="paper"]').count()) { await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('.tile'); }
   // research.css loads on every screen: its classes must not restyle another screen's (the relic socket's place row, parts.tsx)
   const pickH = await page.evaluate(() => {
     const b = document.createElement('button'); b.className = 'rs-pick'; b.setAttribute('data-testid', 'relic-pick');
