@@ -7,7 +7,7 @@
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P } from '../params';
 import { stallFamilies } from '../base/stall';
-import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, graceLine, graceView, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
+import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialUnits, placeTier, prestigeCovers } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding, needItems } from '../base/tree';
 import { buildingTicketOdds, ticketIr, overLost, innLookFor, looksLines, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
@@ -593,20 +593,17 @@ export interface CostItem { kind: 'gold' | 'prestige' | 'goods' | 'seed'; icons:
 const haveLine = (have: number, need: number, word = 'have'): string => `${word} ${n1(have)}${need > have + EPS ? ` · short ${n1(need - have)}` : ''}`;
 
 /**
- * A cost as chips: Prestige (against free), gold (the seed's Market price for its missing units included, as pay() takes it), the
- * materials (D-1136: each good in its units, its even share of the WP at the value pay() draws it at), the seed good (its units against the stock; what the stock lacks the Market sells for gold, so it is short only when
- * that gold is). Short as shortOf reads it.
+ * A cost as chips: Prestige (against free), gold, the materials (D-1136: each good in its units, its even share of the WP at the value
+ * pay() draws it at), the seed good (its units against the stock; D-1103 point 617: short when the stock lacks it, never bought by the
+ * purchase). Short as shortOf reads it.
  */
 export function costView(s: GameState, c: Cost): CostItem[] {
-  const out: CostItem[] = [], sg = seedGold(s, c);
+  const out: CostItem[] = [];
   if (c.prestige) {
     const free = prestigeFree(s);
     out.push({ kind: 'prestige', icons: [RESOURCE_GLYPH.prestige], need: c.prestige, have: free, short: !prestigeCovers(c.prestige, free), tip: ['Prestige', haveLine(free, c.prestige, 'free')] });
   }
-  if (c.gold + sg > 0) {
-    const need = c.gold + sg;
-    out.push({ kind: 'gold', icons: [RESOURCE_GLYPH.gold], need, have: s.gold, short: need > s.gold, tip: ['Gold', haveLine(s.gold, need), ...(sg ? [`${sg} of it buys the missing ${c.seed!.good} at the Market`] : [])] });
-  }
+  if (c.gold > 0) out.push({ kind: 'gold', icons: [RESOURCE_GLYPH.gold], need: c.gold, have: s.gold, short: c.gold > s.gold, tip: ['Gold', haveLine(s.gold, c.gold)] });
   // D-1136 (FT-048): every material is required, each its even share of the WP: one chip a good, in its units
   if (c.wp > EPS && c.materials.length) for (const { good: g, units: need } of materialUnits(c.materials, c.wp)) {
     const have = s.stock[g] ?? 0;
@@ -614,7 +611,7 @@ export function costView(s: GameState, c: Cost): CostItem[] {
   }
   if (c.seed) {
     const { good, units } = c.seed, have = s.stock[good] ?? 0;
-    out.push({ kind: 'seed', icons: [goodGlyph(good)], need: units, have, short: units > have + EPS && c.gold + sg > s.gold, tip: [`${good} (the seed)`, haveLine(have, units), ...(sg ? [`the Market sells the rest for ${sg} gold`] : [])] });
+    out.push({ kind: 'seed', icons: [goodGlyph(good)], need: units, have, short: units > have + EPS, tip: [`${good} (the seed)`, haveLine(have, units)] });
   }
   return out;
 }

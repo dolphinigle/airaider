@@ -29,7 +29,7 @@ function rich(): GameState {
   const s = newGame({ seed: 2 });
   s.phase = 'plan';
   s.gold = 5000;
-  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 200;
+  for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 200; // D-1103 points 619, 622: hides for the Halls T2 step
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 200;
   for (const b of ['Mess Hall', 'Farm']) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }

@@ -14,7 +14,7 @@ import { injuryFee, newInjury, sellables } from '../src/engine/roster';
 import { stallCost, stallGoods, stallUnit } from '../src/engine/base';
 import { healFee } from '../src/engine/base/week';
 import { clone } from '../src/engine/util';
-import { applyEff, buildingMods, entryEffs, relicMod } from '../src/engine/base/rules';
+import { applyEff, buildingMods, entryEffs, relicMod, shortOf } from '../src/engine/base/rules';
 import { toggleShown } from '../src/engine/base/wp';
 import { inputUnits, itemDrawShare, itemPoints, rationDraw, stallGold } from '../src/engine/base/tree';
 import { servicePoints } from '../src/engine/base/wp';
@@ -33,7 +33,7 @@ function rich(seed = 1): GameState {
   s.map = { base: MAP_BIO.indexOf('plains'), moved: null }; // D-1125: a Plains base (no biome effect), so the tile sums read their own formula (the biome's: world-map.test.ts)
   s.gold = 1e6;
   s.phase = 'plan';
-  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'water', 'herbs', 'linen']) s.stock[g] = 1e4; // D-1049: the basics a test's weeks draw (the opening holds little)
+  for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'water', 'herbs', 'linen']) s.stock[g] = 1e4; // D-1049: the basics a test's weeks draw (the opening holds little); hides: the Halls T2 step (D-1103 points 619, 622)
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1000;
   for (const building of ['Farm', 'Inn']) { run(s, { t: 'research', building }); run(s, { t: 'build', building }); }
@@ -352,14 +352,16 @@ describe('work and production (B9–B14, B28)', () => {
     run(s, { t: 'buy', building: 'Farm', node: 'yield:grain' });
     expect(s.stock.grain).toBe(0);
     expect(g0 - s.gold).toBe(grain.gold);
-    // balance.md "Seed": the part the stock lacks is paid at the Market price
+    // D-1103 point 617 ("game should not autobuy missing resoures when upgrading"): a seed the stock lacks is short, never bought in
+    // gold (it was paid at the Market price): refused with all the gold in the world, nothing spent
     const t = rich();
     run(t, { t: 'buy', building: 'Farm', node: 't2' });
     const before = t.gold;
     t.stock.grain = 1;
-    run(t, { t: 'buy', building: 'Farm', node: 'yield:grain' });
-    expect(t.stock.grain).toBe(0);
-    expect(before - t.gold).toBe(grain.gold + Math.ceil(2 * stallGold('grain')));
+    expect(refused(t, { t: 'buy', building: 'Farm', node: 'yield:grain' })).toBe(true);
+    expect(t.gold).toBe(before);
+    expect(t.stock.grain).toBe(1);
+    expect(shortOf(t, grain)).toEqual(['2 grain (the seed)']);
   });
   it('D-0644: a new game at zero water can buy the water yield with what it starts with', () => {
     const s = newGame({ seed: 3 });
@@ -423,6 +425,7 @@ describe('Morale and Terror (B21–B26)', () => {
   });
   it('B22, B25, D-0495: Food Morale comes from the goods once the Mess Hall stands, a worker adds its service points; zero Food gives the penalty, other needs none', () => {
     const { s, ms } = fed();
+    s.stock.hides = 0; // rich()'s hides (the Halls T2 step's, D-1103 points 619, 622) would serve Quarters: Food alone here
     week(s);
     const f = itemPoints('Food', 1) + servicePoints(s, 'Mess Hall');
     for (const m of ms) expect(m.morale).toBeCloseTo(f);
@@ -984,6 +987,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     s = step(s, choices(s).find(c => c.cmd.t === 'build' && c.cmd.building === 'Library')!.cmd).state; // the Library
     s.base.prestige.held = 40; // D-0363: a standing base holds no Prestige; the tree's buys need a held level
     s.gold = 1000; // D-0491: its first buy is its next named step now (no ◆1 Effectiveness node)
+    s.stock.hides = 5; // D-1103 points 619, 622: the Halls T2 step pays wood + hides (the opening holds no hides)
     s = step(s, choices(s).find(c => c.id === 'research')!.cmd).state;
     const open = choices(s).find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'Library')!;
     expect(open.id).toMatch(/^rsb\d+$/);

@@ -68,7 +68,7 @@ export function goodValue(good: string): number {
   return BALANCE[good]?.value ?? 1;
 }
 /** D-1025: a good's Market price a unit in gold: its value × its tier's P.quest.goodsMarkup (1.5 / 2 / 3 / 4×, D-1085), at the peg. Every goods
- *  price that reads the stall uses it (the stall, the research card's Market price, a short cost's seed). */
+ *  price that reads the stall uses it (the stall, the research card's Market price). */
 export const stallGold = (good: string): number => (P.quest.goodsMarkup[(GOODS[good]?.tier ?? 1) - 1] ?? P.quest.goodsMarkup[0]!) * goodValue(good) * P.base.wpToGold;
 /** A unit's own work in WP on `recipe` (data/balance.json): what a tile running it pays a unit; a unit gathered from nothing is its whole value. */
 export function unitWork(good: string, recipe: string[] = firstRecipe(good)): number {
@@ -301,7 +301,8 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
   // its own (the T2 step is a T1 purchase) and costs that tier's price
   const nt = Math.max(n.kind === 'tier' ? n.tier - 1 : n.tier, buildTier(building));
   switch (n.kind) {
-    case 'tier': return priced(building, c.tierStep![nt - 1]!, nt, 1, held(nt));
+    // D-1103 points 619, 622: the T2 step (priced at tier 1) pays its line's step1 materials (wood + stone, Halls wood + hides)
+    case 'tier': return { ...priced(building, c.tierStep![nt - 1]!, nt, 1, held(nt)), materials: costMaterials(building, nt, true) };
     case 'slot': case 'room': {
       // D-1066 (the designer: "the slot prices should increase each time, so when i say T1 T1 T1, should be like T1 early, T1 mid, T1
       // late, ..."): an unlimited Job's copy k costs P.base.cost.slotCopy[k] (the key table's price at the level of that step), from the

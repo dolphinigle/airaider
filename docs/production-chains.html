@@ -545,12 +545,17 @@ const DEFAULT = {
   materials: [["wood",1],["stone",1],["clay",1],["bricks",2],["iron",2],["planks",2],["furniture",2],["glassware",3],["steel",3],["rugs",3],["velvet",3],["machinery",4],["luxury furniture",4]],
   // FT-048 (D-1103 points 566, 594; Claude's lines, D-1136): no "a or b". A cost of tier t pays its WP in BOTH of its line's tier-t
   // materials, split evenly. Yard: the gatherers; Works: every other production building, the Forge, the Arsenal, the Warehouse;
-  // Halls (buildings: null): every other building. A tier step is priced at the tier below and pays that tier's materials.
+  // Halls (buildings: null): every other building. A tier step is priced at the tier below and pays that tier's materials,
+  // except the T2 step (below).
+  // D-1103 points 617, 619, 622 (the designer: "you can make the upgrade that BUYS the T2 +10% eff to cost a bit more and cost other
+  // resources"; then "asking some starting ubilding to cost clay also fine since clay is easy to produce"): the T1 costs are Yard and
+  // Halls wood + clay, Works wood only (one material pays all its WP); stone and hides enter only with the T1 tier step (the upgrade
+  // that buys a building's T2), which pays its line's step1 materials, split evenly.
   materialLines: {
-    Yard: {buildings: ["Farm", "Pasture", "Hunter's Lodge", "Work Yard", "Mine"], tiers: [["wood","clay"], ["planks","bricks"], ["steel","glassware"], ["machinery","steel"]]},
+    Yard: {buildings: ["Farm", "Pasture", "Hunter's Lodge", "Work Yard", "Mine"], tiers: [["wood","clay"], ["planks","bricks"], ["steel","glassware"], ["machinery","steel"]], step1: ["wood","stone"]},
     Works: {buildings: ["Workshop", "Tailor", "Smithy", "Alchemy Lab", "Apothecary", "Kitchen", "Brewery", "Shrine", "Laboratory", "Scriptorium", "Atelier", "Forge", "Arsenal", "Warehouse"],
-      tiers: [["wood","stone"], ["bricks","iron"], ["steel","glassware"], ["machinery","glassware"]]},
-    Halls: {buildings: null, tiers: [["wood","clay"], ["planks","furniture"], ["rugs","velvet"], ["luxury furniture","rugs"]]},
+      tiers: [["wood"], ["bricks","iron"], ["steel","glassware"], ["machinery","glassware"]], step1: ["wood","stone"]},
+    Halls: {buildings: null, tiers: [["wood","clay"], ["planks","furniture"], ["rugs","velvet"], ["luxury furniture","rugs"]], step1: ["wood","hides"]},
   },
   // goods of the common list this scenario never makes
   notMade: ["winterwear"],
@@ -795,7 +800,8 @@ const BLD = [
   html += `<p class="gnote"><b>The one source for the real game's buildings</b>, for the default company (D-1135): every building's Jobs and slots, what Build gives, its goods by tier, its toggles and its special upgrades. Goods and toggles are drawn from the Chains tab's data, so the two tabs cannot disagree; the build ports the game from here. <b>Build</b> gives the Job's first slot and the base output; every further slot is an upgrade up to the max (unlimited Jobs buy slots from the start). Every good past the first, every toggle and every special is its own upgrade at its tier. Each building also has one effectiveness-only upgrade a tier (the balancer's, not listed). Tier 5 comes after v5. Click a good to follow it on the Chains tab.</p>`;
   html += `<div class="bld"><div class="bld-h"><h3>Building materials</h3><small>a tier-t cost pays both of its line's tier-t materials, split evenly; no "a or b" (FT-048, D-1136)</small></div>` +
     Object.entries(DEFAULT.materialLines).map(([line, l]) => `<div class="trow"><span class="tn">${esc(line)}</span><div class="chips"><span class="lbl">${l.buildings ? esc(l.buildings.join(", ")) : "every other building"}</span></div></div>` +
-      l.tiers.map((gs, i) => `<div class="trow"><span class="tn">T${i + 1}</span><div class="chips">${gs.map(g => chip(g)).join("")}</div></div>`).join("")).join("") + `</div>`;
+      l.tiers.map((gs, i) => `<div class="trow"><span class="tn">T${i + 1}</span><div class="chips">${gs.map(g => chip(g)).join("")}</div></div>`).join("") +
+      `<div class="trow"><span class="tn">T2 step</span><div class="chips">${l.step1.map(g => chip(g)).join("")}<span class="lbl">the T1 upgrade that buys T2 (D-1103 points 619, 622)</span></div></div>`).join("") + `</div>`;
   for (const [group, gnote, list] of BLD) {
     html += `<section style="display:grid;gap:10px"><h2>${esc(group)}</h2><p class="gnote">${esc(gnote)}</p><div class="cards">`;
     for (const [name, st, jobs, build, opens, specials, bonus, note] of list) {
@@ -836,6 +842,7 @@ const BLD = [
   if (morale.length) errs.push("A need building's staff Job is not max 1: " + morale.map(b => b[0]).join(", "));
   const lined = new Set(Object.values(DEFAULT.materialLines).flatMap(l => l.buildings || []));
   lined.forEach(b => { if (!names.has(b)) errs.push(`materialLines names ${b}, which has no card`); });
+  Object.entries(DEFAULT.materialLines).forEach(([line, l]) => { if (!(l.step1 || []).length || !l.step1.every(g => T[g])) errs.push(`materialLines ${line}: its step1 materials are not goods`); });
   const checks = [
     {ok: !errs.length, text: errs.length ? "The catalogue disagrees with the goods: " + errs.join("; ") : "The catalogue agrees with the Chains tab: every building that makes goods or draws toggles has a card, each need building has its goods, each Build good opens with its building, and every need building's staff Job is max 1."},
     {ok: true, text: "Built into the game (D-1136): every production building opens at T1 but the Laboratory (T3); research opens with any Prestige building (point 557); the goods, needs, toggles and building materials of the Chains tab are the game's, ported from this page."},

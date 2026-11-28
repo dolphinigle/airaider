@@ -21,7 +21,7 @@ const refused = (s: GameState, cmd: BaseCommand): boolean => { const ev: GameEve
 function rich(seed = 1): GameState {
   const s = newGame({ seed });
   s.gold = 1e7; s.phase = 'plan';
-  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e4;
+  for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e4; // D-1103 points 619, 622: hides for the Halls T2 step
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1e5;
   run(s, { t: 'research', building: 'Farm' }); run(s, { t: 'build', building: 'Farm' });

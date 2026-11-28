@@ -5,7 +5,7 @@ import { hardGame, openBeds } from './unlock-helpers';
 import { choices, dealtStar, injuryStarText, newGame, step } from '../src/engine';
 import { newInjury } from '../src/engine/roster';
 import { estimateFight } from '../src/engine/fight';
-import { applyBaseCommand, costText, seedGold } from '../src/engine/base';
+import { applyBaseCommand, costText, seedShort, shortOf } from '../src/engine/base';
 import type { Cost } from '../src/engine/base/tree';
 import { fallbackName } from '../src/engine/text';
 import { line } from '../src/engine/text/ai';
@@ -30,22 +30,25 @@ describe('E-0039 playtest r2 fixes', () => {
     }
   });
 
-  it('a cost line with the state shows the seed gold when short and the materials held when short', () => {
+  it('a cost line with the state shows the seed short and the materials held when short', () => {
     const s = newGame({ seed: 1 });
     const c: Cost = { prestige: 1, gold: 15, wp: 4, materials: ['wood'], seed: { good: 'water', units: 3 }, tier: 1 };
     s.stock.water = 0;
     s.stock.wood = 1;
     const short = costText(c, s);
-    expect(seedGold(s, c)).toBeGreaterThan(0);
-    expect(short).toContain(`+${seedGold(s, c)} g`);
+    // D-1103 point 617 ("upgrades dont autobuy"): a short seed is short in goods, never its gold at the Market price
+    expect(seedShort(s, c)).toBe(3);
+    expect(short).toContain('water 3 (the seed; short: 3 water)');
+    expect(short).not.toContain(' g at the Market');
+    expect(shortOf(s, c)).toContain('3 water (the seed)');
     expect(short).toContain('have 1');
     s.stock.water = 3;
     s.stock.wood = 10;
     const ok = costText(c, s);
-    expect(ok).toContain('water 3 (seed, in stock)'); // D-0491: game words, the good first ("seed 3 water" read as weird)
+    expect(ok).toContain('water 3 (the seed, in stock)'); // D-0491: game words, the good first ("seed 3 water" read as weird)
     expect(ok).toContain('wood 4'); // one material in its units, not "4 WP of wood"
     expect(ok).not.toContain('have');
-    expect(costText(c)).toContain('any short at the Market price'); // without the state: the old line
+    expect(costText(c)).toContain('water 3 (the seed)'); // without the state
     expect(costText({ ...c, materials: ['iron', 'clay'] })).toContain('iron 0.6 · clay 2'); // D-1136: several, each required: each its share in its units
   });
 
@@ -139,7 +142,7 @@ describe('E-0039 playtest r4 fixes', () => {
 
   it('relic placement ids name the relic and the slot, so a chain of placements stays on target', () => {
     let s = planBase(4);
-    s.gold = 1e6; for (const g of ['wood', 'planks', 'stone', 'clay', 'bricks', 'furniture']) s.stock[g] = 1e4;
+    s.gold = 1e6; for (const g of ['wood', 'planks', 'stone', 'clay', 'bricks', 'furniture', 'hides']) s.stock[g] = 1e4; // hides: the Halls T2 step (D-1103 points 619, 622)
     for (const cmd of [{ t: 'build', building: 'Library' }, { t: 'buy', building: 'Dormitory', node: 't2' }, { t: 'buy', building: 'Dormitory', node: 'relic' }] as const) {
       s.base.prestige.held = 1000;
       const ev: GameEvent[] = []; applyBaseCommand(s, cmd, ev);
@@ -281,7 +284,7 @@ describe('E-0042 playtest round 6 fixes', () => {
   it('the research screen shows the Relic slots cost and what it is short of (its choice is listed only once affordable)', async () => {
     const { renderScreen } = await import('../src/cli/screen');
     let s = planBase(4);
-    s.gold = 1e4; s.stock.wood = 100; s.stock.clay = 100;
+    s.gold = 1e4; s.stock.wood = 100; s.stock.clay = 100; s.stock.hides = 10; // hides: the Halls T2 step (D-1103 points 619, 622)
     run(s, [{ t: 'build', building: 'Library' }, { t: 'buy', building: 'Dormitory', node: 't2' }]);
     s.gold = 5; s.stock.planks = 100; s.stock.furniture = 100; // D-1136: the Relic slots research pays the Halls line's T2 planks and furniture
     s = step(s, { t: 'open', screen: 'research' }).state;
@@ -340,8 +343,9 @@ describe('E-0042 playtest round 6 fixes', () => {
     expect(end().label).toMatch(/vegetables [\d.]+ of [\d.]+ \(after recipes take [\d.]+\)/);
     // no cascade: with Meat served and meat short, vegetables still draw only their own X (D-0927: each item its own; meat out moves nothing)
     s.base.flows = {};
-    s.stock.planks = 100; s.stock.furniture = 100; // D-1136: the Mess Hall's T2 step pays planks and furniture (the Halls line)
+    s.stock.planks = 100; s.stock.furniture = 100; s.stock.hides = 1; // D-1103 points 619, 622: the Mess Hall's T2 step pays wood + hides (the Halls line); planks and furniture for the toggle
     run(s, [{ t: 'buy', building: 'Mess Hall', node: 't2' }, { t: 'buy', building: 'Mess Hall', node: 'toggle:Meat' }]); // D-1136: meat, a Food T2 good (was fruit)
+    s.stock.hides = 0; // the step's hides only: no Quarters served here
     const need = s.roster.mercs.length * itemDrawShare('Food', 'vegetables', 1);
     s.stock.vegetables = need * 1.05; s.stock.meat = 0.001; // enough for vegetables' own draw, not for meat's
     const short = (): string[] => (end().preview as { short: { good: string }[] }).short.map(x => x.good);

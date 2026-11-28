@@ -13,7 +13,7 @@ import { BUILDINGS, GOODS, JOBS, type JobDef, NEEDS, NEED_GLYPH, RESEARCH, RESEA
 import { BUILDING_NAMES_DATA, RELIC_NAME, type BuildingNames } from '../data/names';
 import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
-import { activeNodes, activeSlots, jobWho, materialWp, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
+import { activeNodes, activeSlots, jobWho, materialUnits, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
 import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
@@ -266,7 +266,7 @@ function shortWhy(s: GameState, c: Cost): string[] {
     if (it.kind === 'prestige') out.push(`Need ${gap} more ◆ free`);
     else if (it.kind === 'gold') out.push(`Need ${gap} more gold`);
     else if (it.kind === 'goods') out.push(`Need ${gap} more ${it.tip[0] ?? 'goods'}`); // D-1136: one chip a material, each required
-    else out.push(`Need more ${c.seed?.good ?? 'goods'}`);
+    else out.push(`Need ${gap} more ${c.seed?.good ?? 'goods'} (the seed)`); // D-1103 point 617: the purchase never buys it
   }
   if (!out.length && shortOf(s, c).length) out.push(`Short of ${shortOf(s, c).join(', ')}`);
   return out;
@@ -761,11 +761,14 @@ const PREVIEWS = new WeakMap<GameState, Map<string, BuyPreview>>();
 function lend(s: GameState, c: Cost | null): GameState {
   if (!c) return s;
   let t = s;
-  const sg = c.seed ? Math.max(0, c.seed.units - (s.stock[c.seed.good] ?? 0)) : 0;
-  const goldGap = c.gold - s.gold + (sg > EPS ? Math.ceil(sg * stallGold(c.seed!.good)) : 0);
+  const goldGap = c.gold - s.gold;
   if (goldGap > 0) t = { ...t, gold: s.gold + goldGap };
-  const wpGap = c.wp - materialWp(s, c.materials);
-  if (wpGap > EPS && c.materials.length) { const g = c.materials[0]!; t = { ...t, stock: { ...t.stock, [g]: (t.stock[g] ?? 0) + wpGap / goodValue(g) + EPS } }; }
+  // D-1136: each material its own units; D-1103 point 617: the seed is a good like them (lent, never bought)
+  const need = [...(c.wp > EPS ? materialUnits(c.materials, c.wp) : []), ...(c.seed ? [c.seed] : [])];
+  for (const { good: g, units } of need) {
+    const gap = units - (t.stock[g] ?? 0);
+    if (gap > EPS) t = { ...t, stock: { ...t.stock, [g]: (t.stock[g] ?? 0) + gap + EPS } };
+  }
   return t;
 }
 
