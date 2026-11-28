@@ -36,7 +36,7 @@ const lineOf = (n: { line: string; recipeLine?: string }): string => (n.recipeLi
 function nodeLine(n: RNode): string {
   const cost = n.state !== 'owned' && n.chips.length ? ` · ${chipsText(n.chips)}${n.then?.length ? `; then build ${chipsText(n.then)}` : ''}` : '';
   const note = n.note ? ` · ! ${n.note}${n.sources.length ? ` (${n.sources.join(', ')})` : ''}` : '';
-  const tail = n.choice ? ` [${n.choice}]` : n.state === 'locked' && n.gate ? ` · ${n.gate}` : n.state === 'short' ? ` · ${n.why.join('; ')}` : n.state === 'off' ? ' · switched off' : '';
+  const tail = n.choice ? ` [${n.choice}]` : n.state === 'locked' && n.gate ? ` · ${n.gate}` : n.state === 'short' ? ` · ${n.why.join('; ')}${n.topUp ? ` · or ${n.topUp.label} [${n.topUp.choice}]` : ''}` : n.state === 'off' ? ' · switched off' : ''; // D-1157
   return `${mark(n)} ${n.icon} ${n.name}: ${lineOf(n)}${cost}${note}${tail}`;
 }
 
@@ -85,6 +85,7 @@ function lookLines(s: GameState, n: RNode, t: RTree | null): string[] {
   const costs = (items: readonly CostItem[]): string => items.map(it => `${chipsText([{ ...it, short: false }])} (${it.kind === 'prestige' ? 'free' : 'have'} ${r1(it.have)})`).join(' · ');
   if (n.chips.length && n.state !== 'owned') out.push(`Costs: ${costs(n.chips)}${n.then?.length ? `; then build ${costs(n.then)}` : ''}`);
   out.push(n.choice ? `Buy: do ${n.choice}` : n.state === 'owned' ? 'Owned.' : n.why.join('\n'));
+  if (n.topUp) out.push(`Or: ${n.topUp.label}: do ${n.topUp.choice}`); // D-1157
   return out;
 }
 

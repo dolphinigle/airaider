@@ -164,7 +164,8 @@ function arsenalLines(s: GameState): string[] {
 export function placeBuyLines(s: GameState, name: string, cs: Choice[] = choices(s)): string[] {
   return placeBuys(s, name).map(n => {
     const c = cs.find(x => x.cmd.t === 'buy' && x.cmd.building === name && x.cmd.node === n.key);
-    return `  Buy ${placeBuyName(name, n.key)}: ${n.cost ? costText(n.cost, s) : ''}${c ? ` [${c.id}]` : ` · not now: ${n.why.join('; ') || 'not listed'}`} · ${n.line}`;
+    const tu = c ? undefined : cs.find(x => x.cmd.t === 'buyAndUpgrade' && x.cmd.building === name && x.cmd.node === n.key); // D-1157
+    return `  Buy ${placeBuyName(name, n.key)}: ${n.cost ? costText(n.cost, s) : ''}${c ? ` [${c.id}]` : ` · not now: ${n.why.join('; ') || 'not listed'}`}${tu ? ` · or ${tu.label} [${tu.id}]` : ''} · ${n.line}`;
   });
 }
 

@@ -27,6 +27,7 @@ import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
 import { AUTO_NEXT, autoNodeReady, autoOn, boostMods, lastGood, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
 import { T5_NODE, hasBlueprint, raceSearched, t5Blueprint } from '../factions/keys';
 import { FACTION_OF_RACE } from '../data/factions';
+import { buyTopUp, stallTopUp, topUpGoodsText, type StallTopUp } from './stall';
 
 // ------------------------------------------------------------ reads the screens share
 
@@ -71,10 +72,11 @@ export const needTier = (n: NodeDef, copies: number): number => (n.kind === 'tie
 export const nodeLabel = (b: BuildingState, n: NodeDef, copies: number): string =>
   n.kind === 'slot' ? `${n.label} ${b.jobs[n.job!]!.slots + 1}` : n.kind === 'room' ? `${n.label} ${b.rooms.length + 1}` : n.kind === 'yield' ? `Yield: ${n.label}` : n.max === 1 ? n.label : `${n.label} #${copies + 1}`;
 
-/** One node's state on a building's tree: copies owned, the next copy's cost, and why it can't be bought now (or null). */
-export function nodeState(s: GameState, b: BuildingState, n: NodeDef, act = activeNodes(s, b)): { copies: number; cost: Cost; blocked: string | null } {
+/** One node's state on a building's tree: copies owned, the next copy's cost, and why it can't be bought now (or null). `gate`: the
+ *  reason before its cost (null: only the cost stands in the way, or nothing), which D-1157's buy-and-upgrade reads. */
+export function nodeState(s: GameState, b: BuildingState, n: NodeDef, act = activeNodes(s, b)): { copies: number; cost: Cost; blocked: string | null; gate: string | null } {
   const copies = b.nodes[n.id] ?? 0, cost = nodeCost(b.name, n, copies);
-  let blocked: string | null = null;
+  let blocked: string | null = null, gate: string | null = null;
   if (n.max != null && copies >= n.max) blocked = 'maxed';
   else if (n.parent !== 'b' && !act[n.parent]) blocked = `needs ${treeOf(b.name).find(x => x.id === n.parent)?.label ?? n.parent}`;
   else if (n.kind === 'slot' && JOBS[b.name]?.[n.job!]?.kind === 'patient' && !act[BEDS_NODE]) blocked = 'needs Patient beds'; // D-0799: a second bed after the first
@@ -82,8 +84,40 @@ export function nodeState(s: GameState, b: BuildingState, n: NodeDef, act = acti
   else if (needTier(n, copies) > activeTier(act)) blocked = `opens at T${needTier(n, copies)}`;
   else if (n.id === T5_NODE && !hasBlueprint(s, t5Blueprint(b.name))) blocked = `needs the ${b.name} T5 blueprint (a faction's gift at favour 1000)`; // D-1122 (D-1103 points 368, 409)
   else if (!libraryOpen(s)) blocked = firstPrestigeText; // D-0307, D-1136: Prestige opens with any Prestige building
-  else { const sh = shortOf(s, cost); if (sh.length) blocked = `short of ${sh.join(', ')}`; }
-  return { copies, cost, blocked };
+  else { const sh = shortOf(s, cost); if (sh.length) blocked = `short of ${sh.join(', ')}`; return { copies, cost, blocked, gate }; }
+  gate = blocked;
+  return { copies, cost, blocked, gate };
+}
+
+/**
+ * D-1157 (D-1103 point 643): a build (no `node`) or a tree node's next copy that is short only of goods the stall sells now: its
+ * cost, the stall top-up (stallTopUp: the missing units at the stall's price, its gold and Prestige covered with that price on top)
+ * and what it is for, in words. Null when it is not short, or short of anything else (the plain button says what).
+ */
+export function topUpFor(s: GameState, building: string, node?: string): { cost: Cost; topUp: StallTopUp; what: string; label: string } | null {
+  if (node == null) {
+    const res = s.base.prestige.entries.find(e => e.kind === 'research' && e.building === building), cost = buildCost(building);
+    if (!buildable(s).includes(building) || res?.disabled || !shortOf(s, cost).length) return null;
+    const t = stallTopUp(s, cost);
+    return t ? { cost, topUp: t, what: `building the ${building}`, label: `build ${building}` } : null;
+  }
+  const b = s.base.buildings[building], n = treeOf(building).find(x => x.id === node);
+  if (!b || !n) return null;
+  const st = nodeState(s, b, n);
+  if (st.gate || !st.blocked) return null;
+  const t = stallTopUp(s, st.cost);
+  return t ? { cost: st.cost, topUp: t, what: `${building}: ${nodeLabel(b, n, st.copies)}`, label: `upgrade ${building}: ${buyLabel(b, n, st.copies)}` } : null;
+}
+/** D-1157: the buy-and-upgrade choice beside a short buy (`id`: the plain choice's id + "buy"), or [] when topUpFor finds none. */
+function topUpChoice(s: GameState, id: string, building: string, node?: string): Choice[] {
+  const v = topUpFor(s, building, node);
+  if (!v) return [];
+  const t = v.topUp, goods = t.goods.map(x => ({ good: x.good, units: x.units, gold: x.gold }));
+  return [{
+    id: `${id}buy`, label: `Buy ${topUpGoodsText(t)} (${t.gold} g) and ${v.label} (${costText(v.cost)})`, group: node == null ? 'build' : 'upgrade',
+    cmd: node == null ? { t: 'buyAndUpgrade', building } : { t: 'buyAndUpgrade', building, node },
+    preview: { ...v.cost, stallGold: t.gold, goods, freeAfter: prestigeFree(s) - v.cost.prestige },
+  }];
 }
 
 /** D-0453, D-0549, D-1018: one good's gold level at one production building (the code's "boost": +pct Effectiveness for that good's tiles a level, gold only), as both UIs and the auto-player read it. */
@@ -286,7 +320,8 @@ export function baseChoices(s: GameState): Choice[] {
 function buildChoices(s: GameState): Choice[] {
   return buildable(s).flatMap(name => {
     const cost = buildCost(name), res = s.base.prestige.entries.find(e => e.kind === 'research' && e.building === name);
-    if (shortOf(s, cost).length || res?.disabled) return [];
+    if (res?.disabled) return [];
+    if (shortOf(s, cost).length) return topUpChoice(s, buildId(name), name); // D-1157: short only of stall goods
     // ids stable across builds: the building's place in the ledger (E-0039 playtest r3)
     return [{ id: buildId(name), label: `Build ${name} (${costText(cost)}${madeHint(name)})`, group: 'build', cmd: { t: 'build', building: name }, preview: { ...cost } }];
   });
@@ -327,6 +362,7 @@ function treeBuyChoices(s: GameState): Choice[] {
     treeOf(name).forEach((n, i) => {
       const st = nodeState(s, b, n, act);
       if (!st.blocked) out.push({ id: buyId(name, i), label: `Buy ${name}: ${buyLabel(b, n, st.copies)} (${costText(st.cost, s)})`, group: 'upgrade', cmd: { t: 'buy', building: name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } });
+      else if (!st.gate) out.push(...topUpChoice(s, buyId(name, i), name, n.id)); // D-1157
     });
   }
   return out;
@@ -427,6 +463,7 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
   treeOf(b.name).forEach((n, i) => {
     const st = nodeState(s, b, n, act);
     if (!st.blocked) out.push({ id: `up${i + 1}`, label: `Buy ${buyLabel(b, n, st.copies)} (${costText(st.cost, s)})`, group: 'upgrade', cmd: { t: 'buy', building: b.name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } });
+    else if (!st.gate) out.push(...topUpChoice(s, `up${i + 1}`, b.name, n.id)); // D-1157
   });
   // toggles (D-0300): owned, active; a need or dread good is a toggle too. D-1023: an output toggle's step, - and + (tgd<n>, tgu<n>),
   // between its own tier and the building's supplies cap
@@ -752,6 +789,12 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       ev.push({ t: 'upgraded', building: b.name, node: n.id, text: `${b.name}: bought ${lbl} (${costText(st.cost)}).` });
       applyEff(s);
       return;
+    }
+    case 'buyAndUpgrade': { // D-1157 (D-1103 point 643): the missing goods at the stall, then the purchase, in one step
+      const v = topUpFor(s, cmd.building, cmd.node);
+      if (!v) return err(ev, `${cmd.building}: nothing to buy at the stall for it (short of more than the stall's goods, or not short).`);
+      buyTopUp(s, v.topUp, v.what, ev);
+      return applyBaseCommand(s, cmd.node == null ? { t: 'build', building: cmd.building } : { t: 'buy', building: cmd.building, node: cmd.node }, ev);
     }
     case 'boost': { // D-0549, D-1018: a production good's gold level: gold only (no Prestige entry: never dims, no Disable), no cap
       const b = s.base.buildings[cmd.building], v = boostView(s).find(x => x.building === cmd.building && x.good === cmd.good);

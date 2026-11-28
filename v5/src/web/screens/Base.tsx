@@ -14,7 +14,7 @@ import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, baseBiomeLine, needName, nodeRecip
 import { buildingImg, byId, findChoice, unitById } from '../look';
 import { Badge, Chip, Drawer, IconBtn, NodeCard, PortraitCard, Slot, num, tip, useNarrow, type BadgeSpec, type NodeState } from '../kit';
 import { LibraryGuide, RecipeNote } from './common';
-import { Rest } from './parts';
+import { Rest, TopUpBtn } from './parts';
 import type { DropAt } from './jobdrag';
 import { useTrayDrag } from '../tray/drag';
 import type { ScreenProps } from './props';
@@ -167,8 +167,10 @@ function BuildPalette({ s, cs, open, onClose, onPick }: Pick<ScreenProps, 's' | 
         {names.map(n => {
           const c = findChoice(cs, 'build', x => x.building === n), items = costView(s, buildCost(n)), short = items.some(i => i.short);
           const state: NodeState = c ? 'ready' : short ? 'short' : 'locked';
-          return <NodeCard key={n} art={buildingImg(n, 1)} title={n} effect={effectChip(n)} cost={items} state={state} c={c} testid={`build-${n}`}
+          const tu = c ? undefined : findChoice(cs, 'buyAndUpgrade', x => x.building === n && x.node == null); // D-1157: short only of stall goods
+          const card = <NodeCard key={n} art={buildingImg(n, 1)} title={n} effect={effectChip(n)} cost={items} state={state} c={c} testid={`build-${n}`}
             send={x => { onPick(x); onClose(); }} why={short ? 'Short of the cost' : 'Its research is switched off (Prestige in use)'} />;
+          return tu ? <div key={n} className="bpal-topup">{card}<TopUpBtn c={tu} send={x => { onPick(x); onClose(); }} verb="build" /></div> : card;
         })}
       </div>
     </Drawer>
@@ -325,7 +327,7 @@ export function BaseGrid({ s, cs, send, act, toast }: ScreenProps) {
             })}
             <PlotCell s={s} cs={cs} send={send} onBuild={() => { setAt(null); setBuilding(true); }} />
           </div>
-          <Rest cs={cs} send={send} handled={['build', 'endWeek']} skip={[...shown]} />
+          <Rest cs={cs} send={send} handled={['build', 'buyAndUpgrade', 'endWeek']} skip={[...shown]} />
         </div>
       </div>
       {(plots.placing || plots.moving) && <div className="bplace" data-testid="placing" role="status">

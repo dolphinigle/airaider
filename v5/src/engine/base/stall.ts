@@ -12,8 +12,8 @@ import { GOODS } from '../data';
 import { marketMult } from '../calendar';
 import { marketClosed } from '../events/read';
 import { tally } from '../util';
-import { activeNodes } from './rules';
-import { MARKET, STALL_FAMILIES, STALL_NODE, familyGoods, goodFamily, stallFree, stallGold, stallLabel } from './tree';
+import { activeNodes, materialUnits, prestigeCovers, prestigeFree } from './rules';
+import { MARKET, STALL_FAMILIES, STALL_NODE, familyGoods, goodFamily, goodValue, stallFree, stallGold, stallLabel, type Cost } from './tree';
 
 /** One family's goods of one tier on the stall: open or not, and the upgrade that opens it (null: it comes with the Market). */
 export interface StallFamilyView { family: string; icon: string; tier: number; goods: string[]; open: boolean; node: string | null; label: string | null }
@@ -67,4 +67,43 @@ export function buyGoods(s: GameState, good: string, qty: number, ev: GameEvent[
   tally(s, 'buy');
   ev.push({ t: 'market', text: `Bought ${qty} ${good} for ${price} gold (gold ${s.gold}).` });
   return true;
+}
+
+/** D-1157: one good a stall top-up buys: the units the purchase lacks and their price. */
+export interface TopUpGood { good: string; units: number; gold: number }
+/** D-1157: what a stall top-up buys (every missing good) and its gold in all. */
+export interface StallTopUp { goods: TopUpGood[]; gold: number }
+/**
+ * D-1157 (D-1103 point 643: "ONCE the market is build, add a qol where i you missing rss AND the rss is sold in market, for the
+ * resarch button add a button of "purchase and ugprade""): the goods a cost lacks, bought at the stall, or null when it does not
+ * apply: the stall is not selling, the cost lacks nothing in goods, it is short of Prestige, a missing good is off the stall's open
+ * shelves, or the gold does not cover the cost's gold and the stall's price on top. Each good's units are exactly what shortOf finds
+ * missing (a material's even share of the WP, D-1136; the seed's units, D-1103 point 617), at the stall's price now (stallUnit),
+ * rounded up to whole gold so no shortfall comes free. The player's choice, never an auto-buy (point 617).
+ */
+export function stallTopUp(s: GameState, c: Cost): StallTopUp | null {
+  if (!stallSelling(s) || s.gold < 0 || !prestigeCovers(c.prestige, prestigeFree(s))) return null;
+  const lack = new Map<string, number>();
+  const want = (good: string, units: number): void => { const m = units - (s.stock[good] ?? 0); if (m * goodValue(good) > 1e-9) lack.set(good, Math.max(lack.get(good) ?? 0, m)); };
+  for (const { good, units } of materialUnits(c.materials, c.wp)) want(good, units);
+  if (c.seed) want(c.seed.good, c.seed.units);
+  if (!lack.size) return null;
+  const goods: TopUpGood[] = [];
+  for (const [good, units] of lack) {
+    if (!onStall(s, good)) return null;
+    goods.push({ good, units, gold: Math.ceil(units * stallUnit(s, good) - 1e-9) });
+  }
+  const gold = goods.reduce((a, x) => a + x.gold, 0);
+  return c.gold + gold <= s.gold ? { goods, gold } : null;
+}
+/** D-1157: a top-up's goods in words: "1.4 stone", "1.4 stone and 0.6 wood" (a sliver under 0.1 to two places). */
+export const topUpGoodsText = (t: StallTopUp): string => {
+  const u = (x: number): number => (x < 0.1 ? Math.ceil(x * 100) / 100 : Math.round(x * 10) / 10);
+  const xs = t.goods.map(x => `${u(x.units)} ${x.good}`);
+  return xs.length > 1 ? `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}` : xs[0] ?? '';
+};
+/** D-1157: buy a top-up's goods at the stall (the caller checked it with stallTopUp), its one market event naming what it is for. */
+export function buyTopUp(s: GameState, t: StallTopUp, forWhat: string, ev: GameEvent[]): void {
+  for (const x of t.goods) { s.gold -= x.gold; s.stock[x.good] = (s.stock[x.good] ?? 0) + x.units; tally(s, 'buy'); }
+  ev.push({ t: 'market', text: `Bought ${topUpGoodsText(t)} at the stall (${t.gold} g) for ${forWhat}.` });
 }
