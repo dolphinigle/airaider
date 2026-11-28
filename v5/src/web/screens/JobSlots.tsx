@@ -84,7 +84,7 @@ function Worker({ s, b, k, id, away, dark, cs, send, compact, hold }: { s: GameS
   );
 }
 
-/** A row in the assign Popover: the face, the skill badge, the preview's work, away and busy-elsewhere badges; D-1142: the work no tile would take, in the open. */
+/** A row in the assign Popover: the face, the skill badge, the preview's work, away and busy-elsewhere badges; D-1143: the work no tile would take, in the open. */
 function Pick({ s, c, j, send, done }: { s: GameState; c: Choice; j: (typeof JOBS)[string][number]; send: Send; done: () => void }) {
   const cmd = c.cmd as { unit: string }, m = unitById(s, cmd.unit) as Merc | undefined, pv = c.preview as { level?: number; wp?: number; from?: number; to?: number; unused?: number; unusedWhy?: string } | undefined;
   const away = awayIds(s).includes(cmd.unit), now = m ? jobOf(s, m.id) : null;

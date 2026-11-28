@@ -16,7 +16,7 @@ import './endweek.css';
 const signed = (n: number): string => `${n > 0.05 ? '+' : ''}${num(n)}`;
 const pctOf = (x: number): string => `${Math.round(x * 100)}%`;
 
-// D-1142: SHORT only when the week's needs run out of the good (after the week's work); LOW when it is out or lasts few weeks
+// D-1143: SHORT only when the week's needs run out of the good (after the week's work); LOW when it is out or lasts few weeks
 const goodTag = (g: EndWeekGood): string | null => (g.short ? 'short' : g.low ? (g.stock <= 1e-9 ? 'out' : `lasts ${g.weeks} wk`) : null);
 function GoodRow({ g }: { g: EndWeekGood }) {
   const tag = goodTag(g);

@@ -39,7 +39,7 @@ describe('End week summary (D-0628)', () => {
       expect(Number(a.short) > Number(b.short) || (a.short === b.short && Math.abs(a.net) >= Math.abs(b.net))).toBe(true);
     }
   });
-  it('D-1142: SHORT only when the week runs out of the good after its work; a good the work covers is never SHORT', () => {
+  it('D-1143: SHORT only when the week runs out of the good after its work; a good the work covers is never SHORT', () => {
     const s = fixture(), yard = s.base.buildings['Work Yard']!;
     yard.tiles = yard.tiles.map(() => 'wood');
     s.stock.wood = 0.6; // under the week's Hygiene at the start: the plan's stock check names it, the week's work covers it

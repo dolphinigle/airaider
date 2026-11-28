@@ -394,7 +394,7 @@ function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNo
       return buildingWp(s, b.name, { ctx, act, staff: { present: [...staff.present, m], powers: [...staff.powers, power], raw: staff.raw + power } });
     };
     const after = (w: Wp | null): number => (w ? round1(w.wp) : now);
-    // D-1142 (E-0409: the Work Yard's 2 starting tiles took 1.1 of a Lv 4 laborer's 2.6): the worker's work no tile takes, said on the assign itself
+    // D-1143 (E-0409: the Work Yard's 2 starting tiles took 1.1 of a Lv 4 laborer's 2.6): the worker's work no tile takes, said on the assign itself
     const unused = (w: Wp | null): number => (w?.tiles ? round1(Math.max(0, w.tiles.unused - (w0.tiles?.unused ?? 0))) : 0);
     const why = (w: Wp): string => {
       const skips = [...new Set(w.tiles!.tiles.filter(r => r.state === 'skip').map(r => r.why))];

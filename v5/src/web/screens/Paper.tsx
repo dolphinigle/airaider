@@ -75,7 +75,7 @@ export function Conditions({ s, cs, send }: ScreenProps) {
 }
 
 const SEASON_ICON = ['🌱', '☀️', '🍂', '❄️'];
-/** D-1142: each cell says where it sits in time in words (past weeks no longer read as coming ones; never colour alone). */
+/** D-1143: each cell says where it sits in time in words (past weeks no longer read as coming ones; never colour alone). */
 const CAL_WHEN: Record<string, string> = { before: 'before the game', past: 'past', now: 'this week', coming: '' };
 /** The calendar (point 469): the year's 12 weeks in four season bands; past weeks with their headline, coming ones with what is announced. */
 export function CalendarScreen({ s, cs, send }: ScreenProps) {

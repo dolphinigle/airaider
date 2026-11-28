@@ -45,7 +45,7 @@ export interface WeekPreview {
   decayGold?: number;      // D-0790: the inflation the week takes off the gold (in gold.after)
   fed: FedShares;          // D-0426, D-0449: each merc's projected share of its Food and of its Drink basket this week (1 fed; below P.food.fedShare short)
   unmet: Record<string, string[]>; // D-0546: each basic need this week leaves unmet, and the mercs (names) it leaves unmet
-  shortages?: string[];    // D-1142: the goods the week's baskets run out of, each unit getting part of its share (the week's work counted first)
+  shortages?: string[];    // D-1143: the goods the week's baskets run out of, each unit getting part of its share (the week's work counted first)
 }
 
 /** D-0546: each basic need left unmet in a state's last consumption (Merc.unmet), with the mercs' names. */
@@ -86,7 +86,7 @@ export function projectHome(s: GameState): HomeProjection {
   const wages = payWages(projected, ev);
   const decay = decayWeek(projected); // D-0790: as the week resolves (step 7e); quest pay unknown, so the gold's is on the gold before the quest
   const treatShort = ev.flatMap(e => (e.t === 'injury' && e.short != null ? [e.text] : []));
-  const shortages = ev.flatMap(e => (e.t === 'shortage' ? [e.good] : [])); // D-1142: the goods this week's needs actually run out of (after the week's work)
+  const shortages = ev.flatMap(e => (e.t === 'shortage' ? [e.good] : [])); // D-1143: the goods this week's needs actually run out of (after the week's work)
   return { projected, away, fed, wages, treatment, treatShort, ranEff, decay, shortages };
 }
 
@@ -594,7 +594,7 @@ export function topBar(s: GameState): { week: number; gold: number; prestige: { 
     goal: nextRung(s), // D-0367: the visible Prestige goal, from week one; D-0426 item 4: what it pays, and the next big prize (`next`) when it is a small rung
     morale: ms.length ? mean(ms.map(m => m.morale)) : 0, terror: cs.length ? mean(cs.map(m => m.morale)) : null,
     levelCap: ms.length ? Math.min(...ms.map(m => supported(m))) : 0,
-    // D-1142: who holds that lowest cap (all of them: every merc's), so a new hire's Lv 1 does not read as the company's cap
+    // D-1143: who holds that lowest cap (all of them: every merc's), so a new hire's Lv 1 does not read as the company's cap
     levelCapOf: (() => { const low = Math.min(...ms.map(m => supported(m))), xs = ms.filter(m => supported(m) === low); return xs.length === ms.length ? [] : xs.map(m => m.name); })(),
     calendar: calendarView(s), // D-0426: season, week of the year and the winter forecast
   };

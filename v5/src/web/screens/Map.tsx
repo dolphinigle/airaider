@@ -35,7 +35,7 @@ const LAND_RECTS = FACTION_LAND.flatMap((f, c) => (f ? [{ c, f }] : []));
 /** The name a territory shows on hover. */
 const nameOf = (s: GameState, id: string): string => (id === 'base' ? "The company's base" : homeAt(id)?.name ?? locationAt(id)?.name ?? id);
 
-/** D-1142 (D-1137's browser check: about 7 px at 1024 wide): the screen pixels a map cell spans, so a label never drops under
+/** D-1143 (D-1137's browser check: about 7 px at 1024 wide): the screen pixels a map cell spans, so a label never drops under
  *  LABEL_MIN_PX however narrow the frame (at wide frames the cell-sized label is bigger and stays); `placed`: the labels drawn so far
  *  this render, in cell units, so a grown label that would sit on an earlier one moves down below it. */
 type Box = { l: number; r: number; t: number; b: number };

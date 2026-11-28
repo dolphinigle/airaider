@@ -21,7 +21,7 @@ export const PLAN_LANES: { kind: PlanKind; icon: string; name: string }[] = [
 export interface EndWeekGroup { label: string | null; building?: string; rows: PlanRow[] }
 export interface EndWeekLane { kind: PlanKind; icon: string; name: string; rows: PlanRow[]; groups: EndWeekGroup[] }
 /** A good this week changes: stockView's line (`low` here: falling and emptied within P.food.lowWeeks at this week's change), `short` when
- *  the week's baskets run out of it after the week's work (previewWeek's shortages: each unit gets part of its share). D-1142: the start
+ *  the week's baskets run out of it after the week's work (previewWeek's shortages: each unit gets part of its share). D-1143: the start
  *  of week stock check ("unless this week's work makes it") no longer tags it, so a good whose work covers the needs reads by its net. */
 export interface EndWeekGood extends GoodLine { short: boolean }
 export interface EndWeekSummary {

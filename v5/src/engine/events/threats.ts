@@ -45,7 +45,7 @@ export function threatStakes(s: GameState, q: Quest): string {
   const [lo, hi] = takeRange(q);
   return `if left by ${by} or lost: the ${t.kind === 'debt' ? 'debt collectors' : 'raiders'} take ${lo}-${hi} gold (2-3x its pay) and everyone is "${k.label}" (−${Math.abs(k.points)} Morale points, fading over ${k.weeks} weeks)${t.kind === 'debt' ? '; the debt stays either way' : ''}`;
 }
-/** D-1142: a threat card's deadline counted as the paper's COMING UP counts it (its due week from now), so the board and the paper
+/** D-1143: a threat card's deadline counted as the paper's COMING UP counts it (its due week from now), so the board and the paper
  *  read one number: "due this week", "due next week", "due in 3 weeks". */
 export function dueText(s: GameState, q: Quest): string {
   const n = (q.stands ?? s.week) - s.week;

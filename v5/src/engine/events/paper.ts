@@ -175,7 +175,7 @@ export function calendarLines(s: GameState): string[] {
     ...v.cells.map(c => {
       const tag = c.when === 'now' ? '> ' : '  ', wk = c.week >= 1 ? `week ${String(c.week).padStart(2)}` : '(before the game)';
       const bits = [c.headline ? `headline: ${c.headline}` : '', ...c.coming.map(x => `coming: ${x}`), ...c.spans].filter(Boolean);
-      return `${tag}${c.date.padEnd(14)} ${wk.padEnd(17)} ${c.when === 'past' ? `past · ${bits.join(' · ') || 'quiet'}` : bits.join(' · ')}`.trimEnd(); // D-1142: a past week says so
+      return `${tag}${c.date.padEnd(14)} ${wk.padEnd(17)} ${c.when === 'past' ? `past · ${bits.join(' · ') || 'quiet'}` : bits.join(' · ')}`.trimEnd(); // D-1143: a past week says so
     }),
   ];
 }

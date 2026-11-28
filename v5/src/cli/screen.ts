@@ -19,7 +19,7 @@ export { mercLine } from './screens/common';
 
 /**
  * D-0320 top bar: Week, Gold, Prestige held (in use, free; while planning, → the projection after this week), the next rung, Morale
- * and how many can level (levelSummary, the GUI's "▲N can level"), Terror only with thralls, the lowest level cap and who holds it (D-1142); D-0426: the season, week of
+ * and how many can level (levelSummary, the GUI's "▲N can level"), Terror only with thralls, the lowest level cap and who holds it (D-1143); D-0426: the season, week of
  * the year and the winter forecast.
  */
 export function header(s: GameState): string {
@@ -148,7 +148,7 @@ export function renderScreen(s: GameState, cs: Choice[], view?: string[]): strin
   // D-0406: the week's event banner, on the screens where the week is planned; D-1126: all the week's headlines (the popup), then the paper's door
   const heads = s.phase === 'plan' && ['board', 'base'].includes(s.screen.name) ? bannerLines(s) : [];
   const banner = heads.length ? ['HEADLINES', ...heads, "(the week's paper: show paper · the conditions in force: show conditions · the year: show calendar)"] : [];
-  // D-1142: the choices are this screen's (ids repeat across screens), so the list says where `do` runs
+  // D-1143: the choices are this screen's (ids repeat across screens), so the list says where `do` runs
   const where = `${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''}`;
   return [header(s), ...guide, ...banner, ...body, '', ...(list.length ? [`Choices on ${where} (do <id or number> runs here):`, ...list] : [`(no choices on ${where})`])].join('\n');
 }

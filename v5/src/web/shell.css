@@ -186,7 +186,7 @@ button.rp-good { font: inherit; cursor: pointer; }
   .respanel.strip .rp-head { flex: none; min-height: 36px; margin: 0; }
   .respanel.strip [data-testid="goods-btn"] { flex: none; }
   .start-box { padding: var(--s4); }
-  /* D-1142 (D-1137: the phone width scrolled sideways): the bar wraps to a second row instead (the date and threat may break; the
+  /* D-1143 (D-1137: the phone width scrolled sideways): the bar wraps to a second row instead (the date and threat may break; the
      End week group takes its own row, right-aligned), so nothing sits past the screen's edge */
   .gamebar { flex-wrap: wrap; row-gap: var(--s1); }
   .tb-date { white-space: normal; max-width: 150px; line-height: 1.15; }

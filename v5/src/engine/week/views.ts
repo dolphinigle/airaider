@@ -371,7 +371,7 @@ export interface TileView {
   picks: TilePick[];         // D-0871: every recipe tile it may paint now (the goods' picks in order): the picker
   raw: number; used: number; unused: number; idle: number;
   price: number;             // the next tile's gold
-  next: string | null;       // the paint a bought tile starts as, named (tileLabel); on Auto, AUTO_NEXT (D-1142: the planner repaints it this week)
+  next: string | null;       // the paint a bought tile starts as, named (tileLabel); on Auto, AUTO_NEXT (D-1143: the planner repaints it this week)
   away: string[];            // its workers away this week (the GUI's ghost on idle tiles)
   skill: string | null;      // D-0552: its Job's skill ("Cooking"), the one its gates read
   best: number;              // ... the best present worker's level in it (0: nobody)

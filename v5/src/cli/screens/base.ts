@@ -42,7 +42,7 @@ function workerText(s: GameState, b: BuildingState, k: number, id: string, gone:
   if (!m || !def.skill) return `${m?.name ?? id}${off}`;
   const lv = r1(trainedLevel(m, def.skill)), eff = r1(effLevel(m, def.skill));
   const wp = def.kind === 'worker' && !off ? ` · ${r1(jobOutput(s, id, b.name, k))} WP a week` : ''; // an away worker adds nothing this week
-  // D-1142: the level reads "Lv", the work "WP a week", so the two figures for one worker never read as one thing
+  // D-1143: the level reads "Lv", the work "WP a week", so the two figures for one worker never read as one thing
   return `${m.name} ${skillGlyph(def.skill)} ${def.skill} Lv ${lv}${eff !== lv ? ` (works at Lv ${eff} with ${levelWhy(m, def.skill)})` : ''}${wp}${off}`;
 }
 

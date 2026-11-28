@@ -149,7 +149,7 @@ export function levelWhy(m: Merc, skill: SkillName): string {
 }
 
 /** D-0325, for the screens: "Lv 5" or "Lv 5 (works at Lv 5.5 with CON 12)", the trained level and, when the attribute moves it, the level
- *  it works at. D-1142: "Lv" on both, so the level never reads as the work (WP) it makes beside it. */
+ *  it works at. D-1143: "Lv" on both, so the level never reads as the work (WP) it makes beside it. */
 export function effLevelText(m: Merc, skill: SkillName): string {
   const lv = round1(trainedLevel(m, skill)), eff = round1(effLevel(m, skill));
   return eff !== lv ? `Lv ${lv} (works at Lv ${eff} with ${levelWhy(m, skill)})` : `Lv ${lv}`;
