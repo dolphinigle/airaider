@@ -1,5 +1,5 @@
 ---
-id: D-1142
+id: D-1143
 title: "On-screen fixes from E-0409 and D-1137: SHORT only when the week runs out, the level and the work labelled apart, the lowest level cap named, the screen `do` runs on, the squad's numbers, a bought tile on Auto, map labels, the phone width, past calendar weeks, one deadline count, unique relations ids, unused work on the assign"
 status: accepted
 date: 2026-11-28
