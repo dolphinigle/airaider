@@ -34,7 +34,7 @@ UI and presentation only: no rule, number, param or prompt changes.
 
 **Claude's choices** (presentation): the map's window on the right under the other cards rather than a strip under the posters (a 768 px window leaves a strip too short to frame the places, while the right column's box fits the map's spread); posters as rows on a desktop; the hook and the locks' long lines kept to the week's first view; the 72% dim; 52 px sprites; the board's height rule `100dvh - --res-top - 36px` (the page's padding).
 
-**Not built:** a 1280x720 fit (the picked view runs about 25 px over and the posters view about 130 px; the page scrolls a little there); four or five posters on a 768 px window (they scroll); `KeyEventPopup`, which D-1126 had already stopped rendering, is left in `common.tsx` untouched.
+**Not built:** a 1280x720 fit (measured before the hook was dropped from the posters: the picked view about 25 px over, the posters view about 130 px; the page scrolls a little there); four or five posters on a 768 px window (they scroll); `KeyEventPopup`, which D-1126 had already stopped rendering, is left in `common.tsx` untouched.
 
 ## Consequences
 
