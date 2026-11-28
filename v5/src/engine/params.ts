@@ -124,13 +124,18 @@ export const P = {
   // ------------------------------------------------------------ weekly events (D-0406, design/events.md; D-1126, docs/design/events.artifact.html and its
   // Event list tab, D-1103 points 467-497; every number a placeholder for the final paper balance pass unless it names its point)
   events: {
-    firstGoodWeek: 3,        // D-0406: nothing in weeks 1 and 2; a scripted good event in week 3
-    firstBadWeek: 5,         // D-0406: a scripted bad event in week 5 (week 4 is quiet)
-    rollsFrom: 6,            // D-0406: from here two independent rolls a week, bad then good
-    perRollChance: { bad: 0.3, good: 0.45 }, // D-0406: a roll deals an event with this chance (the balancer's density knob)
-    noneWeight: 2,           // D-0406: the roll's "none" entry against the type weights below (more none: fewer events)
-    spacing: { badGapWeeks: 2, maxQuietWeeks: 3 }, // D-0406: at least 2 weeks between bad events; no 3 empty weeks in a row (a good one is forced);
-    // D-1131 (D-1103 point 502): D-0406's calm after a hard week is removed, the bad roll runs every week its spacing allows
+    // D-1153 (D-1103 point 635, the designer: "yes one random event a week AT MOST. sometimes can be no events too (liek 20% of the time or
+    // something?) -- also events should only start from like week 10."): ONE random roll a week, from week firstWeek (10); a week deals no
+    // random event with noEventShare (0.2); otherwise one event, its side picked by `sides` among the sides with an event to deal (the bad
+    // side out within its spacing). The sides' weights are D-0406's two rolls' chances (bad 0.3, good 0.45) and D-1127's mood roll's (0.2),
+    // kept in their ratio. The events the player's own doing causes (milestones, the calendar, threats, factions, relationships, moments)
+    // are not this roll's and come on top. Replaces D-0406's scripted weeks 3 and 5, the two rolls, their "none" weight, the forced good
+    // after three quiet weeks and D-1127's third (mood) roll.
+    firstWeek: 10, // the designer's target (D-1103 point 635, D-1153): "events should only start from like week 10"
+    noEventShare: 0.2, // the designer's target (D-1103 point 635, D-1153): "sometimes can be no events too (liek 20% of the time or something?)"
+    sides: { bad: 0.3, good: 0.45, mood: 0.2 }, // D-0406's bad and good roll chances and D-1127's mood chance, now one pick's weights
+    spacing: { badGapWeeks: 2 }, // D-0406: at least 2 weeks between bad events (company mood's never counted, D-1127);
+    // D-1131 (D-1103 point 502): D-0406's calm after a hard week is removed, the bad side is open every week its spacing allows
     cooldownWeeks: 8,        // D-0406: an event dealt within this many weeks has its weight cut ...
     cooldownCut: 0.1,        //   ... to this factor
     targetRepeatWeeks: 4,    // D-0406: no event on the same target (a building, a need, the quest, the Market ...) within this many weeks
@@ -148,12 +153,12 @@ export const P = {
     // catastrophe 8 x (3/8)^3.5 = 0.258, the rarer tickets 3.5 x 3/8 (3★) and 3.5 x (3/8)² (4★); was the good +100% one step under (0.42)
     // and the catastrophe one step past the -100% (0.42), D-1126's placeholders
     weights: {
-      // D-1129 (balance.md R112; point 487, the escape "1 every 24 weeks, can be less" from the director's pool): the bad roll deals an event
-      // on an eligible week at q = 0.3 W / (W + 2) and its 2-week spacing makes the next week ineligible, so the escape comes at
-      // 0.3 w / (1.3 (W0 + w) + 2) a week (W0 the other bad types, Market Closed out of its halt weeks): 1 in 24 at w = 6.26. Its own 4-week
-      // target rule makes it rarer ("can be less"). Was 4.85 (D-1127: the spacing left out, 1 in 30 with it). moodBad and moodGood:
-      // the mood roll's one type each (its own roll, no "none": their weight is never weighed against another)
-      bad: { outputMild: 8, needDrain: 6, marketBad: 4, outputStrong: 3, regionBad: 3, bloodMoon: 1.5, dreadFog: 1, outputHuge: 1.125, outputDisaster: 0.258, escape: 6.26, moodBad: 1 },
+      // D-1153 (balance.md R112; point 487, the escape "1 every 24 weeks, can be less" from the director's pool): on the one roll a week the
+      // bad side deals on an open week at pb = 0.8 x 0.3 / 0.95 and its 2-week spacing shuts the next week, so bad events come at pb / (1 + pb)
+      // and the escape at that x w / (W0 + w) (W0 the other bad types, Market Closed out of its halt weeks): 1 in 24 at w = 7 (D-1129's
+      // 6.26 was the two rolls' with their none weight; D-1127's 4.85 left the spacing out). Its own 4-week target rule makes it rarer ("can
+      // be less"). moodBad and moodGood: the mood side's one type each (its own side, so their weight is never weighed against another)
+      bad: { outputMild: 8, needDrain: 6, marketBad: 4, outputStrong: 3, regionBad: 3, bloodMoon: 1.5, dreadFog: 1, outputHuge: 1.125, outputDisaster: 0.258, escape: 7, moodBad: 1 },
       good: { outputMild: 8, needFree: 6, outputStrong: 3, regionBoon: 3, freeGoods: 3, freeTicket: 3.5, refugees: 2, freeTicketRare: 1.313, freeTicketTop: 0.492, outputHuge: 1.125, moodGood: 1 },
     } as Record<'bad' | 'good', Record<string, number>>, // D-0406's weights; D-1129: the new shapes and the escape derived (above)
     // D-0406: heavier events come later (default: from the first deal). D-1129 (R110): a gate 10 weeks a star from the two gates with a star
@@ -188,24 +193,25 @@ export const P = {
     ticketTier: { rare: 2, top: 3 },  // D-1126: Claude's placeholder, no formula
     embassyFavour: 10,       // D-1103 point 478: The Embassy Opens gives +10 favour with the faction of the race most of the mercs are
     reviewLines: 5,          // D-1126 (point 469): "Year N in review", the year's rarest memories on the new year's front page, this many (display only, Claude's)
-    // D-1127 (point 494): company mood, minor headlines "about one every 4-6 weeks, good and bad evenly": the director's third roll a week
-    // (after the bad and good rolls, so their draws and rates stay as they were), this chance (one in 5, the middle of 4-6), then good
-    // or bad at even odds, then an event by fit
-    mood: { chance: 0.2, goodShare: 0.5 },
+    // D-1127 (point 494): company mood, minor headlines "about one every 4-6 weeks, good and bad evenly"; D-1153: its 1 in 5 is the one
+    // roll's mood side (sides.mood), good or bad at even odds, then an event by fit
+    mood: { goodShare: 0.5 },
   },
 
   // ------------------------------------------------------------ D-1127: threats (D-1103 points 481-487; the Events page "Threats")
   threats: {
-    // point 487 ("raids start once the company holds a set Prestige (about week 10)"): the Prestige rungs paid at about week 10 of the
-    // paper's T1 walkthrough (balance.md: Prestige held 38 at week 7 and 54 at week 12.6, so the third rung's 43 is held about week 9,
-    // the fourth's 52 about week 12; P.prestige.ladder.rungs)
-    raidFromRungs: 3,
+    // D-1153 (D-1103 point 637, the designer: "raids should only happen from T2 OR if you have negative favor. early raids too
+    // devasataing", then "raids should only start at certain prestige" / "that roughly correspond to level 6 mercs"): the bandits' clock
+    // runs only while the Prestige held reaches this, or while any faction's favour is below 0 (was point 487's third Prestige rung, about
+    // week 10). The Core Balancing Table holds 73 at Lv 6
+    raidFromHeld: 73, // balance-numbers.md "events": R114, the Prestige held on the table at Lv 6, the T1 peak (D-1103 point 637, D-1153); was point 487's third rung
     raidEvery: [10, 14],     // point 515 (was point 487's 6-8): then a raid every 10-14 weeks (rolled), on the bandits' own clock
     raidWeeks: 4,            // point 486: a raid's card is due in about 4 weeks (it stands this many weeks, its first one counted)
     // point 501 (D-1131): a raid (and a debtor's) sits at the world level, at the board's top open difficulty (the nightmare aside); point
     // 486's level above the world is dropped
-    raidTake: [2, 3],        // point 486: left or lost, the raiders take 2-3x the raid's pay in gold (rolled), never units or buildings;
-                             // point 515: all of it, into debt when the gold held is short (D-1127's "never into debt" dropped)
+    // left or lost, the raiders take this many times the raid's pay in gold, never units or buildings (was point 486's 2-3x, rolled); point
+    // 515: all of it, into debt when the gold held is short (D-1127's "never into debt" dropped)
+    raidTake: 2, // the designer's target (D-1103 point 638, D-1153): "losing a raid should be 2x its pay"
     // point 487 ("on average maybe one raid every 18 weeks"): a faction at or below -10 rolls this chance a week, none while its own card
     // stands; left to its deadline the card blocks raidWeeks - 1 weeks, so the mean gap is 1 / p + 3 = 18 at p = 1 / 15 (D-1129, balance.md
     // R113; was 1 / 18, a debtor every 21 weeks)

@@ -44,7 +44,7 @@ export interface EventsState {
   drawn?: number;          // D-1126: the last week the director has drawn
   conds?: Condition[];     // D-1126: the conditions other systems spawned (spawnCondition)
   log?: PostedEvent[];     // D-1126: the events posted (the paper's; trimmed to P.events.keepWeeks)
-  raidNext?: number;       // D-1127: the bandits' raid clock, the week of the next raid (set once raids open, P.threats.raidFromRungs)
+  raidNext?: number;       // D-1127: the bandits' raid clock, the week of the next raid (set once raids first run: the Prestige held at P.threats.raidFromHeld or a faction below 0 favour, D-1153)
   solo?: Record<string, number>; // D-1127: each merc's last solo moment's week (P.moments.soloGapWeeks)
 }
 

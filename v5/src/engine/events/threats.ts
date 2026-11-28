@@ -3,7 +3,7 @@
 //
 // Threats (points 481-487): an extra card on the board, one per live threat (quest/board makeThreatQuest), answering it is the week's one
 // send, one try, a deadline (its card's `stands`), a consequence printed on the card that lands when it is left by the deadline or lost.
-// Three sources: the bandits' raid clock (from P.threats.raidFromRungs, every 10-14 weeks), a faction in debt (1 in 18 a week), the escape
+// Three sources: the bandits' raid clock (D-1153: while the Prestige held reaches P.threats.raidFromHeld, or a faction's favour is below 0; every 10-14 weeks), a faction in debt (1 in 18 a week), the escape
 // attempt (the director's bad pool, while captives or thralls are held). `threatStart` deals the cards at the week's start, after the
 // board, on its own dice stream (the seed and the week), so no other system's rolls move; `eventsWeek` lands what is due as the week
 // resolves (before Morale is set, so the moodlets count this week): the threats' consequences, the mood events' moodlets, a solo moment
@@ -11,14 +11,13 @@
 
 import { P } from '../params';
 import type { GameEvent, GameState, Interaction, Merc, Quest, QuestThreat } from '../types';
-import { chance, float, int, pick, seedRng } from '../rng';
+import { chance, int, pick, seedRng } from '../rng';
 import { hash } from '../util';
 import { FACTION } from '../data/factions';
 import { raceWord } from '../data';
-import { factionsInDebt, favour, originOf } from '../factions';
+import { FACTIONS, factionsInDebt, favour, originOf } from '../factions';
 import { runningRelations, shapeName } from '../factions/relations';
 import { makeThreatQuest, questLocation, questValue } from '../quest/board';
-import { rungsPaid } from '../base/ladder';
 import { escapeUnit } from '../roster';
 import { dropMoodlet, giveMoodlet } from '../relations/moodlets';
 import { familyOf, genderOf, kinName, kinTie, raceOf } from '../relations/kin';
@@ -35,15 +34,14 @@ const first = (name: string): string => name.split(' ')[0]!;
 
 // ------------------------------------------------------------ the threat card's words (both UIs)
 
-/** Point 486: what the raiders would take, 2-3x the raid's pay (its value: gold and drops), as [low, high]. */
-export const takeRange = (q: Quest): [number, number] => [Math.round(P.threats.raidTake[0]! * questValue(q)), Math.round(P.threats.raidTake[1]! * questValue(q))];
+/** What the raiders would take: D-1153 (D-1103 point 638), 2x the raid's pay (its value: gold and drops); was point 486's 2-3x. */
+export const raidTake = (q: Quest): number => Math.round(P.threats.raidTake * questValue(q));
 
 /** The consequence printed on a threat card (point 486): what lands if it is left by its deadline or lost. */
 export function threatStakes(s: GameState, q: Quest): string {
   const t = q.threat!, by = `${dateShort(s, t.due)} (week ${t.due})`, k = P.moodlets.kinds.raided!;
   if (t.kind === 'escape') return `if left by ${by} or lost: ${t.name ?? t.unit} is gone for good`;
-  const [lo, hi] = takeRange(q);
-  return `if left by ${by} or lost: the ${t.kind === 'debt' ? 'debt collectors' : 'raiders'} take ${lo}-${hi} gold (2-3x its pay) and everyone is "${k.label}" (−${Math.abs(k.points)} Morale points, fading over ${k.weeks} weeks)${t.kind === 'debt' ? '; the debt stays either way' : ''}`;
+  return `if left by ${by} or lost: the ${t.kind === 'debt' ? 'debt collectors' : 'raiders'} take ${raidTake(q)} gold (${P.threats.raidTake}x its pay) and everyone is "${k.label}" (−${Math.abs(k.points)} Morale points, fading over ${k.weeks} weeks)${t.kind === 'debt' ? '; the debt stays either way' : ''}`;
 }
 /** D-1143: a threat card's deadline counted as the paper's COMING UP counts it (its due week from now), so the board and the paper
  *  read one number: "due this week", "due next week", "due in 3 weeks". */
@@ -69,7 +67,8 @@ function threatText(s: GameState, q: Quest): { title: string; hook: string } {
 
 /**
  * D-1127: the week's threats, at its start after the board is made (week/index.ts dealWeek), on their own dice stream: the bandits'
- * raid clock (point 487: from a set Prestige, P.threats.raidFromRungs, then every 10-14 weeks, point 515; due in 4), each faction in debt (1 in 18 a
+ * raid clock (D-1153, D-1103 point 637: running while the Prestige held reaches P.threats.raidFromHeld, the table's held at Lv 6, or while
+ * any faction's favour is below 0; its first raid the week it first runs, then every 10-14 weeks, point 515; due in 4), each faction in debt (1 in 18 a
  * week, none while its own card is up; its weird mod half the time), and the escape attempt the director dealt this week (a captive or
  * thrall picked, its card due in 3). Each card is an extra card on the board, announced by its headline (the card is the warning).
  */
@@ -77,8 +76,10 @@ export function threatStart(s: GameState, ev: GameEvent[]): void {
   const T = P.threats, w = s.week, st = s.events, main = s.rng;
   s.rng = seedRng(hash(`${s.seed}:threats:${w}`));
   const due = (n: number): number => w + n - 1, specs: QuestThreat[] = [];
-  if (st.raidNext == null && rungsPaid(s) >= T.raidFromRungs) st.raidNext = w;
-  if (st.raidNext != null && w >= st.raidNext) { specs.push({ kind: 'raid', due: due(T.raidWeeks) }); st.raidNext = w + int(s.rng, T.raidEvery[0]!, T.raidEvery[1]!); }
+  // the held read is rungsReached's (base/ladder.ts: the company's capacity with everyone home)
+  const prestige = Math.max(s.base.prestige.held, s.base.prestige.homeHeld ?? 0), raids = prestige >= T.raidFromHeld || FACTIONS.some(f => favour(s, f.id) < 0);
+  if (raids && st.raidNext == null) st.raidNext = w;
+  if (raids && st.raidNext != null && w >= st.raidNext) { specs.push({ kind: 'raid', due: due(T.raidWeeks) }); st.raidNext = w + int(s.rng, T.raidEvery[0]!, T.raidEvery[1]!); }
   for (const f of factionsInDebt(s)) {
     if (!s.quest.board.some(q => q.threat?.kind === 'debt' && q.threat.faction === f.id) && chance(s.rng, T.debtChance)) specs.push({ kind: 'debt', due: due(T.raidWeeks), faction: f.id });
   }
@@ -135,12 +136,11 @@ function threatEnd(s: GameState, away: string[], ev: GameEvent[]): string[] {
   return out;
 }
 
-/** The consequence (point 486): a raid takes 2-3x its pay in gold (all of it, into debt when the gold held is short: point 515) and everyone gets Raided; an escape's unit is gone. */
+/** The consequence (point 486): a raid takes 2x its pay in gold (D-1153, point 638) (all of it, into debt when the gold held is short: point 515) and everyone gets Raided; an escape's unit is gone. */
 function land(s: GameState, q: Quest, lost: boolean, ev: GameEvent[]): string {
   const t = q.threat!;
   if (t.kind === 'escape') return escapeUnit(s, t.unit ?? '', ev) ? `${t.name} got away: the escape was ${lost ? 'not stopped (the quest was lost)' : 'never answered'}. They are gone for good.` : '';
-  const T = P.threats, r = seedRng(hash(`${s.seed}:raided:${q.id}`)), mult = T.raidTake[0]! + (T.raidTake[1]! - T.raidTake[0]!) * float(r);
-  const taken = Math.round(mult * questValue(q)), had = s.gold, k = P.moodlets.kinds.raided!;
+  const taken = raidTake(q), had = s.gold, k = P.moodlets.kinds.raided!;
   s.gold -= taken;
   for (const m of s.roster.mercs) giveMoodlet(m, 'raided', s.week + 1); // felt from next week, when its headline is read (in full once, as D-1123's leaving moodlets)
   const who = t.kind === 'debt' ? `The debt collectors of ${FACTION[t.faction!]?.name ?? t.faction}` : 'The raiders';

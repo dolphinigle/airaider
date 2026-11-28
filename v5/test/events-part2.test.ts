@@ -8,7 +8,7 @@ import { P, newGame, step } from '../src/engine';
 import type { GameEvent, GameState, Merc, PostedEvent } from '../src/engine/types';
 import { makeBuilding } from '../src/engine/base';
 import { EMBASSY, FACTIONS, favourKey, standingWeek } from '../src/engine/factions';
-import { ESCAPE, EVENT_BY_ID, drawEvents, eventsWeek, fit, paperLines, paperView, takeRange, threatLine, threatStart } from '../src/engine/events';
+import { ESCAPE, EVENT_BY_ID, drawEvents, eventsWeek, fit, paperLines, paperView, raidTake, threatLine, threatStart } from '../src/engine/events';
 import { makeBoard } from '../src/engine/quest';
 import { worldLevel, worldSquad } from '../src/engine/quest/board';
 import { moodletRows } from '../src/engine/relations';
@@ -21,21 +21,22 @@ import { clone } from '../src/engine/util';
 const posts = (s: GameState, re: RegExp): PostedEvent[] => (s.events.log ?? []).filter(e => re.test(e.id));
 const kinds = (m: Merc): string[] => (m.moodlets ?? []).map(x => x.kind);
 
-/** A company with raids open (the third rung paid) at week `w`, its board made. */
+/** A company with raids open (D-1153, D-1103 point 637: the Prestige held at the table's Lv 6, P.threats.raidFromHeld) at week `w`, its board made. */
 function raidReady(seed: number, w: number): GameState {
   const s = newGame({ seed });
   s.week = w;
-  s.base.prestige.rungs = P.threats.raidFromRungs;
+  s.base.prestige.held = P.threats.raidFromHeld;
   s.quest.board = makeBoard(s, null);
   return s;
 }
 
 describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
-  it('raids open at the third rung: a card the week the clock is met, then every 10-14 weeks (point 515); the card stands 4 weeks, one try', () => {
+  it('raids open at the Prestige held of the table\'s Lv 6 (D-1153, point 637; was the third rung): a card the week the clock is met, then every 10-14 weeks (point 515); the card stands 4 weeks, one try', () => {
     const s = raidReady(3, 12), ev: GameEvent[] = [];
     const before = newGame({ seed: 3 });
     before.week = 12; before.quest.board = makeBoard(before, null);
-    threatStart(before, []); // below the third rung: no clock, no card
+    before.base.prestige.held = P.threats.raidFromHeld - 1;
+    threatStart(before, []); // below the held of Lv 6 and no debt: no clock, no card
     expect([before.events.raidNext, before.quest.board.some(q => q.threat)]).toEqual([undefined, false]);
     threatStart(s, ev);
     const q = s.quest.board.find(x => x.threat)!;
@@ -60,16 +61,15 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     expect(t.quest.board.some(x => x.id === r.id)).toBe(false);
   });
 
-  it('left by its deadline: Raided takes 2-3x the pay in gold (into debt if short, point 515) and gives every merc "Raided" (−10, fading over 8 weeks)', () => {
+  it('left by its deadline: Raided takes 2x the pay in gold (D-1153, point 638; was 2-3x) (into debt if short, point 515) and gives every merc "Raided" (−10, fading over 8 weeks)', () => {
     const s = raidReady(3, 12); threatStart(s, []);
     const q = s.quest.board.find(x => x.threat)!;
-    expect(takeRange(q)).toEqual(RAID_RANGE);
+    expect(raidTake(q)).toBe(RAIDED_TAKE);
     s.gold = 1000;
     s.week = 14; eventsWeek(s, [], []);
     expect([s.gold, posts(s, /^threat\.raided$/).length]).toEqual([1000, 0]); // not yet its deadline
     s.week = 15; eventsWeek(s, [], []);
     expect(s.gold).toBe(1000 - RAIDED_TAKE);
-    expect(RAIDED_TAKE).toBeGreaterThanOrEqual(RAID_RANGE[0]); expect(RAIDED_TAKE).toBeLessThanOrEqual(RAID_RANGE[1]);
     const raided = posts(s, /^threat\.raided$/);
     expect(raided.map(e => [e.class, e.star, e.title, e.good, e.paper])).toEqual([['headline', 3, 'Raided', false, 16]]);
     expect(raided[0]!.line).toBe(RAIDED_LINE);
@@ -78,9 +78,9 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     const m = s.roster.mercs[0]!;
     expect([15, 16, 20, 23, 24].map(w => moodletRows(m, w).find(r => r.kind === 'raided')?.points ?? 0)).toEqual([0, -10, -5, -1.25, 0]);
     // point 515: a poor company pays it all, into debt
-    const p = raidReady(3, 12); threatStart(p, []); p.gold = 40; p.week = 15; eventsWeek(p, [], []);
-    expect(p.gold).toBe(40 - RAIDED_TAKE);
-    expect(posts(p, /^threat\.raided$/)[0]!.line).toBe(`The raiders came unopposed and took ${RAIDED_TAKE} gold (the company held 40: it is ${RAIDED_TAKE - 40} gold in debt). Everyone is Raided (−10 Morale points, fading over 8 weeks).`);
+    const p = raidReady(3, 12); threatStart(p, []); p.gold = 20; p.week = 15; eventsWeek(p, [], []); // D-1153: 20 held (was 40), under the 2x take
+    expect(p.gold).toBe(20 - RAIDED_TAKE);
+    expect(posts(p, /^threat\.raided$/)[0]!.line).toBe(`The raiders came unopposed and took ${RAIDED_TAKE} gold (the company held 20: it is ${RAIDED_TAKE - 20} gold in debt). Everyone is Raided (−10 Morale points, fading over 8 weeks).`);
   });
   it('sent on: lost, it lands at once; won, it pays as usual and nothing lands', () => {
     const lost = raidReady(3, 12); threatStart(lost, []);
@@ -91,6 +91,33 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     const w = won.quest.board.find(x => x.threat)!;
     won.gold = 500; won.quest.run = { quest: w, squad: sq, result: 'win' } as never;
     expect([eventsWeek(won, sq, []).filter(l => /raiders/.test(l)), won.gold, posts(won, /^threat\.raided$/).length]).toEqual([[], 500, 0]);
+  });
+});
+
+describe('D-1153 (D-1103 point 637): raids only from the Prestige of Lv 6, or in debt', () => {
+  const clocked = (s: GameState): boolean => { threatStart(s, []); return s.quest.board.some(q => q.threat?.kind === 'raid'); };
+  const early = (seed: number): GameState => { const s = newGame({ seed }); s.week = 12; s.quest.board = makeBoard(s, null); return s; };
+  it('a T1 company under the held of Lv 6 with no faction below 0 favour is never raided (20 seeds, weeks 2-40)', () => {
+    for (let seed = 1; seed <= 20; seed++) {
+      const s = early(seed);
+      for (let w = 2; w <= 40; w++) { s.week = w; s.base.prestige.held = P.threats.raidFromHeld - 1; s.quest.board = makeBoard(s, null); expect(clocked(s), `seed ${seed} week ${w}`).toBe(false); }
+      expect(s.events.raidNext).toBeUndefined();
+    }
+  });
+  it('a faction below 0 favour opens the clock in T1 (a raid that week); paid back, the clock stops dealing until the held or a debt comes again', () => {
+    const s = early(3);
+    s.stock[favourKey('horde')] = -1;
+    expect(clocked(s)).toBe(true);
+    const next = s.events.raidNext!;
+    s.stock[favourKey('horde')] = 0;
+    s.week = next; s.quest.board = makeBoard(s, null);
+    expect(clocked(s)).toBe(false);
+    s.base.prestige.held = P.threats.raidFromHeld;
+    expect(clocked(s)).toBe(true);
+  });
+  it('the threshold is the paper\'s: the Prestige the Core Balancing Table holds at Lv 6 (balance.md R114)', () => {
+    expect(P.threats.raidFromHeld).toBe(73);
+    expect(P.threats.raidTake).toBe(2);
   });
 });
 
@@ -119,9 +146,10 @@ describe('D-1127 threats: the debt collectors (points 481, 486-488)', () => {
     const s = newGame({ seed: 2 });
     s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20);
     s.stock[favourKey('horde')] = -9.5; // a little debt is tolerated (point 488): no roll above −10
-    let n = 0;
-    for (let w = 10; w < 100; w++) { s.week = w; s.quest.board = makeBoard(s, null); threatStart(s, []); n += s.quest.board.filter(q => q.threat).length; }
+    let n = 0, raids = 0;
+    for (let w = 10; w < 100; w++) { s.week = w; s.quest.board = makeBoard(s, null); threatStart(s, []); n += s.quest.board.filter(q => q.threat?.kind === 'debt').length; raids += s.quest.board.filter(q => q.threat?.kind === 'raid').length; }
     expect(n).toBe(0);
+    expect(raids).toBeGreaterThan(0); // D-1153 (D-1103 point 637): favour below 0 opens the bandits' clock (was: no threat at all)
   });
 });
 
@@ -282,20 +310,19 @@ describe('D-1127 text-playable: the threat card on the board and the paper', () 
 
 // ------------------------------------------------------------ the golden values (fixed seeds)
 const RAID_NEXT = 23; // week 12 + int(10, 14) on the threats' stream (point 515)
-const RAID_LINE = 'THREAT RAID: due in 3 weeks, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 36-54 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)';
-const RAID_RANGE: [number, number] = [36, 54];
-const RAIDED_TAKE = 42; // its pay 18 x 2.33
-const RAIDED_LINE = 'The raiders came unopposed and took 42 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';
+const RAID_LINE = 'THREAT RAID: due in 3 weeks, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 36 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)';
+const RAIDED_TAKE = 36; // its pay 18 x 2 (D-1153, D-1103 point 638; was 42, 18 x 2.33 rolled in 2-3x)
+const RAIDED_LINE = 'The raiders came unopposed and took 36 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';
 const DEBT_COUNTS = [360, 26, 13]; // 26 cards in 360 weeks (1 in 15 of the weeks with none up: D-1129, R113; was 24 at 1 in 18), 13 with the weird mod
 const SOLO_N = 37;
 const SOLO_FIRST: [number, string, string][] = [[2, 'solo.comrade', 'm3'], [3, 'solo.comrade', 'm1'], [7, 'solo.comrade', 'm2'], [8, 'solo.comrade', 'm3']];
 const MOMENT_LINE = 'Hugh and Ines worked well together at the Farm.';
 const MOMENT_PAPER: string[] = ['MOMENT OF THE WEEK (Hugh Blackwell and Ines Ashford)', '  Hugh showed Ines how to plant beans in straight rows at the Farm.', ''];
-const MOOD_COUNTS = [596, 64, 50]; // 114 in 596 weeks: one every 5.2 (D-1144: the new opening moves the fixed seed's draws; was 64 / 52)
+const MOOD_COUNTS = [596, 51, 50]; // 101 in the 564 weeks from week 10: 0.18 a week, the one roll's mood side (D-1153, D-1103 point 635: one random roll a week from week 10; was 64 / 50 on D-1127's own mood roll from week 6)
 const STANDING_LINE = 'Elven Woods favour reached 20: their quests and requests open; their free lane: a 2½★ unit of their people every 10.5 weeks, or a blueprint.';
 const RAID_PAPER: string[] = [
-  `  [BAD] Raiders Sighted ★★★: Bandits are gathering to raid the fort. Their camp is on the board ("Raiders' camp at the robbers' woods"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 36-54 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks).`,
-  `  Y2 Summer 1 (in 3 weeks): Deadline: Raiders' camp at the robbers' woods: if left or lost: the raiders take 36-54 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)`,
+  `  [BAD] Raiders Sighted ★★★: Bandits are gathering to raid the fort. Their camp is on the board ("Raiders' camp at the robbers' woods"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 36 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks).`,
+  `  Y2 Summer 1 (in 3 weeks): Deadline: Raiders' camp at the robbers' woods: if left or lost: the raiders take 36 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)`,
 ];
 const COMPANY_NOTICES: string[] = [
   "co.skill_star notice 2 p2: Ines Ashford's Nature reached 2★.",
