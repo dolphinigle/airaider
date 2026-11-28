@@ -194,19 +194,75 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-itag.helps { color: var(--ink); background: var(--hair); }      /* D-1001: indirect help against the card */
 .qb-iwhy { color: var(--bad); }
 
-/* ---------------------------------------------------------------- D-1146: the board on the world map */
-/* the map band is the screen's background (the base and this week's pins framed); the cards come up over its lower edge, where the map
-   fades into the page; the leader lines run under the cards, so only their part over the map shows */
-.qb-world { position: relative; isolation: isolate; min-width: 0; scroll-margin-top: 72px; } /* clear of the sticky top bar when Send scrolls it into view */
-.qb-world > .qb-mapband { position: absolute; top: 0; left: 0; right: 0; z-index: 0; border-radius: var(--r-lg); }
-.qb-mapband::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 64px; pointer-events: none;
-  background: linear-gradient(to bottom, transparent, var(--panel)); }
+/* ---------------------------------------------------------------- D-1146, D-1150: the board on the world map */
+/* the quests first, the map behind the whole board: dimmed behind the cards (the cards are solid; the dim keeps the gaps quiet), clear in
+   the window the cards leave open (.qb-hole), where the base and the pins are framed and the squad walks; the leader lines run under the
+   cards, so only their part over the map shows */
+.qb-world { position: relative; isolation: isolate; display: grid; min-width: 0; border-radius: var(--r-lg); overflow: clip; }
+.qb-world > .qb-mapband { position: absolute; inset: 0; z-index: 0; height: auto; border-radius: var(--r-lg); }
+.qb-dim { position: absolute; z-index: 0; pointer-events: none; border-radius: var(--r-lg);
+  box-shadow: 0 0 0 100vmax color-mix(in srgb, var(--panel) 72%, transparent), inset 0 0 0 2px rgba(232, 194, 90, .55); }
 .qb-leaders { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; overflow: visible; }
-.qb-leaders line { stroke: #fffaf0; stroke-width: 1.5; stroke-dasharray: 4 4; opacity: .7; filter: drop-shadow(0 0 1px rgba(20, 16, 10, .9)); }
+.qb-leaders line { stroke: #fffaf0; stroke-width: 1.5; stroke-dasharray: 4 4; opacity: .85; filter: drop-shadow(0 0 1px rgba(20, 16, 10, .9)); }
 .qb-leaders line.lit { stroke: #e8c25a; stroke-width: 3; stroke-dasharray: none; opacity: 1; }
-.qb-cards { position: relative; z-index: 2; display: grid; gap: var(--s3); min-width: 0; padding: 0 var(--s3); pointer-events: none; }
-.qb-cards > * { pointer-events: auto; }
-.qb-cards > .qb-mapspace { pointer-events: none; margin-bottom: calc(-1 * var(--s3)); }
+.qb-cards { position: relative; z-index: 2; display: grid; grid-template-rows: auto minmax(0, 1fr); gap: var(--s3); min-width: 0; padding: var(--s3); pointer-events: none; }
+.qb-cards > *, .qb-main > *, .qb-side > * { pointer-events: auto; }
+.qb-cards .qb-hole, .qb-cards .qb-side { pointer-events: none; }
+.qb-cards .qb-side > .qb-tabs { pointer-events: auto; }
+.qb-hole { min-height: 220px; min-width: 0; border-radius: var(--r-lg); }
+.qb-world.picked .qb-cards { grid-template-columns: minmax(0, 1fr) 250px; grid-template-rows: 1fr; }
+.qb-main { display: grid; gap: var(--s3); align-content: start; min-width: 0; }
+.qb-side { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: var(--s3); min-width: 0; min-height: 0; }
+@media (max-width: 1100px) {
+  .qb-world.picked .qb-cards { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; }
+  .qb-side .qb-hole { min-height: 240px; }
+}
+@media (max-width: 700px) { .qb-cards { padding: var(--s1); } .qb-hole, .qb-side .qb-hole { min-height: 200px; } }
+
+/* D-1150 (the designer: "ui that requires scrolling is bad ui", above all the weekly board): on a desktop window the whole board fits the
+   screen, no page scrolling. The screen takes the window's height under the top bar; the map's window takes what the cards leave; the
+   cards are compact (smaller art and type, the same facts, nothing moved to a hover). A phone stacks and scrolls down, never sideways. */
+@media (min-width: 1101px) and (min-height: 600px) {
+  .qb-screen { display: flex; flex-direction: column; gap: var(--s2); padding: var(--s2) var(--s3); min-height: calc(100dvh - var(--res-top, 64px) - 36px); box-sizing: border-box; }
+  .qb-screen > * { flex: none; }
+  .qb-screen > .qb-world { flex: 1 0 0; }        /* fills what the head leaves; grows (the page then scrolls) only if the cards cannot fit */
+  .qb-screen > .box { padding-block: var(--s1); gap: var(--s1); }
+  /* two columns: the quests (posters, or the picked one and its squad) left; the other cards and the map's window right */
+  .qb-world .qb-cards { grid-template-columns: minmax(0, 1fr) 280px; grid-template-rows: minmax(0, 1fr); padding: var(--s2); gap: var(--s2); }
+  .qb-hole, .qb-side .qb-hole { min-height: 0; }
+  .qb-cards > .qb-posters, .qb-cards > .qb-posters.c2, .qb-cards > .qb-posters.c4, .qb-cards > .qb-posters.c5 { grid-template-columns: minmax(0, 1fr); align-content: start; gap: var(--s2); }
+  .qb-locks { gap: var(--s1); }
+  .qb-locked.small { gap: 0; padding: var(--s1) var(--s2); }
+  .qb-locked.small .qb-lhead { font-size: var(--t-sm); }
+  .qb-locked.tiny { display: flex; align-items: center; gap: var(--s2); padding: 2px var(--s2); white-space: nowrap; }
+  .qb-locked.tiny .qb-lhead { font-size: var(--t-sm); }
+  .qb-locked.tiny .qb-lline { overflow: hidden; text-overflow: ellipsis; font-size: var(--t-xs); }
+  /* a poster as a row: the art left; the words beside it with the skulls in the top corner; the path and the pay along the bottom
+     (every fact kept, smaller type) */
+  .qb-cards .qb-poster, .qb-cards .qb-posters .qb-poster:not(.wide) { grid-template-columns: 100px minmax(0, 1fr) auto; grid-template-rows: none;
+    gap: 0 var(--s3); padding: var(--s2) var(--s2) var(--s1); align-items: start; }
+  .qb-cards .qb-poster.wide { grid-template-columns: 180px minmax(0, 1fr) auto; }
+  .qb-cards .qb-poster.qb-poster > :not(.qb-art) { grid-column: 2 / span 2; }
+  .qb-cards .qb-poster > .qb-art { grid-column: 1; grid-row: 1 / span 4; height: 100%; min-height: 84px; align-self: stretch; }
+  .qb-cards .qb-poster.wide > .qb-art.pb-brief { height: auto; align-self: start; }
+  .qb-cards .qb-poster > .qb-band { position: absolute; top: var(--s1); right: var(--s2); min-height: 0; }
+  .qb-cards .qb-poster .qb-title { padding-right: 130px; min-height: 22px; }
+  .qb-cards .qb-poster > .qb-text { gap: 0; }
+  .qb-cards .qb-poster.qb-poster > .qb-path { grid-column: 2; align-self: end; gap: var(--s1); margin-top: var(--s1); }
+  .qb-cards .qb-poster.qb-poster > .qb-foot { grid-column: 3; align-self: end; margin-top: var(--s1); padding-top: 0; border-top: 0; gap: var(--s1) var(--s2); flex-wrap: nowrap; }
+  .qb-poster .qb-title { font-size: var(--t-md); }
+  .qb-posters .qb-hook { display: none; }        /* the hook (flavour, D-0467) reads on the picked poster; the facts all stay */
+  .qb-poster .qb-where, .qb-poster .qb-slotsline, .qb-poster .qb-hook, .qb-poster .qb-elite { font-size: var(--t-xs); }
+  .qb-poster .qb-gold { font-size: var(--t-lg); }
+  button.qb-poster:hover { transform: none; }
+  .qb-tabs { gap: var(--s1); }
+  .qb-qtab { padding: var(--s1) var(--s2); }
+  /* the squad panel in one block: the slots left; the odds and gold, then Skip and Send, on their right */
+  .qb-squad { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "slots sum" "slots verbs"; align-items: center; padding: var(--s2) var(--s3); gap: var(--s2) var(--s3); }
+  .qb-squad > .qb-slots { grid-area: slots; }
+  .qb-squad > .qb-sum { grid-area: sum; align-self: end; }
+  .qb-squad > .qb-verbs { grid-area: verbs; align-self: start; justify-content: flex-end; }
+}
 /* a card's place: its pin number (the same on the map) and the way from the base, in words */
 .qb-where { display: flex; align-items: baseline; gap: var(--s1); min-width: 0; font: 400 var(--t-sm)/1.3 var(--body); color: var(--ink); }
 .qb-where b { font-weight: 700; }
@@ -215,4 +271,3 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-where.short { grid-area: place; font-size: var(--t-xs); }
 .qb-qtab { grid-template-areas: "pips ring" "title ring" "place ring" "gold ring"; }
 @media (max-width: 1100px) { .qb-qtab { grid-template-areas: "pips ring" "gold ring" "title title" "place place"; } }
-@media (max-width: 700px) { .qb-cards { padding: 0 var(--s1); } }

@@ -1,6 +1,6 @@
 // Screen chrome shared by every screen: the title row (the kit's ScreenHead: ← Back, the title, the right slot; a `crumb` shows
 // nothing, ui-language.md section 3), the Library guide and the week's event banner.
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import type { ScreenProps } from './props';
 import { FORGE, KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, forgeStep, step, workDoes, type EventBanner, type ForgeStep, type RecipeView } from '../../engine/index';
 import { GoodIcon } from '../GoodIcon';
@@ -89,8 +89,6 @@ const calm = (line: string): string => line
   .replace(/\s*(?:The work itself, and any craft, is not changed|All of it ends with the week|Your own toggles return next week|Selling works as always)\./g, '')
   .trim();
 const effectTip = (b: EventBanner): string[] => [b.title, ...b.effects.map(calm)];
-/** The event's tip: its title, the effect lines, the answer lines and the flavour (the engine's words; the card shows chips). */
-const eventTip = (b: EventBanner): string[] => [...effectTip(b), b.flavor];
 /** The banner's Go: the listed open choice of its target screen, else of its building's card (none when this screen lists neither). */
 function goChoice(b: EventBanner, cs: Choice[]): Choice | undefined {
   const open = (f: (cmd: { screen: string; id?: string }) => boolean) => cs.find(c => c.cmd.t === 'open' && f(c.cmd as { screen: string; id?: string }));
@@ -100,7 +98,7 @@ function goChoice(b: EventBanner, cs: Choice[]): Choice | undefined {
 /**
  * D-0547: the week's events announced as one centred card when the week starts (Darkest Dungeon's event card): per event its big
  * icon, the title, the flavour, the effect chips and the answer lines, stacked; one 'Begin the week ▸' (Esc or outside also close).
- * The shell decides when it shows (once per week, on the first plan screen); the banner box stays as the reminder.
+ * The shell decides when it shows (once per week, on the first plan screen); the week's Paper keeps them after (D-1150).
  */
 export function EventIntro({ s, open, onClose }: { s: GameState; open: boolean; onClose: () => void }) {
   const banner = eventBanner(s); // D-1126 (point 468): all the week's headlines share this one popup, the milestones' too
@@ -157,58 +155,12 @@ export function KeyEventPopup({ s, b, cs, send, onDone }: { s: GameState; b: Eve
   );
 }
 
-/** The week the banner was put away in (per save: its seed and week), in localStorage behind try/catch (a blocked store shows it open). */
-const SEEN_KEY = 'airaider.v5.banner';
-const weekKey = (s: GameState): string => `${s.seed}:${s.week}`;
-function seen(s: GameState): boolean { try { return localStorage.getItem(SEEN_KEY) === weekKey(s); } catch { return false; } }
-function markSeen(key: string): void { try { localStorage.setItem(SEEN_KEY, key); } catch { /* the store is blocked: it shows open again */ } }
-
-/**
- * D-0406: the week's events. On the first view of the week a card per event: its big icon, the title, the effect chips (the
- * engine's `chips`), a good or bad border and one Go ▸ to the screen its answer points at (a listed open choice); the effect,
- * answer and flavour lines behind ⓘ. Got it, or leaving the screen, folds it to a pill for the rest of the week (press it to
- * open it again).
- */
-export function EventBannerBox({ s, cs, send }: { s: ScreenProps['s']; cs?: Choice[]; send?: ScreenProps['send'] }) {
-  const banner = eventBanner(s), key = weekKey(s);
-  // the week it is folded for: read once on mount (a stored week folds it), so a new week opens it again by itself
-  const [shutFor, setShutFor] = useState<string | null>(() => (seen(s) ? key : null));
-  const shut = shutFor === key;
-  // leaving the screen puts it away for the week, once each card's Go was here (or this is its screen, or the base, the hub): the
-  // Board lists no way to the base's screens, so leaving it keeps the card open for the base's first view, Go ▸ and all
-  const served = useRef(false);
-  served.current = s.screen.name === 'base' || banner.every(b => b.target.screen === s.screen.name || (cs && goChoice(b, cs)));
-  useEffect(() => () => { if (banner.length && served.current) markSeen(key); }, [key, banner.length]);
-  if (!banner.length) return null;
-  if (shut) return (
-    <div className="evpills" data-testid="event-pills">
-      {banner.map(b => (
-        <button key={b.id} type="button" className={`evpill ${b.tag === 'GOOD' ? 'good' : 'bad'}`} {...tip(eventTip(b))} onClick={() => setShutFor(null)}>
-          <span className="ev-pic" aria-hidden="true">{eventIcon(b)}</span>{b.title}
-        </button>
-      ))}
-    </div>
-  );
-  return (
-    <div className="evbanner" data-testid="event-banner">
-      {banner.map(b => {
-        const go = cs ? goChoice(b, cs) : undefined;
-        return (
-          <div key={b.id} className={`evcard ${b.tag === 'GOOD' ? 'good' : 'bad'}`} data-testid="event-card">
-            <span className="ev-big" aria-hidden="true">{eventIcon(b)}</span>
-            <div className="ev-mid">
-              <h3 className="ev-title">{b.title}<span className="ev-i" tabIndex={0} role="img" {...tip(eventTip(b))}>ⓘ</span></h3>
-              <span className="ev-chips">{b.chips.map((c, i) => <Chip key={i} size="sm" icon={c.icon} text={c.text} tone={c.tone === 'good' ? 'ok' : 'bad'} tip={effectTip(b)} />)}</span>
-            </div>
-            <span className="ev-acts">
-              {go && send && <ChoiceBtn c={go} send={send} kind="small go">Go ▸</ChoiceBtn>}
-              <button type="button" className="btn small" onClick={() => { markSeen(key); setShutFor(key); }}>Got it</button>
-            </span>
-          </div>
-        );
-      })}
-    </div>
-  );
+/** D-1150 (D-1103 point 634): an event's way to its answer's screen from anywhere (the listed choices that walk there); null when none
+ *  reaches it or it is this screen. The week's Paper carries it (the event banner on the board and the base is gone). */
+export function eventPath(s: GameState, b: EventBanner): Choice[] | null {
+  const to = b.target.screen;
+  const path = to ? screenPath(s, to as ScreenName) : null;
+  return path?.length ? path : null;
 }
 
 // ------------------------------------------------------------ D-0798: a first-time unlock's notice (the relic forge)

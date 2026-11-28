@@ -40,8 +40,6 @@ button { font: inherit; color: inherit; }
 .chip.gold { background: var(--brass-soft); border-color: var(--brass); color: var(--brass); }
 .flag { font: 700 .7rem var(--body); letter-spacing: .05em; text-transform: uppercase; color: #fff; background: var(--warn); border-radius: 4px; padding: 1px 6px; justify-self: start; }
 .warnline { color: var(--warn); font-weight: 600; }
-/* D-0406 event banner: a tag and a border per good/bad (text stays on the panel colour) */
-.evbanner { display: grid; gap: 8px; }
 .box.evt { background: var(--panel); border-width: 2px; }
 .box.evt.good { border-color: var(--ok); } .box.evt.bad { border-color: var(--warn); }
 .tile.evt { outline: 3px solid var(--brass); }
