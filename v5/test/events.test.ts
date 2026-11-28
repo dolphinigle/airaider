@@ -101,7 +101,7 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
     while (s.week <= 6 && guard++ < 3000) {
       s = step(s, autoPick(s, choices(s))!.cmd).state;
       // the prepared week (D-0721) carries the start's posts into the real log: the week's headlines and its memories are there
-      if (s.phase === 'plan' && s.events.active.length) { checked++; expect(eventBanner(s).map(b => b.id)).toEqual(expect.arrayContaining(s.events.active.map(a => a.id))); expect(s.chronicle!.filter(e => e.kind === 'event' && e.week === s.week).map(e => e.about?.ref)).toEqual(s.events.active.map(a => a.id)); }
+      if (s.phase === 'plan' && s.events.active.length) { checked++; expect(eventBanner(s).map(b => b.id)).toEqual(expect.arrayContaining(s.events.active.map(a => a.id))); expect(s.chronicle!.filter(e => e.kind === 'event' && e.week === s.week && !String(e.about?.ref).startsWith('threat.')).map(e => e.about?.ref)).toEqual(s.events.active.map(a => a.id)); } // D-1144: the opening's held reaches the raid clock's rung by week 7, so a raid's threat line (its own post) shares the week
     }
     expect(checked).toBeGreaterThan(0);
     const ev = (w: number): string[] => s.history.find(h => h.week === w)!.events!.filter(id => !id.startsWith('key.'));

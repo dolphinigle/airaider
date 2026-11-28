@@ -37,12 +37,12 @@ export function specificShare(P) {
 // a run is a pure function of its inputs; the derivation's outer fixed point calls it once a pass, so its runs are cached by their inputs
 const CACHE = new Map();
 export function simulate(x) {
-  const key = JSON.stringify([x.forLevel, x.rungs, x.priceT1, x.treePer, x.X1, x.stock0, x.gold0, x.bio, x.endWeek, x.lowUntil, x.bonusK, x.wagePerW, x.roomCaps, x.manpowerBase, Array.from({ length: 8 }, (_, i) => [x.row(i + 1).m, x.row(i + 1).side, x.weeksAt(i + 1)])]);
+  const key = JSON.stringify([x.forLevel, x.rungs, x.priceT1, x.treePer, x.X1, x.stock0, x.gold0, x.bio, x.endWeek, x.lowUntil, x.bonusK, x.stepT1, x.stepPrice, x.mixT1, x.atOdds, x.wagePerW, x.roomCaps, x.manpowerBase, Array.from({ length: 8 }, (_, i) => [x.row(i + 1).m, x.row(i + 1).side, x.weeksAt(i + 1)])]);
   if (!CACHE.has(key)) { if (CACHE.size > 5000) CACHE.clear(); CACHE.set(key, simulate1(x)); }
   return structuredClone(CACHE.get(key));
 }
 function simulate1(x) {
-  const { C, row, X1, forLevel, rungs, manpowerBase, priceT1, placeT1, weeksAt, treePer, val, needGood, needBuilding, matsAt, bonusK, wagePerW, roomCaps, stock0 = {}, gold0 = 0, bio = {}, endWeek, lowUntil = endWeek } = x; // lowUntil: the opening holds T1's lows (the T2 walkthrough takes the rest)
+  const { stepT1 = { share: 0, mix: {} }, stepPrice, mixT1 = {}, bonusKG = 102, C, row, X1, forLevel, rungs, manpowerBase, priceT1, placeT1, weeksAt, treePer, val, needGood, needBuilding, matsAt, bonusK, wagePerW, roomCaps, stock0 = {}, gold0 = 0, bio = {}, endWeek, lowUntil = endWeek, atOdds = false } = x; // atOdds: the reward check at the engine's odds (R101 books it passed: "luck thing should not be budgeted"), shown apart // lowUntil: the opening holds T1's lows (the T2 walkthrough takes the rest)
   const P = C.P, W = L => 1 + T.INCREMENT * (Math.max(1, L) - 1);
   const cal = P.calendar, isHalt = w => { let y = ((((w - 1 + cal.startAt - 1) % cal.yearWeeks) + cal.yearWeeks) % cal.yearWeeks) + 1; for (const s of cal.seasons) { if (y <= s.weeks) return s.halt; y -= s.weeks; } return false; };
   const haltAhead = w => { if (isHalt(w)) return 0; for (let d = 1; d <= cal.forecastWeeks; d++) if (isHalt(w + d)) { let n = 0; while (isHalt(w + d + n)) n++; return n; } return 0; };
@@ -92,7 +92,7 @@ function simulate1(x) {
     // ---- hires: this week's tickets (last week's Inn, the ladder's recruit prizes), a room bought for each past the Dormitory's (T1's cap)
     tickets += innNext; innNext = 0;
     while (tickets > 0 && mercs.length < limit && (mercs.length < rooms || rooms < roomCaps[1])) {
-      if (mercs.length >= rooms) { rooms++; pay(priceT1[1], matsFor('Dormitory'), w); acts.push(`room ${rooms}`); }
+      if (mercs.length >= rooms) { rooms++; bought++; pay(priceT1[1], matsFor('Dormitory'), w); acts.push(`room ${rooms}`); } // a room is a T1 purchase (the tree's Room kind)
       tickets--; const m = recruit(w); acts.push(`hire ${m.id}${Object.keys(m.sk).filter(k => !['Nature', 'Athletics'].includes(k)).map(k => ` (${k})`).join('')} → ${m.job}`); }
     // ---- purchases: the named plan first, then the tree's other T1 purchases, at the tree's rate (D.treePer, R51) and the engine's gates
     // (research and nodes need a Prestige building standing and their Prestige free, actions.ts; held counts at End week: nothing in week 1)
@@ -109,11 +109,19 @@ function simulate1(x) {
       if (it.kind === 'research') { researched.add(it.b); inUse += pr; acts.push(`research ${it.b}`); }
       else if (it.kind === 'build') { standing.add(it.b); pay(priceT1[1], matsFor(it.b), w); if (goodsOf(it.b).length) tiles[it.b] = P.base.tile.start ?? 2; acts.push(`build ${it.b}`); }
       else { yields.add(it.g); inUse += pr; pay(priceT1[1], matsFor(it.b), w); acts.push(`${it.b} ${it.g} yield`); }
-      it.done = true; bought++;
+      it.done = true; if (it.kind !== 'research') bought++; // a research and its Build are one purchase (the tree's count, derive.mjs)
     }
-    let generic = 0;
-    while (bought < capBuys && free() >= 1) { inUse += 1; pay(priceT1[1], matsFor('Library'), w); bought++; generic++; }
-    if (generic) acts.push(`${generic} other T1 purchase${generic > 1 ? 's' : ''}`);
+    // the tree's other T1 purchases at its T1 mix (D.matMix[0]); its tier steps last (D-1103 point 620: "it should be the final upgrade
+    // purchased for that"), at the T1 peak row's price in their step materials, the stone and hides no T1 maker in the plan makes bought
+    // at the stall (D-1087 point 2: the purchases' materials, at the T1 markup)
+    // each a tier step at the tree's share (each the last of its building's buys, so spread as the buildings fill; on expectation)
+    let generic = 0; const s1 = stepT1.share;
+    const genMix = Object.fromEntries(Object.entries(mixT1).filter(([g]) => g === 'wood' || g === 'clay').map(([g, sh]) => [g, sh / sum(Object.entries(mixT1).filter(([x]) => x === 'wood' || x === 'clay').map(([, v]) => v))]));
+    while (bought < capBuys && free() >= 1) { inUse += 1; generic++; bought++;
+      gold -= (1 - s1) * priceT1[1] + s1 * stepPrice[1];
+      for (const [g, sh] of Object.entries(genMix)) st[g] = (st[g] ?? 0) - (1 - s1) * priceT1[0] * sh;
+      for (const [g, sh] of Object.entries(stepT1.mix)) { const wp = s1 * stepPrice[0] * sh; if (g === 'wood' || g === 'clay') st[g] = (st[g] ?? 0) - wp; else gold -= wp * T.GOODS_MARKUP[0] * T.WP_TO_GOLD; } }
+    if (generic) acts.push(`${generic} other T1 purchase${generic > 1 ? 's' : ''} (${Math.round(s1 * 100)}% of them tier steps: stone and hides from the stall)`);
     // ---- staffing: the Librarian (Lore) always; the founder and the 2nd fighter quest (squad 2 once the 2nd fighter is Lv 2); an Inn week
     // (the founder, the one Leadership merc, recruits; no quest) while the company is under the next level's manpower row
     const target = row(Math.min(T.MAX_LEVEL, lead + 1)).m, inn = standing.has('Inn') && mercs.length + tickets < Math.min(limit, roomCaps[1], target);
@@ -162,9 +170,10 @@ function simulate1(x) {
     // ---- Prestige (base/week.ts recount): held = floor(the staff's work x 10 + the Library's unique bonus); in use never over it (the gate)
     const libW = mercs.some(m => m.now === 'Library') ? W(mercs.find(m => m.now === 'Library').sk.Lore.lv) : 0, garW = mercs.some(m => m.now === 'Garden') ? W(mercs.find(m => m.now === 'Garden').sk.Nature.lv) : 0;
     const bonus = libW ? Math.min(10 * libW, P.prestige.bonusShare * P.prestige.buildingMaxW * 10 * inUse / (inUse + bonusK)) : 0;
-    held = Math.floor(10 * (libW + garW) + bonus + 1e-9);
+    const madeWp = sum(Object.entries(made).map(([g, x]) => Math.max(0, x))), bonusG = garW ? Math.min(10 * garW, P.prestige.bonusShare * P.prestige.buildingMaxW * 10 * madeWp / (madeWp + bonusKG)) : 0;
+    held = Math.floor(10 * (libW + garW) + bonus + bonusG + 1e-9);
+    if (w % (P.prestige.grace?.refillWeeks ?? 12) === 0) grace = Math.min(P.prestige.grace?.weeks ?? 0, grace + 1); // the engine refills, then spends
     if (inUse > held) { if (grace > 0) { grace--; graceSpent++; acts.push('Prestige short: a grace week'); } }
-    if (w % (P.prestige.grace?.refillWeeks ?? 12) === 0) grace = Math.min(P.prestige.grace?.weeks ?? 0, grace + 1);
     while (paidRungs < rungs.length && held >= rungs[paidRungs][0]) { const k = paidRungs++; limitAdd += rungs[k][1]; const kind = C.rungKinds[k];
       if (kind === 'recruit' || kind === 'captive') { tickets++; acts.push(`rung ${k} (◆${rungs[k][0]}): a recruit`); } else acts.push(`rung ${k} (◆${rungs[k][0]})${rungs[k][1] ? `: limit +${rungs[k][1]}` : ''}`); }
     if (inn) innNext = 1;
@@ -183,7 +192,7 @@ function simulate1(x) {
       qGold = budget * (odds * (1 - ps) + ps * qPass) - budget / T.QUEST.easy.mult; qGoldPassed = budget * (odds * (1 - ps) + ps) - budget / T.QUEST.easy.mult; }
     const side = standing.has('Contracts Office') ? row(Math.min(T.TIER_PEAK[0], Math.max(1, Lc || lead))).side * T.WP_TO_GOLD : 0; // the T1 board (easy), whatever the squad's level
     const wages = sum(mercs.map(m => Math.round(wagePerW * W(lvl(m)))));
-    gold += qGold + side - wages; if (gold > 0) gold -= Math.floor(P.base.decay.gold * gold);
+    gold += (atOdds ? qGold : qGoldPassed) + side - wages; if (gold > 0) gold -= Math.floor(P.base.decay.gold * gold);
     if (w <= lowUntil) lo.gold = Math.min(lo.gold ?? 0, gold);
     out.push({ week: w, L: lead, acts, squad: squad.map(m => m.id), Lc, mercs: mercs.map(m => ({ id: m.id, L: lvl(m), job: m.now, skill: m.now === 'quest' ? m.sk.battle.lv : m.sk[skillOf[m.now]]?.lv })),
       m: mercs.length, limit: manpowerBase + limitAdd, rooms, held, inUse, grace, served, morale, next: forLevel[Math.min(forLevel.length - 1, lead + 1)], sup,

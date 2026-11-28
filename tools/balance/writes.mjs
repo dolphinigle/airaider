@@ -14,8 +14,8 @@ export function writes(D, C) {
 
   const ops = [
     // ---- the opening
-    { path: 'start.gold', value: D.start.gold, cite: `${doc('opening')}: the lowest point of T1's gold: two T1 purchases a week's gold part (as written) against the progress, Lv 1-6 (D-1053)` },
-    { path: 'start.stock', value: D.start.stock, cite: `${doc('opening')}: each basic good's and T1 building material's lowest point over T1 on the level ledger or the weekly whole-producer ledger, rounded up (its draw and the purchases' goods part in their lines' T1 materials, less its maker's work, the quest's goods and the stall's from Lv 3; D-1050, D-1053, D-1054, D-1055, D-1139); the weekly ledger through the winter halts on every base's biome (D-1128); wood at least START_WOOD (R26)` },
+    { path: 'start.gold', value: D.start.gold, cite: `${doc('simulation')}: the lowest point of T1's gold on the opening simulation (D-1144, R118; the reward check booked passed, R101)` },
+    { path: 'start.stock', value: D.start.stock, cite: `${doc('simulation')}: each basic good's and T1 building material's lowest point over T1 on the opening simulation, every biome, a fixed point from the written stock (D-1144, R118, R24-R26)` },
     // ---- base: work, mods, prices
     { path: 'base.wpPerLevel', value: T.INCREMENT, cite: `${doc('key-table')}: base WP = 1 + INCREMENT x (skill - 1), the key table's increment (D-1051)` },
     { path: 'base.needStanding', value: 0, cite: `${doc('morale')}: Morale IS the WP spent on it, so an empty Morale building gives none` },

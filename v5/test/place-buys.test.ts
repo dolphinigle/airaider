@@ -86,6 +86,7 @@ describe('the warning before a hire over the manpower limit', () => {
   it('within the limit: the label is plain and the GUI sends at once', () => {
     const s = on(rich(), 'unknowns'), m = newMerc(s);
     s.base.prestige.rungs = 20; // Prestige rungs paid raise the limit well past the roster
+    s.base.buildings.Dormitory!.rooms.push({ variant: 3, occupant: null }); // D-1144: 3 rooms at build; the 4th merc's room is bought
     s.roster.met.push(m);
     expect(manpowerWarn(s, 'merc')).toBe('');
     const c = choices(s).find(x => x.cmd.t === 'hire' && x.cmd.unit === m.id)!;

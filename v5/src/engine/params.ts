@@ -7,7 +7,7 @@
 export const P = {
   // ------------------------------------------------------------ the opening (loop.md "The opening", D-0309; balance.md "Starting state")
   start: {
-    gold: 250, // balance-numbers.md "opening": the lowest point of T1's gold: two T1 purchases a week's gold part (as written) against the progress, Lv 1-6 (D-1053); was 130
+    gold: 260, // balance-numbers.md "simulation": the lowest point of T1's gold on the opening simulation (D-1144, R118; the reward check booked passed, R101); was 250
     // D-0452: one tier-1 ration good per basic need (data RATION_GOOD), a clock that runs down on purpose. Placeholders for the balancer
     // (BT-005, BT-006): a ration is P.morale.basketQ (0.15) a merc a week, so the 3 starters draw 0.45 of each a week: vegetables and
     // water about 4 weeks (they run out first: mercs leave over them), herbs and linen about 7; wood is the 6 WP build wood
@@ -22,7 +22,7 @@ export const P = {
     // rations); wood (the builds) and herbs (the wounded) stay
     // D-1136 PLACEHOLDER (the paper pass re-derives the opening): every T1 cost now pays half its WP in clay (Yard, Halls) or stone (Works),
     // which no starting building makes; each starts at half of wood's row so the first purchases can be paid
-    stock: { vegetables: 34.35, water: 27.18, wood: 28.48, herbs: 0, linen: 0, clay: 3.5 } as Record<string, number>, // balance-numbers.md "opening": each basic good's and T1 building material's lowest point over T1 on the level ledger or the weekly whole-producer ledger, rounded up (its draw and the purchases' goods part in their lines' T1 materials, less its maker's work, the quest's goods and the stall's from Lv 3; D-1050, D-1053, D-1054, D-1055, D-1139); the weekly ledger through the winter halts on every base's biome (D-1128); wood at least START_WOOD (R26)
+    stock: { vegetables: 39.82, water: 32.77, wood: 35.15, herbs: 0, linen: 0, clay: 4.55 } as Record<string, number>, // balance-numbers.md "simulation": each basic good's and T1 building material's lowest point over T1 on the opening simulation, every biome, a fixed point from the written stock (D-1144, R118, R24-R26)
     starters: 3,             // D-0298: 3 starter mercs
     // D-0464 item 6, D-0466: the player's character (first in the roster) rolls with a Guaranteed 4★ combat skill lean (was a 4★ unit);
     // the other starters are plain recruits (no leans). D-0561 item 3: the lean's class is Melee, Ranged or Magic, never Spirit (D-0556 item 12)
@@ -285,7 +285,7 @@ export const P = {
     // it; the bench bought 20–25 wood a decade at the stall in weeks 21–40); moving it to gold instead made gold the wall in 53–84%
     cost: {
       build: [[0.7, 14], [6.1, 121], [24, 479], [117.5, 2349]], // balance-numbers.md "prices": one price a tier, goods included ([WP of materials, gold]); was [[0.5, 10], [6, 121], [26.6, 531], [140.4, 2809]]
-      tierStep: [[1.3, 26], [8.1, 162], [30.7, 613], [149.2, 2983]], // balance-numbers.md "prices": D-1103 point 620: a tier step at its tier's peak row's price (Lv 6 / 11 / 16 / 21), between the tier prices (index 0: the T1 -> T2 step); was [[0.7, 14], [6.1, 121], [24, 479], [117.5, 2349]]
+      tierStep: [[1.3, 26], [8.1, 162], [30.7, 613]], // balance-numbers.md "prices": D-1103 point 620: a tier step at its tier's peak row's price (Lv 6 / 11 / 16), between the tier prices (index 0: the T1 -> T2 step); was [[1.3, 26], [8.1, 162], [30.7, 613], [149.2, 2983]]
       other: [[0.7, 14], [6.1, 121], [24, 479], [117.5, 2349]], // balance-numbers.md "prices": one price a tier; was [[0.5, 10], [6, 121], [26.6, 531], [140.4, 2809]]
       // D-1066: an unlimited Job's slot copy k (see base.slotCopyTiers): the key table's price at Lv 2 / 3 / 6 / 7 / 11 / 12 / 16 / 17 / 21
       slotCopy: [[0.2, 3], [0.7, 14], [1.3, 26], [4.3, 86], [8.1, 162], [18.1, 361], [30.7, 613], [88.8, 1776], [149.2, 2983]] as [number, number][], // balance-numbers.md "prices": D-1066 ("T1 early, T1 mid, T1 late, ..."): the key table's price at Lv 1 / 3 / 6 / 7 / 11 / 12 / 16 / 17 / 21 ([WP of materials, gold], split as a tier's price)

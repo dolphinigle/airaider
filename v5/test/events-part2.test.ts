@@ -291,7 +291,7 @@ const SOLO_N = 37;
 const SOLO_FIRST: [number, string, string][] = [[2, 'solo.comrade', 'm3'], [3, 'solo.comrade', 'm1'], [7, 'solo.comrade', 'm2'], [8, 'solo.comrade', 'm3']];
 const MOMENT_LINE = 'Hugh and Ines worked well together at the Farm.';
 const MOMENT_PAPER: string[] = ['MOMENT OF THE WEEK (Hugh Blackwell and Ines Ashford)', '  Hugh showed Ines how to plant beans in straight rows at the Farm.', ''];
-const MOOD_COUNTS = [596, 64, 52]; // 116 in 596 weeks: one every 5.1
+const MOOD_COUNTS = [596, 64, 50]; // 114 in 596 weeks: one every 5.2 (D-1144: the new opening moves the fixed seed's draws; was 64 / 52)
 const STANDING_LINE = 'Elven Woods favour reached 20: their quests and requests open; their free lane: a 2½★ unit of their people every 10.5 weeks, or a blueprint.';
 const RAID_PAPER: string[] = [
   `  [BAD] Raiders Sighted ★★★: Bandits are gathering to raid the fort. Their camp is on the board ("Raiders' camp at the robbers' woods"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 36-54 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks).`,

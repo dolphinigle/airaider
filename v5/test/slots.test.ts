@@ -121,6 +121,7 @@ describe('placing a relic: only a Type the slot asks for fits (D-0427)', () => {
   });
   it('a relic left in a room stays for a newcomer whose room takes its Type, else goes back to the stock', () => {
     const s = openRooms(newGame({ seed: 8 })), h = s.base.buildings.Dormitory!;
+    h.rooms.push({ variant: 3, occupant: null }); // D-1144: 3 rooms at build (the manpower row at Lv 2), all taken by the starters; a 4th bought
     const i = h.rooms.findIndex(r => !r.occupant);
     expect(i).toBeGreaterThanOrEqual(0);
     const a = newMerc(s), b = newMerc(s);

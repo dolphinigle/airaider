@@ -188,6 +188,7 @@ Rules:
 - **An image model keeps a code-drawn colour layout given as a reference image: gpt-image-2.5-sunburst painted a world map within about a cell of the layout, with each marked landmark and region mood where its dot or outline was, and painted none of the marks.** (E-0408)
 - **A zero-context audit that re-derives a pass's numbers by hand catches stale formula reads the pass's own check copies (the quests' fights from a dead key; four derivation slips in the events pass)** (E-0410)
 - **An auto-player that empties with gold idle is first a soft-lock or a deadlock, not a number: trace the week its makers stopped.** After the goods rework the clay every purchase pays had no source (no yield bought, the opening's clay spent in week 2), the stall was bought in lots of five at 15 gold a unit, a Prestige dip switched off staffed Prestige buildings it could never re-enable, and gold went on buildings while this week's water was unbought; fixing those four habits kept 11 of 12 seeds alive (D-1140) (E-0412)
+- **An opening written week by week from the engine's rules finds what a row-a-level walkthrough hides.** E-0414's simulation reached T2 on the table's week but on 75-80% of the T1 rows' production (whole staff, Lv-1 recruits, the 1-star cap, Inn weeks), so the opening it derives holds about four times the goods; setting thresholds from a plan's Morale was unstable (a plan's buy timing became a threshold), so the simulation checks the thresholds instead (E-0414)
 
 ## Doesn't work
 

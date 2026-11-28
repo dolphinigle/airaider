@@ -243,7 +243,7 @@ function deriveOnce(C) {
   // prices" and "it should be the final upgrade purchased for that"; Claude's reading, D-1144, to confirm): a tier step is the key table's
   // price at its tier's peak row (Lv 6 / 11 / 16, the jump level where it is bought, D-1079, principle 12), between the tier middles'; the
   // T4 step (to T5, postgame, R108) at the Lv 21 row. Its goods part is split as a tier's one price is
-  D.stepLevels = T.TIER_PEAK; D.cost.tierStep = D.stepLevels.map(L => { const wp = row(L).price, goodsWp = Math.max(0.1, Math.round(wp * T.GOODS_SHARE * 10) / 10); return [goodsWp, Math.max(0, Math.round((wp - goodsWp) * T.WP_TO_GOLD))]; });
+  D.stepLevels = T.TIER_PEAK.slice(0, 3); D.cost.tierStep = D.stepLevels.map(L => { const wp = row(L).price, goodsWp = Math.max(0.1, Math.round(wp * T.GOODS_SHARE * 10) / 10); return [goodsWp, Math.max(0, Math.round((wp - goodsWp) * T.WP_TO_GOLD))]; });
   // D-1066 (the designer: "T1 T1 T1 T2 T2 T3 T3 T4 T4 T5...", "the slot prices should increase each time, so when i say T1 T1 T1, should be
   // like T1 early, T1 mid, T1 late, ..."): an unlimited Job's slot copies cost the key table's price at the step's level: a tier's early,
   // middle and late are its start, middle and peak rows (T1 all three; T2-T4 early and late).
@@ -437,7 +437,8 @@ function deriveOnce(C) {
   // data costLine (a cost with no building of its own, the Relic slots research, takes the Halls line). The engine reads the lines from the
   // ledger, so the paper no longer writes them (base.costMaterials is gone); it reads them for the opening and the stall
   const LINES = C.materialLines, HALLS = Object.keys(LINES).find(k => !LINES[k].buildings), lineOf = b => C.costLine?.[b] ?? HALLS;
-  const matsAt = (b, t) => LINES[lineOf(b)].tiers[Math.min(4, Math.max(1, t)) - 1];
+  // D-1103 points 619, 622 (D-1144): the T1 tier step (to T2) pays its line's step1 materials (wood + stone, wood + hides), every other T1 cost its tier's
+  const matsAt = (b, t, step = false) => (step && t === 1 && LINES[lineOf(b)].step1 ? LINES[lineOf(b)].step1 : LINES[lineOf(b)].tiers[Math.min(4, Math.max(1, t)) - 1]);
   D.lines = LINES;
   const durable = new Set(C.P.base.durableGoods), material = new Set(Object.keys(C.buildMaterials));
   const v0 = {}, walking = new Set();
@@ -541,11 +542,15 @@ function deriveOnce(C) {
   // D-1136: the materials a tier's purchases pay, each a share of the goods part: a purchase its building's line at its tier, a worker place
   // its tier's makers' lines by their producers (D.placesAt), a research node with no building the Halls line; and the stall's markup on them,
   // each material at its own good's tier (base/tree.ts stallGold), the next pass's MKMAT
-  D.matMix = [1, 2, 3, 4].map(t => { const mix = {}, put = (b, w) => { const ms = matsAt(b, t); for (const g of ms) mix[g] = (mix[g] ?? 0) + w / ms.length; };
+  D.matMix = [1, 2, 3, 4].map(t => { const mix = {}, put = (b, w, step) => { const ms = matsAt(b, t, step); for (const g of ms) mix[g] = (mix[g] ?? 0) + w / ms.length; };
     const bs = buys.filter(x => x.tier === t);
-    for (const x of bs) { if (x.building === 'Production') { const at = D.placesAt[t - 1], tot = sum(Object.values(at)) || 1; for (const [b, w] of Object.entries(at)) put(b, w / tot); } else put(x.building, 1); }
+    for (const x of bs) { if (x.building === 'Production') { const at = D.placesAt[t - 1], tot = sum(Object.values(at)) || 1; for (const [b, w] of Object.entries(at)) put(b, w / tot); } else put(x.building, 1, x.kind === 'tier'); }
     for (const g of Object.keys(mix)) mix[g] /= Math.max(1, bs.length);
     return mix; });
+  // D-1144 (the audit): the T1 purchases that are tier steps (priced at the peak row, D.cost.tierStep) and their step materials' mix
+  { const t1 = buys.filter(x => x.tier === 1), st = t1.filter(x => x.kind === 'tier'), mix = {};
+    for (const x of st) { const ms = matsAt(x.building, 1, true); for (const g of ms) mix[g] = (mix[g] ?? 0) + 1 / ms.length / st.length; }
+    D.stepT1 = { share: st.length / Math.max(1, t1.length), n: st.length, mix }; }
   D.matMarkup = D.matMix.map(mix => sum(Object.entries(mix).map(([g, w]) => w * T.GOODS_MARKUP[(G[g]?.tier ?? 1) - 1])));
   MKMAT = D.matMarkup;
   D.count = [1, 2, 3, 4].map(t => ({ all: buys.filter(x => x.tier === t).length, holding: buys.filter(x => x.tier === t && x.holds).length, need: buys.filter(x => x.tier === t && x.kind === 'need').length,
@@ -865,7 +870,7 @@ function deriveOnce(C) {
   // need buildings land a level apart (herbs at Lv 3, linen at Lv 5).
   // D-1144: the opening simulation's arguments (tools/balance/opening.mjs); it runs on the written thresholds below and checks them (R118)
   const simBase = () => ({ C, row, X1, rungs: pr.rungs, manpowerBase: pr.manpowerBase, priceT1: D.cost.row[0], weeksAt: L => Math.round(D.weeks[L - 1] * 100) / 100,
-    treePer: D.treePer[0], val, needGood: NEED_GOOD, needBuilding: C.needBuilding, matsAt, bonusK: Math.round(pr.held[11]), wagePerW, roomCaps: D.roomCaps, endWeek: Math.ceil(D.reach[T.TIER_START[1] - 1] + 1e-9) + 8, lowUntil: Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9) });
+    treePer: D.treePer[0], stepT1: D.stepT1, stepPrice: D.cost.tierStep[0], mixT1: D.matMix[0], bonusKG: C.P.prestige.bonusK?.Garden ?? 102, val, needGood: NEED_GOOD, needBuilding: C.needBuilding, matsAt, bonusK: Math.round(pr.held[11]), wagePerW, roomCaps: D.roomCaps, endWeek: Math.ceil(D.reach[T.TIER_START[1] - 1] + 1e-9) + 8, lowUntil: Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9) });
   mo.getsAt = [0, 0, ...LEVELS.slice(1).map(L => T.POINTS_PER_WP * mo.gets[L - 2])];
   // D-1132 (D-1103 point 504, the designer: "its fine. if neede you can give 1-2 morale leeways to the leveling requirements"): the
   // leeway. The walkthrough's merc sits within a Morale of most thresholds (the hull touches them), so one everyday moodlet against it
@@ -902,6 +907,10 @@ function deriveOnce(C) {
       let ok = true; for (const g of goodsL) if (!OUT.has(g)) { const dip = -Math.min(0, ...runs.map(r => r.lo[g])); if (dip > 1e-6) { units[g] = Math.ceil(((units[g] * val(g) + dip) / val(g)) * 100 - 1e-9) / 100; ok = false; } }
       const gd = -Math.min(0, ...runs.map(r => r.lo.gold)); if (gd > 1e-6) { g0 += Math.ceil(gd / 5) * 5; ok = false; } if (ok) break; }
     const sim = (D.sim = { ...runs[0], byBiome: runs.map(r => r.lo), stock: units, lowUnits, gold: g0 });
+    // the same plan with the reward check at the engine's odds (section 6 point 7), from the written opening: its gold
+    { const od = simulate({ ...simArgs, stock0: Object.fromEntries(goodsL.map(g => [g, units[g] * val(g)])), gold0: g0, atOdds: true }), at = w => od.weeks.find(x => x.week === w);
+      sim.odds = { low: Math.min(...od.weeks.filter(w => w.week <= simArgs.lowUntil).map(w => w.gold)), end: at(simArgs.lowUntil)?.gold ?? null, passed: at(simArgs.lowUntil) ? runs[0].weeks.find(x => x.week === simArgs.lowUntil).gold : null }; }
+    D.start.raised = Object.fromEntries(goodsL.map(g => [g, units[g] > (lowUnits[g] ?? 0) + 1e-9 && !(g === 'wood' && units[g] === T.START_WOOD)])); // R26 on the simulation (the audit)
     // the written opening (start.stock: the goods the engine starts with; flax, a Farm yield's own good, is not one) and the T1 ledgers' checks read the simulation
     const written = Object.fromEntries(Object.entries(units).filter(([g]) => D.ledgerGoods.includes(g)));
     for (const g of D.ledgerGoods) if (written[g] == null) written[g] = 0;
