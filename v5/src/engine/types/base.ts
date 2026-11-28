@@ -175,6 +175,7 @@ export interface FlowLine { good: string; amount: number; who: string; how: stri
 export type BaseCommand =
   | { t: 'build'; building: string }                          // goods + gold, no Prestige; research first (D-0301, D-0307)
   | { t: 'buy'; building: string; node: string }               // an upgrade-tree node: Prestige + goods + gold (D-0307; D-0455: an unlimited Job's slot no Prestige)
+  | { t: 'buyAndUpgrade'; building: string; node?: string }   // D-1157: the goods a build (no node) or a node lacks, bought at the stall, then the purchase
   | { t: 'boost'; building: string; good: string }             // D-0453, D-1018: one more gold level for a good at a production building: gold only
   | { t: 'goldLevel'; building: string }                      // D-0491, D-1018: one more gold level at a building (not production, not housing): gold and Prestige held
   | { t: 'research'; building: string }                       // Prestige only; unlocks Build (D-0307)

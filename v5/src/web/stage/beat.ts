@@ -72,7 +72,9 @@ export function planBeat(A: Actor, Ts: Actor[], cfg: Required<Pick<AttackSpec, '
   const tier: Tier = cfg.tier ?? (cfg.hits.some((h) => h.kill) ? 'big' : o.tier);
   let L = 0;
   const T0 = Ts[0]!, FT = T0.fr('idle'), frontX = T0.x + T0.f * (FT.box[2] - T0.gx0) * T0.k, widthT = (FT.box[2] - FT.box[0]) * T0.k;
-  if (shown === 'contact' || shown === 'cleave') { const want = frontX + A.f * 0.04 * widthT, have = A.P(reach, rA, 0)[0]; L = want - have; }
+  // the lunge only closes distance (D-1152): a unit whose attack frame already reaches the target strikes from where it stands, never
+  // sliding back first (a negative L eased the front row backward through its wind-up and hit, D-1103 point 633)
+  if (shown === 'contact' || shown === 'cleave') { const want = frontX + A.f * 0.04 * widthT, have = A.P(reach, rA, 0)[0]; L = A.f * Math.max(0, A.f * (want - have)); }
   const chestOf = (u: Actor): number[] => { const c = u.P(u.fr('hurt').points.chest, 'hurt'), fh = u.figH(); return [c[0] + rnd(-0.04, 0.04) * fh, c[1] + rnd(-0.05, 0.05) * fh]; };
   const hits = Ts.map((u) => chestOf(u));
   if (shown === 'contact' || shown === 'cleave') { const r = A.P(reach, rA, L), F = T0.fr('idle'), top = T0.P(F.points.head, 'idle')[1], bot = T0.P(F.points.belt || F.points.chest, 'idle')[1]; hits[0] = [r[0], clamp(r[1], top, Math.max(top, bot))]; }

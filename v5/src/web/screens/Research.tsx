@@ -13,9 +13,10 @@ import {
 import { buildingImg, byId } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Cost, Delta, Drawer, Gauge, IconBtn, Panel, Pips, ScreenHead, num, tip, useNarrow } from '../kit';
-import { Rest } from './parts';
+import { Rest, TopUpBtn } from './parts';
 import { RecipeNote } from './common';
 import { JobWhoIcons } from '../icons';
+import { GoodOr } from '../GoodIcon';
 import type { ScreenProps } from './props';
 import { getView, setView, useResearchView } from '../researchView';
 import './research.css';
@@ -66,7 +67,7 @@ function NodeTile({ n, on, pick, size = 'md', goal = null }: { n: RNode; on: boo
       onClick={() => pick(n)} {...tip(nodeTip(n), { named: true })}>
       {size === 'lg' && n.tier != null && n.building
         ? <span className="rsx-pic"><BArt b={n.building} tier={n.tier} /></span>
-        : <span className="rsx-ic" aria-hidden="true">{n.icon}</span>}
+        : <span className="rsx-ic" aria-hidden="true"><GoodOr good={n.good} icon={n.icon} /></span>}
       <span className="rs-nbody">
         <span className="rs-nname">{n.name}</span>
         <span className="rs-line">{n.line}</span>
@@ -92,12 +93,12 @@ function PreviewBox({ s, p, n }: { s: GameState; p: BuyPreview; n: RNode }) {
     <div className="rs-preview" data-testid="rs-preview">
       {k.label && (
         <div className="rs-pkey">
-          <span className="rs-plabel">{k.icon} {k.label}{k.unit ? ` ${k.unit}` : ''}</span>
+          <span className="rs-plabel"><GoodOr good={k.good} icon={k.icon} /> {k.label}{k.unit ? ` ${k.unit}` : ''}</span>
           <Gauge value={k.before} ghost={k.after} max={top} tone={n.goals.includes('Morale') ? 'morale' : n.goals.includes('Prestige') ? 'prestige' : 'gold'} size="lg"
             label={<Delta from={k.before} to={k.after} />} tip={[`${k.label} now ${num(k.before)}`, `after ${num(k.after)}`, n.building ? `full at this step: ${num(full)}` : null]} />
         </div>
       )}
-      {p.goods.length > 1 && <div className="rs-pgoods">{p.goods.filter(g => changed(g.before, g.after)).map(g => <Chip key={g.good} icon={g.icon} n={g.after} delta={g.after - g.before} size="sm" tip={[g.good, `${num(g.before)} → ${num(g.after)} a week`]} />)}</div>}
+      {p.goods.length > 1 && <div className="rs-pgoods">{p.goods.filter(g => changed(g.before, g.after)).map(g => <Chip key={g.good} icon={<GoodOr good={g.good} icon={g.icon} />} n={g.after} delta={g.after - g.before} size="sm" tip={[g.good, `${num(g.before)} → ${num(g.after)} a week`]} />)}</div>}
       {workChange(p) && <div className="rs-pline" data-testid="rs-pwork">⚒️ {workChange(p)}</div>}
       {changed(p.morale.before, p.morale.after) && <div className="rs-pline">🙂 Morale a merc <Delta from={p.morale.before} to={p.morale.after} /></div>}
       {p.levelling > 0 && <div className="rs-pline ok">⤒ {p.levelling} reach their next level</div>}
@@ -119,7 +120,7 @@ function SidePanel({ s, cs, send, n, tree, open, away }: { s: GameState; cs: Cho
   return (
     <Panel className="rs-side" testid="rs-side">
       <div className="rs-shead">
-        <span className="rs-sic" aria-hidden="true">{n.icon}</span>
+        <span className="rs-sic" aria-hidden="true"><GoodOr good={n.good} icon={n.icon} /></span>
         <div><h3 className="rs-sname">{n.name}</h3><span className="rs-where">{where}</span></div>
         <span className={`rs-state st-${n.state}`}>{n.branch === 'build' && n.state === 'locked' && n.gate === 'build it on the Base screen' ? 'On the Base' : STATE_WORD[n.state]}</span>
       </div>
@@ -137,7 +138,8 @@ function SidePanel({ s, cs, send, n, tree, open, away }: { s: GameState; cs: Cho
       {n.chips.length > 0 && n.state !== 'owned' && <div className="rs-costs"><Cost items={n.chips} /><ThenBuild items={n.then} /></div>}
       {n.state === 'owned' ? <p className="rs-owned">✓ Owned</p>
         : c ? <ChoiceBtn c={c} send={send} kind="go rs-buy">{verb} <Cost items={n.chips} size="sm" /></ChoiceBtn>
-          : <ul className="rs-why" data-testid="rs-why">{(n.why.length ? n.why : ['Not now']).map((w, i) => <li key={i}>{w}</li>)}</ul>}
+          : <><ul className="rs-why" data-testid="rs-why">{(n.why.length ? n.why : ['Not now']).map((w, i) => <li key={i}>{w}</li>)}</ul>
+            {n.topUp && <TopUpBtn c={byId(cs, n.topUp.choice)} send={send} kind="go rs-buy" />}</>}
       {n.building && away && <button type="button" className="btn small" data-testid="rs-open" onClick={() => open(n.building)}>Open {n.building} ▸</button>}
     </Panel>
   );
@@ -163,7 +165,7 @@ function TreeView({ s, t, pickKey, pick, preview, cs, send, goal }: { s: GameSta
           {(t.building === 'Dormitory' || t.building === 'Prison') && <ul className="rs-limits" data-testid="rs-limits">{limitLines(s).map(l => <li key={l}>{l}</li>)}{pastCapText(s, t.building) && <li className="warn">{pastCapText(s, t.building)}</li>}</ul>}
           {built && (
             <div className="rs-key">
-              <span className="rs-klabel">{k.icon} {k.kind === 'goods' ? 'a week' : `${k.label}${k.unit ? ` ${k.unit}` : ''}`}</span>
+              <span className="rs-klabel"><GoodOr good={k.good} icon={k.icon} /> {k.kind === 'goods' ? 'a week' : `${k.label}${k.unit ? ` ${k.unit}` : ''}`}</span>
               <Gauge value={k.value} max={top} ghost={after ?? undefined} tone={k.kind === 'need' ? 'morale' : k.kind === 'prestige' ? 'prestige' : 'gold'} size="md"
                 label={after != null && Math.abs(after - k.value) > 0.05 ? <Delta from={k.value} to={after} /> : num(k.value)} tip={[`${k.label} this week ${num(k.value)}`, `${t.stepName}: full at ${num(full)}`]} />
               <span className="rs-kend" data-testid="rs-kend">{t.stepName}: full</span>
@@ -275,12 +277,12 @@ function ReadyCard({ s, cs, send, n, on, pick }: { s: GameState; cs: Choice[]; s
   return (
     <div className={`rs-rcard${on ? ' on' : ''}`} data-ready={n.choice ?? ''} role="group" aria-label={n.name}>
       <button type="button" className="rs-rcpick" onClick={() => pick(n)} {...tip(nodeTip(n), { named: true })}>
-        <span className="rsx-ic" aria-hidden="true">{n.icon}</span>
+        <span className="rsx-ic" aria-hidden="true"><GoodOr good={n.good} icon={n.icon} /></span>
         <span className="rs-nbody">
           <span className="rs-nname">{n.name}</span>
           <span className="rs-where">{n.building || 'Research'}</span>
           {p.ok && p.key.label && Math.abs(p.key.after - p.key.before) > 0.05
-            ? <span className="rs-line">{p.key.icon} <Delta from={p.key.before} to={p.key.after} unit={p.key.unit ? ` ${p.key.unit}` : undefined} /></span>
+            ? <span className="rs-line"><GoodOr good={p.key.good} icon={p.key.icon} /> <Delta from={p.key.before} to={p.key.after} unit={p.key.unit ? ` ${p.key.unit}` : undefined} /></span>
             : p.ok && p.held.before !== p.held.after ? <span className="rs-line">◆ held <Delta from={p.held.before} to={p.held.after} /></span>
               : <span className="rs-line">{n.line}</span>}
           <RecipeNote rs={n.recipes} named={named(n)} />
@@ -451,7 +453,7 @@ export function Research({ s, cs, send }: ScreenProps) {
           <span>{reveal.text}</span>
         </button>
       )}
-      <Rest cs={cs} send={send} handled={['research', 'build', 'open', 'disable', 'enable', 'buy', 'boost', 'goldLevel']} />
+      <Rest cs={cs} send={send} handled={['research', 'build', 'open', 'disable', 'enable', 'buy', 'buyAndUpgrade', 'boost', 'goldLevel']} />
     </section>
   );
 }

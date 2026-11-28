@@ -37,6 +37,11 @@
 .bc-badges.right { left: auto; right: var(--s1); }
 .bc-up { min-height: 20px; padding: 0 6px; border-radius: 10px; border: 1px solid var(--edge); background: var(--gold-l); color: var(--dark); font-weight: 700; font-size: var(--t-xs); line-height: 1; cursor: pointer; box-shadow: var(--sh1); }
 .bc-up:hover, .bc-up:focus-visible { filter: brightness(1.1); }
+/* D-1154: a workplace whose work runs past its tiles: warm, top-left with the badges, clear of the faces at the foot */
+.bc-tile { display: inline-flex; align-items: center; gap: 4px; min-height: 22px; padding: 0 7px; border-radius: 11px; border: 1px solid var(--dark); background: var(--warn); color: var(--dark-ink);
+  font: 700 var(--t-xs)/1 var(--body); white-space: nowrap; cursor: pointer; box-shadow: var(--sh1); }
+.bc-tile small { font: 700 var(--t-xs)/1 var(--mono); opacity: .85; }
+.bc-tile:hover, .bc-tile:focus-visible { filter: brightness(1.1); }
 .bc-out { position: absolute; top: var(--s1); right: var(--s1); display: inline-flex; max-width: calc(100% - var(--s2)); }
 .bc-out .k-chip { box-shadow: var(--sh1); }
 .bc-foot { position: absolute; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s1); pointer-events: none; }
@@ -83,6 +88,8 @@
 /* the Build palette */
 .bpal { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3); }
 .bpal .k-node { width: 100%; }
+.bpal-topup { display: grid; gap: var(--s1); align-content: start; } /* D-1157: a build short only of stall goods: its card, then Buy & build */
+.bpal-topup .topup .btn { width: 100%; }
 
 /* phone (ui-language.md section 8): three cells a row, the doors a strip above the dock */
 @media (max-width: 700px) {
@@ -95,6 +102,7 @@
   .bmap { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: var(--s2); gap: var(--s1); }
   .bmap .bcell { width: auto; height: auto; aspect-ratio: 1; }
   .bc-badges { flex-direction: column; } /* down the left edge, clear of the output chip at the top right */
+  .bc-tile small { display: none; } /* D-1154: a phone cell keeps "+ Tile"; the WP is in its tip and on the card */
   .bc-plaque { min-height: 22px; padding: 1px var(--s1); }
   .bc-plaque b { font-size: var(--t-xs); }
   .bc-plaque { overflow: visible; }

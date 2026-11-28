@@ -4,8 +4,9 @@
 // puts it in a chosen slot or reorders). Every press is a listed choice: a poster or a tab (selectQuest), a slot or a tray card
 // (squad add / remove / up), ↑ (squad up), Auto-pick (fill), Skip, Send (ok); anything else stays in Rest. Odds, check
 // goers and costs are the engine's (estimateQuest, checkPreview, the ok choice's preview, awayCost); the GUI only shows them.
-// D-1146 (D-1103 point 615): the board sits on the world map. A band of the map (the base and this week's pins framed) is the screen's
-// background, the cards a panel over its lower edge; each card names its place, direction and distance (its number on the pin) and a
+// D-1146 (D-1103 point 615), D-1150 (points 627-628): the board sits on the world map. The quests come first; the map is the board's
+// background, dimmed behind the cards, and the base and this week's pins are framed in the window the cards leave open (under the posters;
+// beside the picked poster, under the tabs). On a desktop window the whole board fits the screen, no scrolling (Send in view); each card names its place, direction and distance (its number on the pin) and a
 // leader line runs from the card to its pin; the picked or hovered card's pin and route light up. Send plays the send-off on the
 // poster while the squad's faces walk from the base to the pin on the map, at once; nothing on the screen waits on the walk.
 
@@ -25,7 +26,7 @@ import { KIND_ICON, SKILL_ICON, byId, findChoice, foeIcon, foeTypeImg, goodIcon,
 import { GoodIcon } from '../GoodIcon';
 import { StarRow, TicketChips, starNum } from '../icons';
 import { Chip, NodeChip, Pips, Popover, PortraitCard, Ring, ScreenHead, Slot, num, tip } from '../kit';
-import { EventBannerBox, LibraryGuide } from './common';
+import { LibraryGuide } from './common';
 import { ModChips, Rest, TypeChips } from './parts';
 import type { ScreenProps } from './props';
 import { useTrayDrag } from '../tray/drag';
@@ -33,7 +34,7 @@ import './board.css';
 import { SkillIcon } from '../SkillIcon';
 import { PosterWindow } from '../present/PosterWindow';
 import { Briefing, type BriefingHandle } from '../present/Briefing';
-import { MapBand, toPx, useWidth, type PinSpec, type View, type WalkSpec } from './Map';
+import { MapBand, toPx, useWidth, type Clear, type PinSpec, type View, type WalkSpec } from './Map';
 
 type Send = ScreenProps['send'];
 const SKULLS: Record<string, number> = { easy: 1, medium: 2, hard: 3, nightmare: 4 };
@@ -57,11 +58,13 @@ function PlaceLine({ s, q, n, short }: { s: GameState; q: Quest; n: number; shor
     <b className="qb-pinno" aria-label={`pin ${n}`}>{n}</b><span><b>{r.place.name}</b> · {r.where}</span></span>;
 }
 /** D-0804: a place the War Room's upgrades open, while it is not on the board: the upgrade that opens it, written. */
-function LockedCard({ l, small }: { l: LockedPlace; small?: boolean }) {
+/** D-1150: `tiny` (beside the picked quest, where the board must fit the window) keeps the upgrade's name in a line; its full line shows
+ *  on the week's first view of the board (the posters) and in the tip. */
+function LockedCard({ l, small, tiny }: { l: LockedPlace; small?: boolean; tiny?: boolean }) {
   return (
-    <div className={`qb-locked${small ? ' small' : ''}${l.next ? ' next' : ''}`} data-testid="locked-place" data-diff={l.difficulty}>
+    <div className={`qb-locked${small ? ' small' : ''}${tiny ? ' tiny' : ''}${l.next ? ' next' : ''}`} data-testid="locked-place" data-diff={l.difficulty} {...(tiny ? tip([l.title, l.line]) : {})}>
       <span className="qb-lhead"><span aria-hidden="true">{l.next ? '⏳' : '🔒'}</span><b>{l.title}</b></span>
-      <span className="qb-lline">{l.line}</span>
+      <span className="qb-lline">{tiny ? (l.next ? 'next week' : 'War Room upgrade') : l.line}</span>
     </div>
   );
 }
@@ -360,16 +363,12 @@ function SquadPanel({ s, q, cs, send, onSend }: { s: GameState; q: Quest; cs: Ch
 
 // ------------------------------------------------------------ the screen
 
-/** D-1146: the map band's height range for the board's width (the band grows within it to frame the base and the pins), lower on a phone. */
-const bandRange = (W: number): [number, number] => (W < 700 ? [180, 260] : [240, Math.min(440, Math.round(W * 0.5))]);
-/** How far the cards come up over the band's lower edge (the map runs on under them, faded). */
-const UNDER = 44;
 /** The walk from the base to the pin, at any distance (D-1125: distance never matters). */
 const WALK_MS = 2600;
 type Leader = { id: string; x1: number; y1: number; x2: number; y2: number; lit: boolean };
 
-/** D-1146: a line from each card's top edge to its pin (wide screens; on a phone the numbers match them). Measured from the laid-out
- *  cards (data-qid) and the band's frame; drawn under the cards, so only the part over the map shows. */
+/** D-1146, D-1150: a line from each card to its pin (wide screens; on a phone the numbers match them), from the card's edge nearest the
+ *  pin. Measured from the laid-out cards (data-qid) and the map's frame; drawn under the cards, so only the part over the map shows. */
 function useLeaders(world: RefObject<HTMLDivElement>, frame: { f: View; k: number } | null, cells: Record<string, number>, lit: string | null, key: string): Leader[] {
   const [lines, setLines] = useState<Leader[]>([]);
   useLayoutEffect(() => {
@@ -381,7 +380,8 @@ function useLeaders(world: RefObject<HTMLDivElement>, frame: { f: View; k: numbe
         const id = c.dataset.qid!, cell = cells[id];
         if (cell == null) return;
         const r = c.getBoundingClientRect(), [x2, y2] = toPx(frame.f, frame.k, cell);
-        out.push({ id, x1: r.left - wr.left + r.width / 2, y1: r.top - wr.top + 3, x2, y2, lit: id === lit });
+        const l = r.left - wr.left, t = r.top - wr.top, x1 = Math.max(l + 6, Math.min(l + r.width - 6, x2)), y1 = Math.max(t + 6, Math.min(t + r.height - 6, y2));
+        out.push({ id, x1, y1, x2, y2, lit: id === lit });
       });
       setLines(prev => (JSON.stringify(prev) === JSON.stringify(out) ? prev : out));
     };
@@ -392,6 +392,26 @@ function useLeaders(world: RefObject<HTMLDivElement>, frame: { f: View; k: numbe
     return () => ro.disconnect();
   }, [world, frame, lit, key]); // eslint-disable-line react-hooks/exhaustive-deps
   return lines;
+}
+
+/** D-1150: the window the cards leave open (the .qb-hole box), in the board's pixels: the map frames the places in it. */
+function useHole(world: RefObject<HTMLDivElement>, hole: RefObject<HTMLDivElement>, key: string): Clear | null {
+  const [c, setC] = useState<Clear | null>(null);
+  useLayoutEffect(() => {
+    const w = world.current, h = hole.current;
+    if (!w || !h) return;
+    const read = (): void => {
+      const a = w.getBoundingClientRect(), b = h.getBoundingClientRect();
+      const n = { x: b.left - a.left, y: b.top - a.top, w: b.width, h: b.height };
+      setC(p => (p && Math.abs(p.x - n.x) < 1 && Math.abs(p.y - n.y) < 1 && Math.abs(p.w - n.w) < 1 && Math.abs(p.h - n.h) < 1 ? p : n));
+    };
+    read();
+    if (typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(read);
+    ro.observe(w); ro.observe(h);
+    return () => ro.disconnect();
+  }, [world, hole, key]);
+  return c;
 }
 
 export function Board({ s, cs, send }: ScreenProps) {
@@ -405,7 +425,7 @@ export function Board({ s, cs, send }: ScreenProps) {
   for (const c of cs) if (c.cmd.t === 'open' && c.cmd.screen === 'merc') shown.add(c.id); // level-up stays in Rest (the tray's photos carry no buttons)
 
   // D-1146: the map behind the cards. Each card's number is its place on the board, the same on its pin.
-  const world = useRef<HTMLDivElement>(null), W = useWidth(world);
+  const world = useRef<HTMLDivElement>(null), hole = useRef<HTMLDivElement>(null), W = useWidth(world);
   const [hot, setHot] = useState<string | null>(null), [frame, setFrame] = useState<{ f: View; k: number; H: number } | null>(null);
   const [walk, setWalk] = useState<WalkSpec | null>(null);
   const walking = !!walk && !!sel && walk.key.startsWith(`${sel.id}:`); // the squad is on its way: its route stays lit, whatever the pointer is over
@@ -419,7 +439,8 @@ export function Board({ s, cs, send }: ScreenProps) {
   });
   const litRoute = lit && base != null && cells[lit] != null ? [{ key: lit, from: base, to: cells[lit]!, lit: true }] : [];
   const onFrame = useCallback((f: View, k: number, H: number) => setFrame({ f, k, H }), []);
-  const leaders = useLeaders(world, frame, cells, lit, `${sel?.id ?? ''}:${s.quest.board.length}:${locked.length}`);
+  const layout = `${sel?.id ?? ''}:${s.quest.board.length}:${locked.length}`, clear = useHole(world, hole, layout);
+  const leaders = useLeaders(world, frame, cells, lit, `${layout}:${clear ? `${clear.x},${clear.y},${clear.w},${clear.h}` : ''}`);
   // Send: the send-off on the poster and the squad's walk on the map, at once; the listed Send goes when the send-off is done (a click
   // on the poster or the map skips it). Whatever the player pressed meanwhile stands: the choice goes only while it is still listed.
   const live = useRef({ cs, on: true });
@@ -430,12 +451,11 @@ export function Board({ s, cs, send }: ScreenProps) {
     const mercs = plan.squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m), to = cells[sel.id];
     if (base != null && to != null && mercs.length) setWalk({ key: `${sel.id}:${Date.now()}`, from: base, to, mercs, ms: WALK_MS, label: `${first(s, plan.squad)} walking to ${questRoute(s, sel)?.place.name ?? sel.title}` });
     const go = (): void => { const c = live.current.on ? byId(live.current.cs, 'ok') : undefined; if (c) send(c); };
-    // Send sits low on the screen: bring the map and the poster's stage into view, where the walk and the send-off play
-    const top = world.current?.getBoundingClientRect().top ?? 0;
-    if (top < 0) world.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    // D-1150: on a desktop screen the board fits the window (the walk is in view); a phone scrolls the map's window into view if it is not
+    const hr = hole.current?.getBoundingClientRect();
+    if (hr && (hr.top < 0 || hr.bottom > window.innerHeight)) hole.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     if (brief.current) brief.current.sendOff(go); else go();
   };
-  const H = W && frame ? frame.H : 0;
   return (
     <section className="screen qb-screen">
       <ScreenHead title="Quest board" icon="⚔️" cs={cs} send={send} right={<>
@@ -448,27 +468,36 @@ export function Board({ s, cs, send }: ScreenProps) {
         {!sel && <Act c={skip} send={send} kind="small" testid="skip" tipLines={skip ? [skip.label] : undefined}>Skip</Act>}
       </>} />
       <LibraryGuide s={s} cs={cs} send={send} />
-      <EventBannerBox s={s} cs={cs} send={send} />
-      <div className="qb-world" ref={world} data-testid="board-map">
+      {/* D-1150 (D-1103 point 627): the quests first, the map behind them; the places framed in the window the cards leave open (.qb-hole) */}
+      <div className={`qb-world${sel ? ' picked' : ' list'}`} ref={world} data-testid="board-map">
         {base != null && <MapBand s={s} cells={[base, ...Object.values(cells)]} pins={pins} routes={litRoute} walk={walking ? walk : null}
-          range={bandRange} under={UNDER} onFrame={onFrame} className="qb-mapband" testid="board-band" onClick={() => brief.current?.skip()} homeLabels={W >= 700} />}
+          clear={clear} onFrame={onFrame} className="qb-mapband" testid="board-band" onClick={() => brief.current?.skip()} homeLabels={W >= 700}>
+          {clear && <div className="qb-dim" aria-hidden="true" style={{ left: clear.x, top: clear.y, width: clear.w, height: clear.h }} />}
+        </MapBand>}
         {leaders.length > 0 && <svg className="qb-leaders" aria-hidden="true" data-testid="leaders">
           {leaders.map(l => <line key={l.id} x1={l.x1} y1={l.y1} x2={l.x2} y2={l.y2} className={l.lit ? "lit" : ""} data-leader={l.id} />)}
         </svg>}
         <div className="qb-cards">
-          <div className="qb-mapspace" style={{ height: base != null && H ? H - UNDER : 0 }} />
           {sel ? (
             <>
-              <div className="qb-top">
+              <div className="qb-main">
                 <Poster key={sel.id} s={s} q={sel} n={s.quest.board.indexOf(sel) + 1} picked wide send={send} brief={brief} hot={setHot} />
-                <span className="qb-tabs">{s.quest.board.map((q, i) => (q.id === sel.id ? null : <QuestTab key={q.id} s={s} q={q} n={i + 1} c={pick(q)} send={send} hot={setHot} />))}
-                  {locked.map(l => <LockedCard key={l.difficulty} l={l} small />)}</span>
+                <SquadPanel s={s} q={sel} cs={cs} send={send} onSend={onSend} />
               </div>
-              <SquadPanel s={s} q={sel} cs={cs} send={send} onSend={onSend} />
+              <div className="qb-side">
+                <span className="qb-tabs">{s.quest.board.map((q, i) => (q.id === sel.id ? null : <QuestTab key={q.id} s={s} q={q} n={i + 1} c={pick(q)} send={send} hot={setHot} />))}
+                  {locked.map(l => <LockedCard key={l.difficulty} l={l} small tiny />)}</span>
+                <div className="qb-hole" ref={hole} data-testid="map-window" />
+              </div>
             </>
           ) : (
-            <div className={`qb-posters c${s.quest.board.length}${locked.length ? ' locks' : ''}`}>{s.quest.board.map((q, i) => <Poster key={q.id} s={s} q={q} n={i + 1} picked={false} c={pick(q)} send={send} hot={setHot} />)}
-              {locked.length > 0 && <div className="qb-locks">{locked.map(l => <LockedCard key={l.difficulty} l={l} />)}</div>}</div>
+            <>
+              <div className={`qb-posters c${s.quest.board.length}`}>{s.quest.board.map((q, i) => <Poster key={q.id} s={s} q={q} n={i + 1} picked={false} c={pick(q)} send={send} hot={setHot} />)}</div>
+              <div className="qb-side">
+                {locked.length > 0 && <div className="qb-locks">{locked.map(l => <LockedCard key={l.difficulty} l={l} small />)}</div>}
+                <div className="qb-hole" ref={hole} data-testid="map-window" />
+              </div>
+            </>
           )}
         </div>
       </div>

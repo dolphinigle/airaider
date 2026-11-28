@@ -34,6 +34,24 @@ export function ModChips({ q }: { q: Quest }) {
   ))}</>;
 }
 
+/**
+ * D-1157 (D-1103 point 643: "ONCE the market is build, add a qol where i you missing rss AND the rss is sold in market, for the resarch
+ * button add a button of "purchase and ugprade""): the "Buy & upgrade (N g)" button beside a buy short only of goods the stall sells:
+ * the listed buyAndUpgrade choice (the engine offers it only then), its tip the goods it buys first and their price. Nothing without it.
+ */
+export function TopUpBtn({ c, send, verb = 'upgrade', kind = 'small' }: { c: Choice | undefined; send: Send; verb?: 'upgrade' | 'build'; kind?: string }) {
+  if (!c) return null;
+  const p = c.preview as { stallGold?: number; goods?: { good: string; units: number; gold: number }[] } | undefined, gold = p?.stallGold ?? 0;
+  const lines = (p?.goods ?? []).map(x => `${x.units < 0.1 ? Math.ceil(x.units * 100) / 100 : r1(x.units)} ${x.good}: ${x.gold} g`);
+  return (
+    <span className="topup" data-testid="topup">
+      <ChoiceBtn c={c} send={send} kind={`${kind} topup-btn`} title={verb === 'build' ? 'Buy & build' : 'Buy & upgrade'} more={['Buys the missing goods at the stall first:', ...lines, `then ${verb === 'build' ? 'builds' : 'buys'} it (${gold} g at the stall on top of its cost)`]}>
+        {verb === 'build' ? 'Buy & build' : 'Buy & upgrade'} ({gold} g)
+      </ChoiceBtn>
+    </span>
+  );
+}
+
 export const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
 export const sameSlot = (a: RelicSlotRef | null | undefined, b: RelicSlotRef): boolean => !!a && JSON.stringify(a) === JSON.stringify(b);
 
@@ -54,6 +72,7 @@ export function PlaceBuys({ s, name, cs, send, className }: { s: GameState; name
             <ChoiceBtn c={c} send={send} kind="small go" title={n.line} why={why}>{`Buy ${placeBuyName(name, n.key)}`} <Cost items={n.chips} size="sm" /></ChoiceBtn>
             <span className="pb-line">{n.line}</span>
             {!c && <span className="pb-why" data-testid="place-buy-why">{why}</span>}
+            {!c && <TopUpBtn c={findChoice(cs, 'buyAndUpgrade', x => x.building === name && x.node === n.key)} send={send} />}
           </div>
         );
       })}

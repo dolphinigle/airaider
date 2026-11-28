@@ -66,7 +66,8 @@
 // weight 7; the raid clock at the Prestige held of Lv 6 (73) or a faction below 0 favour; a lost raid 2x its pay): the first change on
 // every seed is the director's week-3 scripted good event gone (seed 1 week 3 start: free.goods; 2 week 3 done: Work Yard +10%; 3 week 3
 // end: a free recruit; 4 week 3 done: Work Yard +10%; 5 week 3 end: a free recruit; 6 week 5 done: its week-3 regional boon touched no card,
-// so week 5's regional danger first); no seed stuck; regenerated.
+// so week 5's regional danger first); no seed stuck; regenerated. Merged with main (D-1150, D-1151 point 628, D-1154 to D-1157): against
+// main's golden the same first changes; regenerated on the merged tree.
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { KINDS, hashOf, playGolden, type Kind, type SeedGolden, type Snap } from './wp-golden-gen';

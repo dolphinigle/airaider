@@ -10,7 +10,7 @@ import {
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, penCap, wardLines, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
-  choices, buildingTree, basePlots, tileView, healFeeText, injuryLabel, worstInjury, forgeOpen,
+  choices, buildingTree, basePlots, tileView, tileWaste, healFeeText, injuryLabel, worstInjury, forgeOpen,
   assignAdd, buildingKey, jobWho, whoRefusedText, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, conditions, effectText, needFree, outputMult, outputWhy, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, studentsOf, teachable, trainerOutput, trainersOf,
   supported, placeBuys, placeBuyName, ladderView,
@@ -87,7 +87,8 @@ const BASE: Render = s => {
     const jobs = jobsLine(s, b), extra = b.rooms.length ? ` · ${b.rooms.filter(r => r.occupant).length}/${b.rooms.length} ${b.name === 'Dormitory' ? 'rooms' : 'cells'}` : '';
     const idle = b.jobs.some(j => j.slots > 0) && !b.jobs.some(j => j.workers.length), key = idle ? '' : keyOf(s, b);
     const plot = b.pos !== i ? ` (plot ${b.pos + 1})` : ''; // a plot shows only off the list's own order (D-0317, show only)
-    return `b${i + 1} ${b.name}${plot} ${pips(b.tier)}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''}${jobs ? ' · ' + jobs : ''}${extra}${idle ? ' · IDLE (no worker: makes nothing)' : ''}${key ? ` · ${key}` : ''}`;
+    const w = tileWaste(s, b.name), waste = w ? ` · ⚠ ${w.short} (b${i + 1}, then tb)` : ''; // D-1154: work past its tiles
+    return `b${i + 1} ${b.name}${plot} ${pips(b.tier)}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''}${jobs ? ' · ' + jobs : ''}${extra}${idle ? ' · IDLE (no worker: makes nothing)' : ''}${key ? ` · ${key}` : ''}${waste}`;
   });
   out.unshift(`${baseBiomeLine(s)} · \`show map\`: this week's quests by region and biome`); // D-1125: the base's biome and its effect
   const idle = idleUnits(s);
@@ -128,6 +129,8 @@ function tileLines(s: GameState, b: BuildingState, cs: Choice[]): string[] {
   const w = Math.max(5, ...v.cells.map(c => lab(c).length)), bar = (x: number): string => '█'.repeat(Math.round(x * 10)) + '░'.repeat(10 - Math.round(x * 10));
   const mode = b.auto && s.base.autoTiles ? 'Auto: lowest stock first until its target' : `Manual${s.base.autoTiles ? '' : '; Auto is a Research unlock'}`;
   const out = [`  Tiles (${mode}): work ${r1(v.used)} of ${v.cells.length} tiles (the workers have ${r1(v.raw)})${v.spare ? ` · unused ${v.spare}` : ''}`];
+  const waste = tileWaste(s, b.name), tb0 = cs.find(c => c.cmd.t === 'buyTile'); // D-1154: work past its tiles, with the buy's id
+  if (waste) out.push(`  ⚠ ${waste.text}${tb0 ? ` [${tb0.id}]` : ' (short of gold)'}`);
   for (const c of v.cells) out.push(`    ${String(c.index + 1).padStart(2)} ${lab(c).padEnd(w)} ${c.good ? bar(c.share) : '          '} ${c.status}${c.workers.length ? ` [${c.workers.map(id => unitName(s, id)).join(', ')}]` : ''}`);
   const tb = cs.find(c => c.cmd.t === 'buyTile');
   out.push(`    + tile ${v.cells.length + 1}: ${v.price} g, starts as ${v.next ?? 'empty'}${tb ? ` [${tb.id}]` : ' (short of gold)'}`);
@@ -164,7 +167,8 @@ function arsenalLines(s: GameState): string[] {
 export function placeBuyLines(s: GameState, name: string, cs: Choice[] = choices(s)): string[] {
   return placeBuys(s, name).map(n => {
     const c = cs.find(x => x.cmd.t === 'buy' && x.cmd.building === name && x.cmd.node === n.key);
-    return `  Buy ${placeBuyName(name, n.key)}: ${n.cost ? costText(n.cost, s) : ''}${c ? ` [${c.id}]` : ` · not now: ${n.why.join('; ') || 'not listed'}`} · ${n.line}`;
+    const tu = c ? undefined : cs.find(x => x.cmd.t === 'buyAndUpgrade' && x.cmd.building === name && x.cmd.node === n.key); // D-1157
+    return `  Buy ${placeBuyName(name, n.key)}: ${n.cost ? costText(n.cost, s) : ''}${c ? ` [${c.id}]` : ` · not now: ${n.why.join('; ') || 'not listed'}`}${tu ? ` · or ${tu.label} [${tu.id}]` : ''} · ${n.line}`;
   });
 }
 

@@ -4,14 +4,14 @@
 // the enemy's face (a number on the board's pins, matching the cards), a small mark on a place won before (the chronicle, D-1121),
 // and the labels laid out last, on top, at least LABEL_MIN_PX on screen and clear of each other (D-1143).
 // Three users, one drawing (MapLayer): the World map screen (the whole map), the quest board's background (MapBand: the base and this
-// week's pins framed, the squad walking out on Send) and the reward's strip (the squad walking home). D-1146 removed the old dispatch
+// week's pins framed in the window the cards leave open, the map on behind them, D-1150; the squad walking out on Send) and the reward's strip (the squad walking home). D-1146 removed the old dispatch
 // walk (a full-screen overlay played after the send-off, in sequence): the walk now plays on the map behind the screen, nothing waits on it.
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode, type RefObject } from 'react';
 import { FACTIONS, FACTION_LAND, MAP_H, MAP_W, cellX, cellY, homeAt, mapView, ownerAt, placeOf, territoryCells, type MapView } from '../../engine/index';
 import { locationAt } from '../../engine/data';
 import type { GameState, Merc } from '../../engine/types';
-import { foeTypeImg, mercFace } from '../look';
+import { foeTypeImg, mercFace, mercPlay } from '../look';
 import { ScreenHead } from './common';
 import type { ScreenProps } from './props';
 import './map.css';
@@ -199,33 +199,41 @@ export function frameFor(cells: number[], W: number, H: number): View {
 /** A cell's middle in the band's pixels. */
 export const toPx = (f: View, k: number, c: number): [number, number] => { const [x, y] = mid(c); return [(x - f.x) * k, (y - f.y) * k]; };
 
-/** A squad on the road: its faces walk from `from` to `to` over `ms`, the front merc first, the rest in a line behind; they stay at the end. */
+/** A squad on the road (D-1150): the units' own sprites (their walk frames, idle once there; the face only for a unit with no
+ *  sheet), small, facing the way they walk, from `from` to `to` over `ms`, the front merc first and the rest in a line behind; they stay at the end. */
 export interface WalkSpec { key: string; from: number; to: number; mercs: Merc[]; ms: number; label: string }
+/** A walker's height on the map, in px: the frame canvas (640 x 512, feet at 98% down, the figure about 87% of it). */
+const WALKER_H = 52;
 function Walkers({ w, f, k }: { w: WalkSpec; f: View; k: number }) {
-  const els = useRef<(HTMLElement | null)[]>([]), [a, b] = [toPx(f, k, w.from), toPx(f, k, w.to)];
+  const els = useRef<(HTMLElement | null)[]>([]), imgs = useRef<(HTMLImageElement | null)[]>([]), [a, b] = [toPx(f, k, w.from), toPx(f, k, w.to)];
   const t0 = useRef(0), skip = useRef(false);
+  const plays = useMemo(() => w.mercs.map(m => ({ walk: mercPlay(m, 'walk'), idle: mercPlay(m, 'idle') })), [w.key]); // eslint-disable-line react-hooks/exhaustive-deps
+  const left = b[0] < a[0];                               // the sheets face right: a squad walking west is mirrored
   useEffect(() => { t0.current = 0; skip.current = false; }, [w.key]);
   useEffect(() => {
     let raf = 0;
     const tick = (now: number): void => {
       if (!t0.current) t0.current = now;
-      const t = skip.current ? 1 : Math.min(1, (now - t0.current) / w.ms);
+      const el0 = now - t0.current, t = skip.current ? 1 : Math.min(1, el0 / w.ms);
       w.mercs.forEach((_, i) => {
         const el = els.current[i]; if (!el) return;
         const u = Math.max(0, Math.min(1, (t * (1 + i * 0.1)) - i * 0.1)), e = u * u * (3 - 2 * u); // each one a step behind the one before
-        const bob = u > 0 && u < 1 ? Math.abs(Math.sin(u * 28)) * -4 : 0;
-        el.style.transform = `translate(${a[0] + (b[0] - a[0]) * e}px, ${a[1] + (b[1] - a[1]) * e + bob}px) translate(-50%, -50%)`;
+        el.style.transform = `translate(${a[0] + (b[0] - a[0]) * e}px, ${a[1] + (b[1] - a[1]) * e}px) translate(-50%, -97%)`;
+        const p = plays[i], im = imgs.current[i], pl = u > 0 && u < 1 ? p?.walk : p?.idle;
+        if (im && pl?.src.length) { const src = pl.src[Math.floor(el0 / pl.ms) % pl.src.length]!; if (!im.src.endsWith(src)) im.src = src; }
       });
-      if (t < 1) raf = requestAnimationFrame(tick);
+      raf = requestAnimationFrame(tick);                    // keeps stepping: the walk frames, then idle at the pin
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
   }, [w.key, a[0], a[1], b[0], b[1]]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <span className="wm-walkers" data-testid="map-walk" data-walk={w.key} aria-label={w.label} title={w.label}>
-      {w.mercs.map((m, i) => { const src = mercFace(m); return (
-        <span key={m.id} className="wm-walker" ref={el => { els.current[i] = el; }} style={{ zIndex: 10 - i, transform: `translate(${a[0]}px, ${a[1]}px) translate(-50%, -50%)` }}>
-          {src ? <img src={src} alt={m.name} draggable={false} /> : <b>{m.name.slice(0, 1)}</b>}
+      {w.mercs.map((m, i) => { const p = plays[i], src = p?.walk?.src[0] ?? p?.idle?.src[0], face = src ? null : mercFace(m); return (
+        <span key={m.id} className={`wm-walker${src ? ' sprite' : ''}${left ? ' left' : ''}`} data-testid="map-walker" ref={el => { els.current[i] = el; }}
+          style={{ zIndex: 10 - i, height: src ? WALKER_H : undefined, transform: `translate(${a[0]}px, ${a[1]}px) translate(-50%, -97%)` }}>
+          {src ? <img ref={el => { imgs.current[i] = el; }} src={src} alt={m.name} draggable={false} onError={e => { const id = p?.idle?.src[0]; if (id && !e.currentTarget.src.endsWith(id)) e.currentTarget.src = id; }} />
+            : face ? <img src={face} alt={m.name} draggable={false} /> : <b>{m.name.slice(0, 1)}</b>}
         </span>
       ); })}
     </span>
@@ -239,31 +247,53 @@ export function bandHeight(cells: number[], W: number, lo: number, hi: number, u
   return Math.round(Math.max(lo, Math.min(hi, (W * (b.y1 - b.y0)) / w + under)));
 }
 
+/** The screen pixels an element spans, both ways (ResizeObserver; 0 until measured). */
+export function useSize(el: RefObject<Element | null>): [number, number] {
+  const [wh, setWh] = useState<[number, number]>([0, 0]);
+  useLayoutEffect(() => {
+    const node = el.current;
+    if (!node) return;
+    const read = (): void => { const r = node.getBoundingClientRect(); if (r.width > 0) setWh(p => (p[0] === r.width && p[1] === r.height ? p : [r.width, r.height])); };
+    read();
+    if (typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(read);
+    ro.observe(node);
+    return () => ro.disconnect();
+  }, [el]);
+  return wh;
+}
+/** A window inside the band, in its pixels: where the places are framed (the part of the board no card covers, D-1150). */
+export interface Clear { x: number; y: number; w: number; h: number }
+/** The least height a window frames the places in (a shorter one lets the frame run on under the cards). */
+const CLEAR_MIN = 120;
+
 /**
- * The map as a band behind a screen (the quest board, the reward): `cells` framed in the band's upper part (the lower `under` pixels go
- * under the cards and only continue the map), the pins, the routes and a squad walking. Its height follows its width and the places
- * (bandHeight, within `lo`-`hi` from `range(W)`). `onFrame` hands the view, scale and height out (the board's leader lines and spacer).
- * Never wider than its container (no sideways scroll).
+ * The map as a band behind a screen. The reward: `cells` framed in the band, its height following its width and the places (bandHeight,
+ * within `lo`-`hi` from `range(W)`). The quest board (D-1150): the band fills its container (the CSS sizes it) and `clear` is the window
+ * the cards leave open; the places are framed in it and the map runs on at the same scale behind the cards. Draws the pins, the routes
+ * and a squad walking; `onFrame` hands the view and scale out (the board's leader lines). Never wider than its container.
  */
-export function MapBand({ s, cells, pins, routes, walk, range, under = 0, homeLabels = true, onFrame, onClick, testid, className = '', children }: {
-  s: GameState; cells: number[]; pins: PinSpec[]; routes?: RouteSpec[]; walk?: WalkSpec | null; range: (W: number) => [number, number]; under?: number;
+export function MapBand({ s, cells, pins, routes, walk, range, clear, homeLabels = true, onFrame, onClick, testid, className = '', children }: {
+  s: GameState; cells: number[]; pins: PinSpec[]; routes?: RouteSpec[]; walk?: WalkSpec | null; range?: (W: number) => [number, number]; clear?: Clear | null;
   homeLabels?: boolean; onFrame?: (f: View, k: number, H: number) => void; onClick?: () => void; testid?: string; className?: string; children?: ReactNode;
 }) {
-  const box = useRef<HTMLDivElement>(null), W = useWidth(box), v = useMemo(() => mapView(s), [s]);
-  const key = cells.join(',');
-  const H = W ? bandHeight(cells, W, ...range(W), under) : 0;
+  const box = useRef<HTMLDivElement>(null), [W, Hb] = useSize(box), v = useMemo(() => mapView(s), [s]);
+  const key = cells.join(','), cl = clear ? `${Math.round(clear.x)},${Math.round(clear.y)},${Math.round(clear.w)},${Math.round(clear.h)}` : '';
+  const H = clear ? Hb : W && range ? bandHeight(cells, W, ...range(W)) : 0;
   const f = useMemo(() => {
     if (!W || !H || !cells.length) return null;
-    const top = frameFor(cells, W, Math.max(60, H - under));
-    return { ...top, h: (top.w * H) / W };                // the same scale on down under the cards
-  }, [W, H, under, key]); // eslint-disable-line react-hooks/exhaustive-deps
+    if (!clear || clear.w < 40) return frameFor(cells, W, H);
+    const ch = Math.max(CLEAR_MIN, clear.h), cy = clear.h < CLEAR_MIN ? Math.max(0, clear.y + clear.h - ch) : clear.y;
+    const win = frameFor(cells, clear.w, ch), k = clear.w / win.w;
+    return { x: win.x - clear.x / k, y: win.y - cy / k, w: W / k, h: H / k }; // the same scale on behind the cards
+  }, [W, H, key, cl]); // eslint-disable-line react-hooks/exhaustive-deps
   const k = f && W ? W / f.w : 0;
   useEffect(() => { if (f && onFrame) onFrame(f, k, H); }, [f?.x, f?.y, f?.w, f?.h, k, H]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
-    <div ref={box} className={`wm-band ${className}`} data-testid={testid} style={{ height: H || undefined }} onClick={onClick}>
+    <div ref={box} className={`wm-band ${className}`} data-testid={testid} style={clear ? undefined : { height: H || undefined }} onClick={onClick}>
       {f && <MapLayer v={v} view={f} k={k} pins={pins} routes={routes} homeLabels={homeLabels} />}
-      {f && walk && <Walkers w={walk} f={f} k={k} />}
       {children}
+      {f && walk && <Walkers w={walk} f={f} k={k} />}
     </div>
   );
 }

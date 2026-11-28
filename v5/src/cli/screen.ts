@@ -162,7 +162,7 @@ export function renderScreen(s: GameState, cs: Choice[], view?: string[]): strin
  * buys (the designer, 2026-11-20: a room, a cell or a Job's place is bought from the building itself too; the GUI cards show the same).
  */
 const CARD_SCREENS = new Set(['building', 'dorm', 'cells']);
-export const textChoices = (s: GameState): Choice[] => choices(s).filter(c => !(CARD_SCREENS.has(s.screen.name) && c.cmd.t === 'buy' && !isPlaceNode(c.cmd.building, c.cmd.node)));
+export const textChoices = (s: GameState): Choice[] => choices(s).filter(c => !(CARD_SCREENS.has(s.screen.name) && (c.cmd.t === 'buy' || (c.cmd.t === 'buyAndUpgrade' && c.cmd.node != null)) && !isPlaceNode(c.cmd.building, c.cmd.node!))); // D-1157: its buy-and-upgrade beside it
 
 /**
  * `show <screen>` (ui-ai.md Open details): open a screen by name with the listed choices the GUI sends: `back` for the screen's

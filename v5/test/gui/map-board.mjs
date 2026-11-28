@@ -1,9 +1,10 @@
-// GUI check (D-1146, D-1103 point 615): the quest board sits on the world map. Loads map-board-save.ts's game (a week on the board,
-// nothing picked) and checks, at 1366 wide and at phone widths 390 and 700: the map band behind the cards, one pin a card with the
-// same number (the card names its place, direction and distance in words), a leader line a card on the wide screen, no sideways
-// scroll; then picks a card (its pin and route light up), sends it (the squad's faces walk on the map while the board stays usable,
-// no overlay; the base opens after the send-off), and plays the week to the reward (the walk home on the map strip, its words).
-//   npx tsx test/gui/map-board-save.ts <dir> 1   (then)   npx vite --port 5199 --strictPort &   node test/gui/map-board.mjs [--url ...] [--save <dir>/map-board.json]
+// GUI check (D-1146, D-1150; D-1103 points 615, 627-628): the quest board on the world map. Loads map-board-save.ts's game (a week on
+// the board, nothing picked) and checks: the quests come first and the map lies behind the whole board, its places framed in the window
+// the cards leave open; one pin a card with the same number (the card names its place, direction and distance in words), a leader line a
+// card on a wide screen; no page scrolling at 1366x768 and 1920x1080 (nothing picked and picked: Send in view), no sideways scroll at
+// 1024 and 390; then picks a card (its pin and route light up), sends it (the squad walks on the map as sprites, in view between the
+// cards, while the board stays usable, no overlay; the base opens after the send-off), and plays the week to the reward (--home).
+//   npx tsx test/gui/map-board-save.ts <dir> 1   (then)   npx vite --port 5199 --strictPort &   node test/gui/map-board.mjs [--url ...] [--save <dir>/map-board.json] [--home]
 // The AI stays off (the proxy is blocked): no model calls. Exits 1 on a failed check or a console error.
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -51,17 +52,31 @@ const numbers = page => page.evaluate(() => ({
   words: [...document.querySelectorAll('[data-testid="card-place"]')].map(e => e.textContent ?? ''),
   leaders: document.querySelectorAll('[data-testid="leaders"] line').length,
   sideways: document.documentElement.scrollWidth - window.innerWidth,
+  scroll: document.scrollingElement.scrollHeight - document.scrollingElement.clientHeight,
 }));
+/** D-1150: the layout: the first card's and the map window's boxes, the band against the board, the pins inside the window. */
+const layout = page => page.evaluate(() => {
+  const r = e => { const b = e?.getBoundingClientRect(); return b ? { l: b.left, t: b.top, r: b.right, b: b.bottom } : null; };
+  const world = r(document.querySelector('[data-testid="board-map"]')), band = r(document.querySelector('[data-testid="board-band"]')), hole = r(document.querySelector('[data-testid="map-window"]'));
+  const card = r(document.querySelector('[data-testid="poster"]')), send = r(document.querySelector('[data-testid="squad-send"]'));
+  const pins = [...document.querySelectorAll('[data-testid="board-band"] [data-testid="map-pin"] .wm-ring')].map(r);
+  const inHole = hole && pins.every(p => { const x = (p.l + p.r) / 2, y = (p.t + p.b) / 2; return x >= hole.l - 2 && x <= hole.r + 2 && y >= hole.t - 2 && y <= hole.b + 2; });
+  return { world, band, hole, card, send, inHole, vh: window.innerHeight };
+});
 const sameSet = (a, b) => a.length === b.length && [...a].sort().join() === [...b].sort().join();
 
 // ---------------------------------------------------------------- wide
 {
-  const { ctx, page } = await open(1366, 900);
-  const n = await numbers(page);
+  const { ctx, page } = await open(1366, 768);
+  const n = await numbers(page), L = await layout(page);
   check(n.cards.length >= 3 && sameSet(n.cards, n.pins), `one pin a card, matched by number (cards ${n.cards.join(',')} · pins ${n.pins.join(',')})`);
   check(n.words.every(w => /leagues|beside the base/.test(w) && /of the base|beside/.test(w)), `each card names its place, direction and distance (${n.words[0]})`);
   check(n.leaders === n.cards.length, `a leader line a card (${n.leaders})`);
   check(n.sideways <= 0, `no sideways scroll (${n.sideways})`);
+  check(n.scroll <= 0, `1366x768: the board fits the window, no page scrolling (${n.scroll})`);
+  check(!!L.card && !!L.world && L.card.t - L.world.t < 24, 'the quests come first, at the top of the board');
+  check(!!L.band && !!L.world && Math.abs(L.band.t - L.world.t) < 2 && Math.abs(L.band.b - L.world.b) < 2, 'the map lies behind the whole board');
+  check(!!L.hole && L.hole.b - L.hole.t >= 100 && L.inHole, `the base and the pins sit in the map's open window (${L.hole ? Math.round(L.hole.b - L.hole.t) : 0} px tall)`);
   await page.screenshot({ path: join(OUT, 'map-board-wide.png') });
   // the standalone World map is drawn by the same code
   await page.locator('[data-testid="map-open"]').click();
@@ -77,7 +92,9 @@ const sameSet = (a, b) => a.length === b.length && [...a].sort().join() === [...
     route: document.querySelectorAll('[data-testid="board-band"] [data-testid="map-route"]').length, litLeader: document.querySelectorAll('[data-testid="leaders"] line.lit').length }));
   check(!!lit.pin && lit.pin === lit.card, `the picked card's pin lights up (pin ${lit.pin}, card ${lit.card})`);
   check(lit.route === 1 && lit.litLeader === 1, 'its route from the base and its leader line are lit');
-  await page.screenshot({ path: join(OUT, 'map-board-picked.png'), fullPage: true });
+  const P = await layout(page), np = await numbers(page);
+  check(np.scroll <= 0 && !!P.send && P.send.b <= P.vh, `1366x768 picked: no page scrolling, Send in view (${np.scroll})`);
+  await page.screenshot({ path: join(OUT, 'map-board-picked.png') });
   // Send: the faces walk on the map at once, no overlay; the board stays live until the send-off ends
   await page.locator('[data-testid="squad-send"]').click();
   const walking = await page.waitForSelector('[data-testid="board-band"] [data-testid="map-walk"]', { timeout: 1500 }).then(() => true, () => false);
@@ -90,7 +107,14 @@ const sameSet = (a, b) => a.length === b.length && [...a].sort().join() === [...
     return { overlay: !!document.querySelector('.wm-walk, [data-testid="map-walk"].fixed'), tabFree: !r || !hit || !!hit.closest('[data-testid="quest-tab"]'), walkers, band: document.querySelector('[data-testid="board-band"]')?.getBoundingClientRect().top ?? -1 };
   });
   check(!live.overlay && live.tabFree, 'nothing covers the board while they walk (no overlay)');
-  check(live.walkers.length > 0 && live.band >= 0, `the walkers are on screen, the map in view (top ${Math.round(live.band)})`);
+  check(live.walkers.length > 0, `the walkers are on the map (${live.walkers.length})`);
+  const seen = await page.evaluate(() => [...document.querySelectorAll('[data-testid="map-walker"]')].map(e => {
+    const b = e.getBoundingClientRect(), img = e.querySelector('img'), x = (b.left + b.right) / 2, y = b.top + b.height * 0.6;
+    const hit = x > 0 && y > 0 && x < window.innerWidth && y < window.innerHeight ? document.elementFromPoint(x, y) : null;
+    return { sprite: e.classList.contains('sprite') && /-(walk|walk-b|idle|idle-b)\.webp$/.test(img?.getAttribute('src') ?? ''), shown: !!hit?.closest('[data-testid="board-band"]') };
+  }));
+  check(seen.length > 0 && seen.every(w => w.sprite), `the squad walks as its sprites, not faces (${seen.length})`);
+  check(seen.length > 0 && seen.every(w => w.shown), 'the walkers are in view and no card covers them');
   await page.screenshot({ path: join(OUT, 'map-board-walk.png') });
   const t0 = Date.now();
   await page.waitForSelector('.tile', { timeout: 15000 });
@@ -106,6 +130,7 @@ const sameSet = (a, b) => a.length === b.length && [...a].sort().join() === [...
     if (await page.locator('[data-testid="run-end"]').count()) await page.locator('[data-testid="run-end"]').click();
     const home = await page.waitForSelector('[data-testid="walk-home"] [data-testid="map-walk"]', { timeout: 10000 }).then(() => true, () => false);
     check(home, 'the reward: the squad walks home on the map strip');
+    check(await page.locator('[data-testid="walk-home"] [data-testid="map-walker"].sprite').count() > 0, 'the walk home shows the sprites');
     check(/Back from .+(leagues|beside)/.test(await page.locator('[data-testid="home-where"]').innerText()), 'the walk home in words');
     await page.waitForTimeout(1500);
     await page.screenshot({ path: join(OUT, 'map-board-home.png') });
@@ -113,15 +138,29 @@ const sameSet = (a, b) => a.length === b.length && [...a].sort().join() === [...
   await ctx.close();
 }
 
-// ---------------------------------------------------------------- phone widths: stacked cards, numbers match, no sideways scroll
-for (const w of [390, 700]) {
-  const { ctx, page } = await open(w, 844);
+// ---------------------------------------------------------------- a big window: still one screen, nothing picked and picked
+{
+  const { ctx, page } = await open(1920, 1080);
+  check((await numbers(page)).scroll <= 0, '1920x1080: the board fits the window');
+  await page.locator('[data-testid="poster"]').first().click();
+  await page.locator('[data-testid="squad-fill"]').click();
+  await page.waitForTimeout(500);
+  const P = await layout(page);
+  check((await numbers(page)).scroll <= 0 && !!P.send && P.send.b <= P.vh && P.inHole, '1920x1080 picked: one screen, Send in view, the pins in the window');
+  await page.screenshot({ path: join(OUT, 'map-board-1920.png') });
+  await ctx.close();
+}
+
+// ---------------------------------------------------------------- narrower: stacked cards, numbers match, no sideways scroll
+for (const w of [390, 1024]) {
+  const { ctx, page } = await open(w, w === 1024 ? 768 : 844);
   const n = await numbers(page);
   check(sameSet(n.cards, n.pins), `${w} px: pins and cards match by number`);
   check(n.sideways <= 0, `${w} px: no sideways scroll (${n.sideways})`);
   const band = await page.locator('[data-testid="board-band"]').boundingBox();
   check(!!band && band.width <= w, `${w} px: the map band fits the width (${Math.round(band?.width ?? 0)})`);
-  if (w === 390) await page.screenshot({ path: join(OUT, 'map-board-390.png'), fullPage: true });
+  check((await layout(page)).inHole, `${w} px: the pins in the map's window`);
+  await page.screenshot({ path: join(OUT, `map-board-${w}.png`), fullPage: true });
   await page.locator('[data-testid="poster"]').first().click();
   await page.waitForTimeout(500);
   check((await numbers(page)).sideways <= 0, `${w} px picked: no sideways scroll`);

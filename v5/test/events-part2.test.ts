@@ -11,7 +11,7 @@ import { EMBASSY, FACTIONS, favourKey, standingWeek } from '../src/engine/factio
 import { ESCAPE, EVENT_BY_ID, drawEvents, eventsWeek, fit, paperLines, paperView, raidTake, threatLine, threatStart } from '../src/engine/events';
 import { makeBoard } from '../src/engine/quest';
 import { worldLevel, worldSquad } from '../src/engine/quest/board';
-import { moodletRows } from '../src/engine/relations';
+import { moodletRows, opinion, postRelationshipNotice } from '../src/engine/relations';
 import { genderOf, raceOf } from '../src/engine/relations/kin';
 import { aiRequests } from '../src/engine/text';
 import { renderScreen } from '../src/cli/screen';
@@ -78,7 +78,7 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     const m = s.roster.mercs[0]!;
     expect([15, 16, 20, 23, 24].map(w => moodletRows(m, w).find(r => r.kind === 'raided')?.points ?? 0)).toEqual([0, -10, -5, -1.25, 0]);
     // point 515: a poor company pays it all, into debt
-    const p = raidReady(3, 12); threatStart(p, []); p.gold = 20; p.week = 15; eventsWeek(p, [], []); // D-1153: 20 held (was 40), under the 2x take
+    const p = raidReady(3, 12); threatStart(p, []); p.gold = 20; p.week = 15; eventsWeek(p, [], []); // D-1153: 20 held, under the 2x take (34)
     expect(p.gold).toBe(20 - RAIDED_TAKE);
     expect(posts(p, /^threat\.raided$/)[0]!.line).toBe(`The raiders came unopposed and took ${RAIDED_TAKE} gold (the company held 20: it is ${RAIDED_TAKE - 20} gold in debt). Everyone is Raided (−10 Morale points, fading over 8 weeks).`);
   });
@@ -219,6 +219,36 @@ describe('D-1127 merc moments (point 492)', () => {
   });
 });
 
+describe('D-1155 the moment of the week says what it changed (D-1103 point 639)', () => {
+  /** A week-1 moment between the first two mercs (`ops` their opinion moodlets, the moment's own last), read on the week-2 paper. */
+  function moment(good: boolean, ops: [number, number][], tip?: string) {
+    const s = newGame({ seed: 5 });
+    const [x, y] = s.roster.mercs.map(m => m.id) as [string, string], [a, b] = x < y ? [x, y] : [y, x];
+    s.relations!.pairs[`${a}|${b}`] = { a, b, ops, status: 0 };
+    s.relations!.week = [{ week: 1, a, b, good, where: 'building', at: 'Farm' }];
+    if (tip) postRelationshipNotice(s, tip, [a, b]);
+    eventsWeek(s, [], []);
+    s.week = 2;
+    const ma = s.roster.mercs.find(m => m.id === a)!, mb = s.roster.mercs.find(m => m.id === b)!;
+    return { s, v: paperView(s).moment!, op: Math.round(opinion(s, ma, mb)) };
+  }
+  it('the shown change is the interaction\'s recorded opinion moodlet, the opinion now the unit card\'s; a tie it tipped is named', () => {
+    const up = moment(true, [[1, P.relations.size]], 'friend');
+    expect(up.v.change).toMatchObject({ points: P.relations.size, now: up.op, tie: { text: 'became friends', good: true } });
+    expect(up.v.change!.text).toBe(`Opinion of each other: ▲ +6 (now ${up.op > 0 ? '+' : ''}${up.op}); they became friends.`);
+    expect(paperLines(up.s)).toContain(`  ${up.v.change!.text}`);
+    const down = moment(false, [[1, -P.relations.size]], 'rival');
+    expect(down.v.change).toMatchObject({ points: -P.relations.size, now: down.op, tie: { text: 'became rivals', good: false } });
+    expect(down.v.change!.text).toMatch(/^Opinion of each other: ▼ -6 \(now -?\d+\); they became rivals\.$/);
+    // no tie tipped: the change alone; a pair held at +100 by older moodlets: no change
+    expect(moment(true, [[1, P.relations.size]]).v.change!.tie).toBe(null);
+    const top = moment(true, Array.from({ length: 30 }, () => [1, P.relations.size] as [number, number]));
+    expect([top.v.change!.points, top.v.change!.now, top.v.change!.text]).toEqual([0, 100, 'Opinion of each other: no change (now +100).']);
+    // the interaction's moodlet gone (or the record): no line
+    expect(moment(true, []).v.change).toBe(null);
+  });
+});
+
 describe('D-1127 relationships (point 491)', () => {
   it('the wedding is forecast by the engagement: on the paper\'s Coming up and the calendar', () => {
     const s = newGame({ seed: 5 });
@@ -310,9 +340,10 @@ describe('D-1127 text-playable: the threat card on the board and the paper', () 
 
 // ------------------------------------------------------------ the golden values (fixed seeds)
 const RAID_NEXT = 23; // week 12 + int(10, 14) on the threats' stream (point 515)
-const RAID_LINE = 'THREAT RAID: due in 3 weeks, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 36 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)';
-const RAIDED_TAKE = 36; // its pay 18 x 2 (D-1153, D-1103 point 638; was 42, 18 x 2.33 rolled in 2-3x)
-const RAIDED_LINE = 'The raiders came unopposed and took 36 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';
+const RAID_LINE = 'THREAT RAID: due in 3 weeks, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 34 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)';
+// D-1153 (D-1103 point 638): 2x the card's pay, 17 (its budget 18 x the quest's own roll 0.958, D-1103 point 628); was 40, 17 x 2.33 rolled in 2-3x
+const RAIDED_TAKE = 34;
+const RAIDED_LINE = 'The raiders came unopposed and took 34 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';
 const DEBT_COUNTS = [360, 26, 13]; // 26 cards in 360 weeks (1 in 15 of the weeks with none up: D-1129, R113; was 24 at 1 in 18), 13 with the weird mod
 const SOLO_N = 37;
 const SOLO_FIRST: [number, string, string][] = [[2, 'solo.comrade', 'm3'], [3, 'solo.comrade', 'm1'], [7, 'solo.comrade', 'm2'], [8, 'solo.comrade', 'm3']];
@@ -321,8 +352,8 @@ const MOMENT_PAPER: string[] = ['MOMENT OF THE WEEK (Hugh Blackwell and Ines Ash
 const MOOD_COUNTS = [596, 51, 50]; // 101 in the 564 weeks from week 10: 0.18 a week, the one roll's mood side (D-1153, D-1103 point 635: one random roll a week from week 10; was 64 / 50 on D-1127's own mood roll from week 6)
 const STANDING_LINE = 'Elven Woods favour reached 20: their quests and requests open; their free lane: a 2½★ unit of their people every 10.5 weeks, or a blueprint.';
 const RAID_PAPER: string[] = [
-  `  [BAD] Raiders Sighted ★★★: Bandits are gathering to raid the fort. Their camp is on the board ("Raiders' camp at the robbers' woods"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 36 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks).`,
-  `  Y2 Summer 1 (in 3 weeks): Deadline: Raiders' camp at the robbers' woods: if left or lost: the raiders take 36 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)`,
+  `  [BAD] Raiders Sighted ★★★: Bandits are gathering to raid the fort. Their camp is on the board ("Raiders' camp at the robbers' woods"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 34 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks).`,
+  `  Y2 Summer 1 (in 3 weeks): Deadline: Raiders' camp at the robbers' woods: if left or lost: the raiders take 34 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)`,
 ];
 const COMPANY_NOTICES: string[] = [
   "co.skill_star notice 2 p2: Ines Ashford's Nature reached 2★.",

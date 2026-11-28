@@ -6,6 +6,7 @@ import { BATTLE_ITEM, type SkillName } from '../data';
 import { answers } from './items';
 import { bestSkill } from '../roster';
 import { injuryWords } from './foresee';
+import { checkChance, checker } from './run';
 
 /** The nodes that may speak: the line before its treasure node (D-1103 point 153: the treasure has no roll and no bubble). */
 export const speakingLength = (q: { nodes: readonly { kind: string }[] }): number => q.nodes.filter(n => n.kind !== 'treasure').length;
@@ -21,8 +22,24 @@ export function speakingNodes(seed: number, q: { id: string; nodes: readonly { k
   const n = speakingLength(q), checks = q.nodes.slice(0, n).flatMap((x, i) => (x.kind === 'check' ? [i] : []));
   return [...new Set([...dialogueNodes(seed, q.id, n), ...checks])].sort((a, b) => a - b);
 }
-/** A check's stock before line when the AI is off: the merc names what they set to (point 312: the check gets a bit of story). */
-const CHECK_BEFORE = ['Let me have a look at {c}.', 'Leave {c} to me.', 'Give me a moment with {c}.', 'I can deal with {c}.', "Cover me. I'll see to {c}."];
+/** D-1156 (D-1103 point 640): a check's pass chance as a word band, P.ai.oddsBands' floors in order; the run call and the stock lines read it. */
+export const ODDS_WORDS = ['very likely', 'likely', 'a toss-up', 'unlikely', 'a long shot'] as const;
+export type OddsWord = typeof ODDS_WORDS[number];
+export const oddsWord = (p: number): OddsWord => { const i = P.ai.oddsBands.findIndex(f => p >= f - 1e-9); return ODDS_WORDS[i < 0 ? ODDS_WORDS.length - 1 : i]!; };
+/** The check's band for the merc who will face it: the squad's best at the skill (run's checker) at the engine's own odds, its packed item counted. */
+export function checkOdds(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'items'>, skill: SkillName): OddsWord {
+  const m = checker(run.squad.map(id => findMerc(s, id)).filter((x): x is Merc => !!x), skill);
+  return oddsWord(m ? checkChance(m, skill, run.quest.level, run.items?.[m.id]) : 0);
+}
+/** A check's stock before line when the AI is off, by its band (D-1156): the merc names what they set to (point 312: the check gets a
+ *  bit of story), as sure or as worried as the odds. */
+export const CHECK_BEFORE: Record<OddsWord, readonly string[]> = {
+  'very likely': ['Leave {c} to me.', 'I can deal with {c}.', '{c}? Easy. Stand back.', "I've seen worse than {c}.", 'Watch this. {c} is nothing.', "Give me a second. I've got {c}."],
+  likely: ['Let me have a look at {c}.', "Cover me. I'll see to {c}.", 'Give me a moment with {c}.', 'I think I can handle {c}.', '{c}. Should be fine.', "Hold on. I'll try {c}."],
+  'a toss-up': ['I might manage {c}.', '{c} looks tricky. I can try.', 'Could go either way with {c}.', '{c}. Hmm. Maybe.', 'Not sure about {c}. Here goes.', "I'll give {c} a go."],
+  unlikely: ["I don't like the look of {c}.", "I'll try {c}. Don't count on it.", '{c} looks hard. Wish me luck.', '{c}? This could go wrong.', 'Step back. {c} might go badly.', "Not my thing, {c}. I'll try."],
+  'a long shot': ["I don't think I can handle {c}.", "{c}? This won't go well.", "Pray for me. I'm trying {c}.", 'Why is it always me? {c}, then.', "I've no idea how {c} works.", 'This is hopeless. Trying {c} anyway.'],
+};
 
 /** The before lines' fallbacks (D-0358, D-0599: the plan-time call writes these; the lines after a node are stockAfter's or the
  *  departure call's). Built lazily; a run already holding AI text is never rebuilt. */
@@ -34,13 +51,13 @@ export function ensureDialogue(s: GameState, run: Run): void {
     const node = run.quest.nodes[i]!, key = `${s.seed}:${run.quest.id}:${i}:voice`;
     const d: EncounterDialogue = node.kind === 'fight'
       ? { before: [{ speaker: first, text: node.boss ? "That's the one we're here for." : hashPick(key, ['Stay close.', 'Here they come.', 'Watch the flank.']) }] }
-      : { before: [{ speaker: 'actor', text: checkBefore(key, node.kind === 'check' ? node.place : '') }] };
+      : { before: [{ speaker: 'actor', text: node.kind === 'check' ? checkBefore(key, node.place, checkOdds(s, run, node.skill)) : checkBefore(key, '', 'likely') }] };
     run.dialogue[i] = d;
   }
 }
 
 /** "the jammed winch" from a curio's name ("Jammed winch"); with no name, "this". */
-const checkBefore = (key: string, place: string): string => { const c = place ? `the ${place.charAt(0).toLowerCase()}${place.slice(1)}` : 'this'; const t = hashPick(key, CHECK_BEFORE).replace('{c}', c); return t.charAt(0).toUpperCase() + t.slice(1); };
+const checkBefore = (key: string, place: string, odds: OddsWord): string => { const c = place ? `the ${place.charAt(0).toLowerCase()}${place.slice(1)}` : 'this'; const t = hashPick(key, CHECK_BEFORE[odds]).replace('{c}', c); return t.charAt(0).toUpperCase() + t.slice(1); };
 
 /** D-0599: a merc as the squad calls it: the first name, the full name when a squadmate shares it */
 export function callName(s: GameState, squad: readonly string[], id: string): string {
@@ -60,7 +77,7 @@ const same = (a: NodeFacts | undefined, b: NodeFacts | undefined): boolean => !!
  * D-0599: the stock lines after a node, keyed by what happened there, hashed (no rng). `by`: who says it: 'self' the merc the fact
  * is about, 'mate' a living squadmate (to them, {n} their first name), 'any' a living merc. Flavor only (D-0467).
  */
-const AFTER: Record<string, { by: 'self' | 'mate' | 'any'; lines: readonly string[] }> = {
+export const AFTER: Record<string, { by: 'self' | 'mate' | 'any'; lines: readonly string[] }> = {
   down: { by: 'mate', lines: ['{n}! Stay with me!', 'Get up, {n}!', "Easy, {n}. I've got you.", "{n}'s down! Cover them!", 'Breathe, {n}. Just breathe.'] },
   hurt: { by: 'self', lines: ['That one went deep.', "Ow. That'll scar.", "I'm hurt. I can still walk.", 'That really hurts.', 'Somebody hold this shut.'] },
   killer: { by: 'self', lines: ["Got it! It's over.", "That's the one we came for.", 'Down it goes.', "Done. It's dead.", 'Is it dead? Good.'] },
@@ -70,18 +87,28 @@ const AFTER: Record<string, { by: 'self' | 'mate' | 'any'; lines: readonly strin
   slow: { by: 'any', lines: ['That took forever.', 'My arms are dead.', 'They just kept coming.', 'Finally. That dragged on.', "Long fight. I'm spent."] },
   win: { by: 'any', lines: ['Still standing. Good.', "That's that.", 'On we go.', 'Not bad at all.', 'Keep moving.'] },
   cut: { by: 'any', lines: ['Get back!', 'Fall back, now!', 'Out! Everyone out!', 'Pull back!', 'Run!'] },
-  pass: { by: 'self', lines: ['That should do it.', 'There we go.', 'Easy enough.', 'Done. Move on.', 'Told you I could.'] },
-  fail: { by: 'self', lines: ["That didn't work.", 'Well, that went badly.', 'Sorry. I messed that up.', "Don't look at me like that.", 'Blast it all.'] },
-  ends: { by: 'self', lines: ["That's as far as we go.", 'No way through. We turn back.', "I'm sorry. That's the end of it.", "It's no use. We're done.", 'That ends it, then.'] },
+  // D-1156 (the designer: "it feels a bit samey"): a check's lines by its odds, eight each: a pass as expected or a long shot made, a fail
+  // at long odds or a sure thing missed
+  pass: { by: 'self', lines: ['That should do it.', 'There we go.', 'Easy enough.', 'Done. Move on.', 'Told you I could.', 'Nothing to it.', "Right. That's done.", 'Good. Next.'] },
+  passLucky: { by: 'self', lines: ["I can't believe that worked.", 'Did that just work?', 'Ha! Lucky me.', "Don't ask me how.", 'Well, would you look at that.', 'I got it? I got it!', "Pure luck. I'll take it.", 'Never doing that again.'] },
+  fail: { by: 'self', lines: ["That didn't work.", 'Well, that went badly.', 'Sorry. I messed that up.', "Don't look at me like that.", 'Blast it all.', 'I knew it. Too hard.', 'Worth a try, I guess.', 'Not my kind of work.'] },
+  failShock: { by: 'self', lines: ['How did I miss that?', 'That should have worked.', "I don't get it. That was easy.", 'Ugh. Stupid mistake.', 'Nobody saw that, right?', 'My hands slipped. Sorry.', 'I had it. I really did.', 'Not like me at all.'] },
+  ends: { by: 'self', lines: ["That's as far as we go.", 'No way through. We turn back.', "I'm sorry. That's the end of it.", "It's no use. We're done.", 'That ends it, then.', "We can't get past. Turn around.", 'Back the way we came, then.', "That's it. We go home."] },
   // designer 2026-11-20: a packed battle item took effect, said by its carrier
   item: { by: 'self', lines: ['Good thing I packed this.', 'Knew that would come in handy.', 'Glad I brought that along.', 'That kit paid for itself.', 'Told you it was worth packing.'] },
 };
+/** D-1156: a check's after table by how it went against its odds: a pass at unlikely or worse is lucky, a fail at likely or better a shock */
+export function checkLine(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'items'>, f: NodeFacts): 'pass' | 'passLucky' | 'fail' | 'failShock' | 'ends' {
+  if (f.ends) return 'ends';
+  const at = ODDS_WORDS.indexOf(checkOdds(s, run, f.skill as SkillName));
+  return f.passed ? (at >= 3 ? 'passLucky' : 'pass') : at <= 1 ? 'failShock' : 'fail';
+}
 /** One or two stock bubbles for a node's facts (a fact's merc gone, or no squadmate to say it, passes it to the next). A death or a
  *  down comes first; a once-a-quest item used up after the boss's killer, an item that just fired (a bomb, a poison) after the top hitter. */
 export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
   const alive = run.squad.filter(id => findMerc(s, id)), key = `${s.seed}:${run.quest.id}:${f.index}`;
   const name = (id: string): string => callName(s, run.squad, id);
-  const facts: [string, string][] = f.kind === 'check' ? [[f.passed ? 'pass' : f.ends ? 'ends' : 'fail', f.actor ?? '']]
+  const facts: [string, string][] = f.kind === 'check' ? [[checkLine(s, run, f), f.actor ?? '']]
     : f.outcome === 'wipe' || f.outcome === 'stall' ? (f.down ?? []).map(d => ['hurt', d.unit] as [string, string]).concat([['cut', '']])
     : [
       ...(f.down ?? []).flatMap((d): [string, string][] => [['down', d.unit], ['hurt', d.unit]]),

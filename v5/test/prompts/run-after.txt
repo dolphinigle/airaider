@@ -1,15 +1,15 @@
 === system
 Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
 
-The lines below say what happened at each step listed. after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A merc who went down still talks, hurt; a merc who died says nothing after that. After a check, whoever tried it says how it went with that thing.
+The lines below say what happened at each step listed. after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A merc who went down still talks, hurt; a merc who died says nothing after that. After a check, whoever tried it says how it went with that thing, given its odds.
 
 speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
 
 In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.
 
 Examples from another quest:
-n2 (room "Old mill": Locked chest, a Roguery check): Umber tried it and failed: the prize is lost, the quest goes on. Umber: Blasted lock. Sorry.
-n3 (room "Cellar": Rotten stair, an Athletics check): Isolde tried it and pulled it off: the way is open. Isolde: Held my weight. Come on.
+n2 (room "Old mill": Locked chest, a Roguery check. Odds: unlikely): Umber tried it and failed: the prize is lost, the quest goes on. Umber: Blasted lock. Knew it.
+n3 (room "Cellar": Rotten stair, an Athletics check. Odds: likely): Isolde tried it and pulled it off: the way is open. Isolde: Held my weight. Come on.
 Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.
 
 === user
@@ -17,7 +17,7 @@ Quest: Hunt in the old gods' shrine. Insects gather near the old gods' shrine.
 Place: the old gods' shrine. Weather: cold snap. Foes: Insects (insects and arachnids: carapace walls, stingers, venom sacs).
 Mercs:
 m1 Ines Ashford: Hot-blooded; Brave, Proud.
-n1 (room "Shrine stairway": Coin-filled stone lantern, a Lore check): Ines tried it and failed: the prize is lost, the quest goes on.
+n1 (room "Shrine stairway": Coin-filled stone lantern, a Lore check. Odds: a long shot): Ines tried it and failed: the prize is lost, the quest goes on.
 n2 (room "Inner sanctum": fight with Elite Insect Balanced Fighter): won.
 End: the quest was done; brought home part of the purse.
 Home talk, m1: what they want back at the fort.

@@ -1,19 +1,21 @@
 // D-1126: the week's paper, the Conditions panel and the calendar, plain and readable (the layout goes to playtest). Each reads the
 // engine's views only (paperView, conditions, yearView); the CLI prints the same reads (paperLines, conditionLines, calendarLines).
 
-import { aheadView, conditions, effectText, nextThreat, paperView, yearView, type AheadCell, type ConditionView } from '../../engine/index';
-import { ScreenHead } from './common';
+import { aheadView, conditions, effectText, eventBanner, nextThreat, paperView, yearView, type AheadCell, type ConditionView } from '../../engine/index';
+import { ScreenHead, eventPath } from './common';
 import type { ScreenProps } from './props';
 import type { Merc } from '../../engine/types';
+import type { MomentChange } from '../../engine/index';
 import { unitById } from '../look';
-import { MomentScene, PAIR_MARKS, soloMark } from './MomentScene';
+import { MomentScene, PAIR_MARKS, SaysLine, soloMark } from './MomentScene';
+import type { PaperItem } from '../../engine/events/paper';
 import './paper.css';
 
 const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
 
 /** The week's paper: front page, this week, coming up, abroad, in the company. */
-export function Paper({ s, cs, send, prefs }: ScreenProps) {
-  const v = paperView(s), speed = prefs.speed;
+export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
+  const v = paperView(s), speed = prefs.speed, banner = eventBanner(s);
   // D-1147: a moment's units for its scene (a merc who has since left has no sprite: the line alone stands)
   const units = (ids: string[] | undefined): Merc[] => (ids ?? []).map(id => unitById(s, id)).filter((m): m is Merc => !!m);
   const pair = v.moment && v.moment.ids.length === 2 ? units(v.moment.ids) : [];
@@ -38,7 +40,9 @@ export function Paper({ s, cs, send, prefs }: ScreenProps) {
           <article key={i} className={`pp-head ${f.good === false ? 'bad' : 'good'}`}>
             <h4>{f.title} <span className="pp-star">{STAR(f.star)}</span></h4>
             <p>{f.line}{f.gave ? ` ${f.gave}` : ''}</p>
-            {f.comment && <p className="pp-comment"><b>{f.comment.name}:</b> “{f.comment.line}”</p>}
+            {f.comment && <Says s={s} c={f.comment} />}
+            {/* D-1150 (point 634): the Go ▸ the event banner offered, to the screen its answer points at */}
+            {(() => { const b = banner.find(x => x.id === f.id), path = b && eventPath(s, b); return path ? <button type="button" className="btn small go pp-go" data-testid="paper-go" onClick={() => { for (const c of path) act(c.cmd); }}>Go ▸</button> : null; })()}
           </article>
         ))}
         {v.news.length > 0 && <ul className="pp-list">{v.news.map((n, i) => {
@@ -61,12 +65,30 @@ export function Paper({ s, cs, send, prefs }: ScreenProps) {
         <h3 className="pp-h">Moment of the week · {v.moment.names.join(' and ')}</h3>
         {pair.length === 2 && <MomentScene units={pair} good={v.moment.good} marks={PAIR_MARKS[v.moment.good ? 'good' : 'bad']} speed={speed} testid="paper-moment-scene" />}
         <p>{v.moment.line}</p>
+        {v.moment.change && <MomentChangeLine c={v.moment.change} />}
       </div>}
       <div className="pp-sec" data-testid="paper-company">
         <h3 className="pp-h">In the company</h3>
         {v.company.length ? <ul className="pp-list">{v.company.map((a, i) => <li key={i}>{a}</li>)}</ul> : <p className="note">Nothing new.</p>}
       </div>
     </section>
+  );
+}
+
+/** D-1155 (D-1103 point 642): a merc's comment as its sprite with a speech bubble; a unit since gone keeps the plain quote. */
+function Says({ s, c }: { s: ScreenProps['s']; c: NonNullable<PaperItem['comment']> }) {
+  const u = unitById(s, c.unit);
+  return u ? <SaysLine unit={u} name={c.name} line={c.line} testid="paper-says" /> : <p className="pp-comment"><b>{c.name}:</b> “{c.line}”</p>;
+}
+
+/** D-1155 (D-1103 point 639): what the moment changed, the engine's own line with its ▲/▼ and the tie it tipped in the ok/bad colours. */
+function MomentChangeLine({ c }: { c: MomentChange }) {
+  const sg = (n: number): string => (n > 0 ? `+${n}` : `${n}`);
+  return (
+    <p className="pp-change" data-testid="paper-moment-change" title={c.text}>
+      Opinion of each other: {c.points ? <b className={c.points > 0 ? 'up' : 'down'}>{c.points > 0 ? '▲' : '▼'} {sg(c.points)}</b> : 'no change'} (now {sg(c.now)})
+      {c.tie && <>; they <b className={c.tie.good ? 'up' : 'down'}>{c.tie.text}</b></>}.
+    </p>
   );
 }
 

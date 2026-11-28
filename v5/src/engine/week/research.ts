@@ -14,7 +14,8 @@ import { BUILDING_NAMES_DATA, RELIC_NAME, type BuildingNames } from '../data/nam
 import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialUnits, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
-import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
+import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen, topUpFor } from '../base/actions';
+import { topUpGoodsText, type TopUpGood } from '../base/stall';
 import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { goodsMult } from '../base/wp';
@@ -75,7 +76,7 @@ export type KeyKind = 'need' | 'goods' | 'prestige' | 'housing' | 'service';
 /** What a building's one key number is, in its own unit (research-screen.md "The WP gauge"): a need a merc, goods a week, the ◆ it
  *  holds, rooms or cells, and for a Quests building what its work raises (quest pay, a recruit's or an Unknown's mean
  *  star, a lesson's XP, the Broker's gold). Never "work" or "WP". */
-export interface KeyInfo { kind: KeyKind; label: string; icon: string; unit: string }
+export interface KeyInfo { kind: KeyKind; label: string; icon: string; unit: string; good?: string } // good: a goods key's good (the GUI draws its picture, D-1103 point 632)
 const SERVICE_KEY: Record<string, Omit<KeyInfo, 'kind'>> = {
   'War Room': { label: 'quest pay', icon: '🪙', unit: '% more' }, // D-1019: its Effectiveness raises the reward budget
   Inn: { label: 'recruit ★', icon: '⭐', unit: 'on average' },
@@ -89,7 +90,7 @@ export function keyInfo(name: string): KeyInfo {
   const need = NEED_OF[name];
   if (need) return { kind: 'need', label: needName(need), icon: NEED_GLYPH[need] ?? RESOURCE_GLYPH.morale, unit: isDread(need) ? 'a thrall' : 'a merc' };
   if (isHousing(name)) return { kind: 'housing', label: name === 'Dormitory' ? 'rooms' : 'cells', icon: name === 'Dormitory' ? RESOURCE_GLYPH.room : RESOURCE_GLYPH.cell, unit: '' };
-  if (isProduction(name)) return { kind: 'goods', label: 'goods', icon: goodGlyph(BUILDINGS[name]?.base.goods[0] ?? ''), unit: 'a week' };
+  if (isProduction(name)) { const g = BUILDINGS[name]?.base.goods[0]; return { kind: 'goods', label: 'goods', icon: goodGlyph(g ?? ''), unit: 'a week', ...(g ? { good: g } : {}) }; }
   if (isPrestigeBuilding(name)) return { kind: 'prestige', label: 'Prestige', icon: RESOURCE_GLYPH.prestige, unit: '' };
   return { kind: 'service', ...(SERVICE_KEY[name] ?? { label: 'output', icon: '⚙️', unit: 'a week' }) };
 }
@@ -219,6 +220,7 @@ export interface RNode {
   row: number;             // 0 the Build row, 1-3 the named steps, 4 the gold row
   name: string;            // the roleplaying name
   icon: string;            // a glyph stand-in (a step's picture is the building's art at `tier`)
+  good?: string;           // an item node's good: the GUI draws its picture (D-1103 point 632)
   tier: number | null;     // a step or Build: the picture's tier
   flavour: string | null;  // one sentence, no fact
   effect: REffect;
@@ -240,7 +242,10 @@ export interface RNode {
   goals: Goal[];
   recipes: RecipeView[];   // D-1103 point 318: the goods it opens making of and their materials (a yield; a production building's research and Build); [] none
   recipeLine: string;      // ... in words, both UIs: "from flour + water" (a yield, its good named in the line), "woodenware from wood" (research, Build); '' none
+  topUp?: NodeTopUp;       // D-1157: short only of goods the stall sells now: its buy-and-upgrade (the goods, their gold); absent otherwise
 }
+/** D-1157 (D-1103 point 643): a short node's "Buy & upgrade": the research screen's choice id, its label, the goods it buys first and their gold. */
+export interface NodeTopUp { choice: string; label: string; text: string; gold: number; goods: TopUpGood[] }
 
 /** Where a good comes from: the buildings that make it (built ones marked), the Market's price a unit, and whether this week as
  *  planned makes any (the End-week projection's units, so a maker that stands but makes 0 does not count). */
@@ -413,7 +418,7 @@ function itemNode(s: GameState, name: string, label: string, goods: string[], ti
   const cond = !goods.length ? '' : durable ? ` · ${goods[0]} lasts` : ` while ${list(goods)} ${goods.length > 1 ? 'are' : 'is'} in stock`;
   const gn = built ? goodsNote(s, goods) : { note: null, sources: [] };
   return {
-    key: `item:${label}`, building: name, branch: 'extra', row: 0, name: namesOf(name).items?.[label] ?? label, icon: goods[0] ? goodGlyph(goods[0]) : NEED_GLYPH[need] ?? '✨', tier: null, flavour: null,
+    key: `item:${label}`, building: name, branch: 'extra', row: 0, name: namesOf(name).items?.[label] ?? label, icon: goods[0] ? goodGlyph(goods[0]) : NEED_GLYPH[need] ?? '✨', ...(goods[0] ? { good: goods[0] } : {}), tier: null, flavour: null,
     effect: { lever: 'base', scope: `need:${need}`, amount: pts, unit: 'points', cond: goods.length ? (durable ? 'lasts' : 'stock') : null, opens: [], raises: [itemRaise(need, tier)] },
     line: `${raisesText([itemRaise(need, tier)])} ${unit}${cond}`, state: built ? 'owned' : 'locked', repeat: false, copies: built ? 1 : 0, max: 1, cost: null, chips: [], choice: null, cmd: null,
     gate: built ? null : 'comes with Build', why: built ? [] : ['Comes with Build'], ...gn, idle: !!gn.note, goals: goalsOf(name), recipes: [], recipeLine: '',
@@ -506,7 +511,11 @@ function makeTree(s: GameState, name: string): RTree {
       } else {
         v.cost = ns.cost; v.chips = costView(s, ns.cost);
         if (!ns.blocked) { v.state = 'ready'; v.choice = buyId(name, idx); }
-        else if (/^short of /.test(ns.blocked)) { v.state = 'short'; v.why = shortWhy(s, ns.cost); }
+        else if (/^short of /.test(ns.blocked)) {
+          v.state = 'short'; v.why = shortWhy(s, ns.cost);
+          const tu = ns.gate ? null : topUpFor(s, name, n.id); // D-1157
+          if (tu) v.topUp = { choice: `${buyId(name, idx)}buy`, label: `Buy ${topUpGoodsText(tu.topUp)} (${tu.topUp.gold} g) and ${tu.label}`, text: topUpGoodsText(tu.topUp), gold: tu.topUp.gold, goods: tu.topUp.goods };
+        }
         else { v.gate = gateText(name, ns.blocked); v.why = [cap(v.gate.startsWith('after ') ? `${cap(v.gate.slice(6))} first` : v.gate)]; }
       }
     }
@@ -566,7 +575,7 @@ function makeTree(s: GameState, name: string): RTree {
   const tier = b?.tier ?? 0, k = keyInfo(name);
   return {
     building: name, lane: laneOf(name), icon: nm.icon, role: nm.role, state: st, tier, stepName: stepName(name, Math.max(1, tier)),
-    key: { ...k, ...(k.kind === 'goods' && mainGood(s, name) ? { icon: goodGlyph(mainGood(s, name)!) } : {}), value: keyValue(s, name), atTarget: atTarget(s, name) }, rows: rows.filter(r => r.step || r.nodes.length || r.tier === 1), gold,
+    key: { ...k, ...(k.kind === 'goods' && mainGood(s, name) ? { icon: goodGlyph(mainGood(s, name)!), good: mainGood(s, name)! } : {}), value: keyValue(s, name), atTarget: atTarget(s, name) }, rows: rows.filter(r => r.step || r.nodes.length || r.tier === 1), gold,
     ready: all.filter(n => n.state === 'ready').length, parent: parentRes[0] ?? null,
     children: RESEARCH.sections.flatMap(sec => sec.nodes.filter(x => x.parents.includes(name)).map(x => x.id)),
     gate: st === 'locked' ? `after ${lockedGate ?? 'its parent'}` : null,
