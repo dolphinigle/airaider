@@ -55,3 +55,6 @@
   .un-acts .btn.big { flex: 1 1 auto; }
 }
 @media (prefers-reduced-motion: reduce) { .un-all .btn { animation: none; } }
+/* D-1149: the ability's name and numbers beside its icon (the rows are the merc card's, merc.css) */
+.un-anums { display: grid; gap: 2px; min-width: 0; }
+.un-aname { font: 600 var(--t-sm) var(--body); }
