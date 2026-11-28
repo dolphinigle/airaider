@@ -224,7 +224,9 @@ export function checkRules(D, C, ops) {
   // held (with everyone home) reaches it; on the table held never falls, so the limit at a level's reach is the rungs paid by then
   for (let L = 2; L <= T.MAX_LEVEL; L++) if (row(L).prestige < row(L - 1).prestige - 1e-9) bad('R41', `Lv ${L}: the Prestige held ${r2(row(L).prestige)} WP falls under Lv ${L - 1}'s: the limit would drop (D-1076)`, 'PRESTIGE_STAFF');
   // R77: the manpower limit 5 -> 8 by Lv 4
-  if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 8 }) || D.prestige.manpowerBase !== 5 || D.prestige.limitAt[3] < 8) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${D.prestige.limitAt[3]} at Lv 4`, 'MANPOWER_LIMIT');
+  // D-1144 (D-1103 point 611: "first one from 8 -> 9, susequent ones just +1 to everything"): 9 by Lv 4, then the row + 1
+  if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 9 }) || T.MANPOWER_LIMIT_OVER !== 1 || D.prestige.manpowerBase !== 5 || D.prestige.limitAt[3] < 9) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${D.prestige.limitAt[3]} at Lv 4`, 'MANPOWER_LIMIT');
+  for (let L = 5; L <= T.MAX_LEVEL; L++) if (D.prestige.limitAt[L - 1] + 1e-9 < row(L).m + T.MANPOWER_LIMIT_OVER) bad('R77', `Lv ${L}: the rungs paid by its reach give ${D.prestige.limitAt[L - 1]} manpower, the row + ${T.MANPOWER_LIMIT_OVER} is ${row(L).m + T.MANPOWER_LIMIT_OVER}`, 'RUNG_WEEKS');
   // R78: the ladder's prizes: two recruits, later recruit prizes boxes worth a week of progress where they land
   if (lo.ladder.rec !== C.P.prestige.ladder.recruitTickets || lo.boxes.some(b => b.worth !== Math.round(row(b.L).progress * T.WP_TO_GOLD))) bad('R78', `the ladder deals ${lo.ladder.rec} recruits, or a box rung is not a week of progress`, 'the ladder');
   // R87 (D-1103 points 3, 333): the ladder's reward table covers every consumable rung, once each; 18 potions (two of each star); one

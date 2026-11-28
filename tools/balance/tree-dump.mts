@@ -11,6 +11,8 @@ const STOCK = await import(`${eng}/stock.ts`); // D-1128: the Food group the win
 const FACT = await import(`${eng}/data/factions.ts`); // D-1128: the factions (one faction's share of the faction deals)
 const WMAP = await import(`${eng}/data/worldmap.ts`); // D-1128: the biomes a base can settle on (D-1125: each touches two gatherers)
 const EVD = await import(`${eng}/events/data.ts`); // D-1129: the director's event rows (their type, star, pool, gate) for the events block
+const ROSTER = await import(`${eng}/roster/index.ts`); // D-1144: a skill's XP to next by level (the opening simulation)
+const LADDER = await import(`${eng}/base/ladder.ts`); // D-1144: each rung's prize kind (the opening simulation's recruit prizes)
 const { LEDGER, JOBS, RESEARCH, NEED_BUILDING } = D;
 
 const buildings = LEDGER.buildings.map((b: any) => ({
@@ -27,5 +29,8 @@ process.stdout.write(JSON.stringify({
   battleItems: D.BATTLE_ITEMS ?? [], foodGoods: [...STOCK.FOOD_GOODS], factionCount: FACT.FACTIONS.length,
   biomes: Object.entries(WMAP.BIOMES).filter(([, b]: [string, any]) => !b.water).map(([id, b]: [string, any]) => ({ id, name: b.name, up: b.up ?? null, down: b.down ?? null })),
   events: EVD.EVENTS.map((e: any) => ({ id: e.id, key: e.key, good: e.good, star: e.star, target: e.target, forecast: e.forecast, tier: e.tier ?? null, thralls: !!e.thralls, mood: e.mood ?? null, give: e.give ?? null })),
+  // D-1144 (the opening simulation, balance.md section 5): a skill's XP to its next level, Lv 1-21, and the first rungs' prize kinds
+  skillXpNeed: Array.from({ length: 21 }, (_, i) => { const x = ROSTER.skillXpNeed(i + 1); return Number.isFinite(x) ? x : null; }),
+  rungKinds: Array.from({ length: 60 }, (_, k) => LADDER.rung(k).kind),
   loot: { rows: LOOT.lootTable(), odds: Object.fromEntries(['easy', 'medium', 'hard', 'nightmare'].map(d => [d, LOOT.difficultyOdds(d)])) },
 }));

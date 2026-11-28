@@ -642,8 +642,9 @@ function deriveOnce(C) {
     const heldAt = t => onTime(r => r.prestige * T.POINTS_PER_WP, t);
     const grid = [...new Set([...D.reach, ...Array.from({ length: Math.ceil(D.reach[T.MAX_LEVEL - 1] * 20) }, (_, i) => i / 20)])].sort((a, b) => a - b);
     const payWeek = at => grid.find(t => heldAt(t) + 1e-9 >= at) ?? D.reach[T.MAX_LEVEL - 1];
-    // D-1081: the limit the rungs give: the company's row, or MANPOWER_LIMIT early where that is higher (the carrot ahead of the company)
-    const limM = L => Math.max(row(L).m, convexInt(T.MANPOWER_LIMIT, Math.min(L, Math.max(...Object.keys(T.MANPOWER_LIMIT).map(Number)))));
+    // D-1081: the limit the rungs give: the company's row, or MANPOWER_LIMIT early where that is higher (the carrot ahead of the company);
+    // D-1144 (D-1103 point 611): the company's row + MANPOWER_LIMIT_OVER ("subsequent ones just +1 to everything")
+    const limM = L => Math.max(row(L).m + T.MANPOWER_LIMIT_OVER, convexInt(T.MANPOWER_LIMIT, Math.min(L, Math.max(...Object.keys(T.MANPOWER_LIMIT).map(Number)))));
     const cap = limM(T.MAX_LEVEL), end = D.reach[T.MAX_LEVEL - 1];
     let lastAt = 0, lastM = limM(1), step = 1;
     const ats = [];

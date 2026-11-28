@@ -33,7 +33,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // you can slow down.", "early on, having large manpower doesnt help, you are starved for rss anyways, so its a good carrot to dangle": the
   // LIMIT the rungs give runs ahead of the company early (MANPOWER stays the company's size, the economy's row); past Lv 4 the limit is
   // the larger of this and MANPOWER. 8 by Lv 4 (week 7) is Claude's reading of "early"
-  MANPOWER_LIMIT: { 1: 5, 2: 6, 3: 7, 4: 8 },
+  // D-1103 point 611, the designer: "also i recommend increasing manpower limit, first one from 8 -> 9, susequent ones just +1 to everything"
+  // (Claude's reading, D-1144, to confirm): the early plateau 8 -> 9 (Lv 4), and past it the limit is the company's row + MANPOWER_LIMIT_OVER
+  MANPOWER_LIMIT: { 1: 5, 2: 6, 3: 7, 4: 9 },
+  MANPOWER_LIMIT_OVER: 1,
   // the squad a quest asks, by its difficulty (D-1105, the designer: "easy always 2", "merc third slot is ALWAYS NECESSARY for
   // medium/hard/nightmare quests"): easy 2 (1 at Lv 1, R9's old row, a question for the designer), medium and harder 3. The row's squad
   // column is its weekly quest's (derive.mjs keyRow). Was L => 1 / 2 / 3 from Lv 12, the War Room's Squads of three (D-0940, removed)
