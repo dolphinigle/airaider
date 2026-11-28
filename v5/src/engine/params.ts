@@ -588,11 +588,12 @@ export const P = {
     traitWage: { Temperate: -0.2, Greedy: 0.2 } as Record<string, number>, // D-0298
     traitFood: { Fat: 0.25, Skinny: -0.25 } as Record<string, number>, // D-0298: Fat eats +25% food, Skinny −25% (its Food basket)
     pastCapXp: [0.2, 0.02, 0.002], // D-0298 sketch: XP cut for the 1st, 2nd, 3rd+ level past the star cap
-    // D-1158 (D-1103 point 644, the designer: "if the morale is high and their level cap is FAR from their current level, Xp gain should be
-    // faster" / "the boos should be disabled ofc if they already hit their level soft cap"): Job and quest XP x (1 + perLevel x headroom), at
-    // most max, headroom = the level Morale (Terror) supports less the unit's level; x1 at or past the skill's star cap. CLAUDE'S numbers
-    // (0.5 a level, x3), flagged to the designer, not derived; lessons keep their own rate
-    xpHeadroom: { perLevel: 0.5, max: 3 },
+    // D-1158 (D-1103 point 644, the designer: "there is the "expected week on that level" right? that should ONLy be true if the morale cap is
+    // like only 1 away" / "skill elve cap (the minimum b/w morale cap and soft cap)" / "dont overdo it, but we want low lever skills to level
+    // up fast"): Job and quest XP x1 at h <= 1, x (1 + perLevel x (h - 1)) above, at most max, h = the skill's level cap (min of Morale's and
+    // its star's soft cap) less its level. CLAUDE'S numbers, flagged, not derived: max 2.5 keeps a boosted week of work under a week of a
+    // lesson by a Trainer one level up at every level (Lv 1: 12.5 against 15 XP; Lv 2: 8.8 against 20.5; Lv 4+: a fifth or less)
+    xpHeadroom: { perLevel: 0.5, max: 2.5 },
     starCap: { perStar: 4, plus: 1, floor: 5 }, // D-0298: 4 levels a star plus 1, floor 5 (5★ none)
     // D-0457: every attribute (rolled, race and trait shifts, injuries, the relic's) is stored in whole tenths (a 10 is 100); formulas
     // read (tenths - 100) / 10 transiently (roster attrFrom10). attrOdds: D-0298's (v4's) bell curve over the whole values, in tenths

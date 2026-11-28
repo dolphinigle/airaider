@@ -42,7 +42,7 @@ const skillRow = (m: Merc, k: SkillName): string => {
   // D-0325, D-0332, D-0334: every skill shows its attribute beside its name ("Animal Handling (CHA)", the GUI's coloured CHA) and the
   // level it works at ("works at 6 with CON 12", INT's 1% on a non-battle skill); a battle skill's is the level its ability fights at (floored at 1)
   const eff = isBattleSkill(k) && k === m.battle[0]?.skill ? abilityLevel(m, k) : effLevel(m, k), at = r1(eff) !== r1(t) ? ` (works at ${r1(eff)} with ${levelWhy(m, k)})` : '';
-  return `${k} (${skillAttr(k)})${isBattleSkill(k) && k !== m.battle[0]?.skill ? ' (combat skill, does not fight)' : ''} ${starText(v.star)} L${v.level}${capped} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${sb.need ?? '-'}${sb.frozen ? ' STOPPED' : sb.full ? ' HELD' : ''}${xpBoostText(m, k) ? ` ${xpBoostText(m, k).split(' ')[1]}` : ''}`; // D-1158: " x2" when Morale's headroom speeds it
+  return `${k} (${skillAttr(k)})${isBattleSkill(k) && k !== m.battle[0]?.skill ? ' (combat skill, does not fight)' : ''} ${starText(v.star)} L${v.level}${capped} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${sb.need ?? '-'}${sb.frozen ? ' STOPPED' : sb.full ? ' HELD' : ''}${xpBoostText(m, k) ? ` ${xpBoostText(m, k).split(' ')[1]}` : ''}`; // D-1158: " x2" while the skill sits 2+ levels under its level cap
 };
 
 /** D-0541: the GUI's Morale list (RimWorld's mood tab) as text: one row a source after this week, the total, the next level's need. */

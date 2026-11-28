@@ -183,12 +183,15 @@ function simulate1(x) {
     while (paidRungs < rungs.length && held >= rungs[paidRungs][0]) { const k = paidRungs++; limitAdd += rungs[k][1]; const kind = C.rungKinds[k];
       if (kind === 'recruit' || kind === 'captive') { tickets++; acts.push(`rung ${k} (◆${rungs[k][0]}): a recruit`); } else acts.push(`rung ${k} (◆${rungs[k][0]})${rungs[k][1] ? `: limit +${rungs[k][1]}` : ''}`); }
     if (inn) innNext = 1;
-    // ---- XP (roster/index.ts): the worked skill gains need(merc level) / levelWeeks(merc level), cut past its star cap, up to Morale's support;
-    // D-1158 (D-1103 point 644): x (1 + perLevel x the levels Morale supports past the merc's level), at most max, only below the star cap
-    const hr = P.roster.xpHeadroom ?? { perLevel: 0, max: 1 }, boost = (s, ml) => (rate(s.star, s.lv) < 1 ? 1 : Math.min(hr.max, 1 + hr.perLevel * Math.max(0, sup - ml)));
-    for (const m of mercs) { const k = m.now === 'quest' ? 'battle' : skillOf[m.now], s = m.sk[k], ml = lvl(m); if (!s || s.lv > sup) continue;
-      s.xp += (need(ml) / lw(ml)) * rate(s.star, s.lv) * boost(s, ml);
-      while (s.xp + 1e-9 >= need(s.lv)) { if (s.lv + 1 > sup) { s.xp = need(s.lv); break; } s.xp -= need(s.lv); s.lv++; } }
+    // ---- XP (roster/index.ts weeklyXp, gainSkillXp): the worked skill gains need(its level) / levelWeeks(its level), each level it fills at
+    // its rate: cut past its star cap, else D-1158's boost (D-1103 point 644: x1 with the skill's level cap, min(Morale's support, its star
+    // cap), at most one level up, x (1 + perLevel x (h - 1)) further under it, at most max); up to Morale's support, one bar banked there
+    const hr = P.roster.xpHeadroom ?? { perLevel: 0, max: 1 }, boostAt = h => (h <= 1 ? 1 : Math.min(hr.max, 1 + hr.perLevel * (h - 1)));
+    for (const m of mercs) { const k = m.now === 'quest' ? 'battle' : skillOf[m.now], s = m.sk[k]; if (!s || s.lv > sup) continue;
+      const lcap = Math.min(sup, cap(s.star)), r = lv => (rate(s.star, lv) < 1 ? rate(s.star, lv) : boostAt(lcap - lv));
+      let raw = need(s.lv) / lw(s.lv);
+      while (raw > 1e-12 && s.lv < sup) { const c = r(s.lv), n = need(s.lv) - s.xp; if (raw * c + 1e-9 < n) { s.xp += raw * c; raw = 0; } else { raw -= n / c; s.xp = 0; s.lv++; } }
+      if (raw > 1e-12) s.xp = Math.min(need(s.lv), s.xp + raw * r(s.lv)); }
     // ---- gold: the quest's expected pay over its 1x part (R45; the reward check at the engine's odds, run.ts), the side incomes (the
     // Contracts Office, R46), the wages (roster wage()), the gold's decay (base/decay.ts)
     let qGold = 0, qPass = 1, qGoldPassed = 0;
