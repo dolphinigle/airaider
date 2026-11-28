@@ -32,7 +32,7 @@ describe('D-1068: the Captive Market', () => {
     expect(BUILDINGS[CAPTIVE_MARKET]!.category).toBe('Captives');
     expect(RESEARCH_NODES[CAPTIVE_MARKET]!.parents).toEqual(['Prison']);
     expect(buildTier(CAPTIVE_MARKET)).toBe(2);
-    expect(buildCost(CAPTIVE_MARKET).gold).toBe(P.base.cost.build![1]![1]);
+    expect(buildCost(CAPTIVE_MARKET).gold).toBe(P.base.cost.half![2]![1]); // D-1165: a build is TX, here T2
     expect(JOBS[CAPTIVE_MARKET]).toMatchObject([{ name: 'Trafficker', skill: 'Leadership', max: 1, who: 'merc', kind: 'worker' }]);
     const ids = treeOf(CAPTIVE_MARKET).map(n => n.id);
     for (const id of [INN_SEEK_NODE, KIN_NODE, 'special:Sharp notice', 'special:Exact notice']) expect(ids).toContain(id);

@@ -17,7 +17,7 @@ function base(market: boolean): GameState {
   if (market) s.base.buildings.Market = makeBuilding('Market', 30);
   s.base.prestige.held = 20;
   s.phase = 'plan'; s.screen = { name: 'research' }; s.gold = 1000;
-  s.stock.stone = 0; s.stock.wood = 50;
+  s.stock.stone = 0; s.stock.wood = 50; s.stock.clay = 50; // D-1165: the T2 step is T1.5, the Yard line's clay + stone
   return s;
 }
 const topUps = (s: GameState): Choice[] => choices(s).filter(c => c.cmd.t === 'buyAndUpgrade');
@@ -92,7 +92,7 @@ describe('D-1157: buy and upgrade, applied', () => {
     expect(r.state.base.buildings['Work Yard']!.tier).toBe(2);
     expect(r.state.gold).toBe(s.gold - price - cost.gold);
     expect(r.state.stock.stone).toBeCloseTo(0, 9); // all of it went into the upgrade
-    expect(r.state.stock.wood).toBeCloseTo(50 - materialUnits(cost.materials, cost.wp).find(x => x.good === 'wood')!.units, 9);
+    for (const x of materialUnits(cost.materials, cost.wp).filter(x => x.good !== 'stone')) expect(r.state.stock[x.good]).toBeCloseTo(50 - x.units, 9); // the other material from the stock
     const m = r.events.find(e => e.t === 'market');
     expect(m && 'text' in m ? m.text : '').toBe(`Bought ${Math.round(missing * 10) / 10} stone at the stall (${price} g) for Work Yard: ${T2.label}.`);
     expect(r.events.some(e => e.t === 'upgraded')).toBe(true);

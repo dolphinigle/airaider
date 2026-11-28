@@ -38,13 +38,13 @@ describe('the Inn\'s Wanted notice (D-0669, D-0690, D-0939)', () => {
     expect(n.parent).toBe('b');
     const c = nodeCost('Inn', n, 0);
     expect(c.prestige).toBe(P.prestige.purchase[0]);
-    expect(c.gold).toBe(P.base.cost.other![0]![1]);
+    expect(c.gold).toBe(P.base.cost.half![1]![1]); // D-1165: the Inn is no gold building, so its notices are TX.5 (T1.5)
     [KIN_NODE, SHARP_NODE, EXACT_NODE].forEach((id, i) => {
       const x = treeOf('Inn').find(y => y.id === id)!;
       expect(x.tier).toBe(2 + i);
       const c = nodeCost('Inn', x, 0);
       expect(c.prestige).toBe(0);
-      expect(c.gold).toBe(P.base.cost.other![1 + i]![1]); // its tier's goods and gold
+      expect(c.gold).toBe(P.base.cost.half![3 + 2 * i]![1]); // its tier's TX.5 goods and gold (D-1165: T2.5 / T3.5 / T4.5)
     });
   });
 

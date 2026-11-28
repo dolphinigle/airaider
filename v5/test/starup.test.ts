@@ -5,6 +5,7 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { P, choices, newGame, prestigeInUse, starCap, starUpCost, starUpId, starUpLines, starUpRows, step, unitStar, unitWorth } from '../src/engine';
 import { applyBaseCommand } from '../src/engine/base';
+import { goodValue } from '../src/engine/base/tree';
 import type { GameEvent, GameState, Merc } from '../src/engine/types';
 import { costMaterials, tierHalf, type SkillName } from '../src/engine/data';
 import { renderScreen, textChoices } from '../src/cli/screen';
@@ -15,7 +16,7 @@ function card(seed = 1, library = true): GameState {
   const s = newGame({ seed });
   s.phase = 'plan';
   s.gold = 1e6;
-  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e4;
+  for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e4;
   if (library) { const ev: GameEvent[] = []; applyBaseCommand(s, { t: 'build', building: 'Library' }, ev); expect(ev.filter(e => e.t === 'error')).toEqual([]); }
   s.screen = { name: 'merc', id: s.roster.mercs[0]!.id, from: 'roster' };
   return s;
@@ -72,7 +73,7 @@ describe('D-0474: Skill Star-up (the mechanism, turned on)', () => {
 
   it('raises one skill ½★, pays its gold and goods, keeps the level and XP, lifts the cap and worth; the unit star follows', () => {
     const s = card(), m = first(s), k = lowest(m), sk = m.skills[k]!, from = sk.star, level = sk.level, xp = sk.xp;
-    const inUse = prestigeInUse(s), held = s.base.prestige.held, gold = s.gold, wood = s.stock.wood!;
+    const inUse = prestigeInUse(s), held = s.base.prestige.held, gold = s.gold, stock = { ...s.stock };
     const c = choices(s).find(x => x.id === starUpId(k))!;
     expect(c.label).toMatch(new RegExp(`^Raise ${k} to \\d½?★: \\d+ g|^Raise ${k} to \\d½?★: .* g`));
     const worth = unitWorth(m), cap = starCap(from);
@@ -83,7 +84,8 @@ describe('D-0474: Skill Star-up (the mechanism, turned on)', () => {
     expect(sk2.xp).toBe(xp);
     const cost = starUpCost(from + 0.5);
     expect(r.state.gold).toBe(gold - cost.gold);
-    expect(r.state.stock.wood).toBeCloseTo(wood - cost.wp / 2, 6); // T1 wood is 1 WP a unit; D-1136: wood pays half (the Halls line's wood and clay)
+    // D-1136: each material pays an even share (D-1165: the Halls line's TX.5 row of the target's tier, at T1 clay + hides)
+    for (const g of cost.materials) expect(r.state.stock[g]).toBeCloseTo(stock[g]! - cost.wp / cost.materials.length / goodValue(g), 6);
     expect(prestigeInUse(r.state)).toBe(inUse);
     expect(r.state.base.prestige.held).toBe(held);
     expect(starCap(sk2.star)).toBeGreaterThanOrEqual(cap);

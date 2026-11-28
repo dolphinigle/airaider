@@ -48,7 +48,7 @@ describe('D-0405, D-0409: the office and the research gate', () => {
     expect(JOBS[OFFICE]).toEqual([]);
     expect(treeOf(OFFICE).filter(n => n.kind === 'special').map(n => n.label)).toEqual(['Fine supplies', 'Lavish supplies', 'T5 upgrade']); // D-1026: its toggles' step upgrades (D-1079: no tier-1 step); D-1122: every building's T5 upgrade
     expect(treeOf(OFFICE).filter(n => n.kind === 'toggle').map(n => n.label)).toEqual(['Ink and Seals', 'Wine', 'Tea']); // D-1026; D-1136: DEFAULT.toggles
-    expect(buildCost(OFFICE).gold).toBe(P.base.cost.build![0]![1]);
+    expect(buildCost(OFFICE).gold).toBe(P.base.cost.half![0]![1]); // D-1165: a build is TX, here T1
     const node = RESEARCH_NODES[OFFICE]!;
     expect(node.section).toBe('Quest');
     expect(node.parents).toEqual([]); // researched from the Library like the Farm and the Inn (D-0409)

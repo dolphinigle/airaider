@@ -114,7 +114,8 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     run(s, { t: 'build', building: 'Mess Hall' });
     expect(s.base.buildings['Mess Hall']).toBeDefined();
     expect(s.gold).toBe(gold - buildCost('Mess Hall').gold);
-    expect(s.stock.wood).toBeCloseTo(wood - buildCost('Mess Hall').wp / 2); // D-1136: wood pays half (its line's two materials, both required)
+    expect(buildCost('Mess Hall').materials).toEqual(['wood']); // D-1165: a build is a T1 purchase, the Halls line's T1 row wood alone
+    expect(s.stock.wood).toBeCloseTo(wood - buildCost('Mess Hall').wp);
     expect(prestigeInUse(s)).toBe(inUse);
     const g2 = s.gold;
     s.stock.flax = 10; // its seed (D-0305)
@@ -372,7 +373,7 @@ describe('work and production (B9–B14, B28)', () => {
     run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
     expect(s.base.buildings['Work Yard']!.nodes['yield:water']).toBe(1);
     expect(s.stock.water).toBe(0);
-    expect(gold - s.gold).toBe(P.base.cost.other![0]![1]);
+    expect(gold - s.gold).toBe(P.base.cost.half![0]![1]); // D-1165: a yield is a T1 purchase
     expect(wood - s.stock.wood!).toBeGreaterThan(0);
   });
   it('B14: toggles exist only from tier 2, take goods of their tier or lower, and do not run uncovered', () => {
