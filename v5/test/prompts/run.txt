@@ -3,13 +3,12 @@ Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad
 
 intro: one bubble as the squad sets out, about the quest itself: the place, the foes or the job.
 
-speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. For a check, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. They sound as sure as their odds: sure, likely, a toss-up, unlikely or a long shot.
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. For a check, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot.
 
 Examples from another quest:
 intro: Lior: Bandits again? Easy money.
 n1 (room "Forest track": fight with a bandit captain): Lior: Stay close, Isolde.
-n2 (room "Old mill": Jammed winch, a Crafting check to get past it. Odds: likely): actor: Rusted solid. I can free it.
-n3 (room "Cellar": Rotten stair, an Athletics check to get past it. Odds: a long shot): actor: That stair won't hold me. Here goes.
+n2 (room "Old mill": Jammed winch, a Crafting check to get past it; a fail ends the quest. Odds: likely): actor: Rusted solid. I can free it.
 
 === user
 Quest: Hunt in the old gods' shrine. Insects gather near the old gods' shrine.

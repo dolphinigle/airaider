@@ -127,7 +127,7 @@ export function runAfterRequest(s: GameState, run: Run): void {
     const node = q.nodes[n.index]!;
     speaking.push(n.index);
     const room = roomName(q, node.room); // D-1114: the room it played in first
-    facts.push(`n${n.index + 1} (${room ? `room "${room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${q.bossName}` : `fight with ${fightFoes(q, n.index).join(', ')}` : node.kind === 'check' ? `${node.place}, ${/^[AEIOU]/.test(node.skill) ? 'an' : 'a'} ${node.skill} check` : 'treasure'}): ${factWords(s, n, q.bossName)}`);
+    facts.push(`n${n.index + 1} (${room ? `room "${room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${q.bossName}` : `fight with ${fightFoes(q, n.index).join(', ')}` : node.kind === 'check' ? `${node.place}, ${/^[AEIOU]/.test(node.skill) ? 'an' : 'a'} ${node.skill} check. Odds: ${checkOdds(s, run, node.skill)}` : 'treasure'}): ${factWords(s, n, q.bossName)}`);
   }
   put(s, { ...base, id: `runAfter:${q.id}`, speaking, after: { facts, end: endWords(s, run), alive: run.squad, talk: Object.fromEntries(Object.entries(endTalk(s, run)).map(([id, t]) => [id, t.words])) }, fallback: {} });
 }
