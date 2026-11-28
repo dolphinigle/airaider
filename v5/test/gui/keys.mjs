@@ -1,4 +1,4 @@
-// GUI check, D-0603 key events, D-0605 the met timer, D-0609 the splash zoom: loads the saves `npx tsx test/gui/keys-save.ts <dir>`
+// GUI check, D-0603 key events (D-1150: on the week popup and the Paper), D-0605 the met timer, D-0609 the splash zoom: loads the saves `npx tsx test/gui/keys-save.ts <dir>`
 // writes and screenshots each at 1366 and 400 px.
 //   AI_PROXY_PORT=5198 npx vite --port 5192 --strictPort &   (then)   node test/gui/keys.mjs --dir <dir> [--out <dir>] [--url http://localhost:5192/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
@@ -35,45 +35,36 @@ const load = async (file, w, h) => {
   await page.locator('button:has-text("Continue")').first().click();
 };
 
-// D-0603: the Inn's key event: its popup first, then the week's card, then the board's banner with it
+// D-0603, D-1126, D-1150 (D-1103 point 634): the Inn's key event: the week's popup names it, then the week's Paper carries it (no event
+// banner on the screens any more)
 for (const [w, h, tag] of [[1366, 900, 'desk'], [400, 800, 'phone']]) {
   await load('keys-inn.json', w, h);
-  const pop = page.locator('[data-testid="key-popup"]');
-  await pop.waitFor();
-  await page.waitForTimeout(1300);
-  check(/The Inn Opens/.test(await pop.innerText()), 'the key popup names The Inn Opens');
-  check(await page.locator('[data-testid="event-intro"]').count() === 0, 'the week card waits for the key popup');
-  await shot(`key-inn-popup-${tag}`);
-  const label = await page.locator('[data-testid="key-popup-ok"]').innerText();
-  console.log('button:', label);
-  await page.keyboard.press('Escape');
-  await pop.waitFor({ state: 'detached' });
   const intro = page.locator('[data-testid="event-intro"]');
   await intro.waitFor();
-  check(!/The Inn Opens/.test(await intro.innerText()), 'the week card lists the other events only');
+  await page.waitForTimeout(600);
+  check(/The Inn Opens/.test(await intro.innerText()), 'the week popup names The Inn Opens');
+  await shot(`key-inn-popup-${tag}`);
   await page.locator('[data-testid="event-intro-go"]').click();
-  await page.waitForSelector('[data-testid="event-banner"]');
-  check(/The Inn Opens/.test(await page.locator('[data-testid="event-banner"]').innerText()), 'the banner shows The Inn Opens');
-  await shot(`key-inn-banner-${tag}`);
-  await page.reload();
-  await page.locator('button:has-text("Continue")').first().click();
-  await page.waitForTimeout(800);
-  check(await page.locator('[data-testid="key-popup"]').count() === 0, 'a reload does not replay the key popup');
+  await page.waitForSelector('[data-testid="paper-front"]');
+  check(/The Inn Opens/.test(await page.locator('[data-testid="paper-front"]').innerText()), 'the Paper shows The Inn Opens');
+  check(await page.locator('[data-testid="event-banner"], [data-testid="event-pills"]').count() === 0, 'no event banner on the screen');
+  await shot(`key-inn-paper-${tag}`);
 }
 
-// D-0603: Market Day on the base: its button goes to the Market
+// D-0603, D-1150: an event's Go ▸ (the banner's, before) is on the Paper and leads to its answer's screen
 await load('keys-market.json', 1366, 900);
-await page.locator('[data-testid="key-popup"]').waitFor();
-await page.waitForTimeout(1300);
-await shot('key-market-popup-desk');
-const mlabel = await page.locator('[data-testid="key-popup-ok"]').innerText();
-console.log('button:', mlabel);
-check(/Market/.test(mlabel), 'the button is To the Market');
-await page.locator('[data-testid="key-popup-ok"]').click();
-await page.waitForFunction(() => /market/i.test(document.querySelector('.k-stitle')?.textContent ?? ''));
-check(true, 'the Go leads to the Market');
-await page.waitForTimeout(600);
-await shot('key-market-after-desk');
+await page.locator('[data-testid="event-intro"]').waitFor();
+await page.locator('[data-testid="event-intro-go"]').click();
+await page.waitForSelector('[data-testid="paper-front"]');
+const mgo = page.locator('[data-testid="paper-front"] [data-testid="paper-go"]').first();
+check(await mgo.count() === 1, 'the Paper offers the event\'s Go ▸');
+await shot('key-market-paper-desk');
+if (await mgo.count()) {
+  await mgo.click();
+  await page.waitForFunction(() => !document.querySelector('[data-testid="paper"]'), null, { timeout: 5000 }).then(() => check(true, 'the Go leads off the Paper to its screen'), () => check(false, 'the Go leads off the Paper to its screen'));
+  await page.waitForTimeout(600);
+  await shot('key-market-after-desk');
+}
 
 // D-0605: the timer chips on the just-met cards
 for (const [w, h, tag] of [[1366, 900, 'desk'], [400, 800, 'phone']]) {

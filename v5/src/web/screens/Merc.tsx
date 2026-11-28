@@ -8,16 +8,15 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
-import { ATTRS, ATTR_NAME, JOBS, PASSIVE_MODS, typeLabel, raceLabel, traitGlyph, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
+import { ATTRS, ATTR_NAME, JOBS, raceLabel, traitGlyph, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
 import { originText } from '../../engine/index';
 import {
   controlView, defianceOf,
   P, awayIds, jobOf, TYPE_GLYPH, quartersPicks, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, marketSale, captiveWants, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
-  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, healFee, healFeeText, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, relicSlotState, type StarUpRow,
-  captiveWardNote, lockText,
+  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, improvisedText, healFee, healFeeText, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, relicSlotState, type StarUpRow,
+  captiveWardNote, lockText, type AbilityView,
 } from '../../engine/index';
-import { MOD } from '../../ai/prompts/common';
 import { CLASS_IMG, SKILL_ICON, TYPE_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
 import { ChoiceBtn, Frames, SpeechBubble, Splash, type Send } from '../ui';
 import { StarRow, TraitIcon, JobWhoIcons } from '../icons';
@@ -37,7 +36,7 @@ const sign = (x: number): string => (x > 0 ? `+${x}` : x < 0 ? `−${Math.abs(x)
 const round1 = (x: number): number => Math.round(x * 10) / 10;
 /** The Morale (Terror) gauge's display scale: the target tick inside the bar, at 80% when the need is the largest number (as the portrait bars). */
 const gateMax = (need: number | null, a: number, b: number): number => Math.max(1, need ?? 0, a, b) * 1.25;
-/** Ability mods as icons (display only; the words from the AI prompts' MOD table go in the tip). */
+/** Ability mods as icons (display only; each mod chip shows its name, its tip what it does: fight/view.ts, D-1149). */
 const MOD_ICON: Record<string, string> = {
   Potent: '💥', Keen: '✴️', Quick: '⚡', Heavy: '🔨', Guarded: '🛡️', Leeching: '🩸', Poisonous: '🧪', Stunning: '💫', Weakening: '🥀',
   Strengthening: '💪', Berserking: '😤', Executioner: '🪓', 'Slow Start': '⏳', Lumbering: '🐢',
@@ -201,21 +200,39 @@ function Attrs({ m }: { m: Merc }) {
 /** D-0556 item 13: the merc's one attack: class (icon, star, level), the move with its rule in plain words, mods, style and weapon.
  *  D-0631: a merc with no combat skill shows the same card for its improvised attack (its class, move, mods and name; the icon,
  *  star and level of the skill it uses, no style) with an IMPROVISED tag: −50% effectiveness. */
+/** D-1149 (D-1103 point 626): an ability's numbers, shown on every card with an ability: its damage type, its hit ("8 every 2s"), its
+ *  single-target damage a second, what its effect gives, and its mods as named chips whose tip says what each does (tap or hover). */
+export function AbilityNums({ a }: { a: AbilityView }) {
+  return (
+    <>
+      <span className="mc-arow mc-ahit" data-testid="ability-hit">
+        <span className="mc-atype" {...tip([`${a.typeText} damage`, 'its damage type: a foe weak to it takes more, one that resists it less'])}><span aria-hidden="true">{TYPE_ICON[a.type] ?? ''}</span>{a.typeText}</span>
+        <b>{a.hitText}</b>
+        <span className="mc-adps" data-testid="ability-dps" {...tip([a.dpsText, 'on one foe: its hit and any DoT on the front foe, before crits and its place'])}>{a.dpsText}</span>
+      </span>
+      {a.gives && <span className="mc-arow mc-agive">{a.gives}</span>}
+      {a.mods.length > 0 && <span className="mc-arow">{a.mods.map((x, i) => (
+        <span key={i} className="mc-mod" data-testid="ability-mod" tabIndex={0} {...tip([x.name, x.text], { named: true })}>
+          <span className="mc-modi" aria-hidden="true">{x.mod === 'to' ? TYPE_ICON[x.type ?? ''] ?? '✨' : MOD_ICON[x.mod] ?? '✨'}</span>{x.name}
+        </span>))}</span>}
+    </>
+  );
+}
+
 function Abilities({ s, m }: { s: GameState; m: Merc }) {
-  const f = fighterView(s, m), b = attackOf(m), sk = (f.improvised ? f.skill : f.cls) as SkillName, v = m.skills[sk];
+  const f = fighterView(s, m), a = f.ab, sk = (f.improvised ? f.skill : f.cls) as SkillName, v = m.skills[sk];
   return (
     <div className="mc-abils" data-testid="abilities">
       <span className="mc-abil" {...tip([f.moveName, `${f.cls}: ${f.classRule}`, f.improvised ? `Improvised: no combat skill, ${f.improvised}` : null, `${f.generic}: ${f.moveRule}`,
-        `hits ${Math.round(f.hit)} ${f.type} every ${r1(f.cooldown)}s · fights at Lv ${r1(f.level)}`, f.style ? `Style: ${f.style}${f.weapon ? ` (${f.weapon})` : ''}` : null,
-        b?.mods.length ? b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod in PASSIVE_MODS ? `${x.mod}: +1 ${PASSIVE_MODS[x.mod as keyof typeof PASSIVE_MODS]}` : `${x.mod}: ${MOD[x.mod] ?? ''}`)).join(' · ') : null])}>
+        `${a.hitText} · ${a.dpsText} on one foe · fights at Lv ${r1(f.level)}`, f.style ? `Style: ${f.style}${f.weapon ? ` (${f.weapon})` : ''}` : null])}>
         <span className="mc-abic" aria-hidden="true"><SkillIcon skill={sk} /></span>
         <span className="mc-abody">
           <b className="mc-aname">{f.moveName}</b>
           <span className="mc-arow">{`${f.cls} · ${f.improvised ? f.skill : f.style}`}</span>
           <span className="mc-arow">{v && <StarRow n={v.star} size="xs" tip={false} />}<span className="mc-lvb">{trainedLevel(m, sk)}</span>
-            {f.improvised && <span className="mc-improv" data-testid="improvised" {...tip(['Improvised', improvisedText(), `no combat skill: fights as ${f.cls} with ${f.skill}`])}>IMPROVISED</span>}
-            {b?.mods.map((x, i) => <span key={i} className="mc-mod" aria-hidden="true">{x.mod === 'to' ? TYPE_ICON[x.type ?? ''] ?? '✨' : MOD_ICON[x.mod] ?? '✨'}</span>)}</span>
+            {f.improvised && <span className="mc-improv" data-testid="improvised" {...tip(['Improvised', improvisedText(), `no combat skill: fights as ${f.cls} with ${f.skill}`])}>IMPROVISED</span>}</span>
           <span className="mc-arow">{f.moveRule}</span>
+          <AbilityNums a={a} />
         </span>
       </span>
     </div>

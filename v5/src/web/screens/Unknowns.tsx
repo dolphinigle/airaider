@@ -8,15 +8,16 @@
 
 import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
-import { ABILITY_WORDS, typeLabel, ATTRS } from '../../engine/data';
+import { ABILITY_WORDS, ATTRS } from '../../engine/data';
 import {
   attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, joinBlock, manpowerFits, manpowerView, manpowerWarn, nextManpowerText, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
-  attackOf, greetingOf, improvisedText, styleText, ticketFrom, unitStar, wage, metLastWeek, metWeeksLeft, starColor,
+  attackOf, fighterView, greetingOf, improvisedText, styleText, ticketFrom, unitStar, wage, metLastWeek, metWeeksLeft, starColor,
 } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
 import { ChoiceBtn, SpeechBubble, Splash } from '../ui';
 import { Icon, IconKey, LeanChips, StarRow, TicketStar, UnitIcons, starNum } from '../icons';
 import { NamedTraits, ToForge } from './common';
+import { AbilityNums } from './Merc';
 import { Badge, Chip, Drawer, IconBtn, ScreenHead, tip } from '../kit';
 import { ATTR_DOES, ATTR_ICON, HireBtn, Rest } from './parts';
 import { AttrIcon } from '../AttrIcon';
@@ -57,12 +58,13 @@ function Attrs({ m }: { m: Merc }) {
 }
 
 /** The merc's one attack as an icon: class and move, its rule, style and mods in the tip (D-0631: an improvised one on the skill it uses, IMPROVISED −50%). */
-function Abilities({ m }: { m: Merc }) {
-  const b = attackOf(m), imp = !m.battle.length;
+function Abilities({ s, m }: { s: GameState; m: Merc }) {
+  const b = attackOf(m), imp = !m.battle.length, f = fighterView(s, m);
   return (
     <span className="un-abils">
       <span className="un-abl" aria-hidden="true">⚔</span>
-      {b && <Icon shape="battle" glyph={<SkillIcon skill={imp ? bestSkill(m) : b.skill} />} tip={[`${b.skill}: ${b.name}`, ABILITY_WORDS[b.ability] ?? '', imp ? `Improvised with ${bestSkill(m)}: ${improvisedText()}` : styleText(m), b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)).join(', ')]} />}
+      {b && <Icon shape="battle" glyph={<SkillIcon skill={imp ? bestSkill(m) : b.skill} />} tip={[`${b.skill}: ${b.name}`, ABILITY_WORDS[b.ability] ?? '', imp ? `Improvised with ${bestSkill(m)}: ${improvisedText()}` : styleText(m)]} />}
+      {b && <span className="un-anums"><b className="un-aname">{b.name}</b><AbilityNums a={f.ab} /></span>}{/* D-1149: its hit, damage a second, type and mods */}
     </span>
   );
 }
@@ -92,7 +94,7 @@ function MetCard({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProp
         </div>
         <UnitIcons m={m} />
         <NamedTraits m={m} />
-        <Abilities m={m} />
+        <Abilities s={s} m={m} />
         <Attrs m={m} />
         {(m.leans ?? []).length > 0 && <LeanChips leans={m.leans ?? []} />}
         <div className="un-acts">

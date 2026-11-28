@@ -24,6 +24,8 @@ import { tieDamage } from '../relations';
 export { runFight } from './sim';
 export { abilityCd, abilityOf, MERC_USER, modFits, partsOf, ruleOf } from './abilities';
 export { matchups, traitWants, type Matchup } from './matchup';
+import { abilityView, type AbilityView } from './view';
+export { abilityLine, abilityView, type AbilityView, type ModView } from './view';
 
 const EPS = 1e-9;
 
@@ -151,6 +153,8 @@ export function placeRule(cls: BattleSkill): string {
 export interface FighterView {
   cls: string; classRule: string; ability: string; generic: string; moveName: string; moveRule: string; mods: string[]; style: string; weapon: string;
   type: string; skill: string; level: number; hit: number; cooldown: number; crit: number; improvised: string;
+  /** D-1149 (D-1103 point 626): its ability in numbers: the hit, the seconds between uses, its single-target damage a second, its type, its mods' words. */
+  ab: AbilityView;
 }
 /** D-0631: the IMPROVISED tag's line, "−50% effectiveness". */
 export const improvisedText = (): string => `−${Math.round((1 - P.fight.improvised) * 100)}% effectiveness`;
@@ -161,6 +165,7 @@ export function fighterView(s: GameState, m: Merc): FighterView {
     moveRule: ABILITY_WORDS[fm.ability] ?? '', mods: fm.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : isPassive(x.mod) ? `${x.mod} (+1 ${PASSIVE_MODS[x.mod]})` : x.mod)), style: st?.name ?? '', weapon: st?.skin ?? '',
     improvised: fm.improvised ? `improvised with ${fm.skill}, ${improvisedText()}` : '',
     type: typeLabel(fm.type), skill: fm.skill, level: fm.level, hit: Math.round(fm.hit * partsOf(fm.ability, MERC_USER)[0]), cooldown: fm.cooldown, crit: fm.crit,
+    ab: abilityView(fm),
   };
 }
 
