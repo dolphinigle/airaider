@@ -57,6 +57,7 @@ export interface RecruitReq extends ReqBase {
   work: { deal: string[]; n: number };           // non-battle skills: pick n
   battle: { deal: string[]; n: number };         // battle skills: pick n (0: none)
   styles: string[];                              // their room's Style: pick one
+  quarters?: { n: number; pools: Record<string, string[]> }; // D-1145 (D-1103 points 538-540, 594-595, 613): its own Quarters goods, pick n a tier from each tier's pool (keys "2"-"4"); absent for a captive
   initial: string; atom: string;                 // dealt atoms: the name's first letters, a word for the backstory
   quirk?: string;                                // D-0548: a rare dealt speech quirk (QUIRKS), stored after the tone words in speech
   archetypes: { name: string; what: string; trait: string; talk: string }[]; // D-0619: the six dealt archetypes (roster/archetypes.ts), each with its meaning, the trait that dealt it and how it talks (E-0215 round 5)

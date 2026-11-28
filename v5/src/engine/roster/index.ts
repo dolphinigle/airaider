@@ -693,7 +693,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
 }
 
 /** D-1103 points 538-540, 594-595 (D-1136): a unit's own Quarters goods, `picks` a tier at T2-T4 from each tier's fixed pool, hashed from
- *  the seed and its id (no s.rng draw moves). The designer wants the game's AI to pick them from the merc's bio: not built (AI-off path). */
+ *  the seed and its id (no s.rng draw moves). D-1145: the AI-off path and the fallback; with the AI on the recruit call picks them (text/ai.ts quartersPicked). */
 export function dealQuarters(seed: number, id: string): Record<string, string[]> {
   const r = seedRng(hash(`${seed}:${id}:quarters`)), out: Record<string, string[]> = {};
   for (let t = 2; t <= 4; t++) out[t] = shuffle(r, [...quartersPool(t)]).slice(0, LEDGER.quarters.picks);
