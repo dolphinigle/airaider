@@ -319,25 +319,11 @@ export const P = {
       // building's bought tile k (0-based) costs goldBase + goldStep x k gold
       goldBase: 10, goldStep: 1,
       // was gold: [25, 25, 78, 78, 592, 592, 592, 3561, 3561], // balance-numbers.md "misc": one table by the bought tile's index k: the intended tile price of the tier of the level where a producer first works tile k (the tiles a level asks cost T1's share of a level's purchases at each tier's middle); past the table its last entry (D-1062); was [25, 25, 58, 58, 436, 436, 436, 2742, 2742]
-      // D-0552 (the designer: "for these balance is less important than flavor, so dont necessitate it if it makes no sense lore wise"):
-      // the Job skill level a good's tiles need, by good (an unlisted good: none); placeholders for the balancer
-      // D-0552 table (RimWorld-strict, the designer: "like in rimworld for example strawberry needs skill req"), levels on the 1-20 scale
-      minSkill: {
-        // D-1164 (the designer: "rope should NOT require lv3 crafting. in general all T1 crafting options should not require high level
-        // skill? otherwise they cant level up"): a tier-1 good has no gate (test/tiles.test.ts holds it). Removed: flax 2, flowers 4,
-        // fruit 4, fish 4, hides 3, mushrooms 3, ore 4, salt 3, rope 3, parchment 4, bandages 3, games 5. The rest: D-0552's placeholders
-        wool: 3, honey: 6,                                                              // Pasture
-        beasts: 8,                                                                      // Hunter's Lodge
-        gems: 8,                                                                        // Mine
-        pottery: 4, 'practice weapons': 5, bombs: 5,                                    // Workshop
-        leather: 3, boots: 4, buckles: 5, gloves: 5, cloak: 6, 'fine clothes': 10, 'fine boots': 10, // Tailor
-        cages: 4, 'iron tools': 5, steel: 7, glassware: 8, 'steel tools': 9, jewelry: 11, // Smithy
-        soap: 3, dye: 4, poison: 6, fragrance: 8,                                       // Alchemy Lab
-        salve: 4, potion: 8, medicines: 9, tea: 3,                                      // Apothecary
-        ink: 5,                                                                         // Scriptorium
-        beer: 4, moonshine: 5, wine: 7, liqueur: 7,                                     // Brewery
-        bread: 3, cheese: 4, sweets: 8, roast: 8, feast: 10,                            // Kitchen
-      } as Record<string, number>,
+      // D-0552 (the designer: "add minimum skill requirement for some goods"), redone by D-1164 (the designer: "just redo the level
+      // requirements from scratch"): the Job skill level a good's tiles need, by the good's tier (T1-T4): none at T1 (so a fresh worker
+      // levels on it), else the level the tier before ends at (TIER_PEAK of tier t-1: 6, 11, 16). A worker who levels on the tier before
+      // meets it the week the tier opens; by the star cap (4 a star + 1: 5, 9, 13, 17) a 1★ skill stays on T1 goods, 2★ reaches T2, 3★ T3, 4★ T4
+      gateByTier: [1, 6, 11, 16],
       autoGold: 182, // balance-numbers.md "prices": one T2 purchase; was 181
     },
     // D-0809 point 3 (soft cap): past the top tier's cap a room or cell can still be bought, each at the rising price x this per room past the cap (compounding); the balancer's

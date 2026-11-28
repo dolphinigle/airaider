@@ -311,9 +311,12 @@ describe('week/views: a good stopped for want of an input', () => {
     b.tiles = ['rope', 'woodenware', 'woodenware']; b.targets = { rope: 5 }; b.jobs[0]!.workers = [id];
     s.base.buildings.Workshop = b;
     s.stock.wood = 500; s.stock.flax = 0; s.stock.rope = 0; s.stock.woodenware = 1;
-    const k = buildingKey(s, 'Workshop'), made = previewWeek(s).goods.find(x => x.good === 'woodenware')!;
-    expect(made.made).toBeGreaterThan(0); // the woodenware took the week's work
-    expect(k.blocked).toEqual([{ good: 'rope', icon: GOOD_GLYPH.rope, needs: ['flax'], icons: [GOOD_GLYPH.flax] }]);
+    const gates = P.base.tile.gateByTier; P.base.tile.gateByTier = [1, 1, 1, 1]; // the input's block, not D-1164's skill gate (woodenware is T2)
+    try {
+      const k = buildingKey(s, 'Workshop'), made = previewWeek(s).goods.find(x => x.good === 'woodenware')!;
+      expect(made.made).toBeGreaterThan(0); // the woodenware took the week's work
+      expect(k.blocked).toEqual([{ good: 'rope', icon: GOOD_GLYPH.rope, needs: ['flax'], icons: [GOOD_GLYPH.flax] }]);
+    } finally { P.base.tile.gateByTier = gates; }
   });
   it('is empty for a building that is not a goods building', () => {
     for (const n of Object.keys(s0.base.buildings)) if (buildingKey(s0, n).kind !== 'goods') expect(buildingKey(s0, n).blocked, n).toEqual([]);

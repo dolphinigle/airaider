@@ -39,6 +39,7 @@ export function writes(D, C) {
     { path: 'base.tile.goldStep', value: D.tile.step, cite: `${doc('misc')}: D-1066: TILE_STEP_GOLD more a tile` },
     { path: 'base.slotCopyTiers', value: D.slotCopyTiers, cite: `D-1066, the designer: "actually for worker slot it should be T1 T1 T1 T2 T2 T3 T3 T4 T4 T5..." (T5 not made: T4, as the designer's "just put T4"): the tiers of the levels in base.cost.slotCopy` },
     { path: 'base.cost.slotCopy', value: D.cost.slotCopy, cite: `${doc('prices')}: D-1066 ("T1 early, T1 mid, T1 late, ..."): the key table's price at Lv ${D.slotCopyLevels.join(' / ')} ([WP of materials, gold], split as a tier's price)` },
+    { path: 'base.tile.gateByTier', value: [1, ...T.TIER_PEAK.slice(0, 3)], cite: `${doc('misc')}: D-1164: a good's skill gate by its tier, none at T1, else the tier before's peak level (TIER_PEAK)` },
     { path: 'base.tile.autoGold', value: D.priceGold[1], cite: `${doc('prices')}: one T2 purchase` },
     { path: 'base.dormRooms', value: D.roomCaps, cite: `${doc('opening')}: rooms at build (the manpower row at Lv 2), then the designer's price bands ROOM_BANDS (D-1161: "1-10, 11-20, 21-30, 31-40, 41+ instead")` },
     { path: 'base.cells', value: D.roomCaps, cite: `${doc('opening')}: as the rooms (D-1161: "thrall rooms should be the same")` },

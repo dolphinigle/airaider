@@ -72,6 +72,6 @@ describe('recipe materials beside the buys that open them (D-1103 point 318)', (
     }
     const text = renderScreen(s, textChoices(s), ['Kitchen']);
     expect(text).toMatch(/Bread: also cooks bread[^\n]* · from grain \+ eggs · /); // D-1136: the page's recipes
-    expect(text).toMatch(/Sugar: also cooks sugar · from vegetables · /); // (juice moved to the Brewery)
+    expect(text).toMatch(/Sugar: also cooks sugar · (Needs Cooking \d+ · )?from vegetables · /); // D-1164: a T2 good shows its gate // (juice moved to the Brewery)
   });
 });

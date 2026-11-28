@@ -5,7 +5,7 @@
 // week (runHomeWork), buildingWp, both UIs and the auto-player read it. Pure: no state changes.
 
 import { P } from '../params';
-import { BUILDINGS } from '../data';
+import { BUILDINGS, GOODS } from '../data';
 import type { BuildingState, GameState, TilePlan, TileRow } from '../types';
 import { haltsGood } from '../calendar';
 import { activeNodes } from './rules';
@@ -96,8 +96,8 @@ export const AUTO_NEXT = 'the Auto planner\'s pick (lowest stock first)';
 /** One worker's work and their Job skill's level (D-0552: skillLevel, trained after caps plus relic; absent: meets every gate). */
 export interface PlanWorker { id: string; power: number; skill?: number }
 
-/** D-0552 (accepted, the designer: "balance is less important than flavor"): the Job skill level a good's tiles need, by good (P.base.tile.minSkill; a `building:good` key where a good is made in two buildings with different gates; unlisted: no gate). */
-export const tileGate = (building: string, good: string): number => P.base.tile.minSkill[`${building}:${good}`] ?? P.base.tile.minSkill[good] ?? 1;
+/** D-0552, D-1164: the Job skill level a good's tiles need, by the good's tier (P.base.tile.gateByTier; T1 none). Same in every building that makes it. */
+export const tileGate = (_building: string, good: string): number => P.base.tile.gateByTier[(GOODS[good]?.tier ?? 1) - 1] ?? 1;
 /** Does a worker meet a gate? A gate of 1 is none (a common skill's worker without the entry still qualifies). */
 export const meetsGate = (w: PlanWorker, gate: number): boolean => gate <= 1 || (w.skill ?? Infinity) + EPS >= gate;
 

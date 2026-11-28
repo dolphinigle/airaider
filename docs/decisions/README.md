@@ -1018,5 +1018,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1160](D-1160-the-broker-s-hall-opens-at-t2-the-paper-s-t1-purchases-re-derived.md) | The Broker's Hall opens at T2; the paper's T1 purchases re-derived | accepted | designer | 2026-11-28 |
 | [D-1161](D-1161-the-early-manpower-limit-10-the-limit-36-at-lv-21-rooms-and-cells-in-bands-of-ten.md) | The early manpower limit 10, the limit 36 at Lv 21, rooms and cells priced in the designer's bands of ten | accepted | designer | 2026-11-28 |
 | [D-1163](D-1163-dialogue-never-says-check-a-checks-lines-know-its-prize-kin-notice-races-by-blueprint.md) | Dialogue never says "check"; a check's lines know its prize; the Kin notice's races by blueprint | accepted | claude | 2026-11-28 |
-| [D-1164](D-1164-no-tier-1-good-is-skill-gated-the-pasture-starts-with-eggs.md) | No tier-1 good is skill-gated; the Pasture starts with eggs | accepted | designer | 2026-11-28 |
+| [D-1164](D-1164-no-tier-1-good-is-skill-gated-the-pasture-starts-with-eggs.md) | Skill gates by the good's tier (none at T1, else the tier before's peak level); the Pasture starts with eggs | accepted | designer | 2026-11-28 |
 <!-- index:end -->

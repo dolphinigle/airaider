@@ -1,9 +1,9 @@
 ---
 id: D-1164
-title: No tier-1 good is skill-gated; the Pasture starts with eggs
+title: Skill gates by the good's tier (none at T1, else the tier before's peak level); the Pasture starts with eggs
 status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-28
-decided-by: designer      # D-1103 points 659-660
+decided-by: designer      # D-1103 points 659-660, 663
 supersedes: []
 amends: [D-0552, D-1136]
 superseded-by:
@@ -21,6 +21,7 @@ The Pasture's starting good was milk, which takes fodder. It was the only gather
 
 ## Decision
 
-- **Every tier-1 good is ungated.** The twelve entries are removed. `test/tiles.test.ts` checks that no tier-1 good, in any building that makes it, has a gate. Gates at T2 and up are unchanged here; the sweep's questions go to the designer (NOW.md).
+- **Every tier-1 good is ungated.** The twelve entries are removed. `test/tiles.test.ts` checks that no tier-1 good, in any building that makes it, has a gate.
+- **Then every gate redone from scratch (D-1103 point 663).** D-0552's per-good table is gone. A good's gate goes by its tier, `P.base.tile.gateByTier` [1, 6, 11, 16], which the paper writes from TIER_PEAK: none at T1, else the level the tier before ends at. A worker who levels on the tier before meets the gate the week the tier opens. With the star cap (4 a star + 1: 5, 9, 13, 17), a 1★ skill stays on T1 goods, 2★ reaches T2, 3★ T3 and 4★ T4. The gate is the same in every building that makes the good.
 - **The Pasture starts with eggs**, and milk becomes its tier-1 upgrade. The change is made in production-chains.html's BLD, then `npm run port-data`.
 - The paper does not model gates, so `--check` is unchanged. The WP golden is regenerated: the auto-player's goods move a little.
