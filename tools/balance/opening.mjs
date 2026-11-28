@@ -37,12 +37,12 @@ export function specificShare(P) {
 // a run is a pure function of its inputs; the derivation's outer fixed point calls it once a pass, so its runs are cached by their inputs
 const CACHE = new Map();
 export function simulate(x) {
-  const key = JSON.stringify([x.forLevel, x.rungs, x.priceT1, x.priceT15, x.treePer, x.treePer15, x.pools, x.mixT15, x.t1Mid, x.X1, x.stock0, x.gold0, x.bio, x.endWeek, x.lowUntil, x.bonusK, x.stepT1, x.stepPrice, x.mixT1, x.atOdds, x.wagePerW, x.roomCaps, x.manpowerBase, Array.from({ length: 8 }, (_, i) => [x.row(i + 1).m, x.row(i + 1).side, x.weeksAt(i + 1)])]);
+  const key = JSON.stringify([x.forLevel, x.rungs, x.priceT1, x.priceT15, x.treePer, x.treePer15, x.pools, x.mixT15, x.t1Bound, x.X1, x.stock0, x.gold0, x.bio, x.endWeek, x.lowUntil, x.bonusK, x.stepT1, x.stepPrice, x.mixT1, x.atOdds, x.wagePerW, x.roomCaps, x.manpowerBase, Array.from({ length: 8 }, (_, i) => [x.row(i + 1).m, x.row(i + 1).side, x.weeksAt(i + 1)])]);
   if (!CACHE.has(key)) { if (CACHE.size > 5000) CACHE.clear(); CACHE.set(key, simulate1(x)); }
   return structuredClone(CACHE.get(key));
 }
 function simulate1(x) {
-  const { stepT1 = { share: 0, mix: {} }, stepPrice, mixT1 = {}, mixT15 = mixT1, priceT15 = priceT1, treePer15 = treePer, t1Mid = T.TIER_MID[0], pools = [Infinity, Infinity], bonusKG = 102, C, row, X1, forLevel, rungs, manpowerBase, priceT1, placeT1, weeksAt, treePer, val, needGood, needBuilding, matsAt, bonusK, wagePerW, roomCaps, stock0 = {}, gold0 = 0, bio = {}, endWeek, lowUntil = endWeek, atOdds = false } = x; // atOdds: the reward check at the engine's odds (R101 books it passed: "luck thing should not be budgeted"), shown apart // lowUntil: the opening holds T1's lows (the T2 walkthrough takes the rest)
+  const { stepT1 = { share: 0, mix: {} }, stepPrice, mixT1 = {}, mixT15 = mixT1, priceT15 = priceT1, treePer15 = treePer, t1Bound = T.TIER_MID[0] + 1, pools = [Infinity, Infinity], bonusKG = 102, C, row, X1, forLevel, rungs, manpowerBase, priceT1, placeT1, weeksAt, treePer, val, needGood, needBuilding, matsAt, bonusK, wagePerW, roomCaps, stock0 = {}, gold0 = 0, bio = {}, endWeek, lowUntil = endWeek, atOdds = false } = x; // atOdds: the reward check at the engine's odds (R101 books it passed: "luck thing should not be budgeted"), shown apart // lowUntil: the opening holds T1's lows (the T2 walkthrough takes the rest)
   const P = C.P, W = L => 1 + T.INCREMENT * (Math.max(1, L) - 1);
   const cal = P.calendar, isHalt = w => { let y = ((((w - 1 + cal.startAt - 1) % cal.yearWeeks) + cal.yearWeeks) % cal.yearWeeks) + 1; for (const s of cal.seasons) { if (y <= s.weeks) return s.halt; y -= s.weeks; } return false; };
   const haltAhead = w => { if (isHalt(w)) return 0; for (let d = 1; d <= cal.forecastWeeks; d++) if (isHalt(w + d)) { let n = 0; while (isHalt(w + d + n)) n++; return n; } return 0; };
@@ -70,7 +70,7 @@ function simulate1(x) {
   // D-1165: a build, a yield and a room are T1 purchases (TX: wood); the tree's other purchases are T1 at Lv 1-3 and T1.5 at Lv 4-6 (its
   // rows: clay, stone, hides, wood), the T1 ones left first; the plan makes wood and, from its clay yield, clay; stone and hides the stall sells
   const t1Mats = matsAt('Library', 0), HOME = new Set(['wood', 'clay']), mats15 = Object.keys(mixT15);
-  const pool = [...pools]; let rateSum = 0;
+  const pool = [...pools]; let rateSum = 0, leadAt = 1, leadSince = 1; // D-1103 point 669: the T1 / T1.5 boundary as a level (Lv L begins at L), the lead's level by its weeks there
   // the named plan (Claude's sensible player, D-1144): each need building with its maker as the walkthrough's order allows (Food, Drink, Hygiene;
   // Medicine once a Survival merc can work the Hunter's Lodge, D-1080; Clothing once a Tailoring merc can work the Tailor), the Contracts
   // Office (side incomes), the Inn (D-1100 point 31: "yes inn is the main early hiring source"), the Garden (a second Prestige staff), the Market
@@ -99,7 +99,8 @@ function simulate1(x) {
       tickets--; const m = recruit(w); acts.push(`hire ${m.id}${Object.keys(m.sk).filter(k => !['Nature', 'Athletics'].includes(k)).map(k => ` (${k})`).join('')} → ${m.job}`); }
     // ---- purchases: the named plan first, then the tree's other T1 purchases, at the tree's rate (D.treePer, R51) and the engine's gates
     // (research and nodes need a Prestige building standing and their Prestige free, actions.ts; held counts at End week: nothing in week 1)
-    const half = lead > t1Mid ? 1 : 0; rateSum += half ? treePer15 : treePer; // D-1165: the half's rate this week
+    if (lead !== leadAt) { leadAt = lead; leadSince = w; }
+    const half = lead + Math.min(1, (w - leadSince) / Math.max(1e-9, weeksAt(lead))) >= t1Bound - 1e-9 ? 1 : 0; rateSum += half ? treePer15 : treePer; // D-1165: the half's rate this week (point 669: past the boundary, T1.5)
     const capBuys = Math.max(1, Math.floor(rateSum + 1e-9));
     const free = () => held - inUse;
     for (const it of plan) {

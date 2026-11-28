@@ -1,9 +1,9 @@
 ---
 id: D-1165
-title: Upgrades by half-tier (T1, T1.5 ... T4.5); TX opens a tier and pays the tier before's goods, TX.5 improves it; prices at each half's middle row
+title: Upgrades by half-tier (T1, T1.5 ... T4.5); TX opens a tier and pays the tier before's goods, TX.5 improves it; a half lasts as long as its purchases take, priced at its middle week
 status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-28
-decided-by: designer      # D-1103 points 661-668; the engine and paper readings marked Claude's below
+decided-by: designer      # D-1103 points 661-669; the engine and paper readings marked Claude's below
 supersedes: []
 amends: [D-1136, D-1144]
 superseded-by:
@@ -40,23 +40,30 @@ The designer, verbatim: "i think you need to classify ALL the upgrades to: T1, T
    | T4 | steel | steel, glassware | velvet, rugs |
    | T4.5 | machinery, steel | machinery, glassware | luxury furniture, rugs |
 
-3. **Prices by half** (Claude's proposal on point 662, accepted with points 664 and 668): TX runs from a tier's start to its middle level (Lv 1-3, 7-9, 12-14, 17-19), TX.5 after it to the peak (4-6, 10-11, 15-16, 20-21). Each half is priced at its middle row, the mean of its first and last level: Lv 2, 5, 8, 10.5, 13, 15.5, 18, 20.5. A half-level is the mean of its two rows' prices (the paper's `lerp`). The price splits into goods and gold as a tier's price does. A tier step keeps its peak row's price (Lv 6 / 11 / 16). Written as `P.base.cost.half` (8 entries), which replaces `cost.build` and `cost.other`.
+3. **Prices by half** (Claude's proposals on points 662 and 669, accepted with point 669, the designer, verbatim: "yup"): **a half lasts as long as its purchases take.**
+   - **The boundary:** in a tier of W weeks, TX takes W × tx ÷ (tx + tx5), where tx and tx5 are its halves' bought purchases over their tree rates. TX ends at that week, read as a fractional level by the paper's cumulative weeks. This replaces the first build's middle level (Lv 3 / 9 / 14 / 19), under which whole TX levels bought nothing and gold piled (R29 broken).
+   - **The price:** each half is priced at its middle week. A week is read at a row coordinate where row L stands at the middle of its level's weeks, linear between rows (the paper's `lerp`; so 10.5 for two even levels 10-11, as before). The price splits into goods and gold as a tier's price does.
+   - **The fixed point:** the boundary is circular (the prices move the rates, the rates the boundary), so the previous pass's boundary prices each pass of the derivation's fixed point. It is derived output, never a tunable.
+   - **The walkthrough:** a level split by the boundary buys TX purchases in its TX weeks, then the TX ones left and TX.5's in its TX.5 weeks.
+   - **Unchanged:** a tier step keeps its peak row's price (Lv 6 / 11 / 16). Written as `P.base.cost.half` (8 entries), which replaces `cost.build` and `cost.other`.
 
 **Engine and paper readings (Claude's):**
-- **The clamp reads the half:** a T2 building's step to T2 and its tier-1 nodes are T2, bought with the build (its T2 content hangs on the step; point 664: "anything a TX upgrade needs ... is TX or earlier"). Section 6 point 37.
+- **The clamp reads the half** (confirmed, point 669): a T2 building's step to T2 and its tier-1 nodes are T2, bought with the build (its T2 content hangs on the step; point 664: "anything a TX upgrade needs ... is TX or earlier").
 - **A worker slot** pays its tier's TX row. On paper it counts in TX, since its price row (the tier's middle) ends TX.
 - **The research nodes:** Relic slots and Auto tiles are T2.5. Auto tiles keeps its gold, one T2 tier price.
 - **Gold levels** keep one T4 tier price.
 - **The Skill Star-up** is switched off (D-0632). It pays its target tier's TX.5 row.
 - **The paper by half:** purchases are counted per half from the engine's `nodeHalf`. Each half's tree rate is read at its middle row. A tier's rate is its purchases over the weeks they take at each half's rate, and a tier's weeks stay spread evenly over its levels (R50). The walkthroughs buy TX purchases at TX levels; a TX.5 level buys the TX ones left first, then TX.5's. The opening simulation buys T1 purchases at Lv 1-3 and T1.5 purchases at Lv 4-6, after the T1 ones still left.
-- **The ladder ends sooner:** the paper's game is 7 weeks shorter (Lv 21 at week 947, was 954), so the ladder has 316 rungs (was 319). The reward rows of rungs 317 and 318 go with them.
+- **The ladder keeps its rungs:** with the derived boundary the paper's game reaches Lv 21 at week 955, so the ladder keeps its 319 rungs and its reward table.
 
 ## Consequences
 
 - **No loop:** no upgrade pays a material its own half unlocks. `test/half-tiers.test.ts` derives this from the ledger's recipes: every material a purchase at half h pays, and every good feeding its recipe, is unlocked before h.
-- **The paper's prices** (WP / gold): T1 1.9 / 19, T1.5 3.3 / 33, T2 15.7 / 157, T2.5 22.7 / 227, T3 62.9 / 629, T3.5 86.8 / 868, T4 308.2 / 3,082, T4.5 423.1 / 4,231.
-- **Gold piles in TX:** from T2 a tier's TX purchases run out before its middle level. Lv 9, 14 and 19 buy nothing (R29 broken), and gold piles to 4,353 / 28,325 / 143,120. The TX.5 levels end with 37.6 / 57.1 / 25.6 purchases unbought. Bought as the gold allows, T2.5 is 1,296 gold short and T3.5 4,750 gold short. This is left for the designer, with nothing moved to hide it (balance.md section 6 point 36).
-- **Where it is written:** balance.md R15, R17, R25, R29, R49, R121 and R122, and section 6 points 24, 25, 29 and 36-38. `production-chains.html`'s material lines. `P.base.cost.half`.
+- **The boundary** (point 669): T1 at week 22.5 (Lv 5.47, 58% of its weeks), T2 at week 88.6 (Lv 8.92, 38%), T3 at week 228.0 (Lv 13.30, 26%), T4 at week 562.6 (Lv 18.49, 30%).
+- **The paper's prices** (WP / gold, at the middle week's row): T1 2.6 / 26 (row 3.90), T1.5 3.7 / 37 (5.73), T2 14.3 / 143 (7.46), T2.5 21.0 / 210 (9.96), T3 55.5 / 555 (12.15), T3.5 78.2 / 782 (14.65), T4 276.6 / 2,766 (17.24), T4.5 381.1 / 3,811 (19.62).
+- **Gold** (T2 / T3 / T4): every walkthrough level buys and every tier's bought purchases are bought by its peak (R29 holds). The gold left at the boundary is 651 / 930 / 19,531. The TX.5 weeks' purchases cost 15,008 / 64,604 / 225,641 gold against 15,705 / 65,950 / 294,781. The peak's gold is 697 / 1,346 / 69,141. T4's weeks hold the grind (Lv 20 twice, R50), so its rate finds nothing to buy for 31.4 purchases and its gold goes to the gold levels.
+- **Under the first build's middle-level boundary:** Lv 9, 14 and 19 bought nothing, gold piled to 4,353 / 28,325 / 143,120, and T2.5 and T3.5 were 1,296 and 4,750 gold short.
+- **Where it is written:** balance.md R15, R17, R25, R29, R49, R121 and R122, and section 6 points 24, 25, 29 and 36-38 (36 and 37 settled by point 669). `production-chains.html`'s material lines. `P.base.cost.half`.
 
 ## Options considered
 

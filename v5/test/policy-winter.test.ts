@@ -98,7 +98,7 @@ describe('W1 review: a maker held back by the leave makers\' gold does not hold 
   for (const seed of [4, 7]) {
     it(`seed ${seed}: with the Hunter's Lodge researched and the leave makers' gold not spare, the herbs are bought and the Lodge waits`, () => {
       let s = newGame({ seed });
-      s.screen = { name: 'base' }; s.base.research.push("Hunter's Lodge"); s.stock.wood = 10; s.stock.herbs = 0; s.gold = 2 * P.base.cost.half![0]![1] - 2; // the Farm's and the water yield's gold and the herbs' (E-0376: priced from the table); D-1165: a T1 build is 13 gold (was 14), so the Library and the Lodge leave 2 more: 4 less keeps the leave makers' gold not spare
+      s.screen = { name: 'base' }; s.base.research.push("Hunter's Lodge"); s.stock.wood = 10; s.stock.herbs = 0; s.gold = 2 * P.base.cost.half![0]![1] - 2; // the Farm's and the water yield's gold and the herbs' (E-0376: priced from the table); D-1165: at the half-tier T1 price, 4 under the old 2 x price + 2, so the leave makers' gold stays not spare whatever the T1 price
       s.base.buildings.Market = makeBuilding('Market', 30); // D-1138: herbs (T1 Food and Drink) come with the Market; was a herbs ware at 2 gold
       s.gold += stallCost(s, 'herbs', stallLot(s)) - 2; // the herbs lot's real price in place of the old ware's 2
       const bought: string[] = [];

@@ -19,7 +19,8 @@ const LEVELS = Array.from({ length: T.MAX_LEVEL }, (_, i) => i + 1);
 // designer: "now you should classify to T1, T1.5, ..., and propose in the core balancing table where is the T1, T1.5, etc."; Claude's
 // proposal, accepted (point 668): TX runs from the tier's start to its middle level (Lv 1-3, 7-9, 12-14, 17-19), TX.5 after the middle to
 // the peak (4-6, 10-11, 15-16, 20-21), and each half is priced at its own middle: the mean of its first and last level (Lv 2, 5, 8, 10.5,
-// 13, 15.5, 18, 20.5; TIER_START / TIER_MID / TIER_PEAK, no tunable of its own)
+// 13, 15.5, 18, 20.5; TIER_START / TIER_MID / TIER_PEAK, no tunable of its own). Point 669 replaced that boundary with the derived one
+// (halfModel, below); the middle levels price only the derivation's first pass
 export const HALVES = 8;
 export const halfName = h => `T${1 + h / 2}`;
 export const halfTier = h => Math.floor(h / 2) + 1;
@@ -27,6 +28,27 @@ export const tierHalf = (t, upper = false) => 2 * (Math.min(4, Math.max(1, t)) -
 export const halfOf = L => { const t = tierOf(L); return tierHalf(t, L > T.TIER_MID[t - 1]); };
 export const halfLevels = h => { const t = halfTier(h); return h % 2 ? [T.TIER_MID[t - 1] + 1, T.TIER_PEAK[t - 1]] : [T.TIER_START[t - 1], T.TIER_MID[t - 1]]; };
 export const HALF_MID = Array.from({ length: HALVES }, (_, h) => { const [a, b] = halfLevels(h); return (a + b) / 2; });
+// D-1103 point 669 (the designer: "yup", on Claude's proposal: the boundary where the tier's TX purchases run out at the tier's rate, each
+// half priced at its own middle): a half lasts as long as its purchases take. In a tier of W weeks, TX takes the share tx / (tx + tx5) of
+// them, tx and tx5 its halves' bought purchases over their rates (D.treePerHalf); the boundary is that week, read as a fractional level by
+// the paper's cumulative weeks (D.reach). Each half is priced at its middle week. A week reads the key table at a row coordinate: row L
+// stands at the middle of its level's weeks (so Lv 10-11, two even levels, have their middle at 10.5 as before), linear between rows (lerp).
+// It is circular (the prices move the rates, the rates the boundary): the boundary of the previous pass prices this one (HB), inside
+// derive()'s fixed point; the first pass reads the middle levels (HALF_MID). Derived, never a tunable.
+let HB = null;
+export function halfModel(reach, weeks, countHalf, treePerHalf) {
+  const pos = (w, off) => { for (let L = 1; L <= T.MAX_LEVEL; L++) { const a = reach[L - 1], n = weeks[L - 1]; if (n > 1e-12 && w < a + n - 1e-12) return L - off + (w - a) / n; } return T.MAX_LEVEL + (off ? 0 : 1); };
+  const rowAt = w => Math.min(T.MAX_LEVEL, Math.max(1, pos(w, 0.5))), levelAt = w => pos(w, 0); // levelAt: Lv L begins at L (its reach)
+  const tiers = [1, 2, 3, 4].map(t => { const lv = LEVELS.filter(L => tierOf(L) === t), a = reach[lv[0] - 1], W = sum(lv.map(L => weeks[L - 1])), h = tierHalf(t);
+    const tx = (countHalf[h].all * T.BOUGHT) / treePerHalf[h], tx5 = (countHalf[h + 1].all * T.BOUGHT) / treePerHalf[h + 1], share = tx / Math.max(1e-9, tx + tx5), b = a + share * W;
+    return { t, start: a, end: a + W, weeks: W, tx, tx5, share, week: b, level: levelAt(b), row: rowAt(b) }; });
+  const mid = Array.from({ length: HALVES }, (_, h) => { const x = tiers[halfTier(h) - 1]; return rowAt(h % 2 ? (x.week + x.end) / 2 : (x.start + x.week) / 2); });
+  // each level's share of its weeks in its tier's TX (a level with no weeks, Lv 21, is past the boundary)
+  const share = LEVELS.map(L => { const x = tiers[tierOf(L) - 1], a = reach[L - 1], n = weeks[L - 1]; return n > 1e-12 ? Math.min(1, Math.max(0, (x.week - a) / n)) : a < x.week - 1e-9 ? 1 : 0; });
+  return { tiers, mid, share };
+}
+/** A level's share of its weeks in its tier's TX half (D-1103 point 669; the previous pass's boundary, HB). */
+const txShare = L => (HB ? HB.share[L - 1] : halfOf(L) % 2 ? 0 : 1);
 
 /** D-1057 (the designer: "the graph isnt snaky, just convex (convex is fine)"): whole numbers between a row's anchors with increments that
  *  never shrink inside a span: the span's growth split evenly, the odd units on its last levels (was round(lerp): 20 21 23 24 26). */
@@ -152,7 +174,7 @@ function keyRow(L) {
     // (the surplus column, the stock carried): the gold pays the gold part, S = G / (1 - GOODS_SHARE). Goods past the goods part are no
     // progress (E-0383: goods cannot be sold; a looted good frees producer work, D-1100 point 11, which is the Morale budget's, not a
     // purchase): they are shown, not counted. Progress = S + K, K the things in kind (tickets, items: purchases paid in kind, R51; R47)
-    stall = L >= T.WALK_MARKET, mk = MKMAT?.[halfOf(L)] ?? T.GOODS_MARKUP[tier - 1], G = wq.goldPart + side, qGot = wq.goods, qMat = qGot * LGP; // D-1165: the markup of the row's half-tier's materials
+    stall = L >= T.WALK_MARKET, mk = MKMAT ? txShare(L) * MKMAT[tierHalf(tier)] + (1 - txShare(L)) * MKMAT[tierHalf(tier, true)] : T.GOODS_MARKUP[tier - 1], G = wq.goldPart + side, qGot = wq.goods, qMat = qGot * LGP; // D-1165: the markup of the row's half-tiers' materials, by its weeks in each (point 669)
   let S = G / (1 - T.GOODS_SHARE); const K = wq.kind;
   if (stall && T.GOODS_SHARE * S > qGot) S = (G + qGot * mk) / (1 + T.GOODS_SHARE * (mk - 1));
   const progress = S + K, stallGoods = stall ? Math.max(0, T.GOODS_SHARE * S - qGot) : 0, stallOverhead = stallGoods * (mk - 1),
@@ -185,14 +207,14 @@ function innWork(C) {
   return star => { if (star <= mean(0)) return 1; let lo = 0, hi = 200; for (let k = 0; k < 60; k++) { const m = (lo + hi) / 2; if (mean(m) < star) lo = m; else hi = m; } return 1 + lo / per; };
 }
 export function derive(C) {
-  LM = null; PREVFIT = null; QG = null; MKMAT = null; BT = Object.fromEntries(C.buildings.map(b => [b.name, b.buildTier ?? 1]));
+  LM = null; PREVFIT = null; QG = null; MKMAT = null; HB = null; BT = Object.fromEntries(C.buildings.map(b => [b.name, b.buildTier ?? 1]));
   LGP = C.loot.rows.find(r => r.row === 'goods')?.price ?? 1;
   // E-0382 step 4: the derivation iterated to a fixed point. The loot model of a pass reads the previous pass's goods values (a good's unit
   // fits a budget and leaves its part unit in gold) and ticket weights (fitted to the counts the rows need, section 6c); the prices read the
   // loot's pay. Cached by its inputs (rounded), so the passes after the fit settles reuse it.
   let D = deriveOnce(C), last = null, weights = Object.fromEntries(C.loot.rows.map(r => [r.row, r.weight]));
   const cache = new Map(), sxs = skillXpScale(C);
-  const key = X => [...X.priceWp, ...Object.values(X.loot?.questGold ?? {}).flat()], wkey = X => Object.values(X.loot?.game ?? {});
+  const key = X => [...X.priceWp, ...X.halfWp, ...X.halfB.tiers.map(x => x.week + 1), ...Object.values(X.loot?.questGold ?? {}).flat()], wkey = X => Object.values(X.loot?.game ?? {});
   // round 3 (the audit): the fit converges ON its targets (each count within the 3% deadband), so a fresh apply re-derives what it wrote
   const fitOk = X => !LM || !X.loot || ([['rec', X.loot.target.rec], ['cap', 0.5 * X.loot.game.rec], ['mat', X.loot.target.mat]].every(([k, t]) => Math.abs(X.loot.game[k] - t) <= 0.03 * Math.max(1, t) || (k !== 'mat' && X.loot.weights[k === 'rec' ? 'recruit' : 'captive'] <= X.loot.floor + 1e-12)) && Math.abs(X.loot.boxMax.rate - T.BOX_SHARE) <= 0.03 * T.BOX_SHARE);
   // converged: the prices to 0.1%, the tickets a game loot deals to 1%
@@ -253,12 +275,14 @@ function deriveOnce(C) {
   const priceRow = i => split(D.priceWp[i]);
   D.cost = { row: [0, 1, 2, 3].map(priceRow) };
   // D-1165 (D-1103 point 662, the designer: "The GOLD value should also be adjusted"): every upgrade but a worker slot and a tier step is
-  // priced at its half-tier's middle row (HALF_MID), split into goods and gold as a tier's one price is; a half-level (10.5, 15.5, 20.5) is
+  // priced at its half-tier's middle week (point 669, below; the first pass HALF_MID), split into goods and gold as a tier's one price is; a fractional row is
   // the paper's interpolation between its two rows (lerp: the mean of their prices). A worker slot keeps its tier's price (D.cost.row,
   // the slots' own ladder, D-1066), a tier step its peak row's (below)
   const atRow = (f, L) => lerp({ [Math.floor(L)]: f(row(Math.floor(L))), [Math.ceil(L)]: f(row(Math.ceil(L))) }, L);
-  D.halfMid = HALF_MID; D.halfLevels = Array.from({ length: HALVES }, (_, h) => halfLevels(h));
-  D.halfWp = HALF_MID.map(L => atRow(r => r.price, L));
+  // D-1103 point 669: each half at its middle week's row (the previous pass's boundary, HB; the first pass the middle levels)
+  const HBu = HB; D.halfUsed = HBu;
+  D.halfMid = HBu ? HBu.mid : HALF_MID;
+  D.halfWp = D.halfMid.map(L => atRow(r => r.price, L));
   D.halfGold = D.halfWp.map(x => Math.round(x * T.WP_TO_GOLD));
   D.cost.half = D.halfWp.map(split);
   // D-1103 point 620 (the designer: "in general, the T1->T2, T2->T3 etc upgrade that gives 10% ef should be priced between the two tier
@@ -281,10 +305,10 @@ function deriveOnce(C) {
   // the quest's spendable surplus carries the whole goods part: its share = the price's goods share x the progress / the quest's spendable surplus, at the tier's middle row
   // D-1058: an Unknown is a purchase paid in kind (an Unknown is worth one purchase of its tier, the fit's peg): the purchases a week bought from
   // the tree = PURCHASES less the Unknowns' worth / the price, at the tier's middle row
-  // D-1165: by half-tier, at the half's middle row (its things in kind read there as its price is)
-  D.treePerHalf = HALF_MID.map((L, h) => Math.max(0.05, T.PURCHASES[halfTier(h) - 1] - atRow(r => r.wq.unknowns, L) / D.halfWp[h]));
+  // D-1165: by half-tier, at the half's middle week's row (its things in kind read there as its price is)
+  D.treePerHalf = D.halfMid.map((L, h) => Math.max(0.05, T.PURCHASES[halfTier(h) - 1] - atRow(r => r.wq.unknowns, L) / D.halfWp[h]));
   D.treePerHalf.forEach((x, h) => { if (x <= 0.05 + 1e-9) bad('R51', `${halfName(h)}: the things in kind are worth every purchase of the week`, 'the ticket weights'); });
-  for (const r of rows) r.buyGoods = D.treePerHalf[halfOf(r.L)] * D.cost.half[halfOf(r.L)][0];
+  for (const r of rows) { const h = tierHalf(r.tier), x = txShare(r.L); r.buyGoods = x * D.treePerHalf[h] * D.cost.half[h][0] + (1 - x) * D.treePerHalf[h + 1] * D.cost.half[h + 1][0]; }
   // the materials: the tree purchases' goods part less the goods drops' slice (goods too), from the gold left after the 1x part (goldPart)
   // E-0380: the card's material slots pay the purchases' goods part: of the card's drop half (budget / 2), the share in named materials =
   // the tree purchases' goods part / the expected drop half, at the tier's middle row (the rest of the slots: Unknowns, then gold)
@@ -606,6 +630,11 @@ function deriveOnce(C) {
   D.reach = LEVELS.map((L, i) => sum(D.weeks.slice(0, i))); // the week a level is reached
   if (process.env.BAL_DEBUG) console.error("weeks", D.weeks.map(x => x.toFixed(2)).join(" "), "treePer", D.treePer.map(x=>x.toFixed(3)).join(" "), "price", D.priceWp.map(x=>x.toFixed(2)).join(" "));
   D.length = sum(D.weeks);
+  // D-1103 point 669: this pass's boundary from its weeks and rates (the next pass's prices read it; derive() iterates to the fixed point)
+  D.halfB = halfModel(D.reach, D.weeks, D.countHalf, D.treePerHalf);
+  // the weeks this pass's prices and walkthroughs split by (the previous pass's boundary; on the first pass this one)
+  const HS = HBu ?? D.halfB, inTX = L => D.weeks[L - 1] * HS.share[L - 1];
+  D.halfLevels = HS.tiers.flatMap(x => [[T.TIER_START[x.t - 1], x.level], [x.level, Math.min(T.MAX_LEVEL, T.TIER_PEAK[x.t - 1] + 1)]]); // as levels by the cumulative weeks: Lv L begins at L
   const tierWeeks = t => sum(LEVELS.filter(L => tierOf(L) === t).map(L => D.weeks[L - 1]));
   // the recruits a week the rows need (the manpower the tier adds over its weeks; the loot fit of section 6c counts the game's whole)
   D.recruitsWeek = [1, 2, 3, 4].map(t => Math.max(0, row(T.TIER_PEAK[t - 1]).m - (t === 1 ? T.STARTERS : row(T.TIER_PEAK[t - 2]).m)) / Math.max(1e-9, tierWeeks(t)));
@@ -768,13 +797,17 @@ function deriveOnce(C) {
   // (D.stepT1), at the T1 peak row's price (D.cost.tierStep[0]); each half's goods part pays its half's materials (D.matMix)
   D.t1Plan = (() => { const pool = [0, 1].map(h => D.countHalf[h].all * T.BOUGHT), s1 = D.stepT1.share, out = {};
     const one = [D.cost.half[0], D.cost.half[1].map((x, k) => (1 - s1) * x + s1 * D.cost.tierStep[0][k])]; // [goods WP, gold] a purchase of T1 / T1.5
-    for (const L of t1) { const h = halfOf(L), rate = D.weeks[L - 1] * D.treePerHalf[h], named = walkBuys(L).length - (L > 1 ? walkBuys(L - 1).length : 0);
-      let left = L < T.WALK_MARKET ? Math.max(rate, named) : rate; const want = left, by = [0, 0];
-      for (const x of h === 0 ? [0] : [0, 1]) { const n = Math.min(left, pool[x]); by[x] += n; pool[x] -= n; left -= n; }
+    // D-1103 point 669: a level's TX weeks buy T1 purchases at the T1 rate, its TX.5 weeks the T1 ones left then T1.5's at the T1.5 rate
+    for (const L of t1) { const wTX = inTX(L), w5 = D.weeks[L - 1] - wTX, h = HS.share[L - 1] < 0.5 ? 1 : 0, named = walkBuys(L).length - (L > 1 ? walkBuys(L - 1).length : 0);
+      const rTX = wTX * D.treePerHalf[0], r5 = w5 * D.treePerHalf[1], rate = rTX + r5, by = [0, 0];
+      let left = L < T.WALK_MARKET ? Math.max(rTX, named - r5) : rTX; const wantTX = left;
+      { const n = Math.min(left, pool[0]); by[0] += n; pool[0] -= n; left -= n; }
+      let left5 = r5; for (const x of [0, 1]) { const n = Math.min(left5, pool[x]); by[x] += n; pool[x] -= n; left5 -= n; }
+      left += left5; const want = wantTX + r5;
       const goods = by[0] * one[0][0] + by[1] * one[1][0], mix = {};
       const m0 = L < T.WALK_MARKET ? mixOf(walkBuys(L)) : D.matMix[0], m1 = D.matMix[1];
       for (const [m, n] of [[m0, by[0] * one[0][0]], [m1, by[1] * one[1][0]]]) for (const [g, sh] of Object.entries(m)) mix[g] = (mix[g] ?? 0) + (sh * n) / Math.max(1e-9, goods);
-      out[L] = { L, half: h, rate, want, by, idle: want - by[0] - by[1], left: [...pool], goods, gold: by[0] * one[0][1] + by[1] * one[1][1], mix,
+      out[L] = { L, half: h, wTX, rate, want, by, idle: left, left: [...pool], goods, gold: by[0] * one[0][1] + by[1] * one[1][1], mix,
         hold: by[0] * D.countHalf[0].holding / Math.max(1, D.countHalf[0].all) + by[1] * D.countHalf[1].holding / Math.max(1, D.countHalf[1].all) }; }
     return out; })();
   const buysAt = L => D.t1Plan[L].by[0] + D.t1Plan[L].by[1];
@@ -926,7 +959,7 @@ function deriveOnce(C) {
   // D-1144: the opening simulation's arguments (tools/balance/opening.mjs); it runs on the written thresholds below and checks them (R118)
   // D-1165: the T1 and T1.5 prices, rates, mixes and purchases bought by the peak (Lv 1-3 buy T1 purchases, Lv 4-6 T1.5's and the T1 ones left)
   const simBase = () => ({ C, row, X1, rungs: pr.rungs, manpowerBase: pr.manpowerBase, priceT1: D.cost.half[0], priceT15: D.cost.half[1], weeksAt: L => Math.round(D.weeks[L - 1] * 100) / 100,
-    treePer: D.treePerHalf[0], treePer15: D.treePerHalf[1], t1Mid: T.TIER_MID[0], pools: [0, 1].map(h => D.countHalf[h].all * T.BOUGHT), stepT1: D.stepT1, stepPrice: D.cost.tierStep[0], mixT1: D.matMix[0], mixT15: D.matMix[1], bonusKG: C.P.prestige.bonusK?.Garden ?? 102, val, needGood: NEED_GOOD, needBuilding: C.needBuilding, matsAt, bonusK: Math.round(pr.held[11]), wagePerW, roomCaps: D.roomCaps, endWeek: Math.ceil(D.reach[T.TIER_START[1] - 1] + 1e-9) + 8,
+    treePer: D.treePerHalf[0], treePer15: D.treePerHalf[1], t1Bound: HS.tiers[0].level, pools: [0, 1].map(h => D.countHalf[h].all * T.BOUGHT), stepT1: D.stepT1, stepPrice: D.cost.tierStep[0], mixT1: D.matMix[0], mixT15: D.matMix[1], bonusKG: C.P.prestige.bonusK?.Garden ?? 102, val, needGood: NEED_GOOD, needBuilding: C.needBuilding, matsAt, bonusK: Math.round(pr.held[11]), wagePerW, roomCaps: D.roomCaps, endWeek: Math.ceil(D.reach[T.TIER_START[1] - 1] + 1e-9) + 8,
     lowUntil: Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9), t1End: Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9) }); // T1's lows: the goods' until the Market stands, the gold's over T1 with the stall as the cushion (opening.mjs, D-1103 point 625)
   mo.getsAt = [0, 0, ...LEVELS.slice(1).map(L => T.POINTS_PER_WP * mo.gets[L - 2])];
   // D-1132 (D-1103 point 504, the designer: "its fine. if neede you can give 1-2 morale leeways to the leveling requirements"): the
@@ -1030,32 +1063,41 @@ function deriveOnce(C) {
   { let gold = D.walk.at(-1).goldEnd, rungAt = Math.ceil(D.reach[T.TIER_START[1] - 1] / T.RUNG_WEEKS);
     for (const t of [2, 3, 4]) {
       const lv = LEVELS.filter(L => tierOf(L) === t), Xt = mo.inc[t - 1], hX = tierHalf(t), pool = { [hX]: D.countHalf[hX].all * T.BOUGHT, [hX + 1]: D.countHalf[hX + 1].all * T.BOUGHT };
-      const inHalf = h => lv.filter(L => halfOf(L) === h).length, perL = (k, h) => (D.countHalf[h].kinds[k] ?? 0) / Math.max(1, inHalf(h));
-      let backlog = 0;
+      // D-1103 point 669: each level's weeks split at the boundary: its TX weeks buy TX purchases at the TX rate, its TX.5 weeks the TX ones left
+      // then TX.5's at the TX.5 rate; the gold comes in evenly over the level's weeks; a purchase the gold cannot pay waits (the backlog)
+      const hw = [sum(lv.map(L => inTX(L))), sum(lv.map(L => D.weeks[L - 1] - inTX(L)))], perL = (k, wTX, w5) => wTX * (D.countHalf[hX].kinds[k] ?? 0) / Math.max(1e-9, hw[0]) + w5 * (D.countHalf[hX + 1].kinds[k] ?? 0) / Math.max(1e-9, hw[1]);
+      let backlog = 0; const seg = { pile: null, income5: 0, cost5: null };
       D.walks[t] = lv.map(L => {
-        const r = row(L), w = D.weeks[L - 1], h = halfOf(L), planned = w * D.treePerHalf[h], draw = mo.drawn[L - 1];
+        const r = row(L), w = D.weeks[L - 1], wTX = inTX(L), w5 = w - wTX, draw = mo.drawn[L - 1];
         const lower = BASIC * mo.inc[0]; // the T1 basics a merc keeps on
         const rungs = Math.floor((D.reach[L - 1] + w) / T.RUNG_WEEKS) - rungAt; rungAt += rungs;
         // the gold in less the stall's goods for the purchases' goods part past the pull's goods, at the markup (D-1087 point 2; E-0383: as the T1 ledger pays it)
-        const goldStart = gold; gold += w * (r.goldIn - r.stallGoods * r.mk) * T.WP_TO_GOLD;
-        const halves = h === hX ? [hX] : [hX, hX + 1], open = sum(halves.map(x => pool[x])), want = Math.min(planned + backlog, open), idle = planned + backlog - want;
-        let left = want, buys = 0, hold = 0; const by = {};
-        for (const x of halves) { const gp = D.cost.half[x][1], n = Math.min(left, pool[x], Math.max(0, gold / gp)); by[x] = n; gold -= n * gp; pool[x] -= n; left -= n; buys += n; hold += (n * D.countHalf[x].holding) / Math.max(1, D.countHalf[x].all); }
-        backlog = want - buys;
+        const goldStart = gold, perWeek = (r.goldIn - r.stallGoods * r.mk) * T.WP_TO_GOLD;
+        let planned = 0, buys = 0, hold = 0, idle = 0; const by = { [hX]: 0, [hX + 1]: 0 };
+        for (const [h, ws] of [[hX, wTX], [hX + 1, w5]]) { if (ws <= 1e-12) continue;
+          if (h === hX + 1 && seg.pile == null) { seg.pile = gold; seg.cost5 = pool[hX] * D.cost.half[hX][1] + pool[hX + 1] * D.cost.half[hX + 1][1]; } // the boundary: the TX weeks' gold left, the TX.5 weeks' bill
+          gold += ws * perWeek; if (h === hX + 1) seg.income5 += ws * perWeek;
+          const p = ws * D.treePerHalf[h], halves = h === hX ? [hX] : [hX, hX + 1], open = sum(halves.map(x => pool[x])), want = Math.min(p + backlog, open);
+          planned += p; idle += p + backlog - want;
+          let left = want;
+          for (const x of halves) { const gp = D.cost.half[x][1], n = Math.min(left, pool[x], Math.max(0, gold / gp)); by[x] += n; gold -= n * gp; pool[x] -= n; left -= n; buys += n; hold += (n * D.countHalf[x].holding) / Math.max(1, D.countHalf[x].all); }
+          backlog = left; }
+        const h = HS.share[L - 1] < 0.5 ? hX + 1 : hX; // the half that holds most of its weeks (a level with none, Lv 21: past the boundary)
         const heldEnd = (L < T.MAX_LEVEL ? row(L + 1) : r).prestige * T.POINTS_PER_WP, ps = presStep(hold * pr.purchase[t - 1], heldEnd);
-        return { L, half: h, week: D.reach[L - 1], weeks: w, m: r.m, mNext: L < T.MAX_LEVEL ? row(L + 1).m : r.m, rungs, squad: r.squad, mStaff: r.mStaff, pStaff: r.pStaff, producers: r.producers,
-          planned, buys, by, backlog, idle, poolLeft: { ...pool }, needs: perL('need', h), toggles: perL('toggle', h), tiers: perL('tier', h), relics: perL('relic', h), itemsOn: Math.max(0, draw - lower) / Xt, draw, Xt,
+        return { L, half: h, wTX, week: D.reach[L - 1], weeks: w, m: r.m, mNext: L < T.MAX_LEVEL ? row(L + 1).m : r.m, rungs, squad: r.squad, mStaff: r.mStaff, pStaff: r.pStaff, producers: r.producers,
+          planned, buys, by, backlog, idle, poolLeft: { ...pool }, needs: perL('need', wTX, w5), toggles: perL('toggle', wTX, w5), tiers: perL('tier', wTX, w5), relics: perL('relic', wTX, w5), itemsOn: Math.max(0, draw - lower) / Xt, draw, Xt,
           eff: { target: r.eff, steps: lerp(T.STEPS, L), toggles: lerp(T.TOGGLES, L), relics: lerp(T.RELICS, L), gold: lerp(T.GOLD_LEVELS, L) },
           gets: T.POINTS_PER_WP * mo.gets[L - 1], next: mo.forLevel[L + 1] ?? null, goldStart, goldEnd: gold,
           held: heldEnd, inUse: ps.inUse, wait: ps.wait, share: r.share, pShare: r.pShare, sShare: r.sShare, limit: pr.limitAt[L - 1] }; });
+      // D-1165: the halves' gold, shown (not a rule): the gold left at the boundary, the gold the TX.5 weeks have (that and their own income),
+      // and what the purchases left at the boundary cost in gold if bought as the gold allows; the weeks a half's rate finds nothing to buy
+      const W = D.walks[t];
+      D.walkHalves = D.walkHalves ?? {};
+      D.walkHalves[t] = { pile: seg.pile ?? gold, income: seg.income5, have: (seg.pile ?? gold) + seg.income5, cost: seg.cost5 ?? 0, short: Math.max(0, (seg.cost5 ?? 0) - (seg.pile ?? gold) - seg.income5),
+        idle: sum(W.map(w => w.idle)), idleWeeks: sum(W.map(w => (w.planned > 1e-9 ? (w.weeks * w.idle) / w.planned : 0))), leftAtPeak: W.at(-1).poolLeft[hX] + W.at(-1).poolLeft[hX + 1], goldAtPeak: W.at(-1).goldEnd,
+        backlogAtPeak: W.at(-1).backlog };
     }
-    D.walk2 = D.walks[2];
-    // D-1165: the halves' gold, shown (not a rule): the gold piled at the end of the TX levels, the gold the TX.5 levels have (that pile and
-    // their own income), and what the TX.5 purchases bought by the peak cost in gold (the TX ones left too) if bought as the gold allows
-    D.walkHalves = Object.fromEntries([2, 3, 4].map(t => { const W = D.walks[t], hX = tierHalf(t), tx = W.filter(w => w.half === hX), up = W.filter(w => w.half === hX + 1);
-      const pile = tx.at(-1).goldEnd, income = sum(up.map(w => w.goldEnd - w.goldStart + sum(Object.entries(w.by).map(([x, n]) => n * D.cost.half[x][1])))), left0 = tx.at(-1).poolLeft;
-      const cost = left0[hX] * D.cost.half[hX][1] + left0[hX + 1] * D.cost.half[hX + 1][1];
-      return [t, { pile, income, have: pile + income, cost, short: Math.max(0, cost - pile - income), idleWeeks: sum(tx.map(w => (w.planned > 1e-9 ? (w.weeks * w.idle) / w.planned : 0))), leftAtPeak: W.at(-1).poolLeft[hX] + W.at(-1).poolLeft[hX + 1], goldAtPeak: W.at(-1).goldEnd }]; })); }
+    D.walk2 = D.walks[2]; }
   // R40's check: in use never over held (the gate), and at each tier's peak (the jump level the hold is read at) the waiting purchases are
   // bought: at most one purchase's Prestige still waits
   for (const w of [...D.walk, ...D.walks[2], ...D.walks[3], ...D.walks[4]]) {
@@ -1477,5 +1519,6 @@ function deriveOnce(C) {
     `Quarters' per-merc picks (D-1103 point 540: "optional extras"; ${C.quarters?.picks ?? 2} a tier at T2-T4 from pools of ${Object.values(C.quarters?.pools ?? {}).map(p => p.length).join(' / ')}) sit outside the options and the walkthrough, so every threshold is reached without them; a merc's pick drawn is Morale over its row, like a room relic's.`,
     'A Prestige building\'s unique bonus (up to 20% of a maxed building) and a relic\'s star in Prestige sit outside the table, as the ladder\'s prizes do.',
   ];
+  HB = D.halfB; // D-1103 point 669: the next pass prices at this boundary
   return D;
 }

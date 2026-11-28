@@ -305,21 +305,26 @@ describe('D-1123 a seeded game: the week step', () => {
     // merged D-1158 (D-1103 point 644: skill XP at the skill's own level, faster far under its level cap) with D-1153 (2026-11-28): re-pinned
     // on the merged tree: seed 2's skills climb faster from week 2, so its squads and hires differ: Hale Fallow and Leif Moroz join the ties,
     // the rivalry comes at week 20 and is buried at 25, the romance stays at week 29; no tie is posted in week 30; m1 holds four ties
-    // D-1165 (the half-tier prices: a T1 build 13 gold, was 14; the T1.5 costs in clay, stone and hides): seed 2's buys and company differ
-    // from its first purchases: Zed Crane joins the ties (rivals buried at weeks 18 and 30), the romance stays at week 29; m1 holds two ties
+    // D-1165 (the half-tier prices, D-1103 point 669's boundary by purchase length: a T1 build 17 gold, was 14; the T1.5 costs in clay, stone
+    // and hides): seed 2's buys and company differ from its first purchases: Yara Thorne joins the ties, best friends at 16, the romance stays
+    // at week 29, no tie posted in week 30; m1 holds two ties
     expect(ties).toEqual([
       "5 Pell Fallow and Lian Zhao became friends (a good time at the base).",
       "6 Pell Fallow and Gale Vale became friends (a good time at the base).",
-      "9 Pell Fallow and Gale Vale became good friends (a good time at the base).",
-      "18 Lian Zhao and Zed Crane buried the hatchet (a good time at the base).",
-      "21 Pell Fallow and Lian Zhao drifted apart.",
+      "12 Pell Fallow and Gale Vale became good friends (a good time at the base).",
+      "16 Pell Fallow and Gale Vale became best friends (a good time at the base).",
+      "16 Pell Fallow and Yara Thorne became friends (a good time at the base).",
+      "18 Pell Fallow and Yara Thorne drifted apart.",
+      "19 Lian Zhao and Yara Thorne became friends (a good time at the base).",
+      "20 Pell Fallow and Lian Zhao drifted apart.",
+      "21 Pell Fallow and Lian Zhao became friends (a good time at the base).",
+      "27 Pell Fallow and Lian Zhao drifted apart.",
       "29 Pell Fallow and Gale Vale fell in love.",
-      "30 Pell Fallow and Zed Crane buried the hatchet (a good time at the base).",
     ]);
-    expect(s.report!.company ?? []).toEqual(['★★ Pell Fallow and Zed Crane buried the hatchet (a good time at the base).']); // D-1165: week 30's tie is posted
+    expect(s.report!.company ?? []).toEqual([]);
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "lover of Gale Vale · 89 · 7 · good on the quest \"Escort through the holy grotto\" (week 30)",
-      "on bad terms with Zed Crane · -7 · -2 · good at the base (week 30)",
+      "lover of Gale Vale · 100 · 7 · good at the base (week 30)",
+      "on good terms with Lian Zhao · 12 · -4 · good at the base (week 30)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {
