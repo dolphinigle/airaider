@@ -299,28 +299,20 @@ describe('D-1123 a seeded game: the week step', () => {
     // D-1103 point 623 (the playtest's temporary opening, 13 vegetables / 9 water / 12 wood / 3 clay / 150 gold): seed 2's company and its ties move again
     // D-1103 point 628 (the quest's ±5% roll moves its reward too): seed 2's quest pay moves from its first reward, so its hires, squads and
     // ties differ from week 15: Freya Novak joins the ties, Pell Fallow and Gale Vale fall in love at week 26, and no tie is posted in week 30
+    // D-1158 (D-1103 point 644: skill XP at the skill's own level, faster far under its level cap): seed 2's skills climb faster from week 2,
+    // so its squads and hires differ: the rivals bury the hatchet at week 15, Zed Crane and Ying Choi join the ties, no love, and m1 holds no tie at week 30
     expect(ties).toEqual([
       "5 Pell Fallow and Lian Zhao became friends (a good time at the base).",
       "6 Pell Fallow and Gale Vale became friends (a good time at the base).",
       "8 Lian Zhao and Gale Vale became rivals (a bad time at the base).",
       "12 Pell Fallow and Gale Vale became good friends (a good time at the base).",
-      "16 Gale Vale and Freya Novak became friends (a good time on the quest \"Clear the pass stockade\").",
-      "18 Pell Fallow and Gale Vale became best friends (a good time at the base).",
-      "19 Pell Fallow and Lian Zhao drifted apart.",
-      "19 Pell Fallow and Freya Novak became rivals (a bad time at the base).",
-      "19 Lian Zhao and Gale Vale buried the hatchet.",
-      "22 Pell Fallow and Freya Novak buried the hatchet (a good time at the base).",
-      "23 Gale Vale and Freya Novak drifted apart.",
-      "24 Pell Fallow and Lian Zhao became rivals (a bad time at the base).",
-      "26 Gale Vale and Pell Fallow fell in love.",
+      "15 Lian Zhao and Gale Vale buried the hatchet (a good time at the base).",
+      "19 Gale Vale and Zed Crane became friends (a good time at the base).",
+      "23 Zed Crane and Ying Choi became friends (a good time at the base).",
+      "25 Zed Crane and Ying Choi became good friends (a good time at the base).",
     ]);
-    // D-1103 point 628: no tie is posted in week 30; m1 holds three ties at week 30
     expect(s.report!.company ?? []).toEqual([]);
-    expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "lover of Gale Vale · 100 · 7 · good at the base (week 30)",
-      "rival of Lian Zhao · -13 · -4 · good at the base (week 30)",
-      "on bad terms with Ying Choi · -8 · -1 · bad on the quest \"Secure the spirit tree\" (week 28)",
-    ]);
+    expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {
     const s = company(s => unit(s, 'a', 'elf', 'woman', 'Monk', ['Very Beautiful']), s => unit(s, 'b', 'elf', 'man', 'Monk', []));
