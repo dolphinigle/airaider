@@ -1415,3 +1415,8 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
     - D-1076 is accepted: the manpower limit falls when the Prestige held falls (Claude's option 1, the held with everyone home);
     - the factions' leftovers are Claude's to decide and build;
     - every feature is built first (the goods rework's build, FT-048, FT-049, the factions' leftovers), by agents; the balance pass comes LAST, on the finished content, and re-derives every key (no key parked), then the golden playthrough and a playable check before the designer is asked to play.
+
+610. **No new rules to fit play; no hand-played runs.** On Claude's progress report (a quest's 1x part paid in provisions, four starters, a manpower grace, all Claude's rules to make play match the paper, found by agents playing the text UI by hand), the designer, verbatim: "> quest base pay comes as provisions: ????? wtff? didn youb ench again??? didnt i say to only balance with paper / derive instead of making new rules likethsi???" So:
+    - the hand-played text-UI checks (E-0409, E-0413) were benching (principle 4 already says a text-UI run is benching), and the provisions rule, the four starters and the manpower grace were new rules invented to fit play, against principle 2 and point 23 (which already says how a short company plays: it keeps the squad home);
+    - none of it is merged to main: it stays on `fix/inline` (D-1141, the D-1142 habits on it, E-0413) until the designer says what to keep;
+    - balance is by paper and derivation only; a gap between paper and engine goes to the designer as a question, never a new rule.
