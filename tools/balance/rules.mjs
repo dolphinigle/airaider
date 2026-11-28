@@ -223,6 +223,12 @@ export function checkRules(D, C, ops) {
   // R41 with D-1076 (the designer: "manpower limit falls when prestige falls: should be yes"): a rung's manpower counts only while the Prestige
   // held (with everyone home) reaches it; on the table held never falls, so the limit at a level's reach is the rungs paid by then
   for (let L = 2; L <= T.MAX_LEVEL; L++) if (row(L).prestige < row(L - 1).prestige - 1e-9) bad('R41', `Lv ${L}: the Prestige held ${r2(row(L).prestige)} WP falls under Lv ${L - 1}'s: the limit would drop (D-1076)`, 'PRESTIGE_STAFF');
+  // R118 (D-1144): the opening simulation reaches T2 within 2 weeks of the table, and holds R40's gate (in use over held only on grace)
+  if (D.sim) { const t2 = D.sim.t2Week == null ? Infinity : D.sim.t2Week - 1;
+    if (Math.abs(t2 - D.reach[T.TIER_START[1] - 1]) > 2) bad('R118', `the opening simulation reaches Lv ${T.TIER_START[1]} at week ${t2}, the table at ${r2(D.reach[T.TIER_START[1] - 1])}`, 'the simulation plan or the T1 rows');
+    for (const w of D.sim.weeks) if (w.inUse > w.held && !w.acts.some(a => a.startsWith('Prestige short'))) { bad('R118', `week ${w.week}: Prestige in use ${w.inUse} over held ${w.held} with no grace left`, 'the simulation plan'); break; } }
+  // R119 (D-1103 point 612): the grace pool is the designer's 3 weeks, one back every 12
+  if (C.P.prestige.grace?.weeks !== 3 || C.P.prestige.grace?.refillWeeks !== 12) bad('R119', `the grace pool is ${JSON.stringify(C.P.prestige.grace)}, the designer's 3 weeks, one back every 12`, 'P.prestige.grace (the designer\'s)');
   // R77: the manpower limit 5 -> 8 by Lv 4
   // D-1144 (D-1103 point 611: "first one from 8 -> 9, susequent ones just +1 to everything"): 9 by Lv 4, then the row + 1
   if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 9 }) || T.MANPOWER_LIMIT_OVER !== 1 || D.prestige.manpowerBase !== 5 || D.prestige.limitAt[3] < 9) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${D.prestige.limitAt[3]} at Lv 4`, 'MANPOWER_LIMIT');
