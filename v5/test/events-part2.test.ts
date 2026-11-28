@@ -274,7 +274,9 @@ describe('D-1127 text-playable: the threat card on the board and the paper', () 
     s.phase = 'plan'; s.screen = { name: 'board' };
     const board = renderScreen(s, []);
     expect(board).toContain(RAID_LINE);
-    expect(paperLines(s).filter(l => /Raiders|Deadline/.test(l))).toEqual(RAID_PAPER);
+    // D-1147 (point 618): the paper opens with the coming 12 weeks, this week's headline on it and the deadline on its due week
+    expect(paperLines(s)[1]).toBe("NEXT 12 WEEKS: W12 (Spring) now: Raiders Sighted ★★★ · W13 · W14 · W15 (Summer) Deadline: Raiders' camp at the robbers' woods ★★★ · W16 · W17 · W18 (Autumn) · W19 · W20 · W21 (Winter) Winter Comes ★★ · W22 · W23");
+    expect(paperLines(s).slice(2).filter(l => /Raiders|Deadline/.test(l))).toEqual(RAID_PAPER);
   });
 });
 

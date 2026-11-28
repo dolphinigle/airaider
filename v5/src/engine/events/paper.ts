@@ -12,7 +12,7 @@ import { FACTION } from '../data/factions';
 import { NEED_BUILDING } from '../data';
 import { servedItems, unlockedGoods } from '../base';
 import { relationText, relationsOf, shapeName } from '../factions/relations';
-import { CALENDAR_EVENTS, EVENT_BY_ID, POSTS, WINTER, moodText } from './data';
+import { CALENDAR_EVENTS, ESCAPE, EVENT_BY_ID, POSTS, WINTER, moodText } from './data';
 import { threatStakes } from './threats';
 import { conditions, effectText, leftText, questRegion, rumoured, type ConditionView } from './read';
 
@@ -22,9 +22,14 @@ const nameOf = (s: GameState, id: string): string => s.roster.mercs.find(m => m.
 const names = (xs: string[]): string => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`);
 
 /** One paper item: an event as posted, with its comment's speaker named. */
-export interface PaperItem { id: string; title: string; line: string; star: number; good?: boolean; gave?: string; comment?: { unit: string; name: string; line: string } }
+export interface PaperItem { id: string; title: string; line: string; star: number; good?: boolean; gave?: string; comment?: { unit: string; name: string; line: string }; people?: string[] } // people: the units it names (D-1147: a solo moment's scene)
 export interface PaperCondition { name: string; good: boolean; text: string; left: string; source: string; answer: string }
-export interface PaperComing { week: number; date: string; in: number; title: string; text: string; bad: boolean }
+/** D-1147: what a coming item is, for the paper's 12-week strip (its icon): a rumoured event, a threat's deadline, the seasons' turns, the
+ * New Year, a wedding, a faction relation starting or ending. `star` where the thing has one on the game's star scale. */
+export type ComingKind = 'event' | 'threat' | 'winter' | 'spring' | 'year' | 'wedding' | 'faction';
+export interface PaperComing { week: number; date: string; in: number; title: string; text: string; bad: boolean; kind: ComingKind; star?: number }
+/** D-1147 (D-1103 point 618): one week of the paper's strip, this week first: its season, this week's headlines, the coming items. */
+export interface AheadCell { week: number; date: string; season: string; seasonIndex: number; now: boolean; items: { kind: ComingKind | 'headline'; title: string; bad: boolean; star?: number }[] }
 export interface PaperView {
   week: number; date: string;
   review: { year: number; lines: string[] } | null;  // a new year's first paper: the year just ended in review (its rarest memories)
@@ -34,12 +39,12 @@ export interface PaperView {
   coming: PaperComing[];
   abroad: string[];
   company: string[];
-  moment: { names: string[]; line: string } | null; // D-1127 (point 492): the moment of the week (its line the AI's, written ahead; a template with the AI off)
+  moment: { names: string[]; ids: string[]; good: boolean; line: string } | null; // D-1127 (point 492): the moment of the week (its line the AI's, written ahead; a template with the AI off)
 }
 
 const item = (s: GameState, e: PostedEvent): PaperItem => ({
   id: e.id, title: e.title, line: e.line, star: e.star, ...(e.good != null ? { good: e.good } : {}), ...(e.gave ? { gave: e.gave } : {}),
-  ...(e.comment ? { comment: { ...e.comment, name: nameOf(s, e.comment.unit) } } : {}),
+  ...(e.comment ? { comment: { ...e.comment, name: nameOf(s, e.comment.unit) } } : {}), ...(e.people?.length ? { people: e.people } : {}),
 });
 
 /** A condition's answer (point 468: every bad event shows its answer): what the company has against it this week, in plain numbers. */
@@ -70,18 +75,23 @@ export function conditionAnswer(s: GameState, c: ConditionView): string {
 
 /** The announced events of one week ahead: rumoured director events, the calendar's, relation events starting or ending. */
 function comingAt(s: GameState, wk: number): PaperComing[] {
-  const out: PaperComing[] = [], at = (title: string, text: string, bad: boolean): void => { out.push({ week: wk, date: dateShort(s, wk), in: wk - s.week, title, text, bad }); };
-  for (const p of s.events?.ahead ?? []) if (p.week === wk && rumoured(p, s.week)) { const d = EVENT_BY_ID[p.id]!, c = d.condition; at(d.title, c ? `${effectText(c.effect)}, ${c.weeks === 1 ? '1 week' : `${c.weeks} weeks`}` : d.mood ? moodText(d) : d.flavor, !d.good); }
-  if (isHalt(s, wk) && !isHalt(s, wk - 1)) { const h = nextHalt(s, wk)!; at(CALENDAR_EVENTS.winter.title, `${effectText(WINTER.effect)}, weeks ${h.from} to ${h.to}`, true); }
-  if (!isHalt(s, wk) && isHalt(s, wk - 1)) at(CALENDAR_EVENTS.spring.title, "Winter's condition ends", false);
-  if (yearWeek(s, wk) === 1) at(CALENDAR_EVENTS.newYear.title, `Year ${yearOf(s, wk)} begins; Year ${yearOf(s, wk) - 1} in review`, false);
+  const out: PaperComing[] = [], at = (kind: ComingKind, title: string, text: string, bad: boolean, star?: number): void => {
+    out.push({ week: wk, date: dateShort(s, wk), in: wk - s.week, title, text, bad, kind, ...(star != null ? { star } : {}) });
+  };
+  for (const p of s.events?.ahead ?? []) if (p.week === wk && rumoured(p, s.week)) { const d = EVENT_BY_ID[p.id]!, c = d.condition; at('event', d.title, c ? `${effectText(c.effect)}, ${c.weeks === 1 ? '1 week' : `${c.weeks} weeks`}` : d.mood ? moodText(d) : d.flavor, !d.good, d.star); }
+  if (isHalt(s, wk) && !isHalt(s, wk - 1)) { const h = nextHalt(s, wk)!; at('winter', CALENDAR_EVENTS.winter.title, `${effectText(WINTER.effect)}, weeks ${h.from} to ${h.to}`, true, CALENDAR_EVENTS.winter.star); }
+  if (!isHalt(s, wk) && isHalt(s, wk - 1)) at('spring', CALENDAR_EVENTS.spring.title, "Winter's condition ends", false, CALENDAR_EVENTS.spring.star);
+  if (yearWeek(s, wk) === 1) at('year', CALENDAR_EVENTS.newYear.title, `Year ${yearOf(s, wk)} begins; Year ${yearOf(s, wk) - 1} in review`, false, CALENDAR_EVENTS.newYear.star);
   // D-1127 (point 486): a threat card's deadline (on the card and the calendar); (point 491) a wedding, forecast by the engagement
-  for (const q of s.quest.board) if (q.threat && q.stands === wk) at(`Deadline: ${q.title}`, threatStakes(s, q).replace(/^if left by [^:]*: /, 'if left or lost: '), true);
-  for (const p of Object.values(s.relations?.pairs ?? {})) if (p.romance === 'engaged' && p.wedding === wk) at(`The wedding of ${nameOf(s, p.a)} and ${nameOf(s, p.b)}`, 'both: Got married; everyone else: At the wedding', false);
+  for (const q of s.quest.board) if (q.threat && q.stands === wk) {
+    const star = q.threat.kind === 'escape' ? EVENT_BY_ID[ESCAPE]?.star : POSTS[q.threat.kind].star;
+    at('threat', `Deadline: ${q.title}`, threatStakes(s, q).replace(/^if left by [^:]*: /, 'if left or lost: '), true, star);
+  }
+  for (const p of Object.values(s.relations?.pairs ?? {})) if (p.romance === 'engaged' && p.wedding === wk) at('wedding', `The wedding of ${nameOf(s, p.a)} and ${nameOf(s, p.b)}`, 'both: Got married; everyone else: At the wedding', false);
   for (const r of relationsOf(s)) {
     const sides = `${FACTION[r.a]?.name ?? r.a} and ${FACTION[r.b]?.name ?? r.b}`;
-    if (r.starts === wk) at(`${shapeName(r)} between ${sides}`, `begins, to week ${r.ends}: more of their work`, false);
-    if (r.ends + 1 === wk) at(`${shapeName(r)} between ${sides}`, 'ends', false);
+    if (r.starts === wk) at('faction', `${shapeName(r)} between ${sides}`, `begins, to week ${r.ends}: more of their work`, false);
+    if (r.ends + 1 === wk) at('faction', `${shapeName(r)} between ${sides}`, 'ends', false);
   }
   return out;
 }
@@ -102,13 +112,38 @@ export function paperView(s: GameState): PaperView {
     thisWeek: conditions(s).map(c => ({ name: c.name, good: c.good, text: effectText(c.effect), left: leftText(c, s.week), source: c.source, answer: conditionAnswer(s, c) })),
     coming, abroad,
     company: now.filter(e => e.class === 'notice' && e.id !== POSTS.moment.id).map(e => `${STAR(e.star)} ${e.title}`),
-    moment: moment ? { names: (moment.people ?? []).map(id => nameOf(s, id)), line: moment.line } : null,
+    moment: moment ? { names: (moment.people ?? []).map(id => nameOf(s, id)), ids: moment.people ?? [], good: moment.good !== false, line: moment.line } : null,
   };
+}
+
+/** D-1147 (D-1103 point 618): the paper's strip, this week and the next ones (P.calendar.yearWeeks in all, a year), each with its season
+ * and what is on it: this week's headlines, then every announced item (comingAt, the calendar's and Coming up's one source). */
+export function aheadView(s: GameState): AheadCell[] {
+  const cells: AheadCell[] = [];
+  for (let wk = s.week; wk < s.week + P.calendar.yearWeeks; wk++) {
+    const se = seasonAt(s, wk), now = wk === s.week;
+    // this week: its headlines, and a deadline or wedding falling on it (the rest of this week's dates are its headlines already)
+    const heads: AheadCell['items'] = now ? (s.events?.log ?? []).filter(e => e.paper === s.week && e.class === 'headline').sort((a, b) => b.star - a.star)
+      .map(e => ({ kind: 'headline' as const, title: e.title, bad: e.good === false, star: e.star })) : [];
+    const items = [...heads, ...comingAt(s, wk).filter(c => !now || c.kind === 'threat' || c.kind === 'wedding').map(c => ({ kind: c.kind, title: c.title, bad: c.bad, ...(c.star != null ? { star: c.star } : {}) }))];
+    cells.push({ week: wk, date: dateShort(s, wk), season: se.name, seasonIndex: se.index, now, items });
+  }
+  return cells;
+}
+
+/** D-1147: the strip as one text line, the text paper's top ("W10 now: Raiders Sighted ★★★ · W11 · W12 Winter Comes ★★ · …"). A week's
+ * season is named where it turns (and on the first week). */
+export function aheadLine(s: GameState): string {
+  return `NEXT ${P.calendar.yearWeeks} WEEKS: ` + aheadView(s).map((c, i, xs) => {
+    const turn = i === 0 || xs[i - 1]!.season !== c.season ? ` (${c.season})` : '';
+    const what = c.items.map(x => `${x.title}${x.star ? ` ${STAR(x.star)}` : ''}`).join(', ');
+    return `W${c.week}${turn}${c.now ? ' now' : ''}${what ? `${c.now ? ':' : ''} ${what}` : ''}`;
+  }).join(' · ');
 }
 
 /** The paper as text lines (the text game's screen; the web shows the same reads). */
 export function paperLines(s: GameState): string[] {
-  const v = paperView(s), out: string[] = [`THE WEEK'S PAPER · ${v.date} (week ${v.week})`];
+  const v = paperView(s), out: string[] = [`THE WEEK'S PAPER · ${v.date} (week ${v.week})`, aheadLine(s)];
   if (v.review) out.push('', `YEAR ${v.review.year} IN REVIEW`, ...(v.review.lines.length ? v.review.lines.map(l => `  ${l}`) : ['  A quiet year.']));
   out.push('', 'FRONT PAGE');
   if (!v.front.length && !v.news.length) out.push('  A quiet week: no headlines.');
