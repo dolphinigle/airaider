@@ -299,6 +299,7 @@ export interface BuildingKey {
   name: string;
   kind: BuildingKind;         // 'none': not built
   icon: string;               // the key number's icon: the main good's, ◆, the need's, ⚒️ (work), 🛏️/⛓️ (rooms, cells)
+  good?: string;              // a goods building: the good the icon stands for (the GUI draws its picture, D-1103 point 632)
   value: number;              // this week's projection in its unit: the top good's units (goods[0]), Prestige, work (need, service), rooms filled (housing)
   last: number;               // last week in the same unit
   wp: number;                 // this week's projected work (the building's output): buildingWp's wp
@@ -457,7 +458,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
   const workers = wi < 0 ? [] : [...b.jobs[wi]!.workers];
   const inSlots = workers.slice(0, slots), away = inSlots.filter(id => p.gone.has(id)), working = inSlots.length - away.length;
   const w = pb.wp[name] ?? buildingWp(p.projected, name), wp = w.wp, lastWp = buildingOutput(s, name), ran = p.ranEff[name] ?? b.eff;
-  let icon: string = RESOURCE_GLYPH.work, value = wp, last = lastWp, goods: BuildingKey['goods'] = [], serves: boolean | null = null;
+  let icon: string = RESOURCE_GLYPH.work, good: string | undefined, value = wp, last = lastWp, goods: BuildingKey['goods'] = [], serves: boolean | null = null;
   if (kind === 'goods') {
     const made = pb.made[name] ?? {}, before = s.base.made[name] ?? {}, unlocked = new Set(unlockedGoods(s, b));
     const names = [...new Set([...Object.keys(made), ...Object.keys(before), ...b.tiles.filter((k): k is string => !!k).map(tileGood).filter(g => unlocked.has(g))])];
@@ -465,7 +466,8 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
     value = goods[0]?.units ?? 0; // the top good's units under its own icon; every good's are in goods[] (the tile's chip row)
     last = goods[0]?.last ?? 0;
     const k0 = b.tiles.find(k => k);
-    icon = goods[0]?.icon ?? goodGlyph(k0 ? tileGood(k0) : BUILDINGS[name]?.base.goods[0] ?? '');
+    good = goods[0]?.good ?? (k0 ? tileGood(k0) : BUILDINGS[name]?.base.goods[0]);
+    icon = goodGlyph(good ?? '');
   } else if (kind === 'prestige') {
     icon = RESOURCE_GLYPH.prestige;
     value = pb.prestige.sources[name] ?? 0;
@@ -497,7 +499,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
     ...(ran < 1 - EPS ? [`efficiency ${Math.round(ran * 100)}%`] : []),
     ...(short ? [`${short} not served this week`] : []),
   ];
-  return { name, kind, icon, value, last, wp, base: w.base, effMult: w.eff, parts: w.parts, ...(why ? { goodsWhy: why } : {}), workText: kind === 'housing' || name === P.inventory.building || name === P.items.building ? '' : workText(w), lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
+  return { name, kind, icon, ...(good ? { good } : {}), value, last, wp, base: w.base, effMult: w.eff, parts: w.parts, ...(why ? { goodsWhy: why } : {}), workText: kind === 'housing' || name === P.inventory.building || name === P.items.building ? '' : workText(w), lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
 }
 
 /**
@@ -589,7 +591,8 @@ export function ladderView(s: GameState, ahead = LADDER_AHEAD): LadderView {
 // ------------------------------------------------------------ a cost as chips (ui-language.md section 3 "Cost")
 
 /** One chip of a cost: the kit's Cost part (v5/src/web/kit/chips.tsx) takes these. `need` and `have` in the item's own unit. */
-export interface CostItem { kind: 'gold' | 'prestige' | 'goods' | 'seed'; icons: string[]; need: number; have: number; short: boolean; tip: string[] }
+/** goods: the goods the icons stand for (D-1103 point 632: the GUI draws each one's picture, GoodIcon; icons stay the text UI's emoji). */
+export interface CostItem { kind: 'gold' | 'prestige' | 'goods' | 'seed'; icons: string[]; goods?: string[]; need: number; have: number; short: boolean; tip: string[] }
 const haveLine = (have: number, need: number, word = 'have'): string => `${word} ${n1(have)}${need > have + EPS ? ` · short ${n1(need - have)}` : ''}`;
 
 /**
@@ -607,11 +610,11 @@ export function costView(s: GameState, c: Cost): CostItem[] {
   // D-1136 (FT-048): every material is required, each its even share of the WP: one chip a good, in its units
   if (c.wp > EPS && c.materials.length) for (const { good: g, units: need } of materialUnits(c.materials, c.wp)) {
     const have = s.stock[g] ?? 0;
-    out.push({ kind: 'goods', icons: [goodGlyph(g)], need, have, short: need > have + EPS, tip: [g, haveLine(have, need)] });
+    out.push({ kind: 'goods', icons: [goodGlyph(g)], goods: [g], need, have, short: need > have + EPS, tip: [g, haveLine(have, need)] });
   }
   if (c.seed) {
     const { good, units } = c.seed, have = s.stock[good] ?? 0;
-    out.push({ kind: 'seed', icons: [goodGlyph(good)], need: units, have, short: units > have + EPS, tip: [`${good} (the seed)`, haveLine(have, units)] });
+    out.push({ kind: 'seed', icons: [goodGlyph(good)], goods: [good], need: units, have, short: units > have + EPS, tip: [`${good} (the seed)`, haveLine(have, units)] });
   }
   return out;
 }

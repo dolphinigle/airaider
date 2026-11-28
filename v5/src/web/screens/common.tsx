@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { ScreenProps } from './props';
 import { FORGE, KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, forgeStep, step, workDoes, type EventBanner, type ForgeStep, type RecipeView } from '../../engine/index';
-import { GoodIcon } from '../GoodIcon';
+import { GoodIcon, GoodOr } from '../GoodIcon';
 import { setView } from '../researchView';
 import { RewardPopup } from '../RewardPopup';
 import type { Choice, GameEvent, GameState, Merc, ScreenName } from '../../engine/types';
@@ -81,7 +81,7 @@ const EVENT_ICON: Record<string, string> = {
   'inn.caravan': '🐫', 'inn.quiet': '🛤️', 'free.recruit': '🗡️', 'free.goods': '📦', 'free.unknown': '🎁',
   'key.inn': '🍺', 'key.market': '🎪',
 };
-const eventIcon = (b: EventBanner): string => EVENT_ICON[b.id] ?? b.chips[0]?.icon ?? (b.tag === 'GOOD' ? '✨' : '⚠');
+const eventIcon = (b: EventBanner): ReactNode => EVENT_ICON[b.id] ?? (b.chips[0] ? <GoodOr good={b.chips[0].good} icon={b.chips[0].icon} /> : (b.tag === 'GOOD' ? '✨' : '⚠'));
 /** A tip line without the engine's reassurances (the odds already count it, it ends with the week, what is not changed): the CLI
  * keeps them; the card shows the effect and the answer only. */
 const calm = (line: string): string => line
@@ -111,7 +111,7 @@ export function EventIntro({ s, open, onClose }: { s: GameState; open: boolean; 
           <span className="evi-art" aria-hidden="true">{eventIcon(b)}</span>
           <h3 className="evi-title">{b.title}</h3>
           <p className="evi-flavor">{b.flavor}</p>
-          <span className="ev-chips">{b.chips.map((c, i) => <Chip key={i} size="sm" icon={c.icon} text={c.text} tone={c.tone === 'good' ? 'ok' : 'bad'} tip={effectTip(b)} />)}</span>
+          <span className="ev-chips">{b.chips.map((c, i) => <Chip key={i} size="sm" icon={<GoodOr good={c.good} icon={c.icon} />} text={c.text} tone={c.tone === 'good' ? 'ok' : 'bad'} tip={effectTip(b)} />)}</span>
         </div>
       ))}
       <button type="button" className="btn go evi-go" data-testid="event-intro-go" onClick={onClose}>Begin the week ▸</button>
@@ -198,7 +198,7 @@ export function EventBannerBox({ s, cs, send }: { s: ScreenProps['s']; cs?: Choi
             <span className="ev-big" aria-hidden="true">{eventIcon(b)}</span>
             <div className="ev-mid">
               <h3 className="ev-title">{b.title}<span className="ev-i" tabIndex={0} role="img" {...tip(eventTip(b))}>ⓘ</span></h3>
-              <span className="ev-chips">{b.chips.map((c, i) => <Chip key={i} size="sm" icon={c.icon} text={c.text} tone={c.tone === 'good' ? 'ok' : 'bad'} tip={effectTip(b)} />)}</span>
+              <span className="ev-chips">{b.chips.map((c, i) => <Chip key={i} size="sm" icon={<GoodOr good={c.good} icon={c.icon} />} text={c.text} tone={c.tone === 'good' ? 'ok' : 'bad'} tip={effectTip(b)} />)}</span>
             </div>
             <span className="ev-acts">
               {go && send && <ChoiceBtn c={go} send={send} kind="small go">Go ▸</ChoiceBtn>}

@@ -18,10 +18,10 @@ import type { ActorSpec, StageBeat } from '../stage/stage';
 import type { Outcome, Tier } from '../stage/beat';
 import type { WorkMaterial } from '../stage/fx';
 import type { SoundName } from '../stage/sound';
-import { KIND_ICON, foeCasts, goodIcon } from '../look';
+import { KIND_ICON, foeCasts, goodIcon, goodImg } from '../look';
 
 /** A piece of loot as the bag and the loot show draw it: its words, its icon, its rarity colour (RARITY_COLOR), its tier. */
-export interface LootPiece { label: string; icon: string; rc: string; tier: number; gold?: number }
+export interface LootPiece { label: string; icon: string; good?: string; rc: string; tier: number; gold?: number } // good: a goods drop's good (drawn as its picture, D-1103 point 632)
 /** The check panel (point 13): who tries, the skill, the level against the quest's (the difficulty), the odds, the stake, the needle's landing. */
 export interface CheckView {
   unit: string; name: string; skill: string; level: number; vs: number; chance: number; pass: boolean;
@@ -107,8 +107,10 @@ export function pieceOf(d: Drop): LootPiece {
   const rc = RARITY_COLOR[d.tier] ?? 'grey';
   const icon = d.kind === 'goods' ? goodIcon(d.good) : d.kind === 'ticket' ? KIND_ICON[d.ticket.kind] ?? '❔' : d.kind === 'box' ? '🎁' : '🧪';
   const label = d.kind === 'item' ? itemLabel(d.item) : dropWords(d);
-  return { label, icon, rc, tier: d.tier };
+  return { label, icon, ...(d.kind === 'goods' ? { good: d.good } : {}), rc, tier: d.tier };
 }
+/** A piece's icon as HTML for the hand-built loot flights: a good's picture (its emoji if the file is missing), else the glyph. */
+export const pieceHtml = (p: LootPiece): string => (p.good ? `<img class="gi" src="${goodImg(p.good)}" alt="" draggable="false" onerror="this.replaceWith('${p.icon}')">` : p.icon);
 export const goldPiece = (n: number): LootPiece => ({ label: `${n} gold`, icon: '🪙', rc: 'gold', tier: 0, gold: n });
 /** The chime a piece lands with (E-0405 loot-*, coins-*): by its rarity word (wordOf), coins by the pile. */
 export const chimeOf = (p: LootPiece): SoundName =>

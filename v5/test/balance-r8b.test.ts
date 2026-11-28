@@ -5,7 +5,7 @@ import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
 import { applyBaseCommand } from '../src/engine/base';
 import { checkChance } from '../src/engine/quest/run';
 import { WORK_SKILLS, type SkillName } from '../src/engine/data';
-import { questDrops, questLocation } from '../src/engine/quest/board';
+import { questDrops, questLocation, rewardBudget } from '../src/engine/quest/board';
 
 // D-0760 (E-0340): these tests read rules from before a Morale building's worker place moved to tier 2 and its standing work
 // (they put a worker in a tier-1 Mess Hall or Infirmary); D-0760's own rules are tested in need-places.test.ts
@@ -63,10 +63,11 @@ describe('E-0043 r8b: checks', () => {
   it('D-1103 points 153-154 (R101, replaces the old checkStake): the first check guards the quest\'s most valuable loot piece (none: 30% of the budget in gold); the rest are hazards', () => {
     for (let seed = 1; seed <= 10; seed++) for (const q of newGame({ seed }).quest.board) {
       const cs = q.nodes.flatMap(n => (n.kind === 'check' ? [n] : [])), rest = questDrops(q).slice(1);
-      const prize = cs[0]!.prize!, cap = q.budget * P.quest.prizeCap; // D-1103 point 212: a piece over 40% of the budget is never the prize
+      // D-1103 point 628: the reward's budget is the card's times the quest's own roll (rewardBudget), so the cap and the gold prize read it
+      const budget = rewardBudget(q), prize = cs[0]!.prize!, cap = budget * P.quest.prizeCap; // D-1103 point 212: a piece over 40% of the budget is never the prize
       const under = (prize.kind === 'drop' ? rest : questDrops(q)).filter(d => d.value <= cap);
       if (prize.kind === 'drop') { expect(prize.drop.value).toBeLessThanOrEqual(cap); for (const d of under) expect(d.value).toBeLessThanOrEqual(prize.drop.value); }
-      else { expect(under).toEqual([]); expect(prize.amount).toBeLessThanOrEqual(Math.round(q.budget * P.quest.prizeGold)); }
+      else { expect(under).toEqual([]); expect(prize.amount).toBeLessThanOrEqual(Math.round(budget * P.quest.prizeGold)); }
       for (const n of cs.slice(1)) expect(n.prize).toBeNull();
     }
   });
