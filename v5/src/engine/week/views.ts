@@ -16,7 +16,7 @@ import { loanedOut } from '../contracts/read';
 import { payRule } from '../contracts';
 import { arsenalE } from '../quest/items';
 import { needFree } from '../events/read';
-import { AUTO_NEXT, autoOn, boostMods, keysCheapFirst, lastGood, recipesAt, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
+import { AUTO_NEXT, autoOn, boostMods, keysCheapFirst, lastGood, recipesAt, skipWords, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
 import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, needName, traitGlyph, type SkillName } from '../data';
 import { controlView, manpowerLimit, manpowerUsed, nextManpower, mpText, type ManpowerNext } from '../base/manpower';
 import { standingAt } from '../base/ladder';
@@ -444,6 +444,29 @@ export function tileView(s: GameState, name: string): TileView | null {
   ];
   return { name, cells, goods, picks: goods.flatMap(g => g.picks), raw: plan.raw, used: plan.used, unused: plan.unused, idle: plan.idle, price: tilePrice(b), next: autoOn(s, b) ? AUTO_NEXT : lastGood(b) ? tileLabel(lastGood(b)!) : null, away, skill, best, spare, warns };
 }
+
+/** D-1154: a production building whose work runs past its tiles this week (its projected tile plan's `unused`, as tileView reads it). */
+export interface TileWaste {
+  name: string;
+  work: number; tiles: number; unused: number; // the workers' WP, its tiles, the WP no tile takes (round1)
+  price: number;                               // the next tile's gold
+  skips: string[];                             // why tiles let work pass (skipWords): none when it simply has too few tiles
+  short: string;                               // "0.6 WP unused: buy a tile" (a list's mark)
+  text: string;                                // "2.6 WP of work, 2 tiles: 0.6 WP unused, buy a tile 12 g" (a tip, the card's line)
+}
+/** D-1154 (D-1103 point 636: "a clear indicator if a workplace needs more tile slots"): the work a production building's tiles leave unused this week, or null. Show only. */
+export function tileWaste(s: GameState, name: string): TileWaste | null {
+  const b = s.base.buildings[name];
+  if (!b || !isProduction(name)) return null;
+  const p = projectWeek(s), plan = (p.projected.base.wp[name] ?? buildingWp(p.projected, name)).tiles;
+  if (!plan || plan.unused < 0.1 - 1e-9) return null; // a tenth of a tile or more: less is not worth a tile's gold to say (show only)
+  const skips = skipWords(plan), work = round1(plan.raw), unused = round1(plan.unused), price = tilePrice(b), tiles = plan.tiles.length;
+  const fix = skips.length ? `tiles skip (${skips.join(', ')}): buy a tile ${price} g or repaint` : `buy a tile ${price} g`;
+  return { name, work, tiles, unused, price, skips, short: `${unused} WP unused: ${skips.length ? `tiles skip (${skips.join(', ')})` : 'buy a tile'}`, text: `${work} WP of work, ${tiles} tile${tiles === 1 ? '' : 's'}: ${unused} WP unused, ${fix}` };
+}
+/** D-1154: every production building wasting work this week, in base order (the week plan's warning, the End week preview). */
+export const tileWastes = (s: GameState): TileWaste[] =>
+  Object.values(s.base.buildings).sort((x, y) => x.pos - y.pos).flatMap(b => { const w = tileWaste(s, b.name); return w ? [w] : []; });
 
 /** A building's key number for its tile and card: this week's projected output in its own unit, with last week's in the tip. */
 export function buildingKey(s: GameState, name: string): BuildingKey {

@@ -22,6 +22,7 @@ import { focusResearch } from '../researchView';
 import './base-grid.css';
 import './inventory.css';
 import { SkillIcon } from '../SkillIcon';
+import { tileWaste } from '../../engine/index'; // D-1154
 
 /** The doors with no cell of their own (ui-language.md: names in the tips). D-0596: Quests (the quest board) and Research are doors;
  *  the Library's cell opens its own card. */
@@ -125,12 +126,15 @@ function Tile({ s, b, cs, send, hit, narrow, plots, plot }: { s: GameState; b: B
   ];
   // research-screen.md "Ties to the Base grid": ▲N when something in its tree can be bought, straight to Research on it
   const up = buildingTree(s, b.name).ready, rs = up ? byId(cs, 'research') : undefined;
+  const waste = tileWaste(s, b.name); // D-1154: work past its tiles, a badge that opens the building
   return (
     <div className={`tile bcell${hit ? ' evt' : ''}${plots.moving === b.name ? ' moving' : ''}${plots.moving && plots.moving !== b.name ? ' can' : ''}${plots.over === plot && plots.moving !== b.name ? ' over' : ''}`}
       onClick={e => { if (plots.moving) { e.stopPropagation(); plots.drop(plot); } else if (door) send(door); }} data-building={b.name} data-plot={plot}>
       <button type="button" className="pic" data-door={own ? own.id : undefined} onPointerDown={plots.grab(b.name)} onContextMenu={e => { e.preventDefault(); plots.pick(b.name); }}
         {...tip([b.name, 'Drag to another plot to move it (or hold, then tap a plot)', 'show only: a plot changes no number'])}><CellArt name={b.name} tier={b.tier} /></button>
-      {(badges.length > 0 || rs) && <span className="bc-badges">
+      {(badges.length > 0 || rs || waste) && <span className="bc-badges">
+        {waste && <button type="button" className="bc-tile" data-testid="tile-need" onClick={e => { e.stopPropagation(); if (card) send(card); }}
+          {...tip(['Needs a tile', waste.text, `Open ${b.name}`])}>+ Tile <small>{waste.unused} WP</small></button>}
         {rs && <button type="button" className="bc-up" data-testid="tile-up" onClick={e => { e.stopPropagation(); focusResearch(laneOf(b.name), b.name); send(rs); }}
           {...tip(['Upgrades', `▲${up} can be bought now`, 'Open Research on it'])}>▲{up}</button>}
         {badges.map(x => <Badge key={x.kind} kind={x.kind} tip={x.tip} />)}</span>}

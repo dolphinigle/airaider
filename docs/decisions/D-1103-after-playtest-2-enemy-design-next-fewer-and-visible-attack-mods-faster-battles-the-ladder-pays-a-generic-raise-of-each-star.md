@@ -1461,3 +1461,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 626. **An ability shows its numbers and its mods explain themselves.** The designer, verbatim: "ability should make its mods icons hoverable, also ability should show the damage number (eg 8 every 2s), its dps single target, and its damage type". So wherever an ability is shown (merc card, quest squad, fight), its mods' icons carry a tip (the mod's name and what it does), and the ability shows its hit ("8 every 2s"), its single-target damage a second and its damage type (D-1149).
 
 633. **Units hold their place before an attack.** The designer, verbatim: "why do most units slide back before attacking? it looks kinda weird." / "fix it". So a unit's figure stays put from idle to its wind-up and then lunges forward (D-1152).
+
+636. **A workplace that needs tiles says so.** The designer, verbatim: "there should be a clear indicator if a workplace needs more tile slots". So a production building whose work runs past its tiles shows it on the base grid, its screen, the End-week preview and the text UI (D-1154).
