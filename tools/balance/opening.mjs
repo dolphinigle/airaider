@@ -1,0 +1,193 @@
+// The opening simulation (D-1144, D-1103 point 612; balance.md section 5 "The opening simulation"): T1 written week by week as a sensible
+// player's plan, every step read from the ENGINE'S RULES (E-0414's rule sheets), never a played week. The designer, verbatim: "yes. paper
+// only. no played run, instead, you should have a "simulation" of what the first few weeks look like. for example, week 1 build library and
+// staff library with work yard, week 2 build inn, week 3 hire and xxx, etc".
+// The squad's week is the table's (R1, D-1100 points 10 and 23, D-1103 point 614): its 1x part counts as goods (hands on the makers), its
+// surplus over 1x is gold; the Market is the player's own gap filler, never bought from here.
+// Expectation values, whole people: each merc is named, its skills and their levels grow by the engine's XP rule.
+import { T } from './tunables.mjs';
+
+const sum = xs => xs.reduce((a, x) => a + x, 0);
+const r2 = x => Math.round(x * 100) / 100;
+
+/** The engine's facts the plan stands on that the content dump does not carry (E-0414 samples/engine-rules.md, read from the code). */
+export const ENGINE = {
+  // roster/index.ts starters(): the founder a Guaranteed 4★ battle lean; Lore 2★, Cooking 1½★ and Leadership 2★ handed to the starters that
+  // lack them (order: non-fighters first, then fighters from the last, so the founder gets Leadership); every merc Nature and Athletics 1★
+  founder: { battle: 4, Leadership: 2 }, scribe: { Lore: 2 }, third: { Cooking: 1.5 },
+  // the third starter's battle skill (the 2nd fighter that opens the easy squad of 2, quest/board.ts squadSize): a non-founder starter fights
+  // at 50% (P.roster.battleCount [50, 35, 15]), so one of the two does at 75%: the plan's case; its star the curve's 2★ (Claude's)
+  thirdBattle: 2,
+  // quest/board.ts: the T1 board deals 3 easy cards; the player picks the one whose reward check its squad answers
+  easyCards: 3,
+  // data/locations.json, the read agent's count: the share of locations whose gold curio carries a given battle skill (Melee 6%, Ranged 0%,
+  // Magic 8%, Spirit 13%): the founder's class among Melee / Ranged / Magic, the third starter's any of four; and the share where the squad
+  // holds some skill of the curio at all (its battle skill, two work skills, the common skills): about 42% a merc
+  battleOnCurio: { founder: (0.06 + 0 + 0.08) / 3, third: (0.06 + 0 + 0.08 + 0.13) / 4 }, anySkillOnCurio: 0.42,
+};
+
+/** A specific skill's share of a fresh recruit (roster newMerc: about P.roster.starredCount's mean slots less the battle ones, over the 17
+ *  work skills; the wild pick and the deal both from them): the plan's n-th recruit holds a skill once n x this reaches one half. */
+export function specificShare(P) {
+  const sc = P.roster.starredCount, mean = sum(sc.map(([n, w]) => n * w)) / sum(sc.map(([, w]) => w));
+  const bc = P.roster.battleCount, battle = sum(bc.map((w, n) => n * w)) / sum(bc);
+  return (mean - battle) / 17;
+}
+
+// a run is a pure function of its inputs; the derivation's outer fixed point calls it once a pass, so its runs are cached by their inputs
+const CACHE = new Map();
+export function simulate(x) {
+  const key = JSON.stringify([x.forLevel, x.rungs, x.priceT1, x.treePer, x.X1, x.stock0, x.gold0, x.bio, x.endWeek, x.lowUntil, x.bonusK, x.wagePerW, x.roomCaps, x.manpowerBase, Array.from({ length: 8 }, (_, i) => [x.row(i + 1).m, x.row(i + 1).side, x.weeksAt(i + 1)])]);
+  if (!CACHE.has(key)) { if (CACHE.size > 5000) CACHE.clear(); CACHE.set(key, simulate1(x)); }
+  return structuredClone(CACHE.get(key));
+}
+function simulate1(x) {
+  const { C, row, X1, forLevel, rungs, manpowerBase, priceT1, placeT1, weeksAt, treePer, val, needGood, needBuilding, matsAt, bonusK, wagePerW, roomCaps, stock0 = {}, gold0 = 0, bio = {}, endWeek, lowUntil = endWeek } = x; // lowUntil: the opening holds T1's lows (the T2 walkthrough takes the rest)
+  const P = C.P, W = L => 1 + T.INCREMENT * (Math.max(1, L) - 1);
+  const cal = P.calendar, isHalt = w => { let y = ((((w - 1 + cal.startAt - 1) % cal.yearWeeks) + cal.yearWeeks) % cal.yearWeeks) + 1; for (const s of cal.seasons) { if (y <= s.weeks) return s.halt; y -= s.weeks; } return false; };
+  const haltAhead = w => { if (isHalt(w)) return 0; for (let d = 1; d <= cal.forecastWeeks; d++) if (isHalt(w + d)) { let n = 0; while (isHalt(w + d + n)) n++; return n; } return 0; };
+  const FOOD = new Set(C.foodGoods ?? []), haltB = new Set(cal.haltBuildings);
+  const cap = star => (star >= 5 ? T.MAX_LEVEL : Math.max(P.roster.starCap.floor, Math.round(P.roster.starCap.perStar * star + P.roster.starCap.plus)));
+  const rate = (star, lv) => { const past = lv - cap(star); return past >= 0 ? P.roster.pastCapXp[Math.min(past, P.roster.pastCapXp.length - 1)] : 1; };
+  const need = lv => C.skillXpNeed[lv - 1] ?? Infinity, lw = L => weeksAt(L);
+  const support = m => { let s = 1; for (let L = 2; L < forLevel.length; L++) if (m + 1e-9 >= forLevel[L]) s = L; return s; };
+  const p1 = specificShare(P), nth = Math.ceil(0.5 / p1 - 1e-9); // the recruit that brings a specific skill, on expectation
+  // ---- the company
+  const mk = (id, skills, job, joined) => ({ id, joined, job, sk: Object.fromEntries(Object.entries({ Nature: 1, Athletics: 1, ...skills }).map(([k, star]) => [k, { star, lv: 1, xp: 0 }])) });
+  const lvl = m => Math.max(...Object.values(m.sk).map(s => s.lv));
+  const mercs = [mk('F (founder)', ENGINE.founder, 'quest', 1), mk('A', ENGINE.scribe, 'Library', 1), mk('B', { ...ENGINE.third, battle: ENGINE.thirdBattle }, 'Work Yard', 1)];
+  let recruits = 0;
+  const recruit = w => { recruits++; const sk = recruits === nth ? { Survival: 1.5 } : recruits === nth + 1 ? { Tailoring: 1.5 } : {};
+    // a specific skill's Job first (the Hunter's Lodge, the Tailor), then the Garden's place (a second Prestige staff), then the gatherers
+    const job = sk.Survival ? "Hunter's Lodge" : sk.Tailoring ? 'Tailor' : mercs.filter(m => m.job === 'Work Yard').length <= mercs.filter(m => m.job === 'Farm').length ? 'Work Yard' : 'Farm';
+    const m = mk(`R${recruits}`, sk, job, w); mercs.push(m); return m; };
+  // ---- the base
+  const standing = new Set(['Dormitory', 'Work Yard', 'War Room']), researched = new Set(['Dormitory', 'Work Yard', 'Library', 'War Room']), yields = new Set();
+  const tiles = { 'Work Yard': P.base.tile.start ?? 2 }, tilesBought = {};
+  let rooms = roomCaps[0], gold = gold0, held = 0, inUse = 0, bought = 0, limitAdd = 0, paidRungs = 0, tickets = 0, grace = P.prestige.grace?.weeks ?? 0, graceSpent = 0, innNext = 0;
+  const st = { ...stock0 }, lo = {}, out = [];
+  const goodsOf = b => ({ 'Work Yard': ['wood', ...(yields.has('water') ? ['water'] : []), ...(yields.has('clay') ? ['clay'] : [])], Farm: ['vegetables', ...(yields.has('flax') ? ['flax'] : [])], "Hunter's Lodge": ['herbs'], Tailor: yields.has('flax') ? ['linen'] : [] })[b] ?? [];
+  const t1Mats = matsAt('Library', 1);
+  // the named plan (Claude's sensible player, D-1144): each need building with its maker as the walkthrough's order allows (Food, Drink, Hygiene;
+  // Medicine once a Survival merc can work the Hunter's Lodge, D-1080; Clothing once a Tailoring merc can work the Tailor), the Contracts
+  // Office (side incomes), the Inn (D-1100 point 31: "yes inn is the main early hiring source"), the Garden (a second Prestige staff), the Market
+  const hasSkill = k => mercs.some(m => m.sk[k]);
+  const plan = [['build', 'Library'], ['research', 'Mess Hall'], ['build', 'Mess Hall'], ['research', 'Farm'], ['build', 'Farm'], ...(t1Mats.includes('clay') ? [['yield', 'Work Yard', 'clay']] : []),
+    ['research', 'Tavern'], ['build', 'Tavern'], ['yield', 'Work Yard', 'water'], ['research', 'Bathhouse'], ['build', 'Bathhouse'], ['research', 'Contracts Office'], ['build', 'Contracts Office'],
+    ['research', 'Inn'], ['build', 'Inn'], ['research', 'Garden'], ['build', 'Garden'], ['research', 'Market'], ['build', 'Market'],
+    ['research', "Hunter's Lodge", 'Survival'], ['build', "Hunter's Lodge", 'Survival'], ['research', 'Infirmary', 'Survival'], ['build', 'Infirmary', 'Survival'],
+    ['research', 'Tailor', 'Tailoring'], ['build', 'Tailor', 'Tailoring'], ['yield', 'Farm', 'flax', 'Tailoring'], ['research', 'Laundry', 'Tailoring'], ['build', 'Laundry', 'Tailoring']]
+    .map(([kind, b, g, skill]) => ({ kind, b, g: kind === 'yield' ? g : null, skill: kind === 'yield' ? skill : g, done: false,
+      need: { 'Mess Hall': 'Food', Farm: 'Food', Tavern: 'Drink', water: 'Drink', Bathhouse: 'Hygiene', "Hunter's Lodge": 'Medicine', Infirmary: 'Medicine', Tailor: 'Clothing', flax: 'Clothing', Laundry: 'Clothing' }[kind === 'yield' ? g : b] ?? null }));
+  // a need building and its maker are bought ahead of the tree's rate while the next level's Morale waits on them (the old walkthrough's
+  // "its named purchases when they are more than the tree's rate", D-1139): the served needs the next level's threshold asks
+  const ORDER = ['Food', 'Drink', 'Hygiene', 'Medicine', 'Clothing']; // the plan's need order: what the company can make first (D-1144)
+  const servedFor = M => { for (let k = 0; k <= 7; k++) if (T.POINTS_PER_WP * X1 * k - (k >= 5 ? 0 : T.POINTS_PER_WP * X1 * (T.UNMET_ITEMS.Clothing ?? 0)) + 1e-9 >= M) return k; return 7; };
+  const matsFor = b => { const ms = matsAt(b, 1); return Object.fromEntries(ms.map(g => [g, priceT1[0] / ms.length])); };
+  const pay = (goldG, mats, w) => { gold -= goldG; for (const [g, wp] of Object.entries(mats)) st[g] = (st[g] ?? 0) - wp; };
+  for (const w of ['vegetables', 'water', 'wood', 'herbs', 'linen', 'flax', ...t1Mats]) { st[w] = st[w] ?? 0; lo[w] = Math.min(0, st[w]); }
+  const W1 = endWeek;
+  for (let w = 1; w <= W1; w++) {
+    const acts = [], lead = Math.max(...mercs.map(lvl)), limit = manpowerBase + limitAdd;
+    // ---- hires: this week's tickets (last week's Inn, the ladder's recruit prizes), a room bought for each past the Dormitory's (T1's cap)
+    tickets += innNext; innNext = 0;
+    while (tickets > 0 && mercs.length < limit && (mercs.length < rooms || rooms < roomCaps[1])) {
+      if (mercs.length >= rooms) { rooms++; pay(priceT1[1], matsFor('Dormitory'), w); acts.push(`room ${rooms}`); }
+      tickets--; const m = recruit(w); acts.push(`hire ${m.id}${Object.keys(m.sk).filter(k => !['Nature', 'Athletics'].includes(k)).map(k => ` (${k})`).join('')} → ${m.job}`); }
+    // ---- purchases: the named plan first, then the tree's other T1 purchases, at the tree's rate (D.treePer, R51) and the engine's gates
+    // (research and nodes need a Prestige building standing and their Prestige free, actions.ts; held counts at End week: nothing in week 1)
+    const capBuys = Math.max(1, Math.floor(treePer * w + 1e-9));
+    const free = () => held - inUse;
+    for (const it of plan) {
+      if (it.done || (it.skill && !hasSkill(it.skill))) continue;
+      const urgent = !!it.need || it.b === 'Inn'; // the Inn: the hires the next level's manpower row asks (R41) // Morale is the level's gate and a need building is a T1 price: each is bought as soon as the engine allows
+      if (bought >= capBuys && !urgent) continue;
+      if (it.kind === 'build' && !researched.has(it.b)) continue;
+      const pr = it.kind === 'build' ? 0 : 1;
+      if (pr && (free() < pr || ![...standing].some(b => C.buildings.find(x => x.name === b)?.prestige))) continue;
+      if (it.kind === 'yield' && !standing.has(it.b)) continue;
+      if (it.kind === 'research') { researched.add(it.b); inUse += pr; acts.push(`research ${it.b}`); }
+      else if (it.kind === 'build') { standing.add(it.b); pay(priceT1[1], matsFor(it.b), w); if (goodsOf(it.b).length) tiles[it.b] = P.base.tile.start ?? 2; acts.push(`build ${it.b}`); }
+      else { yields.add(it.g); inUse += pr; pay(priceT1[1], matsFor(it.b), w); acts.push(`${it.b} ${it.g} yield`); }
+      it.done = true; bought++;
+    }
+    let generic = 0;
+    while (bought < capBuys && free() >= 1) { inUse += 1; pay(priceT1[1], matsFor('Library'), w); bought++; generic++; }
+    if (generic) acts.push(`${generic} other T1 purchase${generic > 1 ? 's' : ''}`);
+    // ---- staffing: the Librarian (Lore) always; the founder and the 2nd fighter quest (squad 2 once the 2nd fighter is Lv 2); an Inn week
+    // (the founder, the one Leadership merc, recruits; no quest) while the company is under the next level's manpower row
+    const target = row(Math.min(T.MAX_LEVEL, lead + 1)).m, inn = standing.has('Inn') && mercs.length + tickets < Math.min(limit, roomCaps[1], target);
+    const F = mercs[0], B = mercs[2], squad = inn ? [] : lvl(B) >= 2 ? [F, B] : [F];
+    // the Garden is staffed once Prestige binds (Claude's sensible player): the free Prestige under a week's purchases, or the next rung's
+    // manpower wanted (the company at its limit, the next row asking more); its Gardener works the Farm or the Work Yard before that
+    const nextRung = rungs[paidRungs], wantP = free() < 2 * treePer || (mercs.length + tickets >= limit && target > limit && nextRung && nextRung[1] > 0);
+    if (standing.has('Garden') && wantP && !mercs.some(m => m.job === 'Garden')) { const g = mercs.slice(3).find(m => m.job === 'Farm' || m.job === 'Work Yard'); if (g) { g.job = 'Garden'; acts.push(`${g.id} → Garden (Prestige)`); } }
+    for (const m of mercs) m.now = m.job;
+    F.now = inn ? 'Inn' : 'quest'; B.now = squad.includes(B) ? 'quest' : 'Work Yard';
+    for (const m of mercs) if (m.now === 'Garden' && !standing.has('Garden')) m.now = 'Work Yard';
+    for (const m of mercs) if ((m.now === "Hunter's Lodge" || m.now === 'Tailor') && !standing.has(m.now)) m.now = 'Work Yard';
+    for (const m of mercs) if (m.now === 'Farm' && isHalt(w) && !yields.has('flax')) m.now = 'Work Yard'; // a winter week: the Farm's hand to the Work Yard (R104)
+    if (inn) acts.push('Inn week: F recruits, no quest');
+    // ---- the week's work: home workers at their Job skill's level (base/wp.ts), on tiles (a tile takes 1 WP; tiles bought as needed, D-1066)
+    const skillOf = { 'Work Yard': 'Athletics', Farm: 'Nature', Garden: 'Nature', Library: 'Lore', Inn: 'Leadership', "Hunter's Lodge": 'Survival', Tailor: 'Tailoring', quest: 'battle' };
+    const work = {};
+    for (const m of mercs) if (m.now !== 'quest' && m.now !== 'Inn') work[m.now] = (work[m.now] ?? 0) + W(m.sk[skillOf[m.now]].lv);
+    for (const b of Object.keys(work)) if (tiles[b] != null) while (work[b] > tiles[b] + 1e-9) { const k = tilesBought[b] ?? 0; gold -= P.base.tile.goldBase + P.base.tile.goldStep * k; tilesBought[b] = k + 1; tiles[b]++; acts.push(`tile ${tiles[b]} at ${b}`); }
+    // the squad's 1x part as goods (R1): its WP at the card's level, hands on any standing maker
+    const Lc = squad.length ? Math.max(1, Math.round(sum(squad.map(m => m.sk.battle.lv)) / squad.length)) : 0;
+    const squadWp = squad.length * W(Lc);
+    const merced = mercs.length, drawn = {};
+    for (const n of Object.keys(needGood)) { const g = needGood[n]; if ((g !== 'herbs' && g !== 'linen') || (st[g] ?? 0) > 1e-9 || goodsOf('Hunter\'s Lodge').includes(g) && standing.has("Hunter's Lodge") || g === 'linen' && standing.has('Tailor') && yields.has('flax')) drawn[g] = merced * X1; }
+    const fore = haltAhead(w), halt = isHalt(w), made = {};
+    const canMake = (b, g) => standing.has(b) && goodsOf(b).includes(g) && !(halt && haltB.has(b) && FOOD.has(g));
+    const net = g => (drawn[g] ?? 0) + (g === 'flax' && standing.has('Tailor') ? (drawn.linen ?? 0) / 2.1 : 0) + (t1Mats.includes(g) ? priceT1[0] * 2 / t1Mats.length : 0);
+    // the hands follow the draw (the old level ledger's rule, "in proportion to its draw", D-1050), a good the coming winter stops by its
+    // forecast weeks more (R104: stocked on the forecast, spread over the forecast's weeks); a good with no opening stock (herbs, linen) first
+    const want = g => net(g) * (1 + (FOOD.has(g) && fore ? fore / cal.forecastWeeks : 0));
+    const add = (g, wp, b) => { made[g] = (made[g] ?? 0) + wp * (g === 'linen' ? 1 + T.PRODUCTION_BONUS : 1) * (bio[b] ?? 1); };
+    const give = (wp, pairs) => { let left = wp; for (const [b, g] of pairs.filter(([, g]) => g === 'herbs' || g === 'linen')) { const x = Math.min(left, Math.max(0, want(g) - (made[g] ?? 0))); add(g, x, b); left -= x; }
+      // the rest by the weeks of draw each good holds (a sensible player staffs what runs short; the old weekly ledger's rule, D-1054),
+      // a good the coming winter stops counting its halt weeks fewer (R104)
+      const rest = pairs.filter(([, g]) => g !== 'herbs' && g !== 'linen' && net(g) > 0), score = g => ((st[g] ?? 0) + (made[g] ?? 0) - (FOOD.has(g) ? fore * net(g) : 0)) / net(g);
+      for (let k = 0; k < Math.round(left * 20) && rest.length; k++) { const p = rest.reduce((a, c) => (score(c[1]) < score(a[1]) ? c : a)); add(p[1], 0.05, p[0]); } };
+    for (const [b, wp] of Object.entries(work)) { const gs = goodsOf(b).filter(g => canMake(b, g)); if (gs.length) give(wp, gs.map(g => [b, g])); }
+    give(squadWp, ['Work Yard', 'Farm', "Hunter's Lodge", 'Tailor'].flatMap(b => goodsOf(b).filter(g => canMake(b, g)).map(g => [b, g])));
+    if (made.linen) { made.linen = Math.min(made.linen, Math.max(0, (st.flax ?? 0) + (made.flax ?? 0)) * 2.1); made.flax = (made.flax ?? 0) - made.linen / 2.1; } // a linen takes a flax (1 of its 2.1)
+    for (const g of ['herbs', 'linen']) if (drawn[g] != null) drawn[g] = Math.min(drawn[g], Math.max(0, (st[g] ?? 0) + (made[g] ?? 0))); // no opening stock: drawn as made
+    for (const g of Object.keys(st)) { st[g] += (made[g] ?? 0) - (drawn[g] ?? 0); if (st[g] > 0) st[g] *= 1 - (FOOD.has(g) ? P.base.decay.perishable : P.base.decay.goods); if (w <= lowUntil) lo[g] = Math.min(lo[g] ?? 0, st[g]); }
+    // ---- Morale: a served T1 item 10 x X1 (base/week.ts), Clothing unmet with no linen (morale.unmetPenalty)
+    const served = Object.keys(needGood).filter(n => standing.has(needBuilding[n]) && (drawn[needGood[n]] ?? 0) > 0).length;
+    const morale = T.POINTS_PER_WP * X1 * served - (drawn.linen ? 0 : T.POINTS_PER_WP * X1 * (T.UNMET_ITEMS.Clothing ?? 0));
+    const sup = support(morale);
+    // ---- Prestige (base/week.ts recount): held = floor(the staff's work x 10 + the Library's unique bonus); in use never over it (the gate)
+    const libW = mercs.some(m => m.now === 'Library') ? W(mercs.find(m => m.now === 'Library').sk.Lore.lv) : 0, garW = mercs.some(m => m.now === 'Garden') ? W(mercs.find(m => m.now === 'Garden').sk.Nature.lv) : 0;
+    const bonus = libW ? Math.min(10 * libW, P.prestige.bonusShare * P.prestige.buildingMaxW * 10 * inUse / (inUse + bonusK)) : 0;
+    held = Math.floor(10 * (libW + garW) + bonus + 1e-9);
+    if (inUse > held) { if (grace > 0) { grace--; graceSpent++; acts.push('Prestige short: a grace week'); } }
+    if (w % (P.prestige.grace?.refillWeeks ?? 12) === 0) grace = Math.min(P.prestige.grace?.weeks ?? 0, grace + 1);
+    while (paidRungs < rungs.length && held >= rungs[paidRungs][0]) { const k = paidRungs++; limitAdd += rungs[k][1]; const kind = C.rungKinds[k];
+      if (kind === 'recruit' || kind === 'captive') { tickets++; acts.push(`rung ${k} (◆${rungs[k][0]}): a recruit`); } else acts.push(`rung ${k} (◆${rungs[k][0]})${rungs[k][1] ? `: limit +${rungs[k][1]}` : ''}`); }
+    if (inn) innNext = 1;
+    // ---- XP (roster/index.ts): the worked skill gains need(merc level) / levelWeeks(merc level), cut past its star cap, up to Morale's support
+    for (const m of mercs) { const k = m.now === 'quest' ? 'battle' : skillOf[m.now], s = m.sk[k], ml = lvl(m); if (!s || s.lv > sup) continue;
+      s.xp += (need(ml) / lw(ml)) * rate(s.star, s.lv);
+      while (s.xp + 1e-9 >= need(s.lv)) { if (s.lv + 1 > sup) { s.xp = need(s.lv); break; } s.xp -= need(s.lv); s.lv++; } }
+    // ---- gold: the quest's expected pay over its 1x part (R45; the reward check at the engine's odds, run.ts), the side incomes (the
+    // Contracts Office, R46), the wages (roster wage()), the gold's decay (base/decay.ts)
+    let qGold = 0, qPass = 1, qGoldPassed = 0;
+    if (squad.length) {
+      const budget = squad.length * W(Lc) * T.QUEST.easy.mult * T.WP_TO_GOLD, ps = P.quest.prizeGold, odds = T.QUEST.easy.odds;
+      const qA = 1 - (1 - ENGINE.battleOnCurio.founder - (squad.length > 1 ? ENGINE.battleOnCurio.third : 0)) ** ENGINE.easyCards, qB = 1 - (1 - ENGINE.anySkillOnCurio) ** ENGINE.easyCards;
+      const at = x => Math.min(P.quest.checkClamp[1], Math.max(P.quest.checkClamp[0], P.quest.checkAt + P.quest.checkSlope * (x - 1)));
+      qPass = qA * at(1) + Math.max(0, qB - qA) * at(1 / Lc) + (1 - qB) * P.quest.checkClamp[0];
+      qGold = budget * (odds * (1 - ps) + ps * qPass) - budget / T.QUEST.easy.mult; qGoldPassed = budget * (odds * (1 - ps) + ps) - budget / T.QUEST.easy.mult; }
+    const side = standing.has('Contracts Office') ? row(Math.min(T.TIER_PEAK[0], Math.max(1, Lc || lead))).side * T.WP_TO_GOLD : 0; // the T1 board (easy), whatever the squad's level
+    const wages = sum(mercs.map(m => Math.round(wagePerW * W(lvl(m)))));
+    gold += qGold + side - wages; if (gold > 0) gold -= Math.floor(P.base.decay.gold * gold);
+    if (w <= lowUntil) lo.gold = Math.min(lo.gold ?? 0, gold);
+    out.push({ week: w, L: lead, acts, squad: squad.map(m => m.id), Lc, mercs: mercs.map(m => ({ id: m.id, L: lvl(m), job: m.now, skill: m.now === 'quest' ? m.sk.battle.lv : m.sk[skillOf[m.now]]?.lv })),
+      m: mercs.length, limit: manpowerBase + limitAdd, rooms, held, inUse, grace, served, morale, next: forLevel[Math.min(forLevel.length - 1, lead + 1)], sup,
+      work: Object.fromEntries(Object.entries({ ...work, ...(squadWp ? { squad: squadWp } : {}) }).map(([k, v]) => [k, r2(v)])), made, stock: { ...st }, gold, qGold, qGoldPassed, qPass, side, wages, halt });
+  }
+  return { weeks: out, lo, graceSpent, nth, p1, t2Week: out.find(o => o.L >= T.TIER_START[1])?.week ?? null };
+}

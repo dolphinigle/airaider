@@ -1,6 +1,7 @@
 // The derivation as markdown blocks (docs/design/balance.md holds them, the Core Balancing Table first, between <!-- balance:NAME:start/end --> markers;
 // `node tools/balance-table.mjs --doc` rewrites them). One function a block.
 import { T } from './tunables.mjs';
+import { ENGINE as ENG } from './opening.mjs';
 import { BASE, EFF, P, lerp, quest } from './derive.mjs';
 
 const f = (x, d = 1) => (x == null ? '-' : Math.abs(x - Math.round(x)) < 1e-9 ? String(Math.round(x)) : Number(x).toFixed(d));
@@ -175,6 +176,22 @@ export const BLOCKS = {
       '', md(['A swing at Lv (R116)', '±3 points (Morale)', '±5 points', 'Of the level\'s Morale (±3)', 'Of its step (±3)'], X.swings.map(s => [s.L, s.three, s.five, pct(s.three / s.full), pct(s.three / s.step)])),
       '', `Company mood: ${pct(X.mood.chance)} a week, a good event ${f2(X.mood.good)} point-weeks a merc and a bad one ${f2(X.mood.bad)} (one race ${f(X.RACE, 2)} of the company, one gender ${f(X.GENDER, 2)}): ${f2(X.mood.perMerc)} points a merc-week. Solo moments (1 in 3 a week, one merc), the point-weeks one gives by whom it fits: ${X.solo.map(s => `${s.who} ${f2(s.ptw)}`).join(', ')} (Worried ${X.WORRIED_WEEKS} weeks).`,
       '', md(['Quest danger (R117)', 'Threat on one fight (R101: HP x damage on R95\'s budget)', 'On 2 / 3 fights (the normal fights\' wear in the boss\'s state, S ÷ S′)', 'Pay'], X.dangers.map(d => [d.name, `x ${f2(d.byFights[0])}`, d.byFights.slice(1).map(x => (Number.isFinite(x) ? `x ${f2(x)}` : 'a merc falls before the boss')).join(' / '), `x ${f2(d.pay)}`]))].join('\n'); },
+  // D-1144 (D-1103 point 612): the opening simulation, T1 week by week from the engine's rules (tools/balance/opening.mjs)
+  simulation: D => { const s = D.sim; if (!s) return '_not run_'; const gs = ['vegetables', 'water', 'wood', 'herbs', 'linen', 'clay', 'stone'].filter(g => s.weeks.some(w => w.stock[g] != null)), u = (g, x) => f(Math.max(0, x) / (D.goods[g]?.value ?? 1), 1);
+    const t2 = s.t2Week, last = Math.min(s.weeks.length, (t2 ?? s.weeks.length) + 1), lv = L => { const w = s.weeks.find(x => x.L >= L); return w ? w.week - 1 : null; }; // the table's convention: the week a level is reached = the weeks before it
+    return [md(['', 'The simulation', 'The table'], [
+      ['Starters', '3: F the founder (a 4★ battle skill, Leadership 2★), A (Lore 2★, the Librarian), B (Cooking 1½★ and a 2★ battle skill: the 2nd fighter, 75% of starts); Nature and Athletics 1★ each', `${T.STARTERS} (Lv 1-2 rows ${D.rows[0].m} / ${D.rows[1].m})`],
+      ['Specific skills from recruits', `a recruit holds a given specific skill at ${f(s.p1 * 100, 0)}% (P.roster's slots over the 17 work skills): the ${s.nth}th recruit brings Survival (the Hunter's Lodge, Medicine), the ${s.nth + 1}th Tailoring (the Tailor, Clothing), on expectation`, 'every producer works at the row\'s merc WP (R22)'],
+      ['Week each level is reached (the leading merc)', [2, 3, 4, 5, 6, 7].map(L => `Lv ${L} ${lv(L) ?? '-'}`).join(', '), [2, 3, 4, 5, 6, 7].map(L => `Lv ${L} ${f(D.reach[L - 1])}`).join(', ')],
+      ['T2 opens (a merc at Lv 7)', t2 == null ? 'not in the run' : `week ${t2 - 1}`, `week ${f(D.reach[T.TIER_START[1] - 1])}`],
+      ['The opening it needs (each good\'s lowest point over T1 on every biome, from the written opening never under 0)', `${Object.entries(D.start.stock).map(([g, n]) => `${n} ${g}`).join(', ')}; ${D.start.gold} gold`, 'R24-R26: the written opening'],
+      ['Grace weeks spent (P.prestige.grace, D-1103 point 612)', String(s.graceSpent), 'held never under in use on the table (R40)'],
+      ['The reward check (R101: booked as passed on the table)', `passed at ${f(s.weeks.find(w => w.squad.length && w.Lc >= 4)?.qPass * 100, 0)}% at a card of Lv 4 (3 easy cards, the squad's battle skill on 1 in ${f(1 / (ENG.battleOnCurio.founder + ENG.battleOnCurio.third), 0)} locations' gold curios): the quest's gold over its 1x part ${Math.round(s.weeks.find(w => w.squad.length && w.Lc >= 4)?.qGold ?? 0)} gold against ${Math.round(s.weeks.find(w => w.squad.length && w.Lc >= 4)?.qGoldPassed ?? 0)} passed`, 'section 6 point 7'],
+    ]), '', md(['Week', 'Lv', 'The player does', 'Squad (card Lv)', 'Mercs: Lv / Job skill Lv @ Job', 'Morale a merc → the next level asks', 'Prestige held / in use (grace)', 'Mercs / limit (rooms)', 'Gold', `Stock (units): ${gs.join(' / ')}`],
+      s.weeks.slice(0, last).map(w => [w.week + (w.halt ? ' (winter)' : ''), w.L, w.acts.join('; ') || '-', w.squad.length ? `${w.squad.map(x => x[0]).join(' + ')} (Lv ${w.Lc})` : 'none (Inn week)',
+        w.mercs.map(m => `${m.id.replace(' (founder)', '')} ${m.L}/${m.skill ?? '-'} @ ${m.job === 'quest' ? 'quest' : m.job}`).join(', '), `${f(w.morale)} → ${w.next}`, `${w.held} / ${w.inUse} (${w.grace})`, `${w.m} / ${w.limit} (${w.rooms})`, Math.round(w.gold),
+        gs.map(g => u(g, w.stock[g] ?? 0)).join(' / ')]))].join('\n'); },
+
   indicators: D => (D.indicators.length ? D.indicators.map(i => `- **${i.key}**: ${i.text} (tunable: ${i.fix})`).join('\n') : '_None: every check passes._') + `\n\nLeft open, a rule and not a number:\n${D.open.map(x => `- ${x}`).join('\n')}`,
 };
 

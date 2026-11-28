@@ -28,7 +28,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // D-1070, the designer: "ok i think +1 manpower at 16 and 21 with this change" (the Apothecary): 27 = 3 / 13 / 5 / 6, 34 = 3 / 15 / 7 / 9
   // the designer (D-1046): "11 merc at lv 6 is a tad too high i think, i think 8 isprobably better. so progression early is nicer, e.g., 3 -> 4 -> 5 -> 6 -> 7 -> 8"
   // D-1073, the designer: "the initial manpower should be 4 i think?" (Lv 1 3 -> 4: the starting limit, three starters and room for one hire)
-  MANPOWER: { 1: 4, 2: 4, 3: 5, 4: 6, 5: 7, 6: 8, 11: 18, 16: 27, 21: 34 },
+  // D-1144 (D-1073's "three starters and room for one hire", the engine's start.starters 3): Lv 1-2 read the three starters (D-1046's row
+  // was 3 -> 4 -> 5; D-1073 moved Lv 1 to 4 when the row was also the starting limit, which MANPOWER_LIMIT has been since D-1081). The 4th
+  // merc comes with the Inn at Lv 3 on the opening simulation (tools/balance/opening.mjs), so Lv 2 is 3 too; the designer's rows from Lv 3
+  MANPOWER: { 1: 3, 2: 3, 3: 5, 4: 6, 5: 7, 6: 8, 11: 18, 16: 27, 21: 34 },
   // D-1081, the designer: "game should start with 5 manpower, and unlock 8 early. the prestige to unlock 8 manpower was too late. then after 8
   // you can slow down.", "early on, having large manpower doesnt help, you are starved for rss anyways, so its a good carrot to dangle": the
   // LIMIT the rungs give runs ahead of the company early (MANPOWER stays the company's size, the economy's row); past Lv 4 the limit is

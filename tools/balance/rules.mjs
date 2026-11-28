@@ -36,7 +36,7 @@ export function checkRules(D, C, ops) {
   }
   if (T.INCREMENT !== 0.5 || P(1) !== 1) bad('R2', `INCREMENT ${T.INCREMENT} or Lv 1's WP ${P(1)}`, 'INCREMENT');
   // R8: the designer's manpower and splits
-  const MAN = { 1: 4, 2: 4, 3: 5, 4: 6, 5: 7, 6: 8, 11: 18, 16: 27, 21: 34 };
+  const MAN = { 1: T.STARTERS, 2: T.STARTERS, 3: 5, 4: 6, 5: 7, 6: 8, 11: 18, 16: 27, 21: 34 };
   for (const [L, m] of Object.entries(MAN)) if (row(+L).m !== m) bad('R8', `Lv ${L}: manpower ${row(+L).m}, the designer's ${m}`, 'MANPOWER');
   for (const [L, sp] of [[16, [3, 13, 5, 6]], [21, [3, 15, 7, 9]]]) { const r = row(L); if (!eqJ([r.squad, r.producers, r.mStaff, r.pStaff], sp)) bad('R8', `Lv ${L}: squad / producers / Morale / Prestige staff ${[r.squad, r.producers, r.mStaff, r.pStaff].join(' / ')}, the designer's ${sp.join(' / ')}`, 'the staff rows'); }
   for (let L = 2; L <= T.MAX_LEVEL; L++) if (row(L).m < row(L - 1).m) bad('R8', `Lv ${L}: manpower falls`, 'MANPOWER');

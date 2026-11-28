@@ -3,6 +3,7 @@
 // moves a tunable. derive() returns one object; tables.mjs prints it, balance-apply.mjs writes it into the game.
 import { T } from './tunables.mjs';
 import { lootModel, lootSum } from './loot.mjs';
+import { simulate } from './opening.mjs';
 
 export function lerp(rows, L) {
   const ks = Object.keys(rows).map(Number).sort((a, b) => a - b);
@@ -52,7 +53,7 @@ let QP = null, FIGHTS = null, DEC = null; // DEC: the decay share at a level (E-
 let MKMAT = null;
 // E-0382 step 4: the loot engine's expectation (tools/balance/loot.mjs, the engine's own table): LM the model of this pass (built from the
 // previous pass's goods values and the fitted ticket weights), BT the build tiers that unlock the captive and Material rows
-let LM = null, BT = {}, LGP = 0.8, PREVFIT = null, QG = null; // QG: each difficulty's gold part (D-1099 point 16), the previous pass's fit
+let LM = null, BT = {}, LGP = 0.8, PREVFIT = null, QG = null, SIM = false; // SIM: the opening simulation runs on the converged pass (D-1144) // QG: each difficulty's gold part (D-1099 point 16), the previous pass's fit
 const MED = 'medium';
 /** The loot table's unlocks on the paper's timeline: goods of tier T once the source's level is in tier T - 1 (D-1100 point 21: "tier-3
  *  goods wait for T2"; T2 goods from Lv 1, T3 from Lv 7, T4 from Lv 12); captives once the Prison stands, Materials once the Forge stands:
@@ -200,6 +201,8 @@ export function derive(C) {
     D = deriveOnce(C);
     if (process.env.BAL_DEBUG) console.error(i, D.priceWp.map(x => x.toFixed(3)).join(' '), JSON.stringify(D.lootFit?.next), JSON.stringify(D.loot.game), JSON.stringify(D.loot.target), JSON.stringify(D.loot.ladder));
   }
+  // D-1144: the opening simulation reads the converged rows; nothing the passes converge on reads it (the prices, the loot), so it runs once, last
+  SIM = true; D = deriveOnce(C); SIM = false;
   D.lootWeights = weights; D.skillXpScale = sxs;
   return D;
 }
@@ -236,6 +239,11 @@ function deriveOnce(C) {
   // the goods part to the tenth WP (D-1055: the half-WP floor made T1's goods part 55% of a 0.9 WP price)
   const priceRow = i => { const wp = D.priceWp[i], goodsWp = Math.max(0.1, Math.round(wp * T.GOODS_SHARE * 10) / 10); return [goodsWp, Math.max(0, Math.round((wp - goodsWp) * T.WP_TO_GOLD))]; };
   D.cost = { row: [0, 1, 2, 3].map(priceRow) };
+  // D-1103 point 620 (the designer: "in general, the T1->T2, T2->T3 etc upgrade that gives 10% ef should be priced between the two tier
+  // prices" and "it should be the final upgrade purchased for that"; Claude's reading, D-1144, to confirm): a tier step is the key table's
+  // price at its tier's peak row (Lv 6 / 11 / 16, the jump level where it is bought, D-1079, principle 12), between the tier middles'; the
+  // T4 step (to T5, postgame, R108) at the Lv 21 row. Its goods part is split as a tier's one price is
+  D.stepLevels = T.TIER_PEAK; D.cost.tierStep = D.stepLevels.map(L => { const wp = row(L).price, goodsWp = Math.max(0.1, Math.round(wp * T.GOODS_SHARE * 10) / 10); return [goodsWp, Math.max(0, Math.round((wp - goodsWp) * T.WP_TO_GOLD))]; });
   // D-1066 (the designer: "T1 T1 T1 T2 T2 T3 T3 T4 T4 T5...", "the slot prices should increase each time, so when i say T1 T1 T1, should be
   // like T1 early, T1 mid, T1 late, ..."): an unlimited Job's slot copies cost the key table's price at the step's level: a tier's early,
   // middle and late are its start, middle and peak rows (T1 all three; T2-T4 early and late).
@@ -855,6 +863,9 @@ function deriveOnce(C) {
   // Lv 1 at 0), floored, its increments never shrinking: every threshold stays reachable (under what the walkthrough's merc gets) and the
   // steps only grow. gets itself snakes where whole staff are hired (a Morale or Prestige staff takes a producer's place) and where T1's
   // need buildings land a level apart (herbs at Lv 3, linen at Lv 5).
+  // D-1144: the opening simulation's arguments (tools/balance/opening.mjs); it runs on the written thresholds below and checks them (R118)
+  const simBase = () => ({ C, row, X1, rungs: pr.rungs, manpowerBase: pr.manpowerBase, priceT1: D.cost.row[0], weeksAt: L => Math.round(D.weeks[L - 1] * 100) / 100,
+    treePer: D.treePer[0], val, needGood: NEED_GOOD, needBuilding: C.needBuilding, matsAt, bonusK: Math.round(pr.held[11]), wagePerW, roomCaps: D.roomCaps, endWeek: Math.ceil(D.reach[T.TIER_START[1] - 1] + 1e-9) + 8, lowUntil: Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9) });
   mo.getsAt = [0, 0, ...LEVELS.slice(1).map(L => T.POINTS_PER_WP * mo.gets[L - 2])];
   // D-1132 (D-1103 point 504, the designer: "its fine. if neede you can give 1-2 morale leeways to the leveling requirements"): the
   // leeway. The walkthrough's merc sits within a Morale of most thresholds (the hull touches them), so one everyday moodlet against it
@@ -876,6 +887,29 @@ function deriveOnce(C) {
   mo.forLevel.forEach((x, L) => { if (L > 2 && x <= mo.forLevel[L - 1]) bad('R34', `Lv ${L} asks ${x} Morale, not more than Lv ${L - 1}'s ${mo.forLevel[L - 1]}`, 'WALK_ORDER or the staff rows'); });
   // D-1132: on the table as written, the walkthrough's merc with one everyday moodlet against it (up to LEEWAY_MAX of it) still reaches each level
   mo.forLevel.forEach((x, L) => { if (L >= 2 && mo.getsAt[L] - Math.min(T.LEEWAY_MAX, mo.moodletAt(mo.forLevel, L - 1)) + 1e-9 < x) bad('R34', `Lv ${L}: one everyday moodlet (${mo.moodletAt(mo.forLevel, L - 1)} Morale at Lv ${L - 1}) holds the walkthrough's merc (${r1(mo.getsAt[L])} against ${x})`, 'LEEWAY_MAX'); });
+  // D-1144 (D-1103 point 612: "you should have a "simulation" of what the first few weeks look like"): the opening simulation, T1 week by
+  // week from the engine's rules (tools/balance/opening.mjs). It sets the written opening: each good's lowest point and the gold's over
+  // every biome (R24-R26, R104, R105), a fixed point from the written stock (the decay and the hands follow the stock)
+  if (SIM) { const simArgs = { ...simBase(), forLevel: mo.forLevel, };
+    const runAll = (stock0, gold0) => BIOS.map(b => simulate({ ...simArgs, stock0, gold0, bio: b }));
+    const OUT = new Set([...T.OPENING_OUT.map(n => NEED_GOOD[n]), 'flax']); // flax: the Farm's yield's own input to linen, never a starting good
+    D.simZeroArgs = { ...simArgs, stock0: {}, gold0: 0, bio: {} };
+    let runs = runAll({}, 0); const goodsL = Object.keys(runs[0].lo).filter(g => g !== 'gold');
+    const units = Object.fromEntries(goodsL.map(g => [g, OUT.has(g) ? 0 : Math.ceil((Math.max(...runs.map(r => -r.lo[g])) / val(g)) * 100 - 1e-9) / 100]));
+    const lowUnits = { ...units }; units.wood = Math.max(T.START_WOOD, units.wood ?? 0);
+    let g0 = Math.ceil(-Math.min(...runs.map(r => r.lo.gold)) / 5) * 5;
+    for (let k = 0; k < 60; k++) { runs = runAll(Object.fromEntries(goodsL.map(g => [g, units[g] * val(g)])), g0);
+      let ok = true; for (const g of goodsL) if (!OUT.has(g)) { const dip = -Math.min(0, ...runs.map(r => r.lo[g])); if (dip > 1e-6) { units[g] = Math.ceil(((units[g] * val(g) + dip) / val(g)) * 100 - 1e-9) / 100; ok = false; } }
+      const gd = -Math.min(0, ...runs.map(r => r.lo.gold)); if (gd > 1e-6) { g0 += Math.ceil(gd / 5) * 5; ok = false; } if (ok) break; }
+    const sim = (D.sim = { ...runs[0], byBiome: runs.map(r => r.lo), stock: units, lowUnits, gold: g0 });
+    // the written opening (start.stock: the goods the engine starts with; flax, a Farm yield's own good, is not one) and the T1 ledgers' checks read the simulation
+    const written = Object.fromEntries(Object.entries(units).filter(([g]) => D.ledgerGoods.includes(g)));
+    for (const g of D.ledgerGoods) if (written[g] == null) written[g] = 0;
+    D.start = { ...D.start, stock: written, gold: g0, goldWp: g0 / T.WP_TO_GOLD, woodWp: written.wood * val('wood'), goodsWp: sum(Object.entries(written).filter(([g]) => g !== 'wood').map(([g, n]) => n * val(g))), derivedWood: (lowUnits.wood ?? 0) * val('wood'), lows: Object.fromEntries(goodsL.map(g => [g, (lowUnits[g] ?? 0) * val(g)])) };
+    D.weekly = sim.weeks.map(w => ({ week: w.week, L: w.L, work: w.work, made: w.made, stock: Object.fromEntries(D.ledgerGoods.map(g => [g, w.stock[g] ?? 0])), gold: w.gold / T.WP_TO_GOLD }));
+    D.haltWeeks = sim.weeks.map(w => w.halt);
+    D.winter = { ...D.winter, lows: runs.map(r => Object.fromEntries(D.ledgerGoods.map(g => [g, Math.max(0, -(r.lo[g] ?? 0))]))) };
+    D.ledgerCheck = { stockLo: Math.min(...runs.flatMap(r => goodsL.filter(g => !OUT.has(g)).map(g => r.lo[g]))), goldLo: Math.min(...runs.map(r => r.lo.gold)) }; }
   // Terror's table, Morale's three checks (D-1062)
   { const tf = th.forLevel, ga = th.getsAt;
     tf.forEach((x, L) => { if (L >= 2 && x > ga[L] + 1e-9) bad('R38', `Lv ${L} asks ${x} Terror, over the ${r1(ga[L])} a thrall gets on the row below`, 'the hull'); });
