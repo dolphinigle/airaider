@@ -1,0 +1,53 @@
+// D-1147 (D-1103 point 616: "for things like "moment of the week" thats like chat between two mercs, maybe add a little animation with
+// sprites?"): a small scene over a merc moment's line. The two mercs stand facing each other on the ground strip in their idle loop
+// (their own sheets, ui.tsx Sprite), a bubble rises over each in turn, a short pause each, and the scene holds on the last; one merc
+// alone (a solo moment) gets a thought bubble. The bubbles hold a mark, not words: the moment's line is narration ("Pell helped Jory
+// out"), so it stays readable as plain text beside the scene, as the text UI prints it. A click skips to the end (and plays it again
+// once ended); the pauses follow the quest player's speed setting; reduced motion shows the end at once. Never blocks the screen.
+
+import { useEffect, useState } from 'react';
+import type { Merc } from '../../engine/types';
+import { Sprite } from '../ui';
+import type { Act } from '../look';
+import './moment.css';
+
+/** one bubble's pause at 1× (the quest player's speed, 2× by default, divides it) */
+const BEAT_MS = 2200;
+const reduced = (): boolean => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return false; } };
+
+/** The marks a moment's bubbles hold, in turn: a good or bad pair moment, or a solo moment by its id (events/data.ts SOLO). */
+export const PAIR_MARKS = { good: ['!', '♪'], bad: ['!?', '💢'] } as const;
+const SOLO_MARKS: Record<string, string> = { letter: '✉', badNews: '✉', homesick: '…', comrade: '✉', worried: '?' };
+export const soloMark = (id: string): string => SOLO_MARKS[id.replace(/^solo\./, '')] ?? '…';
+
+/**
+ * A moment's scene: one or two units (the first stands left facing right, the second right facing left), each with its mark. The steps:
+ * 0 nobody speaks yet, then one bubble a step; at the last a pair reacts (a good moment: both cheer for a beat; a bad one: both stand
+ * serious) and the scene holds.
+ */
+export function MomentScene({ units, good, marks, speed = 1, testid, small }: { units: Merc[]; good: boolean; marks: readonly string[]; speed?: number; testid?: string; small?: boolean }) {
+  const n = units.length, end = n + 1, [step, setStep] = useState(() => (reduced() ? end : 0));
+  const key = units.map(u => u.id).join('|') + marks.join('');
+  useEffect(() => { setStep(reduced() ? end : 0); }, [key]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    if (step >= end) return;
+    const t = window.setTimeout(() => setStep(k => Math.min(end, k + 1)), (step === 0 ? 500 : BEAT_MS) / Math.max(1, speed));
+    return () => window.clearTimeout(t);
+  }, [step, end, speed]);
+  const done = step >= end;
+  // the pair's reaction once both have spoken: a good moment cheers for one beat (step n), then both stand at ease; a bad one stays serious
+  const pose: Act = n > 1 && step >= n ? (good ? (step === n ? 'celebrate' : 'idle') : 'serious') : 'idle';
+  const click = (): void => { if (!done) setStep(end); else if (!reduced()) setStep(0); };
+  return (
+    <button type="button" className={`msc${small ? ' small' : ''}${n === 1 ? ' solo' : ''}`} data-testid={testid} data-step={done ? 'end' : String(step)}
+      aria-label={done ? 'Play the scene again' : 'Skip to the end of the scene'} onClick={click}>
+      {units.map((u, i) => (
+        <span key={u.id} className={`msc-u${i === 1 ? ' flip' : ''}`} style={{ left: n === 1 ? '50%' : i === 0 ? '30%' : '70%' }}>
+          {step > i && <span className={`msc-b${n === 1 ? ' think' : ''}${good ? '' : ' bad'}`} aria-hidden="true">{marks[i] ?? '…'}</span>}
+          <span className="msc-fig"><Sprite m={u} pose={pose} name={u.name} /></span>
+          <span className="aname">{u.name.split(' ')[0]}</span>
+        </span>
+      ))}
+    </button>
+  );
+}

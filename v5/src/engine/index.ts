@@ -103,8 +103,8 @@ export { OFFICE, awayIds, boardSize, closedReason, goldValue, isLoaned, loanCand
 // D-1094 points 25 to 35: the Broker's Hall (engine/contracts/broker)
 export { BROKER, BROKER_HARD, BROKER_MEDIUM, BROKER_NIGHTMARE, BROKER_TARGET, brokerEff, requestAskText, askLevels, askWeeks, askXpOf, askedLevel, brokerDiffs, brokerLines, brokerOpen, brokerTargeting, captiveWants, lowerLevel, openRequests, requestBudget, requestMatches, requestNear, requestPay, requestPayWords, requestWeeksLeft, sliderTop,
   relicDiffs, relicLines, relicMatches, relicMenuOf, relicNear, relicOpen, relicPay, relicAskText, relicPayWords } from './contracts';
-export { EVENTS, KEY_EVENTS, bannerLines, calendarLines, conditionLines, conditions, drainMult, effectText, eventBanner, marketClosed, needFree, nextThreat, outputMult, outputWhy, paperLines, paperView, yearView } from './events';
-export type { CalendarCell, ConditionView, EventBanner, EventChip, EventDef, PaperView } from './events';
+export { EVENTS, KEY_EVENTS, aheadLine, aheadView, bannerLines, calendarLines, conditionLines, conditions, drainMult, effectText, eventBanner, marketClosed, needFree, nextThreat, outputMult, outputWhy, paperLines, paperView, yearView } from './events';
+export type { AheadCell, CalendarCell, ComingKind, ConditionView, EventBanner, EventChip, EventDef, PaperView } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, starText } from './text';
 export { mercCardLine, greetingOf, rewardComment, sendOffLine, reportComment, reportTalk, type ReportTalk } from './quest/dialogue';
 export { weekNotes } from './week/notes';
@@ -118,7 +118,7 @@ export {
   relationText, relationsOf, rollDeal, rollWeird, runningRelations, shapeName, weirdNeeds, weirdText, WEIRD_ANSWERS,
 } from './factions';
 // D-1125 (engine/world): the world map: the base's biome and its effect, each quest's place (biome, region), the pins, the homes, both UIs' views
-export { BIOMES, FACTION_HOMES, GATHERERS, MAP_BIO, MAP_H, MAP_OWNER, MAP_W, REGIONS, FACTION_LAND, baseBiome, baseBiomeLine, baseCell, biomeEffectText, biomeMult, biomeWhy, cellX, cellY, homeAt, homeOf, isWater, mapLines, mapView, middleCell, ownerAt, placeCell, placeOf, questBiome, questPlace, questRegion, regionOf, settleBase, territoryCells, wonPlaces, type Biome, type BiomeDef, type FactionHome, type MapPin, type MapPlace, type MapView, type Region } from './world';
+export { BIOMES, FACTION_HOMES, GATHERERS, MAP_BIO, MAP_H, MAP_OWNER, MAP_W, REGIONS, FACTION_LAND, baseBiome, baseBiomeLine, baseCell, biomeEffectText, biomeMult, biomeWhy, cellX, cellY, homeAt, homeOf, isWater, mapLines, mapView, middleCell, ownerAt, placeCell, placeOf, questBiome, questPlace, questRegion, questRoute, regionOf, LEAGUES, settleBase, territoryCells, wonPlaces, type Biome, type BiomeDef, type FactionHome, type MapPin, type MapPlace, type MapView, type QuestRoute, type Region } from './world';
 // D-1121 (engine/chronicle): memories and the chronicle: the kinds table, remember() (other systems' writer), the reads both UIs show
 export { MEMORY_KINDS, chronicleView, memoriesOf, memoryRarity, memoryRows, memoryText, namesText, personName, remember, sharedMemories, type ChronicleView, type MemorialCard, type MemoryInput, type MemoryKind, type MemoryRow } from './chronicle';
 // D-1123 (engine/relations): relationships and the Morale moodlets: the reads both UIs show (the card's Relations, the blurb, the moodlet rows)

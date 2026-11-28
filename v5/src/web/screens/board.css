@@ -193,3 +193,26 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-itag.counters { color: var(--ok); background: var(--ok-soft); } /* D-1001: switches one of the card's mods off */
 .qb-itag.helps { color: var(--ink); background: var(--hair); }      /* D-1001: indirect help against the card */
 .qb-iwhy { color: var(--bad); }
+
+/* ---------------------------------------------------------------- D-1146: the board on the world map */
+/* the map band is the screen's background (the base and this week's pins framed); the cards come up over its lower edge, where the map
+   fades into the page; the leader lines run under the cards, so only their part over the map shows */
+.qb-world { position: relative; isolation: isolate; min-width: 0; scroll-margin-top: 72px; } /* clear of the sticky top bar when Send scrolls it into view */
+.qb-world > .qb-mapband { position: absolute; top: 0; left: 0; right: 0; z-index: 0; border-radius: var(--r-lg); }
+.qb-mapband::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 64px; pointer-events: none;
+  background: linear-gradient(to bottom, transparent, var(--panel)); }
+.qb-leaders { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; overflow: visible; }
+.qb-leaders line { stroke: #fffaf0; stroke-width: 1.5; stroke-dasharray: 4 4; opacity: .7; filter: drop-shadow(0 0 1px rgba(20, 16, 10, .9)); }
+.qb-leaders line.lit { stroke: #e8c25a; stroke-width: 3; stroke-dasharray: none; opacity: 1; }
+.qb-cards { position: relative; z-index: 2; display: grid; gap: var(--s3); min-width: 0; padding: 0 var(--s3); pointer-events: none; }
+.qb-cards > * { pointer-events: auto; }
+.qb-cards > .qb-mapspace { pointer-events: none; margin-bottom: calc(-1 * var(--s3)); }
+/* a card's place: its pin number (the same on the map) and the way from the base, in words */
+.qb-where { display: flex; align-items: baseline; gap: var(--s1); min-width: 0; font: 400 var(--t-sm)/1.3 var(--body); color: var(--ink); }
+.qb-where b { font-weight: 700; }
+.qb-pinno { flex: none; display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 4px; border-radius: var(--r-pill); background: #23201b; color: #fffaf0;
+  font: 700 var(--t-xs)/1 var(--body); align-self: center; }
+.qb-where.short { grid-area: place; font-size: var(--t-xs); }
+.qb-qtab { grid-template-areas: "pips ring" "title ring" "place ring" "gold ring"; }
+@media (max-width: 1100px) { .qb-qtab { grid-template-areas: "pips ring" "gold ring" "title title" "place place"; } }
+@media (max-width: 700px) { .qb-cards { padding: 0 var(--s1); } }

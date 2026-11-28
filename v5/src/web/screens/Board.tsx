@@ -4,8 +4,12 @@
 // puts it in a chosen slot or reorders). Every press is a listed choice: a poster or a tab (selectQuest), a slot or a tray card
 // (squad add / remove / up), ↑ (squad up), Auto-pick (fill), Skip, Send (ok); anything else stays in Rest. Odds, check
 // goers and costs are the engine's (estimateQuest, checkPreview, the ok choice's preview, awayCost); the GUI only shows them.
+// D-1146 (D-1103 point 615): the board sits on the world map. A band of the map (the base and this week's pins framed) is the screen's
+// background, the cards a panel over its lower edge; each card names its place, direction and distance (its number on the pin) and a
+// leader line runs from the card to its pin; the picked or hovered card's pin and route light up. Send plays the send-off on the
+// poster while the squad's faces walk from the base to the pin on the map, at once; nothing on the screen waits on the walk.
 
-import { useRef, useState, type ReactNode, type Ref } from 'react';
+import { useCallback, useLayoutEffect, useRef, useState, type ReactNode, type Ref, type RefObject } from 'react';
 import type { Choice, Difficulty, Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
@@ -13,7 +17,7 @@ import {
   NEED_GLYPH, awayCost, checkPreview, checkStakeText, questDrops, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, maxHp, nextSquadStep, power, questGold,
   attackOf, placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView, lockedPlaces, weeksLeft, P, type LockedPlace,
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
-  dealtStar, downCostText, downText, injuryLabel, injuryStarText,
+  dealtStar, downCostText, downText, injuryLabel, injuryStarText, baseCell, questRoute, wonPlaces,
 } from '../../engine/index';
 import { broughtBy, factionOf, favourWords, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
 import { dueText, threatLine } from '../../engine/events'; // D-1127
@@ -29,7 +33,7 @@ import './board.css';
 import { SkillIcon } from '../SkillIcon';
 import { PosterWindow } from '../present/PosterWindow';
 import { Briefing, type BriefingHandle } from '../present/Briefing';
-import { MapWalk } from './Map';
+import { MapBand, toPx, useWidth, type PinSpec, type View, type WalkSpec } from './Map';
 
 type Send = ScreenProps['send'];
 const SKULLS: Record<string, number> = { easy: 1, medium: 2, hard: 3, nightmare: 4 };
@@ -44,6 +48,13 @@ const weeksText = (s: GameState, q: Quest): string => { if (q.threat) return due
 function Stays({ s, q }: { s: GameState; q: Quest }) {
   return <span className="qb-stays" data-testid="stays" {...tip(['Stays on the board', `up to ${P.quest.nightmareWeeks} weeks: ${weeksText(s, q)}`, 'One try: a new one the week after a squad is sent, won or lost'])}>
     <span aria-hidden="true">⏳</span>Stays: {weeksText(s, q)} · one try</span>;
+}
+/** D-1146: where a card's quest is, in words (no hover-only facts): its number (the same on its map pin), the place, the way from the base. */
+function PlaceLine({ s, q, n, short }: { s: GameState; q: Quest; n: number; short?: boolean }) {
+  const r = questRoute(s, q);
+  if (!r) return null;
+  return <span className={`qb-where${short ? ' short' : ''}`} data-testid="card-place" data-n={n}>
+    <b className="qb-pinno" aria-label={`pin ${n}`}>{n}</b><span><b>{r.place.name}</b> · {r.where}</span></span>;
 }
 /** D-0804: a place the War Room's upgrades open, while it is not on the board: the upgrade that opens it, written. */
 function LockedCard({ l, small }: { l: LockedPlace; small?: boolean }) {
@@ -123,7 +134,7 @@ function FoeArt({ q }: { q: Quest }) {
 }
 
 /** A contract poster: the difficulty band, the foe art with Weak / Resist and the mods, the title and hook, the path, the payout. */
-function Poster({ s, q, picked, c, send, wide, brief }: { s: GameState; q: Quest; picked: boolean; c?: Choice; send: Send; wide?: boolean; brief?: Ref<BriefingHandle> }) {
+function Poster({ s, q, n, picked, c, send, wide, brief, hot }: { s: GameState; q: Quest; n: number; picked: boolean; c?: Choice; send: Send; wide?: boolean; brief?: Ref<BriefingHandle>; hot?: (id: string | null) => void }) {
   const sq = squadFor(s, q), est = estimateQuest(s, q, sq, undefined, packOf(s, q)), drops = questDrops(q);
   const el = eliteLine(q);
   const sims = est.sims?.of ? `from ${est.sims.of} test fights` : null, who = first(s, sq), gate = gateChance(s, q, sq);
@@ -152,6 +163,7 @@ function Poster({ s, q, picked, c, send, wide, brief }: { s: GameState; q: Quest
     })()}
     <span className="qb-text">
       <span className="qb-title">{q.title}</span>
+      <PlaceLine s={s} q={q} n={n} />
       <span className="qb-hook" {...tip([q.hook])}>{q.hook}</span>
       {q.threat && <span className="qb-elite" data-testid="threat">⚔ {threatLine(s, q)}</span>}{/* D-1127: a threat card's deadline and stakes, written on the card */}
       {fd && !q.threat && <span className="qb-slotsline" data-testid="faction-foot"><i>{broughtBy(fd)}</i> · free favour on a win: {favourWords(fd)}</span>}
@@ -179,18 +191,21 @@ function Poster({ s, q, picked, c, send, wide, brief }: { s: GameState; q: Quest
     </span>
   </>;
   const cls = `qb-poster${picked ? ' sel' : ''}${wide ? ' wide' : ''}${brief ? ' brief' : ''}${q.targeted ? ' targeted' : ''}${q.difficulty === 'nightmare' ? ' nightmare' : ''}`;
+  const on = hot ? { onMouseEnter: () => hot(q.id), onMouseLeave: () => hot(null), onFocus: () => hot(q.id), onBlur: () => hot(null) } : {};
   return c && !picked
-    ? <button type="button" className={cls} data-testid="poster" data-diff={q.difficulty} onClick={() => send(c)} aria-label={`${q.title}: ${c.label}`}>{body}</button>
-    : <div className={cls} data-testid="poster" data-diff={q.difficulty} aria-current={picked || undefined}>{body}</div>;
+    ? <button type="button" className={cls} data-testid="poster" data-diff={q.difficulty} data-qid={q.id} onClick={() => send(c)} aria-label={`${q.title}: ${c.label}`} {...on}>{body}</button>
+    : <div className={cls} data-testid="poster" data-diff={q.difficulty} data-qid={q.id} aria-current={picked || undefined} {...on}>{body}</div>;
 }
 
 /** A shrunk poster while another quest is picked: its skulls, title, gold and win; a press picks it. */
-function QuestTab({ s, q, c, send }: { s: GameState; q: Quest; c?: Choice; send: Send }) {
+function QuestTab({ s, q, n, c, send, hot }: { s: GameState; q: Quest; n: number; c?: Choice; send: Send; hot: (id: string | null) => void }) {
   const sq = squadFor(s, q), est = estimateQuest(s, q, sq, undefined, packOf(s, q)), gate = gateChance(s, q, sq);
   return (
-    <button type="button" className="qb-qtab" data-testid="quest-tab" data-diff={q.difficulty} disabled={!c} onClick={() => c && send(c)} {...tip([q.title, c?.label ?? 'not enough mercs free'], { named: true })}>
+    <button type="button" className="qb-qtab" data-testid="quest-tab" data-diff={q.difficulty} data-qid={q.id} disabled={!c} onClick={() => c && send(c)}
+      onMouseEnter={() => hot(q.id)} onMouseLeave={() => hot(null)} onFocus={() => hot(q.id)} onBlur={() => hot(null)} {...tip([q.title, c?.label ?? 'not enough mercs free'], { named: true })}>
       <span className="qb-qpips"><Skulls d={q.difficulty} level={q.level} /></span>
       <span className="qb-qtitle">{q.title}</span>
+      <PlaceLine s={s} q={q} n={n} short />
       <span className="qb-qgold" data-testid="tab-pay" {...tip(goldTip(questGold(q)))}><span aria-hidden="true">🪙</span>{num(questGold(q))}
         {questDrops(q).map((d, i) => <DropIcon key={i} d={d} short />)}
         {q.stands != null && <b className="qb-qstays">⏳ {weeksText(s, q)}</b>}</span>
@@ -304,7 +319,7 @@ function SquadSlot({ s, q, i, cs, send, goes }: { s: GameState; q: Quest; i: num
 }
 
 /** The squad panel under the picked poster: the slots front to back, the win Ring, the gold, the warnings, then the three verbs. */
-function SquadPanel({ s, q, cs, send, onSend }: { s: GameState; q: Quest; cs: Choice[]; send: Send; onSend?: (go: () => void) => void }) {
+function SquadPanel({ s, q, cs, send, onSend }: { s: GameState; q: Quest; cs: Choice[]; send: Send; onSend?: () => void }) {
   const plan = s.quest.plan, ok = byId(cs, 'ok'), fill = byId(cs, 'fill'), skip = byId(cs, 'skip');
   const est = plan.squad.length ? estimateQuest(s, q, plan.squad, undefined, packOf(s, q)) : null;
   const pv = ok?.preview as { goldMult?: number; gold?: number; away?: ReturnType<typeof awayCost> } | undefined;
@@ -336,8 +351,8 @@ function SquadPanel({ s, q, cs, send, onSend }: { s: GameState; q: Quest; cs: Ch
       <span className="qb-verbs">
         {fill && <Act c={fill} send={send} kind="small" testid="squad-fill">Auto-pick</Act>}
         <Act c={skip} send={send} kind="small" testid="skip" tipLines={skip ? [skip.label] : undefined}>Skip</Act>
-        {/* D-1117: Send plays the send-off on the briefing stage (the shout, the battle cry, the march out, SENT), then sends the listed choice */}
-        <Act c={ok} send={c => (onSend ? onSend(() => send(c)) : send(c))} kind="go" testid="squad-send" why={`Pick ${q.size - plan.squad.length} more`}>Send ▸</Act>
+        {/* D-1117, D-1146: Send plays the send-off on the briefing stage while the squad walks out on the map behind, then sends the listed choice */}
+        <Act c={ok} send={c => (onSend ? onSend() : send(c))} kind="go" testid="squad-send" why={`Pick ${q.size - plan.squad.length} more`}>Send ▸</Act>
       </span>
     </section>
   );
@@ -345,16 +360,82 @@ function SquadPanel({ s, q, cs, send, onSend }: { s: GameState; q: Quest; cs: Ch
 
 // ------------------------------------------------------------ the screen
 
+/** D-1146: the map band's height range for the board's width (the band grows within it to frame the base and the pins), lower on a phone. */
+const bandRange = (W: number): [number, number] => (W < 700 ? [180, 260] : [240, Math.min(440, Math.round(W * 0.5))]);
+/** How far the cards come up over the band's lower edge (the map runs on under them, faded). */
+const UNDER = 44;
+/** The walk from the base to the pin, at any distance (D-1125: distance never matters). */
+const WALK_MS = 2600;
+type Leader = { id: string; x1: number; y1: number; x2: number; y2: number; lit: boolean };
+
+/** D-1146: a line from each card's top edge to its pin (wide screens; on a phone the numbers match them). Measured from the laid-out
+ *  cards (data-qid) and the band's frame; drawn under the cards, so only the part over the map shows. */
+function useLeaders(world: RefObject<HTMLDivElement>, frame: { f: View; k: number } | null, cells: Record<string, number>, lit: string | null, key: string): Leader[] {
+  const [lines, setLines] = useState<Leader[]>([]);
+  useLayoutEffect(() => {
+    const el = world.current;
+    if (!el || !frame) return;
+    const calc = (): void => {
+      const wr = el.getBoundingClientRect(), out: Leader[] = [];
+      if (wr.width >= 700) el.querySelectorAll<HTMLElement>('[data-qid]').forEach(c => {
+        const id = c.dataset.qid!, cell = cells[id];
+        if (cell == null) return;
+        const r = c.getBoundingClientRect(), [x2, y2] = toPx(frame.f, frame.k, cell);
+        out.push({ id, x1: r.left - wr.left + r.width / 2, y1: r.top - wr.top + 3, x2, y2, lit: id === lit });
+      });
+      setLines(prev => (JSON.stringify(prev) === JSON.stringify(out) ? prev : out));
+    };
+    calc();
+    if (typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(calc);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [world, frame, lit, key]); // eslint-disable-line react-hooks/exhaustive-deps
+  return lines;
+}
+
 export function Board({ s, cs, send }: ScreenProps) {
   const plan = s.quest.plan, sel = s.quest.board.find(q => q.id === plan.quest);
   const skip = byId(cs, 'skip'), wp = byId(cs, 'weekplan'), pick = (q: Quest) => findChoice(cs, 'selectQuest', x => x.quest === q.id);
   const brief = useRef<BriefingHandle>(null);
-  const [walk, setWalk] = useState<{ quest: string; go: () => void } | null>(null); // D-1125: the map walk after the send-off
   const mapC = byId(cs, 'map');
   const t = s.quest.target, targetOn = targetingOpen(s) && t.kinds.length > 0, wv = worldView(s), locked = lockedPlaces(s);
   // what the screen shows itself (the tray holds the unit card); the rest of the list stays reachable in Rest
   const shown = new Set(['weekplan', 'skip', 'ok', 'fill', 'map']);
   for (const c of cs) if (c.cmd.t === 'open' && c.cmd.screen === 'merc') shown.add(c.id); // level-up stays in Rest (the tray's photos carry no buttons)
+
+  // D-1146: the map behind the cards. Each card's number is its place on the board, the same on its pin.
+  const world = useRef<HTMLDivElement>(null), W = useWidth(world);
+  const [hot, setHot] = useState<string | null>(null), [frame, setFrame] = useState<{ f: View; k: number; H: number } | null>(null);
+  const [walk, setWalk] = useState<WalkSpec | null>(null);
+  const walking = !!walk && !!sel && walk.key.startsWith(`${sel.id}:`); // the squad is on its way: its route stays lit, whatever the pointer is over
+  const base = baseCell(s), won = wonPlaces(s), lit = (walking ? sel?.id : hot ?? sel?.id) ?? null;
+  const routes = s.quest.board.map((q, i) => ({ q, n: i + 1, r: questRoute(s, q) })).filter((x): x is { q: Quest; n: number; r: NonNullable<ReturnType<typeof questRoute>> } => !!x.r);
+  const cells: Record<string, number> = Object.fromEntries(routes.map(x => [x.q.id, x.r.place.cell]));
+  const pins: PinSpec[] = routes.map(({ q, n, r }) => {
+    const c = pick(q);
+    return { key: q.id, cell: r.place.cell, n, label: `${n} · ${r.place.name}`, won: won[r.place.id] ?? 0, quest: q, planned: q.id === sel?.id && plan.squad.length > 0,
+      tone: lit ? (q.id === lit ? 'lit' : 'quiet') : undefined, onClick: c ? () => send(c) : undefined };
+  });
+  const litRoute = lit && base != null && cells[lit] != null ? [{ key: lit, from: base, to: cells[lit]!, lit: true }] : [];
+  const onFrame = useCallback((f: View, k: number, H: number) => setFrame({ f, k, H }), []);
+  const leaders = useLeaders(world, frame, cells, lit, `${sel?.id ?? ''}:${s.quest.board.length}:${locked.length}`);
+  // Send: the send-off on the poster and the squad's walk on the map, at once; the listed Send goes when the send-off is done (a click
+  // on the poster or the map skips it). Whatever the player pressed meanwhile stands: the choice goes only while it is still listed.
+  const live = useRef({ cs, on: true });
+  live.current.cs = cs;
+  useLayoutEffect(() => { live.current.on = true; return () => { live.current.on = false; }; }, []);
+  const onSend = (): void => {
+    if (!sel) return;
+    const mercs = plan.squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m), to = cells[sel.id];
+    if (base != null && to != null && mercs.length) setWalk({ key: `${sel.id}:${Date.now()}`, from: base, to, mercs, ms: WALK_MS, label: `${first(s, plan.squad)} walking to ${questRoute(s, sel)?.place.name ?? sel.title}` });
+    const go = (): void => { const c = live.current.on ? byId(live.current.cs, 'ok') : undefined; if (c) send(c); };
+    // Send sits low on the screen: bring the map and the poster's stage into view, where the walk and the send-off play
+    const top = world.current?.getBoundingClientRect().top ?? 0;
+    if (top < 0) world.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (brief.current) brief.current.sendOff(go); else go();
+  };
+  const H = W && frame ? frame.H : 0;
   return (
     <section className="screen qb-screen">
       <ScreenHead title="Quest board" icon="⚔️" cs={cs} send={send} right={<>
@@ -368,24 +449,30 @@ export function Board({ s, cs, send }: ScreenProps) {
       </>} />
       <LibraryGuide s={s} cs={cs} send={send} />
       <EventBannerBox s={s} cs={cs} send={send} />
-      {sel ? (
-        <>
-          <div className="qb-top">
-            <Poster key={sel.id} s={s} q={sel} picked wide send={send} brief={brief} />
-            <span className="qb-tabs">{s.quest.board.filter(q => q.id !== sel.id).map(q => <QuestTab key={q.id} s={s} q={q} c={pick(q)} send={send} />)}
-              {locked.map(l => <LockedCard key={l.difficulty} l={l} small />)}</span>
-          </div>
-          <SquadPanel s={s} q={sel} cs={cs} send={send} onSend={go => { const w = () => setWalk({ quest: sel.id, go }); if (brief.current) brief.current.sendOff(w); else w(); }} />
-          <Rest cs={cs} send={send} handled={HANDLED} skip={[...shown]} />
-          {walk && <MapWalk s={s} quest={walk.quest} onDone={() => { const g = walk.go; setWalk(null); g(); }} />}
-        </>
-      ) : (
-        <>
-          <div className={`qb-posters c${s.quest.board.length}${locked.length ? ' locks' : ''}`}>{s.quest.board.map(q => <Poster key={q.id} s={s} q={q} picked={false} c={pick(q)} send={send} />)}
-            {locked.length > 0 && <div className="qb-locks">{locked.map(l => <LockedCard key={l.difficulty} l={l} />)}</div>}</div>
-          <Rest cs={cs} send={send} handled={HANDLED} skip={[...shown]} />
-        </>
-      )}
+      <div className="qb-world" ref={world} data-testid="board-map">
+        {base != null && <MapBand s={s} cells={[base, ...Object.values(cells)]} pins={pins} routes={litRoute} walk={walking ? walk : null}
+          range={bandRange} under={UNDER} onFrame={onFrame} className="qb-mapband" testid="board-band" onClick={() => brief.current?.skip()} homeLabels={W >= 700} />}
+        {leaders.length > 0 && <svg className="qb-leaders" aria-hidden="true" data-testid="leaders">
+          {leaders.map(l => <line key={l.id} x1={l.x1} y1={l.y1} x2={l.x2} y2={l.y2} className={l.lit ? "lit" : ""} data-leader={l.id} />)}
+        </svg>}
+        <div className="qb-cards">
+          <div className="qb-mapspace" style={{ height: base != null && H ? H - UNDER : 0 }} />
+          {sel ? (
+            <>
+              <div className="qb-top">
+                <Poster key={sel.id} s={s} q={sel} n={s.quest.board.indexOf(sel) + 1} picked wide send={send} brief={brief} hot={setHot} />
+                <span className="qb-tabs">{s.quest.board.map((q, i) => (q.id === sel.id ? null : <QuestTab key={q.id} s={s} q={q} n={i + 1} c={pick(q)} send={send} hot={setHot} />))}
+                  {locked.map(l => <LockedCard key={l.difficulty} l={l} small />)}</span>
+              </div>
+              <SquadPanel s={s} q={sel} cs={cs} send={send} onSend={onSend} />
+            </>
+          ) : (
+            <div className={`qb-posters c${s.quest.board.length}${locked.length ? ' locks' : ''}`}>{s.quest.board.map((q, i) => <Poster key={q.id} s={s} q={q} n={i + 1} picked={false} c={pick(q)} send={send} hot={setHot} />)}
+              {locked.length > 0 && <div className="qb-locks">{locked.map(l => <LockedCard key={l.difficulty} l={l} />)}</div>}</div>
+          )}
+        </div>
+      </div>
+      <Rest cs={cs} send={send} handled={HANDLED} skip={[...shown]} />
     </section>
   );
 }
