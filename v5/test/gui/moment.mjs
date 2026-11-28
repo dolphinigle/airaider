@@ -1,8 +1,9 @@
 // GUI check, the moment's scene (D-1147): loads a save whose paper has a moment of the week and a solo moment (made with
 // `npx tsx test/gui/moment-save.ts <path>`), opens the paper and checks in code: the pair's scene with two sprites whose images loaded,
 // its bubbles coming in turn and holding at the end, a click skipping to the end, the line still printed as text below, the solo
-// moment's scene with one sprite and a thought bubble, nothing wider than the viewport; then the same paper under reduced motion (the
-// end at once). The paper's strip of the coming 12 weeks (D-1147, point 618): 12 cells from this week, the save's threat deadline on its
+// moment's scene with one sprite and a thought bubble, nothing wider than the viewport; the moment's opinion change under it (D-1155: its
+// ▲/▼ the moment's way in the ok/bad colour); the front page's merc comments as sprites with speech bubbles (D-1155, point 642);
+// then the same paper under reduced motion (the end at once). The paper's strip of the coming 12 weeks (D-1147, point 618): 12 cells from this week, the save's threat deadline on its
 // due week, and the paper's Coming up lines each on the strip's cell for their week. No console or page errors. Screenshots to
 // test/screens/ (m01-...).
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/moment.mjs --save <path> [--url http://localhost:5199/]
@@ -94,6 +95,21 @@ page = await paperPage();
 const line = await page.locator('[data-testid="paper-moment"] p').first().innerText().catch(() => '');
 console.log(`moment line (text): ${line}`);
 if (line.length < 10) fails.push('moment: the line is not printed as text');
+// D-1155 (point 639): the opinion change under the scene, its arrow the moment's way, ▲ in the ok colour and ▼ in the bad one
+const ch = await page.evaluate(() => {
+  const p = document.querySelector('[data-testid="paper-moment-change"]'), b = p?.querySelector('b'), css = getComputedStyle(document.documentElement);
+  const rgb = v => { const d = document.createElement('i'); d.style.color = css.getPropertyValue(v); document.body.append(d); const c = getComputedStyle(d).color; d.remove(); return c; };
+  return p && { text: p.textContent.trim(), cls: b?.className ?? '', color: b ? getComputedStyle(b).color : '', ok: rgb('--ok'), bad: rgb('--bad') };
+});
+const ev = game.events.log.find(e => e.id === 'moment' && e.paper === game.week);
+console.log('moment change', JSON.stringify(ch));
+if (!ch) fails.push('moment: no opinion-change line');
+else {
+  if (!/^Opinion of each other: (▲ \+\d+|▼ -\d+|no change) \(now [+-]?\d+\)(; they [a-z ]+)?\.$/.test(ch.text)) fails.push(`moment change: "${ch.text}"`);
+  const arrow = ch.text.includes('▲') ? 'up' : ch.text.includes('▼') ? 'down' : '';
+  if (arrow && arrow !== (ev?.good === false ? 'down' : 'up')) fails.push(`moment change: ${arrow} on a ${ev?.good === false ? 'bad' : 'good'} moment`);
+  if (arrow && ch.color !== (arrow === 'up' ? ch.ok : ch.bad)) fails.push(`moment change: the arrow's colour ${ch.color} (want ${arrow === 'up' ? ch.ok : ch.bad})`);
+}
 let f0 = await facts(page, PAIR);
 console.log('pair at open', JSON.stringify(f0));
 if (!f0) fails.push('pair: no scene');
@@ -124,6 +140,23 @@ else {
   console.log('pair after a skip', JSON.stringify(f4));
   if (f4.step !== 'end' || f4.bubbles.length !== 2) fails.push(`pair: a click mid-play did not skip to the end (step ${f4.step})`);
 }
+// D-1155 (point 642): the front page's merc comments as the merc's sprite with the line in a speech bubble (still text)
+const said = game.events.log.filter(e => e.paper === game.week && e.class === 'headline' && e.comment).sort((a, b) => b.star - a.star); // the paper's order
+const says = await page.evaluate(() => [...document.querySelectorAll('[data-testid="paper-says"]')].map(d => {
+  const img = [...d.querySelectorAll('img')].find(i => i.style.visibility !== 'hidden'), b = d.querySelector('.says-b'), r = d.getBoundingClientRect();
+  return { text: b?.textContent ?? '', loaded: !!img && img.complete && img.naturalWidth > 0, h: Math.round(r.height), wide: r.right > document.documentElement.clientWidth + 1 };
+}));
+console.log('says', JSON.stringify(says));
+if (says.length !== said.length) fails.push(`says: ${says.length} bubbles for ${said.length} headline comments`);
+for (const [k, e] of said.entries()) {
+  const x = says[k];
+  if (!x) continue;
+  if (!x.text.endsWith(e.comment.line)) fails.push(`says: bubble "${x.text}" is not the comment "${e.comment.line}"`);
+  if (!x.loaded) fails.push('says: the sprite image did not load');
+  if (x.h > 110) fails.push(`says: ${x.h} px tall (want compact, at most 110)`);
+  if (x.wide) fails.push('says: past the viewport');
+}
+if (said.length) { await page.locator('[data-testid="paper-says"]').first().evaluate(e => e.scrollIntoView({ block: 'center' })); await shot(page, 'says', '[data-testid="paper-front"]'); }
 const s0 = await facts(page, SOLO);
 console.log('solo', JSON.stringify(s0));
 if (!s0) fails.push('solo: no scene (the save has a solo moment)');

@@ -88,6 +88,8 @@
 /* the Build palette */
 .bpal { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3); }
 .bpal .k-node { width: 100%; }
+.bpal-topup { display: grid; gap: var(--s1); align-content: start; } /* D-1157: a build short only of stall goods: its card, then Buy & build */
+.bpal-topup .topup .btn { width: 100%; }
 
 /* phone (ui-language.md section 8): three cells a row, the doors a strip above the dock */
 @media (max-width: 700px) {

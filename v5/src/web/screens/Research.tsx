@@ -13,7 +13,7 @@ import {
 import { buildingImg, byId } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Cost, Delta, Drawer, Gauge, IconBtn, Panel, Pips, ScreenHead, num, tip, useNarrow } from '../kit';
-import { Rest } from './parts';
+import { Rest, TopUpBtn } from './parts';
 import { RecipeNote } from './common';
 import { JobWhoIcons } from '../icons';
 import { GoodOr } from '../GoodIcon';
@@ -138,7 +138,8 @@ function SidePanel({ s, cs, send, n, tree, open, away }: { s: GameState; cs: Cho
       {n.chips.length > 0 && n.state !== 'owned' && <div className="rs-costs"><Cost items={n.chips} /><ThenBuild items={n.then} /></div>}
       {n.state === 'owned' ? <p className="rs-owned">✓ Owned</p>
         : c ? <ChoiceBtn c={c} send={send} kind="go rs-buy">{verb} <Cost items={n.chips} size="sm" /></ChoiceBtn>
-          : <ul className="rs-why" data-testid="rs-why">{(n.why.length ? n.why : ['Not now']).map((w, i) => <li key={i}>{w}</li>)}</ul>}
+          : <><ul className="rs-why" data-testid="rs-why">{(n.why.length ? n.why : ['Not now']).map((w, i) => <li key={i}>{w}</li>)}</ul>
+            {n.topUp && <TopUpBtn c={byId(cs, n.topUp.choice)} send={send} kind="go rs-buy" />}</>}
       {n.building && away && <button type="button" className="btn small" data-testid="rs-open" onClick={() => open(n.building)}>Open {n.building} ▸</button>}
     </Panel>
   );
@@ -452,7 +453,7 @@ export function Research({ s, cs, send }: ScreenProps) {
           <span>{reveal.text}</span>
         </button>
       )}
-      <Rest cs={cs} send={send} handled={['research', 'build', 'open', 'disable', 'enable', 'buy', 'boost', 'goldLevel']} />
+      <Rest cs={cs} send={send} handled={['research', 'build', 'open', 'disable', 'enable', 'buy', 'buyAndUpgrade', 'boost', 'goldLevel']} />
     </section>
   );
 }

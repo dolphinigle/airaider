@@ -62,14 +62,14 @@ export { graceLine, graceShort, graceView } from './base'; // D-1103 point 612: 
 export { limitAfter, manpowerWords, nextRung, rung, rungAt, rungFor, rungManpower, rungsPaid, standingAt, standingOf } from './base';
 export { DECAY_NODE, warehouseE, decayFactor, decayLevels, decayRate, decayText, goldDecay, goodDecay } from './base'; // D-0790
 export { CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES } from './base'; // D-1068
-export { MARKET, STALL_FAMILIES, STALL_NODE, STALL_START, buyGoods, buyWhy, familyGoods, familyOpen, goodFamily, onStall, stallCost, stallFamilies, stallFree, stallGoods, stallLabel, stallSelling, stallUnit, type StallFamilyView } from './base'; // D-1138
+export { MARKET, STALL_FAMILIES, STALL_NODE, STALL_START, buyGoods, buyTopUp, stallTopUp, topUpGoodsText, type StallTopUp, type TopUpGood, buyWhy, familyGoods, familyOpen, goodFamily, onStall, stallCost, stallFamilies, stallFree, stallGoods, stallLabel, stallSelling, stallUnit, type StallFamilyView } from './base'; // D-1138
 export type { Rung, RungView } from './base';
 export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, levelsLost, levelsLostAt, manpowerFits, manpowerOver, manpowerWarn, overLine, overWarning, pastCapText, syncOver, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './base'; // D-0813, D-0815, D-0812 point 3
 export type { ControlView, ManKind, ManpowerView } from './base';
 export type { JobWho } from './base';
 export { basePlots, buildingOutput, healFee, healFeeText, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
-  SHORTAGE_RULE, LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, recipeText, recipeViews, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, relicMod, goodLevel, levelCap, levelText, accessLock, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, jobWho, whoRefused, whoRefusedText, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
+  SHORTAGE_RULE, LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, recipeText, recipeViews, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, relicMod, goodLevel, levelCap, levelText, accessLock, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, jobWho, whoRefused, whoRefusedText, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, topUpFor, openSlots, projectDims,
   relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE, AUTO_NODE, BEDS_NODE, WARD_NODE, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, FORGE, isForgeUpgrade, forgeSkill, forgeType, workJob, autoNodeCost, autoNodeReady, autoOn,
   askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits, boostCost, boostPct, boostMods, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost, relicNodeCost, unplacePreview,
 } from './base';
@@ -96,7 +96,7 @@ export {
   GOALS, LANES, LANE_BUILDINGS, buildingTree, cardLine, jobLine, treeJob, defaultBuilding, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, needsBar, previewBuy, buyPreviewText, workChange, readyCount, readyList,
   relicNode, autoNode, globalNodes, GLOBAL_LANE, researchMap, sourceOf, stepName, treeNodes, upkeep, upkeepState, placeBuys,
 } from './week/research';
-export type { Branch, BuyPreview, Goal, KeyInfo, KeyKind, Lane, MapCard, MapLane, NeedChip, NeedsBar, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';
+export type { Branch, BuyPreview, Goal, KeyInfo, KeyKind, Lane, MapCard, MapLane, NeedChip, NeedsBar, NodeTopUp, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';
 // D-0968, D-0970 to D-0976 (engine/inventory): the consumables, the Inventory's rows and targets, the Warehouse's combinator
 export { COMBINE_NODE, RARITY, RARITY_COLOR, combineCost, combineView, combinatorOpen, drawItem, giftItem, inventoryLine, inventoryOpen, inventoryView, itemKey, itemLabel, itemName, itemTargets, itemText, itemTier, itemGold, itemSellGold, rarityColor, rarityWord,  stackOf, starColor, starRarity, starTier, unitOf, xpOf, withSkill } from './inventory';
 export { RARITY as LOOT_RARITY, boxIr, boxText, difficultyOdds, drawTier, dropLabel, easyReward, itemLevel, itemValue, lootTable, revealStars, tierOdds, unitTicketValue, wordOdds, type LootOption, type LootRow, type LootPull } from './loot';
@@ -105,8 +105,8 @@ export { OFFICE, awayIds, boardSize, closedReason, goldValue, isLoaned, loanCand
 // D-1094 points 25 to 35: the Broker's Hall (engine/contracts/broker)
 export { BROKER, BROKER_HARD, BROKER_MEDIUM, BROKER_NIGHTMARE, BROKER_TARGET, brokerEff, requestAskText, askLevels, askWeeks, askXpOf, askedLevel, brokerDiffs, brokerLines, brokerOpen, brokerTargeting, captiveWants, lowerLevel, openRequests, requestBudget, requestMatches, requestNear, requestPay, requestPayWords, requestWeeksLeft, sliderTop,
   relicDiffs, relicLines, relicMatches, relicMenuOf, relicNear, relicOpen, relicPay, relicAskText, relicPayWords } from './contracts';
-export { EVENTS, KEY_EVENTS, aheadLine, aheadView, bannerLines, calendarLines, conditionLines, conditions, drainMult, effectText, eventBanner, marketClosed, needFree, nextThreat, outputMult, outputWhy, paperLines, paperView, yearView } from './events';
-export type { AheadCell, CalendarCell, ComingKind, ConditionView, EventBanner, EventChip, EventDef, PaperView } from './events';
+export { EVENTS, KEY_EVENTS, aheadLine, aheadView, bannerLines, calendarLines, conditionLines, conditions, drainMult, effectText, eventBanner, marketClosed, momentChange, needFree, nextThreat, outputMult, outputWhy, paperLines, paperView, yearView } from './events';
+export type { AheadCell, CalendarCell, ComingKind, ConditionView, EventBanner, EventChip, EventDef, MomentChange, PaperView } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, starText } from './text';
 export { mercCardLine, greetingOf, rewardComment, sendOffLine, reportComment, reportTalk, type ReportTalk } from './quest/dialogue';
 export { weekNotes } from './week/notes';
@@ -132,7 +132,7 @@ export type { EndWeekGood, EndWeekLane, EndWeekSummary } from './week/summary';
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts' | 'inventory' | 'factions'> = {
   open: 'week', back: 'week', endWeek: 'week', continue: 'week',
-  build: 'base', buy: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', kinTick: 'base', kinScope: 'base', kinStrength: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', assign: 'base', unassign: 'base',
+  build: 'base', buy: 'base', buyAndUpgrade: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', kinTick: 'base', kinScope: 'base', kinStrength: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', assign: 'base', unassign: 'base',
   lesson: 'base', endLesson: 'base', access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base', place: 'base',
   dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forgeDraft: 'roster', forgeClear: 'roster', ward: 'roster', unward: 'roster', toPens: 'roster', starUp: 'roster',
   selectQuest: 'quest', squad: 'quest', packItem: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',

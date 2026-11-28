@@ -531,6 +531,8 @@ Each card shows its research price with the lane's ramp, and the Build price in 
 
 Same data, same order as the panel, same markers. The numbered choices are only the buys in view plus navigation (D-0320 parity). The default view is about 20 lines, down from about 110 lines and 105 choices at week 21. Engine choice ids are shown, so policy.ts and the bench keep working.
 
+**Buy & upgrade (D-1157, D-1103 point 643).** Once the Market stands, a step or extra that is short only of goods the stall sells, with its Prestige and its gold covered (the stall's price on top), gets a second choice: the plain id + `buy` (`ru12n2buy`). It buys exactly the missing units at the stall, then the node, in one step. The side panel shows a "Buy & upgrade (N g)" button under the short reasons, and its tip lists the goods and their price. The text tree line adds "or Buy 0.7 stone (10 g) and upgrade Work Yard: Tier 2 [ru12n2buy]". A building card's place buys and the Base's Build palette ("Buy & build") get the same choice.
+
 ```
 show research
 RESEARCH  gold 571 (+84 a week) · ◆ 42 free of 184 · next prize at ◆186: 3★ recruit (2 to go)

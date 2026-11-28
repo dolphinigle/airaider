@@ -94,8 +94,21 @@ export function fixedOpinion(s: GameState, a: Merc, b: Merc): number {
 export const opinionMoodlets = (p: PairState | undefined, week: number): number =>
   (p?.ops ?? []).reduce((a, [w, v]) => { const age = week - w; return a + (age >= 0 && age < R_.fadeWeeks ? (v * (R_.fadeWeeks - age)) / R_.fadeWeeks : 0); }, 0);
 /** Point 437: opinion = the fixed part + the opinion moodlets, held to ±100 (shared both ways). */
-export function opinion(s: GameState, a: Merc, b: Merc, week = s.week): number {
-  return Math.max(-100, Math.min(100, fixedOpinion(s, a, b) + opinionMoodlets(pairOf(s, a.id, b.id), week)));
+export function opinion(s: GameState, a: Merc, b: Merc, week = s.week, p = pairOf(s, a.id, b.id)): number {
+  return Math.max(-100, Math.min(100, fixedOpinion(s, a, b) + opinionMoodlets(p, week)));
+}
+
+/**
+ * D-1155 (D-1103 point 639): what one recorded interaction did to the pair's opinion (shared both ways): its opinion moodlet's worth now
+ * (the opinion with it less the opinion without it, the one formula above, so a pair held at ±100 shows 0) and the opinion now, both
+ * rounded as the unit card shows them. Null when either merc has left or the moodlet is gone. A read: nothing is stored.
+ */
+export function interactionChange(s: GameState, i: Interaction): { points: number; now: number } | null {
+  const a = s.roster.mercs.find(m => m.id === i.a), b = s.roster.mercs.find(m => m.id === i.b), p = pairOf(s, i.a, i.b);
+  const k = p ? p.ops.findIndex(([w, v]) => w === i.week && (v > 0) === i.good) : -1;
+  if (!a || !b || !p || k < 0) return null;
+  const now = opinion(s, a, b), without = opinion(s, a, b, s.week, { ...p, ops: p.ops.filter((_, j) => j !== k) });
+  return { points: Math.round(now - without), now: Math.round(now) };
 }
 
 /**

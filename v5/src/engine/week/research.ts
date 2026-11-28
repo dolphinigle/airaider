@@ -14,7 +14,8 @@ import { BUILDING_NAMES_DATA, RELIC_NAME, type BuildingNames } from '../data/nam
 import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialUnits, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
-import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
+import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen, topUpFor } from '../base/actions';
+import { topUpGoodsText, type TopUpGood } from '../base/stall';
 import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { goodsMult } from '../base/wp';
@@ -241,7 +242,10 @@ export interface RNode {
   goals: Goal[];
   recipes: RecipeView[];   // D-1103 point 318: the goods it opens making of and their materials (a yield; a production building's research and Build); [] none
   recipeLine: string;      // ... in words, both UIs: "from flour + water" (a yield, its good named in the line), "woodenware from wood" (research, Build); '' none
+  topUp?: NodeTopUp;       // D-1157: short only of goods the stall sells now: its buy-and-upgrade (the goods, their gold); absent otherwise
 }
+/** D-1157 (D-1103 point 643): a short node's "Buy & upgrade": the research screen's choice id, its label, the goods it buys first and their gold. */
+export interface NodeTopUp { choice: string; label: string; text: string; gold: number; goods: TopUpGood[] }
 
 /** Where a good comes from: the buildings that make it (built ones marked), the Market's price a unit, and whether this week as
  *  planned makes any (the End-week projection's units, so a maker that stands but makes 0 does not count). */
@@ -507,7 +511,11 @@ function makeTree(s: GameState, name: string): RTree {
       } else {
         v.cost = ns.cost; v.chips = costView(s, ns.cost);
         if (!ns.blocked) { v.state = 'ready'; v.choice = buyId(name, idx); }
-        else if (/^short of /.test(ns.blocked)) { v.state = 'short'; v.why = shortWhy(s, ns.cost); }
+        else if (/^short of /.test(ns.blocked)) {
+          v.state = 'short'; v.why = shortWhy(s, ns.cost);
+          const tu = ns.gate ? null : topUpFor(s, name, n.id); // D-1157
+          if (tu) v.topUp = { choice: `${buyId(name, idx)}buy`, label: `Buy ${topUpGoodsText(tu.topUp)} (${tu.topUp.gold} g) and ${tu.label}`, text: topUpGoodsText(tu.topUp), gold: tu.topUp.gold, goods: tu.topUp.goods };
+        }
         else { v.gate = gateText(name, ns.blocked); v.why = [cap(v.gate.startsWith('after ') ? `${cap(v.gate.slice(6))} first` : v.gate)]; }
       }
     }

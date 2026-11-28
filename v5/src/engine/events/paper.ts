@@ -12,6 +12,8 @@ import { FACTION } from '../data/factions';
 import { NEED_BUILDING } from '../data';
 import { servedItems, unlockedGoods } from '../base';
 import { relationText, relationsOf, shapeName } from '../factions/relations';
+import { interactionChange } from '../relations';
+import { MEMORY_KINDS } from '../chronicle';
 import { CALENDAR_EVENTS, ESCAPE, EVENT_BY_ID, POSTS, WINTER, moodText } from './data';
 import { threatStakes } from './threats';
 import { conditions, effectText, leftText, questRegion, rumoured, type ConditionView } from './read';
@@ -39,13 +41,34 @@ export interface PaperView {
   coming: PaperComing[];
   abroad: string[];
   company: string[];
-  moment: { names: string[]; ids: string[]; good: boolean; line: string } | null; // D-1127 (point 492): the moment of the week (its line the AI's, written ahead; a template with the AI off)
+  moment: PaperMoment | null; // D-1127 (point 492): the moment of the week (its line the AI's, written ahead; a template with the AI off)
 }
+/** D-1155 (D-1103 point 639): what the moment's interaction changed: the pair's opinion of each other (shared both ways, D-1123) by its
+ * recorded moodlet, the opinion now, and a tie it tipped this week ("became friends"); `text` the one line both UIs print. */
+export interface MomentChange { points: number; now: number; tie: { text: string; good: boolean } | null; text: string }
+export interface PaperMoment { names: string[]; ids: string[]; good: boolean; line: string; change: MomentChange | null }
 
 const item = (s: GameState, e: PostedEvent): PaperItem => ({
   id: e.id, title: e.title, line: e.line, star: e.star, ...(e.good != null ? { good: e.good } : {}), ...(e.gave ? { gave: e.gave } : {}),
   ...(e.comment ? { comment: { ...e.comment, name: nameOf(s, e.comment.unit) } } : {}), ...(e.people?.length ? { people: e.people } : {}),
 });
+
+/** The ties an interaction tips (relations: the statuses, and a good one's romance roll), the bad ones apart; words from the tie memory's. */
+const TIPS = ['friend', 'goodFriend', 'bestFriend', 'rival', 'nemesis', 'drifted', 'hatchet', 'love', 'madeUp'], BAD_TIPS = ['rival', 'nemesis', 'drifted'];
+const sg = (n: number): string => (n > 0 ? `+${n}` : `${n}`);
+
+/** D-1155: the moment of the week's change, read off its recorded interaction (s.relations.week, still the posting week's until the next
+ * week resolves) and the pair's tie notice in the same paper; null when the interaction or a merc is gone. */
+export function momentChange(s: GameState, e: PostedEvent): MomentChange | null {
+  const [a, b] = e.people ?? [], i = (s.relations?.week ?? []).find(x => x.week === e.week && x.a === a && x.b === b && x.good === (e.good !== false));
+  const c = i && interactionChange(s, i);
+  if (!c) return null;
+  const n = (s.events?.log ?? []).find(x => x.paper === e.paper && x.id.startsWith('rel.') && TIPS.includes(x.id.slice(4))
+    && x.people?.length === 2 && x.people.includes(a!) && x.people.includes(b!));
+  const kind = n?.id.slice(4), tie = kind ? { text: MEMORY_KINDS.tie!.how![kind]!, good: !BAD_TIPS.includes(kind) } : null;
+  const op = c.points ? `${c.points > 0 ? '▲' : '▼'} ${sg(c.points)} (now ${sg(c.now)})` : `no change (now ${sg(c.now)})`;
+  return { ...c, tie, text: `Opinion of each other: ${op}${tie ? `; they ${tie.text}` : ''}.` };
+}
 
 /** A condition's answer (point 468: every bad event shows its answer): what the company has against it this week, in plain numbers. */
 export function conditionAnswer(s: GameState, c: ConditionView): string {
@@ -112,7 +135,7 @@ export function paperView(s: GameState): PaperView {
     thisWeek: conditions(s).map(c => ({ name: c.name, good: c.good, text: effectText(c.effect), left: leftText(c, s.week), source: c.source, answer: conditionAnswer(s, c) })),
     coming, abroad,
     company: now.filter(e => e.class === 'notice' && e.id !== POSTS.moment.id).map(e => `${STAR(e.star)} ${e.title}`),
-    moment: moment ? { names: (moment.people ?? []).map(id => nameOf(s, id)), ids: moment.people ?? [], good: moment.good !== false, line: moment.line } : null,
+    moment: moment ? { names: (moment.people ?? []).map(id => nameOf(s, id)), ids: moment.people ?? [], good: moment.good !== false, line: moment.line, change: momentChange(s, moment) } : null,
   };
 }
 
@@ -160,7 +183,7 @@ export function paperLines(s: GameState): string[] {
   for (const c of v.coming) out.push(`  ${c.date} (${c.in === 1 ? 'next week' : `in ${c.in} weeks`}): ${c.title}: ${c.text}`);
   out.push('', 'ABROAD');
   out.push(...(v.abroad.length ? v.abroad.map(a => `  ${a}`) : ['  All quiet between the factions.']));
-  if (v.moment) out.push('', `MOMENT OF THE WEEK (${v.moment.names.join(' and ')})`, `  ${v.moment.line}`);
+  if (v.moment) out.push('', `MOMENT OF THE WEEK (${v.moment.names.join(' and ')})`, `  ${v.moment.line}`, ...(v.moment.change ? [`  ${v.moment.change.text}`] : []));
   out.push('', 'IN THE COMPANY');
   out.push(...(v.company.length ? v.company.map(a => `  ${a}`) : ['  Nothing new.']));
   return out;
