@@ -10,6 +10,8 @@
 import { P } from '../params';
 
 const tick = (x: number): number => Math.ceil(x / P.fight.dt - 1e-9) * P.fight.dt;
+/** A merc's seconds between uses in the sim: its cooldown rounded up to a tick (sim.ts restarts its timer at the tick it acts on; Quick's 1.834 s plays as 1.9 s). Display (D-1149). */
+export const mercEvery = (cd: number): number => tick(cd);
 /** The mercs' first use and its offset from half a cooldown (their late start against the paper's continuous damage). */
 const mercFirst = (): number => tick(P.foes.cooldown * P.fight.opening);
 export const mercOffset = (): number => mercFirst() - P.foes.cooldown / 2;

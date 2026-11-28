@@ -6,7 +6,7 @@ import { originText } from '../../engine/index';
 import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, controlView, defianceOf, joinBlock, manpowerWarn, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
-  quartersText, roomEffectText, fighterView, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
+  quartersText, roomEffectText, fighterView, abilityLine, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
   healFeeText, injuryFee, injuryLabel, injuryTenths, worstInjury, forgeStep, ticketFrom, relicSlotState, starRarity,
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
@@ -63,8 +63,9 @@ function fighterLines(s: GameState, m: Merc): string[] {
   const f = fighterView(s, m), b = m.battle[0];
   return [
     b ? `  Class: ${skillRow(m, b.skill)} · ${f.classRule}` : `  Class: ${f.cls}, IMPROVISED (no combat skill): ${f.improvised} · ${f.classRule} · ${skillRow(m, f.skill as SkillName)}`,
-    `  Ability: ${f.moveName}${f.moveName !== f.generic ? ` (${f.generic})` : ''}: ${f.moveRule} · hits ${Math.round(f.hit)} ${f.type} every ${r1(f.cooldown)}s`,
-    `  Mods: ${f.mods.join(', ') || 'none'}${b ? ` · Style: ${f.style}${f.weapon ? ` (${f.weapon})` : ''}` : ''}`,
+    `  Ability: ${f.moveName}${f.moveName !== f.generic ? ` (${f.generic})` : ''}: ${f.moveRule}`,
+    `    ${abilityLine(f.ab)}`, // D-1149: its hit, its single-target damage a second, its type, its mods in words
+    ...(b ? [`  Style: ${f.style}${f.weapon ? ` (${f.weapon})` : ''}`] : []),
   ];
 }
 
