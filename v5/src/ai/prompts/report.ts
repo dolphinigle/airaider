@@ -4,10 +4,7 @@
 
 import type { ReportReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
-import { SYSTEM, obj, str, strEnum } from './common';
-
-/** D-0627: the four faces every unit has (web/look.ts Mood) */
-export const FACES = ['neutral', 'happy', 'serious', 'shocked'] as const;
+import { FACES, SYSTEM, TIES, obj, str, strEnum } from './common';
 
 /** D-0627: each speaker's reply is its text, then its face (E-0218 samples/faces.md: either order varied the faces; after had no rejected line) */
 export function reportPrompt(r: ReportReq): AiPrompt {
@@ -17,11 +14,12 @@ export function reportPrompt(r: ReportReq): AiPrompt {
     ...(r.speakers.some(x => /\(.*;.*\)/.test(x.who)) ? ['A habit after a semicolon in the brackets: that speaker uses it in their line.'] : []),
     // D-0629: a big occasion several speak of (the same line after their names); the clause shows only that week
     ...(new Set(r.speakers.map(x => x.about)).size < r.speakers.length ? ['Speakers on the same thing are talking together: a later one may answer or name an earlier one.'] : []),
+    ...(r.speakers.some(x => x.ties) ? [TIES] : []), // D-1159 (point 651): a tie is background, never the remark's news
     // D-0627: the speaker's face; E-0218 F: the examples are bare spoken words, the shape of a reply's text (a cheap model copied "Name (tone):")
     'text: the spoken words only. face: the one that fits the line.',
     'Lines from another company, for the level only: We earned this one. / Pay me first, Hale!',
     '',
-    ...r.speakers.map((x, i) => `n${i + 1}: ${x.who}, who ${x.about}.${x.ties ? ` To the others: ${x.ties}.` : ''}`), // D-1123: the speaker's ties to the others, a sentence of its own
+    ...r.speakers.map((x, i) => `n${i + 1}: ${x.who}, who ${x.about}.${x.ties ? ` Background: ${x.ties}.` : ''}`), // D-1123, D-1159: a tie to a speaker the subject names, as background
   ].join('\n');
   return { name: 'report', system: SYSTEM, user, schema: obj(Object.fromEntries(r.speakers.map((_, i) => [`n${i + 1}`, obj({ text: str, face: strEnum(FACES) })]))) };
 }

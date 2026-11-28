@@ -7,11 +7,13 @@
 // D-1126 (point 468, the forecast): the director draws ahead, P.events.leadWeeks weeks (the longest forecast), each drawn week on its own
 // dice stream (the seed and that week), so the draw is the same whenever it is made. Every bad event posts a Rumour as far ahead as its
 // forecast, and forecasts always come true: an event drawn happens on its week. Good surprises need no forecast and stay hidden.
-// The pacing (D-0406, kept): nothing in weeks 1 and 2 · week 3 a scripted good event · week 4 nothing · week 5 a scripted bad one ·
-// from week 6 two independent rolls a week: bad (skipped within the spacing of the last bad event; D-1131, D-1103 point 502: D-0406's
-// calm after a hard week removed), good; each deals an event with its perRollChance, picking a type among the weights and a
-// "none" entry (noneWeight), then a target by fit. No three weeks without an event: the third forces a good one. Scarier is rarer and
-// later: the type weights, the week gates (minWeek) and the scariness curve are P.events's.
+// The pacing (D-1153, D-1103 point 635: "yes one random event a week AT MOST. sometimes can be no events too (liek 20% of the time or
+// something?) -- also events should only start from like week 10."): no random event before P.events.firstWeek (10); from it ONE roll a
+// week: with P.events.noEventShare (0.2) no event, otherwise one, its side (bad, good, a mood bad or good) picked by P.events.sides among
+// the sides that have an event to deal (the bad side out within the spacing of the last bad event; D-1131: no calm), then a type among
+// the side's weights, then a target by fit. Scarier is rarer and later: the type weights, the week gates (minWeek, any past week 10
+// kept) and the scariness curve are P.events's. The events the player's own doing causes are not the director's roll: the milestones
+// (below), the calendar's, the threats (events/threats.ts), the factions', the relationships', the moments come on top.
 
 import { P, workW } from '../params';
 import { chance, float, int, pick, seedRng, weighted } from '../rng';
@@ -81,46 +83,54 @@ const history = (s: GameState): PastEvent[] => [...(s.events?.past ?? []), ...(s
 const isMood = (p: PastEvent): boolean => !!EVENT_BY_ID[p.id]?.mood;
 
 /**
- * Deal one event of a pool for `week`, or null. Types are weighed first (P.events.weights; a bad type's weight also by the scariness
- * curve; a type before its week gate or with no target left is out), with a "none" entry when `withNone`; then a target among the
- * type's events by fit, cut by the cooldown. `taken`: targets already hit that week. D-1126: a bad event is drawn only as far ahead as
- * its forecast reaches (`lead`, the weeks from now), so its rumour always comes in time.
+ * The events of a pool that can be dealt for `week`, each with its weight (its fit, cut by the cooldown): a type before its week gate,
+ * a target already hit that week (`taken`) or within P.events.targetRepeatWeeks, an event past its forecast's reach are out. D-1126: a bad
+ * event is drawn only as far ahead as its forecast reaches (`lead`, the weeks from now), so its rumour always comes in time. D-1127: `mood`
+ * the company mood's pool (the mood side only).
  */
-export function pickEvent(s: GameState, good: boolean, taken: ReadonlySet<string>, withNone: boolean, week = s.week, lead = P.events.leadWeeks, mood = false): EventDef | null {
+function candidates(s: GameState, good: boolean, taken: ReadonlySet<string>, week: number, lead: number, mood: boolean): { d: EventDef; w: number }[] {
   const E = P.events, pool = good ? 'good' : 'bad', past = history(s);
-  // D-1127: `mood` the mood roll's pool (company mood only); the bad and good rolls never deal one
-  const cands = EVENTS.filter(d => d.good === good && !!d.mood === mood && week >= (E.minWeek[pool][d.key] ?? 0) && d.forecast <= lead && !taken.has(d.target)
+  return EVENTS.filter(d => d.good === good && !!d.mood === mood && week >= (E.minWeek[pool][d.key] ?? 0) && d.forecast <= lead && !taken.has(d.target)
     && !past.some(p => p.target === d.target && p.week <= week && week - p.week < E.targetRepeatWeeks))
     .map(d => ({ d, w: fit(s, d, week) * (past.some(p => p.id === d.id && p.week <= week && week - p.week < E.cooldownWeeks) ? E.cooldownCut : 1) }))
-    .filter(x => x.w > 0);
-  const keys = [...new Set(cands.map(x => x.d.key))];
-  const typeW = (k: EventKey | 'none'): number => (k === 'none' ? E.noneWeight : (E.weights[pool][k] ?? 0) * (good ? 1 : (E.scarinessWeightCurve[E.scariness[k] ?? 0] ?? 1)));
-  const types: (EventKey | 'none')[] = withNone ? [...keys, 'none'] : keys;
-  if (!types.some(k => typeW(k) > 0)) return null;
-  const key = weighted(s.rng, types, typeW);
-  if (key === 'none') return null;
+    .filter(x => x.w > 0 && typeW(good, x.d.key) > 0);
+}
+/** A type's weight in its pool (P.events.weights; a bad type's also by the scariness curve). */
+const typeW = (good: boolean, k: EventKey): number => (P.events.weights[good ? 'good' : 'bad'][k] ?? 0) * (good ? 1 : (P.events.scarinessWeightCurve[P.events.scariness[k] ?? 0] ?? 1));
+/** Deal from candidates: a type by its weight, then a target among the type's events by fit. */
+function dealFrom(s: GameState, good: boolean, cands: { d: EventDef; w: number }[]): EventDef | null {
+  if (!cands.length) return null;
+  const key = weighted(s.rng, [...new Set(cands.map(x => x.d.key))], k => typeW(good, k));
   return weighted(s.rng, cands.filter(x => x.d.key === key), x => x.w).d;
 }
 
-/** Draw one week ahead (`wk`) on that week's own stream: the pacing above, against the events already drawn and happened. */
+/** Deal one event of a pool for `week`, or null when none can be dealt (see `candidates` and `dealFrom`). */
+export function pickEvent(s: GameState, good: boolean, taken: ReadonlySet<string>, week = s.week, lead = P.events.leadWeeks, mood = false): EventDef | null {
+  return dealFrom(s, good, candidates(s, good, taken, week, lead, mood));
+}
+
+/**
+ * Draw one week ahead (`wk`) on that week's own stream: the one random roll (see the file header), against the events already drawn and
+ * happened. The sides' weights are P.events.sides (the mood side split by mood.goodShare); a side with nothing to deal is out, so a week
+ * past firstWeek deals an event at 1 - noEventShare whenever any side can.
+ */
 function drawWeek(s: GameState, wk: number, taken: Set<string>): void {
   const E = P.events, main = s.rng, ahead = (s.events.ahead ??= []), lead = wk - s.week;
   s.rng = seedRng(hash(`${s.seed}:director:${wk}`));
   for (const p of ahead) if (p.week === wk) taken.add(p.target);
-  const picks: EventDef[] = [];
-  const add = (d: EventDef | null): void => { if (d) { picks.push(d); taken.add(d.target); } };
-  if (wk === E.firstGoodWeek) add(pickEvent(s, true, taken, false, wk, lead));
-  else if (wk === E.firstBadWeek) add(pickEvent(s, false, taken, false, wk, lead));
-  else if (wk >= E.rollsFrom) {
-    const hist = history(s).filter(p => p.week < wk && !isMood(p));
-    const lastOf = (good?: boolean): number => hist.filter(p => good === undefined || p.good === good).reduce((a, p) => Math.max(a, p.week), 0);
-    if (wk - lastOf(false) >= E.spacing.badGapWeeks && chance(s.rng, E.perRollChance.bad)) add(pickEvent(s, false, taken, true, wk, lead));
-    if (chance(s.rng, E.perRollChance.good)) add(pickEvent(s, true, taken, true, wk, lead));
-    if (!picks.length && wk - lastOf() >= E.spacing.maxQuietWeeks) add(pickEvent(s, true, taken, false, wk, lead));
-    // D-1127 (point 494): company mood, the third roll (after the two, so their draws stay as they were): good or bad evenly
-    if (chance(s.rng, E.mood.chance)) add(pickEvent(s, chance(s.rng, E.mood.goodShare), taken, false, wk, lead, true));
+  if (wk >= E.firstWeek && !chance(s.rng, E.noEventShare)) {
+    const lastBad = history(s).filter(p => p.week < wk && !isMood(p) && !p.good).reduce((a, p) => Math.max(a, p.week), 0);
+    const sides = [
+      { good: false, mood: false, w: wk - lastBad >= E.spacing.badGapWeeks ? E.sides.bad : 0 },
+      { good: true, mood: false, w: E.sides.good },
+      { good: false, mood: true, w: E.sides.mood * (1 - E.mood.goodShare) },
+      { good: true, mood: true, w: E.sides.mood * E.mood.goodShare },
+    ].filter(x => x.w > 0).map(x => ({ ...x, cands: candidates(s, x.good, taken, wk, lead, x.mood) })).filter(x => x.cands.length);
+    if (sides.length) {
+      const side = weighted(s.rng, sides, x => x.w), d = dealFrom(s, side.good, side.cands)!;
+      ahead.push({ week: wk, id: d.id, target: d.target, good: d.good });
+    }
   }
-  for (const d of picks) ahead.push({ week: wk, id: d.id, target: d.target, good: d.good });
   s.rng = main;
 }
 

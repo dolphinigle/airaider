@@ -62,10 +62,17 @@
 // unstaffed base value, D-0490) is the only reason to regenerate: `npx tsx test/wp-golden-gen.ts --write`, with a decision saying why.
 // Subset while working: WP_GOLDEN_SEEDS=1,2 npx vitest run test/wp-golden.test.ts (the full check takes ~4 min).
 // And for D-1103 point 515 (2026-11-27: a lost or left raid takes its full 2-3x, into debt when the gold held is short; the raid clock 10-14 weeks, was 6-8): the first change is the week the next raid is drawn on the longer clock or a raid's take lands in full, seed 1 week 34 done, 3 week 48 done, 4 week 45 done, 5 week 17 done, 6 week 32 done; seed 2 unchanged; no seed stuck. Merged after D-1132 (the Morale leeway), the golden regenerated on both: against D-1132's own golden the first change is seed 1 week 31 done, 2 week 59 done, 3 week 40 done, 4 week 55 done, 5 week 17 done, 6 week 30 done (the raid clock and the full take).
+// And for D-1153 (2026-11-28, D-1103 points 635, 637, 638: one random event a week at most from week 10, none on 20% of the weeks, the escape's
+// weight 7; the raid clock at the Prestige held of Lv 6 (73) or a faction below 0 favour; a lost raid 2x its pay): the first change on
+// every seed is the director's week-3 scripted good event gone (seed 1 week 3 start: free.goods; 2 week 3 done: Work Yard +10%; 3 week 3
+// end: a free recruit; 4 week 3 done: Work Yard +10%; 5 week 3 end: a free recruit; 6 week 5 done: its week-3 regional boon touched no card,
+// so week 5's regional danger first); no seed stuck; regenerated. Merged with main (D-1150, D-1151 point 628, D-1154 to D-1157): against
+// main's golden the same first changes; regenerated on the merged tree.
 // And for D-1160 (D-1103 point 647, 2026-11-28: the Broker's Hall opens at T2; the paper's T1 purchases 99 -> 96 re-derived the weeks a level, T1 10.95 -> 10.55,
-// T2 25.62 -> 25.98, and the ladder's rungs, 318 -> 319): the auto-player builds no Broker's Hall in these weeks; the first change on each seed is a merc's
-// level or a Prestige building's output (the XP pace) or the Prestige held and gold (the rungs): seed 1 week 28 done, 2 week 30 done, 3 week 29 done,
-// 4 week 22 done, 5 week 27 done, 6 week 21 done; no seed stuck.
+// T2 25.62 -> 25.98, and the ladder's rungs, 318 -> 319): the auto-player builds no Broker's Hall in these weeks. On its own branch the first
+// changes were week 21-30 (a merc's level, a building's output, the Prestige held and gold). Merged with main (D-1153, points 644, 648-651),
+// against main's golden: seed 1 week 22 end (it buys the Guild Hall, not the Hunter's Lodge), 2 week 59 done (gold), 3 week 47 done,
+// 4 week 18 done and 6 week 30 done (a building's output, the XP pace); seed 5 unchanged; no seed stuck; regenerated on the merged tree.
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { KINDS, hashOf, playGolden, type Kind, type SeedGolden, type Snap } from './wp-golden-gen';

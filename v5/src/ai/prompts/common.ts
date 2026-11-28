@@ -12,6 +12,11 @@ export const SYSTEM = 'You write text for a fantasy mercenary game. Plain, concr
 /** E-0218, D-0624: wording shared by several calls, said one way */
 export const BUBBLE = 'Plain spoken words, three to eight words a bubble.';
 export const LINE = 'line: one plain sentence, under twelve words, on how it looks or feels.';
+/** D-1159 (D-1103 point 651: "mercs saying things like "vegetables are gone, and i'm maelor's friend"????"): a merc's ties (D-1123) are
+ *  background, written "Background: friend of Maelor Vane." after the merc; this one sentence, shown only when some merc has one */
+export const TIES = 'Background is who a merc is to another; it only shapes how they speak of that merc.';
+/** D-0627, D-1159: the four faces every unit has (web/look.ts Mood); a call that writes a merc's spoken line asks its face with it */
+export const FACES = ['neutral', 'happy', 'serious', 'shocked'] as const;
 
 /** D-1110: an enemy type in words the model can picture: its name and its look line (foes.json); Unknown's look is a rule, so its own words */
 export const foeWords = (type: string): string =>

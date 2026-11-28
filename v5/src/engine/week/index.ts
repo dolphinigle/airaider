@@ -322,7 +322,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const metLines = metWeekEnd(s, ev);             // 7d. D-0605: a met Stranger whose wait is up leaves
   const decay = decayWeek(s);                     // 7e. D-0790: the stock and the gold held decay, on what the week left
   const factionLines = factionWeek(s, ev);        // 7f. D-1122: favour decays by its ladder step; the factions' lanes fill and their rewards arrive
-  const relationLines = relationWeek(s, ev);      // 7g. D-1124: relation events end, start and are forecast (their own dice; news before the Embassy too)
+  const relationLines = relationWeek(s, ev);      // 7g. D-1124: relation events end, start and are forecast (their own dice; D-1153: only once the Embassy stands)
   standingWeek(s, ev);                            // 7h. D-1127: a faction's new standing, out of favour, in debt, debt settled (events)
 
   const made: Record<string, number> = {};

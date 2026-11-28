@@ -24,7 +24,7 @@ import {
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, Material, MomentReq, Merc, Quest, QuestDeal, Relic, Run, Ticket,
+  AbilityMod, AiRequest, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, Material, MomentReq, Merc, Quest, QuestDeal, Relic, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
 import { attackOf, bestSkill, handStars, improvisedAttack, rollCombat, skillLeans, styleOf, typeLeans, unitArchetypes } from '../roster';
@@ -296,9 +296,14 @@ export function reportRequest(s: GameState): void {
   // D-0548: the speaker's tone in brackets; race, gender and trade stay out (the trade became the joke). A quirk (after the semicolon)
   // stays on one week in P.ai.quirkEvery, by hash, so it stays rare.
   const tone = (m: Merc | undefined): string => quirkSpeech(m?.speech ?? '', `${s.seed}:${r.week}:${m?.id ?? ''}:quirk`);
-  const ids = r.notes.map(n => n.unit);
+  // D-1123: the blurb for each other speaker with family or a status; D-1159 (D-1103 point 651: "mercs saying things like "vegetables are
+  // gone, and i'm maelor's friend"????"): only for a speaker the line's subject names (a shared subject such as a shortage is not enough)
+  const names = (n: ReportNote, x: ReportNote): boolean => {
+    const first = findMerc(s, x.unit)?.name.split(' ')[0];
+    return !!first && n.why.split(/[^\p{L}'-]+/u).includes(first);
+  };
   const speakers: Req<'report'>['speakers'] = r.notes.map(n => {
-    const m = findMerc(s, n.unit), ties = tiesAmong(s, n.unit, ids).join('; '); // D-1123: the blurb for each other speaker with family or a status
+    const m = findMerc(s, n.unit), ties = tiesAmong(s, n.unit, r.notes!.filter(x => x !== n && names(n, x)).map(x => x.unit)).join('; ');
     return { unit: n.unit, who: `${m?.name ?? n.unit} (${tone(m) || 'plain'})`, about: n.why, ...(ties ? { ties } : {}) };
   });
   put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: s.week, speakers, fallback: { lines: r.notes.map(n => n.line) } });
@@ -371,7 +376,9 @@ export function unlabel(x: unknown, names: readonly string[] = []): unknown {
   if (firsts.length) t = t.replace(new RegExp(`^(?:${firsts.join('|')})\\s*:\\s*`, 'iu'), '');
   return t.replace(/^["'“”]+|["'“”]+$/g, '').trim();
 }
-const FACE_NAMES: readonly string[] = ['neutral', 'happy', 'serious', 'shocked']; // D-0627: prompts/report.ts FACES
+const FACE_NAMES: readonly string[] = ['neutral', 'happy', 'serious', 'shocked']; // D-0627, D-1159: prompts/common.ts FACES
+/** D-1159: a spoken line's face when the reply named one of the four, else nothing (the line stands, its screen's rule picks the face) */
+const faceOf = (x: unknown): { face?: string } => { const face = pickOne(x, FACE_NAMES); return face ? { face } : {}; };
 
 /** Check every field of `out` against its request alone; `ok` holds the clean values, `bad` the fields that keep their fallback. */
 export function checkReply(req: AiRequest, out: Record<string, unknown>): Checked {
@@ -406,7 +413,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
         const valid = xs.slice(0, max).flatMap((x, j) => {
           const b = obj(x), text = shortUtterance(unlabel(b.text, names)), speaker = pickOne(b.speaker, allowed);
           if (!text || !speaker) { bad.push(`${k}.${phase}.${j}`); return []; }
-          return [{ speaker, text }];
+          return [{ speaker, text, ...faceOf(b.face) }];
         });
         f(`${k}.${phase}`, valid.length ? valid : null);
       }
@@ -416,13 +423,17 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
           const b = obj(x), text = shortUtterance(unlabel(b.text, names)), speaker = pickOne(b.speaker, ids);
           if (!text || !speaker || seen.has(speaker)) { bad.push(`intro.${j}`); return []; }
           seen.add(speaker);
-          return [{ speaker, text }];
+          return [{ speaker, text, ...faceOf(b.face) }];
         });
         f('intro', valid.length ? valid : null);
       }
       if (after) {
         const reward = obj(out.reward);
-        for (const m of req.party) if (after.alive.includes(m.id)) f(`reward.${m.id}.end`, shortUtterance(unlabel(obj(reward[m.id]).end, names)));
+        for (const m of req.party) if (after.alive.includes(m.id)) {
+          f(`reward.${m.id}.end`, shortUtterance(unlabel(obj(reward[m.id]).end, names)));
+          const face = faceOf(obj(reward[m.id]).face).face; // D-1159: a face the line keeps (an unknown one: the line alone, the rule's face)
+          if (face && typeof ok[`reward.${m.id}.end`] === 'string') ok[`reward.${m.id}.face`] = face;
+        }
       }
       break;
     }
@@ -587,7 +598,10 @@ function applyRun(s: GameState, req: Req<'run'>, ok: Record<string, unknown>, _e
   if (!req.after && run.at === 0 && !run.result && Array.isArray(ok.intro)) run.intro = ok.intro as { speaker: string; text: string }[]; // D-1075: before the first node only
   if (req.after && !run.result) for (const m of req.party) {
     const v = ok[`reward.${m.id}.end`];
-    if (typeof v === 'string') ((run.comments ??= {})[m.id] ??= {}).end = v;
+    if (typeof v !== 'string') continue;
+    const c = ((run.comments ??= {})[m.id] ??= {}), face = ok[`reward.${m.id}.face`];
+    c.end = v;
+    if (typeof face === 'string') c.face = face; else delete c.face; // D-1159: the line's face
   }
 }
 

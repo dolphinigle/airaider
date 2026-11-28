@@ -26,13 +26,11 @@
 @media (prefers-reduced-motion: reduce) { .msc-b { animation: none; } }
 /* the paper's solo moments: the scene beside the news line */
 .pp-solo { display: flex; align-items: center; gap: var(--s3); list-style: none; margin-left: -1.2em; }
-/* D-1155 (point 642): a merc's comment on the Paper, its small sprite with the line in a speech bubble beside it (dark ink on white,
-   the tail toward the speaker); compact, about two text lines tall */
-.says { --sh: 64px; display: flex; align-items: flex-end; gap: 10px; margin: 4px 0 2px; }
-.says-fig { flex: none; display: block; }
-.says .spr { position: relative; display: block; height: calc(var(--sh) * var(--k, 1)); width: calc(var(--sh) * var(--k, 1) * 341 / 512); }
-.says .spr img { position: absolute; left: 0; bottom: 0; height: 100%; width: auto; max-width: none; }
-.says .sil { height: calc(var(--sh) * .78); width: auto; }
+/* D-1155, D-1159 (points 642, 646): a merc's comment on the Paper, its face at the line's expression with the line in a speech bubble
+   beside it (dark ink on white, the tail toward the face); compact */
+.says { display: flex; align-items: center; gap: 10px; margin: 4px 0 2px; }
+.says-fig { flex: none; display: block; line-height: 0; }
+.says .face { width: 64px; height: 64px; border-radius: var(--r-lg, 8px); }
 .says-b { position: relative; align-self: center; margin: 0; padding: 4px 12px; max-width: 46em; background: #fff; color: #1e1a15;
   border: 2px solid #1e1a15; border-radius: 14px; font: 400 var(--t-sm)/1.4 var(--body); animation: says-pop .22s ease-out both; }
 .says-b b { margin-right: 4px; font-weight: 700; }

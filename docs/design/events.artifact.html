@@ -184,7 +184,7 @@ tr.cut td:last-child { text-decoration: none; }
   <div class="scroll"><table>
     <thead><tr><th>Poster</th><th>What it posts</th><th>Its clock</th></tr></thead>
     <tbody>
-      <tr><td><b>The director</b></td><td>The week's random conditions: v5's 85, plus regional ones.</td><td>v5's pacing, kept: two rolls a week, spacing, scarier is rarer and later (the calm after a hard week removed, point 502). Now drawn a week ahead.</td></tr>
+      <tr><td><b>The director</b></td><td>The week's random conditions: v5's 85, plus regional ones.</td><td>One random event a week at most (point 635): none before week 10, about 20% of weeks none, else one, good or bad by the old rolls' odds; spacing, scarier is rarer and later (the calm after a hard week removed, point 502). Drawn ahead. What the player's own doing causes (milestones, threats, factions, relationships, moments, the calendar) comes on top.</td></tr>
       <tr><td><b>The calendar</b></td><td>The seasons (winter's halt); later a scenario's dates (a yearly rent).</td><td>Fixed dates.</td></tr>
       <tr><td><b>Milestones</b></td><td>Key events, once a game (the Inn opens).</td><td>Built; unchanged.</td></tr>
       <tr><td><b>Raids</b></td><td>Raiders sighted, and the raid.</td><td>The raid clock (below).</td></tr>
@@ -246,8 +246,8 @@ tr.cut td:last-child { text-decoration: none; }
   </ul>
   <h3>Raids</h3>
   <ul>
-    <li><b>The cost:</b> left or lost, the raiders take 2 to 3 times the raid's pay in gold, so it bites, into debt when the company holds less (point 515), and the event gives everyone the "Raided" moodlet (points 470, 486). Never units or buildings.</li>
-    <li><b>Its own clock:</b> raids start once the company holds a set Prestige (about week 10), then come every 10 to 14 weeks (point 515; was 6 to 8); each one's card is its announcement, due in about 4 weeks.</li>
+    <li><b>The cost:</b> left or lost, the raiders take 2 times the raid's pay in gold (point 638; was 2 to 3), so it bites, into debt when the company holds less (point 515), and the event gives everyone the "Raided" moodlet (points 470, 486). Never units or buildings.</li>
+    <li><b>Its own clock:</b> raids start once the company holds the Prestige a company holds at Lv 6, or while a faction's favour is below 0 (point 637), then come every 10 to 14 weeks (point 515; was 6 to 8); each one's card is its announcement, due in about 4 weeks.</li>
     <li><b>The escape attempt</b> is drawn from the director's pool with the other events, about once every 24 weeks or rarer, only while the company holds captives or thralls (point 487).</li>
     <li><b>Who raids:</b> bandits on the raid clock (the hostile factions are shelved). <b>A faction in debt</b> raids on top of it, about once every 18 weeks whatever the size of its debt: a 1-in-18 chance each week, no roll while its own raid card is up (point 487), and only from −10 favour: a little debt is tolerated (point 488). The raid leaves the debt untouched.</li>
     <li><b>The "Raided" moodlet:</b> −10 points for everyone, about two thirds of a level's step (15 points cost about a level, Relationships page), fading evenly over 8 weeks (Claude's length).</li>
@@ -333,7 +333,7 @@ tr.cut td:last-child { text-decoration: none; }
       <tr><td>A star on events; star and class apart; a raid's cost (points 469, 470)</td><td>Star and class fields; gold and the Raided moodlet.</td></tr>
       <tr><td>No chains, no shared budget, no yes/no (point 471)</td><td>The rules.</td></tr>
       <tr><td>Conditions and events as two mechanisms (points 472, 474)</td><td>Sections 1 and 2.</td></tr>
-      <tr><td>A lost raid into debt; raids every 10-14 weeks (point 515)</td><td>The raiders take their 2-3× in full, into debt when the gold held is short; the raid clock 10-14 weeks, so Raided's 8 weeks end before the next.</td></tr>
+      <tr><td>A lost raid into debt; raids every 10-14 weeks (point 515)</td><td>The raiders take their take in full (2× since point 638), into debt when the gold held is short; the raid clock 10-14 weeks, so Raided's 8 weeks end before the next.</td></tr>
       <tr><td>The balance pass's findings (points 501, 502, 505)</td><td>A raid at the world level, so a company at the table wins it most weeks and answers it; the calm after a hard week removed; the Windfall Cart pays one or two mercs' WP at the company's level (D-1131).</td></tr>
       <tr><td>Storyteller pacing; picking a storyteller (open)</td><td>v5 keeps one director, sized by level, not wealth; picking one comes with scenarios and difficulty.</td></tr>
     </tbody>
@@ -391,6 +391,7 @@ tr.cut td:last-child { text-decoration: none; }
   <h2>Idea dump</h2>
   <p class="note">New ideas land here first, dated, then move up once settled.</p>
   <ul>
+    <li><span class="d">2026-11-28</span>Points 635, 637, 638: one random event a week at most, about 20% of weeks none, none before week 10; raids from the Prestige held at Lv 6 or while a faction's favour is below 0; a lost or left raid takes 2× its pay.</li>
     <li><span class="d">2026-11-27</span>Point 515: a lost or left raid takes its full 2-3× pay, into debt when the gold held is short; raids every 10-14 weeks (was 6-8).</li>
     <li><span class="d">2026-11-26</span>Point 480: company mood kept; personal quests after 1.0 (FT-045); the other category ideas cut. Next: flesh out each category, one by one.</li>
     <li><span class="d">2026-11-26</span>Point 479: Market Day cut; Great events postponed; Captives and thralls with the escape attempt only; category ideas listed in the Event list tab.</li>
@@ -622,7 +623,7 @@ tr.cut td:last-child { text-decoration: none; }
 <thead><tr><th>Event</th><th>Class</th><th>Star</th><th>Forecast</th><th>What it does</th></tr></thead><tbody>
 <tr><td><b>Raiders Sighted</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>the card is the warning</td><td>deals the raid: a threat card due in about 4 weeks, one try. Bandits, on the raid clock (from about week 10, every 10-14 weeks: point 515)</td></tr>
 <tr><td><b>Debt Collectors</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>the card is the warning</td><td>a faction in debt takes the raid&#x27;s turn: the same threat card, half the time with that faction&#x27;s weird mod (easy with the answering merc, maybe impossible without). About once in 18 weeks a debtor, whatever its debt; the debt stays</td></tr>
-<tr><td><b>Raided</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>the raid left or lost: 2-3 times its pay in gold taken, into debt if the gold held is short (point 515); gives everyone the &quot;Raided&quot; moodlet (−10, fading over 8 weeks)</td></tr>
+<tr><td><b>Raided</b> <span class="tag new">new</span></td><td><span class="c headline">headline</span></td><td>3★</td><td>none</td><td>the raid left or lost: 2 times its pay in gold taken (point 638), into debt if the gold held is short (point 515); gives everyone the &quot;Raided&quot; moodlet (−10, fading over 8 weeks)</td></tr>
 <tr class=cut><td><b>Raid Beaten</b> <span class="tag cut">cut</span></td><td>—</td><td>—</td><td>—</td><td>cut (point 485): its only effect was the ladder; a win writes its memory like any quest</td></tr>
 </tbody></table></div>
 </section>
