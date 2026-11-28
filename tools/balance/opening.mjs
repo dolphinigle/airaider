@@ -86,7 +86,7 @@ function simulate1(x) {
   const matsFor = b => { const ms = matsAt(b, 1); return Object.fromEntries(ms.map(g => [g, priceT1[0] / ms.length])); };
   const pay = (goldG, mats, w) => { gold -= goldG; for (const [g, wp] of Object.entries(mats)) st[g] = (st[g] ?? 0) - wp; };
   for (const w of ['vegetables', 'water', 'wood', 'herbs', 'linen', 'flax', ...t1Mats]) { st[w] = st[w] ?? 0; lo[w] = Math.min(0, st[w]); }
-  const W1 = endWeek;
+  const W1 = endWeek; let stallGold = 0; // the gold the stall took after the Market stood (the cushion)
   for (let w = 1; w <= W1; w++) {
     const acts = [], lead = Math.max(...mercs.map(lvl)), limit = manpowerBase + limitAdd;
     // ---- hires: this week's tickets (last week's Inn, the ladder's recruit prizes), a room bought for each past the Dormitory's (T1's cap)
@@ -162,7 +162,13 @@ function simulate1(x) {
     give(squadWp, ['Work Yard', 'Farm', "Hunter's Lodge", 'Tailor'].flatMap(b => goodsOf(b).filter(g => canMake(b, g)).map(g => [b, g])));
     if (made.linen) { made.linen = Math.min(made.linen, Math.max(0, (st.flax ?? 0) + (made.flax ?? 0)) * 2.1); made.flax = (made.flax ?? 0) - made.linen / 2.1; } // a linen takes a flax (1 of its 2.1)
     for (const g of ['herbs', 'linen']) if (drawn[g] != null) drawn[g] = Math.min(drawn[g], Math.max(0, (st[g] ?? 0) + (made[g] ?? 0))); // no opening stock: drawn as made
-    for (const g of Object.keys(st)) { st[g] += (made[g] ?? 0) - (drawn[g] ?? 0); if (st[g] > 0) st[g] *= 1 - (FOOD.has(g) ? P.base.decay.perishable : P.base.decay.goods); if (w <= lowUntil) lo[g] = Math.min(lo[g] ?? 0, st[g]); }
+    // D-1103 points 623 and 625 (the designer: "we have gold to "cushion" them right???" / "can you just write for v5 balancing starting rss
+    // just do that heuristic?"): the starting goods last until the Market stands; from then a good that would run under 0 is bought at the
+    // stall with gold (the cushion), at its value x the T1 markup (D-1138: the stall's goods only, any amount; linen waits on its family)
+    const mkt = standing.has('Market'), stallSells = g => g !== 'linen' && g !== 'flax';
+    for (const g of Object.keys(st)) { st[g] += (made[g] ?? 0) - (drawn[g] ?? 0); if (st[g] > 0) st[g] *= 1 - (FOOD.has(g) ? P.base.decay.perishable : P.base.decay.goods);
+      if (mkt && st[g] < 0 && stallSells(g)) { const buy = -st[g]; gold -= buy * T.GOODS_MARKUP[0] * T.WP_TO_GOLD; st[g] = 0; stallGold += buy * T.GOODS_MARKUP[0] * T.WP_TO_GOLD; }
+      if (!mkt && w <= lowUntil) lo[g] = Math.min(lo[g] ?? 0, st[g]); }
     // ---- Morale: a served T1 item 10 x X1 (base/week.ts), Clothing unmet with no linen (morale.unmetPenalty)
     const served = Object.keys(needGood).filter(n => standing.has(needBuilding[n]) && (drawn[needGood[n]] ?? 0) > 0).length;
     const morale = T.POINTS_PER_WP * X1 * served - (drawn.linen ? 0 : T.POINTS_PER_WP * X1 * (T.UNMET_ITEMS.Clothing ?? 0));
@@ -196,7 +202,7 @@ function simulate1(x) {
     if (w <= lowUntil) lo.gold = Math.min(lo.gold ?? 0, gold);
     out.push({ week: w, L: lead, acts, squad: squad.map(m => m.id), Lc, mercs: mercs.map(m => ({ id: m.id, L: lvl(m), job: m.now, skill: m.now === 'quest' ? m.sk.battle.lv : m.sk[skillOf[m.now]]?.lv })),
       m: mercs.length, limit: manpowerBase + limitAdd, rooms, held, inUse, grace, served, morale, next: forLevel[Math.min(forLevel.length - 1, lead + 1)], sup,
-      work: Object.fromEntries(Object.entries({ ...work, ...(squadWp ? { squad: squadWp } : {}) }).map(([k, v]) => [k, r2(v)])), made, stock: { ...st }, gold, qGold, qGoldPassed, qPass, side, wages, halt });
+      work: Object.fromEntries(Object.entries({ ...work, ...(squadWp ? { squad: squadWp } : {}) }).map(([k, v]) => [k, r2(v)])), made, stock: { ...st }, gold, qGold, qGoldPassed, qPass, side, wages, halt, stallGold: Math.round(stallGold) });
   }
   return { weeks: out, lo, graceSpent, nth, p1, t2Week: out.find(o => o.L >= T.TIER_START[1])?.week ?? null };
 }

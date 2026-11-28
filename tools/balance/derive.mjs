@@ -871,9 +871,7 @@ function deriveOnce(C) {
   // D-1144: the opening simulation's arguments (tools/balance/opening.mjs); it runs on the written thresholds below and checks them (R118)
   const simBase = () => ({ C, row, X1, rungs: pr.rungs, manpowerBase: pr.manpowerBase, priceT1: D.cost.row[0], weeksAt: L => Math.round(D.weeks[L - 1] * 100) / 100,
     treePer: D.treePer[0], stepT1: D.stepT1, stepPrice: D.cost.tierStep[0], mixT1: D.matMix[0], bonusKG: C.P.prestige.bonusK?.Garden ?? 102, val, needGood: NEED_GOOD, needBuilding: C.needBuilding, matsAt, bonusK: Math.round(pr.held[11]), wagePerW, roomCaps: D.roomCaps, endWeek: Math.ceil(D.reach[T.TIER_START[1] - 1] + 1e-9) + 8,
-    // R24 (D-1045, D-1100 point 8: "we are OK with early games (level 1-2) being "negative" ... covered by starting goods"; D-1103 point 623: "wasnt the
-    // logic/mathing is that, it is only a deficit up to level 3?"): the opening holds the lows until Lv 3 is reached, not T1's whole run
-    lowUntil: Math.ceil(D.reach[2] + 1e-9), t1End: Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9) });
+    lowUntil: Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9), t1End: Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9) }); // T1's lows: the goods' until the Market stands, the gold's over T1 with the stall as the cushion (opening.mjs, D-1103 point 625)
   mo.getsAt = [0, 0, ...LEVELS.slice(1).map(L => T.POINTS_PER_WP * mo.gets[L - 2])];
   // D-1132 (D-1103 point 504, the designer: "its fine. if neede you can give 1-2 morale leeways to the leveling requirements"): the
   // leeway. The walkthrough's merc sits within a Morale of most thresholds (the hull touches them), so one everyday moodlet against it
