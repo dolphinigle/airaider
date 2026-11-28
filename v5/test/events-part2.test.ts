@@ -280,7 +280,7 @@ describe('D-1127 text-playable: the threat card on the board and the paper', () 
 
 // ------------------------------------------------------------ the golden values (fixed seeds)
 const RAID_NEXT = 23; // week 12 + int(10, 14) on the threats' stream (point 515)
-const RAID_LINE = 'THREAT RAID: 4 weeks left, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 36-54 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)';
+const RAID_LINE = 'THREAT RAID: due in 3 weeks, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 36-54 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)';
 const RAID_RANGE: [number, number] = [36, 54];
 const RAIDED_TAKE = 42; // its pay 18 x 2.33
 const RAIDED_LINE = 'The raiders came unopposed and took 42 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';

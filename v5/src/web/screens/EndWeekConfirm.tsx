@@ -16,15 +16,18 @@ import './endweek.css';
 const signed = (n: number): string => `${n > 0.05 ? '+' : ''}${num(n)}`;
 const pctOf = (x: number): string => `${Math.round(x * 100)}%`;
 
+// D-1143: SHORT only when the week's needs run out of the good (after the week's work); LOW when it is out or lasts few weeks
+const goodTag = (g: EndWeekGood): string | null => (g.short ? 'short' : g.low ? (g.stock <= 1e-9 ? 'out' : `lasts ${g.weeks} wk`) : null);
 function GoodRow({ g }: { g: EndWeekGood }) {
+  const tag = goodTag(g);
   return (
-    <div className={`ew-good${g.short ? ' short' : ''}`} data-testid="ew-good" data-good={g.good}
-      {...tip([cap(g.good), `made ${num(g.made)} · used ${num(g.used)}`, `stock ${num(g.stock)} → ${num(g.after)}`, g.short ? (g.stock <= 1e-9 ? 'out' : g.weeks != null ? `runs short: lasts ${g.weeks} wk` : 'short for the needs') : null])}>
+    <div className={`ew-good${g.short ? ' short' : g.low ? ' low' : ''}`} data-testid="ew-good" data-good={g.good}
+      {...tip([cap(g.good), `made ${num(g.made)} · used ${num(g.used)}`, `stock ${num(g.stock)} → ${num(g.after)}`, g.short ? 'runs out this week: each gets part of its share' : tag ? `low: ${tag}` : null])}>
       <span className="ew-gic" aria-hidden="true"><GoodIcon good={g.good} /></span>
       <span className="ew-gname">{cap(g.good)}</span>
       <b className={`ew-net ${g.net > 0.05 ? 'up' : g.net < -0.05 ? 'down' : ''}`}>{signed(g.net)}</b>
       <span className="ew-after">→ {num(g.after)}</span>
-      {g.short && <span className="ew-short">{g.stock <= 1e-9 ? 'out' : g.weeks != null ? `lasts ${g.weeks} wk` : 'short'}</span>}
+      {tag && <span className="ew-short">{tag}</span>}
     </div>
   );
 }

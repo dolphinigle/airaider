@@ -20,7 +20,9 @@ export const PLAN_LANES: { kind: PlanKind; icon: string; name: string }[] = [
 /** D-0637: a lane's units by where they are: the quest (its title), a building (work, rest, a dark slot); `label` null when the lane's name says it all */
 export interface EndWeekGroup { label: string | null; building?: string; rows: PlanRow[] }
 export interface EndWeekLane { kind: PlanKind; icon: string; name: string; rows: PlanRow[]; groups: EndWeekGroup[] }
-/** A good this week changes: stockView's line, `short` when the plan names it short for the needs or the stock runs low (LOW/OUT). */
+/** A good this week changes: stockView's line (`low` here: falling and emptied within P.food.lowWeeks at this week's change), `short` when
+ *  the week's baskets run out of it after the week's work (previewWeek's shortages: each unit gets part of its share). D-1143: the start
+ *  of week stock check ("unless this week's work makes it") no longer tags it, so a good whose work covers the needs reads by its net. */
 export interface EndWeekGood extends GoodLine { short: boolean }
 export interface EndWeekSummary {
   lanes: EndWeekLane[];          // the lanes with someone in them, in PLAN_LANES order
@@ -37,7 +39,7 @@ export interface EndWeekSummary {
     win: number; gate: number; hurt: number; down: string; drops: Drop[]; dropWords: string[] } | null;
   /** D-0637: Prestige held before and after this week's work (previewWeek's), with the sources that dim */
   prestige: { before: number; after: number; change: number; dims: { label: string; eff: number }[] };
-  goods: EndWeekGood[];          // short ones first, then the biggest weekly change first
+  goods: EndWeekGood[];          // short ones first, then low ones, then the biggest weekly change first
 }
 
 export function endWeekSummary(s: GameState): EndWeekSummary {
@@ -53,11 +55,12 @@ export function endWeekSummary(s: GameState): EndWeekSummary {
     return out;
   };
   const lanes = PLAN_LANES.map(l => { const rows = plan.rows.filter(r => r.kind === l.kind); return { ...l, rows, groups: groupsOf(l.kind, rows) }; }).filter(l => l.rows.length);
-  const shortGoods = new Set(plan.warnings.flatMap(w => (w.kind === 'short' ? (w.goods ?? []).map(g => g.good) : [])));
+  const shortGoods = new Set([...plan.warnings.flatMap(w => (w.kind === 'short' ? (w.goods ?? []).map(g => g.good) : [])), ...(e.shortages ?? [])]);
+  const ranOut = new Set(e.shortages ?? []), rank = (g: EndWeekGood): number => (g.short ? 2 : g.low ? 1 : 0);
   const goods = stockView(s, e).goods
     .filter(g => (Math.abs(g.net) > 0.05 && (g.made > 0.005 || g.used > 0.005)) || shortGoods.has(g.good) || (g.low && g.used > 0)) // D-0790: a good that only decays stays off the list
-    .map(g => ({ ...g, short: g.low || shortGoods.has(g.good) }))
-    .sort((a, b) => Number(b.short) - Number(a.short) || Math.abs(b.net) - Math.abs(a.net) || a.good.localeCompare(b.good));
+    .map(g => ({ ...g, short: ranOut.has(g.good), low: !ranOut.has(g.good) && g.low && g.net < -0.05 })) // a good whose net is up is never LOW here
+    .sort((a, b) => rank(b) - rank(a) || Math.abs(b.net) - Math.abs(a.net) || a.good.localeCompare(b.good));
   const q = s.quest.board.find(x => x.id === s.quest.plan.quest), sq = s.quest.plan.squad;
   const est = q ? estimateQuest(s, q, sq) : null, drops = q ? questDrops(q) : [];
   const quest = q && est ? {

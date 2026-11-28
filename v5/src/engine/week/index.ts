@@ -45,6 +45,7 @@ export interface WeekPreview {
   decayGold?: number;      // D-0790: the inflation the week takes off the gold (in gold.after)
   fed: FedShares;          // D-0426, D-0449: each merc's projected share of its Food and of its Drink basket this week (1 fed; below P.food.fedShare short)
   unmet: Record<string, string[]>; // D-0546: each basic need this week leaves unmet, and the mercs (names) it leaves unmet
+  shortages?: string[];    // D-1143: the goods the week's baskets run out of, each unit getting part of its share (the week's work counted first)
 }
 
 /** D-0546: each basic need left unmet in a state's last consumption (Merc.unmet), with the mercs' names. */
@@ -61,7 +62,7 @@ export function unmetText(unmet: Record<string, string[]>): string | null {
 
 /** The projected copy previewWeek reads (and week/views.ts, which adds setMorale on it): `away` the squad when the plan is full;
  *  `ranEff` each building's efficiency as this week's work runs (after liftDims, before the recount resets it). */
-export interface HomeProjection { projected: GameState; away: string[]; fed: FedShares; wages: number; treatment: number; treatShort: string[]; ranEff: Record<string, number>; decay: { goods: Record<string, number>; gold: number } }
+export interface HomeProjection { projected: GameState; away: string[]; fed: FedShares; wages: number; treatment: number; treatShort: string[]; ranEff: Record<string, number>; decay: { goods: Record<string, number>; gold: number }; shortages: string[] }
 /** D-0350: resolve deterministic home work/upkeep on a copy (homeComing, liftDims, home work, the Prestige recount, consumption,
  *  wages); quest rewards and casualties remain unknown. The state passed in is never changed and no s.rng draw reaches it. */
 export function projectHome(s: GameState): HomeProjection {
@@ -85,14 +86,15 @@ export function projectHome(s: GameState): HomeProjection {
   const wages = payWages(projected, ev);
   const decay = decayWeek(projected); // D-0790: as the week resolves (step 7e); quest pay unknown, so the gold's is on the gold before the quest
   const treatShort = ev.flatMap(e => (e.t === 'injury' && e.short != null ? [e.text] : []));
-  return { projected, away, fed, wages, treatment, treatShort, ranEff, decay };
+  const shortages = ev.flatMap(e => (e.t === 'shortage' ? [e.good] : [])); // D-1143: the goods this week's needs actually run out of (after the week's work)
+  return { projected, away, fed, wages, treatment, treatShort, ranEff, decay, shortages };
 }
 
 /** D-0350: resolve deterministic home work/upkeep on a copy; quest rewards and casualties remain unknown. */
 export function previewWeek(s: GameState): WeekPreview {
-  const { projected, fed, wages, treatment, treatShort, decay } = projectHome(s);
+  const { projected, fed, wages, treatment, treatShort, decay, shortages } = projectHome(s);
   return {
-    fed, wages, treatment, treatShort, unmet: unmetByNeed(projected), gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
+    fed, wages, treatment, treatShort, shortages, unmet: unmetByNeed(projected), gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
     prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), sources: projected.base.prestige.sources, details: projected.base.prestige.sourceDetails ?? {}, dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
     // D-0790: a good's net carries its decay (`decayed`); a good that only decays is listed too
     goods: [...new Set([...Object.keys(projected.base.flows).filter(g => projected.base.flows[g]!.made > 1e-9 || projected.base.flows[g]!.used > 1e-9), ...Object.keys(decay.goods)])].sort((a, b) => a.localeCompare(b)).map(good => {
@@ -581,16 +583,19 @@ export function goodsView(s: GameState, expected: WeekPreview | null = previewWe
 
 /**
  * D-0320's top bar, the same in both UIs: Week, Gold, Prestige (null until the Library opens it), Morale (the mercs' mean),
- * Terror (the thralls' mean; null with no thrall), Level cap (the lowest level the mercs' Morale supports); D-0426: the calendar
+ * Terror (the thralls' mean; null with no thrall), Level cap (the lowest level the mercs' Morale supports; levelCapOf: the mercs
+ * at it, empty when every merc is); D-0426: the calendar
  * (season, week of the year, the halt now or forecast within P.calendar.forecastWeeks).
  */
-export function topBar(s: GameState): { week: number; gold: number; prestige: { held: number; inUse: number } | null; goal: ReturnType<typeof nextRung>; morale: number; terror: number | null; levelCap: number; calendar: CalendarView } {
+export function topBar(s: GameState): { week: number; gold: number; prestige: { held: number; inUse: number } | null; goal: ReturnType<typeof nextRung>; morale: number; terror: number | null; levelCap: number; levelCapOf: string[]; calendar: CalendarView } {
   const ms = s.roster.mercs, cs = s.roster.thralls, mean = (xs: number[]): number => Math.round(xs.reduce((a, b) => a + b, 0) / xs.length * 10) / 10;
   return {
     week: s.week, gold: s.gold, prestige: libraryOpen(s) ? { held: s.base.prestige.held, inUse: prestigeInUse(s) } : null,
     goal: nextRung(s), // D-0367: the visible Prestige goal, from week one; D-0426 item 4: what it pays, and the next big prize (`next`) when it is a small rung
     morale: ms.length ? mean(ms.map(m => m.morale)) : 0, terror: cs.length ? mean(cs.map(m => m.morale)) : null,
     levelCap: ms.length ? Math.min(...ms.map(m => supported(m))) : 0,
+    // D-1143: who holds that lowest cap (all of them: every merc's), so a new hire's Lv 1 does not read as the company's cap
+    levelCapOf: (() => { const low = Math.min(...ms.map(m => supported(m))), xs = ms.filter(m => supported(m) === low); return xs.length === ms.length ? [] : xs.map(m => m.name); })(),
     calendar: calendarView(s), // D-0426: season, week of the year and the winter forecast
   };
 }

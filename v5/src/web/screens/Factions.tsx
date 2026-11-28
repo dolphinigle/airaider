@@ -29,7 +29,7 @@ export function Factions({ s, cs, send }: ScreenProps) {
     <section className="screen" data-testid="factions">
       <ScreenHead title="Factions" crumb="Base ›" cs={cs} send={send} />
       {/* D-1124: the relation events running and forecast (news even before the Embassy) */}
-      <div className="panel" data-testid="relations" style={{ padding: 10, marginBottom: 12 }}>
+      <div className="panel" data-testid="faction-relations" style={{ padding: 10, marginBottom: 12 }}>
         {relationLines(s).map((l, i) => <div key={i}>{i ? <small>{l.trim()}</small> : <b>{l}</b>}</div>)}
       </div>
       {!factionsOpen(s) ? <p>Factions open when the {EMBASSY} is built. Until then everything is "{NO_FACTION}".</p> : <>

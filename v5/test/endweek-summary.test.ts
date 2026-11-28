@@ -39,6 +39,23 @@ describe('End week summary (D-0628)', () => {
       expect(Number(a.short) > Number(b.short) || (a.short === b.short && Math.abs(a.net) >= Math.abs(b.net))).toBe(true);
     }
   });
+  it('D-1143: SHORT only when the week runs out of the good after its work; a good the work covers is never SHORT', () => {
+    const s = fixture(), yard = s.base.buildings['Work Yard']!;
+    yard.tiles = yard.tiles.map(() => 'wood');
+    s.stock.wood = 0.6; // under the week's Hygiene at the start: the plan's stock check names it, the week's work covers it
+    const w = endWeekSummary(s), e = previewWeek(s), wood = w.goods.find(g => g.good === 'wood')!;
+    expect(weekPlan(s).warnings.some(x => x.kind === 'short' && x.goods?.some(g => g.good === 'wood'))).toBe(true);
+    expect(e.shortages).not.toContain('wood');
+    expect(wood.after).toBeGreaterThan(0);
+    expect(wood.short).toBe(false);
+    expect(endWeekText(s).find(l => l.startsWith('  wood:'))).not.toContain('SHORT');
+    for (const g of w.goods) expect(g.short).toBe(e.shortages!.includes(g.good));
+    for (const g of w.goods) if (g.net > 0) expect(g.low).toBe(false); // a good whose net is up is never LOW
+    // nobody at the Yard: the week runs out of wood, and the line says so
+    yard.jobs[0]!.workers = [];
+    expect(endWeekSummary(s).goods.find(g => g.good === 'wood')?.short).toBe(true);
+    expect(endWeekText(s).find(l => l.startsWith('  wood:'))).toContain('SHORT');
+  });
   it('the text UI prints the lanes with names, the gold, the goods and the confirm word', () => {
     const s = fixture(), w = endWeekSummary(s), text = endWeekText(s).join('\n');
     // D-0637: each lane's names by where they are (the quest's title, a workplace)

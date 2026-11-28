@@ -15,8 +15,12 @@
 .cal-band { padding: var(--s2); background: var(--panel); border: 1px solid var(--hair); border-radius: var(--r); }
 .cal-cells { display: grid; gap: var(--s2); }
 .cal-cell { padding: 6px; border: 1px solid var(--hair); border-radius: var(--r-sm); background: var(--card); color: var(--ink); font-size: var(--t-sm); }
-.cal-cell.now { border-color: var(--edge); background: var(--sunk); }
-.cal-cell.before { opacity: 0.5; }
+.cal-cell.now { border: 2px solid var(--gold); background: var(--brass-soft); }
+/* D-1143: past weeks sunk and dashed with a "past" word, so they never read as coming ones (no opacity: the text keeps its contrast) */
+.cal-cell.past, .cal-cell.before { background: var(--sunk); border-style: dashed; border-color: var(--edge); }
+.cal-cell.past .cal-date, .cal-cell.before .cal-date { color: var(--muted); }
+.cal-when { margin-left: var(--s1); padding: 0 4px; border-radius: var(--r-sm); font: 700 var(--t-xs) var(--body); text-transform: uppercase; letter-spacing: .04em; color: var(--muted); border: 1px solid var(--edge); }
+.cal-cell.now .cal-when { color: var(--ink); border-color: var(--gold); }
 .cal-date { font-weight: 600; }
 .cal-head { color: var(--ink); }
 .cal-coming { color: var(--bad); }

@@ -16,7 +16,7 @@ import { loanedOut } from '../contracts/read';
 import { payRule } from '../contracts';
 import { arsenalE } from '../quest/items';
 import { needFree } from '../events/read';
-import { boostMods, keysCheapFirst, lastGood, recipesAt, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
+import { AUTO_NEXT, autoOn, boostMods, keysCheapFirst, lastGood, recipesAt, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
 import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, needName, traitGlyph, type SkillName } from '../data';
 import { controlView, manpowerLimit, manpowerUsed, nextManpower, mpText, type ManpowerNext } from '../base/manpower';
 import { standingAt } from '../base/ladder';
@@ -371,7 +371,7 @@ export interface TileView {
   picks: TilePick[];         // D-0871: every recipe tile it may paint now (the goods' picks in order): the picker
   raw: number; used: number; unused: number; idle: number;
   price: number;             // the next tile's gold
-  next: string | null;       // the paint a bought tile starts as, named (tileLabel)
+  next: string | null;       // the paint a bought tile starts as, named (tileLabel); on Auto, AUTO_NEXT (D-1143: the planner repaints it this week)
   away: string[];            // its workers away this week (the GUI's ghost on idle tiles)
   skill: string | null;      // D-0552: its Job's skill ("Cooking"), the one its gates read
   best: number;              // ... the best present worker's level in it (0: nobody)
@@ -442,7 +442,7 @@ export function tileView(s: GameState, name: string): TileView | null {
     ...(whose.some(x => x.includes('below')) ? [`below a gate: ${whose.filter(x => x.includes('below')).join('; ')}`] : []),
     ...(plan.tiles.some(r => r.why === 'winter') ? ['Winter: food crops rest'] : []),
   ];
-  return { name, cells, goods, picks: goods.flatMap(g => g.picks), raw: plan.raw, used: plan.used, unused: plan.unused, idle: plan.idle, price: tilePrice(b), next: lastGood(b) ? tileLabel(lastGood(b)!) : null, away, skill, best, spare, warns };
+  return { name, cells, goods, picks: goods.flatMap(g => g.picks), raw: plan.raw, used: plan.used, unused: plan.unused, idle: plan.idle, price: tilePrice(b), next: autoOn(s, b) ? AUTO_NEXT : lastGood(b) ? tileLabel(lastGood(b)!) : null, away, skill, best, spare, warns };
 }
 
 /** A building's key number for its tile and card: this week's projected output in its own unit, with last week's in the tip. */

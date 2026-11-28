@@ -84,9 +84,9 @@ function Worker({ s, b, k, id, away, dark, cs, send, compact, hold }: { s: GameS
   );
 }
 
-/** A row in the assign Popover: the face, the skill badge, the preview's work, away and busy-elsewhere badges. */
+/** A row in the assign Popover: the face, the skill badge, the preview's work, away and busy-elsewhere badges; D-1143: the work no tile would take, in the open. */
 function Pick({ s, c, j, send, done }: { s: GameState; c: Choice; j: (typeof JOBS)[string][number]; send: Send; done: () => void }) {
-  const cmd = c.cmd as { unit: string }, m = unitById(s, cmd.unit) as Merc | undefined, pv = c.preview as { level?: number; wp?: number; from?: number; to?: number } | undefined;
+  const cmd = c.cmd as { unit: string }, m = unitById(s, cmd.unit) as Merc | undefined, pv = c.preview as { level?: number; wp?: number; from?: number; to?: number; unused?: number; unusedWhy?: string } | undefined;
   const away = awayIds(s).includes(cmd.unit), now = m ? jobOf(s, m.id) : null;
   const where = now ? `${JOBS[now.building]?.[now.job]?.name ?? 'Job'} at ${now.building}` : null;
   return (
@@ -99,6 +99,7 @@ function Pick({ s, c, j, send, done }: { s: GameState; c: Choice; j: (typeof JOB
       {pv?.from != null && pv.to != null && j.kind === 'worker' && <span className="jb-after" data-testid="assign-after" {...tip(['Building work a week', `${num(pv.from)} → ${num(pv.to)}`])}>{num(pv.from)} → {num(pv.to)}</span>}
       {away && <Badge kind="away" tip={['Away this week', 'the slot idles until the squad is back']} />}
       {where && <Badge kind="warn" tip={['Busy elsewhere', `moves from ${where}`]} />}
+      {pv?.unused != null && <span className="jb-unused" data-testid="assign-unused">⚠ {num(pv.unused)} of its work unused: {pv.unusedWhy}</span>}
     </button>
   );
 }

@@ -33,7 +33,7 @@ const pips = (tier: number): string => '●'.repeat(tier) + '○'.repeat(Math.ma
 const singleJob = (b: BuildingState): boolean => (JOBS[b.name]?.length ?? 0) === 1 && JOBS[b.name]![0]!.kind !== 'warden'; // D-0857: the Warden is named
 
 /**
- * One worker in a Job: "Ulla Dunmore 🏃4 · 2.1 WP · works at 3.8 with CON 9.7, INT 7.3" (the Job skill's glyph and level, no stars,
+ * One worker in a Job: "Ulla Dunmore 🏃 Athletics Lv 4 (works at Lv 3.8 with CON 9.7, INT 7.3) · 2.1 WP a week" (the Job skill and level, no stars,
  * D-0320; the work it adds a week, jobOutput; the attribute math as a tail when the level it works at differs, D-0325); away marked.
  */
 function workerText(s: GameState, b: BuildingState, k: number, id: string, gone: Set<string>): string {
@@ -41,8 +41,9 @@ function workerText(s: GameState, b: BuildingState, k: number, id: string, gone:
   if (m && def.kind === 'patient') return `${m.name} · ${m.injuries.length ? `${injuryLabel(worstInjury(m)!)}, ${healFeeText(s, m)}` : 'healed'}${off}`; // D-0662: the fee in the open
   if (!m || !def.skill) return `${m?.name ?? id}${off}`;
   const lv = r1(trainedLevel(m, def.skill)), eff = r1(effLevel(m, def.skill));
-  const wp = def.kind === 'worker' && !off ? ` · ${r1(jobOutput(s, id, b.name, k))} WP` : ''; // an away worker adds nothing this week
-  return `${m.name} ${skillGlyph(def.skill)}${lv}${wp}${eff !== lv ? ` · works at ${eff} with ${levelWhy(m, def.skill)}` : ''}${off}`;
+  const wp = def.kind === 'worker' && !off ? ` · ${r1(jobOutput(s, id, b.name, k))} WP a week` : ''; // an away worker adds nothing this week
+  // D-1143: the level reads "Lv", the work "WP a week", so the two figures for one worker never read as one thing
+  return `${m.name} ${skillGlyph(def.skill)} ${def.skill} Lv ${lv}${eff !== lv ? ` (works at Lv ${eff} with ${levelWhy(m, def.skill)})` : ''}${wp}${off}`;
 }
 
 /** One building's Jobs: "(mercs or thralls) 9/9 [Ulla Dunmore 🏃4 · 2.1 WP; …]", a Job's name only where the building has more than one, who can take it always (D-0842). */
@@ -191,7 +192,8 @@ const BUILDING: Render = s => {
   // the projected work if the best free workers were added (the GUI's assign picker shows the same before and after)
   const adds = cs.filter(c => c.cmd.t === 'assign' && c.cmd.building === b.name && c.cmd.job === (JOBS[b.name]!.findIndex(j => j.kind === 'worker'))).slice(0, 3).map(c => ({ c, p: c.preview as { wp?: number; from?: number; to?: number } }));
   for (const j of JOBS[b.name]!) if (whoRefusedText(s, j)) out.push(`  ${j.name}: ${whoRefusedText(s, j)}`); // D-0842: whom the Job's assign list leaves out, and why
-  if (adds.length && adds[0]!.p.to != null) out.push(`  A free worker adds: ${adds.map(({ c, p }) => `${unitName(s, (c.cmd as { unit: string }).unit)} +${r1(p.wp ?? 0)} (work ${r1(p.from ?? 0)} → ${r1(p.to ?? 0)}) [${c.id}]`).join(' · ')}`);
+  const wj = JOBS[b.name]!.find(j => j.kind === 'worker'), lvOf = (id: string): string => { const m = unit(s, id); return m && wj?.skill ? ` at ${wj.skill} Lv ${r1(effLevel(m, wj.skill))}` : ''; };
+  if (adds.length && adds[0]!.p.to != null) out.push(`  A free worker adds: ${adds.map(({ c, p }) => `${unitName(s, (c.cmd as { unit: string }).unit)} +${r1(p.wp ?? 0)} WP a week${lvOf((c.cmd as { unit: string }).unit)} (the building's work ${r1(p.from ?? 0)} → ${r1(p.to ?? 0)}) [${c.id}]`).join(' · ')}`);
   if (!b.jobs.length) out.push('  No Job: it runs on its effectiveness alone.');
   out.push(...placeBuyLines(s, b.name, cs));
   if (b.name === TORTURE) out.push(`  ${controlView(s).text} (Control = ${P.captives.controlPerWp} x the Thrall masters' work here; a thrall's Defiance grows with its level; short, every thrall's Terror falls in proportion)`); // D-1063

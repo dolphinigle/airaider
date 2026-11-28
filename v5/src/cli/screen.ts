@@ -19,7 +19,7 @@ export { mercLine } from './screens/common';
 
 /**
  * D-0320 top bar: Week, Gold, Prestige held (in use, free; while planning, → the projection after this week), the next rung, Morale
- * and how many can level (levelSummary, the GUI's "▲N can level"), Terror only with thralls, Level cap; D-0426: the season, week of
+ * and how many can level (levelSummary, the GUI's "▲N can level"), Terror only with thralls, the lowest level cap and who holds it (D-1143); D-0426: the season, week of
  * the year and the winter forecast.
  */
 export function header(s: GameState): string {
@@ -28,7 +28,7 @@ export function header(s: GameState): string {
   const goal = `next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward}${b.goal.prize ? ' (a prize!)' : ''}, ${manpowerWords(b.goal.manpower)} (to ${mpText(b.goal.limit)})${b.goal.next ? ` · prize at ◆${b.goal.next.at}: ${b.goal.next.reward}` : ''}`;
   const lv = levelSummary(s).ready.length, mp = manpowerView(s); // D-0813, D-0815: manpower used against the limit
   const threat = nextThreat(s); // D-1126 (point 469): the date and the next threat on the top bar
-  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres}; ${goal} · ${mp.cost ? `👥 ${mpText(mp.used)} / ${mpText(mp.limit)} manpower: ${mp.cost} (OVER the limit; ${mp.breakdown})` : `${mp.text} (${mp.breakdown})${mp.full ? ' at the limit' : ''}`}${mp.next ? `, ${nextManpowerText(mp.next)}` : ''} · Morale ${r1(b.morale)} · ${lv} can level${b.terror == null ? '' : ` · Terror ${r1(b.terror)}`} · Level cap ${b.levelCap}\n${b.calendar.short} (${b.calendar.label})${threat ? ` · next threat: ${threat}` : ''}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${rationLine(s)}\n${goodsLine(s)}`;
+  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres}; ${goal} · ${mp.cost ? `👥 ${mpText(mp.used)} / ${mpText(mp.limit)} manpower: ${mp.cost} (OVER the limit; ${mp.breakdown})` : `${mp.text} (${mp.breakdown})${mp.full ? ' at the limit' : ''}`}${mp.next ? `, ${nextManpowerText(mp.next)}` : ''} · Morale ${r1(b.morale)} · ${lv} can level${b.terror == null ? '' : ` · Terror ${r1(b.terror)}`} · Level cap Lv ${b.levelCap} ${b.levelCapOf.length ? `for ${b.levelCapOf.join(', ')} (the lowest, by Morale)` : '(every merc)'}\n${b.calendar.short} (${b.calendar.label})${threat ? ` · next threat: ${threat}` : ''}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${rationLine(s)}\n${goodsLine(s)}`;
 }
 
 /**
@@ -148,7 +148,9 @@ export function renderScreen(s: GameState, cs: Choice[], view?: string[]): strin
   // D-0406: the week's event banner, on the screens where the week is planned; D-1126: all the week's headlines (the popup), then the paper's door
   const heads = s.phase === 'plan' && ['board', 'base'].includes(s.screen.name) ? bannerLines(s) : [];
   const banner = heads.length ? ['HEADLINES', ...heads, "(the week's paper: show paper · the conditions in force: show conditions · the year: show calendar)"] : [];
-  return [header(s), ...guide, ...banner, ...body, '', ...(list.length ? list : ['(no choices)'])].join('\n');
+  // D-1143: the choices are this screen's (ids repeat across screens), so the list says where `do` runs
+  const where = `${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''}`;
+  return [header(s), ...guide, ...banner, ...body, '', ...(list.length ? [`Choices on ${where} (do <id or number> runs here):`, ...list] : [`(no choices on ${where})`])].join('\n');
 }
 
 /**

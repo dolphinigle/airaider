@@ -75,6 +75,8 @@ export function Conditions({ s, cs, send }: ScreenProps) {
 }
 
 const SEASON_ICON = ['🌱', '☀️', '🍂', '❄️'];
+/** D-1143: each cell says where it sits in time in words (past weeks no longer read as coming ones; never colour alone). */
+const CAL_WHEN: Record<string, string> = { before: 'before the game', past: 'past', now: 'this week', coming: '' };
 /** The calendar (point 469): the year's 12 weeks in four season bands; past weeks with their headline, coming ones with what is announced. */
 export function CalendarScreen({ s, cs, send }: ScreenProps) {
   const v = yearView(s), threat = nextThreat(s);
@@ -89,7 +91,7 @@ export function CalendarScreen({ s, cs, send }: ScreenProps) {
             <div className="cal-cells">
               {b.map(c => (
                 <div key={c.week} className={`cal-cell ${c.when}`} data-testid="calendar-cell">
-                  <div className="cal-date">{c.date}{c.week >= 1 ? ` · week ${c.week}` : ''}</div>
+                  <div className="cal-date">{c.date}{c.week >= 1 ? ` · week ${c.week}` : ''}{CAL_WHEN[c.when] && <span className="cal-when">{CAL_WHEN[c.when]}</span>}</div>
                   {c.headline && <div className="cal-head">{c.headline}</div>}
                   {c.coming.map((x, k) => <div key={k} className="cal-coming">{x}</div>)}
                   {c.spans.map((x, k) => <div key={k} className="cal-span">{x}</div>)}

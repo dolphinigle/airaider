@@ -90,6 +90,8 @@ export function boostMods(_s: GameState, b: BuildingState): Record<string, numbe
 export const autoNodeReady = (s: GameState): boolean => !s.base.autoTiles && Object.values(s.base.buildings).some(b => isProduction(b.name) && b.tier >= 2);
 /** Does the Auto planner paint this building's tiles this week (its switch on, the research bought)? */
 export const autoOn = (s: GameState, b: BuildingState): boolean => !!s.base.autoTiles && !!b.auto;
+/** D-1143: what a bought tile starts as on Auto, in words (the stored copy of the last tile is repainted by the planner this week). */
+export const AUTO_NEXT = 'the Auto planner\'s pick (lowest stock first)';
 
 /** One worker's work and their Job skill's level (D-0552: skillLevel, trained after caps plus relic; absent: meets every gate). */
 export interface PlanWorker { id: string; power: number; skill?: number }

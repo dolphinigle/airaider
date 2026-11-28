@@ -148,10 +148,11 @@ export function levelWhy(m: Merc, skill: SkillName): string {
   return `${a} ${tenths(attrTenths(m, a))}${int}${w && trainedLevel(m, skill) ? `, relic +${tenths(w)}` : ''}`;
 }
 
-/** D-0325, for the screens: "5" or "5 (5.5 with CON 12)", the effective level and, when the attribute moves it, the level it works at. */
+/** D-0325, for the screens: "Lv 5" or "Lv 5 (works at Lv 5.5 with CON 12)", the trained level and, when the attribute moves it, the level
+ *  it works at. D-1143: "Lv" on both, so the level never reads as the work (WP) it makes beside it. */
 export function effLevelText(m: Merc, skill: SkillName): string {
   const lv = round1(trainedLevel(m, skill)), eff = round1(effLevel(m, skill));
-  return eff !== lv ? `${lv} (${eff} with ${levelWhy(m, skill)})` : `${lv}`;
+  return eff !== lv ? `Lv ${lv} (works at Lv ${eff} with ${levelWhy(m, skill)})` : `Lv ${lv}`;
 }
 
 /** D-0390: the level a unit works and fights at: its real level, held down to what Morale (Terror) supports (the real level and the wage stay). */

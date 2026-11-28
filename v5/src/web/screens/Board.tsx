@@ -16,7 +16,7 @@ import {
   dealtStar, downCostText, downText, injuryLabel, injuryStarText,
 } from '../../engine/index';
 import { broughtBy, factionOf, favourWords, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
-import { threatLine } from '../../engine/events'; // D-1127
+import { dueText, threatLine } from '../../engine/events'; // D-1127
 import { KIND_ICON, SKILL_ICON, byId, findChoice, foeIcon, foeTypeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { StarRow, TicketChips, starNum } from '../icons';
@@ -40,7 +40,7 @@ const Skulls = ({ d, level }: { d: Difficulty; level: number }) => <>
   <span className={`qb-diff d-${d}`}>{DIFF_NAME[d]}</span>
 </>;
 /** D-0804, D-0828: a standing nightmare's clock and its one try, written on the card (not hover-only). */
-const weeksText = (s: GameState, q: Quest): string => { const n = weeksLeft(s, q) ?? 0; return n <= 1 ? 'last week' : `${n} weeks left`; };
+const weeksText = (s: GameState, q: Quest): string => { if (q.threat) return dueText(s, q); const n = weeksLeft(s, q) ?? 0; return n <= 1 ? 'last week' : `${n} weeks left`; }; // D-1143: a threat card counts as the paper does
 function Stays({ s, q }: { s: GameState; q: Quest }) {
   return <span className="qb-stays" data-testid="stays" {...tip(['Stays on the board', `up to ${P.quest.nightmareWeeks} weeks: ${weeksText(s, q)}`, 'One try: a new one the week after a squad is sent, won or lost'])}>
     <span aria-hidden="true">⏳</span>Stays: {weeksText(s, q)} · one try</span>;
