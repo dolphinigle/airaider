@@ -33,6 +33,7 @@
 .bc-noart { display: block; width: 100%; height: 100%; background: repeating-linear-gradient(45deg, var(--hair) 0 2px, var(--card) 2px 12px); }
 
 .bc-badges { position: absolute; top: var(--s1); left: var(--s1); z-index: 1; display: inline-flex; gap: 2px; pointer-events: auto; } /* above the faces, so ▲N stays pressable */
+.bmap:has(.k-slot.lit, .k-slot.dim) :is(.bc-badges, .bc-out) { pointer-events: none; } /* D-1148: while a face is held, a tap on a slot under them is the drop */
 .bc-badges.right { left: auto; right: var(--s1); }
 .bc-up { min-height: 20px; padding: 0 6px; border-radius: 10px; border: 1px solid var(--edge); background: var(--gold-l); color: var(--dark); font-weight: 700; font-size: var(--t-xs); line-height: 1; cursor: pointer; box-shadow: var(--sh1); }
 .bc-up:hover, .bc-up:focus-visible { filter: brightness(1.1); }

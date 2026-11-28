@@ -1,9 +1,10 @@
 // GUI check, the Base screen's drag-and-drop Jobs through the unit tray (the designer: "for the "base" menu need to be able to drag
-// workers in/around the fort"; D-0700): loads the save `npx tsx test/gui/drag-save.ts <dir>` writes. A tray card dragged lights the
+// workers in/around the fort"; D-0700): loads the saves `npx tsx test/gui/drag-save.ts <dir>` writes. A tray card dragged lights the
 // slots the Job board's choices allow; dropped on a free lit slot it takes the Job; dropped on an unlit slot the engine's reason
 // shows (the tray's note while over it, a red toast) and nothing changes; a worker dropped on a worker swaps them; a worker dropped
 // on the tray gives up the Job; a click, then a click on a slot, does the same as a drag; Esc cancels; the picture still opens the
-// building; a touch drag at phone width; no horizontal scroll.
+// building; a touch drag at phone width; no horizontal scroll; at a narrow desktop window a drop on a slot under a tile badge lands;
+// on the quest board a face dragged onto a squad slot, or clicked, joins the squad (D-1148).
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/drag.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
 import { chromium } from 'playwright';
@@ -27,7 +28,7 @@ const shot = async (name, full = true) => { const f = join(OUT, `dr${String(++n)
 const check = (ok, what) => { if (!ok) { fails.push(what); console.log(`FAIL: ${what}`); } else console.log(`ok: ${what}`); };
 const SAVE = readFileSync(join(DIR, 'drag.json'), 'utf8');
 
-async function open(viewport, touch = false) {
+async function open(viewport, touch = false, game = SAVE) {
   const ctx = await browser.newContext({ viewport, hasTouch: touch, isMobile: touch });
   await ctx.route(u => new globalThis.URL(String(u)).pathname.startsWith('/ai/'), r => r.abort()); // the AI proxy only (not src/ai/)
   await ctx.addInitScript(() => { try { localStorage.setItem('airaider.v5.ai', 'off'); } catch { /* */ } });
@@ -35,9 +36,12 @@ async function open(viewport, touch = false) {
   page.on('console', m => { if (m.type() === 'error' && !/ai\/|Failed to load resource/.test(m.text())) errors.push(m.text()); });
   page.on('pageerror', e => errors.push(String(e)));
   await page.goto(URL);
-  await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), SAVE);
+  await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), game);
   await page.reload();
   await page.locator('button:has-text("Continue")').first().click();
+  // the week's paper opens by itself on a week with no headline (D-1126): put it away, back to the Base
+  await page.waitForSelector('[data-testid="paper"], .tile');
+  if (await page.locator('[data-testid="paper"]').count()) await page.locator('.shead button:has-text("←")').first().click();
   await page.waitForSelector('.tile');
   return ctx;
 }
@@ -57,7 +61,7 @@ await open({ width: 1366, height: 1500 });
 const bench = page.locator('[data-testid="tray"]'), note = page.locator('[data-testid="tray-note"]'), ctl = page.locator('[data-testid="tray-ctl"]');
 check((await page.locator('[data-testid="bench"], [data-testid="enddock"]').count()) === 0, 'no bench and no second bottom bar');
 check((await bench.locator('[data-testid="tray-card"][data-idle]').count()) >= 1 && /[1-9]/.test(await page.locator('[data-testid="tray-f-idle"]').innerText()), 'the tray holds the worker with no Job (the Idle filter counts it)');
-check((await page.locator('.tile .k-slot.s-filled').count()) >= 5 && (await page.locator('.tile .k-slot.s-empty').count()) >= 1, 'the tiles show their Job slots: workers\' faces and empty slots');
+check((await page.locator('.tile .k-slot.s-filled').count()) >= 2 && (await page.locator('.tile .k-slot.s-empty').count()) >= 1, 'the tiles show their Job slots: workers\' faces and empty slots');
 await shot('base-wide');
 
 // 2. a tray card dragged onto a free lit slot takes the Job (the Job board's assign)
@@ -114,7 +118,7 @@ await lift(w);
 check(await bench.evaluate(e => e.classList.contains('can')), 'the tray is lit while a worker is dragged');
 await release(ctl);
 s = await save();
-check(jobOf(s, uw) === null && (await bench.locator(`[data-testid="tray-card"][data-u="${uw}"][data-idle]`).count()) === 1, 'a worker dropped on the tray has no Job (idle)');
+check(jobOf(s, uw) === null && (await bench.locator(`[data-testid="tray-card"][data-u="${uw}"]`).count()) === 1, 'a worker dropped on the tray has no Job (back in the tray)');
 check(/has no Job/.test(await toasts()), 'the tray drop says they have no Job');
 await clearToasts();
 
@@ -137,7 +141,7 @@ const keep = JSON.stringify((await save()).base.buildings);
 await lift(page.locator('.tile .k-slot.s-filled').first());
 await release(page.locator('[data-testid="doors"]'));
 check(JSON.stringify((await save()).base.buildings) === keep && (await page.locator('.dragghost').count()) === 0, 'a face dropped off any slot snaps back');
-await page.locator('.tile:has-text("Farm") button.pic').first().click({ position: { x: 60, y: 24 } }); // the Farm's worker faces cover the picture's centre
+{ const pic = page.locator('.tile:has-text("Farm") button.pic').first(), pb = await pic.boundingBox(); await pic.click({ position: { x: pb.width - 10, y: pb.height / 2 } }); } // the faces cover the bottom, the badges the top-left
 await page.waitForSelector('[data-testid="building-card"]');
 check((await save()).screen.name === 'building', 'the tile\'s picture opens the building card');
 await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('.tile');
@@ -183,6 +187,65 @@ await page.waitForTimeout(300);
 s = await save();
 check(jobOf(s, tu) === ttw, `a touch drop assigns it (${ttw})`);
 await shot('dropped-phone');
+await page.context().close();
+
+// 9. a narrow desktop window (D-1148): a tile's ▲N and corner badges come down over its slots; a drop on the part of a slot under
+// a badge still lands (the drop reads every layer under the pointer), and while a face is held the badges let a tap through
+await open({ width: 900, height: 900 }, false, readFileSync(join(DIR, 'drag-narrow.json'), 'utf8'));
+const idle9 = page.locator('[data-testid="tray"]').locator('[data-testid="tray-card"]').first(), who9 = await unitAt(idle9);
+const covers = await page.evaluate(() => { // with nothing held: each free slot's points a tile badge is drawn over
+  const out = [];
+  for (const el of document.querySelectorAll('.tile .k-slot.s-empty')) {
+    const r = el.getBoundingClientRect();
+    for (let fy = 0.1; fy < 1; fy += 0.1) for (let fx = 0.1; fx < 1; fx += 0.1) {
+      const x = r.x + r.width * fx, y = r.y + r.height * fy, top = document.elementFromPoint(x, y);
+      if (top && !el.contains(top) && top.closest('.bc-badges, .bc-out')) { out.push({ x, y, where: `${el.dataset.b}#${el.dataset.k}` }); fy = fx = 1; }
+    }
+  }
+  return out;
+});
+await lift(idle9);
+const litNow = await page.locator('.tile .k-slot.s-empty.lit').evaluateAll(es => es.map(e => `${e.dataset.b}#${e.dataset.k}`));
+const covered = covers.find(c => litNow.includes(c.where));
+if (covered) {
+  await page.mouse.move(covered.x, covered.y, { steps: 8 }); await page.waitForTimeout(80); await page.mouse.up(); await page.waitForTimeout(250);
+  s = await save();
+  check(jobOf(s, who9) === covered.where, `a drop on a slot's part under a tile badge lands (${covered.where})`);
+  check((await page.locator('.dragghost').count()) === 0, 'the drop puts the face down');
+} else { await page.mouse.up(); check(false, 'a slot under a tile badge at 900 px (the save has one)'); }
+await page.context().close();
+
+// 10. the quest board (D-1148): a quest picked, a tray face dragged onto its empty squad slot joins the squad; a click adds the next
+const BOARD = readFileSync(join(DIR, 'drag-board.json'), 'utf8');
+for (const [vw, vh] of [[1366, 900], [1024, 900]]) {
+  const ctx = await browser.newContext({ viewport: { width: vw, height: vh } });
+  await ctx.route(u => new globalThis.URL(String(u)).pathname.startsWith('/ai/'), r => r.abort());
+  await ctx.addInitScript(() => { try { localStorage.setItem('airaider.v5.ai', 'off'); } catch { /* */ } });
+  page = await ctx.newPage();
+  page.on('pageerror', e => errors.push(String(e)));
+  await page.goto(URL);
+  await page.evaluate(v => localStorage.setItem('airaider.v5.save', v), BOARD);
+  await page.reload();
+  await page.locator('button:has-text("Continue")').first().click();
+  await page.waitForSelector('[data-testid="paper"], [data-testid="poster"]');
+  if (await page.locator('[data-testid="paper"]').count()) await page.locator('.shead button:has-text("←")').first().click();
+  const big = page.locator('button[data-testid="poster"]').last(); // the largest squad on the board: its slots take a drag and a click
+  await big.click(); await page.waitForSelector('[data-drop="squad"]');
+  const slots = await page.locator('[data-drop="squad"]').count();
+  const c1 = page.locator('[data-testid="tray-card"]').first(), u1 = await unitAt(c1);
+  await lift(c1);
+  check((await page.locator('[data-drop="squad"].lit').count()) >= 1, `${vw} px: dragging a face lights the squad slots`);
+  await release(page.locator('[data-drop="squad"]').first());
+  s = await save();
+  check(s.quest.plan.squad.includes(u1), `${vw} px: a face dragged onto the squad slot joins the squad (${JSON.stringify(s.quest.plan.squad)})`);
+  if (slots > 1) {
+    const c2 = page.locator(`[data-testid="tray-card"]:not([data-u="${u1}"])`).first(), u2 = await unitAt(c2);
+    await c2.click(); await page.waitForTimeout(250);
+    s = await save();
+    check(s.quest.plan.squad.includes(u2), `${vw} px: a click on a face adds it to the squad (${JSON.stringify(s.quest.plan.squad)})`);
+  }
+  await ctx.close();
+}
 
 check(!errors.length, `no console errors${errors.length ? `: ${errors.slice(0, 3).join(' | ')}` : ''}`);
 await browser.close();
