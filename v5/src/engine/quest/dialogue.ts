@@ -245,6 +245,12 @@ export function rewardComment(s: GameState, run: Run, unit: string): string | nu
   return null;
 }
 
+/** D-1159: the face the AI gave a merc's Reward comment, while that line is the one shown (rewardComment); null: the screen's rule picks it. */
+export function rewardFace(s: GameState, run: Run, unit: string): string | null {
+  const c = run.comments?.[unit];
+  return c?.end && c.face && rewardComment(s, run, unit) === c.end ? c.face : null;
+}
+
 /**
  * D-0540, D-0600: the Base report's stock lines (the designer, 2026-11-10: "preferably the dialogue should comment on some of those";
  * 2026-11-14: "it should comment on more"), keyed by the note a speaker speaks of; flavor only (D-0467): the facts are on its face.

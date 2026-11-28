@@ -3,7 +3,7 @@ Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad
 
 intro: one bubble as the squad sets out, about the quest itself: the place, the foes or the job.
 
-speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. For a check, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot.
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it. For a check, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot.
 
 Examples from another quest:
 intro: Lior: Bandits again? Easy money.
@@ -42,7 +42,8 @@ n2: room "Inner sanctum": fight with Elite Insect Balanced Fighter.
       "additionalProperties": false,
       "required": [
        "speaker",
-       "text"
+       "text",
+       "face"
       ],
       "properties": {
        "speaker": {
@@ -54,6 +55,15 @@ n2: room "Inner sanctum": fight with Elite Insect Balanced Fighter.
        },
        "text": {
         "type": "string"
+       },
+       "face": {
+        "type": "string",
+        "enum": [
+         "neutral",
+         "happy",
+         "serious",
+         "shocked"
+        ]
        }
       }
      },
@@ -76,7 +86,8 @@ n2: room "Inner sanctum": fight with Elite Insect Balanced Fighter.
       "additionalProperties": false,
       "required": [
        "speaker",
-       "text"
+       "text",
+       "face"
       ],
       "properties": {
        "speaker": {
@@ -87,6 +98,15 @@ n2: room "Inner sanctum": fight with Elite Insect Balanced Fighter.
        },
        "text": {
         "type": "string"
+       },
+       "face": {
+        "type": "string",
+        "enum": [
+         "neutral",
+         "happy",
+         "serious",
+         "shocked"
+        ]
        }
       }
      },
@@ -102,7 +122,8 @@ n2: room "Inner sanctum": fight with Elite Insect Balanced Fighter.
     "additionalProperties": false,
     "required": [
      "speaker",
-     "text"
+     "text",
+     "face"
     ],
     "properties": {
      "speaker": {
@@ -113,6 +134,15 @@ n2: room "Inner sanctum": fight with Elite Insect Balanced Fighter.
      },
      "text": {
       "type": "string"
+     },
+     "face": {
+      "type": "string",
+      "enum": [
+       "neutral",
+       "happy",
+       "serious",
+       "shocked"
+      ]
      }
     }
    },

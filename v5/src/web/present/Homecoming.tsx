@@ -7,6 +7,7 @@ import { homecoming, type HomeCard } from '../../engine/index';
 import { StageView } from '../stage/StageView';
 import type { Stage } from '../stage/stage';
 import { Face } from '../ui';
+import type { Mood } from '../look';
 import { Panel, num, tip, useUnitCard } from '../kit';
 import { faceKey, useSpeakOnShow } from '../voice';
 import { HOME, mercSpec } from './scene';
@@ -20,7 +21,8 @@ const pctOf = (x: number, need: number | null): number => (need ? Math.max(0, Ma
 /** One merc's card: face, name, badges, part, the XP bar filling (a level-up fills it, flashes, then shows the new bar), its line. */
 function HomeCardView({ s, c, shown, win }: { s: GameState; c: HomeCard; shown: boolean; win: boolean }) {
   const m = s.roster.mercs.find(x => x.id === c.unit), card = useUnitCard(), hurt = c.badges.some(b => b.kind === 'hurt');
-  const mood = hurt ? 'shocked' : c.badges.some(b => b.kind === 'mvp') || c.leveled ? 'happy' : win ? 'neutral' : 'serious';
+  // D-1159: the AI's face for its line when it gave one, else the rule's
+  const mood: Mood = (c.face as Mood | null) ?? (hurt ? 'shocked' : c.badges.some(b => b.kind === 'mvp') || c.leveled ? 'happy' : win ? 'neutral' : 'serious');
   const [phase, setPhase] = useState(0); // 0 the bar before, 1 filled (to after, or full on a level-up), 2 the level-up's new bar
   useSpeakOnShow(m, shown && c.line ? faceKey(mood) : null, `${c.unit}:${shown}`);
   useEffect(() => {

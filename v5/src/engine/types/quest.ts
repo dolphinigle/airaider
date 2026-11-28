@@ -104,7 +104,7 @@ export interface QuestDeal {
 }
 
 /** D-0358: speaker IDs are mercs, or "actor" for the actual check performer (a `before` line only). */
-export interface SpeechLine { speaker: string; text: string }
+export interface SpeechLine { speaker: string; text: string; face?: string } // face: D-1159, the AI's pick of the speaker's expression (stored; the stage shows sprites)
 /** D-0358, D-0599: a node's bubbles: `before` from the plan-time call (it knows nothing of the outcome), `after` from the departure
  *  call written from the foreseen facts (absent: the stock lines for the facts as they played, quest/dialogue.ts stockAfter). */
 export interface EncounterDialogue {
@@ -197,7 +197,7 @@ export interface Run {
 export interface MercTally { dealt: number; taken: number; healed: number; kills: number }
 
 /** D-0599: a merc's Reward-screen comment (flavor only, D-0467): `end` for the ending foreseen. */
-export interface RewardComment { end?: string }
+export interface RewardComment { end?: string; face?: string } // face: D-1159, the AI's pick with its end line (the homecoming card's face)
 
 /** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. D-0426 item 4: never a Material (a rare find).
  *  D-1099 point 6: a ticked kind is a lean: it multiplies its loot row's weight by P.loot.leanMult (D-1099 point 17; the Super lean P.loot.superLeanMult) (the wanted good is gone). */
