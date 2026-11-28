@@ -5,7 +5,7 @@
 
 import { Fragment, useEffect, useRef, useState, type Dispatch, type ReactNode, type SetStateAction } from 'react';
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_GLYPH, choices, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
+import { NEED_GLYPH, P, choices, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { SoundControl } from './sound';
@@ -115,7 +115,10 @@ function PrestigeBlock({ pb, live, onPrestige }: { pb: PrestigeBar; live: boolea
     ...(live ? pb.dims : []).map(x => `${x.label} at ${Math.round(x.eff * 100)}%`),
     `At ◆${g.at}: ${g.reward}${g.prize ? ' 🎁' : ''}, ${manpowerWords(g.manpower)} (to ${mpText(g.limit)})`,
     g.next && `🎁 prize ◆${g.next.at}: ${g.next.reward}`,
+    `Grace ${pb.grace.left} of ${pb.grace.weeks} weeks: a Prestige-short week spends one, and nothing dims and no manpower falls that week; one week back every ${P.prestige.grace.refillWeeks} weeks`,
+    live && pb.grace.coming,
   ];
+  const coming = live ? pb.grace.coming : null; // D-1103 point 612: this week as planned is Prestige-short
   const body = <>
     <span className="tb-pnum">
       <span className="tb-ic" aria-hidden="true">◆</span>
@@ -123,6 +126,7 @@ function PrestigeBlock({ pb, live, onPrestige }: { pb: PrestigeBar; live: boolea
         ? <><b className={`tb-big${short ? ' neg' : ''}`}><CountUp n={pb.free} /></b><span className="tb-word">{short ? 'short' : 'free'}</span></>
         : <span className="tb-first">🎁 {g.reward}</span>}
       {Math.abs(d) >= 0.05 && <span className={`k-d ${d > 0 ? 'up' : 'down'}`}>{signed(d)}</span>}
+      <span className={`tb-word${coming ? ' neg' : ''}`} data-testid="grace">{pb.grace.text}{coming ? (pb.grace.coming!.includes('no grace') ? ': none left, short this week' : ': short this week, spends 1') : ''}</span>
     </span>
     <Gauge size="sm" tone="prestige" onDark value={pb.held} max={max} ghost={live ? projected : undefined} target={{ at: g.at, icon: '🎁' }}
       segments={pb.open ? [{ n: Math.min(pb.inUse, pb.held), hatch: true }, { n: Math.max(0, pb.free) }, { n: Math.max(0, -pb.free), hatch: true, tone: 'bad' }] : undefined} />

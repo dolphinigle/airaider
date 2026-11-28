@@ -48,7 +48,7 @@ button.tb-block:hover { background: var(--dark-2); }
 .tb-pnum { display: flex; align-items: baseline; gap: var(--s1); white-space: nowrap; line-height: 1.1; }
 .tb-pres .tb-ic { color: var(--prestige-l); font-family: var(--mono); }
 .tb-big { font: 700 var(--t-xl) var(--mono); font-variant-numeric: tabular-nums; color: var(--dark-ink); }
-.tb-big.neg { color: var(--hp-foe-l); }
+.tb-big.neg, .tb-word.neg { color: var(--hp-foe-l); } /* .tb-word.neg: D-1103 point 612, a short week's grace chip */
 .tb-mid { font: 700 var(--t-lg) var(--mono); font-variant-numeric: tabular-nums; color: var(--dark-ink); }
 .tb-first { font: 600 var(--t-sm) var(--body); color: var(--gold-l); }
 .tb-pnum .k-d { font: 700 var(--t-sm) var(--mono); }

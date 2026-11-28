@@ -81,6 +81,14 @@ export interface PrestigeState {
   rungs?: number;          // D-0367: ladder rungs paid so far (engine/base/ladder.ts); absent on an older save, counted from held then
   boxes?: number;          // D-1099 point 4: the ladder's box rungs paid so far (P.prestige.ladder.boxes, in order); absent: none
   paidLog?: { week: number; reward: string }[]; // each rung paid, by its place on the ladder: the week it paid and what (the Ladder view); absent on an older save
+  grace?: PrestigeGrace;   // D-1103 point 612: the Prestige grace pool (base/week.ts graceWeek); absent: full, nothing read yet
+}
+
+/** D-1103 point 612: the Prestige grace pool. Read once a week, at the week's recount (base/week.ts graceWeek). */
+export interface PrestigeGrace {
+  left: number;            // grace weeks left (0..P.prestige.grace.weeks)
+  week: number;            // the last week read (the pool is spent or refilled at most once a week)
+  on: boolean;             // that week was short and spent a grace week: nothing dims, no manpower falls, until the next week's recount
 }
 
 /**
@@ -204,5 +212,5 @@ export type BaseEvent =
   | { t: 'produced'; building: string; good: string; amount: number; text: string }
   | { t: 'consumed'; good: string; amount: number; text: string }
   | { t: 'shortage'; good: string; text: string }
-  | { t: 'prestige'; held: number; inUse: number; text: string; milestone?: true; rung?: RungPaid } // milestone: a ladder rung was paid (D-0367); rung: what it paid, for display (D-0593)
+  | { t: 'prestige'; held: number; inUse: number; text: string; milestone?: true; rung?: RungPaid; grace?: number } // milestone: a ladder rung was paid (D-0367); rung: what it paid, for display (D-0593); grace: D-1103 point 612, a short week's grace line, the weeks left
   | { t: 'morale'; unit: string; morale: number; level: number; text: string };

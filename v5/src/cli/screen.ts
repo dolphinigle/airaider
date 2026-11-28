@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelNote, levelSummary, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
+import { NEED_OF, P, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelNote, levelSummary, graceView, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
 import { BATTLE_ITEMS, BUILDINGS, JOBS } from '../engine/data';
 import { calendarLines, conditionLines, factionLines, mapLines, nextThreat, paperLines } from '../engine/index';
 import { r1, skillXpLines, unitName, type Render } from './screens/common';
@@ -25,10 +25,11 @@ export { mercLine } from './screens/common';
 export function header(s: GameState): string {
   const b = topBar(s), p = b.prestige, plan = s.phase === 'plan';
   const pres = p ? `Prestige ${p.held} (${p.inUse} in use, ${p.held - p.inUse} free)${plan ? ` → ${prestigeBar(s).projected}` : ''}` : 'Prestige closed (build the Library)';
+  const grace = graceView(s); // D-1103 point 612: the Prestige grace pool, beside the Prestige held
   const goal = `next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward}${b.goal.prize ? ' (a prize!)' : ''}, ${manpowerWords(b.goal.manpower)} (to ${mpText(b.goal.limit)})${b.goal.next ? ` · prize at ◆${b.goal.next.at}: ${b.goal.next.reward}` : ''}`;
   const lv = levelSummary(s).ready.length, mp = manpowerView(s); // D-0813, D-0815: manpower used against the limit
   const threat = nextThreat(s); // D-1126 (point 469): the date and the next threat on the top bar
-  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres}; ${goal} · ${mp.cost ? `👥 ${mpText(mp.used)} / ${mpText(mp.limit)} manpower: ${mp.cost} (OVER the limit; ${mp.breakdown})` : `${mp.text} (${mp.breakdown})${mp.full ? ' at the limit' : ''}`}${mp.next ? `, ${nextManpowerText(mp.next)}` : ''} · Morale ${r1(b.morale)} · ${lv} can level${b.terror == null ? '' : ` · Terror ${r1(b.terror)}`} · Level cap Lv ${b.levelCap} ${b.levelCapOf.length ? `for ${b.levelCapOf.join(', ')} (the lowest, by Morale)` : '(every merc)'}\n${b.calendar.short} (${b.calendar.label})${threat ? ` · next threat: ${threat}` : ''}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${rationLine(s)}\n${goodsLine(s)}`;
+  return `Week ${b.week} · ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''} · Gold ${b.gold} · ${pres} · ${grace.text}${grace.on ? ' (on grace this week)' : ''}; ${goal} · ${mp.cost ? `👥 ${mpText(mp.used)} / ${mpText(mp.limit)} manpower: ${mp.cost} (OVER the limit; ${mp.breakdown})` : `${mp.text} (${mp.breakdown})${mp.full ? ' at the limit' : ''}`}${mp.next ? `, ${nextManpowerText(mp.next)}` : ''} · Morale ${r1(b.morale)} · ${lv} can level${b.terror == null ? '' : ` · Terror ${r1(b.terror)}`} · Level cap Lv ${b.levelCap} ${b.levelCapOf.length ? `for ${b.levelCapOf.join(', ')} (the lowest, by Morale)` : '(every merc)'}\n${b.calendar.short} (${b.calendar.label})${threat ? ` · next threat: ${threat}` : ''}${b.calendar.forecast ? ` · ${b.calendar.halt ? 'NOW' : 'FORECAST'}: ${b.calendar.forecast}` : ''}\n${rationLine(s)}\n${goodsLine(s)}`;
 }
 
 /**

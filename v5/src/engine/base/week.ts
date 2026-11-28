@@ -19,8 +19,8 @@ import { TRAINING, lessonLines } from './training';
 import { PIT } from '../roster';
 import { buildingWp, outputToggles, servicePoints, staffOf, staffTerror, toggleLevel, toggleShown, toggleUnits, toggleWork, wpCtx } from './wp';
 import { unlockedGoods } from './tiles';
-import { claimRungs } from './ladder';
-import { TORTURE, syncOver, weekControlShare } from './manpower';
+import { claimRungs, manpowerAt, rungsPaid, rungsReached } from './ladder';
+import { TORTURE, mpText, syncOver, weekControlShare } from './manpower';
 import { moodletMorale } from '../relations/moodlets';
 import { FORGE, LIFT_NODE, NEED_OF, PRISON, WORK_ORDER, goodValue, inputUnits, isDread, itemDrawShare, itemPoints, rationDraw, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
@@ -272,7 +272,7 @@ export function prestigeSources(s: GameState, wps: Record<string, Wp> = s.base.w
  * Step 3b (prestige.md Open details "When Prestige is counted"): held is recomputed from what ran this week, never accumulated
  * (D-0292); then each entry's efficiency from the shortfall, newest first, and each building's.
  */
-export function recountPrestige(s: GameState, ev: GameEvent[]): void {
+export function recountPrestige(s: GameState, ev: GameEvent[], week = false): void {
   const { sources: src, details } = prestigeContributions(s);
   s.base.prestige.sourceDetails = details;
   s.base.prestige.sources = Object.fromEntries(Object.entries(src).map(([k, v]) => [k, round1(v)]));
@@ -281,11 +281,56 @@ export function recountPrestige(s: GameState, ev: GameEvent[]): void {
   // D-1076, D-1103 point 609: the capacity with everyone home, which the manpower limit follows (a quest week does not cut it)
   s.base.prestige.homeHeld = Math.max(s.base.prestige.held, Math.floor(Object.values(prestigeSources(s, projectedPrestigeWp(s, []))).reduce((a, b) => a + b, 0) + EPS));
   claimRungs(s, ev); // D-0367: the Prestige ladder pays every rung held now reaches
+  if (week) graceWeek(s); // D-1103 point 612: the week's one read of the grace pool, before the dims
   applyEff(s);
-  const inUse = prestigeInUse(s);
+  const inUse = prestigeInUse(s), on = !!s.base.prestige.grace?.on;
   // name what dims, so a Morale or output drop has its cause on the report (E-0039 playtest r4)
   const dim = s.base.prestige.entries.filter(e => e.eff < 1 - EPS).map(e => `${e.label} ${Math.round(e.eff * 100)}%`).join(', ');
-  if (ev.length || before !== s.base.prestige.held) ev.push({ t: 'prestige', held: s.base.prestige.held, inUse, text: `Prestige held ${s.base.prestige.held} (in use ${inUse}${inUse > s.base.prestige.held ? `, ${inUse - s.base.prestige.held} short: dims ${dim}` : ''}).` });
+  if (ev.length || before !== s.base.prestige.held) ev.push({ t: 'prestige', held: s.base.prestige.held, inUse, text: `Prestige held ${s.base.prestige.held} (in use ${inUse}${inUse > s.base.prestige.held ? `, ${inUse - s.base.prestige.held} short: ${on ? 'on grace, nothing dims' : `dims ${dim}`}` : ''}).` });
+  const g = week ? graceLine(s) : null;
+  if (g) ev.push({ t: 'prestige', held: s.base.prestige.held, inUse, grace: s.base.prestige.grace?.left ?? 0, text: `${g}.` });
+}
+
+// ------------------------------------------------------------ D-1103 point 612: the Prestige grace pool
+
+/** Is the company Prestige-short now (D-1103 point 612)? `dims`: Prestige in use over held (the newest entries would dim); `falls`:
+ *  the manpower limit the held would leave (held under a paid manpower rung, D-1076), null when it holds. Grace aside. */
+export function graceShort(s: GameState): { dims: boolean; falls: number | null } {
+  const p = s.base.prestige, reach = manpowerAt(rungsReached(s));
+  return { dims: prestigeInUse(s) > p.held + EPS, falls: reach < manpowerAt(rungsPaid(s)) - EPS ? reach : null };
+}
+
+/**
+ * D-1103 point 612 (the designer's rule): the week's one read of the grace pool, called by the week's recount only (resolveWeek, and
+ * projectHome on its copy, so a preview shows the spend and the real pool never moves). Once a week (`grace.week`): on a week number
+ * that is a multiple of P.prestige.grace.refillWeeks the pool gets a week back (capped); then a short week (graceShort) spends one,
+ * and until the next week's recount nothing dims (applyEff) and no manpower falls (rungsHeld). An empty pool: the week works as before.
+ */
+function graceWeek(s: GameState): void {
+  const G = P.prestige.grace, g = (s.base.prestige.grace ??= { left: G.weeks, week: 0, on: false });
+  if (g.week === s.week) return;
+  g.week = s.week;
+  if (s.week % G.refillWeeks === 0) g.left = Math.min(G.weeks, g.left + 1);
+  const sh = graceShort(s);
+  g.on = (sh.dims || sh.falls != null) && g.left > 0;
+  if (g.on) g.left--;
+}
+
+/** The pool for both UIs' Prestige readouts: "grace 3/3". */
+export function graceView(s: GameState): { left: number; weeks: number; on: boolean; text: string } {
+  const G = P.prestige.grace, g = s.base.prestige.grace, left = g?.left ?? G.weeks;
+  return { left, weeks: G.weeks, on: !!g?.on, text: `grace ${left}/${G.weeks}` };
+}
+
+/** A week's grace line once its recount read the pool (the report; the End week preview on projectHome's copy); null when not short.
+ *  "Prestige short: grace 2 of 3 weeks left (nothing dims, the manpower limit holds this week)". */
+export function graceLine(s: GameState): string | null {
+  const G = P.prestige.grace, v = graceView(s);
+  if (v.on) return `Prestige short: grace ${v.left} of ${G.weeks} weeks left (nothing dims, the manpower limit holds this week)`;
+  const sh = graceShort(s);
+  if (!sh.dims && sh.falls == null) return null;
+  const what = [sh.dims ? 'the newest Prestige entries dim' : '', sh.falls != null ? `the manpower limit falls to ${mpText(sh.falls)}` : ''].filter(Boolean).join(' and ');
+  return `Prestige short: no grace left (0 of ${G.weeks}; one week back every ${G.refillWeeks} weeks): ${what}`;
 }
 
 /**
