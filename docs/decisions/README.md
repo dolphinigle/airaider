@@ -1007,4 +1007,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1149](D-1149-an-ability-shows-its-hit-its-single-target-damage-a-second-i.md) | An ability shows its hit, its single-target damage a second, its damage type; its mods explain themselves | accepted | claude | 2026-11-28 |
 | [D-1150](D-1150-the-quest-board-fits-one-screen-quests-first-the-map-behind-the-walk-as-sprites-the-event-banner-goes.md) | "The quest board fits one screen: the quests first, the map behind the whole board with the places in the window the cards leave open; the walk plays as the units' sprites; the event banner goes, the Paper carries the events" | accepted | claude | 2026-11-28 |
 | [D-1152](D-1152-a-melee-lunge-only-closes-distance-a-unit-never-slides-back-before-it-attacks.md) | A melee lunge only closes distance; a unit never slides back before it attacks | accepted | claude | 2026-11-28 |
+| [D-1156](D-1156-a-merc-s-check-comment-follows-its-odds.md) | A merc's check comment follows its odds | accepted | claude | 2026-11-28 |
 <!-- index:end -->

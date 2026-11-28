@@ -14,7 +14,7 @@
 // is gone (pruneAi).
 
 import { P } from '../params';
-import { endTalk, ensureDialogue, greetingOf, greetingUtterance, shortUtterance, speaksAfter } from '../quest/dialogue';
+import { checkOdds, endTalk, ensureDialogue, greetingOf, greetingUtterance, shortUtterance, speaksAfter } from '../quest/dialogue';
 import { endWords, factWords } from '../quest/foresee';
 import { makeFoes } from '../fight';
 import { hazardOf, questDrops, roomName, weatherWord } from '../quest/board';
@@ -140,7 +140,7 @@ export function runAfterRequest(s: GameState, run: Run): void {
 export function planRunRequest(s: GameState): RunReq | null {
   const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
   if (s.phase !== 'plan' || !q || plan.squad.length !== q.size) return null;
-  const run = { quest: q, squad: plan.squad.filter(id => findMerc(s, id)) } as Run; // a throwaway: ensureDialogue writes its dialogue only
+  const run = { quest: q, squad: plan.squad.filter(id => findMerc(s, id)), ...(plan.items ? { items: plan.items } : {}) } as Run; // a throwaway: ensureDialogue writes its dialogue only; the pack as planned (a Map moves its carrier's odds)
   ensureDialogue(s, run);
   return runReq(s, run);
 }
@@ -160,11 +160,11 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
     title: q.title, hook: q.hook, foeType: q.foeType, place: d?.place ?? '', foes: q.foeNames, boss: q.bossName,
     ...(q.place && q.place.weather !== 'clear' ? { weather: weatherWord(q.place.weather) } : {}), // D-1114: the one weather, named when not clear
     // the line before its treasure node (D-1103 point 153: the treasure never speaks), so the indices stay the nodes'; D-1114: each node's
-    // room and a hazard's kind, so the lines narrate the room, the curio and what rides on it (D-1103 point 221)
+    // room and a hazard's kind, so the lines narrate the room, the curio and what rides on it (D-1103 point 221); D-1156: a check's odds for its goer
     nodes: q.nodes.flatMap((n, i): RunReq['nodes'] => {
       const room = roomName(q, n.room), at = room ? { room } : {};
       return n.kind === 'fight' ? [{ kind: 'fight' as const, boss: n.boss, foes: fightFoes(q, i), ...at }]
-        : n.kind === 'check' ? [{ kind: 'check' as const, skill: n.skill, place: n.place, prize: !!n.prize, endsQuest: n.ends, ...(n.prize ? {} : { hazard: hazardOf(n).kind }), ...at }] : [];
+        : n.kind === 'check' ? [{ kind: 'check' as const, skill: n.skill, place: n.place, prize: !!n.prize, endsQuest: n.ends, ...(n.prize ? {} : { hazard: hazardOf(n).kind }), ...at, odds: checkOdds(s, run, n.skill) }] : [];
     }),
     party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => {
       const speech = quirkSpeech(m.speech ?? '', `${s.seed}:${q.id}:${m.id}:quirk`);

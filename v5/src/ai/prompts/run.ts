@@ -6,6 +6,7 @@
 import type { RunReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
 import { BUBBLE, an, arr, foeWords, obj, str, strEnum, type Schema } from './common';
+import { ODDS_WORDS } from '../../engine/quest/dialogue';
 
 // E-0218, D-0624 (the designer: "cheap ai models need clear concise instruction"): one plain line a merc, the shared bubble length
 const VOICE = 'speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.';
@@ -17,6 +18,9 @@ const STAKE: Record<string, string> = {
   weaken: 'to get past it; a fail weakens the squad for the next fight',
   healing: 'to rest and heal there; a fail means no rest', strengthen: 'to make use of it; a pass makes the squad stronger for the next fight',
 };
+
+/** D-1156 (D-1103 point 640): the check's odds band sets how sure its goer sounds; the bands named once */
+const ODDS_LINE = `They sound as sure as their odds: ${ODDS_WORDS.slice(0, -1).join(', ')} or ${ODDS_WORDS.at(-1)}.`;
 
 export function runPrompt(r: RunReq): AiPrompt {
   return r.after ? afterPrompt(r) : beforePrompt(r);
@@ -42,16 +46,17 @@ function beforePrompt(r: RunReq): AiPrompt {
   const situations = r.speaking.map(i => {
     const node = r.nodes[i]!, key = `n${i + 1}`;
     props[key] = obj({ before: arr(obj({ speaker: strEnum([...(node.kind === 'check' ? ['actor'] : []), ...ids]), text: str }), 1, 1) });
-    // D-1114 (D-1103 point 221): the room first, then the fight or the curio and what rides on its check
-    return `${key}: ${node.room ? `room "${node.room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}` : `fight with ${(node.foes ?? r.foes).join(', ')}` : `${node.place ? `${node.place}, ${an(node.skill)}` : node.skill} check ${STAKE[node.prize ? 'prize' : node.hazard ?? (node.endsQuest ? 'gate' : 'injure')] ?? STAKE.injure}`}.`;
+    // D-1114 (D-1103 point 221): the room first, then the fight or the curio and what rides on its check; D-1156 (point 640): its odds for whoever tries it
+    return `${key}: ${node.room ? `room "${node.room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}` : `fight with ${(node.foes ?? r.foes).join(', ')}` : `${node.place ? `${node.place}, ${an(node.skill)}` : node.skill} check ${STAKE[node.prize ? 'prize' : node.hazard ?? (node.endsQuest ? 'gate' : 'injure')] ?? STAKE.injure}${node.odds ? `. Odds: ${node.odds}` : ''}`}.`;
   });
   const check = r.speaking.some(i => r.nodes[i]?.kind === 'check'), solo = ids.length === 1;
   props.intro = arr(obj({ speaker: strEnum(ids), text: str }), solo ? 1 : 2, 1); // D-1075
   return { name: 'quest_run', system: [
     `Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. ${BUBBLE}`,
     `intro: ${solo ? 'one bubble' : 'one or two bubbles from different mercs'} as the squad sets out, about the quest itself: the place, the foes or the job.`,
-    `${VOICE}${check ? ' For a check, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story.' : ''}`,
-    [check ? 'Examples from another quest:' : 'An example from another quest:', 'intro: Lior: Bandits again? Easy money.', 'n1 (room "Forest track": fight with a bandit captain): Lior: Stay close, Isolde.', ...(check ? ['n2 (room "Old mill": Jammed winch, a Crafting check to get past it): actor: Rusted solid. I can free it.'] : [])].join('\n'),
+    `${VOICE}${check ? ` For a check, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. ${ODDS_LINE}` : ''}`,
+    [check ? 'Examples from another quest:' : 'An example from another quest:', 'intro: Lior: Bandits again? Easy money.', 'n1 (room "Forest track": fight with a bandit captain): Lior: Stay close, Isolde.', ...(check ? ['n2 (room "Old mill": Jammed winch, a Crafting check to get past it. Odds: likely): actor: Rusted solid. I can free it.',
+      'n3 (room "Cellar": Rotten stair, an Athletics check to get past it. Odds: a long shot): actor: That stair won\'t hold me. Here goes.'] : [])].join('\n'),
   ].join('\n\n'), user: [...header(r), ...situations].join('\n'), schema: obj(props) };
 }
 

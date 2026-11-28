@@ -1465,3 +1465,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 633. **Units hold their place before an attack.** The designer, verbatim: "why do most units slide back before attacking? it looks kinda weird." / "fix it". So a unit's figure stays put from idle to its wind-up and then lunges forward (D-1152).
 
 634. **The event banner goes; the Paper carries the week's events.** The designer, verbatim: "remove the notificaiton with the "got it" at top, now that we have the newsboard?" So the event cards at the top of the board and the base are removed; the week's Paper is where events are read, with their Go ▸ (D-1150).
+
+640. **A merc's check comment follows its odds.** The designer, verbatim: "for quest dialogue on merc commenting on skil check, the comment should take into account how likely they are to pass." So the quest's dialogue call gets each check's pass odds as a plain band for the merc facing it, and its comment (AI or template) sounds as sure or as worried as the odds (D-1156).
