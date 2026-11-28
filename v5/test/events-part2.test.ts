@@ -61,7 +61,7 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     expect(t.quest.board.some(x => x.id === r.id)).toBe(false);
   });
 
-  it('left by its deadline: Raided takes 2x the pay in gold (D-1153, point 638; was 2-3x) (into debt if short, point 515) and gives every merc "Raided" (−10, fading over 8 weeks)', () => {
+  it('left by its deadline: Raided takes 2x the pay in gold (D-1153, point 638; was 2-3x) (D-1166: never into debt; short, Raided −20) and gives every merc "Raided" (−10, fading over 8 weeks)', () => {
     const s = raidReady(3, 12); threatStart(s, []);
     const q = s.quest.board.find(x => x.threat)!;
     expect(raidTake(q)).toBe(RAIDED_TAKE);
@@ -77,10 +77,11 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     // fading evenly: none the week it lands, −10 the next (the paper's), −5 four weeks on, gone after eight
     const m = s.roster.mercs[0]!;
     expect([15, 16, 20, 23, 24].map(w => moodletRows(m, w).find(r => r.kind === 'raided')?.points ?? 0)).toEqual([0, -10, -5, -1.25, 0]);
-    // point 515: a poor company pays it all, into debt
+    // D-1166: a poor company loses what it holds, never into debt, and is Raided at −20
     const p = raidReady(3, 12); threatStart(p, []); p.gold = 20; p.week = 15; eventsWeek(p, [], []); // D-1153: 20 held, under the 2x take (34)
-    expect(p.gold).toBe(20 - RAIDED_TAKE);
-    expect(posts(p, /^threat\.raided$/)[0]!.line).toBe(`The raiders came unopposed and took ${RAIDED_TAKE} gold (the company held 20: it is ${RAIDED_TAKE - 20} gold in debt). Everyone is Raided (−10 Morale points, fading over 8 weeks).`);
+    expect(p.gold).toBe(0);
+    expect(posts(p, /^threat\.raided$/)[0]!.line).toBe(`The raiders came unopposed and took all the company held, 20 gold of the ${RAIDED_TAKE} they came for. Everyone is Raided (−20 Morale points, the company was left bare, fading over 8 weeks).`);
+    for (const m of p.roster.mercs) expect(m.moodlets?.find(x => x.kind === 'raided')?.points).toBe(-20);
   });
   it('sent on: lost, it lands at once; won, it pays as usual and nothing lands', () => {
     const lost = raidReady(3, 12); threatStart(lost, []);
@@ -340,7 +341,7 @@ describe('D-1127 text-playable: the threat card on the board and the paper', () 
 
 // ------------------------------------------------------------ the golden values (fixed seeds)
 const RAID_NEXT = 23; // week 12 + int(10, 14) on the threats' stream (point 515)
-const RAID_LINE = 'THREAT RAID: due in 3 weeks, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 34 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)';
+const RAID_LINE = 'THREAT RAID: due in 3 weeks, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 34 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that)';
 // D-1153 (D-1103 point 638): 2x the card's pay, 17 (its budget 18 x the quest's own roll 0.958, D-1103 point 628); was 40, 17 x 2.33 rolled in 2-3x
 const RAIDED_TAKE = 34;
 const RAIDED_LINE = 'The raiders came unopposed and took 34 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';
@@ -352,8 +353,8 @@ const MOMENT_PAPER: string[] = ['MOMENT OF THE WEEK (Hugh Blackwell and Ines Ash
 const MOOD_COUNTS = [596, 51, 50]; // 101 in the 564 weeks from week 10: 0.18 a week, the one roll's mood side (D-1153, D-1103 point 635: one random roll a week from week 10; was 64 / 50 on D-1127's own mood roll from week 6)
 const STANDING_LINE = 'Elven Woods favour reached 20: their quests and requests open; their free lane: a 2½★ unit of their people every 10.5 weeks, or a blueprint.';
 const RAID_PAPER: string[] = [
-  `  [BAD] Raiders Sighted ★★★: Bandits are gathering to raid the fort. Their camp is on the board ("Raiders' camp at the robbers' woods"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 34 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks).`,
-  `  Y2 Summer 1 (in 3 weeks): Deadline: Raiders' camp at the robbers' woods: if left or lost: the raiders take 34 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)`,
+  `  [BAD] Raiders Sighted ★★★: Bandits are gathering to raid the fort. Their camp is on the board ("Raiders' camp at the robbers' woods"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 34 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that).`,
+  `  Y2 Summer 1 (in 3 weeks): Deadline: Raiders' camp at the robbers' woods: if left or lost: the raiders take 34 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that)`,
 ];
 const COMPANY_NOTICES: string[] = [
   "co.skill_star notice 2 p2: Ines Ashford's Nature reached 2★.",

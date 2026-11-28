@@ -931,7 +931,7 @@ export function chooseQuest(s: GameState): Chosen | null {
 
 /**
  * D-1127: a simple habit, not tuned: a threat card counts what a win saves (sent at the usual odds, so a raid it can win goes and one it
- * would likely lose is left): a raid the gold the raiders would take (2x its pay, D-1153, into debt if short: point 515), an escape the unit's
+ * would likely lose is left): a raid the gold the raiders would take (2x its pay, D-1153; what the company holds if short, D-1166), an escape the unit's
  * sale price.
  */
 function threatStake(s: GameState, q: GameState['quest']['board'][number]): number {

@@ -210,8 +210,11 @@ export const P = {
     // point 501 (D-1131): a raid (and a debtor's) sits at the world level, at the board's top open difficulty (the nightmare aside); point
     // 486's level above the world is dropped
     // left or lost, the raiders take this many times the raid's pay in gold, never units or buildings (was point 486's 2-3x, rolled); point
-    // 515: all of it, into debt when the gold held is short (D-1127's "never into debt" dropped)
+    // 515: all of it, into debt when the gold held is short (D-1127's "never into debt" dropped); D-1166 reverses it: never into debt, Raided at raidedShort instead
     raidTake: 2, // the designer's target (D-1103 point 638, D-1153): "losing a raid should be 2x its pay"
+    // D-1166 (the designer: "failed raid should NOT put the company at debt -- if company has less gold that it would have taken, it just
+    // increase the raided debuff from -10 morale to -20"): a company short of the take loses what it holds and is Raided at these points
+    raidedShort: -20,
     // point 487 ("on average maybe one raid every 18 weeks"): a faction at or below -10 rolls this chance a week, none while its own card
     // stands; left to its deadline the card blocks raidWeeks - 1 weeks, so the mean gap is 1 / p + 3 = 18 at p = 1 / 15 (D-1129, balance.md
     // R113; was 1 / 18, a debtor every 21 weeks)

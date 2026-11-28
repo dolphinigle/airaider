@@ -41,7 +41,7 @@ export const raidTake = (q: Quest): number => Math.round(P.threats.raidTake * qu
 export function threatStakes(s: GameState, q: Quest): string {
   const t = q.threat!, by = `${dateShort(s, t.due)} (week ${t.due})`, k = P.moodlets.kinds.raided!;
   if (t.kind === 'escape') return `if left by ${by} or lost: ${t.name ?? t.unit} is gone for good`;
-  return `if left by ${by} or lost: the ${t.kind === 'debt' ? 'debt collectors' : 'raiders'} take ${raidTake(q)} gold (${P.threats.raidTake}x its pay) and everyone is "${k.label}" (−${Math.abs(k.points)} Morale points, fading over ${k.weeks} weeks)${t.kind === 'debt' ? '; the debt stays either way' : ''}`;
+  return `if left by ${by} or lost: the ${t.kind === 'debt' ? 'debt collectors' : 'raiders'} take ${raidTake(q)} gold (${P.threats.raidTake}x its pay) and everyone is "${k.label}" (−${Math.abs(k.points)} Morale points, fading over ${k.weeks} weeks; −${Math.abs(P.threats.raidedShort)} if the company holds less than that)${t.kind === 'debt' ? '; the debt stays either way' : ''}`;
 }
 /** D-1143: a threat card's deadline counted as the paper's COMING UP counts it (its due week from now), so the board and the paper
  *  read one number: "due this week", "due next week", "due in 3 weeks". */
@@ -136,15 +136,17 @@ function threatEnd(s: GameState, away: string[], ev: GameEvent[]): string[] {
   return out;
 }
 
-/** The consequence (point 486): a raid takes 2x its pay in gold (D-1153, point 638) (all of it, into debt when the gold held is short: point 515) and everyone gets Raided; an escape's unit is gone. */
+/** The consequence (point 486): a raid takes 2x its pay in gold (D-1153, point 638) and everyone gets Raided; a company holding less loses what it holds,
+ *  never going into debt, and is Raided at P.threats.raidedShort instead (D-1166, replacing point 515's debt); an escape's unit is gone. */
 function land(s: GameState, q: Quest, lost: boolean, ev: GameEvent[]): string {
   const t = q.threat!;
   if (t.kind === 'escape') return escapeUnit(s, t.unit ?? '', ev) ? `${t.name} got away: the escape was ${lost ? 'not stopped (the quest was lost)' : 'never answered'}. They are gone for good.` : '';
-  const taken = raidTake(q), had = s.gold, k = P.moodlets.kinds.raided!;
+  const want = raidTake(q), had = Math.max(0, s.gold), taken = Math.min(want, had), short = taken < want, k = P.moodlets.kinds.raided!;
+  const points = short ? P.threats.raidedShort : k.points;
   s.gold -= taken;
-  for (const m of s.roster.mercs) giveMoodlet(m, 'raided', s.week + 1); // felt from next week, when its headline is read (in full once, as D-1123's leaving moodlets)
+  for (const m of s.roster.mercs) giveMoodlet(m, 'raided', s.week + 1, points); // felt from next week, when its headline is read (in full once, as D-1123's leaving moodlets)
   const who = t.kind === 'debt' ? `The debt collectors of ${FACTION[t.faction!]?.name ?? t.faction}` : 'The raiders';
-  const line = `${who} ${lost ? 'beat the squad sent against them' : 'came unopposed'} and took ${taken} gold${s.gold < 0 ? ` (the company held ${Math.max(0, Math.round(had))}: it is ${Math.round(-s.gold)} gold in debt)` : ''}. Everyone is ${k.label} (−${Math.abs(k.points)} Morale points, fading over ${k.weeks} weeks).${t.kind === 'debt' ? ' The debt stays.' : ''}`;
+  const line = `${who} ${lost ? 'beat the squad sent against them' : 'came unopposed'} and took ${short ? `all the company held, ${Math.round(taken)} gold of the ${want} they came for` : `${taken} gold`}. Everyone is ${k.label} (−${Math.abs(points)} Morale points${short ? ', the company was left bare' : ''}, fading over ${k.weeks} weeks).${t.kind === 'debt' ? ' The debt stays.' : ''}`;
   postEvent(s, { id: POSTS.raided.id, poster: 'threats', class: POSTS.raided.class, star: POSTS.raided.star, title: POSTS.raided.title, line, good: false, ...(t.faction ? { faction: t.faction } : {}) }, ev);
   return line;
 }
