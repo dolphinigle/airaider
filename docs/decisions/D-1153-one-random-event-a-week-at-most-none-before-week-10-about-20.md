@@ -1,6 +1,6 @@
 ---
 id: D-1153
-title: One random event a week at most, none before week 10, about 20% of weeks none; raids from the Prestige held at Lv 6 or in debt; a lost raid takes 2x its pay
+title: One random event a week at most, none before week 10, about 20% of weeks none; raids from the Prestige held at Lv 6 or in debt; a lost raid takes 2x its pay; faction events only once the Embassy stands
 status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-28
 decided-by: claude        # the design is the designer's (D-1103 points 635, 637, 638, verbatim below); how the engine and the paper do it is Claude's
@@ -54,6 +54,10 @@ Deleted: D-0406's scripted good event in week 3 and bad in week 5 (`firstGoodWee
 - **R115, R116** read their T1 row at Lv 6, the first raid's level (Raided −1 every week, 25% of the step, holding no level-up); company mood 0.18 a week, still −0.03 points a merc-week.
 - Tunables (the designer's targets, `tools/balance/tunables.mjs`, "Who sets each tunable"): `NO_EVENT_SHARE` 0.2, `FIRST_EVENT_WEEK` 10, `RAID_TAKE` 2, written to `events.noEventShare`, `events.firstWeek`, `threats.raidTake` by `writes.mjs`, with the derived `events.weights.bad.escape` and `threats.raidFromHeld`. R111 and R114 check them.
 - **The apply was filtered to these five keys.** `balance-apply --dry-run` also moves `start.gold` 150 → 1215 and `start.stock`: the parked temporary opening (D-1103 points 623, 625: the playtest's opening stays in params until the designer rules), not this pass's; left as written. `--check --fresh` after: only that `apply` line. `--doc` regenerated only the events and tunables blocks (the opening, walkthrough and simulation blocks would move with point 625's parked opening).
+
+### 5. Faction events only once the Embassy stands (point 645)
+
+The designer, verbatim: "faction events should only proc after you build embassy". Checked which faction events could fire before the Embassy: only the relation events between factions (D-1124: `factions/relations.ts relationWeek`, on their own dice, posted as news and a 3★ headline "before the Embassy too"). Everything else was already gated by `factionsOpen` (the Embassy built): favour moves only through `addFavour` and the Embassy's tiles, `factionWeek` (decay, the lanes' rewards and gifts) and `standingWeek` (standing, out of favour, in debt, settled) return at once without it, and the board's faction deals need favour 10. So `relationWeek` now returns nothing before the Embassy (no forecast, start or end; the paper's Abroad reads "All quiet"; the Worried solo moment, which needs a war, waits with it). With no Embassy no favour moves, so no faction can fall below 0: point 637's debt route and the Debt Collectors cannot happen before the Embassy, and nothing changes for them. Test: `test/faction-deals.test.ts`, no relation event and no factions post in 400 weeks on 6 seeds without the Embassy, then they come once it stands; the relation test builds the Embassy first (its draws unchanged: the relations' own dice). The WP golden did not move (no seed's 60 weeks felt a pre-Embassy relation event in its snapshots).
 
 ### Claude's choices
 

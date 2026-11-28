@@ -2,7 +2,8 @@
 // D-1103 points 387-393, 488-489). Events, not a table: a 1-in-24 chance a week while fewer than 2 are forecast or running, the pair and
 // the shape (a kind x a stance: War, Military alliance, Trade war, Trade alliance, Cold war, Intelligence alliance) at random, forecast 3
 // weeks ahead, then 8-12 weeks (rolled) of work from both sides (deals.ts reads `runningRelations`), then an end: a conflict names a
-// winner, flavour only. They run before the Embassy too (as news; their work is then "no faction").
+// winner, flavour only. D-1153 (D-1103 point 645: "faction events should only proc after you build embassy"): only once the Embassy
+// stands (was: before it too, as news).
 // Its dice are their own stream (seeded by the seed and the week, as week/dealWeek's), so the game's main stream never draws for it and a
 // seed plays as it did. Every announcement goes through `postRelation`, the one hook the events system will route into its paper and
 // calendar; for now its line goes to the week's report.
@@ -13,6 +14,7 @@ import type { FactionsState, GameEvent, GameState, RelationEvent, RelationKind, 
 import { chance, int, pick, seedRng } from '../rng';
 import { hash } from '../util';
 import { postEvent } from '../events/post';
+import { factionsOpen } from './keys';
 
 export const RELATION_KINDS: readonly RelationKind[] = ['military', 'trade', 'intelligence'];
 export const RELATION_STANCES: readonly RelationStance[] = ['conflict', 'alliance'];
@@ -60,7 +62,7 @@ export function postRelation(s: GameState, e: RelationEvent, phase: 'forecast' |
     : e.stance === 'conflict' ? `News: the ${shape.toLowerCase()} between ${names(e)} is over; ${w} came out on top.` : `News: the ${shape.toLowerCase()} between ${names(e)} has ended.`;
   ev.push({ t: 'info', text });
   // D-1126 (the Event list's factions rows): routed into the events, the paper's Abroad: the forecast a headline (3★), the start news (3★),
-  // a conflict's end news (2★), an alliance's news (1★); before the Embassy too
+  // a conflict's end news (2★), an alliance's news (1★); only once the Embassy stands (D-1153, point 645)
   const star = phase === 'end' ? (e.stance === 'conflict' ? 2 : 1) : 3;
   postEvent(s, { id: `rel.${phase}`, poster: 'factions', class: phase === 'forecast' ? 'headline' : 'news', star, title: `${shape} between ${names(e)}${phase === 'start' ? ' begins' : phase === 'end' ? ' ends' : ''}`, line: text.replace(/^News: /, ''), faction: e.a });
   return text;
@@ -73,6 +75,7 @@ export function postRelation(s: GameState, e: RelationEvent, phase: 'forecast' |
  * weeks after next. Returns the report's lines.
  */
 export function relationWeek(s: GameState, ev: GameEvent[]): string[] {
+  if (!factionsOpen(s)) return []; // D-1153 (D-1103 point 645): no faction event before the Embassy
   const R = P.factionDeals.relation, r = seedRng(hash(`${s.seed}:relations:${s.week}`)), lines: string[] = [];
   const all = relationsOf(s);
   for (const e of all.filter(x => x.ends <= s.week)) {
