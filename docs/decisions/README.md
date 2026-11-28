@@ -1012,4 +1012,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1155](D-1155-the-moment-of-the-week-says-what-it-changed-the-papers-merc-comments-as-sprites-with-bubbles.md) | The moment of the week says what it changed; the Paper's merc comments as sprites with speech bubbles | accepted | claude | 2026-11-28 |
 | [D-1156](D-1156-a-merc-s-check-comment-follows-its-odds.md) | A merc's check comment follows its odds | accepted | claude | 2026-11-28 |
 | [D-1157](D-1157-buy-and-upgrade-once-the-market-stands-a-purchase-short-only-of-stall-goods-buys-them-and-itself-in-one-step.md) | Buy and upgrade once the Market stands; a purchase short only of stall goods buys them and itself in one step | accepted | claude | 2026-11-28 |
+| [D-1160](D-1160-the-broker-s-hall-opens-at-t2-the-paper-s-t1-purchases-re-derived.md) | The Broker's Hall opens at T2; the paper's T1 purchases re-derived | accepted | designer | 2026-11-28 |
 <!-- index:end -->

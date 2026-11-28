@@ -1490,3 +1490,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 
 644. **Skill XP faster with Morale headroom (asked).** The designer, verbatim: "how is skill XP determined? it should be (partly) determined by morale, if the morale is high and their level cap is FAR from their current level, Xp gain should be faster. but yea tell me how xp gain works righ tnow." So a merc whose Morale supports levels well above its current level gains XP faster; Claude explains today's rule and proposes the multiplier for the designer's ruling.
     - the designer, on Claude's proposal (XP x (1 + 0.5 x the levels of Morale headroom), up to x3), verbatim: "(the boos should be disabled ofc if they already hit their level soft cap)". So no boost once the skill is at or past its star cap (the soft cap whose XP cut is `pastCapXp`); Claude's numbers 0.5 a level and x3 stand as Claude's, flagged (D-1158).
+
+647. **The Broker's Hall opens at T2.** The designer, verbatim: "broker hall should be T2 yea?" So its card opens at T2 (was T1, no tier set); the paper's T1 purchases re-derived (D-1160).

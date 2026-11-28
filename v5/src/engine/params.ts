@@ -442,38 +442,38 @@ export const P = {
       // paid). Past the last row the last row's step and manpower repeat. Starting values: the old formula (33 + 10 k + 0.7 k^2, + 16 from
       // rung 1) at the new unit (x 10 / 31, prestige.buildingPerW), 0.4 manpower a rung (D-0847)
       rungs: [
-        [24, 2], [34, 2], [40, 0], [45, 0], [49, 0], [54, 0], [59, 0], [65, 0], [70, 0], [77, 0],
-        [88, 0], [99, 0], [110, 2], [118, 0], [124, 0], [130, 0], [136, 0], [142, 0], [148, 0], [154, 0],
-        [160, 2], [166, 0], [174, 0], [182, 0], [189, 0], [197, 0], [204, 0], [212, 0], [220, 0], [227, 2],
-        [236, 0], [245, 0], [255, 0], [264, 0], [273, 0], [283, 0], [292, 0], [302, 2], [311, 0], [322, 0],
-        [334, 0], [345, 0], [356, 0], [368, 0], [379, 0], [390, 0], [402, 2], [416, 0], [433, 0], [450, 0],
-        [466, 0], [483, 0], [500, 0], [517, 0], [534, 0], [550, 1], [562, 0], [573, 0], [584, 0], [596, 0],
-        [607, 0], [619, 0], [630, 0], [641, 0], [653, 0], [664, 0], [675, 0], [687, 0], [698, 0], [709, 0],
-        [721, 2], [734, 0], [747, 0], [761, 0], [774, 0], [788, 0], [801, 0], [815, 0], [829, 0], [842, 0],
-        [856, 0], [869, 0], [883, 0], [896, 0], [910, 0], [923, 2], [938, 0], [954, 0], [970, 0], [986, 0],
-        [1001, 0], [1017, 0], [1033, 0], [1049, 0], [1065, 0], [1081, 0], [1096, 0], [1112, 0], [1128, 0], [1144, 0],
-        [1160, 2], [1177, 0], [1195, 0], [1213, 0], [1232, 0], [1250, 0], [1268, 0], [1287, 0], [1305, 0], [1323, 0],
-        [1342, 0], [1360, 0], [1378, 0], [1396, 0], [1415, 0], [1433, 2], [1456, 0], [1487, 0], [1518, 0], [1549, 0],
-        [1580, 0], [1611, 0], [1642, 0], [1673, 0], [1704, 0], [1735, 0], [1766, 0], [1797, 0], [1828, 0], [1859, 0],
-        [1890, 1], [1918, 0], [1933, 0], [1948, 0], [1963, 0], [1978, 0], [1993, 0], [2008, 0], [2022, 0], [2037, 0],
-        [2052, 0], [2067, 0], [2082, 0], [2097, 0], [2112, 0], [2127, 0], [2142, 0], [2157, 0], [2172, 0], [2187, 0],
-        [2202, 0], [2217, 0], [2232, 0], [2247, 0], [2262, 0], [2277, 0], [2292, 0], [2307, 0], [2322, 0], [2337, 0],
-        [2352, 0], [2367, 0], [2382, 0], [2397, 0], [2412, 0], [2427, 0], [2442, 0], [2457, 0], [2471, 1], [2489, 0],
-        [2506, 0], [2524, 0], [2541, 0], [2559, 0], [2576, 0], [2594, 0], [2611, 0], [2629, 0], [2646, 0], [2664, 0],
-        [2681, 0], [2699, 0], [2716, 0], [2734, 0], [2751, 0], [2769, 0], [2786, 0], [2804, 0], [2821, 0], [2839, 0],
-        [2856, 0], [2874, 0], [2891, 0], [2909, 0], [2926, 0], [2944, 0], [2961, 0], [2979, 0], [2996, 0], [3014, 0],
-        [3031, 0], [3049, 0], [3066, 0], [3084, 0], [3101, 0], [3119, 1], [3139, 0], [3159, 0], [3179, 0], [3199, 0],
-        [3219, 0], [3239, 0], [3260, 0], [3280, 0], [3300, 0], [3320, 0], [3340, 0], [3361, 0], [3381, 0], [3401, 0],
-        [3421, 0], [3441, 0], [3462, 0], [3482, 0], [3502, 0], [3522, 0], [3542, 0], [3562, 0], [3583, 0], [3603, 0],
-        [3623, 0], [3643, 0], [3663, 0], [3684, 0], [3704, 0], [3724, 0], [3744, 0], [3764, 0], [3785, 0], [3805, 0],
-        [3825, 0], [3845, 0], [3865, 2], [3881, 0], [3892, 0], [3904, 0], [3916, 0], [3927, 0], [3939, 0], [3950, 0],
-        [3962, 0], [3973, 0], [3985, 0], [3996, 0], [4008, 0], [4019, 0], [4031, 0], [4043, 0], [4054, 0], [4066, 0],
-        [4077, 0], [4089, 0], [4100, 0], [4112, 0], [4123, 0], [4135, 0], [4146, 0], [4158, 0], [4170, 0], [4181, 0],
-        [4193, 0], [4204, 0], [4216, 0], [4227, 0], [4239, 0], [4250, 0], [4262, 0], [4274, 0], [4285, 0], [4297, 0],
-        [4308, 0], [4320, 0], [4331, 0], [4343, 0], [4354, 0], [4366, 0], [4377, 0], [4389, 0], [4401, 0], [4412, 0],
-        [4424, 0], [4435, 0], [4447, 0], [4458, 0], [4470, 0], [4481, 0], [4493, 0], [4504, 0], [4516, 0], [4528, 0],
-        [4539, 0], [4551, 0], [4562, 0], [4574, 0], [4585, 0], [4597, 0], [4608, 0], [4620, 0], [4631, 0], [4643, 0],
-        [4655, 0], [4666, 0], [4678, 0], [4689, 0], [4701, 0], [4712, 0], [4724, 2], [4736, 0],
+        [24, 2], [34, 2], [40, 0], [45, 0], [50, 0], [55, 0], [60, 0], [66, 0], [71, 0], [81, 0],
+        [92, 0], [103, 2], [114, 0], [120, 0], [126, 0], [132, 0], [138, 0], [144, 0], [150, 0], [156, 0],
+        [162, 2], [168, 0], [176, 0], [183, 0], [191, 0], [198, 0], [206, 0], [213, 0], [221, 0], [228, 2],
+        [237, 0], [247, 0], [256, 0], [265, 0], [274, 0], [284, 0], [293, 0], [302, 2], [312, 0], [323, 0],
+        [334, 0], [345, 0], [356, 0], [367, 0], [379, 0], [390, 0], [401, 2], [415, 0], [431, 0], [448, 0],
+        [464, 0], [481, 0], [497, 0], [514, 0], [531, 0], [547, 1], [559, 0], [571, 0], [582, 0], [594, 0],
+        [605, 0], [616, 0], [628, 0], [639, 0], [650, 0], [662, 0], [673, 0], [684, 0], [696, 0], [707, 0],
+        [719, 2], [731, 0], [745, 0], [758, 0], [772, 0], [785, 0], [799, 0], [812, 0], [826, 0], [839, 0],
+        [853, 0], [866, 0], [880, 0], [893, 0], [907, 0], [920, 2], [935, 0], [951, 0], [967, 0], [983, 0],
+        [998, 0], [1014, 0], [1030, 0], [1046, 0], [1062, 0], [1077, 0], [1093, 0], [1109, 0], [1125, 0], [1141, 0],
+        [1156, 2], [1173, 0], [1191, 0], [1210, 0], [1228, 0], [1246, 0], [1265, 0], [1283, 0], [1301, 0], [1320, 0],
+        [1338, 0], [1356, 0], [1375, 0], [1393, 0], [1411, 0], [1430, 2], [1450, 0], [1481, 0], [1512, 0], [1543, 0],
+        [1574, 0], [1605, 0], [1636, 0], [1667, 0], [1698, 0], [1729, 0], [1760, 0], [1791, 0], [1822, 0], [1853, 0],
+        [1884, 1], [1915, 0], [1930, 0], [1945, 0], [1960, 0], [1975, 0], [1990, 0], [2005, 0], [2020, 0], [2035, 0],
+        [2049, 0], [2064, 0], [2079, 0], [2094, 0], [2109, 0], [2124, 0], [2139, 0], [2154, 0], [2169, 0], [2184, 0],
+        [2199, 0], [2214, 0], [2229, 0], [2244, 0], [2259, 0], [2274, 0], [2289, 0], [2304, 0], [2319, 0], [2334, 0],
+        [2349, 0], [2364, 0], [2379, 0], [2394, 0], [2409, 0], [2424, 0], [2439, 0], [2454, 0], [2469, 1], [2486, 0],
+        [2503, 0], [2521, 0], [2538, 0], [2556, 0], [2573, 0], [2591, 0], [2608, 0], [2626, 0], [2643, 0], [2661, 0],
+        [2678, 0], [2696, 0], [2713, 0], [2731, 0], [2748, 0], [2766, 0], [2783, 0], [2801, 0], [2818, 0], [2836, 0],
+        [2853, 0], [2871, 0], [2888, 0], [2906, 0], [2923, 0], [2941, 0], [2958, 0], [2976, 0], [2993, 0], [3011, 0],
+        [3028, 0], [3046, 0], [3063, 0], [3081, 0], [3098, 0], [3116, 1], [3135, 0], [3155, 0], [3175, 0], [3195, 0],
+        [3215, 0], [3236, 0], [3256, 0], [3276, 0], [3296, 0], [3316, 0], [3336, 0], [3357, 0], [3377, 0], [3397, 0],
+        [3417, 0], [3437, 0], [3458, 0], [3478, 0], [3498, 0], [3518, 0], [3538, 0], [3559, 0], [3579, 0], [3599, 0],
+        [3619, 0], [3639, 0], [3659, 0], [3680, 0], [3700, 0], [3720, 0], [3740, 0], [3760, 0], [3781, 0], [3801, 0],
+        [3821, 0], [3841, 0], [3861, 2], [3879, 0], [3890, 0], [3902, 0], [3913, 0], [3925, 0], [3936, 0], [3948, 0],
+        [3959, 0], [3971, 0], [3983, 0], [3994, 0], [4006, 0], [4017, 0], [4029, 0], [4040, 0], [4052, 0], [4063, 0],
+        [4075, 0], [4086, 0], [4098, 0], [4110, 0], [4121, 0], [4133, 0], [4144, 0], [4156, 0], [4167, 0], [4179, 0],
+        [4190, 0], [4202, 0], [4214, 0], [4225, 0], [4237, 0], [4248, 0], [4260, 0], [4271, 0], [4283, 0], [4294, 0],
+        [4306, 0], [4317, 0], [4329, 0], [4341, 0], [4352, 0], [4364, 0], [4375, 0], [4387, 0], [4398, 0], [4410, 0],
+        [4421, 0], [4433, 0], [4444, 0], [4456, 0], [4468, 0], [4479, 0], [4491, 0], [4502, 0], [4514, 0], [4525, 0],
+        [4537, 0], [4548, 0], [4560, 0], [4571, 0], [4583, 0], [4595, 0], [4606, 0], [4618, 0], [4629, 0], [4641, 0],
+        [4652, 0], [4664, 0], [4675, 0], [4687, 0], [4698, 0], [4710, 0], [4722, 0], [4733, 2], [4744, 0],
       ] as [number, number][],
       firstStar: 4,            // D-1103 point 327 (the designer: "the FIRST recruit ticket reward should be a 4*, after that it can decrease again. this is to make player get the early dopamine"); was 3 (D-0366)
       cycle: ['item', 'item', 'item', 'prize'] as ('item' | 'prize')[], // D-0976: the three small rungs pay a consumable each (was gold, goods, gold: D-0426 item 4), then a prize
@@ -485,10 +485,10 @@ export const P = {
       // big to break the game at that point"): box rungs, each between ladder rung `after` and the next (its Prestige midway, the main
       // ladder's places unmoved), paying a lootbox of `star` worth `worth` gold, opened at once. PLACEHOLDER worths and places: derived by
       // agent 4 (paper), each pegged to the economy where the paper reaches that rung
-      boxes: [{ after: 0, at: 1, star: 1, worth: 10 }, { after: 8, at: 73, star: 2, worth: 78 }, { after: 46, at: 407, star: 3, worth: 364 }, { after: 115, at: 1444, star: 4, worth: 920 }, { after: 316, at: 4735, star: 5, worth: 2237 }] as { after: number; at?: number; star: number; worth: number }[], // balance-numbers.md "loot": D-1099 point 4: a box of each star at the key table's star row (Lv 1 / 6 / 11 / 16 / 21), after the last rung the paper pays by that level's reach, worth a week of progress at that level (D-1099 point 23: the row's progress x WP_TO_GOLD)
+      boxes: [{ after: 0, at: 1, star: 1, worth: 10 }, { after: 8, at: 73, star: 2, worth: 78 }, { after: 46, at: 407, star: 3, worth: 364 }, { after: 115, at: 1444, star: 4, worth: 920 }, { after: 317, at: 4735, star: 5, worth: 2237 }] as { after: number; at?: number; star: number; worth: number }[], // balance-numbers.md "loot": D-1099 point 4: a box of each star at the key table's star row (Lv 1 / 6 / 11 / 16 / 21), after the last rung the paper pays by that level's reach, worth a week of progress at that level (D-1099 point 23: the row's progress x WP_TO_GOLD)
       // D-1099 point 25 (the designer: "the ladder keeps only its first two recruit prizes"): every later recruit prize is a lootbox, [rung, star,
       // worth gold]: a week of progress at the level the paper reaches that rung, its star by that level's tier row (D-1099 point 23). Written by the paper
-      prizeBoxes: [[12, 2, 78], [24, 2, 232], [36, 2, 273], [48, 3, 364], [60, 3, 542], [72, 3, 629], [84, 3, 629], [96, 3, 719], [108, 3, 816], [120, 4, 920], [132, 4, 1332], [144, 4, 1332], [156, 4, 1332], [168, 4, 1332], [180, 4, 1541], [192, 4, 1541], [204, 4, 1541], [216, 4, 1762], [228, 4, 1762], [240, 4, 1762], [252, 4, 1993], [264, 4, 1993], [276, 4, 1993], [288, 4, 1993], [300, 4, 1993], [312, 4, 1993]] as [number, number, number][], // balance-numbers.md "loot": D-1099 points 23, 25: each recruit prize past the first two unit tickets (D-1028) is a box: [rung, star by the landing level's tier row, a week of progress at that level x WP_TO_GOLD]
+      prizeBoxes: [[12, 2, 194], [24, 2, 232], [36, 2, 273], [48, 3, 364], [60, 3, 542], [72, 3, 629], [84, 3, 629], [96, 3, 719], [108, 3, 816], [120, 4, 920], [132, 4, 1332], [144, 4, 1332], [156, 4, 1332], [168, 4, 1332], [180, 4, 1541], [192, 4, 1541], [204, 4, 1541], [216, 4, 1762], [228, 4, 1762], [240, 4, 1762], [252, 4, 1993], [264, 4, 1993], [276, 4, 1993], [288, 4, 1993], [300, 4, 1993], [312, 4, 1993]] as [number, number, number][], // balance-numbers.md "loot": D-1099 points 23, 25: each recruit prize past the first two unit tickets (D-1028) is a box: [rung, star by the landing level's tier row, a week of progress at that level x WP_TO_GOLD]
       // D-1103 point 333 (the designer: "too many healing potions: instead just give more skill XP of various kinds. id suggest ditribution
       // is like 18 healing potions (2 copies of each star), 50 gold, 100 skill XP or something like that"): every consumable rung's reward,
       // [rung, reward]: 'item:kind[:form][:star]' (the loot table's spelling; a specific Skill XP item's skill drawn from the rung's own
@@ -538,6 +538,9 @@ export const P = {
         [297, 'gold:89'], [298, 'item:skillXp:specific:1'], [299, 'item:skillXp:random:1'], [301, 'gold:89'], [302, 'item:skillXp:generic:1'], [303, 'item:skillXp:specific:1'],
         [305, 'gold:89'], [306, 'item:skillXp:random:1'], [307, 'item:skillXp:generic:1'], [309, 'gold:89'], [310, 'item:skillXp:specific:1'], [311, 'item:skillXp:random:1'],
         [313, 'gold:89'], [314, 'item:skillXp:generic:1'], [315, 'item:skillXp:specific:1'], [317, 'gold:106'],
+        // D-1160 (D-1103 point 647): the rung the Broker's Hall's move to T2 adds at the top, by E-0406's rule (after a gold rung a Skill XP, the forms
+        // in turn: random; its star the nearest to the rung's value, 106 gold at Lv 21: 1★ at 38)
+        [318, 'item:skillXp:random:1'],
       ] as [number, string][],
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's or a Material's); +½★ each full round of the prizes, up to 4★
     },
@@ -581,7 +584,7 @@ export const P = {
     // the paper's D.weeks): a week of a Job gives its skill the bar at the merc's level / this, so a working merc reaches each level when it
     // did; a quest's skills share P.quest.mult[d] / P.quest.mult.easy of it (today's per-difficulty amounts as a share of the bar); a loan
     // one week. Was skillXpToNext / skillXpWork (10). PLACEHOLDER copy until agent 4 (paper) writes it from D.weeks
-    levelWeeks: [0, 1, 2, 4, 10.95, 10.95, 10.95, 25.62, 25.62, 25.62, 25.62, 25.62, 45.47, 45.47, 45.47, 45.47, 45.47, 111.69, 111.69, 111.69, 223.39] as number[], // balance-numbers.md "time": the key table's weeks at each level: a week of a Job gives the bar at the merc's level / this (D-1094 point 30)
+    levelWeeks: [0, 1, 2, 4, 10.55, 10.55, 10.55, 25.98, 25.98, 25.98, 25.98, 25.98, 45.47, 45.47, 45.47, 45.47, 45.47, 111.69, 111.69, 111.69, 223.39] as number[], // balance-numbers.md "time": the key table's weeks at each level: a week of a Job gives the bar at the merc's level / this (D-1094 point 30)
     xpBank: 1,               // D-0390: every skill's XP bar holds this many levels' worth (the full bar for the next level) and takes no more; none at all while the earned level is above what Morale/Terror supports
     wagePerW: 0.39, // balance-numbers.md "misc": wages about 10% of progress at the T2 middle level; was 0.26
     wagePerLevel: 0, // balance-numbers.md "misc": the wage follows base work alone; was 0.06
@@ -864,7 +867,7 @@ export const P = {
     // captive only once the pens stand, common then. D-0426 item 4: Materials are rare: 1 in about 26 Unknowns dealt (quest drops, the Market's
     // wares and premium tickets, a free Unknown; 1 in 56 with recruits ticked at the War Room), about 2 to 3 per 100 weeks once the forge stands,
     // and the ladder pays none (D-0443) (was 25, about 1 in 3; at 1 the smoke run found none from drops in 2 x 100 weeks; tune later)
-    unknownKinds: { recruit: 15.33, captive: 7.65, material: 77.02 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 15.33, captive: 7.65, material: 77.03 }
+    unknownKinds: { recruit: 15.31, captive: 7.65, material: 77.04 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 15.33, captive: 7.65, material: 77.02 }
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
     // R99 (Enemy Mods section 1, point 134): the T3 counter mods a quest carries, on every foe: hard and nightmare one (the nightmare's T4 is
     // Quest.elite), easy and medium none ("easy and medium are plain"); picked from a deal of modDeal (D-0310). Was 1 / 1 / 2 / 2 starred mods
