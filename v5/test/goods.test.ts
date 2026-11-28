@@ -26,7 +26,7 @@ describe('every good in use has a maker', () => {
     for (const [k, rows] of Object.entries({ ...LEDGER.needs, ...LEDGER.dreads })) for (const r of rows) for (const g of r.goods) uses.push([g, `${k} T${r.tier} ${r.label}`]); // D-1136: the Prestige toggles are building toggles (below)
     for (const b of LEDGER.buildings) for (const u of b.upgrades) if (u.kind === 'toggle') for (const g of u.consumes) uses.push([g, `${b.name} ${u.name}`]);
     for (const g of Object.values(GOODS)) for (const src of g.sources) for (const r of src.recipes) for (const i of r) uses.push([i, `recipe of ${g.name}`]);
-    for (const l of Object.values(LEDGER.materialLines)) for (const tier of l.tiers) for (const g of tier) uses.push([g, 'build cost']); // D-1136: by line
+    for (const l of Object.values(LEDGER.materialLines)) for (const half of l.halves) for (const g of half) uses.push([g, 'build cost']); // D-1136: by line; D-1165: by half-tier
     const missing = uses.filter(([g]) => !mk.has(g)).map(([g, where]) => `${g} (${where})`);
     expect(missing).toEqual([]);
   });

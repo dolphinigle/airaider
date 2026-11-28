@@ -30,8 +30,9 @@ export interface BuildingDef {
 }
 /** DEFAULT.toggles: one a tier T2-T4 on every building that has them (the Laboratory T3-T4), each drawing one good. */
 export interface ToggleRow { building: string; tier: number; label: string; good: string }
-/** D-1136 (FT-048): a building line's materials by cost tier T1-T4 (both required, the WP split evenly); `buildings` null: every other building. */
-export interface MaterialLine { buildings: string[] | null; tiers: string[][]; step1: string[] }
+/** D-1136 (FT-048), D-1165: a building line's materials by cost half-tier T1, T1.5 ... T4.5 (index 0-7; every one required, the WP split
+ *  evenly); `buildings` null: every other building. */
+export interface MaterialLine { buildings: string[] | null; halves: string[][] }
 export interface Ledger {
   goods: GoodDef[]; buildMaterials: Record<string, number>; needs: Record<string, NeedItem[]>; dreads: Record<string, NeedItem[]>;
   /** D-1103 points 538-540, 594-595: Quarters' per-merc pools by tier (T2-T4), `picks` goods a tier each merc wants from its tier's pool. */
@@ -56,19 +57,24 @@ export const BUILDING_NAMES: string[] = LEDGER.buildings.map(b => b.name);
 /** D-1136 (FT-048): the material line a building pays its costs in: Yard, Works or Halls (the line with `buildings: null`). */
 export const costLine = (building: string): string =>
   Object.entries(LEDGER.materialLines).find(([, l]) => l.buildings?.includes(building))?.[0] ?? Object.entries(LEDGER.materialLines).find(([, l]) => !l.buildings)![0];
-/** D-1136 (FT-048): the materials a cost of `tier` (1-4) pays at `building`: its line's tier materials, every one required (the WP split
- *  evenly; one material pays it all). D-1103 points 619, 622: tier 1 is wood + clay (Yard, Halls), wood only (Works); a `step` (a tier
- *  step) priced at tier 1, the one that buys a building's T2, pays its line's step1 materials instead (wood + stone, wood + hides on the
- *  Halls line). */
-export const costMaterials = (building: string, tier: number, step = false): string[] => {
-  const l = LEDGER.materialLines[costLine(building)]!, t = Math.min(4, Math.max(1, tier));
-  return step && t === 1 ? l.step1 : l.tiers[t - 1]!;
-};
-/** D-1136: a tier's materials over every line (a quest's material drops, the star-up's cost: no building), in line order, no repeats;
- *  tier 1 adds the T2 step's (D-1103 point 619: it is a tier-1 purchase). */
+/** D-1165 (D-1103 points 661-668): the half-tiers an upgrade is bought in, T1 T1.5 T2 T2.5 T3 T3.5 T4 T4.5, as an index 0-7. TX (even)
+ *  opens a tier's content and pays the tier before's goods, TX.5 (odd) improves it and may pay its own tier's (base/tree.ts nodeHalf). */
+export const HALVES = 8;
+/** A half's name in both UIs: "T1", "T1.5" ... "T4.5". */
+export const halfName = (h: number): string => `T${1 + h / 2}`;
+/** The tier (1-4) a half belongs to. */
+export const halfTier = (h: number): number => Math.floor(h / 2) + 1;
+/** A tier's TX half (`upper` false) or TX.5 half (true). */
+export const tierHalf = (tier: number, upper = false): number => 2 * (Math.min(4, Math.max(1, tier)) - 1) + (upper ? 1 : 0);
+/** D-1136 (FT-048), D-1165: the materials a cost of half `half` (0-7) pays at `building`: its line's half's materials, every one required
+ *  (the WP split evenly; one material pays it all). */
+export const costMaterials = (building: string, half: number): string[] =>
+  LEDGER.materialLines[costLine(building)]!.halves[Math.min(HALVES - 1, Math.max(0, half))]!;
+/** D-1136, D-1165: a tier's materials over every line and both its halves (a quest's material drops, the auto-player's wants: no
+ *  building), in line order, no repeats. */
 export const tierMaterials = (tier: number): string[] => {
   const t = Math.min(4, Math.max(1, tier));
-  return [...new Set(Object.values(LEDGER.materialLines).flatMap(l => (t === 1 ? [...l.tiers[0]!, ...l.step1] : l.tiers[t - 1]!)))];
+  return [...new Set(Object.values(LEDGER.materialLines).flatMap(l => [...l.halves[tierHalf(t)]!, ...l.halves[tierHalf(t, true)]!]))];
 };
 /** D-1103 points 538-540, 594-595: Quarters' pool at tier t (2-4), the same for every merc; [] at T1. */
 export const quartersPool = (tier: number): string[] => LEDGER.quarters.pools[String(tier)] ?? [];

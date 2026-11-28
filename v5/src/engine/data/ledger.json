@@ -3588,27 +3588,36 @@
     "Work Yard",
     "Mine"
    ],
-   "tiers": [
+   "halves": [
     [
-     "wood",
-     "clay"
+     "wood"
+    ],
+    [
+     "clay",
+     "stone"
+    ],
+    [
+     "planks"
     ],
     [
      "planks",
      "bricks"
     ],
     [
+     "bricks",
+     "iron"
+    ],
+    [
      "steel",
      "glassware"
+    ],
+    [
+     "steel"
     ],
     [
      "machinery",
      "steel"
     ]
-   ],
-   "step1": [
-    "wood",
-    "stone"
    ]
   },
   "Works": {
@@ -3628,13 +3637,29 @@
     "Arsenal",
     "Warehouse"
    ],
-   "tiers": [
+   "halves": [
     [
      "wood"
     ],
     [
+     "wood",
+     "stone"
+    ],
+    [
+     "planks",
+     "iron"
+    ],
+    [
      "bricks",
      "iron"
+    ],
+    [
+     "bricks",
+     "furniture"
+    ],
+    [
+     "steel",
+     "glassware"
     ],
     [
      "steel",
@@ -3644,35 +3669,41 @@
      "machinery",
      "glassware"
     ]
-   ],
-   "step1": [
-    "wood",
-    "stone"
    ]
   },
   "Halls": {
    "buildings": null,
-   "tiers": [
+   "halves": [
     [
-     "wood",
-     "clay"
+     "wood"
+    ],
+    [
+     "clay",
+     "hides"
+    ],
+    [
+     "planks"
     ],
     [
      "planks",
      "furniture"
     ],
     [
+     "furniture",
+     "rugs"
+    ],
+    [
      "rugs",
      "velvet"
+    ],
+    [
+     "velvet",
+     "rugs"
     ],
     [
      "luxury furniture",
      "rugs"
     ]
-   ],
-   "step1": [
-    "wood",
-    "hides"
    ]
   }
  },

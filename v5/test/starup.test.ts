@@ -6,7 +6,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { P, choices, newGame, prestigeInUse, starCap, starUpCost, starUpId, starUpLines, starUpRows, step, unitStar, unitWorth } from '../src/engine';
 import { applyBaseCommand } from '../src/engine/base';
 import type { GameEvent, GameState, Merc } from '../src/engine/types';
-import { costMaterials, type SkillName } from '../src/engine/data';
+import { costMaterials, tierHalf, type SkillName } from '../src/engine/data';
 import { renderScreen, textChoices } from '../src/cli/screen';
 import { autoPick } from '../src/cli/policy';
 
@@ -56,7 +56,7 @@ describe('D-0474: Skill Star-up (the mechanism, turned on)', () => {
       expect(c.prestige).toBe(0);
       expect(c.gold).toBeGreaterThan(gold);
       expect(c.wp).toBeGreaterThan(wp);
-      expect(c.materials).toEqual(costMaterials(P.starUp.building, Math.ceil(to - 1))); // D-1136: its building's line (data costMaterials; was P.base.costMaterials)
+      expect(c.materials).toEqual(costMaterials(P.starUp.building, tierHalf(Math.ceil(to - 1), true))); // D-1136: its building's line (data costMaterials; was P.base.costMaterials)
       gold = c.gold; wp = c.wp;
     }
     expect(starUpCost(1.5).gold).toBe(P.starUp.gold);

@@ -144,9 +144,8 @@ for (const [category, name, status, jobs, build, opens, specials, bonus, cardNot
   });
 }
 
-// the building materials (FT-048, D-1136): by line and tier, every listed material required, the WP split evenly
-// D-1103 points 619, 622: step1, the T1 tier step's materials (stone and hides enter there)
-const materialLines = Object.fromEntries(Object.entries(P.DEFAULT.materialLines).map(([line, l]) => [line, { buildings: l.buildings, tiers: l.tiers, step1: l.step1 }]));
+// the building materials (FT-048, D-1136): by line and half-tier (D-1165: T1, T1.5 ... T4.5), every listed material required, the WP split evenly
+const materialLines = Object.fromEntries(Object.entries(P.DEFAULT.materialLines).map(([line, l]) => [line, { buildings: l.buildings, halves: l.halves }]));
 const buildMaterials = Object.fromEntries(P.DEFAULT.materials);
 
 // checks (the page's own, plus the port's)
@@ -157,7 +156,7 @@ const refs = [
   ...Object.values(quarters.pools).flat().map(g => [g, 'Quarters pool']),
   ...toggles.map(x => [x.good, `${x.building} T${x.tier} ${x.label}`]),
   ...Object.keys(buildMaterials).map(g => [g, 'materials']),
-  ...Object.values(materialLines).flatMap(l => [...l.tiers.flat(), ...l.step1].map(g => [g, 'materialLines'])),
+  ...Object.values(materialLines).flatMap(l => l.halves.flat().map(g => [g, 'materialLines'])),
 ];
 for (const [g, where] of refs) if (!known.has(g)) warn(PC, `"${g}" (${where}) is not a defined good`);
 for (const x of toggles) if (!cardOf.has(x.building)) warn(PC, `toggle ${x.label}: no building ${x.building}`);

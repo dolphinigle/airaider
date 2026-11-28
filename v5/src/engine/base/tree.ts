@@ -3,7 +3,7 @@
 // and unit work (D-0302), need and dread items (base.md "Morale", "Terror"). Pure; reads P and data only.
 
 import { P } from '../params';
-import { BUILDINGS, DREADS, GOODS, JOBS, LEDGER, NEED_BUILDING, RESEARCH_NODES, costMaterials, type JobDef } from '../data';
+import { BUILDINGS, DREADS, GOODS, JOBS, LEDGER, NEED_BUILDING, RESEARCH_NODES, costMaterials, halfTier, tierHalf, type JobDef } from '../data';
 import balanceJson from '../data/balance.json';
 import { EMBASSY, FAVOUR_KEYS, T5_NODE, isFavourKey } from '../factions/keys';
 
@@ -280,15 +280,43 @@ export function buildTier(name: string): number {
   return g ? GOODS[g]?.tier ?? 1 : 1;
 }
 
-/** D-1136 (FT-048): a cost of `tier` at `building` pays its WP in both of the building's line's tier materials (data costMaterials). */
-const priced = (building: string, row: [number, number], tier: number, mult = 1, prestige = 0): Cost => ({
-  prestige, gold: Math.round(row[1] * mult), wp: row[0] * mult, materials: costMaterials(building, tier), seed: null, tier,
+// ------------------------------------------------------------ half-tiers (D-1165; D-1103 points 661-668)
+
+/** D-1165 (D-1103 point 667): the gold buildings: every upgrade of theirs but the tier steps is a whole-tier (TX) one. */
+export const GOLD_BUILDINGS: readonly string[] = ['Contracts Office', "Broker's Hall", 'Market', 'Captive Market'];
+/** D-1165 (D-1103 point 666): the War Room's harder boards, whole-tier (TX) upgrades. */
+const BOARD_NODES: readonly string[] = ['special:Medium quests', 'special:Hard quests', 'special:Nightmare quests'];
+/** D-1165: a building's build is a whole-tier purchase at the tier it opens (data halves: TX = 2 x (tier - 1)). */
+export const buildHalf = (name: string): number => tierHalf(buildTier(name));
+/**
+ * D-1165 (D-1103 points 661-668, the designer: "i think you need to classify ALL the upgrades to: T1, T1.5, T2, T2.5, T3, T3.5, T4, and
+ * T4.5"; "ok the above is fine. go ahead"): the half-tier a node (its copy `copies`, 0-based) is bought in, as an index 0-7 (data halfName).
+ * TX opens a tier's content: every yield, the rooms and cells, the War Room's Medium / Hard / Nightmare quests, every upgrade of a gold
+ * building (GOLD_BUILDINGS); TX.5 improves it: everything else (Effectiveness and its toggles, relic slots, notices, Forge benches,
+ * supplies, servings, need items, the T5 upgrade). A tier step (the one that buys tier k) is T(k-1).5, the last buy of its tier. The half
+ * is clamped to the building's opening tier's TX (the Broker's Hall's tier-1 Medium Requests is T2). null: a worker slot copy (D-1066: its own
+ * price ladder, P.base.cost.slot / slotCopy). Read by nodeCost (price and materials), both UIs (through the cost) and the paper.
+ */
+export function nodeHalf(building: string, n: NodeDef, copies = 0): number | null {
+  if (n.kind === 'slot') return null;
+  // the clamp: no earlier than the building's build (its opening tier's TX), so a T2 building's tier-1 nodes and its step to T2 come
+  // with its build, before the T2 content they open (D-1103 point 664: "anything a TX upgrade needs ... is TX or earlier")
+  const open = buildHalf(building);
+  if (n.kind === 'tier') return Math.max(open, tierHalf(n.tier - 1, true));
+  if (n.id === T5_NODE) return Math.max(open, tierHalf(4, true));
+  const whole = n.kind === 'yield' || n.kind === 'room' || (building === 'War Room' && BOARD_NODES.includes(n.id)) || GOLD_BUILDINGS.includes(building);
+  return Math.max(open, tierHalf(n.kind === 'room' ? copyTier(n, copies) : n.tier, !whole));
+}
+
+/** D-1136 (FT-048), D-1165: a cost of half `half` at `building` pays its WP in every material of the building's line's half (data costMaterials). */
+const priced = (building: string, row: [number, number], half: number, mult = 1, prestige = 0): Cost => ({
+  prestige, gold: Math.round(row[1] * mult), wp: row[0] * mult, materials: costMaterials(building, half), seed: null, tier: halfTier(half),
 });
 
-/** D-0301, D-0307: Build costs goods and gold, no Prestige. */
+/** D-0301, D-0307: Build costs goods and gold, no Prestige; D-1165: a whole-tier (TX) purchase at its building's opening tier. */
 export function buildCost(name: string): Cost {
-  const t = buildTier(name);
-  return priced(name, P.base.cost.build![t - 1]!, t);
+  const h = buildHalf(name);
+  return priced(name, P.base.cost.half![h]!, h);
 }
 
 /** D-0307: every node past Build costs Prestige plus goods and gold; a repeatable node's next copy only (balance.md). */
@@ -300,33 +328,37 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
   // PLUS UPGRADING IT TO T2 but not purchase any of the T2 upgrades. same with level 11, 16"): a tier step is bought in the tier before
   // its own (the T2 step is a T1 purchase) and costs that tier's price
   const nt = Math.max(n.kind === 'tier' ? n.tier - 1 : n.tier, buildTier(building));
+  // D-1165: every node but a worker slot is priced at its half-tier's price (P.base.cost.half, the key table's row at the half's middle
+  // level) and pays its line's materials of that half (nodeHalf); a tier step keeps its peak row's price (D-1103 point 620)
+  const h = nodeHalf(building, n, copies);
   switch (n.kind) {
-    // D-1103 points 619, 622: the T2 step (priced at tier 1) pays its line's step1 materials (wood + stone, Halls wood + hides)
-    case 'tier': return { ...priced(building, c.tierStep![nt - 1]!, nt, 1, held(nt)), materials: costMaterials(building, nt, true) };
-    case 'slot': case 'room': {
+    case 'tier': return priced(building, c.tierStep![nt - 1]!, h!, 1, held(nt));
+    case 'slot': {
       // D-1066 (the designer: "the slot prices should increase each time, so when i say T1 T1 T1, should be like T1 early, T1 mid, T1
       // late, ..."): an unlimited Job's copy k costs P.base.cost.slotCopy[k] (the key table's price at the level of that step), from the
-      // first step at or above the building's build tier, the last for every further copy; materials of its step's tier; no Prestige
-      if (n.kind === 'slot' && JOBS[building]?.[n.job ?? 0]?.max == null) { // D-1122: the Embassy's capped copies price as an unlimited Job's
+      // first step at or above the building's build tier, the last for every further copy; no Prestige. D-1165: a slot keeps its own
+      // ladder and pays its tier's TX materials (Claude's: the tier before's goods, so no slot waits on its own tier's material)
+      if (JOBS[building]?.[n.job ?? 0]?.max == null) { // D-1122: the Embassy's capped copies price as an unlimited Job's
         const ts = P.base.slotCopyTiers, k0 = Math.max(0, ts.findIndex(x => x >= buildTier(building))), k = Math.min(ts.length - 1, k0 + copies);
-        return priced(building, c.slotCopy![k]!, ts[k]!, 1, 0);
+        return priced(building, c.slotCopy![k]!, tierHalf(ts[k]!), 1, 0);
       }
-      const t = Math.max(copyTier(n, copies), buildTier(building));
       // One price a tier (balance-numbers.md "prices"): a copy costs the price of the tier it opens at, nothing on top
-      // D-0809 point 3: a room or cell past the top tier's cap: that price x extraRoomGrowth per room past it
-      const mult = n.kind === 'slot' ? 1 : Math.pow(P.base.extraRoomGrowth, roomsPastCap(n, copies));
-      // D-0455: a slot of an unlimited Job (max null) is an unlimited upgrade: goods and gold, no Prestige ("prestige is ultimately LIMITED")
-      // E-0357 (D-0854: the manpower limit is the gate, not the rooms): a room or cell holds P.prestige.roomPrestige (rungs already raise the limit)
-      return priced(building, c.slot![t - 1]!, t, mult, n.kind === 'room' ? pr.roomPrestige : n.max == null ? 0 : held(t));
+      const t = Math.max(copyTier(n, copies), buildTier(building));
+      return priced(building, c.slot![t - 1]!, tierHalf(t), 1, n.max == null ? 0 : held(t));
+    }
+    case 'room': {
+      // D-0809 point 3: a room or cell past the top tier's cap: its half's price x extraRoomGrowth per room past it. E-0357 (D-0854: the
+      // manpower limit is the gate, not the rooms): a room or cell holds P.prestige.roomPrestige (rungs already raise the limit)
+      return priced(building, c.half![h!]!, h!, Math.pow(P.base.extraRoomGrowth, roomsPastCap(n, copies)), pr.roomPrestige);
     }
     default: {
-      // D-0790: the decay research: each level the tier-4 other node's price × growth^level, its Prestige + level
-      if (n.id === DECAY_NODE) return priced(building, c.other![n.tier - 1]!, n.tier, Math.pow(P.base.decaySlow.growth, copies), held(n.tier));
+      // D-0790: the decay research: each level its half's price × growth^level, its Prestige + level
+      if (n.id === DECAY_NODE) return priced(building, c.half![h!]!, h!, Math.pow(P.base.decaySlow.growth, copies), held(n.tier));
       // E-0368 (D-0929, D-0931): the servings nodes cost goods and gold, no Prestige (their price is the balancer's): held Prestige on 24 such
       // nodes dimmed a seed's other upgrades into a Prestige stall (the confirm's seed 1: 21 rungs at week 120, Prestige the wall 71% of weeks)
       // D-0978: the Arsenal's item unlocks cost gold and goods only, never Prestige ("no prestige cost, just gold and goods")
       // D-1068: the Kin notices are cosmetic: no Prestige
-      const cost = priced(building, c.other![nt - 1]!, nt, 1, /^special:portions\d$/.test(n.id) || building === P.items.building || KIN_NODES.includes(n.id) ? 0 : held(nt));
+      const cost = priced(building, c.half![h!]!, h!, 1, /^special:portions\d$/.test(n.id) || building === P.items.building || KIN_NODES.includes(n.id) ? 0 : held(nt));
       // D-0305, D-0308: a gathered good's yield upgrade costs some of that good (a seed); recipes and starting goods do not.
       // D-1103 point 319: only a good grown from its own stock (P.base.seedGoods: the crops, the mushrooms' spawn)
       const src = n.good ? GOODS[n.good]?.sources.find(x => x.building === building) : undefined;
@@ -418,7 +450,7 @@ export const KIN_NODES: readonly string[] = [KIN_NODE, SHARP_NODE, EXACT_NODE];
 /** D-0549: the one Auto tiles research: a paid (gold only) Research node, open once any production building reaches tier 2. */
 export const AUTO_NODE = 'Auto tiles';
 export const autoNodeCost = (): Cost => ({ prestige: 0, gold: P.base.tile.autoGold, wp: 0, materials: [], seed: null, tier: 2 });
-export const relicNodeCost = (): Cost => priced(RELIC_NODE, P.base.cost.other![1]!, 2, 1, P.prestige.purchase[1]!); // D-1136: no building of its own: the Halls line
+export const relicNodeCost = (): Cost => priced(RELIC_NODE, P.base.cost.half![tierHalf(2, true)]!, tierHalf(2, true), 1, P.prestige.purchase[1]!); // D-1136: no building of its own: the Halls line; D-1165: a relic slot is a T2.5 purchase
 
 export const researchDepth = (id: string): number => {
   let d = 0, n = RESEARCH_NODES[id];
