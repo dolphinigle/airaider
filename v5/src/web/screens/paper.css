@@ -40,3 +40,7 @@
 .ahead-item { font-size: var(--t-xs); line-height: 1.25; color: var(--ink); }
 .ahead-item.bad { color: var(--bad); font-weight: 600; }
 .pp-coming { font-size: var(--t-sm); }
+/* D-1155 (point 639): the moment's opinion change, its arrows and the tie it tipped in the ok/bad colours */
+.pp-change { margin: 2px 0 0; color: var(--ink); }
+.pp-change .up { color: var(--ok); }
+.pp-change .down { color: var(--bad); }

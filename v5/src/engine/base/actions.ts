@@ -24,7 +24,7 @@ import { figText, toggleCap, toggleLevel, toggleText } from './wp';
 import { PORTIONS_NAME, buildTier as nodeBuildTier, isDread, itemDrawShare, itemPoints } from './tree';
 import { NEED_BUILDING, needName } from '../data';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
-import { AUTO_NEXT, autoNodeReady, autoOn, boostMods, lastGood, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
+import { AUTO_NEXT, autoNodeReady, autoOn, boostMods, lastGood, skipWords, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
 import { T5_NODE, hasBlueprint, raceSearched, t5Blueprint } from '../factions/keys';
 import { FACTION_OF_RACE } from '../data/factions';
 import { buyTopUp, stallTopUp, topUpGoodsText, type StallTopUp } from './stall';
@@ -433,8 +433,8 @@ function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNo
     // D-1143 (E-0409: the Work Yard's 2 starting tiles took 1.1 of a Lv 4 laborer's 2.6): the worker's work no tile takes, said on the assign itself
     const unused = (w: Wp | null): number => (w?.tiles ? round1(Math.max(0, w.tiles.unused - (w0.tiles?.unused ?? 0))) : 0);
     const why = (w: Wp): string => {
-      const skips = [...new Set(w.tiles!.tiles.filter(r => r.state === 'skip').map(r => r.why))];
-      return skips.length ? `the other tiles skip (${skips.map(x => (x === 'input' ? 'inputs short' : x === 'skill' ? 'a skill gate' : x === 'target' ? 'at target' : x === 'locked' ? 'not made now' : x)).join(', ')}): buy a tile or repaint` : 'no tile left for it: buy a tile';
+      const skips = skipWords(w.tiles!);
+      return skips.length ? `the other tiles skip (${skips.join(', ')}): buy a tile or repaint` : 'no tile left for it: buy a tile';
     };
     const unusedText = (w: Wp | null): string => { const u = unused(w); return u > 0.05 ? `; ${u} WP of its work unused, ${why(w!)}` : ''; };
     units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id) && !((b.name === TRAINING || b.name === PIT) && lessonsFor(s, m.id).some(l => l.building === b.name)) && !isLocked(s, m.id)).sort((x, y) => skillOf(s, y, b.name, k) - skillOf(s, x, b.name, k)) // D-0859: a locked Warden stays

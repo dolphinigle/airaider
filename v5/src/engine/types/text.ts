@@ -37,8 +37,9 @@ export interface RunReq extends ReqBase {
   weather?: string;    // D-1114: the quest's one weather in words ("rain"), absent when clear
   foes: string[]; boss: string;
   // foes: E-0387, the fight's own foes (not the boss); a check: its curio's name (place), the reward check (prize) or a hazard (D-1103
-  // point 154) and its kind (D-1114); room: D-1114, the room of the LOCATION the node plays in
-  nodes: ({ kind: 'fight'; boss: boolean; foes?: string[]; room?: string } | { kind: 'check'; skill: string; place?: string; prize?: boolean; endsQuest?: boolean; hazard?: string; room?: string })[];
+  // point 154) and its kind (D-1114); room: D-1114, the room of the LOCATION the node plays in; odds: D-1156, the check's pass chance for
+  // the merc who faces it as a word band (dialogue's ODDS_WORDS)
+  nodes: ({ kind: 'fight'; boss: boolean; foes?: string[]; room?: string } | { kind: 'check'; skill: string; place?: string; prize?: boolean; endsQuest?: boolean; hazard?: string; room?: string; odds?: string })[];
   party: { id: string; name: string; persona: string; speech: string; speechExamples?: string[]; speechExample?: string; traits: string[]; ties?: string[] }[]; // ties: D-1123's blurb for each squadmate with family or a status
   speaking: number[];  // node indices that speak (engine-selected, no gameplay rng): `before` lines; with `after`, the after-lines' nodes
   // D-0599: the departure call, from the run as foreseen: a fact line per speaking node (in `speaking` order), the end in words, and

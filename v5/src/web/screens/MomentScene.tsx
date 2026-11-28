@@ -51,3 +51,17 @@ export function MomentScene({ units, good, marks, speed = 1, testid, small }: { 
     </button>
   );
 }
+
+/**
+ * D-1155 (D-1103 point 642: "things in front page, "yargul: "good new for once"" should show sprite with dialogue bubble instead of
+ * those"): a merc's comment on the Paper, drawn as its small sprite (its own sheet, the idle pose) with the line in a speech bubble beside
+ * it, the tail toward the speaker. The line stays text (readable, selectable); the bubble pops in once, at once under reduced motion.
+ */
+export function SaysLine({ unit, name, line, testid }: { unit: Merc; name: string; line: string; testid?: string }) {
+  return (
+    <div className="says" data-testid={testid}>
+      <span className="says-fig" aria-hidden="true"><Sprite m={unit} pose="idle" name={name} /></span>
+      <p className="says-b"><b>{name.split(' ')[0]}</b> {line}</p>
+    </div>
+  );
+}
