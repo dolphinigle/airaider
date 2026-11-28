@@ -1460,6 +1460,22 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 
 626. **An ability shows its numbers and its mods explain themselves.** The designer, verbatim: "ability should make its mods icons hoverable, also ability should show the damage number (eg 8 every 2s), its dps single target, and its damage type". So wherever an ability is shown (merc card, quest squad, fight), its mods' icons carry a tip (the mod's name and what it does), and the ability shows its hit ("8 every 2s"), its single-target damage a second and its damage type (D-1149).
 
+627. **On the quest board, the quests on top and the map behind.** On D-1146's board (a map band under the header, the cards over its lower edge), the designer, verbatim: "should swap: quests at top, map at back" / "in quest board". So the quest cards come first, at the top of the board, and the map sits behind them as the board's background (the pins and leader lines still match the cards).
+
+628. **The quest's roll moves its reward too.** The designer, playing, verbatim: "dont we have quest reward variance like 10%? how come the rewards are exactly the same at 18 gold?" R96 (point 83) had the quest's one roll move both its foes and its reward ("the variance should also vary the enemy strength, not just the rweard. just a little, e.g., +- 5%"), but the engine rolled only the foes (`P.foes.questRoll`, ±5%), so an easy card's gold sat on its budget's share. Fixed: the reward's budget takes the same roll (`quest/board.ts` `fillRewards`); its mean is 1, so the table's expected pay is unchanged; the loot's own ±10% a draw (D-1098 point 32) stays on top.
+
+629. **No scrolling, above all on the weekly screens.** The designer, verbatim: "in general ui that requires scrolling is bad ui, in particular the ones you do every week like quest board." So a screen fits the window at common desktop sizes without page scrolling, the weekly ones first (the quest board: D-1150); a phone may scroll down, never sideways.
+
+630. **Research is workable for v5.** The designer, verbatim: "research is... fine, but will be fixed in real game. v5 is workable". So the research screen stays as it is in v5 (FT-025 holds the real game's rework).
+
+631. **The map's walk uses sprites.** The designer, verbatim: "the world map thing should use sprite not face cards". So the squad walking on the board's map and home on the reward screen is drawn with the units' sprites (their sheets' frames, facing the way they walk), not the face portraits (D-1150).
+
+632. **One icon per good.** The designer, verbatim: "you have two different icons for clay? whats going on here? the one of the goods list on the left and the one in research screen?" So every web place that shows a good draws its one picture (GoodIcon); the emoji is only the missing file's fallback and the text UI's (D-1151).
+
 633. **Units hold their place before an attack.** The designer, verbatim: "why do most units slide back before attacking? it looks kinda weird." / "fix it". So a unit's figure stays put from idle to its wind-up and then lunges forward (D-1152).
 
+634. **The event banner goes; the Paper carries the week's events.** The designer, verbatim: "remove the notificaiton with the "got it" at top, now that we have the newsboard?" So the event cards at the top of the board and the base are removed; the week's Paper is where events are read, with their Go ▸ (D-1150).
+
 636. **A workplace that needs tiles says so.** The designer, verbatim: "there should be a clear indicator if a workplace needs more tile slots". So a production building whose work runs past its tiles shows it on the base grid, its screen, the End-week preview and the text UI (D-1154).
+
+641. **A supremacist enemy type for each race (todo).** The designer, verbatim: "btw add todo for enemy types: there should be a "supremacist" enemy type for each race, i.e., an enemy type consisting solely of a specific race." and "it corresponds to the factions -- it is used for raids by that faction when your favor is negative w/ them and for quests that lowerse their favor only". Recorded as FT-051.

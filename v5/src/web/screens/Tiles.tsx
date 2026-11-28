@@ -53,7 +53,8 @@ function Tile({ s, b, c, v, auto, onPick }: { s: GameState; b: BuildingState; c:
       {c.state === 'skip' && c.why === 'winter' && <span className="tl-badge" aria-hidden="true">❄️</span>}
       {(c.needs?.length || c.why === 'locked' || c.why === 'skill') ? <span className="tl-badge" aria-hidden="true">⚠️</span> : null}
       {(c.workers.length > 0 || ghost) && <span className="tl-faces">{c.workers.map(id => <Face key={id} s={s} id={id} />)}{ghost && <Face s={s} id={v.away[0]!} ghost />}</span>}
-      {c.caption && <span className="tl-cap">{c.caption}</span>}
+      {/* D-1103 point 632: an out-of-inputs caption draws the inputs' pictures (the engine's caption keeps the emoji for the text UI) */}
+      {c.caption && <span className="tl-cap">{c.state === 'part' && c.needs?.length ? <>⚠ Out of {c.needs.map(g => <GoodIcon key={g} good={g} />)}</> : c.caption}</span>}
       {c.share > 0 && <span className="tl-gauge"><i style={{ width: pct(c.share) }} /></span>}
     </button>
   );

@@ -1,8 +1,8 @@
 // D-1126: the week's paper, the Conditions panel and the calendar, plain and readable (the layout goes to playtest). Each reads the
 // engine's views only (paperView, conditions, yearView); the CLI prints the same reads (paperLines, conditionLines, calendarLines).
 
-import { aheadView, conditions, effectText, nextThreat, paperView, yearView, type AheadCell, type ConditionView } from '../../engine/index';
-import { ScreenHead } from './common';
+import { aheadView, conditions, effectText, eventBanner, nextThreat, paperView, yearView, type AheadCell, type ConditionView } from '../../engine/index';
+import { ScreenHead, eventPath } from './common';
 import type { ScreenProps } from './props';
 import type { Merc } from '../../engine/types';
 import { unitById } from '../look';
@@ -12,8 +12,8 @@ import './paper.css';
 const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
 
 /** The week's paper: front page, this week, coming up, abroad, in the company. */
-export function Paper({ s, cs, send, prefs }: ScreenProps) {
-  const v = paperView(s), speed = prefs.speed;
+export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
+  const v = paperView(s), speed = prefs.speed, banner = eventBanner(s);
   // D-1147: a moment's units for its scene (a merc who has since left has no sprite: the line alone stands)
   const units = (ids: string[] | undefined): Merc[] => (ids ?? []).map(id => unitById(s, id)).filter((m): m is Merc => !!m);
   const pair = v.moment && v.moment.ids.length === 2 ? units(v.moment.ids) : [];
@@ -39,6 +39,8 @@ export function Paper({ s, cs, send, prefs }: ScreenProps) {
             <h4>{f.title} <span className="pp-star">{STAR(f.star)}</span></h4>
             <p>{f.line}{f.gave ? ` ${f.gave}` : ''}</p>
             {f.comment && <p className="pp-comment"><b>{f.comment.name}:</b> “{f.comment.line}”</p>}
+            {/* D-1150 (point 634): the Go ▸ the event banner offered, to the screen its answer points at */}
+            {(() => { const b = banner.find(x => x.id === f.id), path = b && eventPath(s, b); return path ? <button type="button" className="btn small go pp-go" data-testid="paper-go" onClick={() => { for (const c of path) act(c.cmd); }}>Go ▸</button> : null; })()}
           </article>
         ))}
         {v.news.length > 0 && <ul className="pp-list">{v.news.map((n, i) => {

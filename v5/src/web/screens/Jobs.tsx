@@ -7,11 +7,12 @@
 // worker, a swap), or drag it there; each drop is the board's own listed choices (jobdrag.ts planDrop, D-0485), a refused one shows
 // the engine's reason. A '+' clicked with nothing held opens JobSlots' picker. Standing Jobs; display only.
 
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import type { BuildingState, GameState } from '../../engine/types';
 import { buildingKey, type BuildingKey, type BuildingKind } from '../../engine/index';
 import { unstaffedNeeds } from '../../engine/base';
 import { buildingImg } from '../look';
+import { GoodOr } from '../GoodIcon';
 import { Badge, Gauge, ScreenHead, num, tip, type Tone } from '../kit';
 import { Rest, byPos } from './parts';
 import { JobSlots, type SlotHold } from './JobSlots';
@@ -43,7 +44,7 @@ function useFolds(): [Set<string>, (k: string) => void] {
 const outOf = (k: BuildingKey): [number, number] => (k.kind === 'need' ? [k.wp, k.lastWp] : [k.value, k.last]);
 
 /** The tile's thumbnail: the step's art, the building's key icon while the file is missing. */
-function Thumb({ b, icon }: { b: BuildingState; icon: string }) {
+function Thumb({ b, icon }: { b: BuildingState; icon: ReactNode }) {
   const src = buildingImg(b.name, b.tier), [bad, setBad] = useState('');
   return <span className="jt-pic" aria-hidden="true">{bad === src ? <span className="jt-noart">{icon}</span> : <img src={src} alt="" draggable={false} onError={() => setBad(src)} />}</span>;
 }
@@ -54,10 +55,10 @@ function Thumb({ b, icon }: { b: BuildingState; icon: string }) {
  */
 function Tile({ s, b, k, cs, send, hold, short, scale }: { s: GameState; b: BuildingState; k: BuildingKey; hold: SlotHold; short: string[] | null; scale: number } & Pick<ScreenProps, 'cs' | 'send'>) {
   const [value, last] = outOf(k);
-  const label = <span className="jt-out">{k.kind === 'housing' ? `${k.value}/${k.slots}` : num(value)}<span className="jt-u" aria-hidden="true">{k.icon}</span></span>;
+  const label = <span className="jt-out">{k.kind === 'housing' ? `${k.value}/${k.slots}` : num(value)}<span className="jt-u" aria-hidden="true"><GoodOr good={k.good} icon={k.icon} /></span></span>;
   return (
     <div className={`jt${short ? ' short' : ''}`} data-testid="job-tile" data-building={b.name}>
-      <Thumb b={b} icon={k.icon} />
+      <Thumb b={b} icon={<GoodOr good={k.good} icon={k.icon} />} />
       <span className="jt-head">
         <b className="jt-name">{b.name}</b>
         {short && <Badge kind="short" tip={short} />}

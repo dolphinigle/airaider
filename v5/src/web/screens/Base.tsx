@@ -9,11 +9,11 @@ import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent, ty
 import type { BuildingState, Choice, Command, GameEvent, GameState } from '../../engine/types';
 import { BUILDINGS, DREADS, JOBS } from '../../engine/data';
 import type { SkillName } from '../../engine/data/content';
-import { GoodIcon } from '../GoodIcon';
+import { GoodIcon, GoodOr } from '../GoodIcon';
 import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, baseBiomeLine, needName, nodeRecipes, inventoryLine, inventoryOpen, starCap, awayIds, basePlots, buildCost, buildable, buildingKey, buildingTree, laneOf, costView, eventBanner, relicIn, skillGlyph, slotOpen } from '../../engine/index';
 import { buildingImg, byId, findChoice, unitById } from '../look';
 import { Badge, Chip, Drawer, IconBtn, NodeCard, PortraitCard, Slot, num, tip, useNarrow, type BadgeSpec, type NodeState } from '../kit';
-import { EventBannerBox, LibraryGuide, RecipeNote } from './common';
+import { LibraryGuide, RecipeNote } from './common';
 import { Rest } from './parts';
 import type { DropAt } from './jobdrag';
 import { useTrayDrag } from '../tray/drag';
@@ -72,7 +72,7 @@ function OutputChip({ s, b }: { s: GameState; b: BuildingState }) {
   const k = buildingKey(s, b.name);
   if (k.kind === 'none') return null;
   const n = k.kind === 'need' ? (k.serves ? '✓' : '❗') : k.kind === 'housing' ? `${k.value}/${k.slots}` : num(k.value);
-  return <Chip size="sm" icon={k.icon} n={n} short={k.kind === 'need' && !k.serves} tone={k.kind === 'prestige' ? 'prestige' : 'plain'} tip={k.tip} />;
+  return <Chip size="sm" icon={<GoodOr good={k.good} icon={k.icon} />} n={n} short={k.kind === 'need' && !k.serves} tone={k.kind === 'prestige' ? 'prestige' : 'plain'} tip={k.tip} />;
 }
 
 /** D-0637: a cell's faces stay on one row over its art: the most faces whose row fits the cell (a 64 px face, the next ones overlapping
@@ -313,7 +313,6 @@ export function BaseGrid({ s, cs, send, act, toast }: ScreenProps) {
     <section className="screen bscreen">
       <div className="bguide"><LibraryGuide s={s} cs={cs} send={send} /></div>
       <p className="note" data-testid="base-biome">🗺️ {baseBiomeLine(s)}</p>
-      <EventBannerBox s={s} cs={cs} send={send} />
       <div className="bwrap">
         <nav className="bdoors" data-testid="doors" aria-label="Doors">
           {doors.map(d => <span key={d.id} className="door" data-door={d.id}><IconBtn icon={d.icon} tip={[d.label]} c={d.c} send={send}

@@ -18,6 +18,7 @@ import type { GameState, Merc, Run as RunT } from '../../engine/types';
 import { BATTLE_ITEM, itemGlyph, typeLabel } from '../../engine/data';
 import { checkPreview, checkStakeText, choices, downCostText, dropWords, nextFight, placeText, restClear } from '../../engine/index';
 import { SKILL_ICON, byId, cap, mercImg, pct } from '../look';
+import { GoodOr } from '../GoodIcon';
 import { Face } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
 import { preloadVoices, speak } from '../voice';
@@ -25,7 +26,7 @@ import { ModChips, TypeChips } from './parts';
 import type { ScreenProps } from './props';
 import { SkillIcon } from '../SkillIcon';
 import { StageView, foeSheet, mercSheet, type Quality, type Stage, type StageBeat } from '../stage';
-import { chimeOf, newMemo, nodeHour, nodeRoom, planNode, questAssets, type BossView, type CheckView, type LootFrom, type LootPiece, type QItem, type UiStep } from '../quest/beats';
+import { chimeOf, newMemo, nodeHour, nodeRoom, planNode, questAssets, type BossView, type CheckView, type LootFrom, type LootPiece, type QItem, type UiStep, pieceHtml } from '../quest/beats';
 import { stageSound } from '../quest/sound';
 import './run.css';
 
@@ -85,7 +86,7 @@ const PathBar = memo(function PathBar({ s, run, at, ended, lost }: { s: GameStat
 });
 
 function Piece({ p, lost }: { p: LootPiece; lost?: boolean }) {
-  return <span className={`r-ld qp-piece rc-${p.rc}${lost ? ' lost' : ''}`} data-testid={lost ? 'run-loot-lost' : 'run-loot-item'}><span className="qp-pi" aria-hidden="true">{p.icon}</span>{p.label}</span>;
+  return <span className={`r-ld qp-piece rc-${p.rc}${lost ? ' lost' : ''}`} data-testid={lost ? 'run-loot-lost' : 'run-loot-item'}><span className="qp-pi" aria-hidden="true"><GoodOr good={p.good} icon={p.icon} /></span>{p.label}</span>;
 }
 
 /** The check panel (point 13, E-0394): the checker's face, skill, level against the quest's, the odds bar, the stake; the needle sweeps on the roll. */
@@ -268,7 +269,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
       fx.appendChild(row);
       const els = pieces.map((p, k) => {
         const el = document.createElement('span'); el.className = `qp-li rc-${p.rc}`;
-        el.innerHTML = `<span class="qp-lglow"></span><span class="qp-lic">${p.icon}</span><span class="qp-lnm"></span>`;
+        el.innerHTML = `<span class="qp-lglow"></span><span class="qp-lic">${pieceHtml(p)}</span><span class="qp-lnm"></span>`;
         el.querySelector('.qp-lnm')!.textContent = p.label;
         row.appendChild(el);
         const s0 = src[k % Math.max(1, src.length)] ?? o, r = el.getBoundingClientRect();
@@ -282,7 +283,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting }: ScreenProp
         await sleep(k * 150);
         const p = pieces[k]!, r = el.querySelector('.qp-lic')!.getBoundingClientRect();
         el.style.opacity = '0';
-        await fly(p.icon, `rc-${p.rc}`, { x: r.left + r.width / 2, y: r.top + r.height / 2 }, p.gold != null ? goldRef.current : bagRef.current, 700, 44);
+        await fly(pieceHtml(p), `rc-${p.rc}`, { x: r.left + r.width / 2, y: r.top + r.height / 2 }, p.gold != null ? goldRef.current : bagRef.current, 700, 44);
         stageSound({ name: chimeOf(p), kind: 'once' });
         setBag(b => ({ ...b, gold: b.gold + (p.gold ?? 0), pieces: p.gold != null ? b.pieces : [...b.pieces, p] }));
         bagRef.current?.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.05)', boxShadow: '0 0 0 3px var(--gold-l)', offset: 0.4 }, { transform: 'scale(1)' }], { duration: 400, easing: 'ease' }); // the bag bumps

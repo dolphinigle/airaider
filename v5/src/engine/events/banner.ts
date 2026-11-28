@@ -19,7 +19,7 @@ export interface EventBanner {
   chips: EventChip[];
 }
 
-export interface EventChip { icon: string; text: string; tone: 'good' | 'bad' }
+export interface EventChip { icon: string; good?: string; text: string; tone: 'good' | 'bad' } // good: the good the icon stands for (the GUI draws its picture, D-1103 point 632)
 
 const pct = (x: number): string => `${x < 0 ? '−' : '+'}${Math.round(Math.abs(x) * 100)}%`;
 const FOES = '⚔️', MARKET = '🛒', UNKNOWN = '🎟️';
@@ -39,10 +39,10 @@ function targetOf(s: GameState, e: CondEffect | undefined, id: string): EventBan
   }
 }
 function chipsOf(s: GameState, e: CondEffect | undefined, weeks: number, p: PostedEvent): EventChip[] {
-  const tone: EventChip['tone'] = p.good === false ? 'bad' : 'good', c = (icon: string, text: string): EventChip => ({ icon, text, tone });
+  const tone: EventChip['tone'] = p.good === false ? 'bad' : 'good', c = (icon: string, text: string, good?: string): EventChip => ({ icon, ...(good ? { good } : {}), text, tone });
   const wk = c('📅', `${weeks} wk`), gave = EVENT_BY_ID[p.id]?.give;
   if (!e) {
-    if (gave?.kind === 'goods') { const m = /^(\d+) (.+) added to the stock\.$/.exec(p.gave ?? ''); return [m ? c(goodGlyph(m[2]!), `+${m[1]} ${m[2]}`) : c('📦', '+goods')]; }
+    if (gave?.kind === 'goods') { const m = /^(\d+) (.+) added to the stock\.$/.exec(p.gave ?? ''); return [m ? c(goodGlyph(m[2]!), `+${m[1]} ${m[2]}`, m[2]) : c('📦', '+goods')]; }
     if (gave?.kind === 'item') return [c('🧪', '+1 consumable')];
     if (gave?.kind === 'favour') return [c('🤝', '+favour')];
     if (gave?.kind === 'recruits') return [c(UNKNOWN, `+${gave.n} recruits`)];
@@ -51,7 +51,7 @@ function chipsOf(s: GameState, e: CondEffect | undefined, weeks: number, p: Post
     return [];
   }
   switch (e.kind) {
-    case 'output': { const b = s.base.buildings[e.building], made = b ? unlockedGoods(s, b) : BUILDINGS[e.building]?.base.goods ?? []; return [c(made[0] ? goodGlyph(made[0]) : RESOURCE_GLYPH.work, `${e.building} ${pct(e.pct)}`), wk]; }
+    case 'output': { const b = s.base.buildings[e.building], made = b ? unlockedGoods(s, b) : BUILDINGS[e.building]?.base.goods ?? []; return [c(made[0] ? goodGlyph(made[0]) : RESOURCE_GLYPH.work, `${e.building} ${pct(e.pct)}`, made[0]), wk]; }
     case 'drain': return [c(NEED_GLYPH[e.need] ?? '📦', `×${e.mult} use`), wk];
     case 'free': return [c(NEED_GLYPH[e.need] ?? '📦', 'Free'), wk];
     case 'marketClosed': return [c(MARKET, 'Closed'), wk];

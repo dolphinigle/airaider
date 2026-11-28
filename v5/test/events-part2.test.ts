@@ -78,9 +78,10 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     const m = s.roster.mercs[0]!;
     expect([15, 16, 20, 23, 24].map(w => moodletRows(m, w).find(r => r.kind === 'raided')?.points ?? 0)).toEqual([0, -10, -5, -1.25, 0]);
     // point 515: a poor company pays it all, into debt
-    const p = raidReady(3, 12); threatStart(p, []); p.gold = 40; p.week = 15; eventsWeek(p, [], []);
-    expect(p.gold).toBe(40 - RAIDED_TAKE);
-    expect(posts(p, /^threat\.raided$/)[0]!.line).toBe(`The raiders came unopposed and took ${RAIDED_TAKE} gold (the company held 40: it is ${RAIDED_TAKE - 40} gold in debt). Everyone is Raided (−10 Morale points, fading over 8 weeks).`);
+    // D-1103 point 628: the take is 40 on the rolled pay, so the poor company holds 30 (40 would just cover it)
+    const p = raidReady(3, 12); threatStart(p, []); p.gold = 30; p.week = 15; eventsWeek(p, [], []);
+    expect(p.gold).toBe(30 - RAIDED_TAKE);
+    expect(posts(p, /^threat\.raided$/)[0]!.line).toBe(`The raiders came unopposed and took ${RAIDED_TAKE} gold (the company held 30: it is ${RAIDED_TAKE - 30} gold in debt). Everyone is Raided (−10 Morale points, fading over 8 weeks).`);
   });
   it('sent on: lost, it lands at once; won, it pays as usual and nothing lands', () => {
     const lost = raidReady(3, 12); threatStart(lost, []);
@@ -282,10 +283,10 @@ describe('D-1127 text-playable: the threat card on the board and the paper', () 
 
 // ------------------------------------------------------------ the golden values (fixed seeds)
 const RAID_NEXT = 23; // week 12 + int(10, 14) on the threats' stream (point 515)
-const RAID_LINE = 'THREAT RAID: due in 3 weeks, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 36-54 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)';
-const RAID_RANGE: [number, number] = [36, 54];
-const RAIDED_TAKE = 42; // its pay 18 x 2.33
-const RAIDED_LINE = 'The raiders came unopposed and took 42 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';
+const RAID_LINE = 'THREAT RAID: due in 3 weeks, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 34-51 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)';
+const RAID_RANGE: [number, number] = [34, 51]; // D-1103 point 628: the card's pay is its budget 18 x its own roll 0.958 = 17 (was 36-54 on 18, unrolled)
+const RAIDED_TAKE = 40; // its pay 17 (budget 18 x the quest's roll 0.958, D-1103 point 628) x 2.33
+const RAIDED_LINE = 'The raiders came unopposed and took 40 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';
 const DEBT_COUNTS = [360, 26, 13]; // 26 cards in 360 weeks (1 in 15 of the weeks with none up: D-1129, R113; was 24 at 1 in 18), 13 with the weird mod
 const SOLO_N = 37;
 const SOLO_FIRST: [number, string, string][] = [[2, 'solo.comrade', 'm3'], [3, 'solo.comrade', 'm1'], [7, 'solo.comrade', 'm2'], [8, 'solo.comrade', 'm3']];
@@ -294,8 +295,8 @@ const MOMENT_PAPER: string[] = ['MOMENT OF THE WEEK (Hugh Blackwell and Ines Ash
 const MOOD_COUNTS = [596, 64, 50]; // 114 in 596 weeks: one every 5.2 (D-1144: the new opening moves the fixed seed's draws; was 64 / 52)
 const STANDING_LINE = 'Elven Woods favour reached 20: their quests and requests open; their free lane: a 2½★ unit of their people every 10.5 weeks, or a blueprint.';
 const RAID_PAPER: string[] = [
-  `  [BAD] Raiders Sighted ★★★: Bandits are gathering to raid the fort. Their camp is on the board ("Raiders' camp at the robbers' woods"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 36-54 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks).`,
-  `  Y2 Summer 1 (in 3 weeks): Deadline: Raiders' camp at the robbers' woods: if left or lost: the raiders take 36-54 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)`,
+  `  [BAD] Raiders Sighted ★★★: Bandits are gathering to raid the fort. Their camp is on the board ("Raiders' camp at the robbers' woods"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 34-51 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks).`,
+  `  Y2 Summer 1 (in 3 weeks): Deadline: Raiders' camp at the robbers' woods: if left or lost: the raiders take 34-51 gold (2-3x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks)`,
 ];
 const COMPANY_NOTICES: string[] = [
   "co.skill_star notice 2 p2: Ines Ashford's Nature reached 2★.",

@@ -75,7 +75,7 @@ export type KeyKind = 'need' | 'goods' | 'prestige' | 'housing' | 'service';
 /** What a building's one key number is, in its own unit (research-screen.md "The WP gauge"): a need a merc, goods a week, the ◆ it
  *  holds, rooms or cells, and for a Quests building what its work raises (quest pay, a recruit's or an Unknown's mean
  *  star, a lesson's XP, the Broker's gold). Never "work" or "WP". */
-export interface KeyInfo { kind: KeyKind; label: string; icon: string; unit: string }
+export interface KeyInfo { kind: KeyKind; label: string; icon: string; unit: string; good?: string } // good: a goods key's good (the GUI draws its picture, D-1103 point 632)
 const SERVICE_KEY: Record<string, Omit<KeyInfo, 'kind'>> = {
   'War Room': { label: 'quest pay', icon: '🪙', unit: '% more' }, // D-1019: its Effectiveness raises the reward budget
   Inn: { label: 'recruit ★', icon: '⭐', unit: 'on average' },
@@ -89,7 +89,7 @@ export function keyInfo(name: string): KeyInfo {
   const need = NEED_OF[name];
   if (need) return { kind: 'need', label: needName(need), icon: NEED_GLYPH[need] ?? RESOURCE_GLYPH.morale, unit: isDread(need) ? 'a thrall' : 'a merc' };
   if (isHousing(name)) return { kind: 'housing', label: name === 'Dormitory' ? 'rooms' : 'cells', icon: name === 'Dormitory' ? RESOURCE_GLYPH.room : RESOURCE_GLYPH.cell, unit: '' };
-  if (isProduction(name)) return { kind: 'goods', label: 'goods', icon: goodGlyph(BUILDINGS[name]?.base.goods[0] ?? ''), unit: 'a week' };
+  if (isProduction(name)) { const g = BUILDINGS[name]?.base.goods[0]; return { kind: 'goods', label: 'goods', icon: goodGlyph(g ?? ''), unit: 'a week', ...(g ? { good: g } : {}) }; }
   if (isPrestigeBuilding(name)) return { kind: 'prestige', label: 'Prestige', icon: RESOURCE_GLYPH.prestige, unit: '' };
   return { kind: 'service', ...(SERVICE_KEY[name] ?? { label: 'output', icon: '⚙️', unit: 'a week' }) };
 }
@@ -219,6 +219,7 @@ export interface RNode {
   row: number;             // 0 the Build row, 1-3 the named steps, 4 the gold row
   name: string;            // the roleplaying name
   icon: string;            // a glyph stand-in (a step's picture is the building's art at `tier`)
+  good?: string;           // an item node's good: the GUI draws its picture (D-1103 point 632)
   tier: number | null;     // a step or Build: the picture's tier
   flavour: string | null;  // one sentence, no fact
   effect: REffect;
@@ -413,7 +414,7 @@ function itemNode(s: GameState, name: string, label: string, goods: string[], ti
   const cond = !goods.length ? '' : durable ? ` · ${goods[0]} lasts` : ` while ${list(goods)} ${goods.length > 1 ? 'are' : 'is'} in stock`;
   const gn = built ? goodsNote(s, goods) : { note: null, sources: [] };
   return {
-    key: `item:${label}`, building: name, branch: 'extra', row: 0, name: namesOf(name).items?.[label] ?? label, icon: goods[0] ? goodGlyph(goods[0]) : NEED_GLYPH[need] ?? '✨', tier: null, flavour: null,
+    key: `item:${label}`, building: name, branch: 'extra', row: 0, name: namesOf(name).items?.[label] ?? label, icon: goods[0] ? goodGlyph(goods[0]) : NEED_GLYPH[need] ?? '✨', ...(goods[0] ? { good: goods[0] } : {}), tier: null, flavour: null,
     effect: { lever: 'base', scope: `need:${need}`, amount: pts, unit: 'points', cond: goods.length ? (durable ? 'lasts' : 'stock') : null, opens: [], raises: [itemRaise(need, tier)] },
     line: `${raisesText([itemRaise(need, tier)])} ${unit}${cond}`, state: built ? 'owned' : 'locked', repeat: false, copies: built ? 1 : 0, max: 1, cost: null, chips: [], choice: null, cmd: null,
     gate: built ? null : 'comes with Build', why: built ? [] : ['Comes with Build'], ...gn, idle: !!gn.note, goals: goalsOf(name), recipes: [], recipeLine: '',
@@ -566,7 +567,7 @@ function makeTree(s: GameState, name: string): RTree {
   const tier = b?.tier ?? 0, k = keyInfo(name);
   return {
     building: name, lane: laneOf(name), icon: nm.icon, role: nm.role, state: st, tier, stepName: stepName(name, Math.max(1, tier)),
-    key: { ...k, ...(k.kind === 'goods' && mainGood(s, name) ? { icon: goodGlyph(mainGood(s, name)!) } : {}), value: keyValue(s, name), atTarget: atTarget(s, name) }, rows: rows.filter(r => r.step || r.nodes.length || r.tier === 1), gold,
+    key: { ...k, ...(k.kind === 'goods' && mainGood(s, name) ? { icon: goodGlyph(mainGood(s, name)!), good: mainGood(s, name)! } : {}), value: keyValue(s, name), atTarget: atTarget(s, name) }, rows: rows.filter(r => r.step || r.nodes.length || r.tier === 1), gold,
     ready: all.filter(n => n.state === 'ready').length, parent: parentRes[0] ?? null,
     children: RESEARCH.sections.flatMap(sec => sec.nodes.filter(x => x.parents.includes(name)).map(x => x.id)),
     gate: st === 'locked' ? `after ${lockedGate ?? 'its parent'}` : null,

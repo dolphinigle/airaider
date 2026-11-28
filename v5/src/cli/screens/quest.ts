@@ -2,7 +2,7 @@
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardText, rareDrops, starText, targetingOpen, ticketShown, stallFamilies, stallGoods, stallUnit, placeTier, marketClosed, isHalt, projectDims, placeBonus, slotName, unplacePreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, questRoute, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
+import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardBudget, rewardText, rareDrops, starText, targetingOpen, ticketShown, stallFamilies, stallGoods, stallUnit, placeTier, marketClosed, isHalt, projectDims, placeBonus, slotName, unplacePreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, questRoute, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { foeText, makeFoes, HAZARD_WORD, hazardText, placeText, roomName } from '../../engine/index';
 import { threatLine } from '../../engine/events';
@@ -55,7 +55,7 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
     ...factionCard(s, q), // D-1124: who brought it, its weird mod and the free favour it pays
     // E-0387: each fight's foes as dealt: name, version and archetype, ability, mods, HP and hit
     ...q.nodes.flatMap((n, k) => (n.kind === 'fight' ? [`     node ${k + 1} foes: ${makeFoes(q, k).map(foeText).join(' | ')}`] : [])),
-    `     mods: ${modChips(q).map(c => `${c.mod} (${c.text})`).join(' · ') || 'none'} · budget ${q.budget}`, // R99: the counter mods, on every foe, no stars
+    `     mods: ${modChips(q).map(c => `${c.mod} (${c.text})`).join(' · ') || 'none'} · budget ${rewardBudget(q)}`, // R99: the counter mods, on every foe, no stars; the budget as paid, with the quest's roll (D-1103 point 628)
     `     REWARD on a win: ${rewardText(q)} (the reward check's prize if passed; the fights' gold as won, the rest at the treasure after the last fight; gold × the squad's CHA)`,
     ...(q.conds?.length ? [`     CONDITIONS: ${q.conds.join(', ')}: ${[q.foeMult ? `foes ×${q.foeMult}` : '', q.rewardMult ? `rewards ×${q.rewardMult}` : '', q.goldMult ? `gold ×${q.goldMult}` : ''].filter(Boolean).join(', ') || 'see the paper'}`] : []), // D-1126: the card's "why"
     `     INJURY: ${downCostText(q)} (a held kind stacks a star over; a bed heals it for that fee)`, // D-1112
