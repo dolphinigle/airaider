@@ -7,7 +7,7 @@
 export const P = {
   // ------------------------------------------------------------ the opening (loop.md "The opening", D-0309; balance.md "Starting state")
   start: {
-    gold: 260, // balance-numbers.md "simulation": the lowest point of T1's gold on the opening simulation (D-1144, R118; the reward check booked passed, R101); was 250
+    gold: 150, // TEMPORARY (D-1103 point 623): the playtest's quick fix, the cushion for the stall after the Market (the paper writes 115); // balance-numbers.md "simulation": the lowest point of T1's gold on the opening simulation (D-1144, R118; the reward check booked passed, R101); was 260
     // D-0452: one tier-1 ration good per basic need (data RATION_GOOD), a clock that runs down on purpose. Placeholders for the balancer
     // (BT-005, BT-006): a ration is P.morale.basketQ (0.15) a merc a week, so the 3 starters draw 0.45 of each a week: vegetables and
     // water about 4 weeks (they run out first: mercs leave over them), herbs and linen about 7; wood is the 6 WP build wood
@@ -22,7 +22,7 @@ export const P = {
     // rations); wood (the builds) and herbs (the wounded) stay
     // D-1136 PLACEHOLDER (the paper pass re-derives the opening): every T1 cost now pays half its WP in clay (Yard, Halls) or stone (Works),
     // which no starting building makes; each starts at half of wood's row so the first purchases can be paid
-    stock: { vegetables: 39.82, water: 32.77, wood: 35.15, herbs: 0, linen: 0, clay: 4.55 } as Record<string, number>, // balance-numbers.md "simulation": each basic good's and T1 building material's lowest point over T1 on the opening simulation, every biome, a fixed point from the written stock (D-1144, R118, R24-R26)
+    stock: { vegetables: 13, water: 9, wood: 12, herbs: 0, linen: 0, clay: 3 } as Record<string, number>, // TEMPORARY (D-1103 point 623, the designer: "yes apply now"): the quick fix for the playtest, the simulation's draw until the Market stands (week 7), gold the cushion after; to be derived after the playtest (the paper writes { vegetables: 3.48, water: 2.91, wood: 10, clay: 2.82 }) // balance-numbers.md "simulation": each basic good's and T1 building material's lowest point over T1 on the opening simulation, every biome, a fixed point from the written stock (D-1144, R118, R24-R26)
     starters: 3,             // D-0298: 3 starter mercs
     // D-0464 item 6, D-0466: the player's character (first in the roster) rolls with a Guaranteed 4★ combat skill lean (was a 4★ unit);
     // the other starters are plain recruits (no leans). D-0561 item 3: the lean's class is Melee, Ranged or Magic, never Spirit (D-0556 item 12)

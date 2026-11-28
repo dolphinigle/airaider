@@ -296,22 +296,26 @@ describe('D-1123 a seeded game: the week step', () => {
     // so its hires and ties differ from week 12: Edda Rook joins the ties, and the late notices move
     // D-1144 (the opening simulation's opening: more stock and gold, 3 rooms at build, the manpower limit +1, the grace pool, the T1 costs in wood
     // (+ clay), the tier step at the peak row): seed 2's company and its squads differ from week 6; Orla Holt joins the ties
+    // D-1103 point 623 (the playtest's temporary opening, 13 vegetables / 9 water / 12 wood / 3 clay / 150 gold): seed 2's company and its ties move again
     expect(ties).toEqual([
-      '6 Pell Fallow and Lian Zhao became friends (a good time at the base).',
-      '6 Pell Fallow and Gale Vale became friends (a good time at the base).',
-      '9 Lian Zhao and Orla Holt became friends (a good time at the base).',
-      '10 Pell Fallow and Gale Vale became good friends (a good time at the base).',
-      '10 Lian Zhao and Gale Vale became rivals (a bad time at the base).',
-      '15 Pell Fallow and Lian Zhao drifted apart.',
-      '15 Lian Zhao and Gale Vale buried the hatchet (a good time at the base).',
-      '17 Pell Fallow and Gale Vale became good friends (a good time at the base).',
-      '26 Gale Vale and Pell Fallow fell in love.',
+      "5 Pell Fallow and Lian Zhao became friends (a good time at the base).",
+      "6 Pell Fallow and Gale Vale became friends (a good time at the base).",
+      "8 Lian Zhao and Gale Vale became rivals (a bad time at the base).",
+      "12 Pell Fallow and Gale Vale became good friends (a good time at the base).",
+      "15 Lian Zhao and Gale Vale buried the hatchet (a good time at the base).",
+      "16 Pell Fallow and Tamsin Blackwell became friends (a good time at the base).",
+      "18 Pell Fallow and Tamsin Blackwell drifted apart.",
+      "19 Pell Fallow and Lian Zhao drifted apart.",
+      "19 Lian Zhao and Tamsin Blackwell became friends (a good time at the base).",
+      "22 Pell Fallow and Tamsin Blackwell became friends (a good time at the base).",
+      "30 Pell Fallow and Takeshi Sato became friends (a good time at the base).",
     ]);
     // D-1144 (the new opening): no tie is posted in week 30, and m1 holds two ties at week 30
-    expect(s.report!.company ?? []).toEqual([]);
+    expect(s.report!.company ?? []).toEqual(['★★ Pell Fallow and Takeshi Sato became friends (a good time at the base).']);
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      'lover of Gale Vale · 100 · 7 · good at the base (week 30)',
-      'on good terms with Cecily Crane · 17 · -2 · good at the base (week 29)',
+      "good friend of Gale Vale · 59 · 6 · good at the base (week 30)",
+      "friend of Takeshi Sato · 25 · -6 · good at the base (week 30)",
+      "on bad terms with Lian Zhao · -8 · -4 · bad at the base (week 30)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

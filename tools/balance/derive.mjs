@@ -870,7 +870,10 @@ function deriveOnce(C) {
   // need buildings land a level apart (herbs at Lv 3, linen at Lv 5).
   // D-1144: the opening simulation's arguments (tools/balance/opening.mjs); it runs on the written thresholds below and checks them (R118)
   const simBase = () => ({ C, row, X1, rungs: pr.rungs, manpowerBase: pr.manpowerBase, priceT1: D.cost.row[0], weeksAt: L => Math.round(D.weeks[L - 1] * 100) / 100,
-    treePer: D.treePer[0], stepT1: D.stepT1, stepPrice: D.cost.tierStep[0], mixT1: D.matMix[0], bonusKG: C.P.prestige.bonusK?.Garden ?? 102, val, needGood: NEED_GOOD, needBuilding: C.needBuilding, matsAt, bonusK: Math.round(pr.held[11]), wagePerW, roomCaps: D.roomCaps, endWeek: Math.ceil(D.reach[T.TIER_START[1] - 1] + 1e-9) + 8, lowUntil: Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9) });
+    treePer: D.treePer[0], stepT1: D.stepT1, stepPrice: D.cost.tierStep[0], mixT1: D.matMix[0], bonusKG: C.P.prestige.bonusK?.Garden ?? 102, val, needGood: NEED_GOOD, needBuilding: C.needBuilding, matsAt, bonusK: Math.round(pr.held[11]), wagePerW, roomCaps: D.roomCaps, endWeek: Math.ceil(D.reach[T.TIER_START[1] - 1] + 1e-9) + 8,
+    // R24 (D-1045, D-1100 point 8: "we are OK with early games (level 1-2) being "negative" ... covered by starting goods"; D-1103 point 623: "wasnt the
+    // logic/mathing is that, it is only a deficit up to level 3?"): the opening holds the lows until Lv 3 is reached, not T1's whole run
+    lowUntil: Math.ceil(D.reach[2] + 1e-9), t1End: Math.ceil(D.reach[T.TIER_START[1] - 1] - 1e-9) });
   mo.getsAt = [0, 0, ...LEVELS.slice(1).map(L => T.POINTS_PER_WP * mo.gets[L - 2])];
   // D-1132 (D-1103 point 504, the designer: "its fine. if neede you can give 1-2 morale leeways to the leveling requirements"): the
   // leeway. The walkthrough's merc sits within a Morale of most thresholds (the hull touches them), so one everyday moodlet against it
@@ -909,7 +912,7 @@ function deriveOnce(C) {
     const sim = (D.sim = { ...runs[0], byBiome: runs.map(r => r.lo), stock: units, lowUnits, gold: g0 });
     // the same plan with the reward check at the engine's odds (section 6 point 7), from the written opening: its gold
     { const od = simulate({ ...simArgs, stock0: Object.fromEntries(goodsL.map(g => [g, units[g] * val(g)])), gold0: g0, atOdds: true }), at = w => od.weeks.find(x => x.week === w);
-      sim.odds = { low: Math.min(...od.weeks.filter(w => w.week <= simArgs.lowUntil).map(w => w.gold)), end: at(simArgs.lowUntil)?.gold ?? null, passed: at(simArgs.lowUntil) ? runs[0].weeks.find(x => x.week === simArgs.lowUntil).gold : null }; }
+      sim.odds = { low: Math.min(...od.weeks.filter(w => w.week <= simArgs.t1End).map(w => w.gold)), end: at(simArgs.t1End)?.gold ?? null, passed: at(simArgs.t1End) ? runs[0].weeks.find(x => x.week === simArgs.t1End).gold : null }; }
     D.start.raised = Object.fromEntries(goodsL.map(g => [g, units[g] > (lowUnits[g] ?? 0) + 1e-9 && !(g === 'wood' && units[g] === T.START_WOOD)])); // R26 on the simulation (the audit)
     // the written opening (start.stock: the goods the engine starts with; flax, a Farm yield's own good, is not one) and the T1 ledgers' checks read the simulation
     const written = Object.fromEntries(Object.entries(units).filter(([g]) => D.ledgerGoods.includes(g)));
