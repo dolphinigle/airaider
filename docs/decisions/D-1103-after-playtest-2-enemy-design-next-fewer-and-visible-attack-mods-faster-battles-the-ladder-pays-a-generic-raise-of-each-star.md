@@ -1475,3 +1475,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 633. **Units hold their place before an attack.** The designer, verbatim: "why do most units slide back before attacking? it looks kinda weird." / "fix it". So a unit's figure stays put from idle to its wind-up and then lunges forward (D-1152).
 
 634. **The event banner goes; the Paper carries the week's events.** The designer, verbatim: "remove the notificaiton with the "got it" at top, now that we have the newsboard?" So the event cards at the top of the board and the base are removed; the week's Paper is where events are read, with their Go ▸ (D-1150).
+
+641. **A supremacist enemy type for each race (todo).** The designer, verbatim: "btw add todo for enemy types: there should be a "supremacist" enemy type for each race, i.e., an enemy type consisting solely of a specific race." and "it corresponds to the factions -- it is used for raids by that faction when your favor is negative w/ them and for quests that lowerse their favor only". Recorded as FT-051.
