@@ -20,7 +20,7 @@ import { makeFoes } from '../fight';
 import { hazardOf, questDrops, roomName, weatherWord } from '../quest/board';
 import { seedRng } from '../rng';
 import {
-  ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, ABILITY_WORDS, RELIC_SUBTYPES, CLASS_RULE, ELEMENT_STYLE, FOE_ABILITIES, isBattleSkill, isPassive, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, raceForAi, typeLabel,
+  ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, ABILITY_WORDS, RELIC_SUBTYPES, CLASS_RULE, ELEMENT_STYLE, FOE_ABILITIES, isBattleSkill, isPassive, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, raceForAi, typeLabel, LEDGER, quartersPool,
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
@@ -176,6 +176,12 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
   };
 }
 
+/** D-1145: the tiers with a merc's own Quarters goods, and an answer's key for each, a word (the prompt has no digit, D-0278); Merc.quarters keys them "2"-"4" */
+export const QUARTERS_TIERS = [2, 3, 4] as const;
+const QUARTERS_KEY: Record<string, string> = { 2: 'simple', 3: 'fine', 4: 'rich' };
+export const quartersKey = (t: number | string): string => QUARTERS_KEY[String(t)] ?? `tier${t}`;
+const quartersAnswer = (q: Record<string, string[]>): Record<string, string[]> => Object.fromEntries(QUARTERS_TIERS.map(t => [quartersKey(t), [...(q[t] ?? [])]]));
+
 /** D-0298, D-0304, D-0309: a met Stranger (roster's reveal) or a starter (fixed: the engine's skill picks stand, as v4's). */
 export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
   const d = m.deal;
@@ -202,7 +208,9 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
     archetypes: unitArchetypes(s.seed, m), // D-0619
     // D-0614, D-0622: a merc's greeting is dealt whether it gives the name (about half); a captive has no greeting (D-0613)
     ...(m.captive ? {} : { named: hash(`${key}:named`) % 2 === 0 }),
-    fallback: { name: m.name, persona: m.persona ?? '', archetypes: m.archetypes ?? [], voice: m.voice ?? m.archetypes?.[0] ?? '', speech: m.speech ?? '', speechExamples: voiceExamples(m), bio: m.backstory, greeting: greetingOf(s, m), work: d.picked.work, battle: d.picked.battle, room: m.wants[0]?.value ?? '' },
+    // D-1145 (D-1103 point 613): a merc's own Quarters goods ride this call (no call of their own); a captive keeps its seeded deal (its room is a cell)
+    ...(m.captive || m.thrall || !m.quarters ? {} : { quarters: { n: LEDGER.quarters.picks, pools: Object.fromEntries(QUARTERS_TIERS.map(t => [String(t), quartersPool(t)])) } }),
+    fallback: { name: m.name, persona: m.persona ?? '', archetypes: m.archetypes ?? [], voice: m.voice ?? m.archetypes?.[0] ?? '', speech: m.speech ?? '', speechExamples: voiceExamples(m), bio: m.backstory, greeting: greetingOf(s, m), work: d.picked.work, battle: d.picked.battle, room: m.wants[0]?.value ?? '', ...(m.quarters ? { quarters: quartersAnswer(m.quarters) } : {}) },
   });
 }
 
@@ -334,6 +342,26 @@ const obj = (x: unknown): Record<string, unknown> => (x && typeof x === 'object'
 
 export interface Checked { ok: Record<string, unknown>; bad: string[] }
 
+/** D-1145 (D-1103 point 613): a merc's Quarters picks, slot by slot (Merc.quarters' shape, "2"-"4"): a pick on its tier's pool and not
+ *  taken already stands (case and spaces forgiven); a missing, repeated or off-pool one takes the seeded deal's next good (the fallback,
+ *  roster dealQuarters), and its slot is logged bad ("quarters.simple.2"). */
+function quartersPicked(req: Extract<AiRequest, { kind: 'recruit' }>, x: unknown, bad: string[]): Record<string, string[]> {
+  const { n, pools } = req.quarters!, o = obj(x), dealt = obj(req.fallback.quarters), res: Record<string, string[]> = {};
+  for (const [t, pool] of Object.entries(pools)) {
+    const xs = Array.isArray(o[quartersKey(t)]) ? o[quartersKey(t)] as unknown[] : [], got: string[] = [];
+    const seed = [...(Array.isArray(dealt[quartersKey(t)]) ? dealt[quartersKey(t)] as string[] : []), ...pool]; // the pool itself only if a deal is short
+    for (let i = 0; i < n; i++) {
+      const v = typeof xs[i] === 'string' ? (xs[i] as string).trim().toLowerCase() : '';
+      if (pool.includes(v) && !got.includes(v)) { got.push(v); continue; }
+      bad.push(`quarters.${quartersKey(t)}.${i + 1}`);
+      const next = seed.find(g => pool.includes(g) && !got.includes(g) && !xs.slice(i + 1, n).some(y => typeof y === 'string' && y.trim().toLowerCase() === g));
+      if (next) got.push(next);
+    }
+    res[t] = got;
+  }
+  return res;
+}
+
 /** E-0218 F: a spoken line as the model may write it, its label gone: a leading `Name (tone):` (any label with brackets), or `Name:` for a
  *  name given (the speaker's full or first name), then wrapping quotes; anything else as it came. A labelled reply is cleaned, not rejected. */
 export function unlabel(x: unknown, names: readonly string[] = []): unknown {
@@ -402,6 +430,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       if (req.work.n) f('work', pickN(out.work, req.work.deal, req.work.n));
       if (req.battle.n) f('battle', pickN(out.battle, req.battle.deal, req.battle.n));
       f('room', pickOne(out.room, req.styles));
+      if (req.quarters) ok.quarters = quartersPicked(req, out.quarters, bad);
       f('background', nameOf(out.background, 24));
       f('name', nameOf(out.name, 24));
       // D-0619: one or two of the dealt six; the Persona one short line (a closing full stop dropped: it is a phrase)
@@ -571,6 +600,7 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
     if (!sameSet(work, m.deal.picked.work) || !sameSet(battle, m.deal.picked.battle)) repick(s, m, work, battle); // the engine's own picks: nothing moves
   }
   if (open && typeof ok.room === 'string' && m.wants[0]?.group === 'Style') m.wants[0] = { group: 'Style', value: ok.room };
+  if (open && ok.quarters && m.quarters && !m.captive && !m.thrall) m.quarters = ok.quarters as Record<string, string[]>; // D-1145: its own Quarters goods (picks: only while not shown)
   if (freeName(s, m.id, ok.name)) m.name = ok.name;
   if (typeof ok.persona === 'string') m.persona = ok.persona;
   if (Array.isArray(ok.archetypes)) m.archetypes = ok.archetypes as string[];
