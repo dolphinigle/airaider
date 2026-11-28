@@ -47,7 +47,7 @@ export {
   metLastWeek, metWeeksLeft, // D-0605
   INJURY_STARS, dealtStar, downCostText, downText, injuryCap, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, // D-1112 (roster/injury.ts)
   INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, captiveMarketOpen, captiveMarketTicket, buildingTicketOdds, meanTicketStar, ticketIr, gendersWord, innLookFor, innLooks, innSeek, innSeekOpen, innLeans, kinLeans, kinOf, kinOpen, kinStrength, kinStrengths, kinWords, lookFor, looksLines, seekLeans, seekOf, seekOpen, timesText, // D-0669, D-0690, D-0939: the Inn's notices
-  attackOf, bestSkill, improvisedAttack, improvisedClass, styleOf, styleText, ticketValue, topSkill, trainedLevel, baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach, unitSummary, wage, openForge, relicSlotGuide, relicSlotState, forgeStep, ticketFrom, forgeNotice, workingLevel, xpBar, skillBar, supportLevel, supported, moraleNeed, overLost,
+  attackOf, bestSkill, improvisedAttack, improvisedClass, styleOf, styleText, ticketValue, topSkill, trainedLevel, baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach, unitSummary, wage, openForge, relicSlotGuide, relicSlotState, forgeStep, ticketFrom, forgeNotice, workingLevel, xpBar, skillBar, xpBoostText, skillXpBoost, skillHeadroom, skillLevelCap, boostAt, supportLevel, supported, moraleNeed, overLost,
 } from './roster';
 export { LESSON_BUILDINGS, TRAINING, activeLessons, capNote, isTrainer, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonsFor, lessonsOf, paceRule, studentsOf, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText } from './base';
 export type { LessonStatus } from './base';

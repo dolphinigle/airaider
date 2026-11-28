@@ -3,7 +3,7 @@ Write speech bubbles for mercenaries on a fantasy quest that has just played out
 
 The lines below say what happened at each step listed. after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A merc who went down still talks, hurt; a merc who died says nothing after that. After a check, whoever tried it says how it went with that thing, given its odds.
 
-speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it.
 
 In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.
 
@@ -46,7 +46,8 @@ Home talk, m1: what they want back at the fort.
       "additionalProperties": false,
       "required": [
        "speaker",
-       "text"
+       "text",
+       "face"
       ],
       "properties": {
        "speaker": {
@@ -57,6 +58,15 @@ Home talk, m1: what they want back at the fort.
        },
        "text": {
         "type": "string"
+       },
+       "face": {
+        "type": "string",
+        "enum": [
+         "neutral",
+         "happy",
+         "serious",
+         "shocked"
+        ]
        }
       }
      },
@@ -79,7 +89,8 @@ Home talk, m1: what they want back at the fort.
       "additionalProperties": false,
       "required": [
        "speaker",
-       "text"
+       "text",
+       "face"
       ],
       "properties": {
        "speaker": {
@@ -90,6 +101,15 @@ Home talk, m1: what they want back at the fort.
        },
        "text": {
         "type": "string"
+       },
+       "face": {
+        "type": "string",
+        "enum": [
+         "neutral",
+         "happy",
+         "serious",
+         "shocked"
+        ]
        }
       }
      },
@@ -109,11 +129,21 @@ Home talk, m1: what they want back at the fort.
      "type": "object",
      "additionalProperties": false,
      "required": [
-      "end"
+      "end",
+      "face"
      ],
      "properties": {
       "end": {
        "type": "string"
+      },
+      "face": {
+       "type": "string",
+       "enum": [
+        "neutral",
+        "happy",
+        "serious",
+        "shocked"
+       ]
       }
      }
     }

@@ -31,7 +31,7 @@ The economy gets a third way to earn beside quests and the Contracts Office: cat
 - **Obedience caps a captive and a thrall too** (D-1096 §21, §48): a captive-only skill, starting at Lv 1, a cap like Terror on the highest level a skill can reach and on its effective level. A thrall keeps it beside Terror; a captive won over into a merc drops it (D-1096 §33).
 - **Character XP goes** (§33): the level XP table, work XP, quest XP, the Pit's Trainee XP. The Tome goes (D-1097).
 - **The Level lesson goes** (§32 (1), §33; D-1093 superseded). Training a skill above the rest is how a unit levels fast.
-- **Organic skill XP depends on the level** (§30): a week of a Job fills the bar of the merc's level / the key table's weeks at that level. A working merc reaches each level when it does today; the weeks at each level stay their own tunable.
+- **Organic skill XP depends on the level** (§30): a week of a Job fills the bar of the skill's own level / the key table's weeks at that level (D-1158: was the merc's level), x1 with the skill's level cap one level up and faster further under it (balance.md R120). A working merc whose cap is one level up reaches each level when the table says; the weeks at each level stay their own tunable.
 - **A quest's XP goes to the skills it used** (§36c): a fighter's battle skill, a check's skill. Today's per-difficulty amounts, read as a share of the bar.
 - **HP stays from the level** (§35), so a high-level Cook has a high-level merc's HP.
 - **Captives get a level too** (their top skill). Their price stays by their skills.
@@ -104,7 +104,7 @@ Worked pay, easy, gold of loot, the Hall at no Effectiveness (two lessons x XP(L
 |---|---|
 | The skill XP table | derived: w(L) x 10 x (WP(L) - WP(1)) |
 | A lesson's weeks w(L): 2 weeks an easy request at Lv 1, 3 at Lv 11, 4 at Lv 21, straight between | the designer's (D-1096 §42, §43) |
-| Organic and loan skill XP | derived: the level's bar / the key table's weeks at the level |
+| Organic and loan skill XP | derived: the level's bar / the key table's weeks at the level (organic: the skill's level, x its headroom, R120) |
 | Quest skill XP | derived: today's per-difficulty amounts as a share of the bar |
 | A captive's price, a thrall's sale | derived: star line + XP x 1 gold |
 | A request's budget and its weeks | derived from the table above, at its row |

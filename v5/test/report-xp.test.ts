@@ -72,7 +72,8 @@ describe('report XP (D-0540)', () => {
     resolve(s);
     const x = s.report!.xp![m.id]!;
     expect(x.got).toBeGreaterThanOrEqual(0);
-    expect(x.leveled).toEqual({ from: 1, to: 2 });
+    expect(x.leveled?.from).toBe(1); // D-1158 (D-1103 point 644): a Lv 1 skill far under its cap takes its own level's week x its boost, so it may pass Lv 2 too
+    expect(x.leveled!.to).toBeGreaterThanOrEqual(2);
     expect(s.report!.notes!.map(c => c.unit)).toContain(m.id);
   });
 });
@@ -93,17 +94,17 @@ describe('report skill level-ups (D-0543)', () => {
     const s = clone(s0), { m, skill } = worker(s), sk = m.skills[skill]!;
     s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50; // Morale not under 0: Lv 2 is supported (P.morale.forLevel[2] is 0)
     sk.level = 1; sk.star = Math.max(sk.star, 3); sk.xp = skillXpNeed(1) - 0.01;
-    const other = (Object.keys(m.skills) as SkillName[]).find(x => x !== skill)!; m.skills[other]!.level = Math.max(2, m.skills[other]!.level); // its top skill stays above: no level-up, only the skill-up
+    const other = (Object.keys(m.skills) as SkillName[]).find(x => x !== skill)!; m.skills[other]!.level = Math.max(4, m.skills[other]!.level); // its top skill stays above: no level-up, only the skill-up (D-1158: 4, as a boosted Lv 1 week can carry to Lv 3)
     m.level = Math.max(...Object.values(m.skills).map(v => v!.level));
     for (const o of s.roster.mercs) if (o.id !== m.id) for (const v of Object.values(o.skills)) v!.xp = 0; // nobody else levels up at End week: level-ups outrank skill-ups for the comments, and one skill-up comment is taken
     s.events.active = []; // no event this week: an event's comment outranks a skill-up (the fixture's week 3 moved with D-0804's dice)
     resolveWeek(s, [], []);
-    expect(sk.level).toBe(2);
-    expect(s.report!.skillUps).toContainEqual({ unit: m.id, skill, from: 1, to: 2 });
+    expect(sk.level).toBeGreaterThanOrEqual(2); // D-1158 (D-1103 point 644): the Lv 1 bar's week x its boost may carry past Lv 2
+    expect(s.report!.skillUps).toContainEqual({ unit: m.id, skill, from: 1, to: sk.level });
     expect(s.report!.notes!.find(n => n.unit === m.id)?.kind).toBe('skill');
     s.phase = 'report'; s.screen = { name: 'report' };
     const text = renderScreen(s, textChoices(s));
-    expect(text).toMatch(new RegExp(`${m.name} \\(worked: [^)]*\\): .*${skill} \\+[\\d.]+ \\(work\\) ▲ Lv 1 → 2`)); // D-1020: the Skill XP block marks it
+    expect(text).toMatch(new RegExp(`${m.name} \\(worked: [^)]*\\): .*${skill} \\+[\\d.]+ \\(work\\) ▲ Lv 1 → ${sk.level}`)); // D-1020: the Skill XP block marks it
     expect(text).toContain(`SKILL XP this week (▲ ${s.report!.skillUps!.length} skill level-up`);
   });
 

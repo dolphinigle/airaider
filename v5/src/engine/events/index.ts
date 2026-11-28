@@ -10,5 +10,5 @@ export { CONDITIONS, activeDefs, conditionLine, conditions, drainMult, effectTex
 export { postEvent, pruneLog, rememberStart, type PostInput } from './post';
 export { aheadLine, aheadView, calendarLines, conditionAnswer, conditionLines, momentChange, nextThreat, paperLines, paperView, yearView, type AheadCell, type CalendarCell, type ComingKind, type MomentChange, type PaperComing, type PaperCondition, type PaperItem, type PaperView } from './paper';
 export { bannerLines, eventBanner, eventTitles } from './banner';
-export { eventsWeek, moodWeek, momentTemplate, soloFits, takeRange, dueText, threatLine, threatStakes, threatStart } from './threats';
+export { eventsWeek, moodWeek, momentTemplate, soloFits, raidTake, dueText, threatLine, threatStakes, threatStart } from './threats';
 export type { EventBanner, EventChip } from './banner';

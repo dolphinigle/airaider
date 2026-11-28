@@ -88,7 +88,7 @@ function simulate1(x) {
   for (const w of ['vegetables', 'water', 'wood', 'herbs', 'linen', 'flax', ...t1Mats]) { st[w] = st[w] ?? 0; lo[w] = Math.min(0, st[w]); }
   const W1 = endWeek; let stallGold = 0; // the gold the stall took after the Market stood (the cushion)
   for (let w = 1; w <= W1; w++) {
-    const acts = [], lead = Math.max(...mercs.map(lvl)), limit = manpowerBase + limitAdd;
+    const acts = [], lead = Math.max(...mercs.map(lvl)), limit = manpowerBase + limitAdd, st0 = { ...st }, gStart = gold; // D-1158 (R118): the week's buys' goods and its spend
     // ---- hires: this week's tickets (last week's Inn, the ladder's recruit prizes), a room bought for each past the Dormitory's (T1's cap)
     tickets += innNext; innNext = 0;
     while (tickets > 0 && mercs.length < limit && (mercs.length < rooms || rooms < roomCaps[1])) {
@@ -122,6 +122,7 @@ function simulate1(x) {
       for (const [g, sh] of Object.entries(genMix)) st[g] = (st[g] ?? 0) - (1 - s1) * priceT1[0] * sh;
       for (const [g, sh] of Object.entries(stepT1.mix)) { const wp = s1 * stepPrice[0] * sh; if (g === 'wood' || g === 'clay') st[g] = (st[g] ?? 0) - wp; else gold -= wp * T.GOODS_MARKUP[0] * T.WP_TO_GOLD; } }
     if (generic) acts.push(`${generic} other T1 purchase${generic > 1 ? 's' : ''} (${Math.round(s1 * 100)}% of them tier steps: stone and hides from the stall)`);
+    const bought0 = Object.fromEntries(Object.keys(st0).map(g => [g, Math.max(0, (st0[g] ?? 0) - (st[g] ?? 0))])); // the goods the week's purchases took
     // ---- staffing: the Librarian (Lore) always; the founder and the 2nd fighter quest (squad 2 once the 2nd fighter is Lv 2); an Inn week
     // (the founder, the one Leadership merc, recruits; no quest) while the company is under the next level's manpower row
     const target = row(Math.min(T.MAX_LEVEL, lead + 1)).m, inn = standing.has('Inn') && mercs.length + tickets < Math.min(limit, roomCaps[1], target);
@@ -183,10 +184,15 @@ function simulate1(x) {
     while (paidRungs < rungs.length && held >= rungs[paidRungs][0]) { const k = paidRungs++; limitAdd += rungs[k][1]; const kind = C.rungKinds[k];
       if (kind === 'recruit' || kind === 'captive') { tickets++; acts.push(`rung ${k} (◆${rungs[k][0]}): a recruit`); } else acts.push(`rung ${k} (◆${rungs[k][0]})${rungs[k][1] ? `: limit +${rungs[k][1]}` : ''}`); }
     if (inn) innNext = 1;
-    // ---- XP (roster/index.ts): the worked skill gains need(merc level) / levelWeeks(merc level), cut past its star cap, up to Morale's support
-    for (const m of mercs) { const k = m.now === 'quest' ? 'battle' : skillOf[m.now], s = m.sk[k], ml = lvl(m); if (!s || s.lv > sup) continue;
-      s.xp += (need(ml) / lw(ml)) * rate(s.star, s.lv);
-      while (s.xp + 1e-9 >= need(s.lv)) { if (s.lv + 1 > sup) { s.xp = need(s.lv); break; } s.xp -= need(s.lv); s.lv++; } }
+    // ---- XP (roster/index.ts weeklyXp, gainSkillXp): the worked skill gains need(its level) / levelWeeks(its level), each level it fills at
+    // its rate: cut past its star cap, else D-1158's boost (D-1103 point 644: x1 with the skill's level cap, min(Morale's support, its star
+    // cap), at most one level up, x (1 + perLevel x (h - 1)) further under it, at most max); up to Morale's support, one bar banked there
+    const hr = P.roster.xpHeadroom ?? { perLevel: 0, max: 1 }, boostAt = h => (h <= 1 ? 1 : Math.min(hr.max, 1 + hr.perLevel * (h - 1)));
+    for (const m of mercs) { const k = m.now === 'quest' ? 'battle' : skillOf[m.now], s = m.sk[k]; if (!s || s.lv > sup) continue;
+      const lcap = Math.min(sup, cap(s.star)), r = lv => (rate(s.star, lv) < 1 ? rate(s.star, lv) : boostAt(lcap - lv));
+      let raw = need(s.lv) / lw(s.lv);
+      while (raw > 1e-12 && s.lv < sup) { const c = r(s.lv), n = need(s.lv) - s.xp; if (raw * c + 1e-9 < n) { s.xp += raw * c; raw = 0; } else { raw -= n / c; s.xp = 0; s.lv++; } }
+      if (raw > 1e-12) s.xp = Math.min(need(s.lv), s.xp + raw * r(s.lv)); }
     // ---- gold: the quest's expected pay over its 1x part (R45; the reward check at the engine's odds, run.ts), the side incomes (the
     // Contracts Office, R46), the wages (roster wage()), the gold's decay (base/decay.ts)
     let qGold = 0, qPass = 1, qGoldPassed = 0;
@@ -198,11 +204,34 @@ function simulate1(x) {
       qGold = budget * (odds * (1 - ps) + ps * qPass) - budget / T.QUEST.easy.mult; qGoldPassed = budget * (odds * (1 - ps) + ps) - budget / T.QUEST.easy.mult; }
     const side = standing.has('Contracts Office') ? row(Math.min(T.TIER_PEAK[0], Math.max(1, Lc || lead))).side * T.WP_TO_GOLD : 0; // the T1 board (easy), whatever the squad's level
     const wages = sum(mercs.map(m => Math.round(wagePerW * W(lvl(m)))));
+    const spent = gStart - gold + wages; // the week's gold out: purchases, rooms, tiles, the stall, wages (R118's pile in weeks of spend)
     gold += (atOdds ? qGold : qGoldPassed) + side - wages; if (gold > 0) gold -= Math.floor(P.base.decay.gold * gold);
     if (w <= lowUntil) lo.gold = Math.min(lo.gold ?? 0, gold);
-    out.push({ week: w, L: lead, acts, squad: squad.map(m => m.id), Lc, mercs: mercs.map(m => ({ id: m.id, L: lvl(m), job: m.now, skill: m.now === 'quest' ? m.sk.battle.lv : m.sk[skillOf[m.now]]?.lv })),
+    out.push({ week: w, L: lead, acts, use: Object.fromEntries([...new Set([...Object.keys(drawn), ...Object.keys(bought0)])].map(g => [g, (drawn[g] ?? 0) + (bought0[g] ?? 0)])), spent, skillSum: Object.fromEntries(mercs.map(m => [m.id, [sum(Object.values(m.sk).map(x => x.lv)), Object.keys(m.sk).length]])), squad: squad.map(m => m.id), Lc, mercs: mercs.map(m => ({ id: m.id, L: lvl(m), job: m.now, skill: m.now === 'quest' ? m.sk.battle.lv : m.sk[skillOf[m.now]]?.lv })),
       m: mercs.length, limit: manpowerBase + limitAdd, rooms, held, inUse, grace, served, morale, next: forLevel[Math.min(forLevel.length - 1, lead + 1)], sup,
       work: Object.fromEntries(Object.entries({ ...work, ...(squadWp ? { squad: squadWp } : {}) }).map(([k, v]) => [k, r2(v)])), made, stock: { ...st }, gold, qGold, qGoldPassed, qPass, side, wages, halt, stallGold: Math.round(stallGold) });
   }
   return { weeks: out, lo, graceSpent, nth, p1, t2Week: out.find(o => o.L >= T.TIER_START[1])?.week ?? null };
+}
+
+/**
+ * R118 (D-1158, D-1103 point 652: "the main goal ISNT the number of weeks requirement, but rather, that there should be PROGRESS each week but
+ * you never feels like you have too much rss"): over T1's weeks (the leading merc under `t2Level`), the weeks with no progress (no purchase:
+ * a build, research, yield, room, tile or other T1 purchase; no merc's skill level up, a hire's counted from its Lv 1 skills) and each good's
+ * and the gold's largest stock in weeks of use (a good: its stock over the week's draw and the purchases' goods; gold: over T1's mean weekly spend).
+ */
+export function progressAndPiles(sim, t2Level) {
+  const weeks = sim.weeks.filter(w => w.L < t2Level), BUY = /^(build |research |room |tile |\d+ other T1 purchase|.* yield$)/;
+  const none = [], pile = {};
+  let prev = {};
+  for (const w of weeks) {
+    const up = Object.entries(w.skillSum ?? {}).some(([id, [n, k]]) => n > (prev[id] ?? k));
+    if (!up && !w.acts.some(a => BUY.test(a))) none.push(w.week);
+    prev = Object.fromEntries(Object.entries(w.skillSum ?? {}).map(([id, [n]]) => [id, n]));
+    for (const [g, x] of Object.entries(w.stock)) { const u = w.use?.[g] ?? 0; if (u > 1e-9 && x > 0) { const r = x / u; if (!pile[g] || r > pile[g].weeks) pile[g] = { weeks: r, week: w.week }; } }
+  }
+  const spend = weeks.reduce((a, w) => a + Math.max(0, w.spent ?? 0), 0) / Math.max(1, weeks.length); // gold: over T1's mean weekly spend (a week's own spend swings with its buys)
+  for (const w of weeks) if (spend > 1e-9 && w.gold > 0) { const r = w.gold / spend; if (!pile.gold || r > pile.gold.weeks) pile.gold = { weeks: r, week: w.week }; }
+  pile.gold && (pile.gold.spend = spend);
+  return { weeks: weeks.length, none, pile };
 }

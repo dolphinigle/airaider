@@ -7,8 +7,8 @@
 
 import { useEffect, useState } from 'react';
 import type { Merc } from '../../engine/types';
-import { Sprite } from '../ui';
-import type { Act } from '../look';
+import { Face, Sprite } from '../ui';
+import type { Act, Mood } from '../look';
 import './moment.css';
 
 /** one bubble's pause at 1× (the quest player's speed, 2× by default, divides it) */
@@ -54,13 +54,14 @@ export function MomentScene({ units, good, marks, speed = 1, testid, small }: { 
 
 /**
  * D-1155 (D-1103 point 642: "things in front page, "yargul: "good new for once"" should show sprite with dialogue bubble instead of
- * those"): a merc's comment on the Paper, drawn as its small sprite (its own sheet, the idle pose) with the line in a speech bubble beside
- * it, the tail toward the speaker. The line stays text (readable, selectable); the bubble pops in once, at once under reduced motion.
+ * those"), D-1159 (point 646: "dialogues, e.g., in front page,s hould use merc face"): a merc's comment on the Paper, drawn as its face
+ * portrait at the line's expression with the line in a speech bubble beside it, the tail toward the face. The line stays text (readable,
+ * selectable); the bubble pops in once, at once under reduced motion.
  */
-export function SaysLine({ unit, name, line, testid }: { unit: Merc; name: string; line: string; testid?: string }) {
+export function SaysLine({ unit, name, line, mood, testid }: { unit: Merc; name: string; line: string; mood: Mood; testid?: string }) {
   return (
-    <div className="says" data-testid={testid}>
-      <span className="says-fig" aria-hidden="true"><Sprite m={unit} pose="idle" name={name} /></span>
+    <div className="says" data-testid={testid} data-mood={mood}>
+      <span className="says-fig" aria-hidden="true"><Face m={unit} name={name} mood={mood} /></span>
       <p className="says-b"><b>{name.split(' ')[0]}</b> {line}</p>
     </div>
   );

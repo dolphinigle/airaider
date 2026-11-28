@@ -299,27 +299,31 @@ describe('D-1123 a seeded game: the week step', () => {
     // D-1103 point 623 (the playtest's temporary opening, 13 vegetables / 9 water / 12 wood / 3 clay / 150 gold): seed 2's company and its ties move again
     // D-1103 point 628 (the quest's ±5% roll moves its reward too): seed 2's quest pay moves from its first reward, so its hires, squads and
     // ties differ from week 15: Freya Novak joins the ties, Pell Fallow and Gale Vale fall in love at week 26, and no tie is posted in week 30
+    // D-1153 (D-1103 point 635: no random event before week 10, one at most a week; points 637-638, the raid clock at the Prestige of Lv 6):
+    // seed 2's company differs from week 3 (its scripted good event gone): Gareth Blackwell joins the ties, a romance at week 29
+    // merged D-1153 with point 628 (2026-11-28): re-pinned on the merged tree: Yara Ashford joins the ties, the romance at week 29
+    // merged D-1158 (D-1103 point 644: skill XP at the skill's own level, faster far under its level cap) with D-1153 (2026-11-28): re-pinned
+    // on the merged tree: seed 2's skills climb faster from week 2, so its squads and hires differ: Hale Fallow and Leif Moroz join the ties,
+    // the rivalry comes at week 20 and is buried at 25, the romance stays at week 29; no tie is posted in week 30; m1 holds four ties
     expect(ties).toEqual([
       "5 Pell Fallow and Lian Zhao became friends (a good time at the base).",
       "6 Pell Fallow and Gale Vale became friends (a good time at the base).",
-      "8 Lian Zhao and Gale Vale became rivals (a bad time at the base).",
-      "12 Pell Fallow and Gale Vale became good friends (a good time at the base).",
-      "16 Gale Vale and Freya Novak became friends (a good time on the quest \"Clear the pass stockade\").",
-      "18 Pell Fallow and Gale Vale became best friends (a good time at the base).",
-      "19 Pell Fallow and Lian Zhao drifted apart.",
-      "19 Pell Fallow and Freya Novak became rivals (a bad time at the base).",
-      "19 Lian Zhao and Gale Vale buried the hatchet.",
-      "22 Pell Fallow and Freya Novak buried the hatchet (a good time at the base).",
-      "23 Gale Vale and Freya Novak drifted apart.",
-      "24 Pell Fallow and Lian Zhao became rivals (a bad time at the base).",
-      "26 Gale Vale and Pell Fallow fell in love.",
+      "9 Pell Fallow and Hale Fallow became friends (a good time at the base).",
+      "15 Pell Fallow and Gale Vale became good friends (a good time at the base).",
+      "16 Pell Fallow and Hale Fallow became good friends (a good time at the base).",
+      "20 Lian Zhao and Gale Vale became rivals (a bad time at the base).",
+      "24 Pell Fallow and Lian Zhao drifted apart.",
+      "24 Lian Zhao and Leif Moroz became friends (a good time at the base).",
+      "25 Pell Fallow and Hale Fallow became good friends (a good time at the base).",
+      "25 Lian Zhao and Gale Vale buried the hatchet.",
+      "29 Pell Fallow and Gale Vale fell in love.",
     ]);
-    // D-1103 point 628: no tie is posted in week 30; m1 holds three ties at week 30
     expect(s.report!.company ?? []).toEqual([]);
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "lover of Gale Vale · 100 · 7 · good at the base (week 30)",
-      "rival of Lian Zhao · -13 · -4 · good at the base (week 30)",
-      "on bad terms with Ying Choi · -8 · -1 · bad on the quest \"Secure the spirit tree\" (week 28)",
+      "lover of Gale Vale · 86 · 7 · good at the base (week 30)",
+      "good friend of Hale Fallow · 53 · 3 · good on the quest \"Secure the holy grotto\" (week 30)",
+      "on good terms with Lian Zhao · 13 · -4 · good at the base (week 30)",
+      "on good terms with Leif Moroz · 6 · 3 · good at the base (week 28)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

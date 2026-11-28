@@ -204,4 +204,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // -- it should "share" pool with the other events." (the escape attempt) and "on average maybe one raid every 18 weeks" (a faction in debt)
   ESCAPE_WEEKS: 24,
   DEBT_RAID_WEEKS: 18,
+  // D-1153: the director's one random roll a week, the designer's targets, verbatim in D-1103 point 635: "yes one random event a week AT
+  // MOST. sometimes can be no events too (liek 20% of the time or something?) -- also events should only start from like week 10."
+  NO_EVENT_SHARE: 0.2,
+  FIRST_EVENT_WEEK: 10,
+  // D-1153: a raid left or lost takes this many times its pay, the designer's (D-1103 point 638): "losing a raid should be 2x its pay"
+  RAID_TAKE: 2,
 };

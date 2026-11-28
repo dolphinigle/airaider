@@ -40,7 +40,7 @@ import {
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, tierMaterials, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
-import { rumoured, takeRange } from '../engine/events';
+import { raidTake, rumoured } from '../engine/events';
 import { levelTier } from '../engine/loot/table';
 import { EMBASSY, decayAt, favourKey } from '../engine/factions';
 import { TOGGLE_LIFT, baseSlots, goodLevel, levelCap, hasWorkerJob, workerW, workerWp, itemDrawShare, rationDraw, needItems, needServing, openSlots, seedShort, servedItems, toggleCap, toggleLevel, toggleUnits, unlockedGoods } from '../engine/base';
@@ -931,15 +931,14 @@ export function chooseQuest(s: GameState): Chosen | null {
 
 /**
  * D-1127: a simple habit, not tuned: a threat card counts what a win saves (sent at the usual odds, so a raid it can win goes and one it
- * would likely lose is left): a raid the gold the raiders would take (the middle of 2-3x its pay, into debt if short: point 515), an escape the unit's
+ * would likely lose is left): a raid the gold the raiders would take (2x its pay, D-1153, into debt if short: point 515), an escape the unit's
  * sale price.
  */
 function threatStake(s: GameState, q: GameState['quest']['board'][number]): number {
   const t = q.threat;
   if (!t) return 0;
   if (t.kind === 'escape') return sellables(s).find(x => x.id === t.unit)?.price ?? 0;
-  const [lo, hi] = takeRange(q);
-  return (lo + hi) / 2;
+  return raidTake(q);
 }
 
 /** D-1124: a simple habit, not tuned: a faction quest of the faction it lobbies (HABITS.embassyFaction) counts its free favour's worth in

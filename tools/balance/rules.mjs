@@ -2,6 +2,7 @@
 // An indicator fires only when its rule does not hold. Rules whose check runs inside the derivation (derive.mjs bad('Rnn', ...)) are named
 // there; this file holds the rest. A rule that paper cannot check says so in balance.md (its Check line).
 import { T } from './tunables.mjs';
+import { progressAndPiles } from './opening.mjs';
 import { ARSENAL_E, BASE, EFF, P, lerp, lootUnlocks, quest } from './derive.mjs';
 
 const LEVELS = Array.from({ length: T.MAX_LEVEL }, (_, i) => i + 1);
@@ -223,12 +224,22 @@ export function checkRules(D, C, ops) {
   // R41 with D-1076 (the designer: "manpower limit falls when prestige falls: should be yes"): a rung's manpower counts only while the Prestige
   // held (with everyone home) reaches it; on the table held never falls, so the limit at a level's reach is the rungs paid by then
   for (let L = 2; L <= T.MAX_LEVEL; L++) if (row(L).prestige < row(L - 1).prestige - 1e-9) bad('R41', `Lv ${L}: the Prestige held ${r2(row(L).prestige)} WP falls under Lv ${L - 1}'s: the limit would drop (D-1076)`, 'PRESTIGE_STAFF');
-  // R118 (D-1144): the opening simulation reaches T2 within 2 weeks of the table, and holds R40's gate (in use over held only on grace)
-  if (D.sim) { const t2 = D.sim.t2Week == null ? Infinity : D.sim.t2Week - 1;
-    if (Math.abs(t2 - D.reach[T.TIER_START[1] - 1]) > 2) bad('R118', `the opening simulation reaches Lv ${T.TIER_START[1]} at week ${t2}, the table at ${r2(D.reach[T.TIER_START[1] - 1])}`, 'the simulation plan or the T1 rows');
+  // R118 (D-1144; D-1158, D-1103 point 652: "the main goal ISNT the number of weeks requirement, but rather, that there should be PROGRESS each
+  // week but you never feels like you have too much rss"): the opening simulation's weeks with no progress are shown, not checked (point 653), and it holds R40's gate (in use over held only on grace). The piles are shown numbers (the simulation block), not checked
+  if (D.sim) { const pp = progressAndPiles(D.sim, T.TIER_START[1]);
+    // D-1103 point 653 (the designer: "dont bother simulation then as long as the paper one works."): a simulated week with no progress is
+    // shown (the simulation block), not checked: the paper's own checks are the test, the simulation's plan is a sketch
+    void pp;
     for (const w of D.sim.weeks) if (w.inUse > w.held && !w.acts.some(a => a.startsWith('Prestige short'))) { bad('R118', `week ${w.week}: Prestige in use ${w.inUse} over held ${w.held} with no grace left`, 'the simulation plan'); break; } }
   // R119 (D-1103 point 612): the grace pool is the designer's 3 weeks, one back every 12
   if (C.P.prestige.grace?.weeks !== 3 || C.P.prestige.grace?.refillWeeks !== 12) bad('R119', `the grace pool is ${JSON.stringify(C.P.prestige.grace)}, the designer's 3 weeks, one back every 12`, 'P.prestige.grace (the designer\'s)');
+  // R120 (D-1158, D-1103 point 644: "we still want training grounds etc to be useful, so dont overdo it"): a week of Job XP at its most
+  // boosted (P.roster.xpHeadroom.max x the bar over the key table's weeks at the skill's level) stays under a week of a lesson by a Trainer
+  // one level up (P.training.xpPerWp x its WP), at every level; x1 with the cap one level up (the table's weeks hold there)
+  { const X = C.P.roster.xpHeadroom, need = L => C.skillXpNeed[L - 1], wk = C.P.roster.levelWeeks, wp = C.P.roster.mercWp;
+    if (!X || !(X.max >= 1) || !(X.perLevel >= 0)) bad('R120', `P.roster.xpHeadroom is ${JSON.stringify(X)}`, 'P.roster.xpHeadroom (Claude\'s)');
+    else for (let L = 1; L < T.MAX_LEVEL; L++) { const work = X.max * need(L) / (wk[L] ?? 1), lesson = C.P.training.xpPerWp * (wp[L + 1] ?? Infinity);
+      if (!(work < lesson)) { bad('R120', `Lv ${L}: a boosted week of work gives ${r2(work)} XP, a lesson by a Lv ${L + 1} Trainer ${r2(lesson)}`, 'P.roster.xpHeadroom.max (Claude\'s)'); break; } } }
   // R77: the manpower limit 5 -> 8 by Lv 4
   // D-1144 (D-1103 point 611: "first one from 8 -> 9, susequent ones just +1 to everything"): 9 by Lv 4, then the row + 1
   // D-1161 (D-1103 point 648: "actually lets just use 10 for good number."; "the above table should finish as 36."): 10 by Lv 4, then the
@@ -237,10 +248,10 @@ export function checkRules(D, C, ops) {
   if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 10 }) || T.MANPOWER_LIMIT_OVER !== 1 || T.MANPOWER_LIMIT_TOP !== 36 || D.prestige.manpowerBase !== 5 || D.prestige.limitAt[3] < 10 || lr.at(-1) !== 36) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${D.prestige.limitAt[3]} at Lv 4, ${lr.at(-1)} at Lv 21`, 'MANPOWER_LIMIT');
   lr.forEach((x, i) => { if (x !== Math.round(x) || (i && x < lr[i - 1]) || (i >= 4 && x < row(i + 1).m + T.MANPOWER_LIMIT_OVER)) bad('R77', `Lv ${i + 1}: the limit row is ${x} (whole, never falling, at least the row + ${T.MANPOWER_LIMIT_OVER})`, 'MANPOWER_LIMIT_TOP'); });
   for (let L = 5; L <= T.MAX_LEVEL; L++) if (D.prestige.limitAt[L - 1] + 1e-9 < row(L).m + T.MANPOWER_LIMIT_OVER) bad('R77', `Lv ${L}: the rungs paid by its reach give ${D.prestige.limitAt[L - 1]} manpower, the row + ${T.MANPOWER_LIMIT_OVER} is ${row(L).m + T.MANPOWER_LIMIT_OVER}`, 'RUNG_WEEKS');
-  // R120 (D-1161: "1-10, 11-20, 21-30, 31-40, 41+ instead", "thrall rooms should be the same"): the rooms' and cells' bands are the designer's
+  // R121 (D-1161: "1-10, 11-20, 21-30, 31-40, 41+ instead", "thrall rooms should be the same"): the rooms' and cells' bands are the designer's
   { const want = [row(2).m, ...T.ROOM_BANDS], w = p => ops.find(o => o.path === p)?.value;
-    if (!eqJ(T.ROOM_BANDS, [10, 20, 30, 40]) || !eqJ(w('base.dormRooms'), want) || !eqJ(w('base.cells'), want)) bad('R120', `rooms ${JSON.stringify(w('base.dormRooms'))}, cells ${JSON.stringify(w('base.cells'))}: the rooms at build then the designer's bands ${JSON.stringify(want)}`, 'ROOM_BANDS (the designer\'s)');
-    if (D.roomsBought.at(-1) > T.ROOM_BANDS.at(-1)) bad('R120', `the company buys ${D.roomsBought.at(-1)} rooms, past the top band`, 'ROOM_BANDS'); }
+    if (!eqJ(T.ROOM_BANDS, [10, 20, 30, 40]) || !eqJ(w('base.dormRooms'), want) || !eqJ(w('base.cells'), want)) bad('R121', `rooms ${JSON.stringify(w('base.dormRooms'))}, cells ${JSON.stringify(w('base.cells'))}: the rooms at build then the designer's bands ${JSON.stringify(want)}`, 'ROOM_BANDS (the designer\'s)');
+    if (D.roomsBought.at(-1) > T.ROOM_BANDS.at(-1)) bad('R121', `the company buys ${D.roomsBought.at(-1)} rooms, past the top band`, 'ROOM_BANDS'); }
   // R78: the ladder's prizes: two recruits, later recruit prizes boxes worth a week of progress where they land
   if (lo.ladder.rec !== C.P.prestige.ladder.recruitTickets || lo.boxes.some(b => b.worth !== Math.round(row(b.L).progress * T.WP_TO_GOLD))) bad('R78', `the ladder deals ${lo.ladder.rec} recruits, or a box rung is not a week of progress`, 'the ladder');
   // R87 (D-1103 points 3, 333): the ladder's reward table covers every consumable rung, once each; 18 potions (two of each star); one
@@ -302,16 +313,19 @@ export function checkRules(D, C, ops) {
   // R110: the director's star scheme (D-0406's own 3/8 a star and 10 weeks a star) on the Event list's stars, as written
   for (const pool of ['bad', 'good']) for (const [k, w] of Object.entries(X.scheme[pool])) if (!close(EP.weights[pool][k], w, 0.005)) bad('R110', `the ${pool} ${k} weight is ${EP.weights[pool][k]}, the star scheme's ${w}`, `balance-apply (events.weights.${pool}.${k})`);
   for (const pool of ['bad', 'good']) for (const [k, g] of Object.entries(X.scheme.gate[pool])) if (EP.minWeek[pool][k] !== g) bad('R110', `the ${pool} ${k} gate is week ${EP.minWeek[pool][k]}, the star scheme's ${g}`, `balance-apply (events.minWeek.${pool}.${k})`);
-  // R111: the director's chain on paper reproduces its own closed form (no gate moving: bad q / (1 + q) a week, at least the good roll's q)
-  { const Wb = sum0(Object.entries(X.badW).filter(([k]) => k !== 'moodBad').map(([k, w]) => (k === 'marketBad' ? w * (1 - X.halt) : w))), qb = (EP.perRollChance.bad * Wb) / (Wb + EP.noneWeight);
-    for (const x of X.tiers.slice(2)) { const cs = x.dir; if (!close(cs.bad, qb / (1 + qb), 0.01) || cs.good < EP.perRollChance.good * 0.9) bad('R111', `T${x.t}: the director's chain deals ${r2(cs.bad)} bad events a week, its closed form ${r2(qb / (1 + qb))}`, 'derive.mjs 13c'); } }
+  // R111 (D-1153): the director's one roll on paper: from FIRST_EVENT_WEEK an event on 1 - NO_EVENT_SHARE of the weeks (bad, good and mood
+  // add to it), bad at pb / (1 + pb) with pb = e sb / (sb + sg + sm), the 0.2 and the 10 as written in P.events
+  { const e = 1 - T.NO_EVENT_SHARE, S = EP.sides, pb = (e * S.bad) / (S.bad + S.good + S.mood);
+    if (EP.noEventShare !== T.NO_EVENT_SHARE || EP.firstWeek !== T.FIRST_EVENT_WEEK) bad('R111', `P.events has noEventShare ${EP.noEventShare} and firstWeek ${EP.firstWeek}, the designer's ${T.NO_EVENT_SHARE} and ${T.FIRST_EVENT_WEEK}`, 'balance-apply (events.noEventShare, events.firstWeek)');
+    for (const x of X.tiers) { const cs = x.dir; if (!close(cs.bad, pb / (1 + pb), 0.01) || !close(cs.bad + cs.good + X.rate.mood, e, 0.01)) bad('R111', `T${x.t}: the director deals ${r2(cs.bad)} bad and ${r2(cs.good + X.rate.mood)} other events a week, its closed form ${r2(pb / (1 + pb))} bad and ${r2(e)} in all`, 'derive.mjs 13c'); } }
   // R112: the escape's weight is the derivation's, and the chain deals it 1 in ESCAPE_WEEKS (5%) from T2
   if (!close(EP.weights.bad.escape, X.escapeW, 0.005)) bad('R112', `the escape's weight is ${EP.weights.bad.escape}, the derivation's ${X.escapeW}`, 'balance-apply (events.weights.bad.escape)');
   for (const x of X.tiers.slice(1)) { const e = x.dir.byBad.escape ?? 0; if (!close(e, 1 / T.ESCAPE_WEEKS, 0.05)) bad('R112', `T${x.t}: the escape comes 1 in ${r2(1 / Math.max(1e-9, e))} weeks, not the designer's ${T.ESCAPE_WEEKS}`, 'events.weights.bad.escape'); }
   // R113: a debtor raids 1 in DEBT_RAID_WEEKS on average, its card standing to its deadline
   if (!close(C.P.threats.debtChance, X.debtChance, 1e-6)) bad('R113', `threats.debtChance is ${r2(C.P.threats.debtChance)}: a debtor every ${r2(1 / C.P.threats.debtChance + C.P.threats.raidWeeks - 1)} weeks, not the designer's ${T.DEBT_RAID_WEEKS}`, 'balance-apply (threats.debtChance)');
-  // R114: the raids start at "about week 10" (the rung P.threats.raidFromRungs pays between weeks 8 and 12 on the paper's ladder)
-  if (X.first.week < 8 || X.first.week > 12) bad('R114', `the raid clock opens at week ${X.first.week} (rung ${X.first.rung}), not about week 10`, 'P.threats.raidFromRungs');
+  // R114 (D-1153, D-1103 points 637-638): the raid clock opens at the Prestige the table holds at Lv 6, and a raid takes RAID_TAKE x its pay
+  if (C.P.threats.raidFromHeld !== X.raidFromHeld) bad('R114', `threats.raidFromHeld is ${C.P.threats.raidFromHeld}, the table's held at Lv ${X.first.level} ${X.raidFromHeld}`, 'balance-apply (threats.raidFromHeld)');
+  if (C.P.threats.raidTake !== T.RAID_TAKE) bad('R114', `threats.raidTake is ${C.P.threats.raidTake}, the designer's ${T.RAID_TAKE}`, 'balance-apply (threats.raidTake)');
   // R116: company mood is about even (good and bad evenly, D-1103 point 494): its expected points a merc-week within +-0.1
   if (Math.abs(X.mood.perMerc) > 0.1) bad('R116', `company mood gives ${r2(X.mood.perMerc)} points a merc-week, not about 0`, 'P.events.mood / the mood rows');
   // R117: every quest danger pays its threat's share on one fight: the threat on R95's budget (the foes' HP) equals its pay (on 2-3 fights the

@@ -2,7 +2,8 @@
 // `npx tsx test/gui/moment-save.ts <path>`), opens the paper and checks in code: the pair's scene with two sprites whose images loaded,
 // its bubbles coming in turn and holding at the end, a click skipping to the end, the line still printed as text below, the solo
 // moment's scene with one sprite and a thought bubble, nothing wider than the viewport; the moment's opinion change under it (D-1155: its
-// ▲/▼ the moment's way in the ok/bad colour); the front page's merc comments as sprites with speech bubbles (D-1155, point 642);
+// ▲/▼ the moment's way in the ok/bad colour); the front page's merc comments as face portraits at the line's expression with speech
+// bubbles (D-1155, D-1159; points 642, 646);
 // then the same paper under reduced motion (the end at once). The paper's strip of the coming 12 weeks (D-1147, point 618): 12 cells from this week, the save's threat deadline on its
 // due week, and the paper's Coming up lines each on the strip's cell for their week. No console or page errors. Screenshots to
 // test/screens/ (m01-...).
@@ -140,11 +141,11 @@ else {
   console.log('pair after a skip', JSON.stringify(f4));
   if (f4.step !== 'end' || f4.bubbles.length !== 2) fails.push(`pair: a click mid-play did not skip to the end (step ${f4.step})`);
 }
-// D-1155 (point 642): the front page's merc comments as the merc's sprite with the line in a speech bubble (still text)
+// D-1155, D-1159 (points 642, 646): the front page's merc comments as the merc's face with the line in a speech bubble (still text)
 const said = game.events.log.filter(e => e.paper === game.week && e.class === 'headline' && e.comment).sort((a, b) => b.star - a.star); // the paper's order
 const says = await page.evaluate(() => [...document.querySelectorAll('[data-testid="paper-says"]')].map(d => {
-  const img = [...d.querySelectorAll('img')].find(i => i.style.visibility !== 'hidden'), b = d.querySelector('.says-b'), r = d.getBoundingClientRect();
-  return { text: b?.textContent ?? '', loaded: !!img && img.complete && img.naturalWidth > 0, h: Math.round(r.height), wide: r.right > document.documentElement.clientWidth + 1 };
+  const img = d.querySelector('.says-fig img.face'), b = d.querySelector('.says-b'), r = d.getBoundingClientRect();
+  return { text: b?.textContent ?? '', src: img?.getAttribute('src') ?? '', mood: d.getAttribute('data-mood'), loaded: !!img && img.complete && img.naturalWidth > 0, h: Math.round(r.height), wide: r.right > document.documentElement.clientWidth + 1 };
 }));
 console.log('says', JSON.stringify(says));
 if (says.length !== said.length) fails.push(`says: ${says.length} bubbles for ${said.length} headline comments`);
@@ -152,7 +153,10 @@ for (const [k, e] of said.entries()) {
   const x = says[k];
   if (!x) continue;
   if (!x.text.endsWith(e.comment.line)) fails.push(`says: bubble "${x.text}" is not the comment "${e.comment.line}"`);
-  if (!x.loaded) fails.push('says: the sprite image did not load');
+  if (!x.loaded) fails.push('says: the face image did not load');
+  // D-1159 (point 646): the face portrait at the line's expression (a template comment: good news happy, bad news serious)
+  const want = e.good === false ? 'serious' : 'happy';
+  if (x.mood !== want || !x.src.endsWith(`-face-${want}.webp`)) fails.push(`says: face ${x.src} (mood ${x.mood}) is not the ${want} face`);
   if (x.h > 110) fails.push(`says: ${x.h} px tall (want compact, at most 110)`);
   if (x.wide) fails.push('says: past the viewport');
 }

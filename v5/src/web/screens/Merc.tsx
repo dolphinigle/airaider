@@ -15,7 +15,7 @@ import {
   P, awayIds, jobOf, TYPE_GLYPH, quartersPicks, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, marketSale, captiveWants, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
   tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, improvisedText, healFee, healFeeText, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, relicSlotState, type StarUpRow,
-  captiveWardNote, lockText, type AbilityView,
+  captiveWardNote, lockText, xpBoostText, type AbilityView,
 } from '../../engine/index';
 import { CLASS_IMG, SKILL_ICON, TYPE_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
 import { ChoiceBtn, Frames, SpeechBubble, Splash, type Send } from '../ui';
@@ -146,12 +146,13 @@ function LevelBlock({ s, m }: { s: GameState; m: Merc; lv?: Choice; send?: Send 
     `needs ${num(parts.total - parts.own)}${parts.traits.map(t => ` · ${t.name} ${sign(round1(t.v))}`).join('')}${parts.relic ? ` · relic ${sign(round1(parts.relic))}` : ''}${parts.unmet.map(x => ` · no ${x.need} ${sign(round1(x.v))}`).join('')}${parts.control ? ` · Control short ${sign(round1(parts.control))}` : ''}${parts.moodlets.map(x => ` · ${x.label} ${sign(x.morale)}`).join('')}`,
     terror ? `Defiance ${num(defianceOf(m))} (its level); ${controlView(s).text}` : null, // D-1063
   ];
+  const boost = xpBoostText(m); // D-1158: the top skill's XP is faster while it sits 2+ levels under its level cap
   const missing = g.blockedBy === 'xp' ? `✦ ${num(x.xp)} / ${num(x.need ?? 0)}` : g.blockedBy === 'morale' && g.need != null ? `${icon} ${num(g.morale)} / ${num(g.need)}` : null;
   return (
     <div className="mc-level" data-testid="level-block">
       <span className="mc-gl" aria-hidden="true">✦</span>
-      <Gauge tone="xp" value={x.need == null ? 1 : x.xp} max={x.need ?? 1} label={x.need == null ? 'top' : x.full ? 'full' : `${num(x.xp)} / ${num(x.need)}`}
-        tip={['XP', x.need == null ? 'top level' : `top skill ${num(x.xp)} of ${num(x.need)}: Lv ${m.level + 1} when a skill passes the rest`, x.why || null]} />
+      <Gauge tone="xp" value={x.need == null ? 1 : x.xp} max={x.need ?? 1} label={x.need == null ? 'top' : x.full ? 'full' : `${num(x.xp)} / ${num(x.need)}${boost ? ` · ${boost.split(' ')[1]}` : ''}`}
+        tip={['XP', x.need == null ? 'top level' : `top skill ${num(x.xp)} of ${num(x.need)}: Lv ${m.level + 1} when a skill passes the rest`, boost ? `${boost}: Job and quest XP` : null, x.why || null]} />
       <span className="mc-gl" aria-hidden="true">{icon}</span>
       <button type="button" className={`mc-morale${terror ? ' terror' : ''}`} data-testid="morale-gauge" aria-label={`${g.stat}: where it comes from`} onClick={e => setAt(e.currentTarget)}>
         <Gauge tone={terror ? 'terror' : 'morale'} size="lg" value={g.morale} max={gateMax(g.need, g.morale, g.projected)} ghost={g.projected}
@@ -276,6 +277,7 @@ function Skills({ s, cs, send, m, max }: Cs & { m: Merc; max?: number }) {
         `${ATTR_ICON[a]} ${skillAttrText(k)}${!m.captive && r1(eff) !== r1(t) ? `: works at ${r1(eff)} with ${levelWhy(m, k)}` : ''}`,
         `cap ${v.star >= 5 ? 'none' : cap}`,
         sb.need != null ? `XP ${r1(sb.xp)} / ${sb.need}` : 'top level',
+        xpBoostText(m, k) || null, // D-1158
         sb.frozen ? 'XP stops: above what Morale supports' : sb.full ? 'bar full: held for the next level' : null,
         idle ? 'Combat skill: does not fight (the higher star fights); counts for Jobs and checks' : isBattleSkill(k) ? 'Battle skill' : null,
       ];

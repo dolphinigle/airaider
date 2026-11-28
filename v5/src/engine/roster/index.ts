@@ -1178,6 +1178,27 @@ export function settleSkills(m: Merc, ev: GameEvent[]): void {
 /** D-0298: the share of XP a level takes: full below the star cap, cut for the 1st, 2nd, 3rd+ level past it. */
 const skillRate = (star: number, lv: number): number => { const cuts = P.roster.pastCapXp, past = lv - starCap(star); return past >= 0 ? cuts[Math.min(past, cuts.length - 1)]! : 1; };
 
+/**
+ * D-1158 (D-1103 point 644): a skill's level cap now: the lower of what Morale (Terror, Obedience) lets it reach (skillTop) and its star's
+ * soft cap (starCap; 5★ none). The designer: "also i said morale cap, should have been skill elve cap (the minimum b/w morale cap and soft cap)".
+ */
+export const skillLevelCap = (m: Merc, skill: string): number => { const sk = skillStateOf(m, skill); return sk ? Math.min(skillTop(m, skill), starCap(sk.star)) : 0; };
+/** D-1158: the levels a skill sits under its level cap (0 at or past it). */
+export const skillHeadroom = (m: Merc, skill: string): number => { const sk = skillStateOf(m, skill); return sk ? Math.max(0, skillLevelCap(m, skill) - sk.level) : 0; };
+/**
+ * D-1158: the Job and quest XP multiplier at `h` levels of headroom: x1 at h <= 1 (the key table's weeks at a level are the pace with the cap
+ * one level above: "that should ONLy be true if the morale cap is like only 1 away"), then 1 + perLevel x (h - 1), at most max
+ * (P.roster.xpHeadroom, Claude's numbers, kept under a lesson's week: "we still want training grounds etc to be useful, so dont overdo it").
+ */
+export const boostAt = (h: number): number => { const x = P.roster.xpHeadroom; return h <= 1 ? 1 : Math.min(x.max, 1 + x.perLevel * (h - 1)); };
+/** D-1158: the boost a skill's Job and quest XP gets now (Obedience, trained by lessons only: none). */
+export const skillXpBoost = (m: Merc, skill: string): number => (skill === OBEDIENCE ? 1 : boostAt(skillHeadroom(m, skill)));
+/** D-1158, for the screens: "XP x2 (3 levels under its cap, Lv 6)" when the boost applies to the skill (the top skill by default), else "". */
+export function xpBoostText(m: Merc, skill: string | null = topSkillOf(m)): string {
+  const b = skill ? skillXpBoost(m, skill) : 1;
+  return b > 1 && skill ? `XP x${round1(b)} (${skillHeadroom(m, skill)} levels under its cap, Lv ${skillLevelCap(m, skill)})` : '';
+}
+
 /** D-0405: a skill's BASE level, the permanent XP-earned level before attributes and caps (training goals and teaching read this). 0 if not held. */
 export const baseLevel = (m: Merc, skill: string): number => skillStateOf(m, skill)?.level ?? 0;
 /** D-0390, D-1096 point 48: the highest level a skill can be trained to now (what Morale or Terror supports, and Obedience), and why. */
@@ -1220,28 +1241,31 @@ export function lessonWeeks(m: Merc, skill: string, goal: number, xpPerWeek: num
  * and takes no more; a skill above what Morale (Terror, Obedience) supports gains nothing until support catches up. D-1094 point 33:
  * a skill that passes every other raises the unit's level (syncLevel). `skill` may be OBEDIENCE (a captive's or a thrall's).
  */
-export function gainSkillXp(m: Merc, skill: string, amount: number, ev: GameEvent[], why?: SkillXpWhy): void {
+export function gainSkillXp(m: Merc, skill: string, amount: number, ev: GameEvent[], why?: SkillXpWhy, boosted = false): void {
   const sk = skillStateOf(m, skill);
   if (amount <= 0) return;
   // D-1020: a check taken in a skill the unit does not hold trains nothing; said, so the player sees why
   if (!sk) { ev.push({ t: 'skillXp', unit: m.id, skill, gained: 0, level: 0, xp: 0, need: null, ...(why ? { why } : {}), stop: 'not learned', text: `${m.name}'s ${skill} no XP: not learned.` }); return; }
   const top = skillTop(m, skill), max = P.roster.maxLevel;
   // D-1020: every gain is an event, the ones that come to nothing too, with the stop in the player's words
-  let got = 0, slowed = false;
+  let got = 0, slowed = false, fast = 1;
   const say = (stop?: string): void => {
     const need = sk.level >= max ? null : skillXpNeed(sk.level), bar = need == null ? `Lv ${sk.level}` : `Lv ${sk.level}, ${Math.round(sk.xp)}/${need}`;
     ev.push({ t: 'skillXp', unit: m.id, skill, gained: got, level: sk.level, xp: sk.xp, need, ...(why ? { why } : {}), ...(slowed ? { slowed } : {}), ...(stop ? { stop } : {}),
-      text: `${m.name}'s ${skill} ${got > 0 ? `+${round1(got)} XP` : 'no XP'} (${bar})${slowed ? ', slowed past its ★ cap' : ''}${stop ? `: ${stop}` : ''}.` });
+      text: `${m.name}'s ${skill} ${got > 0 ? `+${round1(got)} XP` : 'no XP'} (${bar})${fast > 1 && got > 0 ? `, x${round1(fast)} under its cap` : ''}${slowed ? ', slowed past its ★ cap' : ''}${stop ? `: ${stop}` : ''}.` });
   };
   const stopWhy = (): string => (top >= max ? `Lv ${max} is the most` : obedienceCap(m) <= top && skill !== OBEDIENCE ? `Obedience ${obedienceCap(m)} holds it` : `${m.thrall ? 'Terror' : 'Morale'} supports Lv ${top}`);
   if (sk.level >= max) return say(`Lv ${max} is the most`);
   if (sk.level > top) return say(stopWhy()); // D-0390: earned above support: no XP accrues
-  const rate = (lv: number): number => skillRate(sk.star, lv);
+  // D-1158: a Job's or a quest's XP (`boosted`) goes at boostAt(the level cap - the level) on each level it fills, so a carry slows as it
+  // nears the cap; a level past the star cap keeps its cut alone (h is 0 there)
+  const cap = Math.min(top, starCap(sk.star)), rate = (lv: number): number => { const c = skillRate(sk.star, lv); return c < 1 ? c : boosted && skill !== OBEDIENCE ? boostAt(cap - lv) : 1; };
   // each level's XP is taken at that level's rate, so a carry never crosses the star cap at the full rate
   let raw = amount;
   while (raw > 0 && sk.level < top) {
     const c = rate(sk.level), need = skillXpNeed(sk.level) - sk.xp;
     if (c < 1) slowed = true;
+    if (c > 1) fast = Math.max(fast, c);
     if (raw * c < need) { sk.xp += raw * c; got += raw * c; say(); syncLevel(m, ev); return; }
     raw -= need / c;
     got += need;
@@ -1252,6 +1276,7 @@ export function gainSkillXp(m: Merc, skill: string, amount: number, ev: GameEven
   if (raw > 0) {
     const was = sk.xp, room = skillXpNeed(sk.level) * P.roster.xpBank;
     if (rate(sk.level) < 1) slowed = true;
+    if (rate(sk.level) > 1) fast = Math.max(fast, rate(sk.level));
     sk.xp = Math.min(sk.xp + raw * rate(sk.level), room); // D-0390: at its top it holds one level's XP
     got += sk.xp - was;
     say(sk.xp >= room - 1e-9 ? `bar full, ${stopWhy()}` : undefined);
@@ -1420,6 +1445,10 @@ export function payWages(s: GameState, ev: GameEvent[]): number {
  * - Quest: each surviving goer questWeeks(difficulty) weeks of organic XP x the share of the line passed (all on a win), split evenly over
  *   the skills it used (fights and checks; Claude's: one that used none puts it on its attack's skill).
  * D-0390: the bar holds one full bar and takes no more; a skill above what Morale (Terror, Obedience) supports gains nothing.
+ * D-1158 (D-1103 point 644): Work and quest XP are read at the SKILL's own level (its bar over the key table's weeks there; was the
+ * unit's level, so a low skill on a high merc crawled: the designer's Lv 1 Cooking at +0.4) and go at boostAt(its level cap - its level),
+ * x1 with the cap one level up, faster below; lessons keep their
+ * own rate (a Trainer's work, its goal and its preview, lessonWeeks; Claude's choice).
  */
 export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: GameEvent[]): void {
   const unitOf = (id: string): Merc | undefined => findUnit(s, id) ?? s.roster.pens?.find(c => c.id === id);
@@ -1433,7 +1462,7 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
     const job = JOBS[w.building]?.find(j => j.name === w.job);
     if (job?.kind === 'patient' || job?.kind === 'trainee') continue;
     const k = (w.skill && m.skills[w.skill as SkillName] ? w.skill as SkillName : null) ?? job?.skill ?? null; // D-0802: the Forger's ordered Type's skill; a Trainer's taught one
-    if (k) gainSkillXp(m, k, organicXp(m.level), ev, 'work');
+    if (k) gainSkillXp(m, k, organicXp(m.skills[k]?.level ?? m.level), ev, 'work', true); // D-1158: the skill's own level, x its headroom
   }
   const run = s.quest.run;
   if (questRan && run) {
@@ -1443,8 +1472,9 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
       if (!m) continue;
       const used = [...new Set((run.skillUse[id] ?? []).map(u => u.replace(/^fight:/, '')))] as SkillName[];
       const ks = used.length ? used : [attackOf(m)?.skill ?? bestSkill(m)];
-      const xp = questWeeks(q.difficulty) * organicXp(m.level) * share / ks.length;
-      for (const k of ks) gainSkillXp(m, k, xp, ev, isBattleSkill(k) || (run.skillUse[id] ?? []).includes(`fight:${k}`) ? 'fight' : 'check');
+      // D-1158: each skill's share read at its own level (before any of the gains), x its headroom
+      const xp = Object.fromEntries(ks.map(k => [k, questWeeks(q.difficulty) * organicXp(m.skills[k]?.level ?? m.level) * share / ks.length]));
+      for (const k of ks) gainSkillXp(m, k, xp[k]!, ev, isBattleSkill(k) || (run.skillUse[id] ?? []).includes(`fight:${k}`) ? 'fight' : 'check', true);
     }
   }
   // D-0390: a skill whose bar waited on support levels now that Morale has caught up

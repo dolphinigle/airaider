@@ -5,12 +5,15 @@
 
 import type { RunReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
-import { BUBBLE, an, arr, foeWords, obj, str, strEnum, type Schema } from './common';
+import { BUBBLE, FACES, TIES, an, arr, foeWords, obj, str, strEnum, type Schema } from './common';
 import { ODDS_WORDS } from '../../engine/quest/dialogue';
 import { hash } from '../../engine/util';
 
 // E-0218, D-0624 (the designer: "cheap ai models need clear concise instruction"): one plain line a merc, the shared bubble length
-const VOICE = 'speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.';
+// D-1159 (D-1103 point 646): each line's face, the expression the speaker makes (web/look.ts Mood), one short sentence for every line
+const VOICE = 'speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it.';
+/** a spoken line's fields: who, the words, then its face (D-1159; text before face, E-0218 samples/faces.md) */
+const said = (who: readonly string[]): Schema => obj({ speaker: strEnum(who), text: str, face: strEnum(FACES) });
 
 /** D-1114: what a check is for and what rides on it, in words (D-1103 points 154, 210-217; the zero-context check: say why the squad tries it) */
 const STAKE: Record<string, string> = {
@@ -47,18 +50,20 @@ const AFTER_PASS = [
   'room "Riverbank": Rope ferry, a Survival check. Odds: unlikely): Isolde tried it and pulled it off: nobody got hurt. Isolde: Made it. Barely.',
   'room "Guard post": Barred door, a Roguery check. Odds: a toss-up): Umber tried it and pulled it off: nobody got hurt. Umber: Got it. Quiet now.',
 ];
+/** D-1159 (D-1103 point 651): the ties sentence after the voice line, when a merc of the squad has a tie */
+const ties = (r: RunReq): string => (r.party.some(m => m.ties?.length) ? ` ${TIES}` : '');
 const dealt = (r: RunReq, kind: string, xs: readonly string[]): string => xs[hash(`${r.id}:${r.title}:${kind}`) % xs.length]!;
 
 export function runPrompt(r: RunReq): AiPrompt {
   return r.after ? afterPrompt(r) : beforePrompt(r);
 }
 
-/** a merc as one plain line: id, name, persona and traits, its ties to the squad (D-1123: the blurb, only for family or a status), then how they talk, a dealt quirk (D-0548: the part after the semicolon,
+/** a merc as one plain line: id, name, persona and traits, its ties to the squad as background (D-1123: the blurb, only for family or a status; D-1159: TIES), then how they talk, a dealt quirk (D-0548: the part after the semicolon,
  *  on the departure call of one quest in P.ai.quirkEvery) and their own sample lines; empty parts left out */
 function mercLine(m: RunReq['party'][number]): string {
   const [tone = '', quirk = ''] = m.speech.split(';').map(x => x.trim()), who = [m.persona, m.traits.join(', ')].filter(Boolean).join('; ');
   const says = (m.speechExamples ?? []).map(x => `"${x}"`).join(' ');
-  return `${m.id} ${m.name}${who ? `: ${who}` : ''}.${m.ties?.length ? ` ${m.name} to the squad: ${m.ties.join('; ')}.` : ''}${tone ? ` Talks: ${tone}.` : ''}${quirk ? ` Habit, used in just one of their lines: ${quirk}.` : ''}${says ? ` Says things like: ${says}` : ''}`;
+  return `${m.id} ${m.name}${who ? `: ${who}` : ''}.${m.ties?.length ? ` Background: ${m.ties.join('; ')}.` : ''}${tone ? ` Talks: ${tone}.` : ''}${quirk ? ` Habit, used in just one of their lines: ${quirk}.` : ''}${says ? ` Says things like: ${says}` : ''}`;
 }
 const header = (r: RunReq): string[] => [
   `Quest: ${r.title}. ${r.hook}`,
@@ -72,16 +77,16 @@ function beforePrompt(r: RunReq): AiPrompt {
   const ids = r.party.map(m => m.id), props: Record<string, Schema> = {};
   const situations = r.speaking.map(i => {
     const node = r.nodes[i]!, key = `n${i + 1}`;
-    props[key] = obj({ before: arr(obj({ speaker: strEnum([...(node.kind === 'check' ? ['actor'] : []), ...ids]), text: str }), 1, 1) });
+    props[key] = obj({ before: arr(said([...(node.kind === 'check' ? ['actor'] : []), ...ids]), 1, 1) });
     // D-1114 (D-1103 point 221): the room first, then the fight or the curio and what rides on its check; D-1156 (point 640): its odds for whoever tries it
     return `${key}: ${node.room ? `room "${node.room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}` : `fight with ${(node.foes ?? r.foes).join(', ')}` : `${node.place ? `${node.place}, ${an(node.skill)}` : node.skill} check ${STAKE[node.prize ? 'prize' : node.hazard ?? (node.endsQuest ? 'gate' : 'injure')] ?? STAKE.injure}${node.odds ? `. Odds: ${node.odds}` : ''}`}.`;
   });
   const check = r.speaking.some(i => r.nodes[i]?.kind === 'check'), solo = ids.length === 1;
-  props.intro = arr(obj({ speaker: strEnum(ids), text: str }), solo ? 1 : 2, 1); // D-1075
+  props.intro = arr(said(ids), solo ? 1 : 2, 1); // D-1075
   return { name: 'quest_run', system: [
     `Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. ${BUBBLE}`,
     `intro: ${solo ? 'one bubble' : 'one or two bubbles from different mercs'} as the squad sets out, about the quest itself: the place, the foes or the job.`,
-    `${VOICE}${check ? ` For a check, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. ${ODDS_LINE}` : ''}`,
+    `${VOICE}${ties(r)}${check ? ` For a check, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. ${ODDS_LINE}` : ''}`,
     [check ? 'Examples from another quest:' : 'An example from another quest:', 'intro: Lior: Bandits again? Easy money.', 'n1 (room "Forest track": fight with a bandit captain): Lior: Stay close, Isolde.', ...(check ? [`n2 (${dealt(r, 'check', BEFORE_CHECK)}`] : [])].join('\n'),
   ].join('\n\n'), user: [...header(r), ...situations].join('\n'), schema: obj(props) };
 }
@@ -89,12 +94,12 @@ function beforePrompt(r: RunReq): AiPrompt {
 /** D-0599: the bubbles after each node and on the way home, from the run as foreseen. */
 function afterPrompt(r: RunReq): AiPrompt {
   const a = r.after!, ids = r.party.map(m => m.id), solo = ids.length === 1, props: Record<string, Schema> = {};
-  r.speaking.forEach(i => { props[`n${i + 1}`] = obj({ after: arr(obj({ speaker: strEnum(ids), text: str }), solo ? 1 : 2, 1) }); });
-  props.reward = obj(Object.fromEntries(r.party.filter(m => a.alive.includes(m.id)).map(m => [m.id, obj({ end: str })])));
+  r.speaking.forEach(i => { props[`n${i + 1}`] = obj({ after: arr(said(ids), solo ? 1 : 2, 1) }); });
+  props.reward = obj(Object.fromEntries(r.party.filter(m => a.alive.includes(m.id)).map(m => [m.id, obj({ end: str, face: strEnum(FACES) })])));
   return { name: 'quest_run', system: [
     `Write speech bubbles for mercenaries on a fantasy quest that has just played out. ${BUBBLE}`,
     `The lines below say what happened at each step listed. after: ${solo ? 'one bubble' : 'one or two bubbles from different mercs,'} said right after that step, about what just happened there to the speaker or a squadmate.${solo ? '' : ' The second may answer or agree with the first, by first name.'} A merc who went down still talks, hurt; a merc who died says nothing after that. After a check, whoever tried it says how it went with that thing, given its odds.`,
-    VOICE,
+    VOICE + ties(r),
     'In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.',
     ['Examples from another quest:',
       ...(solo ? [] : ["n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine."]),
