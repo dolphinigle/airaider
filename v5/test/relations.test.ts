@@ -297,25 +297,26 @@ describe('D-1123 a seeded game: the week step', () => {
     // D-1144 (the opening simulation's opening: more stock and gold, 3 rooms at build, the manpower limit +1, the grace pool, the T1 costs in wood
     // (+ clay), the tier step at the peak row): seed 2's company and its squads differ from week 6; Orla Holt joins the ties
     // D-1103 point 623 (the playtest's temporary opening, 13 vegetables / 9 water / 12 wood / 3 clay / 150 gold): seed 2's company and its ties move again
+    // D-1153 (D-1103 point 635: no random event before week 10, one at most a week; points 637-638, the raid clock at the Prestige of Lv 6):
+    // seed 2's company differs from week 3 (its scripted good event gone): Gareth Blackwell joins the ties, a romance at week 29
     expect(ties).toEqual([
       "5 Pell Fallow and Lian Zhao became friends (a good time at the base).",
       "6 Pell Fallow and Gale Vale became friends (a good time at the base).",
       "8 Lian Zhao and Gale Vale became rivals (a bad time at the base).",
+      "9 Gale Vale and Gareth Blackwell became friends (a good time at the base).",
       "12 Pell Fallow and Gale Vale became good friends (a good time at the base).",
-      "15 Lian Zhao and Gale Vale buried the hatchet (a good time at the base).",
-      "16 Pell Fallow and Tamsin Blackwell became friends (a good time at the base).",
-      "18 Pell Fallow and Tamsin Blackwell drifted apart.",
-      "19 Pell Fallow and Lian Zhao drifted apart.",
-      "19 Lian Zhao and Tamsin Blackwell became friends (a good time at the base).",
-      "22 Pell Fallow and Tamsin Blackwell became friends (a good time at the base).",
-      "30 Pell Fallow and Takeshi Sato became friends (a good time at the base).",
+      "14 Pell Fallow and Gareth Blackwell became rivals (a bad time on the quest \"Clear the holy grotto\").",
+      "20 Lian Zhao and Gale Vale buried the hatchet.",
+      "21 Pell Fallow and Lian Zhao drifted apart.",
+      "29 Pell Fallow and Gale Vale fell in love.",
+      "29 Lian Zhao and Gareth Blackwell became friends (a good time at the base).",
     ]);
-    // D-1144 (the new opening): no tie is posted in week 30, and m1 holds two ties at week 30
-    expect(s.report!.company ?? []).toEqual(['★★ Pell Fallow and Takeshi Sato became friends (a good time at the base).']);
+    // D-1153: no tie is posted in week 30; m1 holds three ties at week 30
+    expect(s.report!.company ?? []).toEqual([]);
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "good friend of Gale Vale · 59 · 6 · good at the base (week 30)",
-      "friend of Takeshi Sato · 25 · -6 · good at the base (week 30)",
-      "on bad terms with Lian Zhao · -8 · -4 · bad at the base (week 30)",
+      "lover of Gale Vale · 97 · 7 · good at the base (week 30)",
+      "rival of Gareth Blackwell · -28 · 0 · bad on the quest \"Escort through the holy grotto\" (week 30)",
+      "on good terms with Lian Zhao · 7 · -4 · good at the base (week 30)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

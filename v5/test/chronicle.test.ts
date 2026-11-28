@@ -48,8 +48,7 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
       '2 event 2: An Old Comrade: An old comrade from Catfolk Bazaar sends Sela Thorne word from home.',
       '2 moment 0: Ines said something that stung Xiu around the fort.',
       '2 quest_won 0: Ines Ashford won the quest "Secure the primal wilds" at the primal wilds, on easy.',
-      // D-1126: week 3's board is dealt from a week stream the director no longer draws on (its own stream), and its event is a memory
-      '3 event 0: Dry Logs: The Work Yard has a good week: a little more comes out of it.',
+      // D-1153 (D-1103 point 635): no random event before week 10, so week 3's scripted good event (Dry Logs) is gone
       '3 event 2: An Old Comrade: An old comrade from Orc Horde sends Ines Ashford word from home.',
       "3 moment 0: Xiu and Sela got in each other's way around the fort.",
       '3 injured 0: Ines Ashford was hurt: Bruised Ribs (1★) at the red-moon ballroom.',
@@ -69,17 +68,17 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
       'Y1 Spr | Won 2 quests. | Common | 2',
       "Y1 Spr | The company's first quest won: Ines Ashford at the old gods' shrine. | Mythic | 1",
       'Y1 Spr | Ines said something that stung Xiu around the fort. | Common | 1',
-      'Y1 Sum | Dry Logs: The Work Yard has a good week: a little more comes out of it. | Common | 1', // D-1126: the week's event, the whole company's
+      // D-1153 (point 635): week 3's Dry Logs gone (no random event before week 10)
       'Y1 Sum | An Old Comrade: An old comrade from Orc Horde sends Ines Ashford word from home. | Uncommon | 1', // D-1127: a solo moment
       'Y1 Sum | Ines Ashford was hurt: Bruised Ribs (1★) at the red-moon ballroom. | Common | 1',
       'Y1 Sum | Ines Ashford lost the quest "Secure the red-moon ballroom" at the red-moon ballroom, on easy. | Common | 1',
     ]);
     // Xiu Li never went: only its joining and, as one of the whole company, the first win and (D-1126) the week's event; D-1127: its moments of the week
     expect(memoryRows(s, 'm2').map(r => r.text)).toEqual(['Xiu Li joined the company: a 2★ founder.', 'Ines said something that stung Xiu around the fort.', "The company's first quest won: Ines Ashford at the old gods' shrine.",
-      'Ines said something that stung Xiu around the fort.', 'Dry Logs: The Work Yard has a good week: a little more comes out of it.', "Xiu and Sela got in each other's way around the fort."]);
+      'Ines said something that stung Xiu around the fort.', "Xiu and Sela got in each other's way around the fort."]);
     const v = chronicleView(s);
     expect(v.seasons.map(x => [x.when, x.rows.map(r => r.word)])).toEqual([['Y1 Spr', ['Epic+', 'Mythic']]]);
-    expect([v.shown, v.total]).toEqual([2, 14]); // D-1127: the moments
+    expect([v.shown, v.total]).toEqual([2, 13]); // D-1127: the moments; D-1153 (point 635): week 3's event gone
   });
 
   it('folding names the others who were there, and a lone Common entry stays a sentence', () => {
@@ -205,13 +204,13 @@ describe('D-1121 both screens in the text game', () => {
     expect(textChoices(s).some(c => c.id === 'chronicle')).toBe(true);
     s = go(s, c => c.id === 'chronicle');
     const chron = renderScreen(s, textChoices(s));
-    expect(chron).toContain("Chronicle: the company's story, Rare and up (2 of 14 entries");
+    expect(chron).toContain("Chronicle: the company's story, Rare and up (2 of 13 entries");
     expect(chron).toContain("    The company's first quest won: Ines Ashford at the old gods' shrine. (Mythic)");
     expect(chron).toContain('Memorial (0):');
     s = go(s, c => c.cmd.t === 'back');
     s = go(s, c => c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === 'm1');
     const card = renderScreen(s, textChoices(s));
-    expect(card).toContain('  Memories (10; the Common ones folded by season):'); // D-1127: its two moments of the week and a solo moment
+    expect(card).toContain('  Memories (9; the Common ones folded by season):'); // D-1127: its two moments of the week and a solo moment; D-1153 (point 635): week 3's event gone
     expect(card).toContain('    Y1 Spr  Won 2 quests. (Common)');
   });
 });
