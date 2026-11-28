@@ -70,17 +70,27 @@ describe('D-0603, D-1126: the milestones', () => {
     expect(keysIn(s)).toEqual([]);
   });
 
-  it('a week with a milestone still has its ordinary draw (week 3\'s scripted good event), never on the milestone\'s target', () => {
+  // D-1153 (D-1103 point 635): a milestone is the player's own doing, so it comes on top of the one random roll and before week 10 too
+  // (was: week 3's scripted good event beside it, gone with the scripted weeks)
+  it('a milestone fires before week 10 with no random event; from week 10 it comes on top of at most one, never on its target', () => {
     const s = newGame({ seed: 2 });
     s.week = 2;
     s.base.buildings.Inn = makeBuilding('Inn', 20);
     s.base.buildings.Warehouse = makeBuilding('Warehouse', 21);
     nextWeek(s);
-    expect(s.week).toBe(P.events.firstGoodWeek);
     expect(keysIn(s).sort()).toEqual(['key.inn', 'key.warehouse']);
-    expect(ordinary(s)).toHaveLength(1);
-    expect(EVENT_BY_ID[ordinary(s)[0]!]!.good).toBe(true);
-    expect(EVENT_BY_ID[ordinary(s)[0]!]!.target).not.toBe('free:recruit');
+    expect(ordinary(s)).toEqual([]);
+    let both = 0;
+    for (let seed = 1; seed <= 30; seed++) {
+      const t = newGame({ seed });
+      t.week = 11;
+      t.base.buildings.Inn = makeBuilding('Inn', 20);
+      nextWeek(t);
+      expect(keysIn(t)).toEqual(['key.inn']);
+      expect(ordinary(t).length).toBeLessThanOrEqual(1);
+      if (ordinary(t).length) { both++; expect(EVENT_BY_ID[ordinary(t)[0]!]!.target).not.toBe('free:recruit'); }
+    }
+    expect(both).toBeGreaterThan(10);
   });
 
   it('an old save without keysDone, the Inn already standing: it fires at the next week start, once', () => {

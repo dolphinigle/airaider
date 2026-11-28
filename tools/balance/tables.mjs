@@ -1,7 +1,7 @@
 // The derivation as markdown blocks (docs/design/balance.md holds them, the Core Balancing Table first, between <!-- balance:NAME:start/end --> markers;
 // `node tools/balance-table.mjs --doc` rewrites them). One function a block.
 import { T } from './tunables.mjs';
-import { ENGINE as ENG } from './opening.mjs';
+import { ENGINE as ENG, progressAndPiles } from './opening.mjs';
 import { BASE, EFF, P, lerp, quest } from './derive.mjs';
 
 const f = (x, d = 1) => (x == null ? '-' : Math.abs(x - Math.round(x)) < 1e-9 ? String(Math.round(x)) : Number(x).toFixed(d));
@@ -164,12 +164,13 @@ export const BLOCKS = {
       ['+100% for a week (3★), good', f(X.scheme.good.outputHuge, 3), X.scheme.gate.good.outputHuge, `8 x (3/8)² ; gate 10 + 10 x (3 - 2)`],
       ['A rarer free ticket (3★)', f(X.scheme.good.freeTicketRare, 3), `Prestige tier 2 (rung week ${Math.round(X.tierWeek[0])})`, '3.5 x 3/8'],
       ['A rare free ticket (4★)', f(X.scheme.good.freeTicketTop, 3), `Prestige tier 3 (rung week ${Math.round(X.tierWeek[1])})`, '3.5 x (3/8)²'],
-      ['The escape attempt (3★, R112)', f(X.escapeW, 2), 'captives held (T2)', `1 in ${T.ESCAPE_WEEKS} weeks with the spacing: ((1 + 0.3) W0 + 2) / (0.3 x ${T.ESCAPE_WEEKS} - 1.3); as written ${X.escapeWas}: 1 in ${f(1 / X.escapeOld)} weeks`]]),
+      ['The escape attempt (3★, R112)', f(X.escapeW, 2), 'captives held (T2)', `1 in ${T.ESCAPE_WEEKS} weeks on the one roll with the spacing: r W0 / (1 - r), r = (1 + pb) / (${T.ESCAPE_WEEKS} pb), pb = ${f(X.pb, 3)}, W0 ${f(X.W0b, 2)}; as written ${X.escapeWas}: 1 in ${f(1 / X.escapeOld)} weeks`]]),
+      '', `The one roll (R111, D-1153): from week ${X.FIRST} an event on ${pct(X.eShare)} of the weeks, its side by P.events.sides among the open ones; the bad side open on ${pct(1 / (1 + X.pb))} of the weeks (pb = ${f(X.pb, 3)} on an open week): ${f2(X.rate.bad)} bad, ${f2(X.rate.good)} good and ${f2(X.rate.mood)} company mood events a week. Nothing random before week ${X.FIRST}.`,
       '', md(['T1 weeks', 'Bad events a week', 'Good events a week', 'Of the bad, 3★ or more (by weight)'], X.stages.map(s => [`${s.from}-${s.to}`, f2(s.bad), f2(s.good), pct(s.scary)])),
       '', md(['Tier (its middle row)', 'One production building (WP a week)', 'One need\'s week (WP)', 'The weekly quest\'s surplus', 'Windfall Cart (1.5 x the row\'s Merc WP)', 'Company WP', 'Progress WP'], tr.map(x => [`T${x.t} (Lv ${x.L}): ${x.nB} buildings, ${f(x.nN)} needs`, f2(x.bWp), f2(x.needWp), f2(D.rows[x.L - 1].wq.expected), f2(x.cart), f(x.company), f(x.progress)])),
       '', md(['Tier', 'Bad a week', 'Good a week', 'Bad WP', 'Good WP', '**Net WP a week**', 'Of the company\'s week', 'Of the progress', '3★+ bad / good a week'],
         tr.map(x => { const c = x.dir; return [`T${x.t}`, f2(c.bad), f2(c.good), f2(c.badWp), f2(c.goodWp), `**${f2(c.net)}**`, `${(c.ofCompany * 100).toFixed(1)}%`, `${(c.ofProgress * 100).toFixed(1)}%`, `${f(c.scaryBad, 3)} / ${f(c.scaryGood, 3)}`]; })),
-      '', md(['Raids (R114)', 'Card (top open, the world level)', 'Its value V (WP)', '2.5 V', 'Won by the table', 'Leave / answer (WP vs a week with no raid)', 'Cost a raid, the better way', `A week (every ${f(X.every)})`, 'Of the company / progress'],
+      '', `The raid clock (R114, D-1153) opens at ${X.raidFromHeld} Prestige held, the table's at Lv ${X.first.level} (week ${X.first.week}), or while a faction's favour is below 0 (none on the table).`, '', md(['Raids (R114)', 'Card (top open, the world level)', 'Its value V (WP)', `${X.takeMean} V`, 'Won by the table', 'Leave / answer (WP vs a week with no raid)', 'Cost a raid, the better way', `A week (every ${f(X.every)})`, 'Of the company / progress'],
         X.raids.map(r => [`T${r.t} (Lv ${r.L})`, r.d, f(r.V), f(r.take), pct(r.win), `${f(r.leave - r.weekly)} / ${f(r.answer - r.weekly)}`, `${f(r.cost)} (${r.choice})`, f2(r.perWeek), `${(r.ofCompany * 100).toFixed(1)}% / ${(r.ofProgress * 100).toFixed(1)}%`])),
       '', md(['Raided (−10 points over 8 weeks, R115) at Lv', 'Morale a week, the 8 weeks', 'Total', 'The level\'s Morale / its step', 'First week of the step', 'Points a level\'s step', 'The walkthrough\'s margin', 'Weeks it holds a merc'],
         X.raided.map(m => [m.L, m.morale.join(' '), m.total, `${m.full} / ${m.step}`, pct(m.ofStep), f(m.perLevel), f2(m.margin), m.held])),
@@ -186,6 +187,9 @@ export const BLOCKS = {
       ['T2 opens (a merc at Lv 7)', t2 == null ? 'not in the run' : `week ${t2 - 1}`, `week ${f(D.reach[T.TIER_START[1] - 1])}`],
       ['The opening it needs (each good\'s lowest point over T1 on every biome, from the written opening never under 0)', `${Object.entries(D.start.stock).map(([g, n]) => `${n} ${g}`).join(', ')}; ${D.start.gold} gold`, 'R24-R26: the written opening'],
       ['Grace weeks spent (P.prestige.grace, D-1103 point 612)', String(s.graceSpent), 'held never under in use on the table (R40)'],
+      ...(() => { const pp = progressAndPiles(s, T.TIER_START[1]), pl = pp.pile; return [
+        ['T1 weeks with no progress (R118: no purchase, no skill level; D-1103 point 652)', pp.none.length ? `week${pp.none.length > 1 ? 's' : ''} ${pp.none.join(', ')} of ${pp.weeks}` : `none of ${pp.weeks}`, 'every week (the designer\'s goal)'],
+        ['The largest stock over T1, in weeks of use (a good: its week\'s draw and the purchases\' goods; gold: T1\'s mean spend a week)', Object.entries(pl).map(([g, x]) => `${g} ${f(x.weeks, 1)} (week ${x.week})`).join(', ') + (pl.gold ? `; mean spend ${Math.round(pl.gold.spend)} gold a week` : ''), 'shown, not checked: no rule sizes "too much" yet (section 6 point 35)']]; })(),
       ['The reward check (R101: booked as passed on the table)', `passed at ${f(s.weeks.find(w => w.squad.length && w.Lc >= 4)?.qPass * 100, 0)}% at a card of Lv 4 (3 easy cards, the squad's battle skill on 1 in ${f(1 / (ENG.battleOnCurio.founder + ENG.battleOnCurio.third), 0)} locations' gold curios): the quest's gold over its 1x part ${Math.round(s.weeks.find(w => w.squad.length && w.Lc >= 4)?.qGold ?? 0)} gold against ${Math.round(s.weeks.find(w => w.squad.length && w.Lc >= 4)?.qGoldPassed ?? 0)} passed; over T1 the plan ends at ${Math.round(s.odds?.end ?? 0)} gold at the odds, ${Math.round(s.odds?.passed ?? 0)} passed (the written opening books it passed)`, 'section 6 point 7'],
     ]), '', md(['Week', 'Lv', 'The player does', 'Squad (card Lv)', 'Mercs: Lv / Job skill Lv @ Job', 'Morale a merc → the next level asks', 'Prestige held / in use (grace)', 'Mercs / limit (rooms)', 'Gold', `Stock (units): ${gs.join(' / ')}`],
       s.weeks.slice(0, last).map(w => [w.week + (w.halt ? ' (winter)' : ''), w.L, w.acts.join('; ') || '-', w.squad.length ? `${w.squad.map(x => x[0]).join(' + ')} (Lv ${w.Lc})` : 'none (Inn week)',

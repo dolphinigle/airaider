@@ -40,7 +40,7 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
           <article key={i} className={`pp-head ${f.good === false ? 'bad' : 'good'}`}>
             <h4>{f.title} <span className="pp-star">{STAR(f.star)}</span></h4>
             <p>{f.line}{f.gave ? ` ${f.gave}` : ''}</p>
-            {f.comment && <Says s={s} c={f.comment} />}
+            {f.comment && <Says s={s} c={f.comment} good={f.good !== false} />}
             {/* D-1150 (point 634): the Go ▸ the event banner offered, to the screen its answer points at */}
             {(() => { const b = banner.find(x => x.id === f.id), path = b && eventPath(s, b); return path ? <button type="button" className="btn small go pp-go" data-testid="paper-go" onClick={() => { for (const c of path) act(c.cmd); }}>Go ▸</button> : null; })()}
           </article>
@@ -75,10 +75,11 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
   );
 }
 
-/** D-1155 (D-1103 point 642): a merc's comment as its sprite with a speech bubble; a unit since gone keeps the plain quote. */
-function Says({ s, c }: { s: ScreenProps['s']; c: NonNullable<PaperItem['comment']> }) {
+/** D-1155, D-1159 (D-1103 points 642, 646): a merc's comment as its face with a speech bubble; a unit since gone keeps the plain quote. The
+ *  comment is the engine's template (no AI call writes it), so its face is the item's way: good news happy, bad news serious. */
+function Says({ s, c, good }: { s: ScreenProps['s']; c: NonNullable<PaperItem['comment']>; good: boolean }) {
   const u = unitById(s, c.unit);
-  return u ? <SaysLine unit={u} name={c.name} line={c.line} testid="paper-says" /> : <p className="pp-comment"><b>{c.name}:</b> “{c.line}”</p>;
+  return u ? <SaysLine unit={u} name={c.name} line={c.line} mood={good ? 'happy' : 'serious'} testid="paper-says" /> : <p className="pp-comment"><b>{c.name}:</b> “{c.line}”</p>;
 }
 
 /** D-1155 (D-1103 point 639): what the moment changed, the engine's own line with its ▲/▼ and the tie it tipped in the ok/bad colours. */

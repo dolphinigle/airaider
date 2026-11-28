@@ -4,7 +4,7 @@
 
 import type { GameState, MercTally, Run } from '../types';
 import { allUnits } from '../util';
-import { rewardComment } from '../quest/dialogue';
+import { rewardComment, rewardFace } from '../quest/dialogue';
 import { levelNote } from './views';
 
 export type HomeBadgeKind = 'mvp' | 'hurt' | 'anchor' | 'medic';
@@ -17,6 +17,7 @@ export interface HomeCard {
   leveled: { from: number; to: number } | null;
   held: string | null;                                  // a level-up held by Morale (levelNote's line)
   line: string | null;                                  // its Reward comment
+  face: string | null;                                  // D-1159: the AI's face for that line (null: the screen's rule)
   stats: MercTally & { checks: number; passed: number };
 }
 
@@ -53,7 +54,7 @@ export function homecoming(s: GameState, run: Run = s.quest.run!): HomeCard[] {
     return {
       unit: id, name: name(id), present: !!m, part: part.charAt(0).toUpperCase() + part.slice(1), badges,
       xp: x ? { got: x.got, before: x.before, after: x.after, need: x.need } : null, leveled: x?.leveled ?? null,
-      held: note?.state === 'held' ? note.line : null, line: rewardComment(s, run, id),
+      held: note?.state === 'held' ? note.line : null, line: rewardComment(s, run, id), face: rewardFace(s, run, id),
       stats: { dealt: Math.round(t.dealt), taken: Math.round(t.taken), healed: Math.round(t.healed), kills: t.kills, checks: checks.length, passed: checks.filter(c => c.pass).length },
     };
   });
