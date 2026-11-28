@@ -13,7 +13,7 @@ const pct = (x: number): string => `${Math.round(x * 100)}%`;
 export function combatSheet(s: GameState, m: Merc): string[] {
   if (m.thrall) return [];
   const f = fighterView(s, m);
-  return [`Combat: Power ${power(s, m)} · HP ${maxHp(m)} · ${f.cls} on ${f.skill} Lv ${r1(f.level)} · hit ${Math.round(f.hit)} ${f.type} every ${r1(f.cooldown)}s · crit ${pct(f.crit)}`];
+  return [`Combat: Power ${power(s, m)} · HP ${maxHp(m)} · ${f.cls} on ${f.skill} Lv ${r1(f.level)} · ${f.ab.hitText}, ${f.ab.dpsText} (single target) ${f.ab.typeText} · crit ${pct(f.crit)}`];
 }
 
 /** D-0561 item 9: a merc's matchup chips on a quest, as text: "+ Swarm: hits every foe", "− Thorns: touches: hurt by thorns". */

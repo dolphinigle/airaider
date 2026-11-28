@@ -1004,4 +1004,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1146](D-1146-the-world-map-is-the-quest-board-s-background-pins-numbered-to-the-cards-the-walk-plays-on-the-map-behind-the-screen.md) | "The world map is the quest board's background: pins numbered to the cards with leader lines, the walk out and the walk home play on the map behind the screen, the sequential map walk removed" | accepted | claude | 2026-11-28 |
 | [D-1147](D-1147-a-merc-moment-plays-as-a-small-sprite-scene-and-the-paper-op.md) | "A merc moment plays as a small sprite scene, and the paper opens with a strip of the coming 12 weeks" | accepted | claude | 2026-11-28 |
 | [D-1148](D-1148-a-drop-reads-every-layer-under-the-pointer-tile-badges-let-a-held-face-through.md) | A drop reads every layer under the pointer; a tile's badges let a held face through | accepted | claude | 2026-11-28 |
+| [D-1149](D-1149-an-ability-shows-its-hit-its-single-target-damage-a-second-i.md) | An ability shows its hit, its single-target damage a second, its damage type; its mods explain themselves | accepted | claude | 2026-11-28 |
 <!-- index:end -->
