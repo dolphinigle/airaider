@@ -39,5 +39,11 @@ The designer, verbatim (D-1103 point 647): "broker hall should be T2 yea?" The B
 ## Consequences
 
 - The Broker's Hall is now a mid-game building in price as well as in the tree. A T1 company cannot buy it.
-- `params.ts`'s ladder and level weeks follow the new purchase count. The WP golden was regenerated. The auto-player builds no Broker's Hall in its 60 weeks. On each seed the first change is a merc's level or a building's output (the XP pace), or the Prestige held and gold (the rungs): seed 1 week 28 done, seed 2 week 30, seed 3 week 29, seed 4 week 22, seed 5 week 27 and seed 6 week 21. No seed is stuck. Before the regeneration, the full suite failed only on the golden's 6 seeds (1191 passed).
+- `params.ts`'s ladder and level weeks follow the new purchase count. The WP golden was regenerated. The auto-player builds no Broker's Hall in its 60 weeks. On each seed the first change is a merc's level or a building's output (the XP pace), or the Prestige held and gold (the rungs): seed 1 week 28 done, seed 2 week 30, seed 3 week 29, seed 4 week 22, seed 5 week 27 and seed 6 week 21. No seed is stuck. Before the regeneration, the full suite failed only on the golden's 6 seeds (1191 passed). After merging main (D-1153, points 644 and 648-651), the paper still matches params, apart from the parked start keys. Against main's golden the first changes are:
+  - seed 1, week 22 end: the auto-player buys the Guild Hall, not the Hunter's Lodge;
+  - seed 2, week 59 done: gold;
+  - seeds 3, 4 and 6 (weeks 47, 18 and 30 done): a building's output;
+  - seed 5: unchanged.
+  
+  The golden was regenerated on the merged tree, and the full suite passes (1207 passed, 64 skipped).
 - E-0406's `rungs.json` (read from the ladder page) still lists 318 rungs. A full re-run of `rewards.mts` would need that page re-read. The one new row is derived by the script's own rule.
