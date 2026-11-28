@@ -14,7 +14,7 @@ import type { AiPrompt, Transport } from '../src/ai/types';
 import { sampleKey, sampleRequests } from '../src/cli/ai';
 import { autoPick } from '../src/cli/policy';
 import { abilitiesRequest, checkReply } from '../src/engine/text';
-import { ELEMENT_STYLE, FOE_ABILITIES, isPassive, typeLabel } from '../src/engine/data';
+import { ELEMENT_STYLE, FOE_ABILITIES, isPassive, quartersPool, typeLabel } from '../src/engine/data';
 /** a legal mod pick from an offer: the plain mods first, then one passive and one Element (D-0294, D-1109) */
 const legal = (offer: string[], take: number): string[] => [...offer.filter(o => !o.startsWith('to ') && !isPassive(o)), ...offer.filter(isPassive).slice(0, 1), ...offer.filter(o => o.startsWith('to ')).slice(0, 1)].slice(0, take);
 import { bestSkill, newMerc, prepareUnit, rollBattleSkill, styleOf, styleTrait } from '../src/engine/roster';
@@ -48,7 +48,7 @@ const fake = (alt = false): Transport => async p => ({ text: JSON.stringify(fake
 /** the engine's own picks with new text: an answer that changes no play */
 const sameAnswer = (req: AiRequest): Record<string, unknown> => {
   const out = fakeOut(promptFor(req).schema as Sc) as Record<string, unknown>, fb = req.fallback;
-  for (const k of ['mods', 'checks', 'pair', 'work', 'battle', 'room', 'ability']) if (k in out && fb[k] != null) out[k] = fb[k];
+  for (const k of ['mods', 'checks', 'pair', 'work', 'battle', 'room', 'quarters', 'ability']) if (k in out && fb[k] != null) out[k] = fb[k];
   return out;
 };
 const sameTransport = (reqs: () => AiRequest[]): Transport => async p => {
@@ -169,6 +169,35 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
       const hired = clone(late0); hired.roster.mercs.push(hired.roster.met.shift()!);
       expect(step(hired, { t: 'aiText', id: req.id, out }).state.roster.mercs.find(x => x.id === u.id)!.skills).toEqual(u.skills);
     }
+  });
+
+  it('D-1145: a merc\'s Quarters goods ride its recruit call: the prompt offers each tier\'s pool, two picks a tier land; a bad slot takes the seeded deal', () => {
+    const s = newGame({ seed: 6 }), m = s.roster.mercs[1]!, dealt = clone(m.quarters!);
+    const req = aiRequests(s).find(r => r.kind === 'recruit' && r.ref === m.id)!;
+    if (req.kind !== 'recruit' || !req.quarters) throw new Error('no Quarters on the recruit call');
+    const p = promptFor(req), sc = (p.schema as Sc).properties!.quarters!;
+    for (const [t, key] of [[2, 'simple'], [3, 'fine'], [4, 'rich']] as const) {
+      expect(p.user).toContain(`- ${key}: ${quartersPool(t).join(', ')}`);
+      expect(sc.properties![key]).toMatchObject({ type: 'array', minItems: 2, maxItems: 2, items: { enum: quartersPool(t) } });
+    }
+    const land = (quarters: unknown): Record<string, string[]> => { const r = step(s, { t: 'aiText', id: req.id, out: { quarters } }); expect(r.state.rng).toEqual(s.rng); return r.state.roster.mercs[1]!.quarters!; };
+    // a good answer lands as given (case and spaces forgiven)
+    expect(land({ simple: ['mead', 'Pipeweed '], fine: ['cages', 'poison'], rich: ['opium', 'beasts'] })).toEqual({ 2: ['mead', 'pipeweed'], 3: ['cages', 'poison'], 4: ['opium', 'beasts'] });
+    // a repeat, an off-pool good, a missing tier: that slot alone takes the seeded deal's next good not taken
+    const pick = (t: number, not: string[]): string => dealt[t]!.find(g => !not.includes(g))!;
+    const fine = quartersPool(3).find(g => !dealt[3]!.includes(g))!;
+    const got = land({ simple: ['mead', 'mead'], fine: ['dragons', fine] });
+    expect(got).toEqual({ 2: ['mead', pick(2, ['mead'])], 3: [pick(3, [fine]), fine], 4: dealt[4] });
+    expect(checkReply(req, { quarters: { simple: ['mead', 'mead'], fine: ['dragons', fine] } }).bad).toEqual(expect.arrayContaining(['quarters.simple.2', 'quarters.fine.1', 'quarters.rich.1', 'quarters.rich.2']));
+    // the seed's own goods picked out of order still give two different goods
+    expect(land({ simple: ['wine', dealt[2]![0]] })[2]).toEqual([dealt[2]![1], dealt[2]![0]]);
+    // no answer: the seeded deal stands (the AI-off path)
+    expect(land(undefined)).toEqual(dealt);
+    // a captive's call asks none (its room is a cell): it keeps the seeded deal
+    const c = hide(newGame({ seed: 6 }), { id: 'tc', kind: 'captive', star: 2, level: 1, leans: [], text: 'Stranger (captive)', from: 'inn', week: 1 });
+    const cr = aiRequests(c).find(r => r.kind === 'recruit' && r.captive);
+    expect(cr).toBeTruthy();
+    if (cr?.kind === 'recruit') { expect(cr.quarters).toBeUndefined(); expect(promptFor(cr).user).not.toMatch(/^quarters:/m); }
   });
 
   it('D-0466, D-0472 item 3: the AI\'s other picks never move a lean\'s battle skill: it keeps its skill and its fighting state', () => {
