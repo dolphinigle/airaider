@@ -34,7 +34,7 @@ export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianc
 export type { ControlView, ManKind, ManpowerView } from './manpower';
 export { warehouseE, decayFactor, decayLevels, decayRate, decayText, decayWeek, goldDecay, goodDecay } from './decay';
 export type { Rung, RungKind, RungView, Standing } from './ladder';
-export { activeNodes, activeSlots, activeTier, placeTier, nodeEffs, tierWeight, relicMod, buildingRelicMod, canWork, jobWho, whoRefused, whoRefusedText, costText, coveredWp, materialUnits, ownGoods, pay, prestigeFree, seedGold, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW, workJob, forgeSkill, forgeType, ORDER_SKILL, wardSkill, hasWorkerJob, jobsOf,
+export { activeNodes, activeSlots, activeTier, placeTier, nodeEffs, tierWeight, relicMod, buildingRelicMod, canWork, jobWho, whoRefused, whoRefusedText, costText, coveredWp, materialUnits, ownGoods, pay, prestigeFree, seedShort, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW, workJob, forgeSkill, forgeType, ORDER_SKILL, wardSkill, hasWorkerJob, jobsOf,
   askText, fitsSlot, slotAsk, slotUnit, syncWorn, unfitText } from './rules';
 export type { JobWho } from './rules';
 export { LESSON_BUILDINGS, TRAINING, activeLessons, awayNow, capNote, dropLessons, isTrainer, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonSummary, lessonsFor, lessonsOf, homeJobsOf, idlesText, paceRule, studentsOf, taughtStudents, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText } from './training';

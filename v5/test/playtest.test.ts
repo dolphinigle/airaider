@@ -5,7 +5,7 @@ import { hardGame, openBeds } from './unlock-helpers';
 import { choices, dealtStar, injuryStarText, newGame, step } from '../src/engine';
 import { newInjury } from '../src/engine/roster';
 import { estimateFight } from '../src/engine/fight';
-import { applyBaseCommand, costText, seedGold } from '../src/engine/base';
+import { applyBaseCommand, costText, seedShort, shortOf } from '../src/engine/base';
 import type { Cost } from '../src/engine/base/tree';
 import { fallbackName } from '../src/engine/text';
 import { line } from '../src/engine/text/ai';
@@ -30,22 +30,25 @@ describe('E-0039 playtest r2 fixes', () => {
     }
   });
 
-  it('a cost line with the state shows the seed gold when short and the materials held when short', () => {
+  it('a cost line with the state shows the seed short and the materials held when short', () => {
     const s = newGame({ seed: 1 });
     const c: Cost = { prestige: 1, gold: 15, wp: 4, materials: ['wood'], seed: { good: 'water', units: 3 }, tier: 1 };
     s.stock.water = 0;
     s.stock.wood = 1;
     const short = costText(c, s);
-    expect(seedGold(s, c)).toBeGreaterThan(0);
-    expect(short).toContain(`+${seedGold(s, c)} g`);
+    // D-1103 point 617 ("upgrades dont autobuy"): a short seed is short in goods, never its gold at the Market price
+    expect(seedShort(s, c)).toBe(3);
+    expect(short).toContain('water 3 (the seed; short: 3 water)');
+    expect(short).not.toContain(' g at the Market');
+    expect(shortOf(s, c)).toContain('3 water (the seed)');
     expect(short).toContain('have 1');
     s.stock.water = 3;
     s.stock.wood = 10;
     const ok = costText(c, s);
-    expect(ok).toContain('water 3 (seed, in stock)'); // D-0491: game words, the good first ("seed 3 water" read as weird)
+    expect(ok).toContain('water 3 (the seed, in stock)'); // D-0491: game words, the good first ("seed 3 water" read as weird)
     expect(ok).toContain('wood 4'); // one material in its units, not "4 WP of wood"
     expect(ok).not.toContain('have');
-    expect(costText(c)).toContain('any short at the Market price'); // without the state: the old line
+    expect(costText(c)).toContain('water 3 (the seed)'); // without the state
     expect(costText({ ...c, materials: ['iron', 'clay'] })).toContain('iron 0.6 · clay 2'); // D-1136: several, each required: each its share in its units
   });
 

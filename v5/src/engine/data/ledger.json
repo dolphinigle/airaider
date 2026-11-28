@@ -3605,6 +3605,10 @@
      "machinery",
      "steel"
     ]
+   ],
+   "step1": [
+    "wood",
+    "stone"
    ]
   },
   "Works": {
@@ -3626,8 +3630,7 @@
    ],
    "tiers": [
     [
-     "wood",
-     "stone"
+     "wood"
     ],
     [
      "bricks",
@@ -3641,6 +3644,10 @@
      "machinery",
      "glassware"
     ]
+   ],
+   "step1": [
+    "wood",
+    "stone"
    ]
   },
   "Halls": {
@@ -3662,6 +3669,10 @@
      "luxury furniture",
      "rugs"
     ]
+   ],
+   "step1": [
+    "wood",
+    "hides"
    ]
   }
  },

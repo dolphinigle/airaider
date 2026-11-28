@@ -43,7 +43,7 @@ import { sameCmd } from '../engine/util';
 import { rumoured, takeRange } from '../engine/events';
 import { levelTier } from '../engine/loot/table';
 import { EMBASSY, decayAt, favourKey } from '../engine/factions';
-import { TOGGLE_LIFT, baseSlots, goodLevel, levelCap, hasWorkerJob, workerW, workerWp, itemDrawShare, rationDraw, needItems, needServing, openSlots, seedGold, servedItems, toggleCap, toggleLevel, toggleUnits, unlockedGoods } from '../engine/base';
+import { TOGGLE_LIFT, baseSlots, goodLevel, levelCap, hasWorkerJob, workerW, workerWp, itemDrawShare, rationDraw, needItems, needServing, openSlots, seedShort, servedItems, toggleCap, toggleLevel, toggleUnits, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
 
@@ -603,7 +603,7 @@ function drinkBaseGold(s: GameState): number {
     if (!node) { costs.push(buildCost(b).gold); continue; }
     const n = treeOf(b).find(x => x.id === node);
     const st = bs && n ? nodeState(s, bs, n, activeNodes(s, bs)) : null;
-    if (st && (!st.blocked || st.blocked.startsWith('short of'))) costs.push(st.cost.gold + seedGold(s, st.cost)); // not before it can be bought (the Library first)
+    if (st && (!st.blocked || st.blocked.startsWith('short of'))) costs.push(st.cost.gold + (seedBuy(s, st.cost)?.gold ?? 0)); // not before it can be bought (the Library first)
   }
   return costs.length ? Math.min(...costs) : 0;
 }
@@ -2100,7 +2100,16 @@ function sellAct(s: GameState): Act | null {
 
 // ------------------------------------------------------------ the goal list: research, build, upgrades
 
-export interface Candidate { kind: 'research' | 'build' | 'node' | 'enable'; building: string; node?: string; label: string; score: number; serves?: boolean; ration?: string; prestige: number; gold: number; wp: number; materials: string[]; short: string[] }
+export interface Candidate { kind: 'research' | 'build' | 'node' | 'enable'; building: string; node?: string; label: string; score: number; serves?: boolean; ration?: string; prestige: number; gold: number; wp: number; materials: string[]; short: string[]; seed?: SeedBuy | null }
+/** D-1103 point 617 (no purchase buys a missing good): the seed units a cost lacks, whole, bought at the stall first (the auto-player's
+ *  habit where the purchase bought it before), with their gold now; null when the cost lacks no seed or the stall does not sell it. */
+export interface SeedBuy { good: string; qty: number; gold: number }
+export function seedBuy(s: GameState, c: { seed?: { good: string; units: number } | null }): SeedBuy | null {
+  const short = seedShort(s, c);
+  if (!short || !onStall(s, c.seed!.good)) return null;
+  const qty = Math.ceil(short - 1e-9);
+  return { good: c.seed!.good, qty, gold: stallCost(s, c.seed!.good, qty) };
+}
 
 /** Goods the next need tier wants (the items of built need buildings), and the building materials of the next cost rung. */
 const WANTED = new WeakMap<GameState, Set<string>>();
@@ -2745,9 +2754,11 @@ function rawCandidates(s: GameState): Candidate[] {
   const lack = (c: { prestige: number; gold: number; wp: number; materials: string[]; seed?: { good: string; units: number } | null }, earns = false, winterOff = 0): string[] => {
     const sh: string[] = [];
     if (c.prestige && c.prestige > free - (earns ? 0 : margin)) sh.push('Prestige');
-    const gold = c.gold + (c.seed ? seedGold(s, c as Parameters<typeof seedGold>[1]) : 0); // a short seed is bought at the Market price
+    // D-1103 point 617: a short seed the stall sells is bought there first (its gold counted here, buyAct's seed buy); one it does not is short
+    const sb = seedBuy(s, c), gold = c.gold + (sb?.gold ?? 0);
     if (gold && gold > s.gold - reserve + winterOff) sh.push('gold'); // D-1130: the winter's food source and a room may spend the winter's keep (winterSource)
     if (c.wp > coveredWp(s, c.materials, c.wp) + 1e-9) sh.push('goods'); // D-1136: every material its share (shortOf's rule)
+    if (!sb && seedShort(s, c)) sh.push('seed');
     return sh;
   };
   if (libraryOpen(s)) {
@@ -2772,7 +2783,7 @@ function rawCandidates(s: GameState): Candidate[] {
       const st = nodeState(s, b, n, act);
       if (st.blocked && !st.blocked.startsWith('short of')) continue;
       const score = nodeScore(s, b.name, n.kind, n, wanted, idle, st.cost.gold, st.cost.gold + st.cost.wp * P.base.wpToGold);
-      out.push({ kind: 'node', building: b.name, node: n.id, label: `${b.name}: ${n.label}`, score, prestige: st.cost.prestige, gold: st.cost.gold + seedGold(s, st.cost), wp: st.cost.wp, materials: st.cost.materials, short: lack(st.cost, category(b.name) === 'Prestige' && n.kind === 'tier', winterSource(s, { kind: 'node', building: b.name, node: n.id })) });
+      out.push({ kind: 'node', building: b.name, node: n.id, label: `${b.name}: ${n.label}`, score, prestige: st.cost.prestige, gold: st.cost.gold + (seedBuy(s, st.cost)?.gold ?? 0), wp: st.cost.wp, materials: st.cost.materials, seed: seedBuy(s, st.cost), short: lack(st.cost, category(b.name) === 'Prestige' && n.kind === 'tier', winterSource(s, { kind: 'node', building: b.name, node: n.id })) });
     }
   }
   // re-enable what a dip made it Disable (no gold: D-0307), before buying more
@@ -2953,6 +2964,7 @@ function buyAct(s: GameState): Act | null {
     if (c.kind === 'research' && category(c.building) !== 'Prestige' && !keepsGold(s, c, buildCost(c.building).gold)) continue;
     // saving for the goal holds back other buys of what it lacks, except buys that make its goods (or earn its Prestige)
     if (c !== top && !c.serves && ((reserved.has('gold') && c.gold > 0) || (reserved.has('Prestige') && c.prestige > 0 && category(c.building) !== 'Prestige'))) continue;
+    if (c.seed) { const a = stallBuy(s, c.seed.good, c.seed.qty); if (a) return a; continue; } // D-1103 point 617: the seed at the stall first, then the yield
     const act = candidateAct(c);
     if (find(peek(s, act.at), act.cmd)) return act;
   }

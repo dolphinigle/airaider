@@ -14,7 +14,7 @@ import { injuryFee, newInjury, sellables } from '../src/engine/roster';
 import { stallCost, stallGoods, stallUnit } from '../src/engine/base';
 import { healFee } from '../src/engine/base/week';
 import { clone } from '../src/engine/util';
-import { applyEff, buildingMods, entryEffs, relicMod } from '../src/engine/base/rules';
+import { applyEff, buildingMods, entryEffs, relicMod, shortOf } from '../src/engine/base/rules';
 import { toggleShown } from '../src/engine/base/wp';
 import { inputUnits, itemDrawShare, itemPoints, rationDraw, stallGold } from '../src/engine/base/tree';
 import { servicePoints } from '../src/engine/base/wp';
@@ -352,14 +352,16 @@ describe('work and production (B9–B14, B28)', () => {
     run(s, { t: 'buy', building: 'Farm', node: 'yield:grain' });
     expect(s.stock.grain).toBe(0);
     expect(g0 - s.gold).toBe(grain.gold);
-    // balance.md "Seed": the part the stock lacks is paid at the Market price
+    // D-1103 point 617 ("game should not autobuy missing resoures when upgrading"): a seed the stock lacks is short, never bought in
+    // gold (it was paid at the Market price): refused with all the gold in the world, nothing spent
     const t = rich();
     run(t, { t: 'buy', building: 'Farm', node: 't2' });
     const before = t.gold;
     t.stock.grain = 1;
-    run(t, { t: 'buy', building: 'Farm', node: 'yield:grain' });
-    expect(t.stock.grain).toBe(0);
-    expect(before - t.gold).toBe(grain.gold + Math.ceil(2 * stallGold('grain')));
+    expect(refused(t, { t: 'buy', building: 'Farm', node: 'yield:grain' })).toBe(true);
+    expect(t.gold).toBe(before);
+    expect(t.stock.grain).toBe(1);
+    expect(shortOf(t, grain)).toEqual(['2 grain (the seed)']);
   });
   it('D-0644: a new game at zero water can buy the water yield with what it starts with', () => {
     const s = newGame({ seed: 3 });

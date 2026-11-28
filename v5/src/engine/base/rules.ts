@@ -9,7 +9,7 @@ import { effLevel, roomEffect, hasTrait, maxHp, slotScore, teacherSkill, valueBo
 import { allUnits } from '../util';
 import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
-import { BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, baseSlots, copyTier, goodValue, isForgeUpgrade, hasEff, isHousing, stallGold, treeOf, RELIC_NODE, type Cost } from './tree';
+import { BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, baseSlots, copyTier, goodValue, isForgeUpgrade, hasEff, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
 
@@ -354,25 +354,28 @@ export const materialUnits = (mats: readonly string[], wp: number): { good: stri
   mats.map(g => ({ good: g, units: materialShare(mats, wp) / goodValue(g) }));
 
 /**
- * Gold for the part of a seed the stock lacks, at the Market price (balance.md "Seed": 3 units of the good, Market price if
- * not in stock; base.md: the seed comes from a quest drop or the Market).
+ * The units of a cost's seed the stock lacks (balance.md "Seed": 3 units of the good; base.md: it comes from a quest drop or the
+ * Market's stall). D-1103 point 617 ("game should not autobuy missing resoures when upgrading"; "(1) upgrades dont autobuy,
+ * correct."): a missing seed is a goods shortfall like a material's: the player gets it first, never paid in gold by the purchase.
  */
-export function seedGold(s: GameState, c: Cost): number {
-  if (!c.seed) return 0;
-  const missing = Math.max(0, c.seed.units - (s.stock[c.seed.good] ?? 0));
-  return missing > 1e-9 ? Math.ceil(missing * stallGold(c.seed.good)) : 0;
+export function seedShort(s: Pick<GameState, 'stock'>, c: { seed?: Cost['seed'] }): number {
+  const missing = c.seed ? c.seed.units - (s.stock[c.seed.good] ?? 0) : 0;
+  return missing > 1e-9 ? missing : 0;
 }
-/** What a cost is short of: Prestige, gold (the seed's Market price included), goods (materials); [] if affordable. */
+const r1 = (x: number): number => Math.round(x * 10) / 10;
+/** What a cost is short of: Prestige, gold, goods (materials), the seed ("3 grain (the seed)", D-1103 point 617); [] if affordable. */
 export function shortOf(s: GameState, c: Cost): string[] {
   const out: string[] = [];
   if (!prestigeCovers(c.prestige, prestigeFree(s))) out.push('Prestige');
-  if (c.gold + seedGold(s, c) > s.gold) out.push('gold');
+  if (c.gold > s.gold) out.push('gold');
   if (c.wp > coveredWp(s, c.materials, c.wp) + 1e-9) out.push(c.materials.join(' + '));
+  const ss = seedShort(s, c);
+  if (ss) out.push(`${r1(ss)} ${c.seed!.good} (the seed)`);
   return out;
 }
 /** Pay gold and goods (never refunded, D-0307, D-0308): D-1136, each material its even share of the WP. The Prestige is held by the entry. */
 export function pay(s: GameState, c: Cost): void {
-  s.gold -= c.gold + seedGold(s, c); // the seed's missing part at the Market price
+  s.gold -= c.gold; // D-1103 point 617: never a missing good's price (shortOf refuses a cost short of its seed)
   for (const { good: g, units } of materialUnits(c.materials, c.wp)) s.stock[g] = (s.stock[g] ?? 0) - Math.min(s.stock[g] ?? 0, units);
   if (c.seed) s.stock[c.seed.good] = Math.max(0, (s.stock[c.seed.good] ?? 0) - c.seed.units);
   for (const g of Object.keys(s.stock)) if (Math.abs(s.stock[g]!) < 1e-9) s.stock[g] = 0;
@@ -380,11 +383,10 @@ export function pay(s: GameState, c: Cost): void {
 /**
  * A cost as one line in game words (D-0491, ui-language.md section 4): "◆3 · wood 2 · 25 g · water 3 (seed, in stock)". One
  * material shows its units (the work cost at the good's value, as pay() draws it); several show their work worth ("iron/clay worth
- * 42.8"). With the state, it adds what is held when short, and the seed's gold at the Market price (E-0039 playtest r2: a 15 g
- * yield upgrade took 75 g, its 60 g seed shown nowhere).
+ * 42.8"). With the state, it adds what is held when short, the seed's too (D-1103 point 617: a short seed is short, never bought).
  */
 export function costText(c: Cost, s?: GameState): string {
-  const parts: string[] = [], r1 = (x: number): number => Math.round(x * 10) / 10;
+  const parts: string[] = [];
   if (c.prestige) parts.push(`◆${c.prestige}`);
   // D-1136: every material its own units (both required)
   if (c.wp && c.materials.length) for (const { good: g, units: need } of materialUnits(c.materials, c.wp)) {
@@ -393,8 +395,8 @@ export function costText(c: Cost, s?: GameState): string {
   } else if (c.wp) parts.push(`work worth ${r1(c.wp)}`);
   if (c.gold) parts.push(`${c.gold} g`);
   if (c.seed) {
-    const sg = s ? seedGold(s, c) : 0;
-    parts.push(`${c.seed.good} ${c.seed.units} (seed${!s ? '; any short at the Market price' : sg ? `; short: +${sg} g at the Market price` : ', in stock'})`);
+    const ss = s ? seedShort(s, c) : 0;
+    parts.push(`${c.seed.good} ${c.seed.units} (the seed${!s ? '' : ss ? `; short: ${r1(ss)} ${c.seed.good}` : ', in stock'})`);
   }
   return parts.join(' · ') || 'free';
 }
