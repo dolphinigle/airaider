@@ -12,7 +12,7 @@ import { FACTIONS } from '../src/engine/data/factions';
 import { remember } from '../src/engine/chronicle';
 import {
   BIOMES, FACTION_HOMES, GATHERERS, MAP_BIO, MAP_OWNER, MAP_W, MAP_H, baseBiomeLine, biomeMult, cellX, cellY, homeOf, isWater, mapLines, mapView,
-  ownerAt, placeOf, questPlace, regionOf, settleBase, territoryCells, wonPlaces,
+  ownerAt, placeOf, questPlace, questRoute, regionOf, settleBase, territoryCells, wonPlaces,
 } from '../src/engine/world';
 
 const nb4 = (c: number): number[] => [c - 1, c + 1, c - MAP_W, c + MAP_W].filter(j => j >= 0 && j < MAP_W * MAP_H && (Math.abs(cellX(j) - cellX(c)) + Math.abs(cellY(j) - cellY(c)) === 1));
@@ -140,8 +140,17 @@ describe('D-1125: places on the map', () => {
     expect(wonPlaces(s)).toEqual({ [dir]: 2 });
     expect(mapView(s).quests.find(q => q.id === dir)?.won).toBe(2);
     const text = mapLines(s);
-    expect(text[0]).toBe('World map (a picture in the GUI; distance never matters). Base: Waterside (Work Yard +10%, Hunter\'s Lodge −10% goods), at the south (cell 19, 15).');
-    expect(text.some(l => l.includes('The misty lake isle (south, Waterside) · won here 2×'))).toBe(true);
+    expect(text[0]).toBe('World map (a picture in the GUI, the quest board\'s background; distance never matters). Base: Waterside (Work Yard +10%, Hunter\'s Lodge −10% goods), at the south (cell 19, 15).');
+    expect(text.some(l => l.includes('The misty lake isle (south, Waterside; south-west of the base, 90 leagues) · won here 2×'))).toBe(true);
     expect(placeOf(s, 'home/horde')).toMatchObject({ name: 'The war camp, always on the move', biome: 'savanna', region: 'south-west' });
+  });
+
+  it('D-1146: each quest\'s way from the base in words: eight winds and leagues, ten a cell (display only)', () => {
+    const s = newGame({ seed: 1 }); // the base at cell (19, 15), 0-based (18, 14)
+    expect(s.quest.board.map(q => questRoute(s, q)!.line)).toEqual([
+      'The glasshouse · west of the base, 110 leagues · Jungle',
+      'The misty lake isle · south-west of the base, 90 leagues · Waterside',
+      'The fallen keep · west of the base, 120 leagues · Hills',
+    ]);
   });
 });

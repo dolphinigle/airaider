@@ -2,11 +2,12 @@
 // up, goods, this quest's Unknowns as face-down cards with Open), the checks row (Run.checks: each check's skill, ✓ or ✗ and who
 // tried it). D-1117: the homecoming first (the squad walks into the yard, one card a merc: part, badges, XP, level-up, line) and the
 // quest's full stats once (Recap) after the checks; the skill XP block (D-1020) stays. The run log stays one collapsed 📜 line. The player may meet a Stranger now (the engine lists reveal / hire /
-// keep / pass here). Every number is the run's or an engine read's; every button sends a listed choice.
+// keep / pass here). Every number is the run's or an engine read's; every button sends a listed choice. D-1146: under the banner, a strip of
+// the world map where the squad's faces walk home from the quest's pin to the base while the homecoming plays (nothing waits on it).
 
 import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
-import { levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, wage, unitStar, abilityText, attrsText, starColor, QUEST_XP_RULE, itemLabel, itemName, itemText, rarityColor, rarityWord, dropLabel, type Lootbox } from '../../engine/index';
+import { levelNote, freePens, joinBlock, manpowerWarn, penCap, pensFull, rareDrops, wage, unitStar, abilityText, attrsText, starColor, QUEST_XP_RULE, itemLabel, itemName, itemText, rarityColor, rarityWord, dropLabel, baseCell, questRoute, type Lootbox } from '../../engine/index';
 import { starNum } from '../icons';
 
 /** A box's contents in words, one line each (its tip; the reveal popup shows them big). */
@@ -23,6 +24,7 @@ import './results.css';
 import { SkillIcon } from '../SkillIcon';
 import { SkillXpBlock } from './SkillXpBlock';
 import { Homecoming, Recap } from '../present/Homecoming';
+import { MapBand } from './Map';
 
 const TITLE: Record<string, string> = { win: 'Quest complete', retreat: 'The squad retreats', wipe: 'Wiped out', failed: 'Quest failed' };
 const nameOf = (s: GameState, id: string): string => unitById(s, id)?.name ?? s.roster.fallen.find(f => f.id === id)?.name ?? id;
@@ -117,6 +119,25 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
   );
 }
 
+/** The walk home's strip height (a low band of the map: the pin and the base framed). */
+const homeRange = (W: number): [number, number] => [140, W < 700 ? 170 : 210];
+/** D-1146: the return walk on the map, in the background of the reward: the faces from the pin to the base, then they stay home. Its words
+ *  under it (text-UI parity: the text reward prints the same "Back from" line). */
+function WalkHome({ s }: { s: GameState }) {
+  const run = s.quest.run!, r = questRoute(s, run.quest), base = baseCell(s);
+  if (!r || base == null) return null;
+  const mercs = run.squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
+  return (
+    <div className="rw-walkhome">
+      <MapBand s={s} cells={[base, r.place.cell]} range={homeRange} homeLabels={false} testid="walk-home"
+        pins={[{ key: run.quest.id, cell: r.place.cell, label: r.place.name, won: 0, quest: run.quest, tone: 'lit' }]}
+        routes={[{ key: 'home', from: r.place.cell, to: base, lit: true }]}
+        walk={mercs.length ? { key: `home:${s.week}:${run.quest.id}`, from: r.place.cell, to: base, mercs, ms: 3000, label: `${mercs.map(m => m.name.split(' ')[0]).join(', ')} walking home from ${r.place.name}` } : null} />
+      <p className="note rw-where" data-testid="home-where">🏠 Back from <b>{r.place.name}</b>, {r.where}</p>
+    </div>
+  );
+}
+
 export function Reward({ s, cs, send }: ScreenProps) {
   const run = s.quest.run, next = byId(cs, 'next');
   const cta = <div className="row end"><ChoiceBtn c={next} send={send} kind="go big">Continue ▸</ChoiceBtn></div>;
@@ -128,6 +149,7 @@ export function Reward({ s, cs, send }: ScreenProps) {
         <div className="vtitle">{TITLE[run.result ?? ''] ?? run.result}</div>
         <div className="vsub">{run.quest.title}</div>
       </div>
+      <WalkHome s={s} />
       <Homecoming s={s} />{/* D-1117: the squad walks back into the yard, one card a merc (point 182) */}
       <Loot s={s} cs={cs} send={send} />
       {rareDrops(run.banked.tickets).map(x => ( // D-0426 item 4: a rare find's moment (the engine's headline)

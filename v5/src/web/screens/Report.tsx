@@ -13,7 +13,7 @@ import { useState, type ReactNode } from 'react';
 import { faceKey, useSpeakOnShow } from '../voice';
 import type { GameState, Merc, ReportSkillUp, RungPaid, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, effQualityText, valueText, askedBy, relicSlotGuide, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
+import { NEED_OF, P, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, effQualityText, valueText, askedBy, relicSlotGuide, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, reportTalk, rungsPaid, standingAt, questRoute, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
@@ -490,7 +490,8 @@ export function Report({ s, cs, send, aiWait, prepping }: ScreenProps) {
   return (
     <section className="screen wr">
       <ScreenHead title={`Week ${r.week}`} cs={cs} send={send}
-        right={r.quest && <Chip icon="⚔" text={OUTCOME[r.quest.outcome] ?? r.quest.outcome} tone={r.quest.outcome === 'win' ? 'ok' : 'bad'} tip={["This week's quest", r.quest.title]} />} />
+        right={r.quest && (() => { const way = run ? questRoute(s, run.quest) : null; /* D-1146: where the squad went, in words */ return <span data-testid="report-where"><Chip icon="⚔"
+          text={`${OUTCOME[r.quest.outcome] ?? r.quest.outcome}${way ? ` · ${way.place.name}, ${way.where}` : ''}`} tone={r.quest.outcome === 'win' ? 'ok' : 'bad'} tip={["This week's quest", r.quest.title, way?.line]} /></span>; })()} />
       {r.events?.length ? <div className="wr-events">{r.events.map(e => <Chip key={e} size="sm" icon="📣" text={e} tip={['This week\'s event', e]} />)}</div> : null}
       <div className="wr-tiles" data-testid="result-tiles">
         <Tile testid="tile-gold" icon="🪙" tone="gold" n={num(r.gold ? r.gold.after : s.gold)} delta={goldD ?? undefined} tipLines={goldTip}>

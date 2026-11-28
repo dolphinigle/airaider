@@ -14,7 +14,7 @@ import { hold, marchOut } from './march';
 import { playOnce, presentSound } from './sound';
 import './present.css';
 
-export interface BriefingHandle { sendOff: (go: () => void) => void; busy: boolean }
+export interface BriefingHandle { sendOff: (go: () => void) => void; skip: () => void; busy: boolean }
 
 /** Where a merc without art (or not on the stage yet) gets its tag: its slot's place (the stage's squad slots: 0.37 of the width, 0.11 a slot). */
 const SLOT_LEFT = (i: number): number => 0.37 - i * 0.11;
@@ -100,7 +100,7 @@ export const Briefing = forwardRef<BriefingHandle, { s: GameState; q: Quest; squ
       end();
     })();
   }, [stage, mercs, s, q.id, squad]);
-  useImperativeHandle(ref, () => ({ sendOff, get busy() { return !!sending.current; } }), [sendOff]);
+  useImperativeHandle(ref, () => ({ sendOff, skip: () => sending.current?.skip(), get busy() { return !!sending.current; } }), [sendOff]);
 
   const P = squadPower(s, squad), T = targetPower(q), top = Math.max(T * 1.35, P, 1);
   return (

@@ -1,29 +1,39 @@
-/* D-1125: the world map, plain (layout goes to playtest). The painting fills the width at its own 3:2; the code-drawn layer sits on it
-   in cell units. Labels carry a dark halo so they read on any ground (UI readability: contrast on every surface). */
+/* D-1125, D-1146: the world map. One SVG in cell units draws the painting and everything on it (Map.tsx MapLayer); the World map screen
+   shows it whole at its 3:2, the quest board and the reward show a framed band of it behind the screen. Labels carry a dark halo so they
+   read on any ground (UI readability: contrast on every surface). */
 .wm-base { font-weight: 600; }
 .wm-frame { position: relative; width: 100%; aspect-ratio: 3 / 2; max-width: calc((100vh - 150px) * 1.5); margin: 0 auto; background: #2f5f86; border-radius: 6px; overflow: hidden; }
-.wm-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; user-select: none; }
-.wm-over { position: absolute; inset: 0; width: 100%; height: 100%; }
+.wm-over { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.wm-sea { fill: #2f5f86; }
 .wm-tint { opacity: 0.22; pointer-events: none; }
 .wm-hover { fill: none; stroke: #fff8e0; stroke-width: 0.09; stroke-linejoin: round; pointer-events: none; }
 .wm-label { font-family: "Source Sans 3", sans-serif; fill: #fffaf0; stroke: rgba(20, 16, 10, 0.88); stroke-width: 0.09; paint-order: stroke; pointer-events: none; }
 .wm-label.b { font-weight: 700; }
+.wm-label.lit { fill: #ffe9a8; }
 .wm-ring { fill: #fffaf0; stroke: rgba(20, 16, 10, 0.8); stroke-width: 0.05; }
 .wm-pin.d-medium .wm-ring { fill: #e8c25a; }
 .wm-pin.d-hard .wm-ring { fill: #d9672b; }
 .wm-pin.d-nightmare .wm-ring { fill: #a3332b; }
 .wm-pin.go .wm-ring { stroke: #fff; stroke-width: 0.12; }
+.wm-pin.lit .wm-ring { stroke: #e8c25a; stroke-width: 0.16; }
+.wm-pin.quiet { opacity: 0.82; }
+.wm-pin.click { cursor: pointer; }
+.wm-no circle { fill: #23201b; stroke: #fffaf0; stroke-width: 0.05; }
+.wm-no text { fill: #fffaf0; font-weight: 700; font-family: "Source Sans 3", sans-serif; }
 .wm-won circle { fill: #3f6b3a; stroke: #fffaf0; stroke-width: 0.05; }
 .wm-won text { fill: #fffaf0; font-weight: 700; font-family: "Source Sans 3", sans-serif; }
 .wm-basepin circle { fill: #c99a1c; stroke: #fffaf0; stroke-width: 0.08; }
 .wm-basepin > text { fill: #fffaf0; }
-.wm-home rect { pointer-events: none; }
+.wm-home { pointer-events: none; }
 .wm-foot { margin-top: 6px; }
-.wm-walk { position: fixed; inset: 0; z-index: 60; background: rgba(10, 8, 5, 0.82); display: flex; align-items: center; justify-content: center; padding: 24px; cursor: pointer; }
-.wm-walk .wm-frame { max-width: calc((100vh - 48px) * 1.5); }
-.wm-path { stroke: #fffaf0; stroke-width: 0.1; stroke-dasharray: 0.25 0.22; stroke-linecap: round; opacity: 0.55; }
-.wm-path.done { opacity: 1; stroke: #e8c25a; }
-.wm-from { fill: #c99a1c; stroke: #fffaf0; stroke-width: 0.07; }
-.wm-token circle { fill: #23201b; stroke: #e8c25a; stroke-width: 0.08; }
-.wm-token text { fill: #e8c25a; }
-.wm-skip { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); background: rgba(20, 16, 10, 0.85); color: #fffaf0; padding: 4px 12px; border-radius: 12px; font-size: 0.95rem; }
+.wm-path { stroke: #fffaf0; stroke-width: 0.08; stroke-dasharray: 0.22 0.22; stroke-linecap: round; opacity: 0.5; pointer-events: none; }
+.wm-path.lit { stroke: #e8c25a; stroke-width: 0.13; opacity: 1; }
+
+/* the band behind a screen: the map framed on the places in play, never wider than its column (no sideways scroll) */
+.wm-band { position: relative; width: 100%; max-width: 100%; overflow: hidden; background: #2f5f86; }
+.wm-band > .wm-over { position: absolute; inset: 0; }
+/* a squad on the road: small faces in a line, each a ringed portrait (the unit art's face) */
+.wm-walkers { position: absolute; inset: 0; pointer-events: none; }
+.wm-walker { position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; border: 2px solid #e8c25a; background: #23201b; overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.55); will-change: transform; display: grid; place-items: center; color: #fffaf0; font-weight: 700; }
+.wm-walker img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; }
