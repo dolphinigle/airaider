@@ -6,7 +6,7 @@ import { choices, eventBanner, makeFoes, newGame, P, step } from '../src/engine'
 import { autoPick } from '../src/cli/policy';
 import { goodValue, makeBuilding, runHomeWork, consumeNeeds, setMorale } from '../src/engine/base';
 import {
-  CONDITIONS, EVENTS, EVENT_BY_ID, calendarLines, conditionLines, conditions, dealNow, drawEvents, fit, outputMult, outputWhy, paperLines, paperView, pickEvent,
+  CONDITIONS, EVENTS, EVENT_BY_ID, aheadLine, calendarLines, conditionLines, conditions, dealNow, drawEvents, fit, outputMult, outputWhy, paperLines, paperView, pickEvent,
   postEvent, questStamp, spawnCondition, startHpShare, yearView,
 } from '../src/engine/events';
 import { makeBoard } from '../src/engine/quest';
@@ -362,6 +362,7 @@ describe('D-1126: the week\'s paper and the calendar', () => {
     const s = paperWeek(), lines = paperLines(s), m = s.roster.mercs[1]!.name;
     expect(lines).toEqual([
       "THE WEEK'S PAPER · Year 1, Winter, week 1 (week 9)",
+      aheadLine(s), // D-1147: the strip of the coming 12 weeks (its own test: events-part2's threat card)
       '',
       'FRONT PAGE',
       '  [BAD] Shaft Collapse ★★: The Mine is in real trouble this week: half of what it would make is gone.',
@@ -414,7 +415,7 @@ describe('D-1126: the week\'s paper and the calendar', () => {
     expect(p.date).toBe('Year 2, Spring, week 1');
     expect(p.review!.year).toBe(1);
     expect(p.review!.lines[0]).toMatch(/joined the company: a [\d½]+★/);
-    expect(paperLines(s).slice(0, 4)).toEqual(["THE WEEK'S PAPER · Year 2, Spring, week 1 (week 12)", '', 'YEAR 1 IN REVIEW', `  ${p.review!.lines[0]}`]);
+    expect(paperLines(s).slice(0, 5)).toEqual(["THE WEEK'S PAPER · Year 2, Spring, week 1 (week 12)", aheadLine(s), '', 'YEAR 1 IN REVIEW', `  ${p.review!.lines[0]}`]);
     expect(p.news.map(n => n.title)).toEqual(['Spring Returns']);
   });
 });

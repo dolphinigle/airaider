@@ -7,7 +7,7 @@
 import type { GameState, Quest } from '../types';
 import { BIOMES, FACTION_HOMES, type Biome } from '../data/worldmap';
 import { questLocation } from '../quest/board';
-import { baseBiome, baseBiomeLine, biomeEffectText, placeOf, type MapPlace, type Region } from './map';
+import { baseBiome, baseBiomeLine, baseCell, biomeEffectText, cellX, cellY, placeOf, type MapPlace, type Region } from './map';
 
 export * from './map';
 export { BIOMES, FACTION_HOMES, GATHERERS, MAP_BIO, MAP_H, MAP_OWNER, MAP_W, homeAt, homeOf, type Biome, type BiomeDef, type FactionHome } from '../data/worldmap';
@@ -18,6 +18,21 @@ export const questPlace = (s: GameState, q: Pick<Quest, 'place' | 'foeType'>): M
 export const questBiome = (q: Pick<Quest, 'place' | 'foeType'>): Biome => questLocation(q).biome as Biome;
 /** A quest's compass region in this game. */
 export const questRegion = (s: GameState, q: Pick<Quest, 'place' | 'foeType'>): Region | null => questPlace(s, q)?.region ?? null;
+
+/** D-1146: the way from the base to a quest's place in words, for the board's cards, the text board, the reward and the report. Display
+ *  only (D-1125: distance never matters): the compass direction from the base, one of eight winds, and the distance in leagues, a map
+ *  cell LEAGUES leagues, rounded to the cell. */
+export const LEAGUES = 10;
+const WINDS = ['east', 'north-east', 'north', 'north-west', 'west', 'south-west', 'south', 'south-east'] as const;
+export interface QuestRoute { place: MapPlace; from: number; dir: string; leagues: number; where: string; line: string }
+export function questRoute(s: GameState, q: Pick<Quest, 'place' | 'foeType'>): QuestRoute | null {
+  const p = questPlace(s, q), b = baseCell(s);
+  if (!p || b == null) return null;
+  const dx = cellX(p.cell) - cellX(b), dy = cellY(p.cell) - cellY(b), d = Math.hypot(dx, dy);
+  const dir = d === 0 ? 'beside the base' : WINDS[(Math.round(Math.atan2(-dy, dx) / (Math.PI / 4)) + 8) % 8]!;
+  const leagues = Math.max(1, Math.round(d)) * LEAGUES, where = d === 0 ? 'beside the base' : `${dir} of the base, ${leagues} leagues`;
+  return { place: p, from: b, dir, leagues, where, line: `${p.name} · ${where} · ${p.biomeName}` };
+}
 
 /** D-1125 (the page's "Coming home": "A won quest leaves a small mark on its pin"): the LOCATIONs the company has won a quest at, with
  *  how many times, read from the chronicle's quest_won entries (D-1121). */
@@ -55,14 +70,15 @@ export function mapView(s: GameState): MapView {
 }
 
 const at = (p: MapPlace): string => `${p.region}, ${p.biomeName}`;
+const routeWhere = (s: GameState, id: string): string => { const q = s.quest.board.find(x => x.id === id); return (q && questRoute(s, q)?.where) ?? ''; };
 /** The text UI's `map` screen (text parity: the map is a picture only): the base, this week's quests with their region and biome, the faction homes. */
 export function mapLines(s: GameState): string[] {
   const v = mapView(s);
   return [
-    `World map (a picture in the GUI; distance never matters). ${v.base.line}, at the ${v.base.region} (cell ${v.base.cell % 30 + 1}, ${Math.floor(v.base.cell / 30) + 1}).`,
+    `World map (a picture in the GUI, the quest board's background; distance never matters). ${v.base.line}, at the ${v.base.region} (cell ${v.base.cell % 30 + 1}, ${Math.floor(v.base.cell / 30) + 1}).`,
     ...(v.moved ? [`  The base took the only cell of ${v.moved.name}, which moved to a cell taken from ${v.moved.from}.`] : []),
     'This week\'s quests:',
-    ...(v.quests.length ? v.quests.map(q => `  ${q.quest!.difficulty} · ${q.quest!.title} · ${q.name} (${at(q)})${q.quest!.planned ? ' · the plan: the squad goes here' : ''}${q.won ? ` · won here ${q.won}×` : ''}`) : ['  (none)']),
+    ...(v.quests.length ? v.quests.map(q => `  ${q.quest!.difficulty} · ${q.quest!.title} · ${q.name} (${at(q)}; ${routeWhere(s, q.quest!.id)})${q.quest!.planned ? ' · the plan: the squad goes here' : ''}${q.won ? ` · won here ${q.won}×` : ''}`) : ['  (none)']),
     'Faction homes (event quests only, never on the board):',
     ...v.homes.map(h => `  ${h.factionName}: ${h.name} (${at(h)}) · "${h.landmark}"`),
     ...(v.won.length ? ['Won before (marks on the map):', ...v.won.map(p => `  ${p.name} (${at(p)}) · won ${p.won}×`)] : []),

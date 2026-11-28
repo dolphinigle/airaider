@@ -232,3 +232,8 @@
 .sx-note { font: 600 var(--t-sm) var(--body); color: var(--muted); }
 .sx-note.warn { color: var(--warn); }
 @media (max-width: 640px) { .sx-row { grid-template-columns: 1fr; } }
+
+/* D-1146: the walk home, a low strip of the world map under the banner */
+.rw-walkhome { display: grid; gap: var(--s1); min-width: 0; }
+.rw-walkhome .wm-band { border-radius: var(--r-lg); }
+.rw-where { margin: 0; }

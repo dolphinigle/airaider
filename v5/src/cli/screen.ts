@@ -5,7 +5,9 @@
 import type { Choice, GameEvent, GameState } from '../engine/types';
 import { NEED_OF, P, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelNote, levelSummary, graceView, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
 import { BATTLE_ITEMS, BUILDINGS, JOBS } from '../engine/data';
-import { calendarLines, conditionLines, factionLines, mapLines, nextThreat, paperLines } from '../engine/index';
+import { calendarLines, conditionLines, factionLines, mapLines, nextThreat, paperLines, questRoute } from '../engine/index';
+/** D-1146: where the week's squad went (the report's quest line; the run stays on the state until next week's board). */
+const wentTo = (s: GameState, id: string): string => { const run = s.quest.run, r = run && run.quest.id === id ? questRoute(s, run.quest) : null; return r ? ` · the squad went to ${r.place.name}, ${r.where}, and back` : ''; };
 import { r1, skillXpLines, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
 import { RESEARCH_INLINE } from './screens/research';
@@ -118,7 +120,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
     const roles = (b: string) => new Set([...(JOBS[b] ?? []).map(j => j.name), ...r.work.filter(w => w.building === b).map(w => w.job)]).size;
     return [
       resultLine(s),
-      `Week ${r.week} report${r.quest ? ` · quest: ${r.quest.title} (${r.quest.outcome})` : ' · no quest'}`,
+      `Week ${r.week} report${r.quest ? ` · quest: ${r.quest.title} (${r.quest.outcome})${wentTo(s, r.quest.quest)}` : ' · no quest'}`,
       ...(r.events?.length ? [`  Events this week: ${r.events.join(', ')}`] : []),
       ...(innResult(s) ? [`  ${innResult(s)!.line}${innResult(s)!.came.map(t => ` [${ticketShown(t)}]`).join('')}`] : []), // the Inn's result (the designer's note)
       ...xpLines(s),

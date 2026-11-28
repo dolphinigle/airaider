@@ -25,3 +25,18 @@
 .cal-head { color: var(--ink); }
 .cal-coming { color: var(--bad); }
 .cal-span { color: var(--muted); }
+/* D-1147 (point 618): the paper's strip of the coming 12 weeks (this week first, D-1143's gold "this week" cell), one row on a wide screen,
+   wrapping to 6, 4 or 3 a row; the season a light tint behind dark ink (its icon and its name where it turns, never the tint alone) */
+.ahead { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--s1); margin: 0 0 var(--s2); padding: 0; list-style: none; }
+@media (max-width: 1100px) { .ahead { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .ahead { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 420px) { .ahead { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.ahead-cell { display: flex; flex-direction: column; gap: 2px; min-height: 84px; padding: 4px; overflow-wrap: anywhere; }
+.ahead-cell.s0 { background: #e9f3e1; } .ahead-cell.s1 { background: #f8f0d2; } .ahead-cell.s2 { background: #f5e4d3; } .ahead-cell.s3 { background: #e3ecf5; }
+.ahead-cell.now { border: 2px solid var(--gold); }
+.ahead-wk { font-weight: 700; color: var(--ink); }
+.ahead-cell .cal-when { display: inline-block; margin-left: 0; }
+.ahead-season { font-size: var(--t-xs); font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.ahead-item { font-size: var(--t-xs); line-height: 1.25; color: var(--ink); }
+.ahead-item.bad { color: var(--bad); font-weight: 600; }
+.pp-coming { font-size: var(--t-sm); }
