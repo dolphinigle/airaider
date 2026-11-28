@@ -1511,3 +1511,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 651. **A merc does not recite its ties.** The designer, verbatim: "very werid bug i think in end of week. mercs saying things like "vegetables are gone, and i'm maelor's friend"????" So a speaker's ties reach the AI only when the line's subject involves the tied merc, and as background, never as a fact to say (D-1159).
 
 652. **Progress every week, never too much: not the weeks.** The designer, verbatim: "its fine. the main goal ISNT the number of weeks requirement, but rather, that there should be PROGRESS each week but you never feels like you have too much rss". So T1's shorter length under D-1158 stands; R118 checks progress every week and no pile of goods or gold on the opening simulation, not a level's week (D-1158).
+
+653. **The simulation is a sketch; the paper's checks are the test.** On R118 failing on one simulated week with no progress, the designer, verbatim: "dont bother simulation then as long as the paper one works." So the opening simulation's weeks with no progress, and its piles, are shown, not checked; the paper's own rules are what must pass.

@@ -225,10 +225,11 @@ export function checkRules(D, C, ops) {
   // held (with everyone home) reaches it; on the table held never falls, so the limit at a level's reach is the rungs paid by then
   for (let L = 2; L <= T.MAX_LEVEL; L++) if (row(L).prestige < row(L - 1).prestige - 1e-9) bad('R41', `Lv ${L}: the Prestige held ${r2(row(L).prestige)} WP falls under Lv ${L - 1}'s: the limit would drop (D-1076)`, 'PRESTIGE_STAFF');
   // R118 (D-1144; D-1158, D-1103 point 652: "the main goal ISNT the number of weeks requirement, but rather, that there should be PROGRESS each
-  // week but you never feels like you have too much rss"): every T1 week of the opening simulation shows progress (a purchase, or a skill level
-  // for some merc), and it holds R40's gate (in use over held only on grace). The piles are shown numbers (the simulation block), not checked
+  // week but you never feels like you have too much rss"): the opening simulation's weeks with no progress are shown, not checked (point 653), and it holds R40's gate (in use over held only on grace). The piles are shown numbers (the simulation block), not checked
   if (D.sim) { const pp = progressAndPiles(D.sim, T.TIER_START[1]);
-    if (pp.none.length) bad('R118', `the opening simulation's week${pp.none.length > 1 ? 's' : ''} ${pp.none.join(', ')} show${pp.none.length > 1 ? '' : 's'} no progress (no purchase, no skill level)`, 'the simulation plan or the T1 rows');
+    // D-1103 point 653 (the designer: "dont bother simulation then as long as the paper one works."): a simulated week with no progress is
+    // shown (the simulation block), not checked: the paper's own checks are the test, the simulation's plan is a sketch
+    void pp;
     for (const w of D.sim.weeks) if (w.inUse > w.held && !w.acts.some(a => a.startsWith('Prestige short'))) { bad('R118', `week ${w.week}: Prestige in use ${w.inUse} over held ${w.held} with no grace left`, 'the simulation plan'); break; } }
   // R119 (D-1103 point 612): the grace pool is the designer's 3 weeks, one back every 12
   if (C.P.prestige.grace?.weeks !== 3 || C.P.prestige.grace?.refillWeeks !== 12) bad('R119', `the grace pool is ${JSON.stringify(C.P.prestige.grace)}, the designer's 3 weeks, one back every 12`, 'P.prestige.grace (the designer\'s)');
