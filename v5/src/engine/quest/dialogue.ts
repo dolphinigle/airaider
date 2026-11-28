@@ -191,6 +191,7 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
   const close = fights.flatMap(n => (n.close ? [n.close.unit] : []))[0] ?? '';
   const hurt = [...new Set(downs.map(d => d.unit))];
   const injury = (u: string): string => downs.filter(d => d.unit === u).map(d => injuryWords(d.injury)).find(Boolean) ?? 'a wound'; // no star: the model never sees a number
+  const placeOf = (n: NodeFacts): string => { const q = run.quest.nodes[n.index], p = q?.kind === 'check' ? q.place : ''; return p ? p.charAt(0).toLowerCase() + p.slice(1) : `${n.skill ?? 'hard'} work`.toLowerCase(); }; // in-world words, never "check" (the designer: immersion)
   const checks = nodes.filter(n => n.kind === 'check' && n.actor), gold = f?.gold ?? (run.banked.gold > 0 ? 'part' : 'none'), finds = f?.finds ?? [];
   const item = (u: string): { name: string; good: boolean } | null => {
     const id = run.items?.[u], d = id ? BATTLE_ITEM[id] : undefined;
@@ -210,7 +211,7 @@ export function endTalk(s: GameState, run: Run): Record<string, EndTalk> {
     ...(close && !hurt.includes(close) ? [['close', close, `${name(close)} nearly dying`] as [EndTopic, string, string]] : []),
     [gold, '', gold === 'full' ? 'bringing home the full purse' : gold === 'part' ? 'bringing home only part of the purse' : 'coming home with no gold'],
     ...(finds.length ? [['find', '', `what they found: ${finds.join(', ')}`] as [EndTopic, string, string]] : []),
-    ...checks.map((n): [EndTopic, string, string] => [n.passed ? 'checkPass' : 'checkFail', n.actor!, `${name(n.actor!)} ${n.passed ? 'pulling off' : 'failing'} the ${n.skill ?? ''} check on the way`.replace('  ', ' ')]),
+    ...checks.map((n): [EndTopic, string, string] => [n.passed ? 'checkPass' : 'checkFail', n.actor!, `${name(n.actor!)} ${n.passed ? 'getting past' : 'failing at'} the ${placeOf(n)} on the way`]),
     [end, '', how[end]!], ['home', '', 'what they want back at the fort'],
   ];
   const out: Record<string, EndTalk> = {}, taken = new Set<string>();

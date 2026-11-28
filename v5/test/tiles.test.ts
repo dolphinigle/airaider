@@ -1,3 +1,6 @@
+import LEDGER from '../src/engine/data/ledger.json';
+import { tileGate } from '../src/engine/base/tiles';
+const LEDGER_GOODS = LEDGER.goods;
 // D-0549: production tiles. The plan (tiles.ts planTiles: grid order, a WP a tile, the last part-worked, skipped tiles pass the work on,
 // shared inputs, winter), the prices (tiles and worker slots compound), buyTile and paint, and the plan the week runs.
 import { describe, expect, it } from 'vitest';
@@ -189,6 +192,11 @@ describe('D-0549: Auto tiles, a paid Research node', () => {
 });
 
 describe('D-0552: skill gates and the greedy assignment', () => {
+  // D-1164 (the designer: "all T1 crafting options should not require high level skill? otherwise they cant level up"): no tier-1 good is gated
+  it('no tier-1 good has a skill gate, in any building that makes it', () => {
+    const t1 = (LEDGER_GOODS as { name: string; tier: number; sources: { building: string }[] }[]).filter(g => g.tier === 1);
+    expect(t1.flatMap(g => g.sources.map(x => [x.building, g.name] as const)).filter(([b, g]) => tileGate(b, g) > 1)).toEqual([]);
+  });
   const gated = <T,>(m: Record<string, number>, f: () => T): T => { const old = P.base.tile.minSkill; P.base.tile.minSkill = m; try { return f(); } finally { P.base.tile.minSkill = old; } };
   // D-1136: the Kitchen's gated good is sugar now (juice moved to the Brewery)
   it('fills a gated tile with the qualified workers only, lowest skill first; work below every gate stays unused', () => {

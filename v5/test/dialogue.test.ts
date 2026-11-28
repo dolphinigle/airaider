@@ -465,8 +465,10 @@ describe('D-1156 (D-1103 point 640): a merc\'s check comment follows its odds', 
       const { s, q } = planned(seed);
       const st = step(s, { t: 'endWeek' }).state, req = aiRequests(st).find(r => r.kind === 'run' && r.after) as RunReq | undefined;
       if (!req) continue;
-      const p = runPrompt(req), checks = req.after!.facts.filter(f => / check\. Odds: /.test(f));
+      const p = runPrompt(req), checks = req.after!.facts.filter(f => /\(needs [^)]+\)\. Odds: /.test(f));
       expect(checks.length, `seed ${seed}`).toBe(q.nodes.filter((n, i) => n.kind === 'check' && req.speaking.includes(i)).length);
+      // the designer: "ai dialogues really like to refer to 'checks' ... immersion breaking": the run calls never say the word
+      for (const x of [p, runPrompt({ ...req, after: undefined })]) expect(`${x.system}\n${x.user}`).not.toMatch(/\bchecks?\b/i);
       expect(p.system.match(/^n2 \(.*tried it and failed/gm)).toHaveLength(1);
       expect(p.system.match(/^n3 \(.*tried it and pulled it off/gm)).toHaveLength(1);
       shown.add(p.system.match(/^n2 .*$/m)![0]);

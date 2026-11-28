@@ -5,7 +5,7 @@
 
 import type { RunReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
-import { BUBBLE, FACES, TIES, an, arr, foeWords, obj, str, strEnum, type Schema } from './common';
+import { BUBBLE, FACES, TIES, arr, foeWords, obj, str, strEnum, type Schema } from './common';
 import { ODDS_WORDS } from '../../engine/quest/dialogue';
 import { hash } from '../../engine/util';
 
@@ -17,7 +17,6 @@ const said = (who: readonly string[]): Schema => obj({ speaker: strEnum(who), te
 
 /** D-1114: what a check is for and what rides on it, in words (D-1103 points 154, 210-217; the zero-context check: say why the squad tries it) */
 const STAKE: Record<string, string> = {
-  prize: 'to win the prize there; a fail loses it',
   gate: 'to get past it; a fail ends the quest', wound: 'to get past it; a fail hurts whoever tries', injure: 'to get past it; a fail hurts the whole squad',
   weaken: 'to get past it; a fail weakens the squad for the next fight',
   healing: 'to rest and heal there; a fail means no rest', strengthen: 'to make use of it; a pass makes the squad stronger for the next fight',
@@ -29,26 +28,26 @@ const ODDS_LINE = `They sound as sure as their odds: ${ODDS_WORDS.slice(0, -1).j
 /** D-1156 (the designer: "is the skill check failure dialogue not ai generated? it feels a bit samey"): each call is dealt one check
  *  example of each kind by hash of the call (one fixed example was copied in shape), from these, varied in shape and odds */
 const BEFORE_CHECK = [
-  `room "Old mill": Jammed winch, a Crafting check ${STAKE.gate}. Odds: likely): actor: Rusted solid. I can free it.`,
-  `room "Cellar": Rotten stair, an Athletics check ${STAKE.wound}. Odds: a long shot): actor: That stair won't hold me. Here goes.`,
-  `room "Chapel": Sealed reliquary, a Lore check ${STAKE.prize}. Odds: very likely): actor: Old script. I can read this.`,
-  `room "Riverbank": Rope ferry, a Survival check ${STAKE.gate}. Odds: a toss-up): actor: Strong current. I might make it.`,
-  `room "Guard post": Barred door, a Roguery check ${STAKE.injure}. Odds: unlikely): actor: Nasty lock. Keep your heads down.`,
-  `room "Kennel": Snarling hound, an Animal Handling check ${STAKE.wound}. Odds: very likely): actor: Easy, girl. Good dog.`,
+  `room "Old mill": Jammed winch (needs Crafting) ${STAKE.gate}. Odds: likely): actor: Rusted solid. I can free it.`,
+  `room "Cellar": Rotten stair (needs Athletics) ${STAKE.wound}. Odds: a long shot): actor: That stair won't hold me. Here goes.`,
+  `room "Chapel": Sealed reliquary (needs Lore) to win a purse of gold there; a fail loses it. Odds: very likely): actor: Old script. I can read this.`,
+  `room "Riverbank": Rope ferry (needs Survival) ${STAKE.gate}. Odds: a toss-up): actor: Strong current. I might make it.`,
+  `room "Guard post": Barred door (needs Roguery) ${STAKE.injure}. Odds: unlikely): actor: Nasty lock. Keep your heads down.`,
+  `room "Kennel": Snarling hound (needs Animal Handling) ${STAKE.wound}. Odds: very likely): actor: Easy, girl. Good dog.`,
 ];
 const AFTER_FAIL = [
-  'room "Old mill": Locked chest, a Roguery check. Odds: unlikely): Umber tried it and failed: the prize is lost, the quest goes on. Umber: Blasted lock. Knew it.',
-  'room "Riverbank": Rope ferry, a Survival check. Odds: very likely): Isolde tried it and failed: Isolde got hurt (injury: twisted ankle), the quest goes on. Isolde: Ow! How did I slip?',
-  'room "Chapel": Sealed reliquary, a Lore check. Odds: a toss-up): Lior tried it and failed: the prize is lost, the quest goes on. Lior: Half the words are gone.',
-  'room "Guard post": Barred door, a Roguery check. Odds: a long shot): Umber tried it and failed: the whole squad got hurt, the quest goes on. Umber: Told you. Everyone all right?',
-  'room "Kennel": Snarling hound, an Animal Handling check. Odds: likely): Isolde tried it and failed: the quest is over. Isolde: It bit me! We have to go.',
+  'room "Old mill": Locked chest (needs Roguery). Odds: unlikely): Umber tried it and failed: a haul of lumber is lost, the quest goes on. Umber: Blasted lock. All that wood, gone.',
+  'room "Riverbank": Rope ferry (needs Survival). Odds: very likely): Isolde tried it and failed: Isolde got hurt (injury: twisted ankle), the quest goes on. Isolde: Ow! How did I slip?',
+  'room "Chapel": Sealed reliquary (needs Lore). Odds: a toss-up): Lior tried it and failed: a rare loot chest is lost, the quest goes on. Lior: Half the words are gone. The chest stays shut.',
+  'room "Guard post": Barred door (needs Roguery). Odds: a long shot): Umber tried it and failed: the whole squad got hurt, the quest goes on. Umber: Told you. Everyone all right?',
+  'room "Kennel": Snarling hound (needs Animal Handling). Odds: likely): Isolde tried it and failed: the quest is over. Isolde: It bit me! We have to go.',
 ];
 const AFTER_PASS = [
-  'room "Cellar": Rotten stair, an Athletics check. Odds: likely): Isolde tried it and pulled it off: the way is open. Isolde: Held my weight. Come on.',
-  'room "Old mill": Jammed winch, a Crafting check. Odds: a long shot): Umber tried it and pulled it off: the way is open. Umber: It moved? It actually moved!',
-  'room "Chapel": Sealed reliquary, a Lore check. Odds: very likely): Lior tried it and pulled it off: the prize is theirs. Lior: Old words. Easy enough.',
-  'room "Riverbank": Rope ferry, a Survival check. Odds: unlikely): Isolde tried it and pulled it off: nobody got hurt. Isolde: Made it. Barely.',
-  'room "Guard post": Barred door, a Roguery check. Odds: a toss-up): Umber tried it and pulled it off: nobody got hurt. Umber: Got it. Quiet now.',
+  'room "Cellar": Rotten stair (needs Athletics). Odds: likely): Isolde tried it and pulled it off: the way is open. Isolde: Held my weight. Come on.',
+  'room "Old mill": Jammed winch (needs Crafting). Odds: a long shot): Umber tried it and pulled it off: the way is open. Umber: It moved? It actually moved!',
+  'room "Chapel": Sealed reliquary (needs Lore). Odds: very likely): Lior tried it and pulled it off: they won a purse of gold. Lior: Old words, and gold behind them.',
+  'room "Riverbank": Rope ferry (needs Survival). Odds: unlikely): Isolde tried it and pulled it off: nobody got hurt. Isolde: Made it. Barely.',
+  'room "Guard post": Barred door (needs Roguery). Odds: a toss-up): Umber tried it and pulled it off: nobody got hurt. Umber: Got it. Quiet now.',
 ];
 /** D-1159 (D-1103 point 651): the ties sentence after the voice line, when a merc of the squad has a tie */
 const ties = (r: RunReq): string => (r.party.some(m => m.ties?.length) ? ` ${TIES}` : '');
@@ -79,14 +78,14 @@ function beforePrompt(r: RunReq): AiPrompt {
     const node = r.nodes[i]!, key = `n${i + 1}`;
     props[key] = obj({ before: arr(said([...(node.kind === 'check' ? ['actor'] : []), ...ids]), 1, 1) });
     // D-1114 (D-1103 point 221): the room first, then the fight or the curio and what rides on its check; D-1156 (point 640): its odds for whoever tries it
-    return `${key}: ${node.room ? `room "${node.room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}` : `fight with ${(node.foes ?? r.foes).join(', ')}` : `${node.place ? `${node.place}, ${an(node.skill)}` : node.skill} check ${STAKE[node.prize ? 'prize' : node.hazard ?? (node.endsQuest ? 'gate' : 'injure')] ?? STAKE.injure}${node.odds ? `. Odds: ${node.odds}` : ''}`}.`;
+    return `${key}: ${node.room ? `room "${node.room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}` : `fight with ${(node.foes ?? r.foes).join(', ')}` : `${node.place ? node.place : 'Something'} (needs ${node.skill}) ${node.prize ? `to win ${node.prize} there; a fail loses it` : STAKE[node.hazard ?? (node.endsQuest ? 'gate' : 'injure')] ?? STAKE.injure}${node.odds ? `. Odds: ${node.odds}` : ''}`}.`;
   });
   const check = r.speaking.some(i => r.nodes[i]?.kind === 'check'), solo = ids.length === 1;
   props.intro = arr(said(ids), solo ? 1 : 2, 1); // D-1075
   return { name: 'quest_run', system: [
     `Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. ${BUBBLE}`,
     `intro: ${solo ? 'one bubble' : 'one or two bubbles from different mercs'} as the squad sets out, about the quest itself: the place, the foes or the job.`,
-    `${VOICE}${ties(r)}${check ? ` For a check, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. ${ODDS_LINE}` : ''}`,
+    `${VOICE}${ties(r)}${check ? ` For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. ${ODDS_LINE}` : ''}`,
     [check ? 'Examples from another quest:' : 'An example from another quest:', 'intro: Lior: Bandits again? Easy money.', 'n1 (room "Forest track": fight with a bandit captain): Lior: Stay close, Isolde.', ...(check ? [`n2 (${dealt(r, 'check', BEFORE_CHECK)}`] : [])].join('\n'),
   ].join('\n\n'), user: [...header(r), ...situations].join('\n'), schema: obj(props) };
 }
@@ -98,7 +97,7 @@ function afterPrompt(r: RunReq): AiPrompt {
   props.reward = obj(Object.fromEntries(r.party.filter(m => a.alive.includes(m.id)).map(m => [m.id, obj({ end: str, face: strEnum(FACES) })])));
   return { name: 'quest_run', system: [
     `Write speech bubbles for mercenaries on a fantasy quest that has just played out. ${BUBBLE}`,
-    `The lines below say what happened at each step listed. after: ${solo ? 'one bubble' : 'one or two bubbles from different mercs,'} said right after that step, about what just happened there to the speaker or a squadmate.${solo ? '' : ' The second may answer or agree with the first, by first name.'} A merc who went down still talks, hurt; a merc who died says nothing after that. After a check, whoever tried it says how it went with that thing, given its odds.`,
+    `The lines below say what happened at each step listed. after: ${solo ? 'one bubble' : 'one or two bubbles from different mercs,'} said right after that step, about what just happened there to the speaker or a squadmate.${solo ? '' : ' The second may answer or agree with the first, by first name.'} A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.`,
     VOICE + ties(r),
     'In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.',
     ['Examples from another quest:',

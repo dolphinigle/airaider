@@ -4166,7 +4166,7 @@
    ],
    "base": {
     "goods": [
-     "milk"
+     "eggs"
     ],
     "text": ""
    },
@@ -4174,9 +4174,9 @@
    "upgrades": [
     {
      "kind": "yield",
-     "name": "eggs",
+     "name": "milk",
      "tier": 1,
-     "good": "eggs"
+     "good": "milk"
     },
     {
      "kind": "yield",

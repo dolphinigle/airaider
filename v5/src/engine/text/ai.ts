@@ -15,7 +15,7 @@
 
 import { P } from '../params';
 import { checkOdds, endTalk, ensureDialogue, greetingOf, greetingUtterance, shortUtterance, speaksAfter } from '../quest/dialogue';
-import { endWords, factWords } from '../quest/foresee';
+import { endWords, factWords, prizeWords } from '../quest/foresee';
 import { makeFoes } from '../fight';
 import { hazardOf, questDrops, roomName, weatherWord } from '../quest/board';
 import { seedRng } from '../rng';
@@ -127,7 +127,7 @@ export function runAfterRequest(s: GameState, run: Run): void {
     const node = q.nodes[n.index]!;
     speaking.push(n.index);
     const room = roomName(q, node.room); // D-1114: the room it played in first
-    facts.push(`n${n.index + 1} (${room ? `room "${room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${q.bossName}` : `fight with ${fightFoes(q, n.index).join(', ')}` : node.kind === 'check' ? `${node.place}, ${/^[AEIOU]/.test(node.skill) ? 'an' : 'a'} ${node.skill} check. Odds: ${checkOdds(s, run, node.skill)}` : 'treasure'}): ${factWords(s, n, q.bossName)}`);
+    facts.push(`n${n.index + 1} (${room ? `room "${room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${q.bossName}` : `fight with ${fightFoes(q, n.index).join(', ')}` : node.kind === 'check' ? `${node.place} (needs ${node.skill}). Odds: ${checkOdds(s, run, node.skill)}` : 'treasure'}): ${factWords(s, n, q.bossName, node.kind === 'check' && node.prize ? prizeWords(node.prize) : undefined)}`);
   }
   put(s, { ...base, id: `runAfter:${q.id}`, speaking, after: { facts, end: endWords(s, run), alive: run.squad, talk: Object.fromEntries(Object.entries(endTalk(s, run)).map(([id, t]) => [id, t.words])) }, fallback: {} });
 }
@@ -164,7 +164,7 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
     nodes: q.nodes.flatMap((n, i): RunReq['nodes'] => {
       const room = roomName(q, n.room), at = room ? { room } : {};
       return n.kind === 'fight' ? [{ kind: 'fight' as const, boss: n.boss, foes: fightFoes(q, i), ...at }]
-        : n.kind === 'check' ? [{ kind: 'check' as const, skill: n.skill, place: n.place, prize: !!n.prize, endsQuest: n.ends, ...(n.prize ? {} : { hazard: hazardOf(n).kind }), ...at, odds: checkOdds(s, run, n.skill) }] : [];
+        : n.kind === 'check' ? [{ kind: 'check' as const, skill: n.skill, place: n.place, ...(n.prize ? { prize: prizeWords(n.prize) } : {}), endsQuest: n.ends, ...(n.prize ? {} : { hazard: hazardOf(n).kind }), ...at, odds: checkOdds(s, run, n.skill) }] : [];
     }),
     party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => {
       const speech = quirkSpeech(m.speech ?? '', `${s.seed}:${q.id}:${m.id}:quirk`);

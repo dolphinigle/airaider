@@ -959,7 +959,7 @@ export function looksLines(s: GameState, building: string): string[] {
   if (seekOpen(s, building)) out.push(k ? `Wanted notice: looking for ${k}. A ${noun} has it ${timesText(q.innSeekStrength)}, at no cost to the odds.` : `Wanted notice: not looking for a skill. Name one and a ${noun} has it ${timesText(q.innSeekStrength)}, at no cost to the odds.`);
   if (kb && kinOpen(s, building)) {
     const w = kinWords(s, building), kin = kinOf(s, building), scope = kin.all ? `every ${noun} Unknown` : `${building === 'Inn' ? 'the Inn\'s recruits' : `the ${building}'s captives`} only`;
-    out.push(w ? `Kin notice: looking for ${w}, on ${scope}. Each ticked kind is a lean ${timesText(kinStrength(s, building))}; several ticked, each as likely. Free.` : `Kin notice: nothing ticked. Tick races and genders and each ${noun} leans to them ${timesText(kinStrength(s, building))}, free.`);
+    out.push(w ? `Kin notice: looking for ${w}, on ${scope}. Each ticked kind is a lean ${timesText(kinStrength(s, building))}; several ticked, each as likely. Free.` : `Kin notice: nothing ticked. Tick ${s.factions?.searches.length ? 'races and genders' : 'genders'} and each ${noun} leans to them ${timesText(kinStrength(s, building))}, free.${s.factions?.searches.length ? '' : ' A race joins once its faction sends its search blueprint (the Embassy).'}`);
   }
   return out;
 }

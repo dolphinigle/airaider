@@ -4,7 +4,8 @@
 // (Run.facts, recorded as a node plays). The run draws no input (D-0730: no Retreat), so the real run then plays out exactly as
 // foreseen. The copy leaves the real state untouched (its rng included). Flavor only: no rule reads it.
 
-import type { GameState, NodeFacts, Run } from '../types';
+import type { CheckPrize, GameState, NodeFacts, Run } from '../types';
+import { itemName } from '../inventory';
 import { clone, findMerc } from '../util';
 import { starWord } from '../text';
 import { BATTLE_ITEM, type HazardKind } from '../data';
@@ -13,6 +14,18 @@ import { lineGold } from './board';
 import { callName } from './dialogue';
 
 const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive', material: 'unidentified Material' };
+
+/** A check's prize in words for the run calls (the designer: "should be told what happens too, e.g., gold found, lumber found"; no numbers). */
+export function prizeWords(p: CheckPrize): string {
+  if (p.kind === 'gold') return 'a purse of gold';
+  const d = p.drop;
+  switch (d.kind) {
+    case 'goods': return `a haul of ${d.good}`;
+    case 'ticket': return `${d.ticket.star >= 2 ? `a ${starWord(d.ticket.star)} ` : 'a '}${KIND_WORD[d.ticket.kind] ?? d.ticket.kind}`.replace(/^a (?=[aeiou])/i, 'an ');
+    case 'item': return itemName(d.item).replace(/\s*\d*½?★/g, '').trim();
+    case 'box': return `a ${starWord(d.box.star)} loot chest`;
+  }
+}
 
 /** The real run as it will play: each node's facts, where and how it ends, the gold banked and the finds in words. */
 export function foresee(s: GameState): NonNullable<Run['foreseen']> {
@@ -60,10 +73,10 @@ const HAZARD_PASS: Record<HazardKind, string> = { gate: 'the way is open', wound
 const HAZARD_FAIL: Record<HazardKind, string> = { gate: 'the quest is over', wound: 'someone got hurt', injure: 'the whole squad got hurt', healing: 'no rest there', strengthen: 'no edge for the next fight', weaken: 'the squad goes into the next fight weakened' };
 
 /** One node's facts as a data line: "won; Ines went down (a broken arm); Sela dealt the most damage; Yara was left barely standing." */
-export function factWords(s: GameState, f: NodeFacts, boss: string): string {
+export function factWords(s: GameState, f: NodeFacts, boss: string, prize = 'the prize'): string {
   const n = (id: string): string => first(s, id), items = (f.items ?? []).map(x => itemWords(n(x.unit), x.item));
   if (f.kind === 'check') {
-    return `${n(f.actor ?? '')} tried it and ${f.passed ? `pulled it off: ${f.prize ? 'the prize is theirs' : HAZARD_PASS[f.hazard ?? 'injure']}` : f.ends ? 'failed: the quest is over' : f.prize ? 'failed: the prize is lost, the quest goes on' : `failed: ${f.hazard === 'wound' ? `${n(f.actor ?? '')} got hurt (injury: ${injuryWords(f.injury ?? 'hurt')})` : HAZARD_FAIL[f.hazard ?? 'injure']}, the quest goes on`}${items.map(x => `; ${x}`).join('')}.`;
+    return `${n(f.actor ?? '')} tried it and ${f.passed ? `pulled it off: ${f.prize ? `they won ${prize}` : HAZARD_PASS[f.hazard ?? 'injure']}` : f.ends ? 'failed: the quest is over' : f.prize ? `failed: ${prize} is lost, the quest goes on` : `failed: ${f.hazard === 'wound' ? `${n(f.actor ?? '')} got hurt (injury: ${injuryWords(f.injury ?? 'hurt')})` : HAZARD_FAIL[f.hazard ?? 'injure']}, the quest goes on`}${items.map(x => `; ${x}`).join('')}.`;
   }
   const out: string[] = [f.outcome === 'win' ? 'won' : f.outcome === 'wipe' ? 'lost: the whole squad went down' : f.outcome === 'stall' ? 'dragged on too long: the squad pulled back' : 'cut short: the squad pulled back'];
   for (const d of f.down ?? []) out.push(`${n(d.unit)} went down (injury: ${injuryWords(d.injury) || 'hurt'})`);

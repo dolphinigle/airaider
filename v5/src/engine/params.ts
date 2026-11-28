@@ -323,15 +323,20 @@ export const P = {
       // the Job skill level a good's tiles need, by good (an unlisted good: none); placeholders for the balancer
       // D-0552 table (RimWorld-strict, the designer: "like in rimworld for example strawberry needs skill req"), levels on the 1-20 scale
       minSkill: {
-        flax: 2, flowers: 4, fruit: 4,                                                  // Farm (E-0200: flax 3 -> 2, the Clothing ration's only input waited up to 35 weeks; D-0791 (E-0350): fruit 6 -> 4, the Mess Hall's and Tavern's tier-2 good)
-        wool: 3, honey: 6, beasts: 8,                                                   // Pasture
-        hides: 3, fish: 4, mushrooms: 3,                               // Hunter's Lodge (D-0871: mushrooms, tier 2, as the Lodge's hides; the builder's, the balancer's to move)
-        ore: 4, gems: 8,                                                                // Mine (D-1136: iron ore renamed ore)
-        rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 4, games: 5, bombs: 5,   // Workshop (E-0200: games 6 -> 5, made 12-25 weeks later than ungated; D-0791 (E-0350): parchment 6 -> 4, three buildings' tier-2 toggle)
-        leather: 3, bandages: 3, boots: 4, buckles: 5, gloves: 5, cloak: 6, 'fine clothes': 10, 'fine boots': 10, // Tailor (D-0888: gloves as belts and clasps; D-1136: belts and clasps renamed buckles)
+        // D-1164 (the designer: "rope should NOT require lv3 crafting. in general all T1 crafting options should not require high level
+        // skill? otherwise they cant level up"): a tier-1 good has no gate (test/tiles.test.ts holds it). Removed: flax 2, flowers 4,
+        // fruit 4, fish 4, hides 3, mushrooms 3, ore 4, salt 3, rope 3, parchment 4, bandages 3, games 5. The rest: D-0552's placeholders
+        wool: 3, honey: 6,                                                              // Pasture
+        beasts: 8,                                                                      // Hunter's Lodge
+        gems: 8,                                                                        // Mine
+        pottery: 4, 'practice weapons': 5, bombs: 5,                                    // Workshop
+        leather: 3, boots: 4, buckles: 5, gloves: 5, cloak: 6, 'fine clothes': 10, 'fine boots': 10, // Tailor
         cages: 4, 'iron tools': 5, steel: 7, glassware: 8, 'steel tools': 9, jewelry: 11, // Smithy
-        soap: 3, dye: 4, salve: 4, ink: 5, moonshine: 5, liqueur: 7, potion: 8, fragrance: 8, medicines: 9, poison: 6, // v5's Alchemy Lab goods, wherever they are made now (D-0885: fragrance as the potion, its shape; D-0989: poison the builder's, as spirits + 1; D-1136: spirits renamed moonshine)
-        bread: 3, tea: 3, cheese: 4, beer: 4, wine: 7, sweets: 8, roast: 8, feast: 10, // Kitchen (D-0895: roast as sweets)
+        soap: 3, dye: 4, poison: 6, fragrance: 8,                                       // Alchemy Lab
+        salve: 4, potion: 8, medicines: 9, tea: 3,                                      // Apothecary
+        ink: 5,                                                                         // Scriptorium
+        beer: 4, moonshine: 5, wine: 7, liqueur: 7,                                     // Brewery
+        bread: 3, cheese: 4, sweets: 8, roast: 8, feast: 10,                            // Kitchen
       } as Record<string, number>,
       autoGold: 182, // balance-numbers.md "prices": one T2 purchase; was 181
     },

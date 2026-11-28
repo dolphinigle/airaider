@@ -387,7 +387,7 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       if (KIN_BUILDINGS[name] && (n.id === INN_SEEK_NODE || KIN_STRENGTHS.some(([id]) => id === n.id))) {
         const noun = KIN_BUILDINGS[name]!.noun, at = KIN_STRENGTHS.findIndex(([id]) => id === n.id);
         const line = n.id === INN_SEEK_NODE ? `name a skill: a ${noun} has it ${timesText(P.quest.innSeekStrength)}, free`
-          : at === 0 ? `tick races and genders: a ${noun} leans to one ${timesText('likely')}, on its own ${noun}s or every ${noun} Unknown; free, no Prestige`
+          : at === 0 ? `tick genders, and a race once its faction sends its search blueprint: a ${noun} leans to one ${timesText('likely')}, on its own ${noun}s or every ${noun} Unknown; free, no Prestige`
           : `the Kin leans can be ${KIN_STRENGTHS.slice(0, at + 1).map(([, k]) => `${Math.round(P.tickets.strength[k] * 100)}%`).join(' or ')}; no Prestige`;
         return { effect: e('special', 'building', 0, ''), line };
       }

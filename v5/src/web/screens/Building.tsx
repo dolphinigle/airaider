@@ -194,7 +194,7 @@ function KinRow({ cs, send }: { cs: Choice[]; send: Send }) {
   const all = scope ? !(scope.cmd as { all: boolean }).all : false;
   return (
     <>
-      <div className="bs-seekline" data-testid="kin-race"><span className="bs-seekwhat">Races:</span><span className="bs-toggles">{toggle('race')}</span></div>
+      <div className="bs-seekline" data-testid="kin-race"><span className="bs-seekwhat">Races:</span><span className="bs-toggles">{toggle('race').length ? toggle('race') : <span style={{ color: 'var(--muted)' }}>none yet: a faction's search blueprint (the Embassy) adds its race</span>}</span></div>
       <div className="bs-seekline" data-testid="kin-gender"><span className="bs-seekwhat">Genders:</span><span className="bs-toggles">{toggle('gender')}</span></div>
       <div className="bs-seekline" data-testid="kin-scope">
         <span className="bs-seekwhat">On:</span><b className="bs-seeknow">{all ? 'every Unknown of its kind' : 'its own only'}</b>
