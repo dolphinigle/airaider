@@ -38,8 +38,17 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // the larger of this and MANPOWER. 8 by Lv 4 (week 7) is Claude's reading of "early"
   // D-1103 point 611, the designer: "also i recommend increasing manpower limit, first one from 8 -> 9, susequent ones just +1 to everything"
   // (Claude's reading, D-1144, to confirm): the early plateau 8 -> 9 (Lv 4), and past it the limit is the company's row + MANPOWER_LIMIT_OVER
-  MANPOWER_LIMIT: { 1: 5, 2: 6, 3: 7, 4: 9 },
+  // D-1161 (D-1103 point 648), the designer: "we increased manpower by about 1 to 9 right early? so new room price should remain same 1->9.
+  // actually lets just use 10 for good number.": the early plateau 9 -> 10 (Lv 4)
+  MANPOWER_LIMIT: { 1: 5, 2: 6, 3: 7, 4: 10 },
   MANPOWER_LIMIT_OVER: 1,
+  // D-1161, the designer: "the above table should finish as 36.": the limit at Lv 21 (was the row 34 + 1); the last tier's levels are
+  // smoothed from Lv 16's limit to it (principle 12), never under the row + MANPOWER_LIMIT_OVER
+  MANPOWER_LIMIT_TOP: 36,
+  // D-1161, the designer: "1-10, 11-20, 21-30, 31-40, 41+ instead" and "thrall rooms should be the same": the rooms' (and the Prison's
+  // cells') price bands: a copy up to 10 costs the T1 price, 11-20 T2, 21-30 T3, 31-40 T4, past 40 the T4 price x extraRoomGrowth a copy past
+  // it (was each tier's cap the manpower row at its peak: 8 / 18 / 27 / 34). The rooms at build stay the row at Lv 2 (3, D-1144)
+  ROOM_BANDS: [10, 20, 30, 40],
   // the squad a quest asks, by its difficulty (D-1105, the designer: "easy always 2", "merc third slot is ALWAYS NECESSARY for
   // medium/hard/nightmare quests"): easy 2 (1 at Lv 1, R9's old row, a question for the designer), medium and harder 3. The row's squad
   // column is its weekly quest's (derive.mjs keyRow). Was L => 1 / 2 / 3 from Lv 12, the War Room's Squads of three (D-0940, removed)

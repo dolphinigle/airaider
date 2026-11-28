@@ -231,8 +231,16 @@ export function checkRules(D, C, ops) {
   if (C.P.prestige.grace?.weeks !== 3 || C.P.prestige.grace?.refillWeeks !== 12) bad('R119', `the grace pool is ${JSON.stringify(C.P.prestige.grace)}, the designer's 3 weeks, one back every 12`, 'P.prestige.grace (the designer\'s)');
   // R77: the manpower limit 5 -> 8 by Lv 4
   // D-1144 (D-1103 point 611: "first one from 8 -> 9, susequent ones just +1 to everything"): 9 by Lv 4, then the row + 1
-  if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 9 }) || T.MANPOWER_LIMIT_OVER !== 1 || D.prestige.manpowerBase !== 5 || D.prestige.limitAt[3] < 9) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${D.prestige.limitAt[3]} at Lv 4`, 'MANPOWER_LIMIT');
+  // D-1161 (D-1103 point 648: "actually lets just use 10 for good number."; "the above table should finish as 36."): 10 by Lv 4, then the
+  // row + 1, 36 at Lv 21 (Lv 17-20 smoothed from Lv 16's), whole and never falling
+  const lr = D.prestige.limitRow;
+  if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 10 }) || T.MANPOWER_LIMIT_OVER !== 1 || T.MANPOWER_LIMIT_TOP !== 36 || D.prestige.manpowerBase !== 5 || D.prestige.limitAt[3] < 10 || lr.at(-1) !== 36) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${D.prestige.limitAt[3]} at Lv 4, ${lr.at(-1)} at Lv 21`, 'MANPOWER_LIMIT');
+  lr.forEach((x, i) => { if (x !== Math.round(x) || (i && x < lr[i - 1]) || (i >= 4 && x < row(i + 1).m + T.MANPOWER_LIMIT_OVER)) bad('R77', `Lv ${i + 1}: the limit row is ${x} (whole, never falling, at least the row + ${T.MANPOWER_LIMIT_OVER})`, 'MANPOWER_LIMIT_TOP'); });
   for (let L = 5; L <= T.MAX_LEVEL; L++) if (D.prestige.limitAt[L - 1] + 1e-9 < row(L).m + T.MANPOWER_LIMIT_OVER) bad('R77', `Lv ${L}: the rungs paid by its reach give ${D.prestige.limitAt[L - 1]} manpower, the row + ${T.MANPOWER_LIMIT_OVER} is ${row(L).m + T.MANPOWER_LIMIT_OVER}`, 'RUNG_WEEKS');
+  // R120 (D-1161: "1-10, 11-20, 21-30, 31-40, 41+ instead", "thrall rooms should be the same"): the rooms' and cells' bands are the designer's
+  { const want = [row(2).m, ...T.ROOM_BANDS], w = p => ops.find(o => o.path === p)?.value;
+    if (!eqJ(T.ROOM_BANDS, [10, 20, 30, 40]) || !eqJ(w('base.dormRooms'), want) || !eqJ(w('base.cells'), want)) bad('R120', `rooms ${JSON.stringify(w('base.dormRooms'))}, cells ${JSON.stringify(w('base.cells'))}: the rooms at build then the designer's bands ${JSON.stringify(want)}`, 'ROOM_BANDS (the designer\'s)');
+    if (D.roomsBought.at(-1) > T.ROOM_BANDS.at(-1)) bad('R120', `the company buys ${D.roomsBought.at(-1)} rooms, past the top band`, 'ROOM_BANDS'); }
   // R78: the ladder's prizes: two recruits, later recruit prizes boxes worth a week of progress where they land
   if (lo.ladder.rec !== C.P.prestige.ladder.recruitTickets || lo.boxes.some(b => b.worth !== Math.round(row(b.L).progress * T.WP_TO_GOLD))) bad('R78', `the ladder deals ${lo.ladder.rec} recruits, or a box rung is not a week of progress`, 'the ladder');
   // R87 (D-1103 points 3, 333): the ladder's reward table covers every consumable rung, once each; 18 potions (two of each star); one

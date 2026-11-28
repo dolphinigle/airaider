@@ -494,8 +494,12 @@ function deriveOnce(C) {
   // T2 / T3 buildings, their Fittings, a T2 tier step, a toggle, were counted as purchases of a tier before their building can be built)
   const bTier = Object.fromEntries(C.buildings.map(b => [b.name, b.buildTier ?? 1]));
   const add = (building, what, tier, kind, holds) => buys.push({ building, what, tier: Math.max(1, Math.min(4, Math.max(tier, bTier[building] ?? 1))), kind, holds });
-  const roomCaps = [row(2).m, ...T.TIER_PEAK.map(L => row(L).m)]; // rooms at build = Lv 2's manpower, then each tier's peak
-  D.roomCaps = roomCaps;
+  // the rooms (and cells) at build = Lv 2's manpower, then the designer's price bands (D-1161: "1-10, 11-20, 21-30, 31-40, 41+ instead",
+  // "thrall rooms should be the same"); the rooms the company BUYS are the manpower row's, counted in the tier it reaches each count
+  // (rooms at the tier peaks), so a T2 week buying room 9 or 10 pays the T1 price the band gives (the paper counts it at T2's, a little dear)
+  D.roomCaps = [row(2).m, ...T.ROOM_BANDS];
+  const roomCaps = [row(2).m, ...T.TIER_PEAK.map(L => row(L).m)];
+  D.roomsBought = roomCaps;
   for (const b of C.buildings) {
     if (!starts.has(b.name)) add(b.name, 'research + build', b.buildTier, 'build', true); // the research holds the Prestige, the Build takes the price
     for (const n of b.nodes) {
@@ -657,7 +661,12 @@ function deriveOnce(C) {
     const payWeek = at => grid.find(t => heldAt(t) + 1e-9 >= at) ?? D.reach[T.MAX_LEVEL - 1];
     // D-1081: the limit the rungs give: the company's row, or MANPOWER_LIMIT early where that is higher (the carrot ahead of the company);
     // D-1144 (D-1103 point 611): the company's row + MANPOWER_LIMIT_OVER ("subsequent ones just +1 to everything")
-    const limM = L => Math.max(row(L).m + T.MANPOWER_LIMIT_OVER, convexInt(T.MANPOWER_LIMIT, Math.min(L, Math.max(...Object.keys(T.MANPOWER_LIMIT).map(Number)))));
+    // D-1161 (the designer: "the above table should finish as 36."): Lv 21's limit is MANPOWER_LIMIT_TOP, the last tier's levels smoothed
+    // from Lv 16's limit to it (principle 12: the jump levels guide, then smooth), whole, never under the row + MANPOWER_LIMIT_OVER
+    const limRow = L => Math.max(row(L).m + T.MANPOWER_LIMIT_OVER, convexInt(T.MANPOWER_LIMIT, Math.min(L, Math.max(...Object.keys(T.MANPOWER_LIMIT).map(Number)))));
+    const L4 = T.TIER_PEAK[2];
+    const limM = L => (L <= L4 ? limRow(L) : Math.max(limRow(L), Math.round(lerp({ [L4]: limRow(L4), [T.MAX_LEVEL]: T.MANPOWER_LIMIT_TOP }, L))));
+    pr.limitRow = LEVELS.map(limM);
     const cap = limM(T.MAX_LEVEL), end = D.reach[T.MAX_LEVEL - 1];
     let lastAt = 0, lastM = limM(1), step = 1;
     const ats = [];
