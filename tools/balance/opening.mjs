@@ -37,12 +37,12 @@ export function specificShare(P) {
 // a run is a pure function of its inputs; the derivation's outer fixed point calls it once a pass, so its runs are cached by their inputs
 const CACHE = new Map();
 export function simulate(x) {
-  const key = JSON.stringify([x.forLevel, x.rungs, x.priceT1, x.treePer, x.X1, x.stock0, x.gold0, x.bio, x.endWeek, x.lowUntil, x.bonusK, x.stepT1, x.stepPrice, x.mixT1, x.atOdds, x.wagePerW, x.roomCaps, x.manpowerBase, Array.from({ length: 8 }, (_, i) => [x.row(i + 1).m, x.row(i + 1).side, x.weeksAt(i + 1)])]);
+  const key = JSON.stringify([x.forLevel, x.rungs, x.priceT1, x.priceT15, x.treePer, x.treePer15, x.pools, x.mixT15, x.t1Mid, x.X1, x.stock0, x.gold0, x.bio, x.endWeek, x.lowUntil, x.bonusK, x.stepT1, x.stepPrice, x.mixT1, x.atOdds, x.wagePerW, x.roomCaps, x.manpowerBase, Array.from({ length: 8 }, (_, i) => [x.row(i + 1).m, x.row(i + 1).side, x.weeksAt(i + 1)])]);
   if (!CACHE.has(key)) { if (CACHE.size > 5000) CACHE.clear(); CACHE.set(key, simulate1(x)); }
   return structuredClone(CACHE.get(key));
 }
 function simulate1(x) {
-  const { stepT1 = { share: 0, mix: {} }, stepPrice, mixT1 = {}, bonusKG = 102, C, row, X1, forLevel, rungs, manpowerBase, priceT1, placeT1, weeksAt, treePer, val, needGood, needBuilding, matsAt, bonusK, wagePerW, roomCaps, stock0 = {}, gold0 = 0, bio = {}, endWeek, lowUntil = endWeek, atOdds = false } = x; // atOdds: the reward check at the engine's odds (R101 books it passed: "luck thing should not be budgeted"), shown apart // lowUntil: the opening holds T1's lows (the T2 walkthrough takes the rest)
+  const { stepT1 = { share: 0, mix: {} }, stepPrice, mixT1 = {}, mixT15 = mixT1, priceT15 = priceT1, treePer15 = treePer, t1Mid = T.TIER_MID[0], pools = [Infinity, Infinity], bonusKG = 102, C, row, X1, forLevel, rungs, manpowerBase, priceT1, placeT1, weeksAt, treePer, val, needGood, needBuilding, matsAt, bonusK, wagePerW, roomCaps, stock0 = {}, gold0 = 0, bio = {}, endWeek, lowUntil = endWeek, atOdds = false } = x; // atOdds: the reward check at the engine's odds (R101 books it passed: "luck thing should not be budgeted"), shown apart // lowUntil: the opening holds T1's lows (the T2 walkthrough takes the rest)
   const P = C.P, W = L => 1 + T.INCREMENT * (Math.max(1, L) - 1);
   const cal = P.calendar, isHalt = w => { let y = ((((w - 1 + cal.startAt - 1) % cal.yearWeeks) + cal.yearWeeks) % cal.yearWeeks) + 1; for (const s of cal.seasons) { if (y <= s.weeks) return s.halt; y -= s.weeks; } return false; };
   const haltAhead = w => { if (isHalt(w)) return 0; for (let d = 1; d <= cal.forecastWeeks; d++) if (isHalt(w + d)) { let n = 0; while (isHalt(w + d + n)) n++; return n; } return 0; };
@@ -67,12 +67,15 @@ function simulate1(x) {
   let rooms = roomCaps[0], gold = gold0, held = 0, inUse = 0, bought = 0, limitAdd = 0, paidRungs = 0, tickets = 0, grace = P.prestige.grace?.weeks ?? 0, graceSpent = 0, innNext = 0;
   const st = { ...stock0 }, lo = {}, out = [];
   const goodsOf = b => ({ 'Work Yard': ['wood', ...(yields.has('water') ? ['water'] : []), ...(yields.has('clay') ? ['clay'] : [])], Farm: ['vegetables', ...(yields.has('flax') ? ['flax'] : [])], "Hunter's Lodge": ['herbs'], Tailor: yields.has('flax') ? ['linen'] : [] })[b] ?? [];
-  const t1Mats = matsAt('Library', 1);
+  // D-1165: a build, a yield and a room are T1 purchases (TX: wood); the tree's other purchases are T1 at Lv 1-3 and T1.5 at Lv 4-6 (its
+  // rows: clay, stone, hides, wood), the T1 ones left first; the plan makes wood and, from its clay yield, clay; stone and hides the stall sells
+  const t1Mats = matsAt('Library', 0), HOME = new Set(['wood', 'clay']), mats15 = Object.keys(mixT15);
+  const pool = [...pools]; let rateSum = 0;
   // the named plan (Claude's sensible player, D-1144): each need building with its maker as the walkthrough's order allows (Food, Drink, Hygiene;
   // Medicine once a Survival merc can work the Hunter's Lodge, D-1080; Clothing once a Tailoring merc can work the Tailor), the Contracts
   // Office (side incomes), the Inn (D-1100 point 31: "yes inn is the main early hiring source"), the Garden (a second Prestige staff), the Market
   const hasSkill = k => mercs.some(m => m.sk[k]);
-  const plan = [['build', 'Library'], ['research', 'Mess Hall'], ['build', 'Mess Hall'], ['research', 'Farm'], ['build', 'Farm'], ...(t1Mats.includes('clay') ? [['yield', 'Work Yard', 'clay']] : []),
+  const plan = [['build', 'Library'], ['research', 'Mess Hall'], ['build', 'Mess Hall'], ['research', 'Farm'], ['build', 'Farm'], ...([...t1Mats, ...mats15].includes('clay') ? [['yield', 'Work Yard', 'clay']] : []),
     ['research', 'Tavern'], ['build', 'Tavern'], ['yield', 'Work Yard', 'water'], ['research', 'Bathhouse'], ['build', 'Bathhouse'], ['research', 'Contracts Office'], ['build', 'Contracts Office'],
     ['research', 'Inn'], ['build', 'Inn'], ['research', 'Garden'], ['build', 'Garden'], ['research', 'Market'], ['build', 'Market'],
     ['research', "Hunter's Lodge", 'Survival'], ['build', "Hunter's Lodge", 'Survival'], ['research', 'Infirmary', 'Survival'], ['build', 'Infirmary', 'Survival'],
@@ -83,20 +86,21 @@ function simulate1(x) {
   // "its named purchases when they are more than the tree's rate", D-1139): the served needs the next level's threshold asks
   const ORDER = ['Food', 'Drink', 'Hygiene', 'Medicine', 'Clothing']; // the plan's need order: what the company can make first (D-1144)
   const servedFor = M => { for (let k = 0; k <= 7; k++) if (T.POINTS_PER_WP * X1 * k - (k >= 5 ? 0 : T.POINTS_PER_WP * X1 * (T.UNMET_ITEMS.Clothing ?? 0)) + 1e-9 >= M) return k; return 7; };
-  const matsFor = b => { const ms = matsAt(b, 1); return Object.fromEntries(ms.map(g => [g, priceT1[0] / ms.length])); };
+  const matsFor = b => { const ms = matsAt(b, 0); return Object.fromEntries(ms.map(g => [g, priceT1[0] / ms.length])); };
   const pay = (goldG, mats, w) => { gold -= goldG; for (const [g, wp] of Object.entries(mats)) st[g] = (st[g] ?? 0) - wp; };
-  for (const w of ['vegetables', 'water', 'wood', 'herbs', 'linen', 'flax', ...t1Mats]) { st[w] = st[w] ?? 0; lo[w] = Math.min(0, st[w]); }
+  for (const w of ['vegetables', 'water', 'wood', 'herbs', 'linen', 'flax', ...new Set([...t1Mats, ...mats15].filter(g => HOME.has(g)))]) { st[w] = st[w] ?? 0; lo[w] = Math.min(0, st[w]); }
   const W1 = endWeek; let stallGold = 0; // the gold the stall took after the Market stood (the cushion)
   for (let w = 1; w <= W1; w++) {
     const acts = [], lead = Math.max(...mercs.map(lvl)), limit = manpowerBase + limitAdd, st0 = { ...st }, gStart = gold; // D-1158 (R118): the week's buys' goods and its spend
     // ---- hires: this week's tickets (last week's Inn, the ladder's recruit prizes), a room bought for each past the Dormitory's (T1's cap)
     tickets += innNext; innNext = 0;
     while (tickets > 0 && mercs.length < limit && (mercs.length < rooms || rooms < roomCaps[1])) {
-      if (mercs.length >= rooms) { rooms++; bought++; pay(priceT1[1], matsFor('Dormitory'), w); acts.push(`room ${rooms}`); } // a room is a T1 purchase (the tree's Room kind)
+      if (mercs.length >= rooms) { rooms++; bought++; pool[0]--; pay(priceT1[1], matsFor('Dormitory'), w); acts.push(`room ${rooms}`); } // a room is a T1 purchase (the tree's Room kind; D-1165: TX)
       tickets--; const m = recruit(w); acts.push(`hire ${m.id}${Object.keys(m.sk).filter(k => !['Nature', 'Athletics'].includes(k)).map(k => ` (${k})`).join('')} → ${m.job}`); }
     // ---- purchases: the named plan first, then the tree's other T1 purchases, at the tree's rate (D.treePer, R51) and the engine's gates
     // (research and nodes need a Prestige building standing and their Prestige free, actions.ts; held counts at End week: nothing in week 1)
-    const capBuys = Math.max(1, Math.floor(treePer * w + 1e-9));
+    const half = lead > t1Mid ? 1 : 0; rateSum += half ? treePer15 : treePer; // D-1165: the half's rate this week
+    const capBuys = Math.max(1, Math.floor(rateSum + 1e-9));
     const free = () => held - inUse;
     for (const it of plan) {
       if (it.done || (it.skill && !hasSkill(it.skill))) continue;
@@ -109,19 +113,21 @@ function simulate1(x) {
       if (it.kind === 'research') { researched.add(it.b); inUse += pr; acts.push(`research ${it.b}`); }
       else if (it.kind === 'build') { standing.add(it.b); pay(priceT1[1], matsFor(it.b), w); if (goodsOf(it.b).length) tiles[it.b] = P.base.tile.start ?? 2; acts.push(`build ${it.b}`); }
       else { yields.add(it.g); inUse += pr; pay(priceT1[1], matsFor(it.b), w); acts.push(`${it.b} ${it.g} yield`); }
-      it.done = true; if (it.kind !== 'research') bought++; // a research and its Build are one purchase (the tree's count, derive.mjs)
+      it.done = true; if (it.kind !== 'research') { bought++; pool[0]--; } // a research and its Build are one purchase (the tree's count, derive.mjs), a T1 one
     }
-    // the tree's other T1 purchases at its T1 mix (D.matMix[0]); its tier steps last (D-1103 point 620: "it should be the final upgrade
-    // purchased for that"), at the T1 peak row's price in their step materials, the stone and hides no T1 maker in the plan makes bought
-    // at the stall (D-1087 point 2: the purchases' materials, at the T1 markup)
-    // each a tier step at the tree's share (each the last of its building's buys, so spread as the buildings fill; on expectation)
-    let generic = 0; const s1 = stepT1.share;
-    const genMix = Object.fromEntries(Object.entries(mixT1).filter(([g]) => g === 'wood' || g === 'clay').map(([g, sh]) => [g, sh / sum(Object.entries(mixT1).filter(([x]) => x === 'wood' || x === 'clay').map(([, v]) => v))]));
-    while (bought < capBuys && free() >= 1) { inUse += 1; generic++; bought++;
-      gold -= (1 - s1) * priceT1[1] + s1 * stepPrice[1];
-      for (const [g, sh] of Object.entries(genMix)) st[g] = (st[g] ?? 0) - (1 - s1) * priceT1[0] * sh;
-      for (const [g, sh] of Object.entries(stepT1.mix)) { const wp = s1 * stepPrice[0] * sh; if (g === 'wood' || g === 'clay') st[g] = (st[g] ?? 0) - wp; else gold -= wp * T.GOODS_MARKUP[0] * T.WP_TO_GOLD; } }
-    if (generic) acts.push(`${generic} other T1 purchase${generic > 1 ? 's' : ''} (${Math.round(s1 * 100)}% of them tier steps: stone and hides from the stall)`);
+    // the tree's other T1 purchases (D-1165): at Lv 1-3 T1 ones (the T1 price, D.matMix[0]: wood); from Lv 4 the T1 ones left, then T1.5
+    // ones at the T1.5 price and mix (D.matMix[1]), a tier step among them at the tree's share at the T1 peak row's price (D-1103 point 620:
+    // "it should be the final upgrade purchased for that"); a material the plan makes (wood, clay) from the stock, the rest (stone, hides)
+    // bought at the stall (D-1087 point 2: the purchases' materials, at the T1 markup)
+    const gen = [0, 0], s1 = stepT1.share;
+    const spendMats = (wp, mix) => { for (const [g, sh] of Object.entries(mix)) { if (HOME.has(g)) st[g] = (st[g] ?? 0) - wp * sh; else gold -= wp * sh * T.GOODS_MARKUP[0] * T.WP_TO_GOLD; } };
+    while (bought < capBuys && free() >= 1) {
+      const h = pool[0] > 1e-9 ? 0 : half && pool[1] > 1e-9 ? 1 : -1;
+      if (h < 0) break;
+      inUse += 1; gen[h]++; bought++; pool[h]--;
+      if (h === 0) { gold -= priceT1[1]; spendMats(priceT1[0], mixT1); }
+      else { gold -= (1 - s1) * priceT15[1] + s1 * stepPrice[1]; spendMats((1 - s1) * priceT15[0] + s1 * stepPrice[0], mixT15); } }
+    if (gen[0] + gen[1]) acts.push(`${gen[0] + gen[1]} other T1 purchase${gen[0] + gen[1] > 1 ? 's' : ''} (${gen[0]} T1, ${gen[1]} T1.5: ${Math.round(s1 * 100)}% of the T1.5 ones tier steps; stone and hides from the stall)`);
     const bought0 = Object.fromEntries(Object.keys(st0).map(g => [g, Math.max(0, (st0[g] ?? 0) - (st[g] ?? 0))])); // the goods the week's purchases took
     // ---- staffing: the Librarian (Lore) always; the founder and the 2nd fighter quest (squad 2 once the 2nd fighter is Lv 2); an Inn week
     // (the founder, the one Leadership merc, recruits; no quest) while the company is under the next level's manpower row
@@ -149,7 +155,8 @@ function simulate1(x) {
     for (const n of Object.keys(needGood)) { const g = needGood[n]; if ((g !== 'herbs' && g !== 'linen') || (st[g] ?? 0) > 1e-9 || goodsOf('Hunter\'s Lodge').includes(g) && standing.has("Hunter's Lodge") || g === 'linen' && standing.has('Tailor') && yields.has('flax')) drawn[g] = merced * X1; }
     const fore = haltAhead(w), halt = isHalt(w), made = {};
     const canMake = (b, g) => standing.has(b) && goodsOf(b).includes(g) && !(halt && haltB.has(b) && FOOD.has(g));
-    const net = g => (drawn[g] ?? 0) + (g === 'flax' && standing.has('Tailor') ? (drawn.linen ?? 0) / 2.1 : 0) + (t1Mats.includes(g) ? priceT1[0] * 2 / t1Mats.length : 0);
+    const buyWp = half ? treePer15 * ((1 - s1) * priceT15[0] + s1 * stepPrice[0]) : treePer * priceT1[0], buyMix = half ? mixT15 : mixT1; // D-1165: the week's half's purchases' goods
+    const net = g => (drawn[g] ?? 0) + (g === 'flax' && standing.has('Tailor') ? (drawn.linen ?? 0) / 2.1 : 0) + (HOME.has(g) ? buyWp * (buyMix[g] ?? 0) : 0);
     // the hands follow the draw (the old level ledger's rule, "in proportion to its draw", D-1050), a good the coming winter stops by its
     // forecast weeks more (R104: stocked on the forecast, spread over the forecast's weeks); a good with no opening stock (herbs, linen) first
     const want = g => net(g) * (1 + (FOOD.has(g) && fore ? fore / cal.forecastWeeks : 0));

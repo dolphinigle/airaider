@@ -25,10 +25,9 @@ export function writes(D, C) {
     { path: 'base.officeW', value: D.office.map(o => o.officeW), cite: `${doc('office')}: the office's side income at 0 Effectiveness by its tier (its toggles' W, D-1026)`, from: B },
     { path: 'base.relicModByStar', value: D.eff.relicByStar, cite: `${doc('effectiveness')}: a building relic's Effectiveness by star (1 to 5★): the quadratic through the anchors' relics' share / relics (D-1046)` },
     // base.costMaterials is gone (D-1136, FT-048): the engine reads the materials by line and tier from the ledger (data costMaterials)
-    { path: 'base.cost.build', value: price, cite: `${doc('prices')}: one price a tier, goods included ([WP of materials, gold])` },
+    { path: 'base.cost.half', value: D.cost.half, cite: `${doc('prices')}: D-1165 (D-1103 point 662): one price a half-tier T1 to T4.5, the key table's at the half's middle row (Lv ${D.halfMid.join(' / ')}; a half-level the mean of its two rows), goods included ([WP of materials, gold], split as a tier's price)` },
     { path: 'base.cost.tierStep', value: D.cost.tierStep, cite: `${doc('prices')}: D-1103 point 620: a tier step at its tier's peak row's price (Lv ${D.stepLevels.join(' / ')}), between the tier prices (index 0: the T1 -> T2 step)` },
-    { path: 'base.cost.other', value: price, cite: `${doc('prices')}: one price a tier` },
-    { path: 'base.cost.slot', value: price, cite: `${doc('prices')}: one price a tier` },
+    { path: 'base.cost.slot', value: price, cite: `${doc('prices')}: one price a tier, the key table's at the tier's middle row (a worker slot keeps its own ladder, D-1066, D-1165)` },
     { path: 'base.goldBranch.fromTier', value: 4, cite: `${doc('effectiveness')}: gold levels open in T4 only`, from: B },
     { path: 'base.goldBranch.pct', value: D.eff.goldLevelPct, cite: `${doc('effectiveness')}: a gold level (D-1023)` },
     { path: 'base.goldBranch.baseGold', value: D.goldLevel.first, cite: `${doc('effectiveness')}: the first gold level costs one T4 purchase` },

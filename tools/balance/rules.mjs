@@ -163,6 +163,18 @@ export function checkRules(D, C, ops) {
   // R49: purchases a week and one price a tier, goods inside
   if (!eqJ(T.PURCHASES, [2, 1.5, 1, 0.5])) bad('R49', 'PURCHASES moved', 'PURCHASES');
   D.cost.row.forEach(([g, gold], i) => { if (Math.abs(g * T.WP_TO_GOLD + gold - D.priceGold[i]) > 6) bad('R49', `T${i + 1}: goods ${g} WP + ${gold} gold is not the price ${D.priceGold[i]}`, 'derive.mjs prices'); });
+  // R122 (D-1165, D-1103 points 661-668): the half-tiers. TX runs from a tier's start to its middle level, TX.5 after it to the peak; each
+  // half is priced at its middle row (the mean of its first and last level; a half-level the mean of its two rows' prices), split as a
+  // tier's price; the written half prices are the derived ones; every tier's purchases fall in its two halves
+  { const mids = [2, 5, 8, 10.5, 13, 15.5, 18, 20.5];
+    if (!eqJ(D.halfMid, mids)) bad('R122', `the halves' middle rows are ${D.halfMid.join(' / ')}, not ${mids.join(' / ')}`, 'TIER_START, TIER_MID, TIER_PEAK');
+    D.halfMid.forEach((L, h) => { const lo = row(Math.floor(L)), hi = row(Math.ceil(L)), want = (lo.price + hi.price) / 2;
+      if (!near(D.halfWp[h], want)) bad('R122', `T${1 + h / 2}: the price ${r2(D.halfWp[h])} is not the Lv ${L} row's ${r2(want)}`, 'derive.mjs prices');
+      const [g, gold] = D.cost.half[h]; if (Math.abs(g * T.WP_TO_GOLD + gold - D.halfGold[h]) > 6) bad('R122', `T${1 + h / 2}: goods ${g} WP + ${gold} gold is not the price ${D.halfGold[h]}`, 'derive.mjs prices'); });
+    for (let t = 1; t <= 4; t++) { const lv = LEVELS.filter(L => tierOf(L) === t), a = D.halfLevels[2 * (t - 1)], b = D.halfLevels[2 * (t - 1) + 1];
+      if (a[0] !== lv[0] || b[1] !== lv.at(-1) || a[1] + 1 !== b[0] || a[1] !== T.TIER_MID[t - 1]) bad('R122', `T${t}: its halves ${a.join('-')} / ${b.join('-')} do not split Lv ${lv[0]}-${lv.at(-1)} at its middle`, 'derive.mjs halfLevels');
+      if (D.count[t - 1].all !== D.countHalf[2 * (t - 1)].all + D.countHalf[2 * (t - 1) + 1].all) bad('R122', `T${t}: its purchases are not its two halves'`, 'derive.mjs buys'); }
+  }
   // R50: Lv 20 the grind, Lv 21 the cap
   if (!near(D.weeks[T.SOFT_CAP - 1], D.pace[T.SOFT_CAP - 1] * T.GRIND) || D.weeks[T.MAX_LEVEL - 1] !== 0 || T.SOFT_CAP !== 20) bad('R50', 'the soft cap or the grind moved', 'SOFT_CAP, GRIND');
   // R52: a purchase is counted no earlier than its building's tier
