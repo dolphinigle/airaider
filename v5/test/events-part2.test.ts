@@ -11,7 +11,7 @@ import { EMBASSY, FACTIONS, favourKey, standingWeek } from '../src/engine/factio
 import { ESCAPE, EVENT_BY_ID, drawEvents, eventsWeek, fit, paperLines, paperView, takeRange, threatLine, threatStart } from '../src/engine/events';
 import { makeBoard } from '../src/engine/quest';
 import { worldLevel, worldSquad } from '../src/engine/quest/board';
-import { moodletRows } from '../src/engine/relations';
+import { moodletRows, opinion, postRelationshipNotice } from '../src/engine/relations';
 import { genderOf, raceOf } from '../src/engine/relations/kin';
 import { aiRequests } from '../src/engine/text';
 import { renderScreen } from '../src/cli/screen';
@@ -188,6 +188,36 @@ describe('D-1127 merc moments (point 492)', () => {
     expect([t.events.log!.find(x => x.id === 'moment')!.line, t.chronicle!.find(x => x.kind === 'moment')!.line]).toEqual(['Hugh showed Ines how to plant beans in straight rows at the Farm.', 'Hugh showed Ines how to plant beans in straight rows at the Farm.']);
     t.week = 2;
     expect(paperLines(t).slice(paperLines(t).indexOf(paperLines(t).find(l => l.startsWith('MOMENT OF THE WEEK'))!), -2)).toEqual(MOMENT_PAPER);
+  });
+});
+
+describe('D-1155 the moment of the week says what it changed (D-1103 point 639)', () => {
+  /** A week-1 moment between the first two mercs (`ops` their opinion moodlets, the moment's own last), read on the week-2 paper. */
+  function moment(good: boolean, ops: [number, number][], tip?: string) {
+    const s = newGame({ seed: 5 });
+    const [x, y] = s.roster.mercs.map(m => m.id) as [string, string], [a, b] = x < y ? [x, y] : [y, x];
+    s.relations!.pairs[`${a}|${b}`] = { a, b, ops, status: 0 };
+    s.relations!.week = [{ week: 1, a, b, good, where: 'building', at: 'Farm' }];
+    if (tip) postRelationshipNotice(s, tip, [a, b]);
+    eventsWeek(s, [], []);
+    s.week = 2;
+    const ma = s.roster.mercs.find(m => m.id === a)!, mb = s.roster.mercs.find(m => m.id === b)!;
+    return { s, v: paperView(s).moment!, op: Math.round(opinion(s, ma, mb)) };
+  }
+  it('the shown change is the interaction\'s recorded opinion moodlet, the opinion now the unit card\'s; a tie it tipped is named', () => {
+    const up = moment(true, [[1, P.relations.size]], 'friend');
+    expect(up.v.change).toMatchObject({ points: P.relations.size, now: up.op, tie: { text: 'became friends', good: true } });
+    expect(up.v.change!.text).toBe(`Opinion of each other: ▲ +6 (now ${up.op > 0 ? '+' : ''}${up.op}); they became friends.`);
+    expect(paperLines(up.s)).toContain(`  ${up.v.change!.text}`);
+    const down = moment(false, [[1, -P.relations.size]], 'rival');
+    expect(down.v.change).toMatchObject({ points: -P.relations.size, now: down.op, tie: { text: 'became rivals', good: false } });
+    expect(down.v.change!.text).toMatch(/^Opinion of each other: ▼ -6 \(now -?\d+\); they became rivals\.$/);
+    // no tie tipped: the change alone; a pair held at +100 by older moodlets: no change
+    expect(moment(true, [[1, P.relations.size]]).v.change!.tie).toBe(null);
+    const top = moment(true, Array.from({ length: 30 }, () => [1, P.relations.size] as [number, number]));
+    expect([top.v.change!.points, top.v.change!.now, top.v.change!.text]).toEqual([0, 100, 'Opinion of each other: no change (now +100).']);
+    // the interaction's moodlet gone (or the record): no line
+    expect(moment(true, []).v.change).toBe(null);
   });
 });
 

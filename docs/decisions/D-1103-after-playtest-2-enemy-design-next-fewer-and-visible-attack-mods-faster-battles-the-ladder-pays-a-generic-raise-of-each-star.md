@@ -1465,3 +1465,7 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 633. **Units hold their place before an attack.** The designer, verbatim: "why do most units slide back before attacking? it looks kinda weird." / "fix it". So a unit's figure stays put from idle to its wind-up and then lunges forward (D-1152).
 
 634. **The event banner goes; the Paper carries the week's events.** The designer, verbatim: "remove the notificaiton with the "got it" at top, now that we have the newsboard?" So the event cards at the top of the board and the base are removed; the week's Paper is where events are read, with their Go ▸ (D-1150).
+
+639. **The moment of the week says what it changed.** The designer, verbatim: "the moment of the week should xplain what opinion changes, if any. also is it only one per week or can you have more? i forgot?" So the moment shows each side's opinion change and any status it tipped (D-1155); there is one moment of the week a week (D-1127 point 4), beside the solo moments and the status notices.
+
+642. **The Paper's merc comments as sprites with bubbles.** The designer, verbatim: "things in front page, "yargul: "good new for once"" should show sprite with dialogue bubble instead of those. for most". So a merc's comment on the Paper is drawn as its sprite with a speech bubble, the line still text (D-1155).
