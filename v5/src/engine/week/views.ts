@@ -7,7 +7,7 @@
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P } from '../params';
 import { stallFamilies } from '../base/stall';
-import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
+import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, graceLine, graceView, seedGold, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialUnits, placeTier, prestigeCovers } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding, needItems } from '../base/tree';
 import { buildingTicketOdds, ticketIr, overLost, innLookFor, looksLines, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
@@ -520,6 +520,7 @@ export interface PrestigeBar {
   dims: { label: string; eff: number }[]; // the in-use entries the projection dims, with their efficiency
   rungs: PrestigeRung[];      // the ladder from the last paid rung up to two past the next
   next: ReturnType<typeof nextRung>;
+  grace: ReturnType<typeof graceView> & { coming: string | null }; // D-1103 point 612: the pool now ("grace 3/3") and the projected week's grace line (null: not short)
 }
 /** Prestige held, in use, free, the projection and the ladder's rungs around the next one (the top bar's track, the Prestige screen). */
 export function prestigeBar(s: GameState): PrestigeBar {
@@ -531,6 +532,7 @@ export function prestigeBar(s: GameState): PrestigeBar {
   return {
     open: libraryOpen(s), held: s.base.prestige.held, inUse, free: s.base.prestige.held - inUse, projected: pp.held,
     dims: pp.entries.filter(e => !e.disabled && e.eff < 1 - EPS).map(e => ({ label: e.label, eff: e.eff })), rungs, next: nextRung(s),
+    grace: { ...graceView(s), coming: graceLine(projectWeek(s).projected) },
   };
 }
 

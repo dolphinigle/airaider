@@ -10,7 +10,7 @@
 
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkillXp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
-import { consumeNeeds, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
+import { consumeNeeds, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { supported, forgeNote, forgeOpen, forgeWeek, wardWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data';
 import type { SkillName } from '../data/content';
@@ -45,6 +45,7 @@ export interface WeekPreview {
   decayGold?: number;      // D-0790: the inflation the week takes off the gold (in gold.after)
   fed: FedShares;          // D-0426, D-0449: each merc's projected share of its Food and of its Drink basket this week (1 fed; below P.food.fedShare short)
   unmet: Record<string, string[]>; // D-0546: each basic need this week leaves unmet, and the mercs (names) it leaves unmet
+  grace: string | null;    // D-1103 point 612: the week's grace line as projected ("Prestige short: grace 2 of 3 weeks left ..."); null: not short
   shortages?: string[];    // D-1143: the goods the week's baskets run out of, each unit getting part of its share (the week's work counted first)
 }
 
@@ -79,7 +80,7 @@ export function projectHome(s: GameState): HomeProjection {
   forgeWeek(projected, lines, ev); // D-0802: the Forge's relic, its gold paid (the copy's own dice stream: nothing reaches s)
   combineWeek(projected, ev); // D-0968: the Warehouse's combine, its gold paid (its own dice stream)
   wardWeek(projected, away, lines, ev); // D-0857: the Warden's week on its captive (a conversion joins before the needs and wages)
-  recountPrestige(projected, ev);
+  recountPrestige(projected, ev, true); // D-1103 point 612: the copy reads the grace pool as the week would (the real pool never moves)
   const fed = noFed();
   consumeNeeds(projected, ev, fed);
   moodWeek(projected); // D-1127: this week's mood events' moodlets (their headline is known), as resolveWeek's step 4d gives them
@@ -94,7 +95,7 @@ export function projectHome(s: GameState): HomeProjection {
 export function previewWeek(s: GameState): WeekPreview {
   const { projected, fed, wages, treatment, treatShort, decay, shortages } = projectHome(s);
   return {
-    fed, wages, treatment, treatShort, shortages, unmet: unmetByNeed(projected), gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
+    fed, wages, treatment, treatShort, shortages, grace: graceLine(projected), unmet: unmetByNeed(projected), gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
     prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), sources: projected.base.prestige.sources, details: projected.base.prestige.sourceDetails ?? {}, dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
     // D-0790: a good's net carries its decay (`decayed`); a good that only decays is listed too
     goods: [...new Set([...Object.keys(projected.base.flows).filter(g => projected.base.flows[g]!.made > 1e-9 || projected.base.flows[g]!.used > 1e-9), ...Object.keys(decay.goods)])].sort((a, b) => a.localeCompare(b)).map(good => {
@@ -303,7 +304,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const ev3c = ev.length, combineLines = combineWeek(s, ev); // 3c'. D-0968: the Warehouse's combinator (its own dice stream)
   const combined = ev.slice(ev3c).find((e): e is Extract<GameEvent, { t: 'combined' }> => e.t === 'combined');
   const wardLines = wardWeek(s, away, work, ev);  // 3d. D-0857: the Warden works its captive; at full progress it converts into a free cell or room
-  recountPrestige(s, ev);                         // 3b. Prestige held from what ran (prestige.md Open details)
+  recountPrestige(s, ev, true);                   // 3b. Prestige held from what ran (prestige.md Open details); D-1103 point 612: the week's one grace read
   const fed = noFed();
   const used = consumeNeeds(s, ev, fed);          // 4. need and dread baskets; the five basic rations always (D-0300, D-0302, D-0451)
   const hungerLines = hungerWeek(s, fed, ev);     // 4b. D-0426, D-0449: Food- and Drink-short streaks; a merc short P.food.leaveAt weeks in a row leaves
@@ -345,7 +346,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     ...(companyLines.length ? { company: companyLines } : {}), // D-1123: "In the company": the relationship notices since the last report
     forged: forged ? { relic: forged.relic, reforged: forged.reforged, by: forged.by } : null, // D-0802: the relic the Forge made (or re-forged), for the reveal
     combined: combined ? { relic: combined.relic } : null, // D-0968: the combined relic, for the foresee copy's AI name
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...threatLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...(run?.favour ?? []), ...factionLines, ...relationLines, ...lessonSummary(s, work, gone)],
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...threatLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.grace != null ? [e.text] : [])), ...contractLines, ...(run?.favour ?? []), ...factionLines, ...relationLines, ...lessonSummary(s, work, gone)],
   };
   report.notes = weekNotes(s, report, away, ev.slice(ev0)); // D-0600, D-0607: the week's speakers, one list for the stock lines and the AI (flavor, D-0467)
   s.report = report;
@@ -476,6 +477,7 @@ function endChoice(s: GameState): Choice {
     ...(lessons ? [lessons] : []),
     ...(unserved.length ? [`NOT SERVED: ${unserved.map(u => `${u.need} (${u.building}: nobody home)`).join(', ')}`] : []),
     ...(short.length || unmet ? [[short.length ? `SHORT for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}${x.recipes ? ` (after recipes take ${x.recipes})` : ''}`).join(', ')} (unless this week's work makes it)` : null, unmet].filter(Boolean).join('; ')] : []),
+    ...(expected.grace ? [expected.grace] : []), // D-1103 point 612: the coming week spends grace (or has none left)
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),
   ];
   return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected, hunger, forecast: cal.forecast, forge } };

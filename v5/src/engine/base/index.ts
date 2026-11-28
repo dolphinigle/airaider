@@ -23,13 +23,13 @@ import { dropLoans } from '../contracts/read';
 export { levelText } from './actions';
 export { SPARE_PLOTS, applyBaseCommand, awayCost, baseChoices, basePlots, boostText, boostTotals, boostView, paybackText, dreadStatus, fitLines, slotFits, housingFull, buildable, hashAsk, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName, unplacePreview, unstaffedNeeds } from './actions';
 export { goodLevel, levelCap } from './week';
-export { SHORTAGE_RULE, healFee, healFeeText, accessLock, hasAccess, isConsumed, noFed, rationItems, liftDims, recountPrestige, runHomeWork, consumeNeeds, needsShort, setMorale, unmetMorale, traitPointOf, roomRelicMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeWp } from './week';
+export { SHORTAGE_RULE, healFee, healFeeText, accessLock, hasAccess, isConsumed, noFed, rationItems, liftDims, recountPrestige, graceLine, graceShort, graceView, runHomeWork, consumeNeeds, needsShort, setMorale, unmetMorale, traitPointOf, roomRelicMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeWp } from './week';
 export { autoNodeReady, autoOn, autoPaint, boostMods, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, startTiles, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield, type PlanInput, type PlanWorker } from './tiles';
 export { buildingWp, weekTiles, toggleUnits, toggleWork, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, squadW, servicePoints, staffTerror, workerWp, raisesOf, raisesText, raiseText, itemRaise, effRaise, ofWord, figText, type Raise } from './wp';
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './outline';
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './outline';
 export { boxRung, boxRungs, boxesPaid, type BoxRung } from './ladder';
-export { claimRungs, firstRelicRung, limitAfter, manpowerAt, manpowerWords, nextRung, rung, rungAt, rungFor, rungManpower, rungsHeld, rungsPaid, standingAt, standingOf } from './ladder';
+export { claimRungs, firstRelicRung, limitAfter, manpowerAt, manpowerWords, nextRung, rung, rungAt, rungFor, rungManpower, rungsHeld, rungsPaid, rungsReached, standingAt, standingOf } from './ladder';
 export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, levelsLost, levelsLostAt, manpowerFits, manpowerOver, manpowerWarn, overLine, overWarning, pastCapText, syncOver, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './manpower';
 export type { ControlView, ManKind, ManpowerView } from './manpower';
 export { warehouseE, decayFactor, decayLevels, decayRate, decayText, decayWeek, goldDecay, goodDecay } from './decay';
@@ -53,7 +53,7 @@ export function newBase(): BaseState {
   P.start.buildings.forEach((b, i) => { buildings[b] = makeBuilding(b, i); });
   return {
     buildings, research: [...START_RESEARCH], relicSlots: false,
-    lessons: [], prestige: { held: 0, entries: [], sources: {} }, noAccess: {}, flows: {}, output: {}, wp: {}, made: {}, starved: {},
+    lessons: [], prestige: { held: 0, entries: [], sources: {}, grace: { left: P.prestige.grace.weeks, week: 0, on: false } }, noAccess: {}, flows: {}, output: {}, wp: {}, made: {}, starved: {},
   };
 }
 

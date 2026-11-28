@@ -121,6 +121,10 @@ export function rungsPaid(s: GameState): number {
  *  can just "rush high" then return down. the prizes can stay though."): the rungs whose manpower counts now: paid and still reached
  *  by the Prestige held. */
 export function rungsHeld(s: GameState): number {
+  return s.base.prestige.grace?.on ? rungsPaid(s) : rungsReached(s); // D-1103 point 612: a week on grace, no manpower falls
+}
+/** D-1076: the paid rungs the Prestige held reaches, grace aside (rungsHeld; base/week.ts graceShort reads it). */
+export function rungsReached(s: GameState): number {
   // D-1103 point 609 (option 1, Claude's pick: "should be yes"): the held read is the company's capacity with everyone home (the recount's
   // `homeHeld`), so a Librarian away on a quest does not cut the limit for the week; a Prestige building unstaffed or dimmed does
   const held = Math.max(s.base.prestige.held, s.base.prestige.homeHeld ?? 0), paid = rungsPaid(s);

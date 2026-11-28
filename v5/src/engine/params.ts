@@ -555,7 +555,13 @@ export const P = {
     // overLevels 6 (E-0356: on this tree, at 5 a company kept one point over was not the worse game on every golden seed by week 60; at 8 it
     // sat at work Lv 1; at 6 it is worse on every seed, quest gold 6% to 41% lower, no wipe)
     manpower: { base: 5, overLevels: 6 },
-    roomPrestige: 0,         // E-0357 (D-0854: "the MANPOWER should be the main gate not this"): a room or cell holds this much Prestige (was 1 + copies past the start: rooms waited on Prestige, the rungs' own currency, and stood full while the limit had space 50-70% of weeks 1-20)
+    // the designer's, D-1103 point 612: "not having enough prestige causing manpower issues have a grace period. the grace period is 3
+    // weeks, and 1 week of grace period is refilled every 12 weeks to prevent abuse." and "actually its for prestige overall, not just
+    // pretigse -> manpower". A week the company is Prestige-short (in use over held, or held under a paid manpower rung) spends one
+    // week of the pool and nothing dims, no manpower falls. The pool starts full (Claude's reading) and holds at most `weeks`; it gets
+    // one week back at the recount of every week number that is a multiple of `refillWeeks` (12, 24, ...), before that week's spend.
+    grace: { weeks: 3, refillWeeks: 12 },
+    roomPrestige: 0,        // E-0357 (D-0854: "the MANPOWER should be the main gate not this"): a room or cell holds this much Prestige (was 1 + copies past the start: rooms waited on Prestige, the rungs' own currency, and stood full while the limit had space 50-70% of weeks 1-20)
     purchase: [1, 3, 9, 21], // balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier); was [2, 3, 10, 23]
   },
 

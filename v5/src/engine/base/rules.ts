@@ -54,7 +54,8 @@ export function entryEffs(entries: GameState['base']['prestige']['entries'], hel
  * building"; a dimmed Tier 3 once switched the whole Mess Hall off, and Food with it).
  */
 export function applyEff(s: GameState): void {
-  const es = s.base.prestige.entries, effs = entryEffs(es, s.base.prestige.held);
+  // D-1103 point 612: a week on grace dims nothing (entries at full; a disabled one stays dark)
+  const es = s.base.prestige.entries, effs = entryEffs(es, s.base.prestige.grace?.on ? Infinity : s.base.prestige.held);
   es.forEach((e, i) => { e.eff = effs[i]!; });
   for (const b of Object.values(s.base.buildings)) b.eff = es.find(e => e.kind === 'research' && e.building === b.name)?.eff ?? 1;
 }
