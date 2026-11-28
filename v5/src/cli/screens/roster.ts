@@ -7,7 +7,7 @@ import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, controlView, defianceOf, joinBlock, manpowerWarn, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
   quartersText, roomEffectText, fighterView, abilityLine, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
-  healFeeText, injuryFee, injuryLabel, injuryTenths, worstInjury, forgeStep, ticketFrom, relicSlotState, starRarity,
+  healFeeText, injuryFee, injuryLabel, injuryTenths, worstInjury, forgeStep, ticketFrom, relicSlotState, starRarity, xpBoostText,
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
 import { lessonBlock } from './base';
@@ -42,7 +42,7 @@ const skillRow = (m: Merc, k: SkillName): string => {
   // D-0325, D-0332, D-0334: every skill shows its attribute beside its name ("Animal Handling (CHA)", the GUI's coloured CHA) and the
   // level it works at ("works at 6 with CON 12", INT's 1% on a non-battle skill); a battle skill's is the level its ability fights at (floored at 1)
   const eff = isBattleSkill(k) && k === m.battle[0]?.skill ? abilityLevel(m, k) : effLevel(m, k), at = r1(eff) !== r1(t) ? ` (works at ${r1(eff)} with ${levelWhy(m, k)})` : '';
-  return `${k} (${skillAttr(k)})${isBattleSkill(k) && k !== m.battle[0]?.skill ? ' (combat skill, does not fight)' : ''} ${starText(v.star)} L${v.level}${capped} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${sb.need ?? '-'}${sb.frozen ? ' STOPPED' : sb.full ? ' HELD' : ''}`;
+  return `${k} (${skillAttr(k)})${isBattleSkill(k) && k !== m.battle[0]?.skill ? ' (combat skill, does not fight)' : ''} ${starText(v.star)} L${v.level}${capped} /cap ${starCap(v.star)}${at} xp ${r1(v.xp)}/${sb.need ?? '-'}${sb.frozen ? ' STOPPED' : sb.full ? ' HELD' : ''}${xpBoostText(m, k) ? ` ${xpBoostText(m, k).split(' ')[1]}` : ''}`; // D-1158: " x2" while the skill sits 2+ levels under its level cap
 };
 
 /** D-0541: the GUI's Morale list (RimWorld's mood tab) as text: one row a source after this week, the total, the next level's need. */
@@ -74,7 +74,7 @@ function mercCard(s: GameState, m: Merc): string[] {
   const held = Object.keys(m.skills) as SkillName[], work = held.filter(k => !isBattleSkill(k) || k !== m.battle[0]?.skill); // D-0332; D-0585: a second combat skill lists with the work skills
   return [
     mercLine(s, m),
-    `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} (its top skill) · top skill XP ${r1(xpBar(m).xp)}/${xpBar(m).need ?? '-'} · ${gateText(s, m)} · wage ${wage(m)} · joined week ${m.joined}${m.obedience ? ` · Obedience ${m.obedience.level} (caps its skills)` : ''}${m.thrall ? ` · sells ${marketSale(m)}g (worth ${captivePrice(m)}g)` : ''}`,
+    `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} (its top skill) · top skill XP ${r1(xpBar(m).xp)}/${xpBar(m).need ?? '-'}${xpBoostText(m) ? ` (${xpBoostText(m)}: Job and quest XP)` : ''} · ${gateText(s, m)} · wage ${wage(m)} · joined week ${m.joined}${m.obedience ? ` · Obedience ${m.obedience.level} (caps its skills)` : ''}${m.thrall ? ` · sells ${marketSale(m)}g (worth ${captivePrice(m)}g)` : ''}`,
     ...(xpBar(m).why ? [`  XP bar (one level held): ${xpBar(m).why}`] : []),
     ...moraleLines(s, m),
     ...hungerStatus(m).map(h => `  ${h.text}`),

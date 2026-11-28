@@ -2,6 +2,7 @@
 // An indicator fires only when its rule does not hold. Rules whose check runs inside the derivation (derive.mjs bad('Rnn', ...)) are named
 // there; this file holds the rest. A rule that paper cannot check says so in balance.md (its Check line).
 import { T } from './tunables.mjs';
+import { progressAndPiles } from './opening.mjs';
 import { ARSENAL_E, BASE, EFF, P, lerp, lootUnlocks, quest } from './derive.mjs';
 
 const LEVELS = Array.from({ length: T.MAX_LEVEL }, (_, i) => i + 1);
@@ -223,12 +224,22 @@ export function checkRules(D, C, ops) {
   // R41 with D-1076 (the designer: "manpower limit falls when prestige falls: should be yes"): a rung's manpower counts only while the Prestige
   // held (with everyone home) reaches it; on the table held never falls, so the limit at a level's reach is the rungs paid by then
   for (let L = 2; L <= T.MAX_LEVEL; L++) if (row(L).prestige < row(L - 1).prestige - 1e-9) bad('R41', `Lv ${L}: the Prestige held ${r2(row(L).prestige)} WP falls under Lv ${L - 1}'s: the limit would drop (D-1076)`, 'PRESTIGE_STAFF');
-  // R118 (D-1144): the opening simulation reaches T2 within 2 weeks of the table, and holds R40's gate (in use over held only on grace)
-  if (D.sim) { const t2 = D.sim.t2Week == null ? Infinity : D.sim.t2Week - 1;
-    if (Math.abs(t2 - D.reach[T.TIER_START[1] - 1]) > 2) bad('R118', `the opening simulation reaches Lv ${T.TIER_START[1]} at week ${t2}, the table at ${r2(D.reach[T.TIER_START[1] - 1])}`, 'the simulation plan or the T1 rows');
+  // R118 (D-1144; D-1158, D-1103 point 652: "the main goal ISNT the number of weeks requirement, but rather, that there should be PROGRESS each
+  // week but you never feels like you have too much rss"): the opening simulation's weeks with no progress are shown, not checked (point 653), and it holds R40's gate (in use over held only on grace). The piles are shown numbers (the simulation block), not checked
+  if (D.sim) { const pp = progressAndPiles(D.sim, T.TIER_START[1]);
+    // D-1103 point 653 (the designer: "dont bother simulation then as long as the paper one works."): a simulated week with no progress is
+    // shown (the simulation block), not checked: the paper's own checks are the test, the simulation's plan is a sketch
+    void pp;
     for (const w of D.sim.weeks) if (w.inUse > w.held && !w.acts.some(a => a.startsWith('Prestige short'))) { bad('R118', `week ${w.week}: Prestige in use ${w.inUse} over held ${w.held} with no grace left`, 'the simulation plan'); break; } }
   // R119 (D-1103 point 612): the grace pool is the designer's 3 weeks, one back every 12
   if (C.P.prestige.grace?.weeks !== 3 || C.P.prestige.grace?.refillWeeks !== 12) bad('R119', `the grace pool is ${JSON.stringify(C.P.prestige.grace)}, the designer's 3 weeks, one back every 12`, 'P.prestige.grace (the designer\'s)');
+  // R120 (D-1158, D-1103 point 644: "we still want training grounds etc to be useful, so dont overdo it"): a week of Job XP at its most
+  // boosted (P.roster.xpHeadroom.max x the bar over the key table's weeks at the skill's level) stays under a week of a lesson by a Trainer
+  // one level up (P.training.xpPerWp x its WP), at every level; x1 with the cap one level up (the table's weeks hold there)
+  { const X = C.P.roster.xpHeadroom, need = L => C.skillXpNeed[L - 1], wk = C.P.roster.levelWeeks, wp = C.P.roster.mercWp;
+    if (!X || !(X.max >= 1) || !(X.perLevel >= 0)) bad('R120', `P.roster.xpHeadroom is ${JSON.stringify(X)}`, 'P.roster.xpHeadroom (Claude\'s)');
+    else for (let L = 1; L < T.MAX_LEVEL; L++) { const work = X.max * need(L) / (wk[L] ?? 1), lesson = C.P.training.xpPerWp * (wp[L + 1] ?? Infinity);
+      if (!(work < lesson)) { bad('R120', `Lv ${L}: a boosted week of work gives ${r2(work)} XP, a lesson by a Lv ${L + 1} Trainer ${r2(lesson)}`, 'P.roster.xpHeadroom.max (Claude\'s)'); break; } } }
   // R77: the manpower limit 5 -> 8 by Lv 4
   // D-1144 (D-1103 point 611: "first one from 8 -> 9, susequent ones just +1 to everything"): 9 by Lv 4, then the row + 1
   if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 9 }) || T.MANPOWER_LIMIT_OVER !== 1 || D.prestige.manpowerBase !== 5 || D.prestige.limitAt[3] < 9) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${D.prestige.limitAt[3]} at Lv 4`, 'MANPOWER_LIMIT');

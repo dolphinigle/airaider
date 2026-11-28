@@ -1,7 +1,7 @@
 // The derivation as markdown blocks (docs/design/balance.md holds them, the Core Balancing Table first, between <!-- balance:NAME:start/end --> markers;
 // `node tools/balance-table.mjs --doc` rewrites them). One function a block.
 import { T } from './tunables.mjs';
-import { ENGINE as ENG } from './opening.mjs';
+import { ENGINE as ENG, progressAndPiles } from './opening.mjs';
 import { BASE, EFF, P, lerp, quest } from './derive.mjs';
 
 const f = (x, d = 1) => (x == null ? '-' : Math.abs(x - Math.round(x)) < 1e-9 ? String(Math.round(x)) : Number(x).toFixed(d));
@@ -187,6 +187,9 @@ export const BLOCKS = {
       ['T2 opens (a merc at Lv 7)', t2 == null ? 'not in the run' : `week ${t2 - 1}`, `week ${f(D.reach[T.TIER_START[1] - 1])}`],
       ['The opening it needs (each good\'s lowest point over T1 on every biome, from the written opening never under 0)', `${Object.entries(D.start.stock).map(([g, n]) => `${n} ${g}`).join(', ')}; ${D.start.gold} gold`, 'R24-R26: the written opening'],
       ['Grace weeks spent (P.prestige.grace, D-1103 point 612)', String(s.graceSpent), 'held never under in use on the table (R40)'],
+      ...(() => { const pp = progressAndPiles(s, T.TIER_START[1]), pl = pp.pile; return [
+        ['T1 weeks with no progress (R118: no purchase, no skill level; D-1103 point 652)', pp.none.length ? `week${pp.none.length > 1 ? 's' : ''} ${pp.none.join(', ')} of ${pp.weeks}` : `none of ${pp.weeks}`, 'every week (the designer\'s goal)'],
+        ['The largest stock over T1, in weeks of use (a good: its week\'s draw and the purchases\' goods; gold: T1\'s mean spend a week)', Object.entries(pl).map(([g, x]) => `${g} ${f(x.weeks, 1)} (week ${x.week})`).join(', ') + (pl.gold ? `; mean spend ${Math.round(pl.gold.spend)} gold a week` : ''), 'shown, not checked: no rule sizes "too much" yet (section 6 point 35)']]; })(),
       ['The reward check (R101: booked as passed on the table)', `passed at ${f(s.weeks.find(w => w.squad.length && w.Lc >= 4)?.qPass * 100, 0)}% at a card of Lv 4 (3 easy cards, the squad's battle skill on 1 in ${f(1 / (ENG.battleOnCurio.founder + ENG.battleOnCurio.third), 0)} locations' gold curios): the quest's gold over its 1x part ${Math.round(s.weeks.find(w => w.squad.length && w.Lc >= 4)?.qGold ?? 0)} gold against ${Math.round(s.weeks.find(w => w.squad.length && w.Lc >= 4)?.qGoldPassed ?? 0)} passed; over T1 the plan ends at ${Math.round(s.odds?.end ?? 0)} gold at the odds, ${Math.round(s.odds?.passed ?? 0)} passed (the written opening books it passed)`, 'section 6 point 7'],
     ]), '', md(['Week', 'Lv', 'The player does', 'Squad (card Lv)', 'Mercs: Lv / Job skill Lv @ Job', 'Morale a merc → the next level asks', 'Prestige held / in use (grace)', 'Mercs / limit (rooms)', 'Gold', `Stock (units): ${gs.join(' / ')}`],
       s.weeks.slice(0, last).map(w => [w.week + (w.halt ? ' (winter)' : ''), w.L, w.acts.join('; ') || '-', w.squad.length ? `${w.squad.map(x => x[0]).join(' + ')} (Lv ${w.Lc})` : 'none (Inn week)',
