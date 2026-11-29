@@ -1647,3 +1647,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 707. **The Antiquarian works on Crafting.** The designer, verbatim: "crafting is fine then." (Claude had proposed Crafting, Lore, Spirit and Roguery.)
 
 708. **The Reliquary's toggles.** Asked to propose them ("pls propose the toggles btw"), Claude proposed Polishing Balm (salve, T2), Blessed Wash (holy water, T3), Curio Cabinets (luxury furniture, T4). The designer, verbatim: "ok those are fine".
+
+709. **The WP golden is opt-in.** Asked what "wp golden" is ("i saw "wp golden", wtf is that?"; "just making sure youre not doing the asme mistake again of benching"), Claude explained it is a regression snapshot (the auto-player on 6 seeds for 60 weeks, regenerated after paper-set numbers, never read for balance) and offered to make it opt-in. The designer, verbatim: "yea make it opt in". So the full suite skips it (`GOLDEN=1` runs it), and builders no longer run or regenerate it by default (AGENTS.md).

@@ -90,7 +90,8 @@ function diff(a: unknown, b: unknown, path = '', out: string[] = []): string[] {
   return out;
 }
 
-describe('E-0161 golden: the WP refactor keeps today\'s numbers', () => {
+// D-1103 point 709 (the designer: "yea make it opt in"): the golden is opt-in; run it with GOLDEN=1 npx vitest run test/wp-golden.test.ts.
+describe.skipIf(!process.env.GOLDEN)('E-0161 golden: the WP refactor keeps today\'s numbers', () => {
   for (const seed of Object.keys(golden.seeds)) {
     if (only && !only.includes(seed)) continue;
     it(`seed ${seed}: ${golden.meta.weeks} weeks of output, eff, Prestige, Morale, needs, gold and stock match`, () => {
