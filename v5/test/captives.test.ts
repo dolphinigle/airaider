@@ -64,7 +64,8 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     const t = clone(s);
     t.base.prestige.rungs = k; t.base.prestige.held = rung(k).at;
     claimRungs(t, []);
-    expect(t.roster.tickets.at(-1)).toMatchObject({ kind: 'recruit', from: 'prestige' });
+    // D-1178: a ladder box's contents may hold a relic Unknown (relic tickets deal from week 1), so the prize is the last non-relic one
+    expect(t.roster.tickets.filter(x => x.kind !== 'relic').at(-1)).toMatchObject({ kind: 'recruit', from: 'prestige' });
     const y = clone(t); y.base.buildings.Prison = makeBuilding('Prison', 11); // D-1063: the pens are the Prison's
     expect(rungFor(y, k).kind).toBe('captive');
   });

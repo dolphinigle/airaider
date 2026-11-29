@@ -1,5 +1,5 @@
 // E-0382 step 4, round 2 (D-1099 points 16, 17, 19, 20): a quest card's gold part by difficulty and tier, the lean as a multiplier with the
-// War Room's tier-4 Super lean, the Forge at tier 2, and gold inside a lootbox.
+// War Room's tier-4 Super lean, and gold inside a lootbox (D-1178: point 19's Forge is gone).
 import { describe, expect, it } from 'vitest';
 import { P, newGame, leanMult, SUPER_LEAN_NODE } from '../src/engine';
 import { activeNodes, buildTier, makeBuilding, treeOf } from '../src/engine/base';
@@ -28,7 +28,6 @@ describe('D-1099 round 2', () => {
     expect(activeNodes(s, b)[SUPER_LEAN_NODE]).toBeGreaterThan(0);
     expect(leanMult(s)).toBe(5);
   });
-  it('point 19: the Forge builds at tier 2', () => { expect(buildTier('Forge')).toBe(2); });
   it('point 20: a lootbox\'s contents can be gold (still never a box)', () => {
     const s = newGame({ seed: 12 });
     let gold = 0;

@@ -48,7 +48,7 @@ describe('D-0367: the Prestige ladder', () => {
     const s = newGame({ seed: 1 });
     s.base.prestige.held = rung(0).at;
     expect(pay(s).filter(l => !l.includes('lootbox'))).toHaveLength(1); // the 1★ box rung (D-1101: at the first Prestige) pays with it
-    const t =s.roster.tickets.filter(x => x.from === 'prestige').at(-1)!;
+    const t = s.roster.tickets.filter(x => x.from === 'prestige' && x.kind !== 'relic').at(-1)!; // D-1178: the box rung's contents may hold a relic Unknown
     expect(t).toMatchObject({ kind: 'recruit', from: 'prestige' });
     expect(t.star).toBeGreaterThanOrEqual(3); // D-0466: computed from its leans; the rung's star is a Guaranteed lean
     expect(rungsPaid(s)).toBe(1);

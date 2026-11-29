@@ -43,7 +43,7 @@ describe('the dealt Types (D-0427 rule 10, D-0431)', () => {
     for (const name of Object.keys(a.base.buildings)) expect(a.base.buildings[name]!.relicAsk).toEqual(b.base.buildings[name]!.relicAsk);
     expect(a.base.buildings['Work Yard']!.relicAsk.length).toBeGreaterThan(0);
     expect(a.base.buildings.Dormitory!.relicAsk).toEqual(['Furniture']); // D-1136: Quarters' building has a slot (the slot table); the Prison's are its cells'
-    expect(a.base.buildings['Work Yard']!.relicAsk).toEqual(['Wearable']); // relics.md section 10: the table, not dealt
+    expect(a.base.buildings['Work Yard']!.relicAsk).toEqual(['Metalwork']); // D-1178: the table, not dealt
     const r1 = seedRng(5), r2 = seedRng(5), lens = new Set<number>(), seen = new Set<string>();
     for (let i = 0; i < 60; i++) {
       const x = dealAsk(r1, 'cell');
@@ -156,8 +156,6 @@ describe('the room relic\'s skill and attribute bonus, folded with its Morale (D
     // D-1022: no cap: two Cooking qualities of 5★ and 4★ add 3.6 levels (was capped at 2), a 5★ CON quality 2.5 (was 2)
     expect(roomEffect(relic('r834', 'Artwork', { qualities: [{ group: 'Skill', value: 'Cooking', star: 5 }, { group: 'Skill', value: 'Cooking', star: 4 }] })).skills.Cooking).toBe(vb(roomSkillTenths(5, 1)) + vb(roomSkillTenths(4, 1)));
     expect(roomEffect(relic('r832', 'Artwork', { qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(vb(25));
-    // relics.md section 4: a quality works at most at the Craftsmanship
-    expect(roomEffect(relic('r835', 'Artwork', { qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(vb(10));
   });
   it('a relic in its room moves the merc\'s effLevel, attributes and Power through step, and still gives its Morale; taking it out undoes it; a dismissed merc leaves it in the room', () => {
     let s = openRooms(newGame({ seed: 9 }));

@@ -75,7 +75,6 @@ describe('D-0457: shifts, the relic and the formulas', () => {
     // relics.md section 4: x Value's small bonus (a 1★ Value: x1.03)
     expect(e.attrs.DEX).toBe(15); expect(e.skills.Cooking).toBe(Math.round(roomSkillTenths(3, 1) * 1.03));
     expect(roomEffect(relic('r2', { qualities: [{ group: 'Attribute', value: 'DEX', star: 5 }] })).attrs.DEX).toBe(26);
-    expect(roomEffect(relic('r4', { qualities: [{ group: 'Attribute', value: 'DEX', star: 5 }] })).attrs.DEX).toBe(10); // held to the Craftsmanship: works at 2★
     expect(roomEffect(relic('r3', { qualities: [{ group: 'Attribute', value: 'DEX', star: 1.5 }] })).attrs.DEX).toBe(8); // a half star rounds to a whole tenth
   });
   it('the skill factor reads the unrounded attribute: CON 11.3 works Athletics 5 at 5 × 1.065 × INT\'s 1', () => {

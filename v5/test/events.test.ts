@@ -203,7 +203,7 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
     const s = mid(1, 40);
     for (let i = 0; i < 500; i++) { s.rng = seedRng(i + 1); expect(pickEvent(s, false, new Set(), 41, 1)?.key).not.toBe('outputDisaster'); expect(pickEvent(s, false, new Set(), 40, 0)).toBeNull(); }
   });
-  it('fit: production events only on built buildings; thrall needs only with thralls; gifts need their room, the Forge, a free cell; rarer tickets their Prestige tier', () => {
+  it('fit: production events only on built buildings; thrall needs only with thralls; gifts need their room or a free cell (D-1178: a relic gift always fits); rarer tickets their Prestige tier', () => {
     const s = newGame({ seed: 1 }); // Dormitory, Work Yard, War Room; the Work Yard staffed
     s.base.output = { 'Work Yard': 3 };
     for (let i = 0; i < 400; i++) {
@@ -212,7 +212,7 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
         const e = pickEvent(s, good, new Set())!, k = e.condition?.effect;
         if (k?.kind === 'output') expect(k.building, e.id).toBe('Work Yard');
         expect(['drain', 'free', 'marketClosed'], e.id).not.toContain(k?.kind);
-        expect(['free.relic', 'free.captive', 'free.recruit.rare', 'free.recruit.top'], e.id).not.toContain(e.id);
+        expect(['free.captive', 'free.recruit.rare', 'free.recruit.top'], e.id).not.toContain(e.id);
       }
     }
     const m = mid(1, 40);
