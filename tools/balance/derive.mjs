@@ -1131,8 +1131,8 @@ function deriveOnce(C) {
   // the merc, each contributing 10%. same with 45%."): each anchor's relics' share / its relics is one relic's Effectiveness at its star;
   // the star table is the quadratic through the three anchors (1★ 5%, 3★ 10%, 5★ 22.5%), every star giving something. The room relic
   // gives its merc the same at the same star: its working levels a star = a 3★ relic's share x base WP at Lv 16 / 3.
-  // D-1179: the anchors read the designer's whole share (RELIC_SHARE: building + merc, D-1046), so the star table is the same relic on its
-  // merc as before; the merc's half alone stays in the split (RELICS, R93), the building half went into the toggles
+  // D-1179, D-1103 point 711: no building holds a relic; one relic on its unit carries the anchor's whole share (RELIC_ANCHORS n 1, was
+  // building + room at n 2), so a staffed building's Effectiveness through its workers is as before; staffless buildings lose theirs
   ef.relic = Object.keys(T.RELIC_ANCHORS).map(Number).map(L => ({ L, ...T.RELIC_ANCHORS[L], each: lerp(T.RELIC_SHARE, L) / T.RELIC_ANCHORS[L].n }));
   { const [p1, p2, p3] = ef.relic, A = [[1, p1.star, p1.star ** 2], [1, p2.star, p2.star ** 2], [1, p3.star, p3.star ** 2]], y = [p1, p2, p3].map(a => a.each / D.relicValue(a.L).bonus); // E-0382: the anchor's whole effect is its share, the Value bonus in it
     const det = m => m[0][0] * (m[1][1] * m[2][2] - m[1][2] * m[2][1]) - m[0][1] * (m[1][0] * m[2][2] - m[1][2] * m[2][0]) + m[0][2] * (m[1][0] * m[2][1] - m[1][1] * m[2][0]);
@@ -1233,7 +1233,7 @@ function deriveOnce(C) {
   // - relics (D-1178: the relic tickets, the `mat` count; D-1179): one relic a unit, not a slot: the mercs on the manpower row (the row holds
   //   no thralls: they hold one from the Reliquary's tier 2, outside the row as the thrall option is), each refilled at every anchor's
   //   higher star (RELIC_ANCHORS: 1★ T2, 3★ T3, 5★ T4), from T1, less the Reliquary's tickets and the ladder's relic tickets, each tier.
-  //   The Reliquary's (Claude's reading of "less the Reliquary's"): one Antiquarian every week (the auto-player staffs it, D-1179; its hand is
+  //   The Reliquary's (Claude's reading of "less the Reliquary's"): one Relic Hunter every week (the auto-player staffs it, D-1179; its hand is
   //   off the row, as the captive route's Trafficker), its ticket's star by the Inn's rule (R70: IR = k x the row's base WP x its whole
   //   Effectiveness, toggles on) on the loot table's relic row; a ticket fills a unit's refill only at the anchor's star or above (the
   //   anchor's own count reads its star), so its tickets a tier = its weeks there x the odds of that star or above
@@ -1250,7 +1250,7 @@ function deriveOnce(C) {
   const grow = Math.max(0, row(T.MAX_LEVEL).m - T.STARTERS);
   lo.target = { rec: Math.max(0, grow * T.RECRUIT_FACTOR - lo.ladder.rec) };
   lo.target.cap = 0.5 * Math.max(0, grow - lo.ladder.rec);
-  lo.target.mat = sum([1, 2, 3, 4].filter(t => t >= fT).map(t => Math.max(0, lo.relicsAt[t - 1] - lo.reliquary[t - 1] - lo.ladder.byTier[t - 1].mat))); // D-1179: each tier floored at 0
+  lo.target.mat = sum([1, 2, 3, 4].filter(t => t >= fT).map(t => Math.max(0, lo.relicsAt[t - 1] - lo.ladder.byTier[t - 1].mat))); // D-1103 point 710: the Reliquary sits outside the count, as the Inn (R69); each tier floored at 0
   // the captive weight fits the ruling's ratio on the recruits loot deals (at the box floor both rows are drawn only in boxes, where their
   // weights' ratio splits the tickets)
   // the fit: each weight x target / count (the count is about its row's share at the rarities it competes at), iterated with the passes
@@ -1362,7 +1362,7 @@ function deriveOnce(C) {
   // Reliquary's at the anchor's star, D-1179, against one relic a merc at the anchor's star)
   lo.matSupply = [1, 2, 3, 4].map(t => ({ t, got: lo.matByTier[t - 1] + lo.ladder.byTier[t - 1].mat, ladder: lo.ladder.byTier[t - 1].mat + lo.ladder.byTier[t - 1].relic, reliquary: lo.reliquary[t - 1], need: lo.relicsAt[t - 1] }));
   lo.matNotes = []; // D-1099 point 24 (the designer: "material scarcty is fine"): one relic weight; the tiers' gaps are information, not an indicator
-  for (const x of lo.matSupply) { const got = lo.matByTier[x.t - 1] + x.ladder + x.reliquary; if (x.need > 0 && Math.abs(got - x.need) > 0.1 * x.need) lo.matNotes.push( `T${x.t}: ${r1(got)} relics come (loot ${r1(lo.matByTier[x.t - 1])} + the ladder ${x.ladder} + the Reliquary's ${r1(x.reliquary)} at the anchor's star or above) against the ${r1(x.need)} the anchors give the mercs (one each, D-1179; accepted, D-1099 point 24)`); }
+  for (const x of lo.matSupply) { const got = lo.matByTier[x.t - 1] + x.ladder; if (x.need > 0 && Math.abs(got - x.need) > 0.1 * x.need) lo.matNotes.push( `T${x.t}: ${r1(got)} relics come (loot ${r1(lo.matByTier[x.t - 1])} + the ladder ${x.ladder}; the Reliquary's ${r1(x.reliquary)} at the anchor's star or above sit outside, D-1103 point 710) against the ${r1(x.need)} the anchors give the mercs (one each, D-1179; accepted, D-1099 point 24)`); }
   // a reroll's gold: the formality price (D-1066's tile base: a Lv 1 merc's week, 1 base WP x WP_TO_GOLD)
   lo.reroll = T.WP_TO_GOLD * BASE(1);
 

@@ -6893,8 +6893,8 @@
    "status": "settled",
    "jobs": [
     {
-     "name": "Antiquarian",
-     "skill": "Crafting",
+     "name": "Relic Hunter",
+     "skill": "Leadership; mercs only",
      "slots": 1,
      "note": ""
     }
@@ -6941,7 +6941,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "The Inn for relics: an Antiquarian at work brings one relic Unknown a week, free, at the lowest Value; its Effectiveness raises the ticket's rarity, never its value. Building it opens the Relic menu, where every unit is given its one relic; thralls hold one from its tier 2."
+   "note": "The Inn for relics: a Relic Hunter at work brings one relic Unknown a week, free, at the lowest Value; its Effectiveness raises the ticket's rarity, never its value. Building it opens the Relic menu, where every unit is given its one relic; thralls hold one from its tier 2."
   },
   {
    "category": "Quest and other",

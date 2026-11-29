@@ -82,7 +82,7 @@ export const HABITS = {
   keepRelics: 2,          // D-1179: relics kept in the stock past what the units without one would take; the rest sell
   reliquaryWant: 80,      // D-1179: the Reliquary's research and build once a relic or a relic Unknown is owned (it opens the Relic menu), else reliquaryIdle
   reliquaryIdle: 30,
-  antiquarianSlot: 60,    // D-1179: its one Antiquarian (a free lowest-Value relic Unknown a week), as the Trafficker (slaverSlot)
+  relicHunterSlot: 60,    // D-1179: its one Relic Hunter (a free lowest-Value relic Unknown a week), as the Trafficker (slaverSlot)
   warehouseWant: 60,      // D-0976: the Warehouse's research while consumables wait in the Inventory (else warehouseIdle): it opens them
   warehouseIdle: 25,
   warehouseStep: 45,      // D-0968: the Warehouse's tier-2 step (◆3 and 150 gold) brings the plain decay rates back from x1.15: a sensible early buy
@@ -1201,7 +1201,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   // recruits are the main gacha (D-0291); with rooms full and every built Job covered, it only fishes for upgrades
   if (b === CAPTIVE_MARKET) return !copy && (wantsCaptive(s) || (!!s.base.buildings[BROKER] && freePens(s) > 0 && !HABITS.ignoreOptional)) ? HABITS.slaverSlot : 0; // D-1095: a Trafficker (a free captive a week) while another captive is wanted: a thrall, or the Broker's Hall's stock
   if (b === 'Inn') return fighterShort(s) ? 97 : freeRooms(s) > 0 || x.jobGap ? 88 : 50;
-  if (b === RELIQUARY) return copy ? 0 : HABITS.antiquarianSlot; // D-1179: one Antiquarian, a free relic Unknown a week
+  if (b === RELIQUARY) return copy ? 0 : HABITS.relicHunterSlot; // D-1179: one Relic Hunter, a free relic Unknown a week
   if (b === EMBASSY) return copy ? 0 : HABITS.embassySlot; // D-1122: one Envoy (the Market's Trader is gone, D-1103 point 356)
   if (b === PIT) return s.roster.pens.length && !HABITS.ignoreOptional ? (openRequests(s).length ? HABITS.pitHallSlot : HABITS.pitSlot) : 20; // D-0428: the Trainer's WP are the captives' lessons; D-1094 point 32 (3): with requests open a Trainer earns as a quest does
   if (b === 'Training Ground') return 20;

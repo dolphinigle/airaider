@@ -292,7 +292,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   },
   // D-1179: the Inn for relics (Claude's words, for the designer to review in play)
   Reliquary: {
-    icon: '⚱️', gold: 'Finer Catalogues', role: 'An Antiquarian brings one relic Unknown a week, free. Built, it opens the Relic menu.', build: 'A locked cabinet and a ledger of curios.',
+    icon: '⚱️', gold: 'Finer Catalogues', role: 'A Relic Hunter brings one relic Unknown a week, free. Built, it opens the Relic menu.', build: 'A locked cabinet and a ledger of curios.',
     steps: [s('Curio Room', 'Shelves of odd things, each with a tag.'), s('Reliquary Hall', 'Glass cases and a keeper who knows them all.'), s('Treasure Vault', 'Dealers from three borders bring their finds here.')],
     card: 'Finds relics', items: { 'Type notice': 'Type Notice', 'Skill notice': 'Skill Notice', 'Polishing Balm': 'Polishing Balm', 'Blessed Wash': 'Blessed Wash', 'Curio Cabinets': 'Curio Cabinets' },
   },

@@ -63,12 +63,12 @@ export function checkRules(D, C, ops) {
   const EF = { 1: 0, 2: 0, 6: 0.1, 11: 0.5, 16: 1.2, 21: 2.5 };
   for (const [L, e] of Object.entries(EF)) if (!near(EFF(+L), e)) bad('R16', `Lv ${L}: target Effectiveness ${EFF(+L)}, the designer's ${e}`, 'EFF');
   T.TIER_PEAK.forEach((L, i) => { const want = D.eff.tierStep * Math.min(i + 1, 3); if (!near(lerp(T.STEPS, L), want)) bad('R17', `Lv ${L}: tier steps ${lerp(T.STEPS, L)}, the steps bought by the peak give ${want}`, 'STEPS'); });
-  // D-1179: the designer's split with the building relic's half (2.5 / 10 / 22.5%) moved from the relics into the toggles
-  const SRC = { 11: [0.2, 0.275, 0.025, 0], 16: [0.3, 0.8, 0.1, 0], 21: [0.3, 1.575, 0.225, 0.4] };
+  // the designer's split (D-1103 point 711: the relics' share is the unit's relic, which carries it whole; the toggles unchanged)
+  const SRC = { 11: [0.2, 0.25, 0.05, 0], 16: [0.3, 0.7, 0.2, 0], 21: [0.3, 1.35, 0.45, 0.4] };
   for (const [L, v] of Object.entries(SRC)) if ([T.STEPS, T.TOGGLES, T.RELICS, T.GOLD_LEVELS].some((x, i) => !near(lerp(x, +L), v[i], 1e-9))) bad('R17', `Lv ${L}: the split is not the designer's ${v.join(' / ')}`, 'STEPS, TOGGLES, RELICS, GOLD_LEVELS');
-  for (const L of [11, 16, 21]) if (!near(lerp(T.RELICS, L) + (lerp(T.TOGGLES, L) - lerp({ 1: 0, 6: 0, 11: 0.25, 16: 0.7, 21: 1.35 }, L)), lerp(T.RELIC_SHARE, L), 1e-9)) bad('R72', `Lv ${L}: the merc's relic and the toggles' building half do not sum to the designer's relic share`, 'RELICS, TOGGLES, RELIC_SHARE');
+  for (const L of [11, 16, 21]) if (!near(lerp(T.RELICS, L) + (lerp(T.TOGGLES, L) - lerp({ 1: 0, 6: 0, 11: 0.25, 16: 0.7, 21: 1.35 }, L)), lerp(T.RELIC_SHARE, L), 1e-9)) bad('R72', `Lv ${L}: the unit's relic does not carry the designer's relic share`, 'RELICS, TOGGLES, RELIC_SHARE');
   // R18: toggles
-  if (!eqJ(T.TOGGLE_NET, [0.275, 0.4, 0.525]) || T.TOGGLE_SHOWN !== 2) bad('R18', 'a toggle step is not net 27.5 / 40 / 52.5%, shown twice', 'TOGGLE_NET, TOGGLE_SHOWN');
+  if (!eqJ(T.TOGGLE_NET, [0.25, 0.35, 0.45]) || T.TOGGLE_SHOWN !== 2) bad('R18', 'a toggle step is not net 25 / 35 / 45%, shown twice', 'TOGGLE_NET, TOGGLE_SHOWN');
   // R19 (D-1103 point 591, the designer: "it is okay forlower tier goods to fill higher tier ones"; the DEFAULT toggles ruled, point 596):
   // a toggle draws a good of its own tier or lower
   for (const t of D.eff.toggles) if (t.goodTier != null && t.goodTier > t.tier) bad('R19', `${t.building}'s ${t.name} (T${t.tier}) draws ${t.good}, a tier-${t.goodTier} good`, 'the toggle\'s good');
@@ -231,7 +231,7 @@ export function checkRules(D, C, ops) {
   { const E = 1 + EFF(T.MAX_LEVEL) + (T.TOGGLE_SHOWN - 1) * lerp(T.TOGGLES, T.MAX_LEVEL) /* D-1101 point 6: the whole E */, ir = W('roster.ticketIrPerWp') * BASE(T.MAX_LEVEL) * E;
     if (Math.abs(ir - T.INN_IR_TOP) > 0.02 * T.INN_IR_TOP) bad('R70', `the Lv 21 Inn gives +${Math.round(ir * 100)}% (k ${W('roster.ticketIrPerWp')} x ${BASE(T.MAX_LEVEL)} x E ${r2(E)}), the designer's +${T.INN_IR_TOP * 100}%`, 'INN_IR_TOP'); }
   // R72 (also derive.mjs): the anchors
-  if (!eqJ(T.RELIC_ANCHORS, { 11: { star: 1, n: 1 }, 16: { star: 3, n: 2 }, 21: { star: 5, n: 2 } }) || D.eff.relicsFrom !== 2) bad('R72', 'the relic anchors or the relics\' first tier moved', 'RELIC_ANCHORS');
+  if (!eqJ(T.RELIC_ANCHORS, { 11: { star: 1, n: 1 }, 16: { star: 3, n: 1 }, 21: { star: 5, n: 1 } }) || D.eff.relicsFrom !== 2) bad('R72', 'the relic anchors or the relics\' first tier moved', 'RELIC_ANCHORS');
   // R73 retired (D-1179): no building holds a relic; the Arsenal's and the Warehouse's Effectiveness carry none (ARSENAL_E)
   if (C.buildings.some(b => (b.nodes ?? []).some(n => n.kind === 'relic'))) bad('R72', 'a building tree still holds a relic-slot node (D-1179: none)', 'the engine content');
   // R74 (D-1178): the Forge is gone: no Forge building, and no relic Forge value (P.relic.forgeUpgradeValue, pickCut)
