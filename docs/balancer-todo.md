@@ -193,6 +193,16 @@ The designer made the Warehouse a tier-1 building "so you can use the items you 
 
 The old board (2026-11-08 to 11-10) held these as designer questions, on numbers since re-run many times. Re-read each from today's tree and ask only what the derivation leaves open: the Training Pit (Intimidation), the Training Ground (Leadership), the Broker (Negotiation), Medicine counting Splints and Surgery, the Clothing and Hygiene ration clock, the list of idle buildings, and a late Material prize.
 
+### BT-022 — Prestige piles up unspent at the lower levels (playtest, 2026-11-29)
+
+**Priority:** high · **Status:** open, not yet looked at on paper · **Reported:** 2026-11-29 (D-1103 point 687)
+
+Designer, verbatim:
+
+> pls write balancing todo with prestige being way too not spended at lower levels. probably just need to increase prestige costs for most or something
+
+The designer's lead: raise the Prestige prices of most purchases (`P.prestige.purchase`, written by the paper from the Prestige spent model; `tools/balance/derive.mjs` "prestige"). Start on paper (balance.md section 0): what Prestige the rows make a week at Lv 1-11 against what the half-tiers' purchases ask (D-1165 moved most upgrades into TX / TX.5 halves, which may have thinned the Prestige-priced purchases early), find the formula line that leaves it unspent, then fix the class. No bench.
+
 ## Balance-pass context
 
 Use the accepted progress criteria in [design/balance.md](design/balance.md); collect further playtest feedback here. Latest work order is D-0363: new-feature proposal/review, agreed feature implementation, fast balance pass, designer playtest. The old full round-11 sweep does not override that sequence.

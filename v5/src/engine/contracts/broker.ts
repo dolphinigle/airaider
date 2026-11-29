@@ -26,7 +26,7 @@ import { chance, pick, shuffle } from '../rng';
 import { err, idNum, newId, tally } from '../util';
 import { activeNodes, buildingEff, slotName } from '../base';
 import { TARGET_KINDS } from '../quest/board';
-import { OBEDIENCE, baseLevel, captivePrice, forgeOpen, goneCard, forgeUpgradeShare, forgedValue, isLocked, lessonWeeksAt, pensOpen, pickRace, skillXpTo, thingPrice, valueRow, valueStar } from '../roster';
+import { OBEDIENCE, baseLevel, captivePrice, forgeOpen, goneCard, forgeUpgradeShare, forgedValue, isLocked, typePicks, lessonWeeksAt, pensOpen, pickRace, skillXpTo, thingPrice, valueRow, valueStar } from '../roster';
 import { starText } from '../text';
 import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
 import { goldShare } from '../loot/table';
@@ -82,8 +82,12 @@ export function askWeeks(L: number, levels: readonly number[]): number {
   const lessons = [L, ...levels].filter(l => l > 1).map(lessonWeeksAt);
   return lessons.reduce((a, w) => a + w, 0) / (L >= P.training.lessonWeeks.at ? 2 : 1);
 }
-/** D-1094 point 25: a request's budget in gold: the ask's XP x the difficulty's multiplier x (1 + the Hall's Effectiveness). */
-export const requestBudget = (s: GameState, d: RequestDifficulty, askXp: number): number => Math.round(askXp * (P.broker.mult[d] ?? 1) * (1 + buildingEff(s, BROKER)));
+/** D-1173: the route's factor on every request's budget, by the Hall's hardest open difficulty (P.broker.scale: Medium, Hard, Nightmare Requests). */
+export const brokerScale = (s: GameState): number => (P.broker.scale ?? [])[runs(s, BROKER_NIGHTMARE) ? 2 : runs(s, BROKER_HARD) ? 1 : 0] ?? 1;
+/** A difficulty's multiplier as it pays now: P.broker.mult x the route's factor (D-1173). */
+export const requestMult = (s: GameState, d: RequestDifficulty): number => (P.broker.mult[d] ?? 1) * brokerScale(s);
+/** D-1094 point 25: a request's budget in gold: the ask's XP x the difficulty's multiplier (D-1173: x the route's factor) x (1 + the Hall's Effectiveness). */
+export const requestBudget = (s: GameState, d: RequestDifficulty, askXp: number): number => Math.round(askXp * requestMult(s, d) * (1 + buildingEff(s, BROKER)));
 
 /** Does a captive hold a request's trait? */
 const holdsTrait = (c: Merc, t: CaptiveRequest['trait']): boolean => !t || c.traits.some(x => x.name === t.value && (t.kind === 'trait' || x.kind === t.kind));
@@ -193,9 +197,9 @@ const holdsAsk = (x: Pick<Relic, 'qualities' | 'traits'>, r: Pick<RelicRequest, 
 /** The relics that fill the request: its Type, Value at the star or more, every asked quality (any stars) and the trait. */
 export const relicMatches = (s: GameState, r: RelicRequest): Relic[] =>
   s.roster.relics.filter(x => x.type === r.type && valueStar(x.value) >= r.star && holdsAsk(x, r));
-/** The held Materials that would fill it once forged as its Type (its Value after the Type pick's cut). */
+/** The held Materials that would fill it once forged as its Type (its Value after the Type pick's cut; none on a Type lean, D-1172). */
 export const relicNear = (s: GameState, r: RelicRequest): Material[] =>
-  s.roster.materials.filter(g => valueStar(forgedValue(g.value, 1, forgeUpgradeShare(s))) >= r.star && holdsAsk(g, r));
+  s.roster.materials.filter(g => valueStar(forgedValue(g.value, typePicks(g, r.type), forgeUpgradeShare(s))) >= r.star && holdsAsk(g, r));
 /** What a relic's sale to the request pays: the stamped budget (its gold and loot) and its price over the row at the same multiplier, in gold. */
 export function relicPay(r: RelicRequest, x: Relic): { gold: number; extra: number; total: number } {
   const extra = Math.max(0, Math.round((thingPrice(x) - r.rowPrice) * r.mult));
@@ -373,7 +377,7 @@ function captiveLines(s: GameState): string[] {
   else if (!brokerOpen(s)) out.push(`  The ${BROKER} is dark (its Prestige is short): no new requests.`);
   for (const { r, n } of openRequests(s)) {
     const fill = requestMatches(s, r), near = requestNear(s, r);
-    out.push(`  ${n}. [${r.difficulty}, Lv ${r.level}] ${r.client}: ${requestAskText(r)} · pays ${requestPayWords(r)} (the ask ${r.budget} gold at x${P.broker.mult[r.difficulty]}) + the captive's worth over the ask · ${requestWeeksLeft(s, r)} week${requestWeeksLeft(s, r) === 1 ? '' : 's'} left (through week ${r.until}; about ${Math.round(r.weeks * 10) / 10} weeks of training)`,
+    out.push(`  ${n}. [${r.difficulty}, Lv ${r.level}] ${r.client}: ${requestAskText(r)} · pays ${requestPayWords(r)} (the ask ${r.budget} gold at x${Math.round(requestMult(s, r.difficulty) * 100) / 100}) + the captive's worth over the ask · ${requestWeeksLeft(s, r)} week${requestWeeksLeft(s, r) === 1 ? '' : 's'} left (through week ${r.until}; about ${Math.round(r.weeks * 10) / 10} weeks of training)`,
       `     ${fill.length ? `Fills it: ${fill.map(c => c.name).join(', ')}.` : near.length ? `Train toward it at the Training Pit: ${near.map(c => c.name).join(', ')}.` : 'No captive here holds every asked skill yet.'}`);
   }
   return out;

@@ -13,6 +13,7 @@
 import { useCallback, useLayoutEffect, useRef, useState, type ReactNode, type Ref, type RefObject } from 'react';
 import type { Choice, Difficulty, Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { JOBS } from '../../engine/data';
+import { FACTION } from '../../engine/data/factions';
 import {
   foeText, makeFoes,
   NEED_GLYPH, awayCost, checkPreview, checkStakeText, questDrops, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, maxHp, nextSquadStep, power, questGold,
@@ -100,6 +101,8 @@ function DropIcon({ d, short }: { d: Drop; short?: boolean }) {
     ? <span className="qb-drop" data-testid="reward-drop" data-good={d.good} {...tip([`${d.qty} ${d.good}`, 'part of the reward: a build material, comes home whole when its node is passed'])}><span aria-hidden="true"><GoodIcon good={d.good} /></span><b>{d.qty}{short ? '' : ` ${d.good}`}</b></span>
     : <span className="qb-drop t" data-testid="reward-drop" data-kind={d.ticket.kind} {...tip([`${KIND_ICON[d.ticket.kind] ?? '❔'} ${ticketShown(d.ticket)}`, 'part of the reward: an Unknown, comes home when its node is passed'])}><TicketChips t={d.ticket} kindIcon={KIND_ICON[d.ticket.kind] ?? '❔'} />{!short && <b className="qb-dkind">{d.ticket.kind} Unknown</b>}</span>;
 }
+/** D-1174: a faction quest's free favour as reward chips, one a faction (a conflict's other side negative); none on a threat card. */
+const FavourChips = ({ q }: { q: Quest }) => !q.faction || q.threat ? null : <>{Object.entries(q.faction.favour).map(([id, n]) => <span key={id} data-testid="reward-favour" data-faction={id}><Chip size="sm" icon="🤝" n={`${n >= 0 ? '+' : '−'}${Math.abs(n)}`} text={`${FACTION[id]?.name ?? id} favour`} tone={n >= 0 ? 'ok' : 'bad'} tip={['Favour on a win', `${n >= 0 ? '+' : '−'}${Math.abs(n)} ${FACTION[id]?.name ?? id} favour, free, outside the reward`]} /></span>)}</>;
 /** The reward's gold tip (poster, tab, squad panel). */
 const goldTip = (gold: number, mult?: number | null): string[] => ['Reward on a win', mult != null ? `🪙 ${gold} × ${mult.toFixed(2)} (the squad's CHA and traits)` : `🪙 ${gold} gold: the fights' as they are won, a gold prize at its check, the rest at the treasure`,
   'the finds beside it come home whole', "the squad's CHA scales the gold"];
@@ -183,6 +186,7 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot }: { s: GameState; 
     <span className="qb-foot">
       <span className="qb-gold" data-testid="pay-gold" {...tip(goldTip(questGold(q)))}><span aria-hidden="true">🪙</span>{num(questGold(q))}</span>
       {drops.length > 0 && <span className="qb-drops">{drops.map((d, i) => <DropIcon key={i} d={d} />)}</span>}
+      <FavourChips q={q} />
       <span className="qb-risk">
         <span data-testid="down-cost"><Chip icon="🩹" text={injuryStarText(dealtStar(q))} tone={est.hurt >= HURT_RED ? 'bad' : 'plain'}
           tip={['Injuries', downCostText(q), est.hurt >= 0.05 ? `someone goes down in ${pct(est.hurt)} of runs` : 'rarely anyone goes down', est.hurt >= 0.05 ? `about ${num(est.downs)} a run` : null, sims]} /></span>
@@ -348,6 +352,7 @@ function SquadPanel({ s, q, cs, send, onSend }: { s: GameState; q: Quest; cs: Ch
         <span className="qb-dgold" data-testid="squad-gold" {...tip(goldTip(questGold(q), mult))}>
           <span aria-hidden="true">🪙</span>{num(pv?.gold ?? questGold(q))}</span>
         <span className="qb-drops">{questDrops(q).map((d, i) => <DropIcon key={i} d={d} />)}</span>
+        <FavourChips q={q} />
         {(away?.needs ?? []).map(n => <Chip key={n.need} size="sm" icon={NEED_GLYPH[n.need] ?? '❗'} n="✖" short tip={[`${n.need} unserved`, n.text]} />)}
         {away?.prestige ? <Chip size="sm" icon="◆" n={`−${away.prestige}`} tone="prestige" short tip={['Prestige held next week', `−${away.prestige}: the squad leaves Prestige Jobs idle`]} /> : null}
       </span>

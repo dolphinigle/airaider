@@ -13,6 +13,7 @@ import { makeBoard } from '../src/engine/quest/board';
 import { dealBoard, OFFICE } from '../src/engine/contracts';
 import { factionLoot } from '../src/engine/factions';
 import { bankRun } from '../src/engine/quest/run';
+import { QUEST_SCREENS } from '../src/cli/screens/quest';
 import {
   EMBASSY, FACTION, broughtBy, dealOdds, dealWeight, dealingFactions, factionsInDebt, favourKey, favourStamp, relationWeek, relationsOf, rollDeal, rollWeird,
   runningRelations, stampDeal, weirdNeeds,
@@ -215,6 +216,10 @@ describe('the board and the office (D-1103 points 397-402)', () => {
       const t = structuredClone(s);
       t.quest.run = { quest: q, squad: [], at: 0, hp: {}, banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, skillUse: {}, log: [], result } as never;
       bankRun(t, []);
+      if (result === 'win') { // D-1174: the reward screen lists it (the text UI's reward line)
+        expect((t.quest.run as { favour?: string[] }).favour!.length).toBe(1);
+        expect(QUEST_SCREENS.reward!(t).join('\n')).toMatch(/Favour: Elven Woods favour \+/);
+      }
       return t.stock[favourKey('woods')]!;
     };
     expect(pay('win')).toBe(40 + q.faction.favour.woods!);

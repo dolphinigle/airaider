@@ -75,6 +75,9 @@ export const P = {
   // slider (up to the highest merc level). Each request asks and pays at the slider's key-table row (D-1096 point 53)
   broker: {
     mult: { easy: 1.75, medium: 2, hard: 3, nightmare: 4 } as Record<string, number>, // D-1094 point 31: the request multipliers (easy and medium mirror the quests', hard and nightmare higher)
+    // D-1173 (D-1103 points 685-686): every request's budget x this, read on the Hall's hardest open difficulty (Medium / Hard / Nightmare
+    // Requests, the tiers' tops), so the captive route earns ROUTE_SHARE of the weekly quest's surplus (the paper's walk, balance.md "loot")
+    scale: [1.99, 0.94, 0.61] as number[], // balance-numbers.md "loot": D-1173, the captive route's factor on every request (by the Hall's hardest open difficulty, T2 / T3 / T4): the route earns ROUTE_SHARE of the weekly quest's surplus (derive.mjs lo.route); was [1, 1, 1]
     secondSkill: 2 / 3,      // Claude's (D-1094 point 28, the designer's "ok that sounds good"): medium's second skill, and nightmare's third, at about 2/3 L (rounded, at least Lv 1)
     leeway: 1.75,            // Claude's (D-1094 point 32 (6): "if table says training is 4.5 weeks, maybe give 8 weeks"): a request stands its training weeks at its row x this, rounded up
     reroll: 10, // balance-numbers.md "loot": a reroll is a formality price: D-1066's tile base, a Lv 1 merc's week (1 base WP x WP_TO_GOLD)

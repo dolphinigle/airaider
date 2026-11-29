@@ -10,7 +10,7 @@
 // forged). Every number is the engine's (the stamped terms, officePay, loanCandidates, relicMatches, relicPay, requestMatches,
 // requestNear, requestPay, the choices' previews); every press a listed choice.
 
-import { OFFICE, BROKER, P, askedLevel, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, relicDiffs, relicMatches, relicMenuOf, relicNear, relicPay, requestMatches, requestNear, requestPay, requestWeeksLeft, sliderTop, openRequests, traitGlyph, dropLabel, dropWords, brokerEff, forgeOpen, qualityGlyph, valueStar, dealFactionName, favourWords, saleMatches, relicOfferMatches, captivePrice, thingPrice } from '../../engine/index';
+import { OFFICE, BROKER, P, askedLevel, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, relicDiffs, relicMatches, relicMenuOf, relicNear, relicPay, requestMatches, requestMult, requestNear, requestPay, requestWeeksLeft, sliderTop, openRequests, traitGlyph, dropLabel, dropWords, brokerEff, forgeOpen, qualityGlyph, valueStar, dealFactionName, favourWords, saleMatches, relicOfferMatches, captivePrice, thingPrice } from '../../engine/index';
 import { RELIC_TYPES, raceWord, type SkillName } from '../../engine/data';
 import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
 import { SKILL_ICON, r1 } from '../look';
@@ -139,7 +139,7 @@ function RequestCard({ s, cs, send, r, n }: Cs & { r: BrokerRequest; n: number }
   const reroll = cs.find(c => c.id === `hr${n}`), weeks = requestWeeksLeft(s, r);
   const want = <>{r.asks.map(a => <Chip key={a.skill} size="md" icon={<SkillIcon skill={a.skill} />} n={`Lv ${a.level}`} tip={[a.skill, `level ${a.level} or better`]} />)}
     {r.trait && <span className="ct-tic" {...tip([r.trait.kind === 'race' ? raceWord(r.trait.value) : r.trait.value, r.trait.kind])}><TraitArt kind={r.trait.kind} name={r.trait.value} /></span>}</>;
-  const get = <>{gold(r.pay.gold, ['Pays', `${r.pay.gold} gold now`, `and loot worth about ${r.budget - r.pay.gold} gold`, `the ask: ${r.budget} gold (x${P.broker.mult[r.difficulty]})`])}
+  const get = <>{gold(r.pay.gold, ['Pays', `${r.pay.gold} gold now`, `and loot worth about ${r.budget - r.pay.gold} gold`, `the ask: ${r.budget} gold (x${Math.round(requestMult(s, r.difficulty) * 100) / 100})`])}
     {r.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'goods' ? <GoodIcon good={d.good} /> : d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}
     <Chip size="sm" icon="➕" text="its worth" tip={["And the captive's worth", 'over the ask, in gold, when it is sold']} />
     <Pips n={Math.min(weeks, 12)} max={Math.min(12, Math.max(weeks, Math.ceil(r.weeks * P.broker.leeway)))} icon="⏳" tip={['Weeks left', `${weeks}, through week ${r.until}`]} /></>;

@@ -41,7 +41,7 @@ export {
   // X2 (E-0127): the icon registry's lean reads (data/icons.ts holds the glyphs), tooltips, the flavor line; the pull result and careful reveal (roster/pull.ts)
   leanChipText, leanGroupLabel, leanIcon, leanLabel, leanShape, leanTip, strengthText, ticketFlavor,
   cardLines, pullCards, pullKindName, pullMetNote, pullOrRevealText, pullOrder, pullRarity, pullSummary, pullText, revealSteps, revealText, summaryLine, ticketNo, ticketStarText, traitsText, unitIcons, whoText,
-  typeLeans, unitStar, unitTicketStar, unitWorth,
+  typeLeans, typePicks, unitStar, unitTicketStar, unitWorth,
   // D-0474 (roster/starup.ts): Skill Star-up's rows, cost and words for both UIs
   starUpCost, starUpId, starUpLabel, starUpLines, starUpOpen, starUpRows, starUpTier,
   metLastWeek, metWeeksLeft, // D-0605
@@ -103,7 +103,7 @@ export { RARITY as LOOT_RARITY, boxIr, boxText, difficultyOdds, drawTier, dropLa
 export type { CombineView, InvRow, UseTarget } from './inventory';
 export { OFFICE, awayIds, boardSize, closedReason, goldValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, officeLines, officeText, officeTier, officePay, effTarget, payRule, supplyUnit, saleMatches, relicOfferMatches, salePay, saleAskText, eventKinds } from './contracts';
 // D-1094 points 25 to 35: the Broker's Hall (engine/contracts/broker)
-export { BROKER, BROKER_HARD, BROKER_MEDIUM, BROKER_NIGHTMARE, BROKER_TARGET, brokerEff, requestAskText, askLevels, askWeeks, askXpOf, askedLevel, brokerDiffs, brokerLines, brokerOpen, brokerTargeting, captiveWants, lowerLevel, openRequests, requestBudget, requestMatches, requestNear, requestPay, requestPayWords, requestWeeksLeft, sliderTop,
+export { BROKER, BROKER_HARD, BROKER_MEDIUM, BROKER_NIGHTMARE, BROKER_TARGET, brokerEff, brokerScale, requestMult, requestAskText, askLevels, askWeeks, askXpOf, askedLevel, brokerDiffs, brokerLines, brokerOpen, brokerTargeting, captiveWants, lowerLevel, openRequests, requestBudget, requestMatches, requestNear, requestPay, requestPayWords, requestWeeksLeft, sliderTop,
   relicDiffs, relicLines, relicMatches, relicMenuOf, relicNear, relicOpen, relicPay, relicAskText, relicPayWords } from './contracts';
 export { EVENTS, KEY_EVENTS, aheadLine, aheadView, bannerLines, calendarLines, conditionLines, conditions, drainMult, effectText, eventBanner, marketClosed, momentChange, needFree, nextThreat, outputMult, outputWhy, paperLines, paperView, yearView } from './events';
 export type { AheadCell, CalendarCell, ComingKind, ConditionView, EventBanner, EventChip, EventDef, MomentChange, PaperView } from './events';

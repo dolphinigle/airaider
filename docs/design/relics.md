@@ -18,7 +18,7 @@ A captive gains value by training; a relic does not. A relic carries the value i
 
 - **One Forger, one Material, one week** (§16; forge.md rules 14 and 15 stand: the relic is made as the week resolves, one a week).
 - **Forging gives the shape** (§47, §54): the player picks the Type. Every quality comes from the Material; the Forge adds no Skill quality.
-- **Each pick cuts the intrinsic value by 10%, multiplicative** (§26, §46, §52): the Type pick and each lean pick; two picks leave x 0.81. The Value star follows the value. A starting number the designer tests in play.
+- **Each pick cuts the intrinsic value by 10%, multiplicative** (§26, §46, §52): the Type pick and each lean pick; two picks leave x 0.81. **A Type the Material leans to is free** (D-1172, D-1103 point 684): ordering it cuts nothing. The Value star follows the value. A starting number the designer tests in play.
 - **Craftsmanship = the Forger's level in the skill the Type reads, read by the star cap** (§25, §31): Craftsmanship = (the level - 1) / 4 stars, in half stars (Claude's reading): Lv 5 1★, Lv 9 2★, Lv 13 3★, Lv 17 4★, Lv 21 5★. It is not the Material's. (The skills each Type reads stay forge.md rule 2's.)
 - **The only randomness: about a 5% chance of one more rolled quality** (§55). Nothing else rolls; the unaimed trait roll goes.
 - **No gold cost** (Claude's): the Forger's week is the price, as a lesson's.

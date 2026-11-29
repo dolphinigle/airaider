@@ -172,6 +172,8 @@ export function newMaterial(s: GameState, star: number, value: number, text: str
 
 /** D-0466 item 5: a Material's Type leans (unrolled: the Types it suits). */
 export const typeLeans = (g: Pick<Material, 'leans'>): LeanResult[] => (g.leans ?? []).filter(l => l.group === 'Trait' && l.kind === 'Type');
+/** D-1172 (D-1103 point 684): the Type pick's cuts: none for a Type the Material leans to, else one. */
+export const typePicks = (g: Pick<Material, 'leans'>, type: string): number => (typeLeans(g).some(l => l.name === type) ? 0 : 1);
 export const skillLeans = (g: Pick<Material, 'leans'>): LeanResult[] => (g.leans ?? []).filter(l => l.group === 'Skill');
 /** The Material's first Type: its strongest Type lean, else the first Type. */
 export const firstType = (g: Pick<Material, 'leans'>): RelicType =>
@@ -266,7 +268,7 @@ export function forgePreview(s: GameState, d: ForgeDraft): ForgePreview | null {
   if (!draft) return null;
   const material = draft.material ? s.roster.materials.find(x => x.id === draft.material) ?? null : null;
   const relic = draft.relic ? s.roster.relics.find(x => x.id === draft.relic) ?? null : null, reforge = !!relic;
-  const { forger, at, away } = forgerNow(s, draft.type), picks = reforge ? 0 : 1;
+  const { forger, at, away } = forgerNow(s, draft.type), picks = reforge ? 0 : typePicks(material!, draft.type);
   const craft = reforge ? Math.max(relic!.craftsmanship, forger.craft) : forger.craft;
   const value = reforge ? relic!.value : forgedValue(material!.value, picks, forgeUpgradeShare(s));
   const why = !forgeOpen(s) ? 'the Forge is not built' : !forger.unit ? 'no Forger on the Forge'
@@ -277,7 +279,7 @@ export function forgePreview(s: GameState, d: ForgeDraft): ForgePreview | null {
 
 /** The preview as one line: "Craftsmanship 2★, Value 3★ (412 gold)". */
 export const previewText = (p: ForgePreview): string =>
-  `Craftsmanship ${craftText(p.craft)}${p.reforge ? ` (was ${craftText(p.relic!.craftsmanship)})` : ''}, ${valueText({ value: p.value })}${p.reforge ? '' : ` after the Type pick's ${Math.round(P.relic.pickCut * 100)}% cut`}`;
+  `Craftsmanship ${craftText(p.craft)}${p.reforge ? ` (was ${craftText(p.relic!.craftsmanship)})` : ''}, ${valueText({ value: p.value })}${p.reforge ? '' : p.picks ? ` after the Type pick's ${Math.round(P.relic.pickCut * 100)}% cut` : ' (its Type lean: no cut)'}`;
 /** The numbers a choice's preview carries (both UIs). */
 const previewOf = (p: ForgePreview): Record<string, unknown> => ({
   craft: p.craft, value: p.value, valueStar: valueStar(p.value), forger: p.forger.name, skill: p.forger.skill, level: p.forger.level, reforge: p.reforge, why: p.why,
@@ -434,7 +436,7 @@ export const relicLine = (r: Relic): string =>
 /** D-0427, D-0802, D-1096: the Forge's screen in words, for both UIs: the Forger, what is on the place and its order, the relic it makes,
  *  the held Materials, and the relic it made last with where it goes. */
 export function forgeLines(s: GameState): string[] {
-  const ro = s.roster, out = [`The Forge: put a Material on it, order its Type and give it a Forger; the relic is made as the week ends. The Forger's skill in the Type's craft sets the Craftsmanship (Lv 5 1★, Lv 9 2★, Lv 13 3★, Lv 17 4★, Lv 21 5★): a quality works at most at the Craftsmanship. The Type pick cuts the value ${Math.round(P.relic.pickCut * 100)}%. A relic put back on it is re-forged: its Craftsmanship rises to the Forger's.`];
+  const ro = s.roster, out = [`The Forge: put a Material on it, order its Type and give it a Forger; the relic is made as the week ends. The Forger's skill in the Type's craft sets the Craftsmanship (Lv 5 1★, Lv 9 2★, Lv 13 3★, Lv 17 4★, Lv 21 5★): a quality works at most at the Craftsmanship. The Type pick cuts the value ${Math.round(P.relic.pickCut * 100)}%, but a Type the Material leans to is free. A relic put back on it is re-forged: its Craftsmanship rises to the Forger's.`];
   if (!forgeOpen(s)) return [...out, s.base.research.includes(FORGE) ? `Build the Forge from the base (${costText(buildCost(FORGE))}).` : `Research the Forge (Prestige tab: show research Forge), then build it (${costText(buildCost(FORGE))}).`];
   const last = lastForged(s);
   if (last) { // D-0426 item 5: the reveal, and where the new relic can go (its place choices are listed with the Forge's)
@@ -459,7 +461,7 @@ export function forgeLines(s: GameState): string[] {
     out.push(
       `Forge place: ${g.name} ${starText(g.star)} (${materialSummary(g)})`,
       `  Order: Type ${d.type} · editable until End week`,
-      `  The relic: Craftsmanship ${craftText(p.craft)} (${f.unit ? `${f.name}'s ${f.skill} ${f.level}` : 'no Forger'}), ${valueText({ value: p.value })} (the Material's ${Math.round(g.value)} less the Type pick's ${Math.round(P.relic.pickCut * 100)}%)`,
+      `  The relic: Craftsmanship ${craftText(p.craft)} (${f.unit ? `${f.name}'s ${f.skill} ${f.level}` : 'no Forger'}), ${valueText({ value: p.value })} (${p.picks ? `the Material's ${Math.round(g.value)} less the Type pick's ${Math.round(P.relic.pickCut * 100)}%` : `the Material's ${Math.round(g.value)}: it leans to ${d.type}, no cut`})`,
       `  Its qualities at Craftsmanship ${craftText(p.craft)}: ${g.qualities.map(q => effQualityText(q, p.craft)).join(', ')}${g.traits.length ? `; traits ${g.traits.map(traitText).join(', ')}` : ''}`,
       `  Rolled as it is made: a ${Math.round(P.relic.extraQuality * 100)}% chance of one more quality.`,
       p.why ? `  WARNING: nothing will be made this week: ${p.why}.` : '  It will be made as this week ends.',

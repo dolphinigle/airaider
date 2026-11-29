@@ -6,7 +6,7 @@ import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
 import { P, choices, newGame, step } from '../src/engine';
 import {
-  dealMaterialLeans, dealUnitLeans, firstDraft, forgePreview, leanText, levelStarCap, newMaterial, newMerc, newTicket, rollCurve, rollLeans, starCurve,
+  dealMaterialLeans, dealUnitLeans, firstDraft, forgePreview, forgedValue, forgeUpgradeShare, leanText, levelStarCap, newMaterial, newMerc, newTicket, rollCurve, rollLeans, starCurve,
   ticketValue, unitStar, unitTicketStar,
 } from '../src/engine/roster';
 import { claimRungs, makeBuilding, rungAt, rungFor } from '../src/engine/base';
@@ -205,13 +205,14 @@ describe('D-0464 item 2: a unit\'s star is a readout of its skills, never an inp
 });
 
 describe('D-0466 items 5, 8: Materials', () => {
-  it('relics.md section 2: a Type lean names a Type the Material suits: the Forge orders it first; the Type pick cuts the value the same', () => {
+  it('relics.md section 2: a Type lean names a Type the Material suits: the Forge orders it first; it is free (D-1172), another Type cuts 10%', () => {
     const s = newGame({ seed: 17 });
     s.base.buildings.Forge = forgeBuilding(9);
     const mat = newMaterial(s, 3, 500, 'x', [{ group: 'Trait', kind: 'Type', name: 'Metalwork', strength: 'probably' }]);
     s.roster.materials.push(mat);
     expect(firstDraft(mat).type).toBe('Metalwork');
-    expect(forgePreview(s, firstDraft(mat))!.value).toBe(forgePreview(s, { ...firstDraft(mat), type: 'Artwork' })!.value);
+    expect(forgePreview(s, firstDraft(mat))!.value).toBe(forgedValue(mat.value, 0, forgeUpgradeShare(s)));
+    expect(forgePreview(s, { ...firstDraft(mat), type: 'Artwork' })!.value).toBe(forgedValue(mat.value, 1, forgeUpgradeShare(s)));
   });
   it('a found-quality lean that applies is a found quality at its floor or above (no level cap); the Material\'s star is its ticket\'s (no ladder)', () => {
     const s = newGame({ seed: 18 });

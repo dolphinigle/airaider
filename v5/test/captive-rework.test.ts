@@ -115,12 +115,12 @@ describe('the Broker\'s Hall (D-1094 points 25 to 35; captives.md section 4)', (
       expect(r.asks[0]!.level).toBe(11);
       expect(r.asks[0]!.skill).not.toBe('Intimidation');
       expect(r.askXp).toBe(480); // Obedience to 11 and the skill to 11: 240 + 240
-      expect(r.budget).toBe(Math.round(480 * 1.75 * (1 + buildingEff(s, BROKER))));
+      expect(r.budget).toBe(Math.round(480 * 1.75 * P.broker.scale[0]! * (1 + buildingEff(s, BROKER)))); // D-1173: the route's factor (no Hard Requests yet: T2's)
       expect(r.weeks).toBeCloseTo(3); // w(11) = 3 a lesson, two side by side from Lv 11
       expect(r.until).toBe(s.week + Math.ceil(3 * 1.75) - 1);
       expect(r.pay.gold + r.pay.drops.reduce((a, d) => a + d.value, 0)).toBeGreaterThan(0);
     }
-    expect(requestBudget({ ...s, base: { ...s.base, wp: {} } } as GameState, 'easy', 480)).toBeGreaterThanOrEqual(840); // 840 at no Effectiveness
+    expect(requestBudget({ ...s, base: { ...s.base, wp: {} } } as GameState, 'easy', 480)).toBeGreaterThanOrEqual(Math.round(840 * P.broker.scale[0]!)); // 840 at no Effectiveness, x the route's factor (D-1173)
     expect(Math.round(askXpOf(11, askLevels('easy', 11)) * P.broker.mult.easy!)).toBe(840);
   });
 

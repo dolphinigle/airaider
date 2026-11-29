@@ -153,6 +153,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const goods = Object.entries(run.banked.goods).map(([g, n]) => `${n} ${g}`).join(', ');
     return [
       `${run.quest.title}: ${run.result?.toUpperCase()} · ${run.paid ?? run.banked.gold} gold paid (${run.banked.gold} banked${run.payout && run.payout.omens !== 1 ? ` × ${run.payout.omens} omens` : ''}${run.payout ? ` × ${run.payout.cha.toFixed(2)} CHA and traits` : ''}) · ${goods || 'no goods'} · ${run.banked.tickets.length} Unknowns${(run.banked.items ?? []).map(x => ` · ${itemLabel(x)}`).join('')}`,
+      ...(run.favour ?? []).map(l => `Favour: ${l}`), // D-1174: a won faction quest's free favour, as paid
       ...(questRoute(s, run.quest) ? [`Back from ${questRoute(s, run.quest)!.line}`] : []), // D-1146: the walk home, in words
       ...checksLine(s),
       ...(s.report ? skillXpLines(s, `SKILL XP: ${QUEST_XP_RULE}`, run.squad) : []), // D-1020

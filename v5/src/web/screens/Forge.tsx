@@ -174,7 +174,8 @@ function Anvil({ s, cs, send, p }: { s: GameState; cs: Choice[]; send: Send; p: 
       <Craft p={p} />
       <span className="fg-costs">
         <ValueChip value={p.value} size="sm" />
-        <Chip size="sm" tone="bad" icon={<TypeIcon type={d.type} />} n={`−${cut()}%`} text="Value" tip={[`The Type pick cuts the value ${cut()}%`, `${g.value} → ${p.value} gold`]} />
+        {p.picks ? <Chip size="sm" tone="bad" icon={<TypeIcon type={d.type} />} n={`−${cut()}%`} text="Value" tip={[`The Type pick cuts the value ${cut()}%`, `${g.value} → ${p.value} gold`]} />
+          : <Chip size="sm" tone="ok" icon={<TypeIcon type={d.type} />} n="0%" text="Value" tip={[`It leans to ${d.type}: the Type pick is free`, `${g.value} → ${p.value} gold`]} />}
       </span>
       <span className="fg-exptext">Its qualities work at most at the Craftsmanship:</span>
       <MatChips g={g} craft={p.craft} />
@@ -206,15 +207,17 @@ function Craft({ p }: { p: ForgePreview }) {
 
 function TypeTile({ s, p, t, c, send }: { s: GameState; p: ForgePreview; t: (typeof RELIC_TYPES)[number]; c?: Choice; send: Send }) {
   const on = p.draft.type === t, n = askedBy(s, t), e = pv(c), craft = on ? p.craft : e.craft;
+  const free = !p.reforge && !!p.material && typeLeans(p.material).some(l => l.name === t); // D-1172: a Type the Material leans to is free
   const lines = [
     t, n.open ? `${n.open} empty slot${n.open > 1 ? 's' : ''} take it` : n.all ? `${n.all} taken slot${n.all > 1 ? 's' : ''} take it` : 'no open slot takes it',
     craft != null ? `Craftsmanship ${cstar(craft)} at this Type's craft` : null,
+    p.reforge ? null : free ? 'the Material leans to it: no value cut' : `the Type pick cuts the value ${cut()}%`,
   ];
   return (
     <button type="button" className={`fg-tile ty${on ? ' on' : ''}`} data-testid="forge-type" data-type={t} data-open={n.open} aria-pressed={on} disabled={!on && !c}
       {...tip(lines)} onClick={() => c && send(c)}>
       <TypeIcon type={t} className="fg-tg" />
-      <span className="fg-tn">{t}</span>
+      <span className="fg-tn">{t}{free ? ' · no cut' : ''}</span>
       {n.open > 0 && <span className="fg-tb"><Badge kind="relic" n={n.open} tip={[`${n.open} empty slot${n.open > 1 ? 's' : ''} take it`]} /></span>}
       {craft != null && <span className="fg-tc">{cstar(craft)}</span>}
     </button>

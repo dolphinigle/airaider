@@ -2,7 +2,7 @@
 // Method: docs/design/balance.md section 3 step 3 and balance-numbers.md "Root targets". Nothing here is set by hand: a wrong number
 // moves a tunable. derive() returns one object; tables.mjs prints it, balance-apply.mjs writes it into the game.
 import { T } from './tunables.mjs';
-import { lootModel, lootSum } from './loot.mjs';
+import { lootModel, lootSum, tierOdds } from './loot.mjs';
 import { simulate } from './opening.mjs';
 
 export function lerp(rows, L) {
@@ -328,7 +328,8 @@ function deriveOnce(C) {
   // E-0382 step 4 (relics.md sections 1, 2, 4; D-1099 point 12): the Value star the Effectiveness split's anchor relic holds at a level, and
   // the bonus it adds (x (1 + valueBonus a Value star)). With the Forge standing, a Material from the weekly quest's pull (its mean value: the
   // budget left it takes), else the ladder's relic (a Material made outside the loot: an easy quest's loot half at the level, outsideValue);
-  // forged with one pick (the Type, x (1 - pickCut)) and the Forge's upgrades bought by then (x (1 + forgeUpgradeValue x their share: one a
+  // forged with one pick (the Type, x (1 - pickCut); D-1172: a Type the Material leans to is free, but the anchor is forged to its slot's Type,
+  // which a lean rarely names (one of nine), so the paper keeps the cut) and the Forge's upgrades bought by then (x (1 + forgeUpgradeValue x their share: one a
   // tier, Claude's: those of its tier and below)). The Value bands are the written P.relic.valueRows (writes.mjs, the same quest()).
   { const R = C.P.relic, valueRows = D.valueRows = valueBands(); // R75
     const ups = (C.buildings.find(b => b.name === 'Forge')?.nodes ?? []).filter(n => n.kind === 'special');
@@ -1317,6 +1318,35 @@ function deriveOnce(C) {
   { const mE = L => 1 + EFF(L) + (T.TOGGLE_SHOWN - 1) * lerp(T.TOGGLES, L);
     lo.ticketIrPerWp = r3(T.INN_IR_TOP / (BASE(T.MAX_LEVEL) * mE(T.MAX_LEVEL)));
     lo.innIr = [1, 6, 11, 16, 21].map(L => ({ L, b: BASE(L), E: mE(L), ir: lo.ticketIrPerWp * BASE(L) * mE(L) })); }
+  // D-1173 (D-1103 points 680, 685-686): the captive route, a company that quests not at all, earns ROUTE_SHARE of the weekly quest's surplus
+  // (the designer: "it should earn slightly less, because theres less risk in this route"), so the request multipliers are derived, not set.
+  // The walk at each tier's middle row L, the board's top difficulty there (T2 medium, T3 hard, T4 nightmare: the Hall's Medium, Hard and
+  // Nightmare Requests): the Captive Market staffed every week (its ticket a captive, its star at the building's IR, roster
+  // buildingTicketOdds), every captive trained to its star cap or L (the designer: "finding 2-3* captives then just train them to max then
+  // sell"; "the high skill ones are either jackpots you use as thralls or sell for high"), the Pit's Trainers (one, two from T3) taking the
+  // best first, a request at least its lessons' weeks (a lesson a Trainer at a time, a week at least: medium's three lessons three weeks with
+  // one Trainer); the surplus = the training WP x (mult x (1 + the Hall's E) - 1) less the Trafficker's
+  // week. mult solves surplus = ROUTE_SHARE x the quest's
+  { const capRow = C.loot.rows.find(r => r.row === 'captive'), cells = capRow ? Object.keys(capRow.cells).map(Number).sort((a, b) => a - b) : [];
+    const starAt = t => { if (!cells.length) return 1; const c = t < cells[0] ? cells[0] : t > cells.at(-1) ? cells.at(-1) : cells.filter(x => x <= t).at(-1); const o = capRow.cells[c]?.[0]; return o && o.star != null ? o.star : 1; };
+    const SC = C.P.roster.starCap, capOf = st => (st >= 5 ? T.MAX_LEVEL : Math.max(SC.floor, Math.round(SC.perStar * st + SC.plus)));
+    const xpTo = l => (l <= 1 ? 0 : Math.round(wAt(l) * xpPer * (P(l) - P(1)))), second = C.P.broker?.secondSkill ?? 2 / 3;
+    const askWp = (a, d) => { const two = Math.max(1, Math.round(second * a)); return (2 * xpTo(a) + (d !== 'easy' ? xpTo(two) : 0) + (d === 'nightmare' ? xpTo(a) : 0)) / xpPer; };
+    const mE = L => 1 + EFF(L) + (T.TOGGLE_SHOWN - 1) * lerp(T.TOGGLES, L);
+    const M0 = C.P.broker?.mult ?? { easy: 1.75, medium: 2, hard: 3, nightmare: 4 };
+    lo.route = [2, 3, 4].map(t => {
+      const L = T.TIER_MID[t - 1], r = row(L), d = ['medium', 'hard', 'nightmare'][t - 2], n = t >= 3 ? 2 : 1, pit = n * r.p;
+      const ir = lo.ticketIrPerWp * BASE(L) * mE(L), odds = tierOdds(C.P.loot.base.map(x => x / 100), 12, ir), byStar = new Map();
+      odds.forEach((p, tt) => { if (p > 0) { const st = starAt(tt); byStar.set(st, (byStar.get(st) ?? 0) + p); } });
+      let room = 1, W = 0, used = 0; const taken = [];
+      for (const [st, q] of [...byStar.entries()].sort((a, b) => b[0] - a[0])) { const a = Math.min(capOf(st), L), wp = askWp(a, d), lessons = { easy: 2, medium: 3, hard: 3, nightmare: 4 }[d], wk = Math.max(Math.ceil(lessons / n), wp / pit), k = Math.min(q, room / wk);
+        if (k <= 0) continue; room -= k * wk; W += k * wp; used += k; taken.push({ star: st, a, q: r3(q), per: r3(k), wp: r1(wp) }); }
+      const target = T.ROUTE_SHARE * r.wq.expected, E = r.eff, mult = (target + r.p + W) / ((1 + E) * W);
+      const at = m => (m * (1 + E) - 1) * W - r.p;
+      return { t, L, d, trainers: n, ir: r2(ir), W: r2(W), captives: r3(used), pitUsed: r3(1 - room), quest: r1(r.wq.expected), target: r1(target), mult: Math.round(mult * 100) / 100, was: M0[d], atWas: r1(at(M0[d])), taken }; });
+    // the designer's multipliers stay (their ratios are the difficulties' order); the route's factor scales every request's budget, read on
+    // the Hall's hardest open difficulty (Medium, Hard, Nightmare Requests: the tiers' tops), so a harder request always pays more
+    lo.routeScale = lo.route.map(x => Math.round((x.mult / x.was) * 100) / 100); }
   // D-1100 (the designer, verbatim: "the quest reward (and likely every other reward, eg reqeuest reward) should all be: "70% is gold, then 30%
   // is GIVEN to the loot engine" for easy, 60 50 40 for other difficulties"; "loot engine is correct that it should put ALL of its budget to
   // use. the FAULT is in the quest"): the card's gold part is COIN_SHARE itself, the designer's; the pull's own gold comes on top

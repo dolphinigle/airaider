@@ -148,11 +148,18 @@ describe('D-0427: no Material before the forge stands, no relic Unknown ever', (
 });
 
 describe('relics.md section 2: Craftsmanship from the Forger, the Type pick\'s cut', () => {
+  it('D-1172: a Type the Material leans to is free (no cut); any other Type cuts 10%', () => {
+    const { s, g } = forgeGame(4, { leans: [T('Metalwork', 'probably')] });
+    skillAll(s, 13);
+    const lean = forgePreview(s, { ...firstDraft(g)!, type: 'Metalwork' })!, other = RELIC_TYPES.find(t => t !== 'Metalwork')!;
+    expect(lean).toMatchObject({ picks: 0, value: forgedValue(g.value, 0) });
+    expect(forgePreview(s, { ...firstDraft(g)!, type: other })!).toMatchObject({ picks: 1, value: forgedValue(g.value, 1) });
+  });
   it('Craftsmanship = (the Forger\'s level - 1) / 4 stars, in half stars rounded down: Lv 5 1★, 9 2★, 13 3★, 17 4★, 21 5★', () => {
     expect([1, 2, 3, 4, 5, 7, 9, 13, 17, 20, 21].map(craftOf)).toEqual([0, 0, 0.5, 0.5, 1, 1.5, 2, 3, 4, 4.5, 5]);
   });
   it('the preview: the Forger\'s Craftsmanship at the Type\'s skill, the value x (1 - 10%), and no gold', () => {
-    const { s, g } = forgeGame(4);
+    const { s, g } = forgeGame(4, { leans: [] }); // no Type lean: the pick cuts (D-1172)
     skillAll(s, 13);
     const p = forgePreview(s, firstDraft(g))!;
     expect(p.craft).toBe(3);
@@ -436,7 +443,7 @@ describe('D-0426 item 5: the relic assignment (forge reveal and Stock, both UIs)
     expect(fs.slice(0, firstOff < 0 ? fs.length : firstOff).every(f => f.fits)).toBe(true);
     expect(fs.find(f => f.slot.kind === 'building' && f.slot.building === 'Work Yard')).toMatchObject({ fits: true, score: 2, now: 0, gain: 2, cur: null });
     const d = draftRelic(s, firstDraft(g))!;
-    expect(d).toMatchObject({ craftsmanship: forgePreview(s, firstDraft(g))!.craft, value: forgedValue(g.value, 1), qualities: g.qualities });
+    expect(d).toMatchObject({ craftsmanship: forgePreview(s, firstDraft(g))!.craft, value: forgedValue(g.value, 0), qualities: g.qualities }); // its Type lean names the ask: free (D-1172)
   });
 });
 

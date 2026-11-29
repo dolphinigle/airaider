@@ -142,6 +142,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
     hard: { mult: 2.75, pack: [1, 1, 3], odds: 0.7, from: 3 }, nightmare: { mult: 3.05, pack: [1, 3, 4], odds: 0.6, from: 4 } },
   RECRUIT_FACTOR: 2.5,                                       // D-1169 (D-1103 point 676): loot recruits a game = the manpower the rows add x this, less the ladder's (the designer: "like 2-3")
   REWARD_CHECK_PASS: 0.3,                                    // D-1169: the reward check's pass rate the pay is booked at (the designer's: "only succeed at like 30%")
+  ROUTE_SHARE: 0.9,                                          // D-1173: the captive route's weekly surplus over the quest's (the designer: "it should earn slightly less, because theres less risk in this route"; 0.9 Claude's)
   ITEM_WP: [1 / 3, 1 / 3, 1.3, 4.2],                         // a battle item's budget in merc WP by its tier, before the Arsenal's discount
 
   // ---- time and progress (designer)

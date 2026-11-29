@@ -31,7 +31,7 @@ import {
   baseLevel, lessonFor, lessonStatus, lessonsOf, skillCap, starCap, studentsOf, teachable, trainersOf, traineeOf, teacherSkill, awayIds, OBEDIENCE,
   BROKER, askedLevel, openRequests, requestMatches, requestNear, requestPay, sliderTop, captivePrice,
   relicDiffs, relicMatches, relicMenuOf, relicNear, relicPay, reforgeDraft, valueStar, forgedValue, thingPrice,
-  rungsPaid, bestForger, firstDraft, firstType, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, roomEffect, slotUnit, fitsSlot, slotAsk, slotFits,
+  rungsPaid, bestForger, firstDraft, firstType, typeLeans, typePicks, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, roomEffect, slotUnit, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, pensOpen,
   FOOD_GOODS, isHalt, marketMult, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
@@ -1572,7 +1572,7 @@ function relicRequestAct(s: GameState, at: Target): Act | null {
   }
   const loose = s.roster.relics.filter(r => !r.slot).sort((a, b) => thingPrice(b) - thingPrice(a))[0];
   const g = [...s.roster.materials].sort((a, b) => b.value - a.value)[0];
-  const type = loose?.type ?? (g ? firstType(g) : menu.type), star = loose ? valueStar(loose.value) : g ? valueStar(forgedValue(g.value, 1)) : menu.star;
+  const type = loose?.type ?? (g ? firstType(g) : menu.type), star = loose ? valueStar(loose.value) : g ? valueStar(forgedValue(g.value, typePicks(g, firstType(g)))) : menu.star;
   const diffs = relicDiffs(s), stale = rq && s.week - rq.week >= HABITS.relicStale && !relicMatches(s, rq).length && !relicNear(s, rq).length;
   const top = diffs.at(-1)!, diff = stale ? diffs[Math.max(0, diffs.indexOf(menu.difficulty) - 1)]! : rq ? menu.difficulty : top;
   if (type !== menu.type) { const a = listed(s, at, { t: 'relicMenu', type }); if (a) return a; }
