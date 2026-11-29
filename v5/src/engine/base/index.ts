@@ -7,23 +7,23 @@
 // (base, jobs, building, dorm, cells, needs, research), ids from its prefixes (ARCHITECTURE.md "Choice ids").
 //
 // Files: training.ts (the Training Ground's trainer slots, student places and programs, D-0414), tree.ts (data-derived: trees, costs, goods' values, need items), wp.ts (buildingWp, D-0499: the one work-point function), rules.ts (reading state: active nodes, mods,
-// efficiency, eligibility, relic slots), week.ts (the week hooks), actions.ts (choices and commands).
+// efficiency, eligibility, the relic each unit holds), week.ts (the week hooks), actions.ts (choices and commands).
 
 import { P } from '../params';
 import { START_RESEARCH } from '../data';
 import type { BaseState, BuildingState, GameState } from '../types';
-import { activeNodes, activeTier, fitsSlot, hasWorkerJob, relicIn } from './rules';
+import { activeNodes, activeTier, hasWorkerJob } from './rules';
 import { buildingWp } from './wp';
 import { makeBuilding } from './actions';
-export type { BoostView, SlotFit } from './actions';
+export type { BoostView } from './actions';
 export type { FedShares } from './week';
 import { dropLessons } from './training';
 import { dropLoans } from '../contracts/read';
 
 export { levelText } from './actions';
-export { SPARE_PLOTS, topUpFor, applyBaseCommand, awayCost, baseChoices, basePlots, boostText, boostTotals, boostView, paybackText, dreadStatus, fitLines, slotFits, housingFull, buildable, hashAsk, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName, unplacePreview, unstaffedNeeds } from './actions';
+export { SPARE_PLOTS, topUpFor, applyBaseCommand, awayCost, baseChoices, basePlots, boostText, boostTotals, boostView, paybackText, dreadStatus, housingFull, buildable, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, projectDims, relicChoices, researchCost, researchOpen, takeOffPreview, unstaffedNeeds } from './actions';
 export { goodLevel, levelCap } from './week';
-export { SHORTAGE_RULE, healFee, healFeeText, accessLock, hasAccess, isConsumed, noFed, rationItems, liftDims, recountPrestige, graceLine, graceShort, graceView, runHomeWork, consumeNeeds, needsShort, setMorale, unmetMorale, traitPointOf, roomRelicMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeWp } from './week';
+export { SHORTAGE_RULE, healFee, healFeeText, accessLock, hasAccess, isConsumed, noFed, rationItems, liftDims, recountPrestige, graceLine, graceShort, graceView, runHomeWork, consumeNeeds, needsShort, setMorale, unmetMorale, traitPointOf, relicMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeWp } from './week';
 export { autoNodeReady, autoOn, autoPaint, boostMods, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, startTiles, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield, type PlanInput, type PlanWorker } from './tiles';
 export { buildingWp, weekTiles, toggleUnits, toggleWork, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, squadW, servicePoints, staffTerror, workerWp, raisesOf, raisesText, raiseText, itemRaise, effRaise, ofWord, figText, type Raise } from './wp';
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './outline';
@@ -34,13 +34,13 @@ export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianc
 export type { ControlView, ManKind, ManpowerView } from './manpower';
 export { warehouseE, decayFactor, decayLevels, decayRate, decayText, decayWeek, goldDecay, goodDecay } from './decay';
 export type { Rung, RungKind, RungView, Standing } from './ladder';
-export { activeNodes, activeSlots, activeTier, placeTier, nodeEffs, tierWeight, relicMod, buildingRelicMod, canWork, jobWho, whoRefused, whoRefusedText, costText, coveredWp, materialUnits, ownGoods, pay, prestigeFree, seedShort, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW, workJob, ORDER_SKILL, wardSkill, hasWorkerJob, jobsOf,
-  askText, fitsSlot, slotAsk, slotUnit, syncWorn, unfitText } from './rules';
+export { activeNodes, activeSlots, activeTier, placeTier, nodeEffs, tierWeight, canWork, jobWho, whoRefused, whoRefusedText, costText, coveredWp, materialUnits, ownGoods, pay, prestigeFree, seedShort, prestigeInUse, shortOf, workerMods, workerW, workJob, ORDER_SKILL, wardSkill, hasWorkerJob, jobsOf,
+  canHoldRelic, holderOf, relicHolders, relicMenuOpen, relicOf, relicsInUse, relicWorks, syncWorn, thrallRelicsOpen, worksFrom } from './rules';
 export type { JobWho } from './rules';
 export { LESSON_BUILDINGS, TRAINING, activeLessons, awayNow, capNote, dropLessons, isTrainer, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonSummary, lessonsFor, lessonsOf, homeJobsOf, idlesText, paceRule, studentsOf, taughtStudents, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText } from './training';
 export type { LessonStatus } from './training';
 export { LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, recipeText, recipeViews, type RecipeView } from './tree';
-export { AUTO_NODE, BEDS_NODE, CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES, WARD_NODE, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, YARD_NAME, PRISON, DECAY_NODE, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, stallGold, hasEff, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputUnits, itemPoints, itemWp, rationDraw, NEED_OF } from './tree';
+export { AUTO_NODE, BEDS_NODE, CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES, WARD_NODE, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, YARD_NAME, PRISON, DECAY_NODE, RELIQUARY, TYPE_NOTICE, SKILL_NOTICE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, buildCost, buildTier, goodValue, stallGold, hasEff, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputUnits, itemPoints, itemWp, rationDraw, NEED_OF } from './tree';
 export type { Cost } from './tree';
 export { MARKET, STALL_FAMILIES, STALL_NODE, STALL_START, familyGoods, goodFamily, stallFree, stallLabel } from './tree';
 export { buyGoods, buyTopUp, buyWhy, familyOpen, onStall, stallCost, stallFamilies, stallGoods, stallSelling, stallTopUp, stallUnit, topUpGoodsText, type StallFamilyView, type StallTopUp, type TopUpGood } from './stall';
@@ -52,7 +52,7 @@ export function newBase(): BaseState {
   const buildings: Record<string, BuildingState> = {};
   P.start.buildings.forEach((b, i) => { buildings[b] = makeBuilding(b, i); });
   return {
-    buildings, research: [...START_RESEARCH], relicSlots: false,
+    buildings, research: [...START_RESEARCH],
     lessons: [], prestige: { held: 0, entries: [], sources: {}, grace: { left: P.prestige.grace.weeks, week: 0, on: false } }, noAccess: {}, flows: {}, output: {}, wp: {}, made: {}, starved: {},
   };
 }
@@ -98,21 +98,13 @@ export function buildingOutput(s: GameState, name: string): number {
 export const buildingEff = (s: GameState, name: string): number =>
   s.base.buildings[name] ? Math.max(0, (s.base.wp[name] ?? buildingWp(s, name)).eff - 1) : 0;
 
-/** Put a unit in the first free room or cell (hire / keep). */
-/**
- * Put a unit in the first free room (cell). D-0427: a relic left in that room by the last occupant stays only if its Type is one
- * the newcomer's room asks for; otherwise it goes back to the stock (loose), and its name is returned for the caller's line.
- */
-export function houseUnit(s: GameState, unit: string, thrall: boolean): string | null {
+/** Put a unit in the first free room or cell (hire / keep). D-1179: a room or cell holds no relic (the unit holds its own). */
+export function houseUnit(s: GameState, unit: string, thrall: boolean): void {
   const b = s.base.buildings[thrall ? 'Prison' : 'Dormitory'];
   const i = b?.rooms.findIndex(r => !r.occupant) ?? -1;
-  if (!b || i < 0) return null;
-  b.rooms[i]!.occupant = unit;
-  const slot = { kind: thrall ? 'cell' : 'room', index: i } as const, r = relicIn(s, slot);
-  if (r && !fitsSlot(s, r, slot)) { r.slot = null; return r.name; }
-  return null;
+  if (b && i >= 0) b.rooms[i]!.occupant = unit;
 }
-/** Take a unit out of its Job and its room (death, dismissal, sale); its room's relic stays in the room. */
+/** Take a unit out of its Job and its room (death, dismissal, sale); D-1179: its relic goes back to the stock (base's syncWorn). */
 export function evictUnit(s: GameState, unit: string): void {
   for (const b of Object.values(s.base.buildings)) {
     for (const j of b.jobs) j.workers = j.workers.filter(w => w !== unit);

@@ -7,10 +7,10 @@
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P } from '../params';
 import { stallFamilies } from '../base/stall';
-import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
+import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialUnits, placeTier, prestigeCovers } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding, needItems } from '../base/tree';
-import { buildingTicketOdds, ticketIr, overLost, innLookFor, looksLines, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+import { buildingTicketOdds, ticketIr, overLost, innLookFor, looksLines, noticeLines, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { payRule } from '../contracts';
@@ -146,8 +146,8 @@ export function moraleParts(s: GameState, m: Merc): MoraleParts {
   const p = projectWeek(s), u = allUnits(p.projected).find(x => x.id === m.id);
   if (!u) return { needs: { ...m.needs }, traits: [], relic: 0, unmet: [], control: 0, moodlets: [], own: 0, total: m.morale }; // leaves this week: no projection
   const traits = u.thrall ? [] : u.traits.flatMap(t => (P.morale.traitMorale[t.name] ? [{ name: t.name, v: traitPointOf(t.name, u.level) }] : [])); // D-1054
-  const relic = roomRelicMorale(p.projected, u), unmet = unmetMorale(u), total = p.morale[m.id] ?? u.morale;
-  // D-1063: the thrall's Terror is its needs and cell relic x Control / Defiance: the cut is its own row (setMorale's rounding stays in it)
+  const relic = relicMorale(p.projected, u), unmet = unmetMorale(u), total = p.morale[m.id] ?? u.morale;
+  // D-1063: the thrall's Terror is its needs and relic x Control / Defiance: the cut is its own row (setMorale's rounding stays in it)
   const control = u.thrall ? Math.min(0, Math.round((total - Object.values(u.needs).reduce((a, b) => a + b, 0) - relic) * 100) / 100) : 0;
   const moodlets = u.thrall ? [] : moodletRows(u, p.projected.week); // D-1123: setMorale's moodlet term, row by row
   return { needs: { ...u.needs }, traits, relic, unmet, control, moodlets, own: traits.reduce((a, t) => a + t.v, 0) + relic + unmet.reduce((a, x) => a + x.v, 0) + control + moodlets.reduce((a, x) => a + x.morale, 0), total };
@@ -205,7 +205,7 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
   for (const t of parts.traits) rows.push({ kind: 'trait', label: t.name, icon: traitGlyph(m.traits.find(x => x.name === t.name)?.kind ?? 'personality', t.name), value: t.v, tip: [`trait: ${t.v > 0 ? '+' : ''}${n1(t.v)} ${terror ? 'Terror' : 'Morale'}`] });
   // D-1123: each Morale moodlet (its points this week, faded, and the weeks it has left)
   for (const x of parts.moodlets) rows.push({ kind: 'moodlet', label: x.label, icon: x.morale > 0 ? '☺' : '☹', value: x.morale, tip: [`moodlet: ${P.moodlets.kinds[x.kind]?.morale != null ? `a fixed ${x.morale > 0 ? '+' : ''}${x.morale} Morale at every level` : `${x.points > 0 ? '+' : ''}${n1(x.points)} points (1% of the level's Morale each)`}${x.left == null ? ', while it lasts' : `, ${x.left} week${x.left === 1 ? '' : 's'} left, fading`}`] });
-  if (Math.abs(parts.relic) >= 0.005) rows.push({ kind: 'relic', label: terror ? 'Cell relic' : 'Room relic', icon: RUNG_GLYPH.relic!, value: parts.relic, tip: [`the relic in ${terror ? 'its cell' : 'its room'}`] });
+  if (Math.abs(parts.relic) >= 0.005) rows.push({ kind: 'relic', label: 'Relic', icon: RUNG_GLYPH.relic!, value: parts.relic, tip: ['the relic it holds (its star; half off the Type it wants)'] });
   // D-1063: the Control shortfall cuts every thrall's Terror to Control / Defiance
   if (terror && parts.control <= -0.005) rows.push({ kind: 'penalty', label: controlView(s).text, icon: '🔗', value: parts.control, tip: ['Control short: more Thrall masters at the Torture Chamber (or its Effectiveness) bring it back'] });
   // The designer, 2026-11-15: "change \"no food\" to \"no mess hall\" or osmething, its misleading": the penalty row names its cause
@@ -250,7 +250,7 @@ export function moraleBreakdown(s: GameState, who: 'mercs' | 'thralls' = 'mercs'
   }
   const traits = (p: MoraleParts): number => p.traits.reduce((a, t) => a + t.v, 0);
   rows.push({ kind: 'traits', label: 'Traits', icon: TRAIT_KIND_GLYPH.personality!, value: mean(ps.map(x => traits(x.p))), low: least(traits) });
-  rows.push({ kind: 'relic', label: terror ? 'Cell relics' : 'Room relics', icon: RUNG_GLYPH.relic!, value: mean(ps.map(x => x.p.relic)), low: least(p => p.relic) });
+  rows.push({ kind: 'relic', label: 'Relics', icon: RUNG_GLYPH.relic!, value: mean(ps.map(x => x.p.relic)), low: least(p => p.relic) });
   if (terror) rows.push({ kind: 'penalty', label: controlView(s).text, icon: '🔗', value: mean(ps.map(x => x.p.control)), low: [] }); // D-1063
   const mood = (p: MoraleParts): number => p.moodlets.reduce((a, x) => a + x.morale, 0); // D-1123
   if (!terror) rows.push({ kind: 'moodlet', label: 'Moodlets', icon: '☺', value: mean(ps.map(x => mood(x.p))), low: least(mood) });
@@ -694,14 +694,15 @@ export function workDoes(s: GameState, name: string): string[] | null {
       `A quest pays for its squad's work at the quest's level × (1 + the War Room's Effectiveness), and for the items a fitting pack takes. Now: +${pc0(buildingEff(s, name))} next week's quests.`,
     ];
   }
-  if (name === 'Inn' || name === CAPTIVE_MARKET) { // D-1095, D-1099 points 13 to 15: a free ticket a staffed week; its staff's work x its Effectiveness raises the ticket's rarity
-    const kind = name === 'Inn' ? 'recruit' : 'captive', ir = ticketIr(projectedState(s), name) /* D-1175: this week's plan, not last week's resolved work */, star = (k: number): string => `${Math.floor(k)}${k % 1 ? '½' : ''}★`;
+  if (name === 'Inn' || name === CAPTIVE_MARKET || name === RELIQUARY) { // D-1095, D-1099 points 13 to 15: a free ticket a staffed week; its staff's work x its Effectiveness raises the ticket's rarity; D-1179: the Reliquary's relic ticket
+    const kind = name === 'Inn' ? 'recruit' : name === RELIQUARY ? 'relic' : 'captive', ir = ticketIr(projectedState(s), name) /* D-1175: this week's plan, not last week's resolved work */, star = (k: number): string => `${Math.floor(k)}${k % 1 ? '½' : ''}★`;
     const pcx = (x: number): string => `${x >= 0.01 ? Math.round(x * 1000) / 10 : Math.round(x * 10000) / 100}%`;
     return [
       name === 'Inn' ? 'One recruit Unknown comes each week the Inn is staffed, free. Its staff\'s work times its Effectiveness raises the rarity, so the star, never the count.'
+        : name === RELIQUARY ? `One relic Unknown comes each week the ${RELIQUARY} is staffed, free, at the lowest Value (0 Value stars: no way to farm gold). Its staff's work times its Effectiveness raises the rarity, never the count or the value. Built, it opens the Relic menu.`
         : `One captive Unknown comes each week the ${CAPTIVE_MARKET} is staffed (once the pens stand), free. Its staff's work times its Effectiveness raises the rarity, never the count. Built, captives sell here for half their worth.`,
       `Rarity +${pc0(ir)} this week, from its staff as planned (Effectiveness +${pc0(buildingEff(projectedState(s), name))}): ${buildingTicketOdds(kind, ir).filter(([, p]) => p >= 0.0001).map(([st, p]) => `${star(st)} ${pcx(p)}`).join(' · ')}.`,
-      ...looksLines(s, name),
+      ...(name === RELIQUARY ? noticeLines(s) : looksLines(s, name)),
     ];
   }
   if (name !== 'Market') return null;

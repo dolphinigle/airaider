@@ -244,7 +244,7 @@ td .chips + .chips { margin-top: 4px; }
     </table></div>
     <div class="open">
       <div class="pt ok"><p><b>The T1 variants</b> (points 546, 549, 552, 555). Several needs offer more than one T1 good, and a scenario picks one: Hygiene wood or sand; Medicine herbs, mushrooms or linen; Entertainment smokeleaf or stone. Quarters' T1 is fixed: hides. A pick that takes a good another need also offers must give that need a different good.</p></div>
-      <div class="pt ok"><p><b>Quarters, the special need</b> (points 531-540; named Luxury until point 594: it covers what a merc keeps in its room, not indulgence). The Dormitory serves it and becomes a need building: one Maid slot (Athletics), Effectiveness and tier steps, with its rooms and room relics kept. Its four fixed goods are hides (point 549), furniture, cushions and luxury furniture. At T2, T3 and T4 each merc also has 2 goods of its own, picked once by the game's AI from that tier's fixed pool to fit the merc (its bio, traits and background). The picks may overlap with other needs, and they show as chips on the recruit and merc cards. They are optional extras: every level is reachable without them. Later, each merc's bedroom is drawn from these goods (FT-046).</p></div>
+      <div class="pt ok"><p><b>Quarters, the special need</b> (points 531-540; named Luxury until point 594: it covers what a merc keeps in its room, not indulgence). The Dormitory serves it and becomes a need building: one Maid slot (Athletics), Effectiveness and tier steps, with its rooms kept (D-1179: no room relics; a merc holds its relic itself). Its four fixed goods are hides (point 549), furniture, cushions and luxury furniture. At T2, T3 and T4 each merc also has 2 goods of its own, picked once by the game's AI from that tier's fixed pool to fit the merc (its bio, traits and background). The picks may overlap with other needs, and they show as chips on the recruit and merc cards. They are optional extras: every level is reachable without them. Later, each merc's bedroom is drawn from these goods (FT-046).</p></div>
       <div class="pt ok"><p><b>Buildings.</b> Every production building unlocks at T1 except the Laboratory, which keeps T3 (points 526, 547, 548). The Common Room has one Entertainer slot, like every need building (point 532). The new Atelier (Job: Artist, Artistry; point 553) makes games, instruments, figurines, art and fine art. The new Scriptorium (Job: Scribe, Lore; points 561-562; the Library's job is renamed Librarian) makes parchment, ink and books. The new <b>Brewery</b> (Job: Brewer, Roguery: the moonshiner and bootlegger; point 558) makes the drinks, so Cooking is narrower. Grog is also a Drink option for scenarios (point 522). The thralls keep three needs, re-derived on paper later (point 543).</p></div>
       <div class="pt ok"><p><b>The goods list is complete</b> (point 555). The recipes shown are for now: every recipe and toggle is reworked later, with the paper's balance of the goods economy.</p></div>
     </div>
@@ -536,6 +536,7 @@ const DEFAULT = {
     ["Broker's Hall",2,"Pipe Smoke","pipeweed"], ["Broker's Hall",3,"Resin Hookahs","sweet resin"], ["Broker's Hall",4,"Fine Liqueur","liqueur"],
     ["War Room",2,"Maps","parchment"], ["War Room",3,"War Table","figurines"], ["War Room",4,"Field Surgeons","medicines"],
     ["Inn",2,"Free Grog","grog"], ["Inn",3,"Ale","beer"], ["Inn",4,"Feast","feast"],
+    ["Reliquary",2,"Polishing Balm","salve"], ["Reliquary",3,"Blessed Wash","holy water"], ["Reliquary",4,"Curio Cabinets","luxury furniture"],
     ["Training Ground",2,"Sparring","practice weapons"], ["Training Ground",3,"Manuals","books"], ["Training Ground",4,"Armoured Drill","mail"],
     ["Training Pit",2,"Leashes","rope"], ["Training Pit",3,"Weapons Drill","armaments"], ["Training Pit",4,"Opium Haze","opium"],
     ["Contracts Office",2,"Ink and Seals","ink"], ["Contracts Office",3,"Wine","wine"], ["Contracts Office",4,"Tea","tea"],
@@ -579,7 +580,7 @@ const DEFAULT = {
     ["Gatherers", GATHERERS],
     ["Workshops", ["Workshop", "Tailor", "Smithy", "Alchemy Lab", "Apothecary", "Kitchen", "Brewery", "Shrine", "Laboratory", "Scriptorium", "Atelier"]],
     ["Captives", ["Torture Chamber", "Captive Market", "Broker's Hall"]],
-    ["Quest and other", ["War Room", "Inn", "Training Ground", "Training Pit", "Contracts Office", "Embassy"]]];
+    ["Quest and other", ["War Room", "Inn", "Reliquary", "Training Ground", "Training Pit", "Contracts Office", "Embassy"]]];
   const MATERIALS = DEFAULT.materials, OFF = new Set(DEFAULT.notMade || []);
 
   // every final use in the default company
@@ -716,12 +717,12 @@ const DEFAULT = {
 // (D-1135). Goods come from PLAN, need goods from DEFAULT.needs, toggles from DEFAULT.toggles: never repeated here.
 // card: [name, status (settled | draft), jobs [[name, skill, max (0 = unlimited), note]], build good or text, opens tier or null, specials [[label, tier]], bonus Prestige from, note]
 const BLD = [
-  ["Prestige", "One Job slot each (D-1134 made the Colosseum's 1 as well). One relic slot each (the tier-2 global upgrade). A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed (point 557): each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore.", [
+  ["Prestige", "One Job slot each (D-1134 made the Colosseum's 1 as well). A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed (point 557): each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore.", [
     ["Library", "settled", [["Librarian", "Lore", 1]], "", null, [], "Prestige spent", "The default company's first Prestige building: owned at the start (point 557)."],
-    ["Colosseum", "settled", [["Gladiator", "Melee; thralls only", 1]], "", null, [], "average star of the relics in the thralls' cells (D-0428; D-1178: was their Craftsmanship)", ""],
+    ["Colosseum", "settled", [["Gladiator", "Melee; thralls only", 1]], "", null, [], "average star of the relics the thralls hold (D-0428; D-1179: was in their cells)", ""],
     ["Salon", "settled", [["Courtier", "Roguery", 1]], "", null, [], "none yet", ""],
-    ["Armory", "settled", [["Quartermaster", "Smithing", 1]], "", null, [], "average star of the relics in the mercs' rooms (D-1022; D-1178: was their Craftsmanship)", ""],
-    ["Museum", "settled", [["Curator", "Artistry", 1]], "", null, [], "average quality of relics in use (an empty slot counts as zero)", "Displays the company's history."],
+    ["Armory", "settled", [["Quartermaster", "Smithing", 1]], "", null, [], "average star of the relics the mercs hold (D-1022; D-1179: was in their rooms)", ""],
+    ["Museum", "settled", [["Curator", "Artistry", 1]], "", null, [], "average star of the relics in use (a unit that can hold one and holds none counts as zero)", "Displays the company's history."],
     ["Garden", "settled", [["Gardener", "Nature", 1]], "", null, [], "total value of goods produced", ""],
     ["Zoo", "settled", [["Keeper", "Animal Handling", 1]], "", null, [], "none yet", ""],
     ["Guild Hall", "settled", [["Steward", "Leadership; mercs only", 1]], "", null, [], "quests completed", ""],
@@ -753,12 +754,12 @@ const BLD = [
     ["Laundry", "settled", [["Launderer", "Tailoring", 1]], "", null, [], "", ""],
     ["Infirmary", "settled", [["Doctor", "Doctor", 1], ["Patient", "any injured merc", 2, "none until Patient beds"]], "", null, [["Patient beds", 1]], "", "A bed heals one injury a week for its treatment fee (D-0671)."],
     ["Common Room", "settled", [["Entertainer", "Artistry", 1]], "", null, [], "", "One Entertainer slot, like every need building (point 532; was 2)."],
-    ["Dormitory", "settled", [["Maid", "Athletics", 1]], "5 rooms", null, [["Rooms up to 10", 1], ["Room relics (each room gets a relic slot)", 2], ["Rooms up to 15", 2], ["Rooms up to 20", 3], ["Rooms up to 25", 4]], "",
-      "Serves Quarters (points 531-542, 594): a need building with Effectiveness and tier steps, its rooms and room relics kept. Each room adds 1 to the fort's max mercs and holds no Prestige. At T2-T4 each merc also wants 2 goods of its own, picked once by the game's AI from that tier's pool (the Chains tab), optional extras."],
+    ["Dormitory", "settled", [["Maid", "Athletics", 1]], "5 rooms", null, [["Rooms up to 10", 1], ["Rooms up to 15", 2], ["Rooms up to 20", 3], ["Rooms up to 25", 4]], "",
+      "Serves Quarters (points 531-542, 594): a need building with Effectiveness and tier steps, its rooms kept (D-1179: no room relics; a merc holds its relic itself). Each room adds 1 to the fort's max mercs and holds no Prestige. At T2-T4 each merc also wants 2 goods of its own, picked once by the game's AI from that tier's pool (the Chains tab), optional extras."],
   ]],
   ["Captives", "The thrall rework (D-1063): the Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control against the thralls' summed Defiance; three thrall needs, Food, Discipline and Wellbeing, each with one core building (2 / 4 / 4 / 4 goods a tier).", [
-    ["Prison", "draft", [], "5 cells; the pens, 4 captives", null, [["Cells up to 10", 1], ["Cell relics (each cell gets a relic slot)", 2], ["Cells up to 15", 2], ["Cells up to 20", 3], ["Cells up to 25", 4]], "",
-      "Housing for captives and thralls, mirroring the Dormitory, no consumption. Each cell adds 1 to the fort's max thralls and holds no Prestige; the cell relic acts as the room relic, with Terror for Morale. The pens' ladder is the balancer's."],
+    ["Prison", "draft", [], "5 cells; the pens, 4 captives", null, [["Cells up to 10", 1], ["Cells up to 15", 2], ["Cells up to 20", 3], ["Cells up to 25", 4]], "",
+      "Housing for captives and thralls, mirroring the Dormitory, no consumption. Each cell adds 1 to the fort's max thralls and holds no Prestige (D-1179: no cell relics; a thrall holds its relic itself, from the Reliquary's tier 2). The pens' ladder is the balancer's."],
     ["Torture Chamber", "draft", [["Thrall master", "Intimidation; mercs only", 0]], "Control", null, [], "", "The masters serve no need: their WP (at the Chamber's Effectiveness) x 4 is the company's Control, the cap on its thralls' summed Defiance. Research: the Captive Yard comes after it."],
     ["Thrall Mess", "settled", [], "", null, [], "", "Where the thralls eat."],
     ["Discipline Yard", "settled", [], "", null, [], "", ""],
@@ -776,6 +777,8 @@ const BLD = [
       "No Job; works from the week it is built. Each upgrade unlocks one battle item a merc packs on a medium or harder quest; its effectiveness divides every packed item's goods (x 1/E)."],
     ["Inn", "settled", [["Recruiter", "Leadership; mercs only", 1]], "a recruit Unknown each staffed week", null, [["Wanted notice", 1], ["Kin notice", 1], ["Sharp notice", 3], ["Exact notice", 4]], "",
       "Its Effectiveness raises the ticket's rarity, never the count. Balanced on its own (D-1090)."],
+    ["Reliquary", "settled", [["Antiquarian", "Crafting", 1]], "a relic Unknown each staffed week; opens the Relic menu", null, [["Type notice", 1], ["Skill notice", 2]], "",
+      "The Inn for relics (D-1179): an Antiquarian at work brings one relic Unknown a week, free, at the lowest Value; its Effectiveness raises the ticket's rarity, never its value. Building it opens the Relic menu, where every unit is given its one relic; thralls hold one from its tier 2."],
     ["Training Ground", "settled", [["Trainer", "Leadership; works at the skill it teaches; mercs only", 2, "slot 2 at T3"]], "one merc trainee", null, [], "",
       "Each Trainer works at the skill it teaches (10 skill XP a point of its work) and teaches only up to its own level; the trainee's home Job idles."],
     ["Training Pit", "settled", [["Trainer", "Intimidation; works at the skill it teaches (Obedience on Intimidation); mercs only", 2, "slot 2 at T3"]], "one captive or thrall trainee", null, [], "",

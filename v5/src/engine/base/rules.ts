@@ -1,15 +1,15 @@
 // engine/base/rules.ts: reading the base's state: which nodes are active, tiers, building mods, efficiency and the shortfall,
-// Prestige in use and free, costs against the stock, Job eligibility and worker output, relic slots and their score.
-// Design: base.md ("Work points and output", "Jobs and worker slots", "Relic slots"), prestige.md ("Spending, shortfall and Disable").
+// Prestige in use and free, costs against the stock, Job eligibility and worker output, the relic each unit holds (D-1179).
+// Design: base.md ("Work points and output", "Jobs and worker slots"), relics.md, prestige.md ("Spending, shortfall and Disable").
 
 import { P, workW } from '../params';
-import { COMMON_SKILLS, JOBS, SLOT_TYPE, tierMaterials, type JobDef, type RelicType, type SkillName } from '../data';
-import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want, WardOrder } from '../types';
-import { effLevel, roomEffect, hasTrait, maxHp, slotScore, teacherSkill, valueBonus } from '../roster';
+import { COMMON_SKILLS, JOBS, tierMaterials, type JobDef, type SkillName } from '../data';
+import type { BuildingState, GameState, Merc, Relic, WardOrder } from '../types';
+import { effLevel, roomEffect, hasTrait, maxHp, teacherSkill, typeFit } from '../roster';
 import { allUnits } from '../util';
 import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
-import { BEDS_NODE, PLACE_NODE, WARD_NODE, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
+import { BEDS_NODE, PLACE_NODE, RELIQUARY, WARD_NODE, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, treeOf, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
 
@@ -126,67 +126,41 @@ export const activeSlots = (act: Record<string, number>, job: number, building: 
   return baseSlots(building, job) + (act[`slot${job}`] ?? 0);
 };
 
-// ------------------------------------------------------------ relic slots (D-0299, D-0300, mercs.md "Relic slots and the rating")
+// ------------------------------------------------------------ the relic each unit holds (D-1179; relics.md)
 
-/** The one relic-slot upgrade, bought and enabled, opens every building's slot (base.md Open details). */
-export const relicSlotsOpen = (s: GameState): boolean =>
-  s.base.relicSlots && s.base.prestige.entries.some(e => e.node === RELIC_NODE && !e.disabled);
-/** Is this slot open? Buildings: the global node (housing has its slots in its rooms); rooms/cells: the housing relic node. */
-export function slotOpen(s: GameState, slot: RelicSlotRef): boolean {
-  if (slot.kind === 'building') return !!s.base.buildings[slot.building] && hasEff(slot.building) && !!SLOT_TYPE[slot.building] && relicSlotsOpen(s); // relics.md section 10: the Market has none // D-1069: every building with Effectiveness has a relic slot, the Warehouse and the Arsenal too (D-0968 had none on the Warehouse)
-  const h = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Prison'];
-  return !!h && slot.index < h.rooms.length && (activeNodes(s, h).relic ?? 0) > 0;
-}
-export const sameSlot = (a: RelicSlotRef, b: RelicSlotRef): boolean => JSON.stringify(a) === JSON.stringify(b);
-/** The relic in a slot, if any (Relic.slot is the one source of truth, types/base.ts). */
-export const relicIn = (s: GameState, slot: RelicSlotRef): Relic | undefined => s.roster.relics.find(r => r.slot && sameSlot(r.slot, slot));
-
-/** The wants of a slot: a building's own, a room's or cell's from its occupant (D-0299). */
-export function slotWants(s: GameState, slot: RelicSlotRef): Want[] {
-  if (slot.kind === 'building') return s.base.buildings[slot.building]?.relicWants ?? [];
-  const h = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Prison'];
-  const occ = h?.rooms[slot.index]?.occupant;
-  return (occ && allUnits(s).find(u => u.id === occ)?.wants) || [];
-}
-/** The unit whose room or cell the slot is (undefined: an empty room, or a building). */
-export function slotUnit(s: GameState, slot: RelicSlotRef): Merc | undefined {
-  if (slot.kind === 'building') return undefined;
-  const occ = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Prison']?.rooms[slot.index]?.occupant;
-  return occ ? allUnits(s).find(u => u.id === occ) : undefined;
-}
-/**
- * D-0427, D-1178, D-0589: the Type a slot takes: a building's dealt ask, a room's or cell's from its occupant (an empty room
- * asks nothing, so nothing can be placed there).
- */
-export function slotAsk(s: GameState, slot: RelicSlotRef): RelicType[] {
-  if (slot.kind === 'building') return s.base.buildings[slot.building]?.relicAsk ?? [];
-  return slotUnit(s, slot)?.roomAsk ?? [];
-}
-/** D-0427: a relic fits a slot only if its Type is one the slot asks for (mercs.md checklist 25). */
-export const fitsSlot = (s: GameState, relic: Relic, slot: RelicSlotRef): boolean => slotAsk(s, slot).includes(relic.type);
-/** "Decor or Tool" (or "nothing: nobody lives here"). */
-export function askText(s: GameState, slot: RelicSlotRef): string {
-  const a = slotAsk(s, slot);
-  return a.length ? a.join(' or ') : slot.kind === 'room' || slot.kind === 'cell' ? 'nothing (nobody lives here)' : 'nothing';
-}
-/** Why the loose relics that do not fit a slot do not ("Iron Gibbet is a Restraint; this slot takes Decor or Tool"), for both UIs. */
-export function unfitText(s: GameState, slot: RelicSlotRef): string {
-  const off = s.roster.relics.filter(r => !r.slot && !fitsSlot(s, r, slot));
-  if (!off.length) return '';
-  return `Does not fit (this slot takes ${askText(s, slot)}): ${off.map(r => `${r.name} (${r.type})`).join(', ')}`;
-}
+/** D-1179 (D-1103 point 703): building the Reliquary opens the Relic menu; before it a relic waits in the stock or sells. */
+export const relicMenuOpen = (s: GameState): boolean => !!s.base.buildings[RELIQUARY];
+/** D-1179 (Claude's pick, D-1103 point 706): thralls hold a relic from the Reliquary's tier 2 (P.slots.thrallTier); mercs from its build. */
+export const thrallRelicsOpen = (s: GameState): boolean => (s.base.buildings[RELIQUARY]?.tier ?? 0) >= P.slots.thrallTier;
+/** The units that can hold a relic now: every merc once the menu is open, every thrall from the Reliquary's tier 2 (never a captive). */
+export const relicHolders = (s: GameState): Merc[] => [...(relicMenuOpen(s) ? s.roster.mercs : []), ...(thrallRelicsOpen(s) ? s.roster.thralls : [])];
+/** Can this unit hold a relic now? */
+export const canHoldRelic = (s: GameState, unit: string): boolean => relicHolders(s).some(u => u.id === unit);
+/** The relic a unit holds, if any (Relic.holder is the one source of truth). */
+export const relicOf = (s: GameState, unit: string): Relic | undefined => s.roster.relics.find(r => r.holder === unit);
+/** The unit holding a relic, if any. */
+export const holderOf = (s: GameState, r: Pick<Relic, 'holder'>): Merc | undefined => (r.holder ? allUnits(s).find(u => u.id === r.holder) : undefined);
+/** D-1179 (D-1103 point 701): a relic given works from the next week's start: the week after the one it was given in. */
+export const worksFrom = (r: Pick<Relic, 'given'>): number => (r.given ?? 0) + 1;
+/** Does a held relic work this week (its holder can hold it and the week it was given is past)? */
+export const relicWorks = (s: GameState, r: Relic): boolean => !!r.holder && s.week >= worksFrom(r) && canHoldRelic(s, r.holder);
+/** The relics that work now (they count for Prestige, the Museum and the unit's effect and Morale). */
+export const relicsInUse = (s: GameState): Relic[] => s.roster.relics.filter(r => relicWorks(s, r));
 
 /**
- * D-1022: keep each unit's `worn` (its room's or cell's relic's skill and attribute effect, roster roomEffect) in step with Relic.slot
- * and who lives where: step() calls it after every command. A unit with no relic in its open room (cell) slot has none. Its HP moves
- * by the max HP's change (a CON quality), so a merc at max stays at max and none is left above it (D-0432).
+ * D-1022, D-1179: keep each unit's `worn` (its relic's skill and attribute effect, roster roomEffect, x its Type fit) in step with
+ * Relic.holder and the week: step() calls it after every command. A relic whose holder left (or can no longer hold one) goes back to
+ * the stock (D-1179: "A unit that leaves drops its relic back into stock"). Its HP moves by the max HP's change (a CON quality), so a
+ * merc at max stays at max and none is left above it (D-0432).
  */
 export function syncWorn(s: GameState): void {
+  const can = new Set(relicHolders(s).map(u => u.id));
+  for (const r of s.roster.relics) if (r.holder && !can.has(r.holder)) { r.holder = null; delete r.given; }
   const by = new Map<string, Relic>();
-  for (const r of relicsInUse(s)) { const u = slotUnit(s, r.slot!); if (u) by.set(u.id, r); }
+  for (const r of relicsInUse(s)) by.set(r.holder!, r);
   for (const m of [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met]) {
     const r = by.get(m.id), before = maxHp(m);
-    if (r) m.worn = roomEffect(r, m.level);
+    if (r) m.worn = roomEffect(r, m.level, typeFit(m, r));
     else if (m.worn) delete m.worn;
     // D-0432: HP follows a CON change by the max's change (D-0305: max between quests stays max), never above the max nor below 1
     const d = maxHp(m) - before;
@@ -194,33 +168,9 @@ export function syncWorn(s: GameState): void {
   }
 }
 
-/** mercs.md: the slot score lives with the relic (roster's slotScore: the wanted qualities' average stars, D-1178). */
-export { slotScore };
-/**
- * D-0292: an entry's efficiency scales everything it unlocked, so a relic works at its slot's node: the global Relic slots
- * node for a building's slot, the housing's relic node for a room or cell (prestige.md "Spending, shortfall and Disable"); 0 closed.
- */
-export function slotEff(s: GameState, slot: RelicSlotRef): number {
-  if (!slotOpen(s, slot)) return 0;
-  const housing = slot.kind === 'room' ? 'Dormitory' : 'Prison';
-  const e = s.base.prestige.entries.find(x => (slot.kind === 'building' ? x.node === RELIC_NODE : x.building === housing && x.node === 'relic'));
-  return e ? e.eff : 1;
-}
-/** Relics sitting in open slots (they count for Prestige, mods and Morale). */
-export const relicsInUse = (s: GameState): Relic[] => s.roster.relics.filter(r => r.slot && slotOpen(s, r.slot));
-
 // ------------------------------------------------------------ building mods and worker output (D-0302, D-0303)
 
-/** D-1022, D-1046: a building relic's Effectiveness from its slot score: the star table P.base.relicModByStar (1 to 5★), linear between
- *  stars, a score under 1 a share of the 1★ value, over 5 on the last step's slope; no cap. */
-export function relicMod(score: number): number {
-  const t = P.base.relicModByStar, x = Math.max(0, score);
-  if (x <= 1) return t[0]! * x;
-  const i = Math.min(t.length - 2, Math.floor(x) - 1);
-  return t[i]! + (t[i + 1]! - t[i]!) * (x - (i + 1));
-}
-
-/** Building mods (they add up, D-0302): the gold levels (D-0491, D-1018: each at its Prestige entry's efficiency), each tier step (small, D-0643), running toggles (`togglesRun`: their shown Effectiveness summed, each at its node's efficiency; the bulk), the relic. */
+/** Building mods (they add up, D-0302): the gold levels (D-0491, D-1018: each at its Prestige entry's efficiency), each tier step (small, D-0643), running toggles (`togglesRun`: their shown Effectiveness summed, each at its node's efficiency; the bulk). D-1179: no building relic. */
 export function buildingMods(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): number {
   return sumMods(buildingModParts(s, b, act, togglesRun));
 }
@@ -228,25 +178,15 @@ export function buildingMods(s: GameState, b: BuildingState, act: Record<string,
  *  dims the newest first; a disabled level adds nothing). */
 const levelEffs = (s: GameState, b: BuildingState): number =>
   s.base.prestige.entries.reduce((a, e) => a + (e.kind === 'level' && e.building === b.name && !e.disabled ? e.eff : 0), 0);
-/** A building's relic Effectiveness (its relic slot's score, at the slot's efficiency); 0 with no relic or the slots shut. D-1069 (the
- *  designer: "make sure ALL BUILDINGS THAT HAVE EFFECTIVNESS HAVE RELIC SLOTS, otherwise the formula will be wrong"): the Warehouse's and
- *  the Arsenal's own Effectiveness read it too. */
-export function buildingRelicMod(s: GameState, name: string): number {
-  const relic = relicIn(s, { kind: 'building', building: name });
-  // relics.md section 4 (D-1096 point 14): x Value's small bonus, (1 + 3% a Value star)
-  return relic && relicSlotsOpen(s) ? relicMod(slotScore(relic, slotWants(s, relic.slot!))) * valueBonus(relic) * slotEff(s, relic.slot!) : 0;
-}
-/** The building mods one by one, in the order they add (gold levels, tier steps, running toggles, relic): wp.ts lists them as the building's Effectiveness parts.
+/** The building mods one by one, in the order they add (gold levels, tier steps, running toggles): wp.ts lists them as the building's Effectiveness parts.
  *  `togglesRun`: the running toggles' shown Effectiveness summed (wp.ts toggleShown at each one's step, D-1023, D-1024), each at its node's efficiency. */
 export function buildingModParts(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): { label: string; value: number; source: string }[] {
   if (!hasEff(b.name)) return []; // D-0300: housing has no effectiveness upgrades (D-1136: the Dormitory has, as Quarters' building)
-  const relic = relicIn(s, { kind: 'building', building: b.name }), rel = buildingRelicMod(s, b.name);
   const ne = nodeEffs(s, b); // D-0292: each upgrade's mod at its own efficiency
   return [
     { label: 'Gold levels', value: P.base.goldBranch.pct * levelEffs(s, b), source: `${b.goldLevels ?? 0} gold level${b.goldLevels === 1 ? '' : 's'}` },
     { label: 'Tier steps', value: P.base.tierStepMod * effSteps(act, ne), source: `tier ${activeTier(act)}` },
     { label: 'Switched-on goods', value: togglesRun, source: 'goods consumed for more output' },
-    { label: 'Relic', value: rel, source: relic ? relic.name : 'no relic' },
     // D-1122 (D-1103 point 368): the T5 upgrade, bought behind its blueprint, +10% flat at its node's efficiency
     ...(act[T5_NODE] ? [{ label: 'T5 upgrade', value: P.factions.t5Mod * (ne[T5_NODE] ?? 1), source: 'its blueprint' }] : []),
   ];

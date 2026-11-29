@@ -56,7 +56,6 @@ export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
     props.battle = arr(strEnum(r.battle.deal), r.battle.n);
   } else if (r.battle.deal.length) lines.push(`They fight with ${list(r.battle.deal.map(k => gloss(k)))}.`);
   lines.push(
-    `room: their room's style, from: ${list(r.styles)}.`,
     `background: their exact former trade in one or two words, a specific kind of ${r.background.toLowerCase()}.`,
     `name: a given name that fits them, starting with ${r.initial}.`,
     // D-0618, D-0619: the dealt archetypes; E-0215 round 6 (the designer: prompts for cheap models are SIMPLE): the name and how it talks only
@@ -85,6 +84,6 @@ export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
     'Bio: A border guide who led caravans and smugglers through the marshes for a price.',
     ...(r.captive ? [] : [...greets.map(g => `Greeting (${g.persona}): ${g.greeting}`), ...cards.map(g => `Card line (${g.persona}): ${g.card}`), `Remark: ${REMARKS[hash(`${r.ref}:${r.initial}:remark`) % REMARKS.length]}`]),
   );
-  Object.assign(props, { room: strEnum(r.styles), background: str, name: str, archetypes: arr(strEnum(r.archetypes.map(x => x.name)), 2, 1), persona: str, voice: strEnum(r.archetypes.map(x => x.name)), speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, ...(r.quarters ? { quarters: obj(Object.fromEntries(Object.entries(r.quarters.pools).map(([t, pool]) => [quartersKey(t), arr(strEnum(pool), r.quarters!.n)]))) } : {}), ...(r.captive ? {} : { greeting: str, lines: obj({ job: arr(str, 2), quest: arr(str, 2), gift: arr(str, 2) }) }) });
+  Object.assign(props, { background: str, name: str, archetypes: arr(strEnum(r.archetypes.map(x => x.name)), 2, 1), persona: str, voice: strEnum(r.archetypes.map(x => x.name)), speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, ...(r.quarters ? { quarters: obj(Object.fromEntries(Object.entries(r.quarters.pools).map(([t, pool]) => [quartersKey(t), arr(strEnum(pool), r.quarters!.n)]))) } : {}), ...(r.captive ? {} : { greeting: str, lines: obj({ job: arr(str, 2), quest: arr(str, 2), gift: arr(str, 2) }) }) });
   return { name: 'recruit', system: 'You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.', user: lines.join('\n'), schema: obj(props) };
 }

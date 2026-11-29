@@ -3492,6 +3492,24 @@
    "good": "feast"
   },
   {
+   "building": "Reliquary",
+   "tier": 2,
+   "label": "Polishing Balm",
+   "good": "salve"
+  },
+  {
+   "building": "Reliquary",
+   "tier": 3,
+   "label": "Blessed Wash",
+   "good": "holy water"
+  },
+  {
+   "building": "Reliquary",
+   "tier": 4,
+   "label": "Curio Cabinets",
+   "good": "luxury furniture"
+  },
+  {
    "building": "Training Ground",
    "tier": 2,
    "label": "Sparring",
@@ -3711,7 +3729,7 @@
  "categories": [
   {
    "name": "Prestige",
-   "note": "One Job slot each (made the Colosseum's 1 as well). One relic slot each (the tier-2 global upgrade). A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed (point 557): each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore."
+   "note": "One Job slot each (made the Colosseum's 1 as well). A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed (point 557): each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore."
   },
   {
    "name": "Gatherers",
@@ -3824,7 +3842,7 @@
      ]
     }
    ],
-   "prestigeBonus": "average star of the relics in the thralls' cells (was their Craftsmanship)",
+   "prestigeBonus": "average star of the relics the thralls hold (was in their cells)",
    "note": ""
   },
   {
@@ -3916,7 +3934,7 @@
      ]
     }
    ],
-   "prestigeBonus": "average star of the relics in the mercs' rooms (was their Craftsmanship)",
+   "prestigeBonus": "average star of the relics the mercs hold (was in their rooms)",
    "note": ""
   },
   {
@@ -3962,7 +3980,7 @@
      ]
     }
    ],
-   "prestigeBonus": "average quality of relics in use (an empty slot counts as zero)",
+   "prestigeBonus": "average star of the relics in use (a unit that can hold one and holds none counts as zero)",
    "note": "Displays the company's history."
   },
   {
@@ -6061,11 +6079,6 @@
     },
     {
      "kind": "special",
-     "name": "Room relics (each room gets a relic slot)",
-     "tier": 2
-    },
-    {
-     "kind": "special",
      "name": "Rooms up to 15",
      "tier": 2
     },
@@ -6097,7 +6110,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Serves Quarters (points 531-542, 594): a need building with Effectiveness and tier steps, its rooms and room relics kept. Each room adds 1 to the fort's max mercs and holds no Prestige. At T2-T4 each merc also wants 2 goods of its own, picked once by the game's AI from that tier's pool (the Chains tab), optional extras."
+   "note": "Serves Quarters (points 531-542, 594): a need building with Effectiveness and tier steps, its rooms kept (no room relics; a merc holds its relic itself). Each room adds 1 to the fort's max mercs and holds no Prestige. At T2-T4 each merc also wants 2 goods of its own, picked once by the game's AI from that tier's pool (the Chains tab), optional extras."
   },
   {
    "category": "Captives",
@@ -6117,11 +6130,6 @@
     },
     {
      "kind": "special",
-     "name": "Cell relics (each cell gets a relic slot)",
-     "tier": 2
-    },
-    {
-     "kind": "special",
      "name": "Cells up to 15",
      "tier": 2
     },
@@ -6137,7 +6145,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Housing for captives and thralls, mirroring the Dormitory, no consumption. Each cell adds 1 to the fort's max thralls and holds no Prestige; the cell relic acts as the room relic, with Terror for Morale. The pens' ladder is the balancer's."
+   "note": "Housing for captives and thralls, mirroring the Dormitory, no consumption. Each cell adds 1 to the fort's max thralls and holds no Prestige (no cell relics; a thrall holds its relic itself, from the Reliquary's tier 2). The pens' ladder is the balancer's."
   },
   {
    "category": "Captives",
@@ -6878,6 +6886,62 @@
    ],
    "prestigeBonus": "",
    "note": "Its Effectiveness raises the ticket's rarity, never the count. Balanced on its own."
+  },
+  {
+   "category": "Quest and other",
+   "name": "Reliquary",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Antiquarian",
+     "skill": "Crafting",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": "a relic Unknown each staffed week; opens the Relic menu"
+   },
+   "opens": null,
+   "upgrades": [
+    {
+     "kind": "special",
+     "name": "Type notice",
+     "tier": 1
+    },
+    {
+     "kind": "toggle",
+     "name": "Polishing Balm",
+     "tier": 2,
+     "consumes": [
+      "salve"
+     ]
+    },
+    {
+     "kind": "special",
+     "name": "Skill notice",
+     "tier": 2
+    },
+    {
+     "kind": "toggle",
+     "name": "Blessed Wash",
+     "tier": 3,
+     "consumes": [
+      "holy water"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Curio Cabinets",
+     "tier": 4,
+     "consumes": [
+      "luxury furniture"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": "The Inn for relics: an Antiquarian at work brings one relic Unknown a week, free, at the lowest Value; its Effectiveness raises the ticket's rarity, never its value. Building it opens the Relic menu, where every unit is given its one relic; thralls hold one from its tier 2."
   },
   {
    "category": "Quest and other",

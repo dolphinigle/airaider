@@ -39,7 +39,7 @@ export function attackType(m: Merc): DamageType {
 /**
  * The fight's view of a merc at `hp` (D-0556, D-0561; E-0387 section 1, R91, R94; R102, D-1109): its one ability at its fighting skill's
  * level (the class skill; D-0631: an improvised attack's at its best skill's, everything it does × P.fight.improvised). Its damage a second
- * = wpDps × base WP at its ability level (the attribute factor in) × Tall/Short × its room relic's Effectiveness on its class (none without
+ * = wpDps × base WP at its ability level (the attribute factor in) × Tall/Short × its held relic's Effectiveness on its class (none without
  * one). As a foe's (fight/foes.ts dealLine): the hit = that damage a second × the ability's cooldown (× slowCd or quickCd) × Potent, Heavy
  * and Element, whole (R94), the 100% hit the sim takes each part's share of; the cooldown × Quick, Heavy and Tall; Keen in the crit. The
  * other ability mods, battle items and counters are the sim's to play. No dodging (D-1103 point 108).
@@ -49,7 +49,7 @@ export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {
   const has = (n: string): boolean => b.mods.some(x => x.mod === n);
   const tall = hasTrait(m, 'Tall'), short = hasTrait(m, 'Short');
   const skill = improvised ? bestSkill(m) : b.skill, level = abilityLevel(m, skill);
-  const relic = m.worn?.fight?.[b.skill] ?? 0; // E-0387 section 1: the room relic's Effectiveness, if the merc has one today
+  const relic = m.worn?.fight?.[b.skill] ?? 0; // E-0387 section 1, D-1179: its held relic's Effectiveness, if it works today
   const dps = F.wpDps * workW(level) * (1 + (tall ? T.tallDamage : 0) + (short ? T.shortDamage : 0)) * (1 + relic) * (improvised ? F.improvised : 1);
   const cd = abilityCd(b.ability);
   return {

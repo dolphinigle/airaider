@@ -202,13 +202,13 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
     known, fights, ...(does && !m.captive ? { does } : {}),
     work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
-    styles: d.styles, initial: hashPick(`${key}:initial`, INITIALS), atom: hashPick(`${key}:atom`, ATOMS), ...(quirk ? { quirk } : {}),
+    initial: hashPick(`${key}:initial`, INITIALS), atom: hashPick(`${key}:atom`, ATOMS), ...(quirk ? { quirk } : {}),
     archetypes: unitArchetypes(s.seed, m), // D-0619
     // D-0614, D-0622: a merc's greeting is dealt whether it gives the name (about half); a captive has no greeting (D-0613)
     ...(m.captive ? {} : { named: hash(`${key}:named`) % 2 === 0 }),
     // D-1145 (D-1103 point 613): a merc's own Quarters goods ride this call (no call of their own); a captive keeps its seeded deal (its room is a cell)
     ...(m.captive || m.thrall || !m.quarters ? {} : { quarters: { n: LEDGER.quarters.picks, pools: Object.fromEntries(QUARTERS_TIERS.map(t => [String(t), quartersPool(t)])) } }),
-    fallback: { name: m.name, persona: m.persona ?? '', archetypes: m.archetypes ?? [], voice: m.voice ?? m.archetypes?.[0] ?? '', speech: m.speech ?? '', speechExamples: voiceExamples(m), bio: m.backstory, greeting: greetingOf(s, m), work: d.picked.work, battle: d.picked.battle, room: m.wants[0]?.value ?? '', ...(m.quarters ? { quarters: quartersAnswer(m.quarters) } : {}) },
+    fallback: { name: m.name, persona: m.persona ?? '', archetypes: m.archetypes ?? [], voice: m.voice ?? m.archetypes?.[0] ?? '', speech: m.speech ?? '', speechExamples: voiceExamples(m), bio: m.backstory, greeting: greetingOf(s, m), work: d.picked.work, battle: d.picked.battle, ...(m.quarters ? { quarters: quartersAnswer(m.quarters) } : {}) },
   });
 }
 
@@ -263,11 +263,11 @@ export function themeRequest(s: GameState, b: BuildingState): void {
   if (!t) return;
   const key = `${s.seed}:${b.name}:${t.text}`, job = JOBS[b.name]?.find(j => j.kind === 'worker');
   const pool = [...PERSONALITY_PAIRS.flat(), ...BODY_AXES.flat(), ...MARKS, ...MOODS];
-  t.deal = { traits: hashDeal(`${key}:traits`, pool, P.ai.traitDeal), styles: hashDeal(`${key}:styles`, STYLES, P.ai.styleDeal) };
+  t.deal = { traits: hashDeal(`${key}:traits`, pool, P.ai.traitDeal) };
   put(s, {
     id: `theme:${b.name}`, kind: 'theme', ref: b.name, week: s.week, building: b.name, job: job?.name ?? b.name, skill: job?.skill ?? '',
     text: (BUILDINGS[b.name]?.base.goods ?? []).join(', '), theme: t.text,
-    traits: t.deal.traits, styles: t.deal.styles, fallback: { title: t.title, flavor: t.flavor, traits: t.traits, style: t.style },
+    traits: t.deal.traits, fallback: { title: t.title, flavor: t.flavor, traits: t.traits },
   });
 }
 
@@ -426,7 +426,6 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
     case 'recruit': {
       if (req.work.n) f('work', pickN(out.work, req.work.deal, req.work.n));
       if (req.battle.n) f('battle', pickN(out.battle, req.battle.deal, req.battle.n));
-      f('room', pickOne(out.room, req.styles));
       if (req.quarters) ok.quarters = quartersPicked(req, out.quarters, bad);
       f('background', nameOf(out.background, 24));
       f('name', nameOf(out.name, 24));
@@ -481,7 +480,6 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       f('title', nameOf(out.title, 28, 3));
       f('flavor', line(out.flavor, 150, { min: 8 }));
       f('traits', pickN(out.traits, req.traits, 2, 0));
-      f('style', pickOne(out.style, req.styles));
       break;
     }
   }
@@ -598,7 +596,6 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
     const work = (ok.work as SkillName[] | undefined) ?? m.deal.picked.work, battle = (ok.battle as BattleSkill[] | undefined) ?? m.deal.picked.battle;
     if (!sameSet(work, m.deal.picked.work) || !sameSet(battle, m.deal.picked.battle)) repick(s, m, work, battle); // the engine's own picks: nothing moves
   }
-  if (open && typeof ok.room === 'string' && m.wants[0]?.group === 'Style') m.wants[0] = { group: 'Style', value: ok.room };
   if (open && ok.quarters && m.quarters && !m.captive && !m.thrall) m.quarters = ok.quarters as Record<string, string[]>; // D-1145: its own Quarters goods (picks: only while not shown)
   if (freeName(s, m.id, ok.name)) m.name = ok.name;
   if (typeof ok.persona === 'string') m.persona = ok.persona;
@@ -691,10 +688,6 @@ function applyTheme(s: GameState, req: Req<'theme'>, ok: Record<string, unknown>
   if (typeof ok.title === 'string') t.title = ok.title;
   if (typeof ok.flavor === 'string') t.flavor = ok.flavor;
   if (ok.traits) t.traits = [...(ok.traits as string[])];
-  if (typeof ok.style === 'string') {
-    t.style = ok.style;
-    b.relicWants = [...b.relicWants.filter(w => w.group !== 'Style'), { group: 'Style', value: ok.style }]; // D-0303: the slot wants the theme's Style
-  }
   say(ev, `${b.name} as "${t.text}": ${t.title}. ${t.flavor}${t.traits.length ? ` Wants ${t.traits.join(', ')} workers.` : ''}`);
 }
 

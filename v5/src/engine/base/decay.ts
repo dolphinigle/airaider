@@ -7,7 +7,7 @@
 import { P } from '../params';
 import { GOODS } from '../data';
 import type { FlowLine, GameState } from '../types';
-import { activeNodes, activeTier, buildingRelicMod } from './rules';
+import { activeNodes, activeTier } from './rules';
 import { DECAY_NODE } from './tree';
 import { isFavourKey } from '../factions/keys';
 
@@ -19,7 +19,7 @@ export function decayLevels(s: GameState): number {
 /** D-0968: the Warehouse's effectiveness E: 1 + tierStep a tier step (a dark step counts as not reached) + perLevel a Guild Vaults level; 1 without one. */
 export function warehouseE(s: GameState): number {
   const b = s.base.buildings[P.inventory.building];
-  return b ? 1 + P.inventory.tierStep * (activeTier(activeNodes(s, b)) - 1) + P.base.decaySlow.perLevel * decayLevels(s) + buildingRelicMod(s, b.name) : 1; // D-1069: its relic slot
+  return b ? 1 + P.inventory.tierStep * (activeTier(activeNodes(s, b)) - 1) + P.base.decaySlow.perLevel * decayLevels(s) : 1; // D-1179: no relic slot (was D-1069's)
 }
 /** D-0968 point 3: the factor on every rate: 1 / E. */
 export const decayFactor = (s: GameState): number => 1 / warehouseE(s);

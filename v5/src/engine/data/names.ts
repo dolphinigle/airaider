@@ -33,9 +33,6 @@ export interface BuildingNames {
   specials?: Record<string, string>;  // a ledger special's label → its effect line (specials only)
 }
 
-/** The relic-slot research (every building's relic slot). */
-export const RELIC_NAME: StepName = { name: 'Relic Shelves', flavour: 'A niche in every wall, waiting for a treasure.' };
-
 const s = (name: string, flavour: string): StepName => ({ name, flavour });
 
 export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
@@ -43,7 +40,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Dormitory: {
     icon: '🛏️', gold: 'Softer Beds', role: 'Mercs sleep here. Each room is one more merc you can hire, and what they keep in their rooms is their Quarters Morale.', build: 'Bunks, a door, a lamp.', noun: 'furnishings', // D-1136: Quarters
     steps: [s('Bunkhouse', 'Proper bunks and a stove in the corner.'), s('Barracks', 'Stone walls and a locker for every blade.'), s("Officers' Quarters", 'A room each, and a key to it.')],
-    card: 'Rooms and Quarters for your mercs', items: { 'Room relics (each room gets a relic slot)': 'Keepsake Shelves', Hides: 'Hide Rugs', Furniture: 'Chairs and Cots', Cushions: 'Cushions', 'Luxury furniture': 'Upholstered Suites' },
+    card: 'Rooms and Quarters for your mercs', items: { Hides: 'Hide Rugs', Furniture: 'Chairs and Cots', Cushions: 'Cushions', 'Luxury furniture': 'Upholstered Suites' },
   },
   'Mess Hall': {
     icon: '🍲', gold: 'Hearty Portions', role: 'Mercs eat here. What they eat is their Food Morale.', build: 'Lay the tables.', noun: 'dishes',
@@ -96,7 +93,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Prison: {
     icon: '⛓️', role: 'Captives and thralls are kept here: the thralls in cells, the captives in the pens.', build: 'Bars on a cellar door.',
     steps: [s('Lockup', 'A row of cells and a jailer.'), s('Cell Block', 'Iron doors and a watch room.'), s('Stockade', 'Walls nobody climbs.')],
-    card: 'Cells for thralls, pens for captives', items: { 'Cell relics (each cell gets a relic slot)': 'Cell Charms' },
+    card: 'Cells for thralls, pens for captives',
   },
   // D-1068: the Inn for captives (Claude's words, for the designer to review in play)
   'Captive Market': {
@@ -292,6 +289,12 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🏨', gold: 'Warmer Welcome', role: 'A Recruiter finds new mercs here.', build: 'A room with a bed for strangers.',
     steps: [s('Roadside Inn', 'A sign, a stable, a warm meal.'), s('Coaching Inn', 'Coaches stop here every day.'), s('Grand Hostel', 'Every sword for hire passes through.')],
     card: 'Finds recruits', items: { 'Wanted notice': 'Wanted Notice', 'Kin notice': 'Kin Notice', 'Sharp notice': 'Sharp-Eyed Notice', 'Exact notice': 'Exact Description', Hearth: 'Big Hearth', 'Guest Ale': 'Guest Ale', 'Fine Rooms': 'Fine Rooms' },
+  },
+  // D-1179: the Inn for relics (Claude's words, for the designer to review in play)
+  Reliquary: {
+    icon: '⚱️', gold: 'Finer Catalogues', role: 'An Antiquarian brings one relic Unknown a week, free. Built, it opens the Relic menu.', build: 'A locked cabinet and a ledger of curios.',
+    steps: [s('Curio Room', 'Shelves of odd things, each with a tag.'), s('Reliquary Hall', 'Glass cases and a keeper who knows them all.'), s('Treasure Vault', 'Dealers from three borders bring their finds here.')],
+    card: 'Finds relics', items: { 'Type notice': 'Type Notice', 'Skill notice': 'Skill Notice', 'Polishing Balm': 'Polishing Balm', 'Blessed Wash': 'Blessed Wash', 'Curio Cabinets': 'Curio Cabinets' },
   },
   'Training Ground': {
     icon: '🎯', gold: 'Harder Drills', role: 'Trainers teach one merc the skills they hold, up to their own level.', build: 'Posts, dummies and a yard.',

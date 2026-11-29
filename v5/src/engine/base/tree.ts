@@ -13,8 +13,8 @@ import { EMBASSY, FAVOUR_KEYS, T5_NODE, isFavourKey } from '../factions/keys';
 export const PRISON = 'Prison';
 export const HOUSING: Record<string, number[]> = { Dormitory: P.base.dormRooms, [PRISON]: P.base.cells }; // D-0300
 export const isHousing = (name: string): boolean => name === 'Dormitory' || name === PRISON;
-/** D-1136 (D-1103 point 531): the Dormitory is housing AND Quarters' need building, with a need building's Effectiveness, tiers, Job and
- *  relic slot; the Prison stays housing only (D-0300: no Effectiveness, no building relic slot, no gold level). */
+/** D-1136 (D-1103 point 531): the Dormitory is housing AND Quarters' need building, with a need building's Effectiveness, tiers and
+ *  Job; the Prison stays housing only (D-0300: no Effectiveness, no gold level). */
 export const hasEff = (name: string): boolean => !isHousing(name) || name === 'Dormitory';
 // D-1122: the Embassy is a production building too (D-1103 point 351: its tiles make favour, a good), listed last in the ledger
 export const isProduction = (name: string): boolean => ['Gatherers', 'Workshops'].includes(BUILDINGS[name]?.category ?? '') || name === EMBASSY;
@@ -113,7 +113,7 @@ export function needItems(need: string): NeedItem[] {
 export interface NodeDef {
   id: string;
   label: string;
-  kind: 'tier' | 'slot' | 'room' | 'yield' | 'toggle' | 'special' | 'relic';
+  kind: 'tier' | 'slot' | 'room' | 'yield' | 'toggle' | 'special';
   tier: number;            // the building tier it opens at (D-0303)
   parent: string;          // 'b' (Build) or a tier node (D-0307: tier nodes chain t2 → t3 → t4)
   max: number | null;      // copies allowed (1 plain; null unlimited, D-0300)
@@ -144,7 +144,7 @@ function slotTiers(building: string, j: JobDef, max: number): number[] {
 
 /**
  * A building's mini tree (D-0303, D-0307), from its ledger card. Order: parents before children.
- * - housing: tier steps (no effectiveness), the repeatable room/cell, the room-/cell-relic node (D-0300, D-0318);
+ * - housing: tier steps (no effectiveness), the repeatable room/cell (D-0300, D-0318; D-1179: no room or cell relic node);
  * - others: tier steps t2–t4 (each opens its tier's upgrades and adds a tier step's effectiveness), one repeatable slot node per Job,
  *   then each card yield/toggle/special at its tier and the supplies nodes (D-1023; D-1079: no tier-1 step, the T2 step is bought in T1). D-0491: no Effectiveness node (its choice-id place is retired, actions.ts
  *   buyId); the gold-only repeatable branch lives outside the tree (boosts on production buildings, gold levels elsewhere).
@@ -161,17 +161,15 @@ function buildTree(name: string): NodeDef[] {
   if (!def) return [];
   const out: NodeDef[] = [];
   const tierParent = (t: number): string => (t <= 1 ? 'b' : `t${t}`);
-  // housing: the repeatable room/cell and the room-/cell-relic node (the card's "Rooms up to N" and relic specials stand for them)
+  // housing: the repeatable room/cell (the card's "Rooms up to N" specials stand for it; D-1179: no room or cell relic node)
   const housingNodes = (): NodeDef[] => {
     const caps = HOUSING[name]!, start = caps[0]!;
     const copyTiers: number[] = [];
     for (let n = start + 1; n <= caps[4]!; n++) copyTiers.push(caps.findIndex((c, i) => i >= 1 && c >= n));
-    const relic = def.upgrades.find(u => /relic/i.test(u.name));
     // D-0809 point 3: no hard cap; past the top tier's cap (copyTiers' length) each further copy is dearer by P.base.extraRoomGrowth (nodeCost)
-    return [{ id: 'room', label: name === 'Dormitory' ? 'Room' : 'Cell', kind: 'room', tier: copyTiers[0] ?? 1, parent: 'b', max: null, copyTiers },
-      { id: 'relic', label: relic?.name ?? 'Relic slots', kind: 'relic', tier: relic?.tier ?? 2, parent: tierParent(relic?.tier ?? 2), max: 1 }];
+    return [{ id: 'room', label: name === 'Dormitory' ? 'Room' : 'Cell', kind: 'room', tier: copyTiers[0] ?? 1, parent: 'b', max: null, copyTiers }];
   };
-  const housingSpecial = (u: { kind: string; name: string }): boolean => isHousing(name) && u.kind === 'special' && (/^(Rooms|Cells) up to \d+$/.test(u.name) || /relic/i.test(u.name));
+  const housingSpecial = (u: { kind: string; name: string }): boolean => isHousing(name) && u.kind === 'special' && /^(Rooms|Cells) up to \d+$/.test(u.name);
   if (isHousing(name) && !hasEff(name)) {
     for (let t = 2; t <= 4; t++) out.push({ id: `t${t}`, label: `Tier ${t}`, kind: 'tier', tier: t, parent: tierParent(t - 1), max: 1 });
     out.push(...housingNodes());
@@ -193,14 +191,14 @@ function buildTree(name: string): NodeDef[] {
   const need = NEED_OF[name];
   for (const u of def.upgrades) {
     if (u.kind === 'special' && /^\w+ slot \d+$/.test(u.name)) continue; // a Job slot, above
-    if (housingSpecial(u)) continue; // D-1136: the Dormitory's rooms and room relics are its housing nodes, below
+    if (housingSpecial(u)) continue; // D-1136: the Dormitory's rooms are its housing node, below
     const n: NodeDef = { id: slug(u.kind, u.name), label: u.name, kind: u.kind, tier: u.tier, parent: tierParent(u.tier), max: 1 };
     if (u.kind === 'yield') n.good = u.good;
     if (u.kind === 'toggle') n.consumes = u.consumes;
     if (need && needItems(need).some(i => i.node === n.id)) n.item = need;
     out.push(n);
   }
-  if (isHousing(name)) out.push(...housingNodes()); // D-1136: the Dormitory's rooms and room relics, after its need nodes
+  if (isHousing(name)) out.push(...housingNodes()); // D-1136: the Dormitory's rooms, after its need nodes
   // D-0929, D-0931: a need's (dread's) tier-N portions, clicked to unlock: its goods' spending levels go up to tier N (the Needs screen's bars)
   if (need && needItems(need).some(i => i.goods.length)) for (let t = 2; t <= 4; t++) out.push({ id: LIFT_NODE(t), label: PORTIONS_NAME(t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
   // D-0790: the decay research, one repeatable node at the building's last tier
@@ -292,7 +290,7 @@ export const buildHalf = (name: string): number => tierHalf(buildTier(name));
  * D-1165 (D-1103 points 661-668, the designer: "i think you need to classify ALL the upgrades to: T1, T1.5, T2, T2.5, T3, T3.5, T4, and
  * T4.5"; "ok the above is fine. go ahead"): the half-tier a node (its copy `copies`, 0-based) is bought in, as an index 0-7 (data halfName).
  * TX opens a tier's content: every yield, the rooms and cells, the War Room's Medium / Hard / Nightmare quests, every upgrade of a gold
- * building (GOLD_BUILDINGS); TX.5 improves it: everything else (Effectiveness and its toggles, relic slots, notices,
+ * building (GOLD_BUILDINGS); TX.5 improves it: everything else (Effectiveness and its toggles, notices,
  * supplies, servings, need items, the T5 upgrade). A tier step (the one that buys tier k) is T(k-1).5, the last buy of its tier. The half
  * is clamped to the building's opening tier's TX (the Broker's Hall's tier-1 Medium Requests is T2). null: a worker slot copy (D-1066: its own
  * price ladder, P.base.cost.slot / slotCopy). Read by nodeCost (price and materials), both UIs (through the cost) and the paper.
@@ -408,8 +406,6 @@ export const goldLevelCap = (name: string, tier: number): number | null => (isPr
 
 // ------------------------------------------------------------ research (prestige.md "The research tree")
 
-/** The one relic-slot upgrade: a Research node in the Production tab, open once any building reaches tier 2 (base.md Open details). */
-export const RELIC_NODE = 'Relic slots';
 /** D-0799: the Infirmary's tier-1 upgrade that opens its Patient beds (rules' activeSlots; none before it). */
 export const BEDS_NODE = 'special:Patient beds';
 /** D-0857 (D-0799: a named upgrade the player clicks): the Captive Yard's tier-1 Interrogation Room, which opens its Warden place (rules' activeSlots; none before it). */
@@ -446,10 +442,13 @@ export const CAPTIVE_MARKET = 'Captive Market';
  *  gender leans (T2), then the 95% (T3) and 99% (T4) strengths. No Prestige; goods and gold at their tier's price. */
 export const KIN_NODE = 'special:Kin notice', SHARP_NODE = 'special:Sharp notice', EXACT_NODE = 'special:Exact notice';
 export const KIN_NODES: readonly string[] = [KIN_NODE, SHARP_NODE, EXACT_NODE];
+/** D-1179: the Reliquary, the Inn for relics (an Antiquarian deals one lowest-Value relic Unknown a week; building it opens the Relic menu). */
+export const RELIQUARY = 'Reliquary';
+/** D-1179 (D-1103 point 706): the Reliquary's notices: the Type notice (T1) and the Skill notice (T2), each a free Likely lean on its own relic Unknowns. */
+export const TYPE_NOTICE = 'special:Type notice', SKILL_NOTICE = 'special:Skill notice';
 /** D-0549: the one Auto tiles research: a paid (gold only) Research node, open once any production building reaches tier 2. */
 export const AUTO_NODE = 'Auto tiles';
 export const autoNodeCost = (): Cost => ({ prestige: 0, gold: P.base.tile.autoGold, wp: 0, materials: [], seed: null, tier: 2 });
-export const relicNodeCost = (): Cost => priced(RELIC_NODE, P.base.cost.half![tierHalf(2, true)]!, tierHalf(2, true), 1, P.prestige.purchase[1]!); // D-1136: no building of its own: the Halls line; D-1165: a relic slot is a T2.5 purchase
 
 export const researchDepth = (id: string): number => {
   let d = 0, n = RESEARCH_NODES[id];

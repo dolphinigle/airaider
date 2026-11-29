@@ -1,23 +1,23 @@
 // engine/base/actions.ts: the base screens' choices and the BaseCommands. Screens: base (+ Build), research (D-0453: every
 // purchase: research, builds, every building's tree, the gold levels: per good on production, per building elsewhere, D-0491, D-1018), building (its card and mini tree), jobs, dorm, cells,
-// needs (one tab per need), stock (read only). Ids: bd rs ru bo gb up tog tick as un acc rel unrel dis en (ARCHITECTURE.md "Choice
-// ids"). Design: base.md, prestige.md, ui-ai.md "Screens".
+// needs (one tab per need), stock (read only), relics (D-1179: the Relic menu). Ids: bd rs ru bo gb up tog tick as un acc rpu rgv rtk rsl rid
+// tn sn dis en (ARCHITECTURE.md "Choice ids"). Design: base.md, prestige.md, ui-ai.md "Screens".
 
 import { P } from '../params';
-import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, parentsMet, type RelicType, type SkillName } from '../data';
-import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want, Wp } from '../types';
-import { pick, seedRng } from '../rng';
-import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, slotTypeOf, effLevel, effLevelText, roomEffectText, minStar, timesText, valueBonus } from '../roster';
+import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, RELIC_SKILLS, RELIC_TYPES, RESEARCH, RESEARCH_NODES, parentsMet, type RelicType } from '../data';
+import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Wp } from '../types';
+import { seedRng } from '../rng';
+import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, effLevel, effLevelText, minStar, timesText, marketPrice, relicForLine, relicFor, relicsFor, skillNoticeOpen, typeNoticeOpen, sellables } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
 import { awayIds, loanedOut } from '../contracts/read';
 import {
-  activeNodes, activeSlots, activeTier, placeTier, applyEff, askText, canWork, costText, dimsAt, fitsSlot, jobsOf, pay, prestigeCovers, prestigeFree, relicIn, sameSlot, shortOf,
-  slotAsk, slotOpen, slotScore, slotUnit, slotWants, workJob, workerMods, workerW, relicMod,
+  activeNodes, activeSlots, activeTier, placeTier, applyEff, canHoldRelic, canWork, costText, dimsAt, holderOf, jobsOf, pay, prestigeCovers, prestigeFree, relicHolders, relicMenuOpen, relicOf, shortOf,
+  workJob, workerMods, workerW,
 } from './rules';
 import { bark } from '../quest/dialogue';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, WARD_NODE, hasPlaceNode, placeName, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isHousing, isPrestigeBuilding, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, RELIQUARY, WARD_NODE, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isHousing, isPrestigeBuilding, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
@@ -63,8 +63,6 @@ export function researchOpen(s: GameState): { id: string; section: string; ready
     id: n.id, section: sec.name, ready: parentsMet(n, s.base.research), cost: researchCost(s, n.id),
   })));
 }
-/** The relic-slot node is open once any building reaches tier 2 (base.md Open details). */
-export const relicNodeReady = (s: GameState): boolean => !s.base.relicSlots && Object.values(s.base.buildings).some(b => b.tier >= 2);
 
 /** The tier a building must run at to buy a node's next copy: a tier step from the tier below, the rest at their own (D-0303). */
 export const needTier = (n: NodeDef, copies: number): number => (n.kind === 'tier' ? n.tier - 1 : copyTier(n, copies));
@@ -261,31 +259,18 @@ export function awayCost(s: GameState, squad: string[]): { needs: { need: string
 }
 
 /**
- * The state as it would stand with one relic moved to `slot` (null: taken out; the slot's old relic comes out): a shallow
- * view for projections only. A relic in a Prestige building also lifts its output (relic mod) and the Museum's bonus, so a
- * move is projected whole, never as its star alone (D-0292: before a move, the game shows what would dim).
+ * D-1179: the state as it would stand with one relic given to `unit` (null: taken off; the unit's own relic comes off): a shallow view
+ * for projections only. A held relic's Prestige counts once it works (D-0292: before a move, the game shows what would dim).
  */
-function withRelicAt(s: GameState, relic: string, slot: RelicSlotRef | null): GameState {
-  const cur = slot ? relicIn(s, slot) : undefined;
-  const relics = s.roster.relics.map(r => (r.id === relic ? { ...r, slot } : cur && r.id === cur.id ? { ...r, slot: null } : r));
+function withHolder(s: GameState, relic: string, unit: string | null): GameState {
+  const cur = unit ? relicOf(s, unit) : undefined;
+  const relics = s.roster.relics.map(r => (r.id === relic ? { ...r, holder: unit, given: s.week } : cur && r.id === cur.id ? { ...r, holder: null } : r));
   return { ...s, roster: { ...s.roster, relics } };
 }
 
-/** D-0292: next week's projected Prestige held and the dims if a relic leaves its slot (the unrel choice's preview; a placed
- *  relic's sale at the Market pulls it out the same way, so both UIs show it before the sale). */
-export const unplacePreview = (s: GameState, relic: string): { held: number; dims: { label: string; eff: number }[] } => projectDims(withRelicAt(s, relic, null), 0);
-
-/** Every relic slot that is open now: buildings (the global node), rooms and cells (their housing node). */
-export function openSlots(s: GameState): RelicSlotRef[] {
-  const out: RelicSlotRef[] = [];
-  for (const b of Object.values(s.base.buildings).sort((x, y) => x.pos - y.pos)) {
-    const ref: RelicSlotRef = { kind: 'building', building: b.name };
-    if (slotOpen(s, ref)) out.push(ref);
-    b.rooms.forEach((_, i) => { const r: RelicSlotRef = { kind: b.name === 'Dormitory' ? 'room' : 'cell', index: i }; if (slotOpen(s, r)) out.push(r); });
-  }
-  return out;
-}
-export const slotName = (_s: GameState, r: RelicSlotRef): string => (r.kind === 'building' ? r.building : `${r.kind} ${r.index + 1}`);
+/** D-0292, D-1179: next week's projected Prestige held and the dims if a relic comes off its unit (the take-off choice's preview; a held
+ *  relic's sale at the Market takes it off the same way, so both UIs show it before the sale). */
+export const takeOffPreview = (s: GameState, relic: string): { held: number; dims: { label: string; eff: number }[] } => projectDims(withHolder(s, relic, null), 0);
 
 // ------------------------------------------------------------ choices
 
@@ -303,10 +288,8 @@ export function baseChoices(s: GameState): Choice[] {
     case 'jobs': return jobsChoices(s);
     case 'training': return s.base.buildings[TRAINING] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[TRAINING]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[TRAINING]!])] : trainingChoices(s);
     case 'dorm': case 'cells': return housingChoices(s, sc.name === 'dorm' ? 'Dormitory' : 'Prison');
-    case 'merc': return sc.id ? mercSlotChoices(s, sc.id) : [];
-    // D-0426 item 5: a relic goes into a slot from where it is found: the Stock screen places any loose relic into any open slot
-    // that takes it (or swaps one out)
-    case 'stock': return relicChoices(s, openSlots(s), () => true, false);
+    // D-1179 (D-1103 point 703): every relic action happens on the Relic menu, once the Reliquary stands
+    case 'relics': return relicChoices(s);
     case 'needs': return needsChoices(s, sc.id);
     default: return [];
   }
@@ -339,8 +322,6 @@ function researchChoices(s: GameState): Choice[] {
   });
   const ac = autoNodeCost(); // D-0549: the paid Auto tiles research (gold only)
   if (autoNodeReady(s) && !shortOf(s, ac).length) out.push({ id: 'rsauto', label: `Research ${AUTO_NODE}: a Manual/Auto switch on every production building (${costText(ac)}; Auto makes the lowest stock first until its target)`, group: 'research', cmd: { t: 'research', building: AUTO_NODE }, preview: { ...ac } });
-  const rc = relicNodeCost();
-  if (relicNodeReady(s) && !shortOf(s, rc).length) out.push({ id: 'rsrelic', label: `Research ${RELIC_NODE}: a relic slot in every building (${costText(rc)})`, group: 'research', cmd: { t: 'research', building: RELIC_NODE }, preview: { ...rc } });
   return out;
 }
 
@@ -478,6 +459,18 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
     if (b.seek) out.push({ id: 'skx', label: `Stop looking for ${b.seek}`, group: 'seek', cmd: { t: 'innSeek', skill: null, ...on } });
     ALL_SKILLS.forEach((k, i) => { if (k !== b.seek) out.push({ id: `sk${i + 1}`, label: `Look for ${k} ${noun}s (a ${noun} has ${k} ${odds}, free)`, group: 'seek', cmd: { t: 'innSeek', skill: k, ...on } }); });
   }
+  // D-1179: the Reliquary's Type notice (tn<n>, by RELIC_TYPES; tnx off) and Skill notice (sn<n>, by RELIC_SKILLS; snx off), once bought
+  if (b.name === RELIQUARY) {
+    const odds = timesText(P.relic.noticeStrength);
+    if (typeNoticeOpen(s)) {
+      if (b.seekType) out.push({ id: 'tnx', label: `Stop looking for ${b.seekType}`, group: 'seek', cmd: { t: 'relicNotice', notice: 'type', value: null } });
+      RELIC_TYPES.forEach((t, i) => { if (t !== b.seekType) out.push({ id: `tn${i + 1}`, label: `Look for ${t} relics (a relic it brings is a ${t} ${odds}, free)`, group: 'seek', cmd: { t: 'relicNotice', notice: 'type', value: t } }); });
+    }
+    if (skillNoticeOpen(s)) {
+      if (b.seek) out.push({ id: 'snx', label: `Stop looking for ${b.seek}`, group: 'seek', cmd: { t: 'relicNotice', notice: 'skill', value: null } });
+      RELIC_SKILLS.forEach((k, i) => { if (k !== b.seek) out.push({ id: `sn${i + 1}`, label: `Look for ${k} relics (a relic it brings has the ${k} Skill quality ${odds}, free)`, group: 'seek', cmd: { t: 'relicNotice', notice: 'skill', value: k } }); });
+    }
+  }
   // D-1068: the Kin notice, once bought: tick or untick each race (rc<n>, by RACES) and gender (gd<n>, by GENDERS); its scope (ksa: every
   // Unknown of its kind, kso: its own only); with the Sharp and Exact notices its strength (kst<n>, n its place in kinStrengths)
   if (kinOpen(s, b.name)) {
@@ -503,9 +496,6 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
     });
   }
   out.push(...assignFor(s, b, allUnits(s), act), ...unassignFor(s, [b]));
-  // its relic slot (D-0300: any relic fits; D-0427's Type gate is the next stage)
-  const slot: RelicSlotRef = { kind: 'building', building: b.name };
-  if (slotOpen(s, slot)) out.push(...relicChoices(s, [slot]));
   out.push(...entryChoices(s, e => e.building === b.name));
   return out;
 }
@@ -518,90 +508,41 @@ function jobsChoices(s: GameState): Choice[] {
 }
 
 const dimText = (d: { label: string; eff: number }[]): string => (d.length ? ` (next week dims: ${d.map(x => `${x.label} ${Math.round(x.eff * 100)}%`).join(', ')})` : '');
-/** Place (rel<n>: each unplaced relic into each given slot) and take out (unrel<n>), with the dims a move would cause (D-0292). */
-/** What a relic would do in a slot, from its score (E-0039 playtest r3: the choice named only the stars, so a +4% building slot and a +1.5 Morale room looked alike). */
-function relicEffect(s: GameState, r: Relic, slot: RelicSlotRef): string {
-  const score = slotScore(r, slotWants(s, slot)), vb = valueBonus(r); // relics.md section 4: Value's small bonus on the effect
-  if (slot.kind === 'building') return `score ${round1(score)}: +${Math.round(relicMod(score) * vb * 100)}% output`;
-  // D-1022: a room's (cell's) relic folds Morale (Terror) and its Skill and Attribute qualities' bonus on the unit living there
-  const u = slotUnit(s, slot), fx = roomEffectText(r, u);
-  return `score ${round1(score)}: +${round1(score * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) * vb)} ${slot.kind === 'room' ? 'Morale' : 'Terror'}${fx === 'no Skill or Attribute quality' ? '' : `, ${fx}`}`;
-}
-/** Stable ids: rel<relic's number><slot> (r<room>, c<cell>, b<building>) and unrel<relic's number>, so a chain of
- *  placements never slides onto another relic or room as the list shrinks (E-0039 playtest r4). */
-const slotCode = (s: GameState, slot: RelicSlotRef): string =>
-  (slot.kind === 'building' ? `b${buildingNo(s, slot.building)}` : `${slot.kind === 'room' ? 'r' : 'c'}${slot.index + 1}`);
 /**
- * D-0427: only a loose relic whose Type the slot asks for is offered (the screens say why the rest do not fit: rules' unfitText).
- * D-0426 item 5: each place choice names the slot's asked Type and, over a relic already there (a swap), the score it replaces;
- * its preview adds `ask`, `score` and `gain` to the projected dims.
+ * D-1179 (D-1103 points 700-704): the Relic menu's choices, once the Reliquary stands. With no unit picked: pick a unit (rpu<unit's
+ * number>: the menu reopens on it, its stock sorted by the effect each relic would give it), take a held relic off (rtk<relic's
+ * number>), sell a relic (rsl<relic's number>, the Market's price; a held one comes off) and reveal a relic Unknown (rid<ticket's number>).
+ * With a unit picked: give it each relic it does not hold (rgv<relic's number>: from the stock, or moved off another unit; its own goes
+ * back to the stock), best first, and take its own off. A relic given works from next week (D-1103 point 701). Ids stay stable as the
+ * lists change (E-0039 playtest r4).
  */
-function relicChoices(s: GameState, slots: RelicSlotRef[], which: (r: Relic) => boolean = () => true, takeOut = true): Choice[] {
-  const loose = s.roster.relics.filter(r => !r.slot && which(r)), place: Choice[] = [], take: Choice[] = [];
-  for (const slot of slots) {
-    const cur = relicIn(s, slot);
-    for (const r of loose.filter(x => fitsSlot(s, x, slot))) {
-      const p = projectDims(withRelicAt(s, r.id, slot), 0), f = fitOf(s, r, slot, cur ?? null);
-      const swap = cur ? ` (replaces ${cur.name}, score ${round1(f.now)} → ${round1(f.score)})` : '';
-      place.push({
-        id: `rel${idNum(r.id)}${slotCode(s, slot)}`, label: `Place ${r.name} (${r.star}★ ${r.type}; ${f.effect}) in ${slotName(s, slot)}, takes ${f.ask.join(' or ')}${swap}${dimText(p.dims)}`,
-        group: 'relic', cmd: { t: 'placeRelic', relic: r.id, slot }, preview: { ...p, ask: f.ask, score: f.score, gain: f.gain },
-      });
-    }
-    if (cur && takeOut) { const p = unplacePreview(s, cur.id); take.push({ id: `unrel${idNum(cur.id)}`, label: `Take ${cur.name} out of ${slotName(s, slot)}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'unplaceRelic', relic: cur.id }, preview: p }); }
-  }
-  return [...place, ...take];
-}
-
-/** D-0426 item 5: one open slot as seen from a relic: its asked Type, whether the relic fits, what sits there and the score change. */
-export interface SlotFit {
-  slot: RelicSlotRef; name: string; ask: RelicType[]; fits: boolean;
-  cur: Relic | null;       // the relic in it now (placing swaps it back to the stock)
-  score: number;           // the relic's slot score there
-  now: number;             // the score of the relic there now (0 when empty)
-  gain: number;            // score − now
-  effect: string;          // what the relic would do there (relicEffect)
-  curEffect: string;       // what the relic there now does ('' when empty)
-}
-function fitOf(s: GameState, r: Relic, slot: RelicSlotRef, cur: Relic | null): SlotFit {
-  const ask = slotAsk(s, slot), wants = slotWants(s, slot);
-  const score = round1(slotScore(r, wants)), now = round1(cur ? slotScore(cur, wants) : 0);
-  return {
-    slot, name: slotName(s, slot), ask, fits: ask.includes(r.type), cur, score, now, gain: round1(score - now),
-    effect: relicEffect(s, r, slot), curEffect: cur ? relicEffect(s, cur, slot) : '',
+export function relicChoices(s: GameState): Choice[] {
+  if (!relicMenuOpen(s)) return [];
+  const out: Choice[] = [], unit = s.screen.name === 'relics' && s.screen.id ? relicHolders(s).find(u => u.id === s.screen.id) : undefined;
+  const takeOff = (relic: string, name: string, who: string): Choice => {
+    const p = takeOffPreview(s, relic);
+    return { id: `rtk${idNum(relic)}`, label: `Take ${name} off ${who} (back to the stock; it stops at once)${dimText(p.dims)}`, group: 'relic', cmd: { t: 'takeRelic', relic }, preview: p };
   };
-}
-/**
- * D-0426 item 5 (both UIs' relic assignment): every open slot that asks a Type (an empty room asks none), seen from `r`: fitting
- * slots first, empty before taken, the best score first; the slot `r` sits in is left
- * out.
- */
-export function slotFits(s: GameState, r: Relic): SlotFit[] {
-  const out = openSlots(s).filter(x => slotAsk(s, x).length && !(r.slot && sameSlot(r.slot, x))).map(x => {
-    const cur = relicIn(s, x) ?? null;
-    return fitOf(s, r, x, cur && cur.id === r.id ? null : cur);
-  });
-  const rank = (f: SlotFit): number[] => [f.fits ? 0 : 1, f.cur ? 1 : 0, -f.gain];
-  return out.sort((a, b) => { const x = rank(a), y = rank(b); for (let i = 0; i < x.length; i++) if (x[i] !== y[i]) return x[i]! - y[i]!; return 0; });
-}
-/** The fits as screen lines (both UIs' text): each fitting slot with its score or effect, then the rest in one line by asked Type. */
-export function fitLines(s: GameState, r: Relic, indent = '  '): string[] {
-  const fs = slotFits(s, r), ok = fs.filter(f => f.fits), off = fs.filter(f => !f.fits);
-  const line = (f: SlotFit): string => `${indent}${f.name} (takes ${f.ask.join(' or ')}): ${f.effect}${f.cur ? `, over ${f.cur.name} (score ${f.now}, ${f.gain >= 0 ? '+' : ''}${f.gain})` : ', empty'}`;
-  return [
-    ...(ok.length ? ok.map(line) : [`${indent}No open slot takes a ${r.type} now.`]),
-    ...(off.length ? [`${indent}Wrong Type for ${off.length}: ${off.map(f => `${f.name} (${f.ask.join('/')})`).join(', ')}`] : []),
-  ];
-}
-
-/** D-0427, D-1022: the unit card's one slot: its room's (a thrall's cell's) relic, once that slot is open. */
-function mercSlotChoices(s: GameState, unit: string): Choice[] {
-  const u = allUnits(s).find(m => m.id === unit);
-  if (!u) return [];
-  const h = s.base.buildings[u.thrall ? 'Prison' : 'Dormitory'], i = h?.rooms.findIndex(r => r.occupant === unit) ?? -1;
-  const slots: RelicSlotRef[] = [];
-  if (i >= 0) { const r: RelicSlotRef = { kind: u.thrall ? 'cell' : 'room', index: i }; if (slotOpen(s, r)) slots.push(r); }
-  return relicChoices(s, slots);
+  if (unit) {
+    for (const f of relicsFor(s, unit)) {
+      const p = projectDims(withHolder(s, f.relic.id, unit.id), 0), own = relicOf(s, unit.id);
+      const from = f.holder ? ` (off ${f.holder.name})` : '', swap = own ? `; ${own.name} goes back to the stock` : '';
+      out.push({ id: `rgv${idNum(f.relic.id)}`, label: `Give ${unit.name} ${relicForLine(f)}${from}${swap}; works from week ${s.week + 1}${dimText(p.dims)}`, group: 'relic', cmd: { t: 'giveRelic', relic: f.relic.id, unit: unit.id }, preview: { ...p, gain: f.power } });
+    }
+    const own = relicOf(s, unit.id);
+    if (own) out.push(takeOff(own.id, own.name, unit.name));
+    out.push({ id: 'rpux', label: 'Back to every unit', group: 'open', cmd: { t: 'open', screen: 'relics' } });
+    return out;
+  }
+  for (const u of relicHolders(s)) {
+    const own = relicOf(s, u.id);
+    out.push({ id: `rpu${idNum(u.id)}`, label: `Pick ${u.name} (${u.thrall ? 'thrall' : 'merc'}, wants ${u.relicType}; ${own ? `holds ${own.name}` : 'holds no relic'})`, group: 'open', cmd: { t: 'open', screen: 'relics', id: u.id } });
+    if (own) out.push(takeOff(own.id, own.name, u.name));
+  }
+  const price = new Map(sellables(s).filter(x => x.kind === 'relic').map(x => [x.id, x.price]));
+  for (const r of s.roster.relics) out.push({ id: `rsl${idNum(r.id)}`, label: `Sell ${r.name} ${r.star}★ for ${price.get(r.id) ?? marketPrice(r)} gold${r.holder ? ` (held by ${holderOf(s, r)?.name ?? '?'}: it comes off)` : ''}`, group: 'relic', cmd: { t: 'sell', kind: 'relic', id: r.id }, preview: { gold: price.get(r.id) ?? marketPrice(r) } });
+  for (const t of s.roster.tickets.filter(x => x.kind === 'relic')) out.push({ id: `rid${idNum(t.id)}`, label: `Reveal ${t.text}`, group: 'relic', cmd: { t: 'reveal', ticket: t.id } });
+  return out;
 }
 
 function housingChoices(s: GameState, name: string): Choice[] {
@@ -610,8 +551,7 @@ function housingChoices(s: GameState, name: string): Choice[] {
   const out: Choice[] = [], room = treeOf(name).find(n => n.kind === 'room')!;
   const st = nodeState(s, h, room);
   if (!st.blocked) out.push({ id: 'up1', label: `Buy ${nodeLabel(h, room, st.copies)} (${costText(st.cost)})`, group: 'upgrade', cmd: { t: 'buy', building: name, node: room.id }, preview: { ...st.cost } });
-  const slots = h.rooms.map((_, i): RelicSlotRef => ({ kind: name === 'Dormitory' ? 'room' : 'cell', index: i })).filter(r => slotOpen(s, r));
-  return [...out, ...relicChoices(s, slots)];
+  return out;
 }
 
 /** D-0931: what a good draws and gives at a spending level, for both UIs: "0.03 fish a merc-week for 3 points". */
@@ -649,27 +589,6 @@ function needsChoices(s: GameState, tab: string | undefined): Choice[] {
 
 // ------------------------------------------------------------ commands
 
-/**
- * A building's relic wants (D-0299, D-0303; mercs.md "What a slot wants"): its Job's skill, the attribute that skill reads (D-0431:
- * an Attribute quality matching the Job's attribute counts toward the score), then one random quality want (D-0427: Type is the
- * slot's gate, dealt apart: dealAsk); the theme's Style comes with the AI theme. Housing has none (its slots are its rooms').
- */
-export function rollWants(name: string, rnd: (xs: readonly string[]) => string): Want[] {
-  if (!hasEff(name)) return []; // D-1136: the Dormitory has a building relic slot (Quarters)
-  const j = JOBS[name]?.find(x => x.kind === 'worker'), out: Want[] = [];
-  if (j?.skill) out.push({ group: 'Skill', value: isBattleSkill(j.skill) ? 'Magic' : RELIC_SKILLS.includes(j.skill) ? j.skill : 'Combat' });
-  const attr = j?.skill && j.skill in SKILL_ATTR ? SKILL_ATTR[j.skill as SkillName] : null;
-  if (attr) out.push({ group: 'Attribute', value: attr });
-  const group = rnd(P.slots.buildingWantGroups) as Want['group']; // D-0432: never Style (the theme's)
-  if (group === 'Value') { out.push({ group, value: 'Value' }); return out; } // D-1096 point 7: a slot may ask the Value quality
-  const value = rnd(QUALITY_VALUES[group].filter(v => !out.some(w => w.group === group && w.value === v)));
-  out.push({ group, value });
-  return out;
-}
-export const hashWants = (name: string): Want[] => { let k = 0; return rollWants(name, xs => hashPick(`${name}:${k++}`, xs)); };
-/** D-0431: a building's slot Type when nothing deals one from s.rng (a test's makeBuilding): hashed from its name. */
-export const hashAsk = (name: string): RelicType[] => slotTypeOf(name); // relics.md section 10 (D-1136): the slot table, no deal
-
 function newEntry(s: GameState, e: Omit<PrestigeEntry, 'id' | 'eff' | 'disabled' | 'week'>): PrestigeEntry {
   const entry: PrestigeEntry = { ...e, id: `pe${s.nextId++}`, eff: 1, disabled: false, week: s.week };
   s.base.prestige.entries.push(entry);
@@ -677,14 +596,14 @@ function newEntry(s: GameState, e: Omit<PrestigeEntry, 'id' | 'eff' | 'disabled'
 }
 
 /** A freshly built building at tier 1: its Jobs with their included first slots (D-0303, D-0349), a production building's starting tiles (D-0549), housing's starting rooms. */
-export function makeBuilding(name: string, pos: number, wants: Want[] = hashWants(name), ask: RelicType[] = hashAsk(name)): BuildingState {
+export function makeBuilding(name: string, pos: number): BuildingState {
   const def = BUILDINGS[name];
   if (!def) throw new Error(`no building ${name}`);
   const rooms = name === 'Dormitory' ? P.base.dormRooms[0]! : name === 'Prison' ? P.base.cells[0]! : 0;
   return {
     // D-0760, D-1016: a Morale building's worker place is not there until its place upgrade (the Market's Trader until its tier)
     name, tier: 1, nodes: {}, jobs: (JOBS[name] ?? []).map((j, k) => ({ slots: (j.kind === 'worker' && placeTier(name) > 1) || j.kind === 'patient' || j.kind === 'warden' ? 0 : baseSlots(name, k), workers: [] })), toggles: {}, // D-0799: no Patient bed before its upgrade; D-0857: no Warden before the Interrogation Room
-    tiles: startTiles(name), relicWants: wants, relicAsk: slotTypeOf(name).length ? ask : [],
+    tiles: startTiles(name),
     rooms: Array.from({ length: rooms }, (_, i) => ({ variant: i % 4, occupant: null })), theme: null, eff: 1, pos,
   };
 }
@@ -721,8 +640,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (shortOf(s, cost).length) return err(ev, `${name}: short of ${shortOf(s, cost).join(', ')}.`);
       pay(s, cost); // D-0307: goods and gold, no Prestige
       const pos = Math.max(-1, ...Object.values(s.base.buildings).map(b => b.pos)) + 1;
-      const wants = rollWants(name, xs => pick(s.rng, xs)); // D-0431: the wants, then the slot's Type, from s.rng as it is built
-      s.base.buildings[name] = makeBuilding(name, pos, wants, slotTypeOf(name));
+      s.base.buildings[name] = makeBuilding(name, pos); // D-1179: no relic slot, so no wants dealt
       applyEff(s);
       tally(s, 'build');
       (s.raised ??= []).push({ building: name, built: true }); // D-0600: the report's dialogue speaks of it
@@ -738,17 +656,6 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
         s.base.autoTiles = true;
         tally(s, 'upgrade');
         ev.push({ t: 'researched', building: '', node: AUTO_NODE, text: `Researched ${AUTO_NODE} (${costText(c)}): each production building has a Manual/Auto switch.` });
-        return;
-      }
-      if (cmd.building === RELIC_NODE) {
-        const c = relicNodeCost();
-        if (!relicNodeReady(s) || shortOf(s, c).length) return err(ev, `${RELIC_NODE}: not available.`);
-        pay(s, c);
-        s.base.relicSlots = true;
-        newEntry(s, { kind: 'upgrade', building: '', node: RELIC_NODE, label: RELIC_NODE, cost: c.prestige });
-        tally(s, 'upgrade'); // balance.md §2: the relic-slot node is an upgrade
-        ev.push({ t: 'researched', building: '', node: RELIC_NODE, text: `Researched ${RELIC_NODE}: every building has a relic slot.` });
-        applyEff(s);
         return;
       }
       const r = researchOpen(s).find(x => x.id === cmd.building);
@@ -958,35 +865,45 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (!s.base.noAccess[cmd.unit]!.length) delete s.base.noAccess[cmd.unit];
       return info(ev, `${findUnit(s, cmd.unit)?.name}: ${cmd.good} ${cmd.on ? 'ticked' : 'unticked'}.`);
     }
-    case 'placeRelic': {
-      const r = s.roster.relics.find(x => x.id === cmd.relic);
-      if (!r || !slotOpen(s, cmd.slot)) return err(ev, 'That relic slot is not open.');
-      if (!fitsSlot(s, r, cmd.slot)) return err(ev, `${r.name} is a ${r.type}; ${slotName(s, cmd.slot)} takes ${askText(s, cmd.slot)}.`);
-      const cur = relicIn(s, cmd.slot);
-      if (cur && cur.id !== r.id) cur.slot = null;
-      if (!r.slot) tally(s, 'place'); // moving a placed relic is not progress (D-0292: no reward for rotating)
-      r.slot = cmd.slot;
-      info(ev, `${r.name} placed in ${slotName(s, cmd.slot)}.`);
-      return cmd.slot.kind === 'room' ? bark(s, slotUnit(s, cmd.slot), 'gift', ev) : undefined; // D-0626: its room's
+    case 'giveRelic': { // D-1179: the Relic menu; the unit's own relic back to the stock; a relic another holds moves; it works from next week
+      const r = s.roster.relics.find(x => x.id === cmd.relic), u = allUnits(s).find(x => x.id === cmd.unit);
+      if (!relicMenuOpen(s)) return err(ev, `Build the ${RELIQUARY} to give relics.`);
+      if (!r || !u || !canHoldRelic(s, u.id)) return err(ev, u?.thrall ? `Thralls hold a relic from the ${RELIQUARY}'s tier ${P.slots.thrallTier}.` : 'That unit cannot hold a relic.');
+      if (r.holder === u.id) return err(ev, `${u.name} already holds ${r.name}.`);
+      const cur = relicOf(s, u.id), was = holderOf(s, r);
+      if (cur) { cur.holder = null; delete cur.given; }
+      if (!r.holder) tally(s, 'place'); // moving a held relic is not progress (D-0292: no reward for rotating)
+      r.holder = u.id; r.given = s.week;
+      const fit = r.type === u.relicType ? '' : ` Wrong Type (${u.name} wants ${u.relicType}): half effect.`;
+      info(ev, `${u.name} holds ${r.name}${was ? ` (from ${was.name})` : ''}${cur ? `; ${cur.name} goes back to the stock` : ''}. It works from week ${s.week + 1}.${fit}`);
+      return u.thrall ? undefined : bark(s, u, 'gift', ev); // D-0626: given a relic
     }
-    case 'unplaceRelic': {
-      const r = s.roster.relics.find(x => x.id === cmd.relic);
-      if (!r?.slot) return err(ev, 'That relic is not placed.');
-      const where = slotName(s, r.slot);
-      r.slot = null;
-      return info(ev, `${r.name} taken out of ${where}.`);
+    case 'takeRelic': {
+      const r = s.roster.relics.find(x => x.id === cmd.relic), u = r ? holderOf(s, r) : undefined;
+      if (!r?.holder) return err(ev, 'Nobody holds that relic.');
+      r.holder = null; delete r.given;
+      return info(ev, `${r.name} taken off${u ? ` ${u.name}` : ''}, back to the stock.`);
+    }
+    case 'relicNotice': { // D-1179: the Reliquary's Type and Skill notices
+      const b = s.base.buildings[RELIQUARY], open = cmd.notice === 'type' ? typeNoticeOpen(s) : skillNoticeOpen(s);
+      if (!b || !open) return err(ev, `The ${RELIQUARY} has no ${cmd.notice === 'type' ? 'Type' : 'Skill'} notice.`);
+      const list: readonly string[] = cmd.notice === 'type' ? RELIC_TYPES : RELIC_SKILLS;
+      if (cmd.value !== null && !list.includes(cmd.value)) return err(ev, `No ${cmd.notice === 'type' ? 'Type' : 'Skill quality'} ${cmd.value}.`);
+      if (cmd.notice === 'type') { if (cmd.value) b.seekType = cmd.value as RelicType; else delete b.seekType; }
+      else if (cmd.value) b.seek = cmd.value; else delete b.seek;
+      const odds = timesText(P.relic.noticeStrength);
+      return info(ev, cmd.value ? `${RELIQUARY}: looking for ${cmd.value} relics (${odds}).` : `${RELIQUARY}: the ${cmd.notice === 'type' ? 'Type' : 'Skill'} notice names nothing.`);
     }
     case 'theme': {
-      // D-0303, D-0308: only the Job's title, flavor, wanted traits and the relic Style change (the AI fills them, stage 6);
+      // D-0303, D-0308: only the Job's title, flavor and wanted traits change (the AI fills them, stage 6);
       // skill, slots and output never do. The Dormitory cannot be themed (D-0300). Renovation cost: the balancer's (free for now).
       const b = s.base.buildings[cmd.building], text = cmd.text.trim().slice(0, 200);
       if (!b || b.name === 'Dormitory' || !text) return err(ev, `${cmd.building} can't be themed.`);
-      b.theme = { text, title: JOBS[b.name]?.find(j => j.kind === 'worker')?.name ?? b.name, flavor: '', traits: [], style: null };
-      b.relicWants = b.relicWants.filter(w => w.group !== 'Style');
+      b.theme = { text, title: JOBS[b.name]?.find(j => j.kind === 'worker')?.name ?? b.name, flavor: '', traits: [] };
       themeRequest(s, b); // ui-ai.md: the theme call (D-0303); with the AI off the default title stands
       return info(ev, `${b.name} themed: "${text}".`);
     }
   }
 }
 
-export { sameSlot, needItems };
+export { needItems };

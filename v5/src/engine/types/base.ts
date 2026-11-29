@@ -1,7 +1,7 @@
 import type { RelicType } from '../data/content';
 import type { Strength } from './roster';
 
-// The base's state: buildings (tier, upgrade-tree nodes bought, Jobs and workers, toggles, production checklist, relic slot,
+// The base's state: buildings (tier, upgrade-tree nodes bought, Jobs and workers, toggles, production checklist,
 // rooms/cells), research, Prestige entries, access, and last week's goods flows. Rules: docs/design/base.md, prestige.md.
 
 /** Goods on hand by good name (the ledger's lowercase name is the id). Decimals; shown to one decimal (base.md). */
@@ -18,18 +18,13 @@ export interface RoomState {
   variant: number;         // which of the four room/cell images (D-0318); kept for life
   occupant: string | null; // merc (room) or thrall (cell) id; one per room (loop.md roster cap)
 }
-// Relic placement has ONE source of truth: Relic.slot (types/roster.ts). A room's, cell's or building's relic is found with
-// base's relicIn(s, slot). Room and cell slots open with the room-relic / cell-relic upgrade (D-0300); a room's wants follow
-// its occupant (Merc.wants).
+// D-1179: a relic is held by a unit (Relic.holder, types/roster.ts, the one source of truth); no building, room or cell has a relic slot.
 
 /** The AI's theme of a building (D-0303): only these fields change; skill, slots and output never do. */
 export interface BuildingTheme {
-  text: string; title: string; flavor: string; traits: string[]; style: string | null;
-  deal?: { traits: string[]; styles: string[] }; // D-0303: what the theme call picks from (hashed, never the rng)
+  text: string; title: string; flavor: string; traits: string[];
+  deal?: { traits: string[] }; // D-0303: what the theme call picks from (hashed, never the rng)
 }
-
-/** A slot want, shared by building, room and cell slots (mercs.md "What a slot wants"). */
-export interface Want { group: 'Skill' | 'Element' | 'Style' | 'Attribute' | 'Value'; value: string } // D-0427: no Subtype; Attribute is a quality group; Type is a gate (the slot's ask), not a want; D-1096 point 7: a slot may ask the Value quality (value 'Value')
 
 /** D-1068: a Kin notice's ticks: the races and genders its leans name (several: each equally likely), its scope (`all`: every recruit
  *  Unknown for the Inn, every captive Unknown for the Captive Market; else its own) and its strength (absent: Likely, 80%). */
@@ -46,11 +41,10 @@ export interface BuildingState {
   auto?: boolean;          // D-0549: the Auto switch (once the Auto tiles research is bought): the planner paints the tiles itself, lowest stock first until the make-until target (tiles.ts autoPaint)
   targets?: Record<string, number>; // D-0324: make-until targets by good; a ticked good at or over its target is not made (absent: none)
   boosts?: Record<string, number>;  // D-0453, D-0549, D-1018: production gold levels bought here, by good → levels (endless; gold only); tiles.ts boostMods
-  seek?: string;           // D-0669, D-0690, D-0939: the Inn and (D-1068) the Captive Market: the skill its Wanted notice names (every Unknown it brings leans to it); absent: off
+  seek?: string;           // D-0669, D-0690, D-0939: the Inn and (D-1068) the Captive Market: the skill its Wanted notice names (every Unknown it brings leans to it); D-1179: the Reliquary's Skill notice (a Skill quality); absent: off
+  seekType?: RelicType;    // D-1179: the Reliquary's Type notice: the Type every relic Unknown it brings leans to; absent: off
   kin?: KinNotice;         // D-1068: the Inn and the Captive Market: what its Kin notice ticks (absent: nothing ticked)
   goldLevels?: number;     // D-0491, D-1018: building-wide gold levels bought here (a building that is neither production nor housing; gold and Prestige held, an entry each; absent: none); rules.ts buildingMods
-  relicWants: Want[];      // its one relic slot's wants: Job skill, the Job skill's attribute, theme Style, one random (D-0299, D-0303, D-0431); the relic: Relic.slot
-  relicAsk: RelicType[];   // D-0427: the one Type its slot takes (D-0589), dealt when built (D-0431); [] for housing (its slots are its rooms')
   rooms: RoomState[];      // Dormitory rooms or Prison cells; [] for every other building
   theme: BuildingTheme | null;
   eff: number;             // 0..1: its research entry's efficiency, on all its output; upgrades scale their own nodes (rules nodeEffs, D-0292, prestige.md)
@@ -61,7 +55,7 @@ export interface BuildingState {
 export interface PrestigeEntry {
   id: string;
   kind: 'research' | 'upgrade' | 'level'; // D-1018: a non-production building's gold level holds its Prestige (node 'level#<n>')
-  building: string;        // the researched building, or the building whose tree the node is in ('' for the global relic-slot node)
+  building: string;        // the researched building, or the building whose tree the node is in ('' for a global node: Auto tiles)
   node: string | null;     // upgrade: the tree node id (and copy, e.g. 'slot#2')
   label: string;
   cost: number;            // Prestige it holds while enabled
@@ -140,7 +134,6 @@ export interface BaseState {
   buildings: Record<string, BuildingState>; // built buildings by name
   lessons: Lesson[];       // the Training Ground's programs, one per student (D-0405)
   research: string[];      // buildings unlocked by research, start nodes included (D-0307); the Library is unlocked, unbuilt
-  relicSlots: boolean;     // the one relic-slot upgrade (base.md Open details): opens every building's slot
   autoTiles?: boolean;     // D-0549: the one Auto tiles research (gold only): each production building gets its Manual/Auto switch
   prestige: PrestigeState;
   noAccess: Record<string, string[]>; // unit id → goods switched off for it (default: every served good, base.md Open details)
@@ -197,12 +190,10 @@ export type BaseCommand =
   | { t: 'lesson'; building: string; student: string; trainer: string; skill: string; target: number } // D-1096 point 40: set (or replace) a Trainer's lesson to the building's one trainee
   | { t: 'endLesson'; building: string; trainer: string }         // stop a Trainer's lesson
   | { t: 'access'; unit: string; good: string; on: boolean }       // Needs: a checkbox per merc per good (D-0300)
-  | { t: 'placeRelic'; relic: string; slot: RelicSlotRef }         // D-0427: only a relic of a Type the slot asks for fits
-  | { t: 'unplaceRelic'; relic: string }
+  | { t: 'giveRelic'; relic: string; unit: string }               // D-1179: the Relic menu: give a unit a relic (its own back to the stock; a relic another holds moves); it works from next week
+  | { t: 'takeRelic'; relic: string }                              // D-1179: take a held relic off, back to the stock (it stops at once)
+  | { t: 'relicNotice'; notice: 'type' | 'skill'; value: string | null } // D-1179: the Reliquary's Type or Skill notice names a Type or a Skill quality (null: off), once bought
   | { t: 'theme'; building: string; text: string };                // free text, AI only; outside choices() (ui-ai.md Open details)
-
-/** Where a relic sits. Housing has its slots in its rooms (D-0300); a unit has no slot of its own (D-1022: no equipped slot). */
-export type RelicSlotRef = { kind: 'building'; building: string } | { kind: 'room'; index: number } | { kind: 'cell'; index: number };
 
 /** D-0593: a Prestige rung paid this week, for the report's popup (display only): its level, what it paid in words, a big prize or not,
  * its kind and star, the good (goods), the relic's Type (relic) and where to find it now in words. */

@@ -24,7 +24,7 @@ import type { MapState } from './world';
  */
 export type ScreenName =
   | 'board' | 'base' | 'run' | 'reward' | 'report'
-  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'pens' | 'inventory'
+  | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'pens' | 'inventory' | 'relics' // D-1179: the Relic menu (id: the picked unit)
   | 'chronicle' | 'factions' | 'map' // D-1125: the world map (a picture; the text UI lists this week's places); D-1122: the factions' favour; D-1121: the company's chronicle and the memorial of everyone gone
   | 'paper' | 'conditions' | 'calendar'; // D-1126: the week's paper, the Conditions panel, the calendar view
 /** `id`: the open building's name (building), the merc's or thrall's id (merc), the research tab or building tree (research). `pens` (D-0428): the captives in the Captive Yard. */
@@ -192,7 +192,7 @@ export interface ReportXp {
 /**
  * balance.md §2 "Events, logged per week by the engine". Each module counts its own with util.tally(s, key):
  * big:   hire, keep (roster) · levelUp (roster, mercs and thralls) · build, upgrade, research (base)
- * small: unknown (any Unknown gained: quest, Inn, Market) · identify (a relic Unknown revealed) · place (relic placed, base)
+ * small: unknown (any Unknown gained: quest, Inn, Market) · identify (a relic Unknown revealed) · place (a relic given to a unit from the stock, base)
  *        · enthrall (roster: a captive broken into a thrall, D-0857) · winOver (a captive won over into a merc, D-0857) · toPens (a thrall sent back to the pens, D-0857)
  *        · starUp (roster: a skill raised ½★, D-0474)
  * other: boost (base: an output boost copy, D-0453; not counted as progress by the bench: an endless buy) · dismiss, death, leave (roster: a merc left over Food or Drink, D-0426, D-0449), sell, buy (quest), contract (an accepted Supply offer, a resolved Merc loan: contracts)
@@ -221,7 +221,7 @@ export interface WeekLog {
   moraleMax: number;       // highest merc Morale
   moraleUp: number;        // units whose Morale (Terror) rose this week: balance.md §2's small event "any merc's Morale above last week's"
   starAvg: number;         // mean merc star, the readout (best skill star, D-0464 item 2): the roster's quality over time
-  relicsPlaced: number;    // relics in open slots
+  relicsPlaced: number;    // D-1179: relics held by units
   goodsMade: number;       // total units made this week
   goodsUsed: number;       // total units used this week (piles: stock above 20 weeks of use)
   stockUnits: number;      // total units in stock after the week

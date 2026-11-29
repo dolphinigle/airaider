@@ -10,13 +10,13 @@
 import { T5_NODE } from '../factions/keys';
 import { P } from '../params';
 import { BUILDINGS, GOODS, JOBS, type JobDef, NEEDS, NEED_GLYPH, RESEARCH, RESEARCH_NODES, RESOURCE_GLYPH, goodGlyph, needName, parentsMet } from '../data';
-import { BUILDING_NAMES_DATA, RELIC_NAME, type BuildingNames } from '../data/names';
+import { BUILDING_NAMES_DATA, type BuildingNames } from '../data/names';
 import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialUnits, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
-import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen, topUpFor } from '../base/actions';
+import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, researchId, researchOpen, topUpFor } from '../base/actions';
 import { topUpGoodsText, type TopUpGood } from '../base/stall';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, relicNodeCost, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIQUARY, SKILL_NOTICE, TYPE_NOTICE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { goodsMult } from '../base/wp';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
@@ -61,6 +61,7 @@ export function goalsOf(name: string): Goal[] {
   if (isPrestigeBuilding(name)) return ['Prestige'];
   if (isProduction(name)) return ['Goods'];
   if (name === 'Inn' || name === 'Dormitory' || name === 'Prison') return ['Recruits'];
+  if (name === RELIQUARY) return ['Prestige']; // D-1179: its relics' Prestige and effects (Claude's: the goal its tickets serve)
   if (QUEST_BUILDINGS.includes(name)) return ['Quests'];
   return [];
 }
@@ -80,6 +81,7 @@ export interface KeyInfo { kind: KeyKind; label: string; icon: string; unit: str
 const SERVICE_KEY: Record<string, Omit<KeyInfo, 'kind'>> = {
   'War Room': { label: 'quest pay', icon: '🪙', unit: '% more' }, // D-1019: its Effectiveness raises the reward budget
   Inn: { label: 'recruit ★', icon: '⭐', unit: 'on average' },
+  Reliquary: { label: 'relic ★', icon: '⭐', unit: 'on average' }, // D-1179: its relic ticket's mean star
   Market: { label: 'goods', icon: '🛒', unit: 'kinds on the stall' }, // D-1138: the stall sells goods only
   'Training Ground': { label: 'XP', icon: '✦', unit: 'a student a week' },
   'Training Pit': { label: 'XP', icon: '✦', unit: 'a captive a week' },
@@ -104,6 +106,7 @@ function serviceValue(s: GameState, name: string): number {
     case 'War Room': return Math.round(buildingEff(p, 'War Room') * 100);
     case 'Inn': return r1(meanTicketStar('recruit', ticketIr(p, 'Inn'))); // D-1099 point 5: the ticket's mean star at its Effectiveness
     case 'Captive Market': return r1(meanTicketStar('captive', ticketIr(p, 'Captive Market')));
+    case RELIQUARY: return r1(meanTicketStar('relic', ticketIr(p, RELIQUARY))); // D-1179: its relic ticket's mean star
     case 'Market': return stallFamilies(p).filter(f => f.open).reduce((a, f) => a + f.goods.length, 0); // D-1138: the goods kinds the stall sells
     case 'Training Ground': {
       const away = new Set(awayNow(s)), ts = trainersOf(s).filter(m => !away.has(m.id));
@@ -316,7 +319,6 @@ const nodeIcon = (name: string, n: NodeDef): string => {
   if (n.kind === 'tier') return namesOf(name).icon;
   if (n.kind === 'slot' || n.id === PLACE_NODE) return n.kind === 'slot' && JOBS[name]![n.job!]!.kind === 'patient' ? '🛏️' : '👤';
   if (n.kind === 'room') return name === 'Dormitory' ? RESOURCE_GLYPH.room : RESOURCE_GLYPH.cell;
-  if (n.kind === 'relic') return '🏺';
   if (n.kind === 'yield') return goodGlyph(n.good!);
   if (n.consumes?.length) return goodGlyph(n.consumes[0]!);
   if (n.item) return NEED_GLYPH[n.item] ?? '✨';
@@ -367,7 +369,6 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       const now = placesNow(name, n, b), word = name === 'Dormitory' ? 'room' : 'cell';
       return { effect: e('place', 'housing', 1, 'places'), line: `+1 ${word} (${now} → ${now + 1})` };
     }
-    case 'relic': return { effect: e('special', 'housing', 0, ''), line: `each ${name === 'Dormitory' ? 'room' : 'cell'} holds a relic` };
     case 'yield': { // D-0552: a gated good says so ("Needs Cooking 3")
       const gate = tileGate(name, n.good!), sk = JOBS[name]?.find(j => j.kind === 'worker')?.skill;
       return { effect: e('opens', `good:${n.good}`, 0, ''), line: `also ${nm.verb ?? 'makes'} ${n.good}${gate > 1 && sk ? ` · Needs ${sk} ${gate}` : ''}` };
@@ -390,6 +391,11 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
           : at === 0 ? `tick genders, and a race once its faction sends its search blueprint: a ${noun} leans to one ${timesText('likely')}, on its own ${noun}s or every ${noun} Unknown; free, no Prestige`
           : `the Kin leans can be ${KIN_STRENGTHS.slice(0, at + 1).map(([, k]) => `${Math.round(P.tickets.strength[k] * 100)}%`).join(' or ')}; no Prestige`;
         return { effect: e('special', 'building', 0, ''), line };
+      }
+      // D-1179: the Reliquary's Type and Skill notices, a free Likely lean on its own relic Unknowns
+      if (name === RELIQUARY && (n.id === TYPE_NOTICE || n.id === SKILL_NOTICE)) {
+        const odds = timesText(P.relic.noticeStrength);
+        return { effect: e('special', 'building', 0, ''), line: n.id === TYPE_NOTICE ? `name a Type: each relic it brings is of it ${odds}, free` : `name a skill: each relic it brings has it as its Skill quality ${odds}, free` };
       }
       // D-0929, D-0931: the portions node raises how far each good's spending bar goes on the Needs screen
       if (NEED_OF[name] && /^special:portions\d$/.test(n.id)) return { effect: e('special', 'building', 0, ''), line: `each ${needName(NEED_OF[name])} good's bar on the Needs screen goes up to tier ${n.tier}: a raised good draws tier ${n.tier}'s portion and gives tier ${n.tier}'s points` };
@@ -616,23 +622,6 @@ function buildLine(name: string): string {
   return cardLine(name);
 }
 
-// ------------------------------------------------------------ the relic-slot research (one node, in the Prestige lane)
-
-export function relicNode(s: GameState): RNode {
-  const c = relicNodeCost(), owned = s.base.relicSlots, ready = relicNodeReady(s), sh = shortOf(s, c);
-  const n: RNode = {
-    key: 'relic', building: '', branch: 'research', row: 0, name: RELIC_NAME.name, icon: '🏺', tier: null, flavour: RELIC_NAME.flavour,
-    effect: { lever: 'special', scope: 'building', amount: 0, unit: '', cond: null, opens: [], raises: [] }, line: 'every building holds a relic',
-    state: owned ? 'owned' : 'locked', repeat: false, copies: owned ? 1 : 0, max: 1, cost: owned ? null : c, chips: owned ? [] : costView(s, c),
-    choice: null, cmd: { t: 'research', building: RELIC_NODE }, gate: null, why: [], note: null, sources: [], idle: false, goals: ['Prestige'], recipes: [], recipeLine: '',
-  };
-  if (owned) return n;
-  if (!ready) { n.gate = 'once any building reaches tier 2'; n.why = ['Raise any building to tier 2 first']; } // relicNodeReady: a building at tier 2 (was worded as its first named step)
-  else if (sh.length) { n.state = 'short'; n.why = shortWhy(s, c); }
-  else { n.state = 'ready'; n.choice = 'rsrelic'; }
-  return n;
-}
-
 /** D-0549: the paid Auto tiles research (gold only, one node, in the Production lane). */
 export function autoNode(s: GameState): RNode {
   const c = autoNodeCost(), owned = !!s.base.autoTiles, ready = autoNodeReady(s), sh = shortOf(s, c);
@@ -649,8 +638,8 @@ export function autoNode(s: GameState): RNode {
   return n;
 }
 /** The research nodes that belong to no building: the relic slots (Prestige lane) and Auto tiles (Production lane). */
-export const globalNodes = (s: GameState): RNode[] => [relicNode(s), autoNode(s)];
-export const GLOBAL_LANE: Record<string, string> = { relic: 'Prestige', auto: 'Production' };
+export const globalNodes = (s: GameState): RNode[] => [autoNode(s)]; // D-1179: no Relic slots research
+export const GLOBAL_LANE: Record<string, string> = { auto: 'Production' };
 
 // ------------------------------------------------------------ the research map, the rail and what is ready
 
@@ -859,7 +848,7 @@ export function upkeep(s: GameState): UpkeepRow[] {
   return s.base.prestige.entries.map((e, i): UpkeepRow => {
     const node = e.node?.split('#')[0], copy = e.node?.split('#')[1];
     const def = node && e.building ? treeOf(e.building).find(n => n.id === node) : undefined;
-    const name = e.kind === 'research' ? `Research ${e.building}` : e.node === RELIC_NODE ? RELIC_NAME.name : def ? `${nodeName(e.building, def)}${copy ? ` ${Number(copy) + 1}` : ''}` : e.label;
+    const name = e.kind === 'research' ? `Research ${e.building}` : def ? `${nodeName(e.building, def)}${copy ? ` ${Number(copy) + 1}` : ''}` : e.label;
     const on = e.disabled && prestigeCovers(e.cost, free);
     return {
       id: e.id, index: i + 1, name, building: e.building, icon: e.building ? namesOf(e.building).icon : '🏺', cost: e.cost, eff: e.eff, disabled: e.disabled,

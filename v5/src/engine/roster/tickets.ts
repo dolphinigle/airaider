@@ -239,7 +239,7 @@ export const leanResultsText = (ls: readonly LeanResult[] | undefined): string =
   ls?.length ? ls.map(l => leanResultText(l)).join(' · ') : 'no leans';
 /** A ticket for every list: its line and its leans as data ("Stranger (recruit) ★★: a drifter [● Guaranteed 2★ Doctor 🩺]"). */
 /** Where an Unknown came from, in words for both UIs ("from the Inn"). */
-export const TICKET_FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize', captiveMarket: 'the Captive Market', contract: 'a request', faction: 'a faction' }; // D-1122: a faction's free-lane unit or value-lane pull
+export const TICKET_FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize', captiveMarket: 'the Captive Market', contract: 'a request', faction: 'a faction', reliquary: 'the Reliquary' }; // D-1122: a faction's free-lane unit or value-lane pull
 export const ticketFrom = (t: Pick<Ticket, 'from'>): string => TICKET_FROM[t.from] ?? t.from;
 export const ticketShown = (t: Pick<Ticket, 'text' | 'leans'> & Partial<Pick<Ticket, 'kind' | 'value'>>): string =>
   `${t.text}${t.kind === 'relic' && t.value != null ? ` (Value ${STAR_NUM(valueStar(t.value))}, ${t.value} gold)` : ''} [${leansText(t.leans)}]`; // relics.md section 1: a relic's Value shows on its ticket

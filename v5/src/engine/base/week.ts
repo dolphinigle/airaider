@@ -6,14 +6,13 @@ import { P } from '../params';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, needName, type LeaveNeed } from '../data';
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, PrestigeDetail, TilePlan, WorkLine, Wp } from '../types';
 import { allUnits, round1 } from '../util';
-import { injuryFee, injuryLabel, overLost, supported, valueBonus, worstInjury } from '../roster';
+import { injuryFee, injuryLabel, overLost, supported, typeFit, valueBonus, worstInjury } from '../roster';
 import { drainMult, needFree, outputMult } from '../events/read';
 import { loanedOut } from '../contracts/read';
 import { haltsGood } from '../calendar';
 import { RATION_GOOD } from '../stock';
 import {
-  activeNodes, activeSlots, applyEff, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
-  slotWants, nodeEffs, workJob,
+  activeNodes, activeSlots, applyEff, holderOf, jobsOf, prestigeInUse, relicHolders, relicOf, relicsInUse, relicWorks, nodeEffs, workJob,
 } from './rules';
 import { TRAINING, lessonLines } from './training';
 import { PIT } from '../roster';
@@ -187,19 +186,16 @@ function heal(s: GameState, b: BuildingState, id: string, ev: GameEvent[]): Work
 /** A Prestige building's unique-bonus stat (prestige.md table; the Salon and Zoo have none in v5, D-0300). */
 function bonusStat(s: GameState, name: string): number | null {
   const avg = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
-  // prestige.md (D-0427, D-0428, D-1022, Claude's reading): the Colosseum reads the star of the relics in the thralls' cells, the Armory
-  // that of the relics in the mercs' rooms (D-1178: was their Craftsmanship); a unit with no relic there counts 0
-  const homeCraft = (m: Merc): number => {
-    const kind = m.thrall ? 'cell' : 'room', i = s.base.buildings[m.thrall ? PRISON : 'Dormitory']?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
-    const r = i >= 0 && slotOpen(s, { kind, index: i }) ? relicIn(s, { kind, index: i }) : undefined;
-    return r?.star ?? 0;
-  };
+  // prestige.md (D-0427, D-0428, D-1022, Claude's reading): the Colosseum reads the star of the relics the thralls hold, the Armory that of
+  // the relics the mercs hold (D-1179: was in their cells and rooms); a unit with no working relic counts 0
+  const inUse = new Map(relicsInUse(s).map(r => [r.holder!, r.star]));
+  const homeCraft = (m: Merc): number => inUse.get(m.id) ?? 0;
   switch (name) {
     case 'Library': return prestigeInUse(s); // prestige.md Open details: "Prestige spent" is Prestige in use
     case 'Colosseum': return avg(s.roster.thralls.map(homeCraft));
     case 'Armory': return avg(s.roster.mercs.map(homeCraft));
-    case 'Museum': { // average quality of relics in use; an empty open slot counts 0
-      const slots = openSlotCount(s);
+    case 'Museum': { // average star of the relics in use; D-1179: over every unit that can hold one (one holding none counts 0)
+      const slots = relicHolders(s).length;
       return slots ? relicsInUse(s).reduce((a, r) => a + r.star, 0) / slots : 0;
     }
     case 'Garden': return Object.entries(s.base.flows).reduce((a, [g, f]) => a + f.made * goodValue(g), 0);
@@ -209,14 +205,6 @@ function bonusStat(s: GameState, name: string): number | null {
     }
     default: return null;
   }
-}
-function openSlotCount(s: GameState): number {
-  let n = 0;
-  for (const b of Object.values(s.base.buildings)) {
-    if (slotOpen(s, { kind: 'building', building: b.name })) n++;
-    b.rooms.forEach((_, i) => { if (slotOpen(s, { kind: b.name === 'Dormitory' ? 'room' : 'cell', index: i })) n++; });
-  }
-  return n;
 }
 
 /**
@@ -237,15 +225,11 @@ export function prestigeContributions(s: GameState, wps: Record<string, Wp> = s.
   const src: Record<string, number> = {
     ...(pr.perBuilding ? { buildings: bs.length * pr.perBuilding } : {}), // D-0363: no blanket Prestige for a standing building (perBuilding 0); a tuning run may set it back
     // D-0606: no source for the upgrades owned (the blanket Prestige an upgrade is removed)
-    relics: relicsInUse(s).reduce((a, r) => a + r.star * pr.perRelicStar * slotEff(s, r.slot!), 0), // balance.md: a placed relic gives its star (× its slot node's efficiency, D-0292)
+    relics: relicsInUse(s).reduce((a, r) => a + r.star * pr.perRelicStar, 0), // balance.md: a held relic gives its star (D-1179: once it works, whatever its Type)
   };
   const details: Record<string, PrestigeDetail[]> = {
     ...(pr.perBuilding ? { buildings: bs.map(b => ({ id: b.name, name: b.name, amount: pr.perBuilding })) } : {}),
-    relics: relicsInUse(s).map(r => {
-      const slot = r.slot!;
-      const where = slot.kind === 'building' ? slot.building : `${slot.kind === 'room' ? 'Dormitory room' : `${PRISON} cell`} ${slot.index + 1}`;
-      return { id: r.id, name: `${r.name} · ${where}`, amount: r.star * pr.perRelicStar * slotEff(s, slot) };
-    }),
+    relics: relicsInUse(s).map(r => ({ id: r.id, name: `${r.name} · ${holderOf(s, r)?.name ?? ''}`, amount: r.star * pr.perRelicStar })),
   };
   for (const b of bs) {
     if (!isPrestigeBuilding(b.name)) continue;
@@ -611,20 +595,17 @@ export function moraleLevelFor(morale: number, table: number[] = P.morale.forLev
   return lv;
 }
 
-/** A room's (cell's) relic adds its slot score x the per-point rate to its occupant (balance.md; mercs.md "What the score does").
- *  D-1063: the cell relic mirrors the room relic, Terror for Morale: P.morale.cellRelicPerPoint. */
-export function roomRelicMorale(s: GameState, u: Merc): number {
-  const h = s.base.buildings[u.thrall ? PRISON : 'Dormitory'];
-  const i = h?.rooms.findIndex(r => r.occupant === u.id) ?? -1;
-  if (i < 0) return 0;
-  const slot = { kind: u.thrall ? 'cell' : 'room', index: i } as const;
-  const r = slotOpen(s, slot) ? relicIn(s, slot) : undefined;
-  // D-0292: × its node's efficiency; relics.md section 4: the score's Morale (Terror) x Value's small bonus (D-1096 point 14)
-  return r ? slotScore(r, slotWants(s, slot)) * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) * valueBonus(r) * slotEff(s, slot) : 0;
+/** D-1179 (balance.md; mercs.md "What the score does"): the relic a unit holds adds its star x the per-point rate to its Morale (a thrall's
+ *  Terror, D-1063: P.morale.cellRelicPerPoint), x Value's small bonus (D-1096 point 14) and x its Type fit (half off its Type), once it works.
+ *  Claude's reading: the star (its rarity) stands for the old slot score, as the paper's anchors read it (a 3★ relic, 3). */
+export function relicMorale(s: GameState, u: Merc): number {
+  const r = relicOf(s, u.id);
+  if (!r || !relicWorks(s, r)) return 0;
+  return r.star * (u.thrall ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) * valueBonus(r) * typeFit(u, r);
 }
 
 /**
- * Step 5 (D-0291, D-0299, D-0300): Morale (a thrall's Terror) = the sum of its need (dread) scores + its room relic; mercs add
+ * Step 5 (D-0291, D-0299, D-0300): Morale (a thrall's Terror) = the sum of its need (dread) scores + its relic (D-1179); mercs add
  * their traits (D-0298) and lose P.morale.unmetPenalty for each basic need this week left unmet (D-0546, consumeNeeds' `unmet`:
  * Food at zero Food Morale, a ration eaten before the Mess Hall serves included, D-0307, D-0456 item 2; Drink, Hygiene, Clothing
  * when the merc got none of their goods), and add their Morale moodlets (D-1123). moraleLevel = the highest level that score supports (it caps every trained skill, D-0298).
@@ -645,7 +626,7 @@ export function setMorale(s: GameState, ev: GameEvent[]): void {
   syncOver(s); // D-0840: the week's leavers and rungs paid move the overage before the levels are read
   const held = weekControlShare(s); // D-1063: the thralls' Terror at Control / their summed Defiance (at most 1)
   for (const m of allUnits(s)) {
-    let v = Object.values(m.needs).reduce((a, b) => a + b, 0) + roomRelicMorale(s, m);
+    let v = Object.values(m.needs).reduce((a, b) => a + b, 0) + relicMorale(s, m);
     if (!m.thrall) {
       v += traitMoraleOf(m);
       v += unmetMorale(m).reduce((a, x) => a + x.v, 0);

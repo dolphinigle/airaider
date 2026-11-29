@@ -1,5 +1,5 @@
 // engine/inventory/combine.ts: the Warehouse's combinator (D-0968, D-0972; the Inventory System artifact "Relic combining", approved).
-// A tier-3 Warehouse upgrade with two places of its own (apart from any relic slot). The player puts two loose relics on them; as
+// A tier-3 Warehouse upgrade with two places of its own. The player puts two loose relics on them; as
 // the week resolves (step 3c) they combine into one new relic and both are used up, for gold in proportion to the
 // two relics' average sale value. At most one a week. The new relic takes the Type of one of the two at random, its value rolled
 // between the two relics' values (D-1097 point 7; uniform, Claude's), 2-4 qualities from the two relics' pool (D-1178: no traits,
@@ -24,9 +24,9 @@ export const combinatorOpen = (s: GameState): boolean => {
 /** D-0972: the combine's gold: P.inventory.combineGold x the two relics' average sale value (relics.md section 5: the Market's price). */
 export const combineCost = (a: Relic, b: Relic): number => Math.round(P.inventory.combineGold * (marketPrice(a) + marketPrice(b)) / 2);
 
-/** The relics on the combinator that are still loose and held (a relic placed or sold since leaves it). */
+/** The relics on the combinator that are still loose and owned (a relic given to a unit or sold since leaves it). */
 function onIt(s: GameState): Relic[] {
-  return (s.inv?.combine ?? []).map(id => s.roster.relics.find(x => x.id === id)).filter((x): x is Relic => !!x && !x.slot);
+  return (s.inv?.combine ?? []).map(id => s.roster.relics.find(x => x.id === id)).filter((x): x is Relic => !!x && !x.holder);
 }
 export interface CombineView { open: boolean; relics: Relic[]; cost: number | null; why: string | null }
 /** The combinator as both UIs show it: its relics, the gold it will take and why it won't combine this week. */
@@ -41,7 +41,7 @@ export function combineChoices(s: GameState): Choice[] {
   if (!combinatorOpen(s)) return [];
   const on = onIt(s), out: Choice[] = [];
   for (const x of on) out.push({ id: `wcx${idNum(x.id)}`, label: `Take ${x.name} off the combinator`, group: 'combine', cmd: { t: 'combine', relic: x.id, on: false } });
-  if (on.length < 2) for (const x of s.roster.relics.filter(r => !r.slot && !on.includes(r))) out.push({ id: `wc${idNum(x.id)}`, label: `Put ${x.name} (${x.type}, ${valueText(x)}) on the combinator`, group: 'combine', cmd: { t: 'combine', relic: x.id, on: true } });
+  if (on.length < 2) for (const x of s.roster.relics.filter(r => !r.holder && !on.includes(r))) out.push({ id: `wc${idNum(x.id)}`, label: `Put ${x.name} (${x.type}, ${valueText(x)}) on the combinator`, group: 'combine', cmd: { t: 'combine', relic: x.id, on: true } });
   return out;
 }
 
@@ -50,7 +50,7 @@ export function applyCombine(s: GameState, cmd: Extract<InventoryCommand, { t: '
   const v = (s.inv ??= { stacks: [], uses: 0, got: [] }), on = onIt(s).map(x => x.id), x = s.roster.relics.find(r => r.id === cmd.relic);
   if (!x) return err(ev, 'No such relic.');
   if (cmd.on) {
-    if (x.slot || on.includes(x.id) || on.length >= 2) return err(ev, `${x.name} can't go on the combinator.`);
+    if (x.holder || on.includes(x.id) || on.length >= 2) return err(ev, `${x.name} can't go on the combinator.`);
     v.combine = [...on, x.id];
   } else v.combine = on.filter(id => id !== x.id);
   ev.push({ t: 'info', text: cmd.on ? `${x.name} is on the combinator${v.combine.length === 2 ? ': the two combine as the week ends' : ''}.` : `${x.name} is off the combinator.` });
@@ -73,7 +73,7 @@ export function combineWeek(s: GameState, ev: GameEvent[]): string[] {
   const qualities = shuffle(r, [...pool.values()]).slice(0, Math.min(pool.size, int(r, qlo, qhi)));
   const id = newId(s, 'r'), lead = qualities.find(q => q.group === 'Style')?.value ?? qualities.find(q => q.group === 'Element')?.value ?? null;
   const relic: Relic = {
-    id, name: relicName(s, id, type, lead), type, subtype: relicSubtype(s, id, type), star: Math.floor((a.star + b.star)) / 2, value, qualities, slot: null,
+    id, name: relicName(s, id, type, lead), type, subtype: relicSubtype(s, id, type), star: Math.floor((a.star + b.star)) / 2, value, qualities, holder: null,
     text: `Combined from ${a.name} and ${b.name}.`, found: { week: s.week },
   };
   const ahead = v.combineAhead;

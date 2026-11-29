@@ -614,7 +614,7 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     xpBlocked: ms.filter(m => xpBar(m).blocked).length,
     moraleAvg: avg(ms.map(m => m.morale)), moraleLevelAvg: avg(ms.map(m => supported(m))), moraleMax: ms.length ? Math.max(...ms.map(m => m.morale)) : 0,
     moraleUp: r.morale.filter(m => m.after > m.before + 1e-9).length, starAvg: avg(ms.map(unitStar)), // D-0464 item 2: the readout (best skill star)
-    relicsPlaced: s.roster.relics.filter(x => x.slot).length,
+    relicsPlaced: s.roster.relics.filter(x => x.holder).length, // D-1179: relics held by units
     goodsMade: Object.values(r.made).reduce((a, b) => a + b, 0), goodsUsed: Object.values(r.used).reduce((a, b) => a + b, 0),
     stockUnits: Object.values(s.stock).reduce((a, b) => a + b, 0), wages: r.wages, treatment: r.treatment ?? 0,
     quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '', gold: run.paid ?? run.banked.gold, ...(run.items ? { items: Object.keys(run.items).length, right: run.right ?? 0 } : {}), ...(run.quest.elite ? { elite: run.quest.elite } : {}) } : null, // D-0600: gold, the rich quest's yardstick

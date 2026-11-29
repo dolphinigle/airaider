@@ -9,7 +9,7 @@ import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_TEXT, MOD_ANSWERS, itemGlyph, type Bat
 import type { Choice, GameEvent, GameState, Merc, Quest } from '../types';
 import { err, findMerc } from '../util';
 import { attackOf } from '../roster';
-import { activeNodes, activeTier, buildingRelicMod, goodValue } from '../base';
+import { activeNodes, activeTier, goodValue } from '../base';
 import { madeAt } from '../stock';
 
 const EPS = 1e-9;
@@ -19,7 +19,7 @@ export const arsenalOpen = (s: GameState): boolean => !!s.base.buildings[P.items
 /** D-0978: the Arsenal's effectiveness E: 1 + P.items.tierStep a tier step (a dark step counts as not reached); 1 without one. */
 export function arsenalE(s: GameState): number {
   const b = s.base.buildings[P.items.building];
-  return b ? 1 + P.items.tierStep * (activeTier(activeNodes(s, b)) - 1) + buildingRelicMod(s, b.name) : 1; // D-1069: its relic slot
+  return b ? 1 + P.items.tierStep * (activeTier(activeNodes(s, b)) - 1) : 1; // D-1179: no relic slot (was D-1069's)
 }
 /** The Arsenal upgrades bought (their special labels): each unlocks its item or group. */
 function unlockedLabels(s: GameState): Set<string> {

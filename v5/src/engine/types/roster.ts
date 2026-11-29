@@ -2,7 +2,6 @@
 // relics (D-1178: a relic drops finished). Rules: docs/design/mercs.md; tickets: quests.md; relics: relics.md.
 
 import type { AbilityModName, Attr, BattleSkill, DamageType, InjuryKind, QualityGroup, RelicType, SkillName, TraitKind, WorkSkill } from '../data/content';
-import type { RelicSlotRef, Want } from './base';
 import type { BarkOn, SkillXpWhy } from './core';
 import type { GoneCard } from './chronicle';
 import type { Moodlet, Orientation } from './relations';
@@ -72,9 +71,8 @@ export interface Merc {
   unmet?: string[];        // D-0546: the basic needs last week left unmet (P.morale.unmetPenalty's keys; consumeNeeds sets it, setMorale reads it); mercs only
   moraleLevel: number;     // the highest level that score supports: caps every trained skill (D-0298)
   over?: number;           // D-0840: the levels the company's manpower overage takes off what that score supports (a derived read of the roster and the limit kept by base's syncOver after every step; absent within the limit; never on a captive)
-  wants: Want[];           // its room's (cell's) relic wants (D-0299)
-  roomAsk: RelicType[];    // D-0427: the one Type its room's (a thrall's cell's) relic slot takes (D-0589); dealt when made (D-0431)
-  worn?: WornEffect | null; // D-1022: what its room's (a thrall's cell's) relic adds to its skills and attributes, a derived read of Relic.slot kept by base's syncWorn after every step
+  relicType: RelicType;    // D-1179: the relic Type it wants, dealt when made (a merc one of the six, a thrall Metalwork, Clothing or Furniture); another Type works at half
+  worn?: WornEffect | null; // D-1022, D-1179: what the relic it holds adds to its skills and attributes (x 0.5 off its Type), a derived read of Relic.holder kept by base's syncWorn after every step
   speech?: string;         // D-0358: optional phrasing habit; empty means ordinary speech
   speechExamples?: string[]; // D-0361: two distinct short remarks
   barks?: Partial<Record<BarkOn, string[]>>; // D-0625, D-0626: two lines each for being given a job, sent on a quest, given a relic (the recruit call); absent or empty: the stock lines
@@ -102,11 +100,11 @@ export interface Merc {
 
 /**
  * D-1022 (was the equipped relic's, D-0431): the effect of a unit's room (cell) relic on it: a Skill quality raises that skill's
- * working level, an Attribute quality that attribute (P.slots, no cap). Derived from the relic placed in its room's or cell's slot;
- * never edited by hand (Relic.slot stays the one record of where a relic sits).
+ * working level, an Attribute quality that attribute (P.slots, no cap). D-1179: derived from the relic the unit holds once it works,
+ * x its Type fit; never edited by hand (Relic.holder stays the one record of who holds a relic).
  */
 /** D-0457: the effect, every value in whole tenths (a skill's level +0.4 is 4, an attribute's +0.5 is 5). */
-/** A room relic's effect: work skills in tenths of a level, attributes in tenths; `fight` a Combat or Magic quality's Effectiveness on that class's fight damage (E-0387). */
+/** A held relic's effect: work skills in tenths of a level, attributes in tenths; `fight` a Combat or Magic quality's Effectiveness on that class's fight damage (E-0387). */
 export interface WornEffect { relic: string; skills: Partial<Record<SkillName, number>>; attrs: Partial<Record<Attr, number>>; fight?: Partial<Record<BattleSkill, number>> }
 
 /** D-0298 steps 3–6, D-0299: the reveal's rolls and deals, kept so the AI's picks rebuild the skills without the game's rng. */
@@ -115,7 +113,6 @@ export interface MercDeal {
   work: SkillName[]; workN: number;     // non-battle deal, and how many the merc takes from it
   battle: BattleSkill[]; battleN: number; // battle deal, and how many
   workStars: number[]; battleStars: number[]; // the free slots' rolled stars (the wild's first), handed to the picks; a lean's skill keeps its own (D-0466: outside the deal)
-  styles: string[];        // the room's Style deal (the first is the engine's pick)
   picked: { work: SkillName[]; battle: BattleSkill[] }; // the picks standing now (the engine's, or the AI's once its reply lands)
 }
 
@@ -147,7 +144,7 @@ export interface Ticket {
   level: number;
   leans: Lean[];           // D-0466: rolled first; the reveal keeps them (a floor for a starred lean that applies)
   text: string;            // the kind and star prefix and the flavor line (the AI's or the templates'); never a fact the leans lack (D-0467)
-  from: 'inn' | 'quest' | 'market' | 'start' | 'prestige' | 'captiveMarket' | 'contract' | 'faction'; // captiveMarket: D-1068's candidate // contract: a request's loot (D-1097 point 14)
+  from: 'inn' | 'quest' | 'market' | 'start' | 'prestige' | 'captiveMarket' | 'contract' | 'faction' | 'reliquary'; // captiveMarket: D-1068's candidate // contract: a request's loot (D-1097 point 14) // reliquary: D-1179
   week: number;
   value?: number;          // D-1098 point 24: a relic ticket from loot carries the budget it took as its value (relics.md: its Value quality)
   faction?: string;        // D-1137: a faction reward's unit ticket (a lane's gift, a faction pull): its unit leans the faction's traits and backgrounds
@@ -172,7 +169,8 @@ export interface Relic {
   value: number;           // its intrinsic value (the ticket's, whole, D-1178): its price and its Value quality
   qualities: Quality[];    // 1-2 found (Element, Style, Attribute, at most one a group) + one Skill quality; each works at its own stars
   leans?: LeanResult[];    // D-0466: its ticket's leans as given, with their rolls (absent: a relic made with no ticket)
-  slot: RelicSlotRef | null; // where it sits: the ONE source of truth for relic placement (base's relicIn reads it)
+  holder: string | null;   // D-1179: the unit holding it (null: in the stock): the ONE source of truth for who holds a relic (base's relicOf reads it)
+  given?: number;          // D-1179: the week it was given; it works from the next week's start (base's relicWorks)
   text: string;            // its ticket's line (D-0304: the reveal never contradicts it), or the AI's flavor line
   found?: { week: number }; // D-0630: the week it was found (the report's rare-relic note); absent for a prize
 }
@@ -190,7 +188,7 @@ export interface RosterState {
   tickets: Ticket[];       // Unknowns not yet revealed
   hidden?: Record<string, Merc>; // D-0721 part 3: a unit ticket's recruit, rolled before the reveal (its AI calls asked then), by ticket id; never shown
   met: Merc[];             // revealed Strangers waiting for hire / keep / pass (a captive one, captive: true, also sells)
-  relics: Relic[];         // every relic owned, placed or not (Stock screen)
+  relics: Relic[];         // every relic owned, held or in the stock
   ward?: Ward | null;      // D-0857, D-0859: the Captive Yard's Warden and captive locked at work (absent or null: the Captive place is empty)
   fallen: GoneCard[];      // D-1121: every unit that went (merc, thrall, captive from the pens) keeps a card; D-0426: 'hunger', a merc who left over Food, D-0449: 'thirst', over Drink (not deaths)
 }

@@ -15,7 +15,7 @@ import { GOODS, type SkillName } from '../data';
 import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, OfferKind, Relic, RelicOffer, SupplyOffer } from '../types';
 import { chance, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
-import { activeNodes, activeTier, buildingEff, dropLessons, goodValue, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
+import { activeNodes, activeTier, buildingEff, dropLessons, goodValue, holderOf, homeJobsOf, lessonsOf, ownGoods, resting, unlockedGoods } from '../base';
 import { worldLevel, worldSquad } from '../quest/board';
 import { isLocked, baseLevel, captivePrice, gainSkillXp, goneCard, organicXp, pensOpen, thingPrice } from '../roster';
 import { OFFICE, loansOf, offerById } from './read';
@@ -324,12 +324,12 @@ export function contractsChoices(s: GameState): Choice[] {
           preview: { gold: p.gold, total: p.total, captive: c.id, worth: captivePrice(c) },
         });
       }
-    } else if (o.kind === 'relic') { // D-1137: sell a relic with the Style, for good; a placed one leaves its slot
+    } else if (o.kind === 'relic') { // D-1137: sell a relic with the Style, for good; D-1179: a held one comes off its unit
       for (const x of relicOfferMatches(s, o)) {
-        const p = salePay(o, thingPrice(x)), where = x.slot ? slotName(s, x.slot) : null;
+        const p = salePay(o, thingPrice(x)), where = x.holder ? holderOf(s, x)?.name ?? null : null;
         out.push({
           id: `cr${n}r${idNum(x.id)}`, group: 'contracts', cmd: { t: 'offer', offer: o.id, relic: x.id },
-          label: `Sell ${x.name} (${x.type}, Style: ${o.style}) to ${o.client} for ${thingPrice(x)} gold (its worth)${pullWords(o) ? ` + ${pullWords(o)}` : ''}, for good${where ? `; it leaves ${where}` : ''}`,
+          label: `Sell ${x.name} (${x.type}, Style: ${o.style}) to ${o.client} for ${thingPrice(x)} gold (its worth)${pullWords(o) ? ` + ${pullWords(o)}` : ''}, for good${where ? `; it comes off ${where}` : ''}`,
           preview: { gold: p.gold, total: p.total, relic: x.id, worth: thingPrice(x), placedIn: where },
         });
       }
@@ -399,7 +399,7 @@ function sellToOffer(s: GameState, o: CaptiveOffer | RelicOffer, cmd: Extract<Co
     const x = relicOfferMatches(s, o).find(r => r.id === cmd.relic);
     if (!x) return err(ev, 'That relic does not fill this request.');
     name = x.name; price = thingPrice(x);
-    s.roster.relics = s.roster.relics.filter(r => r.id !== x.id); // for good; a placed relic leaves its slot with it (Relic.slot is the only record)
+    s.roster.relics = s.roster.relics.filter(r => r.id !== x.id); // for good; D-1179: a held relic comes off its unit with it (Relic.holder is the only record)
   }
   const gold = price + (o.pay?.gold ?? 0) + grantDrops(s, o.pay?.drops ?? [], ev);
   s.gold += gold;

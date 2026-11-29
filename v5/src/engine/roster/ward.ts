@@ -21,7 +21,7 @@ import { starText } from '../text';
 import { ORDER_SKILL, WARD_NODE, activeNodes, activeSlots, awayNow, evictUnit, freeCells, freeRooms, houseUnit, lessonFor, dropLessons, manpowerWarn, workerWp } from '../base';
 import { wpCtx } from '../base/wp';
 import { loanedOut } from '../contracts/read';
-import { dealAsk, effLevel, maxHp, topLevel, unitStar } from './index';
+import { dealRelicType, effLevel, maxHp, topLevel, unitStar } from './index';
 import { YARD, findCaptive, freePens } from './captives';
 
 const EPS = 1e-9;
@@ -167,13 +167,13 @@ function convert(s: GameState, c: Merc, order: WardOrder, warden: Merc | undefin
   if (!thrall) delete c.obedience;
   dropLessons(s, c.id);
   Object.assign(c, { thrall, level: topLevel(c), morale: 0, needs: {}, moraleLevel: 1, joined: s.week });
-  if (!thrall) c.roomAsk = dealAsk(seedRng(hash(`${s.seed}:winOver:${c.id}`)), 'room'); // a merc's room slot (a captive was made with a cell's ask); hashed, no s.rng draw
+  if (!thrall) c.relicType = dealRelicType(seedRng(hash(`${s.seed}:winOver:${c.id}`)), 'merc'); // D-1179: a merc's wanted relic Type (a captive was made with a thrall's); hashed, no s.rng draw
   c.hp = maxHp(c);
   (thrall ? ro.thralls : ro.mercs).push(c);
-  const outRelic = houseUnit(s, c.id, thrall);
+  houseUnit(s, c.id, thrall);
   ro.ward = null;
   tally(s, thrall ? 'enthrall' : 'winOver');
-  const text = `${warden?.name ?? 'The Warden'} ${thrall ? 'broke' : 'won over'} ${c.name}: ${thrall ? `a thrall in a cell (Lv ${c.level}, under Terror)` : `a merc in a Dormitory room (Lv ${c.level}, wage from next week)`}; the Captive place is free.${outRelic ? ` ${outRelic} does not fit the ${thrall ? "cell's" : "room's"} slot and goes back to the stock.` : ''}${over ? ` ${over}` : ''}`;
+  const text = `${warden?.name ?? 'The Warden'} ${thrall ? 'broke' : 'won over'} ${c.name}: ${thrall ? `a thrall in a cell (Lv ${c.level}, under Terror)` : `a merc in a Dormitory room (Lv ${c.level}, wage from next week)`}; the Captive place is free.${over ? ` ${over}` : ''}`;
   ev.push({ t: thrall ? 'enthrall' : 'winOver', unit: c.id, text });
   return text;
 }
@@ -214,12 +214,12 @@ export function wardWeek(s: GameState, away: string[], work: WorkLine[], ev: Gam
   return lines;
 }
 
-/** D-0857 point 1: a thrall back to the pens, free and at once: its skills, traits and Obedience kept; its cell, Job, lessons and cell relic (to the stock) freed. */
+/** D-0857 point 1: a thrall back to the pens, free and at once: its skills, traits and Obedience kept; its cell, Job, lessons and relic (D-1179: to the stock) freed. */
 function toPens(s: GameState, t: Merc, ev: GameEvent[]): void {
-  const ro = s.roster, q = s.base.buildings['Prison'], cell = q?.rooms.findIndex(r => r.occupant === t.id) ?? -1;
+  const ro = s.roster;
   evictUnit(s, t.id);
-  const relic = cell >= 0 ? ro.relics.find(r => r.slot?.kind === 'cell' && r.slot.index === cell) : undefined;
-  if (relic) relic.slot = null;
+  const relic = ro.relics.find(r => r.holder === t.id);
+  if (relic) { relic.holder = null; delete relic.given; }
   ro.thralls = ro.thralls.filter(x => x.id !== t.id);
   Object.assign(t, { thrall: false, captive: true, morale: 0, needs: {}, moraleLevel: 1, joined: s.week });
   t.obedience ??= { star: unitStar(t), level: 1, xp: 0 };
@@ -227,7 +227,7 @@ function toPens(s: GameState, t: Merc, ev: GameEvent[]): void {
   t.hp = maxHp(t);
   ro.pens.push(t);
   tally(s, 'toPens');
-  ev.push({ t: 'toPens', unit: t.id, text: `${t.name} goes back to the pens (${ro.pens.length}/${ro.pens.length + freePens(s)}): a captive again, its skills and traits kept.${relic ? ` ${relic.name} leaves the cell for the stock.` : ''}` });
+  ev.push({ t: 'toPens', unit: t.id, text: `${t.name} goes back to the pens (${ro.pens.length}/${ro.pens.length + freePens(s)}): a captive again, its skills and traits kept.${relic ? ` ${relic.name} goes back to the stock.` : ''}` });
 }
 
 /** Apply a ward command (already checked against choices()). */

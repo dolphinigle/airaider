@@ -92,6 +92,7 @@ export const P = {
     valueRows: [22, 166, 387, 804, 8014] as number[], // D-1096 point 51, D-1099 points 9 and 26, E-0383 (R75, Claude's reading): a Value star's row: the easy quest's whole reward at Lv 1 / 6 / 11 / 16, and 5★ a full nightmare reward at Lv 21, its whole budget (the paper's quest()); was [18, 135, 315, 655, 6569]
     foundCount: [50, 50],    // relics.md section 1 (E-0103 mock): a relic's found qualities (Element, Style, Attribute), 1 / 2 (weights; at least its applied quality leans); stars on the one curve from 1★ (D-0464), plus one Skill quality
     valueBonus: 0.03,        // relics.md section 4 (D-1096 point 14; linear below 5★, Claude's): a relic's effect x (1 + this a Value star), x1.15 at 5★
+    noticeStrength: 'likely' as 'likely', // D-1179 (D-1103 point 706): the Reliquary's Type and Skill notices lean its relic Unknowns at Likely (80%), free
   },
 
   // ------------------------------------------------------------ captives in the pens, thralls and mercs by the Warden (D-0428, D-0857; design/mercs.md "Captives", training.md; every number a placeholder for the balancer, BT-011)
@@ -625,8 +626,6 @@ export const P = {
     // D-0826 (the designer: "they should make humans more common in general, i think all of them are equally common"): how often each
     // race is dealt (the roll, a ticket's race lean, a Captive buyer's race ask); every race alike, so humans are 4 in 9
     raceWeight: { northerner: 1, westerner: 1, easterner: 1, southerner: 1, wolfkin: 1, catfolk: 1, elf: 1, dragonkin: 1, orc: 1 } as Record<string, number>,
-    wantRaceStyle: 0.5,      // mercs.md: a room's Style want is the merc's race's Style about half the time (D-0299)
-    wantSkillShare: 0.5,     // sketch: a room's quality want is a Skill this often, else an Element (D-0299, D-0303)
     // D-1138 (FT-049): the stall sells goods only, in any amount (base/stall.ts): the standing quantity, the week's wares, the plain Unknown's
     // chance and the Unknown markup are gone (marketStandingQty, marketGoodsQty, marketItemQty, marketNeedFrom, marketTicket, marketOwnGoods,
     // start.marketWares, quest.marketMarkup)
@@ -644,23 +643,21 @@ export const P = {
     wpGrowth: 1.6,           // D-0474: the same rise for the goods (4 WP of wood to 1½★ … 107 WP of iron or clay to 5★)
   },
 
-  // ------------------------------------------------------------ Type-gated relic slots (D-0427, D-1178; readings D-0431; D-1022: no equipped slot)
+  // ------------------------------------------------------------ a unit's one relic (D-1179; D-1022: the effect on the unit)
   slots: {
-    // D-0431 (Claude's reading), D-0589: a room's or cell's slot asks exactly one Type, dealt from its kind's list from s.rng when the unit
-    // is made. D-1178: a merc's room one of Furniture, Artwork, Literature, Baubles or Clothing, a thrall's cell Metalwork, Clothing or
-    // Furniture; a building's slot asks its table Type (data SLOT_TYPE), not dealt
-    askTypes: {
-      room: ['Furniture', 'Artwork', 'Literature', 'Baubles', 'Clothing'],
-      cell: ['Metalwork', 'Clothing', 'Furniture'],
-    } as Record<'room' | 'cell', readonly string[]>,
-    // D-1022 (was the equipped relic's, D-0431): a room's (cell's) relic's Skill quality raises that skill's working level on its
-    // unit (a skill it holds; Combat: Melee and Ranged, Magic: Magic and Spirit, D-0561 item 12) by this a star; an Attribute quality
-    // raises that attribute by this a star. No cap (D-1022). D-0457: whole tenths (skill +0.4 a star, attribute +0.5 a star)
+    // D-1179 (D-1103 point 700: "Each merc wants a Type"): the Type a unit wants, dealt from its kind's list from s.rng when it is made:
+    // a merc one of the six, a thrall Metalwork, Clothing or Furniture (D-1178's cell list)
+    wantTypes: {
+      merc: ['Furniture', 'Clothing', 'Metalwork', 'Baubles', 'Literature', 'Artwork'],
+      thrall: ['Metalwork', 'Clothing', 'Furniture'],
+    } as Record<'merc' | 'thrall', readonly string[]>,
+    // D-1022 (was the equipped relic's, D-0431): a held relic's Attribute quality raises that attribute on its unit by this a star (its Skill
+    // quality a skill's working level, roster roomSkillTenths). No cap (D-1022). D-0457: whole tenths (attribute +0.5 a star)
     attrPerStarTenths: 5,
-    // D-0432 (mercs.md: a building slot wants "its Job's skill, the Style its theme sets, and one random want"): the random
-    // want's groups. Never Style: the theme sets the slot's Style, and a theme replaces it
-    // D-1096 point 7 (relics.md section 4): a slot may ask the Value quality, one group among the others (Claude's: as likely as each)
-    buildingWantGroups: ['Element', 'Skill', 'Attribute', 'Value'] as readonly ('Element' | 'Skill' | 'Attribute' | 'Value')[],
+    // D-1179 (D-1103 point 704: "it should fit with 50% penalty cleary shown yea"): a relic of another Type than its unit wants works at this share
+    wrongType: 0.5,
+    // D-1179 (Claude's pick, D-1103 point 706): thralls hold relics from the Reliquary's tier 2 (mercs from its build)
+    thrallTier: 2,
   },
 
   // ------------------------------------------------------------ tickets: one system for Strangers, captives and relics (D-0466, D-0464, D-0467; roster/tickets.ts)

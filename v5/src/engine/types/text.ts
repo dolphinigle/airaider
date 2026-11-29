@@ -57,7 +57,6 @@ export interface RecruitReq extends ReqBase {
   fights: string[];                              // D-0466: the battle-skill leans that applied (given, outside the deal)
   work: { deal: string[]; n: number };           // non-battle skills: pick n
   battle: { deal: string[]; n: number };         // battle skills: pick n (0: none)
-  styles: string[];                              // their room's Style: pick one
   quarters?: { n: number; pools: Record<string, string[]> }; // D-1145 (D-1103 points 538-540, 594-595, 613): its own Quarters goods, pick n a tier from each tier's pool (keys "2"-"4"); absent for a captive
   initial: string; atom: string;                 // dealt atoms: the name's first letters, a word for the backstory
   quirk?: string;                                // D-0548: a rare dealt speech quirk (QUIRKS), stored after the tone words in speech
@@ -86,11 +85,11 @@ export interface AbilitiesReq extends ReqBase {
  *  `kind` the hashed one), names it and writes a flavor line. The engine made every other pick. */
 export interface RelicReq extends ReqBase { kind: 'relic'; found: string; type: string; kinds: string[]; qualities: string[] }
 
-/** A building theme (D-0303, D-0308): the Job's title and flavor, 0–2 wanted traits, the relic slot's Style. */
+/** A building theme (D-0303, D-0308): the Job's title and flavor, 0–2 wanted traits (D-1179: no relic slot's Style). */
 export interface ThemeReq extends ReqBase {
   kind: 'theme';
   building: string; job: string; skill: string; text: string; theme: string;
-  traits: string[]; styles: string[];
+  traits: string[];
 }
 
 /** The Base report's speech bubbles (D-0320): two or three speakers the engine picked, each with what they react to. */

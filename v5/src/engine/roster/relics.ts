@@ -6,45 +6,25 @@
 
 import { P } from '../params';
 import { int, pick, weighted, type RngState } from '../rng';
-import { FOUND_GROUPS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TYPES, type QualityGroup, type RelicType } from '../data';
-import type { GameState, Lean, LeanResult, Quality, Relic, TicketKind } from '../types';
+import { FOUND_GROUPS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TYPES, isBattleSkill, type QualityGroup, type RelicType } from '../data';
+import type { GameState, Lean, LeanResult, Merc, Quality, Relic, TicketKind } from '../types';
 import { newId } from '../util';
 import { relicName, relicRequest, relicSubtype, starText, ticketLine } from '../text';
 import { dealRelicLeans, leanChance, rollCurve, rollLeans } from './tickets';
-import { activeNodes, openSlots, relicIn, relicNodeReady, relicSlotsOpen, slotAsk, treeOf } from '../base';
-import { BUILDING_NAMES_DATA, RELIC_NAME } from '../data/names';
+import { RELIQUARY, holderOf, relicHolders, relicOf, relicWorks, thrallRelicsOpen, worksFrom } from '../base';
 import { pensOpen } from './captives';
-import { outsideValue, thingPrice, valueStar } from './value';
-
-/** The kinds of relic slot, in the order the guide lists them. */
-export type SlotKindName = 'room' | 'building' | 'cell';
-const SLOT_KIND_LABEL: Record<SlotKindName, string> = { room: 'Dormitory room slots', building: 'Building slots', cell: 'Prison cell slots' };
+import { outsideValue, thingPrice, valueBonus, valueStar } from './value';
+import { roomEffectText, typeFit } from './index';
 
 /**
- * D-0798, D-0799: one kind of relic slot as it stands now, in plain words for both UIs: open, bought but dark, on offer now (and
- * where), or what opens it. `open` is rules' slotOpen for that kind (the truth these words follow).
+ * D-1179 (D-1103 point 703): where relics go, in plain words for both UIs: the Relic menu once the Reliquary stands (thralls from its
+ * tier 2), else what opens it.
  */
-export function relicSlotState(s: GameState, kind: SlotKindName): { open: boolean; label: string; state: string } {
-  const names = BUILDING_NAMES_DATA, label = SLOT_KIND_LABEL[kind];
-  if (kind === 'building') {
-    if (relicSlotsOpen(s)) return { open: true, label, state: 'open' };
-    if (s.base.relicSlots) return { open: false, label, state: `the ${RELIC_NAME.name} research is bought but switched off (turn it on under Prestige in use)` };
-    if (relicNodeReady(s)) return { open: false, label, state: `on offer now: the ${RELIC_NAME.name} research, on the Research screen` };
-    return { open: false, label, state: `open with the ${RELIC_NAME.name} research, offered once any building reaches tier 2` };
-  }
-  const name = kind === 'room' ? 'Dormitory' : 'Prison', b = s.base.buildings[name];
-  const n = treeOf(name).find(x => x.kind === 'relic'), t = n?.tier ?? 2, step = names[name]?.steps[t - 2]?.name;
-  const item = names[name]?.items?.[n?.label ?? ''] ?? n?.label ?? 'relic', its = `the ${name}${name.endsWith('s') ? "'" : "'s"} ${item} upgrade`;
-  if (b && (activeNodes(s, b)[n?.id ?? 'relic'] ?? 0) > 0) return { open: true, label, state: 'open' };
-  if (b && n && (b.nodes[n.id] ?? 0) > 0) return { open: false, label, state: `${item} is bought but dark this week (short of Prestige)` };
-  if (b && b.tier >= t) return { open: false, label, state: `on offer now: ${its}, on the ${name}'s Upgrades` };
-  if (!b) return { open: false, label, state: `build the ${name}, then buy its ${item} upgrade (from its ${step ? `${step} step, ` : ''}tier ${t})` };
-  return { open: false, label, state: `open with ${its} (from its ${step ? `${step} step, ` : ''}tier ${t})` };
-}
-
-/** D-0798, D-0799: where a relic goes, in plain words for both UIs: each kind of slot as it stands now (relicSlotState). */
-export function relicSlotGuide(s: GameState): string[] {
-  return (['room', 'building', 'cell'] as const).map(k => { const x = relicSlotState(s, k); return `${x.label}: ${x.open ? 'open now' : x.state}.`; });
+export function relicMenuState(s: GameState): { open: boolean; thralls: boolean; state: string } {
+  const b = s.base.buildings[RELIQUARY], t = P.slots.thrallTier;
+  if (!b) return { open: false, thralls: false, state: `Build the ${RELIQUARY} to open the Relic menu: there every merc is given one relic (thralls from its tier ${t}). Until then relics wait in the stock or sell at the Market.` };
+  const thralls = thrallRelicsOpen(s);
+  return { open: true, thralls, state: `The Relic menu is open: every merc holds one relic${thralls ? ', and every thrall' : `; thralls from the ${RELIQUARY}'s tier ${t}`}.` };
 }
 
 /**
@@ -105,14 +85,14 @@ export function rollRelic(r: RngState, star: number, leans: readonly Lean[]): Pi
 /**
  * D-1178: a relic, made at the reveal of a relic Unknown (its star, value, line and leans): rolled, named (its Style, else Element, and its
  * dealt subtype; the AI's relic call may name it and pick another subtype) and loose in the stock. `prefer`: the Types a prize must be
- * dealt from (D-0799: the slots the prize opens): its own Type when it is one of them, else the first.
+ * dealt from (D-1179: the Types the units without a relic want): its own Type when it is one of them, else the first.
  */
 export function newRelic(s: GameState, star: number, value: number, text: string, leans: readonly Lean[] = [], prefer: readonly RelicType[] = []): Relic {
   const id = newId(s, 'r'), rolled = rollRelic(s.rng, star, leans);
   const type = prefer.length && !prefer.includes(rolled.type) ? prefer[0]! : rolled.type;
   const lead = rolled.qualities.find(q => q.group === 'Style')?.value ?? rolled.qualities.find(q => q.group === 'Element')?.value ?? null;
   const subtype = relicSubtype(s, id, type); // D-1178: the AI's relic call may pick another (text/ai.ts applyRelic)
-  const relic: Relic = { id, name: relicName(s, id, type, lead, subtype), ...rolled, type, subtype, value: Math.round(value), slot: null, text };
+  const relic: Relic = { id, name: relicName(s, id, type, lead, subtype), ...rolled, type, subtype, value: Math.round(value), holder: null, text };
   s.roster.relics.push(relic);
   relicRequest(s, relic);
   return relic;
@@ -128,18 +108,13 @@ export const valueText = (x: { value: number }): string => `Value ${starText(val
 
 /**
  * D-0426 item 4, D-1027 (prestige.md "The ladder"): the first relic prize, finished: a relic at `star` (leans dealt as a relic ticket's,
- * its value an outside ticket's at `level`, Claude's). Its Type is one an empty open slot asks, so it can go into a slot at once (D-0426
- * item 5): `prefer` when given (D-0799: the slots the prize opens), else the empty open slots' asks.
+ * its value an outside ticket's at `level`, Claude's). D-1179: its Type is one a merc holding no relic wants (else any merc's), so it can
+ * be given at once (D-0426 item 5); `prefer` when given.
  */
 export function prizeRelic(s: GameState, star: number, level: number, prefer?: readonly RelicType[]): Relic {
-  const leans = dealRelicLeans(s.rng, star), asks = prefer?.length ? [...prefer] : openSlots(s).filter(x => !relicIn(s, x)).flatMap(x => slotAsk(s, x));
+  const leans = dealRelicLeans(s.rng, star), free = s.roster.mercs.filter(m => !relicOf(s, m.id));
+  const asks = prefer?.length ? [...prefer] : (free.length ? free : s.roster.mercs).map(m => m.relicType);
   return newRelic(s, star, outsideValue(level), ticketLine(s, { id: `p${s.nextId}`, kind: 'relic', star, leans }), leans, asks);
-}
-
-/** D-0426 item 5: the open slots that take a Type: empty ones, and all of them (a relic there would be swapped out). */
-export function askedBy(s: GameState, type: RelicType): { open: number; all: number } {
-  const xs = openSlots(s).filter(x => slotAsk(s, x).includes(type));
-  return { open: xs.filter(x => !relicIn(s, x)).length, all: xs.length };
 }
 
 /** A relic in one line for the screens: its Type and subtype, Value and qualities. */
@@ -148,3 +123,52 @@ export const relicLine = (r: Relic): string =>
 
 /** relics.md section 5 (D-1096 points 10, 29): what the Market pays for a relic: its price (star line + value) x P.captives.marketCut. */
 export const marketPrice = (x: { star: number; value: number }): number => Math.round(thingPrice(x) * P.captives.marketCut);
+
+// ------------------------------------------------------------ the Relic menu (D-1179; relics.md section 4)
+
+/**
+ * D-1179: what a relic gives a unit, for the Relic menu and both UIs: its Type fit (1, or half off the Type it wants), the effect line
+ * (its skill, attribute and fight qualities at the unit's level, then its Morale or Terror, all x the fit), and one key number, its
+ * power: the stars that land on the unit (a Skill quality on a skill or class it holds, an Attribute quality, and the relic's own star
+ * for Morale), x Value's small bonus and the fit (Claude's: the sort key the menu and the auto-player rank by).
+ */
+export interface RelicFor { relic: Relic; fit: number; wrong: boolean; power: number; effect: string; morale: number; holder: Merc | undefined; works: number | null }
+const isMagicClass = (k: string): boolean => k === 'Magic' || k === 'Spirit';
+/** Does a Skill quality land on the unit (a work skill it holds, or Combat / Magic with a battle skill of that umbrella)? */
+const qualityLands = (u: Merc, v: string): boolean => {
+  if (v === 'Combat') return Object.keys(u.skills).some(k => isBattleSkill(k) && !isMagicClass(k));
+  if (v === 'Magic') return Object.keys(u.skills).some(k => isBattleSkill(k) && isMagicClass(k));
+  return !!u.skills[v as keyof Merc['skills']];
+};
+/** The Morale (a thrall's Terror) a relic would add to a unit (base week's relicMorale, before the next-week rule). */
+export const relicMoraleFor = (u: Merc, r: Relic): number => r.star * (u.thrall ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) * valueBonus(r) * typeFit(u, r);
+/** The key number: the stars that land on the unit x Value's bonus x the Type fit, to one decimal. */
+export function relicPower(u: Merc, r: Relic): number {
+  const stars = r.qualities.reduce((a, q) => a + (q.group === 'Attribute' || (q.group === 'Skill' && qualityLands(u, q.value)) ? q.star : 0), 0) + r.star;
+  return Math.round(stars * valueBonus(r) * typeFit(u, r) * 10) / 10;
+}
+export function relicFor(s: GameState, u: Merc, r: Relic): RelicFor {
+  const fit = typeFit(u, r), morale = relicMoraleFor(u, r), fx = roomEffectText(r, u);
+  const effect = [fx === 'no Skill or Attribute quality' ? '' : fx, `+${Math.round(morale * 10) / 10} ${u.thrall ? 'Terror' : 'Morale'}`].filter(Boolean).join(', ');
+  const works = r.holder && !relicWorks(s, r) && holderOf(s, r) ? worksFrom(r) : null;
+  return { relic: r, fit, wrong: fit < 1, power: relicPower(u, r), effect, morale, holder: holderOf(s, r), works };
+}
+/** D-1179 (D-1103 point 703): "Picking a unit sorts the stock by the effect each relic would give it": every relic it does not hold, the
+ *  best power first (the stock's before another's held one at a tie). */
+export function relicsFor(s: GameState, u: Merc): RelicFor[] {
+  return s.roster.relics.filter(r => r.holder !== u.id).map(r => relicFor(s, u, r)).sort((a, b) => b.power - a.power || (a.holder ? 1 : 0) - (b.holder ? 1 : 0));
+}
+/** D-1179 (point 704): the wrong-Type line, plain ("Wrong Type: half effect"), '' for a relic of the Type the unit wants. */
+export const wrongTypeText = (f: Pick<RelicFor, 'wrong'>): string => (f.wrong ? `Wrong Type: half effect` : '');
+/** D-1179 (point 701): "works from week N" for a relic given this week ('' once it works). */
+export const worksText = (f: Pick<RelicFor, 'works'>): string => (f.works ? `works from week ${f.works}` : '');
+/** One line a relic on a unit, both UIs' text: "Iron Gibbet 3★ Metalwork (Restraints): +0.8 Doctor, +4.7 Morale · power 7.5 · Wrong Type: half effect · works from week 12". */
+export const relicForLine = (f: RelicFor): string =>
+  [`${f.relic.name} ${starText(f.relic.star)} ${f.relic.type}${f.relic.subtype ? ` (${f.relic.subtype})` : ''}: ${f.effect}`, `power ${f.power}`, wrongTypeText(f), worksText(f)].filter(Boolean).join(' · ');
+/** The unit's relic, read only, for the building, room and cell screens and the unit card: its line, or that it holds none (and why). */
+export function heldRelicLine(s: GameState, u: Merc): string {
+  const r = relicOf(s, u.id);
+  if (r) return relicForLine(relicFor(s, u, r));
+  if (!relicHolders(s).some(x => x.id === u.id)) return u.thrall && s.base.buildings[RELIQUARY] ? `No relic: thralls hold one from the ${RELIQUARY}'s tier ${P.slots.thrallTier}.` : `No relic: build the ${RELIQUARY} to give relics.`;
+  return `No relic: give one on the Relic menu (wants ${u.relicType}).`;
+}

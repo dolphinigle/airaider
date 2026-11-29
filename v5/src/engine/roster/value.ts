@@ -7,9 +7,11 @@ import { easyReward, goldShare, unitTicketValue } from '../loot/table';
 /**
  * relics.md section 1 (D-1096 points 2, 45, 51): the Value star a value shows: the highest star whose row (P.relic.valueRows: the easy
  * quest's whole reward at Lv 1, 6, 11, 16, and a nightmare quest's gold at Lv 21) the value reaches; 1★ at least. Whole stars (Claude's).
+ * D-1179: a value of 0 (the Reliquary's relic, "MINIMAL VALUE") shows 0 Value stars, the lowest band (Claude's: every other value is above 0).
  */
 export function valueStar(value: number): number {
   const rows = P.relic.valueRows;
+  if (value <= 0) return 0;
   let star = 1;
   for (let k = 2; k <= rows.length; k++) if (value >= rows[k - 1]!) star = k;
   return star;

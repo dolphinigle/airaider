@@ -253,7 +253,7 @@ export const FOUND_GROUPS = ['Element', 'Style', 'Attribute'] as const;
 /** Each quality group's values (D-0299, D-0427). */
 export const QUALITY_VALUES: Record<QualityGroup, readonly string[]> = { Skill: RELIC_SKILLS, Element: ELEMENTS, Style: STYLES, Attribute: ATTRS };
 /** D-1178 (D-1103 points 696-698, the designer's subtypes): flavour only, as a merc's combat style; the AI writing a relic picks one,
- *  with the AI off the engine deals one (hashed). No rule reads a subtype: the slot reads the Type. */
+ *  with the AI off the engine deals one (hashed). No rule reads a subtype: a unit's wanted Type reads the Type (D-1179). */
 export const RELIC_SUBTYPES: Record<RelicType, readonly string[]> = {
   Furniture: ['Chair', 'Bed', 'Storage', 'Table', 'Lighting'],
   Clothing: ['Cloak', 'Coat', 'Robe', 'Hat', 'Boots', 'Gloves', 'Clothes', 'Accessory'],
@@ -262,17 +262,6 @@ export const RELIC_SUBTYPES: Record<RelicType, readonly string[]> = {
   Literature: ['Tome', 'Scroll', 'Map', 'Book', 'Journal', 'Recipes'],
   Artwork: ['Painting', 'Statue', 'Tapestry', 'Instruments', 'Trophy'],
 };
-/** D-1178 (D-1103 point 699, Claude's table): the one fixed Type each building's relic slot asks. A building not listed has no relic slot
- *  (the Market: no Effectiveness, D-1122). */
-export const SLOT_TYPE: Record<string, RelicType> = Object.fromEntries(([
-  ['Metalwork', ['Workshop', 'Smithy', 'Mine', 'Work Yard', 'Farm', 'Kitchen', 'Arsenal', 'Armory', 'Prison', 'Torture Chamber', 'Discipline Yard', 'Training Pit', 'Captive Yard']],
-  ['Baubles', ['Alchemy Lab', 'Apothecary', 'Infirmary', 'Laboratory', 'Shrine', 'Brewery', 'Embassy', 'Zoo']],
-  ['Furniture', ['Dormitory', 'Guild Hall', 'Inn', 'Tavern', 'Mess Hall', 'Thrall Mess', 'Warehouse']],
-  ['Clothing', ['Tailor', 'Laundry', "Hunter's Lodge", 'Pasture', 'Bathhouse', 'Training Ground', 'Captive Market']],
-  ['Artwork', ['Atelier', 'Museum', 'Garden', 'Colosseum', 'Salon', 'Common Room']],
-  ['Literature', ['Library', 'Scriptorium', 'War Room', 'Contracts Office', "Broker's Hall"]],
-] as [RelicType, string[]][]).flatMap(([t, bs]) => bs.map(b => [b, t])));
-
 // ------------------------------------------------------------ needs and dreads (base.md)
 
 /** D-1103 points 531-542, 594 (D-1136): Quarters, the seventh need, what a merc keeps in its room (the Dormitory's): no ration, no unmet penalty. */

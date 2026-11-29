@@ -294,7 +294,7 @@
      "parents": [
       "Library"
      ],
-     "subtitle": "Relics in use",
+     "subtitle": "Relics held",
      "start": false
     },
     {
@@ -302,7 +302,7 @@
      "parents": [
       "Library"
      ],
-     "subtitle": "Equipped relics",
+     "subtitle": "Mercs' relics",
      "start": false
     },
     {
@@ -368,6 +368,12 @@
      "id": "Inn",
      "parents": [],
      "subtitle": "Recruits · T1",
+     "start": false
+    },
+    {
+     "id": "Reliquary",
+     "parents": [],
+     "subtitle": "A relic a week · the Relic menu · T1",
      "start": false
     },
     {

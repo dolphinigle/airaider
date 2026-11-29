@@ -59,6 +59,6 @@ export function findView(s: GameState, f: { kind: FindKind; ref: string }): Find
     return { name: m.name, lines: [unitSummary(m), `Who they are: ${whoText(m)}`, `Leans: ${leanResultsText(m.leans)}`, ...(m.backstory ? [m.backstory] : [])], where, unit: m };
   }
   const r = ro.relics.find(x => x.id === f.ref);
-  if (r) return { name: `${r.name} ${starText(r.star)}`, lines: [relicSummary(r), ...(r.text ? [r.text] : [])], where: r.slot ? 'placed' : 'Stock: place it in a slot that takes its Type', relic: r };
+  if (r) return { name: `${r.name} ${starText(r.star)}`, lines: [relicSummary(r), ...(r.text ? [r.text] : [])], where: r.holder ? 'held' : 'Stock: give it to a unit on the Relic menu (the Reliquary)', relic: r };
   return null;
 }

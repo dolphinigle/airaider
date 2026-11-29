@@ -16,6 +16,7 @@ import { parseItem } from '../loot/table';
 import { seedRng } from '../rng';
 import type { Item } from '../types';
 import { grantDrops, openBox } from '../loot';
+import { RELIQUARY } from './tree';
 
 /** D-1178: `relic` a finished relic (the first relic prize), `relicUnknown` a relic Unknown (every later one; was a Material). */
 export type RungKind = 'recruit' | 'captive' | 'relic' | 'relicUnknown' | 'item' | 'gold' | 'box';
@@ -213,11 +214,12 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
       where = inventoryOpen(s) ? ' (see Inventory)' : ' (kept until you build a Warehouse)';
       paid.detail = inventoryOpen(s) ? 'use it from the Inventory' : 'kept until you build a Warehouse';
     } else if (r.kind === 'relic') {
-      // D-1022 point 5: the first relic prize opens no slot; it is dealt a Type some room or cell asks for, so it has a place to go
-      const x = prizeRelic(s, r.star, medianLevel(s), k === firstRelicRung() ? [...s.roster.mercs, ...s.roster.thralls].flatMap(m => m.roomAsk) : undefined);
+      // D-1022 point 5, D-1179: the first relic prize is dealt a Type a merc holding no relic wants, so it has a unit to go to
+      const x = prizeRelic(s, r.star, medianLevel(s));
+      const go = s.base.buildings[RELIQUARY] ? 'give it on the Relic menu' : `it waits in the stock until the ${RELIQUARY} opens the Relic menu`;
       where = ` (see Stock): ${x.name}, a ${x.type}`;
-      Object.assign(paid, { type: x.type, detail: `${x.name}, a ${x.type}: place it from Stock` });
-      find = () => pushFind(ev, 'prize', 'relic', r.star, x.id, `${x.name}, a ${x.type}: place it from Stock.`);
+      Object.assign(paid, { type: x.type, detail: `${x.name}, a ${x.type}: ${go}` });
+      find = () => pushFind(ev, 'prize', 'relic', r.star, x.id, `${x.name}, a ${x.type}: ${go}.`);
     } else {
       // roster's promiseLean (Claude's reading of D-0464 item 3 with D-0466): a "3★ recruit" prize carries a Guaranteed 3★ skill lean, so its
       // computed star is at least the rung's; the rest of its leans are dealt at that quality as any ticket's. D-1027: a relic Unknown carries no promised lean
