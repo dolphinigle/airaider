@@ -5,8 +5,8 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { aiRequests, newGame, step } from '../engine/index';
 import type { AiRequest, GameEvent, GameState, Lean } from '../engine/types';
-import { newMaterial, newMerc } from '../engine/roster';
-import { abilitiesRequest, forgeRequest, materialRequest, recruitRequest } from '../engine/text';
+import { newMerc, newRelic } from '../engine/roster';
+import { abilitiesRequest, recruitRequest } from '../engine/text';
 import { AI_MODES, promptFor, settle, type AiMode, type AiOptions } from '../ai/index';
 import { logToFile, nodeTransport, tailLog, V5_ROOT } from '../ai/node';
 import { logTotals, prettyJson } from '../ai/log';
@@ -66,16 +66,10 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   x.ai.requests = [];
   recruitRequest(x, m, false); // the reveal's own hook (roster's reveal calls it the same way)
   if (m.battle[0]) abilitiesRequest(x, m, m.battle[0]);
-  const mat = newMaterial(x, 2, 100, 'Unidentified material ★★: a bundle of oily hides', [
-    { group: 'Element', name: 'Fire', star: 1.5, strength: 'guaranteed' }, { group: 'Trait', kind: 'Type', name: 'Metalwork', strength: 'probably' }, { group: 'Skill', name: 'Mining', strength: 'guaranteed' },
+  // D-1178: a relic revealed from its Unknown (the reveal's own hook, roster's newRelic: rolled, then its relic call)
+  newRelic(x, 2, 100, 'Unidentified relic ★★: a bundle of oily hides', [
+    { group: 'Element', name: 'Fire', star: 1.5, strength: 'guaranteed' }, { group: 'Trait', kind: 'Type', name: 'Metalwork', strength: 'guaranteed' }, { group: 'Skill', name: 'Mining', strength: 'guaranteed' },
   ]);
-  // two found qualities, so the sample shows a picked one beside the wild one (mercs.md: the merc picker)
-  if (mat.qualities.filter(q => q.group !== 'Skill').length < 2) mat.qualities.unshift({ group: mat.qualities[0]!.group === 'Style' ? 'Element' : 'Style', value: mat.qualities[0]!.group === 'Style' ? 'Fire' : 'Tribal', star: 1 });
-  x.roster.materials.push(mat); materialRequest(x, mat);
-  // D-0427, D-1096: a forged relic's naming call (made by hand here: the Material as Metalwork, a Tool, one trait; relics.md section 10)
-  const relic = { id: 'r9001', name: 'Tribal Tool', type: 'Metalwork' as const, subtype: 'Tool', star: 2, value: 90, craftsmanship: 2, slot: null, text: mat.text,
-    qualities: [...mat.qualities], traits: ['Sturdy' as const] };
-  x.roster.relics.push(relic); forgeRequest(x, relic, mat.name);
   x.ai.requests.forEach(r => out.set(sampleKey(r), r));
   // D-0428: a captive ticket's Stranger, met (the reveal's hook, as for a recruit); its Persona and Bio stay neutral (D-0340)
   const y = clone(s), c = newMerc(y, { captive: true, leans: [{ group: 'Skill', name: 'Roguery', star: 2, strength: 'guaranteed' }], dropLevel: 4, ticket: 'Stranger (captive) ★★: a chained smuggler from the river docks' });

@@ -9,7 +9,7 @@
 // in the main checkout, keyed by that commit's v5 tree hash and the args, so an experiment's main baseline is free after its
 // first run: `npm run -s cli -- bench --quick --baseline main --dump raw/base.json > raw/base.txt` (still inside the heavy lock).
 
-import { RARITY, xpBar, BEDS_NODE, DECAY_NODE, FOOD_GOODS, P, RATION_GOOD, activeNodes, boostPct, boostTotals, decayLevels, tileTotals, choices, forgeOpen, hasAccess, isHalt, maxHp, medicineOut, needServing, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, servedItems, step, unitStar, wage, workW } from '../engine/index';
+import { RARITY, xpBar, BEDS_NODE, DECAY_NODE, FOOD_GOODS, P, RATION_GOOD, activeNodes, boostPct, boostTotals, decayLevels, tileTotals, choices, hasAccess, isHalt, maxHp, medicineOut, needServing, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, servedItems, step, unitStar, wage, workW } from '../engine/index';
 import type { Command, Difficulty, GameState, Merc, TallyKey, WeekLog } from '../engine/types';
 import { BASIC_NEEDS, BUILDINGS, DREADS, JOBS, NEEDS } from '../engine/data';
 import { NEED_OF, goodLevel, workerWp } from '../engine/base';
@@ -24,7 +24,7 @@ import { HABITS, autoPick, boardOdds, goldReserve, goodsShortWp, setIgnoreOption
 /** balance.md §2 pass lines (E-0039 r4, ruling b): the gap line's weeks; the fighters' Morale-walled share that fails a seed. */
 const GAP_WEEKS = 120, FIGHTER_WALL = 0.5;
 const BIG: TallyKey[] = ['hire', 'keep', 'levelUp', 'build', 'upgrade', 'research'];
-const SMALL: TallyKey[] = ['unknown', 'identify', 'place', 'forge', 'contract', 'starUp']; // D-0405: an accepted Supply or Relic deal and a resolved Merc loan are progress; D-0474: a skill raised ½★ (capped at 5★, not an endless buy)
+const SMALL: TallyKey[] = ['unknown', 'identify', 'place', 'contract', 'starUp']; // D-0405: an accepted Supply deal and a resolved Merc loan are progress; D-0474: a skill raised ½★ (capped at 5★, not an endless buy)
 
 /** `--set a.b=1,c.d=[1,2]`: overrides P by path (values as JSON, else strings). */
 export function applySets(spec: string | undefined): string[] {
@@ -79,10 +79,7 @@ interface WeekSeen {
   world: { med: number; band: number } | null; // D-0521 (E-0177): the board's medium level (the world level) and the board squad's fighting level, when the week began
   homeMorale: number; boughtMorale: number; // E-0363 (D-0916): the upper Morale goods (tier-2+ need and dread items) made at home and bought at the Market this week, in WP
   homeWp: number;          // goods the base made this week, in WP (home production: goods are not gold, the peg 1 WP = P.base.wpToGold shows its worth)
-  forge: ForgeSeen[];      // D-0427, BT-010: each relic forged this week
-  forged: number;          // relics forged so far (cumulative), the value of the relics forged so far (D-1096: no forging gold), relics placed so far (tally place)
-  forgeGold: number;
-  placed: number;
+  placed: number;          // relics placed so far (tally place)
   pens: PensSeen;          // D-0428, BT-011: the pens so far (cumulative): skill XP trained at the Pit, captives sold, sold to a Captive buyer, upgraded, gold
   man: ManSeen;            // D-0813, D-0815, D-0812 point 3: manpower used and the limit, the Thrall masters at work and the handled share
   rungs: number;           // D-0367: Prestige ladder rungs paid so far (BT-011: the ignoring player must still reach each, later)
@@ -133,7 +130,7 @@ function spendCat(s: GameState, cmd: Command): string {
     default: return 'other';
   }
 }
-const SPEND = ['wages', 'builds', 'upgrades', 'unlocks', 'goldLevels', 'boosts', 'tiles', 'research', 'mktGoods', 'tickets', 'premiums', 'forge', 'vaults', 'heal', 'starUps', 'other', 'decay'];
+const SPEND = ['wages', 'builds', 'upgrades', 'unlocks', 'goldLevels', 'boosts', 'tiles', 'research', 'mktGoods', 'tickets', 'premiums', 'vaults', 'heal', 'starUps', 'other', 'decay'];
 /**
  * E-0353: a merc's basket as the engine sets it for the week to come (week.ts baskets and draws, without Fat / Skinny, Need Drain,
  * Need Met Free or a short good's share): WP of goods a week (each goods item's share x its tier's budget, D-0791) and item points.
@@ -163,12 +160,10 @@ const NEED_CHAIN = new Set(['Gatherers', 'Workshops', 'Morale']);
 interface UnitsSeen { starUps: number; gold: number; to: number[]; firstWeek: number | null; starters: string[]; went: Record<string, number> } // went: each merc's last week on a quest
 /** D-0428, BT-011: what the pens did so far in a seed (cumulative over its weeks). */
 interface PensSeen { xp: number; sold: number; soldGold: number; buyer: number; buyerGold: number; upgraded: number; wonOver: number; toPens: number; bought: number; boughtGold: number } // D-0857: upgraded = broken into thralls by the Warden
-/** D-0427, D-0802, BT-010 (no hoarding): one relic the Forge made as the bench saw it: its gold, the Forge's work that week against the Material's need, and how long the Material was held. */
-interface ForgeSeen { craft: number; value: number; held: number; reforged: boolean }
 
-/** D-0426 item 4: what a seed found: Unknowns gained by kind and source, the first Material's week, the pens' first week and the
+/** D-0426 item 4: what a seed found: Unknowns gained by kind and source, the first relic Unknown's week, the pens' first week and the
  *  captive Unknowns gained after it, the rare-find moments (`find` events) by where and kind, the relics a Prestige prize paid. */
-interface FindsSeen { tickets: Record<string, Record<string, number>>; firstMaterial: number | null; forgeWeek: number | null; hardWeek: number | null; nightmareWeek: number | null; pensWeek: number | null; captivesAfterPens: number; captivesBefore: number; events: Record<string, number>; leans: LeansSeen }
+interface FindsSeen { tickets: Record<string, Record<string, number>>; firstRelic: number | null; hardWeek: number | null; nightmareWeek: number | null; pensWeek: number | null; captivesAfterPens: number; captivesBefore: number; events: Record<string, number>; leans: LeansSeen }
 /** D-0466, D-0464 (X1 bench columns): Unknowns gained and their leans, each rolled lean's strength and whether it applied, and the best skill star of each merc at hire. */
 interface LeansSeen { tickets: number; leans: number; rolls: Record<string, { n: number; hit: number }>; hired: number[] }
 /**
@@ -177,7 +172,7 @@ interface LeansSeen { tickets: number; leans: number; rolls: Record<string, { n:
  * HP share at each quest's start (carried HP, D-0451), and the quests won, all and those that started with a wounded goer.
  */
 interface RationsSeen { food: number; drink: number; winterLeft: number; out: Record<string, number>; medOut: number; unhealed: number; starts: number[]; quests: number; wins: number; woundedStarts: number; woundedWins: number }
-interface SeedRun { unlocks: { beds: number | null; forge: number | null }; seed: number; weeks: WeekSeen[]; seconds: number; hurtStars: number; left: number; units: UnitsSeen; winterFood: number[]; stuck: string | null; errors: string[]; steps: number; final: GameState; finds: FindsSeen; rations: RationsSeen }
+interface SeedRun { unlocks: { beds: number | null }; seed: number; weeks: WeekSeen[]; seconds: number; hurtStars: number; left: number; units: UnitsSeen; winterFood: number[]; stuck: string | null; errors: string[]; steps: number; final: GameState; finds: FindsSeen; rations: RationsSeen }
 
 const wpOf = goodValue; // D-0800: goods in WP at the one value the engine prices them at
 /** E-0363 (D-0916): the goods the Morale and dread tiers above tier 1 draw (the upper Morale goods: made at home or bought). */
@@ -250,16 +245,15 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   let checks: number[] = [], passed = 0;
   let odds: WeekSeen['odds'] = {}, oddsWeek = 0, oddsSize = 1, world: WeekSeen['world'] = null;
   let goldIn = 0, goldSpent = 0, goal: WeekSeen['goal'] = null, stuck: string | null = null, guard = 0, steps = 0, weekErrors = 0, questGold = 0;
-  let forges: ForgeSeen[] = [], forged = 0, forgeGold = 0, placed = 0;
+  let placed = 0;
   const pens: PensSeen = { xp: 0, sold: 0, soldGold: 0, buyer: 0, buyerGold: 0, upgraded: 0, wonOver: 0, toPens: 0, bought: 0, boughtGold: 0 };
   const winterFood: number[] = []; // D-0426
   const rations: RationsSeen = { food: 0, drink: 0, winterLeft: 0, out: Object.fromEntries(Object.values(RATION_GOOD).map(g => [g, 0])), medOut: 0, unhealed: 0, starts: [], quests: 0, wins: 0, woundedStarts: 0, woundedWins: 0 };
   let woundedGoer = false;
-  const unlocks: SeedRun['unlocks'] = { beds: null, forge: null }; // E-0353: the week each unlock was first open (D-0799 beds; D-0802 the Forge built)
+  const unlocks: SeedRun['unlocks'] = { beds: null }; // E-0353: the week each unlock was first open (D-0799 beds)
   let spend: Record<string, number> = {}, tix: WeekSeen['tix'] = [0, 0, 0, 0], injuries = 0, boughtMorale = 0;
   const units: UnitsSeen = { starUps: 0, gold: 0, to: [], firstWeek: null, starters: s.roster.mercs.map(m => m.id), went: {} }; // D-0468, D-0474 (BT-012)
-  const matSeen = new Map<string, number>(); // a Material's id → the week it was first held (BT-010: how long Materials wait for the forge)
-  const finds: FindsSeen = { tickets: {}, firstMaterial: null, forgeWeek: null, hardWeek: null, nightmareWeek: null, pensWeek: null, captivesAfterPens: 0, captivesBefore: 0, events: {}, leans: { tickets: 0, leans: 0, rolls: {}, hired: [] } }, ticketSeen = new Set<string>(), metSeen = new Set<string>();
+  const finds: FindsSeen = { tickets: {}, firstRelic: null, hardWeek: null, nightmareWeek: null, pensWeek: null, captivesAfterPens: 0, captivesBefore: 0, events: {}, leans: { tickets: 0, leans: 0, rolls: {}, hired: [] } }, ticketSeen = new Set<string>(), metSeen = new Set<string>();
   while (s.history.length < weeks) {
     if (oddsWeek !== s.week && s.phase === 'plan' && s.quest.board.length) {
       odds = boardOdds(s); oddsWeek = s.week; oddsSize = s.quest.board[0]?.size ?? 1;
@@ -279,14 +273,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     if (bw && MORALE_GOODS.has(bw) && r.state.gold < s.gold) boughtMorale += ((r.state.stock[bw] ?? 0) - (s.stock[bw] ?? 0)) * wpOf(bw); // E-0363
     for (const e of r.events) if (e.t === 'injury' && !e.healed && e.short == null) injuries++;
     // BT-011: a captive ticket bought at the Market is the captive gold's cost (its Stranger's floor sale counts in sold)
-    for (const e of r.events) if (e.t === 'forge') { // D-0802, D-1096: the Forge makes (or re-forges) its relic as the week resolves; its event carries the Craftsmanship and value
-      forges.push({ craft: e.craftsmanship, value: e.value, held: e.material ? s.week - (matSeen.get(e.material) ?? s.week) : 0, reforged: e.reforged });
-      forged++; forgeGold += e.value;
-    }
-    for (const g of r.state.roster.materials) if (!matSeen.has(g.id)) matSeen.set(g.id, r.state.week);
     // D-0426 item 4: every Unknown gained, by kind and source; the rare-find moments
     if (finds.pensWeek == null && r.state.base.buildings.Prison) finds.pensWeek = r.state.week;
-    if (finds.forgeWeek == null && forgeOpen(r.state)) finds.forgeWeek = r.state.week; // D-0802: the Forge's week (built)
     const wr = r.state.base.buildings['War Room']?.nodes; // D-0804: the weeks the War Room's board upgrades were bought
     if (finds.hardWeek == null && (wr?.[HARD_NODE] ?? 0) > 0) finds.hardWeek = r.state.week;
     if (finds.nightmareWeek == null && (wr?.[NIGHTMARE_NODE] ?? 0) > 0) finds.nightmareWeek = r.state.week;
@@ -295,13 +283,13 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       ticketSeen.add(t.id);
       const by = (finds.tickets[t.kind] ??= {});
       by[t.from] = (by[t.from] ?? 0) + 1;
-      if (t.kind === 'material' && finds.firstMaterial == null) finds.firstMaterial = r.state.week;
+      if (t.kind === 'relic' && finds.firstRelic == null) finds.firstRelic = r.state.week;
       if (t.kind === 'captive') { if (finds.pensWeek != null) finds.captivesAfterPens++; else finds.captivesBefore++; }
       finds.leans.tickets++; finds.leans.leans += t.leans?.length ?? 0;
     }
-    // D-0466: each lean rolled at a reveal (a met Stranger's; a Material's starred ones), by strength
+    // D-0466: each lean rolled at a reveal (a met Stranger's; a relic's starred ones), by strength
     const rolled = [...r.state.roster.met.filter(m => !metSeen.has(m.id)).flatMap(m => { metSeen.add(m.id); return m.leans ?? []; }),
-      ...r.state.roster.materials.filter(g => !metSeen.has(g.id)).flatMap(g => { metSeen.add(g.id); return g.leans.filter(l => l.star != null && l.group !== 'Skill'); })];
+      ...r.state.roster.relics.filter(g => !metSeen.has(g.id)).flatMap(g => { metSeen.add(g.id); return (g.leans ?? []).filter(l => l.star != null && l.group !== 'Skill'); })];
     for (const l of rolled) { const x = (finds.leans.rolls[l.strength] ??= { n: 0, hit: 0 }); x.n++; if (l.hit) x.hit++; }
     for (const e of r.events) if (e.t === 'hire') { const m = r.state.roster.mercs.find(x => x.id === e.unit); if (m) finds.leans.hired.push(unitStar(m)); }
     for (const e of r.events) if (e.t === 'find') { const k = `${e.at} ${e.kind}`; finds.events[k] = (finds.events[k] ?? 0) + 1; }
@@ -379,7 +367,6 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       // E-0353: unlock weeks, roles' baskets, the top home worker, decay, the Market's week
       const inf = s.base.buildings.Infirmary;
       if (unlocks.beds == null && inf && activeNodes(s, inf)[BEDS_NODE]) unlocks.beds = log.week;
-      if (unlocks.forge == null && forgeOpen(s)) unlocks.forge = log.week;
       const workers = new Map<string, [string, number]>();
       for (const [b, st] of Object.entries(s.base.buildings)) st.jobs.forEach((j, k) => { if (JOBS[b]?.[k]?.kind === 'worker') for (const id of j.workers) workers.set(id, [b, k]); });
       const roles = Object.fromEntries(ROLES.map(k => [k, [0, 0, 0, 0]])) as WeekSeen['roles'];
@@ -402,8 +389,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const decayWp = Object.entries(dec?.goods ?? {}).reduce((a, [g, n]) => a + n * wpOf(g), 0);
       const last8 = [...seen.slice(-7).map(x => x.goldIn), goldIn];
       seen.push({ spine: spineSeen, man: manSeen(s), spend, incomeAvg: last8.reduce((a, x) => a + x, 0) / last8.length, tix, mkt: !s.base.buildings.Market ? 0 : (s.base.output.Market ?? 0) > 0 ? 2 : 1, roles, top, decayGold: dec?.gold ?? 0, decayWp, vaults: decayLevels(s), injuries,
-        gateUnused, madeGoods: Object.entries(s.base.flows).filter(([, f]) => f.made > 1e-6).map(([g]) => g), tileGold: tileTotals(s).gold, unusedWp: tp.reduce((a, x) => a + x!.unused, 0), rawWp: tp.reduce((a, x) => a + x!.raw, 0), hands, needHands, moraleHands, hungry, unmet, starters, atGate, pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, starUps: units.starUps, starUpGold: units.gold, forge: forges, forged, forgeGold, placed, odds, world, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, homeMorale, boughtMorale, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
-      checks = []; passed = 0; odds = {}; world = null; forges = []; spend = {}; tix = [0, 0, 0, 0]; injuries = 0; boughtMorale = 0;
+        gateUnused, madeGoods: Object.entries(s.base.flows).filter(([, f]) => f.made > 1e-6).map(([g]) => g), tileGold: tileTotals(s).gold, unusedWp: tp.reduce((a, x) => a + x!.unused, 0), rawWp: tp.reduce((a, x) => a + x!.raw, 0), hands, needHands, moraleHands, hungry, unmet, starters, atGate, pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, starUps: units.starUps, starUpGold: units.gold, placed, odds, world, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, homeMorale, boughtMorale, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
+      checks = []; passed = 0; odds = {}; world = null; spend = {}; tix = [0, 0, 0, 0]; injuries = 0; boughtMorale = 0;
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
     }
   }
@@ -573,7 +560,7 @@ function trackTable(runs: SeedRun[], weeks: number): string {
     ['star', w => w.log.starAvg], ['Morale', w => w.log.moraleAvg], ['MoLv', w => w.log.moraleLevelAvg], ['walled', w => w.moraleWalled], ['xpShort', w => w.xpShort],
     ['PrHeld', w => w.log.prestigeHeld], ['PrUse', w => w.log.prestigeInUse], ['gold', w => w.log.gold], ['goldIn', w => w.goldIn], ['wages', w => w.log.wages],
     ['stockWP', w => w.stockWp], ['usedWP', w => w.usedWp], ['bldg', w => w.log.buildings], ['upgr', w => w.log.upgrades], ['resch', w => w.log.research],
-    ['relics', w => w.log.relicsPlaced], ['mats', w => w.log.materials ?? 0], ['forged', w => w.forged], ['placed', w => w.placed], ['forgeV', w => w.forgeGold],
+    ['relics', w => w.log.relicsPlaced], ['placed', w => w.placed],
     ['pens', w => w.log.pens ?? 0], ['cXP', w => w.pens.xp], ['cSold', w => w.pens.sold], ['cBuy', w => w.pens.buyer], ['cUp', w => w.pens.upgraded], ['cWin', w => w.pens.wonOver], ['cBack', w => w.pens.toPens], ['cGold', w => w.pens.soldGold + w.pens.buyerGold - w.pens.boughtGold],
     ['rungs', w => w.rungs], ['boosts', w => w.boosts], ['boostG', w => w.boostGold], ['stUp', w => w.starUps], ['stUpG', w => w.starUpGold],
     ['gap', w => (w.goal ? Math.min(99, w.goal.gap) : 0)],
@@ -619,34 +606,15 @@ function questTable(runs: SeedRun[]): string {
   out.push(`checks ${cs.length}: passed ${pct(ok / Math.max(1, cs.length))}, mean odds ${pct(cs.reduce((a, b) => a + b, 0) / Math.max(1, cs.length))} · odds <20% ${band(0, 0.2)}, 20-50% ${band(0.2, 0.5)}, 50%+ ${band(0.5, 2)}`);
   // D-0405: the Contracts Office, all seeds: weeks the office stood, offers taken by kind and the gold they paid
   const ct = runs.flatMap(r => r.weeks.map(w => w.log));
-  const stood = ct.filter(l => l.contracts).length, sum = (k: 'supply' | 'loan' | 'gold'): number => ct.reduce((a, l) => a + (l.contracts?.[k] ?? 0), 0), hall = (k: 'captive' | 'relic' | 'gold'): number => ct.reduce((a, l) => a + (l.broker?.[k] ?? 0), 0);
+  const stood = ct.filter(l => l.contracts).length, sum = (k: 'supply' | 'loan' | 'gold'): number => ct.reduce((a, l) => a + (l.contracts?.[k] ?? 0), 0), hall = (k: 'captive' | 'gold'): number => ct.reduce((a, l) => a + (l.broker?.[k] ?? 0), 0);
   const withOffice = runs.filter(r => r.final.base.buildings['Contracts Office']).length;
-  out.push(`Contracts Office: built on ${withOffice} of ${runs.length} seeds · weeks with a deal ${stood} · supply ${sum('supply')}, loan ${sum('loan')} taken · ${sum('gold')} gold (${r1(sum('gold') / Math.max(1, ct.length))} a week over all weeks) · Broker's Hall: ${hall('captive')} captives and ${hall('relic')} relics sold for ${hall('gold')} gold`);
+  out.push(`Contracts Office: built on ${withOffice} of ${runs.length} seeds · weeks with a deal ${stood} · supply ${sum('supply')}, loan ${sum('loan')} taken · ${sum('gold')} gold (${r1(sum('gold') / Math.max(1, ct.length))} a week over all weeks) · Broker's Hall: ${hall('captive')} captives sold for ${hall('gold')} gold`);
   return out.join('\n');
 }
 
 /**
- * D-0427, BT-010 (no hoarding; numbers untuned): what the forge did, all seeds: relics forged and placed, gold on forging, Materials
- * held, and the hoarding signals: how long a Material waited before its forge, and the roster's best skill at the forge against
- * the Material's threshold (met, short, or over-levelled: past the threshold more skill gives nothing, so a player who waits for
- * more skill gains nothing).
- */
-function forgeTable(runs: SeedRun[]): string {
-  const fs = runs.flatMap(r => r.weeks.flatMap(w => w.forge)), n = Math.max(1, fs.length), last = runs.map(r => r.weeks.at(-1));
-  const share = (f: (x: ForgeSeen) => boolean): string => pct(fs.filter(f).length / n);
-  const held = fs.map(x => x.held).sort((a, b) => a - b), gold = runs.reduce((a, r) => a + (r.weeks.at(-1)?.forgeGold ?? 0), 0);
-  const spent = runs.reduce((a, r) => a + r.weeks.reduce((b, w) => b + w.goldSpent, 0), 0);
-  const built = runs.filter(r => r.final.base.buildings.Forge).length, first = runs.map(r => r.weeks.find(w => w.forge.length)?.week).filter((x): x is number => x != null);
-  return [
-    `Forge built on ${built} of ${runs.length} seeds · first forge week (median) ${first.length ? median(first) : '-'} · relics forged ${fs.filter(x => !x.reforged).length}, re-forged ${share(x => x.reforged)} of forges (${runs.map(r => r.weeks.at(-1)?.forged ?? 0).join(' ')} by seed) · placed ${runs.reduce((a, r) => a + (r.weeks.at(-1)?.placed ?? 0), 0)} · Materials held at the end ${last.map(w => w?.log.materials ?? 0).join(' ')}`,
-    `the forged relics' value ${gold} (${r1(gold / n)} a forge; ${pct(gold / Math.max(1, spent))} of the gold spent at home) · Craftsmanship at a forge: median ${fs.length ? median(fs.map(x => x.craft)) : '-'} (by week band ${[[1, 60], [61, 120], [121, 240]].map(([a, b]) => { const xs = runs.flatMap(r => r.weeks.filter(w => w.week >= a! && w.week <= b!).flatMap(w => w.forge)); return xs.length ? `wk ${a}-${b}: ${xs.length} at ${median(xs.map(x => x.craft))}★` : ''; }).filter(Boolean).join(' · ')})`,
-    `BT-010 hoarding signals: a Material held before its forge ${held.length ? `median ${median(held)} wk, 90th ${held[Math.floor(0.9 * (held.length - 1))]} wk, max ${held.at(-1)}` : '-'}`,
-  ].join('\n');
-}
-
-/**
- * D-0426 item 4 (rare gated drops; numbers untuned): per seed, the Unknowns gained by kind and source, Materials found (rare; only
- * once the Smithy stands) and the first one's week, the captive Unknowns gained after the pens stood (common) and before (must be
+ * D-0426 item 4 (rare gated drops; numbers untuned): per seed, the Unknowns gained by kind and source, relic Unknowns found and the
+ * first one's week, the captive Unknowns gained after the pens stood (common) and before (must be
  * none), and the rare-find moments by where (drop, reveal, prize) and kind.
  */
 /** D-0976: each seed's consumables won by rarity tier (Common .. Mythic++), how many were used and whether the Warehouse stands. */
@@ -661,8 +629,8 @@ function findsTable(runs: SeedRun[]): string {
   return runs.map(r => {
     const f = r.finds;
     return [
-      `seed ${r.seed}: Unknowns gained: recruit ${n(f.tickets.recruit)} (${src(f.tickets.recruit)}) · captive ${n(f.tickets.captive)} (${src(f.tickets.captive)}) · material ${n(f.tickets.material)} (${src(f.tickets.material)})`,
-      `  Materials found ${n(f.tickets.material)} (first week ${f.firstMaterial ?? '-'}; Forge from week ${f.forgeWeek ?? '- (never built)'}) · relic prizes ${f.events['prize relic'] ?? 0} · captives after the pens (week ${f.pensWeek ?? '-'}) ${f.captivesAfterPens}, before ${f.captivesBefore} · rungs ${r.weeks.at(-1)?.rungs ?? 0} · gold at the end ${r.weeks.at(-1)?.log.gold ?? 0}`,
+      `seed ${r.seed}: Unknowns gained: recruit ${n(f.tickets.recruit)} (${src(f.tickets.recruit)}) · captive ${n(f.tickets.captive)} (${src(f.tickets.captive)}) · relic ${n(f.tickets.relic)} (${src(f.tickets.relic)})`,
+      `  relic Unknowns found ${n(f.tickets.relic)} (first week ${f.firstRelic ?? '-'}) · relic prizes ${f.events['prize relic'] ?? 0} · captives after the pens (week ${f.pensWeek ?? '-'}) ${f.captivesAfterPens}, before ${f.captivesBefore} · rungs ${r.weeks.at(-1)?.rungs ?? 0} · gold at the end ${r.weeks.at(-1)?.log.gold ?? 0}`,
       `  rare-find moments: ${Object.entries(f.events).sort().map(([k, v]) => `${k} ${v}`).join(', ') || 'none'}`,
       `  ${leansLine([f.leans])}`,
     ].join('\n');
@@ -830,8 +798,8 @@ function econTable(runs: SeedRun[], weeks: number): string {
     out.push(`${lab(bd)} plain ${t[2]}/${t[0]}, premium ${t[3]}/${t[1]} bought/seen · Market ${x.filter(w => w.mkt > 0).length} wk, Trader ${x.filter(w => w.mkt === 2).length} wk · injuries ${r1((100 * x.reduce((a, w) => a + w.injuries, 0)) / n)} · walled ${pct(x.reduce((a, w) => a + w.moraleWalled / Math.max(1, w.log.mercs), 0) / n)}`);
   }
   for (const r of runs) {
-    const fs = r.weeks.flatMap(w => w.forge), last = r.weeks.at(-1);
-    out.push(`seed ${r.seed}: unlocks Patient beds wk ${r.unlocks.beds ?? '-'}, Forge open wk ${r.unlocks.forge ?? '-'} · relics forged ${fs.filter(f => !f.reforged).length} (re-forged ${fs.filter(f => f.reforged).length}), placed now ${last?.log.relicsPlaced ?? 0} · Vault levels ${last?.vaults ?? 0} (gold ${Math.round(r.weeks.reduce((a, w) => a + (w.spend.vaults ?? 0), 0))})`);
+    const last = r.weeks.at(-1);
+    out.push(`seed ${r.seed}: unlocks Patient beds wk ${r.unlocks.beds ?? '-'} · placed now ${last?.log.relicsPlaced ?? 0} · Vault levels ${last?.vaults ?? 0} (gold ${Math.round(r.weeks.reduce((a, w) => a + (w.spend.vaults ?? 0), 0))})`);
   }
   return out.join('\n');
 }
@@ -862,7 +830,7 @@ export async function bench(seeds: number, weeks: number, sets: string | undefin
   const t0 = performance.now();
   const applied = applySets(sets);
   if (profile) setProfile(profile); // BT-009: the auto-player's avenue habits (policy knobs, never an engine change)
-  setIgnoreOptional(ignore); // BT-011 (D-0428 item 9): the player who ignores the pens and the forge
+  setIgnoreOptional(ignore); // BT-011 (D-0428 item 9): the player who ignores the pens
   const parts = quick ? QUICK : [{ from, seeds, weeks }];
   const tasks: Task[] = parts.flatMap(p => Array.from({ length: p.seeds }, (_, i) => ({ seed: p.from + i, weeks: p.weeks })));
   const runs: SeedRun[] = jobs > 1 && tasks.length > 1 ? await playParallel(tasks, jobs, { sets, profile, ignore }) : tasks.map(x => playSeed(x.seed, x.weeks));
@@ -870,7 +838,7 @@ export async function bench(seeds: number, weeks: number, sets: string | undefin
   let at = 0;
   for (const [k, p] of parts.entries()) {
     if (k) console.log('');
-    console.log(`bench: ${p.seeds} seeds (${p.from}–${p.from + p.seeds - 1}) × ${p.weeks} weeks · profile ${profile ?? 'spread'} (${Object.entries(HABITS.avenue).map(([k, v]) => `${k} ${v}`).join(', ')})${ignore ? ' · IGNORE: no pens, no forge (BT-011)' : ''}${applied.length ? ` · --set ${applied.join(', ')}` : ''}`);
+    console.log(`bench: ${p.seeds} seeds (${p.from}–${p.from + p.seeds - 1}) × ${p.weeks} weeks · profile ${profile ?? 'spread'} (${Object.entries(HABITS.avenue).map(([k, v]) => `${k} ${v}`).join(', ')})${ignore ? ' · IGNORE: no pens (BT-011)' : ''}${applied.length ? ` · --set ${applied.join(', ')}` : ''}`);
     report(runs.slice(at, (at += p.seeds)), p.weeks);
   }
   console.log(`wall ${r1((performance.now() - t0) / 1000)} s, --jobs ${jobs}`);
@@ -891,8 +859,6 @@ function report(runs: SeedRun[], weeks: number): void {
   console.log(boostsTable(runs));
   console.log('\nUnits are grown, not replaced (D-0468, BT-012; Skill Star-up, D-0474):');
   console.log(unitsTable(runs));
-  console.log('\nThe forge (D-0427, BT-010):');
-  console.log(forgeTable(runs));
   console.log('\nManpower (D-0813, D-0815; Thrall masters D-0812 point 3):');
   console.log(manpowerTable(runs));
   console.log('\nThe pens (D-0428, BT-011):');

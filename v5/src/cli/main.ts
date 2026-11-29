@@ -23,7 +23,7 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli show ladder                       the Prestige ladder: rungs paid, Prestige held, the rungs ahead and the manpower each adds
        cli show research [<building>|look <id>|want <goal>|map|upkeep]   Research: Ready now and the lanes, a building's tree, one node, I want more, the map, the Prestige upkeep
        cli do <id or number...>              apply choices in a row, then show (End week asks first: 'do end' shows the week's summary, 'do end yes' ends it)
-       cli auto --weeks N [--quiet false] [--ignore]   the auto-player plays N whole weeks (--ignore: it ignores the pens and the forge, BT-011)
+       cli auto --weeks N [--quiet false] [--ignore]   the auto-player plays N whole weeks (--ignore: it ignores the pens, BT-011)
        cli bench --seeds N --weeks N [--from S] [--set k=v,k2=v2] [--profile spread|quest|requests] [--ignore] [--dump file.json] [--quick|--full] [--jobs N] [--baseline <commit>]   the balance bench: seeds S..S+N-1 (S 1) offline, progress metrics (balance.md §2); the profile is the auto-player's gold-avenue spec (BT-009); --ignore plays a player who ignores the pens and the forge (BT-011); --quick seeds 1-2 x 60 wk and seed 1 x 120 (the prototype default; --seeds/--from/--weeks ignored), --full 8 x 120 (on request); --jobs seeds in parallel (default min(3, cores-1)); --baseline the same bench of another commit, cached (bench.ts header)
        cli calib --seeds N --weeks N [--every 3] [--runs 40] [--node-runs 6] [--from S] [--set k=v]   shown odds against the real run (calibration bins)
        cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
@@ -156,7 +156,7 @@ async function main(): Promise<void> {
       return;
     case 'auto':
       applySets(flags.set);
-      setIgnoreOptional(flags.ignore === 'true'); // BT-011: the player who ignores the pens and the forge
+      setIgnoreOptional(flags.ignore === 'true'); // BT-011: the player who ignores the pens
       s = await autoWeeks(load(path), Number(flags.weeks ?? 1), flags.quiet !== 'false');
       save(path, s);
       console.log(renderScreen(s, textChoices(s)));

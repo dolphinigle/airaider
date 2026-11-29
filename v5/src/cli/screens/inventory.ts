@@ -29,6 +29,6 @@ export function warehouseLines(s: GameState): string[] {
   const e = warehouseE(s), cv = combineView(s);
   const out = [`  Effectiveness ${pct(e)}: every decay rate × 1/${Math.round(e * 100) / 100} (gold ${pct(P.base.decay.gold / e)}, goods ${pct(decayRate(s, 'wood'))}, perishable ${pct(P.base.decay.perishable / e)} a week; inflation ${goldDecay(s)} gold this week)`, `  ${inventoryLine(s)} (\`cli inv\`)`];
   if (!combinatorOpen(s)) out.push('  Combinator: a tier-3 upgrade (Research): two loose relics combine into one new relic as the week ends, for gold.');
-  else out.push(`  Combinator: ${cv.relics.length ? cv.relics.map(x => `${x.name} (${x.type}, Craftsmanship ${starText(x.craftsmanship)})`).join(' + ') : 'empty'}${cv.relics.length === 2 ? ` → combines as the week ends for ${combineCost(cv.relics[0]!, cv.relics[1]!)} gold` : ''}${cv.why ? ` (${cv.why})` : ''}`);
+  else out.push(`  Combinator: ${cv.relics.length ? cv.relics.map(x => `${x.name} (${x.type}, ${starText(x.star)})`).join(' + ') : 'empty'}${cv.relics.length === 2 ? ` → combines as the week ends for ${combineCost(cv.relics[0]!, cv.relics[1]!)} gold` : ''}${cv.why ? ` (${cv.why})` : ''}`);
   return out;
 }

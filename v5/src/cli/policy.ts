@@ -9,10 +9,10 @@
 //           walking there (level-ups are automatic at End week, D-0544): the rations at the Market (D-0449 to D-0452: a ration good short of its draw; Hygiene and Clothing once their building stands) ·
 //           Unknowns (reveal, hire, keep, replace junk, buy a room) · Jobs (a priority list of
 //           slots, best skill first) · the Contracts Office board · the pens (D-0428: sell weak captives, upgrade one to a
-//           thrall, Pit lessons) · relics · forging · selling surplus · the goal list (research, build, upgrades) ·
+//           thrall, Pit lessons) · relics · selling surplus · the goal list (research, build, upgrades) ·
 //           the Market · War Room targeting · End week.
 //   HABITS.ignoreOptional (BT-011, D-0428 item 9): a player who ignores the semi-optional content: never researches or builds the
-//           pens (the Captives group, the Training Pit, a building only thralls work) and never forges; Materials sell.
+//           pens (the Captives group, the Training Pit, a building only thralls work).
 //   run     node by node, to the end (D-0730: no Retreat).
 //   reward / report: reveals, then on.
 
@@ -27,18 +27,18 @@ import { buyWhy, familyOpen, onStall, stallCost, stallFamilies, stallGoods, stal
 import { coveredWp, materialUnits } from '../engine/base/rules';
 import {
   P, CAPTIVE_MARKET, DECAY_NODE, sellables, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
-  power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, worldSquad, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, FORGE, forgeSkill, forgerOf,
+  power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, worldSquad, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, skillCap, starCap, studentsOf, teachable, trainersOf, traineeOf, teacherSkill, awayIds, OBEDIENCE,
   BROKER, askedLevel, openRequests, requestMatches, requestNear, requestPay, sliderTop, captivePrice,
-  relicDiffs, relicMatches, relicMenuOf, relicNear, relicPay, reforgeDraft, valueStar, forgedValue, thingPrice,
-  rungsPaid, bestForger, firstDraft, firstType, typeLeans, typePicks, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, roomEffect, slotUnit, fitsSlot, slotAsk, slotFits,
+  thingPrice,
+  rungsPaid, unitStar, unitWorth, roomEffect, slotUnit, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, pensOpen,
   FOOD_GOODS, isHalt, marketMult, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
   healFee, dealtStar, injuryFee, itemGold, innSeekOpen, INN_SEEK_NODE, PLACE_NODE, placeShut, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
   supported, xpBar, YARD, ORDER_SKILL, defianceOf, defianceSum, mastersAtWork, WARD_NODE, isLocked, wardForecast, wardOf, wardOpen, wardenBusy, wardenOf, manpowerOver,
 } from '../engine/index';
-import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, tierMaterials, type RelicType, type SkillName } from '../engine/data';
+import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, tierMaterials, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
 import { raidTake, rumoured } from '../engine/events';
 import { levelTier } from '../engine/loot/table';
@@ -85,11 +85,7 @@ export const HABITS = {
   warehouseStep: 45,      // D-0968: the Warehouse's tier-2 step (◆3 and 150 gold) brings the plain decay rates back from x1.15: a sensible early buy
   combineWant: 50,        // D-0968: the Warehouse's steps to the Combinator and the Combinator itself while two loose relics fit no open slot
   attrSpread: 40,         // D-0966: the attribute trade on a unit whose highest and lowest rolled attributes stand this far apart (tenths)
-  keepMaterials: 2,       // unforged materials kept; the rest sell
   swapGain: 1,             // D-0426 item 5: a loose relic swaps a placed one out when it raises that slot's score this much
-  forgeWant: 30,          // D-0427, D-0802: the forge (Materials drop only once it is open): the Forge's research and build score this much more
-  forgeSlot: 92,          // D-0802: the Forger's place while a Material with an order waits on the Forge (none otherwise); E-0355: 72 -> 92, above the need servers (89): at 72 the leftover hand took it and the Forge worked at the skill-1 floor (work 1.0 against a median need of 2.2, met 0-3% of forges), for one week a Material
-  forgeUpgrade: 60,       // D-0802 item 9: a Forge tier step or named upgrade while a held Material needs more work than the Forge puts out
   bedsWant: 85,           // D-0799: the Infirmary's Patient beds upgrade, an early buy (the beds heal injuries)
   hardWant: 88,           // D-0804: the War Room's Hard quests upgrade, an early buy (the hard quest is won about 93% and pays the most a week)
   mediumWant: 90,         // D-0991: the War Room's Medium quests upgrade, the board's first step past three easy cards
@@ -144,8 +140,6 @@ export const HABITS = {
   questGoldShare: 0.7,    // the share of a quest's budget a player counts on as gold (the rest is drops)
   targetSlack: 0.7,       // a make-until target is lowered once what is enough falls under this share of it (D-0324)
   targetLowerGap: 5,      // E-0368: ... and by more than this many units (a small target flipped with the goal)
-  forgeTypeMargin: 1,     // E-0368: a forge's ordered Type changes only for a Forger this many levels better
-  relicStale: 4,          // relics.md section 6: a relic request nothing here fills or could, standing this many weeks, steps its difficulty down
   brokerSlot: 58,         // the Contracts Office's Broker (his work is paid as gold, D-1019) ranks here (below the Inn and the needs, above a hand that would only idle); a second Broker 30
   loanSlot: 50,           // B2 (E-0111): a Merc loan takes a hand whose wanted slot ranks under this (staffing counts such a hand as spare)
   contractKeepWeeks: 2,   // a Supply offer is filled only from stock beyond this many weeks of use (and beyond a cost material's stock)
@@ -174,7 +168,7 @@ export const HABITS = {
   avenueFocus: 1,         // a weight at or above this is an all-in avenue: its building is researched sooner and its Jobs staffed first
   avenueFocusBonus: 20,   // ... research score added for an all-in avenue
   // D-0428 (captives in the pens, BT-011): a simple sensible player's pen habits
-  ignoreOptional: false,  // BT-011 (D-0428 item 9): true plays a player who ignores the pens and the forge entirely (the bench's --ignore)
+  ignoreOptional: false,  // BT-011 (D-0428 item 9): true plays a player who ignores the pens entirely (the bench's --ignore)
   pensWant: 55,
   captiveMarketWant: 45,  // D-1068: the Captive Market's research once the company keeps thralls (a sensible thrall company buys its captives)
   slaverSlot: 60,         // D-1068: its Trafficker, while the company wants another captive (wantsCaptive)           // the Captive Yard (the pens) is researched at this score once Prison stands (its cells take the upgraded thralls)
@@ -265,7 +259,7 @@ const AVENUE_OF: Record<string, keyof AvenueWeights> = { 'War Room': 'warRoom', 
 const fitsMine = (s: GameState, kind: 'merc' | 'thrall'): boolean => manpowerUsed(s) + manpowerTake(kind) <= manpowerLimit(s) + HABITS.overManpower + 1e-9;
 const avenueWeight = (b: string): number => { const k = AVENUE_OF[b]; return k ? HABITS.avenue[k] : 1; };
 
-/** BT-011: switch the player that ignores the semi-optional content (the pens and the forge, D-0428 item 9) on or off. */
+/** BT-011: switch the player that ignores the semi-optional content (the pens, D-0428 item 9) on or off. */
 export function setIgnoreOptional(on: boolean): void { HABITS.ignoreOptional = on; }
 /**
  * BT-011 (D-0428 item 9): what a player ignoring the pens never researches, builds or upgrades: the Captives group (cells, pens, dreads),
@@ -688,7 +682,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return prestigeAct(s) ?? rationAct(s) ?? itemAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? brokerAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? levelAct(s) ?? toggleAct(s) ?? seekAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? combineAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? (HABITS.goldLevels ? goldLevelAct(s) : null) ?? targetAct(s);
+  return prestigeAct(s) ?? rationAct(s) ?? itemAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? brokerAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? levelAct(s) ?? toggleAct(s) ?? seekAct(s) ?? paintAct(s) ?? relicAct(s) ?? combineAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? (HABITS.goldLevels ? goldLevelAct(s) : null) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -1163,7 +1157,6 @@ const masterRank = (): number => (HABITS.thralls === 'many' ? HABITS.masterSlot 
 function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): number {
   const j = JOBS[b]![k]!, cat = category(b), wages = weeklyWages(s);
   const need = NEED_OF[b];
-  if (b === FORGE) return forgeReady(s) ? HABITS.forgeSlot : 0; // D-0802: a Forger only while a Material with an order waits
   if (j.kind === 'warden') return x.wardOrder ? HABITS.wardenSlot : 0; // D-0857: while a captive would convert soon (locked: kept apart, staffing)
   // a server with nothing to serve is a wasted hand, except the Doctor, who also heals (D-0305)
   // D-0426: the Mess Hall's Server outranks every slot (a merc short of Food leaves; a dimmed Prestige recovers)
@@ -1329,9 +1322,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
       // D-0453 build (U1): a hand who alone can still work a wanted slot further down is kept for it when another hand can take
       // this one (seed 1: the only Lore holder went to the Farm, the Library stood empty, held fell to 1 and the water yield
       // stayed dark for six weeks while the Laborers' Prestige-free slots, D-0455, never dimmed to free a hand)
-      // E-0357: not on the Forge: its Forger works one week a Material, so the best crafter leaves its Job for that week (kept for a
-      // Workshop it alone could work, the Forge took a Crafting 0.9 thrall while the Crafting 8.5 hand made goods)
-      if (free.length > 1 && sl.building !== FORGE) {
+      if (free.length > 1) {
         const sole = new Set<string>();
         for (let k = i + 1; k < slots.length; k++) {
           if (slots[k]!.prio < HABITS.wantedSlot) break; // sorted: the rest are below it too
@@ -1343,7 +1334,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
       }
       if (!free.length) { if (sl.prio >= HABITS.wantedSlot && elig[i]!.length) waiting++; return; }
       // never read the Jobs as they stand: the wanted Jobs must not change as the player moves units toward them
-      const lvl = (u: Merc): number => (sl.building === FORGE ? effLevel(u, forgeSkill(s, u)) : j.kind === 'warden' && x.wardOrder ? effLevel(u, ORDER_SKILL[x.wardOrder]) : j.skill ? effLevel(u, j.skill as never) : 0); // D-0325: the level the Job works at; D-0802: the Forger at the ordered Type's skill
+      const lvl = (u: Merc): number => (j.kind === 'warden' && x.wardOrder ? effLevel(u, ORDER_SKILL[x.wardOrder]) : j.skill ? effLevel(u, j.skill as never) : 0); // D-0325: the level the Job works at; D-0802: the Forger at the ordered Type's skill
       // best skill first; thralls take shared Jobs first, freeing mercs
       free.sort((a, b) => lvl(b) - lvl(a) || (a.thrall ? -1 : 1) - (b.thrall ? -1 : 1));
       out.set(free[0]!.id, key);
@@ -1543,8 +1534,6 @@ function pitAct(s: GameState): Act | null {
 function brokerAct(s: GameState): Act | null {
   if (!s.base.buildings[BROKER] || HABITS.ignoreOptional) return null;
   const at: Target = { screen: 'contracts' };
-  const ra = relicRequestAct(s, at);
-  if (ra) return ra;
   let best: { cmd: Command; v: number } | null = null;
   for (const { r } of openRequests(s)) for (const c of requestMatches(s, r)) { const v = requestPay(r, c).total - captivePrice(c); if (!best || v > best.v) best = { cmd: { t: 'brokerFill', request: r.id, unit: c.id }, v }; }
   if (best) { const a = listed(s, at, best.cmd); if (a) return a; }
@@ -1554,30 +1543,6 @@ function brokerAct(s: GameState): Act | null {
     const dead = openRequests(s).find(({ r }) => !requestMatches(s, r).length && !requestNear(s, r).length);
     if (dead) { const a = listed(s, at, { t: 'brokerReroll', request: dead.r.id }); if (a) return a; }
   }
-  return null;
-}
-
-/**
- * relics.md section 6, a sensible seller: fill the relic request with a loose relic that fills it (it pays the relic's price x the
- * multiplier, more than the Market's half); set the menu to what the company holds: the best loose relic's Type and Value star (else the
- * best Material's, as forged), at the highest difficulty open; a request nothing here fills or could, standing HABITS.relicStale weeks,
- * steps its difficulty down (a menu change brings a new one next week).
- */
-function relicRequestAct(s: GameState, at: Target): Act | null {
-  if (!forgeOpen(s)) return null;
-  const rq = s.broker?.relic?.status === 'open' ? s.broker.relic : null, menu = relicMenuOf(s);
-  if (rq) {
-    const x = relicMatches(s, rq).filter(r => !r.slot).sort((a, b) => relicPay(rq, b).total - relicPay(rq, a).total)[0];
-    if (x) { const a = listed(s, at, { t: 'relicFill', relic: x.id }); if (a) return a; }
-  }
-  const loose = s.roster.relics.filter(r => !r.slot).sort((a, b) => thingPrice(b) - thingPrice(a))[0];
-  const g = [...s.roster.materials].sort((a, b) => b.value - a.value)[0];
-  const type = loose?.type ?? (g ? firstType(g) : menu.type), star = loose ? valueStar(loose.value) : g ? valueStar(forgedValue(g.value, typePicks(g, firstType(g)))) : menu.star;
-  const diffs = relicDiffs(s), stale = rq && s.week - rq.week >= HABITS.relicStale && !relicMatches(s, rq).length && !relicNear(s, rq).length;
-  const top = diffs.at(-1)!, diff = stale ? diffs[Math.max(0, diffs.indexOf(menu.difficulty) - 1)]! : rq ? menu.difficulty : top;
-  if (type !== menu.type) { const a = listed(s, at, { t: 'relicMenu', type }); if (a) return a; }
-  if (star !== menu.star) { const a = listed(s, at, { t: 'relicMenu', star }); if (a) return a; }
-  if (diff !== menu.difficulty && diffs.includes(diff)) { const a = listed(s, at, { t: 'relicMenu', difficulty: diff }); if (a) return a; }
   return null;
 }
 
@@ -1999,7 +1964,7 @@ function targetsAct(s: GameState): Act | null {
   return null;
 }
 
-// ------------------------------------------------------------ relics, the forge, selling
+// ------------------------------------------------------------ relics, selling
 
 /**
  * Place the best loose relic in the open empty slot it scores best in (rooms and cells too), from the
@@ -2035,65 +2000,21 @@ function roomValue(r: Relic, m: Merc | undefined): number {
   return (Object.entries(e.skills).reduce((a, [k, v]) => a + (m.skills[k as SkillName] ? v! : 0), 0) + Object.values(e.attrs).reduce((a, v) => a + v! / 5, 0)) / 10;
 }
 
-/** D-0802, D-1096: a Material (or a relic to re-forge) with an order waits on the Forge and will be made (the Forger's place is wanted). */
-const forgeReady = (s: GameState): boolean => {
-  const d = normDraft(s, s.roster.draft), p = d && forgePreview(s, d);
-  return !!p && !HABITS.ignoreOptional && !(p.reforge && p.forger.unit && p.forger.craft <= p.relic!.craftsmanship);
-};
-
-/**
- * D-0427, D-0802, D-1096 (relics.md sections 2, 3, 6), a sensible smith: forge the Material the relic request would buy (as its Type), else
- * the most valuable one, as the Type an empty open slot takes (a Type lean one first) that the best Forger works best at; with no Material,
- * re-forge the relic the best Forger would raise most (a star or more). Staffing is jobsAct's (the Forger's place is wanted while something
- * waits: the unit who brings the most skill for the Type). One listed step at a time on the Forge's screen: the order (fm, fr), its Type
- * (fty); a Forger with nothing to forge is taken off (un).
- */
-function forgeAct(s: GameState): Act | null {
-  if (!forgeOpen(s) || HABITS.ignoreOptional) return null; // BT-011: the ignoring player never forges
-  const at: Target = { screen: 'forge' }, d = normDraft(s, s.roster.draft), on = forgerOf(s);
-  // E-0357: ranked by the Forgers who can actually come: a unit the wanted Jobs hold above the Forger's place stays there
-  const held = desiredJobs(s).prio;
-  const home = allUnits(s).filter(u => !awayIds(s).includes(u.id) && (u.id === on?.id || (held.get(u.id) ?? 0) <= HABITS.forgeSlot));
-  const rq = s.broker?.relic?.status === 'open' ? s.broker.relic : null, near = rq ? relicNear(s, rq) : [];
-  const mat = near.sort((a, b) => b.value - a.value)[0] ?? [...s.roster.materials].sort((a, b) => b.value - a.value || b.star - a.star)[0];
-  if (!mat) { // relics.md section 3: re-forge the relic the best Forger raises most
-    const gain = (r: Relic): number => bestForger(s, r.type, home).craft - r.craftsmanship;
-    const r = [...s.roster.relics].filter(x => gain(x) >= 1).sort((a, b) => gain(b) - gain(a))[0];
-    if (r) return d?.relic === r.id ? null : listed(s, at, { t: 'forgeDraft', ...reforgeDraft(r) });
-    if (d) return listed(s, at, { t: 'forgeClear' });
-    return on ? listed(s, at, { t: 'unassign', unit: on.id }) : null;
-  }
-  const bySkill = (xs: RelicType[]): RelicType[] => [...xs].sort((a, b) => bestForger(s, b, home).level - bestForger(s, a, home).level);
-  // D-0427: slots take only the Types they ask, so forge into a Type an empty open slot takes: a Type lean one first, else the asked Type
-  // with the best Forger; with no empty slot, the best Type lean. The request's Material goes to the request's Type
-  const asked = new Set(openSlots(s).filter(x => !relicIn(s, x) && !s.roster.relics.some(r => !r.slot && fitsSlot(s, r, x))).flatMap(x => slotAsk(s, x)));
-  const leaned = typeLeans(mat).map(l => l.name as RelicType);
-  const type = rq && near.includes(mat) ? rq.type : bySkill(leaned.filter(t => asked.has(t)))[0] ?? bySkill([...asked])[0] ?? bySkill(leaned)[0] ?? firstType(mat);
-  if (!d || d.material !== mat.id) return listed(s, at, { t: 'forgeDraft', ...firstDraft(mat), type });
-  // E-0368: the Type a Forger is ordered for changes only for a Forger a level better (the type and the staffing read each other)
-  if (d.type !== type && (rq?.type === type || bestForger(s, type, home).level >= bestForger(s, d.type as RelicType, home).level + HABITS.forgeTypeMargin)) return listed(s, at, { t: 'forgeDraft', ...d, type });
-  return null;
-}
-
-/** Sell what has no use: in debt, anything (captives, Unknowns, materials, loose relics, then thralls); else relics and materials past the keep counts. */
+/** Sell what has no use: in debt, anything (captives, Unknowns, loose relics, then thralls); else loose relics past the keep count. */
 function sellAct(s: GameState): Act | null {
   const at: Target = { screen: 'market' }, cs = peek(s, at).filter(c => c.cmd.t === 'sell');
   if (!cs.length) return null;
   const ro = s.roster;
   const kindOf = (c: Choice): string => (c.cmd.t === 'sell' ? c.cmd.kind : '');
   if (s.gold < 0) {
-    const order = ['captive', 'ticket', 'material', 'relic', 'thrall'];
+    const order = ['captive', 'ticket', 'relic', 'thrall'];
     const placed = new Set(ro.relics.filter(r => r.slot).map(r => r.id));
     const c = [...cs].filter(x => !(x.cmd.t === 'sell' && placed.has(x.cmd.id))).sort((a, b) => order.indexOf(kindOf(a)) - order.indexOf(kindOf(b)))[0];
     if (c) return { at, cmd: c.cmd };
   }
-  // D-0968: not one on the combinator; relics.md section 6: not one the relic request buys (or a Material it would), the cheapest first
-  const rq = s.broker?.relic?.status === 'open' ? s.broker.relic : null, wanted = new Set([...(rq ? relicMatches(s, rq) : []), ...(rq ? relicNear(s, rq) : [])].map(x => x.id));
-  const loose = ro.relics.filter(r => !r.slot && !(s.inv?.combine ?? []).includes(r.id) && !wanted.has(r.id) && ro.draft?.relic !== r.id).sort((a, b) => thingPrice(a) - thingPrice(b));
+  // D-0968: not one on the combinator, the cheapest first
+  const loose = ro.relics.filter(r => !r.slot && !(s.inv?.combine ?? []).includes(r.id)).sort((a, b) => thingPrice(a) - thingPrice(b));
   if (loose.length > HABITS.keepRelics) { const c = cs.find(x => x.cmd.t === 'sell' && x.cmd.id === loose[0]!.id); if (c) return { at, cmd: c.cmd }; }
-  const mats = [...ro.materials].filter(g => !wanted.has(g.id)).sort((a, b) => a.value - b.value);
-  // BT-011: a player who never forges sells every Material
-  if (mats.length > (HABITS.ignoreOptional ? 0 : HABITS.keepMaterials)) { const c = cs.find(x => x.cmd.t === 'sell' && x.cmd.id === mats[0]!.id); if (c) return { at, cmd: c.cmd }; }
   return null;
 }
 
@@ -2334,7 +2255,7 @@ const combineWanted = (s: GameState): boolean => !HABITS.ignoreOptional && unpla
 function combineAct(s: GameState): Act | null {
   if (!combinatorOpen(s)) return null;
   const at: Target = { screen: 'building', id: P.inventory.building }, on = s.inv?.combine ?? [];
-  const xs = unplaceable(s).filter(r => !on.includes(r.id)).sort((a, b) => b.craftsmanship - a.craftsmanship);
+  const xs = unplaceable(s).filter(r => !on.includes(r.id)).sort((a, b) => b.star - a.star);
   const mine = s.roster.relics.filter(r => on.includes(r.id));
   if (on.length >= 2 || !xs.length || mine.length + xs.length < 2) return null;
   const pair = [...mine, ...xs].slice(0, 2) as [Relic, Relic];
@@ -2399,7 +2320,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   else if (id === 'Infirmary') v = s.roster.mercs.some(m => m.injuries.length >= 2) ? 98 : injured ? 85 : 55; // healing before fighters run out
   else if (id === 'Captive Yard') v = s.base.buildings[TORTURE] && HABITS.thralls !== 'none' ? (HABITS.thralls === 'many' ? 85 : HABITS.pensWant) : 0; // D-1063: its Warden breaks captives (thralls come only from it), once Control stands
   else if (id === CAPTIVE_MARKET) v = keepsThralls(s) || s.base.buildings[BROKER] ? HABITS.captiveMarketWant : 0; // D-1068: once it keeps thralls; D-1095: or sells captives at the Broker's Hall
-  else if (id === BROKER) v = ((s.base.buildings[PIT] && pensOpen(s)) || forgeOpen(s)) && !HABITS.ignoreOptional ? HABITS.brokerWant : 0; // D-1094 point 25: the captive pillar's requests, once the Pit trains; relics.md section 6: or the relic request, once the Forge stands
+  else if (id === BROKER) v = s.base.buildings[PIT] && pensOpen(s) && !HABITS.ignoreOptional ? HABITS.brokerWant : 0; // D-1094 point 25: the captive pillar's requests, once the Pit trains (D-1178: no relic request)
   else if (id === PIT) v = pensOpen(s) && s.roster.mercs.some(u => u.skills.Intimidation) ? HABITS.pitWant : 0; // D-0428: captives' skill lessons (a Trainer, a merc (D-0845), holds Intimidation)
   // Terror, once there are thralls to level; E-0355: the Torture Chamber once one thrall stands (its masters are the thralls' Discipline)
   else if (id === TORTURE) v = HABITS.thralls !== 'none' && (s.roster.thralls.length >= 1 || s.roster.pens.length >= 1) ? HABITS.tortureWant : 0; // D-1063: Control before the first thrall (captives in the pens)
@@ -2416,9 +2337,6 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   // D-1130: whatever the gold idles: the winter's food lacks what the gatherers will make, and only the stall sells it (seed 2 met its
   // first winter with no Market, 0.8 vegetables and 86 gold, and emptied by week 15 with 200 gold)
   else if (id === 'Market') v = (HABITS.winterStock && winterKeep(s) > 0) || materialSource(s, { kind: 'research', building: id }) ? HABITS.marketOutWant : s.gold > HABITS.pileWeeks * weeklyWages(s) ? ([...rationDraws(s).keys()].some(g => (s.stock[g] ?? 0) < 0.05) || winterKeep(s) > 0 ? HABITS.marketOutWant : 45) : 20;
-  // E-0355 (D-0808: Materials drop only once it stands): the Forge once two Prestige buildings stand (+ forgeWant): at the default 10 and
-  // the no-hands cut it was researched on 1 of 6 seeds by week 120
-  else if (id === FORGE) v = prestigeBuilt >= 2 ? 35 : 0;
   else if (id === P.inventory.building) v = (s.inv?.stacks ?? []).some(x => x.n > 0) ? HABITS.warehouseWant : HABITS.warehouseIdle; // D-0976: it opens the consumables the ladder paid
   else if (id === P.items.building) v = s.base.buildings['War Room'] ? HABITS.arsenalWant : 0; // D-0978, D-0979; E-0371: a planner builds it before the medium card it packs for
   // production: goods served now (or the next cost rung's materials) first; the next need tier's goods later
@@ -2535,7 +2453,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     case 'special': if (n.id === WARD_NODE) return s.roster.pens.length ? HABITS.wardWant : 0; // D-0857: once the pens hold captives
       if (n.id === PLACE_NODE) return placeWanted(s, b) ? HABITS.placeWant : 0; // D-1016: the place upgrade once the staffing would put a hand there
       if (n.id && /^special:portions\d$/.test(n.id) && need) { const us = isDread(need) ? s.roster.thralls : s.roster.mercs; return us.some(m => m.level < P.roster.maxLevel && xpBar(m).blocked) ? HABITS.liftWant : 25; } // D-0929
-      return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : b === FORGE ? forgeUpgradeScore() : n.id === BEDS_NODE ? HABITS.bedsWant : n.id === INN_SEEK_NODE && seekWanted(s) ? 50 : n.id === INN_SEEK_NODE ? 25 : 15; // D-0799: the forge and the beds are upgrades; D-0939: the Race and Gender notices a spare buy (no balance reason)
+      return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : n.id === BEDS_NODE ? HABITS.bedsWant : n.id === INN_SEEK_NODE && seekWanted(s) ? 50 : n.id === INN_SEEK_NODE ? 25 : 15; // D-0799: the beds are upgrades; D-0939: the Race and Gender notices a spare buy (no balance reason)
     case 'yield': return n.good && (rationMakers(s).has(`${b}|yield:${n.good}`) || unmade(s).has(n.good)) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && itemGoods(s).has(n.good) ? HABITS.itemYieldWant : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now; D-0993: a battle item's
     case 'toggle': {
       // a need item whose goods sit in stock is Morale for everyone next week, for a small price (E-0039 r2: games, coal,
@@ -2746,9 +2664,8 @@ function rawCandidates(s: GameState): Candidate[] {
   // E-0376 round 5: a merc's bar held by Morale: the merc need buildings' research is not held back by "finish what it started"
   const heldBars = moraleHeld(s);
   // E-0355: the Torture Chamber with thralls standing is not cut either (its masters are the thralls' Discipline; cut, it came about week 80)
-  // the Forge neither (its one Forger works only the week a Material waits)
   // E-0376 round 5: the Contracts Office deals its board unstaffed (D-0508), so it needs no hand either
-  const hands = (b: string): number => ((JOBS[b] ?? []).some(j => j.kind === 'worker') && !moraleFor(b) && b !== FORGE && b !== 'Contracts Office' && !(b === TORTURE && s.roster.thralls.length) && spare <= 0 ? -HABITS.noHandsCut : 0);
+  const hands = (b: string): number => ((JOBS[b] ?? []).some(j => j.kind === 'worker') && !moraleFor(b) && b !== 'Contracts Office' && !(b === TORTURE && s.roster.thralls.length) && spare <= 0 ? -HABITS.noHandsCut : 0);
   // a buy that earns Prestige (a Prestige building, its research or tier step) may spend the margin: it raises held
   const lack = (c: { prestige: number; gold: number; wp: number; materials: string[]; seed?: { good: string; units: number } | null }, earns = false, winterOff = 0): string[] => {
     const sh: string[] = [];
@@ -2765,7 +2682,7 @@ function rawCandidates(s: GameState): Candidate[] {
       if (!r.ready || ignored(r.id)) continue;
       if (category(r.id) === 'Prestige' && prestigeOpenBlocked(s, r.cost, heldAway)) continue; // D-0794
       // E-0362: the thralls' Discipline (the Torture Chamber with thralls standing) is not held back by "finish what it started" either
-      const score = researchScore(s, r.id, wanted, foodBase.has(r.id) || rationMakers(s).has(r.id) || r.id === 'Contracts Office' || (heldBars && moraleFor(r.id)) || (r.id === TORTURE && s.roster.thralls.length) ? 0 : unbuilt) + hands(r.id) + ladderPush(s, r.id) + (r.id === FORGE ? forgeWant() : 0);
+      const score = researchScore(s, r.id, wanted, foodBase.has(r.id) || rationMakers(s).has(r.id) || r.id === 'Contracts Office' || (heldBars && moraleFor(r.id)) || (r.id === TORTURE && s.roster.thralls.length) ? 0 : unbuilt) + hands(r.id) + ladderPush(s, r.id);
       out.push({ kind: 'research', building: r.id, label: `research ${r.id}`, score, prestige: r.cost, gold: 0, wp: 0, materials: [], short: lack({ prestige: r.cost, gold: 0, wp: 0, materials: [] }, category(r.id) === 'Prestige') });
     }
   }
@@ -2773,7 +2690,7 @@ function rawCandidates(s: GameState): Candidate[] {
     if (ignored(name)) continue;
     if (category(name) === 'Prestige' && HABITS.staffBeforePrestige && unstaffedPrestige(s).filter(b => b !== name).length > HABITS.prestigeAhead) continue; // D-0794: its research is paid; build it, but not ahead of staffing another
     const c = buildCost(name), prod = category(name) === 'Gatherers' || category(name) === 'Workshops';
-    out.push({ kind: 'build', building: name, label: `build ${name}`, score: starvesNeed(s, name) ? HABITS.starvedNeed : (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name) + ladderPush(s, name) + (name === FORGE ? forgeWant() : 0), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c, category(name) === 'Prestige', winterSource(s, { kind: 'build', building: name })) });
+    out.push({ kind: 'build', building: name, label: `build ${name}`, score: starvesNeed(s, name) ? HABITS.starvedNeed : (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name) + ladderPush(s, name), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c, category(name) === 'Prestige', winterSource(s, { kind: 'build', building: name })) });
   }
   for (const b of Object.values(s.base.buildings)) {
     if (ignored(b.name)) continue;
@@ -2800,10 +2717,6 @@ function rawCandidates(s: GameState): Candidate[] {
   }
   return out.sort((a, b) => b.score - a.score || a.gold - b.gold);
 }
-/** D-0427, D-0802: the forge's pull on the Forge's research and build (none for a player who ignores the forge, BT-011). */
-const forgeWant = (): number => (HABITS.ignoreOptional ? 0 : HABITS.forgeWant);
-/** D-1096 (relics.md section 8): the Forge's need is gone, so its upgrades are a spare buy (relics.md gives them no effect on a relic). */
-const forgeUpgradeScore = (): number => 12;
 const goodValueOf = goodValue; // D-0800: materials at the one value the engine pays them at
 
 /** The goal: the top-scored purchase, affordable or not (the bench's "next wanted purchase"). */

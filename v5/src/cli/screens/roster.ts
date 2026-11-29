@@ -4,10 +4,10 @@ import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
 import { originText } from '../../engine/index';
 import {
-  P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, controlView, defianceOf, joinBlock, manpowerWarn, materialSummary, pensFull, pensLines,
+  P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, freePens, controlView, defianceOf, joinBlock, manpowerWarn, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
   quartersText, roomEffectText, fighterView, abilityLine, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
-  healFeeText, injuryFee, injuryLabel, injuryTenths, worstInjury, forgeStep, ticketFrom, relicSlotState, starRarity, xpBoostText,
+  healFeeText, injuryFee, injuryLabel, injuryTenths, worstInjury, ticketFrom, relicSlotState, starRarity, xpBoostText,
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
 import { lessonBlock } from './base';
@@ -135,19 +135,15 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
   },
   unknowns: s => {
     const ro = s.roster, out: string[] = [];
-    // D-0466, D-0467: each Unknown's leans as data beside its flavor line; a unit ticket's star is computed from them, a Material's is inherent
-    out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} (${starRarity(t.star)}) · Lv ${t.level} · from ${ticketFrom(t)}${rareTicket(t) ? ' · RARE FIND' : ''} · ${ticketValue(t)}g\n     leans: ${leansText(t.leans)}${t.kind === 'material' ? ` · base star ${starText(t.star)} (the reveal can climb it)` : ''}`)); // D-0426 item 4
+    // D-0466, D-0467: each Unknown's leans as data beside its flavor line; a unit ticket's star is computed from them, a relic ticket's is inherent
+    out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} (${starRarity(t.star)}) · Lv ${t.level} · from ${ticketFrom(t)}${rareTicket(t) ? ' · RARE FIND' : ''} · ${ticketValue(t)}g\n     leans: ${leansText(t.leans)}${t.kind === 'relic' ? ` · a relic of ${starText(t.star)} (its Type lean names its Type)` : ''}`)); // D-0426 item 4
     if (ro.tickets.length) out.push(`  (how sure a lean is: ${STRENGTHS.map(k => `${STRENGTH_GLYPH[k]} ${strengthText(k)}`).join(' · ')}; a starred lean that applies is a floor: its star rolls from it up)`); // X2: the GUI's Icon key, in words
-    const step = ro.tickets.some(t => t.kind === 'material') ? forgeStep(s) : null; // D-0798 item 4: the Material's next step
-    if (step) out.push(`  ${step.go === 'unknowns' ? 'A Material Unknown waits: identify it (its rv choice below), then forge it at the Smithy (from the base: forge).' : `${step.text} (${step.cli})`}`);
     out.push(...metLines(s));
-    if (ro.materials.length) out.push(`Materials (${forgeOpen(s) ? 'forge them into relics at the Forge (base: forge)' : 'forge them into relics once the Forge is built (research it on the Prestige tab)'}, or sell at the Market):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${materialSummary(g)})`));
     if (ro.relics.length) out.push('Relics:', ...ro.relics.map(x => `  ${x.name} ${starText(x.star)} (${relicSummary(x)})${x.slot ? ' · placed' : ''}`));
     const sell = sellables(s);
     if (sell.length) out.push(`Sells for: ${sell.map(x => `${x.name} ${x.price}g`).join(' · ')}`);
     return out;
   },
-  forge: forgeLines, // D-0427 (forge.md): the engine words the forge screen; the GUI's Forge screen prints the same lines
   pens: s => [...pensLines(s), ...(s.base.buildings['Training Pit'] ? ['', ...lessonBlock(s, 'Training Pit')] : []), ...brokerWants(s)],   // D-0428: the engine words the pens screen; D-1096 point 40: the Pit's lessons; the Broker's Hall's wants
 };
 
