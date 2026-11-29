@@ -9,7 +9,7 @@ import { openRooms } from './unlock-helpers';
 import type { GameState, Merc, Relic } from '../src/engine/types';
 
 const relic = (id: string, extra: Partial<Relic> = {}): Relic => ({
-  id, name: `Relic ${id}`, type: 'Clothing', star: 2, value: 0, qualities: [], slot: null, text: '', ...extra,
+  id, name: `Relic ${id}`, type: 'Clothing', star: 2, value: 0, qualities: [], holder: null, text: '', ...extra,
 });
 /** A merc with no trait or injury shifts, so its attribute reads as rolled. */
 function plain(s: GameState): Merc {
@@ -72,9 +72,9 @@ describe('D-0457: shifts, the relic and the formulas', () => {
   it('an Attribute quality adds 0.5 a star (5 tenths), a Skill quality 0.4 a star (4), with no cap (D-1022)', () => {
     expect(P.slots.attrPerStarTenths).toBe(5); // D-1048: a Skill quality's tenths come from the relic star table (roomSkillTenths)
     const e = roomEffect(relic('r1', { qualities: [{ group: 'Attribute', value: 'DEX', star: 3 }, { group: 'Skill', value: 'Cooking', star: 3 }] }));
-    // relics.md section 4: x Value's small bonus (a 1★ Value: x1.03)
-    expect(e.attrs.DEX).toBe(15); expect(e.skills.Cooking).toBe(Math.round(roomSkillTenths(3, 1) * 1.03));
-    expect(roomEffect(relic('r2', { qualities: [{ group: 'Attribute', value: 'DEX', star: 5 }] })).attrs.DEX).toBe(26);
+    // relics.md section 4: x Value's small bonus (D-1179: a value of 0 shows 0 Value stars, x1; was 1★, x1.03)
+    expect(e.attrs.DEX).toBe(15); expect(e.skills.Cooking).toBe(roomSkillTenths(3, 1));
+    expect(roomEffect(relic('r2', { qualities: [{ group: 'Attribute', value: 'DEX', star: 5 }] })).attrs.DEX).toBe(25); // D-1179: was 26 (x1.03)
     expect(roomEffect(relic('r3', { qualities: [{ group: 'Attribute', value: 'DEX', star: 1.5 }] })).attrs.DEX).toBe(8); // a half star rounds to a whole tenth
   });
   it('the skill factor reads the unrounded attribute: CON 11.3 works Athletics 5 at 5 × 1.065 × INT\'s 1', () => {
@@ -92,8 +92,8 @@ describe('D-0457: shifts, the relic and the formulas', () => {
 
 describe('D-0457: one decimal at the edge', () => {
   function equipped(): { s: GameState; m: Merc } {
-    // D-1022: the relic sits in the merc's room (the Dormitory's relic upgrade bought), where its qualities work on the merc
-    const s = openRooms(newGame({ seed: 4 })), m = plain(s), r = relic('r9', { qualities: [{ group: 'Attribute', value: 'CON', star: 1 }], slot: { kind: 'room', index: s.base.buildings.Dormitory!.rooms.findIndex(x => x.occupant === m.id) } });
+    // D-1179: the merc holds the relic itself, where its qualities work on it
+    const s = openRooms(newGame({ seed: 4 })), m = plain(s), r = relic('r9', { type: m.relicType, qualities: [{ group: 'Attribute', value: 'CON', star: 1 }], holder: m.id, given: 0 });
     for (const a of ['STR', 'DEX', 'INT', 'CHA', 'CON'] as const) m.attrs[a] = 100;
     m.attrs.CON = 113;
     s.roster.relics.push(r); m.worn = roomEffect(r);
@@ -118,7 +118,7 @@ describe('D-0457: no float in a saved state\'s attribute fields', () => {
   it('a new game played a few weeks keeps every attribute, shift and relic bonus a whole number', () => {
     let s = newGame({ seed: 2 });
     for (let i = 0; i < 400 && s.week <= 4; i++) { const c = autoPick(s, choices(s)); if (!c) break; s = step(s, c.cmd).state; }
-    const m = s.roster.mercs[0]!, r = relic('r77', { type: m.roomAsk[0]!, qualities: [{ group: 'Attribute', value: 'STR', star: 1.5 }, { group: 'Skill', value: 'Cooking', star: 2.5 }] });
+    const m = s.roster.mercs[0]!, r = relic('r77', { type: m.relicType, qualities: [{ group: 'Attribute', value: 'STR', star: 1.5 }, { group: 'Skill', value: 'Cooking', star: 2.5 }] });
     s.roster.relics.push(r); m.worn = roomEffect(r);
     const bad: string[] = [];
     const walk = (x: unknown, path: string, inAttr: boolean): void => {

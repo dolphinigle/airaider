@@ -1,7 +1,7 @@
 // D-0799: features open by a click: the Infirmary's Patient beds (D-1178: the Forge is gone). D-1022: the Prestige ladder's first relic prize opens no slot (the equipped slot is gone).
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step } from '../src/engine';
-import { BEDS_NODE, activeNodes, treeOf, activeSlots, claimRungs, firstRelicRung, makeBuilding, openSlots, rung, rungAt } from '../src/engine/base';
+import { BEDS_NODE, activeNodes, treeOf, activeSlots, claimRungs, firstRelicRung, makeBuilding, rung, rungAt } from '../src/engine/base';
 import { ticketKinds } from '../src/engine/roster';
 import { eventLine, renderScreen } from '../src/cli/screen';
 import { RESEARCH_NODES } from '../src/engine/data';
@@ -48,21 +48,18 @@ describe('D-0799 item 3: the Infirmary heals only with its Patient beds upgrade'
 });
 
 describe('D-1022 point 5: the first relic prize opens no slot', () => {
-  it('a unit has no slot of its own, before or after the prize; the prize is a relic in a Type some room asks for', () => {
+  it('the prize opens nothing; it is a relic in a Type a merc holding none wants (D-1179)', () => {
     const s = rich();
     const k = firstRelicRung();
     expect(k).toBeGreaterThan(0);
     expect(rung(k).kind).toBe('relic');
     expect(rung(k).text).not.toContain('slot');
-    expect(openSlots(s).every(x => x.kind === 'building' || x.kind === 'room' || x.kind === 'cell')).toBe(true);
     expect(renderScreen({ ...s, screen: { name: 'merc', id: s.roster.mercs[0]!.id, from: 'roster' } }, [])).not.toContain('Equipped relic');
-    const before = openSlots(s).length;
     s.base.prestige.rungs = k;
     s.base.prestige.held = rungAt(k);
     const ev: GameEvent[] = [];
     claimRungs(s, ev);
-    expect(openSlots(s).length).toBe(before);
     const relic = s.roster.relics.at(-1)!;
-    expect(s.roster.mercs.flatMap(m => m.roomAsk)).toContain(relic.type);
+    expect(s.roster.mercs.map(m => m.relicType)).toContain(relic.type);
   });
 });

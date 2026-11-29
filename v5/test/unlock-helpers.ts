@@ -13,9 +13,10 @@ export const openBeds = (b: BuildingState): BuildingState => {
 };
 /** An Infirmary with its Patient beds bought. */
 export const bedsInfirmary = (pos: number): BuildingState => openBeds(makeBuilding('Infirmary', pos));
-/** D-1022: the room and cell relic slots open (the housing at tier 2 with its relic upgrade bought), the unit's one relic slot. */
+/** D-1179: every unit can hold a relic: the Reliquary built at tier 2 (mercs from its build, thralls from its tier 2). */
 export const openRooms = (s: GameState): GameState => {
-  for (const name of ['Dormitory', 'Prison']) { const b = s.base.buildings[name]; if (b) { Object.assign(b.nodes, { t2: 1, relic: 1 }); b.tier = Math.max(b.tier, 2) as BuildingState['tier']; } }
+  const b = (s.base.buildings.Reliquary ??= makeBuilding('Reliquary', 40));
+  Object.assign(b.nodes, { t2: 1 }); b.tier = Math.max(b.tier, 2) as BuildingState['tier'];
   return s;
 };
 /** D-0804: the War Room's Hard quests upgrade bought (the weekly board holds the hard quest). */

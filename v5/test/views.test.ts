@@ -3,10 +3,10 @@
 import { unmetPenaltyOf } from '../src/engine/base/week';
 import { describe, expect, it } from 'vitest';
 import {
-  P, assignEffect, attrEffects, attrTenths, buildingKey, canWork, choices, clone, costView, slotFit, slotScore, levelGate, levelSummary, levelGain, maxHp, moraleBreakdown, moraleParts, moraleSources, power, wage, needScore, newGame, pitXp, lessonStatus, skillXpNeed, topSkillOf, xpBar, prestigeBar, previewMorale, previewWeek, step, topBar, type GameState,
+  P, assignEffect, attrEffects, attrTenths, buildingKey, canWork, choices, clone, costView, levelGate, levelSummary, levelGain, maxHp, moraleBreakdown, moraleParts, moraleSources, power, wage, needScore, newGame, pitXp, lessonStatus, skillXpNeed, topSkillOf, xpBar, prestigeBar, previewMorale, previewWeek, step, topBar, type GameState,
 } from '../src/engine';
 import { applyBaseCommand, buildCost, goodValue, makeBuilding, shortOf, treeOf } from '../src/engine/base';
-import type { GameEvent, Relic, Want } from '../src/engine/types';
+import type { GameEvent } from '../src/engine/types';
 import { BUILDINGS, DREADS, GOOD_GLYPH, GOOD_NAMES, JOBS, LEDGER } from '../src/engine/data';
 import { allUnits } from '../src/engine/util';
 import { autoPick } from '../src/cli/policy';
@@ -320,15 +320,6 @@ describe('week/views: a good stopped for want of an input', () => {
   });
   it('is empty for a building that is not a goods building', () => {
     for (const n of Object.keys(s0.base.buildings)) if (buildingKey(s0, n).kind !== 'goods') expect(buildingKey(s0, n).blocked, n).toEqual([]);
-  });
-});
-
-describe('roster/slotFit: a relic against a slot\'s wants', () => {
-  it("counts the wants it holds by slotScore's match and gives slotScore as the fit", () => {
-    const r = { qualities: [{ group: 'Skill', value: 'Lore', star: 2 }, { group: 'Attribute', value: 'STR', star: 1 }] } as unknown as Relic;
-    const wants = [{ group: 'Skill', value: 'Lore' }, { group: 'Skill', value: 'Athletics' }] as unknown as Want[];
-    expect(slotFit(r, wants)).toEqual({ held: [true, false], hits: 1, of: 2, score: slotScore(r, wants) });
-    expect(slotFit(r, [])).toEqual({ held: [], hits: 0, of: 0, score: slotScore(r, []) });
   });
 });
 

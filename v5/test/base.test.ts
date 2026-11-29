@@ -9,12 +9,12 @@ import {
   activeNodes, applyBaseCommand, baseChoices, buildCost, buildingOutput, consumeNeeds, freeRooms, goodValue, moraleLevelFor, needItems, nodeCost,
   noFed, prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, toggleUnits, toggleWork, treeOf, unitWork,
 } from '../src/engine/base';
-import { BUILDINGS, GOODS, JOBS, LEDGER, RELIC_TYPES, RESEARCH } from '../src/engine/data';
+import { BUILDINGS, GOODS, JOBS, LEDGER, RESEARCH } from '../src/engine/data';
 import { injuryFee, newInjury, sellables } from '../src/engine/roster';
 import { stallCost, stallGoods, stallUnit } from '../src/engine/base';
 import { healFee } from '../src/engine/base/week';
 import { clone } from '../src/engine/util';
-import { applyEff, buildingMods, entryEffs, relicMod, shortOf } from '../src/engine/base/rules';
+import { applyEff, buildingMods, entryEffs, shortOf } from '../src/engine/base/rules';
 import { toggleShown } from '../src/engine/base/wp';
 import { inputUnits, itemDrawShare, itemPoints, rationDraw, stallGold } from '../src/engine/base/tree';
 import { servicePoints } from '../src/engine/base/wp';
@@ -37,9 +37,6 @@ function rich(seed = 1): GameState {
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1000;
   for (const building of ['Farm', 'Inn']) { run(s, { t: 'research', building }); run(s, { t: 'build', building }); }
-  // D-0427: slots are Type-gated; these tests place relics of any Type, so every slot here takes every Type (the gate: test/slots.test.ts)
-  for (const b of Object.values(s.base.buildings)) if (b.relicAsk.length) b.relicAsk = [...RELIC_TYPES];
-  for (const m of s.roster.mercs) m.roomAsk = [...RELIC_TYPES];
   RICH.add(s);
   return s;
 }
@@ -81,12 +78,12 @@ function plain(m: Merc, skills: Record<string, number> = {}): Merc {
 const research = (s: GameState, b: string): void => { run(s, { t: 'research', building: b }); };
 const build = (s: GameState, b: string): void => { if (!s.base.research.includes(b)) research(s, b); run(s, { t: 'build', building: b }); };
 const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => ({
-  id, name: `Relic ${id}`, type: 'Artwork', star, value: 0, qualities: [], slot: null, text: '', ...extra,
+  id, name: `Relic ${id}`, type: 'Artwork', star, value: 0, qualities: [], holder: null, text: '', ...extra,
 });
 
 describe('buildings and the card (base.md B1–B8, B33)', () => {
-  it('B1: all 47 buildings exist with the table\'s Job, skill and max', () => {
-    expect(LEDGER.buildings).toHaveLength(47); // D-1178: the Forge left; D-1136: the Brewery, Scriptorium and Atelier joined (D-1103 points 553, 558-562); // D-1122: the Embassy joined, last; D-1094 point 34: the Broker's Hall joined; D-1070: the Apothecary joined; D-1068: the Captive Market joined; D-1063: the Thrall Mess and the Discipline Yard joined; // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
+  it('B1: all 48 buildings exist with the table\'s Job, skill and max', () => {
+    expect(LEDGER.buildings).toHaveLength(48); // D-1179: the Reliquary joined; D-1178: the Forge left; D-1136: the Brewery, Scriptorium and Atelier joined (D-1103 points 553, 558-562); // D-1122: the Embassy joined, last; D-1094 point 34: the Broker's Hall joined; D-1070: the Apothecary joined; D-1068: the Captive Market joined; D-1063: the Thrall Mess and the Discipline Yard joined; // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
     const job = (b: string, k = 0) => JOBS[b]![k]!;
     expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Librarian', 'Lore', 1]); // D-1017; D-1103 pt 562: Librarian
     expect([job('Apothecary').name, job('Apothecary').skill, job('Apothecary').max]).toEqual(['Apothecary', 'Doctor', null]); // D-1070: the Doctor skill's workshop
@@ -391,7 +388,7 @@ describe('work and production (B9–B14, B28)', () => {
     s.stock.fertilizer = 10;
     week(s);
     // D-1024: the toggle adds the Effectiveness it shows (twice its net: +50% at its first step) ...
-    expect(toggleShown(2)).toBeCloseTo(0.5);
+    expect(toggleShown(2)).toBeCloseTo(2 * P.base.toggleNet[0]!); // D-1179: net 27.5% at its first step (was 25%), shown twice
     expect(s.base.output.Farm! / off).toBeCloseTo((1 + P.base.tierStepMod + toggleShown(2)) / (1 + P.base.tierStepMod));
     // ... and draws goods worth its net of the base work, never x the Effectiveness (the Drink ration takes the rest of `used`), on the work the Farm's tiles take (D-0800)
     expect(s.base.flows.fertilizer!.drawn).toBeCloseTo((P.base.toggleNet[0]! * Math.min(workW(5), s.base.buildings.Farm!.tiles.filter(Boolean).length)) / goodValue('fertilizer'));
@@ -584,51 +581,6 @@ describe('housing, relics, theme (B15–B17, B27)', () => {
     run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
   });
-  it('B15, B16: one upgrade opens every building\'s slot (none on housing); rooms open with the room-relic node; a slot takes only its asked Type', () => {
-    const s = rich();
-    s.base.buildings.Farm!.relicAsk = ['Metalwork', 'Metalwork'];
-    s.roster.relics.push(relic('r1', 2, { type: 'Metalwork' }), relic('r2', 1));
-    expect(refused(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } })).toBe(true);
-    expect(refused(s, { t: 'research', building: 'Relic slots' })).toBe(true); // opens once a building is at tier 2
-    run(s, { t: 'buy', building: 'Farm', node: 't2' });
-    run(s, { t: 'research', building: 'Relic slots' });
-    expect(refused(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'building', building: 'Farm' } })).toBe(true); // a Decor: the Farm takes Restraint or Tool (D-0427)
-    run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
-    run(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'building', building: 'Inn' } });
-    expect(refused(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'building', building: 'Dormitory' } })).toBe(false); // D-1136: the Dormitory has a building slot now (Quarters' building, relics.md section 10)
-    expect(refused(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'room', index: 0 } })).toBe(true);
-    run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
-    run(s, { t: 'buy', building: 'Dormitory', node: 'relic' });
-    run(s, { t: 'placeRelic', relic: 'r2', slot: { kind: 'room', index: 0 } });
-    expect(s.roster.relics.find(r => r.id === 'r2')!.slot).toEqual({ kind: 'room', index: 0 });
-  });
-  it('relic mod: the star table on the slot score (relics.md section 4: the average effective stars), x Value\'s bonus; a room relic adds its score\'s Morale', () => {
-    const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 1 });
-    run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 });
-    run(s, { t: 'buy', building: 'Farm', node: 't2' });
-    run(s, { t: 'research', building: 'Relic slots' });
-    s.base.buildings.Farm!.relicWants = [{ group: 'Skill', value: 'Nature' }];
-    s.roster.relics.push(relic('r1', 5, { qualities: [{ group: 'Skill', value: 'Nature', star: 5 }] })); // score 5, Value 1★ (x1.03)
-    week(s);
-    const bare = s.base.output.Farm!;
-    run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
-    week(s);
-    // D-1022: steeper than linear in the slot score, no cap
-    const t = P.base.relicModByStar, vb = 1 + P.relic.valueBonus; // D-1046: the star table, on the last step's slope past 5
-    expect(relicMod(40)).toBeCloseTo(t[4]! + (t[4]! - t[3]!) * 35);
-    expect(relicMod(1)).toBeGreaterThan(0); expect(relicMod(3)).toBeCloseTo(t[2]!);
-    expect(relicMod(4) / relicMod(2)).toBeGreaterThan(2);
-    expect(s.base.output.Farm! / bare).toBeCloseTo((1 + P.base.tierStepMod + relicMod(5) * vb) / (1 + P.base.tierStepMod));
-    run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
-    run(s, { t: 'buy', building: 'Dormitory', node: 'relic' });
-    const room = s.base.buildings.Dormitory!.rooms.findIndex(r => r.occupant === m.id);
-    m.wants = [{ group: 'Skill', value: 'Nature' }];
-    const before = m.morale;
-    run(s, { t: 'unplaceRelic', relic: 'r1' });
-    run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'room', index: room } });
-    week(s);
-    expect(m.morale - before).toBeCloseTo(5 * P.morale.roomRelicPerPoint * vb);
-  });
   it('B17: a theme changes only the theme fields; skill, slots and output stay; the Dormitory cannot be themed', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 4 });
     run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 });
@@ -818,7 +770,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     };
     for (const [p, kids] of Object.entries(EDGES)) for (const k of kids) expect(parent(k), k).toEqual([p]);
     const roots = RESEARCH.sections.flatMap(x => x.nodes).filter(n => !n.parents.length).map(n => n.id).sort();
-    expect(roots).toEqual(['Contracts Office', 'Dormitory', 'Farm', 'Inn', 'Library', 'Prison', 'War Room', 'Warehouse', 'Work Yard']); // D-0968: the Warehouse too; D-0803: the Forge is a root of the Prestige tab; D-0409: the Contracts Office is a root of the Quest tab like the Farm and the Inn
+    expect(roots).toEqual(['Contracts Office', 'Dormitory', 'Farm', 'Inn', 'Library', 'Prison', 'Reliquary', 'War Room', 'Warehouse', 'Work Yard']); // D-1179: the Reliquary, a root beside the Inn // D-0968: the Warehouse too; D-0803: the Forge is a root of the Prestige tab; D-0409: the Contracts Office is a root of the Quest tab like the Farm and the Inn
     expect(newGame({ seed: 1 }).base.research.sort()).toEqual(['Dormitory', 'Library', 'War Room', 'Work Yard']);
   });
   it.skip('P18, P19: Prestige buildings: toggles at T2–T4 only; unstaffed, nothing (D-0666); staffed, per W × output (D-0665)', () => {
@@ -881,7 +833,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(s.base.prestige.sources.Library).toBeLessThanOrEqual(2 * main + 0.1);
     expect(s.base.prestige.sources.Library! - main).toBeLessThanOrEqual(P.prestige.bonusShare * P.prestige.buildingMaxW * P.prestige.buildingPerW);
   });
-  it('P23 (D-0606): buying an upgrade changes Prestige held by nothing; P25: every placed relic adds Prestige; moving a relic adds none by itself', () => {
+  it('P23 (D-0606): buying an upgrade changes Prestige held by nothing; P25 (D-1179): every held relic adds its star once it works; moving it adds none by itself', () => {
     // the relics' source only: a Prestige building's share moves with its own dimming
     const s = rich(), raw = (x: GameState) => x.base.prestige.sources.relics ?? 0;
     week(s);
@@ -895,68 +847,34 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(rest(s)).toBe(rest(plain));
     expect(Object.keys(s.base.prestige.sources).sort()).toEqual(Object.keys(plain.base.prestige.sources).sort());
     expect(raw(s)).toBe(h0);
-    run(s, { t: 'research', building: 'Relic slots' });
+    build(s, 'Reliquary');
+    const [a, b] = s.roster.mercs;
     s.roster.relics.push(relic('r1', 3));
-    run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
-    week(s);
+    run(s, { t: 'giveRelic', relic: 'r1', unit: a!.id });
+    week(s); // D-1179: given this week, it works from the next
     const h1 = raw(s);
-    expect(h1).toBe(h0 + 3 * P.prestige.perRelicStar);
-    run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Inn' } });
-    expect(s.tally.place).toBe(1);
+    expect(h1).toBe(h0);
+    s.week++; // the next week (this file's week() reads the rules, it does not turn the week)
     week(s);
-    expect(raw(s)).toBe(h1);
+    expect(raw(s)).toBe(h0 + 3 * P.prestige.perRelicStar);
+    run(s, { t: 'giveRelic', relic: 'r1', unit: b!.id });
+    expect(s.tally.place).toBe(1);
   });
-  it('P24: before a relic move, the choice lists the entries it would dim', () => {
-    const s = rich();
-    research(s, 'Mess Hall');
-    run(s, { t: 'buy', building: 'Farm', node: 't2' });
-    run(s, { t: 'research', building: 'Relic slots' });
+  it('P24 (D-1179): before a relic comes off, the Relic menu\'s choice lists the entries it would dim; the preview is next week\'s held', () => {
+    const s = rich(), m = s.roster.mercs[0]!;
+    build(s, 'Reliquary');
     s.roster.relics.push(relic('r1', 5));
-    run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
+    run(s, { t: 'giveRelic', relic: 'r1', unit: m.id });
     RICH.delete(s);
+    s.week++; // it works from the next week
     week(s);
     const held = s.base.prestige.held; // pad the in-use list to exactly the held level
     s.base.prestige.entries.push({ id: 'pad', kind: 'upgrade', building: '', node: 'pad', label: 'pad', cost: held - prestigeInUse(s), disabled: false, eff: 1, week: 1 });
     applyEff(s);
-    expect(projectDims(s, -5).dims.length).toBeGreaterThan(0);
-    s.screen = { name: 'building', id: 'Farm', from: 'base' };
-    const c = baseChoices(s).find(x => x.cmd.t === 'unplaceRelic')!;
+    s.screen = { name: 'relics', from: 'base' };
+    const c = baseChoices(s).find(x => x.cmd.t === 'takeRelic')!;
     expect((c.preview as { dims: unknown[] }).dims.length).toBeGreaterThan(0);
-  });
-  it('P8: efficiency scales what an entry unlocked: a dimmed Relic slots node dims the relics in building slots', () => {
-    const s = rich();
-    run(s, { t: 'buy', building: 'Farm', node: 't2' });
-    run(s, { t: 'research', building: 'Relic slots' });
-    // a relic holding every quality the Farm's slot wants (D-1096 point 32: a relic with none scores 0, so its mod could not dim)
-    const wants = (s.base.buildings.Farm!.relicWants ?? []).filter(w => w.group !== 'Value');
-    s.roster.relics.push(relic('r1', 5, { qualities: wants.map(w => ({ group: w.group, value: w.value, star: 5 })) as Relic['qualities'] }));
-    run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
-    const farm = s.base.buildings.Farm!, lit = buildingMods(s, farm, activeNodes(s, farm), 0);
-    s.base.prestige.held = prestigeInUse(s) - P.prestige.purchase[1]!; // the newest entry, the Relic slots node, at 0%
-    applyEff(s);
-    expect(s.base.prestige.entries.at(-1)!.eff).toBe(0);
-    expect(buildingMods(s, farm, activeNodes(s, farm), 0)).toBeLessThan(lit);
-    RICH.delete(s);
-    s.base.prestige.held = prestigeInUse(s) - P.prestige.purchase[1]!; applyEff(s);
-    recountPrestige(s, []);
-    expect(s.base.prestige.sources.relics).toBe(0);
-  });
-  it('P24: a relic move is projected whole: taking one out of a staffed Prestige building counts its lost output too', () => {
-    const s = rich(), m = plain(s.roster.mercs[0]!, { Lore: 10 });
-    run(s, { t: 'assign', unit: m.id, building: 'Library', job: 0 });
-    run(s, { t: 'buy', building: 'Farm', node: 't2' });
-    run(s, { t: 'research', building: 'Relic slots' });
-    s.roster.relics.push(relic('r1', 5, { qualities: [{ group: 'Skill', value: 'Lore', star: 3 }] }));
-    run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Library' } });
-    RICH.delete(s);
-    s.base.prestige.held = 1000; applyEff(s);
-    week(s);
-    s.screen = { name: 'building', id: 'Library', from: 'base' };
-    const take = baseChoices(s).find(x => x.cmd.t === 'unplaceRelic')!, p = take.preview as { held: number };
-    expect(p.held).toBeLessThan(projectDims(s, -5).held); // the star alone misses the relic's output mod
-    run(s, take.cmd as BaseCommand);
-    week(s);
-    expect(s.base.prestige.held).toBe(p.held);
+    expect((c.preview as { held: number }).held).toBe(projectDims(s, -5).held);
   });
   it('P24: next week\'s projection reads the Jobs as they stand now: moving the Scribe off drops it before End week (E-0039 playtest)', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Lore: 5 });

@@ -5,7 +5,7 @@ import { bedsInfirmary, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import {
   artKey, attrTenths, effLevel, skillXpNeed, captivePrice, marketSale, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMerc, newTicket, sellables, sellThing,
-  attackOf, improvisedAttack, improvisedClass, rollBattleSkill, rollCombat, skillLevel, styleOf, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, bestSkill, starCurve, unitStar, unitTicketStar, unitWorth,
+  attackOf, improvisedAttack, improvisedClass, rollBattleSkill, rollCombat, skillLevel, styleOf, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, bestSkill, starCurve, unitStar, unitTicketStar, unitWorth,
   dealtStar, injuryCap, injuryFee, landingKinds, newInjury, stackedStar,
 } from '../src/engine/roster';
 import { fightMerc } from '../src/engine/fight';
@@ -249,7 +249,7 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
     expect(dealtStar({ budget: 18, difficulty: 'easy' })).toBe(1);
     expect(dealtStar({ budget: 106, difficulty: 'easy' })).toBe(1); // D-1169: the cap reads the x1.22 multipliers (was 113 / 135 / 6569)
     expect(dealtStar({ budget: 107, difficulty: 'easy' })).toBe(1.5);
-    expect(dealtStar({ budget: 8015, difficulty: 'nightmare' })).toBe(5);
+    expect(dealtStar({ budget: Math.ceil(injuryFee(5) / injuryCap('nightmare')), difficulty: 'nightmare' })).toBe(5); // D-1179: the fees moved with the paper (was budget 8015)
     for (const d of ['easy', 'medium', 'hard', 'nightmare'] as const) for (const budget of [50, 400, 1500, 4000]) {
       const x = dealtStar({ budget, difficulty: d });
       if (x > 1) expect(injuryFee(x)).toBeLessThanOrEqual(injuryCap(d) * budget);
@@ -317,12 +317,8 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
 });
 
 describe('mercs.md checklist: relics', () => {
-  const relic = (o: Partial<Relic> = {}): Relic => ({ id: 'r900', name: 'Old Chair', type: 'Furniture', star: 2, value: 0, qualities: [], slot: null, text: 'x', ...o });
-  it('M26 (relics.md section 4, D-1178): a slot\'s score is the plain average of its wants\' own stars (a missing one 0); Type is a gate, not a score term', () => {
-    const r = relic({ type: 'Artwork', qualities: [{ group: 'Style', value: 'Gothic', star: 1.5 }, { group: 'Skill', value: 'Lore', star: 1 }, { group: 'Attribute', value: 'STR', star: 3 }] });
-    expect(slotScore(r, [])).toBe(0);
-    expect(slotScore(r, [{ group: 'Style', value: 'Gothic' }, { group: 'Skill', value: 'Doctor' }])).toBe(0.75);
-    expect(slotScore(r, [{ group: 'Attribute', value: 'STR' }, { group: 'Skill', value: 'Lore' }])).toBe((3 + 1) / 2); // D-1178: STR at its own 3★
+  const relic = (o: Partial<Relic> = {}): Relic => ({ id: 'r900', name: 'Old Chair', type: 'Furniture', star: 2, value: 0, qualities: [], holder: null, text: 'x', ...o });
+  it('M26: the level star cap (D-1179: no slot score; a held relic\'s effect is test/reliquary.test.ts)', () => {
     expect(levelStarCap(12)).toBe(3);
     expect(levelStarCap(5)).toBe(1);
     expect(levelStarCap(20)).toBe(5);

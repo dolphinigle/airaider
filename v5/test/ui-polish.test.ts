@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import { choices, newGame, step } from '../src/engine';
 import { BEDS_NODE, makeBuilding } from '../src/engine/base';
 import { buildingTree, treeNodes, workDoes } from '../src/engine';
-import { relicSlotGuide, relicSlotState, newTicket } from '../src/engine/roster';
+import { relicMenuState, newTicket } from '../src/engine/roster';
 import { BUILDINGS } from '../src/engine/data';
 import { renderScreen } from '../src/cli/screen';
 import { autoPick } from '../src/cli/policy';
@@ -62,7 +62,7 @@ describe('no record id reaches the player (ui-language.md: plain words)', () => 
         expect((workDoes(s, b) ?? []).join(' ')).not.toMatch(ID);
         for (const n of treeNodes(buildingTree(s, b))) expect(`${n.name} ${n.line} ${n.gate ?? ''} ${n.why.join(' ')}`, b).not.toMatch(ID);
       }
-      expect(relicSlotGuide(s).join(' ')).not.toMatch(ID);
+      expect(relicMenuState(s).state).not.toMatch(ID);
     }
   }, 120_000);
   it('the web and text UIs\' code writes no record id outside its comments', () => {
@@ -73,16 +73,16 @@ describe('no record id reaches the player (ui-language.md: plain words)', () => 
   });
 });
 
-describe('the slot guide says what is true now (D-0798 item 3)', () => {
-  it('the building slots: offered once any building reaches tier 2, on offer now once one has; the rooms: on offer on the Dormitory once it can buy it', () => {
+describe('the Relic menu\'s state says what is true now (D-0798 item 3, D-1179)', () => {
+  it('before the Reliquary: build it; built: open for the mercs, the thralls from its tier 2', () => {
     const s = newGame({ seed: 3 });
-    for (const b of Object.values(s.base.buildings)) b.tier = 1;
-    expect(relicSlotState(s, 'building').state).toContain('offered once any building reaches tier 2');
-    const dorm = s.base.buildings.Dormitory!;
-    dorm.tier = 2;
-    expect(relicSlotState(s, 'building').state).toMatch(/^on offer now/);
-    expect(relicSlotState(s, 'room').state).toMatch(/^on offer now: the Dormitory's .* upgrade/);
-    expect(relicSlotGuide(s).every(l => !l.includes('offered once'))).toBe(true);
+    expect(relicMenuState(s)).toMatchObject({ open: false });
+    expect(relicMenuState(s).state).toMatch(/^Build the Reliquary/);
+    s.base.buildings.Reliquary = makeBuilding('Reliquary', 9);
+    expect(relicMenuState(s)).toMatchObject({ open: true, thralls: false });
+    expect(relicMenuState(s).state).toMatch(/thralls from the Reliquary's tier 2/);
+    s.base.buildings.Reliquary.tier = 2;
+    expect(relicMenuState(s)).toMatchObject({ open: true, thralls: true });
   });
 });
 

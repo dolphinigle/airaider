@@ -60,12 +60,8 @@ describe('D-0818: the four human peoples', () => {
     expect(styleFits('Natural weapons', 'northerner')).toBe(false);
   });
 
-  it('one linked Style each: a room wants its people\'s Style, never another people\'s more often than any Style', () => {
+  it('one linked Style each (D-1179: no room wants it any more)', () => {
     expect(HUMAN_RACES.map(r => RACE_STYLES[r])).toEqual([['Rustic'], ['Medieval'], ['Japanese'], ['Tropical']]);
-    const s = newGame({ seed: 6 }), ms = Array.from({ length: 300 }, () => newMerc(s, { leans: [{ group: 'Trait', kind: 'race', name: 'northerner', strength: 'guaranteed' }] }));
-    const style = (v: string): number => ms.filter(m => m.wants[0]!.value === v).length;
-    expect(style('Rustic')).toBeGreaterThan(120); // about half plus its random share
-    expect(style('Medieval')).toBeLessThan(50);
   });
 
   it('the stand-in name follows the people', () => {

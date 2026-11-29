@@ -7,9 +7,8 @@ import { P, choices, newGame } from '../src/engine';
 import { DREADS, JOBS, NEED_BUILDING, RESEARCH_NODES, needName } from '../src/engine/data';
 import {
   TORTURE, buildingWp, consumeNeeds, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, houseUnit, itemPoints, itemWp,
-  makeBuilding, needItems, nodeCost, noFed, roomRelicMorale, runHomeWork, servicePoints, setMorale, slotOpen, slotScore, slotWants, treeOf,
+  makeBuilding, needItems, nodeCost, noFed, relicMorale, runHomeWork, servicePoints, setMorale, treeOf,
 } from '../src/engine/base';
-import { slotEff } from '../src/engine/base/rules';
 import { hungerWeek, newMerc, penCap, pensOpen, valueBonus } from '../src/engine/roster';
 import type { GameEvent, GameState, Merc, Relic } from '../src/engine/types';
 
@@ -172,16 +171,13 @@ describe('D-1063, D-1064: three thrall needs from goods only', () => {
   });
 });
 
-describe('D-1063: the cell relic mirrors the room relic', () => {
-  it('its score x cellRelicPerPoint, and Blessed adds its Terror', () => {
+describe('D-1063, D-1179: a thrall\'s relic mirrors a merc\'s, Terror for Morale', () => {
+  it('its star x cellRelicPerPoint x Value\'s bonus, once it works (the Reliquary at tier 2)', () => {
     const s = game(), [t] = thralls(s, 1);
-    const b = s.base.buildings.Prison!;
-    b.tier = 2; b.nodes.t2 = 1; b.nodes.relic = 1;
-    const slot = { kind: 'cell', index: b.rooms.findIndex(r => r.occupant === t!.id) } as const;
-    expect(slotOpen(s, slot)).toBe(true);
-    const r: Relic = { id: 'r1', name: 'Old Chain', type: 'Metalwork', star: 2, value: 0, qualities: [], slot, text: '' };
+    s.base.buildings.Reliquary = makeBuilding('Reliquary', 40);
+    s.base.buildings.Reliquary.tier = 2; s.base.buildings.Reliquary.nodes.t2 = 1;
+    const r: Relic = { id: 'r1', name: 'Old Chain', type: t!.relicType, star: 2, value: 0, qualities: [], holder: t!.id, given: 0, text: '' };
     s.roster.relics.push(r);
-    const plain = roomRelicMorale(s, t!);
-    expect(plain).toBeCloseTo(slotScore(r, slotWants(s, slot)) * P.morale.cellRelicPerPoint * valueBonus(r) * slotEff(s, slot)); // Value's bonus (relics.md section 4)
+    expect(relicMorale(s, t!)).toBeCloseTo(r.star * P.morale.cellRelicPerPoint * valueBonus(r)); // Value's bonus (relics.md section 4)
   });
 });

@@ -78,8 +78,8 @@ describe('engine contract (ARCHITECTURE.md rules 2–3)', () => {
     });
   });
   it('compares commands by value at every depth', () => {
-    expect(sameCmd({ t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } }, { slot: { building: 'Farm', kind: 'building' }, relic: 'r1', t: 'placeRelic' } as never)).toBe(true);
-    expect(sameCmd({ t: 'placeRelic', relic: 'r1', slot: { kind: 'room', index: 0 } }, { t: 'placeRelic', relic: 'r1', slot: { kind: 'room', index: 1 } })).toBe(false);
+    expect(sameCmd({ t: 'paint', building: 'Farm', tile: 0, good: 'flax' }, { good: 'flax', tile: 0, building: 'Farm', t: 'paint' } as never)).toBe(true);
+    expect(sameCmd({ t: 'giveRelic', relic: 'r1', unit: 'm1' }, { t: 'giveRelic', relic: 'r1', unit: 'm2' })).toBe(false);
   });
 });
 

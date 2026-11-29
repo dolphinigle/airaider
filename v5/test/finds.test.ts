@@ -5,7 +5,7 @@
 import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, openBeds, openHard } from './unlock-helpers';
 import { P, choices, newGame, nextRung, step, topBar, unitStar } from '../src/engine';
-import { claimRungs, limitAfter, makeBuilding, openSlots, relicIn, rung, rungAt, rungFor, rungManpower, slotAsk } from '../src/engine/base';
+import { claimRungs, limitAfter, makeBuilding, rung, rungAt, rungFor, rungManpower } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
 import { bankRun } from '../src/engine/quest/run';
 import { findHeadline, findView, newTicket, rareDrops, rareReveal, rareTicket, ticketKinds } from '../src/engine/roster';
@@ -115,10 +115,10 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     expect(rungFor(s, 2).item).toEqual(rungFor(t, 2).item); // the rung's own stream: the same consumable whatever the base
   });
 
-  it('a relic prize is a finished relic in a Type an empty slot asks, with its find moment; a ticket prize comes from "prestige" at the prize star', () => {
+  it('a relic prize is a finished relic in a Type a merc holding none wants (D-1179), with its find moment; a ticket prize comes from "prestige" at the prize star', () => {
     const s = newGame({ seed: 3 }), ev: GameEvent[] = [];
     s.base.prestige.rungs = 4; s.base.prestige.held = rungAt(4);
-    const relics = s.roster.relics.length, asks = s.roster.mercs.flatMap(m => m.roomAsk); // D-1022 point 5: the first relic prize opens no slot; it comes in a Type some room or cell asks
+    const relics = s.roster.relics.length, asks = s.roster.mercs.map(m => m.relicType); // D-1022 point 5, D-1179: it comes in a Type a merc holding none wants
     const lines = claimRungs(s, ev);
     expect(lines[0]).toMatch(/^Prestige \d+ reached: a 3★ relic \(see Stock\): /);
     expect(s.roster.relics).toHaveLength(relics + 1);

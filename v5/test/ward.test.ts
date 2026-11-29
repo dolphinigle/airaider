@@ -95,8 +95,7 @@ describe('D-0857: seating, progress and converting', () => {
     expect(m).toMatchObject({ thrall: false, level: 1 });
     expect(m.captive).toBeUndefined();
     expect(wage(m)).toBeGreaterThan(0);
-    expect(m.roomAsk.length).toBe(1);
-    expect(P.slots.askTypes.room).toContain(m.roomAsk[0]);
+    expect(P.slots.wantTypes.merc).toContain(m.relicType); // D-1179: a merc's wanted relic Type, dealt again on winning over
     expect(s.base.buildings.Dormitory!.rooms.some(r => r.occupant === m.id)).toBe(true);
     expect(s.tally.winOver).toBe(1);
   });
@@ -181,7 +180,7 @@ describe('D-0857 point 1: a thrall back to the pens', () => {
     s.roster.thralls.push(t);
     const q = s.base.buildings[QUARTERS]!;
     q.rooms[0]!.occupant = t.id;
-    s.roster.relics.push({ id: 'r1', name: 'Old Chain', type: 'Metalwork', star: 2, value: 0, qualities: [], slot: { kind: 'cell', index: 0 }, text: '' });
+    s.roster.relics.push({ id: 'r1', name: 'Old Chain', type: 'Metalwork', star: 2, value: 0, qualities: [], holder: t.id, given: 0, text: '' });
     const skills = clone(t.skills), traits = clone(t.traits);
     const card = on(s, 'merc', t.id), b = pick(card, x => x.cmd.t === 'toPens');
     expect(b.id).toBe(`pb${idNum(t.id)}`);
@@ -192,7 +191,7 @@ describe('D-0857 point 1: a thrall back to the pens', () => {
     expect(c.obedience).toMatchObject({ level: 1 }); // a thrall without one gains a fresh Obedience (D-1096: a captive's cap)
     expect(s.roster.thralls.some(x => x.id === t.id)).toBe(false);
     expect(s.base.buildings[QUARTERS]!.rooms[0]!.occupant).toBeNull();
-    expect(s.roster.relics.find(r => r.id === 'r1')!.slot).toBeNull();
+    expect(s.roster.relics.find(r => r.id === 'r1')!.holder).toBeNull(); // D-1179: its relic back to the stock
     // full pens: not listed
     const full = clone(s);
     while (full.roster.pens.length < 4) full.roster.pens.push(newMerc(full, { captive: true }));

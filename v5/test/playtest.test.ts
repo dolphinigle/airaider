@@ -5,7 +5,7 @@ import { hardGame, openBeds } from './unlock-helpers';
 import { choices, dealtStar, injuryStarText, newGame, step } from '../src/engine';
 import { newInjury } from '../src/engine/roster';
 import { estimateFight } from '../src/engine/fight';
-import { applyBaseCommand, costText, seedShort, shortOf } from '../src/engine/base';
+import { applyBaseCommand, costText, makeBuilding, seedShort, shortOf } from '../src/engine/base';
 import type { Cost } from '../src/engine/base/tree';
 import { fallbackName } from '../src/engine/text';
 import { line } from '../src/engine/text/ai';
@@ -140,25 +140,21 @@ describe('E-0039 playtest r4 fixes', () => {
     expect(end(s).label).not.toContain('NOT SERVED');
   });
 
-  it('relic placement ids name the relic and the slot, so a chain of placements stays on target', () => {
+  it('D-1179: the Relic menu\'s give ids name the relic, so a chain of gives stays on target', () => {
     let s = planBase(4);
-    s.gold = 1e6; for (const g of ['wood', 'planks', 'stone', 'clay', 'bricks', 'furniture', 'hides']) s.stock[g] = 1e4; // hides: the Halls T2 step (D-1103 points 619, 622)
-    for (const cmd of [{ t: 'build', building: 'Library' }, { t: 'buy', building: 'Dormitory', node: 't2' }, { t: 'buy', building: 'Dormitory', node: 'relic' }] as const) {
-      s.base.prestige.held = 1000;
-      const ev: GameEvent[] = []; applyBaseCommand(s, cmd, ev);
-      expect(ev.filter(e => e.t === 'error')).toEqual([]);
-    }
-    // each relic of the Type its room asks (D-0427: rooms' asks are dealt with their merc)
-    const ask = (i: number) => s.roster.mercs.find(m => m.id === s.base.buildings.Dormitory!.rooms[i]!.occupant)!.roomAsk[0]!;
-    const mk = (id: string, i: number) => ({ id, name: `Relic ${id}`, type: ask(i), star: 1, value: 0, qualities: [], slot: null, text: '' });
-    s.roster.relics.push(mk('r501', 0) as never, mk('r502', 1) as never);
-    s = step(s, { t: 'open', screen: 'dorm' }).state;
-    const ids = choices(s).filter(c => c.cmd.t === 'placeRelic').map(c => c.id);
-    expect(ids).toContain('rel501r1'); expect(ids).toContain('rel502r2');
-    s = step(s, choices(s).find(c => c.id === 'rel501r1')!.cmd).state;
-    s = step(s, choices(s).find(c => c.id === 'rel502r2')!.cmd).state; // the same id after the first placement
-    expect(s.roster.relics.find(r => r.id === 'r502')!.slot).toEqual({ kind: 'room', index: 1 });
-    expect(choices(s).some(c => c.id === 'unrel501')).toBe(true);
+    s.base.buildings.Reliquary = makeBuilding('Reliquary', 30);
+    const [a, b] = s.roster.mercs;
+    const mk = (id: string, type: string) => ({ id, name: `Relic ${id}`, type, star: 1, value: 0, qualities: [], holder: null, text: '' });
+    s.roster.relics.push(mk('r501', a!.relicType) as never, mk('r502', b!.relicType) as never);
+    const pick = (st: GameState, id: string): GameState => step(st, choices(st).find(c => c.id === id)!.cmd).state;
+    s = pick(s, 'relics'); // the base's Relics door
+    s = pick(s, `rpu${a!.id.slice(1)}`);
+    expect(choices(s).filter(c => c.cmd.t === 'giveRelic').map(c => c.id)).toEqual(expect.arrayContaining(['rgv501', 'rgv502']));
+    s = pick(s, 'rgv501');
+    s = pick(pick(s, 'rpux'), `rpu${b!.id.slice(1)}`);
+    s = pick(s, 'rgv502'); // the same id after the first give
+    expect(s.roster.relics.find(r => r.id === 'r502')!.holder).toBe(b!.id);
+    expect(choices(pick(s, 'rpux')).some(c => c.id === 'rtk501')).toBe(true);
   });
 
   it('the board odds count the checks that end a quest: gateChance is the product of their pass odds, 1 with none', async () => {
@@ -280,18 +276,6 @@ describe('E-0042 playtest round 6 fixes', () => {
       expect(ev.filter(e => e.t === 'error')).toEqual([]);
     }
   };
-
-  it('the research screen shows the Relic slots cost and what it is short of (its choice is listed only once affordable)', async () => {
-    const { renderScreen } = await import('../src/cli/screen');
-    let s = planBase(4);
-    s.gold = 1e4; s.stock.wood = 100; s.stock.clay = 100; s.stock.hides = 10; // hides: the Halls T2 step (D-1103 points 619, 622)
-    run(s, [{ t: 'build', building: 'Library' }, { t: 'buy', building: 'Dormitory', node: 't2' }]);
-    s.gold = 5; s.stock.planks = 100; s.stock.furniture = 100; // D-1136: the Relic slots research pays the Halls line's T2 planks and furniture
-    s = step(s, { t: 'open', screen: 'research' }).state;
-    const line = renderScreen(s, choices(s), ['map']).split('\n').find(l => l.includes('Relic Shelves'))!;
-    expect(line).toMatch(/\[\$\] 🏺 Relic Shelves: every building holds a relic · ◆\d+ · 🪙 \d+ \(have 5\) .* · Need \d+ more gold$/);
-    expect(choices(s).some(c => c.id === 'rsrelic')).toBe(false);
-  });
 
   // D-1122 (D-1103 point 356): the Trader is gone, so nobody away can close the stall (was: a Trader away left the small stock, D-0329);
   // D-1138: every open good sells, one w<n> a good, whoever is away
