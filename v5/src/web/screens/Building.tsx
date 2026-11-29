@@ -257,8 +257,8 @@ function Theme({ s, name, send }: { s: GameState; name: string; send: Send }) {
   );
 }
 
-/** The open choices the sheet draws itself (Back, 🌳 Upgrades, the Forge's screen, the Yard's Pens); the rest go to ⋯. */
-const SHOWN = ['back', 'research', 'forge', 'pens'];
+/** The open choices the sheet draws itself (Back, 🌳 Upgrades, the Yard's Pens); the rest go to ⋯. */
+const SHOWN = ['back', 'research', 'pens'];
 const HANDLED = ['combine', 'buy', 'buyAndUpgrade', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'makeUntil', 'pitLesson', 'innSeek', 'kinTick', 'kinScope', 'kinStrength', 'passCaptive'];
 
 /** ⋯: the theme (with the AI on) and every listed choice the sheet draws nowhere else (Rest). */
@@ -321,7 +321,7 @@ function Warehouse({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) 
       <p className="note">🎒 {inventoryLine(s)}</p>
       <h4 className="uh">Combinator</h4>
       {!combinatorOpen(s) ? <p className="note">A tier-3 upgrade (Research): two loose relics combine into one new relic as the week ends, for gold.</p> : <>
-        <p className="note" data-testid="combine-state">{cv.relics.length ? cv.relics.map(x => `${x.name} (${x.type}, Craftsmanship ${starText(x.craftsmanship)})`).join(' + ') : 'Empty.'}
+        <p className="note" data-testid="combine-state">{cv.relics.length ? cv.relics.map(x => `${x.name} (${x.type}, ${starText(x.star)})`).join(' + ') : 'Empty.'}
           {cv.cost != null && ` → combines as the week ends for ${cv.cost} gold.`}{cv.why && ` (${cv.why})`}</p>
         {off.length > 0 && <div className="wh-row">{off.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small">{c.label}</ChoiceBtn>)}</div>}
         {on.length > 0 && <div className="wh-row">{on.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small">{c.label}</ChoiceBtn>)}</div>}
@@ -374,7 +374,7 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
   return (
     <section className="screen bsheet" data-testid="building-card">
       <ScreenHead title={<span className="bs-title">{name}</span>} cs={cs} send={send}
-        right={<>{byId(cs, 'forge') && <span data-testid="card-forge"><ChoiceBtn c={byId(cs, 'forge')} send={send} kind="small go">🔨 Forge ▸</ChoiceBtn></span>}<InUse s={s} name={name} cs={cs} send={send} /><Upgrades s={s} name={name} cs={cs} send={send} /><Menu s={s} name={name} cs={cs} send={send} aiOn={aiOn} /></>} />
+        right={<><InUse s={s} name={name} cs={cs} send={send} /><Upgrades s={s} name={name} cs={cs} send={send} /><Menu s={s} name={name} cs={cs} send={send} aiOn={aiOn} /></>} />
       <div className="bs-hero">
         <span className="bs-art" {...tip([name, b.theme?.title ?? null, def.base.text && !/^(Unlocks around tier|Keep from tier)/.test(def.base.text) ? def.base.text : null])}><Art name={name} tier={b.tier} /></span>
         <Panel className="bs-headline">

@@ -7,7 +7,7 @@
 //   'Meet them ▸' / 'Later' (both close it, as Keep did; Meet them also brings the met Strangers into view). prefers-reduced-motion:
 //   every card at once.
 // - one ticket: the careful reveal on one big card: each lean chip stamps ✓ or ✗ (its odds in the tip), a floor climbs a star row
-//   to where it landed ('▲ above the floor!'), free rolls and traits pop onto the card, a Material's ladder climbs its star; Next,
+//   to where it landed ('▲ above the floor!'), free rolls and traits pop onto the card, a relic's qualities and Type; Next,
 //   Auto, Skip. Each step's words are its pip's tip (the CLI prints them).
 
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -43,22 +43,22 @@ function Back({ c, hide }: { c: PullCard; hide?: boolean }) {
       <span className="pc-no corner">#{c.no}</span>
       <span className="pc-kind" role="img" aria-label={pullKindName(c.kind)} {...tipProps([pullKindName(c.kind), `Lv ${c.level}`])}>{KIND_ICON[c.kind] ?? '❔'}</span>
       <TicketStar kind={c.kind} star={c.star} size="md" />
-      <LeanChips leans={c.promised.map(bare)} material={c.kind === 'material'} />
+      <LeanChips leans={c.promised.map(bare)} />
       <span className="pc-shine" aria-hidden="true" />
     </div>
   );
 }
 
-/** What came out: a unit's star (display only), name, skills and who they are; a Material's star (climbed?), name, qualities. */
+/** What came out: a unit's star (display only), name, skills and who they are; a relic's star, name, Type and qualities. */
 function Got({ c }: { c: PullCard }) {
   if (!c.found) return <p className="pc-gone" {...tipProps([c.result])}>{c.name || '…'}</p>;
-  if (c.kind === 'material') return (
+  if (c.kind === 'relic') return (
     <>
       <div className="gstar">
-        <StarRow n={c.got} size="lg" tip={[`Craftsmanship ${starNum(c.got)}`, c.up ? `climbed from the base ${starNum(c.star)}: surprise upward` : 'stayed at the base star']} focus />
-        {c.up && <span className="upb" {...tipProps(['Surprise upward', `the ladder climbed ${starNum(c.star)} → ${starNum(c.got)}`])}>⤴</span>}
+        <StarRow n={c.got} size="lg" tip={[`Star ${starNum(c.got)}`, 'its rarity']} focus />
       </div>
       <div className="gname">{BASE_GLYPH} {c.name}</div>
+      {c.type && <div className="note small">{c.type}</div>}
       <div className="sks">{c.qualities.map((q, i) => <QualityStar key={i} group={q.group} value={q.value} star={q.star} lean={q.lean} />)}</div>
     </>
   );
@@ -74,7 +74,7 @@ function Got({ c }: { c: PullCard }) {
 
 /** The promised chips (✓ hits, ✗ misses struck), then ▼ and what came out. */
 const Promised = ({ c }: { c: PullCard }) =>
-  <div className="chips pc-prom"><LeanChips leans={c.promised} material={c.kind === 'material'} /></div>;
+  <div className="chips pc-prom"><LeanChips leans={c.promised} /></div>;
 const Divider = () => <div className="divl" aria-hidden="true"><span>▼</span></div>;
 
 /** The flipped side: '#n' corner, what it promised (hits ticked, misses struck), ▼, then what you got. */
@@ -114,11 +114,10 @@ function Summary({ cards, onClose, note }: { cards: PullCard[]; onClose: () => v
       <div className="sstrip">
         {sm.unit && <span className="emb" {...tipProps([`Best unit star ${starNum(sm.unit.best)}`, `Unknown #${sm.unit.bestNo}`, high(sm.unit.high, 'unit skills')])}>
           <span aria-hidden="true">⭐</span><StarRow n={sm.unit.best} size="md" tip={false} /></span>}
-        {sm.material && <span className="emb" {...tipProps([`Best Craftsmanship ${starNum(sm.material.best)}`, `Unknown #${sm.material.bestNo}`, high(sm.material.high, 'Material stars')])}>
-          <span aria-hidden="true">⭐{BASE_GLYPH}</span><StarRow n={sm.material.best} size="md" tip={false} /></span>}
+        {sm.relic && <span className="emb" {...tipProps([`Best relic star ${starNum(sm.relic.best)}`, `Unknown #${sm.relic.bestNo}`, high(sm.relic.high, 'relic stars')])}>
+          <span aria-hidden="true">⭐{BASE_GLYPH}</span><StarRow n={sm.relic.best} size="md" tip={false} /></span>}
         {sm.hit > 0 && <span className="emb" {...tipProps([`${sm.hit} lean${sm.hit === 1 ? '' : 's'} hit`])}><HitMark hit />{sm.hit}</span>}
         {sm.miss > 0 && <span className="emb" {...tipProps([`${sm.miss} lean${sm.miss === 1 ? '' : 's'} missed`])}><HitMark hit={false} />{sm.miss}</span>}
-        {sm.up > 0 && <span className="emb" {...tipProps(['Surprise upward', `${sm.up} of ${sm.ups} Material ladders climbed`])}><span className="upb" aria-hidden="true">⤴</span>{sm.up}</span>}
       </div>
       <Close note={note} onClose={onClose} />
     </div>
@@ -199,7 +198,7 @@ function Climb({ x }: { x: Extract<RevealStep, { k: 'floor' }> }) {
 /** The careful card, filled up to step n: stamped leans, the floor climbing, then free rolls, traits, the ladder, the name. */
 function CarefulCard({ c, steps, n }: { c: PullCard; steps: RevealStep[]; n: number }) {
   const shown = steps.slice(0, n), cur = shown[n - 1];
-  const mat = c.kind === 'material';
+  const mat = c.kind === 'relic';
   const stamped = new Map<number, number>(), floors = new Set<string>();
   // revealSteps gives one 'lean' step per promised lean, in order: the k-th lean step stamps promised[k] (no object identity, the state is cloned each step)
   let li = 0;
@@ -217,7 +216,7 @@ function CarefulCard({ c, steps, n }: { c: PullCard; steps: RevealStep[]; n: num
           {c.promised.map((l, i) => {
             const at = stamped.get(i);
             return <span key={i} className={`cl-lean${at == null ? ' wait' : ''}${i === curLean ? ' stamp' : ''}`}>
-              {at == null ? <LeanChip l={bare(l)} material={mat} /> : <LeanChip l={l} material={mat} noLand={!floors.has(l.name)} extra={`${pc(at)} to apply`} />}
+              {at == null ? <LeanChip l={bare(l)} /> : <LeanChip l={l} noLand={!floors.has(l.name)} extra={`${pc(at)} to apply`} />}
             </span>;
           })}
           {!c.promised.length && <LeanChips leans={[]} />}
@@ -225,7 +224,7 @@ function CarefulCard({ c, steps, n }: { c: PullCard; steps: RevealStep[]; n: num
         {cur?.k === 'floor' && <Climb key={n} x={cur} />}
         <Divider />
         <div className="gstar">
-          {star != null ? <StarRow n={star} size="lg" tip={[mat ? `Craftsmanship ${starNum(star)}` : `Unit star ${starNum(star)}`]} focus /> : <span className="cc-hold" aria-hidden="true">?</span>}
+          {star != null ? <StarRow n={star} size="lg" tip={[mat ? `Star ${starNum(star)}` : `Unit star ${starNum(star)}`]} focus /> : <span className="cc-hold" aria-hidden="true">?</span>}
           {mat && ladder?.climbed && <span className="upb pop" {...tipProps(['Surprise upward', `the ladder climbed to ${starNum(ladder.star + 0.5)}`])}>⤴</span>}
         </div>
         {final && <div className="gname pop">{mat ? `${BASE_GLYPH} ` : ''}{c.name}</div>}

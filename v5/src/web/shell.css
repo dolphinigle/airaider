@@ -135,7 +135,7 @@ button.rp-good { font: inherit; cursor: pointer; }
 /* ---------------------------------------------------------------- a rare find's card (D-0426 item 4): above the screen, never over a button */
 .finds { display: grid; gap: var(--s2); margin: 0 0 var(--s3); }
 .find.k-panel { border: 2px solid var(--gold); background: var(--brass-soft); animation: k-toast-up var(--m) var(--ease); }
-.find.material.k-panel, .find.relic.k-panel { border-color: var(--prestige); }
+.find.relic.k-panel { border-color: var(--prestige); }
 .find .k-ptitle { font-size: var(--t-md); }
 .find-icon { position: relative; display: inline-block; font-size: var(--i-lg); line-height: 1; }
 .find-icon .k-badge { position: absolute; right: -10px; top: -8px; }

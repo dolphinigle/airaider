@@ -1,7 +1,7 @@
 // Market (D-0300, D-0304, D-0320; D-1122: no Trader, no premium; D-1138: goods only, any amount; ui-language.md): a shop. The head row:
 // the Unknowns fan with Pull all (rvall, or the one rv). The stall: one shelf a goods family's tier (base/stall.ts stallFamilies): an open
 // one's goods as NodeCards (icon, unit price, an amount box and the Buy button: the buyGoods command, greyed with buyWhy's reason), a
-// locked one dimmed with the upgrade that opens it. The bag: Tabs of what sells now (relics, thralls and captives, Materials, Unknowns),
+// locked one dimmed with the upgrade that opens it. The bag: Tabs of what sells now (relics, thralls and captives, Unknowns),
 // each a tile with its price button (sell<n>); a placed relic shows 📌 and asks to confirm in a Popover. No Market built: a locked
 // shop sign, and the bag still sells. Goods never sell. In winter a ❄ Chip in the head says food costs more (the CLI's winter line).
 
@@ -21,7 +21,7 @@ import './stock.css';
 
 type Send = ScreenProps['send'];
 
-/** An Unknown face down: its kind icon, its star (a Material's real base star; a unit ticket's label from its leans) and its level
+/** An Unknown face down: its kind icon, its star (a relic ticket's real star; a unit ticket's label from its leans) and its level
  *  (D-0602: read without a hover; the small fan of waiting tickets shows the icon alone). */
 function TicketBack({ t, size = 'md' }: { t: Pick<Ticket, 'kind' | 'star' | 'level'>; size?: 'sm' | 'md' }) {
   return (
@@ -105,10 +105,10 @@ function Sign() {
 
 // ------------------------------------------------------------ the bag
 
-type BagKey = 'relic' | 'unit' | 'material' | 'ticket';
+type BagKey = 'relic' | 'unit' | 'ticket';
 const BAG: { key: BagKey; icon: string; label: string }[] = [
   { key: 'relic', icon: '🏺', label: 'Relics' }, { key: 'unit', icon: '⛓', label: 'Thralls and captives' },
-  { key: 'material', icon: '🪨', label: 'Materials' }, { key: 'ticket', icon: '❓', label: 'Unknowns' },
+  { key: 'ticket', icon: '❓', label: 'Unknowns' },
 ];
 const bagOf = (c: Choice): BagKey => { const k = (c.cmd as { kind: string }).kind; return k === 'thrall' || k === 'captive' ? 'unit' : (k as BagKey); };
 
@@ -139,9 +139,9 @@ function BagItem({ s, c, send }: { s: GameState; c: Choice; send: Send }) {
     const r = ro.relics.find(x => x.id === cmd.id);
     if (r) {
       placed = r.slot ? slotName(s, r.slot) : undefined;
-      lines = [r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}`, `Craftsmanship ${starNum(r.craftsmanship)} · Value ${r.value} gold · star ${starNum(r.star)}`, placed && `placed: ${placed}`];
+      lines = [r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}`, `Value ${r.value} gold · star ${starNum(r.star)}`, placed && `placed: ${placed}`];
       pic = <><span className="mk-ipic"><TypeIcon type={r.type} className="st-picic" />
-        {placed && <span className="mk-ipin"><Badge kind="pin" tip={['Placed', placed]} /></span>}</span><StarRow n={r.craftsmanship} size="xs" tip={false} /></>;
+        {placed && <span className="mk-ipin"><Badge kind="pin" tip={['Placed', placed]} /></span>}</span><StarRow n={r.star} size="xs" tip={false} /></>;
     }
   } else if (cmd.kind === 'thrall' || cmd.kind === 'captive') {
     const m: Merc | undefined = [...ro.thralls, ...ro.pens, ...ro.met].find(x => x.id === cmd.id);
@@ -149,9 +149,6 @@ function BagItem({ s, c, send }: { s: GameState; c: Choice; send: Send }) {
       lines = [m.name, cmd.kind === 'thrall' ? `thrall, Lv ${m.level}` : ro.met.includes(m) ? 'met Stranger, a captive if kept' : 'captive', starNum(unitStar(m))];
       pic = <PortraitCard m={m} size="sm" name={false} stars tip={[]} />;
     }
-  } else if (cmd.kind === 'material') {
-    const g = ro.materials.find(x => x.id === cmd.id);
-    if (g) { lines = [g.name, `Star ${starNum(g.star)}: its rarity`, `Value ${g.value} gold`]; pic = <><span className="mk-ipic"><span className="st-picic" aria-hidden="true">🪨</span></span><StarRow n={g.star} size="xs" tip={false} /></>; }
   } else if (cmd.kind === 'ticket') {
     const t = ro.tickets.find(x => x.id === cmd.id);
     if (t) { lines = [...ticketTip(t, ticketNo(s, t.id)), 'sells at its floor']; pic = <TicketBack t={t} />; }

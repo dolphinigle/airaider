@@ -1,28 +1,26 @@
-// Stock (D-0308, D-0320; ui-language.md): the warehouse in three Tabs. Goods (D-0740, the goods breakdown): a card per good with its
+// Stock (D-0308, D-0320; ui-language.md): the warehouse in two Tabs. Goods (D-0740, the goods breakdown): a card per good with its
 // icon, name and stock (the key number), every line of its week in the open (green made, red used: who and how, D-0637), what went
 // without for want of it, and the net a week with how long the stock lasts; running out or short first, then the goods moving, then
-// the idle stock folded under one "Nothing made or used". Relics: inventory cards (the Type, Craftsmanship stars, quality
-// icon chips, trait chips with their effect in the tip, a footer of where it sits); a loose relic glows and shows its best fitting
-// slots (slotFits) as thumbnails with fit, gain and the projected Prestige (the choice's preview), each the listed place or swap choice (D-0426 item 5). Materials: the same
-// cards (the level found at in the tip) and ⚒ Forge when that choice is listed. The left bar's Goods rows open it lit on a good
+// the idle stock folded under one "Nothing made or used". Relics: inventory cards (the Type, the star, quality icon chips, a footer
+// of where it sits); a loose relic glows and shows its best fitting slots (slotFits) as thumbnails with fit, gain and the projected
+// Prestige (the choice's preview), each the listed place or swap choice (D-0426 item 5). The left bar's Goods rows open it lit on a good
 // (`focusStock`, D-0484). Numbers are the engine's: goodsBreakdown, previewWeek, slotFits, slotFit, roomEffectText, projectDims.
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import type { Choice, GameState, Material, Relic, RelicSlotRef } from '../../engine/types';
+import type { Choice, GameState, Relic, RelicSlotRef } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { TYPE_GLYPH, roomEffectText, flowFig, goodsBreakdown, previewWeek, projectDims, slotFit, slotFits, slotName, slotUnit, slotWants, traitText, type GoodsCard, type SlotFit } from '../../engine/index';
+import { TYPE_GLYPH, roomEffectText, flowFig, goodsBreakdown, previewWeek, projectDims, slotFit, slotFits, slotName, slotUnit, slotWants, type GoodsCard, type SlotFit } from '../../engine/index';
 import { buildingImg, cap, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TypeIcon } from '../TypeIcon';
 import { StarRow, ValueChip, starNum } from '../icons';
 import { Chip, CountUp, IconBtn, Popover, PortraitCard, ScreenHead, Tabs, num, tip, type TipLines } from '../kit';
-import { MaterialChips, QChip, Rest, sameSlot } from './parts';
+import { QChip, Rest, sameSlot } from './parts';
 import type { ScreenProps } from './props';
-import { ToForge } from './common';
 import './stock.css';
 
 type Send = ScreenProps['send'];
-type Tab = 'Goods' | 'Relics' | 'Materials';
+type Tab = 'Goods' | 'Relics';
 
 // ------------------------------------------------------------ Goods
 
@@ -107,7 +105,7 @@ function slotWho(s: GameState, slot: RelicSlotRef): string {
   return slotUnit(s, slot)?.name ?? (slot.kind === 'room' ? 'Empty room' : 'Empty cell');
 }
 
-/** The big picture of a relic or a Material: a relic's Type picture (D-0589), a Material's icon. */
+/** The big picture of a relic: its Type picture (D-0589). */
 function ItemPic({ icon, lines }: { icon: ReactNode; lines: TipLines }) {
   return (
     <span className="st-pic" role="img" {...tip(lines)}>
@@ -116,11 +114,6 @@ function ItemPic({ icon, lines }: { icon: ReactNode; lines: TipLines }) {
   );
 }
 
-/** A relic trait as a chip, its effect in the tip (traitText's words, "slot score" read as fit). */
-function TraitChip({ t }: { t: Relic['traits'][number] }) {
-  const eff = /\((.*)\)$/.exec(traitText(t))?.[1]?.replace(/slot score/g, 'fit') ?? '';
-  return <Chip size="sm" icon="✨" text={t} tip={[t, eff]} />;
-}
 
 /** One fitting slot of a loose relic: its picture, the fit, the gain over the relic there now and the Prestige held after placing
  *  (the choice's preview, against `held`, the same projection without the move); the dims it causes in the tip. It sends the place or swap choice. */
@@ -173,16 +166,15 @@ function RelicItem({ s, r, cs, send }: { s: GameState; r: Relic; cs: Choice[]; s
   return (
     <article className={`st-card${r.slot ? '' : ' loose'}`} data-testid="relic-card">
       <div className="st-top">
-        <ItemPic icon={<TypeIcon type={r.type} className="st-picic" />} lines={[r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}`, `Craftsmanship ${starNum(r.craftsmanship)}`, r.text]} />
+        <ItemPic icon={<TypeIcon type={r.type} className="st-picic" />} lines={[r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}${r.subtype ? ` (${r.subtype})` : ''}`, `Star ${starNum(r.star)}: its rarity`, r.text]} />
         <div className="st-id">
           <span className="st-name">{r.name}</span>
-          <StarRow n={r.craftsmanship} size="md" tip={[`Craftsmanship ${starNum(r.craftsmanship)}`]} focus />
+          <StarRow n={r.star} size="md" tip={[`Star ${starNum(r.star)}`, 'its rarity']} focus />
         </div>
       </div>
-      {(r.qualities.length > 0 || r.traits.length > 0) && <div className="st-chips">
+      {r.qualities.length > 0 && <div className="st-chips">
         <ValueChip value={r.value} />
-        {r.qualities.map((q, i) => <QChip key={i} q={q} hit={hit(i)} craft={r.craftsmanship} />)}
-        {r.traits.map(t => <TraitChip key={t} t={t} />)}
+        {r.qualities.map((q, i) => <QChip key={i} q={q} hit={hit(i)} />)}
       </div>}
       <footer className="st-foot">
         {r.slot
@@ -196,30 +188,10 @@ function RelicItem({ s, r, cs, send }: { s: GameState; r: Relic; cs: Choice[]; s
 
 function Relics({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
   const rs = [...s.roster.relics].sort((a, b) => (a.slot ? 1 : 0) - (b.slot ? 1 : 0)); // the loose ones first
-  if (!rs.length) return <p className="st-empty">🏺 None yet: the Forge makes them from Materials</p>;
+  if (!rs.length) return <p className="st-empty">🏺 None yet: quests drop relic Unknowns now and then</p>;
   return <div className="st-cards">{rs.map(r => <RelicItem key={r.id} s={s} r={r} cs={cs} send={send} />)}</div>;
 }
 
-function MaterialItem({ g }: { g: Material }) {
-  return (
-    <article className="st-card" data-testid="material-card">
-      <div className="st-top">
-        <ItemPic icon="🪨" lines={[g.name, `Star ${starNum(g.star)}: its rarity`, `Value ${g.value} gold`, g.text]} />
-        <div className="st-id">
-          <span className="st-name">{g.name}</span>
-          <StarRow n={g.star} size="md" tip={[`Star ${starNum(g.star)}`, 'its rarity']} focus />
-        </div>
-      </div>
-      <div className="st-chips st-mchips"><MaterialChips g={g} /></div>
-    </article>
-  );
-}
-
-function Materials({ s, act }: { s: GameState; act: ScreenProps['act'] }) {
-  return s.roster.materials.length
-    ? <><ToForge s={s} act={act} className="st-forge" /><div className="st-cards">{s.roster.materials.map(g => <MaterialItem key={g.id} g={g} />)}</div></>
-    : <p className="st-empty">🪨 None yet: quests drop them now and then</p>;
-}
 
 // ------------------------------------------------------------ the screen
 
@@ -247,9 +219,7 @@ export function focusStock(good: string): void {
   else pendingFocus = good;
 }
 
-const isForge = (c: Choice): boolean => c.cmd.t === 'open' && c.cmd.screen === 'forge';
-
-export function Stock({ s, cs, send, act }: ScreenProps) {
+export function Stock({ s, cs, send }: ScreenProps) {
   // read here, cleared in the effect below (React's strict mode runs this initializer twice)
   const [focus, setFocus] = useState<{ good: string; n: number } | null>(() => (pendingFocus ? { good: pendingFocus, n: 0 } : null));
   // D-0426 item 5: a loose relic opens the Relics tab, so a new one is placed from here at once (unless a good was asked for)
@@ -265,20 +235,15 @@ export function Stock({ s, cs, send, act }: ScreenProps) {
     const t = setTimeout(() => document.querySelector(`[data-testid="stock-good"][data-good="${CSS.escape(focus.good)}"]`)?.scrollIntoView({ block: 'center', behavior: 'smooth' }), 80);
     return () => clearTimeout(t);
   }, [focus]);
-  const n: Record<Tab, number> = { Goods: Object.values(s.stock).filter(x => x > 0.05).length, Relics: s.roster.relics.length, Materials: s.roster.materials.length };
-  const forge = cs.find(isForge);
-  const ICON: Record<Tab, string> = { Goods: '📦', Relics: '🏺', Materials: '🪨' };
-  let body: ReactNode;
-  if (tab === 'Goods') body = <Goods s={s} focus={focus?.good ?? null} />;
-  else if (tab === 'Relics') body = <Relics s={s} cs={cs} send={send} />;
-  else body = <Materials s={s} act={act} />;
+  const n: Record<Tab, number> = { Goods: Object.values(s.stock).filter(x => x > 0.05).length, Relics: s.roster.relics.length };
+  const ICON: Record<Tab, string> = { Goods: '📦', Relics: '🏺' };
+  const body: ReactNode = tab === 'Goods' ? <Goods s={s} focus={focus?.good ?? null} /> : <Relics s={s} cs={cs} send={send} />;
   return (
     <section className="screen st-screen">
       <ScreenHead title="Stock" cs={cs} send={send}
         right={<>
-          <Tabs items={(['Goods', 'Relics', 'Materials'] as const).map(t => ({ key: t, icon: ICON[t], label: t, count: n[t] }))} value={tab} onChange={k => setTab(k as Tab)} />
-          {tab === 'Materials' && forge && <IconBtn icon="⚒" tip={['Forge', forge.label]} c={forge} send={send} />}
-          <MoreMenu cs={cs} send={send} handled={['placeRelic']} skip={forge ? [forge.id] : []} testid="stock-more" />
+          <Tabs items={(['Goods', 'Relics'] as const).map(t => ({ key: t, icon: ICON[t], label: t, count: n[t] }))} value={tab} onChange={k => setTab(k as Tab)} />
+          <MoreMenu cs={cs} send={send} handled={['placeRelic']} testid="stock-more" />
         </>} />
       {body}
     </section>

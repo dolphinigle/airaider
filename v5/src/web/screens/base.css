@@ -78,13 +78,7 @@
 .chip.served { background: var(--ok-soft); border-color: var(--ok); color: #1f5536; }
 .sheet .tbl td:first-child { white-space: nowrap; }
 
-/* the forge (D-0427; the E-0103 mock's three columns, one on a phone) and the relic assignment (D-0426 item 5) */
-.forge { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1.1fr); gap: 12px; align-items: start; }
-@media (max-width: 1100px) { .forge { grid-template-columns: minmax(0, 1fr); } }
-.matcard { display: grid; gap: 4px; width: 100%; text-align: left; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; }
-button.matcard { cursor: pointer; }
-button.matcard:hover { border-color: var(--brass); }
-.matcard.sel { border-color: var(--brass); box-shadow: inset 4px 0 0 var(--brass); background: #fffaf0; }
+/* the relic assignment (D-0426 item 5) */
 .qchips { display: flex; flex-wrap: wrap; gap: 3px; }
 .qchips .chip { margin: 0; }
 .chip.q { background: var(--panel); }

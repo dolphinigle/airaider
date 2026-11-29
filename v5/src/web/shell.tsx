@@ -11,7 +11,7 @@ import { loadSave, type Prefs } from './App';
 import { SoundControl } from './sound';
 import { KIND_ICON, byId, cap, goodIcon, r1, unitById } from './look';
 import { GoodIcon } from './GoodIcon';
-import { MaterialCard, RelicCard } from './screens/parts';
+import { RelicCard } from './screens/parts';
 import { focusStock } from './screens/Stock';
 import type { ScreenProps } from './screens/props';
 import { LeanChips, TicketLine, UnitIcons } from './icons';
@@ -443,7 +443,7 @@ export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs:
 // ------------------------------------------------------------ D-0426 item 4: a rare find's reveal moment
 
 export type Find = Extract<GameEvent, { t: 'find' }>;
-/** A find drawn from itself (X2 review, D-0473: icons and star rows, not the text UI's lines): a ticket, a met or kept unit, a Material, a relic. */
+/** A find drawn from itself (X2 review, D-0473: icons and star rows, not the text UI's lines): a ticket, a met or kept unit, a relic. */
 function FindThing({ s, v }: { s: GameState; v: FindView }) {
   if (v.ticket) return <><TicketLine t={v.ticket} no={ticketNo(s, v.ticket.id)} kindIcon={KIND_ICON[v.ticket.kind] ?? '❔'} /><p className="note small">Lv {v.ticket.level}</p></>;
   if (v.unit) return (
@@ -454,7 +454,6 @@ function FindThing({ s, v }: { s: GameState; v: FindView }) {
       {v.unit.backstory && <p className="note flav sh-flav" {...tip([v.unit.backstory])}>{v.unit.backstory}</p>}
     </>
   );
-  if (v.material) return <MaterialCard g={v.material} />;
   if (v.relic) return <RelicCard r={v.relic} s={s} />;
   return <><b>{v.name}</b>{v.lines.map((l, k) => <p key={k} className="note">{l}</p>)}</>;
 }
@@ -490,10 +489,10 @@ export function FindBanner({ s, finds, onClose }: { s: GameState; finds: Find[];
 /** Events that make no text toast: the fight's beats, the pull's reveal, the ones drawn as typed toasts below, and the week's
  * bookkeeping the rail and the screens already show. */
 const NO_TEXT = new Set<GameEvent['t']>(['used', 'fightStart', 'act', 'heal', 'clock', 'down', 'fightEnd', 'screen', 'reveal', 'speech', 'bark', 'week', 'find', 'produced', 'consumed',
-  'shortage', 'injury', 'levelUp', 'xp', 'skillXp', 'morale', 'wage', 'sell', 'contract', 'questEnd', 'notice']); // D-1020: skillXp is the screens' Skill XP block
+  'shortage', 'injury', 'levelUp', 'xp', 'skillXp', 'morale', 'wage', 'sell', 'contract', 'questEnd']); // D-1020: skillXp is the screens' Skill XP block
 const EVENT_ICON: Partial<Record<GameEvent['t'], string>> = {
   built: '🏗️', upgraded: '⬆️', researched: '📚', disabled: '⏸️', enabled: '▶️', prestige: '◆', hire: '🤝', keep: '🤝', pass: '👋', dismiss: '👋',
-  death: '☠️', leave: '🚪', enthrall: '⛓️', winOver: '🤝', toPens: '↩️', forge: '⚒️', skillUp: '✦', starUp: '✦', info: 'ℹ️', error: '⚠️', event: '📜', board: '📋', depart: '🥾', node: '🧭',
+  death: '☠️', leave: '🚪', enthrall: '⛓️', winOver: '🤝', toPens: '↩️', skillUp: '✦', starUp: '✦', info: 'ℹ️', error: '⚠️', event: '📜', board: '📋', depart: '🥾', node: '🧭',
   check: '🎲', drop: '🎁', market: '🛒',
 };
 const TONE: Partial<Record<GameEvent['t'], Tone>> = { error: 'bad', death: 'bad', leave: 'bad', hire: 'ok', built: 'ok', upgraded: 'ok', researched: 'ok', starUp: 'ok' };

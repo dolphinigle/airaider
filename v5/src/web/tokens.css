@@ -87,7 +87,7 @@
   /* icons, faces */
   --i-sm: 16px; --i-md: 20px; --i-lg: 28px; --i-xl: 40px;
   /* D-0637: unit faces (the square portraits) twice the width and height; --pic-* keep the old sizes for the square pictures that
-     are not faces (relics, goods, Materials, a building's thumb, the merc's pose cells) */
+     are not faces (relics, goods, a building's thumb, the merc's pose cells) */
   --face-xs: 64px; --face-sm: 112px; --face-md: 192px; --face-lg: 256px;
   --pic-xs: 32px; --pic-sm: 56px; --pic-md: 96px; --pic-lg: 128px;
   /* D-0700: the hero list's face: ten rows fit between the top bar and the screen's bottom (the designer: "it should hold 20 from top to

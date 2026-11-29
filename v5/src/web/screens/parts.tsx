@@ -3,14 +3,14 @@
 // the engine's read helpers.
 
 import { useState, type ReactNode } from 'react';
-import type { BuildingState, Choice, GameState, Lean, Material, Merc, Quality, Quest, Relic, RelicSlotRef, Want } from '../../engine/types';
+import type { BuildingState, Choice, GameState, Lean, Merc, Quality, Quest, Relic, RelicSlotRef, Want } from '../../engine/types';
 import { TypeIcon } from '../TypeIcon';
 import { typeLabel } from '../../engine/data';
-import { P, modChips, modStar, modText, ATTR_GLYPH, RELIC_NODE, TYPE_GLYPH, askText, roomEffectText, slotUnit, qualityGlyph, relicIn, slotAsk, slotFits, slotName, slotOpen, slotFit, slotWants, traitGlyph, traitText, traitWants, unfitText, typeLeans, effStar, placeBuys, placeBuyName, type GoodLine, type SlotFit } from '../../engine/index';
-import { LeanChip, QualityStar, StarRow, ValueChip, starNum, tipProps } from '../icons';
+import { P, modChips, modStar, modText, ATTR_GLYPH, RELIC_NODE, TYPE_GLYPH, askText, roomEffectText, slotUnit, qualityGlyph, relicIn, slotAsk, slotFits, slotName, slotOpen, slotFit, slotWants, traitGlyph, traitWants, unfitText, placeBuys, placeBuyName, type GoodLine, type SlotFit } from '../../engine/index';
+import { QualityStar, StarRow, ValueChip, starNum, tipProps } from '../icons';
 import { MOD_ICON, TYPE_ICON, buildingImg, findChoice, goodIcon, hireWarning, r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
-import { ChoiceBtn, Stars, type Send } from '../ui';
+import { ChoiceBtn, type Send } from '../ui';
 import { Badge, Chip, Cost, Gauge, Modal, Popover, Slot, tip } from '../kit';
 export { LeanChips } from '../icons';
 import './base.css';
@@ -171,7 +171,7 @@ function PlaceRow({ s, c, slot, send, done }: { s: GameState; c: Choice; slot: R
     <button type="button" className="rs-pick" data-testid="relic-pick" {...tip([c.label, ...(dims.length ? [`dims next week: ${dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}`] : [])], { named: true })} onClick={() => { done(); send(c); }}>
       <TypeIcon type={r?.type} className="rs-pic" />
       <span className="rs-pname">{r?.name ?? cmd.relic}</span>
-      {r && <StarRow n={r.craftsmanship} size="xs" tip={false} />}
+      {r && <StarRow n={r.star} size="xs" tip={false} />}
       {pv?.score != null && <Chip size="sm" icon="🎯" n={pv.score} tip={['Fit', `${r1(pv.score)}`, r ? `holds ${slotFit(r, slotWants(s, slot)).hits} of ${slotWants(s, slot).length} wants` : null]} />}
       {pv?.gain != null && pv.gain !== 0 && <Chip size="sm" delta={pv.gain} tip={['Gain over the relic there now', `${pv.gain > 0 ? '+' : ''}${r1(pv.gain)}`]} />}
       {m && r && <span className="rs-eff">{roomEffectText(r, m)}</span>}
@@ -182,7 +182,7 @@ function PlaceRow({ s, c, slot, send, done }: { s: GameState; c: Choice; slot: R
 
 /**
  * A relic socket (building, room or cell, D-0300, D-0427, D-1022; ui-language.md "RelicSocket"): a Slot with the
- * placed relic's Type picture and Craftsmanship stars, or the asked Type's picture faint when empty, fainter under the lock (D-0589); the wants as icons in the tip; the fit
+ * placed relic's Type picture and stars, or the asked Type's picture faint when empty, fainter under the lock (D-0589); the wants as icons in the tip; the fit
  * as ✓ or a mini Gauge; place and swap from a Popover of the listed choices with their fit and gain chips; take out as × (the listed
  * choice). A closed slot shows nothing, or with `closed` a locked Slot with the reason in its tip.
  */
@@ -209,7 +209,7 @@ export function RelicSocket({ s, cs, send, slot, closed }: { s: GameState; cs: C
   return (
     <span className="rsock" data-testid="relic-socket">
       {r
-        ? <Slot state="filled" size="sm" label={lines[0]!} tip={lines} onClick={open}><span className="rs-in"><TypeIcon type={r.type} className="rs-ic" /><StarRow n={r.craftsmanship} size="xs" tip={false} /></span></Slot>
+        ? <Slot state="filled" size="sm" label={lines[0]!} tip={lines} onClick={open}><span className="rs-in"><TypeIcon type={r.type} className="rs-ic" /><StarRow n={r.star} size="xs" tip={false} /></span></Slot>
         : <Slot state={place.length ? 'empty' : 'ghost'} size="sm" icon={askPic} label={lines[0]!} tip={lines} onClick={open} />}
       {r && <Fit r={r} wants={wants} />}
       {take && <button type="button" className="rs-x" aria-label={`Take ${r!.name} out`} {...tip([take.label], { named: true })} onClick={() => send(take)}>×</button>}
@@ -236,51 +236,29 @@ export const ATTR_DOES: Record<string, string> = { STR: 'damage', DEX: 'attack s
 export const unitOf = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls].find(m => m.id === id);
 export const relicWhere = (s: GameState, r: Relic): string => (!r.slot ? 'not placed' : r.slot.kind === 'building' ? r.slot.building : `${r.slot.kind === 'room' ? 'Room' : 'Cell'} ${r.slot.index + 1}`);
 
-// ------------------------------------------------------------ Materials, relics and where a relic fits (D-0427, D-0426 item 5)
+// ------------------------------------------------------------ relics and where a relic fits (D-0427, D-0426 item 5, D-1178)
 
 /** A quality as a chip: "Style: Tribal ★★★"; lit when a slot wants it. */
-export function QChip({ q, hit, craft }: { q: Quality; hit?: boolean; craft?: number }) {
-  return <QualityStar group={q.group} value={q.value} star={q.star} hit={hit} eff={craft != null ? effStar(q, craft) : undefined} />;
+export function QChip({ q, hit }: { q: Quality; hit?: boolean }) {
+  return <QualityStar group={q.group} value={q.value} star={q.star} hit={hit} />;
 }
-/** A Material's chips (relics.md section 1): its Value, its qualities, its traits, then the Types it suits (its Type leans). */
-export function MaterialChips({ g }: { g: Material }) {
-  const lean = g.leans.filter(l => l.hit && l.kind !== 'Type').map(l => `${l.group}:${l.name}`);
-  return (
-    <>
-      <div className="qchips"><ValueChip value={g.value} />{g.qualities.map((q, i) => <QualityStar key={i} group={q.group} value={q.value} star={q.star} lean={lean.includes(`${q.group}:${q.value}`)} />)}
-        {g.traits.map(t => <span key={t} className="chip tr">{traitText(t)}</span>)}</div>
-      {typeLeans(g).length > 0 && <div className="qchips">
-        {typeLeans(g).map(l => <LeanChip key={l.name} l={l} material extra="The Forge orders this Type first" />)}
-      </div>}
-    </>
-  );
-}
-/** A Material as a card (the forge shelf, Stock, Unknowns); a button when it picks it. */
-export function MaterialCard({ g, sel, onPick, children }: { g: Material; sel?: boolean; onPick?: () => void; children?: ReactNode }) {
-  const body = <><span className="row"><b>🪨 {g.name}</b> <StarRow n={g.star} tip={[`Star ${starNum(g.star)}`, 'its rarity']} focus /></span><MaterialChips g={g} />{g.text && <span className="note small flav">{g.text}</span>}{children}</>;
-  return onPick ? <button type="button" className={`matcard${sel ? ' sel' : ''}`} onClick={onPick} aria-pressed={sel}>{body}</button> : <div className={`matcard${sel ? ' sel' : ''}`}>{body}</div>;
-}
-/** A relic's card: Type, Craftsmanship, qualities, traits with their effects (the forge's reveal, Stock). */
-/** A relic inline (Unknowns, Stock's placed list): its Craftsmanship as a star row, its qualities as quality stars, its traits. */
+/** A relic inline (Unknowns, Stock's placed list): its star as a star row, its Value and its qualities as quality stars. */
 export function RelicChips({ r }: { r: Relic }) {
   return (
     <span className="chips">
-      <StarRow n={r.craftsmanship} tip={[`Craftsmanship ${starNum(r.craftsmanship)}`]} focus />
+      <StarRow n={r.star} tip={[`Star ${starNum(r.star)}`, 'its rarity']} focus />
       <ValueChip value={r.value} />
-      {r.qualities.map((q, i) => <QChip key={i} q={q} craft={r.craftsmanship} />)}
-      {r.traits.map(t => <span key={t} className="chip tr">{traitText(t)}</span>)}
+      {r.qualities.map((q, i) => <QChip key={i} q={q} />)}
     </span>
   );
 }
-export function RelicCard({ r, s, children, luck, expected }: { r: Relic; s: GameState; children?: ReactNode; luck?: string; expected?: number }) {
+/** A relic's card (a find's reveal, Stock): Type and subtype, star, Value, qualities. */
+export function RelicCard({ r, s, children }: { r: Relic; s: GameState; children?: ReactNode }) {
   return (
     <div className="relcard">
-      <div className="row spread"><span><b><TypeIcon type={r.type} /> {r.name}</b> <span className="note">· {r.type}</span> <ValueChip value={r.value} /></span><span className="chip">{relicWhere(s, r)}</span></div>
-      <div className="row">Craftsmanship <StarRow n={r.craftsmanship} size="lg" tip={[`Craftsmanship ${starNum(r.craftsmanship)}`]} focus />
-        {expected != null && <span className="note small row">(shown {expected}★, Material <Stars n={r.star} />)</span>}
-        {luck && <span className={luck === 'lucky' ? 'lucky' : luck === 'unlucky' ? 'unlucky' : 'note small'}>{luck}</span>}</div>
-      <div className="qchips">{r.qualities.map((q, i) => <QChip key={i} q={q} craft={r.craftsmanship} />)}</div>
-      <div className="qchips">{r.traits.length ? r.traits.map(t => <span key={t} className="chip tr">{traitText(t)}</span>) : <span className="note small">No traits.</span>}</div>
+      <div className="row spread"><span><b><TypeIcon type={r.type} /> {r.name}</b> <span className="note">· {r.type}{r.subtype ? ` (${r.subtype})` : ''}</span> <ValueChip value={r.value} /></span><span className="chip">{relicWhere(s, r)}</span></div>
+      <div className="row">Star <StarRow n={r.star} size="lg" tip={[`Star ${starNum(r.star)}`, 'its rarity']} focus /></div>
+      <div className="qchips">{r.qualities.map((q, i) => <QChip key={i} q={q} />)}</div>
       {r.text && <span className="note small flav">{r.text}</span>}
       {children}
     </div>
@@ -295,7 +273,7 @@ function WantChips({ s, f, r }: { s: GameState; f: SlotFit; r: Relic }) {
 }
 /**
  * D-0426 item 5: every open slot as seen from one relic: its asked Type, what is there now, the score and the gain; with `cs`, a Place / Swap button per fitting slot (the engine's listed placeRelic choice). The
- * slots of the wrong Type fold away under one line. `expected`: a draft's expected relic (no buttons; forge.md "where it would fit").
+ * slots of the wrong Type fold away under one line. `expected`: no buttons (a relic shown before it is held).
  */
 export function FitList({ s, r, cs, send, expected }: { s: GameState; r: Relic; cs?: Choice[]; send?: Send; expected?: boolean }) {
   const fs = slotFits(s, r), ok = fs.filter(f => f.fits), off = fs.filter(f => !f.fits);

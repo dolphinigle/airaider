@@ -3,7 +3,7 @@
 // the kinds that sell, and one '✨ Open all (n)' (`rvall`); then the recruit coach: a card per Stranger just met (splash, name,
 // star row, skill and who-they-are icons, battle ability icons, the five attributes as icon numbers, the leans with ✓/✗) with Hire
 // 🪙wage/wk and Let go, or Keep in pen and Sell for a captive; a blocked Hire shows '🛏 No room' with housingFull in its tip. The
-// Materials, relics and thralls sell on the Market (the engine lists every `sell` there too), are kept in Stock and the Forge, and
+// relics and thralls sell on the Market (the engine lists every `sell` there too), are kept in Stock, and
 // on this screen sit behind one '💰 Sell…' Drawer, so every listed choice stays reachable here.
 
 import { useEffect, useState } from 'react';
@@ -16,7 +16,7 @@ import {
 import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
 import { ChoiceBtn, SpeechBubble, Splash } from '../ui';
 import { Icon, IconKey, LeanChips, StarRow, TicketStar, UnitIcons, starNum } from '../icons';
-import { NamedTraits, ToForge } from './common';
+import { NamedTraits } from './common';
 import { AbilityNums } from './Merc';
 import { Badge, Chip, Drawer, IconBtn, ScreenHead, tip } from '../kit';
 import { ATTR_DOES, ATTR_ICON, HireBtn, Rest } from './parts';
@@ -30,7 +30,6 @@ const price = (c?: Choice): string => String(c?.preview?.price ?? '');
 
 /** A standing ticket card on the shelf: '#n', ✨ when rare, the kind icon, its star row, the lean chips; Open and the 💰 corner. */
 function ShelfTicket({ t, no, rv, sell, rare, send }: { t: Ticket; no: number; rv?: Choice; sell?: Choice; rare: boolean; send: ScreenProps['send'] }) {
-  const mat = t.kind === 'material';
   const lines = [`${pullKindName(t.kind)} #${no}`, `Lv ${t.level} · worth 🪙 ${ticketValue(t)}`, `from ${ticketFrom(t)}, week ${t.week}`, ticketFlavor(t)];
   return (
     <div className={`un-tk rc-${starColor(t.star)}${rare ? ' rare' : ''}`} data-testid="shelf-ticket" data-kind={t.kind} data-rare={rare ? '1' : '0'}>
@@ -38,7 +37,7 @@ function ShelfTicket({ t, no, rv, sell, rare, send }: { t: Ticket; no: number; r
       {rare && <span className="un-rare"><Badge kind="new" tip={['Rare find']} /></span>}
       <span className="un-kind" role="img" aria-label={pullKindName(t.kind)} {...tip(lines)}>{KIND_ICON[t.kind] ?? '❔'}</span>
       <TicketStar kind={t.kind} star={t.star} size="md" />
-      <LeanChips leans={t.leans ?? []} material={mat} />
+      <LeanChips leans={t.leans ?? []} />
       <span className="un-from" data-testid="ticket-from">Lv {t.level} · from {ticketFrom(t)}</span>
       <span className="un-tfoot">
         <span data-testid={rv?.id ?? 'open-none'}><ChoiceBtn c={rv} send={send} kind="small go" why="Not now">Open</ChoiceBtn></span>
@@ -112,14 +111,14 @@ function MetCard({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProp
   );
 }
 
-/** One leftover sale in the drawer: the thing drawn from itself (a face, a relic's Type picture or 🪨, its star row) and Sell 💰n. */
+/** One leftover sale in the drawer: the thing drawn from itself (a face, a relic's Type picture, its star row) and Sell 💰n. */
 function SellRow({ s, c, send }: { s: GameState; c: Choice; send: ScreenProps['send'] }) {
   const cmd = c.cmd as { kind: string; id: string }, ro = s.roster;
   const m = [...ro.thralls, ...ro.pens, ...ro.met].find(x => x.id === cmd.id);
-  const r = ro.relics.find(x => x.id === cmd.id), g = ro.materials.find(x => x.id === cmd.id), t = ro.tickets.find(x => x.id === cmd.id);
-  const name = m?.name ?? r?.name ?? g?.name ?? (t ? pullKindName(t.kind) : c.label);
-  const star = m ? unitStar(m) : r?.star ?? g?.star ?? t?.star;
-  const icon = m ? (m.thrall ? '⛓' : '🔒') : r ? <TypeIcon type={r.type} /> : g ? '🪨' : t ? KIND_ICON[t.kind] ?? '❔' : '💰';
+  const r = ro.relics.find(x => x.id === cmd.id), t = ro.tickets.find(x => x.id === cmd.id);
+  const name = m?.name ?? r?.name ?? (t ? pullKindName(t.kind) : c.label);
+  const star = m ? unitStar(m) : r?.star ?? t?.star;
+  const icon = m ? (m.thrall ? '⛓' : '🔒') : r ? <TypeIcon type={r.type} /> : t ? KIND_ICON[t.kind] ?? '❔' : '💰';
   return (
     <div className="un-srow" data-testid={c.id}>
       <span className="un-sic" aria-hidden="true">{icon}</span>
@@ -135,7 +134,7 @@ export function Unknowns({ s, cs, send, act }: ScreenProps) {
   const [selling, setSelling] = useState(false);
   const sellOf = (id: string) => findChoice(cs, 'sell', c => c.id === id);
   const rare = (t: Ticket) => rareTicket(t);
-  // what the shelf and the met cards sell themselves; the rest (relics, thralls, Materials, penned captives) sits in the drawer
+  // what the shelf and the met cards sell themselves; the rest (relics, thralls, penned captives) sits in the drawer
   const onCards = new Set([...ro.tickets.map(t => t.id), ...ro.met.map(m => m.id)]);
   const rest = cs.filter(c => c.cmd.t === 'sell' && !onCards.has((c.cmd as { id: string }).id));
   useEffect(() => { if (!rest.length) setSelling(false); }, [rest.length]); // the last sale closes the drawer for good
@@ -144,7 +143,7 @@ export function Unknowns({ s, cs, send, act }: ScreenProps) {
     <section className="screen un" data-testid="unknowns">
       <ScreenHead title="Unknowns" cs={cs} send={send} right={<span className="row">
         <IconKey />
-        {rest.length > 0 && <button type="button" className="btn small" data-testid="sell-open" onClick={() => setSelling(true)} {...tip(['Sell…', 'relics, thralls, captives and Materials; the Market sells them too'])}>💰 Sell… {rest.length}</button>}
+        {rest.length > 0 && <button type="button" className="btn small" data-testid="sell-open" onClick={() => setSelling(true)} {...tip(['Sell…', 'relics, thralls and captives; the Market sells them too'])}>💰 Sell… {rest.length}</button>}
         {all && <span className="un-all" data-testid="rvall"><ChoiceBtn c={all} send={send} kind="go">{`✨ Open all (${ro.tickets.length})`}</ChoiceBtn></span>}
       </span>} />
       <div className={`un-shelf${ro.tickets.length ? '' : ' none'}`} data-testid="shelf">
@@ -156,7 +155,6 @@ export function Unknowns({ s, cs, send, act }: ScreenProps) {
           <span role="img" aria-label="Market" {...tip(['The Market', 'sometimes has an Unknown'])}>🛒</span>
         </span>}
       </div>
-      {ro.tickets.some(t => t.kind === 'material') && <ToForge s={s} cs={cs} send={send} act={act} className="un-forge" />}
       {ro.met.length > 0 && (
         <section className="un-metlist" data-testid="met">
           <header className="un-mh">

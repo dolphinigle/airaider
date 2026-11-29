@@ -18,7 +18,6 @@ import { Report } from './screens/Report';
 import { Stub } from './screens/Stub';
 import { Factions } from './screens/Factions';
 import { WorldMap } from './screens/Map';
-import { Forge } from './screens/Forge';
 import { Jobs } from './screens/Jobs';
 import { Building } from './screens/Building';
 import { Housing } from './screens/Housing';
@@ -45,7 +44,7 @@ import { TipLayer } from './icons';
 import { PullScreen } from './pull';
 import { Gallery } from './kit/Gallery';
 import { UnitCardHost } from './unitcard';
-import { EventIntro, NoticePopup, type Notice } from './screens/common';
+import { EventIntro } from './screens/common';
 import { BoxReveals } from './BoxReveal';
 import { SpeechBubble } from './ui';
 
@@ -72,7 +71,7 @@ export function loadSave(): GameState | null {
 /** The GUI's screen per engine screen (the run is drawn apart: it plays its events out). Stub covers any screen without its own file. */
 const SCREENS: Partial<Record<ScreenName, (p: ScreenProps) => JSX.Element>> = {
   board: Board, base: BaseGrid, reward: Reward, report: Report,
-  jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, stock: Stock, market: Market, research: Research, prestige: Prestige, training: Training, contracts: Contracts, weekplan: WeekPlan, forge: Forge, pens: Pens, chronicle: Chronicle, inventory: Inventory, factions: Factions, map: WorldMap, paper: Paper, conditions: Conditions, calendar: CalendarScreen,
+  jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, stock: Stock, market: Market, research: Research, prestige: Prestige, training: Training, contracts: Contracts, weekplan: WeekPlan, pens: Pens, chronicle: Chronicle, inventory: Inventory, factions: Factions, map: WorldMap, paper: Paper, conditions: Conditions, calendar: CalendarScreen,
 };
 
 /** The page's hash: `#kit` opens the kit gallery (ui-language.md section 3) in place of the game. */
@@ -112,7 +111,6 @@ export function App() {
   // D-0625, D-0626: a merc's line as the player gives it a job, a quest or a relic; gone after a few seconds or on the next action
   const [barkPop, setBarkPop] = useState<{ unit: string; line: string; n: number } | null>(null);
   useEffect(() => { if (!barkPop) return; const t = setTimeout(() => setBarkPop(null), BARK_MS); return () => clearTimeout(t); }, [barkPop]);
-  const [notice, setNotice] = useState<Notice | null>(null); // D-0798: a first-time unlock's notice (the relic forge), shown once as it fires
   const [pull, setPull] = useState<GameEvent[] | null>(null); // X2 (E-0127): a step's reveal events: the result screen or the careful reveal, over every screen
   useEffect(() => store(PREFS, prefs), [prefs]);
   useEffect(() => { gameRef.current = game; if (game) store(SAVE, game); }, [game]);
@@ -142,8 +140,6 @@ export function App() {
     setBarkPop(said?.t === 'bark' ? { unit: said.unit, line: said.line, n: Date.now() } : null);
     if (said?.t === 'bark') speak(r.state.roster.mercs.find(x => x.id === said.unit), said.on === 'gift' ? 'thanks' : said.on, true); // D-0785
     if (r.events.some(e => e.t === 'reveal')) setPull(r.events); // the engine has revealed it all; the screen only presents it
-    const nt = r.events.find((e): e is Notice => e.t === 'notice');
-    if (nt) setNotice(nt);
     return r;
   }, [ai]);
   const sendNow = useCallback((c: Choice) => {
@@ -224,7 +220,7 @@ export function App() {
   const showRun = game.phase === 'run' || runHold;
   const trayOn = !showRun && game.phase === 'plan', endC = cs.find(c => c.id === 'end');
   const weekOpen = !showRun && !pull && game.phase === 'plan';
-  quietRef.current = weekOpen && !notice && introDone !== introKey && !eventBanner(game).length; // D-1126: no headline: the paper opens by itself
+  quietRef.current = weekOpen && introDone !== introKey && !eventBanner(game).length; // D-1126: no headline: the paper opens by itself
   const View = SCREENS[game.screen.name];
   if (!showRun) runBar.current = null;
   else if (!runBar.current) runBar.current = game;
@@ -251,10 +247,9 @@ export function App() {
       {barkPop && (() => { const m = game.roster.mercs.find(x => x.id === barkPop.unit); return m ? <div className="barkpop" key={barkPop.n}><SpeechBubble m={m} line={barkPop.line} testid="bark" voice={null} /></div> : null; })()}
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}
       {!showRun && !pull && <BoxReveals s={game} />}{/* D-1099: each lootbox opened this week, revealed once */}
-      {weekOpen && notice && <NoticePopup s={game} n={notice} act={act} onClose={() => setNotice(null)} />}
 
       {asking && weekOpen && <EndWeekConfirm s={game} cs={cs} send={send} act={act} onConfirm={confirmEnd} onClose={closeAsk} />}
-      <EventIntro s={game} open={weekOpen && !notice && introDone !== introKey} onClose={closeIntro} />{/* D-0547, D-1126: all the week's headlines (the milestones' too) in one popup, once a week; then the paper */}
+      <EventIntro s={game} open={weekOpen && introDone !== introKey} onClose={closeIntro} />{/* D-0547, D-1126: all the week's headlines (the milestones' too) in one popup, once a week; then the paper */}
       <TipLayer />
     </div>
     </TrayDragProvider>

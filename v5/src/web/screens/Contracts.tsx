@@ -1,17 +1,15 @@
 // The requests screen (D-1096 point 19: one screen for every request): the Contracts Office's notice board (D-0405, D-0409; design/requests.md)
-// and the Broker's Hall's captive requests (D-1094 points 25 to 35; design/captives.md section 4) and its one relic request (relics.md section 6). The office's head: the pay factor (its
+// and the Broker's Hall's captive requests (D-1094 points 25 to 35; design/captives.md section 4; D-1178: no relic request). The office's head: the pay factor (its
 // formula in the tip), this week's takings as stamps with the gold. One parchment notice per offer: the kind's big icon (its rule in the
 // tip), the client as one italic line, what it wants (an icon and a have/need gauge, a skill level), what it pays, and how to fill it:
 // Deliver (a Supply), a merc's face (a Merc loan, the card then shows who went with Cancel); ✕ declines. The Hall's head: the asked-level slider (its key number: what an easy
 // request pays at that level), its Effectiveness, the reroll's gold; one card per request: its difficulty, each asked skill and level, the
 // trait, what it pays (gold and loot, plus the captive's worth over the ask), the weeks left as ⏳ pips, the captives that fill it (a tap
-// sells) or could train toward it, ↻ rerolls. The relic request: its "looking for" menu (Type tiles, difficulty, the Value star slider),
-// the standing request's card (its asks, what it pays, the matching relics as tiles, a tap sells; the Materials that would fill it once
-// forged). Every number is the engine's (the stamped terms, officePay, loanCandidates, relicMatches, relicPay, requestMatches,
+// sells) or could train toward it, ↻ rerolls. Every number is the engine's (the stamped terms, officePay, loanCandidates, requestMatches,
 // requestNear, requestPay, the choices' previews); every press a listed choice.
 
-import { OFFICE, BROKER, P, askedLevel, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, relicDiffs, relicMatches, relicMenuOf, relicNear, relicPay, requestMatches, requestMult, requestNear, requestPay, requestWeeksLeft, sliderTop, openRequests, traitGlyph, dropLabel, dropWords, brokerEff, forgeOpen, qualityGlyph, valueStar, dealFactionName, favourWords, saleMatches, relicOfferMatches, captivePrice, thingPrice } from '../../engine/index';
-import { RELIC_TYPES, raceWord, type SkillName } from '../../engine/data';
+import { OFFICE, BROKER, P, askedLevel, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, requestMatches, requestMult, requestNear, requestPay, requestWeeksLeft, sliderTop, openRequests, traitGlyph, dropLabel, dropWords, brokerEff, qualityGlyph, valueStar, dealFactionName, favourWords, saleMatches, relicOfferMatches, captivePrice, thingPrice } from '../../engine/index';
+import { raceWord, type SkillName } from '../../engine/data';
 import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
 import { SKILL_ICON, r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -183,62 +181,6 @@ function BrokerHall({ s, cs, send }: Cs) {
       {brokerTargeting(s) && leans.length > 0 && <div className="row" data-testid="broker-leans">{leans.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind={(c.preview as { on?: boolean }).on ? 'small' : 'small go'} title={c.label}>{(c.cmd as { kind: string }).kind}</ChoiceBtn>)}</div>}
       <div className="ct-board">{openRequests(s).map(({ r, n }) => <RequestCard key={r.id} s={s} cs={cs} send={send} r={r} n={n} />)}</div>
       {!openRequests(s).length && <p className="note">⚖️ No captive requests: they come once the pens (the Prison) stand.</p>}
-      <RelicRequestCard s={s} cs={cs} send={send} />
-    </div>
-  );
-}
-
-/** relics.md section 6: the one relic request: its menu (Type, difficulty, Value star; a change brings a new one next week) and its card. */
-function RelicRequestCard({ s, cs, send }: Cs) {
-  if (!forgeOpen(s)) return <p className="note" data-testid="relic-request-none">🏺 No relic request: relic buyers come once the Forge stands.</p>;
-  const m = relicMenuOf(s), r = s.broker?.relic?.status === 'open' ? s.broker.relic : null, by = (id: string): Choice | undefined => cs.find(c => c.id === id);
-  const stars = by(`hys${m.star + 1}`) ?? by(`hys${m.star - 1}`), pay = (st: number): number | undefined => (by(`hys${st}`)?.preview as { pay?: number } | undefined)?.pay;
-  const fill = r ? relicMatches(s, r).map(x => ({ x, c: by(`hy${x.id.replace(/^\D+/, '')}`) })).filter(y => y.c) : [];
-  const near = r ? relicNear(s, r) : [];
-  return (
-    <div className="ct-relic" data-testid="relic-request">
-      <h3 className="uh">🏺 Relic request</h3>
-      <div className="ct-tiers" data-testid="relic-menu">
-        <span className="row">{RELIC_TYPES.map((t, i) => { const c = by(`hyt${i + 1}`), on = t === m.type; return (
-          <button key={t} type="button" className={`ct-tile${on ? ' on' : ''}`} data-testid="relic-type" aria-pressed={on} disabled={!on && !c} {...tip([on ? `Looking for a ${t}` : `Look for a ${t}`, 'a change brings a new request next week'])} onClick={() => c && send(c)}>
-            <TypeIcon type={t} className="ct-tic" /></button>); })}</span>
-        <span className="row">{relicDiffs(s).map(d => { const c = by(`hyd${d}`), on = d === m.difficulty; return (
-          <button key={d} type="button" className={`btn small${on ? ' go' : ''}`} data-testid="relic-diff" aria-pressed={on} disabled={!on && !c} {...tip([`${d}: pays x${P.broker.relicMult[d]}`, 'a change brings a new request next week'])} onClick={() => c && send(c)}>
-            {DIFF_ICON[d]} {d} x{P.broker.relicMult[d]}</button>); })}</span>
-        <label className="ct-slider" {...tip(['Asked Value', `a relic of Value ${m.star}★ or more`, pay(m.star + 1) != null ? `Value ${m.star + 1}★ pays at least ${pay(m.star + 1)} gold` : null])}>
-          <span>Value <b>{m.star}★</b> or more</span>
-          <input type="range" min={1} max={P.relic.valueRows.length} value={m.star} data-testid="relic-star" aria-label="Asked Value" disabled={!stars}
-            onChange={e => { const c = by(`hys${e.currentTarget.value}`); if (c) send(c); }} />
-        </label>
-      </div>
-      {r ? (
-        <div className="ct-notice" data-testid="relic-offer" data-difficulty={r.difficulty}>
-          <NodeCard icon={<span className="ct-kind" tabIndex={0} {...tip([`${r.difficulty} relic request`, 'It stands until filled: a relic of the asked Type and Value, with every asked quality and trait, leaves for good.'])}>{DIFF_ICON[r.difficulty] ?? '⚖️'}<span className="ct-q" aria-hidden="true">?</span></span>}
-            state={fill.length ? 'ready' : 'short'} title={<span className="ct-client" {...tip([r.client])}>{r.client}</span>}
-            effect={<span className="ct-body">
-              <span className="ct-row">
-                <span className="ct-want" {...tip([`A ${r.type}`, `Value ${r.star}★ or more`])}><TypeIcon type={r.type} /> {r.type} <ValueChip value={P.relic.valueRows[r.star - 1] ?? 0} /></span>
-                {r.qualities.map(q => <Chip key={`${q.group}${q.value}`} size="sm" icon={qualityGlyph(q.group, q.value)} text={q.value} tip={[`${q.group}: ${q.value}`, 'at any stars']} />)}
-                {r.trait && <Chip size="sm" icon="✨" text={r.trait} tip={['Trait', r.trait]} />}
-              </span>
-              <span className="ct-row"><span className="ct-arrow" aria-hidden="true">➜</span>
-                {gold(r.pay.gold, ['Pays', `${r.pay.gold} gold now`, `and loot worth about ${r.budget - r.pay.gold} gold`, `the ask: ${r.budget} gold (x${Math.round(r.mult * 100) / 100})`])}
-                {r.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'goods' ? <GoodIcon good={d.good} /> : d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}
-                <Chip size="sm" icon="➕" text="its worth" tip={["And the relic's worth", `over ${r.rowPrice} gold, x${Math.round(r.mult * 100) / 100}, in gold when it is sold`]} />
-              </span>
-              {(r.type !== m.type || r.difficulty !== m.difficulty || r.star !== m.star) && <span className="ct-row note" data-testid="relic-replaced">↻ The menu changed: a new request replaces this one next week (it can still be filled this week).</span>}
-              <span className="ct-act"><span className="ct-fill">
-                {fill.map(({ x, c }) => { const p = relicPay(r, x); return (
-                  <button key={x.id} type="button" className="ct-tile" data-testid="relic-pick" {...tip([x.name, `${p.total} gold in all (${r.pay.gold} + loot + ${p.extra} for its worth over the ask)`, x.slot ? 'it leaves its slot' : null, 'Tap to sell for good'], { named: true })} onClick={() => send(c!)}>
-                    <TypeIcon type={x.type} className="ct-tic" /><ValueChip value={x.value} /><b>Sell: {p.total}🪙</b>
-                    {x.slot && <span className="k-corner"><Badge kind="pin" tip={['Placed', 'it leaves its slot']} /></span>}
-                  </button>); })}
-                {!fill.length && <Slot state="ghost" size="sm" icon={<TypeIcon type={r.type} className="k-slot-pic" />} label="No relic fills it" tip={['No relic fills it', near.length ? `forge a ${r.type} from ${near.map(g => g.name).join(', ')}` : 'a Material with the asks, forged as the Type']} />}
-                {!fill.length && near.map(g => <span key={g.id} className="ct-fc" {...tip([g.name, `forge it as a ${r.type} to fill this`, `Value ${valueStar(g.value)}★`])}>🪨<span className="ct-fmark" aria-hidden="true">🎯</span></span>)}
-              </span></span>
-            </span>} />
-        </div>
-      ) : <p className="note" data-testid="relic-request-wait">🏺 A new relic request comes next week.</p>}
     </div>
   );
 }
@@ -258,7 +200,7 @@ export function Contracts({ s, cs, send }: ScreenProps) {
         <div className="ct-board">{c.offers.map((o, i) => <Notice key={o.id} s={s} cs={cs} send={send} o={o} n={i + 1} />)}</div>
       </>}
       {hall && <BrokerHall s={s} cs={cs} send={send} />}
-      <Rest cs={cs} send={send} handled={['offer', 'declineOffer', 'cancelLoan', 'open', 'brokerFill', 'brokerReroll', 'brokerLevel', 'brokerLean', 'relicMenu', 'relicFill']} />
+      <Rest cs={cs} send={send} handled={['offer', 'declineOffer', 'cancelLoan', 'open', 'brokerFill', 'brokerReroll', 'brokerLevel', 'brokerLean']} />
     </section>
   );
 }

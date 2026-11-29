@@ -18,7 +18,7 @@ export const MOD_ICON: Record<string, string> = {
 /** D-1103 point 632 (one icon per good): a good's emoji is the engine's one registry's (goodGlyph), the text UI's and GoodIcon's fallback;
  *  the GUI draws the good's picture (GoodIcon) wherever it shows a good, this emoji only in plain-text tips. */
 export const goodIcon = (g: string): string => goodGlyph(g) || '📦';
-export const KIND_ICON: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺', material: '🪨' };
+export const KIND_ICON: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺' };
 
 /** A building's file slug: its name, lowercased, letters and digits only ("Hunter's Lodge" → hunterslodge). scripts/gen-building-sheets.mjs uses the same rule. */
 export const buildingSlug = (name: string): string => name.toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -161,7 +161,7 @@ export const unitCm = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number =
 export const skillImg = (skill: string): string => `img/skills/${skill.toLowerCase().replace(/ /g, '-')}.png`;
 /** A relic Type's transparent icon (public/img/relics, E-0214, D-0589); no Type or an unknown one: the plain relic. TypeIcon falls back to the emoji. */
 /** relics.md section 10 (D-1136): the nine Types' pictures. Furniture, Literature and Artwork keep E-0214's; the other six are E-0416's. */
-const TYPE_IMG: Record<string, string> = { Furniture: 'furniture', Wearable: 'wearable', Metalwork: 'metalwork', Curio: 'curio', Medicine: 'medicine', Food: 'food', Drink: 'drink', Literature: 'literature', Artwork: 'decor' };
+const TYPE_IMG: Record<string, string> = { Furniture: 'furniture', Clothing: 'wearable', Metalwork: 'metalwork', Baubles: 'baubles', Literature: 'literature', Artwork: 'decor' }; // D-1178: the six Types
 export const typeImg = (type?: string): string => `img/relics/${type && TYPE_IMG[type] ? TYPE_IMG[type] : 'relic'}.png`;
 /** D-0556: a combat class's glyph (data/icons.ts) and its picture (its skill icon, E-0212). */
 export const classIcon = (cls: string): string => BATTLE_GLYPH[cls] ?? '⚔';

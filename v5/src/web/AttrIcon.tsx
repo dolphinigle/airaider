@@ -15,7 +15,7 @@ export function AttrIcon({ attr }: { attr: string }) {
   return <img className="gi ai" src={src} alt="" draggable={false} onError={() => setBad(src)} />;
 }
 
-/** A quality's or lean's icon by its group: an attribute's, a skill's or a Material Type lean's (a Trait-group lean named for a Type) image, else the given glyph. */
+/** A quality's or lean's icon by its group: an attribute's, a skill's or a relic Type lean's (a Trait-group lean named for a Type) image, else the given glyph. */
 export const qualityIcon = (group: string, value: string, glyph: string): ReactNode =>
   group === 'Attribute' && ATTR_GLYPH[value] ? <AttrIcon attr={value} /> : group === 'Skill' ? <SkillIcon skill={value} />
-    : (group === 'Trait' || group === 'Material Type') && value in TYPE_GLYPH ? <TypeIcon type={value} /> : glyph;
+    : (group === 'Trait' || group === 'Relic Type') && value in TYPE_GLYPH ? <TypeIcon type={value} /> : glyph;

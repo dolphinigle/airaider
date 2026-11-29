@@ -32,13 +32,13 @@ const nameOf = (s: GameState, id: string): string => unitById(s, id)?.name ?? s.
 
 /** A ticket face down (the pull screen's card back): kind icon, its star, the leans it promises; Open is its listed reveal choice. */
 function TicketCard({ t, c, send, rare }: { t: Ticket; c?: Choice; send: ScreenProps['send']; rare?: boolean }) {
-  const mat = t.kind === 'material';
+  const mat = t.kind === 'relic';
   return (
     <div className={`rw-ticket rc-${starColor(t.star)}${c ? '' : ' opened'}${rare ? ' rare' : ''}`} data-testid="ticket-card" {...tip([c?.label ?? 'Opened', `Lv ${t.level}`])}>
       {rare && <span className="rw-tbadge"><Badge kind="new" tip={['Rare find']} /></span>}
       <span className="rw-tkind" aria-hidden="true">{KIND_ICON[t.kind] ?? '❔'}</span>
       {mat ? <BaseStar n={t.star} /> : <TicketStar kind={t.kind} star={t.star} size="xs" />}
-      <LeanChips leans={t.leans ?? []} material={mat} />
+      <LeanChips leans={t.leans ?? []} />
       {c ? <ChoiceBtn c={c} send={send} kind="small">Open</ChoiceBtn> : <span className="rw-topen" aria-label="opened">✓</span>}
     </div>
   );
