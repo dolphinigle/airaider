@@ -74,9 +74,8 @@ function convexMinorant(v) {
 export const BASE = L => 1 + T.INCREMENT * (L - 1);
 export const EFF = L => lerp(T.EFF, L);
 export const P = L => BASE(L) * (1 + EFF(L));
-// its tier steps and its relic slot (D-1069: every building with Effectiveness has one): a building relic at the anchors' star gives the row's
-// relic share / the anchor's relics (as ef.relicByStar), linear between; no toggles, no gold levels
-export const ARSENAL_E = L => 1 + lerp(T.STEPS, L) + lerp({ 1: 0, 6: 0, ...Object.fromEntries(Object.entries(T.RELIC_ANCHORS).map(([a, x]) => [a, T.RELICS[a] / x.n])) }, L);
+// its tier steps (D-1179: no building holds a relic, so D-1069's relic slot is gone, R73 retired); no toggles, no gold levels
+export const ARSENAL_E = L => 1 + lerp(T.STEPS, L);
 
 // the engine's quest rules the table models (D-1055; read from params.ts by derive(), absent: none): the card's level offset, the fights
 // (a loss keeps the gold banked so far)
@@ -597,7 +596,7 @@ function deriveOnce(C) {
     let had = 0;
     D.placesBought = D.placesAt.map((at, i) => { const want = Math.max(had, sum(Object.values(at).map(x => Math.max(0, Math.round(x) - 1)))), n = want - had; had = want;
       for (let k = 0; k < n; k++) add('Production', 'Worker place', tierHalf(i + 1), 'slot', false); return want; }); }
-  add('Research', 'Relic slots', tierHalf(2, true), 'special', true); add('Research', 'Auto tiles', tierHalf(2, true), 'special', false); // D-1165: everything else is TX.5 (the engine's relicNodeCost)
+  add('Research', 'Auto tiles', tierHalf(2, true), 'special', false); // D-1165: everything else is TX.5; D-1179: no Relic slots research
   D.buys = buys;
   // D-1136: the materials a half's purchases pay, each a share of the goods part: a purchase its building's line at its half, a worker place
   // its tier's makers' lines by their producers (D.placesAt), a research node with no building the Halls line; and the stall's markup on them,
@@ -1132,7 +1131,9 @@ function deriveOnce(C) {
   // the merc, each contributing 10%. same with 45%."): each anchor's relics' share / its relics is one relic's Effectiveness at its star;
   // the star table is the quadratic through the three anchors (1★ 5%, 3★ 10%, 5★ 22.5%), every star giving something. The room relic
   // gives its merc the same at the same star: its working levels a star = a 3★ relic's share x base WP at Lv 16 / 3.
-  ef.relic = Object.keys(T.RELIC_ANCHORS).map(Number).map(L => ({ L, ...T.RELIC_ANCHORS[L], each: lerp(T.RELICS, L) / T.RELIC_ANCHORS[L].n }));
+  // D-1179: the anchors read the designer's whole share (RELIC_SHARE: building + merc, D-1046), so the star table is the same relic on its
+  // merc as before; the merc's half alone stays in the split (RELICS, R93), the building half went into the toggles
+  ef.relic = Object.keys(T.RELIC_ANCHORS).map(Number).map(L => ({ L, ...T.RELIC_ANCHORS[L], each: lerp(T.RELIC_SHARE, L) / T.RELIC_ANCHORS[L].n }));
   { const [p1, p2, p3] = ef.relic, A = [[1, p1.star, p1.star ** 2], [1, p2.star, p2.star ** 2], [1, p3.star, p3.star ** 2]], y = [p1, p2, p3].map(a => a.each / D.relicValue(a.L).bonus); // E-0382: the anchor's whole effect is its share, the Value bonus in it
     const det = m => m[0][0] * (m[1][1] * m[2][2] - m[1][2] * m[2][1]) - m[0][1] * (m[1][0] * m[2][2] - m[1][2] * m[2][0]) + m[0][2] * (m[1][0] * m[2][1] - m[1][1] * m[2][0]);
     const d = det(A), coef = [0, 1, 2].map(k => det(A.map((row, i) => row.map((v, j) => (j === k ? y[i] : v)))) / d);
@@ -1147,7 +1148,7 @@ function deriveOnce(C) {
   // D-1062: a Combat or Magic quality is not multiplied by building Effectiveness: the star's share of the merc's damage on the level table
   // the combat-odds targets are tuned on (fight.table: a battle skill's working level x mercDps ratio, 1.2): ln(1 + share) / ln(1.2) levels
   { const t = C.P.fight.table, g = t[1].mercDps / t[0].mercDps; ef.roomCombat = ef.relicByStar.map(x => Math.round((10 * Math.log(1 + x)) / Math.log(g)) / 10); ef.fightStep = r2(g); }
-  ef.relicSlotsOpen = tierOf(Number(Object.keys(T.RELICS).find(L => T.RELICS[L] > 0))); // the tier whose row first needs the relics' share
+  ef.relicsFrom = tierOf(Number(Object.keys(T.RELICS).find(L => T.RELICS[L] > 0))); // the tier whose row first needs the relics' share (D-1179: no slot opens; the Reliquary opens the Relic menu at T1)
   // every output toggle in the tree: what one worker's building draws a week at each step, at that step's tier's middle level. A step is
   // a tier (T2 / T3 / T4: net 25 / 35 / 45%); a toggle starts at its own tier's step and is raised a tier with the building's supplies upgrade
   ef.toggles = C.buildings.flatMap(b => b.nodes.filter(n => n.kind === 'toggle' && !n.item).map(n => {
@@ -1229,12 +1230,19 @@ function deriveOnce(C) {
   //   walkthrough does not staff: a Recruiter's week bought instead of a producer's);
   // - captives: half the recruits (D-1099 point 11, the designer: "lets put captive tickets per game to be half of mercs for now"), read on
   //   the loot's recruits (the ladder's own captive prizes are its outside bonus);
-  // - relics (D-1178: the relic tickets, the `mat` count): the relics the Effectiveness split's anchors put in the slots (RELIC_ANCHORS: n
-  //   relics a building + its worker's room; one a building slot, a second the rooms), every slot refilled at each anchor's higher star,
-  //   from T1 (no Forge gate), less the ladder's relic tickets.
-  //   The slots at a tier's peak: every non-housing building standing (D-1069) x BOUGHT, and one room a merc (the manpower row)
-  const slotsAt = t => C.buildings.filter(b => !b.housing && (b.buildTier ?? 1) <= t).length * T.BOUGHT;
-  lo.relicsAt = [1, 2, 3, 4].map(t => { const Lp = T.TIER_PEAK[t - 1], a = T.RELIC_ANCHORS[Lp]; return a ? slotsAt(t) * Math.min(1, a.n) + row(Lp).m * Math.max(0, a.n - 1) : 0; });
+  // - relics (D-1178: the relic tickets, the `mat` count; D-1179): one relic a unit, not a slot: the mercs on the manpower row (the row holds
+  //   no thralls: they hold one from the Reliquary's tier 2, outside the row as the thrall option is), each refilled at every anchor's
+  //   higher star (RELIC_ANCHORS: 1★ T2, 3★ T3, 5★ T4), from T1, less the Reliquary's tickets and the ladder's relic tickets, each tier.
+  //   The Reliquary's (Claude's reading of "less the Reliquary's"): one Antiquarian every week (the auto-player staffs it, D-1179; its hand is
+  //   off the row, as the captive route's Trafficker), its ticket's star by the Inn's rule (R70: IR = k x the row's base WP x its whole
+  //   Effectiveness, toggles on) on the loot table's relic row; a ticket fills a unit's refill only at the anchor's star or above (the
+  //   anchor's own count reads its star), so its tickets a tier = its weeks there x the odds of that star or above
+  lo.relicsAt = [1, 2, 3, 4].map(t => { const Lp = T.TIER_PEAK[t - 1], a = T.RELIC_ANCHORS[Lp]; return a ? row(Lp).m : 0; });
+  { const relRow = C.loot.rows.find(r => r.row === 'relic'), cells = relRow ? Object.keys(relRow.cells).map(Number).sort((a, b) => a - b) : [];
+    const starAt = t => { if (!cells.length) return 1; const c = t < cells[0] ? cells[0] : t > cells.at(-1) ? cells.at(-1) : cells.filter(x => x <= t).at(-1); const o = relRow.cells[c]?.[0]; return o && o.star != null ? o.star : 1; };
+    const mE = L => 1 + EFF(L) + (T.TOGGLE_SHOWN - 1) * lerp(T.TOGGLES, L), k = r3(T.INN_IR_TOP / (BASE(T.MAX_LEVEL) * mE(T.MAX_LEVEL)));
+    const atLeast = (L, star) => tierOdds(C.P.loot.base.map(x => x / 100), 12, k * BASE(L) * mE(L)).reduce((a, p, tt) => a + (p > 0 && starAt(tt) >= star ? p : 0), 0);
+    lo.reliquary = [1, 2, 3, 4].map(t => { const a = T.RELIC_ANCHORS[T.TIER_PEAK[t - 1]]; return a ? sum(LEVELS.filter(L => tierOf(L) === t).map(L => weeksAt(L) * atLeast(L, a.star))) : 0; }); }
   const fT = 1; // D-1178: relic tickets deal from T1
   // D-1169 (D-1103 point 676, the designer: "loot tables (eg the one used for quests) should give more recruits" ... "factor is like 2-3"): the
   // manpower the rows add x RECRUIT_FACTOR (the losses and the choice: a merc who dies or leaves, a recruit that does not fit); the captives
@@ -1242,7 +1250,7 @@ function deriveOnce(C) {
   const grow = Math.max(0, row(T.MAX_LEVEL).m - T.STARTERS);
   lo.target = { rec: Math.max(0, grow * T.RECRUIT_FACTOR - lo.ladder.rec) };
   lo.target.cap = 0.5 * Math.max(0, grow - lo.ladder.rec);
-  lo.target.mat = Math.max(0, sum([1, 2, 3, 4].filter(t => t >= fT).map(t => lo.relicsAt[t - 1] - lo.ladder.byTier[t - 1].mat)));
+  lo.target.mat = sum([1, 2, 3, 4].filter(t => t >= fT).map(t => Math.max(0, lo.relicsAt[t - 1] - lo.reliquary[t - 1] - lo.ladder.byTier[t - 1].mat))); // D-1179: each tier floored at 0
   // the captive weight fits the ruling's ratio on the recruits loot deals (at the box floor both rows are drawn only in boxes, where their
   // weights' ratio splits the tickets)
   // the fit: each weight x target / count (the count is about its row's share at the rarities it competes at), iterated with the passes
@@ -1350,10 +1358,11 @@ function deriveOnce(C) {
   // use. the FAULT is in the quest"): the card's gold part is COIN_SHARE itself, the designer's; the pull's own gold comes on top
   lo.questGold = { ...T.COIN_SHARE }; lo.coin = {};
   for (const d of Object.keys(T.QUEST)) lo.coin[d] = LEVELS.filter(L => row(L).wq.d === d).map(L => ({ L, coin: row(L).wq.coin })); // information: the card's gold and the pull's
-  // round 3 (the audit): the relic supply (D-1178: relic tickets from T1) against the relic slots by tier (loot + the ladder's Materials and relics, against the anchor relics)
-  lo.matSupply = [1, 2, 3, 4].map(t => ({ t, got: lo.matByTier[t - 1] + lo.ladder.byTier[t - 1].mat, ladder: lo.ladder.byTier[t - 1].mat + lo.ladder.byTier[t - 1].relic, need: lo.relicsAt[t - 1] }));
+  // round 3 (the audit): the relic supply (D-1178: relic tickets from T1) against the units' relics by tier (loot + the ladder's relics + the
+  // Reliquary's at the anchor's star, D-1179, against one relic a merc at the anchor's star)
+  lo.matSupply = [1, 2, 3, 4].map(t => ({ t, got: lo.matByTier[t - 1] + lo.ladder.byTier[t - 1].mat, ladder: lo.ladder.byTier[t - 1].mat + lo.ladder.byTier[t - 1].relic, reliquary: lo.reliquary[t - 1], need: lo.relicsAt[t - 1] }));
   lo.matNotes = []; // D-1099 point 24 (the designer: "material scarcty is fine"): one relic weight; the tiers' gaps are information, not an indicator
-  for (const x of lo.matSupply) { const got = lo.matByTier[x.t - 1] + x.ladder; if (x.need > 0 && Math.abs(got - x.need) > 0.1 * x.need) lo.matNotes.push( `T${x.t}: ${r1(got)} relics come (loot ${r1(lo.matByTier[x.t - 1])} + the ladder ${x.ladder}) against the ${r1(x.need)} the split's anchors put in the slots (accepted, D-1099 point 24)`); }
+  for (const x of lo.matSupply) { const got = lo.matByTier[x.t - 1] + x.ladder + x.reliquary; if (x.need > 0 && Math.abs(got - x.need) > 0.1 * x.need) lo.matNotes.push( `T${x.t}: ${r1(got)} relics come (loot ${r1(lo.matByTier[x.t - 1])} + the ladder ${x.ladder} + the Reliquary's ${r1(x.reliquary)} at the anchor's star or above) against the ${r1(x.need)} the anchors give the mercs (one each, D-1179; accepted, D-1099 point 24)`); }
   // a reroll's gold: the formality price (D-1066's tile base: a Lv 1 merc's week, 1 base WP x WP_TO_GOLD)
   lo.reroll = T.WP_TO_GOLD * BASE(1);
 
