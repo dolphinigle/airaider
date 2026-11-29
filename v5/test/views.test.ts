@@ -325,7 +325,7 @@ describe('week/views: a good stopped for want of an input', () => {
 
 describe('roster/slotFit: a relic against a slot\'s wants', () => {
   it("counts the wants it holds by slotScore's match and gives slotScore as the fit", () => {
-    const r = { craftsmanship: 2, traits: [], qualities: [{ group: 'Skill', value: 'Lore', star: 2 }, { group: 'Attribute', value: 'STR', star: 1 }] } as unknown as Relic;
+    const r = { qualities: [{ group: 'Skill', value: 'Lore', star: 2 }, { group: 'Attribute', value: 'STR', star: 1 }] } as unknown as Relic;
     const wants = [{ group: 'Skill', value: 'Lore' }, { group: 'Skill', value: 'Athletics' }] as unknown as Want[];
     expect(slotFit(r, wants)).toEqual({ held: [true, false], hits: 1, of: 2, score: slotScore(r, wants) });
     expect(slotFit(r, [])).toEqual({ held: [], hits: 0, of: 0, score: slotScore(r, []) });

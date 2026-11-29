@@ -226,12 +226,10 @@ describe('the combinator (D-0968, D-0972)', () => {
     expect(t.roster.relics.some(x => x.id === a.id || x.id === b.id)).toBe(false);
     const n = t.roster.relics.at(-1)!;
     expect([a.type, b.type]).toContain(n.type);
-    expect(n.craftsmanship).toBeGreaterThanOrEqual(Math.min(a.craftsmanship, b.craftsmanship));
-    expect(n.craftsmanship).toBeLessThanOrEqual(Math.max(a.craftsmanship, b.craftsmanship));
     // D-1097 point 7: the new relic's value is rolled between the two relics' values (Claude's: uniform)
     expect(n.value).toBeGreaterThanOrEqual(Math.min(a.value, b.value)); expect(n.value).toBeLessThanOrEqual(Math.max(a.value, b.value));
     expect(n.qualities.length).toBeGreaterThanOrEqual(2); expect(n.qualities.length).toBeLessThanOrEqual(4);
-    expect(n.traits.length).toBeLessThanOrEqual(2);
+    expect('traits' in n || 'craftsmanship' in n).toBe(false); // D-1178: no traits, no Craftsmanship
     expect(combineWeek(t, ev)).toEqual([]);
   });
   it('at End week the foresee copy combines the same relic and asks its name; the prepared week still stands', () => {

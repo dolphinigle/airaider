@@ -244,11 +244,8 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
     const se = seasonAt(s, s.report!.week), want = se.week === 1 || se.week === se.weeks;
     expect(!!one(s, 'season')).toBe(want);
   });
-  it('a rare relic forged, a rare find at the Inn, and a newcomer with how talented it is', () => {
+  it('a rare find at the Inn, and a newcomer with how talented it is (D-1178: no forged-relic note)', () => {
     let s = quietWeek(); // the smith not taken by another note (E-0383: the auto-played week's held merc spoke first)
-    s.roster.relics.push({ id: 'rx', name: 'Moon Pick', type: 'Metalwork', subtype: 'Tool', star: 4, value: 0, craftsmanship: 4.5, qualities: [], traits: [], slot: null, text: '', forged: { week: s.report!.week, by: s.roster.mercs[0]!.id } });
-    expect(one(s, 'forged')).toMatchObject({ why: 'saw a fine tool forged, Moon Pick', unit: s.roster.mercs[0]!.id });
-    s = quietWeek();
     s.roster.tickets.push({ id: 'ti', kind: 'captive', star: 4.5, level: 3, leans: [], text: 'Stranger (captive): x', from: 'inn', week: s.report!.week });
     expect(one(s, 'rare')?.why).toBe('heard of a captive worth a fortune at the Inn');
     s = quietWeek(); const m = s.roster.mercs[0]!; m.joined = s.report!.week; // its voice not taken by another note (E-0383)

@@ -16,12 +16,12 @@ const levelled = (seed: number): GameState => {
 };
 
 describe('every recruit starts at Lv 1', () => {
-  it('a recruit Unknown is Lv 1 from every source; a captive and a Material keep their level', () => {
+  it('a recruit Unknown is Lv 1 from every source; a captive and a relic keep their level', () => {
     const s = levelled(3);
-    for (const from of ['quest', 'market', 'prestige', 'inn', 'forge', 'captiveMarket'] as const) {
+    for (const from of ['quest', 'market', 'prestige', 'inn', 'captiveMarket'] as const) {
       expect(newTicket(s, 'recruit', 2, 9, from).level).toBe(1);
       expect(newTicket(s, 'captive', 2, 9, from).level).toBe(9);
-      expect(newTicket(s, 'material', 2, 9, from).level).toBe(9);
+      expect(newTicket(s, 'relic', 2, 9, from).level).toBe(9);
     }
     expect(innTicket(s).level).toBe(1);
   });
@@ -30,7 +30,7 @@ describe('every recruit starts at Lv 1', () => {
     const s = levelled(4);
     const got: Ticket[] = [];
     for (let i = 0; i < 40; i++) for (const q of makeBoard(s)) for (const d of questDrops(q)) if (d.kind === 'ticket') got.push(d.ticket);
-    const free = EVENTS.find(e => e.id === 'free.material')!, rec = EVENTS.find(e => e.id === 'free.recruit')!; // D-1126: the free Unknown became the Material and captive gifts
+    const free = EVENTS.find(e => e.id === 'free.relic')!, rec = EVENTS.find(e => e.id === 'free.recruit')!; // D-1126: the free Unknown became the relic (D-1178) and captive gifts
     for (let i = 0; i < 40; i++) { dealNow(s, free, []); dealNow(s, rec, []); }
     got.push(...s.roster.tickets);
     const recruits = got.filter(t => t.kind === 'recruit');

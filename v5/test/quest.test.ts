@@ -1,12 +1,12 @@
 // The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Inn, Market).
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeBuilding, hardGame, openBeds, openHard, openNightmare } from './unlock-helpers';
+import { bedsInfirmary, hardGame, openBeds, openHard, openNightmare } from './unlock-helpers';
 import { attrTenths, choices, effLevel, newGame, P, skillAttr, step, worldView } from '../src/engine';
 import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
 import { applyBaseCommand, goodValue, makeBuilding, runHomeWork, treeOf } from '../src/engine/base';
 import { ATTRS, GOODS, JOBS } from '../src/engine/data';
-import { newInjury, newMaterial, sellables } from '../src/engine/roster';
+import { newInjury, newRelic, sellables } from '../src/engine/roster';
 import { autoPick } from '../src/cli/policy';
 import { makeFoes, questMaxHp } from '../src/engine/fight';
 import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questBudget, questGold, questTier, questValue, rewardText, startRun } from '../src/engine/quest';
@@ -217,12 +217,12 @@ describe('the War Room (quests.md "The War Room")', () => {
     expect(ids(s).filter(i => i.startsWith('tg'))).toEqual([]);
     s.quest.target = { kinds: ['captive'] };
     expect(makeBoard(clone(s)).some(q => q.targeted)).toBe(false);
-    expect(ids(t2(s)).filter(i => i.startsWith('tg')).length).toBe(3); // gold, recruit, goods (+ captive once the pens stand, D-0428; + material once a Smithy stands, D-0427)
+    expect(ids(t2(s)).filter(i => i.startsWith('tg')).length).toBe(3); // gold, recruit, goods (+ captive once the pens stand, D-0428)
     expect(ids(t2(pens(s))).filter(i => i.startsWith('tg')).length).toBe(4);
   });
 
   it('8. a ticked kind multiplies its loot row\'s weight (P.loot.leanMult, D-1099 point 17): more of it, never the exact item or its roll', () => {
-    const tw = P.loot.ticketWeights; P.loot.ticketWeights = { recruit: 0.5, captive: 0.3, material: 0.2 }; // the fitted captive weight is tiny: read the lean on the designer's first weights
+    const tw = P.loot.ticketWeights; P.loot.ticketWeights = { recruit: 0.5, captive: 0.3, relic: 0.2 }; // the fitted captive weight is tiny: read the lean on the designer's first weights
     const s = t2(pens(newGame({ seed: 14 })));
     levelUp(s, 10);
     const captives = (bs: Quest[][]) => bs.flat().flatMap(q => questDrops(q).flatMap(d => (d.kind === 'ticket' && d.ticket.kind === 'captive' ? [d.ticket] : [])));
@@ -431,7 +431,7 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
     }
   });
 
-  it('23. no home Job makes captive or material Unknowns: over played weeks they come only from quests (and the Market)', () => {
+  it('23. no home Job makes captive or relic Unknowns: over played weeks they come only from quests (and the Market)', () => {
     let s = newGame({ seed: 34 });
     s.base.output.Inn = 1;
     for (let guard = 0; s.week < 9 && guard < 3000; guard++) {
@@ -446,7 +446,7 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
 
   it('28. a buy needs the Market built (D-1138: the stall is read from the state); selling works without one', () => {
     let s = newGame({ seed: 32 });
-    s.roster.tickets.push({ id: 't999', kind: 'material', star: 1, level: 1, leans: [], text: 'Unidentified material ★: a worn trinket', from: 'quest', week: 1 });
+    s.roster.tickets.push({ id: 't999', kind: 'relic', star: 1, level: 1, leans: [], text: 'Unidentified relic ★: a worn trinket', from: 'quest', week: 1 });
     s = doCmd(doId(s, 'skip'), { t: 'open', screen: 'market' });
     expect(ids(s)).toContain('sell999');
     expect(ids(s).some(i => /^w\d/.test(i))).toBe(false); // no Market
@@ -456,16 +456,15 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
     expect(s.roster.tickets.some(t => t.id === 't999')).toBe(false);
   });
 
-  it('27, 30. goods, mercs and recruit Strangers never sell; an identified Material does (D-0427)', () => {
+  it('27, 30. goods, mercs and recruit Strangers never sell; a relic does (D-1178)', () => {
     const s = newGame({ seed: 35 });
-    const mat = newMaterial(s, 2, 3, 'y');
-    s.roster.materials.push(mat);
+    const mat = newRelic(s, 2, 3, 'y');
     s.stock.wood = 50;
     const ids = sellables(s).map(x => x.id);
     expect(ids).toContain(mat.id);
     for (const x of s.roster.mercs) expect(ids).not.toContain(x.id);
     expect(ids).not.toContain('wood');
-    expect(sellables(s).every(x => ['relic', 'thrall', 'material', 'ticket'].includes(x.kind))).toBe(true);
+    expect(sellables(s).every(x => ['relic', 'thrall', 'ticket'].includes(x.kind))).toBe(true);
   });
 
   it('17. only a Patient (2 slots at most) loses injuries, the worst first (D-1112); an injured merc at another Job keeps them', () => {

@@ -1,6 +1,6 @@
 // D-1097, D-1098, D-1099 (docs/design/loot.md): the loot engine. The rarity odds (the cap, increased rarity on the six words, the base
 // odds fitted to the difficulties' thresholds), the box's increased rarity by star, the pull (fills its budget, nothing over what is
-// left, the third non-gold draw ends it, gold / goods / a Material / a box take all), the unlocks, the War Room's lean, Skill XP's star by
+// left, the third non-gold draw ends it, gold / goods / a relic ticket / a box take all), the unlocks, the War Room's lean, Skill XP's star by
 // budget, a lootbox opened at once (a quest's on its node, a Prestige box rung's, a request's), and a request's half gold half loot pay.
 import { describe, expect, it } from 'vitest';
 import { P, newGame } from '../src/engine';
@@ -61,28 +61,27 @@ describe('the pull (loot.md "The pull")', () => {
     expect([1, 1.5, 2, 3, 5].map(unitTicketValue)).toEqual([10, 21, 33, 55, 100]);
     const s = newGame({ seed: 6 });
     s.base.buildings.Prison = makeBuilding('Prison', 20);
-    for (const ds of pulls(s, 300, 400, { odds: tierOdds(12, 8) })) for (const d of ds) if (d.kind === 'ticket' && d.ticket.kind !== 'material') {
+    for (const ds of pulls(s, 300, 400, { odds: tierOdds(12, 8) })) for (const d of ds) if (d.kind === 'ticket' && d.ticket.kind !== 'relic') {
       expect(d.tier).toBe(Math.round((d.ticket.star - 1) * 2) + (d.ticket.kind === 'recruit' ? 1 : 2));
       expect(d.value).toBe(unitTicketValue(d.ticket.star));
     }
   });
-  it('the unlocks: no captive before the Prison, no Material before the Forge (D-1099 point 7); items and boxes always', () => {
+  it('the unlocks: no captive before the Prison (D-1099 point 7); relic tickets (D-1178), items and boxes always', () => {
     const s = newGame({ seed: 7 });
-    const tw = P.loot.ticketWeights; P.loot.ticketWeights = { recruit: 0.5, captive: 0.3, material: 0.2 }; // E-0382: the fitted weights deal unit tickets almost only in boxes; this test reads the unlock rule
+    const tw = P.loot.ticketWeights; P.loot.ticketWeights = { recruit: 0.5, captive: 0.3, relic: 0.2 }; // E-0382: the fitted weights deal unit tickets almost only in boxes; this test reads the unlock rule
     const kinds = (ds: Drop[][]): Set<string> => new Set(ds.flat().map(d => (d.kind === 'ticket' ? d.ticket.kind : d.kind)));
     const before = kinds(pulls(s, 400, 600, { odds: tierOdds(12, 8) }));
-    expect(before.has('captive')).toBe(false); expect(before.has('material')).toBe(false);
+    expect(before.has('captive')).toBe(false); expect(before.has('relic')).toBe(true);
     expect(before.has('item')).toBe(true); expect(before.has('box')).toBe(true);
-    s.base.buildings.Prison = makeBuilding('Prison', 20); s.base.buildings.Forge = makeBuilding('Forge', 21);
+    s.base.buildings.Prison = makeBuilding('Prison', 20);
     const after = kinds(pulls(s, 400, 600, { odds: tierOdds(12, 8) }));
-    expect(after.has('captive')).toBe(true); expect(after.has('material')).toBe(true);
+    expect(after.has('captive')).toBe(true); expect(after.has('relic')).toBe(true);
     P.loot.ticketWeights = tw;
   });
-  it('a Material ticket takes all the budget left and carries it as its value; a box\'s worth is the budget left / 0.9', () => {
+  it('a relic ticket takes all the budget left and carries it as its value; a box\'s worth is the budget left / 0.9', () => {
     const s = newGame({ seed: 8 });
-    s.base.buildings.Forge = makeBuilding('Forge', 21);
     const all = pulls(s, 600, 500, { odds: tierOdds(12, 8), lean: ['box'] }).flat(); // the box row leaned (its fitted weight is tiny, R61)
-    const m = all.find(d => d.kind === 'ticket' && d.ticket.kind === 'material');
+    const m = all.find(d => d.kind === 'ticket' && d.ticket.kind === 'relic');
     expect(m && m.kind === 'ticket' && Math.abs(m.ticket.value! - m.value) <= 1).toBe(true);
     const b = all.find(d => d.kind === 'box');
     expect(b && b.kind === 'box' && Math.abs(b.box.worth - b.value / 0.9) <= 1).toBe(true);

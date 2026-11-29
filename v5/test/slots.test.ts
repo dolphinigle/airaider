@@ -14,7 +14,7 @@ import type { Command, GameEvent, GameState, Relic, RelicSlotRef } from '../src/
 import type { RelicType } from '../src/engine/data';
 
 const relic = (id: string, type: RelicType, extra: Partial<Relic> = {}): Relic => ({
-  id, name: `Relic ${id}`, type, star: 2, value: 0, craftsmanship: 5, qualities: [], traits: [], slot: null, text: '', ...extra,
+  id, name: `Relic ${id}`, type, star: 2, value: 0, qualities: [], slot: null, text: '', ...extra,
 });
 function run(s: GameState, cmd: Command): { s: GameState; ev: GameEvent[] } {
   const r = step(s, cmd);
@@ -157,7 +157,7 @@ describe('the room relic\'s skill and attribute bonus, folded with its Morale (D
     expect(roomEffect(relic('r834', 'Artwork', { qualities: [{ group: 'Skill', value: 'Cooking', star: 5 }, { group: 'Skill', value: 'Cooking', star: 4 }] })).skills.Cooking).toBe(vb(roomSkillTenths(5, 1)) + vb(roomSkillTenths(4, 1)));
     expect(roomEffect(relic('r832', 'Artwork', { qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(vb(25));
     // relics.md section 4: a quality works at most at the Craftsmanship
-    expect(roomEffect(relic('r835', 'Artwork', { craftsmanship: 2, qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(vb(10));
+    expect(roomEffect(relic('r835', 'Artwork', { qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(vb(10));
   });
   it('a relic in its room moves the merc\'s effLevel, attributes and Power through step, and still gives its Morale; taking it out undoes it; a dismissed merc leaves it in the room', () => {
     let s = openRooms(newGame({ seed: 9 }));
@@ -228,14 +228,13 @@ describe('the room relic\'s skill and attribute bonus, folded with its Morale (D
 });
 
 describe('a building slot\'s wants still score (D-0299 rule, D-0431)', () => {
-  it('its Job skill and that skill\'s attribute are wants; the average effective wanted stars + trait points is the score (relics.md section 4)', () => {
+  it('its Job skill and that skill\'s attribute are wants; the plain average of the wanted stars is the score (relics.md section 4, D-1178)', () => {
     const b = makeBuilding('Farm', 3);
     expect(b.relicWants.slice(0, 2)).toEqual([{ group: 'Skill', value: 'Nature' }, { group: 'Attribute', value: 'INT' }]);
     expect(b.relicWants.some(w => (w.group as string) === 'Type')).toBe(false);
     expect(b.relicAsk.length).toBeGreaterThan(0);
-    const r = relic('r851', b.relicAsk[0]!, { craftsmanship: 2.5, traits: ['Sturdy'], qualities: [{ group: 'Skill', value: 'Nature', star: 2 }, { group: 'Attribute', value: 'INT', star: 1 }] });
-    expect(slotScore(r, b.relicWants.slice(0, 2))).toBeCloseTo((2 + 1) / 2 + P.forge.traits.Sturdy!.slot!);
-    expect(slotScore({ ...r, craftsmanship: 1 }, b.relicWants.slice(0, 2))).toBeCloseTo((1 + 1) / 2 + P.forge.traits.Sturdy!.slot!); // Nature 2★ works at 1★
+    const r = relic('r851', b.relicAsk[0]!, { qualities: [{ group: 'Skill', value: 'Nature', star: 2 }, { group: 'Attribute', value: 'INT', star: 1 }] });
+    expect(slotScore(r, b.relicWants.slice(0, 2))).toBeCloseTo((2 + 1) / 2);
   });
   it('D-0432: the random want is never a Style (the theme sets that), so a theme reply keeps it', () => {
     const r = seedRng(21);

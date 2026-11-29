@@ -1,13 +1,13 @@
 // D-0428 stage S5: the auto-player with the pens (a simple sensible player: keeps captives while a pen is free (D-0448), fills a Broker's Hall request
 // (D-1094), trains toward a request at the Training Pit (Obedience first), breaks a captive into a thrall when a cell is free) and its BT-011
-// switch HABITS.ignoreOptional (never the pens, never the forge). The pens also open from the Captive Yard's card and a captive's
+// switch HABITS.ignoreOptional (never the pens). The pens also open from the Captive Yard's card and a captive's
 // card (both UIs), and a captive's reveal makes the recruit AI call.
 import { afterEach, describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
+import { bedsInfirmary, openBeds } from './unlock-helpers';
 import { aiRequests, choices, freePens, newGame, step } from '../src/engine';
 import { WARD_NODE, makeBuilding } from '../src/engine/base';
 import { BROKER } from '../src/engine/contracts';
-import { OBEDIENCE, PIT, YARD, newMaterial, newMerc, newTicket, skillXpTo } from '../src/engine/roster';
+import { OBEDIENCE, PIT, YARD, newMerc, newTicket, skillXpTo } from '../src/engine/roster';
 import { HABITS, autoPick, candidates, setIgnoreOptional } from '../src/cli/policy';
 import { promptFor } from '../src/ai';
 import { clone } from '../src/engine/util';
@@ -60,7 +60,7 @@ function playUntil(s: GameState, want: (c: Command) => boolean, n = 120): { s: G
   return { s, cmd: null, picked };
 }
 
-// D-1138: the stall sells goods only, so the tests of the auto-player buying a captive or Material ticket there are gone
+// D-1138: the stall sells goods only, so the tests of the auto-player buying a captive or relic ticket there are gone
 afterEach(() => setIgnoreOptional(false));
 
 describe('D-0428 S5: the auto-player with the pens', () => {
@@ -121,32 +121,25 @@ describe('D-0428 S5: the auto-player with the pens', () => {
   });
 });
 
-describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens and the forge)', () => {
-  it('never wants the Captives group, the Training Pit or a thralls-only building; never forges; sells its Materials', () => {
+describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens)', () => {
+  it('never wants the Captives group, the Training Pit or a thralls-only building', () => {
     const s = newGame({ seed: 5 });
     s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 12; s.gold = 900;
     s.base.buildings.Library ??= makeBuilding('Library', 13);
-    s.base.buildings.Forge = forgeBuilding(14);
     s.roster.mercs[0]!.skills.Smithing = { star: 3, level: 5, xp: 0 };
-    s.roster.materials.push(newMaterial(s, 3, 6, 'Unidentified material ★★★: a strange find'));
     setIgnoreOptional(true);
     expect(HABITS.ignoreOptional).toBe(true);
     const banned = [QUARTERS, YARD, PIT, 'Torture Chamber', 'Colosseum'];
     expect(candidates(s).filter(c => banned.includes(c.building))).toEqual([]);
-    const r = playUntil(s, () => false, 200);
-    expect(r.picked.some(c => c.t === 'forgeDraft')).toBe(false);
-    expect(r.picked.some(c => c.t === 'sell' && c.kind === 'material')).toBe(true);
     setIgnoreOptional(false);
-    // the normal player puts that Material on the Forge (D-0802: made as the week ends)
-    expect(playUntil(s, c => c.t === 'forgeDraft', 200).cmd).toMatchObject({ t: 'forgeDraft' });
   });
 
-  it('a 10-week ignoring auto-run builds no pens, cells or Pit and forges nothing', () => {
+  it('a 10-week ignoring auto-run builds no pens, cells or Pit', () => {
     setIgnoreOptional(true);
     let s = newGame({ seed: 3 });
     for (let i = 0; i < 20000 && s.history.length < 10; i++) {
       const c = autoPick(s, choices(s))!;
-      expect(c.cmd.t === 'forgeDraft' || c.cmd.t === 'ward' || (c.cmd.t === 'lesson' && c.cmd.building === PIT)).toBe(false);
+      expect(c.cmd.t === 'ward' || (c.cmd.t === 'lesson' && c.cmd.building === PIT)).toBe(false);
       s = step(s, c.cmd).state;
     }
     expect(s.history.length).toBe(10);

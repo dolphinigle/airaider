@@ -1,7 +1,7 @@
 // D-0405, D-1094 point 36a, D-1096 point 40 (captives.md section 3): the Training Ground's lesson: one trainee, a Trainer place (a second at
 // the tier-3 upgrade), each Trainer its own lesson at the skill it teaches, held to its own level.
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
+import { bedsInfirmary, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import {

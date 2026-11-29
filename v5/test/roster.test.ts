@@ -1,10 +1,10 @@
 // Roster checklist tests: docs/design/mercs.md "Build checklist" (M1–M28) and the roster items of quests.md's (Q18–Q30).
 import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
+import { bedsInfirmary, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import {
-  artKey, attrTenths, effLevel, skillXpNeed, captivePrice, marketSale, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newTicket, sellables, sellThing,
+  artKey, attrTenths, effLevel, skillXpNeed, captivePrice, marketSale, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMerc, newTicket, sellables, sellThing,
   attackOf, improvisedAttack, improvisedClass, rollBattleSkill, rollCombat, skillLevel, styleOf, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, bestSkill, starCurve, unitStar, unitTicketStar, unitWorth,
   dealtStar, injuryCap, injuryFee, landingKinds, newInjury, stackedStar,
 } from '../src/engine/roster';
@@ -317,26 +317,24 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
 });
 
 describe('mercs.md checklist: relics', () => {
-  const relic = (o: Partial<Relic> = {}): Relic => ({ id: 'r900', name: 'Old Chair', type: 'Furniture', star: 2, value: 0, craftsmanship: 2, qualities: [], traits: [], slot: null, text: 'x', ...o });
-  it('M26 (relics.md section 4): a slot\'s score is the average effective stars of its wants (a missing one 0) plus trait points; Type is a gate, not a score term', () => {
-    const r = relic({ craftsmanship: 2, type: 'Artwork', qualities: [{ group: 'Style', value: 'Gothic', star: 1.5 }, { group: 'Skill', value: 'Lore', star: 1 }, { group: 'Attribute', value: 'STR', star: 3 }] });
+  const relic = (o: Partial<Relic> = {}): Relic => ({ id: 'r900', name: 'Old Chair', type: 'Furniture', star: 2, value: 0, qualities: [], slot: null, text: 'x', ...o });
+  it('M26 (relics.md section 4, D-1178): a slot\'s score is the plain average of its wants\' own stars (a missing one 0); Type is a gate, not a score term', () => {
+    const r = relic({ type: 'Artwork', qualities: [{ group: 'Style', value: 'Gothic', star: 1.5 }, { group: 'Skill', value: 'Lore', star: 1 }, { group: 'Attribute', value: 'STR', star: 3 }] });
     expect(slotScore(r, [])).toBe(0);
     expect(slotScore(r, [{ group: 'Style', value: 'Gothic' }, { group: 'Skill', value: 'Doctor' }])).toBe(0.75);
-    expect(slotScore(r, [{ group: 'Attribute', value: 'STR' }, { group: 'Skill', value: 'Lore' }])).toBe((2 + 1) / 2); // STR 3★ works at Craftsmanship 2
-    expect(slotScore({ ...r, traits: ['Sturdy', 'Storied'] }, [])).toBe(P.forge.traits.Sturdy!.slot! + P.forge.traits.Storied!.slot!);
+    expect(slotScore(r, [{ group: 'Attribute', value: 'STR' }, { group: 'Skill', value: 'Lore' }])).toBe((3 + 1) / 2); // D-1178: STR at its own 3★
     expect(levelStarCap(12)).toBe(3);
     expect(levelStarCap(5)).toBe(1);
     expect(levelStarCap(20)).toBe(5);
   });
-  it('M21/L17: relics, thralls, materials and non-recruit Unknowns sell any time, even in debt; recruit Strangers never', () => {
+  it('M21/L17: relics, thralls and non-recruit Unknowns sell any time, even in debt; recruit Strangers never', () => {
     const t = game();
     t.gold = -50;
     t.roster.relics.push(relic());
     t.roster.thralls.push(newMerc(t, { thrall: true }));
-    t.roster.materials.push(newMaterial(t, 2, 5, 'x'));
-    t.roster.tickets.push(newTicket(t, 'material', 1, 1, 'quest'), newTicket(t, 'recruit', 1, 1, 'inn'));
+    t.roster.tickets.push(newTicket(t, 'relic', 1, 1, 'quest'), newTicket(t, 'recruit', 1, 1, 'inn'));
     const sell = sellables(t);
-    expect(sell.map(x => x.kind).sort()).toEqual(['material', 'relic', 'thrall', 'ticket']);
+    expect(sell.map(x => x.kind).sort()).toEqual(['relic', 'thrall', 'ticket']);
     for (const x of sell) expect(sellThing(t, x.kind, x.id, [])).toBe(true);
     expect(t.gold).toBe(-50 + sell.reduce((a, x) => a + x.price, 0));
     expect(t.roster.tickets.map(x => x.kind)).toEqual(['recruit']);
@@ -360,17 +358,17 @@ describe('mercs.md checklist: relics', () => {
 describe('quests.md checklist: tickets and the reveal', () => {
   it('Q18: every Unknown has a kind, star, level and text, and the text never says "ticket"', () => {
     const s = game();
-    for (const k of ['recruit', 'captive', 'material'] as const) {
+    for (const k of ['recruit', 'captive', 'relic'] as const) {
       const t = newTicket(s, k, 1.5, 4, 'quest');
-      // D-0466 item 4: a Material's star is inherent (its quality); a unit ticket's is computed from its leans
-      // the designer (2026-11-20): a recruit Unknown is always Lv 1; a captive and a Material keep the level asked
-      expect(t).toMatchObject({ kind: k, star: k === 'material' ? 1.5 : unitTicketStar(t.leans), level: k === 'recruit' ? 1 : 4 });
+      // D-0466 item 4: a relic ticket's star is inherent (its quality); a unit ticket's is computed from its leans
+      // the designer (2026-11-20): a recruit Unknown is always Lv 1; a captive and a relic keep the level asked
+      expect(t).toMatchObject({ kind: k, star: k === 'relic' ? 1.5 : unitTicketStar(t.leans), level: k === 'recruit' ? 1 : 4 });
       expect(t.text.toLowerCase()).not.toContain('ticket');
     }
     // D-0304: the reveal never contradicts the line: a Stranger's fallback words never name a thing, an item's never a person
-    const words = (kinds: readonly ('recruit' | 'captive' | 'material')[]): Set<string> =>
+    const words = (kinds: readonly ('recruit' | 'captive' | 'relic')[]): Set<string> =>
       new Set(Array.from({ length: 60 }, (_, i) => newTicket(s, kinds[i % kinds.length]!, 1, 1, 'quest').text.split(': ')[1]!));
-    const people = words(['recruit', 'captive']), things = words(['material']);
+    const people = words(['recruit', 'captive']), things = words(['relic']);
     expect([...people].filter(w => things.has(w))).toEqual([]);
   });
   it('Q19: a reveal never yields a star below the floor, and sometimes climbs', () => {
@@ -381,7 +379,7 @@ describe('quests.md checklist: tickets and the reveal', () => {
   });
   it('Q20/Q21: reveals take no game time, run several at once, and with the AI off the engine\'s deal stands', () => {
     let s = onScreen(game(), 'unknowns');
-    const ts = [newTicket(s, 'recruit', 1, 1, 'inn'), newTicket(s, 'captive', 1, 1, 'quest'), newTicket(s, 'material', 3, 12, 'market')];
+    const ts = [newTicket(s, 'recruit', 1, 1, 'inn'), newTicket(s, 'captive', 1, 1, 'quest'), newTicket(s, 'relic', 3, 12, 'market')];
     s.roster.tickets.push(...ts);
     const r = by(s, 'rvall');
     s = r.s;
@@ -390,9 +388,9 @@ describe('quests.md checklist: tickets and the reveal', () => {
     expect(r.ev.filter(e => e.t === 'reveal')).toHaveLength(3);
     expect(s.roster.met.map(m => !!m.captive).sort()).toEqual([false, true]); // D-0428: a captive ticket's Stranger is a captive
     expect(s.roster.met.every(m => unitStar(m) >= 1)).toBe(true);
-    expect(s.roster.relics).toHaveLength(0); // D-0427: no relic Unknown; a relic is a forged Material
-    expect(s.roster.materials[0]!.star).toBeGreaterThanOrEqual(3);
-    expect(s.roster.materials[0]!.value).toBe(ts[2]!.value); // relics.md section 1: its value comes from the ticket
+    expect(s.roster.relics).toHaveLength(1); // D-1178: a relic Unknown reveals a finished relic
+    expect(s.roster.relics[0]!.star).toBe(3);
+    expect(s.roster.relics[0]!.value).toBe(ts[2]!.value); // relics.md section 1: its value comes from the ticket
     expect(s.tally.identify).toBe(1);
     // M27 (D-0327): a met Stranger shows its fixed-set sheet at once, no image call
     expect(s.roster.met.every(m => artKey(m) !== null)).toBe(true);
@@ -411,10 +409,9 @@ describe('quests.md checklist: tickets and the reveal', () => {
 describe('the roster in a played game', () => {
   it('every roster choice on every screen is accepted (unknowns, merc, roster) and the state stays plain JSON', () => {
     let s = onScreen(game(4), 'unknowns');
-    s.base.buildings.Forge = forgeBuilding(9);
     s.base.buildings['Prison'] = makeBuilding('Prison', 10);
     s.gold = 500;
-    for (const k of ['recruit', 'captive', 'material', 'material'] as const) s.roster.tickets.push(newTicket(s, k, 1, 6, 'quest'));
+    for (const k of ['recruit', 'captive', 'relic', 'relic'] as const) s.roster.tickets.push(newTicket(s, k, 1, 6, 'quest'));
     s = by(s, 'rvall').s;
     for (const c of choices(s)) expect(step(s, c.cmd).events.filter(e => e.t === 'error'), c.id).toEqual([]);
     for (const m of s.roster.mercs) {

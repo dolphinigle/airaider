@@ -150,7 +150,7 @@ describe('E-0039 playtest r4 fixes', () => {
     }
     // each relic of the Type its room asks (D-0427: rooms' asks are dealt with their merc)
     const ask = (i: number) => s.roster.mercs.find(m => m.id === s.base.buildings.Dormitory!.rooms[i]!.occupant)!.roomAsk[0]!;
-    const mk = (id: string, i: number) => ({ id, name: `Relic ${id}`, type: ask(i), star: 1, value: 0, craftsmanship: 1, qualities: [], traits: [], slot: null, text: '' });
+    const mk = (id: string, i: number) => ({ id, name: `Relic ${id}`, type: ask(i), star: 1, value: 0, qualities: [], slot: null, text: '' });
     s.roster.relics.push(mk('r501', 0) as never, mk('r502', 1) as never);
     s = step(s, { t: 'open', screen: 'dorm' }).state;
     const ids = choices(s).filter(c => c.cmd.t === 'placeRelic').map(c => c.id);
@@ -177,7 +177,7 @@ describe('E-0039 playtest r4 fixes', () => {
     const { newTicket } = await import('../src/engine/roster');
     let s = planBase(4);
     s = step(s, { t: 'open', screen: 'unknowns' }).state;
-    for (const k of ['material', 'material', 'recruit', 'recruit'] as const) s.roster.tickets.push(newTicket(s, k, 1, 1, 'quest'));
+    for (const k of ['relic', 'relic', 'recruit', 'recruit'] as const) s.roster.tickets.push(newTicket(s, k, 1, 1, 'quest'));
     const before = new Map(choices(s).map(c => [c.id, JSON.stringify(c.cmd)]));
     s = step(s, { t: 'reveal', ticket: s.roster.tickets[0]!.id }).state; // the first goes: the rest keep their ids
     for (const c of choices(s)) if (before.has(c.id) && c.cmd.t === 'reveal') expect(JSON.stringify(c.cmd)).toBe(before.get(c.id));

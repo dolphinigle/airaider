@@ -212,7 +212,7 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
         const e = pickEvent(s, good, new Set())!, k = e.condition?.effect;
         if (k?.kind === 'output') expect(k.building, e.id).toBe('Work Yard');
         expect(['drain', 'free', 'marketClosed'], e.id).not.toContain(k?.kind);
-        expect(['free.material', 'free.captive', 'free.recruit.rare', 'free.recruit.top'], e.id).not.toContain(e.id);
+        expect(['free.relic', 'free.captive', 'free.recruit.rare', 'free.recruit.top'], e.id).not.toContain(e.id);
       }
     }
     const m = mid(1, 40);

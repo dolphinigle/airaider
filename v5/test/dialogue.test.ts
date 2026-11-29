@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeBuilding, hardGame, openBeds, openRooms } from './unlock-helpers';
+import { bedsInfirmary, hardGame, openBeds, openRooms } from './unlock-helpers';
 import { aiRequests, checkPreview, checkReply, choices, greetingOf, mercCardLine, newGame, planRunRequest, rewardComment, step, type GameEvent, type GameState, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
 import { AFTER, CHECK_BEFORE, barkOf, checkLine, checkOdds, stockAfter, reportTalk, dialogueNodes, ensureDialogue, oddsWord, shortUtterance, speakNode, speakingLength, type OddsWord } from '../src/engine/quest/dialogue';
@@ -360,7 +360,7 @@ describe('D-0625, D-0626: a merc\'s lines for a job, a quest and a gift', () => 
     expect(said(r.events).map(e => [e.unit, e.on])).toEqual([[m.id, 'quest']]);
     s = openRooms(newGame({ seed: 9 }));
     const u = s.roster.mercs[0]!;
-    s.roster.relics.push({ id: 'r841', name: 'Relic r841', type: u.roomAsk[0]!, star: 2, value: 0, craftsmanship: 2, qualities: [], traits: [], slot: null, text: '' });
+    s.roster.relics.push({ id: 'r841', name: 'Relic r841', type: u.roomAsk[0]!, star: 2, value: 0, qualities: [], slot: null, text: '' });
     s.screen = { name: 'merc', id: u.id, from: 'roster' };
     r = step(s, { t: 'placeRelic', relic: 'r841', slot: { kind: 'room', index: s.base.buildings.Dormitory!.rooms.findIndex(x => x.occupant === u.id) } });
     expect(said(r.events).map(e => [e.unit, e.on])).toEqual([[u.id, 'gift']]);

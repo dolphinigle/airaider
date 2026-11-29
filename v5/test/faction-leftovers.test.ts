@@ -20,7 +20,7 @@ function withEvent(kind: 'trade' | 'intelligence', seed = 5): GameState {
   s.factions.relations = [{ id: 'rel1', a: 'woods', b: 'horde', kind, stance: 'alliance', announced: 3, starts: 7, ends: 16 }];
   return s;
 }
-const relic = (id: string, style: string): Relic => ({ id, name: `Relic ${id}`, type: 'Tool' as Relic['type'], star: 2, value: 10, craftsmanship: 2, qualities: [{ group: 'Style', value: style, star: 2 }], traits: [], slot: null, text: '' });
+const relic = (id: string, style: string): Relic => ({ id, name: `Relic ${id}`, type: 'Metalwork' as Relic['type'], star: 2, value: 10, qualities: [{ group: 'Style', value: style, star: 2 }], slot: null, text: '' });
 /** Deal `weeks` boards on fixed dice; the event's offers of `kind`. */
 function dealt<T>(s: GameState, kind: string, weeks: number): T[] {
   const out: T[] = [];

@@ -7,7 +7,6 @@ import type { GameEvent, GameState } from '../src/engine/types';
 import { JOBS, type SkillName } from '../src/engine/data';
 import { BEDS_NODE, PLACE_NODE, applyBaseCommand, makeBuilding, needServing, nodeCost, placeName, treeOf } from '../src/engine/base';
 import { buildingWp } from '../src/engine/base/wp';
-import { marketTable, starRow } from '../src/engine/roster';
 import { stallSelling } from '../src/engine/base';
 
 const NEEDS = ['Mess Hall', 'Tavern', 'Bathhouse', 'Laundry', 'Infirmary', 'Common Room'];
@@ -99,19 +98,6 @@ describe('D-1016: a Morale building\'s worker place is an upgrade at its place t
   });
 });
 
-describe('D-0770, D-1122: the Market\'s rarity follows the Inn\'s table, by its tier', () => {
-  // D-1122 (D-1103 point 356): no Trader and no Effectiveness: tier 1 keeps the old stall row, each tier step above it reads a row of the Inn's table
-  it('tier 1: the old no-Trader row; tier 2 up: the Inn\'s rows from the first, one a tier step', () => {
-    const s = newGame({ seed: 12 });
-    s.base.buildings.Market = makeBuilding('Market', 22);
-    expect(marketTable(s)).toEqual({ steps: 0, rows: [[90, 8, 2]] });
-    for (const tier of [2, 3, 4] as const) {
-      s.base.buildings.Market.tier = tier;
-      expect(marketTable(s)).toEqual({ steps: tier - 2, rows: P.quest.innRows });
-      void starRow;
-    }
-  });
-});
 
 describe('D-1122: the Market has no Trader place (D-1103 point 356; was D-0780)', () => {
   it('no Job, no toggles; the stall sells; its card says it sells goods only, any amount (D-1138)', () => {

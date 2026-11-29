@@ -181,7 +181,7 @@ describe('D-0857 point 1: a thrall back to the pens', () => {
     s.roster.thralls.push(t);
     const q = s.base.buildings[QUARTERS]!;
     q.rooms[0]!.occupant = t.id;
-    s.roster.relics.push({ id: 'r1', name: 'Old Chain', type: 'Metalwork', star: 2, value: 0, craftsmanship: 2, qualities: [], traits: [], slot: { kind: 'cell', index: 0 }, text: '' });
+    s.roster.relics.push({ id: 'r1', name: 'Old Chain', type: 'Metalwork', star: 2, value: 0, qualities: [], slot: { kind: 'cell', index: 0 }, text: '' });
     const skills = clone(t.skills), traits = clone(t.traits);
     const card = on(s, 'merc', t.id), b = pick(card, x => x.cmd.t === 'toPens');
     expect(b.id).toBe(`pb${idNum(t.id)}`);

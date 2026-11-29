@@ -154,7 +154,7 @@ describe('D-0721 part 3: a ticket\'s recruit exists before the reveal', () => {
       const s0 = newGame({ seed }), q = s0.quest.board[1]!, chest = q.nodes.find(n => n.kind === 'treasure');
       if (chest?.kind === 'treasure') chest.drops.push({ kind: 'ticket', ticket: newTicket(s0, 'recruit', 2, q.level, 'quest'), value: 0, tier: 0 });
       const s = go(s0, { t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }), run = s.quest.run!;
-      const ts = questDrops(run.quest).flatMap(d => (d.kind === 'ticket' && d.ticket.kind !== 'material' ? [d.ticket] : []));
+      const ts = questDrops(run.quest).flatMap(d => (d.kind === 'ticket' && d.ticket.kind !== 'relic' ? [d.ticket] : []));
       if (!ts.length) continue;
       for (const t of ts) expect(s.roster.hidden?.[t.id]).toBeTruthy();
       const r = go(s, { t: 'goAll' });

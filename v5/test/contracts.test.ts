@@ -1,6 +1,6 @@
 // D-0405, D-0409: the Contracts Office board (Supply, Merc loan; the Relic buyer went to the Broker's Hall, D-1096 point 8), with no Job (D-1096 point 38), and the Week plan view.
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
+import { bedsInfirmary, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { autoPick, setProfile } from '../src/cli/policy';
 import { BUILDINGS, GOODS, JOBS, RESEARCH_NODES } from '../src/engine/data';

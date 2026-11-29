@@ -2,11 +2,10 @@
 You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A relic just forged from Fire ironbark slab: a piece of metalwork.
+A relic the company found, first seen as a bundle of oily hides: a piece of metalwork.
 It carries fire power, the Elven look, help with Mining (digging and rock).
-It came out sturdy.
 
-kind: what it is, one of weapon, armour, shield, tool, restraints, jewelry.
+kind: what it is, one of weapon, armour, shield, restraints, tool, cookware, tableware.
 name: two to four words naming it as that kind, with its look.
 line: one plain sentence, under twelve words, on how it looks or feels.
 
@@ -26,9 +25,10 @@ line: one plain sentence, under twelve words, on how it looks or feels.
     "weapon",
     "armour",
     "shield",
-    "tool",
     "restraints",
-    "jewelry"
+    "tool",
+    "cookware",
+    "tableware"
    ]
   },
   "name": {

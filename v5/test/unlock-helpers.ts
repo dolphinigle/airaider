@@ -1,4 +1,4 @@
-// D-0799, D-0802: the Forge is its own building and the Infirmary's beds open with an upgrade; tests that need either build it ready.
+// D-0799: the Infirmary's beds open with an upgrade; tests that need them build it ready (D-1178: no Forge).
 // D-0804: the War Room's Hard quests and Nightmare quests upgrades.
 import { BEDS_NODE, makeBuilding } from '../src/engine/base';
 import { newGame } from '../src/engine/index';
@@ -11,8 +11,6 @@ export const openBeds = (b: BuildingState): BuildingState => {
   if (!b.nodes[BEDS_NODE]) { b.nodes[BEDS_NODE] = 1; b.jobs.forEach((j, k) => { if (JOBS[b.name]?.[k]?.kind === 'patient') j.slots += 1; }); }
   return b;
 };
-/** D-0802: the Forge, built (forgeOpen). */
-export const forgeBuilding = (pos: number): BuildingState => makeBuilding('Forge', pos);
 /** An Infirmary with its Patient beds bought. */
 export const bedsInfirmary = (pos: number): BuildingState => openBeds(makeBuilding('Infirmary', pos));
 /** D-1022: the room and cell relic slots open (the housing at tier 2 with its relic upgrade bought), the unit's one relic slot. */

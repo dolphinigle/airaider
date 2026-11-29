@@ -70,7 +70,7 @@ describe('requests and prompts (ui-ai.md)', () => {
   it('renders one prompt of each kind, short, with no number and a strict schema', () => {
     for (const seed of [1, 2, 3, 7]) {
       const reqs = sampleRequests(seed);
-      expect(new Set(reqs.map(sampleKey))).toEqual(new Set(['quest', 'run', 'run-after', 'recruit', 'abilities', 'material', 'forge', 'theme', 'report', 'moment'])); // D-1127: the moment of the week (the sample's played week picks one)
+      expect(new Set(reqs.map(sampleKey))).toEqual(new Set(['quest', 'run', 'run-after', 'recruit', 'abilities', 'relic', 'theme', 'report', 'moment'])); // D-1127: the moment of the week (the sample's played week picks one)
       for (const r of reqs) {
         const p: AiPrompt = promptFor(r);
         expect(p.user.replace(/\b[nm]\d+\b/g, ''), `${r.kind} has a digit`).not.toMatch(/\d/); // node/speaker IDs (n1, m1…) are labels, not game numbers
@@ -131,7 +131,7 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
   it('quest picks land on the card: battle mods, names, drop lines; the check skills stay the engine\'s (D-0721: a card of the week prepared at End week; D-1103 point 155)', () => {
     const easy = P.quest.mult.easy!;
     P.quest.mult.easy = 4 * easy; // D-1019: a week-2 easy card's budget (about 18 gold) holds no Unknown; this test wants a card with a drop
-    const tw = P.loot.ticketWeights; P.loot.ticketWeights = { recruit: 0.5, captive: 0.3, material: 0.2 }; // E-0382: the fitted weights deal unit tickets almost only in boxes; this test wants a ticket on a node
+    const tw = P.loot.ticketWeights; P.loot.ticketWeights = { recruit: 0.5, captive: 0.3, relic: 0.2 }; // E-0382: the fitted weights deal unit tickets almost only in boxes; this test wants a ticket on a node
     const games = Array.from({ length: 60 }, (_, i) => [{ t: 'skipQuest' }, { t: 'endWeek' }].reduce((g, c) => step(g, c as Command).state, newGame({ seed: i + 1 })));
     P.quest.mult.easy = easy; P.loot.ticketWeights = tw;
     const prepared = (g: GameState, r: AiRequest): boolean => r.kind === 'quest' && r.drops.length > 0 && !!g.prep?.board.some(q => q.id === r.ref);

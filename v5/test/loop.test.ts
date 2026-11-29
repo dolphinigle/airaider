@@ -5,10 +5,10 @@
 import { traitMoraleOf } from '../src/engine/base/week';
 import { unmetPenaltyOf } from '../src/engine/base/week';
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeBuilding, hardGame, openBeds } from './unlock-helpers';
+import { bedsInfirmary, hardGame, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { applyBaseCommand, makeBuilding } from '../src/engine/base';
-import { firstType, forgeNote, injure, maxHp, newMaterial, wage } from '../src/engine/roster';
+import { injure, maxHp, newRelic, wage } from '../src/engine/roster';
 import type { Command, GameEvent, GameState } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
 
@@ -24,7 +24,7 @@ const send = (s: GameState, cmd: Command): GameState => {
   expect(r.events.filter(e => e.t === 'error')).toEqual([]);
   return r.state;
 };
-const on = (s: GameState, name: 'base' | 'market' | 'unknowns' | 'research' | 'building' | 'merc' | 'forge', id?: string): GameState =>
+const on = (s: GameState, name: 'base' | 'market' | 'unknowns' | 'research' | 'building' | 'merc', id?: string): GameState =>
   ({ ...s, screen: name === 'base' ? { name } : { name, ...(id ? { id } : {}), from: 'base' } });
 
 /** A new game whose first two mercs work the Farm and the Work Yard. */
@@ -132,16 +132,12 @@ describe('loop.md checklist: the week', () => {
     for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s0.stock[g] = 1e4;
     applyBaseCommand(s0, { t: 'build', building: 'Library' }, ev);
     s0.base.prestige.held = 1000;
-    s0.base.buildings.Forge = forgeBuilding(9);
-    s0.base.buildings.Forge.jobs[0]!.workers = [s0.roster.mercs[1]!.id];
     s0.base.buildings.Farm = makeBuilding('Farm', 8); // D-0352: the Farm needs research, so the opening has no Farm and the rich-buyer case builds it
     s0.base.buildings.Market = makeBuilding('Market', 10);
-    const mat = newMaterial(s0, 1, 10, 'x');
-    s0.roster.materials.push(mat);
-    s0.roster.draft = { material: mat.id, relic: null, type: firstType(mat) }; // D-0427: the forge screen's order
+    newRelic(s0, 1, 10, 'x'); // a relic to sell
     s0.base.research.push('Garden');
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
-    const screens = (s: GameState): GameState[] => [on(s, 'base'), on(s, 'research'), on(s, 'building', 'Farm'), on(s, 'forge'), on(s, 'market'), on(s, 'unknowns')];
+    const screens = (s: GameState): GameState[] => [on(s, 'base'), on(s, 'research'), on(s, 'building', 'Farm'), on(s, 'market'), on(s, 'unknowns')];
     const tags = (s: GameState): Set<string> => new Set(screens(s).flatMap(x => choices(x).map(c => c.cmd.t)));
     const rich = tags(s0);
     for (const t of ['build', 'buy', 'buyGoods', 'research', 'sell']) expect(rich.has(t), `${t} listed when rich`).toBe(true); // D-1138: the stall's w<n> buys one unit (buyGoods)
@@ -153,7 +149,6 @@ describe('loop.md checklist: the week', () => {
     const sent = (sc: GameState, t: string): boolean => { const c = choices(screens(s0).find(x => x.screen.name === sc.screen.name && x.screen.id === sc.screen.id)!).find(x => x.cmd.t === t)!; return step(sc, c.cmd).events.some(e => e.t === 'error'); };
     expect(sent(on(debt, 'base'), 'build')).toBe(true);
     expect(sent(on(debt, 'building', 'Farm'), 'buy')).toBe(true);
-    expect(forgeNote(debt)).toBeNull(); // relics.md section 2: forging costs no gold (Claude's), so a week in debt still makes the relic
     expect(sent(on(debt, 'market'), 'buyGoods')).toBe(true);
   });
 

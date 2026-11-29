@@ -63,7 +63,7 @@ describe('D-1114: the place and the rooms', () => {
   it('the data: 230 LOCATIONs (Slavers in the data, never dealt: not in foes.json), each holding every prize and hazard', () => {
     expect(LOCATIONS.length).toBe(230);
     expect(qs.some(q => q.foeType === 'Slavers')).toBe(false);
-    for (const l of LOCATIONS) for (const k of ['gold', 'lootbox', 'recruit', 'captive', 'material', 'goods', 'item', 'healing', 'injure', 'strengthen', 'weaken', 'gate', 'wound']) expect(l.curios.some(c => c.holds.includes(k as never))).toBe(true);
+    for (const l of LOCATIONS) for (const k of ['gold', 'lootbox', 'recruit', 'captive', 'relic', 'goods', 'item', 'healing', 'injure', 'strengthen', 'weaken', 'gate', 'wound']) expect(l.curios.some(c => c.holds.includes(k as never))).toBe(true);
   });
 });
 

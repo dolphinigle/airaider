@@ -217,7 +217,7 @@ describe('each faction\'s loot table (points 397-399, 426-430)', () => {
     const s = withEmbassy(11), got: string[] = [];
     for (let i = 0; i < 40; i++) for (const d of factionLoot(s, 'woods', 1500, { difficulty: 'hard', level: 16 }).drops) {
       if (d.kind === 'item' && d.item.form === 'specific') got.push(`${d.item.kind}:${d.item.skill}`);
-      if (d.kind === 'ticket' && d.ticket.kind !== 'material') expect(d.ticket.leans.some(l => l.kind === 'race' && l.name === 'elf')).toBe(true);
+      if (d.kind === 'ticket' && d.ticket.kind !== 'relic') expect(d.ticket.leans.some(l => l.kind === 'race' && l.name === 'elf')).toBe(true);
     }
     expect(got.length).toBeGreaterThan(0);
     expect(got.every(g => /:(Nature|Lore|Ranged)$/.test(g))).toBe(true);
