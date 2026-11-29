@@ -27,7 +27,9 @@ interface OfferBase {
 /** Supply: deliver `qty` of a good from home stock for `price` gold (above the good's value, below the Market's buy price). */
 export interface SupplyOffer extends OfferBase { kind: 'supply'; good: string; qty: number; price: number }
 /** Merc loan: a merc whose BASE `skill` is at least `level` is away the whole week; paid `fee` gold at End week and `xp` skill XP in that skill. */
-export interface LoanOffer extends OfferBase { kind: 'loan'; skill: string; level: number; fee: number; xp: number; unit?: string }
+/** D-1177: `target` the row's Effectiveness the fee was priced at; `over` the gold the merc sent adds over the asked level's week (its own week at
+ *  its BASE level in the skill), set when it is accepted, taken off when it is cancelled. */
+export interface LoanOffer extends OfferBase { kind: 'loan'; skill: string; level: number; fee: number; xp: number; unit?: string; target?: number; over?: number }
 /**
  * D-1137: a faction's captive sale (an intelligence event's, D-1103 point 390): a captive from the pens holding `skill` at `level` or more and
  * the `trait` (its race, a trait or its background), sold for good: paid the captive's price in gold at the sale, plus `pay` (the surplus S

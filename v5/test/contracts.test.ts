@@ -5,7 +5,7 @@ import { choices, newGame, P, step } from '../src/engine';
 import { autoPick, setProfile } from '../src/cli/policy';
 import { BUILDINGS, GOODS, JOBS, RESEARCH_NODES } from '../src/engine/data';
 import { buildCost, buildingWp, evictUnit, lessonFor, makeBuilding, runHomeWork, stallGold, treeOf } from '../src/engine/base';
-import { OFFICE, awayIds, boardSize, closedReason, dealBoard, goldValue, loanCandidates, loanedOut, effTarget, officePay, payRule, resolveContracts, supplyUnit } from '../src/engine/contracts';
+import { OFFICE, awayIds, boardSize, closedReason, dealBoard, goldValue, loanCandidates, loanOver, loanedOut, effTarget, officePay, payRule, resolveContracts, supplyUnit } from '../src/engine/contracts';
 import { baseLevel } from '../src/engine/roster';
 import { resolveWeek, startNextWeek, weekPlan } from '../src/engine/week';
 import { renderScreen } from '../src/cli/screen';
@@ -266,11 +266,15 @@ describe('D-0405: Merc loan', () => {
     board(s, loan({ level: 2, fee: 40, xp: 20 }));
     let t = open(s, 'contracts');
     const c = pick(t, x => x.id === `cl1m${t.roster.mercs.indexOf(t.roster.mercs.find(m => m.id === a.id)!) + 1}`);
-    expect(c.preview).toMatchObject({ gold: 40, xp: 20, away: a.name });
+    // D-1177: Cooking 3 against the ask's 2 pays its own week: the fee + its level's week over the asked level's
+    const over = loanOver(loan({ level: 2 }), a);
+    expect(over).toBeGreaterThan(0);
+    expect(c.preview).toMatchObject({ gold: 40 + over, over, xp: 20, away: a.name });
     expect(c.label).toMatch(/idles Mess Hall/);
     t = play(t, c);
     expect(loanedOut(t)).toEqual([a.id]);
     expect(awayIds(t)).toContain(a.id);
+    expect(t.contracts.offers[0]).toMatchObject({ fee: 40 + over, over });
     // the quest squad cannot take them
     t = play(t, pick(t, x => x.cmd.t === 'back'));
     t = play(t, pick(t, x => x.cmd.t === 'open' && x.cmd.screen === 'board'));
@@ -282,11 +286,11 @@ describe('D-0405: Merc loan', () => {
     const w = week(t);
     const after = w.roster.mercs.find(m => m.id === a.id)!;
     expect(w.report!.work.some(l => l.unit === a.id)).toBe(false);
-    expect(w.gold).toBe(g0 + 40 - w.report!.wages - (w.report!.decay?.gold ?? 0)); // D-0790: the week's gold decay (D-0850's 2% takes 1 of ~95)
+    expect(w.gold).toBe(g0 + 40 + over - w.report!.wages - (w.report!.decay?.gold ?? 0)); // D-0790: the week's gold decay (D-0850's 2% takes 1 of ~95)
     void after;
     expect(w.contracts.offers[0]).toMatchObject({ status: 'done' });
     expect(w.report!.lines.some(l => /Contracts: .* worked Cooking/.test(l))).toBe(true);
-    expect(w.history.at(-1)!.contracts).toMatchObject({ loan: 1, gold: 40 });
+    expect(w.history.at(-1)!.contracts).toMatchObject({ loan: 1, gold: 40 + over });
     expect(w.tally.contract).toBe(1);
   });
 
@@ -325,8 +329,9 @@ describe('D-0405: Merc loan', () => {
     expect(t.contracts.offers[0]).toMatchObject({ status: 'accepted', unit: a.id });
     t = play(t, pick(t, c => c.id === 'cx1'));
     expect(loanedOut(t)).toEqual([]);
-    expect(t.contracts.offers[0]).toMatchObject({ status: 'open' });
+    expect(t.contracts.offers[0]).toMatchObject({ status: 'open', fee: o1.fee }); // D-1177: the cancel takes the merc's extra off
     expect(t.contracts.offers[0]).not.toHaveProperty('unit');
+    expect(t.contracts.offers[0]).not.toHaveProperty('over');
     // a Patient is not offered
     t.base.buildings.Infirmary = bedsInfirmary(11);
     t.base.buildings.Infirmary.jobs[1]!.workers = [a.id];

@@ -62,6 +62,17 @@ describe('D-1096 point 40: the Trainer places', () => {
     expect(JOBS['Training Pit']![0]!.max).toBe(2);
   });
 
+  it('D-1176: a taught trainee with no Job is not idle at End week; untaught it is', async () => {
+    const { idleUnits } = await import('../src/engine/week');
+    const { s, trainer, student } = ground();
+    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(x => x !== student.id);
+    s.base.buildings[TRAINING]!.jobs[0]!.workers = [trainer.id];
+    s.base.lessons = [{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 5 }];
+    expect(activeLessons(s).length).toBe(1);
+    expect(idleUnits(s)).not.toContain(student.id);
+    s.base.lessons = [];
+    expect(idleUnits(s)).toContain(student.id);
+  });
   it('two Trainers on one trainee: each its own lesson, both run, and their XP adds', () => {
     const { s, trainer, student, other } = ground();
     const b = s.base.buildings[TRAINING]!;

@@ -136,7 +136,7 @@ function dealLoan(s: GameState, pay: OfficePay, dealt: DealPick | null = null): 
   const level = Math.min(P.roster.maxLevel, int(s.rng, 1, Math.max(1, base)) + (chance(s.rng, c.loanOver) ? 1 : 0));
   const week = Math.round(workW(level) * (1 + pay.target) * P.base.wpToGold), fee = week + pay.gold; // D-1019: the merc's week + S
   const xp = Math.round(organicXp(level)); // captives.md section 7: a loan's skill XP is a week of work's at the asked level (the bar / the key table's weeks)
-  const o: LoanOffer = { id, kind: 'loan', status: 'open', client: clientOf(s, id), skill, level, fee, xp, text: '' };
+  const o: LoanOffer = { id, kind: 'loan', status: 'open', client: clientOf(s, id), skill, level, fee, xp, target: pay.target, text: '' };
   if (dealt) {
     // D-1124 (point 398, Claude's): a faction loan pays the merc's week in gold and its surplus S as a pull from the faction's table, stamped now
     o.faction = stampDeal(s, dealt, id, pay.gold, false);
@@ -250,6 +250,20 @@ function stampPay(s: GameState, o: SupplyOffer, level: number): void {
   o.pay = { gold: half + pull.gold, drops: pull.drops };
   o.text = o.text.replace(`${o.price} gold`, payWords(o));
 }
+/**
+ * D-1177 (D-1103 point 692, the designer: "i thought the goal is to make it scale so its roughly proporitonal to the merc WP"): a loan pays
+ * the merc it gets, its own week: W(its BASE level in the skill) x (1 + the row's Effectiveness) in gold, plus the surplus S as before. The
+ * gold over the asked level's week.
+ */
+const loanWeek = (o: LoanOffer, level: number): number => Math.round(workW(level) * (1 + (o.target ?? 0)) * P.base.wpToGold);
+export const loanOver = (o: LoanOffer, m: Merc): number => Math.max(0, loanWeek(o, Math.max(o.level, baseLevel(m, o.skill as SkillName))) - loanWeek(o, o.level));
+/** Move a loan's fee (and a faction loan's gold) to `over` gold above the asked level's week. */
+function setOver(o: LoanOffer, over: number): void {
+  const d = over - (o.over ?? 0);
+  o.fee += d;
+  if (o.pay) o.pay.gold += d;
+  if (over) o.over = over; else delete o.over;
+}
 /** An offer's pay in words: "60 gold + 3 wood + a 1★ recruit Unknown" (the whole price in gold on an offer with no pay stamped). */
 export const payWords = (o: Offer): string =>
   o.kind === 'captive' || o.kind === 'relic' ? [`the ${o.kind}'s worth in gold`, ...(pullWords(o) ? [pullWords(o)] : [])].join(' + ')
@@ -294,11 +308,11 @@ export function contractsChoices(s: GameState): Choice[] {
       });
     } else if (o.kind === 'loan') {
       for (const m of loanCandidates(s, o)) {
-        const cost = loanCost(s, m.id);
+        const cost = loanCost(s, m.id), over = loanOver(o, m), as: LoanOffer = { ...o, fee: o.fee + over, ...(o.pay ? { pay: { ...o.pay, gold: o.pay.gold + over } } : {}) }; // D-1177: this merc's week
         out.push({
           id: `cl${n}m${mercNo(s, m.id)}`, group: 'contracts', cmd: { t: 'offer', offer: o.id, unit: m.id },
-          label: `Loan ${m.name} (${o.skill} ${baseLevel(m, o.skill as SkillName)}) to ${o.client} for the week: ${payWords(o)} + ${o.xp} ${o.skill} XP${cost.length ? `; ${cost.join('; ')}` : ''}`,
-          preview: { gold: o.fee, xp: o.xp, skill: o.skill, away: m.name, unit: m.id, idles: homeJobsOf(s, m.id), cost },
+          label: `Loan ${m.name} (${o.skill} ${baseLevel(m, o.skill as SkillName)}) to ${o.client} for the week: ${payWords(as)}${over ? ` (+${over} for its level over the ask)` : ''} + ${o.xp} ${o.skill} XP${cost.length ? `; ${cost.join('; ')}` : ''}`,
+          preview: { gold: as.fee, over, xp: o.xp, skill: o.skill, away: m.name, unit: m.id, idles: homeJobsOf(s, m.id), cost },
         });
       }
     } else if (o.kind === 'captive') { // D-1137: sell a matching captive from the pens, for good
@@ -340,6 +354,7 @@ export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: G
     const name = findMerc(s, o.unit ?? '')?.name ?? 'The merc';
     o.status = 'open';
     delete o.unit;
+    if (o.kind === 'loan') setOver(o, 0); // D-1177: back to the asked level's fee
     ev.push({ t: 'info', text: `${name} stays home: the loan to ${o.client} is off.` });
     return;
   }
@@ -361,6 +376,7 @@ export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: G
     if (!m || !loanCandidates(s, o).some(x => x.id === m.id)) return err(ev, 'That merc cannot take this loan.');
     o.status = 'accepted';
     o.unit = m.id;
+    setOver(o, loanOver(o, m)); // D-1177: the merc's own week, not the asked level's
     ev.push({ t: 'info', text: `${m.name} will go to ${o.client} for the week (${payWords(o)} and ${o.xp} ${o.skill} XP at End week).` });
     return;
   }

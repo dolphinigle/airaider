@@ -10,7 +10,7 @@
 
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkillXp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
-import { consumeNeeds, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
+import { consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { supported, forgeNote, forgeOpen, forgeWeek, wardWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data';
 import type { SkillName } from '../data/content';
@@ -605,8 +605,9 @@ export function topBar(s: GameState): { week: number; gold: number; prestige: { 
 /** Units with no Job and not away: flagged before End week (loop.md Open details). */
 export function idleUnits(s: GameState): string[] {
   const working = new Set(Object.values(s.base.buildings).flatMap(b => b.jobs.flatMap(j => j.workers)));
-  const away = new Set(awayIds(s)); // the squad and the mercs on loan (D-0405)
-  return [...s.roster.mercs, ...s.roster.thralls].filter(m => !working.has(m.id) && !away.has(m.id)).map(m => m.id);
+  const gone = awayIds(s), away = new Set(gone); // the squad and the mercs on loan (D-0405)
+  const taught = taughtStudents(s, gone); // D-1176: a trainee's week is its lesson (D-0405), not idle
+  return [...s.roster.mercs, ...s.roster.thralls].filter(m => !working.has(m.id) && !away.has(m.id) && !taught.has(m.id)).map(m => m.id);
 }
 
 /** One history line: the bench's progress metrics (D-0321). */

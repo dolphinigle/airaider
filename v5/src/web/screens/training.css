@@ -109,6 +109,8 @@
 .ct-arrow { color: var(--muted); font: 700 var(--t-md)/1 var(--body); }
 .ct-want { display: inline-flex; align-items: center; gap: var(--s1); font: 700 var(--t-md) var(--mono); }
 .ct-fill { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.ct-over { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; } /* D-1177: a better merc's extra pay under its face */
+.ct-over small { font-weight: 700; color: var(--gold, inherit); }
 .ct-tile { position: relative; display: inline-grid; justify-items: center; gap: 2px; min-width: 48px; min-height: 48px; padding: var(--s1); border: 1px solid var(--edge); border-radius: var(--r);
   background: var(--panel); color: var(--ink); font: inherit; cursor: pointer; }
 .ct-tile:hover { border-color: var(--gold); }

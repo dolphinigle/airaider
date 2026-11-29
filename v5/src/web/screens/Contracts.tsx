@@ -71,9 +71,10 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
       ready = cands.length > 0;
       fill = cands.length
         ? <span className="ct-fill">{cands.map(({ m, c }) => {
-          const pv = c!.preview as { cost?: string[] } | undefined;
-          return <PortraitCard key={m.id} m={m} size="sm" name={false} level={baseLevel(m, sk)} c={c} send={send} testid="loan-pick"
-            tip={[m.name, `${o.skill} ${baseLevel(m, sk)}`, ...(pv?.cost ?? []), 'Tap to send for the week']} />;
+          const pv = c!.preview as { cost?: string[]; gold?: number; over?: number } | undefined;
+          const face = <PortraitCard key={m.id} m={m} size="sm" name={false} level={baseLevel(m, sk)} c={c} send={send} testid="loan-pick"
+            tip={[m.name, `${o.skill} ${baseLevel(m, sk)}`, pv?.gold != null ? `pays ${pv.gold} gold${pv.over ? ` (+${pv.over}: its level over the ask)` : ''}` : null, ...(pv?.cost ?? []), 'Tap to send for the week']} />;
+          return pv?.over ? <span key={m.id} className="ct-over" data-testid="loan-over">{face}<small>+{pv.over}🪙</small></span> : face; // D-1177: a better merc earns its own week
         })}</span>
         : <Slot state="ghost" size="sm" icon={icon} label="Nobody qualifies" tip={['Nobody qualifies', `${o.skill} ${o.level} as a BASE level`, 'training spreads a skill, work raises it']} />;
     }
