@@ -31,6 +31,18 @@ function recruit(s: GameState, seed: number) {
   return { t, m: s.roster.hidden![t.id]! };
 }
 
+describe('D-1175: the Inn card reads the rarity from this week\'s plan', () => {
+  it('a Recruiter put on this week shows its rarity at once (last week\'s resolved work was empty)', () => {
+    const s = inn(false);
+    s.base.wp = { ...s.base.wp, Inn: { base: 0, eff: 1, wp: 0, work: 0, parts: [] } as never }; // last week: nobody there
+    const m = s.roster.mercs[0]!;
+    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(x => x !== m.id);
+    s.base.buildings.Inn!.jobs[0]!.workers = [m.id];
+    const line = workDoes(s, 'Inn')!.find(l => l.startsWith('Rarity'))!;
+    expect(line).toMatch(/^Rarity \+[1-9]\d*% this week/);
+  });
+});
+
 describe('the Inn\'s Wanted notice (D-0669, D-0690, D-0939)', () => {
   it('is a tier-1 node of the Inn, priced as every first upgrade; the Kin notice a T1 node (D-1171), the Sharp and Exact notices T3 / T4, all with no Prestige (D-1068)', () => {
     const n = treeOf('Inn').find(x => x.id === INN_SEEK_NODE)!;

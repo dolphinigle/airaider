@@ -695,12 +695,12 @@ export function workDoes(s: GameState, name: string): string[] | null {
     ];
   }
   if (name === 'Inn' || name === CAPTIVE_MARKET) { // D-1095, D-1099 points 13 to 15: a free ticket a staffed week; its staff's work x its Effectiveness raises the ticket's rarity
-    const kind = name === 'Inn' ? 'recruit' : 'captive', ir = ticketIr(s, name), star = (k: number): string => `${Math.floor(k)}${k % 1 ? '½' : ''}★`;
+    const kind = name === 'Inn' ? 'recruit' : 'captive', ir = ticketIr(projectedState(s), name) /* D-1175: this week's plan, not last week's resolved work */, star = (k: number): string => `${Math.floor(k)}${k % 1 ? '½' : ''}★`;
     const pcx = (x: number): string => `${x >= 0.01 ? Math.round(x * 1000) / 10 : Math.round(x * 10000) / 100}%`;
     return [
       name === 'Inn' ? 'One recruit Unknown comes each week the Inn is staffed, free. Its staff\'s work times its Effectiveness raises the rarity, so the star, never the count.'
         : `One captive Unknown comes each week the ${CAPTIVE_MARKET} is staffed (once the pens stand), free. Its staff's work times its Effectiveness raises the rarity, never the count. Built, captives sell here for half their worth.`,
-      `Rarity +${pc0(ir)} (Effectiveness +${pc0(buildingEff(s, name))}): ${buildingTicketOdds(kind, ir).filter(([, p]) => p >= 0.0001).map(([st, p]) => `${star(st)} ${pcx(p)}`).join(' · ')}.`,
+      `Rarity +${pc0(ir)} this week, from its staff as planned (Effectiveness +${pc0(buildingEff(projectedState(s), name))}): ${buildingTicketOdds(kind, ir).filter(([, p]) => p >= 0.0001).map(([st, p]) => `${star(st)} ${pcx(p)}`).join(' · ')}.`,
       ...looksLines(s, name),
     ];
   }
