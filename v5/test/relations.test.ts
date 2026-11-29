@@ -321,7 +321,7 @@ describe('D-1123 a seeded game: the week step', () => {
     ]);
     expect(s.report!.company ?? []).toEqual([]);
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "rival of Zed Crane \u00b7 -33 \u00b7 -2 \u00b7 bad on the quest \"Clear the grey shore\" (week 30)",
+      "rival of Zed Crane \u00b7 -33 \u00b7 -2 \u00b7 bad on the quest \"Escort through the holy grotto\" (week 30)",
       "friend of Gale Vale \u00b7 32 \u00b7 6 \u00b7 good at the base (week 30)",
     ]);
   });

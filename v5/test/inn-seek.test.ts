@@ -32,19 +32,19 @@ function recruit(s: GameState, seed: number) {
 }
 
 describe('the Inn\'s Wanted notice (D-0669, D-0690, D-0939)', () => {
-  it('is a tier-1 node of the Inn, priced as every first upgrade; the Kin, Sharp and Exact notices T2 / T3 / T4 nodes with no Prestige (D-1068)', () => {
+  it('is a tier-1 node of the Inn, priced as every first upgrade; the Kin notice a T1 node (D-1171), the Sharp and Exact notices T3 / T4, all with no Prestige (D-1068)', () => {
     const n = treeOf('Inn').find(x => x.id === INN_SEEK_NODE)!;
     expect(n.tier).toBe(1);
     expect(n.parent).toBe('b');
     const c = nodeCost('Inn', n, 0);
     expect(c.prestige).toBe(P.prestige.purchase[0]);
     expect(c.gold).toBe(P.base.cost.half![1]![1]); // D-1165: the Inn is no gold building, so its notices are TX.5 (T1.5)
-    [KIN_NODE, SHARP_NODE, EXACT_NODE].forEach((id, i) => {
+    ([[KIN_NODE, 1], [SHARP_NODE, 3], [EXACT_NODE, 4]] as const).forEach(([id, t]) => {
       const x = treeOf('Inn').find(y => y.id === id)!;
-      expect(x.tier).toBe(2 + i);
+      expect(x.tier).toBe(t);
       const c = nodeCost('Inn', x, 0);
       expect(c.prestige).toBe(0);
-      expect(c.gold).toBe(P.base.cost.half![3 + 2 * i]![1]); // its tier's TX.5 goods and gold (D-1165: T2.5 / T3.5 / T4.5)
+      expect(c.gold).toBe(P.base.cost.half![2 * t - 1]![1]); // its tier's TX.5 goods and gold (D-1165: T1.5 / T3.5 / T4.5)
     });
   });
 
