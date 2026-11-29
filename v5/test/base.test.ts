@@ -833,7 +833,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
       Colosseum: ['Gladiator', 'Melee', 1, [], ['Cutmen:bandages', 'Armed Bouts:practice weapons', 'Beast Fights:beasts']],
       Salon: ['Courtier', 'Roguery', 1, [], ['Gaming Tables:games', 'Wine Service:wine', 'Perfumed Rooms:fragrance']],
       Armory: ['Quartermaster', 'Smithing', 1, [], ['Oiling:oil', 'Scouring:soap', 'Refitting:belts and clasps']],
-      Museum: ['Curator', 'Lore', 1, [], ['Draping:linen', 'Talismans:charms', 'Vitrines:glassware']], // D-1009: Talismans (charms) replaced Preserving (soap)
+      Museum: ['Curator', 'Artistry', 1, [], ['Draping:linen', 'Talismans:charms', 'Vitrines:glassware']], // D-1009: Talismans (charms) replaced Preserving (soap)
       Garden: ['Gardener', 'Nature', 1, [], ['Running Water:water', 'Fertilizing:fertilizer', 'Rich Soil:strong fertilizer']],
       Zoo: ['Keeper', 'Animal Handling', 1, [], ['Grazing:vegetables', 'Feeding:meat', 'New Stock:beasts']],
       'Guild Hall': ['Steward', 'Leadership', 1, [], ['Carpets:linen', 'Guest Ale:beer', 'Sweetmeats:sweets']],

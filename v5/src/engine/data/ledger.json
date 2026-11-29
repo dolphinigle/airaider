@@ -3927,7 +3927,7 @@
    "jobs": [
     {
      "name": "Curator",
-     "skill": "Lore",
+     "skill": "Artistry",
      "slots": 1,
      "note": ""
     }
@@ -6564,17 +6564,17 @@
      "tier": 1
     },
     {
+     "kind": "special",
+     "name": "Kin notice",
+     "tier": 1
+    },
+    {
      "kind": "toggle",
      "name": "Clean Smocks",
      "tier": 2,
      "consumes": [
       "basic clothes"
      ]
-    },
-    {
-     "kind": "special",
-     "name": "Kin notice",
-     "tier": 2
     },
     {
      "kind": "toggle",
@@ -6838,17 +6838,17 @@
      "tier": 1
     },
     {
+     "kind": "special",
+     "name": "Kin notice",
+     "tier": 1
+    },
+    {
      "kind": "toggle",
      "name": "Free Grog",
      "tier": 2,
      "consumes": [
       "grog"
      ]
-    },
-    {
-     "kind": "special",
-     "name": "Kin notice",
-     "tier": 2
     },
     {
      "kind": "toggle",
