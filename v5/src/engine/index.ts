@@ -26,9 +26,9 @@ export type { CalendarView } from './calendar';
 // read helpers for the UIs (they never compute rules themselves)
 export {
   abilityLevel, abilityText, artKey, attrEffects, attrsText, attrTenths, attrFrom10, attrText, attrBonus, rollAttr, effLevel, effLevelText, roomEffect, roomEffectText, levelWhy, wornBonus, levelStarCap, maxHp, relicSummary, sellables, skillAttr, skillAttrText, skillLevel, slotFit, slotScore, starCap,
-  askedBy, bestForger, draftRelic, firstDraft, forgeLines, lastForged, forgeOpen, forgePreview, forgeNote, forgerNow, forgerOf, materialSummary, normDraft, previewText, qualityText, effQualityText, reforgeDraft, relicLine, valueText, marketPrice, ticketKinds, traitText, wantStars,
-  // D-1096 (roster/value.ts, relics.md): the Value star, the price, Craftsmanship from the Forger, the effective stars, Value's bonus
-  craftOf, effStar, forgedValue, outsideValue, thingPrice, valueBonus, valueRow, valueStar,
+  askedBy, prizeRelic, qualityText, relicLine, valueText, marketPrice, ticketKinds, wantStars,
+  // D-1096, D-1178 (roster/value.ts, relics.md): the Value star, the price, Value's bonus
+  outsideValue, thingPrice, valueBonus, valueRow, valueStar,
   hungerStatus, leavingMercs, streakOf,
   findHeadline, findView, rareDrops, rareReveal, rareTicket,
   PIT, PENS, YARD, bestBase, captivePrice, captiveSkillsText, captiveStatus, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, skillsXp, starWorthGold, marketSale, thrallPrice,
@@ -37,22 +37,22 @@ export {
   // D-0857, D-0859 (roster/ward.ts): the Captive Yard's Warden and Captive place, the lock, the forecast; a thrall back to the pens
   ORDERS, ORDER_ING, ORDER_INTO, ORDER_SKILL, ORDER_WORD, captiveWardNote, forecastText, isLocked, lockText, resistance, wardForecast, wardLines, wardOf, wardOpen, wardProgress, wardRoomShort, wardWarning, wardWeeks, wardWeeksLeft, wardWhy, wardenBusy, wardenOf,
   // D-0466, D-0464 (roster/tickets.ts): leans, strengths, the curve and floor, the computed ticket star, words for the chips; the unit star readout
-  STRENGTHS, STRENGTH_WORD, curveText, firstType, leanChance, leanName, leanResultText, leanResultsText, leanText, leansText, plainTicketValue, skillLeans, starCurve, ticketShown,
+  STRENGTHS, STRENGTH_WORD, curveText, leanChance, leanName, leanResultText, leanResultsText, leanText, leansText, plainTicketValue, starCurve, ticketShown,
   // X2 (E-0127): the icon registry's lean reads (data/icons.ts holds the glyphs), tooltips, the flavor line; the pull result and careful reveal (roster/pull.ts)
   leanChipText, leanGroupLabel, leanIcon, leanLabel, leanShape, leanTip, strengthText, ticketFlavor,
   cardLines, pullCards, pullKindName, pullMetNote, pullOrRevealText, pullOrder, pullRarity, pullSummary, pullText, revealSteps, revealText, summaryLine, ticketNo, ticketStarText, traitsText, unitIcons, whoText,
-  typeLeans, typePicks, unitStar, unitTicketStar, unitWorth,
+  typeLeans, unitStar, unitTicketStar, unitWorth,
   // D-0474 (roster/starup.ts): Skill Star-up's rows, cost and words for both UIs
   starUpCost, starUpId, starUpLabel, starUpLines, starUpOpen, starUpRows, starUpTier,
   metLastWeek, metWeeksLeft, // D-0605
   INJURY_STARS, dealtStar, downCostText, downText, injuryCap, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, // D-1112 (roster/injury.ts)
   INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, captiveMarketOpen, captiveMarketTicket, buildingTicketOdds, meanTicketStar, ticketIr, gendersWord, innLookFor, innLooks, innSeek, innSeekOpen, innLeans, kinLeans, kinOf, kinOpen, kinStrength, kinStrengths, kinWords, lookFor, looksLines, seekLeans, seekOf, seekOpen, timesText, // D-0669, D-0690, D-0939: the Inn's notices
-  attackOf, bestSkill, improvisedAttack, improvisedClass, styleOf, styleText, ticketValue, topSkill, trainedLevel, baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach, unitSummary, wage, openForge, relicSlotGuide, relicSlotState, forgeStep, ticketFrom, forgeNotice, workingLevel, xpBar, skillBar, xpBoostText, skillXpBoost, skillHeadroom, skillLevelCap, boostAt, supportLevel, supported, moraleNeed, overLost,
+  attackOf, bestSkill, improvisedAttack, improvisedClass, styleOf, styleText, ticketValue, topSkill, trainedLevel, baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach, unitSummary, wage, relicSlotGuide, relicSlotState, ticketFrom, workingLevel, xpBar, skillBar, xpBoostText, skillXpBoost, skillHeadroom, skillLevelCap, boostAt, supportLevel, supported, moraleNeed, overLost,
 } from './roster';
 export { LESSON_BUILDINGS, TRAINING, activeLessons, capNote, isTrainer, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonsFor, lessonsOf, paceRule, studentsOf, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText } from './base';
 export type { LessonStatus } from './base';
 export type { StarUpRow } from './roster';
-export type { FindView, ForgePreview, ForgeStep, Forger, PullCard, PullSkill, PullQuality, PullTrait, PullSummary, PullBest, RevealStep } from './roster';
+export type { FindView, PullCard, PullSkill, PullQuality, PullTrait, PullSummary, PullBest, RevealStep } from './roster';
 // X2: the one icon registry (glyph data; the GUI draws tiles, the CLI prints glyphs beside the words)
 export { GOOD_GLYPH, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, WHO_GLYPH, goodGlyph, needName, BATTLE_ITEM, BATTLE_ITEMS, ELITE_MODS, ELITE_TEXT, type BattleItemDef, type EliteMod } from './data';
 export { ATTR_GLYPH, BASE_GLYPH, BATTLE_GLYPH, ELEMENT_GLYPH, GENDER_GLYPH, ICON_SETS, NO_LEANS_GLYPH, RACE_GLYPH, SKILL_GLYPH, STRENGTH_GLYPH, STYLE_GLYPH, TRAIT_GLYPH, TRAIT_KIND_GLYPH, TYPE_GLYPH, VALUE_GLYPH, qualityGlyph, raceLabel, skillGlyph, traitGlyph } from './data';
@@ -70,7 +70,7 @@ export type { JobWho } from './base';
 export { basePlots, buildingOutput, healFee, healFeeText, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
   SHORTAGE_RULE, LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, recipeText, recipeViews, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, relicMod, goodLevel, levelCap, levelText, accessLock, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, jobWho, whoRefused, whoRefusedText, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, topUpFor, openSlots, projectDims,
-  relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE, AUTO_NODE, BEDS_NODE, WARD_NODE, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, FORGE, isForgeUpgrade, forgeSkill, forgeType, workJob, autoNodeCost, autoNodeReady, autoOn,
+  relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE, AUTO_NODE, BEDS_NODE, WARD_NODE, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, workJob, autoNodeCost, autoNodeReady, autoOn,
   askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits, boostCost, boostPct, boostMods, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost, relicNodeCost, unplacePreview,
 } from './base';
 export type { BoostView, RecipeView, SlotFit } from './base';
@@ -103,8 +103,7 @@ export { RARITY as LOOT_RARITY, boxIr, boxText, difficultyOdds, drawTier, dropLa
 export type { CombineView, InvRow, UseTarget } from './inventory';
 export { OFFICE, awayIds, boardSize, closedReason, goldValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, officeLines, officeText, officeTier, officePay, effTarget, payRule, supplyUnit, saleMatches, relicOfferMatches, salePay, saleAskText, eventKinds } from './contracts';
 // D-1094 points 25 to 35: the Broker's Hall (engine/contracts/broker)
-export { BROKER, BROKER_HARD, BROKER_MEDIUM, BROKER_NIGHTMARE, BROKER_TARGET, brokerEff, brokerScale, requestMult, requestAskText, askLevels, askWeeks, askXpOf, askedLevel, brokerDiffs, brokerLines, brokerOpen, brokerTargeting, captiveWants, lowerLevel, openRequests, requestBudget, requestMatches, requestNear, requestPay, requestPayWords, requestWeeksLeft, sliderTop,
-  relicDiffs, relicLines, relicMatches, relicMenuOf, relicNear, relicOpen, relicPay, relicAskText, relicPayWords } from './contracts';
+export { BROKER, BROKER_HARD, BROKER_MEDIUM, BROKER_NIGHTMARE, BROKER_TARGET, brokerEff, brokerScale, requestMult, requestAskText, askLevels, askWeeks, askXpOf, askedLevel, brokerDiffs, brokerLines, brokerOpen, brokerTargeting, captiveWants, lowerLevel, openRequests, requestBudget, requestMatches, requestNear, requestPay, requestPayWords, requestWeeksLeft, sliderTop } from './contracts';
 export { EVENTS, KEY_EVENTS, aheadLine, aheadView, bannerLines, calendarLines, conditionLines, conditions, drainMult, effectText, eventBanner, marketClosed, momentChange, needFree, nextThreat, outputMult, outputWhy, paperLines, paperView, yearView } from './events';
 export type { AheadCell, CalendarCell, ComingKind, ConditionView, EventBanner, EventChip, EventDef, MomentChange, PaperView } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, starText } from './text';
@@ -134,11 +133,11 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   open: 'week', back: 'week', endWeek: 'week', continue: 'week',
   build: 'base', buy: 'base', buyAndUpgrade: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', kinTick: 'base', kinScope: 'base', kinStrength: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', assign: 'base', unassign: 'base',
   lesson: 'base', endLesson: 'base', access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base', place: 'base',
-  dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forgeDraft: 'roster', forgeClear: 'roster', ward: 'roster', unward: 'roster', toPens: 'roster', starUp: 'roster',
+  dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', ward: 'roster', unward: 'roster', toPens: 'roster', starUp: 'roster',
   selectQuest: 'quest', squad: 'quest', packItem: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',
   target: 'quest', buyGoods: 'quest', sell: 'quest',
   aiText: 'text',
-  offer: 'contracts', declineOffer: 'contracts', cancelLoan: 'contracts', brokerFill: 'contracts', brokerReroll: 'contracts', brokerLevel: 'contracts', brokerLean: 'contracts', relicMenu: 'contracts', relicFill: 'contracts',
+  offer: 'contracts', declineOffer: 'contracts', cancelLoan: 'contracts', brokerFill: 'contracts', brokerReroll: 'contracts', brokerLevel: 'contracts', brokerLean: 'contracts',
   useItem: 'inventory', combine: 'inventory', sellItem: 'inventory',
   raceSearch: 'factions',
 };

@@ -6,7 +6,7 @@
 // The pull (loot.md "The pull"): each draw multiplies the budget left by 1 ± P.loot.variance, rolls a rarity tier (tierOdds), then a row
 // among the unlocked rows that give something that fits at that tier (by weight, a lean multiplying its row's, D-1099 point 17), then an option of the
 // row's cell (equally likely). A thing fits when its value x its row's price is at most the budget left; a tier with nothing that fits
-// rolls down one tier. Gold, goods, a Material ticket and a lootbox take all the budget left and end the pull; a unit ticket or an item
+// rolls down one tier. Gold, goods, a relic ticket and a lootbox take all the budget left and end the pull; a unit ticket or an item
 // takes its value and the pull goes on; the third draw that is not gold ends it, the rest in gold (D-1098 points 29 to 32).
 
 import { P } from '../params';
@@ -14,7 +14,6 @@ import { float, pick, weighted, type RngState } from '../rng';
 import { GOODS } from '../data';
 import type { Drop, GameEvent, GameState, Item, Lean, Lootbox, Ticket } from '../types';
 import { goodValue } from '../base/tree';
-import { forgeOpen } from '../roster/forge';
 import { pensOpen } from '../roster/captives';
 import { promiseLean } from '../roster/tickets';
 import { valueStar } from '../roster/value';
@@ -30,7 +29,7 @@ export * from './table';
 export interface LootOpts {
   odds: readonly number[]; // the rarity odds of each tier (D-1100: a difficulty's P.loot.odds, difficultyOdds; a lootbox's the base odds at its IR)
   gold?: number;           // D-1100 point 28: the chance a draw is Gold (the source difficulty's goldChance; none on the ladder's boxes)
-  level: number;           // the level its Unknowns are made at (a captive's, a Material's; a recruit is always Lv 1)
+  level: number;           // the level its Unknowns are made at (a captive's, a relic's; a recruit is always Lv 1)
   from: Ticket['from'];    // where its Unknowns say they came from
   lean?: readonly string[]; // rows leaned (the War Room, D-1099 points 6, 17): each row's weight x leanMult
   leanMult?: number;       // the lean's multiplier (P.loot.leanMult; the War Room's super lean P.loot.superLeanMult)
@@ -53,11 +52,10 @@ export function drawTier(r: RngState, cap: number, ir: number): number {
 }
 
 /** D-1099 point 7, D-1100 point 21: a row's option is unlocked: always; goods of tier T once the source's level is in tier T - 1 (T2 goods
- *  from Lv 1, T3 from Lv 7, T4 from Lv 12; "tier-3 goods wait for T2"); captives with the pens; Materials with the Forge. */
+ *  from Lv 1, T3 from Lv 7, T4 from Lv 12; "tier-3 goods wait for T2"); captives with the pens; relics always (D-1178). */
 function unlocked(s: GameState, row: LootRow, o: LootOption, level: number): boolean {
   if (row.unlock === 'goods') return o.thing !== 'goods' || o.goodsTier <= levelTier(level) + 1;
   if (row.unlock === 'prison') return pensOpen(s);
-  if (row.unlock === 'forge') return forgeOpen(s);
   return true;
 }
 /** A good's home value in gold (D-0302). */
@@ -69,7 +67,7 @@ const goodsOf = (tier: number): string[] => Object.values(GOODS).filter(g => g.t
 /** The cost of an option against the budget left, or null when it does not fit: a fixed value x the row's price; a row that takes all, 0. */
 function fit(o: LootOption, price: number, left: number): number | null {
   switch (o.thing) {
-    case 'gold': case 'material': case 'box': return left >= 1 ? 0 : null;
+    case 'gold': case 'relic': case 'box': return left >= 1 ? 0 : null;
     case 'favour': return left >= favourGold() * price ? 0 : null;
     case 'goods': return goodsOf(o.goodsTier).some(g => unitGold(g) * price <= left) ? 0 : null;
     case 'recruit': case 'captive': { const c = unitTicketValue(o.star) * price; return c <= left ? c : null; }
@@ -117,9 +115,9 @@ function make(s: GameState, row: LootRow, o: LootOption, tier: number, left: num
       const per = favourGold() * price, qty = Math.floor(left / per);
       return { drop: { kind: 'goods', good: opts.favour ?? '', qty, value: Math.round(qty * per), tier }, took: qty * per, ends: true };
     }
-    case 'material': {
-      // D-1098 point 24, loot.md: a Material ticket takes all the budget left; its value is that budget (relics.md: its Value quality)
-      const t = newTicket(s, 'material', o.star, opts.level, opts.from);
+    case 'relic': {
+      // D-1098 point 24, loot.md: a relic ticket takes all the budget left; its value is that budget (relics.md: its Value quality)
+      const t = newTicket(s, 'relic', o.star, opts.level, opts.from);
       t.value = Math.round(left / price);
       return { drop: { kind: 'ticket', ticket: t, value: Math.round(left), tier }, took: left, ends: true };
     }
@@ -162,7 +160,7 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
     const got = make(s, c.row, o, tier, left, opts);
     if (got.drop) { drops.push(got.drop); nonGold++; }
     left -= got.took;
-    if (got.ends) break; // gold, goods, a Material ticket or a box takes all; goods' part unit is the rest, in gold
+    if (got.ends) break; // gold, goods, a relic ticket or a box takes all; goods' part unit is the rest, in gold
   }
   gold += left;
   return { drops, gold: Math.max(0, Math.round(gold)) };
@@ -174,7 +172,7 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
 export function dropWords(d: Drop): string {
   switch (d.kind) {
     case 'goods': return `${d.qty} ${d.good}`;
-    case 'ticket': return d.ticket.kind === 'material' ? `a ${starNum(d.ticket.star)} Material Unknown (Value ${starNum(valueStar(d.ticket.value ?? 0))})` : `a ${starNum(d.ticket.star)} ${d.ticket.kind} Unknown`;
+    case 'ticket': return d.ticket.kind === 'relic' ? `a ${starNum(d.ticket.star)} relic Unknown (Value ${starNum(valueStar(d.ticket.value ?? 0))})` : `a ${starNum(d.ticket.star)} ${d.ticket.kind} Unknown`;
     case 'item': return itemName(d.item);
     case 'box': return `a ${starNum(d.box.star)} lootbox`;
   }

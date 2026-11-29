@@ -9,7 +9,7 @@ import { RELIC_SUBTYPES, raceWord, typeSingular, type RelicType } from '../data'
 import { BOSS_WORDS } from './atoms';
 
 export {
-  abilitiesRequest, ruleWords, aiRequests, applyAiText, auditAi, checkReply, forgeRequest, line, materialRequest, modLabel, NAME, pruneAi,
+  abilitiesRequest, ruleWords, aiRequests, applyAiText, auditAi, checkReply, line, relicRequest, modLabel, NAME, pruneAi,
   planRunRequest, QUARTERS_TIERS, quartersKey, questDeal, questRequest, quirkSpeech, recruitRequest, reportRequest, runAfterRequest, runRequest, starWord, styleDeal, themeRequest,
 } from './ai';
 export { ATOMS, INITIALS, STUFF, hashDeal } from './atoms';
@@ -83,7 +83,7 @@ export function questFoes(s: GameState, q: Pick<Quest, 'id' | 'foeType' | 'nodes
 }
 
 const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
-const KIND_WORD: Record<Ticket['kind'], string> = { recruit: 'Stranger (recruit)', captive: 'Stranger (captive)', material: 'Unidentified material' };
+const KIND_WORD: Record<Ticket['kind'], string> = { recruit: 'Stranger (recruit)', captive: 'Stranger (captive)', relic: 'Unidentified relic' };
 // D-0304: the reveal never contradicts the line, so a Stranger is a person and an Unidentified item a thing. D-0467: a ticket with no
 // Guaranteed lean gets a plain noun that names no trait, skill, background, race, gender, Type or quality (test/pull.test.ts checks)
 export const PEOPLE = ['a drifter', 'a traveller', 'a wanderer', 'a newcomer'];
@@ -108,10 +108,10 @@ const BODY_FLAVOR: Record<string, string> = {
   Strong: 'lifts the bench to sweep under it', Weak: 'thin wrists', Tough: 'shrugs off the cold', Frail: 'a cough in the cold', Nimble: 'never spills a drop', Clumsy: 'already knocked over a stool',
   Clever: 'answers before the question ends', Dim: 'a slow, friendly stare', Tall: 'ducks under every beam', Short: 'feet that do not reach the floor', Fat: 'a third bowl of stew', Skinny: 'all elbows',
 };
-// D-1136: the nine Types (relics.md section 10)
+// D-1178: the six Types
 const TYPE_FLAVOR: Record<string, string> = {
-  Furniture: 'cut for a joiner', Wearable: 'cut to be worn', Metalwork: 'heavy, cold and forged', Curio: 'strange glass and stoppered things', Medicine: 'smells of a sickroom',
-  Food: 'packed in salt and wax', Drink: 'sloshes when shaken', Literature: 'pages waiting for ink', Artwork: 'made to catch the light',
+  Furniture: 'cut for a joiner', Clothing: 'cut to be worn', Metalwork: 'heavy, cold and hammered', Baubles: 'small things that clink when shaken',
+  Literature: 'pages bound in old leather', Artwork: 'made to catch the light',
 };
 const ELEMENT_FLAVOR: Record<string, string> = { Fire: 'warm to the touch', Frost: 'cold as a winter well', Lightning: 'it crackles faintly', Spirit: 'it hums like a bell', Dark: 'it swallows the lamplight', Physical: 'dense and unyielding' };
 const ATTR_FLAVOR: Record<string, string> = { STR: 'a weight that steadies the arm', DEX: 'light and quick in the hand', INT: 'patterns that pull at the mind', CHA: 'it catches every glance', CON: 'hard as old roots' };
@@ -149,17 +149,10 @@ export function backstoryLine(s: GameState, id: string, background: string, race
 }
 
 const RELIC_ADJ = ['Old', 'Worn', 'Fine', 'Carved', 'Gilded', 'Plain', 'Painted', 'Heavy'];
-/** relics.md section 10 (D-1136): a relic's subtype with the AI off, hashed from its id: one of its Type's subtypes (RELIC_SUBTYPES). */
+/** D-1178: a relic's subtype with the AI off, hashed from its id: one of its Type's subtypes (RELIC_SUBTYPES). */
 export const relicSubtype = (s: GameState, id: string, type: string): string => hashPick(`${s.seed}:${id}:n`, RELIC_SUBTYPES[type as RelicType] ?? [type]);
-/** A forged relic's fallback name (D-0427): its Style (else Element, else a plain adjective) and its subtype (D-1136: the subtypes are the nouns, RELIC_NOUN). */
+/** A relic's fallback name (D-0427): its Style (else Element, else a plain adjective) and its subtype (the subtypes are the nouns). */
 export function relicName(s: GameState, id: string, type: string, lead: string | null, subtype = relicSubtype(s, id, type)): string {
   return `${lead ?? hashPick(`${s.seed}:${id}:a`, RELIC_ADJ)} ${subtype}`;
 }
 
-const MATERIAL_NOUN = ['ironbark slab', 'bone lot', 'silk bolt', 'clay crate', 'glass shards', 'salvage hoard', 'reed bundle', 'ore chunk'];
-/** A Material's fallback name (D-0427, E-0103 mock): its lead found quality's value and a stuff noun ("Tribal ironbark slab"). */
-export function materialName(s: GameState, id: string, lead: string): string {
-  return `${lead} ${hashPick(`${s.seed}:${id}:k`, MATERIAL_NOUN)}`;
-}
-/** The found quality a Material's fallback name leads with: its first Element or Style, else its first quality. */
-export const materialLead = (qs: readonly { group: string; value: string }[]): string => (qs.find(q => q.group !== 'Attribute') ?? qs[0])?.value ?? '';

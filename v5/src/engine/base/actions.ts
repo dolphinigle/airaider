@@ -7,7 +7,7 @@ import { P } from '../params';
 import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, parentsMet, type RelicType, type SkillName } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want, Wp } from '../types';
 import { pick, seedRng } from '../rng';
-import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, slotTypeOf, openForge, effLevel, effLevelText, roomEffectText, minStar, timesText, traitMorale, traitTerror, valueBonus } from '../roster';
+import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, slotTypeOf, effLevel, effLevelText, roomEffectText, minStar, timesText, valueBonus } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -17,7 +17,7 @@ import {
   slotAsk, slotOpen, slotScore, slotUnit, slotWants, workJob, workerMods, workerW, relicMod,
 } from './rules';
 import { bark } from '../quest/dialogue';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, placeName, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isHousing, isPrestigeBuilding, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, WARD_NODE, hasPlaceNode, placeName, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isHousing, isPrestigeBuilding, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
@@ -305,13 +305,8 @@ export function baseChoices(s: GameState): Choice[] {
     case 'dorm': case 'cells': return housingChoices(s, sc.name === 'dorm' ? 'Dormitory' : 'Prison');
     case 'merc': return sc.id ? mercSlotChoices(s, sc.id) : [];
     // D-0426 item 5: a relic goes into a slot from where it is found: the Stock screen places any loose relic into any open slot
-    // that takes it (or swaps one out); the forge screen places the relic it just made
+    // that takes it (or swaps one out)
     case 'stock': return relicChoices(s, openSlots(s), () => true, false);
-    // D-0802: the Forge's screen: its one Forger place (assign, unassign) and the relic it last made, placed from its reveal
-    case 'forge': {
-      const b = s.base.buildings[FORGE], f = s.roster.forged?.relic;
-      return [...(b ? [...assignFor(s, b, allUnits(s)), ...unassignFor(s, [b])] : []), ...(f ? relicChoices(s, openSlots(s), r => r.id === f, false) : [])];
-    }
     case 'needs': return needsChoices(s, sc.id);
     default: return [];
   }
@@ -530,7 +525,7 @@ function relicEffect(s: GameState, r: Relic, slot: RelicSlotRef): string {
   if (slot.kind === 'building') return `score ${round1(score)}: +${Math.round(relicMod(score) * vb * 100)}% output`;
   // D-1022: a room's (cell's) relic folds Morale (Terror) and its Skill and Attribute qualities' bonus on the unit living there
   const u = slotUnit(s, slot), fx = roomEffectText(r, u);
-  return `score ${round1(score)}: +${round1(score * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) * vb + (slot.kind === 'cell' ? traitTerror(r) : traitMorale(r)))} ${slot.kind === 'room' ? 'Morale' : 'Terror'}${fx === 'no Skill or Attribute quality' ? '' : `, ${fx}`}`; // D-0427: Blessed (D-1063: in a cell too, as Terror)
+  return `score ${round1(score)}: +${round1(score * (slot.kind === 'cell' ? P.morale.cellRelicPerPoint : P.morale.roomRelicPerPoint) * vb)} ${slot.kind === 'room' ? 'Morale' : 'Terror'}${fx === 'no Skill or Attribute quality' ? '' : `, ${fx}`}`;
 }
 /** Stable ids: rel<relic's number><slot> (r<room>, c<cell>, b<building>) and unrel<relic's number>, so a chain of
  *  placements never slides onto another relic or room as the list shrinks (E-0039 playtest r4). */
@@ -579,7 +574,7 @@ function fitOf(s: GameState, r: Relic, slot: RelicSlotRef, cur: Relic | null): S
 /**
  * D-0426 item 5 (both UIs' relic assignment): every open slot that asks a Type (an empty room asks none), seen from `r`: fitting
  * slots first, empty before taken, the best score first; the slot `r` sits in is left
- * out. `r` may be a draft's expected relic (the forge's "where it would fit", roster's draftRelic): it needs no id in the stock.
+ * out.
  */
 export function slotFits(s: GameState, r: Relic): SlotFit[] {
   const out = openSlots(s).filter(x => slotAsk(s, x).length && !(r.slot && sameSlot(r.slot, x))).map(x => {
@@ -732,7 +727,6 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       tally(s, 'build');
       (s.raised ??= []).push({ building: name, built: true }); // D-0600: the report's dialogue speaks of it
       ev.push({ t: 'built', building: name, text: `Built ${name} (${costText(cost)}).` });
-      if (name === FORGE) openForge(s, ev); // D-0797, D-0798, D-0802: the guaranteed Material and the forge's notice, once a game
       return;
     }
     case 'research': {

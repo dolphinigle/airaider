@@ -3,13 +3,13 @@
 // Design: base.md ("Work points and output", "Jobs and worker slots", "Relic slots"), prestige.md ("Spending, shortfall and Disable").
 
 import { P, workW } from '../params';
-import { COMMON_SKILLS, JOBS, RELIC_TYPES, SLOT_TYPE, TYPE_SKILLS, tierMaterials, type JobDef, type RelicType, type SkillName } from '../data';
+import { COMMON_SKILLS, JOBS, SLOT_TYPE, tierMaterials, type JobDef, type RelicType, type SkillName } from '../data';
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want, WardOrder } from '../types';
 import { effLevel, roomEffect, hasTrait, maxHp, slotScore, teacherSkill, valueBonus } from '../roster';
 import { allUnits } from '../util';
 import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
-import { BEDS_NODE, PLACE_NODE, WARD_NODE, FORGE, hasPlaceNode, baseSlots, copyTier, goodValue, isForgeUpgrade, hasEff, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
+import { BEDS_NODE, PLACE_NODE, WARD_NODE, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
 
@@ -155,7 +155,7 @@ export function slotUnit(s: GameState, slot: RelicSlotRef): Merc | undefined {
   return occ ? allUnits(s).find(u => u.id === occ) : undefined;
 }
 /**
- * D-0427 (forge.md rule 10), D-0589: the Type a slot takes: a building's dealt ask, a room's or cell's from its occupant (an empty room
+ * D-0427, D-1178, D-0589: the Type a slot takes: a building's dealt ask, a room's or cell's from its occupant (an empty room
  * asks nothing, so nothing can be placed there).
  */
 export function slotAsk(s: GameState, slot: RelicSlotRef): RelicType[] {
@@ -194,7 +194,7 @@ export function syncWorn(s: GameState): void {
   }
 }
 
-/** mercs.md: the slot score lives with the relic (roster's slotScore: Craftsmanship, wanted qualities, a Type match, trait points, D-0427). */
+/** mercs.md: the slot score lives with the relic (roster's slotScore: the wanted qualities' average stars, D-1178). */
 export { slotScore };
 /**
  * D-0292: an entry's efficiency scales everything it unlocked, so a relic works at its slot's node: the global Relic slots
@@ -242,12 +242,9 @@ export function buildingModParts(s: GameState, b: BuildingState, act: Record<str
   if (!hasEff(b.name)) return []; // D-0300: housing has no effectiveness upgrades (D-1136: the Dormitory has, as Quarters' building)
   const relic = relicIn(s, { kind: 'building', building: b.name }), rel = buildingRelicMod(s, b.name);
   const ne = nodeEffs(s, b); // D-0292: each upgrade's mod at its own efficiency
-  // D-0803: the Forge's named upgrades, bought for good (no goods drawn), each P.forge.upgradeMod at its node's efficiency
-  const ups = treeOf(b.name).filter(n => isForgeUpgrade(b.name, n) && act[n.id]);
   return [
     { label: 'Gold levels', value: P.base.goldBranch.pct * levelEffs(s, b), source: `${b.goldLevels ?? 0} gold level${b.goldLevels === 1 ? '' : 's'}` },
-    { label: 'Tier steps', value: (b.name === FORGE ? P.forge.tierStepMod : P.base.tierStepMod) * effSteps(act, ne), source: `tier ${activeTier(act)}` },
-    ...(ups.length ? [{ label: 'Upgrades', value: ups.reduce((a, n) => a + P.forge.upgradeMod * (ne[n.id] ?? 1), 0), source: ups.map(n => n.label).join(', ') }] : []),
+    { label: 'Tier steps', value: P.base.tierStepMod * effSteps(act, ne), source: `tier ${activeTier(act)}` },
     { label: 'Switched-on goods', value: togglesRun, source: 'goods consumed for more output' },
     { label: 'Relic', value: rel, source: relic ? relic.name : 'no relic' },
     // D-1122 (D-1103 point 368): the T5 upgrade, bought behind its blueprint, +10% flat at its node's efficiency
@@ -257,24 +254,6 @@ export function buildingModParts(s: GameState, b: BuildingState, act: Record<str
 /** The mods' sum, left to right (the order the parts list them). */
 export const sumMods = (parts: { value: number }[]): number => parts.reduce((a, p) => a + p.value, 0);
 
-/**
- * D-0802, D-0803 (forge.md rule 2): the Type the Forge's order reads (null: no Material with an order on it). The Forge holds every
- * craft: its Forger works at the skill that Type reads.
- */
-export function forgeType(s: GameState): RelicType | null {
-  const d = s.roster.draft;
-  if (!d || !RELIC_TYPES.includes(d.type)) return null;
-  if (d.relic) return s.roster.relics.find(r => r.id === d.relic)?.type ?? null; // a re-forge: the relic's own Type (relics.md section 3)
-  return s.roster.materials.some(g => g.id === d.material) ? d.type : null;
-}
-/** D-0802: the skill a worker works at in the Forge: the best (working level) of the order Type's skills it holds; with no order,
- *  of every Type's; holding none, the Type's first, so it works at the unskilled floor (W at skill 1). */
-export function forgeSkill(s: GameState, m: Merc, type: RelicType | null = forgeType(s)): SkillName {
-  const ks = type ? TYPE_SKILLS[type] : [...new Set(RELIC_TYPES.flatMap(t => TYPE_SKILLS[t]))];
-  let best: SkillName = ks[0]!, lv = -1;
-  for (const k of ks) if (m.skills[k] && effLevel(m, k) > lv) { best = k; lv = effLevel(m, k); }
-  return best;
-}
 /** D-0857: the skill a Warden's order reads: Intimidation to break, Negotiation to win over. */
 export const ORDER_SKILL: Record<WardOrder, SkillName> = { break: 'Intimidation', win: 'Negotiation' };
 /** D-0857: the skill the Warden works at: the seated captive's order's; with none seated, the better of the two at its working level. */
@@ -282,11 +261,9 @@ export function wardSkill(s: GameState, m: Merc, order: WardOrder | null = s.ros
   if (order) return ORDER_SKILL[order];
   return effLevel(m, 'Negotiation') > effLevel(m, 'Intimidation') ? 'Negotiation' : 'Intimidation';
 }
-/** The Job as this worker works it: the Job itself, but at the Forge the Forger reads its forgeSkill (D-0802; same W formula), the Warden its
- *  order's skill (D-0857), and a Trainer at the Training Ground or the Training Pit the skill its lesson teaches with (D-1094 point 32:
+/** The Job as this worker works it: the Job itself, but the Warden its order's skill (D-0857), and a Trainer at the Training Ground or the Training Pit the skill its lesson teaches with (D-1094 point 32:
  *  "each Trainer works at the skill it teaches"; Obedience on Intimidation); a Trainer with no lesson its Job's skill. */
 export const workJob = (s: GameState, building: string, j: JobDef, m: Merc): JobDef => {
-  if (building === FORGE && j.kind === 'worker') return { ...j, skill: forgeSkill(s, m) };
   if (j.kind === 'warden') return { ...j, skill: wardSkill(s, m) };
   if ((building === 'Training Ground' || building === 'Training Pit') && j.kind === 'worker') {
     const l = (s.base.lessons ?? []).find(x => x.building === building && x.trainer === m.id);

@@ -9,7 +9,7 @@
 // D-0720, D-0721: picks (the game facts) land only while the artifact is not shown yet: a quest of the week prepared at the End
 // week click (s.prep), a recruit still hidden in its ticket (roster.hidden), a starter before the first End week. Once shown (the
 // board adopted, the ticket revealed) a reply lands its names and text only, so a number the player has seen never moves. A
-// Material's and a forged relic's calls only word them (D-0427: the forge's picks are the player's).
+// relic's call only words it and picks its subtype (D-1178: flavour only).
 // Every request expires when its week ends (a prepared week's requests carry that week), and is dropped earlier when its artifact
 // is gone (pruneAi).
 
@@ -24,13 +24,13 @@ import {
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, Material, MomentReq, Merc, Quest, QuestDeal, Relic, Run, Ticket,
+  AbilityMod, AiRequest, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, Quest, QuestDeal, Relic, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
-import { attackOf, bestSkill, handStars, improvisedAttack, rollCombat, skillLeans, styleOf, typeLeans, unitArchetypes } from '../roster';
-import { ATOMS, GOALS, INITIALS, QUIRKS, STUFF, hashDeal } from './atoms';
+import { attackOf, bestSkill, handStars, improvisedAttack, rollCombat, styleOf, unitArchetypes } from '../roster';
+import { ATOMS, GOALS, INITIALS, QUIRKS, hashDeal } from './atoms';
 import { blurb, tiesAmong } from '../relations';
-import { bossWord, materialLead, materialName, questPlace, ticketPrefix } from './index';
+import { bossWord, questPlace, ticketPrefix } from './index';
 import { FACTION } from '../data/factions';
 import { envoyTitle } from '../factions/deals';
 
@@ -101,8 +101,6 @@ const leanWords = (ls: readonly Lean[] | undefined): string[] =>
 /** X2 (the zero-context prompt check: a race read as a skill): the Guaranteed Trait leans apart, what the find is ("wolfkin", "woman", "tool"). */
 const isWords = (ls: readonly Lean[] | undefined): string[] =>
   (ls ?? []).filter(l => l.strength === 'guaranteed' && l.group === 'Trait').map(l => (l.kind === 'race' ? raceForAi(l.name) : l.name.toLowerCase())); // D-0821: a human race's mask
-/** a found quality that came from one of the Material's leans that applied (D-0466) */
-const leanQuality = (g: Material, q: { group: string; value: string }): boolean => (g.leans ?? []).some(l => l.hit && l.kind !== 'Type' && l.group === q.group && l.name === q.value); // a Skill lean that applied is given too (relics.md section 1)
 /** a quest's Unknown drops in node order (the card's drop lines) */
 const questTickets = (q: Quest): Ticket[] => questDrops(q).flatMap(d => (d.kind === 'ticket' ? [d.ticket] : []));
 
@@ -248,26 +246,14 @@ const qualityWords = (q: { group: string; value: string }): string =>
   q.group === 'Style' ? `the ${q.value} look` : q.group === 'Element' ? `${q.value.toLowerCase()} power` : q.group === 'Attribute' ? ATTR_WORD[q.value] ?? q.value : `help with ${q.value}`;
 
 /**
- * D-0427 (mercs.md: a Material is identified with the merc picker, D-0299, D-0304): an identified Material (roster's reveal).
- * Its first found quality is the wild one (fully random); every other found quality's value is dealt (hashed from the seed and
- * id, the engine's pick first, P.ai.materialDeal), and the model picks from the deal, names it and writes its flavor line.
+ * D-1178: a relic just revealed from its Unknown (roster's reveal; a prize, the Warehouse's combine): the model picks its subtype from its
+ * Type's list (flavour, as a merc's combat style), names it and writes its flavor line. Every other pick is the engine's. `found` the
+ * Unknown's own words (or what it was made from).
  */
-export function materialRequest(s: GameState, g: Material): void {
-  // D-0466: a found-quality lean that applied is a given fact (never dealt); the first other one is the wild, the rest are dealt
-  const given = g.qualities.filter(q => leanQuality(g, q)), [wild, ...rest] = g.qualities.filter(q => !leanQuality(g, q));
-  const picks = rest.map(q => ({ group: q.group, deal: [q.value, ...hashDeal(`${s.seed}:${g.id}:${q.group}`, QUALITY_VALUES[q.group].filter(v => v !== q.value), P.ai.materialDeal - 1)] }));
+export function relicRequest(s: GameState, x: Relic, found = foundWords(x.text)): void {
   put(s, {
-    id: `material:${g.id}`, kind: 'material', ref: g.id, week: s.week, found: foundWords(g.text), qualities: [...given, ...(wild ? [wild] : [])].map(qualityWords), picks,
-    leans: skillLeans(g).map(l => l.name), types: typeLeans(g).map(l => l.name.toLowerCase()), stuff: hashPick(`${s.seed}:${g.id}:stuff`, STUFF),
-    fallback: { name: g.name, line: g.text, ...Object.fromEntries(rest.map(q => [q.group.toLowerCase(), q.value])) },
-  });
-}
-
-/** D-0427: a forged relic (roster's forge): its name and flavor line; every pick is already made. */
-export function forgeRequest(s: GameState, x: Relic, material: string): void {
-  put(s, {
-    id: `forge:${x.id}`, kind: 'forge', ref: x.id, week: s.week, material, type: x.type.toLowerCase(), kinds: (RELIC_SUBTYPES[x.type] ?? []).map(k => k.toLowerCase()),
-    qualities: x.qualities.map(qualityWords), traits: x.traits.map(t => t.toLowerCase()), fallback: { kind: (x.subtype ?? '').toLowerCase(), name: x.name, line: x.text },
+    id: `relic:${x.id}`, kind: 'relic', ref: x.id, week: s.week, found, type: x.type.toLowerCase(), kinds: (RELIC_SUBTYPES[x.type] ?? []).map(k => k.toLowerCase()),
+    qualities: x.qualities.map(qualityWords), fallback: { kind: (x.subtype ?? '').toLowerCase(), name: x.name, line: x.text },
   });
 }
 
@@ -481,8 +467,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       f('name', nameOf(out.name, 28, 3));
       break;
     }
-    case 'material': case 'forge': {
-      if (req.kind === 'material') for (const q of req.picks ?? []) f(q.group.toLowerCase(), pickOne(out[q.group.toLowerCase()], q.deal));
+    case 'relic': {
       f('name', nameOf(out.name, 36, 3)); f('line', line(out.line, 150, { min: 8 }));
       break;
     }
@@ -535,7 +520,7 @@ export function applyAiText(s: GameState, cmd: Extract<Command, { t: 'aiText' }>
     case 'run': return applyRun(s, req, ok, ev);
     case 'recruit': return applyRecruit(s, req, ok, ev);
     case 'abilities': return applyAbilities(s, req, ok, ev);
-    case 'material': case 'forge': return applyFind(s, req, ok, ev);
+    case 'relic': return applyRelic(s, req, ok, ev);
     case 'theme': return applyTheme(s, req, ok, ev);
     case 'report': return applyReport(s, req, ok);
     case 'moment': return applyMoment(s, req, ok);
@@ -676,37 +661,28 @@ function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, 
   if (hiddenUnit(s, m.id) !== m) say(ev, `${m.name}'s ${b.skill}${req.uses ? ` (improvised, ${req.uses})` : ''}: ${b.name} (${FOE_ABILITIES[b.ability]?.name ?? b.ability}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''})${st ? `, ${st.name}${st.skin ? `: ${st.skin}` : ''}` : ''}${b.type ? `, ${typeLabel(b.type)}` : ''}.`);
 }
 
-/** relics.md section 10 (D-1136): the subtype the forge call picked, lowercased, if it is one of the Type's (else null: the hashed one stays). */
+/** D-1178: the subtype the relic call picked, lowercased, if it is one of the Type's (else null: the hashed one stays). */
 const subtypeOf = (kinds: readonly string[] | undefined, v: unknown): string | null => (typeof v === 'string' && (kinds ?? []).includes(v.trim().toLowerCase()) ? v.trim().toLowerCase() : null);
 
 /**
- * D-0427: a Material's or forged relic's name and line land whenever they come. A Material's picks (mercs.md, ui-ai.md: they
- * land before it is forged) land while it is held: forging or selling it removes it, so a late reply finds nothing to change.
- * A pick changes a found quality's value only (its group and star stay); a fallback name follows a changed lead value.
+ * D-1178: a relic's name, line and subtype land whenever they come, while it is held (selling it removes it, so a late reply finds
+ * nothing to change). The Warehouse's combine asks at the End week click (preload.md): its relic waits in combineAhead.
  */
-function applyFind(s: GameState, req: Req<'material'> | Req<'forge'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
-  const g = req.kind === 'material' ? s.roster.materials.find(x => x.id === req.ref) : s.roster.relics.find(x => x.id === req.ref);
-  const ahead = req.kind !== 'forge' || g ? null : s.roster.forgeAhead?.relic === req.ref ? s.roster.forgeAhead : s.inv?.combineAhead?.relic === req.ref ? s.inv.combineAhead : null; // D-0968: or the combinator's
-  if (ahead) { // D-0720, D-0802: the relic the Forge is making this week (the copy's, asked at the End week click): its text waits for it
+function applyRelic(s: GameState, req: Req<'relic'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
+  const g = s.roster.relics.find(x => x.id === req.ref);
+  const ahead = g ? null : s.inv?.combineAhead?.relic === req.ref ? s.inv.combineAhead : null; // D-0968: the combinator's
+  const k = subtypeOf(req.kinds, ok.kind);
+  if (ahead) { // D-0720, D-0968: the relic the Warehouse is combining this week (the copy's, asked at the End week click): its text waits for it
     if (typeof ok.name === 'string') ahead.name = ok.name;
     if (typeof ok.line === 'string') ahead.text = ok.line;
-    const k = req.kind === 'forge' ? subtypeOf(req.kinds, ok.kind) : null;
     if (k) ahead.subtype = Object.values(RELIC_SUBTYPES).flat().find(x => x.toLowerCase() === k) ?? ahead.subtype;
     return;
   }
   if (!g) return;
-  if (req.kind === 'material') {
-    const m = g as Material, named = m.name === materialName(s, m.id, materialLead(m.qualities));
-    for (const p of req.picks ?? []) {
-      const q = m.qualities.find(x => x.group === p.group), v = ok[p.group.toLowerCase()];
-      if (q && typeof v === 'string') q.value = v;
-    }
-    if (named) m.name = materialName(s, m.id, materialLead(m.qualities));
-  }
   if (typeof ok.name === 'string') g.name = ok.name;
   if (typeof ok.line === 'string') g.text = ok.line;
-  if (req.kind === 'forge') { const k = subtypeOf(req.kinds, ok.kind), r = g as Relic; if (k) r.subtype = RELIC_SUBTYPES[r.type]?.find(x => x.toLowerCase() === k) ?? r.subtype; } // relics.md section 10: the AI's pick
-  say(ev, `${req.kind === 'forge' ? 'Forged' : 'The Material is'} ${g.name}: ${g.text}`);
+  if (k) g.subtype = RELIC_SUBTYPES[g.type]?.find(x => x.toLowerCase() === k) ?? g.subtype;
+  say(ev, `The relic is ${g.name}: ${g.text}`);
 }
 
 function applyTheme(s: GameState, req: Req<'theme'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
@@ -744,8 +720,7 @@ function alive(s: GameState, r: AiRequest): boolean {
     case 'run': return s.quest.run?.quest.id === r.ref && !s.quest.run.result;
     case 'recruit': return !!anyUnit(s, r.ref);
     case 'abilities': { const u = anyUnit(s, r.ref); return r.uses ? !!u && !u.battle.length && u.improvised?.skill === r.skill : !!u?.battle.some(b => b.skill === r.skill); }
-    case 'material': return s.roster.materials.some(x => x.id === r.ref);
-    case 'forge': return s.roster.relics.some(x => x.id === r.ref) || s.roster.forgeAhead?.relic === r.ref || s.inv?.combineAhead?.relic === r.ref; // D-0802: the relic being made this week
+    case 'relic': return s.roster.relics.some(x => x.id === r.ref) || s.inv?.combineAhead?.relic === r.ref; // D-0968: the relic being combined this week
     case 'theme': return s.base.buildings[r.building]?.theme?.text === r.theme;
     case 'report': return s.report?.week === Number(r.ref);
     case 'moment': return !!s.events?.log?.some(x => x.id === 'moment' && x.week === Number(r.ref));

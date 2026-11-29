@@ -11,7 +11,7 @@ import { needName, type SkillName } from '../data';
 import { loanedOut } from '../contracts/read';
 import { awayNow, taughtStudents } from './training';
 import { activeNodes, activeSlots, activeTier, buildingModParts, hasWorkerJob, jobsOf, nodeEffs, sumMods, workJob, workerMods, workerW } from './rules';
-import { FORGE, NEED_OF, TOGGLE_LIFT, goodValue, isDread, hasEff, isForgeUpgrade, isHousing, isPrestigeBuilding, isProduction, itemPoints, needItems, treeOf, type NodeDef } from './tree';
+import { NEED_OF, TOGGLE_LIFT, goodValue, isDread, hasEff, isHousing, isPrestigeBuilding, isProduction, itemPoints, needItems, treeOf, type NodeDef } from './tree';
 import { outputMult } from '../events/read';
 import { biomeMult } from '../world/map';
 import { autoOn, autoPaint, boostMods, planTiles, type PlanWorker } from './tiles';
@@ -32,7 +32,7 @@ export function staffOf(s: GameState, b: BuildingState, ctx: WpCtx, act = active
   const jobs = jobsOf(b.name), wi = jobs.findIndex(j => j.kind === 'worker');
   // present workers in the worker Job (the first `activeSlots` hold the usable slots)
   const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !ctx.gone.has(m.id) && !ctx.taught.has(m.id));
-  const powers = present.map(m => { const j = workJob(s, b.name, jobs[wi]!, m); return workerW(m, j) * (1 + workerMods(m, j, b, s)); }); // D-0802: the Forger at the ordered Type's skill
+  const powers = present.map(m => { const j = workJob(s, b.name, jobs[wi]!, m); return workerW(m, j) * (1 + workerMods(m, j, b, s)); }); // the Warden at its order's skill
   return { present, powers, raw: powers.reduce((a, x) => a + x, 0) };
 }
 
@@ -186,7 +186,7 @@ export interface Raise { part: 'base' | 'eff'; of: string; amount: number; unit:
 /** The word a building's work and percentages are "of": its need ("Food"), "Prestige", else "output". */
 // the designer (2026-11-20, on "+10% Food effectiveness"): a merc need building's Effectiveness raises its staff's service, never its goods
 // items' Morale, so its raises say so ("+10% effectiveness to the staff's Food service")
-export const ofWord = (name: string): string => (NEED_OF[name] ? (!isDread(NEED_OF[name]!) && hasWorkerJob(name) ? `the staff's ${needName(NEED_OF[name]!)} service` : needName(NEED_OF[name]!)) : null) ?? (isPrestigeBuilding(name) ? 'Prestige' : name === FORGE ? 'Forge work' : 'output');
+export const ofWord = (name: string): string => (NEED_OF[name] ? (!isDread(NEED_OF[name]!) && hasWorkerJob(name) ? `the staff's ${needName(NEED_OF[name]!)} service` : needName(NEED_OF[name]!)) : null) ?? (isPrestigeBuilding(name) ? 'Prestige' : 'output');
 
 /** The raise of a need item at a tier: Base. */
 export const itemRaise = (need: string, tier: number): Raise => ({ part: 'base', of: needName(need), amount: itemPoints(need, tier), unit: 'points' });
@@ -195,7 +195,7 @@ export const effRaise = (of: string, pct: number): Raise => ({ part: 'eff', of, 
 
 /**
  * What a tree node raises, in ONE place (the Research effect lines and the text UI read it; nothing is hand-labelled):
- * - tier step (the tier-1 step too): Effectiveness +tierStepMod (every building but housing; the Forge its own);
+ * - tier step (the tier-1 step too): Effectiveness +tierStepMod (every building but housing);
  * - output toggle (consumes goods): the Effectiveness its own tier's step shows (D-1024); need or dread item: Base +item points (the goods consumed feed Base);
  * - the supplies upgrade (D-1023): the Effectiveness one more step adds to a switched-on good;
  * - slot, room, relic, yield, other specials: nothing (a place, an unlock).
@@ -204,11 +204,10 @@ export function raisesOf(name: string, n: NodeDef): Raise[] {
   const of = ofWord(name);
   if (n.kind === 'tier') {
     if (!hasEff(name)) return []; // D-1136: the Dormitory's steps add Effectiveness (Quarters)
-    return [effRaise(of, Math.round((name === FORGE ? P.forge.tierStepMod : P.base.tierStepMod) * 100))];
+    return [effRaise(of, Math.round(P.base.tierStepMod * 100))];
   }
   // D-1023: a supplies upgrade lets each switched-on good rise a step: what one step adds to what it shows
   if (n.id === TOGGLE_LIFT(n.tier)) return [effRaise(of, Math.round((toggleShown(n.tier) - toggleShown(n.tier - 1)) * 100))];
-  if (isForgeUpgrade(name, n)) return [effRaise(of, Math.round(P.forge.upgradeMod * 100))]; // D-0803: the Forge's named upgrades
   if (n.id === T5_NODE) return [effRaise(of, Math.round(P.factions.t5Mod * 100))]; // D-1122 (D-1103 point 368): the T5 upgrade, +10% flat
   if (n.kind === 'toggle' || n.kind === 'special') {
     if (n.item) { const it = needItems(n.item).find(i => i.node === n.id); return [itemRaise(n.item, it?.tier ?? n.tier)]; }

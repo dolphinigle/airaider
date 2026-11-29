@@ -8,7 +8,7 @@ import type { AiPrompt } from '../types';
 import { hash } from '../../engine/util';
 import { BATTLE_MOD, SYSTEM, an, arr, gloss, list, num, obj, str, strEnum, foeWords, type Schema } from './common';
 
-const KIND: Record<string, string> = { recruit: 'recruit', captive: 'captive', relic: 'relic (an old thing)', material: 'crafting material (raw stuff)' };
+const KIND: Record<string, string> = { recruit: 'recruit', captive: 'captive', relic: 'relic (an old thing)' };
 /** D-0624: the crier samples; one is dealt per quest by hash, so the hooks do not all take one sample's shape */
 const CRIER = ['Bandits infest a deep cave rumoured full of riches!', "Hunt the wolf that drags off the miller's goats!"];
 

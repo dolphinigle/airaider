@@ -33,7 +33,7 @@ export interface ConditionDef { id: string; name: string; good: boolean; effect:
 
 /** D-1126: what an event gives (one-shot, when it happens). `step`: how many difficulties above the board's hardest the ticket's star odds sit. */
 export type EventGive =
-  | { kind: 'ticket'; ticket: 'recruit' | 'material' | 'captive'; step: number }
+  | { kind: 'ticket'; ticket: 'recruit' | 'relic' | 'captive'; step: number }
   | { kind: 'refugees' } | { kind: 'goods' } | { kind: 'item' } | { kind: 'recruits'; n: number } | { kind: 'favour' };
 
 export interface EventDef {
@@ -159,15 +159,15 @@ function build(): EventDef[] {
   );
   const tickets: [string, string, string, string, string][] = [ // [ticket, 2★, 3★, 4★, needs]
     ['recruit', 'Wandering Sellsword', 'A Veteran Seeks Work', 'A Famed Blade Arrives', 'a free room'],
-    ['material', "Peddler's Find", "Salvager's Prize", "A Relic Hunter's Gift", 'the Forge'],
+    ['relic', "Peddler's Find", "Salvager's Prize", "A Relic Hunter's Gift", 'nothing'],
     ['captive', 'A Deserter Caught', 'A Bounty Delivered', 'A Notorious Prisoner', 'a free cell'],
   ];
-  const what: Record<string, string> = { recruit: 'a sellsword', material: 'a Material', captive: 'a captive' };
+  const what: Record<string, string> = { recruit: 'a sellsword', relic: 'a relic', captive: 'a captive' };
   for (const [t, plain, rare, top] of tickets) {
-    const ticket = t as 'recruit' | 'material' | 'captive';
+    const ticket = t as 'recruit' | 'relic' | 'captive';
     out.push(
       { id: `free.${t}`, title: plain, good: true, key: 'freeTicket', target: `free:${t}`, star: 2, class: 'headline', forecast: 0, give: { kind: 'ticket', ticket, step: 0 },
-        flavor: t === 'recruit' ? 'A sellsword turns up at the gate and asks for no fee to be met.' : t === 'material' ? 'A peddler leaves an odd find at the gate, asking nothing for it.' : 'A deserter was caught near the fort and handed over to you.' },
+        flavor: t === 'recruit' ? 'A sellsword turns up at the gate and asks for no fee to be met.' : t === 'relic' ? 'A peddler leaves an odd find at the gate, asking nothing for it.' : 'A deserter was caught near the fort and handed over to you.' },
       { id: `free.${t}.rare`, title: rare, good: true, key: 'freeTicketRare', target: `free:${t}`, star: 3, class: 'headline', forecast: 0, give: { kind: 'ticket', ticket, step: E.ticketSteps.rare }, tier: E.ticketTier.rare,
         flavor: `Drawn by your company's name, ${what[t]} of the better sort comes your way.` },
       { id: `free.${t}.top`, title: top, good: true, key: 'freeTicketTop', target: `free:${t}`, star: 4, class: 'headline', forecast: 0, give: { kind: 'ticket', ticket, step: E.ticketSteps.top }, tier: E.ticketTier.top,

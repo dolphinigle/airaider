@@ -246,8 +246,8 @@ export const stallLabel = (family: string, tier: number): string => `Stall: ${fa
 export const STALL_NODE = (family: string, tier: number): string => slug('special', stallLabel(family, tier));
 
 /** The tier-1 step: an upgrade that adds a tier step's Effectiveness (P.base.tierStepMod) without raising the tier. Every building whose
- *  Effectiveness is the building mods' (rules.ts buildingModParts): not housing (none), nor the Warehouse, the Arsenal or the Forge,
- *  which keep their own (P.inventory.tierStep, P.items.tierStep, P.forge.tierStepMod). */
+ *  Effectiveness is the building mods' (rules.ts buildingModParts): not housing (none), nor the Warehouse or the Arsenal,
+ *  which keep their own (P.inventory.tierStep, P.items.tierStep). */
 /** D-1023: the node that lets a building's switched-on goods be raised to tier t's step (3 or 4). */
 export const TOGGLE_LIFT = (t: number): string => `special:supplies${t}`;
 /** The supplies node's name in both UIs: Fine / Lavish supplies for tier 3 / 4 (as the Needs' servings). */
@@ -292,7 +292,7 @@ export const buildHalf = (name: string): number => tierHalf(buildTier(name));
  * D-1165 (D-1103 points 661-668, the designer: "i think you need to classify ALL the upgrades to: T1, T1.5, T2, T2.5, T3, T3.5, T4, and
  * T4.5"; "ok the above is fine. go ahead"): the half-tier a node (its copy `copies`, 0-based) is bought in, as an index 0-7 (data halfName).
  * TX opens a tier's content: every yield, the rooms and cells, the War Room's Medium / Hard / Nightmare quests, every upgrade of a gold
- * building (GOLD_BUILDINGS); TX.5 improves it: everything else (Effectiveness and its toggles, relic slots, notices, Forge benches,
+ * building (GOLD_BUILDINGS); TX.5 improves it: everything else (Effectiveness and its toggles, relic slots, notices,
  * supplies, servings, need items, the T5 upgrade). A tier step (the one that buys tier k) is T(k-1).5, the last buy of its tier. The half
  * is clamped to the building's opening tier's TX (the Broker's Hall's tier-1 Medium Requests is T2). null: a worker slot copy (D-1066: its own
  * price ladder, P.base.cost.slot / slotCopy). Read by nodeCost (price and materials), both UIs (through the cost) and the paper.
@@ -410,10 +410,6 @@ export const goldLevelCap = (name: string, tier: number): number | null => (isPr
 
 /** The one relic-slot upgrade: a Research node in the Production tab, open once any building reaches tier 2 (base.md Open details). */
 export const RELIC_NODE = 'Relic slots';
-/** D-0802, D-0803: the Forge, the relic forge's own building (one Forger, one Material place; roster's forgeOpen is "it stands"). */
-export const FORGE = 'Forge';
-/** D-0803: the Forge's named upgrades (one a tier, no goods drawn): each adds P.forge.upgradeMod to its mods for good. */
-export const isForgeUpgrade = (building: string, n: Pick<NodeDef, 'kind' | 'id'>): boolean => building === FORGE && n.kind === 'special' && n.id !== T5_NODE;
 /** D-0799: the Infirmary's tier-1 upgrade that opens its Patient beds (rules' activeSlots; none before it). */
 export const BEDS_NODE = 'special:Patient beds';
 /** D-0857 (D-0799: a named upgrade the player clicks): the Captive Yard's tier-1 Interrogation Room, which opens its Warden place (rules' activeSlots; none before it). */

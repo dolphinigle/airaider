@@ -47,7 +47,7 @@ function chipsOf(s: GameState, e: CondEffect | undefined, weeks: number, p: Post
     if (gave?.kind === 'favour') return [c('🤝', '+favour')];
     if (gave?.kind === 'recruits') return [c(UNKNOWN, `+${gave.n} recruits`)];
     if (gave?.kind === 'refugees') { const n = /^(\d+) free/.exec(p.gave ?? '')?.[1] ?? '2'; return [c(UNKNOWN, `+${n} recruits`)]; }
-    if (gave?.kind === 'ticket') return [c(UNKNOWN, `+1 ${gave.ticket === 'material' ? 'Material' : gave.ticket}`)];
+    if (gave?.kind === 'ticket') return [c(UNKNOWN, `+1 ${gave.ticket}`)];
     return [];
   }
   switch (e.kind) {

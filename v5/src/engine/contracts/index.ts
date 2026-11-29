@@ -4,7 +4,7 @@
 //   Supply       deliver named home stock for gold above its value and below the Market's price. Delivered and paid on accept.
 //   Merc loan    a merc whose BASE skill is at least the ask is away the whole week (its home Job idles); paid the fee and the
 //                skill XP when the week resolves (`resolveContracts`, after the XP step). Cancel before End week gives the merc back.
-// The Captive buyer and the Relic buyer are gone (D-1094 point 32 (7), D-1096 point 8): captive and relic requests are the Broker's Hall's (contracts/broker.ts).
+// The Captive buyer and the Relic buyer are gone (D-1094 point 32 (7), D-1096 point 8): captive requests are the Broker's Hall's (contracts/broker.ts); D-1178: no relic request.
 // Terms are stamped when the offer is dealt: accepting or reloading never changes them. D-1019: every offer pays what it takes plus a
 // surplus S from the peg (P.contracts.surplusWp at the board's threat level), scaled by the office's Effectiveness against the level's
 // target (officePay). Thrall loans, prisoner orders and competitions stay cut (D-0428). Choice ids: ca<n> accept a Supply, cl<n>m<merc>
@@ -345,7 +345,7 @@ const take = (s: GameState, kind: Offer['kind'], gold: number): void => { s.cont
 
 /** Apply a ContractsCommand (already checked against choices()). */
 export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: GameEvent[]): void {
-  if (cmd.t === 'brokerFill' || cmd.t === 'brokerReroll' || cmd.t === 'brokerLevel' || cmd.t === 'brokerLean' || cmd.t === 'relicMenu' || cmd.t === 'relicFill') return applyBrokerCommand(s, cmd, ev);
+  if (cmd.t === 'brokerFill' || cmd.t === 'brokerReroll' || cmd.t === 'brokerLevel' || cmd.t === 'brokerLean') return applyBrokerCommand(s, cmd, ev);
   const o = offerById(s, cmd.offer);
   if (!o) return err(ev, 'No such offer.');
   if (cmd.t === 'declineOffer') { o.status = 'declined'; ev.push({ t: 'info', text: `Declined ${o.client}'s offer.` }); return; }
@@ -400,7 +400,6 @@ function sellToOffer(s: GameState, o: CaptiveOffer | RelicOffer, cmd: Extract<Co
     if (!x) return err(ev, 'That relic does not fill this request.');
     name = x.name; price = thingPrice(x);
     s.roster.relics = s.roster.relics.filter(r => r.id !== x.id); // for good; a placed relic leaves its slot with it (Relic.slot is the only record)
-    if (s.roster.draft?.relic === x.id) s.roster.draft = null;
   }
   const gold = price + (o.pay?.gold ?? 0) + grantDrops(s, o.pay?.drops ?? [], ev);
   s.gold += gold;

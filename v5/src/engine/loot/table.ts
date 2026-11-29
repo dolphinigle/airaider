@@ -67,16 +67,16 @@ export const boxIr = (star: number): number => Math.pow(1 + P.loot.boxTopIr, (Ma
 export type LootOption =
   | { thing: 'gold' }
   | { thing: 'goods'; goodsTier: number }
-  | { thing: 'recruit' | 'captive' | 'material' | 'box'; star: number }
+  | { thing: 'recruit' | 'captive' | 'relic' | 'box'; star: number }
   | { thing: 'favour' } // D-1124 (D-1103 point 399): a faction deal's Favour row: the budget left converted to the faction's favour (LootOpts.favour)
   | { thing: 'item'; item: Item; budgetStar: boolean }; // budgetStar: a Skill XP item or a healing potion, its star the highest that fits (D-1097 point 28, D-1103 point 413)
-export interface LootRow { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'forge'; cells: Record<number, LootOption[]>; skills?: readonly string[] } // skills: D-1122, a faction's own raise and Skill XP rows name one of its skills
+export interface LootRow { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison'; cells: Record<number, LootOption[]>; skills?: readonly string[] } // skills: D-1122, a faction's own raise and Skill XP rows name one of its skills
 
 function parseOption(x: string): LootOption {
   const [a, b, c, d] = x.split(':');
   if (a === 'gold') return { thing: 'gold' };
   if (a === 'goods') return { thing: 'goods', goodsTier: Number(b) };
-  if (a === 'recruit' || a === 'captive' || a === 'material' || a === 'box') return { thing: a, star: Number(b) };
+  if (a === 'recruit' || a === 'captive' || a === 'relic' || a === 'box') return { thing: a, star: Number(b) };
   // 'item:kind[:form][:star]': a part that is a number is the star
   const kind = b as ItemKind, rest = [c, d].filter((v): v is string => v != null), star = rest.find(v => /^\d/.test(v)), form = rest.find(v => !/^\d/.test(v)) as ItemForm | undefined;
   const item: Item = { kind, ...(form ? { form } : {}), ...(star ? { star: Number(star) } : {}) };

@@ -24,7 +24,6 @@ import { goodValue, joinBlock, manpowerFits, needServing, ownGoods } from '../ba
 import { rungsPaid } from '../base/ladder';
 import { drawStarAtOdds, innLeans, newTicket, promiseLean, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
 import { freePens } from '../roster/captives';
-import { forgeOpen } from '../roster/forge';
 import { difficultyOdds, levelTier } from '../loot/table';
 import { hardOpen, mediumOpen, nightmareOpen, worldFromRungs, worldLevel, worldSquad } from '../quest/board';
 import { effTarget } from '../contracts';
@@ -51,7 +50,7 @@ const roomFree = (s: GameState): boolean => !joinBlock(s, 'merc') && manpowerFit
 /**
  * How well an event fits the base now, 0 (cannot happen) to 1, for the week it is drawn for. A bad event needs something to bend (a
  * built and staffed building, a built need, a Market, a squad to send); a good one wants a use (an idle building is only a quarter as
- * likely); a gift its room, the Forge or a free cell; D-1126 (point 478): a production event only on a built building, a thrall need's
+ * likely); a gift its room or a free cell (a relic always); D-1126 (point 478): a production event only on a built building, a thrall need's
  * only while thralls are held, a rarer ticket only at its Prestige tier.
  */
 export function fit(s: GameState, d: EventDef, week = s.week): number {
@@ -72,7 +71,7 @@ export function fit(s: GameState, d: EventDef, week = s.week): number {
     case 'marketClosed': return b.Market && !isHalt(s, week) ? 1 : 0;
     default: return 1;
   }
-  if (g?.kind === 'ticket') return g.ticket === 'recruit' ? (roomFree(s) ? 1 : 0) : g.ticket === 'material' ? (forgeOpen(s) ? 1 : 0) : freePens(s) > 0 ? 1 : 0;
+  if (g?.kind === 'ticket') return g.ticket === 'recruit' ? (roomFree(s) ? 1 : 0) : g.ticket === 'relic' ? 1 : freePens(s) > 0 ? 1 : 0; // D-1178: a relic from week 1
   if (g?.kind === 'refugees') return roomFree(s) ? 1 : 0;
   return 1;
 }
@@ -155,16 +154,16 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
   // (point 478): a rarer version that many difficulties higher, up to the nightmare's
   const oddsAt = (step: number): number[] => difficultyOdds(DIFFS[Math.min(DIFFS.length - 1, hardest(s) + step)]!);
   const recruit = (odds: number[]): Ticket => { const star = drawStarAtOdds(s, 'recruit', odds); return newTicket(s, 'recruit', star, 1, 'inn', [...(star >= 1.5 ? [promiseLean(s.rng, star)] : []), ...innLeans(s)], false); };
-  const other = (kind: 'material' | 'captive', odds: number[]): Ticket => {
+  const other = (kind: 'relic' | 'captive', odds: number[]): Ticket => {
     const star = drawStarAtOdds(s, kind === 'captive' ? 'captive' : 'recruit', odds);
-    return newTicket(s, kind, star, median(s.roster.mercs.map(m => m.level)), 'market', kind !== 'material' && star >= 1.5 ? [promiseLean(s.rng, star)] : [], kind === 'material');
+    return newTicket(s, kind, star, median(s.roster.mercs.map(m => m.level)), 'market', kind !== 'relic' && star >= 1.5 ? [promiseLean(s.rng, star)] : [], kind === 'relic');
   };
   const recruits = (n: number, odds: number[]): string => { const got = Array.from({ length: n }, () => free(recruit(odds))); return n === 1 ? `Free recruit: ${got[0]} (see Unknowns).` : `${n} free recruits: ${got.join('; ')} (see Unknowns).`; };
   switch (g.kind) {
     case 'ticket': {
       const odds = oddsAt(g.step);
       if (g.ticket === 'recruit') return recruits(1, odds);
-      return `Free ${g.ticket === 'material' ? 'Material' : 'captive'} Unknown: ${free(other(g.ticket, odds))} (see Unknowns).`;
+      return `Free ${g.ticket} Unknown: ${free(other(g.ticket, odds))} (see Unknowns).`;
     }
     case 'recruits': return recruits(g.n, oddsAt(0)); // D-0603: the Inn's opening gives two
     case 'refugees': return recruits(int(s.rng, E.refugees[0]!, E.refugees[1]!), difficultyOdds('easy')); // "low-star": the easy quests' odds

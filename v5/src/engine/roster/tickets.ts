@@ -1,9 +1,9 @@
-// engine/roster/tickets: one ticket system for Strangers, captives and Materials (D-0466; D-0464 for the stars; D-0467: the
+// engine/roster/tickets: one ticket system for Strangers, captives and relics (D-0466; D-0464 for the stars; D-0467: the
 // facts are data). A ticket is its leans: (group, name, optional star, strength). The engine deals them when the ticket is made
 // (the board's, Inn's, Market's or drop's quality sets the budget: more and stronger leans as the game goes), shows them as chips
 // beside the flavor text, and rolls them first at the reveal: each lean applies at its strength's chance, and a starred lean that
 // applies is a floor on the one fixed curve (stars below it removed and the rest renormalized). A unit ticket's star is computed
-// from its leans as a label only; a Material ticket's star is inherent. Every number is P.tickets (placeholders, the E-0127 mock).
+// from its leans as a label only; a relic ticket's star is inherent (D-1178). Every number is P.tickets (placeholders, the E-0127 mock).
 //
 // Pure helpers: randomness only from the rng passed in (s.rng at the call sites).
 
@@ -31,7 +31,7 @@ export const leanChance = (l: Pick<Lean, 'strength'>): number => P.tickets.stren
 /**
  * D-0464 item 1, D-0466 item 3: the one fixed curve as [star, chance] pairs: `lo`..5★ in half steps, weight q^steps from `lo`
  * (q = P.tickets.curveQ, tilted by nothing). `floor`: every star below it removed and the rest renormalized (a Guaranteed 4★
- * lean: 4★ 64%, 4½★ 26%, 5★ 10%). `cap`: stars above it pile onto it (a Material's level cap, D-0299).
+ * lean: 4★ 64%, 4½★ 26%, 5★ 10%). `cap`: stars above it pile onto it.
  */
 export function starCurve(floor = 1.5, cap = 5, lo = 1.5): [number, number][] {
   const q = P.tickets.curveQ, out: [number, number][] = [];
@@ -45,7 +45,7 @@ export function starCurve(floor = 1.5, cap = 5, lo = 1.5): [number, number][] {
   return out.map(([x, w]) => [x, w / total]);
 }
 
-/** A star rolled on the curve (one s.rng draw): `floor` from a lean that applied, `cap` a Material's level cap, `lo` 1★ for a found quality. */
+/** A star rolled on the curve (one s.rng draw): `floor` from a lean that applied, `cap` the highest star, `lo` 1★ for a relic quality. */
 export function rollCurve(r: RngState, floor = 1.5, cap = 5, lo = 1.5): number {
   const c = starCurve(floor, cap, lo);
   return weighted(r, c, x => x[1])[0];
@@ -59,8 +59,8 @@ export const minStar = (skill: SkillName): number => Math.max(1.5, SKILL_MIN_STA
 type Budget = (typeof P.tickets.unitBudget)[number];
 /** D-0466 item 7: a unit ticket's budget row from its quality star (1★: a plain ticket, none); one row a whole star from 1½★. */
 const unitRow = (quality: number): Budget | null => (quality < 1.5 ? null : P.tickets.unitBudget[Math.min(P.tickets.unitBudget.length, Math.floor(quality)) - 1] ?? null);
-/** D-0466 item 4: a Material ticket's budget row from its inherent star's whole part. */
-const materialRow = (star: number): Budget => P.tickets.materialBudget[Math.max(1, Math.min(P.tickets.materialBudget.length, Math.floor(star))) - 1]!;
+/** D-0466 item 4: a relic ticket's budget row from its inherent star's whole part. */
+const relicRow = (star: number): Budget => P.tickets.relicBudget[Math.max(1, Math.min(P.tickets.relicBudget.length, Math.floor(star))) - 1]!;
 
 const rollStrength = (r: RngState, row: Budget): Strength => weighted(r, DEALT, k => row.strength[DEALT.indexOf(k)] ?? 0);
 /** A lean's star in its row's range, weight P.tickets.leanStarDecay^steps from the range's low end. */
@@ -111,25 +111,25 @@ export function dealUnitLeans(r: RngState, quality: number): Lean[] {
 }
 
 /**
- * D-0466 items 4, 5: a Material's leans from its inherent star (the budget): Type leans (Trait, kind Type), found-quality leans
- * (Element, Style, Attribute, starred; one per group, the star clamped by the level's cap) and Skill leans (no star).
+ * D-0466 items 4, 5, D-1178: a relic ticket's leans from its inherent star (the budget): Type leans (Trait, kind Type), found-quality leans
+ * (Element, Style, Attribute, starred; one per group) and Skill leans (no star).
  */
-export function dealMaterialLeans(r: RngState, star: number, cap: number): Lean[] {
-  const row = materialRow(star), t = P.tickets, n = weighted(r, row.count, x => x[1])[0], out: Lean[] = [], used = new Set<string>();
+export function dealRelicLeans(r: RngState, star: number): Lean[] {
+  const row = relicRow(star), t = P.tickets, n = weighted(r, row.count, x => x[1])[0], out: Lean[] = [], used = new Set<string>();
   const count = (f: (l: Lean) => boolean): number => out.filter(f).length;
   for (let guard = 0; out.length < n && guard < 60; guard++) {
-    const strength = rollStrength(r, row), g = weighted(r, ['Type', 'quality', 'Skill'] as const, k => t.materialGroups[k] ?? 0);
-    if (g === 'Type' && count(l => l.kind === 'Type') < t.materialPerGroup) {
+    const strength = rollStrength(r, row), g = weighted(r, ['Type', 'quality', 'Skill'] as const, k => t.relicGroups[k] ?? 0);
+    if (g === 'Type' && count(l => l.kind === 'Type') < t.relicPerGroup) {
       const name = pick(r, RELIC_TYPES.filter(x => !used.has(x)));
       used.add(name);
       out.push({ group: 'Trait', kind: 'Type', name, strength });
-    } else if (g === 'quality' && count(l => l.star != null) < t.materialPerGroup) {
+    } else if (g === 'quality' && count(l => l.star != null) < t.relicPerGroup) {
       const left = FOUND_GROUPS.filter(x => !used.has(x));
       if (!left.length) continue;
       const group = pick(r, left);
       used.add(group);
-      out.push({ group, name: pick(r, QUALITY_VALUES[group]), star: Math.min(cap, leanStar(r, row)), strength });
-    } else if (g === 'Skill' && count(l => l.group === 'Skill') < t.materialPerGroup) {
+      out.push({ group, name: pick(r, QUALITY_VALUES[group]), star: leanStar(r, row), strength });
+    } else if (g === 'Skill' && count(l => l.group === 'Skill') < t.relicPerGroup) {
       const name = pick(r, RELIC_SKILLS.filter(x => !used.has(x)));
       used.add(name);
       out.push({ group: 'Skill', name, strength });
@@ -169,14 +169,14 @@ export const starWorth = (star: number): number => unitTicketValue(star) / unitT
 
 /**
  * A ticket's value. A recruit's or a captive's is its star's token worth (D-1094 points 9, 32 (4), 36d: 10 + 22.5 x (star - 1) gold,
- * P.loot.ticketValue; cheap but rare). A Material's (relics.md section 5): the same star line + the value it carries (D-1096 point 28; a
- * Material ticket with none, the loot part of an easy quest at its level, 1 - its gold share, roster/value outsideValue). The Market price and a sale read it.
+ * P.loot.ticketValue; cheap but rare). A relic's (relics.md section 5): the same star line + the value it carries (D-1096 point 28; a
+ * relic ticket with none, the loot part of an easy quest at its level, 1 - its gold share, roster/value outsideValue). The Market price and a sale read it.
  */
 export function ticketValue(t: Pick<Ticket, 'kind' | 'star' | 'level' | 'leans' | 'value'>): number {
-  if (t.kind !== 'material') return unitTicketValue(t.star);
-  return Math.round(unitTicketValue(t.star) + (t.value ?? outsideValue(t.level))); // E-0383 (R76): a Material made outside loot is worth the easy card's loot part, roster/value outsideValue
+  if (t.kind !== 'relic') return unitTicketValue(t.star);
+  return Math.round(unitTicketValue(t.star) + (t.value ?? outsideValue(t.level))); // E-0383 (R76): a relic ticket made outside loot is worth the easy card's loot part, roster/value outsideValue
 }
-/** A plain ticket's value (no leans, a Material at 1★): the least a drop of that kind can cost. */
+/** A plain ticket's value (no leans, a relic at 1★): the least a drop of that kind can cost. */
 export const plainTicketValue = (kind: TicketKind, level: number): number => ticketValue({ kind, star: 1, level, leans: [] });
 
 // ------------------------------------------------------------ words for the screens (both UIs read these; D-0467)
@@ -196,56 +196,53 @@ export function leanIcon(l: Pick<Lean, 'group' | 'name' | 'kind'>): string {
   if (l.group === 'Trait') return l.kind === 'Type' ? TYPE_GLYPH[l.name] ?? '❔' : traitGlyph(l.kind ?? 'body', l.name);
   return qualityGlyph(l.group, l.name);
 }
-/** A lean's icon tile shape (the GUI's group border): skill, battle, trait, found quality, Material Type. */
+/** A lean's icon tile shape (the GUI's group border): skill, battle, trait, found quality, relic Type. */
 export function leanShape(l: Pick<Lean, 'group' | 'name' | 'kind'>): IconShape {
   if (l.group === 'Skill') return (BATTLE_SKILLS as readonly string[]).includes(l.name) ? 'battle' : 'skill';
   if (l.group === 'Trait') return l.kind === 'Type' ? 'type' : 'trait';
   return 'quality';
 }
-/** A lean's group as a tooltip names it: "Skill", "Battle skill", "Race", "Gender", "Body trait", "Material Type", "Skill leaning (no star)", "Element". */
+/** A lean's group as a tooltip names it: "Skill", "Battle skill", "Race", "Gender", "Body trait", "Relic Type", "Skill leaning (no star)", "Element". */
 export function leanGroupLabel(l: Pick<Lean, 'group' | 'name' | 'kind' | 'star'>): string {
   if (l.group === 'Skill') return l.star == null ? 'Skill leaning (no star)' : (BATTLE_SKILLS as readonly string[]).includes(l.name) ? 'Battle skill' : 'Skill';
-  if (l.group === 'Trait') return l.kind === 'Type' ? 'Material Type' : l.kind === 'race' ? 'Race' : l.kind === 'gender' ? 'Gender' : 'Body trait';
+  if (l.group === 'Trait') return l.kind === 'Type' ? 'Relic Type' : l.kind === 'race' ? 'Race' : l.kind === 'gender' ? 'Gender' : 'Body trait';
   return l.group;
 }
 /** A strength's words with its chance: "Probably (75%)" (the badge's tooltip, the key). */
 export const strengthText = (k: Strength): string => `${STRENGTH_WORD[k]} (${Math.round((P.tickets.strength[k] ?? 0) * 100)}%)`;
 /**
  * X2 (E-0127): a lean's tooltip lines, the facts its icon chip stands for: "Skill: Doctor, 4★ or better" / "Guaranteed (100%)",
- * and after the reveal "Hit: landed 4½★, above the floor" or "Missed" (", but the free rolls gave it anyway"). A Material's Type
- * or Skill lean is not rolled at the reveal: it says what it does at the forge.
+ * and after the reveal "Hit: landed 4½★, above the floor" or "Missed" (", but the free rolls gave it anyway").
  */
-export function leanTip(l: Lean | LeanResult, material = false): string[] {
+export function leanTip(l: Lean | LeanResult): string[] {
   const out = [`${leanGroupLabel(l)}: ${leanLabel(l)}${l.star != null ? `, ${STAR_NUM(l.star)} or better` : ''}`, strengthText(l.strength)];
   // D-1102 point 3 (the designer: "still can't hover over skills in unknow menu to know what its STR/DEX alignments are"): a skill lean names its attribute
   if (l.group === 'Skill' && (SKILL_ATTR as Record<string, string>)[l.name]) out.splice(1, 0, `based on ${SKILL_ATTR[l.name as SkillName]} (${ATTR_NAME[SKILL_ATTR[l.name as SkillName]]})`);
   if (!('hit' in l)) return out;
-  if (material && l.kind === 'Type') out.push('For the forge: a Type it suits (the Forge orders it first)');
-  else if (l.hit) out.push(`Hit${l.got != null ? `: landed ${STAR_NUM(l.got)}${l.star != null && l.got > l.star ? ', above the floor' : ', on the floor'}` : ''}`);
+  if (l.hit) out.push(`Hit${l.got != null ? `: landed ${STAR_NUM(l.got)}${l.star != null && l.got > l.star ? ', above the floor' : ', on the floor'}` : ''}`);
   else out.push(`Missed${l.got != null && l.star != null && l.got >= l.star ? ', but the free rolls gave it anyway' : ''}`);
   return out;
 }
-/** A lean as a chip in words (the AI-free words; the tests and the forge's lines read it): "Guaranteed 4★ Doctoring". */
+/** A lean as a chip in words (the AI-free words; the tests read it): "Guaranteed 4★ Doctoring". */
 export const leanText = (l: Lean): string => `${STRENGTH_WORD[l.strength]} ${leanName(l)}`;
 /** X2 text-UI parity: a lean as the CLI prints it, the strength glyph, its words and the icon glyph: "● Guaranteed 4★ Doctor 🩺". */
 export const leanChipText = (l: Lean): string => `${STRENGTH_GLYPH[l.strength]} ${leanText(l)} ${leanIcon(l)}`;
 /** A ticket's leans in one line: "● Guaranteed 4★ Doctor 🩺 · ◕ Probably 3★ Two-handed 🪓"; a plain one says so. */
 export const leansText = (ls: readonly Lean[] | undefined): string => (ls?.length ? ls.map(leanChipText).join(' · ') : 'no leans (everything rolls free)');
-/** A lean after the reveal: "● Guaranteed 4★ Doctor 🩺: yes, 4½★", "◔ Maybe man ♂️: no"; a Material's Type lean names a Type it suits. */
-export function leanResultText(l: LeanResult, material = false): string {
-  if (material && l.kind === 'Type') return `${leanChipText(l)} (for the forge)`;
+/** A lean after the reveal: "● Guaranteed 4★ Doctor 🩺: yes, 4½★", "◔ Maybe man ♂️: no". */
+export function leanResultText(l: LeanResult): string {
   if (!l.hit) return `${leanChipText(l)}: no${l.got != null && l.star != null && l.got >= l.star ? ` (rolled ${STAR_NUM(l.got)} anyway)` : ''}`;
   return `${leanChipText(l)}: yes${l.got != null ? `, ${STAR_NUM(l.got)}${l.star != null && l.got > l.star ? ' (above the floor)' : ''}` : ''}`;
 }
-/** The leans as given with their results, in one line (the reveal output, a unit card and a Material). */
-export const leanResultsText = (ls: readonly LeanResult[] | undefined, material = false): string =>
-  ls?.length ? ls.map(l => leanResultText(l, material)).join(' · ') : 'no leans';
+/** The leans as given with their results, in one line (the reveal output, a unit card and a relic). */
+export const leanResultsText = (ls: readonly LeanResult[] | undefined): string =>
+  ls?.length ? ls.map(l => leanResultText(l)).join(' · ') : 'no leans';
 /** A ticket for every list: its line and its leans as data ("Stranger (recruit) ★★: a drifter [● Guaranteed 2★ Doctor 🩺]"). */
-/** Where an Unknown came from, in words for both UIs ("from the Forge"). */
-export const TICKET_FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize', forge: 'the Forge', captiveMarket: 'the Captive Market', contract: 'a request', faction: 'a faction' }; // D-1122: a faction's free-lane unit or value-lane pull
+/** Where an Unknown came from, in words for both UIs ("from the Inn"). */
+export const TICKET_FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize', captiveMarket: 'the Captive Market', contract: 'a request', faction: 'a faction' }; // D-1122: a faction's free-lane unit or value-lane pull
 export const ticketFrom = (t: Pick<Ticket, 'from'>): string => TICKET_FROM[t.from] ?? t.from;
 export const ticketShown = (t: Pick<Ticket, 'text' | 'leans'> & Partial<Pick<Ticket, 'kind' | 'value'>>): string =>
-  `${t.text}${t.kind === 'material' && t.value != null ? ` (Value ${STAR_NUM(valueStar(t.value))}, ${t.value} gold)` : ''} [${leansText(t.leans)}]`; // relics.md section 1: a Material's Value shows on its ticket
+  `${t.text}${t.kind === 'relic' && t.value != null ? ` (Value ${STAR_NUM(valueStar(t.value))}, ${t.value} gold)` : ''} [${leansText(t.leans)}]`; // relics.md section 1: a relic's Value shows on its ticket
 /**
  * X2 (D-0467): a ticket's flavor line alone, the words after its kind and star prefix ("Stranger 2★: "), shown in italics under
  * the chips. The template line names only Guaranteed leans and the AI's line writes around the given leans, so it never carries a fact the chips lack.

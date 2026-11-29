@@ -286,7 +286,6 @@ const REPORT_LINES: Record<NoteKind, readonly string[]> = {
   request: ['Job done for the client.', 'They paid on time, at least.', "That's the order filled.", "Good. That one's off the list.", 'Another customer happy.'],
   event: ['What a week that was.', 'Did you hear what happened?', 'Strange week, this one.', 'Well, that was something.', 'Everyone was talking about it.'],
   season: ["The season's turning.", "Weather's changing again.", 'New season already?', 'Time goes fast here.', 'Feels different out there.'],
-  forged: ['Look at that piece!', 'That came out really well.', "That's a fine piece of work.", 'Can I hold it?', 'The forge did good work.'],
   rare: ['Did you see the new one?', 'That one looks special.', 'We got lucky there.', "Now that's a find.", "I've got a good feeling about that one."],
 };
 const reportKey = (seed: number, week: number, unit: string): string => `${seed}:${week}:${unit}:report`;

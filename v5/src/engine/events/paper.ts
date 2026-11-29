@@ -85,7 +85,7 @@ export function conditionAnswer(s: GameState, c: ConditionView): string {
       const goods = servedItems(s, e.need).flatMap(i => i.goods), nb = NEED_BUILDING[e.need as keyof typeof NEED_BUILDING];
       return `${nb ? `Served by the ${nb}` : 'Its building is not built'}${goods.length ? `; stock ${stock(goods)}` : ''}.`;
     }
-    case 'marketClosed': return 'Nothing to buy this week; relics, Materials and Unknowns still sell.';
+    case 'marketClosed': return 'Nothing to buy this week; relics and Unknowns still sell.';
     case 'quest': {
       const qs = s.quest.board.filter(q => !e.region || questRegion(q) === e.region);
       if (!e.region) return `Every quest on the board (${qs.length}).`;

@@ -544,7 +544,7 @@ const DEFAULT = {
   // building materials: [good, the building tier that first draws it]; a building draws its own tier's and lower
   materials: [["wood",1],["stone",1],["clay",1],["bricks",2],["iron",2],["planks",2],["furniture",2],["glassware",3],["steel",3],["rugs",3],["velvet",3],["machinery",4],["luxury furniture",4]],
   // FT-048 (D-1103 points 566, 594; Claude's lines, D-1136): no "a or b". A cost pays its WP in EVERY material its line lists for the
-  // cost's half-tier, split evenly. Yard: the gatherers; Works: every other production building, the Forge, the Arsenal, the Warehouse;
+  // cost's half-tier, split evenly. Yard: the gatherers; Works: every other production building, the Arsenal, the Warehouse;
   // Halls (buildings: null): every other building.
   // D-1165 (D-1103 points 661-668): every upgrade is a half-tier, T1 T1.5 T2 T2.5 T3 T3.5 T4 T4.5 (the designer: "the "1.5" means its
   // intended to be purchased closer to after you are settled at that tier. the T2 means its purchase at initial T2"; "in General TX should
@@ -555,7 +555,7 @@ const DEFAULT = {
   materialLines: {
     Yard: {buildings: ["Farm", "Pasture", "Hunter's Lodge", "Work Yard", "Mine"],
       halves: [["wood"], ["clay","stone"], ["planks"], ["planks","bricks"], ["bricks","iron"], ["steel","glassware"], ["steel"], ["machinery","steel"]]},
-    Works: {buildings: ["Workshop", "Tailor", "Smithy", "Alchemy Lab", "Apothecary", "Kitchen", "Brewery", "Shrine", "Laboratory", "Scriptorium", "Atelier", "Forge", "Arsenal", "Warehouse"],
+    Works: {buildings: ["Workshop", "Tailor", "Smithy", "Alchemy Lab", "Apothecary", "Kitchen", "Brewery", "Shrine", "Laboratory", "Scriptorium", "Atelier", "Arsenal", "Warehouse"],
       // D-1103 point 677 (the designer: "pls change so iron is a T2.5 goods not a T2 goods" ... "for research"): T2 pays planks only, iron from T2.5
       halves: [["wood"], ["wood","stone"], ["planks"], ["bricks","iron"], ["bricks","furniture"], ["steel","glassware"], ["steel","glassware"], ["machinery","glassware"]]},
     Halls: {buildings: null,
@@ -635,7 +635,7 @@ const DEFAULT = {
   }
   cons += `<div class="sub">Building materials</div><div class="bld"><div class="bld-h"><h3>Construction</h3><small>a building draws its tier's and lower</small></div>` +
     [1, 2, 3, 4].map(t => { const gs = MATERIALS.filter(x => x[1] === t).map(x => x[0]); return trow("T" + t, gs.map(g => chip(g)).join(""), new Set(gs)); }).join("") + `</div>`;
-  cons += `<p class="gnote">No toggles, by design: the Market, Forge, Warehouse and Prison; the Arsenal packs battle items instead (bombs, scrolls, poisons, bandages and more, as built); the Dormitory serves Quarters.</p>`;
+  cons += `<p class="gnote">No toggles, by design: the Market, Warehouse and Prison; the Arsenal packs battle items instead (bombs, scrolls, poisons, bandages and more, as built); the Dormitory serves Quarters.</p>`;
   document.getElementById("chain-consume").innerHTML = cons;
 
   // checks
@@ -780,9 +780,8 @@ const BLD = [
       "Each Trainer works at the skill it teaches (10 skill XP a point of its work) and teaches only up to its own level; the trainee's home Job idles."],
     ["Training Pit", "settled", [["Trainer", "Intimidation; works at the skill it teaches (Obedience on Intimidation); mercs only", 2, "slot 2 at T3"]], "one captive or thrall trainee", null, [], "",
       "Captives and thralls never learn Intimidation."],
-    ["Market", "settled", [], "buy goods", null, [], "", "No Job, no toggles, no Effectiveness (D-1122). Goods only, in any amount (FT-049, D-1138): each stall upgrade opens one goods family's tier (Food and Drink, Materials, Cloth and Remedies, Arts and Rites). Selling relics, thralls and Materials always works."],
-    ["Contracts Office", "draft", [], "a board of offers a week", null, [], "", "Supply, Merc loan and Relic buyer offers (D-0405); each tier step adds offers, dearer goods and the other kinds. No Job; its Effectiveness raises what the offers pay."],
-    ["Forge", "settled", [["Forger", "the ordered Type's skill (forge.md rule 2)", 1]], "one Material place", null, [["Master's Bench", 2], ["Pattern Library", 3], ["Master Forge", 4]], "", "A Material with an order and a Forger at work make one relic as the week ends. No toggles: each tier's named upgrade raises its work for good."],
+    ["Market", "settled", [], "buy goods", null, [], "", "No Job, no toggles, no Effectiveness (D-1122). Goods only, in any amount (FT-049, D-1138): each stall upgrade opens one goods family's tier (Food and Drink, Materials, Cloth and Remedies, Arts and Rites). Selling relics and thralls always works."],
+    ["Contracts Office", "draft", [], "a board of offers a week", null, [], "", "Supply and Merc loan offers (D-0405; D-1178: no relic offers); each tier step adds offers, dearer goods and the other kinds. No Job; its Effectiveness raises what the offers pay."],
     ["Warehouse", "settled", [], "the Inventory", null, [["Combinator", 3]], "", "No Job; its effectiveness divides every decay rate (x 1/E). The Combinator combines two loose relics into one, for gold."],
     ["Embassy", "draft", [["Envoy", "Negotiation", 0, "at most half the factions"]], "favour tiles", null, [], "", "Its tiles make favour, one tile set to each faction it lobbies; workers, Effectiveness, tiers, gold levels and Auto as at any workshop. Building it opens factions (D-1122)."],
   ]],

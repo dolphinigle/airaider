@@ -275,7 +275,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     steps: [s('Map Room', 'Pins, string and tired scouts.'), s('Strategy Hall', 'A sand table of the whole region.'), s('High Command', 'Messengers come and go all day.')],
     card: 'Richer quests', items: { 'Medium quests': 'Medium Quests', 'Reward targeting': 'Scout Reports', 'Hard quests': 'Hard Quests', 'Nightmare quests': 'Nightmare Quests', 'Super lean': 'Spymaster' },
     // D-0804, D-0991 (the Quest Rework's ladder): the upgrades that add cards to the board; D-0940: the one that opens quests for three
-    specials: { 'Medium quests': "the board holds four quests, two easy and two medium (War Room tier 2)", 'Reward targeting': 'choose what quests pay (gold, relic, captive or material)', 'Hard quests': "adds the week's hard quest: one easy, two medium and one hard", 'Super lean': 'a ticked reward kind weighs 5x in the loot instead of 3x', 'Nightmare quests': 'adds a nightmare quest, the richest, that stays on the board up to 4 weeks (one try, a new one once a squad is sent), and a second hard quest in place of a medium: five quests in all' },
+    specials: { 'Medium quests': "the board holds four quests, two easy and two medium (War Room tier 2)", 'Reward targeting': 'choose what quests pay (gold, goods, recruits or captives)', 'Hard quests': "adds the week's hard quest: one easy, two medium and one hard", 'Super lean': 'a ticked reward kind weighs 5x in the loot instead of 3x', 'Nightmare quests': 'adds a nightmare quest, the richest, that stays on the board up to 4 weeks (one try, a new one once a squad is sent), and a second hard quest in place of a medium: five quests in all' },
   },
   Market: {
     icon: '🛒', gold: 'Louder Criers', role: 'Goods for sale, as many as you want; each stall upgrade opens more goods.', build: 'A stall and an awning.', // D-1122: no Trader, no toggles; D-1138: goods only
@@ -297,13 +297,6 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🎯', gold: 'Harder Drills', role: 'Trainers teach one merc the skills they hold, up to their own level.', build: 'Posts, dummies and a yard.',
     steps: [s('Drill Yard', 'Lines painted in the dust.'), s('Fencing School', 'Masters with long memories.'), s('War Academy', 'Veterans teach the next war.')],
     card: 'Teaches skills', items: { 'Trainer slot': 'Second Trainer', Manuals: 'Manuals', 'Armed Drills': 'Armed Drills', 'Steel Drills': 'Steel Drills' },
-  },
-  // D-0802, D-0803: the Forge holds every craft (a smith, a tailor, a cook, a scholar works there by the ordered Type); no toggles:
-  // one named upgrade a tier, bought for good
-  Forge: {
-    icon: '🔨', gold: 'Steadier Hands', role: 'One Forger turns a Material into a relic as the week ends, by the craft the relic Type needs.', build: 'A long bench, a hearth and good light.',
-    steps: [s('Workroom', 'Tools of every trade on the walls.'), s("Masters' Hall", 'Apprentices hand over what is needed.'), s('Masterworks', 'Patrons come to watch the work.')],
-    card: 'Relics from Materials · one Forger', items: { "Master's Bench": "Master's Bench", 'Pattern Library': 'Pattern Library', 'Master Forge': 'Master Forge' },
   },
   // D-0968: the Warehouse, no staff: its tiers raise the effectiveness that slows decay; the Combinator at tier 3, Guild Vaults at tier 4
   Warehouse: {

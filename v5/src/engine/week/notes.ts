@@ -17,18 +17,18 @@ import { findMerc, hash } from '../util';
 /** How notable each kind is (higher first): a death or a leaving, a level-up, a held one, an injury, a Prestige rung, a find, a
  *  rich quest, a skill up, the quest's result, a newcomer, a building, a need gone short, a big Morale swing, then the plain weeks. */
 const NOTE_RANK: Record<NoteKind, number> = {
-  death: 100, left: 95, leveled: 90, rare: 88, demoted: 86, held: 85, hurt: 80, rung: 75, healed: 72, ticket: 70, forged: 66, rich: 65, event: 62, skill: 60, win: 55, loss: 55,
+  death: 100, left: 95, leveled: 90, rare: 88, demoted: 86, held: 85, hurt: 80, rung: 75, healed: 72, ticket: 70, rich: 65, event: 62, skill: 60, win: 55, loss: 55,
   request: 54, newcomer: 50, built: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, season: 21, lesson: 20, loan: 18, patient: 16,
-  idle: 12, work: 10, // D-0629, D-0630: shortage, runout, request, event, season (just above the plain weeks), forged, rare
+  idle: 12, work: 10, // D-0629, D-0630: shortage, runout, request, event, season (just above the plain weeks), rare
 };
 /** the plain weeks' top rank: a third speaker only when its note ranks above it */
 const PLAIN = NOTE_RANK.lesson;
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'pulled back from', wipe: 'barely lived through', failed: 'failed' };
-// E-0218 G (the designer: "dont mention "ticket" on dialogues etc."): a find in the player's words; the material as the Unknowns screen names it
-const KIND_WORDS: Record<Ticket['kind'], string> = { recruit: 'potential recruit', captive: 'captive', material: 'unidentified material' };
+// E-0218 G (the designer: "dont mention "ticket" on dialogues etc."): a find in the player's words; the relic as the Unknowns screen names it
+const KIND_WORDS: Record<Ticket['kind'], string> = { recruit: 'potential recruit', captive: 'captive', relic: 'unidentified relic' };
 /** D-0630 (the designer: "by rare recurit its probably like talented, for captive probably valuable?"): how good a find is, by kind and
  *  star, in plain words: under 3★, under P.ai.rareStar, rare */
-const GRADE: Record<Ticket['kind'], [string, string, string]> = { recruit: ['promising', 'talented', 'a rare talent'], captive: ['worth a little', 'valuable', 'worth a fortune'], material: ['odd', 'fine', 'rare'] };
+const GRADE: Record<Ticket['kind'], [string, string, string]> = { recruit: ['promising', 'talented', 'a rare talent'], captive: ['worth a little', 'valuable', 'worth a fortune'], relic: ['odd', 'fine', 'rare'] };
 const grade = (kind: Ticket['kind'], star: number): string => GRADE[kind][star >= P.ai.rareStar ? 2 : star >= 3 ? 1 : 0];
 const rare = (star: number): boolean => star >= P.ai.rareStar;
 /** "found a talented potential recruit", "took a valuable captive", "found a rare talent, a potential recruit" */
@@ -102,9 +102,6 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   // D-0630: finds met at the Inn or bought at the Market this week (a quest's are above)
   const shop = s.roster.tickets.filter(t => t.week === r.week && (t.from === 'inn' || t.from === 'market')).sort((a, b) => b.star - a.star)[0];
   if (shop && shop.star >= 3) raw.push({ kind: rare(shop.star) ? 'rare' : 'ticket', why: `${findWords(shop.kind, shop.star, shop.from === 'inn' ? 'heard of' : 'bought')} ${shop.from === 'inn' ? 'at the Inn' : 'at the Market'}`, who: all });
-  // D-0630: a relic forged this week at the rare star, the smith first
-  const forged = s.roster.relics.filter(x => x.forged?.week === r.week && rare(x.craftsmanship)).sort((a, b) => b.craftsmanship - a.craftsmanship)[0];
-  if (forged) raw.push({ kind: 'forged', why: `saw a fine ${(forged.subtype ?? forged.type).toLowerCase()} forged, ${forged.name}`, who: [...(forged.forged?.by && findMerc(s, forged.forged.by) ? [forged.forged.by] : []), ...all.filter(id => id !== forged.forged?.by)] });
   // D-0629: a good the base needed ran out; D-0630: one that runs out in a week or two at this week's use and making
   const out = [...new Set(evs.flatMap(e => (e.t === 'shortage' ? [e.good.split('/')[0]!] : [])))][0];
   if (out) raw.push({ kind: 'shortage', why: `saw the company run out of ${out}`, who: all });

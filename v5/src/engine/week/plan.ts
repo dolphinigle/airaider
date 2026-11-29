@@ -13,7 +13,7 @@ import { hungerPreview, idleUnits, previewWeek, unmetText } from './index';
 import { tileWastes } from './views';
 import { NEED_BUILDING } from '../data';
 import { P } from '../params';
-import { forgeNote, lockText, maxHp, wardWarning } from '../roster';
+import { lockText, maxHp, wardWarning } from '../roster';
 import { calendarView } from '../calendar';
 import { allUnits, findUnit } from '../util';
 import { TORTURE, controlView, controlWarning, levelsLost, manpowerOver, overWarning } from '../base/manpower';
@@ -24,7 +24,7 @@ export interface PlanRow { unit: string; name: string; thrall: boolean; kind: Pl
 /** Where a warning is fixed: the screen to open (and its id, a building's name). The UIs match it to the listed `open` choice. */
 export interface PlanFix { screen: ScreenName; id?: string; label: string }
 /** What a warning is about, for the GUI's alert cards (the same facts as `text`, as data: D-0467). */
-export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'forge' | 'control' | 'forecast' | 'idle' | 'unstaffed' | 'short' | 'lesson' | 'trainer' | 'squad' | 'offers' | 'prestige' | 'manpower' | 'ward' | 'tiles';
+export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'control' | 'forecast' | 'idle' | 'unstaffed' | 'short' | 'lesson' | 'trainer' | 'squad' | 'offers' | 'prestige' | 'manpower' | 'ward' | 'tiles';
 /**
  * A warning: its sentence (`text`, both UIs' words) and the same facts as fields: `units` the unit ids involved, `need` and
  * `building`, `goods` short goods with have and need, `n` of `of` (a hunger streak of the leave ladder, a squad of its size, open
@@ -80,8 +80,6 @@ export function weekPlan(s: GameState): WeekPlan {
   }
   const ward = wardWarning(s); // D-0857 point 7: the captive converts (or is done) with no free cell or room: it waits locked
   if (ward) warnings.push({ text: ward, fix: { screen: 'pens', label: 'Open the Pens' }, kind: 'ward', building: "Captive Yard" });
-  const forge = forgeNote(s); // D-0802: a Material and no Forger, a Forger and no Material, too little gold: nothing made
-  if (forge) warnings.push({ text: forge, fix: { screen: 'forge', label: 'Open the Forge' }, kind: 'forge', building: 'Forge' });
   // D-1063: the thralls' Defiance over Control this week as planned (too few Thrall masters home): every thrall's Terror falls to the share
   const underHeld = controlWarning(s);
   if (underHeld) { const v = controlView(s); warnings.push({ text: underHeld, fix: { screen: 'building', id: TORTURE, label: `Open ${TORTURE}` }, kind: 'control', building: TORTURE, n: Math.round(v.control * 10) / 10, of: Math.round(v.defiance * 10) / 10 }); }

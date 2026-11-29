@@ -7,12 +7,12 @@ import type { HazardKind, PrizeHold } from './locations';
 
 export type { HazardKind, PrizeHold } from './locations';
 
-/** A loot piece's prize kind (point 215: gold, a loot box, a recruit, captive or Material ticket, goods, a valuable item). */
+/** A loot piece's prize kind (point 215: gold, a loot box, a recruit, captive or relic ticket, goods, a valuable item). */
 export function prizeKind(d: Drop): PrizeHold {
   switch (d.kind) {
     case 'box': return 'lootbox';
     case 'goods': return 'goods';
-    case 'ticket': return d.ticket.kind === 'captive' ? 'captive' : d.ticket.kind === 'material' ? 'material' : 'recruit';
+    case 'ticket': return d.ticket.kind === 'captive' ? 'captive' : d.ticket.kind === 'relic' ? 'relic' : 'recruit';
     case 'item': return 'item';
   }
 }

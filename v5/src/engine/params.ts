@@ -82,22 +82,15 @@ export const P = {
     leeway: 1.75,            // Claude's (D-1094 point 32 (6): "if table says training is 4.5 weeks, maybe give 8 weeks"): a request stands its training weeks at its row x this, rounded up
     reroll: 10, // balance-numbers.md "loot": a reroll is a formality price: D-1066's tile base, a Lv 1 merc's week (1 base WP x WP_TO_GOLD)
     minLevel: 2,             // Claude's: the slider's lowest asked level (Lv 1 asks nothing: every skill starts there)
-    // relics.md section 6 (D-1096 point 15, the designer: "1.25x for easy, 1.5x for normal, 2x for hard, 2.5x for nightmare"): the relic
-    // request pays the relic's whole price x this x (1 + the Hall's Effectiveness, Claude's)
-    relicMult: { easy: 1.25, medium: 1.5, hard: 2, nightmare: 2.5 } as Record<string, number>,
   },
 
-  // ------------------------------------------------------------ relics: value, Craftsmanship (D-1096; design/relics.md)
+  // ------------------------------------------------------------ relics: value and qualities (D-1096, D-1178; design/relics.md)
   relic: {
     // relics.md section 1 (D-1096 points 45, 51; D-1099 point 9): the value at each Value star's row, 1★ to 5★: the easy quest's whole reward
-    // at Lv 1, 6, 11, 16 (the key table's tier rows) and, at 5★, a whole nightmare quest's gold (its gold half) at Lv 21. A Material's Value
+    // at Lv 1, 6, 11, 16 (the key table's tier rows) and, at 5★, a whole nightmare quest's gold (its gold half) at Lv 21. A relic's Value
     // star is the highest whose row its value reaches (1★ at least). Written by tools/balance-apply.mjs from the paper's quest() (writes.mjs)
     valueRows: [22, 166, 387, 804, 8014] as number[], // D-1096 point 51, D-1099 points 9 and 26, E-0383 (R75, Claude's reading): a Value star's row: the easy quest's whole reward at Lv 1 / 6 / 11 / 16, and 5★ a full nightmare reward at Lv 21, its whole budget (the paper's quest()); was [18, 135, 315, 655, 6569]
-    pickCut: 0.1,            // relics.md section 2 (D-1096 point 52, the designer's starting number): each forging pick cuts the value by this, multiplicative
-    extraQuality: 0.05,      // relics.md section 2 (D-1096 point 55): forging's only randomness, the chance of one more rolled quality
-    // D-1099 point 12 (the designer: "forge upgrades should give relics extra percentage value but very small (like 10% when fuly upgraded)"):
-    // a forged relic's value x (1 + this x the share of the Forge's upgrades bought), +10% with every upgrade (spread evenly, Claude's reading)
-    forgeUpgradeValue: 0.1,
+    foundCount: [50, 50],    // relics.md section 1 (E-0103 mock): a relic's found qualities (Element, Style, Attribute), 1 / 2 (weights; at least its applied quality leans); stars on the one curve from 1★ (D-0464), plus one Skill quality
     valueBonus: 0.03,        // relics.md section 4 (D-1096 point 14; linear below 5★, Claude's): a relic's effect x (1 + this a Value star), x1.15 at 5★
   },
 
@@ -150,7 +143,7 @@ export const P = {
     paperWeeks: 6,           // D-1103 point 468: the paper's "Coming up" covers the next 6 weeks
     // D-0406 weights per type (scarier is rarer): the roll picks a type by these, then a target by fit. D-1126 (point 478): Foul Weather's
     // 3 goes to the regional dangers and the Quest Boon's 3 to the regional boons; the free Unknown's 1.5 joins the free recruit's 2 as the
-    // three free tickets' 3.5 (recruit, Material, captive, picked by fit); the Merchant's and Caravan's Market-good 4 is cut with them,
+    // three free tickets' 3.5 (recruit, relic, captive, picked by fit); the Merchant's and Caravan's Market-good 4 is cut with them,
     // Refugees taking the Caravan's half (2). D-1129 (balance.md R110, the "events" block): the new shapes on D-0406's own star scheme, a
     // type's weight x 3/8 a star (1★ 8 -> 2★ 3) from its family's plain row: -100% (3★) and +100% (3★) 8 x (3/8)² = 1.125, the 4½★
     // catastrophe 8 x (3/8)^3.5 = 0.258, the rarer tickets 3.5 x 3/8 (3★) and 3.5 x (3/8)² (4★); was the good +100% one step under (0.42)
@@ -263,7 +256,7 @@ export const P = {
     needStanding: 0, // balance-numbers.md "morale": Morale IS the WP spent on it, so an empty Morale building gives none; was 1
     // building mods (D-0302; balance.md "Work output"): they add up, then multiply the workers' sum. D-0639, D-0643: the toggles carry the bulk
     // balance-numbers.md "The target split over the sources": a tier step +10% each, T1 to T4 (the T1 step is a building's Fittings
-    // upgrade, tree.ts STEP1_NODE; 10 / 20 / 30 / 40% by tier). Was 0.05 on T2-T4 (D-0643). The Forge keeps its own (P.forge.tierStepMod)
+    // upgrade, tree.ts STEP1_NODE; 10 / 20 / 30 / 40% by tier). Was 0.05 on T2-T4 (D-0643). (D-1178: the Forge, which kept its own, is gone)
     tierStepMod: 0.1,
     // D-1023, D-1024: a running toggle's NET Effectiveness by its step's tier T2 / T3 / T4 (its own tier the lowest step, each step up
     // +10%; one step a tier, raised with the -/+ bar once the building's supplies upgrade of that tier is bought, tree.ts TOGGLE_LIFT).
@@ -344,10 +337,9 @@ export const P = {
     // balance.md: a building's Build node tier is its intro tier: the tier of its starting good by default (need, Prestige and
     // quest buildings 1); these are the stated exceptions.
     buildTier: {
-      Forge: 2, // D-1099 point 19 (the designer): the Forge moves to tier 2, where the relic slots open
       // D-1103 points 526, 547, 548 (D-1136): every production building opens at T1 but the Laboratory at T3, as its card's `opens` says (tree.ts buildTier); the Smithy and the Shrine were 3 (D-1009)
       // D-1103 point 311: the Warehouse is tier 1 (was 2, D-0968), so the items a quest brings home can be used from the start
-      // D-0802, D-0803: the Forge builds with the tier-3 price (the balancer sets when it is first reached) // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
+      // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
       // D-1170 (D-1103 point 678, the designer: "captive buildings all of them should be dropped down to T1." / "except training pit"): the
       // Prison, Torture Chamber, Captive Yard, Thrall Mess, Discipline Yard and Captive Market open at T1 (were 2; D-1068's Captive Market at
       // the tier-2 price); the Training Pit stays 2; the Broker's Hall keeps its card's T2 (D-1160)
@@ -477,8 +469,8 @@ export const P = {
       ] as [number, number][],
       firstStar: 4,            // D-1103 point 327 (the designer: "the FIRST recruit ticket reward should be a 4*, after that it can decrease again. this is to make player get the early dopamine"); was 3 (D-0366)
       cycle: ['item', 'item', 'item', 'prize'] as ('item' | 'prize')[], // D-0976: the three small rungs pay a consumable each (was gold, goods, gold: D-0426 item 4), then a prize
-      // D-0426 item 4: the n-th prize rung pays prizes[n % 3]. D-1027: the first relic prize is a relic, the later ones a Material at the
-      // prize's star (a relic while no Forge stands). A captive pays a recruit while no pens stand (D-0428)
+      // D-0426 item 4: the n-th prize rung pays prizes[n % 3]. D-1027, D-1178: the first relic prize is a finished relic, the later ones a
+      // relic Unknown at the prize's star. A captive pays a recruit while no pens stand (D-0428)
       prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[],
       recruitTickets: 2,     // D-1028 ("first two tickets should be both recruits"): the first this many unit tickets the ladder pays are recruits, rung 0's counted (so the first captive prize is a recruit)
       // D-1099 point 4 ("add a few new prestige tiers to smooth out the tiers rewarding loot boxes of various rarties and values ... not too
@@ -543,7 +535,7 @@ export const P = {
         // point 669): the half boundary by purchase length keeps the paper's game at Lv 21 by week 955, so the ladder keeps its 319 rungs
         [318, 'item:skillXp:random:1'],
       ] as [number, string][],
-      prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's or a Material's); +½★ each full round of the prizes, up to 4★
+      prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's or a relic ticket's); +½★ each full round of the prizes, up to 4★
     },
     // D-0629 (the designer: "for prestige one do comment on WHAT prestige tier it is up. if its unnamed you should name them"): the
     // company's standing by rungs paid, lowest to highest: [rungs paid at least, name]. Bands from the ladder's pace (E-0260's
@@ -551,7 +543,7 @@ export const P = {
     standings: [[0, 'Nobodies'], [1, 'A Name in the Village'], [3, 'Known in the Valley'], [6, 'Talk of the Town'], [10, 'A Respected Company'],
       [14, 'A Famed Company'], [19, 'Renowned Across the Realm'], [25, 'Feared and Honoured'], [31, 'Legends'], [37, 'Living Legends']] as [number, string][],
     bonusShare: 0.2,         // D-0300: the unique bonus = 20% × max × x / (x + k)
-    bonusK: { Library: 551, Colosseum: 2, Armory: 2, Museum: 2, Garden: 102, 'Guild Hall': 100 } as Record<string, number>, // sketch: k ≈ the stat around week 120 from balance.md's walk (Prestige in use ~600, goods made ~30 WP/wk, ~100 quests won, relic Craftsmanship ~2)
+    bonusK: { Library: 551, Colosseum: 2, Armory: 2, Museum: 2, Garden: 102, 'Guild Hall': 100 } as Record<string, number>, // sketch: k ≈ the stat around week 120 from balance.md's walk (Prestige in use ~600, goods made ~30 WP/wk, ~100 quests won, relic star in rooms and cells ~2, D-1178)
     // D-0813, D-0815: the overall manpower limit (mercs + base.thrallHousing x thralls) = base + the manpower of every ladder rung paid
     // (ladder.rungs; never falls). `base` is the limit before any rung, the balancer's with the rungs (the key table's Lv 1 manpower is 3;
     // 8 is D-0847's, E-0355: rooms pace the opening, the limit the mid-game).
@@ -625,7 +617,7 @@ export const P = {
     // D-1112: a down deals one fixed star: the highest whose fee is at most this x (1 - 1/mult) of the quest's whole reward (easy 29%, medium
     // 33%, hard 37%, nightmare 40%: two thirds of a won quest's profit share)
     injuryCapShare: 0.6666666666666666, // balance-numbers.md "misc": INJURY_CAP_SHARE (D-1112)
-    ladderStop: [[1, 0.5], [1.5, 0.6], [2, 0.7], [2.5, 0.52], [3, 0.7], [3.5, 0.75], [4, 0.8], [4.5, 0.85], [5, 1]] as [number, number][], // D-0304 / balance.md (v4): stop chance per step; D-0466 item 8: a Material's inherent star only (units have no ladder)
+    ladderStop: [[1, 0.5], [1.5, 0.6], [2, 0.7], [2.5, 0.52], [3, 0.7], [3.5, 0.75], [4, 0.8], [4.5, 0.85], [5, 1]] as [number, number][], // D-0304 / balance.md (v4): stop chance per step; D-0466 item 8: unused since relics.md (no ladder)
     levelStarCap: [[5, 1], [7, 1.5], [9, 2], [11, 2.5], [13, 3], [15, 3.5], [17, 4], [19, 4.5], [999, 5]] as [number, number][], // D-0299/D-0304: level ≤ n → max quality star
     veryLooksChance: 0.25,   // sketch: a Looks body trait is the Very step (±2 CHA) this often
     moveDeal: 3,             // D-0556 item 13a, D-1109: the engine deals three abilities from the class's merc pool (CLASS_ABILITIES); one is picked
@@ -638,7 +630,6 @@ export const P = {
     // D-1138 (FT-049): the stall sells goods only, in any amount (base/stall.ts): the standing quantity, the week's wares, the plain Unknown's
     // chance and the Unknown markup are gone (marketStandingQty, marketGoodsQty, marketItemQty, marketNeedFrom, marketTicket, marketOwnGoods,
     // start.marketWares, quest.marketMarkup)
-    forgeMaterial: 1,        // D-0797, D-0802: Material Unknowns that join the Unknowns when the Forge is built (once a game)
   },
 
   // ------------------------------------------------------------ Skill Star-up (D-0308, D-0468; readings D-0474; roster/starup.ts; mercs.md "Skill Star-up")
@@ -653,29 +644,14 @@ export const P = {
     wpGrowth: 1.6,           // D-0474: the same rise for the goods (4 WP of wood to 1½★ … 107 WP of iron or clay to 5★)
   },
 
-  // ------------------------------------------------------------ the relic forge (D-0427, forge.md; placeholders from the E-0103 mock for the balancer)
-  forge: {
-    foundCount: [50, 50],    // forge.md rule 1 (E-0103 mock): a Material's found qualities (Element, Style, Attribute), 1 / 2 (weights; at least its applied quality leans); stars on the one curve from 1★ (D-0464). relics.md: plus one Skill quality
-    upgradeMod: 0.25,        // D-0803: each named Forge upgrade (one a tier, bought for good, no goods drawn) adds this to the Forge's mods
-    tierStepMod: 0.05,       // D-0643, kept (balance-numbers.md "Buildings with no toggles": the Forge keeps its own Effectiveness): each Forge tier step T2-T4. No T1 step
-    traitCount: [40, 45, 15], // forge.md rule 6, moved to the Material's roll (relics.md section 1, Claude's reading of D-1096 point 55): 0 / 1 / 2 traits (weights)
-    // forge.md rule 6 (E-0103 mock): trait weights and mild effects. slot: slot-score points; prestige: Prestige while placed;
-    // morale: Morale to its room's merc; terror: Terror to its cell's thrall (D-1063; a trait without one gives its morale); sell: price factor. Warding's "carrier hurt a little less" is not built with the
-    // relic's bonus (a fight-side change, D-0431 leaves it open); it still counts as Sturdy's half point (Claude's reading)
-    traits: {
-      Sturdy: { weight: 30, slot: 0.5 }, Gleaming: { weight: 25, prestige: 1 }, Blessed: { weight: 20, morale: 1.9, terror: 1.01 }, // balance-numbers.md "misc": old Morale points x1.9 (half a tier-1 item's Morale); on a cell relic the same rule in Terror, x1.01 (half a tier-1 dread item's Terror; D-1063: the cell relic mirrors the room relic); was { weight: 20, morale: 1.9, terror: 0.95 }
-      Heirloom: { weight: 15, sell: 1.5 }, Warding: { weight: 10, slot: 0.5 }, Storied: { weight: 6, slot: 1 },
-    } as Record<string, { weight: number; slot?: number; prestige?: number; morale?: number; terror?: number; sell?: number }>,
-  },
-
-  // ------------------------------------------------------------ Type-gated relic slots (D-0427, forge.md rule 10; readings D-0431; D-1022: no equipped slot)
+  // ------------------------------------------------------------ Type-gated relic slots (D-0427, D-1178; readings D-0431; D-1022: no equipped slot)
   slots: {
     // D-0431 (Claude's reading), D-0589: a room's or cell's slot asks exactly one Type, dealt from its kind's list from s.rng when the unit
-    // is made. relics.md section 10 (D-1136): a merc's room any of the nine (the AI's pick to fit the merc is D-0589's), a thrall's cell
-    // Metalwork or Wearable (restraints or clothes); a building's slot asks its table Type (data SLOT_TYPE), not dealt
+    // is made. D-1178: a merc's room one of Furniture, Artwork, Literature, Baubles or Clothing, a thrall's cell Metalwork, Clothing or
+    // Furniture; a building's slot asks its table Type (data SLOT_TYPE), not dealt
     askTypes: {
-      room: ['Furniture', 'Wearable', 'Metalwork', 'Curio', 'Medicine', 'Food', 'Drink', 'Literature', 'Artwork'],
-      cell: ['Metalwork', 'Wearable'],
+      room: ['Furniture', 'Artwork', 'Literature', 'Baubles', 'Clothing'],
+      cell: ['Metalwork', 'Clothing', 'Furniture'],
     } as Record<'room' | 'cell', readonly string[]>,
     // D-1022 (was the equipped relic's, D-0431): a room's (cell's) relic's Skill quality raises that skill's working level on its
     // unit (a skill it holds; Combat: Melee and Ranged, Magic: Magic and Spirit, D-0561 item 12) by this a star; an Attribute quality
@@ -687,7 +663,7 @@ export const P = {
     buildingWantGroups: ['Element', 'Skill', 'Attribute', 'Value'] as readonly ('Element' | 'Skill' | 'Attribute' | 'Value')[],
   },
 
-  // ------------------------------------------------------------ tickets: one system for Strangers, captives and Materials (D-0466, D-0464, D-0467; roster/tickets.ts)
+  // ------------------------------------------------------------ tickets: one system for Strangers, captives and relics (D-0466, D-0464, D-0467; roster/tickets.ts)
   // Every number a placeholder for the balancer (D-0321); the budgets, groups and star ranges are the E-0127 mock's (the designer played
   // it: "ok its good. go and implement").
   tickets: {
@@ -704,9 +680,8 @@ export const P = {
       { count: [[1, 20], [2, 50], [3, 30]], strength: [4, 4, 2], star: [3, 4.5] },
       { count: [[2, 45], [3, 40], [4, 15]], strength: [5, 3, 2], star: [3.5, 5] },
     ] as { count: [number, number][]; strength: [number, number, number]; star: [number, number] }[],
-    // D-0466 item 4 (E-0127 mock tiers): a Material ticket's lean budget by its inherent star's tier (whole star, 1 to 5); quality-lean stars
-    // are clamped by its level's cap (D-0299)
-    materialBudget: [
+    // D-0466 item 4 (E-0127 mock tiers), D-1178: a relic ticket's lean budget by its inherent star's tier (whole star, 1 to 5)
+    relicBudget: [
       { count: [[0, 40], [1, 45], [2, 15]], strength: [1, 3, 6], star: [1.5, 2.5] },
       { count: [[1, 50], [2, 40], [3, 10]], strength: [2, 4, 4], star: [1.5, 3] },
       { count: [[1, 30], [2, 45], [3, 25]], strength: [3, 4, 3], star: [2, 3.5] },
@@ -717,11 +692,11 @@ export const P = {
     skillShare: 0.62,        // E-0127 mock: a unit lean is a Skill lean this often, else a Trait lean
     battleShare: 0.35,       // E-0127 mock: a Skill lean is a battle skill this often (D-0585: at most two combat-skill leans: a merc holds 0, 1 or 2)
     traitKinds: { race: 4, gender: 3, body: 3 } as Record<'race' | 'gender' | 'body', number>, // E-0127 mock: a Trait lean's kind (a body lean never on the Looks axis: Claude's reading)
-    materialGroups: { Type: 35, quality: 40, Skill: 25 } as Record<'Type' | 'quality' | 'Skill', number>, // E-0127 mock: a Material lean's group
-    materialPerGroup: 2,     // E-0127 mock: at most two Type leans, two found-quality leans (one per group), two Skill leans
+    relicGroups: { Type: 35, quality: 40, Skill: 25 } as Record<'Type' | 'quality' | 'Skill', number>, // E-0127 mock: a relic ticket lean's group
+    relicPerGroup: 2,        // E-0127 mock: at most two Type leans, two found-quality leans (one per group), two Skill leans
     extraLean: 0.5,          // D-0466 item 4: a unit ticket's computed star: the best starred lean's 1 + (★ − 1) × its chance, + ½★ per further Guaranteed or Probably lean, cap 5★
     // D-0466 item 4 (Claude's reading): a ticket's value = R(base★, L) + R(1★, L) × Σ chance × worth; a starred lean's worth is R(★)/R(1★) − 1,
-    // an unstarred lean's this (the E-0127 mock's trait lean was half its base). base★: a Material's inherent star, a unit's 1★
+    // an unstarred lean's this (the E-0127 mock's trait lean was half its base). base★: a relic ticket's inherent star, a unit's 1★
     unstarredWorth: 0.5,
     // D-0464 item 2 (Claude's reading): a unit's sale value from its skills' stars, R(1★, L) × (1 + skillWorth × Σ (R(★)/R(1★) − 1)) over its
     // starred skills (replacing R(its star)); 0.11 puts a free-rolled unit near the old plain unit's mean value (E-0129)
@@ -730,9 +705,8 @@ export const P = {
 
   // ------------------------------------------------------------ rare finds and their reveal (D-0426 item 4: "RELICS and MATERIALS should be RARE drops and hence exciting", "HIGH STAR TICKETS are rare and exciting"; roster/finds.ts)
   finds: {
-    ticketStar: 2,           // Claude's reading: an Unknown whose star is this or more is a rare find when it comes home (D-0466: a unit ticket's star computed from its leans); a Material too since D-0808 (one every few weeks, no longer rare by kind)
-    // Claude's reading: a recruit or captive met at this star or more is a rare reveal; every Material identified is one, and every relic a
-    // Prestige rung pays. D-0464 item 2: the star read is the unit's best skill star now, about a star above the old unit star (at 3 a fifth
+    ticketStar: 2,           // Claude's reading: an Unknown whose star is this or more is a rare find when it comes home (D-0466: a unit ticket's star computed from its leans); a relic ticket too (D-0808, D-1178: no longer rare by kind)
+    // Claude's reading: a recruit, captive or relic revealed at this star or more is a rare reveal, and every relic a Prestige rung pays. D-0464 item 2: the star read is the unit's best skill star now, about a star above the old unit star (at 3 a fifth
     // of plain reveals would be rare: a free unit holds a 3★+ skill about 20% of the time, a 4★+ about 3%), so 3 -> 4
     revealStar: 4,
   },
@@ -870,11 +844,8 @@ export const P = {
     // difficulty lives in the foe generator and the pack (R93). Was levelOffset { easy −1, medium 0, hard +1, nightmare +1 } (D-0520, D-0804)
     // E-0387 (R100): the enemy budget, the boss share, the squad-size threat and the foe count are gone: the foe generator (P.foes) derives every fight
     nightmareWeeks: 4,       // D-0804 (designer: "only gets rerolled once you do it or after 4 weeks"): the weeks a nightmare quest stands on the board
-    // balance.md: the rest are Unknowns; D-0427: no relic Unknown, and a Material only once the Smithy stands (roster's ticketKinds); D-0428: a
-    // captive only once the pens stand, common then. D-0426 item 4: Materials are rare: 1 in about 26 Unknowns dealt (quest drops, the Market's
-    // wares and premium tickets, a free Unknown; 1 in 56 with recruits ticked at the War Room), about 2 to 3 per 100 weeks once the forge stands,
-    // and the ladder pays none (D-0443) (was 25, about 1 in 3; at 1 the smoke run found none from drops in 2 x 100 weeks; tune later)
-    unknownKinds: { recruit: 31.85, captive: 6, material: 62.15 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 31.83, captive: 6, material: 62.17 }
+    // balance.md: the rest are Unknowns; D-1178: a relic Unknown from week 1 (roster's ticketKinds); D-0428: a captive only once the pens stand
+    unknownKinds: { recruit: 31.85, captive: 6, relic: 62.15 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 31.83, captive: 6, material: 62.17 }
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
     // R99 (Enemy Mods section 1, point 134): the T3 counter mods a quest carries, on every foe: hard and nightmare one (the nightmare's T4 is
     // Quest.elite), easy and medium none ("easy and medium are plain"); picked from a deal of modDeal (D-0310). Was 1 / 1 / 2 / 2 starred mods
@@ -926,11 +897,6 @@ innRows: [
       [54.86, 33, 10, 2, 0.1, 0.03, 0.01], [36.57, 41, 17, 5, 0.3, 0.1, 0.03], [18, 43, 27, 10.6, 1, 0.3, 0.1], [0, 42, 36, 18.8, 2, 1, 0.2],
       [0, 31.5, 40, 22.5, 4, 1.5, 0.5], [0, 21, 42, 29, 5, 2, 1], [0, 10.5, 42, 36.5, 6, 3.5, 1.5], [0, 0, 41, 45.5, 7.5, 4, 2], [0, 0, 35, 49, 9, 4.5, 2.5], [0, 0, 29, 52.5, 10.5, 5, 3],
     ] as number[][],
-    // D-0770 (the designer: "market rarity increase should follow inn. but since it has a 0 WP, the 0 WP should stay like current"): with a
-    // Trader at work the Market's Unknowns read innRows at the Trader's work as the Inn reads its own (innRowPerOutput); with no Trader
-    // (work 0) the stall keeps its old odds, this row (% for 1 / 1½ / 2★; the first of D-0668's old Market table). D-1138: the stall sells
-    // no Unknowns now; the row is the Forge's opening Materials' at Market tier 1 (roster marketTable)
-    marketNoTrader: [90, 8, 2] as number[],
     innRecruits: 1,          // balance.md: 1 recruit Stranger per staffed week
     innRowPerOutput: 1, // the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8": one row a point of work (D-1057); was 1.43
     // D-0939 (D-0946): the Inn's Wanted notice puts a lean of this strength on every Inn recruit's ticket, no price (the odds at the Inn's
@@ -1144,8 +1110,8 @@ innRows: [
     questGold: { easy: 0.7, medium: 0.6, hard: 0.5, nightmare: 0.4 } as Record<string, number>, // D-1100 (D-1099 point 16), the designer's: a reward pays this share of its budget in gold and gives the rest to the loot engine (easy 70%, medium 60%, hard 50%, nightmare 40%; a request easy's); the pull's own gold comes on top
     // D-1098 point 37, D-1099 points 9 and 11: the ticket rows' weights, fitted on paper to the counts a game the key table needs (recruits:
     // the manpower rows less the ladder's; captives: half of that, the designer's "captive tickets per game to be half of mercs for now";
-    // Materials: the relic slots the Effectiveness split fills). Written by tools/balance-apply.mjs; a row's own `weight` stands where absent
-    ticketWeights: { recruit: 0.221, captive: 0.121, material: 1.33, box: 0.364 } as Record<string, number>, // balance-numbers.md "loot": D-1098 point 37, D-1099 points 9 and 11: each ticket row's weight fitted so loot deals the tickets a game the rows need: recruits = the Lv 21 manpower less the starters less the ladder's recruits; captives = half the recruits loot deals; Materials = the relics the split's anchors put in the slots from the Forge's tier, less the ladder's Materials; the box row's so no difficulty deals a box in more than 10% of its quests at any level (R61, D-1100 point 14)
+    // relics: the relic slots the Effectiveness split fills). Written by tools/balance-apply.mjs; a row's own `weight` stands where absent
+    ticketWeights: { recruit: 0.221, captive: 0.121, relic: 1.33, box: 0.364 } as Record<string, number>, // balance-numbers.md "loot": D-1098 point 37, D-1099 points 9 and 11: each ticket row's weight fitted so loot deals the tickets a game the rows need: recruits = the Lv 21 manpower less the starters less the ladder's recruits; captives = half the recruits loot deals; Materials = the relics the split's anchors put in the slots from the Forge's tier, less the ladder's Materials; the box row's so no difficulty deals a box in more than 10% of its quests at any level (R61, D-1100 point 14)
     // D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to 21: an item's value is this at its level. Written by
     // tools/balance-apply.mjs from the paper's quest('easy', L) (2 mercs to Lv 11, 3 from Lv 12, at the threat a level below, x 1.75 x 10 gold a WP)
     easyReward: [22, 65, 88, 113, 139, 166, 203, 244, 288, 336, 387, 458, 536, 619, 709, 804, 952, 1111, 1281, 1463, 1655] as number[], // D-1097 points 8, 15: the easy quest's whole reward (gold) at each level, Lv 1 to 21: an item's value is this at its level (the paper's quest('easy', L))
@@ -1167,16 +1133,16 @@ innRows: [
     } as Record<string, Record<number, number>>,
     // D-1098 points 27 to 38, D-1099 point 7: THE loot table, one row a loot type. `cells`: what the row gives at each rarity tier (0 Common ..
     // 12 Mythic++), its options equally likely (point 29): 'gold'; 'goods:T' (whole units of one good of tier T, point 16); 'recruit:★',
-    // 'captive:★', 'material:★', 'box:★' (a ticket's or box's star: recruit and box half a tier above it, captive and Material a tier,
+    // 'captive:★', 'relic:★', 'box:★' (a ticket's or box's star: recruit and box half a tier above it, captive and relic a tier,
     // points 22 to 24); 'item:kind:form:★' (D-0972's rarities, a half star the "+" tier between); 'item:skillXp:form' (its star the highest
     // that fits the budget, D-1097 points 28, 33). `price`: the budget a gold of its value costs (point 36). `weight`: its weight among the
     // rows at a tier (points 31, 38). `unlock` (D-1099 point 7): 'always'; 'goods' (tier T once the source's level is in tier T - 1, D-1100 point 21);
-    // 'prison' (the pens stand); 'forge' (the Forge stands). Gold, goods, Material tickets and boxes take all the budget left (point 32).
+    // 'prison' (the pens stand). D-1178: the relic row is open from week 1. Gold, goods, relic tickets and boxes take all the budget left (point 32).
     rows: [
       { row: 'goods', price: 0.8, weight: 1, unlock: 'goods', cells: { 0: ['goods:1'], 1: ['goods:2'], 2: ['goods:3'], 3: ['goods:4'] } },
       { row: 'recruit', price: 1, weight: 0.5, unlock: 'always', cells: { 1: ['recruit:1'], 2: ['recruit:1.5'], 3: ['recruit:2'], 4: ['recruit:2.5'], 5: ['recruit:3'], 6: ['recruit:3.5'], 7: ['recruit:4'], 8: ['recruit:4.5'], 9: ['recruit:5'] } },
       { row: 'captive', price: 1, weight: 0.3, unlock: 'prison', cells: { 2: ['captive:1'], 3: ['captive:1.5'], 4: ['captive:2'], 5: ['captive:2.5'], 6: ['captive:3'], 7: ['captive:3.5'], 8: ['captive:4'], 9: ['captive:4.5'], 10: ['captive:5'] } },
-      { row: 'material', price: 1, weight: 0.2, unlock: 'forge', cells: { 2: ['material:1'], 3: ['material:1.5'], 4: ['material:2'], 5: ['material:2.5'], 6: ['material:3'], 7: ['material:3.5'], 8: ['material:4'], 9: ['material:4.5'], 10: ['material:5'] } },
+      { row: 'relic', price: 1, weight: 0.2, unlock: 'always', cells: { 2: ['relic:1'], 3: ['relic:1.5'], 4: ['relic:2'], 5: ['relic:2.5'], 6: ['relic:3'], 7: ['relic:3.5'], 8: ['relic:4'], 9: ['relic:4.5'], 10: ['relic:5'] } },
       // D-1122 (D-1103 points 397, 399, 427): the specific Skill XP and the specific raise left this table: only a faction deals them
       // (P.factions.lootRows, at the cells they held here); was 3: random + specific, 4: specific + generic
       { row: 'skillXp', price: 1, weight: 1, unlock: 'always', cells: { 2: ['item:skillXp:random'], 3: ['item:skillXp:random'], 4: ['item:skillXp:generic'], 5: ['item:skillXp:generic'] } },
@@ -1199,7 +1165,7 @@ innRows: [
       { row: 'rerollAttack', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:rerollAttack'], 7: ['item:rerollAttack'] } },
       { row: 'annul', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:annul'], 7: ['item:annul'] } },
       { row: 'box', price: 0.9, weight: 1, unlock: 'always', cells: { 1: ['box:1'], 2: ['box:1.5'], 3: ['box:2'], 4: ['box:2.5'], 5: ['box:3'], 6: ['box:3.5'], 7: ['box:4'], 8: ['box:4.5'], 9: ['box:5'] } },
-    ] as { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'forge'; cells: Record<number, string[]> }[],
+    ] as { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison'; cells: Record<number, string[]> }[],
   },
 
   // ------------------------------------------------------------ factions, part 1: the favour economy (D-1122; docs/design/factions.artifact.html "The math")
@@ -1249,7 +1215,7 @@ innRows: [
     lootRows: [
       { row: 'itsRaise', price: 1, weight: 5, unlock: 'always', cells: { 4: ['item:raise:specific:2.5'], 5: ['item:raise:specific:3'], 6: ['item:raise:specific:3.5'], 7: ['item:raise:specific:4'], 8: ['item:raise:specific:4.5'], 9: ['item:raise:specific:5'] } },
       { row: 'itsXp', price: 1, weight: 5, unlock: 'always', cells: { 2: ['item:skillXp:specific'] } },
-    ] as { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'forge'; cells: Record<number, string[]> }[],
+    ] as { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison'; cells: Record<number, string[]> }[],
   },
 
   // ------------------------------------------------------------ factions, part 2: faction quests and requests, weird mods, relation events (D-1124;
@@ -1301,7 +1267,6 @@ innRows: [
     attrLean: 2,             // the artifact (D-0966): the attribute trade's lean: the raised attribute weighted (16 - value)^attrLean, the lowered (value - 4)^attrLean, so it usually evens the unit out
     combineGold: 0.5,        // D-0972: the combine's gold = this x the two relics' average sale value (Claude's number)
     combineQualities: [2, 4] as [number, number], // D-0968 (approved): the new relic's qualities, 2 to 4 drawn from the two relics' pool
-    combineTraits: [0, 2] as [number, number],    // and 0 to 2 traits from theirs
     sellShare: 0.5,          // D-1103 point 315 (the designer: "add the ability to sell warehouse items for ... 50%" of its price): a consumable sells for this x its gold value
   },
 
@@ -1353,7 +1318,6 @@ innRows: [
     timeoutMs: 60000,        // v4 (D-0322): a call that takes longer falls back
     styleDeal: 3,            // sketch: a room's Style deal (D-0299: its race's Style about half the time) and a theme's Style deal (D-0303)
     traitDeal: 5,            // sketch: a theme's wanted-trait deal (D-0303: it picks 0–2)
-    materialDeal: 3,         // sketch: each non-wild found quality's value deal at a Material's reveal, the engine's pick first (mercs.md: the merc picker, D-0299, D-0304, D-0427)
     reportSpeakers: [2, 3],  // D-0320: the Base report's speech bubbles, two or three speakers (min, max); D-0607: the held mercs speak on top
     closeCall: 0.3,          // D-0599: a survivor left under this HP share is a close call the dialogue speaks of (sketch)
     flawless: 0.7,           // D-0599: a won fight with nobody down and nobody under this HP share is flawless (sketch)
@@ -1363,7 +1327,7 @@ innRows: [
     moraleSwing: 1,          // D-0600: a Morale change this big in a week is something to talk about
     bigSpeakers: 5,          // D-0629, D-0782: on a big occasion (a death, a Prestige rung paid: a step or a new standing) up to this many mercs speak of it
     reportMax: 6,            // D-0629: the most bubbles a report holds (held mercs included), a big week's cap
-    rareStar: 4,             // D-0630: a find, a newcomer or a forged relic at this star or more is rare, something to talk about
+    rareStar: 4,             // D-0630: a find, a newcomer or a found relic at this star or more is rare, something to talk about
     oddsBands: [0.85, 0.6, 0.4, 0.15], // D-1156 (D-1103 point 640): a check's pass chance at or over each floor reads as dialogue's ODDS_WORDS, in order; under the last, the last word
   },
 };

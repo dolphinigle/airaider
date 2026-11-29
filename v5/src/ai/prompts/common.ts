@@ -54,9 +54,9 @@ export const list = (xs: readonly string[]): string => xs.join(', ');
 export const num = (n: number): string => ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][n] ?? 'several';
 export const an = (w: string): string => `${/^(?!eu|uni|use)[aeiou]/i.test(w) ? 'an' : 'a'} ${w}`; // "a European" (D-0821's mask)
 /** D-0427: a relic Type as a thing the model can picture, with its article ("a piece of furniture", "something to wear") */
-export const TYPE_WORD: Record<string, string> = { // relics.md section 10 (D-1136): the nine Types
-  furniture: 'a piece of furniture', wearable: 'something to wear', metalwork: 'a piece of metalwork', curio: "an alchemist's curio",
-  medicine: "a healer's thing", food: 'something for the table', drink: 'something to drink or drink from', literature: 'a piece of writing', artwork: 'a work of art',
+export const TYPE_WORD: Record<string, string> = { // D-1178: the six Types
+  furniture: 'a piece of furniture', clothing: 'something to wear', metalwork: 'a piece of metalwork', baubles: 'a small precious thing',
+  literature: 'a piece of writing', artwork: 'a work of art',
 };
 export const typeWord = (t: string): string => TYPE_WORD[t.toLowerCase()] ?? an(t);
 

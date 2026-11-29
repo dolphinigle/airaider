@@ -3,11 +3,11 @@
 // every field against the request (picks on their deal, short lines, no digits, no markup) and keeps the fallback for a bad one.
 // Inputs are words only: the model never sees a number (D-0278).
 
-export type AiKind = 'quest' | 'run' | 'recruit' | 'abilities' | 'material' | 'forge' | 'theme' | 'report' | 'moment';
+export type AiKind = 'quest' | 'run' | 'recruit' | 'abilities' | 'relic' | 'theme' | 'report' | 'moment';
 
 interface ReqBase {
   id: string;              // `${kind}:${ref}`: one request per artifact (D-0309, single-shot)
-  ref: string;             // the artifact it writes for (quest id, unit id, Material id, relic id, building name)
+  ref: string;             // the artifact it writes for (quest id, unit id, relic id, building name)
   week: number;            // made this week; it expires when the week ends (pruneAi)
   fallback: Record<string, unknown>; // what stands with no reply (the artifact's own text and the engine's picks), for the log and the GUI
 }
@@ -21,7 +21,7 @@ export interface QuestReq extends ReqBase {
   pairs: string[] | null;                        // Unknown only: the Weak/Resist pairs in words ("weak to fire, resists frost", "no weakness")
   foes: number;                                  // how many foe names (2–3)
   // the Unknowns it drops, in node order (star as a word: plain, fine, rare); its Guaranteed leans in words, given facts the line may name
-  // (D-0466, D-0467): `leans` the skills and qualities it is known for, `is` what it is (X2: a race or body word, a gender, a Material's Type)
+  // (D-0466, D-0467): `leans` the skills and qualities it is known for, `is` what it is (X2: a race or body word, a gender)
   drops: { kind: string; star: string; leans: string[]; is?: string[] }[];
   goal: string; bossWord: string;                // hashed atoms for the hook's job and the boss's name (E-0040: variety)
   boss: boolean;                                 // the card has a boss to name (E-0387 section 9: easy has none, point 136)
@@ -82,19 +82,9 @@ export interface AbilitiesReq extends ReqBase {
   styles: string[];                              // the three styles: pick one ([] for an improvised attack: no style)
 }
 
-/**
- * An identified Material (D-0427; mercs.md, the merc picker of D-0299, D-0304): `qualities` is the wild found quality in words
- * (fully random, not picked); each of `picks` deals the values of one other found quality's group, the engine's pick first;
- * the model picks from them, names it and writes a flavor line. D-0466: a found-quality lean that applied is a given fact in `qualities`;
- * `leans` its Skill leans, `types` its Type leans (names only: the strengths are chips, D-0467).
- */
-export interface MaterialReq extends ReqBase {
-  kind: 'material'; found: string; qualities: string[]; picks: { group: string; deal: string[] }[]; leans: string[]; types: string[]; stuff: string;
-}
-
-/** A forged relic (D-0427): its name and a flavor line. The engine made every pick; the model only words it. */
-/** relics.md section 10 (D-1136): `kinds` its Type's subtypes, the model picks one as `kind` (the fallback's `kind` the hashed one). */
-export interface ForgeReq extends ReqBase { kind: 'forge'; material: string; type: string; kinds: string[]; qualities: string[]; traits: string[] }
+/** D-1178: a relic just revealed: `found` its Unknown's words, `kinds` its Type's subtypes, the model picks one as `kind` (the fallback's
+ *  `kind` the hashed one), names it and writes a flavor line. The engine made every other pick. */
+export interface RelicReq extends ReqBase { kind: 'relic'; found: string; type: string; kinds: string[]; qualities: string[] }
 
 /** A building theme (D-0303, D-0308): the Job's title and flavor, 0–2 wanted traits, the relic slot's Style. */
 export interface ThemeReq extends ReqBase {
@@ -119,7 +109,7 @@ export interface MomentReq extends ReqBase {
   pair: { name: string; persona: string; traits: string[]; examples: string[]; tie: string }[];
 }
 
-export type AiRequest = QuestReq | RunReq | RecruitReq | AbilitiesReq | MaterialReq | ForgeReq | ThemeReq | ReportReq | MomentReq;
+export type AiRequest = QuestReq | RunReq | RecruitReq | AbilitiesReq | RelicReq | ThemeReq | ReportReq | MomentReq;
 
 export interface AiState { requests: AiRequest[] }
 

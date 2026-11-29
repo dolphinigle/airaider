@@ -3633,7 +3633,6 @@
     "Laboratory",
     "Scriptorium",
     "Atelier",
-    "Forge",
     "Arsenal",
     "Warehouse"
    ],
@@ -6984,7 +6983,7 @@
    "opens": null,
    "upgrades": [],
    "prestigeBonus": "",
-   "note": "No Job, no toggles, no Effectiveness. Goods only, in any amount (FT-049): each stall upgrade opens one goods family's tier (Food and Drink, Materials, Cloth and Remedies, Arts and Rites). Selling relics, thralls and Materials always works."
+   "note": "No Job, no toggles, no Effectiveness. Goods only, in any amount (FT-049): each stall upgrade opens one goods family's tier (Food and Drink, Materials, Cloth and Remedies, Arts and Rites). Selling relics and thralls always works."
   },
   {
    "category": "Quest and other",
@@ -7023,44 +7022,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Supply, Merc loan and Relic buyer offers; each tier step adds offers, dearer goods and the other kinds. No Job; its Effectiveness raises what the offers pay."
-  },
-  {
-   "category": "Quest and other",
-   "name": "Forge",
-   "status": "settled",
-   "jobs": [
-    {
-     "name": "Forger",
-     "skill": "the ordered Type's skill (forge.md rule 2)",
-     "slots": 1,
-     "note": ""
-    }
-   ],
-   "base": {
-    "goods": [],
-    "text": "one Material place"
-   },
-   "opens": null,
-   "upgrades": [
-    {
-     "kind": "special",
-     "name": "Master's Bench",
-     "tier": 2
-    },
-    {
-     "kind": "special",
-     "name": "Pattern Library",
-     "tier": 3
-    },
-    {
-     "kind": "special",
-     "name": "Master Forge",
-     "tier": 4
-    }
-   ],
-   "prestigeBonus": "",
-   "note": "A Material with an order and a Forger at work make one relic as the week ends. No toggles: each tier's named upgrade raises its work for good."
+   "note": "Supply and Merc loan offers (no relic offers); each tier step adds offers, dearer goods and the other kinds. No Job; its Effectiveness raises what the offers pay."
   },
   {
    "category": "Quest and other",

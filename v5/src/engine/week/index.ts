@@ -11,7 +11,7 @@
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkillXp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
 import { consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
-import { supported, forgeNote, forgeOpen, forgeWeek, wardWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
+import { supported, wardWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data';
 import type { SkillName } from '../data/content';
 import { RATION_GOOD, madeAt, stockGroupOf, stockSummary, usedAt } from '../stock';
@@ -77,7 +77,6 @@ export function projectHome(s: GameState): HomeProjection {
   const ranEff: Record<string, number> = {};
   for (const b of Object.values(projected.base.buildings)) ranEff[b.name] = b.eff;
   const lines = runHomeWork(projected, away, ev, away.length ? planUpkeep(s) : undefined), treatment = lines.reduce((a, w) => a + (w.fee ?? 0), 0); // D-0662
-  forgeWeek(projected, lines, ev); // D-0802: the Forge's relic, its gold paid (the copy's own dice stream: nothing reaches s)
   combineWeek(projected, ev); // D-0968: the Warehouse's combine, its gold paid (its own dice stream)
   wardWeek(projected, away, lines, ev); // D-0857: the Warden's week on its captive (a conversion joins before the needs and wages)
   recountPrestige(projected, ev, true); // D-1103 point 612: the copy reads the grace pool as the week would (the real pool never moves)
@@ -148,9 +147,9 @@ export function prestigeBreakdown(s: GameState) {
 }
 
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
-const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'forge', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'inventory', 'needs', 'stock', 'market', 'research', 'chronicle', 'factions', 'map', 'paper', 'conditions', 'calendar']; // D-1121: the chronicle; D-1122: the factions; D-1125: the world map; D-1126: the paper, the conditions, the calendar
+const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'inventory', 'needs', 'stock', 'market', 'research', 'chronicle', 'factions', 'map', 'paper', 'conditions', 'calendar']; // D-1121: the chronicle; D-1122: the factions; D-1125: the world map; D-1126: the paper, the conditions, the calendar
 const LABEL: Partial<Record<ScreenName, string>> = {
-  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', forge: 'Forge', dorm: 'Dormitory', cells: 'Prison', pens: 'Pens (Prison)', roster: 'Roster', unknowns: 'Unknowns', inventory: 'Inventory (consumables)', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research', chronicle: 'Chronicle (the company\'s story and the memorial)', factions: 'Factions (favour)', map: 'World map (this week\'s quests, the faction homes, the base\'s biome)',
+  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', dorm: 'Dormitory', cells: 'Prison', pens: 'Pens (Prison)', roster: 'Roster', unknowns: 'Unknowns', inventory: 'Inventory (consumables)', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research', chronicle: 'Chronicle (the company\'s story and the memorial)', factions: 'Factions (favour)', map: 'World map (this week\'s quests, the faction homes, the base\'s biome)',
   paper: "The week's paper (headlines, this week, coming up, abroad, the company)", conditions: 'Conditions (the buffs and debuffs in force)', calendar: 'Calendar (the year)',
 };
 
@@ -175,7 +174,7 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'base') {
       out.push(endChoice(s));
       out.push({ id: 'board', label: 'Back to the quest board (change the plan)', group: 'open', cmd: { t: 'open', screen: 'board' } });
-      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Prison']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office'] || s.base.buildings[BROKER]) && (name !== 'forge' || forgeOpen(s)) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s)) && (name !== 'factions' || factionsOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
+      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Prison']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office'] || s.base.buildings[BROKER]) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s)) && (name !== 'factions' || factionsOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
@@ -258,16 +257,10 @@ function prepareWeek(s: GameState, c: GameState, away: string[]): void {
   if (away.length) {
     c.quest.run!.foreseen = s.quest.run!.foreseen;
     resolveWeek(c, away, []);
-    // D-0720, D-0802: the copy's Forge made this week's relic: its AI call is asked now, so the real week's relic is written by the report
-    const f = c.report?.forged, r = f && c.roster.relics.find(x => x.id === f.relic);
-    if (r) {
-      s.roster.forgeAhead = { relic: r.id, name: r.name, text: r.text, ...(r.subtype ? { subtype: r.subtype } : {}) };
-      s.ai.requests.push(...c.ai.requests.filter(q => q.id === `forge:${r.id}` && !s.ai.requests.some(x => x.id === q.id)));
-    }
     const cb = c.report?.combined, cr = cb && c.roster.relics.find(x => x.id === cb.relic); // D-0968: the combinator's relic, named the same way
     if (cr) {
       (s.inv ??= { stacks: [], uses: 0, got: [] }).combineAhead = { relic: cr.id, name: cr.name, text: cr.text, ...(cr.subtype ? { subtype: cr.subtype } : {}) };
-      s.ai.requests.push(...c.ai.requests.filter(q => q.id === `forge:${cr.id}` && !s.ai.requests.some(x => x.id === q.id)));
+      s.ai.requests.push(...c.ai.requests.filter(q => q.id === `relic:${cr.id}` && !s.ai.requests.some(x => x.id === q.id)));
     }
   }
   const mark = prepMark(c), ev: GameEvent[] = [];
@@ -299,8 +292,6 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const gone = [...away, ...loanedOut(s).filter(u => !away.includes(u))]; // the squad and the mercs on loan (D-0405): their Job slots idle
   liftDims(s, gone);                              // 3a. a restaffed shortfall lifts its dims (prestige.md Open details)
   const work: WorkLine[] = runHomeWork(s, away, ev, away.length ? s.quest.run?.upkeep : undefined); // 3. home work; D-0993: the pack's upkeep drawn first (D-0302, D-0320; runHomeWork adds the loans itself)
-  const ev3 = ev.length, forgeLines = forgeWeek(s, work, ev); // 3c. D-0802: the Forge makes its relic from this week's work (its own dice stream)
-  const forged = ev.slice(ev3).find((e): e is Extract<GameEvent, { t: 'forge' }> => e.t === 'forge');
   const ev3c = ev.length, combineLines = combineWeek(s, ev); // 3c'. D-0968: the Warehouse's combinator (its own dice stream)
   const combined = ev.slice(ev3c).find((e): e is Extract<GameEvent, { t: 'combined' }> => e.t === 'combined');
   const wardLines = wardWeek(s, away, work, ev);  // 3d. D-0857: the Warden works its captive; at full progress it converts into a free cell or room
@@ -344,9 +335,8 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     skillXp,
     rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
     ...(companyLines.length ? { company: companyLines } : {}), // D-1123: "In the company": the relationship notices since the last report
-    forged: forged ? { relic: forged.relic, reforged: forged.reforged, by: forged.by } : null, // D-0802: the relic the Forge made (or re-forged), for the reveal
     combined: combined ? { relic: combined.relic } : null, // D-0968: the combined relic, for the foresee copy's AI name
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...threatLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.grace != null ? [e.text] : [])), ...contractLines, ...(run?.favour ?? []), ...factionLines, ...relationLines, ...lessonSummary(s, work, gone)],
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...combineLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...threatLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.grace != null ? [e.text] : [])), ...contractLines, ...(run?.favour ?? []), ...factionLines, ...relationLines, ...lessonSummary(s, work, gone)],
   };
   report.notes = weekNotes(s, report, away, ev.slice(ev0)); // D-0600, D-0607: the week's speakers, one list for the stock lines and the AI (flavor, D-0467)
   s.report = report;
@@ -466,11 +456,10 @@ function endChoice(s: GameState): Choice {
   const expected = previewWeek(s);
   const p = libraryOpen(s) ? expected.prestige : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s), short = needsShort(s);
   const lessons = lessonNote(s);
-  const hunger = hungerPreview(s, expected), cal = calendarView(s), unmet = unmetText(expected.unmet), forge = forgeNote(s);
+  const hunger = hungerPreview(s, expected), cal = calendarView(s), unmet = unmetText(expected.unmet);
   const notes = [
     ...hunger.filter(h => h.leaving).map(h => `LEAVING: ${h.name} goes if ${h.need} is short this week (${h.streak} short weeks in a row${h.shortNow ? '; this week looks short' : `; this week looks ${h.need === 'Food' ? 'fed' : 'watered'}`})`),
     ...(['Food', 'Drink'] as const).flatMap(n => (hunger.some(h => h.need === n && !h.leaving) ? [`${n === 'Food' ? 'Hungry' : 'Thirsty'}: ${hunger.filter(h => h.need === n && !h.leaving).map(h => h.name).join(', ')}`] : [])),
-    ...(forge ? [forge] : []),
     ...(controlWarning(s) ? [controlWarning(s).replace(/\.$/, '')] : []), // D-1063: the thralls' Defiance over Control
     ...(cal.forecast ? [cal.forecast] : []),
     ...(idle ? [`${idle} with no Job`] : []),
@@ -480,7 +469,7 @@ function endChoice(s: GameState): Choice {
     ...(expected.grace ? [expected.grace] : []), // D-1103 point 612: the coming week spends grace (or has none left)
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),
   ];
-  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected, hunger, forecast: cal.forecast, forge } };
+  return { id: 'end', label: `End week${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'endWeek' }, preview: { idle, unserved, short, quest: s.quest.plan.quest, prestige: p, expected, hunger, forecast: cal.forecast } };
 }
 
 export interface HungerLine { unit: string; name: string; need: LeaveNeed; streak: number; leaving: boolean; shortNow: boolean; text: string }
@@ -625,7 +614,6 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     xpBlocked: ms.filter(m => xpBar(m).blocked).length,
     moraleAvg: avg(ms.map(m => m.morale)), moraleLevelAvg: avg(ms.map(m => supported(m))), moraleMax: ms.length ? Math.max(...ms.map(m => m.morale)) : 0,
     moraleUp: r.morale.filter(m => m.after > m.before + 1e-9).length, starAvg: avg(ms.map(unitStar)), // D-0464 item 2: the readout (best skill star)
-    materials: s.roster.materials.length, // D-0427
     relicsPlaced: s.roster.relics.filter(x => x.slot).length,
     goodsMade: Object.values(r.made).reduce((a, b) => a + b, 0), goodsUsed: Object.values(r.used).reduce((a, b) => a + b, 0),
     stockUnits: Object.values(s.stock).reduce((a, b) => a + b, 0), wages: r.wages, treatment: r.treatment ?? 0,
@@ -633,6 +621,6 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     tally: { ...s.tally },
     events: (s.events?.active ?? []).map(a => a.id),
     ...(s.contracts && s.contracts.taken.gold + s.contracts.taken.supply + s.contracts.taken.loan > 0 ? { contracts: { ...s.contracts.taken } } : {}),
-    ...(s.broker && s.broker.taken.captive + (s.broker.taken.relic ?? 0) > 0 ? { broker: { captive: s.broker.taken.captive, relic: s.broker.taken.relic ?? 0, gold: s.broker.taken.gold } } : {}), // D-1094 point 25: the Broker's Hall's sales
+    ...(s.broker && s.broker.taken.captive > 0 ? { broker: { captive: s.broker.taken.captive, gold: s.broker.taken.gold } } : {}), // D-1094 point 25: the Broker's Hall's sales
   };
 }

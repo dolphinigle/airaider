@@ -28,7 +28,9 @@ const HOSTS_DIR = join(REPO, 'experiments', hostsExp, 'narrow');
 const looksExp = readdirSync(join(REPO, 'experiments')).find(d => d.startsWith('E-0408-'));
 if (!looksExp) throw new Error('E-0408 not found');
 const LOOKS_DIR = join(REPO, 'experiments', looksExp, 'looks');
-const HOLDS = ['gold', 'lootbox', 'recruit', 'captive', 'material', 'goods', 'item', 'healing', 'injure', 'strengthen', 'weaken', 'gate', 'wound'];
+// D-1178: E-0398's curios that hold a 'material' hold a relic now (the relic ticket took the Material ticket's place)
+const HOLDS = ['gold', 'lootbox', 'recruit', 'captive', 'relic', 'goods', 'item', 'healing', 'injure', 'strengthen', 'weaken', 'gate', 'wound'];
+const holdOf = h => (h === 'material' ? 'relic' : h);
 const HOSTS = ['curio', 'fight', 'boss'], COVERS = ['outdoor', 'sheltered', 'indoor'];
 const types = {}, locations = [], problems = [];
 for (const [type, cells] of Object.entries(input)) {
@@ -40,7 +42,7 @@ for (const [type, cells] of Object.entries(input)) {
     if (!existsSync(f)) { problems.push(`${dir}: no design file`); continue; }
     const d = JSON.parse(readFileSync(f, 'utf8'));
     const rooms = d.rooms.map(r => ({ name: r.name, slug: slug(r.name), hosts: HOSTS.filter(h => r.hosts.includes(h)), curioTypes: r.curioTypes, cover: r.cover }));
-    const curios = d.curios.map(x => ({ name: x.name, slug: slug(x.name), type: x.type, holds: HOLDS.filter(h => x.holds.includes(h)), skills: x.skills, size: x.size, form: x.form }));
+    const curios = d.curios.map(x => ({ name: x.name, slug: slug(x.name), type: x.type, holds: HOLDS.filter(h => x.holds.map(holdOf).includes(h)), skills: x.skills, size: x.size, form: x.form }));
     // the checks the engine leans on: every kind held, every curio standing in a curio room of its type, a boss room, distinct slugs
     for (const h of HOLDS) if (!curios.some(x => x.holds.includes(h))) problems.push(`${dir}: nothing holds ${h}`);
     for (const x of curios) {

@@ -8,7 +8,7 @@ import locJson from './locations.json';
 import type { SkillName } from './content';
 
 /** The seven prizes (D-1103 point 215) and six hazards (points 210-217) a curio can hold. */
-export type PrizeHold = 'gold' | 'lootbox' | 'recruit' | 'captive' | 'material' | 'goods' | 'item';
+export type PrizeHold = 'gold' | 'lootbox' | 'recruit' | 'captive' | 'relic' | 'goods' | 'item';
 export type HazardKind = 'healing' | 'injure' | 'strengthen' | 'weaken' | 'gate' | 'wound';
 export type HoldKind = PrizeHold | HazardKind;
 export type RoomHost = 'curio' | 'fight' | 'boss';
@@ -39,5 +39,5 @@ const BY_DIR = new Map(L.locations.map(l => [l.dir, l]));
 export const locationAt = (dir: string): Location | undefined => BY_DIR.get(dir);
 /** D-1103 point 339 (E-0404): the LOCATIONs of a location type where an enemy type can be fought. */
 export const locationsFor = (type: string, enemy: string): Location[] => L.locations.filter(l => l.type === type && l.enemies.includes(enemy));
-export const PRIZE_HOLDS: PrizeHold[] = ['gold', 'lootbox', 'recruit', 'captive', 'material', 'goods', 'item'];
+export const PRIZE_HOLDS: PrizeHold[] = ['gold', 'lootbox', 'recruit', 'captive', 'relic', 'goods', 'item'];
 export const HAZARD_KINDS: HazardKind[] = ['healing', 'injure', 'strengthen', 'weaken', 'gate', 'wound'];

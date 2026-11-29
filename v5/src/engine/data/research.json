@@ -124,12 +124,10 @@
     {
      "id": "Broker's Hall",
      "parents": [
-      "Training Pit",
-      "Forge"
+      "Training Pit"
      ],
-     "subtitle": "Captive and relic requests · T2",
-     "start": false,
-     "anyParent": true
+     "subtitle": "Captive requests · T2",
+     "start": false
     }
    ]
   },
@@ -329,12 +327,6 @@
       "Library"
      ],
      "subtitle": "Thrall gladiators",
-     "start": false
-    },
-    {
-     "id": "Forge",
-     "parents": [],
-     "subtitle": "Relics from Materials · one Forger",
      "start": false
     },
     {

@@ -14,7 +14,7 @@ export type Difficulty = 'easy' | 'medium' | 'hard' | 'nightmare'; // D-0804: ni
 
 /**
  * One thing loot gave (D-1098, design/loot.md; engine/loot), on a quest's node or in an offer's pay or a box: an Unknown (a recruit, captive
- * or Material ticket), a goods bundle, a consumable or a lootbox. `value`: what it took from the budget (its value x its row's price
+ * or relic ticket), a goods bundle, a consumable or a lootbox. `value`: what it took from the budget (its value x its row's price
  * multiplier, D-1098 point 36); `tier`: its rarity tier, 0 Common .. 12 Mythic++ (the row's cell it was drawn from).
  */
 export type Drop =
@@ -199,7 +199,7 @@ export interface MercTally { dealt: number; taken: number; healed: number; kills
 /** D-0599: a merc's Reward-screen comment (flavor only, D-0467): `end` for the ending foreseen. */
 export interface RewardComment { end?: string; face?: string } // face: D-1159, the AI's pick with its end line (the homecoming card's face)
 
-/** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. D-0426 item 4: never a Material (a rare find).
+/** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. D-0426 item 4: never a relic (a rare find).
  *  D-1099 point 6: a ticked kind is a lean: it multiplies its loot row's weight by P.loot.leanMult (D-1099 point 17; the Super lean P.loot.superLeanMult) (the wanted good is gone). */
 export type TargetKind = 'gold' | 'recruit' | 'captive' | 'goods';
 export interface WarRoomTarget { kinds: TargetKind[] }
@@ -227,9 +227,9 @@ export type QuestCommand =
   | { t: 'confirmPlan' }                                        // board → base grid with this quest and squad
   | { t: 'skipQuest' }                                          // D-0305: no quest; board → base grid
   | { t: 'go' } | { t: 'goAll' }                                // run: the next node / every node (ui-ai.md Open details)
-  | { t: 'target'; kind: TargetKind; on: boolean } // War Room T2 (D-0305; D-0426 item 4: no Material; D-1099 point 6: a lean on its row)
+  | { t: 'target'; kind: TargetKind; on: boolean } // War Room T2 (D-0305; D-0426 item 4: no relic; D-1099 point 6: a lean on its row)
   | { t: 'buyGoods'; good: string; qty: number }               // D-1138: any amount of a good on the stall (outside the choices: any qty)
-  | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'material' | 'ticket'; id: string }; // always works (D-0301, D-0320); captive: D-0428
+  | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'ticket'; id: string }; // always works (D-0301, D-0320); captive: D-0428
 
 export type QuestEvent =
   | { t: 'speech'; unit: string; line: string; index: number; moment: 'intro' | 'before' | 'after'; text: string } // intro: D-1075, as the squad sets out
