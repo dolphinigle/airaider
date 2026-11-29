@@ -383,5 +383,45 @@
     "t2": "plank walls and a plank floor: long dry shelves of lidded crates and jars, barrels with tight lids, sacks on raised pallets.",
     "t3": "stone walls and a flagstone floor: tall shelves full of stock, sealed barrels, a small arcane device on a table glowing between two relics on its plates.",
     "t4": "a grand vault: tall wood-and-steel shelving to the ceiling, sealed glass jars, iron-banded chests of gold, the glowing relic combinator on a pedestal."
+  },
+  "Brewery": {
+    "subject": "the Brewery, where a mercenary company's brewer makes juice, grog, mead, beer, wine and strong drink.",
+    "anchors": "the brewing kettle top right, the long cask rack along the left wall, the bottling table in the center",
+    "t1": "a humble timber shed on a dirt floor: a fruit press and a pot of juice over a fire pit, a few small kegs, a plank table with cups.",
+    "t2": "plank walls and a plank floor: a copper brewing kettle, a rack of oak casks of grog and mead, sacks of sugar, a table of jugs.",
+    "t3": "stone walls and a flagstone floor: a big mash tun and a small copper still, beer and wine barrels stacked high, a bottling table with rows of glass bottles.",
+    "t4": "a grand brewhouse: gleaming copper kettles and stills, a long cellar of aged casks, a warm cauldron of mulled wine with spices, shelves of fine liqueur bottles."
+  },
+  "Scriptorium": {
+    "subject": "the Scriptorium, where a mercenary company's scribe makes parchment, ink and bound books.",
+    "anchors": "the copying desk in the center, the parchment drying frames along the top wall, the ink table bottom right",
+    "t1": "a humble timber hut on a dirt floor: a wooden frame of stretched parchment, a plank desk with a candle and a quill, a crate of rolled sheets.",
+    "t2": "plank walls and a plank floor: two copying desks, pots of black ink on a side table, many candles, stacks of parchment.",
+    "t3": "stone walls and a flagstone floor: a bookbinding press, shelves of leather-bound books, a slanted copying desk with brass clasps laid out.",
+    "t4": "a grand scriptorium: carved copying desks under tall windows, a glass case of books with jeweled covers, gilded inkwells, a great lectern."
+  },
+  "Atelier": {
+    "subject": "the Atelier, where a mercenary company's artist makes games, instruments, drawings, figurines and paintings.",
+    "anchors": "the easel in the center, the work table of instruments along the left wall, the carving stand bottom right",
+    "t1": "a humble timber shed on a dirt floor: a plank table with dice and game boards, a simple easel with a sketch, a stool.",
+    "t2": "plank walls and a plank floor: a lute and a drum on the work table, ink drawings pinned to the walls, jars of egg tempera paint.",
+    "t3": "stone walls and a flagstone floor: a carving stand with small painted stone figurines, a shelf of pigment jars, a bigger easel with a painting.",
+    "t4": "a grand studio: a large oil painting on velvet on a gilded easel, rich blue lapis pigments, fine instruments hung on the wall, a pedestal of figurines, skylight beams."
+  },
+  "Broker's Hall": {
+    "subject": "the Broker's Hall, where buyers place requests for trained captives with a mercenary company's broker, shown empty.",
+    "anchors": "the broker's desk in the center, the request board along the top wall, the buyers' lounge bottom left",
+    "t1": "a humble timber hut on a dirt floor: a plank desk with a ledger, a board with two pinned request notes, two stools for buyers.",
+    "t2": "plank walls and a plank floor: a full request board, a desk with sealed letters and a coin box, a pipe rack and a side table for buyers.",
+    "t3": "stone walls and a flagstone floor: cushioned lounge seats around a brass hookah, a second desk, an iron strongbox, more requests pinned up.",
+    "t4": "a grand hall: a carved broker's desk on a rug, a gilded request board, velvet lounge couches with a tray of fine liqueur glasses, brass lamps."
+  },
+  "Embassy": {
+    "subject": "the Embassy, where a mercenary company's envoys keep favour with the realm's factions.",
+    "anchors": "the envoys' long table in the center, the row of faction banners along the top wall, the gift chest bottom right",
+    "t1": "a humble timber hall on a dirt floor: a plank table with a few letters and a candle, two plain cloth banners on poles, a small chest.",
+    "t2": "plank walls and a plank floor: a longer table with sealed letters and a wax seal, four colourful banners, chairs for visiting envoys.",
+    "t3": "stone walls and a flagstone floor: a polished table set with wine bottles and goblets, six bright banners on the wall, a map of the realm on a stand.",
+    "t4": "a grand embassy hall: a carved table on a rich rug, nine colourful banners along the walls, an open chest of gifts of state, gold candelabras."
   }
 }

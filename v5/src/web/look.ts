@@ -24,8 +24,8 @@ export const KIND_ICON: Record<string, string> = { recruit: 'ðŸ§‘', captive: 'â›
 export const buildingSlug = (name: string): string => name.toLowerCase().replace(/[^a-z0-9]/g, '');
 /** A building's tier panel (D-0317: one 2x2 sheet per building, split by scripts/gen-building-sheets.mjs). A building without
  * art yet fails to load, and BuildingArt shows the mock's patterned placeholder instead. */
-/** D-1136: the new workshops show a placeholder: an older building's pictures (no image generated). */
-const IMG_FROM: Record<string, string> = { Brewery: 'Kitchen', Scriptorium: 'Library', Atelier: 'Workshop' };
+/** A building drawn with another's pictures (D-1136 stand-ins); none today: E-0415 drew the Brewery, Scriptorium and Atelier. */
+const IMG_FROM: Record<string, string> = {};
 export const buildingImg = (name: string, tier: number): string => `img/buildings/${buildingSlug(IMG_FROM[name] ?? name)}-t${tier}.jpg`;
 
 // ------------------------------------------------------------ unit art (D-0327: a fixed set, cut by scripts/cut-unit-sheets.py)
@@ -196,22 +196,22 @@ export const hireWarning = (s: GameState, c: Choice | undefined): string => (c?.
 export const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
 export const unitById = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].find(m => m.id === id);
 
-// ------------------------------------------------------------ production tiles (D-0549, D-0560; E-0196, E-0197, E-0205, E-0379)
+// ------------------------------------------------------------ production tiles (D-0549, D-0560; E-0196, E-0197, E-0205, E-0379, E-0415)
 
 /** Every tiled building's pictures (its goods, plus 'empty' and, a building that halts its food in winter, 'winter'). */
 const TILE_ART: Record<string, string[]> = {
-  Farm: ['vegetables', 'flax', 'grain', 'fruit', 'flowers', 'empty', 'winter'],
-  Pasture: ['milk', 'meat', 'wool', 'honey', 'fertilizer', 'beasts', 'empty', 'winter'],
-  "Hunter's Lodge": ['herbs', 'hides', 'fish', 'mushrooms', 'empty', 'winter'],
-  'Work Yard': ['wood', 'water', 'sand', 'clay', 'empty'],
-  Mine: ['coal', 'stone', 'ore', 'gems', 'empty'],
-  Workshop: ['woodenware', 'rope', 'planks', 'games', 'parchment', 'practice weapons', 'clay', 'pottery', 'salt', 'bombs', 'empty'],
-  Tailor: ['linen', 'leather', 'basic clothes', 'boots', 'bandages', 'cloak', 'buckles', 'fine clothes', 'fine boots', 'gloves', 'empty'],
-  Smithy: ['iron', 'steel', 'iron tools', 'steel tools', 'glassware', 'cages', 'jewelry', 'empty'],
-  'Alchemy Lab': ['oil', 'soap', 'salve', 'moonshine', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'fragrance', 'empty'],
-  Apothecary: ['bandages', 'salve', 'potion', 'poison', 'medicines', 'tea', 'empty'], // D-1070: its pictures are the ones drawn where these goods were made (TILE_FROM); poison its own (E-0379)
-  Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'feast', 'sweets', 'roast', 'empty'],
-  Shrine: ['charms', 'spirit essence', 'empty'],
+  Farm: ['vegetables', 'flax', 'grain', 'fruit', 'flowers', 'smokeleaf', 'empty', 'winter'],
+  Pasture: ['milk', 'meat', 'wool', 'honey', 'fertilizer', 'beasts', 'eggs', 'empty', 'winter'],
+  "Hunter's Lodge": ['herbs', 'hides', 'fish', 'mushrooms', 'beasts', 'empty', 'winter'],
+  'Work Yard': ['wood', 'water', 'sand', 'clay', 'bricks', 'empty'],
+  Mine: ['coal', 'stone', 'ore', 'gems', 'salt', 'empty'],
+  Workshop: ['woodenware', 'rope', 'planks', 'games', 'parchment', 'practice weapons', 'clay', 'pottery', 'salt', 'bombs', 'furniture', 'cushions', 'luxury furniture', 'empty'],
+  Tailor: ['linen', 'leather', 'basic clothes', 'boots', 'bandages', 'cloak', 'buckles', 'fine clothes', 'fine boots', 'gloves', 'rags', 'hats', 'rugs', 'winterwear', 'velvet', 'empty'],
+  Smithy: ['iron', 'steel', 'iron tools', 'steel tools', 'glassware', 'cages', 'jewelry', 'armaments', 'mail', 'machinery', 'empty'],
+  'Alchemy Lab': ['oil', 'soap', 'salve', 'moonshine', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'fragrance', 'poison', 'lye', 'lotions', 'empty'],
+  Apothecary: ['bandages', 'salve', 'potion', 'poison', 'medicines', 'tea', 'pipeweed', 'sweet resin', 'opium', 'empty'], // D-1070: its pictures are the ones drawn where these goods were made (TILE_FROM); poison its own (E-0379)
+  Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'feast', 'sweets', 'roast', 'soup', 'sugar', 'jerky', 'preserved food', 'empty'],
+  Shrine: ['charms', 'spirit essence', 'candles', 'incense', 'holy water', 'empty'],
   Laboratory: ['magic scrolls', 'lightning essence', 'frost essence', 'fire essence', 'dark essence', 'empty'], // D-0574; D-1103 point 583: strong fertilizer removed
 };
 /** A tile's top view of the plot (or station), spaces as hyphens; null for a picture not drawn (the GUI draws the good's icon on its ground). */
@@ -219,11 +219,15 @@ const TILE_ART: Record<string, string[]> = {
 /** D-1136: the new workshops (Brewery, Scriptorium, Atelier) are drawn with the pictures of the goods they took over, until their own art. */
 const TILE_FROM: Record<string, Record<string, string>> = {
   Apothecary: { bandages: 'Tailor', salve: 'Alchemy Lab', potion: 'Alchemy Lab', medicines: 'Alchemy Lab', tea: 'Kitchen', empty: 'Alchemy Lab' },
+  "Hunter's Lodge": { beasts: 'Pasture' }, 'Alchemy Lab': { poison: 'Apothecary' }, // E-0415: a good that moved keeps the picture drawn where it was made
   Brewery: { juice: 'Kitchen', beer: 'Kitchen', wine: 'Kitchen', moonshine: 'Alchemy Lab', liqueur: 'Alchemy Lab', empty: 'Kitchen' },
   Scriptorium: { parchment: 'Workshop', ink: 'Alchemy Lab', empty: 'Workshop' },
   Atelier: { games: 'Workshop', empty: 'Workshop' },
 };
-TILE_ART.Brewery = Object.keys(TILE_FROM.Brewery!); TILE_ART.Scriptorium = Object.keys(TILE_FROM.Scriptorium!); TILE_ART.Atelier = Object.keys(TILE_FROM.Atelier!);
+// E-0415: the goods the new workshops brought are drawn on their own files
+TILE_ART.Brewery = [...Object.keys(TILE_FROM.Brewery!), 'grog', 'mead', 'mulled wine'];
+TILE_ART.Scriptorium = [...Object.keys(TILE_FROM.Scriptorium!), 'books'];
+TILE_ART.Atelier = [...Object.keys(TILE_FROM.Atelier!), 'instruments', 'art', 'figurines', 'fine art'];
 /** D-1136 (D-1103 points 544, 560, 574): a renamed good keeps its old picture file until it is redrawn. */
 const OLD_FILE: Record<string, string> = { ore: 'iron ore', moonshine: 'spirits', buckles: 'belts and clasps' };
 export const tileImg = (building: string, key: string): string | null =>
