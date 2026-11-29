@@ -3,7 +3,7 @@ id: D-1179
 title: The Reliquary, the Inn for relics; it opens the Relic menu; every unit holds one relic; no building, room or cell slots
 status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-29
-decided-by: designer      # D-1103 points 700-706
+decided-by: designer      # D-1103 points 700-708
 supersedes: []
 amends: [D-1178, D-1022, D-0427, D-0589]
 superseded-by:
@@ -16,9 +16,9 @@ The designer found relic assignment "really annoying" (D-1103 point 700) and ask
 ## The rules
 
 - **The Reliquary** is a tier-1 building (point 702), the Inn for relics, as the Captive Market is the Inn for captives.
-  - **The Antiquarian** (point 706): one place, works on Crafting (Claude's pick from the proposed Crafting, Lore and Spirit; Crafting holds one other Job). A week the Antiquarian works, End week deals one relic ticket into stock.
+  - **The Antiquarian** (point 706): one place, works on Crafting (point 707; Crafting holds one other Job). A week the Antiquarian works, End week deals one relic ticket into stock.
   - **The ticket:** a relic ticket as loot deals one, leans shown before it is revealed. Its star is rolled by the Inn's rule (`ticketIr`: the Antiquarian's work x (1 + the Reliquary's Effectiveness), on the loot table's relic row). Its **Value is the lowest band** (0 Value stars), so it is no way to farm gold (the designer: "free, but MINIMAL VALUE relic ticket each week. so its not a reliable way to farm gold").
-  - **Effectiveness and toggles** work as the Inn's: they raise the ticket's rarity, nothing else. Toggles: Candlelit Vault (candles, T2), Incense (incense, T3), Spirit Wards (spirit essence, T4). Gold levels at T4 as any building.
+  - **Effectiveness and toggles** work as the Inn's: they raise the ticket's rarity, nothing else. Toggles (point 708): Polishing Balm (salve, T2), Blessed Wash (holy water, T3), Curio Cabinets (luxury furniture, T4). Gold levels at T4 as any building.
   - **Notices** (point 706): the **Type notice** (T1) names a Type and every Reliquary ticket leans to it; the **Skill notice** (T2) names a skill and every Reliquary ticket's Skill quality leans to it. Free, Likely (80%), the Reliquary's own tickets only. No Style, Sharp or Exact notice.
 - **The Relic menu** (point 703): building the Reliquary opens it, a screen of its own in the main navigation and in the text UI. Every relic action happens there: give, take off, swap, sell, reveal tickets. Before it is open, relics wait in stock and sell at the Market. Picking a unit sorts the stock by the effect each relic would give it.
 - **Every unit holds at most one relic** (point 700): every merc, and every thrall from the Reliquary's tier 2 (Claude's pick, point 706).

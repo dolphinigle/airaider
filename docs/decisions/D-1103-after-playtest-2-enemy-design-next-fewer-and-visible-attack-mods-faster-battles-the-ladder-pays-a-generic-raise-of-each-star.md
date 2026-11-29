@@ -1645,3 +1645,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 706. **The Reliquary's Job and notices; build it.** The designer, verbatim: "reilquary job should be antiquarian or reliquarian. propose the skills that might fit it. for notics: type and instead of style notice it should have SKILL notice. so just type and skill.  ok go ahead and impl". So the Job is the Antiquarian; the notices are a Type notice and a Skill notice only (no Style, Sharp or Exact). Claude's picks where the designer did not answer: the building half of R72's relic share moves into the toggles; thralls hold relics from the Reliquary's tier 2. Built as D-1179.
 
 707. **The Antiquarian works on Crafting.** The designer, verbatim: "crafting is fine then." (Claude had proposed Crafting, Lore, Spirit and Roguery.)
+
+708. **The Reliquary's toggles.** Asked to propose them ("pls propose the toggles btw"), Claude proposed Polishing Balm (salve, T2), Blessed Wash (holy water, T3), Curio Cabinets (luxury furniture, T4). The designer, verbatim: "ok those are fine".
