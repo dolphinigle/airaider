@@ -71,9 +71,9 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 
 ## Goods
 
-- **Three kinds of things, plus the roster:** goods (bulk counts, no quality, flowing weekly), currency (quest-only, spent by click), items (Materials and relics) (D-0301, D-0427).
+- **Three kinds of things, plus the roster:** goods (bulk counts, no quality, flowing weekly), currency (quest-only, spent by click), items (relics) (D-0301; D-1178: no Materials).
 - **71 goods,** each with a tier in `GOOD_TIER`: 6 at T1, 23 at T2, 24 at T3, 18 at T4. A good's tier is the lowest tier at which a need, dread or toggle uses it, directly or through what it makes. Tiers are a balance frame: the player never sees a tier gate on a good. No recipe takes a later-tier input (D-0300, D-0301).
-- **Workshops make goods only;** Materials come from drops and become relics at the Forge, a building of its own with no tie to the Smithy (its research a root in the Prestige tab, its build bringing one Material, D-0797, D-0802, D-0803; [forge.md](forge.md), D-0301, D-0427).
+- **Workshops make goods only;** relics drop finished from relic Unknowns (D-1178: no Forge, no Materials; [relics.md](relics.md)).
 - **A good can have several recipes** (a meal is any three of vegetables, meat, fish and fruit), and several buildings can make it (D-0300; since D-1015 meat comes only from the Pasture and hides only from the Hunter's Lodge).
 - **Goods never sell for gold.** The Market sells them at a markup; quests drop them (D-0301, D-0305).
 - **No storage cap and no spoilage** (D-0301).
@@ -146,7 +146,7 @@ The designer: "add song of syx style of resource "decay", including gold (inflat
 - **Items: 2 / 4 / 4 / 4 a need a tier, one good each** (D-1064); a lower-tier good may sit at a higher tier, never a higher one. Each item draws one whole size at its spending level (`P.morale.dreadLevelWp`, as the mercs' items, D-1048), so every option of a tier on at the tier's peak is the thrall's upkeep (¾ of a merc's Morale goods, staff service and wage, D-1060, D-1064). The thralls' tier-1 goods are drawn as a ration with no Terror while their building is not serving (D-0903).
 - **Control and Defiance (D-1063; supersedes D-0816's headcount):** **Control** = `P.captives.controlPerWp` (4) x the work of the Thrall masters at work in the Torture Chamber (home this week: not on the quest, a loan or a lesson), at its Effectiveness as any building's (tier steps, its toggles Rawhide Whips (hides, T2), Chains (iron, T3), Shock Collars (lightning essence, T4; D-1070), relic, gold levels). A thrall's **Defiance** = `P.captives.defiance` at its earned level (the key table's Merc WP). Short (`Control < the thralls' summed Defiance`), every thrall's Terror x Control / Defiance. No Torture Chamber: Control 0. The Thrall master places are unlimited, each +1 at goods and gold, no Prestige (D-0455). Both UIs write it ("Control 23 / Defiance 36: Terror at 64%") on the Torture Chamber, the thralls' Terror list, the cells screen, the Needs screen, End week and the plan warning, which says how much more Control is needed and about how many masters at the current masters' work.
 - **Thralls never leave** over an unmet need: it only lowers Terror (D-1064).
-- **The cell relic mirrors the room relic** (D-1063): its score x `P.morale.cellRelicPerPoint`, and its traits add Terror as a room relic's add Morale (Blessed: `P.forge.traits.Blessed.terror`).
+- **The cell relic mirrors the room relic** (D-1063): its score x `P.morale.cellRelicPerPoint` (D-1178: relics have no traits).
 - **The Captives group comes into play around tier 2;** the balancer sets when (D-0300). Research: Prison, then the Torture Chamber (Control before the first thrall), then the Captive Yard (the Warden breaks captives); the Thrall Mess, the Discipline Yard and the Training Pit under the Prison (D-1063).
 - **The cells screen says where Terror comes from:** each need, its building, and whether it is served, not serving or not built, and the Control line (E-0043 round 8b; E-0042: seven captive workers, now thralls, sat at Terror 0, capped at Lv 2, all game with nothing on screen naming the Yard).
 

@@ -4,7 +4,7 @@
 import { P } from '../v5/src/engine/params';
 import { lootTable, factionOnlyRows, difficultyOdds, goldChance, itemValue, itemStars, unitTicketValue, RARITY } from '../v5/src/engine/loot/table';
 const steps = P.factions.value.map((v: any) => ({ fav: v.step, d: v.difficulty, wp: v.wp, lvl: v.level })); // D-1128: the built rows (one Embassy worker's WP at the row)
-const leans = ['Recruit ticket','Gold','Items','Goods','none','Lootbox','XP items','Material ticket','Captive ticket'];
+const leans = ['Recruit ticket','Gold','Items','Goods','none','Lootbox','XP items','Relic ticket','Captive ticket'];
 const ITEMROWS = ['raise','addSkill','heal','attrTrade','rerollAttack','annul'];
 const goodsOk = (t:number, lvl:number) => t <= (P.quest.tierStart.filter((l:number)=>lvl>=l).length||1) + 1;
 function fits(o:any, price:number, left:number){ if(o.thing==='gold'||o.thing==='material'||o.thing==='box'||o.thing==='goods') return true;
@@ -21,7 +21,7 @@ for (const lean of leans) { out[lean] = {};
   for (const r of factionOnlyRows()) rows.push({ ...r, w: r.weight });
   for (const r of rows) {
     if (lean==='Recruit ticket'&&r.row==='recruit') r.w=5; if (lean==='Captive ticket'&&r.row==='captive') r.w=5;
-    if (lean==='Material ticket'&&r.row==='material') r.w=5; if (lean==='Lootbox'&&r.row==='box') r.w=5; if (lean==='Goods'&&r.row==='goods') r.w=5;
+    if (lean==='Relic ticket'&&r.row==='relic') r.w=5; if (lean==='Lootbox'&&r.row==='box') r.w=5; if (lean==='Goods'&&r.row==='goods') r.w=5;
     if (lean==='XP items'&&r.row==='skillXp') r.w=5; if (lean==='Items'&&ITEMROWS.includes(r.row)) r.w=5;
   }
   const g0 = goldChance(st.d), g = lean==='Gold' ? 5*g0/(1+4*g0) : g0;

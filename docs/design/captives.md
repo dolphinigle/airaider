@@ -53,14 +53,14 @@ One formula for mercs, captives and thralls (§32 (1)). Both buildings work the 
 | Toggles | Manuals (parchment), Armed Drills (practice weapons), Steel Drills: kept | Ring Ropes (rope), Cage Fights (cages), Beast Bouts (beasts): kept |
 
 - Trained skills carry when a captive is broken into a thrall or won over into a merc (§32 (8)); Obedience stays on a thrall and goes on a merc.
-- The pillar's size is the Pit's Trainers a week. On the key table it folds into the squad column: up to 3 units on gold-gaining work, on a quest, a lesson, the Forge or more, each paying about the same per WP (§36a).
+- The pillar's size is the Pit's Trainers a week. On the key table it folds into the squad column: up to 3 units on gold-gaining work, on a quest, a lesson or more, each paying about the same per WP (§36a).
 
-## 4. The Broker's Hall (captive and relic requests)
+## 4. The Broker's Hall (captive requests)
 
-**A copy of the War Room's quest board** (§25, the designer: "this should mimic it exactly"), with three differences: a request stands several weeks, a reroll costs gold, and the asked level follows the player's slider. It also holds the one relic request ([relics.md](relics.md) section 6), and its requests show in one requests screen with the Contracts Office's (D-1096 §19).
+**A copy of the War Room's quest board** (§25, the designer: "this should mimic it exactly"), with three differences: a request stands several weeks, a reroll costs gold, and the asked level follows the player's slider. D-1178 (D-1103 point 699): no relic request; the Hall deals captive requests only. Its requests show in one requests screen with the Contracts Office's (D-1096 §19).
 
 - **Name and staff:** the Broker's Hall (§34), with no Job, as the War Room (§35).
-- **Unlock** (Claude's): researched once the Prison (the pens) and the Training Pit stand, or the Forge, then built like any building; it deals only the kinds whose buildings stand.
+- **Unlock** (Claude's): researched once the Prison (the pens) and the Training Pit stand (D-1178: the Forge path is gone), then built like any building; it deals captive requests while the pens stand.
 - **The board:** two captive requests at the start (§25). It grows by the War Room's ladder: Medium Requests (tier 1), a request more (tier 2), Hard Requests (tier 3), Nightmare Requests (tier 4). The exact mix at each stage is Claude's when built.
 - **The level slider:** the player sets the asked level L, up to the highest level among the mercs (§26). The request asks and pays at that key-table row (D-1096 §53).
 - **Difficulties stack** (§28): each keeps the one below and adds one thing.
@@ -123,9 +123,9 @@ Where: `v5/src/engine/roster/index.ts` (the skill XP table `skillXpTo` / `skillX
 Claude's readings in the build (the spec was silent; each the simplest):
 - **Obedience** is stored apart from the skills (`m.obedience`), so no quest check, Job or relic reads it; its star is the unit's star when made (it trains as far as its best skill), Lv 1. It is held only by its Trainer's Intimidation (not by itself, Terror or Morale).
 - **The level** follows the top skill at every gain (`syncLevel`), also when an item adds or annuls a skill; a rise is a `levelUp` event (the GUI's popup), never a click.
-- **Quest skill XP** splits evenly over the skills a merc used (its fights' class, its checks); one that used none puts it on its attack's skill. A Trainer's, the Forger's and the Warden's week give organic XP to the skill they worked.
+- **Quest skill XP** splits evenly over the skills a merc used (its fights' class, its checks); one that used none puts it on its attack's skill. A Trainer's and the Warden's week give organic XP to the skill they worked.
 - **One trainee a building**: a lesson for a new trainee replaces the building's lessons; one lesson a Trainer. The Trainer Jobs keep a nominal skill for the Job board (the Ground's Leadership, the Pit's Intimidation); with a lesson the Trainer works at the taught skill. The Pit's lessons are set on the Pens.
-- **The Hall's unlock**: researched under the Training Pit (a research node needs its parents researched; the "or the Forge" path comes with the relic request, relics.md). It deals captive requests only while the pens stand and it is lit.
+- **The Hall's unlock**: researched under the Training Pit (a research node needs its parents researched; D-1178: the "or the Forge" path went with the relic request). It deals captive requests only while the pens stand and it is lit.
 - **The board's mix** (the War Room's ladder one place smaller): two easy at the start; Medium Requests: easy, medium; tier 2: three places (easy, medium, medium); Hard Requests: easy, medium, hard; Nightmare Requests: easy, hard, nightmare. A standing request keeps its place; a place with none of its difficulty gets a new one at the week's start.
 - **The slider** runs from Lv 2 (`P.broker.minLevel`, Claude's: Lv 1 asks nothing) to the best merc's level; a request keeps the level it was dealt at.
 - **Which skills**: easy and medium a pens captive's skills plus Nature and Athletics; hard and nightmare any skill but Intimidation (combat skills included). Hard's trait from a pens captive (not its background or style; with none, free); nightmare's free trait a race or a gender. 2/3 L rounds, at least Lv 1.

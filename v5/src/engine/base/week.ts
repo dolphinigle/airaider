@@ -102,7 +102,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[], upke
     if (Object.keys(starved).length) s.base.starved[name] = starved; // ... and the goods it skipped for short inputs, with those inputs
     present.forEach((m, i) => {
       const share = raw > 0 ? powers[i]! / raw : 0;
-      const js = workJob(s, name, jobs[wi]!, m).skill; // D-0802: the skill the Forger worked at; D-1094 point 32: a Trainer's, the skill it teaches
+      const js = workJob(s, name, jobs[wi]!, m).skill; // D-1094 point 32: a Trainer's, the skill it teaches
       lines.push({ unit: m.id, building: name, job: jobs[wi]!.name, wp: out * share, made: Object.fromEntries(Object.entries(made).map(([g, n]) => [g, n * share])), ...(js && js !== jobs[wi]!.skill ? { skill: js } : {}) });
     });
     if (name === TRAINING || name === PIT) lines.push(...lessonLines(s, name, present, powers, out, away)); // D-1096 point 40: each lesson's trainee gets its Trainer's share of the output

@@ -55,7 +55,7 @@ export const MEMORY_KINDS: Record<string, MemoryKind> = {
   },
   found: {
     text: ['{who} found a {star} {how}[ at {place}].', 'The company got a {star} {how}.'], rarity: 'star', rule: "the thing's own",
-    how: { recruit: 'recruit Unknown', captive: 'captive Unknown', material: 'Material Unknown', relic: 'relic', '*': 'find' }, fold: 'Found {n} things.',
+    how: { recruit: 'recruit Unknown', captive: 'captive Unknown', relic: 'relic', '*': 'find' }, fold: 'Found {n} things.',
   },
   event: { text: ['{about}: {line}', '{line}'], rarity: 'given', rule: "the event's own" },
   died: { text: ['{who} died[ at {place}].'], rarity: 'star', rule: "the unit's star" }, // D-1112: no deaths in v5, so no writer; the row stays
@@ -152,7 +152,7 @@ export function chronicleStep(input: GameState, s: GameState, ev: GameEvent[]): 
       }
       case 'questEnd': if (run) questEntries(s, run.quest, run.squad, e.result === 'win'); break;
       case 'find': {
-        if (e.at === 'reveal') break; // a met recruit or captive is its joined or captured entry; identifying a Material is no find
+        if (e.at === 'reveal') break; // a met recruit or captive is its joined or captured entry; identifying a relic is its own find moment, not a chronicle entry
         const fromRun = !!run?.result && run.banked.tickets.some(t => t.id === e.ref);
         remember(s, { kind: 'found', people: fromRun ? who(...run!.squad) : [], ...(fromRun ? (run!.quest.place?.dir ? { place: run!.quest.place.dir } : {}) : { all: true }), about: { ref: e.kind, star: e.star } });
         break;

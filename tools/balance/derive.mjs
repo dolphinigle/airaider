@@ -86,14 +86,14 @@ let QP = null, FIGHTS = null, DEC = null; // DEC: the decay share at a level (E-
 // previous pass's mix (the derivation is iterated to a fixed point; the first pass reads the tier's markup)
 let MKMAT = null;
 // E-0382 step 4: the loot engine's expectation (tools/balance/loot.mjs, the engine's own table): LM the model of this pass (built from the
-// previous pass's goods values and the fitted ticket weights), BT the build tiers that unlock the captive and Material rows
+// previous pass's goods values and the fitted ticket weights), BT the build tiers that unlock the captive row (D-1178: the relic row is open from T1)
 let LM = null, BT = {}, LGP = 0.8, PREVFIT = null, QG = null, SIM = false; // SIM: the opening simulation runs on the converged pass (D-1144) // QG: each difficulty's gold part (D-1099 point 16), the previous pass's fit
 const MED = 'medium';
 /** The loot table's unlocks on the paper's timeline: goods of tier T once the source's level is in tier T - 1 (D-1100 point 21: "tier-3
- *  goods wait for T2"; T2 goods from Lv 1, T3 from Lv 7, T4 from Lv 12); captives once the Prison stands, Materials once the Forge stands:
- *  from their build tiers (the walkthrough buys a tier's buildings in it). */
+ *  goods wait for T2"; T2 goods from Lv 1, T3 from Lv 7, T4 from Lv 12); captives once the Prison stands: from its build tier (the
+ *  walkthrough buys a tier's buildings in it). D-1178: relic tickets from week 1 (no Forge). */
 export const lootUnlocks = L => { const t = tierOf(L);
-  return { goodsMax: Math.min(4, t + 1), pens: t >= (BT.Prison ?? 2), forge: t >= (BT.Forge ?? 3) }; };
+  return { goodsMax: Math.min(4, t + 1), pens: t >= (BT.Prison ?? 2) }; };
 /** A loot pull's expectation in WP (gold / 10), or a pull of gold when no model is built yet (the first pass). */
 export function lootWp(d, budgetWp, L) {
   if (!LM || budgetWp <= 0) return { gold: Math.max(0, budgetWp), goods: 0, goodsBy: [0, 0, 0, 0], kind: 0, value: Math.max(0, budgetWp), rec: 0, cap: 0, mat: 0, matV: 0, item: 0, itemV: 0, box: 0, boxV: 0, recV: 0, capV: 0, n: 0, mv: 0, boxF: 0, t1: {} };
@@ -326,18 +326,14 @@ function deriveOnce(C) {
   // pull's gold and the side incomes
   for (const r of rows) { r.questMat = r.qMat; r.questGot = r.qGot; r.goldIn = r.wq.goldPart + r.side; }
   // E-0382 step 4 (relics.md sections 1, 2, 4; D-1099 point 12): the Value star the Effectiveness split's anchor relic holds at a level, and
-  // the bonus it adds (x (1 + valueBonus a Value star)). With the Forge standing, a Material from the weekly quest's pull (its mean value: the
-  // budget left it takes), else the ladder's relic (a Material made outside the loot: an easy quest's loot half at the level, outsideValue);
-  // forged with one pick (the Type, x (1 - pickCut); D-1172: a Type the Material leans to is free, but the anchor is forged to its slot's Type,
-  // which a lean rarely names (one of nine), so the paper keeps the cut) and the Forge's upgrades bought by then (x (1 + forgeUpgradeValue x their share: one a
-  // tier, Claude's: those of its tier and below)). The Value bands are the written P.relic.valueRows (writes.mjs, the same quest()).
+  // the bonus it adds (x (1 + valueBonus a Value star)). A relic from the weekly quest's pull (its mean value: the budget left it takes),
+  // else the ladder's relic (a relic made outside the loot: an easy quest's loot half at the level, outsideValue). D-1178: a relic keeps its
+  // ticket's whole value (no Type pick's cut, no Forge upgrades). The Value bands are the written P.relic.valueRows (writes.mjs, the same quest()).
   { const R = C.P.relic, valueRows = D.valueRows = valueBands(); // R75
-    const ups = (C.buildings.find(b => b.name === 'Forge')?.nodes ?? []).filter(n => n.kind === 'special');
-    D.relicValue = L => { const r = row(L), un = lootUnlocks(L), lt = r.wq.loot, fromLoot = un.forge && lt.mat > 1e-9;
+    D.relicValue = L => { const r = row(L), lt = r.wq.loot, fromLoot = lt.mat > 1e-9;
       const raw = fromLoot ? (lt.matV / lt.mat) * T.WP_TO_GOLD : Math.round(quest('easy', L).budget * T.WP_TO_GOLD * (1 - T.COIN_SHARE.easy)); // outsideValue: the easy card's loot part
-      const share = un.forge && ups.length ? ups.filter(n => n.tier <= tierOf(L)).length / ups.length : 0;
-      const value = raw * (1 - R.pickCut) * (1 + (R.forgeUpgradeValue ?? 0) * share), star = Math.max(1, valueRows.filter(x => value >= x).length);
-      return { L, raw, share, value, star, bonus: 1 + R.valueBonus * star, fromLoot }; }; }
+      const value = raw, star = Math.max(1, valueRows.filter(x => value >= x).length);
+      return { L, raw, value, star, bonus: 1 + R.valueBonus * star, fromLoot }; }; }
   for (const r of rows) {
     if (r.producers < 0) bad('R8', `Lv ${r.L}: the split leaves ${r1(r.producers)} producers`, 'MANPOWER or the staff rows');
     if (r.pStaff > 9 + 1e-9) bad('R11', `Lv ${r.L}: ${r1(r.pStaff)} Prestige staff over the 9 places`, 'PRESTIGE_STAFF');
@@ -1177,7 +1173,7 @@ function deriveOnce(C) {
     injuryFee: injuryFees,
     injuryBill: LEVELS.map(L => { const d = weeklyDiff(L), q = quest(d, L), gold = q.budget * T.WP_TO_GOLD, star = dealtStar(injuryFees, d, gold), fee = injuryFees[(star - 1) * 2]; return { L, d, star, fee, reward: Math.round(gold), ofReward: fee / gold, ofProfit: fee / (q.win * T.WP_TO_GOLD) }; }),
     innRowPerOutput: 1, // the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8": one row a point of work (D-1057)
-    forgeNeed: (() => { const lo = BASE(3), hi = BASE(15) * (1 + 3 * (C.P.forge.tierStepMod ?? 0.05) + 3 * C.P.forge.upgradeMod); return [0, 1, 2, 3, 4].map(i => r1(lo * (hi / lo) ** (i / 4))); })(), // its own written method: 1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade
+    forgeNeed: (() => { const lo = BASE(3), hi = BASE(15) * (1 + 3 * T.OLD_FORGE_MODS.tierStep + 3 * T.OLD_FORGE_MODS.upgrade); return [0, 1, 2, 3, 4].map(i => r1(lo * (hi / lo) ** (i / 4))); })(), // its own written method: 1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade
     bonusK: { Library: Math.round(pr.held[11]), Garden: Math.round(row(12).producers * row(12).p) }, // the stat about Lv 12: Prestige in use, goods made a week
     worldPerRung: r3((T.MAX_LEVEL - 1) / pr.rungs.length),
     traitScale: mo.oldPoint,
@@ -1208,7 +1204,8 @@ function deriveOnce(C) {
   lo.game = Object.fromEntries(['rec', 'cap', 'mat', 'box'].map(k => [k, sum(rows.map((r, i) => weeksAt(r.L) * lo.week[i][k]))]));
   lo.matByTier = [1, 2, 3, 4].map(t => sum(rows.filter(r => r.tier === t).map(r => weeksAt(r.L) * lo.week[r.L - 1].mat)));
   // the ladder's tickets (base/ladder.ts rung(): rung 0 a recruit, every cycle's prize relic / captive / recruit; the first two unit
-  // tickets recruits; a captive a recruit while no pens stand, a Material a relic while no Forge stands), paid on the paper's rung weeks
+  // tickets recruits; a captive a recruit while no pens stand; D-1178: the first relic prize a finished relic, the later ones relic
+  // tickets, the `mat` count), paid on the paper's rung weeks
   { const Lad = C.P.prestige.ladder, c = Lad.cycle, per = c.filter(x => x === 'prize').length, end = D.reach[T.MAX_LEVEL - 1];
     const before = k => Math.floor((k - 1) / c.length) * per + c.slice(0, (k - 1) % c.length).filter(x => x === 'prize').length;
     const lvAt = t => LEVELS.filter(L => D.reach[L - 1] <= t + 1e-9).at(-1);
@@ -1221,7 +1218,7 @@ function deriveOnce(C) {
       let kind = null;
       if (k === 0) kind = 'rec';
       else if (c[(k - 1) % c.length] === 'prize') { const n = before(k), dealt = Lad.prizes[n % Lad.prizes.length], tickets = 1 + Array.from({ length: n }, (_, i) => Lad.prizes[i % Lad.prizes.length]).filter(x => x !== 'relic').length;
-        kind = dealt === 'relic' ? (firstRelic || !un.forge ? 'relic' : 'mat') : tickets < Lad.recruitTickets || (dealt === 'captive' && !un.pens) ? 'rec' : dealt === 'captive' ? 'cap' : 'box';
+        kind = dealt === 'relic' ? (firstRelic ? 'relic' : 'mat') : tickets < Lad.recruitTickets || (dealt === 'captive' && !un.pens) ? 'rec' : dealt === 'captive' ? 'cap' : 'box';
         if (kind === 'box') { const L = lvAt(wk); lo.prizeBoxes.push([k, starAt(L), weekWorth(L)]); }
         if (dealt === 'relic') firstRelic = false; }
       if (kind) { lo.ladder[kind]++; lo.ladder.byTier[t - 1][kind]++; } });
@@ -1232,12 +1229,13 @@ function deriveOnce(C) {
   //   walkthrough does not staff: a Recruiter's week bought instead of a producer's);
   // - captives: half the recruits (D-1099 point 11, the designer: "lets put captive tickets per game to be half of mercs for now"), read on
   //   the loot's recruits (the ladder's own captive prizes are its outside bonus);
-  // - Materials: the relics the Effectiveness split's anchors put in the slots (RELIC_ANCHORS: n relics a building + its worker's room; one a
-  //   building slot, a second the rooms), every slot refilled at each anchor's higher star, from the Forge's tier, less the ladder's Materials.
+  // - relics (D-1178: the relic tickets, the `mat` count): the relics the Effectiveness split's anchors put in the slots (RELIC_ANCHORS: n
+  //   relics a building + its worker's room; one a building slot, a second the rooms), every slot refilled at each anchor's higher star,
+  //   from T1 (no Forge gate), less the ladder's relic tickets.
   //   The slots at a tier's peak: every non-housing building standing (D-1069) x BOUGHT, and one room a merc (the manpower row)
   const slotsAt = t => C.buildings.filter(b => !b.housing && (b.buildTier ?? 1) <= t).length * T.BOUGHT;
   lo.relicsAt = [1, 2, 3, 4].map(t => { const Lp = T.TIER_PEAK[t - 1], a = T.RELIC_ANCHORS[Lp]; return a ? slotsAt(t) * Math.min(1, a.n) + row(Lp).m * Math.max(0, a.n - 1) : 0; });
-  const fT = BT.Forge ?? 3;
+  const fT = 1; // D-1178: relic tickets deal from T1
   // D-1169 (D-1103 point 676, the designer: "loot tables (eg the one used for quests) should give more recruits" ... "factor is like 2-3"): the
   // manpower the rows add x RECRUIT_FACTOR (the losses and the choice: a merc who dies or leaves, a recruit that does not fit); the captives
   // stay half the manpower's own count (D-1099 point 11), not the factored one (Claude's reading)
@@ -1260,24 +1258,24 @@ function deriveOnce(C) {
   // the weight that brings the highest of the cases a weight can bring under BOX_SHARE to it (the chosen part scales with the weight)
   lo.boxMax.scale = (T.BOX_SHARE - lo.boxMax.forced) / Math.max(1e-9, lo.boxMax.rate - lo.boxMax.forced);
   lo.boxOver = lo.boxAt.filter(x => x.rate > T.BOX_SHARE * 1.03);
-  lo.next = { recruit: W0.recruit * (lo.target.rec / Math.max(1e-9, lo.game.rec)) , captive: W0.captive * (lo.target.cap / Math.max(1e-9, lo.game.cap)), material: W0.material * (lo.target.mat / Math.max(1e-9, lo.game.mat)), box: W0.box * lo.boxMax.scale };
+  lo.next = { recruit: W0.recruit * (lo.target.rec / Math.max(1e-9, lo.game.rec)) , captive: W0.captive * (lo.target.cap / Math.max(1e-9, lo.game.cap)), relic: W0.relic * (lo.target.mat / Math.max(1e-9, lo.game.mat)), box: W0.box * lo.boxMax.scale };
   // a weight's floor: a ten-thousandth of a plain row's (1). Inside a lootbox (no gold, no box) the rows above Uncommon+ are only tickets, the
-  // Material and items, so where no item fits a ticket is drawn whatever its weight: the box contents alone deal a count no weight lowers
+  // relic and items, so where no item fits a ticket is drawn whatever its weight: the box contents alone deal a count no weight lowers
   lo.floor = 1e-4;
   for (const k of Object.keys(lo.next)) lo.next[k] = Math.max(k === 'captive' ? 1e-7 : lo.floor, Math.round(lo.next[k] * 1e7) / 1e7);
   // at the floor: the weight fell by a quarter and its count by under 2% (the box contents' count): straight to the floor
-  if (PREVFIT) for (const [k, kk] of [['rec', 'recruit'], ['cap', 'captive'], ['mat', 'material']]) if (kk !== 'captive' && lo.game[k] > lo.target[k] && W0[kk] < 0.75 * PREVFIT.w[kk] && lo.game[k] > 0.98 * PREVFIT.game[k]) { lo.next[kk] = lo.floor; if (kk === 'recruit') lo.next.captive = Math.max(1e-7, lo.next.captive * (lo.floor / W0.recruit)); }
+  if (PREVFIT) for (const [k, kk] of [['rec', 'recruit'], ['cap', 'captive'], ['mat', 'relic']]) if (kk !== 'captive' && lo.game[k] > lo.target[k] && W0[kk] < 0.75 * PREVFIT.w[kk] && lo.game[k] > 0.98 * PREVFIT.game[k]) { lo.next[kk] = lo.floor; if (kk === 'recruit') lo.next.captive = Math.max(1e-7, lo.next.captive * (lo.floor / W0.recruit)); }
   PREVFIT = { w: W0, game: lo.game };
-  if (!LM) lo.next = { recruit: W0.recruit, captive: W0.captive, material: W0.material, box: W0.box }; // the first pass has no model: no counts yet
+  if (!LM) lo.next = { recruit: W0.recruit, captive: W0.captive, relic: W0.relic, box: W0.box }; // the first pass has no model: no counts yet
   if (LM && Math.abs(lo.boxMax.rate - T.BOX_SHARE) <= 0.03 * T.BOX_SHARE) lo.next.box = W0.box; // the deadband (as the tickets')
   // round 3 (the audit): a deadband, so a fresh apply re-derives the weights it wrote: a count within 3% of its target keeps its weight (the written weights carry 3 figures)
-  if (LM) for (const [k, kk] of [['rec', 'recruit'], ['cap', 'captive'], ['mat', 'material']]) { const tg = lo.target[k]; /* D-1169: the captives' own target (half the manpower's count), not half the factored recruits */ if (Math.abs(lo.game[k] - tg) <= 0.03 * Math.max(1e-9, tg)) lo.next[kk] = W0[kk]; }
+  if (LM) for (const [k, kk] of [['rec', 'recruit'], ['cap', 'captive'], ['mat', 'relic']]) { const tg = lo.target[k]; /* D-1169: the captives' own target (half the manpower's count), not half the factored recruits */ if (Math.abs(lo.game[k] - tg) <= 0.03 * Math.max(1e-9, tg)) lo.next[kk] = W0[kk]; }
   D.lootFit = { next: lo.next };
-  { const tot = lo.game.rec + lo.game.cap + lo.game.mat; D.unknownKinds = { recruit: r2((100 * lo.game.rec) / tot), captive: r2((100 * lo.game.cap) / tot), material: r2((100 * lo.game.mat) / tot) }; } // the kinds' shares of the tickets loot deals a game (forge.ts drawKind)
+  { const tot = lo.game.rec + lo.game.cap + lo.game.mat; D.unknownKinds = { recruit: r2((100 * lo.game.rec) / tot), captive: r2((100 * lo.game.cap) / tot), relic: r2((100 * lo.game.mat) / tot) }; } // the kinds' shares of the tickets loot deals a game (relics.ts drawKind)
   lo.weights = W0;
   lo.atFloor = [];
   lo.capOf = lo.target.cap; // D-1169: the captive fit's own target, half the manpower the rows add (not the factored recruits)
-  if (LM) for (const [k, kk] of [['rec', 'recruit'], ['cap', 'captive'], ['mat', 'material']]) if (Math.abs(lo.game[k] - (k === 'cap' ? lo.capOf : lo.target[k])) > 0.05 * Math.max(1, lo.target[k])) {
+  if (LM) for (const [k, kk] of [['rec', 'recruit'], ['cap', 'captive'], ['mat', 'relic']]) if (Math.abs(lo.game[k] - (k === 'cap' ? lo.capOf : lo.target[k])) > 0.05 * Math.max(1, lo.target[k])) {
     if (W0[kk] <= 1e-3 && lo.game[k] > (k === 'cap' ? lo.capOf : lo.target[k])) lo.atFloor.push({ kind: kk, game: lo.game[k], target: lo.target[k] });
     else bad('R63', `${kk} tickets a game from loot ${r1(lo.game[k])}, the rows need ${r1(lo.target[k])}`, 'the ticket weights (the fit)'); }
   // the loot's place in the key table (balance.md section 0's last rule): a quest reward, inside the quest's budget; its goods at home value
@@ -1352,9 +1350,9 @@ function deriveOnce(C) {
   // use. the FAULT is in the quest"): the card's gold part is COIN_SHARE itself, the designer's; the pull's own gold comes on top
   lo.questGold = { ...T.COIN_SHARE }; lo.coin = {};
   for (const d of Object.keys(T.QUEST)) lo.coin[d] = LEVELS.filter(L => row(L).wq.d === d).map(L => ({ L, coin: row(L).wq.coin })); // information: the card's gold and the pull's
-  // round 3 (the audit): the Material supply against the relic slots by tier (loot + the ladder's Materials and relics, against the anchor relics)
-  lo.matSupply = [2, 3, 4].map(t => ({ t, got: lo.matByTier[t - 1] + lo.ladder.byTier[t - 1].mat + (t < fT ? 0 : 0), ladder: lo.ladder.byTier[t - 1].mat + lo.ladder.byTier[t - 1].relic, need: lo.relicsAt[t - 1] }));
-  lo.matNotes = []; // D-1099 point 24 (the designer: "material scarcty is fine"): one Material weight; the tiers' gaps are information, not an indicator
+  // round 3 (the audit): the relic supply (D-1178: relic tickets from T1) against the relic slots by tier (loot + the ladder's Materials and relics, against the anchor relics)
+  lo.matSupply = [1, 2, 3, 4].map(t => ({ t, got: lo.matByTier[t - 1] + lo.ladder.byTier[t - 1].mat, ladder: lo.ladder.byTier[t - 1].mat + lo.ladder.byTier[t - 1].relic, need: lo.relicsAt[t - 1] }));
+  lo.matNotes = []; // D-1099 point 24 (the designer: "material scarcty is fine"): one relic weight; the tiers' gaps are information, not an indicator
   for (const x of lo.matSupply) { const got = lo.matByTier[x.t - 1] + x.ladder; if (x.need > 0 && Math.abs(got - x.need) > 0.1 * x.need) lo.matNotes.push( `T${x.t}: ${r1(got)} relics come (loot ${r1(lo.matByTier[x.t - 1])} + the ladder ${x.ladder}) against the ${r1(x.need)} the split's anchors put in the slots (accepted, D-1099 point 24)`); }
   // a reroll's gold: the formality price (D-1066's tile base: a Lv 1 merc's week, 1 base WP x WP_TO_GOLD)
   lo.reroll = T.WP_TO_GOLD * BASE(1);

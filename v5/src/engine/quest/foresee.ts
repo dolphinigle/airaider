@@ -13,7 +13,7 @@ import { advanceRun } from './run';
 import { lineGold } from './board';
 import { callName } from './dialogue';
 
-const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive', material: 'unidentified Material' };
+const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive', relic: 'unidentified relic' };
 
 /** A check's prize in words for the run calls (the designer: "should be told what happens too, e.g., gold found, lumber found"; no numbers). */
 export function prizeWords(p: CheckPrize): string {

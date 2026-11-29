@@ -555,13 +555,13 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** `R61`: no difficulty, at any level the table plays it, and no Supply deals a box in more than `BOX_SHARE` of its pulls; no forced box ever (only a box fits the rarity drawn).
 - **Status:** holds (E-0383): the box row's weight 0.323 (0.333 at E-0383), read at every level the board deals a difficulty (the engine's unlock): easy 0-8.1% of its quests (Lv 1-21), medium 6.0-7.0% (from Lv 7), hard 7.9-8.5% (from Lv 12), nightmare 9.9% (from Lv 17, the fit's binding case within its 3% band); a Supply at most 8.1% (D-1105's probe of the paper's `loot.boxAt`; no block prints them). No forced box. Loot deals 124.5 boxes a game (D-1105's print, the fit's binding case now nightmare at Lv 19; the ranges are E-0383's). D-1139: the box weight 0.312 (the fit), 142.1 boxes a game.
 
-**R62. A thing's price from the budget, per gold of its value:** goods 0.8, recruit, captive and Material tickets 1.0, Skill XP and every item 1.0, a lootbox 0.9; gold is no row (R56).
+**R62. A thing's price from the budget, per gold of its value:** goods 0.8, recruit, captive and relic tickets 1.0 (D-1178: the relic ticket took the Material's place), Skill XP and every item 1.0, a lootbox 0.9; gold is no row (R56).
 - Designer: "recruit and captiev tickets should be 1.0 multiplier with the new system, theyre very cheap. material ticket should be 1.0. skill xp should be 1.0 all the items should be 1.0. lootbox should be 0.9." (D-1098 point 36); "i think GOLD should be a TIER of its own under common" (D-1100 point 28).
 - **Reads:** the loot table's rows.
 - **Check:** `R62` (each row's price; no gold row).
 - **Status:** holds (E-0383: the gold row removed).
 
-**R63. The ticket rows' weights are fitted so loot deals the counts a game the rows need:** recruits = the Lv 21 manpower less the 3 starters less the ladder's 2; captives = half the recruit tickets loot deals; Materials = the anchor relics in the slots by tier (one weight; T3 short and T4 over accepted).
+**R63. The ticket rows' weights are fitted so loot deals the counts a game the rows need:** recruits = the Lv 21 manpower less the 3 starters less the ladder's 2; captives = half the recruit tickets loot deals; relic tickets (D-1178; were Materials) = the anchor relics in the slots by tier from T1 (one weight; the tiers' gaps accepted).
 - Designer: "captive, recruit and material ticket weighting should be tuned by balancer so that they hit its rarity goal (the how many we want per game thing)." (D-1098 point 37); "lets put captive tickets per game to be half of mercs for now." (D-1099 point 11); "3 is fine, material scarcty is fine." (D-1099 point 24).
 - **Reads:** the whole game; the loot block's ticket table.
 - **Check:** `R63` (the engine runs the fitted weights, within 3%; and a count off its target).
@@ -631,22 +631,22 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** not on paper: the engine's content (the Arsenal's Effectiveness in the budget carries its relic, `ARSENAL_E`).
 - **Status:** holds.
 
-**R74. The Forge is a tier-2 building; its upgrades add +10% to a forged relic's value when fully upgraded.**
-- Designer: "Agrre with forge tiet 2" (D-1099 point 19); "forge upgrades should give relics extra percentage value but very small (like 10% when fuly upgraded)" (D-1099 point 12).
-- **Reads:** Lv 21.
+**R74. No Forge (D-1178): a relic drops finished and keeps its ticket's whole value; no Forge building, no Type pick's cut, no Forge upgrades' value.** (Was: the Forge a tier-2 building, its upgrades +10% to a forged relic's value, D-1099 points 12 and 19.)
+- Designer: "delete all forge-related features i think: forge, forger, type order, etc." and "craftsmanship is just removed i think." (D-1103 point 694).
+- **Reads:** the content (no Forge building; `P.relic` without `pickCut` or `forgeUpgradeValue`).
 - **Check:** `R74`.
-- **Status:** holds.
+- **Status:** holds (D-1178).
 
-**R75. A Material's Value bands are fixed gold bands from the quest rewards: 1★-4★ the easy quest's reward at Lv 1 / 6 / 11 / 16, 5★ a full nightmare reward at Lv 21, its whole budget (Claude's reading of "a full nightmare gold reward" with "its fine that not even 21 can get 5* materia value", flagged); 5★ is extremely hard to get.**
+**R75. A relic's (D-1178; was a Material's) Value bands are fixed gold bands from the quest rewards: 1★-4★ the easy quest's reward at Lv 1 / 6 / 11 / 16, 5★ a full nightmare reward at Lv 21, its whole budget (Claude's reading of "a full nightmare gold reward" with "its fine that not even 21 can get 5* materia value", flagged); 5★ is extremely hard to get.**
 - Designer: "in genearl it should be derived from quest reward result, e.g., 5* is like a full nightmare gold reward at 5*." / "value star should be fixed gold band yeah, with 5* being extmreley, extmreley hard to get. most of the games youll stuck with 4* at most." (D-1096); "its fine that not even 21 can get 5* materia value." (D-1099 point 26).
 - **Reads:** Lv 1 / 6 / 11 / 16 easy, Lv 21 nightmare (its whole budget).
-- **Check:** `R75` (the bands as written; the mean Lv 21 Material at most 4★).
+- **Check:** `R75` (the bands as written; the mean Lv 21 relic at most 4★).
 - **Status:** holds (E-0383): the 5★ band is 6,569 gold (a nightmare's whole budget at Lv 21; was 2,553, its coin under D-1099). D-1105: the 4★ band is 577 gold (easy at 2 at Lv 16, was 865 at 3), so the mean Lv 16 Material (861) reads 4★ (was 3★); the mean Lv 21 Material is 3,430, 4★. D-1139: the bands 18 / 135 / 315 / 655 / 6,569; the mean Lv 16 Material 661 (4★), Lv 21 3,412 (4★).
 
-**R76. A Material made outside loot is worth the easy quest's loot part, 1 − 70% of its reward** (Claude's derivation, D-1100 point 19), in every place that prices one.
+**R76. A relic made outside loot is worth the easy quest's loot part, 1 − 70% of its reward** (Claude's derivation, D-1100 point 19), in every place that prices one; a relic from loot keeps its ticket's whole value (D-1178).
 - Designer: none (the formula follows D-1100 point 1's flat split).
 - **Reads:** the ladder's later relic prizes.
-- **Check:** `R76`: at every T1 level (no Forge: an outside Material) the paper's value is the easy card's loot part, 1 − its gold share; the engine's `tickets.ts` reads `outsideValue` (unit tests).
+- **Check:** `R76`: at every level the weekly quest's loot deals no relic, the paper's value is the easy card's loot part, 1 − its gold share; at every level a relic's value is its ticket's (no cut); the engine's `tickets.ts` reads `outsideValue` (unit tests).
 - **Status:** holds (E-0383: `tickets.ts` used the easy reward ÷ 2).
 
 ### 3.10 The ladder and manpower
@@ -663,7 +663,7 @@ Each rule: the rule; the designer's words (verbatim, with the decision); **Reads
 - **Check:** `R121` (`base.dormRooms` and `base.cells` written as the rooms at build then the bands; the company's rooms within the top band).
 - **Status:** holds (D-1161): rooms and cells 3 / 10 / 20 / 30 / 40 (were 3 / 8 / 18 / 27 / 34, the manpower row at Lv 2 and each peak).
 
-**R78. The ladder's prizes:** its first relic prize is a relic, later ones Material tickets (D-1027); its first two unit tickets are recruits and its later recruit prizes are boxes (D-1028, D-1099 point 25); a ladder box is worth one week of progress at the level where its rung lands, 1★ to 5★ (D-1099 point 23).
+**R78. The ladder's prizes:** its first relic prize is a finished relic, later ones relic tickets (D-1027; D-1178: were Material tickets); its first two unit tickets are recruits and its later recruit prizes are boxes (D-1028, D-1099 point 25); a ladder box is worth one week of progress at the level where its rung lands, 1★ to 5★ (D-1099 point 23).
 - Designer: "4 yes agree" (D-1099 point 25, keeping only the first two recruit prizes); the box worth is D-1099 point 23's call (the designer's words are in D-1099).
 - **Reads:** the box rungs at Lv 1 / 6 / 11 / 16 / 21: worth = the row's progress × 10.
 - **Check:** `R78` (two recruit prizes; each box rung a week of progress where it lands).
@@ -913,7 +913,7 @@ The designer, verbatim (2026-11-22, on the 11-17 lessons): "the rest are kinda m
 `balance-table.mjs --check` flags a tunable in `tools/balance/tunables.mjs` missing from this list. A tunable added in a pass is flagged to the designer. Today's values are the "tunables" block (section 5).
 - **Fixed by the design** (a pass never moves them): `TIER_START` `TIER_PEAK` `TIER_MID` `SQUAD` (its Lv 1 value Claude's, section 6 point 4) `START_BUILDINGS` `STARTERS` `PRESTIGE_BUILDINGS` `MAX_LEVEL` (`BASIC_NEEDS` deleted, D-1139: the basic needs are read from the content).
 - **The designer's:** `RECRUIT_FACTOR` (2.5, loot recruits a game over the manpower the rows add, D-1169) `REWARD_CHECK_PASS` (0.3, the reward check's pass rate the quest pay is booked at, D-1169) `ROUTE_SHARE` (0.9: the captive route earns "slightly less" than questing, the designer's, 0.9 Claude's, D-1173) `SKILL_GATE` (a good's skill gate by its tier, [1, 3, 6, 10], D-1167) `INJURY_FIRST` (the fee ladder's 1★ at 20 gold, D-1112; geometric up to the Lv 21 weekly quest's cap, D-1113) `TRAIT_SHARE` (0.05: ±1 / ±2 points ±5% / ±10% of the next level's Morale, D-1102 point 10) `INCREMENT` (D-1051) `EFF` (2026-11-18; Lv 21 250%, D-1100 point 17) `STEPS` `TOGGLES` `RELICS` `GOLD_LEVELS` (2026-11-18; Lv 21 40%, four levels, Claude's, D-1100 point 17) `TOGGLE_NET` `TOGGLE_SHOWN` (D-1024) `GOLD_LEVEL_PCT` `GOLD_LEVEL_GROWTH` (D-1023) `QUEST` `ITEM_WP` (2026-11-18) `PURCHASES` (2026-11-19) `SIDE_PEG` (2026-11-18) `GOODS_MARKUP` (D-1085) `MANPOWER` (D-1046, D-1070, D-1073) `MANPOWER_LIMIT` (D-1081; Lv 4 10, D-1161) `MANPOWER_LIMIT_OVER` (1, the limit past Lv 4 the row + 1, D-1103 point 611, D-1144) `MANPOWER_LIMIT_TOP` (36 at Lv 21, D-1161) `ROOM_BANDS` (10 / 20 / 30 / 40, D-1161) `WP_TO_GOLD` (accepted 2026-11-19) `OPENING_OUT` `RAW_VALUE` (D-1046) `RELIC_ANCHORS` (D-1046; the Lv 21 5★ Claude's) `LEVEL_WEEKS` (D-1079) `THRALL_UPKEEP_SHARE` `THRALLS_PER_MASTER` (D-1060) `INN_IR_TOP` (D-1099 point 15) `COIN_SHARE` (D-1100 point 1) `START_WOOD` (D-1100 point 5) `BOX_SHARE` (D-1100 point 14) `ESCAPE_WEEKS` (the escape attempt "1 every 24 weeks, can be less", D-1103 point 487) `DEBT_RAID_WEEKS` (a debtor "on average maybe one raid every 18 weeks", point 487) `NO_EVENT_SHARE` (0.2: "sometimes can be no events too (liek 20% of the time or something?)", D-1103 point 635, D-1153) `FIRST_EVENT_WEEK` (10: "events should only start from like week 10", point 635) `RAID_TAKE` (2: "losing a raid should be 2x its pay", point 638) `LEEWAY_MAX` (2: "if neede you can give 1-2 morale leeways to the leveling requirements", point 504; R34's leeway is one everyday moodlet's Morale, at most this; D-1132; with the rival a fixed 1 Morale, point 516, the leeway is 1 at every level and the cap does not bind, D-1133).
-- **Claude's** (open to the designer): `INJURY_CAP_SHARE` (⅔ of a won quest's profit share, accepted by the designer, D-1112) `SOFT_CAP` (the designer's 20) `GRIND` `POINTS_PER_WP` `TOGGLE_MIN` `TILE_STEP_GOLD` (D-1066) `WALK_MEDIUM` `WALK_OFFICE` `WALK_MARKET` `WALK_ORDER` `WALK_MAKERS` `WALK_MATERIALS` (the walkthrough's plan, D-1045, D-1050, D-1055; `WALK_MARKET` E-0383; `WALK_MATERIALS` D-1139: the Work Yard's clay yield at Lv 1) `MORALE_STAFF` `PRESTIGE_STAFF` (beyond the designer's Lv 16 / 21 splits) `OLD_MORALE_POINTS` (D-1054) `UNMET_ITEMS` `ROOM_RELIC_SHARE` `PRODUCTION_BONUS` (from the designer's "eg 5%/10%") `DRAW_MIN` `SIZE_OVERRIDE` `PROGRESS_SHARE` (a check target only) `BOUGHT` `GOODS_SHARE` `UNLIMITED_COUNT` `OFFERS` `SUPPLY_SPREAD` `RUNG_WEEKS` (from "every few weeks") `WAGE_SHARE` `WORK_XP` `WORK_XP_PER_LEVEL` `SKILL_XP_WORK`.
+- **Claude's** (open to the designer): `INJURY_CAP_SHARE` (⅔ of a won quest's profit share, accepted by the designer, D-1112) `SOFT_CAP` (the designer's 20) `GRIND` `POINTS_PER_WP` `TOGGLE_MIN` `TILE_STEP_GOLD` (D-1066) `WALK_MEDIUM` `WALK_OFFICE` `WALK_MARKET` `WALK_ORDER` `WALK_MAKERS` `WALK_MATERIALS` (the walkthrough's plan, D-1045, D-1050, D-1055; `WALK_MARKET` E-0383; `WALK_MATERIALS` D-1139: the Work Yard's clay yield at Lv 1) `MORALE_STAFF` `PRESTIGE_STAFF` (beyond the designer's Lv 16 / 21 splits) `OLD_MORALE_POINTS` (D-1054) `OLD_FORGE_MODS` (D-1178: the Forge's tier-step and upgrade mods 0.05 / 0.25, frozen as the Warden's Resistance's inputs when the Forge went) `UNMET_ITEMS` `ROOM_RELIC_SHARE` `PRODUCTION_BONUS` (from the designer's "eg 5%/10%") `DRAW_MIN` `SIZE_OVERRIDE` `PROGRESS_SHARE` (a check target only) `BOUGHT` `GOODS_SHARE` `UNLIMITED_COUNT` `OFFERS` `SUPPLY_SPREAD` `RUNG_WEEKS` (from "every few weeks") `WAGE_SHARE` `WORK_XP` `WORK_XP_PER_LEVEL` `SKILL_XP_WORK`.
 
 ## 4. The Core Balancing Table
 

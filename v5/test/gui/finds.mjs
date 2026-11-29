@@ -1,6 +1,6 @@
 // GUI check, rare finds and the Prestige prizes (D-0426 item 4): loads the saves `npx tsx test/gui/finds-save.ts <dir>` writes. On the
 // Unknowns save: the top bar's next goal and what it pays, and the next prize; the Unknowns list marks the rare Unknowns; identifying the
-// material Unknown opens its find card (the engine's headline, the Material's name and where it waits) above the screen, which closes;
+// relic Unknown opens its find card (the engine's headline, the relic's name and where it waits) above the screen, which closes;
 // meeting the 3★ recruit opens one too; then phone width. On the Reward save: the rare drop's highlighted line.
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/finds.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
@@ -60,12 +60,12 @@ await click('[data-door="unknowns"]');
 await page.waitForSelector('.k-stitle:text-is("Unknowns")'); // the crumb ("8 to reveal") is gone: the title
 check((await page.locator('[data-testid="shelf-ticket"][data-rare="1"] .k-badge').count()) === 2, 'the Unknowns shelf marks both rare Unknowns');
 check((await page.locator('[data-testid="finds"]').count()) === 0, 'no find card before a reveal');
-await click('[data-testid="shelf-ticket"][data-kind="material"] [data-testid^="rv"] button');
+await click('[data-testid="shelf-ticket"][data-kind="relic"] [data-testid^="rv"] button');
 await closePull();
 await page.waitForSelector('[data-testid="finds"]');
 const card = await page.locator('[data-testid="finds"]').innerText();
-check(/A \d(½)?★ Material!/.test(card) && /forge it at the Smithy/.test(card), 'identifying the material opens its find card (headline, where it waits)');
-await shot('find-material');
+check(/A \d(½)?★ relic!/.test(card) && /Stock/.test(card), 'identifying the relic opens its find card (headline, where it waits)');
+await shot('find-relic');
 await click('[data-testid="finds"] button:has-text("Got it")');
 check((await page.locator('[data-testid="finds"]').count()) === 0, 'Got it closes the find card');
 await click('[data-testid="shelf-ticket"][data-kind="recruit"] [data-testid^="rv"] button');
@@ -80,7 +80,7 @@ await page.setViewportSize({ width: 1366, height: 900 });
 
 await load('finds-reward.json', '[data-testid="loot"]');
 const drops = page.locator('[data-testid="rare-drop"]');
-check((await drops.count()) === 1 && /A rare find: a material Unknown!/.test(await drops.innerText()), 'the Reward screen highlights the rare drop (one, the material Unknown)');
+check((await drops.count()) === 1 && /A rare find: a .*relic Unknown!/.test(await drops.innerText()), 'the Reward screen highlights the rare drop (one, the relic Unknown)');
 await shot('reward-rare');
 
 await browser.close();

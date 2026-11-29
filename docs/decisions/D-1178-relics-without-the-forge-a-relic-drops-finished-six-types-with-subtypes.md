@@ -65,3 +65,22 @@ The designer found the Forge "VERY VERY annoying" (D-1103 point 693). Relics go 
   - A relic keeps its ticket's whole value.
   - No Craftsmanship cap.
   - The Forge leaves the build list.
+
+## Built
+
+Built 2026-11-29 (branch of the D-1178 build; the rules above unchanged). Where: `v5/src/engine/roster/relics.ts` (was `forge.ts`), `roster/value.ts`, `roster/index.ts` (the reveal, the slot score), `data/content.ts` (`RELIC_TYPES`, `RELIC_SUBTYPES`, `SLOT_TYPE`), `P.slots.askTypes`, `P.relic.foundCount` (was `P.forge.foundCount`), the relic text call (`text/ai.ts relicRequest`, `ai/prompts/relic.ts`), both UIs, the auto-player, the paper (`tools/balance`). Removed: the Forge (its building, research node, line membership, names, screens and commands), Materials, Craftsmanship, `P.forge`, `P.relic.pickCut` / `extraQuality` / `forgeUpgradeValue`, the relic traits, the Broker's Hall's relic request (`P.broker.relicMult`), `TYPE_SKILLS`, the Forge's notice event and its Material gift, the auto-player's `forgeAct` and `relicRequestAct`. The design page is [relics.md](../design/relics.md); forge.md is superseded.
+
+Claude's readings in the build (each the simplest):
+- **The Type lean rolls at its strength** like every lean (it was unrolled, "a Type it suits"): the strongest Type lean that applied names the Type; none applied, random of the six.
+- **The relic's text call** names it, writes its line and picks the subtype from its Type's list (the forge call's `kind` logic). The Material call's quality picks went with the Material: the engine's roll stands.
+- **A relic reveal is rare by its star** (`P.finds.revealStar`, as a Material's, D-0808); a Prestige prize relic keeps its find moment.
+- **The ladder**: the first relic prize stays a finished relic in a Type some room asks (D-1022 point 5); the later relic prizes (were Material Unknowns) are relic Unknowns at the prize's star (rung kind `relicUnknown`).
+- **The Colosseum's and the Armory's bonus** read the star of the relics in the thralls' cells and the mercs' rooms (was their Craftsmanship); the ledger's text says so.
+- **The relic slots research's readiness** is unchanged (any building at tier 2; it never read the Forge).
+- **The Broker's Hall's research** follows the Training Pit alone (was the Pit or the Forge); the auto-player wants it once the Pit and the pens stand.
+- **The Warehouse combine**: no Craftsmanship, no traits (the Type of one of the two, the value between theirs, 2-4 qualities from their pool; `P.inventory.combineTraits` went).
+- **A faction's "Material ticket" loot lean** (the Dragon Throne) is its "Relic ticket" lean.
+- **E-0398's curios that hold a 'material'** hold a relic (`port-locations.mjs` maps the word).
+- **The Warden's Resistance** keeps the old Forge need table's own method; its two inputs (the Forge's tier-step and upgrade mods, 0.05 and 0.25) are frozen as the paper's `OLD_FORGE_MODS`, so `P.captives.resistance` stands.
+- **The paper**: the relic ticket is the `mat` count, open from T1 (`lootUnlocks` has no forge gate; the relic row's weight is fitted to the relic slots' anchors counted from T1); `D.relicValue` keeps the ticket's whole value; R74 now checks that no Forge or Forge value rule is left; R76 checks every level.
+- **Building slots** are kept as they are, only re-typed: the designer's next change (D-1179) replaces every relic slot.

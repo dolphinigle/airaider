@@ -207,9 +207,9 @@ export function checkRules(D, C, ops) {
   for (const x of lo.boxAt) if (x.forced > 1e-9) bad('R61', `${x.d} at Lv ${x.L}: a forced box in ${Math.round(x.forced * 1000) / 10}% of its pulls (only a box fits the rarity drawn)`, 'the roll-down (D-1100 point 28)');
   for (const x of lo.boxOver) bad('R61', `${x.d} at Lv ${x.L}: a box in ${Math.round(x.rate * 100)}% of its quests (${Math.round(x.forced * 100)}% where only a box fits the rarity drawn, whatever its weight; section 6)`, x.forced >= T.BOX_SHARE ? 'a question for the designer (the box as the only take-all row above Uncommon+)' : 'the box row\'s weight (the fit)');
   // R62: the rows' prices
-  { const want = { goods: 0.8, recruit: 1, captive: 1, material: 1, box: 0.9 }; if (C.loot.rows.some(r => r.row === 'gold')) bad('R62', 'the loot rows hold a gold row (D-1100 point 28: gold is its own tier)', 'P.loot.rows'); for (const r of C.loot.rows) { const p = want[r.row] ?? 1; if (r.price !== p) bad('R62', `the ${r.row} row's price ${r.price}, the designer's ${p}`, 'P.loot.rows'); } }
+  { const want = { goods: 0.8, recruit: 1, captive: 1, relic: 1, box: 0.9 }; if (C.loot.rows.some(r => r.row === 'gold')) bad('R62', 'the loot rows hold a gold row (D-1100 point 28: gold is its own tier)', 'P.loot.rows'); for (const r of C.loot.rows) { const p = want[r.row] ?? 1; if (r.price !== p) bad('R62', `the ${r.row} row's price ${r.price}, the designer's ${p}`, 'P.loot.rows'); } }
   // R63: the engine runs the fitted weights (the counts a game are the fit's)
-  { const wr = W('loot.ticketWeights'), cur = C.P.loot.ticketWeights; for (const k of ['recruit', 'captive', 'material', 'box']) if (!near(cur?.[k] ?? -1, wr[k], 0.03)) bad('R63', `params.ts runs the ${k} weight ${cur?.[k]}, the fit ${wr[k]}: the engine deals other counts than the paper's ${r2(lo.game.rec)} / ${r2(lo.game.cap)} / ${r2(lo.game.mat)}`, 'balance-apply'); }
+  { const wr = W('loot.ticketWeights'), cur = C.P.loot.ticketWeights; for (const k of ['recruit', 'captive', 'relic', 'box']) if (!near(cur?.[k] ?? -1, wr[k], 0.03)) bad('R63', `params.ts runs the ${k} weight ${cur?.[k]}, the fit ${wr[k]}: the engine deals other counts than the paper's ${r2(lo.game.rec)} / ${r2(lo.game.cap)} / ${r2(lo.game.mat)}`, 'balance-apply'); }
   // R64 (D-1129): the drops a loss keeps: none (every drop in the chest after the last fight), so the drops' keep is the odds
   for (const r of D.rows) { const q = r.wq; if (Math.abs(q.dropF - q.odds) > 1e-9 && q.loot.goods + q.loot.kind > 1e-12) bad('R64', `Lv ${r.L}: the drops' keep ${r2(q.dropF)} is not the odds ${q.odds}`, 'quest()'); }
   // R65: the leans
@@ -230,15 +230,16 @@ export function checkRules(D, C, ops) {
     if (Math.abs(ir - T.INN_IR_TOP) > 0.02 * T.INN_IR_TOP) bad('R70', `the Lv 21 Inn gives +${Math.round(ir * 100)}% (k ${W('roster.ticketIrPerWp')} x ${BASE(T.MAX_LEVEL)} x E ${r2(E)}), the designer's +${T.INN_IR_TOP * 100}%`, 'INN_IR_TOP'); }
   // R72 (also derive.mjs): the anchors
   if (!eqJ(T.RELIC_ANCHORS, { 11: { star: 1, n: 1 }, 16: { star: 3, n: 2 }, 21: { star: 5, n: 2 } }) || D.eff.relicSlotsOpen !== 2) bad('R72', 'the relic anchors or the slots\' tier moved', 'RELIC_ANCHORS');
-  // R74: the Forge
-  if ((C.buildings.find(b => b.name === 'Forge')?.buildTier ?? 1) !== 2 || C.P.relic.forgeUpgradeValue !== 0.1) bad('R74', 'the Forge is not tier 2 with +10% upgrades', 'the Forge');
-  // R75: the Value bands (5★ a full nightmare reward at Lv 21, its whole budget: Claude's reading); 5★ extremely hard (the mean Lv 21 Material at most 4★)
+  // R74 (D-1178): the Forge is gone: no Forge building, and no relic Forge value (P.relic.forgeUpgradeValue, pickCut)
+  if (C.buildings.some(b => b.name === 'Forge') || C.P.relic.forgeUpgradeValue != null || C.P.relic.pickCut != null) bad('R74', 'a Forge or its value rule is still in the content', 'the Forge (D-1178)');
+  // R75: the Value bands (5★ a full nightmare reward at Lv 21, its whole budget: Claude's reading); 5★ extremely hard (the mean Lv 21 relic at most 4★)
   { const nm = quest('nightmare', T.MAX_LEVEL), want = [...[1, 6, 11, 16].map(L => Math.round(quest('easy', L).budget * T.WP_TO_GOLD)), Math.round(nm.budget * T.WP_TO_GOLD)];
     if (!eqJ(W('relic.valueRows'), want)) bad('R75', `the Value bands ${JSON.stringify(W('relic.valueRows'))}, the rule's ${JSON.stringify(want)}`, 'balance-apply');
-    if (D.relicValue(T.MAX_LEVEL).star > 4) bad('R75', `the mean Lv 21 Material is ${D.relicValue(T.MAX_LEVEL).star}★`, 'the 5★ band'); }
-  // R76: a Material made outside loot (where the Forge does not stand: T1) is worth the easy card's loot part, 1 - its gold share, at its level
-  for (const L of LEVELS.filter(x => tierOf(x) < (C.buildings.find(b => b.name === 'Forge')?.buildTier ?? 2))) { const v = D.relicValue(L), want = Math.round(quest('easy', L).budget * T.WP_TO_GOLD * (1 - W('loot.questGold').easy));
-    if (v.fromLoot || v.raw !== want) bad('R76', `Lv ${L}: an outside Material is worth ${v.raw}, not the easy card's loot part ${want}`, 'relicValue'); }
+    if (D.relicValue(T.MAX_LEVEL).star > 4) bad('R75', `the mean Lv 21 relic is ${D.relicValue(T.MAX_LEVEL).star}★`, 'the 5★ band'); }
+  // R76 (D-1178: a relic from loot from T1): a relic the weekly quest's loot does not deal is the ladder's, made outside the loot: worth the
+  // easy card's loot part, 1 - its gold share, at its level; a loot relic keeps its ticket's whole value
+  for (const L of LEVELS) { const v = D.relicValue(L), want = Math.round(quest('easy', L).budget * T.WP_TO_GOLD * (1 - W('loot.questGold').easy));
+    if ((!v.fromLoot && v.raw !== want) || v.value !== v.raw) bad('R76', `Lv ${L}: a relic is worth ${v.value}, not its ticket's ${v.fromLoot ? 'loot value' : `outside value ${want}`}`, 'relicValue'); }
   // R41 with D-1076 (the designer: "manpower limit falls when prestige falls: should be yes"): a rung's manpower counts only while the Prestige
   // held (with everyone home) reaches it; on the table held never falls, so the limit at a level's reach is the rungs paid by then
   for (let L = 2; L <= T.MAX_LEVEL; L++) if (row(L).prestige < row(L - 1).prestige - 1e-9) bad('R41', `Lv ${L}: the Prestige held ${r2(row(L).prestige)} WP falls under Lv ${L - 1}'s: the limit would drop (D-1076)`, 'PRESTIGE_STAFF');

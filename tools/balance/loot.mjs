@@ -1,12 +1,12 @@
 // The loot engine's expectation on paper (E-0382 step 4; design/loot.md "The pull"; D-1097, D-1098, D-1099). It reads the SAME table the
 // engine draws from (P.loot.rows, parsed by engine/loot/table.ts through tree-dump.mts) and computes, exactly up to a quadrature of the
-// ±10% variance and a log grid of the budget left, what a pull of a budget pays: gold, goods by tier, recruit / captive / Material tickets,
+// ±10% variance and a log grid of the budget left, what a pull of a budget pays: gold, goods by tier, recruit / captive / relic tickets,
 // items, lootboxes and their contents. No Monte Carlo: a DP over (the non-gold draws made, the budget left).
 //
 // The pull, as engine/loot/index.ts: each draw multiplies the budget left by 1 ± variance (uniform), is Gold with the source's chance (the
 // budget left in gold, the pull ends; D-1100 point 28), else rolls a rarity tier (the difficulty's odds), rolls down a tier while nothing
 // but a box fits (below Common: Gold), picks a row among those that give something that fits (by weight)
-// and an option of its cell (equally likely). Gold, goods, a Material ticket and a lootbox take all the budget left and end the pull; a
+// and an option of its cell (equally likely). Gold, goods, a relic ticket and a lootbox take all the budget left and end the pull; a
 // unit ticket or an item takes its value and the pull goes on; the `draws`-th non-gold draw ends it, the rest in gold.
 
 // the vector a pull pays, in gold of value (counts are expected numbers)
@@ -58,23 +58,23 @@ export function lootModel(C, o) {
   // each row's cells as options with their cost: 'all' (takes the budget left) or a fixed cost; a budget-star item its stars' costs
   const rows = C.loot.rows.map(r => ({ row: r.row, price: r.price, weight: o.weights[r.row] ?? r.weight, unlock: r.unlock,
     cells: Object.fromEntries(Object.entries(r.cells).map(([t, xs]) => [t, xs.map(x => {
-      if (x.thing === 'gold' || x.thing === 'material' || x.thing === 'box') return { ...x, all: true };
+      if (x.thing === 'gold' || x.thing === 'relic' || x.thing === 'box') return { ...x, all: true }; // D-1178: the relic ticket (was the Material's), the K.mat count
       if (x.thing === 'goods') return { ...x, all: true, gs: goodsGold[x.goodsTier] ?? [] };
       if (x.thing === 'recruit' || x.thing === 'captive') return { ...x, cost: ticketValue(x.star) * r.price };
       if (x.budgetStar) return { ...x, costs: itemStars(x.item).map(st => itemValue({ ...x.item, star: st }) * r.price) };
       return { ...x, cost: itemValue(x.item) * r.price };
     })])) }));
   const fits = (x, B) => (x.all ? B >= 1 : x.costs ? x.costs[0] <= B : x.cost <= B); // goods: checked in draw() on the row's price
-  const unlocked = (p, r, x) => (r.unlock === 'goods' ? x.thing !== 'goods' || x.goodsTier <= p.goodsMax : r.unlock === 'prison' ? p.pens : r.unlock === 'forge' ? p.forge : true);
+  const unlocked = (p, r, x) => (r.unlock === 'goods' ? x.thing !== 'goods' || x.goodsTier <= p.goodsMax : r.unlock === 'prison' ? p.pens : true); // D-1178: the relic row is 'always'
   // Gauss-Legendre (3 points, below) over the uniform ±variance
   const GL = [[-0.7745966692, 0.5555555556], [0, 0.8888888889], [0.7745966692, 0.5555555556]].map(([x, w]) => [1 + vari * x, w / 2]); // Gauss-Legendre (3 points) over the uniform ±variance
   const GN = 110, GMAX = 2e7, lg = Math.log(GMAX) / (GN - 1), grid = Array.from({ length: GN }, (_, i) => Math.exp(i * lg));
   const profiles = new Map();
-  /** A source's profile: its odds, inside a box or not, the unlocks (goodsMax: the highest goods tier that drops; pens; forge). */
+  /** A source's profile: its odds, inside a box or not, the unlocks (goodsMax: the highest goods tier that drops; pens). */
   function profile(key, odds, inBox, un, gc = 0) {
-    const k = `${key}|${inBox}|${un.goodsMax}|${un.pens}|${un.forge}|${gc}`;
+    const k = `${key}|${inBox}|${un.goodsMax}|${un.pens}|${gc}`;
     if (profiles.has(k)) return profiles.get(k);
-    const p = { goodsMax: un.goodsMax, pens: un.pens, forge: un.forge, odds, inBox, gc, V: [], key: k }; // gc: the Gold chance a draw (D-1100 point 28) // only the unlocks from `un` (a box is made from its parent profile)
+    const p = { goodsMax: un.goodsMax, pens: un.pens, odds, inBox, gc, V: [], key: k }; // gc: the Gold chance a draw (D-1100 point 28) // only the unlocks from `un` (a box is made from its parent profile)
     profiles.set(k, p);
     p.rows = rows.filter(r => !(inBox && r.row === 'box')); // D-1099 point 20: a box's contents can be gold; never a box inside a box
     return p;
@@ -133,7 +133,7 @@ export function lootModel(C, o) {
         drop(n, q, sum(ix.map(([g]) => Math.floor(B / (g * r.price)) * g)) / Math.max(1, ix.length), out); return; }
       case 'recruit': case 'captive': { const kc = x.thing === 'recruit' ? K.rec : K.cap; out[kc] += q; out[kc + 1] += q * x.cost; contDrop(p, n, B - x.cost, q, x.cost, out); return; }
       case 'item': { const c = x.costs ? x.costs.filter(y => y <= B).at(-1) : x.cost; out[K.item] += q; out[K.itemV] += q * (c / r.price); contDrop(p, n, B - c, q, c / r.price, out); return; }
-      case 'material': out[K.mat] += q; out[K.matV] += q * (B / r.price); drop(n, q, B / r.price, out); return;
+      case 'relic': out[K.mat] += q; out[K.matV] += q * (B / r.price); drop(n, q, B / r.price, out); return;
       case 'box': { const worth = B / r.price; out[K.box] += q; out[K.boxV] += q * worth; const c = V(boxOf(p), 0, worth); c[K.n] = 0; c[K.mv] = 0; c[K.boxF] = 0; addTo(out, c, q); drop(n, q, worth, out); return; } // the box is one drop; its contents' own count is not the board's
     }
   }

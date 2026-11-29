@@ -1,3 +1,5 @@
+> **Superseded by [D-1178](../decisions/D-1178-relics-without-the-forge-a-relic-drops-finished-six-types-with-subtypes.md) (2026-11-29): there is no Forge, no Material and no Craftsmanship; a relic drops finished ([relics.md](relics.md)). This page is history.**
+
 # Relic forge
 
 > **The Types and their skills (rule 2) are replaced by [relics.md](relics.md) section 10 (D-1103 points 601-604): nine Types, one a workshop, with flavour subtypes.** **Reworked and built 2026-11-22 (D-1096):** [relics.md](relics.md) is the rule for the Material, Craftsmanship (the Forger's skill by the star cap, a cap on the qualities), the Type pick's 10% cut of the value, re-forging, the slot score, the price and the relic request. This page's rules 1, 3 to 7, 9 and 11, the need threshold and the forged Skill quality are history; the Forge as a building, its one Forger and one place, the week's making (rule 15) and the slots (rule 10) stand.

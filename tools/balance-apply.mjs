@@ -33,7 +33,7 @@ const OLD = [
   ['prestige.buildingMax', 'prestige.buildingMaxW'], ['prestige.manpower.perRung', 'prestige.ladder.rungs'], ['prestige.ladder.first', 'prestige.ladder.rungs'], ['prestige.ladder.linear', 'prestige.ladder.rungs'], ['prestige.ladder.quad', 'prestige.ladder.rungs'], ['prestige.ladder.afterFirst', 'prestige.ladder.rungs'], ['prestige.ladder.round', 'prestige.ladder.rungs'],
   ['prestige.slotBase', 'prestige.purchase'], ['prestige.research', 'prestige.purchase by build tier'], ['prestige.tierStep', 'prestige.purchase'], ['prestige.otherNode', 'prestige.purchase'], ['prestige.relicSlotNode', 'prestige.purchase'],
   ['base.slotCopyGrowth', 'none: a copy costs its tier\'s price'], ['base.roomCopyStep', 'none: a room costs its tier\'s price'], ['morale.dreadFactor', 'morale.dreadLevelWp'],
-  ['contracts.payPerWp', 'contracts.surplusWp'], ['contracts.payCap', 'contracts.surplusWp'], ['contracts.loanFeeMult', 'the merc\'s week + S'], ['contracts.relicMult', 'the floor + S'], ['contracts.captiveMult', 'the floor + S'],
+  ['contracts.payPerWp', 'contracts.surplusWp'], ['contracts.payCap', 'contracts.surplusWp'], ['contracts.loanFeeMult', 'the merc\'s week + S'], ['contracts.captiveMult', 'the floor + S'],
   ['quest.budgetDifficulty', 'quest.mult'], ['quest.budgetLevelCap', 'none'], ['quest.budgetPerLevel', 'none'], ['quest.budgetPerStar', 'none (D-1019)'], ['quest.warRoomStarPerTier', 'none (D-1019)'], ['quest.warRoomEffPerStep', 'none (D-1019)'], ['quest.starFoeFactor', 'none (D-1019)'],
   ['items.share', 'quest.itemWp'], ['slots.skillCapTenths', 'none (D-1022)'], ['slots.attrCapTenths', 'none (D-1022)'], ['slots.askTypes.equip', 'none (D-1022)'],
 ];

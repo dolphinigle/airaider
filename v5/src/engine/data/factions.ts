@@ -8,7 +8,7 @@ import type { Race } from './content';
 import ledgerJson from './ledger.json';
 
 /** A faction's loot lean (point 411): one of the six plain loot rows, XP items, Items, or none (null). */
-export type LootLean = 'Gold' | 'Goods' | 'Recruit ticket' | 'Captive ticket' | 'Material ticket' | 'Lootbox' | 'XP items' | 'Items' | null;
+export type LootLean = 'Gold' | 'Goods' | 'Recruit ticket' | 'Captive ticket' | 'Relic ticket' | 'Lootbox' | 'XP items' | 'Items' | null;
 
 export interface FactionDef {
   id: string;              // short stable id (choice ids use the faction's place in FACTIONS)
@@ -127,7 +127,7 @@ const ROWS: readonly Omit<FactionDef, 'goods'>[] = [
     voice: 'Exact and dry, like a ledger. Numbers, weights and terms; no feelings.',
     line: 'Contract 4,112. Item: one blue gem, three grains, stolen. Task: recover and return. Fee: weighed in gold on delivery. For the Hoardlord.',
     banner: ['#1d1d1d', '#d9672b'], mark: 'an ember in a locked chest on black',
-    lean: 'Material ticket', skills: ['Smithing', 'Spirit'], traits: ['Proud', 'Greedy'],
+    lean: 'Relic ticket', skills: ['Smithing', 'Spirit'], traits: ['Proud', 'Greedy'], // D-1178: the lean was the Material ticket
     backgrounds: ['Smith', 'Priest', 'Apprentice'], styles: ['Ancient'],
     goodsFrom: ['Smithy', 'Shrine'],
     t5: 'Smithy' },

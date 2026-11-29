@@ -1,6 +1,6 @@
 // engine/roster/ward: the Captive Yard's Warden and its Captive place (D-0857, D-0859; design/mercs.md "Captives and thralls").
 // The Yard's tier-1 Interrogation Room (WARD_NODE, a named upgrade the player clicks, D-0799) opens the Warden place (the Yard's
-// 'warden' Job, mercs only) and the Captive place beside it (s.roster.ward, as the Forge's Material place is s.roster.draft). The
+// 'warden' Job, mercs only) and the Captive place beside it (s.roster.ward). The
 // captive stays in the pens. Its order is break (to a thrall; the Warden works at Intimidation) or win over (to a merc; Negotiation).
 // Its Resistance is P.captives.resistance by its unit star (the old Forge need table), x P.captives.winOverMult to win over. Each week the Warden
 // works it at home: share = work / Resistance (at most 1), weeks = 1 + P.captives.slope x (1 - share), progress += 1 / weeks; it
@@ -179,7 +179,7 @@ function convert(s: GameState, c: Merc, order: WardOrder, warden: Merc | undefin
 }
 
 /**
- * D-0857 point 4 (End week, beside the Forge's step): with the pair locked and the Warden home this week (`away`: the squad; loans and
+ * D-0857 point 4 (End week): with the pair locked and the Warden home this week (`away`: the squad; loans and
  * students idle it too), progress += 1 / weeks at this week's work; at 1 the captive converts into a free cell or room, else it waits.
  * A pair whose Warden is gone is ended here (the progress is lost). Pushes the Warden's work line (its XP, the report). Report lines.
  */

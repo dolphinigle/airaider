@@ -68,7 +68,7 @@ export function addFavour(s: GameState, id: string, amount: number, why: string)
 // ------------------------------------------------------------ each faction's loot table (points 426-430, tools/faction-lane-odds.ts)
 
 const ITEM_ROWS = ['raise', 'addSkill', 'heal', 'attrTrade', 'rerollAttack', 'annul'];
-const LEAN_ROW: Record<string, string> = { 'Recruit ticket': 'recruit', 'Captive ticket': 'captive', 'Material ticket': 'material', Lootbox: 'box', Goods: 'goods', 'XP items': 'skillXp' };
+const LEAN_ROW: Record<string, string> = { 'Recruit ticket': 'recruit', 'Captive ticket': 'captive', 'Relic ticket': 'relic', Lootbox: 'box', Goods: 'goods', 'XP items': 'skillXp' };
 /**
  * A faction's loot table, derived from its roster row, never hand-made (point 427): the general table with its loot lean's row weighing
  * P.factions.leanWeight (Items: every item row; XP items: the Skill XP row; Gold: its chance, factionGoldChance; none: nothing) and its

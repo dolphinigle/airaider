@@ -71,7 +71,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // MORALE_PEAK (0.75) retired (D-1055): mercs' and thralls' items are both sized from the T1 middle row x P(mid_t) / P(mid_1)
   // MORALE_EFFICIENCY (0.8, D-1044) deleted (D-1045): a symptom patch; the root was items sized at the tier peak with rations on top.
   POINTS_PER_WP: 10,                                         // Claude's (the display scale, x10 like gold; the designer: Morale and Prestige ARE WP)
-  // the traits' and the Blessed relic's Morale in old points (D-0298, D-0427), written x the old point's size today (derive misc.traitScale)
+  // the traits' Morale in old points (D-0298), written x the old point's size today (derive misc.traitScale)
   // D-1054: a trait's Morale = its old points x TRAIT_SHARE x the Morale to reach the merc's next level (morale.traitShare). D-0298's
   // +-1 / +-2 old points were set where a level's step was about 10 points, so about +-10% / +-20% (the coordinator's reading, a choice for
   // the designer); a constant sized at T1 (half a T1 item) blocked a gloomy merc for good (a Pessimist's -2 = Lv 2's whole threshold)
@@ -82,7 +82,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // walkthrough's merc's Morale less one everyday moodlet's (Beside a rival, the engine's moodletMoraleOf: a fixed 1 at every level since
   // D-1133, D-1103 point 516, so the cap does not bind), at most this (derive.mjs, R34)
   LEEWAY_MAX: 2,
-  OLD_MORALE_POINTS: { traits: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 }, blessed: 1 },                                         // the display scale: 1 WP = 10 Morale = 10 Terror = 10 Prestige = 10 gold
+  // D-1178: the Warden's Resistance keeps the old Forge need table's own written method (1★ a skill-3 worker in a bare building, 5★ a
+  // skill-15 one with every step and upgrade); its inputs were the Forge's mods, frozen here as numbers when the Forge was removed
+  OLD_FORGE_MODS: { tierStep: 0.05, upgrade: 0.25 },
+  OLD_MORALE_POINTS: { traits: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } }, // D-1178: the Blessed relic trait is gone                                         // the display scale: 1 WP = 10 Morale = 10 Terror = 10 Prestige = 10 gold
   // RATION_WP (a token 0.025 WP) was a tunable: deleted, D-1045. The designer: "ration use is incredibly low? i thought the balancer says
   // we do soemthing like: 1.0 WP spent on consumption for merc, dividied by T1 needs shouldnt it be 0.2 per goods?" A tier-1 item (and the
   // ration that stands in for it) draws a merc's WP over the tier-1 basic needs, capped at the T1 peak's item: 0.2 at Lv 1, the peak's

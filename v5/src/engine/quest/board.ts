@@ -54,8 +54,8 @@ export const longQuest = (d: Difficulty): boolean => d === 'hard' || d === 'nigh
 /** D-0804: a standing nightmare's weeks left on the board, this one counted (1 = its last week); null for a weekly card. */
 export const weeksLeft = (s: GameState, q: Quest): number | null => (q.stands == null ? null : Math.max(0, q.stands - s.week + 1));
 /**
- * The War Room's targetable reward kinds (D-0305). D-0426 item 4 (Claude's reading): a Material is a rare find, never ordered, so
- * it is not a target (a ticked Material guaranteed one a week); it drops only from the plain kind roll.
+ * The War Room's targetable reward kinds (D-0305). D-0426 item 4 (Claude's reading): a relic is a rare find, never ordered, so
+ * it is not a target; it drops only from the plain kind roll (D-1178: the relic ticket, was the Material's).
  */
 export const TARGET_KINDS: TargetKind[] = ['gold', 'recruit', 'captive', 'goods'];
 

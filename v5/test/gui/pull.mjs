@@ -49,11 +49,11 @@ check((await page.locator(TK).count()) === 8, 'eight Unknowns, each a ticket car
 check((await page.locator(`${TK} .ln`).count()) >= 8, 'lean chips on the tickets');
 check((await page.locator(`${TK} .sr`).count()) >= 8, 'every ticket star is a star row');
 check((await page.locator(`${TK} .un-kind`).evaluateAll(els => els.filter(e => (e.dataset.tip ?? '').split('\n').length >= 3).length)) === 8 && !/flavor/i.test(await page.locator('main').innerText()), 'each ticket\'s flavor, value and origin in its kind icon\'s tip, never labelled');
-check((await page.locator(`${TK}[data-kind="material"] .sr[data-tip^="Base star"]`).count()) === 2, 'the two Material tickets show their base star');
+check((await page.locator(`${TK}[data-kind="relic"] .ln.base`).count()) === 2, "the two relic tickets show their star");
 await page.locator(`${TK} .ln`).nth(1).hover();
 await page.waitForTimeout(150);
 const tip = await page.locator('#tip').innerText().catch(() => '');
-check(/(Skill|Battle skill|Race|Gender|Body trait|Material Type|Element|Style|Attribute|No leans)/.test(tip), `a chip's tooltip names its group (${tip.replace(/\n/g, ' / ')})`);
+check(/(Skill|Battle skill|Race|Gender|Body trait|Relic Type|Element|Style|Attribute|No leans)/.test(tip), `a chip's tooltip names its group (${tip.replace(/\n/g, ' / ')})`);
 await shot('unknowns');
 await grey('unknowns-grey');
 await click('button:has-text("Icon key")');
@@ -163,15 +163,7 @@ await page.waitForSelector('[data-testid="pull-grid"]');
 await click('button:has-text("Skip")');
 await click('[data-testid="pull-summary"] [data-testid="pull-close"]');
 await click('.shead button:has-text("←")'); // ← Back (its destination in the tip)
-const forge = page.locator('[data-door="forge"]');
-if (await forge.count()) {
-  await forge.first().click();
-  await page.waitForTimeout(300);
-  const pickM = page.locator('[data-testid="forge-mat"]').first();
-  if (await pickM.count()) { await pickM.click(); await page.waitForTimeout(300); }
-  check((await page.locator('.sr').count()) > 0, 'the Forge shows its stars as star rows');
-  await shot('forge');
-} else check(false, 'the Forge door on the base');
+// D-1178: no Forge screen (a relic drops finished)
 
 await browser.close();
 if (errors.length) console.log('CONSOLE ERRORS:\n' + errors.join('\n'));
