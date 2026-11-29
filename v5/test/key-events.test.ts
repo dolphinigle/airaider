@@ -56,16 +56,16 @@ describe('D-0603, D-1126: the milestones', () => {
     for (let i = 0; i < 4; i++) { nextWeek(s); expect(keysIn(s)).toEqual([]); }
   });
 
-  it('the Embassy: +10 favour with the faction of the race most of the mercs are (seed 3: two easterners and an elf: the Eastern Empire)', () => {
-    const s = newGame({ seed: 3 });
-    expect(s.roster.mercs.map(m => m.traits.find(t => t.kind === 'race')!.name).sort()).toEqual(['easterner', 'easterner', 'elf']);
+  it('the Embassy: +10 favour with the faction of the race most of the mercs are (seed 8: two northerners and a westerner: the Northern Jarldom)', () => {
+    const s = newGame({ seed: 8 }); // D-1179: the RNG stream moved (no room wants); was seed 3's two easterners
+    expect(s.roster.mercs.map(m => m.traits.find(t => t.kind === 'race')!.name).sort()).toEqual(['northerner', 'northerner', 'westerner']);
     s.week = 12;
     s.base.buildings.Embassy = makeBuilding('Embassy', 20);
     nextWeek(s);
     expect(keysIn(s)).toEqual(['key.embassy']);
-    expect(favour(s, 'empire')).toBe(P.events.embassyFavour);
+    expect(favour(s, 'jarldom')).toBe(P.events.embassyFavour);
     expect(favour(s, 'woods')).toBe(0);
-    expect(s.events.active.find(a => a.id === 'key.embassy')!.note).toBe('Eastern Empire favour +10 (The Embassy Opens): 0 → 10.');
+    expect(s.events.active.find(a => a.id === 'key.embassy')!.note).toBe('Northern Jarldom favour +10 (The Embassy Opens): 0 → 10.');
     nextWeek(s);
     expect(keysIn(s)).toEqual([]);
   });

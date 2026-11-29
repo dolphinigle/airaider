@@ -148,7 +148,8 @@ describe('the buy preview (research-screen.md "Honesty": the engine\'s own numbe
     run(s, { t: 'assign', unit: server.id, building: 'Mess Hall', job: 0 });
     run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
     // a Scribe holds the Prestige the buy needs (E-0230: with the Morale ramp at 5 + 1 the unstaffed base sat at its in-use line, so the new item would dim)
-    const scribe = s.roster.mercs.find(m => m.id !== server.id && canWork(m, JOBS.Library![0]!))!;
+    const scribe = s.roster.mercs.find(m => m.id !== server.id)!; // D-1179: the seed's second merc moved; it is handed Lore
+    scribe.skills[JOBS.Library![0]!.skill as keyof typeof scribe.skills] ??= { star: 1, level: 1, xp: 0 };
     for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== scribe.id);
     run(s, { t: 'assign', unit: scribe.id, building: 'Library', job: 0 });
     const lore = scribe.skills[JOBS.Library![0]!.skill as keyof typeof scribe.skills]!;

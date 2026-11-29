@@ -451,6 +451,6 @@ describe('D-1131 (D-1103 point 505): the Windfall Cart pays one or two mercs\' W
       return [L, Math.round(merc * 100) / 100, note];
     };
     expect(cart(9).slice(0, 2)).toEqual([9, 6.7]);
-    expect(cart(14).slice(0, 2)).toEqual([15, 16.48]);
+    expect(cart(14).slice(0, 2)).toEqual([14, 14.4]); // D-1179 (the paper re-derived: P.quest.worldPerRung 0.076 → 0.08, the Effectiveness row): was 15 / 16.48
   });
 });

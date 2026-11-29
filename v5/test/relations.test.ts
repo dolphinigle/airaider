@@ -166,12 +166,13 @@ describe('D-1123 kin: a fixed 8% on a hire or a captive, one family tree', () =>
     }
     // 5 of 60 (8%); the newcomer takes the family's name unless a unit holds it already
     expect(hits).toEqual([
-      // D-1136: the same five units roll kin; their dealt names moved (newGame no longer draws the starting buildings' slot Types from s.rng)
-      'h23 Matilda Ashford: grandmother of Ines Ashford / grandson of Matilda Ashford',
-      'h35 Maud Ashford: sister of Ines Ashford / brother of Maud Ashford',
-      'h37 Aurelia Ashford: sister of Ines Ashford / brother of Aurelia Ashford',
-      'h44 Maud Ashford: aunt of Ines Ashford / nephew of Maud Ashford',
-      'h56 Thalia Ashford: cousin of Ines Ashford / cousin of Thalia Ashford',
+      // D-1179: the same five units roll kin; their dealt names and genders moved, and two anchor on Sela Thorne, now of the founder's race
+      // (newMerc draws no room wants); D-1136: newGame no longer draws the starting buildings' slot Types from s.rng
+      'h23 Ivar Ashford: grandfather of Ines Ashford / grandson of Ivar Ashford',
+      'h35 Erik Thorne: brother of Sela Thorne / brother of Erik Thorne',
+      'h37 Harald Ashford: brother of Ines Ashford / brother of Harald Ashford',
+      'h44 Erik Ashford: uncle of Ines Ashford / nephew of Erik Ashford',
+      'h56 Yuri Thorne: cousin of Sela Thorne / cousin of Yuri Thorne',
     ]);
   });
 
@@ -203,13 +204,13 @@ describe('D-1123 kin: a fixed 8% on a hire or a captive, one family tree', () =>
     t.roster.pens.push(c);
     relationsStep(s, t, [{ t: 'hire', unit: 'h37', text: '' }, { t: 'keep', unit: 'h56', text: '' }]);
     expect(t.relations!.notices.map(n => `${n.kind} ${n.star} ${n.class}: ${n.text}`)).toEqual([
-      'kinFound 2 notice: Aurelia Ashford turned out to be kin of Ines Ashford (sister).', // D-1136: the dealt names moved (no slot-Type draw at newGame)
-      'kinChains 3 news: Pell Ashford was taken captive, kin of Aurelia Ashford (cousin).', // the anchor drawn from the mercs of its race, the new sister among them
+      'kinFound 2 notice: Harald Ashford turned out to be kin of Ines Ashford (brother).', // D-1179: the dealt names moved (no room wants); D-1136: no slot-Type draw at newGame
+      'kinChains 3 news: Yuri Ashford was taken captive, kin of Harald Ashford (cousin).', // the anchor drawn from the mercs of its race, the new sister among them
     ]);
     expect(t.chronicle!.slice(-2).map(e => memoryText(t, e))).toEqual(t.relations!.notices.map(n => n.text));
     relationsWeek(t, [], []);
     expect(t.roster.mercs[0]!.moodlets).toEqual([{ kind: 'kinChains', points: -5, week: 1, weeks: 0 }]);
-    expect(nextStatus(fixedOpinion(t, t.roster.mercs[0]!, u), 0)).toBe(1); // a sister starts at +20: a Friend, set silently
+    expect(nextStatus(fixedOpinion(t, t.roster.mercs[0]!, u), 0)).toBe(0); // D-1179: a brother starts at +20 kin less his manner traits (the dealt traits moved), so no tie yet (was a sister, a Friend)
   });
 });
 
@@ -217,7 +218,7 @@ describe('D-1123 the Morale moodlets', () => {
   it('a point is 1% of the Morale the level needs, rounded, at least 1; the page table by level', () => {
     const f = P.morale.forLevel;
     expect([7, 10, 14, 18, 21].map(L => [f[L], ...[2, 5, 10, 15].map(p => pointsMorale(p, L))])).toEqual([
-      [17, 1, 1, 2, 3], [44, 1, 2, 4, 7], [83, 2, 4, 8, 12], [135, 3, 7, 14, 20], [190, 4, 10, 19, 29], // D-1139: Lv 7 asks 17 (five T1 goods of seven), Lv 10 44 (were 21, 45); D-1133: the thresholds less the leeway, 1 at every level (balance.md R34)
+      [17, 1, 1, 2, 3], [44, 1, 2, 4, 7], [82, 2, 4, 8, 12], [131, 3, 7, 13, 20], [180, 4, 9, 18, 27], // D-1179: the paper re-derived (was 83 / 135 / 190 at Lv 14 / 18 / 21); D-1139: Lv 7 asks 17 (five T1 goods of seven), Lv 10 44 (were 21, 45); D-1133: the thresholds less the leeway, 1 at every level (balance.md R34)
     ]);
     expect([pointsMorale(-2, 3), pointsMorale(-15, 1), pointsMorale(0, 10)]).toEqual([-1, -1, 0]);
   });
@@ -312,23 +313,23 @@ describe('D-1123 a seeded game: the week step', () => {
     // and hires differ from its first reward: Zed Crane joins the ties, two rivalries (weeks 8 and 19), no romance by week 30
     // D-1178 (relic Unknowns from week 1, revealed into relics at once): seed 2's drops, sales and hires differ from its first quests: Cato
     // Ember and Orla Dunmore join the ties, no rivalry, Pell Fallow and Gale Vale fall in love at week 29
+    // D-1179 (the Reliquary, the units' relics, the RNG stream without room wants, the paper re-derived): seed 2's company differs from week 1:
+    // Vane Ironside and Parisa Bahrami join the ties, a rivalry at week 3 buried at 22, no romance by week 30
     expect(ties).toEqual([
-      "5 Pell Fallow and Lian Zhao became friends (a good time at the base).",
-      "6 Pell Fallow and Gale Vale became friends (a good time at the base).",
-      "15 Pell Fallow and Gale Vale became good friends (a good time at the base).",
-      "19 Lian Zhao and Cato Ember became friends (a good time at the base).",
-      "20 Pell Fallow and Lian Zhao drifted apart.",
-      "21 Pell Fallow and Lian Zhao became friends (a good time at the base).",
-      "23 Pell Fallow and Orla Dunmore became friends (a good time at the base).",
-      "27 Pell Fallow and Lian Zhao drifted apart.",
-      "29 Pell Fallow and Gale Vale fell in love.",
+      "3 Vane Ironside and Gale Vale became rivals (a bad time at the base).",
+      "6 Pell Fallow and Vane Ironside became friends (a good time at the base).",
+      "12 Pell Fallow and Gale Vale became friends (a good time at the base).",
+      "16 Pell Fallow and Vane Ironside drifted apart.",
+      "22 Pell Fallow and Gale Vale drifted apart.",
+      "22 Vane Ironside and Gale Vale buried the hatchet (a good time at the base).",
+      "25 Vane Ironside and Parisa Bahrami became friends (a good time at the base).",
     ]);
     expect(s.report!.company ?? []).toEqual([]);
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "lover of Gale Vale \u00b7 99 \u00b7 7 \u00b7 good at the base (week 30)",
-      "on good terms with Lian Zhao \u00b7 17 \u00b7 -4 \u00b7 good at the base (week 30)",
-      "friend of Orla Dunmore \u00b7 16 \u00b7 -5 \u00b7 bad at the base (week 28)",
-      "on bad terms with Cato Ember \u00b7 -11 \u00b7 -2 \u00b7 bad on the quest \"Secure the grey shore\" (week 30)",
+      "on good terms with Yara Ashford \u00b7 12 \u00b7 1 \u00b7 good at the base (week 30)", // D-1179: seed 2's company moved
+      "on good terms with Parisa Bahrami \u00b7 10 \u00b7 3 \u00b7 good at the base (week 27)",
+      "on bad terms with Vane Ironside \u00b7 -8 \u00b7 -3 \u00b7 bad at the base (week 30)",
+      "on good terms with Gale Vale \u00b7 7 \u00b7 4 \u00b7 good at the base (week 29)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

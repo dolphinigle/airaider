@@ -55,19 +55,19 @@ describe('tier steps: +10% each, T2 to T4, each bought in the tier before (D-107
 });
 
 describe('a toggle\'s steps (D-1023) and its draw on the base work (D-1024)', () => {
-  it('a step is a tier: net 25 / 35 / 45%, shown at twice that; a toggle starts at its own tier\'s step', () => {
+  it('a step is a tier: net 27.5 / 40 / 52.5% (D-1179: was 25 / 35 / 45%, the building relic\'s half added), shown at twice that; a toggle starts at its own tier\'s step', () => {
     expect([2, 3, 4].map(toggleNet)).toEqual(P.base.toggleNet);
-    expect(P.base.toggleNet.map(x => Math.round(x * 100))).toEqual([25, 35, 45]);
-    expect([2, 3, 4].map(t => Math.round(toggleShown(t) * 100))).toEqual([50, 70, 90]);
-    expect(toggleText({ consumes: ['water'] }, 2)).toBe('+50% effectiveness, costs water worth 25% of its work before effectiveness');
+    expect(P.base.toggleNet.map(x => Math.round(x * 1000) / 10)).toEqual([27.5, 40, 52.5]); // D-1179
+    expect([2, 3, 4].map(t => Math.round(toggleShown(t) * 100))).toEqual([55, 80, 105]);
+    expect(toggleText({ consumes: ['water'] }, 2)).toBe('+55% effectiveness, costs water worth 28% of its work before effectiveness'); // D-1179: 27.5% shown whole
     const s = rich();
     buy(s, 'Farm', 't2', 't3', 't4', 'toggle:Fertilizing', 'toggle:Straw Hats', 'toggle:Steel Ploughs');
     const b = s.base.buildings.Farm!, act = activeNodes(s, b), node = (id: string) => treeOf('Farm').find(n => n.id === id)!;
     expect(toggleCap(act)).toBe(0);
     expect(['toggle:Fertilizing', 'toggle:Straw Hats', 'toggle:Steel Ploughs'].map(id => toggleLevel(b, node(id), act))).toEqual([2, 3, 4]);
-    // each running at its own tier's step: 50 + 70 + 90 shown, on top of the three steps
+    // each running at its own tier's step: 55 + 80 + 105 shown (D-1179), on top of the three steps
     for (const g of ['fertilizer', 'hats', 'steel tools']) s.stock[g] = 1e4; // D-1136: the Farm's toggles are the page's (Fertilizing, Straw Hats, Steel Ploughs)
-    expect(E(s, 'Farm')).toBeCloseTo(1 + 0.3 + 0.5 + 0.7 + 0.9);
+    expect(E(s, 'Farm')).toBeCloseTo(1 + 0.3 + 0.55 + 0.8 + 1.05);
   });
   it('the supplies upgrade of a tier unlocks that step on every switched-on good of the building; − and + move a step; past the cap is refused', () => {
     const s = rich();
@@ -105,19 +105,19 @@ describe('a toggle\'s steps (D-1023) and its draw on the base work (D-1024)', ()
     expect(W).toBeCloseTo(workW(5)); // the work its tiles take, before Effectiveness
     const week = (x: GameState): GameState => { const t = clone(x); runHomeWork(t, [], []); return t; };
     const a = week(s);
-    expect(a.base.flows.fertilizer!.drawn).toBeCloseTo((0.25 * W) / goodValue('fertilizer'));
+    expect(a.base.flows.fertilizer!.drawn).toBeCloseTo((P.base.toggleNet[0]! * W) / goodValue('fertilizer'));
     expect(a.base.flows.fertilizer!.drawn).toBeCloseTo(toggleUnits('fertilizer', W, 2));
     const off = clone(s); off.base.buildings.Farm!.toggles['toggle:Fertilizing'] = false;
-    expect(a.base.output.Farm! - week(off).base.output.Farm!).toBeCloseTo(0.5 * W); // adds 2 × its net × W
+    expect(a.base.output.Farm! - week(off).base.output.Farm!).toBeCloseTo(2 * P.base.toggleNet[0]! * W); // adds 2 × its net × W
     // more Effectiveness (two more steps): the same draw
     buy(s, 'Farm', 't3', 't4');
-    expect(E(s, 'Farm')).toBeCloseTo(1 + 0.3 + 0.5);
-    expect(week(s).base.flows.fertilizer!.drawn).toBeCloseTo((0.25 * W) / goodValue('fertilizer'));
-    // the next step draws 35% of W and shows +70%
+    expect(E(s, 'Farm')).toBeCloseTo(1 + 0.3 + 2 * P.base.toggleNet[0]!);
+    expect(week(s).base.flows.fertilizer!.drawn).toBeCloseTo((P.base.toggleNet[0]! * W) / goodValue('fertilizer'));
+    // the next step draws 40% of W and shows +80% (D-1179: was 35 / 70)
     buy(s, 'Farm', TOGGLE_LIFT(3));
     run(s, { t: 'toggleLevel', building: 'Farm', toggle: 'toggle:Fertilizing', level: 3 });
-    expect(week(s).base.flows.fertilizer!.drawn).toBeCloseTo((0.35 * W) / goodValue('fertilizer'));
-    expect(E(s, 'Farm')).toBeCloseTo(1 + 0.3 + 0.7);
+    expect(week(s).base.flows.fertilizer!.drawn).toBeCloseTo((P.base.toggleNet[1]! * W) / goodValue('fertilizer'));
+    expect(E(s, 'Farm')).toBeCloseTo(1 + 0.3 + 2 * P.base.toggleNet[1]!);
   });
   it('the auto-player raises a step the stock covers and lowers it when the stock runs short', () => {
     let s = rich();
@@ -159,10 +159,10 @@ describe('D-1026: the War Room and the Contracts Office get a toggle a tier; oth
     s.stock.parchment = 0;
     expect(E(s, 'War Room')).toBeCloseTo(1.1); // not covered: it does not run
     s.stock.parchment = 100;
-    expect(E(s, 'War Room')).toBeCloseTo(1.1 + 0.5);
+    expect(E(s, 'War Room')).toBeCloseTo(1.1 + 2 * P.base.toggleNet[0]!); // D-1179: net 27.5%
     runHomeWork(s, [], []);
-    expect(s.base.flows.parchment!.drawn).toBeCloseTo((0.25 * W) / goodValue('parchment'));
-    expect(s.base.output['War Room']).toBeCloseTo(1.6);
+    expect(s.base.flows.parchment!.drawn).toBeCloseTo((P.base.toggleNet[0]! * W) / goodValue('parchment'));
+    expect(s.base.output['War Room']).toBeCloseTo(1.1 + 2 * P.base.toggleNet[0]!);
   });
   it('the Contracts Office\'s W is its side income at 0 Effectiveness by its tier (P.base.officeW)', () => {
     const s = rich();
@@ -173,9 +173,9 @@ describe('D-1026: the War Room and the Contracts Office get a toggle a tier; oth
     s.stock.ink = 100;
     const before = E(s, 'Contracts Office');
     s.base.buildings['Contracts Office']!.toggles['toggle:Ink and Seals'] = false;
-    expect(before - E(s, 'Contracts Office')).toBeCloseTo(0.5);
+    expect(before - E(s, 'Contracts Office')).toBeCloseTo(2 * P.base.toggleNet[0]!);
     s.base.buildings['Contracts Office']!.toggles['toggle:Ink and Seals'] = true;
     runHomeWork(s, [], []);
-    expect(s.base.flows.ink!.drawn).toBeCloseTo((0.25 * P.base.officeW[1]!) / goodValue('ink'));
+    expect(s.base.flows.ink!.drawn).toBeCloseTo((P.base.toggleNet[0]! * P.base.officeW[1]!) / goodValue('ink'));
   });
 });

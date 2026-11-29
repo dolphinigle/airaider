@@ -78,7 +78,7 @@ describe('the Embassy (D-1103 points 351-355, 364, 379)', () => {
     const r = step(s, { t: 'endWeek' });
     const made = r.state.report!.made[favourKey('woods')] ?? 0, w = r.state.base.wp[EMBASSY]!;
     expect(made).toBeCloseTo(2 * w.tiles!.used * w.eff, 9); // 2 favour a WP on the tile (this worker's 0.93 WP, Effectiveness 1 at tier 1)
-    expect(made).toBeCloseTo(1.8637425, 7);
+    expect(made).toBeCloseTo(1.8, 7); // D-1179: seed 7's third merc moved with the RNG stream (was 1.8637425)
     expect(favour(r.state, 'woods')).toBeCloseTo(made, 9); // under 10: no decay
     expect(r.state.report!.net?.[favourKey('woods')]).toBeUndefined(); // not a goods line
   });
@@ -112,8 +112,8 @@ describe('the value lane (points 375, 381-382, 427)', () => {
     const gifts = lines.filter(l => l.includes('sends a gift'));
     expect(gifts).toEqual([
       // D-1136: the seed's draws moved with the goods rework (the goods pool and the faction goods by goodsFrom)
-      'week 8: Elven Woods sends a gift (favour 40): Lore XP 2★ (Uncommon) + 97 gold.', // point 399: its own Skill XP at Uncommon; D-1139: the Skill XP scale fell (3.24), so more of the pull is gold (was 147)
-      'week 16: Elven Woods sends a gift (favour 40): 46 pottery (Common+) + 3 gold.',
+      'week 8: Elven Woods sends a gift (favour 40): 678 gold.', // D-1179: the weights refitted moved the pulls (was Lore XP 2★ + 97 gold, then 46 pottery + 3 gold); point 399: its own Skill XP at Uncommon; D-1139: the Skill XP scale fell (3.24), so more of the pull is gold (was 147)
+      'week 16: Elven Woods sends a gift (favour 40): Ranged XP 2★ (Uncommon) + 94 gold.',
     ]);
     const v = s.factions!.lanes.woods!.value.cur!;
     expect(v.step).toBe(40);

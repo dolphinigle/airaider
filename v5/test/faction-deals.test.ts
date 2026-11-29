@@ -189,9 +189,9 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     expect(f.map(q => ({ d: q.difficulty, f: q.faction!.id, weird: q.faction!.weird ?? null, favour: q.faction!.favour, foot: broughtBy(q.faction), hook: q.hook }))).toEqual([
       { d: 'easy', f: 'empire', favour: { empire: 0.4 }, foot: 'Brought by Yuki, court scribe of Eastern Empire', weird: null,
         hook: 'To the honoured captain, greetings. Her Radiance wonders, humbly, whether you might look into the demons near the volcano.' },
-      { d: 'easy', f: 'woods', favour: { woods: 1.3 }, foot: 'Brought by Cato, emissary of Elven Woods', /* D-1178: the relic row deals from week 1, so the pulls' dice and the envoys moved */ weird: { kind: 'race', race: 'easterner' },
+      { d: 'easy', f: 'woods', favour: { woods: 1.3 }, foot: 'Brought by Jory, emissary of Elven Woods', /* D-1179: the paper's weights moved the dice (was Cato, Malia); D-1178: the relic row deals from week 1, so the pulls' dice and the envoys moved */ weird: { kind: 'race', race: 'easterner' },
         hook: 'Where the town on trial lies grey and still, / the inquisitors wake. The fort shall bring them ill.' },
-      { d: 'easy', f: 'isles', favour: { isles: 1.3 }, foot: 'Brought by Malia, trade captain of Southern Isles', weird: { kind: 'race', race: 'catfolk' },
+      { d: 'easy', f: 'isles', favour: { isles: 1.3 }, foot: 'Brought by Keanu, trade captain of Southern Isles', weird: { kind: 'race', race: 'catfolk' },
         hook: 'Ahoy, friend! There be vampires at the empty chapel, and the Prince wants ’em gone. What say ye?' },
     ]); // Lv 1 easy cards: tiny budgets, so tenths of a point (10%; 30% with a weird mod)
   });
@@ -207,8 +207,9 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     // D-1139 (the goods paper pass: the ticket and box weights refitted, the Skill XP scales and easy rewards re-derived): the 400 pulls' kinds moved
     // D-1169 (loot recruits x2.5, the multipliers x1.22: the weights refitted): the 400 pulls' kinds moved again
     // D-1178: the relic row deals from week 1 (no Forge gate), so relic tickets join the 400 pulls and the kinds moved
-    expect(kinds).toEqual({ box: 20, favour: 41, goods: 70, 'raise:specific': 12, 'raise:volatile': 1, recruit: 13, relic: 29,
-      'skillXp:generic': 11, 'skillXp:random': 53, 'skillXp:specific': 29 });
+    // D-1179: the relic weight 1.33 → 0.181 (one relic a merc, less the Reliquary's), the other weights refitted: the kinds moved again
+    expect(kinds).toEqual({ attrTrade: 1, box: 13, favour: 44, goods: 73, heal: 4, 'raise:best': 1, 'raise:generic': 1, 'raise:specific': 9, 'raise:volatile': 1, recruit: 16, relic: 6,
+      'skillXp:generic': 16, 'skillXp:random': 83, 'skillXp:specific': 36 });
   });
   it('a won faction quest pays its free favour; a lost one pays none', () => {
     const s = withFavour({ woods: 40 }), q = makeBoard(s)[0]!;
@@ -239,7 +240,7 @@ describe('the board and the office (D-1103 points 397-402)', () => {
       { f: 'isles', favour: { isles: 0.1 }, kind: 'supply', text: 'Tiare, trade captain of Southern Isles, wants 1 wood for 13 gold.' },
       // D-1136: the base's own goods (ownGoods) hold every line's build materials now, so the Supplies' goods moved
       { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'Ren, court scribe of Eastern Empire, wants 1 stone for 13 gold.' },
-      { f: 'empire', favour: { empire: 0.2 }, kind: 'supply', text: 'Bo, court scribe of Eastern Empire, wants 1 iron for 34 gold + 1 Eastern Empire favour.' }, // D-1139: S an offer re-derived (contracts.surplusWp), its favour 0.2; D-1178: the envoy's name moved with the dice
+      { f: 'empire', favour: { empire: 0.2 }, kind: 'supply', text: 'Mei, court scribe of Eastern Empire, wants 1 iron for 34 gold + 1 Eastern Empire favour.' }, // D-1179: the envoy's name moved (was Bo) // D-1139: S an offer re-derived (contracts.surplusWp), its favour 0.2; D-1178: the envoy's name moved with the dice
     ]); // a tier-1 office at threat Lv 1: one Supply a week, S about 3 gold (paid in gold: under a favour point)
   });
 });

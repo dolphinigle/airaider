@@ -125,10 +125,10 @@ describe('D-1125: places on the map', () => {
   it('each quest\'s place carries its LOCATION\'s biome and its region (seed 1\'s first board)', () => {
     const s = newGame({ seed: 1 });
     expect(s.quest.board.map(q => { const p = questPlace(s, q)!; return [p.name, p.biome, p.region, p.cell]; })).toEqual([
-      // D-1136: seed 1's first board moved with the goods rework (newGame draws no slot Types from s.rng now)
-      ['The glasshouse', 'jungle', 'south-west', 517],
+      // D-1179: seed 1's first board moved with the RNG stream (no room wants dealt); D-1136: with the goods rework
+      ['The border wall', 'mountains', 'north', 191],
+      ['The nomad tents', 'desert', 'east', 380],
       ['The misty lake isle', 'waterside', 'south', 550],
-      ['The fallen keep', 'hills', 'west', 336],
     ]);
     for (const q of s.quest.board) expect(questPlace(s, q)!.biome).toBe(LOCATIONS.find(l => l.dir === q.place.dir)!.biome);
   });
@@ -148,9 +148,9 @@ describe('D-1125: places on the map', () => {
   it('D-1146: each quest\'s way from the base in words: eight winds and leagues, ten a cell (display only)', () => {
     const s = newGame({ seed: 1 }); // the base at cell (19, 15), 0-based (18, 14)
     expect(s.quest.board.map(q => questRoute(s, q)!.line)).toEqual([
-      'The glasshouse · west of the base, 110 leagues · Jungle',
+      'The border wall · north-west of the base, 110 leagues · Mountains', // D-1179: seed 1's board moved
+      'The nomad tents · north-east of the base, 30 leagues · Desert',
       'The misty lake isle · south-west of the base, 90 leagues · Waterside',
-      'The fallen keep · west of the base, 120 leagues · Hills',
     ]);
   });
 });

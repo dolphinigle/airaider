@@ -35,7 +35,10 @@ const nodes = (s: GameState): RNode[] => everyNode(s);
 const onCard = (s: GameState, id: string): GameState => ({ ...s, screen: { name: 'building', id } });
 /** Staff a building's worker Job with the first merc the card offers. */
 function staff(s: GameState, b: string): void {
-  const c = choices(onCard(s, b)).find(x => x.cmd.t === 'assign' && x.cmd.building === b);
+  // D-1179: prefer a unit with no Job yet (seed 2's starters moved, and the first one listed for the Library was the Mess Hall's)
+  const busy = new Set(Object.values(s.base.buildings).flatMap(x => x.jobs.flatMap(j => j.workers)));
+  const cs = choices(onCard(s, b)).filter(x => x.cmd.t === 'assign' && x.cmd.building === b);
+  const c = cs.find(x => x.cmd.t === 'assign' && !busy.has(x.cmd.unit)) ?? cs[0];
   expect(c, `someone can work ${b}`).toBeDefined();
   run(s, c!.cmd as BaseCommand);
 }
@@ -125,6 +128,9 @@ describe('before and after moves the work (D-0505)', () => {
   it('a tier step\'s buy preview carries the work before and after, and says which half moved', () => {
     const s = rich();
     staff(s, 'Mess Hall'); // a production-like building has no work without a worker, so its step has nothing to multiply
+    // D-1179: seed 2's starters moved; only the Server holds Lore, so a second merc is handed it for the Library (the Server stays put)
+    const cook = s.base.buildings['Mess Hall']!.jobs[0]!.workers[0];
+    s.roster.mercs.find(m => m.id !== cook)!.skills.Lore ??= { star: 1, level: 1, xp: 0 };
     staff(s, 'Library');   // ... and a Prestige building none either (D-0666); its step raises Effectiveness only, every building alike
     const find = (b: string, key: string) => treeNodes(buildingTree(s, b)).find(n => n.key === key)!;
     const m = previewBuy(s, find('Mess Hall', 't2'));

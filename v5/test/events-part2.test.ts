@@ -348,8 +348,8 @@ const RAIDED_LINE = 'The raiders came unopposed and took 42 gold. Everyone is Ra
 const DEBT_COUNTS = [360, 26, 13]; // 26 cards in 360 weeks (1 in 15 of the weeks with none up: D-1129, R113; was 24 at 1 in 18), 13 with the weird mod
 const SOLO_N = 37;
 const SOLO_FIRST: [number, string, string][] = [[2, 'solo.comrade', 'm3'], [3, 'solo.comrade', 'm1'], [7, 'solo.comrade', 'm2'], [8, 'solo.comrade', 'm3']];
-const MOMENT_LINE = 'Hugh and Ines worked well together at the Farm.';
-const MOMENT_PAPER: string[] = ['MOMENT OF THE WEEK (Hugh Blackwell and Ines Ashford)', '  Hugh showed Ines how to plant beans in straight rows at the Farm.', ''];
+const MOMENT_LINE = 'Hugh and Isabel worked well together at the Farm.'; // D-1179: seed 5's third merc moved with the RNG stream (was Ines)
+const MOMENT_PAPER: string[] = ['MOMENT OF THE WEEK (Hugh Blackwell and Isabel Marsh)', '  Hugh showed Ines how to plant beans in straight rows at the Farm.', ''];
 const MOOD_COUNTS = [596, 51, 50]; // 101 in the 564 weeks from week 10: 0.18 a week, the one roll's mood side (D-1153, D-1103 point 635: one random roll a week from week 10; was 64 / 50 on D-1127's own mood roll from week 6)
 const STANDING_LINE = 'Elven Woods favour reached 20: their quests and requests open; their free lane: a 2½★ unit of their people every 10.5 weeks, or a blueprint.';
 const RAID_PAPER: string[] = [
@@ -358,6 +358,6 @@ const RAID_PAPER: string[] = [
 ];
 const COMPANY_NOTICES: string[] = [
   "co.skill_star notice 2 p2: Ines Ashford's Nature reached 2★.",
-  'co.joined notice 2 p2: Xiu Li joined the company: a 2★ recruit.',
+  'co.joined notice 2.5 p2: Koa Makoa joined the company: a 2½★ recruit.', // D-1179: seed 7's second merc moved (was Xiu Li, 2★)
 ];
-const COMPANY_PAPER: string[] = ["★★ Ines Ashford's Nature reached 2★.", '★★ Xiu Li joined the company: a 2★ recruit.'];
+const COMPANY_PAPER: string[] = ["★★ Ines Ashford's Nature reached 2★.", '★★½ Koa Makoa joined the company: a 2½★ recruit.']; // D-1179: was Xiu Li, 2★
