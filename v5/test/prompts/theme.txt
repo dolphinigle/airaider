@@ -8,7 +8,6 @@ The player's theme for it: "a moonlit grove tended by woodcutters".
 title: what a Laborer here is called under this theme, one to three words.
 flavor: one short sentence on how the place looks under this theme.
 traits: none, one or two worker traits that suit this place, from: Calm, Cruel, Nimble, Quiet, Clever.
-style: the look a relic here should have, from: Rustic, Japanese, Ancient.
 
 === schema
 {
@@ -17,8 +16,7 @@ style: the look a relic here should have, from: Rustic, Japanese, Ancient.
  "required": [
   "title",
   "flavor",
-  "traits",
-  "style"
+  "traits"
  ],
  "properties": {
   "title": {
@@ -41,14 +39,6 @@ style: the look a relic here should have, from: Rustic, Japanese, Ancient.
    },
    "minItems": 0,
    "maxItems": 2
-  },
-  "style": {
-   "type": "string",
-   "enum": [
-    "Rustic",
-    "Japanese",
-    "Ancient"
-   ]
   }
  }
 }

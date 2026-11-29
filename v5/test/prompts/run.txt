@@ -3,20 +3,20 @@ Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad
 
 intro: one bubble as the squad sets out, about the quest itself: the place, the foes or the job.
 
-speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it. For a check, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot.
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it. For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot.
 
 Examples from another quest:
 intro: Lior: Bandits again? Easy money.
 n1 (room "Forest track": fight with a bandit captain): Lior: Stay close, Isolde.
-n2 (room "Old mill": Jammed winch, a Crafting check to get past it; a fail ends the quest. Odds: likely): actor: Rusted solid. I can free it.
+n2 (room "Kennel": Snarling hound (needs Animal Handling) to get past it; a fail hurts whoever tries. Odds: very likely): actor: Easy, girl. Good dog.
 
 === user
-Quest: Hunt in the old gods' shrine. Insects gather near the old gods' shrine.
-Place: the old gods' shrine. Weather: cold snap. Foes: Insects (insects and arachnids: carapace walls, stingers, venom sacs).
+Quest: Hunt in the dreaming god. Cultists gather near the dreaming god.
+Place: the dreaming god. Weather: cold snap. Foes: Cultists (robed fanatics: hexes, fire rites, sacrificial knives).
 Mercs:
 m1 Ines Ashford: Hot-blooded; Brave, Proud.
-n1: room "Shrine stairway": Coin-filled stone lantern, a Lore check to win the prize there; a fail loses it. Odds: a long shot.
-n2: room "Inner sanctum": fight with Elite Insect Balanced Fighter.
+n1: room "Floating altar steps": Stack of brass offering plates (needs Spirit) to win a purse of gold there; a fail loses it. Odds: a long shot.
+n2: room "The dreaming god's face": fight with Cultist Rogue, Elite Cultist Support Mage.
 
 === schema
 {

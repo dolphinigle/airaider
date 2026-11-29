@@ -2,21 +2,19 @@
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a European or Greco-Roman human woman, once a laborer. How they were met: a chained smuggler from the river docks.
-Traits: Scarred, Chaste, Proud, Craven.
+A character's card: a Nordic or Slavic human man, once a mercenary. How they were met: a chained smuggler from the river docks.
+Traits: Cynical.
 They already know Roguery (locks, traps and sneaking), Negotiation (talk and bargains).
-work: the other skill that fits them best, from: Mining (digging and rock), Tailoring (cloth and sewing).
-battle: the way of fighting that fits them best, from: Ranged (bows, slings and thrown weapons), Magic (battle spells).
-room: their room's style, from: Medieval, Gothic, Arabesque.
-background: their exact former trade in one or two words, a specific kind of laborer.
+work: the other skill that fits them best, from: Intimidation (threats), Athletics (climbing and running).
+background: their exact former trade in one or two words, a specific kind of mercenary.
 name: a given name that fits them, starting with Dre.
 Archetypes that fit them, and how each talks:
-- disciplinarian: clipped; points out mess, lateness and slouching
-- ice queen: cold and clipped, "I see."; keeps you at a distance, no chat
-- tsundere: snappy, then flustered; helps you, then says it was nothing
-- genius: quick and confident, a bit impatient; has already worked it out
-- superstitious: worried, knocks on wood; points out unlucky signs
-- nervous wreck: jittery, rushes words; jumps at every noise
+- death seeker: calm and flat, careless about danger; volunteers for the worst job
+- mercenary professional: calm and matter-of-fact; all business: the job and the terms
+- lone wolf: short and guarded; keeps to themselves, trusts no one quickly
+- miser: short and sharp; counts every coin, hates waste
+- deadpan snarker: flat and dry; says "great" when something goes wrong
+- jerk: rude and quick; points out what is wrong with you first
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 voice: the one of the archetypes you took that leads how they talk.
@@ -32,8 +30,6 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
  "additionalProperties": false,
  "required": [
   "work",
-  "battle",
-  "room",
   "background",
   "name",
   "archetypes",
@@ -49,32 +45,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "items": {
     "type": "string",
     "enum": [
-     "Mining",
-     "Tailoring"
+     "Intimidation",
+     "Athletics"
     ]
    },
    "minItems": 1,
    "maxItems": 1
-  },
-  "battle": {
-   "type": "array",
-   "items": {
-    "type": "string",
-    "enum": [
-     "Ranged",
-     "Magic"
-    ]
-   },
-   "minItems": 1,
-   "maxItems": 1
-  },
-  "room": {
-   "type": "string",
-   "enum": [
-    "Medieval",
-    "Gothic",
-    "Arabesque"
-   ]
   },
   "background": {
    "type": "string"
@@ -87,12 +63,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "items": {
     "type": "string",
     "enum": [
-     "disciplinarian",
-     "ice queen",
-     "tsundere",
-     "genius",
-     "superstitious",
-     "nervous wreck"
+     "death seeker",
+     "mercenary professional",
+     "lone wolf",
+     "miser",
+     "deadpan snarker",
+     "jerk"
     ]
    },
    "minItems": 1,
@@ -104,12 +80,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "voice": {
    "type": "string",
    "enum": [
-    "disciplinarian",
-    "ice queen",
-    "tsundere",
-    "genius",
-    "superstitious",
-    "nervous wreck"
+    "death seeker",
+    "mercenary professional",
+    "lone wolf",
+    "miser",
+    "deadpan snarker",
+    "jerk"
    ]
   },
   "speech": {
