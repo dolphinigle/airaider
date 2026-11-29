@@ -160,8 +160,8 @@ export const unitCm = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number =
 /** A skill's transparent icon (public/img/skills, E-0212; spaces as hyphens); the SkillIcon component falls back to the emoji. */
 export const skillImg = (skill: string): string => `img/skills/${skill.toLowerCase().replace(/ /g, '-')}.png`;
 /** A relic Type's transparent icon (public/img/relics, E-0214, D-0589); no Type or an unknown one: the plain relic. TypeIcon falls back to the emoji. */
-/** relics.md section 10 (D-1136): the nine Types' pictures stand in with the old eight's until they are drawn (no image generated). */
-const TYPE_IMG: Record<string, string> = { Furniture: 'furniture', Wearable: 'equipment', Metalwork: 'tool', Curio: 'baubles', Medicine: 'provision', Food: 'provision', Drink: 'provision', Literature: 'literature', Artwork: 'decor' };
+/** relics.md section 10 (D-1136): the nine Types' pictures. Furniture, Literature and Artwork keep E-0214's; the other six are E-0416's. */
+const TYPE_IMG: Record<string, string> = { Furniture: 'furniture', Wearable: 'wearable', Metalwork: 'metalwork', Curio: 'curio', Medicine: 'medicine', Food: 'food', Drink: 'drink', Literature: 'literature', Artwork: 'decor' };
 export const typeImg = (type?: string): string => `img/relics/${type && TYPE_IMG[type] ? TYPE_IMG[type] : 'relic'}.png`;
 /** D-0556: a combat class's glyph (data/icons.ts) and its picture (its skill icon, E-0212). */
 export const classIcon = (cls: string): string => BATTLE_GLYPH[cls] ?? '⚔';

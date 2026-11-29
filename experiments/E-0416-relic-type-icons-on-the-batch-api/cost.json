@@ -1,0 +1,30 @@
+[
+  {
+    "at": "2026-11-29T15:12:05.743Z",
+    "batch": "batch_6b0c3d7636e0819094021708106b40eb",
+    "sheet": "icons-1",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "ok": true,
+    "in": 333,
+    "out": 196,
+    "syncPrice": 0.00754,
+    "cost": 0.00377,
+    "minutes": 13.1
+  },
+  {
+    "at": "2026-11-29T15:12:05.749Z",
+    "batch": "batch_6b0c3d7636e0819094021708106b40eb",
+    "sheet": "icons-2",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x1024",
+    "quality": "low",
+    "ok": true,
+    "in": 317,
+    "out": 196,
+    "syncPrice": 0.00747,
+    "cost": 0.00373,
+    "minutes": 13.1
+  }
+]
