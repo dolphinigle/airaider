@@ -1,0 +1,49 @@
+/* D-1179: the Relic menu. The units on the left (a press picks one), the picked unit's relic and the sorted stock as cards on the
+   right; the wrong-Type line in the warn colour on its soft fill, readable on the parchment panel. No rotated text. */
+.rl-wrap { display: grid; grid-template-columns: minmax(230px, 300px) 1fr; gap: var(--s3); align-items: start; }
+@media (max-width: 760px) { .rl-wrap { grid-template-columns: 1fr; } }
+.rl-units { display: grid; gap: 6px; }
+.rl-unit { display: grid; grid-template-columns: auto 1fr auto; gap: 2px 8px; align-items: center; text-align: left; padding: 6px 8px;
+  border-radius: var(--r); border: 1.5px solid var(--hair); background: var(--panel); color: var(--ink); font: inherit; cursor: pointer; }
+.rl-unit:hover:not(:disabled) { background: var(--card); }
+.rl-unit.on { border-color: var(--ink); outline: 2px solid var(--focus); }
+.rl-unit .k-portrait { grid-row: 1 / span 2; }
+.rl-uname { display: flex; flex-direction: column; min-width: 0; }
+.rl-want { display: inline-flex; gap: 4px; align-items: center; font-size: 12px; color: var(--muted); }
+.rl-wic { width: 18px; height: 18px; vertical-align: middle; }
+.rl-held { display: inline-flex; gap: 4px; align-items: center; }
+.rl-hic { width: 26px; height: 26px; }
+.rl-pow { font-size: 15px; }
+.rl-wrong, .ur-wrong, .st-wrong { display: inline-block; padding: 1px 7px; border-radius: var(--r-pill); font-size: 12px; font-weight: 700;
+  color: var(--warn); background: var(--warn-soft); border: 1px solid var(--warn); white-space: nowrap; }
+.rl-works, .ur-works, .st-works { display: inline-block; padding: 1px 7px; border-radius: var(--r-pill); font-size: 12px; color: var(--ink);
+  background: var(--sunk); border: 1px solid var(--hair); white-space: nowrap; }
+.rl-unit .rl-wrong, .rl-unit .rl-works { grid-column: 2 / span 2; justify-self: start; }
+.rl-main { display: grid; gap: var(--s3); min-width: 0; }
+.rl-h { margin: 10px 0 4px; font-size: 15px; }
+.rl-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 8px; }
+.rl-card { padding: 8px 10px; border-radius: var(--r); border: 1.5px solid var(--hair); background: var(--panel); color: var(--ink); display: grid; gap: 4px; }
+.rl-card.wrong { border-color: var(--warn); border-style: dashed; }
+.rl-top { display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: center; }
+.rl-pic { width: 48px; height: 48px; display: grid; place-items: center; background: var(--card); border-radius: var(--r); }
+.rl-picic { width: 42px; height: 42px; }
+.rl-id { display: flex; flex-direction: column; min-width: 0; }
+.rl-name { font-size: 15px; }
+.rl-key { display: flex; flex-direction: column; align-items: flex-end; }
+.rl-key b { font-size: 20px; }
+.rl-full { font-size: 11px; color: var(--muted); }
+.rl-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.rl-effect { margin: 0; font-size: 13px; }
+.rl-wrongline { margin: 0; font-size: 13px; font-weight: 700; color: var(--warn); background: var(--warn-soft); padding: 3px 6px; border-radius: var(--r-sm); }
+.rl-btns { display: flex; gap: 6px; justify-content: flex-end; }
+.rl-stock { display: flex; flex-wrap: wrap; gap: 6px; }
+.rl-sitem { display: inline-flex; gap: 6px; align-items: center; padding: 4px 8px; border-radius: var(--r); border: 1px solid var(--hair); background: var(--panel); color: var(--ink); }
+.rl-sname { max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rl-hint { margin: 6px 0; }
+
+/* the unit's relic, read only (parts.tsx UnitRelic: Merc card, Housing beds, building workers) */
+.ur { display: inline-flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; }
+.ur-pow { font-weight: 700; }
+.ur-line { flex-basis: 100%; }
+.bs-wrelics { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; margin-top: 6px; }
+.bs-wrelic { display: inline-flex; gap: 4px; align-items: center; }

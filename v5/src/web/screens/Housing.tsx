@@ -1,8 +1,8 @@
 // Dormitory and Prison (D-0318, D-0300; ui-language.md, the housing-pens stage): a grid of small square bed tiles, one per
 // room or cell. Each tile is its occupant's PortraitCard over the room's placeholder art (the emoji stripe until the room sheet
 // ships, D-0318), with the level badge, the Morale (Terror) gauge from levelGate with the next level's tick and this week's ghost,
-// and ⤒ when the level-up is listed; a press opens the unit (through listed choices: back, the Roster door, its open). A room
-// relic socket shows once room relics are open; until then one 🔒 line links to Research. The "+ Room" / "+ Cell" tile buys the
+// and ⤒ when the level-up is listed; a press opens the unit (through listed choices: back, the Roster door, its open). D-1179: each
+// bed shows its unit's relic read only (a press opens the Relic menu on it, once the Reliquary stands; no room or cell relic slot). The "+ Room" / "+ Cell" tile buys the
 // next one here (the designer, 2026-11-20: PlaceBuys, the listed buy with its price, or why not now) and links to Research (🌳), which keeps it too. The cells add the thralls' three need chips
 // (dreadStatus), each opening its building, the Control line (the Torture Chamber) and the door to the pens (D-1063: the Prison's). Every press is a listed choice or a walk through listed choices.
 
@@ -12,7 +12,7 @@ import { BUILDINGS } from '../../engine/data';
 import { byId, findChoice } from '../look';
 import { focusResearch, walkToResearch } from '../researchView';
 import { Chip, IconBtn, PortraitCard, ScreenHead, Slot, tip, type BadgeSpec } from '../kit';
-import { PlaceBuys, RelicSocket, Rest, unitOf } from './parts';
+import { PlaceBuys, Rest, UnitRelic, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './housing.css';
 
@@ -35,7 +35,7 @@ const openBuilding = (cs: Choice[], act: Act, name: string): void => walkTo(cs, 
 export const toResearch = (cs: Choice[], act: Act, name: string): void => { focusResearch(BUILDINGS[name]?.category ?? '', name); walkToResearch(cs, act); };
 const stepWords = (why: string): string => why.replace(/\bT(\d)\b/g, 'step $1');
 
-function Bed({ s, cs, send, act, m, index, dorm, relicOpen }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'> & { m: Merc | undefined; index: number; dorm: boolean; relicOpen: boolean }) {
+function Bed({ s, cs, act, m, index, dorm }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'> & { m: Merc | undefined; index: number; dorm: boolean }) {
   const art = dorm ? VARIANT[index % 4] : '⛓️';
   const g = m ? levelGate(s, m) : null;
   const badges: BadgeSpec[] = g?.ready ? [{ kind: 'level', tip: ['Can level up', `Lv ${g.level} → ${g.level + 1}`] }] : [];
@@ -45,7 +45,7 @@ function Bed({ s, cs, send, act, m, index, dorm, relicOpen }: Pick<ScreenProps, 
       {m && g
         ? <PortraitCard m={m} size="md" badges={badges} bars={{ [g.stat === 'Terror' ? 'terror' : 'morale']: g }} />
         : <Slot state="ghost" size="md" icon={dorm ? '🛏️' : '⛓️'} label={dorm ? 'Free room' : 'Free cell'} tip={[dorm ? 'Free room' : 'Free cell', dorm ? 'a hired merc moves in' : 'an upgraded captive moves in']} />}
-      {relicOpen && <span className="hs-relic"><RelicSocket s={s} cs={cs} send={send} slot={{ kind: dorm ? 'room' : 'cell', index }} /></span>}
+      {m && <span className="hs-relic"><UnitRelic s={s} u={m} cs={cs} act={act} compact /></span>}
     </div>
   );
 }
@@ -57,7 +57,6 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
   const act0 = activeNodes(s, h), node = treeOf(name).find(n => n.kind === 'room'), st = node ? nodeState(s, h, node, act0) : null;
   const cap = housingCap(s, name);
   const used = h.rooms.filter(r => r.occupant).length, full = used >= h.rooms.length;
-  const relicOpen = (act0.relic ?? 0) > 0;
   const research = byId(cs, 'back') ? () => toResearch(cs, act, name) : undefined;
   const maxed = st?.blocked === 'maxed';
   return (
@@ -67,7 +66,7 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
           tip={[`${Kind}s`, `${h.rooms.length} built, ${used} taken`, cap > h.rooms.length ? `up to ${cap} at this step` : 'more cost extra past the top step', dorm ? 'Each room holds one merc, so rooms cap the roster.' : 'Each cell holds one thrall.']} />
       } />
       <ul className="hs-limits" data-testid="housing-limits">{limitLines(s).map(l => <li key={l}>{l}</li>)}{pastCapText(s, name) && <li className="warn">{pastCapText(s, name)}</li>}</ul>
-      {(!dorm || !relicOpen) && <div className="hs-top">
+      {!dorm && <div className="hs-top">
         {!dorm && dreadStatus(s).map(d => {
           const mark = d.serving ? '✓' : d.built ? '⚠' : '🔒';
           return <Chip key={d.dread} icon={NEED_GLYPH[d.dread] ?? '⛓️'} text={`${d.name} ${mark}`} tone={d.serving ? 'ok' : d.built ? 'warn' : 'bad'}
@@ -79,15 +78,9 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
           onClick={() => (v.built ? openBuilding(cs, act, TORTURE) : toResearch(cs, act, TORTURE))} /></span>; })()}
         {!dorm && byId(cs, 'pens') && <button type="button" className="btn small" data-testid="cells-pens" onClick={() => send(byId(cs, 'pens')!)}
           {...tip(['Pens', `${s.roster.pens.length} of ${penCap(s)} captives`, 'the Prison holds the captives too'], { named: true })}>⛓ Pens {s.roster.pens.length}/{penCap(s)}</button>}
-        {!relicOpen && (
-          <button type="button" className="hs-lock" disabled={!research} onClick={research} data-testid="room-relics"
-            {...tip([`${Kind} relics`, `${Kind} relic slots open with an upgrade on Research`, `a relic adds to its occupant's ${dorm ? 'Morale' : 'Terror'}`], { named: true })}>
-            🔒 {Kind} relics <span aria-hidden="true">🌳</span>
-          </button>
-        )}
       </div>}
       <div className="grid rooms hs-grid">
-        {h.rooms.map((r, i) => <Bed key={i} s={s} cs={cs} send={send} act={act} m={r.occupant ? unitOf(s, r.occupant) : undefined} index={i} dorm={dorm} relicOpen={relicOpen} />)}
+        {h.rooms.map((r, i) => <Bed key={i} s={s} cs={cs} send={send} act={act} m={r.occupant ? unitOf(s, r.occupant) : undefined} index={i} dorm={dorm} />)}
         <div className="hs-bed hs-add" data-testid="room-next">
           <span className="hs-plus" {...tip([`Next ${Kind.toLowerCase()}`, maxed ? `every ${Kind.toLowerCase()} is built` : st?.blocked ? stepWords(st.blocked) : 'buy it here or on Research'])}>+ {Kind}</span>
           {/* the designer, 2026-11-20: "you should be able to buy a room directly from dormitory, instead of in research" */}
@@ -95,7 +88,7 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
           <span data-testid="room-research"><IconBtn icon="🌳" tip={['Upgrades', `the ${name} on Research`]} onClick={research} /></span>
         </div>
       </div>
-      <Rest cs={cs} send={send} handled={['buy', 'placeRelic', 'unplaceRelic']} />
+      <Rest cs={cs} send={send} handled={['buy']} />
     </section>
   );
 }

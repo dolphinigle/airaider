@@ -10,7 +10,7 @@ import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS, raceLabel } from '../../engine/data';
-import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, YARD, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText
+import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, YARD, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText, RELIQUARY, noticeLines, relicMenuOpen
 } from '../../engine/index';
 import { focusResearch } from '../researchView';
 import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
@@ -20,7 +20,9 @@ import { JobSlots } from './JobSlots';
 import { WardPanel } from './Ward';
 import { CropCards, TileGrid } from './Tiles';
 import { GoodIcon } from '../GoodIcon';
-import { PlaceBuys, RelicSocket, Rest } from './parts';
+import { PlaceBuys, Rest, UnitRelic, unitOf, walkToRelics } from './parts';
+const walkMenu = (cs: Choice[], act: ScreenProps['act']): void => walkToRelics(cs, act);
+import { TypeIcon } from '../TypeIcon';
 import type { ScreenProps } from './props';
 import './building.css';
 import './needs.css'; // the step bar (.nd-level), shared with the Needs screen's goods (D-1023)
@@ -217,6 +219,55 @@ function WantedNotice({ s, name, cs, send }: { s: GameState; name: string; cs: C
     </Panel>
   );
 }
+/**
+ * D-1179: the Reliquary's notices, once bought: the Type notice (the Type it looks for, a picker of the six with their pictures: tn<n>,
+ * tnx to stop) and the Skill notice (a picker of the Skill qualities: sn<n>, snx). Each a free Likely lean on its own relic Unknowns;
+ * the engine's lines say what they look for now.
+ */
+function RelicNotices({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
+  const types = cs.filter(c => c.cmd.t === 'relicNotice' && c.cmd.notice === 'type'), skills = cs.filter(c => c.cmd.t === 'relicNotice' && c.cmd.notice === 'skill');
+  if (!types.length && !skills.length) return null;
+  const b = s.base.buildings[RELIQUARY];
+  return (
+    <Panel title="Notices" icon="📜" testid="relic-notices">
+      {types.length > 0 && <NoticeRow what="Type" now={b?.seekType ?? null} list={types} send={send} stop="tnx" icon={v => <TypeIcon type={v} />} cs={cs} />}
+      {skills.length > 0 && <NoticeRow what="Skill" now={b?.seek ?? null} list={skills} send={send} stop="snx" icon={v => <SkillIcon skill={v} />} cs={cs} />}
+      {noticeLines(s).map(l => <p key={l} className="note" data-testid="relic-notice-now">{l}</p>)}
+    </Panel>
+  );
+}
+function NoticeRow({ what, now, list, send, stop, icon, cs }: { what: string; now: string | null; list: Choice[]; send: Send; stop: string; icon: (v: string) => JSX.Element; cs: Choice[] }) {
+  const [at, setAt] = useState<HTMLElement | null>(null);
+  const picks = list.filter(c => (c.cmd as { value: string | null }).value), off = byId(cs, stop);
+  return (
+    <div className="bs-seekline" data-testid={`relic-notice-${what.toLowerCase()}`}>
+      <span className="bs-seekwhat">{what}:</span>
+      {now ? <b className="bs-seeknow">{icon(now)} {now} <span className="bs-seekodds">{Math.round(P.tickets.strength[P.relic.noticeStrength] * 100)}%</span></b> : <span className="bs-seeknow off">any</span>}
+      <span className="bs-seekbtns">
+        {picks.length > 0 && <button type="button" className="btn small go" onClick={e => setAt(e.currentTarget)}>{now ? 'Change ▸' : `Name a ${what.toLowerCase()} ▸`}</button>}
+        {off && <ChoiceBtn c={off} send={send} kind="small">Stop</ChoiceBtn>}
+      </span>
+      <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={`Look for a ${what.toLowerCase()}`} testid={`relic-notice-pop-${what.toLowerCase()}`}>
+        <div className="jb-picks bs-seekpicks">{picks.map(c => {
+          const v = (c.cmd as { value: string }).value;
+          return <button key={c.id} type="button" className="jb-pick" {...tip([c.label], { named: true })} onClick={() => { setAt(null); send(c); }}>{icon(v)}<span className="jb-pname">{v}</span></button>;
+        })}</div>
+      </Popover>
+    </div>
+  );
+}
+/** D-1179: the workers' relics, read only, each opening the Relic menu on its unit (once the Reliquary stands). */
+function WorkerRelics({ s, b, cs, act }: { s: GameState; b: BuildingState; cs: Choice[]; act: ScreenProps['act'] }) {
+  if (!relicMenuOpen(s)) return null;
+  const ids = [...new Set(b.jobs.flatMap(j => j.workers))], us = ids.flatMap(id => { const u = unitOf(s, id); return u ? [u] : []; });
+  if (!us.length) return null;
+  return (
+    <div className="bs-wrelics" data-testid="worker-relics">
+      <span className="note small">Relics:</span>
+      {us.map(u => <span key={u.id} className="bs-wrelic"><b>{u.name}</b> <UnitRelic s={s} u={u} cs={cs} act={act} compact /></span>)}
+    </div>
+  );
+}
 /** The Prestige in use chip and its Drawer: each entry with its cost and Disable or Enable (dis/en choices). */
 function InUse({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
   const [open, setOpen] = useState(false);
@@ -259,7 +310,7 @@ function Theme({ s, name, send }: { s: GameState; name: string; send: Send }) {
 
 /** The open choices the sheet draws itself (Back, 🌳 Upgrades, the Yard's Pens); the rest go to ⋯. */
 const SHOWN = ['back', 'research', 'pens'];
-const HANDLED = ['combine', 'buy', 'buyAndUpgrade', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'makeUntil', 'pitLesson', 'innSeek', 'kinTick', 'kinScope', 'kinStrength', 'passCaptive'];
+const HANDLED = ['combine', 'buy', 'buyAndUpgrade', 'toggle', 'buyTile', 'assign', 'unassign', 'relicNotice', 'disable', 'enable', 'target', 'makeUntil', 'pitLesson', 'innSeek', 'kinTick', 'kinScope', 'kinStrength', 'passCaptive'];
 
 /** ⋯: the theme (with the AI on) and every listed choice the sheet draws nowhere else (Rest). */
 function Menu({ s, name, cs, send, aiOn }: { s: GameState; name: string; cs: Choice[]; send: Send; aiOn: boolean }) {
@@ -367,10 +418,9 @@ function Upgrades({ s, name, cs, send }: { s: GameState; name: string; cs: Choic
   return <span data-testid="card-upgrades"><IconBtn icon="🌳" tip={['Upgrades', ready ? `▲${ready} can be bought now` : 'nothing to buy now']} badge={ready || undefined} c={go} send={c => { focusResearch(laneOf(name), name); send(c); }} /></span>;
 }
 
-export function Building({ s, cs, send, aiOn }: ScreenProps) {
+export function Building({ s, cs, send, act, aiOn }: ScreenProps) {
   const name = s.screen.id ?? '', b = s.base.buildings[name], def = BUILDINGS[name];
   if (!b || !def) return <section className="screen"><ScreenHead title={name || 'Building'} cs={cs} send={send} /><p className="note">Not built.</p></section>;
-  const relic = !b.rooms.length ? <RelicSocket s={s} cs={cs} send={send} slot={{ kind: 'building', building: name }} /> : null;
   return (
     <section className="screen bsheet" data-testid="building-card">
       <ScreenHead title={<span className="bs-title">{name}</span>} cs={cs} send={send}
@@ -379,17 +429,19 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
         <span className="bs-art" {...tip([name, b.theme?.title ?? null, def.base.text && !/^(Unlocks around tier|Keep from tier)/.test(def.base.text) ? def.base.text : null])}><Art name={name} tier={b.tier} /></span>
         <Panel className="bs-headline">
           {name === P.inventory.building ? <Warehouse s={s} cs={cs} send={send} /> : name === P.items.building ? <Arsenal s={s} /> : <KeyNumber s={s} name={name} cs={cs} />}{/* D-0968: no Job, no work: its decay and combinator are its key */}
-          {(relic || cs.some(c => c.cmd.t === 'toggle')) && <div className="bs-mods"><Toggles s={s} name={name} cs={cs} send={send} />{relic}</div>}
+          {cs.some(c => c.cmd.t === 'toggle') && <div className="bs-mods"><Toggles s={s} name={name} cs={cs} send={send} /></div>}
         </Panel>
       </div>
       {name === P.items.building && <ArsenalItems s={s} />}
       <div className="bs-body">
-        {b.jobs.length > 0 && <Panel className="bs-workers" testid="workers"><JobSlots s={s} b={b} cs={cs} send={send} /><PlaceBuys s={s} name={name} cs={cs} send={send} /></Panel>}
+        {b.jobs.length > 0 && <Panel className="bs-workers" testid="workers"><JobSlots s={s} b={b} cs={cs} send={send} /><PlaceBuys s={s} name={name} cs={cs} send={send} /><WorkerRelics s={s} b={b} cs={cs} act={act} /></Panel>}
         {!b.jobs.length && b.rooms.length > 0 && <Panel className="bs-workers" testid="rooms"><PlaceBuys s={s} name={name} cs={cs} send={send} /></Panel>}
         {b.tiles.length > 0 && <TileGrid s={s} b={b} cs={cs} send={send} />}
         {b.tiles.length > 0 && <CropCards s={s} b={b} cs={cs} send={send} />}
         <HuntFor s={s} cs={cs} send={send} />
         {(name === 'Inn' || name === CAPTIVE_MARKET) && <WantedNotice s={s} name={name} cs={cs} send={send} />}
+        {name === RELIQUARY && <RelicNotices s={s} cs={cs} send={send} />}
+        {name === RELIQUARY && relicMenuOpen(s) && <Panel className="bs-office" testid="reliquary-menu"><p className="note">🏺 The Relic menu is open: give each unit one relic there.</p><button type="button" className="btn small go" data-testid="reliquary-to-menu" onClick={() => walkMenu(cs, act)}>🏺 Relic menu ▸</button></Panel>}
         <Captives s={s} name={name} cs={cs} send={send} />
         {name === YARD && <WardPanel s={s} cs={cs} send={send} />}
         {name === TORTURE && (() => { const h = controlView(s); return <Panel className="bs-office" testid="control"><p className={h.share < 1 ? 'warnline' : 'note'}>🔗 {h.text}</p><p className="note">Control is {P.captives.controlPerWp} × the Thrall masters&apos; work here (their skill, this building&apos;s effectiveness and its switched-on goods). Each thrall&apos;s Defiance grows with its level; short of Control, every thrall&apos;s Terror falls in proportion.</p></Panel>; })()}

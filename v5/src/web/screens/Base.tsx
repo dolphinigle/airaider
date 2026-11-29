@@ -10,7 +10,7 @@ import type { BuildingState, Choice, Command, GameEvent, GameState } from '../..
 import { BUILDINGS, DREADS, JOBS } from '../../engine/data';
 import type { SkillName } from '../../engine/data/content';
 import { GoodIcon, GoodOr } from '../GoodIcon';
-import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, baseBiomeLine, needName, nodeRecipes, inventoryLine, inventoryOpen, starCap, awayIds, basePlots, buildCost, buildable, buildingKey, buildingTree, laneOf, costView, eventBanner, relicIn, skillGlyph, slotOpen } from '../../engine/index';
+import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, baseBiomeLine, needName, nodeRecipes, inventoryLine, inventoryOpen, starCap, awayIds, basePlots, buildCost, buildable, buildingKey, buildingTree, laneOf, costView, eventBanner, relicMenuOpen, relicMenuState, skillGlyph } from '../../engine/index';
 import { buildingImg, byId, findChoice, unitById } from '../look';
 import { Badge, Chip, Drawer, IconBtn, NodeCard, PortraitCard, Slot, num, tip, useNarrow, type BadgeSpec, type NodeState } from '../kit';
 import { LibraryGuide, RecipeNote } from './common';
@@ -27,7 +27,7 @@ import { tileWaste } from '../../engine/index'; // D-1154
 /** The doors with no cell of their own (ui-language.md: names in the tips). D-0596: Quests (the quest board) and Research are doors;
  *  the Library's cell opens its own card. */
 const DOORS: [string, string, string][] = [
-  ['board', 'Quests', '⚔️'], ['research', 'Research', '🌳'], ['weekplan', 'Week plan', '📋'], ['jobs', 'Jobs', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['inventory', 'Inventory', '🎒'], ['needs', 'Needs', '🍲'], ['stock', 'Stock', '📦'], ['prestige', 'Prestige', '◆'], ['map', 'World map', '🗺️'],
+  ['board', 'Quests', '⚔️'], ['research', 'Research', '🌳'], ['weekplan', 'Week plan', '📋'], ['jobs', 'Jobs', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['inventory', 'Inventory', '🎒'], ['relics', 'Relics', '🏺'], ['needs', 'Needs', '🍲'], ['stock', 'Stock', '📦'], ['prestige', 'Prestige', '◆'], ['map', 'World map', '🗺️'],
 ];
 /** A building that owns a screen opens it from its cell (the base screen's listed open choice); the ⋯ opens its card. */
 const SCREEN_OF: Record<string, string> = {
@@ -99,8 +99,6 @@ function Tile({ s, b, cs, send, hit, narrow, plots, plot }: { s: GameState; b: B
   const away = new Set(awayIds(s)), key = buildingKey(s, b.name);
   const card = findChoice(cs, 'open', c => c.screen === 'building' && c.id === b.name);
   const own = SCREEN_OF[b.name] ? byId(cs, SCREEN_OF[b.name]!) : undefined, door = own ?? card;
-  const slotRef = { kind: 'building', building: b.name } as const;
-  const relicOpen = b.relicAsk.length > 0 && slotOpen(s, slotRef) && !relicIn(s, slotRef);
   const multi = b.jobs.filter(j => Math.max(j.slots, j.workers.length) > 0).length > 1;
   let budget = faceBudget(b.jobs.map(js => ({ n: Math.max(js.slots, js.workers.length), workers: js.workers.length })), multi, narrow ? ROW.narrow : ROW.wide), hidden = 0;
   const groups = b.jobs.map((js, k) => {
@@ -122,7 +120,6 @@ function Tile({ s, b, cs, send, hit, narrow, plots, plot }: { s: GameState; b: B
     ...(key.idle ? [{ kind: 'idle' as const, tip: ['Idle', key.workers.length ? 'every worker is away' : 'nobody works here'] }] : []),
     // a need not served shows as the output chip's ❗ (its tip names it), no second badge
     ...(key.eff != null ? [{ kind: 'lowEff' as const, tip: ['Efficiency', `${Math.round(key.eff * 100)}%: Prestige short`] }] : []),
-    ...(relicOpen ? [{ kind: 'relic' as const, tip: ['Open relic slot', `takes ${b.relicAsk.join(' or ')}`] }] : []),
   ];
   // research-screen.md "Ties to the Base grid": ▲N when something in its tree can be bought, straight to Research on it
   const up = buildingTree(s, b.name).ready, rs = up ? byId(cs, 'research') : undefined;
@@ -318,7 +315,8 @@ export function BaseGrid({ s, cs, send, act, toast }: ScreenProps) {
       <div className="bwrap">
         <nav className="bdoors" data-testid="doors" aria-label="Doors">
           {doors.map(d => <span key={d.id} className="door" data-door={d.id}><IconBtn icon={d.icon} tip={[d.label]} c={d.c} send={send}
-            badge={d.id === 'unknowns' && s.roster.tickets.length ? s.roster.tickets.length : d.id === 'inventory' ? (s.inv?.stacks ?? []).reduce((n, x) => n + x.n, 0) || undefined : undefined} /></span>)}
+            badge={d.id === 'unknowns' && s.roster.tickets.length ? s.roster.tickets.length : d.id === 'inventory' ? (s.inv?.stacks ?? []).reduce((n, x) => n + x.n, 0) || undefined : d.id === 'relics' ? s.roster.relics.filter(r => !r.holder).length || undefined : undefined} /></span>)}
+          {!relicMenuOpen(s) && <span className="door" data-door="relics-locked" data-testid="relics-locked"><IconBtn icon="🏺" tip={['Relics', relicMenuState(s).state]} why={relicMenuState(s).state} badge={{ kind: 'lock' }} onClick={undefined} /></span>}
           {!inventoryOpen(s) && <span className="door" data-door="inventory-locked" data-testid="inventory-locked"><IconBtn icon="🎒" tip={['Inventory', inventoryLine(s)]} why={inventoryLine(s)} badge={{ kind: 'lock' }} onClick={undefined} /></span>}
         </nav>
         <div className="bmain">

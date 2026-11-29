@@ -2,20 +2,20 @@
 // icon, name and stock (the key number), every line of its week in the open (green made, red used: who and how, D-0637), what went
 // without for want of it, and the net a week with how long the stock lasts; running out or short first, then the goods moving, then
 // the idle stock folded under one "Nothing made or used". Relics: inventory cards (the Type, the star, quality icon chips, a footer
-// of where it sits); a loose relic glows and shows its best fitting slots (slotFits) as thumbnails with fit, gain and the projected
-// Prestige (the choice's preview), each the listed place or swap choice (D-0426 item 5). The left bar's Goods rows open it lit on a good
-// (`focusStock`, D-0484). Numbers are the engine's: goodsBreakdown, previewWeek, slotFits, slotFit, roomEffectText, projectDims.
+// of who holds it), read only (D-1179: every relic action is on the Relic menu; a loose relic links there once the Reliquary stands,
+// else says what opens it). The left bar's Goods rows open it lit on a good (`focusStock`, D-0484). Numbers are the engine's:
+// goodsBreakdown, previewWeek, relicFor.
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import type { Choice, GameState, Relic, RelicSlotRef } from '../../engine/types';
+import type { Choice, GameState, Relic } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { TYPE_GLYPH, roomEffectText, flowFig, goodsBreakdown, previewWeek, projectDims, slotFit, slotFits, slotName, slotUnit, slotWants, type GoodsCard, type SlotFit } from '../../engine/index';
+import { TYPE_GLYPH, flowFig, goodsBreakdown, holderOf, previewWeek, relicFor, relicMenuOpen, relicMenuState, type GoodsCard } from '../../engine/index';
 import { buildingImg, cap, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TypeIcon } from '../TypeIcon';
 import { StarRow, ValueChip, starNum } from '../icons';
 import { Chip, CountUp, IconBtn, Popover, PortraitCard, ScreenHead, Tabs, num, tip, type TipLines } from '../kit';
-import { QChip, Rest, sameSlot } from './parts';
+import { QChip, Rest, walkToRelics } from './parts';
 import type { ScreenProps } from './props';
 import './stock.css';
 
@@ -90,21 +90,6 @@ function Goods({ s, focus }: { s: GameState; focus: string | null }) {
 
 // ------------------------------------------------------------ Relics
 
-/** Who or what holds a slot: the building's picture, the merc's face, a room's or cell's occupant (else its bed or chain). */
-function SlotThumb({ s, slot }: { s: GameState; slot: RelicSlotRef }) {
-  if (slot.kind === 'building') return <BuildingThumb s={s} name={slot.building} />;
-  const id = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Prison']?.rooms[slot.index]?.occupant;
-  const m = id ? [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === id) : undefined;
-  return m ? <PortraitCard m={m} size="xs" level={false} name={false} tip={[]} />
-    : <span className="st-thumb sm st-thic" aria-hidden="true">{slot.kind === 'room' ? '🛏' : '⛓'}</span>;
-}
-
-/** Who or what holds a slot, in words beside its picture: the merc (a room's or cell's occupant), the building, or an empty room. */
-function slotWho(s: GameState, slot: RelicSlotRef): string {
-  if (slot.kind === 'building') return slot.building;
-  return slotUnit(s, slot)?.name ?? (slot.kind === 'room' ? 'Empty room' : 'Empty cell');
-}
-
 /** The big picture of a relic: its Type picture (D-0589). */
 function ItemPic({ icon, lines }: { icon: ReactNode; lines: TipLines }) {
   return (
@@ -115,56 +100,10 @@ function ItemPic({ icon, lines }: { icon: ReactNode; lines: TipLines }) {
 }
 
 
-/** One fitting slot of a loose relic: its picture, the fit, the gain over the relic there now and the Prestige held after placing
- *  (the choice's preview, against `held`, the same projection without the move); the dims it causes in the tip. It sends the place or swap choice. */
-function FitThumb({ s, f, c, held, send, done }: { s: GameState; f: SlotFit; c: Choice; held: number; send: Send; done?: () => void }) {
-  const pv = c.preview as { held?: number; dims?: { label: string; eff: number }[] } | undefined;
-  const after = pv?.held, dp = after != null ? after - held : 0;
-  const lines = [f.name, f.effect, f.cur ? `swaps out ${f.cur.name}` : 'empty slot', f.score != null ? `fit ${num(f.score)}${f.cur && f.gain != null ? `, ${f.gain >= 0 ? '+' : ''}${num(f.gain)} over now` : ''}` : null,
-    after != null && dp !== 0 ? `◆ Prestige ${num(held)} → ${num(after)}` : null,
-    ...(pv?.dims ?? []).map(d => `next week dims: ${d.label} ${Math.round(d.eff * 100)}%`)];
+function RelicItem({ s, r, toMenu }: { s: GameState; r: Relic; toMenu?: () => void }) {
+  const u = holderOf(s, r), f = u ? relicFor(s, u, r) : null;
   return (
-    <button type="button" className="st-fit" data-testid="fit-slot" {...tip(lines)} onClick={() => { done?.(); send(c); }}>
-      <SlotThumb s={s} slot={f.slot} />
-      <span className="st-fname">{slotWho(s, f.slot)}</span>
-      {f.score != null && <Chip size="sm" icon="🎯" n={f.score} />}
-      {f.cur && f.gain != null && f.gain !== 0 && <Chip size="sm" delta={f.gain} />}
-      {dp !== 0 && <Chip size="sm" icon="◆" tone="prestige" delta={dp} />}
-      {f.cur && <span className="st-swap" aria-hidden="true">⇄</span>}
-    </button>
-  );
-}
-
-const FIT_SHOWN = 4;
-/** A loose relic's best fitting slots (slotFits' order) that have a listed choice; the rest behind a +n Popover. */
-function Fits({ s, r, cs, send }: { s: GameState; r: Relic; cs: Choice[]; send: Send }) {
-  const [open, setOpen] = useState(false);
-  const at = useRef<HTMLSpanElement>(null);
-  const fits = slotFits(s, r).filter(f => f.fits).flatMap(f => {
-    const c = cs.find(x => x.cmd.t === 'placeRelic' && x.cmd.relic === r.id && sameSlot(x.cmd.slot, f.slot));
-    return c ? [{ f, c }] : [];
-  });
-  const held = projectDims(s, 0).held;
-  if (!fits.length) return <span className="st-nofit" data-testid="relic-nofit"><span className="st-nofic" aria-hidden="true">🚫</span>Fits no open slot</span>;
-  const more = fits.slice(FIT_SHOWN);
-  return (
-    <div className="st-fits">
-      {fits.slice(0, FIT_SHOWN).map(({ f, c }) => <FitThumb key={c.id} s={s} f={f} c={c} held={held} send={send} />)}
-      {more.length > 0 && <span ref={at}><IconBtn icon={`+${more.length}`} size="sm" tip={['More slots', `${more.length} more fit`]} onClick={() => setOpen(o => !o)} />
-        <Popover anchor={at} open={open} onClose={() => setOpen(false)} title="Place" testid="fit-more">
-          <div className="st-fits">{more.map(({ f, c }) => <FitThumb key={c.id} s={s} f={f} c={c} held={held} send={send} done={() => setOpen(false)} />)}</div>
-        </Popover></span>}
-    </div>
-  );
-}
-
-function RelicItem({ s, r, cs, send }: { s: GameState; r: Relic; cs: Choice[]; send: Send }) {
-  const wants = r.slot ? slotWants(s, r.slot) : [], held = r.slot ? slotFit(r, wants).held : [];
-  const hit = (i: number): boolean => wants.some((w, k) => held[k] && w.group === r.qualities[i]!.group && w.value === r.qualities[i]!.value);
-  // D-1022: in a room or cell its Skill and Attribute qualities work on the unit living there
-  const where = r.slot ? [slotName(s, r.slot), `fit ${num(slotFit(r, wants).score)}`, r.slot.kind !== 'building' && slotUnit(s, r.slot) ? roomEffectText(r, slotUnit(s, r.slot)) : null] : [];
-  return (
-    <article className={`st-card${r.slot ? '' : ' loose'}`} data-testid="relic-card">
+    <article className={`st-card${r.holder ? '' : ' loose'}`} data-testid="relic-card">
       <div className="st-top">
         <ItemPic icon={<TypeIcon type={r.type} className="st-picic" />} lines={[r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}${r.subtype ? ` (${r.subtype})` : ''}`, `Star ${starNum(r.star)}: its rarity`, r.text]} />
         <div className="st-id">
@@ -174,22 +113,25 @@ function RelicItem({ s, r, cs, send }: { s: GameState; r: Relic; cs: Choice[]; s
       </div>
       {r.qualities.length > 0 && <div className="st-chips">
         <ValueChip value={r.value} />
-        {r.qualities.map((q, i) => <QChip key={i} q={q} hit={hit(i)} />)}
+        {r.qualities.map((q, i) => <QChip key={i} q={q} />)}
       </div>}
       <footer className="st-foot">
-        {r.slot
-          ? <span className="st-where" data-testid="relic-where" {...tip(where)}><span className="st-pin" aria-hidden="true">📌</span><SlotThumb s={s} slot={r.slot} />
-            <Chip size="sm" icon="🎯" n={slotFit(r, wants).score} /></span>
-          : <Fits s={s} r={r} cs={cs} send={send} />}
+        {u && f
+          ? <span className="st-where" data-testid="relic-where"><PortraitCard m={u} size="xs" level={false} name={false} tip={[]} /><span className="st-fname">{u.name}</span>
+            <Chip size="sm" icon="⚡" n={f.power} tip={['Power', `${f.power}`, f.effect]} />
+            {f.wrong && <span className="st-wrong">Wrong Type: half effect</span>}{f.works && <span className="st-works">works from week {f.works}</span>}</span>
+          : toMenu ? <button type="button" className="btn small go" data-testid="relic-to-menu" onClick={toMenu}>🏺 Give it on the Relic menu ▸</button>
+            : <span className="st-nofit note small" data-testid="relic-nofit">{relicMenuState(s).state}</span>}
       </footer>
     </article>
   );
 }
 
-function Relics({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
-  const rs = [...s.roster.relics].sort((a, b) => (a.slot ? 1 : 0) - (b.slot ? 1 : 0)); // the loose ones first
+function Relics({ s, cs, act }: { s: GameState; cs: Choice[]; act: ScreenProps['act'] }) {
+  const rs = [...s.roster.relics].sort((a, b) => (a.holder ? 1 : 0) - (b.holder ? 1 : 0)); // the loose ones first
   if (!rs.length) return <p className="st-empty">🏺 None yet: quests drop relic Unknowns now and then</p>;
-  return <div className="st-cards">{rs.map(r => <RelicItem key={r.id} s={s} r={r} cs={cs} send={send} />)}</div>;
+  const toMenu = relicMenuOpen(s) ? () => walkToRelics(cs, act) : undefined;
+  return <div className="st-cards">{rs.map(r => <RelicItem key={r.id} s={s} r={r} toMenu={toMenu} />)}</div>;
 }
 
 
@@ -219,11 +161,10 @@ export function focusStock(good: string): void {
   else pendingFocus = good;
 }
 
-export function Stock({ s, cs, send }: ScreenProps) {
+export function Stock({ s, cs, send, act }: ScreenProps) {
   // read here, cleared in the effect below (React's strict mode runs this initializer twice)
   const [focus, setFocus] = useState<{ good: string; n: number } | null>(() => (pendingFocus ? { good: pendingFocus, n: 0 } : null));
-  // D-0426 item 5: a loose relic opens the Relics tab, so a new one is placed from here at once (unless a good was asked for)
-  const [tab, setTab] = useState<Tab>(() => (!focus && s.roster.relics.some(r => !r.slot) ? 'Relics' : 'Goods'));
+  const [tab, setTab] = useState<Tab>('Goods'); // D-1179: relics are given on the Relic menu, so the Stock opens on its goods
   useEffect(() => {
     const on = (good: string): void => { setTab('Goods'); setFocus(f => ({ good, n: (f?.n ?? 0) + 1 })); };
     pendingFocus = null;
@@ -237,13 +178,13 @@ export function Stock({ s, cs, send }: ScreenProps) {
   }, [focus]);
   const n: Record<Tab, number> = { Goods: Object.values(s.stock).filter(x => x > 0.05).length, Relics: s.roster.relics.length };
   const ICON: Record<Tab, string> = { Goods: '📦', Relics: '🏺' };
-  const body: ReactNode = tab === 'Goods' ? <Goods s={s} focus={focus?.good ?? null} /> : <Relics s={s} cs={cs} send={send} />;
+  const body: ReactNode = tab === 'Goods' ? <Goods s={s} focus={focus?.good ?? null} /> : <Relics s={s} cs={cs} act={act} />;
   return (
     <section className="screen st-screen">
       <ScreenHead title="Stock" cs={cs} send={send}
         right={<>
           <Tabs items={(['Goods', 'Relics'] as const).map(t => ({ key: t, icon: ICON[t], label: t, count: n[t] }))} value={tab} onChange={k => setTab(k as Tab)} />
-          <MoreMenu cs={cs} send={send} handled={['placeRelic']} testid="stock-more" />
+          <MoreMenu cs={cs} send={send} handled={[]} testid="stock-more" />
         </>} />
       {body}
     </section>

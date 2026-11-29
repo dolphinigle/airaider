@@ -1,12 +1,12 @@
-// Shared pieces for the base screens (stage 7, part 2): leftover choices (text parity), relic slots, building pictures, trait
+// Shared pieces for the base screens (stage 7, part 2): leftover choices (text parity), a unit's relic (D-1179), building pictures, trait
 // icons and small reads. Pure rendering: every button sends a listed choice (D-0201); numbers come from state, previews and
 // the engine's read helpers.
 
 import { useState, type ReactNode } from 'react';
-import type { BuildingState, Choice, GameState, Lean, Merc, Quality, Quest, Relic, RelicSlotRef, Want } from '../../engine/types';
+import type { BuildingState, Choice, Command, GameState, Lean, Merc, Quality, Quest, Relic, StepResult } from '../../engine/types';
 import { TypeIcon } from '../TypeIcon';
 import { typeLabel } from '../../engine/data';
-import { P, modChips, modStar, modText, ATTR_GLYPH, RELIC_NODE, TYPE_GLYPH, askText, roomEffectText, slotUnit, qualityGlyph, relicIn, slotAsk, slotFits, slotName, slotOpen, slotFit, slotWants, traitGlyph, traitWants, unfitText, placeBuys, placeBuyName, type GoodLine, type SlotFit } from '../../engine/index';
+import { P, choices, modChips, modStar, modText, ATTR_GLYPH, canHoldRelic, heldRelicLine, holderOf, relicFor, relicMenuOpen, relicOf, traitGlyph, traitWants, placeBuys, placeBuyName, type GoodLine } from '../../engine/index';
 import { QualityStar, StarRow, ValueChip, starNum, tipProps } from '../icons';
 import { MOD_ICON, TYPE_ICON, buildingImg, findChoice, goodIcon, hireWarning, r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -14,6 +14,7 @@ import { ChoiceBtn, type Send } from '../ui';
 import { Badge, Chip, Cost, Gauge, Modal, Popover, Slot, tip } from '../kit';
 export { LeanChips } from '../icons';
 import './base.css';
+import './relics.css'; // D-1179: UnitRelic's badges
 
 /** A quest's enemy type's Weak / Resist as chips (the contract poster's, and the fight stage's top row); D-1000: Weak a flat x2, the Resist with its star. */
 export function TypeChips({ q }: { q: Quest }) {
@@ -53,7 +54,6 @@ export function TopUpBtn({ c, send, verb = 'upgrade', kind = 'small' }: { c: Cho
 }
 
 export const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
-export const sameSlot = (a: RelicSlotRef | null | undefined, b: RelicSlotRef): boolean => !!a && JSON.stringify(a) === JSON.stringify(b);
 
 /**
  * The designer, 2026-11-20 ("buy a room directly from dormitory, instead of in research"; "same with job slots"): the building's place
@@ -141,89 +141,46 @@ export function BuildingPic({ name, tier, children }: { name: string; tier: numb
   return <div className="bpic"><BuildingArt name={name} tier={tier} />{children}</div>;
 }
 
-export const wantText = (w: Want[]): string => w.map(x => x.value).join(', ') || 'nothing';
-
-/** The entries a relic move would dim next week (the engine's projection in the choice's preview, D-0292). */
-const dimsOf = (c: Choice | undefined): { label: string; eff: number }[] => (c?.preview as { dims?: { label: string; eff: number }[] } | undefined)?.dims ?? [];
+// ------------------------------------------------------------ a unit's relic, read only (D-1179: every relic action is on the Relic menu)
 
 /**
- * A placed relic's fit (D-0299, one meaning everywhere: the slot score, as the place Popover's 🎯 chip): the 🎯 number, then ✓ when
- * it holds every want, else the wants it holds on a mini Gauge. Both numbers are slotFit's.
+ * D-1179: walk to the Relic menu through listed choices only (back until the base lists it, at most four hops, as walkToResearch), then
+ * pick `unit` there (its rpu choice) when given.
  */
-function Fit({ r, wants }: { r: Relic; wants: Want[] }) {
-  const f = slotFit(r, wants), lines = ['Fit', r1(f.score), f.of ? `holds ${f.hits} of ${f.of} wants` : null];
-  return (
-    <span className="rs-fitbox" data-testid="relic-fit" {...tip(lines)}>
-      <span className="rs-score"><span aria-hidden="true">🎯</span>{r1(f.score)}</span>
-      {f.of > 0 && (f.hits === f.of
-        ? <span className="rs-ok" aria-label="holds every want">✓</span>
-        : <span className="rs-fit"><Gauge size="sm" tone="ok" value={f.hits} max={f.of} label={`${f.hits}/${f.of}`} tip={lines} /></span>)}
-    </span>
-  );
-}
-
-/** One place or swap choice in the socket's Popover: the relic's Type, name and stars, its fit and the gain over the relic there now. */
-function PlaceRow({ s, c, slot, send, done }: { s: GameState; c: Choice; slot: RelicSlotRef; send: Send; done: () => void }) {
-  const cmd = c.cmd as { relic: string }, r = s.roster.relics.find(x => x.id === cmd.relic);
-  const pv = c.preview as { score?: number | null; gain?: number | null } | undefined, dims = dimsOf(c);
-  const m = slot.kind === 'building' ? undefined : slotUnit(s, slot); // D-1022: a room's (cell's) relic works on the unit living there
-  return (
-    <button type="button" className="rs-pick" data-testid="relic-pick" {...tip([c.label, ...(dims.length ? [`dims next week: ${dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}`] : [])], { named: true })} onClick={() => { done(); send(c); }}>
-      <TypeIcon type={r?.type} className="rs-pic" />
-      <span className="rs-pname">{r?.name ?? cmd.relic}</span>
-      {r && <StarRow n={r.star} size="xs" tip={false} />}
-      {pv?.score != null && <Chip size="sm" icon="🎯" n={pv.score} tip={['Fit', `${r1(pv.score)}`, r ? `holds ${slotFit(r, slotWants(s, slot)).hits} of ${slotWants(s, slot).length} wants` : null]} />}
-      {pv?.gain != null && pv.gain !== 0 && <Chip size="sm" delta={pv.gain} tip={['Gain over the relic there now', `${pv.gain > 0 ? '+' : ''}${r1(pv.gain)}`]} />}
-      {m && r && <span className="rs-eff">{roomEffectText(r, m)}</span>}
-      {dims.length > 0 && <Badge kind="lowEff" tip={['Dims next week', ...dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`)]} />}
-    </button>
-  );
+export function walkToRelics(cs: Choice[], act: (cmd: Command) => StepResult | null, unit?: string): void {
+  let now = cs;
+  for (let hop = 0; hop < 5; hop++) {
+    if (unit) { const pick = now.find(c => c.cmd.t === 'open' && c.cmd.screen === 'relics' && c.cmd.id === unit); if (pick) { act(pick.cmd); return; } }
+    const go = now.find(c => c.cmd.t === 'open' && c.cmd.screen === 'relics' && !c.cmd.id);
+    const step = go ?? now.find(c => c.cmd.t === 'back'), r = step ? act(step.cmd) : null;
+    if (!r) return;
+    if (go && !unit) return;
+    now = choices(r.state);
+  }
 }
 
 /**
- * A relic socket (building, room or cell, D-0300, D-0427, D-1022; ui-language.md "RelicSocket"): a Slot with the
- * placed relic's Type picture and stars, or the asked Type's picture faint when empty, fainter under the lock (D-0589); the wants as icons in the tip; the fit
- * as ✓ or a mini Gauge; place and swap from a Popover of the listed choices with their fit and gain chips; take out as × (the listed
- * choice). A closed slot shows nothing, or with `closed` a locked Slot with the reason in its tip.
+ * D-1179: the relic a unit holds, read only (building, room and cell screens, the unit card): its Type picture and stars, its name and
+ * one key number (power), "Wrong Type: half effect" and "works from week N" in the open; empty, the Type it wants faint. With `act`, a
+ * Relic menu button that opens the menu on this unit (once the Reliquary stands). `compact`: the picture and badges only, the line in
+ * the tip and the label.
  */
-export function RelicSocket({ s, cs, send, slot, closed }: { s: GameState; cs: Choice[]; send: Send; slot: RelicSlotRef; closed?: boolean }) {
-  const [at, setAt] = useState<HTMLElement | null>(null);
-  const ask = slotAsk(s, slot), askPic = <TypeIcon type={ask[0]} className="k-slot-pic" />; // D-0589: one Type (an old save's second one is in the tip)
-  if (!slotOpen(s, slot)) return closed ? <span className="rsock" data-testid="relic-socket">
-    <Slot state="locked" size="sm" label="Relic slot" tip={['Relic slot not open', slot.kind === 'building' ? `opens with ${RELIC_NODE}` : 'opens with an upgrade on Research', `takes ${askText(s, slot)}`]}>{ask.length > 0 && askPic}</Slot>
-  </span> : null;
-  const r = relicIn(s, slot), wants = slotWants(s, slot);
-  const place = cs.filter(c => c.cmd.t === 'placeRelic' && sameSlot(c.cmd.slot, slot));
-  const take = cs.find(c => c.cmd.t === 'unplaceRelic' && r && c.cmd.relic === r.id);
-  const m = slot.kind === 'building' ? undefined : slotUnit(s, slot); // D-1022: a room's (cell's) relic works on the unit living there
-  const score = r ? slotFit(r, wants).score : 0, unfit = unfitText(s, slot);
-  const lines = [
-    r ? `${TYPE_GLYPH[r.type] ?? '🏺'} ${r.name}` : 'Empty relic slot',
-    `takes ${ask.map(t => `${TYPE_GLYPH[t] ?? ''} ${t}`).join(' or ') || askText(s, slot)}`,
-    wants.length ? `wants ${wants.map(w => `${qualityGlyph(w.group, w.value)} ${w.value}`).join(' ')}` : null,
-    r ? `fit ${r1(score)}` : null,
-    r && m ? roomEffectText(r, m) : null,
-    place.length ? (r ? 'Tap to swap' : 'Tap to place') : !r ? 'No loose relic fits' : null,
-  ];
-  const open = place.length ? (e: { currentTarget: HTMLElement }) => setAt(e.currentTarget) : undefined;
+export function UnitRelic({ s, u, cs, act, compact }: { s: GameState; u: Merc; cs?: Choice[]; act?: (cmd: Command) => StepResult | null; compact?: boolean }) {
+  const r = relicOf(s, u.id), f = r ? relicFor(s, u, r) : null, line = heldRelicLine(s, u);
+  const go = act && cs && relicMenuOpen(s) && canHoldRelic(s, u.id) ? () => walkToRelics(cs, act, u.id) : undefined;
+  const lines = [r ? `${r.name}` : 'No relic', line, `wants ${u.relicType}`, go ? 'Tap for the Relic menu' : null];
   return (
-    <span className="rsock" data-testid="relic-socket">
+    <span className="ur" data-testid="unit-relic">
       {r
-        ? <Slot state="filled" size="sm" label={lines[0]!} tip={lines} onClick={open}><span className="rs-in"><TypeIcon type={r.type} className="rs-ic" /><StarRow n={r.star} size="xs" tip={false} /></span></Slot>
-        : <Slot state={place.length ? 'empty' : 'ghost'} size="sm" icon={askPic} label={lines[0]!} tip={lines} onClick={open} />}
-      {r && <Fit r={r} wants={wants} />}
-      {take && <button type="button" className="rs-x" aria-label={`Take ${r!.name} out`} {...tip([take.label], { named: true })} onClick={() => send(take)}>×</button>}
-      <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={r ? 'Swap' : 'Place'} testid="relic-pop">
-        <div className="rs-picks">{place.map(c => <PlaceRow key={c.id} s={s} c={c} slot={slot} send={send} done={() => setAt(null)} />)}</div>
-        {unfit && <span className="note small">{unfit}</span>}
-      </Popover>
+        ? <Slot state="filled" size="sm" label={line} tip={lines} onClick={go}><span className="rs-in"><TypeIcon type={r.type} className="rs-ic" /><StarRow n={r.star} size="xs" tip={false} /></span></Slot>
+        : <Slot state="ghost" size="sm" icon={<TypeIcon type={u.relicType} className="k-slot-pic" />} label={line} tip={lines} onClick={go} />}
+      {f && <span className="ur-pow" {...tip(['Power', `${f.power}`, 'the stars that land on this unit'])}>⚡{f.power}</span>}
+      {f?.wrong && <span className="ur-wrong">Wrong Type: half effect</span>}
+      {f?.works && <span className="ur-works">works from week {f.works}</span>}
+      {!compact && <span className="ur-line note small">{r ? f!.effect : line}</span>}
+      {go && !compact && <button type="button" className="btn small" data-testid="unit-relic-menu" onClick={go}>🏺 Relic menu ▸</button>}
     </span>
   );
-}
-
-/** The old name (Merc, Housing): the socket, a closed one as a locked Slot with its reason. `compact` is accepted and changes nothing. */
-export function RelicSlot(p: { s: GameState; cs: Choice[]; send: Send; slot: RelicSlotRef; compact?: boolean }) {
-  return <RelicSocket s={p.s} cs={p.cs} send={p.send} slot={p.slot} closed />;
 }
 
 // ------------------------------------------------------------ traits and attributes (v4's emoji, ui-ai.md "Icons")
@@ -234,11 +191,11 @@ export const ATTR_ICON: Record<string, string> = ATTR_GLYPH;
 export const ATTR_DOES: Record<string, string> = { STR: 'damage', DEX: 'attack speed', CON: 'HP', INT: 'non-battle skills', CHA: 'quest gold' };
 
 export const unitOf = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls].find(m => m.id === id);
-export const relicWhere = (s: GameState, r: Relic): string => (!r.slot ? 'not placed' : r.slot.kind === 'building' ? r.slot.building : `${r.slot.kind === 'room' ? 'Room' : 'Cell'} ${r.slot.index + 1}`);
+export const relicWhere = (s: GameState, r: Relic): string => (r.holder ? `held by ${holderOf(s, r)?.name ?? '?'}` : 'in the stock'); // D-1179
 
-// ------------------------------------------------------------ relics and where a relic fits (D-0427, D-0426 item 5, D-1178)
+// ------------------------------------------------------------ relics (D-1178, D-1179)
 
-/** A quality as a chip: "Style: Tribal ★★★"; lit when a slot wants it. */
+/** A quality as a chip: "Style: Tribal ★★★"; lit when it lands on a unit. */
 export function QChip({ q, hit }: { q: Quality; hit?: boolean }) {
   return <QualityStar group={q.group} value={q.value} star={q.star} hit={hit} />;
 }
@@ -264,42 +221,6 @@ export function RelicCard({ r, s, children }: { r: Relic; s: GameState; children
     </div>
   );
 }
-/** A slot's wants as chips, lit where the relic holds that quality (the mock's "where it fits"). */
-function WantChips({ s, f, r }: { s: GameState; f: SlotFit; r: Relic }) {
-  const ws = slotWants(s, f.slot);
-  if (!ws.length) return null;
-  const held = slotFit(r, ws).held;
-  return <div className="qchips">{ws.map((w, i) => <span key={i} className={`chip${held[i] ? ' hit' : ''}`}>{w.group}: {w.value}</span>)}</div>;
-}
-/**
- * D-0426 item 5: every open slot as seen from one relic: its asked Type, what is there now, the score and the gain; with `cs`, a Place / Swap button per fitting slot (the engine's listed placeRelic choice). The
- * slots of the wrong Type fold away under one line. `expected`: no buttons (a relic shown before it is held).
- */
-export function FitList({ s, r, cs, send, expected }: { s: GameState; r: Relic; cs?: Choice[]; send?: Send; expected?: boolean }) {
-  const fs = slotFits(s, r), ok = fs.filter(f => f.fits), off = fs.filter(f => !f.fits);
-  const choiceOf = (f: SlotFit): Choice | undefined => cs?.find(c => c.cmd.t === 'placeRelic' && c.cmd.relic === r.id && sameSlot(c.cmd.slot, f.slot));
-  return (
-    <div className="fitlist">
-      {ok.length ? ok.map((f, i) => {
-        const c = choiceOf(f);
-        return (
-          <div key={i} className="fitrow">
-            <div className="row spread">
-              <span><b>{f.name}</b> <span className="note small">takes {f.ask.join(' or ')}</span></span>
-              <span className="mono fitscore">{`${f.score}${f.cur ? ` (${f.gain >= 0 ? '+' : ''}${f.gain})` : ''}`}</span>
-            </div>
-            <span className="note small">{expected ? 'expected: ' : ''}{f.effect}{f.cur ? ` · now ${f.cur.name}, score ${f.now}` : ' · empty'}</span>
-            <WantChips s={s} f={f} r={r} />
-            {cs && send && <div className="row end"><ChoiceBtn c={c} send={send} kind={`small${f.cur ? '' : ' go'}`} why="Not listed now">{f.cur ? `Swap out ${f.cur.name}` : 'Place here'}</ChoiceBtn></div>}
-          </div>
-        );
-      }) : <p className="note">No open slot takes a {r.type} now.</p>}
-      {off.length > 0 && <details className="offlist"><summary className="note small">Wrong Type for {off.length} slot{off.length > 1 ? 's' : ''}</summary>
-        {off.map((f, i) => <div key={i} className="note small">{f.name}: takes {f.ask.join(' or ')}</div>)}</details>}
-    </div>
-  );
-}
-
 /** A signed change ("+0.4", "−0.6"). */
 export const signed = (n: number): string => (n > 1e-9 ? `+${r1(n)}` : n < -1e-9 ? `−${r1(-n)}` : '0');
 

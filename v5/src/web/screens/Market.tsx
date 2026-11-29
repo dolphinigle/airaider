@@ -7,7 +7,7 @@
 
 import { useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
-import { P, TYPE_GLYPH, buyWhy, choices, isHalt, marketClosed, marketMult, projectDims, slotName, stallCost, stallFamilies, stallUnit, ticketNo, unitStar, unplacePreview, starColor } from '../../engine/index';
+import { P, TYPE_GLYPH, buyWhy, choices, isHalt, marketClosed, marketMult, projectDims, holderOf, stallCost, stallFamilies, stallUnit, ticketNo, unitStar, takeOffPreview, starColor } from '../../engine/index';
 import { KIND_ICON, buildingImg, cap, findChoice, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TypeIcon } from '../TypeIcon';
@@ -119,7 +119,7 @@ function SellBtn({ s, c, send, placed }: { s: GameState; c: Choice; send: Send; 
   const at = useRef<HTMLSpanElement>(null);
   const price = `🪙${String(c.preview?.price ?? '')}`;
   if (!placed) return <ChoiceBtn c={c} send={send} kind="small">{price}</ChoiceBtn>;
-  const held = projectDims(s, 0).held, p = unplacePreview(s, (c.cmd as { id: string }).id);
+  const held = projectDims(s, 0).held, p = takeOffPreview(s, (c.cmd as { id: string }).id);
   return (
     <span ref={at}>
       <button type="button" className="btn small" {...tip([c.label], { named: true })} onClick={() => setOpen(o => !o)}>{price}</button>
@@ -138,10 +138,10 @@ function BagItem({ s, c, send }: { s: GameState; c: Choice; send: Send }) {
   if (cmd.kind === 'relic') {
     const r = ro.relics.find(x => x.id === cmd.id);
     if (r) {
-      placed = r.slot ? slotName(s, r.slot) : undefined;
-      lines = [r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}`, `Value ${r.value} gold · star ${starNum(r.star)}`, placed && `placed: ${placed}`];
+      placed = r.holder ? `held by ${holderOf(s, r)?.name ?? '?'}` : undefined; // D-1179: a held relic comes off its unit
+      lines = [r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}`, `Value ${r.value} gold · star ${starNum(r.star)}`, placed];
       pic = <><span className="mk-ipic"><TypeIcon type={r.type} className="st-picic" />
-        {placed && <span className="mk-ipin"><Badge kind="pin" tip={['Placed', placed]} /></span>}</span><StarRow n={r.star} size="xs" tip={false} /></>;
+        {placed && <span className="mk-ipin"><Badge kind="pin" tip={['Held', placed]} /></span>}</span><StarRow n={r.star} size="xs" tip={false} /></>;
     }
   } else if (cmd.kind === 'thrall' || cmd.kind === 'captive') {
     const m: Merc | undefined = [...ro.thralls, ...ro.pens, ...ro.met].find(x => x.id === cmd.id);

@@ -7,14 +7,14 @@
 // (levelGate, moraleParts, xpBar, skillBar, power, fightMerc, attrText, attrEffects, starUpRows, costView, hungerStatus, captivePrice).
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
+import type { Choice, Command, GameState, Merc, StepResult } from '../../engine/types';
 import { ATTRS, ATTR_NAME, JOBS, raceLabel, traitGlyph, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
 import { originText } from '../../engine/index';
 import {
   controlView, defianceOf,
   P, awayIds, jobOf, TYPE_GLYPH, quartersPicks, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, marketSale, captiveWants, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
-  findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
-  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, improvisedText, healFee, healFeeText, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, relicSlotState, type StarUpRow,
+  findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, starCap, starUpOpen, starUpRows,
+  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, improvisedText, healFee, healFeeText, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, type StarUpRow,
   captiveWardNote, lockText, xpBoostText, type AbilityView,
 } from '../../engine/index';
 import { CLASS_IMG, SKILL_ICON, TYPE_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
@@ -23,7 +23,7 @@ import { StarRow, TraitIcon, JobWhoIcons } from '../icons';
 import { TraitArt } from '../TraitArt';
 import { AttrIcon } from '../AttrIcon';
 import { Badge, Chip, Cost, Gauge, IconBtn, MoraleArrow, Popover, PortraitCard, ScreenHead, Slot, num, tip } from '../kit';
-import { ATTR_DOES, ATTR_ICON, RelicSocket, traitIcon, unitOf } from './parts';
+import { ATTR_DOES, ATTR_ICON, UnitRelic, traitIcon, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import { Memories } from './Chronicle';
 import { Relations } from './Relations';
@@ -317,30 +317,11 @@ function Traits({ s, m }: { s: GameState; m: Merc }) {
   );
 }
 
-/** A room (cell) socket; a closed one locked with the asked Type's picture and 🔒, what opens it written beside it (relicSlotState). */
-const upFirst = (x: string): string => x.charAt(0).toUpperCase() + x.slice(1);
-function RoomSocket({ s, cs, send, m }: Cs & { m: Merc }) {
-  const housing = s.base.buildings[m.thrall ? 'Prison' : 'Dormitory'], ri = housing?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
-  const where = m.thrall ? 'Prison' : 'Dormitory';
-  if (ri < 0) return <span className="rsock" data-testid="relic-socket"><Slot state="locked" size="sm" label="No room" tip={[m.thrall ? 'No cell' : 'No room']} /></span>;
-  const slot: RelicSlotRef = { kind: m.thrall ? 'cell' : 'room', index: ri };
-  if (slotOpen(s, slot)) return <RelicSocket s={s} cs={cs} send={send} slot={slot} />;
-  const ask = slotAsk(s, slot);
-  return (
-    <span className="rsock" data-testid="relic-socket">
-      <Slot state="locked" size="sm" label={`${m.thrall ? 'Cell' : 'Room'} relic slot`} tip={[`${m.thrall ? 'Cell' : 'Room'} relic slot`, `Unlocks with a ${where} upgrade`, ask.length ? `takes ${ask.map(t => `${TYPE_GLYPH[t] ?? ''} ${t}`).join(' or ')}` : null]}>
-        <TypeIcon type={ask[0]} className="k-slot-pic" />
-      </Slot>
-      <span className="note" data-testid="room-relic-locked">🔒 {upFirst(relicSlotState(s, slot.kind === 'cell' ? 'cell' : 'room').state.replace(/^open with/, 'opens with'))}</span>
-    </span>
-  );
-}
-
-function Relics({ s, cs, send, m }: Cs & { m: Merc }) {
+function Relics({ s, cs, m, act }: Cs & { m: Merc; act: (cmd: Command) => StepResult | null }) {
   const qs = quartersPicks(s, m); // D-1136 (D-1103 points 538-540): its own Quarters goods, two a tier, optional extras
   return (
     <div className="mc-relics">
-      <span className="mc-rel" {...tip([m.thrall ? 'Cell relic' : 'Room relic', `raises ${m.thrall ? 'Terror' : 'Morale'}`, `its Skill and Attribute qualities work on ${m.name}`])}><span className="mc-gl" aria-hidden="true">{m.thrall ? '⛓️' : '🛏️'}</span><RoomSocket s={s} cs={cs} send={send} m={m} /></span>
+      <span className="mc-rel" {...tip(['Relic', `raises ${m.thrall ? 'Terror' : 'Morale'}`, `its Skill and Attribute qualities work on ${m.name}`, `wants ${m.relicType}; another Type works at half`])}><span className="mc-gl" aria-hidden="true">🏺</span><UnitRelic s={s} u={m} cs={cs} act={act} /></span>
       {qs.length > 0 && (
         <span className="mc-quarters" data-testid="quarters-picks" {...tip(['Quarters: its own room goods', 'extras beside the Dormitory\'s own goods', 'each served once the Dormitory has its tier\'s goods, while the stock holds it'])}>
           {[2, 3, 4].map(t => <span key={t} className="mc-qt">T{t} {qs.filter(q => q.tier === t).map(q => <span key={q.good} className={`mc-q${q.open && q.held && q.on ? ' on' : ''}`} {...tip([q.good, !q.on ? 'switched off for this merc' : q.open ? (q.held ? 'served this week' : 'not in stock') : `opens with the Dormitory's tier ${t} goods`])}>{q.icon} {q.good}</span>)}</span>)}
@@ -513,7 +494,7 @@ export function OtherInspect({ s, m, open }: { s: GameState; m: Merc; open?: () 
   );
 }
 
-export function MercCard({ s, cs, send }: ScreenProps) {
+export function MercCard({ s, cs, send, act }: ScreenProps) {
   const m = unitOf(s, s.screen.id ?? '');
   const captive = m ? undefined : findCaptive(s, s.screen.id ?? '');
   if (captive) return <CaptiveCard s={s} cs={cs} send={send} m={captive} />;
@@ -522,7 +503,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
   return (
     <section className="screen">
       <ScreenHead title={<>{m.name} <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send}
-        right={<More cs={cs} send={send} dm={dm} name={m.name} handled={['dismiss', 'placeRelic', 'unplaceRelic', 'starUp', 'toPens']} />} />
+        right={<More cs={cs} send={send} dm={dm} name={m.name} handled={['dismiss', 'starUp', 'toPens']} />} />
       <Switcher s={s} cs={cs} send={send} />
       <div className="mcard mc">
         <Art m={m} />
@@ -543,7 +524,7 @@ export function MercCard({ s, cs, send }: ScreenProps) {
           <Abilities s={s} m={m} />
           <Skills s={s} cs={cs} send={send} m={m} />
           <Traits s={s} m={m} />
-          <Relics s={s} cs={cs} send={send} m={m} />
+          <Relics s={s} cs={cs} send={send} m={m} act={act} />
           <Relations s={s} id={m.id} />
           <Memories s={s} id={m.id} />
         </div>

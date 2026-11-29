@@ -93,9 +93,9 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
     get = pays(o);
     if (open) fill = fits.length
       ? <span className="ct-fill">{fits.map(({ x, c }) => (
-        <button key={x.id} type="button" className="ct-tile" data-testid="sale-relic" {...tip([x.name, `worth ${thingPrice(x)} gold`, x.slot ? 'it leaves its slot' : null, 'Tap to sell for good'], { named: true })} onClick={() => send(c!)}>
+        <button key={x.id} type="button" className="ct-tile" data-testid="sale-relic" {...tip([x.name, `worth ${thingPrice(x)} gold`, x.holder ? 'it comes off its unit' : null, 'Tap to sell for good'], { named: true })} onClick={() => send(c!)}>
           <TypeIcon type={x.type} className="ct-tic" /><ValueChip value={x.value} /><b>Sell: {thingPrice(x)}🪙</b>
-          {x.slot && <span className="k-corner"><Badge kind="pin" tip={['Placed', 'it leaves its slot']} /></span>}
+          {x.holder && <span className="k-corner"><Badge kind="pin" tip={['Held', 'it comes off its unit']} /></span>}
         </button>))}</span>
       : <Slot state="ghost" size="sm" icon="🏺" label="No relic fills it" tip={['No relic fills it', `Style: ${o.style}`]} />;
   }
