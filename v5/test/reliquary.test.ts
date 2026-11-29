@@ -35,7 +35,7 @@ describe('D-1179: the Reliquary building', () => {
   it('a tier-1 building: one Relic Hunter on Leadership, the toggles Polishing Balm / Blessed Wash / Curio Cabinets, the Type (T1) and Skill (T2) notices, researched near the Inn', () => {
     expect(BUILDINGS[RELIQUARY]).toBeDefined();
     const j = JOBS[RELIQUARY]!;
-    expect(j.map(x => [x.name, x.skill, x.max])).toEqual([['Relic Hunter', 'Leadership; mercs only', 1]]);
+    expect(j.map(x => [x.name, x.skill, x.max])).toEqual([['Relic Hunter', 'Leadership', 1]]);
     const toggles = LEDGER.toggles.filter(x => x.building === RELIQUARY).map(x => [x.label, x.tier, x.good]);
     expect(toggles).toEqual([['Polishing Balm', 2, 'salve'], ['Blessed Wash', 3, 'holy water'], ['Curio Cabinets', 4, 'luxury furniture']]);
     const tree = treeOf(RELIQUARY);
