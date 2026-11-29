@@ -7,18 +7,19 @@ import { payWords } from '../../engine/contracts';
 import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, needName } from '../../engine/data';
 import {
   P, SHORTAGE_RULE, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
-  relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
-  unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
+  relicSummary, servedItems, shortOf, effLevelText, treeOf, heldRelicLine, holderOf, relicMenuState, RELIQUARY, noticeLines,
+  unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, penCap, wardLines, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
   choices, buildingTree, basePlots, tileView, tileWaste, healFeeText, injuryLabel, worstInjury,
   assignAdd, buildingKey, jobWho, whoRefusedText, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, conditions, effectText, needFree, outputMult, outputWhy, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, studentsOf, teachable, trainerOutput, trainersOf,
   supported, placeBuys, placeBuyName, ladderView,
 } from '../../engine/index';
-import { PORTIONS_NAME, SUPPLIES_NAME, goodLevel, levelCap, levelText, slotScore, tileLabel, toggleCap, toggleLevel, toggleText, toggleUnits, toggleWork } from '../../engine/base';
+import { PORTIONS_NAME, SUPPLIES_NAME, goodLevel, levelCap, levelText, tileLabel, toggleCap, toggleLevel, toggleText, toggleUnits, toggleWork } from '../../engine/base';
 import { gateText, r1, unitName, type Render } from './common';
 import { RESEARCH_SCREEN } from './research';
 import { INVENTORY, warehouseLines } from './inventory';
+import { RELICS } from './relics';
 import { baseBiomeLine, inventoryLine, arsenalE, unlockedItems, raceLabel, CAPTIVE_MARKET, kinOf, kinOpen, kinStrength, gendersWord, ticketShown } from '../../engine/index';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
@@ -216,12 +217,14 @@ const BUILDING: Render = s => {
     const next = [3, 4].find(t => t > cap && outs.some(n => n.tier < t));
     if (next) out.push(`    To raise a step: buy ${SUPPLIES_NAME(next)} on Research (tier ${next}).`);
   }
-  const slot = { kind: 'building', building: b.name } as const;
-  if (slotOpen(s, slot)) {
-    const r = relicIn(s, slot), wants = slotWants(s, slot);
-    out.push(`  Relic slot (takes ${askText(s, slot)}; wants ${wants.map(w => `${w.group} ${w.value}`).join(', ') || '-'}): ${r ? `${r.name} ${r.star}★ ${r.type}, score ${r1(slotScore(r, wants))}` : 'empty'}`);
-    if (unfitText(s, slot)) out.push(`    ${unfitText(s, slot)}`);
-  } // a closed slot prints nothing (ui-language.md section 4: no empty rows); Research lists the slot's node
+  // D-1179: the workers' relics, read only (the Relic menu gives them: show relics)
+  const workers = b.jobs.flatMap(j => j.workers).map(id => [...s.roster.mercs, ...s.roster.thralls].find(u => u.id === id)).filter(u => !!u);
+  if (workers.length && relicMenuState(s).open) out.push(`  Relics (read only; show relics): ${workers.map(u => `${u.name}: ${heldRelicLine(s, u)}`).join(' | ')}`);
+  if (b.name === RELIQUARY) {
+    const hint = [['relicNotice', 'tn<n> names a Type, tnx stops; sn<n> names a skill, snx stops']].filter(([t]) => cs.some(c => c.cmd.t === t)).map(([, h]) => h);
+    if (hint.length) out.push(`  Notices: ${hint.join(' · ')}`);
+    out.push(...noticeLines(s).map(l => `  ${l}`), `  ${relicMenuState(s).state} (show relics)`);
+  }
   if (b.rooms.length) out.push(`  ${b.name === 'Dormitory' ? 'Rooms' : 'Cells'}: ${b.rooms.length} (see ${b.name === 'Dormitory' ? 'dorm' : 'cells'})`);
   if (b.name === 'Inn' || b.name === CAPTIVE_MARKET) { // D-0669, D-0690, D-0939, D-1068: the bought notices (what each looks for is in the work lines above)
     const hint = [['innSeek', 'sk<n> names a skill, skx stops'], ['kinTick', 'rc<n> ticks or unticks a race, gd<n> a gender'], ['kinScope', 'ksa / kso: every Unknown of its kind or its own'], ['kinStrength', 'kst<n> picks the strength']].filter(([t]) => cs.some(c => c.cmd.t === t)).map(([, h]) => h);
@@ -287,10 +290,9 @@ const housing = (name: 'Dormitory' | 'Prison'): Render => s => {
   const kind = name === 'Dormitory' ? 'room' : 'cell', cap = housingCap(s, name);
   const out = [`${name} ${pips(h.tier)}: ${h.rooms.length} ${kind}s (up to ${cap} at this tier) · ${h.rooms.filter(r => r.occupant).length} occupied`];
   h.rooms.forEach((r, i) => {
-    const slot = { kind, index: i } as const, rel = relicIn(s, slot);
-    const relic = slotOpen(s, slot) ? `relic slot takes ${askText(s, slot)}: ${rel ? `${rel.name} ${rel.star}★ ${rel.type} (score ${r1(slotScore(rel, slotWants(s, slot)))})` : 'empty'}` : `no relic slot yet (takes ${askText(s, slot)})`;
-    out.push(`  ${kind} ${i + 1} (image ${r.variant + 1}): ${r.occupant ? unitName(s, r.occupant) : '(empty)'} · ${relic}`);
-    if (slotOpen(s, slot) && r.occupant && !rel && unfitText(s, slot)) out.push(`    ${unfitText(s, slot)}`);
+    // D-1179: the unit's own relic, read only (the Relic menu gives it: show relics)
+    const u = r.occupant ? [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === r.occupant) : undefined;
+    out.push(`  ${kind} ${i + 1} (image ${r.variant + 1}): ${r.occupant ? unitName(s, r.occupant) : '(empty)'}${u ? ` · ${heldRelicLine(s, u)}` : ''}`);
   });
   // E-0039 playtest: the next room's price and what stops it (the buy choice alone vanished when short); the designer, 2026-11-20:
   // bought here (its listed id), Research keeps it too
@@ -376,11 +378,9 @@ const STOCK: Render = s => {
     ...(gb.idle.length ? [`  Nothing made or used: ${gb.idle.map(c => `${c.good} ${r1(c.stock)}`).join(', ')}`] : []),
   ];
   if (!lines.length) out.push('  (no goods)');
-  out.push(`Relics (${relicSlotsOpen(s) ? 'building slots open' : 'building slots closed'}):`);
-  for (const r of s.roster.relics) {
-    out.push(`  ${r.name} ${r.star}★ (${relicSummary(r)}): ${r.slot ? `in ${slotName(s, r.slot)}` : 'not placed; where it fits (the rel choices place it or swap one out):'}`);
-    if (!r.slot) out.push(...fitLines(s, r, '    ')); // D-0426 item 5: the relic assignment
-  }
+  // D-1179: read only; every relic action is on the Relic menu (show relics) once the Reliquary stands
+  out.push(`Relics (${relicMenuState(s).open ? 'give them on the Relic menu: show relics' : relicMenuState(s).state}):`);
+  for (const r of s.roster.relics) out.push(`  ${r.name} ${r.star}★ (${relicSummary(r)}): ${r.holder ? `held by ${holderOf(s, r)?.name ?? '?'}` : 'in the stock'}`);
   return out;
 };
 
@@ -424,5 +424,5 @@ const PRESTIGE: Render = (s, view) => {
 
 export const BASE_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   base: BASE, jobs: JOBS_BOARD, training: TRAINING_SCREEN, building: BUILDING, dorm: housing('Dormitory'), cells: housing('Prison'),
-  needs: NEEDS_SCREEN, stock: STOCK, research: RESEARCH_SCREEN, prestige: PRESTIGE, inventory: INVENTORY,
+  needs: NEEDS_SCREEN, stock: STOCK, research: RESEARCH_SCREEN, prestige: PRESTIGE, inventory: INVENTORY, relics: RELICS,
 };

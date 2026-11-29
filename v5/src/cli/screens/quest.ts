@@ -2,7 +2,7 @@
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardBudget, rewardText, rareDrops, starText, targetingOpen, ticketShown, stallFamilies, stallGoods, stallUnit, placeTier, marketClosed, isHalt, projectDims, placeBonus, slotName, unplacePreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, questRoute, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
+import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardBudget, rewardText, rareDrops, starText, targetingOpen, ticketShown, stallFamilies, stallGoods, stallUnit, placeTier, marketClosed, isHalt, projectDims, placeBonus, holderOf, takeOffPreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, questRoute, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { foeText, makeFoes, HAZARD_WORD, hazardText, placeText, roomName } from '../../engine/index';
 import { threatLine } from '../../engine/events';
@@ -179,11 +179,11 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
         out.push(`  ${f.family} T${f.tier}: ${f.goods.map(g => `w${open.indexOf(g) + 1} ${g} ${Math.round(stallUnit(s, g) * 100) / 100}g (have ${Math.round((s.stock[g] ?? 0) * 10) / 10})`).join(' · ')}`);
       }
     }
-    // D-0292: a placed relic's sale takes it out of its slot; its projected effect is shown before the sale, as the GUI's confirm does
+    // D-0292, D-1179: a held relic's sale takes it off its unit; its projected effect is shown before the sale, as the GUI's confirm does
     const held = projectDims(s, 0).held;
-    for (const r of s.roster.relics.filter(x => x.slot)) {
-      const p = unplacePreview(s, r.id), dims = p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ');
-      out.push(`  Selling ${r.name} takes it out of ${slotName(s, r.slot!)}: Prestige held next week ${held} → ${p.held}${dims ? ` · next week dims: ${dims}` : ''}`);
+    for (const r of s.roster.relics.filter(x => x.holder)) {
+      const p = takeOffPreview(s, r.id), dims = p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ');
+      out.push(`  Selling ${r.name} takes it off ${holderOf(s, r)?.name ?? '?'}: Prestige held next week ${held} → ${p.held}${dims ? ` · next week dims: ${dims}` : ''}`);
     }
     // X2 (D-0473 item 6), as the GUI's Market box: the Unknowns that wait (rvall / rv opens the pull) and the met Strangers, who wait on Unknowns
     const tickets = s.roster.tickets.length, met = s.roster.met.length;

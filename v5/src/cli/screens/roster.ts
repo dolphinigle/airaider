@@ -1,13 +1,13 @@
 // Text views of the roster module's screens: roster, merc card, unknowns (roster agent's file).
 
-import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
+import type { GameState, Merc } from '../../engine/types';
 import { ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
 import { originText } from '../../engine/index';
 import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, freePens, controlView, defianceOf, joinBlock, manpowerWarn, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
-  quartersText, roomEffectText, fighterView, abilityLine, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
-  healFeeText, injuryFee, injuryLabel, injuryTenths, worstInjury, ticketFrom, relicSlotState, starRarity, xpBoostText,
+  quartersText, roomEffectText, fighterView, abilityLine, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, heldRelicLine, holderOf, relicMenuState, whoText, starUpLines, metWeeksLeft,
+  healFeeText, injuryFee, injuryLabel, injuryTenths, worstInjury, ticketFrom, starRarity, xpBoostText,
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
 import { lessonBlock } from './base';
@@ -110,14 +110,9 @@ function captiveCard(s: GameState, c: Merc): string[] {
   ];
 }
 
-/** D-0427, D-1022: the unit card's one relic slot, its room's (a thrall's cell's): the Type it takes, the wants, the relic in it and what it gives, what does not fit. */
+/** D-1179: the unit card's relic, read only: the Type it wants and the relic it holds with what it gives (the Relic menu gives it). */
 function slotLines(s: GameState, m: Merc): string[] {
-  const h = s.base.buildings[m.thrall ? 'Prison' : 'Dormitory'], i = h?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
-  const where = m.thrall ? 'Cell' : 'Room', out: string[] = [];
-  const room: RelicSlotRef | null = i >= 0 ? { kind: m.thrall ? 'cell' : 'room', index: i } : null;
-  const rr = room && relicIn(s, room);
-  out.push(`  ${where} relic slot (${room ? `${where.toLowerCase()} ${i + 1}` : `no ${where.toLowerCase()}`}${room && !slotOpen(s, room) ? `, not open yet: ${relicSlotState(s, m.thrall ? 'cell' : 'room').state}` : ''}; raises ${m.thrall ? 'Terror' : 'Morale'}, and its Skill and Attribute qualities work on ${m.name}): takes ${m.roomAsk.join(' or ') || 'nothing'}; wants ${m.wants.map(w => `${w.group} ${w.value}`).join(', ') || '-'}: ${rr ? `${rr.name} ${starText(rr.star)} ${rr.type}, score ${r1(slotScore(rr, slotWants(s, room!)))} (${roomEffectText(rr, m)})` : 'empty'}`);
-  if (room && slotOpen(s, room) && !rr && unfitText(s, room)) out.push(`    ${unfitText(s, room)}`);
+  const out = [`  Relic (wants ${m.relicType}; another Type works at half${relicMenuState(s).open ? '; the Relic menu gives it: show relics' : ''}): ${heldRelicLine(s, m)}`];
   if (quartersText(s, m)) out.push(`  Quarters, its own room goods: ${quartersText(s, m)}`); // D-1136 (D-1103 points 538-540)
   return out;
 }
@@ -139,7 +134,7 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
     out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} (${starRarity(t.star)}) · Lv ${t.level} · from ${ticketFrom(t)}${rareTicket(t) ? ' · RARE FIND' : ''} · ${ticketValue(t)}g\n     leans: ${leansText(t.leans)}${t.kind === 'relic' ? ` · a relic of ${starText(t.star)} (its Type lean names its Type)` : ''}`)); // D-0426 item 4
     if (ro.tickets.length) out.push(`  (how sure a lean is: ${STRENGTHS.map(k => `${STRENGTH_GLYPH[k]} ${strengthText(k)}`).join(' · ')}; a starred lean that applies is a floor: its star rolls from it up)`); // X2: the GUI's Icon key, in words
     out.push(...metLines(s));
-    if (ro.relics.length) out.push('Relics:', ...ro.relics.map(x => `  ${x.name} ${starText(x.star)} (${relicSummary(x)})${x.slot ? ' · placed' : ''}`));
+    if (ro.relics.length) out.push('Relics:', ...ro.relics.map(x => `  ${x.name} ${starText(x.star)} (${relicSummary(x)})${x.holder ? ` · held by ${holderOf(s, x)?.name ?? '?'}` : ''}`));
     const sell = sellables(s);
     if (sell.length) out.push(`Sells for: ${sell.map(x => `${x.name} ${x.price}g`).join(' · ')}`);
     return out;

@@ -27,11 +27,11 @@ import { buyWhy, familyOpen, onStall, stallCost, stallFamilies, stallGoods, stal
 import { coveredWp, materialUnits } from '../engine/base/rules';
 import {
   P, CAPTIVE_MARKET, DECAY_NODE, sellables, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
-  power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, worldSquad, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE,
+  power, prestigeFree, researchOpen, effLevel, worldSquad, treeOf, wage, NEED_OF, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, skillCap, starCap, studentsOf, teachable, trainersOf, traineeOf, teacherSkill, awayIds, OBEDIENCE,
   BROKER, askedLevel, openRequests, requestMatches, requestNear, requestPay, sliderTop, captivePrice,
   thingPrice,
-  rungsPaid, unitStar, unitWorth, roomEffect, slotUnit, fitsSlot, slotAsk, slotFits,
+  rungsPaid, unitStar, unitWorth, RELIQUARY, relicHolders, relicMenuOpen, relicOf, relicPower, skillNoticeOpen, typeNoticeOpen,
   PIT, bestBase, pensOpen,
   FOOD_GOODS, isHalt, marketMult, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
@@ -43,7 +43,7 @@ import { sameCmd } from '../engine/util';
 import { raidTake, rumoured } from '../engine/events';
 import { levelTier } from '../engine/loot/table';
 import { EMBASSY, decayAt, favourKey } from '../engine/factions';
-import { TOGGLE_LIFT, baseSlots, goodLevel, levelCap, hasWorkerJob, workerW, workerWp, itemDrawShare, rationDraw, needItems, needServing, openSlots, seedShort, servedItems, toggleCap, toggleLevel, toggleUnits, unlockedGoods } from '../engine/base';
+import { TOGGLE_LIFT, baseSlots, goodLevel, levelCap, hasWorkerJob, workerW, workerWp, itemDrawShare, rationDraw, needItems, needServing, seedShort, servedItems, toggleCap, toggleLevel, toggleUnits, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
 
@@ -79,13 +79,16 @@ export const HABITS = {
   seekFighterSpare: 3,    // E-0368: ... and only with this many fit fighters past the squad
   seekStar: 3,            // E-0368 (D-0937, D-0951): the Wanted notice names a Job skill whose best holder is under this star
   jobStarBonus: 2,        // E-0368 (D-0937: "midgame/late you need to find better workers"): a recruit's value adds this a star it brings above the best holder of a built building's Job skill
-  keepRelics: 2,          // unplaced relics kept for later slots; the rest sell
+  keepRelics: 2,          // D-1179: relics kept in the stock past what the units without one would take; the rest sell
+  reliquaryWant: 80,      // D-1179: the Reliquary's research and build once a relic or a relic Unknown is owned (it opens the Relic menu), else reliquaryIdle
+  reliquaryIdle: 30,
+  antiquarianSlot: 60,    // D-1179: its one Antiquarian (a free lowest-Value relic Unknown a week), as the Trafficker (slaverSlot)
   warehouseWant: 60,      // D-0976: the Warehouse's research while consumables wait in the Inventory (else warehouseIdle): it opens them
   warehouseIdle: 25,
   warehouseStep: 45,      // D-0968: the Warehouse's tier-2 step (◆3 and 150 gold) brings the plain decay rates back from x1.15: a sensible early buy
   combineWant: 50,        // D-0968: the Warehouse's steps to the Combinator and the Combinator itself while two loose relics fit no open slot
   attrSpread: 40,         // D-0966: the attribute trade on a unit whose highest and lowest rolled attributes stand this far apart (tenths)
-  swapGain: 1,             // D-0426 item 5: a loose relic swaps a placed one out when it raises that slot's score this much
+  swapGain: 3,             // D-1179: a stock relic replaces a unit's own only when its power (the stars that land on the unit, relicPower) is this much higher: a swap costs the unit its relic for a week (D-1103 point 701)
   bedsWant: 85,           // D-0799: the Infirmary's Patient beds upgrade, an early buy (the beds heal injuries)
   hardWant: 88,           // D-0804: the War Room's Hard quests upgrade, an early buy (the hard quest is won about 93% and pays the most a week)
   mediumWant: 90,         // D-0991: the War Room's Medium quests upgrade, the board's first step past three easy cards
@@ -1198,6 +1201,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   // recruits are the main gacha (D-0291); with rooms full and every built Job covered, it only fishes for upgrades
   if (b === CAPTIVE_MARKET) return !copy && (wantsCaptive(s) || (!!s.base.buildings[BROKER] && freePens(s) > 0 && !HABITS.ignoreOptional)) ? HABITS.slaverSlot : 0; // D-1095: a Trafficker (a free captive a week) while another captive is wanted: a thrall, or the Broker's Hall's stock
   if (b === 'Inn') return fighterShort(s) ? 97 : freeRooms(s) > 0 || x.jobGap ? 88 : 50;
+  if (b === RELIQUARY) return copy ? 0 : HABITS.antiquarianSlot; // D-1179: one Antiquarian, a free relic Unknown a week
   if (b === EMBASSY) return copy ? 0 : HABITS.embassySlot; // D-1122: one Envoy (the Market's Trader is gone, D-1103 point 356)
   if (b === PIT) return s.roster.pens.length && !HABITS.ignoreOptional ? (openRequests(s).length ? HABITS.pitHallSlot : HABITS.pitSlot) : 20; // D-0428: the Trainer's WP are the captives' lessons; D-1094 point 32 (3): with requests open a Trainer earns as a quest does
   if (b === 'Training Ground') return 20;
@@ -1446,7 +1450,7 @@ function contractsAct(s: GameState): Act | null {
       if ((s.stock[g] ?? 0) - Number(pv.qty) >= keep) v = gold;
     } else if (pv.captive) { // D-1137: a faction's captive sale: any captive no Broker's request wants (its worth and the faction's pull beat the Market's half)
       if (!buyerWants(s).has(String(pv.captive)) && !busy.has(String(pv.captive))) v = gold;
-    } else if (cmd.relic) { // D-1137: a faction's relic request: a relic lying loose (a placed one keeps its slot's Prestige)
+    } else if (cmd.relic) { // D-1137: a faction's relic request: a relic in the stock (D-1179: a held one keeps its unit's effect)
       if (!pv.placedIn) v = gold;
     } else if (cmd.unit) { // Merc loan: a unit no lesson needs, with no wanted Job or only a slot under HABITS.loanSlot (staffing's spare line)
       // B2 (E-0111): was only a unit with no wanted Job at all; hands are never idle past week 30 (E-0107), so a loan never went
@@ -1853,9 +1857,28 @@ function seekWanted(s: GameState): string | null {
 /** Name (or switch off) the Inn's Wanted notice to match seekWanted, once it is bought. */
 function seekAct(s: GameState): Act | null {
   const b = s.base.buildings.Inn;
-  if (!b || !innSeekOpen(s)) return null;
-  const want = seekWanted(s);
-  return (b.seek ?? null) === want ? null : listed(s, { screen: 'building', id: 'Inn' }, { t: 'innSeek', skill: want });
+  const inn = b && innSeekOpen(s) && (b.seek ?? null) !== seekWanted(s) ? listed(s, { screen: 'building', id: 'Inn' }, { t: 'innSeek', skill: seekWanted(s) }) : null;
+  return inn ?? noticeAct(s);
+}
+/**
+ * D-1179: the Reliquary's notices: the Type notice names the Type the most units holding none (or one off their Type) want; the Skill
+ * notice the Job skill most staffed units work at (a Skill quality on it lands on them). Set only when it changes.
+ */
+function noticeAct(s: GameState): Act | null {
+  const b = s.base.buildings[RELIQUARY];
+  if (!b) return null;
+  const top = (xs: string[]): string | null => { const n = new Map<string, number>(); for (const x of xs) n.set(x, (n.get(x) ?? 0) + 1); return [...n].sort((a, c) => c[1] - a[1] || a[0].localeCompare(c[0]))[0]?.[0] ?? null; };
+  const at: Target = { screen: 'building', id: RELIQUARY };
+  if (typeNoticeOpen(s)) {
+    const want = top(relicHolders(s).filter(u => relicOf(s, u.id)?.type !== u.relicType).map(u => u.relicType));
+    if (want && (b.seekType ?? null) !== want) { const a = listed(s, at, { t: 'relicNotice', notice: 'type', value: want }); if (a) return a; }
+  }
+  if (skillNoticeOpen(s)) {
+    const jobs = Object.values(s.base.buildings).flatMap(x => x.jobs.flatMap((j, k) => j.workers.map(() => JOBS[x.name]?.[k]?.skill ?? ''))).filter(k => k && !isBattleSkill(k));
+    const want = top(jobs);
+    if (want && (b.seek ?? null) !== want) { const a = listed(s, at, { t: 'relicNotice', notice: 'skill', value: want }); if (a) return a; }
+  }
+  return null;
 }
 
 // ------------------------------------------------------------ production tiles (D-0549): focus a building on what is short
@@ -1967,38 +1990,28 @@ function targetsAct(s: GameState): Act | null {
 // ------------------------------------------------------------ relics, selling
 
 /**
- * Place the best loose relic in the open empty slot it scores best in (rooms and cells too), from the
- * Stock screen, which lists every placement at once (D-0426 item 5); D-0427: it lists only the slots a relic fits (its Type is
- * asked). D-1022: a room or cell scores by its wants plus what the relic adds to the unit living there (its Skill qualities on
- * skills the unit holds, its Attribute qualities). With no empty slot, a swap that raises a slot's score by HABITS.swapGain or more
- * (the old relic goes back to the stock; every swap raises the total, so swaps cannot loop).
+ * D-1179 (the Relic menu): give each unit its best relic from the stock, the best pair first (the power a relic would give it, relicPower:
+ * the stars that land on it, x Value's bonus, half off its wanted Type, so the right Type wins a tie); a unit holding none first, then a
+ * swap only when the stock relic's power beats its own by HABITS.swapGain (a swap costs a week). Only stock relics move (never one off
+ * another unit), so swaps cannot loop.
  */
 function relicAct(s: GameState): Act | null {
-  const loose = s.roster.relics.filter(r => !r.slot);
-  // the engine's cheap read first (no projections): peek the Stock screen only when some loose relic has an empty slot or a swap worth it
-  if (!loose.some(r => slotFits(s, r).some(f => f.fits && (!f.cur || (f.gain ?? 0) >= HABITS.swapGain)))) return null;
-  const at: Target = { screen: 'stock' };
-  let best: { act: Act; score: number } | null = null, swap: { act: Act; gain: number } | null = null;
-  for (const c of peek(s, at)) {
-    if (c.cmd.t !== 'placeRelic') continue;
-    const cmd = c.cmd, r = loose.find(x => x.id === cmd.relic);
-    if (!r) continue;
-    if (relicIn(s, cmd.slot)) { // a swap
-      const gain = Number((c.preview as { gain?: number | null } | undefined)?.gain ?? 0);
-      if (gain >= HABITS.swapGain && (!swap || gain > swap.gain)) swap = { act: { at, cmd }, gain };
-      continue;
+  if (!relicMenuOpen(s)) return null;
+  const stock = s.roster.relics.filter(r => !r.holder && !(s.inv?.combine ?? []).includes(r.id));
+  if (!stock.length) return null;
+  let best: { u: Merc; r: Relic; gain: number; fresh: boolean } | null = null;
+  for (const u of relicHolders(s)) {
+    const own = relicOf(s, u.id), now = own ? relicPower(u, own) : 0, fresh = !own;
+    for (const r of stock) {
+      const gain = relicPower(u, r) - now + (r.type === u.relicType ? 0.05 : 0); // the right Type wins a tie
+      if (own && gain < HABITS.swapGain) continue;
+      if (!best || (fresh && !best.fresh) || (fresh === best.fresh && gain > best.gain)) best = { u, r, gain, fresh };
     }
-    const score = r.star * 10 + slotScore(r, slotWants(s, cmd.slot)) + roomValue(r, slotUnit(s, cmd.slot));
-    if (!best || score > best.score) best = { act: { at, cmd }, score };
   }
-  return best?.act ?? swap?.act ?? null;
+  return best ? listed(s, { screen: 'relics', id: best.u.id }, { t: 'giveRelic', relic: best.r.id, unit: best.u.id }) : null;
 }
-/** D-1022: what a room's (cell's) relic adds to the unit living there, in skill levels (an attribute point counts as a fifth of a level: its 5% a point at level ~4); D-0457: the effect is in tenths. 0 for a building's slot. */
-function roomValue(r: Relic, m: Merc | undefined): number {
-  if (!m) return 0;
-  const e = roomEffect(r, m.level);
-  return (Object.entries(e.skills).reduce((a, [k, v]) => a + (m.skills[k as SkillName] ? v! : 0), 0) + Object.values(e.attrs).reduce((a, v) => a + v! / 5, 0)) / 10;
-}
+/** D-1179: a stock relic some unit would take (it holds none, or the relic beats its own by HABITS.swapGain); the rest sell or combine. */
+const relicWanted = (s: GameState, r: Relic): boolean => relicHolders(s).some(u => { const own = relicOf(s, u.id); return !own || relicPower(u, r) >= relicPower(u, own) + HABITS.swapGain; });
 
 /** Sell what has no use: in debt, anything (captives, Unknowns, loose relics, then thralls); else loose relics past the keep count. */
 function sellAct(s: GameState): Act | null {
@@ -2008,13 +2021,15 @@ function sellAct(s: GameState): Act | null {
   const kindOf = (c: Choice): string => (c.cmd.t === 'sell' ? c.cmd.kind : '');
   if (s.gold < 0) {
     const order = ['captive', 'ticket', 'relic', 'thrall'];
-    const placed = new Set(ro.relics.filter(r => r.slot).map(r => r.id));
+    const placed = new Set(ro.relics.filter(r => r.holder).map(r => r.id));
     const c = [...cs].filter(x => !(x.cmd.t === 'sell' && placed.has(x.cmd.id))).sort((a, b) => order.indexOf(kindOf(a)) - order.indexOf(kindOf(b)))[0];
     if (c) return { at, cmd: c.cmd };
   }
   // D-0968: not one on the combinator, the cheapest first
-  const loose = ro.relics.filter(r => !r.slot && !(s.inv?.combine ?? []).includes(r.id)).sort((a, b) => thingPrice(a) - thingPrice(b));
-  if (loose.length > HABITS.keepRelics) { const c = cs.find(x => x.cmd.t === 'sell' && x.cmd.id === loose[0]!.id); if (c) return { at, cmd: c.cmd }; }
+  // D-1179: before the Relic menu opens, the stock keeps a relic for each merc (they wait for the Reliquary); after, the ones a unit would take and keepRelics spares
+  const loose = ro.relics.filter(r => !r.holder && !(s.inv?.combine ?? []).includes(r.id)).sort((a, b) => thingPrice(a) - thingPrice(b));
+  const keep = relicMenuOpen(s) ? HABITS.keepRelics + loose.filter(r => relicWanted(s, r)).length : Math.max(HABITS.keepRelics, ro.mercs.length);
+  if (loose.length > keep) { const c = cs.find(x => x.cmd.t === 'sell' && x.cmd.id === loose[0]!.id); if (c) return { at, cmd: c.cmd }; }
   return null;
 }
 
@@ -2248,8 +2263,9 @@ function warehouseNodeScore(s: GameState, kind: string, n: { id?: string }, cost
   if (kind === 'tier') return Math.max(pays, n.id === 't2' ? HABITS.warehouseStep : 0, combineWanted(s) && Number((n.id ?? 't9').slice(1)) <= ct ? HABITS.combineWant : 0); // D-0968: tier 2 undoes the x1.15 on decay
   return pays;
 }
-/** D-0968: two loose relics no open slot takes (the ones the player would sell). */
-const unplaceable = (s: GameState): Relic[] => s.roster.relics.filter(r => !r.slot && !slotFits(s, r).some(f => f.fits && (!f.cur || (f.score ?? 0) > (f.now ?? 0))));
+/** D-0968: two loose relics no unit takes (the ones the player would sell). */
+// D-1179: the stock relics no unit would take (relicWanted); none before the Relic menu opens (they wait for it)
+const unplaceable = (s: GameState): Relic[] => (relicMenuOpen(s) ? s.roster.relics.filter(r => !r.holder && !relicWanted(s, r)) : []);
 const combineWanted = (s: GameState): boolean => !HABITS.ignoreOptional && unplaceable(s).length >= 2;
 /** D-0968: put the two best unplaceable loose relics on the combinator when the gold covers it with two reserves left. */
 function combineAct(s: GameState): Act | null {
@@ -2319,6 +2335,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   else if (id === 'Mess Hall') v = 100;
   else if (id === 'Infirmary') v = s.roster.mercs.some(m => m.injuries.length >= 2) ? 98 : injured ? 85 : 55; // healing before fighters run out
   else if (id === 'Captive Yard') v = s.base.buildings[TORTURE] && HABITS.thralls !== 'none' ? (HABITS.thralls === 'many' ? 85 : HABITS.pensWant) : 0; // D-1063: its Warden breaks captives (thralls come only from it), once Control stands
+  else if (id === RELIQUARY) v = s.roster.relics.length || s.roster.tickets.some(t => t.kind === 'relic') ? HABITS.reliquaryWant : HABITS.reliquaryIdle; // D-1179: it opens the Relic menu
   else if (id === CAPTIVE_MARKET) v = keepsThralls(s) || s.base.buildings[BROKER] ? HABITS.captiveMarketWant : 0; // D-1068: once it keeps thralls; D-1095: or sells captives at the Broker's Hall
   else if (id === BROKER) v = s.base.buildings[PIT] && pensOpen(s) && !HABITS.ignoreOptional ? HABITS.brokerWant : 0; // D-1094 point 25: the captive pillar's requests, once the Pit trains (D-1178: no relic request)
   else if (id === PIT) v = pensOpen(s) && s.roster.mercs.some(u => u.skills.Intimidation) ? HABITS.pitWant : 0; // D-0428: captives' skill lessons (a Trainer, a merc (D-0845), holds Intimidation)
@@ -2448,7 +2465,6 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     case 'tier': if (b === P.base.decaySlow.building && n.id === `t${treeOf(b).find(x => x.id === DECAY_NODE)?.tier}` && cost <= HABITS.vaultPaybackWeeks * vaultSaving(s)) return HABITS.vaultWant;
       return b === 'Dormitory' ? (freeRooms(s) <= 0 && fitsMine(s, 'merc') ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
       : b === 'Prison' ? (freeCells(s) <= 0 && fitsMine(s, 'thrall') && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
-    case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
     case 'special': if (n.id === WARD_NODE) return s.roster.pens.length ? HABITS.wardWant : 0; // D-0857: once the pens hold captives
       if (n.id === PLACE_NODE) return placeWanted(s, b) ? HABITS.placeWant : 0; // D-1016: the place upgrade once the staffing would put a hand there
@@ -2495,12 +2511,11 @@ export function candidates(s: GameState): Candidate[] {
     const ration = rationOf(s, c);
     if (ration) { c.score += HABITS.rationPush[ration] ?? 0; c.serves = true; c.ration = ration; }
     const cat = category(c.building);
-    // a Prestige wall pushes what earns Prestige soon: upgrades of a staffed Prestige building, the relic slots, and a new
+    // a Prestige wall pushes what earns Prestige soon: upgrades of a staffed Prestige building and a new
     // Prestige building only while every built one has its hand (an unstaffed one earns nothing, D-0300)
     // (these earn the Prestige the goal waits on, so saving for the goal never holds them back: `serves`)
     if (wall.includes('Prestige') && c.kind !== 'enable') {
-      if (c.building === RELIC_NODE) { c.score += 30; c.serves = true; }
-      else if (cat === 'Prestige' && c.kind === 'node' && staffedBuildings(s).has(c.building) && c.score + far.get(c)! > 0) { c.score += 20; c.serves = true; }
+      if (cat === 'Prestige' && c.kind === 'node' && staffedBuildings(s).has(c.building) && c.score + far.get(c)! > 0) { c.score += 20; c.serves = true; }
       else if (cat === 'Prestige' && c.kind !== 'node' && !idlePrestige) { c.score += 30; c.serves = true; }
     }
     if (makers.has(c.building) && pushes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
@@ -2708,12 +2723,6 @@ function rawCandidates(s: GameState): Candidate[] {
     // a need building or the Infirmary comes back first; no margin: it was running before the dip
     const first = !!NEED_OF[e.building] || essential(s, e);
     out.push({ kind: 'enable', building: e.id, label: `enable ${e.label}`, score: first ? 99 : HABITS.enableScore, prestige: e.cost, gold: 0, wp: 0, materials: [], short: e.cost > free ? ['Prestige'] : [] });
-  }
-  // the relic-slot node lives on the Research screen
-  const rn = peek(s, { screen: 'research' }).find(c => c.cmd.t === 'research' && c.cmd.building === RELIC_NODE);
-  if (rn) {
-    const pv = rn.preview as { prestige: number; gold: number; wp: number; materials: string[] };
-    out.push({ kind: 'research', building: RELIC_NODE, label: RELIC_NODE, score: nodeScore(s, 'Library', 'relic', {}, wanted, idle), prestige: pv.prestige, gold: pv.gold, wp: pv.wp, materials: pv.materials, short: lack(pv) });
   }
   return out.sort((a, b) => b.score - a.score || a.gold - b.gold);
 }
