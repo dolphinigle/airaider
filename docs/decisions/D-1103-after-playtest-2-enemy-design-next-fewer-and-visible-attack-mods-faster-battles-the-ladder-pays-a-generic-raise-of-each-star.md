@@ -1668,3 +1668,4 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
    Then: "ok starting from T2". So the sacrifice opens at the Reliquary's tier 2.
 
 718. **The sacrificed relic leans the result a little.** The designer, verbatim: "this way you CAN make a high value relic without breaking the economy"; "i want the sacrificed relic to also have a (minor) impact on the result leans/quality". Claude's proposal: the material adds Maybe-strength (40%) leans, the weakest tier: its Type, and one of its qualities (its best-starred). Each gives way to a stronger lean of its kind (the notices, the crafter's skill). Not built.
+   Then: "and the lore for the new relic can reference the sacrificed relic". So the crafted relic's text may name the material it was made from (the AI is given the sacrificed relic's name, Type and text; the stock line names it: "reforged from the Frost Cloak").
