@@ -93,6 +93,9 @@ export const P = {
     foundCount: [50, 50],    // relics.md section 1 (E-0103 mock): a relic's found qualities (Element, Style, Attribute), 1 / 2 (weights; at least its applied quality leans); stars on the one curve from 1★ (D-0464), plus one Skill quality
     valueBonus: 0.03,        // relics.md section 4 (D-1096 point 14; linear below 5★, Claude's): a relic's effect x (1 + this a Value star), x1.15 at 5★
     noticeStrength: 'likely' as 'likely', // D-1179 (D-1103 point 706): the Reliquary's Type and Skill notices lean its relic Unknowns at Likely (80%), free
+    craftStrength: 'likely' as 'likely',  // D-1181 (D-1103 point 716): the Artisan's skill leans its relic's Skill quality and one of the skill's Types (data SKILL_TYPE_LEANS) at the notice's strength
+    materialTier: 2,                      // D-1181 (D-1103 point 717, the designer: "ok starting from T2"): the Reliquary's material slot opens at its tier 2
+    materialStrength: 'slight' as 'slight', // D-1181 (point 718): the material's Type and best-starred quality lean the crafted relic at Slight (20%)
   },
 
   // ------------------------------------------------------------ captives in the pens, thralls and mercs by the Warden (D-0428, D-0857; design/mercs.md "Captives", training.md; every number a placeholder for the balancer, BT-011)
@@ -666,7 +669,8 @@ export const P = {
     curveQ: 0.4,             // D-0464 item 1: the one fixed curve: a star from 1½★ (a found quality: 1★) to 5★ in half steps, weight q^steps, tilted by nothing
     // D-0466 item 2: a lean's strength, the chance it applies (shown by word on the chip)
     // D-0946: Likely, given only; D-1068 (the designer: "the lean value is 80% ... either 80 or 95 ... 80, 95, or 99"): the Kin notices' three strengths
-    strength: { guaranteed: 1, nearSure: 0.99, veryLikely: 0.95, likely: 0.8, probably: 0.75, maybe: 0.4 } as Record<'guaranteed' | 'nearSure' | 'veryLikely' | 'likely' | 'probably' | 'maybe', number>,
+    // D-1181 (D-1103 point 718, the designer: "40% is too high. i think 15-20%"): Slight, the weakest, the Reliquary's material's two leans
+    strength: { guaranteed: 1, nearSure: 0.99, veryLikely: 0.95, likely: 0.8, probably: 0.75, maybe: 0.4, slight: 0.2 } as Record<'guaranteed' | 'nearSure' | 'veryLikely' | 'likely' | 'probably' | 'maybe' | 'slight', number>,
     // D-0466 items 2, 7 (E-0127 mock tiers): a unit ticket's lean budget by its quality (the board's, Inn's, Market's or drop's star roll:
     // tier = its whole star, a quality of 1 is a plain ticket with no leans): lean count [n, weight], strength weights, lean star range [lo, hi]
     unitBudget: [

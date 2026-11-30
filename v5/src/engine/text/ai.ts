@@ -32,6 +32,7 @@ import { ATOMS, GOALS, INITIALS, QUIRKS, hashDeal } from './atoms';
 import { blurb, tiesAmong } from '../relations';
 import { bossWord, questPlace, ticketPrefix } from './index';
 import { FACTION } from '../data/factions';
+import { memoriesOf, memoryText } from '../chronicle';
 import { envoyTitle } from '../factions/deals';
 
 type Req<K extends AiRequest['kind']> = Extract<AiRequest, { kind: K }>;
@@ -251,10 +252,20 @@ const qualityWords = (q: { group: string; value: string }): string =>
  * Unknown's own words (or what it was made from).
  */
 export function relicRequest(s: GameState, x: Relic, found = foundWords(x.text)): void {
+  const made = x.made, memory = made ? crafterMemory(s, made.by, x.id) : '';
   put(s, {
-    id: `relic:${x.id}`, kind: 'relic', ref: x.id, week: s.week, found, type: x.type.toLowerCase(), kinds: (RELIC_SUBTYPES[x.type] ?? []).map(k => k.toLowerCase()),
+    id: `relic:${x.id}`, kind: 'relic', ref: x.id, week: s.week, found: made ? '' : found, type: x.type.toLowerCase(), kinds: (RELIC_SUBTYPES[x.type] ?? []).map(k => k.toLowerCase()),
     qualities: x.qualities.map(qualityWords), fallback: { kind: (x.subtype ?? '').toLowerCase(), name: x.name, line: x.text },
+    // D-1181 (D-1103 points 716-718): a crafted relic's maker, one of its memories and its material; its line is the piece's art text
+    ...(made ? { maker: made.name, ...(memory ? { memory } : {}), ...(made.material ? { material: { name: made.material.name, type: made.material.type.toLowerCase() } } : {}) } : {}),
   });
+}
+/** D-1181 (point 716: "it can reference a memory for fun related to the crafter"): one of the crafter's memories, picked by the relic's
+ *  hash from its rarest few (MEMORY_POOL, Claude's), in words with no number; '' with none. */
+const MEMORY_POOL = 5;
+function crafterMemory(s: GameState, id: string, relic: string): string {
+  const ms = [...memoriesOf(s, id)].sort((a, b) => b.rarity - a.rarity || b.week - a.week).slice(0, MEMORY_POOL);
+  return ms.length ? memoryText(s, hashPick(`${s.seed}:${relic}:memory`, ms)).replace(/[★½\d]/g, '').replace(/\s+/g, ' ').replace(/\s+([.,;:)])/g, '$1').replace(/\(\s*\)/g, '').trim() : '';
 }
 
 /** D-0303, D-0308: the player themed a building (base's theme command). The deals sit on the theme. */
@@ -467,7 +478,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       break;
     }
     case 'relic': {
-      f('name', nameOf(out.name, 36, 3)); f('line', line(out.line, 150, { min: 8 }));
+      f('name', nameOf(out.name, 36, 3)); f('line', line(out.line, req.maker ? 260 : 150, { min: 8 })); // D-1181: a crafted relic's art text runs two sentences
       break;
     }
     case 'report': req.speakers.forEach((x, i) => { // D-0627: a line and a face (a bare string still reads as a line with no face)

@@ -124,11 +124,11 @@ export type FindAt = 'drop' | 'reveal' | 'prize';
 
 /** D-0466 item 2: how sure a lean is (P.tickets.strength: Guaranteed 100%, Near sure 99%, Very likely 95%, Likely 80%, Probably 75%,
  *  Maybe 40%). D-0946, D-1068: Likely, Very likely and Near sure are given only (the Kin notices' 80 / 95 / 99%), never dealt. */
-export type Strength = 'guaranteed' | 'nearSure' | 'veryLikely' | 'likely' | 'probably' | 'maybe';
+export type Strength = 'guaranteed' | 'nearSure' | 'veryLikely' | 'likely' | 'probably' | 'maybe' | 'slight'; // D-1181: Slight, the Reliquary's material's leans
 /** D-0466 item 1: a lean's group: Skill (a unit's with a star; a relic ticket's without), Trait (any non-skill: race, gender, body, a relic ticket's Type), and a relic ticket's found qualities (starred). */
 export type LeanGroup = 'Skill' | 'Trait' | 'Element' | 'Style' | 'Attribute';
 /** D-0466: one lean, shown as data (D-0467): (group, name, optional star, strength). `kind` names a Trait lean's kind. */
-export interface Lean { group: LeanGroup; name: string; star?: Star; strength: Strength; kind?: 'race' | 'gender' | 'body' | 'Type' }
+export interface Lean { group: LeanGroup; name: string; star?: Star; strength: Strength; kind?: 'race' | 'gender' | 'body' | 'Type'; from?: 'material' } // from: D-1181, a lean the Reliquary's material gave (shown as such)
 /** A unit's lean after its reveal (D-0466 item 3): `hit` its strength roll; `got` the star a skill lean's skill landed on (absent: not held). */
 export interface LeanResult extends Lean { hit: boolean; got?: Star }
 
@@ -148,7 +148,11 @@ export interface Ticket {
   week: number;
   value?: number;          // D-1098 point 24: a relic ticket from loot carries the budget it took as its value (relics.md: its Value quality)
   faction?: string;        // D-1137: a faction reward's unit ticket (a lane's gift, a faction pull): its unit leans the faction's traits and backgrounds
+  made?: RelicMade;        // D-1181: a Reliquary relic ticket's crafter (the Artisan who worked that week), the skill it crafted at and its material
 }
+
+/** D-1181 (D-1103 points 716-718): who crafted a Reliquary relic, at which skill, and the relic sacrificed as its material (facts, shown as data). */
+export interface RelicMade { by: string; name: string; skill?: string; material?: { name: string; type: RelicType } }
 
 /** A quality on a relic: "Group: Value" with stars (D-0299, D-0427). */
 export interface Quality { group: QualityGroup; value: string; star: Star }
@@ -173,6 +177,7 @@ export interface Relic {
   given?: number;          // D-1179: the week it was given; it works from the next week's start (base's relicWorks)
   text: string;            // its ticket's line (D-0304: the reveal never contradicts it), or the AI's flavor line
   found?: { week: number }; // D-0630: the week it was found (the report's rare-relic note); absent for a prize
+  made?: RelicMade;        // D-1181: crafted at the Reliquary: "Made by <name>" and "Material: <relic>" (its text is the AI's alone: none with the AI off)
 }
 
 /** D-0857: the Warden's order on the captive in the Captive Yard's Captive place: break it into a thrall (Intimidation) or win it over into a merc (Negotiation). */

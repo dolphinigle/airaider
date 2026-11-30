@@ -43,6 +43,7 @@ export interface BuildingState {
   boosts?: Record<string, number>;  // D-0453, D-0549, D-1018: production gold levels bought here, by good → levels (endless; gold only); tiles.ts boostMods
   seek?: string;           // D-0669, D-0690, D-0939: the Inn and (D-1068) the Captive Market: the skill its Wanted notice names (every Unknown it brings leans to it); D-1179: the Reliquary's Skill notice (a Skill quality); absent: off
   seekType?: RelicType;    // D-1179: the Reliquary's Type notice: the Type every relic Unknown it brings leans to; absent: off
+  material?: string;       // D-1181: the Reliquary's material slot (its tier 2): the stock relic to sacrifice into the next crafted relic; absent: empty
   kin?: KinNotice;         // D-1068: the Inn and the Captive Market: what its Kin notice ticks (absent: nothing ticked)
   goldLevels?: number;     // D-0491, D-1018: building-wide gold levels bought here (a building that is neither production nor housing; gold and Prestige held, an entry each; absent: none); rules.ts buildingMods
   rooms: RoomState[];      // Dormitory rooms or Prison cells; [] for every other building
@@ -193,6 +194,7 @@ export type BaseCommand =
   | { t: 'giveRelic'; relic: string; unit: string }               // D-1179: the Relic menu: give a unit a relic (its own back to the stock; a relic another holds moves); it works from next week
   | { t: 'takeRelic'; relic: string }                              // D-1179: take a held relic off, back to the stock (it stops at once)
   | { t: 'relicNotice'; notice: 'type' | 'skill'; value: string | null } // D-1179: the Reliquary's Type or Skill notice names a Type or a Skill quality (null: off), once bought
+  | { t: 'relicMaterial'; relic: string | null }                   // D-1181: the Reliquary's material slot (its tier 2): a stock relic to sacrifice at End week (null: empty)
   | { t: 'theme'; building: string; text: string };                // free text, AI only; outside choices() (ui-ai.md Open details)
 
 /** D-0593: a Prestige rung paid this week, for the report's popup (display only): its level, what it paid in words, a big prize or not,

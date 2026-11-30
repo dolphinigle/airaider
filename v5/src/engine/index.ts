@@ -30,6 +30,8 @@ export {
   // D-1179 (roster/relics.ts, roster/index.ts): the Relic menu's reads, the Reliquary's ticket and notices, a unit's wanted Type
   heldRelicLine, relicFor, relicForLine, relicMenuState, relicMoraleFor, relicPower, relicsFor, worksText, wrongTypeText, typeFit, dealRelicType,
   noticeLeans, noticeLines, noticeSkill, noticeType, reliquaryLookFor, reliquaryTicket, skillNoticeOpen, typeNoticeOpen,
+  // D-1181 (roster/artisan.ts): the Artisan, its skill, the material slot and the next relic's leans
+  artisanOf, artisanSkill, craftLines, craftPlan, craftTypes, craftWhy, madeText, materialOpen, reliquaryMaterial, skillQuality, type CraftPlan,
   // D-1096, D-1178 (roster/value.ts, relics.md): the Value star, the price, Value's bonus
   outsideValue, thingPrice, valueBonus, valueRow, valueStar,
   hungerStatus, leavingMercs, streakOf,
@@ -138,7 +140,7 @@ export type { EndWeekGood, EndWeekLane, EndWeekSummary } from './week/summary';
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts' | 'inventory' | 'factions'> = {
   open: 'week', back: 'week', endWeek: 'week', continue: 'week',
   build: 'base', buy: 'base', buyAndUpgrade: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', kinTick: 'base', kinScope: 'base', kinStrength: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', assign: 'base', unassign: 'base',
-  lesson: 'base', endLesson: 'base', access: 'base', giveRelic: 'base', takeRelic: 'base', relicNotice: 'base', theme: 'base', makeUntil: 'base', place: 'base',
+  lesson: 'base', endLesson: 'base', access: 'base', giveRelic: 'base', takeRelic: 'base', relicNotice: 'base', relicMaterial: 'base', theme: 'base', makeUntil: 'base', place: 'base',
   dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', ward: 'roster', unward: 'roster', toPens: 'roster', starUp: 'roster',
   selectQuest: 'quest', squad: 'quest', packItem: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',
   target: 'quest', buyGoods: 'quest', sell: 'quest',

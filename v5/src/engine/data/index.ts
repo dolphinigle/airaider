@@ -84,7 +84,9 @@ export const quartersPool = (tier: number): string[] => LEDGER.quarters.pools[St
  * `who`: which workers fit (D-0299: merc-only, thrall-only or either; D-0428 renamed captive-only). `kind`: a worker Job, or the Infirmary's Patient / the training Trainee Job;
  * D-0857: 'warden', the Captive Yard's Warden: a merc who works at the order's skill on the captive beside it, not the building's output (its Wellbeing).
  */
-export interface JobDef { name: string; skill: SkillName | null; max: number | null; who: 'any' | 'merc' | 'thrall'; kind: 'worker' | 'patient' | 'trainee' | 'warden'; note: string; anyHand?: true }
+export interface JobDef { name: string; skill: SkillName | null; max: number | null; who: 'any' | 'merc' | 'thrall'; kind: 'worker' | 'patient' | 'trainee' | 'warden'; note: string; anyHand?: true; bestSkill?: true }
+// bestSkill: D-1181 (D-1103 point 716), the Reliquary's Artisan: no fixed skill; each worker works at its own best skill (or the one the
+// Skill notice names), base/rules workJob
 
 /** D-0866: the Jobs every unit they admit may take, its skill held or not (one without it works at the unskilled floor): the
  *  Colosseum's Gladiator, the first Job on a battle skill (Melee), which every thrall may work. */
@@ -100,7 +102,7 @@ function normJob(building: string, j: JobRow): JobDef {
   const skill = isWorkSkill(fixed) || isBattleSkill(fixed) ? fixed : null;
   const who: JobDef['who'] = /thralls? only|any thrall/.test(j.skill) ? 'thrall' : /any (injured )?merc/.test(j.skill) || MERC_ONLY_JOBS.has(`${building}/${j.name}`) ? 'merc' : 'any';
   const kind: JobDef['kind'] = /injured/.test(j.skill) ? 'patient' : /^any (merc|thrall)/.test(j.skill) ? 'trainee' : /^the order's skill/.test(j.skill) ? 'warden' : 'worker';
-  return { name: j.name, skill, max: j.slots, who, kind, note: j.note, ...(ANY_HAND_JOBS.has(`${building}/${j.name}`) ? { anyHand: true as const } : {}) };
+  return { name: j.name, skill, max: j.slots, who, kind, note: j.note, ...(ANY_HAND_JOBS.has(`${building}/${j.name}`) ? { anyHand: true as const } : {}), ...(/best skill/.test(j.skill) ? { bestSkill: true as const } : {}) };
 }
 export const JOBS: Record<string, JobDef[]> = Object.fromEntries(LEDGER.buildings.map(b => [b.name, b.jobs.map(j => normJob(b.name, j))]));
 

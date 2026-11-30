@@ -262,6 +262,15 @@ export const RELIC_SUBTYPES: Record<RelicType, readonly string[]> = {
   Literature: ['Tome', 'Scroll', 'Map', 'Book', 'Journal', 'Recipes'],
   Artwork: ['Painting', 'Statue', 'Tapestry', 'Instruments', 'Trophy'],
 };
+/** D-1181 (D-1103 point 716, Claude's table, the designer: "ok go ahead"): the Types a crafting skill leans its relic to, at Likely (one
+ *  picked at random when it has two; none: no Type lean, the Type rolls free). The Reliquary's Type notice beats it. */
+export const SKILL_TYPE_LEANS: Record<SkillName, readonly RelicType[]> = {
+  Melee: ['Metalwork'], Ranged: ['Metalwork', 'Clothing'], Magic: ['Literature', 'Baubles'], Spirit: ['Baubles', 'Artwork'],
+  Smithing: ['Metalwork'], Mining: ['Metalwork', 'Baubles'], Crafting: ['Furniture'], Tailoring: ['Clothing'], Artistry: ['Artwork'],
+  Lore: ['Literature'], Cooking: ['Metalwork', 'Baubles'], Alchemy: ['Baubles'], Doctor: ['Baubles', 'Literature'], Nature: ['Baubles'],
+  'Animal Handling': ['Clothing'], Survival: ['Clothing', 'Artwork'], Roguery: ['Baubles'], Intimidation: ['Metalwork'],
+  Athletics: [], Leadership: [], Negotiation: [],
+};
 // ------------------------------------------------------------ needs and dreads (base.md)
 
 /** D-1103 points 531-542, 594 (D-1136): Quarters, the seventh need, what a merc keeps in its room (the Dormitory's): no ration, no unmet penalty. */

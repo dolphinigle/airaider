@@ -18,11 +18,11 @@ import { tenths } from '../util';
 import { unitTicketValue } from '../loot/table';
 import { outsideValue, valueStar } from './value';
 
-export const STRENGTHS: readonly Strength[] = ['guaranteed', 'nearSure', 'veryLikely', 'likely', 'probably', 'maybe'];
+export const STRENGTHS: readonly Strength[] = ['guaranteed', 'nearSure', 'veryLikely', 'likely', 'probably', 'maybe', 'slight'];
 /** The strengths a ticket's budget deals, in the order of a budget row's `strength` weights (D-0946: Likely is given only). */
 const DEALT: readonly Strength[] = ['guaranteed', 'probably', 'maybe'];
 /** D-0466 item 2: the word a lean's chip shows. */
-export const STRENGTH_WORD: Record<Strength, string> = { guaranteed: 'Guaranteed', nearSure: 'Near sure', veryLikely: 'Very likely', likely: 'Likely', probably: 'Probably', maybe: 'Maybe' };
+export const STRENGTH_WORD: Record<Strength, string> = { guaranteed: 'Guaranteed', nearSure: 'Near sure', veryLikely: 'Very likely', likely: 'Likely', probably: 'Probably', maybe: 'Maybe', slight: 'Slight' };
 /** D-0466 item 2: the chance a lean applies (P.tickets.strength). */
 export const leanChance = (l: Pick<Lean, 'strength'>): number => P.tickets.strength[l.strength] ?? 0;
 
@@ -218,6 +218,7 @@ export function leanTip(l: Lean | LeanResult): string[] {
   const out = [`${leanGroupLabel(l)}: ${leanLabel(l)}${l.star != null ? `, ${STAR_NUM(l.star)} or better` : ''}`, strengthText(l.strength)];
   // D-1102 point 3 (the designer: "still can't hover over skills in unknow menu to know what its STR/DEX alignments are"): a skill lean names its attribute
   if (l.group === 'Skill' && (SKILL_ATTR as Record<string, string>)[l.name]) out.splice(1, 0, `based on ${SKILL_ATTR[l.name as SkillName]} (${ATTR_NAME[SKILL_ATTR[l.name as SkillName]]})`);
+  if (l.from === 'material') out.push('From the material sacrificed at the Reliquary'); // D-1181
   if (!('hit' in l)) return out;
   if (l.hit) out.push(`Hit${l.got != null ? `: landed ${STAR_NUM(l.got)}${l.star != null && l.got > l.star ? ', above the floor' : ', on the floor'}` : ''}`);
   else out.push(`Missed${l.got != null && l.star != null && l.got >= l.star ? ', but the free rolls gave it anyway' : ''}`);
@@ -226,7 +227,7 @@ export function leanTip(l: Lean | LeanResult): string[] {
 /** A lean as a chip in words (the AI-free words; the tests read it): "Guaranteed 4★ Doctoring". */
 export const leanText = (l: Lean): string => `${STRENGTH_WORD[l.strength]} ${leanName(l)}`;
 /** X2 text-UI parity: a lean as the CLI prints it, the strength glyph, its words and the icon glyph: "● Guaranteed 4★ Doctor 🩺". */
-export const leanChipText = (l: Lean): string => `${STRENGTH_GLYPH[l.strength]} ${leanText(l)} ${leanIcon(l)}`;
+export const leanChipText = (l: Lean): string => `${STRENGTH_GLYPH[l.strength]} ${leanText(l)} ${leanIcon(l)}${l.from === 'material' ? ' (from the material)' : ''}`; // D-1181: a lean the Reliquary's material gave, so marked
 /** A ticket's leans in one line: "● Guaranteed 4★ Doctor 🩺 · ◕ Probably 3★ Two-handed 🪓"; a plain one says so. */
 export const leansText = (ls: readonly Lean[] | undefined): string => (ls?.length ? ls.map(leanChipText).join(' · ') : 'no leans (everything rolls free)');
 /** A lean after the reveal: "● Guaranteed 4★ Doctor 🩺: yes, 4½★", "◔ Maybe man ♂️: no". */

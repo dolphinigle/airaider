@@ -25,7 +25,7 @@ import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenth
 import { modFits } from '../fight/abilities';
 import { drawKind, marketPrice, newRelic, qualityText, relicLine } from './relics';
 import { outsideValue, valueBonus, valueStar } from './value';
-import { backstoryLine, fallbackName, recruitRequest, starText, ticketLine } from '../text';
+import { backstoryLine, fallbackName, recruitRequest, starText, ticketLine, ticketPrefix } from '../text';
 import { STRENGTH_WORD, pickRace, dealRelicLeans, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar } from './tickets';
 
 export * from './relics';
@@ -39,6 +39,8 @@ export * from './pull';
 export * from './starup';
 export * from './archetypes';
 export * from './value';
+export * from './artisan';
+import { artisanOf, artisanSkill, craftLeans, leanKind, madeText, materialLeans, reliquaryMaterial, ticketMade } from './artisan';
 import { fallbackPersona, unitArchetypes } from './archetypes';
 import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
@@ -963,15 +965,25 @@ export function noticeLines(s: GameState): string[] {
 /**
  * D-1179 (D-1103 point 702, the designer: "a free, but MINIMAL VALUE relic ticket each week. so its not a reliable way to farm gold. the
  * eff/toggles should ahve same effect as inn"): a staffed Reliquary's relic ticket: its star from the loot odds at its Effectiveness on the
- * loot table's relic row (the Inn's rule, ticketIr), its leans dealt as a loot relic ticket's, the notices' leans given on top (they win a
- * clash: one Type lean, one Skill lean), and its value 0 (the lowest band: 0 Value stars). null when it gives none.
+ * loot table's relic row (the Inn's rule, ticketIr), its leans dealt as a loot relic ticket's, and its value 0 (the lowest band: 0 Value
+ * stars). D-1181 (points 716-718): its Artisan crafts it: the notices' leans, then the crafter's (its skill's Skill quality and one of
+ * its Types, Likely), each winning over a dealt lean of its kind; the material (the Reliquary's tier 2) gives its value in place of the
+ * lowest and two Slight leans that give way to any lean of their kind, and is consumed. Its text is the facts (who crafted it, from
+ * what): the engine writes no lore. null when it gives none (the material then stays).
  */
 export function reliquaryTicket(s: GameState): Ticket | null {
   if (buildingOutput(s, RELIQUARY) <= 0) return null;
-  const star = drawTicketStar(s, 'relic', ticketIr(s, RELIQUARY)), given = noticeLeans(s);
-  const dealt = dealRelicLeans(s.rng, star).filter(l => !given.some(g => (g.kind === 'Type' && l.kind === 'Type') || (g.group === 'Skill' && l.group === 'Skill')));
+  const star = drawTicketStar(s, 'relic', ticketIr(s, RELIQUARY)), notices = noticeLeans(s), m = artisanOf(s), k = m ? artisanSkill(s, m) : null;
+  const strong = [...notices, ...(k ? craftLeans(s.rng, k, notices) : [])];
+  const dealt = dealRelicLeans(s.rng, star).filter(l => !strong.some(g => leanKind(g) === leanKind(l)));
+  const mat = reliquaryMaterial(s), given = [...strong, ...(mat ? materialLeans(mat, [...strong, ...dealt]) : [])];
   const t = newTicket(s, 'relic', star, 1, 'reliquary', given, dealt);
-  t.value = 0;
+  t.value = mat ? mat.value : 0;
+  if (m && k) {
+    t.made = ticketMade(m, k, mat);
+    t.text = `${ticketPrefix(t)}: crafted by ${m.name}${mat ? ` from the ${mat.name}` : ''}`; // facts only (D-1103 point 718: the lore is the AI's)
+  }
+  if (mat) { s.roster.relics = s.roster.relics.filter(r => r.id !== mat.id); delete s.base.buildings[RELIQUARY]!.material; }
   return t;
 }
 
@@ -1037,7 +1049,7 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
     star = unitStar(m);
     result = `${m.name} ${starText(star)}: ${unitSummary(m)} · leans ${leanResultsText(m.leans)}`;
   } else {
-    const g = newRelic(s, t.star, t.value ?? outsideValue(t.level), t.text, t.leans ?? []);
+    const g = newRelic(s, t.star, t.value ?? outsideValue(t.level), t.made ? '' : t.text, t.leans ?? [], [], t.made); // D-1181: a crafted relic's lore is the AI's alone
     g.found = { week: s.week };
     tally(s, 'identify');
     star = g.star;
@@ -1108,7 +1120,7 @@ export const unitSummary = (m: Merc): string => {
   return `${m.thrall ? 'thrall' : m.captive ? 'captive' : 'recruit'}; ${abilityText(m)}; ${top.join(', ') || 'no starred skill'}; ${attrsText(m)}`;
 };
 export const relicSummary = (x: Relic): string =>
-  `${x.type}${x.subtype ? ` (${x.subtype})` : ''}, Value ${starText(valueStar(x.value))}${x.qualities.map(q => `, ${qualityText(q)}`).join('')}`;
+  `${x.type}${x.subtype ? ` (${x.subtype})` : ''}, Value ${starText(valueStar(x.value))}${x.qualities.map(q => `, ${qualityText(q)}`).join('')}${x.made ? `; ${madeText(x)}` : ''}`; // D-1181: its crafter and material, as data
 
 // ------------------------------------------------------------ skill XP (D-1094 point 33: the level follows the top skill)
 

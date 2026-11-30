@@ -1,4 +1,4 @@
-// D-1179 (docs/design/relics.md): the Reliquary, the Inn for relics. Its Relic Hunter (Leadership, mercs only; D-1103 point 712) deals one lowest-Value relic Unknown a
+// D-1179 (docs/design/relics.md): the Reliquary, the Inn for relics. Its Artisan (D-1181, was the Relic Hunter: any unit, at its best skill; test/artisan.test.ts) deals one lowest-Value relic Unknown a
 // staffed week, its rarity rising with the Reliquary's Effectiveness (the Inn's rule on the loot table's relic row); its Type and Skill
 // notices lean its own tickets at Likely. Building it opens the Relic menu: every merc holds at most one relic, every thrall from the
 // Reliquary's tier 2; a relic given works from the next week; another Type than the unit wants works at half. No building, room or cell
@@ -32,10 +32,10 @@ function withReliquary(seed: number, tier: 1 | 2 | 3 | 4 = 1): GameState {
 }
 
 describe('D-1179: the Reliquary building', () => {
-  it('a tier-1 building: one Relic Hunter on Leadership, the toggles Polishing Balm / Blessed Wash / Curio Cabinets, the Type (T1) and Skill (T2) notices, researched near the Inn', () => {
+  it('a tier-1 building: one Artisan (D-1181: any unit, at its best skill), the toggles Polishing Balm / Blessed Wash / Curio Cabinets, the Type (T1) and Skill (T2) notices, researched near the Inn', () => {
     expect(BUILDINGS[RELIQUARY]).toBeDefined();
     const j = JOBS[RELIQUARY]!;
-    expect(j.map(x => [x.name, x.skill, x.max])).toEqual([['Relic Hunter', 'Leadership', 1]]);
+    expect(j.map(x => [x.name, x.skill, x.max, x.who, x.bestSkill])).toEqual([['Artisan', null, 1, 'any', true]]);
     const toggles = LEDGER.toggles.filter(x => x.building === RELIQUARY).map(x => [x.label, x.tier, x.good]);
     expect(toggles).toEqual([['Polishing Balm', 2, 'salve'], ['Blessed Wash', 3, 'holy water'], ['Curio Cabinets', 4, 'luxury furniture']]);
     const tree = treeOf(RELIQUARY);

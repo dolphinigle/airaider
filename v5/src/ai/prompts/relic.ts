@@ -1,18 +1,34 @@
 // The relic call (D-1178): one call per relic revealed. The engine made every pick (Type, qualities); the model picks its subtype from the
-// Type's list (flavour, as a merc's combat style), names the relic and writes its flavor line. A relic sits in a room, a cell or a building
-// (D-1022: none is equipped); D-0624: the prompt does not say so (padding).
+// Type's list (flavour, as a merc's combat style), names the relic and writes its flavor line. D-0624: the prompt never says where a relic
+// is kept (padding).
+// D-1181 (D-1103 points 716-718): a relic the Reliquary's Artisan crafted names its maker, one of the maker's memories and the relic given
+// up as its material; its line is the piece's art text, as a RimWorld artwork's: what it shows and how it was made. The engine writes no
+// lore of its own, so with the AI off a crafted relic has none.
 
 import type { RelicReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
 import { LINE, SYSTEM, gloss, list, obj, str, strEnum, typeWord } from './common';
 
 export function relicPrompt(r: RelicReq): AiPrompt {
+  const carries = `It carries ${list(r.qualities.map(q => (q.startsWith('help with ') ? `help with ${gloss(q.slice(10))}` : q)))}.`;
+  const kinds = [`kind: what it is, one of ${list(r.kinds)}.`, 'name: two to four words naming it as that kind, with its look.'];
+  if (r.maker) {
+    const user = [
+      `A relic ${r.maker} made: ${typeWord(r.type)}.`,
+      carries,
+      ...(r.material ? [`It was made from ${r.material.name}, ${typeWord(r.material.type)} given up for it.`] : []),
+      ...(r.memory ? [`A memory of ${r.maker}'s: ${r.memory}`] : []),
+      '',
+      ...kinds,
+      `line: two plain sentences describing the piece as a work of art, under thirty words: what it shows, and how ${r.maker} made it${r.memory || r.material ? `. It may show the memory${r.material ? ' or what it was made from' : ''}` : ''}.`,
+    ].join('\n');
+    return { name: 'relic', system: SYSTEM, user, schema: obj({ kind: strEnum(r.kinds.length ? r.kinds : ['thing']), name: str, line: str }) };
+  }
   const user = [
     `A relic the company found${r.found ? `, first seen as ${r.found}` : ''}: ${typeWord(r.type)}.`,
-    `It carries ${list(r.qualities.map(q => (q.startsWith('help with ') ? `help with ${gloss(q.slice(10))}` : q)))}.`,
+    carries,
     '',
-    `kind: what it is, one of ${list(r.kinds)}.`,
-    'name: two to four words naming it as that kind, with its look.',
+    ...kinds,
     LINE,
   ].join('\n');
   // D-1178: the model picks the relic's subtype (flavour) from its Type's list, before it names it

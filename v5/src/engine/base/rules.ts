@@ -5,7 +5,7 @@
 import { P, workW } from '../params';
 import { COMMON_SKILLS, JOBS, tierMaterials, type JobDef, type SkillName } from '../data';
 import type { BuildingState, GameState, Merc, Relic, WardOrder } from '../types';
-import { effLevel, roomEffect, hasTrait, maxHp, teacherSkill, typeFit } from '../roster';
+import { artisanSkill, effLevel, roomEffect, hasTrait, maxHp, teacherSkill, typeFit } from '../roster';
 import { allUnits } from '../util';
 import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
@@ -201,10 +201,11 @@ export function wardSkill(s: GameState, m: Merc, order: WardOrder | null = s.ros
   if (order) return ORDER_SKILL[order];
   return effLevel(m, 'Negotiation') > effLevel(m, 'Intimidation') ? 'Negotiation' : 'Intimidation';
 }
-/** The Job as this worker works it: the Job itself, but the Warden its order's skill (D-0857), and a Trainer at the Training Ground or the Training Pit the skill its lesson teaches with (D-1094 point 32:
+/** The Job as this worker works it: the Job itself, but the Warden its order's skill (D-0857), the Reliquary's Artisan its own best skill (D-1181), and a Trainer at the Training Ground or the Training Pit the skill its lesson teaches with (D-1094 point 32:
  *  "each Trainer works at the skill it teaches"; Obedience on Intimidation); a Trainer with no lesson its Job's skill. */
 export const workJob = (s: GameState, building: string, j: JobDef, m: Merc): JobDef => {
   if (j.kind === 'warden') return { ...j, skill: wardSkill(s, m) };
+  if (j.bestSkill) return { ...j, skill: artisanSkill(s, m) }; // D-1181 (D-1103 point 716): the Artisan at its best skill, or the Skill notice's
   if ((building === 'Training Ground' || building === 'Training Pit') && j.kind === 'worker') {
     const l = (s.base.lessons ?? []).find(x => x.building === building && x.trainer === m.id);
     if (l) return { ...j, skill: teacherSkill(l.skill) };

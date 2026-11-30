@@ -1,13 +1,13 @@
 // engine/base/actions.ts: the base screens' choices and the BaseCommands. Screens: base (+ Build), research (D-0453: every
 // purchase: research, builds, every building's tree, the gold levels: per good on production, per building elsewhere, D-0491, D-1018), building (its card and mini tree), jobs, dorm, cells,
 // needs (one tab per need), stock (read only), relics (D-1179: the Relic menu). Ids: bd rs ru bo gb up tog tick as un acc rpu rgv rtk rsl rid
-// tn sn dis en (ARCHITECTURE.md "Choice ids"). Design: base.md, prestige.md, ui-ai.md "Screens".
+// tn sn rmt dis en (ARCHITECTURE.md "Choice ids"). Design: base.md, prestige.md, ui-ai.md "Screens".
 
 import { P } from '../params';
 import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, RELIC_SKILLS, RELIC_TYPES, RESEARCH, RESEARCH_NODES, parentsMet, type RelicType } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Wp } from '../types';
 import { seedRng } from '../rng';
-import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, effLevel, effLevelText, minStar, timesText, marketPrice, relicForLine, relicFor, relicsFor, skillNoticeOpen, typeNoticeOpen, sellables } from '../roster';
+import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, effLevel, effLevelText, minStar, timesText, marketPrice, materialOpen, relicForLine, relicFor, relicsFor, reliquaryMaterial, skillNoticeOpen, typeNoticeOpen, sellables, valueText } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -470,6 +470,7 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
       if (b.seek) out.push({ id: 'snx', label: `Stop looking for ${b.seek}`, group: 'seek', cmd: { t: 'relicNotice', notice: 'skill', value: null } });
       RELIC_SKILLS.forEach((k, i) => { if (k !== b.seek) out.push({ id: `sn${i + 1}`, label: `Look for ${k} relics (a relic it brings has the ${k} Skill quality ${odds}, free)`, group: 'seek', cmd: { t: 'relicNotice', notice: 'skill', value: k } }); });
     }
+    out.push(...materialChoices(s));
   }
   // D-1068: the Kin notice, once bought: tick or untick each race (rc<n>, by RACES) and gender (gd<n>, by GENDERS); its scope (ksa: every
   // Unknown of its kind, kso: its own only); with the Sharp and Exact notices its strength (kst<n>, n its place in kinStrengths)
@@ -516,6 +517,22 @@ const dimText = (d: { label: string; eff: number }[]): string => (d.length ? ` (
  * back to the stock), best first, and take its own off. A relic given works from next week (D-1103 point 701). Ids stay stable as the
  * lists change (E-0039 playtest r4).
  */
+/**
+ * D-1181 (D-1103 point 717): the Reliquary's material slot, from its tier 2: put a stock relic in it (rmt<n>, by the relic's number; a held
+ * one is taken off first) or empty it (rmtx). Its value goes into the next crafted relic at End week, and it is gone. The Reliquary's
+ * card and the Relic menu list them both.
+ */
+export function materialChoices(s: GameState): Choice[] {
+  const b = s.base.buildings[RELIQUARY];
+  if (!b || !materialOpen(s)) return [];
+  const cur = reliquaryMaterial(s), out: Choice[] = [];
+  if (cur) out.push({ id: 'rmtx', label: `Take ${cur.name} out of the material slot (it stays in the stock)`, group: 'relic', cmd: { t: 'relicMaterial', relic: null } });
+  for (const r of s.roster.relics.filter(x => !x.holder && x.id !== cur?.id)) {
+    out.push({ id: `rmt${idNum(r.id)}`, label: `Sacrifice ${r.name} ${r.star}★ as the material (${valueText(r)}: the next crafted relic takes it; it is gone at End week if the Artisan works)`, group: 'relic', cmd: { t: 'relicMaterial', relic: r.id } });
+  }
+  return out;
+}
+
 export function relicChoices(s: GameState): Choice[] {
   if (!relicMenuOpen(s)) return [];
   const out: Choice[] = [], unit = s.screen.name === 'relics' && s.screen.id ? relicHolders(s).find(u => u.id === s.screen.id) : undefined;
@@ -542,6 +559,7 @@ export function relicChoices(s: GameState): Choice[] {
   const price = new Map(sellables(s).filter(x => x.kind === 'relic').map(x => [x.id, x.price]));
   for (const r of s.roster.relics) out.push({ id: `rsl${idNum(r.id)}`, label: `Sell ${r.name} ${r.star}★ for ${price.get(r.id) ?? marketPrice(r)} gold${r.holder ? ` (held by ${holderOf(s, r)?.name ?? '?'}: it comes off)` : ''}`, group: 'relic', cmd: { t: 'sell', kind: 'relic', id: r.id }, preview: { gold: price.get(r.id) ?? marketPrice(r) } });
   for (const t of s.roster.tickets.filter(x => x.kind === 'relic')) out.push({ id: `rid${idNum(t.id)}`, label: `Reveal ${t.text}`, group: 'relic', cmd: { t: 'reveal', ticket: t.id } });
+  out.push(...materialChoices(s)); // D-1181: the material slot, here too
   return out;
 }
 
@@ -872,6 +890,8 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (r.holder === u.id) return err(ev, `${u.name} already holds ${r.name}.`);
       const cur = relicOf(s, u.id), was = holderOf(s, r);
       if (cur) { cur.holder = null; delete cur.given; }
+      const rq = s.base.buildings[RELIQUARY];
+      if (rq?.material === r.id) delete rq.material; // D-1181: a relic given leaves the material slot
       if (!r.holder) tally(s, 'place'); // moving a held relic is not progress (D-0292: no reward for rotating)
       r.holder = u.id; r.given = s.week;
       const fit = r.type === u.relicType ? '' : ` Wrong Type (${u.name} wants ${u.relicType}): half effect.`;
@@ -893,6 +913,16 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       else if (cmd.value) b.seek = cmd.value; else delete b.seek;
       const odds = timesText(P.relic.noticeStrength);
       return info(ev, cmd.value ? `${RELIQUARY}: looking for ${cmd.value} relics (${odds}).` : `${RELIQUARY}: the ${cmd.notice === 'type' ? 'Type' : 'Skill'} notice names nothing.`);
+    }
+    case 'relicMaterial': { // D-1181 (D-1103 point 717): the material slot, from the Reliquary's tier 2
+      const b = s.base.buildings[RELIQUARY];
+      if (!b || !materialOpen(s)) return err(ev, `The ${RELIQUARY}'s material slot opens at its tier ${P.relic.materialTier}.`);
+      if (cmd.relic === null) { delete b.material; return info(ev, `${RELIQUARY}: the material slot is empty.`); }
+      const r = s.roster.relics.find(x => x.id === cmd.relic);
+      if (!r) return err(ev, 'No such relic.');
+      if (r.holder) return err(ev, `${holderOf(s, r)?.name ?? 'A unit'} holds ${r.name}: take it off first.`);
+      b.material = r.id;
+      return info(ev, `${RELIQUARY}: ${r.name} is the material (${valueText(r)}). At End week, if the Artisan works, the crafted relic takes its value and ${r.name} is gone.`);
     }
     case 'theme': {
       // D-0303, D-0308: only the Job's title, flavor and wanted traits change (the AI fills them, stage 6);

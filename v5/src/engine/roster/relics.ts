@@ -7,7 +7,7 @@
 import { P } from '../params';
 import { int, pick, weighted, type RngState } from '../rng';
 import { FOUND_GROUPS, QUALITY_VALUES, RELIC_SKILLS, RELIC_TYPES, isBattleSkill, type QualityGroup, type RelicType } from '../data';
-import type { GameState, Lean, LeanResult, Merc, Quality, Relic, TicketKind } from '../types';
+import type { GameState, Lean, LeanResult, Merc, Quality, Relic, RelicMade, TicketKind } from '../types';
 import { newId } from '../util';
 import { relicName, relicRequest, relicSubtype, starText, ticketLine } from '../text';
 import { dealRelicLeans, leanChance, rollCurve, rollLeans } from './tickets';
@@ -15,6 +15,7 @@ import { RELIQUARY, holderOf, relicHolders, relicOf, relicWorks, thrallRelicsOpe
 import { pensOpen } from './captives';
 import { outsideValue, thingPrice, valueBonus, valueStar } from './value';
 import { roomEffectText, typeFit } from './index';
+import { madeText } from './artisan';
 
 /**
  * D-1179 (D-1103 point 703): where relics go, in plain words for both UIs: the Relic menu once the Reliquary stands (thralls from its
@@ -87,12 +88,13 @@ export function rollRelic(r: RngState, star: number, leans: readonly Lean[]): Pi
  * dealt subtype; the AI's relic call may name it and pick another subtype) and loose in the stock. `prefer`: the Types a prize must be
  * dealt from (D-1179: the Types the units without a relic want): its own Type when it is one of them, else the first.
  */
-export function newRelic(s: GameState, star: number, value: number, text: string, leans: readonly Lean[] = [], prefer: readonly RelicType[] = []): Relic {
+export function newRelic(s: GameState, star: number, value: number, text: string, leans: readonly Lean[] = [], prefer: readonly RelicType[] = [], made?: RelicMade): Relic {
   const id = newId(s, 'r'), rolled = rollRelic(s.rng, star, leans);
   const type = prefer.length && !prefer.includes(rolled.type) ? prefer[0]! : rolled.type;
   const lead = rolled.qualities.find(q => q.group === 'Style')?.value ?? rolled.qualities.find(q => q.group === 'Element')?.value ?? null;
   const subtype = relicSubtype(s, id, type); // D-1178: the AI's relic call may pick another (text/ai.ts applyRelic)
-  const relic: Relic = { id, name: relicName(s, id, type, lead, subtype), ...rolled, type, subtype, value: Math.round(value), holder: null, text };
+  // D-1181 `made`: a Reliquary relic's crafter and material (its text then '': the AI's relic call writes its lore, none with the AI off)
+  const relic: Relic = { id, name: relicName(s, id, type, lead, subtype), ...rolled, type, subtype, value: Math.round(value), holder: null, text, ...(made ? { made: { ...made } } : {}) };
   s.roster.relics.push(relic);
   relicRequest(s, relic);
   return relic;
@@ -166,7 +168,7 @@ export const wrongTypeText = (f: Pick<RelicFor, 'wrong'>): string => (f.wrong ? 
 export const worksText = (f: Pick<RelicFor, 'works'>): string => (f.works ? `works from week ${f.works}` : '');
 /** One line a relic on a unit, both UIs' text: "Iron Gibbet 3★ Metalwork (Restraints): +0.8 Doctor, +4.7 Morale · power 7.5 · Wrong Type: half effect · works from week 12". */
 export const relicForLine = (f: RelicFor): string =>
-  [`${f.relic.name} ${starText(f.relic.star)} ${f.relic.type}${f.relic.subtype ? ` (${f.relic.subtype})` : ''}: ${f.effect}`, `power ${f.power}`, wrongTypeText(f), worksText(f)].filter(Boolean).join(' · ');
+  [`${f.relic.name} ${starText(f.relic.star)} ${f.relic.type}${f.relic.subtype ? ` (${f.relic.subtype})` : ''}: ${f.effect}`, `power ${f.power}`, wrongTypeText(f), worksText(f), madeText(f.relic)].filter(Boolean).join(' · '); // D-1181: "Made by" as data
 /** The unit's relic, read only, for the building, room and cell screens and the unit card: its line, or that it holds none (and why). */
 export function heldRelicLine(s: GameState, u: Merc): string {
   const r = relicOf(s, u.id);

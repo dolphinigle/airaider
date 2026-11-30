@@ -699,7 +699,7 @@ export function workDoes(s: GameState, name: string): string[] | null {
     const pcx = (x: number): string => `${x >= 0.01 ? Math.round(x * 1000) / 10 : Math.round(x * 10000) / 100}%`;
     return [
       name === 'Inn' ? 'One recruit Unknown comes each week the Inn is staffed, free. Its staff\'s work times its Effectiveness raises the rarity, so the star, never the count.'
-        : name === RELIQUARY ? `One relic Unknown comes each week the ${RELIQUARY} is staffed, free, at the lowest Value (0 Value stars: no way to farm gold). Its staff's work times its Effectiveness raises the rarity, never the count or the value. Built, it opens the Relic menu.`
+        : name === RELIQUARY ? `Its Artisan crafts one relic Unknown each week it works, free, at the lowest Value (0 Value stars: no way to farm gold) unless a sacrificed material gives its value. The Artisan's work times the Effectiveness raises the rarity, never the count or the value. Built, it opens the Relic menu.`
         : `One captive Unknown comes each week the ${CAPTIVE_MARKET} is staffed (once the pens stand), free. Its staff's work times its Effectiveness raises the rarity, never the count. Built, captives sell here for half their worth.`,
       `Rarity +${pc0(ir)} this week, from its staff as planned (Effectiveness +${pc0(buildingEff(projectedState(s), name))}): ${buildingTicketOdds(kind, ir).filter(([, p]) => p >= 0.0001).map(([st, p]) => `${star(st)} ${pcx(p)}`).join(' · ')}.`,
       ...(name === RELIQUARY ? noticeLines(s) : looksLines(s, name)),
