@@ -266,7 +266,8 @@ export function relicRequest(s: GameState, x: Relic, found = foundWords(x.text))
  *  hash from its rarest few (MEMORY_POOL, Claude's), in words with no number; '' with none. */
 const MEMORY_POOL = 5;
 function crafterMemory(s: GameState, id: string, relic: string): string {
-  const ms = [...memoriesOf(s, id)].sort((a, b) => b.rarity - a.rarity || b.week - a.week).slice(0, MEMORY_POOL);
+  // D-1103 point 753: only memories that name the crafter (who or with), never a whole-company entry that names nobody
+  const ms = [...memoriesOf(s, id)].filter(e => e.people.some(p => p.id === id)).sort((a, b) => b.rarity - a.rarity || b.week - a.week).slice(0, MEMORY_POOL);
   return ms.length ? memoryText(s, hashPick(`${s.seed}:${relic}:memory`, ms)).replace(/[★½\d]/g, '').replace(/\s+/g, ' ').replace(/\s+([.,;:)])/g, '$1').replace(/\(\s*\)/g, '').trim() : '';
 }
 

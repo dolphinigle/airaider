@@ -70,6 +70,9 @@ export const MEMORY_KINDS: Record<string, MemoryKind> = {
   moment: { text: ['{line}'], rarity: 'given', rule: 'set by whoever writes it' },
 };
 
+/** D-1103 point 753: the building whose workers bring a find from each source (the memory's who). */
+const FIND_BUILDING: Partial<Record<string, string>> = { inn: 'Inn', reliquary: 'Reliquary', captiveMarket: 'Captive Market' };
+
 // ------------------------------------------------------------ writing
 
 /** What remember() takes: the facts; `all` true names the whole company (its mercs and thralls now, stored once); `rarity` overrides the kind's rule. */
@@ -154,7 +157,11 @@ export function chronicleStep(input: GameState, s: GameState, ev: GameEvent[]): 
       case 'find': {
         if (e.at === 'reveal') break; // a met recruit or captive is its joined or captured entry; identifying a relic is its own find moment, not a chronicle entry
         const fromRun = !!run?.result && run.banked.tickets.some(t => t.id === e.ref);
-        remember(s, { kind: 'found', people: fromRun ? who(...run!.squad) : [], ...(fromRun ? (run!.quest.place?.dir ? { place: run!.quest.place.dir } : {}) : { all: true }), about: { ref: e.kind, star: e.star } });
+        // D-1103 point 753: a find a building brought names who worked it (the Inn's Recruiter, the Reliquary's Artisan), so the memory
+        // says who; only a find nobody brought (a Prestige prize, an event) is the whole company's
+        const t = s.roster.tickets.find(x => x.id === e.ref), b = t ? FIND_BUILDING[t.from] : undefined;
+        const by = !fromRun && b ? [...new Set(s.base.buildings[b]?.jobs.flatMap(j => j.workers) ?? [])] : [];
+        remember(s, { kind: 'found', people: fromRun ? who(...run!.squad) : who(...by), ...(fromRun ? (run!.quest.place?.dir ? { place: run!.quest.place.dir } : {}) : by.length ? {} : { all: true }), about: { ref: e.kind, star: e.star } });
         break;
       }
       case 'dismiss': case 'leave': left(gone(e.unit), 'left'); break;
