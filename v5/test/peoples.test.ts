@@ -91,7 +91,7 @@ describe('D-0818: the four human peoples', () => {
     expect(card('easterner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, an East Asian human (man|woman), once/);
     expect(card('northerner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a Nordic or Slavic human (man|woman), once/);
     expect(card('westerner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a European or Greco-Roman human (man|woman), once/);
-    expect(card('southerner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a Persian or Polynesian human (man|woman), once/);
+    expect(card('southerner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a Persian, Polynesian or island human (man|woman), once/);
     expect(card('wolfkin')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a wolfkin (man|woman), once/);
     expect(Object.values(RACE_NAMES).map(x => `${x.shown} ${x.ai}`).join(' ')).not.toMatch(/\b(afric\w*|black)\b/i);
   });
@@ -103,7 +103,7 @@ describe('D-0825: the pinned recruit prompts carry each mask in place', () => {
     expect(pin('recruit')).toContain("A character's card: a Nordic or Slavic human ");
     expect(pin('recruit-westerner')).toContain("A character's card: a European or Greco-Roman human ");
     expect(pin('recruit-easterner')).toContain("A character's card: an East Asian human ");
-    expect(pin('recruit-southerner')).toContain("A character's card: a Persian or Polynesian human ");
+    expect(pin('recruit-southerner')).toContain("A character's card: a Persian, Polynesian or island human ");
     for (const r of HUMAN_RACES) expect(RACE_NAMES[r].ai).toMatch(/ human$/);
     for (const k of ['recruit', 'recruit-westerner', 'recruit-easterner', 'recruit-southerner']) expect(pin(k)).not.toMatch(/(northern|western|eastern|southern) human/i);
   });

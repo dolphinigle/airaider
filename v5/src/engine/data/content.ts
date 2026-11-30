@@ -65,7 +65,7 @@ export const isHuman = (race: string): boolean => (HUMAN_RACES as readonly strin
 export const RACE_NAMES: Record<Race, { shown: string; ai: string }> = {
   northerner: { shown: 'Northern human', ai: 'Nordic or Slavic human' }, westerner: { shown: 'Western human', ai: 'European or Greco-Roman human' }, // D-0833
   easterner: { shown: 'Eastern human', ai: 'East Asian human' },
-  southerner: { shown: 'Southern human', ai: 'Persian or Polynesian human' }, // D-0823 to D-0825
+  southerner: { shown: 'Southern human', ai: 'Persian, Polynesian or island human' }, // D-0823 to D-0825; D-1103 point 748: the Island-style strand (Indonesian, Malay, Filipino)
   wolfkin: { shown: 'Wolfkin', ai: 'wolfkin' }, catfolk: { shown: 'Catfolk', ai: 'catfolk' }, elf: { shown: 'Elf', ai: 'elf' }, dragonkin: { shown: 'Dragonkin', ai: 'dragonkin' }, orc: { shown: 'Orc', ai: 'orc' },
 };
 /** D-0821: a race as the player reads it ("Northern human", "Wolfkin"); both UIs show a race through this. */
