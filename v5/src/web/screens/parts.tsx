@@ -6,7 +6,7 @@ import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, Command, GameState, Lean, Merc, Quality, Quest, Relic, StepResult } from '../../engine/types';
 import { TypeIcon } from '../TypeIcon';
 import { typeLabel } from '../../engine/data';
-import { P, choices, modChips, ATTR_GLYPH, canHoldRelic, heldRelicLine, holderOf, relicFor, relicMenuOpen, relicOf, traitGlyph, traitWants, placeBuys, placeBuyName, type GoodLine } from '../../engine/index';
+import { P, choices, modChips, ATTR_GLYPH, canHoldRelic, heldRelicLine, holderOf, relicFor, relicMenuOpen, relicOf, traitGlyph, traitWants, placeBuys, placeBuyName, type GoodLine, type LevelGate } from '../../engine/index';
 import { QualityStar, StarRow, ValueChip, starNum, tipProps } from '../icons';
 import { MOD_ICON, TYPE_ICON, buildingImg, findChoice, goodIcon, hireWarning, r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -15,6 +15,21 @@ import { Badge, Chip, Cost, Gauge, Modal, Popover, Slot, tip } from '../kit';
 export { LeanChips } from '../icons';
 import './base.css';
 import './relics.css'; // D-1179: UnitRelic's badges
+
+/** D-1189 (D-1103 point 774): the Morale (Terror) the next level and the one after need, as chips from levelGate's `ahead` (green once
+ *  reached, red when out of reach over the manpower limit): "🙂 42 Lv 6  🙂 55 Lv 7". */
+export function AheadChips({ g, size = 'sm' }: { g: LevelGate; size?: 'sm' | 'md' }) {
+  if (!g.ahead.length) return null;
+  const icon = g.stat === 'Terror' ? '⛓' : '🙂';
+  return (
+    <span className="k-ahead" data-testid="gate-ahead">
+      {g.ahead.map(a => (
+        <Chip key={a.level} size={size} icon={icon} n={a.need ?? '—'} text={`Lv ${a.level}`} tone={a.need != null && g.morale >= a.need ? 'ok' : 'plain'} short={a.need == null}
+          tip={[`Lv ${a.level}`, a.need != null ? `needs ${g.stat} ${r1(a.need)}` : 'out of reach while over the manpower limit', a.need != null ? (g.morale >= a.need ? 'reached' : `${r1(a.need - g.morale)} to go`) : null]} />
+      ))}
+    </span>
+  );
+}
 
 /** A quest's enemy type's Weak / Resist as chips (the contract poster's, and the fight stage's top row); D-1000: Weak a flat x2; D-1185: Resist a flat x0.5, no star. */
 export function TypeChips({ q }: { q: Quest }) {

@@ -199,3 +199,4 @@
 .mc-atype > span { font-family: "Game Emoji", var(--body); }
 .mc-adps { padding: 0 var(--s1); border-radius: var(--r-sm); background: var(--dark); color: var(--gold-l); font: 600 var(--t-xs) var(--mono); }
 .mc-agive { font-size: var(--t-xs); }
+.mc-ahead { grid-column: 2; min-width: 0; } /* D-1189: Lv +1 and +2 Morale chips under the gauge */

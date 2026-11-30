@@ -1,7 +1,7 @@
 // D-0542 (the designer, 2026-11-11: "the morale in the card/roster etc should have like prestige a x -> y"): a unit's Morale
 // (Terror) shows now → after this week; one number when the two match at one decimal; the direction colours the after value.
 import { describe, expect, it } from 'vitest';
-import { levelGate, moraleArrow, moraleArrowText, newGame } from '../src/engine';
+import { P, levelGate, moraleArrow, moraleArrowText, moraleNeed, newGame } from '../src/engine';
 import { gateText } from '../src/cli/screens/common';
 
 describe('moraleArrow', () => {
@@ -19,8 +19,19 @@ describe('moraleArrow', () => {
     expect(moraleArrow(6, 4.84)).toEqual({ now: 6, after: 4.8, dir: 'down' });
     expect(moraleArrowText(6, 4.84)).toBe('6 → 4.8');
   });
-  it('the text UI gate line reads now → after / need, as the GUI gauge label', () => {
+  it('the text UI gate line reads now → after and the next two levels\' needs, as the GUI gauge label (D-1189)', () => {
     const s = newGame({ seed: 7 }), m = s.roster.mercs[0]!, g = levelGate(s, m);
-    expect(gateText(s, m)).toBe(`Morale ${moraleArrowText(g.morale, g.projected)} / ${g.need} for Lv ${m.level + 1}`);
+    expect(g.ahead.map(a => a.level)).toEqual([m.level + 1, m.level + 2]);
+    expect(g.ahead[0]!.need).toBe(g.need);
+    expect(g.ahead[1]!.need).toBe(moraleNeed(m, m.level + 2));
+    expect(gateText(s, m)).toBe(`Morale ${moraleArrowText(g.morale, g.projected)} · Lv ${m.level + 1} needs ${g.need} · Lv ${m.level + 2} needs ${moraleNeed(m, m.level + 2)}`);
+  });
+  it('the +2 level is left out at the level below the top, both at the top (D-1189)', () => {
+    const s = newGame({ seed: 7 }), m = s.roster.mercs[0]!;
+    m.level = P.roster.maxLevel - 1;
+    expect(levelGate(s, m).ahead.map(a => a.level)).toEqual([P.roster.maxLevel]);
+    m.level = P.roster.maxLevel;
+    expect(levelGate(s, m).ahead).toEqual([]);
+    expect(gateText(s, m)).toMatch(/\(top level\)$/);
   });
 });

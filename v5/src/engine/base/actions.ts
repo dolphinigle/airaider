@@ -19,7 +19,7 @@ import {
 import { bark } from '../quest/dialogue';
 import { AUTO_NODE, BEDS_NODE, PLACE_NODE, RELIQUARY, WARD_NODE, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isHousing, isPrestigeBuilding, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
-import { accessLock, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
+import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
 import { PORTIONS_NAME, buildTier as nodeBuildTier, isDread, itemDrawShare, itemPoints } from './tree';
 import { NEED_BUILDING, needName } from '../data';
@@ -592,6 +592,15 @@ function needsChoices(s: GameState, tab: string | undefined): Choice[] {
   const dread = (DREADS as readonly string[]).includes(tab);
   const goods = [...new Set(rationItems(s, tab).flatMap(i => i.goods))];
   const units = dread ? s.roster.thralls : s.roster.mercs, acc: Choice[] = [];
+  // D-1189 (D-1103 point 773): each good's Everyone / Nobody / Custom (ae<n>, an<n>, ac<n>), and under Custom what new recruits get (ar<n>)
+  const ae: Choice[] = [], an: Choice[] = [], ac: Choice[] = [], ar: Choice[] = [];
+  for (const g of goods) {
+    const v = accessView(s, tab, g), mode = (m: 'everyone' | 'nobody' | 'custom'): Choice['cmd'] => ({ t: 'accessMode', need: tab, good: g, mode: m });
+    if (v.mode !== 'everyone') ae.push({ id: '', label: `Everyone draws ${g}`, group: 'access', cmd: mode('everyone') });
+    if (v.mode !== 'nobody') an.push({ id: '', label: `Nobody draws ${g}${dread ? '' : ' (a merc\'s last good of a basic need stays on)'}`, group: 'access', cmd: mode('nobody') });
+    if (v.mode !== 'custom') ac.push({ id: '', label: `Custom: pick who draws ${g}`, group: 'access', cmd: mode('custom') });
+    else ar.push({ id: '', label: `New recruits get ${g}: ${v.recruits ? 'yes → no' : 'no → yes'}`, group: 'access', cmd: { t: 'accessRecruits', need: tab, good: g, on: !v.recruits } });
+  }
   for (const m of units) for (const g of goods) {
     const on = hasAccess(s, m.id, g); // D-0450: a floor-kept ration good reads on
     if (on && accessLock(s, m.id, g)) continue;
@@ -605,7 +614,7 @@ function needsChoices(s: GameState, tab: string | undefined): Choice[] {
     if (l < cap) lv.push({ id: '', label: `Raise ${g} (${needName(tab)}) to tier ${l + 1}: ${levelText(tab, g, l + 1)} (now ${levelText(tab, g, l)})`, group: 'level', cmd: { t: 'level', need: tab, good: g, level: l + 1 } });
     if (l > i.tier) lvd.push({ id: '', label: `Lower ${g} (${needName(tab)}) to tier ${l - 1}`, group: 'level', cmd: { t: 'level', need: tab, good: g, level: l - 1 } });
   }
-  return [...out, ...numbered(acc, 'acc'), ...numbered(lv, 'lvu'), ...numbered(lvd, 'lvd')];
+  return [...out, ...numbered(ae, 'ae'), ...numbered(an, 'an'), ...numbered(ac, 'ac'), ...numbered(ar, 'ar'), ...numbered(acc, 'acc'), ...numbered(lv, 'lvu'), ...numbered(lvd, 'lvd')];
 }
 
 // ------------------------------------------------------------ commands
@@ -884,7 +893,35 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       const off = s.base.noAccess[cmd.unit] ?? [];
       s.base.noAccess[cmd.unit] = cmd.on ? off.filter(g => g !== cmd.good) : [...off.filter(g => g !== cmd.good), cmd.good];
       if (!s.base.noAccess[cmd.unit]!.length) delete s.base.noAccess[cmd.unit];
+      // D-1189: a tick against the mode (an untick under Everyone, a tick under Nobody) turns the good to Custom, new recruits as they
+      // were (Everyone: yes, Nobody: no); an untick under Nobody (a unit the floor kept on, freed since) keeps Nobody
+      const th = !!findUnit(s, cmd.unit)?.thrall, was = goodAccess(s, th, cmd.good);
+      if ((was.mode === 'everyone' && !cmd.on) || (was.mode === 'nobody' && cmd.on)) setGoodAccess(s, th, cmd.good, { mode: 'custom', recruits: was.mode === 'everyone' });
+      holdNobody(s, th); // a good switched on may free a unit the floor kept on another good's Nobody
       return info(ev, `${findUnit(s, cmd.unit)?.name}: ${cmd.good} ${cmd.on ? 'ticked' : 'unticked'}.`);
+    }
+    case 'accessMode': { // D-1189 (D-1103 point 773): Everyone ticks every unit of the tab's side, Nobody unticks each one D-0450's floor lets go
+      const th = isDread(cmd.need), units = th ? s.roster.thralls : s.roster.mercs, was = goodAccess(s, th, cmd.good);
+      if (!rationItems(s, cmd.need).some(i => i.goods.includes(cmd.good))) return err(ev, `${cmd.good} is not on the ${needName(cmd.need)} tab.`);
+      if (cmd.mode === 'custom') {
+        setGoodAccess(s, th, cmd.good, { mode: 'custom', recruits: was.mode === 'custom' ? was.recruits : was.mode === 'everyone' });
+        return info(ev, `${cmd.good}: custom, pick who draws it.`);
+      }
+      for (const m of units) {
+        const off = s.base.noAccess[m.id] ?? [];
+        if (cmd.mode === 'everyone') { s.base.noAccess[m.id] = off.filter(g => g !== cmd.good); if (!s.base.noAccess[m.id]!.length) delete s.base.noAccess[m.id]; }
+        else if (!off.includes(cmd.good) && !accessLock(s, m.id, cmd.good)) s.base.noAccess[m.id] = [...off, cmd.good];
+      }
+      setGoodAccess(s, th, cmd.good, { mode: cmd.mode, recruits: cmd.mode === 'everyone' });
+      holdNobody(s, th); // Everyone may free units the floor kept on another good's Nobody
+      const kept = accessView(s, cmd.need, cmd.good).kept;
+      return info(ev, cmd.mode === 'everyone' ? `${cmd.good}: everyone draws it.` : `${cmd.good}: nobody draws it.${kept.length ? ` Kept on (last good of a basic need): ${kept.map(k => k.name).join(', ')}.` : ''}`);
+    }
+    case 'accessRecruits': { // D-1189: under Custom, what a unit joining later gets
+      const th = isDread(cmd.need), was = goodAccess(s, th, cmd.good);
+      if (was.mode !== 'custom') return err(ev, `${cmd.good} is not on Custom.`);
+      setGoodAccess(s, th, cmd.good, { mode: 'custom', recruits: cmd.on });
+      return info(ev, `${cmd.good}: new recruits ${cmd.on ? 'get it' : 'go without it'}.`);
     }
     case 'giveRelic': { // D-1179: the Relic menu; the unit's own relic back to the stock; a relic another holds moves; it works from next week
       const r = s.roster.relics.find(x => x.id === cmd.relic), u = allUnits(s).find(x => x.id === cmd.unit);

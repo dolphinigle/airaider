@@ -6,7 +6,7 @@ import { traitMoraleOf } from '../../engine/base/week';
 import { payWords } from '../../engine/contracts';
 import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, needName } from '../../engine/data';
 import {
-  P, SHORTAGE_RULE, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
+  P, SHORTAGE_RULE, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, accessView, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
   relicSummary, servedItems, shortOf, effLevelText, treeOf, heldRelicLine, holderOf, relicMenuState, RELIQUARY, noticeLines, craftLines,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, penCap, wardLines, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
@@ -349,6 +349,15 @@ const NEEDS_SCREEN: Render = s => {
     if (rows.length) out.push(`Spending levels (raise with lvu<n>, lower with lvd<n>; ${cap > 1 ? `up to tier ${cap}` : `buy ${PORTIONS_NAME(2)} to raise`}):`, ...rows);
   }
   const units = tab ? ((DREADS as readonly string[]).includes(tab) ? s.roster.thralls : s.roster.mercs) : [...s.roster.mercs, ...s.roster.thralls];
+  // D-1189 (D-1103 point 773): each good's who-draws-it mode (everyone ae<n> / nobody an<n> / custom ac<n>; new recruits ar<n> under custom)
+  if (tab) {
+    const rows = [...new Set(rationItems(s, tab).flatMap(i => i.goods))].map(g => {
+      const v = accessView(s, tab, g), word = { everyone: 'EVERYONE', nobody: 'NOBODY', custom: 'CUSTOM' }[v.mode];
+      const kept = v.kept.length ? ` · kept on by the basic-need floor: ${v.kept.map(k => k.name).join(', ')}` : '';
+      return `  ${g}: ${word} (${v.on}/${v.total} draw it)${v.mode === 'custom' ? ` · new recruits ${v.recruits ? 'get it' : 'go without'}` : ''}${kept}`;
+    });
+    if (rows.length) out.push('Who draws each good (everyone / nobody / custom; under custom, what new recruits get):', ...rows);
+  }
   out.push(tab ? `${(DREADS as readonly string[]).includes(tab) ? "Thralls' " : ''}${needName(tab)} tab (access per unit; [#] the last good of a basic need: always on):` : 'Scores last week (Morale / what the next level needs):');
   for (const m of units) {
     const gate = gateText(s, m); // the designer, 2026-11-09: the Morale the next level needs and this week's projection

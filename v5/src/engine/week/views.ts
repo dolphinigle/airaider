@@ -10,7 +10,7 @@ import { stallFamilies } from '../base/stall';
 import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialUnits, placeTier, prestigeCovers } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding, needItems } from '../base/tree';
-import { buildingTicketOdds, ticketIr, overLost, innLookFor, looksLines, noticeLines, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+import { buildingTicketOdds, ticketIr, moraleNeed, overLost, innLookFor, looksLines, noticeLines, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { payRule } from '../contracts';
@@ -97,13 +97,17 @@ export interface LevelGate {
   xpFull: boolean;
   ready: boolean;            // always false: D-1094 point 33, a unit levels up by itself as its top skill passes the rest (no click)
   blockedBy: 'xp' | 'morale' | null; // what stops it: the top skill's XP bar (not full), else Morale (Terror, Obedience) holds it; null at the top
+  /** D-1189 (D-1103 point 774): the Morale (Terror) the next level (+1) and the one after (+2) need, as moraleNeed gives them (need null:
+   *  no score reaches it while over the manpower limit); levels past the top are left out. */
+  ahead: { level: number; need: number | null }[];
 }
 /** A unit's level gate for the Morale gauge's next-level tick and the level-up button's missing piece (ui-language.md section 5). */
 export function levelGate(s: GameState, m: Merc): LevelGate {
   const xp = xpBar(m), ready = false, top = m.level >= P.roster.maxLevel;
   const need = top ? null : xp.needMorale; // D-0840: higher while over the manpower limit (null: no score reaches it while over)
   const blockedBy = top ? null : xp.frozen || xp.blocked ? 'morale' : 'xp';
-  return { level: m.level, stat: m.thrall ? 'Terror' : 'Morale', morale: m.morale, need, projected: previewMorale(s)[m.id] ?? m.morale, xp, xpFull: xp.full, ready, blockedBy };
+  const ahead = [1, 2].map(k => m.level + k).filter(l => l <= P.roster.maxLevel).map(l => ({ level: l, need: l === m.level + 1 ? need : (Number.isFinite(moraleNeed(m, l)) ? moraleNeed(m, l) : null) }));
+  return { level: m.level, stat: m.thrall ? 'Terror' : 'Morale', morale: m.morale, need, projected: previewMorale(s)[m.id] ?? m.morale, xp, xpFull: xp.full, ready, blockedBy, ahead };
 }
 
 /**

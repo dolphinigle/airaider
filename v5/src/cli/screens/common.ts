@@ -21,12 +21,13 @@ export const unitName = (s: GameState, id: string): string => [...s.roster.mercs
 
 
 /**
- * The Morale (Terror) the next level needs, as the GUI's gauge with its tick: "Morale 25.4 → 26 / 30 for Lv 12" (the designer,
- * 2026-11-09; levelGate; D-0542: now → after this week, one number when they match).
+ * The Morale (Terror) the next two levels need, as the GUI's gauge with its ticks: "Morale 25.4 → 26 · Lv 12 needs 30 · Lv 13 needs 42"
+ * (the designer, 2026-11-09; D-1103 point 774, D-1189: +1 and +2; levelGate; D-0542: now → after this week, one number when they match).
  */
 export function gateText(s: GameState, m: Merc): string {
   const g = levelGate(s, m);
-  return `${g.stat} ${moraleArrowText(g.morale, g.projected)}${g.need != null ? ` / ${g.need} for Lv ${g.level + 1}` : ' (top level)'}`;
+  const ahead = g.ahead.map(a => `Lv ${a.level} ${a.need != null ? `needs ${a.need}` : 'out of reach while over the manpower limit'}`);
+  return `${g.stat} ${moraleArrowText(g.morale, g.projected)}${ahead.length ? ahead.map(x => ` · ${x}`).join('') : ' (top level)'}`;
 }
 
 /** A grouped merc summary with all skills in two columns (D-0337, D-0338). */

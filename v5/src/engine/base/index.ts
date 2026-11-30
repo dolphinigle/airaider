@@ -19,11 +19,12 @@ export type { BoostView } from './actions';
 export type { FedShares } from './week';
 import { dropLessons } from './training';
 import { dropLoans } from '../contracts/read';
+import { joinAccess } from './week';
 
 export { levelText } from './actions';
 export { SPARE_PLOTS, topUpFor, applyBaseCommand, awayCost, baseChoices, basePlots, boostText, boostTotals, boostView, paybackText, dreadStatus, housingFull, buildable, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, projectDims, relicChoices, researchCost, researchOpen, takeOffPreview, unstaffedNeeds } from './actions';
 export { goodLevel, levelCap } from './week';
-export { SHORTAGE_RULE, healFee, healFeeText, accessLock, hasAccess, isConsumed, noFed, rationItems, liftDims, recountPrestige, graceLine, graceShort, graceView, runHomeWork, consumeNeeds, needsShort, setMorale, unmetMorale, traitPointOf, relicMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeWp } from './week';
+export { SHORTAGE_RULE, healFee, healFeeText, accessLock, accessView, goodAccess, hasAccess, holdNobody, joinAccess, setGoodAccess, type AccessView, isConsumed, noFed, rationItems, liftDims, recountPrestige, graceLine, graceShort, graceView, runHomeWork, consumeNeeds, needsShort, setMorale, unmetMorale, traitPointOf, relicMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeWp } from './week';
 export { autoNodeReady, autoOn, autoPaint, boostMods, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, startTiles, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield, type PlanInput, type PlanWorker } from './tiles';
 export { buildingWp, weekTiles, toggleUnits, toggleWork, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, squadW, servicePoints, staffTerror, workerWp, raisesOf, raisesText, raiseText, itemRaise, effRaise, ofWord, figText, type Raise } from './wp';
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './outline';
@@ -100,6 +101,7 @@ export const buildingEff = (s: GameState, name: string): number =>
 
 /** Put a unit in the first free room or cell (hire / keep). D-1179: a room or cell holds no relic (the unit holds its own). */
 export function houseUnit(s: GameState, unit: string, thrall: boolean): void {
+  joinAccess(s, unit, thrall); // D-1189: a joining unit takes its side's Nobody / Custom new-recruit defaults
   const b = s.base.buildings[thrall ? 'Prison' : 'Dormitory'];
   const i = b?.rooms.findIndex(r => !r.occupant) ?? -1;
   if (b && i >= 0) b.rooms[i]!.occupant = unit;

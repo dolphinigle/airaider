@@ -144,3 +144,9 @@ button.lv-go { cursor: pointer; }
 .nd-lv-step.on { background: var(--morale); color: #fff; border-color: transparent; }
 .nd-lv-step.open { background: transparent; }
 .nd-lv-step.locked { opacity: 0.35; }
+
+/* D-1189: Nobody's floor-kept faces, the new-recruits switch, a thrall face with its next two levels */
+.nd-kept { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); font-size: var(--t-sm); font-weight: 600; color: var(--warn); }
+.nd-recruits { font-size: var(--t-sm); font-weight: 600; padding: 2px var(--s2); border: 1px solid var(--edge); border-radius: 999px; background: var(--card); color: var(--ink); cursor: pointer; }
+.nd-recruits.on { border-color: var(--ok); color: var(--ok); }
+.lv-tface { display: inline-flex; flex-direction: column; align-items: center; gap: var(--s1); }

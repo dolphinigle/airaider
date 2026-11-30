@@ -23,7 +23,7 @@ import { StarRow, TraitIcon, JobWhoIcons } from '../icons';
 import { TraitArt } from '../TraitArt';
 import { AttrIcon } from '../AttrIcon';
 import { Badge, Chip, Cost, Gauge, IconBtn, MoraleArrow, Popover, PortraitCard, ScreenHead, Slot, num, tip } from '../kit';
-import { ATTR_DOES, ATTR_ICON, UnitRelic, traitIcon, unitOf } from './parts';
+import { ATTR_DOES, ATTR_ICON, AheadChips, UnitRelic, traitIcon, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import { Memories } from './Chronicle';
 import { Relations } from './Relations';
@@ -148,7 +148,7 @@ function LevelBlock({ s, m }: { s: GameState; m: Merc; lv?: Choice; send?: Send 
   const parts = moraleParts(s, m), [at, setAt] = useState<HTMLElement | null>(null);
   const short = g.need != null && g.morale < g.need;
   const moraleTip = [
-    g.stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`, g.need != null ? `Lv ${m.level + 1} needs ${num(g.need)}` : 'top level',
+    g.stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`, ...(g.ahead.length ? g.ahead.map(a => `Lv ${a.level} needs ${a.need != null ? num(a.need) : '(out of reach over the manpower limit)'}`) : ['top level']),
     `needs ${num(parts.total - parts.own)}${parts.traits.map(t => ` · ${t.name} ${sign(round1(t.v))}`).join('')}${parts.relic ? ` · relic ${sign(round1(parts.relic))}` : ''}${parts.unmet.map(x => ` · no ${x.need} ${sign(round1(x.v))}`).join('')}${parts.control ? ` · Control short ${sign(round1(parts.control))}` : ''}${parts.moodlets.map(x => ` · ${x.label} ${sign(x.morale)}`).join('')}`,
     terror ? `Defiance ${num(defianceOf(m))} (its level); ${controlView(s).text}` : null, // D-1063
   ];
@@ -165,6 +165,7 @@ function LevelBlock({ s, m }: { s: GameState; m: Merc; lv?: Choice; send?: Send 
           target={g.need ?? undefined} label={<><MoraleArrow now={g.morale} after={g.projected} />{g.need == null ? '' : short ? ` / ${num(g.need)}` : ' ✓'}</>} tip={moraleTip} />
       </button>
       <MoraleList s={s} m={m} at={at} onClose={() => setAt(null)} />
+      {g.ahead.length > 0 && <span className="mc-ahead"><AheadChips g={g} /></span>}{/* D-1189 (D-1103 point 774): Lv +1 and +2's needs in the open */}
       <span className="mc-lvbtn">
         {missing ? <span className="mc-lock" data-testid="level-lock" {...tip([`Lv ${m.level + 1}`, x.why || (g.blockedBy === 'xp' ? 'XP not full yet' : `needs ${g.stat} ${num(g.need ?? 0)}`)])}>🔒 {missing}</span>
             : null}

@@ -131,6 +131,10 @@ export interface TilePlan {
   auto: boolean;           // painted by the Auto planner this week
 }
 
+/** D-1189: a good's who-draws-it mode on the Needs screen. */
+export type AccessMode = 'everyone' | 'nobody' | 'custom';
+export interface GoodAccess { mode: AccessMode; recruits: boolean }
+
 export interface BaseState {
   buildings: Record<string, BuildingState>; // built buildings by name
   lessons: Lesson[];       // the Training Ground's programs, one per student (D-0405)
@@ -138,6 +142,9 @@ export interface BaseState {
   autoTiles?: boolean;     // D-0549: the one Auto tiles research (gold only): each production building gets its Manual/Auto switch
   prestige: PrestigeState;
   noAccess: Record<string, string[]>; // unit id → goods switched off for it (default: every served good, base.md Open details)
+  /** D-1189 (D-1103 points 773-774): each good's who-draws-it mode, keyed `mercs|good` or `thralls|good` (absent: everyone, new recruits
+   *  get it). Everyone and Nobody set every unit's tick; Custom keeps the per-unit ticks, and `recruits` is what a unit joining later gets. */
+  goodAccess?: Record<string, GoodAccess>;
   levels?: Record<string, number>; // D-0931: each need's (dread's) good's spending level, company-wide, keyed `need|good` (absent: the item's own tier)
   flows: Record<string, { made: number; used: number; drawn?: number }>; // last week's production and use per good (Stock screen, D-0308); drawn: recipes and toggles
   /**
@@ -191,6 +198,8 @@ export type BaseCommand =
   | { t: 'lesson'; building: string; student: string; trainer: string; skill: string; target: number } // D-1096 point 40: set (or replace) a Trainer's lesson to the building's one trainee
   | { t: 'endLesson'; building: string; trainer: string }         // stop a Trainer's lesson
   | { t: 'access'; unit: string; good: string; on: boolean }       // Needs: a checkbox per merc per good (D-0300)
+  | { t: 'accessMode'; need: string; good: string; mode: AccessMode } // D-1189: a good's Everyone / Nobody / Custom on a need's tab
+  | { t: 'accessRecruits'; need: string; good: string; on: boolean } // D-1189: under Custom, whether units joining later get the good
   | { t: 'giveRelic'; relic: string; unit: string }               // D-1179: the Relic menu: give a unit a relic (its own back to the stock; a relic another holds moves); it works from next week
   | { t: 'takeRelic'; relic: string }                              // D-1179: take a held relic off, back to the stock (it stops at once)
   | { t: 'relicNotice'; notice: 'type' | 'skill'; value: string | null } // D-1179: the Reliquary's Type or Skill notice names a Type or a Skill quality (null: off), once bought

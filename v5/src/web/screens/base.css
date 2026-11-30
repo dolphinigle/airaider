@@ -124,3 +124,6 @@
 .pb-why { font: 600 var(--t-sm)/1.3 var(--body); color: var(--bad); }
 .hs-add .pb-list { margin-top: 0; justify-items: center; }
 .hs-add .pb-row { justify-content: center; text-align: center; }
+
+/* D-1189: the next two levels' Morale (Terror) chips */
+.k-ahead { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }

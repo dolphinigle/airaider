@@ -4,7 +4,7 @@
 
 import { P } from '../params';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, needName, type LeaveNeed } from '../data';
-import type { BuildingState, FlowLine, GameEvent, GameState, Merc, PrestigeDetail, TilePlan, WorkLine, Wp } from '../types';
+import type { AccessMode, BuildingState, FlowLine, GoodAccess, GameEvent, GameState, Merc, PrestigeDetail, TilePlan, WorkLine, Wp } from '../types';
 import { allUnits, round1 } from '../util';
 import { injuryFee, injuryLabel, overLost, supported, typeFit, valueBonus, worstInjury } from '../roster';
 import { drainMult, needFree, outputMult } from '../events/read';
@@ -415,6 +415,52 @@ export function hasAccess(s: GameState, unit: string, good: string): boolean {
   if (!off.includes(good)) return true;
   if (!s.roster.mercs.some(m => m.id === unit)) return false;
   return BASIC_NEEDS.some(need => RATION_GOOD[need] === good && !rationGoods(s, need).some(g => !off.includes(g)));
+}
+
+/** D-1189: a good's who-draws-it key: the mercs' and the thralls' ticks are separate (the same good can be in both sides' tabs). */
+const accessKey = (thrall: boolean, good: string): string => `${thrall ? 'thralls' : 'mercs'}|${good}`;
+/** D-1189 (D-1103 point 773): a good's mode for one side: Everyone (every unit draws it, new recruits too), Nobody (no unit, D-0450's
+ *  floor aside; new recruits none) or Custom (the per-unit ticks; `recruits`: what a unit joining later gets). Absent: Everyone. */
+export function goodAccess(s: GameState, thrall: boolean, good: string): GoodAccess {
+  return s.base.goodAccess?.[accessKey(thrall, good)] ?? { mode: 'everyone', recruits: true };
+}
+export function setGoodAccess(s: GameState, thrall: boolean, good: string, a: GoodAccess): void {
+  const all = (s.base.goodAccess ??= {}), k = accessKey(thrall, good);
+  if (a.mode === 'everyone') delete all[k]; else all[k] = a;
+  if (!Object.keys(all).length) delete s.base.goodAccess;
+}
+/** D-1189: what a need's tab shows for a good: its mode, the new-recruit default, how many of the side draw it and, under Nobody,
+ *  the units D-0450's floor keeps on (their last good of a basic need) with the reason in words. */
+export interface AccessView { mode: AccessMode; recruits: boolean; on: number; total: number; kept: { unit: string; name: string; why: string }[] }
+export function accessView(s: GameState, need: string, good: string): AccessView {
+  const thrall = isDread(need), units = thrall ? s.roster.thralls : s.roster.mercs, a = goodAccess(s, thrall, good);
+  const on = units.filter(m => hasAccess(s, m.id, good));
+  const kept = a.mode === 'nobody' ? on.map(m => ({ unit: m.id, name: m.name, why: accessLock(s, m.id, good) ?? `${m.name} keeps ${good}: a basic need stays on` })) : [];
+  return { mode: a.mode, recruits: a.recruits, on: on.length, total: units.length, kept };
+}
+/** D-1189: Nobody holds as far as the floor lets it: after a tick elsewhere frees a unit the floor kept on (another good of that basic
+ *  need switched on), the Nobody good goes off for it too. Run after each access command, for the side's units. */
+export function holdNobody(s: GameState, thrall: boolean): void {
+  const prefix = accessKey(thrall, ''), units = thrall ? s.roster.thralls : s.roster.mercs;
+  for (const [k, a] of Object.entries(s.base.goodAccess ?? {})) {
+    if (!k.startsWith(prefix) || a.mode !== 'nobody') continue;
+    const good = k.slice(prefix.length);
+    for (const m of units) {
+      const off = s.base.noAccess[m.id] ?? [];
+      if (!off.includes(good) && !accessLock(s, m.id, good)) s.base.noAccess[m.id] = [...off, good];
+    }
+  }
+}
+/** D-1189: a unit that joins (hire, a thrall made, a conversion) gets each good its side has set to Nobody, or to Custom with new
+ *  recruits off, switched off, one at a time within D-0450's floor (a basic need's last good stays on). */
+export function joinAccess(s: GameState, unit: string, thrall: boolean): void {
+  const prefix = accessKey(thrall, '');
+  for (const [k, a] of Object.entries(s.base.goodAccess ?? {})) {
+    if (!k.startsWith(prefix) || a.recruits) continue;
+    const good = k.slice(prefix.length), off = s.base.noAccess[unit] ?? [];
+    if (off.includes(good) || accessLock(s, unit, good)) continue;
+    s.base.noAccess[unit] = [...off, good];
+  }
 }
 
 // ration: a basic need drawn with no Morale (its building not serving: D-0451); eff: the item's node efficiency (D-0292)

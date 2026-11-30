@@ -1,16 +1,16 @@
 // Needs (D-0291, D-0299, D-0300, D-0320, D-0450; ui-language.md sections 5 and 6; the designer's "morale esp need to show the
 // desired morale for next level up"): a row of need dials (this week's projected score with now → after, the core building's picture under it, a red ring
-// when not served), a need's Drawer of who draws which good (everyone / nobody / custom over the listed access choices), and the
-// level-up strip: each merc's Morale gauge with the next level's tick (levelGate) and this week's projection as its ghost.
+// when not served), a need's Drawer of who draws which good (D-1189: the engine's everyone / nobody / custom per good, new recruits under custom), and the
+// level-up strip: each merc's Morale gauge with the next level's tick (levelGate), the next two levels' needs as chips (D-1189) and this week's projection as its ghost.
 
 import { useEffect, useState } from 'react';
-import type { Choice, GameEvent, GameState, Merc } from '../../engine/types';
+import type { Choice, GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { NEED_GLYPH, P, PORTIONS_NAME, SHORTAGE_RULE, goodLevel, levelCap, levelText, controlView, needName, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleBreakdown, moraleParts, needItems, needScore, needNotes, unmetMercs, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate, type MoraleBreakdown } from '../../engine/index';
+import { NEED_GLYPH, P, PORTIONS_NAME, SHORTAGE_RULE, accessView, goodLevel, levelCap, levelText, controlView, needName, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleBreakdown, moraleParts, needItems, needScore, needNotes, unmetMercs, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate, type MoraleBreakdown } from '../../engine/index';
 import { buildingImg, byId, findChoice } from '../look';
 import { Badge, Chip, Delta, Drawer, Gauge, MoraleArrow, Panel, Pips, PortraitCard, Tabs, num, tip } from '../kit';
 import { ScreenHead } from './common';
-import { Rest } from './parts';
+import { AheadChips, Rest } from './parts';
 import type { ScreenProps } from './props';
 import { focusResearch, focusResearchGoal, walkToResearch } from '../researchView';
 import './needs.css';
@@ -116,40 +116,41 @@ function NeedDial({ s, need, selected, onOpen }: { s: GameState; need: string; s
 
 // ------------------------------------------------------------ the need's Drawer: who draws which good
 
-type Who = 'everyone' | 'nobody' | 'custom';
-
-function GoodRow({ s, need, good, cs, act, toast, send }: { s: GameState; need: string; good: string } & Pick<ScreenProps, 'cs' | 'act' | 'toast' | 'send'>) {
-  const units = unitsOf(s, need), on = units.filter(m => hasAccess(s, m.id, good));
-  const ticks = cs.filter(c => c.cmd.t === 'access' && c.cmd.good === good && c.cmd.on);
-  const unticks = cs.filter(c => c.cmd.t === 'access' && c.cmd.good === good && !c.cmd.on);
-  const now: Who = on.length === units.length ? 'everyone' : on.length === 0 ? 'nobody' : 'custom';
-  const [open, setOpen] = useState(now === 'custom');
-  const value: Who = open ? 'custom' : now;
-  // a set the engine cannot make is not offered: nobody only while every unit drawing it has its untick listed (no 🔒)
-  const canNobody = now === 'nobody' || (unticks.length > 0 && unticks.length === on.length);
-  const canEveryone = now === 'everyone' || ticks.length === units.length - on.length;
-  const chain = (list: Choice[]) => { const ev: GameEvent[] = []; for (const c of list) { const r = act(c.cmd); if (r) ev.push(...r.events); } toast(ev); };
-  const pick = (k: string) => {
-    if (k === 'custom') { setOpen(true); return; }
-    setOpen(false);
-    if (k === 'everyone' && now !== 'everyone') chain(ticks);
-    else if (k === 'nobody' && now !== 'nobody') chain(unticks);
-  };
+/** D-1189 (D-1103 point 773): a good's who-draws-it mode is engine state (accessView): Everyone, Nobody (D-0450's floor keeps a merc's
+ *  last good of a basic need on: its faces show in the open with the reason), Custom (the per-unit faces and what new recruits get). */
+function GoodRow({ s, need, good, cs, send }: { s: GameState; need: string; good: string } & Pick<ScreenProps, 'cs' | 'send'>) {
+  const units = unitsOf(s, need), v = accessView(s, need, good);
+  const modeC = (k: string) => findChoice(cs, 'accessMode', x => x.good === good && x.need === need && x.mode === k);
+  const pick = (k: string) => { const c = modeC(k); if (c) send(c); };
   const items = [
-    ...(canEveryone ? [{ key: 'everyone', label: 'everyone' }] : []),
-    ...(canNobody ? [{ key: 'nobody', label: 'nobody' }] : []),
-    { key: 'custom', label: 'custom' },
+    { key: 'everyone', icon: '👥', label: 'everyone', tip: ['Everyone', `every ${isDread(need) ? 'thrall' : 'merc'} draws ${good}`, 'new recruits too'] },
+    { key: 'nobody', icon: '🚫', label: 'nobody', tip: ['Nobody', `nobody draws ${good}`, ...(isDread(need) ? [] : ["a merc's last good of a basic need stays on"]), 'new recruits none'] },
+    { key: 'custom', icon: '✋', label: 'custom', tip: ['Custom', 'pick who draws it', 'and what new recruits get'] },
   ];
+  const recruits = findChoice(cs, 'accessRecruits', x => x.good === good && x.need === need);
   const stock = s.stock[good] ?? 0;
   return (
     <div className="nd-good" data-testid={`good-${good}`}>
       <div className="nd-ghead">
-        <Chip icon={<GoodIcon good={good} />} n={stock} short={stock <= 1e-9} tip={[good, `stock ${num(stock)}`, `${on.length} of ${units.length} draw it`, SHORTAGE_RULE]} />
+        <Chip icon={<GoodIcon good={good} />} n={stock} short={stock <= 1e-9} tip={[good, `stock ${num(stock)}`, `${v.on} of ${v.total} draw it`, SHORTAGE_RULE]} />
         <span className="nd-gname">{good}</span>
-        <Tabs items={items} value={value} onChange={pick} />
+        <Tabs items={items} value={v.mode} onChange={pick} />
+        <Chip size="sm" icon="👥" n={`${v.on}/${v.total}`} tip={[`${v.on} of ${v.total} draw ${good}`]} />
+        {v.mode === 'custom' && (
+          <button type="button" className={`nd-recruits${v.recruits ? ' on' : ''}`} data-testid="recruits-toggle" disabled={!recruits} onClick={recruits ? () => send(recruits) : undefined}
+            {...tip(['New recruits', v.recruits ? `units who join later draw ${good}` : `units who join later go without ${good}`, 'press to switch'], { named: true })}>
+            🆕 new recruits {v.recruits ? '✓' : '✗'}
+          </button>
+        )}
       </div>
+      {v.kept.length > 0 && (
+        <div className="nd-kept" data-testid="access-kept">
+          <span className="nd-kept-why">🔒 kept on: last {needName(need)} good</span>
+          {v.kept.map(k => { const m = units.find(x => x.id === k.unit); return m ? <PortraitCard key={k.unit} m={m} size="xs" name={false} selected={false} tip={[k.name, gameWords(k.why)]} /> : null; })}
+        </div>
+      )}
       <LevelBar s={s} need={need} good={good} cs={cs} send={send} />
-      {value === 'custom' && (
+      {v.mode === 'custom' && (
         <div className="nd-strip">
           {units.map(m => {
             const has = hasAccess(s, m.id, good), lock = has ? accessLock(s, m.id, good) : null;
@@ -237,7 +238,7 @@ function MercGate({ s, m, g, cs, send, act }: { s: GameState; m: Merc; g: LevelG
   const lv = undefined, open = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id);
   const gateTip = [
     'Morale', `now ${num(g.morale)} → ${num(g.projected)} after this week`,
-    g.need != null ? `Lv ${g.level + 1} needs ${num(g.need)}` : 'top level',
+    ...(g.ahead.length ? g.ahead.map(a => `Lv ${a.level} needs ${a.need != null ? num(a.need) : 'more than any score while over the manpower limit'}`) : ['top level']),
     g.blockedBy === 'xp' && g.xp.need != null ? `XP ${num(g.xp.xp)} of ${num(g.xp.need)}` : null,
   ];
   return (
@@ -251,6 +252,7 @@ function MercGate({ s, m, g, cs, send, act }: { s: GameState; m: Merc; g: LevelG
         <div className="lv-nums">
           {scored ? <span className="lv-marr"><MoraleArrow now={g.morale} after={g.projected} /></span> : <><span className="lv-new">new</span>{Math.abs(g.projected) >= 0.05 && <span className="lv-proj">→ {num(g.projected)}</span>}</>}
           {Math.abs(own) >= 0.05 && <Chip size="sm" icon="±" n={sg(own)} tone={own > 0 ? 'ok' : 'bad'} tip={ownTip} />}
+          <AheadChips g={g} />
           {g.ready
             ? (lv ? <button type="button" className="lv-go" onClick={() => send(lv)} {...tip(['Level up', `to Lv ${g.level + 1}`], { named: true })}><Badge kind="level" /> can level</button>
               : <button type="button" className="lv-go" data-testid="lv-open" onClick={() => (open ? send(open) : openMerc(m.id, cs, act))} {...tip(['Level up', 'open the merc card'], { named: true })}><Badge kind="level" /> can level</button>)
@@ -283,8 +285,9 @@ function Thralls({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
       <div className="lv-faces">
         {gs.map(({ m, g }) => {
           const open = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id);
-          return <PortraitCard key={m.id} m={m} size="xs" c={open} send={send} badges={g.ready ? [{ kind: 'level' }] : undefined}
-            tip={[m.name, `Level ${g.level}`, g.need != null ? `Lv ${g.level + 1} needs Terror ${num(g.need)}` : 'top level', g.ready ? 'can level up' : null]} />;
+          return <span key={m.id} className="lv-tface"><PortraitCard m={m} size="xs" c={open} send={send} badges={g.ready ? [{ kind: 'level' }] : undefined}
+            tip={[m.name, `Level ${g.level}`, ...(g.ahead.length ? g.ahead.map(a => `Lv ${a.level} needs Terror ${a.need != null ? num(a.need) : '(out of reach)'}`) : ['top level']), g.ready ? 'can level up' : null]} />
+            <AheadChips g={g} /></span>;
         })}
       </div>
     </Panel>
@@ -321,7 +324,7 @@ export function Needs({ s, cs, send, act, toast }: ScreenProps) {
       </div>
       <Thralls s={s} cs={cs} send={send} />
       {tab && shut !== tab && <NeedDrawer s={s} need={tab} onClose={() => setShut(tab)} cs={cs} act={act} toast={toast} send={send} />}
-      <Rest cs={cs} send={send} handled={['open', 'access']} />
+      <Rest cs={cs} send={send} handled={['open', 'access', 'accessMode', 'accessRecruits']} />
     </section>
   );
 }
