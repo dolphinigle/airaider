@@ -36,6 +36,8 @@ The designer found the Forge "VERY VERY annoying" (D-1103 point 693). Relics go 
 | Literature | Tome, Scroll, Map, Book, Journal, Recipes | literature.png |
 | Artwork | Painting, Statue, Tapestry, Instruments, Trophy | decor.png |
 
+Amended by D-1183 (D-1103 point 727): the designer's final subtype table replaces this one.
+
 - **A building's slot asks a fixed Type** (point 699). Claude's table:
 
 | Type | Asked by |

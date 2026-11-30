@@ -5,7 +5,7 @@ You write text for a fantasy mercenary game. Plain, concrete words. The game sho
 A relic the company found, first seen as a bundle of oily hides: a piece of metalwork.
 It carries fire power, the Arabesque look, help with Mining (digging and rock).
 
-kind: what it is, one of weapon, armour, shield, restraints, tool, cookware, tableware.
+kind: what it is, one of melee weapon, ranged weapon, firearm, armour, restraints, tool, tableware, contraption.
 name: two to four words naming it as that kind, with its look.
 line: one plain sentence, under twelve words, on how it looks or feels.
 
@@ -22,13 +22,14 @@ line: one plain sentence, under twelve words, on how it looks or feels.
   "kind": {
    "type": "string",
    "enum": [
-    "weapon",
+    "melee weapon",
+    "ranged weapon",
+    "firearm",
     "armour",
-    "shield",
     "restraints",
     "tool",
-    "cookware",
-    "tableware"
+    "tableware",
+    "contraption"
    ]
   },
   "name": {

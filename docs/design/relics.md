@@ -1,5 +1,7 @@
 # Relics: a relic drops finished; every unit holds one, given at the Reliquary
 
+> **D-1183 (2026-11-30, the designer; D-1103 points 725-728):** the designer's final subtype table: each skill leans what it MAKES, three Types or more. Cape replaces Coat, Cloak and Robe; Book covers Tome; Curio covers Trinkets; Material and Ingredient cover Loot; Shield, Gear, Ammunition and Cookware go; Machinery is Contraption, Weapon is Melee Weapon; Ranged Weapon and Firearm are new. The record is [D-1183](../decisions/D-1183-the-designer-s-final-relic-subtype-table-each-skill-leans-wh.md); sections 2 and 7 hold the table.
+>
 > **D-1182 (2026-11-30, the designer; D-1103 points 719-724):** the material carries over by chance instead of point 718's Slight leans: its value always (shrunk 5% or 10% half the time), one quality 25% (whole or ½★ lower); the Artisan's skill leans one of its **subtypes** (the designer's table), the subtype deciding the Type; the Type notice names one of the Types those subtypes cover; Metalwork gains Gear, Ammunition and Machinery; the Relic menu is gamified (sockets, a shelf of tiles, drag to give). The record is [D-1182](../decisions/D-1182-the-reliquary-material-carries-over-by-chance-the-crafter-leans-a-subtype-the-relic-menu-gamified.md); section 7 holds its rules.
 >
 > **D-1181 (2026-11-30, the designer; D-1103 points 716-718):** the Reliquary's Artisan (any unit, at its best skill or the Skill notice's) crafts the weekly relic: it leans to that skill and the skill's Types; from tier 2 a stock relic sacrificed as the material gives it its value and two Slight (20%) leans; the relic shows "Made by" and "Material" as data, and its lore is the AI's alone. The record is [D-1181](../decisions/D-1181-the-reliquarys-artisan-crafts-the-relic-at-its-best-skill-a-sacrificed-material-gives-its-value.md); section 7 holds its rules.
@@ -20,15 +22,15 @@
   - its **value**: the ticket's whole value, set where it drops (the loot budget it took; outside the loot an easy quest's loot part at its level).
 - **No level, no Craftsmanship, no traits, no rerolls.**
 
-## 2. Six Types and their subtypes (D-1103 points 695-698)
+## 2. Six Types and their subtypes (D-1103 points 695-698; D-1183, point 727)
 
 | Type | Subtypes (flavour, as a merc's combat style) | Picture |
 |---|---|---|
-| Furniture | Chair, Bed, Storage, Table, Lighting | furniture.png |
-| Clothing | Cloak, Coat, Robe, Hat, Boots, Gloves, Clothes, Accessory | wearable.png |
-| Metalwork | Weapon, Armour, Shield, Restraints, Tool, Cookware, Tableware, Gear, Ammunition, Machinery (D-1182: Gear is whetstones, oils, straps, belts; Ammunition arrows, bolts, quivers; Machinery clockwork, crossbow works) | metalwork.png |
-| Baubles | Valuables, Trinkets, Ingredient, Potion, Loot, Curio, Material | baubles.png |
-| Literature | Tome, Scroll, Map, Book, Journal, Recipes | literature.png |
+| Metalwork | Melee Weapon, Ranged Weapon, Firearm, Armour, Restraints, Tool, Tableware, Contraption | metalwork.png |
+| Clothing | Cape, Hat, Boots, Gloves, Clothes, Accessory | wearable.png |
+| Furniture | Chair, Table, Storage, Bed, Lighting | furniture.png |
+| Baubles | Valuables, Curio, Ingredient, Potion, Material | baubles.png |
+| Literature | Scroll, Map, Book, Journal, Recipes | literature.png |
 | Artwork | Painting, Statue, Tapestry, Instruments, Trophy | decor.png |
 
 No rule reads a subtype but the Reliquary's craft (D-1182): the Artisan's skill leans one of its subtypes (section 7), and a hit subtype lean fixes the relic's subtype and Type (the relic call is given it as its one kind).
@@ -59,37 +61,37 @@ Materials and the Forge (the building, the Forger, the Type order, re-forging, t
 ## 7. The Reliquary and the Relic menu (D-1179; D-1103 points 702-708)
 
 - **The Reliquary** is a tier-1 building (Quest and other, researched beside the Inn), the Inn for relics. **One Artisan** (D-1181, D-1103 point 716; was the Relic Hunter on Leadership, point 712): any unit, mercs and thralls, one place. A week it is staffed, End week deals one relic Unknown into the stock, crafted by it: its leans dealt as a loot relic ticket's, its star rolled by the Inn's rule (`ticketIr`: the Artisan's work x the Reliquary's whole Effectiveness, on the loot table's relic row), its **value 0** (the lowest band, 0 Value stars: "free, but MINIMAL VALUE relic ticket each week. so its not a reliable way to farm gold") unless a material gives its own.
-- **The Artisan's skill** (D-1181): its highest skill (the skill's own level), so every skill works; the Skill notice's skill instead when it names one, even a low one (Combat: its best fighting class; Magic: its best magic class). Its work and Effectiveness read as any Job at that skill. The relic leans to that skill's Skill quality (a fighting class Combat, a magic class Magic) and (D-1182, D-1103 point 723; was D-1181's Type table) to one of the skill's **subtypes** (`SKILL_SUBTYPE_LEANS`, one at random), both Likely (80%). The subtype decides the Type: a hit lean fixes both, with the AI off too; the relic call is given the subtype as its one kind.
+- **The Artisan's skill** (D-1181): its highest skill (the skill's own level), so every skill works; the Skill notice's skill instead when it names one, even a low one (Combat: its best fighting class; Magic: its best magic class). Its work and Effectiveness read as any Job at that skill. The relic leans to that skill's Skill quality (a fighting class Combat, a magic class Magic) and (D-1182, D-1103 point 723; was D-1181's Type table) to one of the skill's **subtypes** (`SKILL_SUBTYPE_LEANS`, one at random), both Likely (80%). The subtype decides the Type: a hit lean fixes both, with the AI off too; the relic call is given the subtype as its one kind. The table is the designer's (D-1183, points 725-727): what someone with the skill MAKES, three Types or more a skill.
 
   | Skill | Subtype leans |
   |---|---|
-  | Melee | Weapon, Shield, Gear |
-  | Ranged | Weapon, Ammunition, Machinery |
-  | Smithing | Weapon, Armour, Tool |
-  | Intimidation | Restraints, Weapon |
-  | Mining | Material, Tool |
-  | Cooking | Cookware, Tableware, Recipes, Ingredient |
-  | Alchemy | Potion, Ingredient |
-  | Doctor | Potion, Journal, Book |
-  | Nature | Ingredient, Curio |
-  | Magic | Tome, Scroll, Curio |
-  | Spirit | Trinkets, Curio, Statue |
-  | Lore | Book, Tome, Journal |
-  | Crafting | Chair, Table, Storage, Bed, Lighting |
-  | Tailoring | Cloak, Coat, Robe, Hat, Clothes |
-  | Artistry | Painting, Statue, Tapestry, Instruments |
-  | Animal Handling | Restraints, Trophy |
-  | Survival | Trophy, Ingredient, Loot |
-  | Athletics | Boots, Gear, Trophy |
-  | Leadership | Map, Tapestry |
-  | Negotiation | Valuables, Accessory |
-  | Roguery | Loot, Valuables, Map (Claude's row, left as proposed by the designer's edits, D-1103 point 723) |
+  | Melee | Melee Weapon, Journal, Curio |
+  | Ranged | Firearm, Ranged Weapon, Trophy, Cape |
+  | Smithing | Melee Weapon, Firearm, Armour, Tool, Restraints, Statue, Boots, Gloves |
+  | Intimidation | Restraints, Accessory, Table |
+  | Mining | Material, Tool, Storage |
+  | Cooking | Tableware, Ingredient, Recipes |
+  | Alchemy | Lighting, Potion, Material, Recipes |
+  | Doctor | Tool, Potion, Journal, Book |
+  | Nature | Hat, Ingredient, Tapestry |
+  | Magic | Lighting, Book, Scroll, Clothes, Hat, Accessory |
+  | Spirit | Accessory, Curio, Statue |
+  | Lore | Book, Journal, Scroll, Painting, Curio |
+  | Crafting | Tool, Tableware, Contraption, Ranged Weapon, Chair, Table, Storage, Bed, Instruments |
+  | Tailoring | Cape, Hat, Clothes, Gloves, Boots, Tapestry, Bed |
+  | Artistry | Painting, Statue, Instruments, Book, Accessory |
+  | Animal Handling | Restraints, Ingredient, Accessory |
+  | Survival | Contraption, Ingredient, Material, Trophy |
+  | Athletics | Material, Melee Weapon, Chair |
+  | Leadership | Map, Tapestry, Accessory |
+  | Negotiation | Valuables, Curio, Journal, Scroll, Painting |
+  | Roguery | Contraption, Map, Valuables, Curio |
 - **The material** (D-1181, D-1103 points 717-718), from the Reliquary's tier 2: a slot on its card and in the Relic menu takes any stock relic (a held one is taken off first). At End week, if the Artisan worked, the crafted relic takes the material's value (its Value stars) and the material is consumed, one a week; with no crafter it stays.
 - **The material's carry-over** (D-1182, D-1103 points 719, 721; replaces point 718's two Slight leans; chances in `P.relic.carry`): **its value** always carries, but half the time it shrinks by 5% or 10% (even odds; rolled at End week, so the Unknown shows it). **One quality**, picked at random among its qualities, carries 25% at the reveal, its star whole or ½★ lower (even odds, never under 1★): it takes the place of the new relic's quality of the same kind, never the crafter's own Skill quality (a carried Skill quality then takes a free quality slot, or does not carry). **Its Type** does not carry (point 724: every skill leans a subtype, which decides the Type). Before the reveal the card and the Unknown write what may carry ("may carry from the Frost Cloak: one of Frost ★★ / Leadership ★ (25%) · value 300 (may shrink up to 10%)"); after it the relic stores what carried (♻️ on the quality), and the relic call is told, so the lore may mention it.
 - **Strength order:** the Skill notice, then the crafter's skill; a weaker lean of the same kind gives way.
 - **Made by and lore** (D-1181, point 718): the relic stores its crafter and material, shown as data in both UIs ("Made by <name>" with the face on the web, "Material: <relic>"). Its lore is the AI's alone: the relic call is given the crafter's name, one of its memories and the material, and writes a RimWorld-style art text of the piece. With the AI off a crafted relic has no lore.
 - **Effectiveness and toggles** raise only that ticket's rarity: Polishing Balm (salve, T2), Blessed Wash (holy water, T3), Curio Cabinets (luxury furniture, T4); gold levels at T4 as any building.
-- **Notices:** the **Type notice** (T1) and the **Skill notice** (T2) a Skill quality; each free, Likely (80%, `P.relic.noticeStrength`), on the Reliquary's own tickets, winning over a dealt lean of its kind (D-1181: the Skill notice also sets the Artisan's skill). D-1182 (D-1103 point 724, the designer: "(i.e., betwen literature or art)"): the Type notice names only one of the Types the crafting skill's subtypes cover (Leadership: Literature or Artwork; Cooking: Metalwork, Literature or Baubles; a one-Type skill such as Smithing has nothing to pick), and narrows the subtype lean to that Type's subtypes (Cooking named Metalwork: Cookware or Tableware). A named Type the crafting skill does not cover (the crafter or the Skill notice changed it) lapses: the card says so and the skill's own leans apply. No Style, Sharp or Exact notice.
+- **Notices:** the **Type notice** (T1) and the **Skill notice** (T2) a Skill quality; each free, Likely (80%, `P.relic.noticeStrength`), on the Reliquary's own tickets, winning over a dealt lean of its kind (D-1181: the Skill notice also sets the Artisan's skill). D-1182 (D-1103 point 724, the designer: "(i.e., betwen literature or art)"): the Type notice names only one of the Types the crafting skill's subtypes cover (D-1183's table: Leadership: Literature, Artwork or Clothing; Cooking: Metalwork, Baubles or Literature; every skill has three or more), and narrows the subtype lean to that Type's subtypes (Smithing named Clothing: Boots or Gloves). A named Type the crafting skill does not cover (the crafter or the Skill notice changed it) lapses: the card says so and the skill's own leans apply. No Style, Sharp or Exact notice.
 - **The Relic menu** (screen `relics`, both UIs): building the Reliquary opens it. Every relic action happens there: give, take off, swap (giving over a held one sends it back to the stock; a relic another unit holds moves), sell, reveal relic Unknowns. Picking a unit sorts every relic it does not hold by the effect it would give it (its power: the stars that land on it, x Value's bonus and the Type fit). The building, room, cell and unit screens show a unit's relic read only, with a link to the menu.
 - **The Relic menu gamified** (D-1182, D-1103 point 722: "do amke the relic ui gameified and good to use"): the company as portraits, each with a relic socket under the face (the relic's Type picture, stars and ⚡ power; a green ring on the right Type, an orange dashed one and "½" on the wrong Type; ⏳ wk N while it waits; empty, the wanted Type's silhouette); a shelf of relic tiles (big Type picture, star row, Value coins, quality icons with their names, Made by, its best unit); Type filter chips and a sort (best for the picked unit, star, value). Picking a unit lights the tiles that fit (green, orange dashed at half), writes each tile's ⚡ power and its change against the unit's relic now, and lights the qualities that land. Drag a tile onto a socket to give it (a click on Give still works); while a tile is dragged each socket writes its change. Sell and ♻️ Sacrifice sit on a tile, and a stock tile drops on the material slot. A give pops the socket. Every number is on the surface. The text UI keeps its lines and choices (no new action).
 

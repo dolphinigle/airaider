@@ -51,6 +51,8 @@ The designer reworked D-1181's material and the crafter's leans (D-1103 points 7
   | Leadership | Map, Tapestry |
   | Negotiation | Valuables, Accessory |
 
+  Amended by D-1183 (D-1103 points 725-727): the designer's final table replaces this one and the new Metalwork subtypes below.
+
 - **Three new Metalwork subtypes** (point 723):
   - **Gear:** whetstones, oils, straps, belts.
   - **Ammunition:** arrows, bolts, quivers.
