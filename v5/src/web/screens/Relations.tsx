@@ -28,14 +28,3 @@ export function Relations({ s, id }: { s: GameState; id: string }) {
   );
 }
 
-/** The week's "In the company" lines on the report (the relationship notices since the last report). */
-export function CompanyNews({ s }: { s: GameState }) {
-  const lines = s.report?.company ?? [];
-  if (!lines.length) return null;
-  return (
-    <div className="chr-mem" data-testid="report-company">
-      <h3 className="chr-h">In the company</h3>
-      <ul className="chr-list">{lines.map((l, i) => <li key={i} className="chr-row"><span className="chr-text">{l}</span></li>)}</ul>
-    </div>
-  );
-}

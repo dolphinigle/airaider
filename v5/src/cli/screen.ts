@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelNote, levelSummary, graceView, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
+import { NEED_OF, P, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelSummary, graceView, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, sectionLines, topBar } from '../engine/index';
 import { BATTLE_ITEMS, BUILDINGS, JOBS } from '../engine/data';
 import { calendarLines, conditionLines, factionLines, mapLines, nextThreat, paperLines, questRoute } from '../engine/index';
 /** D-1146: where the week's squad went (the report's quest line; the run stays on the state until next week's board). */
@@ -89,26 +89,24 @@ function resultLine(s: GameState): string {
 
 /**
  * D-0540: the GUI's 'XP this week' strip: a line per unit that gained XP or holds a full bar (a thrall only when it gained), with
- * what it did, its bar and the level marker (levelNote), then the week's skill level-ups (D-0543). The comments are the report's one dialogue block
- * (reportTalk, D-0590). D-0544: one line per automatic level-up first ('Ines Ashford: level 4 → 5').
+ * what it did and its bar, then the week's skill XP (D-1020). D-1180: the level-ups, the held level-ups and the skill-ups are written out
+ * in the Level ups and Skill ups sections with the comments (sectionLines).
  */
 const DID: Record<string, string> = { quest: 'quest', work: 'worked', lesson: 'lesson', patient: 'patient', loan: 'on loan', idle: 'no Job' };
 function xpLines(s: GameState): string[] {
   const r = s.report!, xp = r.xp;
   if (!xp) return [];
-  const say = new Set((r.notes ?? []).map(c => c.unit)), ups = r.skillUps ?? [];
+  const ups = r.skillUps ?? [];
   const rows = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => {
     const x = xp[m.id];
-    if (!x || !(x.got > 0 || x.leveled || say.has(m.id) || (!m.thrall && x.need != null && x.after >= x.need))) return [];
-    const n = levelNote(s, m);
-    return [`    ${m.name} +${x.got} skill XP (top skill ${Math.round(x.after)}${x.need != null ? `/${x.need}` : ''}; ${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''})${n.state === 'held' ? ` HELD: ${n.line}` : ''}`];
+    if (!x || !(x.got > 0 || x.leveled || (!m.thrall && x.need != null && x.after >= x.need))) return [];
+    return [`    ${m.name} +${x.got} skill XP (top skill ${Math.round(x.after)}${x.need != null ? `/${x.need}` : ''}; ${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''})`];
   });
-  // D-0544: the automatic level-ups, one line each
-  const lvRows = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => { const lv = xp[m.id]?.leveled; return lv ? [`  ⤒ ${m.name}: level ${lv.from} → ${lv.to}`] : []; });
+  // D-0544, D-1180: the level-ups, the held and the skill-ups are the Level ups and Skill ups sections (sectionLines)
   // D-1020 (D-0543's level-ups marked in it): every skill trained this week, by unit, with what the unit did
   const did = (id: string): string => { const x = xp[id]; return x ? `${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''}` : ''; };
   const skillRows = r.skillXp?.length ? skillXpLines(s, `SKILL XP this week${ups.length ? ` (▲ ${ups.length} skill level-up${ups.length === 1 ? '' : 's'})` : ''}:`, undefined, did) : [];
-  return [...(rows.length || lvRows.length ? [`  XP this week:${lvRows.length ? ` ⤒ ${lvRows.length} levelled up` : ''}`, ...lvRows, ...rows] : []), ...skillRows];
+  return [...(rows.length ? ['  XP this week:', ...rows] : []), ...skillRows];
 }
 
 const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
@@ -124,16 +122,14 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
       ...(r.events?.length ? [`  Events this week: ${r.events.join(', ')}`] : []),
       ...(innResult(s) ? [`  ${innResult(s)!.line}${innResult(s)!.came.map(t => ` [${ticketShown(t)}]`).join('')}`] : []), // the Inn's result (the designer's note)
       ...xpLines(s),
-      ...reportTalk(r).map(t => `  ${t.about === 'held' ? '! ' : ''}"${t.line}" (${unitName(s, t.unit)}${t.face ? `, ${t.face}` : ''}${t.why ? `: ${t.why}` : ''})`), // D-0590: one dialogue block, the reason after the name; D-0607: a held level-up marked "!"
-      ...(r.company?.length ? ['  In the company:', ...r.company.map(l => `    ${l}`)] : []), // D-1123: the relationship notices since the last report
-      ...(r.heldMore?.length ? [`  ! ${r.heldMore.length} more held by Morale: ${r.heldMore.map(id => unitName(s, id)).join(', ')}`] : []), // D-0607: past the two who speak
+      ...sectionLines(s, r), // D-1180: the topic sections, each its facts then its comments ("Name: line"); D-0607: a held level-up marked "!"; D-1123: the relationship notices in The company
       ...r.work.map(w => `  ${unitName(s, w.unit)} (${roles(w.building) > 1 ? `${w.job} @ ${w.building}` : w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
       ...(decayText(r.decay) ? [`  ${decayText(r.decay)}`] : []), // D-0790
       ...(r.net ? [`  Stock this week: ${Object.entries(r.net).filter(([g, n]) => Math.abs(n) >= 0.05 && Math.abs(n + (r.decay?.goods[g] ?? 0)) >= 0.05).sort((a, b) => a[1] - b[1]).map(([g, n]) => `${g} ${n > 0 ? '+' : '−'}${r1(Math.abs(n))}`).join(', ') || 'no change'}`] : []),
       `  Morale: ${r.morale.map(m => `${unitName(s, m.unit)} ${moraleArrowText(m.before, m.after)} (Lv${m.level})`).join(', ')}`,
       `  Wages ${r.wages}${r.treatment ? ` · Treatment ${r.treatment}` : ''} · Prestige ${r.prestige.held} (${r.prestige.inUse} in use, ${r.prestige.held - r.prestige.inUse} free)`,
-      ...r.lines.map(l => '  ' + l),
+      ...r.lines.filter(l => !/^Prestige \d+ reached: /.test(l) && !/ LEFT: \w+ was short /.test(l)).map(l => '  ' + l), // D-1180: a rung paid is the Prestige section, a hunger leave The company's
     ];
   },
 };

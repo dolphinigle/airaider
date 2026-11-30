@@ -149,7 +149,8 @@ export interface WeekReport {
   lines: string[];                       // anything else worth a line (level-ups ready, deaths, Inn recruits …)
   events?: string[];                     // D-0406: the titles of this week's events (absent on an old save's report)
   xp?: Record<string, ReportXp>;         // D-0540: each merc's and thrall's week, by unit id (absent on an old save's report)
-  notes?: ReportNote[];                  // D-0600: the week's speakers: up to two held mercs first (D-0607), then the 2–3 most notable things, each with its speaker (flavor only, D-0467)
+  notes?: ReportNote[];                  // D-0600, D-1180: the week's speakers, each in its topic section (week/notes.ts; flavor only, D-0467)
+  topics?: Partial<Record<ReportTopic, TopicFact[]>>; // D-1180: what happened this week, by topic, written out (week/topics.ts): each section's facts, shown above its comments
   heldMore?: string[];                   // D-0607: the held mercs past the two who speak (unit ids): one compact red line under the dialogue
   skillUps?: ReportSkillUp[];            // D-0543: each skill a merc or thrall raised this week (from the week's skillUp events)
   skillXp?: ReportSkillXp[];             // D-1020: each skill a merc or thrall trained this week, or tried to (from the week's skillXp events)
@@ -180,7 +181,12 @@ export type NoteKind = 'death' | 'left' | 'leveled' | 'held' | 'hurt' | 'rung' |
   | 'healed'; // D-0642: an injury healed this week
 /** D-0600: one of the week's notable things and who speaks of it: `why` in plain words, no numbers (the reason beside the bubble and the
  *  AI's `about`), its rank (higher first) and the stock line said with the AI off or until its reply lands. */
-export interface ReportNote { unit: string; kind: NoteKind; why: string; rank: number; line: string }
+export interface ReportNote { unit: string; kind: NoteKind; why: string; rank: number; line: string; topic?: ReportTopic } // topic: D-1180, the section it sits in (absent: TOPIC_OF its kind)
+/** D-1180 (D-1103 point 714): the report's topic sections, in screen order (week/topics.ts TOPICS). */
+export type ReportTopic = 'level' | 'skill' | 'prestige' | 'quest' | 'work' | 'needs' | 'company' | 'base';
+/** D-1180: one thing that happened this week, written out to read on its own (both UIs print `text`); `unit` the merc it is about
+ *  (the web's small face), `skill` its skill's icon; tone: good news, bad news (the loud red), or a warning. */
+export interface TopicFact { icon: string; text: string; tone?: 'good' | 'bad' | 'warn'; unit?: string; skill?: string }
 /** D-0540: a unit's merc XP this week (weeklyXp's `got`: 0 with the bar full or frozen), its bar before and after and the next level's need. */
 export interface ReportXp {
   got: number; before: number; after: number; need: number | null; did: ReportDid; at?: string;

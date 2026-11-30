@@ -1,0 +1,168 @@
+// D-1180 (D-1103 point 714; the designer: "there are sections to level up, skill xp up, new prestige reached, and idle work etc. Mercs
+// should COMMENT on context ... reading currently hard because have to see "hwy does the merc ay that""; then: each card first says
+// plainly what happened, then holds the comments: "the dialogue is not the content"). The week report's talk in topic sections: each
+// section's facts, written out to read on their own, built once as the week resolves and stored on the report (WeekReport.topics),
+// then the comments of the mercs it concerns (the week's notes, week/notes.ts, in their topic). A section shows when it has a fact or
+// a comment, so a card stands even when nobody speaks of it. Both UIs print the same (reportSections). Read only: no rule, no rng.
+import { P } from '../params';
+import type { GameEvent, GameState, Merc, ReportTopic, TopicFact, WeekReport } from '../types';
+import { BUILDINGS, RUNG_GLYPH } from '../data';
+import { hungerStatus, levelTable, unitStar } from '../roster';
+import { ticketShown } from '../roster/tickets';
+import { activeDefs } from '../events/read';
+import { isHalt, seasonAt } from '../calendar';
+import { nextRung, rungsPaid, standingAt } from '../base/ladder';
+import { mpText } from '../base/manpower';
+import { moraleLevelFor } from '../base/week';
+import { reportTalk, type ReportTalk } from '../quest/dialogue';
+import { allUnits, round1 } from '../util';
+import { levelGain, levelSummary } from './views';
+import { homecoming } from './homecoming';
+import { TOPIC_OF } from './notes';
+
+/** The sections in screen order, each with its icon and title. */
+export const TOPICS: { topic: ReportTopic; icon: string; title: string }[] = [
+  { topic: 'level', icon: '⤒', title: 'Level ups' },
+  { topic: 'skill', icon: '📈', title: 'Skill ups' },
+  { topic: 'prestige', icon: '◆', title: 'Prestige' },
+  { topic: 'quest', icon: '⚔', title: 'The quest' },
+  { topic: 'work', icon: '⚒️', title: 'Work and rest' },
+  { topic: 'needs', icon: '🍞', title: 'Needs and stock' },
+  { topic: 'company', icon: '👥', title: 'The company' },
+  { topic: 'base', icon: '🏠', title: 'Around the base' },
+];
+
+const OUTCOME: Record<string, string> = { win: 'Won', retreat: 'Retreated from', wipe: 'Wiped out on', failed: 'Failed' };
+const LEFT: Record<string, string> = { hunger: 'went hungry too long', thirst: 'went thirsty too long', dismissed: 'was dismissed', sold: 'was sold', escaped: 'escaped' };
+const EPS = 1e-9;
+
+/** The week's facts by topic, as resolveWeek has them (after the level-ups, the rungs paid and the needs): `away` the squad, `evs`
+ *  this week's resolution events. Each fact is a whole sentence with its unit's name; numbers are facts, never the AI's. */
+export function weekTopics(s: GameState, r: WeekReport, away: string[], evs: GameEvent[]): Partial<Record<ReportTopic, TopicFact[]>> {
+  const out: Partial<Record<ReportTopic, TopicFact[]>> = {};
+  const add = (t: ReportTopic, f: TopicFact): void => { (out[t] ??= []).push(f); };
+  const units = allUnits(s), name = (m: Merc): string => m.name, ups = r.skillUps ?? [];
+  const word = (m: Merc): string => (m.thrall ? 'Terror' : 'Morale');
+
+  // Level ups: who levelled (the skill that took it there, the HP and Power it gave), who Morale holds (D-0607's red), who Morale demoted
+  for (const m of units) {
+    const lv = r.xp?.[m.id]?.leveled;
+    if (!lv) continue;
+    const g = levelGain(s, m, lv.from), sk = ups.filter(u => u.unit === m.id).map(u => `${u.skill} ${u.from} → ${u.to}`);
+    const gain = [g.hp[1] !== g.hp[0] ? `❤ HP ${g.hp[0]} → ${g.hp[1]}` : '', !m.thrall && g.power[1] !== g.power[0] ? `⚔ Power ${round1(g.power[0])} → ${round1(g.power[1])}` : ''].filter(Boolean);
+    add('level', { icon: '⤒', unit: m.id, tone: 'good', text: `${name(m)}: Lv ${lv.from} → ${lv.to}${sk.length ? ` (${sk.join(', ')})` : ''}${gain.length ? ` · ${gain.join(' · ')}` : ''}` });
+  }
+  for (const b of levelSummary(s).blocked) {
+    const m = units.find(x => x.id === b.id);
+    if (m) add('level', { icon: '🔒', unit: m.id, tone: 'bad', text: `${name(m)}: level-up held by ${word(m)} (Lv ${m.level + 1} needs ${round1(b.need)}, has ${round1(b.morale)})` });
+  }
+  for (const x of r.morale) {
+    const m = units.find(u => u.id === x.unit);
+    if (!m) continue;
+    const was = Math.min(m.level, moraleLevelFor(x.before, levelTable(m))), now = Math.min(m.level, moraleLevelFor(x.after, levelTable(m)));
+    if (now < was) add('level', { icon: '▼', unit: m.id, tone: 'bad', text: `${name(m)}: ${word(m)} fell to ${round1(x.after)}, too low for Lv ${was}; works at Lv ${now} until it rises` });
+  }
+
+  // Skill ups
+  for (const u of ups) {
+    const m = units.find(x => x.id === u.unit);
+    if (m) add('skill', { icon: '⤒', unit: m.id, skill: u.skill, tone: 'good', text: `${name(m)}: ${u.skill} ${u.from} → ${u.to}` });
+  }
+
+  // Prestige: each rung paid with its standing (a new one or still the same), the manpower limit and the reward; then the next rung
+  const rungs = r.rungs ?? [], paid = rungsPaid(s), miles = evs.filter((e): e is Extract<GameEvent, { t: 'prestige' }> => e.t === 'prestige' && !!e.milestone);
+  let i = 0;
+  for (const e of miles) {
+    const g = e.rung;
+    if (!g) { add('prestige', { icon: '🎁', tone: 'good', text: `◆ ${e.text.replace(/^Prestige /, '')}` }); continue; } // a box rung: its own line
+    const k = paid - (rungs.length - 1 - i++), st = standingAt(k), fresh = st.index > standingAt(k - 1).index;
+    const parts = [fresh ? `a new standing, ${st.name}` : `still ${st.name}`, g.limit != null ? `the manpower limit rises to ${mpText(g.limit)}` : '', `reward: ${g.reward}${g.detail ? ` (${g.detail})` : ''}`].filter(Boolean);
+    add('prestige', { icon: g.prize ? '🎁' : '◆', tone: 'good', text: `◆ ${g.at} reached: ${parts.join('; ')}` });
+  }
+  if (miles.length) { const nx = nextRung(s); add('prestige', { icon: '▸', text: `Next: ◆ ${nx.at}, ${nx.reward} (${round1(nx.left)} to go)` }); }
+
+  // The quest: the result and its pay, the finds, the MVP, who came home hurt
+  const run = away.length ? s.quest.run : null;
+  if (run?.result) {
+    const gold = run.paid ?? run.banked.gold;
+    add('quest', { icon: '⚔', tone: run.result === 'win' ? 'good' : 'bad', text: `${OUTCOME[run.result] ?? 'Came back from'} ${run.quest.title}${gold > 0 ? `: +${gold} 🪙` : ''}` });
+    for (const t of run.banked.tickets) add('quest', { icon: RUNG_GLYPH[t.kind] ?? '❔', tone: 'good', text: `Found: ${ticketShown(t)}` });
+    const mvp = homecoming(s, run).find(c => c.badges.some(b => b.kind === 'mvp'));
+    if (mvp) add('quest', { icon: '👑', unit: mvp.present ? mvp.unit : undefined, text: `MVP: ${mvp.name} (${mvp.part.charAt(0).toLowerCase()}${mvp.part.slice(1)})` });
+  }
+  for (const m of s.roster.mercs) for (const i of m.injuries.filter(x => x.week === s.week)) add('quest', { icon: '🩹', unit: m.id, tone: 'bad', text: `${name(m)} came home hurt: ${i.name}` });
+
+  // Work and rest: no Job, the buildings whose work made nothing, the patients and who healed
+  for (const m of units) if (r.xp?.[m.id]?.did === 'idle') add('work', { icon: '💤', unit: m.id, tone: 'warn', text: `${name(m)} has no Job this week.` });
+  const byB = new Map<string, typeof r.work>();
+  for (const w of r.work) byB.set(w.building, [...(byB.get(w.building) ?? []), w]);
+  for (const [b, ws] of byB) {
+    const cat = BUILDINGS[b]?.category, made = ws.some(w => Object.values(w.made).some(n => n > 0.05));
+    if (made || ws.some(w => w.note) || (cat !== 'Gatherers' && cat !== 'Workshops')) continue;
+    add('work', { icon: '⚠', tone: 'warn', text: isHalt(s, r.week) && P.calendar.haltBuildings.includes(b) ? `The ${b} gathered nothing: no food grows in winter.` : `The ${b} made nothing: no ticked good it can make now.` });
+  }
+  for (const w of r.work.filter(x => x.note === 'patient')) {
+    const m = units.find(x => x.id === w.unit), n = m?.injuries.length ?? 0;
+    if (m) add('work', { icon: '🛌', unit: m.id, text: `${name(m)} rested in the ${w.building}${n ? ` (${n} ${n > 1 ? 'injuries' : 'injury'} left)` : ''}.` });
+  }
+  for (const e of evs) if (e.t === 'injury' && e.healed) { const m = units.find(x => x.id === e.unit); if (m) add('work', { icon: '💚', unit: m.id, tone: 'good', text: `${name(m)} recovered from a ${e.injury.toLowerCase()}.` }); }
+
+  // Needs and stock: what ran out, each basic need left unmet and for whom, the hunger and thirst streaks, what runs out soon, the big Morale swings
+  const out0 = [...new Set(evs.flatMap(e => (e.t === 'shortage' ? [e.good.split('/')[0]!] : [])))];
+  for (const g of out0) add('needs', { icon: '⚠', tone: 'bad', text: `Out of ${g}.` });
+  const unmet = new Map<string, string[]>();
+  for (const m of s.roster.mercs) for (const n of m.unmet ?? []) unmet.set(n, [...(unmet.get(n) ?? []), m.name]);
+  for (const [n, who] of unmet) add('needs', { icon: '🍽', tone: 'bad', text: `${n} unmet for ${who.length} merc${who.length === 1 ? '' : 's'}: ${who.join(', ')}` });
+  for (const m of s.roster.mercs) for (const h of hungerStatus(m)) add('needs', { icon: h.need === 'Food' ? '🍞' : '💧', unit: m.id, tone: h.leaving ? 'bad' : 'warn', text: `${name(m)}: ${h.text}` });
+  for (const g of Object.keys(r.used).filter(g => !out0.includes(g) && (r.used[g] ?? 0) > 0 && (s.stock[g] ?? 0) > EPS && (r.net?.[g] ?? 0) < -EPS && (s.stock[g] ?? 0) / -(r.net![g]!) <= 2).sort()) {
+    add('needs', { icon: '⏳', tone: 'warn', text: `${g.charAt(0).toUpperCase()}${g.slice(1)} runs out in a week or two: ${round1(s.stock[g] ?? 0)} left, ${round1(-(r.net![g]!))} fewer a week.` });
+  }
+  for (const x of r.morale) {
+    const m = s.roster.mercs.find(u => u.id === x.unit);
+    if (m && m.joined !== s.week && Math.abs(x.after - x.before) >= P.ai.moraleSwing) add('needs', { icon: x.after > x.before ? '🙂' : '☹', unit: m.id, tone: x.after > x.before ? 'good' : 'bad', text: `${name(m)}: Morale ${round1(x.before)} → ${round1(x.after)}` });
+  }
+
+  // The company: who joined, who left, who was out on loan, a request finished, a find at the Inn or the Market, the relationship notices
+  for (const m of s.roster.mercs) if (m.joined === s.week) add('company', { icon: '👋', unit: m.id, tone: 'good', text: `${name(m)} joined the company (${unitStar(m)}★).` });
+  for (const f of s.roster.fallen.filter(x => x.week === s.week)) add('company', { icon: '🚪', tone: 'bad', text: `${f.name} left the company: ${LEFT[f.cause] ?? f.cause}.` });
+  for (const m of units) if (r.xp?.[m.id]?.did === 'loan') add('company', { icon: '🤝', unit: m.id, text: `${name(m)} was out on loan.` });
+  for (const o of (s.contracts?.offers ?? []).filter(o => o.status === 'done' && o.result)) add('company', { icon: '📜', tone: 'good', text: `Request done for ${o.client}: ${o.result}` });
+  for (const t of s.roster.tickets.filter(t => t.week === r.week && t.from === 'market')) add('company', { icon: RUNG_GLYPH[t.kind] ?? '❔', tone: 'good', text: `Bought at the Market: ${ticketShown(t)}` });
+  for (const l of r.company ?? []) add('company', { icon: '💬', text: l });
+
+  // Around the base: what was built, the week's event, the season's turn
+  for (const b of s.raised ?? []) add('base', { icon: '🔨', tone: 'good', text: `The ${b.building} was ${b.built ? 'built' : 'raised a tier'}.` });
+  const ev0 = activeDefs(s)[0];
+  if (ev0) add('base', { icon: '📣', text: `This week's event: ${ev0.title}. ${ev0.flavor}` });
+  const se = seasonAt(s, r.week);
+  if (se.week === 1 || se.week === se.weeks) add('base', { icon: '🍂', text: se.week === 1 ? `${se.name} has begun.` : `${se.name} is nearly over.` });
+  return out;
+}
+
+/** A section's key number counts these facts: the level-ups, the skill-ups, the rungs paid, the units with no Job, the needs gone bad. */
+const KEY: Partial<Record<ReportTopic, (f: TopicFact) => boolean>> = {
+  level: f => f.icon === '⤒', skill: () => true, prestige: f => f.icon !== '▸', work: f => f.icon === '💤', needs: f => f.tone === 'bad',
+};
+/** One topic section as both UIs show it: its icon, title, key number (KEY's count, null: none), the loud red
+ *  warning (a level-up held by Morale, D-0607), its facts, then its comments (face and bubble; flavor only, D-0467). */
+export interface ReportSection { topic: ReportTopic; icon: string; title: string; key: number | null; warn: boolean; facts: TopicFact[]; talk: ReportTalk[] }
+/** D-1180: the report's sections in order; a section with no fact and no comment is left out. */
+export function reportSections(r: WeekReport): ReportSection[] {
+  const talk = reportTalk(r), notes = r.notes ?? [];
+  return TOPICS.flatMap(({ topic, icon, title }) => {
+    const facts = r.topics?.[topic] ?? [], said = talk.filter((_, i) => (notes[i]?.topic ?? TOPIC_OF[notes[i]!.kind]) === topic);
+    if (!facts.length && !said.length) return [];
+    const key = facts.filter(f => KEY[topic]?.(f)).length;
+    return [{ topic, icon, title, key: key || null, warn: facts.some(f => f.icon === '🔒') || said.some(t => t.about === 'held'), facts, talk: said }];
+  });
+}
+
+/** D-1180: the text UI's sections: a heading per section with its count, its facts, then "Name: line" per comment. */
+export function sectionLines(s: GameState, r: WeekReport): string[] {
+  const nm = (id: string): string => allUnits(s).find(m => m.id === id)?.name ?? id;
+  return reportSections(r).flatMap(x => [
+    `  ${x.warn ? '! ' : ''}${x.icon} ${x.title.toUpperCase()}${x.key ? ` (${x.key})` : ''}`,
+    ...x.facts.map(f => `    ${f.tone === 'bad' ? '! ' : ''}${f.icon} ${f.text}`),
+    ...x.talk.map(t => `    ${t.about === 'held' ? '! ' : ''}${nm(t.unit)}: “${t.line}”${t.face ? ` (${t.face})` : ''}`),
+  ]);
+}

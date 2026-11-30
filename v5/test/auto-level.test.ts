@@ -43,7 +43,7 @@ describe('the level follows the top skill (D-1094 point 33)', () => {
     expect(xpBar(m).blocked).toBe(true);
   });
 
-  it('there is no level-up click; the text report prints one line per level-up', () => {
+  it('there is no level-up click; the text report\'s Level ups section prints one line per level-up (D-1180)', () => {
     const s = fed(), a = s.roster.mercs[0]!;
     laborer(s, a);
     s.phase = 'plan'; s.screen = { name: 'base' };
@@ -52,8 +52,8 @@ describe('the level follows the top skill (D-1094 point 33)', () => {
     expect(r.report!.xp![a.id]!.leveled).toEqual({ from: 1, to: 2 });
     expect(choices({ ...r, phase: 'plan', screen: { name: 'roster', from: 'base' } }).some(c => (c.cmd.t as string) === 'levelUp')).toBe(false);
     const text = renderScreen(r, choices(r));
-    expect(text).toContain(`${a.name}: level 1 → 2`);
-    expect(text).toContain('⤒ 1 levelled up');
+    expect(text).toContain(`⤒ ${a.name}: Lv 1 → 2`);
+    expect(text).toContain('⤒ LEVEL UPS (1)');
   });
 
   it('the XP bar is the top skill\'s bar', () => {

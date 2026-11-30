@@ -3,8 +3,10 @@
 // and stored on it (WeekReport.notes): who speaks of each, its rank and `why` in plain words. The stock lines and the AI's speakers
 // (text/ai.ts reportRequest) both read it, so the reason beside the bubble is the same either way (quest/dialogue.ts reportTalk).
 // D-0607: every merc whose level-up Morale holds speaks first, on top of the others. Dialogue only: no rule, no rng (hashed).
+// D-1180 (D-1103 point 714: "Mercs should COMMENT on context"): each note sits in a topic section (TOPIC_OF), under that section's facts
+// (week/topics.ts); more mercs speak, one per merc on a thing it was part of, P.ai.topicSpeakers a section and P.ai.reportMax in all.
 import { P } from '../params';
-import type { GameEvent, GameState, Merc, NoteKind, ReportNote, Ticket, WeekReport } from '../types';
+import type { GameEvent, GameState, Merc, NoteKind, ReportNote, ReportTopic, Ticket, WeekReport } from '../types';
 import { hungerStatus, moraleNeed, unitStar, xpBar } from '../roster';
 import { activeDefs } from '../events/read';
 import { seasonAt } from '../calendar';
@@ -21,8 +23,18 @@ const NOTE_RANK: Record<NoteKind, number> = {
   request: 54, newcomer: 50, built: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, season: 21, lesson: 20, loan: 18, patient: 16,
   idle: 12, work: 10, // D-0629, D-0630: shortage, runout, request, event, season (just above the plain weeks), rare
 };
-/** the plain weeks' top rank: a third speaker only when its note ranks above it */
+/** the plain weeks' top rank: a merc speaks a second time only of a note ranked above it */
 const PLAIN = NOTE_RANK.lesson;
+/** D-1180: the section a note's kind sits in (a find's own section by where it was found: the quest's, else the company's). The routine
+ *  work and lessons are the ungrouped banter, 'base' ("Around the base"). */
+export const TOPIC_OF: Record<NoteKind, ReportTopic> = {
+  leveled: 'level', held: 'level', demoted: 'level', skill: 'skill', rung: 'prestige',
+  win: 'quest', loss: 'quest', hurt: 'quest', rich: 'quest', death: 'quest', ticket: 'quest', rare: 'quest',
+  idle: 'work', patient: 'work', healed: 'work',
+  hungry: 'needs', shortage: 'needs', runout: 'needs', cheered: 'needs', sank: 'needs',
+  newcomer: 'company', left: 'company', loan: 'company', request: 'company',
+  built: 'base', event: 'base', season: 'base', work: 'base', lesson: 'base',
+};
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'pulled back from', wipe: 'barely lived through', failed: 'failed' };
 // E-0218 G (the designer: "dont mention "ticket" on dialogues etc."): a find in the player's words; the relic as the Unknowns screen names it
 const KIND_WORDS: Record<Ticket['kind'], string> = { recruit: 'potential recruit', captive: 'captive', relic: 'unidentified relic' };
@@ -39,7 +51,7 @@ const findWords = (kind: Ticket['kind'], star: number, verb = kind === 'captive'
 const an = (w: string): string => `${/^[aeiou]/i.test(w) ? 'an' : 'a'} ${w}`;
 
 /** a note before its speaker is chosen: one unit (its own week) or the units who may speak of it (the company's news), in hashed order */
-interface Raw { kind: NoteKind; why: string; who: string[]; big?: true } // big: D-0629, a big occasion several speak of
+interface Raw { kind: NoteKind; why: string; who: string[]; big?: true; topic?: ReportTopic } // big: D-0629, a big occasion several speak of; topic: D-1180, when not TOPIC_OF its kind
 
 /** The week's notes as resolveWeek has them (after the level-ups): `away` the squad, `evs` this week's resolution events. Sets
  *  r.heldMore: the held mercs past the P.ai.heldSpeakers who speak. */
@@ -68,11 +80,11 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
     if (m.joined === s.week) { // D-0630: and how talented the newcomer is; a rare talent met (not a starter) is the company's news too
       const st = unitStar(m);
       own(m, 'newcomer', `is new to the company this week, ${grade('recruit', st) === 'a rare talent' ? 'a rare talent' : grade('recruit', st)}`);
-      if (rare(st) && m.ticket) raw.push({ kind: 'rare', why: `saw ${m.name} join, a rare talent`, who: all.filter(id => id !== m.id) });
+      if (rare(st) && m.ticket) raw.push({ kind: 'rare', why: `saw ${m.name} join, a rare talent`, who: all.filter(id => id !== m.id), topic: 'company' });
     }
     const short = hungerStatus(m)[0]?.need ?? m.unmet?.[0];
     if (short) own(m, 'hungry', `went without ${short.toLowerCase()}`);
-    const mo = r.morale.find(y => y.unit === m.id);
+    const mo = m.joined === s.week ? undefined : r.morale.find(y => y.unit === m.id); // D-1180: a newcomer had no Morale before this week
     if (mo && mo.after - mo.before >= P.ai.moraleSwing) own(m, 'cheered', 'is in better spirits');
     if (mo && mo.before - mo.after >= P.ai.moraleSwing) own(m, 'sank', 'is in low spirits');
     // D-1101 point 4 (the designer: "end of week: add comment when a merc level is lowered to due morale dropping low"): the level its
@@ -101,12 +113,12 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   }
   // D-0630: finds met at the Inn or bought at the Market this week (a quest's are above)
   const shop = s.roster.tickets.filter(t => t.week === r.week && (t.from === 'inn' || t.from === 'market')).sort((a, b) => b.star - a.star)[0];
-  if (shop && shop.star >= 3) raw.push({ kind: rare(shop.star) ? 'rare' : 'ticket', why: `${findWords(shop.kind, shop.star, shop.from === 'inn' ? 'heard of' : 'bought')} ${shop.from === 'inn' ? 'at the Inn' : 'at the Market'}`, who: all });
+  if (shop && shop.star >= 3) raw.push({ kind: rare(shop.star) ? 'rare' : 'ticket', why: `${findWords(shop.kind, shop.star, shop.from === 'inn' ? 'heard of' : 'bought')} ${shop.from === 'inn' ? 'at the Inn' : 'at the Market'}`, who: all, topic: 'company' });
   // D-0629: a good the base needed ran out; D-0630: one that runs out in a week or two at this week's use and making
   const out = [...new Set(evs.flatMap(e => (e.t === 'shortage' ? [e.good.split('/')[0]!] : [])))][0];
   if (out) raw.push({ kind: 'shortage', why: `saw the company run out of ${out}`, who: all });
   const soon = Object.keys(r.used).filter(g => g !== out && (r.used[g] ?? 0) > 0 && (s.stock[g] ?? 0) > 1e-9 && (r.net?.[g] ?? 0) < -1e-9 && (s.stock[g] ?? 0) / -(r.net![g]!) <= 2).sort()[0];
-  if (soon) raw.push({ kind: 'runout', why: `saw the ${soon} will run out in a week or two`, who: all });
+  if (soon) raw.push({ kind: 'runout', why: `saw the ${soon} running low` /* D-1180: no count word for the AI ("a week or two"); the fact says when */, who: all });
   // D-0629: a request (contract) finished this week
   const done = (s.contracts?.offers ?? []).find(o => o.status === 'done' && o.result);
   if (done) raw.push({ kind: 'request', why: `saw the company finish a request for ${done.client}`, who: all });
@@ -122,42 +134,45 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   return notes;
 }
 
+/** D-1180: the sections in screen order (week/topics.ts TOPICS has their titles); the notes come out in it, so the AI's speakers do too */
+const ORDER: ReportTopic[] = ['level', 'skill', 'prestige', 'quest', 'work', 'needs', 'company', 'base'];
+
 /**
- * The speakers: the held mercs first (D-0607; at most P.ai.heldSpeakers, the closest to their next level's Morale need, the rest
- * returned as heldMore), then the most notable notes, two always and a third only above the plain weeks; a unit speaks once and a
- * kind is spoken of once (never two on the same thing). Ties by hash. Each gets its stock line.
+ * The speakers. D-0607, D-0640: at most P.ai.heldSpeakers held mercs (the closest to their next level's Morale need; the rest returned as
+ * heldMore, and every held merc is a fact of the Level ups section). D-1180: then the notes, most notable first, each merc's own note
+ * spoken by it and the company's news by one merc who was there (a big occasion by up to P.ai.bigSpeakers, D-0629, D-0782); first
+ * every merc's most notable note, then a second note of a merc that already spoke (above the plain weeks only). A merc speaks once a
+ * section, a section holds P.ai.topicSpeakers bubbles, the report P.ai.reportMax. Ties by hash. Each gets its stock line; the notes
+ * come out by section (ORDER), the most notable first within it.
  */
 function pickNotes(s: GameState, week: number, raw: Raw[]): { notes: ReportNote[]; heldMore: string[] } {
   const tie = (n: Raw): number => hash(`${s.seed}:${week}:${n.kind}:${n.who[0] ?? ''}:${n.why}`);
   const sorted = [...raw].sort((a, b) => NOTE_RANK[b.kind] - NOTE_RANK[a.kind] || tie(a) - tie(b));
-  const used = new Set<string>(), kinds = new Set<NoteKind>(), lines = new Set<string>(), out: ReportNote[] = [];
+  const topic = (n: Raw): ReportTopic => n.topic ?? TOPIC_OF[n.kind];
+  const lines = new Set<string>(), out: ReportNote[] = [], spoke = new Map<string, number>(), inTopic = new Set<string>(), perTopic = new Map<ReportTopic, number>(), got = new Map<Raw, number>();
+  const room = (n: Raw): boolean => out.length < P.ai.reportMax && (perTopic.get(topic(n)) ?? 0) < P.ai.topicSpeakers;
   const take = (n: Raw, unit: string): void => {
-    const line = reportComment(s.seed, week, unit, n.kind, lines);
-    used.add(unit); lines.add(line); kinds.add(n.kind);
-    out.push({ unit, kind: n.kind, why: n.why, rank: NOTE_RANK[n.kind], line });
+    const line = reportComment(s.seed, week, unit, n.kind, lines), t = topic(n);
+    lines.add(line); spoke.set(unit, (spoke.get(unit) ?? 0) + 1); inTopic.add(`${t}:${unit}`); perTopic.set(t, (perTopic.get(t) ?? 0) + 1); got.set(n, (got.get(n) ?? 0) + 1);
+    out.push({ unit, kind: n.kind, why: n.why, rank: NOTE_RANK[n.kind], line, topic: t });
   };
   const gap = (id: string): number => { const m = findMerc(s, id); return m ? moraleNeed(m, m.level + 1) - m.morale : Infinity; };
   const held = sorted.filter(n => n.kind === 'held').sort((a, b) => gap(a.who[0]!) - gap(b.who[0]!) || tie(a) - tie(b));
   for (const n of held.slice(0, P.ai.heldSpeakers)) take(n, n.who[0]!);
   const heldMore = held.slice(P.ai.heldSpeakers).map(n => n.who[0]!);
-  // D-0663 (the designer saw three speak of a new standing): a held merc past the speaker is named on the red line and may still speak of
-  // the week's other news; barring them left a big occasion with too few voices in a company with many held mercs
-  const [min, max] = P.ai.reportSpeakers as [number, number];
-  let others = 0;
-  // D-0629, D-0782: a big occasion (a death, a Prestige rung), the most notable first: up to P.ai.bigSpeakers speak of it, talking together;
-  // the other notes share the room left (P.ai.reportMax bubbles in all, the held mercs included)
-  const big = sorted.find(n => n.big);
-  if (big) {
-    for (const unit of big.who.filter(id => !used.has(id)).slice(0, Math.min(P.ai.bigSpeakers, P.ai.reportMax - out.length))) take(big, unit);
-    others = 1;
+  // D-0663: a held merc past the speaker is a fact of the Level ups section and may still speak of the week's other news
+  const rest = sorted.filter(n => n.kind !== 'held');
+  for (const pass of [0, 1]) {
+    for (const n of rest) {
+      if (pass === 1 && NOTE_RANK[n.kind] <= PLAIN) continue;
+      const want = n.big ? P.ai.bigSpeakers : 1;
+      for (const unit of n.who) {
+        if ((got.get(n) ?? 0) >= want || !room(n)) break;
+        if ((spoke.get(unit) ?? 0) !== pass || inTopic.has(`${topic(n)}:${unit}`)) continue;
+        take(n, unit);
+      }
+    }
   }
-  for (const n of sorted) {
-    if (out.length >= P.ai.reportMax || others >= max || (others >= min && NOTE_RANK[n.kind] <= PLAIN)) break;
-    if (n.kind === 'held' || kinds.has(n.kind)) continue;
-    const unit = n.who.find(id => !used.has(id));
-    if (!unit) continue;
-    take(n, unit);
-    others++;
-  }
-  return { notes: out, heldMore };
+  const at = (n: ReportNote): number => ORDER.indexOf(n.topic ?? TOPIC_OF[n.kind]);
+  return { notes: out.map((n, i) => ({ n, i })).sort((a, b) => at(a.n) - at(b.n) || a.i - b.i).map(x => x.n), heldMore };
 }

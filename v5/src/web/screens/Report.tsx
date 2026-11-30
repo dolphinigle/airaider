@@ -2,18 +2,19 @@
 // chip; three tiles (🪙 the new gold amount with the week's change, D-0590, ◆ the Prestige gauge from prestigeBar with its change, 🙂 the mercs' mean Morale with its
 // change and '▲N can level' from levelSummary; ⛓ Terror as a fourth when thralls exist); each good's overall plus or minus
 // this week (report.net: the stock before and after the week resolved); alerts as face
-// chips (level-ups, hunger and thirst streaks); one dialogue section (Talk, D-0590: large faces, the reason at the right); the week at the
+// D-1180: the topic sections (Sections: Level ups, Skill ups, Prestige, The quest, Work and rest, Needs and stock, The company, Around the
+// base), each its facts written out, then the comments of the mercs it concerns (large faces, bubbles; the hunger alerts and the
+// company's notices fold into them); the week at the
 // base (D-0783, D-0786: up to 12 small animated scenes, each unit's most notable fact of the week: hurt this week, levelled up or can
 // level, a skill up, joined, back from the quest, healing, training, serving a need, at work with what it made, on loan, no Job); then the work as building tiles (art, worker faces, output chips). Per-merc Morale is in a Drawer.
-// D-0540: 'XP this week', a face per unit with its XP gained and bar; D-0543: a chip per skill
-// level-up under the face and a '⤒ N skill level-ups' headline chip.
+// D-0540: 'XP this week', a face per unit with its XP gained and bar (D-1180: the level-ups and skill-ups are written out in their sections).
 // Everything is read from s.report (the engine wrote it when the week resolved), the week's history lines and engine reads.
 
 import { useState, type ReactNode } from 'react';
 import { faceKey, useSpeakOnShow } from '../voice';
 import type { GameState, Merc, ReportSkillUp, RungPaid, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, reportTalk, rungsPaid, standingAt, questRoute, type PrestigeBar } from '../../engine/index';
+import { NEED_OF, P, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, reportSections, rungsPaid, standingAt, questRoute, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
@@ -33,7 +34,6 @@ import type { ScreenProps } from './props';
 import './results.css';
 import { SkillIcon } from '../SkillIcon';
 import { SkillXpBlock } from './SkillXpBlock';
-import { CompanyNews } from './Relations';
 
 /** The week's quest, as it ended (the engine's run result). */
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'retreated', wipe: 'wiped out', failed: 'failed' };
@@ -221,35 +221,13 @@ function MoraleList({ s }: { s: GameState }) {
   );
 }
 
-/** Face chips for what needs a look: who can level, who is going hungry or thirsty (the rule in the tip). */
-function Alerts({ s }: { s: GameState }) {
-  const ready = levelSummary(s).ready.map(id => unitById(s, id)).filter((m): m is Merc => !!m);
-  const hungry = s.roster.mercs.flatMap(m => hungerStatus(m).map(h => ({ m, h })));
-  if (!ready.length && !hungry.length) return null;
-  return (
-    <div className="wr-alerts" data-testid="alerts">
-      {ready.map(m => (
-        <span key={m.id} className="wr-face lv" {...tip([m.name, 'can level up'])}>
-          <PortraitCard m={m} size="xs" level={false} badges={[{ kind: 'level', tip: ['Can level up'] }]} tip={[m.name, 'can level up']} />
-        </span>
-      ))}
-      {hungry.map(({ m, h }) => (
-        <span key={`${m.id}${h.need}`} className={`wr-face ${h.leaving ? 'bad' : 'warn'}`} {...tip([m.name, h.text])}>
-          <PortraitCard m={m} size="xs" level={false} badges={[{ kind: h.need === 'Food' ? 'hungry' : 'thirsty', n: h.streak, tip: [h.text] }]} tip={[m.name, h.text]} />
-          <span className="wr-ft">{h.need === 'Food' ? 'Hungry' : 'Thirsty'} {h.streak}/{P.food.leaveAt}</span>
-        </span>
-      ))}
-    </div>
-  );
-}
-
 /** What the unit did this week, for the face's tip (D-0540). */
 const DID: Record<string, string> = { quest: 'on the quest', work: 'worked', lesson: 'a lesson', patient: 'resting in the Infirmary', loan: 'on loan', idle: 'no Job' };
 
 /**
  * D-0540: 'XP this week': a face per merc that gained XP or holds a full bar (a thrall only when it gained), '+N' and its XP bar
- * (this week's gain in green) and the level-up marker (levelNote: ready, or held by Morale). The comments are in Talk below (D-0590). D-0544: a unit that levelled at the week's end glows with '⤒ Lv 4 → 5', and the
- * headline counts them.
+ * (this week's gain in green); a unit that levelled at the week's end glows (D-0544). D-1180: its level-up, a held one and its skill-ups
+ * are written out in the Level ups and Skill ups sections (Sections), with the comments.
  */
 function XpStrip({ s }: { s: GameState }) {
   const r = s.report!, xp = r.xp;
@@ -257,13 +235,9 @@ function XpStrip({ s }: { s: GameState }) {
   const ups = r.skillUps ?? [];
   const units = [...s.roster.mercs, ...s.roster.thralls].filter(m => { const x = xp[m.id]; return x && (x.got > 0 || x.leveled || ups.some(u => u.unit === m.id) || (!m.thrall && x.need != null && x.after >= x.need)); });
   if (!units.length) return null;
-  const nLv = units.filter(m => xp[m.id]!.leveled).length;
   return (
     <div className="wr-xp" data-testid="xp-strip">
-      <span className="wr-xp-h" {...tip(['XP this week', "each unit's XP gained and its bar toward the next level"])}>XP this week
-        {ups.length > 0 && <span data-testid="skill-ups"><Chip size="sm" icon="⤒" text={`${ups.length} skill level-up${ups.length === 1 ? '' : 's'}`} tone="ok" tip={['Skill level-ups this week', ...ups.map(u => `${unitById(s, u.unit)?.name ?? u.unit}: ${u.skill} ${u.from} → ${u.to}`)]} /></span>}
-      </span>
-      {nLv > 0 && <span className="rw-lvl ready" data-testid="xp-leveled-n" {...tip(['Levelled up this week', ...units.filter(m => xp[m.id]!.leveled).map(m => m.name)])}>⤒ {nLv} levelled up</span>}
+      <span className="wr-xp-h" {...tip(['XP this week', "each unit's XP gained and its bar toward the next level"])}>XP this week</span>
       {units.map(m => {
         const x = xp[m.id]!, lv = x.leveled, n = levelNote(s, m), max = x.need ?? Math.max(1, x.after);
         const from = lv ? 0 : x.before; // D-0544: a new level's bar starts empty
@@ -273,9 +247,6 @@ function XpStrip({ s }: { s: GameState }) {
             <PortraitCard m={m} size="xs" tip={lines} />
             <b className="wr-xpn">+{x.got}</b>
             <Gauge size="sm" tone="xp" value={x.after} max={max} segments={[{ n: Math.min(from, max) }, { n: Math.max(0, Math.min(x.after, max) - from), tone: 'ok' }]} tip={lines} />
-            {lv && <span className="rw-lvl ready" data-testid="xp-leveled" {...tip([`Levelled up: Lv ${lv.from} → ${lv.to}`])}><span aria-hidden="true">⤒</span>Lv {lv.from} → {lv.to}</span>}
-            {ups.filter(u => u.unit === m.id).map(u => <span key={u.skill} data-testid="skill-up"><Chip size="sm" icon={<SkillIcon skill={u.skill} />} text={`${u.from} → ${u.to}`} tone="ok" tip={[`${m.name}: ${u.skill}`, `level ${u.from} → ${u.to} this week`]} /></span>)}
-            {n.state && <span className={`rw-lvl ${n.state}`} {...tip([n.line])}><span aria-hidden="true">{n.state === 'ready' ? '⤒' : '🔒'}</span>{n.state === 'ready' ? 'ready' : 'held'}</span>}
           </figure>
         );
       })}
@@ -290,36 +261,45 @@ const TALK_MOOD: Partial<Record<string, Mood>> = { healed: 'happy', leveled: 'ha
 const TALK_TONE: Partial<Record<string, 'good' | 'bad'>> = { leveled: 'good', skill: 'good', win: 'good', rung: 'good', rich: 'good', ticket: 'good', newcomer: 'good', built: 'good', cheered: 'good', rare: 'good', loan: 'good', healed: 'good',
   held: 'bad', death: 'bad', left: 'bad', hurt: 'bad', loss: 'bad', hungry: 'bad', sank: 'bad', shortage: 'bad', runout: 'bad' };
 /**
- * D-0590 (designer: bigger faces, "only one section of dialogues", "a small text on the right indicating why they said that, if
- * any"): the report's one dialogue section (engine reportTalk: the AI's lines when they arrived, else the stock comments). A row
- * per speaker: a large face and a bubble with the name, the reason small at its right, and the line. Flavor only (D-0467).
+ * D-1180 (D-1103 point 714; the designer: "there are sections to level up, skill xp up, new prestige reached, and idle work etc. Mercs
+ * should COMMENT on context"; "the dialogue is not the content"): the week's talk in topic sections (engine reportSections). Each card
+ * says plainly what happened first (its facts, each a line with its icon and the unit's small face), then the mercs it concerns
+ * comment under them: a large face and a bubble with the name and the line (the AI's when it arrived, else the stock comment; flavor
+ * only, D-0467). D-0607: a level-up held by Morale makes its card and bubble the loud red. A card shows even when nobody comments.
  */
-function Talk({ s }: { s: GameState }) {
-  const talk = reportTalk(s.report!);
-  const card = useUnitCard();
-  const first = talk[0], fm = first ? unitById(s, first.unit) : undefined;
+function Sections({ s }: { s: GameState }) {
+  const secs = reportSections(s.report!), card = useUnitCard();
+  const first = secs.flatMap(x => x.talk)[0], fm = first ? unitById(s, first.unit) : undefined;
   useSpeakOnShow(fm, first ? faceKey((first.face as Mood | undefined) ?? TALK_MOOD[first.about ?? ''] ?? 'neutral') : null, `${s.report!.week}:${first?.unit}`); // D-0785
-  if (!talk.length) return null;
+  if (!secs.length) return null;
   return (
-    <div className="wr-talk" data-testid="report-talk">{talk.map(t => {
-      const m = unitById(s, t.unit), n = m?.name ?? t.unit;
-      // D-0607: a level-up held by Morale is the screen's loud warning: a red bubble, the engine's own line as the reason
-      const held = t.about === 'held', note = held && m ? levelNote(s, m) : null, why = note?.state === 'held' ? note.line : t.why;
-      return (
-        <div key={t.unit} className={`wr-say ${TALK_TONE[t.about ?? ''] ?? 'note'}${held ? ' warn' : ''}`} data-testid="report-say" data-unit={t.unit} data-tone={TALK_TONE[t.about ?? ''] ?? 'note'} data-warn={held || undefined}>
-          <span className="wr-sayface" data-card={m ? t.unit : undefined} {...cardPress(m ? () => card.openUnit(t.unit) : undefined)}><Face m={m} name={n} big mood={(t.face as Mood | undefined) ?? TALK_MOOD[t.about ?? ''] ?? 'neutral'} /></span>
-          <div className="wr-sayb">
-            <span className="wr-sayh"><b className="wr-sayn">{n}</b>{why && <span className="wr-why" data-testid="report-why">{held && <span aria-hidden="true">🔒 </span>}{why}</span>}</span>
-            <p>{t.line}</p>
-          </div>
-        </div>
-      );
-    })}
-      {/* D-0607: the held mercs past the two who speak: one compact red row */}
-      {!!s.report!.heldMore?.length && <div className="wr-heldmore" data-testid="report-heldmore">
-        <span aria-hidden="true">🔒 </span>{s.report!.heldMore.length} more held by Morale: {s.report!.heldMore.map(id => unitById(s, id)?.name ?? id).join(', ')}
-      </div>}
-    </div>
+    <div className="wr-topics" data-testid="report-topics">{secs.map(x => (
+      <section key={x.topic} className={`wr-topic t-${x.topic}${x.warn ? ' warn' : ''}`} data-testid="report-topic" data-topic={x.topic} data-warn={x.warn || undefined}>
+        <h3 className="wr-topic-h"><span className="wr-topic-ic" aria-hidden="true">{x.icon}</span>{x.title}{x.key != null && <b className="wr-topic-n" data-testid="topic-key">{x.key}</b>}</h3>
+        {x.facts.length > 0 && <ul className="wr-facts">{x.facts.map((f, i) => {
+          const m = f.unit ? unitById(s, f.unit) : undefined;
+          return (
+            <li key={i} className={`wr-fact2${f.tone ? ` ${f.tone}` : ''}`} data-testid="topic-fact" data-unit={f.unit}>
+              <span className="wr-fic" aria-hidden="true">{f.skill ? <SkillIcon skill={f.skill} /> : f.icon}</span>
+              {m && <span className="wr-fface" {...cardPress(() => card.openUnit(m.id))}><PortraitCard m={m} size="xs" level={false} /></span>}
+              <span className="wr-ftext">{f.text}</span>
+            </li>
+          );
+        })}</ul>}
+        {x.talk.length > 0 && <div className="wr-talk" data-testid="report-talk">{x.talk.map((t, i) => {
+          const m = unitById(s, t.unit), n = m?.name ?? t.unit, held = t.about === 'held', tone = TALK_TONE[t.about ?? ''] ?? 'note';
+          return (
+            <div key={`${t.unit}:${i}`} className={`wr-say ${tone}${held ? ' warn' : ''}`} data-testid="report-say" data-unit={t.unit} data-tone={tone} data-warn={held || undefined}>
+              <span className="wr-sayface" data-card={m ? t.unit : undefined} {...cardPress(m ? () => card.openUnit(t.unit) : undefined)}><Face m={m} name={n} big mood={(t.face as Mood | undefined) ?? TALK_MOOD[t.about ?? ''] ?? 'neutral'} /></span>
+              <div className="wr-sayb">
+                <b className="wr-sayn">{n}</b>
+                <p>{t.line}</p>
+              </div>
+            </div>
+          );
+        })}</div>}
+      </section>
+    ))}</div>
   );
 }
 
@@ -467,7 +447,8 @@ export function Report({ s, cs, send, aiWait, prepping }: ScreenProps) {
   const shown = new Set([...s.roster.mercs.map(m => `${m.name} can level up.`), ...s.roster.mercs.flatMap(m => hungerStatus(m).map(x => `${m.name}: ${x.text}.`))]);
   const lines = r.lines.filter((l, i) => !(i === 0 && /^Gold -?\d+ → -?\d+\.$/.test(l)) && !shown.has(l));
   // the lines that change the roster or pay out stay open, each with its icon; the routine ones (lessons, Pit, fed again) go behind 📜
-  const news = lines.map(l => ({ l, icon: newsIcon(l) })).filter((x): x is { l: string; icon: string } => x.icon != null);
+  // D-1180: a rung paid is the Prestige section's and a leave The company's, so they are not repeated here
+  const news = lines.filter(l => !/^Prestige \d+ reached: /.test(l) && !/ LEFT: \w+ was short /.test(l)).map(l => ({ l, icon: newsIcon(l) })).filter((x): x is { l: string; icon: string } => x.icon != null);
   const notes = lines.filter(l => newsIcon(l) == null);
   const name = (id: string): string => unitById(s, id)?.name ?? id;
 
@@ -501,11 +482,9 @@ export function Report({ s, cs, send, aiWait, prepping }: ScreenProps) {
         ))}</div>
       )}
       {decayed && <p className="note small" data-testid="report-decay">🕸 {decayed}</p>}
-      <Alerts s={s} />
       <XpStrip s={s} />
       <SkillXpBlock s={s} title="Skill XP this week" did={id => { const x = r.xp?.[id]; return x ? `${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''}` : ''; }} /> {/* D-1020 */}
-      <Talk s={s} />
-      <CompanyNews s={s} />
+      <Sections s={s} />
       <WeekStrip s={s} />
       {byBuilding.size > 0 && <div className="wr-work" data-testid="work-tiles">{[...byBuilding].map(([b, lines]) => <WorkTile key={b} s={s} name={b} lines={lines} />)}</div>}
       <InnResult s={s} />

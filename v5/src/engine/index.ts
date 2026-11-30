@@ -113,7 +113,8 @@ export { EVENTS, KEY_EVENTS, aheadLine, aheadView, bannerLines, calendarLines, c
 export type { AheadCell, CalendarCell, ComingKind, ConditionView, EventBanner, EventChip, EventDef, MomentChange, PaperView } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, starText } from './text';
 export { mercCardLine, greetingOf, rewardComment, sendOffLine, reportComment, reportTalk, type ReportTalk } from './quest/dialogue';
-export { weekNotes } from './week/notes';
+export { weekNotes, TOPIC_OF } from './week/notes';
+export { TOPICS, reportSections, sectionLines, weekTopics, type ReportSection } from './week/topics'; // D-1180
 // D-1122 (engine/factions): factions, part 1: the roster, favour, the ladder, the lanes, each faction's loot table, a unit's origin
 export {
   EMBASSY, FACTION, FACTIONS, FACTION_OF_RACE, FAVOUR_KEYS, NO_FACTION, T5_NODE, addFavour, decayAt, deliverReward, factionLines, factionLoot, factionLootRows, factionGoldChance,

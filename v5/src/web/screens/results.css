@@ -204,6 +204,27 @@
 .wr-say.warn .wr-sayb::before { background: var(--bad-soft); border-color: var(--bad); border-width: 3px; }
 .wr-say.warn .wr-why { color: var(--bad); font: 700 var(--t-md)/1.3 var(--body); }
 .wr-say.warn .face.big { border-color: var(--bad); box-shadow: 0 0 0 2px var(--bad); }
+/* D-1180: the week's talk in topic sections, two columns on a wide screen: a card each, its title with the icon and the key number,
+   its facts written out (icon, the unit's small face, the sentence), then the comments under them (the bubbles above) */
+.wr-topics { columns: 2 520px; column-gap: var(--s3); }
+.wr-topic { break-inside: avoid; display: grid; gap: var(--s2); margin: 0 0 var(--s3); padding: var(--s3); border: 2px solid var(--edge); border-radius: var(--r-lg); background: var(--card); color: var(--ink); }
+.wr-topic.warn { border-color: var(--bad); box-shadow: 0 0 0 3px color-mix(in srgb, var(--bad) 22%, transparent); }
+.wr-topic-h { display: flex; align-items: center; gap: var(--s2); margin: 0; font: 700 var(--t-lg) var(--display); }
+.wr-topic-ic { font-family: "Game Emoji", var(--body); font-size: 1.3em; }
+.wr-topic-n { margin-left: auto; min-width: 2em; padding: 0 var(--s2); border-radius: var(--r-pill); background: var(--ink); color: var(--card); text-align: center; font: 700 var(--t-lg) var(--body); }
+.wr-topic.warn .wr-topic-n { background: var(--bad); }
+.wr-facts { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s1); }
+.wr-fact2 { display: flex; align-items: center; gap: var(--s2); padding: 2px var(--s2); border-left: 4px solid var(--edge); border-radius: var(--r); font: 600 var(--t-md)/1.35 var(--body); }
+.wr-fact2.good { border-left-color: var(--ok); background: var(--ok-soft); }
+.wr-fact2.warn { border-left-color: var(--warn); background: var(--warn-soft); }
+.wr-fact2.bad { border-left-color: var(--bad); background: var(--bad-soft); color: var(--bad); font-weight: 700; }
+.wr-fic { flex: none; width: 1.6em; text-align: center; font-family: "Game Emoji", var(--body); font-size: 1.15em; }
+.wr-fface { flex: none; cursor: pointer; }
+.wr-ftext { min-width: 0; }
+.wr-topic .wr-talk { gap: var(--s2); padding-top: var(--s1); border-top: 1px dashed var(--edge); }
+.wr-topic .wr-say .face.big { width: 104px; height: 104px; }
+.wr-topic .wr-sayb p { font-size: var(--t-md); }
+@media (max-width: 700px) { .wr-topics { columns: 1; } .wr-topic .wr-say .face.big { width: 80px; height: 80px; } }
 .wr-heldmore { justify-self: start; padding: var(--s2) var(--s3); border: 2px solid var(--bad); border-radius: var(--r); background: var(--bad-soft); color: var(--bad); font: 700 var(--t-md)/1.3 var(--body); }
 
 /* ---------------------------------------------------------------- D-1020: Skill XP (Reward and Base report) */

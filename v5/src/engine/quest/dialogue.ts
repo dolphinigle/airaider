@@ -299,12 +299,13 @@ export function reportComment(seed: number, week: number, unit: string, kind: No
 /** D-0590: a report line's speaker, its line, why it was said in a few words and what it speaks of (the face's mood; D-0607: 'held' is the warning). */
 export interface ReportTalk { unit: string; line: string; why: string; about?: NoteKind; face?: string } // face: D-0627, the AI's pick with its line
 /**
- * D-0590 (designer: "only one section of dialogues ... a small text on the right indicating why they said that, if any"), D-0600: the
- * report's one dialogue list, the week's notes (week/notes.ts) in order: each speaker's AI line when it has landed (D-0320), else its
- * stock line, with the same reason either way. Flavor only (D-0467).
+ * D-0590, D-0600: the report's comments, the week's notes (week/notes.ts) in order: each speaker's AI line when it has landed (D-0320),
+ * else its stock line, with the same reason either way. D-1180: the screen shows them in their topic sections (week/topics.ts
+ * reportSections), under the facts, so the reason is the section itself. Flavor only (D-0467).
  */
 export function reportTalk(r: WeekReport): ReportTalk[] {
-  return (r.notes ?? []).map(n => { const b = r.bubbles.find(x => x.unit === n.unit); return { unit: n.unit, line: b?.line ?? n.line, why: n.why, about: n.kind, ...(b?.face ? { face: b.face } : {}) }; });
+  // D-1180: a merc may speak in two sections, so its AI line is the one asked for this note (its unit and its reason)
+  return (r.notes ?? []).map(n => { const b = r.bubbles.find(x => x.unit === n.unit && (x.about == null || x.about === n.why)); return { unit: n.unit, line: b?.line ?? n.line, why: n.why, about: n.kind, ...(b?.face ? { face: b.face } : {}) }; });
 }
 
 /** A spoken line within `words` and `chars`; wrapping quotes are stripped as line() does. Reject bad fields, never rewrite the model. */

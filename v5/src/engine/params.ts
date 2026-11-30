@@ -1314,7 +1314,6 @@ innRows: [
     timeoutMs: 60000,        // v4 (D-0322): a call that takes longer falls back
     styleDeal: 3,            // sketch: a room's Style deal (D-0299: its race's Style about half the time) and a theme's Style deal (D-0303)
     traitDeal: 5,            // sketch: a theme's wanted-trait deal (D-0303: it picks 0–2)
-    reportSpeakers: [2, 3],  // D-0320: the Base report's speech bubbles, two or three speakers (min, max); D-0607: the held mercs speak on top
     closeCall: 0.3,          // D-0599: a survivor left under this HP share is a close call the dialogue speaks of (sketch)
     flawless: 0.7,           // D-0599: a won fight with nobody down and nobody under this HP share is flawless (sketch)
     heldSpeakers: 1,         // D-0607, D-0640 (designer, 2026-11-15: "max one comment per week"; was 2): at most this many held mercs speak (the closest to their Morale need); the rest share one red line (WeekReport.heldMore)
@@ -1322,7 +1321,8 @@ innRows: [
     richWeeks: 4,            // D-0600
     moraleSwing: 1,          // D-0600: a Morale change this big in a week is something to talk about
     bigSpeakers: 5,          // D-0629, D-0782: on a big occasion (a death, a Prestige rung paid: a step or a new standing) up to this many mercs speak of it
-    reportMax: 6,            // D-0629: the most bubbles a report holds (held mercs included), a big week's cap
+    reportMax: 12,           // D-0629, D-1180 (was 6): the most bubbles a report holds, all its topic sections together
+    topicSpeakers: 4,        // D-1180: the most bubbles one topic section of the report holds (a big occasion's included)
     rareStar: 4,             // D-0630: a find, a newcomer or a found relic at this star or more is rare, something to talk about
     oddsBands: [0.85, 0.6, 0.4, 0.15], // D-1156 (D-1103 point 640): a check's pass chance at or over each floor reads as dialogue's ODDS_WORDS, in order; under the last, the last word
   },

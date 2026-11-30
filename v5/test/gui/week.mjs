@@ -87,15 +87,16 @@ if (await meet.count()) { await meet.click(); await page.waitForTimeout(300); aw
 await click('button:has-text("Continue ▸")');
 await page.waitForSelector('[data-testid="result-tiles"]');
 await shot('report');
-{ // D-0540: the 'XP this week' strip; D-0590: the 2–3 stock comments in the one dialogue section, each with its reason
+{ // D-0540: the 'XP this week' strip; D-1180: the topic sections, each its facts then its comments (at most 12 in all)
   const xpN = await page.locator('[data-testid="xp-unit"]').count(), sayN = await page.locator('[data-testid="report-say"]').count();
-  console.log(`report: ${xpN} XP faces, ${sayN} comments`);
-  if (!xpN || sayN < 1 || sayN > 3) errors.push(`report XP strip: ${xpN} faces, ${sayN} comments`);
-  // D-0543: a chip per skill level-up under the face; the '⤒ N skill level-ups' headline only when any, with the same N
-  const upN = await page.locator('[data-testid="skill-up"]').count(), head = page.locator('[data-testid="skill-ups"]');
-  const headTx = (await head.count()) ? await head.innerText() : '';
-  console.log(`report: ${upN} skill level-ups${headTx ? ` (${headTx.trim()})` : ''}`);
-  if (upN ? !headTx.includes(`${upN} skill level-up`) : headTx) errors.push(`report skill level-ups: ${upN} chips, headline '${headTx}'`);
+  const secN = await page.locator('[data-testid="report-topic"]').count();
+  console.log(`report: ${xpN} XP faces, ${secN} sections, ${sayN} comments`);
+  if (!xpN || !secN || sayN < 1 || sayN > 12) errors.push(`report: ${xpN} XP faces, ${secN} sections, ${sayN} comments`);
+  // D-1180: a line per skill level-up in the Skill ups section, its key number the same N
+  const sk = page.locator('[data-testid="report-topic"][data-topic="skill"]');
+  const upN = await sk.locator('[data-testid="topic-fact"]').count(), key = (await sk.count()) ? (await sk.locator('[data-testid="topic-key"]').innerText()).trim() : '';
+  console.log(`report: ${upN} skill level-ups${key ? ` (key ${key})` : ''}`);
+  if (upN ? key !== String(upN) : key) errors.push(`report skill level-ups: ${upN} lines, key '${key}'`);
 }
 await click('button:has-text("Next week ▸")');
 await page.waitForSelector('[data-testid="poster"]');
