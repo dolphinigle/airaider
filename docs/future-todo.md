@@ -509,3 +509,9 @@ The designer, verbatim: "add todo for real game, construction should be animated
 **Status:** open (D-1103 point 781) · **Reported:** 2026-12-01
 
 The designer, verbatim: "add a todo to merge the quest prompts into one prompt instead of several prompts. same for run after, should be combined. in general, the prompts are: (1) run prompt. (2) end of week prompt. (3) start of week prompt (including quest generation)" Then: "but do report if combining them cause issues / make the cost actually higher". So the week's AI work folds into three calls: the run's (everything the quest run says), the end of week's (the report, its comments, the paper's comments), and the start of week's (the board's quest cards and anything else written for the new week). Before merging, measure and report on paper: each call's prompt and output tokens today against the merged call's (a merged call can cost more: a longer prompt re-sent, a larger schema, a failure that loses everything at once, a cheap model's quality dropping on a long prompt), and say per merge whether it is cheaper and whether quality holds (the single-shot rule: one call per artifact, no re-rolls).
+
+## FT-059 — Hit sounds by attack type
+
+**Status:** open, the real game (D-1103 point 782) · **Reported:** 2026-12-01
+
+The designer, verbatim: "add todo for sound design in real game should have different sound depending on attack type, e.g., blade, blunt, etc." So a hit's sound follows the attack's kind (blade, blunt, pierce, arrow, bite or claw, the magic elements), on top of today's sounds by what is struck (E-0405's hit-flesh, hit-metal, hit-wood, ...).
