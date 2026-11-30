@@ -105,16 +105,16 @@ const isWords = (ls: readonly Lean[] | undefined): string[] =>
 /** a quest's Unknown drops in node order (the card's drop lines) */
 const questTickets = (q: Quest): Ticket[] => questDrops(q).flatMap(d => (d.kind === 'ticket' ? [d.ticket] : []));
 
-/** D-0309, D-0599: at departure (quest/run.ts startRun): the before lines (the call the plan already made, handed over when the
- *  prompts match). */
+/** D-0309, D-0599: at departure (quest/run.ts startRun): the before lines (intro and a line before each speaking node). D-1191: the
+ *  orchestrator asks it in one call with the after lines (runAfterRequest), each still its own request with its own checks. */
 export function runRequest(s: GameState, run: Run): void {
   ensureDialogue(s, run);
   put(s, runReq(s, run));
 }
 
 /**
- * D-0599: the second run call, at departure, from the run as foreseen (run.foreseen): the lines after each speaking node it reaches
- * with a merc still standing, and an end line for each merc alive at the end. Its own id, so the before call stands beside it.
+ * D-0599: the after lines, at departure, from the run as foreseen (run.foreseen): the lines after each speaking node it reaches
+ * with a merc still standing, and an end line for each merc alive at the end. Its own id, so the before request stands beside it.
  */
 export function runAfterRequest(s: GameState, run: Run): void {
   const f = run.foreseen;
@@ -125,26 +125,12 @@ export function runAfterRequest(s: GameState, run: Run): void {
     if (!speaksAfter(s, run, n)) continue;
     const node = q.nodes[n.index]!;
     speaking.push(n.index);
-    const room = roomName(q, node.room); // D-1114: the room it played in first
-    facts.push(`n${n.index + 1} (${room ? `room "${room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${q.bossName}` : `fight with ${fightFoes(q, n.index).join(', ')}` : node.kind === 'check' ? `${node.place} (needs ${node.skill}). Odds: ${checkOdds(s, run, node.skill)}` : 'treasure'}): ${factWords(s, n, q.bossName, node.kind === 'check' && node.prize ? prizeWords(node.prize) : undefined)}`);
+    facts.push(factWords(s, n, q.bossName, node.kind === 'check' && node.prize ? prizeWords(node.prize) : undefined)); // D-1191: the prompt names the node from `nodes`
   }
   // D-1186 (names-spec.md section 5 rule 6): a boss beaten is a big moment: each merc's epithet is handed over, to be said at most once
   const big = f.result === 'win' && q.difficulty !== 'easy';
   if (big) base.party = base.party.map(p => { const e = findMerc(s, p.id)?.epithet; return e ? { ...p, epithet: e.word } : p; });
   put(s, { ...base, id: `runAfter:${q.id}`, speaking, after: { facts, end: endWords(s, run), alive: run.squad, talk: Object.fromEntries(Object.entries(endTalk(s, run)).map(([id, t]) => [id, t.words])) }, fallback: {} });
-}
-
-/**
- * The run call as departure would make it from the plan as it stands (null without a full plan), never queued: the GUI starts
- * it once the plan is confirmed and hands its reply to the real request at End week when the two prompts match (the designer,
- * 2026-11-09: "when player ASSIGNS the unit to the quest it should call the AI then so it can precompute for later"). Read only.
- */
-export function planRunRequest(s: GameState): RunReq | null {
-  const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
-  if (s.phase !== 'plan' || !q || plan.squad.length !== q.size) return null;
-  const run = { quest: q, squad: plan.squad.filter(id => findMerc(s, id)), ...(plan.items ? { items: plan.items } : {}) } as Run; // a throwaway: ensureDialogue writes its dialogue only; the pack as planned (a Map moves its carrier's odds)
-  ensureDialogue(s, run);
-  return runReq(s, run);
 }
 
 /** D-0548: a merc's speech as one call sees it: a quirk (after the semicolon) stays on one call in P.ai.quirkEvery, hashed by `key`,
@@ -153,8 +139,8 @@ export function quirkSpeech(speech: string, key: string): string {
   return hash(key) % P.ai.quirkEvery === 0 ? speech : speech.split(';')[0]!.trim();
 }
 
-/** The run call's request: the quest, the squad and the before lines' nodes. `quirk`: the speech quirk shows (D-0548: it stays on the
- *  departure call, so it is used once a quest); the before call shows the tone words alone. */
+/** The run's request: the quest, the squad and the before lines' nodes. `quirk`: the speech quirk shows (D-0548: it stays on the
+ *  after lines' request, whose squad the one run call shows, so it is used once a quest); the before lines' request has the tone words alone. */
 function runReq(s: GameState, run: Run, quirk = false): RunReq {
   const q = run.quest, d = q.deal;
   return {

@@ -193,7 +193,13 @@ describe('D-0599 the two run calls', () => {
     expect(pa.user).toContain(`${name} went down (injury: ${injuryWords(downed.injury)})`);
     expect(pa.user).toMatch(/^End: /m);
     expect(JSON.stringify(pa.schema)).not.toMatch(/"(before|win|pass|fail)"/);
-    for (const i of after.speaking) expect(pa.user).toContain(`n${i + 1} (`);
+    for (const i of after.speaking) expect(pa.user).toMatch(new RegExp(`^n${i + 1}: .*\\. Then: `, 'm'));
+    // D-1191: the one call at departure asks both halves; its before line is said not knowing how the step goes
+    const p = promptFor([before, after]), keys = (p.schema as { properties: Record<string, { properties?: Record<string, unknown> }> }).properties;
+    expect(p.system).toContain('so it gives no hint of what happens there');
+    for (const i of before.speaking) expect(Object.keys(keys[`n${i + 1}`]!.properties!)).toContain('before');
+    for (const i of after.speaking) expect(Object.keys(keys[`n${i + 1}`]!.properties!)).toContain('after');
+    expect(Object.keys(keys)).toEqual(expect.arrayContaining(['intro', 'reward']));
   });
 
   it('a reply lands its after-lines on the right nodes and its end lines on the Reward screen', () => {

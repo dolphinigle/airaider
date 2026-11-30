@@ -102,12 +102,16 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   return [...out.entries(), ...(capReq ? [['recruit-captive', capReq] as [string, AiRequest]] : []), ...(quirkReq ? [['recruit-quirk', quirkReq] as [string, AiRequest]] : []), ...(paperReq ? [['report-paper', paperReq] as [string, AiRequest]] : []), ...masks];
 }
 
-/** `prompts [--seed 7]`: render one prompt of each kind to test/prompts/<kind>.txt; prints each one's size in characters */
+/** `prompts [--seed 7]`: render one prompt of each call to test/prompts/<kind>.txt; prints each one's size in characters. D-1191: as the
+ *  game asks them: the run's two requests in one prompt (run.txt), the sample card with the rest of its board (quest.txt) */
 export function renderPrompts(seed: number): void {
-  const dir = resolve(V5_ROOT, 'test/prompts');
+  const dir = resolve(V5_ROOT, 'test/prompts'), entries = sampleEntries(seed), of = (k: string): AiRequest | undefined => entries.find(([x]) => x === k)?.[1];
   mkdirSync(dir, { recursive: true });
-  for (const [k, r] of sampleEntries(seed)) {
-    const p = promptFor(r);
+  for (const [k, r] of entries) {
+    if (k === 'run-after') continue;
+    const p = k === 'run' ? promptFor([r, of('run-after')!])
+      : k === 'quest' ? promptFor([r, ...aiRequests(newGame({ seed })).filter(x => x.kind === 'quest' && x.id !== r.id && x.week === r.week)])
+      : promptFor(r);
     writeFileSync(resolve(dir, `${k}.txt`), `=== system\n${p.system}\n\n=== user\n${p.user}\n\n=== schema\n${JSON.stringify(p.schema, null, 1)}\n`);
     console.log(`${k.padEnd(14)} ${String(p.system.length + p.user.length).padStart(5)} chars (system ${p.system.length} + user ${p.user.length}) → test/prompts/${k}.txt`);
   }

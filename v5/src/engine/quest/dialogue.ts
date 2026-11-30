@@ -41,7 +41,7 @@ export const CHECK_BEFORE: Record<OddsWord, readonly string[]> = {
   'a long shot': ["I don't think I can handle {c}.", "{c}? This won't go well.", "Pray for me. I'm trying {c}.", 'Why is it always me? {c}, then.', "I've no idea how {c} works.", 'This is hopeless. Trying {c} anyway.'],
 };
 
-/** The before lines' fallbacks (D-0358, D-0599: the plan-time call writes these; the lines after a node are stockAfter's or the
+/** The before lines' fallbacks (D-0358, D-0599: the run call writes these; the lines after a node are stockAfter's or the
  *  departure call's). Built lazily; a run already holding AI text is never rebuilt. */
 export function ensureDialogue(s: GameState, run: Run): void {
   if (run.dialogue) return;
@@ -452,7 +452,7 @@ function say(s: GameState, run: Run, index: number, moment: 'intro' | 'before' |
 
 /**
  * D-1075 (designer: "the mid-quest dilaogue should have an intro dialogue, eg the mercs commenting on the quest"): one or two bubbles
- * as the squad sets out, about the quest itself; the plan-time call's, else these stock lines (hashed per run, no rng). Flavor only.
+ * as the squad sets out, about the quest itself; the run call's, else these stock lines (hashed per run, no rng). Flavor only.
  */
 const INTRO_OPEN = ['Right, off to {place}.', 'So this is the job.', "I've heard bad things about {place}.", "Let's get this done.", 'Keep your eyes open out there.', 'Easy job, they said.'];
 const INTRO_REPLY = ["Stay close and we'll be fine.", "Let's get paid.", 'Lead the way.', "I'm ready when you are.", 'Quiet now. Move.', 'Could be worse.'];
@@ -481,7 +481,7 @@ export function speakIntro(s: GameState, run: Run, ev: GameEvent[]): void {
   say(s, run, 0, 'intro', run.intro?.length ? run.intro : stockIntro(s, run), ev);
 }
 
-/** A speaking node's before line (D-0358): the plan-time call's, else the stock one. */
+/** A speaking node's before line (D-0358): the run call's, else the stock one. */
 export function speakNode(s: GameState, run: Run, index: number, moment: 'before', ev: GameEvent[], actor = ''): void {
   ensureDialogue(s, run);
   const d = run.dialogue?.[index];

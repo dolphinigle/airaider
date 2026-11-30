@@ -1045,4 +1045,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1188](D-1188-a-captive-becomes-a-thrall-or-a-merc-in-the-training-pit-s-o.md) | A captive becomes a thrall or a merc in the Training Pit's Obedience lesson; the Captive Yard's Warden and Interrogation Room go | accepted | designer | 2026-11-30 |
 | [D-1189](D-1189-needs-goods-get-everyone-nobody-custom-modes-with-a-new-recru.md) | Needs goods get Everyone / Nobody / Custom modes with a new-recruit default; Morale views show the next two levels' needs | accepted | designer | 2026-11-30 |
 | [D-1190](D-1190-construction-is-animated-in-v5-a-scaffold-and-hammer-beat-on.md) | Construction is animated in v5: a scaffold-and-hammer beat on the tile, then a celebration with the level-up chime | accepted | claude | 2026-11-30 |
+| [D-1191](D-1191-the-run-and-the-week-start-are-one-ai-call-each-cut-back-into-the-engine-s-per-artifact-requests.md) | The run and the week start are one AI call each, cut back into the engine's one-request-per-artifact answers | accepted | claude | 2026-12-01 |
 <!-- index:end -->

@@ -114,7 +114,7 @@ export { OFFICE, awayIds, boardSize, closedReason, goldValue, isLoaned, loanCand
 export { BROKER, BROKER_HARD, BROKER_MEDIUM, BROKER_NIGHTMARE, BROKER_TARGET, brokerEff, brokerScale, requestMult, requestAskText, askLevels, askWeeks, askXpOf, askedLevel, brokerDiffs, brokerLines, brokerOpen, brokerTargeting, captiveWants, lowerLevel, openRequests, requestBudget, requestMatches, requestNear, requestPay, requestPayWords, requestWeeksLeft, sliderTop } from './contracts';
 export { EVENTS, KEY_EVENTS, aheadLine, aheadView, bannerLines, calendarLines, conditionLines, conditions, drainMult, effectText, eventBanner, marketClosed, momentChange, needFree, nextThreat, outputMult, outputWhy, paperLines, paperView, yearView } from './events';
 export type { AheadCell, CalendarCell, ComingKind, ConditionView, EventBanner, EventChip, EventDef, MomentChange, PaperView } from './events';
-export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, starText } from './text';
+export { aiRequests, auditAi, checkReply, modLabel, starText } from './text';
 export { mercCardLine, greetingOf, rewardComment, sendOffLine, reportComment, reportTalk, type ReportTalk } from './quest/dialogue';
 export { weekNotes, TOPIC_OF } from './week/notes';
 export { TOPICS, reportSections, sectionLines, weekTopics, type ReportSection } from './week/topics'; // D-1180

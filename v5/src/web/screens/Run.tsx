@@ -33,9 +33,9 @@ import './run.css';
 const GFX = 'airaider.v5.gfx';
 const loadGfx = (): Quality => { try { const v = localStorage.getItem(GFX); return v === 'low' || v === 'high' ? v : 'medium'; } catch { return 'medium'; } };
 const BOSS_MS = 3200, CUTIN_MS = 720, END_MS = 2600;
-/** D-1156: how long the run waits, at most, for its departure call (the lines after each node) before it plays a node; the call takes 4-9 s
+/** D-1156: how long the run waits, at most, for its departure call (D-1191: all its lines, before and after each node) before it plays a node; the call took 4-9 s
  *  (the designer's log, 2026-11-28) and a quest's first node is often its check, whose reaction was the stock line every time */
-const AFTER_WAIT_MS = 12000;
+const AFTER_WAIT_MS = 20000; // D-1191: one longer call (E-0421: Haiku 12.5 s mean, 17 s at most); the End week wait it replaces was 20 s
 
 interface Bag { gold: number; pieces: LootPiece[]; lost: LootPiece[] }
 interface Hp { hp: number; max: number; down: boolean }

@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Should the week's AI calls merge into three (the run, the week's end, the week's start), and the recruit card take in its ability call, without costing more or losing quality?
 verdict: Merge the run (before + after; about 28% cheaper a week, judged better 4 of 4, no outcome leak) and the week's start (all quest cards; about 20% cheaper, better 8 of 12, worse 2). Don't merge the week's end (the moment is too small to save anything; +15%, judged worse 5 of 8). The recruit + fight fold reads better (8 of 10), but in half of recruits the card's picks decide the fight call's deal, so it needs the engine to own those picks first (the designer's call). Nothing built.
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+decisions: [D-1191]        # decisions it led to or proposed, e.g. [D-0005]
 commit: 632fd9625         # main at the start; nothing in the game changed
 ---
 

@@ -104,7 +104,7 @@ export interface QuestDeal {
 
 /** D-0358: speaker IDs are mercs, or "actor" for the actual check performer (a `before` line only). */
 export interface SpeechLine { speaker: string; text: string; face?: string } // face: D-1159, the AI's pick of the speaker's expression (stored; the stage shows sprites)
-/** D-0358, D-0599: a node's bubbles: `before` from the plan-time call (it knows nothing of the outcome), `after` from the departure
+/** D-0358, D-0599: a node's bubbles: `before` from the run call's before lines (said as if it knows nothing of the outcome; D-1191: one call at departure), `after` from the departure
  *  call written from the foreseen facts (absent: the stock lines for the facts as they played, quest/dialogue.ts stockAfter). */
 export interface EncounterDialogue {
   before: SpeechLine[];
@@ -180,7 +180,7 @@ export interface Run {
   // and traits, D-0298); the drops come home whole, as dealt
   payout?: { cha: number; omens: number };
   checks?: CheckResult[];  // each check as it resolved, in node order (the Reward screen's summary); optional for older saves
-  intro?: SpeechLine[]; // D-1075: the squad's words on the quest as it sets out (the plan-time call's; absent: the stock lines)
+  intro?: SpeechLine[]; // D-1075: the squad's words on the quest as it sets out (the run call's; absent: the stock lines)
   comments?: Record<string, RewardComment>; // the departure call's Reward line per merc (designer 2026-11-09, D-0599); absent: the hashed stock line (rewardComment)
   items?: Record<string, string>; // D-0977, D-0993: the battle items packed at departure (merc id -> item id), their upkeep paid that week
   upkeep?: Record<string, number>; // the goods those items took (good -> units), drawn as the week resolves

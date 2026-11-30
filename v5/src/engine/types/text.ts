@@ -42,8 +42,9 @@ export interface RunReq extends ReqBase {
   nodes: ({ kind: 'fight'; boss: boolean; foes?: string[]; room?: string } | { kind: 'check'; skill: string; place?: string; prize?: string; endsQuest?: boolean; hazard?: string; room?: string; odds?: string })[];
   party: { id: string; name: string; persona: string; speech: string; speechExamples?: string[]; speechExample?: string; traits: string[]; ties?: string[]; epithet?: string }[]; // D-1186: `epithet` only on the departure call of a boss beaten // ties: D-1123's blurb for each squadmate with family or a status
   speaking: number[];  // node indices that speak (engine-selected, no gameplay rng): `before` lines; with `after`, the after-lines' nodes
-  // D-0599: the departure call, from the run as foreseen: a fact line per speaking node (in `speaking` order), the end in words, and
-  // the mercs alive at the end (each gets an end line). Absent: the plan-time call (before lines only).
+  // D-0599: the after lines, from the run as foreseen: what happened at each speaking node in words (in `speaking` order; D-1191: the
+  // words alone, the prompt names the node from `nodes`), the end in words, and the mercs alive at the end (each gets an end line).
+  // Absent: the before lines (intro and one line a speaking node). D-1191: both are asked in one call at departure (src/ai).
   after?: { facts: string[]; end: string; alive: string[]; talk?: Record<string, string> }; // talk: D-1072, each merc's dealt Reward topic in words
 }
 

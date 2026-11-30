@@ -1,20 +1,24 @@
 // The AI orchestrator (stage 6, D-0208, D-0322; ported from v4), shared by both UIs. Node- and browser-safe: the transport is passed in.
 //
-//   const reqs = aiRequests(state);                 // what the engine wants AI text for (engine/text/ai.ts)
-//   const cmd = await aiCommand(req, opts);          // one call per artifact; never throws; { t: 'aiText', id, out | null }
-//   state = step(state, cmd).state;                  // the engine checks `out` against the request and keeps its fallback otherwise
+//   const reqs = aiRequests(state);                 // what the engine wants AI text for (engine/text/ai.ts): one request per artifact
+//   for (const g of callGroups(reqs)) {             // D-1191: the requests one call answers (the run's two, a board's cards; else one)
+//     const cmds = await aiCommands(g, opts);       // one call; never throws; one { t: 'aiText', id, out | null } per request
+//     for (const c of cmds) state = step(state, c).state; // the engine checks each `out` against its request, keeps its fallback otherwise
+//   }
 //
 // or `await settle(state, opts)` to answer every waiting request (the CLI does this after each step with --ai). The UI may apply a
 // command to a later state than the one it was asked from: the engine finds the request by id, and drops it if its artifact is gone.
 // Mode off: no calls at all; the engine's own picks from its deals and its fallback text stand (D-0321 principle 13).
+// D-1191 (FT-058, E-0421): a call may answer several requests. The engine keeps one request per artifact, each with its own field
+// checks (auditAi) and fallback; the answer is cut back into each request's own answer, so a bad field or a missing card loses only that.
 
 import { P } from '../engine/params';
 import { aiRequests, auditAi, step } from '../engine/index';
 import type { AiRequest, Command, GameEvent, GameState } from '../engine/types';
 import type { AiCallRecord, AiOptions, AiPrompt } from './types';
 import { DEFAULT_PROVIDER, PROVIDERS, type Provider } from './providers';
-import { questPrompt } from './prompts/quest';
-import { runPrompt } from './prompts/run';
+import { boardPrompt, cardsOut } from './prompts/quest';
+import { runOut, runPrompt } from './prompts/run';
 import { recruitPrompt } from './prompts/recruit';
 import { abilitiesPrompt } from './prompts/abilities';
 import { relicPrompt } from './prompts/relic';
@@ -33,11 +37,33 @@ export const AI_MODES: AiMode[] = ['off', ...(Object.keys(PROVIDERS) as Provider
 export const aiLog: AiCallRecord[] = [];
 export const callCost = (tokensIn: number, tokensOut: number): number => (tokensIn * P.ai.price[0]! + tokensOut * P.ai.price[1]!) / 1e6;
 
-/** the rendered prompt for a request */
-export function promptFor(req: AiRequest): AiPrompt {
+type AiText = Extract<Command, { t: 'aiText' }>;
+type Out = Record<string, unknown>;
+
+/** D-1191: the requests that share one call, in request order: a quest's run (its before lines, then its after lines) and the cards of one
+ *  board (the quest requests of one week); every other request alone */
+export function callGroups(reqs: readonly AiRequest[]): AiRequest[][] {
+  const out: AiRequest[][] = [], by = new Map<string, AiRequest[]>();
+  for (const r of reqs) {
+    const k = r.kind === 'run' ? `run:${r.ref}` : r.kind === 'quest' ? `quest:${r.week}` : '';
+    const g = k ? by.get(k) : undefined;
+    if (g) { g.push(r); continue; }
+    const fresh = [r];
+    if (k) by.set(k, fresh);
+    out.push(fresh);
+  }
+  const late = (r: AiRequest): number => Number(r.kind === 'run' && !!r.after);
+  for (const g of out) if (g[0]!.kind === 'run') g.sort((x, y) => late(x) - late(y));
+  return out;
+}
+
+type Of<K extends AiRequest['kind']> = Extract<AiRequest, { kind: K }>;
+/** the rendered prompt for a group of requests (callGroups), or for one request alone */
+export function promptFor(reqs: AiRequest | readonly AiRequest[]): AiPrompt {
+  const g: readonly AiRequest[] = Array.isArray(reqs) ? reqs : [reqs as AiRequest], req = g[0]!;
   switch (req.kind) {
-    case 'quest': return questPrompt(req);
-    case 'run': return runPrompt(req);
+    case 'quest': return boardPrompt(g as Of<'quest'>[]);
+    case 'run': return runPrompt(...g as Of<'run'>[]);
     case 'recruit': return recruitPrompt(req);
     case 'abilities': return abilitiesPrompt(req);
     case 'relic': return relicPrompt(req);
@@ -47,15 +73,24 @@ export function promptFor(req: AiRequest): AiPrompt {
   }
 }
 
-/** one call for one request: the aiText command to send to the engine (out null on any failure: the fallback stays) */
-export async function aiCommand(req: AiRequest, opts: AiOptions): Promise<Extract<Command, { t: 'aiText' }>> {
+/** a group's answer cut back into each request's own answer (null: that request keeps its fallback) */
+export function splitOut(reqs: readonly AiRequest[], out: Out): (Out | null)[] {
+  const req = reqs[0]!;
+  if (req.kind === 'quest') return cardsOut(out, reqs.length);
+  if (req.kind === 'run') { const x = runOut(out); return reqs.map(r => (r.kind === 'run' && r.after ? x.after : x.before)); }
+  return [out];
+}
+
+/** one call for a group of requests (callGroups): one aiText command per request, in order (out null on any failure: the fallback stays).
+ *  The call is logged once; when it answered several requests, its rejected fields carry their request's id. */
+export async function aiCommands(reqs: readonly AiRequest[], opts: AiOptions): Promise<AiText[]> {
   const provider = opts.provider ?? DEFAULT_PROVIDER, model = opts.model ?? PROVIDERS[provider].model;
-  const prompt = promptFor(req), t0 = Date.now();
+  const prompt = promptFor(reqs), t0 = Date.now(), many = reqs.length > 1;
   const rec: AiCallRecord = {
-    at: new Date().toISOString(), kind: req.kind, id: req.id, provider, model, ms: 0, tokensIn: 0, tokensOut: 0,
+    at: new Date().toISOString(), kind: reqs[0]!.kind, id: reqs.map(r => r.id).join(' + '), provider, model, ms: 0, tokensIn: 0, tokensOut: 0,
     cost: provider === 'luna' ? 0 : 'subscription', status: 'fallback', prompt: { system: prompt.system, user: prompt.user }, raw: '',
   };
-  let out: Record<string, unknown> | null = null;
+  let outs: (Out | null)[] = reqs.map(() => null);
   try {
     const reply = await opts.transport(prompt, model, provider);
     Object.assign(rec, { raw: reply.text, tokensIn: reply.tokensIn, tokensOut: reply.tokensOut });
@@ -64,30 +99,34 @@ export async function aiCommand(req: AiRequest, opts: AiOptions): Promise<Extrac
     if (reply.listUsd != null) rec.listUsd = reply.listUsd;
     const parsed: unknown = JSON.parse(reply.text);
     if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) throw new Error('not a JSON object');
-    out = parsed as Record<string, unknown>;
-    const rejected = auditAi(req, out);
+    outs = splitOut(reqs, parsed as Out);
+    const rejected = reqs.flatMap((r, i) => { const o = outs[i]; return (o ? auditAi(r, o) : ['(missing)']).map(f => (many ? `${r.id}.${f}` : f)); });
     rec.status = rejected.length ? 'partial' : 'ok';
     if (rejected.length) rec.rejected = rejected;
   } catch (e) {
     rec.error = e instanceof Error ? e.message : String(e);
-    out = null;
+    outs = reqs.map(() => null);
   }
   rec.ms = Date.now() - t0;
   aiLog.push(rec);
   try { opts.onCall?.(rec); } catch { /* a log sink never breaks the game */ }
-  return { t: 'aiText', id: req.id, out };
+  return reqs.map((r, i) => ({ t: 'aiText', id: r.id, out: outs[i] ?? null }));
 }
 
-/** answer every waiting request (calls in parallel, applied in request order), again until none is left; returns the new state */
+/** one call for one request alone */
+export const aiCommand = async (req: AiRequest, opts: AiOptions): Promise<AiText> => (await aiCommands([req], opts))[0]!;
+
+/** answer every waiting request (one call per group, groups in parallel, applied in request order), again until none is left; returns the new state */
 export async function settle(state: GameState, opts: AiOptions, o: { maxRounds?: number } = {}): Promise<{ state: GameState; events: GameEvent[]; calls: number }> {
   const events: GameEvent[] = [], done = new Set<string>();
   let calls = 0;
   for (let round = 0; round < (o.maxRounds ?? 3); round++) { // round 2: the abilities calls a landed reveal asks for
-    const reqs = aiRequests(state).filter(r => !done.has(r.id));
-    if (!reqs.length) break;
-    const cmds: Extract<Command, { t: 'aiText' }>[] = [];
-    for (let i = 0; i < reqs.length; i += P.ai.parallel) cmds.push(...await Promise.all(reqs.slice(i, i + P.ai.parallel).map(r => aiCommand(r, opts))));
-    for (const c of cmds) { done.add(c.id); const r = step(state, c); state = r.state; events.push(...r.events); calls++; }
+    const groups = callGroups(aiRequests(state).filter(r => !done.has(r.id)));
+    if (!groups.length) break;
+    const cmds: AiText[] = [];
+    for (let i = 0; i < groups.length; i += P.ai.parallel) for (const xs of await Promise.all(groups.slice(i, i + P.ai.parallel).map(g => aiCommands(g, opts)))) cmds.push(...xs);
+    for (const c of cmds) { done.add(c.id); const r = step(state, c); state = r.state; events.push(...r.events); }
+    calls += groups.length;
   }
   return { state, events, calls };
 }

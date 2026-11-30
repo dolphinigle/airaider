@@ -61,12 +61,12 @@ export function startRun(s: GameState, ev: GameEvent[]): GameState {
   const text = `The squad sets out: ${quest.title}, to ${placeText(quest)}.${Object.keys(items).length ? ` Packed: ${Object.entries(items).map(([u, i]) => `${findMerc(s, u)?.name ?? u} ${BATTLE_ITEM[i]?.name ?? i}`).join(', ')}.` : ''}`;
   s.quest.run.log.push(text);
   ev.push({ t: 'depart', quest: quest.id, text });
-  runRequest(s, s.quest.run); // ui-ai.md: the run call at departure (its before lines; precomputed at plan time)
+  runRequest(s, s.quest.run); // ui-ai.md: the run's before lines (D-1191: one call at departure with the after lines below)
   // D-0721 part 3: the squad carries the quest's Unknowns: each unit one's recruit is rolled now (hidden), its AI calls asked
   for (const d of questDrops(s.quest.run.quest)) for (const t of dropTickets(d)) prepareUnit(s, t);
   const f = foreseeCopy(s);
   s.quest.run.foreseen = f.foreseen; // D-0599: the whole run played on a copy; the real state is untouched
-  runAfterRequest(s, s.quest.run);   // D-0599: the lines after each node and the way home, from the foreseen facts
+  runAfterRequest(s, s.quest.run);   // D-0599: the lines after each node and the way home, from the foreseen facts (D-1191: the same call)
   return f.copy;
 }
 

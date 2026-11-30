@@ -1,11 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, hardGame, openBeds, openRooms } from './unlock-helpers';
-import { aiRequests, checkPreview, checkReply, choices, greetingOf, mercCardLine, newGame, planRunRequest, rewardComment, step, type GameEvent, type GameState, type RunReq } from '../src/engine';
+import { aiRequests, checkPreview, checkReply, choices, greetingOf, mercCardLine, newGame, rewardComment, step, type GameEvent, type GameState, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
 import { AFTER, CHECK_BEFORE, barkOf, checkLine, checkOdds, stockAfter, reportTalk, dialogueNodes, ensureDialogue, oddsWord, shortUtterance, speakNode, speakingLength, type OddsWord } from '../src/engine/quest/dialogue';
 import { runPrompt } from '../src/ai/prompts/run';
+import { callGroups } from '../src/ai/index';
 import { eventLine } from '../src/cli/screen';
-import { applyAiText, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
+import { applyAiText, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
 import { unlabel } from '../src/engine/text/ai';
 import { ARCHETYPES, voiceSetOf } from '../src/engine/roster/archetypes';
 import { QUIRKS } from '../src/engine/text/atoms';
@@ -168,15 +169,14 @@ describe('D-0358 sparse dialogue', () => {
     expect(mercCardLine(a, { ...m, thrall: true })).toBe('');
   });
 
-  it('the planned run call matches the departure request, and is never queued (designer 2026-11-09)', () => {
+  it('D-1191: nothing is asked at plan time; departure asks the before and after lines, one call for both', () => {
     const s = newGame({ seed: 179772 });
-    expect(planRunRequest(s)).toBeNull();
     s.quest.plan = { quest: s.quest.board[0]!.id, squad: s.roster.mercs.slice(0, s.quest.board[0]!.size).map(m => m.id) };
-    const before = clone(s), planned = planRunRequest(s)!;
-    expect(s).toEqual(before); // read only
     expect(aiRequests(s).some(r => r.kind === 'run')).toBe(false);
     startRun(s, []);
-    expect(aiRequests(s).find(r => r.kind === 'run')).toEqual(planned);
+    const runs = aiRequests(s).filter(r => r.kind === 'run');
+    expect(runs.map(r => r.id)).toEqual([`run:${s.quest.board[0]!.id}`, `runAfter:${s.quest.board[0]!.id}`]);
+    expect(callGroups(aiRequests(s)).filter(g => g[0]!.kind === 'run')).toEqual([runs]);
   });
 
   it('Reward comments: one per living merc, stock lines without the AI, the AI end line once it lands, never a number changed', () => {
@@ -296,8 +296,8 @@ describe('D-0358 sparse dialogue', () => {
         const s = newGame({ seed });
         for (const m of s.roster.mercs) m.speech = `blunt; ${quirk}`;
         s.quest.plan = { quest: s.quest.board[0]!.id, squad: s.roster.mercs.slice(0, s.quest.board[0]!.size).map(m => m.id) };
-        for (const p of planRun(s)?.party ?? []) expect(p.speech).toBe('blunt');
         startRun(s, []);
+        for (const p of (aiRequests(s).find(r => r.kind === 'run' && !r.after) as RunReq).party) expect(p.speech).toBe('blunt');
         const after = aiRequests(s).find(r => r.kind === 'run' && r.after) as RunReq;
         for (const p of after.party) {
           expect(p.speech).toBe(quirkSpeech(`blunt; ${quirk}`, `${s.seed}:${s.quest.board[0]!.id}:${p.id}:quirk`));
@@ -421,6 +421,11 @@ describe('D-1156 (D-1103 point 640): a merc\'s check comment follows its odds', 
     for (const cmd of [{ t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }] as const) s = step(s, cmd).state;
     return { s, q };
   };
+  /** the run's two requests as departure asks them (D-1191: one call; nothing at plan time) */
+  const departed = (s: GameState): { before: RunReq; after: RunReq | undefined } => {
+    const rs = aiRequests(step(s, { t: 'endWeek' }).state).filter((r): r is RunReq => r.kind === 'run');
+    return { before: rs.find(r => !r.after)!, after: rs.find(r => r.after) };
+  };
   const lineOf = (band: OddsWord, place: string, text: string): boolean =>
     CHECK_BEFORE[band].some(l => { const t = l.replace('{c}', `the ${place.charAt(0).toLowerCase()}${place.slice(1)}`); return t.charAt(0).toUpperCase() + t.slice(1) === text; });
 
@@ -432,14 +437,14 @@ describe('D-1156 (D-1103 point 640): a merc\'s check comment follows its odds', 
   it('the run request carries each check\'s band from the engine\'s own odds for its goer; the prompt names the bands once and gives each check its own', () => {
     const bands = new Set<string>();
     for (let seed = 1; seed <= 12; seed++) {
-      const { s, q } = planned(seed), req = planRunRequest(s)!;
+      const { s, q } = planned(seed), { before: req, after } = departed(s);
       const want = checkPreview(s, q, s.quest.plan.squad).map(c => oddsWord(c.chance));
       const got = req.nodes.flatMap(n => (n.kind === 'check' ? [n.odds] : []));
       expect(got, `seed ${seed}`).toEqual(want);
-      const p = runPrompt(req);
+      const p = runPrompt(req, ...(after ? [after] : []));
       for (const b of got) expect(p.user).toContain(`Odds: ${b}.`);
       expect(p.system.split('They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot.').length - 1).toBe(1);
-      expect(p.system.match(/^n2 \(.*Odds: .*\): actor: /gm)).toHaveLength(1); // one dealt check example
+      expect(p.system.match(/^n2 \(.*Odds: .*\): before: actor: /gm)).toHaveLength(1); // one dealt check example
       got.forEach(b => bands.add(b!));
     }
     expect(bands.size).toBeGreaterThan(1); // the seeds cover more than one band
@@ -448,7 +453,7 @@ describe('D-1156 (D-1103 point 640): a merc\'s check comment follows its odds', 
   it('the AI-off before line of a check picks its wording by the band (the request\'s fallback, the merc who faces it)', () => {
     const seen = new Set<string>();
     for (let seed = 1; seed <= 12; seed++) {
-      const { s, q } = planned(seed), req = planRunRequest(s)!;
+      const { s, q } = planned(seed), req = departed(s).before;
       for (const [i, n] of q.nodes.entries()) {
         if (n.kind !== 'check' || !req.speaking.includes(i)) continue;
         const band = checkOdds(s, { quest: q, squad: s.quest.plan.squad, items: s.quest.plan.items }, n.skill), text = (req.fallback as Record<string, { before: { text: string }[] }>)[`n${i + 1}`]!.before[0]!.text;
@@ -459,21 +464,21 @@ describe('D-1156 (D-1103 point 640): a merc\'s check comment follows its odds', 
     expect(seen.has('very likely') && seen.has('a long shot')).toBe(true); // a confident and a worried merc both seen
   });
 
-  it('the departure call gives each check its odds and is dealt one fail and one pass example, varied between calls (the designer: "a bit samey")', () => {
-    const shown = new Set<string>();
+  it('the run call gives each check its odds and what happened there, and is dealt one check example, varied between calls (the designer: "a bit samey"; D-1191)', () => {
+    const shown = new Set<string>(), outcomes = new Set<string>();
     for (let seed = 1; seed <= 12; seed++) {
-      const { s, q } = planned(seed);
-      const st = step(s, { t: 'endWeek' }).state, req = aiRequests(st).find(r => r.kind === 'run' && r.after) as RunReq | undefined;
+      const { s, q } = planned(seed), { before, after: req } = departed(s);
       if (!req) continue;
-      const p = runPrompt(req), checks = req.after!.facts.filter(f => /\(needs [^)]+\)\. Odds: /.test(f));
+      const p = runPrompt(before, req), checks = p.user.split('\n').filter(l => /^n\d+: .*\(needs [^)]+\) .*Odds: [^.]+\. Then: /.test(l));
       expect(checks.length, `seed ${seed}`).toBe(q.nodes.filter((n, i) => n.kind === 'check' && req.speaking.includes(i)).length);
-      // the designer: "ai dialogues really like to refer to 'checks' ... immersion breaking": the run calls never say the word
-      for (const x of [p, runPrompt({ ...req, after: undefined })]) expect(`${x.system}\n${x.user}`).not.toMatch(/\bchecks?\b/i);
-      expect(p.system.match(/^n2 \(.*tried it and failed/gm)).toHaveLength(1);
-      expect(p.system.match(/^n3 \(.*tried it and pulled it off/gm)).toHaveLength(1);
-      shown.add(p.system.match(/^n2 .*$/m)![0]);
+      // the designer: "ai dialogues really like to refer to 'checks' ... immersion breaking": the run call never says the word
+      expect(`${p.system}\n${p.user}`).not.toMatch(/\bchecks?\b/i);
+      const ex = p.system.match(/^n2 \(.*Then: \w+ tried it and (failed|pulled it off).*\): before: actor: .* after: .*$/gm);
+      expect(ex).toHaveLength(1);
+      shown.add(ex![0]); outcomes.add(/tried it and failed/.test(ex![0]) ? 'fail' : 'pass');
     }
     expect(shown.size).toBeGreaterThan(1);
+    expect(outcomes.size).toBe(2);
   });
 
   it('every check reacts after it (in the departure call\'s speaking steps), and its stock reaction reads the outcome against the odds', () => {

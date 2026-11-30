@@ -55,10 +55,9 @@ const PREFS = 'airaider.v5.prefs';
 // speed: the quest player's, 2× by default (D-1116); auto: the quest plays on its own, else a click before each fight and claim (D-1103 point 182)
 export interface Prefs { seed: number; speed: 1 | 2 | 4; auto?: boolean }
 const DEFAULT_PREFS: Prefs = { seed: 7, speed: 2, auto: true };
-/** End week waits at most this long for the planned run's AI call; then the stock lines stand (ui-ai.md: AI text is flavor) */
-const END_WAIT_MS = 20000;
-/** D-0721: leaving the report waits at most this long for the prepared week's quest cards; then the board opens with what landed, its facts frozen */
-const PREP_WAIT_MS = 6000;
+/** D-0721: leaving the report waits at most this long for the prepared week's quest cards; then the board opens with what landed, its facts
+ *  frozen. D-1191: the board is one call, longer than one card's, asked at the End week click */
+const PREP_WAIT_MS = 12000;
 
 export const load = <T,>(k: string): T | null => { try { const s = localStorage.getItem(k); return s ? (JSON.parse(s) as T) : null; } catch { return null; } };
 const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage off: play on */ } };
@@ -126,13 +125,11 @@ export function App() {
   // the toasts (ui-language.md "Toast"): icon and signed-number toasts from the events' typed fields and the state before and after
   const toast = useCallback((events: GameEvent[], before?: GameState | null, after?: GameState | null) => stepToasts(events, before, after), []);
 
-  /** apply one command to the latest state; returns the step's result (the run screen animates from it). An AI reply already
-   *  back for a request the step made (the planned run's call, asked at Confirm) lands in the same step. */
+  /** apply one command to the latest state; returns the step's result (the run screen animates from it) */
   const act = useCallback((cmd: Command): StepResult | null => {
     const g = gameRef.current;
     if (!g) return null;
-    let r = step(g, cmd);
-    for (const c of ai.take(r.state)) { const x = step(r.state, c); r = { state: x.state, events: [...r.events, ...x.events] }; }
+    const r = step(g, cmd);
     gameRef.current = r.state;
     noteRaised(g, r.state); // FT-057 (D-1190): a build or tier waits for its tile's animation on the Base grid
     setGame(r.state);
@@ -144,26 +141,15 @@ export function App() {
     if (said?.t === 'bark') speak(r.state.roster.mercs.find(x => x.id === said.unit), said.on === 'gift' ? 'thanks' : said.on, true); // D-0785
     if (r.events.some(e => e.t === 'reveal')) setPull(r.events); // the engine has revealed it all; the screen only presents it
     return r;
-  }, [ai]);
+  }, []);
   const sendNow = useCallback((c: Choice) => {
     const before = gameRef.current; const r = act(c.cmd);
     if (r && c.cmd.t === 'endWeek') sfx('week-end'); // D-1118: the week's end (its toasts then stay quiet a moment)
     if (r) toast(r.events, before, r.state);
   }, [act, toast]);
-  // End week waits for the planned run's AI call (the designer, 2026-11-09), at most END_WAIT_MS; with the AI off nothing waits
+  // D-1191: End week waits for nothing (the run's one AI call is asked at departure; the run's first node waits for it, Run.tsx)
   const [aiWait, setAiWait] = useState(false);
   const waiting = useRef(false);
-  const endNow = useCallback((c: Choice) => {
-    const g = gameRef.current;
-    if (!g || !ai.pending(g)) { sendNow(c); return; }
-    if (waiting.current) return;
-    waiting.current = true; setAiWait(true);
-    void ai.wait(g, END_WAIT_MS).then(() => {
-      waiting.current = false; setAiWait(false);
-      const now = gameRef.current, again = now && choices(now).find(x => x.cmd.t === 'endWeek'); // still listed: the player may have moved on
-      if (again && now.screen.name === g.screen.name) sendNow(again);
-    });
-  }, [ai, sendNow]);
   // D-0721: leaving the report waits for the prepared quests' AI calls, at most PREP_WAIT_MS (the End week spinner's pattern), so the
   // board opens with its twists, checks and odds as they stay; with the AI off, or every card back, nothing waits
   const continueNow = useCallback((c: Choice) => {
@@ -188,7 +174,7 @@ export function App() {
     else sendNow(c);
   }, [sendNow, continueNow]);
   const closeAsk = useCallback(() => setAsking(null), []);
-  const confirmEnd = useCallback(() => { const a = asking; setAsking(null); if (a) endNow(a); }, [asking, endNow]);
+  const confirmEnd = useCallback(() => { const a = asking; setAsking(null); if (a) sendNow(a); }, [asking, sendNow]);
 
   const closePull = useCallback(() => setPull(null), []);
   // D-0547: the week the event card was put away for (the shell's own state, not the save: a reload shows it again)

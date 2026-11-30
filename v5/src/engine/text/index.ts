@@ -10,7 +10,7 @@ import { BOSS_WORDS } from './atoms';
 
 export {
   abilitiesRequest, ruleWords, aiRequests, applyAiText, auditAi, checkReply, line, relicRequest, modLabel, NAME, pruneAi,
-  planRunRequest, QUARTERS_TIERS, quartersKey, questDeal, questRequest, quirkSpeech, recruitRequest, reportRequest, runAfterRequest, runRequest, starWord, styleDeal, themeRequest,
+  QUARTERS_TIERS, quartersKey, questDeal, questRequest, quirkSpeech, recruitRequest, reportRequest, runAfterRequest, runRequest, starWord, styleDeal, themeRequest,
 } from './ai';
 export { ATOMS, STUFF, hashDeal } from './atoms';
 

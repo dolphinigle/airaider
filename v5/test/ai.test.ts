@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { P, aiRequests, choices, newGame, step } from '../src/engine/index';
 import type { AiRequest, Command, GameState, Ticket } from '../src/engine/types';
-import { aiCommand, aiLog, promptFor, settle } from '../src/ai/index';
+import { aiCommand, aiCommands, aiLog, callGroups, promptFor, settle } from '../src/ai/index';
 import { claudeArgs, limiter, parseClaudeOutput } from '../src/ai/claude';
 import { callCodex, codexArgs, parseCodexOutput } from '../src/ai/codex';
 import { PROVIDERS, isProvider } from '../src/ai/providers';
@@ -45,15 +45,14 @@ function fakeOut(sc: Sc, key = '', alt = false): unknown {
 /** D-0721 part 3: an Unknown held now (the Inn's, an event's), its recruit rolled and hidden, its AI call asked; the Unknowns screen open */
 const hide = (s: GameState, t: Ticket): GameState => { s.roster.tickets.push(t); prepareUnit(s, t); s.screen = { name: 'unknowns' }; return s; };
 const fake = (alt = false): Transport => async p => ({ text: JSON.stringify(fakeOut(p.schema as Sc, '', alt)), tokensIn: 10, tokensOut: 10 });
-/** the engine's own picks with new text: an answer that changes no play */
-const sameAnswer = (req: AiRequest): Record<string, unknown> => {
-  const out = fakeOut(promptFor(req).schema as Sc) as Record<string, unknown>, fb = req.fallback;
-  for (const k of ['mods', 'checks', 'pair', 'work', 'battle', 'room', 'quarters', 'ability']) if (k in out && fb[k] != null) out[k] = fb[k];
-  return out;
-};
+/** a request's own answer schema (D-1191: a quest card's answer sits under its key in the board's call) */
+const schemaOf = (req: AiRequest): Sc => (req.kind === 'quest' ? (promptFor(req).schema as Sc).properties!.q1! : promptFor(req).schema as Sc);
+/** the engine's own picks with new text: an answer that changes no play (D-1191: a call's group found by its prompt; each card keeps its picks) */
 const sameTransport = (reqs: () => AiRequest[]): Transport => async p => {
-  const r = reqs().find(x => promptFor(x).user === p.user)!;
-  return { text: JSON.stringify(sameAnswer(r)), tokensIn: 1, tokensOut: 1 };
+  const g = callGroups(reqs()).find(x => promptFor(x).user === p.user)!, out = fakeOut(p.schema as Sc) as Record<string, unknown>;
+  const keep = (o: Record<string, unknown>, fb: Record<string, unknown>): void => { for (const k of ['mods', 'checks', 'pair', 'work', 'battle', 'room', 'quarters', 'ability']) if (k in o && fb[k] != null) o[k] = fb[k]; };
+  if (g[0]!.kind === 'quest') g.forEach((r, i) => keep(out[`q${i + 1}`] as Record<string, unknown>, r.fallback)); else keep(out, g[0]!.fallback);
+  return { text: JSON.stringify(out), tokensIn: 1, tokensOut: 1 };
 };
 
 describe('requests and prompts (ui-ai.md)', () => {
@@ -73,7 +72,7 @@ describe('requests and prompts (ui-ai.md)', () => {
       expect(new Set(reqs.map(sampleKey))).toEqual(new Set(['quest', 'run', 'run-after', 'recruit', 'abilities', 'relic', 'theme', 'report', 'moment'])); // D-1127: the moment of the week (the sample's played week picks one)
       for (const r of reqs) {
         const p: AiPrompt = promptFor(r);
-        expect(p.user.replace(/\b[nm]\d+\b/g, ''), `${r.kind} has a digit`).not.toMatch(/\d/); // node/speaker IDs (n1, m1…) are labels, not game numbers
+        expect(p.user.replace(/\b[nmq]\d+\b/g, ''), `${r.kind} has a digit`).not.toMatch(/\d/); // node/speaker IDs (n1, m1…) are labels, not game numbers
         expect(p.system.length + p.user.length).toBeLessThan(r.kind === 'recruit' ? 4600 : 2200); // D-0278: short; D-0594: the recruit call writes nine fields, the greeting among them; D-0619: and lists six archetypes with their meanings; D-0622: and six Persona samples; E-0215 round 5: a Talks cue per archetype and five gold examples
         const walk = (sc: Sc & { required?: string[]; additionalProperties?: boolean }): void => {
           if (sc.type === 'object') { expect(sc.required).toEqual(Object.keys(sc.properties!)); expect(sc.additionalProperties).toBe(false); Object.values(sc.properties!).forEach(walk); }
@@ -108,14 +107,37 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
   });
 
   it('a good answer passes every field, for every kind', () => {
-    for (const r of sampleRequests(5)) expect(checkReply(r, fakeOut(promptFor(r).schema as Sc) as Record<string, unknown>).bad, r.kind).toEqual([]);
+    for (const r of sampleRequests(5)) expect(checkReply(r, fakeOut(schemaOf(r)) as Record<string, unknown>).bad, r.kind).toEqual([]);
+  });
+
+  it('D-1191: the run\'s two requests and a board\'s cards are one call each; its answer cuts back into each request\'s own, a missing card alone falls back', async () => {
+    let s = newGame({ seed: 5 });
+    const board = aiRequests(s).filter(r => r.kind === 'quest');
+    expect(callGroups(aiRequests(s)).filter(g => g[0]!.kind === 'quest')).toEqual([board]);
+    for (const cmd of [{ t: 'selectQuest', quest: s.quest.board[0]!.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as const) s = step(s, cmd).state;
+    const groups = callGroups(aiRequests(s)), run = groups.find(g => g[0]!.kind === 'run')!, next = groups.find(g => g[0]!.kind === 'quest')!;
+    expect(run.map(r => r.id)).toEqual([`run:${s.quest.board[0]!.id}`, `runAfter:${s.quest.board[0]!.id}`]);
+    expect(next.length).toBeGreaterThan(1);
+    for (const g of [board, run, next]) {
+      const p = promptFor(g);
+      expect(p.user.replace(/\b[nmq]\d+\b/g, '')).not.toMatch(/\d/);
+      expect(p.system.length + p.user.length).toBeLessThan(g[0]!.kind === 'run' ? 3400 : 3000);
+      const cmds = await aiCommands(g, { transport: fake(), provider: 'haiku' });
+      expect(cmds.map(c => c.id)).toEqual(g.map(r => r.id));
+      cmds.forEach((c, i) => expect(checkReply(g[i]!, c.out!).bad, c.id).toEqual([]));
+      expect(aiLog.at(-1)).toMatchObject({ status: 'ok', id: g.map(r => r.id).join(' + ') });
+    }
+    const two: Transport = async p => { const out = fakeOut(p.schema as Sc) as Record<string, unknown>; delete out.q2; return { text: JSON.stringify(out), tokensIn: 1, tokensOut: 1 }; };
+    const cmds = await aiCommands(next, { transport: two, provider: 'haiku' });
+    expect(cmds.map(c => c.out === null)).toEqual(next.map((_, i) => i === 1));
+    expect(aiLog.at(-1)).toMatchObject({ status: 'partial', rejected: [`${next[1]!.id}.(missing)`] });
   });
 
   it('a pick off its deal, a digit or markup keeps that field\'s fallback; the rest lands', () => {
     const s = newGame({ seed: 9 }), req = aiRequests(s).find(r => r.kind === 'quest')!;
     if (req.kind !== 'quest') throw new Error('no quest');
     const q0 = s.quest.board.find(q => q.id === req.ref)!;
-    const fake = fakeOut(promptFor(req).schema as Sc) as Record<string, unknown>;
+    const fake = fakeOut(schemaOf(req)) as Record<string, unknown>;
     const out = { ...fake, mods: ['Dragons'], title: 'The 3 Bridges', hook: 'Burn the <b>nest</b>!', boss: 'Old Moss-Back' };
     expect(checkReply(req, out).bad).toEqual(expect.arrayContaining(['title', 'hook']));
     // R99, E-0387 section 9: an easy card asks no mod and no boss, so neither is checked; a hard card's request picks its one counter mod off the deal
@@ -140,7 +162,7 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     if (req.kind !== 'quest') throw new Error('no quest with drops');
     expect(req.checks.n).toBe(0);
     const skills0 = s.prep!.board.find(x => x.id === req.ref)!.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : []));
-    const out = fakeOut(promptFor(req).schema as Sc, '', true) as Record<string, unknown>;
+    const out = fakeOut(schemaOf(req), '', true) as Record<string, unknown>;
     const q = step(s, { t: 'aiText', id: req.id, out }).state.prep!.board.find(x => x.id === req.ref)!;
     if (checkReply(req, out).ok.mods) expect(q.mods).toEqual(out.mods);
     expect(q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : []))).toEqual(skills0);
@@ -466,7 +488,7 @@ process.stdin.on('end', () => {
     const r = quest();
     await aiCommand(r, { transport: fake(), provider: 'haiku' });
     expect(aiLog.at(-1)).toMatchObject({ kind: 'quest', provider: 'haiku', status: 'ok', cost: 'subscription' });
-    await aiCommand(r, { transport: async () => ({ text: JSON.stringify({ title: 'Nine Wolves 9' }), tokensIn: 1, tokensOut: 1 }), provider: 'haiku' });
+    await aiCommand(r, { transport: async () => ({ text: JSON.stringify({ q1: { title: 'Nine Wolves 9' } }), tokensIn: 1, tokensOut: 1 }), provider: 'haiku' });
     expect(aiLog.at(-1)!.status).toBe('partial');
     expect(aiLog.at(-1)!.rejected).toContain('title');
     await aiCommand(r, { transport: async () => ({ text: 'not json', tokensIn: 1, tokensOut: 1 }), provider: 'luna' });

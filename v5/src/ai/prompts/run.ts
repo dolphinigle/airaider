@@ -1,7 +1,8 @@
-// The run calls (D-0309, D-0358, D-0599): two a quest. The before call (made when the squad is assigned, handed over at departure)
-// writes one bubble before each speaking node and knows nothing of the outcome. The departure call is given the run as the engine
-// foresaw it, as data lines per node, and writes the bubbles after each node for the branch that happens, then each merc's line
-// on the way home and one for pulling out early.
+// The run call (D-0309, D-0358, D-0599; D-1191, E-0421: one call at departure). The engine asks two requests a quest, each with its own
+// checks and fallback: the before lines (the intro and one bubble before each speaking node) and the after lines (the bubbles after
+// each node for the branch that happens, from the run as the engine foresaw it, and each merc's line on the way home). The orchestrator
+// asks both in this one prompt: each step says what lay ahead, then what happened there; the before line is said by someone who does
+// not know yet how it goes. runOut cuts the answer back into each request's own answer. A request alone gets its own half.
 
 import type { RunReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
@@ -26,83 +27,78 @@ const STAKE: Record<string, string> = {
 const ODDS_LINE = `They sound as sure as their odds: ${ODDS_WORDS.slice(0, -1).join(', ')} or ${ODDS_WORDS.at(-1)}.`;
 
 /** D-1156 (the designer: "is the skill check failure dialogue not ai generated? it feels a bit samey"): each call is dealt one check
- *  example of each kind by hash of the call (one fixed example was copied in shape), from these, varied in shape and odds */
-const BEFORE_CHECK = [
-  `room "Old mill": Jammed winch (needs Crafting) ${STAKE.gate}. Odds: likely): actor: Rusted solid. I can free it.`,
-  `room "Cellar": Rotten stair (needs Athletics) ${STAKE.wound}. Odds: a long shot): actor: That stair won't hold me. Here goes.`,
-  `room "Chapel": Sealed reliquary (needs Lore) to win a purse of gold there; a fail loses it. Odds: very likely): actor: Old script. I can read this.`,
-  `room "Riverbank": Rope ferry (needs Survival) ${STAKE.gate}. Odds: a toss-up): actor: Strong current. I might make it.`,
-  `room "Guard post": Barred door (needs Roguery) ${STAKE.injure}. Odds: unlikely): actor: Nasty lock. Keep your heads down.`,
-  `room "Kennel": Snarling hound (needs Animal Handling) ${STAKE.wound}. Odds: very likely): actor: Easy, girl. Good dog.`,
+ *  example by hash of the quest, varied in shape, odds and outcome; E-0421: a step's what-lay-ahead, what happened, before and after */
+const CHECK_EX: [desc: string, then: string, before: string, after: string][] = [
+  [`room "Riverbank": Rope ferry (needs Survival) ${STAKE.gate}. Odds: a toss-up`, 'Isolde tried it and pulled it off: the way is open.', 'actor: Strong current. I might make it.', 'Isolde: Made it. Barely.'],
+  [`room "Guard post": Barred door (needs Roguery) ${STAKE.injure}. Odds: unlikely`, 'Lior tried it and failed: the whole squad got hurt, the quest goes on.', 'actor: Nasty lock. Give me a moment.', 'Lior: Sorry. Everyone all right?'],
+  ['room "Chapel": Sealed reliquary (needs Lore) to win a purse of gold there; a fail loses it. Odds: very likely', 'Lior tried it and pulled it off: they won a purse of gold.', 'actor: Old script. I can read this.', 'Lior: Old words, and gold behind them.'],
+  [`room "Cellar": Rotten stair (needs Athletics) ${STAKE.wound}. Odds: a long shot`, 'Isolde tried it and failed: Isolde got hurt (injury: twisted ankle), the quest goes on.', "actor: That stair won't hold me. Here goes.", 'Isolde: Ow! Knew it would give.'],
+  [`room "Old mill": Jammed winch (needs Crafting) ${STAKE.gate}. Odds: likely`, 'Lior tried it and pulled it off: the way is open.', 'actor: Rusted solid. I can free it.', 'Lior: Turned at last. Come on.'],
 ];
-const AFTER_FAIL = [
-  'room "Old mill": Locked chest (needs Roguery). Odds: unlikely): Umber tried it and failed: a haul of lumber is lost, the quest goes on. Umber: Blasted lock. All that wood, gone.',
-  'room "Riverbank": Rope ferry (needs Survival). Odds: very likely): Isolde tried it and failed: Isolde got hurt (injury: twisted ankle), the quest goes on. Isolde: Ow! How did I slip?',
-  'room "Chapel": Sealed reliquary (needs Lore). Odds: a toss-up): Lior tried it and failed: a rare loot chest is lost, the quest goes on. Lior: Half the words are gone. The chest stays shut.',
-  'room "Guard post": Barred door (needs Roguery). Odds: a long shot): Umber tried it and failed: the whole squad got hurt, the quest goes on. Umber: Told you. Everyone all right?',
-  'room "Kennel": Snarling hound (needs Animal Handling). Odds: likely): Isolde tried it and failed: the quest is over. Isolde: It bit me! We have to go.',
-];
-const AFTER_PASS = [
-  'room "Cellar": Rotten stair (needs Athletics). Odds: likely): Isolde tried it and pulled it off: the way is open. Isolde: Held my weight. Come on.',
-  'room "Old mill": Jammed winch (needs Crafting). Odds: a long shot): Umber tried it and pulled it off: the way is open. Umber: It moved? It actually moved!',
-  'room "Chapel": Sealed reliquary (needs Lore). Odds: very likely): Lior tried it and pulled it off: they won a purse of gold. Lior: Old words, and gold behind them.',
-  'room "Riverbank": Rope ferry (needs Survival). Odds: unlikely): Isolde tried it and pulled it off: nobody got hurt. Isolde: Made it. Barely.',
-  'room "Guard post": Barred door (needs Roguery). Odds: a toss-up): Umber tried it and pulled it off: nobody got hurt. Umber: Got it. Quiet now.',
-];
-/** D-1159 (D-1103 point 651): the ties sentence after the voice line, when a merc of the squad has a tie */
-const ties = (r: RunReq): string => (r.party.some(m => m.ties?.length) ? ` ${TIES}` : '');
-const dealt = (r: RunReq, kind: string, xs: readonly string[]): string => xs[hash(`${r.id}:${r.title}:${kind}`) % xs.length]!;
-
-export function runPrompt(r: RunReq): AiPrompt {
-  return r.after ? afterPrompt(r) : beforePrompt(r);
-}
 
 /** a merc as one plain line: id, name, persona and traits, its ties to the squad as background (D-1123: the blurb, only for family or a status; D-1159: TIES), then how they talk, a dealt quirk (D-0548: the part after the semicolon,
- *  on the departure call of one quest in P.ai.quirkEvery) and their own sample lines; empty parts left out */
+ *  on the after lines' request of one quest in P.ai.quirkEvery) and their own sample lines; empty parts left out */
 function mercLine(m: RunReq['party'][number]): string {
   const [tone = '', quirk = ''] = m.speech.split(';').map(x => x.trim()), who = [m.persona, m.traits.join(', ')].filter(Boolean).join('; ');
   const says = (m.speechExamples ?? []).map(x => `"${x}"`).join(' ');
   return `${m.id} ${m.name}${who ? `: ${who}` : ''}.${m.epithet ? ` The company calls them ${m.name.split(' ')[0]} ${m.epithet}; another merc may call them that in one bubble, once in the whole reply.` : ''}${m.ties?.length ? ` Background: ${m.ties.join('; ')}.` : ''}${tone ? ` Talks: ${tone}.` : ''}${quirk ? ` Habit, used in just one of their lines: ${quirk}.` : ''}${says ? ` Says things like: ${says}` : ''}`;
 }
-const header = (r: RunReq): string[] => [
-  `Quest: ${r.title}. ${r.hook}`,
-  `Place: ${r.place}.${r.weather ? ` Weather: ${r.weather}.` : ''} Foes: ${foeWords(r.foeType)}.`, // D-1114: the LOCATION and its one weather
-  'Mercs:',
-  ...r.party.map(mercLine),
-];
 
-/** D-0358: one bubble before each speaking node (the squad has not seen how it goes). */
-function beforePrompt(r: RunReq): AiPrompt {
-  const ids = r.party.map(m => m.id), props: Record<string, Schema> = {};
-  const situations = r.speaking.map(i => {
-    const node = r.nodes[i]!, key = `n${i + 1}`;
-    props[key] = obj({ before: arr(said([...(node.kind === 'check' ? ['actor'] : []), ...ids]), 1, 1) });
-    // D-1114 (D-1103 point 221): the room first, then the fight or the curio and what rides on its check; D-1156 (point 640): its odds for whoever tries it
-    return `${key}: ${node.room ? `room "${node.room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}` : `fight with ${(node.foes ?? r.foes).join(', ')}` : `${node.place ? node.place : 'Something'} (needs ${node.skill}) ${node.prize ? `to win ${node.prize} there; a fail loses it` : STAKE[node.hazard ?? (node.endsQuest ? 'gate' : 'injure')] ?? STAKE.injure}${node.odds ? `. Odds: ${node.odds}` : ''}`}.`;
-  });
-  const check = r.speaking.some(i => r.nodes[i]?.kind === 'check'), solo = ids.length === 1;
-  props.intro = arr(said(ids), solo ? 1 : 2, 1); // D-1075
-  return { name: 'quest_run', system: [
-    `Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. ${BUBBLE}`,
-    `intro: ${solo ? 'one bubble' : 'one or two bubbles from different mercs'} as the squad sets out, about the quest itself: the place, the foes or the job.`,
-    `${VOICE}${ties(r)}${check ? ` For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. ${ODDS_LINE}` : ''}`,
-    [check ? 'Examples from another quest:' : 'An example from another quest:', 'intro: Lior: Bandits again? Easy money.', 'n1 (room "Forest track": fight with a bandit captain): Lior: Stay close, Isolde.', ...(check ? [`n2 (${dealt(r, 'check', BEFORE_CHECK)}`] : [])].join('\n'),
-  ].join('\n\n'), user: [...header(r), ...situations].join('\n'), schema: obj(props) };
+/** D-1114 (D-1103 point 221): a step in words: the room first, then the fight or the curio and what rides on its check; D-1156 (point 640): its odds for whoever tries it */
+function stepWords(r: RunReq, i: number): string {
+  const node = r.nodes[i];
+  if (!node) return 'the treasure';
+  return `${node.room ? `room "${node.room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}` : `fight with ${(node.foes ?? r.foes).join(', ')}` : `${node.place ? node.place : 'Something'} (needs ${node.skill}) ${node.prize ? `to win ${node.prize} there; a fail loses it` : STAKE[node.hazard ?? (node.endsQuest ? 'gate' : 'injure')] ?? STAKE.injure}${node.odds ? `. Odds: ${node.odds}` : ''}`}`;
 }
 
-/** D-0599: the bubbles after each node and on the way home, from the run as foreseen. */
-function afterPrompt(r: RunReq): AiPrompt {
-  const a = r.after!, ids = r.party.map(m => m.id), solo = ids.length === 1, props: Record<string, Schema> = {};
-  r.speaking.forEach(i => { props[`n${i + 1}`] = obj({ after: arr(said(ids), solo ? 1 : 2, 1) }); });
-  props.reward = obj(Object.fromEntries(r.party.filter(m => a.alive.includes(m.id)).map(m => [m.id, obj({ end: str, face: strEnum(FACES) })])));
-  return { name: 'quest_run', system: [
-    `Write speech bubbles for mercenaries on a fantasy quest that has just played out. ${BUBBLE}`,
-    `The lines below say what happened at each step listed. after: ${solo ? 'one bubble' : 'one or two bubbles from different mercs,'} said right after that step, about what just happened there to the speaker or a squadmate.${solo ? '' : ' The second may answer or agree with the first, by first name.'} A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.`,
-    VOICE + ties(r),
-    'In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.',
-    ['Examples from another quest:',
-      ...(solo ? [] : ["n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine."]),
-      `n2 (${dealt(r, 'fail', AFTER_FAIL)}`, `n3 (${dealt(r, 'pass', AFTER_PASS)}`,
-      'Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.'].join('\n'),
-  ].join('\n\n'), user: [...header(r), ...a.facts, a.end, ...r.party.filter(m => a.talk?.[m.id]).map(m => `Home talk, ${m.id}: ${a.talk![m.id]}.`)].join('\n'), schema: obj(props) };
+/** The one run call: the before lines' request and the after lines' request of one quest, in any order (either alone gets its own half). */
+export function runPrompt(...reqs: RunReq[]): AiPrompt {
+  const before = reqs.find(x => !x.after), after = reqs.find(x => x.after), r = after ?? before!, a = after?.after, ids = r.party.map(m => m.id), solo = ids.length === 1, props: Record<string, Schema> = {};
+  const then = new Map((after?.speaking ?? []).map((i, j) => [i, a!.facts[j]]));
+  const steps = [...new Set([...(before?.speaking ?? []), ...(after?.speaking ?? [])])].sort((x, y) => x - y);
+  const check = steps.some(i => r.nodes[i]?.kind === 'check');
+  if (before) props.intro = arr(said(ids), solo ? 1 : 2, 1); // D-1075
+  const lines = steps.map(i => {
+    const key = `n${i + 1}`, node: Record<string, Schema> = {};
+    if (before?.speaking.includes(i)) node.before = arr(said([...(r.nodes[i]?.kind === 'check' ? ['actor'] : []), ...ids]), 1, 1);
+    if (then.has(i)) node.after = arr(said(ids), solo ? 1 : 2, 1);
+    props[key] = obj(node);
+    return `${key}: ${stepWords(r, i)}.${then.has(i) ? ` Then: ${then.get(i)}` : ''}`;
+  });
+  if (a) props.reward = obj(Object.fromEntries(r.party.filter(m => a.alive.includes(m.id)).map(m => [m.id, obj({ end: str, face: strEnum(FACES) })])));
+  // the examples, from another quest: a fight step, and one check step dealt by hash (D-1156); each shows the halves asked
+  const ex = (desc: string, what: string, b: string, af: string): string => `(${desc}${a ? `. Then: ${what.replace(/\.$/, '')}` : ''}):${before ? ` before: ${b}` : ''}${a ? ` after: ${af}` : ''}`;
+  const c = CHECK_EX[hash(`${r.ref}:${r.title}:check`) % CHECK_EX.length]!;
+  const fight = solo ? ex('room "Forest track": fight with bandits', 'won; Lior dealt the most damage', 'Lior: Here they come.', 'Lior: That went quick.')
+    : ex('room "Forest track": fight with bandits', 'won; Isolde went down (injury: cracked rib); Lior dealt the most damage', 'Lior: Bandits ahead. Swords out.', "Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine.");
+  const system = [
+    `Write speech bubbles for mercenaries on a fantasy quest${a ? ' that has just played out' : ''}. ${BUBBLE}`,
+    ...(before ? [`intro: ${solo ? 'one bubble' : 'one or two bubbles from different mercs'} as the squad sets out, about the quest itself: the place, the foes or the job.`] : []),
+    `Each step below says what lay ahead${a ? ', then what happened there' : ''}.${before ? ` before: one bubble as the squad reaches that step, about what lies just ahead, said by someone who does not know yet how it goes, so it gives no hint of what happens there.${check ? ` For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. ${ODDS_LINE} The odds set how sure they sound; how it goes stays unsaid.` : ''}` : ''}`,
+    ...(a ? [`after: ${solo ? 'one bubble' : 'one or two bubbles from different mercs,'} said right after that step, about what just happened there to the speaker or a squadmate.${solo ? '' : ' The second may answer or agree with the first, by first name.'} A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.`] : []),
+    VOICE + (r.party.some(m => m.ties?.length) ? ` ${TIES}` : ''), // D-1159 (D-1103 point 651): the ties sentence, when a merc of the squad has a tie
+    ...(a ? ['In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.'] : []),
+    ['Examples from another quest:', ...(before ? ['intro: Lior: Bandits again? Easy money.'] : []), `n1 ${fight}`, ...(check ? [`n2 ${ex(...c)}`] : []),
+      ...(a ? ['Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.'] : [])].join('\n'),
+  ].join('\n\n');
+  const user = [
+    `Quest: ${r.title}. ${r.hook}`,
+    `Place: ${r.place}.${r.weather ? ` Weather: ${r.weather}.` : ''} Foes: ${foeWords(r.foeType)}.`, // D-1114: the LOCATION and its one weather
+    'Mercs:',
+    ...r.party.map(mercLine),
+    ...lines,
+    ...(a ? [a.end, ...r.party.filter(m => a.talk?.[m.id]).map(m => `Home talk, ${m.id}: ${a.talk![m.id]}.`)] : []),
+  ].join('\n');
+  return { name: 'quest_run', system, user, schema: obj(props) };
+}
+
+/** the run's answer cut back into the before lines' answer (intro, each step's before) and the after lines' (each step's after, reward) */
+export function runOut(out: Record<string, unknown>): { before: Record<string, unknown>; after: Record<string, unknown> } {
+  const before: Record<string, unknown> = { intro: out.intro }, after: Record<string, unknown> = { reward: out.reward };
+  for (const [k, v] of Object.entries(out)) if (/^n\d+$/.test(k) && v && typeof v === 'object') {
+    const n = v as Record<string, unknown>;
+    if (n.before !== undefined) before[k] = { before: n.before };
+    if (n.after !== undefined) after[k] = { after: n.after };
+  }
+  return { before, after };
 }

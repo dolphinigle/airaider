@@ -1,38 +1,83 @@
 === system
-Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. Plain spoken words, three to eight words a bubble.
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
 
 intro: one bubble as the squad sets out, about the quest itself: the place, the foes or the job.
 
-speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it. For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot.
+Each step below says what lay ahead, then what happened there. before: one bubble as the squad reaches that step, about what lies just ahead, said by someone who does not know yet how it goes, so it gives no hint of what happens there. For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot. The odds set how sure they sound; how it goes stays unsaid.
+
+after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it.
+
+In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.
 
 Examples from another quest:
 intro: Lior: Bandits again? Easy money.
-n1 (room "Forest track": fight with a bandit captain): Lior: Stay close, Isolde.
-n2 (room "Kennel": Snarling hound (needs Animal Handling) to get past it; a fail hurts whoever tries. Odds: very likely): actor: Easy, girl. Good dog.
+n1 (room "Forest track": fight with bandits. Then: won; Lior dealt the most damage): before: Lior: Here they come. after: Lior: That went quick.
+n2 (room "Riverbank": Rope ferry (needs Survival) to get past it; a fail ends the quest. Odds: a toss-up. Then: Isolde tried it and pulled it off: the way is open): before: actor: Strong current. I might make it. after: Isolde: Made it. Barely.
+Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.
 
 === user
-Quest: Hunt in the dreaming god. Cultists gather near the dreaming god.
-Place: the dreaming god. Weather: cold snap. Foes: Cultists (robed fanatics: hexes, fire rites, sacrificial knives).
+Quest: Hunt in the roosted castle. Cultists gather near the roosted castle.
+Place: the roosted castle. Weather: snowfall. Foes: Cultists (robed fanatics: hexes, fire rites, sacrificial knives).
 Mercs:
-m1 Ines Ashford: Hot-blooded; Brave, Proud.
-n1: room "Floating altar steps": Stack of brass offering plates (needs Spirit) to win a purse of gold there; a fail loses it. Odds: a long shot.
-n2: room "The dreaming god's face": fight with Cultist Rogue, Elite Cultist Support Mage.
+m1 Garlak Flintshank: Hot-blooded; Brave, Proud.
+n1: room "Kitchens": Kobold coin nest (needs Intimidation) to win a purse of gold there; a fail loses it. Odds: a long shot. Then: Garlak tried it and failed: a purse of gold is lost, the quest goes on.
+n2: room "Keep top": fight with Cultist Rogue, Elite Cultist Support Mage. Then: won.
+End: the quest was done; brought home part of the purse.
+Home talk, m1: what they want back at the fort.
 
 === schema
 {
  "type": "object",
  "additionalProperties": false,
  "required": [
+  "intro",
   "n1",
   "n2",
-  "intro"
+  "reward"
  ],
  "properties": {
+  "intro": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "speaker",
+     "text",
+     "face"
+    ],
+    "properties": {
+     "speaker": {
+      "type": "string",
+      "enum": [
+       "m1"
+      ]
+     },
+     "text": {
+      "type": "string"
+     },
+     "face": {
+      "type": "string",
+      "enum": [
+       "neutral",
+       "happy",
+       "serious",
+       "shocked"
+      ]
+     }
+    }
+   },
+   "minItems": 1,
+   "maxItems": 1
+  },
   "n1": {
    "type": "object",
    "additionalProperties": false,
    "required": [
-    "before"
+    "before",
+    "after"
    ],
    "properties": {
     "before": {
@@ -69,17 +114,8 @@ n2: room "The dreaming god's face": fight with Cultist Rogue, Elite Cultist Supp
      },
      "minItems": 1,
      "maxItems": 1
-    }
-   }
-  },
-  "n2": {
-   "type": "object",
-   "additionalProperties": false,
-   "required": [
-    "before"
-   ],
-   "properties": {
-    "before": {
+    },
+    "after": {
      "type": "array",
      "items": {
       "type": "object",
@@ -115,39 +151,114 @@ n2: room "The dreaming god's face": fight with Cultist Rogue, Elite Cultist Supp
     }
    }
   },
-  "intro": {
-   "type": "array",
-   "items": {
-    "type": "object",
-    "additionalProperties": false,
-    "required": [
-     "speaker",
-     "text",
-     "face"
-    ],
-    "properties": {
-     "speaker": {
-      "type": "string",
-      "enum": [
-       "m1"
-      ]
+  "n2": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "before",
+    "after"
+   ],
+   "properties": {
+    "before": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "speaker",
+       "text",
+       "face"
+      ],
+      "properties": {
+       "speaker": {
+        "type": "string",
+        "enum": [
+         "m1"
+        ]
+       },
+       "text": {
+        "type": "string"
+       },
+       "face": {
+        "type": "string",
+        "enum": [
+         "neutral",
+         "happy",
+         "serious",
+         "shocked"
+        ]
+       }
+      }
      },
-     "text": {
-      "type": "string"
+     "minItems": 1,
+     "maxItems": 1
+    },
+    "after": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "speaker",
+       "text",
+       "face"
+      ],
+      "properties": {
+       "speaker": {
+        "type": "string",
+        "enum": [
+         "m1"
+        ]
+       },
+       "text": {
+        "type": "string"
+       },
+       "face": {
+        "type": "string",
+        "enum": [
+         "neutral",
+         "happy",
+         "serious",
+         "shocked"
+        ]
+       }
+      }
      },
-     "face": {
-      "type": "string",
-      "enum": [
-       "neutral",
-       "happy",
-       "serious",
-       "shocked"
-      ]
+     "minItems": 1,
+     "maxItems": 1
+    }
+   }
+  },
+  "reward": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "m1"
+   ],
+   "properties": {
+    "m1": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "end",
+      "face"
+     ],
+     "properties": {
+      "end": {
+       "type": "string"
+      },
+      "face": {
+       "type": "string",
+       "enum": [
+        "neutral",
+        "happy",
+        "serious",
+        "shocked"
+       ]
+      }
      }
     }
-   },
-   "minItems": 1,
-   "maxItems": 1
+   }
   }
  }
 }
