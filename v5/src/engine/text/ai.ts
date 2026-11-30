@@ -254,12 +254,12 @@ const qualityWords = (q: { group: string; value: string }): string =>
 export function relicRequest(s: GameState, x: Relic, found = foundWords(x.text)): void {
   const made = x.made, memory = made ? crafterMemory(s, made.by, x.id) : '', fixed = craftSubtype(made, x.type), c = made?.carried;
   // D-1182 (point 720): a fixed subtype (a Mining Artisan's Baubles, Material) is the call's one kind; what carried from the material, in words
-  const carried = [...(c?.quality ? [qualityWords(c.quality)] : []), ...(c?.type ? ['the same kind of thing'] : [])];
+  const carried = c?.quality ? [qualityWords(c.quality)] : [];
   put(s, {
     id: `relic:${x.id}`, kind: 'relic', ref: x.id, week: s.week, found: made ? '' : found, type: x.type.toLowerCase(), kinds: (fixed ? [fixed] : RELIC_SUBTYPES[x.type] ?? []).map(k => k.toLowerCase()),
     qualities: x.qualities.map(qualityWords), fallback: { kind: (x.subtype ?? '').toLowerCase(), name: x.name, line: x.text },
     // D-1181 (D-1103 points 716-718): a crafted relic's maker, one of its memories and its material; its line is the piece's art text
-    ...(made ? { maker: made.name, ...(memory ? { memory } : {}), ...(made.material ? { material: { name: made.material.name, type: made.material.type.toLowerCase(), ...(carried.length ? { carried } : {}) } } : {}) } : {}),
+    ...(made ? { maker: made.name, ...(memory ? { memory } : {}), ...(made.material ? { material: { name: made.material.name, type: made.material.type.toLowerCase(), ...(carried.length ? { carried } : {}), ...(c?.type ? { keptType: true as const } : {}) } } : {}) } : {}),
   });
 }
 /** D-1181 (point 716: "it can reference a memory for fun related to the crafter"): one of the crafter's memories, picked by the relic's

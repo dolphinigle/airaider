@@ -1,60 +1,134 @@
-/* D-1179: the Relic menu. The units on the left (a press picks one), the picked unit's relic and the sorted stock as cards on the
-   right; the wrong-Type line in the warn colour on its soft fill, readable on the parchment panel. No rotated text. */
-.rl-wrap { display: grid; grid-template-columns: minmax(230px, 300px) 1fr; gap: var(--s3); align-items: start; }
-@media (max-width: 760px) { .rl-wrap { grid-template-columns: 1fr; } }
-.rl-units { display: grid; gap: 6px; }
-.rl-unit { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; align-items: start; text-align: left; padding: 6px 8px;
-  border-radius: var(--r); border: 1.5px solid var(--hair); background: var(--panel); color: var(--ink); font: inherit; cursor: pointer; }
-.rl-unit:hover:not(:disabled) { background: var(--card); }
-.rl-unit.on { border-color: var(--ink); outline: 2px solid var(--focus); }
-.rl-uinfo { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; }
-.rl-uname { font-size: 15px; overflow-wrap: anywhere; }
-.rl-want { display: inline-flex; gap: 4px; align-items: center; font-size: 13px; }
-.rl-wic { width: 22px; height: 22px; vertical-align: middle; }
-.rl-held { display: inline-flex; flex-wrap: wrap; gap: 4px; align-items: center; padding: 2px 6px; border-radius: var(--r); border: 1.5px solid var(--hair); background: var(--card); max-width: 100%; }
-.rl-held.match { border-color: var(--ok); background: var(--ok-soft); }
-.rl-held.wrong { border-color: var(--warn); border-style: dashed; }
-.rl-hname { font-size: 13px; font-weight: 600; }
-.rl-hic { width: 26px; height: 26px; }
-.rl-pow { font-size: 15px; }
-.rl-none { font-size: 13px; color: var(--muted); padding: 2px 8px; border: 1.5px dashed var(--hair); border-radius: var(--r); }
-.rl-ok { display: inline-block; padding: 1px 7px; border-radius: var(--r-pill); font-size: 12px; font-weight: 700; color: #1f5536; background: var(--ok-soft); border: 1px solid var(--ok); white-space: nowrap; }
+/* D-1179, D-1182 (D-1103 point 722): the Relic menu as a game screen. The company on top (a portrait, its relic socket under the face),
+   the shelf of relic tiles below (big Type art, stars, coins, quality icons), the material slot and the Unknowns after. Right Type:
+   a green ring; wrong Type: an orange dashed ring and "½". No rotated text; every number written on the surface. */
+.rl-screen { --rl-fit: var(--ok); --rl-wrong: var(--warn); }
+.rl-screen.dragging { user-select: none; }
+.rl-h { margin: 10px 0 6px; font-size: 15px; }
+.rl-hint { margin: 4px 0 8px; }
+
+/* the company: one card a unit */
+.rl-company { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 8px; margin: 6px 0 10px; }
+.rl-thrallnote { grid-column: 1 / -1; margin: 0; }
+.rl-u { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 6px 8px; border-radius: var(--r-lg);
+  border: 2px solid var(--hair); background: var(--panel); color: var(--ink); transition: transform .12s, box-shadow .12s, border-color .12s; }
+.rl-u.on { border-color: var(--ink); box-shadow: 0 0 0 3px var(--focus); }
+.rl-u.drop-fit { border-color: var(--rl-fit); box-shadow: 0 0 0 3px color-mix(in srgb, var(--rl-fit) 35%, transparent); background: color-mix(in srgb, var(--ok-soft) 55%, var(--panel)); }
+.rl-u.drop-wrong { border-color: var(--rl-wrong); border-style: dashed; background: color-mix(in srgb, var(--warn-soft) 55%, var(--panel)); }
+.rl-u.over { transform: scale(1.05); }
+.rl-u.pop { animation: rl-pop .8s ease-out; }
+@keyframes rl-pop { 0% { transform: scale(1); box-shadow: 0 0 0 0 var(--rl-fit); } 30% { transform: scale(1.1); box-shadow: 0 0 0 8px color-mix(in srgb, var(--rl-fit) 45%, transparent); } 100% { transform: scale(1); box-shadow: 0 0 0 0 transparent; } }
+.rl-ubtn { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.rl-uname { font-size: 13px; text-align: center; line-height: 1.15; overflow-wrap: anywhere; }
+.rl-sock { position: relative; display: flex; align-items: center; gap: 6px; width: 100%; max-width: 124px; min-height: 52px; padding: 4px 6px;
+  border-radius: var(--r); border: 2.5px solid var(--hair); background: var(--sunk); }
+.rl-sock.fit { border-color: var(--rl-fit); background: var(--ok-soft); }
+.rl-sock.wrong { border-color: var(--rl-wrong); border-style: dashed; background: var(--warn-soft); }
+.rl-sock.none { border-style: dashed; justify-content: center; }
+.rl-sockic { width: 40px; height: 40px; flex: none; }
+.rl-sockic.ghost, .rl-artic.ghost { filter: grayscale(1) brightness(.35); opacity: .35; }
+.rl-sockinfo { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; min-width: 0; }
+.rl-sockinfo.none { font-size: 12px; color: var(--muted); }
+.rl-pow { font-size: 16px; }
+.rl-half { position: absolute; top: -9px; right: -8px; min-width: 22px; height: 22px; display: grid; place-items: center; padding: 0 4px; border-radius: var(--r-pill);
+  font: 800 13px/1 var(--body); color: #fff; background: var(--rl-wrong); border: 2px solid var(--panel); }
+.rl-half.big { top: 2px; right: 2px; min-width: 28px; height: 28px; font-size: 16px; }
+.rl-wait { position: absolute; bottom: -10px; left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 1px 6px; border-radius: var(--r-pill);
+  font-size: 11px; font-weight: 700; color: var(--ink); background: var(--brass-soft); border: 1px solid var(--brass); }
+.rl-want { display: inline-flex; gap: 3px; align-items: center; font-size: 12px; margin-top: 4px; }
+.rl-wic { width: 20px; height: 20px; vertical-align: middle; }
+.rl-hname { font-size: 11px; color: var(--muted); text-align: center; line-height: 1.15; overflow-wrap: anywhere; }
+.rl-delta { position: absolute; top: 4px; left: 4px; padding: 2px 7px; border-radius: var(--r-pill); font: 800 14px/1.2 var(--body);
+  background: var(--panel); border: 1.5px solid var(--hair); color: var(--ink); }
+.rl-delta.up { color: #fff; background: var(--rl-fit); border-color: var(--rl-fit); }
+.rl-delta.down { color: #fff; background: var(--rl-wrong); border-color: var(--rl-wrong); }
+
+/* the picked unit's strip */
+.rl-picked { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 8px; padding: 6px 10px; border-radius: var(--r);
+  border: 2px solid var(--ink); background: var(--card); --face-size: 40px; }
+.rl-pickedtx { flex: 1 1 260px; font-size: 14px; }
+.rl-pickedbtns { display: flex; gap: 6px; }
+
+/* the filter chips and the sort */
+.rl-bar { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; justify-content: space-between; margin: 0 0 8px; }
+.rl-chips, .rl-sort { display: flex; flex-wrap: wrap; gap: 4px; }
+.rl-fchip { display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; min-height: 30px; border-radius: var(--r-pill); border: 1.5px solid var(--hair);
+  background: var(--panel); color: var(--ink); font: 600 13px/1 var(--body); cursor: pointer; }
+.rl-fchip.on { background: var(--ink); color: var(--panel); border-color: var(--ink); }
+.rl-fic { width: 20px; height: 20px; }
+
+/* the shelf: relic tiles */
+.rl-shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; align-items: start; }
+.rl-tile { position: relative; display: grid; grid-template-columns: 72px minmax(0, 1fr) auto; grid-template-areas: "art info key" "qs qs qs";
+  gap: 4px 8px; align-content: start; padding: 8px 10px; border-radius: var(--r-lg); border: 2px solid var(--hair); background: var(--panel); color: var(--ink);
+  cursor: grab; touch-action: none; transition: box-shadow .12s, transform .12s; }
+.rl-tile > :not(.rl-art):not(.rl-tinfo):not(.rl-key):not(.rl-qs) { grid-column: 1 / -1; }
+.rl-tile:hover { box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+.rl-tile.fit { border-color: var(--rl-fit); border-width: 3px; box-shadow: 0 0 0 3px color-mix(in srgb, var(--rl-fit) 25%, transparent); background: color-mix(in srgb, var(--ok-soft) 40%, var(--panel)); }
+.rl-tile.wrong { border-color: var(--rl-wrong); border-style: dashed; border-width: 3px; }
+.rl-tile.mat { border-color: var(--brass); background: var(--brass-soft); }
+.rl-tile.lifted { opacity: .45; transform: scale(.97); }
+.rl-tile.unknown { cursor: default; touch-action: auto; grid-template-columns: 72px minmax(0, 1fr); grid-template-areas: "art info" "qs qs"; }
+.rl-art { grid-area: art; position: relative; width: 72px; height: 72px; display: grid; place-items: center; border-radius: var(--r); background: var(--card); }
+.rl-artic { width: 64px; height: 64px; }
+.rl-ghost .rl-artic { width: 72px; height: 72px; }
+.rl-ghost { margin: -36px 0 0 -36px; }
+.rl-qmark { position: absolute; font: 800 30px/1 var(--display); color: var(--ink); }
+.rl-tinfo { grid-area: info; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.rl-name { font-size: 15px; line-height: 1.15; overflow-wrap: anywhere; }
+.rl-type { font-size: 12px; color: var(--muted); }
+.rl-stars { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.rl-key { grid-area: key; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+.rl-key b { font-size: 22px; line-height: 1; }
+.rl-key.best { align-items: center; --face-size: 34px; }
+.rl-key.best b { font-size: 15px; }
+.rl-gain { padding: 1px 6px; border-radius: var(--r-pill); font: 800 13px/1.2 var(--body); background: var(--sunk); }
+.rl-gain.up { color: #fff; background: var(--rl-fit); }
+.rl-gain.down { color: #fff; background: var(--rl-wrong); }
+.rl-qs { grid-area: qs; display: flex; flex-wrap: wrap; gap: 4px; }
+.rl-q { display: inline-flex; align-items: center; gap: 3px; padding: 1px 5px 1px 1px; border-radius: var(--r); border: 1.5px solid transparent; }
+.rl-q.hit { border-color: var(--rl-fit); background: var(--ok-soft); }
+.rl-q.miss { opacity: .55; }
+.rl-qn { font-size: 12px; font-weight: 600; }
+.rl-carried { font-family: "Game Emoji", sans-serif; font-size: 12px; }
+.rl-fitline { margin: 0; padding: 2px 6px; border-radius: var(--r-sm); font-size: 13px; font-weight: 700; }
+.rl-fitline.fit { color: #1f5536; background: var(--ok-soft); }
+.rl-fitline.wrong { color: var(--warn); background: var(--warn-soft); }
+.rl-effect { margin: 0; font-size: 13px; }
+.rl-heldby, .rl-matnow { margin: 0; font-size: 12px; }
+.rl-btns { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; cursor: default; }
+/* D-1181: Made by with the face, the material, the lore */
+.rl-made { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 12px; }
+.rl-maker, .rl-mat { display: inline-flex; align-items: center; gap: 4px; --face-size: 26px; }
+.rl-mat { padding: 1px 8px; border-radius: 999px; border: 1px solid var(--brass); background: var(--brass-soft); }
+.rl-gone { font-family: "Game Emoji", sans-serif; }
+.rl-lore { margin: 0; font-size: 12px; font-style: italic; color: var(--ink); }
+
+/* the material slot and the Unknowns */
+.rl-lower { display: grid; gap: 10px; margin-top: 12px; }
+.rl-matslot { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 8px 12px; border-radius: var(--r-lg); border: 2px dashed var(--brass); background: var(--brass-soft); }
+.rl-matslot.off { border-color: var(--hair); background: var(--sunk); }
+.rl-matslot.drop-fit { border-style: solid; box-shadow: 0 0 0 3px color-mix(in srgb, var(--brass) 40%, transparent); }
+.rl-matsock { width: 56px; height: 56px; flex: none; display: grid; place-items: center; border-radius: var(--r); border: 2.5px dashed var(--brass); background: var(--panel); font: 28px/1 "Game Emoji", sans-serif; }
+.rl-matsock.full { border-style: solid; }
+.rl-matinfo { flex: 1 1 260px; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.rl-matname { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.rl-carryline { margin: 0; font-size: 12px; color: var(--ink); }
+.rl-tile .rl-carryline { padding: 2px 6px; border-radius: var(--r-sm); background: var(--brass-soft); }
+
+@media (max-width: 520px) {
+  .rl-company { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); }
+  .rl-sock { padding: 4px; gap: 4px; }
+  .rl-sockic { width: 30px; height: 30px; }
+  .rl-sockinfo .sr { flex-wrap: wrap; max-width: 100%; }
+  .rl-shelf { grid-template-columns: 1fr; }
+}
+
+/* shared: the wrong-Type and next-week pills (the unit's relic, read only, and the stock) */
 .rl-wrong, .ur-wrong, .st-wrong { display: inline-block; padding: 1px 7px; border-radius: var(--r-pill); font-size: 12px; font-weight: 700;
   color: var(--warn); background: var(--warn-soft); border: 1px solid var(--warn); white-space: nowrap; }
 .rl-works, .ur-works, .st-works { display: inline-block; padding: 1px 7px; border-radius: var(--r-pill); font-size: 12px; color: var(--ink);
   background: var(--sunk); border: 1px solid var(--hair); white-space: nowrap; }
-.rl-main { display: grid; gap: var(--s3); min-width: 0; }
-.rl-h { margin: 10px 0 4px; font-size: 15px; }
-.rl-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 8px; }
-.rl-card { padding: 8px 10px; border-radius: var(--r); border: 1.5px solid var(--hair); background: var(--panel); color: var(--ink); display: grid; gap: 4px; }
-.rl-card.wrong { border-color: var(--warn); border-style: dashed; }
-.rl-card.match { border-color: var(--ok); border-width: 2px; background: color-mix(in srgb, var(--ok-soft) 35%, var(--panel)); }
-.rl-okline { margin: 0; font-size: 13px; font-weight: 700; color: #1f5536; background: var(--ok-soft); padding: 3px 6px; border-radius: var(--r-sm); }
-.rl-q.miss { opacity: 0.45; }
-.rl-top { display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: center; }
-.rl-pic { width: 48px; height: 48px; display: grid; place-items: center; background: var(--card); border-radius: var(--r); }
-.rl-picic { width: 42px; height: 42px; }
-.rl-id { display: flex; flex-direction: column; min-width: 0; }
-.rl-name { font-size: 15px; }
-.rl-key { display: flex; flex-direction: column; align-items: flex-end; }
-.rl-key b { font-size: 20px; }
-.rl-full { font-size: 11px; color: var(--muted); }
-.rl-chips { display: flex; flex-wrap: wrap; gap: 4px; }
-.rl-effect { margin: 0; font-size: 13px; }
-.rl-wrongline { margin: 0; font-size: 13px; font-weight: 700; color: var(--warn); background: var(--warn-soft); padding: 3px 6px; border-radius: var(--r-sm); }
-.rl-btns { display: flex; gap: 6px; justify-content: flex-end; }
-.rl-stock { display: flex; flex-wrap: wrap; gap: 6px; }
-.rl-sitem { display: inline-flex; gap: 6px; align-items: center; padding: 4px 8px; border-radius: var(--r); border: 1px solid var(--hair); background: var(--panel); color: var(--ink); }
-.rl-sname { max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.rl-hint { margin: 6px 0; }
-/* D-1181: a crafted relic's facts (Made by with the face, the material chip), its lore, and the stock's material slot */
-.rl-made { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; }
-.rl-maker, .rl-mat { display: inline-flex; align-items: center; gap: 6px; --face-size: 28px; }
-.rl-mat { padding: 1px 8px; border-radius: 999px; border: 1px solid var(--hair); background: var(--panel); }
-.rl-gone { font-family: "Game Emoji", sans-serif; }
-.rl-lore { margin: 0; font-size: 13px; font-style: italic; color: var(--ink); }
-.rl-sitem.mat { border-color: var(--brass); background: var(--brass-soft); }
-.rl-matnow { font-size: 12px; color: var(--ink); }
+.rl-hic { width: 26px; height: 26px; }
 
 /* the unit's relic, read only (parts.tsx UnitRelic: Merc card, Housing beds, building workers) */
 .ur { display: inline-flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; }

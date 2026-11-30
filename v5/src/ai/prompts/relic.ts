@@ -20,7 +20,9 @@ export function relicPrompt(r: RelicReq): AiPrompt {
       `A relic ${r.maker} made: ${typeWord(r.type)}.`,
       carries,
       ...(r.material ? [`It was made from another relic given up for it: ${r.material.name}, ${typeWord(r.material.type)}.`] : []),
-      ...(r.material?.carried?.length ? [`From that relic it kept ${list(r.material.carried)}.`] : []), // D-1182: what carried over, so the lore may say so
+      // D-1182: what carried over from the material, so the lore may say so
+      ...(r.material?.carried?.length ? [`From the ${r.material.name} it kept ${r.material.carried.join(' and ')}.`] : []),
+      ...(r.material?.keptType ? [`Like the ${r.material.name}, it is ${typeWord(r.type)}.`] : []),
       ...(r.memory ? [`A memory of ${r.maker}'s: ${r.memory}`] : []),
       '',
       `kind: the kind of piece its powers suit, one of ${list(r.kinds)}.`,

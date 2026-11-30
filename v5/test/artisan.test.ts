@@ -266,9 +266,10 @@ describe('D-1182: the material\'s carry-over rolls (D-1103 points 719, 721)', ()
     expect(r!.made!.carried!.type).toBe('Clothing');
     expect(madeText(r!)).toContain('Material: Frost Cloak (carried from the Frost Cloak: ');
     const req = s.ai.requests.find(q => q.id === `relic:${r!.id}`) as RelicReq;
-    expect(req.material?.carried).toContain('the same kind of thing');
-    expect(req.material?.carried?.length).toBe(2);
-    expect(relicPrompt(req).user).toContain('From that relic it kept ');
+    expect(req.material?.carried).toHaveLength(1);
+    expect(req.material?.keptType).toBe(true);
+    expect(relicPrompt(req).user).toContain('From the Frost Cloak it kept ');
+    expect(relicPrompt(req).user).toContain('Like the Frost Cloak, it is something to wear.');
   });
 
   it('a Mining Artisan\'s Baubles relic is a Material, with the AI off; the call is given it as its one kind', () => {
