@@ -4,11 +4,12 @@
 // D-1181 (D-1103 points 716-718): a relic the Reliquary's Artisan crafted names its maker, one of the maker's memories and the relic given
 // up as its material; its line is the piece's art text, as a RimWorld artwork's: what it shows and how it was made. The engine writes no
 // lore of its own, so with the AI off a crafted relic has none. D-1103 point 749: the line opens with what the piece is. D-1182 (points 719, 721): the call is told what carried from the
-// material (a quality), so the lore can mention it; a subtype the crafter's lean fixed (point 723) is its one kind.
+// material (a quality), so the lore can mention it; a subtype the crafter's lean fixed (point 723) is its one kind. D-1103 point 761:
+// every relic's line says what it is for from what it carries (its qualities).
 
 import type { RelicReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
-import { LINE, SYSTEM, gloss, list, obj, str, strEnum, typeWord } from './common';
+import { SYSTEM, gloss, list, obj, str, strEnum, typeWord } from './common';
 
 export function relicPrompt(r: RelicReq): AiPrompt {
   const carries = `It carries ${list(r.qualities.map(q => (q.startsWith('help with ') ? `help with ${gloss(q.slice(10))}` : q)))}.`;
@@ -26,7 +27,7 @@ export function relicPrompt(r: RelicReq): AiPrompt {
       `kind: the kind of piece its powers suit, one of ${list(r.kinds)}.`,
       'name: two to four words: a word for the item itself and its look.',
       // D-1103 point 749: the line says first what the piece is, then the art and the making
-      `line: three plain sentences, under forty-five words in total. First: what the piece is, its look and what it is for. Second: the picture worked into it.${may ? ` For its picture, pick ${may}.` : ''} Third: how ${r.maker} made it. Name only the people named above.`,
+      `line: three plain sentences, under forty-five words in total. First: what the piece is, its look, and what it is for, from what it carries. Second: the picture worked into it.${may ? ` For its picture, pick ${may}.` : ''} Third: how ${r.maker} made it. Name only the people named above.`,
     ].join('\n');
     return { name: 'relic', system: SYSTEM, user, schema: obj({ kind: strEnum(r.kinds.length ? r.kinds : ['thing']), name: str, line: str }) };
   }
@@ -35,7 +36,8 @@ export function relicPrompt(r: RelicReq): AiPrompt {
     carries,
     '',
     ...kinds,
-    LINE,
+    // D-1103 point 761: the lore reads its qualities (what it carries), the found relic's as the crafted one's
+    'line: two plain sentences, under twenty-five words in total: what the piece is and how it looks, then what it is for, from what it carries.',
   ].join('\n');
   // D-1178: the model picks the relic's subtype (flavour) from its Type's list, before it names it
   return { name: 'relic', system: SYSTEM, user, schema: obj({ kind: strEnum(r.kinds.length ? r.kinds : ['thing']), name: str, line: str }) };

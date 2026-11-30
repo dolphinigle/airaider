@@ -243,8 +243,15 @@ export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState, wee
 
 /** a quality in words for the model: "holy power", "the Tribal look", "toughness", "help with Mining" (no stars: the model never sees a number) */
 const ATTR_WORD: Record<string, string> = { STR: 'strength', DEX: 'deftness', INT: 'wits', CHA: 'charm', CON: 'toughness' };
-const qualityWords = (q: { group: string; value: string }): string =>
-  q.group === 'Style' ? `the ${q.value} look` : q.group === 'Element' ? `${q.value.toLowerCase()} power` : q.group === 'Attribute' ? ATTR_WORD[q.value] ?? q.value : `help with ${q.value}`;
+/** D-1103 point 761 (the designer: "relic lore text should be informed of its quality(ies) if any"; "eg exceptional dark style, etc, to
+ *  guide it"): a quality's star as a grade word before it, no number (Claude's words, by whole star: 1 faint, 2 fine, 3 strong, 4
+ *  exceptional, 5 legendary). */
+const GRADE = ['faint', 'faint', 'fine', 'strong', 'exceptional', 'legendary'];
+const gradeOf = (star?: number): string => (star == null ? '' : `${GRADE[Math.max(1, Math.min(5, Math.floor(star)))]} `);
+const qualityWords = (q: { group: string; value: string; star?: number }): string => {
+  const g = gradeOf(q.star);
+  return q.group === 'Style' ? `${g ? `a ${g}` : 'the '}${q.value} look` : q.group === 'Element' ? `${g}${q.value.toLowerCase()} power` : q.group === 'Attribute' ? `${g}${ATTR_WORD[q.value] ?? q.value}` : `${g}help with ${q.value}`;
+};
 
 /**
  * D-1178: a relic just revealed from its Unknown (roster's reveal; a prize, the Warehouse's combine): the model picks its subtype from its
