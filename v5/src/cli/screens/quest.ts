@@ -79,7 +79,9 @@ function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[]
  */
 function packView(s: GameState, q: Quest): string[] {
   const plan = s.quest.plan, squad = plan.squad.length === q.size ? plan.squad : shownSquad(s, q), items = packOf(s, q) ?? {};
-  const out = [`Pack (one battle item a merc; its goods come out of this week's stock): ${Object.keys(items).length ? `odds packed ${pct(estimateQuest(s, q, squad, undefined, items).win)}, nothing packed ${pct(estimateQuest(s, q, squad).win)}` : `nothing packed: ${pct(estimateQuest(s, q, squad).win)}`}`];
+  const e0 = estimateQuest(s, q, squad), ep = Object.keys(items).length ? estimateQuest(s, q, squad, undefined, items) : null;
+  const odds = (e: { win: number; hurt: number }): string => `${pct(e.win)} win, injury ${pct(e.hurt)}`; // the injury chance in the open (designer 2026-11-30)
+  const out = [`Pack (one battle item a merc; its goods come out of this week's stock): ${ep ? `packed ${odds(ep)}; nothing packed ${odds(e0)}` : `nothing packed: ${odds(e0)}`}`];
   for (const id of plan.squad) {
     const name = s.roster.mercs.find(m => m.id === id)?.name ?? id, opts = itemOptions(s, id), cur = items[id];
     if (!opts.length) { out.push(`  ${name}: ${arsenalOpen(s) ? 'no item it can carry is unlocked' : 'no items (build the Arsenal)'}`); continue; }

@@ -188,8 +188,8 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot }: { s: GameState; 
       {drops.length > 0 && <span className="qb-drops">{drops.map((d, i) => <DropIcon key={i} d={d} />)}</span>}
       <FavourChips q={q} />
       <span className="qb-risk">
-        <span data-testid="down-cost"><Chip icon="🩹" text={injuryStarText(dealtStar(q))} tone={est.hurt >= HURT_RED ? 'bad' : 'plain'}
-          tip={['Injuries', downCostText(q), est.hurt >= 0.05 ? `someone goes down in ${pct(est.hurt)} of runs` : 'rarely anyone goes down', est.hurt >= 0.05 ? `about ${num(est.downs)} a run` : null, sims]} /></span>
+        <span data-testid="down-cost"><Chip icon="🩹" text={`${pct(est.hurt)} · ${injuryStarText(dealtStar(q))}`} tone={est.hurt >= HURT_RED ? 'bad' : 'plain'}
+          tip={['Injuries', `someone goes down in ${pct(est.hurt)} of runs`, downCostText(q), est.hurt >= 0.05 ? `about ${num(est.downs)} a run` : null, sims]} /></span>
         {gate < 1 && <span data-testid="gate"><Chip icon="⛔" text={pct(gate)} tone="bad"
           tip={['Checks that end the quest', `passes the checks that end it ${pct(gate)}`, 'the win odds leave these out']} /></span>}
         <span data-testid="win"><Ring size="sm" pct={est.win * 100} tip={[`Win ${pct(est.win)}`, who ? `with ${who}` : null,
@@ -347,6 +347,8 @@ function SquadPanel({ s, q, cs, send, onSend }: { s: GameState; q: Quest; cs: Ch
       <span className="qb-sum">
         {est ? <Ring pct={est.win * 100} size="md" tip={[`Win ${pct(est.win)}`, est.fights.length ? `per fight ${est.fights.map(f => pct(f.win)).join(' · ')}` : null,
           est.hurt >= 0.05 ? `🩹 someone goes down in ${pct(est.hurt)} of runs` : null, `🩹 ${downCostText(q)}`, sims]} /> : null}
+        {est ? <span data-testid="squad-hurt"><Chip size="sm" icon="🩹" text={`${pct(est.hurt)} injury`} tone={est.hurt >= HURT_RED ? 'bad' : 'plain'}
+          tip={['Injury chance', `someone goes down in ${pct(est.hurt)} of runs`, downCostText(q), sims]} /></span> : null}
         {mult != null && <span data-testid="squad-cha"><Chip size="sm" icon="💖" text={`CHA × ${mult.toFixed(2)}`} tone={mult >= 1 ? 'ok' : 'bad'}
           tip={["The squad's CHA and traits", `× ${mult.toFixed(2)} on the reward's gold`]} /></span>}
         <span className="qb-dgold" data-testid="squad-gold" {...tip(goldTip(questGold(q), mult))}>
