@@ -274,7 +274,7 @@ export function Relics({ s, cs, send, act, toast }: ScreenProps) {
             return (
               <RelicTile key={r.id} s={s} r={r} f={f} best={picked ? null : bestOf(r)} own={ownPow} matNow={isMat} dragging={drag?.relic === r.id} grab={grab(r.id)}>
                 {give && <ChoiceBtn c={give} send={send} kind="small go" why="Not listed now">{own ? 'Swap in' : 'Give'}</ChoiceBtn>}
-                {!picked && <ChoiceBtn c={sell} send={send} kind="small" why={r.value <= 0 ? 'No Value: no buyer' : 'Not listed now'}>Sell 🪙{price ?? ''}</ChoiceBtn>}
+                {!picked && <ChoiceBtn c={sell} send={send} kind="small" why="Not listed now">Sell 🪙{price ?? ''}</ChoiceBtn>}
               </RelicTile>
             );
           })}

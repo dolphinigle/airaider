@@ -754,14 +754,13 @@ export function sellables(s: GameState): Sellable[] {
   const ro = s.roster, out: Sellable[] = [];
   // what a sale takes from the base is named (E-0039 playtest r3: a relic placed in the Garden read like a loose one); D-1179: its holder
   const where = (r: Relic): string => { const u = r.holder ? allUnits(s).find(x => x.id === r.holder) : undefined; return u ? ` (held by ${u.name})` : ''; };
-  for (const x of ro.relics) if (x.value > 0) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}${where(x)}`, price: marketPrice(x) }); // relics.md section 5: at the Market's half
+  for (const x of ro.relics) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}${where(x)}`, price: marketPrice(x) }); // relics.md section 5: at the Market's half
   for (const c of ro.thralls) out.push({ kind: 'thrall', id: c.id, name: `${c.name} ${starText(unitStar(c))} (thrall)`, price: marketSale(c) }); // D-1094 point 13: at the Market's half
   const captives = captiveMarketOpen(s); // D-1068: captives sell once the Captive Market stands
   for (const c of (ro.pens ?? []).filter(x => captives && !isLocked(s, x.id))) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (captive)`, price: marketSale(c) }); // D-0859: a locked captive does not sell; D-1094 point 13: half its price
   for (const c of ro.met.filter(m => captives && m.captive)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (met Stranger, a captive if kept)`, price: marketSale(c) });
   // D-1094 point 13 (Claude's): a captive Unknown sells as the captive it holds would, at the Market's half
-  // D-1103 point 735: a relic of no Value (the Reliquary's, its Unknown too) finds no buyer
-  for (const t of ro.tickets) if ((t.kind === 'relic' && (t.value ?? 1) > 0) || (t.kind === 'captive' && captives)) out.push({ kind: 'ticket', id: t.id, name: ticketShown(t), price: Math.round(ticketValue(t) * P.captives.marketCut) }); // relics.md section 5: a relic Unknown at the Market's half too
+  for (const t of ro.tickets) if (t.kind === 'relic' || (t.kind === 'captive' && captives)) out.push({ kind: 'ticket', id: t.id, name: ticketShown(t), price: Math.round(ticketValue(t) * P.captives.marketCut) }); // relics.md section 5: a relic Unknown at the Market's half too
   return out;
 }
 
