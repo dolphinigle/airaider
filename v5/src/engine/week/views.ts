@@ -773,7 +773,12 @@ export const XP_WHY: Record<SkillXpWhy, { icon: string; one: string; many: strin
 export interface SkillXpView {
   skill: string; gain: string; got: boolean; why: { k: SkillXpWhy; icon: string; text: string }[]; whyText: string;
   up: { from: number; to: number } | null; xp: number; need: number | null; note: string | null; warn: boolean;
+  /** D-1103 point 751 ("in addition to things like '+4.4' leadership exp, also tell us the percentage"): the gain as a share of the
+   *  XP the skill's level needs (`pct`, whole percent) and the bar's fill (`fill`); null at the top level (no need). */
+  pct: number | null; fill: number | null;
 }
+/** D-1103 point 751: `n` as a whole percent of the XP a level needs (the engine's need), null when there is none. */
+export const xpPct = (n: number, need: number | null | undefined): number | null => (need ? Math.round((n / need) * 100) : null);
 export interface SkillXpGroup { unit: string; name: string; rows: SkillXpView[] }
 export function skillXpView(r: ReportSkillXp): SkillXpView {
   const got = r.gained >= 0.05, up = r.level > r.from ? { from: r.from, to: r.level } : null;
@@ -781,7 +786,7 @@ export function skillXpView(r: ReportSkillXp): SkillXpView {
   const note = [r.stop, r.slowed && got ? 'slowed past its ★ cap' : null].filter(Boolean).join('; ') || null; // the gain already says 'no XP'
   return {
     skill: r.skill, gain: got ? `+${round1(r.gained)}` : up ? '' : 'no XP', got, why, whyText: why.map(w => w.text).join(', ') || (up ? 'XP it had banked' : ''),
-    up, xp: r.xp, need: r.need, note, warn: !!r.stop,
+    up, xp: r.xp, need: r.need, note, warn: !!r.stop, pct: got ? xpPct(r.gained, r.need) : null, fill: xpPct(Math.min(r.xp, r.need ?? r.xp), r.need),
   };
 }
 /** D-1020: the report's skill XP grouped by unit (mercs, then thralls, in roster order), `only` those units (the quest's squad). */
@@ -794,8 +799,8 @@ export function skillXpGroups(s: GameState, only?: readonly string[]): SkillXpGr
 }
 /** D-1020: one skill's week in a line: 'Two-Handed +10 (2 fights) ▲ Lv 4 → 5, 12/60'; 'Athletics no XP (fight) [Morale supports Lv 5]'. */
 export function skillXpText(v: SkillXpView): string {
-  const bar = v.need == null ? '' : `, ${Math.round(v.xp)}/${v.need}`;
-  return `${v.skill}${v.gain ? ` ${v.gain}` : ''}${v.whyText ? ` (${v.whyText})` : ''}${v.up ? ` ▲ Lv ${v.up.from} → ${v.up.to}` : ''}${v.got || v.up ? bar : ''}${v.note ? ` [${v.note}]` : ''}`;
+  const bar = v.need == null ? '' : `, ${Math.round(v.xp)}/${v.need}${v.fill != null ? ` (${v.fill}%)` : ''}`;
+  return `${v.skill}${v.gain ? ` ${v.gain}${v.pct != null ? ` (+${v.pct}%)` : ''}` : ''}${v.whyText ? ` (${v.whyText})` : ''}${v.up ? ` ▲ Lv ${v.up.from} → ${v.up.to}` : ''}${v.got || v.up ? bar : ''}${v.note ? ` [${v.note}]` : ''}`;
 }
 /** D-1020: the rule in one line, for the quest-finished screen. */
 export const QUEST_XP_RULE = 'A quest trains only what it used: each fight, the skill each fighter attacks with; each check, its skill for the one who took it.';

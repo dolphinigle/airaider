@@ -195,65 +195,12 @@
 .wr-xpc.ready .k-pc { box-shadow: 0 0 0 2px var(--ok), 0 0 10px var(--ok); border-radius: var(--r-pill, 8px); }
 .wr-xpc .k-gauge { width: 100%; min-width: 0; }
 .wr-xpn { font: 700 var(--t-sm) var(--body); color: var(--gold); }
+.wr-xppct { color: var(--ok); font-family: var(--mono); }
+.wr-xpfill { font: 600 var(--t-xs) var(--mono); color: var(--muted); }
 .wr-xpc .rw-lvl { padding: 0 var(--s1); font-size: var(--t-xs, 11px); }
 /* D-0565: talking shows a face picked by the moment (ui.tsx Face mood) */
 .rw-say { display: flex; align-items: center; gap: var(--s1); }
 .rw-say .face { flex: none; width: 68px; height: 68px; }
-
-/* D-0590: the report's one dialogue section: a large face and the line in a bubble (the --bubble tokens, its tail pointing at the
-   face); the bubble's head row holds the name at the left and why it was said, small, at the right */
-.wr-talk { display: grid; gap: var(--s3); }
-.wr-say { display: flex; align-items: center; gap: var(--s3); } /* flex: a grid's auto face column took the row's spare width (a wide gap before the bubble) */
-.wr-say .face.big { width: 144px; height: 144px; border-radius: var(--r-lg); }
-.wr-sayface { display: contents; } /* the face opens its card (Report.tsx cardPress) */
-.wr-sayface .face { cursor: pointer; }
-.wr-sayb { position: relative; flex: 1 1 auto; min-width: 0; max-width: 760px; display: grid; gap: var(--s1); padding: var(--s2) var(--s3); border: 2px solid var(--bubble-line); border-radius: var(--r-bubble); background: var(--bubble-bg); color: var(--bubble-ink); box-shadow: var(--sh-bubble); }
-.wr-sayb::before { content: ''; position: absolute; top: 50%; right: 100%; width: var(--s2); height: var(--s2); background: var(--bubble-bg); border-left: 2px solid var(--bubble-line); border-bottom: 2px solid var(--bubble-line);
-  transform: translate(5px, -50%) rotate(45deg); }
-.wr-sayh { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 var(--s3); }
-.wr-sayn { font: 700 var(--t-sm) var(--body); }
-.wr-why { margin-left: auto; text-align: right; font: 600 var(--t-xs)/1.3 var(--body); color: color-mix(in srgb, var(--bubble-ink) 62%, var(--bubble-bg)); }
-.wr-sayb p { margin: 0; font: 600 var(--t-lg)/1.35 var(--body); }
-@media (max-width: 700px) { .wr-say .face.big { width: 96px; height: 96px; } .wr-sayb p { font-size: var(--t-md); } }
-/* D-0607: a level-up held by Morale: the loud line of the report */
-/* D-0638: every bubble colour coded by its note's kind: green good news, red bad news, yellow commentary; `.warn` (a held level-up, below) stays the loudest red */
-.wr-say.good .wr-sayb { border-color: var(--ok); background: var(--ok-soft); }
-.wr-say.good .wr-sayb::before { background: var(--ok-soft); border-color: var(--ok); }
-.wr-say.good .wr-why { color: var(--ok); font-weight: 700; }
-.wr-say.good .face.big { border-color: var(--ok); }
-.wr-say.bad .wr-sayb { border-color: var(--bad); background: var(--bad-soft); }
-.wr-say.bad .wr-sayb::before { background: var(--bad-soft); border-color: var(--bad); }
-.wr-say.bad .wr-why { color: var(--bad); font-weight: 700; }
-.wr-say.bad .face.big { border-color: var(--bad); }
-.wr-say.note .wr-sayb { border-color: var(--gold); background: color-mix(in srgb, var(--gold-l) 30%, var(--bubble-bg)); }
-.wr-say.note .wr-sayb::before { background: color-mix(in srgb, var(--gold-l) 30%, var(--bubble-bg)); border-color: var(--gold); }
-.wr-say.note .wr-why { color: var(--gold); font-weight: 700; }
-.wr-say.warn .wr-sayb { border-color: var(--bad); border-width: 3px; background: var(--bad-soft); box-shadow: 0 0 0 3px color-mix(in srgb, var(--bad) 22%, transparent), var(--sh-bubble); }
-.wr-say.warn .wr-sayb::before { background: var(--bad-soft); border-color: var(--bad); border-width: 3px; }
-.wr-say.warn .wr-why { color: var(--bad); font: 700 var(--t-md)/1.3 var(--body); }
-.wr-say.warn .face.big { border-color: var(--bad); box-shadow: 0 0 0 2px var(--bad); }
-/* D-1180: the week's talk in topic sections, two columns on a wide screen: a card each, its title with the icon and the key number,
-   its facts written out (icon, the unit's small face, the sentence), then the comments under them (the bubbles above) */
-.wr-topics { columns: 2 520px; column-gap: var(--s3); }
-.wr-topic { break-inside: avoid; display: grid; gap: var(--s2); margin: 0 0 var(--s3); padding: var(--s3); border: 2px solid var(--edge); border-radius: var(--r-lg); background: var(--card); color: var(--ink); }
-.wr-topic.warn { border-color: var(--bad); box-shadow: 0 0 0 3px color-mix(in srgb, var(--bad) 22%, transparent); }
-.wr-topic-h { display: flex; align-items: center; gap: var(--s2); margin: 0; font: 700 var(--t-lg) var(--display); }
-.wr-topic-ic { font-family: "Game Emoji", var(--body); font-size: 1.3em; }
-.wr-topic-n { margin-left: auto; min-width: 2em; padding: 0 var(--s2); border-radius: var(--r-pill); background: var(--ink); color: var(--card); text-align: center; font: 700 var(--t-lg) var(--body); }
-.wr-topic.warn .wr-topic-n { background: var(--bad); }
-.wr-facts { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s1); }
-.wr-fact2 { display: flex; align-items: center; gap: var(--s2); padding: 2px var(--s2); border-left: 4px solid var(--edge); border-radius: var(--r); font: 600 var(--t-md)/1.35 var(--body); }
-.wr-fact2.good { border-left-color: var(--ok); background: var(--ok-soft); }
-.wr-fact2.warn { border-left-color: var(--warn); background: var(--warn-soft); }
-.wr-fact2.bad { border-left-color: var(--bad); background: var(--bad-soft); color: var(--bad); font-weight: 700; }
-.wr-fic { flex: none; width: 1.6em; text-align: center; font-family: "Game Emoji", var(--body); font-size: 1.15em; }
-.wr-fface { flex: none; cursor: pointer; }
-.wr-ftext { min-width: 0; }
-.wr-topic .wr-talk { gap: var(--s2); padding-top: var(--s1); border-top: 1px dashed var(--edge); }
-.wr-topic .wr-say .face.big { width: 104px; height: 104px; }
-.wr-topic .wr-sayb p { font-size: var(--t-md); }
-@media (max-width: 700px) { .wr-topics { columns: 1; } .wr-topic .wr-say .face.big { width: 80px; height: 80px; } }
-.wr-heldmore { justify-self: start; padding: var(--s2) var(--s3); border: 2px solid var(--bad); border-radius: var(--r); background: var(--bad-soft); color: var(--bad); font: 700 var(--t-md)/1.3 var(--body); }
 
 /* ---------------------------------------------------------------- D-1020: Skill XP (Reward and Base report) */
 .sx.k-panel { display: grid; gap: var(--s2); border: 2px solid var(--xp); }
@@ -278,6 +225,8 @@
 .sx-bar { display: flex; align-items: center; gap: var(--s2); }
 .sx-bar .k-gauge { flex: 1; min-width: 60px; }
 .sx-num { font: 600 var(--t-xs, 11px) var(--mono, var(--body)); color: var(--muted); }
+/* D-1103 point 751: the gain as a percent of the level's need, beside the gain */
+.sx-pct { padding: 0 var(--s1); border-radius: var(--r-pill); background: var(--ok-soft); color: var(--ok); font: 700 var(--t-sm) var(--mono); }
 .sx-note { font: 600 var(--t-sm) var(--body); color: var(--muted); }
 .sx-note.warn { color: var(--warn); }
 @media (max-width: 640px) { .sx-row { grid-template-columns: 1fr; } }
@@ -286,3 +235,169 @@
 .rw-walkhome { display: grid; gap: var(--s1); min-width: 0; }
 .rw-walkhome .wm-band { border-radius: var(--r-lg); }
 .rw-where { margin: 0; }
+
+/* D-1184 (D-1103 point 743, "gamify the END OF WEEK screen"): the report as a game's results screen, not a sheet. The top: the
+   quest's outcome as a banner beside the result tiles; the goods and the decay as one ledger row of chips; then pages (the week's
+   news, the base at work, the XP) so each reads in one view (D-1103 point 744: "scrolling bad"), Next week beside the page tabs.
+   The topic cards draw each fact from its data: the face, a bold label, chips; a kind with many facts as a tray of small tiles. */
+.wr { gap: var(--s3); }
+.wr-headr { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: var(--s1); }
+.wr-top { display: grid; grid-template-columns: minmax(280px, 1.25fr) minmax(0, 3fr); gap: var(--s3); align-items: stretch; }
+.wr-top:not(:has(.wr-banner)) { grid-template-columns: 1fr; }
+.wr-banner { position: relative; display: flex; align-items: center; gap: var(--s3); padding: var(--s3); border-radius: var(--r-lg); background: var(--dark); color: var(--dark-ink);
+  border: 2px solid var(--gold-l); box-shadow: var(--sh1); overflow: hidden; animation: wr-in .45s var(--ease) both; }
+.wr-banner::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 12% 50%, color-mix(in srgb, var(--gold-l) 30%, transparent), transparent 60%); }
+.wr-banner.o-retreat, .wr-banner.o-wipe, .wr-banner.o-failed { border-color: var(--hp-foe-l); }
+.wr-banner.o-retreat::before, .wr-banner.o-wipe::before, .wr-banner.o-failed::before { background: radial-gradient(circle at 12% 50%, color-mix(in srgb, var(--hp-foe-l) 30%, transparent), transparent 60%); }
+.wr-bic { position: relative; font: 400 var(--i-xl)/1 "Game Emoji", var(--body); }
+.wr-bbody { position: relative; display: grid; gap: 2px; min-width: 0; }
+.wr-bword { font: 700 var(--t-2xl)/1 var(--display); color: var(--gold-l); }
+.o-retreat .wr-bword, .o-wipe .wr-bword, .o-failed .wr-bword { color: var(--hp-foe-l); }
+.wr-btitle { font: 700 var(--t-md)/1.25 var(--body); }
+.wr-bwhere { font: 600 var(--t-sm)/1.25 var(--body); color: var(--dark-muted); }
+.wr-bgold { position: relative; margin-left: auto; align-self: flex-start; }
+.wr-bgold .k-chip { background: var(--panel); }
+.wr-bgold .k-n { font-size: var(--t-lg); }
+.wr-tiles { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+.wr-tile { animation: wr-in .45s var(--ease) both; }
+.wr-tile:nth-child(2) { animation-delay: 80ms; } .wr-tile:nth-child(3) { animation-delay: 160ms; } .wr-tile:nth-child(4) { animation-delay: 240ms; }
+.wr-ledger { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); }
+.wr-decay { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
+.wr-dlab { font: 600 var(--t-sm) var(--body); color: var(--muted); }
+.wr-news { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.wr-new { display: inline-flex; align-items: center; gap: var(--s2); padding: var(--s1) var(--s3) var(--s1) var(--s1); border: 2px solid var(--edge); border-radius: var(--r-pill); background: var(--card); font: 600 var(--t-sm)/1.3 var(--body); }
+.wr-newic { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--sunk); font: 400 var(--i-md)/1 "Game Emoji", var(--body); }
+.wr-notes { display: grid; gap: var(--s1); font-size: var(--t-sm); }
+
+/* the pages: big tabs with their count, Next week at the right of the same row */
+.wr-pagebar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); padding-bottom: var(--s2); border-bottom: 2px solid var(--edge); }
+.wr-pages { display: inline-flex; flex-wrap: wrap; gap: var(--s2); }
+.wr-page { display: inline-flex; align-items: center; gap: var(--s2); min-height: 44px; padding: var(--s1) var(--s4); border: 2px solid var(--edge); border-radius: var(--r-pill);
+  background: var(--card); color: var(--ink); font: 700 var(--t-md) var(--body); cursor: pointer; transition: background var(--m-fast), border-color var(--m-fast); }
+.wr-page:hover { border-color: var(--gold); }
+.wr-page.on { background: var(--dark); color: var(--dark-ink); border-color: var(--gold-l); }
+.wr-pgic { font: 400 var(--i-md)/1 "Game Emoji", var(--body); }
+.wr-pgn { min-width: 24px; padding: 0 var(--s1); border-radius: var(--r-pill); background: var(--ink); color: var(--panel); font: 700 var(--t-sm)/24px var(--mono); text-align: center; }
+.wr-page.on .wr-pgn { background: var(--gold-l); color: var(--ink); }
+.wr-page.warn .wr-pgn { background: var(--bad); color: var(--panel); }
+.wr-cta { margin-left: auto; }
+.wr-pagebody { display: grid; gap: var(--s3); min-width: 0; }
+
+/* the topic cards: three columns at 1366, each card pops in after the last (--i) */
+.wr-topics { columns: 3 330px; column-gap: var(--s3); }
+.wr-topic { break-inside: avoid; display: grid; gap: var(--s2); margin: 0 0 var(--s3); padding: var(--s2) var(--s3) var(--s3); border: 2px solid var(--edge); border-top-width: 5px; border-radius: var(--r-lg);
+  background: var(--card); color: var(--ink); box-shadow: var(--sh1); animation: wr-in .4s var(--ease) both; animation-delay: calc(var(--i, 0) * 90ms); }
+.wr-topic.t-level, .wr-topic.t-skill { border-top-color: var(--ok); }
+.wr-topic.t-prestige { border-top-color: var(--prestige); }
+.wr-topic.t-quest { border-top-color: var(--gold); }
+.wr-topic.t-work { border-top-color: var(--warn); }
+.wr-topic.t-needs { border-top-color: var(--bad); }
+.wr-topic.t-company { border-top-color: var(--morale); }
+.wr-topic.warn { border-color: var(--bad); box-shadow: 0 0 0 3px color-mix(in srgb, var(--bad) 22%, transparent); }
+.wr-topic-h { display: flex; align-items: center; gap: var(--s2); margin: 0; font: 700 var(--t-lg)/1.2 var(--display); }
+.wr-topic-ic { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--sunk); font: 400 var(--i-md)/1 "Game Emoji", var(--body); }
+.wr-topic-n { margin-left: auto; min-width: 36px; padding: 0 var(--s2); border-radius: var(--r-pill); background: var(--ink); color: var(--card); text-align: center; font: 700 var(--t-lg)/36px var(--mono);
+  animation: wr-pop .5s var(--ease) both; animation-delay: calc(var(--i, 0) * 90ms + 250ms); }
+.wr-topic.warn .wr-topic-n { background: var(--bad); }
+.wr-facts { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); }
+.wr-fact2 { display: flex; align-items: flex-start; gap: var(--s2); padding: var(--s1); border-left: 4px solid var(--edge); border-radius: var(--r); font: 600 var(--t-md)/1.3 var(--body); }
+.wr-fact2.good { border-left-color: var(--ok); background: var(--ok-soft); }
+.wr-fact2.warn { border-left-color: var(--warn); background: var(--warn-soft); }
+.wr-fact2.bad { border-left-color: var(--bad); background: var(--bad-soft); }
+.wr-fact2.bad .wr-fshort { color: var(--bad); }
+.wr-fic { flex: none; width: 1.6em; text-align: center; font-family: "Game Emoji", var(--body); font-size: 1.15em; }
+.wr-fface, .wr-fpic { flex: none; cursor: pointer; }
+.wr-fpic .face.big { width: var(--face-xs); height: var(--face-xs); border-radius: var(--r); }
+.wr-fact2.k-level .wr-fpic .k-pc, .wr-fact2.k-level .wr-fpic .face { box-shadow: 0 0 0 2px var(--gold-l), 0 0 12px var(--gold-l); border-radius: var(--r); }
+.wr-fgood { position: relative; display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: var(--r); background: var(--panel); border: 1px solid var(--edge); }
+.wr-fgood .gi { width: 40px; height: 40px; }
+.wr-fgood .gi-emo { font-size: var(--i-lg); }
+.wr-fbld { display: block; width: 64px; height: 48px; border-radius: var(--r); overflow: hidden; border: 1px solid var(--edge); }
+.wr-fbld img, .wr-fbld .wr-noart { display: block; width: 100%; height: 100%; object-fit: cover; }
+.wr-fbody { display: grid; gap: var(--s1); min-width: 0; flex: 1; align-self: center; }
+.wr-fhead { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s2); }
+.wr-fname { font: 700 var(--t-md)/1.2 var(--display); }
+.wr-fshort { display: inline-flex; align-items: center; gap: var(--s1); font: 800 var(--t-md)/1.2 var(--body); }
+.wr-fact2.k-level .wr-fshort, .wr-fact2.k-rung .wr-fshort { font-size: var(--t-lg); color: var(--ok); }
+.wr-fact2.k-rung .wr-fshort { color: var(--prestige); }
+.wr-pic { font-family: "Game Emoji", var(--body); }
+.wr-ftext { min-width: 0; }
+.wr-fmore { font: 600 var(--t-sm)/1.3 var(--body); color: var(--muted); }
+.wr-fmore summary { cursor: pointer; color: var(--ink); }
+.wr-fmany { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.wr-fwho { display: inline-grid; justify-items: center; width: 72px; cursor: pointer; }
+.wr-part { display: inline-flex; align-items: center; gap: var(--s1); min-height: 28px; padding: 0 var(--s2); border: 1px solid var(--edge); border-radius: var(--r-pill); background: var(--panel);
+  font: 600 var(--t-sm)/1.2 var(--body); color: var(--ink); }
+.wr-part .gi, .wr-part img { width: 20px; height: 20px; }
+.wr-part.good { border-color: var(--ok); }
+.wr-part.good .wr-pft b, .wr-part.good .wr-pn { color: var(--ok); }
+.wr-part.bad { border-color: var(--bad); }
+.wr-part.bad .wr-pft b, .wr-part.bad .wr-pn { color: var(--bad); }
+.wr-part.warn { border-color: var(--warn); }
+.wr-pn { font: 700 var(--t-sm) var(--mono); }
+.wr-pft { display: inline-flex; align-items: center; gap: 3px; font: 600 var(--t-sm) var(--mono); }
+.wr-pft .from { color: var(--muted); }
+.wr-pft b { color: var(--ok); }
+/* a tray: many facts of one kind as small tiles (a face or a good, the name under it, its one chip) */
+.wr-tray { display: grid; gap: var(--s1); }
+.wr-trayh { display: inline-flex; align-items: center; gap: var(--s1); font: 700 var(--t-sm) var(--body); color: var(--muted); }
+.wr-tiles2 { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.wr-tt { display: inline-grid; justify-items: center; align-content: start; gap: 2px; width: 92px; padding: var(--s1); border-radius: var(--r); background: var(--panel); border: 1px solid var(--edge); text-align: center; }
+.wr-tt.good { background: var(--ok-soft); border-color: var(--ok); }
+.wr-tt.bad { background: var(--bad-soft); border-color: var(--bad); }
+.wr-tt.warn { background: var(--warn-soft); border-color: var(--warn); }
+.wr-tt .wr-part { border: 0; background: transparent; padding: 0; min-height: 0; }
+.wr-twn { font: 600 var(--t-xs)/1.2 var(--body); color: var(--ink); overflow-wrap: anywhere; }
+.wr-stamp { position: absolute; bottom: -6px; left: 50%; transform: translateX(-50%); padding: 0 var(--s1); border-radius: var(--r-sm); background: var(--bad); color: var(--panel); font: 700 var(--t-xs)/1.4 var(--body); }
+/* a merc's comment: under its own fact (inline: the bubble's tail points up at the row), or under the facts with its mood's face */
+.wr-talk { display: grid; gap: var(--s2); padding-top: var(--s1); border-top: 1px dashed var(--edge); }
+.wr-say { display: flex; align-items: center; gap: var(--s2); }
+.wr-say .face.big { width: var(--face-xs); height: var(--face-xs); border-radius: var(--r); }
+.wr-sayface { display: contents; }
+.wr-sayface .face { cursor: pointer; }
+.wr-sayb { position: relative; flex: 1 1 auto; min-width: 0; display: grid; gap: 0; padding: var(--s1) var(--s2); border: 2px solid var(--bubble-line); border-radius: var(--r-bubble); background: var(--bubble-bg); color: var(--bubble-ink); box-shadow: var(--sh-bubble); }
+.wr-sayb::before { content: ''; position: absolute; top: 50%; right: 100%; width: var(--s2); height: var(--s2); background: var(--bubble-bg); border-left: 2px solid var(--bubble-line); border-bottom: 2px solid var(--bubble-line); transform: translate(5px, -50%) rotate(45deg); }
+.wr-say.inline .wr-sayb::before { top: 0; left: var(--s3); right: auto; border-bottom: 0; border-top: 2px solid var(--bubble-line); transform: translate(0, -5px) rotate(45deg); }
+.wr-sayn { font: 700 var(--t-xs) var(--body); }
+.wr-sayb p { margin: 0; font: 600 var(--t-md)/1.3 var(--body); font-style: italic; }
+.wr-say.good .wr-sayb, .wr-say.good .wr-sayb::before { border-color: var(--ok); }
+.wr-say.bad .wr-sayb, .wr-say.bad .wr-sayb::before { border-color: var(--bad); }
+.wr-say.note .wr-sayb, .wr-say.note .wr-sayb::before { border-color: var(--gold); }
+.wr-say.warn .wr-sayb { border-width: 3px; background: var(--bad-soft); }
+.wr-say.warn .wr-sayb::before { background: var(--bad-soft); }
+.wr-heldmore { justify-self: start; padding: var(--s2) var(--s3); border: 2px solid var(--bad); border-radius: var(--r); background: var(--bad-soft); color: var(--bad); font: 700 var(--t-md)/1.3 var(--body); }
+@media (prefers-reduced-motion: reduce) { .wr-banner, .wr-tile, .wr-topic, .wr-topic-n { animation: none !important; } }
+@media (max-width: 700px) {
+  .wr-top { grid-template-columns: 1fr; }
+  .wr-bword { font-size: var(--t-xl); }
+  .wr-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wr-topics { columns: 1; }
+  .wr-page { padding: var(--s1) var(--s3); }
+  .wr-pglab { font-size: var(--t-sm); }
+  .wr-cta { margin-left: 0; width: 100%; display: grid; }
+}
+/* the quest's pay beside the outcome word; tray tiles wide enough for a name and a `from → to`; the XP page as unit cards */
+.wr-bline { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); }
+.wr-bgold { margin-left: 0; align-self: center; }
+.wr-tt { width: auto; min-width: 84px; max-width: 120px; }
+.wr-tt .wr-part { flex-wrap: wrap; justify-content: center; }
+.wr-tray.k-swing .wr-part .wr-pic { display: none; } /* the tray's head says Morale */
+.wr-tray.k-out .wr-tt { min-width: 72px; }
+.wr-tray.k-out .wr-stamp { top: -8px; right: -10px; bottom: auto; left: auto; transform: none; } /* the stamp at the corner, clear of the name */
+/* the units a fact names: their faces as a hand of cards, the names in one line under it */
+.wr-fmany { display: grid; gap: 2px; }
+.wr-hand { display: flex; }
+.wr-hand > * + * { margin-left: -20px; }
+.wr-fwho { width: auto; }
+.wr-fnames { font: 600 var(--t-sm)/1.3 var(--body); color: var(--ink); }
+.wr-pagebody .sx.k-panel { border: 0; padding: 0; background: transparent; box-shadow: none; }
+.wr-pagebody .sx { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); align-items: start; }
+.wr-pagebody .sx > :first-child { grid-column: 1 / -1; }
+.wr-pagebody .sx-row { grid-template-columns: 1fr; padding: var(--s2) var(--s3); border: 2px solid var(--edge); border-top: 5px solid var(--xp); border-radius: var(--r-lg); background: var(--card); box-shadow: var(--sh1); }
+@media (max-width: 700px) {
+  .wr-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .wr-tile .wr-mbtn { padding: 0 var(--s1); }
+  .wr-pages { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); width: 100%; }
+  .wr-page { justify-content: center; gap: var(--s1); padding: var(--s1) var(--s2); white-space: nowrap; }
+  .wr-page .wr-pgic { display: none; } /* the label says it; three pages fit one row at 420 */
+}

@@ -44,6 +44,7 @@ const strip = page.locator('[data-testid="xp-strip"]');
 const lvs = page.locator('[data-testid="report-topic"][data-topic="level"]'), facts = lvs.locator('[data-testid="topic-fact"]');
 check((await facts.count()) >= 1 && /Lv 1 → 2/.test(await facts.first().innerText()), "the Level ups section says 'Lv 1 → 2'");
 check((await lvs.locator('[data-testid="topic-key"]').count()) === 1 && (await lvs.locator('[data-testid="topic-key"]').innerText()).trim() === '1', "the Level ups section's key number is 1");
+await page.locator('[data-testid="wr-tab"][data-tab="xp"]').click(); // D-1184: the XP is the report's third page
 check((await strip.locator('figure.ready').count()) === 1, 'the levelled face glows (the ready marker)');
 await strip.scrollIntoViewIfNeeded();
 await shot('report-levelled', false);

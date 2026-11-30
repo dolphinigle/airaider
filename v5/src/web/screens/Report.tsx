@@ -13,9 +13,10 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { playOnce } from '../present/sound';
 import { faceKey, useSpeakOnShow } from '../voice';
-import type { GameState, Merc, ReportSkillUp, RungPaid, WorkLine } from '../../engine/types';
+import type { FactKind, FactPart, GameState, Merc, ReportSkillUp, RungPaid, TopicFact, WorkLine } from '../../engine/types';
+import type { ReportTalk } from '../../engine/quest/dialogue';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, reportSections, rungsPaid, standingAt, questRoute, type PrestigeBar } from '../../engine/index';
+import { NEED_OF, P, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, reportSections, rungsPaid, standingAt, questRoute, xpPct, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
@@ -24,7 +25,7 @@ import { RewardPopup } from '../RewardPopup';
 import { unseenBoxes, useBoxesSeen } from '../BoxReveal';
 import { starNum } from '../icons';
 import { ChoiceBtn, Face, Silhouette, Sprite } from '../ui';
-import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, signed, num, tip, useUnitCard, type Tone } from '../kit';
+import { Chip, CountUp, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, signed, num, tip, useUnitCard, type Tone } from '../kit';
 
 /** A face on the report opens its unit's card (read-only here: the popup lists no choices off a planning screen), on a click and a right-click. */
 const cardPress = (open: (() => void) | undefined) => open ? {
@@ -216,6 +217,13 @@ function WeekStrip({ s }: { s: GameState }) {
   );
 }
 
+/** D-1184: a number that counts up from what it was to what it is as the report opens (CountUp: at once under reduced motion). */
+function Tally({ from, to }: { from: number; to: number }) {
+  const [v, setV] = useState(from);
+  useEffect(() => { const t = setTimeout(() => setV(to), 250); return () => clearTimeout(t); }, [to]);
+  return <CountUp n={v} float={false} />;
+}
+
 /** One result tile: the icon, the big number, its change and whatever sits under it. */
 function Tile({ icon, n, delta, tone, tipLines, testid, children }: { icon: string; n: ReactNode; delta?: number; tone: Tone; tipLines: (string | false | null | undefined)[]; testid: string; children?: React.ReactNode }) {
   return (
@@ -269,12 +277,15 @@ function XpStrip({ s }: { s: GameState }) {
       {units.map(m => {
         const x = xp[m.id]!, lv = x.leveled, n = levelNote(s, m), max = x.need ?? Math.max(1, x.after);
         const from = lv ? 0 : x.before; // D-0544: a new level's bar starts empty
-        const lines = [m.name, `${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''}`, `+${x.got} XP · ${x.after}${x.need != null ? ` / ${x.need}` : ''}`, lv && `Levelled up: Lv ${lv.from} → ${lv.to}`, n.line];
+        // D-1103 point 751: the gain and the bar as a percent of the level's need (the engine's need)
+        const pct = x.got > 0 ? xpPct(x.got, x.need) : null, fill = xpPct(Math.min(x.after, x.need ?? x.after), x.need);
+        const lines = [m.name, `${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''}`, `+${x.got} XP${pct != null ? ` (+${pct}%)` : ''} · ${x.after}${x.need != null ? ` / ${x.need}` : ''}${fill != null ? ` (${fill}%)` : ''}`, lv && `Levelled up: Lv ${lv.from} → ${lv.to}`, n.line];
         return (
           <figure key={m.id} className={`wr-xpc${lv ? ' ready' : n.state ? ` ${n.state}` : ''}`} data-testid="xp-unit" data-unit={m.id}>
             <PortraitCard m={m} size="xs" tip={lines} />
-            <b className="wr-xpn">+{x.got}</b>
+            <b className="wr-xpn">+{x.got}{pct != null && <span className="wr-xppct"> +{pct}%</span>}</b>
             <Gauge size="sm" tone="xp" value={x.after} max={max} segments={[{ n: Math.min(from, max) }, { n: Math.max(0, Math.min(x.after, max) - from), tone: 'ok' }]} tip={lines} />
+            {fill != null && <span className="wr-xpfill">{fill}%</span>}
           </figure>
         );
       })}
@@ -291,43 +302,146 @@ const TALK_TONE: Partial<Record<string, 'good' | 'bad'>> = { leveled: 'good', sk
 /**
  * D-1180 (D-1103 point 714; the designer: "there are sections to level up, skill xp up, new prestige reached, and idle work etc. Mercs
  * should COMMENT on context"; "the dialogue is not the content"): the week's talk in topic sections (engine reportSections). Each card
- * says plainly what happened first (its facts, each a line with its icon and the unit's small face), then the mercs it concerns
- * comment under them: a large face and a bubble with the name and the line (the AI's when it arrived, else the stock comment; flavor
- * only, D-0467). D-0607: a level-up held by Morale makes its card and bubble the loud red. A card shows even when nobody comments.
+ * says what happened first, then the mercs it concerns comment (flavor only, D-0467). D-0607: a level-up held by Morale makes its
+ * card and bubble the loud red. A card shows even when nobody comments.
+ * D-1184 (D-1103 point 743, the designer: "gamify the END OF WEEK screen so it doesnt looks like a spreadsheet ... too muhc text"): a
+ * fact is drawn from its data (TopicFact's kind, units, good, short label and parts), not written out: the unit's face, a short bold
+ * label and chips (a skill's or good's picture, `from → to`). Many facts of one kind (skill-ups, Morale swings, no Job, out of stock)
+ * stand as one tray of small tiles. A merc comments on its own fact as a bubble under that fact's row (its face the mood's); the rest
+ * of the comments stand under the facts. A fact without data (an old save's report) is its sentence, as before.
  */
+const TRAY: Partial<Record<FactKind, { icon: string; label: string }>> = {
+  skill: { icon: '📈', label: '' }, swing: { icon: '🙂', label: 'Morale' }, idle: { icon: '💤', label: 'no Job' }, out: { icon: '⚠', label: 'Ran out' },
+};
+const factTone = (f: TopicFact): string => (f.tone ? ` ${f.tone}` : '');
+const fullName = (s: GameState, id?: string): string => (id ? unitById(s, id)?.name ?? id : '');
+
+/** One chip of a fact: its picture, its word or number, and `from → to`. */
+function Part({ p }: { p: FactPart }) {
+  const pic = p.skill ? <SkillIcon skill={p.skill} /> : p.good ? <GoodIcon good={p.good} /> : p.icon ? <span className="wr-pic" aria-hidden="true">{p.icon}</span> : null;
+  return (
+    <span className={`wr-part${p.tone ? ` ${p.tone}` : ''}`} {...(p.skill ? tip([p.skill]) : {})}>
+      {pic}
+      {p.skill && <span className="wr-ptx">{p.skill}</span>}
+      {p.n != null && <b className="wr-pn">{typeof p.n === 'number' ? num(p.n) : p.n}</b>}
+      {p.text && <span className="wr-ptx">{p.text}</span>}
+      {p.from != null && <span className="wr-pft"><span className="from">{typeof p.from === 'number' ? num(p.from) : p.from}</span><span aria-hidden="true">→</span><b>{typeof p.to === 'number' ? num(p.to) : p.to}</b></span>}
+    </span>
+  );
+}
+
+/** A comment: the speaker's face for the moment and the line in a bubble (colour by what it is about, D-0638). `inline`: under the
+ *  speaker's own fact (the face is the row's). */
+function Say({ s, t, inline }: { s: GameState; t: ReportTalk; inline?: boolean }) {
+  const card = useUnitCard(), m = unitById(s, t.unit), n = m?.name ?? t.unit, held = t.about === 'held', tone = TALK_TONE[t.about ?? ''] ?? 'note';
+  return (
+    <div className={`wr-say ${tone}${held ? ' warn' : ''}${inline ? ' inline' : ''}`} data-testid="report-say" data-unit={t.unit} data-tone={tone} data-warn={held || undefined}>
+      {!inline && <span className="wr-sayface" data-card={m ? t.unit : undefined} {...cardPress(m ? () => card.openUnit(t.unit) : undefined)}><Face m={m} name={n} big mood={(t.face as Mood | undefined) ?? TALK_MOOD[t.about ?? ''] ?? 'neutral'} /></span>}
+      <div className="wr-sayb">{!inline && <b className="wr-sayn">{n}</b>}<p>{t.line}</p></div>
+    </div>
+  );
+}
+
+/** One fact as a row: the picture (the unit's face, the mood's when it speaks here; a good; a building), the unit's name, the short
+ *  label and the chips, the longer line small, then its unit's comment. */
+function FactRow({ s, f, say }: { s: GameState; f: TopicFact; say?: ReportTalk }) {
+  const card = useUnitCard(), m = f.unit ? unitById(s, f.unit) : undefined;
+  if (!f.kind) { // an old save's report: the sentence
+    return (
+      <li className={`wr-fact2${factTone(f)}`} data-testid="topic-fact" data-unit={f.unit}>
+        <span className="wr-fic" aria-hidden="true">{f.skill ? <SkillIcon skill={f.skill} /> : f.icon}</span>
+        {m && <span className="wr-fface" {...cardPress(() => card.openUnit(m.id))}><PortraitCard m={m} size="xs" level={false} /></span>}
+        <span className="wr-ftext">{f.text}</span>
+      </li>
+    );
+  }
+  const many = (f.units ?? []).map(id => unitById(s, id)).filter((x): x is Merc => !!x);
+  const pic = m ? (say ? <Face m={m} name={m.name} big mood={(say.face as Mood | undefined) ?? TALK_MOOD[say.about ?? ''] ?? 'neutral'} /> : <PortraitCard m={m} size="xs" level={false} />)
+    : f.good ? <span className="wr-fgood"><GoodIcon good={f.good} /></span>
+    : f.building ? <span className="wr-fbld"><Art name={f.building} tier={s.base.buildings[f.building]?.tier ?? 1} /></span>
+    : f.short?.startsWith(f.icon) ? null : <span className="wr-fic" aria-hidden="true">{f.icon}</span>; // '◆ 40' carries its own icon
+  const label = m ? m.name : f.good ? `${f.good.charAt(0).toUpperCase()}${f.good.slice(1)}` : f.building ?? '';
+  return (
+    <li className={`wr-fact2 k-${f.kind}${factTone(f)}${say ? ' says' : ''}`} data-testid="topic-fact" data-unit={f.unit} data-kind={f.kind} {...tip([f.text])}>
+      {pic && <span className="wr-fpic" {...(m ? { 'data-card': m.id, ...cardPress(() => card.openUnit(m.id)) } : {})}>{pic}</span>}
+      <span className="wr-fbody">
+        <span className="wr-fhead">
+          {label && <b className="wr-fname">{label}</b>}
+          {f.short && <span className="wr-fshort">{f.icon !== f.short && (m || f.good || f.building) ? <span className="wr-pic" aria-hidden="true">{f.icon}</span> : null}{f.short}</span>}
+          {(f.parts ?? []).map((p, i) => <Part key={i} p={p} />)}
+          {!f.short && !f.parts?.length && <span className="wr-ftext">{f.text}</span>}
+        </span>
+        {many.length > 0 && <span className="wr-fmany">
+          <span className="wr-hand">{many.map(u => <span key={u.id} className="wr-fwho" {...cardPress(() => card.openUnit(u.id))}><PortraitCard m={u} size="xs" level={false} tip={[u.name]} /></span>)}</span>
+          <span className="wr-fnames">{many.map(u => u.name).join(', ')}</span>
+        </span>}
+        {f.more && (f.kind === 'event'
+          ? <details className="wr-fmore"><summary>📖 the story</summary>{f.more}</details>
+          : <span className="wr-fmore">{f.more}</span>)}
+        {say && <Say s={s} t={say} inline />}
+      </span>
+    </li>
+  );
+}
+
+/** Many facts of one kind as a tray of small tiles: a face (or a good) with its name under it and the one chip. */
+function FactTray({ s, kind, facts }: { s: GameState; kind: FactKind; facts: TopicFact[] }) {
+  const card = useUnitCard(), t = TRAY[kind]!;
+  return (
+    <li className={`wr-tray k-${kind}`} data-testid="topic-tray" data-kind={kind}>
+      {t.label && <span className="wr-trayh"><span className="wr-pic" aria-hidden="true">{t.icon}</span>{t.label}</span>}
+      <span className="wr-tiles2">{facts.map((f, i) => {
+        const m = f.unit ? unitById(s, f.unit) : undefined;
+        return (
+          <span key={i} className={`wr-tt${factTone(f)}`} data-testid="topic-fact" data-unit={f.unit} data-kind={f.kind} {...tip([f.text])}>
+            {m ? <span className="wr-fpic" data-card={m.id} {...cardPress(() => card.openUnit(m.id))}><PortraitCard m={m} size="xs" level={false} /></span>
+              : f.good ? <span className="wr-fgood"><GoodIcon good={f.good} />{kind === 'out' && <b className="wr-stamp">out</b>}</span> : null}
+            <span className="wr-twn">{m?.name ?? (f.good ? `${f.good.charAt(0).toUpperCase()}${f.good.slice(1)}` : '')}</span>
+            {(f.parts ?? []).map((p, k) => <Part key={k} p={p} />)}
+          </span>
+        );
+      })}</span>
+    </li>
+  );
+}
+
+/** The section's facts in order, a kind with two or more facts in TRAY gathered into one tray where its first fact stood. */
+function factBlocks(facts: TopicFact[]): ({ one: TopicFact } | { kind: FactKind; facts: TopicFact[] })[] {
+  const out: ({ one: TopicFact } | { kind: FactKind; facts: TopicFact[] })[] = [], seen = new Set<FactKind>();
+  for (const f of facts) {
+    const k = f.kind;
+    if (k && TRAY[k] && facts.filter(x => x.kind === k).length > 1) {
+      if (!seen.has(k)) { seen.add(k); out.push({ kind: k, facts: facts.filter(x => x.kind === k) }); }
+    } else out.push({ one: f });
+  }
+  return out;
+}
+
 function Sections({ s }: { s: GameState }) {
-  const secs = reportSections(s.report!), card = useUnitCard();
+  const secs = reportSections(s.report!);
   const first = secs.flatMap(x => x.talk)[0], fm = first ? unitById(s, first.unit) : undefined;
   useSpeakOnShow(fm, first ? faceKey((first.face as Mood | undefined) ?? TALK_MOOD[first.about ?? ''] ?? 'neutral') : null, `${s.report!.week}:${first?.unit}`); // D-0785
   if (!secs.length) return null;
   return (
-    <div className="wr-topics" data-testid="report-topics">{secs.map(x => (
-      <section key={x.topic} className={`wr-topic t-${x.topic}${x.warn ? ' warn' : ''}`} data-testid="report-topic" data-topic={x.topic} data-warn={x.warn || undefined}>
-        <h3 className="wr-topic-h"><span className="wr-topic-ic" aria-hidden="true">{x.icon}</span>{x.title}{x.key != null && <b className="wr-topic-n" data-testid="topic-key">{x.key}</b>}</h3>
-        {x.facts.length > 0 && <ul className="wr-facts">{x.facts.map((f, i) => {
-          const m = f.unit ? unitById(s, f.unit) : undefined;
-          return (
-            <li key={i} className={`wr-fact2${f.tone ? ` ${f.tone}` : ''}`} data-testid="topic-fact" data-unit={f.unit}>
-              <span className="wr-fic" aria-hidden="true">{f.skill ? <SkillIcon skill={f.skill} /> : f.icon}</span>
-              {m && <span className="wr-fface" {...cardPress(() => card.openUnit(m.id))}><PortraitCard m={m} size="xs" level={false} /></span>}
-              <span className="wr-ftext">{f.text}</span>
-            </li>
-          );
-        })}</ul>}
-        {x.talk.length > 0 && <div className="wr-talk" data-testid="report-talk">{x.talk.map((t, i) => {
-          const m = unitById(s, t.unit), n = m?.name ?? t.unit, held = t.about === 'held', tone = TALK_TONE[t.about ?? ''] ?? 'note';
-          return (
-            <div key={`${t.unit}:${i}`} className={`wr-say ${tone}${held ? ' warn' : ''}`} data-testid="report-say" data-unit={t.unit} data-tone={tone} data-warn={held || undefined}>
-              <span className="wr-sayface" data-card={m ? t.unit : undefined} {...cardPress(m ? () => card.openUnit(t.unit) : undefined)}><Face m={m} name={n} big mood={(t.face as Mood | undefined) ?? TALK_MOOD[t.about ?? ''] ?? 'neutral'} /></span>
-              <div className="wr-sayb">
-                <b className="wr-sayn">{n}</b>
-                <p>{t.line}</p>
-              </div>
-            </div>
-          );
-        })}</div>}
-      </section>
-    ))}</div>
+    <div className="wr-topics" data-testid="report-topics">{secs.map((x, i) => {
+      const blocks = factBlocks(x.facts), used = new Set<number>();
+      // a merc's first comment in the section goes under its own fact's row (not a tray's), when it has one
+      const sayOf = new Map<TopicFact, ReportTalk>();
+      for (const b of blocks) if ('one' in b && b.one.kind && b.one.unit && !sayOf.has(b.one)) {
+        const k = x.talk.findIndex((t, j) => !used.has(j) && t.unit === b.one.unit);
+        if (k >= 0) { used.add(k); sayOf.set(b.one, x.talk[k]!); }
+      }
+      const rest = x.talk.filter((_, j) => !used.has(j));
+      return (
+        <section key={x.topic} className={`wr-topic t-${x.topic}${x.warn ? ' warn' : ''}`} style={{ '--i': i } as React.CSSProperties} data-testid="report-topic" data-topic={x.topic} data-warn={x.warn || undefined}>
+          <h3 className="wr-topic-h"><span className="wr-topic-ic" aria-hidden="true">{x.icon}</span>{x.title}{x.key != null && <b className="wr-topic-n" data-testid="topic-key">{x.key}</b>}</h3>
+          {blocks.length > 0 && <ul className="wr-facts">{blocks.map((b, j) => 'one' in b
+            ? <FactRow key={j} s={s} f={b.one} say={sayOf.get(b.one)} />
+            : <FactTray key={j} s={s} kind={b.kind} facts={b.facts} />)}</ul>}
+          {rest.length > 0 && <div className="wr-talk" data-testid="report-talk">{rest.map((t, j) => <Say key={`${t.unit}:${j}`} s={s} t={t} />)}</div>}
+        </section>
+      );
+    })}</div>
   );
 }
 
@@ -424,15 +538,25 @@ function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
   );
 }
 
+/** The headline word of the week's quest (D-1184: the week's outcome as its banner). */
+const HEADWORD: Record<string, string> = { win: 'Victory', retreat: 'Retreat', wipe: 'Wiped out', failed: 'Failed' };
+const HEADICON: Record<string, string> = { win: '⚔', retreat: '↩', wipe: '☠', failed: '✖' };
+
+/** The report's pages (D-1184; D-1103 point 744, the designer: "scrolling bad. most games dont have scrollable screens"): the
+ *  week's news, the base at work, the XP. */
+type Page = 'week' | 'base' | 'xp';
+
 export function Report({ s, cs, send, aiWait, prepping }: ScreenProps) {
   const r = s.report, next = byId(cs, 'next');
   const [moraleOpen, setMoraleOpen] = useState(false);
+  const [page, setPage] = useState<Page>('week');
+  const [notesOpen, setNotesOpen] = useState(false);
   // D-1101 point 2 (the designer: "end of week disable next week until the net week is written"): Next week waits, disabled, until next week's
   // quest cards are back; with the AI off it never waits
-  const cta = <div className="row end">{aiWait || prepping
+  const cta = aiWait || prepping
     ? <button type="button" className="btn go big" disabled data-testid="next-wait" {...tip(['Writing next week\'s quests', 'Next week opens once they are written'], { named: true })}><span className="tray-spin" aria-hidden="true" /> ✍ Writing next week…</button>
-    : <ChoiceBtn c={next} send={send} kind="go big">Next week ▸</ChoiceBtn>}</div>;
-  if (!r) return <section className="screen wr">{cta}</section>;
+    : <ChoiceBtn c={next} send={send} kind="go big">Next week ▸</ChoiceBtn>;
+  if (!r) return <section className="screen wr"><div className="row end">{cta}</div></section>;
   const h = s.history.find(x => x.week === r.week), was = s.history.find(x => x.week === r.week - 1);
 
   // 🪙 the week's own change (the report's gold as the week resolved, as the CLI's result line), its parts in the tip
@@ -465,7 +589,7 @@ export function Report({ s, cs, send, aiWait, prepping }: ScreenProps) {
   const goods = [...new Set([...Object.keys(r.net ?? {}), ...Object.keys(r.made), ...Object.keys(r.used)])]
     .map(g => ({ g, made: r.made[g] ?? 0, used: r.used[g] ?? 0, quest: brought[g] ?? 0, decayed: r.decay?.goods[g] ?? 0, net: r.net ? r.net[g] ?? 0 : (r.made[g] ?? 0) - (r.used[g] ?? 0) }))
     .filter(x => Math.abs(x.net) >= EPS && (x.made > EPS || x.used > EPS || x.quest > EPS)).sort((a, b) => a.net - b.net); // D-0790: decay alone is the line below
-  const decayed = decayText(r.decay);
+  const decayed = decayText(r.decay), decayGoods = Object.entries(r.decay?.goods ?? {}).filter(([, n]) => n >= EPS).sort((a, b) => b[1] - a[1]);
 
   // the work, building by building in the report's order
   const byBuilding = new Map<string, WorkLine[]>();
@@ -478,50 +602,92 @@ export function Report({ s, cs, send, aiWait, prepping }: ScreenProps) {
   // D-1180: a rung paid is the Prestige section's and a leave The company's, so they are not repeated here
   const news = lines.filter(l => !/^Prestige \d+ reached: /.test(l) && !/ LEFT: \w+ was short /.test(l)).map(l => ({ l, icon: newsIcon(l) })).filter((x): x is { l: string; icon: string } => x.icon != null);
   const notes = lines.filter(l => newsIcon(l) == null);
-  const name = (id: string): string => unitById(s, id)?.name ?? id;
+
+  // D-1184: the pages, each with its count (the sections, the scenes, the units that gained XP); the week's page is red when a section is
+  const secs = reportSections(r), scenes = weekScenes(s).length, xpUnits = Object.values(r.xp ?? {}).filter(x => x.got > 0 || x.leveled).length;
+  const pages: { key: Page; icon: string; label: string; count: number; warn?: boolean }[] = [
+    { key: 'week', icon: '📜', label: 'The week', count: secs.length, warn: secs.some(x => x.warn) },
+    ...(scenes || byBuilding.size ? [{ key: 'base' as Page, icon: '🏠', label: 'At the base', count: scenes || byBuilding.size }] : []),
+    ...(xpUnits || r.skillXp?.length ? [{ key: 'xp' as Page, icon: '✦', label: 'XP', count: xpUnits }] : []),
+  ];
+  const on = pages.some(p => p.key === page) ? page : 'week';
+  const way = run ? questRoute(s, run.quest) : null; // D-1146: where the squad went, in words
 
   return (
     <section className="screen wr">
       <ScreenHead title={`Week ${r.week}`} cs={cs} send={send}
-        right={r.quest && (() => { const way = run ? questRoute(s, run.quest) : null; /* D-1146: where the squad went, in words */ return <span data-testid="report-where"><Chip icon="⚔"
-          text={`${OUTCOME[r.quest.outcome] ?? r.quest.outcome}${way ? ` · ${way.place.name}, ${way.where}` : ''}`} tone={r.quest.outcome === 'win' ? 'ok' : 'bad'} tip={["This week's quest", r.quest.title, way?.line]} /></span>; })()} />
-      {r.events?.length ? <div className="wr-events">{r.events.map(e => <Chip key={e} size="sm" icon="📣" text={e} tip={['This week\'s event', e]} />)}</div> : null}
-      <div className="wr-tiles" data-testid="result-tiles">
-        <Tile testid="tile-gold" icon="🪙" tone="gold" n={num(r.gold ? r.gold.after : s.gold)} delta={goldD ?? undefined} tipLines={goldTip}>
-          {r.gold && <span className="wr-tsub mono" data-testid="gold-was">was {num(r.gold.before)}{infl > 0 ? ` · inflation −${num(infl)}` : ''}</span>}
-        </Tile>
-        <Tile testid="tile-prestige" icon={P_ICON} tone="prestige" n={num(held)} delta={presD} tipLines={presTip}>
-          {pb.open && <Gauge size="md" tone="prestige" value={held} max={pmax} target={{ at: pb.next.at, icon: pb.next.prize ? '🎁' : undefined }}
-            segments={[{ n: Math.min(r.prestige.inUse, held), hatch: true }, { n: Math.max(0, free) }]} tip={presTip} />}
-          {pb.open && <span className="wr-tsub">{num(free)} free</span>}
-        </Tile>
-        <Tile testid="tile-morale" icon="🙂" tone="morale" n={<MoraleArrow now={moraleWas} after={moraleNow} />} tipLines={['Morale', 'the mercs\' mean', was && h && `last week ${num(was.moraleAvg)}`]}>
-          <span className="wr-tsub">
-            {lv.ready.length > 0 && <span className="wr-lv" data-testid="can-level-n" {...tip(['Can level up', ...lvNames])}>▲{lv.ready.length} can level</span>}
-            <button type="button" className="btn small wr-mbtn" data-testid="morale-drawer" onClick={() => setMoraleOpen(true)}>🙂 Morale ▸</button>
-          </span>
-        </Tile>
-        {thrallRows.length > 0 && <Tile testid="tile-terror" icon="⛓" tone="terror" n={<MoraleArrow now={terrorNow - terrorD} after={terrorNow} />} tipLines={['Terror', 'the thralls\' mean']} />}
+        right={<span className="wr-headr">
+          {r.events?.map(e => <Chip key={e} size="sm" icon="📣" text={e} tip={['This week\'s event', e]} />)}
+          {notes.length > 0 && <button type="button" className="btn small wr-notesbtn" data-testid="report-notes" aria-expanded={notesOpen} onClick={() => setNotesOpen(true)} {...tip(['This week\'s notes', `${notes.length} lines`])}>📜 {notes.length}</button>}
+        </span>} />
+      <div className="wr-top">
+        {r.quest && (
+          <div className={`wr-banner o-${r.quest.outcome}`} data-testid="report-where" {...tip(["This week's quest", r.quest.title, way?.line])}>
+            <span className="wr-bic" aria-hidden="true">{HEADICON[r.quest.outcome] ?? '⚔'}</span>
+            <span className="wr-bbody">
+              <span className="wr-bline"><b className="wr-bword">{HEADWORD[r.quest.outcome] ?? OUTCOME[r.quest.outcome] ?? r.quest.outcome}</b>
+                {questGold > 0 && <span className="wr-bgold"><Chip icon="🪙" n={`+${num(questGold)}`} tone="ok" tip={['Quest pay', `+${num(questGold)} gold`]} /></span>}</span>
+              <span className="wr-btitle">{r.quest.title}</span>
+              {way && <span className="wr-bwhere"><span aria-hidden="true">📍</span> {way.place.name}, {way.where}</span>}
+            </span>
+          </div>
+        )}
+        <div className="wr-tiles" data-testid="result-tiles">
+          <Tile testid="tile-gold" icon="🪙" tone="gold" n={r.gold ? <Tally from={r.gold.before} to={r.gold.after} /> : num(s.gold)} delta={goldD ?? undefined} tipLines={goldTip}>
+            {r.gold && <span className="wr-tsub mono" data-testid="gold-was">was {num(r.gold.before)}</span>}
+          </Tile>
+          <Tile testid="tile-prestige" icon={P_ICON} tone="prestige" n={num(held)} delta={presD} tipLines={presTip}>
+            {pb.open && <Gauge size="md" tone="prestige" value={held} max={pmax} target={{ at: pb.next.at, icon: pb.next.prize ? '🎁' : undefined }}
+              segments={[{ n: Math.min(r.prestige.inUse, held), hatch: true }, { n: Math.max(0, free) }]} tip={presTip} />}
+            {pb.open && <span className="wr-tsub">{num(free)} free</span>}
+          </Tile>
+          <Tile testid="tile-morale" icon="🙂" tone="morale" n={<MoraleArrow now={moraleWas} after={moraleNow} />} tipLines={['Morale', 'the mercs\' mean', was && h && `last week ${num(was.moraleAvg)}`]}>
+            <span className="wr-tsub">
+              {lv.ready.length > 0 && <span className="wr-lv" data-testid="can-level-n" {...tip(['Can level up', ...lvNames])}>▲{lv.ready.length} can level</span>}
+              <button type="button" className="btn small wr-mbtn" data-testid="morale-drawer" onClick={() => setMoraleOpen(true)}>🙂 Morale ▸</button>
+            </span>
+          </Tile>
+          {thrallRows.length > 0 && <Tile testid="tile-terror" icon="⛓" tone="terror" n={<MoraleArrow now={terrorNow - terrorD} after={terrorNow} />} tipLines={['Terror', 'the thralls\' mean']} />}
+        </div>
       </div>
-      {goods.length > 0 && (
-        <div className="wr-goods" data-testid="goods-net" {...tip(['Goods this week', 'each good\'s stock change'])}>{goods.map(x => (
-          <span key={x.g} data-good={x.g} data-net={x.net > 0 ? 'up' : 'down'}><Chip size="sm" icon={<GoodIcon good={x.g} />} n={`${x.net > 0 ? '+' : '−'}${num(Math.abs(x.net))}`} tone={x.net > 0 ? 'ok' : 'bad'}
-            tip={[`${x.g} ${x.net > 0 ? '+' : '−'}${num(Math.abs(x.net))}`, x.quest > EPS && `from the quest +${num(x.quest)}`, x.made > EPS && `made +${num(x.made)}`, x.used > EPS && `used −${num(x.used)}`, x.decayed > EPS && `decayed −${num(x.decayed)}`]} /></span>
-        ))}</div>
+      {(goods.length > 0 || decayed) && (
+        <div className="wr-ledger">
+          {goods.length > 0 && <span className="wr-goods" data-testid="goods-net" {...tip(['Goods this week', 'each good\'s stock change'])}>{goods.map(x => (
+            <span key={x.g} data-good={x.g} data-net={x.net > 0 ? 'up' : 'down'}><Chip size="sm" icon={<GoodIcon good={x.g} />} n={signed(x.net)} tone={x.net > 0 ? 'ok' : 'bad'}
+              tip={[`${x.g} ${x.net > 0 ? '+' : '−'}${num(Math.abs(x.net))}`, x.quest > EPS && `from the quest +${num(x.quest)}`, x.made > EPS && `made +${num(x.made)}`, x.used > EPS && `used −${num(x.used)}`, x.decayed > EPS && `decayed −${num(x.decayed)}`]} /></span>
+          ))}</span>}
+          {decayed && <span className="wr-decay" data-testid="report-decay" {...tip(['Decay', decayed])}>
+            <span className="wr-dlab"><span aria-hidden="true">🕸</span> decayed</span>
+            {decayGoods.map(([g, n]) => <Chip key={g} size="sm" icon={<GoodIcon good={g} />} n={`−${num(n)}`} tone="bad" tip={[g, `decayed −${num(n)}`]} />)}
+            {infl > 0 && <Chip size="sm" icon="🪙" n={`−${num(infl)}`} text="inflation" tone="bad" tip={['Inflation', `−${num(infl)} gold`]} />}
+          </span>}
+        </div>
       )}
-      {decayed && <p className="note small" data-testid="report-decay">🕸 {decayed}</p>}
-      <XpStrip s={s} />
-      <SkillXpBlock s={s} title="Skill XP this week" did={id => { const x = r.xp?.[id]; return x ? `${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''}` : ''; }} /> {/* D-1020 */}
-      <Sections s={s} />
-      <WeekStrip s={s} />
-      {byBuilding.size > 0 && <div className="wr-work" data-testid="work-tiles">{[...byBuilding].map(([b, lines]) => <WorkTile key={b} s={s} name={b} lines={lines} />)}</div>}
+      {news.length > 0 && <div className="wr-news" data-testid="report-news">{news.map((x, i) => <div key={i} className="wr-new"><span className="wr-newic" aria-hidden="true">{x.icon}</span><span>{x.l.replace(/ \(D-\d+\)/g, '')}</span></div>)}</div>}
       <InnResult s={s} />
-      {news.length > 0 && <div className="wr-news" data-testid="report-news">{news.map((x, i) => <div key={i} className="wr-new"><span aria-hidden="true">{x.icon}</span> {x.l.replace(/ \(D-\d+\)/g, '')}</div>)}</div>}
-      {notes.length > 0 && <details className="rw-log"><summary {...tip(['This week\'s notes', `${notes.length} lines`])}>📜 {notes.length}</summary><div className="log">{notes.map((l, i) => <div key={i}>{l}</div>)}</div></details>}
+      <div className="wr-pagebar">
+        <span className="wr-pages" role="tablist">{pages.map(p => (
+          <button key={p.key} type="button" role="tab" aria-selected={p.key === on} className={`wr-page${p.key === on ? ' on' : ''}${p.warn ? ' warn' : ''}`} data-testid="wr-tab" data-tab={p.key} onClick={() => setPage(p.key)}>
+            <span className="wr-pgic" aria-hidden="true">{p.icon}</span><span className="wr-pglab">{p.label}</span>{p.count > 0 && <b className="wr-pgn">{p.count}</b>}
+          </button>
+        ))}</span>
+        <span className="wr-cta">{cta}</span>
+      </div>
+      <div className="wr-pagebody" key={on} data-page={on}>
+        {on === 'week' && <Sections s={s} />}
+        {on === 'base' && <>
+          <WeekStrip s={s} />
+          {byBuilding.size > 0 && <div className="wr-work" data-testid="work-tiles">{[...byBuilding].map(([b, lines]) => <WorkTile key={b} s={s} name={b} lines={lines} />)}</div>}
+        </>}
+        {on === 'xp' && <>
+          <XpStrip s={s} />
+          <SkillXpBlock s={s} title="Skill XP this week" did={id => { const x = r.xp?.[id]; return x ? `${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''}` : ''; }} /> {/* D-1020 */}
+        </>}
+      </div>
       <Drawer open={moraleOpen} onClose={() => setMoraleOpen(false)} title="Morale" icon="🙂" testid="morale-list"><MoraleList s={s} /></Drawer>
+      <Drawer open={notesOpen} onClose={() => setNotesOpen(false)} title="This week's notes" icon="📜" testid="report-notes-list"><div className="log wr-notes">{notes.map((l, i) => <div key={i}>{l}</div>)}</div></Drawer>
       <WeekPopups key={`${s.seed}:${r.week}`} s={s} pb={pb} />
       <Rest cs={cs} send={send} handled={['continue']} />
-      {cta}
     </section>
   );
 }

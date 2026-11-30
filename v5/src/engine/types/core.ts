@@ -186,7 +186,18 @@ export interface ReportNote { unit: string; kind: NoteKind; why: string; rank: n
 export type ReportTopic = 'level' | 'skill' | 'prestige' | 'quest' | 'work' | 'needs' | 'company' | 'base';
 /** D-1180: one thing that happened this week, written out to read on its own (both UIs print `text`); `unit` the merc it is about
  *  (the web's small face), `skill` its skill's icon; tone: good news, bad news (the loud red), or a warning. */
-export interface TopicFact { icon: string; text: string; tone?: 'good' | 'bad' | 'warn'; unit?: string; skill?: string }
+/** D-1180: one fact of a report section, a whole sentence (`text`, the text UI's line). D-1184: the same fact as data for the web's
+ *  gamified card (no sentence to read): its `kind`, the units, good or building it is about, a short key label, the parts as chips
+ *  (an icon or a good's or skill's picture, a word, a number or `from → to`), and `more`, a longer line the card shows small. */
+export interface TopicFact {
+  icon: string; text: string; tone?: 'good' | 'bad' | 'warn'; unit?: string; skill?: string;
+  kind?: FactKind; units?: string[]; good?: string; building?: string; short?: string; parts?: FactPart[]; more?: string;
+}
+/** D-1184: what a report fact is about (the web draws each kind its own way; the text UI prints `text`). */
+export type FactKind = 'level' | 'held' | 'demoted' | 'skill' | 'rung' | 'box' | 'next' | 'quest' | 'found' | 'mvp' | 'hurt' | 'idle' | 'nothing' | 'patient'
+  | 'healed' | 'out' | 'unmet' | 'hunger' | 'runout' | 'swing' | 'joined' | 'left' | 'loan' | 'request' | 'bought' | 'notice' | 'built' | 'event' | 'season';
+/** D-1184: one chip of a fact: a picture (an icon, a good's or a skill's), a word, a number, or a change `from → to`. */
+export interface FactPart { icon?: string; good?: string; skill?: string; text?: string; n?: number | string; from?: number | string; to?: number | string; tone?: 'good' | 'bad' | 'warn' }
 /** D-0540: a unit's merc XP this week (weeklyXp's `got`: 0 with the bar full or frozen), its bar before and after and the next level's need. */
 export interface ReportXp {
   got: number; before: number; after: number; need: number | null; did: ReportDid; at?: string;

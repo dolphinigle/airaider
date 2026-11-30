@@ -104,7 +104,7 @@ describe('report skill level-ups (D-0543)', () => {
     expect(s.report!.notes!.find(n => n.unit === m.id)?.kind).toBe('skill');
     s.phase = 'report'; s.screen = { name: 'report' };
     const text = renderScreen(s, textChoices(s));
-    expect(text).toMatch(new RegExp(`${m.name} \\(worked: [^)]*\\): .*${skill} \\+[\\d.]+ \\(work\\) ▲ Lv 1 → ${sk.level}`)); // D-1020: the Skill XP block marks it
+    expect(text).toMatch(new RegExp(`${m.name} \\(worked: [^)]*\\): .*${skill} \\+[\\d.]+ (\\(\\+\\d+%\\) )?\\(work\\) ▲ Lv 1 → ${sk.level}`)); // D-1020: the Skill XP block marks it
     expect(text).toContain(`SKILL XP this week (▲ ${s.report!.skillUps!.length} skill level-up`);
   });
 
@@ -262,8 +262,15 @@ describe('the report\'s talk in topic sections (D-0590, D-0600, D-1180)', () => 
     s.base.prestige.rungs = 6; r.rungs = [{ at: 120, reward: 'a 2★ box', prize: false, kind: 'box', star: 2, limit: 7 }];
     const t = weekTopics(s, r, [], [{ t: 'prestige', held: 120, inUse: 0, milestone: true, text: '', rung: r.rungs[0]! }]);
     expect(t.level![0]!.text).toMatch(new RegExp(`^${a.name}: Lv ${a.level - 1} → ${a.level} \\(Melee 2 → 3\\)`));
-    expect(t.skill).toEqual([{ icon: '⤒', unit: a.id, skill: 'Melee', tone: 'good', text: `${a.name}: Melee 2 → 3` }]);
-    expect(t.work).toContainEqual({ icon: '💤', unit: b.id, tone: 'warn', text: `${b.name} has no Job this week.` });
+    expect(t.skill).toEqual([{ icon: '⤒', unit: a.id, skill: 'Melee', tone: 'good', text: `${a.name}: Melee 2 → 3`, kind: 'skill', parts: [{ skill: 'Melee', from: 2, to: 3 }] }]);
+    expect(t.work).toContainEqual({ icon: '💤', unit: b.id, tone: 'warn', text: `${b.name} has no Job this week.`, kind: 'idle', short: 'no Job' });
+    // D-1184: each fact also as data for the web's gamified card: its kind, a short label and the chips
+    expect(t.level![0]).toMatchObject({ kind: 'level', unit: a.id, short: `Lv ${a.level - 1} → ${a.level}` });
+    expect(t.level![0]!.parts).toContainEqual({ skill: 'Melee', from: 2, to: 3 });
+    expect(t.prestige![0]).toMatchObject({ kind: 'rung', short: '◆ 120' });
+    expect(t.prestige![0]!.parts).toContainEqual({ icon: '👥', n: '7' });
+    expect(t.prestige![1]).toMatchObject({ kind: 'next' });
+    for (const f of Object.values(t).flat()) expect(f.kind, f.text).toBeTruthy();
     expect(t.prestige![0]!.text).toBe(`◆ 120 reached: a new standing, ${standingAt(6).name}; the manpower limit rises to 7; reward: a 2★ box`);
     expect(t.prestige![1]!.text).toMatch(/^Next: ◆ \d+, /);
     r.topics = t; s.phase = 'report'; s.screen = { name: 'report' };
@@ -370,7 +377,11 @@ describe('skill XP by source (D-1020)', () => {
     expect(worked.length).toBeGreaterThan(0);
     for (const r of rows) expect(Object.keys(r.why).every(k => ['work', 'lesson'].includes(k))).toBe(true); // no quest: work and lessons only
     const g = skillXpGroups(s)[0]!, line = skillXpText(g.rows[0]!);
-    expect(line).toMatch(/^\S.* (\+[\d.]+|no XP) \((work|lesson)\)/);
+    expect(line).toMatch(/^\S.* (\+[\d.]+( \(\+\d+%\))?|no XP) \((work|lesson)\)/);
+    // D-1103 point 751: a gain also says its share of the level's need, and the bar its fill, from the engine's need
+    const v = g.rows[0]!;
+    if (v.got && v.need) { expect(v.pct).toBe(Math.round((s.report!.skillXp!.find(r => r.unit === g.unit && r.skill === v.skill)!.gained / v.need) * 100)); expect(line).toContain(`(+${v.pct}%)`); expect(line).toContain(`/${v.need} (${v.fill}%)`); }
+    expect(skillXpText(skillXpView({ unit: 'x', skill: 'Leadership', gained: 4.4, from: 2, level: 2, xp: 12, need: 40, why: { work: 1 } }))).toBe('Leadership +4.4 (+11%) (work), 12/40 (30%)');
     s.phase = 'report'; s.screen = { name: 'report' };
     const text = renderScreen(s, textChoices(s));
     expect(text).toContain('✦ SKILL XP this week');

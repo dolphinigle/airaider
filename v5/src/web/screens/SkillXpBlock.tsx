@@ -16,12 +16,13 @@ function Pill({ v }: { v: SkillXpView }) {
         <span className="sx-ic" aria-hidden="true"><SkillIcon skill={v.skill} /></span>
         <b className="sx-name">{v.skill}</b>
         {v.gain && <b className={`sx-gain${v.got ? '' : ' none'}`}>{v.gain}</b>}
+        {v.pct != null && <span className="sx-pct" data-testid="sx-pct">+{v.pct}%</span>} {/* D-1103 point 751: the gain as a share of the level's need */}
         {v.why.map(w => <span key={w.k} className="sx-why"><span aria-hidden="true">{w.icon}</span> {w.text}</span>)}
         {!v.why.length && v.whyText && <span className="sx-why">{v.whyText}</span>}
         {v.up && <span className="rw-lvl ready" data-testid="sx-up"><span aria-hidden="true">▲</span>Lv {v.up.from} → {v.up.to}</span>}
       </span>
       {v.need != null && (v.got || v.up) && (
-        <span className="sx-bar"><Gauge size="sm" tone="xp" value={Math.min(v.xp, v.need)} max={v.need} /><span className="sx-num">{num(Math.round(v.xp))} / {num(v.need)}</span></span>
+        <span className="sx-bar"><Gauge size="sm" tone="xp" value={Math.min(v.xp, v.need)} max={v.need} /><span className="sx-num">{num(Math.round(v.xp))} / {num(v.need)}{v.fill != null && ` · ${v.fill}%`}</span></span>
       )}
       {v.note && <span className={`sx-note${v.warn ? ' warn' : ''}`}>{v.note}</span>}
     </span>

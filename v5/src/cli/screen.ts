@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelSummary, graceView, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, sectionLines, topBar } from '../engine/index';
+import { NEED_OF, P, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelSummary, graceView, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, rationView, sectionLines, topBar, xpPct } from '../engine/index';
 import { BATTLE_ITEMS, BUILDINGS, JOBS } from '../engine/data';
 import { calendarLines, conditionLines, factionLines, mapLines, nextThreat, paperLines, questRoute } from '../engine/index';
 /** D-1146: where the week's squad went (the report's quest line; the run stays on the state until next week's board). */
@@ -100,7 +100,8 @@ function xpLines(s: GameState): string[] {
   const rows = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => {
     const x = xp[m.id];
     if (!x || !(x.got > 0 || x.leveled || (!m.thrall && x.need != null && x.after >= x.need))) return [];
-    return [`    ${m.name} +${x.got} skill XP (top skill ${Math.round(x.after)}${x.need != null ? `/${x.need}` : ''}; ${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''})`];
+    const pct = x.got > 0 ? xpPct(x.got, x.need) : null, fill = xpPct(Math.min(x.after, x.need ?? x.after), x.need); // D-1103 point 751: the percentages too
+    return [`    ${m.name} +${x.got} skill XP${pct != null ? ` (+${pct}%)` : ''} (top skill ${Math.round(x.after)}${x.need != null ? `/${x.need}${fill != null ? ` ${fill}%` : ''}` : ''}; ${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''})`];
   });
   // D-0544, D-1180: the level-ups, the held and the skill-ups are the Level ups and Skill ups sections (sectionLines)
   // D-1020 (D-0543's level-ups marked in it): every skill trained this week, by unit, with what the unit did

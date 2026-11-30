@@ -113,7 +113,7 @@ async function play(aiOn) {
   const chips = await page.locator('[data-testid="goods-net"] .k-chip').allTextContents();
   console.log(`${tag}: report goods ${chips.join(' ')}`);
   if (!up || !down) fail(`${tag}: the report's goods row should show plus and minus goods (up ${up}, down ${down})`);
-  if (chips.some(c => !/[+−]\d/.test(c))) fail(`${tag}: a goods chip without a signed number`);
+  if (chips.some(c => !/[+−▲▼]\d/.test(c))) fail(`${tag}: a goods chip without a signed number`);
   await page.locator('[data-testid="goods-net"]').screenshot({ path: join(OUT, `aitiming-goods-${tag}.png`) });
   await page.screenshot({ path: join(OUT, `aitiming-report-${tag}.png`), fullPage: true });
   await ctx.close();

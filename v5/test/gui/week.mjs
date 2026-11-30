@@ -88,7 +88,10 @@ await click('button:has-text("Continue ▸")');
 await page.waitForSelector('[data-testid="result-tiles"]');
 await shot('report');
 { // D-0540: the 'XP this week' strip; D-1180: the topic sections, each its facts then its comments (at most 12 in all)
-  const xpN = await page.locator('[data-testid="xp-unit"]').count(), sayN = await page.locator('[data-testid="report-say"]').count();
+  await page.locator('[data-testid="wr-tab"][data-tab="xp"]').click(); // D-1184: the XP is the report's third page
+  const xpN = await page.locator('[data-testid="xp-unit"]').count();
+  await page.locator('[data-testid="wr-tab"][data-tab="week"]').click();
+  const sayN = await page.locator('[data-testid="report-say"]').count();
   const secN = await page.locator('[data-testid="report-topic"]').count();
   console.log(`report: ${xpN} XP faces, ${secN} sections, ${sayN} comments`);
   if (!xpN || !secN || sayN < 1 || sayN > 12) errors.push(`report: ${xpN} XP faces, ${secN} sections, ${sayN} comments`);
