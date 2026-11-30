@@ -515,3 +515,9 @@ The designer, verbatim: "add a todo to merge the quest prompts into one prompt i
 **Status:** open, the real game (D-1103 point 782) · **Reported:** 2026-12-01
 
 The designer, verbatim: "add todo for sound design in real game should have different sound depending on attack type, e.g., blade, blunt, etc." So a hit's sound follows the attack's kind (blade, blunt, pierce, arrow, bite or claw, the magic elements), on top of today's sounds by what is struck (E-0405's hit-flesh, hit-metal, hit-wood, ...).
+
+## FT-060 — Save slots
+
+**Status:** open, the real game (D-1103 point 786) · **Reported:** 2026-12-01
+
+The designer, verbatim: "full game require: save slots pls add to todo" So the real game keeps several saves side by side: the player names, loads, overwrites and deletes a slot, each shown with its company, week and last-played time (v5 keeps one save).
