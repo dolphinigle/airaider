@@ -31,7 +31,7 @@ import {
   baseLevel, lessonFor, lessonStatus, lessonsOf, skillCap, starCap, studentsOf, teachable, trainersOf, traineeOf, teacherSkill, awayIds, OBEDIENCE,
   BROKER, askedLevel, openRequests, requestMatches, requestNear, requestPay, sliderTop, captivePrice,
   thingPrice,
-  rungsPaid, unitStar, unitWorth, RELIQUARY, relicHolders, relicMenuOpen, relicOf, relicPower, skillNoticeOpen, typeNoticeOpen,
+  rungsPaid, unitStar, unitWorth, RELIQUARY, relicHolders, relicMenuOpen, relicOf, relicPower, skillNoticeOpen, typeNoticeOpen, artisanSkill, materialOpen, reliquaryMaterial,
   PIT, bestBase, pensOpen,
   FOOD_GOODS, isHalt, marketMult, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
@@ -82,7 +82,7 @@ export const HABITS = {
   keepRelics: 2,          // D-1179: relics kept in the stock past what the units without one would take; the rest sell
   reliquaryWant: 80,      // D-1179: the Reliquary's research and build once a relic or a relic Unknown is owned (it opens the Relic menu), else reliquaryIdle
   reliquaryIdle: 30,
-  relicHunterSlot: 60,    // D-1179: its one Relic Hunter (a free lowest-Value relic Unknown a week), as the Trafficker (slaverSlot)
+  artisanSlot: 60,        // D-1179, D-1181: its one Artisan (a free lowest-Value relic Unknown a week, any unit), as the Trafficker (slaverSlot)
   warehouseWant: 60,      // D-0976: the Warehouse's research while consumables wait in the Inventory (else warehouseIdle): it opens them
   warehouseIdle: 25,
   warehouseStep: 45,      // D-0968: the Warehouse's tier-2 step (◆3 and 150 gold) brings the plain decay rates back from x1.15: a sensible early buy
@@ -1201,7 +1201,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   // recruits are the main gacha (D-0291); with rooms full and every built Job covered, it only fishes for upgrades
   if (b === CAPTIVE_MARKET) return !copy && (wantsCaptive(s) || (!!s.base.buildings[BROKER] && freePens(s) > 0 && !HABITS.ignoreOptional)) ? HABITS.slaverSlot : 0; // D-1095: a Trafficker (a free captive a week) while another captive is wanted: a thrall, or the Broker's Hall's stock
   if (b === 'Inn') return fighterShort(s) ? 97 : freeRooms(s) > 0 || x.jobGap ? 88 : 50;
-  if (b === RELIQUARY) return copy ? 0 : HABITS.relicHunterSlot; // D-1179: one Relic Hunter, a free relic Unknown a week
+  if (b === RELIQUARY) return copy ? 0 : HABITS.artisanSlot; // D-1179, D-1181: one Artisan, a free relic Unknown a week
   if (b === EMBASSY) return copy ? 0 : HABITS.embassySlot; // D-1122: one Envoy (the Market's Trader is gone, D-1103 point 356)
   if (b === PIT) return s.roster.pens.length && !HABITS.ignoreOptional ? (openRequests(s).length ? HABITS.pitHallSlot : HABITS.pitSlot) : 20; // D-0428: the Trainer's WP are the captives' lessons; D-1094 point 32 (3): with requests open a Trainer earns as a quest does
   if (b === 'Training Ground') return 20;
@@ -1338,7 +1338,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
       }
       if (!free.length) { if (sl.prio >= HABITS.wantedSlot && elig[i]!.length) waiting++; return; }
       // never read the Jobs as they stand: the wanted Jobs must not change as the player moves units toward them
-      const lvl = (u: Merc): number => (j.kind === 'warden' && x.wardOrder ? effLevel(u, ORDER_SKILL[x.wardOrder]) : j.skill ? effLevel(u, j.skill as never) : 0); // D-0325: the level the Job works at; D-0802: the Forger at the ordered Type's skill
+      const lvl = (u: Merc): number => (j.kind === 'warden' && x.wardOrder ? effLevel(u, ORDER_SKILL[x.wardOrder]) : j.bestSkill ? effLevel(u, artisanSkill(s, u)) : j.skill ? effLevel(u, j.skill as never) : 0); // D-0325: the level the Job works at; D-0802: the Forger at the ordered Type's skill; D-1181: the Artisan at its own
       // best skill first; thralls take shared Jobs first, freeing mercs
       free.sort((a, b) => lvl(b) - lvl(a) || (a.thrall ? -1 : 1) - (b.thrall ? -1 : 1));
       out.set(free[0]!.id, key);
@@ -2008,7 +2008,16 @@ function relicAct(s: GameState): Act | null {
       if (!best || (fresh && !best.fresh) || (fresh === best.fresh && gain > best.gain)) best = { u, r, gain, fresh };
     }
   }
-  return best ? listed(s, { screen: 'relics', id: best.u.id }, { t: 'giveRelic', relic: best.r.id, unit: best.u.id }) : null;
+  return best ? listed(s, { screen: 'relics', id: best.u.id }, { t: 'giveRelic', relic: best.r.id, unit: best.u.id }) : materialAct(s);
+}
+/**
+ * D-1181 (D-1103 point 717): with the material slot open and empty, sacrifice the stock relic of most value that no unit would take (one
+ * sellAct would sell anyway), when its value beats the lowest (0). Its value then lands on the crafted relic instead of the Market's half.
+ */
+function materialAct(s: GameState): Act | null {
+  if (!materialOpen(s) || reliquaryMaterial(s)) return null;
+  const pick = s.roster.relics.filter(r => !r.holder && r.value > 0 && !(s.inv?.combine ?? []).includes(r.id) && !relicWanted(s, r)).sort((a, b) => b.value - a.value)[0];
+  return pick ? listed(s, { screen: 'building', id: RELIQUARY }, { t: 'relicMaterial', relic: pick.id }) : null;
 }
 /** D-1179: a stock relic some unit would take (it holds none, or the relic beats its own by HABITS.swapGain); the rest sell or combine. */
 const relicWanted = (s: GameState, r: Relic): boolean => relicHolders(s).some(u => { const own = relicOf(s, u.id); return !own || relicPower(u, r) >= relicPower(u, own) + HABITS.swapGain; });
@@ -2027,7 +2036,8 @@ function sellAct(s: GameState): Act | null {
   }
   // D-0968: not one on the combinator, the cheapest first
   // D-1179: before the Relic menu opens, the stock keeps a relic for each merc (they wait for the Reliquary); after, the ones a unit would take and keepRelics spares
-  const loose = ro.relics.filter(r => !r.holder && !(s.inv?.combine ?? []).includes(r.id)).sort((a, b) => thingPrice(a) - thingPrice(b));
+  const mat = reliquaryMaterial(s)?.id; // D-1181: the Reliquary's material waits for End week
+  const loose = ro.relics.filter(r => !r.holder && r.id !== mat && !(s.inv?.combine ?? []).includes(r.id)).sort((a, b) => thingPrice(a) - thingPrice(b));
   const keep = relicMenuOpen(s) ? HABITS.keepRelics + loose.filter(r => relicWanted(s, r)).length : Math.max(HABITS.keepRelics, ro.mercs.length);
   if (loose.length > keep) { const c = cs.find(x => x.cmd.t === 'sell' && x.cmd.id === loose[0]!.id); if (c) return { at, cmd: c.cmd }; }
   return null;
@@ -2265,7 +2275,7 @@ function warehouseNodeScore(s: GameState, kind: string, n: { id?: string }, cost
 }
 /** D-0968: two loose relics no unit takes (the ones the player would sell). */
 // D-1179: the stock relics no unit would take (relicWanted); none before the Relic menu opens (they wait for it)
-const unplaceable = (s: GameState): Relic[] => (relicMenuOpen(s) ? s.roster.relics.filter(r => !r.holder && !relicWanted(s, r)) : []);
+const unplaceable = (s: GameState): Relic[] => (relicMenuOpen(s) ? s.roster.relics.filter(r => !r.holder && r.id !== reliquaryMaterial(s)?.id && !relicWanted(s, r)) : []); // D-1181: never the Reliquary's material
 const combineWanted = (s: GameState): boolean => !HABITS.ignoreOptional && unplaceable(s).length >= 2;
 /** D-0968: put the two best unplaceable loose relics on the combinator when the gold covers it with two reserves left. */
 function combineAct(s: GameState): Act | null {

@@ -48,6 +48,7 @@
 .upm { color: #b07d10; font-weight: 900; font-size: .8rem; line-height: 1; }
 .dk .upm { color: #ffd36b; }
 .luck { font-family: "Game Emoji", sans-serif; font-size: 15px; line-height: 1; }
+.lmat { font-family: "Game Emoji", sans-serif; font-size: 13px; line-height: 1; } /* D-1181: a lean from the Reliquary's material */
 .upb { display: inline-grid; place-items: center; flex: none; width: 26px; height: 26px; border-radius: 50%; background: #3a2f10; color: #ffd36b; border: 1.5px solid #c4973a; font-weight: 900; font-size: 15px; line-height: 1; }
 /* star rows */
 .sr { display: inline-flex; align-items: center; flex: none; vertical-align: middle; --k: 1; }

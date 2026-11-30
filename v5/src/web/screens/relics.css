@@ -47,6 +47,14 @@
 .rl-sitem { display: inline-flex; gap: 6px; align-items: center; padding: 4px 8px; border-radius: var(--r); border: 1px solid var(--hair); background: var(--panel); color: var(--ink); }
 .rl-sname { max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .rl-hint { margin: 6px 0; }
+/* D-1181: a crafted relic's facts (Made by with the face, the material chip), its lore, and the stock's material slot */
+.rl-made { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; }
+.rl-maker, .rl-mat { display: inline-flex; align-items: center; gap: 6px; }
+.rl-mat { padding: 1px 8px; border-radius: 999px; border: 1px solid var(--hair); background: var(--panel); }
+.rl-gone { font-family: "Game Emoji", sans-serif; }
+.rl-lore { margin: 0; font-size: 13px; font-style: italic; color: var(--ink); }
+.rl-sitem.mat { border-color: var(--brass); background: var(--brass-soft); }
+.rl-matnow { font-size: 12px; color: var(--ink); }
 
 /* the unit's relic, read only (parts.tsx UnitRelic: Merc card, Housing beds, building workers) */
 .ur { display: inline-flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; }

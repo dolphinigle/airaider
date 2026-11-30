@@ -50,6 +50,7 @@ export function StrengthIcon({ s }: { s: Strength }) {
     const f = P.tickets.strength[s], a = 2 * Math.PI * f, x = 10 + 6.2 * Math.sin(a), y = 10 - 6.2 * Math.cos(a);
     return <svg className="sv S-L" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.4" fill="none" stroke="currentColor" strokeWidth="2.4" /><path fill="currentColor" d={`M10 10V3.8A6.2 6.2 0 ${f > 0.5 ? 1 : 0} 1 ${x.toFixed(2)} ${y.toFixed(2)}Z`} /></svg>;
   }
+  if (s === 'slight') return <svg className="sv S-M" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.4" fill="none" stroke="currentColor" strokeWidth="1.4" strokeDasharray="1.6 2.4" /><path fill="currentColor" d="M10 10V3.8A6.2 6.2 0 0 1 15.90 8.08Z" /></svg>; // D-1181: Slight (20%), a thin dashed ring, a fifth filled
   if (s === 'probably') return <svg className="sv S-P" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.4" fill="none" stroke="currentColor" strokeWidth="1.8" /><path fill="currentColor" d="M10 10V3.8A6.2 6.2 0 1 1 3.8 10Z" /></svg>;
   return <svg className="sv S-M" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeDasharray="2.6 1.9" /><path fill="currentColor" d="M10 10V3.8A6.2 6.2 0 0 1 13.64 15.02Z" /></svg>;
 }
@@ -116,6 +117,7 @@ export function LeanChip({ l, noLand, extra }: { l: Lean | LeanResult; noLand?: 
       <StrengthIcon s={l.strength} /><Icon shape={leanShape(l)} glyph={qualityIcon(l.group, l.name, leanIcon(l))} />
       {landed ? <><StarRow n={res!.got!} size="xs" tip={false} />{above && <span className="upm" aria-hidden="true">▲</span>}</> : l.star != null && <StarRow n={l.star} size="xs" tip={false} />}
       {lucky && <span className="luck" aria-hidden="true">🍀</span>}
+      {l.from === 'material' && <span className="lmat" aria-label="from the material">♻️</span>}{/* D-1181: a lean the Reliquary's material gave */}
     </span>
   );
 }

@@ -4,16 +4,19 @@
 // shows every relic it does not hold, best first (the engine's relicsFor), each a card with its Type picture, stars, qualities, power,
 // effect line on that unit and "Wrong Type: half effect" in the open (the halved numbers are the ones shown, the full power beside
 // them), with Give (rgv), and the unit's own relic with Take off (rtk). With no unit picked: every relic in the stock with Sell (rsl),
-// and the relic Unknowns with Reveal (rid). Every button sends a listed choice (D-0201); every number is the engine's.
+// and the relic Unknowns with Reveal (rid). D-1181: a crafted relic's card shows "Made by" with the crafter's face, its material chip and
+// its lore (the AI's); the stock carries the Reliquary's material slot (rmt Sacrifice, rmtx Keep it). Every button sends a listed choice
+// (D-0201); every number is the engine's.
 
 import type { ReactNode } from 'react';
 import type { Choice, GameState, Merc, Relic, Ticket } from '../../engine/types';
-import { TYPE_GLYPH, choices, relicFor, relicHolders, relicMenuState, relicOf, relicsFor, thrallRelicsOpen } from '../../engine/index';
+import { P, TYPE_GLYPH, choices, materialOpen, relicFor, relicHolders, relicMenuState, relicOf, relicsFor, reliquaryMaterial, thrallRelicsOpen, valueStar } from '../../engine/index';
 import { TypeIcon } from '../TypeIcon';
 import { StarRow, ValueChip, starNum } from '../icons';
-import { ChoiceBtn } from '../ui';
+import { ChoiceBtn, Face } from '../ui';
+import { byId } from '../look';
 import { Chip, Panel, PortraitCard, ScreenHead, tip } from '../kit';
-import { QChip } from './parts';
+import { QChip, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './relics.css';
 
@@ -44,6 +47,24 @@ function UnitRow({ s, u, cs, send, act, picked }: { s: GameState; u: Merc; cs: C
   );
 }
 
+/**
+ * D-1181 (D-1103 point 718): a crafted relic's facts as data, "Made by" with the crafter's face and the material chip, then its lore (the
+ * AI's art text; none with the AI off). Nothing for a relic not crafted at the Reliquary.
+ */
+function MadeBy({ s, r }: { s: GameState; r: Relic }) {
+  if (!r.made) return null;
+  const who = unitOf(s, r.made.by);
+  return (
+    <>
+      <p className="rl-made" data-testid="relic-made">
+        <span className="rl-maker">{who ? <Face m={who} /> : <span className="rl-gone" aria-hidden="true">🕯️</span>}Made by <b>{r.made.name}</b></span>
+        {r.made.material && <span className="rl-mat" data-testid="relic-material"><TypeIcon type={r.made.material.type} className="rl-hic" />Material: <b>{r.made.material.name}</b></span>}
+      </p>
+      {r.text && <p className="rl-lore" data-testid="relic-lore">{r.text}</p>}
+    </>
+  );
+}
+
 /** A relic as a card on the picked unit: Type picture, name, stars, Value and qualities, the key number, its effect on the unit, and buttons. */
 function RelicTile({ s, f, children }: { s: GameState; f: RelicFor; children?: ReactNode }) {
   const r = f.relic, full = f.wrong ? Math.round((f.power / f.fit) * 10) / 10 : null;
@@ -57,6 +78,7 @@ function RelicTile({ s, f, children }: { s: GameState; f: RelicFor; children?: R
       {f.wrong ? <p className="rl-wrongline" data-testid="relic-wrong">⚠ Wrong Type: half effect</p> : <p className="rl-okline" data-testid="relic-right">✓ Right Type: full effect</p>}
       <div className="rl-chips"><ValueChip value={r.value} />{r.qualities.map((q, i) => <span key={i} className={f.lands[i] ? 'rl-q hit' : 'rl-q miss'}><QChip q={q} hit={f.lands[i]} /></span>)}</div>
       <p className="rl-effect" data-testid="relic-effect">{f.effect}</p>
+      <MadeBy s={s} r={r} />
       {f.holder && <p className="note small">now held by {f.holder.name}{f.works ? ` · works from week ${f.works}` : ''}</p>}
       {children && <div className="rl-btns">{children}</div>}
     </article>
@@ -83,14 +105,20 @@ function Picked({ s, u, cs, send }: { s: GameState; u: Merc; cs: Choice[]; send:
 /** The stock: every relic not held, with Sell; and the relic Unknowns, with Reveal. */
 function Stockroom({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
   const loose = s.roster.relics.filter(r => !r.holder), tickets = s.roster.tickets.filter(t => t.kind === 'relic');
-  const sell = (r: Relic) => num(cs, 'rsl', r.id), reveal = (t: Ticket) => num(cs, 'rid', t.id);
+  const sell = (r: Relic) => num(cs, 'rsl', r.id), reveal = (t: Ticket) => num(cs, 'rid', t.id), mat = reliquaryMaterial(s);
   return (
     <Panel title="In the stock" icon="📦" testid="relic-stock">
+      {/* D-1181 (D-1103 point 717): the Reliquary's material slot, from its tier 2: a stock relic sacrificed into the next crafted relic */}
+      <p className="note" data-testid="relic-material-slot">♻️ {!materialOpen(s) ? `Material slot: opens at the Reliquary's tier ${P.relic.materialTier}.` : mat ? `Material: ${mat.name}. The Reliquary's next relic takes its value (Value ${starNum(valueStar(mat.value))}); it is gone at End week if the Artisan works.` : 'Material slot: empty. Sacrifice a stock relic and the Reliquary\'s next relic takes its value.'}</p>
       {loose.length ? <div className="rl-stock">{loose.map(r => {
-        const c = sell(r), price = (c?.preview as { gold?: number } | undefined)?.gold;
+        const c = sell(r), price = (c?.preview as { gold?: number } | undefined)?.gold, sac = num(cs, 'rmt', r.id), isMat = mat?.id === r.id;
         return (
-          <span key={r.id} className="rl-sitem" data-testid="relic-stock-item" {...tip([r.name, `${r.type}, star ${starNum(r.star)}`, r.text])}>
-            <TypeIcon type={r.type} className="rl-hic" /><span className="rl-sname">{r.name}</span><StarRow n={r.star} size="xs" tip={false} />
+          <span key={r.id} className={`rl-sitem${isMat ? ' mat' : ''}`} data-testid="relic-stock-item" {...tip([r.name, `${r.type}, star ${starNum(r.star)}`, r.text])}>
+            <TypeIcon type={r.type} className="rl-hic" /><span className="rl-sname">{r.name}</span><StarRow n={r.star} size="xs" tip={false} /><ValueChip value={r.value} />
+            {r.made && <span className="note small">Made by {r.made.name}{r.made.material ? ` · Material: ${r.made.material.name}` : ''}</span>}
+            {isMat && <b className="rl-matnow" data-testid="relic-is-material">♻️ Material</b>}
+            {sac && <ChoiceBtn c={sac} send={send} kind="small">♻️ Sacrifice</ChoiceBtn>}
+            {isMat && <ChoiceBtn c={byId(cs, 'rmtx')} send={send} kind="small">Keep it</ChoiceBtn>}
             <ChoiceBtn c={c} send={send} kind="small" why="Not listed now">Sell 🪙{price ?? ''}</ChoiceBtn>
           </span>
         );
