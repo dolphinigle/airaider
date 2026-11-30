@@ -1727,3 +1727,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 
 740. **Names designed as final.** The designer, verbatim: "but do design it with the principle that it should be FINAL and usable in main game, even though we're going to recode it from scratch". So the name lists and rules are the shipped game's: licences clean for a commercial release with a credits attribution list, sources and build scripts reproducible, the data engine-neutral (JSON lists plus one spec of the dealing rules), the weak classes filtered out; the v5 build reads the same data.
    Then: "final means the name list and the system is good". So the weight is on the quality of the lists and the rules, not on packaging.
+
+741. **Later: Haiku reads every sprite's head and foot lines, particles and height in one call.** The designer's words are in FT-054, filed for the real game's sprite design.
