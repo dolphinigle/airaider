@@ -9,7 +9,7 @@
 import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
-import { BUILDINGS, raceLabel } from '../../engine/data';
+import { BUILDINGS, SUBTYPE_TYPE, raceLabel } from '../../engine/data';
 import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, YARD, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText, RELIQUARY, noticeLines, relicMenuOpen
 } from '../../engine/index';
 import { focusResearch } from '../researchView';
@@ -260,14 +260,13 @@ function NoticeRow({ what, now, list, send, stop, icon, cs }: { what: string; no
 }
 /**
  * D-1181 (D-1103 points 716-718): the Reliquary's craft. The Artisan's face, the skill it crafts at (its best, or the Skill notice's) and
- * that level; the leans the next relic will carry as chips (a two-Type skill's pair marked "one of"; ♻️ marks the material's); and, from
+ * that level; the leans the next relic will carry as chips, and (D-1182, D-1103 points 723-724) the subtypes it leans to, each with its
+ * Type's picture ("leans: Weapon / Shield / Gear"; a Type notice the skill does not cover written as lapsed); and, from
  * tier 2, the material slot: the relic in it (Type, stars, Value) with Change (a popover of the stock's rmt choices) and Empty (rmtx).
  */
 function ArtisanPanel({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
   const p = craftPlan(s), [at, setAt] = useState<HTMLElement | null>(null);
   const picks = cs.filter(c => c.cmd.t === 'relicMaterial' && c.cmd.relic), empty = byId(cs, 'rmtx');
-  const pair = p.typeFrom === 'skill' && p.types.length > 1, shown = pair ? p.leans.filter(l => l.kind !== 'Type') : p.leans;
-  const typeLeans = pair ? p.leans.filter(l => l.kind === 'Type') : [];
   return (
     <Panel title="The craft" icon="⚒️" testid="artisan-panel">
       <div className="bs-craft">
@@ -277,8 +276,14 @@ function ArtisanPanel({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send 
       </div>
       <div className="bs-seekline" data-testid="craft-leans">
         <span className="bs-seekwhat">Next relic:</span>
-        {shown.length || typeLeans.length ? <><LeanChips leans={shown} />{typeLeans.length > 0 && <span className="bs-oneof"><span className="note small">one of</span><LeanChips leans={typeLeans} /></span>}</> : <span className="bs-seeknow off">no leans yet</span>}
+        {p.leans.length ? <LeanChips leans={p.leans} /> : <span className="bs-seeknow off">no leans yet</span>}
       </div>
+      {p.subtypes.length > 0 && <div className="bs-seekline" data-testid="craft-subtypes">
+        <span className="bs-seekwhat">Leans:</span>
+        <span className="bs-oneof">{p.subtypes.map((x, i) => <span key={x} className="bs-sub">{i > 0 && <span className="note small">/</span>}<TypeIcon type={SUBTYPE_TYPE[x]} className="rl-hic" /><b>{x}</b></span>)}</span>
+        <span className="note small">{p.subtypes.length > 1 ? 'one at random, ' : ''}{Math.round(P.tickets.strength[p.named ? P.relic.noticeStrength : P.relic.craftStrength] * 100)}%; its Type follows{p.named ? ` (the Type notice's ${p.named})` : ''}</span>
+      </div>}
+      {p.lapsed && <p className="note small" data-testid="craft-lapsed">Type notice: {p.lapsed}: not this crafter&apos;s; leaning {p.subtypes.join(' / ')}.</p>}
       <div className="bs-seekline" data-testid="material-slot">
         <span className="bs-seekwhat">Material:</span>
         {!materialOpen(s) ? <span className="bs-seeknow off">opens at tier {P.relic.materialTier}: sacrifice a stock relic and the crafted one takes its value</span>

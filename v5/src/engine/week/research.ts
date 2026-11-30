@@ -395,7 +395,7 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       // D-1179: the Reliquary's Type and Skill notices, a free Likely lean on its own relic Unknowns
       if (name === RELIQUARY && (n.id === TYPE_NOTICE || n.id === SKILL_NOTICE)) {
         const odds = timesText(P.relic.noticeStrength);
-        return { effect: e('special', 'building', 0, ''), line: n.id === TYPE_NOTICE ? `name a Type: each relic it brings is of it ${odds}, free` : `name a skill: each relic it brings has it as its Skill quality ${odds}, free` };
+        return { effect: e('special', 'building', 0, ''), line: n.id === TYPE_NOTICE ? `name one of the crafting skill's Types: each relic it brings leans to that Type's pieces ${odds}, free` : `name a skill: each relic it brings has it as its Skill quality ${odds}, free` };
       }
       // D-0929, D-0931: the portions node raises how far each good's spending bar goes on the Needs screen
       if (NEED_OF[name] && /^special:portions\d$/.test(n.id)) return { effect: e('special', 'building', 0, ''), line: `each ${needName(NEED_OF[name])} good's bar on the Needs screen goes up to tier ${n.tier}: a raised good draws tier ${n.tier}'s portion and gives tier ${n.tier}'s points` };

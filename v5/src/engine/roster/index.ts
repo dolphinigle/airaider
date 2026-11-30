@@ -40,7 +40,7 @@ export * from './starup';
 export * from './archetypes';
 export * from './value';
 export * from './artisan';
-import { artisanOf, artisanSkill, craftLeans, leanKind, madeText, materialOf, reliquaryMaterial, shrinkValue, ticketMade } from './artisan';
+import { artisanOf, artisanSkill, craftLeans, craftSkill, leanKind, madeText, materialOf, noticeOn, reliquaryMaterial, shrinkValue, subtypesText, craftOptions, ticketMade } from './artisan';
 import { fallbackPersona, unitArchetypes } from './archetypes';
 import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
@@ -947,18 +947,24 @@ export const skillNoticeOpen = (s: GameState): boolean => runs(s, RELIQUARY, SKI
 export const noticeType = (s: GameState): RelicType | null => (typeNoticeOpen(s) ? s.base.buildings[RELIQUARY]!.seekType ?? null : null);
 /** The Skill quality the Skill notice names this week, null while off. */
 export const noticeSkill = (s: GameState): string | null => (skillNoticeOpen(s) ? s.base.buildings[RELIQUARY]!.seek ?? null : null);
-/** D-1179: the notices' leans on the Reliquary's own relic Unknowns, free, Likely (80%): a Type lean and a Skill lean (a relic ticket's
- *  Skill lean has no star). */
+/** D-1179: the notices' own leans on the Reliquary's relic Unknowns, free, Likely (80%): the Skill notice's Skill lean (a relic ticket's
+ *  Skill lean has no star). D-1182 (D-1103 point 724): the Type notice has no lean of its own: it narrows the crafter's subtype lean to
+ *  one of its skill's Types (artisan.ts craftLeans). */
 export function noticeLeans(s: GameState): Lean[] {
-  const t = noticeType(s), k = noticeSkill(s), strength = P.relic.noticeStrength;
-  return [...(t ? [{ group: 'Trait', kind: 'Type', name: t, strength } as Lean] : []), ...(k ? [{ group: 'Skill', name: k, strength } as Lean] : [])];
+  const k = noticeSkill(s), strength = P.relic.noticeStrength;
+  return k ? [{ group: 'Skill', name: k, strength }] : [];
 }
 /** D-1179: what the Reliquary looks for, in words ("Metalwork, Doctor"; '' for nothing): the week's report line. */
 export const reliquaryLookFor = (s: GameState): string => [noticeType(s), noticeSkill(s)].filter(Boolean).join(', ');
 /** D-1179: one line a bought notice, what it names and its lean's odds (both UIs' Reliquary lines). */
 export function noticeLines(s: GameState): string[] {
   const out: string[] = [], odds = timesText(P.relic.noticeStrength), t = noticeType(s), k = noticeSkill(s);
-  if (typeNoticeOpen(s)) out.push(t ? `Type notice: looking for ${t}. Each relic it brings is a ${t} ${odds}, free.` : `Type notice: no Type named. Name one and each relic it brings is of it ${odds}, free.`);
+  if (typeNoticeOpen(s)) { // D-1182 (point 724): one of the crafting skill's Types; it narrows the skill's subtype lean
+    const sk = craftSkill(s), on = noticeOn(s, sk), opts = sk ? craftOptions(sk, on.named) : [];
+    out.push(on.named ? `Type notice: looking for ${t}. Each relic it brings is ${subtypesText(opts)} (a ${t}) ${odds}, free.`
+      : on.lapsed ? `Type notice: ${t}: not this crafter's (${sk} leans ${subtypesText(opts)}); the skill's own leans apply.`
+        : t ? `Type notice: ${t}: no crafter this week; it names one of the crafting skill's Types.` : `Type notice: no Type named. Name one of the crafting skill's Types and each relic it brings leans to that Type's pieces ${odds}, free.`);
+  }
   if (skillNoticeOpen(s)) out.push(k ? `Skill notice: looking for ${k}. Each relic it brings has the ${k} Skill quality ${odds}, free.` : `Skill notice: no skill named. Name one and each relic it brings has it as its Skill quality ${odds}, free.`);
   return out;
 }
@@ -975,13 +981,13 @@ export function noticeLines(s: GameState): string[] {
 export function reliquaryTicket(s: GameState): Ticket | null {
   if (buildingOutput(s, RELIQUARY) <= 0) return null;
   const star = drawTicketStar(s, 'relic', ticketIr(s, RELIQUARY)), notices = noticeLeans(s), m = artisanOf(s), k = m ? artisanSkill(s, m) : null;
-  const strong = [...notices, ...(k ? craftLeans(s.rng, k, notices) : [])];
+  const strong = [...notices, ...(k ? craftLeans(s.rng, k, notices, noticeOn(s, k).named) : [])]; // D-1182: the subtype lean (the Type notice narrows it)
   const dealt = dealRelicLeans(s.rng, star).filter(l => !strong.some(g => leanKind(g) === leanKind(l)));
   const mat = reliquaryMaterial(s);
   const t = newTicket(s, 'relic', star, 1, 'reliquary', strong, dealt), v = mat ? shrinkValue(s.rng, mat.value) : { value: 0, shrink: 0 };
   t.value = v.value;
   if (m && k) {
-    t.made = ticketMade(m, k, mat ? materialOf(mat, !!noticeType(s)) : null, v.shrink);
+    t.made = ticketMade(m, k, mat ? materialOf(mat) : null, v.shrink);
     t.text = `${ticketPrefix(t)}: crafted by ${m.name}${mat ? ` from the ${mat.name}` : ''}`; // facts only (D-1103 point 718: the lore is the AI's)
   }
   if (mat) { s.roster.relics = s.roster.relics.filter(r => r.id !== mat.id); delete s.base.buildings[RELIQUARY]!.material; }

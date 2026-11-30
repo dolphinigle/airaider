@@ -31,7 +31,7 @@ import {
   baseLevel, lessonFor, lessonStatus, lessonsOf, skillCap, starCap, studentsOf, teachable, trainersOf, traineeOf, teacherSkill, awayIds, OBEDIENCE,
   BROKER, askedLevel, openRequests, requestMatches, requestNear, requestPay, sliderTop, captivePrice,
   thingPrice,
-  rungsPaid, unitStar, unitWorth, RELIQUARY, relicHolders, relicMenuOpen, relicOf, relicPower, skillNoticeOpen, typeNoticeOpen, artisanSkill, materialOpen, reliquaryMaterial,
+  rungsPaid, unitStar, unitWorth, RELIQUARY, relicHolders, relicMenuOpen, relicOf, relicPower, skillNoticeOpen, typeNoticeOpen, artisanSkill, craftSkill, craftTypes, materialOpen, reliquaryMaterial,
   PIT, bestBase, pensOpen,
   FOOD_GOODS, isHalt, marketMult, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
@@ -1869,8 +1869,9 @@ function noticeAct(s: GameState): Act | null {
   if (!b) return null;
   const top = (xs: string[]): string | null => { const n = new Map<string, number>(); for (const x of xs) n.set(x, (n.get(x) ?? 0) + 1); return [...n].sort((a, c) => c[1] - a[1] || a[0].localeCompare(c[0]))[0]?.[0] ?? null; };
   const at: Target = { screen: 'building', id: RELIQUARY };
-  if (typeNoticeOpen(s)) {
-    const want = top(relicHolders(s).filter(u => relicOf(s, u.id)?.type !== u.relicType).map(u => u.relicType));
+  if (typeNoticeOpen(s)) { // D-1182 (point 724): among the crafting skill's Types only
+    const k = craftSkill(s), ts: string[] = k ? craftTypes(k) : [];
+    const want = top(relicHolders(s).filter(u => relicOf(s, u.id)?.type !== u.relicType).map(u => u.relicType).filter(t => ts.includes(t)));
     if (want && (b.seekType ?? null) !== want) { const a = listed(s, at, { t: 'relicNotice', notice: 'type', value: want }); if (a) return a; }
   }
   if (skillNoticeOpen(s)) {

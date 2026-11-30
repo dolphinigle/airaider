@@ -15,7 +15,7 @@ import { RELIQUARY, holderOf, relicHolders, relicOf, relicWorks, thrallRelicsOpe
 import { pensOpen } from './captives';
 import { outsideValue, thingPrice, valueBonus, valueStar } from './value';
 import { roomEffectText, typeFit } from './index';
-import { carryOver, craftSubtype, madeText } from './artisan';
+import { carryOver, madeText } from './artisan';
 
 /**
  * D-1179 (D-1103 point 703): where relics go, in plain words for both UIs: the Relic menu once the Reliquary stands (thralls from its
@@ -73,14 +73,15 @@ export function rollFound(r: RngState, leans: readonly LeanResult[] = []): Quali
  * "a ticket's Type lean names its Type"), the found qualities (a starred lean that applied a floor), then its one Skill quality (a Skill
  * lean that applied names it, else a random one; its star on the one curve from 1★). Its star is the ticket's (its rarity).
  */
-export function rollRelic(r: RngState, star: number, leans: readonly Lean[]): Pick<Relic, 'star' | 'type' | 'qualities' | 'leans'> {
+export function rollRelic(r: RngState, star: number, leans: readonly Lean[]): Pick<Relic, 'star' | 'type' | 'subtype' | 'qualities' | 'leans'> {
   const rolled = rollLeans(r, leans);
-  const leaned = rolled.filter(l => l.kind === 'Type' && l.hit).sort((a, b) => leanChance(b) - leanChance(a))[0]?.name as RelicType | undefined;
+  const lean = rolled.filter(l => l.kind === 'Type' && l.hit).sort((a, b) => leanChance(b) - leanChance(a))[0], leaned = lean?.name as RelicType | undefined;
   const type = leaned && RELIC_TYPES.includes(leaned) ? leaned : pick(r, RELIC_TYPES);
+  const subtype = leaned === type ? lean?.subtype : undefined; // D-1182 (point 723): a crafted relic's subtype lean names its subtype
   const qualities = rollFound(r, rolled), skill = rolled.find(l => l.group === 'Skill' && l.hit)?.name ?? pick(r, RELIC_SKILLS);
   qualities.push({ group: 'Skill', value: skill, star: rollCurve(r, 1, 5, 1) });
   const got = (l: LeanResult): LeanResult => { const q = qualities.find(x => x.group === l.group && x.value === l.name); return l.kind !== 'Type' && q ? { ...l, got: q.star } : l; };
-  return { star, type, qualities, leans: rolled.map(got) };
+  return { star, type, ...(subtype ? { subtype } : {}), qualities, leans: rolled.map(got) };
 }
 
 /**
@@ -90,12 +91,12 @@ export function rollRelic(r: RngState, star: number, leans: readonly Lean[]): Pi
  */
 export function newRelic(s: GameState, star: number, value: number, text: string, leans: readonly Lean[] = [], prefer: readonly RelicType[] = [], made?: RelicMade): Relic {
   const id = newId(s, 'r'), base = rollRelic(s.rng, star, leans);
-  // D-1182 (D-1103 points 719, 721): a crafted relic's material may carry a quality and its Type over (s.rng, after the roll)
+  // D-1182 (D-1103 points 719, 721): a crafted relic's material may carry a quality over (s.rng, after the roll)
   const { carried, ...rolled } = made?.material ? carryOver(s.rng, base, made.material) : { ...base, carried: undefined };
   const type = prefer.length && !prefer.includes(rolled.type) ? prefer[0]! : rolled.type;
   const lead = rolled.qualities.find(q => q.group === 'Style')?.value ?? rolled.qualities.find(q => q.group === 'Element')?.value ?? null;
-  // D-1178: the AI's relic call may pick another (text/ai.ts applyRelic); D-1182 (point 720): a Mining Artisan's Baubles is a Material, fixed
-  const subtype = craftSubtype(made, type) ?? relicSubtype(s, id, type);
+  // D-1178: the AI's relic call may pick another (text/ai.ts applyRelic); D-1182 (point 723): a crafted relic's leaned subtype is fixed
+  const subtype = (type === rolled.type ? rolled.subtype : undefined) ?? relicSubtype(s, id, type);
   // D-1181 `made`: a Reliquary relic's crafter and material (its text then '': the AI's relic call writes its lore, none with the AI off);
   // D-1182: what carried from the material, stored
   const mine = made ? { ...made, ...(carried ? { carried: { ...made.carried, ...carried } } : {}) } : undefined;

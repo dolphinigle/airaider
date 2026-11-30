@@ -257,23 +257,26 @@ export const QUALITY_VALUES: Record<QualityGroup, readonly string[]> = { Skill: 
 export const RELIC_SUBTYPES: Record<RelicType, readonly string[]> = {
   Furniture: ['Chair', 'Bed', 'Storage', 'Table', 'Lighting'],
   Clothing: ['Cloak', 'Coat', 'Robe', 'Hat', 'Boots', 'Gloves', 'Clothes', 'Accessory'],
-  Metalwork: ['Weapon', 'Armour', 'Shield', 'Restraints', 'Tool', 'Cookware', 'Tableware'],
+  Metalwork: ['Weapon', 'Armour', 'Shield', 'Restraints', 'Tool', 'Cookware', 'Tableware', 'Gear', 'Ammunition', 'Machinery'], // D-1182 (D-1103 point 723): Gear (whetstones, oils, straps, belts), Ammunition (arrows, bolts, quivers), Machinery (clockwork, crossbow works)
   Baubles: ['Valuables', 'Trinkets', 'Ingredient', 'Potion', 'Loot', 'Curio', 'Material'],
   Literature: ['Tome', 'Scroll', 'Map', 'Book', 'Journal', 'Recipes'],
   Artwork: ['Painting', 'Statue', 'Tapestry', 'Instruments', 'Trophy'],
 };
-/** D-1181 (D-1103 point 716, Claude's table, the designer: "ok go ahead"): the Types a crafting skill leans its relic to, at Likely (one
- *  picked at random when it has two; none: no Type lean, the Type rolls free). The Reliquary's Type notice beats it. */
-export const SKILL_TYPE_LEANS: Record<SkillName, readonly RelicType[]> = {
-  Melee: ['Metalwork'], Ranged: ['Metalwork', 'Clothing'], Magic: ['Literature', 'Baubles'], Spirit: ['Baubles', 'Artwork'],
-  Smithing: ['Metalwork'], Mining: ['Metalwork', 'Baubles'], Crafting: ['Furniture'], Tailoring: ['Clothing'], Artistry: ['Artwork'],
-  Lore: ['Literature'], Cooking: ['Metalwork', 'Baubles'], Alchemy: ['Baubles'], Doctor: ['Baubles', 'Literature'], Nature: ['Baubles'],
-  'Animal Handling': ['Clothing'], Survival: ['Clothing', 'Artwork'], Roguery: ['Baubles'], Intimidation: ['Metalwork'],
-  Athletics: [], Leadership: [], Negotiation: [],
+/** D-1182 (D-1103 point 723, the designer's table; was D-1181's SKILL_TYPE_LEANS): the subtypes a crafting skill leans its relic to, at
+ *  Likely (one picked at random); the subtype decides the Type (each subtype belongs to one Type, SUBTYPE_TYPE). The Reliquary's Type
+ *  notice narrows the pick to the subtypes of one of these Types (point 724). Mining's Material is point 720's "(its from Miners)". */
+export const SKILL_SUBTYPE_LEANS: Record<SkillName, readonly string[]> = {
+  Melee: ['Weapon', 'Shield', 'Gear'], Ranged: ['Weapon', 'Ammunition', 'Machinery'], Smithing: ['Weapon', 'Armour', 'Tool'],
+  Intimidation: ['Restraints', 'Weapon'], Mining: ['Material', 'Tool'], Cooking: ['Cookware', 'Tableware', 'Recipes', 'Ingredient'],
+  Alchemy: ['Potion', 'Ingredient'], Doctor: ['Potion', 'Journal', 'Book'], Nature: ['Ingredient', 'Curio'], Magic: ['Tome', 'Scroll', 'Curio'],
+  Spirit: ['Trinkets', 'Curio', 'Statue'], Lore: ['Book', 'Tome', 'Journal'], Crafting: ['Chair', 'Table', 'Storage', 'Bed', 'Lighting'],
+  Tailoring: ['Cloak', 'Coat', 'Robe', 'Hat', 'Clothes'], Artistry: ['Painting', 'Statue', 'Tapestry', 'Instruments'],
+  'Animal Handling': ['Restraints', 'Trophy'], Survival: ['Trophy', 'Ingredient', 'Loot'], Athletics: ['Boots', 'Gear', 'Trophy'],
+  Leadership: ['Map', 'Tapestry'], Negotiation: ['Valuables', 'Accessory'],
+  Roguery: ['Valuables', 'Loot'], // Claude's reading: the designer's table has no Roguery row (D-1181 leaned it Baubles); a thief's take
 };
-/** D-1182 (D-1103 point 720, the designer: "add a new bauble tyep: Material" "(its from Miners)"): a crafting skill's fixed subtype for a
- *  Type: a Mining Artisan's Baubles relic is a Material (with the AI off too; the relic call is given it as its one kind). */
-export const SKILL_SUBTYPES: Partial<Record<SkillName, Partial<Record<RelicType, string>>>> = { Mining: { Baubles: 'Material' } };
+/** D-1182: the Type each subtype belongs to (RELIC_SUBTYPES read the other way). */
+export const SUBTYPE_TYPE: Record<string, RelicType> = Object.fromEntries((Object.entries(RELIC_SUBTYPES) as [RelicType, readonly string[]][]).flatMap(([t, xs]) => xs.map(x => [x, t])));
 // ------------------------------------------------------------ needs and dreads (base.md)
 
 /** D-1103 points 531-542, 594 (D-1136): Quarters, the seventh need, what a merc keeps in its room (the Dormitory's): no ration, no unmet penalty. */

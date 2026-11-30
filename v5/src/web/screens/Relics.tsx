@@ -116,7 +116,7 @@ function RelicTile({ s, r, f, best, own, matNow, dragging, grab, children }: {
       </div>
       <div className="rl-tinfo">
         <b className="rl-name">{r.name}</b>
-        <span className="rl-type">{TYPE_GLYPH[r.type] ?? ''} {r.type}{r.subtype ? ` · ${r.subtype}` : ''}{c?.type && <span className="rl-carried" aria-label="its Type from the material"> ♻️</span>}</span>
+        <span className="rl-type">{TYPE_GLYPH[r.type] ?? ''} {r.type}{r.subtype ? ` · ${r.subtype}` : ''}</span>
         <span className="rl-stars"><StarRow n={r.star} size="sm" tip={[`Star ${starNum(r.star)}`, 'its rarity']} /><ValueChip value={r.value} /></span>
       </div>
       {f ? <div className="rl-key" data-testid="relic-power"><b>⚡{f.power}</b><span className={`rl-gain${gain > 0.05 ? ' up' : gain < -0.05 ? ' down' : ''}`} data-testid="relic-gain">{signed(gain)}</span></div>

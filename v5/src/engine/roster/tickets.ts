@@ -185,7 +185,7 @@ export const STAR_NUM = (n: number): string => `${Math.floor(n)}${n % 1 ? '½' :
 /** A lean's name as a chip reads: "4★ Doctoring", "wolfkin", "Type Tool", "Style Tribal 2★". */
 export function leanName(l: Lean): string {
   if (l.group === 'Skill') return l.star != null ? `${STAR_NUM(l.star)} ${l.name}` : `Skill ${l.name}`;
-  if (l.group === 'Trait') return l.kind === 'Type' ? `Type ${l.name}` : l.kind === 'race' ? raceLabel(l.name) : l.name;
+  if (l.group === 'Trait') return l.kind === 'Type' ? (l.subtype ? `${l.subtype} (${l.name})` : `Type ${l.name}`) : l.kind === 'race' ? raceLabel(l.name) : l.name;
   return `${l.group} ${l.name}${l.star != null ? ` ${STAR_NUM(l.star)}` : ''}`;
 }
 /** A lean's name with a capital, as a tooltip names it: "Doctor", "Wolfkin", "Man", "Tool", "Tribal". */

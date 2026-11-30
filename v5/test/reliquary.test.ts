@@ -76,16 +76,17 @@ describe('D-1179: the Reliquary building', () => {
     const s = withReliquary(6, 2);
     const b = s.base.buildings[RELIQUARY]!;
     b.nodes[TYPE_NOTICE] = 1; b.nodes[SKILL_NOTICE] = 1;
+    b.jobs[0]!.workers = [s.roster.mercs[0]!.id]; // the Artisan, crafting at the Skill notice's Cooking
     s.base.output[RELIQUARY] = 1;
     s.screen = { name: 'building', id: RELIQUARY, from: 'base' };
-    let x = send(s, { t: 'relicNotice', notice: 'type', value: 'Literature' }).s;
-    x = send(x, { t: 'relicNotice', notice: 'skill', value: 'Cooking' }).s;
-    expect(noticeLeans(x)).toEqual([{ group: 'Trait', kind: 'Type', name: 'Literature', strength: 'likely' }, { group: 'Skill', name: 'Cooking', strength: 'likely' }]);
+    let x = send(s, { t: 'relicNotice', notice: 'skill', value: 'Cooking' }).s;
+    x = send(x, { t: 'relicNotice', notice: 'type', value: 'Literature' }).s; // D-1182 (point 724): one of Cooking's Types (Recipes)
+    expect(noticeLeans(x)).toEqual([{ group: 'Skill', name: 'Cooking', strength: 'likely' }]); // the Type notice narrows the crafter's subtype lean
     expect(P.tickets.strength[P.relic.noticeStrength]).toBe(0.8);
     let lit = 0, cook = 0;
     for (let i = 0; i < 200; i++) {
       const t = reliquaryTicket(x)!;
-      expect(t.leans.filter(l => l.kind === 'Type')).toHaveLength(1);
+      expect(t.leans.filter(l => l.kind === 'Type')).toEqual([{ group: 'Trait', kind: 'Type', name: 'Literature', subtype: 'Recipes', strength: 'likely' }]);
       expect(t.leans.filter(l => l.group === 'Skill')).toHaveLength(1);
       const r = newRelic(x, t.star, t.value!, t.text, t.leans);
       if (r.type === 'Literature') lit++;

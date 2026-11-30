@@ -167,6 +167,8 @@
 .bs-carry { margin: 0 0 var(--s1); font-size: 13px; padding: 4px 8px; border-radius: var(--r-sm); border: 1px dashed var(--brass); background: var(--brass-soft); color: var(--ink); } /* D-1182: what may carry from the material */
 .bs-artisan { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s1); --face-size: 36px; }
 .bs-oneof { display: inline-flex; align-items: center; gap: 4px; padding: 0 6px; border: 1px dashed var(--line, #8886); border-radius: 8px; }
+.bs-sub { display: inline-flex; align-items: center; gap: 3px; } /* D-1182: one subtype the crafter leans to */
+[data-testid="craft-subtypes"] .bs-oneof { flex-wrap: wrap; max-width: 100%; box-sizing: border-box; }
 /* the Patient picker: the injury and its treatment fee, written before the pick */
 .jb-pinj { flex-basis: 100%; font: 600 var(--t-sm) var(--body); color: var(--ink); }
 /* D-0978: the Arsenal's unlocked items */

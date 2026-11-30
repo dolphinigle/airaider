@@ -128,7 +128,7 @@ export type Strength = 'guaranteed' | 'nearSure' | 'veryLikely' | 'likely' | 'pr
 /** D-0466 item 1: a lean's group: Skill (a unit's with a star; a relic ticket's without), Trait (any non-skill: race, gender, body, a relic ticket's Type), and a relic ticket's found qualities (starred). */
 export type LeanGroup = 'Skill' | 'Trait' | 'Element' | 'Style' | 'Attribute';
 /** D-0466: one lean, shown as data (D-0467): (group, name, optional star, strength). `kind` names a Trait lean's kind. */
-export interface Lean { group: LeanGroup; name: string; star?: Star; strength: Strength; kind?: 'race' | 'gender' | 'body' | 'Type' }
+export interface Lean { group: LeanGroup; name: string; star?: Star; strength: Strength; kind?: 'race' | 'gender' | 'body' | 'Type'; subtype?: string } // subtype: D-1182, a crafted relic's Type lean names one subtype of its Type
 /** A unit's lean after its reveal (D-0466 item 3): `hit` its strength roll; `got` the star a skill lean's skill landed on (absent: not held). */
 export interface LeanResult extends Lean { hit: boolean; got?: Star }
 
@@ -153,14 +153,13 @@ export interface Ticket {
 
 /** D-1181 (D-1103 points 716-718): who crafted a Reliquary relic, at which skill, and the relic sacrificed as its material (facts, shown as data).
  *  D-1182 (points 719, 721): `carried`, what came over from the material: the share its value shrank by (dealt with the ticket), and at
- *  the reveal the quality and the Type that carried. */
+ *  the reveal the quality that carried. */
 export interface RelicMade { by: string; name: string; skill?: string; material?: RelicMaterial; carried?: RelicCarried }
-/** D-1182: the material as its crafted relic's ticket keeps it (it is consumed when the ticket is dealt): name, Type, value, qualities;
- *  `noType` when the Type notice named a Type that week (its Type cannot carry). */
-export interface RelicMaterial { name: string; type: RelicType; value?: number; qualities?: Quality[]; noType?: true }
+/** D-1182: the material as its crafted relic's ticket keeps it (it is consumed when the ticket is dealt): name, Type, value, qualities. */
+export interface RelicMaterial { name: string; type: RelicType; value?: number; qualities?: Quality[] }
 /** D-1182: what carried from the material: `shrink` the share its value lost (0.05, 0.1; absent: whole), `quality` the quality that came
- *  over (at its star on the new relic), `type` its Type. */
-export interface RelicCarried { shrink?: number; quality?: Quality; type?: RelicType }
+ *  over (at its star on the new relic). */
+export interface RelicCarried { shrink?: number; quality?: Quality }
 
 /** A quality on a relic: "Group: Value" with stars (D-0299, D-0427). */
 export interface Quality { group: QualityGroup; value: string; star: Star }

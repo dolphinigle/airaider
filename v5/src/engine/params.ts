@@ -93,18 +93,18 @@ export const P = {
     foundCount: [50, 50],    // relics.md section 1 (E-0103 mock): a relic's found qualities (Element, Style, Attribute), 1 / 2 (weights; at least its applied quality leans); stars on the one curve from 1★ (D-0464), plus one Skill quality
     valueBonus: 0.03,        // relics.md section 4 (D-1096 point 14; linear below 5★, Claude's): a relic's effect x (1 + this a Value star), x1.15 at 5★
     noticeStrength: 'likely' as 'likely', // D-1179 (D-1103 point 706): the Reliquary's Type and Skill notices lean its relic Unknowns at Likely (80%), free
-    craftStrength: 'likely' as 'likely',  // D-1181 (D-1103 point 716): the Artisan's skill leans its relic's Skill quality and one of the skill's Types (data SKILL_TYPE_LEANS) at the notice's strength
+    craftStrength: 'likely' as 'likely',  // D-1181 (D-1103 point 716): the Artisan's skill leans its relic's Skill quality and (D-1182, point 723) one of the skill's subtypes (data SKILL_SUBTYPE_LEANS) at the notice's strength
     materialTier: 2,                      // D-1181 (D-1103 point 717, the designer: "ok starting from T2"): the Reliquary's material slot opens at its tier 2
     // D-1182 (D-1103 points 719, 721; design numbers, not balance): the material's carry-over rolls when the Artisan crafts with it (they
     // replace point 718's two Slight leans). Point 721, the designer: "value: it should not ALWAYS. it should SHRINK a bit, e.g., 50%
-    // chance the value shrinks by 5 or 10%."; then Claude's "one quality 25% (whole or -1/2 star, even odds); its Type 20%" (point 719:
-    // "it should have a CHANCE to transfer another aspect of the relic, e.g., one of its skill stars, etc, with randomization").
+    // chance the value shrinks by 5 or 10%."; then Claude's "one quality 25% (whole or -1/2 star, even odds)" (point 719: "it should have
+    // a CHANCE to transfer another aspect of the relic, e.g., one of its skill stars, etc, with randomization"). Its Type's 20% went with
+    // point 724: every crafting skill leans a subtype, which decides the Type.
     carry: {
       shrink: 0.5,                 // the chance the material's value shrinks as it carries (else it carries whole)
       shrinkBy: [0.05, 0.1] as number[], // how much it shrinks, one of these at even odds
       quality: 0.25,               // the chance one of its qualities (Skill, Attribute, Element, Style; one picked at random) carries over
       wholeStar: 0.5,              // a carried quality's star comes over whole at this chance, else 1/2 star lower (never under 1 star)
-      type: 0.2,                   // the chance its Type carries (none while the Type notice names a Type)
     },
   },
 

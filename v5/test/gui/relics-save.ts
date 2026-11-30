@@ -22,6 +22,6 @@ rq.material = s.roster.relics[8]!.id; s.base.output[RELIQUARY] = 1;
 const t = reliquaryTicket(s)!; s.roster.tickets.push(t);
 rq.material = s.roster.relics[4]!.id; // a stock relic sacrificed at End week
 const made = newRelic(s, 3, 368, '', [], ['Clothing'], { by: smith.id, name: smith.name, material: { name: 'Frost Cloak', type: 'Clothing', value: 387, qualities: [{ group: 'Element', value: 'Frost', star: 2 }] } });
-made.made!.carried = { shrink: 0.05, quality: made.qualities[0], type: 'Clothing' };
+made.made!.carried = { shrink: 0.05, quality: made.qualities[0] };
 made.text = `A frost-blue cloak stitched with a wolf hunt on the north road. ${smith.name} worked the old cloak's threads into the hem.`;
 writeFileSync(process.argv[2]!, JSON.stringify(s));

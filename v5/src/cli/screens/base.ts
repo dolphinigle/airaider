@@ -221,7 +221,7 @@ const BUILDING: Render = s => {
   const workers = b.jobs.flatMap(j => j.workers).map(id => [...s.roster.mercs, ...s.roster.thralls].find(u => u.id === id)).filter(u => !!u);
   if (workers.length && relicMenuState(s).open) out.push(`  Relics (read only; show relics): ${workers.map(u => `${u.name}: ${heldRelicLine(s, u)}`).join(' | ')}`);
   if (b.name === RELIQUARY) {
-    const hint = [['relicNotice', 'tn<n> names a Type, tnx stops; sn<n> names a skill, snx stops'], ['relicMaterial', 'rmt<n> sacrifices a stock relic as the material, rmtx empties the slot']].filter(([t]) => cs.some(c => c.cmd.t === t)).map(([, h]) => h);
+    const hint = [['relicNotice', 'tn<n> names one of the crafting skill\'s Types (its subtype lean narrows to it), tnx stops; sn<n> names a skill, snx stops'], ['relicMaterial', 'rmt<n> sacrifices a stock relic as the material, rmtx empties the slot']].filter(([t]) => cs.some(c => c.cmd.t === t)).map(([, h]) => h);
     if (hint.length) out.push(`  Notices and material: ${hint.join(' · ')}`);
     out.push(...craftLines(s).map(l => `  ${l}`), ...noticeLines(s).map(l => `  ${l}`), `  ${relicMenuState(s).state} (show relics)`); // D-1181: the Artisan, the next relic's leans, the material
   }

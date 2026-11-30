@@ -7,7 +7,7 @@ import { P } from '../params';
 import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, RELIC_SKILLS, RELIC_TYPES, RESEARCH, RESEARCH_NODES, parentsMet, type RelicType } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Wp } from '../types';
 import { seedRng } from '../rng';
-import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, effLevel, effLevelText, minStar, timesText, marketPrice, materialOpen, relicForLine, relicFor, relicsFor, reliquaryMaterial, skillNoticeOpen, typeNoticeOpen, sellables, valueText } from '../roster';
+import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, effLevel, effLevelText, minStar, timesText, marketPrice, materialOpen, relicForLine, relicFor, relicsFor, reliquaryMaterial, skillNoticeOpen, typeNoticeOpen, sellables, valueText, craftSkill, craftTypes, craftOptions, subtypesText } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -459,12 +459,15 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
     if (b.seek) out.push({ id: 'skx', label: `Stop looking for ${b.seek}`, group: 'seek', cmd: { t: 'innSeek', skill: null, ...on } });
     ALL_SKILLS.forEach((k, i) => { if (k !== b.seek) out.push({ id: `sk${i + 1}`, label: `Look for ${k} ${noun}s (a ${noun} has ${k} ${odds}, free)`, group: 'seek', cmd: { t: 'innSeek', skill: k, ...on } }); });
   }
-  // D-1179: the Reliquary's Type notice (tn<n>, by RELIC_TYPES; tnx off) and Skill notice (sn<n>, by RELIC_SKILLS; snx off), once bought
+  // D-1179: the Reliquary's Type notice (tn<n>, by RELIC_TYPES; tnx off) and Skill notice (sn<n>, by RELIC_SKILLS; snx off), once bought.
+  // D-1182 (D-1103 point 724, the designer: "(i.e., betwen literature or art)"): the Type notice names one of the Types the crafting
+  // skill's subtypes cover, and only when they cover two or more (a one-Type skill has nothing to pick)
   if (b.name === RELIQUARY) {
     const odds = timesText(P.relic.noticeStrength);
     if (typeNoticeOpen(s)) {
+      const k = craftSkill(s), ts = k ? craftTypes(k) : [];
       if (b.seekType) out.push({ id: 'tnx', label: `Stop looking for ${b.seekType}`, group: 'seek', cmd: { t: 'relicNotice', notice: 'type', value: null } });
-      RELIC_TYPES.forEach((t, i) => { if (t !== b.seekType) out.push({ id: `tn${i + 1}`, label: `Look for ${t} relics (a relic it brings is a ${t} ${odds}, free)`, group: 'seek', cmd: { t: 'relicNotice', notice: 'type', value: t } }); });
+      if (k && ts.length > 1) RELIC_TYPES.forEach((t, i) => { if (t !== b.seekType && ts.includes(t)) out.push({ id: `tn${i + 1}`, label: `Look for ${t} relics (a relic it brings is ${subtypesText(craftOptions(k, t))} ${odds}, free)`, group: 'seek', cmd: { t: 'relicNotice', notice: 'type', value: t } }); });
     }
     if (skillNoticeOpen(s)) {
       if (b.seek) out.push({ id: 'snx', label: `Stop looking for ${b.seek}`, group: 'seek', cmd: { t: 'relicNotice', notice: 'skill', value: null } });
@@ -909,6 +912,8 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (!b || !open) return err(ev, `The ${RELIQUARY} has no ${cmd.notice === 'type' ? 'Type' : 'Skill'} notice.`);
       const list: readonly string[] = cmd.notice === 'type' ? RELIC_TYPES : RELIC_SKILLS;
       if (cmd.value !== null && !list.includes(cmd.value)) return err(ev, `No ${cmd.notice === 'type' ? 'Type' : 'Skill quality'} ${cmd.value}.`);
+      const k = craftSkill(s); // D-1182 (point 724): the Type notice names one of the crafting skill's Types
+      if (cmd.notice === 'type' && cmd.value !== null && (!k || !craftTypes(k).includes(cmd.value as RelicType))) return err(ev, k ? `${k} crafts no ${cmd.value} (it leans ${subtypesText(craftOptions(k, null))}).` : `No crafter this week: staff the Artisan to name one of its skill's Types.`);
       if (cmd.notice === 'type') { if (cmd.value) b.seekType = cmd.value as RelicType; else delete b.seekType; }
       else if (cmd.value) b.seek = cmd.value; else delete b.seek;
       const odds = timesText(P.relic.noticeStrength);
