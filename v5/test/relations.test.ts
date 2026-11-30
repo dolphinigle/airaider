@@ -317,19 +317,21 @@ describe('D-1123 a seeded game: the week step', () => {
     // D-1179 (the Reliquary, the units' relics, the RNG stream without room wants, the paper re-derived): seed 2's company differs from week 1:
     // Vane Ironside and Parisa Bahrami join the ties, a rivalry at week 3 buried at 22, no romance by week 30
     // D-1185 (no Resist star dealt): seed 9, its company whole at week 30: friendships, one drifting apart, good friends at week 29
+    // D-1103 points 766-772 (the relic re-paper, the Training Pit and the Broker's Hall at T1 and the paper's purchases after them): seed 9's company moves from week 8
     expect(ties).toEqual([
       "8 Manu Golzar and Orla Rook became friends (a good time at the base).",
-      "13 Manu Golzar and Orla Rook drifted apart.",
-      "18 Astrid Novak and Kael Ironside became friends (a good time at the base).",
-      "20 Orla Rook and Kael Ironside became friends (a good time at the base).",
-      "22 Astrid Novak and Manu Golzar became friends (a good time at the base).",
-      "29 Orla Rook and Kael Ironside became good friends (a good time at the base).",
+      "10 Astrid Novak and Dariush Rostami became friends (a good time at the base).",
+      "13 Astrid Novak and Dariush Rostami drifted apart.",
+      "15 Manu Golzar and Orla Rook became good friends (a good time at the base).",
+      "23 Astrid Novak and Dariush Rostami became friends (a good time at the base).",
+      "28 Astrid Novak and Dariush Rostami became good friends (a good time at the base).",
+      "29 Manu Golzar and Orla Rook drifted apart.",
+      "30 Manu Golzar and Dariush Rostami became friends (a good time at the base).",
     ]);
-    expect(s.report!.company ?? []).toEqual([]);
+    expect(s.report!.company ?? []).toEqual(['★★ Manu Golzar and Dariush Rostami became friends (a good time at the base).']);
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "friend of Kael Ironside \u00b7 29 \u00b7 4 \u00b7 good at the base (week 27)", // D-1185: seed 9's m1
-      "friend of Manu Golzar \u00b7 18 \u00b7 1 \u00b7 good at the base (week 25)",
-      "on bad terms with Orla Rook \u00b7 -6 \u00b7 -1 \u00b7 bad at the base (week 22)",
+      "friend of Dariush Rostami \u00b7 26 \u00b7 -2 \u00b7 bad at the base (week 29)", // D-1103 points 766-772: seed 9's m1
+      "just met Cato Crane \u00b7 -6 \u00b7 -4 \u00b7 good at the base (week 30)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

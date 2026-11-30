@@ -29,8 +29,10 @@ describe('D-1165: the half-tier classification', () => {
     expect(nodeHalf('Farm', treeOf('Farm').find(n => n.kind === 'slot')!)).toBeNull(); // a worker slot keeps its own ladder (D-1066)
   });
   it('an upgrade is clamped to its building\'s opening tier', () => {
-    expect(half("Broker's Hall", 'special:Medium Requests')).toBe('T2'); // a tier-1 node of a T2 building
-    expect(half('Training Pit', 't2')).toBe('T2'); // D-1170: the Prison opens at T1 now; the Training Pit's step to T2 comes with its T2 build
+    expect(half('Training Ground', 't2')).toBe('T2'); // a T2 building's step to T2 comes with its build
+    // D-1103 point 772: the Broker's Hall and the Training Pit open at T1 (were 2)
+    expect(half("Broker's Hall", 'special:Medium Requests')).toBe('T1');
+    expect(half('Training Pit', 't2')).toBe('T1.5');
   });
   it('every node but a slot costs its half\'s price and pays its line\'s materials of that half', () => {
     for (const b of Object.keys(BUILDINGS)) {

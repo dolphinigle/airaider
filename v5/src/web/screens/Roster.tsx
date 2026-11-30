@@ -20,7 +20,7 @@ import { SkillIcon } from '../SkillIcon';
 
 type Send = ScreenProps['send'];
 type Key = 'level' | 'power' | 'morale' | 'star' | 'name';
-type Side = 'mercs' | 'thralls';
+type Side = 'mercs' | 'thralls' | 'captives';
 
 /** A merc's best work skills: by star, then trained level (show only). */
 export const bestWork = (m: Merc, n = 2): string[] =>
@@ -109,11 +109,14 @@ export function Roster({ s, cs, send }: ScreenProps) {
   const chronicle = findChoice(cs, 'open', c => c.screen === 'chronicle'); // D-1121
   const val = (m: Merc): number | string => (key === 'name' ? m.name : key === 'level' ? m.level * 1000 + xpBar(m).xp : key === 'power' ? (m.thrall ? -1 : power(s, m)) : key === 'morale' ? m.morale : unitStar(m));
   const sort = (xs: Merc[]): Merc[] => [...xs].sort((a, b) => { const x = val(a), y = val(b); return typeof x === 'string' ? x.localeCompare(String(y)) : (y as number) - x; });
-  const shown = side === 'thralls' && ro.thralls.length ? ro.thralls : ro.mercs;
+  // D-1103 point 771 (the designer: "add a thrall menu under roster ... if so just captive menu"): the captives are a Roster tab of their own,
+  // the pens' and the met ones waiting on the Unknowns screen
+  const caps = [...(ro.pens ?? []), ...ro.met.filter(m => m.captive)], waiting = ro.met.filter(m => m.captive).length;
+  const shown = side === 'thralls' && ro.thralls.length ? ro.thralls : side === 'captives' && caps.length ? caps : ro.mercs;
   const units = [
     { key: 'mercs', icon: '🧑', label: 'Mercs', count: ro.mercs.length },
     ...(ro.thralls.length ? [{ key: 'thralls', icon: '⛓', label: 'Thralls', count: ro.thralls.length }] : []),
-    ...(pens ? [{ key: 'captives', icon: '🔒', label: 'Captives ▸', count: held, tip: ['Captives', 'open the pens'] }] : []),
+    ...(caps.length || pens ? [{ key: 'captives', icon: '🔒', label: 'Captives', count: caps.length, tip: ['Captives', `${held} in the pens${waiting ? `, ${waiting} waiting on the Unknowns screen` : ''}`] }] : []),
   ];
   const sorts = [
     { key: 'level', icon: '⤒', tip: ['Sort by level'] }, { key: 'power', icon: '⚔', tip: ['Sort by Power'] }, { key: 'morale', icon: '🙂', tip: ['Sort by Morale'] },
@@ -123,12 +126,13 @@ export function Roster({ s, cs, send }: ScreenProps) {
     <section className="screen roster" data-testid="roster">
       <ScreenHead title="Roster" cs={cs} send={send} right={<Tabs items={sorts} value={key} onChange={k => setKey(k as Key)} />} />
       <div className="ro-bar">
-        <Tabs items={units} value={shown === ro.thralls ? 'thralls' : 'mercs'} onChange={k => (k === 'captives' ? pens && send(pens) : setSide(k as Side))} />
-        {!pens && held > 0 && <span data-testid="roster-captives"><Chip icon="🔒" n={held} tip={['Captives', `${num(held)} held in the pens`, 'open the pens from the base']} /></span>}
+        <Tabs items={units} value={shown === ro.thralls ? 'thralls' : shown === caps ? 'captives' : 'mercs'} onChange={k => setSide(k as Side)} />
+        {shown === caps && pens && <button type="button" className="ro-fbtn" data-testid="roster-pens" onClick={() => send(pens)}>⛓ The pens ▸</button>}
         {ro.fallen.length > 0 && <button type="button" className="ro-fbtn" data-testid="fallen" onClick={() => setFallen(true)}>▸ Fallen ({ro.fallen.length})</button>}
         {chronicle && <button type="button" className="ro-fbtn" data-testid="chronicle-open" onClick={() => send(chronicle)}>📜 Chronicle</button>}
       </div>
       {shown === ro.thralls && (() => { const h = controlView(s); return <p className={h.share < 1 ? 'warnline' : 'note'} data-testid="thrall-control">🔗 {h.text}</p>; })()}
+      {shown === caps && waiting > 0 && <p className="note" data-testid="roster-waiting">🔒 {waiting} captive{waiting > 1 ? 's' : ''} waiting on the Unknowns screen: keep or sell {waiting > 1 ? 'them' : 'it'} there.</p>}
       <div className="ro-grid" data-testid="roster-cards">
         {sort(shown).map(m => <Card key={m.id} s={s} m={m} away={away.has(m.id)} cs={cs} send={send} />)}
       </div>

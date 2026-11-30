@@ -122,6 +122,8 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
     ...s.roster.mercs.map((m, i) => mercLine(s, m, i + 1)),
     ...(s.roster.thralls.length ? ["Thralls:", `  ${controlView(s).text}`, ...s.roster.thralls.map((m, i) => mercLine(s, m, i + 1))] : []), // D-1063
     ...(captivesHeld(s) ? [captivesHeld(s)] : []), // D-0438: the captives held, as the GUI's Roster
+    // D-1103 point 771: the Roster's Captives tab: each captive in the pens and each one waiting on the Unknowns screen
+    ...((s.roster.pens ?? []).length || s.roster.met.some(m => m.captive) ? ['Captives:', ...(s.roster.pens ?? []).map(c => `  ${c.name} ${starText(unitStar(c))} · Lv ${c.level} · in the pens`), ...s.roster.met.filter(m => m.captive).map(c => `  ${c.name} ${starText(unitStar(c))} · Lv ${c.level} · waiting on the Unknowns screen (keep or sell it there)`)] : []),
     ...(s.roster.fallen.length ? [`Gone: ${s.roster.fallen.map(f => `${f.name} (${f.cause === 'hunger' ? 'left: Food short' : f.cause === 'thirst' ? 'left: Drink short' : f.cause}, week ${f.week})`).join(', ')}`] : []),
   ],
   merc: s => {

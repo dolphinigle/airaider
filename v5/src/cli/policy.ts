@@ -1524,6 +1524,8 @@ function pitAct(s: GameState): Act | null {
     if (taught.has(k) && cur === plan.id) continue;
     const c = s.roster.pens.find(x => x.id === plan.id)!, top = Math.min(target, baseLevel(t, teacherSkill(k)));
     if (top <= baseLevel(c, k)) continue;
+    // a lesson the stop rule above would end at once (its skill capped by Obedience, ...) is never started: it looped start / stop
+    if (deadLesson(lessonStatus(s, { building: PIT, student: plan.id, trainer: t.id, skill: k as never, target: top }).reason)) continue;
     const a = listed(s, { screen: 'pens', id: plan.id }, { t: 'lesson', building: PIT, student: plan.id, trainer: t.id, skill: k, target: top });
     if (a) return a;
   }
