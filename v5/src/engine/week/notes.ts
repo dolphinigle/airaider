@@ -84,9 +84,9 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
     }
     const short = hungerStatus(m)[0]?.need ?? m.unmet?.[0];
     if (short) own(m, 'hungry', `went without ${short.toLowerCase()}`);
-    const mo = m.joined === s.week ? undefined : r.morale.find(y => y.unit === m.id); // D-1180: a newcomer had no Morale before this week
-    if (mo && mo.after - mo.before >= P.ai.moraleSwing) own(m, 'cheered', 'is in better spirits');
-    if (mo && mo.before - mo.after >= P.ai.moraleSwing) own(m, 'sank', 'is in low spirits');
+    const mo = r.morale.find(y => y.unit === m.id), swing = m.joined === s.week ? undefined : mo; // D-1180: a newcomer had no Morale before this week, so no swing
+    if (swing && swing.after - swing.before >= P.ai.moraleSwing) own(m, 'cheered', 'is in better spirits');
+    if (swing && swing.before - swing.after >= P.ai.moraleSwing) own(m, 'sank', 'is in low spirits');
     // D-1101 point 4 (the designer: "end of week: add comment when a merc level is lowered to due morale dropping low"): the level its
     // Morale supports fell this week, so it now works below the level it had (its own level never falls; Morale caps its skills)
     if (mo) { const was = Math.min(m.level, moraleLevelFor(mo.before, levelTable(m))), now = Math.min(m.level, moraleLevelFor(mo.after, levelTable(m)));

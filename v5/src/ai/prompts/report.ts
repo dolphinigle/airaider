@@ -14,7 +14,7 @@ export function reportPrompt(r: ReportReq): AiPrompt {
     ...(r.speakers.some(x => /\(.*;.*\)/.test(x.who)) ? ['A habit after a semicolon in the brackets: that speaker uses it in their remark.'] : []),
     // D-0629: a big occasion several speak of (the same line after their names); the clause shows only that week
     // D-1180: the remarks stand alone, but for a big occasion several speak of (the same line after their names), who talk together
-    new Set(r.speakers.map(x => x.about)).size < r.speakers.length ? 'Speakers on the same thing are talking together: a later one may answer or name an earlier one. All remaining remarks stand alone.' : 'Each remark stands alone: nobody answers another.',
+    new Set(r.speakers.map(x => x.about)).size < r.speakers.length ? 'Speakers on the same subject are talking together: a later one may answer or name an earlier one. All remaining remarks stand alone.' : 'Each remark stands alone: nobody answers another.',
     ...(r.speakers.some(x => x.ties) ? [TIES] : []), // D-1159 (point 651): a tie is background, never the remark's news
     // D-0627: the speaker's face; E-0218 F: the examples are bare spoken words, the shape of a reply's text (a cheap model copied "Name (tone):")
     'text: the spoken words only. face: the one that fits the remark.',

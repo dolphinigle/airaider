@@ -330,7 +330,7 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
     expect(new Set(big.map(n => n.unit)).size).toBe(big.length);
     s.ai.requests = []; reportRequest(s);
     const p = reportPrompt(s.ai.requests.find(r => r.kind === 'report') as never);
-    expect(p.user).toContain('Speakers on the same thing are talking together');
+    expect(p.user).toContain('Speakers on the same subject are talking together');
     expect(p.user.replace(/\bn\d+:/g, '')).not.toMatch(/\d/); // no digit in the user text but the n<k> keys
     s.base.prestige.rungs = 7;
     const step = kinds(s, [rung]).filter(n => n.kind === 'rung'); // D-0782: a step inside the same standing is a big occasion too

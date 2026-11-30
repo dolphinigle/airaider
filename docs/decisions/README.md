@@ -569,7 +569,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0587](D-0587-image-trials-and-test-rounds-call-the-api-directly-the-batch.md) | Image trials and test rounds call the API directly; the Batch API is for full set runs | accepted | designer | 2026-11-14 |
 | [D-0588](D-0588-unit-art-the-bulge-hints-the-size-through-the-cloth-the-men-.md) | "Unit art: the bulge hints the size through the cloth (the men's busty), never draws a shape" | superseded → D-0835 | designer | 2026-11-14 |
 | [D-0589](D-0589-a-relic-slot-asks-exactly-one-type-shown-as-that-type-s-pict.md) | A relic slot asks exactly one Type, shown as that Type's picture | accepted, amended by D-1178, D-1179 | designer | 2026-11-14 |
-| [D-0590](D-0590-end-of-week-screen-the-new-gold-amount-leads-one-dialogue-se.md) | End-of-week screen: the new gold amount leads, one dialogue section with bigger faces and the reason beside each line | accepted | designer | 2026-11-14 |
+| [D-0590](D-0590-end-of-week-screen-the-new-gold-amount-leads-one-dialogue-se.md) | End-of-week screen: the new gold amount leads, one dialogue section with bigger faces and the reason beside each line | accepted, amended by D-1180 | designer | 2026-11-14 |
 | [D-0591](D-0591-morale-breakdown-the-top-bar-s-morale-opens-where-the-base-s.md) | Morale breakdown: the top bar's Morale opens where the base's Morale comes from | accepted | designer | 2026-11-14 |
 | [D-0592](D-0592-combat-animation-each-action-is-a-held-beat-after-darkest-du.md) | Combat animation: each action is a held beat, after Darkest Dungeon | accepted | designer | 2026-11-14 |
 | [D-0593](D-0593-reward-popups-for-special-thresholds-a-prestige-rung-reached.md) | Reward popups for special thresholds: a Prestige rung reached and level-ups | accepted | designer | 2026-11-14 |
@@ -579,7 +579,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0597](D-0597-events-show-no-advice-lines-the-answer-and-use-it-lines-are-.md) | Events show no advice lines (the Answer and Use it lines are removed) | accepted | designer | 2026-11-14 |
 | [D-0598](D-0598-the-unit-card-shows-the-merc-s-line-to-the-leader-the-first-.md) | The unit card shows the merc's line to the leader; the first speech example is that line | accepted | designer | 2026-11-14 |
 | [D-0599](D-0599-quest-dialogue-reacts-to-what-just-happened-the-end-of-quest.md) | Quest dialogue reacts to what just happened, the end-of-quest lines included | accepted, amended by D-1072, D-1082, D-1159, D-1163 | designer | 2026-11-14 |
-| [D-0600](D-0600-end-of-week-dialogue-comments-on-more-of-the-week.md) | End-of-week dialogue comments on more of the week | accepted | designer | 2026-11-14 |
+| [D-0600](D-0600-end-of-week-dialogue-comments-on-more-of-the-week.md) | End-of-week dialogue comments on more of the week | accepted, amended by D-1180 | designer | 2026-11-14 |
 | [D-0601](D-0601-merc-detail-screen-switch-to-the-other-mercs-from-the-card.md) | Merc detail screen: switch to the other mercs from the card | accepted | designer | 2026-11-14 |
 | [D-0602](D-0602-a-ticket-for-sale-in-the-market-shows-its-level-on-the-card.md) | A ticket for sale in the Market shows its level on the card | accepted | designer | 2026-11-14 |
 | [D-0603](D-0603-key-events-one-time-events-at-a-milestone-the-first-is-the-i.md) | Key events: one-time events at a milestone; the first is the Inn's opening (free recruits) | accepted | designer | 2026-11-14 |
@@ -590,7 +590,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0608](D-0608-combat-beat-build-the-clock-holds-only-in-the-hold-light-bea.md) | Combat beat build: the clock holds only in the hold, light beats stay undimmed, the impact set | accepted | claude | 2026-11-14 |
 | [D-0609](D-0609-clicking-a-unit-s-splash-opens-a-popup-with-the-art-large-an.md) | Clicking a unit's splash opens a popup with the art large and the unit card | accepted | designer | 2026-11-14 |
 | [D-0610](D-0610-a-recruit-s-greeting-is-a-gacha-style-self-introduction-its-.md) | A recruit's greeting is a gacha-style self-introduction: its name and what it is good at | accepted | designer | 2026-11-14 |
-| [D-0611](D-0611-at-most-two-held-mercs-speak-at-the-end-of-the-week-one-card.md) | At most two held mercs speak at the end of the week; one card-line and one greeting example dealt a recruit call | accepted | claude | 2026-11-14 |
+| [D-0611](D-0611-at-most-two-held-mercs-speak-at-the-end-of-the-week-one-card.md) | At most two held mercs speak at the end of the week; one card-line and one greeting example dealt a recruit call | accepted, amended by D-1180 | claude | 2026-11-14 |
 | [D-0612](D-0612-quest-dialogue-reacts-the-build-foreseen-facts-two-run-calls.md) | "Quest dialogue reacts: the build (foreseen facts, two run calls, who speaks after a node, stock lines by fact)" | accepted | claude | 2026-11-14 |
 | [D-0613](D-0613-no-dialogue-for-captives-the-merc-lines-are-written-as-ideal.md) | No dialogue for captives; the merc lines are written as ideals first, then the prompt is fitted to them | accepted | designer | 2026-11-14 |
 | [D-0614](D-0614-a-recruit-s-greeting-carries-its-own-stance-toward-joining-t.md) | A recruit's greeting carries its own stance toward joining; the name is optional | accepted | designer | 2026-11-14 |
@@ -608,7 +608,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0626](D-0626-a-merc-also-has-a-line-for-being-given-an-item-a-relic-to-we.md) | A merc also has a line for being given an item (a relic to wear or for its room) | accepted | designer | 2026-11-14 |
 | [D-0627](D-0627-the-ai-picks-each-end-of-week-speaker-s-expression.md) | The AI picks each end-of-week speaker's expression | accepted, amended by D-1159 | designer | 2026-11-14 |
 | [D-0628](D-0628-ending-the-week-asks-for-confirmation-showing-the-job-distri.md) | Ending the week asks for confirmation, showing the job distribution and the expected gain and loss | accepted | designer | 2026-11-14 |
-| [D-0629](D-0629-more-end-of-week-reactions-shortages-requests-events-seasons.md) | More end-of-week reactions: shortages, requests, events, seasons, named Prestige standings, and up to six speakers on a big occasion | accepted | designer | 2026-11-14 |
+| [D-0629](D-0629-more-end-of-week-reactions-shortages-requests-events-seasons.md) | More end-of-week reactions: shortages, requests, events, seasons, named Prestige standings, and up to six speakers on a big occasion | accepted, amended by D-1180 | designer | 2026-11-14 |
 | [D-0630](D-0630-end-of-week-reactions-also-cover-a-rare-relic-forged-a-rare-.md) | End-of-week reactions also cover a rare relic forged, a rare recruit or unknown, how talented a newcomer is, and a good about to run out | accepted | designer | 2026-11-14 |
 | [D-0631](D-0631-an-improvised-attack-is-a-real-move-from-the-same-pools-at-h.md) | An improvised attack is a real move from the same pools at half effectiveness, shown like any other with an IMPROVISED tag | accepted | designer | 2026-11-14 |
 | [D-0632](D-0632-skill-star-up-for-gold-and-goods-is-switched-off-stars-rise-.md) | Skill Star-up for gold and goods is switched off; stars rise only by a very rare endgame item, not built yet | accepted | designer | 2026-11-14 |
@@ -658,7 +658,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0771](D-0771-morale-building-worker-places-open-at-tier-2-standing-work-1.md) | Morale buildings' worker places open at tier 2; they stand for 1 work with nobody in them | accepted, amended by D-1016 | claude | 2026-11-16 |
 | [D-0780](D-0780-the-market-s-trader-place-opens-at-a-later-tier.md) | The Market's Trader place opens at a later tier | accepted | designer | 2026-11-15 |
 | [D-0781](D-0781-reused-voice-sets-use-full-gpt-realtime-2-1-on-demand-voices.md) | Reused voice sets use full gpt-realtime-2.1; on-demand voices use gpt-realtime-2.1-mini | accepted | designer | 2026-11-16 |
-| [D-0782](D-0782-every-prestige-rung-paid-is-a-big-occasion-in-the-report.md) | Every Prestige rung paid is a big occasion in the report | accepted | designer | 2026-11-16 |
+| [D-0782](D-0782-every-prestige-rung-paid-is-a-big-occasion-in-the-report.md) | Every Prestige rung paid is a big occasion in the report | accepted, amended by D-1180 | designer | 2026-11-16 |
 | [D-0783](D-0783-the-report-s-worker-of-the-week-row-becomes-the-week-at-the-base-strip.md) | The report's Worker of the week row becomes an animated week-at-the-base strip | accepted | designer | 2026-11-16 |
 | [D-0784](D-0784-a-merc-put-in-a-patient-bed-says-its-thanks-line.md) | A merc put in a Patient bed says its thanks line, not its job line | accepted | designer | 2026-11-16 |
 | [D-0785](D-0785-merc-voices-in-the-game-the-recruit-ai-picks-each-merc-s-voi.md) | "Merc voices in the game: the recruit AI picks each merc's voice set; faces, barks and fight beats play its clips" | accepted | designer | 2026-11-16 |
@@ -1034,4 +1034,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1177](D-1177-a-merc-loan-pays-the-sent-merc-s-own-week.md) | A Merc loan pays the sent merc's own week | accepted | designer | 2026-11-29 |
 | [D-1178](D-1178-relics-without-the-forge-a-relic-drops-finished-six-types-with-subtypes.md) | Relics without the Forge: a relic drops finished; six Types with subtypes; no Materials, Craftsmanship, traits or relic requests | accepted, amended by D-1179 | designer | 2026-11-29 |
 | [D-1179](D-1179-the-reliquary-the-inn-for-relics-opens-the-relic-menu-every-unit-holds-one-relic.md) | The Reliquary, the Inn for relics; it opens the Relic menu; every unit holds one relic; no building, room or cell slots | accepted | designer | 2026-11-29 |
+| [D-1180](D-1180-the-week-reports-talk-in-topic-sections-facts-first-then-the-mercs-comments.md) | The week report's talk in topic sections; each card says what happened first, then the mercs it concerns comment under it | accepted | designer | 2026-11-30 |
 <!-- index:end -->
