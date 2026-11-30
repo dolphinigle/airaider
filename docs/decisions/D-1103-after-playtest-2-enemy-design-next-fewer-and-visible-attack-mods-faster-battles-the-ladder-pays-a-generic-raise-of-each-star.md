@@ -1691,3 +1691,4 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
    Then: "and firearm add too". So a Firearm subtype (Metalwork) joins; Claude's: Ranged and Smithing lean it (a gunsmith's work).
 
 726. **A skill leans what it MAKES, not what it uses.** The designer, verbatim: "melee making gloves make no sense. i ngeneral you put those things that makes no sense?" "it should be things that amkes sense the skill MAKES, not necessarily what they use" "tableware i think move to crafting" "same with contraption" "remove shield". So the Shield subtype goes; Tableware and Contraption are Crafting's; every skill's subtype leans are redone as what someone with that skill would make, three Types each (Claude's table in the reply).
+   Then (with the table published for viewing, https://claude.ai/artifact/Jn6sCyTN2US1X5So1yddsy): "remove cookware". So the Cookware subtype goes.
