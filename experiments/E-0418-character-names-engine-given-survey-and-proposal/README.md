@@ -5,7 +5,7 @@ date: 2026-11-30
 status: done              # planned | running | done | abandoned
 type: research            # sim | playtest | lab | judge | research
 question: How do the best management games name their characters, and what engine-given name system should v5 use so that the AI never writes a name?
-verdict: Proposal drafted, awaiting designer review. Whole names from curated lists per race (and per human people's two strands) and gender, a family name that means kin, earned epithets from one table that reads the chronicle, engine-named bosses, foes and envoys; the AI is only handed names (names-proposal.html).
+verdict: Round 2 drafted, awaiting designer review. Real name lists as data (about 56,000 names from Wikidata and Wiktionary through the round-1 filters as a script), compound family names for wolfkin, elf, orc and dragonkin, quiet epithets; Fort of Chains builds elf and kobold family names from parts but its lists are GPLv3 and Elder Scrolls names, so they served only as a guide and a blocklist (names-proposal.html, lists/).
 decisions: []
 commit: 30963864f
 ---
@@ -92,9 +92,69 @@ Proposal drafted, awaiting designer review: `names-proposal.html` (this folder).
 
 Core questions for the designer are on the page (section 7).
 
-## Next
+## Round 2 (after the designer's notes, D-1103 point 737)
 
-The designer reviews the page. Then: write the lists (Claude drafts, filters, the designer reads a sample per race), a decision record, and the build (the recruit call stops writing names; the quest card call is handed foe, boss and envoy names).
+### Question
+
+The designer, verbatim (point 737): "for names, look good, but for wolfkin for example dont you want family names to be pseudo generated too? eg instead of "greymane", let mane be a suffix and a prefix? or somethign like that? dont fort of chains do that too? also the names are usually inspired from somewhere so we can grab a HUGE list right? in paricular you should grab fort of chains' lists too i think?" Then: "epithtet is a good idea, just make suer ites not annoying"; "foes and bosses are named by ai"; "epithet flavor only. player can rename in real game, in v5 you can impl if you want."; "ability and reli cnames still ai generate".
+
+So round 2 answers: does Fort of Chains build names from parts, and may we copy its lists? It builds the real lists as data, adds compound family names for the non-human races, and makes epithets quiet. Settled and dropped from the questions: foes and bosses stay AI-named (points 136, 273), ability and relic names stay AI-written, renaming is the real game's (v5 optional, not in this work).
+
+### Setup
+
+- **Fort of Chains, again** (clone of https://gitgud.io/darkofocdarko/fort-of-chains, master, v1.8.4, 2026-11-30, kept outside the repo): `LICENSE`, `README.md` (licence section), `src/scripts/names/namegen.js` and every list file's header. `scripts/foc-parts.mjs <clone>` counts its part tables. Its names were extracted to `raw/foc-names.json` (not committed) for use as a blocklist only.
+- **Sources fetched** (`raw/`, not committed): `scripts/fetch-wikidata.mjs` (Wikidata SPARQL, CC0: given names by language of the name and type, family names by language, names borne by citizens of Iran, Samoa, Tonga, Tuvalu and the Cook Islands, deities and human biblical figures) and `scripts/wikt.mjs raw/wikt "<category>" ...` (Wiktionary category titles: the national given-name and surname categories, Old English, Old French, Old Norse, Latin, Ancient Greek, Hawaiian, English given names from Hebrew; the category list is in `lists/README.md`, Sources).
+- **Build:** `node scripts/build-lists.mjs` (deterministic, seed 418, a few seconds on one core), then `node scripts/lists-readme.mjs` and `node scripts/embed-lists.mjs` (puts the lists into the page). Filters in `scripts/filters.mjs`: the round-1 filters as code (one plain word; length 9, family 11; at most two leading consonant sounds and only English-sayable starts; reads its gender; religious cue (Wiktionary's English names from Hebrew, Wikidata deities and biblical figures, a hand list of Islamic and other cues); famous (hand list); modern (hand list, plus modern spellings like -leigh for the Western strands); a plain English word (`/usr/share/dict`); a crude or grim word inside; strands never share a name; a name in both genders is dropped). Strand-specific: international names (an English given name not proven by an old source of the strand), Slavic and Roman women's forms of family names, Turkish, Azeri, Armenian, Hebrew and Arabic names out of the Persian list, a Polynesian syllable shape.
+- **The five non-human races' given names:** our drafts (`scripts/seeds.mjs`, about 60 to 75 per race and gender) grow into full lists by a letter chain (order 2 or 3) trained on them, plus a real-name pool of a matching sound for three races (Old High German, Old Saxon and Gothic for wolfkin; Basque for catfolk; Welsh, Breton and Cornish for elves). Made once, a fixed list. A chain name is dropped if it is a real name in any fetched source, a Fort of Chains name, a dictionary proper noun, or off the race's voice (a length, syllable and ending rule per race).
+- **Compound family names:** `scripts/compounds.mjs`, a prefix table and a suffix table per race; every pair joined and checked (doubled letter at the join, vowels running together, five consonants in a row, the same word twice, length 12, a plain English word, a crude reading, a famous name, a banned pair).
+- **Spot-read:** 20 to 24 random names of every list, three times while tuning; the filters were fixed as classes, never by name (Gaelic and Finnish chain pools leaked real names, so the chain now drops any real name; English-adaptation sources leaked modern spellings, so the Roman and Greek strand takes classical sources only).
+
+### Result
+
+**Fort of Chains builds names from parts, but not for its werewolves.**
+
+- Family names from a prefix and a suffix: elves, `_elf_surname.js`, 119 prefixes x 126 suffixes, about 15,000 pairs (Wildstalker, Keenbough, Shimmerblaze; parts from github.com/cmho/belfnames), and kobolds, `_kobold_surname.js`, 104 x 106 (Stormfeather, Rabidfoot). The join is `return \`${firstrand}${secondrand}\``, with no banned pairs and no join check.
+- Given names from syllables: dragonkin (82 x 50 men, 68 x 27 women: Abravorax), demons, angels, and kobolds from a pattern generator.
+- Werewolves: `werewolf_nameset` in `namegen.js` deals a whole given name from Elder Scrolls Nord names and a surname from the Norse list (3,000 modern Finnish surnames). Wolf compounds are new in our design.
+
+**Licence: we may not copy its lists.** Its README: everything but art and credited stories is "licensed under GNU GPLv3"; the name files fall there. GPLv3 allows commercial use, but shipping GPL data makes the game GPL (whole source open, licence included), which does not fit a closed Steam game. And most lists are third-party: each header names the Elder Scrolls lore wiki (Bethesda's invented names), fantasynamegenerators.com, lua-namegen, belfnames, a Japanese generator, a Nordic social-media corpus; GPL cannot grant Bethesda's names. So its lists served only as a guide (sizes, per-race sets, compound family names) and as a blocklist: a name of theirs that no real source holds cannot enter our five races (459 drafts dropped). Attribution would only matter if we copied; we copy nothing.
+
+**The lists** (`lists/*.json`, one array each; 56,181 names in all):
+
+| List | Men | Women | Family |
+|---|---:|---:|---:|
+| Northern, Nordic | 1,472 | 1,007 | 624 |
+| Northern, Slavic | 1,609 | 1,211 | 5,895 |
+| Western, Castle | 773 | 234 | 2,144 |
+| Western, Roman and Greek | 1,060 | 224 | 1,150 |
+| Eastern, Japanese | 2,427 | 605 | 11,707 |
+| Eastern, Chinese | 3,419 | 3,151 | 283 |
+| Eastern, Korean | 2,744 | 608 | 93 |
+| Southern, Persian-style | 198 | 182 | 1,477 |
+| Southern, Polynesian-style | 138 | 150 | 290 |
+| Wolfkin | 1,179 | 261 | 970 (compounds) |
+| Catfolk | 276 | 352 | 126 (one-word houses) |
+| Elf | 1,149 | 1,152 | 1,054 (compounds) |
+| Dragonkin | 1,190 | 771 | 705 (compounds) |
+| Orc | 832 | 470 | 819 (compounds) |
+
+The smallest (Polynesian men, 138) still outlasts a game: a long game meets about 15 to 25 people per strand and gender. Chinese given names are one or two common name syllables joined, which is how Chinese names are made (about 60 syllables per gender). Slavic family names take a random 3,000 Polish and 2,500 Czech surnames so Polish does not swamp the strand.
+
+**Compound family names:** wolfkin 36 x 30 = 1,080 pairs, 970 kept; elf 35 x 33 = 1,155, 1,054; orc 32 x 29 = 928, 819; dragonkin 32 x 24 = 768, 705. Each race owns its suffixes, so the family name tells the race. Banned pairs, with reasons, in `lists/compound-tables.json`: World of Warcraft names (Greymane, round 1's own example, is Genn Greymane; Frostmane, Blackhand, Doomhammer, Hellscream, Bladefist), Warriors cats names (Longtail, Thornclaw, Brambleclaw, Fernpelt), Marvel and Transformers (Ironfist, Ironhide), and English phrases that read wrong (Redneck, Redcoat, Backhand, Morningwood). Catfolk keep one word, the trade house's good (126).
+
+**Drops by reason** (all lists): too long 15,764 and off the voice 7,781 (mostly the letter chain's own rejects), hard start 1,258, reads as the other gender 1,234, in two strands 1,127, a woman's form of a family name 949, religious cue 845, reads wrong 745, a human name in a non-human list 744, an English word 711, international 665, both genders 504, Fort of Chains' name 459, not one plain word 285, modern 255, famous 153, compound join rules 285 in all. Per list with examples: `lists/drops.json`.
+
+**Epithets, quiet (the page's rules):** rare (none in the first eight weeks; a company of 12 earns about one every two months; thresholds raised: 25 quests, four wounds healed, three lost quests survived); said once, one week-report line, no popup or sound; at most one new epithet a week across the company; one per unit, kept for good (a rarer feat no longer replaces it); shown on the unit card with its reason, in the chronicle and in that one line, never in fights, the tray or quest text; the AI is handed it only for a big moment and uses it at most once; never mocking, never shared by two living units. Flavor only.
+
+**Spot-read, honest notes:** the human lists read true to their strands; a few weak names remain (famous surnames rest on a hand list: Kierkegaard was caught only on the read; some Persian names of Arabic origin; Hawaiian forms of English names like Kimokeo). The letter-chain lists read in voice (Gorradrax, Vyraxara, Zugasha, Caelorin, Fenna) with some clumsy ones (Letharth, Norineur): the designer's sample read is the cut.
+
+### Verdict
+
+Round 2 drafted, awaiting designer review: `names-proposal.html` (updated in place; it deals from the real lists, all embedded, 477 KB) and `lists/`. Open for the designer, each with a recommendation on the page: (1) catfolk family names one word, not compounds (recommend one word); (2) the non-human races' given names written once by script from our drafts, then cut by the designer's sample read (recommend yes); (3) envoys and faction leaders named by the engine like recruits (recommend yes).
+
+### Next
+
+The designer reads the page and samples the lists. Then: a decision record (names engine-given from these lists; the epithet rules), cuts from the sample read, and the build (lists into the engine as data; the recruit call stops writing names).
 
 ## Sources
 
@@ -107,3 +167,5 @@ The designer reviews the page. Then: write the lists (Claude drafts, filters, th
 - Shadow of Mordor nemesis names from stored parts and events: https://www.pcgamer.com/why-hasnt-anyone-copied-shadow-of-mordors-nemesis-system ; https://www.gamesradar.com/shadow-mordor-nemesis-system-amazing-how-works
 - Songs of Syx citizens have pre-generated names: https://www.songsofsyx.com/wiki/index.php/Citizen
 - RimWorld name mods (vanilla tribal names, name bank limits): https://catalogue.smods.ru/archives/385373
+- Round 2: Fort of Chains licence (README, LICENSE) and name files, https://gitgud.io/darkofocdarko/fort-of-chains (v1.8.4).
+- Round 2: Wikidata Query Service, https://query.wikidata.org (CC0); Wiktionary name categories via the MediaWiki API, https://en.wiktionary.org (CC BY-SA 4.0, titles only); `/usr/share/dict` word lists (filter only).
