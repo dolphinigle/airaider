@@ -1687,3 +1687,4 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 
 725. **At least three Types a skill.** The designer, verbatim: "ok show me the skill -> subtypes. we want at least three TYPES per skill". Claude proposed additions per skill so each skill's subtypes cover three or more Types (in the reply); not built.
    Then: "gear bad. ammunition bad. machinery good" and "machinery -> contraption". So Gear and Ammunition go; Machinery is renamed Contraption. Claude's three-Type table follows (in the reply).
+   Then: "weapon should be melee weapon, then add ranged weapon under crafting?" So the Weapon subtype becomes Melee Weapon, and a new Ranged Weapon subtype (Metalwork, as the weapons; Claude's) is leaned by Crafting (a bow is a craftsman's work) and by Ranged in place of Weapon.
