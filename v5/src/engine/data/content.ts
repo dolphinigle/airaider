@@ -258,7 +258,7 @@ export const RELIC_SUBTYPES: Record<RelicType, readonly string[]> = {
   Furniture: ['Chair', 'Bed', 'Storage', 'Table', 'Lighting'],
   Clothing: ['Cloak', 'Coat', 'Robe', 'Hat', 'Boots', 'Gloves', 'Clothes', 'Accessory'],
   Metalwork: ['Weapon', 'Armour', 'Shield', 'Restraints', 'Tool', 'Cookware', 'Tableware'],
-  Baubles: ['Valuables', 'Trinkets', 'Ingredient', 'Potion', 'Loot', 'Curio'],
+  Baubles: ['Valuables', 'Trinkets', 'Ingredient', 'Potion', 'Loot', 'Curio', 'Material'],
   Literature: ['Tome', 'Scroll', 'Map', 'Book', 'Journal', 'Recipes'],
   Artwork: ['Painting', 'Statue', 'Tapestry', 'Instruments', 'Trophy'],
 };

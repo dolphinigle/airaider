@@ -25,7 +25,7 @@
 | Furniture | Chair, Bed, Storage, Table, Lighting | furniture.png |
 | Clothing | Cloak, Coat, Robe, Hat, Boots, Gloves, Clothes, Accessory | wearable.png |
 | Metalwork | Weapon, Armour, Shield, Restraints, Tool, Cookware, Tableware | metalwork.png |
-| Baubles | Valuables, Trinkets, Ingredient, Potion, Loot, Curio | baubles.png |
+| Baubles | Valuables, Trinkets, Ingredient, Potion, Loot, Curio, Material | baubles.png |
 | Literature | Tome, Scroll, Map, Book, Journal, Recipes | literature.png |
 | Artwork | Painting, Statue, Tapestry, Instruments, Trophy | decor.png |
 

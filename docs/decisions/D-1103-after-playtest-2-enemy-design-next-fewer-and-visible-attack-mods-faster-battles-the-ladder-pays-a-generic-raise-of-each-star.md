@@ -1673,3 +1673,8 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
    Then: "40% is too high. i think 15-20%". So the material's two leans get a new, weakest strength tier, Slight, at 20% (Claude's pick within the designer's 15-20%), its own glyph on the ticket.
 
 719. **The material's influence: a chance to carry an aspect over.** The designer, verbatim: "the lean from sacrificing should work like this: it should have a CHANCE to transfer another aspect of the relic, e.g., one of its skill stars, etc, with randomization. in general, the material lean should influence in a way that makes sense." Replaces point 718's two Slight leans. Claude's proposal in the reply; not built.
+
+720. **A new Baubles subtype: Material.** The designer, verbatim: "btw add a new bauble tyep: Material". Built (`RELIC_SUBTYPES.Baubles`).
+   Then: "(its from Miners)". So a Material bauble is what a miner crafts: a Mining Artisan's Baubles relic is a Material (Claude's: the AI is told the subtype; the engine deals it with the AI off).
+
+721. **The material's rolls, amended.** The designer, verbatim: "value: it should not ALWAYS. it should SHRINK a bit, e.g., 50% chance the value shrinks by 5 or 10%." and, on Claude's "A carried quality never ends up above the material's own star": ""carried quality never ends up above the material own star" -- isnt the material star determined byt ehq aulity??? this doesnt make sense?" Claude's answer: that line meant the quality's own star on the old relic, which the "whole or ½★ less" roll already guarantees; the line is dropped. So: the value carries, but with a 50% chance it shrinks by 5% or 10% (even odds); one quality 25% (whole or −½★, even odds); its Type 20%. Not built.
