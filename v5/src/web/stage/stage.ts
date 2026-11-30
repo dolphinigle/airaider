@@ -29,7 +29,8 @@ export type StageBeat =
   | { t: 'remove'; ids?: string[]; fade?: number }                     // units leave (default: every foe); fade: over that many ms (D-1116)
   // the room's curio (slug of the LOCATION's curio), or none; naming the curio already on stage moves it to x / scale over `move` ms and
   // opens it with state 'open' (D-1116: the boss's hoard comes forward and opens)
-  | { t: 'curio'; curio: string | null; state?: 'closed' | 'open'; x?: number; scale?: number; move?: number }
+  // add: a reward curio beside the room's own (D-1103 point 742: one curio a reward kind at the quest's end); naming it again moves or opens it
+  | { t: 'curio'; curio: string | null; state?: 'closed' | 'open'; x?: number; scale?: number; move?: number; add?: boolean }
   | { t: 'check'; actor: string; pass: boolean; impact?: WorkMaterial | 'none'; word?: string } // the checker steps up, works, the curio opens or holds
   | ({ t: 'attack' } & AttackSpec)                                      // one fight action (beat.ts)
   | { t: 'status'; actor: string; set: Partial<Status>; hp?: number; dead?: boolean } // dead false: stands again (a downed merc at the next node, D-1116)
@@ -55,6 +56,7 @@ export class Stage implements BeatHost {
   private room: RoomArt | null = null; private roomOld: { art: RoomArt; land: Land; a: number } | null = null; private land = new Land(); private wx = new Weather();
   private rooms = new Map<string, Promise<RoomArt>>(); private curios = new Map<string, Promise<CurioArt>>();
   private curio: CurioOnStage | null = null;
+  private extras = new Map<string, CurioOnStage>(); // D-1103 point 742: the reward curios beside the room's own
   readonly actors = new Map<string, Actor>();
   private queue: { beat: StageBeat; resolve?: () => void }[] = []; private run: Runner | null = null; private waiting = false;
   private beat: FightBeat | null = null;
@@ -146,8 +148,11 @@ export class Stage implements BeatHost {
       case 'walk': return this.walkRunner(b.room, b.setup ?? []);
       case 'spawn': return this.spawnRunner(b.actors, b.enter ?? 'stand');
       case 'remove': return this.removeRunner(b.ids, b.fade ?? 0);
-      case 'curio': { if (!b.curio) return done(() => { this.curio = null; });
+      case 'curio': { if (!b.curio) return done(() => { this.curio = null; this.extras.clear(); });
         if (this.curio && this.curio.art.slug === b.curio) return this.curioRunner(this.curio, b);
+        const ex = this.extras.get(b.curio); if (ex) return this.curioRunner(ex, b);
+        if (b.add) { const slug = b.curio, p = this.loadCurio(slug); let art: CurioArt | null = null; p.then((a) => { art = a; }, () => {});
+          return done(() => { const set = (a: CurioArt): void => { const cu = new CurioOnStage(a, W * (b.x ?? 0.85), b.scale ?? 1); if (b.state === 'open') { cu.state = 'open'; cu.aura = false; } this.extras.set(slug, cu); }; if (art) set(art); else void p.then(set); }, p); }
         const p = this.loadCurio(b.curio); let art: CurioArt | null = null; p.then((a) => { art = a; }, () => {});
         return done(() => { const set = (a: CurioArt): void => { this.curio = new CurioOnStage(a, W * (b.x ?? 0.78), b.scale ?? 1); if (b.state === 'open') { this.curio.state = 'open'; this.curio.aura = false; } }; if (art) set(art); else void p.then(set); }, p); }
       case 'check': return this.checkRunner(b);
@@ -182,7 +187,7 @@ export class Stage implements BeatHost {
   }
   private setRoom(art: RoomArt, fade: boolean): void {
     if (fade && this.room?.img) this.roomOld = { art: this.room, land: this.land, a: 1 };
-    this.room = art; this.land = new Land(); this.curio = null;
+    this.room = art; this.land = new Land(); this.curio = null; this.extras.clear();
     for (const [id, a] of this.actors) if (a.side === 'foe') this.actors.delete(id); // the walk scrolls the fallen away
     this.fx.decals.length = 0;
     this.syncLoops();
@@ -299,8 +304,8 @@ export class Stage implements BeatHost {
   }
 
   /** Where the room's curio stands, its box's centre and size in CSS px from the canvas's top left (loot pops from it, D-1116). */
-  curioPos(): { x: number; y: number; w: number; h: number } | null {
-    const bx = this.curio?.box(); if (!bx) return null;
+  curioPos(slug?: string): { x: number; y: number; w: number; h: number } | null {
+    const bx = (slug ? this.extras.get(slug) ?? (this.curio?.art.slug === slug ? this.curio : null) : this.curio)?.box(); if (!bx) return null;
     const r = this.cv.getBoundingClientRect(), k = r.width / Math.max(1, this.cv.width), s = this.scale;
     return { x: (this.ox + (bx.x + bx.w / 2) * s) * k, y: (this.oy + (bx.y + bx.h / 2) * s) * k, w: bx.w * s * k, h: bx.h * s * k };
   }
@@ -334,6 +339,7 @@ export class Stage implements BeatHost {
     const look = weatherLook(this.weather, this.cover); this.wx.step(dt, look);
     if (this.room) { this.room.em ??= Particles.emitters(this.room.sources, { rate: this.q.particles }); this.room.em.step(dt); }
     this.curio?.step(dt, this.q);
+    for (const cu of this.extras.values()) cu.step(dt, this.q);
     if (this.stop > 0) { this.stop -= dt * 1000; return; } // hit-stop: the world stands still a moment
     this.advance(dt);
     if (this.beat) { this.beat.step(dt * 1000); if (this.beat.done) this.beat = null; }
@@ -359,6 +365,7 @@ export class Stage implements BeatHost {
     if (this.room?.em) this.room.em.draw(c, { x: 0, y: 0, w: W, h: H }, env);
     // 4. the curio, its aura and its particles
     this.curio?.draw(c, env, q);
+    for (const cu of this.extras.values()) cu.draw(c, env, q);
     // 5. the world: decals, shadows, rings, the units, the effects
     c.setTransform(s * Z, 0, 0, s * Z, this.ox, this.oy);
     if (this.push && this.push.a > 0.001) { const p = this.push; c.translate(p.x, p.y); c.scale(1 + p.a, 1 + p.a); c.translate(-p.x, -p.y); }

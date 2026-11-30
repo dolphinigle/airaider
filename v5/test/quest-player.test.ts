@@ -7,7 +7,7 @@ import { clone } from '../src/engine/util';
 import { startRun } from '../src/engine/quest';
 import { makeBoard } from '../src/engine/quest/board';
 import { questLocation } from '../src/engine/quest/board';
-import { CUTIN_EVERY, foeSlot, hoardOf, newMemo, nodeRoom, outcomeOf, planNode, questAssets, tierOf, type QItem, type UiStep } from '../src/web/quest/beats';
+import { CUTIN_EVERY, foeSlot, hoardOf, rewardCurios, newMemo, nodeRoom, outcomeOf, planNode, questAssets, tierOf, type QItem, type UiStep } from '../src/web/quest/beats';
 import type { StageBeat } from '../src/web/stage';
 import { itemLines } from '../src/cli/screen';
 
@@ -147,9 +147,16 @@ describe('the quest player translator (D-1116)', () => {
       expect(b.some(x => x.t === 'remove' && (x.fade ?? 0) > 0)).toBe(true);
       expect(b.some(x => x.t === 'curio' && x.curio === hoard && (x.move ?? 0) > 0)).toBe(true);
       expect(b.some(x => x.t === 'curio' && x.curio === hoard && x.state === 'open')).toBe(true);
-      const loot = uis(p.items).find((x): x is Extract<UiStep, { t: 'loot' }> => x.t === 'loot')!;
-      expect(loot.from.kind).toBe('curio');
-      expect(loot.pieces.length).toBe((node.gold > 0 ? 1 : 0) + node.drops.length);
+      // D-1103 point 742: one curio a kind of reward, each holding that kind, every piece out of one of them
+      const ends = rewardCurios(run.quest), loc = questLocation(run.quest);
+      for (const [k, c] of ends.of) if (c !== hoard) expect(loc.curios.find(x => x.slug === c)!.holds).toContain(k);
+      for (const c of ends.at.slice(1)) {
+        expect(b.some(x => x.t === 'curio' && x.curio === c.curio && x.add)).toBe(true);
+        expect(b.some(x => x.t === 'curio' && x.curio === c.curio && x.state === 'open')).toBe(true);
+      }
+      const loots = uis(p.items).filter((x): x is Extract<UiStep, { t: 'loot' }> => x.t === 'loot');
+      for (const l of loots) expect(l.from.kind).toBe('curio');
+      expect(loots.reduce((a, l) => a + l.pieces.length, 0)).toBe((node.gold > 0 ? 1 : 0) + node.drops.length);
       const end = p.items.findIndex(x => 'ui' in x && x.ui.t === 'end');
       if (end >= 0) expect(p.items.findIndex(x => 'ui' in x && x.ui.t === 'loot')).toBeLessThan(end);
     }
@@ -168,6 +175,7 @@ describe('the quest player translator (D-1116)', () => {
       const a = questAssets(s), q = s.quest.run!.quest;
       for (const [i] of q.nodes.entries()) expect(a.rooms).toContain(nodeRoom(q, i));
       expect(a.curios).toContain(a.hoard);
+      for (const c of rewardCurios(q).at) expect(a.curios).toContain(c.curio);
       expect(a.mercs.length).toBe(s.quest.run!.squad.length);
     }
   });

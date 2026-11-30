@@ -267,7 +267,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
     /** loot pops from its source by kind (point 177), holds to be read, then flies into the bag, which bumps; a chime by rarity */
     const lootShow = async (from: LootFrom, pieces: LootPiece[]): Promise<void> => {
       const st = stageRef.current, fx = fxRef.current; if (!st || !fx || !pieces.length) return;
-      const pts = from.kind === 'curio' ? [onPage(st.curioPos())] : from.ids.map(id => onPage(st.screenPos(id, 'chest')));
+      const pts = from.kind === 'curio' ? [onPage(st.curioPos(from.curio))] : from.ids.map(id => onPage(st.screenPos(id, 'chest')));
       const src = pts.filter((p): p is { x: number; y: number } => !!p);
       const cv = st.cv.getBoundingClientRect(), o = src[0] ?? { x: cv.left + cv.width * 0.7, y: cv.top + cv.height * 0.6 };
       const row = document.createElement('div'); row.className = 'qp-lootshow'; row.style.left = `${o.x}px`; row.style.top = `${Math.max(cv.top + 80, o.y - 150)}px`;

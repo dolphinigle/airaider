@@ -9,7 +9,7 @@
 //   - the treasure: the fallen fade, the hoard comes forward and opens (point 178), its loot into the bag.
 //   - battle items (D-1119): each one's moment on its carrier as it acts: the stage's look, its icon and name popped big, its sound, a log line.
 import type { Drop, FightHit, Foe, GameEvent, GameState, Merc, Quest, QuestNode } from '../../engine/types';
-import { BATTLE_ITEM, BATTLE_ITEMS, ENEMY_TYPES, ELITE_TEXT, itemGlyph, typeLabel, type BattleItemDef, type Location } from '../../engine/data';
+import { BATTLE_ITEM, BATTLE_ITEMS, ENEMY_TYPES, ELITE_TEXT, itemGlyph, typeLabel, type BattleItemDef, type Location, type PrizeHold } from '../../engine/data';
 import { P, artKey, attackOf, dropWords, effLevel, hazardOf, hazardText, itemLabel, itemMoment, modChips, questLocation, questMaxHp, ruleOf } from '../../engine/index';
 import { abilityOf } from '../../engine/fight';
 import { RARITY_COLOR, wordOf } from '../../engine/loot/table';
@@ -32,7 +32,7 @@ export interface CheckView {
 /** The boss's full-screen intro (point 184): its picture (its archetype's normal sheet's idle frame until boss splash art lands, point 307), name, ability and every mod with its effect. */
 export interface BossView { id: string; name: string; type: string; img: string; ability: string; rule: string; mods: { name: string; text: string }[] }
 /** Where loot pops from: the fallen (their chests) or the room's curio. */
-export type LootFrom = { kind: 'actors'; ids: string[] } | { kind: 'curio' };
+export type LootFrom = { kind: 'actors'; ids: string[] } | { kind: 'curio'; curio?: string };
 
 /** The player's own steps between the stage's beats (DOM overlays, sound, the log). */
 export type UiStep =
@@ -90,11 +90,44 @@ export function hoardOf(q: Quest): string {
   const pool = fit.length ? fit : holds.length ? holds : loc.curios;
   return pool[hash(`${q.id}:hoard`) % pool.length]!.slug;
 }
+/** A drop's kind as a curio holds it (D-1103 point 742): a ticket by its kind, a lootbox, goods, an item. */
+export const holdOf = (d: Drop): PrizeHold => d.kind === 'ticket' ? d.ticket.kind : d.kind === 'box' ? 'lootbox' : d.kind;
+/** Where the end's curios stand (x, scale), the hoard first: spread over the right of the room, smaller as they grow in number. */
+const REWARD_AT = (n: number): { x: number; scale: number }[] => {
+  const xs = n <= 1 ? [0.72] : n === 2 ? [0.64, 0.84] : n === 3 ? [0.6, 0.75, 0.9] : Array.from({ length: n }, (_, i) => 0.55 + (0.39 * i) / (n - 1));
+  const scale = n <= 2 ? 1 : n === 3 ? 0.85 : n === 4 ? 0.75 : 0.65;
+  return xs.map(x => ({ x, scale }));
+};
+/**
+ * D-1103 point 742 (the designer: "when a quest node awards a recruit or otheriwse extra stuffs at the end, it should pick a curio that
+ * matches it. if there are multiple rewards, have multiple curios"; display only): the quest's end shows one curio a kind of reward. The
+ * hoard (the boss's, point 178) keeps what it holds (gold, a lootbox, any other kind it holds); each other kind gets a curio of the
+ * LOCATION that holds it (a cell's prisoner for a recruit or captive, a chest for a relic: the location data's holds), one that fits the
+ * boss room first, picked by the quest's id. `of`: each kind's curio; `at`: every curio on stage, the hoard first, with its place.
+ */
+export function rewardCurios(q: Quest): { hoard: string; of: Map<PrizeHold, string>; at: { curio: string; x: number; scale: number }[] } {
+  const loc = questLocation(q), hoard = hoardOf(q), ti = q.nodes.findIndex(n => n.kind === 'treasure'), node = q.nodes[ti];
+  const of = new Map<PrizeHold, string>(), order = [hoard];
+  if (node?.kind === 'treasure') {
+    const room = loc.rooms.find(r => r.slug === nodeRoom(q, ti)), held = loc.curios.find(c => c.slug === hoard)?.holds ?? [];
+    const kinds = [...new Set<PrizeHold>([...(node.gold > 0 ? ['gold' as const] : []), ...node.drops.map(holdOf)])];
+    for (const k of kinds) {
+      if (held.includes(k)) { of.set(k, hoard); continue; }
+      const can = loc.curios.filter(c => c.holds.includes(k) && !order.includes(c.slug)), fit = can.filter(c => room?.curioTypes.includes(c.type));
+      const pool = fit.length ? fit : can;
+      if (!pool.length) { of.set(k, hoard); continue; }
+      const slug = pool[hash(`${q.id}:reward:${k}`) % pool.length]!.slug;
+      of.set(k, slug); order.push(slug);
+    }
+  }
+  const at = REWARD_AT(order.length);
+  return { hoard, of, at: order.map((curio, i) => ({ curio, ...at[i]! })) };
+}
 /** Everything a quest's stage loads ahead: its LOCATION, every room and curio of its nodes, the hoard, the squad's and foes' sheets. */
 export function questAssets(s: GameState): { location: Location; rooms: string[]; curios: string[]; hoard: string; mercs: string[]; foe: string } {
   const run = s.quest.run!, q = run.quest;
-  const rooms = [...new Set(q.nodes.map((_, i) => nodeRoom(q, i)))], hoard = hoardOf(q);
-  const curios = [...new Set([...q.nodes.flatMap((n, i) => (n.kind === 'check' ? [nodeCurio(q, i)] : [])), hoard])];
+  const rooms = [...new Set(q.nodes.map((_, i) => nodeRoom(q, i)))], hoard = hoardOf(q), ends = rewardCurios(q).at.map(x => x.curio);
+  const curios = [...new Set([...q.nodes.flatMap((n, i) => (n.kind === 'check' ? [nodeCurio(q, i)] : [])), hoard, ...ends])];
   return { location: questLocation(q), rooms, curios, hoard, mercs: run.squad.flatMap(id => { const m = mercOf(s, id), k = m && artKey(m); return k ? [k] : []; }), foe: q.foeType };
 }
 
@@ -283,8 +316,10 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
     if (memo.foes.length) S({ t: 'remove', ids: memo.foes, fade: 700 });
     memo.foes = [];
     memo.hoard ??= hoardOf(q);
+    const rc = rewardCurios(q), [h0, ...ex] = rc.at;
     S({ t: 'curio', curio: memo.hoard, x: 0.9, scale: 0.7 }); // already there after the boss: this is a no-op move
-    S({ t: 'curio', curio: memo.hoard, x: 0.72, scale: 1, move: 1200 });
+    for (const c of ex) S({ t: 'curio', curio: c.curio, x: c.x, scale: c.scale, add: true }); // D-1103 point 742: a curio a kind of reward
+    S({ t: 'curio', curio: memo.hoard, x: h0?.x ?? 0.72, scale: h0?.scale ?? 1, move: 1200 });
   }
   for (const e of speeches) if (e.moment === 'before') say(e);
 
@@ -308,7 +343,8 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
   const fallen: string[] = [];
   let gated = false, opened = false;
   const claim = (): void => { if (!gated) { U({ t: 'gate', label: 'Claim ▸' }); gated = true; } };
-  const treasure: LootPiece[] = [];
+  const treasure: { p: LootPiece; hold: PrizeHold }[] = [];
+  const ends = node.kind === 'treasure' ? rewardCurios(q) : null;
 
   for (const [i, e] of events.entries()) {
     if ('at' in e && typeof e.at === 'number' && node.kind === 'fight') expire(e.at);
@@ -448,13 +484,13 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
         break;
       }
       case 'drop': {
-        if (node.kind === 'treasure') treasure.push(pieceOf(e.drop)); // the treasure's pieces fly together below; a check's prize flew above
+        if (node.kind === 'treasure') treasure.push({ p: pieceOf(e.drop), hold: holdOf(e.drop) }); // the treasure's pieces fly together below; a check's prize flew above
         log(e.text, 'good');
         break;
       }
       case 'injury': U({ t: 'pop', actor: e.unit, text: '🩹', tone: 'bad' }); log(e.text, 'bad'); break;
       case 'info': {
-        if (node.kind === 'treasure' && !opened) { opened = true; claim(); S({ t: 'curio', curio: memo.hoard!, state: 'open' }); U({ t: 'sound', name: 'chest' }); }
+        if (node.kind === 'treasure' && !opened) { opened = true; claim(); S({ t: 'curio', curio: memo.hoard!, state: 'open' }); for (const c of ends?.at.slice(1) ?? []) S({ t: 'curio', curio: c.curio, state: 'open' }); U({ t: 'sound', name: 'chest' }); }
         log(e.text, node.kind === 'treasure' ? 'good' : 'ai');
         break;
       }
@@ -465,8 +501,12 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
   // the tail, before the quest's end: the hoard's loot (its gold and every piece, out of the opened hoard), then the words after the node
   const end = items.findIndex(x => 'ui' in x && x.ui.t === 'end'), tail = end < 0 ? [] : items.splice(end);
   if (node.kind === 'treasure') {
-    const pieces = [...(node.gold > 0 ? [goldPiece(node.gold)] : []), ...treasure];
-    if (pieces.length) { S({ t: 'wait', ms: 400 }); U({ t: 'loot', from: { kind: 'curio' }, pieces }); }
+    // D-1103 point 742: each curio gives what it holds, the hoard first
+    const all = [...(node.gold > 0 ? [{ p: goldPiece(node.gold), hold: 'gold' as PrizeHold }] : []), ...treasure];
+    const by = new Map<string, LootPiece[]>();
+    for (const x of all) { const c = ends?.of.get(x.hold) ?? memo.hoard!; by.set(c, [...(by.get(c) ?? []), x.p]); }
+    const order = [memo.hoard!, ...(ends?.at.slice(1).map(c => c.curio) ?? [])].filter(c => by.has(c));
+    for (const [k, c] of order.entries()) { S({ t: 'wait', ms: k ? 250 : 400 }); U({ t: 'loot', from: { kind: 'curio', curio: c }, pieces: by.get(c)! }); }
   }
   for (const e of speeches) if (e.moment === 'after') say(e);
   items.push(...tail);
