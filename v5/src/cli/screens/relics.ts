@@ -4,7 +4,7 @@
 // D-1181: a crafted relic's "Made by" and "Material" are in its line (relicForLine, relicSummary); its lore (the AI's) under it.
 
 import type { Relic } from '../../engine/types';
-import { P, RELIQUARY, craftLines, leansText, materialOpen, relicFor, relicForLine, relicHolders, relicMenuState, relicOf, relicSummary, relicsFor, reliquaryMaterial, starText, thrallRelicsOpen } from '../../engine/index';
+import { P, RELIQUARY, ticketCarryText, craftLines, leansText, materialOpen, relicFor, relicForLine, relicHolders, relicMenuState, relicOf, relicSummary, relicsFor, reliquaryMaterial, starText, thrallRelicsOpen } from '../../engine/index';
 import type { Render } from './common';
 
 /** A relic's lore under its line, when it has one (the AI's; none with the AI off). */
@@ -35,6 +35,6 @@ export const RELICS: Render = s => {
     // D-1181 (D-1103 point 717): the Reliquary's material slot, from its tier 2 (rmt<n> puts a stock relic in it, rmtx empties it)
     `${RELIQUARY} craft:`, ...craftLines(s).map(l => `  ${l}`),
     ...(materialOpen(s) && stock.length ? ['  (rmt<n> sacrifices a stock relic as the material; rmtx empties the slot; a held relic is taken off first)'] : []),
-    ...(tickets.length ? [`Relic Unknowns (${tickets.length}; rid<n> reveals one):`, ...tickets.map(t => `  ${t.text} · leans: ${leansText(t.leans)}`)] : []),
+    ...(tickets.length ? [`Relic Unknowns (${tickets.length}; rid<n> reveals one):`, ...tickets.map(t => `  ${t.text} · leans: ${leansText(t.leans)}${t.made?.material ? ` · ${ticketCarryText(t)}` : ''}`)] : []),
   ];
 };

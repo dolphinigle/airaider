@@ -40,7 +40,7 @@ export * from './starup';
 export * from './archetypes';
 export * from './value';
 export * from './artisan';
-import { artisanOf, artisanSkill, craftLeans, leanKind, madeText, materialLeans, reliquaryMaterial, ticketMade } from './artisan';
+import { artisanOf, artisanSkill, craftLeans, leanKind, madeText, materialOf, reliquaryMaterial, shrinkValue, ticketMade } from './artisan';
 import { fallbackPersona, unitArchetypes } from './archetypes';
 import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
@@ -968,7 +968,8 @@ export function noticeLines(s: GameState): string[] {
  * loot table's relic row (the Inn's rule, ticketIr), its leans dealt as a loot relic ticket's, and its value 0 (the lowest band: 0 Value
  * stars). D-1181 (points 716-718): its Artisan crafts it: the notices' leans, then the crafter's (its skill's Skill quality and one of
  * its Types, Likely), each winning over a dealt lean of its kind; the material (the Reliquary's tier 2) gives its value in place of the
- * lowest and two Slight leans that give way to any lean of their kind, and is consumed. Its text is the facts (who crafted it, from
+ * lowest and is consumed. D-1182 (points 719, 721): its value shrinks 5% or 10% half the time (rolled now); the ticket keeps the material
+ * (its qualities and Type, which may carry at the reveal; its Type not while the Type notice names one). Its text is the facts (who crafted it, from
  * what): the engine writes no lore. null when it gives none (the material then stays).
  */
 export function reliquaryTicket(s: GameState): Ticket | null {
@@ -976,11 +977,11 @@ export function reliquaryTicket(s: GameState): Ticket | null {
   const star = drawTicketStar(s, 'relic', ticketIr(s, RELIQUARY)), notices = noticeLeans(s), m = artisanOf(s), k = m ? artisanSkill(s, m) : null;
   const strong = [...notices, ...(k ? craftLeans(s.rng, k, notices) : [])];
   const dealt = dealRelicLeans(s.rng, star).filter(l => !strong.some(g => leanKind(g) === leanKind(l)));
-  const mat = reliquaryMaterial(s), given = [...strong, ...(mat ? materialLeans(mat, [...strong, ...dealt]) : [])];
-  const t = newTicket(s, 'relic', star, 1, 'reliquary', given, dealt);
-  t.value = mat ? mat.value : 0;
+  const mat = reliquaryMaterial(s);
+  const t = newTicket(s, 'relic', star, 1, 'reliquary', strong, dealt), v = mat ? shrinkValue(s.rng, mat.value) : { value: 0, shrink: 0 };
+  t.value = v.value;
   if (m && k) {
-    t.made = ticketMade(m, k, mat);
+    t.made = ticketMade(m, k, mat ? materialOf(mat, !!noticeType(s)) : null, v.shrink);
     t.text = `${ticketPrefix(t)}: crafted by ${m.name}${mat ? ` from the ${mat.name}` : ''}`; // facts only (D-1103 point 718: the lore is the AI's)
   }
   if (mat) { s.roster.relics = s.roster.relics.filter(r => r.id !== mat.id); delete s.base.buildings[RELIQUARY]!.material; }
@@ -1053,7 +1054,7 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
     g.found = { week: s.week };
     tally(s, 'identify');
     star = g.star;
-    result = `${g.name} ${starText(star)} (${relicLine(g)})`;
+    result = `${g.name} ${starText(star)} (${relicLine(g)})${g.made ? ` · ${madeText(g)}` : ''}`; // D-1182: what carried from the material
   }
   const ref = t.kind === 'relic' ? ro.relics.at(-1)!.id : ro.met.at(-1)!.id;
   ev.push({ t: 'reveal', ticket: t.id, kind: t.kind, result, text: `${t.kind === 'recruit' || t.kind === 'captive' ? 'Met' : 'Identified'} ${ticketShown(t)} → ${result}`, no, star: t.star, level: t.level, leans: t.leans ?? [], ref });

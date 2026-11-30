@@ -31,7 +31,7 @@ export {
   heldRelicLine, relicFor, relicForLine, relicMenuState, relicMoraleFor, relicPower, relicsFor, worksText, wrongTypeText, typeFit, dealRelicType,
   noticeLeans, noticeLines, noticeSkill, noticeType, reliquaryLookFor, reliquaryTicket, skillNoticeOpen, typeNoticeOpen,
   // D-1181 (roster/artisan.ts): the Artisan, its skill, the material slot and the next relic's leans
-  artisanOf, artisanSkill, craftLines, craftPlan, craftTypes, craftWhy, madeText, materialOpen, reliquaryMaterial, skillQuality, type CraftPlan,
+  artisanOf, artisanSkill, carriedText, carryText, ticketCarryText, craftLines, craftPlan, craftTypes, craftWhy, madeText, materialOpen, reliquaryMaterial, skillQuality, type CraftPlan,
   // D-1096, D-1178 (roster/value.ts, relics.md): the Value star, the price, Value's bonus
   outsideValue, thingPrice, valueBonus, valueRow, valueStar,
   hungerStatus, leavingMercs, streakOf,

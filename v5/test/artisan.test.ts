@@ -1,15 +1,17 @@
 // D-1181 (D-1103 points 716-718; docs/design/relics.md section 7): the Reliquary's worker crafts the relic. The Artisan (any unit, one
 // place) works at its best skill, or the one the Skill notice names (even a low one); the relic leans to that skill and to one of its
 // Types (data SKILL_TYPE_LEANS) at Likely, the Type notice beating it. From the Reliquary's tier 2 a stock relic sacrificed as the
-// material gives the crafted relic its value and two Slight (20%) leans (its Type, its best-starred quality) and is consumed; with no
-// crafter it stays. The relic stores its crafter and material as data; its lore is the AI's alone (none with the AI off).
+// material gives the crafted relic its value and is consumed; with no crafter it stays. D-1182 (points 719-721): the material's
+// carry-over rolls (its value shrinks 5% or 10% half the time; one quality 25%, its Type 20%) replace point 718's Slight leans; a Mining
+// Artisan's Baubles is a Material. The relic stores its crafter and material as data; its lore is the AI's alone (none with the AI off).
 import { describe, expect, it } from 'vitest';
 import { newGame, P, step } from '../src/engine';
 import { RELIQUARY, SKILL_NOTICE, TYPE_NOTICE, makeBuilding, workJob } from '../src/engine/base';
 import { nextWeekQuest } from '../src/engine/quest';
-import { artisanSkill, craftLines, craftPlan, effLevel, materialOpen, newMerc, reliquaryMaterial, reliquaryTicket, skillQuality } from '../src/engine/roster';
-import { ALL_SKILLS, JOBS, SKILL_TYPE_LEANS, STRENGTH_GLYPH } from '../src/engine/data';
-import type { GameEvent, GameState, Merc, Relic } from '../src/engine/types';
+import { artisanSkill, craftLines, craftPlan, effLevel, madeText, materialOpen, newMerc, newRelic, reliquaryMaterial, reliquaryTicket, shrinkValue, skillQuality, ticketCarryText } from '../src/engine/roster';
+import { ALL_SKILLS, JOBS, RELIC_SUBTYPES, SKILL_TYPE_LEANS } from '../src/engine/data';
+import { seedRng } from '../src/engine/rng';
+import type { GameEvent, GameState, Lean, Merc, Relic, RelicMade, RelicMaterial, RelicReq } from '../src/engine/types';
 import { relicPrompt } from '../src/ai/prompts/relic';
 import { remember } from '../src/engine/chronicle';
 
@@ -120,33 +122,21 @@ describe('D-1181: the material, from the Reliquary\'s tier 2', () => {
     expect(send(x, { t: 'relicMaterial', relic: null }).s.base.buildings[RELIQUARY]!.material).toBeUndefined();
   });
 
-  it('a crafted week takes its value (so its Value stars), adds its two Slight leans and consumes it', () => {
-    const { s } = craft(10, { Leadership: 8 }, 2); // Leadership leans no Type, so the material's Type lean stays
+  it('a crafted week takes its value (shrunk or whole), keeps the material on the ticket, adds no lean of its own and consumes it', () => {
+    const { s } = craft(10, { Leadership: 8 }, 2);
     s.roster.relics.push(relic('r901'));
     const x = send(s, { t: 'relicMaterial', relic: 'r901' }).s;
-    expect(craftPlan(x).leans.filter(l => l.from === 'material')).toEqual([
-      { group: 'Trait', kind: 'Type', name: 'Clothing', strength: 'slight', from: 'material' },
-      { group: 'Element', name: 'Frost', star: 4, strength: 'slight', from: 'material' },
-    ]);
+    expect(craftPlan(x).carry).toEqual({ name: 'Relic r901', type: 'Clothing', value: 387, qualities: [{ group: 'Element', value: 'Frost', star: 4 }, { group: 'Skill', value: 'Doctor', star: 2 }] });
+    expect(craftLines(x).join('\n')).toContain('may carry from the Relic r901: one of Frost ★★★★ / Doctor ★★ (25%) · its Clothing (20%) · value 387 (may shrink up to 10%)');
     const t = reliquaryTicket(x)!;
-    expect(t.value).toBe(387);
-    expect(t.made?.material).toEqual({ name: 'Relic r901', type: 'Clothing' });
+    expect([387, 368, 348]).toContain(t.value); // whole, -5%, -10%
+    expect(t.made?.material).toMatchObject({ name: 'Relic r901', type: 'Clothing', value: 387 });
+    expect(t.leans.every(l => (l.strength as string) !== 'slight')).toBe(true); // D-1182: point 718's Slight leans are gone
     expect(t.text).toContain('from the Relic r901');
+    expect(ticketCarryText(t)).toMatch(/^may carry from the Relic r901: .* · value (387 \(kept whole\)|368 \(shrank 5% from 387\)|348 \(shrank 10% from 387\))$/);
     expect(x.roster.relics.some(r => r.id === 'r901')).toBe(false);
     expect(x.base.buildings[RELIQUARY]!.material).toBeUndefined();
-    const mine = t.leans.filter(l => l.from === 'material');
-    expect(mine.every(l => l.strength === 'slight')).toBe(true);
-    expect(mine.some(l => l.kind === 'Type' && l.name === 'Clothing')).toBe(true);
-    expect(P.tickets.strength.slight).toBe(0.2);
-    expect(STRENGTH_GLYPH.slight).toBeTruthy();
-  });
-
-  it('a weaker lean gives way: the crafter\'s Type beats the material\'s, its Skill quality the material\'s Skill', () => {
-    const { s } = craft(11, { Smithing: 8 }, 2);
-    s.roster.relics.push(relic('r902', { qualities: [{ group: 'Skill', value: 'Doctor', star: 5 }, { group: 'Style', value: 'Tribal', star: 2 }] }));
-    const x = send(s, { t: 'relicMaterial', relic: 'r902' }).s;
-    const mine = craftPlan(x).leans.filter(l => l.from === 'material');
-    expect(mine).toEqual([{ group: 'Style', name: 'Tribal', star: 2, strength: 'slight', from: 'material' }]); // the best-starred quality whose kind is free
+    expect(Object.keys(P.tickets.strength)).not.toContain('slight');
   });
 
   it('with no crafter that week the material stays', () => {
@@ -156,6 +146,140 @@ describe('D-1181: the material, from the Reliquary\'s tier 2', () => {
     x.base.output[RELIQUARY] = 0;
     nextWeekQuest(x, []);
     expect(reliquaryMaterial(x)?.id).toBe('r903');
+  });
+});
+
+describe('D-1182: the material\'s carry-over rolls (D-1103 points 719, 721)', () => {
+  const N = 4000, near = (x: number, p: number, tol = 0.025) => expect(Math.abs(x / N - p)).toBeLessThan(tol);
+  const mat = (x: Partial<RelicMaterial> = {}): RelicMaterial => ({ name: 'Frost Cloak', type: 'Clothing', value: 300, qualities: [{ group: 'Element', value: 'Frost', star: 2 }, { group: 'Skill', value: 'Leadership', star: 1 }], ...x });
+  const skillLean = (name: string): Lean => ({ group: 'Skill', name, strength: 'guaranteed' });
+  const typeLean = (name: string): Lean => ({ group: 'Trait', kind: 'Type', name, strength: 'guaranteed' });
+  const made = (m: RelicMaterial, skill = 'Lore'): RelicMade => ({ by: 'm1', name: 'Ilse Varn', skill, material: m });
+
+  it('the chances are params citing the designer', () => {
+    expect(P.relic.carry).toEqual({ shrink: 0.5, shrinkBy: [0.05, 0.1], quality: 0.25, wholeStar: 0.5, type: 0.2 });
+  });
+
+  it('value: half the time it shrinks, by 5% or 10% at even odds; it always carries', () => {
+    const r = seedRng(21), seen = { 0: 0, 0.05: 0, 0.1: 0 } as Record<number, number>;
+    for (let i = 0; i < N; i++) {
+      const v = shrinkValue(r, 300);
+      seen[v.shrink]!++;
+      expect(v.value).toBe(Math.round(300 * (1 - v.shrink)));
+    }
+    near(seen[0]!, 0.5); near(seen[0.05]!, 0.25); near(seen[0.1]!, 0.25);
+  });
+
+  it('the ticket rolls the shrink with the seeded rng (deterministic) and stores it', () => {
+    const go = () => { const { s } = craft(31, { Leadership: 8 }, 2); s.roster.relics.push(relic('r910')); const x = send(s, { t: 'relicMaterial', relic: 'r910' }).s; return reliquaryTicket(x)!; };
+    const a = go(), b = go();
+    expect(a.value).toBe(b.value);
+    expect(a.made?.carried?.shrink ?? 0).toBe(b.made?.carried?.shrink ?? 0);
+    expect(a.value).toBe(Math.round(387 * (1 - (a.made?.carried?.shrink ?? 0))));
+  });
+
+  it('one quality carries 25%, picked among its qualities; it takes the place of the new relic\'s quality of its kind', () => {
+    const s = newGame({ seed: 22 });
+    let carried = 0, frost = 0, lead = 0;
+    for (let i = 0; i < N; i++) {
+      const r = newRelic(s, 2, 0, '', [], [], made(mat()));
+      const q = r.made?.carried?.quality;
+      if (!q) continue;
+      carried++;
+      if (q.value === 'Frost') frost++; else lead++;
+      expect(r.qualities.filter(x => x.group === q.group)).toHaveLength(1); // not added on top: one of its kind
+      expect(r.qualities).toContainEqual(q);
+      expect(r.qualities.length).toBeLessThanOrEqual(3);
+    }
+    near(carried, 0.25);
+    expect(Math.abs(frost - lead) / carried).toBeLessThan(0.1); // one picked at random, even odds
+    s.roster.relics = [];
+  });
+
+  it('its star comes over whole or 1/2 star lower, at even odds (never under 1 star)', () => {
+    const s = newGame({ seed: 9 });
+    let whole = 0, less = 0;
+    for (let i = 0; i < N; i++) {
+      const q = newRelic(s, 2, 0, '', [], [], made(mat({ qualities: [{ group: 'Style', value: 'Tribal', star: 3 }] }))).made?.carried?.quality;
+      if (q) { expect([3, 2.5]).toContain(q.star); if (q.star === 3) whole++; else less++; }
+    }
+    expect(Math.abs(whole - less) / (whole + less)).toBeLessThan(0.12);
+    for (let i = 0; i < 400; i++) {
+      const q = newRelic(s, 2, 0, '', [], [], made(mat({ qualities: [{ group: 'Attribute', value: 'STR', star: 1 }] }))).made?.carried?.quality;
+      if (q) expect(q.star).toBe(1);
+    }
+  });
+
+  it('the crafter\'s own Skill quality is never overwritten: a carried Skill takes a free slot or does not carry', () => {
+    const s = newGame({ seed: 24 });
+    let added = 0, held = 0;
+    for (let i = 0; i < N; i++) {
+      const r = newRelic(s, 2, 0, '', [skillLean('Mining')], [], made(mat({ qualities: [{ group: 'Skill', value: 'Doctor', star: 3 }] }), 'Mining'));
+      expect(r.qualities.some(q => q.group === 'Skill' && q.value === 'Mining')).toBe(true);
+      const found = r.qualities.filter(q => q.group !== 'Skill').length, q = r.made?.carried?.quality;
+      if (q) { added++; expect(r.qualities).toContainEqual(q); expect(r.qualities).toHaveLength(3); }
+      else if (found === 2) held++;
+      expect(r.qualities.length).toBeLessThanOrEqual(3);
+    }
+    expect(added).toBeGreaterThan(0);
+    expect(held).toBeGreaterThan(0);
+    // the crafter's Skill lean missed (none given): a carried Skill quality takes the Skill quality's place
+    let replaced = 0;
+    for (let i = 0; i < 800; i++) {
+      const r = newRelic(s, 2, 0, '', [], [], made(mat({ qualities: [{ group: 'Skill', value: 'Doctor', star: 3 }] })));
+      if (r.made?.carried?.quality) { replaced++; expect(r.qualities.filter(q => q.group === 'Skill')).toEqual([r.made.carried.quality]); }
+    }
+    expect(replaced).toBeGreaterThan(0);
+    // a Skill quality the relic holds by name does not carry twice
+    for (let i = 0; i < 400; i++) {
+      const r = newRelic(s, 2, 0, '', [skillLean('Mining')], [], made(mat({ qualities: [{ group: 'Skill', value: 'Mining', star: 5 }] }), 'Mining'));
+      expect(r.qualities.filter(q => q.group === 'Skill')).toHaveLength(1);
+    }
+  });
+
+  it('its Type carries 20%, over the crafter\'s Type lean, unless the Type notice names one', () => {
+    const s = newGame({ seed: 25 });
+    let n = 0;
+    for (let i = 0; i < N; i++) {
+      const r = newRelic(s, 2, 0, '', [typeLean('Furniture')], [], made(mat()));
+      if (r.made?.carried?.type) { n++; expect(r.type).toBe('Clothing'); } else expect(r.type).toBe('Furniture');
+    }
+    near(n, 0.2);
+    for (let i = 0; i < 400; i++) expect(newRelic(s, 2, 0, '', [typeLean('Furniture')], [], made(mat({ noType: true }))).type).toBe('Furniture');
+    // the ticket bars it while the Type notice names a Type, and its carry line leaves the Type out
+    const c = craft(26, { Lore: 6 }, 2);
+    c.s.base.buildings[RELIQUARY]!.nodes[TYPE_NOTICE] = 1;
+    c.s.roster.relics.push(relic('r911'));
+    let x = send(c.s, { t: 'relicNotice', notice: 'type', value: 'Artwork' }).s;
+    x = send(x, { t: 'relicMaterial', relic: 'r911' }).s;
+    expect(craftPlan(x).carry?.noType).toBe(true);
+    expect(craftLines(x).join('\n')).not.toContain('its Clothing (20%)');
+    const t = reliquaryTicket(x)!;
+    expect(t.made?.material?.noType).toBe(true);
+  });
+
+  it('after the reveal the relic stores what carried; the AI call is told so', () => {
+    const s = newGame({ seed: 27 });
+    let r: Relic | undefined;
+    for (let i = 0; i < 200 && !(r?.made?.carried?.quality && r.made.carried.type); i++) r = newRelic(s, 2, 0, '', [], [], made(mat()));
+    expect(r!.made!.carried!.quality).toBeTruthy();
+    expect(r!.made!.carried!.type).toBe('Clothing');
+    expect(madeText(r!)).toContain('Material: Frost Cloak (carried from the Frost Cloak: ');
+    const req = s.ai.requests.find(q => q.id === `relic:${r!.id}`) as RelicReq;
+    expect(req.material?.carried).toContain('the same kind of thing');
+    expect(req.material?.carried?.length).toBe(2);
+    expect(relicPrompt(req).user).toContain('From that relic it kept ');
+  });
+
+  it('a Mining Artisan\'s Baubles relic is a Material, with the AI off; the call is given it as its one kind', () => {
+    const s = newGame({ seed: 28 });
+    const r = newRelic(s, 2, 0, '', [typeLean('Baubles')], [], { by: 'm1', name: 'Ilse Varn', skill: 'Mining' });
+    expect(r.subtype).toBe('Material');
+    expect(r.name.endsWith('Material')).toBe(true);
+    expect((s.ai.requests.find(q => q.id === `relic:${r.id}`) as RelicReq).kinds).toEqual(['material']);
+    expect(RELIC_SUBTYPES.Baubles).toContain('Material');
+    const o = newRelic(s, 2, 0, '', [typeLean('Metalwork')], [], { by: 'm1', name: 'Ilse Varn', skill: 'Mining' });
+    expect(RELIC_SUBTYPES.Metalwork).toContain(o.subtype);
   });
 });
 
@@ -169,9 +293,9 @@ describe('D-1181: "Made by" and the lore', () => {
     x.screen = { name: 'unknowns', from: 'base' };
     x = send(x, { t: 'reveal', ticket: t.id }).s;
     const r = x.roster.relics.at(-1)!;
-    expect(r.made).toEqual({ by: m.id, name: m.name, skill: 'Artistry', material: { name: 'Relic r904', type: 'Clothing' } });
+    expect(r.made).toMatchObject({ by: m.id, name: m.name, skill: 'Artistry', material: { name: 'Relic r904', type: 'Clothing', value: 387 } });
     expect(r.text).toBe('');
-    expect(r.value).toBe(387);
+    expect(r.value).toBe(t.value); // D-1182: the ticket's value, the material's whole or shrunk
   });
 
   it('the relic call is given the crafter, one of its memories and the material, and asks the piece\'s art text', () => {

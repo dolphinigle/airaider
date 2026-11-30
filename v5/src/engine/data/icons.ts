@@ -40,7 +40,7 @@ export const ATTR_GLYPH: Record<string, string> = { STR: '💪', DEX: '🪶', IN
  * A lean's strength as a text glyph (the CLI; the GUI draws the E-0127 badges: a shield with a check, a three-quarter pie, a
  * two-fifths pie in a dashed ring). Shapes, not colours, so they read in greyscale: full, three-quarter, a quarter.
  */
-export const STRENGTH_GLYPH: Record<'guaranteed' | 'nearSure' | 'veryLikely' | 'likely' | 'probably' | 'maybe' | 'slight', string> = { guaranteed: '●', nearSure: '⦿', veryLikely: '◍', likely: '◉', probably: '◕', maybe: '◔', slight: '○' }; // D-1181: Slight (20%), the emptiest
+export const STRENGTH_GLYPH: Record<'guaranteed' | 'nearSure' | 'veryLikely' | 'likely' | 'probably' | 'maybe', string> = { guaranteed: '●', nearSure: '⦿', veryLikely: '◍', likely: '◉', probably: '◕', maybe: '◔' };
 /** A relic ticket's star (real: the relic's rarity) and a ticket with no leans. */
 export const BASE_GLYPH = '🏅';
 export const NO_LEANS_GLYPH = '🎲';

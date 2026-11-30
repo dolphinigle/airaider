@@ -271,6 +271,9 @@ export const SKILL_TYPE_LEANS: Record<SkillName, readonly RelicType[]> = {
   'Animal Handling': ['Clothing'], Survival: ['Clothing', 'Artwork'], Roguery: ['Baubles'], Intimidation: ['Metalwork'],
   Athletics: [], Leadership: [], Negotiation: [],
 };
+/** D-1182 (D-1103 point 720, the designer: "add a new bauble tyep: Material" "(its from Miners)"): a crafting skill's fixed subtype for a
+ *  Type: a Mining Artisan's Baubles relic is a Material (with the AI off too; the relic call is given it as its one kind). */
+export const SKILL_SUBTYPES: Partial<Record<SkillName, Partial<Record<RelicType, string>>>> = { Mining: { Baubles: 'Material' } };
 // ------------------------------------------------------------ needs and dreads (base.md)
 
 /** D-1103 points 531-542, 594 (D-1136): Quarters, the seventh need, what a merc keeps in its room (the Dormitory's): no ration, no unmet penalty. */

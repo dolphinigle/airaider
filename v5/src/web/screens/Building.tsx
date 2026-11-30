@@ -28,7 +28,7 @@ import type { ScreenProps } from './props';
 import './building.css';
 import './needs.css'; // the step bar (.nd-level), shared with the Needs screen's goods (D-1023)
 import { SkillIcon } from '../SkillIcon';
-import { craftPlan, craftWhy, effLevel, materialOpen } from '../../engine/index';
+import { carryText, craftPlan, craftWhy, effLevel, materialOpen } from '../../engine/index';
 import { combineView, combinatorOpen, decayRate, inventoryLine, starText, warehouseE, arsenalE, unlockedItems, BATTLE_ITEMS, SUPPLIES_NAME, activeNodes, toggleCap, toggleLevel, toggleShown, toggleText, toggleUnits, toggleWork } from '../../engine/index';
 import './inventory.css';
 
@@ -266,8 +266,8 @@ function NoticeRow({ what, now, list, send, stop, icon, cs }: { what: string; no
 function ArtisanPanel({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
   const p = craftPlan(s), [at, setAt] = useState<HTMLElement | null>(null);
   const picks = cs.filter(c => c.cmd.t === 'relicMaterial' && c.cmd.relic), empty = byId(cs, 'rmtx');
-  const pair = p.typeFrom === 'skill' && p.types.length > 1, shown = pair ? p.leans.filter(l => !(l.kind === 'Type' && !l.from)) : p.leans;
-  const typeLeans = pair ? p.leans.filter(l => l.kind === 'Type' && !l.from) : [];
+  const pair = p.typeFrom === 'skill' && p.types.length > 1, shown = pair ? p.leans.filter(l => l.kind !== 'Type') : p.leans;
+  const typeLeans = pair ? p.leans.filter(l => l.kind === 'Type') : [];
   return (
     <Panel title="The craft" icon="⚒️" testid="artisan-panel">
       <div className="bs-craft">
@@ -278,12 +278,11 @@ function ArtisanPanel({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send 
       <div className="bs-seekline" data-testid="craft-leans">
         <span className="bs-seekwhat">Next relic:</span>
         {shown.length || typeLeans.length ? <><LeanChips leans={shown} />{typeLeans.length > 0 && <span className="bs-oneof"><span className="note small">one of</span><LeanChips leans={typeLeans} /></span>}</> : <span className="bs-seeknow off">no leans yet</span>}
-        {p.leans.some(l => l.from === 'material') && <span className="note small">♻️ from the material</span>}
       </div>
       <div className="bs-seekline" data-testid="material-slot">
         <span className="bs-seekwhat">Material:</span>
         {!materialOpen(s) ? <span className="bs-seeknow off">opens at tier {P.relic.materialTier}: sacrifice a stock relic and the crafted one takes its value</span>
-          : p.material ? <b className="bs-seeknow" data-testid="material-now"><TypeIcon type={p.material.type} className="rl-hic" />{p.material.name}<StarRow n={p.material.star} size="xs" tip={false} /><ValueChip value={p.material.value} /><span className="note small">its value goes into the next relic; it is gone at End week</span></b>
+          : p.material ? <b className="bs-seeknow" data-testid="material-now"><TypeIcon type={p.material.type} className="rl-hic" />{p.material.name}<StarRow n={p.material.star} size="xs" tip={false} /><ValueChip value={p.material.value} /><span className="note small">it is gone at End week</span></b>
           : <span className="bs-seeknow off">empty: the next relic is at the lowest Value</span>}
         {materialOpen(s) && <span className="bs-seekbtns">
           {picks.length > 0 && <button type="button" className="btn small go" data-testid="material-pick" onClick={e => setAt(e.currentTarget)}>{p.material ? 'Change ▸' : 'Sacrifice a relic ▸'}</button>}
@@ -297,6 +296,7 @@ function ArtisanPanel({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send 
           <p className="note small">A held relic is taken off first (on the Relic menu).</p>
         </Popover>
       </div>
+      {p.carry && <p className="bs-carry" data-testid="material-carry">♻️ {carryText(p.carry)}</p>}{/* D-1182: what may carry, before the reveal */}
     </Panel>
   );
 }

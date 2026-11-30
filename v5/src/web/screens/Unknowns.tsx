@@ -10,7 +10,7 @@ import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import { ABILITY_WORDS, ATTRS } from '../../engine/data';
 import {
-  attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, joinBlock, manpowerFits, manpowerView, manpowerWarn, nextManpowerText, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
+  attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, joinBlock, manpowerFits, manpowerView, manpowerWarn, nextManpowerText, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue, ticketCarryText,
   attackOf, fighterView, greetingOf, improvisedText, styleText, ticketFrom, unitStar, wage, metLastWeek, metWeeksLeft, starColor,
 } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
@@ -39,6 +39,7 @@ function ShelfTicket({ t, no, rv, sell, rare, send }: { t: Ticket; no: number; r
       <TicketStar kind={t.kind} star={t.star} size="md" />
       <LeanChips leans={t.leans ?? []} />
       <span className="un-from" data-testid="ticket-from">Lv {t.level} · from {ticketFrom(t)}</span>
+      {t.made?.material && <span className="un-carry" data-testid="ticket-carry">♻️ {ticketCarryText(t)}</span>}{/* D-1182: what may carry from the material */}
       <span className="un-tfoot">
         <span data-testid={rv?.id ?? 'open-none'}><ChoiceBtn c={rv} send={send} kind="small go" why="Not now">Open</ChoiceBtn></span>
         {sell && <span className="un-sell" data-testid={sell.id}><IconBtn icon="💰" size="sm" c={sell} send={send} tip={[`Sell for 💰 ${price(sell)}`, 'its floor value']} /></span>}

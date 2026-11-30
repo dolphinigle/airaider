@@ -31,7 +31,7 @@ describe('X2: the one icon registry', () => {
       seen.set(g, n);
     }
   });
-  it('the strength glyphs are seven shapes (D-0946: Likely; D-1068: Very likely, Near sure; D-1181: Slight)', () => expect(new Set(Object.values(STRENGTH_GLYPH)).size).toBe(7));
+  it('the strength glyphs are six shapes (D-0946: Likely; D-1068: Very likely, Near sure)', () => expect(new Set(Object.values(STRENGTH_GLYPH)).size).toBe(6));
 });
 
 describe('X2: lean words for both UIs (D-0467: the facts beside the flavor)', () => {

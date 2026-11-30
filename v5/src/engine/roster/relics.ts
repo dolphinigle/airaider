@@ -15,7 +15,7 @@ import { RELIQUARY, holderOf, relicHolders, relicOf, relicWorks, thrallRelicsOpe
 import { pensOpen } from './captives';
 import { outsideValue, thingPrice, valueBonus, valueStar } from './value';
 import { roomEffectText, typeFit } from './index';
-import { madeText } from './artisan';
+import { carryOver, craftSubtype, madeText } from './artisan';
 
 /**
  * D-1179 (D-1103 point 703): where relics go, in plain words for both UIs: the Relic menu once the Reliquary stands (thralls from its
@@ -89,12 +89,17 @@ export function rollRelic(r: RngState, star: number, leans: readonly Lean[]): Pi
  * dealt from (D-1179: the Types the units without a relic want): its own Type when it is one of them, else the first.
  */
 export function newRelic(s: GameState, star: number, value: number, text: string, leans: readonly Lean[] = [], prefer: readonly RelicType[] = [], made?: RelicMade): Relic {
-  const id = newId(s, 'r'), rolled = rollRelic(s.rng, star, leans);
+  const id = newId(s, 'r'), base = rollRelic(s.rng, star, leans);
+  // D-1182 (D-1103 points 719, 721): a crafted relic's material may carry a quality and its Type over (s.rng, after the roll)
+  const { carried, ...rolled } = made?.material ? carryOver(s.rng, base, made.material) : { ...base, carried: undefined };
   const type = prefer.length && !prefer.includes(rolled.type) ? prefer[0]! : rolled.type;
   const lead = rolled.qualities.find(q => q.group === 'Style')?.value ?? rolled.qualities.find(q => q.group === 'Element')?.value ?? null;
-  const subtype = relicSubtype(s, id, type); // D-1178: the AI's relic call may pick another (text/ai.ts applyRelic)
-  // D-1181 `made`: a Reliquary relic's crafter and material (its text then '': the AI's relic call writes its lore, none with the AI off)
-  const relic: Relic = { id, name: relicName(s, id, type, lead, subtype), ...rolled, type, subtype, value: Math.round(value), holder: null, text, ...(made ? { made: { ...made } } : {}) };
+  // D-1178: the AI's relic call may pick another (text/ai.ts applyRelic); D-1182 (point 720): a Mining Artisan's Baubles is a Material, fixed
+  const subtype = craftSubtype(made, type) ?? relicSubtype(s, id, type);
+  // D-1181 `made`: a Reliquary relic's crafter and material (its text then '': the AI's relic call writes its lore, none with the AI off);
+  // D-1182: what carried from the material, stored
+  const mine = made ? { ...made, ...(carried ? { carried: { ...made.carried, ...carried } } : {}) } : undefined;
+  const relic: Relic = { id, name: relicName(s, id, type, lead, subtype), ...rolled, type, subtype, value: Math.round(value), holder: null, text, ...(mine ? { made: mine } : {}) };
   s.roster.relics.push(relic);
   relicRequest(s, relic);
   return relic;
