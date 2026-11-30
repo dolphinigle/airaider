@@ -1823,3 +1823,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 785. **The recruit keeps its ability call.** The designer, verbatim, after E-0421's recruit fold (better 8 of 10, but in about half of recruits the card's skill picks decide the fight call's deal): "ok nvm then let ability be separate calls. go ahead and fix the run and week start." So the recruit card and its ability call stay two calls, and the card keeps its picks; FT-058's recruit fold is closed.
 
 786. **Todo: save slots.** The designer's words are in FT-060 (the real game).
+
+787. **A unit's attack bar under its HP in quest fights.** The designer, verbatim: "the attack cooldown bar (how close to attacking) should show under hp bars in quests" So each unit in a quest fight shows a thin gold bar under its HP bar, filling to its next action on the fight's clock (the sim's own times: a unit's first action, `next` after each action, a knock back's or a rally's new time) and white when it acts; it clears when the fight ends (display only: web/stage actor.ts and stage.ts, a `time` beat; web/quest/beats.ts).

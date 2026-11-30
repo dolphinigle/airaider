@@ -357,6 +357,9 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
       case 'node': case 'speech': case 'depart': case 'board': break;
       case 'fightStart': {
         for (const u of e.units) { fight.max[u.id] = u.maxHp; fight.cd[u.id] = u.cooldown; fight.ability[u.id] = u.side === 'merc' ? u.ability : foeById.get(u.id)?.ability; if (u.hp <= 0) fight.dead.add(u.id); }
+        // D-1103 point 787: each unit's attack bar under its HP, filling to its first action on the fight clock
+        S({ t: 'time', at: 0, reset: true });
+        for (const u of e.units) if (u.hp > 0) S({ t: 'status', actor: u.id, set: {}, ready: u.first, cd: u.cooldown });
         if (!gated) { U({ t: 'gate', label: node.kind === 'fight' && node.boss ? 'Face the boss ▸' : 'Fight ▸' }); gated = true; }
         U({ t: 'fight', on: true });
         log(e.text);
@@ -378,6 +381,7 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
           break;
         }
         if (fight.dead.has(e.unit)) break;
+        S({ t: 'time', at: e.at }); // D-1103 point 787: the clock reaches this action, so its bar is full as it acts
         const counter = e.kind === 'counter', merc = e.side === 'merc';
         const hits = e.hits.filter(h => h.to !== e.unit && !h.tags.includes('thorns') && !fight.dead.has(h.to));
         const thorns = e.hits.filter(h => h.to === e.unit || h.tags.includes('thorns'));
@@ -413,7 +417,9 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
           if (h) { wardShown = true; const by = Object.keys(pack).find(u => pack[u] === ward.id); showItem(h.to, ward.id, 'ward', passiveNote(ward), itemMoment(ward.id, by ? nameOf(by) : '')); }
         }
         for (const h of thorns) { if (shown(h.amount)) { S({ t: 'status', actor: e.unit, set: {}, hp: round(h.hp) }); U({ t: 'pop', actor: e.unit, text: `−${shown(h.amount)} Thorns`, tone: 'bad' }); } }
+        if (e.kind !== 'counter') S({ t: 'status', actor: e.unit, set: {}, ready: e.next }); // the bar starts again to its next action
         for (const x of e.help) {
+          if (x.kind === 'push' || x.kind === 'rally') S({ t: 'status', actor: x.to, set: {}, ready: x.next }); // a knock back or a rally moves its bar
           if (x.kind === 'heal') { S({ t: 'status', actor: x.to, set: {}, hp: round(x.hp) }); if (shown(x.amount)) U({ t: 'pop', actor: x.to, text: `+${shown(x.amount)}`, tone: 'heal' }); }
           else if (x.kind === 'ward' && shown(x.amount)) U({ t: 'pop', actor: x.to, text: `🛡 ${shown(x.amount)}`, tone: 'ward' });
           if (x.kind === 'ward') S({ t: 'status', actor: x.to, set: {}, shield: round(x.amount) }); // D-1103 point 780: the shield on its bar
@@ -506,7 +512,7 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
       default: if ('text' in e) log((e as { text: string }).text);
     }
   }
-  if (node.kind === 'fight') for (const id of run.squad) S({ t: 'status', actor: id, set: {}, shield: 0 }); // D-1103 point 780: a shield ends with its fight
+  if (node.kind === 'fight') for (const id of run.squad) S({ t: 'status', actor: id, set: {}, shield: 0, ready: null }); // point 787: and the attack bar // D-1103 point 780: a shield ends with its fight
   // the tail, before the quest's end: the hoard's loot (its gold and every piece, out of the opened hoard), then the words after the node
   const end = items.findIndex(x => 'ui' in x && x.ui.t === 'end'), tail = end < 0 ? [] : items.splice(end);
   if (node.kind === 'treasure') {

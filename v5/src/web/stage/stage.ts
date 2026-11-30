@@ -33,12 +33,14 @@ export type StageBeat =
   | { t: 'curio'; curio: string | null; state?: 'closed' | 'open'; x?: number; scale?: number; move?: number; add?: boolean }
   | { t: 'check'; actor: string; pass: boolean; impact?: WorkMaterial | 'none'; word?: string } // the checker steps up, works, the curio opens or holds
   | ({ t: 'attack' } & AttackSpec)                                      // one fight action (beat.ts)
-  | { t: 'status'; actor: string; set: Partial<Status>; hp?: number; dead?: boolean; shield?: number } // dead false: stands again (a downed merc at the next node, D-1116)
+  | { t: 'status'; actor: string; set: Partial<Status>; hp?: number; dead?: boolean; shield?: number; ready?: number | null; cd?: number } // dead false: stands again (a downed merc at the next node, D-1116)
   | { t: 'say'; actor: string; text: string; ms?: number; wait?: boolean }
   | { t: 'item'; actor: string; look: 'heal' | 'rise' | 'buff' | 'ward' | 'bomb'; el?: string } // D-1119: a battle item takes effect on its carrier
   | { t: 'hour'; hour: number; ms?: number }                            // the light shifts (gently, room to room: point 289)
   | { t: 'weather'; weather: string }
-  | { t: 'wait'; ms: number };
+  | { t: 'wait'; ms: number }
+  | { t: 'time'; at: number; reset?: boolean } // D-1103 point 787: the fight clock moves on to this fight second (reset: a fight starts)
+  ;
 export interface StageOptions { quality?: Quality; onSound?: SoundHook; onCue?: (name: string, data: any) => void; assetBase?: string; hud?: boolean }
 export interface StageStats { fps: number; frameMs: number; drawMs: number; parts: number }
 
@@ -48,7 +50,7 @@ export class Stage implements BeatHost {
   readonly cv: HTMLCanvasElement; readonly ctx: CanvasRenderingContext2D;
   quality: Quality; q: QualitySpec; fx: FX; gy = GY;
   // the camera and the clock (BeatHost)
-  stop = 0; shakeA = 0; push: BeatHost['push'] = null; whiteA = 0; slow = 0; speed = 1; paused = false;
+  clock = 0; clockTo = 0; stop = 0; shakeA = 0; push: BeatHost['push'] = null; whiteA = 0; slow = 0; speed = 1; paused = false;
   hud: boolean;
   /** measuring only: read a pixel after each draw, so the frame time includes the canvas's rasterizing (off in play) */
   flush = false;
@@ -157,13 +159,14 @@ export class Stage implements BeatHost {
         return done(() => { const set = (a: CurioArt): void => { this.curio = new CurioOnStage(a, W * (b.x ?? 0.78), b.scale ?? 1); if (b.state === 'open') { this.curio.state = 'open'; this.curio.aura = false; } }; if (art) set(art); else void p.then(set); }, p); }
       case 'check': return this.checkRunner(b);
       case 'attack': return this.attackRunner(b);
-      case 'status': return done(() => { const a = this.actors.get(b.actor); if (!a) return; Object.assign(a.st, b.set); if (b.set.dot !== undefined && b.set.dot) a.st.dot = elementOf(b.set.dot); if (b.set.glow) a.st.glow = elementOf(b.set.glow); if (b.hp !== undefined && a.bars) a.bars.hp = b.hp; if (b.shield !== undefined && a.bars) a.bars.shield = b.shield; if (b.dead) { a.dead = true; a.force = a.has('corpse') ? 'corpse' : 'hurt'; } else if (b.dead === false && a.dead) { a.dead = false; a.force = null; a.alpha = 1; } });
+      case 'status': return done(() => { const a = this.actors.get(b.actor); if (!a) return; Object.assign(a.st, b.set); if (b.set.dot !== undefined && b.set.dot) a.st.dot = elementOf(b.set.dot); if (b.set.glow) a.st.glow = elementOf(b.set.glow); if (b.hp !== undefined && a.bars) a.bars.hp = b.hp; if (b.shield !== undefined && a.bars) a.bars.shield = b.shield; if (b.ready !== undefined && a.bars) a.bars.ready = b.ready ?? undefined; if (b.cd !== undefined && a.bars) a.bars.cd = b.cd; if (b.dead) { a.dead = true; a.force = a.has('corpse') ? 'corpse' : 'hurt'; } else if (b.dead === false && a.dead) { a.dead = false; a.force = null; a.alpha = 1; } });
       case 'say': { const a = this.actors.get(b.actor), ms = b.ms ?? 1800; if (a) a.say = { text: b.text, age: 0, life: ms / 1000 };
         if (!b.wait) return done(() => {});
         let t = 0; const r: Runner = { done: false, step: (dt) => { t += dt * 1000; if (t >= ms) r.done = true; }, finish: () => { if (a) a.say = null; r.done = true; } }; return r; }
       case 'item': return done(() => { const a = this.actors.get(b.actor); if (!a) return; const F = a.fr(), c = a.P(F.points.chest), g = a.P(F.points.ground); this.fx.boon(b.look, c[0], c[1], g[1], a.figH(), elementOf(b.el)); });
       case 'hour': return done(() => this.setHour(b.hour, b.ms ?? 1500));
       case 'weather': return done(() => this.setWeather(b.weather));
+      case 'time': return done(() => { if (b.reset) this.clock = this.clockTo = b.at; else this.clockTo = Math.max(this.clockTo, b.at); });
       case 'wait': { let t = 0; const r: Runner = { done: false, step: (dt) => { t += dt * 1000; if (t >= b.ms) r.done = true; }, finish: () => { r.done = true; } }; return r; }
     }
   }
@@ -340,6 +343,7 @@ export class Stage implements BeatHost {
     if (this.room) { this.room.em ??= Particles.emitters(this.room.sources, { rate: this.q.particles }); this.room.em.step(dt); }
     this.curio?.step(dt, this.q);
     for (const cu of this.extras.values()) cu.step(dt, this.q);
+    this.clock += (this.clockTo - this.clock) * Math.min(1, dt * 4); // D-1103 point 787: the shown fight clock eases to the action's second
     if (this.stop > 0) { this.stop -= dt * 1000; return; } // hit-stop: the world stands still a moment
     this.advance(dt);
     if (this.beat) { this.beat.step(dt * 1000); if (this.beat.done) this.beat = null; }
@@ -383,7 +387,7 @@ export class Stage implements BeatHost {
     logical(); this.wx.draw(c, look.front, q, L.dark);
     if (look.flash && cover !== 'indoor' && this.wx.flash > 0) { c.fillStyle = `rgba(230,236,255,${(cover === 'outdoor' ? 0.32 : 0.2) * this.wx.flash})`; c.fillRect(0, 0, W, H); }
     c.setTransform(s * Z, 0, 0, s * Z, this.ox, this.oy);
-    if (this.hud) for (const u of units) u.drawHud(c);
+    if (this.hud) for (const u of units) u.drawHud(c, this.clock);
     this.fx.drawTexts(c);
     c.restore();
     if (this.whiteA > 0) { c.setTransform(1, 0, 0, 1, 0, 0); c.globalCompositeOperation = 'lighter'; c.globalAlpha = this.whiteA; c.fillStyle = '#ffffff'; c.fillRect(0, 0, this.cv.width, this.cv.height); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over'; }
