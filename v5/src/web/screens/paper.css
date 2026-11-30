@@ -49,7 +49,11 @@
 .pp2 .pp-ahead { margin: var(--s2) 0; }
 .pp2 .ahead { margin: 0; }
 .pp2 .ahead-cell { min-height: 64px; }
-.pp-pagebar { margin-bottom: var(--s3); }
+.pp-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 300px); gap: var(--s3); align-items: start; } /* D-1103 point 777: one page, the world small */
+.pp-side { gap: var(--s2); font-size: var(--t-sm); }
+.pp-side .pp-card { padding: var(--s2); }
+.pp-side .pp-ch { font-size: var(--t-md); }
+@media (max-width: 900px) { .pp-cols { grid-template-columns: minmax(0, 1fr); } }
 .pp-body { display: grid; gap: var(--s3); min-width: 0; }
 .pp-card { display: grid; gap: var(--s2); align-content: start; min-width: 0; padding: var(--s2) var(--s3) var(--s3); border: 2px solid var(--edge); border-top-width: 5px; border-radius: var(--r-lg);
   background: var(--card); color: var(--ink); box-shadow: var(--sh1); animation: wr-in .4s var(--ease) both; animation-delay: calc(var(--i, 0) * 90ms); }
@@ -88,8 +92,6 @@
 .pp-mline { margin: 0; font: 600 var(--t-md)/1.35 var(--body); }
 .pp2 .says { margin: 0; }
 /* the World and Company pages: their cards side by side on a wide screen (one view), stacked on a phone */
-.pp-body[data-page="world"], .pp-body[data-page="company"] { grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); align-items: start; }
-.pp-body[data-page="company"] .pp-tiles { grid-template-columns: 1fr; }
 .pp-moment .msc { max-width: 100%; }
 @media (prefers-reduced-motion: reduce) { .pp-card { animation: none !important; } }
 @media (max-width: 700px) {

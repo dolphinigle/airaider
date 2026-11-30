@@ -68,7 +68,7 @@ const facts = (page, sel) => page.evaluate(s => {
 }, sel);
 const PAIR = '[data-testid="paper-moment-scene"]', SOLO = '[data-testid="paper-solo-scene"]';
 /** D-1187: the paper's pages (Front page, World, Company): open one by its tab. */
-const tab = async (page, key) => { await page.locator(`[data-testid="pp-tab"][data-tab="${key}"]`).click(); await page.waitForTimeout(200); };
+const tab = async (page, key) => { void key; await page.waitForTimeout(50); }; // D-1103 point 777: one page, no tabs
 
 // 0. the strip of the coming 12 weeks
 const game = JSON.parse(save);

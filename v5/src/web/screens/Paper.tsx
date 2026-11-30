@@ -1,7 +1,7 @@
 // D-1126: the week's paper, the Conditions panel and the calendar. D-1187: the paper gamified as the week report was (D-1184). Each reads the
 // engine's views only (paperView, conditions, yearView); the CLI prints the same reads (paperLines, conditionLines, calendarLines).
 
-import { useState, type CSSProperties } from 'react';
+import type { CSSProperties } from 'react';
 import { aheadView, conditions, effectText, eventBanner, nextThreat, paperView, yearView, type AheadCell, type ConditionView } from '../../engine/index';
 import { ScreenHead, eventPath } from './common';
 import type { ScreenProps } from './props';
@@ -17,10 +17,9 @@ import './results.css';
 import './paper.css';
 
 const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
-
-/** D-1187 (D-1103 point 764): the paper's pages (ui-language.md section 11 rule 8): the front page (the headlines as cards, the news),
+/** D-1187 (D-1103 point 764), D-1103 point 777: one page: the front page (the headlines as cards, the news) and the company (the moment
+ *  of the week, the notices) in the main column, the world (the conditions in force, what is coming, abroad) small beside it. */
  *  the world (the conditions in force, what is coming, abroad) and the company (the moment of the week, the notices). */
-type PaperPage = 'front' | 'world' | 'company';
 const ICON_OF = (x: { good?: boolean }): string => (x.good === false ? '⚠️' : '✨');
 /** A face opens its unit's card, on a click and a right-click (the report's way). */
 const cardPress = (open: () => void) => ({ style: { cursor: 'pointer' }, onClick: open, onContextMenu: (e: { preventDefault: () => void }) => { e.preventDefault(); open(); } });
@@ -33,15 +32,9 @@ const cardPress = (open: () => void) => ({ style: { cursor: 'pointer' }, onClick
  */
 export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
   const v = paperView(s), speed = prefs.speed, banner = eventBanner(s);
-  const [page, setPage] = useState<PaperPage>('front');
   // D-1147: a moment's units for its scene (a merc who has since left has no sprite: the line alone stands)
   const units = (ids: string[] | undefined): Merc[] => (ids ?? []).map(id => unitById(s, id)).filter((m): m is Merc => !!m);
   const pair = v.moment && v.moment.ids.length === 2 ? units(v.moment.ids) : [];
-  const pages: { key: PaperPage; icon: string; label: string; count: number; warn?: boolean }[] = [
-    { key: 'front', icon: '📰', label: 'Front page', count: v.front.length + v.news.length + (v.review ? 1 : 0), warn: v.front.some(f => f.good === false) },
-    { key: 'world', icon: '🌍', label: 'World', count: v.thisWeek.length + v.coming.length + v.abroad.length, warn: v.thisWeek.some(c => !c.good) },
-    { key: 'company', icon: '🏰', label: 'Company', count: (v.moment ? 1 : 0) + v.notices.length },
-  ];
   let i = 0; // the cards' order of entry (--i)
   const at = (): CSSProperties => ({ '--i': i++ } as CSSProperties);
   return (
@@ -50,15 +43,11 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
       <div className="pp-ahead" data-testid="paper-ahead">{/* D-1147 (D-1103 point 618): the paper starts with the coming 12 weeks, drawn */}
         <AheadStrip cells={aheadView(s)} />
       </div>
-      <div className="wr-pagebar pp-pagebar">
-        <span className="wr-pages" role="tablist">{pages.map(p => (
-          <button key={p.key} type="button" role="tab" aria-selected={p.key === page} className={`wr-page${p.key === page ? ' on' : ''}${p.warn ? ' warn' : ''}`} data-testid="pp-tab" data-tab={p.key} onClick={() => setPage(p.key)}>
-            <span className="wr-pgic" aria-hidden="true">{p.icon}</span><span className="wr-pglab">{p.label}</span>{p.count > 0 && <b className="wr-pgn">{p.count}</b>}
-          </button>
-        ))}</span>
-      </div>
-      <div className="pp-body" key={page} data-page={page}>
-        {page === 'front' && <>
+      {/* D-1103 point 777 ("TABS in front paper is bad. can you make them not tabs if possible? just make world small or something"): one page,
+          the front page and the company in the main column, the world small beside it */}
+      <div className="pp-cols">
+      <div className="pp-body pp-main" data-page="front">
+        {<>
           {v.review && <div className="pp-card pp-review" data-testid="paper-review" data-card="review" style={at()}>
             <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">🎉</span>Year {v.review.year} in review</h3>
             {v.review.lines.length ? <ul className="pp-rows">{v.review.lines.map((l, k) => <li key={k} className="pp-row"><span className="pp-line">{l}</span></li>)}</ul> : <p className="note">A quiet year.</p>}
@@ -91,27 +80,7 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
             })}</ul>
           </div>}
         </>}
-        {page === 'world' && <>
-          <div className="pp-card pp-conds" data-testid="paper-week" data-card="week" style={at()}>
-            <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">⚖️</span>This week<b className="pp-n">{v.thisWeek.length}</b></h3>
-            {v.thisWeek.length ? <ul className="pp-rows">{v.thisWeek.map((c, k) => <CondRow2 key={k} s={s} c={c} />)}</ul> : <p className="note">No conditions in force.</p>}
-          </div>
-          <div className="pp-card" data-testid="paper-coming-card" data-card="coming" style={at()}>
-            <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">🔮</span>Coming up<b className="pp-n">{v.coming.length}</b></h3>
-            {v.coming.length ? <ul className="pp-rows pp-coming" data-testid="paper-coming">{v.coming.map((c, k) => (
-              <li key={k} className={`pp-row${c.bad ? ' bad' : ''}`}>
-                <span className="pp-when"><b>W{c.week}</b><span>{c.in === 1 ? 'next week' : `in ${c.in} wk`}</span></span>
-                <span className="pp-tic" aria-hidden="true">{AHEAD_ICON[c.kind] ?? (c.bad ? '⚠️' : '✨')}</span>
-                <span className="pp-tbody"><b className="pp-tt">{c.title}{c.star ? <span className="pp-star"> {STAR(c.star)}</span> : null}</b>{c.chips?.length ? <Chips chips={c.chips} /> : <span className="pp-line">{c.text}</span>}</span>
-              </li>
-            ))}</ul> : <p className="note">Nothing announced for the next weeks.</p>}
-          </div>
-          <div className="pp-card" data-testid="paper-abroad" data-card="abroad" style={at()}>
-            <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">🏳️</span>Abroad<b className="pp-n">{v.abroad.length}</b></h3>
-            {v.abroad.length ? <ul className="pp-rows">{v.abroad.map((a, k) => <li key={k} className="pp-row"><span className="pp-tic" aria-hidden="true">🏳️</span><span className="pp-line">{a}</span></li>)}</ul> : <p className="note">All quiet between the factions.</p>}
-          </div>
-        </>}
-        {page === 'company' && <>
+        {<>
           {v.moment && <div className="pp-card pp-moment" data-testid="paper-moment" data-card="moment" style={at()}>{/* D-1127 (point 492): the moment of the week */}
             <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">💬</span>Moment of the week<span className="pp-sub">{v.moment.names.join(' and ')}</span></h3>
             {pair.length === 2 && <MomentScene units={pair} good={v.moment.good} marks={PAIR_MARKS[v.moment.good ? 'good' : 'bad']} speed={speed} testid="paper-moment-scene" />}
@@ -123,6 +92,29 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
             {v.notices.length ? <ul className="pp-tiles">{v.notices.map((n, k) => <Notice key={k} s={s} n={n} />)}</ul> : <p className="note">Nothing new.</p>}
           </div>
         </>}
+      </div>
+      <aside className="pp-body pp-side" data-page="world" data-testid="paper-world">
+        {<>
+          {v.thisWeek.length > 0 && <div className="pp-card pp-conds" data-testid="paper-week" data-card="week" style={at()}>
+            <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">⚖️</span>This week<b className="pp-n">{v.thisWeek.length}</b></h3>
+            <ul className="pp-rows">{v.thisWeek.map((c, k) => <CondRow2 key={k} s={s} c={c} />)}</ul>
+          </div>}
+          <div className="pp-card" data-testid="paper-coming-card" data-card="coming" style={at()}>
+            <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">🔮</span>Coming up<b className="pp-n">{v.coming.length}</b></h3>
+            {v.coming.length ? <ul className="pp-rows pp-coming" data-testid="paper-coming">{v.coming.map((c, k) => (
+              <li key={k} className={`pp-row${c.bad ? ' bad' : ''}`}>
+                <span className="pp-when"><b>W{c.week}</b><span>{c.in === 1 ? 'next week' : `in ${c.in} wk`}</span></span>
+                <span className="pp-tic" aria-hidden="true">{AHEAD_ICON[c.kind] ?? (c.bad ? '⚠️' : '✨')}</span>
+                <span className="pp-tbody"><b className="pp-tt">{c.title}{c.star ? <span className="pp-star"> {STAR(c.star)}</span> : null}</b>{c.chips?.length ? <Chips chips={c.chips} /> : <span className="pp-line">{c.text}</span>}</span>
+              </li>
+            ))}</ul> : <p className="note">Nothing announced for the next weeks.</p>}
+          </div>
+          {v.abroad.length > 0 && <div className="pp-card" data-testid="paper-abroad" data-card="abroad" style={at()}>
+            <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">🏳️</span>Abroad<b className="pp-n">{v.abroad.length}</b></h3>
+            <ul className="pp-rows">{v.abroad.map((a, k) => <li key={k} className="pp-row"><span className="pp-tic" aria-hidden="true">🏳️</span><span className="pp-line">{a}</span></li>)}</ul>
+          </div>}
+        </>}
+      </aside>
       </div>
     </section>
   );

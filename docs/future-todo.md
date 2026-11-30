@@ -485,3 +485,21 @@ The designer, verbatim: "pls add todo: character names havent been designe/worke
 **Status:** later, closer to the real game (D-1103 point 741) · **Reported:** 2026-11-30
 
 The designer, verbatim: "for LATER when we design SPRITES in general, both for enemies and allies, need to have HAIKU draw the head/foot lines for each sprites, so theyre aligned properly also need to change the prompt so height no longer derived from the head line thing we had, and instead ask haiku to name for each sprite. this is ideally done in the same prompt that asks haiku to look at the sprites and assign particle locations too. also asking haiku if the character is X meters tall what the sprite size should be. but yea for later closer to the real game". So when sprites are designed for the real game (allies and enemies alike), one Haiku call per sprite sheet reads: the head and foot lines of every frame (so frames align), the particle locations (as today's sheet read), and the height, asked directly ("if the character is X meters tall, what should the sprite's size be") instead of derived from the head line.
+
+## FT-055 — Building art shows its tier at a glance
+
+**Status:** open (D-1103 point 778) · **Reported:** 2026-11-30
+
+The designer, verbatim: "add todo: (1) building images should make it clear at a glance which tier it is, e.g., t1 is wooden, t2 is brick colored, etc." So each tier of a building's picture reads as that tier by its material and colour (T1 wood, T2 brick, then stone, then the grand one), the same ladder across every building.
+
+## FT-056 — Research becomes a build menu; upgrades live in each building
+
+**Status:** open (D-1103 point 778) · **Reported:** 2026-11-30
+
+The designer, verbatim: "(2) research menu needs to be reworked completely, specifically the buildings should instead be shown in the build menu, i.e., choosing "which building you want to build?" and it should immediately cost both prestige and the building cost. the upgrades should be found in each individual buildings. best if can be gamified so each building isnt scrolling either, atm its way too scrolley" So: no separate research step; a build menu lists the buildings and one purchase pays both the Prestige and the building's cost; each building's upgrades sit on that building's own screen, gamified and fitting one view (ui-language.md section 11, rule 8).
+
+## FT-057 — Construction is animated
+
+**Status:** open, the real game (D-1103 point 779; v5 if cheap) · **Reported:** 2026-11-30
+
+The designer, verbatim: "add todo for real game, construction should be animated (if you can do in v5 too would be nice), .e.g construct then celebrate with sound or somthg" So building (and raising a tier) plays a short construction animation on the base, then a celebration with a sound.

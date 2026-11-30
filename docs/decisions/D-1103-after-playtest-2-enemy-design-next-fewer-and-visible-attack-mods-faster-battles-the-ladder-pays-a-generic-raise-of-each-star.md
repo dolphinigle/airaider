@@ -1803,3 +1803,9 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 775. **Captive to thrall in the Training Pit, with the Obedience lesson; captive to merc likewise, over weeks.** The designer, verbatim: "its very unclear to new players how to upgrade captive into thrall" Then: "captive -> thrall conversion should work like this now with the new obedience change -- it is done in Training Pit -- when training obedience, there should be an option to ALSO convert it to thrall in thes ame training." Then: "captive -> merc is done similarly, but instead of taking only 1 week, it takes variable week according to the old formula."
 
 776. **Captive conversion needs no upgrade.** The designer, verbatim: "for captive conversion remove the upgrade required for it" So the Training Pit's conversion options (point 775) are open from its build; the upgrade that gated the old conversion goes (built with point 775).
+
+777. **The paper is one page.** The designer, verbatim: "TABS in front paper is bad. can you make them not tabs if possible? just make world small or something" So D-1187's three tabs go: the front page (headlines, news) and the company (the moment, the notices) in the main column, the world (this week, coming up, abroad) as a small column beside it (stacked under on a phone), its empty boxes hidden.
+
+778. **Todos: tier at a glance in the art; research as a build menu.** The designer's words are in FT-055 and FT-056.
+
+779. **Todo: construction animated.** The designer's words are in FT-057 (the real game; v5 if cheap).
