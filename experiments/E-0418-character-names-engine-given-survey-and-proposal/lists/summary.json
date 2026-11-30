@@ -1,13 +1,13 @@
 {
- "total": 56181,
+ "total": 52697,
  "rows": [
   {
    "id": "northern-nordic-men",
    "race": "northern",
    "strand": "nordic",
    "kind": "men",
-   "n": 1472,
-   "raw": 2197,
+   "n": 1594,
+   "raw": 2611,
    "sources": [
     "wikt:Norwegian_male_given_names",
     "wikt:Swedish_male_given_names",
@@ -15,7 +15,11 @@
     "wikt:Icelandic_male_given_names",
     "wikt:Old_Norse_male_given_names",
     "wd:given-icelandic:m",
-    "wd:given-oldnorse:m"
+    "wd:given-oldnorse:m",
+    "wd:given-norwegian:m",
+    "wd:given-swedish:m",
+    "wd:given-danish:m",
+    "wd:given-faroese:m"
    ]
   },
   {
@@ -23,8 +27,8 @@
    "race": "northern",
    "strand": "nordic",
    "kind": "women",
-   "n": 1007,
-   "raw": 1711,
+   "n": 988,
+   "raw": 1965,
    "sources": [
     "wikt:Norwegian_female_given_names",
     "wikt:Swedish_female_given_names",
@@ -32,7 +36,11 @@
     "wikt:Icelandic_female_given_names",
     "wikt:Old_Norse_female_given_names",
     "wd:given-icelandic:f",
-    "wd:given-oldnorse:f"
+    "wd:given-oldnorse:f",
+    "wd:given-norwegian:f",
+    "wd:given-swedish:f",
+    "wd:given-danish:f",
+    "wd:given-faroese:f"
    ]
   },
   {
@@ -40,12 +48,15 @@
    "race": "northern",
    "strand": "nordic",
    "kind": "family",
-   "n": 624,
-   "raw": 736,
+   "n": 2701,
+   "raw": 3160,
    "sources": [
     "wikt:Norwegian_surnames",
     "wikt:Swedish_surnames",
-    "wikt:Danish_surnames"
+    "wikt:Danish_surnames",
+    "wd:family-norwegian",
+    "wd:family-swedish",
+    "wd:family-danish"
    ]
   },
   {
@@ -53,8 +64,8 @@
    "race": "northern",
    "strand": "slavic",
    "kind": "men",
-   "n": 1609,
-   "raw": 2475,
+   "n": 480,
+   "raw": 2744,
    "sources": [
     "wikt:Polish_male_given_names",
     "wikt:Czech_male_given_names",
@@ -65,7 +76,15 @@
     "wd:given-russian:m",
     "wd:given-ukrainian:m",
     "wd:given-bulgarian:m",
-    "wd:given-belarusian:m"
+    "wd:given-belarusian:m",
+    "wd:given-polish:m",
+    "wd:given-czech:m",
+    "wd:given-slovak:m",
+    "wd:given-slovene:m",
+    "wd:given-serbian:m",
+    "wd:given-croatian:m",
+    "wd:given-serbocroatian:m",
+    "wd:given-macedonian:m"
    ]
   },
   {
@@ -73,8 +92,8 @@
    "race": "northern",
    "strand": "slavic",
    "kind": "women",
-   "n": 1211,
-   "raw": 1655,
+   "n": 455,
+   "raw": 2344,
    "sources": [
     "wikt:Polish_female_given_names",
     "wikt:Czech_female_given_names",
@@ -85,7 +104,15 @@
     "wd:given-russian:f",
     "wd:given-ukrainian:f",
     "wd:given-bulgarian:f",
-    "wd:given-belarusian:f"
+    "wd:given-belarusian:f",
+    "wd:given-polish:f",
+    "wd:given-czech:f",
+    "wd:given-slovak:f",
+    "wd:given-slovene:f",
+    "wd:given-serbian:f",
+    "wd:given-croatian:f",
+    "wd:given-serbocroatian:f",
+    "wd:given-macedonian:f"
    ]
   },
   {
@@ -93,8 +120,8 @@
    "race": "northern",
    "strand": "slavic",
    "kind": "family",
-   "n": 5895,
-   "raw": 7863,
+   "n": 5290,
+   "raw": 7176,
    "sources": [
     "wikt:Polish_surnames@3000",
     "wikt:Czech_surnames@2500",
@@ -108,7 +135,7 @@
    "race": "western",
    "strand": "castle",
    "kind": "men",
-   "n": 773,
+   "n": 774,
    "raw": 1227,
    "sources": [
     "wikt:Old_English_male_given_names",
@@ -124,7 +151,7 @@
    "race": "western",
    "strand": "castle",
    "kind": "women",
-   "n": 234,
+   "n": 211,
    "raw": 347,
    "sources": [
     "wikt:Old_English_female_given_names",
@@ -140,7 +167,7 @@
    "race": "western",
    "strand": "castle",
    "kind": "family",
-   "n": 2144,
+   "n": 2127,
    "raw": 2263,
    "sources": [
     "wikt:English_surnames_from_Old_English",
@@ -154,8 +181,8 @@
    "race": "western",
    "strand": "romangreek",
    "kind": "men",
-   "n": 1060,
-   "raw": 1798,
+   "n": 985,
+   "raw": 1793,
    "sources": [
     "wikt:Latin_male_given_names",
     "wikt:Ancient_Greek_male_given_names",
@@ -182,7 +209,7 @@
    "race": "western",
    "strand": "romangreek",
    "kind": "family",
-   "n": 1150,
+   "n": 1125,
    "raw": 1401,
    "sources": [
     "wikt:Latin_cognomina",
@@ -195,10 +222,11 @@
    "race": "eastern",
    "strand": "japanese",
    "kind": "men",
-   "n": 2427,
-   "raw": 3045,
+   "n": 2887,
+   "raw": 3925,
    "sources": [
-    "wd:given-japanese:m"
+    "wd:given-japanese:m",
+    "ext:sterpe-male"
    ]
   },
   {
@@ -206,10 +234,11 @@
    "race": "eastern",
    "strand": "japanese",
    "kind": "women",
-   "n": 605,
-   "raw": 738,
+   "n": 1654,
+   "raw": 2375,
    "sources": [
-    "wd:given-japanese:f"
+    "wd:given-japanese:f",
+    "ext:sterpe-female"
    ]
   },
   {
@@ -217,10 +246,11 @@
    "race": "eastern",
    "strand": "japanese",
    "kind": "family",
-   "n": 11707,
-   "raw": 12154,
+   "n": 11864,
+   "raw": 12475,
    "sources": [
-    "wd:family-japanese"
+    "wd:family-japanese",
+    "ext:sterpe-surnames"
    ]
   },
   {
@@ -228,7 +258,7 @@
    "race": "eastern",
    "strand": "chinese",
    "kind": "men",
-   "n": 3419,
+   "n": 3412,
    "raw": 3616,
    "sources": [
     "wd:given-chinese:m",
@@ -240,7 +270,7 @@
    "race": "eastern",
    "strand": "chinese",
    "kind": "women",
-   "n": 3151,
+   "n": 3123,
    "raw": 3395,
    "sources": [
     "wd:given-chinese:f",
@@ -252,7 +282,7 @@
    "race": "eastern",
    "strand": "chinese",
    "kind": "family",
-   "n": 283,
+   "n": 282,
    "raw": 398,
    "sources": [
     "wd:family-chinese"
@@ -263,7 +293,7 @@
    "race": "eastern",
    "strand": "korean",
    "kind": "men",
-   "n": 2744,
+   "n": 2737,
    "raw": 2983,
    "sources": [
     "wd:given-korean:m"
@@ -274,7 +304,7 @@
    "race": "eastern",
    "strand": "korean",
    "kind": "women",
-   "n": 608,
+   "n": 591,
    "raw": 689,
    "sources": [
     "wd:given-korean:f"
@@ -296,7 +326,7 @@
    "race": "southern",
    "strand": "persian",
    "kind": "men",
-   "n": 198,
+   "n": 109,
    "raw": 450,
    "sources": [
     "wd:given-persian:m",
@@ -310,7 +340,7 @@
    "race": "southern",
    "strand": "persian",
    "kind": "women",
-   "n": 182,
+   "n": 111,
    "raw": 279,
    "sources": [
     "wd:given-persian:f",
@@ -324,8 +354,8 @@
    "race": "southern",
    "strand": "persian",
    "kind": "family",
-   "n": 1477,
-   "raw": 1729,
+   "n": 916,
+   "raw": 1728,
    "sources": [
     "wd:family-persian",
     "citfam:iran"
@@ -336,7 +366,7 @@
    "race": "southern",
    "strand": "polynesian",
    "kind": "men",
-   "n": 138,
+   "n": 45,
    "raw": 570,
    "sources": [
     "wikt:Hawaiian_male_given_names",
@@ -355,7 +385,7 @@
    "race": "southern",
    "strand": "polynesian",
    "kind": "women",
-   "n": 150,
+   "n": 60,
    "raw": 358,
    "sources": [
     "wikt:Hawaiian_female_given_names",
@@ -374,7 +404,7 @@
    "race": "southern",
    "strand": "polynesian",
    "kind": "family",
-   "n": 290,
+   "n": 230,
    "raw": 465,
    "sources": [
     "wikt:Hawaiian_surnames",
@@ -389,11 +419,12 @@
    "race": "wolfkin",
    "strand": "wolfkin",
    "kind": "men",
-   "n": 1179,
-   "raw": 3600,
+   "n": 248,
+   "raw": 3999,
    "sources": [
     "our drafts (seeds.mjs)",
-    "letter chain trained on them and 132 real names of a matching sound (wikt:Old_High_German_male_given_names, wikt:Old_Saxon_male_given_names, wikt:Gaulish_male_given_names, wikt:Gothic_male_given_names)"
+    "letter chain trained on them and 132 real names of a matching sound (wikt:Old_High_German_male_given_names, wikt:Old_Saxon_male_given_names, wikt:Gaulish_male_given_names, wikt:Gothic_male_given_names)",
+    "libtcod namegen set \"Norse male\" (jice_norse.cfg, BSD-3-Clause): 27 kept"
    ]
   },
   {
@@ -401,8 +432,8 @@
    "race": "wolfkin",
    "strand": "wolfkin",
    "kind": "women",
-   "n": 261,
-   "raw": 1812,
+   "n": 229,
+   "raw": 1813,
    "sources": [
     "our drafts (seeds.mjs)",
     "letter chain trained on them and 7 real names of a matching sound (wikt:Old_High_German_female_given_names)"
@@ -413,8 +444,8 @@
    "race": "catfolk",
    "strand": "catfolk",
    "kind": "men",
-   "n": 276,
-   "raw": 2891,
+   "n": 147,
+   "raw": 2893,
    "sources": [
     "our drafts (seeds.mjs)",
     "letter chain trained on them and 25 real names of a matching sound (wikt:Basque_male_given_names)"
@@ -425,8 +456,8 @@
    "race": "catfolk",
    "strand": "catfolk",
    "kind": "women",
-   "n": 352,
-   "raw": 3600,
+   "n": 248,
+   "raw": 4000,
    "sources": [
     "our drafts (seeds.mjs)",
     "letter chain trained on them and 13 real names of a matching sound (wikt:Basque_female_given_names)"
@@ -437,11 +468,12 @@
    "race": "elf",
    "strand": "elf",
    "kind": "men",
-   "n": 1149,
-   "raw": 3600,
+   "n": 482,
+   "raw": 4000,
    "sources": [
     "our drafts (seeds.mjs)",
-    "letter chain trained on them and 31 real names of a matching sound (wikt:Welsh_male_given_names)"
+    "letter chain trained on them and 31 real names of a matching sound (wikt:Welsh_male_given_names)",
+    "libtcod namegen set \"Fantasy male\" (jice_fantasy.cfg, BSD-3-Clause): 57 kept"
    ]
   },
   {
@@ -449,11 +481,12 @@
    "race": "elf",
    "strand": "elf",
    "kind": "women",
-   "n": 1152,
-   "raw": 3600,
+   "n": 438,
+   "raw": 3999,
    "sources": [
     "our drafts (seeds.mjs)",
-    "letter chain trained on them and 58 real names of a matching sound (wikt:Welsh_female_given_names, wikt:Breton_female_given_names, wikt:Cornish_female_given_names)"
+    "letter chain trained on them and 58 real names of a matching sound (wikt:Welsh_female_given_names, wikt:Breton_female_given_names, wikt:Cornish_female_given_names)",
+    "libtcod namegen set \"Fantasy female\" (jice_fantasy.cfg, BSD-3-Clause): 85 kept"
    ]
   },
   {
@@ -461,8 +494,8 @@
    "race": "dragonkin",
    "strand": "dragonkin",
    "kind": "men",
-   "n": 1190,
-   "raw": 3600,
+   "n": 500,
+   "raw": 4000,
    "sources": [
     "our drafts (seeds.mjs)",
     "letter chain trained on them"
@@ -473,8 +506,8 @@
    "race": "dragonkin",
    "strand": "dragonkin",
    "kind": "women",
-   "n": 771,
-   "raw": 3600,
+   "n": 494,
+   "raw": 4000,
    "sources": [
     "our drafts (seeds.mjs)",
     "letter chain trained on them"
@@ -485,8 +518,8 @@
    "race": "orc",
    "strand": "orc",
    "kind": "men",
-   "n": 832,
-   "raw": 3600,
+   "n": 498,
+   "raw": 3840,
    "sources": [
     "our drafts (seeds.mjs)",
     "letter chain trained on them"
@@ -497,8 +530,8 @@
    "race": "orc",
    "strand": "orc",
    "kind": "women",
-   "n": 470,
-   "raw": 3600,
+   "n": 465,
+   "raw": 4000,
    "sources": [
     "our drafts (seeds.mjs)",
     "letter chain trained on them"
@@ -531,10 +564,10 @@
    "race": "orc",
    "strand": "orc",
    "kind": "family",
-   "n": 819,
-   "raw": 928,
+   "n": 1026,
+   "raw": 1190,
    "sources": [
-    "compounds.mjs: 32 prefixes x 29 suffixes"
+    "compounds.mjs: 34 prefixes x 35 suffixes"
    ]
   },
   {
@@ -553,7 +586,7 @@
    "race": "catfolk",
    "strand": "catfolk",
    "kind": "family",
-   "n": 126,
+   "n": 125,
    "raw": 130,
    "sources": [
     "compounds.mjs: CATFOLK_HOUSES, one word each"
@@ -561,30 +594,39 @@
   }
  ],
  "reasons": {
-  "religious cue": 845,
-  "an English word": 711,
-  "international (an English given name)": 665,
-  "famous": 153,
-  "modern": 255,
-  "reads wrong": 745,
-  "too long": 15764,
-  "reads as the other gender": 1234,
-  "not one plain word": 285,
-  "hard start": 1258,
-  "too short": 14,
-  "in two strands": 1127,
-  "both genders": 504,
-  "a woman's form": 949,
-  "a neighbouring language's name": 99,
-  "not a Polynesian sound": 111,
-  "a human name": 744,
-  "another game's name (in Fort of Chains' lists)": 459,
-  "a place or a famous name": 31,
-  "off the race's voice": 7781,
+  "religious cue": 1315,
+  "international (an English given name)": 772,
+  "an English word": 755,
+  "famous": 226,
+  "modern": 365,
+  "too long": 15466,
+  "reads as the other gender": 1580,
+  "not one plain word": 508,
+  "hard start": 1320,
+  "a loan spelling": 134,
+  "reads wrong": 675,
+  "too short": 15,
+  "a brand or a place": 442,
+  "in two strands": 909,
+  "both genders": 674,
+  "in one source only": 2725,
+  "a woman's form": 921,
+  "a neighbouring language's name": 87,
+  "reads as a family name": 130,
+  "not of Persian make": 679,
+  "a Polynesian form of an English or Bible name": 251,
+  "not a Polynesian sound": 108,
+  "a human name": 718,
+  "another game's name (in Fort of Chains' lists)": 387,
+  "a place or a famous name": 24,
+  "off the race's voice": 12449,
+  "further from the drafts' sound (a syllable-set name)": 2471,
+  "clumsy (a letter-chain slip)": 952,
+  "further from the drafts' sound (past the cap)": 2042,
   "banned pair": 105,
-  "vowels run together": 9,
-  "doubled letter at the join": 129,
-  "consonant pile at the join": 33,
+  "vowels run together": 10,
+  "doubled letter at the join": 131,
+  "consonant pile at the join": 42,
   "another list has it": 1,
   "says it twice": 8
  }

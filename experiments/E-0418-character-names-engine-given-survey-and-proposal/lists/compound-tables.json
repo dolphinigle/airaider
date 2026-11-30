@@ -260,7 +260,9 @@
    "Gravel",
    "Hard",
    "Split",
-   "Torn"
+   "Torn",
+   "Granite",
+   "Boulder"
   ],
   "suffix": [
    "jaw",
@@ -291,7 +293,13 @@
    "knuckle",
    "shank",
    "club",
-   "hock"
+   "hock",
+   "basher",
+   "smasher",
+   "cutter",
+   "carver",
+   "masher",
+   "striker"
   ],
   "banned": [
    "Blackhand",
@@ -333,8 +341,8 @@
   ],
   "bannedWhy": "famous already (Blackhand, Bladefist, Doomhammer, Hellscream and Blackrock are World of Warcraft; Ironfist and Ironhide are Marvel and Transformers; Rockbiter is The Neverending Story; Warhammer is a brand), or English words that read wrong (Redneck, Backhand, Hardback, Bullhorn)",
   "means": "the clan: a hard thing, then a body part or a weapon",
-  "pairs": 928,
-  "kept": 819
+  "pairs": 1190,
+  "kept": 1026
  },
  "dragonkin": {
   "prefix": [

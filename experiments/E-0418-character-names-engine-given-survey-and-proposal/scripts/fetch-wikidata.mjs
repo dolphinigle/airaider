@@ -27,9 +27,13 @@ const LANGS = { japanese: 'Q5287', korean: 'Q9176', chinese: 'Q7850', persian: '
   icelandic: 'Q294', russian: 'Q7737', ukrainian: 'Q8798', bulgarian: 'Q7918', belarusian: 'Q9091', ancientgreek: 'Q35497', latin: 'Q397', oldenglish: 'Q42365', oldnorse: 'Q35505',
   welsh: 'Q9309', breton: 'Q12107', irish: 'Q9142', finnish: 'Q1412', estonian: 'Q9072', basque: 'Q8752', lithuanian: 'Q9083', latvian: 'Q9078',
   turkish: 'Q256', azerbaijani: 'Q9292', armenian: 'Q8785', hebrew: 'Q9288', arabic: 'Q13955' }; // the last five only mark names as not Persian
+// round 3: given names by language for the Nordic and Slavic strands (a strand's given name must be one of its languages' own)
+Object.assign(LANGS, { norwegian: 'Q9043', swedish: 'Q9027', danish: 'Q9035', faroese: 'Q25258', polish: 'Q809', czech: 'Q9056', slovak: 'Q9058', slovene: 'Q9063', serbian: 'Q9299', croatian: 'Q6654', serbocroatian: 'Q9301', macedonian: 'Q9296' });
 for (const [k, q] of Object.entries(LANGS)) await run('given-' + k, `SELECT DISTINCT ?l ?t WHERE { VALUES ?t { wd:Q12308941 wd:Q11879590 wd:Q3409032 } ?n wdt:P407 wd:${q}; wdt:P31 ?t; rdfs:label ?l. FILTER(LANG(?l)="en") }`);
 // family names by language
-const FAM = { japanese: 'Q5287', korean: 'Q9176', chinese: 'Q7850', greek: 'Q9129', persian: 'Q9168' };
+const FAM = { japanese: 'Q5287', korean: 'Q9176', chinese: 'Q7850', greek: 'Q9129', persian: 'Q9168',
+  // round 3: Scandinavian family names (the free stand-in for Fort of Chains' Nordic lists)
+  norwegian: 'Q9043', swedish: 'Q9027', danish: 'Q9035', icelandic: 'Q294' };
 for (const [k, q] of Object.entries(FAM)) await run('family-' + k, `SELECT DISTINCT ?l WHERE { ?n wdt:P407 wd:${q}. ?n wdt:P31 wd:Q101352. ?n rdfs:label ?l. FILTER(LANG(?l)="en") }`);
 // names actually borne by citizens of a country: given name (P735) with the bearer's sex (P21), and family name (P734)
 const CIT = { iran: 'Q794', samoa: 'Q683', tonga: 'Q678', tuvalu: 'Q672', cookislands: 'Q26988' };

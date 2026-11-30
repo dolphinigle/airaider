@@ -5,7 +5,7 @@ date: 2026-11-30
 status: done              # planned | running | done | abandoned
 type: research            # sim | playtest | lab | judge | research
 question: How do the best management games name their characters, and what engine-given name system should v5 use so that the AI never writes a name?
-verdict: Round 2 drafted, awaiting designer review. Real name lists as data (about 56,000 names from Wikidata and Wiktionary through the round-1 filters as a script), compound family names for wolfkin, elf, orc and dragonkin, quiet epithets; Fort of Chains builds elf and kobold family names from parts but its lists are GPLv3 and Elder Scrolls names, so they served only as a guide and a blocklist (names-proposal.html, lists/).
+verdict: Round 3 drafted, awaiting designer review; the final design (point 740). Every Fort of Chains list traced to its original source - most are another game's canon (the Elder Scrolls lore wiki) or carry no licence; the free ones are taken from the source (japanese-name-generator, MIT) and the rest replaced by free alternatives (Wikidata, libtcod BSD-3). Weak classes cut by rule; 52,697 names; rules in names-spec.md; round 2's three questions decided by Claude (point 739).
 decisions: []
 commit: 30963864f
 ---
@@ -156,6 +156,84 @@ Round 2 drafted, awaiting designer review: `names-proposal.html` (updated in pla
 
 The designer reads the page and samples the lists. Then: a decision record (names engine-given from these lists; the epithet rules), cuts from the sample read, and the build (lists into the engine as data; the recruit call stops writing names).
 
+## Round 3 (Fort of Chains' original sources; the final design; D-1103 points 738-740)
+
+### Question
+
+The designer, verbatim. Point 738: "ok i think in that case just look where fort of chains get their name lists are and see if we can get them from the original sources. pretty sure its from open source name list with free licenses." Point 739: "for those with nof ree licenses, find alternatives." (The name work is now left to us: round 2's three questions are ours to settle.) Point 740: "but do design it with the principle that it should be FINAL and usable in main game, even though we're going to recode it from scratch"; then "final means the name list and the system is good".
+
+So round 3 answers: where does each Fort of Chains list come from, under what licence, what may a closed commercial Steam game take, what free source replaces the rest, and are the lists and rules good enough to ship.
+
+### Setup
+
+- **Fort of Chains** (fresh clone of https://gitgud.io/darkofocdarko/fort-of-chains, master, 2026-11-30, outside the repo): every file header in `src/scripts/names/`, `namegen.js`, `project/twee/credits.twee` ("Unit names"), `README.md` (licence), and `docs/git/gitlog.txt` (its history before the 2021-05 history rewrite; a blobless clone for the history after). No commit message names a list's source; the Norse surname file has no header.
+- **Each original source's licence, read at the source:** the GitHub API and clones of lua-namegen, belfnames, fantasygen, japanese-name-generator, DnD-name-generator, TESGen, imsky/wordlists, Kroket93's repository (gone, 404) and libtcod (`LICENSE.txt`, `data/namegen/`); UESP's "Copyright and Ownership" page; Coats (2019) through its abstract and references; the Finnish names dataset on avoindata.fi. Ironsworn's name oracles (datasworn, CC BY 4.0) were checked as an alternative and fit none of our voices (Mesopotamian-sounding elves, Slavic real names for its wolf folk). fantasynamegenerators.com refuses automated reads; its policy is quoted from Fort of Chains' credits.
+- **Fetched** (`raw/`, not committed): the round-2 sources again; `scripts/fetch-r3.mjs` (japanese-name-generator's three files; libtcod's Fantasy, Norse, Celtic and dwarf sets and its licence); Wikidata given names in Norwegian, Swedish, Danish, Faroese, Polish, Czech, Slovak, Slovene, Serbian, Croatian, Serbo-Croatian and Macedonian, and family names in Norwegian, Swedish and Danish (CC0); Wiktionary's Hawaiian "from English" categories. `scripts/foc-names.mjs` rebuilds the other-games blocklist from Fort of Chains' whole-name lists plus lua-namegen's (57,328 names). `scripts/tcod-namegen.mjs` reads and runs libtcod's syllable sets.
+- **The licence table is data** (`scripts/foc-sources.mjs`): `lists-readme.mjs` writes it into `lists/README.md`, `embed-lists.mjs` into the page.
+- **Build:** `node scripts/build-lists.mjs` (seed 418, about 4 seconds on one core), then `lists-readme.mjs` and `embed-lists.mjs`. The page loaded headless at 1280 and 390 px: no script error, no sideways scroll.
+- **Spot-read:** 40 to 50 random names of every list, five times while tuning, and the Persian and Polynesian lists in full. Each weak class found was fixed as a rule (hand lists only where the class is small and was read in full).
+
+### Result
+
+**Where Fort of Chains' lists come from** (the full table with quotes: `lists/README.md`, "Round 3", and the page):
+
+| Fort of Chains list | Original source | Licence | Usable for us | Free alternative taken |
+|---|---|---|---|---|
+| Norse given names | Coats (2019) Nordic Twitter corpus, built on the Nordic statistics offices' name lists | none found for the list; the offices' data is open (Norway, Finland: CC BY 4.0) | no | Wiktionary and Wikidata Nordic names (CC0), as before |
+| Norse surnames (no header) | Finland's common surnames (the agency's "Finnish names" dataset) | CC BY 4.0 | yes with attribution; not taken (Finnish is not our strand) | Wikidata Norwegian, Swedish and Danish family names (CC0): taken |
+| Japanese | github.com/sterpe/japanese-name-generator | MIT (package.json) | yes with attribution | taken from the source |
+| "Arabic" | the header names UESP's Redguard page; the content is a Muslim name list of unknown origin | unknown | no | none needed (no Arabic strand) |
+| "Fantasy" (Imperial, Breton) | Kroket93's repository (gone) and UESP | unreadable; UESP is CC BY-SA 2.5 but the names are Bethesda's | no | our Western strands (Wikidata, Wiktionary) |
+| Elf given names | lua-namegen and UESP Altmer, Dunmer, Bosmer names | MIT on its face, but Forgotten Realms and Tolkien names inside; UESP: Bethesda's | no | libtcod "Fantasy" set (BSD-3): 142 names kept |
+| Elf surnames (parts) | github.com/cmho/belfnames | no licence; World of Warcraft names by its own README | no | our own tables |
+| Drow, lizardkin, demonkin | UESP; DnD-name-generator (Apache-2.0 code, names from Wizards of the Coast's books); tieflingname.com | canon, or none | no | none needed (no such races) |
+| Werewolf given names | UESP Nord names | Bethesda's | no | libtcod "Norse" set (BSD-3) for wolfkin men: 27 kept; its women's set reads off the voice |
+| Neko (catfolk) | UESP Khajiit names | Bethesda's | no | no free set fits; our drafts |
+| Orc | lua-namegen and UESP Orc names | Elder Scrolls Orsimer names | no | no free set; our drafts; six orc suffixes from libtcod's dwarf surname parts |
+| Dragonkin (parts) | lua-namegen "dragon" set | MIT on its face; parts of untraceable, likely tabletop, origin | no | our drafts |
+| Demon, angel (parts) | lua-namegen; Wikipedia's list of angels; fantasygen | MIT; CC BY-SA 4.0; ISC | yes; not taken (religious, no such races) | none needed |
+| Kobold | fantasynamegenerators.com, codexnomina.com, lua-namegen | a use policy for generated names, no licence for the tables | no | none needed |
+| Team words | imsky/wordlists | MIT | yes; not taken (not person names) | none needed |
+
+So the designer's guess holds for two of the sources (the Japanese generator, MIT; Finland's surname data, CC BY 4.0) and for the generator family behind the syllable sets (libtcod, BSD-3). The big lists are the Elder Scrolls lore wiki's: UESP's text is CC BY-SA 2.5, but the names are Bethesda's invented lore and stay out whatever the wiki's licence. For a closed Steam game: GPL would open the whole game; CC BY-SA needs credit and keeps a changed list under CC BY-SA (never the game's code); MIT and BSD need their notice shipped. **Credits owed:** Wikidata and Wiktionary (credited by choice), japanese-name-generator (MIT), libtcod (BSD-3); the lines are in `names-spec.md` section 6.
+
+**Quality, tightened (point 740).** Classes fixed by rule, each counted in `lists/drops.json`: biblical, angelic and saintly stems in any language's form (Abraamios, Mikhail, Ioakeim, Izajasz; the religious cue now drops 1,315); names of Arabic make and of neighbouring peoples in the Persian strand, Iranian family names built on a religious name (Nabipour, Hosseini) and an Iranian-ending rule for family names (679 in all); Polynesian forms of English and Bible names (Kimokeo, Keoni, Sione; 251); brands and well-known places (Samsun, Colgate, Toyoda; 442); Slavic given names held by one source only, mostly diminutives (Antek, Andzia; 2,725; tried on the Nordic strand too, where it cut good Norwegian names, so it was dropped there); Nordic loan spellings with c, q, w or z (Carolin, Accacia) and medieval Latin forms of Germanic names in the Roman strand (Humbertus; 134); modern pet forms in the Castle and Nordic strands (Karli, Alesha, Rosey, Kicki); Japanese given names that are common surnames (Takahashi; 130); a Greek-script bug (the "αυ" pair read as "ay": Paylos, now Paulos); and a round-2 gender-rule bug that cut Japanese women's names ending in the letters "hiko" (Sachiko, Toshiko) and in -ki or -ya (Maki, Maya), now kept. The five non-human races: clumsy letter-chain slips out (a doubled chunk, Kikiki and Hurzurz; a letter triple no draft has, Albger and Onhask; 952), then only the 500 names closest to the drafts' sound are kept per list (a letter-triple model of the drafts scores each); a libtcod name must sound like our drafts at least as well as half the drafts do.
+
+**The lists** (52,697 names; round 2 had 56,181: fewer, cleaner):
+
+| List | Men | Women | Family |
+|---|---:|---:|---:|
+| Northern, Nordic | 1,594 | 988 | 2,701 |
+| Northern, Slavic | 480 | 455 | 5,290 |
+| Western, Castle | 774 | 211 | 2,127 |
+| Western, Roman and Greek | 985 | 224 | 1,125 |
+| Eastern, Japanese | 2,887 | 1,654 | 11,864 |
+| Eastern, Chinese | 3,412 | 3,123 | 282 |
+| Eastern, Korean | 2,737 | 591 | 93 |
+| Southern, Persian-style | 109 | 111 | 916 |
+| Southern, Polynesian-style | 45 | 60 | 230 |
+| Wolfkin | 248 | 229 | 970 (compounds) |
+| Catfolk | 147 | 248 | 125 (one-word houses) |
+| Elf | 482 | 438 | 1,054 (compounds) |
+| Dragonkin | 500 | 494 | 705 (compounds) |
+| Orc | 498 | 465 | 1,026 (compounds) |
+
+The smallest (Polynesian men, 45) still outlasts a game (a long game meets 15 to 25 people per strand and gender), but it is thin: once English and Bible forms are out, the free sources hold few native Polynesian men's names (Wiktionary's Hawaiian categories are used up; Wikidata holds a few dozen). Japanese women rose from 605 to 1,654 (japanese-name-generator), Nordic family names from 624 to 2,701 (Wikidata).
+
+**Decided by Claude** (point 739; on the page as decisions): (1) catfolk family names are one word, the trade house's good; (2) the five non-human races' given names are fixed lists made once (our drafts, a letter chain trained on them, libtcod sets where they fit), cut by the filters and the sound ranking, never generated in play; (3) envoys and faction leaders are named by the engine, one envoy per faction per game, shown with the faction's title.
+
+**The spec:** `names-spec.md` (this folder): who names what, the data format, dealing (strand, given names unique per game, family names only shared by kin), where names show, the epithet table and its seven quiet rules, credits, the rebuild. Engine-neutral, for v5 and the recode.
+
+**Spot-read, honest notes:** the human strands read true; a few weak names remain where a source mixes eras (Nordic women Velinda, Olianna; Slavic calendar names Bibiana, Wirginia; Persians and Scythians recorded in Ancient Greek, Arpoxais and Bagadates, in the Roman and Greek strand). The non-human lists read in voice; catfolk women lean on -isi (Nalisi, Norisi) and wolfkin women on -aga (Risaga, Tildaga), both from our drafts' own patterns.
+
+### Verdict
+
+Round 3 drafted, awaiting designer review. The final design: `names-spec.md`, `lists/` and `names-proposal.html` (updated in place: Fort of Chains' sources and licences, what we took, the credits, the decided questions; 468 KB).
+
+### Next
+
+The designer reads the page. Then a decision record (names engine-given from these lists, the spec's rules) and the build: the lists into the engine as data; the recruit and envoy calls stop writing names.
+
 ## Sources
 
 - Fort of Chains: https://gitgud.io/darkofocdarko/fort-of-chains (cloned 2026-11-30, files above).
@@ -169,3 +247,4 @@ The designer reads the page and samples the lists. Then: a decision record (name
 - RimWorld name mods (vanilla tribal names, name bank limits): https://catalogue.smods.ru/archives/385373
 - Round 2: Fort of Chains licence (README, LICENSE) and name files, https://gitgud.io/darkofocdarko/fort-of-chains (v1.8.4).
 - Round 2: Wikidata Query Service, https://query.wikidata.org (CC0); Wiktionary name categories via the MediaWiki API, https://en.wiktionary.org (CC BY-SA 4.0, titles only); `/usr/share/dict` word lists (filter only).
+- Round 3: Fort of Chains `project/twee/credits.twee` and its stored pre-2021 git log; https://github.com/sterpe/japanese-name-generator (MIT); https://github.com/libtcod/libtcod (BSD-3-Clause, `data/namegen/`); https://github.com/LukeMS/lua-namegen (MIT, README credits); https://github.com/cmho/belfnames (no licence; README); https://github.com/alxgiraud/fantasygen (ISC); https://github.com/bvezilic/DnD-name-generator (Apache-2.0; README on its data); https://github.com/KieranMcCool/TESGen (no licence); https://github.com/imsky/wordlists (MIT); https://en.uesp.net/wiki/UESPWiki:Copyright_and_Ownership (CC BY-SA 2.5); Coats (2019), Nordic Journal of Linguistics 42(1), doi 10.1017/S0332586519000039; Finnish names dataset, https://www.avoindata.fi (CC BY 4.0); Ironsworn oracles via https://github.com/rsek/datasworn (CC BY 4.0; checked, not used).

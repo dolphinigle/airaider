@@ -18,8 +18,12 @@ export const COMPOUNDS = {
   },
   orc: {
     means: 'the clan: a hard thing, then a body part or a weapon',
-    prefix: ['Iron', 'Black', 'Red', 'Stone', 'Grim', 'Broken', 'Blood', 'Bone', 'Skull', 'Rock', 'Dust', 'Mud', 'Bitter', 'Burnt', 'Scar', 'War', 'Thunder', 'Crag', 'Rust', 'Gore', 'Flint', 'Dread', 'Boar', 'Bull', 'Coal', 'Mire', 'Tar', 'Spike', 'Gravel', 'Hard', 'Split', 'Torn'],
-    suffix: ['jaw', 'tusk', 'hand', 'fist', 'maw', 'hide', 'skull', 'axe', 'back', 'gut', 'foot', 'brow', 'neck', 'hammer', 'cleaver', 'spear', 'scar', 'crusher', 'splitter', 'breaker', 'biter', 'grinder', 'mauler', 'gnasher', 'ripper', 'knuckle', 'shank', 'club', 'hock'],
+    prefix: ['Iron', 'Black', 'Red', 'Stone', 'Grim', 'Broken', 'Blood', 'Bone', 'Skull', 'Rock', 'Dust', 'Mud', 'Bitter', 'Burnt', 'Scar', 'War', 'Thunder', 'Crag', 'Rust', 'Gore', 'Flint', 'Dread', 'Boar', 'Bull', 'Coal', 'Mire', 'Tar', 'Spike', 'Gravel', 'Hard', 'Split', 'Torn',
+      // round 3: from libtcod's dwarf surname parts (BSD-3-Clause, Mingos)
+      'Granite', 'Boulder'],
+    suffix: ['jaw', 'tusk', 'hand', 'fist', 'maw', 'hide', 'skull', 'axe', 'back', 'gut', 'foot', 'brow', 'neck', 'hammer', 'cleaver', 'spear', 'scar', 'crusher', 'splitter', 'breaker', 'biter', 'grinder', 'mauler', 'gnasher', 'ripper', 'knuckle', 'shank', 'club', 'hock',
+      // round 3: from libtcod's dwarf surname parts (BSD-3-Clause, Mingos)
+      'basher', 'smasher', 'cutter', 'carver', 'masher', 'striker'],
     banned: ['Blackhand', 'Bladefist', 'Doomhammer', 'Hellscream', 'Ironfist', 'Ironhide', 'Blackrock', 'Bonecrusher', 'Skullcrusher', 'Skullsplitter', 'Rockbiter', 'Ironback', 'Redback', 'Stoneback', 'Hardback', 'Hardhand', 'Backhand', 'Hardneck', 'Redneck', 'Bullhorn', 'Warhammer', 'Stonehammer', 'Ironhand', 'Ironjaw', 'Ironhorn', 'Bloodhorn', 'Boneshank', 'Hardhide', 'Bullneck', 'Mudfoot', 'Redhand', 'Tarfoot', 'Spikeback', 'Warhorn', 'Grimjaw', 'Gutbuster'],
     bannedWhy: 'famous already (Blackhand, Bladefist, Doomhammer, Hellscream and Blackrock are World of Warcraft; Ironfist and Ironhide are Marvel and Transformers; Rockbiter is The Neverending Story; Warhammer is a brand), or English words that read wrong (Redneck, Backhand, Hardback, Bullhorn)',
   },
