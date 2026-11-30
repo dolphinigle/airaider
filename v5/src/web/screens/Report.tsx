@@ -10,7 +10,8 @@
 // D-0540: 'XP this week', a face per unit with its XP gained and bar (D-1180: the level-ups and skill-ups are written out in their sections).
 // Everything is read from s.report (the engine wrote it when the week resolved), the week's history lines and engine reads.
 
-import { useState, type ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
+import { playOnce } from '../present/sound';
 import { faceKey, useSpeakOnShow } from '../voice';
 import type { GameState, Merc, ReportSkillUp, RungPaid, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
@@ -114,12 +115,21 @@ const STRIP_CAP = 10; // D-0796: two rows at 1366 (the designer: "two")
 /** A scene's kind, most notable first: one unit fitting several shows the first (so the notable cards are never crowded out). */
 const SCENE_KINDS = ['hurt', 'level', 'skill', 'joined', 'quest', 'heal', 'train', 'serve', 'work', 'loan', 'leisure'] as const;
 type SceneKind = typeof SCENE_KINDS[number];
-interface Scene { kind: SceneKind; unit: string; act: Act; building?: string; text: string; made?: [string, number][]; skill?: string }
+interface Scene { kind: SceneKind; unit: string; act: Act; building?: string; text: string; made?: [string, number][]; skill?: string; also?: string }
 /** A small string hash (FNV-1a): who a scene shows is dealt by the seed, the week and the kind or unit, so faces change week to week. */
 const hash = (k: string): number => { let h = 2166136261; for (let i = 0; i < k.length; i++) { h ^= k.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
 
 /** A unit's one scene this week: its most notable fact the report holds (null: nothing to show). Every caption is a true fact. */
 function sceneOf(s: GameState, m: Merc, ready: Set<string>): Scene | null {
+  const sc = sceneOf1(s, m, ready);
+  if (!sc) return sc;
+  // D-1103 point 732: a unit's other big fact of the week (hurt, a level, a skill up) shows as a small tag on its scene
+  const r = s.report!, x = r.xp?.[m.id], hurt = m.injuries.find(i => i.week === r.week), up = (r.skillUps ?? []).find(k => k.unit === m.id);
+  const also = [hurt && sc.kind !== 'hurt' ? `hurt: ${hurt.name}` : '', x?.leveled && sc.kind !== 'level' ? `Lv ${x.leveled.from} → ${x.leveled.to}` : '',
+    up && sc.kind !== 'skill' && !(sc.kind === 'hurt' && x?.leveled) ? `${up.skill} ${up.from} → ${up.to}` : ''].filter(Boolean);
+  return also.length ? { ...sc, also: also[0] } : sc;
+}
+function sceneOf1(s: GameState, m: Merc, ready: Set<string>): Scene | null {
   const r = s.report!, x = r.xp?.[m.id], w = r.work.find(l => l.unit === m.id), u = m.id;
   const hurt = m.injuries.find(i => i.week === r.week), up = (r.skillUps ?? []).find(k => k.unit === u);
   if (hurt) return { kind: 'hurt', unit: u, act: 'hurt', text: `hurt: ${hurt.name}` };
@@ -159,26 +169,44 @@ function weekScenes(s: GameState): Scene[] {
   return pick.sort((a, b) => SCENE_KINDS.indexOf(a.kind) - SCENE_KINDS.indexOf(b.kind));
 }
 
+/** The gap between two cards coming in (D-1103 point 732). */
+const STEP_MS = 180;
+/** A scene's moment, over its stage (D-1103 point 732): a hurt card's injury, a level-up's banner, a skill up's skill; none for the rest. */
+function sceneFx(sc: Scene): ReactNode {
+  if (sc.kind === 'hurt') return <b className="wr-fx-hurt">{sc.text.replace(/^hurt: /, '')}</b>;
+  if (sc.kind === 'level') return <b className="wr-fx-lv">{sc.text.startsWith('can') ? 'can level' : 'LEVEL UP'}</b>;
+  if (sc.kind === 'skill' && sc.skill) return <b className="wr-fx-sk"><SkillIcon skill={sc.skill} /> up</b>;
+  return null;
+}
+
 /** The week at the base (D-0783; the designer: "a cute section where you put animations in, e.g., someone working and how much its
  *  producing, someone resting, someone leisuring"): a small scene per kind of week, the unit's frames playing over its building's
  *  art (a plain ground where there is none), the caption written under it. A click or right-click on a scene opens the unit's card. */
 function WeekStrip({ s }: { s: GameState }) {
-  const card = useUnitCard(), scenes = weekScenes(s);
+  const card = useUnitCard(), scenes = weekScenes(s), week = s.report?.week;
+  // D-1103 point 732: the cards come in one after another, each playing its moment; a hurt card's thud, a level-up's fanfare as it lands
+  useEffect(() => {
+    const ts = scenes.flatMap((sc, i) => sc.kind === 'hurt' ? [setTimeout(() => playOnce('hit-flesh', 0.6), i * STEP_MS + 350)]
+      : sc.kind === 'level' && !sc.text.startsWith('can') ? [setTimeout(() => playOnce('level-up'), i * STEP_MS + 450)] : []);
+    return () => ts.forEach(clearTimeout);
+  }, [week]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!scenes.length) return null;
   return (
     <div className="wr-week" data-testid="week-strip">
-      {scenes.map(sc => {
-        const m = unitById(s, sc.unit)!, b = sc.building ? s.base.buildings[sc.building] : undefined;
+      {scenes.map((sc, i) => {
+        const m = unitById(s, sc.unit)!, b = sc.building ? s.base.buildings[sc.building] : undefined, fx = sceneFx(sc);
         return (
-          <figure key={sc.unit} className={`wr-scene k-${sc.kind}`} data-testid="week-scene" data-kind={sc.kind} data-card={m.id} {...cardPress(() => card.openUnit(m.id))}
+          <figure key={sc.unit} className={`wr-scene k-${sc.kind}`} style={{ '--i': i } as React.CSSProperties} data-testid="week-scene" data-kind={sc.kind} data-card={m.id} {...cardPress(() => card.openUnit(m.id))}
             {...tip([m.name, sc.text, 'click: the card'])}>
             <span className="wr-stage">
               {b ? <img className="wr-bg" src={buildingImg(b.name, b.tier)} alt="" draggable={false} /> : <span className="wr-ground" aria-hidden="true" />}
               <span className="wr-fig"><Sprite m={m} pose={sc.act} name={m.name} /></span>
+              {fx && <span className="wr-fx" aria-hidden="true">{fx}</span>}
             </span>
             <figcaption>
               <b>{m.name.split(' ')[0]}</b>
               <span className="wr-fact">{sc.skill && <span className="wr-sk" aria-hidden="true"><SkillIcon skill={sc.skill} /></span>}{sc.text}</span>
+              {sc.also && <span className="wr-also" data-testid="week-scene-also">{sc.also}</span>}
               {sc.made && sc.made.length > 0 && <span className="wr-made">{sc.made.map(([g, n]) => <Chip key={g} size="sm" icon={<GoodIcon good={g} />} n={n} tip={[g]} />)}</span>}
             </figcaption>
           </figure>

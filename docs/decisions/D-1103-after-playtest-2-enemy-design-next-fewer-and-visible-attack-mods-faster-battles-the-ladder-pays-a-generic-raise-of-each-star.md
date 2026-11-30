@@ -1708,3 +1708,11 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 730. **Design names next, engine-given.** The designer, verbatim: "ready for /compact first, then i want u to in the background design names. in particular, names should be engine-given not ai-given". So after the compaction Claude designs character names (FT-053) as a background job: names are dealt by the engine from designed data, never written by the AI (today's dealt name, D-0614, stays the rule and grows into a designed system). The design goes to the designer for review.
 
 731. **Names: Fort of Chains as the lead, after a survey.** The designer, verbatim: "comapcted. realign yourself. then, do design name system. i think fort of chains did it best. pls review others too, then ocne you feel you have a good system propose. make this a subagnet so you can work on eseveral stuffs at once". So a subagent surveys name systems (Fort of Chains first, then others), reads the settled name decisions, and drafts an engine-given name system (point 730) as a proposal for the designer's review (FT-053).
+
+732. **The week's scenes animate what happened.** The designer, verbatim: "end fo week animation thing should also animate things eg injured, gained a level, if not already (i forgot if tdone or not)". Partly done: the week report's strip (D-0783) already picks a hurt scene (the hurt pose, "hurt: <injury>") and a level scene (the celebrate pose, "Lv a → b") first, but only the sprite moved; nothing marked the moment. So each notable scene now plays its moment: the cards come in one after another, a hurt scene flashes red with its injury popping up, a level-up bursts gold with "LEVEL UP" and its sound, a skill-up pops its skill; a unit's other fact of the week shows as a small tag.
+
+733. **The Reliquary's material is picked on the Reliquary.** The designer, verbatim: "the material slot for reqliaury should be chosen from reliquary menu not from relic menu."
+
+734. **The relic's lore shows on the reveal too.** The designer, verbatim: "the relic lore text shouldb ein show in the gacha result page too"
+
+735. **An Artisan's relic sold for 17 gold.** The designer, verbatim: "i could sell a relic made by antiquarian for 17 gold??? isnt that op early on???"
