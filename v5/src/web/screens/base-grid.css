@@ -110,3 +110,39 @@
   .bc-menu .k-ibtn.sm::after { content: ""; position: absolute; inset: -9px; } /* a 40px tap target round the 22px glyph (ui-language.md section 8) */
 }
 
+/* FT-057 (D-1190): a tile just built or raised a tier. build: the art dims under wooden scaffold, dust rises, a hammer knocks, the
+   tile shakes (BUILD_MS in Base.tsx); party: the new art pops, sparkles fly, the "Built!" / "Tier N" tag bumps in; calm (reduced
+   motion): a plain gold highlight and the tag, nothing moves. The overlay takes no pointer. */
+.bmap .bcell.raise-build > .pic img { filter: saturate(.35) brightness(.8); }
+.bmap .bcell.raise-build { animation: braise-shake .16s linear 6 alternate; }
+.bmap .bcell.raise-party > .pic img { animation: braise-pop .55s ease-out; }
+.bmap .bcell.raise-party, .bmap .bcell.raise-calm { outline: 3px solid var(--gold-l); outline-offset: 2px; box-shadow: 0 0 0 6px color-mix(in srgb, var(--gold-l) 35%, transparent), var(--sh2); }
+.braise { position: absolute; inset: 0; z-index: 3; pointer-events: none; border-radius: var(--r); }
+.braise-scaf { position: absolute; inset: 0; border-radius: var(--r); opacity: .85;
+  background: repeating-linear-gradient(90deg, transparent 0 22%, #8a5a2b 22% 25%, transparent 25% 50%),
+    repeating-linear-gradient(0deg, transparent 0 30%, #a06a34 30% 33%),
+    repeating-linear-gradient(45deg, transparent 0 18px, color-mix(in srgb, #a06a34 70%, transparent) 18px 21px);
+  animation: braise-rise .35s ease-out both; }
+.braise-dust { position: absolute; left: 0; right: 0; bottom: 0; height: 45%; border-radius: 0 0 var(--r) var(--r);
+  background: radial-gradient(circle at 20% 90%, rgba(214,196,160,.9) 0 14%, transparent 15%), radial-gradient(circle at 50% 100%, rgba(214,196,160,.85) 0 18%, transparent 19%),
+    radial-gradient(circle at 80% 90%, rgba(214,196,160,.9) 0 13%, transparent 14%);
+  animation: braise-dust .5s ease-out 2 both; }
+.braise-ham { position: absolute; top: 34%; left: 50%; font-size: 40px; line-height: 1; transform: translate(-50%, -50%) rotate(-35deg); transform-origin: 80% 80%;
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,.5)); animation: braise-knock .32s ease-in 3; }
+.braise-spark i { position: absolute; top: 45%; left: 50%; font-style: normal; font-size: 22px; color: var(--gold-l); text-shadow: 0 0 6px rgba(0,0,0,.55);
+  --a: calc(var(--k) * 60deg); animation: braise-fly .9s ease-out both; }
+.braise-tag { position: absolute; top: 40%; left: 50%; transform: translate(-50%, -50%); padding: 4px 12px; border-radius: 999px; white-space: nowrap;
+  background: var(--dark); color: var(--gold-l); border: 2px solid var(--gold-l); font: 700 var(--t-sm)/1.2 var(--display); box-shadow: var(--sh2);
+  animation: braise-bump .5s cubic-bezier(.3, 1.6, .5, 1) both; }
+@keyframes braise-shake { from { transform: translate(-1px, 0) rotate(-.4deg); } to { transform: translate(1px, 1px) rotate(.4deg); } }
+@keyframes braise-rise { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes braise-dust { from { opacity: .9; transform: translateY(0) scale(.8); } to { opacity: 0; transform: translateY(-18px) scale(1.25); } }
+@keyframes braise-knock { 0% { transform: translate(-50%, -50%) rotate(-35deg); } 70% { transform: translate(-50%, -50%) rotate(20deg); } 100% { transform: translate(-50%, -50%) rotate(-35deg); } }
+@keyframes braise-pop { 0% { transform: scale(.86); filter: brightness(1.6); } 60% { transform: scale(1.06); } 100% { transform: scale(1); filter: none; } }
+@keyframes braise-fly { from { opacity: 1; transform: translate(-50%, -50%) rotate(var(--a)) translateY(0) scale(.6); }
+  to { opacity: 0; transform: translate(-50%, -50%) rotate(var(--a)) translateY(-70px) scale(1.2); } }
+@keyframes braise-bump { from { transform: translate(-50%, -50%) scale(.3); opacity: 0; } to { transform: translate(-50%, -50%) scale(1); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .bmap .bcell.raise-build, .bmap .bcell.raise-party > .pic img, .braise * { animation: none !important; }
+}
+

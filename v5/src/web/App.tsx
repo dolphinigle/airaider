@@ -48,6 +48,7 @@ import { UnitCardHost } from './unitcard';
 import { EventIntro } from './screens/common';
 import { BoxReveals } from './BoxReveal';
 import { SpeechBubble } from './ui';
+import { clearRaised, noteRaised } from './raised';
 
 export const SAVE = 'airaider.v5.save';
 const PREFS = 'airaider.v5.prefs';
@@ -133,6 +134,7 @@ export function App() {
     let r = step(g, cmd);
     for (const c of ai.take(r.state)) { const x = step(r.state, c); r = { state: x.state, events: [...r.events, ...x.events] }; }
     gameRef.current = r.state;
+    noteRaised(g, r.state); // FT-057 (D-1190): a build or tier waits for its tile's animation on the Base grid
     setGame(r.state);
     // a Prestige prize has its own popup on the report (D-0593), so it is not also announced in the banner (the designer, 2026-11-14)
     const found = r.events.filter((e): e is Find => e.t === 'find' && e.at !== 'prize');
@@ -198,8 +200,8 @@ export function App() {
     const g = gameRef.current, door = g && g.phase === 'plan' ? choices(g).find(c => c.cmd.t === 'open' && c.cmd.screen === 'paper') : undefined;
     if (door) sendNow(door);
   }, [introKey, sendNow]);
-  const begin = (seed: number): void => { setRunHold(false); setFinds([]); setGame(newGame({ seed })); setPrefs(p => ({ ...p, seed })); };
-  const resume = (g: GameState): void => { setRunHold(false); setFinds([]); setGame(g); };
+  const begin = (seed: number): void => { clearRaised(); setRunHold(false); setFinds([]); setGame(newGame({ seed })); setPrefs(p => ({ ...p, seed })); };
+  const resume = (g: GameState): void => { clearRaised(); setRunHold(false); setFinds([]); setGame(g); };
 
   const quietRef = useRef(false);
   useEffect(() => { if (quietRef.current) closeIntro(); });

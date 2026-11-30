@@ -23,6 +23,8 @@ import './base-grid.css';
 import './inventory.css';
 import { SkillIcon } from '../SkillIcon';
 import { tileWaste } from '../../engine/index'; // D-1154
+import { takeRaised, type Raised } from '../raised';
+import { playOnce } from '../present/sound';
 
 /** The doors with no cell of their own (ui-language.md: names in the tips). D-0596: Quests (the quest board) and Research are doors;
  *  the Library's cell opens its own card. */
@@ -65,6 +67,39 @@ const jobIcon = (building: string, k: number): ReactNode => {
 function CellArt({ name, tier }: { name: string; tier: number }) {
   const src = buildingImg(name, tier), [bad, setBad] = useState('');
   return bad === src ? <span className="bc-noart" aria-hidden="true" /> : <img src={src} alt="" draggable={false} onError={() => setBad(src)} />;
+}
+
+/** FT-057 (D-1190): a tile just built or raised a tier plays its construction (scaffold, dust, the hammer's knocks) for BUILD_MS, then
+ *  its celebration (the new art pops, sparkles, a "Built!" or "Tier N" badge, the level-up chime) for PARTY_MS. Reduced motion: a
+ *  plain highlight and the chime once. The flag is raised.ts's, taken once as the tile shows (a build made on Research plays here). */
+const BUILD_MS = 1000, PARTY_MS = 1300, CALM_MS = 1600, KNOCKS = [0, 320, 640];
+type RaiseFx = { r: Raised; phase: 'build' | 'party' | 'calm' };
+const calm = (): boolean => typeof window !== 'undefined' && !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+function useRaiseFx(name: string, tier: number): RaiseFx | null {
+  const [fx, setFx] = useState<RaiseFx | null>(null);
+  useEffect(() => { const r = takeRaised(name); if (r) setFx({ r, phase: calm() ? 'calm' : 'build' }); }, [name, tier]);
+  const started = fx?.r;
+  useEffect(() => {
+    if (!started) return;
+    const ts = calm()
+      ? [setTimeout(() => playOnce('level-up'), 0), setTimeout(() => setFx(null), CALM_MS)]
+      : [...KNOCKS.map(t => setTimeout(() => playOnce('hit-wood', 0.5), t)),
+        setTimeout(() => { setFx(f => (f ? { ...f, phase: 'party' } : f)); playOnce('level-up'); }, BUILD_MS),
+        setTimeout(() => setFx(null), BUILD_MS + PARTY_MS)];
+    return () => ts.forEach(clearTimeout);
+  }, [started]);
+  return fx;
+}
+/** The animation's overlay over the tile's art (pointer-events none: the tile stays usable while it plays). */
+function RaiseOverlay({ fx }: { fx: RaiseFx }) {
+  const label = fx.r.kind === 'built' ? 'Built!' : `Tier ${fx.r.tier}`;
+  return (
+    <span className="braise" aria-hidden="true" data-testid="raise-fx" data-phase={fx.phase}>
+      {fx.phase === 'build' && <><span className="braise-scaf" /><span className="braise-dust" /><span className="braise-ham">🔨</span></>}
+      {fx.phase === 'party' && <span className="braise-spark">{[0, 1, 2, 3, 4, 5].map(i => <i key={i} style={{ ['--k' as string]: i }}>✦</i>)}</span>}
+      {fx.phase !== 'build' && <span className="braise-tag">{label}</span>}
+    </span>
+  );
 }
 
 /** The output chip (ui-language.md section 6): this week's projection in the building's own unit, buildingKey's tip. */
@@ -124,11 +159,13 @@ function Tile({ s, b, cs, send, hit, narrow, plots, plot }: { s: GameState; b: B
   // research-screen.md "Ties to the Base grid": ▲N when something in its tree can be bought, straight to Research on it
   const up = buildingTree(s, b.name).ready, rs = up ? byId(cs, 'research') : undefined;
   const waste = tileWaste(s, b.name); // D-1154: work past its tiles, a badge that opens the building
+  const fx = useRaiseFx(b.name, b.tier); // FT-057
   return (
-    <div className={`tile bcell${hit ? ' evt' : ''}${plots.moving === b.name ? ' moving' : ''}${plots.moving && plots.moving !== b.name ? ' can' : ''}${plots.over === plot && plots.moving !== b.name ? ' over' : ''}`}
+    <div className={`tile bcell${fx ? ` raise-${fx.phase}` : ''}${hit ? ' evt' : ''}${plots.moving === b.name ? ' moving' : ''}${plots.moving && plots.moving !== b.name ? ' can' : ''}${plots.over === plot && plots.moving !== b.name ? ' over' : ''}`}
       onClick={e => { if (plots.moving) { e.stopPropagation(); plots.drop(plot); } else if (door) send(door); }} data-building={b.name} data-plot={plot}>
       <button type="button" className="pic" data-door={own ? own.id : undefined} onPointerDown={plots.grab(b.name)} onContextMenu={e => { e.preventDefault(); plots.pick(b.name); }}
         {...tip([b.name, 'Drag to another plot to move it (or hold, then tap a plot)', 'show only: a plot changes no number'])}><CellArt name={b.name} tier={b.tier} /></button>
+      {fx && <RaiseOverlay fx={fx} />}
       {(badges.length > 0 || rs || waste) && <span className="bc-badges">
         {waste && <button type="button" className="bc-tile" data-testid="tile-need" onClick={e => { e.stopPropagation(); if (card) send(card); }}
           {...tip(['Needs a tile', waste.text, `Open ${b.name}`])}>+ Tile <small>{waste.unused} WP</small></button>}
