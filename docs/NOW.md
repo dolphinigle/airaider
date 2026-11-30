@@ -8,7 +8,7 @@
 
 - **Quest play: built for the designer's playthrough (D-1103 points 160-162; E-0387, D-1107, D-1108), on main.** The full list: E-0387; the one ability system D-1109; hits in steps D-1111 (E-0392: easy, medium, hard packed 12/12, nightmare packed 10/12). Pages: Quest Play (https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka), Foe Archetypes (https://claude.ai/artifact/WBVCxrsRuj9LB9Z81KsYk7), Enemy Mods (https://claude.ai/artifact/PwsoTFfzSgQnbsFKBcdMxG); balance.md R93, R100-R102.
 
-- **Relics rework (D-1178, D-1179) on main:** no Forge; the Reliquary, its Relic menu. Golden opt-in (`GOLDEN=1`).
+- **Relics (D-1178 to D-1182) on main; next: D-1183, the subtype table** (D-1103 point 727, page https://claude.ai/artifact/Jn6sCyTN2US1X5So1yddsy).
 
 - **Loot playtest 1 and playtest 2** (D-1100 to D-1102): fixed and merged; open items in balancer-todo.md. The auto-player's company still empties on 2-3 of 6 seeds by week 25.
 
