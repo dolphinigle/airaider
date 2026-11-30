@@ -83,7 +83,7 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     expect(penCap(newGame({ seed: 3 }))).toBe(0);
   });
 
-  it('a met captive is kept into a free pen, sold or passed; full pens list no keep and say why', () => {
+  it('a met captive is kept into a free pen or sold (point 756: no Let go while it sells); full pens list no keep and say why', () => {
     let s = on(yard(), 'unknowns');
     s.roster.tickets.push(newTicket(s, 'captive', 1, 4, 'quest'));
     s = play(s, pick(s, c => c.cmd.t === 'reveal'));
@@ -91,7 +91,8 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     expect(m.captive).toBe(true);
     expect(m.thrall).toBe(false);
     expect(sellables(s).find(x => x.id === m.id)).toMatchObject({ kind: 'captive', price: marketSale(m) });
-    expect(choices(s).some(c => c.cmd.t === 'pass' && c.cmd.unit === m.id)).toBe(true);
+    expect(choices(s).some(c => c.cmd.t === 'pass' && c.cmd.unit === m.id)).toBe(false); // D-1103 point 756: a captive that sells is sold, not let go
+    expect(choices(s).some(c => c.cmd.t === 'sell' && c.cmd.id === m.id)).toBe(true);
     expect(choices(s).some(c => c.cmd.t === 'hire')).toBe(false);
     const full = clone(s);
     for (let i = 0; i < penCap(full); i++) pen(full);

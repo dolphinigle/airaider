@@ -1241,7 +1241,8 @@ function deriveOnce(C) {
   { const relRow = C.loot.rows.find(r => r.row === 'relic'), cells = relRow ? Object.keys(relRow.cells).map(Number).sort((a, b) => a - b) : [];
     const starAt = t => { if (!cells.length) return 1; const c = t < cells[0] ? cells[0] : t > cells.at(-1) ? cells.at(-1) : cells.filter(x => x <= t).at(-1); const o = relRow.cells[c]?.[0]; return o && o.star != null ? o.star : 1; };
     const mE = L => 1 + EFF(L) + (T.TOGGLE_SHOWN - 1) * lerp(T.TOGGLES, L), k = r3(T.INN_IR_TOP / (BASE(T.MAX_LEVEL) * mE(T.MAX_LEVEL)));
-    const atLeast = (L, star) => tierOdds(C.P.loot.base.map(x => x / 100), 12, k * BASE(L) * mE(L)).reduce((a, p, tt) => a + (p > 0 && starAt(tt) >= star ? p : 0), 0);
+    // D-1103 point 754: the Reliquary's work counts at P.relic.reliquaryWp (half), so the relics come mainly from quests
+    const atLeast = (L, star) => tierOdds(C.P.loot.base.map(x => x / 100), 12, k * BASE(L) * mE(L) * (C.P.relic.reliquaryWp ?? 1)).reduce((a, p, tt) => a + (p > 0 && starAt(tt) >= star ? p : 0), 0);
     lo.reliquary = [1, 2, 3, 4].map(t => { const a = T.RELIC_ANCHORS[T.TIER_PEAK[t - 1]]; return a ? sum(LEVELS.filter(L => tierOf(L) === t).map(L => weeksAt(L) * atLeast(L, a.star))) : 0; }); }
   const fT = 1; // D-1178: relic tickets deal from T1
   // D-1169 (D-1103 point 676, the designer: "loot tables (eg the one used for quests) should give more recruits" ... "factor is like 2-3"): the

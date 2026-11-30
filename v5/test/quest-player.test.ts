@@ -150,6 +150,7 @@ describe('the quest player translator (D-1116)', () => {
       // D-1103 point 742: one curio a kind of reward, each holding that kind, every piece out of one of them
       const ends = rewardCurios(run.quest), loc = questLocation(run.quest);
       for (const [k, c] of ends.of) if (c !== hoard) expect(loc.curios.find(x => x.slug === c)!.holds).toContain(k);
+      expect(ends.at.length).toBe(ends.of.size <= 1 ? 1 : new Set(ends.of.values()).size); // point 757: one curio unless two kinds or more
       for (const c of ends.at.slice(1)) {
         expect(b.some(x => x.t === 'curio' && x.curio === c.curio && x.add)).toBe(true);
         expect(b.some(x => x.t === 'curio' && x.curio === c.curio && x.state === 'open')).toBe(true);

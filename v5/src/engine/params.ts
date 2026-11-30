@@ -92,6 +92,7 @@ export const P = {
     valueRows: [22, 166, 387, 804, 8792] as number[], // D-1096 point 51, D-1099 points 9 and 26, E-0383 (R75, Claude's reading): a Value star's row: the easy quest's whole reward at Lv 1 / 6 / 11 / 16, and 5★ a full nightmare reward at Lv 21, its whole budget (the paper's quest()); was [22, 166, 387, 804, 8014]
     foundCount: [50, 50],    // relics.md section 1 (E-0103 mock): a relic's found qualities (Element, Style, Attribute), 1 / 2 (weights; at least its applied quality leans); stars on the one curve from 1★ (D-0464), plus one Skill quality
     valueBonus: 0.03,        // relics.md section 4 (D-1096 point 14; linear below 5★, Claude's): a relic's effect x (1 + this a Value star), x1.15 at 5★
+    reliquaryWp: 0.5,        // D-1103 point 754 (the designer: "it should be HALF as eeffectivness. so that relic source is still mainly quests and such ... just count as if its wp is halved"): the Reliquary's ticket rarity reads its work x this
     noticeStrength: 'likely' as 'likely', // D-1179 (D-1103 point 706): the Reliquary's Type and Skill notices lean its relic Unknowns at Likely (80%), free
     craftStrength: 'likely' as 'likely',  // D-1181 (D-1103 point 716): the Artisan's skill leans its relic's Skill quality and (D-1182, point 723) one of the skill's subtypes (data SKILL_SUBTYPE_LEANS) at the notice's strength
     materialTier: 2,                      // D-1181 (D-1103 point 717, the designer: "ok starting from T2"): the Reliquary's material slot opens at its tier 2

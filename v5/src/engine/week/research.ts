@@ -26,7 +26,7 @@ import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, pres
 import { OFFICE, officeText } from '../contracts/index';
 import { lessonFor } from '../base/training';
 import { awayNow, trainerOutput, trainersOf } from '../base/training';
-import { INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, meanTicketStar, ticketIr, timesText } from '../roster/index';
+import { INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, meanTicketStar, reliquaryIr, ticketIr, timesText } from '../roster/index';
 import { stallFamilies } from '../base/stall';
 import { MARKET, STALL_FAMILIES, STALL_NODE, familyGoods } from '../base/tree';
 import { choices, step } from '../index';
@@ -106,7 +106,7 @@ function serviceValue(s: GameState, name: string): number {
     case 'War Room': return Math.round(buildingEff(p, 'War Room') * 100);
     case 'Inn': return r1(meanTicketStar('recruit', ticketIr(p, 'Inn'))); // D-1099 point 5: the ticket's mean star at its Effectiveness
     case 'Captive Market': return r1(meanTicketStar('captive', ticketIr(p, 'Captive Market')));
-    case RELIQUARY: return r1(meanTicketStar('relic', ticketIr(p, RELIQUARY))); // D-1179: its relic ticket's mean star
+    case RELIQUARY: return r1(meanTicketStar('relic', reliquaryIr(p))); // D-1179: its relic ticket's mean star; D-1103 point 754: its work at half
     case 'Market': return stallFamilies(p).filter(f => f.open).reduce((a, f) => a + f.goods.length, 0); // D-1138: the goods kinds the stall sells
     case 'Training Ground': {
       const away = new Set(awayNow(s)), ts = trainersOf(s).filter(m => !away.has(m.id));

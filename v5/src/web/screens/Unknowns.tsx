@@ -105,7 +105,8 @@ function MetCard({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProp
           {m.captive && !keep && <span data-testid="no-pen"><Chip icon="⛓" text="No pen" tone="bad" tip={['No pen', pen]} /></span>}
           {m.captive && !keep && byId(cs, 'topen') && <span data-testid="to-pen"><ChoiceBtn c={byId(cs, 'topen')} send={send} kind="big">⛓ More pens ▸</ChoiceBtn></span>}
           {sell && <ChoiceBtn c={sell} send={send} kind="big">{`Sell 💰${price(sell)}`}</ChoiceBtn>}
-          <ChoiceBtn c={pass} send={send} kind="big">Let go</ChoiceBtn>
+          {/* D-1103 point 756: a captive is sold, not let go; Let go stays only while no sale is listed (no Captive Market yet) */}
+          {!(m.captive && sell) && <ChoiceBtn c={pass} send={send} kind="big">Let go</ChoiceBtn>}
         </div>
       </div>
     </div>

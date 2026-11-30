@@ -978,9 +978,11 @@ export function noticeLines(s: GameState): string[] {
  * (its qualities and Type, which may carry at the reveal; its Type not while the Type notice names one). Its text is the facts (who crafted it, from
  * what): the engine writes no lore. null when it gives none (the material then stays).
  */
+/** D-1103 point 754: the Reliquary's increased rarity, its work counted at P.relic.reliquaryWp (half): the relics come mainly from quests. */
+export const reliquaryIr = (s: GameState): number => ticketIr(s, RELIQUARY) * P.relic.reliquaryWp;
 export function reliquaryTicket(s: GameState): Ticket | null {
   if (buildingOutput(s, RELIQUARY) <= 0) return null;
-  const star = drawTicketStar(s, 'relic', ticketIr(s, RELIQUARY)), notices = noticeLeans(s), m = artisanOf(s), k = m ? artisanSkill(s, m) : null;
+  const star = drawTicketStar(s, 'relic', reliquaryIr(s)), notices = noticeLeans(s), m = artisanOf(s), k = m ? artisanSkill(s, m) : null;
   const strong = [...notices, ...(k ? craftLeans(s.rng, k, notices, noticeOn(s, k).named) : [])]; // D-1182: the subtype lean (the Type notice narrows it)
   const dealt = dealRelicLeans(s.rng, star).filter(l => !strong.some(g => leanKind(g) === leanKind(l)));
   const mat = reliquaryMaterial(s);
@@ -1288,7 +1290,11 @@ export function rosterChoices(s: GameState): Choice[] {
       if (!m.captive && !joinBlock(s, 'merc')) out.push({ id: `hire${n}`, label: `Hire ${who}, wage ${wage(m)}${over ? ` — Warning: ${over}` : ''}`, group: 'met', cmd: { t: 'hire', unit: m.id }, preview: { wage: wage(m) } });
       // D-0428: a captive Stranger is kept into a free pen (free stock); full pens: sell one or pass (pensFull says so)
       if (m.captive && freePens(s) > 0) out.push({ id: `keep${n}`, label: `Keep ${who} in the pens (${s.roster.pens.length + 1}/${penCapOf(s)}; sells for ${captivePrice(m)}g)`, group: 'met', cmd: { t: 'keep', unit: m.id }, preview: { price: captivePrice(m), pens: s.roster.pens.length + 1 } });
-      out.push({ id: `pass${n}`, label: `Let ${m.name} go`, group: 'met', cmd: { t: 'pass', unit: m.id } });
+      // D-1103 point 756 (the designer: "instead of let go for captives, have a "sell" option"): a captive that sells is sold, never let
+      // go (the Unknowns screen lists its sale with every other; the Reward screen lists it here); Let go stays while nothing buys it
+      const sale = m.captive ? sellables(s).find(x => x.kind === 'captive' && x.id === m.id) : undefined;
+      if (sale && s.phase === 'reward') out.push({ id: `sell${n}`, label: `Sell ${sale.name} for ${sale.price} gold`, group: 'sell', cmd: { t: 'sell', kind: 'captive', id: m.id }, preview: { price: sale.price } });
+      if (!sale) out.push({ id: `pass${n}`, label: `Let ${m.name} go`, group: 'met', cmd: { t: 'pass', unit: m.id } });
     });
     // D-0595 (designer: "a button that leads directly to buying new room (its a link, not buy from there)"): a Stranger waits with
     // no room (no pen): a link to where one is bought. Plan only: the Reward screen has no base to open

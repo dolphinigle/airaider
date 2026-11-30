@@ -85,7 +85,12 @@ export function nodeCurio(q: Quest, i: number): string {
 export function hoardOf(q: Quest): string {
   const loc = questLocation(q), bi = q.nodes.findIndex(n => n.kind === 'treasure' || (n.kind === 'fight' && n.boss));
   const room = bi >= 0 ? loc.rooms.find(r => r.slug === nodeRoom(q, bi)) : undefined;
-  const holds = loc.curios.filter(c => c.holds.includes('gold') || c.holds.includes('lootbox'));
+  // D-1103 point 757 ("the end of quest curio should ONLy show more than one if there are more than one type of reward"): a treasure of one
+  // kind of reward has one curio, the hoard, picked among those that hold that kind; else one that holds gold or a lootbox
+  const tn = bi >= 0 ? q.nodes.slice(bi).find(n => n.kind === 'treasure') : undefined;
+  const kinds = tn?.kind === 'treasure' ? [...new Set<PrizeHold>([...(tn.gold > 0 ? ['gold' as const] : []), ...tn.drops.map(holdOf)])] : [];
+  const one = kinds.length === 1 ? loc.curios.filter(c => c.holds.includes(kinds[0]!)) : [];
+  const holds = one.length ? one : loc.curios.filter(c => c.holds.includes('gold') || c.holds.includes('lootbox'));
   const fit = holds.filter(c => room?.curioTypes.includes(c.type));
   const pool = fit.length ? fit : holds.length ? holds : loc.curios;
   return pool[hash(`${q.id}:hoard`) % pool.length]!.slug;

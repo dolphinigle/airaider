@@ -99,6 +99,7 @@ function Checks({ s }: { s: GameState }) {
 
 function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
   const hire = findChoice(cs, 'hire', c => c.unit === m.id), keep = findChoice(cs, 'keep', c => c.unit === m.id), pass = findChoice(cs, 'pass', c => c.unit === m.id);
+  const sell = m.captive ? findChoice(cs, 'sell', c => c.id === m.id) : undefined; // D-1103 point 756: a captive is sold, not let go
   return (
     <div className="metcard">
       <Splash m={m} name={m.name} className="metsplash" />
@@ -113,7 +114,7 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
         <div className="row">
           {!m.captive && <HireBtn s={s} c={hire} send={send} kind="small go" why={joinBlock(s, 'merc')}>Hire</HireBtn>}
           {m.captive && <ChoiceBtn c={keep} send={send} kind="small go" why={pensFull(s)}>{`Keep ⛓ ${s.roster.pens.length}/${penCap(s)}`}</ChoiceBtn>}
-          <ChoiceBtn c={pass} send={send} kind="small">Let go</ChoiceBtn>
+          {sell ? <ChoiceBtn c={sell} send={send} kind="small">{`Sell 💰${String(sell.preview?.price ?? '')}`}</ChoiceBtn> : <ChoiceBtn c={pass} send={send} kind="small">Let go</ChoiceBtn>}
         </div>
         {!m.captive && hire && manpowerWarn(s, 'merc') && <p className="warnline" data-testid="manpower-warn">👥 {manpowerWarn(s, 'merc')}</p>}
       </div>
