@@ -163,6 +163,15 @@ export const skillImg = (skill: string): string => `img/skills/${skill.toLowerCa
 /** relics.md section 10 (D-1136): the nine Types' pictures. Furniture, Literature and Artwork keep E-0214's; the other six are E-0416's. */
 const TYPE_IMG: Record<string, string> = { Furniture: 'furniture', Clothing: 'wearable', Metalwork: 'metalwork', Baubles: 'baubles', Literature: 'literature', Artwork: 'decor' }; // D-1178: the six Types
 export const typeImg = (type?: string): string => `img/relics/${type && TYPE_IMG[type] ? TYPE_IMG[type] : 'relic'}.png`;
+/** D-1103 point 727: the 34 subtypes drawn (public/img/relics/sub, E-0417), by file name: the subtype lowercase, spaces as hyphens. */
+const SUB_IMG = new Set(['melee-weapon', 'ranged-weapon', 'firearm', 'armour', 'restraints', 'tool', 'tableware', 'contraption',
+  'cape', 'hat', 'boots', 'gloves', 'clothes', 'accessory', 'chair', 'table', 'storage', 'bed', 'lighting',
+  'valuables', 'curio', 'ingredient', 'potion', 'material', 'scroll', 'map', 'book', 'journal', 'recipes',
+  'painting', 'statue', 'tapestry', 'instruments', 'trophy']);
+const subSlug = (subtype: string): string => subtype.toLowerCase().replace(/ /g, '-');
+/** A relic's picture by its subtype (E-0417); a subtype with no file (or none) falls back to its Type's (typeImg). */
+export const subtypeImg = (subtype?: string, type?: string): string =>
+  subtype && SUB_IMG.has(subSlug(subtype)) ? `img/relics/sub/${subSlug(subtype)}.png` : typeImg(type);
 /** D-0556: a combat class's glyph (data/icons.ts) and its picture (its skill icon, E-0212). */
 export const classIcon = (cls: string): string => BATTLE_GLYPH[cls] ?? '⚔';
 export const CLASS_IMG: Record<string, string> = Object.fromEntries(['Melee', 'Ranged', 'Magic', 'Spirit'].map(c => [c, skillImg(c)]));

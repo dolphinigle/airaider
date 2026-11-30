@@ -25,6 +25,9 @@
 .rl-sock.wrong { border-color: var(--rl-wrong); border-style: dashed; background: var(--warn-soft); }
 .rl-sock.none { border-style: dashed; justify-content: center; }
 .rl-sockic { width: 40px; height: 40px; flex: none; }
+.rl-pic { position: relative; display: inline-grid; place-items: center; flex: none; }
+.rl-tbadge { position: absolute; right: -5px; bottom: -5px; width: 40%; height: 40%; min-width: 16px; min-height: 16px; padding: 1px;
+  border-radius: var(--r-pill); background: var(--panel); border: 1.5px solid var(--hair); }
 .rl-sockic.ghost, .rl-artic.ghost { filter: grayscale(1) brightness(.35); opacity: .35; }
 .rl-sockinfo { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; min-width: 0; }
 .rl-sockinfo.none { font-size: 12px; color: var(--muted); }

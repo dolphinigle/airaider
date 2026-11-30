@@ -1,8 +1,8 @@
 // D-1179 (D-1103 points 700-704), D-1182 (point 722: "do amke the relic ui gameified and good to use"): the Relic menu as a game screen.
 // Top, the company: every unit that can hold a relic (the mercs, the thralls from the Reliquary's tier 2) as a portrait with its relic
-// socket under the face: the relic it holds (its Type picture, stars, ⚡ power, a green ring on the right Type, an orange dashed one and
-// "½" on the wrong Type, an hourglass "wk N" while it waits for next week) or, empty, the silhouette of the Type it wants. Below, the
-// shelf: every relic as a tile (big Type picture, star row, Value coins, quality icons with their names, Made by), filtered by Type
+// socket under the face: the relic it holds (its subtype picture with a small Type badge, E-0417; stars, ⚡ power, a green ring on the
+// right Type, an orange dashed one and "½" on the wrong Type, an hourglass "wk N" while it waits for next week) or, empty, the silhouette
+// of the Type it wants. Below, the shelf: every relic as a tile (big subtype picture with its Type badge, star row, Value coins, quality icons with their names, Made by), filtered by Type
 // chips and sorted (best for the picked unit / by star / by value). Picking a unit (its listed rpu choice) lights the tiles that fit it
 // (green the right Type, orange dashed the wrong one at half), writes each tile's ⚡ power and its change against the unit's relic now
 // (⚡ +2.3) and lights the quality icons that land; Give / Swap in is on the tile (rgv). Dragging a tile onto a socket gives it (the
@@ -18,7 +18,7 @@ import { P, TYPE_GLYPH, carryText, choices, craftPlan, materialOpen, relicFor, r
 import { TypeIcon } from '../TypeIcon';
 import { LeanChips, StarRow, ValueChip, starNum } from '../icons';
 import { ChoiceBtn, Face } from '../ui';
-import { byId } from '../look';
+import { byId, subtypeImg } from '../look';
 import { Chip, PortraitCard, ScreenHead, tip } from '../kit';
 import { QChip, unitOf } from './parts';
 import { sfx } from '../sound';
@@ -48,6 +48,12 @@ function dropAt(x: number, y: number): { kind: 'unit'; unit: string } | { kind: 
 }
 const dropKey = (d: ReturnType<typeof dropAt>): string | null => (!d ? null : d.kind === 'mat' ? 'mat' : `u:${d.unit}`);
 
+/** A relic's picture (E-0417): its subtype's, with its Type's icon as a small badge in the corner (the Type decides the fit); a subtype
+ *  with no picture draws its Type's, with no badge. */
+function RelicPic({ r, className }: { r: Relic; className: string }) {
+  return <span className="rl-pic"><TypeIcon type={r.type} subtype={r.subtype} className={className} />{subtypeImg(r.subtype, r.type).startsWith('img/relics/sub/') && <TypeIcon type={r.type} className="rl-tbadge" />}</span>;
+}
+
 /** One unit: its portrait (a press picks it), name, and its relic socket; while a relic is dragged, that relic's change on it. */
 function UnitSocket({ s, u, picked, drag, hot, pop, onPick }: { s: GameState; u: Merc; picked: boolean; drag: Relic | null; hot: boolean; pop: boolean; onPick: () => void }) {
   const r = relicOf(s, u.id), f = r ? relicFor(s, u, r) : null;
@@ -61,7 +67,7 @@ function UnitSocket({ s, u, picked, drag, hot, pop, onPick }: { s: GameState; u:
       </button>
       <div className={`rl-sock${f ? (f.wrong ? ' wrong' : ' fit') : ' none'}`} data-testid="relic-socket">
         {r && f ? <>
-          <TypeIcon type={r.type} className="rl-sockic" />
+          <RelicPic r={r} className="rl-sockic" />
           <span className="rl-sockinfo"><StarRow n={r.star} size="xs" tip={false} /><b className="rl-pow">⚡{f.power}</b></span>
           {f.wrong && <span className="rl-half" data-testid="relic-half">½</span>}
           {f.works && <span className="rl-wait" data-testid="relic-works">⏳ wk {f.works}</span>}
@@ -111,7 +117,7 @@ function RelicTile({ s, r, f, best, own, matNow, dragging, grab, children }: {
   return (
     <article className={cls} data-testid="relic-offer" data-relic={r.id} onPointerDown={grab}>
       <div className="rl-art">
-        <TypeIcon type={r.type} className="rl-artic" />
+        <RelicPic r={r} className="rl-artic" />
         {f?.wrong && <span className="rl-half big" data-testid="relic-wrong">½</span>}
       </div>
       <div className="rl-tinfo">
@@ -141,7 +147,7 @@ function MaterialSlot({ s, cs, send, drag }: { s: GameState; cs: Choice[]; send:
   const can = !!drag && !drag.holder;
   return (
     <div className={`rl-matslot${can ? ' drop-fit' : ''}`} data-testid="relic-material-slot" data-rdrop="mat">
-      <span className={`rl-matsock${mat ? ' full' : ''}`}>{mat ? <TypeIcon type={mat.type} className="rl-sockic" /> : '♻️'}</span>
+      <span className={`rl-matsock${mat ? ' full' : ''}`}>{mat ? <RelicPic r={mat} className="rl-sockic" /> : '♻️'}</span>
       <span className="rl-matinfo">
         <b>Reliquary material</b>
         {mat ? <><span className="rl-matname">{mat.name} <StarRow n={mat.star} size="xs" tip={false} /> <ValueChip value={mat.value} /></span>
@@ -308,7 +314,7 @@ export function Relics({ s, cs, send, act, toast }: ScreenProps) {
           {tickets.length > 0 && <div className="rl-unknowns"><h4 className="rl-h">Relic Unknowns</h4><div className="rl-shelf">{tickets.map(t => <UnknownTile key={t.id} t={t} c={num(cs, 'rid', t.id)} send={send} />)}</div></div>}
         </div>}
       </>}
-      {dragRelic && <div className="dragghost rl-ghost" ref={ghost} style={{ transform: `translate(${pos.current.x}px, ${pos.current.y}px)` }} aria-hidden><TypeIcon type={dragRelic.type} className="rl-artic" /></div>}
+      {dragRelic && <div className="dragghost rl-ghost" ref={ghost} style={{ transform: `translate(${pos.current.x}px, ${pos.current.y}px)` }} aria-hidden><TypeIcon type={dragRelic.type} subtype={dragRelic.subtype} className="rl-artic" /></div>}
     </section>
   );
 }
