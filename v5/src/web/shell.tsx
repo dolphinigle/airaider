@@ -440,49 +440,8 @@ export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs:
   );
 }
 
-// ------------------------------------------------------------ D-0426 item 4: a rare find's reveal moment
-
-export type Find = Extract<GameEvent, { t: 'find' }>;
-/** A find drawn from itself (X2 review, D-0473: icons and star rows, not the text UI's lines): a ticket, a met or kept unit, a relic. */
-function FindThing({ s, v }: { s: GameState; v: FindView }) {
-  if (v.ticket) return <><TicketLine t={v.ticket} no={ticketNo(s, v.ticket.id)} kindIcon={KIND_ICON[v.ticket.kind] ?? '❔'} /><p className="note small">Lv {v.ticket.level}</p></>;
-  if (v.unit) return (
-    <>
-      <span className="row"><b>{v.unit.name}</b> <Stars n={unitStar(v.unit)} /></span>
-      <UnitIcons m={v.unit} />
-      <span className="row"><LeanChips leans={v.unit.leans ?? []} /></span>
-      {v.unit.backstory && <p className="note flav sh-flav" {...tip([v.unit.backstory])}>{v.unit.backstory}</p>}
-    </>
-  );
-  if (v.relic) return <RelicCard r={v.relic} s={s} />;
-  return <><b>{v.name}</b>{v.lines.map((l, k) => <p key={k} className="note">{l}</p>)}</>;
-}
-
-/**
- * The rare finds of the last steps (the engine's `find` events), each until the player closes it: the engine's headline, then the
- * thing as it stands now (findView: its name and line, which the AI may still be writing, and where it waits). In the page flow,
- * above the screen, so it never covers a button. The text UI prints the same events.
- */
-export function FindBanner({ s, finds, onClose }: { s: GameState; finds: Find[]; onClose: (i: number) => void }) {
-  if (!finds.length) return null;
-  return (
-    <div className="finds" aria-live="polite" data-testid="finds">
-      {finds.slice(0, 3).map((f, i) => {
-        const v = findView(s, f);
-        return (
-          <Panel key={`${f.ref}:${f.at}:${i}`} className={`find ${f.kind}${f.at === 'prize' ? ' prize' : ''}`}
-            icon={<span className="find-icon">{f.at === 'prize' ? '🎁' : KIND_ICON[f.kind] ?? '✨'}<Badge kind="new" tip={['Rare find']} /></span>}
-            title={<>{f.headline} <Stars n={f.star} /></>}
-            right={<button type="button" className="btn small go" onClick={() => onClose(i)}>Got it{finds.length > 1 ? ` (${finds.length - 1} more)` : ''}</button>}>
-            <div className="find-body" role="status">
-              {v ? <><FindThing s={s} v={v} /><p className="find-where">{v.where}</p></> : <p className="note">{f.detail}</p>}
-            </div>
-          </Panel>
-        );
-      })}
-    </div>
-  );
-}
+// D-1103 point 789: a rare find shows as its gold toast only (the reveal screens show the thing); its 'Got it' banner is gone, as the
+// event banners went with point 634
 
 // ------------------------------------------------------------ toasts: a step's events as icon and signed-number toasts
 

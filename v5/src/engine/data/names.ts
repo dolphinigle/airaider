@@ -3,7 +3,7 @@
 // names. Every number on a node is made by the engine (week/research.ts) from the tree and params, never written here. Drafts by
 // Claude for the designer to review in play.
 
-import { BATTLE_ITEMS, type BattleItemDef } from './battleItems';
+import { ARSENAL_FREE, BATTLE_ITEMS, type BattleItemDef } from './battleItems';
 
 /** The Arsenal's upgrade lines (its card's special labels): each unlock's items and goods, read off battleItems.ts. */
 function arsenalLines(): Record<string, string> {
@@ -11,6 +11,7 @@ function arsenalLines(): Record<string, string> {
   const groups = new Map<string, BattleItemDef[]>();
   for (const x of BATTLE_ITEMS) groups.set(x.unlock, [...(groups.get(x.unlock) ?? []), x]);
   for (const [label, xs] of groups) {
+    if (ARSENAL_FREE.includes(label)) continue; // D-1103 point 788: comes with the Arsenal, no upgrade node
     const x = xs[0]!, goods = [...new Set(xs.flatMap(i => i.goods))].join(', '), who = x.who === 'any' ? '' : `, for ${x.who} mercs`;
     out[label] = xs.length === 1 ? `unlocks ${x.name} (${goods})${who}: ${x.text}` : `unlocks ${xs.map(i => i.name).join(', ')} (${goods})${who}`;
   }

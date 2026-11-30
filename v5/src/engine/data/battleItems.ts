@@ -57,6 +57,8 @@ const bomb = (type: DamageType, name: string, mod: BattleMod): BattleItemDef => 
   text: `the whole squad, all quest: breaks the ${mod} foes' skin at the start of each fight, then hits every foe every 2 s (double on the broken skin)`,
 });
 
+/** D-1103 point 788 (the designer: "arsenal should open with whetstone automatically unlocked"): the unlocks that come with building the Arsenal, no upgrade node. */
+export const ARSENAL_FREE: readonly string[] = ['Whetstone'];
 export const BATTLE_ITEMS: BattleItemDef[] = [
   // T1: general buffs on the carrier (D-0981, D-0983; R93: +15% each, point 321); D-1006: on cheap goods
   { id: 'bandages', name: 'Bandages', tier: 1, who: 'any', goods: ['herbs'], unlock: 'Bandages', effect: 'bandages', text: 'heals 15% more of its max HP over the quest, shared over the heals between its fights' },

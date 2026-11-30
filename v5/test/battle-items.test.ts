@@ -131,9 +131,11 @@ describe('D-0978: the Arsenal', () => {
     for (const n of treeOf('Arsenal').filter(x => x.kind === 'special')) expect(nodeCost('Arsenal', n, 0)).toMatchObject({ prestige: 0 });
     expect(nodeCost('Arsenal', nodeDef('Arsenal', 'special:Bombs')!, 0).gold).toBeGreaterThan(0);
   });
-  it('one upgrade a T1, T2 or T4 item, one a whole T3 group; only bought upgrades unlock', () => {
+  it('one upgrade a T1, T2 or T4 item, one a whole T3 group; only bought upgrades unlock, and the Whetstone comes with the building', () => {
     const s = arsenal(newGame({ seed: 2 }), 3, ['Bandages', 'Bombs']);
-    expect(unlockedItems(s).map(d => d.id)).toEqual(['bandages', 'bomb-physical', 'bomb-spirit', 'bomb-chaos']); // R99: Shrapnel, Spirit, Dark
+    // D-1103 point 788: the Whetstone is unlocked with the Arsenal, no upgrade
+    expect(unlockedItems(s).map(d => d.id)).toEqual(['bandages', 'whetstone', 'bomb-physical', 'bomb-spirit', 'bomb-chaos']); // R99: Shrapnel, Spirit, Dark
+    expect(unlockedItems(newGame({ seed: 2 }))).toEqual([]); // no Arsenal, no items
   });
   it('its E divides each item\'s goods (x 1/E), as the Warehouse\'s does', () => {
     const s = arsenal(newGame({ seed: 2 }), 1, ['Bandages']), q = { wp: 10 } as Quest, d = BATTLE_ITEM.bandages!; // D-1019: an item's upkeep is its tier's share of a merc's WP on the card

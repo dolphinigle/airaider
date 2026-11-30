@@ -1825,3 +1825,7 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 786. **Todo: save slots.** The designer's words are in FT-060 (the real game).
 
 787. **A unit's attack bar under its HP in quest fights.** The designer, verbatim: "the attack cooldown bar (how close to attacking) should show under hp bars in quests" So each unit in a quest fight shows a thin gold bar under its HP bar, filling to its next action on the fight's clock (the sim's own times: a unit's first action, `next` after each action, a knock back's or a rally's new time) and white when it acts; it clears when the fight ends (display only: web/stage actor.ts and stage.ts, a `time` beat; web/quest/beats.ts).
+
+788. **The Arsenal opens with the Whetstone.** The designer, verbatim: "arsenal should open with whetstone automatically unlocked" So building the Arsenal unlocks the Whetstone at once, with no upgrade to buy (battleItems.ts ARSENAL_FREE, as the Market's free stalls); its upgrade node is gone from the Arsenal's tree. The paper is unchanged (a T1 node's price, outside the table's rows).
+
+789. **The rare-find "Got it" banner goes.** The designer, verbatim: "you still have several of the 'Got it' notification at top. pls remove. for example the 4* recruit notif" So the find banner at the top of the screen is removed, as the event banners went with point 634; a rare find keeps its gold toast with the rare-loot sound, the reveal screens show the thing, and the text UI still prints it.

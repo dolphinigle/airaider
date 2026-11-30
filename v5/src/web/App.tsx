@@ -8,7 +8,7 @@ import { sfx } from './sound';
 import { aiRequests, choices, eventBanner, newGame, prepPending, reportPending, step } from '../engine/index';
 import type { Choice, Command, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
-import { FindBanner, ResourcePanel, TopBar, StartScreen, stepToasts, type Find } from './shell';
+import { ResourcePanel, TopBar, StartScreen, stepToasts } from './shell';
 import { ToastLayer } from './kit';
 import { Board } from './screens/Board';
 import { BaseGrid } from './screens/Base';
@@ -108,7 +108,6 @@ export function App() {
   const [game, setGame] = useState<GameState | null>(null);
   const gameRef = useRef<GameState | null>(null);
   const [runHold, setRunHold] = useState(false); // the run screen stays while its last events play (the engine has moved to the Reward)
-  const [finds, setFinds] = useState<Find[]>([]); // D-0426 item 4: the rare finds not yet closed (shown once the run has played out)
   // D-0625, D-0626: a merc's line as the player gives it a job, a quest or a relic; gone after a few seconds or on the next action
   const [barkPop, setBarkPop] = useState<{ unit: string; line: string; n: number } | null>(null);
   useEffect(() => { if (!barkPop) return; const t = setTimeout(() => setBarkPop(null), BARK_MS); return () => clearTimeout(t); }, [barkPop]);
@@ -133,9 +132,6 @@ export function App() {
     gameRef.current = r.state;
     noteRaised(g, r.state); // FT-057 (D-1190): a build or tier waits for its tile's animation on the Base grid
     setGame(r.state);
-    // a Prestige prize has its own popup on the report (D-0593), so it is not also announced in the banner (the designer, 2026-11-14)
-    const found = r.events.filter((e): e is Find => e.t === 'find' && e.at !== 'prize');
-    if (found.length) setFinds(f => [...f, ...found]);
     const said = r.events.filter(e => e.t === 'bark').at(-1);
     setBarkPop(said?.t === 'bark' ? { unit: said.unit, line: said.line, n: Date.now() } : null);
     if (said?.t === 'bark') speak(r.state.roster.mercs.find(x => x.id === said.unit), said.on === 'gift' ? 'thanks' : said.on, true); // D-0785
@@ -186,8 +182,8 @@ export function App() {
     const g = gameRef.current, door = g && g.phase === 'plan' ? choices(g).find(c => c.cmd.t === 'open' && c.cmd.screen === 'paper') : undefined;
     if (door) sendNow(door);
   }, [introKey, sendNow]);
-  const begin = (seed: number): void => { clearRaised(); setRunHold(false); setFinds([]); setGame(newGame({ seed })); setPrefs(p => ({ ...p, seed })); };
-  const resume = (g: GameState): void => { clearRaised(); setRunHold(false); setFinds([]); setGame(g); };
+  const begin = (seed: number): void => { clearRaised(); setRunHold(false); setGame(newGame({ seed })); setPrefs(p => ({ ...p, seed })); };
+  const resume = (g: GameState): void => { clearRaised(); setRunHold(false); setGame(g); };
 
   const quietRef = useRef(false);
   useEffect(() => { if (quietRef.current) closeIntro(); });
@@ -224,7 +220,6 @@ export function App() {
         {/* D-0451, D-0452 (E-0123): the resource rail; hidden while the run plays, so the battle takes the full width */}
         {!showRun && <ResourcePanel s={game} cs={cs} act={act} send={send} />}
         <div className="stagecol">
-          {!showRun && <FindBanner s={game} finds={finds} onClose={i => setFinds(f => f.filter((_, k) => k !== i))} />}
           {showRun
             ? <Run key={`run-${game.week}`} {...props} hold={setRunHold} />
             : View ? <View key={`${game.screen.name}:${game.screen.id ?? ""}`} {...props} /> : <Stub {...props} />}

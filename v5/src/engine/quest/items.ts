@@ -5,7 +5,7 @@
 // cover cannot be picked. Pure reads plus the packItem command; the fight effects are fight/sim.ts and quest/run.ts.
 
 import { P } from '../params';
-import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_TEXT, MOD_ANSWERS, itemGlyph, type BattleItemDef } from '../data';
+import { ARSENAL_FREE, BATTLE_ITEM, BATTLE_ITEMS, ELITE_TEXT, MOD_ANSWERS, itemGlyph, type BattleItemDef } from '../data';
 import type { Choice, GameEvent, GameState, Merc, Quest } from '../types';
 import { err, findMerc } from '../util';
 import { attackOf } from '../roster';
@@ -26,7 +26,8 @@ function unlockedLabels(s: GameState): Set<string> {
   const b = s.base.buildings[P.items.building];
   if (!b) return new Set();
   const act = activeNodes(s, b);
-  return new Set(Object.keys(act).filter(id => (act[id] ?? 0) > 0 && id.startsWith('special:')).map(id => id.slice('special:'.length)));
+  // D-1103 point 788: P.items.free's unlocks come with the building
+  return new Set([...ARSENAL_FREE, ...Object.keys(act).filter(id => (act[id] ?? 0) > 0 && id.startsWith('special:')).map(id => id.slice('special:'.length))]);
 }
 /** D-0978: the battle items the Arsenal has unlocked, in catalogue order. */
 export const unlockedItems = (s: GameState): BattleItemDef[] => { const on = unlockedLabels(s); return BATTLE_ITEMS.filter(x => on.has(x.unlock)); };
