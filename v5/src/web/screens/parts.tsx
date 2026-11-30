@@ -23,7 +23,7 @@ export function AheadChips({ g, size = 'sm' }: { g: LevelGate; size?: 'sm' | 'md
   const icon = g.stat === 'Terror' ? '⛓' : '🙂';
   return (
     <span className="k-ahead" data-testid="gate-ahead">
-      {g.ahead.map(a => (
+      {g.ahead.filter(a => a.need !== 0).map(a => ( /* a level that needs no Morale (Lv 2) shows no chip */
         <Chip key={a.level} size={size} icon={icon} n={a.need ?? '—'} text={`Lv ${a.level}`} tone={a.need != null && g.morale >= a.need ? 'ok' : 'plain'} short={a.need == null}
           tip={[`Lv ${a.level}`, a.need != null ? `needs ${g.stat} ${r1(a.need)}` : 'out of reach while over the manpower limit', a.need != null ? (g.morale >= a.need ? 'reached' : `${r1(a.need - g.morale)} to go`) : null]} />
       ))}
