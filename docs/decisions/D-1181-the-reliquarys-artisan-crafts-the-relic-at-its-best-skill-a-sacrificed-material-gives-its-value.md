@@ -19,7 +19,7 @@ The designer found the Reliquary's relic "not very fun because the relic isnt "r
   - **Its skill:** by default the worker's highest skill, so it works for every skill (the designer: "by default it should use the highest skill the assigned merc have, so it works for ALL skills"). When the Skill notice names a skill, it works at that one instead, even a low one ("the upgrade fors kill selection allwos you to pick the skill").
   - **Work and Effectiveness** read exactly as any Job at that skill ("the "effectivness" computation for this should be special: its the skill's, instead of a fixed skill"). The ticket's rarity stays the Inn's rule on that work x (1 + Effectiveness).
   - **The relic leans to that skill:** its Skill quality, at the notice's strength (Likely, 80%).
-- **Skill Type leans** (point 716, Claude's table, accepted by "ok go ahead"; the designer: "the type should be a LEAN instead of fixed. some can have multiple leans, some can have no leans"). The crafting skill adds a Type lean at Likely: one of its Types picked at random when it has two, none when it has none. The Type notice beats it.
+- **Skill Type leans** (**amended by D-1182, D-1103 points 723-724:** the skill leans one of its subtypes, the designer's table, and the Type follows; the Type notice names one of those Types) (point 716, Claude's table, accepted by "ok go ahead"; the designer: "the type should be a LEAN instead of fixed. some can have multiple leans, some can have no leans"). The crafting skill adds a Type lean at Likely: one of its Types picked at random when it has two, none when it has none. The Type notice beats it.
 
   | Skill | Type lean |
   |---|---|
@@ -46,7 +46,7 @@ The designer found the Reliquary's relic "not very fun because the relic isnt "r
 - **The material, from the Reliquary's tier 2** (point 717: "you should be able to SACRIFICE another relic there to use as material -- it will TRANSFER the value stars"; then "ok starting from T2").
   - A material slot on the Reliquary's card and in the Relic menu: any relic in the stock; a held one is taken off first.
   - At End week, if the Artisan worked, the crafted relic takes the material's value (so its Value stars) in place of the lowest, and the material is consumed. One a week. With no crafter that week, the material stays.
-  - The material adds two leans at a new weakest strength, **Slight (20%)** (point 718: "40% is too high. i think 15-20%"): its Type and its best-starred quality, marked as the material's on the ticket.
+  - The material adds two leans at a new weakest strength, **Slight (20%)** (point 718: "40% is too high. i think 15-20%"): its Type and its best-starred quality, marked as the material's on the ticket. **Amended by D-1182 (points 719, 721):** no leans; the material carries over by chance (its value shrunk 5% or 10% half the time, one quality 25%); Slight is gone.
   - Strength order: the notices, then the crafter's skill, then the material; a weaker lean of the same kind gives way.
 - **"Made by" and lore** (point 718).
   - The relic stores its crafter (unit id and name) and its material (name, Type). Both UIs show "Made by <name>" (the face on the web) and "Material: <relic>" as data.

@@ -31,7 +31,7 @@ The designer found the Forge "VERY VERY annoying" (D-1103 point 693). Relics go 
 |---|---|---|
 | Furniture | Chair, Bed, Storage, Table, Lighting | furniture.png |
 | Clothing | Cloak, Coat, Robe, Hat, Boots, Gloves, Clothes, Accessory | wearable.png |
-| Metalwork | Weapon, Armour, Shield, Restraints, Tool, Cookware, Tableware | metalwork.png |
+| Metalwork | Weapon, Armour, Shield, Restraints, Tool, Cookware, Tableware, Gear, Ammunition, Machinery (D-1182, D-1103 point 723) | metalwork.png |
 | Baubles | Valuables, Trinkets, Ingredient, Potion, Loot, Curio, Material (D-1103 point 720) | baubles.png |
 | Literature | Tome, Scroll, Map, Book, Journal, Recipes | literature.png |
 | Artwork | Painting, Statue, Tapestry, Instruments, Trophy | decor.png |
