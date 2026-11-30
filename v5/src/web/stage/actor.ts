@@ -131,7 +131,7 @@ function small(img: HTMLImageElement): HTMLCanvasElement {
   c.getContext('2d')!.drawImage(img, 0, 0, c.width, c.height); smallCache.set(img, c); return c;
 }
 export interface Status { dot: Element | null; stun: boolean; weak: boolean; mark: boolean; glow: Element | null; look: 'aura' | 'lit' | 'both'; aura: 'elite' | 'boss' | 'str' | null; ring: string | null; sources: boolean; breath: boolean }
-export interface Bars { hp: number; max: number }
+export interface Bars { hp: number; max: number; shield?: number } // shield: a Block or Ward's pool, drawn blue after the HP (D-1103 point 780)
 
 export class Actor {
   S: Sheet; fh: number; k: number; gx0: number; H: number;
@@ -327,6 +327,9 @@ export class Actor {
       const w = 64, x = this.ox() - w / 2 + this.f * ((F.box[0] + F.box[2]) / 2 - this.gx0) * this.k * 0.3, k = clamp(this.bars.hp / Math.max(1, this.bars.max), 0, 1);
       ctx.save(); ctx.fillStyle = 'rgba(8,10,14,.78)'; ctx.beginPath(); ctx.roundRect(x - 2, top - 2, w + 4, 9, 3); ctx.fill();
       ctx.fillStyle = this.side === 'squad' ? '#5cc79c' : '#e2584a'; ctx.fillRect(x, top, w * k, 5);
+      // D-1103 point 780 (the designer: "combat hp bar should show the shield as blue lifebar (the ones from ward etc)"): the shield after the HP, kept inside the bar
+      const sk = clamp((this.bars.shield ?? 0) / Math.max(1, this.bars.max), 0, 1);
+      if (sk > 0) { const sx = Math.min(x + w * k, x + w - w * sk); ctx.fillStyle = '#5aa8ff'; ctx.fillRect(sx, top, w * sk, 5); ctx.fillStyle = 'rgba(255,255,255,.55)'; ctx.fillRect(sx, top, w * sk, 1.5); }
       const pills = [this.st.weak && 'Weakened', this.st.dot && (this.st.dot === 'Physical' ? 'Bleeding' : this.st.dot === 'Fire' ? 'Burning' : 'Poisoned'), this.st.stun && 'Stunned', this.st.mark && 'Marked'].filter(Boolean) as string[];
       ctx.font = '600 11px Inter, system-ui, sans-serif'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
       let px = x; for (const p of pills) { const pw = ctx.measureText(p).width + 10; ctx.fillStyle = 'rgba(20,16,30,.88)'; ctx.beginPath(); ctx.roundRect(px, top - 17, pw, 14, 7); ctx.fill(); ctx.fillStyle = '#f2e9ff'; ctx.fillText(p, px + 5, top - 10); px += pw + 3; }

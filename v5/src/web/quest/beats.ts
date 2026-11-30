@@ -405,6 +405,8 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
           }
           for (const h of hits) if (h.down) { fight.dead.add(h.to); if (isMerc(h.to)) memo.down.add(h.to); else fallen.push(h.to); }
         }
+        // D-1103 point 780: a hit a Block or Ward took spends the whole shield (sim.ts: the block goes to 0 on a hit)
+        for (const h of hits) if (h.tags.some(t => t.startsWith('ward −') || t.startsWith('block −'))) S({ t: 'status', actor: h.to, set: {}, shield: 0 });
         // D-1119: the ward scroll's answer, named on the first foe hit it cuts in each fight
         if (ward && !merc && !wardShown) {
           const h = hits.find(x => isMerc(x.to) && x.tags.some(t => t.startsWith(wardTag(ward))));
@@ -414,6 +416,7 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
         for (const x of e.help) {
           if (x.kind === 'heal') { S({ t: 'status', actor: x.to, set: {}, hp: round(x.hp) }); if (shown(x.amount)) U({ t: 'pop', actor: x.to, text: `+${shown(x.amount)}`, tone: 'heal' }); }
           else if (x.kind === 'ward' && shown(x.amount)) U({ t: 'pop', actor: x.to, text: `🛡 ${shown(x.amount)}`, tone: 'ward' });
+          if (x.kind === 'ward') S({ t: 'status', actor: x.to, set: {}, shield: round(x.amount) }); // D-1103 point 780: the shield on its bar
         }
         if (!hits.length && e.help.some(x => x.kind === 'heal')) U({ t: 'sound', name: 'heal' });
         else if (!hits.length && e.help.some(x => x.kind === 'ward')) U({ t: 'sound', name: 'ward' });
@@ -503,6 +506,7 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
       default: if ('text' in e) log((e as { text: string }).text);
     }
   }
+  if (node.kind === 'fight') for (const id of run.squad) S({ t: 'status', actor: id, set: {}, shield: 0 }); // D-1103 point 780: a shield ends with its fight
   // the tail, before the quest's end: the hoard's loot (its gold and every piece, out of the opened hoard), then the words after the node
   const end = items.findIndex(x => 'ui' in x && x.ui.t === 'end'), tail = end < 0 ? [] : items.splice(end);
   if (node.kind === 'treasure') {

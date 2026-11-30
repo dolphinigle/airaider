@@ -1809,3 +1809,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 778. **Todos: tier at a glance in the art; research as a build menu.** The designer's words are in FT-055 and FT-056.
 
 779. **Todo: construction animated.** The designer's words are in FT-057 (the real game; v5 if cheap).
+
+780. **A shield shows blue on the combat HP bar.** The designer, verbatim: "combat hp bar should show the shield as blue lifebar (the ones from ward etc)" So a Block or a Ward's pool (sim.ts: a unit's block, spent whole by the next hit) is drawn blue after the HP on the stage's bar, kept inside the bar: set when the ward or block is given, gone when a hit takes it, cleared at each fight's end (display only: web/stage actor.ts, stage.ts's status beat, web/quest/beats.ts).
