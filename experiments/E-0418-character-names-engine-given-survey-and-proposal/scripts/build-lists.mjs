@@ -3,8 +3,9 @@
 // Deterministic: a fixed seed for the letter chain. Light: a few seconds on one core.
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import * as F from './filters.mjs';
-import { SEEDS, TRAIN } from './seeds.mjs';
-import { COMPOUNDS, CATFOLK_HOUSES } from './compounds.mjs';
+import { SEEDS, TRAIN, OWN } from './seeds.mjs';
+const consRun = (s, end) => { const w = s.toLowerCase().replace(/([aeiou])w/g, '$1'); const m = end ? w.match(/[^aeiouy]*$/)[0] : w.match(/^[^aeiouy]*/)[0]; return m.replace(/th|ch|sh|ph|ck|ng|gh|wh/g, 'X').length; };
+import { COMPOUNDS, CATFOLK_HOUSES, ELF_GIVEN } from './compounds.mjs';
 import { parseSets, generator } from './tcod-namegen.mjs';
 
 const HERE = new URL('..', import.meta.url).pathname;
@@ -24,6 +25,8 @@ const parseCsv = text => {
   return rows.slice(1);
 };
 const MALE = 'Q12308941', FEMALE = 'Q11879590', MAN = 'Q6581097', WOMAN = 'Q6581072';
+// a citizen list keeps a name borne by at least this many people (one bearer is often a foreigner or a typo)
+const CIT_MIN = { iran: 2 };
 const SOURCE_NOTE = {};
 function load(src) {
   // wikt:<stem> | wd:given-<lang>:m|f | wd:family-<lang> | cit:<country>:m|f | citfam:<country>
@@ -37,8 +40,16 @@ function load(src) {
     if (!b) return rows.map(r => r[0]);
     return rows.filter(r => r[1]?.endsWith(b === 'm' ? MALE : FEMALE)).map(r => r[0]);
   }
-  if (kind === 'cit') { const rows = parseCsv(readFileSync(RAW + 'wd/citizens-given-' + a + '.csv', 'utf8')); return rows.filter(r => r[1]?.endsWith(b === 'm' ? MAN : WOMAN) && (a !== 'iran' || +r[2] >= 2)).map(r => r[0]); }
-  if (kind === 'citfam') return parseCsv(readFileSync(RAW + 'wd/citizens-family-' + a + '.csv', 'utf8')).map(r => r[0]);
+  if (kind === 'cit') { const f = RAW + 'wd/citizens-given-' + a + '.csv'; if (!existsSync(f)) return (console.warn('missing', f), []); const rows = parseCsv(readFileSync(f, 'utf8')); return rows.filter(r => r[1]?.endsWith(b === 'm' ? MAN : WOMAN) && (!CIT_MIN[a] || +r[2] >= CIT_MIN[a])).map(r => r[0]); }
+  if (kind === 'citfam') { const f = RAW + 'wd/citizens-family-' + a + '.csv'; if (!existsSync(f)) return (console.warn('missing', f), []); return parseCsv(readFileSync(f, 'utf8')).map(r => r[0]); }
+  // round 4: people of old states (hist: the first word of the person's label) and medieval people (med: their given-name items)
+  if (kind === 'hist') { const f = RAW + 'wd/hist-' + a + '.csv'; if (!existsSync(f)) return (console.warn('missing', f), []); return parseCsv(readFileSync(f, 'utf8')).filter(r => !b || r[1]?.endsWith(b === 'm' ? MAN : WOMAN)).map(r => r[0].split(/[ ,(]/)[0]); }
+  if (kind === 'med') { const f = RAW + 'wd/med-' + a + '.csv'; if (!existsSync(f)) return (console.warn('missing', f), []); return parseCsv(readFileSync(f, 'utf8')).filter(r => r[1]?.endsWith(b === 'm' ? MAN : WOMAN)).map(r => r[0]); }
+  // round 4: Roman women carried the feminine form of the family's nomen (Julius: Julia) and often of a cognomen (Priscus: Prisca)
+  // (a cognomen is often a nickname for the body, Dentatus "toothed", Cornutus "horned": only its women's diminutive and
+  // adjective forms are taken, Paulina, Marcella, Aemiliana)
+  if (kind === 'fem') return load('wikt:' + a).map(n => F.normalize(n)).filter(n => /^[A-Z][a-z]+(ius|us)$/.test(n)).map(n => n.replace(/(ius|us)$/, m => (m === 'ius' ? 'ia' : 'a')))
+    .filter(n => a !== 'Latin_cognomina' || /(ina|illa|ella|iana)$/.test(n));
   if (kind === 'gen') return GENERATED[a + ':' + b] ?? [];
   if (kind === 'ext') { const f = RAW + 'ext/' + a + '.json'; return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : (console.warn('missing', f), []); }
   throw new Error(src);
@@ -55,10 +66,24 @@ const GENERATED = {};
 }
 
 // ---------- the human strands ----------
+// Round 4 (D-1103 point 747, "1000 names per game ... per race"): more free sources for the Southern strands (Wikidata, CC0;
+// Wiktionary category titles), fetched by scripts/fetch-r4.mjs and scripts/wikt.mjs.
+const wk = (langs, g) => langs.map(l => `wikt:${l}_${g === 'm' ? 'male' : 'female'}_given_names`);
+const WIKT_R4 = {
+  persian: { m: wk(['Tajik', 'Pashto', 'Northern_Kurdish', 'Central_Kurdish', 'Old_Persian', 'Middle_Persian', 'Parthian', 'Bactrian', 'Avestan', 'Persian'], 'm'), f: wk(['Tajik', 'Pashto', 'Northern_Kurdish', 'Central_Kurdish', 'Old_Persian', 'Avestan', 'Persian'], 'f') },
+  polynesian: { m: wk(['Samoan', 'Tongan', 'Rarotongan', 'Tokelauan'], 'm'), f: wk(['Samoan', 'Rarotongan'], 'f') },
+  island: { m: wk(['Indonesian', 'Javanese', 'Malay', 'Tagalog', 'Cebuano'], 'm'), f: wk(['Indonesian', 'Javanese', 'Malay', 'Tagalog', 'Cebuano'], 'f') },
+};
+const PERSIAN_R4 = g =>[...['pashto', 'dari', 'ossetian', 'middlepersian', 'oldpersian', 'parthian', 'sogdian', 'avestan'].map(l => `wd:given-${l}:${g}`),
+  `cit:afghanistan:${g}`, `cit:tajikistan:${g}`, `cit:ethpersian:${g}`, `hist:persia:${g}`, ...WIKT_R4.persian[g]];
+const POLY_R4 = g => [...['tahitian', 'niuean', 'tokelauan', 'tuvaluan', 'marquesan'].map(l => `wd:given-${l}:${g}`),
+  `cit:frenchpolynesia:${g}`, `cit:niue:${g}`, `cit:tokelau:${g}`, `cit:ethpolynesian:${g}`, `hist:polynesia:${g}`, ...WIKT_R4.polynesian[g]];
+const ISLAND_SRC = g => [...['indonesian', 'javanese', 'sundanese', 'balinese', 'malay', 'tagalog', 'filipino', 'cebuano', 'ilocano', 'tobabatak', 'minangkabau'].map(l => `wd:given-${l}:${g}`),
+  `cit:indonesia:${g}`, `cit:philippines:${g}`, `cit:ethisland:${g}`, ...WIKT_R4.island[g]];
 const HUMAN = [
   { race: 'northern', strand: 'nordic', title: 'Northern human, Nordic strand', intl: true, oldSources: ['wikt:Old_Norse_male_given_names', 'wikt:Old_Norse_female_given_names', 'wd:given-oldnorse:m', 'wd:given-oldnorse:f'],
-    men: ['wikt:Norwegian_male_given_names', 'wikt:Swedish_male_given_names', 'wikt:Danish_male_given_names', 'wikt:Icelandic_male_given_names', 'wikt:Old_Norse_male_given_names', 'wd:given-icelandic:m', 'wd:given-oldnorse:m', 'wd:given-norwegian:m', 'wd:given-swedish:m', 'wd:given-danish:m', 'wd:given-faroese:m'],
-    women: ['wikt:Norwegian_female_given_names', 'wikt:Swedish_female_given_names', 'wikt:Danish_female_given_names', 'wikt:Icelandic_female_given_names', 'wikt:Old_Norse_female_given_names', 'wd:given-icelandic:f', 'wd:given-oldnorse:f', 'wd:given-norwegian:f', 'wd:given-swedish:f', 'wd:given-danish:f', 'wd:given-faroese:f'],
+    men: ['wikt:Norwegian_male_given_names', 'wikt:Swedish_male_given_names', 'wikt:Danish_male_given_names', 'wikt:Icelandic_male_given_names', 'wd:given-icelandic:m', 'wd:given-norwegian:m', 'wd:given-swedish:m', 'wd:given-danish:m', 'wd:given-faroese:m'],
+    women: ['wikt:Norwegian_female_given_names', 'wikt:Swedish_female_given_names', 'wikt:Danish_female_given_names', 'wikt:Icelandic_female_given_names', 'wd:given-icelandic:f', 'wd:given-norwegian:f', 'wd:given-swedish:f', 'wd:given-danish:f', 'wd:given-faroese:f'],
     family: ['wikt:Norwegian_surnames', 'wikt:Swedish_surnames', 'wikt:Danish_surnames', 'wd:family-norwegian', 'wd:family-swedish', 'wd:family-danish'] },
   { race: 'northern', strand: 'slavic', title: 'Northern human, Slavic strand', intl: true, familyNoFeminine: true, minSources: 2,
     men: ['wikt:Polish_male_given_names', 'wikt:Czech_male_given_names', 'wikt:Slovak_male_given_names', 'wikt:Slovene_male_given_names', 'wikt:Serbo_Croatian_male_given_names', 'wikt:Russian_male_given_names', 'wd:given-russian:m', 'wd:given-ukrainian:m', 'wd:given-bulgarian:m', 'wd:given-belarusian:m', 'wd:given-polish:m', 'wd:given-czech:m', 'wd:given-slovak:m', 'wd:given-slovene:m', 'wd:given-serbian:m', 'wd:given-croatian:m', 'wd:given-serbocroatian:m', 'wd:given-macedonian:m'],
@@ -66,11 +91,13 @@ const HUMAN = [
     family: ['wikt:Polish_surnames@3000', 'wikt:Czech_surnames@2500', 'wikt:Slovene_surnames', 'wikt:Serbo_Croatian_surnames', 'wikt:Russian_surnames'] },
   { race: 'western', strand: 'castle', title: 'Western human, Castle strand (old English and Norman)', familyWordsOk: true,
     men: ['wikt:Old_English_male_given_names', 'wikt:Old_French_male_given_names', 'wikt:Middle_English_male_given_names', 'wikt:English_male_given_names_from_Germanic_languages', 'wikt:English_male_given_names_from_Old_English', 'wd:given-oldenglish:m'],
-    women: ['wikt:Old_English_female_given_names', 'wikt:Old_French_female_given_names', 'wikt:Middle_English_female_given_names', 'wikt:English_female_given_names_from_Germanic_languages', 'wikt:English_female_given_names_from_Old_English', 'wd:given-oldenglish:f'],
+    // round 4: and the given names of medieval women of England, France and their neighbours (born before 1450; Wikidata)
+    women: ['wikt:Old_English_female_given_names', 'wikt:Old_French_female_given_names', 'wikt:Middle_English_female_given_names', 'wikt:English_female_given_names_from_Germanic_languages', 'wikt:English_female_given_names_from_Old_English', 'wd:given-oldenglish:f', 'wd:given-oldfrench:f', 'wd:given-anglonorman:f', 'wd:given-middleenglish:f', 'med:castle:f'],
     family: ['wikt:English_surnames_from_Old_English', 'wikt:English_surnames_from_Middle_English', 'wikt:English_surnames_from_Old_French', 'wikt:English_surnames_from_Norman'] },
   { race: 'western', strand: 'romangreek', title: 'Western human, Roman and Greek strand', familyNoFeminine: true,
     men: ['wikt:Latin_male_given_names', 'wikt:Ancient_Greek_male_given_names', 'wd:given-latin:m', 'wd:given-ancientgreek:m'],
-    women: ['wikt:Latin_female_given_names', 'wikt:Ancient_Greek_female_given_names', 'wd:given-latin:f', 'wd:given-ancientgreek:f'],
+    // round 4: the feminine of the Roman family names (Julius: Julia), as Roman women were named, and the women of Rome and Greece
+    women: ['wikt:Latin_female_given_names', 'wikt:Ancient_Greek_female_given_names', 'wd:given-latin:f', 'wd:given-ancientgreek:f', 'fem:Latin_nomina_gentilia', 'fem:Latin_cognomina', 'hist:rome:f', 'hist:greece:f'],
     family: ['wikt:Latin_cognomina', 'wikt:Latin_nomina_gentilia', 'wd:family-greek'] },
   { race: 'eastern', strand: 'japanese', title: 'Eastern human, Japanese strand', minLen: 2,
     men: ['wd:given-japanese:m', 'ext:sterpe-male'], women: ['wd:given-japanese:f', 'ext:sterpe-female'], family: ['wd:family-japanese', 'ext:sterpe-surnames'] },
@@ -79,12 +106,18 @@ const HUMAN = [
   { race: 'eastern', strand: 'korean', title: 'Eastern human, Korean strand', minLen: 2, joinHyphen: true,
     men: ['wd:given-korean:m'], women: ['wd:given-korean:f'], family: ['wd:family-korean'] },
   { race: 'southern', strand: 'persian', title: 'Southern human, Persian-style strand',
-    men: ['wd:given-persian:m', 'wd:given-tajik:m', 'wd:given-kurdish:m', 'cit:iran:m'], women: ['wd:given-persian:f', 'wd:given-tajik:f', 'wd:given-kurdish:f', 'cit:iran:f'],
+    // round 4: the other Iranian languages, old and new (Pashto, Dari, Ossetian, Middle Persian, Parthian, Sogdian, Avestan), the
+    // citizens of Afghanistan and Tajikistan, and the people of the old Iranian states (Achaemenid, Parthian, Sasanian and after)
+    men: ['wd:given-persian:m', 'wd:given-tajik:m', 'wd:given-kurdish:m', 'cit:iran:m', ...PERSIAN_R4('m')], women: ['wd:given-persian:f', 'wd:given-tajik:f', 'wd:given-kurdish:f', 'cit:iran:f', ...PERSIAN_R4('f')],
     family: ['wd:family-persian', 'citfam:iran'] },
   { race: 'southern', strand: 'polynesian', title: 'Southern human, Polynesian-style strand', intl: true,
-    men: ['wikt:Hawaiian_male_given_names', 'wd:given-hawaiian:m', 'wd:given-maori:m', 'wd:given-samoan:m', 'wd:given-tongan:m', 'cit:samoa:m', 'cit:tonga:m', 'cit:tuvalu:m', 'cit:cookislands:m'],
-    women: ['wikt:Hawaiian_female_given_names', 'wd:given-hawaiian:f', 'wd:given-maori:f', 'wd:given-samoan:f', 'wd:given-tongan:f', 'cit:samoa:f', 'cit:tonga:f', 'cit:tuvalu:f', 'cit:cookislands:f'],
+    men: ['wikt:Hawaiian_male_given_names', 'wd:given-hawaiian:m', 'wd:given-maori:m', 'wd:given-samoan:m', 'wd:given-tongan:m', 'cit:samoa:m', 'cit:tonga:m', 'cit:tuvalu:m', 'cit:cookislands:m', ...POLY_R4('m')],
+    women: ['wikt:Hawaiian_female_given_names', 'wd:given-hawaiian:f', 'wd:given-maori:f', 'wd:given-samoan:f', 'wd:given-tongan:f', 'cit:samoa:f', 'cit:tonga:f', 'cit:tuvalu:f', 'cit:cookislands:f', ...POLY_R4('f')],
     family: ['wikt:Hawaiian_surnames', 'citfam:samoa', 'citfam:tonga', 'citfam:tuvalu', 'citfam:cookislands'] },
+  // round 4 (D-1103 point 748): the third Southern strand, the tropical islands of Southeast Asia (Indonesian peoples, Malay,
+  // Filipino native forms). Arabic, Islamic, Christian and Sanskrit-god names out, Dutch, English, Spanish and Portuguese forms out.
+  { race: 'southern', strand: 'island', title: 'Southern human, Island-style strand', intl: true,
+    men: ISLAND_SRC('m'), women: ISLAND_SRC('f'), family: ['wikt:Indonesian_surnames', 'wikt:Tagalog_surnames', 'wikt:Cebuano_surnames', 'wikt:Ilocano_surnames', 'wd:family-indonesian', 'wd:family-tobabatak', 'wd:family-tagalog', 'wd:family-filipino', 'citfam:indonesia', 'citfam:philippines', 'citfam:ethisland'] },
 ];
 
 // International names (Kevin in a Norwegian list, John among Samoan citizens): Wiktionary's English given names, unless the name
@@ -98,6 +131,44 @@ const PROOF = {
   polynesian: proof(['wikt:Hawaiian_male_given_names', 'wikt:Hawaiian_female_given_names', 'wikt:Hawaiian_given_names', 'wd:given-hawaiian:m', 'wd:given-hawaiian:f', 'wd:given-maori:m', 'wd:given-maori:f', 'wd:given-samoan:m', 'wd:given-samoan:f', 'wd:given-tongan:m', 'wd:given-tongan:f']),
 };
 const PERSIAN_OWN = proof(['wd:given-persian:m', 'wd:given-persian:f', 'wd:given-tajik:m', 'wd:given-tajik:f', 'wd:given-kurdish:m', 'wd:given-kurdish:f']);
+// Round 4: the Island-style strand keeps names of the islands' own make. Out: European given names (Spanish, Portuguese, Dutch,
+// French, German, Italian, English), Arabic, Hebrew and Turkish ones, and the words the islands' languages took from Spanish,
+// Dutch, English and Arabic (Wiktionary's "borrowed from" categories); Dutch-era and Arabic spellings (oe, dj, tj, kh, sy, f, v,
+// z, q); Hindu and old Philippine gods and the epic heroes of wayang (Wisnu, Dewi, Arjuna, Bathala), and famous people.
+const lower = srcs => new Set(srcs.flatMap(load).map(n => F.normalize(n).toLowerCase()));
+const ISLAND_FOREIGN = new Set([...lower(['spanish', 'portuguese', 'dutch', 'french', 'german', 'italian', 'arabic', 'hebrew', 'turkish', 'persian'].flatMap(l => ['wd:given-' + l + ':m', 'wd:given-' + l + ':f'])),
+  ...lower(['Tagalog_terms_borrowed_from_Spanish', 'Cebuano_terms_borrowed_from_Spanish', 'Indonesian_terms_borrowed_from_Arabic', 'Indonesian_terms_borrowed_from_Dutch', 'Malay_terms_borrowed_from_Arabic', 'Tagalog_terms_borrowed_from_English', 'Indonesian_terms_borrowed_from_English',
+    'Tagalog_terms_derived_from_Spanish', 'Cebuano_terms_derived_from_Spanish', 'Tagalog_terms_derived_from_English', 'Cebuano_terms_derived_from_English', 'Indonesian_terms_derived_from_Arabic', 'Indonesian_terms_derived_from_Dutch', 'Indonesian_terms_derived_from_Hebrew', 'Indonesian_terms_derived_from_Portuguese', 'Indonesian_terms_derived_from_Latin', 'Indonesian_terms_derived_from_Ancient_Greek', 'Malay_terms_derived_from_Arabic', 'Javanese_terms_derived_from_Arabic', 'Tagalog_terms_derived_from_Hebrew', 'Cebuano_terms_derived_from_Hebrew', 'Tagalog_terms_derived_from_Hokkien', 'Tagalog_diminutives_of_male_given_names', 'Tagalog_diminutives_of_female_given_names', 'Tagalog_male_given_names_from_Spanish'].map(c => 'wikt:' + c)),
+  ...ENGLISH_GIVEN]);
+// a surname Wiktionary files as Tagalog, Cebuano, Ilocano or Indonesian too stays (Filipino families abroad put Dimaano among the English surnames)
+const ISLAND_OWN_FAMILY = lower(['wikt:Tagalog_surnames', 'wikt:Cebuano_surnames', 'wikt:Ilocano_surnames', 'wikt:Indonesian_surnames']);
+const ISLAND_FAMILY_FOREIGN = new Set([...lower(['wd:family-portuguese', 'wd:family-dutch', 'wd:family-chinese', 'wd:family-japanese', 'wd:family-korean', 'wikt:English_surnames_from_Old_English', 'wikt:English_surnames_from_Middle_English', 'wikt:English_surnames_from_Old_French',
+  ...['German', 'Dutch', 'Italian', 'Spanish', 'Portuguese', 'French'].map(l => 'wikt:' + l + '_surnames')]), ...[...lower(['wikt:English_surnames'])].filter(n => !ISLAND_OWN_FAMILY.has(n)), ...ISLAND_FOREIGN]);
+const ISLAND_ARABIC = /^(abd|abu|nur|siti|muh|moh|ahm|hasan|hasb|hus[ae]|husn|ism|yus|yun|zul|zai|zak|syam|syar|syah|rahm|rahim|ridw|rizk|fath|faiz|fauz|hidayat|hamd|hamz|mahm|mukh|must|umar|usm|ilham|ikhw|ikhl|lutf|maul|imam|iman|amin|aziz|khair|khoir|taufi|tauf|ali$|isa$|musa$|nabi|rasy|rosy|dzul|sholih|soleh|saleh|salim|salman|sulaim|sulai|sule|ibrah|ishak|yahy|yaq|yak[uo]b|ismai)/;
+const ISLAND_SOUND_BAD = /[qxzfv]|th|ph|sch|oe|dj|tj|sj|ch|kh|sy|dz|([^aeioung])\1|ou|ae|ee|oo|eau|ll|gh|ck|ue|w[^aeiouy]/;
+// Filipino given names on Wikidata and Wiktionary are mostly Spanish and English names and their pet forms (Caloy, Berting,
+// Bongbong). A Filipino native name is a word of the language (Bayani "hero", Dalisay "pure", Liwayway "dawn"): a name found only
+// in the Filipino sources stays when it is a Tagalog or Cebuano noun or adjective of native make.
+// (common nouns only: Wiktionary files proper nouns, given names among them, as nouns too, so a capitalised title is not a word)
+const PH_WORDS = new Set(['wikt:Tagalog_nouns', 'wikt:Tagalog_adjectives', 'wikt:Cebuano_nouns', 'wikt:Cebuano_adjectives'].flatMap(load).filter(w => /^[a-z]/.test(w)).map(w => F.normalize(w).toLowerCase()).filter(w => !ISLAND_FOREIGN.has(w)));
+const ISLAND_INDO = lower([...['indonesian', 'javanese', 'sundanese', 'balinese', 'malay', 'tobabatak', 'minangkabau'].flatMap(l => ['wd:given-' + l + ':m', 'wd:given-' + l + ':f']),
+  'cit:indonesia:m', 'cit:indonesia:f', ...['Indonesian', 'Javanese', 'Malay'].flatMap(l => ['wikt:' + l + '_male_given_names', 'wikt:' + l + '_female_given_names'])]);
+const ISLAND_CUT = new Set(('Wisnu Wishnu Syiwa Siwa Shiwa Brahma Kresna Krisna Rama Sinta Sita Laksmi Lakshmi Saraswati Durga Ganesha Ganesa Indra Surya Bayu Baruna Kama Ratih Dewi Dewa Dewata Sri Batara Bathara Hyang ' +
+  'Arjuna Bima Yudistira Nakula Sadewa Gatotkaca Hanoman Anoman Rahwana Sugriwa Abimanyu Srikandi Drupadi Kunti Pandu Karna Wibisana Semar Petruk Gareng Bagong Buddha Budha Bathala Diwata Mayari Tala Apolaki Amihan Lakapati Kabunian Sidapa Anitun ' +
+  // read in full (round 4): Arabic names in Indonesian spelling, Western, Indian, Chinese and Japanese names, titles (Raden, Sutan)
+  'Abyad Adli Adlim Aiman Akli Akmal Aladin Alaudin Alayman Alwi Amhar Amri Arbi Bahrun Basir Basri Danial Danil Darusman Gamal Haikal Humam Idham Ihsandi Imadiyat Irham Iwadh Jalil Juhri Mahidin Masbar Muslih Nasrul Ramadhani Rayhan Rehan Ridho Rohman Rohmat Rusdi Sabil Sahid Saidi Samsul Shahidan Shohibul Subhan Wildan Gibran Lailatul Rahel ' +
+  'Ramses Hiren Manoj Narinder Inoki Shuiling Wenjiao Aston Belmondo Bennedict Benyamin Breagit Cornel Edmon Kenedy Maykel Monty Nickson Piter Reymond Reinard Roney Ronne Rony Stenny Steny Winson Ditmar Helwin Adhwin Andrik Andris Aldy Ardy Dhany Dandi Dendi Dendy Dedy Deni Dodi Dody Hary Hery Hendri Heri Riky Robi Bobi Boby Tomy Rendy Randhy Resky Riski Shandi Wandry Yoggi Josiahno Johanes Justian Markis Marlis Ignas Gedeon Gertrudes Semuel Yonatan Timoti Ramondo Renaldi Ernestan Armindo Elmir Agusti Pangeran Sutan Radin Ekop Kenas Tendris Serian Iko Oni Pemi Peni Pote Kimo Cali Hildi Wimar Yantoni Toran Tonin Shesar Medyan Reony Alis ' +
+  'Adeleide Aghisna Aghnia Agnia Ainunnisa Aliya Almaira Alysa Amalina Amalya Annete Aries Arpi Auberta Aubry Aurel Aurum Aysha Berniece Boni Carma Cintya Cisca Clairine Conni Conny Cyntia Dionny Diandra Enny Eny Erine Esteria Gishela Glori Gracia Greysia Haura Heidy Ibu Inayah Indy Innes Inri Isaura Isra Joice Joity Julienna Kaisa Lidya Liske Lyanny Maisarah Maisha Maudy Melani Melicia Merisa Nadin Nadirah Nadya Natashia Nawal Nisak Pascalina Pere Priska Priskila Ribka Ridha Saadah Salwa Shakila Shani Sherie Sherina Shelandry Sinna Siska Taty Trisa Tryola Uswatun Winny Yohana Raden Puti Mahadewi Mutiah Hanadiya Laili Marshela Meilysa Sendy Shendy Liliyana Rieke Anike Ance Pungky Megi Tiene Ermelina Ermina Krishinda Nory Lenni Tarigan ' +
+  // family names read in full: famous Filipino and Indonesian politicians, places, Spanish words and hybrids, Arabic names, titles
+  'Kempter Snyder Inocentes Escaler Escala Lamberte Ualerio Anticristo Pendejito Gibraltar Dartagnan Scorpio Congo Sumatra Leyte Duterte Magsaysay Mabini Enrile Binay Honasan Aglipay Catedral Colegio Combate Cometa Comendador Tribunalo Cristal Teuku Abubakar Alatas Albar Alkadrie Shahab Usmani Mubarok Mubarokah Nurhidayah Nurul Husein Husni Taher Taisir Natsir Sungkar Umamah Ulinnuha Mahmudin Muhajib Laspobres Macapobre Sandiego Sendaydiego Segismundo Solidum Tenidor Rocamora Palmieri Cortesi Cestaro Durante Generalao Montealto Monterola Montinola Maristela Bordado Alterado Almendrala Cartagenas Corominas Escoda Ohtani Shujiwo Uysiuseng Uytengsu Cebeci Edelenyi Landau Mustaine Weigel Resink Bowie Rigby Kinard Hadler Rayner Jenner Beane Carloman Kwanrico Poligrates Proklanomi Rimarcdi Swastedian ' +
+  'Sunday Amboy Prabowo Yudhoyono Yesus Kristus Sukarno Suharto Megawati Habibie Jokowi Kartini Diponegoro Pattimura Rizal Lapulapu Hayam Wuruk Gajah Mada Tuhan Allah').split(' ').map(s => s.toLowerCase()));
+// the round-3 sources (Iranian citizens; Persian, Tajik and Kurdish given names): a name there is not cut as European (Arian, Armin)
+const PERSIAN_R3 = proof(['wd:given-persian:m', 'wd:given-persian:f', 'wd:given-tajik:m', 'wd:given-tajik:f', 'wd:given-kurdish:m', 'wd:given-kurdish:f', 'cit:iran:m', 'cit:iran:f']);
+const NOT_PERSIAN_R4 = new Set(['spanish', 'portuguese', 'french', 'german', 'italian', 'dutch', 'russian', 'ukrainian', 'sanskrit'].flatMap(l => [...load('wd:given-' + l + ':m'), ...load('wd:given-' + l + ':f')]).map(n => F.normalize(n).toLowerCase()).filter(n => !PERSIAN_OWN.has(n)));
+// Round 4, read in full: Arabic-make, Indian, Turkic and other names the new citizen lists brought that the rules above miss
+const PERSIAN_CUT_R4 = new Set(('Euryphon Giorgi Hamazasp Mushegh Hormuz Nila Alogyne Rhodogune Stateira Golinduch Humaira Ifra Andia Diang Murrod Ibn Fakhr Muizz Muayyad Hanzale Ghofrane Fethi Deniz Cao Ferdowsi Rudaki Kisai Istakhri Narshakhi Kartir Babai Aphrahat Joiakim Arukku Berkicho Bisutun Reber Nasten Arbario Abaye Abu Adi Ardi Atate Azin Baban Bernas Dachi Donnes Petenes Rav Raham Ghadam ' +
+  'Nosir Sulaimon Usmon Avner Bager Badin Marat Witalij Zallascht Sehla Aamir Aiyub Ajmal Akhtar Anando Ajik Asror Ato Avdar Avrangzeb Awtar Azmat Bagolado Baseer Bazodeo Bedirxan Cano Catullo Choasrao Daoud Davlat Dovud Ehmed Elyas Emran Evde Fawad Fazal Ghadir Gulbiddin Hashmat Hazrat Horun Hossain Husein Iles Ijaz Jamil Javed Jusuf Kabir Kamaljon Lezgin Mansoor Maseh Masood Mati Merxas Mirwais Najib Naveen Nazar Nour Nur Orlagno Pir Piroso Rahmat Razi Roni Saad Saiid Sayed Shahjahan Shakir Shamil Shekib Sidq Sino Sivan Skender Sohib Soleh Soro Suhail Talab Temur Wais Xeter Yanvar Zaid Zaman Zamir Zarif Zol ' +
+  'Alie Aliya Alka Amena Asifa Farzana Fauzia Fawzia Hasiba Hila Horia Laila Laili Layla Leena Leeza Lidaa Madina Marzia Mastoora Muazzam Naeema Natalia Nouria Oisha Omina Rahela Razia Sabine Saeeda Safia Safiya Sahira Seema Shamim Shamsia Shila Shukria Soleha Somaya Somiya Sooraya Suraie Suraya Susana Zakia Fotima Sonita Sitara Tomiris').split(' ').map(s => s.toLowerCase()));
 const NOT_PERSIAN = new Set(['turkish', 'azerbaijani', 'armenian', 'hebrew', 'arabic'].flatMap(l => [...load('wd:given-' + l + ':m'), ...load('wd:given-' + l + ':f')]).map(n => F.normalize(n).toLowerCase()).filter(n => !PERSIAN_OWN.has(n)));
 // Polynesian words are open syllables from a small set of consonants (Hawaiian, Maori, Samoan, Tongan): a name built otherwise came in with a citizen list
 const POLYNESIAN_SOUND = /^((ng|wh|[fghklmnprstvw])?[aeiou])+$/i;
@@ -114,7 +185,9 @@ const PERSIAN_CUT = new Set(('Abazar Abolfazl Abul Ahad Akbar Asadollah Ataollah
 const POLY_BORROWED = new Set(['Hawaiian_male_given_names_from_English', 'Hawaiian_female_given_names_from_English', 'Hawaiian_terms_borrowed_from_English'].flatMap(c => load('wikt:' + c)).map(n => F.normalize(n).toLowerCase()));
 for (const n of ('Aikake Akamu Akoni Alapaki Aleki Aleni Alipate Amato Apisai Aukake Emanuele Emosi Enele Eroni Etimoni Feleti Felo Filipe Haloti Hanale Hemani Henele Iakopo Inoke Iosua Kamaki Kelekolio Keneti Keoki Keoni Kepano Kilipaki Kimo Kimokeo Kisi Kolio Kolone Lakalo Lemi Likeke Loisio Lopati Lopeti Lui Lutelu Makaio Malaki Maleko Mati Melani Mikaele Moke Monise Oliwele Otinielu Palakiko Palani Pasi Pati Pauli Paulo Pekelo Peneki Peni Petio Pilipo Pio Sanele Savelio Semese Semisi Sene Seve Sione Sitaleki Soane Sonatane Sosefo Tapeni Tioti Tomasi Tomu Viliami Viliamu Wiremu Lomalito Paini Imo Telupe Leneuoti ' +
   'Akela Akeneki Anakalia Anela Apikaila Asenate Ekekela Ekela Elikapeka Elisapeta Emalia Emele Halaki Haliaka Helene Heseti Iune Kakalina Kalalaina Kalena Kalolaina Kapeka Kapika Keaka Keleka Kelekia Kelupaina Kepola Kikilia Kilikina Kipola Koleka Kolokea Kukana Kulia Lahela Lepeka Loika Luika Lukia Lulia Luukia Makaleka Makalika Malaea Maleka Malia Malie Mele Meleana Meleane Melia Mikala Mileka Miliama Milika Nese Oliwa Pelekila Savelina Sarona Talita Wikolia Roselani Matire Hiria Niria Piri Kila Kilia Luka Kaila Alana Akela ' +
-  'Amone Amosa Eliu Falani Falaniko Fenika Filise Fosita Hekekia Heleta Ielemia Ieremia Iona Ionatana Iosefa Kaleopa Kelemene Lafaele Leupena Matusi Meli Metia Misa Neemia Okesene Onesemo Panapa Pera Pereira Perese Petaia Ponifasio Salesa Semaia Setefano Simi Sio Sila Soloseni Tanielu Telefoni Timani Timo Ulisese Funafuti Alesana Luani Sieni Lale Lewi Vito').split(' ')) POLY_BORROWED.add(n.toLowerCase());
+  'Amone Amosa Eliu Falani Falaniko Fenika Filise Fosita Hekekia Heleta Ielemia Ieremia Iona Ionatana Iosefa Kaleopa Kelemene Lafaele Leupena Matusi Meli Metia Misa Neemia Okesene Onesemo Panapa Pera Pereira Perese Petaia Ponifasio Salesa Semaia Setefano Simi Sio Sila Soloseni Tanielu Telefoni Timani Timo Ulisese Funafuti Alesana Luani Sieni Lale Lewi Vito ' +
+  // round 4, read in full: Maori and Samoan forms of English and Bible names (Henare Henry, Rawiri David, Huhana Susanna), titles
+  'Haare Henare Hoani Rawiri Tamati Tipene Wetini Hepi Pero Teo Renato Salesi Igelese Rewi Ariki Amiria Anahera Arihia Atareta Erana Erihapeti Hariata Huhana Ioana Ioritana Keriata Merata Mereana Merekotia Miriana Raelene Rawinia Ropine Sofie Temepara Tulia Vania Salata Narita Nive').split(' ')) POLY_BORROWED.add(n.toLowerCase());
 
 let REAL = new Set();
 // ---------- the checks ----------
@@ -143,6 +216,17 @@ function check(name, ctx) {
   { const b = F.brand(name); if (b) return b; }
   if (ctx.h?.minSources && ctx.kind !== 'family' && !ctx.old?.has(name.toLowerCase()) && ctx.support(name.toLowerCase()) < ctx.h.minSources) return 'in one source only';
   if (ctx.strand === 'persian' && ctx.kind !== 'family' && NOT_PERSIAN.has(name.toLowerCase())) return 'a neighbouring language\'s name';
+  // round 4 (the Afghan and Tajik citizen lists): European and Russian given names; Arabic names in Tajik spelling (o for a:
+  // Ibrohim, Muso, Qosim); any name with q (the Arabic qaf: Qari, Ishoq, Luqmon); and a hand list read in full
+  if (ctx.strand === 'persian' && ctx.kind !== 'family') {
+    const l = name.toLowerCase();
+    if (!PERSIAN_R3.has(l) && NOT_PERSIAN_R4.has(l)) return 'a neighbouring language\'s name';
+    // the old Iranian kings and nobles as Greek and Latin writers spelled them (Hystaspes, Mardonius, Artaxias) read Greek, as
+    // round 3 found in the Roman and Greek strand: the native forms stay (Ardashir, Hormizd, Narseh)
+    if (!PERSIAN_R3.has(l) && /(us|es|as|os|is)$/.test(l)) return 'a Greek or Latin rendering';
+    const ar = l.replace(/o/g, 'a'), Ar = ar[0].toUpperCase() + ar.slice(1);
+    if (NOT_PERSIAN.has(ar) || NOT_PERSIAN.has(ar.replace(/u/g, 'ou')) || (ar !== l && PERSIAN_CUT.has(Ar)) || /q/.test(l) || PERSIAN_CUT_R4.has(l)) return 'not of Persian make';
+  }
   if (ctx.strand === 'persian' && ctx.kind === 'family' && /(yan|stein|berg|son|sen|ski)$/.test(name.toLowerCase())) return 'a neighbouring language\'s name';
   // round 3: an Iranian family name has an Iranian ending (-i, -ian, -zadeh, -pour, -nejad, -far, -nia, -rad...); the rest of the
   // citizen lists are given names, foreign names and noise (Bizzle, Dall, Menashe)
@@ -155,7 +239,28 @@ function check(name, ctx) {
   if (ctx.strand === 'romangreek' && ctx.kind !== 'family' && /((bert|ald|ric|mund|ulf|ward|hard|frid|helm|bald|wald|ger|laus|win|wig|gar|mar)(us|a)|elmus)$/.test(name.toLowerCase())) return 'a loan spelling';
   // round 3: Iranian family names built on a religious name or title (Nabipour, Hosseini, Ghaemi)
   if (ctx.strand === 'persian' && ctx.kind === 'family' && /(ansar|qoray|ghoray|qurai|nabi|hossein|hosein|hosain|hasan|hassan|mousav|musav|alavi|razav|kazem|sadegh|taghav|naghav|mahdav|imam|emam|hajj?i|molla|sheikh|seyy?ed|sayy?ed|ghaem|younes|yunes|ebrahim|ibrahim|esmail|ismail|yaghoub|yousef|yusef|davood|davoud|soleim|mohamm|ahmad|mahmoud|akbar|abbas|jafar|zahra|fatem|zeinab|abd|abol|rasul|rasool|bagher|baqer|reza|^ali|eslam|islam|ghods|qods|mehdi|mahdi|morteza|mostafa|mojtaba|javad|taher|tahir)/.test(name.toLowerCase())) return 'religious cue';
-  if (ctx.fantasy && REAL.has(name.toLowerCase())) return 'a human name';
+  // round 4, the medieval women read in full: men's names a few women bore (Julian, Philippe), Iberian, Italian and German forms
+  if (ctx.strand === 'castle' && ctx.kind === 'women' && /^(Julian|Philippe|Nicola|Annabella|Louise|Beatriu|Beatriz|Filipa|Jolanda|Oliviera|Lioba|Walburga|Mathe)$/.test(name)) return 'not of the strand';
+  // round 4: the Island-style strand (D-1103 point 748)
+  if (ctx.strand === 'island') {
+    const l = name.toLowerCase();
+    if (ISLAND_CUT.has(l)) return 'not of island make';
+    // Filipino pet forms said twice (Bongbong, Jenjen) read as baby talk; the -lyn and Mari- blends are modern (Analyn, Maricel)
+    if (ctx.kind !== 'family' && /^(.{2,4})\1$/.test(l)) return 'a pet form said twice';
+    if (ctx.kind !== 'family' && /(lyn|lynn|leigh)$|^mari[^a]/.test(l)) return 'modern';
+    if (ctx.kind !== 'family' && !ISLAND_INDO.has(l) && !PH_WORDS.has(l)) return 'a Spanish or English form (Filipino)';
+    // Latin church forms (Agustinus, Dominikus), Spanish endings (Adelito, Gaudencio, Basilia), and one-beat names (Chinese: Hok, Liem)
+    if (ctx.kind !== 'family' && (/us$/.test(l) || /(ito|ita|iano|iana|encio|encia|ardo|aldo|undo|erto|ado|ada|oso|osa|cio|lio|nio|rio|tio|dio|ilia|idia|elia|esia|onia|stia)$/.test(l) || syll(name) < 2)) return 'a foreign form';
+    if (ctx.kind !== 'family' && ISLAND_FOREIGN.has(l)) return 'a foreign name (European, Arabic or Hebrew)';
+    if (ctx.kind !== 'family' && ISLAND_ARABIC.test(l)) return 'not of island make';
+    if (ISLAND_SOUND_BAD.test(l)) return 'not an island sound';
+    if (ctx.kind === 'family' && (ISLAND_FAMILY_FOREIGN.has(l) || syll(name) < 2)) return 'not of island make';
+    // Spanish word endings in Filipino family names (Abadia, Jaboneta, Campomanes): the Spanish-era catalogue names, not native ones
+    if (ctx.kind === 'family' && /(ia|eta|ete|era|ero|ado|ada|ales|anes|ente|enta|ion|cia|cio|oza|osa|oso|ida|ido|illa|illo|ez|ces|ses)$/.test(l)) return 'a Spanish form';
+    // English and Dutch surname shapes the lists above miss (Roberts, Carlson): a consonant before the final s, -son
+    if (ctx.kind === 'family' && /([^aeiou]s|son)$/.test(l)) return 'not of island make';
+  }
+  if (ctx.fantasy && REAL.has(name.toLowerCase()) && !ctx.own?.has(name.toLowerCase())) return 'a human name';
   if (ctx.fantasy && F.properNoun(name)) return F.properNoun(name);
   if (ctx.fantasy) { const g = F.otherGame(name); if (g) return 'another game\'s name (in Fort of Chains\' lists)'; if (ctx.voice && !ctx.seeds?.has(name) && !ctx.voice(name)) return 'off the race\'s voice'; }
   return null;
@@ -193,20 +298,71 @@ const syll = n => (n.toLowerCase().match(/[aeiouy]+/g) ?? []).length;
 const VOICE = {
   wolfkin: { men: n => n.length <= 7 && syll(n) <= 2 && /[^aeiouy]$/i.test(n) && /[kgrtdbv]/i.test(n) && !/(ae|ph|th$)/i.test(n),
     women: n => n.length <= 7 && syll(n) <= 3 && /(a|e)$/i.test(n) && /[kgrtdbvl]/i.test(n) && !/(ae|ph|ia$|ie$)/i.test(n) },
-  catfolk: { men: n => n.length <= 6 && syll(n) <= 3 && syll(n) >= 1 && /(o|in|sh|n)$/i.test(n) && !/[xqwz]/i.test(n),
-    women: n => n.length <= 6 && syll(n) <= 3 && /(i|y|a)$/i.test(n) && !/[xqwz]/i.test(n) },
+  // round 4: z allowed (the drafts use it: Zazi, Mazzi, Luzo)
+  catfolk: { men: n => n.length <= 6 && syll(n) <= 3 && syll(n) >= 1 && /(o|in|sh|n)$/i.test(n) && !/[xqw]/i.test(n),
+    women: n => n.length <= 6 && syll(n) <= 3 && /(i|y|a)$/i.test(n) && !/[xqw]/i.test(n) },
   elf: { men: n => n.length >= 5 && n.length <= 9 && syll(n) >= 2 && /(r|n|l|s|th)$/i.test(n) && !/[kzxqjwb]/i.test(n) && /(ae|el|il|ith|th|ia|io|ie|ei|y|ri|li)/i.test(n),
     women: n => n.length >= 5 && n.length <= 9 && syll(n) >= 2 && /(a|e|th|n|l|s)$/i.test(n) && !/[kzxqjb]/i.test(n) && /(ae|el|il|ith|th|ia|ie|ei|y|ri|li|wen)/i.test(n) },
   dragonkin: { men: n => n.length >= 4 && n.length <= 9 && syll(n) >= 2 && /(x|s|th|k|kh|n|r|l)$/i.test(n) && /[xzkv]/i.test(n),
-    women: n => n.length >= 4 && n.length <= 8 && syll(n) >= 2 && /(a|e|ah)$/i.test(n) && /[xzkvy]|th|sh|rr/i.test(n) },
-  orc: { men: n => n.length >= 3 && n.length <= 7 && syll(n) <= 2 && /[^aeiouy]$/i.test(n) && /[gkzr]/i.test(n) && !/(ph|ae|ie|ei|ll|w|y)/i.test(n),
-    women: n => n.length >= 4 && n.length <= 7 && syll(n) <= 3 && /a$/i.test(n) && /[gkz]|sh|zh/i.test(n) && !/(ph|ae|ie|ei|ll|w|y)/i.test(n) },
+    // round 4: -is and -ix too (lua-namegen's dragon women: Malaxis, Nadralix); they read as women's endings (Iris, Beatrix)
+    women: n => n.length >= 4 && n.length <= 9 && syll(n) >= 2 && /(a|e|ah|is|ix)$/i.test(n) && /[xzkvy]|th|sh|rr/i.test(n) },
+  // round 4 (D-1103 point 748): harsher, guttural: at most one front vowel (e, i), the rest a, o, u
+  orc: { men: n => n.length >= 3 && n.length <= 7 && syll(n) <= 2 && /[^aeiouy]$/i.test(n) && /[gkzr]/i.test(n) && !/(ph|ae|ie|ei|ll|w|y)/i.test(n) && (n.match(/[ei]/gi) ?? []).length <= 1,
+    women: n => n.length >= 4 && n.length <= 8 && syll(n) <= 3 && /a$/i.test(n) && /[gkz]|sh|zh/i.test(n) && !/(ph|ae|ie|ei|ll|w|y)/i.test(n) && (n.match(/[ei]/gi) ?? []).length <= 1 },
 };
 const FANTASY = ['wolfkin', 'catfolk', 'elf', 'dragonkin', 'orc'];
+// the longest training name per race: as long as the race's own names may be (the voice rules above)
+const TRAIN_MAX = { wolfkin: 7, catfolk: 6, elf: 9, dragonkin: 9, orc: 7 };
+// a draft split after its first beat: the first vowel run and the consonants after it, leaving one consonant to the next beat
+function splitFirst(w) {
+  const m = w.toLowerCase().match(/^([^aeiouy]*[aeiouy]+)([^aeiouy]*)([aeiouy].*)$/); if (!m) return null;
+  const [, a, cons, rest] = m; const keep = cons.length > 1 ? cons.slice(0, -1) : '';
+  return [a + keep, cons.slice(keep.length) + rest];
+}
+function seedHalves(seeds) {
+  const parts = seeds.map(splitFirst).filter(Boolean), heads = [...new Set(parts.map(p => p[0]))], tails = [...new Set(parts.map(p => p[1]))];
+  const out = [];
+  for (const h of heads) for (const t of tails) { const n = h + t; out.push(n[0].toUpperCase() + n.slice(1)); }
+  return out;
+}
 // Round 3: quality over size. A long game meets some 15 to 25 people of a race and gender, so 500 names outlast it many times;
 // the kept ones are the candidates closest to the drafts' sound (a letter-triple model of the drafts scores each), not the first
 // ones the chain wrote.
-const TARGET = 500;
+// Round 4 (D-1103 point 747, "we want like 1000 names per game"): the cap rises to 1,150 per race and gender, so about 1,000 or
+// more remain after the one-list-per-name rule.
+const TARGET = 1150;
+// Round 4 (D-1103 point 750): Fort of Chains' way for dragonkin and orcs: lua-namegen's syllable grammars (MIT, Lucas Siqueira),
+// every join made once, filtered, kept in the race's voice. Only part grammars: lua-namegen's whole-name orc lists ("orc male",
+// "orc female", "orc surname") are Elder Scrolls Orsimer names and are never read; nor any set whose comment cites
+// fantasynamegenerators.com. An optional part ($NNx) is joined when NN >= 50, left out below (names stay short).
+const LUA = {
+  dragonkin: { men: ['dragon male'], women: ['dragon female'] },
+  orc: { men: ['orc male 2', 'ogre male', 'goblin male', 'hobgoblin male'], women: ['orc female 2', 'ogre female', 'goblin female', 'hobgoblin female'] },
+};
+// joins where a part is a plain English word read as English (Dogbag, Gutrot), or a part reads crude (nig, kak)
+const LUA_BAD_PART = /^(nig|nigg|nikk|kak|g|ga|us|un)$/;
+function luaJoins(race, kind) {
+  const f = RAW + 'ext/luanamegen-creatures.cfg'; if (!LUA[race]?.[kind]) return [];
+  if (!existsSync(f)) { console.warn('missing', f); return []; }
+  const sets = parseSets(readFileSync(f, 'utf8')), out = new Set();
+  const KEY = { s: 's', m: 'm', e: 'e', P: 'P', p: 'p', v: 'v', c: 'c' };
+  for (const name of LUA[race][kind]) {
+    const set = sets[name];
+    for (const rule0 of set.rules) {
+      const rule = rule0.replace(/^%\d+/, '');
+      let acc = [''];
+      for (const tok of rule.matchAll(/\$(\d+)?([A-Za-z])|([^$]+)/g)) {
+        if (tok[3]) { acc = acc.map(a => a + tok[3]); continue; }
+        if (tok[1] && +tok[1] < 50) continue;
+        const parts = (set[KEY[tok[2]] ?? tok[2]] ?? []).filter(p => !LUA_BAD_PART.test(p.toLowerCase()) && !(p.length >= 3 && F.isEnglishWord(p)));
+        acc = acc.flatMap(a => parts.map(p => a + p));
+      }
+      // our drafts end orc women in a plain -a: the grammar's closing -ah and -gah are written -a and -ga
+      for (const n0 of acc) { const n = race === 'orc' ? n0.replace(/ah$/, 'a') : n0; if (/^[A-Za-z]+$/.test(n)) out.add(n[0].toUpperCase() + n.slice(1).toLowerCase()); }
+    }
+  }
+  return [...out];
+}
 // Round 3: free syllable sets that fit a voice add candidates beside the drafts' letter chain (libtcod, BSD-3-Clause, Jice).
 // Each is scored and filtered exactly like a chain name. Other races have no free set that fits (lists/README.md, Round 3).
 const SOURCED = {
@@ -248,7 +404,8 @@ function clumsy(n, seeds, tri) {
 // Every real name we fetched: a Fort of Chains name that a real source also holds is a real name, not another game's.
 {
   const real = new Set();
-  for (const f of readdirSync(RAW + 'wikt')) for (const n of JSON.parse(readFileSync(RAW + 'wikt/' + f, 'utf8'))) real.add(F.normalize(n).toLowerCase());
+  // name categories only (round 4 also fetched word lists: Tagalog nouns, terms borrowed from Spanish)
+  for (const f of readdirSync(RAW + 'wikt').filter(f => !/terms_|_nouns|_adjectives/.test(f))) for (const n of JSON.parse(readFileSync(RAW + 'wikt/' + f, 'utf8'))) real.add(F.normalize(n).toLowerCase());
   for (const f of readdirSync(RAW + 'wd')) if (f !== 'deities.csv') for (const r of parseCsv(readFileSync(RAW + 'wd/' + f, 'utf8'))) real.add(F.normalize(r[0], { joinHyphen: true }).toLowerCase());
   F.setReal(real);
   REAL = real;
@@ -269,31 +426,77 @@ for (const h of HUMAN) for (const kind of ['men', 'women', 'family']) {
 for (const race of FANTASY) for (const kind of ['men', 'women']) {
   const id = `${race}-${kind}`;
   const seeds = SEEDS[race][kind];
-  const train = (TRAIN[race][kind] ?? []).flatMap(load).map(n => F.normalize(n)).filter(n => /^[A-Z][a-z]+$/.test(n) && VOICE[race][kind](n));
-  const corpus = [...Array(4).fill(seeds).flat(), ...train];
-  const gen = chain(corpus, train.length > 150 ? 3 : 2);
+  // Round 4: the training names are the race's real-language base (seeds.mjs TRAIN, D-1103 points 748, 750), any one no longer
+  // than the race's names and of at most 3 beats, not only those already in the voice; the drafts weigh at least as much as the base.
+  const train = [...new Set((TRAIN[race][kind] ?? []).flatMap(load).map(n => F.normalize(n)).filter(n => /^[A-Z][a-z]+$/.test(n) && n.length <= TRAIN_MAX[race] && syll(n) <= 3))];
+  const corpus = [...Array(Math.max(4, Math.ceil(train.length / seeds.length))).fill(seeds).flat(), ...train];
+  // order 3 saturates on the shortest names (catfolk, six letters): they keep order 2
+  const gen = chain(corpus, train.length > 150 && TRAIN_MAX[race] > 6 ? 3 : 2);
   const seedSet = new Set(seeds);
+  // Round 4: real names the race takes as they are (wolfkin: the archaic Old Norse, Gothic and Old High German names; seeds.mjs OWN)
+  const own = [...new Set((OWN[race]?.[kind] ?? []).flatMap(load).map(n => F.normalize(n)).filter(n => /^[A-Z][a-z]+$/.test(n)))];
+  const ownL = new Set(own.map(n => n.toLowerCase()));
+  const lua = luaJoins(race, kind), luaL = new Set(lua.map(n => n.toLowerCase()));
   const fromSet = sourced(race, kind), fromSetL = new Set(fromSet.map(n => n.toLowerCase()));
-  const cands = [...seeds, ...fromSet];
+  // Round 4: the drafts' own halves joined (the first beat of one draft, the rest of another: Bren|na + Dag|ny = Brenny), every
+  // pair once; they pass the same checks and the same sound ranking as chain names
+  const halves = seedHalves(seeds);
+  const cands = [...seeds, ...own, ...lua, ...fromSet, ...halves];
   const seen = new Set(cands.map(s => s.toLowerCase()));
-  for (let i = 0; i < 400000 && cands.length < TARGET * 8; i++) { const g = gen(); if (!g || g.length < 3 || seen.has(g)) continue; seen.add(g); cands.push(g[0].toUpperCase() + g.slice(1)); }
-  let names = runList(id, cands, { kind, strand: race, fantasy: true, voice: VOICE[race][kind], seeds: seedSet });
-  // clumsy chain slips out, then the drafts and the candidates closest to the drafts' sound, up to TARGET
+  for (let i = 0, chained = 0; i < 600000 && chained < TARGET * 8; i++) { const g = gen(); if (!g || g.length < 3 || seen.has(g)) continue; seen.add(g); chained++; cands.push(g[0].toUpperCase() + g.slice(1)); }
+  let names = runList(id, cands, { kind, strand: race, fantasy: true, voice: VOICE[race][kind], seeds: seedSet, own: ownL });
   const score = soundModel(seeds);
-  // A name from a free syllable set must sound like our drafts at least as well as half the drafts do (each draft scored by a model
-  // trained on the other drafts): the set adds variety inside the voice, not a second voice.
+  // A name from libtcod's syllable sets must sound like our drafts at least as well as half the drafts do (each draft scored by a
+  // model trained on the other drafts): the set adds variety inside the voice, not a second voice.
   const loo = seeds.map((x, i) => soundModel(seeds.filter((_, j) => j !== i))(x)).sort((a, b) => a - b);
   const gate = loo[Math.floor(loo.length * 0.5)];
   names = names.filter(n => { if (!fromSetL.has(n.toLowerCase()) || seedSet.has(n) || score(n) >= gate) return true; note(id, "further from the drafts' sound (a syllable-set name)", n); return false; });
   const before = names.length;
-  const tri = trigrams([...seeds, ...fromSet.filter(n => score(n) >= gate)]);
-  names = names.filter(n => { if (seedSet.has(n) || !clumsy(n, seedSet, tri)) return true; note(id, 'clumsy (a letter-chain slip)', n); return false; });
-  const ranked = names.filter(n => !seedSet.has(n)).sort((a, b) => score(b) - score(a));
-  const keep = new Set([...names.filter(n => seedSet.has(n)), ...ranked].slice(0, TARGET));
+  // clumsy letter-chain slips out (names from a real list or a syllable grammar are not chain slips)
+  const tri = trigrams([...seeds, ...own, ...lua, ...train, ...fromSet.filter(n => score(n) >= gate)]);
+  const isChain = n => !seedSet.has(n) && !ownL.has(n.toLowerCase()) && !luaL.has(n.toLowerCase()) && !fromSetL.has(n.toLowerCase());
+  names = names.filter(n => { if (!isChain(n) || !clumsy(n, seedSet, tri)) return true; note(id, 'clumsy (a letter-chain slip)', n); return false; });
+  // round 4: a made name that says a chunk twice reads clumsy (Mulkulk, Oggrogg, Sarvorvax), whatever made it
+  names = names.filter(n => { if (seedSet.has(n) || ownL.has(n.toLowerCase()) || !/([^aeiouy][aeiouy][^aeiouy]|[^aeiouy]{2}).*\1/.test(n.toLowerCase())) return true; note(id, 'clumsy (a chunk said twice)', n); return false; });
+  // keep: the drafts, the real names, the syllable-grammar joins, then the rest closest to the drafts' sound, up to TARGET
+  const byScore = a => a.sort((x, y) => score(y) - score(x));
+  // the grammar joins fill at most two places in three, so the drafts' own sound keeps a share
+  const luaRanked = byScore(names.filter(n => !seedSet.has(n) && luaL.has(n.toLowerCase())));
+  for (const n of luaRanked.slice(Math.round(TARGET * 2 / 3))) note(id, 'a grammar join past the two-in-three share', n);
+  const order = [...names.filter(n => seedSet.has(n)), ...names.filter(n => !seedSet.has(n) && ownL.has(n.toLowerCase())),
+    ...luaRanked.slice(0, Math.round(TARGET * 2 / 3)), ...byScore(names.filter(n => isChain(n) || (fromSetL.has(n.toLowerCase()) && !seedSet.has(n))))];
+  const keep = new Set(order.slice(0, TARGET));
   for (const n of names) if (!keep.has(n)) note(id, 'further from the drafts\' sound (past the cap)', n);
   names = names.filter(n => keep.has(n));
-  const nSourced = names.filter(n => fromSetL.has(n.toLowerCase()) && !seedSet.has(n)).length;
-  lists[id] = { race, strand: race, kind, title: race, sources: ['our drafts (seeds.mjs)', 'letter chain trained on them' + (train.length ? ` and ${train.length} real names of a matching sound (${TRAIN[race][kind].join(', ')})` : ''), ...(SOURCED[race]?.[kind] ?? []).map(([f, set]) => `libtcod namegen set "${set}" (${f.replace('libtcod-', '')}, BSD-3-Clause): ${nSourced} kept`)], names, seeds: seeds.length, train: train.length, sourced: nSourced, checked: before };
+  const count = set => names.filter(n => set.has(n.toLowerCase()) && !seedSet.has(n)).length;
+  const nSourced = count(fromSetL), nOwn = count(ownL), nLua = count(luaL);
+  // Round 4 (D-1103 point 750): about one elf name in five is a word compound (Sharpwood), from tables apart from the family parts
+  let nComp = 0;
+  if (ELF_GIVEN[race]?.[kind]) {
+    const t = ELF_GIVEN[race][kind], banned = new Set(t.banned.map(b => b.toLowerCase())), comp = [];
+    for (const p of t.prefix) for (const s of t.suffix) {
+      const n = p + s, l = n.toLowerCase(); let why = null;
+      if (banned.has(l)) why = 'banned pair';
+      else if (p.slice(-1).toLowerCase() === s[0]) why = 'doubled letter at the join';
+      else if (consRun(p, true) + consRun(s, false) >= 5) why = 'consonant pile at the join';
+      else if (/[aeiouy]$/i.test(p) && /^[aeiou]/.test(s)) why = 'vowels run together';
+      else if (n.length > 10) why = 'too long';
+      else if (F.isEnglishWord(l)) why = 'an English word';
+      else why = F.readsWrong(n) ?? F.famous(n) ?? F.properNoun(n) ?? F.gender(n, kind, race) ?? (REAL.has(l) ? 'a human name' : null);
+      if (why) note(id, why, n); else comp.push(n);
+    }
+    for (let i = comp.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [comp[i], comp[j]] = [comp[j], comp[i]]; }
+    const want = Math.round(names.length / 4);
+    for (const n of comp.slice(want)) note(id, 'compound past the one-in-five share', n);
+    names.push(...comp.slice(0, want)); nComp = Math.min(want, comp.length);
+  }
+  lists[id] = { race, strand: race, kind, title: race, names, seeds: seeds.length, train: train.length, sourced: nSourced, own: nOwn, lua: nLua, compounds: nComp, checked: before,
+    sources: ['our drafts (seeds.mjs)',
+      ...(own.length ? [`${nOwn} real names taken as they are (${OWN[race][kind].join(', ')})`] : []),
+      ...(LUA[race]?.[kind] ? [`lua-namegen syllable grammars (MIT) ${LUA[race][kind].map(s => '"' + s + '"').join(', ')}, every join made once: ${nLua} kept`] : []),
+      ...(SOURCED[race]?.[kind] ?? []).map(([f, set]) => `libtcod namegen set "${set}" (${f.replace('libtcod-', '')}, BSD-3-Clause): ${nSourced} kept`),
+      'letter chain trained on our drafts' + (train.length ? ` and ${train.length} real names of the race's base (${TRAIN[race][kind].join(', ')})` : ''),
+      ...(nComp ? [`${nComp} word compounds (compounds.mjs ELF_GIVEN: ${ELF_GIVEN[race][kind].prefix.length} x ${ELF_GIVEN[race][kind].suffix.length})`] : [])] };
 }
 
 // ---------- one strand per name: a given name in two strands is dropped from both (human over non-human) ----------
@@ -317,7 +520,6 @@ crossDedupe(['family']);
 
 // ---------- compound family names ----------
 const allNames = new Set(Object.values(lists).flatMap(l => l.names.map(n => n.toLowerCase())));
-const consRun = (s, end) => { const w = s.toLowerCase().replace(/([aeiou])w/g, '$1'); const m = end ? w.match(/[^aeiouy]*$/)[0] : w.match(/^[^aeiouy]*/)[0]; return m.replace(/th|ch|sh|ph|ck|ng|gh|wh/g, 'X').length; };
 const compoundInfo = {};
 for (const [race, t] of Object.entries(COMPOUNDS)) {
   const id = `${race}-family`, out = [], banned = new Set(t.banned.map(b => b.toLowerCase()));

@@ -5,7 +5,7 @@ date: 2026-11-30
 status: done              # planned | running | done | abandoned
 type: research            # sim | playtest | lab | judge | research
 question: How do the best management games name their characters, and what engine-given name system should v5 use so that the AI never writes a name?
-verdict: Round 3 drafted, awaiting designer review; the final design (point 740). Every Fort of Chains list traced to its original source - most are another game's canon (the Elder Scrolls lore wiki) or carry no licence; the free ones are taken from the source (japanese-name-generator, MIT) and the rest replaced by free alternatives (Wikidata, libtcod BSD-3). Weak classes cut by rule; 52,697 names; rules in names-spec.md; round 2's three questions decided by Claude (point 739).
+verdict: Round 4 drafted, awaiting designer review (points 747-750). Every race but Southern holds 1,000 or more given names per gender (65,943 names, free sources only); Southern humans hold 610 men and 470 women because the free sources hold no more of Persian, Polynesian and island make once the filters apply (a letter chain on their real names is the way to 1,000, left for the designer). New Island-style Southern strand; each non-human race has a real-language base (wolfkin the archaic Norse north, apart from Northern humans; catfolk Basque and Ancient Egyptian; elves Celtic plus word compounds; dragonkin and orcs lua-namegen syllable joins, MIT). Round 3: the final design, every Fort of Chains list traced to its source; rules in names-spec.md.
 decisions: []
 commit: 30963864f
 ---
@@ -234,6 +234,147 @@ Round 3 drafted, awaiting designer review. The final design: `names-spec.md`, `l
 
 The designer reads the page. Then a decision record (names engine-given from these lists, the spec's rules) and the build: the lists into the engine as data; the recruit and envoy calls stop writing names.
 
+## Round 4 (about 1,000 names per race; the Island-style strand; each race's base; D-1103 points 747-750)
+
+### Question
+
+The designer, verbatim. Point 747, on round 3's counts (Polynesian men 45, and the note "it outlasts a game"): "no we want like
+1000 names per game." Then: "pls find more" and "per race*". Point 748: "southern should also add tropical country names like
+indonesian i think. for wolfkin, catlfolk, elf, dragonkin, orc, pls suggest." Point 750, on the suggested bases: "wolfkin: yes
+norse based names is a good idea. how to distinguish with northmen though? (2) yes ancient egyptian sounds good. (3) elf: yup
+sounds good, also some should be some generated names like Sharpwood things like that. (4) i think made up syllables sounds
+good, just copy fort of chains. its fine. (5) orc: what is ofr to fchains name generato? why cant we do similar?" The design stays
+FINAL for the shipped game (point 740), so quality must hold while the lists grow.
+
+So round 4 asks: can every race's given-name list (a human race's strands together) reach about 1,000 per gender from free
+sources, with the round 1-3 filters and each race's voice intact?
+
+### Setup
+
+- **Fetched** (`raw/`, not committed; round 3's raw re-fetched): `scripts/fetch-r4.mjs` (Wikidata, CC0): given names by language
+  for the Iranian, Polynesian, island, medieval and ancient languages; names borne by citizens of Afghanistan, Tajikistan, French
+  Polynesia, Niue, Tokelau, Indonesia and the Philippines (the last two in two steps, name items then labels, since one query
+  times out); names borne by people of the Iranian, Polynesian and island peoples (ethnic group); people of the old Iranian
+  states, ancient Egypt, the ancient Near East, Rome, Greece and the Gaelic and Welsh kingdoms (first word of their name);
+  given names of people of England and the French lands born before 1450; and lua-namegen (MIT, pinned at 162589e).
+  `scripts/wikt.mjs`: Wiktionary given-name categories (Tajik, Kurdish, Pashto, Persian, Old Persian, Parthian, Samoan, Tongan,
+  Rarotongan, Indonesian, Javanese, Malay, Tagalog, Cebuano, Egyptian, Akkadian, Old Irish, Scottish Gaelic, Breton, Norman,
+  Serbo-Croatian), surname categories (Indonesian, Tagalog, Cebuano, Ilocano; English, German, Dutch, Italian, Spanish,
+  Portuguese, French as blocklists), the "derived from" and "borrowed from" Spanish, English, Dutch, Arabic, Hebrew and Latin
+  categories of Tagalog, Cebuano, Indonesian, Malay and Javanese (blocklists), and Tagalog and Cebuano nouns and adjectives.
+- **A fetch bug found and fixed:** a Wikidata query that times out midway can answer 200 with a cut-off body or a Java stack
+  trace. Round 4's first fetch cut given-japanese at 3,278 of 4,084 rows (378 Japanese men lost until it was caught) and given-polish
+  and given-italian likewise; the fetchers now retry such answers. Round 3's "Serbo Croatian" categories had fetched nothing
+  (the category is "Serbo-Croatian"); now they do (Slavic men 480 to 527).
+- **Build:** `node scripts/build-lists.mjs` (seed 418, about 20 seconds on one core: the orc joins are many), then
+  `lists-readme.mjs` and `embed-lists.mjs`. The page loaded headless at 1280 and 390 px: no script error (the font request is
+  blocked offline), no sideways scroll.
+- **Read:** every newly added Southern given name in full (Persian-style, Polynesian-style, Island-style), the Island family list
+  in full once and sampled after each rule, the new Castle and Roman women in full, 30 to 70 random names of every grown list, four
+  times while tuning. Weak classes were fixed by rule; hand lists only for small classes read in full.
+
+### Result
+
+**Per race** (the human races' strands together; `lists/README.md` has every list):
+
+| Race | Men | Women | Family | Round 3 men / women |
+|---|---:|---:|---:|---|
+| Northern | 2,038 | 1,441 | 8,535 | 2,074 / 1,443 |
+| Western | 1,758 | 1,252 | 3,252 | 1,759 / 435 |
+| Eastern | 9,031 | 5,344 | 12,239 | 9,036 / 5,368 |
+| Southern | **610** | **470** | 4,305 | 154 / 171 |
+| Wolfkin | 1,112 | 1,132 | 970 | 248 / 229 |
+| Catfolk | 1,146 | 1,134 | 261 | 147 / 248 |
+| Elf | 1,294 | 1,262 | 1,054 | 482 / 438 |
+| Dragonkin | 1,143 | 1,140 | 705 | 500 / 494 |
+| Orc | 1,143 | 1,146 | 1,026 | 498 / 465 |
+
+65,943 names in all (round 3: 52,697). Every race but Southern holds 1,000 or more per gender.
+
+**Southern stays short** (Persian-style 191 men / 142 women, Polynesian-style 58 / 90, Island-style 361 / 238). The free
+sources were widened as far as they go (Kurdish, Pashto, Dari, Tajik, Ossetian, Middle Persian and Parthian names; Afghan and
+Tajik citizens; the Iranian peoples; the Sasanian and Parthian kings and nobles; Tahitian, Niuean, Tokelauan, Maori and Samoan
+names and peoples; all of Indonesia's and the Philippines' named people on Wikidata). What stops the growth is the strands'
+own filters, which round 4 keeps: most new Persian-script, Afghan and Tajik names are of Arabic make or religious; most Polynesian
+names on Wikidata are English or Bible names in Maori or Samoan spelling (Henare Henry, Huhana Susanna); most Indonesian and
+Filipino named people carry Arabic, Christian, Dutch, English or Spanish names. Wiktionary's Old Persian, Parthian and Egyptian
+names are in their own scripts and unusable. **The way to 1,000** would be what the five non-human races do: a letter chain
+trained on each Southern strand's real names, kept close to their sound. That makes human names up, which no human strand has
+done so far, so it is left as a question for the designer, not done.
+
+**Island-style, the new strand** (point 748; the name sits beside Persian-style and Polynesian-style): Indonesian (Javanese,
+Sundanese, Balinese, Batak and others), Malay and Filipino native names. Javanese names carry it (Bambang, Sutrisno, Wibowo,
+Ambarwati, Wulandari). Filters, each a rule: Arabic, Hebrew, Turkish, Persian, Spanish, Portuguese, Dutch, French, German and
+Italian given names out; the words the islands' languages took from Spanish, English, Dutch, Arabic, Hebrew, Latin and Hokkien
+(Wiktionary categories) out; Dutch-era and Arabic spellings out (oe, dj, tj, kh, sy, f, v, z, q); Latin church forms (-us:
+Agustinus) and Spanish endings (Gaudencio, Basilia) out; one-beat names out (Chinese-Indonesian Hok, Liem); Filipino pet forms
+said twice (Bongbong) and the -lyn and Mari- blends (Analyn, Maricel) out; a name found only in the Filipino sources stays only
+when it is a Tagalog or Cebuano common noun or adjective (Bayani "hero", Dalisay "pure", Liwayway "dawn"), which leaves out the
+Spanish pet forms (Caloy, Berting); Hindu and old Philippine gods and the wayang heroes out (Wisnu, Dewi, Arjuna, Bathala),
+titles out (Raden, Sutan), famous presidents out. Island men may end in -dra, -tra, -ya, -ja, -wa and -ta (Hendra, Putra,
+Wijaya), as Japanese men in -ya and -ta. Family names: Batak marga (Simanjuntak, Siregar), Minahasa fam (Lumentut, Runtuwene),
+Moluccan and Papuan clan names, Javanese second names and Filipino native surnames (Dimaano, Pangilinan, Macaraig); Spanish,
+English, Dutch, Chinese and Japanese surnames and Spanish word endings (Abadia, Campomanes) out.
+
+**The five non-human races' bases** (the suggestion of point 748, ruled in point 750; written in `names-spec.md` section 2a):
+
+- **Wolfkin:** the old Germanic north. Archaic Old Norse, Gothic and Old High German names are taken whole when they fit the
+  wolfkin voice (172 men such as Grimr, Stigr, Yngvarr, Agmundr; 12 women); Old Norse, Gothic, Old High German and Old English all
+  train the letter chain. **Apart from Northern humans:** the Old Norse sources left the Nordic strand (it lost 77 men and 22 women,
+  all archaic forms: Eirikr, Gunnarr, Sigridr); the Nordic strand keeps the later, common names (Halvard, Ragnhild); a name a modern
+  Nordic list holds stays human; the family name tells the race (Frostpelt against Lund).
+- **Catfolk:** Basque and Ancient Egyptian (Wikidata's people of ancient Egypt, 488) train the letter chain.
+- **Elf:** Welsh, Breton, Cornish, Old Irish and Scottish Gaelic train the chain; and word compounds (Quickstag, Truehawk,
+  Clearvine, Softlily) from a quality table (19 words) and a thing-of-the-wood table (14 per gender), apart from the family-name
+  parts, checked like the family compounds (banned pairs: Greenarrow, Swiftfox, Wildrose and puns). 214 men's and 187 women's
+  compounds pass, about one name in six; the clean pairs run out before one in five.
+- **Dragonkin:** lua-namegen's dragon syllables, every join once (126 men's names such as Iulmalax, Glauvorax; only 19 women's,
+  since most of its women's joins run past nine letters), at most two names in three; Wikidata's people of the ancient Near East
+  train the chain (only 64 people, so the drafts lead). Round 3's doubt about the set's origin stands, accepted by the designer.
+- **Orc:** lua-namegen's orc, ogre, goblin and hobgoblin part grammars (MIT), every join once: 767 men's and 767 women's names
+  kept (the two-in-three cap), filtered by rule (a part that is an English word: Dogbag, Gutrot; crude parts; the orc voice; the
+  Fort of Chains blocklist, which cut 100 men's and 63 women's Elder Scrolls names such as Mogg, Urzog, Ruka). Its whole-name
+  orc lists (Elder Scrolls Orsimer names) and every set whose comment cites fantasynamegenerators.com are never read. No real
+  people as a base. Harsher sound: at most one e or i; the grammar's women's -ah and -gah are written -a and -ga, as our drafts
+  end orc women.
+
+**Other growth:** Roman women from the feminine of every Roman family name (Julius: Julia), as Roman women were named, and the
+women's forms of cognomina that read as names (Paulina, Marcella; the body nicknames, Dentata "toothed", stay out): 224 to 1,001.
+Castle women from the medieval women of England and the French lands (Hawise, Hodierna, Adeliza, Mahaut): 211 to 251 (Iberian,
+Italian and German forms and men's names a few women bore, Julian, Philippe, cut). Persian-style: Kurdish (Bahoz, Berivan),
+Pashto (Zalmay, Palwasha), Tajik (Jahongir, Manizha), Ossetian (Soslan) and Sasanian names (Ardashir, Hormizd, Narseh, Denag);
+Greek and Latin renderings of Persian kings (Hystaspes, Mardonius) cut as round 3 cut them from the Roman strand; Georgian and
+Armenian kings, Arabic names in Tajik spelling (Ibrohim, Qosim), and the Arabic qaf cut. Polynesian-style: Maori names (Aroha,
+Hinerangi, Whare, Rauru) once Maori forms of English and Bible names (Henare, Rawiri, Huhana) were read in full and cut.
+Non-human lists: the cap rose from 500 to 1,150; more drafts per race (about 40 to 60 each); every pair of the drafts' own halves
+joined once (Bren|na + Dag|ny) beside the chain; a made name that says a chunk twice is cut (Mulkulk, Oggrogg); catfolk may use
+z (the drafts do). Catfolk trade houses 125 to 261 (more goods: Myrrh, Vetiver, Lacquer).
+
+**Decided by Claude** (details, point 739's licence): (1) a human strand is picked in proportion to its list's size, so a small
+strand is met less and never runs dry first (spec section 3; the page's card deals that way); (2) the new strand is called
+Island-style; (3) the Filipino native-word rule, the Roman women's rule and the elf compound tables above; (4) syllable-grammar
+joins fill at most two places in three, so the drafts' own sound keeps a share.
+
+**Spot-read, honest notes:** the non-human lists read in voice but lean on a few endings (wolfkin women -aga and -arra; dragonkin
+women -yra and -essa; orc women -urga and -arga); dragonkin and elf names run long (many of nine letters). Island men are mostly
+Javanese, and Filipino names are few (the native-word rule is strict). Some Island family names are still Filipino-Spanish hybrids
+(Bordador) or carry a Tagalog word's meaning an English reader cannot see. Southern family names (4,305) far outnumber its given
+names, as Korean family names are few the other way.
+
+**Credits owed now** (`names-spec.md` section 6): add "Dragonkin and orc name syllables from LuaNameGen by Lucas Siqueira (MIT
+License, Copyright (c) 2017 Lucas Siqueira)". No other new licence: everything else is Wikidata (CC0) or Wiktionary titles.
+
+### Verdict
+
+Round 4 drafted, awaiting designer review: `lists/`, `names-spec.md` (sections 1-3, 2a, 6, 7) and `names-proposal.html` (updated
+in place; 579 KB). Every race but Southern holds 1,000 or more given names per gender; Southern holds 610 men and 470 women,
+because the free sources hold no more names of its make once the round 1-3 filters apply.
+
+### Next
+
+The designer reads the page and decides whether Southern humans may take names made by a letter chain trained on their real
+names (the way to 1,000), or stay at about 600 real names. Then the decision record and the build as round 3 planned.
+
 ## Sources
 
 - Fort of Chains: https://gitgud.io/darkofocdarko/fort-of-chains (cloned 2026-11-30, files above).
@@ -248,3 +389,4 @@ The designer reads the page. Then a decision record (names engine-given from the
 - Round 2: Fort of Chains licence (README, LICENSE) and name files, https://gitgud.io/darkofocdarko/fort-of-chains (v1.8.4).
 - Round 2: Wikidata Query Service, https://query.wikidata.org (CC0); Wiktionary name categories via the MediaWiki API, https://en.wiktionary.org (CC BY-SA 4.0, titles only); `/usr/share/dict` word lists (filter only).
 - Round 3: Fort of Chains `project/twee/credits.twee` and its stored pre-2021 git log; https://github.com/sterpe/japanese-name-generator (MIT); https://github.com/libtcod/libtcod (BSD-3-Clause, `data/namegen/`); https://github.com/LukeMS/lua-namegen (MIT, README credits); https://github.com/cmho/belfnames (no licence; README); https://github.com/alxgiraud/fantasygen (ISC); https://github.com/bvezilic/DnD-name-generator (Apache-2.0; README on its data); https://github.com/KieranMcCool/TESGen (no licence); https://github.com/imsky/wordlists (MIT); https://en.uesp.net/wiki/UESPWiki:Copyright_and_Ownership (CC BY-SA 2.5); Coats (2019), Nordic Journal of Linguistics 42(1), doi 10.1017/S0332586519000039; Finnish names dataset, https://www.avoindata.fi (CC BY 4.0); Ironsworn oracles via https://github.com/rsek/datasworn (CC BY 4.0; checked, not used).
+- Round 4: Wikidata Query Service (CC0) via `scripts/fetch-r4.mjs` (languages, citizens, ethnic groups, old states, medieval people); Wiktionary category titles via `scripts/wikt.mjs` (the categories are listed in Setup above); https://github.com/LukeMS/lua-namegen at 162589e62e44c7f7ff90ac0dd16662dad8492a00 (MIT, `LICENSE.txt`: "Copyright (c) 2017 Lucas Siqueira"; `data/creatures.cfg` sets "dragon male", "dragon female", "orc male 2", "orc female 2", "ogre male", "ogre female", "goblin male", "goblin female", "hobgoblin male", "hobgoblin female"; checked that none of them cites fantasynamegenerators.com, as its ifrit set does).

@@ -17,7 +17,7 @@ async function titles(cat) {
   for (let i = 0; i < 60; i++) {
     const u = new URL('https://en.wiktionary.org/w/api.php');
     Object.entries({ action: 'query', list: 'categorymembers', cmtitle: 'Category:' + cat, cmlimit: '500', cmnamespace: '0', format: 'json', ...(cont ? { cmcontinue: cont } : {}) }).forEach(([k, v]) => u.searchParams.set(k, v));
-    const j = await getJson(u); await sleep(700);
+    const j = await getJson(u); await sleep(1500);
     out.push(...(j.query?.categorymembers ?? []).map(m => m.title));
     cont = j.continue?.cmcontinue; if (!cont) break;
   }

@@ -15,7 +15,8 @@ async function run(name, query) {
         body: new URLSearchParams({ query }),
       });
       const t = await res.text();
-      if (res.ok) { writeFileSync(f, t); console.log(String(t.split('\n').length - 2).padStart(6), name); await sleep(1500); return; }
+      // round 4: a query that times out midway can still answer 200 with a cut-off body or a Java stack trace: retry those
+      if (res.ok && t.endsWith("\n") && !/\tat java\./.test(t)) { writeFileSync(f, t); console.log(String(t.split('\n').length - 2).padStart(6), name); await sleep(1500); return; }
       console.log('retry', name, res.status);
     } catch (e) { console.log('retry', name, e.message); }
     await sleep(8000 * (i + 1));

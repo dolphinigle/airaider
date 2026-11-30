@@ -1,6 +1,6 @@
-# airaider names: the final design (E-0418 round 3)
+# airaider names: the final design (E-0418 rounds 3 and 4)
 
-The name system the real game ships (D-1103 points 730-740). Engine-neutral: the data is plain JSON in `lists/`, the rules are
+The name system the real game ships (D-1103 points 730-740, 747-750). Engine-neutral: the data is plain JSON in `lists/`, the rules are
 below. v5 may build it as a prototype; the real game recodes it from scratch from this file and `lists/`.
 
 ## 1. Who names what
@@ -20,7 +20,10 @@ below. v5 may build it as a prototype; the real game recodes it from scratch fro
 - One JSON array of names per file: `lists/<race>-<strand>-<kind>.json` for the four human races, `lists/<race>-<kind>.json`
   for the five others. `kind` is `men`, `women` or `family`. Every name is one word, capitalised, English letters only.
 - Strands: Northern (nordic, slavic), Western (castle, romangreek), Eastern (japanese, chinese, korean), Southern (persian,
-  polynesian). Wolfkin, catfolk, elf, dragonkin and orc have one voice each.
+  polynesian, island; Island-style added in round 4, point 748). Wolfkin, catfolk, elf, dragonkin and orc have one voice each.
+- **Size (point 747, "like 1000 names per game", per race):** each race holds about 1,000 given names or more per gender, its
+  strands together, so a game meets that many people of a race and gender before a given name could come back. The counts per
+  race and the lists still short of it, with why: `lists/README.md`.
 - **No name is in two lists** (built that way; the build drops a name from every list that shares it), so a name tells the
   strand, the race and the gender.
 - Family names of wolfkin, elves, orcs and dragonkin are compounds of a prefix and a suffix, joined offline and checked; the
@@ -28,10 +31,30 @@ below. v5 may build it as a prototype; the real game recodes it from scratch fro
   (decided by Claude, point 739). Prefix and suffix tables, banned pairs and why: `lists/compound-tables.json`.
 - Counts, sources and licences: `lists/README.md`. Credits lines owed: section 6.
 
+## 2a. The five non-human races' bases (round 4, points 748 and 750; the designer may override)
+
+Each non-human list is fixed data made once: our drafts (`scripts/seeds.mjs`), names grown from them, and the race's base below.
+Every name passes the same filters as the human lists; a made name that is a real person's name of any fetched language is out,
+except wolfkin's own archaic names.
+
+| Race | Base | Used as |
+|---|---|---|
+| Wolfkin | the old Germanic north: Old Norse, Gothic, Old High German, Old English | archaic Old Norse, Gothic and Old High German names taken whole when they fit the voice (Grimr, Ulfarr); all four train the letter chain |
+| Catfolk | Basque and Ancient Egyptian | letter-chain training |
+| Elf | Welsh, Breton, Cornish, Old Irish, Scottish Gaelic | letter-chain training; plus about one given name in five a word compound (Quickstag, Clearvine) from prefix and suffix tables apart from the elf family-name parts, checked like the family compounds |
+| Dragonkin | lua-namegen's dragon syllables (MIT), as Fort of Chains does; the ancient Near East (Akkadian, Sumerian, Hittite, Elamite) | every prefix-suffix join made once, filtered, at most two names in three; the Near Eastern names train the letter chain |
+| Orc | lua-namegen's orc, ogre, goblin and hobgoblin part grammars (MIT); no real people (mapping a real people to orcs reads as a slur) | every join made once, filtered (no English-word part, no Elder Scrolls name), at most two names in three; harsh sound: a, o and u over e and i, women end in -a |
+
+**Wolfkin and Northern humans stay apart** (point 750, "how to distinguish with northmen?"): Northern Nordic keeps the later,
+common Scandinavian names (Halvard, Ragnhild, Torsten); wolfkin get the old forms with their old endings (Grimr, Ulfarr, Sigridr),
+shorter and harder. No name is in both lists (a name a modern Nordic list holds stays human). The family name tells the race at a
+glance: wolfkin carry a pack compound (Frostpelt), Northern humans a real surname (Lund).
+
 ## 3. Dealing a name
 
-1. The person's race comes from the game (recruit roll, faction, kin). A human picks one strand of the race, evenly unless the
-   game weights it (a faction's home region).
+1. The person's race comes from the game (recruit roll, faction, kin). A human picks one strand of the race in proportion to the
+   size of the strand's list for that gender (round 4: so a small strand, Polynesian-style, is met less often and never runs dry
+   before its race does), unless the game weights it (a faction's home region).
 2. **Given name:** uniform from the strand's list for the person's gender, never one already dealt in this game (to anyone,
    living or dead, merc or not; v3 IMPL_NOTES #89). If a list ever runs dry, the game may reuse a given name with a different
    family name.
@@ -84,11 +107,14 @@ The quiet rules:
 - Japanese names from "japanese-name-generator" by sterpe (MIT License), https://github.com/sterpe/japanese-name-generator
 - Name syllable sets from libtcod's name generator by Jice and Mingos (BSD 3-Clause License, Copyright (c) 2008-2026, Jice and
   the libtcod contributors), https://github.com/libtcod/libtcod
-- The MIT and BSD notices themselves go in the game's licence file (both licences ask that the notice ship with the work).
+- Dragonkin and orc name syllables from LuaNameGen by Lucas Siqueira (MIT License, Copyright (c) 2017 Lucas Siqueira),
+  https://github.com/LukeMS/lua-namegen (round 4; its part grammars only, never its whole-name lists)
+- The MIT and BSD notices themselves go in the game's licence file (the licences ask that the notice ship with the work).
 
 ## 7. How the lists are made (to rebuild or extend)
 
-From the E-0418 folder: `node scripts/fetch-wikidata.mjs`, `node scripts/wikt.mjs raw/wikt <categories>` (the categories the
+From the E-0418 folder: `node scripts/fetch-wikidata.mjs`, `node scripts/fetch-r4.mjs` (round 4: more languages, citizens,
+peoples, old states, medieval women, and lua-namegen), `node scripts/wikt.mjs raw/wikt <categories>` (the categories the
 build reads; `lists/README.md`), `node scripts/fetch-r3.mjs`, `node scripts/foc-names.mjs <fort-of-chains clone> <lua-namegen
 clone>` (the other-games blocklist), then `node scripts/build-lists.mjs && node scripts/lists-readme.mjs && node
 scripts/embed-lists.mjs`. Deterministic (seed 418). The filters every name passes are in `scripts/filters.mjs` and

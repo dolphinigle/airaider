@@ -27,14 +27,53 @@ export const SEEDS = {
     women: ['Uzra', 'Mugra', 'Shagra', 'Gasha', 'Borka', 'Yazga', 'Ruka', 'Zogra', 'Agra', 'Bruma', 'Dagga', 'Ghora', 'Hurka', 'Kasha', 'Lugga', 'Morga', 'Narga', 'Ogra', 'Rasha', 'Skara', 'Torga', 'Urga', 'Vorza', 'Zuga', 'Brakka', 'Drazha', 'Garza', 'Kruga', 'Mazga', 'Ruzga', 'Shura', 'Thuga', 'Ukka', 'Gorza', 'Bagra', 'Durza', 'Gruma', 'Kulga', 'Muzra', 'Shazga', 'Uzka', 'Arga', 'Bolga', 'Druka', 'Ghazra', 'Hakka', 'Krosha', 'Mozga', 'Nuzra', 'Orka', 'Rozga', 'Sharga', 'Tugga', 'Urzha', 'Yagga', 'Zurga', 'Bazra', 'Gurka', 'Murka', 'Skorza'],
   },
 };
-// Real names that share a voice, used only to train the letter chain. A chain name that is a real name in any fetched source is
-// dropped, so a non-human name never is a human one. (Round 2 dropped the Gaelic, Finnish and Lithuanian pools: they leaked as-is.)
-// Keys are raw/wikt file stems or raw/wd given-<lang> sources (see build-lists.mjs).
+// Round 4 (D-1103 points 747, 750): more drafts per race and gender, to widen the chain for lists of about 1,000 names each.
+const MORE = {
+  wolfkin: {
+    men: ['Grask', 'Torrek', 'Brakk', 'Kesk', 'Dravik', 'Ruvik', 'Toskar', 'Gorvald', 'Vendrik', 'Korsk', 'Rugar', 'Brovik', 'Fenk', 'Garvik', 'Hesk', 'Kragan', 'Mardek', 'Norvik', 'Orsk', 'Skarv', 'Tolvar', 'Ulvik', 'Varsk', 'Brannik', 'Dregan', 'Forsk', 'Gundar', 'Halvik', 'Kettar', 'Lorsk', 'Morvik', 'Rakkar', 'Stavik', 'Tervak', 'Vosk', 'Wedrik', 'Arvik', 'Bragan', 'Corrik', 'Eskar', 'Grimvar', 'Harvok', 'Kelvar', 'Sarvik', 'Tarrik', 'Urvik', 'Dakk', 'Gurt', 'Hodd', 'Kolb', 'Ragg', 'Tavr', 'Ulvar', 'Brekk', 'Dorgar', 'Fask', 'Gerrik', 'Jarg', 'Kord', 'Rodd'],
+    women: ['Brekka', 'Dagra', 'Eskja', 'Folka', 'Ilka', 'Jorra', 'Kelsa', 'Marka', 'Orska', 'Sigra', 'Tavra', 'Ulfa', 'Yrka', 'Bekka', 'Darra', 'Elka', 'Fyrna', 'Gudra', 'Haldra', 'Isska', 'Kolka', 'Lorra', 'Nykka', 'Oska', 'Raska', 'Skada', 'Vekka', 'Wyla', 'Halde', 'Brekke', 'Torre', 'Ragne', 'Gerra', 'Hekka', 'Jodda', 'Kadra', 'Ludra', 'Mekra', 'Narva', 'Rogga', 'Sveda', 'Tekka', 'Ulda', 'Varra', 'Ygga', 'Brynja', 'Dorra', 'Grenna', 'Hjalda', 'Kerra'],
+  },
+  catfolk: {
+    men: ['Paso', 'Rizo', 'Mavo', 'Tozo', 'Kesho', 'Lavo', 'Baro', 'Dazo', 'Ezro', 'Faro', 'Gizo', 'Hazo', 'Jaro', 'Kazo', 'Lizo', 'Mezo', 'Nazo', 'Pirro', 'Razo', 'Sizo', 'Tazo', 'Vazo', 'Zemo', 'Abin', 'Besin', 'Ketin', 'Mosin', 'Narin', 'Pemin', 'Rakin', 'Selin', 'Tavin', 'Zarin', 'Bash', 'Kosh', 'Mish', 'Pash', 'Tash', 'Vish', 'Zesh', 'Teshon', 'Rimon', 'Nefo', 'Seno', 'Meko', 'Tefin', 'Kheto', 'Saro', 'Neshin', 'Pato'],
+    women: ['Mazzi', 'Rasi', 'Tavi', 'Nefi', 'Nefri', 'Tiyi', 'Meti', 'Seshi', 'Pashi', 'Tazzi', 'Mewi', 'Rissi', 'Zessi', 'Vani', 'Lessa', 'Mazza', 'Kitti', 'Sefi', 'Neri', 'Tavia', 'Ressi', 'Zinni', 'Halli', 'Pirri', 'Sesha', 'Tibbi', 'Kessy', 'Lussi', 'Vasha', 'Teshi', 'Zami', 'Rimi', 'Leshi', 'Desi', 'Filli', 'Meshi', 'Nebi', 'Tuyi', 'Keti', 'Sati', 'Hennu', 'Miwa', 'Peshi', 'Rennu', 'Tiri', 'Zaya', 'Kemmi', 'Nisi', 'Mayi', 'Seni',
+      'Mosi', 'Talli', 'Rinni', 'Sabi', 'Kiya', 'Neshi', 'Pazi', 'Ruti', 'Sanni', 'Tefi', 'Bessa', 'Dazi', 'Firi', 'Hesi', 'Iyi', 'Juni', 'Kazzi', 'Lomi', 'Mevi', 'Noli', 'Pemi', 'Rizzi', 'Tuli', 'Vessy', 'Yazi', 'Zuli', 'Basi', 'Celi', 'Dessy', 'Fazzi', 'Henni', 'Ilsi', 'Kamy', 'Luzi', 'Mitty', 'Pasi'],
+  },
+  elf: {
+    men: ['Aelvar', 'Caelir', 'Ilmaren', 'Thalvir', 'Faelor', 'Elvaris', 'Nerilan', 'Taelis', 'Aerimel', 'Lirathel', 'Vaelan', 'Ithelis', 'Saerin', 'Mirelan', 'Thaeril', 'Ilvaris', 'Aelorin', 'Filaren', 'Galaeth', 'Haelion', 'Naerion', 'Olvaril', 'Rhaelis', 'Silvaren', 'Tharael', 'Vaerith', 'Lithiel', 'Caeloth', 'Elirian', 'Faelis', 'Ilaren', 'Laethir', 'Maelor', 'Nithiel', 'Orelian', 'Saelthir', 'Thilvar', 'Vaelis', 'Aeldric', 'Eirlan'],
+    women: ['Aelwen', 'Calithe', 'Elyra', 'Faelyn', 'Ilsaria', 'Lirelle', 'Maelira', 'Nimrael', 'Saelyn', 'Thaelith', 'Vaelyra', 'Yrielle', 'Ailene', 'Cirelle', 'Eliwen', 'Fialith', 'Iriel', 'Laerith', 'Myrelle', 'Nesaria', 'Olirith', 'Rhialle', 'Siriel', 'Tirelle', 'Aerilith', 'Caelwen', 'Ilvara', 'Lissara', 'Maelith', 'Naeria', 'Saelwen', 'Thirielle', 'Velithe', 'Aelinde', 'Eilaria', 'Faewen', 'Ilithra', 'Lyriane', 'Miraeth', 'Sylane'],
+  },
+  dragonkin: {
+    men: ['Vazrek', 'Khorvan', 'Zarvoth', 'Ixathor', 'Kravek', 'Thazrak', 'Uzvar', 'Valkoth', 'Sorvax', 'Daxeron', 'Khazrak', 'Rovax', 'Zethros', 'Vorkhan', 'Axaros', 'Bazrath', 'Kyrvax', 'Murzoth', 'Orvex', 'Sazrak', 'Tharvok', 'Vexaros', 'Zakhar', 'Draxil', 'Ezkarath', 'Ghazvor', 'Ixoth', 'Korzan', 'Pyrex', 'Ravok', 'Skazar', 'Tazrok', 'Vyrkos', 'Zavrus', 'Arkoth', 'Brazok', 'Khezan', 'Morvax', 'Rakzar', 'Uzkoth'],
+    women: ['Zyvra', 'Kezhra', 'Vaxira', 'Ithessa', 'Yrrazha', 'Khessa', 'Zorvya', 'Vezhra', 'Axyra', 'Thravesa', 'Kyzara', 'Morvexa', 'Saxyra', 'Vyrkessa', 'Zhessa', 'Ozvara', 'Tyzra', 'Raxira', 'Ezvessa', 'Kazhyra', 'Vorzhea', 'Ixzara', 'Dravyra', 'Szerra', 'Thyrka', 'Uxessa', 'Zevra', 'Kharessa', 'Vyxa', 'Zirrakha', 'Azvyra', 'Brexa', 'Kyrrha', 'Myxara', 'Ravyssa', 'Sezhyra', 'Thaxa', 'Vazessa', 'Xerra', 'Zykessa'],
+  },
+  orc: {
+    men: ['Grunk', 'Bokh', 'Drukk', 'Gozg', 'Krug', 'Mokh', 'Rugz', 'Urgh', 'Zogh', 'Brakh', 'Dorg', 'Gulk', 'Krosh', 'Mukh', 'Rhog', 'Shok', 'Tuzg', 'Uzg', 'Vrukk', 'Zakh', 'Bargh', 'Grot', 'Kuzg', 'Lugz', 'Narz', 'Okk', 'Ruzk', 'Throk', 'Urzh', 'Gorbuk', 'Ugdush', 'Krazok', 'Muzgor', 'Rugdak', 'Brugor', 'Durgak', 'Ghorz', 'Kharg', 'Morbuk', 'Zurgok'],
+    women: ['Ugra', 'Grusha', 'Hozga', 'Kroga', 'Muzga', 'Rukka', 'Uzga', 'Dugra', 'Gorba', 'Hurga', 'Kuzra', 'Lugra', 'Mokka', 'Ruzha', 'Shogga', 'Thurka', 'Uzha', 'Zogga', 'Burga', 'Grokka', 'Ozha', 'Krazha', 'Mozra', 'Bruzga', 'Gushka', 'Ruzgha', 'Shakka', 'Tozga', 'Urka', 'Dogra', 'Ghuzra', 'Kurga', 'Mogra', 'Rokha', 'Shuzra', 'Thogga', 'Ugrakka', 'Zurka', 'Bogra', 'Ghakka'],
+  },
+};
+for (const [race, v] of Object.entries(MORE)) for (const k of ['men', 'women']) for (const n of v[k]) if (!SEEDS[race][k].includes(n)) SEEDS[race][k].push(n);
+// Each race's real-language base (D-1103 points 748, 750; the designer may override): real names that share a voice, used to
+// train the letter chain. A chain name that is a real name in any fetched source is dropped, so a non-human name never is a human
+// one (round 2 found Gaelic and Finnish pools leaking as-is; the drop catches that now). Orcs have no real base on purpose: mapping
+// a real people to orcs reads as a slur; their names are our drafts and lua-namegen's syllable grammars only.
+// Keys: raw/wikt file stems, raw/wd given-<lang> sources, hist:<old states> (see build-lists.mjs load()).
 export const TRAIN = {
-  wolfkin: { men: ['wikt:Old_High_German_male_given_names', 'wikt:Old_Saxon_male_given_names', 'wikt:Gaulish_male_given_names', 'wikt:Gothic_male_given_names'],
-    women: ['wikt:Old_High_German_female_given_names'] },
-  catfolk: { men: ['wikt:Basque_male_given_names'], women: ['wikt:Basque_female_given_names'] },
-  elf: { men: ['wikt:Welsh_male_given_names'], women: ['wikt:Welsh_female_given_names', 'wikt:Breton_female_given_names', 'wikt:Cornish_female_given_names'] },
-  dragonkin: { men: [], women: [] },
+  // wolfkin: the old Germanic north (Old Norse, Gothic, Old High German, Old English)
+  wolfkin: { men: ['wikt:Old_Norse_male_given_names', 'wd:given-oldnorse:m', 'wikt:Gothic_male_given_names', 'wd:given-gothic:m', 'wikt:Old_High_German_male_given_names', 'wd:given-oldhighgerman:m', 'wikt:Old_English_male_given_names', 'wd:given-oldenglish:m'],
+    women: ['wikt:Old_Norse_female_given_names', 'wd:given-oldnorse:f', 'wikt:Gothic_female_given_names', 'wd:given-gothic:f', 'wikt:Old_High_German_female_given_names', 'wd:given-oldhighgerman:f', 'wikt:Old_English_female_given_names', 'wd:given-oldenglish:f'] },
+  // catfolk: Basque and Ancient Egyptian
+  catfolk: { men: ['wikt:Basque_male_given_names', 'wd:given-egyptian:m', 'hist:egypt:m'], women: ['wikt:Basque_female_given_names', 'wd:given-egyptian:f', 'hist:egypt:f'] },
+  // elf: Welsh, Breton, Cornish, Old Irish and Scottish Gaelic
+  elf: { men: ['wikt:Welsh_male_given_names', 'wikt:Breton_male_given_names', 'wikt:Old_Irish_male_given_names', 'wd:given-oldirish:m', 'wikt:Scottish_Gaelic_male_given_names', 'wd:given-scottishgaelic:m', 'hist:gael:m'],
+    women: ['wikt:Welsh_female_given_names', 'wikt:Breton_female_given_names', 'wikt:Cornish_female_given_names', 'wikt:Old_Irish_female_given_names', 'wd:given-oldirish:f', 'wikt:Scottish_Gaelic_female_given_names', 'wd:given-scottishgaelic:f', 'hist:gael:f'] },
+  // dragonkin: the ancient Near East (Akkadian, Sumerian, Hittite, Elamite)
+  dragonkin: { men: ['wd:given-akkadian:m', 'wd:given-sumerian:m', 'wd:given-hittite:m', 'wd:given-elamite:m', 'hist:neareast:m'], women: ['wd:given-akkadian:f', 'wd:given-sumerian:f', 'wd:given-hittite:f', 'wd:given-elamite:f', 'hist:neareast:f'] },
   orc: { men: [], women: [] },
+};
+// Round 4 (D-1103 point 750): real names a race takes as they are. Wolfkin take the archaic Old Norse, Gothic and Old High German
+// names (Ulfr, Hrafn-like forms with their old endings); the Northern human Nordic strand keeps the later, common Scandinavian
+// names (Halvard, Sigrid), so the two never share a name (one list per name; a name a modern Nordic list holds stays human).
+export const OWN = {
+  wolfkin: { men: ['wikt:Old_Norse_male_given_names', 'wd:given-oldnorse:m', 'wikt:Gothic_male_given_names', 'wd:given-gothic:m', 'wikt:Old_High_German_male_given_names', 'wd:given-oldhighgerman:m'],
+    women: ['wikt:Old_Norse_female_given_names', 'wd:given-oldnorse:f', 'wikt:Gothic_female_given_names', 'wd:given-gothic:f', 'wikt:Old_High_German_female_given_names', 'wd:given-oldhighgerman:f'] },
 };

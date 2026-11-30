@@ -1,10 +1,10 @@
 {
  "northern-nordic-men": {
-  "kept": 1594,
-  "raw": 2611,
+  "kept": 1511,
+  "raw": 2520,
   "drops": {
    "religious cue": {
-    "n": 120,
+    "n": 119,
     "ex": [
      "Adam",
      "Aron",
@@ -59,7 +59,7 @@
     ]
    },
    "too long": {
-    "n": 201,
+    "n": 198,
     "ex": [
      "Christoffer",
      "Christopher",
@@ -70,7 +70,7 @@
     ]
    },
    "reads as the other gender": {
-    "n": 22,
+    "n": 21,
     "ex": [
      "Elia",
      "Hiskia",
@@ -81,18 +81,18 @@
     ]
    },
    "not one plain word": {
-    "n": 168,
+    "n": 165,
     "ex": [
      "Jan-Erik",
      "P-O",
      "P.O.",
      "PO",
-     "ᚢᛁᚦᛒᛁᛅᚱᚾ",
-     "ᛋᚢᛅᛁᚾ"
+     "Jon Pall",
+     "Jan-Paul"
     ]
    },
    "hard start": {
-    "n": 103,
+    "n": 97,
     "ex": [
      "Kjartan",
      "Kjell",
@@ -103,7 +103,7 @@
     ]
    },
    "a loan spelling": {
-    "n": 43,
+    "n": 41,
     "ex": [
      "Nicolai",
      "Werner",
@@ -140,36 +140,36 @@
      "Karvel",
      "Maggi",
      "Marel",
-     "Knorr"
+     "Tindar"
     ]
    },
    "in two strands": {
-    "n": 60,
+    "n": 69,
     "ex": [
      "Filip",
      "Fred",
      "Goran",
      "Henrik",
-     "Jonatan",
-     "Oskar"
+     "Inge",
+     "Jonatan"
     ]
    },
    "both genders": {
-    "n": 11,
+    "n": 10,
     "ex": [
-     "Inge",
      "Oleif",
      "Janne",
      "Olof",
      "Sigfrid",
-     "Torild"
+     "Torild",
+     "Jul"
     ]
    }
   }
  },
  "northern-nordic-women": {
-  "kept": 988,
-  "raw": 1965,
+  "kept": 953,
+  "raw": 1942,
   "drops": {
    "international (an English given name)": {
     "n": 241,
@@ -194,7 +194,7 @@
     ]
    },
    "not one plain word": {
-    "n": 88,
+    "n": 87,
     "ex": [
      "Ann-Kristin",
      "Anne-Lise",
@@ -205,7 +205,7 @@
     ]
    },
    "religious cue": {
-    "n": 153,
+    "n": 152,
     "ex": [
      "Anna",
      "Aurora",
@@ -238,7 +238,7 @@
     ]
    },
    "an English word": {
-    "n": 31,
+    "n": 30,
     "ex": [
      "Edit",
      "Else",
@@ -293,7 +293,7 @@
     ]
    },
    "hard start": {
-    "n": 30,
+    "n": 29,
     "ex": [
      "Kjellaug",
      "Kjersti",
@@ -314,32 +314,32 @@
      "Petronille"
     ]
    },
-   "both genders": {
-    "n": 11,
+   "in two strands": {
+    "n": 67,
     "ex": [
      "Inge",
+     "Ing",
+     "Aina",
+     "Gerd",
+     "Inga",
+     "Iren"
+    ]
+   },
+   "both genders": {
+    "n": 10,
+    "ex": [
      "Oleif",
      "Janne",
      "Olof",
      "Sigfrid",
-     "Torild"
-    ]
-   },
-   "in two strands": {
-    "n": 50,
-    "ex": [
-     "Ing",
-     "Aina",
-     "Inga",
-     "Juni",
-     "Kaja",
-     "Katarina"
+     "Torild",
+     "Jul"
     ]
    }
   }
  },
  "northern-nordic-family": {
-  "kept": 2701,
+  "kept": 2691,
   "raw": 3160,
   "drops": {
    "religious cue": {
@@ -359,9 +359,9 @@
      "Aass",
      "Fagerlund",
      "Hellstrom",
-     "Godhei",
-     "Helliesen",
-     "Fagnastol"
+     "Hellebust",
+     "Hangeland",
+     "Godhei"
     ]
    },
    "an English word": {
@@ -431,24 +431,24 @@
     ]
    },
    "in two strands": {
-    "n": 26,
+    "n": 36,
     "ex": [
+     "Abrahamsen",
+     "Nielsen",
+     "Nilsen",
      "Wang",
      "Alfven",
-     "Ishizaki",
-     "Bach",
-     "Bak",
-     "Hansen"
+     "Ishizaki"
     ]
    }
   }
  },
  "northern-slavic-men": {
-  "kept": 480,
-  "raw": 2744,
+  "kept": 527,
+  "raw": 3126,
   "drops": {
    "religious cue": {
-    "n": 120,
+    "n": 129,
     "ex": [
      "Aaron",
      "Abdon",
@@ -481,7 +481,7 @@
     ]
    },
    "in one source only": {
-    "n": 1440,
+    "n": 1538,
     "ex": [
      "Adasiek",
      "Aecjusz",
@@ -492,7 +492,7 @@
     ]
    },
    "too long": {
-    "n": 117,
+    "n": 122,
     "ex": [
      "Aleksander",
      "Apoloniusz",
@@ -503,7 +503,7 @@
     ]
    },
    "an English word": {
-    "n": 34,
+    "n": 38,
     "ex": [
      "August",
      "Bogus",
@@ -514,7 +514,7 @@
     ]
    },
    "reads as the other gender": {
-    "n": 194,
+    "n": 224,
     "ex": [
      "Barnaba",
      "Dyzma",
@@ -525,7 +525,7 @@
     ]
    },
    "international (an English given name)": {
-    "n": 114,
+    "n": 242,
     "ex": [
      "Bernard",
      "Bogumil",
@@ -536,7 +536,7 @@
     ]
    },
    "hard start": {
-    "n": 123,
+    "n": 168,
     "ex": [
      "Czarek",
      "Czarus",
@@ -558,14 +558,14 @@
     ]
    },
    "modern": {
-    "n": 7,
+    "n": 9,
     "ex": [
      "Tim",
+     "Jasmin",
+     "Justin",
      "Karen",
      "Kim",
-     "Anthony",
-     "Sylvester",
-     "Donald"
+     "Anthony"
     ]
    },
    "not one plain word": {
@@ -586,7 +586,7 @@
     ]
    },
    "in two strands": {
-    "n": 48,
+    "n": 62,
     "ex": [
      "Filip",
      "Goran",
@@ -599,11 +599,11 @@
   }
  },
  "northern-slavic-women": {
-  "kept": 455,
-  "raw": 2344,
+  "kept": 488,
+  "raw": 2462,
   "drops": {
    "international (an English given name)": {
-    "n": 157,
+    "n": 161,
     "ex": [
      "Ada",
      "Adela",
@@ -614,14 +614,14 @@
     ]
    },
    "in one source only": {
-    "n": 1285,
+    "n": 1335,
     "ex": [
      "Aga",
      "Agusia",
      "Andzia",
      "Aneczka",
      "Anielka",
-     "Anka"
+     "Anula"
     ]
    },
    "reads as the other gender": {
@@ -636,7 +636,7 @@
     ]
    },
    "religious cue": {
-    "n": 107,
+    "n": 110,
     "ex": [
      "Ala",
      "Angelika",
@@ -647,7 +647,7 @@
     ]
    },
    "too long": {
-    "n": 129,
+    "n": 130,
     "ex": [
      "Aleksandra",
      "Bronislawa",
@@ -680,7 +680,7 @@
     ]
    },
    "hard start": {
-    "n": 68,
+    "n": 81,
     "ex": [
      "Chloe",
      "Czeslawa",
@@ -691,7 +691,7 @@
     ]
    },
    "a brand or a place": {
-    "n": 18,
+    "n": 19,
     "ex": [
      "Emilka",
      "Magda",
@@ -727,11 +727,11 @@
      "Lesia/Lesya",
      "Saska / Sashka",
      "Franciszka Ksawera",
-     "Maria Dezyderia"
+     "Else-Elzbieta"
     ]
    },
    "in two strands": {
-    "n": 53,
+    "n": 66,
     "ex": [
      "Inga",
      "Kaja",
@@ -744,11 +744,11 @@
   }
  },
  "northern-slavic-family": {
-  "kept": 5290,
-  "raw": 7176,
+  "kept": 5844,
+  "raw": 7830,
   "drops": {
    "a woman's form": {
-    "n": 827,
+    "n": 853,
     "ex": [
      "Burzynska",
      "Giza",
@@ -759,7 +759,7 @@
     ]
    },
    "hard start": {
-    "n": 567,
+    "n": 608,
     "ex": [
      "Kmiec",
      "Gnach",
@@ -770,7 +770,7 @@
     ]
    },
    "too long": {
-    "n": 281,
+    "n": 291,
     "ex": [
      "Dzieduszycki",
      "Wawrykiewicz",
@@ -781,7 +781,7 @@
     ]
    },
    "an English word": {
-    "n": 52,
+    "n": 57,
     "ex": [
      "Loin",
      "Glen",
@@ -792,7 +792,7 @@
     ]
    },
    "reads wrong": {
-    "n": 47,
+    "n": 49,
     "ex": [
      "Dudzicki",
      "Bumbul",
@@ -803,7 +803,7 @@
     ]
    },
    "a brand or a place": {
-    "n": 16,
+    "n": 18,
     "ex": [
      "Mazon",
      "Braun",
@@ -814,7 +814,7 @@
     ]
    },
    "religious cue": {
-    "n": 50,
+    "n": 57,
     "ex": [
      "Dawidowicz",
      "Zachara",
@@ -846,13 +846,15 @@
     ]
    },
    "not one plain word": {
-    "n": 1,
+    "n": 3,
     "ex": [
+     "Pop-Lazic",
+     "Pop-lazic",
      "Kara-murza"
     ]
    },
    "in two strands": {
-    "n": 25,
+    "n": 30,
     "ex": [
      "Alfven",
      "Bach",
@@ -973,20 +975,20 @@
     "ex": [
      "Poul",
      "Arius",
-     "Saemann",
      "Tumas",
-     "Rolant",
-     "Steinmar"
+     "Steinmar",
+     "Saemann",
+     "Rolant"
     ]
    }
   }
  },
  "western-castle-women": {
-  "kept": 211,
-  "raw": 347,
+  "kept": 251,
+  "raw": 442,
   "drops": {
    "too long": {
-    "n": 39,
+    "n": 46,
     "ex": [
      "Aelfthryth",
      "Aethelburg",
@@ -997,7 +999,7 @@
     ]
    },
    "modern": {
-    "n": 66,
+    "n": 69,
     "ex": [
      "Aette",
      "Bertha",
@@ -1022,7 +1024,7 @@
     ]
    },
    "religious cue": {
-    "n": 6,
+    "n": 18,
     "ex": [
      "Elizabeth",
      "Marie",
@@ -1040,7 +1042,7 @@
     ]
    },
    "reads as the other gender": {
-    "n": 6,
+    "n": 11,
     "ex": [
      "Alison",
      "Gunnor",
@@ -1059,20 +1061,32 @@
     ]
    },
    "an English word": {
-    "n": 1,
+    "n": 2,
     "ex": [
-     "Robin"
+     "Robin",
+     "Rose"
+    ]
+   },
+   "not of the strand": {
+    "n": 13,
+    "ex": [
+     "Beatriz",
+     "Beatriu",
+     "Oliviera",
+     "Philippe",
+     "Filipa",
+     "Julian"
     ]
    },
    "in two strands": {
-    "n": 9,
+    "n": 23,
     "ex": [
-     "Alberta",
-     "Alina",
-     "Ida",
-     "Erika",
-     "Gerda",
-     "Matilda"
+     "Therese",
+     "Ebba",
+     "Filippa",
+     "Juliane",
+     "Matilde",
+     "Aleidis"
     ]
    }
   }
@@ -1168,7 +1182,7 @@
   }
  },
  "western-romangreek-men": {
-  "kept": 985,
+  "kept": 984,
   "raw": 1793,
   "drops": {
    "religious cue": {
@@ -1258,8 +1272,8 @@
      "Crates",
      "Arses",
      "Mentor",
-     "Castor",
      "Matron",
+     "Castor",
      "Ion"
     ]
    },
@@ -1292,7 +1306,7 @@
     ]
    },
    "in two strands": {
-    "n": 26,
+    "n": 27,
     "ex": [
      "Magnus",
      "Olaus",
@@ -1305,11 +1319,11 @@
   }
  },
  "western-romangreek-women": {
-  "kept": 224,
-  "raw": 345,
+  "kept": 1001,
+  "raw": 1252,
   "drops": {
    "an English word": {
-    "n": 8,
+    "n": 19,
     "ex": [
      "Acme",
      "Amaryllis",
@@ -1320,7 +1334,7 @@
     ]
    },
    "too long": {
-    "n": 37,
+    "n": 84,
     "ex": [
      "Acropolistis",
      "Adalheidis",
@@ -1331,7 +1345,7 @@
     ]
    },
    "famous": {
-    "n": 10,
+    "n": 13,
     "ex": [
      "Agrippina",
      "Eurydice",
@@ -1342,7 +1356,7 @@
     ]
    },
    "reads as the other gender": {
-    "n": 11,
+    "n": 25,
     "ex": [
      "Alienor",
      "Elianor",
@@ -1353,7 +1367,7 @@
     ]
    },
    "religious cue": {
-    "n": 28,
+    "n": 43,
     "ex": [
      "Angela",
      "Anna",
@@ -1390,21 +1404,41 @@
     ]
    },
    "reads wrong": {
-    "n": 3,
+    "n": 16,
     "ex": [
      "Sexta",
      "Priskilla",
-     "Titiana"
+     "Titiana",
+     "Nigidia",
+     "Sextilia",
+     "Tanusia"
+    ]
+   },
+   "a brand or a place": {
+    "n": 10,
+    "ex": [
+     "Decia",
+     "Larcia",
+     "Nonia",
+     "Novia",
+     "Persia",
+     "Plancia"
+    ]
+   },
+   "not one plain word": {
+    "n": 1,
+    "ex": [
+     "St."
     ]
    },
    "in two strands": {
-    "n": 10,
+    "n": 26,
     "ex": [
      "Agne",
      "Beata",
      "Agathe",
+     "Annia",
      "Septima",
-     "Aurela",
      "Desideria"
     ]
    }
@@ -1486,9 +1520,9 @@
      "Gnipho",
      "Squilla",
      "Sfinis",
-     "Vgenopoulos",
      "Spheeris",
-     "Ntrismpioti"
+     "Vgenopoulos",
+     "Tziakas"
     ]
    },
    "not one plain word": {
@@ -1508,29 +1542,29 @@
   }
  },
  "eastern-japanese-men": {
-  "kept": 2887,
+  "kept": 2882,
   "raw": 3925,
   "drops": {
-   "reads as a family name": {
-    "n": 85,
-    "ex": [
-     "Takeshi",
-     "Ichiro",
-     "Tsutomu",
-     "Hiroyuki",
-     "Yasuhiro",
-     "Hideki"
-    ]
-   },
    "reads as the other gender": {
     "n": 512,
     "ex": [
-     "Fumihiko",
      "Daisuke",
+     "Fumihiko",
      "Kosuke",
      "Sosuke",
-     "Einosuke",
-     "Yoshihide"
+     "Akihiko",
+     "Akishige"
+    ]
+   },
+   "reads as a family name": {
+    "n": 85,
+    "ex": [
+     "Hiroyuki",
+     "Ichiro",
+     "Takeshi",
+     "Tsutomu",
+     "Yasuhiro",
+     "Hideki"
     ]
    },
    "a brand or a place": {
@@ -1538,9 +1572,9 @@
     "ex": [
      "Seiji",
      "Daiki",
+     "Ryoji",
      "Keiji",
      "Teiji",
-     "Ryoji",
      "Reiji"
     ]
    },
@@ -1551,30 +1585,30 @@
      "Shun",
      "Gen",
      "Shin",
-     "Gin",
-     "Junta"
+     "Junta",
+     "Gin"
     ]
    },
    "too long": {
     "n": 179,
     "ex": [
-     "Heihachiro",
-     "Katsutoshi",
-     "Katsuyoshi",
      "Chikayoshi",
-     "Yoshikatsu",
-     "Shigemitsu"
+     "Heihachiro",
+     "Tsuneyoshi",
+     "Katsutoshi",
+     "Toshitsugu",
+     "Katsuyoshi"
     ]
    },
    "reads wrong": {
     "n": 20,
     "ex": [
+     "Toshitaka",
      "Sadatoshi",
-     "Yoshitomo",
      "Yoshito",
-     "Yoshitaro",
      "Yoshiteru",
-     "Toshitaka"
+     "Yoshitomo",
+     "Yoshitaro"
     ]
    },
    "famous": {
@@ -1594,8 +1628,8 @@
      "Hajimu",
      "Jo",
      "Shimon",
-     "Ben",
      "Dan",
+     "Ben",
      "Anan"
     ]
    },
@@ -1621,31 +1655,31 @@
     ]
    },
    "in two strands": {
-    "n": 34,
+    "n": 40,
     "ex": [
      "Aki",
-     "Maris",
      "Toki",
+     "Maris",
      "Gota",
      "Rin",
      "Oto"
     ]
    },
    "both genders": {
-    "n": 126,
+    "n": 125,
     "ex": [
      "Minoru",
      "Eiichi",
-     "Yoshiki",
-     "Naoki",
      "Tomoki",
-     "Riki"
+     "Yoshiki",
+     "Mitsugi",
+     "Naoki"
     ]
    }
   }
  },
  "eastern-japanese-women": {
-  "kept": 1654,
+  "kept": 1640,
   "raw": 2375,
   "drops": {
    "a brand or a place": {
@@ -1654,9 +1688,9 @@
      "Keiko",
      "Reiko",
      "Teiko",
-     "Seiko",
      "Meiko",
-     "Akari"
+     "Akari",
+     "Seiko"
     ]
    },
    "modern": {
@@ -1673,8 +1707,8 @@
    "reads as a family name": {
     "n": 45,
     "ex": [
-     "Etsuko",
      "Nanami",
+     "Etsuko",
      "Tatsuko",
      "Hitomi",
      "Miwa",
@@ -1684,23 +1718,23 @@
    "reads as the other gender": {
     "n": 314,
     "ex": [
-     "Hoshi",
      "Miho",
      "Chiho",
+     "Hoshi",
+     "Yoshino",
      "Shiho",
-     "Kaho",
-     "Yoshino"
+     "Akino"
     ]
    },
    "religious cue": {
     "n": 53,
     "ex": [
-     "Eri",
      "Mika",
-     "Hina",
-     "Ami",
+     "Eri",
      "Aya",
-     "Mari"
+     "Mari",
+     "Hina",
+     "Ami"
     ]
    },
    "an English word": {
@@ -1732,7 +1766,7 @@
     ]
    },
    "in two strands": {
-    "n": 87,
+    "n": 102,
     "ex": [
      "Aki",
      "Imi",
@@ -1743,14 +1777,14 @@
     ]
    },
    "both genders": {
-    "n": 126,
+    "n": 125,
     "ex": [
      "Minoru",
      "Eiichi",
-     "Yoshiki",
-     "Naoki",
      "Tomoki",
-     "Riki"
+     "Yoshiki",
+     "Mitsugi",
+     "Naoki"
     ]
    }
   }
@@ -1775,21 +1809,21 @@
     "ex": [
      "Imamura",
      "Hajikano",
-     "Machi",
      "Anan",
+     "Machi",
      "Imamichi",
      "Abe"
     ]
    },
-   "too long": {
-    "n": 39,
+   "reads wrong": {
+    "n": 223,
     "ex": [
-     "Matsubayashi",
-     "Nishishinima",
-     "Tairabayashi",
-     "Takeshinouchi",
-     "Minegishishi",
-     "Tsukushiyama"
+     "Oshita",
+     "Sugaya",
+     "Yamanoshita",
+     "Yoshita",
+     "Morishita",
+     "Nunoshise"
     ]
    },
    "an English word": {
@@ -1798,53 +1832,53 @@
      "Date",
      "Coda",
      "Takes",
-     "Gen",
+     "Shin",
      "Fuse",
-     "Eta"
+     "Soda"
+    ]
+   },
+   "too long": {
+    "n": 39,
+    "ex": [
+     "Matsubayashi",
+     "Tairabayashi",
+     "Nishishinima",
+     "Hitotsuyanagi",
+     "Takeshinouchi",
+     "Nishibayashi"
     ]
    },
    "famous": {
     "n": 7,
     "ex": [
      "Tokugawa",
-     "Baba",
      "Yoda",
+     "Baba",
      "Momo",
      "Nobunaga",
      "Hideyoshi"
-    ]
-   },
-   "reads wrong": {
-    "n": 223,
-    "ex": [
-     "Oshita",
-     "Sugaya",
-     "Matsushita",
-     "Morishita",
-     "Shingaya",
-     "Yamashita"
     ]
    },
    "not one plain word": {
     "n": 10,
     "ex": [
      "אדאצי",
-     "MInakshi",
-     "GOkubo",
-     "U",
+     "Jinya,a",
+     "Kooya,a",
      "NIiyasu",
-     "Jinya,a"
+     "GOkubo",
+     "U"
     ]
    },
    "hard start": {
     "n": 6,
     "ex": [
      "Ngada",
-     "Nrishige",
      "Kdikawa",
+     "Hrazawa",
      "Kshiue",
      "Ksogae",
-     "Hrazawa"
+     "Nrishige"
     ]
    },
    "in two strands": {
@@ -1853,9 +1887,9 @@
      "Ishizaki",
      "Hansen",
      "Kure",
-     "Kase",
+     "Oya",
      "Saba",
-     "Aga"
+     "Kase"
     ]
    }
   }
@@ -1867,8 +1901,8 @@
    "an English word": {
     "n": 12,
     "ex": [
-     "Tong",
      "Long",
+     "Tong",
      "Gang",
      "Lei",
      "Bin",
@@ -1936,8 +1970,8 @@
     "ex": [
      "Weiwei",
      "Junling",
-     "Wei",
      "Han",
+     "Wei",
      "Zhi",
      "Shan"
     ]
@@ -1945,7 +1979,7 @@
   }
  },
  "eastern-chinese-women": {
-  "kept": 3123,
+  "kept": 3117,
   "raw": 3395,
   "drops": {
    "an English word": {
@@ -1959,6 +1993,12 @@
      "Wan"
     ]
    },
+   "too long": {
+    "n": 1,
+    "ex": [
+     "Xiaolongnu"
+    ]
+   },
    "a brand or a place": {
     "n": 21,
     "ex": [
@@ -1970,19 +2010,13 @@
      "Meijia"
     ]
    },
-   "too long": {
-    "n": 1,
-    "ex": [
-     "Xiaolongnu"
-    ]
-   },
    "not one plain word": {
     "n": 5,
     "ex": [
      "Kai-Mei",
      "Tsz Yau",
-     "Tsz Mei",
      "Tsz Ka",
+     "Tsz Mei",
      "Chien-Chia"
     ]
    },
@@ -2015,7 +2049,7 @@
     ]
    },
    "in two strands": {
-    "n": 54,
+    "n": 60,
     "ex": [
      "Feilan",
      "Keli",
@@ -2030,8 +2064,8 @@
     "ex": [
      "Weiwei",
      "Junling",
-     "Wei",
      "Han",
+     "Wei",
      "Zhi",
      "Shan"
     ]
@@ -2045,20 +2079,20 @@
    "an English word": {
     "n": 38,
     "ex": [
-     "Pang",
-     "Lei",
-     "She",
      "Ding",
-     "Fan",
-     "Wen"
+     "Pang",
+     "Gong",
+     "Tan",
+     "You",
+     "Ban"
     ]
    },
    "hard start": {
     "n": 5,
     "ex": [
      "Chho",
-     "Chhong",
      "Ngo",
+     "Chhong",
      "Ng",
      "Dsang"
     ]
@@ -2067,19 +2101,19 @@
     "n": 15,
     "ex": [
      "Soaⁿ",
-     "Tan Tai",
-     "A",
-     "Chong-cheng",
+     "Cong Duong",
      "Fan-chiang",
-     "Tan-i"
+     "Tan-i",
+     "A",
+     "Chang Liao"
     ]
    },
    "religious cue": {
     "n": 6,
     "ex": [
-     "Kui",
      "Ran",
      "Yao",
+     "Kui",
      "Pan",
      "Tou",
      "Dan"
@@ -2105,34 +2139,45 @@
    "too long": {
     "n": 148,
     "ex": [
+     "Gyeongcheol",
+     "Gyeongtaek",
      "Byeongcheol",
-     "Byeongheon",
-     "Gwanghyeok",
-     "Gwanghyeon",
+     "Yeongcheol",
      "Myeonghwan",
-     "Jeongmyeong"
+     "Byeongheon"
     ]
    },
    "a brand or a place": {
     "n": 6,
     "ex": [
      "Daewon",
-     "Mangi",
-     "Namho",
      "Philip",
+     "Namho",
      "Seuko",
+     "Mangi",
      "Seoko"
     ]
    },
    "hard start": {
     "n": 15,
     "ex": [
-     "Hwansu",
-     "Hwajun",
      "Hwidong",
-     "Hwanyeong",
+     "Hwajun",
+     "Hwansu",
+     "Hwaseong",
      "Hwangyu",
      "Hwiseong"
+    ]
+   },
+   "religious cue": {
+    "n": 12,
+    "ex": [
+     "Juno",
+     "Isak",
+     "Dawit",
+     "Sunu",
+     "Sango",
+     "Simon"
     ]
    },
    "reads wrong": {
@@ -2140,17 +2185,6 @@
     "ex": [
      "Manun",
      "Chanun"
-    ]
-   },
-   "religious cue": {
-    "n": 12,
-    "ex": [
-     "Isak",
-     "Simon",
-     "Juno",
-     "Sunu",
-     "Dawit",
-     "Sango"
     ]
    },
    "an English word": {
@@ -2164,9 +2198,9 @@
     "n": 17,
     "ex": [
      "Bang Won",
+     "Jang Saeng",
      "Gun Saeng",
      "Won Saeng",
-     "Jang Saeng",
      "Gu Su",
      "Mae Bul"
     ]
@@ -2194,7 +2228,7 @@
   }
  },
  "eastern-korean-women": {
-  "kept": 591,
+  "kept": 587,
   "raw": 689,
   "drops": {
    "an English word": {
@@ -2202,8 +2236,8 @@
     "ex": [
      "Gain",
      "Hyena",
-     "Semi",
      "Boa",
+     "Semi",
      "Sari",
      "Ion"
     ]
@@ -2212,10 +2246,10 @@
     "n": 14,
     "ex": [
      "Sua",
-     "Hanna",
      "Ara",
      "Sera",
-     "Ami",
+     "Aran",
+     "Hanna",
      "Nana"
     ]
    },
@@ -2259,8 +2293,8 @@
    "a brand or a place": {
     "n": 3,
     "ex": [
-     "Samsun",
      "Milra",
+     "Samsun",
      "Cheri"
     ]
    },
@@ -2271,7 +2305,7 @@
     ]
    },
    "in two strands": {
-    "n": 50,
+    "n": 54,
     "ex": [
      "Joi",
      "Omi",
@@ -2299,23 +2333,19 @@
    "an English word": {
     "n": 18,
     "ex": [
-     "Wan",
-     "Bong",
      "Bin",
+     "Bong",
+     "Wan",
+     "Gong",
      "Ban",
-     "Woo",
-     "Shin"
+     "Woo"
     ]
    },
-   "hard start": {
-    "n": 6,
+   "religious cue": {
+    "n": 2,
     "ex": [
-     "Jwa",
-     "Hwang",
-     "Hwa",
-     "Hwan",
-     "Hwangbo",
-     "Chwi"
+     "Ham",
+     "Ra"
     ]
    },
    "not one plain word": {
@@ -2324,11 +2354,15 @@
      "Cheongju Han clan"
     ]
    },
-   "religious cue": {
-    "n": 2,
+   "hard start": {
+    "n": 6,
     "ex": [
-     "Ham",
-     "Ra"
+     "Jwa",
+     "Hwa",
+     "Hwan",
+     "Hwangbo",
+     "Hwang",
+     "Chwi"
     ]
    },
    "in two strands": {
@@ -2339,240 +2373,278 @@
      "Kwok",
      "Muk",
      "So",
-     "Nan"
+     "Ho"
     ]
    }
   }
  },
  "southern-persian-men": {
-  "kept": 109,
-  "raw": 450,
+  "kept": 191,
+  "raw": 1505,
   "drops": {
    "not of Persian make": {
-    "n": 101,
+    "n": 251,
     "ex": [
-     "Fuad",
-     "Kamal",
+     "Alisher",
      "Imad",
+     "Fuad",
      "Bobak",
-     "Habib",
+     "Kamal",
      "Ghasem"
     ]
    },
-   "reads as the other gender": {
-    "n": 37,
-    "ex": [
-     "Pouya",
-     "Hamza",
-     "Mojtaba",
-     "Mostafa",
-     "Reza",
-     "Pooya"
-    ]
-   },
    "famous": {
-    "n": 6,
+    "n": 9,
     "ex": [
      "Darius",
      "Shirkhan",
-     "Cyrus",
      "Rostam",
+     "Cyrus",
      "Sohrab",
      "Timur"
     ]
    },
+   "reads as the other gender": {
+    "n": 61,
+    "ex": [
+     "Pouya",
+     "Hamza",
+     "Mojtaba",
+     "Reza",
+     "Mostafa",
+     "Pooya"
+    ]
+   },
+   "modern": {
+    "n": 11,
+    "ex": [
+     "Karen",
+     "Steven",
+     "Eric",
+     "Sam",
+     "Tony",
+     "Jim"
+    ]
+   },
    "not one plain word": {
-    "n": 35,
+    "n": 496,
     "ex": [
      "Ali Reza",
-     "Amir-Ahmad",
-     "Shah Rukh",
+     "Ali-Mohammad",
      "Mohammad Saleh",
      "Bijan / Bizhan / Bejan",
-     "Amin / Amine"
+     "Amin / Amine",
+     "Amir-Ahmad"
     ]
    },
    "religious cue": {
-    "n": 54,
+    "n": 89,
     "ex": [
      "Mahmoud",
+     "Arad",
      "Kazem",
      "Ruhollah",
-     "Arad",
      "Harun",
-     "Ahmad"
+     "Abbas"
     ]
    },
    "an English word": {
-    "n": 4,
+    "n": 12,
     "ex": [
      "Said",
      "Amir",
      "Saber",
-     "Khan"
+     "Khan",
+     "Sultan",
+     "Jawed"
     ]
    },
    "too long": {
-    "n": 29,
+    "n": 106,
     "ex": [
      "Jalaliddin",
      "Muhammaddavud",
      "Anoushiravan",
-     "Chorshanbe",
-     "Mahmadnazar",
-     "Komronshoh"
-    ]
-   },
-   "modern": {
-    "n": 8,
-    "ex": [
-     "Karen",
-     "Steven",
-     "Sam",
-     "Jack",
-     "Jim",
-     "Eric"
+     "Abdumannan",
+     "Komronshoh",
+     "Chorshanbe"
     ]
    },
    "reads wrong": {
-    "n": 9,
+    "n": 26,
     "ex": [
      "Mirahmad",
      "Abdullah",
+     "Abdul",
      "Ezatullah",
      "Abdolali",
-     "Abdul",
      "Abolhasan"
     ]
    },
    "a neighbouring language's name": {
-    "n": 40,
+    "n": 148,
     "ex": [
+     "Adnan",
+     "Kamran",
      "Samad",
-     "Kader",
-     "Rasoul",
-     "Saeid",
      "Aziz",
-     "Salim"
+     "Salim",
+     "Andranik"
     ]
    },
    "a brand or a place": {
+    "n": 7,
+    "ex": [
+     "Mazdak",
+     "Arman",
+     "Marcel",
+     "Haider",
+     "Tamaz",
+     "Armanc"
+    ]
+   },
+   "a Greek or Latin rendering": {
+    "n": 67,
+    "ex": [
+     "Orodes",
+     "Arsaces",
+     "Mirwais",
+     "Elyas",
+     "Wais",
+     "Bernas"
+    ]
+   },
+   "hard start": {
     "n": 2,
     "ex": [
-     "Arman",
-     "Mazdak"
+     "Zvi",
+     "Bhasa"
+    ]
+   },
+   "too short": {
+    "n": 1,
+    "ex": [
+     "An"
     ]
    },
    "in two strands": {
-    "n": 15,
+    "n": 24,
     "ex": [
      "Fred",
+     "Goran",
      "Henrik",
      "Mani",
-     "Albert",
-     "Alfred",
-     "Leon"
+     "Gerd",
+     "Albert"
     ]
    },
    "both genders": {
-    "n": 1,
+    "n": 4,
     "ex": [
-     "Shahin"
+     "Shahin",
+     "Anoush",
+     "Baran",
+     "Mihr"
     ]
    }
   }
  },
  "southern-persian-women": {
-  "kept": 111,
-  "raw": 279,
+  "kept": 142,
+  "raw": 672,
   "drops": {
    "not of Persian make": {
-    "n": 82,
+    "n": 139,
     "ex": [
-     "Jihan",
      "Dilara",
-     "Nadiyah",
-     "Mohadeseh",
-     "Kobra",
-     "Janan"
+     "Jihan",
+     "Samaneh",
+     "Gulgun",
+     "Hasina",
+     "Zulekha"
+    ]
+   },
+   "religious cue": {
+    "n": 40,
+    "ex": [
+     "Maryam",
+     "Fatima",
+     "Sara",
+     "Khadija",
+     "Zahra",
+     "Fatemeh"
+    ]
+   },
+   "modern": {
+    "n": 7,
+    "ex": [
+     "Heather",
+     "Jasmin",
+     "Lily",
+     "Tina",
+     "Yasmin",
+     "Sabrina"
+    ]
+   },
+   "reads as the other gender": {
+    "n": 7,
+    "ex": [
+     "Parastoo",
+     "Minoo",
+     "Ipek",
+     "Apranik",
+     "Anohito",
+     "Lailo"
     ]
    },
    "a brand or a place": {
-    "n": 1,
+    "n": 2,
     "ex": [
-     "Nikou"
+     "Nikou",
+     "Canan"
     ]
    },
    "too long": {
-    "n": 5,
+    "n": 14,
     "ex": [
      "Shaghayegh",
      "Golshifteh",
      "Mohinabonu",
      "Farkhondeh",
-     "Shahindokht"
-    ]
-   },
-   "modern": {
-    "n": 5,
-    "ex": [
-     "Heather",
-     "Jasmin",
-     "Lily",
-     "Yasmin",
-     "Tina"
-    ]
-   },
-   "reads as the other gender": {
-    "n": 2,
-    "ex": [
-     "Parastoo",
-     "Minoo"
-    ]
-   },
-   "religious cue": {
-    "n": 24,
-    "ex": [
-     "Maryam",
-     "Fatima",
-     "Sara",
-     "Mariam",
-     "Zahra",
-     "Fatemeh"
+     "Shahindokht",
+     "Vladislava"
     ]
    },
    "not one plain word": {
-    "n": 1,
+    "n": 195,
     "ex": [
-     "پریسا"
-    ]
-   },
-   "a neighbouring language's name": {
-    "n": 23,
-    "ex": [
-     "Mina",
-     "Samira",
-     "Mona",
-     "Malak",
-     "Ameneh",
-     "Nahid"
+     "پریسا",
+     "Najwa / Nagwa",
+     "Al-Nadirah",
+     "Yazdan-Friy-Shabuhr",
+     "زلیخا",
+     "هېلۍ"
     ]
    },
    "an English word": {
-    "n": 2,
-    "ex": [
-     "Marina",
-     "Melody"
-    ]
-   },
-   "reads wrong": {
     "n": 5,
     "ex": [
-     "Fatemah",
-     "Pooneh",
-     "Zeinab",
-     "Nazila",
-     "Zaynab"
+     "Marina",
+     "Melody",
+     "Margarita",
+     "Unnamed",
+     "Wife"
+    ]
+   },
+   "a neighbouring language's name": {
+    "n": 77,
+    "ex": [
+     "Mina",
+     "Malak",
+     "Samira",
+     "Mona",
+     "Hana",
+     "Ameneh"
     ]
    },
    "famous": {
@@ -2581,104 +2653,133 @@
      "Helen"
     ]
    },
+   "reads wrong": {
+    "n": 6,
+    "ex": [
+     "Pooneh",
+     "Fatemah",
+     "Zeinab",
+     "Nazila",
+     "Zaynab",
+     "Masuma"
+    ]
+   },
+   "hard start": {
+    "n": 1,
+    "ex": [
+     "Dvora"
+    ]
+   },
+   "a Greek or Latin rendering": {
+    "n": 4,
+    "ex": [
+     "Parysatis",
+     "Amestris",
+     "Drypetis",
+     "Tomiris"
+    ]
+   },
    "in two strands": {
-    "n": 16,
+    "n": 28,
     "ex": [
      "Bibi",
      "Atena",
      "Sarina",
-     "Nadia",
-     "Roksana",
-     "Lida"
+     "Marjan",
+     "Kamila",
+     "Nadia"
     ]
    },
    "both genders": {
-    "n": 1,
+    "n": 4,
     "ex": [
-     "Shahin"
+     "Shahin",
+     "Anoush",
+     "Baran",
+     "Mihr"
     ]
    }
   }
  },
  "southern-persian-family": {
-  "kept": 916,
+  "kept": 912,
   "raw": 1728,
   "drops": {
-   "not of Persian make": {
-    "n": 496,
-    "ex": [
-     "Fariba",
-     "Afshar",
-     "Makhmalbaf",
-     "Khorramdin",
-     "Akhtar",
-     "Rovshan"
-    ]
-   },
-   "too long": {
-    "n": 45,
-    "ex": [
-     "Batmanghelidj",
-     "Seghatoleslam",
-     "Hosseinzadeh",
-     "Nilforoushan",
-     "Modarresifar",
-     "Manouchehrian"
-    ]
-   },
    "religious cue": {
     "n": 111,
     "ex": [
-     "Yousefi",
      "Ebrahimi",
+     "Yousefi",
      "Mahmoudi",
-     "Eslami",
+     "Sadeghi",
      "Akbari",
-     "Ghaemi"
+     "Alinejad"
     ]
    },
    "reads wrong": {
     "n": 47,
     "ex": [
      "Mousavi",
+     "Kazemian",
      "Assari",
      "Hosseinpour",
-     "Fallah",
-     "Rezaei",
-     "Kazemian"
+     "Hashemi",
+     "Rezaei"
+    ]
+   },
+   "not of Persian make": {
+    "n": 496,
+    "ex": [
+     "Afshar",
+     "Makhmalbaf",
+     "Fariba",
+     "Jamshidy",
+     "Piruz",
+     "Sotoudeh"
+    ]
+   },
+   "too long": {
+    "n": 45,
+    "ex": [
+     "Seghatoleslam",
+     "Batmanghelidj",
+     "Nilforoushan",
+     "Hosseinzadeh",
+     "Khosrowshahi",
+     "Manouchehrian"
+    ]
+   },
+   "not one plain word": {
+    "n": 32,
+    "ex": [
+     "Nasr Esfahani",
+     "Shahrokhi Javid",
+     "Alemi / Alami",
+     "Ghari-Neiat",
+     "Afshin-Jam",
+     "Aga Khan"
     ]
    },
    "an English word": {
     "n": 31,
     "ex": [
      "Amir",
+     "Khan",
      "Attar",
      "Rains",
      "Lie",
-     "Pour",
-     "Shah"
-    ]
-   },
-   "not one plain word": {
-    "n": 32,
-    "ex": [
-     "Alemi / Alami",
-     "Nasr Esfahani",
-     "Shahrokhi Javid",
-     "Ghari-Neiat",
-     "Afshin-Jam",
-     "Aga Khan"
+     "Alliance"
     ]
    },
    "a neighbouring language's name": {
     "n": 19,
     "ex": [
      "Khodaeiyan",
-     "Rubenstein",
      "Davtyan",
-     "Ghukasyan",
-     "Aghayan",
-     "Sukiasyan"
+     "Saxberg",
+     "Persson",
+     "Ayvazyan",
+     "Aghayan"
     ]
    },
    "famous": {
@@ -2689,7 +2790,7 @@
      "Rafsanjani",
      "Pahlavi",
      "Khamenei",
-     "Sohrab"
+     "Baba"
     ]
    },
    "a brand or a place": {
@@ -2697,40 +2798,40 @@
     "ex": [
      "Asadi",
      "Barkat",
-     "Banai",
      "Azari",
-     "Arzani",
-     "Amani"
+     "Amani",
+     "Eilat",
+     "Ayari"
     ]
    },
    "hard start": {
     "n": 4,
     "ex": [
-     "Schmidt",
      "Djavadi",
-     "Djavid",
-     "Djamshidi"
+     "Schmidt",
+     "Djamshidi",
+     "Djavid"
     ]
    },
    "in two strands": {
-    "n": 8,
+    "n": 12,
     "ex": [
      "Tani",
-     "Araki",
-     "Kassai",
      "Sangi",
-     "Hamadi",
-     "Kani"
+     "Kassai",
+     "Araki",
+     "Kani",
+     "Hamadi"
     ]
    }
   }
  },
  "southern-polynesian-men": {
-  "kept": 45,
-  "raw": 570,
+  "kept": 58,
+  "raw": 811,
   "drops": {
    "reads as the other gender": {
-    "n": 129,
+    "n": 157,
     "ex": [
      "Aloha",
      "Daniela",
@@ -2741,7 +2842,7 @@
     ]
    },
    "an English word": {
-    "n": 15,
+    "n": 30,
     "ex": [
      "Hale",
      "Kale",
@@ -2752,7 +2853,7 @@
     ]
    },
    "a Polynesian form of an English or Bible name": {
-    "n": 93,
+    "n": 108,
     "ex": [
      "Hanale",
      "Hanalei",
@@ -2769,7 +2870,7 @@
     ]
    },
    "religious cue": {
-    "n": 50,
+    "n": 67,
     "ex": [
      "Ioane",
      "Kanaloa",
@@ -2780,13 +2881,14 @@
     ]
    },
    "too long": {
-    "n": 5,
+    "n": 10,
     "ex": [
      "Kaleialoha",
      "Kaleikaumaka",
      "Kaleiokalani",
      "Kamehameha",
-     "Kealohilani"
+     "Kealohilani",
+     "Talaititama"
     ]
    },
    "too short": {
@@ -2797,54 +2899,36 @@
     ]
    },
    "not one plain word": {
-    "n": 2,
+    "n": 9,
     "ex": [
      "Te Piere",
-     "DArcy"
+     "DArcy",
+     "M.",
+     "Robert William",
+     "W.",
+     "Hans-Josef"
     ]
    },
    "modern": {
-    "n": 48,
+    "n": 74,
     "ex": [
-     "Mike",
      "Chris",
+     "Mike",
+     "Darren",
+     "Keith",
      "Tom",
-     "Brandon",
-     "Neil",
-     "Wayne"
+     "Dean"
     ]
    },
    "international (an English given name)": {
-    "n": 67,
+    "n": 157,
     "ex": [
-     "Carlos",
-     "Dennis",
-     "Philip",
      "Albert",
+     "Giovanni",
+     "Leo",
+     "Carlos",
      "Hans",
-     "Jerome"
-    ]
-   },
-   "not a Polynesian sound": {
-    "n": 24,
-    "ex": [
-     "Eoin",
-     "Egon",
-     "Kingston",
-     "Fred",
-     "Clarke",
-     "Mohd"
-    ]
-   },
-   "famous": {
-    "n": 6,
-    "ex": [
-     "Arthur",
-     "Elvis",
-     "Olaf",
-     "Tristan",
-     "Rambo",
-     "Siegfried"
+     "Dennis"
     ]
    },
    "reads wrong": {
@@ -2853,19 +2937,47 @@
      "Nigel"
     ]
    },
+   "not a Polynesian sound": {
+    "n": 39,
+    "ex": [
+     "Fred",
+     "Eoin",
+     "Egon",
+     "Yanni",
+     "Kingston",
+     "Clarke"
+    ]
+   },
+   "famous": {
+    "n": 7,
+    "ex": [
+     "Elvis",
+     "Arthur",
+     "Rambo",
+     "Olaf",
+     "Tristan",
+     "Siegfried"
+    ]
+   },
+   "hard start": {
+    "n": 1,
+    "ex": [
+     "Ngarimu"
+    ]
+   },
    "in two strands": {
-    "n": 6,
+    "n": 11,
     "ex": [
      "Mani",
      "Kai",
+     "Riki",
+     "Koro",
      "Gaku",
-     "Taito",
-     "Kaili",
-     "Manu"
+     "Taito"
     ]
    },
    "both genders": {
-    "n": 76,
+    "n": 79,
     "ex": [
      "Alapai",
      "Hauoli",
@@ -2878,11 +2990,11 @@
   }
  },
  "southern-polynesian-women": {
-  "kept": 60,
-  "raw": 358,
+  "kept": 90,
+  "raw": 667,
   "drops": {
    "a Polynesian form of an English or Bible name": {
-    "n": 97,
+    "n": 122,
     "ex": [
      "Alana",
      "Halaki",
@@ -2893,18 +3005,18 @@
     ]
    },
    "an English word": {
-    "n": 11,
+    "n": 19,
     "ex": [
      "Aloha",
      "Lei",
      "Mere",
      "Pane",
      "Pearl",
-     "Olive"
+     "Harmony"
     ]
    },
    "religious cue": {
-    "n": 17,
+    "n": 69,
     "ex": [
      "Haumea",
      "Hina",
@@ -2915,7 +3027,7 @@
     ]
    },
    "reads as the other gender": {
-    "n": 11,
+    "n": 16,
     "ex": [
      "Haaheo",
      "Kaipo",
@@ -2926,7 +3038,7 @@
     ]
    },
    "too long": {
-    "n": 9,
+    "n": 14,
     "ex": [
      "Kahalaomapuana",
      "Kaleialoha",
@@ -2943,66 +3055,89 @@
     ]
    },
    "famous": {
-    "n": 3,
+    "n": 6,
     "ex": [
      "Moana",
+     "Helen",
      "Valerie",
-     "Helen"
+     "Cassandra",
+     "Tiana",
+     "Belle"
     ]
    },
    "not a Polynesian sound": {
-    "n": 10,
+    "n": 32,
     "ex": [
      "Rahaba",
-     "Zita",
      "Jalyn",
+     "Tyla",
+     "Sommer",
      "Charlize",
-     "Shaylee",
-     "Tyla"
+     "Jadyn"
     ]
    },
    "modern": {
-    "n": 12,
+    "n": 49,
     "ex": [
+     "Emma",
      "Olivia",
      "Vanessa",
-     "Emma",
      "Riley",
      "Summer",
-     "Monica"
+     "Theresa"
     ]
    },
    "international (an English given name)": {
-    "n": 36,
+    "n": 133,
     "ex": [
-     "Virginia",
-     "Maggie",
+     "Regina",
+     "Lina",
+     "Monique",
      "Tessa",
-     "Giselle",
      "Margaret",
-     "Mavis"
+     "Maureen"
     ]
    },
    "not one plain word": {
+    "n": 9,
+    "ex": [
+     "M.",
+     "Ana Maria",
+     "C.",
+     "K.",
+     "Mary Jane",
+     "W."
+    ]
+   },
+   "reads wrong": {
     "n": 2,
     "ex": [
-     "Ana Maria",
-     "M."
+     "Gayle",
+     "Gaye"
+    ]
+   },
+   "hard start": {
+    "n": 4,
+    "ex": [
+     "Chloe",
+     "Ngarino",
+     "Ngahuia",
+     "Ngarongoa"
     ]
    },
    "in two strands": {
-    "n": 13,
+    "n": 22,
     "ex": [
+     "Katarina",
      "Naia",
+     "Leoni",
      "Ewa",
      "Kamila",
-     "Hana",
-     "Ana",
-     "Kai"
+     "Hana"
     ]
    },
    "both genders": {
-    "n": 76,
+    "n": 79,
     "ex": [
      "Alapai",
      "Hauoli",
@@ -3015,11 +3150,11 @@
   }
  },
  "southern-polynesian-family": {
-  "kept": 230,
+  "kept": 228,
   "raw": 465,
   "drops": {
    "a Polynesian form of an English or Bible name": {
-    "n": 61,
+    "n": 62,
     "ex": [
      "Alana",
      "Hekekia",
@@ -3035,8 +3170,8 @@
      "Hale",
      "Smith",
      "Bell",
-     "Cooper",
      "Hall",
+     "Rose",
      "Gray"
     ]
    },
@@ -3046,20 +3181,31 @@
      "Iona",
      "Kane",
      "Lima",
-     "Joseph",
-     "Mika",
-     "Ioane"
+     "Matthes",
+     "Tia",
+     "Laban"
     ]
    },
    "not a Polynesian sound": {
     "n": 74,
     "ex": [
-     "Clarke",
      "Adams",
      "Schuster",
+     "Clarke",
      "Williams",
-     "Kerslake",
-     "Ruud"
+     "Nelson",
+     "Curtis"
+    ]
+   },
+   "international (an English given name)": {
+    "n": 10,
+    "ex": [
+     "Gordon",
+     "Wentworth",
+     "Crichton",
+     "Bailey",
+     "Prescott",
+     "Payne"
     ]
    },
    "not one plain word": {
@@ -3067,10 +3213,17 @@
     "ex": [
      "McKay",
      "McFarland",
+     "McDonald",
      "MacKenzie",
-     "McCarthy",
      "FaKaua",
-     "McDonald"
+     "Ah Kuoi"
+    ]
+   },
+   "famous": {
+    "n": 2,
+    "ex": [
+     "Watson",
+     "Lilo"
     ]
    },
    "hard start": {
@@ -3081,24 +3234,6 @@
      "Schwenke",
      "Ngauamo",
      "Ngata"
-    ]
-   },
-   "international (an English given name)": {
-    "n": 10,
-    "ex": [
-     "Gordon",
-     "Wentworth",
-     "Crichton",
-     "Payne",
-     "Bailey",
-     "Prescott"
-    ]
-   },
-   "famous": {
-    "n": 2,
-    "ex": [
-     "Watson",
-     "Lilo"
     ]
    },
    "a brand or a place": {
@@ -3121,147 +3256,756 @@
     ]
    },
    "in two strands": {
-    "n": 14,
+    "n": 15,
     "ex": [
      "Maru",
-     "Hasegawa",
-     "Kihara",
      "Kawai",
-     "Mao",
-     "Tai"
+     "Tai",
+     "Kihara",
+     "Hasegawa",
+     "Maka"
+    ]
+   }
+  }
+ },
+ "southern-island-men": {
+  "kept": 361,
+  "raw": 3365,
+  "drops": {
+   "religious cue": {
+    "n": 211,
+    "ex": [
+     "Ahmad",
+     "Obed",
+     "Yusuf",
+     "Simon",
+     "Johan",
+     "Mohammad"
+    ]
+   },
+   "international (an English given name)": {
+    "n": 533,
+    "ex": [
+     "Nuri",
+     "Rudy",
+     "Yohan",
+     "Anas",
+     "Andreas",
+     "Herman"
+    ]
+   },
+   "not of island make": {
+    "n": 195,
+    "ex": [
+     "Yesus",
+     "Yunardi",
+     "Rendy",
+     "Yusri",
+     "Zakri",
+     "Zulkifli"
+    ]
+   },
+   "a foreign form": {
+    "n": 126,
+    "ex": [
+     "Matius",
+     "Dominggus",
+     "Antonius",
+     "Feng",
+     "Fung",
+     "Lius"
+    ]
+   },
+   "not an island sound": {
+    "n": 176,
+    "ex": [
+     "Jefri",
+     "Virgiawan",
+     "Nazril",
+     "Fariz",
+     "Afgansyah",
+     "Evac"
+    ]
+   },
+   "reads as the other gender": {
+    "n": 206,
+    "ex": [
+     "Krisna",
+     "Oxavia",
+     "Aprida",
+     "Mustafa",
+     "Ananda",
+     "Andhika"
+    ]
+   },
+   "a foreign name (European, Arabic or Hebrew)": {
+    "n": 176,
+    "ex": [
+     "Reny",
+     "Sinyo",
+     "Anjar",
+     "Suhaimi",
+     "Denny",
+     "Andrei"
+    ]
+   },
+   "not one plain word": {
+    "n": 129,
+    "ex": [
+     "Ida Bagus",
+     "Abdul Muaz",
+     "D.",
+     "S.",
+     "Joe Hok",
+     "Abu Bakr"
+    ]
+   },
+   "an English word": {
+    "n": 122,
+    "ex": [
+     "Alias",
+     "Try",
+     "Very",
+     "Peter",
+     "General",
+     "Frank"
+    ]
+   },
+   "too long": {
+    "n": 100,
+    "ex": [
+     "Hishamuddin",
+     "Kamaruddin",
+     "Salehuddin",
+     "Hariamanto",
+     "Abdurrahman",
+     "Vincentius"
+    ]
+   },
+   "a Spanish or English form (Filipino)": {
+    "n": 724,
+    "ex": [
+     "Jovenal",
+     "Rodel",
+     "Anscar",
+     "Antolin",
+     "Eugenio",
+     "Federico"
+    ]
+   },
+   "hard start": {
+    "n": 19,
+    "ex": [
+     "Njoo",
+     "Tjun",
+     "Djoko",
+     "Djair",
+     "Djaja",
+     "Djamal"
+    ]
+   },
+   "reads wrong": {
+    "n": 32,
+    "ex": [
+     "Andrianus",
+     "Dick",
+     "Abdul",
+     "Abdullah",
+     "Julianus",
+     "Dudi"
+    ]
+   },
+   "modern": {
+    "n": 121,
+    "ex": [
+     "Billy",
+     "Sandy",
+     "Jim",
+     "Mike",
+     "Joey",
+     "Ricky"
+    ]
+   },
+   "famous": {
+    "n": 39,
+    "ex": [
+     "Adolf",
+     "Mario",
+     "Darius",
+     "Rustam",
+     "Jason",
+     "Timur"
+    ]
+   },
+   "a pet form said twice": {
+    "n": 30,
+    "ex": [
+     "Riri",
+     "Kiki",
+     "Nono",
+     "Toto",
+     "Moymoy",
+     "Noynoy"
+    ]
+   },
+   "a brand or a place": {
+    "n": 12,
+    "ex": [
+     "Sony",
+     "Armand",
+     "Linton",
+     "Aldi",
+     "Arman",
+     "Bandar"
+    ]
+   },
+   "too short": {
+    "n": 5,
+    "ex": [
+     "Ed",
+     "La",
+     "Jo",
+     "Al",
+     "Wu"
+    ]
+   },
+   "in two strands": {
+    "n": 28,
+    "ex": [
+     "Jonatan",
+     "Patrik",
+     "Erland",
+     "Gunnar",
+     "Tonny",
+     "Andri"
+    ]
+   },
+   "both genders": {
+    "n": 20,
+    "ex": [
+     "Anggun",
+     "Edi",
+     "Luluk",
+     "Ledi",
+     "Andi",
+     "Ketut"
+    ]
+   }
+  }
+ },
+ "southern-island-women": {
+  "kept": 238,
+  "raw": 2692,
+  "drops": {
+   "international (an English given name)": {
+    "n": 627,
+    "ex": [
+     "Rina",
+     "Nuri",
+     "Lili",
+     "Ivanna",
+     "Louise",
+     "Johanna"
+    ]
+   },
+   "not an island sound": {
+    "n": 206,
+    "ex": [
+     "Paramytha",
+     "Tasya",
+     "Terryana",
+     "Cessy",
+     "Akhsa",
+     "Sharifah"
+    ]
+   },
+   "a foreign name (European, Arabic or Hebrew)": {
+    "n": 151,
+    "ex": [
+     "Rieka",
+     "Rinda",
+     "Reny",
+     "Loise",
+     "Siti",
+     "Febe"
+    ]
+   },
+   "not of island make": {
+    "n": 136,
+    "ex": [
+     "Laksmi",
+     "Sherina",
+     "Ismaya",
+     "Julienna",
+     "Sherie",
+     "Fauziah"
+    ]
+   },
+   "a foreign form": {
+    "n": 96,
+    "ex": [
+     "Jelita",
+     "Meliana",
+     "Roziana",
+     "Noralita",
+     "Yayuk",
+     "Vita"
+    ]
+   },
+   "a Spanish or English form (Filipino)": {
+    "n": 411,
+    "ex": [
+     "Jonha",
+     "Liezl",
+     "Leticia",
+     "Lucrecia",
+     "Ruffa",
+     "Pacita"
+    ]
+   },
+   "not one plain word": {
+    "n": 64,
+    "ex": [
+     "Maria Josephina Vergina",
+     "S.",
+     "Zsa Zsa",
+     "R.",
+     "Marie-Claire",
+     "Estelita (given name)"
+    ]
+   },
+   "hard start": {
+    "n": 12,
+    "ex": [
+     "Czarina",
+     "Sri",
+     "Sriwati",
+     "Zsazsa",
+     "Crhystine",
+     "Zsuzsi"
+    ]
+   },
+   "religious cue": {
+    "n": 219,
+    "ex": [
+     "Maria",
+     "Christina",
+     "Eliza",
+     "Kristin",
+     "Tia",
+     "Devi"
+    ]
+   },
+   "too long": {
+    "n": 54,
+    "ex": [
+     "Aadijatmiko",
+     "Bellaetrix",
+     "Alessandra",
+     "Bernadette",
+     "Marsheilla",
+     "Rahmadhani"
+    ]
+   },
+   "too short": {
+    "n": 6,
+    "ex": [
+     "Jo",
+     "Ni",
+     "Yi",
+     "Az",
+     "Ek",
+     "Fe"
+    ]
+   },
+   "a brand or a place": {
+    "n": 13,
+    "ex": [
+     "Aprilia",
+     "Shella",
+     "Ririn",
+     "Mieke",
+     "Masita",
+     "Amani"
+    ]
+   },
+   "reads as the other gender": {
+    "n": 93,
+    "ex": [
+     "Retno",
+     "Lilik",
+     "Eno",
+     "Filomeno",
+     "Ivo",
+     "Naoko"
+    ]
+   },
+   "reads wrong": {
+    "n": 23,
+    "ex": [
+     "Shitta",
+     "Titi",
+     "Hellen",
+     "Azzahra",
+     "Titis",
+     "Titiana"
+    ]
+   },
+   "modern": {
+    "n": 160,
+    "ex": [
+     "Laura",
+     "Mia",
+     "Sandra",
+     "Nicky",
+     "Emma",
+     "Monica"
+    ]
+   },
+   "an English word": {
+    "n": 94,
+    "ex": [
+     "Happy",
+     "Dahlia",
+     "Diva",
+     "Fanny",
+     "Ivy",
+     "Joy"
+    ]
+   },
+   "famous": {
+    "n": 13,
+    "ex": [
+     "Cleopatra",
+     "Saphira",
+     "Lolita",
+     "Zelda",
+     "Vivien",
+     "Helen"
+    ]
+   },
+   "a pet form said twice": {
+    "n": 28,
+    "ex": [
+     "Kiki",
+     "Vivi",
+     "Nini",
+     "Tingting",
+     "Letlet",
+     "Lotlot"
+    ]
+   },
+   "in two strands": {
+    "n": 28,
+    "ex": [
+     "Inge",
+     "Iren",
+     "Katarina",
+     "Oline",
+     "Ninna",
+     "Aris"
+    ]
+   },
+   "both genders": {
+    "n": 20,
+    "ex": [
+     "Anggun",
+     "Edi",
+     "Luluk",
+     "Ledi",
+     "Andi",
+     "Ketut"
+    ]
+   }
+  }
+ },
+ "southern-island-family": {
+  "kept": 3165,
+  "raw": 7671,
+  "drops": {
+   "not one plain word": {
+    "n": 187,
+    "ex": [
+     "Al-Attas",
+     "Al-Aydrus",
+     "Al-Kaf",
+     "Al-Qadri",
+     "Karo-karo",
+     "Perangin-angin"
+    ]
+   },
+   "not of island make": {
+    "n": 1620,
+    "ex": [
+     "Ang",
+     "Babo",
+     "Baso",
+     "Cen",
+     "Ciu",
+     "Cong"
+    ]
+   },
+   "reads wrong": {
+    "n": 78,
+    "ex": [
+     "Assegaf",
+     "Pee",
+     "Podung",
+     "Tangkudung",
+     "Tompodung",
+     "Abdurahman"
+    ]
+   },
+   "not an island sound": {
+    "n": 1833,
+    "ex": [
+     "Bakarbessy",
+     "Besouw",
+     "Chai",
+     "Chalid",
+     "Chan",
+     "Chang"
+    ]
+   },
+   "an English word": {
+    "n": 243,
+    "ex": [
+     "Bong",
+     "Bun",
+     "Cam",
+     "Can",
+     "Chi",
+     "Chin"
+    ]
+   },
+   "religious cue": {
+    "n": 159,
+    "ex": [
+     "Chia",
+     "Ku",
+     "Mano",
+     "Abe",
+     "Alan",
+     "Amihan"
+    ]
+   },
+   "hard start": {
+    "n": 60,
+    "ex": [
+     "Cng",
+     "Djanggola",
+     "Ng",
+     "Ngantung",
+     "Ngui",
+     "Tng"
+    ]
+   },
+   "too long": {
+    "n": 94,
+    "ex": [
+     "Djojohadikusumo",
+     "Dorongpangalo",
+     "Kalengkongan",
+     "Lainsamputty",
+     "Lumbantobing",
+     "Lumbantoruan"
+    ]
+   },
+   "a Spanish form": {
+    "n": 139,
+    "ex": [
+     "Kondolia",
+     "Lambogia",
+     "Leatemia",
+     "Nasution",
+     "Wantania",
+     "Abrera"
+    ]
+   },
+   "a brand or a place": {
+    "n": 61,
+    "ex": [
+     "Acuna",
+     "Banta",
+     "Barcelona",
+     "Canoy",
+     "Casao",
+     "Cosico"
+    ]
+   },
+   "famous": {
+    "n": 13,
+    "ex": [
+     "Prospero",
+     "Timur",
+     "Rustam",
+     "Saladin",
+     "Darwin",
+     "Paris"
+    ]
+   },
+   "in two strands": {
+    "n": 19,
+    "ex": [
+     "Abrahamsen",
+     "Nielsen",
+     "Nilsen",
+     "Karang",
+     "Eka",
+     "Herlin"
     ]
    }
   }
  },
  "wolfkin-men": {
-  "kept": 248,
-  "raw": 3999,
+  "kept": 1112,
+  "raw": 15632,
   "drops": {
    "an English word": {
-    "n": 69,
+    "n": 89,
     "ex": [
      "Rusk",
      "Harrow",
+     "Waning",
      "Main",
      "Hoard",
-     "Stain",
-     "Rain"
+     "Stain"
     ]
    },
    "a human name": {
-    "n": 105,
+    "n": 653,
     "ex": [
+     "Garrow",
      "Kade",
+     "Dorn",
      "Daghan",
      "Harl",
-     "Jory",
-     "Kellan",
-     "Orrin"
+     "Jory"
     ]
    },
    "another game's name (in Fort of Chains' lists)": {
-    "n": 40,
+    "n": 106,
     "ex": [
-     "Dorn",
      "Varn",
      "Madoc",
-     "Doran",
      "Drust",
-     "Bardo"
+     "Erk",
+     "Grimvar",
+     "Rasil"
     ]
    },
    "hard start": {
-    "n": 7,
+    "n": 114,
     "ex": [
      "Hrok",
-     "Hrow",
-     "Hratig",
-     "Hradet",
-     "Hradrick",
-     "Hrog"
+     "Gjaflaugr",
+     "Hjarrandi",
+     "Hreidarr",
+     "Hrobjartr",
+     "Hrolfr"
     ]
    },
    "famous": {
-    "n": 5,
+    "n": 8,
     "ex": [
      "Perrin",
      "Uther",
+     "Bjarni",
      "Fenrir",
      "Ymir",
      "Bifrost"
     ]
    },
    "a place or a famous name": {
-    "n": 9,
+    "n": 14,
     "ex": [
      "Ned",
-     "Ger",
-     "Tet",
-     "Morin",
-     "Hon",
-     "Aldrin"
-    ]
-   },
-   "off the race's voice": {
-    "n": 2171,
-    "ex": [
-     "Muheim",
-     "Hodrarir",
-     "Matalnir",
-     "Alarar",
-     "Nidanmir",
-     "Bidahogg"
-    ]
-   },
-   "too long": {
-    "n": 291,
-    "ex": [
-     "Jottalheim",
-     "Svartalfrost",
-     "Yggarfrost",
-     "Vanarfrost",
-     "Voltalheim",
-     "Matalfrost"
+     "Otto",
+     "Toto",
+     "Wolfgang",
+     "Ludwig",
+     "Norbert"
     ]
    },
    "religious cue": {
-    "n": 12,
+    "n": 39,
     "ex": [
-     "Assir",
-     "Alsir",
-     "Hagar",
-     "Ran",
-     "God",
-     "Gue"
+     "Ari",
+     "Arni",
+     "Bragi",
+     "Kari",
+     "Vidarr",
+     "Assir"
+    ]
+   },
+   "too long": {
+    "n": 3462,
+    "ex": [
+     "Aurvandill",
+     "Fridthjofr",
+     "Thorsteinn",
+     "Hildigrimr",
+     "Allianperht",
+     "Aostargaoz"
+    ]
+   },
+   "off the race's voice": {
+    "n": 5748,
+    "ex": [
+     "Austri",
+     "Dufthakr",
+     "Einridi",
+     "Eysteinn",
+     "Freyvidr",
+     "Frodi"
+    ]
+   },
+   "reads as the other gender": {
+    "n": 800,
+    "ex": [
+     "Ella",
+     "Derra",
+     "Osbeora",
+     "Wiga",
+     "Kella",
+     "Fulda"
     ]
    },
    "reads wrong": {
-    "n": 14,
+    "n": 84,
     "ex": [
-     "Assil",
-     "Joturd",
-     "Jotard",
-     "Tard",
-     "Fart",
-     "Godrin"
+     "Bargeil",
+     "Cunther",
+     "Cuntrat",
+     "Duringin",
+     "Geil",
+     "Kyslolf"
     ]
    },
    "modern": {
-    "n": 2,
+    "n": 10,
     "ex": [
-     "Brad",
-     "Rick"
+     "Jeffrey",
+     "Eric",
+     "Erin",
+     "Barry",
+     "Larry",
+     "Harry"
     ]
    },
    "a brand or a place": {
-    "n": 2,
+    "n": 14,
     "ex": [
-     "Hader",
-     "Canin"
+     "Karin",
+     "Kamac",
+     "Iran",
+     "Tagan",
+     "Tagal",
+     "Tagar"
     ]
    },
    "further from the drafts' sound (a syllable-set name)": {
-    "n": 751,
+    "n": 791,
     "ex": [
      "Orssil",
      "Raagr",
@@ -3272,365 +4016,627 @@
     ]
    },
    "clumsy (a letter-chain slip)": {
-    "n": 271,
+    "n": 1736,
     "ex": [
-     "Hanaosk",
-     "Huosk",
+     "Garnoc",
+     "Garark",
+     "Garbon",
+     "Gartar",
+     "Branvan",
+     "Branhan"
+    ]
+   },
+   "clumsy (a chunk said twice)": {
+    "n": 2,
+    "ex": [
+     "Gargar",
+     "Varvar"
+    ]
+   },
+   "further from the drafts' sound (past the cap)": {
+    "n": 835,
+    "ex": [
      "Hoosk",
      "Haosk",
-     "Biosk",
-     "Muosk"
+     "Jotosk",
+     "Fenosk",
+     "Raosk",
+     "Orsard"
     ]
    },
    "in two strands": {
-    "n": 2,
+    "n": 15,
     "ex": [
-     "Morrok",
-     "Jorrog"
+     "Tavish",
+     "Brakk",
+     "Orrok",
+     "Orvak",
+     "Korvan",
+     "Korvak"
     ]
    }
   }
  },
  "wolfkin-women": {
-  "kept": 229,
-  "raw": 1813,
+  "kept": 1132,
+  "raw": 11351,
   "drops": {
    "a human name": {
-    "n": 88,
+    "n": 576,
     "ex": [
      "Ylva",
      "Kaja",
+     "Fenna",
      "Tova",
      "Senka",
-     "Raina",
-     "Halla"
+     "Raina"
     ]
    },
    "religious cue": {
-    "n": 11,
+    "n": 48,
     "ex": [
      "Tamra",
      "Saga",
      "Ulla",
-     "Peta",
-     "Ara",
-     "Hanna"
+     "Edna",
+     "Gerdr",
+     "Asa"
     ]
    },
    "another game's name (in Fort of Chains' lists)": {
-    "n": 14,
+    "n": 100,
     "ex": [
      "Morna",
      "Nyra",
      "Norra",
      "Calla",
-     "Isra",
-     "Kela"
+     "Bekka",
+     "Oska"
     ]
    },
    "a place or a famous name": {
-    "n": 1,
+    "n": 10,
     "ex": [
-     "Wilda"
+     "Wilda",
+     "Helga",
+     "Ufa",
+     "Lorre",
+     "Marva",
+     "Marne"
     ]
    },
    "reads wrong": {
-    "n": 4,
+    "n": 69,
     "ex": [
      "Dorka",
-     "Farta",
-     "Fartamra",
-     "Dorkaja"
+     "Faga",
+     "Dorke",
+     "Godda",
+     "Godny",
+     "Hellyskja"
     ]
    },
    "an English word": {
-    "n": 2,
+    "n": 64,
     "ex": [
      "Tilde",
-     "Senna"
-    ]
-   },
-   "off the race's voice": {
-    "n": 419,
-    "ex": [
-     "Hildagna",
-     "Grenkaja",
-     "Tildesra",
-     "Neldagna",
-     "Wenja",
-     "Fennessa"
-    ]
-   },
-   "too long": {
-    "n": 1005,
-    "ex": [
-     "Tovannella",
-     "Mingingarra",
-     "Ylvannelka",
-     "Kevannessa",
-     "Maevelkaja",
-     "Carrainginga"
+     "Thorny",
+     "Toga",
+     "Tone",
+     "Toke",
+     "Tore"
     ]
    },
    "a brand or a place": {
-    "n": 1,
+    "n": 30,
     "ex": [
-     "Holda"
+     "Tavra",
+     "Skada",
+     "Holda",
+     "Fenta",
+     "Hilka",
+     "Maeda"
+    ]
+   },
+   "hard start": {
+    "n": 131,
+    "ex": [
+     "Hjalda",
+     "Hjordis",
+     "Hreidunn",
+     "Hrodny",
+     "Hrodpirin",
+     "Hjalva"
+    ]
+   },
+   "off the race's voice": {
+    "n": 4601,
+    "ex": [
+     "Borghildr",
+     "Grimhildr",
+     "Gunnhildr",
+     "Gunnr",
+     "Gudrun",
+     "Ingibjorg"
+    ]
+   },
+   "reads as the other gender": {
+    "n": 25,
+    "ex": [
+     "Gunnvor",
+     "Reginpato",
+     "Dor",
+     "Sen",
+     "Erhold",
+     "Zor"
+    ]
+   },
+   "too long": {
+    "n": 2711,
+    "ex": [
+     "Aostarfrit",
+     "Aostargart",
+     "Aostarhilt",
+     "Eillanhilt",
+     "Engilpirin",
+     "Erchanfrit"
+    ]
+   },
+   "modern": {
+    "n": 6,
+    "ex": [
+     "Bertha",
+     "Tony",
+     "Brenda",
+     "Mike",
+     "Ella",
+     "Kelly"
     ]
    },
    "clumsy (a letter-chain slip)": {
-    "n": 33,
+    "n": 1255,
     "ex": [
-     "Istila",
-     "Mirmina",
-     "Kirmina",
-     "Uoteva",
-     "Iraina",
-     "Mingara"
+     "Ylja",
+     "Ylna",
+     "Ylka",
+     "Ylde",
+     "Ylve",
+     "Ylsa"
+    ]
+   },
+   "clumsy (a chunk said twice)": {
+    "n": 5,
+    "ex": [
+     "Ebbebba",
+     "Mirmira",
+     "Aldalde",
+     "Uldalde",
+     "Tetteta"
+    ]
+   },
+   "further from the drafts' sound (past the cap)": {
+    "n": 576,
+    "ex": [
+     "Halta",
+     "Hilga",
+     "Hilfa",
+     "Orga",
+     "Brike",
+     "Edra"
     ]
    },
    "in two strands": {
-    "n": 6,
+    "n": 12,
     "ex": [
-     "Kessa",
+     "Dessa",
+     "Dagra",
      "Orka",
      "Orra",
-     "Morka",
-     "Torka",
-     "Gara"
+     "Kessa",
+     "Morka"
     ]
    }
   }
  },
  "catfolk-men": {
-  "kept": 147,
-  "raw": 2893,
+  "kept": 1146,
+  "raw": 11185,
   "drops": {
    "another game's name (in Fort of Chains' lists)": {
-    "n": 28,
+    "n": 163,
     "ex": [
      "Kesh",
      "Pavo",
-     "Nilo",
      "Tiko",
-     "Remo",
-     "Mazo"
+     "Mazo",
+     "Salo",
+     "Nimo"
     ]
    },
    "a human name": {
-    "n": 69,
+    "n": 869,
     "ex": [
      "Tamo",
      "Felo",
      "Marlo",
-     "Riko",
-     "Teo",
-     "Bako"
+     "Nilo",
+     "Remo",
+     "Riko"
     ]
    },
    "an English word": {
-    "n": 14,
+    "n": 143,
     "ex": [
      "Peso",
-     "Fin",
-     "Bin",
-     "Rash",
-     "Gain",
-     "Rain"
+     "Bash",
+     "Taro",
+     "Too",
+     "Marlin",
+     "Martin"
     ]
    },
    "a brand or a place": {
-    "n": 9,
+    "n": 62,
     "ex": [
      "Mirin",
-     "Tesko",
-     "Hirin",
-     "Pirin",
-     "Kirin",
-     "Kirino"
+     "Nirin",
+     "Nikin",
+     "Nihon",
+     "Nimon",
+     "Tirin"
     ]
    },
    "religious cue": {
-    "n": 5,
+    "n": 56,
     "ex": [
      "Rosh",
-     "Dan",
-     "Jon",
-     "Mano",
-     "Joan"
+     "Hazo",
+     "Rezin",
+     "Loki",
+     "Lono",
+     "Mano"
     ]
    },
    "off the race's voice": {
-    "n": 1229,
+    "n": 5260,
     "ex": [
-     "Raitavo",
-     "Anttobin",
-     "Zarlo",
-     "Roski",
-     "Peski",
-     "Zaroso"
-    ]
-   },
-   "too long": {
-    "n": 1263,
-    "ex": [
-     "Jokirrosko",
-     "Tobiskirasimo",
-     "Keshirmeno",
-     "Gaingermazino",
-     "Vaskirrosh",
-     "Gimoskollen"
+     "Mirsimo",
+     "Mirki",
+     "Rassimo",
+     "Raski",
+     "Feki",
+     "Jassimo"
     ]
    },
    "modern": {
-    "n": 1,
+    "n": 7,
     "ex": [
+     "Jasmin",
+     "Marvin",
+     "Erin",
+     "Kevin",
+     "Pat",
      "Josh"
     ]
    },
-   "a place or a famous name": {
-    "n": 1,
+   "reads wrong": {
+    "n": 56,
     "ex": [
-     "Danton"
+     "Titin",
+     "Tito",
+     "Durin",
+     "Lurin",
+     "Rurin",
+     "Urin"
+    ]
+   },
+   "too short": {
+    "n": 4,
+    "ex": [
+     "Eo",
+     "Io",
+     "Ao",
+     "Uo"
+    ]
+   },
+   "a place or a famous name": {
+    "n": 15,
+    "ex": [
+     "Ibo",
+     "Rabin",
+     "Moho",
+     "Tet",
+     "Seton",
+     "Ger"
+    ]
+   },
+   "famous": {
+    "n": 4,
+    "ex": [
+     "Lilo",
+     "Zeno",
+     "Momo",
+     "Nero"
+    ]
+   },
+   "reads as the other gender": {
+    "n": 365,
+    "ex": [
+     "Aba",
+     "Vasimeza",
+     "Tika",
+     "Pia",
+     "Sia",
+     "Mena"
+    ]
+   },
+   "too long": {
+    "n": 1102,
+    "ex": [
+     "Zemikesimo",
+     "Zarkirosko",
+     "Kalomirita",
+     "Jashetiston",
+     "Pantobalirro",
+     "Joainarokin"
+    ]
+   },
+   "hard start": {
+    "n": 142,
+    "ex": [
+     "Hser",
+     "Djoano",
+     "Txot",
+     "Djeh",
+     "Txoa",
+     "Djetin"
     ]
    },
    "clumsy (a letter-chain slip)": {
-    "n": 127,
+    "n": 1345,
     "ex": [
-     "Illo",
-     "Kaskin",
-     "Nillen",
-     "Gilomo",
-     "Remen",
-     "Gimo"
+     "Tabin",
+     "Tafo",
+     "Tabo",
+     "Talin",
+     "Tahin",
+     "Taho"
+    ]
+   },
+   "clumsy (a chunk said twice)": {
+    "n": 2,
+    "ex": [
+     "Oshesh",
+     "Shesh"
+    ]
+   },
+   "further from the drafts' sound (past the cap)": {
+    "n": 441,
+    "ex": [
+     "Toro",
+     "Sekin",
+     "Lotin",
+     "Ibin",
+     "Joro",
+     "Liho"
+    ]
+   },
+   "in two strands": {
+    "n": 3,
+    "ex": [
+     "Tavish",
+     "Merin",
+     "Nerin"
     ]
    }
   }
  },
  "catfolk-women": {
-  "kept": 248,
-  "raw": 4000,
+  "kept": 1134,
+  "raw": 12454,
   "drops": {
-   "another game's name (in Fort of Chains' lists)": {
-    "n": 46,
+   "a human name": {
+    "n": 855,
     "ex": [
      "Mirri",
-     "Missa",
-     "Effi",
+     "Saffi",
+     "Liska",
      "Fina",
-     "Kiki",
-     "Nessi"
+     "Isi",
+     "Jani"
     ]
    },
    "religious cue": {
-    "n": 14,
+    "n": 96,
     "ex": [
      "Suri",
      "Ami",
      "Dali",
      "Hani",
      "Tala",
-     "Isa"
+     "Neri"
     ]
    },
    "an English word": {
-    "n": 2,
+    "n": 64,
     "ex": [
      "Tansy",
-     "Pasha"
+     "Pasha",
+     "Pity",
+     "Aha",
+     "Kiwi",
+     "Lira"
     ]
    },
-   "a human name": {
-    "n": 97,
+   "another game's name (in Fort of Chains' lists)": {
+    "n": 176,
     "ex": [
-     "Liska",
-     "Isi",
-     "Jani",
-     "Lili",
-     "Mimi",
-     "Oli"
+     "Missa",
+     "Effi",
+     "Nessi",
+     "Kaisi",
+     "Dimi",
+     "Inni"
     ]
    },
    "a brand or a place": {
-    "n": 5,
+    "n": 67,
     "ex": [
-     "Pessi",
-     "Vessa",
+     "Mazza",
+     "Mirka",
+     "Tanra",
+     "Nivia",
      "Miska",
-     "Nissa",
-     "Tessa"
-    ]
-   },
-   "off the race's voice": {
-    "n": 1836,
-    "ex": [
-     "Taminala",
-     "Biskaisi",
-     "Fesrissi",
-     "Effinni",
-     "Tanikkira",
-     "Mimissi"
-    ]
-   },
-   "too long": {
-    "n": 1637,
-    "ex": [
-     "Tallililinni",
-     "Leoniskaissi",
-     "Yashanimina",
-     "Raniskaisi",
-     "Effinhoansy",
-     "Innimirrisi"
-    ]
-   },
-   "famous": {
-    "n": 1,
-    "ex": [
-     "Nala"
+     "Davia"
     ]
    },
    "a place or a famous name": {
-    "n": 1,
+    "n": 9,
     "ex": [
-     "Tirana"
+     "Mitty",
+     "Gila",
+     "Sanka",
+     "Tupi",
+     "Zuni",
+     "Tet"
+    ]
+   },
+   "off the race's voice": {
+    "n": 5572,
+    "ex": [
+     "Mirwi",
+     "Mirnu",
+     "Mirwa",
+     "Suwi",
+     "Safwi",
+     "Safnu"
+    ]
+   },
+   "modern": {
+    "n": 6,
+    "ex": [
+     "Nina",
+     "Misty",
+     "Mia",
+     "Tina",
+     "Gina",
+     "Lori"
+    ]
+   },
+   "too short": {
+    "n": 8,
+    "ex": [
+     "Ai",
+     "Aa",
+     "Ii",
+     "Ia",
+     "Oi",
+     "Oa"
+    ]
+   },
+   "reads wrong": {
+    "n": 46,
+    "ex": [
+     "Titi",
+     "Tity",
+     "Assy",
+     "Assa",
+     "Assi",
+     "Urinni"
+    ]
+   },
+   "famous": {
+    "n": 2,
+    "ex": [
+     "Nala",
+     "Sansa"
+    ]
+   },
+   "too long": {
+    "n": 2303,
+    "ex": [
+     "Merimirasi",
+     "Xeximitiyazzi",
+     "Tallilliska",
+     "Firazzazzi",
+     "Nofritessi",
+     "Aiahmosabi"
+    ]
+   },
+   "reads as the other gender": {
+    "n": 111,
+    "ex": [
+     "Kessaso",
+     "Miraso",
+     "Minnisen",
+     "Rinnaro",
+     "Piraso",
+     "Sen"
     ]
    },
    "clumsy (a letter-chain slip)": {
-    "n": 112,
+    "n": 1889,
     "ex": [
-     "Aiska",
-     "Joani",
-     "Ainni",
-     "Narani",
-     "Tamimi",
-     "Aisi"
+     "Mirfi",
+     "Mirsy",
+     "Mirmi",
+     "Mirsa",
+     "Mirsi",
+     "Mirli"
+    ]
+   },
+   "further from the drafts' sound (past the cap)": {
+    "n": 109,
+    "ex": [
+     "Iti",
+     "Riti",
+     "Cesa",
+     "Fesa",
+     "Neka",
+     "Besa"
     ]
    },
    "in two strands": {
-    "n": 1,
+    "n": 7,
     "ex": [
-     "Kessa"
+     "Dessa",
+     "Kessa",
+     "Rissa",
+     "Kirisa",
+     "Mirisa",
+     "Zessa"
     ]
    }
   }
  },
  "elf-men": {
-  "kept": 482,
-  "raw": 4000,
+  "kept": 1294,
+  "raw": 15933,
   "drops": {
    "religious cue": {
-    "n": 25,
+    "n": 47,
     "ex": [
      "Ithran",
-     "Tseror",
      "Ethan",
-     "Eran",
      "Anu",
-     "Anan"
+     "Tseror",
+     "Anan",
+     "Aran"
+    ]
+   },
+   "a human name": {
+    "n": 695,
+    "ex": [
+     "Faelan",
+     "Arandel",
+     "Aldrian",
+     "Ilarion",
+     "Theron",
+     "Arian"
     ]
    },
    "another game's name (in Fort of Chains' lists)": {
-    "n": 72,
+    "n": 165,
     "ex": [
      "Aerin",
      "Faerin",
@@ -3641,171 +4647,238 @@
     ]
    },
    "famous": {
-    "n": 6,
+    "n": 12,
     "ex": [
      "Lorien",
      "Tirion",
      "Aerith",
      "Aeris",
      "Beren",
-     "Daeron"
-    ]
-   },
-   "a human name": {
-    "n": 105,
-    "ex": [
-     "Ilarion",
-     "Theron",
-     "Kanai",
-     "Eren",
-     "Illu",
-     "Yuran"
+     "Thalion"
     ]
    },
    "off the race's voice": {
-    "n": 2085,
+    "n": 5328,
     "ex": [
-     "Araror",
-     "Bettalor",
-     "Karar",
-     "Iarronneo",
-     "Kurrorath",
-     "Vanalan"
-    ]
-   },
-   "an English word": {
-    "n": 9,
-    "ex": [
-     "Bettor",
-     "Manor",
-     "Finis",
-     "Van",
-     "Than",
-     "Fen"
-    ]
-   },
-   "too long": {
-    "n": 241,
-    "ex": [
-     "Dellonnath",
-     "Kurronnath",
-     "Bettianian",
-     "Tsalianath",
-     "Kurronnian",
-     "Tsalianian"
-    ]
-   },
-   "a brand or a place": {
-    "n": 6,
-    "ex": [
-     "Banai",
-     "Cirin",
-     "Tirin",
-     "Mirin",
-     "Belan",
-     "Nirin"
+     "Baralai",
+     "Tsironneo",
+     "Berar",
+     "Barianan",
+     "Cutar",
+     "Karorai"
     ]
    },
    "modern": {
-    "n": 3,
+    "n": 10,
     "ex": [
      "Karen",
      "Erin",
-     "Eric"
+     "Eric",
+     "Brian",
+     "Scott",
+     "Don"
     ]
    },
-   "reads wrong": {
-    "n": 6,
+   "an English word": {
+    "n": 58,
     "ex": [
-     "Ilangel",
-     "Alineurin",
-     "Nangelion",
-     "Rangeldor",
-     "Cirangel",
-     "Neurin"
+     "Finis",
+     "Bettor",
+     "Manor",
+     "Odor",
+     "Sylvan",
+     "Valor"
+    ]
+   },
+   "too long": {
+    "n": 3808,
+    "ex": [
+     "Tserianian",
+     "Bettessath",
+     "Dellessian",
+     "Bethonnian",
+     "Iarronnath",
+     "Tseronnian"
+    ]
+   },
+   "a brand or a place": {
+    "n": 20,
+    "ex": [
+     "Banai",
+     "Caron",
+     "Milan",
+     "Mirin",
+     "Belan",
+     "Cirin"
+    ]
+   },
+   "reads as the other gender": {
+    "n": 189,
+    "ex": [
+     "Fendra",
+     "Ropara",
+     "Mata",
+     "Pedra",
+     "Para",
+     "Norine"
+    ]
+   },
+   "hard start": {
+    "n": 54,
+    "ex": [
+     "Llywel",
+     "Sgaidh",
+     "Ffrwdwr",
+     "Sklaethil",
+     "Llywarc",
+     "Ffre"
     ]
    },
    "a place or a famous name": {
-    "n": 2,
+    "n": 4,
     "ex": [
+     "Riel",
      "Thar",
-     "Hal"
+     "Saran",
+     "Muir"
+    ]
+   },
+   "reads wrong": {
+    "n": 54,
+    "ex": [
+     "Dungalan",
+     "Tomangell",
+     "Dungall",
+     "Saint",
+     "Manus",
+     "Annun"
     ]
    },
    "further from the drafts' sound (a syllable-set name)": {
-    "n": 815,
+    "n": 859,
     "ex": [
-     "Illor",
-     "Danianor",
-     "Miraris",
-     "Edrarath",
-     "Tserath",
-     "Manian"
+     "Yuraran",
+     "Iananis",
+     "Yurar",
+     "Edrian",
+     "Merianis",
+     "Tsirath"
     ]
    },
    "clumsy (a letter-chain slip)": {
-    "n": 113,
+    "n": 1982,
     "ex": [
-     "Mirianian",
-     "Aerianian",
-     "Erianian",
-     "Varianian",
-     "Arianian",
-     "Merianian"
+     "Saeran",
+     "Saedor",
+     "Saenir",
+     "Saehan",
+     "Saevaren",
+     "Saehiel"
+    ]
+   },
+   "clumsy (a chunk said twice)": {
+    "n": 40,
+    "ex": [
+     "Ithrethil",
+     "Ithrathel",
+     "Tharethil",
+     "Thalaith",
+     "Tharith",
+     "Thalith"
     ]
    },
    "further from the drafts' sound (past the cap)": {
-    "n": 12,
+    "n": 1468,
     "ex": [
+     "Meris",
+     "Miris",
+     "Aerelath",
      "Mirath",
-     "Varianis",
-     "Mirianis",
-     "Erianis",
-     "Erianor",
-     "Varalath"
+     "Merelian",
+     "Merelan"
+    ]
+   },
+   "banned pair": {
+    "n": 13,
+    "ex": [
+     "Sharpash",
+     "Greenarrow",
+     "Greenoak",
+     "Greenheron",
+     "Highbow",
+     "Highash"
+    ]
+   },
+   "doubled letter at the join": {
+    "n": 9,
+    "ex": [
+     "Fairreed",
+     "Fairrowan",
+     "Highhart",
+     "Highhawk",
+     "Highheron",
+     "Clearreed"
+    ]
+   },
+   "vowels run together": {
+    "n": 20,
+    "ex": [
+     "Wisearrow",
+     "Wiseoak",
+     "Wiseash",
+     "Wisealder",
+     "Truearrow",
+     "Trueoak"
+    ]
+   },
+   "in two strands": {
+    "n": 2,
+    "ex": [
+     "Merin",
+     "Nerin"
     ]
    },
    "both genders": {
-    "n": 18,
+    "n": 68,
     "ex": [
      "Maelis",
-     "Daelin",
+     "Mirael",
      "Caelith",
-     "Faelis",
-     "Aelin",
-     "Naelin"
+     "Saerith",
+     "Saerin",
+     "Rhaelis"
     ]
    }
   }
  },
  "elf-women": {
-  "kept": 438,
-  "raw": 3999,
+  "kept": 1262,
+  "raw": 15106,
   "drops": {
+   "a human name": {
+    "n": 514,
+    "ex": [
+     "Sylvaine",
+     "Selwyn",
+     "Ilaria",
+     "Oriel",
+     "Nyssa",
+     "Eluned"
+    ]
+   },
    "another game's name (in Fort of Chains' lists)": {
-    "n": 92,
+    "n": 155,
     "ex": [
      "Elaria",
      "Mirelle",
      "Nimriel",
      "Lothiel",
      "Caelia",
-     "Ilaria"
-    ]
-   },
-   "a human name": {
-    "n": 153,
-    "ex": [
-     "Selwyn",
-     "Oriel",
-     "Nyssa",
-     "Eluned",
-     "Kania",
-     "Miri"
+     "Ailith"
     ]
    },
    "famous": {
-    "n": 11,
+    "n": 13,
     "ex": [
      "Brienne",
      "Thessaly",
@@ -3816,392 +4889,559 @@
     ]
    },
    "reads as the other gender": {
-    "n": 8,
+    "n": 117,
     "ex": [
      "Elinor",
-     "Ainor",
-     "Ninor",
-     "Gwennor",
-     "Annor",
-     "Naelainor"
+     "Ilinor",
+     "Syllinor",
+     "Aelinor",
+     "Faelinor",
+     "Alinor"
     ]
    },
    "religious cue": {
-    "n": 29,
+    "n": 54,
     "ex": [
      "Seraphine",
      "Maria",
+     "Kari",
      "Mara",
-     "Eri",
-     "Anu",
-     "Ara"
+     "Ari",
+     "Anu"
     ]
    },
    "off the race's voice": {
-    "n": 1632,
+    "n": 3412,
     "ex": [
-     "Dellu",
-     "Kurralea",
-     "Manorea",
-     "Ianu",
-     "Bettoria",
-     "Jedai"
-    ]
-   },
-   "too long": {
-    "n": 494,
-    "ex": [
-     "Tseressaelle",
-     "Kurrianaelle",
-     "Ianenaelle",
-     "Keralaelle",
-     "Keressaelle",
-     "Tsiresswen"
+     "Deru",
+     "Meroru",
+     "Ethu",
+     "Darai",
+     "Fini",
+     "Vanessea"
     ]
    },
    "a brand or a place": {
-    "n": 12,
+    "n": 25,
     "ex": [
-     "Mirea",
-     "Daria",
-     "Banai",
      "Dania",
-     "Arani",
-     "Arari"
+     "Banai",
+     "Daria",
+     "Mirea",
+     "Arari",
+     "Anari"
+    ]
+   },
+   "too long": {
+    "n": 5756,
+    "ex": [
+     "Keronnaelle",
+     "Tsaloraelle",
+     "Aerelaelle",
+     "Cutoraelle",
+     "Anonnaelle",
+     "Derelaelle"
     ]
    },
    "a place or a famous name": {
-    "n": 2,
+    "n": 4,
     "ex": [
-     "Etta",
-     "Jedi"
+     "Jedi",
+     "Nile",
+     "Syria",
+     "Elyria"
     ]
    },
    "an English word": {
-    "n": 29,
+    "n": 41,
     "ex": [
-     "Banana",
-     "Area",
      "Era",
-     "Arena",
-     "Lain",
-     "Loth"
+     "Area",
+     "Banana",
+     "Ale",
+     "Line",
+     "Mine"
     ]
    },
    "modern": {
-    "n": 3,
+    "n": 6,
     "ex": [
      "Aria",
-     "Vanessa",
-     "Allen"
+     "Erin",
+     "Megan",
+     "Tina",
+     "Caitlin",
+     "Melissa"
     ]
    },
    "reads wrong": {
-    "n": 4,
+    "n": 7,
     "ex": [
-     "Ariangel",
-     "Sangelin",
-     "Sangel",
-     "Sariangel"
+     "Frangelle",
+     "Arangelle",
+     "Arangell",
+     "Frangell",
+     "Mirangell",
+     "Barangell"
+    ]
+   },
+   "hard start": {
+    "n": 39,
+    "ex": [
+     "Sklaerin",
+     "Sklaerwan",
+     "Ffion",
+     "Sklaeryn",
+     "Ffionez",
+     "Ffionag"
     ]
    },
    "further from the drafts' sound (a syllable-set name)": {
-    "n": 905,
+    "n": 968,
     "ex": [
-     "Yurea",
-     "Cutaelle",
-     "Tsirwen",
-     "Yyressia",
-     "Dellaelle",
-     "Edrwyn"
+     "Anwyn",
+     "Aranaelle",
+     "Cutwen",
+     "Ethanea",
+     "Vanae",
+     "Merenae"
     ]
    },
    "clumsy (a letter-chain slip)": {
-    "n": 169,
+    "n": 1925,
     "ex": [
      "Ilmare",
-     "Yuraelle",
-     "Yyraelle",
-     "Mararia",
-     "Addith",
-     "Carielia"
+     "Ilowen",
+     "Imarith",
+     "Ihiel",
+     "Ihilwen",
+     "Syllyra"
     ]
    },
-   "both genders": {
+   "clumsy (a chunk said twice)": {
     "n": 18,
     "ex": [
-     "Maelis",
-     "Daelin",
-     "Caelith",
-     "Faelis",
-     "Aelin",
-     "Naelin"
-    ]
-   }
-  }
- },
- "dragonkin-men": {
-  "kept": 500,
-  "raw": 4000,
-  "drops": {
-   "a human name": {
-    "n": 38,
-    "ex": [
-     "Skorvan",
-     "Kravos",
-     "Varos",
-     "Mor",
-     "Vak",
-     "Kas"
+     "Thaerith",
+     "Thaelithe",
+     "Thaeraeth",
+     "Thilith",
+     "Thilanith",
+     "Thilithe"
     ]
    },
-   "a brand or a place": {
-    "n": 12,
+   "further from the drafts' sound (past the cap)": {
+    "n": 950,
     "ex": [
-     "Varkas",
-     "Karkas",
-     "Arkas",
-     "Sarkas",
-     "Darkas",
-     "Zarkas"
+     "Daraelle",
+     "Vanaelle",
+     "Mirwyn",
+     "Manaelle",
+     "Varwyn",
+     "Yyraelle"
     ]
    },
-   "hard start": {
-    "n": 46,
+   "banned pair": {
+    "n": 14,
     "ex": [
-     "Szarek",
-     "Szax",
-     "Szaros",
-     "Szar",
-     "Szalth",
-     "Szarzax"
+     "Greenmint",
+     "Sweetrose",
+     "Sweetsage",
+     "Sweetvine",
+     "Sweetmint",
+     "Wisesage"
     ]
    },
-   "too long": {
-    "n": 1587,
+   "doubled letter at the join": {
+    "n": 8,
     "ex": [
-     "Zhalvarvax",
-     "Carkarthis",
-     "Sarkhaxisvan",
-     "Skorvandros",
-     "Corvarthor",
-     "Gorvathorvan"
+     "Fairrose",
+     "Fairrue",
+     "Highheather",
+     "Clearrose",
+     "Clearrue",
+     "Farrose"
     ]
    },
-   "off the race's voice": {
-    "n": 260,
-    "ex": [
-     "Ith",
-     "Barrath",
-     "Rax",
-     "Rhalthis",
-     "Drax",
-     "Ghos"
-    ]
-   },
-   "another game's name (in Fort of Chains' lists)": {
-    "n": 25,
-    "ex": [
-     "Ravos",
-     "Arek",
-     "Ithis",
-     "Dar",
-     "Hax",
-     "Drath"
-    ]
-   },
-   "an English word": {
+   "vowels run together": {
     "n": 10,
     "ex": [
-     "Taros",
-     "Car",
-     "Mos",
-     "Van",
-     "Khan",
-     "Loth"
-    ]
-   },
-   "religious cue": {
-    "n": 8,
-    "ex": [
-     "Azor",
-     "Bar",
-     "Vor",
-     "Var",
-     "Zakharos",
-     "Thor"
-    ]
-   },
-   "a place or a famous name": {
-    "n": 4,
-    "ex": [
-     "Darth",
-     "Barth",
-     "Thar",
-     "Khazar"
-    ]
-   },
-   "reads wrong": {
-    "n": 5,
-    "ex": [
-     "Tardax",
-     "Tardarek",
-     "Tardaxis",
-     "Tardaxos",
-     "Tardarth"
-    ]
-   },
-   "clumsy (a letter-chain slip)": {
-    "n": 84,
-    "ex": [
-     "Kezrazrax",
-     "Sarthrax",
-     "Azarthrak",
-     "Korvorvos",
-     "Varthrax",
-     "Kalthrax"
-    ]
-   },
-   "further from the drafts' sound (past the cap)": {
-    "n": 1421,
-    "ex": [
-     "Rhardax",
-     "Tarax",
-     "Zerath",
-     "Pyrvakh",
-     "Pyrax",
-     "Araxis"
-    ]
-   }
-  }
- },
- "dragonkin-women": {
-  "kept": 494,
-  "raw": 4000,
-  "drops": {
-   "another game's name (in Fort of Chains' lists)": {
-    "n": 12,
-    "ex": [
-     "Kazra",
-     "Pyrrha",
-     "Mazrah",
-     "Pyra",
-     "Morra",
-     "Rasha"
-    ]
-   },
-   "too long": {
-    "n": 2594,
-    "ex": [
-     "Akhessarrasha",
-     "Mazharvexara",
-     "Azhyssaphra",
-     "Saravesvyrra",
-     "Irzhalthyra",
-     "Jhessaphra"
-    ]
-   },
-   "off the race's voice": {
-    "n": 563,
-    "ex": [
-     "Galdra",
-     "Thra",
-     "Valcyrexa",
-     "Jhe",
-     "Rhessara",
-     "Urthaldra"
-    ]
-   },
-   "a human name": {
-    "n": 9,
-    "ex": [
-     "Zha",
-     "Myra",
-     "Kyra",
-     "Mora",
-     "Azra",
-     "Ima"
-    ]
-   },
-   "a brand or a place": {
-    "n": 4,
-    "ex": [
-     "Mazra",
-     "Tazra",
-     "Vessa",
-     "Mazha"
-    ]
-   },
-   "an English word": {
-    "n": 2,
-    "ex": [
-     "Era",
-     "The"
-    ]
-   },
-   "religious cue": {
-    "n": 8,
-    "ex": [
-     "Sera",
-     "Cora",
-     "Sara",
-     "Zara",
-     "Ora",
-     "Zarah"
-    ]
-   },
-   "hard start": {
-    "n": 7,
-    "ex": [
-     "Zhra",
-     "Zhraxa",
-     "Zhrah",
-     "Zhravexa",
-     "Zhrassa",
-     "Zhrasha"
-    ]
-   },
-   "clumsy (a letter-chain slip)": {
-    "n": 25,
-    "ex": [
-     "Zenthra",
-     "Valthra",
-     "Galthra",
-     "Urthrah",
-     "Zhalthra",
-     "Urthraxa"
-    ]
-   },
-   "further from the drafts' sound (past the cap)": {
-    "n": 276,
-    "ex": [
-     "Vyrah",
-     "Zentha",
-     "Zathe",
-     "Orrha",
-     "Kethe",
-     "Lyrrima"
+     "Wiseaster",
+     "Wiseiris",
+     "Trueaster",
+     "Trueiris",
+     "Freeaster",
+     "Freeiris"
     ]
    },
    "in two strands": {
     "n": 6,
     "ex": [
-     "Kessa",
+     "Selia",
+     "Thessa",
+     "Thessara",
+     "Ithra",
+     "Ithessa",
+     "Ithessara"
+    ]
+   },
+   "both genders": {
+    "n": 68,
+    "ex": [
+     "Maelis",
+     "Mirael",
+     "Caelith",
+     "Saerith",
+     "Saerin",
+     "Rhaelis"
+    ]
+   }
+  }
+ },
+ "dragonkin-men": {
+  "kept": 1143,
+  "raw": 14984,
+  "drops": {
+   "a human name": {
+    "n": 140,
+    "ex": [
+     "Skorvan",
+     "Barthos",
+     "Kravos",
+     "Korzan",
+     "Orhan",
+     "Orvar"
+    ]
+   },
+   "a brand or a place": {
+    "n": 20,
+    "ex": [
+     "Varkas",
+     "Zehor",
+     "Zevor",
+     "Zexor",
+     "Sarkas",
+     "Tarkas"
+    ]
+   },
+   "hard start": {
+    "n": 124,
+    "ex": [
+     "Szarek",
+     "Szaros",
+     "Szarax",
+     "Szarathis",
+     "Szavakh",
+     "Szazarek"
+    ]
+   },
+   "religious cue": {
+    "n": 25,
+    "ex": [
+     "Zakhar",
+     "Abramalax",
+     "Amos",
+     "Zohar",
+     "Irhan",
+     "Moros"
+    ]
+   },
+   "a place or a famous name": {
+    "n": 5,
+    "ex": [
+     "Pyrex",
+     "Ishim",
+     "Darth",
+     "Thar",
+     "Elul"
+    ]
+   },
+   "too long": {
+    "n": 4936,
+    "ex": [
+     "Abrabazius",
+     "Abrabradax",
+     "Abracalchax",
+     "Abracordax",
+     "Abramandros",
+     "Abramanthys"
+    ]
+   },
+   "off the race's voice": {
+    "n": 987,
+    "ex": [
+     "Abraboros",
+     "Abralagon",
+     "Harboros",
+     "Harlagon",
+     "Harnadral",
+     "Harvorung"
+    ]
+   },
+   "another game's name (in Fort of Chains' lists)": {
+    "n": 65,
+    "ex": [
+     "Rhexenor",
+     "Orvan",
+     "Avos",
+     "Ahan",
+     "Arek",
+     "Sarzan"
+    ]
+   },
+   "an English word": {
+    "n": 22,
+    "ex": [
+     "Zeros",
+     "Axis",
+     "Tyros",
+     "Bravos",
+     "Ban",
+     "This"
+    ]
+   },
+   "reads wrong": {
+    "n": 4,
+    "ex": [
+     "Tardax",
+     "Tardar",
+     "Tardaxos",
+     "Tardarvax"
+    ]
+   },
+   "famous": {
+    "n": 1,
+    "ex": [
+     "Tarzan"
+    ]
+   },
+   "reads as the other gender": {
+    "n": 87,
+    "ex": [
+     "Arda",
+     "Kharda",
+     "Kezarda",
+     "Ardurna",
+     "Vaenua",
+     "Korvaenua"
+    ]
+   },
+   "clumsy (a letter-chain slip)": {
+    "n": 2606,
+    "ex": [
+     "Vhavakh",
+     "Vhavos",
+     "Vhavaen",
+     "Vhahos",
+     "Vharyx",
+     "Vhavan"
+    ]
+   },
+   "clumsy (a chunk said twice)": {
+    "n": 145,
+    "ex": [
+     "Thrazoth",
+     "Thravoth",
+     "Thraxoth",
+     "Vorvor",
+     "Khalvakh",
+     "Varvar"
+    ]
+   },
+   "further from the drafts' sound (past the cap)": {
+    "n": 4667,
+    "ex": [
+     "Vharax",
+     "Vharathis",
+     "Vhazarek",
+     "Vhaxos",
+     "Vhazoth",
+     "Vhaxis"
+    ]
+   },
+   "in two strands": {
+    "n": 7,
+    "ex": [
+     "Orvak",
+     "Korvan",
+     "Korvak",
+     "Morvar",
+     "Morvak",
+     "Morvok"
+    ]
+   }
+  }
+ },
+ "dragonkin-women": {
+  "kept": 1140,
+  "raw": 13472,
+  "drops": {
+   "another game's name (in Fort of Chains' lists)": {
+    "n": 30,
+    "ex": [
+     "Kazra",
+     "Pyrrha",
+     "Mazrah",
+     "Isara",
+     "Sesa",
+     "Behe"
+    ]
+   },
+   "hard start": {
+    "n": 105,
+    "ex": [
+     "Szerra",
+     "Szerrasha",
+     "Szerxara",
+     "Szerraxa",
+     "Szersa",
+     "Szerrima"
+    ]
+   },
+   "a human name": {
+    "n": 83,
+    "ex": [
+     "Xerra",
+     "Iha",
+     "Ihara",
+     "Iva",
+     "Ika",
+     "Seha"
+    ]
+   },
+   "too long": {
+    "n": 6638,
+    "ex": [
+     "Abrabradaxis",
+     "Abracalchaxis",
+     "Abracordaxis",
+     "Abralagonis",
+     "Abramalaxis",
+     "Abramanthysa"
+    ]
+   },
+   "religious cue": {
+    "n": 23,
+    "ex": [
+     "Ira",
+     "Isa",
+     "Sera",
+     "Seva",
+     "Serah",
+     "Bera"
+    ]
+   },
+   "off the race's voice": {
+    "n": 287,
+    "ex": [
+     "Irima",
+     "Ihe",
+     "Ixa",
+     "Irassa",
+     "Ihessa",
+     "Irah"
+    ]
+   },
+   "reads wrong": {
+    "n": 7,
+    "ex": [
+     "Sexara",
+     "Sexa",
+     "Sexira",
+     "Sexyra",
+     "Sexessa",
+     "Kysa"
+    ]
+   },
+   "an English word": {
+    "n": 5,
+    "ex": [
+     "Ova",
+     "Aha",
+     "The",
+     "Era",
+     "Oracle"
+    ]
+   },
+   "famous": {
+    "n": 1,
+    "ex": [
+     "Draka"
+    ]
+   },
+   "a brand or a place": {
+    "n": 11,
+    "ex": [
+     "Tazra",
+     "Mazra",
+     "Mazsa",
+     "Mazha",
+     "Mazxa",
+     "Mazva"
+    ]
+   },
+   "clumsy (a letter-chain slip)": {
+    "n": 2097,
+    "ex": [
+     "Vyrima",
+     "Vyhe",
+     "Vyha",
+     "Vyvyra",
+     "Vycyra",
+     "Vyhara"
+    ]
+   },
+   "clumsy (a chunk said twice)": {
+    "n": 52,
+    "ex": [
+     "Vazhrazha",
+     "Zhyrazha",
+     "Kezhrazha",
+     "Vezhrazha",
+     "Kharakha",
+     "Vyrazvyra"
+    ]
+   },
+   "further from the drafts' sound (past the cap)": {
+    "n": 2983,
+    "ex": [
+     "Vysa",
+     "Vysara",
+     "Vyrah",
+     "Vyrazha",
+     "Vyrakha",
+     "Irasha"
+    ]
+   },
+   "in two strands": {
+    "n": 10,
+    "ex": [
      "Orra",
-     "Drasha",
-     "Harasha",
-     "Mazhara",
-     "Rashara"
+     "Kessa",
+     "Zorra",
+     "Morvara",
+     "Zessa",
+     "Thessa"
     ]
    }
   }
  },
  "orc-men": {
-  "kept": 498,
-  "raw": 3840,
+  "kept": 1143,
+  "raw": 29942,
   "drops": {
+   "a human name": {
+    "n": 88,
+    "ex": [
+     "Durk",
+     "Gorak",
+     "Krag",
+     "Dagg",
+     "Jorg",
+     "Brog"
+    ]
+   },
    "another game's name (in Fort of Chains' lists)": {
-    "n": 38,
+    "n": 100,
     "ex": [
      "Mogg",
      "Urzog",
@@ -4211,129 +5451,175 @@
      "Mog"
     ]
    },
-   "a human name": {
-    "n": 32,
-    "ex": [
-     "Gorak",
-     "Krag",
-     "Dagg",
-     "Jorg",
-     "Brog",
-     "Rogg"
-    ]
-   },
    "hard start": {
-    "n": 115,
+    "n": 508,
     "ex": [
      "Hrugg",
-     "Shk",
-     "Hrukh",
-     "Hrok",
-     "Hrukk",
-     "Hruk"
-    ]
-   },
-   "an English word": {
-    "n": 18,
-    "ex": [
-     "Grog",
-     "Lurk",
-     "Bag",
-     "Murk",
-     "Drag",
-     "Burg"
+     "Gnubag",
+     "Gnubaug",
+     "Gnubbakh",
+     "Gnubbaz",
+     "Gnubblag"
     ]
    },
    "religious cue": {
-    "n": 2,
+    "n": 13,
     "ex": [
+     "Agag",
+     "Achaz",
+     "Azaz",
      "Var",
+     "Bar",
      "Rosh"
     ]
    },
    "off the race's voice": {
-    "n": 1142,
+    "n": 14205,
     "ex": [
-     "Thrushukh",
-     "Thragrog",
-     "Yazgorg",
-     "Ghazgortz",
-     "Skagrogg",
-     "Ghazgorz"
+     "Agyakh",
+     "Agyash",
+     "Agyob",
+     "Augglakh",
+     "Auggrakh",
+     "Auggrash"
     ]
    },
-   "a place or a famous name": {
-    "n": 1,
+   "reads wrong": {
+    "n": 32,
     "ex": [
-     "Turk"
+     "Dakkkhag",
+     "Dakkkhar",
+     "Dakkkrag",
+     "Dakkkrud",
+     "Glufag",
+     "Grudung"
     ]
    },
    "too long": {
-    "n": 1643,
+    "n": 3651,
     "ex": [
-     "Gorzurzurk",
-     "Bruskagrakk",
-     "Ghagruzgar",
-     "Razgorrokh",
-     "Dushazgarg",
-     "Dushazgarn"
+     "Glakhglakh",
+     "Glakhgrakh",
+     "Glakhgrash",
+     "Glakhgrath",
+     "Glakhskulg",
+     "Glakhsnorl"
+    ]
+   },
+   "an English word": {
+    "n": 25,
+    "ex": [
+     "Mukluk",
+     "Grog",
+     "Rag",
+     "Burg",
+     "Rug",
+     "Lug"
+    ]
+   },
+   "famous": {
+    "n": 2,
+    "ex": [
+     "Ugluk",
+     "Azog"
     ]
    },
    "a brand or a place": {
-    "n": 2,
+    "n": 7,
     "ex": [
+     "Haiur",
+     "Kavaz",
+     "Kavmaz",
+     "Godak",
      "Sharn",
      "Sharg"
     ]
    },
-   "clumsy (a letter-chain slip)": {
-    "n": 14,
+   "reads as the other gender": {
+    "n": 197,
     "ex": [
-     "Burzurz",
-     "Krugrug",
-     "Hurzurz",
-     "Turzurz",
-     "Lurzurz",
-     "Dragrag"
+     "Achga",
+     "Achsna",
+     "Akga",
+     "Aksna",
+     "Azga",
+     "Azsna"
+    ]
+   },
+   "clumsy (a letter-chain slip)": {
+    "n": 39,
+    "ex": [
+     "Goazg",
+     "Godush",
+     "Kazazg",
+     "Bazazg",
+     "Krarak",
+     "Kraazg"
+    ]
+   },
+   "clumsy (a chunk said twice)": {
+    "n": 182,
+    "ex": [
+     "Bazbaz",
+     "Durdur",
+     "Glufluf",
+     "Golgol",
+     "Golgolk",
+     "Golkgol"
+    ]
+   },
+   "a grammar join past the two-in-three share": {
+    "n": 7626,
+    "ex": [
+     "Molkdag",
+     "Ghagsog",
+     "Shurzud",
+     "Kharmuk",
+     "Zogkhag",
+     "Muzbaz"
     ]
    },
    "further from the drafts' sound (past the cap)": {
-    "n": 333,
+    "n": 9743,
     "ex": [
-     "Hugrusk",
-     "Jorz",
-     "Zarn",
-     "Rhukh",
-     "Dagrosh",
-     "Lok"
+     "Agaug",
+     "Agbakh",
+     "Agbaz",
+     "Agblag",
+     "Agbrog",
+     "Agbruz"
     ]
    },
    "in two strands": {
-    "n": 2,
+    "n": 7,
     "ex": [
-     "Morrok",
-     "Jorrog"
+     "Brakk",
+     "Orrok",
+     "Morrog",
+     "Gorrog",
+     "Gorrok",
+     "Kragg"
     ]
    }
   }
  },
  "orc-women": {
-  "kept": 465,
-  "raw": 4000,
+  "kept": 1146,
+  "raw": 147100,
   "drops": {
    "a human name": {
-    "n": 19,
+    "n": 140,
     "ex": [
      "Borka",
      "Agra",
+     "Bruma",
      "Kasha",
-     "Shura",
-     "Skorza",
-     "Gura"
+     "Garza",
+     "Shura"
     ]
    },
    "another game's name (in Fort of Chains' lists)": {
-    "n": 20,
+    "n": 63,
     "ex": [
      "Ruka",
      "Morga",
@@ -4343,79 +5629,159 @@
      "Sharga"
     ]
    },
-   "a place or a famous name": {
-    "n": 2,
-    "ex": [
-     "Garza",
-     "Hakka"
-    ]
-   },
    "a brand or a place": {
-    "n": 7,
+    "n": 18,
     "ex": [
      "Mazga",
      "Bolga",
-     "Vorga",
-     "Skora",
-     "Shara",
-     "Mazra"
+     "Mazya",
+     "Nokga",
+     "Nokya",
+     "Vogga"
+    ]
+   },
+   "a place or a famous name": {
+    "n": 3,
+    "ex": [
+     "Hakka",
+     "Gaza",
+     "Burma"
+    ]
+   },
+   "reads wrong": {
+    "n": 2801,
+    "ex": [
+     "Agagay",
+     "Agaugay",
+     "Agblagay",
+     "Agbrogay",
+     "Agdagay",
+     "Agdargay"
     ]
    },
    "off the race's voice": {
-    "n": 1112,
+    "n": 70293,
     "ex": [
-     "Ska",
-     "Dra",
-     "Muzrazga",
-     "Nuzrakka",
-     "Drashurga",
-     "Zograzra"
+     "Agagghy",
+     "Agagy",
+     "Agagya",
+     "Agaugghy",
+     "Agaugy",
+     "Agaugya"
     ]
    },
    "too long": {
-    "n": 2358,
+    "n": 58416,
     "ex": [
-     "Hugashagra",
-     "Mozgashagra",
-     "Zugrakkarga",
-     "Rashakkarga",
-     "Drugarakkasha",
-     "Kroshurzha"
+     "Agglakhghy",
+     "Aggrakhghy",
+     "Aggrashghy",
+     "Aggrathghy",
+     "Agskulgghy",
+     "Agsnorlghy"
     ]
    },
-   "religious cue": {
-    "n": 4,
+   "hard start": {
+    "n": 878,
     "ex": [
-     "Ara",
-     "Arza",
-     "Durga",
-     "Ora"
+     "Gnubaga",
+     "Gnubagay",
+     "Gnubagga",
+     "Gnubagghy",
+     "Gnubagy",
+     "Gnubagya"
     ]
    },
    "an English word": {
+    "n": 19,
+    "ex": [
+     "Ache",
+     "Achy",
+     "Bilge",
+     "Burka",
+     "Gate",
+     "Gaze"
+    ]
+   },
+   "modern": {
     "n": 1,
     "ex": [
-     "Bra"
+     "Gary"
+    ]
+   },
+   "religious cue": {
+    "n": 14,
+    "ex": [
+     "Kave",
+     "Luna",
+     "Ziba",
+     "Ziza",
+     "Darda",
+     "Uzza"
+    ]
+   },
+   "reads as the other gender": {
+    "n": 336,
+    "ex": [
+     "Afato",
+     "Afdo",
+     "Afdoro",
+     "Afeko",
+     "Afemo",
+     "Afho"
     ]
    },
    "clumsy (a letter-chain slip)": {
-    "n": 4,
+    "n": 103,
     "ex": [
-     "Orgarga",
-     "Urgarga",
-     "Uzrazra",
-     "Argarga"
+     "Gasra",
+     "Gasga",
+     "Gasma",
+     "Gasza",
+     "Gasba",
+     "Gasrakka"
+    ]
+   },
+   "clumsy (a chunk said twice)": {
+    "n": 283,
+    "ex": [
+     "Bazbaza",
+     "Bazbazga",
+     "Dagdaga",
+     "Dagdagga",
+     "Dobdobga",
+     "Durdurga"
+    ]
+   },
+   "a grammar join past the two-in-three share": {
+    "n": 10747,
+    "ex": [
+     "Kruduga",
+     "Garmazga",
+     "Lozga",
+     "Dufogga",
+     "Gruzulga",
+     "Kugrukha"
+    ]
+   },
+   "further from the drafts' sound (past the cap)": {
+    "n": 12582,
+    "ex": [
+     "Agaga",
+     "Agagga",
+     "Agauga",
+     "Agaugga",
+     "Agbakha",
+     "Agbakhga"
     ]
    },
    "in two strands": {
-    "n": 8,
+    "n": 4,
     "ex": [
+     "Dagra",
      "Orka",
      "Morka",
-     "Torka",
-     "Gara",
-     "Drasha",
-     "Harasha"
+     "Torka"
     ]
    }
   }
@@ -4674,8 +6040,8 @@
   }
  },
  "catfolk-family": {
-  "kept": 125,
-  "raw": 130,
+  "kept": 261,
+  "raw": 273,
   "drops": {
    "famous": {
     "n": 1,
@@ -4689,12 +6055,23 @@
      "Malachite"
     ]
    },
-   "a human name": {
+   "reads wrong": {
     "n": 3,
     "ex": [
+     "Nigella",
+     "Button",
+     "Mustard"
+    ]
+   },
+   "a human name": {
+    "n": 7,
+    "ex": [
      "Cotton",
-     "Ivory",
-     "Mace"
+     "Reed",
+     "Wick",
+     "Clay",
+     "Currant",
+     "Ivory"
     ]
    }
   }

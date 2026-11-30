@@ -9,17 +9,36 @@ const SRC = s => s.replace(/^wikt:(.*)$/, (_, c) => 'Wiktionary: ' + c.replace(/
   .replace(/^wd:given-(\w+):[mf]$/, 'Wikidata: given names, language $1').replace(/^wd:family-(\w+)$/, 'Wikidata: family names, language $1')
   .replace(/^cit:(\w+):[mf]$/, 'Wikidata: given names borne by citizens of $1').replace(/^citfam:(\w+)$/, 'Wikidata: family names of citizens of $1')
   .replace(/^gen:cn:[mw]$/, 'built: one or two common Chinese name syllables (build-lists.mjs)')
-  .replace(/^ext:sterpe-(\w+)$/, 'japanese-name-generator by sterpe (MIT): $1.json');
+  .replace(/^ext:sterpe-(\w+)$/, 'japanese-name-generator by sterpe (MIT): $1.json')
+  .replace(/^cit:eth(\w+):[mf]$/, 'Wikidata: given names borne by people of the $1 peoples (ethnic group)').replace(/^citfam:eth(\w+)$/, 'Wikidata: family names borne by people of the $1 peoples')
+  .replace(/^hist:(\w+):[mf]$/, 'Wikidata: people of the old $1 states (first word of the name)').replace(/^med:(\w+):[mf]$/, 'Wikidata: given names of medieval people (born before 1450) of the $1 lands')
+  .replace(/^fem:Latin_nomina_gentilia$/, 'built: the feminine of each Latin nomen (Julius: Julia)').replace(/^fem:Latin_cognomina$/, 'built: the feminine diminutive forms of Latin cognomina (Paulina, Marcella)');
 const uniq = a => [...new Set(a)];
 const groups = {};
 for (const r of sum.rows) (groups[`${r.race} ${r.strand === r.race ? '' : r.strand}`.trim()] ??= {})[r.kind] = r;
-let md = `# E-0418: the name lists (round 3, the final design)
+let md = `# E-0418: the name lists (round 4: about 1,000 or more per race and gender)
 
 Built by \`scripts/build-lists.mjs\` (filters in \`scripts/filters.mjs\`, non-human drafts in \`scripts/seeds.mjs\`, family-name parts in
-\`scripts/compounds.mjs\`) from sources fetched by \`scripts/fetch-wikidata.mjs\`, \`scripts/wikt.mjs\` and \`scripts/fetch-r3.mjs\` into
+\`scripts/compounds.mjs\`) from sources fetched by \`scripts/fetch-wikidata.mjs\`, \`scripts/wikt.mjs\`, \`scripts/fetch-r3.mjs\` and \`scripts/fetch-r4.mjs\` into
 \`raw/\` (not committed). One JSON array of names per file. The dealing rules and the rebuild steps: \`../names-spec.md\`.
 
 **${sum.total.toLocaleString('en')} names in all.** Every name passed the round-1 filters; the drops are counted below.
+
+## Per race (what a game deals from; the human races' strands together)
+
+| Race | Men | Women | Family |
+|---|---:|---:|---:|
+`;
+{
+  const race = {};
+  for (const r of sum.rows) { const t = (race[r.race] ??= { men: 0, women: 0, family: 0 }); t[r.kind] += r.n; }
+  for (const [r, t] of Object.entries(race)) md += `| ${r} | ${t.men.toLocaleString('en')} | ${t.women.toLocaleString('en')} | ${t.family.toLocaleString('en')} |\n`;
+}
+md += `
+The designer asked for about 1,000 given names per race and gender (D-1103 point 747). Southern humans stay short: once Arabic,
+Christian, European and Hindu-god names are out, the free sources hold no more names of Persian, Polynesian and island make (the
+round-4 section of \`../README.md\` says which sources were tried). A letter chain trained on each Southern strand's real names would
+reach 1,000; that makes human names up, so it waits for the designer.
 
 ## Counts
 
@@ -38,12 +57,26 @@ File names: \`<race>-<strand>-{men,women,family}.json\` for the human races, \`<
 `;
 for (const r of sum.rows) md += `| ${r.id} | ${uniq(r.sources.map(SRC)).join('; ')} |\n`;
 md += `
-**Licences.** Wikidata is CC0 (no conditions). japanese-name-generator is MIT and libtcod BSD-3-Clause: both ask that their
+**Licences.** Wikidata is CC0 (no conditions). japanese-name-generator and lua-namegen (round 4: dragonkin and orc syllable grammars) are MIT and libtcod BSD-3-Clause: all three ask that their
 copyright and licence notice ship with the game (the credits lines below, and the notices in the game's licence file). Wiktionary's text is CC BY-SA 4.0; only category titles were taken, and a person's
 name is a fact, not a work, so the names carry no licence; Wiktionary is credited here anyway. The dictionary word lists
 (\`/usr/share/dict\`, SCOWL) only filter. **Fort of Chains' lists are not in any file here** (GPLv3, and much of them Elder Scrolls
 names): they served as a guide, and as a blocklist that keeps their invented names out of our five races. Round 3 traced each of
 its lists to the original source (next section) and took the free ones from there.
+
+## Round 4: each race's base (D-1103 points 748, 750; the designer may override)
+
+| Race | Base | How it is used | Licence |
+|---|---|---|---|
+| Southern human | three strands: Persian-style, Polynesian-style, Island-style (new: Indonesian peoples, Malay, Filipino native names) | real names, filtered | Wikidata CC0; Wiktionary titles |
+| Wolfkin | the old Germanic north: Old Norse, Gothic, Old High German, Old English | archaic Old Norse, Gothic and Old High German names taken whole when they fit the voice; all four train the letter chain. Northern humans keep the later, common Nordic names; the strands never share a name, and the family name tells the race (Frostpelt against Lund) | Wiktionary titles; Wikidata CC0 |
+| Catfolk | Basque and Ancient Egyptian | letter-chain training only (Wikidata's people of ancient Egypt, by their usual English names) | Wiktionary titles; Wikidata CC0 |
+| Elf | Welsh, Breton, Cornish, Old Irish, Scottish Gaelic; and about one name in five a word compound (Quickstag, Clearvine) from tables apart from the family parts | letter-chain training; compounds joined once and checked like the family compounds | Wiktionary titles; Wikidata CC0; our tables |
+| Dragonkin | lua-namegen's "dragon" syllables (Fort of Chains' way), and the ancient Near East (Akkadian, Sumerian, Hittite, Elamite) | every prefix-suffix join once, filtered, at most two names in three; Near Eastern names train the letter chain | lua-namegen: MIT, Copyright (c) 2017 Lucas Siqueira |
+| Orc | lua-namegen's orc, ogre, goblin and hobgoblin part grammars; no real people (mapping a real people to orcs reads as a slur) | every join once, filtered (no part that is an English word, no Elder Scrolls name: the Fort of Chains blocklist), at most two names in three; harsher sound: a, o, u over e and i | lua-namegen: MIT |
+
+Never read from lua-namegen: its whole-name orc lists ("orc male", "orc female", "orc surname": Elder Scrolls Orsimer names) and
+every set whose comment cites fantasynamegenerators.com (catfolk, ifrit, kobold, oread, ratfolk, tengu and the like).
 
 ## Round 3: where Fort of Chains' lists come from
 
@@ -78,8 +111,8 @@ Catfolk use one-word trade-house names (${groups.catfolk?.family?.n ?? ''}), no 
 for (const [k, v] of Object.entries(sum.reasons).sort((a, b) => b[1] - a[1])) md += `| ${k} | ${v} |\n`;
 md += `
 Per list, with six examples of each reason: \`drops.json\`. "Too long" and "off the race's voice" are mostly the letter chain's
-own rejects for the five non-human races (it writes about eight candidates per kept name; the 500 closest to our drafts' sound
-are kept, and "further from the drafts' sound" counts the rest).
+own rejects for the five non-human races (it writes about eight candidates per kept name; round 4 keeps the 1,150 closest to our
+drafts' sound per race and gender, and "further from the drafts' sound" counts the rest).
 `;
 writeFileSync(OUT + 'README.md', md);
 console.log('wrote lists/README.md', md.length, 'bytes');
