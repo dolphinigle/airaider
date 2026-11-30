@@ -195,7 +195,7 @@ The old board (2026-11-08 to 11-10) held these as designer questions, on numbers
 
 ### BT-022 — Prestige piles up unspent at the lower levels (playtest, 2026-11-29)
 
-**Priority:** high · **Status:** open, not yet looked at on paper · **Reported:** 2026-11-29 (D-1103 point 687)
+**Priority:** high · **Status:** parked by the designer (D-1103 point 728: "leave it for now but do remind this is future todo"); remind them when listing remaining work · **Reported:** 2026-11-29 (D-1103 point 687)
 
 Designer, verbatim:
 
