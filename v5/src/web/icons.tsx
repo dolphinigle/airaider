@@ -96,7 +96,7 @@ export function QualityStar({ group, value, star, lean, hit }: { group: string; 
 export function ValueChip({ value, size = 'xs' }: { value: number; size?: StarSize }) {
   const st = valueStar(value);
   return (
-    <span className="sk qval" {...tipProps([`Value ${starNum(st)}: ${Math.round(value)} gold`, 'its price is its star\'s base price + this; a small bonus on its effect (+3% a Value star)'])}>
+    <span className="sk qval" {...tipProps([`Value ${starNum(st)}: ${Math.round(value)} gold`, 'its price is its star\'s base price + this', `its effect +${Math.round(P.relic.valueBonus * 100)}% a Value star`])}>
       <Icon shape="quality" glyph={VALUE_GLYPH} /><StarRow n={st} size={size} tip={false} /><span className="qgold">{Math.round(value)}</span>
     </span>
   );

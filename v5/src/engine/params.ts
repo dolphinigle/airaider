@@ -91,8 +91,7 @@ export const P = {
     // star is the highest whose row its value reaches (1★ at least). Written by tools/balance-apply.mjs from the paper's quest() (writes.mjs)
     valueRows: [22, 166, 387, 804, 8792] as number[], // D-1096 point 51, D-1099 points 9 and 26, E-0383 (R75, Claude's reading): a Value star's row: the easy quest's whole reward at Lv 1 / 6 / 11 / 16, and 5★ a full nightmare reward at Lv 21, its whole budget (the paper's quest()); was [22, 166, 387, 804, 8014]
     foundCount: [50, 50],    // relics.md section 1 (E-0103 mock): a relic's found qualities (Element, Style, Attribute), 1 / 2 (weights; at least its applied quality leans); stars on the one curve from 1★ (D-0464), plus one Skill quality
-    valueBonus: 0.03,        // relics.md section 4 (D-1096 point 14; linear below 5★, Claude's): a relic's effect x (1 + this a Value star), x1.15 at 5★
-    reliquaryWp: 0.5,        // D-1103 point 754 (the designer: "it should be HALF as eeffectivness. so that relic source is still mainly quests and such ... just count as if its wp is halved"): the Reliquary's ticket rarity reads its work x this
+    valueBonus: 0.2,         // relics.md section 4 (D-1096 point 14; linear, Claude's): a relic's effect x (1 + this a Value star); D-1103 point 766 (was 0.03, x1.15 at 5★): +20% a star, x2 at 5★
     noticeStrength: 'likely' as 'likely', // D-1179 (D-1103 point 706): the Reliquary's Type and Skill notices lean its relic Unknowns at Likely (80%), free
     craftStrength: 'likely' as 'likely',  // D-1181 (D-1103 point 716): the Artisan's skill leans its relic's Skill quality and (D-1182, point 723) one of the skill's subtypes (data SKILL_SUBTYPE_LEANS) at the notice's strength
     materialTier: 2,                      // D-1181 (D-1103 point 717, the designer: "ok starting from T2"): the Reliquary's material slot opens at its tier 2
@@ -366,7 +365,7 @@ export const P = {
     } as Record<string, number>,
     dormRooms: [3, 10, 20, 30, 40], // balance-numbers.md "opening": rooms at build (the manpower row at Lv 2), then the designer's price bands ROOM_BANDS (D-1161: "1-10, 11-20, 21-30, 31-40, 41+ instead"); was [3, 8, 18, 27, 34]
     cells: [3, 10, 20, 30, 40], // balance-numbers.md "opening": as the rooms (D-1161: "thrall rooms should be the same"); was [3, 8, 18, 27, 34]
-    relicModByStar: [0.047, 0.101, 0.179, 0.279, 0.402], // balance-numbers.md "effectiveness": a relic's share by star (1 to 5★), on the unit holding it (D-1179: no building holds one): the quadratic through the anchors' relics' share / relics (D-1046); was [0.047, 0.061, 0.092, 0.138, 0.201]
+    relicModByStar: [0.028, 0.063, 0.111, 0.174, 0.25], // balance-numbers.md "effectiveness": a relic's share by star (1 to 5★), on the unit holding it (D-1179: no building holds one): the quadratic through the anchors' relics' share / relics (D-1046); was [0.047, 0.101, 0.179, 0.279, 0.402]
   },
 
   // ------------------------------------------------------------ Morale and Terror (base.md, D-0291, D-0300; balance.md "Mercs", "Baskets")
@@ -388,8 +387,8 @@ export const P = {
     // week leaves unmet: Food when it gives no Food Morale (D-0307, D-0456 item 2: the ration alone included, as before), the others
     // when the merc got none of their goods (a ration drawn counts as met, D-0451). Medicine is not listed (no penalty).
     unmetPenalty: { Food: 3.79, Drink: 3.79, Hygiene: 1.9, Clothing: 1.9 } as Record<string, number>, // balance-numbers.md "misc": UNMET_ITEMS of a tier-1 item's Morale (D-0546); was { Food: 4.05, Drink: 4.05, Hygiene: 2.02, Clothing: 2.02 }
-    cellRelicPerPoint: 1.24, // balance-numbers.md "misc": 5% of Lv 16's Terror for its 3★ anchor relic, a thrall's held relic (D-1062, D-1179); was 1.22
-    roomRelicPerPoint: 1.58, // balance-numbers.md "misc": 5% of Lv 16's Morale for its 3★ anchor relic, a merc's held relic (its star, D-1179); was 1.59
+    cellRelicPerPoint: 0.77, // balance-numbers.md "misc": 5% of Lv 16's Terror for its 3★ anchor relic, a thrall's held relic (D-1062, D-1179); was 1.24
+    roomRelicPerPoint: 0.98, // balance-numbers.md "misc": 5% of Lv 16's Morale for its 3★ anchor relic, a merc's held relic (its star, D-1179); was 1.58
     // balance.md: Morale needed to reach level L (index L). Every need through T1/2/3/4 ≈ Lv 9/14/18/20 (D-0300). Terror uses it too.
     // E-0039 r3: Lv 10–13 smoothed (12/18/25/34 → 8/14/21/31): the first tier-2 items now lift a level, where 5 → 12 was a
     // cliff the top fighter sat at for weeks (playtest 2); the anchors (Lv 9 / 14 / 18 / 20, D-0300) stay

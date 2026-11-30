@@ -13,6 +13,7 @@ import { activeDefs } from '../events/read';
 import { seasonAt } from '../calendar';
 import { rungsPaid, standingAt } from '../base/ladder';
 import { reportComment } from '../quest/dialogue';
+import { MEMORY_KINDS } from '../chronicle';
 import { moraleLevelFor } from '../base/week';
 import { levelTable } from '../roster';
 import { findMerc, hash } from '../util';
@@ -20,9 +21,10 @@ import { findMerc, hash } from '../util';
 /** How notable each kind is (higher first): a death or a leaving, a level-up, a held one, an injury, a Prestige rung, a find, a
  *  rich quest, a skill up, the quest's result, a newcomer, a building, a need gone short, a big Morale swing, then the plain weeks. */
 const NOTE_RANK: Record<NoteKind, number> = {
-  death: 100, left: 95, leveled: 90, rare: 88, demoted: 86, held: 85, hurt: 80, rung: 75, healed: 72, ticket: 70, rich: 65, event: 62, skill: 60, win: 55, loss: 55,
-  request: 54, newcomer: 50, built: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, season: 21, lesson: 20, loan: 18, patient: 16,
-  idle: 12, work: 10, // D-0629, D-0630: shortage, runout, request, event, season (just above the plain weeks), rare
+  death: 100, left: 95, leveled: 90, rare: 88, demoted: 86, held: 85, hurt: 80, built: 78, rung: 75, healed: 72, ticket: 70, rich: 65, event: 62, skill: 60, win: 55, loss: 55,
+  request: 54, newcomer: 50, raised: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, tie: 30, season: 21, lesson: 20, loan: 18, patient: 16,
+  idle: 12, work: 10, // D-0629, D-0630: shortage, runout, request, event, season (just above the plain weeks), rare; D-1103 point 768: a new
+  // building with the big news (was 45, raised's now); point 769: a relationship notice low (tie)
 };
 /** the plain weeks' top rank: a merc speaks a second time only of a note ranked above it */
 const PLAIN = NOTE_RANK.lesson;
@@ -33,7 +35,7 @@ export const TOPIC_OF: Record<NoteKind, ReportTopic> = {
   win: 'quest', loss: 'quest', hurt: 'quest', rich: 'quest', death: 'quest', ticket: 'quest', rare: 'quest',
   idle: 'work', patient: 'work', healed: 'work',
   hungry: 'needs', shortage: 'needs', runout: 'needs', cheered: 'needs', sank: 'needs',
-  newcomer: 'company', left: 'company', loan: 'company', request: 'company',
+  newcomer: 'company', left: 'company', loan: 'company', request: 'company', tie: 'company', raised: 'base',
   built: 'base', event: 'base', season: 'base', work: 'base', lesson: 'base',
 };
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'pulled back from', wipe: 'barely lived through', failed: 'failed' };
@@ -129,7 +131,18 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   // D-0629: the season, only the week it starts or its last week (the third voice at most)
   const se = seasonAt(s, r.week);
   if (se.week === 1 || se.week === se.weeks) raw.push({ kind: 'season', why: se.week === 1 ? `saw ${se.name.toLowerCase()} come` : `saw ${se.name.toLowerCase()} nearly over`, who: all });
-  for (const b of s.raised ?? []) raw.push({ kind: 'built', why: `saw the ${b.building} ${b.built ? 'built' : 'raised'}`, who: all });
+  // D-1103 point 768 (the designer: '"new building constructed" is an important event and should be commented'): a new building ranks
+  // with the week's big news; a tier raised stays where 'built' was
+  for (const b of s.raised ?? []) raw.push({ kind: b.built ? 'built' : 'raised', why: `saw the ${b.building} ${b.built ? 'built' : 'raised'}`, who: all });
+  // D-1103 point 769 (the designer: "you can add a (low priority) merc ocmment commenting on relationship development too"): each
+  // relationship notice this week (the chronicle's tie entries), spoken by one of the pair, of the other
+  for (const e of (s.chronicle ?? []).filter(x => x.kind === 'tie' && x.week === r.week)) {
+    const a = e.people.filter(p => p.role === 'who').map(p => p.id), b = e.people.filter(p => p.role === 'with').map(p => p.id);
+    const how = MEMORY_KINDS.tie!.how?.[e.about?.ref ?? ''] ?? MEMORY_KINDS.tie!.how?.['*'] ?? 'grew close';
+    const nm = (id: string): string => findMerc(s, id)?.name ?? '';
+    const pair = [...a, ...b].filter(id => s.roster.mercs.some(m => m.id === id));
+    if (pair.length) raw.push({ kind: 'tie', why: b.length ? `${how} ${nm(b[0]!)}` : `${how} ${a.slice(1).map(nm).join(' and ')}`.trim(), who: pair });
+  }
   const { notes, heldMore } = pickNotes(s, r.week, raw);
   r.heldMore = heldMore;
   return notes;

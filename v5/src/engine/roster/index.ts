@@ -978,8 +978,8 @@ export function noticeLines(s: GameState): string[] {
  * (its qualities and Type, which may carry at the reveal; its Type not while the Type notice names one). Its text is the facts (who crafted it, from
  * what): the engine writes no lore. null when it gives none (the material then stays).
  */
-/** D-1103 point 754: the Reliquary's increased rarity, its work counted at P.relic.reliquaryWp (half): the relics come mainly from quests. */
-export const reliquaryIr = (s: GameState): number => ticketIr(s, RELIQUARY) * P.relic.reliquaryWp;
+/** The Reliquary's increased rarity (D-1103 point 754's halving reverted by point 767: Value's +20% a star keeps the best relics on quests). */
+export const reliquaryIr = (s: GameState): number => ticketIr(s, RELIQUARY);
 export function reliquaryTicket(s: GameState): Ticket | null {
   if (buildingOutput(s, RELIQUARY) <= 0) return null;
   const star = drawTicketStar(s, 'relic', reliquaryIr(s)), notices = noticeLeans(s), m = artisanOf(s), k = m ? artisanSkill(s, m) : null;

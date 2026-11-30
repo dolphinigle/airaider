@@ -178,7 +178,8 @@ export type ReportDid = 'quest' | 'work' | 'lesson' | 'patient' | 'loan' | 'idle
 export type NoteKind = 'death' | 'left' | 'leveled' | 'held' | 'hurt' | 'rung' | 'ticket' | 'rich' | 'skill' | 'win' | 'loss' | 'newcomer' | 'built' | 'hungry' | 'sank' | 'cheered' | 'demoted'
   | 'lesson' | 'loan' | 'patient' | 'idle' | 'work'
   | 'shortage' | 'runout' | 'request' | 'event' | 'season' | 'rare' // D-0629, D-0630
-  | 'healed'; // D-0642: an injury healed this week
+  | 'healed' // D-0642: an injury healed this week
+  | 'raised' | 'tie'; // D-1103 point 768: a building raised a tier (a new one is 'built'); a relationship notice
 /** D-0600: one of the week's notable things and who speaks of it: `why` in plain words, no numbers (the reason beside the bubble and the
  *  AI's `about`), its rank (higher first) and the stock line said with the AI off or until its reply lands. */
 export interface ReportNote { unit: string; kind: NoteKind; why: string; rank: number; line: string; topic?: ReportTopic } // topic: D-1180, the section it sits in (absent: TOPIC_OF its kind)

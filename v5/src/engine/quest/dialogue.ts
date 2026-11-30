@@ -271,6 +271,8 @@ const REPORT_LINES: Record<NoteKind, readonly string[]> = {
   loss: ['We messed that one up.', 'Next time.', 'That could have gone better.', 'At least we got out.', 'I need a rest.', "We weren't ready."],
   newcomer: ['Still finding my way around.', 'Nice place you have.', 'Where do I sleep again?', 'Everyone seems friendly enough.', 'So many new faces.'],
   built: ['Look at the new place!', 'Smells of fresh timber.', 'The base keeps growing.', 'Good work on the building.', 'More room for all of us.'],
+  raised: ['The place looks better already.', 'Good work on the building.', 'The base keeps growing.', 'That was worth the coin.', 'Bigger and better.'], // D-1103 point 768
+  tie: ['Funny how people change.', 'Did you hear about us?', 'Things are different between us now.', 'I did not see that coming.', 'Some news of my own this week.'], // D-1103 point 769
   hungry: ['When do we eat?', "I'm starving.", "We're running low on everything.", 'Water, anyone?', 'A little comfort would be nice.'],
   demoted: ['I used to be better than this.', "I've lost my edge.", 'I can feel myself slipping.', 'This place is wearing me down.', 'I need a better week than this.'],
   sank: ['I feel low today.', 'Everything feels heavy.', 'Leave me be today.', "I don't feel like talking.", 'Something has to change.'],

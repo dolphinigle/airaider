@@ -185,6 +185,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // ---- relics (Claude's methods, balance-numbers.md "Methods for the rest of the split")
   // the designer (D-1046): the relics' share at Lv 11 is one 1★ relic, at Lv 16 two 3★ (building + room); at Lv 21 two relics ("same with
   // 45%"), their 5★ is Claude's reading
+  RELIC_VALUE_STAR: 4,                                       // D-1103 point 766 (the designer: "re-paper the relic effects, so that the OLD effect aim (45% i think) is assuming 4* value"): every anchor relic's share is met at this Value star
   RELIC_ANCHORS: { 11: { star: 1, n: 1 }, 16: { star: 3, n: 1 }, 21: { star: 5, n: 1 } }, // D-1103 point 711: one relic a merc carries the anchor's whole share (was n 2: building + room)
 
   // ---- thralls (pegged to mercs; D-0812)

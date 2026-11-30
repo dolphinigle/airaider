@@ -111,9 +111,9 @@ describe('relics.md: value and price', () => {
     s.roster.tickets.push(t);
     expect(sellables(s).find(x => x.id === t.id)!.price).toBe(Math.round(ticketValue(t) * P.captives.marketCut));
   });
-  it('Value\'s small bonus: the effect x (1 + 3% a Value star), x1.15 at 5★ (0 Value stars: none)', () => {
+  it('Value\'s bonus: the effect x (1 + 20% a Value star), x2 at 5★ (D-1103 point 766; 0 Value stars: none)', () => {
     expect(valueBonus({ value: 1 })).toBeCloseTo(1 + P.relic.valueBonus);
     expect(valueBonus({ value: 0 })).toBeCloseTo(1);
-    expect(valueBonus({ value: valueRow(5) })).toBeCloseTo(1.15);
+    expect(valueBonus({ value: valueRow(5) })).toBeCloseTo(2);
   });
 });
