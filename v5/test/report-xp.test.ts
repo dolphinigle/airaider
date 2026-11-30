@@ -236,7 +236,7 @@ describe('the report\'s talk in topic sections (D-0590, D-0600, D-1180)', () => 
     expect(TOPICS.map(t => t.topic)).toEqual(['level', 'skill', 'prestige', 'quest', 'work', 'needs', 'company', 'base']);
   });
 
-  it('the notes come out by section; a section holds P.ai.topicSpeakers bubbles at most and the report P.ai.reportMax', () => {
+  it('the notes come out by section; as many as before the sections (D-1103 point 745): P.ai.reportMax at most, a unit once, a kind once (a big occasion\'s speakers aside)', () => {
     const s = clone(planAt(3));
     resolveWeek(s, [], []);
     while (s.roster.mercs.length < 16) s.roster.mercs.push({ ...clone(s.roster.mercs[0]!), id: `mx${s.roster.mercs.length}`, name: `Extra ${s.roster.mercs.length}` });
@@ -245,10 +245,12 @@ describe('the report\'s talk in topic sections (D-0590, D-0600, D-1180)', () => 
     const notes = weekNotes(s, s.report!, [], [{ t: 'prestige', held: 0, inUse: 0, milestone: true, text: '' }]);
     const at = (n: (typeof notes)[number]): number => TOPICS.findIndex(t => t.topic === n.topic);
     expect(notes.map(at)).toEqual([...notes.map(at)].sort((a, b) => a - b));
-    expect(notes.length).toBe(P.ai.reportMax);
-    for (const t of TOPICS) expect(notes.filter(n => n.topic === t.topic).length).toBeLessThanOrEqual(P.ai.topicSpeakers);
-    expect(notes.filter(n => n.topic === 'prestige')).toHaveLength(P.ai.topicSpeakers); // the big occasion fills its section
-    expect(notes.filter(n => n.topic === 'company')).toHaveLength(P.ai.topicSpeakers);
+    expect(notes.length).toBeLessThanOrEqual(P.ai.reportMax);
+    expect(new Set(notes.map(n => n.unit)).size).toBe(notes.length);
+    const big = notes.filter(n => n.kind === 'rung'), rest = notes.filter(n => n.kind !== 'rung' && n.kind !== 'held');
+    expect(big.length).toBeGreaterThan(1); // the big occasion first, several voices
+    expect(new Set(rest.map(n => n.kind)).size).toBe(rest.length);
+    expect(rest.length).toBeLessThanOrEqual((P.ai.reportSpeakers as number[])[1]!);
   });
 
   it('the facts are written out: a level-up with its skill and HP, a skill-up, no Job, a rung with its standing and the next rung (text UI: heading, facts, "Name: line")', () => {
@@ -324,7 +326,7 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
     const rung = { t: 'prestige' as const, held: 0, inUse: 0, milestone: true as const, text: '' };
     s.report!.notes = kinds(s, [rung]);
     const big = s.report!.notes.filter(n => n.kind === 'rung');
-    expect(big.length).toBe(Math.min(P.ai.bigSpeakers, P.ai.topicSpeakers));
+    expect(big.length).toBe(Math.min(P.ai.bigSpeakers, P.ai.reportMax));
     expect(big[0]!.why).toBe(`saw the company rise to a new standing, ${standingAt(6).name}, ${standingAt(6).height}`);
     expect(s.report!.notes.length).toBeLessThanOrEqual(P.ai.reportMax);
     expect(new Set(big.map(n => n.unit)).size).toBe(big.length);
@@ -334,7 +336,7 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
     expect(p.user.replace(/\bn\d+:/g, '')).not.toMatch(/\d/); // no digit in the user text but the n<k> keys
     s.base.prestige.rungs = 7;
     const step = kinds(s, [rung]).filter(n => n.kind === 'rung'); // D-0782: a step inside the same standing is a big occasion too
-    expect(step).toHaveLength(Math.min(P.ai.bigSpeakers, P.ai.topicSpeakers));
+    expect(step).toHaveLength(Math.min(P.ai.bigSpeakers, P.ai.reportMax));
     expect(step[0]!.why).toBe(`saw the company climb a step, still ${standingAt(7).name}, ${standingAt(7).height}`);
     expect(rungsPaid(s)).toBe(7);
   });

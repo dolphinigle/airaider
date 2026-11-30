@@ -1334,8 +1334,8 @@ innRows: [
     richWeeks: 4,            // D-0600
     moraleSwing: 1,          // D-0600: a Morale change this big in a week is something to talk about
     bigSpeakers: 5,          // D-0629, D-0782: on a big occasion (a death, a Prestige rung paid: a step or a new standing) up to this many mercs speak of it
-    reportMax: 12,           // D-0629, D-1180 (was 6): the most bubbles a report holds, all its topic sections together
-    topicSpeakers: 4,        // D-1180: the most bubbles one topic section of the report holds (a big occasion's included)
+    reportSpeakers: [2, 3],  // D-0320: the report's speech bubbles, two or three speakers (min, max); D-0607: the held mercs speak on top; D-1103 point 745: back
+    reportMax: 6,            // D-0629: the most bubbles a report holds (held mercs included), a big week's cap; D-1103 point 745: back from D-1180's 12
     rareStar: 4,             // D-0630: a find, a newcomer or a found relic at this star or more is rare, something to talk about
     oddsBands: [0.85, 0.6, 0.4, 0.15], // D-1156 (D-1103 point 640): a check's pass chance at or over each floor reads as dialogue's ODDS_WORDS, in order; under the last, the last word
   },

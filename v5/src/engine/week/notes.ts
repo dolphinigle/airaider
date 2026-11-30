@@ -4,7 +4,7 @@
 // (text/ai.ts reportRequest) both read it, so the reason beside the bubble is the same either way (quest/dialogue.ts reportTalk).
 // D-0607: every merc whose level-up Morale holds speaks first, on top of the others. Dialogue only: no rule, no rng (hashed).
 // D-1180 (D-1103 point 714: "Mercs should COMMENT on context"): each note sits in a topic section (TOPIC_OF), under that section's facts
-// (week/topics.ts); more mercs speak, one per merc on a thing it was part of, P.ai.topicSpeakers a section and P.ai.reportMax in all.
+// (week/topics.ts); D-1103 point 745: as many bubbles as before the sections (pickNotes), so a section may hold none or one.
 import { P } from '../params';
 import type { GameEvent, GameState, Merc, NoteKind, ReportNote, ReportTopic, Ticket, WeekReport } from '../types';
 import { hungerStatus, moraleNeed, unitStar, xpBar } from '../roster';
@@ -138,40 +138,42 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
 const ORDER: ReportTopic[] = ['level', 'skill', 'prestige', 'quest', 'work', 'needs', 'company', 'base'];
 
 /**
- * The speakers. D-0607, D-0640: at most P.ai.heldSpeakers held mercs (the closest to their next level's Morale need; the rest returned as
- * heldMore, and every held merc is a fact of the Level ups section). D-1180: then the notes, most notable first, each merc's own note
- * spoken by it and the company's news by one merc who was there (a big occasion by up to P.ai.bigSpeakers, D-0629, D-0782); first
- * every merc's most notable note, then a second note of a merc that already spoke (above the plain weeks only). A merc speaks once a
- * section, a section holds P.ai.topicSpeakers bubbles, the report P.ai.reportMax. Ties by hash. Each gets its stock line; the notes
- * come out by section (ORDER), the most notable first within it.
+ * The speakers (D-1103 point 745: "keep around the same amount of dialogue aas before the refactor change where we group them. so its
+ * fine for some boxes to ahve no or just one dialogues. as pefore some have higher priorities": D-1180's per-section picking undone, the
+ * old amount and order back). The held mercs first (D-0607; at most P.ai.heldSpeakers, the closest to their next level's Morale need,
+ * the rest returned as heldMore), then a big occasion by up to P.ai.bigSpeakers (D-0629, D-0782), then the most notable notes, two
+ * always and a third only above the plain weeks (P.ai.reportSpeakers); a unit speaks once and a kind is spoken of once; P.ai.reportMax
+ * bubbles in all. Ties by hash. Each gets its stock line; each sits in its topic section (D-1180), so a section may hold none or one.
  */
 function pickNotes(s: GameState, week: number, raw: Raw[]): { notes: ReportNote[]; heldMore: string[] } {
   const tie = (n: Raw): number => hash(`${s.seed}:${week}:${n.kind}:${n.who[0] ?? ''}:${n.why}`);
   const sorted = [...raw].sort((a, b) => NOTE_RANK[b.kind] - NOTE_RANK[a.kind] || tie(a) - tie(b));
   const topic = (n: Raw): ReportTopic => n.topic ?? TOPIC_OF[n.kind];
-  const lines = new Set<string>(), out: ReportNote[] = [], spoke = new Map<string, number>(), inTopic = new Set<string>(), perTopic = new Map<ReportTopic, number>(), got = new Map<Raw, number>();
-  const room = (n: Raw): boolean => out.length < P.ai.reportMax && (perTopic.get(topic(n)) ?? 0) < P.ai.topicSpeakers;
+  const used = new Set<string>(), kinds = new Set<NoteKind>(), lines = new Set<string>(), out: ReportNote[] = [];
   const take = (n: Raw, unit: string): void => {
-    const line = reportComment(s.seed, week, unit, n.kind, lines), t = topic(n);
-    lines.add(line); spoke.set(unit, (spoke.get(unit) ?? 0) + 1); inTopic.add(`${t}:${unit}`); perTopic.set(t, (perTopic.get(t) ?? 0) + 1); got.set(n, (got.get(n) ?? 0) + 1);
-    out.push({ unit, kind: n.kind, why: n.why, rank: NOTE_RANK[n.kind], line, topic: t });
+    const line = reportComment(s.seed, week, unit, n.kind, lines);
+    used.add(unit); lines.add(line); kinds.add(n.kind);
+    out.push({ unit, kind: n.kind, why: n.why, rank: NOTE_RANK[n.kind], line, topic: topic(n) });
   };
   const gap = (id: string): number => { const m = findMerc(s, id); return m ? moraleNeed(m, m.level + 1) - m.morale : Infinity; };
   const held = sorted.filter(n => n.kind === 'held').sort((a, b) => gap(a.who[0]!) - gap(b.who[0]!) || tie(a) - tie(b));
   for (const n of held.slice(0, P.ai.heldSpeakers)) take(n, n.who[0]!);
   const heldMore = held.slice(P.ai.heldSpeakers).map(n => n.who[0]!);
   // D-0663: a held merc past the speaker is a fact of the Level ups section and may still speak of the week's other news
-  const rest = sorted.filter(n => n.kind !== 'held');
-  for (const pass of [0, 1]) {
-    for (const n of rest) {
-      if (pass === 1 && NOTE_RANK[n.kind] <= PLAIN) continue;
-      const want = n.big ? P.ai.bigSpeakers : 1;
-      for (const unit of n.who) {
-        if ((got.get(n) ?? 0) >= want || !room(n)) break;
-        if ((spoke.get(unit) ?? 0) !== pass || inTopic.has(`${topic(n)}:${unit}`)) continue;
-        take(n, unit);
-      }
-    }
+  const [min, max] = P.ai.reportSpeakers as [number, number];
+  let others = 0;
+  const big = sorted.find(n => n.big);
+  if (big) {
+    for (const unit of big.who.filter(id => !used.has(id)).slice(0, Math.min(P.ai.bigSpeakers, P.ai.reportMax - out.length))) take(big, unit);
+    others = 1;
+  }
+  for (const n of sorted) {
+    if (out.length >= P.ai.reportMax || others >= max || (others >= min && NOTE_RANK[n.kind] <= PLAIN)) break;
+    if (n.kind === 'held' || kinds.has(n.kind)) continue;
+    const unit = n.who.find(id => !used.has(id));
+    if (!unit) continue;
+    take(n, unit);
+    others++;
   }
   const at = (n: ReportNote): number => ORDER.indexOf(n.topic ?? TOPIC_OF[n.kind]);
   return { notes: out.map((n, i) => ({ n, i })).sort((a, b) => at(a.n) - at(b.n) || a.i - b.i).map(x => x.n), heldMore };
