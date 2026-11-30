@@ -354,7 +354,7 @@ describe('D-1181: "Made by" and the lore', () => {
     const p = relicPrompt(req as never).user;
     expect(p).toContain(`A relic ${m.name} made`);
     expect(p).toContain('given up for it: Frost Cloak');
-    expect(p).toContain('work of art');
+    expect(p).toContain('First: what the piece is'); // D-1103 point 749
     // a found relic's prompt is unchanged
     expect(relicPrompt({ ...req, maker: undefined, memory: undefined, material: undefined, found: 'a bundle' } as never).user).toContain('A relic the company found');
   });

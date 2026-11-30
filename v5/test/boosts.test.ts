@@ -187,7 +187,7 @@ describe('D-0453: Research holds every purchase (choice ids ru and bo)', () => {
     expect(buys.every(c => /^ru\d+n\d+$/.test(c.id))).toBe(true);
     expect(boosts.every(c => /^bo\d+g\d+$/.test(c.id))).toBe(true);
     for (const b of ['Farm', 'Mess Hall', 'Workshop', 'Work Yard']) expect(buys.some(c => (c.cmd as { building: string }).building === b), b).toBe(true);
-    expect(boosts.map(c => (c.cmd as { good: string }).good).sort()).toEqual(['rope', 'vegetables', 'water', 'wood']); // the Workshop starts with rope (D-1103 point 330)
+    expect(boosts.map(c => (c.cmd as { good: string }).good).sort()).toEqual(['planks', 'vegetables', 'water', 'wood']); // the Workshop starts with planks (D-1103 point 752; was rope, point 330)
     for (const c of [...buys, ...boosts]) expect(step(r, c.cmd).events.filter(e => e.t === 'error'), c.id).toEqual([]);
     // the ids stay put as things are bought
     const after = step(r, boosts[0]!.cmd).state;

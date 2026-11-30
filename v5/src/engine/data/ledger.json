@@ -4507,7 +4507,7 @@
    ],
    "base": {
     "goods": [
-     "rope"
+     "planks"
     ],
     "text": ""
    },
@@ -4515,9 +4515,9 @@
    "upgrades": [
     {
      "kind": "yield",
-     "name": "planks",
+     "name": "rope",
      "tier": 1,
-     "good": "planks"
+     "good": "rope"
     },
     {
      "kind": "yield",

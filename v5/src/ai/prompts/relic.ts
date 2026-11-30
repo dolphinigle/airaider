@@ -3,7 +3,7 @@
 // is kept (padding).
 // D-1181 (D-1103 points 716-718): a relic the Reliquary's Artisan crafted names its maker, one of the maker's memories and the relic given
 // up as its material; its line is the piece's art text, as a RimWorld artwork's: what it shows and how it was made. The engine writes no
-// lore of its own, so with the AI off a crafted relic has none. D-1182 (points 719, 721): the call is told what carried from the
+// lore of its own, so with the AI off a crafted relic has none. D-1103 point 749: the line opens with what the piece is. D-1182 (points 719, 721): the call is told what carried from the
 // material (a quality), so the lore can mention it; a subtype the crafter's lean fixed (point 723) is its one kind.
 
 import type { RelicReq } from '../../engine/types';
@@ -25,7 +25,8 @@ export function relicPrompt(r: RelicReq): AiPrompt {
       '',
       `kind: the kind of piece its powers suit, one of ${list(r.kinds)}.`,
       'name: two to four words: a word for the item itself and its look.',
-      `line: two plain sentences, under thirty words in total, describing the piece as a work of art: the picture worked into it, and how ${r.maker} made it.${may ? ` For its picture, pick ${may}.` : ''} Call any person shown by name.`,
+      // D-1103 point 749: the line says first what the piece is, then the art and the making
+      `line: three plain sentences, under forty-five words in total. First: what the piece is, its look and what it is for. Second: the picture worked into it.${may ? ` For its picture, pick ${may}.` : ''} Third: how ${r.maker} made it. Name only the people named above.`,
     ].join('\n');
     return { name: 'relic', system: SYSTEM, user, schema: obj({ kind: strEnum(r.kinds.length ? r.kinds : ['thing']), name: str, line: str }) };
   }

@@ -308,6 +308,7 @@ describe('week/views: a good stopped for want of an input', () => {
     const s = clone(s0), id = takeWorker(s);
     const b = makeBuilding('Workshop', 30), rope = treeOf('Workshop').find(n => n.kind === 'yield' && n.good === 'woodenware')!; // point 330: woodenware is the recipe upgrade now, rope the starting good
     for (let n: typeof rope | undefined = rope; n; n = treeOf('Workshop').find(x => x.id === n!.parent)) b.nodes[n.id] = 1;
+    for (let n = treeOf('Workshop').find(x => x.kind === 'yield' && x.good === 'rope'); n; n = treeOf('Workshop').find(x => x.id === n!.parent)) b.nodes[n.id] = 1; // D-1103 point 752: rope is a yield upgrade now
     b.tiles = ['rope', 'woodenware', 'woodenware']; b.targets = { rope: 5 }; b.jobs[0]!.workers = [id];
     s.base.buildings.Workshop = b;
     s.stock.wood = 500; s.stock.flax = 0; s.stock.rope = 0; s.stock.woodenware = 1;

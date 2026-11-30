@@ -36,7 +36,7 @@ describe('recipe materials beside the buys that open them (D-1103 point 318)', (
     expect(recipeText(recipeViews('Pasture', ['milk']))).toBe('from vegetables or grain'); // gathered, but fed: it has inputs
     expect(recipeViews('Farm', ['vegetables'])).toEqual([]);
     expect(recipeText([])).toBe('');
-    expect(nodeRecipes('Workshop', 'build')).toEqual([{ good: 'rope', from: [['flax']] }]); // starts with rope (point 330)
+    expect(nodeRecipes('Workshop', 'build')).toEqual([{ good: 'planks', from: [['wood']] }]); // starts with planks (point 752; was rope, point 330)
     expect(nodeRecipes('Farm', 'build')).toEqual([]);        // gathered from nothing
     expect(nodeRecipes('Bathhouse', 'build')).toEqual([]);   // not production: its goods are drawn, not made
     for (const name of ['Kitchen', 'Smithy', 'Tailor', 'Farm', 'Mine']) for (const n of treeOf(name).filter(x => x.kind === 'yield')) {
@@ -54,16 +54,16 @@ describe('recipe materials beside the buys that open them (D-1103 point 318)', (
     expect(bread.recipeLine).toBe('from grain + eggs');
     expect(kitchen.filter(n => n.branch === 'step').every(n => n.recipeLine === '')).toBe(true);
     const ws = treeNodes(buildingTree(s, 'Workshop'));
-    for (const k of ['research', 'build']) expect(ws.find(n => n.key === k)!.recipeLine, k).toBe('rope from flax');
+    for (const k of ['research', 'build']) expect(ws.find(n => n.key === k)!.recipeLine, k).toBe('planks from wood');
     expect(treeNodes(buildingTree(s, 'Farm')).every(n => n.recipeLine === '' || n.key.startsWith('yield:'))).toBe(true);
     const card = researchMap(s).flatMap(l => l.cards).find(c => c.building === 'Workshop')!;
-    expect(card.recipeLine).toBe('rope from flax');
+    expect(card.recipeLine).toBe('planks from wood');
   });
 
   it('the text UI says them too: the listed research and buy choices, the tree lines', () => {
     const s = base(), cs = choices(s);
     const rs = cs.find(c => c.cmd.t === 'research' && c.cmd.building === 'Workshop');
-    expect(rs?.label).toContain('makes rope from flax');
+    expect(rs?.label).toContain('makes planks from wood');
     const buys = cs.filter(c => c.cmd.t === 'buy' && c.cmd.building === 'Kitchen' && c.cmd.node.startsWith('yield:'));
     expect(buys.length).toBeGreaterThan(0);
     for (const c of buys) {

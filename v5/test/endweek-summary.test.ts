@@ -42,6 +42,7 @@ describe('End week summary (D-0628)', () => {
   it('D-1143: SHORT only when the week runs out of the good after its work; a good the work covers is never SHORT', () => {
     const s = fixture(), yard = s.base.buildings['Work Yard']!;
     yard.tiles = yard.tiles.map(() => 'wood');
+    delete s.base.buildings.Workshop; // D-1103 point 752: its planks would draw the wood
     s.stock.wood = 0.6; // under the week's Hygiene at the start: the plan's stock check names it, the week's work covers it
     const w = endWeekSummary(s), e = previewWeek(s), wood = w.goods.find(g => g.good === 'wood')!;
     expect(weekPlan(s).warnings.some(x => x.kind === 'short' && x.goods?.some(g => g.good === 'wood'))).toBe(true);
