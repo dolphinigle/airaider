@@ -326,7 +326,7 @@ describe('mercs.md checklist: relics', () => {
   it('M21/L17: relics, thralls and non-recruit Unknowns sell any time, even in debt; recruit Strangers never', () => {
     const t = game();
     t.gold = -50;
-    t.roster.relics.push(relic());
+    t.roster.relics.push(relic({ value: 30 }), relic({ id: 'r901', value: 0 })); // D-1103 point 735: a relic of no Value finds no buyer
     t.roster.thralls.push(newMerc(t, { thrall: true }));
     t.roster.tickets.push(newTicket(t, 'relic', 1, 1, 'quest'), newTicket(t, 'recruit', 1, 1, 'inn'));
     const sell = sellables(t);
@@ -334,6 +334,7 @@ describe('mercs.md checklist: relics', () => {
     for (const x of sell) expect(sellThing(t, x.kind, x.id, [])).toBe(true);
     expect(t.gold).toBe(-50 + sell.reduce((a, x) => a + x.price, 0));
     expect(t.roster.tickets.map(x => x.kind)).toEqual(['recruit']);
+    expect(t.roster.relics.map(x => x.id)).toEqual(['r901']);
     expect(sellThing(t, 'ticket', t.roster.tickets[0]!.id, [])).toBe(false);
   });
   it('D-1094 points 11, 13: a revealed captive is worth its star\'s line + its skills\' XP and sells at half; a thrall the same', async () => {

@@ -129,8 +129,12 @@ export function prizeRelic(s: GameState, star: number, level: number, prefer?: r
 export const relicLine = (r: Relic): string =>
   `${r.type}${r.subtype ? ` (${r.subtype})` : ''}, ${valueText(r)}; ${r.qualities.map(qualityText).join(', ')}`;
 
-/** relics.md section 5 (D-1096 points 10, 29): what the Market pays for a relic: its price (star line + value) x P.captives.marketCut. */
-export const marketPrice = (x: { star: number; value: number }): number => Math.round(thingPrice(x) * P.captives.marketCut);
+/**
+ * relics.md section 5 (D-1096 points 10, 29): what the Market pays for a relic: its price (star line + value) x P.captives.marketCut.
+ * D-1103 point 735: a relic of no Value (the Reliquary's, D-1179 "MINIMAL VALUE", "not a reliable way to farm gold") finds no buyer: 0,
+ * so it never sells (its star line alone sold a 2★ for 17 gold, near an easy quest's whole reward at Lv 1).
+ */
+export const marketPrice = (x: { star: number; value: number }): number => x.value <= 0 ? 0 : Math.round(thingPrice(x) * P.captives.marketCut);
 
 // ------------------------------------------------------------ the Relic menu (D-1179; relics.md section 4)
 

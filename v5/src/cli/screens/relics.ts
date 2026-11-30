@@ -34,7 +34,7 @@ export const RELICS: Render = s => {
     ...(stock.length ? stock.flatMap(r => [`  ${r.name} ${starText(r.star)} (${relicSummary(r)})${r.id === mat?.id ? ' · IN THE MATERIAL SLOT' : ''}`, ...lore(r, '    ')]) : ['  (empty)']),
     // D-1181 (D-1103 point 717): the Reliquary's material slot, from its tier 2 (rmt<n> puts a stock relic in it, rmtx empties it)
     `${RELIQUARY} craft:`, ...craftLines(s).map(l => `  ${l}`),
-    ...(materialOpen(s) && stock.length ? ['  (rmt<n> sacrifices a stock relic as the material; rmtx empties the slot; a held relic is taken off first)'] : []),
+    ...(materialOpen(s) && stock.length ? [`  (the material slot is set on the ${RELIQUARY}: show the ${RELIQUARY}, then rmt<n> / rmtx)`] : []),
     ...(tickets.length ? [`Relic Unknowns (${tickets.length}; rid<n> reveals one):`, ...tickets.map(t => `  ${t.text} · leans: ${leansText(t.leans)}${t.made?.material ? ` · ${ticketCarryText(t)}` : ''}`)] : []),
   ];
 };

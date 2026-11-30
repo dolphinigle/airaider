@@ -41,6 +41,9 @@
 @keyframes pc-sweep { from { background-position: 130% 0; } to { background-position: -130% 0; } }
 .gstar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--s2); min-height: 38px; }
 .gname { font: 700 var(--t-md) var(--display); color: var(--dark-ink); }
+.pc-lore { margin: var(--s1) 0 0; max-width: 34ch; justify-self: center; font: italic 400 var(--t-sm)/1.4 var(--body); color: var(--dark-ink); text-align: center; animation: pc-lore-in .6s ease-out both; }
+.pc-by { font-style: normal; color: var(--dark-muted); }
+@keyframes pc-lore-in { from { opacity: 0; } to { opacity: 1; } }
 .pc-gone { margin: 0; color: var(--dark-muted); }
 .divl { justify-self: stretch; display: flex; align-items: center; gap: var(--s2); color: var(--dark-muted); font-size: var(--t-xs); }
 .divl::before, .divl::after { content: ""; flex: 1; border-top: 1px solid var(--edge); }

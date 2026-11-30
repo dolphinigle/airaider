@@ -10,8 +10,8 @@
 //   to where it landed ('▲ above the floor!'), free rolls and traits pop onto the card, a relic's qualities and Type; Next,
 //   Auto, Skip. Each step's words are its pip's tip (the CLI prints them).
 
-import { useEffect, useMemo, useRef, useState } from 'react';
-import type { GameEvent, GameState, LeanResult } from '../engine/types';
+import { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
+import type { GameEvent, GameState, LeanResult, Relic } from '../engine/types';
 import type { PullCard, RevealStep } from '../engine/index';
 import { BASE_GLYPH, leanIcon, leanShape, leanTip, pullCards, pullKindName, pullMetNote, pullOrder, pullRarity, pullSummary, revealSteps } from '../engine/index';
 import { HitMark, Icon, IconKey, LeanChip, LeanChips, QualityStar, SkillStar, StarRow, TicketStar, TraitIcon, starNum, tipProps } from './icons';
@@ -49,6 +49,15 @@ function Back({ c, hide }: { c: PullCard; hide?: boolean }) {
   );
 }
 
+/** D-1103 point 734: the revealed relic as it stands now, so its lore shows here too (the AI writes it after the reveal; the card fills in). */
+const RelicNow = createContext<(ref: string) => Relic | undefined>(() => undefined);
+/** A relic's lore (the AI's) and its crafter, under its qualities; nothing until the lore is written (none with the AI off). */
+function Lore({ c }: { c: PullCard }) {
+  const r = useContext(RelicNow)(c.ref);
+  if (!r || !r.text) return null;
+  return <p className="pc-lore" data-testid="pull-lore">{r.text}{r.made ? <span className="pc-by"> · made by {r.made.name}</span> : null}</p>;
+}
+
 /** What came out: a unit's star (display only), name, skills and who they are; a relic's star, name, Type and qualities. */
 function Got({ c }: { c: PullCard }) {
   if (!c.found) return <p className="pc-gone" {...tipProps([c.result])}>{c.name || '…'}</p>;
@@ -60,6 +69,7 @@ function Got({ c }: { c: PullCard }) {
       <div className="gname">{BASE_GLYPH} {c.name}</div>
       {c.type && <div className="note small">{c.type}</div>}
       <div className="sks">{c.qualities.map((q, i) => <QualityStar key={i} group={q.group} value={q.value} star={q.star} lean={q.lean} />)}</div>
+      <Lore c={c} />
     </>
   );
   return (
@@ -231,6 +241,7 @@ function CarefulCard({ c, steps, n }: { c: PullCard; steps: RevealStep[]; n: num
         {!mat && skills.length > 0 && <div className="sks">{skills.map(k => <span key={k.name} className="pop"><SkillStar name={k.name} star={k.star} battle={k.battle} lean={k.lean} /></span>)}</div>}
         {!mat && (who || final) && c.traits.length > 0 && <div className="sks">{c.traits.map(t => <span key={t.name} className="pop"><TraitIcon kind={t.kind} name={t.name} lean={t.lean} /></span>)}</div>}
         {mat && (free || final) && c.qualities.length > 0 && <div className="sks">{c.qualities.map((q, i) => <span key={i} className="pop"><QualityStar group={q.group} value={q.value} star={q.star} lean={q.lean} /></span>)}</div>}
+        {mat && final && <Lore c={c} />}
       </div>
     </div>
   );
@@ -274,7 +285,9 @@ export function PullScreen({ s, events, onClose }: { s: GameState; events: GameE
   if (!cards.length) return null;
   return (
     <div className="pullov on-dark dk" role="dialog" aria-modal="true" aria-label={cards.length > 1 ? 'Pull result' : 'Careful reveal'} data-testid="pull">
-      <div className="stage">{cards.length > 1 ? <MultiPull cards={cards} onClose={onClose} note={note} /> : <Careful card={cards[0]!} onClose={onClose} note={note} />}</div>
+      <RelicNow.Provider value={ref => s.roster.relics.find(x => x.id === ref)}>
+        <div className="stage">{cards.length > 1 ? <MultiPull cards={cards} onClose={onClose} note={note} /> : <Careful card={cards[0]!} onClose={onClose} note={note} />}</div>
+      </RelicNow.Provider>
     </div>
   );
 }

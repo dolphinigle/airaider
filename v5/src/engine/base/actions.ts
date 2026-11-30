@@ -560,9 +560,9 @@ export function relicChoices(s: GameState): Choice[] {
     if (own) out.push(takeOff(own.id, own.name, u.name));
   }
   const price = new Map(sellables(s).filter(x => x.kind === 'relic').map(x => [x.id, x.price]));
-  for (const r of s.roster.relics) out.push({ id: `rsl${idNum(r.id)}`, label: `Sell ${r.name} ${r.star}★ for ${price.get(r.id) ?? marketPrice(r)} gold${r.holder ? ` (held by ${holderOf(s, r)?.name ?? '?'}: it comes off)` : ''}`, group: 'relic', cmd: { t: 'sell', kind: 'relic', id: r.id }, preview: { gold: price.get(r.id) ?? marketPrice(r) } });
+  for (const r of s.roster.relics.filter(x => price.has(x.id))) out.push({ id: `rsl${idNum(r.id)}`, label: `Sell ${r.name} ${r.star}★ for ${price.get(r.id) ?? marketPrice(r)} gold${r.holder ? ` (held by ${holderOf(s, r)?.name ?? '?'}: it comes off)` : ''}`, group: 'relic', cmd: { t: 'sell', kind: 'relic', id: r.id }, preview: { gold: price.get(r.id) ?? marketPrice(r) } });
   for (const t of s.roster.tickets.filter(x => x.kind === 'relic')) out.push({ id: `rid${idNum(t.id)}`, label: `Reveal ${t.text}`, group: 'relic', cmd: { t: 'reveal', ticket: t.id } });
-  out.push(...materialChoices(s)); // D-1181: the material slot, here too
+  // D-1103 point 733: the material slot is picked on the Reliquary only (base choices), not here
   return out;
 }
 

@@ -7,14 +7,14 @@
 // (green the right Type, orange dashed the wrong one at half), writes each tile's ⚡ power and its change against the unit's relic now
 // (⚡ +2.3) and lights the quality icons that land; Give / Swap in is on the tile (rgv). Dragging a tile onto a socket gives it (the
 // screen walks the listed rpu then rgv choices, and back); while a tile is dragged every socket shows that relic's change on its unit.
-// With no unit picked a tile carries Sell (rsl) and ♻️ Sacrifice (rmt: into the Reliquary's material slot from its tier 2; a tile also
-// drops on that slot), and its best unit. A give pops the socket. D-1181: Made by with the crafter's face, the lore (the AI's); D-1182:
-// ♻️ marks what carried from the material, and the slot writes what may carry. Every number is the engine's; none is hover-only.
+// With no unit picked a tile carries Sell (rsl) and its best unit; the Reliquary's material is picked on the Reliquary (D-1103 point 733),
+// the tile in it marked. A give pops the socket. D-1181: Made by with the crafter's face, the lore (the AI's); D-1182:
+// ♻️ marks what carried from the material. Every number is the engine's; none is hover-only.
 
 import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
 import type { Choice, GameEvent, GameState, Merc, Quality, Relic, Ticket } from '../../engine/types';
 import { RELIC_TYPES } from '../../engine/data';
-import { P, TYPE_GLYPH, carryText, choices, craftPlan, materialOpen, relicFor, relicHolders, relicMenuState, relicOf, relicsFor, reliquaryMaterial, thrallRelicsOpen, ticketCarryText } from '../../engine/index';
+import { TYPE_GLYPH, choices, relicFor, relicHolders, relicMenuState, relicOf, relicsFor, reliquaryMaterial, thrallRelicsOpen, ticketCarryText } from '../../engine/index';
 import { TypeIcon } from '../TypeIcon';
 import { LeanChips, StarRow, ValueChip, starNum } from '../icons';
 import { ChoiceBtn, Face } from '../ui';
@@ -38,15 +38,15 @@ const sameQ = (a: Quality | undefined, b: Quality): boolean => !!a && a.group ==
 
 /** A drag of a relic tile (pointer events on the window, as the tray's drag: a press moved past 6 px; a release over a socket drops). */
 interface RelicDrag { relic: string; over: string | null }
-function dropAt(x: number, y: number): { kind: 'unit'; unit: string } | { kind: 'mat' } | null {
+function dropAt(x: number, y: number): { kind: 'unit'; unit: string } | null {
   for (const e of document.elementsFromPoint(x, y) as HTMLElement[]) {
     const el = e.closest<HTMLElement>('[data-rdrop]');
-    if (el) return el.dataset.rdrop === 'mat' ? { kind: 'mat' } : { kind: 'unit', unit: el.dataset.u ?? '' };
+    if (el) return { kind: 'unit', unit: el.dataset.u ?? '' };
     if (e.closest('.k-layer')) break;
   }
   return null;
 }
-const dropKey = (d: ReturnType<typeof dropAt>): string | null => (!d ? null : d.kind === 'mat' ? 'mat' : `u:${d.unit}`);
+const dropKey = (d: ReturnType<typeof dropAt>): string | null => (!d ? null : `u:${d.unit}`);
 
 /** A relic's picture (E-0417): its subtype's, with its Type's icon as a small badge in the corner (the Type decides the fit); a subtype
  *  with no picture draws its Type's, with no badge. */
@@ -134,28 +134,9 @@ function RelicTile({ s, r, f, best, own, matNow, dragging, grab, children }: {
       <MadeBy s={s} r={r} />
       {r.made && r.text && <p className="rl-lore" data-testid="relic-lore">{r.text}</p>}
       {(f?.holder || (!f && r.holder)) && <p className="rl-heldby note small">held by {(f?.holder ?? unitOf(s, r.holder!))?.name}{f?.works ? ` · ⏳ works from week ${f.works}` : ''}</p>}
-      {matNow && <p className="rl-matnow" data-testid="relic-is-material">♻️ In the material slot</p>}
+      {matNow && <p className="rl-matnow" data-testid="relic-is-material">♻️ The Reliquary&apos;s material (change it on the Reliquary)</p>}
       {children && <div className="rl-btns" onPointerDown={e => e.stopPropagation()}>{children}</div>}
     </article>
-  );
-}
-
-/** The Reliquary's material slot (D-1181, its tier 2): a socket a stock tile drops on; what may carry (D-1182). */
-function MaterialSlot({ s, cs, send, drag }: { s: GameState; cs: Choice[]; send: Send; drag: Relic | null }) {
-  const mat = reliquaryMaterial(s), plan = craftPlan(s), keep = byId(cs, 'rmtx');
-  if (!materialOpen(s)) return <div className="rl-matslot off" data-testid="relic-material-slot"><span className="rl-matsock">♻️</span><span className="note">Material slot: opens at the Reliquary&apos;s tier {P.relic.materialTier}.</span></div>;
-  const can = !!drag && !drag.holder;
-  return (
-    <div className={`rl-matslot${can ? ' drop-fit' : ''}`} data-testid="relic-material-slot" data-rdrop="mat">
-      <span className={`rl-matsock${mat ? ' full' : ''}`}>{mat ? <RelicPic r={mat} className="rl-sockic" /> : '♻️'}</span>
-      <span className="rl-matinfo">
-        <b>Reliquary material</b>
-        {mat ? <><span className="rl-matname">{mat.name} <StarRow n={mat.star} size="xs" tip={false} /> <ValueChip value={mat.value} /></span>
-          {plan.carry && <span className="rl-carryline" data-testid="material-carry">{carryText(plan.carry)}; it is gone at End week if the Artisan works.</span>}</>
-          : <span className="note small">Empty. Drop a stock relic here (or press ♻️ Sacrifice): the Reliquary&apos;s next relic takes its value, and maybe a quality or its Type.</span>}
-      </span>
-      {mat && keep && <span onPointerDown={e => e.stopPropagation()}><ChoiceBtn c={keep} send={send} kind="small">Keep it</ChoiceBtn></span>}
-    </div>
   );
 }
 
@@ -203,12 +184,6 @@ export function Relics({ s, cs, send, act, toast }: ScreenProps) {
     else { ev = walk([...(picked ? ['rpux'] : []), `rpu${idn(unit)}`, `rgv${idn(relic)}`]); back(); }
     if (ev) { sfx('drop'); toast(ev); setPop({ unit, n: Date.now() }); } else toast([{ t: 'error', text: 'That relic cannot be given now.' }]);
   };
-  /** Sacrifice a stock relic into the material slot (rmt, listed with no unit picked). */
-  const sacrifice = (relic: string): void => {
-    const ev = walk([...(picked ? ['rpux'] : []), `rmt${idn(relic)}`]);
-    if (picked) walk([`rpu${idn(picked.id)}`]);
-    if (ev) { sfx('drop'); toast(ev); } else toast([{ t: 'error', text: 'Only a stock relic can be the material (the slot opens at the Reliquary\'s tier 2).' }]);
-  };
   const pick = (u: Merc): void => {
     const c = picked?.id === u.id ? byId(cs, 'rpux') : num(cs, 'rpu', u.id);
     if (c) { send(c); return; }
@@ -238,7 +213,6 @@ export function Relics({ s, cs, send, act, toast }: ScreenProps) {
       setTimeout(() => window.removeEventListener('click', swallow, { capture: true }), 350);
       const at = ev.type === 'pointerup' ? dropAt(ev.clientX, ev.clientY) : null;
       if (at?.kind === 'unit') giveTo(relic, at.unit);
-      else if (at?.kind === 'mat') sacrifice(relic);
     };
     window.addEventListener('pointermove', move); window.addEventListener('pointerup', end); window.addEventListener('pointercancel', end);
   };
@@ -295,23 +269,20 @@ export function Relics({ s, cs, send, act, toast }: ScreenProps) {
 
         <div className="rl-shelf" data-testid={picked ? 'relic-offers' : 'relic-stock'}>
           {shelf.map(({ r, f }) => {
-            const isMat = mat?.id === r.id, sell = num(cs, 'rsl', r.id), sac = num(cs, 'rmt', r.id), give = picked ? num(cs, 'rgv', r.id) : undefined;
+            const isMat = mat?.id === r.id, sell = num(cs, 'rsl', r.id), give = picked ? num(cs, 'rgv', r.id) : undefined;
             const price = (sell?.preview as { gold?: number } | undefined)?.gold;
             return (
               <RelicTile key={r.id} s={s} r={r} f={f} best={picked ? null : bestOf(r)} own={ownPow} matNow={isMat} dragging={drag?.relic === r.id} grab={grab(r.id)}>
                 {give && <ChoiceBtn c={give} send={send} kind="small go" why="Not listed now">{own ? 'Swap in' : 'Give'}</ChoiceBtn>}
-                {!picked && sac && <ChoiceBtn c={sac} send={send} kind="small">♻️ Sacrifice</ChoiceBtn>}
-                {!picked && isMat && <ChoiceBtn c={byId(cs, 'rmtx')} send={send} kind="small">Keep it</ChoiceBtn>}
-                {!picked && <ChoiceBtn c={sell} send={send} kind="small" why="Not listed now">Sell 🪙{price ?? ''}</ChoiceBtn>}
+                {!picked && <ChoiceBtn c={sell} send={send} kind="small" why={r.value <= 0 ? 'No Value: no buyer' : 'Not listed now'}>Sell 🪙{price ?? ''}</ChoiceBtn>}
               </RelicTile>
             );
           })}
           {!shelf.length && <p className="note">{picked ? 'No other relic: quests, the ladder and the Reliquary bring relic Unknowns.' : pool.length ? 'No relic of that Type.' : 'Every relic is held.'}</p>}
         </div>
 
-        {!picked && <div className="rl-lower">
-          <MaterialSlot s={s} cs={cs} send={send} drag={dragRelic} />
-          {tickets.length > 0 && <div className="rl-unknowns"><h4 className="rl-h">Relic Unknowns</h4><div className="rl-shelf">{tickets.map(t => <UnknownTile key={t.id} t={t} c={num(cs, 'rid', t.id)} send={send} />)}</div></div>}
+        {!picked && tickets.length > 0 && <div className="rl-lower">
+          {<div className="rl-unknowns"><h4 className="rl-h">Relic Unknowns</h4><div className="rl-shelf">{tickets.map(t => <UnknownTile key={t.id} t={t} c={num(cs, 'rid', t.id)} send={send} />)}</div></div>}
         </div>}
       </>}
       {dragRelic && <div className="dragghost rl-ghost" ref={ghost} style={{ transform: `translate(${pos.current.x}px, ${pos.current.y}px)` }} aria-hidden><TypeIcon type={dragRelic.type} subtype={dragRelic.subtype} className="rl-artic" /></div>}
