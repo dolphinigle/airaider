@@ -1,0 +1,290 @@
+<title>Character Names Proposal</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday design review for one designer, a little gamified
+   IDEA a mercenary company's muster roll: every name is a card the engine deals
+   PICTURE one large name card, its three parts labelled with where each comes from, dealt live
+   COLOUR white ground, oxblood banner field, brass for earned epithets, slate for notes; night: dark brown-black
+   TYPE Cinzel for names on cards + Inter for text
+   LAYOUT laptop: banner with title left, name card right; phone: title, card, button */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15110f);--ink:light-dark(#1d1a1c,#f1ebe4);--soft:light-dark(#5d5559,#b9aea6);--band:light-dark(#7a1f2b,#4a1219);--band-ink:#fbf3ea;--card:light-dark(#fbf7f2,#221b18);--edge:light-dark(#e3d9cf,#3a302b);--brass:light-dark(#8a5d10,#e0b45a);--brass-bg:light-dark(#f6ead2,#3a2c12);--slate:light-dark(#3d5a6b,#9cc0d3);--ok:light-dark(#2f6b3a,#8fd19c)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--band);color:var(--band-ink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.6rem)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+h1{font:800 clamp(32px,4.4vw,50px)/1.05 Inter,sans-serif;letter-spacing:-.02em;margin:0 0 14px}
+.lede{font-size:17px;max-width:34em;margin:0 0 12px;opacity:.95}
+.small{font-size:14px;opacity:.85;margin:0}
+.nc{background:var(--card);color:var(--ink);border-radius:14px;padding:22px 22px 18px;box-shadow:0 2px 0 rgba(0,0,0,.25)}
+.nc-top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap;font-size:14px;color:var(--soft)}
+.nm{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:flex-end;margin:14px 0 4px}
+.part{display:flex;flex-direction:column}
+.part b{font:800 clamp(30px,4.6vw,48px)/1 Cinzel,serif;letter-spacing:.01em}
+.part.ep b{color:var(--brass);font-weight:600;font-size:clamp(20px,2.8vw,28px)}
+.part span{font-size:13px;color:var(--soft);border-top:2px solid var(--edge);margin-top:8px;padding-top:4px}
+.part.ep span{border-color:var(--brass)}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px;font-size:14px}
+.why div{background:var(--bg);border:1px solid var(--edge);border-radius:8px;padding:8px 10px}
+.why strong{display:block;font-size:13px;color:var(--soft);font-weight:600}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+button,select{font:600 15px Inter,sans-serif;min-height:44px;border-radius:8px;border:1px solid var(--edge);background:var(--bg);color:var(--ink);padding:0 14px;cursor:pointer}
+button.go{background:var(--band);color:var(--band-ink);border-color:var(--band)}
+button:hover{filter:brightness(1.08)}
+button:focus-visible,select:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+h2{font:800 clamp(24px,3vw,32px)/1.1 Inter,sans-serif;letter-spacing:-.02em;margin:0 0 8px}
+.sub{color:var(--soft);margin:0 0 22px;max-width:46em}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.rules li{border-top:3px solid var(--band);padding-top:10px}
+.rules b{display:block;font-size:17px;margin-bottom:2px}
+.races{display:grid;grid-template-columns:repeat(auto-fill,minmax(19em,1fr));gap:14px}
+.rc{background:var(--card);border:1px solid var(--edge);border-radius:12px;padding:16px}
+.rc h3{margin:0;font:800 20px/1.2 Cinzel,serif}
+.rc .snd{font-size:14px;color:var(--soft);margin:4px 0 10px}
+.rc dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 10px;font-size:15px}
+.rc dt{font-size:13px;color:var(--soft);padding-top:2px}
+.rc dd{margin:0}
+.strand{font-size:12px;color:var(--slate);font-weight:600}
+.deal{margin-top:12px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.deal output{font:800 18px Cinzel,serif}
+.deal button{min-height:40px;font-size:14px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--soft);font-weight:600;border-bottom:2px solid var(--edge);padding:8px 10px}
+td{border-bottom:1px solid var(--edge);padding:9px 10px;vertical-align:top}
+.ep-w{color:var(--brass);font-weight:600}
+.tier{white-space:nowrap;font-size:13px;font-weight:600;border-radius:99px;padding:2px 9px;background:var(--brass-bg);color:var(--brass)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
+.box{background:var(--card);border:1px solid var(--edge);border-radius:12px;padding:16px 18px}
+.box h3{margin:0 0 6px;font-size:18px}
+.box p{margin:0 0 8px}
+.ex{font:600 16px Cinzel,serif}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(17em,1fr));gap:12px}
+.g{border:1px solid var(--edge);border-radius:10px;padding:12px 14px}
+.g h3{margin:0 0 4px;font-size:16px}
+.g p{margin:0;font-size:14px}
+.g .up{color:var(--ok)}
+.g .dn{color:var(--soft)}
+.g.lead{border:2px solid var(--band)}
+.q{counter-reset:q;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.q li{background:var(--card);border:1px solid var(--edge);border-left:5px solid var(--band);border-radius:8px;padding:12px 16px}
+.q b{font-size:17px}
+.rec{display:block;margin-top:4px;color:var(--ok);font-weight:600;font-size:15px}
+.alt{display:block;color:var(--soft);font-size:14px}
+.foot{color:var(--soft);font-size:14px}
+@media(max-width:860px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--edge)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--soft);font-size:12px;flex:none}.why{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Names come from the engine, never the AI</h1>
+      <p class="lede">Every person gets a whole name dealt from lists we write: a given name by race and gender, a family name that means family, and later an epithet the merc earns. The AI is handed names. It never makes one up.</p>
+      <p class="small">E-0418 · FT-053 · built on Fort of Chains, with the best of 14 other games. A proposal for your review: samples here are drafts.</p>
+    </div>
+    <div class="nc" aria-live="polite">
+      <div class="nc-top"><span id="who">Northern human woman</span><span id="strand">Nordic strand</span></div>
+      <div class="nm">
+        <div class="part"><b id="g">Sigrid</b><span>given name</span></div>
+        <div class="part"><b id="f">Halden</b><span>family name</span></div>
+        <div class="part ep"><b id="e">the Unbroken</b><span>epithet, earned</span></div>
+      </div>
+      <div class="why">
+        <div><strong>Given</strong><span id="wg">From the Northern women's list. Never repeats in a game.</span></div>
+        <div><strong>Family</strong><span id="wf">From the same strand. Shared only by kin.</span></div>
+        <div><strong>Epithet</strong><span id="we">Came back from three wounds.</span></div>
+      </div>
+      <div class="ctl">
+        <label for="race" hidden>Race</label>
+        <select id="race"><option value="any">Any race</option></select>
+        <button class="go" id="dealBtn" type="button">Deal a new recruit</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>The system in seven rules</h2>
+    <p class="sub">One name table, one epithet table, one boss table. Nothing else is new.</p>
+    <ul class="rules">
+      <li><b>Whole names, dealt</b>A given name by race and gender, a family name by race. Whole names from lists, never pieces joined (your v3 ruling: joins read like "Branbert").</li>
+      <li><b>Each human race keeps its strands</b>A Northern name is Nordic or Slavic all through, never "Ivan Lund". Eastern is Japanese, Chinese or Korean. The given name always comes first.</li>
+      <li><b>Never the same given name twice</b>No two people in one game share a given name: mercs, thralls, captives, envoys, kin, bosses, the dead and the sold. Two "Erik"s in one chronicle is a bug.</li>
+      <li><b>A shared family name means kin</b>Only relatives share one. A stranger never gets a family name someone in the company already holds.</li>
+      <li><b>Earned epithets</b>One at most per unit, from the chronicle by one table. A rarer one replaces a commoner one.</li>
+      <li><b>Shown short</b>The given name everywhere (fights, tray, reports, dialogue). The full name on the card. The epithet on the card and at big moments: "Bryn the Unbroken".</li>
+      <li><b>The player may rename anyone</b>Given name, family name and epithet, on the card. Old lines read with the new name.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Nine voices</h2>
+    <p class="sub">Eight drafts of each list, so you can judge the sound. The real lists hold about 150 given names per race and gender and about 80 family names per race. Human names come from real name lists. The five other races' lists are written for us, never lifted from another game.</p>
+    <div class="races" id="races"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Epithets are earned from the chronicle</h2>
+    <p class="sub">The chronicle already writes what each unit did (joined, wounded, healed, boss beaten, star up, freed). One table turns a pattern of entries into a word. When one fires, the week report says it once: "The company has started calling Bryn the Unbroken." The card shows it, with the reason under it. Flavor only: no bonus.</p>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>When it fires</th><th>Rarity</th><th>Words dealt</th></tr></thead>
+        <tbody id="eps"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Everyone else with a name</h2>
+    <p class="sub">The same lists, dealt the same way. Nothing here is named by the AI.</p>
+    <div class="two">
+      <div class="box">
+        <h3>Bosses</h3>
+        <p>Name + "the" + title. A people-type boss (Bandits, Soldiers, Cultists, Tribesmen, Inquisitors, Ensorcelled thralls) takes a given name from a race's list. A monster boss takes one from its family group's monster list (about 20 each, 8 groups). The title comes from today's 24 boss words plus a few per enemy type.</p>
+        <p class="ex">Grosh the Jailer · Livia the Warden · Vexis the Widow · Ashkaroth the Tyrant · Skarra the Queen</p>
+        <p>A boss that beats the squad could come back with its name kept and a mark of the win: "Vexis the Widow, who broke Bryn's squad" (your nemesis idea, point 479).</p>
+      </div>
+      <div class="box">
+        <h3>Plain foes</h3>
+        <p>No personal names: nobody reads them one by one. Each enemy type and archetype gets one species name, written with its enemy concept ("Bone Hound"). Until it is written, the type and archetype: "Skeleton Sniper".</p>
+        <h3 style="margin-top:14px">Envoys and leaders</h3>
+        <p>One envoy per faction per game, the same face every time, named from the faction's race. Each leader gets a name once per game: "Jarl Halvard", "Keoni, Prince of the Isles".</p>
+      </div>
+      <div class="box">
+        <h3>Captives and thralls</h3>
+        <p>Named like any recruit, by race and gender, when first met. A thrall keeps its name. A captive won over keeps its name and can earn "the Unchained". The player may rename them, as anyone.</p>
+      </div>
+      <div class="box">
+        <h3>Kin</h3>
+        <p>Relatives off screen get a given name from their race's list and the family's name, as today. A newcomer who joins a family takes its name.</p>
+        <h3 style="margin-top:14px">What the AI gets</h3>
+        <p>Every call is handed the names of the people in it, with epithets. The recruit card no longer has a name to write: "Their name: Sigrid Halden." Any other person in a line is a role ("a miller", "the widow"). A reply that names someone it was not handed is dropped for the stock line.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>How often a name comes back</h2>
+    <div class="two">
+      <div>
+        <p>A long game meets about 450 named people: recruits seen, captives, kin, envoys, people-type bosses. Split over nine races and two genders, that is about 25 to 40 people per list. With 150 names a list, a game uses about a quarter of each list, and never the same given name twice.</p>
+        <p>Across games, any one name turns up in about one game in four. Family names repeat more, by design: about 80 per race, and a company holds a handful of each race, so a clash with a non-relative is easy to avoid.</p>
+      </div>
+      <div class="box">
+        <h3>The filters every list passes</h3>
+        <p>From v3's pools and your rulings. A name: is one word, at most 9 letters (family 11); reads its gender to an English reader; is not famous (no Ragnar, Legolas, Thrall, Saphira); is not modern (no Bob, Olivia); has no English word in it that reads wrong; starts with at most two consonants; carries no religious cue. Strands never mix inside one name.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>What 15 games do</h2>
+    <p class="sub">Fort of Chains was read in its source; the rest from wikis, press and play. Full notes and sources in the E-0418 record.</p>
+    <div class="games" id="games"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>For you to decide</h2>
+    <p class="sub">Five core questions, each with my recommendation. Everything else on this page is my detail, to fix in play.</p>
+    <ol class="q">
+      <li><b>1. Foes and bosses named by the engine too?</b> Point 136 has the AI name the whole set of foes, and point 273 says boss titles are stand-ins the AI replaces.<span class="rec">Recommend yes: bosses from the boss table, plain foes a species name per concept. It replaces the AI naming in points 136 and 273.</span><span class="alt">Otherwise: the engine names people, the AI keeps naming foes and bosses.</span></li>
+      <li><b>2. Epithets earned from the chronicle, one at a time, flavor only?</b><span class="rec">Recommend yes, flavor only, like CK3 and Shadow of Mordor.</span><span class="alt">Otherwise: Fort of Chains' titles, each with a small bonus and a cap of two.</span></li>
+      <li><b>3. Can the player rename any unit?</b> Fort of Chains, RimWorld, Battle Brothers and Darkest Dungeon all allow it.<span class="rec">Recommend yes: given name, family name and epithet, on the card.</span><span class="alt">Otherwise: only the shown name, like RimWorld's nickname.</span></li>
+      <li><b>4. About 150 given names per race and gender, each list sampled by you before it ships?</b><span class="rec">Recommend yes: real name lists for the four human races, written for us for the other five; you read 20 of each.</span><span class="alt">Otherwise: Fort of Chains-sized lists (thousands), with less checking.</span></li>
+      <li><b>5. Ability and relic names stay with the AI?</b> They are item names, not people (point 165: "AI will name merc ability as before").<span class="rec">Recommend yes: this system covers people only.</span></li>
+    </ol>
+    <p class="foot" style="margin-top:22px">Not covered: the company's own name and place names. Nothing is built. Next step after your read: write the lists, a decision record, then the build.</p>
+  </div>
+</section>
+
+<script>
+{
+const R=[
+ {k:'Northern human',snd:'Cold-country names. Nordic: short and hard. Slavic: rolling, -mir, -slav, women in -a. Family names are plain place words or Slavic family names.',st:['Nordic','Slavic'],cut:[4,4],
+  m:['Halvard','Torsten','Eskil','Arvid','Bogdan','Radomir','Stanislav','Vadim'],w:['Sigrid','Solveig','Ragnhild','Liv','Milena','Yelena','Darina','Vesna'],f:['Halden','Lund','Strand','Vik','Novak','Moroz','Volkov','Sokol']},
+ {k:'Western human',snd:'Castle names (old English and Norman) and Roman and Greek names. Family names are English places, Roman houses, Greek families.',st:['Castle','Roman and Greek'],cut:[4,4],
+  m:['Aldric','Godfrey','Edmund','Osric','Marius','Cassian','Leander','Theron'],w:['Maud','Cecily','Rowena','Edith','Aurelia','Livia','Thalia','Ione'],f:['Ashford','Blackwell','Thorne','Greaves','Varro','Corvinus','Doukas','Kallis']},
+ {k:'Eastern human',snd:'Japanese, Chinese and Korean, kept apart. Given name first, as for everyone.',st:['Japanese','Chinese','Korean'],cut:[3,3,2],
+  m:['Kenji','Daichi','Takeshi','Jian','Liang','Bowen','Minho','Jisung'],w:['Akane','Hana','Sayuri','Mei','Lian','Xiulan','Seoyeon','Minji'],f:['Mori','Tanaka','Kuroda','Chen','Zhao','Lin','Park','Han']},
+ {k:'Southern human',snd:'Persian-style and Polynesian-style. Warm, open vowels. No religious names.',st:['Persian-style','Polynesian-style'],cut:[4,4],
+  m:['Dariush','Kaveh','Arash','Bijan','Koa','Manu','Rangi','Nikau'],w:['Shirin','Roxana','Laleh','Parisa','Leilani','Tiare','Nalani','Mahina'],f:['Azadi','Rostami','Bahrami','Golzar','Kahale','Makoa','Tupou','Kealoha']},
+ {k:'Wolfkin',snd:'Forest hunters. Short and hard, one or two beats. The family name is the pack, one plain compound.',
+  m:['Rusk','Torv','Garrow','Hask','Varg','Brannoc','Lowell','Ruark'],w:['Ylva','Kaja','Fenna','Tova','Senka','Raina','Wynne','Halla'],f:['Greymane','Ashpelt','Longstride','Frostfang','Blackbrush','Redcreek','Tallpine','Moonhollow']},
+ {k:'Catfolk',snd:'Bazaar folk. Light and quick, two beats, often -i or -o. The family name is the trade house\'s good: a spice, a cloth, a metal.',
+  m:['Kesh','Tamo','Mirro','Rasko','Tobin','Felo','Jasko','Marlo'],w:['Mirri','Suri','Saffi','Tansy','Nimi','Liska','Pira','Missa'],f:['Saffron','Clove','Tamarind','Velvet','Indigo','Sesame','Copper','Anise']},
+ {k:'Elf',snd:'Soft and long, -ael, -ith, -ine. The family name is a nature compound that reads like an omen.',
+  m:['Saelor','Ithran','Caeldor','Thanir','Velion','Faelan','Orivel','Elthan'],w:['Ilyra','Sylvaine','Aelith','Elowen','Faeryn','Amarith','Velaine','Iselle'],f:['Moonwhisper','Starbough','Dawnleaf','Mistvale','Silverbark','Nightbloom','Duskwillow','Fernshade']},
+ {k:'Dragonkin',snd:'Heavy and grand, -ax, -os, -ra. The family name is the gem or metal of the hoard line.',
+  m:['Vharos','Kaldrax','Zerathis','Orvakh','Azarek','Sarvos','Ithrax','Morvaen'],w:['Vyrasha','Ixara','Kethra','Valdra','Seraxa','Thyssa','Orrima','Zenthe'],f:['Cinnabar','Obsidian','Malachite','Garnet','Verdigris','Onyx','Electrum','Porphyry']},
+ {k:'Orc',snd:'Blunt and guttural, one or two beats; women end in -a. The family name is the clan, one compound.',
+  m:['Grosh','Durk','Mogg','Ruzgar','Gorak','Urzog','Krag','Thokk'],w:['Uzra','Mugra','Shagra','Gasha','Borka','Yazga','Ruka','Zogra'],f:['Ironjaw','Blacktusk','Redhand','Stonefist','Ashmaw','Brokenhorn','Grimtooth','Greyhide']}
+];
+const EP=[
+ ['Won 10 quests with the company','Uncommon','the Steady · Old Hand · the Seasoned'],
+ ['Wounded and healed three times','Uncommon','the Scarred · the Stubborn · the Unbroken'],
+ ['On the squad of two lost quests, came home both times','Uncommon','the Lucky · Twice-Spared'],
+ ['Came in as a captive and was won over, or was freed','Rare','the Unchained · Freeborn'],
+ ['A year with the company','Rare','the Faithful · the Old Guard · Greybeard (men) · Greycloak (women)'],
+ ['On the squad that beat a Hard boss','Rare','the Bold · the Fearless · Giantkiller'],
+ ['A skill reaches 5★','Epic','the skill\'s own word: Deadeye (Shooting), the Wall (Weapon and Shield), Firebrand (Fire Magic), Stormcaller (Lightning Magic), Beastfriend (Animal Handling), Silvertongue (Negotiation), Lightfingers (Roguery), Anvilhand (Smithing): one per skill'],
+ ['On the squad that beat a Nightmare boss','Epic','a word for the boss\'s kind, one per enemy type: Dragonbane, Ghostbane, Bonebreaker, Witchbane'],
+ ['Found a Legendary thing','Epic','Goldhand · the Finder'],
+ ['On the squad of the company\'s first Nightmare win','Legendary','the First · the Legend']
+];
+const G=[
+ ['Fort of Chains',1,'Whole names per subrace and gender (16 subraces, 15 sets, Norse alone 3,460 men and 4,684 women); race readable from the name; an editable nickname shown everywhere; 106 earned titles kept apart from the name.','Scraped lists with junk and other games\' names; syllable joins for 5 races; no repeat check.'],
+ ['RimWorld',0,'First, nickname and last name; the nickname is the shown name and the one thing the player edits; tribal pawns get one-word names.','Names rarely tie to anything else.'],
+ ['Dwarf Fortress',0,'Names come from the game\'s languages, so each has a meaning, shared with places and artifacts.','Long translated surnames are funny once, then noise; heavy for us.'],
+ ['Crusader Kings III',0,'Culture lists; the dynasty carries the family; 200+ earned epithets from events, decisions and perk trees.','Some are chance rolls with no warning.'],
+ ['Battle Brothers',0,'Plain medieval names; each background has its own titles; the player edits name and title.','Titles say where a brother started, not what he did.'],
+ ['XCOM',0,'Names by nationality; a nickname at Sergeant, by class and gender (about 211 in EU2012): an earned moment.','The nickname ignores what the soldier did.'],
+ ['Darkest Dungeon',0,'Short era-fitting names; renaming heroes is a loved habit.','Names carry no information.'],
+ ['Wildermyth',0,'Names per culture from data files; legacy tiers and transformations change how a hero is known.','Legacy titles are generic tiers.'],
+ ['Mount & Blade II',0,'Culture lists; clans carry the family; nobles shown with clan and title.','A handful of names repeat across a campaign.'],
+ ['Kenshi',0,'Named uniques and bounties make some characters famous.','Recruits\' names are throwaway.'],
+ ['Shadow of Mordor',0,'Every captain is a name plus an epithet; events change the epithet; the name returns, so you remember it.','Epithets built from parts can read silly.'],
+ ['Songs of Syx',0,'Every citizen has a name, shown only where a person matters. Lean.','Little more to borrow.'],
+ ['Football Manager',0,'Names by nationality and region from large researched lists; generated players feel real.','A huge data effort.'],
+ ['Stellaris',0,'Name lists as plain data per culture, one file each, easy to add to.','Short lists, so names repeat.'],
+ ['Free Cities',0,'Names by nationality; renaming slaves is part of the theme.','Lists unvetted.']
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const strandOf=(r,i)=>{if(!r.st)return -1;let a=0;for(let s=0;s<r.cut.length;s++){a+=r.cut[s];if(i<a)return s}return 0};
+const listHtml=(r,xs)=>{if(!r.st)return esc(xs.join(', '));let out=[],a=0;r.cut.forEach((n,s)=>{out.push(esc(xs.slice(a,a+n).join(', '))+' <span class="strand">'+esc(r.st[s])+'</span>');a+=n});return out.join('<br>')};
+document.getElementById('races').innerHTML=R.map((r,i)=>`<article class="rc"><h3>${esc(r.k)}</h3><p class="snd">${esc(r.snd)}</p><dl><dt>Men</dt><dd>${listHtml(r,r.m)}</dd><dt>Women</dt><dd>${listHtml(r,r.w)}</dd><dt>Family</dt><dd>${listHtml(r,r.f)}</dd></dl><div class="deal"><button type="button" data-r="${i}">Deal one</button><output id="o${i}"></output></div></article>`).join('');
+document.getElementById('eps').innerHTML=EP.map(e=>`<tr><td data-l="When">${esc(e[0])}</td><td data-l="Rarity"><span class="tier">${esc(e[1])}</span></td><td data-l="Words" class="ep-w">${esc(e[2])}</td></tr>`).join('');
+document.getElementById('games').innerHTML=G.map(g=>`<div class="g${g[1]?' lead':''}"><h3>${esc(g[0])}${g[1]?' · the lead':''}</h3><p class="up">+ ${esc(g[2])}</p><p class="dn">− ${esc(g[3])}</p></div>`).join('');
+const sel=document.getElementById('race');
+sel.innerHTML+=R.map((r,i)=>`<option value="${i}">${esc(r.k)}</option>`).join('');
+let seed=Date.now()%2147483647||7;
+const rnd=n=>{seed=seed*16807%2147483647;return seed%n};
+const used=new Set();
+const pickName=r=>{const woman=rnd(2)===1,xs=woman?r.w:r.m;let i=rnd(xs.length),tries=0;while(used.has(xs[i])&&tries<16){i=rnd(xs.length);tries++}used.add(xs[i]);const s=strandOf(r,i);let fi;if(s<0)fi=rnd(r.f.length);else{let a=0;for(let t=0;t<s;t++)a+=r.cut[t];fi=a+rnd(r.cut[s])}return{g:xs[i],f:r.f[fi],woman,s}};
+const EPI=[['the Unbroken','Came back from three wounds.'],['','No epithet yet: every recruit starts without one.'],['Deadeye','Reached 5★ in Shooting.'],['the Steady','Won 10 quests with the company.'],['','No epithet yet: every recruit starts without one.']];
+const setText=(id,t)=>{document.getElementById(id).textContent=t};
+document.getElementById('dealBtn').addEventListener('click',()=>{const v=sel.value,ri=v==='any'?rnd(R.length):+v,r=R[ri],n=pickName(r),ep=EPI[rnd(EPI.length)];
+ setText('g',n.g);setText('f',n.f);setText('who',r.k+(n.woman?' woman':' man'));setText('strand',n.s<0?'one voice':r.st[n.s]+' strand');
+ setText('e',ep[0]||'—');setText('we',ep[1]);setText('wg','From the '+r.k+' '+(n.woman?'women':'men')+'\'s list. Never repeats in a game.');
+ setText('wf',n.s<0?'From the '+r.k+' family names. Shared only by kin.':'From the same strand. Shared only by kin.')});
+document.getElementById('races').addEventListener('click',ev=>{const b=ev.target.closest('button[data-r]');if(!b)return;const r=R[+b.dataset.r],n=pickName(r);document.getElementById('o'+b.dataset.r).textContent=n.g+' '+n.f});
+}
+</script>

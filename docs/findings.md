@@ -282,6 +282,7 @@ Rules:
 - **An input reference image makes the image model copy the room.** Rooms 2-12 drawn with room 1 as an input image repeated its tents, banners and tower; text-only rooms with one shared palette line came out distinct and still matched. (E-0398)
 - **A required building material with no free maker soft-locks the opening.** Under D-1136 every Halls and Yard cost pays half in clay and the clay yield and the Market both cost clay, so an opening holding only the paper's bare minimum of clay strands a company that spends it early; the walkthrough must buy the material's maker first (the Work Yard's clay yield at Lv 1) and the opening hold that plan's draw (E-0411)
 - **The T1 walkthrough does not survive hand play after D-1139.** Seed 7 by hand, week 41: Lv 3-6, 8 mercs, about 14 purchases, rations near 0 (paper: Lv 6 to 7, about 80 purchases, 323 gold); R1 counts the squad's week as goods while the engine pays it in gold that buys goods at x1.5, the paper has 4 mercs at Lv 1-2 against 3 starters, and it books every reward check as passed. (E-0409)
+- **Scraped name corpora cannot ship as they are.** Fort of Chains' lists come from the Elder Scrolls lore wiki and name generators (its Norse surnames are modern Finnish, with Ahmed and Abdi) and have no repeat check; human names need real lists, filtered, and fantasy races need lists of our own. (E-0418)
 
 ## Open
 
