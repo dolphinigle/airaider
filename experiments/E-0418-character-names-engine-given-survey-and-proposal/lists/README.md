@@ -1,49 +1,56 @@
-# E-0418: the name lists (round 4: about 1,000 or more per race and gender)
+# E-0418: the name lists (round 5: about 1,000 or more per race and gender; the non-human races made in the game)
 
 Built by `scripts/build-lists.mjs` (filters in `scripts/filters.mjs`, non-human drafts in `scripts/seeds.mjs`, family-name parts in
 `scripts/compounds.mjs`) from sources fetched by `scripts/fetch-wikidata.mjs`, `scripts/wikt.mjs`, `scripts/fetch-r3.mjs` and `scripts/fetch-r4.mjs` into
 `raw/` (not committed). One JSON array of names per file. The dealing rules and the rebuild steps: `../names-spec.md`.
 
-**65,943 names in all.** Every name passed the round-1 filters; the drops are counted below.
+**65,356 names in all.** Every name passed the round-1 filters; the drops are counted below.
 
 ## Per race (what a game deals from; the human races' strands together)
 
 | Race | Men | Women | Family |
 |---|---:|---:|---:|
-| northern | 2,038 | 1,441 | 8,535 |
+| northern | 1,983 | 1,399 | 7,977 |
 | western | 1,758 | 1,252 | 3,252 |
-| eastern | 9,031 | 5,344 | 12,239 |
-| southern | 610 | 470 | 4,305 |
-| wolfkin | 1,112 | 1,132 | 970 |
-| catfolk | 1,146 | 1,134 | 261 |
-| elf | 1,294 | 1,262 | 1,054 |
-| dragonkin | 1,143 | 1,140 | 705 |
-| orc | 1,143 | 1,146 | 1,026 |
+| eastern | 9,031 | 5,347 | 12,239 |
+| southern | 667 | 506 | 4,309 |
+| wolfkin | 1,112 | 1,131 | 970 |
+| catfolk | 1,137 | 1,126 | 261 |
+| elf | 1,288 | 1,257 | 1,054 |
+| dragonkin | 1,143 | 1,141 | 705 |
+| orc | 1,143 | 1,142 | 1,026 |
 
-The designer asked for about 1,000 given names per race and gender (D-1103 point 747). Southern humans stay short: once Arabic,
-Christian, European and Hindu-god names are out, the free sources hold no more names of Persian, Polynesian and island make (the
-round-4 section of `../README.md` says which sources were tried). A letter chain trained on each Southern strand's real names would
-reach 1,000; that makes human names up, so it waits for the designer.
+The designer asked for about 1,000 given names per race and gender (D-1103 point 747). Round 5 (point 762, "for southern names, yes let
+common names"): the Persian-style strand keeps the common Persian given names of Arabic origin that carry no religious cue (Kamal,
+Jamal, Karim, Leila); devotional names (the Prophet's family, the Imams, God's names, saints and prophets) stay out. Southern now holds
+667 men's and 506 women's given names, its three strands together: still short of 1,000. Every given name
+an Iranian citizen bears on Wikidata was tried (one bearer enough); a name only one citizen bears and no other source holds was mostly a
+foreigner's (Hakob, Vasile, Cuyler) and stays out. The free sources hold no more names of Persian, Polynesian and island make.
+
+**The five non-human races are made in the game** (round 5, points 762-763: "endless variety better"). Their lists here are what the
+build's own run of the generator kept, a sample of the voice; the game makes its names at deal time from `generators.json` (the
+drafts and training names of the letter chain, lua-namegen's filtered parts for dragonkin and orcs, the elf compound tables, the
+compound family tables, each source's share), through the same filters, with no other-games blocklist (point 763).
 
 ## Counts
 
 | List | Men | Women | Family |
 |---|---:|---:|---:|
-| northern nordic | 1511 | 953 | 2691 |
-| northern slavic | 527 | 488 | 5844 |
+| northern nordic | 1512 | 953 | 2691 |
+| northern slavic | 471 | 446 | 5286 |
 | western castle | 774 | 251 | 2127 |
 | western romangreek | 984 | 1001 | 1125 |
-| eastern japanese | 2882 | 1640 | 11864 |
+| eastern japanese | 2882 | 1643 | 11864 |
 | eastern chinese | 3412 | 3117 | 282 |
 | eastern korean | 2737 | 587 | 93 |
-| southern persian | 191 | 142 | 912 |
+| southern persian | 247 | 178 | 916 |
 | southern polynesian | 58 | 90 | 228 |
-| southern island | 361 | 238 | 3165 |
-| wolfkin | 1112 | 1132 | 970 |
-| catfolk | 1146 | 1134 | 261 |
-| elf | 1294 | 1262 | 1054 |
-| dragonkin | 1143 | 1140 | 705 |
-| orc | 1143 | 1146 | 1026 |
+| southern island | 362 | 238 | 3165 |
+| wolfkin | 1112 | 1131 | 970 |
+| catfolk | 1137 | 1126 | 261 |
+| elf | 1288 | 1257 | 1054 |
+| dragonkin | 1143 | 1141 | 705 |
+| orc | 1143 | 1142 | 1026 |
 
 File names: `<race>-<strand>-{men,women,family}.json` for the human races, `<race>-{men,women,family}.json` for the other five.
 `compound-tables.json` holds the prefix and suffix tables, their banned pairs and their counts.
@@ -73,8 +80,8 @@ File names: `<race>-<strand>-{men,women,family}.json` for the human races, `<rac
 | eastern-korean-men | Wikidata: given names, language korean |
 | eastern-korean-women | Wikidata: given names, language korean |
 | eastern-korean-family | Wikidata: family names, language korean |
-| southern-persian-men | Wikidata: given names, language persian; Wikidata: given names, language tajik; Wikidata: given names, language kurdish; Wikidata: given names borne by citizens of iran; Wikidata: given names, language pashto; Wikidata: given names, language dari; Wikidata: given names, language ossetian; Wikidata: given names, language middlepersian; Wikidata: given names, language oldpersian; Wikidata: given names, language parthian; Wikidata: given names, language sogdian; Wikidata: given names, language avestan; Wikidata: given names borne by citizens of afghanistan; Wikidata: given names borne by citizens of tajikistan; Wikidata: given names borne by citizens of ethpersian; Wikidata: people of the old persia states (first word of the name); Wiktionary: Tajik male given names; Wiktionary: Pashto male given names; Wiktionary: Northern Kurdish male given names; Wiktionary: Central Kurdish male given names; Wiktionary: Old Persian male given names; Wiktionary: Middle Persian male given names; Wiktionary: Parthian male given names; Wiktionary: Bactrian male given names; Wiktionary: Avestan male given names; Wiktionary: Persian male given names |
-| southern-persian-women | Wikidata: given names, language persian; Wikidata: given names, language tajik; Wikidata: given names, language kurdish; Wikidata: given names borne by citizens of iran; Wikidata: given names, language pashto; Wikidata: given names, language dari; Wikidata: given names, language ossetian; Wikidata: given names, language middlepersian; Wikidata: given names, language oldpersian; Wikidata: given names, language parthian; Wikidata: given names, language sogdian; Wikidata: given names, language avestan; Wikidata: given names borne by citizens of afghanistan; Wikidata: given names borne by citizens of tajikistan; Wikidata: given names borne by citizens of ethpersian; Wikidata: people of the old persia states (first word of the name); Wiktionary: Tajik female given names; Wiktionary: Pashto female given names; Wiktionary: Northern Kurdish female given names; Wiktionary: Central Kurdish female given names; Wiktionary: Old Persian female given names; Wiktionary: Avestan female given names; Wiktionary: Persian female given names |
+| southern-persian-men | Wikidata: given names, language persian; Wikidata: given names, language tajik; Wikidata: given names, language kurdish; cit:iran:m:1; Wikidata: given names, language pashto; Wikidata: given names, language dari; Wikidata: given names, language ossetian; Wikidata: given names, language middlepersian; Wikidata: given names, language oldpersian; Wikidata: given names, language parthian; Wikidata: given names, language sogdian; Wikidata: given names, language avestan; Wikidata: given names borne by citizens of afghanistan; Wikidata: given names borne by citizens of tajikistan; Wikidata: given names borne by citizens of ethpersian; Wikidata: people of the old persia states (first word of the name); Wiktionary: Tajik male given names; Wiktionary: Pashto male given names; Wiktionary: Northern Kurdish male given names; Wiktionary: Central Kurdish male given names; Wiktionary: Old Persian male given names; Wiktionary: Middle Persian male given names; Wiktionary: Parthian male given names; Wiktionary: Bactrian male given names; Wiktionary: Avestan male given names; Wiktionary: Persian male given names |
+| southern-persian-women | Wikidata: given names, language persian; Wikidata: given names, language tajik; Wikidata: given names, language kurdish; cit:iran:f:1; Wikidata: given names, language pashto; Wikidata: given names, language dari; Wikidata: given names, language ossetian; Wikidata: given names, language middlepersian; Wikidata: given names, language oldpersian; Wikidata: given names, language parthian; Wikidata: given names, language sogdian; Wikidata: given names, language avestan; Wikidata: given names borne by citizens of afghanistan; Wikidata: given names borne by citizens of tajikistan; Wikidata: given names borne by citizens of ethpersian; Wikidata: people of the old persia states (first word of the name); Wiktionary: Tajik female given names; Wiktionary: Pashto female given names; Wiktionary: Northern Kurdish female given names; Wiktionary: Central Kurdish female given names; Wiktionary: Old Persian female given names; Wiktionary: Avestan female given names; Wiktionary: Persian female given names |
 | southern-persian-family | Wikidata: family names, language persian; Wikidata: family names of citizens of iran |
 | southern-polynesian-men | Wiktionary: Hawaiian male given names; Wikidata: given names, language hawaiian; Wikidata: given names, language maori; Wikidata: given names, language samoan; Wikidata: given names, language tongan; Wikidata: given names borne by citizens of samoa; Wikidata: given names borne by citizens of tonga; Wikidata: given names borne by citizens of tuvalu; Wikidata: given names borne by citizens of cookislands; Wikidata: given names, language tahitian; Wikidata: given names, language niuean; Wikidata: given names, language tokelauan; Wikidata: given names, language tuvaluan; Wikidata: given names, language marquesan; Wikidata: given names borne by citizens of frenchpolynesia; Wikidata: given names borne by citizens of niue; Wikidata: given names borne by citizens of tokelau; Wikidata: given names borne by citizens of ethpolynesian; Wikidata: people of the old polynesia states (first word of the name); Wiktionary: Samoan male given names; Wiktionary: Tongan male given names; Wiktionary: Rarotongan male given names; Wiktionary: Tokelauan male given names |
 | southern-polynesian-women | Wiktionary: Hawaiian female given names; Wikidata: given names, language hawaiian; Wikidata: given names, language maori; Wikidata: given names, language samoan; Wikidata: given names, language tongan; Wikidata: given names borne by citizens of samoa; Wikidata: given names borne by citizens of tonga; Wikidata: given names borne by citizens of tuvalu; Wikidata: given names borne by citizens of cookislands; Wikidata: given names, language tahitian; Wikidata: given names, language niuean; Wikidata: given names, language tokelauan; Wikidata: given names, language tuvaluan; Wikidata: given names, language marquesan; Wikidata: given names borne by citizens of frenchpolynesia; Wikidata: given names borne by citizens of niue; Wikidata: given names borne by citizens of tokelau; Wikidata: given names borne by citizens of ethpolynesian; Wikidata: people of the old polynesia states (first word of the name); Wiktionary: Samoan female given names; Wiktionary: Rarotongan female given names |
@@ -82,13 +89,13 @@ File names: `<race>-<strand>-{men,women,family}.json` for the human races, `<rac
 | southern-island-men | Wikidata: given names, language indonesian; Wikidata: given names, language javanese; Wikidata: given names, language sundanese; Wikidata: given names, language balinese; Wikidata: given names, language malay; Wikidata: given names, language tagalog; Wikidata: given names, language filipino; Wikidata: given names, language cebuano; Wikidata: given names, language ilocano; Wikidata: given names, language tobabatak; Wikidata: given names, language minangkabau; Wikidata: given names borne by citizens of indonesia; Wikidata: given names borne by citizens of philippines; Wikidata: given names borne by citizens of ethisland; Wiktionary: Indonesian male given names; Wiktionary: Javanese male given names; Wiktionary: Malay male given names; Wiktionary: Tagalog male given names; Wiktionary: Cebuano male given names |
 | southern-island-women | Wikidata: given names, language indonesian; Wikidata: given names, language javanese; Wikidata: given names, language sundanese; Wikidata: given names, language balinese; Wikidata: given names, language malay; Wikidata: given names, language tagalog; Wikidata: given names, language filipino; Wikidata: given names, language cebuano; Wikidata: given names, language ilocano; Wikidata: given names, language tobabatak; Wikidata: given names, language minangkabau; Wikidata: given names borne by citizens of indonesia; Wikidata: given names borne by citizens of philippines; Wikidata: given names borne by citizens of ethisland; Wiktionary: Indonesian female given names; Wiktionary: Javanese female given names; Wiktionary: Malay female given names; Wiktionary: Tagalog female given names; Wiktionary: Cebuano female given names |
 | southern-island-family | Wiktionary: Indonesian surnames; Wiktionary: Tagalog surnames; Wiktionary: Cebuano surnames; Wiktionary: Ilocano surnames; Wikidata: family names, language indonesian; Wikidata: family names, language tobabatak; Wikidata: family names, language tagalog; Wikidata: family names, language filipino; Wikidata: family names of citizens of indonesia; Wikidata: family names of citizens of philippines; Wikidata: family names of citizens of ethisland |
-| wolfkin-men | our drafts (seeds.mjs); 172 real names taken as they are (wikt:Old_Norse_male_given_names, wd:given-oldnorse:m, wikt:Gothic_male_given_names, wd:given-gothic:m, wikt:Old_High_German_male_given_names, wd:given-oldhighgerman:m); libtcod namegen set "Norse male" (jice_norse.cfg, BSD-3-Clause): 2 kept; letter chain trained on our drafts and 701 real names of the race's base (wikt:Old_Norse_male_given_names, wd:given-oldnorse:m, wikt:Gothic_male_given_names, wd:given-gothic:m, wikt:Old_High_German_male_given_names, wd:given-oldhighgerman:m, wikt:Old_English_male_given_names, wd:given-oldenglish:m) |
+| wolfkin-men | our drafts (seeds.mjs); 172 real names taken as they are (wikt:Old_Norse_male_given_names, wd:given-oldnorse:m, wikt:Gothic_male_given_names, wd:given-gothic:m, wikt:Old_High_German_male_given_names, wd:given-oldhighgerman:m); libtcod namegen set "Norse male" (jice_norse.cfg, BSD-3-Clause): 1 kept; letter chain trained on our drafts and 701 real names of the race's base (wikt:Old_Norse_male_given_names, wd:given-oldnorse:m, wikt:Gothic_male_given_names, wd:given-gothic:m, wikt:Old_High_German_male_given_names, wd:given-oldhighgerman:m, wikt:Old_English_male_given_names, wd:given-oldenglish:m) |
 | wolfkin-women | our drafts (seeds.mjs); 12 real names taken as they are (wikt:Old_Norse_female_given_names, wd:given-oldnorse:f, wikt:Gothic_female_given_names, wd:given-gothic:f, wikt:Old_High_German_female_given_names, wd:given-oldhighgerman:f); letter chain trained on our drafts and 117 real names of the race's base (wikt:Old_Norse_female_given_names, wd:given-oldnorse:f, wikt:Gothic_female_given_names, wd:given-gothic:f, wikt:Old_High_German_female_given_names, wd:given-oldhighgerman:f, wikt:Old_English_female_given_names, wd:given-oldenglish:f) |
 | catfolk-men | our drafts (seeds.mjs); letter chain trained on our drafts and 233 real names of the race's base (wikt:Basque_male_given_names, wd:given-egyptian:m, hist:egypt:m) |
 | catfolk-women | our drafts (seeds.mjs); letter chain trained on our drafts and 68 real names of the race's base (wikt:Basque_female_given_names, wd:given-egyptian:f, hist:egypt:f) |
-| elf-men | our drafts (seeds.mjs); libtcod namegen set "Fantasy male" (jice_fantasy.cfg, BSD-3-Clause): 19 kept; letter chain trained on our drafts and 495 real names of the race's base (wikt:Welsh_male_given_names, wikt:Breton_male_given_names, wikt:Old_Irish_male_given_names, wd:given-oldirish:m, wikt:Scottish_Gaelic_male_given_names, wd:given-scottishgaelic:m, hist:gael:m); 214 word compounds (compounds.mjs ELF_GIVEN: 19 x 14) |
-| elf-women | our drafts (seeds.mjs); libtcod namegen set "Fantasy female" (jice_fantasy.cfg, BSD-3-Clause): 10 kept; letter chain trained on our drafts and 246 real names of the race's base (wikt:Welsh_female_given_names, wikt:Breton_female_given_names, wikt:Cornish_female_given_names, wikt:Old_Irish_female_given_names, wd:given-oldirish:f, wikt:Scottish_Gaelic_female_given_names, wd:given-scottishgaelic:f, hist:gael:f); 187 word compounds (compounds.mjs ELF_GIVEN: 19 x 14) |
-| dragonkin-men | our drafts (seeds.mjs); lua-namegen syllable grammars (MIT) "dragon male", every join made once: 126 kept; letter chain trained on our drafts and 19 real names of the race's base (wd:given-akkadian:m, wd:given-sumerian:m, wd:given-hittite:m, wd:given-elamite:m, hist:neareast:m) |
+| elf-men | our drafts (seeds.mjs); libtcod namegen set "Fantasy male" (jice_fantasy.cfg, BSD-3-Clause): 20 kept; letter chain trained on our drafts and 495 real names of the race's base (wikt:Welsh_male_given_names, wikt:Breton_male_given_names, wikt:Old_Irish_male_given_names, wd:given-oldirish:m, wikt:Scottish_Gaelic_male_given_names, wd:given-scottishgaelic:m, hist:gael:m); 214 word compounds (compounds.mjs ELF_GIVEN: 19 x 14) |
+| elf-women | our drafts (seeds.mjs); libtcod namegen set "Fantasy female" (jice_fantasy.cfg, BSD-3-Clause): 9 kept; letter chain trained on our drafts and 246 real names of the race's base (wikt:Welsh_female_given_names, wikt:Breton_female_given_names, wikt:Cornish_female_given_names, wikt:Old_Irish_female_given_names, wd:given-oldirish:f, wikt:Scottish_Gaelic_female_given_names, wd:given-scottishgaelic:f, hist:gael:f); 187 word compounds (compounds.mjs ELF_GIVEN: 19 x 14) |
+| dragonkin-men | our drafts (seeds.mjs); lua-namegen syllable grammars (MIT) "dragon male", every join made once: 127 kept; letter chain trained on our drafts and 19 real names of the race's base (wd:given-akkadian:m, wd:given-sumerian:m, wd:given-hittite:m, wd:given-elamite:m, hist:neareast:m) |
 | dragonkin-women | our drafts (seeds.mjs); lua-namegen syllable grammars (MIT) "dragon female", every join made once: 19 kept; letter chain trained on our drafts and 5 real names of the race's base (wd:given-akkadian:f, wd:given-sumerian:f, wd:given-hittite:f, wd:given-elamite:f, hist:neareast:f) |
 | orc-men | our drafts (seeds.mjs); lua-namegen syllable grammars (MIT) "orc male 2", "ogre male", "goblin male", "hobgoblin male", every join made once: 767 kept; letter chain trained on our drafts |
 | orc-women | our drafts (seeds.mjs); lua-namegen syllable grammars (MIT) "orc female 2", "ogre female", "goblin female", "hobgoblin female", every join made once: 767 kept; letter chain trained on our drafts |
@@ -168,36 +175,35 @@ Catfolk use one-word trade-house names (261), no compounds.
 
 | Reason | Names |
 |---|---:|
-| off the race's voice | 115693 |
-| too long | 95547 |
-| further from the drafts' sound (past the cap) | 34354 |
-| a grammar join past the two-in-three share | 18373 |
-| clumsy (a letter-chain slip) | 14977 |
-| a human name | 4620 |
-| reads as the other gender | 4208 |
-| reads wrong | 3973 |
-| hard start | 3431 |
-| in one source only | 2873 |
-| further from the drafts' sound (a syllable-set name) | 2618 |
-| religious cue | 2365 |
-| international (an English given name) | 2251 |
+| off the race's voice | 116024 |
+| too long | 95586 |
+| further from the drafts' sound (past the cap) | 34871 |
+| a grammar join past the two-in-three share | 18420 |
+| clumsy (a letter-chain slip) | 15232 |
+| a human name | 4599 |
+| reads as the other gender | 4213 |
+| reads wrong | 3998 |
+| hard start | 3325 |
+| in one source only | 2896 |
+| further from the drafts' sound (a syllable-set name) | 2637 |
+| religious cue | 2506 |
 | not an island sound | 2215 |
+| international (an English given name) | 2119 |
 | not of island make | 1951 |
-| an English word | 1642 |
-| not one plain word | 1556 |
-| in two strands | 1202 |
+| an English word | 1646 |
+| not one plain word | 1579 |
+| in two strands | 1192 |
 | a Spanish or English form (Filipino) | 1135 |
-| another game's name (in Fort of Chains' lists) | 1123 |
-| a woman's form | 947 |
-| not of Persian make | 886 |
-| both genders | 822 |
-| a brand or a place | 761 |
-| modern | 756 |
-| clumsy (a chunk said twice) | 729 |
+| a woman's form | 921 |
+| both genders | 860 |
+| modern | 775 |
+| a brand or a place | 765 |
+| clumsy (a chunk said twice) | 730 |
+| not of Persian make | 722 |
+| a neighbouring language's name | 360 |
+| famous | 330 |
 | a foreign name (European, Arabic or Hebrew) | 327 |
-| famous | 321 |
 | a Polynesian form of an English or Bible name | 292 |
-| a neighbouring language's name | 249 |
 | a foreign form | 222 |
 | doubled letter at the join | 148 |
 | not a Polynesian sound | 145 |
@@ -205,7 +211,7 @@ Catfolk use one-word trade-house names (261), no compounds.
 | a loan spelling | 132 |
 | banned pair | 132 |
 | reads as a family name | 130 |
-| a Greek or Latin rendering | 71 |
+| a Greek or Latin rendering | 69 |
 | a place or a famous name | 65 |
 | a pet form said twice | 58 |
 | consonant pile at the join | 42 |

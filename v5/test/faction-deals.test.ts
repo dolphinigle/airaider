@@ -189,11 +189,11 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     expect(f.map(q => ({ d: q.difficulty, f: q.faction!.id, weird: q.faction!.weird ?? null, favour: q.faction!.favour, foot: broughtBy(q.faction), hook: q.hook }))).toEqual([
       // D-1185: the board draws no Resist star, so the cards and envoys moved; D-1179: the paper's weights moved the dice (was Cato, Malia);
       // D-1178: the relic row deals from week 1, so the pulls' dice and the envoys moved
-      { d: 'easy', f: 'empire', favour: { empire: 1.3 }, foot: 'Brought by Yuki, court scribe of Eastern Empire', weird: { kind: 'race', race: 'easterner' },
+      { d: 'easy', f: 'empire', favour: { empire: 1.3 }, foot: 'Brought by Wushan, court scribe of Eastern Empire', weird: { kind: 'race', race: 'easterner' },
         hook: 'To the honoured captain, greetings. Her Radiance wonders, humbly, whether you might look into the demons near the ash waste.' },
-      { d: 'easy', f: 'isles', favour: { isles: 0.4 }, foot: 'Brought by Roxana, trade captain of Southern Isles', weird: null,
+      { d: 'easy', f: 'isles', favour: { isles: 0.4 }, foot: 'Brought by Atmojo, trade captain of Southern Isles', weird: null,
         hook: 'Ahoy, friend! There be tribesmen at the raider beach, and the Prince wants ’em gone. What say ye?' },
-      { d: 'easy', f: 'horde', favour: { horde: 1.3 }, foot: 'Brought by Lark, slave trader of Orc Horde', weird: { kind: 'skill', skill: 'Lore' },
+      { d: 'easy', f: 'horde', favour: { horde: 1.3 }, foot: 'Brought by Gulvluz, slave trader of Orc Horde', weird: { kind: 'skill', skill: 'Lore' },
         hook: 'Oi! Warchief got a job. Spirits at the blank. Go smash ’em.' },
     ]); // Lv 1 easy cards: tiny budgets, so tenths of a point (10%; 30% with a weird mod)
   });
@@ -240,10 +240,10 @@ describe('the board and the office (D-1103 points 397-402)', () => {
       for (const o of s.contracts.offers) if (o.faction) got.push({ kind: o.kind, f: o.faction.id, text: o.text, favour: o.faction.favour });
     }
     expect(got).toEqual([
-      { f: 'isles', favour: { isles: 0.1 }, kind: 'supply', text: 'Tiare, trade captain of Southern Isles, wants 1 wood for 13 gold.' },
+      { f: 'isles', favour: { isles: 0.1 }, kind: 'supply', text: 'Atmojo, trade captain of Southern Isles, wants 1 wood for 13 gold.' },
       // D-1136: the base's own goods (ownGoods) hold every line's build materials now, so the Supplies' goods moved
-      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'Ren, court scribe of Eastern Empire, wants 1 stone for 13 gold.' },
-      { f: 'empire', favour: { empire: 0.2 }, kind: 'supply', text: 'Bo, court scribe of Eastern Empire, wants 1 iron for 34 gold + 1 Eastern Empire favour.' /* D-1103 points 710-711: the seeded name moved */ }, // D-1179: the envoy's name moved (was Bo) // D-1139: S an offer re-derived (contracts.surplusWp), its favour 0.2; D-1178: the envoy's name moved with the dice
+      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'Wushan, court scribe of Eastern Empire, wants 1 stone for 13 gold.' },
+      { f: 'empire', favour: { empire: 0.2 }, kind: 'supply', text: 'Wushan, court scribe of Eastern Empire, wants 1 iron for 34 gold + 1 Eastern Empire favour.' /* D-1103 points 710-711: the seeded name moved */ }, // D-1179: the envoy's name moved (was Bo) // D-1139: S an offer re-derived (contracts.surplusWp), its favour 0.2; D-1178: the envoy's name moved with the dice
     ]); // a tier-1 office at threat Lv 1: one Supply a week, S about 3 gold (paid in gold: under a favour point)
   });
 });

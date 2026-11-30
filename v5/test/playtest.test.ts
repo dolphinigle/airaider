@@ -7,7 +7,7 @@ import { newInjury } from '../src/engine/roster';
 import { estimateFight } from '../src/engine/fight';
 import { applyBaseCommand, costText, makeBuilding, seedShort, shortOf } from '../src/engine/base';
 import type { Cost } from '../src/engine/base/tree';
-import { fallbackName } from '../src/engine/text';
+import { dealName } from '../src/engine/names';
 import { line } from '../src/engine/text/ai';
 import type { FightInput, FightMerc, Foe, GameEvent, GameState } from '../src/engine/types';
 
@@ -18,16 +18,11 @@ PL.base.placeTier = {}; PL.base.needStanding = 0; // each test file runs in its 
 
 
 describe('E-0039 playtest r2 fixes', () => {
-  it('a fallback name skips a name already held in the fort, among thralls or met Strangers', () => {
+  it('D-1186 (was E-0039 r2: two "Jory Northway" in 13 weeks): a dealt given name never comes back, the same key re-dealt included', () => {
     const s = newGame({ seed: 102 });
-    const first = fallbackName(s, 'mX');
-    expect(fallbackName(s, 'mX')).toBe(first); // stable while free
-    for (const list of [s.roster.mercs, s.roster.thralls, s.roster.met]) {
-      const holder = { ...s.roster.mercs[0]!, name: first };
-      list.push(holder);
-      expect(fallbackName(s, 'mX')).not.toBe(first);
-      list.pop();
-    }
+    const first = dealName(s, 'mX', 'westerner', 'man').given;
+    expect(dealName(s, 'mX', 'westerner', 'man').given).not.toBe(first); // dealt once: never again, whoever asks
+    expect(s.names!.given).toContain(first.toLowerCase());
   });
 
   it('a cost line with the state shows the seed short and the materials held when short', () => {

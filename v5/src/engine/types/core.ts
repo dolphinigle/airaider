@@ -4,7 +4,7 @@
 
 import type { RngState } from '../rng';
 import type { BaseCommand, BaseEvent, BaseState, RungPaid, Stock } from './base';
-import type { Merc, RosterCommand, RosterEvent, RosterState, Ticket } from './roster';
+import type { Merc, NamesState, RosterCommand, RosterEvent, RosterState, Ticket } from './roster';
 import type { Lootbox, Quest, QuestCommand, QuestEvent, QuestState } from './quest';
 import type { FightEvent } from './fight';
 import type { AiState, TextCommand } from './text';
@@ -68,6 +68,7 @@ export interface GameState {
   opened?: Lootbox[];      // D-1099: the lootboxes opened this week, in order (both UIs' gacha reveal shows each once); reset each week
   factions?: FactionsState; // D-1122: the factions' lanes and blueprints (engine/factions); favour itself is a good in `stock`
   map?: MapState;          // D-1125: the base's cell on the world map (engine/world); set at a new game
+  names?: NamesState;      // D-1186: every name dealt this game (none comes back) and the factions' envoys and leaders (engine/names)
 }
 
 /**
@@ -86,6 +87,7 @@ export interface PrepWeek {
   broker?: BrokerState;
   tickets: Ticket[];       // the Unknowns the start gave (the Inn's, an event's), in order
   hidden: Record<string, Merc>; // D-0721 part 3: their recruits, by ticket id
+  names?: NamesState;      // D-1186: the copy's dealt names (its hidden recruits', its kin's): merged into the real state on adopting, so none comes back
   stock: Record<string, number>; // goods an event gave (added to the stock as it stands)
   tally: Tally;            // the new week's tally from the start
   ev: GameEvent[];         // the start's events, replayed on adopting

@@ -23,7 +23,7 @@ import { EMBASSY, favourKey, factionsOpen, hasBlueprint, raceBlueprint, raceSear
 import { forecastRelations, relationText, runningRelations } from './relations';
 import { postEvent } from '../events/post';
 import { POSTS } from '../events/data';
-import { dealOdds, dealWeight } from './deals';
+import { dealOdds, dealWeight, factionPeopleLine } from './deals';
 
 export * from './keys';
 export * from './relations';
@@ -291,7 +291,7 @@ export function factionLines(s: GameState): string[] {
     out.push(
       `${i + 1}. ${f.name} [banner ${f.banner.join(' / ')}: ${f.mark}] · ${raceLabel(f.race)} · favour ${r1(v.favour)}${v.debt ? ' (DEBT)' : ''}${dealWeight(s, f.id) ? ` · deal weight ${dealWeight(s, f.id)}` : ''} (worth ${r1(v.worthWp)} WP) · step ${v.step || 'none'}${v.next ? `, next ${v.next}` : ''} · decay −${r1(v.decay)} a week${v.questsOpen ? ' · quests open' : ''} · ${v.tiles} Embassy tile${v.tiles === 1 ? '' : 's'}${v.target != null ? `, until ${v.target}` : ''}`,
       `     ${meter(v.value, 'Value lane')} · ${meter(v.free, 'Free lane')}`,
-      `     ${f.leader}; ${f.envoy.toLowerCase()} brings its work. ${f.home}. ${f.story}`,
+      `     ${factionPeopleLine(s, f)}. ${f.home}. ${f.story}`,
       `     Leans: ${f.lean ?? 'no loot lean'}; its skills ${f.skills.join(', ')}; T5 blueprint: ${f.t5}${hasBlueprint(s, t5Blueprint(f.t5)) ? ' (OWNED)' : ''}; ${raceLabel(f.race)} search blueprint${hasBlueprint(s, raceBlueprint(f.race)) ? raceSearched(s, f.race) ? ' (owned, search bought)' : ' (OWNED: buy the free search)' : ' (not yet)'}`,
     );
   });

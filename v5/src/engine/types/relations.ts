@@ -35,7 +35,7 @@ export interface PairState {
 }
 
 /** A person on the family tree: a unit (its id; name and gender read off the unit or its card) or off-screen kin (a name and a gender). */
-export interface KinPerson { id: string; parents: string[]; unit: boolean; name?: string; gender?: string }
+export interface KinPerson { id: string; parents: string[]; unit: boolean; name?: string; gender?: string; strand?: string } // D-1186: an off-screen person's name and strand, dealt by engine/names
 
 /** A status change's notice (the Events page's rows): kind, star, the class it posts as, its line and the people it names. */
 export interface RelNotice { week: number; kind: string; star: number; class: 'notice' | 'news' | 'headline'; text: string; people: string[] }

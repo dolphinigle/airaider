@@ -28,12 +28,13 @@ import type {
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
 import { attackOf, bestSkill, leanedSubtype, handStars, improvisedAttack, rollCombat, styleOf, unitArchetypes } from '../roster';
-import { ATOMS, GOALS, INITIALS, QUIRKS, hashDeal } from './atoms';
+import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { blurb, tiesAmong } from '../relations';
 import { bossWord, questPlace, ticketPrefix } from './index';
 import { FACTION } from '../data/factions';
 import { memoriesOf, memoryText } from '../chronicle';
 import { envoyTitle } from '../factions/deals';
+import { factionPerson } from '../names';
 
 type Req<K extends AiRequest['kind']> = Extract<AiRequest, { kind: K }>;
 
@@ -88,11 +89,10 @@ export function questRequest(s: GameState, q: Quest): void {
     pairs: q.foeType === 'Unknown' ? d.pairs.map(pairWords) : null, foes: q.foeNames.length,
     drops: questTickets(q).map(t => ({ kind: t.kind, star: starWord(t.star), leans: leanWords(t.leans), is: isWords(t.leans) })),
     goal: hashPick(`${s.seed}:${q.id}:goal`, GOALS), bossWord: bossWord(s, q), boss: q.difficulty !== 'easy', // E-0387 section 9: easy has no boss (point 136)
-    ...(fac ? { faction: { name: fac.name, story: fac.story, form: fac.form, voice: fac.voice, line: fac.line, envoy: envoyTitle(fac) } } : {}), // D-1124: the envoy's voice
+    ...(fac ? { faction: { name: fac.name, story: fac.story, form: fac.form, voice: fac.voice, line: fac.line, envoy: envoyTitle(fac), who: q.faction!.envoy, leader: `${fac.leader} ${factionPerson(s, fac, 'leader').name}` } } : {}), // D-1124: the envoy's voice; D-1186: its and the leader's dealt names
     fallback: {
       title: q.title, hook: q.hook, mods: q.mods, foes: q.foeNames,
       boss: q.bossName, ...(q.foeType === 'Unknown' ? { pair: pairWords(q.weak && q.resist ? [q.weak, q.resist] : null) } : {}),
-      ...(q.faction ? { envoy: q.faction.envoy } : {}),
     },
   });
 }
@@ -128,6 +128,9 @@ export function runAfterRequest(s: GameState, run: Run): void {
     const room = roomName(q, node.room); // D-1114: the room it played in first
     facts.push(`n${n.index + 1} (${room ? `room "${room}": ` : ''}${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${q.bossName}` : `fight with ${fightFoes(q, n.index).join(', ')}` : node.kind === 'check' ? `${node.place} (needs ${node.skill}). Odds: ${checkOdds(s, run, node.skill)}` : 'treasure'}): ${factWords(s, n, q.bossName, node.kind === 'check' && node.prize ? prizeWords(node.prize) : undefined)}`);
   }
+  // D-1186 (names-spec.md section 5 rule 6): a boss beaten is a big moment: each merc's epithet is handed over, to be said at most once
+  const big = f.result === 'win' && q.difficulty !== 'easy';
+  if (big) base.party = base.party.map(p => { const e = findMerc(s, p.id)?.epithet; return e ? { ...p, epithet: e.word } : p; });
   put(s, { ...base, id: `runAfter:${q.id}`, speaking, after: { facts, end: endWords(s, run), alive: run.squad, talk: Object.fromEntries(Object.entries(endTalk(s, run)).map(([id, t]) => [id, t.words])) }, fallback: {} });
 }
 
@@ -203,13 +206,13 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
     known, fights, ...(does && !m.captive ? { does } : {}),
     work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
-    initial: hashPick(`${key}:initial`, INITIALS), atom: hashPick(`${key}:atom`, ATOMS), ...(quirk ? { quirk } : {}),
+    name: m.name, atom: hashPick(`${key}:atom`, ATOMS), ...(quirk ? { quirk } : {}), // D-1186: the dealt name, whole
     archetypes: unitArchetypes(s.seed, m), // D-0619
     // D-0614, D-0622: a merc's greeting is dealt whether it gives the name (about half); a captive has no greeting (D-0613)
     ...(m.captive ? {} : { named: hash(`${key}:named`) % 2 === 0 }),
     // D-1145 (D-1103 point 613): a merc's own Quarters goods ride this call (no call of their own); a captive keeps its seeded deal (its room is a cell)
     ...(m.captive || m.thrall || !m.quarters ? {} : { quarters: { n: LEDGER.quarters.picks, pools: Object.fromEntries(QUARTERS_TIERS.map(t => [String(t), quartersPool(t)])) } }),
-    fallback: { name: m.name, persona: m.persona ?? '', archetypes: m.archetypes ?? [], voice: m.voice ?? m.archetypes?.[0] ?? '', speech: m.speech ?? '', speechExamples: voiceExamples(m), bio: m.backstory, greeting: greetingOf(s, m), work: d.picked.work, battle: d.picked.battle, ...(m.quarters ? { quarters: quartersAnswer(m.quarters) } : {}) },
+    fallback: { persona: m.persona ?? '', archetypes: m.archetypes ?? [], voice: m.voice ?? m.archetypes?.[0] ?? '', speech: m.speech ?? '', speechExamples: voiceExamples(m), bio: m.backstory, greeting: greetingOf(s, m), work: d.picked.work, battle: d.picked.battle, ...(m.quarters ? { quarters: quartersAnswer(m.quarters) } : {}) },
   });
 }
 
@@ -434,7 +437,6 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       if (req.boss !== false) f('boss', nameOf(out.boss, 28, 3)); // E-0387 section 9: easy asks no boss name
       f('title', line(out.title, 40, { min: 3 }));
       f('hook', line(out.hook, req.faction ? 220 : 160, { min: 10 })); // D-1124: an envoy's words run a little longer than a crier's
-      if (req.faction) f('envoy', nameOf(out.envoy, 16)); // D-1124: the envoy's first name
       if (req.drops.length) each('drops', req.drops.length, x => line(x, 70, { min: 4 })?.replace(/\.$/, '').replace(/^A /, 'a ') ?? null); // E-0040: a phrase in a list
       break;
     }
@@ -479,7 +481,6 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       if (req.battle.n) f('battle', pickN(out.battle, req.battle.deal, req.battle.n));
       if (req.quarters) ok.quarters = quartersPicked(req, out.quarters, bad);
       f('background', nameOf(out.background, 24));
-      f('name', nameOf(out.name, 24));
       // D-0619: one or two of the dealt six; the Persona one short line (a closing full stop dropped: it is a phrase)
       f('archetypes', pickN(out.archetypes, req.archetypes.map(a => a.name), 2, 1));
       // D-0785: the voice set: the one of its taken archetypes that leads how it talks (a taken list that failed its check: any of the six)
@@ -489,17 +490,17 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       if ('speech' in out) f('speech', out.speech === '' ? '' : line(out.speech, 140, { min: 3 }));
       if ('speechExamples' in out) {
         // D-0548: keep each valid example (deduped); one is enough, none rejects the field
-        const me = typeof out.name === 'string' ? [out.name] : [];
+        const me = [req.name]; // a line labelled with the speaker's own name loses the label
         const xs = (Array.isArray(out.speechExamples) ? out.speechExamples.map(x => shortUtterance(unlabel(x, me))) : []).filter((x): x is string => !!x)
           .filter((x, i, a) => a.findIndex(y => y.toLowerCase() === x.toLowerCase()) === i).slice(0, P.ai.speechExamples);
         f('speechExamples', xs.length ? xs : null);
       }
       if ('speechExample' in out) f('speechExample', out.speechExample === '' ? '' : shortUtterance(out.speechExample));
-      if ('greeting' in out) f('greeting', greetingUtterance(unlabel(out.greeting, typeof out.name === 'string' ? [out.name] : []))); // D-0594; D-0622: the name is dealt, not checked (D-0614)
+      if ('greeting' in out) f('greeting', greetingUtterance(unlabel(out.greeting, [req.name]))); // D-0594; D-0622, D-1186: the name is dealt and handed over
       if ('lines' in out) { // D-0625, D-0626: each kept line a short utterance; a kind with none keeps the stock lines
         const o = obj(out.lines), kept: Record<string, string[]> = {};
         for (const k of ['job', 'quest', 'gift']) {
-          const xs = (Array.isArray(o[k]) ? o[k] as unknown[] : []).map(x => shortUtterance(unlabel(x, typeof out.name === 'string' ? [out.name] : []))).filter((x): x is string => !!x).slice(0, 2);
+          const xs = (Array.isArray(o[k]) ? o[k] as unknown[] : []).map(x => shortUtterance(unlabel(x, [req.name]))).filter((x): x is string => !!x).slice(0, 2);
           if (xs.length) kept[k] = xs; else bad.push(`lines.${k}`);
         }
         if (Object.keys(kept).length) ok.lines = kept;
@@ -549,9 +550,6 @@ const anyUnit = (s: GameState, id: string): Merc | undefined => allUnits(s).find
 /** picks still land (D-0721: the unit not shown yet): a recruit hidden in its ticket, or a starter before the first End week */
 const picksOpen = (s: GameState, m: Merc): boolean =>
   hiddenUnit(s, m.id) === m || (m.ticket === null && s.history.length === 0 && s.phase === 'plan');
-/** a name no other unit wears */
-const freeName = (s: GameState, id: string, n: unknown): n is string =>
-  typeof n === 'string' && ![...allUnits(s), ...(s.roster.pens ?? []), ...s.roster.met].some(u => u.id !== id && u.name.toLowerCase() === n.toLowerCase());
 const say = (ev: GameEvent[], text: string): void => { ev.push({ t: 'info', text: `✍ ${text}` }); };
 /** a foe name as the fight screen shows it: each word capitalized */
 const titled = (n: string): string => n.replace(/(^|[\s-])(\p{Ll})/gu, (_, a: string, c: string) => a + c.toUpperCase());
@@ -609,7 +607,6 @@ function applyQuestTo(s: GameState, req: Req<'quest'>, q: Quest, board: Quest[],
   if (typeof ok.boss === 'string' && !used.has(ok.boss.toLowerCase())) q.bossName = ok.boss;
   if (typeof ok.title === 'string' && !board.some(o => o.id !== q.id && o.title === ok.title)) q.title = ok.title;
   if (typeof ok.hook === 'string') q.hook = ok.hook;
-  if (typeof ok.envoy === 'string' && q.faction) q.faction.envoy = ok.envoy; // D-1124: the envoy the card names (the foot "Brought by ...")
   const drops = (ok.drops as (string | null)[] | undefined) ?? [];
   questTickets(q).forEach((t, i) => { const d = drops[i]; if (d) t.text = `${ticketPrefix(t)}: ${d}`; }); // D-0304: the line the reveal never contradicts
   if (!quiet) say(ev, `Quest card: ${q.title}. ${q.hook}`); // a prepared card is news only once shown
@@ -648,7 +645,6 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
     if (!sameSet(work, m.deal.picked.work) || !sameSet(battle, m.deal.picked.battle)) repick(s, m, work, battle); // the engine's own picks: nothing moves
   }
   if (open && ok.quarters && m.quarters && !m.captive && !m.thrall) m.quarters = ok.quarters as Record<string, string[]>; // D-1145: its own Quarters goods (picks: only while not shown)
-  if (freeName(s, m.id, ok.name)) m.name = ok.name;
   if (typeof ok.persona === 'string') m.persona = ok.persona;
   if (Array.isArray(ok.archetypes)) m.archetypes = ok.archetypes as string[];
   if (typeof ok.voice === 'string') m.voice = ok.voice; // D-0785

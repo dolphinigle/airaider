@@ -15,6 +15,7 @@
 | `v4/` | the v4 prototype, done and frozen (tag `v4-final`) |
 | `v5/` | the v5 prototype build (D-0322, D-0323); contract in `v5/ARCHITECTURE.md` |
 | `tools/` | repo tooling: `rec.mjs` numbers records, regenerates indexes, checks the maps |
+| [CREDITS.md](CREDITS.md) | attribution and licence notices owed for third-party material (the name data, D-1186) |
 
 ## History
 

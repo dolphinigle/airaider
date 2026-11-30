@@ -138,3 +138,6 @@ let REAL = new Set();
 export const setReal = set => { REAL = set; };
 export const otherGame = n => (FOC.has(n.toLowerCase()) && !REAL.has(n.toLowerCase()) ? "another game's name" : null);
 export const focSize = () => FOC.size;
+// Round 5: every word and name the build's word checks know (dictionary words and proper nouns, famous, modern and religious names),
+// lower-case: the build hands the game the ones a generator could make (generators.json `blocked`), as the game has no dictionary
+export const knownWords = () => new Set([...words, ...proper, ...FAMOUS_L, ...MODERN_L, ...RELIGIOUS]);

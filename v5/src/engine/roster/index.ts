@@ -25,7 +25,8 @@ import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenth
 import { modFits } from '../fight/abilities';
 import { drawKind, marketPrice, newRelic, qualityText, relicLine } from './relics';
 import { outsideValue, valueBonus, valueStar } from './value';
-import { backstoryLine, fallbackName, recruitRequest, starText, ticketLine, ticketPrefix } from '../text';
+import { backstoryLine, recruitRequest, starText, ticketLine, ticketPrefix } from '../text';
+import { dealName } from '../names';
 import { STRENGTH_WORD, pickRace, dealRelicLeans, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar } from './tickets';
 
 export * from './relics';
@@ -644,8 +645,9 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   // D-1179: the relic Type it wants, dealt last so the earlier draws keep their order
   const relicType = dealRelicType(r, held ? 'thrall' : 'merc');
 
+  const dealt = dealName(s, id, race, gender); // D-1186: the engine deals the name (its own seeded stream, no s.rng draw)
   const m: Merc = {
-    id, name: fallbackName(s, id, race, gender), thrall: !!opts.thrall, ...(opts.captive ? { captive: true } : {}), level: 1, hp: 0, attrs, skills, // D-1087 point 4, D-1096 point 48: every unit starts at Lv 1, every skill at Lv 1
+    id, name: dealt.name, strand: dealt.strand, thrall: !!opts.thrall, ...(opts.captive ? { captive: true } : {}), level: 1, hp: 0, attrs, skills, // D-1087 point 4, D-1096 point 48: every unit starts at Lv 1, every skill at Lv 1
     battle: battleStates, traits: [...traits, ...combat.styles], injuries: [],
     morale: 0, needs: {}, moraleLevel: 1, relicType, persona: '', backstory: backstoryLine(s, id, background, race, held),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
@@ -1050,7 +1052,6 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
     // D-0721 part 3: the recruit rolled when the ticket became the player's (its AI calls asked then); none: rolled now, the same dice
     const ready = ro.hidden?.[t.id], m = ready ?? ticketUnit(s, t); // D-0428: a captive, kept into a pen
     if (ready) delete ro.hidden![t.id];
-    if ([...allUnits(s), ...(ro.pens ?? []), ...ro.met].some(u => u.name === m.name)) m.name = fallbackName(s, m.id, m.traits.find(t => t.kind === 'race')?.name, m.traits.find(t => t.kind === 'gender')?.name); // rolled before a namesake joined
     m.origin = { from: t.from, week: t.week }; // D-1121: where it came from (the chronicle's joined and captured entries)
     m.metWeek = s.report?.week === s.week ? s.week + 1 : s.week; // D-0605: met after this week resolved (the Reward, the report): its wait starts next week
     ro.met.push(m);

@@ -12,8 +12,9 @@ import { applyQuestCommand, makeBoard, newQuestState, questChoices } from './que
 import { BROKER, OFFICE, applyContractsCommand, brokerChoices, contractsChoices, dealBoard, dealBroker, newContracts } from './contracts';
 import { applyAiText, pruneAi, recruitRequest } from './text';
 import { applyInventoryCommand, inventoryChoices, newInventory } from './inventory';
-import { applyFactionsCommand, factionsChoices } from './factions';
+import { FACTIONS, applyFactionsCommand, factionsChoices } from './factions';
 import { chronicleStep, rememberFounders } from './chronicle';
+import { dealFactionPeople } from './names';
 import { newRelations, relationsStep, seedPairs } from './relations';
 import { settleBase } from './world/map';
 
@@ -123,7 +124,7 @@ export {
   factionView, factionWeek, factionsOpen, favour, favourKey, favourWp, freeLaneRow, hasBlueprint, isFavourKey, nextStep, originOf, originText, questsOpen, raceBlueprint, raceSearched,
   stepAt, t5Blueprint, valueLaneRow, type FactionDef, type FactionView, type LaneView,
   // D-1124: factions, part 2: faction quests and requests, weird mods, relation events
-  broughtBy, dealFactionName, dealLine, dealOdds, dealWeight, dealingFactions, factionOf, factionsInDebt, favourPoints, favourStamp, favourWords, forecastRelations, relationLines, relationOf,
+  broughtBy, dealFactionName, dealLine, dealOdds, dealWeight, dealingFactions, factionOf, factionPeopleLine, factionsInDebt, favourPoints, favourStamp, favourWords, forecastRelations, relationLines, relationOf,
   relationText, relationsOf, rollDeal, rollWeird, runningRelations, shapeName, weirdNeeds, weirdText, WEIRD_ANSWERS,
 } from './factions';
 // D-1125 (engine/world): the world map: the base's biome and its effect, each quest's place (biome, region), the pins, the homes, both UIs' views
@@ -161,6 +162,7 @@ export function newGame(opts: NewGameOpts): GameState {
     map: settleBase(opts.seed), // D-1125: the base's random spot on the world map (hashed from the seed, no s.rng draw)
   };
   s.roster.mercs = starters(s);
+  dealFactionPeople(s, FACTIONS); // D-1186: each faction's one leader and one envoy for the game (engine-named, no s.rng draw)
   for (const m of s.roster.mercs) houseUnit(s, m.id, false);
   for (const m of s.roster.mercs) recruitRequest(s, m, true); // ui-ai.md Open details: starters get the reveal call (their skills fixed)
   recountPrestige(s, []); // D-0292: the starting base's small sources (prestige.md Open details)

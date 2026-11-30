@@ -4,7 +4,7 @@
 // home, story), and its blueprints. Every number is the engine's factionView; every press a listed choice (the free race searches,
 // the Embassy's card). The CLI's Factions screen prints the same reads (factionLines).
 
-import { EMBASSY, FACTIONS, NO_FACTION, P, dealWeight, relationLines, factionView, factionsOpen, hasBlueprint, raceBlueprint, raceSearched, t5Blueprint, type LaneView } from '../../engine/index';
+import { EMBASSY, FACTIONS, NO_FACTION, P, dealWeight, factionPeopleLine, relationLines, factionView, factionsOpen, hasBlueprint, raceBlueprint, raceSearched, t5Blueprint, type LaneView } from '../../engine/index';
 import { raceLabel } from '../../engine/data';
 import { ChoiceList } from '../ui';
 import { Gauge, ScreenHead } from '../kit';
@@ -47,7 +47,7 @@ export function Factions({ s, cs, send }: ScreenProps) {
                 <div>{EMBASSY}: {v.tiles} tile{v.tiles === 1 ? '' : 's'}{v.target != null ? `, until ${v.target}` : ''}</div>
                 <Lane name="Value lane" l={v.value} />
                 <Lane name="Free lane" l={v.free} />
-                <small>{f.leader}; {f.envoy.toLowerCase()} brings its work. {f.home}. {f.story}</small>
+                <small>{factionPeopleLine(s, f)}. {f.home}. {f.story}</small>
                 <div><small>Leans {f.lean ?? 'none'} · skills {f.skills.join(', ')} · T5 blueprint: {f.t5}{hasBlueprint(s, t5Blueprint(f.t5)) ? ' (owned)' : ''} · {raceLabel(f.race)} search: {hasBlueprint(s, raceBlueprint(f.race)) ? raceSearched(s, f.race) ? 'bought' : 'blueprint owned' : 'not yet'}</small></div>
               </div>
             );

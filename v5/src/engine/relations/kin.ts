@@ -9,7 +9,7 @@ import { P } from '../params';
 import type { GameState, KinPerson, Merc, RelationsState } from '../types';
 import { allUnits, hash } from '../util';
 import { chance, pick, seedRng, weighted, type RngState } from '../rng';
-import { fallbackName } from '../text';
+import { dealName, familyNameOf, givenOf, strandOfName } from '../names';
 
 export const newRelations = (): RelationsState => ({ pairs: {}, kin: {}, kinNext: 1, brokeUp: {}, week: [], notices: [] });
 /** The relations state, made on first write (an old state or a hand-built one has none). */
@@ -84,25 +84,28 @@ export const kinName = (s: GameState, id: string): string => s.relations?.kin[id
 
 // ------------------------------------------------------------ joining the tree (a hire or a captive kept)
 
-const lastName = (name: string): string | null => { const w = name.trim().split(/\s+/); return w.length > 1 ? w.at(-1)! : null; };
-const withLast = (name: string, last: string | null): string => { const w = name.trim().split(/\s+/); return last && w.length > 1 ? [...w.slice(0, -1), last].join(' ') : name; };
+/** A unit's strand (D-1186: the people its name comes from; a unit made by hand has none: read off its name). */
+const strandOf = (u: Merc): string => u.strand ?? strandOfName(u.name, raceOf(u));
 
+/** A family's name and strand (D-1186: kin are one people, and share the name). */
+interface Fam { name: string | null; strand: string }
 /** A unit's node (made on first need: a unit joins the tree with no parents). */
 function unitNode(R: RelationsState, u: Merc): KinPerson { return (R.kin[u.id] ??= { id: u.id, parents: [], unit: true, gender: genderOf(u) }); }
-/** A new off-screen person of the family: a hashed name of the anchor's race and gender, with the family's name. */
-function offScreen(s: GameState, R: RelationsState, r: RngState, race: string, family: string | null, parents: string[] = [], gender?: string): KinPerson {
+/** A new off-screen person of the family: D-1186, a dealt given name of the family's race, strand and the person's gender, with the family's name. */
+function offScreen(s: GameState, R: RelationsState, r: RngState, race: string, family: Fam, parents: string[] = [], gender?: string): KinPerson {
   const id = `k${R.kinNext++}`, g = gender ?? pick(r, ['man', 'woman']);
-  const p: KinPerson = { id, parents, unit: false, gender: g, name: withLast(fallbackName(s, `kin:${id}`, race, g), family) };
+  const d = dealName(s, `kin:${id}`, race, g, { family: family.name, strand: family.strand });
+  const p: KinPerson = { id, parents, unit: false, gender: g, name: d.name, strand: d.strand };
   R.kin[id] = p;
   return p;
 }
 /** A person's parents, made when missing (both, a man and a woman) so a sibling or a cousin can share them. */
-function parentsOf(s: GameState, R: RelationsState, r: RngState, x: KinPerson, race: string, family: string | null): string[] {
+function parentsOf(s: GameState, R: RelationsState, r: RngState, x: KinPerson, race: string, family: Fam): string[] {
   if (!x.parents.length) x.parents = [offScreen(s, R, r, race, family, [], 'man').id, offScreen(s, R, r, race, family, [], 'woman').id];
   return x.parents;
 }
 /** One parent of a person, made when missing (one, any gender). */
-function aParent(s: GameState, R: RelationsState, r: RngState, x: KinPerson, race: string, family: string | null): KinPerson {
+function aParent(s: GameState, R: RelationsState, r: RngState, x: KinPerson, race: string, family: Fam): KinPerson {
   if (!x.parents.length) x.parents = [offScreen(s, R, r, race, family).id];
   return R.kin[x.parents[0]!]!;
 }
@@ -118,9 +121,10 @@ export function joinKin(s: GameState, u: Merc): string | null {
   if (s.relations?.kin[u.id]) return null;
   const r = seedRng(hash(`${s.seed}:kin:${u.id}`));
   if (!chance(r, P.relations.kinChance)) return null;
-  const race = raceOf(u), pool = s.roster.mercs.filter(m => m.id !== u.id && raceOf(m) === race);
+  // D-1186: kin are one people: the anchor is a merc of the newcomer's race and strand (a family's names come from one strand)
+  const race = raceOf(u), strand = strandOf(u), pool = s.roster.mercs.filter(m => m.id !== u.id && raceOf(m) === race && strandOf(m) === strand);
   if (!pool.length) return null;
-  const anchor = pick(r, pool), R = rel(s), a = unitNode(R, anchor), n = unitNode(R, u), g = genderOf(u), family = lastName(anchor.name);
+  const anchor = pick(r, pool), R = rel(s), a = unitNode(R, anchor), n = unitNode(R, u), g = genderOf(u), family: Fam = { name: familyNameOf(anchor.name), strand };
   const w = P.relations.kinWeights, spot = weighted(r, Object.keys(w), k => w[k]!);
   if (spot === 'sibling') n.parents = [...parentsOf(s, R, r, a, race, family)];
   else if (spot === 'parent' && parentFits(s, a, g)) a.parents.push(n.id);
@@ -130,7 +134,6 @@ export function joinKin(s: GameState, u: Merc): string | null {
   else if (spot === 'nephew') n.parents = [offScreen(s, R, r, race, family, [...parentsOf(s, R, r, a, race, family)]).id];
   else if (spot === 'cousin') n.parents = [offScreen(s, R, r, race, family, [...parentsOf(s, R, r, aParent(s, R, r, a, race, family), race, family)]).id];
   else n.parents = [a.id]; // a child (also where a parent or grandparent spot is already full)
-  const named = withLast(u.name, family); // the family's name, unless a unit already holds that name
-  if (![...allUnits(s), ...(s.roster.pens ?? []), ...s.roster.met].some(x => x !== u && x.name === named)) u.name = named;
+  if (family.name) u.name = `${givenOf(u.name)} ${family.name}`; // D-1186: the newcomer takes the family's name (given names never repeat, so the name is free)
   return anchor.id;
 }

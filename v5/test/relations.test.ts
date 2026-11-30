@@ -160,6 +160,7 @@ describe('D-1123 kin: a fixed 8% on a hire or a captive, one family tree', () =>
     for (let i = 0; i < 60; i++) {
       const t = clone(s), u = newMerc(t, { id: `h${i}` });
       u.traits = u.traits.map(x => (x.kind === 'race' ? { ...x, name: race(t.roster.mercs[0]!) } : x)); // the founder's race
+      u.strand = t.roster.mercs[0]!.strand; // D-1186: and its people (kin are one strand)
       t.roster.mercs.push(u);
       const anchor = joinKin(t, u);
       if (anchor) hits.push(`${u.id} ${u.name}: ${kinWord(t, u.id, anchor)} of ${t.roster.mercs.find(m => m.id === anchor)!.name} / ${blurb(t, anchor, u.id)}`);
@@ -168,11 +169,11 @@ describe('D-1123 kin: a fixed 8% on a hire or a captive, one family tree', () =>
     expect(hits).toEqual([
       // D-1185: the same five units roll kin; their dealt names and genders moved (seed 7's board draws no Resist star)
       // D-1179: two anchor on Sela Thorne, now of the founder's race (newMerc draws no room wants); D-1136: newGame no longer draws the starting buildings' slot Types from s.rng
-      'h23 Freya Ashford: grandmother of Ines Ashford / grandson of Freya Ashford',
-      'h35 Astrid Thorne: sister of Sela Thorne / brother of Astrid Thorne',
-      'h37 Anya Ashford: sister of Ines Ashford / brother of Anya Ashford',
-      'h44 Astrid Ashford: aunt of Ines Ashford / nephew of Astrid Ashford',
-      'h56 Nadia Thorne: cousin of Sela Thorne / cousin of Nadia Thorne',
+      'h23 Ulrika Flintshank: grandmother of Garlak Flintshank / grandson of Ulrika Flintshank',
+      'h35 Oldriska Coalripper: sister of Bruzzog Coalripper / brother of Oldriska Coalripper',
+      'h37 Marjana Flintshank: sister of Garlak Flintshank / brother of Marjana Flintshank',
+      'h44 Nella Flintshank: aunt of Garlak Flintshank / nephew of Nella Flintshank',
+      'h56 Noomi Coalripper: cousin of Bruzzog Coalripper / cousin of Noomi Coalripper', // D-1186: the same five, the engine's names (the test sets each newcomer's race and strand to the founder's after its name was dealt)
     ]);
   });
 
@@ -199,13 +200,13 @@ describe('D-1123 kin: a fixed 8% on a hire or a captive, one family tree', () =>
   it('a hire that rolls kin posts Kin found; a captive kept posts Kin in chains and gives the merc its moodlet while held', () => {
     const s = newGame({ seed: 7 }), race = s.roster.mercs[0]!.traits.find(t => t.kind === 'race')!.name;
     const t = clone(s), u = newMerc(t, { id: 'h37' }), c = newMerc(t, { id: 'h56', captive: true });
-    for (const x of [u, c]) x.traits = x.traits.map(y => (y.kind === 'race' ? { ...y, name: race } : y));
+    for (const x of [u, c]) { x.traits = x.traits.map(y => (y.kind === 'race' ? { ...y, name: race } : y)); x.strand = s.roster.mercs[0]!.strand; } // D-1186: kin are one strand
     t.roster.mercs.push(u);
     t.roster.pens.push(c);
     relationsStep(s, t, [{ t: 'hire', unit: 'h37', text: '' }, { t: 'keep', unit: 'h56', text: '' }]);
     expect(t.relations!.notices.map(n => `${n.kind} ${n.star} ${n.class}: ${n.text}`)).toEqual([
-      'kinFound 2 notice: Anya Ashford turned out to be kin of Ines Ashford (sister).', // D-1185: the dealt names moved (no Resist star drawn); D-1179, D-1136 before it
-      'kinChains 3 news: Pell Ashford was taken captive, kin of Anya Ashford (cousin).', // the anchor drawn from the mercs of its race, the new sister among them
+      'kinFound 2 notice: Marjana Flintshank turned out to be kin of Garlak Flintshank (sister).', // D-1186: the engine's names // D-1185: the dealt names moved (no Resist star drawn); D-1179, D-1136 before it
+      'kinChains 3 news: Heilrat Flintshank was taken captive, kin of Marjana Flintshank (cousin).', // the anchor drawn from the mercs of its race, the new sister among them
     ]);
     expect(t.chronicle!.slice(-2).map(e => memoryText(t, e))).toEqual(t.relations!.notices.map(n => n.text));
     relationsWeek(t, [], []);

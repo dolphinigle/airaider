@@ -16,7 +16,7 @@ const SRC = s => s.replace(/^wikt:(.*)$/, (_, c) => 'Wiktionary: ' + c.replace(/
 const uniq = a => [...new Set(a)];
 const groups = {};
 for (const r of sum.rows) (groups[`${r.race} ${r.strand === r.race ? '' : r.strand}`.trim()] ??= {})[r.kind] = r;
-let md = `# E-0418: the name lists (round 4: about 1,000 or more per race and gender)
+let md = `# E-0418: the name lists (round 5: about 1,000 or more per race and gender; the non-human races made in the game)
 
 Built by \`scripts/build-lists.mjs\` (filters in \`scripts/filters.mjs\`, non-human drafts in \`scripts/seeds.mjs\`, family-name parts in
 \`scripts/compounds.mjs\`) from sources fetched by \`scripts/fetch-wikidata.mjs\`, \`scripts/wikt.mjs\`, \`scripts/fetch-r3.mjs\` and \`scripts/fetch-r4.mjs\` into
@@ -34,12 +34,23 @@ Built by \`scripts/build-lists.mjs\` (filters in \`scripts/filters.mjs\`, non-hu
   for (const r of sum.rows) { const t = (race[r.race] ??= { men: 0, women: 0, family: 0 }); t[r.kind] += r.n; }
   for (const [r, t] of Object.entries(race)) md += `| ${r} | ${t.men.toLocaleString('en')} | ${t.women.toLocaleString('en')} | ${t.family.toLocaleString('en')} |\n`;
 }
-md += `
-The designer asked for about 1,000 given names per race and gender (D-1103 point 747). Southern humans stay short: once Arabic,
-Christian, European and Hindu-god names are out, the free sources hold no more names of Persian, Polynesian and island make (the
-round-4 section of \`../README.md\` says which sources were tried). A letter chain trained on each Southern strand's real names would
-reach 1,000; that makes human names up, so it waits for the designer.
+{
+  const south = sum.rows.filter(r => r.race === 'southern'), n = k => south.filter(r => r.kind === k).reduce((a, r) => a + r.n, 0);
+  md += `
+The designer asked for about 1,000 given names per race and gender (D-1103 point 747). Round 5 (point 762, "for southern names, yes let
+common names"): the Persian-style strand keeps the common Persian given names of Arabic origin that carry no religious cue (Kamal,
+Jamal, Karim, Leila); devotional names (the Prophet's family, the Imams, God's names, saints and prophets) stay out. Southern now holds
+${n('men').toLocaleString('en')} men's and ${n('women').toLocaleString('en')} women's given names, its three strands together: still short of 1,000. Every given name
+an Iranian citizen bears on Wikidata was tried (one bearer enough); a name only one citizen bears and no other source holds was mostly a
+foreigner's (Hakob, Vasile, Cuyler) and stays out. The free sources hold no more names of Persian, Polynesian and island make.
 
+**The five non-human races are made in the game** (round 5, points 762-763: "endless variety better"). Their lists here are what the
+build's own run of the generator kept, a sample of the voice; the game makes its names at deal time from \`generators.json\` (the
+drafts and training names of the letter chain, lua-namegen's filtered parts for dragonkin and orcs, the elf compound tables, the
+compound family tables, each source's share), through the same filters, with no other-games blocklist (point 763).
+`;
+}
+md += `
 ## Counts
 
 | List | Men | Women | Family |

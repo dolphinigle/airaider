@@ -9,11 +9,7 @@ export const ATOMS = [
   'ice', 'silk', 'bones', 'copper', 'teeth', 'masks', 'maps', 'reeds', 'drums', 'kettle', 'hooks', 'feathers', 'rust', 'wine', 'chains',
   'mirrors', 'beehives', 'scarecrow', 'ferry', 'cradle', 'gallows', 'banners', 'mushrooms', 'statues', 'coffins', 'nets', 'pigs', 'smoke',
 ];
-/** Name openings (a letter, or a consonant with its vowel): a cheap model gives one name per letter, so the engine deals the start. */
-export const INITIALS = [
-  'Ka', 'Bri', 'To', 'Se', 'Mo', 'Da', 'Li', 'Ve', 'Ru', 'Ha', 'Fi', 'Jo', 'Ne', 'Ol', 'Ya', 'Ze', 'Ca', 'Wi', 'Ta', 'El', 'Ma', 'Pe', 'Gu',
-  'Sa', 'Ro', 'No', 'Ar', 'Is', 'Um', 'Ti', 'Bo', 'Ky', 'Dre', 'Fa', 'Lu', 'Mi', 'Sto', 'Vi', 'He', 'Go',
-];
+// D-1186: the name openings (INITIALS) are gone: the engine deals every name whole (engine/names).
 /** E-0040: what the client wants, for a quest card's hook (left free, Haiku wrote "clear them out" on half the cards). */
 export const GOALS = [
   'clear them out', 'rescue someone taken', 'take back something stolen', 'hunt down their leader', 'hold the place until dawn',

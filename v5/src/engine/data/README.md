@@ -62,3 +62,12 @@ Written by `node tools/balance-apply.mjs` from the balance derivation (`tools/ba
 - `locations[]`: `{type, enemy, name, dir, rooms, curios}`, one a (location type, enemy type) pair; `dir` the image folder `<type slug>/<enemy slug>` in /home/irvan/airaider-assets/locations, served at `/loc/<dir>/cut/` (v5/public/loc, gitignored).
 - `rooms[]`: `{name, slug, hosts, curioTypes, cover}`: `hosts` of curio / fight / boss; `cover` outdoor / sheltered / indoor (point 249); images `cut/room-<slug>.png`.
 - `curios[]`: `{name, slug, type, holds, skills, size, form}`: `holds` the prizes (gold, lootbox, recruit, captive, material, goods, item) and hazards (healing, injure, strengthen, weaken, gate, wound) it can serve; `skills` its 1-4 check skills; images `cut/curio-<slug>-closed|open.png`.
+
+## names/ ← experiments/E-0418-character-names-engine-given-survey-and-proposal/lists (D-1186)
+
+Copied by `node scripts/port-names.mjs` (from `v5/`), after the E-0418 build (`names-spec.md` section 7). **Do not edit by hand.**
+`human.json`: the four human races' real-name lists, `{ "<race>-<strand>-<men|women|family>": [names] }`. `generators.json`: the five
+non-human races' generator data (letter-chain drafts and training names, sound gate, real names taken whole, lua-namegen part grammars,
+elf compound tables, compound family tables, each source's share; catfolk's trade houses) and `blocked`, the words a made name never is.
+Read by `engine/names` (dealing) and `engine/names/generate.ts` (making); each race loads apart, so a race's list could later come from
+a generator made at game start.

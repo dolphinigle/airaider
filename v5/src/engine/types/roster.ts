@@ -47,7 +47,9 @@ export interface BattleSkillState {
 /** A merc; a thrall is the same shape with thrall: true (D-0299: a merc that can't quest; D-0428 renamed the shipped captive). */
 export interface Merc {
   id: string;
-  name: string;
+  name: string;            // "Given Family", dealt by the engine (engine/names; E-0418, D-1186): never written by the AI
+  strand?: string;         // D-1186: the people its name comes from (a human race's strand: nordic, slavic, castle, ...; a non-human race: the race); kin share it
+  epithet?: Epithet;       // D-1186: what the company calls it, earned once and kept (engine/names/epithets): flavor only
   thrall: boolean;
   /** D-0911: a captive's or thrall's art key, fixed when the unit is made ("<race>-<gender>/thrall-<skill>"); it keeps that image for good,
    *  also when it converts to a merc (the designer: "captives that get CONVERTED to merc doesnt get heir image changes. images are generated once"). */
@@ -239,3 +241,17 @@ export type RosterEvent =
   | { t: 'skillXp'; unit: string; skill: string; gained: number; level: number; xp: number; need: number | null; why?: SkillXpWhy; slowed?: boolean; stop?: string; text: string }
   | { t: 'starUp'; unit: string; skill: SkillName; from: Star; to: Star; gold: number; text: string } // D-0474: a Skill Star-up bought (its gold, for the bench)
   | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'ticket'; id: string; gold: number; text: string };
+
+/** D-1186 (E-0418 names-spec.md section 5): a unit's epithet ("the Unbroken"), flavor only: its words, why it was earned (the card's line
+ *  under it), the week, and its rarity tier (the chronicle's). */
+export interface Epithet { word: string; why: string; week: number; rarity: number }
+
+/** D-1186: the names dealt in this game (engine/names): every given name and family name, lower-case, so none comes back; and the one
+ *  envoy and the one leader of each faction, the same person all game. */
+export interface NamesState {
+  given: string[];
+  family: string[];
+  envoys?: Record<string, FactionPerson>;
+  leaders?: Record<string, FactionPerson>;
+}
+export interface FactionPerson { name: string; gender: string; strand: string }

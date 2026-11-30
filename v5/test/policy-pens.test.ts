@@ -175,9 +175,10 @@ describe('D-0428 S5: the Pens door and the captive reveal call', () => {
     s = step(s, choices(s).find(c => c.cmd.t === 'keep')!.cmd).state;
     expect(s.roster.pens.at(-1)!.name).toBe(fallback); // AI off: nothing answers, the engine's name stands
     const req = aiRequests(s).find(r => r.ref === m.id)!;
-    const name = `${(req as { initial: string }).initial}ova`;
-    const after = step(s, { t: 'aiText', id: req.id, out: { name, persona: 'Paranoid rogue with a soft heart', bio: 'A salt-marsh ferrywoman who knew every channel and every smuggler.' } } as Command).state;
-    expect(after.roster.pens.at(-1)!.name).toBe(name);
+    // D-1186: the name is the engine's: the call is handed it whole and a name in the reply is ignored
+    expect((req as { name: string }).name).toBe(fallback);
+    const after = step(s, { t: 'aiText', id: req.id, out: { name: 'Zorbova', persona: 'Paranoid rogue with a soft heart', bio: 'A salt-marsh ferrywoman who knew every channel and every smuggler.' } } as Command).state;
+    expect(after.roster.pens.at(-1)!.name).toBe(fallback);
     expect(after.roster.pens.at(-1)!.persona).toBe('Paranoid rogue with a soft heart');
   });
 });

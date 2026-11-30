@@ -156,7 +156,7 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     const s2 = step(s, { t: 'aiText', id: req.id, out }).state, m = s2.roster.hidden!.tx!;
     if (req.work.n) for (const k of out.work as string[]) expect(m.skills[k as keyof typeof m.skills]).toBeTruthy();
     for (const k of req.known) expect(m.skills[k as keyof typeof m.skills]).toBeTruthy(); // D-0466: the given facts (the wild, a lean's skill) stand
-    expect(m.name).not.toBe(m0.name);
+    expect(m.name).toBe(m0.name); // D-1186: the engine's name; a name in the reply is ignored
     expect(m.backstory).toBe('A cold wind moves through the reeds.');
     expect(s2.rng).toEqual(s.rng); // ui-ai.md checklist 18
     expect(aiRequests(s2).filter(r => r.kind === 'abilities').length).toBe(1); // D-0561 item 8: one fight call a merc
@@ -350,7 +350,8 @@ describe('the rng contract (ui-ai.md checklist 18)', () => {
     const off = await play(false), on = await play(true);
     expect(on.rng).toEqual(off.rng);
     expect(on.history.map(h => [h.gold, h.mercs, h.levelSum, h.quest?.outcome])).toEqual(off.history.map(h => [h.gold, h.mercs, h.levelSum, h.quest?.outcome]));
-    expect(on.roster.mercs.map(m => m.name)).not.toEqual(off.roster.mercs.map(m => m.name)); // the text did land
+    expect(on.roster.mercs.map(m => m.name)).toEqual(off.roster.mercs.map(m => m.name)); // D-1186: names are the engine's, the same with the AI on
+    expect(on.roster.mercs.map(m => m.backstory)).not.toEqual(off.roster.mercs.map(m => m.backstory)); // the text did land
   });
 
   it('every call failing: the game runs on its own text and the queue stays small (checklist 16)', async () => {

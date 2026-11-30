@@ -1,9 +1,10 @@
 // The reveal call for a recruit or a captive ticket's Stranger, a thrall once kept (D-0428; D-0298, D-0304, D-0309): one call when the player meets a Stranger (and for each
 // starter at new game, its skills fixed). The model picks the skills from the engine's deals and the room's Style, then names
-// the old trade and the person, then takes one or two of the dealt archetypes and writes the Persona from them (D-0618, D-0619), then Bio (D-0339). The fighting style and weapon are the fight call's (D-0561 item 8). D-0466, D-0467: the ticket's leans
+// the old trade, then takes one or two of the dealt archetypes and writes the Persona from them (D-0618, D-0619), then Bio (D-0339). D-1186: the
+// person's name is the engine's, handed over whole on the card's first line; the model never writes or completes it (D-1103 point 730). The fighting style and weapon are the fight call's (D-0561 item 8). D-0466, D-0467: the ticket's leans
 // that applied are on the card as given facts (race (a human race's mask, D-0821), gender, traits, the skills they know and fight with); the model writes flavor around them.
-// Schema order: picks, name, personality, then life history (D-0341), then the greeting (D-0594: its first words to the leader;
-// D-0620, D-0622: plain talk to a stranger, whether it gives the name dealt by the engine, D-0614). E-0215 round 5: each dealt archetype
+// Schema order: picks, the trade, personality, then life history (D-0341), then the greeting (D-0594: its first words to the leader;
+// D-0620, D-0622: plain talk to a stranger, whether it gives its dealt first name, D-0614). E-0215 round 5: each dealt archetype
 // carries an authored "Talks" cue, and the call is dealt three gold-standard greetings and two card lines from other Personas.
 // D-0598: the first speech example is the card's line to the leader, the second an everyday remark.
 
@@ -27,7 +28,7 @@ const FORMS = new Map(ARCHETYPES.flatMap(a => { const all = [a.name, ...Object.v
 export function recruitSamples(r: RecruitReq, skip?: string): { greets: GoldSample[]; cards: GoldSample[] } {
   const mine = new Set(r.archetypes.flatMap(a => FORMS.get(a.name) ?? [a.name]));
   const ok = GOLD_SAMPLES.filter(g => g.id !== skip && !g.archetypes.some(a => mine.has(a)));
-  const order = (k: string, xs: readonly GoldSample[]): GoldSample[] => [...xs].sort((x, y) => hash(`${r.ref}:${r.initial}:${r.atom}:${k}:${x.id}`) - hash(`${r.ref}:${r.initial}:${r.atom}:${k}:${y.id}`));
+  const order = (k: string, xs: readonly GoldSample[]): GoldSample[] => [...xs].sort((x, y) => hash(`${r.ref}:${r.name}:${r.atom}:${k}:${x.id}`) - hash(`${r.ref}:${r.name}:${r.atom}:${k}:${y.id}`));
   return { greets: order('greet', ok).slice(0, 2), cards: order('card', ok.filter(g => g.card)).slice(0, 1) };
 }
 
@@ -41,7 +42,7 @@ export const REMARKS = ['Got the fence fixed. Took all morning.', 'Whoever made 
 export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
   const props: Record<string, Schema> = {}, who = `${r.race} ${r.gender}`, { greets, cards } = recruitSamples(r, skip);
   const lines = [
-    `A character's card: ${an(who)}, once ${an(r.background.toLowerCase())}.${r.found ? ` How they were met: ${r.found}.` : ''}`,
+    `A character's card: ${r.name}, ${an(who)}, once ${an(r.background.toLowerCase())}.${r.found ? ` How they were met: ${r.found}.` : ''}`, // D-1186: the dealt name, whole
     `Traits: ${list(r.traits) || 'none'}.`,
     ...(r.quirk ? [`Speech quirk: ${r.quirk}.`] : []),
     ...(r.known.length ? [`They already know ${list(r.known.map(k => gloss(k)))}.`] : []),
@@ -57,7 +58,6 @@ export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
   } else if (r.battle.deal.length) lines.push(`They fight with ${list(r.battle.deal.map(k => gloss(k)))}.`);
   lines.push(
     `background: their exact former trade in one or two words, a specific kind of ${r.background.toLowerCase()}.`,
-    `name: a given name that fits them, starting with ${r.initial}.`,
     // D-0618, D-0619: the dealt archetypes; E-0215 round 6 (the designer: prompts for cheap models are SIMPLE): the name and how it talks only
     'Archetypes that fit them, and how each talks:',
     ...r.archetypes.map(x => `- ${x.name}: ${x.talk || x.what}`),
@@ -72,18 +72,18 @@ export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
     // D-0620, D-0622: the first words a real person says to a stranger, the name dealt (D-0614). D-0613: a captive has no greeting
     ...(r.captive ? [] : [
       // D-0624: an unnamed greeting starts from what they do (E-0215 round 6: 5 of 14 unnamed said their name anyway); D-0641: the skill is dealt (`does`), so the line matches the card
-      `greeting: their first words to the leader, a stranger${r.named ? ': their first name, then' : ', starting with'} what they do, ${r.does ? gloss(r.does) : 'one of their skills above'}, in their own words; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.`,
+      `greeting: their first words to the leader, a stranger${r.named ? `: their first name, ${r.name.split(' ')[0]}, then` : ', starting with'} what they do, ${r.does ? gloss(r.does) : 'one of their skills above'}, in their own words; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.`,
       // D-0625, D-0626: two short lines each for the three things the player does to them again and again
       'lines: what they say when given a job, sent on a quest, or given an item: two of each, three to seven words, plain, not about any one job, quest or item, as "Fine. I\'ll get started."',
     ]),
-    'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.',
+    'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far; anyone else in it goes by a role (a mentor, a captain), never a name.', // D-1186: the engine names every person
     // D-1145 (D-1103 points 538-540, 594-595, 613): its own Quarters goods ride this call, picks on each tier's fixed pool, after the bio (they follow from who the card is)
     ...(r.quarters ? [`quarters: what they would like to keep in their room, to suit who they are, even before they own it: ${num(r.quarters.n)} different goods from each list.`, // the reader check: wants, not what a plain drifter owns
       ...Object.entries(r.quarters.pools).map(([t, pool]) => `- ${quartersKey(t)}: ${list(pool)}`)] : []),
     'Bio and speech fit in a hundred forty characters. Examples from other characters:',
     'Bio: A border guide who led caravans and smugglers through the marshes for a price.',
-    ...(r.captive ? [] : [...greets.map(g => `Greeting (${g.persona}): ${g.greeting}`), ...cards.map(g => `Card line (${g.persona}): ${g.card}`), `Remark: ${REMARKS[hash(`${r.ref}:${r.initial}:remark`) % REMARKS.length]}`]),
+    ...(r.captive ? [] : [...greets.map(g => `Greeting (${g.persona}): ${g.greeting}`), ...cards.map(g => `Card line (${g.persona}): ${g.card}`), `Remark: ${REMARKS[hash(`${r.ref}:${r.name}:remark`) % REMARKS.length]}`]),
   );
-  Object.assign(props, { background: str, name: str, archetypes: arr(strEnum(r.archetypes.map(x => x.name)), 2, 1), persona: str, voice: strEnum(r.archetypes.map(x => x.name)), speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, ...(r.quarters ? { quarters: obj(Object.fromEntries(Object.entries(r.quarters.pools).map(([t, pool]) => [quartersKey(t), arr(strEnum(pool), r.quarters!.n)]))) } : {}), ...(r.captive ? {} : { greeting: str, lines: obj({ job: arr(str, 2), quest: arr(str, 2), gift: arr(str, 2) }) }) });
+  Object.assign(props, { background: str, archetypes: arr(strEnum(r.archetypes.map(x => x.name)), 2, 1), persona: str, voice: strEnum(r.archetypes.map(x => x.name)), speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, ...(r.quarters ? { quarters: obj(Object.fromEntries(Object.entries(r.quarters.pools).map(([t, pool]) => [quartersKey(t), arr(strEnum(pool), r.quarters!.n)]))) } : {}), ...(r.captive ? {} : { greeting: str, lines: obj({ job: arr(str, 2), quest: arr(str, 2), gift: arr(str, 2) }) }) });
   return { name: 'recruit', system: 'You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.', user: lines.join('\n'), schema: obj(props) };
 }

@@ -101,6 +101,12 @@ function PowerEmblem({ s, m }: { s: GameState; m: Merc }) {
   );
 }
 
+/** D-1186 (E-0418 names-spec.md section 5): the unit's epithet, if any, with its reason under it: flavor only, the card's quiet line. */
+function EpithetLine({ m }: { m: Merc }) {
+  if (!m.epithet) return null;
+  return <p className="mc-epithet" data-testid="merc-epithet" {...tip([`${m.name} ${m.epithet.word}`, m.epithet.why])}>“{m.epithet.word}” <small className="note">· {m.epithet.why}</small></p>;
+}
+
 /** D-0344 and ui-language.md 4 (AI lines): the Bio, then the Persona, as one italic muted line cut to one line; the tip holds the
  * whole Bio and Persona. Nothing when the unit has none (older saves). D-0598: the merc's own words are the card's speech bubble. */
 function Bio({ m }: { m: Merc }) {
@@ -424,6 +430,7 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
           {wants.map(w => <p key={w} data-testid="captive-want">⚖️ {w}</p>)}
           {captiveWardNote(s, m) && <p className="warnline" data-testid="captive-ward">🔒 {captiveWardNote(s, m)}</p>}
           <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
+          <EpithetLine m={m} />
           <Bio m={m} />
           <Attrs m={m} />
           <Skills s={s} cs={cs} send={send} m={m} />
@@ -516,6 +523,7 @@ export function MercCard({ s, cs, send, act }: ScreenProps) {
           {lock && <p className="warnline" data-testid="merc-lock">🔒 {lock} (unlock it on the {"Captive Yard"} card or Pens: the progress resets)</p>}
           {pb && <p className="row" data-testid="to-pens"><ChoiceBtn c={pb} send={send} kind="small" title={pb.label}>↩ Back to the pens</ChoiceBtn><span className="note small"> free: keeps its skills and traits, loses its level; frees its cell</span></p>}
           <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
+          <EpithetLine m={m} />
           <Bio m={m} />
           <p className="note small" data-testid="merc-origin" {...tip(['Origin', 'the faction this unit comes from: flavour'])}>Origin: {originText(s, m)}</p>
           <LevelBlock s={s} m={m} lv={lv} send={send} />

@@ -120,7 +120,7 @@ describe('D-0721 part 3: a ticket\'s recruit exists before the reveal', () => {
     expect(r).toBeTruthy(); // asked when the ticket was made, not at the click
     const out = repick(r), s1 = go(s, { t: 'aiText', id: r.id, out }), hid = s1.roster.hidden![t.id]!;
     if (r.work.n && !r.work.deal.slice(0, r.work.n).every(k => (out.work as string[]).includes(k))) expect(hid.skills).not.toEqual(m0.skills);
-    expect(hid.name).toBe('Nessa Vane');
+    expect(hid.name).toBe(m0.name); // D-1186: the engine's name stands (a name in the reply is ignored)
     const ab = aiRequests(s1).find(x => x.kind === 'abilities' && x.ref === hid.id);
     if (hid.battle.length || hid.improvised) expect(ab && [ab.kind === 'abilities' && ab.skill, ab.week]).toEqual([(hid.battle[0] ?? hid.improvised)!.skill, r.week]); // then its fight call, as long-lived
     const s2 = go(s1, { t: 'reveal', ticket: t.id }), met = s2.roster.met.at(-1)!;
@@ -130,13 +130,14 @@ describe('D-0721 part 3: a ticket\'s recruit exists before the reveal', () => {
     expect(s2.roster.hidden?.[t.id]).toBeUndefined();
   });
 
-  it('once revealed, a late answer writes the name and text only', () => {
+  it('once revealed, a late answer writes the text only (D-1186: never the name)', () => {
     const { s, t } = held(12), m0 = s.roster.hidden![t.id]!, r = recruitReq(s, m0.id);
     const s1 = go(s, { t: 'reveal', ticket: t.id }), shown = s1.roster.met.at(-1)!;
     const s2 = go(s1, { t: 'aiText', id: r.id, out: repick(r) }), late = s2.roster.met.at(-1)!;
     expect(late.skills).toEqual(shown.skills);
     expect(late.battle).toEqual(shown.battle);
-    expect(late.name).toBe('Nessa Vane');
+    expect(late.name).toBe(shown.name);
+    expect(late.backstory).toBe('She came in with the salt carts and stayed.');
   });
 
   it('the same ticket rolls the same recruit whenever it is rolled (prepared or at the reveal)', () => {

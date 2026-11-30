@@ -499,7 +499,7 @@ export function makeThreatQuest(s: GameState, t: QuestThreat): Quest {
   q.threat = t;
   q.stands = t.due;
   const f = t.faction ? FACTION[t.faction] : undefined;
-  if (f) q.faction = { id: f.id, envoy: envoyName(s, f, q.id), ...(float(s.rng) < P.factionDeals.weirdChance ? { weird: rollWeird(s.rng, f) } : {}), favour: {} };
+  if (f) q.faction = { id: f.id, envoy: envoyName(s, f), ...(float(s.rng) < P.factionDeals.weirdChance ? { weird: rollWeird(s.rng, f) } : {}), favour: {} };
   Object.assign(q, questStamp(s, q));
   fillRewards(s, q, targetingOpen(s) ? s.quest.target.kinds : [], squad);
   Object.assign(q.place, questSky(s, q));

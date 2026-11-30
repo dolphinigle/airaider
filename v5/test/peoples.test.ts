@@ -5,7 +5,8 @@ import { aiRequests, newGame } from '../src/engine/index';
 import { HUMAN_RACES, RACES, RACE_NAMES, RACE_STYLES, isHuman, raceForAi, raceFromAi, raceLabel, styleFits } from '../src/engine/data';
 import { leanText } from '../src/engine/roster';
 import { artKey, dealUnitLeans, newMerc, pickRace, whoText } from '../src/engine/roster';
-import { PEOPLE_NAMES, recruitRequest } from '../src/engine/text';
+import { recruitRequest } from '../src/engine/text';
+import HUMAN_NAMES from '../src/engine/data/names/human.json';
 import { promptFor } from '../src/ai/index';
 import { seedRng } from '../src/engine/rng';
 import type { Merc } from '../src/engine/types';
@@ -64,13 +65,14 @@ describe('D-0818: the four human peoples', () => {
     expect(HUMAN_RACES.map(r => RACE_STYLES[r])).toEqual([['Rustic'], ['Medieval'], ['Japanese'], ['Tropical']]);
   });
 
-  it('the stand-in name follows the people', () => {
-    const s = newGame({ seed: 8 });
+  it('D-1186: the name follows the people: the lists of a northern strand, the given and the family name from the same strand', () => {
+    const s = newGame({ seed: 8 }), H = HUMAN_NAMES as Record<string, string[]>;
     for (let i = 0; i < 40; i++) {
       const m = newMerc(s, { leans: [{ group: 'Trait', kind: 'race', name: 'northerner', strength: 'guaranteed' }] }), w = m.traits.find(t => t.kind === 'gender')!.name;
-      const [first, last] = m.name.split(' '), list = PEOPLE_NAMES.northerner!;
-      expect(w === 'woman' ? list.women : list.men).toContain(first);
-      expect(list.last).toContain(last);
+      const [first, last] = m.name.split(' ');
+      expect(['nordic', 'slavic']).toContain(m.strand);
+      expect(H[`northern-${m.strand}-${w === 'woman' ? 'women' : 'men'}`]).toContain(first);
+      expect(H[`northern-${m.strand}-family`]).toContain(last);
     }
   });
 
@@ -86,11 +88,11 @@ describe('D-0818: the four human peoples', () => {
       expect(user).not.toMatch(/\b(afric\w*|arab|arabian|muslim|islamic)\b/i); // no real-world region for the southern, no religious cue (the Arabesque Style is no race cue)
       return user.split('\n').find(l => l.startsWith("A character's card"))!;
     };
-    expect(card('easterner')).toMatch(/^A character's card: an East Asian human (man|woman), once/);
-    expect(card('northerner')).toMatch(/^A character's card: a Nordic or Slavic human (man|woman), once/);
-    expect(card('westerner')).toMatch(/^A character's card: a European or Greco-Roman human (man|woman), once/);
-    expect(card('southerner')).toMatch(/^A character's card: a Persian or Polynesian human (man|woman), once/);
-    expect(card('wolfkin')).toMatch(/^A character's card: a wolfkin (man|woman), once/);
+    expect(card('easterner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, an East Asian human (man|woman), once/);
+    expect(card('northerner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a Nordic or Slavic human (man|woman), once/);
+    expect(card('westerner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a European or Greco-Roman human (man|woman), once/);
+    expect(card('southerner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a Persian or Polynesian human (man|woman), once/);
+    expect(card('wolfkin')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a wolfkin (man|woman), once/);
     expect(Object.values(RACE_NAMES).map(x => `${x.shown} ${x.ai}`).join(' ')).not.toMatch(/\b(afric\w*|black)\b/i);
   });
 });

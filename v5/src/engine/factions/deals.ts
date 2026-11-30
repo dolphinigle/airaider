@@ -10,8 +10,7 @@ import { FACTION, FACTIONS, NO_FACTION, type FactionDef } from '../data/factions
 import { RACES, WORK_SKILLS, raceLabel, raceWord } from '../data';
 import type { DealFaction, GameState, OfferKind, RelationEvent, WeirdMod } from '../types';
 import { float, pick, weighted, type RngState } from '../rng';
-import { hash } from '../util';
-import { fallbackName } from '../text';
+import { factionPerson, factionPersonSeen, givenOf } from '../names';
 import { addFavour, favour, questsOpen } from './index';
 import { otherSide, relationOf, runningRelations } from './relations';
 
@@ -116,9 +115,13 @@ export const favourWords = (d: DealFaction): string =>
 
 /** The envoy's title from the roster ("An emissary" → "emissary"). */
 export const envoyTitle = (f: FactionDef): string => f.envoy.replace(/^(an?|the) /i, '');
-/** A hashed envoy name (no rng): a first name of the faction's race (the AI names the envoy when it is on). */
-export const envoyName = (s: GameState, f: FactionDef, key: string): string =>
-  fallbackName(s, `envoy:${key}`, f.race, hash(`${s.seed}:${key}:envoy`) % 2 ? 'woman' : 'man').split(' ')[0]!;
+/** D-1186 (E-0418 names-spec.md section 1): the faction's one envoy for the game, engine-named from its race (no rng); its first name. */
+export const envoyName = (s: GameState, f: FactionDef): string => givenOf(factionPerson(s, f, 'envoy').name);
+/** D-1186: the faction's people in words, both UIs (read only): "Jarl Halvard Torsvik; a shieldbearer, Sigrid Lund, brings its work". */
+export function factionPeopleLine(s: GameState, f: FactionDef): string {
+  const lead = factionPersonSeen(s, f.id, 'leader'), env = factionPersonSeen(s, f.id, 'envoy');
+  return `${f.leader}${lead ? ` ${lead.name}` : ''}; ${f.envoy.toLowerCase()}${env ? `, ${env.name},` : ''} brings its work`;
+}
 /** The card's foot (point 397): "Brought by Sera, emissary of Elven Woods"; a "no faction" card has none. */
 export const broughtBy = (d: DealFaction | undefined): string => {
   const f = factionOf(d);
@@ -157,7 +160,7 @@ export function stampDeal(s: GameState, d: DealPick, key: string, gold: number, 
   const D = P.factionDeals, f = d.faction;
   const weird = quest && float(s.rng) < D.weirdChance ? rollWeird(s.rng, f) : undefined;
   const share = !quest ? D.bonus.request : weird ? D.bonus.weird : D.bonus.quest;
-  return { id: f.id, envoy: envoyName(s, f, key), ...(d.event ? { event: d.event.id } : {}), ...(weird ? { weird } : {}), favour: favourStamp(s, f.id, share, gold) };
+  return { id: f.id, envoy: envoyName(s, f), ...(d.event ? { event: d.event.id } : {}), ...(weird ? { weird } : {}), favour: favourStamp(s, f.id, share, gold) };
 }
 
 // ------------------------------------------------------------ debt (point 488, the events system's door)

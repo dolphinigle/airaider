@@ -3,7 +3,7 @@
 // the AI on or off).
 
 import type { GameState, Lean, Quest, Ticket } from '../types';
-import { hash, hashPick } from '../util';
+import { hashPick } from '../util';
 import { defaultFoeName } from '../fight/foes';
 import { RELIC_SUBTYPES, raceWord, typeSingular, type RelicType } from '../data';
 import { BOSS_WORDS } from './atoms';
@@ -12,49 +12,9 @@ export {
   abilitiesRequest, ruleWords, aiRequests, applyAiText, auditAi, checkReply, line, relicRequest, modLabel, NAME, pruneAi,
   planRunRequest, QUARTERS_TIERS, quartersKey, questDeal, questRequest, quirkSpeech, recruitRequest, reportRequest, runAfterRequest, runRequest, starWord, styleDeal, themeRequest,
 } from './ai';
-export { ATOMS, INITIALS, STUFF, hashDeal } from './atoms';
+export { ATOMS, STUFF, hashDeal } from './atoms';
 
-const FIRST = ['Ash', 'Bryn', 'Cato', 'Dara', 'Edda', 'Fenn', 'Gale', 'Hale', 'Ines', 'Jory', 'Kael', 'Lark', 'Mira', 'Nox', 'Orla', 'Pell', 'Quin', 'Rook', 'Sela', 'Tamsin', 'Ulla', 'Vane', 'Wren', 'Yara', 'Zed'];
-const LAST = ['Ashford', 'Blackwell', 'Crane', 'Dunmore', 'Ember', 'Fallow', 'Greaves', 'Holt', 'Ironside', 'Marsh', 'Northway', 'Pike', 'Rook', 'Stone', 'Thorne', 'Vale'];
-/** D-0818: the four human peoples' stand-in names (plain, period-neutral, D-0820: the northern Nordic and Slavic, the western medieval European, Roman and Greek (D-0834), the eastern Japanese,
- *  Chinese and Korean, the southern Persian-style and Polynesian-style, D-0823). Other races keep the lists above. */
-export const PEOPLE_NAMES: Record<string, { men: string[]; women: string[]; last: string[] }> = {
-  northerner: {
-    men: ['Erik', 'Bjorn', 'Leif', 'Ivar', 'Gunnar', 'Ulf', 'Harald', 'Ivan', 'Dmitri', 'Mikhail', 'Bogdan', 'Yuri'],
-    women: ['Astrid', 'Sigrid', 'Ingrid', 'Freya', 'Solveig', 'Runa', 'Anya', 'Katya', 'Mila', 'Olga', 'Vera', 'Nadia'],
-    last: ['Berg', 'Lund', 'Dahl', 'Holm', 'Vik', 'Novak', 'Koval', 'Horvat', 'Moroz'],
-  },
-  westerner: {
-    men: ['Aldric', 'Roland', 'Gareth', 'Edmund', 'Hugh', 'Walter', 'Marius', 'Cassius', 'Lucius', 'Felix', 'Nikos', 'Leander'],
-    women: ['Maud', 'Agnes', 'Isabel', 'Matilda', 'Edith', 'Cecily', 'Aurelia', 'Livia', 'Lucia', 'Elena', 'Daphne', 'Thalia'],
-    last: ['Ashford', 'Blackwell', 'Crane', 'Holt', 'Marsh', 'Thorne', 'Vale', 'Varro', 'Corvus', 'Doukas', 'Andros'],
-  },
-  easterner: {
-    men: ['Haruto', 'Kenji', 'Takeshi', 'Daichi', 'Ren', 'Wei', 'Jian', 'Liang', 'Bo', 'Minho', 'Jisung', 'Taeyang'],
-    women: ['Akane', 'Yuki', 'Hana', 'Aiko', 'Rin', 'Mei', 'Lian', 'Xiu', 'Ying', 'Jiwoo', 'Seoyeon', 'Minji'],
-    last: ['Sato', 'Mori', 'Tanaka', 'Li', 'Chen', 'Zhao', 'Kim', 'Park', 'Choi'],
-  },
-  southerner: {
-    men: ['Dariush', 'Cyrus', 'Kian', 'Arash', 'Bijan', 'Kaveh', 'Kai', 'Koa', 'Tane', 'Manu', 'Keanu', 'Rangi'],
-    women: ['Shirin', 'Roxana', 'Laleh', 'Parisa', 'Soraya', 'Azita', 'Leilani', 'Tiare', 'Nalani', 'Kaia', 'Hina', 'Malia'],
-    last: ['Azadi', 'Bahrami', 'Rostami', 'Golzar', 'Kahale', 'Makoa', 'Tupou', 'Kealoha'],
-  },
-};
-
-/**
- * A merc's or thrall's fallback name, stable for its id and the game's seed. A name already held by a unit in the fort or
- * among the met Strangers is skipped (E-0039 playtest r2: 25 × 16 names gave two "Jory Northway" within 13 weeks).
- */
-export function fallbackName(s: GameState, key: string, race = '', gender = ''): string {
-  const taken = new Set([...s.roster.mercs, ...s.roster.thralls, ...(s.roster.pens ?? []), ...s.roster.met].map(m => m.name));
-  const own = PEOPLE_NAMES[race], first = own ? (gender === 'woman' ? own.women : own.men) : FIRST, last = own?.last ?? LAST;
-  let name = '';
-  for (let i = 0; i < 50 && (!name || taken.has(name)); i++) {
-    const k = i ? `${key}:${i}` : key;
-    name = `${hashPick(`${s.seed}:${k}:f`, first)} ${hashPick(`${s.seed}:${k}:l`, last)}`;
-  }
-  return name;
-}
+// D-1186: names are the engine's (engine/names: the E-0418 lists and generators); the stand-in name lists and fallbackName are gone.
 
 const PLACES = ['the salt marsh', 'the old mill', 'the north road', 'the sunken chapel', 'the quarry', 'the border fort', 'the ash woods', 'the river ford'];
 const GOALS = ['Clear', 'Scout', 'Raid', 'Escort through', 'Hunt in', 'Secure'];

@@ -27,7 +27,7 @@ export interface QuestReq extends ReqBase {
   boss: boolean;                                 // the card has a boss to name (E-0387 section 9: easy has none, point 136)
   // D-1124 (D-1103 point 397): a faction quest's sender: the faction's name, story, how its work arrives and how it talks (the roster's), its
   // sample line, and the envoy's title; the hook is written in the envoy's voice and the call names the envoy
-  faction?: { name: string; story: string; form: string; voice: string; line: string; envoy: string };
+  faction?: { name: string; story: string; form: string; voice: string; line: string; envoy: string; who: string; leader: string }; // D-1186: `who` the envoy's dealt first name, `leader` the leader's title and dealt name (the AI never names them)
 }
 
 /** A quest run (D-0309): lines in the order the run shows them. */
@@ -40,7 +40,7 @@ export interface RunReq extends ReqBase {
   // point 154) and its kind (D-1114); room: D-1114, the room of the LOCATION the node plays in; odds: D-1156, the check's pass chance for
   // the merc who faces it as a word band (dialogue's ODDS_WORDS)
   nodes: ({ kind: 'fight'; boss: boolean; foes?: string[]; room?: string } | { kind: 'check'; skill: string; place?: string; prize?: string; endsQuest?: boolean; hazard?: string; room?: string; odds?: string })[];
-  party: { id: string; name: string; persona: string; speech: string; speechExamples?: string[]; speechExample?: string; traits: string[]; ties?: string[] }[]; // ties: D-1123's blurb for each squadmate with family or a status
+  party: { id: string; name: string; persona: string; speech: string; speechExamples?: string[]; speechExample?: string; traits: string[]; ties?: string[]; epithet?: string }[]; // D-1186: `epithet` only on the departure call of a boss beaten // ties: D-1123's blurb for each squadmate with family or a status
   speaking: number[];  // node indices that speak (engine-selected, no gameplay rng): `before` lines; with `after`, the after-lines' nodes
   // D-0599: the departure call, from the run as foreseen: a fact line per speaking node (in `speaking` order), the end in words, and
   // the mercs alive at the end (each gets an end line). Absent: the plan-time call (before lines only).
@@ -58,7 +58,7 @@ export interface RecruitReq extends ReqBase {
   work: { deal: string[]; n: number };           // non-battle skills: pick n
   battle: { deal: string[]; n: number };         // battle skills: pick n (0: none)
   quarters?: { n: number; pools: Record<string, string[]> }; // D-1145 (D-1103 points 538-540, 594-595, 613): its own Quarters goods, pick n a tier from each tier's pool (keys "2"-"4"); absent for a captive
-  initial: string; atom: string;                 // dealt atoms: the name's first letters, a word for the backstory
+  name: string; atom: string;                    // D-1186: the person's dealt name, given whole (the AI never writes or completes it); a dealt word for the backstory
   quirk?: string;                                // D-0548: a rare dealt speech quirk (QUIRKS), stored after the tone words in speech
   archetypes: { name: string; what: string; trait: string; talk: string }[]; // D-0619: the six dealt archetypes (roster/archetypes.ts), each with its meaning, the trait that dealt it and how it talks (E-0215 round 5)
   named?: boolean;                               // D-0614, D-0622: whether its greeting gives its first name (about half); absent for a captive

@@ -68,6 +68,8 @@ export const MEMORY_KINDS: Record<string, MemoryKind> = {
     how: { won: 'quest won', medium: 'medium quest won', hard: 'hard quest won', nightmare: 'nightmare quest won', '*': 'deed' },
   },
   moment: { text: ['{line}'], rarity: 'given', rule: 'set by whoever writes it' },
+  // D-1186 (E-0418 names-spec.md section 5): an epithet earned (engine/names/epithets); its rarity the row's, at least the chronicle's floor
+  epithet: { text: ['The company started calling {who} {about}[: {line}].'], rarity: 'given', rule: "the epithet row's (Uncommon to Legendary), shown in the chronicle" },
 };
 
 /** D-1103 point 753: the building whose workers bring a find from each source (the memory's who). */
@@ -186,7 +188,7 @@ function notice(s: GameState, e: Memory, kind = e.kind): void {
 function questEntries(s: GameState, q: GameState['quest']['board'][number], squad: string[], won: boolean): void {
   const place = q.place?.dir ? { place: q.place.dir } : {}, d = q.difficulty;
   const wins = (s.chronicle ?? []).filter(x => x.kind === 'quest_won'), firstWin = !wins.length, firstOfD = !wins.some(x => x.about?.difficulty === d);
-  remember(s, { kind: won ? 'quest_won' : 'quest_lost', people: who(...squad), ...place, about: { ref: q.id, name: q.title, difficulty: d } });
+  remember(s, { kind: won ? 'quest_won' : 'quest_lost', people: who(...squad), ...place, about: { ref: q.id, name: q.title, difficulty: d, foe: q.foeType } });
   if (!won) return;
   const boss: MemoryAbout = { name: q.bossName, difficulty: d };
   if (memoryRarity('boss_beaten', boss) >= P.memories.chronicleFrom) remember(s, { kind: 'boss_beaten', people: who(...squad), ...place, about: boss });

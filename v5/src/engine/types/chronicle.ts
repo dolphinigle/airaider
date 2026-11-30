@@ -12,7 +12,7 @@ export interface MemoryPerson { id: string; role: 'who' | 'with' }
  * the template reads. `ref` an id or a key (a quest id, a skill name, an injury kind, a ticket source, a leave cause); `name` the thing's
  * own name as it stood (a quest's title, a boss's or a wound's name: a quest leaves the board, so the name is kept); `star` its star.
  */
-export interface MemoryAbout { ref?: string; name?: string; star?: number; difficulty?: Difficulty }
+export interface MemoryAbout { ref?: string; name?: string; star?: number; difficulty?: Difficulty; foe?: string } // D-1186: `foe` a quest's enemy type (the epithet table's Nightmare row)
 
 /** One entry of the chronicle (the page's "One entry"). */
 export interface Memory {

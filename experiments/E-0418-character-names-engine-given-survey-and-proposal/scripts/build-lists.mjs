@@ -32,7 +32,7 @@ function load(src) {
   // wikt:<stem> | wd:given-<lang>:m|f | wd:family-<lang> | cit:<country>:m|f | citfam:<country>
   const [spec, capN] = src.split('@');
   if (capN) { const out = [...load(spec)]; for (let i = out.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; } return out.slice(0, +capN); }
-  const [kind, a, b] = src.split(':');
+  const [kind, a, b, minOver] = src.split(':'); // round 5: cit:<country>:<m|f>:<n>, a candidate source's own minimum of bearers
   if (kind === 'wikt') { const f = RAW + 'wikt/' + a + '.json'; return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : (console.warn('missing', f), []); }
   if (kind === 'wd') {
     const f = RAW + 'wd/' + a + '.csv'; if (!existsSync(f)) return (console.warn('missing', f), []);
@@ -40,7 +40,7 @@ function load(src) {
     if (!b) return rows.map(r => r[0]);
     return rows.filter(r => r[1]?.endsWith(b === 'm' ? MALE : FEMALE)).map(r => r[0]);
   }
-  if (kind === 'cit') { const f = RAW + 'wd/citizens-given-' + a + '.csv'; if (!existsSync(f)) return (console.warn('missing', f), []); const rows = parseCsv(readFileSync(f, 'utf8')); return rows.filter(r => r[1]?.endsWith(b === 'm' ? MAN : WOMAN) && (!CIT_MIN[a] || +r[2] >= CIT_MIN[a])).map(r => r[0]); }
+  if (kind === 'cit') { const f = RAW + 'wd/citizens-given-' + a + '.csv'; if (!existsSync(f)) return (console.warn('missing', f), []); const rows = parseCsv(readFileSync(f, 'utf8')); const min = minOver ? +minOver : CIT_MIN[a]; return rows.filter(r => r[1]?.endsWith(b === 'm' ? MAN : WOMAN) && (!min || +r[2] >= min)).map(r => r[0]); }
   if (kind === 'citfam') { const f = RAW + 'wd/citizens-family-' + a + '.csv'; if (!existsSync(f)) return (console.warn('missing', f), []); return parseCsv(readFileSync(f, 'utf8')).map(r => r[0]); }
   // round 4: people of old states (hist: the first word of the person's label) and medieval people (med: their given-name items)
   if (kind === 'hist') { const f = RAW + 'wd/hist-' + a + '.csv'; if (!existsSync(f)) return (console.warn('missing', f), []); return parseCsv(readFileSync(f, 'utf8')).filter(r => !b || r[1]?.endsWith(b === 'm' ? MAN : WOMAN)).map(r => r[0].split(/[ ,(]/)[0]); }
@@ -108,7 +108,9 @@ const HUMAN = [
   { race: 'southern', strand: 'persian', title: 'Southern human, Persian-style strand',
     // round 4: the other Iranian languages, old and new (Pashto, Dari, Ossetian, Middle Persian, Parthian, Sogdian, Avestan), the
     // citizens of Afghanistan and Tajikistan, and the people of the old Iranian states (Achaemenid, Parthian, Sasanian and after)
-    men: ['wd:given-persian:m', 'wd:given-tajik:m', 'wd:given-kurdish:m', 'cit:iran:m', ...PERSIAN_R4('m')], women: ['wd:given-persian:f', 'wd:given-tajik:f', 'wd:given-kurdish:f', 'cit:iran:f', ...PERSIAN_R4('f')],
+    // round 5 (point 762): every given name an Iranian citizen bears is a candidate (one bearer is enough); "common" (the proof that lets a
+    // name past the foreign-name checks) stays two bearers or more (PERSIAN_R3)
+    men: ['wd:given-persian:m', 'wd:given-tajik:m', 'wd:given-kurdish:m', 'cit:iran:m:1', ...PERSIAN_R4('m')], women: ['wd:given-persian:f', 'wd:given-tajik:f', 'wd:given-kurdish:f', 'cit:iran:f:1', ...PERSIAN_R4('f')],
     family: ['wd:family-persian', 'citfam:iran'] },
   { race: 'southern', strand: 'polynesian', title: 'Southern human, Polynesian-style strand', intl: true,
     men: ['wikt:Hawaiian_male_given_names', 'wd:given-hawaiian:m', 'wd:given-maori:m', 'wd:given-samoan:m', 'wd:given-tongan:m', 'cit:samoa:m', 'cit:tonga:m', 'cit:tuvalu:m', 'cit:cookislands:m', ...POLY_R4('m')],
@@ -165,11 +167,23 @@ const ISLAND_CUT = new Set(('Wisnu Wishnu Syiwa Siwa Shiwa Brahma Kresna Krisna 
 // the round-3 sources (Iranian citizens; Persian, Tajik and Kurdish given names): a name there is not cut as European (Arian, Armin)
 const PERSIAN_R3 = proof(['wd:given-persian:m', 'wd:given-persian:f', 'wd:given-tajik:m', 'wd:given-tajik:f', 'wd:given-kurdish:m', 'wd:given-kurdish:f', 'cit:iran:m', 'cit:iran:f']);
 const NOT_PERSIAN_R4 = new Set(['spanish', 'portuguese', 'french', 'german', 'italian', 'dutch', 'russian', 'ukrainian', 'sanskrit'].flatMap(l => [...load('wd:given-' + l + ':m'), ...load('wd:given-' + l + ':f')]).map(n => F.normalize(n).toLowerCase()).filter(n => !PERSIAN_OWN.has(n)));
+// Round 5 (D-1103 point 762): common Arabic-origin names in that list, of Persian spelling and no religious cue, stay
+// round 5: the names one Iranian citizen bears, and every other Persian-strand source's names, by gender
+const IRAN_ONE = { men: proof(['cit:iran:m:1']), women: proof(['cit:iran:f:1']) };
+const PERSIAN_ELSE = { men: proof(['wd:given-persian:m', 'wd:given-tajik:m', 'wd:given-kurdish:m', ...PERSIAN_R4('m')]), women: proof(['wd:given-persian:f', 'wd:given-tajik:f', 'wd:given-kurdish:f', ...PERSIAN_R4('f')]) };
+const PERSIAN_R4_COMMON = new Set('jamil najib zaman zarif ajmal akhtar azmat shakir zamir fawad hashmat laila farzana shamim zakia fawzia'.split(' '));
 // Round 4, read in full: Arabic-make, Indian, Turkic and other names the new citizen lists brought that the rules above miss
 const PERSIAN_CUT_R4 = new Set(('Euryphon Giorgi Hamazasp Mushegh Hormuz Nila Alogyne Rhodogune Stateira Golinduch Humaira Ifra Andia Diang Murrod Ibn Fakhr Muizz Muayyad Hanzale Ghofrane Fethi Deniz Cao Ferdowsi Rudaki Kisai Istakhri Narshakhi Kartir Babai Aphrahat Joiakim Arukku Berkicho Bisutun Reber Nasten Arbario Abaye Abu Adi Ardi Atate Azin Baban Bernas Dachi Donnes Petenes Rav Raham Ghadam ' +
   'Nosir Sulaimon Usmon Avner Bager Badin Marat Witalij Zallascht Sehla Aamir Aiyub Ajmal Akhtar Anando Ajik Asror Ato Avdar Avrangzeb Awtar Azmat Bagolado Baseer Bazodeo Bedirxan Cano Catullo Choasrao Daoud Davlat Dovud Ehmed Elyas Emran Evde Fawad Fazal Ghadir Gulbiddin Hashmat Hazrat Horun Hossain Husein Iles Ijaz Jamil Javed Jusuf Kabir Kamaljon Lezgin Mansoor Maseh Masood Mati Merxas Mirwais Najib Naveen Nazar Nour Nur Orlagno Pir Piroso Rahmat Razi Roni Saad Saiid Sayed Shahjahan Shakir Shamil Shekib Sidq Sino Sivan Skender Sohib Soleh Soro Suhail Talab Temur Wais Xeter Yanvar Zaid Zaman Zamir Zarif Zol ' +
   'Alie Aliya Alka Amena Asifa Farzana Fauzia Fawzia Hasiba Hila Horia Laila Laili Layla Leena Leeza Lidaa Madina Marzia Mastoora Muazzam Naeema Natalia Nouria Oisha Omina Rahela Razia Sabine Saeeda Safia Safiya Sahira Seema Shamim Shamsia Shila Shukria Soleha Somaya Somiya Sooraya Suraie Suraya Susana Zakia Fotima Sonita Sitara Tomiris').split(' ').map(s => s.toLowerCase()));
 const NOT_PERSIAN = new Set(['turkish', 'azerbaijani', 'armenian', 'hebrew', 'arabic'].flatMap(l => [...load('wd:given-' + l + ':m'), ...load('wd:given-' + l + ':f')]).map(n => F.normalize(n).toLowerCase()).filter(n => !PERSIAN_OWN.has(n)));
+// Round 5 (D-1103 point 762, the designer: "for southern names, yes let common names"): a common Persian given name of Arabic origin
+// (Kamal, Farid, Jamal) stays when it carries no religious cue. "Common" is a name Iranian, Persian, Tajik or Kurdish sources hold
+// (PERSIAN_R3: Wikidata's Persian, Tajik and Kurdish given names and names borne by at least two citizens of Iran), so a name Iranians
+// share with Turkish or Azeri lists (Kamran, Mina, Nahid) stays too. Armenian and Hebrew names stay out (a neighbouring people; the
+// Hebrew ones are biblical), and so do Tajik spellings of Arabic names.
+const NOT_PERSIAN_OTHER = new Set(['armenian', 'hebrew'].flatMap(l => [...load('wd:given-' + l + ':m'), ...load('wd:given-' + l + ':f')]).map(n => F.normalize(n).toLowerCase()));
+const commonArabic = l => NOT_PERSIAN.has(l) && !NOT_PERSIAN_OTHER.has(l) && PERSIAN_R3.has(l);
 // Polynesian words are open syllables from a small set of consonants (Hawaiian, Maori, Samoan, Tongan): a name built otherwise came in with a citizen list
 const POLYNESIAN_SOUND = /^((ng|wh|[fghklmnprstvw])?[aeiou])+$/i;
 // the common Japanese surnames (sterpe's list): a given name equal to one reads as a surname (Takahashi)
@@ -178,8 +192,16 @@ const CASTLE_FAMILY = new Set(HUMAN[2].family.flatMap(load).map(n => F.normalize
 // Round 3 (read in full, 2026-11-30): the Persian-style strand keeps names of Persian make. Out: names of Arabic make that the
 // sources list as Persian (most carry a religious sense in Iran: Gholamali, Hojjat, Tahereh), names of neighbouring peoples
 // (Armenian, Kurdish, Uzbek, Tajik forms, Ossetian, Assyrian) and Western names.
-const PERSIAN_CUT = new Set(('Abazar Abolfazl Abul Ahad Akbar Asadollah Ataollah Azhar Azim Bagher Bandar Danial Dovudshoh Emad Emomali Esmaeil Fawzi Fazlollah Firdaws Fouad Fuad Ghasem Ghazanfar Gholam Gholamali Hoji Hojiumar Hojjat Imad Jalal Jalil Jawad Kamal Kurbonali Majid Malek Mansour Mikdad Mokhtar Muharram Nasrollah Nemat Nezam Rajab Rouben Safdar Sajad Sattar Seyed Sobhan Syed Taleb Tohid Vahid Yaghoub Heydar Hessam Ehsan Erfan Heshmat Alexandre Andre George Aramayis Arsen Sarkis Vartan Ninef Zaurbek Azat Karo Kusin Xelil Xero Bawer Sherko Gadobek Mehmon Shirinsho Bekhzod Rovshan Alisher Khurshed Amin Hamid Saeed Said Hadi Mohsen Mahmoud Nasser Asghar Habib Rahim Rahman Latif Masoud Jamal Saber Sadegh Sharif Karim Mojtaba Morteza Reza Hassan Hossein Ali Mehdi Javad Jafar Abbas Kazem Taghi Naghi Ebrahim Esmail Yousef Davoud Soleiman Younes Yaser Yasser Mahdi Hamed Amir Navab Seyyed Mostafa Mohammad Ahmad ' +
-  'Aida Asieh Azam Badri Belcim Camelia Clara Delal Dilan Dilara Elaheh Elham Esmat Farah Fozia Gulgun Habibeh Hadis Hadiseh Hamideh Hanieh Hannaneh Hasina Hoda Homeyra Iran Jamileh Jihan Kobra Lila Lobar Mahboubeh Malakeh Marzieh Marziyeh Massumeh Mobina Mohadeseh Monir Nadiyah Nafiseh Najmeh Noora Raheleh Reyhaneh Romina Rosita Ruken Saeideh Samaneh Saodat Sedigheh Sonia Tahereh Vahideh Yasmine Zohreh Zulekha Gulandom Gulshan Nargis Shamsi Nayereh Soha Somayyeh Ferielle Marjane Bobak Natasha Asmin Zafar Georgy Milad Mohpaykar Sussan Kiana Janan Soheila Nasim Sadaf Zahra Fatemeh Maryam Leila Masoumeh Zeinab Sakineh Roghayeh Khadijeh Robabeh Soghra Ozra Ashraf Sara Fereshteh Malihe Maliheh Akram Effat Ensieh Atefeh Razieh Zeynab').split(' '));
+// Round 5 (D-1103 point 762): round 3's cut split in two. Devotional names (the Prophet's family and companions and their titles, the
+// Imams, God's names and "servant of" forms, the months, saints and prophets) are a religious cue; names of other peoples (Armenian,
+// Assyrian, Ossetian, Kurmanji, Tajik and Uzbek forms, Western names) stay out as not of Persian make. The common secular names of
+// Arabic origin round 3 cut as a flavour call (Kamal, Jamal, Karim, Majid, Masoud, Leila, Elham) are no longer here.
+const PERSIAN_DEVOTIONAL = new Set(('Abazar Abolfazl Abul Ahad Akbar Asadollah Ataollah Bagher Danial Dovudshoh Emomali Esmaeil Fazlollah Firdaws Ghasem Gholam Gholamali Hoji Hojiumar Hojjat Jawad Kurbonali Mikdad Muharram Nasrollah Rajab Rouben Safdar Sajad Sattar Seyed Sobhan Syed Tohid Yaghoub Heydar Erfan Amin Hamid Hadi Mohsen Mahmoud Asghar Rahim Rahman Sadegh Mojtaba Morteza Reza Hassan Hossein Ali Mehdi Javad Jafar Abbas Kazem Taghi Naghi Ebrahim Esmail Yousef Davoud Soleiman Younes Yaser Yasser Mahdi Hamed Seyyed Mostafa Mohammad Ahmad ' +
+  'Asieh Elaheh Esmat Hadis Hadiseh Hamideh Hannaneh Hoda Homeyra Kobra Marzieh Marziyeh Massumeh Mohadeseh Nafiseh Raheleh Sedigheh Tahereh Zulekha Somayyeh Zahra Fatemeh Maryam Masoumeh Zeinab Sakineh Roghayeh Khadijeh Robabeh Soghra Ozra Sara Fereshteh Razieh Zeynab Safia Safiya Madina Marzia Razia').split(' '));
+// devotional stems in any spelling the lists carry (Mohammadreza, Aliasghar, Fatemeh-zahra joined, Zeinabeh)
+const PERSIAN_DEVOTIONAL_STEM = /^(hamad|hamd|daud|davud|daniy|danyal|edris|idris|eshagh|ishaq|benyam|yonat|najaf|moharr?am|muharr?am|rasou?l|sayy?id|hashe?i?m|bat[ou]+l|mou?lou?d|narj[ei]s|motahar|zehra|maede|amene|amine|rabab|halim|zakiy|m[ae]y[st]h?am|huse?yin|abe?di?n|abidin|ammar|moham|muham|mahmo|mahmu|ahmad|ahmed|hamid|hamed|mortez|mortaz|mostaf|mustaf|mojtab|reza|kaz[ei]m|sadegh|sadiq|bagher|baqer|javad|jawad|taghi|taqi|naghi|naqi|mahdi|mehdi|heyd[ae]r|haid[ae]r|abbas|ja[a']?far|hossein|hosein|husse?in|has+an|yas+[ei]r|hojjat|zahra|fatem|fatim|zeyn?ab|zeinab|zainab|masum|masoum|maryam|marzi|razie|sedigh|tahere|kobra|kubra|roghay|ruqay|sakine|khadij|ommol|asieh|somay|hadis|mohad|zulekh|zoleikh|robab|soghra|ozra|elahe|fereshte|sobhan|tohid|towhid|ghasem|qasem|qasim|abol|abul|ebrahim|esma[e]?il|yous[e]?f|davo[u]?d|soleim|younes)/;
+const PERSIAN_CUT = new Set(('Alexandre Andre George Aramayis Arsen Sarkis Vartan Ninef Zaurbek Azat Karo Kusin Xelil Xero Bawer Sherko Gadobek Mehmon Shirinsho Bekhzod Rovshan Alisher Khurshed ' +
+  'Belcim Camelia Clara Delal Dilan Dilara Gulgun Iran Lila Lobar Romina Rosita Ruken Saodat Sonia Yasmine Gulandom Gulshan Nargis Shamsi Ferielle Marjane Bobak Natasha Asmin Georgy Mohpaykar Sussan').split(' '));
 // Round 3: Polynesian forms of English and Bible names (Kimokeo for Timothy, Keoni for John, Sione for John, Malia for Mary).
 // Wiktionary's "from English" categories catch some; the rest were read in full and listed here.
 const POLY_BORROWED = new Set(['Hawaiian_male_given_names_from_English', 'Hawaiian_female_given_names_from_English', 'Hawaiian_terms_borrowed_from_English'].flatMap(c => load('wikt:' + c)).map(n => F.normalize(n).toLowerCase()));
@@ -212,20 +234,25 @@ function check(name, ctx) {
   if (ctx.strand === 'polynesian' && !POLYNESIAN_SOUND.test(name)) return 'not a Polynesian sound';
   if (ctx.strand === 'polynesian' && POLY_BORROWED.has(name.toLowerCase())) return 'a Polynesian form of an English or Bible name';
   if (ctx.strand === 'persian' && PERSIAN_CUT.has(name)) return 'not of Persian make';
+  // round 5 (D-1103 point 762): the devotional names, in any form, are a religious cue (given names; family names have their own rule)
+  if (ctx.strand === 'persian' && ctx.kind !== 'family' && (PERSIAN_DEVOTIONAL.has(name) || PERSIAN_DEVOTIONAL_STEM.test(name.toLowerCase()))) return 'religious cue';
   if (ctx.strand === 'persian' && /(ollah|allah|olah|ali$)|^(gholam|abol|abul|abd|seyy?ed|syed|hojj?|haj)/i.test(name)) return 'not of Persian make';
   { const b = F.brand(name); if (b) return b; }
   if (ctx.h?.minSources && ctx.kind !== 'family' && !ctx.old?.has(name.toLowerCase()) && ctx.support(name.toLowerCase()) < ctx.h.minSources) return 'in one source only';
-  if (ctx.strand === 'persian' && ctx.kind !== 'family' && NOT_PERSIAN.has(name.toLowerCase())) return 'a neighbouring language\'s name';
+  if (ctx.strand === 'persian' && ctx.kind !== 'family' && NOT_PERSIAN.has(name.toLowerCase()) && !commonArabic(name.toLowerCase())) return 'a neighbouring language\'s name';
   // round 4 (the Afghan and Tajik citizen lists): European and Russian given names; Arabic names in Tajik spelling (o for a:
   // Ibrohim, Muso, Qosim); any name with q (the Arabic qaf: Qari, Ishoq, Luqmon); and a hand list read in full
   if (ctx.strand === 'persian' && ctx.kind !== 'family') {
     const l = name.toLowerCase();
-    if (!PERSIAN_R3.has(l) && NOT_PERSIAN_R4.has(l)) return 'a neighbouring language\'s name';
+    if (!PERSIAN_R3.has(l) && (NOT_PERSIAN_R4.has(l) || ENGLISH_GIVEN.has(l))) return 'a neighbouring language\'s name';
+    // round 5: a name only one Iranian citizen bears is kept when another source holds it too (an Iranian, Afghan, Tajik or old Persian
+    // source, or the Arabic names: its origin); alone, it is mostly a foreigner's (Hakob, Vasile, Cuyler)
+    if (!PERSIAN_R3.has(l) && IRAN_ONE[ctx.kind]?.has(l) && !PERSIAN_ELSE[ctx.kind]?.has(l) && !NOT_PERSIAN.has(l)) return 'in one source only';
     // the old Iranian kings and nobles as Greek and Latin writers spelled them (Hystaspes, Mardonius, Artaxias) read Greek, as
     // round 3 found in the Roman and Greek strand: the native forms stay (Ardashir, Hormizd, Narseh)
     if (!PERSIAN_R3.has(l) && /(us|es|as|os|is)$/.test(l)) return 'a Greek or Latin rendering';
     const ar = l.replace(/o/g, 'a'), Ar = ar[0].toUpperCase() + ar.slice(1);
-    if (NOT_PERSIAN.has(ar) || NOT_PERSIAN.has(ar.replace(/u/g, 'ou')) || (ar !== l && PERSIAN_CUT.has(Ar)) || /q/.test(l) || PERSIAN_CUT_R4.has(l)) return 'not of Persian make';
+    if ((!commonArabic(l) && (NOT_PERSIAN.has(ar) || NOT_PERSIAN.has(ar.replace(/u/g, 'ou')))) || (ar !== l && (PERSIAN_CUT.has(Ar) || PERSIAN_DEVOTIONAL.has(Ar))) || /q/.test(l) || PERSIAN_CUT_R4.has(l)) return 'not of Persian make';
   }
   if (ctx.strand === 'persian' && ctx.kind === 'family' && /(yan|stein|berg|son|sen|ski)$/.test(name.toLowerCase())) return 'a neighbouring language\'s name';
   // round 3: an Iranian family name has an Iranian ending (-i, -ian, -zadeh, -pour, -nejad, -far, -nia, -rad...); the rest of the
@@ -262,7 +289,8 @@ function check(name, ctx) {
   }
   if (ctx.fantasy && REAL.has(name.toLowerCase()) && !ctx.own?.has(name.toLowerCase())) return 'a human name';
   if (ctx.fantasy && F.properNoun(name)) return F.properNoun(name);
-  if (ctx.fantasy) { const g = F.otherGame(name); if (g) return 'another game\'s name (in Fort of Chains\' lists)'; if (ctx.voice && !ctx.seeds?.has(name) && !ctx.voice(name)) return 'off the race\'s voice'; }
+  // round 5 (D-1103 point 763, the designer: "dont do that checking. even if it hits its fine"): no other-games blocklist
+  if (ctx.fantasy && ctx.voice && !ctx.seeds?.has(name) && !ctx.voice(name)) return 'off the race\'s voice';
   return null;
 }
 function note(listId, reason, name) {
@@ -271,7 +299,8 @@ function note(listId, reason, name) {
 }
 function runList(listId, names, ctx) {
   const seen = new Set(), kept = [];
-  for (const raw of names) {
+  // round 5: a source label holding spelling variants ("Bijan / Bizhan / Bejan") gives each variant as a candidate
+  for (const raw of names.flatMap(x => String(x).split(/\s+\/\s+/))) {
     const n = F.normalize(raw, { joinHyphen: ctx.h?.joinHyphen });
     const nn = n && n[0] ? n[0].toUpperCase() + n.slice(1) : n;
     if (seen.has(nn)) continue; seen.add(nn);
@@ -423,6 +452,22 @@ for (const h of HUMAN) for (const kind of ['men', 'women', 'family']) {
   }
   lists[id] = { race: h.race, strand: h.strand, kind, title: h.title, sources: h[kind], names: runList(id, src, ctx) };
 }
+// Round 5: the generator data the game reads (lists/generators.json) and the compound joins only a dictionary or a name list can
+// reject (the game ships them as banned pairs; the join rules themselves it runs)
+const GEN = {}, GEN_BANNED = {};
+const KNOWN = F.knownWords();
+const JOIN_RULES = new Set(['doubled letter at the join', 'consonant pile at the join', 'vowels run together', 'says it twice', 'too long']);
+/** lua-namegen's sets for a race and gender, as the build joins them: each rule with its optional parts of 50% or more kept and the
+ *  rest left out, each group's parts without a crude part or an English word (the game joins a rule's parts at deal time) */
+function luaSets(race, kind) {
+  const sets = parseSets(readFileSync(RAW + 'ext/luanamegen-creatures.cfg', 'utf8'));
+  return LUA[race][kind].map(name => {
+    const set = sets[name], groups = {};
+    const rules = set.rules.map(r => r.replace(/^%\d+/, '').replace(/\$(\d+)([A-Za-z])/g, (_, n, g) => (+n >= 50 ? '$' + g : '')));
+    for (const r of rules) for (const m of r.matchAll(/\$([A-Za-z])/g)) groups[m[1]] ??= (set[m[1]] ?? []).filter(p => !LUA_BAD_PART.test(p.toLowerCase()) && !(p.length >= 3 && F.isEnglishWord(p)));
+    return { set: name, rules: [...new Set(rules)], groups, ...(race === 'orc' ? { ahToA: true } : {}) };
+  });
+}
 for (const race of FANTASY) for (const kind of ['men', 'women']) {
   const id = `${race}-${kind}`;
   const seeds = SEEDS[race][kind];
@@ -483,12 +528,28 @@ for (const race of FANTASY) for (const kind of ['men', 'women']) {
       else if (n.length > 10) why = 'too long';
       else if (F.isEnglishWord(l)) why = 'an English word';
       else why = F.readsWrong(n) ?? F.famous(n) ?? F.properNoun(n) ?? F.gender(n, kind, race) ?? (REAL.has(l) ? 'a human name' : null);
+      if (why && !JOIN_RULES.has(why) && why !== 'banned pair') (GEN_BANNED[id] ??= []).push(n);
       if (why) note(id, why, n); else comp.push(n);
     }
     for (let i = comp.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [comp[i], comp[j]] = [comp[j], comp[i]]; }
     const want = Math.round(names.length / 4);
     for (const n of comp.slice(want)) note(id, 'compound past the one-in-five share', n);
     names.push(...comp.slice(0, want)); nComp = Math.min(want, comp.length);
+  }
+  // Round 5 (D-1103 points 762-763, "endless variety better"): the game generates these names at deal time. What it needs: the drafts
+  // and the training names (the letter chain, its order and how often the drafts repeat), the sound gate (the lowest drafts'-sound
+  // score a kept chain name has), the real names taken whole, the grammar's filtered parts, the elf compound tables, and each source's
+  // share of the list, so a deal mixes as the list does. lists/generators.json; v5 copies it (v5/scripts/port-names.mjs).
+  {
+    const chainKept = names.filter(n => isChain(n) || (fromSetL.has(n.toLowerCase()) && !seedSet.has(n)));
+    const g = GEN[race] ??= {};
+    g[kind] = {
+      seeds, train, order: train.length > 150 && TRAIN_MAX[race] > 6 ? 3 : 2, repeat: Math.max(4, Math.ceil(train.length / seeds.length)),
+      gate: chainKept.length ? Math.min(...chainKept.map(score)) : null,
+      own: names.filter(n => ownL.has(n.toLowerCase()) && !seedSet.has(n)), ownShare: +(nOwn / names.length).toFixed(3),
+      ...(LUA[race]?.[kind] ? { lua: luaSets(race, kind), luaShare: +(nLua / names.length).toFixed(3) } : {}),
+      ...(nComp ? { compounds: { ...ELF_GIVEN[race][kind], banned: [...ELF_GIVEN[race][kind].banned, ...(GEN_BANNED[id] ?? [])] }, compShare: +(nComp / names.length).toFixed(3) } : {}),
+    };
   }
   lists[id] = { race, strand: race, kind, title: race, names, seeds: seeds.length, train: train.length, sourced: nSourced, own: nOwn, lua: nLua, compounds: nComp, checked: before,
     sources: ['our drafts (seeds.mjs)',
@@ -536,10 +597,12 @@ for (const [race, t] of Object.entries(COMPOUNDS)) {
     else if (F.isEnglishWord(l)) why = 'an English word';
     else if (F.readsWrong(n) || F.famous(n) || F.properNoun(n)) why = F.readsWrong(n) ?? F.famous(n) ?? F.properNoun(n);
     else if (allNames.has(l)) why = 'another list has it';
+    if (why && !JOIN_RULES.has(why) && why !== 'banned pair') (GEN_BANNED[id] ??= []).push(n);
     if (why) note(id, why, n); else out.push(n);
   }
   lists[id] = { race, strand: race, kind: 'family', title: race, sources: ['compounds.mjs: ' + t.prefix.length + ' prefixes x ' + t.suffix.length + ' suffixes'], names: out };
   compoundInfo[race] = { prefix: t.prefix, suffix: t.suffix, banned: t.banned, bannedWhy: t.bannedWhy, means: t.means, pairs: t.prefix.length * t.suffix.length, kept: out.length };
+  (GEN[race] ??= {}).family = { prefix: t.prefix, suffix: t.suffix, banned: [...t.banned, ...(GEN_BANNED[id] ?? [])] };
 }
 lists['catfolk-family'] = { race: 'catfolk', strand: 'catfolk', kind: 'family', title: 'catfolk', sources: ['compounds.mjs: CATFOLK_HOUSES, one word each'],
   names: runList('catfolk-family', CATFOLK_HOUSES, { kind: 'family', strand: 'catfolk', h: { familyWordsOk: true, houses: true } }) };
@@ -556,6 +619,16 @@ for (const [id, l] of Object.entries(lists)) {
   rows.push({ id, race: l.race, strand: l.strand, kind: l.kind, n: l.names.length, raw: report[id].raw, sources: l.sources });
 }
 writeFileSync(OUT + 'compound-tables.json', JSON.stringify(compoundInfo, null, 1) + '\n');
+GEN.catfolk.family = { list: lists['catfolk-family'].names };
+// every real name (any fetched language), English word, famous, modern or religious name within some race's voice: a made name never
+// is one (the build's "a human name", "an English word", "famous" and "modern" checks need data the game does not carry); the drafts
+// and the real names a race takes whole are not in it
+{
+  const keep = new Set(FANTASY.flatMap(r => ['men', 'women'].flatMap(k => [...GEN[r][k].seeds, ...GEN[r][k].own].map(n => n.toLowerCase()))));
+  const cap = w => w[0].toUpperCase() + w.slice(1);
+  GEN.blocked = [...new Set([...REAL, ...KNOWN])].filter(w => /^[a-z]{3,9}$/.test(w) && !keep.has(w) && FANTASY.some(r => VOICE[r].men(cap(w)) || VOICE[r].women(cap(w)))).sort().join(' ');
+}
+writeFileSync(OUT + 'generators.json', JSON.stringify(GEN) + '\n');
 writeFileSync(OUT + 'drops.json', JSON.stringify(report, null, 1) + '\n');
 // drops by reason, every list
 const reasons = {};

@@ -5,8 +5,8 @@ date: 2026-11-30
 status: done              # planned | running | done | abandoned
 type: research            # sim | playtest | lab | judge | research
 question: How do the best management games name their characters, and what engine-given name system should v5 use so that the AI never writes a name?
-verdict: Round 4 drafted, awaiting designer review (points 747-750). Every race but Southern holds 1,000 or more given names per gender (65,943 names, free sources only); Southern humans hold 610 men and 470 women because the free sources hold no more of Persian, Polynesian and island make once the filters apply (a letter chain on their real names is the way to 1,000, left for the designer). New Island-style Southern strand; each non-human race has a real-language base (wolfkin the archaic Norse north, apart from Northern humans; catfolk Basque and Ancient Egyptian; elves Celtic plus word compounds; dragonkin and orcs lua-namegen syllable joins, MIT). Round 3: the final design, every Fort of Chains list traced to its source; rules in names-spec.md.
-decisions: []
+verdict: Round 5 built into v5 (D-1186): names engine-dealt, the five non-human races generated in the game with no other-games blocklist (points 762-763), Southern's Persian-style strand takes common non-religious names of Arabic origin (Southern now 667 men, 506 women, still short of 1,000), quiet epithets. Round 4 drafted, awaiting designer review (points 747-750). Every race but Southern holds 1,000 or more given names per gender (65,943 names, free sources only); Southern humans hold 610 men and 470 women because the free sources hold no more of Persian, Polynesian and island make once the filters apply (a letter chain on their real names is the way to 1,000, left for the designer). New Island-style Southern strand; each non-human race has a real-language base (wolfkin the archaic Norse north, apart from Northern humans; catfolk Basque and Ancient Egyptian; elves Celtic plus word compounds; dragonkin and orcs lua-namegen syllable joins, MIT). Round 3: the final design, every Fort of Chains list traced to its source; rules in names-spec.md.
+decisions: [D-1186]
 commit: 30963864f
 ---
 
@@ -374,6 +374,46 @@ because the free sources hold no more names of its make once the round 1-3 filte
 
 The designer reads the page and decides whether Southern humans may take names made by a letter chain trained on their real
 names (the way to 1,000), or stay at about 600 real names. Then the decision record and the build as round 3 planned.
+
+## Round 5 (common Southern names; the generators in the game; built into v5; D-1103 points 762-763, D-1186)
+
+### Question
+
+The designer, verbatim. Point 762: "when yous ay "built by" for draognkin, do you mean you generate those names and put it? why not put
+the generator in instead? for southern names, yes let common names." Point 763, on the other-games blocklist catching Elder Scrolls
+names in the orc joins: "wtf, dont do that checking. even if it hits its fine since its based on LUA instaed which predates elder
+scroll." Then: "endless variety better." So: let the Persian-style strand keep common names of Arabic origin with no religious cue,
+drop the blocklist, and make every non-human name in the game at deal time; build the whole system into v5.
+
+### Setup
+
+- `raw/` re-fetched in full on 2026-11-30 (`fetch-r3.mjs`, `fetch-wikidata.mjs`, `fetch-r4.mjs`, `wikt.mjs` on the 150 categories the
+  build reads; no FAILED query). `foc-names.mjs` no longer runs.
+- `build-lists.mjs` (seed 418): the Persian-style cut split into devotional names (a religious cue, with a stem rule for their spellings)
+  and other peoples' names; a name of Arabic origin common in Iran (PERSIAN_R3) passes the neighbouring-language checks, Armenian and
+  Hebrew names do not; every given name an Iranian citizen bears is a candidate, one borne by a single citizen and held by no other
+  source is out (it was mostly a foreigner's: Hakob, Vasile, Cuyler); variant labels ("Bijan / Bizhan") split. The other-games check is
+  gone. The build writes `lists/generators.json` (section 2 of `names-spec.md`) and `lists-readme.mjs`, `embed-lists.mjs` ran after.
+- v5: `v5/scripts/port-names.mjs` copies the human lists and the generator data to `v5/src/engine/data/names/`; `v5/src/engine/names/`
+  deals (`index.ts`), generates (`generate.ts`) and gives epithets (`epithets.ts`).
+
+### Result
+
+- **Southern:** 667 men's and 506 women's given names (Persian-style 247 / 178, from 191 / 142; Polynesian-style 58 / 90; Island-style
+  362 / 238). Kept by the round-5 rule, for example: Farid, Karim, Majid, Masoud, Nasser, Vahid, Kamran, Habib, Ehsan, Aida, Elham,
+  Farah, Jamileh, Kiana, Maral, Reyhaneh, Saba, Sadaf, Sahar, Samira. Still short of 1,000: the free sources hold no more names of
+  Persian, Polynesian and island make once foreign and devotional names are out.
+- **Source drift since round 4:** a re-fetch moved a few lists (Northern Slavic men 527 to 471 and women 488 to 446, from the sources
+  themselves; every other human list within a handful). Northern still holds 1,983 men and 1,399 women.
+- **The generators** (v5's own run, 60 names a race and gender): wolfkin Korsk, Brovik, Gizurr, Kormakr, Hekka, Fenja, Ulfarra; catfolk
+  Jurso, Kasizo, Vazo, Pashi, Nebina, Vessi; elf Oriel, Caelorin, Wisebow, Vaelwen, Iselwen, Greenrose; dragonkin Bazrax, Morvax,
+  Atravorax, Zyvra, Ozvara, Kazessa; orc Rukk, Lorgobb, Uthbrog, Dagra, Zogra, Bruzga. The build's word checks ship as one `blocked`
+  list (108,093 real names, dictionary words, famous and modern names within a voice's reach; the game has no dictionary).
+
+### Verdict
+
+Built (D-1186). Open: Southern stays short of 1,000; a generator for human names was not asked for.
+
 
 ## Sources
 

@@ -11,6 +11,7 @@
 
 import type { GameEvent, GameState, PrepWeek } from '../types';
 import { allUnits } from '../util';
+import { mergeNames } from '../names';
 
 /** The resolved week's fingerprint: cheap, and any difference in the week's play moves it (the dice above all). */
 export function prepKey(s: GameState): string {
@@ -37,7 +38,7 @@ export function keepPrep(s: GameState, c: GameState, mark: PrepMark, ev: GameEve
   const prep: PrepWeek = {
     // D-1126: the events state without its log, and apart the events its start posted (the real week posts its own resolution's)
     week: c.week, key: mark.key, nextId: c.nextId, events: noLog(c.events), posted: (c.events?.log ?? []).filter(e => e.start && e.paper === c.week), board: c.quest.board, contracts: c.contracts, ...(c.broker ? { broker: c.broker } : {}),
-    tickets: c.roster.tickets.filter(t => !mark.tickets.has(t.id)), hidden, stock, tally: { ...c.tally }, ev,
+    tickets: c.roster.tickets.filter(t => !mark.tickets.has(t.id)), hidden, stock, tally: { ...c.tally }, ev, ...(c.names ? { names: c.names } : {}),
   };
   s.prep = prep;
   s.ai.requests.push(...c.ai.requests.filter(r => !mark.requests.has(r.id) && !s.ai.requests.some(x => x.id === r.id)));
@@ -62,6 +63,7 @@ export function adoptPrep(s: GameState, p: PrepWeek, ev: GameEvent[]): void {
   if (p.broker) s.broker = p.broker;
   s.roster.tickets.push(...p.tickets);
   if (Object.keys(p.hidden).length) Object.assign(s.roster.hidden ??= {}, p.hidden);
+  if (p.names) mergeNames(s, p.names); // D-1186: the names the copy dealt stay dealt
   for (const [g, n] of Object.entries(p.stock)) s.stock[g] = (s.stock[g] ?? 0) + n;
   for (const [k, n] of Object.entries(p.tally)) s.tally[k as keyof typeof s.tally] = (s.tally[k as keyof typeof s.tally] ?? 0) + (n ?? 0);
   s.nextId = Math.max(s.nextId, p.nextId);
