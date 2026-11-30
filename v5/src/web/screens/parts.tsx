@@ -6,7 +6,7 @@ import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, Command, GameState, Lean, Merc, Quality, Quest, Relic, StepResult } from '../../engine/types';
 import { TypeIcon } from '../TypeIcon';
 import { typeLabel } from '../../engine/data';
-import { P, choices, modChips, modStar, modText, ATTR_GLYPH, canHoldRelic, heldRelicLine, holderOf, relicFor, relicMenuOpen, relicOf, traitGlyph, traitWants, placeBuys, placeBuyName, type GoodLine } from '../../engine/index';
+import { P, choices, modChips, ATTR_GLYPH, canHoldRelic, heldRelicLine, holderOf, relicFor, relicMenuOpen, relicOf, traitGlyph, traitWants, placeBuys, placeBuyName, type GoodLine } from '../../engine/index';
 import { QualityStar, StarRow, ValueChip, starNum, tipProps } from '../icons';
 import { MOD_ICON, TYPE_ICON, buildingImg, findChoice, goodIcon, hireWarning, r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -16,21 +16,19 @@ export { LeanChips } from '../icons';
 import './base.css';
 import './relics.css'; // D-1179: UnitRelic's badges
 
-/** A quest's enemy type's Weak / Resist as chips (the contract poster's, and the fight stage's top row); D-1000: Weak a flat x2, the Resist with its star. */
+/** A quest's enemy type's Weak / Resist as chips (the contract poster's, and the fight stage's top row); D-1000: Weak a flat x2; D-1185: Resist a flat x0.5, no star. */
 export function TypeChips({ q }: { q: Quest }) {
-  const rs = q.resist ? modStar(q, 'Resist') : 0;
   return <>
     {q.weak && <Chip size="sm" tone="ok" icon={<><span className="qb-tri up">▲</span>{TYPE_ICON[q.weak]}</>} tip={[`Weak: ${typeLabel(q.weak)}`, `${typeLabel(q.weak)} hits x${P.fight.typeWeak}`]} />}
-    {q.resist && <span className="qb-modchip" data-testid="mod-chip" data-mod="Resist"><Chip size="sm" tone="bad" icon={<><span className="qb-tri down">▼</span>{TYPE_ICON[q.resist]}</>} tip={[`Resist: ${typeLabel(q.resist)} · ${starNum(rs)}`, modText('Resist', rs)]} /><StarRow n={rs} size="xs" tip={false} /></span>}
+    {q.resist && <span className="qb-modchip" data-testid="mod-chip" data-mod="Resist"><Chip size="sm" tone="bad" icon={<><span className="qb-tri down">▼</span>{TYPE_ICON[q.resist]}</>} tip={[`Resist: ${typeLabel(q.resist)}`, `${typeLabel(q.resist)} hits x${P.fight.typeResist}`]} /></span>}
   </>;
 }
-/** A quest's battle traits as chips, each tip with the class it wants (D-0556 item 7); D-1000: each starred mod's star under it, in its rarity colour (D-0996). */
+/** A quest's battle traits as chips, each tip with the class it wants (D-0556 item 7); no stars (R99). */
 export function ModChips({ q }: { q: Quest }) {
   const want = traitWants(q);
   return <>{modChips(q).map(c => (
     <span key={c.mod} className="qb-modchip" data-testid="mod-chip" data-mod={c.mod}>
-      <Chip size="sm" icon={MOD_ICON[c.mod] ?? '❔'} tip={[c.star ? `${c.mod} · ${starNum(c.star)}` : c.mod, c.text, want.find(w => w.trait === c.mod)?.wants]} />
-      {c.star != null && <StarRow n={c.star} size="xs" tip={false} />}
+      <Chip size="sm" icon={MOD_ICON[c.mod] ?? '❔'} tip={[c.mod, c.text, want.find(w => w.trait === c.mod)?.wants]} />
     </span>
   ))}</>;
 }

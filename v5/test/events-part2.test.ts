@@ -334,7 +334,7 @@ describe('D-1127 text-playable: the threat card on the board and the paper', () 
     const board = renderScreen(s, []);
     expect(board).toContain(RAID_LINE);
     // D-1147 (point 618): the paper opens with the coming 12 weeks, this week's headline on it and the deadline on its due week
-    expect(paperLines(s)[1]).toBe("NEXT 12 WEEKS: W12 (Spring) now: Raiders Sighted ★★★ · W13 · W14 · W15 (Summer) Deadline: Raiders' camp at the robbers' woods ★★★ · W16 · W17 · W18 (Autumn) · W19 · W20 · W21 (Winter) Winter Comes ★★ · W22 · W23");
+    expect(paperLines(s)[1]).toBe("NEXT 12 WEEKS: W12 (Spring) now: Raiders Sighted ★★★ · W13 · W14 · W15 (Summer) Deadline: Raiders' camp at the mill town ★★★ · W16 · W17 · W18 (Autumn) · W19 · W20 · W21 (Winter) Winter Comes ★★ · W22 · W23");
     expect(paperLines(s).slice(2).filter(l => /Raiders|Deadline/.test(l))).toEqual(RAID_PAPER);
   });
 });
@@ -345,7 +345,7 @@ const RAID_LINE = 'THREAT RAID: due in 3 weeks, one try; if left by Y2 Summer 1 
 // D-1153 (D-1103 point 638): 2x the card's pay, 17 (its budget 18 x the quest's own roll 0.958, D-1103 point 628); was 40, 17 x 2.33 rolled in 2-3x
 const RAIDED_TAKE = 42; // D-1169: 2x a pay the x1.22 multipliers raised (was 34)
 const RAIDED_LINE = 'The raiders came unopposed and took 42 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';
-const DEBT_COUNTS = [360, 26, 13]; // 26 cards in 360 weeks (1 in 15 of the weeks with none up: D-1129, R113; was 24 at 1 in 18), 13 with the weird mod
+const DEBT_COUNTS = [360, 26, 11]; // 26 cards in 360 weeks (1 in 15 of the weeks with none up: D-1129, R113; was 24 at 1 in 18), 11 with the weird mod (13 before D-1185's board drew no Resist star)
 const SOLO_N = 37;
 const SOLO_FIRST: [number, string, string][] = [[2, 'solo.comrade', 'm3'], [3, 'solo.comrade', 'm1'], [7, 'solo.comrade', 'm2'], [8, 'solo.comrade', 'm3']];
 const MOMENT_LINE = 'Hugh and Isabel worked well together at the Farm.'; // D-1179: seed 5's third merc moved with the RNG stream (was Ines)
@@ -353,8 +353,8 @@ const MOMENT_PAPER: string[] = ['MOMENT OF THE WEEK (Hugh Blackwell and Isabel M
 const MOOD_COUNTS = [596, 51, 50]; // 101 in the 564 weeks from week 10: 0.18 a week, the one roll's mood side (D-1153, D-1103 point 635: one random roll a week from week 10; was 64 / 50 on D-1127's own mood roll from week 6)
 const STANDING_LINE = 'Elven Woods favour reached 20: their quests and requests open; their free lane: a 2½★ unit of their people every 10.5 weeks, or a blueprint.';
 const RAID_PAPER: string[] = [
-  `  [BAD] Raiders Sighted ★★★: Bandits are gathering to raid the fort. Their camp is on the board ("Raiders' camp at the robbers' woods"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that).`,
-  `  Y2 Summer 1 (in 3 weeks): Deadline: Raiders' camp at the robbers' woods: if left or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that)`,
+  `  [BAD] Raiders Sighted ★★★: Bandits are gathering to raid the fort. Their camp is on the board ("Raiders' camp at the mill town"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that).`,
+  `  Y2 Summer 1 (in 3 weeks): Deadline: Raiders' camp at the mill town: if left or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that)`,
 ];
 const COMPANY_NOTICES: string[] = [
   "co.skill_star notice 2 p2: Ines Ashford's Nature reached 2★.",

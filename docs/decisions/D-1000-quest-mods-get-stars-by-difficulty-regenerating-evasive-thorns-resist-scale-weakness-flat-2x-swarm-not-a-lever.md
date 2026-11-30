@@ -10,6 +10,8 @@ evidence: [E-0371]        # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
 
+> **Superseded in part by D-1185 (2026-11-30):** the Resist row of item 2 (x0.7 / 0.5 / 0.3 / 0.1 / 0.01 by star) and the reading "Immune folds into Resist's top stars": Resist is now a flat x0.5 with no star (D-1103 point 746). The counter mods' stars had already gone with R99.
+
 ## Context
 
 The balance pass after the quest rework (E-0371, D-0998) left an empty squad winning medium and hard cards 35-39% of the time against the ~10% target (BT-014): the mods are mild and flat, so raw foe strength does the work and general items lift as much as counters. The designer asked (2026-11-18, verbatim):

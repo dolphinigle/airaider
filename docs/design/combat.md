@@ -81,11 +81,11 @@ Mod count odds by star (sketch): 1★ 0/1 at 50/50; 1½★ 0/1/2 at 20/65/15; 2�
 - **Melee and Ranged hits are Physical** (a conversion mod changes it; an improvised attack's type is its class's, D-0631). **A Magic merc's type is picked by the AI** from two dealt when the merc is made (D-0562: the designer, "for most attacks just make it so you ASK the ai to pick the damage element or something."), the engine's first until the call lands, and kept for life. **A Spirit hit is Spirit** (D-0633, the designer: "no damage type should just be ... physical, spirit, frost, lightning, fire, and dark"; replaces D-0561 item 5's untyped Spirit). Six types, `DAMAGE_TYPES`: Physical, Spirit, Frost, Lightning, Fire, Dark (Chaos in the engine). Spirit is weak / resisted / immune like the others: an Unknown quest's dealt pair may name it; the five fixed families keep their pairs, so against them Spirit is neutral. Magic's elements stay four. The Element quality of Materials and relics uses the same six names (D-0635). Only a foe's hit is untyped (never shown).
 - **Dodge, no accuracy:** a merc's dodge (Short, the Evasive mod; base 0) is rolled per foe hit it takes (D-0293). Foes have no dodge; Evasive is their version (D-0315).
 - **Crits:** 5% base (Sharp-eyed +5%, Keen +10%), ×2, rolled once an attack (D-0294).
-- **Type multipliers** (D-1000): Weak x2, Resist by its star (x0.7 at 1★ to x0.01 at 5★); no Immune.
+- **Type multipliers:** Weak x2 (D-1000), Resist x0.5 (D-1185, the designer: "just make resistance = halve damage"), both flat with no star (`P.fight.typeWeak`, `P.fight.typeResist`); no Immune.
 
 ## Battle mods (the quest's traits)
 
-Battle mods are the quest's traits, not a foe's: the AI picks them from an even-threat deal of about 4, shown on the quest card (D-0295, D-0310). **D-1000, D-1001: every starred mod has a star** (1 to 5, by difficulty: easy 1★, medium 1 to 1½★, hard 3★, nightmare 4★, half a star of spread; `P.quest.modStar`), its bite growing steeply with it (`P.fight.modStars`, the Quest Rework artifact v18 section 7). Each mod has a direct counter that switches it off (a Melee poison on the foe its carrier hits, or a Spirit blessing quest-wide) and indirect help from other items (quests.md "Battle items"). A few mods still scale their quest's foe HP and damage (`P.fight.modThreat`: Single target 0.86, Volatile 0.6, Venomous 0.75, E-0372). Readings: D-1008.
+Battle mods are the quest's traits, not a foe's: the AI picks them from an even-threat deal of about 4, shown on the quest card (D-0295, D-0310). **No quest mod has a star now:** D-1000's stars left the counter mods with R99 and the enemy type's Resist with D-1185 (D-1103 point 746: "enemey reisstances having star is not good"). Each mod has a direct counter that switches it off (a Melee poison on the foe its carrier hits, or a Spirit blessing quest-wide) and indirect help from other items (quests.md "Battle items"). A few mods still scale their quest's foe HP and damage (`P.fight.modThreat`: Single target 0.86, Volatile 0.6, Venomous 0.75, E-0372). Readings: D-1008.
 
 | Battle mod | The foes, 1★ / 2★ / 3★ / 4★ / 5★ | Counter (helps) |
 |---|---|---|
@@ -102,7 +102,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 | Single target | 1 foe holding the whole strength (no star) | Arcana, Whetstone, Healing draught |
 | Boss | one bigger foe in the quest's last fight | none needed; Slayer helps |
 | Weak to X | from the enemy type: x2, no star (D-1000) | deal X; the X Bomb |
-| Resist X | from the enemy type: x0.7 / 0.5 / 0.3 / 0.1 / 0.01 (Immune folds into the top stars) | avoid X; a bomb of another element |
+| Resist X | from the enemy type: x0.5, no star (D-1185; was x0.7 / 0.5 / 0.3 / 0.1 / 0.01 by its star, D-1000) | avoid X; a bomb of another element |
 
 - **Matchup chips** (D-0561 item 9): one pure engine function (`matchups`) reads the fields the fight reads (class rule, ability, mods, damage type) and says good or bad with a reason for a merc on a quest; both UIs show them in the squad picker, and the quest card says which classes each trait wants (`traitWants`). A chip exists only where a fight rule does; a hard quest gives the healing and warding abilities a "long quest" chip.
 - **Most fights have 2–4 foes;** Swarm makes 5, Single target 1 (D-0295, D-0310).
@@ -122,7 +122,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 | Humanoid | Chaos (Dark) | Fire |
 | Unknown | the engine deals about 3 balanced pairs or none; the AI picks one | |
 
-- **No Immune roll** (D-1000): the Resist's star sets its cut, x0.1 and x0.01 at the top stars (was: some hard quests' Resist became Immune, D-0310).
+- **No Immune roll** (D-1000; was: some hard quests' Resist became Immune, D-0310): every Resist halves its element's damage (D-1185).
 - **A solo squad's foes are the table's** (`P.quest.sizeThreat` 1 / 1.12 / 1 for squads of 1 / 2 / 3; E-0207: the squad-1 factor was 1.4 when the founder fought with two abilities, and made a solo fight 1.4× long with one attack).
 - **Numbers come from the quest level's table:** HP, hit size and timer, the same for every foe in a fight (D-0297, D-0315), × the two foe scales of D-0561 item 7 (HP 0.367, hits 3.0: D-0575's two thirds of a fight; the hits went to 2.9 for the overkill the bigger hits waste, then back to 3.0 in D-0582's pass after Spirit's help, the Magic prices and D-0583's place passive made play easier; were 0.55 and 2.0 on E-0207). **Each fight's foes take its share of the quest's enemy budget** (D-0604; quests.md "Length"): HP and hits × budget ÷ (normal fights + 1.2), the boss fight × 1.2 of that (`bossShare`; was the boss fight's HP × 1.4 with its hits kept, the coordinator's ruling on E-0207 for D-0556 item 8, and a per-fight `difficultyThreat`). Fewer fights on harder quests, so each hard fight is stronger.
 - **Looks:** one sprite sheet per enemy type, a boss wearing it bigger (E-0388); a type without its own sheet (today Spirits) wears its nearest old family's sheet, normal or boss (D-0310, D-1110); AI-named foes wear their type's sprite. Detail: [ui-ai.md](ui-ai.md).

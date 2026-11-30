@@ -2,7 +2,7 @@
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardBudget, rewardText, rareDrops, starText, targetingOpen, ticketShown, stallFamilies, stallGoods, stallUnit, placeTier, marketClosed, isHalt, projectDims, placeBonus, holderOf, takeOffPreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, questRoute, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, starRarity, BATTLE_ITEM, modChips, modStar, modText, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
+import { P, checkPreview, downCostText, skillGlyph, goldMult, nextSquadStep, questGold, rewardBudget, rewardText, rareDrops, starText, targetingOpen, ticketShown, stallFamilies, stallGoods, stallUnit, placeTier, marketClosed, isHalt, projectDims, placeBonus, holderOf, takeOffPreview, traitWants, homecoming, homeCardText, recapText, squadPower, targetPower, worldView, lockedPlaces, weeksLeft, eliteLine, questRoute, itemLabel, itemOptions, itemSlots, arsenalOpen, estimateQuest, shownSquad, packOf, packText, BATTLE_ITEM, modChips, rarityWord, QUEST_XP_RULE, dropLabel, boxText } from '../../engine/index';
 import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { foeText, makeFoes, HAZARD_WORD, hazardText, placeText, roomName } from '../../engine/index';
 import { threatLine } from '../../engine/events';
@@ -15,8 +15,6 @@ const placeMark = (m: Merc, front: boolean): string => { const b = placeBonus(m,
 
 const dropText = (d: Drop): string => (d.kind === 'ticket' ? ticketShown(d.ticket) : dropLabel(d)); // D-0466: its leans as data; D-1098: the rest with its rarity
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
-/** D-1000: a mod's star as the text UI writes it: "★3 Rare" (the GUI colours the chip's stars by the same rarity, D-0996). */
-const starWord = (star: number): string => `★${star} ${starRarity(star)}`;
 
 /** D-1103 points 153-154: a fight pays gold only; a check names its curio, skill and stake; the treasure holds the rest of the reward.
  *  D-1114: each node's room first ("Forest track: ..."), a hazard its kind and effect, a fight its boon's extra foe HP. */
@@ -45,9 +43,8 @@ function factionCard(s: GameState, q: Quest): string[] {
 }
 
 function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[] {
-  // D-1000: Weak a flat x2; the Resist and every starred mod with its star and rarity word (the GUI's chip colour)
-  const rs = q.resist ? modStar(q, 'Resist') : 0;
-  const type = q.weak || q.resist ? ` · ${q.weak ? `weak ${typeLabel(q.weak)} (x${P.fight.typeWeak})` : ''}${q.weak && q.resist ? ', ' : ''}${q.resist ? `resists ${typeLabel(q.resist)} ${starWord(rs)} (${modText('Resist', rs)})` : ''}` : ' · no weak/resist';
+  // D-1000: Weak a flat x2; D-1185: Resist a flat x0.5, no star
+  const type = q.weak || q.resist ? ` · ${q.weak ? `weak ${typeLabel(q.weak)} (x${P.fight.typeWeak})` : ''}${q.weak && q.resist ? ', ' : ''}${q.resist ? `resists ${typeLabel(q.resist)} (x${P.fight.typeResist})` : ''}` : ' · no weak/resist';
   const out = [
     `${picked ? '▶' : ' '}Q${i + 1} ${q.difficulty.toUpperCase()} · ${q.title} · Lv ${q.level} · squad ${q.size} · target Power ${targetPower(q)} · ${q.foeType}${type}${q.targeted ? ' · TARGETED' : ''}`,
     ...(q.threat ? [`     ${threatLine(s, q)}`] : q.stands != null ? [`     STAYS on the board: ${standsText(s, q)}`] : []), // D-0804; D-1127: a threat card's deadline and stakes

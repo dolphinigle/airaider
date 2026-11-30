@@ -1,7 +1,7 @@
 // The fight's input and output. A fight is a pure function of its input and the rng (combat.md "Simulation"): the quest
 // module builds the input from the run, runs it, and applies the result (HP, injuries, skill use) itself.
 
-import type { BattleMod, BattleSkill, DamageType, SkillName, StarredMod } from '../data/content';
+import type { BattleMod, BattleSkill, DamageType, SkillName } from '../data/content';
 import type { AbilityMod } from './roster';
 import type { EliteMod } from '../data/battleItems';
 
@@ -53,8 +53,7 @@ export interface FightInput {
   difficulty?: string;     // the card's difficulty: Vampiric's E (R93's balanced squad at the card; absent: E 0)
   weak: DamageType | null;
   resist: DamageType | null;
-  immune?: boolean;        // unused since D-1000 (Immune folds into Resist's stars)
-  stars?: Partial<Record<StarredMod, number>>; // D-1000: the Resist's star (absent: 1★)
+  immune?: boolean;        // unused since D-1000 (never dealt; D-1185: Resist a flat x0.5)
   pack?: Record<string, string>; // R99: the squad's whole pack (merc id -> item id): the T3 counters work squad-wide, carrier down or not
   boss?: boolean;          // a boss fight: the clock starts later (D-0561 item 6)
   elite?: EliteMod;        // D-0982: the nightmare's elite mod

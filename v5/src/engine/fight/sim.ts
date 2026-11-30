@@ -12,7 +12,6 @@ import { BATTLE_ITEM, SKINNED, TOUCHED, typeLabel, type BattleItemDef, type Batt
 import type { Difficulty, FightEvent, FightHelp, FightHit, FightInput, FightMerc, FightOutcome, FightResult, FightStat, FightUnit, Foe } from '../types';
 import { abilityOf, MERC_USER, partsOf, ruleOf, type FoeRule } from './abilities';
 import { effectiveness } from './foes';
-import { modValue } from './mods';
 
 const EPS = 1e-6;
 
@@ -68,7 +67,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     if (d?.effect === 'bomb') bomb = d;
   }
   if (input.elite && input.soft) gain *= 1 + I.t4Gain;
-  const resistK = modValue(input, 'Resist');
+  const resistK = F.typeResist;
   const touched = [...mods].map(m => TOUCHED[m]).find(Boolean), touchK = touched ? C.touched * (warded ? I.ward : 1) : 1;
   const skinType = [...mods].map(m => SKINNED[m]).find(Boolean);
   // Vampiric: (1 + E) ÷ vampDiv of the damage the foes deal, E the balanced squad's combat Effectiveness at the card (R93)
@@ -141,7 +140,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     events.push({ t: 'fightStart', at: 0, units, clockAt, text: `The fight starts: ${mercs.map(u => u.name).join(', ')} against ${foes.map(x => x.name).join(', ')}. The clock starts at ${clockAt}s.` });
   }
 
-  // D-0295, D-1000: Weak a flat x2, Resist by its star; null: a foe's hit (untyped)
+  // D-0295, D-1000, D-1185: Weak a flat x2, Resist a flat x0.5; null: a foe's hit (untyped)
   const typeMult = (type: DamageType | null): number => (!type ? 1 : type === input.weak ? F.typeWeak : type === input.resist ? resistK : 1);
   const typeTag = (type: DamageType | null): string => {
     const k = type === input.weak ? F.typeWeak : type === input.resist ? resistK : 1;

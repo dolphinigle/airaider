@@ -125,32 +125,32 @@ describe('D-1125: places on the map', () => {
   it('each quest\'s place carries its LOCATION\'s biome and its region (seed 1\'s first board)', () => {
     const s = newGame({ seed: 1 });
     expect(s.quest.board.map(q => { const p = questPlace(s, q)!; return [p.name, p.biome, p.region, p.cell]; })).toEqual([
-      // D-1179: seed 1's first board moved with the RNG stream (no room wants dealt); D-1136: with the goods rework
-      ['The border wall', 'mountains', 'north', 191],
-      ['The nomad tents', 'desert', 'east', 380],
-      ['The misty lake isle', 'waterside', 'south', 550],
+      // D-1185: seed 1's first board moved with the RNG stream (no Resist star dealt); D-1179, D-1136 before it
+      ['The junk town', 'savanna', 'south-west', 514],
+      ['The burrow beach', 'waterside', 'west', 361],
+      ['The black iron keep', 'volcanic', 'centre', 345],
     ]);
     for (const q of s.quest.board) expect(questPlace(s, q)!.biome).toBe(LOCATIONS.find(l => l.dir === q.place.dir)!.biome);
   });
 
   it('a won quest marks its place (the chronicle\'s quest_won entries), and the text map lists it', () => {
-    const s = newGame({ seed: 1 }), dir = 'waterside/vampires'; // D-1136: a place on seed 1's first board
+    const s = newGame({ seed: 1 }), dir = 'waterside/insects'; // D-1185: a place on seed 1's first board
     remember(s, { kind: 'quest_won', people: [], place: dir, about: { ref: 'q1', name: 'Test', difficulty: 'easy' } });
     remember(s, { kind: 'quest_won', people: [], place: dir, about: { ref: 'q2', name: 'Test', difficulty: 'easy' } });
     expect(wonPlaces(s)).toEqual({ [dir]: 2 });
     expect(mapView(s).quests.find(q => q.id === dir)?.won).toBe(2);
     const text = mapLines(s);
     expect(text[0]).toBe('World map (a picture in the GUI, the quest board\'s background; distance never matters). Base: Waterside (Work Yard +10%, Hunter\'s Lodge −10% goods), at the south (cell 19, 15).');
-    expect(text.some(l => l.includes('The misty lake isle (south, Waterside; south-west of the base, 90 leagues) · won here 2×'))).toBe(true);
+    expect(text.some(l => l.includes('The burrow beach (west, Waterside; west of the base, 170 leagues) · won here 2×'))).toBe(true);
     expect(placeOf(s, 'home/horde')).toMatchObject({ name: 'The war camp, always on the move', biome: 'savanna', region: 'south-west' });
   });
 
   it('D-1146: each quest\'s way from the base in words: eight winds and leagues, ten a cell (display only)', () => {
     const s = newGame({ seed: 1 }); // the base at cell (19, 15), 0-based (18, 14)
     expect(s.quest.board.map(q => questRoute(s, q)!.line)).toEqual([
-      'The border wall · north-west of the base, 110 leagues · Mountains', // D-1179: seed 1's board moved
-      'The nomad tents · north-east of the base, 30 leagues · Desert',
-      'The misty lake isle · south-west of the base, 90 leagues · Waterside',
+      'The junk town · west of the base, 140 leagues · Savanna', // D-1185: seed 1's board moved
+      'The burrow beach · west of the base, 170 leagues · Waterside',
+      'The black iron keep · north-west of the base, 40 leagues · Volcanic',
     ]);
   });
 });

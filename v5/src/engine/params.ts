@@ -859,10 +859,6 @@ export const P = {
     // R99 (Enemy Mods section 1, point 134): the T3 counter mods a quest carries, on every foe: hard and nightmare one (the nightmare's T4 is
     // Quest.elite), easy and medium none ("easy and medium are plain"); picked from a deal of modDeal (D-0310). Was 1 / 1 / 2 / 2 starred mods
     modsPerQuest: { easy: 0, medium: 0, hard: 1, nightmare: 1 } as Record<string, number>,
-    // D-1000, D-1006 (Claude's reading of "half a star of spread"): the enemy type's Resist star on a card (the one star left: R99, the counter
-    // mods have none), drawn evenly from its difficulty's list: easy 1★, medium 1 to 1½★, hard 3★ and nightmare 4★ with half a star either
-    // way. D-1000: Immune folds into Resist's top stars (no Immune roll)
-    modStar: { easy: [1], medium: [1, 1.5], hard: [2.5, 3, 3.5], nightmare: [3.5, 4, 4.5] } as Record<string, number[]>,
     // D-0324: checks ignore the skill's stars; the skill's attribute counts through the D-0325 level (roster.skillAttr).
     // quests.md Open details "Check odds" (Claude's reading, E-0039 r6): pass = checkAt + checkSlope × (that level ÷ quest
     // level − 1), 5–95%: at the quest level 70%, with a good attribute (12–13) 83–90%; half the level 38%; no skill 5%
@@ -938,9 +934,6 @@ innRows: [
     opening: 2 / 3,
     critChance: 0.05,        // combat.md sketch
     critMult: 2,
-    // D-1000: the enemy type's Resist at 1★ to 5★ (a half star reads halfway, starAt; the star on the card, Quest.stars): the resisted
-    // element's damage x this (Immune folds into the top stars). R99: the counter mods have no stars (their tables are gone: P.fight.counter)
-    modStars: { Resist: [0.7, 0.5, 0.3, 0.1, 0.01] } as Record<string, number[]>,
     // R99, Enemy Mods section 4 (each set to the danger budget, T3 as if the squad needed +50% Effectiveness, on the reference fight):
     //   regen: Regenerating, each foe heals by itself this × the squad's mean merc damage a second, every second (the designer: "each one
     //     independently, from the merc's DPS"; 100%, the reference fight's: three mercs on the front foe take 3, it heals 1)
@@ -953,7 +946,8 @@ innRows: [
     //   Ambush: the squad at half speed (ambushSpeed) for the first P.foes.length.normal s of each fight, .boss in the boss fight (R90's 10 / 20 s)
     counter: { regen: 1, vampDiv: 3, reflect: 0.75, ethereal: 0.5, touched: 1.5, skin: 2 / 3 },
     ambushSpeed: 0.5,        // D-1001: "mercs 1/2 slower for the first x seconds"
-    typeWeak: 2,             // D-1000: Weakness is a flat x2 (was 1.5); Resist reads its star (modStars.Resist)
+    typeWeak: 2,             // D-1000: Weakness is a flat x2 (was 1.5)
+    typeResist: 0.5,         // D-1185 (D-1103 point 746: "just make resistance = halve damage"): Resist is a flat x0.5, no star (was x0.7 to x0.01 by its star, D-1000); no Immune
     // E-0387: the foe table's scales, the foe timers and the boss's shares are gone (fight/foes.ts derives every foe)
     attrHp: 0.01,            // D-0298 sketch: CON 1% HP a point from 10 (D-0556 item 5: STR's fight-wide damage and DEX's cooldown bonus are cut)
     // D-0583 (designer): the place passive by class: the hit × (1 + this) while the merc is the first living one (the front, the one the

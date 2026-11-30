@@ -6,10 +6,9 @@ import { P } from '../params';
 import { BATTLE_ITEMS, typeLabel, type DamageType } from '../data';
 import type { FightMerc, Quest } from '../types';
 import { ruleOf } from './abilities';
-import { modValue } from './mods';
 
 export interface Matchup { trait: string; good: boolean; why: string }
-type QuestTraits = Pick<Quest, 'mods' | 'weak' | 'resist' | 'immune' | 'difficulty'> & Partial<Pick<Quest, 'stars'>>;
+type QuestTraits = Pick<Quest, 'mods' | 'weak' | 'resist' | 'immune' | 'difficulty'>;
 
 /** A merc's chips on a quest: one per quest trait one of its fight rules answers (good) or suffers from (bad); R99: the counter mods. */
 export function matchups(m: FightMerc, q: QuestTraits): Matchup[] {
@@ -50,7 +49,7 @@ export function traitWants(q: QuestTraits): { trait: string; wants: string }[] {
   const out: { trait: string; wants: string }[] = q.mods.map(m => ({ trait: m, wants: [W[m], answer(m)].filter(Boolean).join('; ') }));
   const t = (x: DamageType | null): string => typeLabel(x);
   if (q.weak) out.push({ trait: `Weak to ${t(q.weak)}`, wants: `wants ${t(q.weak)} damage (x${P.fight.typeWeak})` });
-  if (q.resist) out.push({ trait: `Resists ${t(q.resist)}`, wants: `${t(q.resist)} damage x${Math.round(modValue(q, 'Resist') * 100) / 100}` });
+  if (q.resist) out.push({ trait: `Resists ${t(q.resist)}`, wants: `${t(q.resist)} damage x${P.fight.typeResist}` });
   if (q.difficulty === 'hard' || q.difficulty === 'nightmare') out.push({ trait: 'Long quest', wants: 'Spirit pays (heals and wards)' });
   return out;
 }

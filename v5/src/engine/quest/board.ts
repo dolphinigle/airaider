@@ -4,7 +4,7 @@
 
 import { P, levelValue } from '../params';
 import { chance, float, int, pick, shuffle, weighted } from '../rng';
-import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, ENEMY_TYPES, LOCATIONS, LOCATION_TYPES, LOCATION_TYPE_NAMES, STARRED_MODS, WEATHER_LABEL, elementType, locationOf, type BattleMod, type Curio, type DamageType, type HazardKind, type HoldKind, type Location, locationAt, locationsFor, type SkillName, type StarredMod } from '../data';
+import { BATTLE_MODS, DAMAGE_TYPES, ELITE_MODS, ENEMY_TYPES, LOCATIONS, LOCATION_TYPES, LOCATION_TYPE_NAMES, WEATHER_LABEL, elementType, locationOf, type BattleMod, type Curio, type DamageType, type HazardKind, type HoldKind, type Location, locationAt, locationsFor, type SkillName } from '../data';
 import type { CheckPrize, Difficulty, Drop, GameState, Merc, Quest, QuestNode, QuestPlace, QuestThreat, Run, TargetKind } from '../types';
 import { HAZARD_WORD, prizeKind } from '../data/checks';
 import { hash, hashPick, newId } from '../util';
@@ -358,7 +358,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
     const p = pick(r, pairs);
     [weak, resist] = p ?? [null, null];
   } else [weak, resist] = [elementType(type.weak), elementType(type.resist)];
-  const immune = false; // D-1000: Immune folds into Resist's top stars (no Immune roll)
+  const immune = false; // D-1000: no Immune roll; D-1185: Resist is a flat x0.5 (P.fight.typeResist), no star
   // R99 (Enemy Mods section 1): the T3 counter mods, from an even deal of about 4 (D-0310; the card call may pick another from the deal):
   // hard and nightmare one, easy and medium none (P.quest.modsPerQuest; the nightmare's T4 is quest.elite below)
   const n = q.modsPerQuest[difficulty] ?? 0, deal = n ? shuffle(r, [...BATTLE_MODS]).slice(0, q.modDeal) : [];
@@ -387,11 +387,8 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
     for (let k = 0; i < len.fights - 1 && k < after[i]!; k++) check();
   }
   nodes.push({ kind: 'treasure', gold: 0, drops: [] });
-  // D-1000: the Resist's star from the difficulty's list (R99: the counter mods have none)
-  const starList = q.modStar[difficulty] ?? [1], stars: Partial<Record<StarredMod, number>> = {};
-  for (const m of STARRED_MODS) stars[m] = pick(r, starList);
   const quest: Quest = {
-    id, difficulty, level, size, place: dealPlace(s, id, type.name, used), foeType: type.name, foeRoll, weak, resist, immune, mods, stars, nodes, wp, budget,
+    id, difficulty, level, size, place: dealPlace(s, id, type.name, used), foeType: type.name, foeRoll, weak, resist, immune, mods, nodes, wp, budget,
     title: '', hook: '', foeNames: [], bossName: '', targeted: false,
   };
   if (difficulty === 'nightmare') quest.elite = pick(r, ELITE_MODS); // D-0981, D-0982: one elite mod, the nightmare's only

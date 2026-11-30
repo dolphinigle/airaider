@@ -9,7 +9,7 @@ import { ATTRS, GOODS, JOBS } from '../src/engine/data';
 import { newInjury, newRelic, sellables } from '../src/engine/roster';
 import { autoPick } from '../src/cli/policy';
 import { makeFoes, questMaxHp } from '../src/engine/fight';
-import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questBudget, questGold, questTier, questValue, rewardText, startRun } from '../src/engine/quest';
+import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questBudget, questGold, questTier, questValue, rewardBudget, rewardText, startRun } from '../src/engine/quest';
 import { renderScreen } from '../src/cli/screen';
 import { lineGold, questDrops } from '../src/engine/quest/board';
 import { plainTicketValue } from '../src/engine/roster';
@@ -161,8 +161,9 @@ describe('the value budget (quests.md "The value budget")', () => {
       const s = newGame({ seed: level });
       levelUp(s, level);
       for (const b of boards(s, 40)) for (const q of b) {
-        const half = q.budget - Math.round(q.budget / 2), drift = half * (Math.pow(1 + P.loot.variance, P.loot.draws) - 1) + 2;
-        expect(Math.abs(questValue(q) - q.budget)).toBeLessThanOrEqual(drift);
+        // the budget as paid, with the quest's ±5% roll (D-1103 point 628; D-1185's board draws reached a roll the dealt budget's drift missed)
+        const B = rewardBudget(q), half = B - Math.round(B / 2), drift = half * (Math.pow(1 + P.loot.variance, P.loot.draws) - 1) + 2;
+        expect(Math.abs(questValue(q) - B)).toBeLessThanOrEqual(drift);
         expect(questDrops(q).length).toBeLessThanOrEqual(P.loot.draws); // the third non-gold draw ends the pull
         for (const n of q.nodes) if (n.kind === 'fight') expect(n.gold).toBeGreaterThanOrEqual(0);
         for (const d of questDrops(q)) {

@@ -16,8 +16,7 @@ import { abilityCd, abilityOf, MERC_USER, partsOf, ruleOf } from './abilities';
 import { balancedMerc, dealLine, defaultFoeName, effectiveness } from './foes';
 export { balancedMerc, dealLine, defaultFoeName, effectiveness, fightSlots, foeAbility, foeParts, foeRule, foeText, starF, FOE_RULES } from './foes';
 export { last as edgeLast, state as edgeState } from './edge';
-import { modValue } from './mods';
-export { modChips, modStar, modValue, modText, starValue, type ModChip } from './mods';
+export { modChips, modText, type ModChip } from './mods';
 
 import { runFight } from './sim';
 import { tieDamage } from '../relations';
@@ -129,7 +128,7 @@ export const buffed = (f: FightMerc, b: number): FightMerc => (b === 1 ? f : { .
 /** The fight's input for a quest's node (the run, the shown odds and the quick estimate build it alike). */
 export function fightInput(q: Quest, mercs: FightMerc[], foes: Foe[], items?: Record<string, string>, soft?: boolean): FightInput {
   return {
-    level: q.level, difficulty: q.difficulty, mods: q.mods, weak: q.weak, resist: q.resist, ...(q.stars ? { stars: q.stars } : {}), ...(items && Object.keys(items).length ? { pack: items } : {}),
+    level: q.level, difficulty: q.difficulty, mods: q.mods, weak: q.weak, resist: q.resist, ...(items && Object.keys(items).length ? { pack: items } : {}),
     ...(q.elite ? { elite: q.elite, soft: soft ?? softens(q, items) } : {}), mercs, foes,
   };
 }
@@ -264,7 +263,7 @@ export function estimateFight(input: FightInput): FightEstimate {
   const avgAlive = (n + 1) / 2;
   const skinType = [...mods].map(m => SKINNED[m]).find(Boolean), skin = skinType && !bomb ? C.skin : 1;
   const touched = [...mods].some(m => TOUCHED[m]) ? C.touched * (warded ? I.ward : 1) : 1;
-  const resist = modValue(input, 'Resist');
+  const resist = F.typeResist;
   const typeMult = (t: DamageType | null): number => (!t ? 1 : t === input.weak ? F.typeWeak : t === input.resist ? resist : 1);
   const all = mercs.map(m => {
     const R = ruleOf(m.ability), [p0, p1] = partsOf(m.ability, MERC_USER), has = (x: string): boolean => m.mods.some(y => y.mod === x);
@@ -446,7 +445,7 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
   // D-0977: each merc's line entry with its item counted (R99: fightInput passes the whole pack); `spent` its once-a-quest item used already
   const line0 = fightLine(s, ms, Object.fromEntries(ms.map(m => [m.id, 1])), items, spent0, q.faction?.weird), base = Object.fromEntries(line0.map(f => [f.id, f]));
   const soft = softens(q, items), fightsN = q.nodes.filter(n => n.kind === 'fight').length;
-  const key = JSON.stringify([q.id, q.level, q.size, q.difficulty, q.mods, q.stars, q.weak, q.resist, q.elite, soft, items ?? null, q.nodes, q.bossName, q.foeMult, q.foeExtra, from, runs, ms.map(m => [base[m.id], hp0[m.id]]),
+  const key = JSON.stringify([q.id, q.level, q.size, q.difficulty, q.mods, q.weak, q.resist, q.elite, soft, items ?? null, q.nodes, q.bossName, q.foeMult, q.foeExtra, from, runs, ms.map(m => [base[m.id], hp0[m.id]]),
     q.foeType, q.foeNames, P.fight, P.foes, P.items, P.roster.injuryFee, P.roster.injuryCapShare, q.budget, buff0]);
   const hit = ODDS.get(key);
   if (hit) return hit;

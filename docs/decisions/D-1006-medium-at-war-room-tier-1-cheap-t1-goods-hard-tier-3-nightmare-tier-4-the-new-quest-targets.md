@@ -10,6 +10,8 @@ evidence: []              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
 
+> **Superseded in part by D-1185 (2026-11-30):** "medium mods at about 1 to 1.5 stars" (the Resist's star by difficulty, `P.quest.modStar`): no card deals a star now; Resist is a flat x0.5 (D-1103 point 746).
+
 ## Context
 
 After D-1005 (medium doable without items but injuring; counters for hard quests) Claude proposed: Medium quests back at War Room tier 1; the T1 items on cheap goods (Bandages herbs, Padded jack leather, Whetstone stone); the War Room ladder tier 1 Medium (2 easy, 1 medium), tier 2 (1 easy, 2 medium), tier 3 Hard (easy, medium, hard), tier 4 Nightmare (plus the standing nightmare); medium mods at about 1 to 1.5 stars. Then the targets (won: empty / T1-T2 basics / wrong counters / right counters / right counters with a matched squad): easy ~95 / 97; medium ~80 / 90 / 90 / 92 / 95; hard ~10 / 20 / 30 / 70 / 85; nightmare ~0 / 5 / 15 / 45 / 75 (right counters without the softener ~20); medium injuries about 1 merc in 2 empty, 1 in 5 with basics, deaths rare. The designer, 2026-11-18, verbatim:

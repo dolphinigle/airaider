@@ -1,7 +1,7 @@
 // The quest side: the board, the plan (quest + squad), the run node by node, the War Room target and the Market.
 // Rules: docs/design/quests.md; fights: combat.md.
 
-import type { BattleMod, DamageType, SkillName, StarredMod } from '../data/content';
+import type { BattleMod, DamageType, SkillName } from '../data/content';
 import type { EliteMod } from '../data/battleItems';
 import type { Item } from './inventory';
 import type { Ticket } from './roster';
@@ -69,9 +69,8 @@ export interface Quest {
   foeRoll?: number;        // R96: the quest's ±5% roll on its foes' budget (P.foes.questRoll)
   weak: DamageType | null;
   resist: DamageType | null;
-  immune: boolean;         // D-0310's Immune; D-1000: folded into Resist's top stars, so never dealt now (always false)
+  immune: boolean;         // D-0310's Immune; never dealt since D-1000 (always false); D-1185: Resist is a flat x0.5 (P.fight.typeResist)
   mods: BattleMod[];       // the fights' battle mods (D-0295)
-  stars?: Partial<Record<StarredMod, number>>; // D-1000: each starred mod's star (every dealt mod's, so an AI swap keeps one) and the Resist's
   nodes: QuestNode[];      // the line, in order; the last fight holds the boss (D-0305)
   wp: number;              // D-1019: a merc's WP the card was dealt at (BASE WP at its level × (1 + the War Room's Effectiveness)): its budget and its items' upkeep read it
   budget: number;          // value budget (D-0305, D-1019): drops + gold add up to it as generated

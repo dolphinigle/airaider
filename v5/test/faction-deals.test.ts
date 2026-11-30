@@ -187,12 +187,14 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     for (let w = 0; w < 20 && cards.filter(q => q.faction).length < 3; w++) { s.rng = seedRng(100 + w); cards = [...cards, ...makeBoard(s)]; }
     const f = cards.filter(q => q.faction).slice(0, 3);
     expect(f.map(q => ({ d: q.difficulty, f: q.faction!.id, weird: q.faction!.weird ?? null, favour: q.faction!.favour, foot: broughtBy(q.faction), hook: q.hook }))).toEqual([
-      { d: 'easy', f: 'empire', favour: { empire: 0.4 }, foot: 'Brought by Yuki, court scribe of Eastern Empire', weird: null,
-        hook: 'To the honoured captain, greetings. Her Radiance wonders, humbly, whether you might look into the demons near the volcano.' },
-      { d: 'easy', f: 'woods', favour: { woods: 1.3 }, foot: 'Brought by Jory, emissary of Elven Woods', /* D-1179: the paper's weights moved the dice (was Cato, Malia); D-1178: the relic row deals from week 1, so the pulls' dice and the envoys moved */ weird: { kind: 'race', race: 'easterner' },
-        hook: 'Where the town on trial lies grey and still, / the inquisitors wake. The fort shall bring them ill.' },
-      { d: 'easy', f: 'isles', favour: { isles: 1.3 }, foot: 'Brought by Keanu, trade captain of Southern Isles', weird: { kind: 'race', race: 'catfolk' },
-        hook: 'Ahoy, friend! There be vampires at the empty chapel, and the Prince wants ’em gone. What say ye?' },
+      // D-1185: the board draws no Resist star, so the cards and envoys moved; D-1179: the paper's weights moved the dice (was Cato, Malia);
+      // D-1178: the relic row deals from week 1, so the pulls' dice and the envoys moved
+      { d: 'easy', f: 'empire', favour: { empire: 1.3 }, foot: 'Brought by Yuki, court scribe of Eastern Empire', weird: { kind: 'race', race: 'easterner' },
+        hook: 'To the honoured captain, greetings. Her Radiance wonders, humbly, whether you might look into the demons near the ash waste.' },
+      { d: 'easy', f: 'isles', favour: { isles: 0.4 }, foot: 'Brought by Roxana, trade captain of Southern Isles', weird: null,
+        hook: 'Ahoy, friend! There be tribesmen at the raider beach, and the Prince wants ’em gone. What say ye?' },
+      { d: 'easy', f: 'horde', favour: { horde: 1.3 }, foot: 'Brought by Lark, slave trader of Orc Horde', weird: { kind: 'skill', skill: 'Lore' },
+        hook: 'Oi! Warchief got a job. Spirits at the blank. Go smash ’em.' },
     ]); // Lv 1 easy cards: tiny budgets, so tenths of a point (10%; 30% with a weird mod)
   });
   it('a faction pull: its own table with the Favour row at Common, the budget left at 5 gold a point', () => {

@@ -166,13 +166,13 @@ describe('D-1123 kin: a fixed 8% on a hire or a captive, one family tree', () =>
     }
     // 5 of 60 (8%); the newcomer takes the family's name unless a unit holds it already
     expect(hits).toEqual([
-      // D-1179: the same five units roll kin; their dealt names and genders moved, and two anchor on Sela Thorne, now of the founder's race
-      // (newMerc draws no room wants); D-1136: newGame no longer draws the starting buildings' slot Types from s.rng
-      'h23 Ivar Ashford: grandfather of Ines Ashford / grandson of Ivar Ashford',
-      'h35 Erik Thorne: brother of Sela Thorne / brother of Erik Thorne',
-      'h37 Harald Ashford: brother of Ines Ashford / brother of Harald Ashford',
-      'h44 Erik Ashford: uncle of Ines Ashford / nephew of Erik Ashford',
-      'h56 Yuri Thorne: cousin of Sela Thorne / cousin of Yuri Thorne',
+      // D-1185: the same five units roll kin; their dealt names and genders moved (seed 7's board draws no Resist star)
+      // D-1179: two anchor on Sela Thorne, now of the founder's race (newMerc draws no room wants); D-1136: newGame no longer draws the starting buildings' slot Types from s.rng
+      'h23 Freya Ashford: grandmother of Ines Ashford / grandson of Freya Ashford',
+      'h35 Astrid Thorne: sister of Sela Thorne / brother of Astrid Thorne',
+      'h37 Anya Ashford: sister of Ines Ashford / brother of Anya Ashford',
+      'h44 Astrid Ashford: aunt of Ines Ashford / nephew of Astrid Ashford',
+      'h56 Nadia Thorne: cousin of Sela Thorne / cousin of Nadia Thorne',
     ]);
   });
 
@@ -204,13 +204,13 @@ describe('D-1123 kin: a fixed 8% on a hire or a captive, one family tree', () =>
     t.roster.pens.push(c);
     relationsStep(s, t, [{ t: 'hire', unit: 'h37', text: '' }, { t: 'keep', unit: 'h56', text: '' }]);
     expect(t.relations!.notices.map(n => `${n.kind} ${n.star} ${n.class}: ${n.text}`)).toEqual([
-      'kinFound 2 notice: Harald Ashford turned out to be kin of Ines Ashford (brother).', // D-1179: the dealt names moved (no room wants); D-1136: no slot-Type draw at newGame
-      'kinChains 3 news: Yuri Ashford was taken captive, kin of Harald Ashford (cousin).', // the anchor drawn from the mercs of its race, the new sister among them
+      'kinFound 2 notice: Anya Ashford turned out to be kin of Ines Ashford (sister).', // D-1185: the dealt names moved (no Resist star drawn); D-1179, D-1136 before it
+      'kinChains 3 news: Pell Ashford was taken captive, kin of Anya Ashford (cousin).', // the anchor drawn from the mercs of its race, the new sister among them
     ]);
     expect(t.chronicle!.slice(-2).map(e => memoryText(t, e))).toEqual(t.relations!.notices.map(n => n.text));
     relationsWeek(t, [], []);
     expect(t.roster.mercs[0]!.moodlets).toEqual([{ kind: 'kinChains', points: -5, week: 1, weeks: 0 }]);
-    expect(nextStatus(fixedOpinion(t, t.roster.mercs[0]!, u), 0)).toBe(0); // D-1179: a brother starts at +20 kin less his manner traits (the dealt traits moved), so no tie yet (was a sister, a Friend)
+    expect(nextStatus(fixedOpinion(t, t.roster.mercs[0]!, u), 0)).toBe(0); // D-1185: now a sister, still no tie (the dealt traits moved); D-1179: a brother at +20 kin less his manner traits (was a sister, a Friend)
   });
 });
 
@@ -278,8 +278,9 @@ describe('D-1123 leaving and the slight effects', () => {
 
 describe('D-1123 a seeded game: the week step', () => {
   // D-1126: seed 2 (seed 7's company, its events redrawn, starved in its first winter: too few left for ties to read)
-  it('seed 2, the auto-player for 30 weeks: the notices (each naming the interaction that tipped it) and a card\'s Relations', () => {
-    let s = newGame({ seed: 2 });
+  // D-1185: seed 9 now (the board draws no Resist star, so seed 2's company moved and died of thirst at weeks 27-29: too few left for a card)
+  it('seed 9, the auto-player for 30 weeks: the notices (each naming the interaction that tipped it) and a card\'s Relations', () => {
+    let s = newGame({ seed: 9 });
     for (let guard = 0; s.history.length < 30 && guard < 20000; guard++) s = step(s, autoPick(s, choices(s))!.cmd).state;
     const ties = (s.chronicle ?? []).filter(e => e.kind === 'tie').map(e => `${e.week} ${memoryText(s, e)}`);
     // D-1130: the real opening (D-1128's 6.34 / 7.14 / 11.24): the auto-player stocks its first winter (7.2 vegetables at week 9) and the
@@ -315,21 +316,20 @@ describe('D-1123 a seeded game: the week step', () => {
     // Ember and Orla Dunmore join the ties, no rivalry, Pell Fallow and Gale Vale fall in love at week 29
     // D-1179 (the Reliquary, the units' relics, the RNG stream without room wants, the paper re-derived): seed 2's company differs from week 1:
     // Vane Ironside and Parisa Bahrami join the ties, a rivalry at week 3 buried at 22, no romance by week 30
+    // D-1185 (no Resist star dealt): seed 9, its company whole at week 30: friendships, one drifting apart, good friends at week 29
     expect(ties).toEqual([
-      "3 Vane Ironside and Gale Vale became rivals (a bad time at the base).",
-      "6 Pell Fallow and Vane Ironside became friends (a good time at the base).",
-      "12 Pell Fallow and Gale Vale became friends (a good time at the base).",
-      "16 Pell Fallow and Vane Ironside drifted apart.",
-      "22 Pell Fallow and Gale Vale drifted apart.",
-      "22 Vane Ironside and Gale Vale buried the hatchet (a good time at the base).",
-      "25 Vane Ironside and Parisa Bahrami became friends (a good time at the base).",
+      "8 Manu Golzar and Orla Rook became friends (a good time at the base).",
+      "13 Manu Golzar and Orla Rook drifted apart.",
+      "18 Astrid Novak and Kael Ironside became friends (a good time at the base).",
+      "20 Orla Rook and Kael Ironside became friends (a good time at the base).",
+      "22 Astrid Novak and Manu Golzar became friends (a good time at the base).",
+      "29 Orla Rook and Kael Ironside became good friends (a good time at the base).",
     ]);
     expect(s.report!.company ?? []).toEqual([]);
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "on good terms with Yara Ashford \u00b7 12 \u00b7 1 \u00b7 good at the base (week 30)", // D-1179: seed 2's company moved
-      "on good terms with Parisa Bahrami \u00b7 10 \u00b7 3 \u00b7 good at the base (week 27)",
-      "on bad terms with Vane Ironside \u00b7 -8 \u00b7 -3 \u00b7 bad at the base (week 30)",
-      "on good terms with Gale Vale \u00b7 7 \u00b7 4 \u00b7 good at the base (week 29)",
+      "friend of Kael Ironside \u00b7 29 \u00b7 4 \u00b7 good at the base (week 27)", // D-1185: seed 9's m1
+      "friend of Manu Golzar \u00b7 18 \u00b7 1 \u00b7 good at the base (week 25)",
+      "on bad terms with Orla Rook \u00b7 -6 \u00b7 -1 \u00b7 bad at the base (week 22)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

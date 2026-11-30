@@ -7,12 +7,12 @@ import { describe, expect, it } from 'vitest';
 import { P, itemLabel, newGame, rarityWord } from '../src/engine/index';
 import type { FightInput, FightMerc, FightResult, Foe, GameState, Quest } from '../src/engine/types';
 import { runFight } from '../src/engine/fight/sim';
-import { balancedMerc, effectiveness, modChips, starValue } from '../src/engine/fight';
+import { balancedMerc, effectiveness, modChips, modText } from '../src/engine/fight';
 import { makeBoard, weeklyDiffs } from '../src/engine/quest/board';
 import { answers } from '../src/engine/quest/items';
 import { makeBuilding } from '../src/engine/base';
 import { seedRng } from '../src/engine/rng';
-import { BATTLE_ITEMS, BATTLE_MODS, ELITE_MODS, MOD_ANSWERS, STARRED_MODS } from '../src/engine/data';
+import { BATTLE_ITEMS, BATTLE_MODS, ELITE_MODS, MOD_ANSWERS } from '../src/engine/data';
 import { tallyLine } from '../src/cli/screens/quest';
 import { hardGame, mediumGame, openHard, openMedium, openNightmare } from './unlock-helpers';
 
@@ -33,21 +33,24 @@ const big = (o: Partial<Foe> = {}): Foe => foe('f', { hp: 1e6, maxHp: 1e6, hit: 
 const away = (item: string): Record<string, string> => ({ elsewhere: item });
 
 describe('R99: the quest mods are the counter mods, on every foe, no stars', () => {
-  it('easy and medium none, hard one T3, nightmare one T3 and one T4; the only star left is the enemy type\'s Resist', () => {
-    const seen: Record<string, number[]> = {};
+  it('easy and medium none, hard one T3, nightmare one T3 and one T4; D-1185: no card deals a star, the Resist\'s included', () => {
+    let resists = 0;
     for (let k = 0; k < 20; k++) {
       for (const q of makeBoard(openNightmare(newGame({ seed: 40 + k })))) {
         expect(q.mods.length, q.difficulty).toBe({ easy: 0, medium: 0, hard: 1, nightmare: 1 }[q.difficulty]);
         for (const m of q.mods) expect(BATTLE_MODS).toContain(m);
         expect(!!q.elite).toBe(q.difficulty === 'nightmare');
         if (q.elite) expect(ELITE_MODS).toContain(q.elite);
-        for (const [m, st] of Object.entries(q.stars ?? {})) { expect((STARRED_MODS as readonly string[]).includes(m)).toBe(true); (seen[q.difficulty] ??= []).push(st!); }
+        expect('stars' in q, q.id).toBe(false); // D-1185 (D-1103 point 746): the Resist has no star
+        expect(q.immune).toBe(false);
+        if (q.resist) resists++;
       }
     }
-    expect(STARRED_MODS).toEqual(['Resist']);
-    expect(new Set(seen.easy)).toEqual(new Set([1]));
-    expect(new Set(seen.hard)).toEqual(new Set([2.5, 3, 3.5]));
-    expect(starValue('Resist', 1.5)).toBeCloseTo(0.6);
+    expect(resists).toBeGreaterThan(0);
+    expect(P.fight.typeResist).toBe(0.5);
+    expect(modText('Resist')).toBe('damage of that element x0.5');
+    expect('modStars' in P.fight).toBe(false);
+    expect('modStar' in P.quest).toBe(false);
   });
   it('the T3 list: Regenerating, Vampiric, Thorns, Mirrored, Ethereal, Ambush, the three touched and the three skinned; every one has its one counter', () => {
     expect(BATTLE_MODS).toEqual(['Regenerating', 'Vampiric', 'Thorns', 'Mirrored', 'Ethereal', 'Ambush', 'Fire-touched', 'Frost-touched', 'Storm-touched', 'Iron-skinned', 'Hex-skinned', 'Radiant-skinned']);
@@ -57,7 +60,7 @@ describe('R99: the quest mods are the counter mods, on every foe, no stars', () 
   it('the card\'s chips carry no star and the bite in whole numbers at the card (Regenerating from the balanced merc, Vampiric (1 + E) ÷ 3)', () => {
     const q = { mods: ['Regenerating', 'Vampiric'], difficulty: 'hard', level: 16 } as Pick<Quest, 'mods' | 'difficulty' | 'level'>;
     const [rg, vp] = modChips(q);
-    expect(rg).toMatchObject({ mod: 'Regenerating', star: null });
+    expect(rg).toEqual({ mod: 'Regenerating', text: rg!.text });
     expect(rg!.text).toContain(`about ${Math.round(balancedMerc('hard', 16).Y)} a second`);
     expect(vp!.text).toContain(`${Math.round((1 + effectiveness('hard', 16)) / 3 * 100)}%`); // Enemy Mods section 4: (1 + E) ÷ 3 at hard Lv 16 (68% since the pack follows the items, D-1103 point 321; was 63%)
   });

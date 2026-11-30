@@ -168,9 +168,6 @@ export type BattleMod = (typeof BATTLE_MODS)[number];
 /** Enemy Mods section 4 (point 128): a touched mod's element (the foes' damage, × 1.5); a skin's element (only that element's bomb breaks it). Storm = Lightning, Dark = Chaos. */
 export const TOUCHED: Partial<Record<BattleMod, DamageType>> = { 'Fire-touched': 'Fire', 'Frost-touched': 'Frost', 'Storm-touched': 'Lightning' };
 export const SKINNED: Partial<Record<BattleMod, DamageType>> = { 'Iron-skinned': 'Physical', 'Hex-skinned': 'Spirit', 'Radiant-skinned': 'Chaos' };
-/** D-1000: the one star left on a card: the enemy type's Resist (R99: the counter mods have none). */
-export const STARRED_MODS = ['Resist'] as const;
-export type StarredMod = (typeof STARRED_MODS)[number];
 
 /**
  * Foe Archetypes 5b (R102, D-1109): the ability mods, one pool for foes and mercs, each worth about +10% (their numbers P.foes.abilityMods).

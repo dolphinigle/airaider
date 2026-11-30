@@ -4,7 +4,7 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { stepHp } from '../src/engine/fight/steps';
-import { abilityCd, attackType, balancedMerc, edgeLast, estimateFight, estimateQuest, fighterView, fightMerc, makeFoes, matchups, partsOf, power, runFight, starValue, traitWants } from '../src/engine/fight';
+import { abilityCd, attackType, balancedMerc, edgeLast, estimateFight, estimateQuest, fighterView, fightMerc, makeFoes, matchups, partsOf, power, runFight, traitWants } from '../src/engine/fight';
 import { improvisedAttack, maxHp, newInjury, newMerc, rollBattleSkill } from '../src/engine/roster';
 import { ARCHETYPE, CLASS_ABILITIES, DAMAGE_TYPES, ELEMENTS, ENEMY_TYPE, FOE_ABILITIES, elementType, qualityGlyph, typeLabel, type BattleSkill, type DamageType } from '../src/engine/data';
 import { seedRng } from '../src/engine/rng';
@@ -72,7 +72,7 @@ describe('D-0556 item 2: one ability and one timer per unit', () => {
   });
 
   it('D-0561 item 6: a fight still running at the hard stop is a lost fight', () => {
-    const r = run(fin([fm('a', 'area', { cls: 'Magic', hp: 1e9, maxHp: 1e9 })], [foe('x', 1e6, 0.0001)], { resist: 'Fire', stars: { Resist: 5 } }));
+    const r = run(fin([fm('a', 'area', { cls: 'Magic', hp: 1e9, maxHp: 1e9 })], [foe('x', 1e6, 0.0001)], { resist: 'Fire' }));
     expect(r.outcome).toBe('stall');
     expect(r.won).toBe(false);
     expect(r.seconds).toBeCloseTo(P.fight.hardStop, 5);
@@ -175,24 +175,23 @@ describe('D-0556 item 1, R102: the classes fight with the one ability set', () =
     for (const c of ['Melee', 'Ranged'] as BattleSkill[]) expect(reflect(fm('a', 'attack', { cls: c }), 'Mirrored'), c).toEqual([]);
   });
 
-  it('types: Magic deals its element (D-1000: Weak a flat x2, Resist by its star); D-0633: Spirit\'s hit is Spirit, weak / resisted as the others; foe hits are untyped', () => {
+  it('types: Magic deals its element (D-1000: Weak a flat x2; D-1185: Resist a flat x0.5, no star); D-0633: Spirit\'s hit is Spirit, weak / resisted as the others; foe hits are untyped', () => {
     const first = (m: FightMerc, o: Partial<FightInput>) => acts(run(fin([m], [foe('x', 1e6, 7)], { ...o, upTo: 6 })).events, 'a')[0]!.hits[0]!.amount;
     const mage = fm('a', 'attack', { cls: 'Magic', type: 'Frost' }), base = mage.hit;
     expect(P.fight.typeWeak).toBe(2);
     expect(first(mage, { weak: 'Frost' })).toBeCloseTo(base * 2, 1);
-    expect(first(mage, { resist: 'Frost' })).toBeCloseTo(base * starValue('Resist', 1), 1);
-    expect(first(mage, { resist: 'Frost', stars: { Resist: 3 } })).toBeCloseTo(Math.round(base * 0.3 * 10) / 10, 1); // shown to a tenth
-    expect(first(mage, { resist: 'Frost', stars: { Resist: 5 } })).toBeCloseTo(Math.round(base * 0.01 * 10) / 10, 1);
+    expect(P.fight.typeResist).toBe(0.5);
+    expect(first(mage, { resist: 'Frost' })).toBeCloseTo(Math.round(base * 0.5 * 10) / 10, 1); // a resisted hit is half, shown to a tenth
     expect(first(mage, { resist: 'Physical' })).toBeCloseTo(base, 1);
     const spirit = fm('a', 'attack', { cls: 'Spirit' });
     expect(spirit.type).toBe('Spirit');
     expect(first(spirit, { weak: 'Spirit' })).toBeCloseTo(spirit.hit * P.fight.typeWeak, 1);
-    expect(first(spirit, { resist: 'Spirit' })).toBeCloseTo(spirit.hit * starValue('Resist', 1), 1);
+    expect(first(spirit, { resist: 'Spirit' })).toBeCloseTo(Math.round(spirit.hit * 0.5 * 10) / 10, 1);
     for (const t of ['Physical', 'Fire', 'Frost', 'Lightning', 'Chaos'] as DamageType[]) {
       expect(first(spirit, { weak: t })).toBeCloseTo(spirit.hit, 1);
-      expect(first(spirit, { resist: t, stars: { Resist: 5 } })).toBeCloseTo(spirit.hit, 1);
+      expect(first(spirit, { resist: t })).toBeCloseTo(spirit.hit, 1);
     }
-    for (const o of [{ weak: 'Physical' as const }, { resist: 'Spirit' as const, stars: { Resist: 5 } }, {}]) {
+    for (const o of [{ weak: 'Physical' as const }, { resist: 'Spirit' as const }, {}]) {
       for (const h of hitsOn(run(fin([fm('b', 'attack', { cls: 'Magic', hit: 0 })], [foe('x', 1e6, 7)], { ...o, upTo: 10 })).events, 'b', 'x')) expect(h.amount).toBe(7);
     }
   });
@@ -520,7 +519,7 @@ describe('Power and the estimate', () => {
     expect(e3.win).toBeGreaterThan(e1.win);
     expect(e3.ratio).toBeGreaterThan(e1.ratio);
     expect(estimateFight(fin(squad(1), foes(800))).win).toBeLessThan(e1.win);
-    expect(estimateFight(fin([fm('a', 'guard')], foes(800), { resist: 'Physical', stars: { Resist: 5 } })).note).toBe('stalls');
+    expect(estimateFight(fin([fm('a', 'guard')], foes(800), { resist: 'Physical' })).note).toBe('stalls');
     const sim = (i: FightInput) => Array.from({ length: 20 }, (_, k) => run(i, k)).filter(r => r.won).length / 20;
     const easy = fin(squad(2), foes(300)), hard = fin(squad(1), [foe('x', 5000, 30), foe('y', 5000, 30)]);
     expect(estimateFight(easy).win).toBeGreaterThan(0.9);
