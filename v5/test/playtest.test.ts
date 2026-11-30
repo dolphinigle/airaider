@@ -323,8 +323,8 @@ describe('E-0042 playtest round 6 fixes', () => {
     s.stock.vegetables = 5;
     expect(end().label).not.toContain('SHORT');
     const draw = s.roster.mercs.length * itemDrawShare('Food', 'vegetables', 1), ate = 5 - draw / 2; // E-0368 (D-0927): half the draw left
-    s.base.flows.vegetables = { made: 0, used: ate, drawn: ate }; // a Pasture ate it last week
-    expect(end().label).toMatch(/vegetables [\d.]+ of [\d.]+ \(after recipes take [\d.]+\)/);
+    s.stock.vegetables = draw * 0.2; void ate; // D-1103 point 770: SHORT is what the week runs out of after its own work (a hand-set flow no longer counts)
+    expect(end().label).toMatch(/vegetables [\d.]+ of [\d.]+/);
     // no cascade: with Meat served and meat short, vegetables still draw only their own X (D-0927: each item its own; meat out moves nothing)
     s.base.flows = {};
     s.stock.planks = 100; s.stock.furniture = 100; s.stock.hides = 1; // D-1103 points 619, 622: the Mess Hall's T2 step pays wood + hides (the Halls line); planks and furniture for the toggle

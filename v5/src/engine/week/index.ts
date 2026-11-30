@@ -53,6 +53,13 @@ export interface WeekPreview {
   shortages?: string[];    // D-1143: the goods the week's baskets run out of, each unit getting part of its share (the week's work counted first)
 }
 
+/** D-1103 point 770 (the designer: "the "end week?" notice for short should take into acc if its generated no?"): the needs' goods
+ *  short this week after its own work: needsShort's (the stock before the work: its have / need numbers) kept only where the week's
+ *  preview still runs out (previewWeek's shortages, D-1143). */
+export function shortAfterWork(s: GameState, expected: WeekPreview = previewWeek(s)): ReturnType<typeof needsShort> {
+  const runs = new Set(expected.shortages ?? []);
+  return needsShort(s).filter(x => runs.has(x.good));
+}
 /** D-0546: each basic need left unmet in a state's last consumption (Merc.unmet), with the mercs' names. */
 export function unmetByNeed(st: GameState): Record<string, string[]> {
   const out: Record<string, string[]> = {};
@@ -461,7 +468,8 @@ function dealWeek(s: GameState, ev: GameEvent[]): void {
  */
 function endChoice(s: GameState): Choice {
   const expected = previewWeek(s);
-  const p = libraryOpen(s) ? expected.prestige : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s), short = needsShort(s);
+  // D-1103 point 770: short only what the week runs out of after its own work (expected.shortages, D-1143), not the stock before it
+  const p = libraryOpen(s) ? expected.prestige : null, idle = idleUnits(s).length, unserved = unstaffedNeeds(s), short = shortAfterWork(s, expected);
   const lessons = lessonNote(s);
   const hunger = hungerPreview(s, expected), cal = calendarView(s), unmet = unmetText(expected.unmet);
   const notes = [
@@ -472,7 +480,7 @@ function endChoice(s: GameState): Choice {
     ...(idle ? [`${idle} with no Job`] : []),
     ...(lessons ? [lessons] : []),
     ...(unserved.length ? [`NOT SERVED: ${unserved.map(u => `${u.need} (${u.building}: nobody home)`).join(', ')}`] : []),
-    ...(short.length || unmet ? [[short.length ? `SHORT for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}${x.recipes ? ` (after recipes take ${x.recipes})` : ''}`).join(', ')} (unless this week's work makes it)` : null, unmet].filter(Boolean).join('; ')] : []),
+    ...(short.length || unmet ? [[short.length ? `SHORT for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}${x.recipes ? ` (after recipes take ${x.recipes})` : ''}`).join(', ')} (after this week's work)` : null, unmet].filter(Boolean).join('; ')] : []),
     ...(expected.grace ? [expected.grace] : []), // D-1103 point 612: the coming week spends grace (or has none left)
     ...(p ? [`Prestige next week about ${p.held} (in use ${prestigeInUse(s)})${p.dims.length ? `; dims ${p.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`] : []),
   ];

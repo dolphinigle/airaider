@@ -6,7 +6,7 @@ import { traitMoraleOf } from '../../engine/base/week';
 import { payWords } from '../../engine/contracts';
 import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, needName } from '../../engine/data';
 import {
-  P, SHORTAGE_RULE, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
+  P, SHORTAGE_RULE, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
   relicSummary, servedItems, shortOf, effLevelText, treeOf, heldRelicLine, holderOf, relicMenuState, RELIQUARY, noticeLines, craftLines,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, penCap, wardLines, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
@@ -311,7 +311,7 @@ export const terrorLine = (s: GameState): string =>
  * (D-0451) against the stock less what recipes drew. Shown on the base grid too.
  */
 function shortWarning(s: GameState): string | null {
-  const short = needsShort(s).map(x => `${x.good} (have ${x.have}${x.recipes ? ` after recipes take ${x.recipes}` : ''}, the needs draw ${x.need})`);
+  const short = shortAfterWork(s).map(x => /* D-1103 point 770: after the week's work */ `${x.good} (have ${x.have}${x.recipes ? ` after recipes take ${x.recipes}` : ''}, the needs draw ${x.need})`);
   return short.length ? `Warning: short this week: ${short.join(', ')}; ${SHORTAGE_RULE} (Needs).` : null;
 }
 

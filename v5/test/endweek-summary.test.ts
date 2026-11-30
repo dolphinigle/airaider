@@ -43,9 +43,9 @@ describe('End week summary (D-0628)', () => {
     const s = fixture(), yard = s.base.buildings['Work Yard']!;
     yard.tiles = yard.tiles.map(() => 'wood');
     delete s.base.buildings.Workshop; // D-1103 point 752: its planks would draw the wood
-    s.stock.wood = 0.6; // under the week's Hygiene at the start: the plan's stock check names it, the week's work covers it
+    s.stock.wood = 0.6; // under the week's Hygiene at the start: the plan's stock is under the need, the week's work covers it
     const w = endWeekSummary(s), e = previewWeek(s), wood = w.goods.find(g => g.good === 'wood')!;
-    expect(weekPlan(s).warnings.some(x => x.kind === 'short' && x.goods?.some(g => g.good === 'wood'))).toBe(true);
+    expect(weekPlan(s).warnings.some(x => x.kind === 'short' && x.goods?.some(g => g.good === 'wood'))).toBe(false); // D-1103 point 770: the week's work covers it, so no SHORT warning
     expect(e.shortages).not.toContain('wood');
     expect(wood.after).toBeGreaterThan(0);
     expect(wood.short).toBe(false);
