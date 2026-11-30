@@ -107,7 +107,7 @@ Built 2026-11-30, on the side branch after D-1181. The rules above are unchanged
 - `SKILL_TYPE_LEANS`, and the Mining-to-Material special case that point 723's table replaced.
 
 Claude's readings in the build (each the simplest):
-- **Roguery** has no row in the designer's table. It leans Valuables or Loot (a thief's take; D-1181 leaned it Baubles). This is flagged for the designer.
+- **Roguery** leans Loot, Valuables or Map: Claude's proposed row (D-1103 point 723), which the designer's edits left as it was; the builder had missed it and given Valuables or Loot, corrected by the coordinator.
 - **Rolls and where they happen.**
   - **The shrink** rolls at End week with the ticket, so the Unknown shows its value. The quality rolls at the reveal, on s.rng after the relic's own roll.
   - **The ticket keeps a snapshot of the material:** its name, Type, value and qualities. The material itself is consumed when the ticket is dealt.

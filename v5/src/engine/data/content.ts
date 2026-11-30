@@ -273,7 +273,7 @@ export const SKILL_SUBTYPE_LEANS: Record<SkillName, readonly string[]> = {
   Tailoring: ['Cloak', 'Coat', 'Robe', 'Hat', 'Clothes'], Artistry: ['Painting', 'Statue', 'Tapestry', 'Instruments'],
   'Animal Handling': ['Restraints', 'Trophy'], Survival: ['Trophy', 'Ingredient', 'Loot'], Athletics: ['Boots', 'Gear', 'Trophy'],
   Leadership: ['Map', 'Tapestry'], Negotiation: ['Valuables', 'Accessory'],
-  Roguery: ['Valuables', 'Loot'], // Claude's reading: the designer's table has no Roguery row (D-1181 leaned it Baubles); a thief's take
+  Roguery: ['Loot', 'Valuables', 'Map'], // D-1103 point 723: Claude's proposed row, which the designer's edits left as it was (a thief's take, a stolen map)
 };
 /** D-1182: the Type each subtype belongs to (RELIC_SUBTYPES read the other way). */
 export const SUBTYPE_TYPE: Record<string, RelicType> = Object.fromEntries((Object.entries(RELIC_SUBTYPES) as [RelicType, readonly string[]][]).flatMap(([t, xs]) => xs.map(x => [x, t])));
