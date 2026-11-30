@@ -875,7 +875,9 @@ export const P = {
     // at the quest level 85%, half the level 40%, no skill 5% (slope 0.9 keeps the ease for the right merc); was 0.7 + 0.65
     checkAt: 0.85,
     checkSlope: 0.9,
-    checkClamp: [0.05, 0.95],
+    // D-1103 point 790 (the designer: "for hazard checks, remove the minimum 5% and upper 5% chances, just make it able to go to 100% or 0%"): was 5-95%;
+    // then "make the other chance 1-99% instead": 1-99%: no skill 1% (0.85 - 0.9 < 0), and 99% from about 1.16 x the quest level
+    checkClamp: [0.01, 0.99],
     // D-1103 points 153-158 (balance.md R101; Quest Play "Skill checks"): the checks a quest, rolled when the card is dealt and shown on it
     // (point 158): easy 1, medium 1-2, hard 2-3, nightmare 2-3. The first is the reward check, the rest deterrents (point 154). Replaces
     // length's checks and the old check gold (a pass +10% of the budget, a fail −5%: checkReward, checkStake, gone)

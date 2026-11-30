@@ -32,7 +32,7 @@ export function goldMult(mercs: Merc[]): number {
 /**
  * D-0324: a check ignores the skill's stars; the skill's attribute counts, through D-0325's level (roster `effLevel`).
  * quests.md Open details "Check odds" (Claude's reading, E-0039 r6): pass = checkAt + checkSlope × (level ÷ quest level − 1),
- * clamped 5–95%. The Map: its carrier's level × (1 + P.items.map) (E-0387 build spec section 7: +10%, the T1 / T2 rule).
+ * clamped 1–99% (D-1103 point 790; was 5–95%). The Map: its carrier's level × (1 + P.items.map) (E-0387 build spec section 7: +10%, the T1 / T2 rule).
  */
 export function checkChance(m: Merc, skill: SkillName, questLevel: number, item?: string): number {
   const q = P.quest, map = item && BATTLE_ITEM[item]?.effect === 'map' ? 1 + P.items.map : 1;
