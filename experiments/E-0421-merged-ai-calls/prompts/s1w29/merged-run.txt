@@ -1,0 +1,33 @@
+=== system
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
+
+intro: one or two bubbles from different mercs as the squad sets out, about the quest itself: the place, the foes or the job.
+
+Each step below says what lay ahead, then what happened there. before: one bubble as the squad reaches that step, about what lies just ahead, said by someone who does not know yet how it goes, so it gives no hint of what happens there. For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot.
+
+after: one or two bubbles from different mercs, said right after that step, about what just happened there to the speaker or a squadmate. The second may answer or agree with the first, by first name. A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it. Background is who a merc is to another; it only shapes how they speak of that merc.
+
+In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.
+
+Examples from another quest:
+intro: Lior: Bandits again? Easy money.
+n1 (room "Forest track": fight with bandits. Then: won; Isolde went down (injury: cracked rib); Lior dealt the most damage): before: Lior: Bandits ahead. Swords out. after: Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine.
+n2 (room "Riverbank": Rope ferry (needs Survival) to get past it; a fail ends the quest. Odds: a toss-up. Then: Isolde tried it and pulled it off: the way is open): before: actor: Strong current. I might make it. after: Isolde: Made it. Barely.
+Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.
+
+=== user
+Quest: Clear the empty chapel. Unknown gather near the empty chapel.
+Place: the empty chapel. Weather: gloom. Foes: Unknown (something nobody can name).
+Mercs:
+m2 Sahar Makki: Zen master; Chaste, Proud. Background: friend of Eilaria Dusklight.
+m1 Eilaria Dusklight: Mad scientist; Diligent. Background: friend of Sahar Makki.
+n1: room "Candlelit nave": Untouched offering plate (needs Roguery) to win a purse of gold there; a fail loses it. Odds: likely. Then: Eilaria tried it and failed: a purse of gold is lost, the quest goes on.
+n2: room "The empty altar": fight with Unknown Thrower, Unknown Hexer, Elite Unknown Sniper. Then: won; Eilaria dealt most of the damage.
+End: the quest was done; brought home part of the purse.
+Home talk, m2: Eilaria dealing the most damage.
+Home talk, m1: what they want back at the fort.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["intro","n1","n2","reward"],"properties":{"intro":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m2","m1"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":2},"n1":{"type":"object","additionalProperties":false,"required":["before","after"],"properties":{"before":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["actor","m2","m1"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":1},"after":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m2","m1"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":2}}},"n2":{"type":"object","additionalProperties":false,"required":["before","after"],"properties":{"before":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m2","m1"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":1},"after":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m2","m1"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":2}}},"reward":{"type":"object","additionalProperties":false,"required":["m2","m1"],"properties":{"m2":{"type":"object","additionalProperties":false,"required":["end","face"],"properties":{"end":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"m1":{"type":"object","additionalProperties":false,"required":["end","face"],"properties":{"end":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}}}}}}

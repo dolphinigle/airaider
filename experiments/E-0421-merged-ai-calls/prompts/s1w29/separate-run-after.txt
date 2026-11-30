@@ -1,0 +1,29 @@
+=== system
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
+
+The lines below say what happened at each step listed. after: one or two bubbles from different mercs, said right after that step, about what just happened there to the speaker or a squadmate. The second may answer or agree with the first, by first name. A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it. Background is who a merc is to another; it only shapes how they speak of that merc.
+
+In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.
+
+Examples from another quest:
+n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine.
+n2 (room "Chapel": Sealed reliquary (needs Lore). Odds: a toss-up): Lior tried it and failed: a rare loot chest is lost, the quest goes on. Lior: Half the words are gone. The chest stays shut.
+n3 (room "Old mill": Jammed winch (needs Crafting). Odds: a long shot): Umber tried it and pulled it off: the way is open. Umber: It moved? It actually moved!
+Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.
+
+=== user
+Quest: Clear the empty chapel. Unknown gather near the empty chapel.
+Place: the empty chapel. Weather: gloom. Foes: Unknown (something nobody can name).
+Mercs:
+m2 Sahar Makki: Zen master; Chaste, Proud. Background: friend of Eilaria Dusklight.
+m1 Eilaria Dusklight: Mad scientist; Diligent. Background: friend of Sahar Makki.
+n1 (room "Candlelit nave": Untouched offering plate (needs Roguery). Odds: likely): Eilaria tried it and failed: a purse of gold is lost, the quest goes on.
+n2 (room "The empty altar": fight with Unknown Thrower, Unknown Hexer, Elite Unknown Sniper): won; Eilaria dealt most of the damage.
+End: the quest was done; brought home part of the purse.
+Home talk, m2: Eilaria dealing the most damage.
+Home talk, m1: what they want back at the fort.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["n1","n2","reward"],"properties":{"n1":{"type":"object","additionalProperties":false,"required":["after"],"properties":{"after":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m2","m1"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":2}}},"n2":{"type":"object","additionalProperties":false,"required":["after"],"properties":{"after":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m2","m1"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":2}}},"reward":{"type":"object","additionalProperties":false,"required":["m2","m1"],"properties":{"m2":{"type":"object","additionalProperties":false,"required":["end","face"],"properties":{"end":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"m1":{"type":"object","additionalProperties":false,"required":["end","face"],"properties":{"end":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}}}}}}

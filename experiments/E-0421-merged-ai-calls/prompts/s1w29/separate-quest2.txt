@@ -1,0 +1,15 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A quest card on the company's board. Foes: Mermen (sea folk: trident fighters, net throwers, tide callers). Place: the frozen fjord. The card may mention bells or wine, as things found there.
+It comes from Western Kingdom, led by King Edmund Hale: An old kingdom of castles, knights and noble houses. A sealed letter, written as a royal decree and read aloud by the knight.
+
+foes: three different foe names, singular, one to three words each, as "Bone Hound".
+boss: the boss's name, one to three words, built on the word Hermit.
+title: the card's headline, two to four words naming the foes, the place or the prize.
+hook: the words of Sir Brandon Cole, the knight of the court, giving this job, under thirty words: the foes, the place and the job: avenge someone; any leader named is King Edmund Hale, anyone else goes by a role. Voice: Formal and grand, in the King’s own voice: "hereby", "His Majesty", titles in full. The voice in another job: "By royal decree of His Majesty King Aldric the Second: the company is hereby called upon to clear the bandits from the King’s road. A fitting reward shall be paid upon completion. Sealed this day at the royal castle."
+drops: a line for the find: a common relic (an old thing). Under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["foes","boss","title","hook","drops"],"properties":{"foes":{"type":"array","items":{"type":"string"},"minItems":3,"maxItems":3},"boss":{"type":"string"},"title":{"type":"string"},"hook":{"type":"string"},"drops":{"type":"array","items":{"type":"string"},"minItems":1,"maxItems":1}}}

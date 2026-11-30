@@ -1,0 +1,17 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Howard Palgrave, a mercenary: European or Greco-Roman human man.
+Personality: Honest, Lustful, Gregarious.
+They fight as Ranged: shots from range. Untrained in fighting, they use their Tailoring (cloth and sewing) skill.
+
+move: the move that fits them best:
+- Quick Attack: fast, light hits on the front foe
+- Pure DoT: a light hit that keeps hurting for a few seconds
+- Weaken: hits the front foe and weakens its hits for a while
+mods: two different touches that shape the move, from: Dexterous (quicker hands), Berserking (stronger as it gets hurt), Stunning (knocks the foe's attack back), Leeching (heals itself as it hits).
+name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["move","mods","name"],"properties":{"move":{"type":"string","enum":["Quick Attack","Pure DoT","Weaken"]},"mods":{"type":"array","items":{"type":"string","enum":["Dexterous","Berserking","Stunning","Leeching"]},"minItems":2,"maxItems":2},"name":{"type":"string"}}}

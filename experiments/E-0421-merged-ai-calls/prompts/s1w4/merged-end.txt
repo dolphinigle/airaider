@@ -1,0 +1,22 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about the entry after their name, in the tone in brackets.
+Each remark stands alone: nobody answers another.
+text: the spoken words only. face: the one that fits the remark.
+Sample lines from another company, to show the style only: We earned this one. / Pay me first, Hale!
+
+n1: Haishan Sikong (plain), who levelled up.
+n2: Sahar Makki (plain), who came home hurt, a bruised ribs.
+n3: Eilaria Dusklight (plain), who brought home a rich purse.
+
+Then the moment of the week, for the company paper: its own piece, apart from the remarks above, about the two mercs below and that place only.
+Two mercenaries of the same company had a good moment together around the fort this week.
+Sahar Makki: Zen master; Chaste, Proud. To the other: rival of Haishan Sikong.
+Haishan Sikong: Boisterous bruiser; Brave. To the other: rival of Sahar Makki.
+moment: one plain sentence, ten to twenty words, telling what happened between them there, in the past tense, naming them Sahar and Haishan. It fits who they are.
+An example from another company, to match its length and plainness only: Bryn burned the stew again, and Tomas ate it anyway.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["n1","n2","n3","moment"],"properties":{"n1":{"type":"object","additionalProperties":false,"required":["text","face"],"properties":{"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"n2":{"type":"object","additionalProperties":false,"required":["text","face"],"properties":{"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"n3":{"type":"object","additionalProperties":false,"required":["text","face"],"properties":{"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"moment":{"type":"string"}}}

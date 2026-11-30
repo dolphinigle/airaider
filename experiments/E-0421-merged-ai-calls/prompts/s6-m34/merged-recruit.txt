@@ -1,0 +1,48 @@
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: Shahinaz Norouzian, a Persian, Polynesian or island human woman, once an entertainer. How they were met: a drifter.
+Traits: Lustful, Deceitful.
+They already know Alchemy (potions and poisons).
+work: the other skill that fits them best, from: Crafting (making and mending), Cooking (food).
+battle: the way of fighting that fits them best, from: Spirit (holy, nature or fae powers that strike and help), Ranged (bows, slings and thrown weapons).
+background: their exact former trade in one or two words, a specific kind of entertainer.
+Archetypes that fit them, and how each talks:
+- masochist: cheery about pain; shows off bruises, wants the rough work
+- gyaru: breezy, "like", stretched words ("Heyyy"); bored easily
+- wild barbarian: loud short bursts, grunts; hungry for meat, hates sitting still
+- trickster: playful and sly, giggles; hints they have pulled a little prank
+- two-faced: sweet to your face; fishes for gossip about the others
+- secret pervert: prim and polite; blushes and changes the subject too fast
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+voice: the one of the archetypes you took that leads how they talk.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark like the Remark below.
+greeting: their first words to the leader, a stranger: their first name, Shahinaz, then what they do, Alchemy (potions and poisons), in their own words; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+lines: what they say when given a job, sent on a quest, or given an item: two of each, three to seven words, plain, not about any one job, quest or item, as "Fine. I'll get started."
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far; anyone else in it goes by a role (a mentor, a captain), never a name.
+quarters: what they would like to keep in their room, to suit who they are, even before they own it: two different goods from each list.
+- simple: rugs, candles, wool, linen, pottery, woodenware, flowers, fruit, parchment, ink, games, charms, instruments, art, hats, boots, practice weapons, leather, pipeweed, mead
+- fine: velvet, figurines, glassware, armaments, cloak, gloves, buckles, incense, soap, wine, moonshine, sweet resin, holy water, potion, cages, poison, bombs, dye, iron tools, honey
+- rich: fine art, jewelry, gems, fine clothes, fine boots, mail, fragrance, lotions, liqueur, tea, sweets, opium, beasts, steel tools, medicines, books, magic scrolls
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Tough survivor): You the one hiring? I can live off the land. Don't need much looking after.
+Greeting (Smug opportunist): Hey, Chief. I make bows. I shoot 'em better than anyone here. What's it pay?
+Card line (Diligent ice queen): Hold still. Don't thank me.
+Remark: My tentmate snores all night.
+
+fight: how Shahinaz fights. They fight as Ranged: shots from range.
+- style: how they fight, from: Throwing, Unorthodox, Crossbow.
+- weapon: the missile weapon they fight with, two to four words, as "worn yew bow", fitting the style.
+- move: the move that fits them best:
+  - Heavy Attack: slow, heavy hits on the front foe
+  - Execute: hits harder the more hurt the foe is
+  - Double Attack: hits the front two foes
+- mods: the touch that shapes the move, from: to Lightning (turns it to lightning), to Dark (turns it to dark). At most one "to".
+- moveName: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["work","battle","background","archetypes","persona","voice","speech","speechExamples","bio","quarters","greeting","lines","fight"],"properties":{"work":{"type":"array","items":{"type":"string","enum":["Crafting","Cooking"]},"minItems":1,"maxItems":1},"battle":{"type":"array","items":{"type":"string","enum":["Spirit","Ranged"]},"minItems":1,"maxItems":1},"background":{"type":"string"},"archetypes":{"type":"array","items":{"type":"string","enum":["masochist","gyaru","wild barbarian","trickster","two-faced","secret pervert"]},"minItems":1,"maxItems":2},"persona":{"type":"string"},"voice":{"type":"string","enum":["masochist","gyaru","wild barbarian","trickster","two-faced","secret pervert"]},"speech":{"type":"string"},"speechExamples":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2},"bio":{"type":"string"},"quarters":{"type":"object","additionalProperties":false,"required":["simple","fine","rich"],"properties":{"simple":{"type":"array","items":{"type":"string","enum":["rugs","candles","wool","linen","pottery","woodenware","flowers","fruit","parchment","ink","games","charms","instruments","art","hats","boots","practice weapons","leather","pipeweed","mead"]},"minItems":2,"maxItems":2},"fine":{"type":"array","items":{"type":"string","enum":["velvet","figurines","glassware","armaments","cloak","gloves","buckles","incense","soap","wine","moonshine","sweet resin","holy water","potion","cages","poison","bombs","dye","iron tools","honey"]},"minItems":2,"maxItems":2},"rich":{"type":"array","items":{"type":"string","enum":["fine art","jewelry","gems","fine clothes","fine boots","mail","fragrance","lotions","liqueur","tea","sweets","opium","beasts","steel tools","medicines","books","magic scrolls"]},"minItems":2,"maxItems":2}}},"greeting":{"type":"string"},"lines":{"type":"object","additionalProperties":false,"required":["job","quest","gift"],"properties":{"job":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2},"quest":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2},"gift":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2}}},"fight":{"type":"object","additionalProperties":false,"required":["style","weapon","move","mods","moveName"],"properties":{"style":{"type":"string","enum":["Throwing","Unorthodox","Crossbow"]},"weapon":{"type":"string"},"move":{"type":"string","enum":["Heavy Attack","Execute","Double Attack"]},"mods":{"type":"array","items":{"type":"string","enum":["to Lightning","to Dark"]},"minItems":1,"maxItems":1},"moveName":{"type":"string"}}}}}

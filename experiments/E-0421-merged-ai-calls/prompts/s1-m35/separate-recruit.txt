@@ -1,0 +1,37 @@
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: Patik Eftekhari, a Persian, Polynesian or island human man, once a soldier. How they were met: a stranger, paint under the nails.
+Traits: Skinny, Scarred, Humble, Diligent.
+They already know Artistry (art, song and show), Negotiation (talk and bargains).
+battle: the two ways of fighting that fit them best, from: Magic (battle spells), Melee (close combat, with weapons or bare hands), Ranged (bows, slings and thrown weapons), Spirit (holy, nature or fae powers that strike and help).
+background: their exact former trade in one or two words, a specific kind of soldier.
+Archetypes that fit them, and how each talks:
+- shrinking violet: hesitant, "um", trails off; unsure they are any use
+- flatterer: fawning and agreeable; praises every choice you make
+- innocent: sweet and trusting, simple questions; believes whatever you tell them
+- workaholic: brisk and earnest; restless without work, always wants more of it
+- by-the-book: stiff and proper, "sir"; lives by orders and the rules
+- genki: loud, fast and bouncy; wants to do everything right now
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+voice: the one of the archetypes you took that leads how they talk.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark like the Remark below.
+greeting: their first words to the leader, a stranger: their first name, Patik, then what they do, Artistry (art, song and show), in their own words; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+lines: what they say when given a job, sent on a quest, or given an item: two of each, three to seven words, plain, not about any one job, quest or item, as "Fine. I'll get started."
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far; anyone else in it goes by a role (a mentor, a captain), never a name.
+quarters: what they would like to keep in their room, to suit who they are, even before they own it: two different goods from each list.
+- simple: rugs, candles, wool, linen, pottery, woodenware, flowers, fruit, parchment, ink, games, charms, instruments, art, hats, boots, practice weapons, leather, pipeweed, mead
+- fine: velvet, figurines, glassware, armaments, cloak, gloves, buckles, incense, soap, wine, moonshine, sweet resin, holy water, potion, cages, poison, bombs, dye, iron tools, honey
+- rich: fine art, jewelry, gems, fine clothes, fine boots, mail, fragrance, lotions, liqueur, tea, sweets, opium, beasts, steel tools, medicines, books, magic scrolls
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Shundere rogue): Hello... I heard you need people. I was a priest. I know herbs, and I can sew.
+Greeting (Masochist bad boy): Thanks for getting me out. I do fire magic. Got any fights? I don't mind getting hit.
+Card line (Sadistic heartless sellsword): Someone fell in the mud. I laughed.
+Remark: My tentmate snores all night.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["battle","background","archetypes","persona","voice","speech","speechExamples","bio","quarters","greeting","lines"],"properties":{"battle":{"type":"array","items":{"type":"string","enum":["Magic","Melee","Ranged","Spirit"]},"minItems":2,"maxItems":2},"background":{"type":"string"},"archetypes":{"type":"array","items":{"type":"string","enum":["shrinking violet","flatterer","innocent","workaholic","by-the-book","genki"]},"minItems":1,"maxItems":2},"persona":{"type":"string"},"voice":{"type":"string","enum":["shrinking violet","flatterer","innocent","workaholic","by-the-book","genki"]},"speech":{"type":"string"},"speechExamples":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2},"bio":{"type":"string"},"quarters":{"type":"object","additionalProperties":false,"required":["simple","fine","rich"],"properties":{"simple":{"type":"array","items":{"type":"string","enum":["rugs","candles","wool","linen","pottery","woodenware","flowers","fruit","parchment","ink","games","charms","instruments","art","hats","boots","practice weapons","leather","pipeweed","mead"]},"minItems":2,"maxItems":2},"fine":{"type":"array","items":{"type":"string","enum":["velvet","figurines","glassware","armaments","cloak","gloves","buckles","incense","soap","wine","moonshine","sweet resin","holy water","potion","cages","poison","bombs","dye","iron tools","honey"]},"minItems":2,"maxItems":2},"rich":{"type":"array","items":{"type":"string","enum":["fine art","jewelry","gems","fine clothes","fine boots","mail","fragrance","lotions","liqueur","tea","sweets","opium","beasts","steel tools","medicines","books","magic scrolls"]},"minItems":2,"maxItems":2}}},"greeting":{"type":"string"},"lines":{"type":"object","additionalProperties":false,"required":["job","quest","gift"],"properties":{"job":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2},"quest":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2},"gift":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2}}}}}

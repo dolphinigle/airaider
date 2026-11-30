@@ -1,0 +1,25 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about the entry after their name, in the tone in brackets.
+Speakers on the same subject are talking together: a later one may answer or name an earlier one. All remaining remarks stand alone.
+text: the spoken words only. face: the one that fits the remark.
+Sample lines from another company, to show the style only: We earned this one. / Pay me first, Hale!
+
+n1: Sahar Makki (plain), who saw the company climb a step, still A Name in the Village, one of the lowest.
+n2: Haishan Sikong (plain), who saw the company climb a step, still A Name in the Village, one of the lowest.
+n3: Patik Eftekhari (plain), who saw the company climb a step, still A Name in the Village, one of the lowest.
+n4: Howard Palgrave (plain), who saw the company climb a step, still A Name in the Village, one of the lowest.
+n5: Eilaria Dusklight (plain), who saw the company climb a step, still A Name in the Village, one of the lowest.
+n6: Patik Eftekhari (plain), who hears the good news "Windfall Grove": The Work Yard is blessed this week: half again as much comes out of it.
+
+Then the moment of the week, for the company paper.
+Two mercenaries of the same company had a bad moment together on the quest "Hunt in the frozen fjord" this week.
+Eilaria Dusklight: Mad scientist; Diligent. To the other: friend of Patik Eftekhari.
+Patik Eftekhari: Shrinking violet; Humble, Diligent. To the other: friend of Eilaria Dusklight.
+moment: one plain sentence, ten to twenty words, telling what happened between them there, in the past tense, naming them Eilaria and Patik. It fits who they are.
+An example from another company, to match its length and plainness only: Bryn burned the stew again, and Tomas ate it anyway.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["n1","n2","n3","n4","n5","n6","moment"],"properties":{"n1":{"type":"object","additionalProperties":false,"required":["text","face"],"properties":{"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"n2":{"type":"object","additionalProperties":false,"required":["text","face"],"properties":{"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"n3":{"type":"object","additionalProperties":false,"required":["text","face"],"properties":{"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"n4":{"type":"object","additionalProperties":false,"required":["text","face"],"properties":{"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"n5":{"type":"object","additionalProperties":false,"required":["text","face"],"properties":{"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"n6":{"type":"object","additionalProperties":false,"required":["text","face"],"properties":{"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"moment":{"type":"string"}}}

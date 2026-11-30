@@ -1,0 +1,14 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A quest card on the company's board. Foes: Bandits (outlaws of every people: cutthroats, archers, thugs). Place: the empty mine. The card may mention crows or drums, as things found there.
+
+mods: the fight twist that fits best, from: Thorns (foes that hurt whoever hits them), Ambush (foes that strike first), Iron-skinned (foes with iron skin).
+foes: one different foe names, singular, one to three words each, as "Bone Hound".
+boss: the boss's name, one to three words, built on the word Captain.
+title: the card's headline, two to four words naming the foes, the place or the prize.
+hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: clear them out. As: "Bandits infest a deep cave rumoured full of riches!"
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["mods","foes","boss","title","hook"],"properties":{"mods":{"type":"array","items":{"type":"string","enum":["Thorns","Ambush","Iron-skinned"]},"minItems":1,"maxItems":1},"foes":{"type":"array","items":{"type":"string"},"minItems":1,"maxItems":1},"boss":{"type":"string"},"title":{"type":"string"},"hook":{"type":"string"}}}

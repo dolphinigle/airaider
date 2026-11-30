@@ -1,0 +1,49 @@
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: Eilaria Dusklight, an elf woman, once a bandit.
+Traits: Diligent.
+Speech quirk: often ends a line with ", eh?".
+They already know Nature (plants and weather).
+They fight with Ranged (bows, slings and thrown weapons).
+They also know Roguery (locks, traps and sneaking).
+background: their exact former trade in one or two words, a specific kind of bandit.
+Archetypes that fit them, and how each talks:
+- mad scientist: excited, cackles; itching to experiment on whatever is nearby
+- workaholic: brisk and earnest; restless without work, always wants more of it
+- by-the-book: stiff and proper, "sir"; lives by orders and the rules
+- control freak: fussy and bossy; rearranges your things, wants everything planned
+- klutz: flustered, says sorry a lot; just dropped or tripped on something
+- obsessive: intense, keeps coming back to one thing; asks if you have any
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+voice: the one of the archetypes you took that leads how they talk.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark like the Remark below. Exactly one of the two shows the quirk.
+greeting: their first words to the leader, a stranger, starting with what they do, Ranged (bows, slings and thrown weapons), in their own words; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+lines: what they say when given a job, sent on a quest, or given an item: two of each, three to seven words, plain, not about any one job, quest or item, as "Fine. I'll get started."
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far; anyone else in it goes by a role (a mentor, a captain), never a name.
+quarters: what they would like to keep in their room, to suit who they are, even before they own it: two different goods from each list.
+- simple: rugs, candles, wool, linen, pottery, woodenware, flowers, fruit, parchment, ink, games, charms, instruments, art, hats, boots, practice weapons, leather, pipeweed, mead
+- fine: velvet, figurines, glassware, armaments, cloak, gloves, buckles, incense, soap, wine, moonshine, sweet resin, holy water, potion, cages, poison, bombs, dye, iron tools, honey
+- rich: fine art, jewelry, gems, fine clothes, fine boots, mail, fragrance, lotions, liqueur, tea, sweets, opium, beasts, steel tools, medicines, books, magic scrolls
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Cynical saint): I look after animals, and people. Your lot look like they need it.
+Greeting (Lazy delinquent): Yeah, I raised hogs. I can boss people around. I'm not lifting stuff, though.
+Card line (Diligent ice queen): Hold still. Don't thank me.
+Remark: Whoever made the porridge, thank you.
+
+fight: how Eilaria fights. They fight as Ranged: shots from range.
+- style: how they fight, from: Throwing, Firearm, Crossbow.
+- weapon: the missile weapon they fight with, two to four words, as "worn yew bow", fitting the style.
+- move: the move that fits them best:
+  - Execute: hits harder the more hurt the foe is
+  - Weaken: hits the front foe and weakens its hits for a while
+  - Heavy Attack: slow, heavy hits on the front foe
+- mods: four different touches that shape the move, from: Poisonous (its hits poison), Leeching (heals itself as it hits), Guarded (blocks part of the next hit), Slow Start (grows stronger with each hit), Lumbering (strong at first, then fading), to Dark (turns it to dark), Stunning (knocks the foe's attack back), to Lightning (turns it to lightning). At most one "to".
+- moveName: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["background","archetypes","persona","voice","speech","speechExamples","bio","quarters","greeting","lines","fight"],"properties":{"background":{"type":"string"},"archetypes":{"type":"array","items":{"type":"string","enum":["mad scientist","workaholic","by-the-book","control freak","klutz","obsessive"]},"minItems":1,"maxItems":2},"persona":{"type":"string"},"voice":{"type":"string","enum":["mad scientist","workaholic","by-the-book","control freak","klutz","obsessive"]},"speech":{"type":"string"},"speechExamples":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2},"bio":{"type":"string"},"quarters":{"type":"object","additionalProperties":false,"required":["simple","fine","rich"],"properties":{"simple":{"type":"array","items":{"type":"string","enum":["rugs","candles","wool","linen","pottery","woodenware","flowers","fruit","parchment","ink","games","charms","instruments","art","hats","boots","practice weapons","leather","pipeweed","mead"]},"minItems":2,"maxItems":2},"fine":{"type":"array","items":{"type":"string","enum":["velvet","figurines","glassware","armaments","cloak","gloves","buckles","incense","soap","wine","moonshine","sweet resin","holy water","potion","cages","poison","bombs","dye","iron tools","honey"]},"minItems":2,"maxItems":2},"rich":{"type":"array","items":{"type":"string","enum":["fine art","jewelry","gems","fine clothes","fine boots","mail","fragrance","lotions","liqueur","tea","sweets","opium","beasts","steel tools","medicines","books","magic scrolls"]},"minItems":2,"maxItems":2}}},"greeting":{"type":"string"},"lines":{"type":"object","additionalProperties":false,"required":["job","quest","gift"],"properties":{"job":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2},"quest":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2},"gift":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2}}},"fight":{"type":"object","additionalProperties":false,"required":["style","weapon","move","mods","moveName"],"properties":{"style":{"type":"string","enum":["Throwing","Firearm","Crossbow"]},"weapon":{"type":"string"},"move":{"type":"string","enum":["Execute","Weaken","Heavy Attack"]},"mods":{"type":"array","items":{"type":"string","enum":["Poisonous","Leeching","Guarded","Slow Start","Lumbering","to Dark","Stunning","to Lightning"]},"minItems":4,"maxItems":4},"moveName":{"type":"string"}}}}}

@@ -1,0 +1,13 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Two mercenaries of the same company had a good moment together around the fort this week.
+Sahar Makki: Zen master; Chaste, Proud. To the other: rival of Haishan Sikong.
+Haishan Sikong: Boisterous bruiser; Brave. To the other: rival of Sahar Makki.
+
+line: one plain sentence, ten to twenty words, telling what happened between them there, in the past tense, naming them Sahar and Haishan. It fits who they are.
+An example from another company, to match its length and plainness only: Bryn burned the stew again, and Tomas ate it anyway.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["line"],"properties":{"line":{"type":"string"}}}

@@ -1,0 +1,45 @@
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: Howard Palgrave, a European or Greco-Roman human man, once a physician. How they were met: a newcomer.
+Traits: Honest, Lustful, Gregarious.
+They already know Cooking (food).
+work: the three other skills that fit them best, from: Lore (old writing and riddles), Mining (digging and rock), Tailoring (cloth and sewing), Survival (tracking and the wild), Negotiation (talk and bargains), Animal Handling (calming beasts).
+background: their exact former trade in one or two words, a specific kind of physician.
+Archetypes that fit them, and how each talks:
+- lusty: loud and frank, laughs a lot; talks about good food and drink
+- blunt: plain and direct; says exactly what they think of you, no softening
+- casanova: smooth and confident, calls you "love"; sweet-talks you, then eyes someone else
+- wild barbarian: loud short bursts, grunts; hungry for meat, hates sitting still
+- big brother: friendly and easy, calls you "buddy"; gives you a bit of advice
+- nerd: excited, talks fast; gushes about their one favourite thing
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+voice: the one of the archetypes you took that leads how they talk.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark like the Remark below.
+greeting: their first words to the leader, a stranger, starting with what they do, Cooking (food), in their own words; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+lines: what they say when given a job, sent on a quest, or given an item: two of each, three to seven words, plain, not about any one job, quest or item, as "Fine. I'll get started."
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far; anyone else in it goes by a role (a mentor, a captain), never a name.
+quarters: what they would like to keep in their room, to suit who they are, even before they own it: two different goods from each list.
+- simple: rugs, candles, wool, linen, pottery, woodenware, flowers, fruit, parchment, ink, games, charms, instruments, art, hats, boots, practice weapons, leather, pipeweed, mead
+- fine: velvet, figurines, glassware, armaments, cloak, gloves, buckles, incense, soap, wine, moonshine, sweet resin, holy water, potion, cages, poison, bombs, dye, iron tools, honey
+- rich: fine art, jewelry, gems, fine clothes, fine boots, mail, fragrance, lotions, liqueur, tea, sweets, opium, beasts, steel tools, medicines, books, magic scrolls
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Friendly farmer): Name's Erik. Hear ya looking for someone good with plants?
+Greeting (Masochist bad boy): Thanks for getting me out. I do fire magic. Got any fights? I don't mind getting hit.
+Card line (Braggart tease): Did I ever tell you how rich I was?
+Remark: My tentmate snores all night.
+
+fight: how Howard fights. They fight as Ranged: shots from range. Untrained in fighting, they use their Tailoring (cloth and sewing) skill.
+- move: the move that fits them best:
+  - Quick Attack: fast, light hits on the front foe
+  - Pure DoT: a light hit that keeps hurting for a few seconds
+  - Weaken: hits the front foe and weakens its hits for a while
+- mods: two different touches that shape the move, from: Dexterous (quicker hands), Berserking (stronger as it gets hurt), Stunning (knocks the foe's attack back), Leeching (heals itself as it hits).
+- moveName: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["work","background","archetypes","persona","voice","speech","speechExamples","bio","quarters","greeting","lines","fight"],"properties":{"work":{"type":"array","items":{"type":"string","enum":["Lore","Mining","Tailoring","Survival","Negotiation","Animal Handling"]},"minItems":3,"maxItems":3},"background":{"type":"string"},"archetypes":{"type":"array","items":{"type":"string","enum":["lusty","blunt","casanova","wild barbarian","big brother","nerd"]},"minItems":1,"maxItems":2},"persona":{"type":"string"},"voice":{"type":"string","enum":["lusty","blunt","casanova","wild barbarian","big brother","nerd"]},"speech":{"type":"string"},"speechExamples":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2},"bio":{"type":"string"},"quarters":{"type":"object","additionalProperties":false,"required":["simple","fine","rich"],"properties":{"simple":{"type":"array","items":{"type":"string","enum":["rugs","candles","wool","linen","pottery","woodenware","flowers","fruit","parchment","ink","games","charms","instruments","art","hats","boots","practice weapons","leather","pipeweed","mead"]},"minItems":2,"maxItems":2},"fine":{"type":"array","items":{"type":"string","enum":["velvet","figurines","glassware","armaments","cloak","gloves","buckles","incense","soap","wine","moonshine","sweet resin","holy water","potion","cages","poison","bombs","dye","iron tools","honey"]},"minItems":2,"maxItems":2},"rich":{"type":"array","items":{"type":"string","enum":["fine art","jewelry","gems","fine clothes","fine boots","mail","fragrance","lotions","liqueur","tea","sweets","opium","beasts","steel tools","medicines","books","magic scrolls"]},"minItems":2,"maxItems":2}}},"greeting":{"type":"string"},"lines":{"type":"object","additionalProperties":false,"required":["job","quest","gift"],"properties":{"job":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2},"quest":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2},"gift":{"type":"array","items":{"type":"string"},"minItems":2,"maxItems":2}}},"fight":{"type":"object","additionalProperties":false,"required":["move","mods","moveName"],"properties":{"move":{"type":"string","enum":["Quick Attack","Pure DoT","Weaken"]},"mods":{"type":"array","items":{"type":"string","enum":["Dexterous","Berserking","Stunning","Leeching"]},"minItems":2,"maxItems":2},"moveName":{"type":"string"}}}}}

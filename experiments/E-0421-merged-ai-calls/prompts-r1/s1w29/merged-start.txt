@@ -1,0 +1,19 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Three quest cards on the company's board, each below with its own foes, place and job. Write each card under its own key; each card stands alone.
+
+mods: the fight twists that fit the card best, as many as it says, from its list.
+foes: as many different foe names as the card says, singular, one to three words each, as "Bone Hound".
+boss: on a card with a boss word, the boss's name, one to three words, built on that word.
+title: the card's headline, two to four words naming the foes, the place or the prize.
+hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job. A card from a faction has its own hook rule. As: "Bandits infest a deep cave rumoured full of riches!" or "Hunt the wolf that drags off the miller's goats!"
+drops: on a card with finds, a line for each find in its order, each under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
+
+q1: Foes: Bandits (outlaws of every people: cutthroats, archers, thugs). Place: the empty mine. Job: clear them out. Foe names: one. Boss word: Captain. May mention crows or drums, as things found there. Twists to pick one from: Thorns (foes that hurt whoever hits them), Ambush (foes that strike first), Iron-skinned (foes with iron skin).
+q2: Foes: Mermen (sea folk: trident fighters, net throwers, tide callers). Place: the frozen fjord. Job: avenge someone. Foe names: three. Boss word: Hermit. May mention bells or wine, as things found there. Finds, in this order: a common relic (an old thing). It comes from Western Kingdom, led by King Edmund Hale: An old kingdom of castles, knights and noble houses. A sealed letter, written as a royal decree and read aloud by the knight. Its hook is the words of Sir Brandon Cole, the knight of the court, giving this job, under thirty words, in place of a crier's shout; any leader named is King Edmund Hale, anyone else goes by a role. Voice: Formal and grand, in the King’s own voice: "hereby", "His Majesty", titles in full. The voice in another job: "By royal decree of His Majesty King Aldric the Second: the company is hereby called upon to clear the bandits from the King’s road. A fitting reward shall be paid upon completion. Sealed this day at the royal castle."
+q3: Foes: Soldiers (a drilled company: shield line, crossbows, sergeants, a chaplain). Place: the galley docks. Job: escort someone through. Foe names: three. May mention kettle or teeth, as things found there.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["q1","q2","q3"],"properties":{"q1":{"type":"object","additionalProperties":false,"required":["mods","foes","boss","title","hook"],"properties":{"mods":{"type":"array","items":{"type":"string","enum":["Thorns","Ambush","Iron-skinned"]},"minItems":1,"maxItems":1},"foes":{"type":"array","items":{"type":"string"},"minItems":1,"maxItems":1},"boss":{"type":"string"},"title":{"type":"string"},"hook":{"type":"string"}}},"q2":{"type":"object","additionalProperties":false,"required":["foes","boss","title","hook","drops"],"properties":{"foes":{"type":"array","items":{"type":"string"},"minItems":3,"maxItems":3},"boss":{"type":"string"},"title":{"type":"string"},"hook":{"type":"string"},"drops":{"type":"array","items":{"type":"string"},"minItems":1,"maxItems":1}}},"q3":{"type":"object","additionalProperties":false,"required":["foes","title","hook"],"properties":{"foes":{"type":"array","items":{"type":"string"},"minItems":3,"maxItems":3},"title":{"type":"string"},"hook":{"type":"string"}}}}}

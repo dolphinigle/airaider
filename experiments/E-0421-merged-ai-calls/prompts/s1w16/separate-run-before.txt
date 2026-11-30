@@ -1,0 +1,23 @@
+=== system
+Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. Plain spoken words, three to eight words a bubble.
+
+intro: one or two bubbles from different mercs as the squad sets out, about the quest itself: the place, the foes or the job.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it. Background is who a merc is to another; it only shapes how they speak of that merc. For a step that needs a skill, speaker actor is whoever attempts it, stepping up to the thing: what they see there and what they will do about it, a small bit of story. They sound as sure as their odds: very likely, likely, a toss-up, unlikely or a long shot.
+
+Examples from another quest:
+intro: Lior: Bandits again? Easy money.
+n1 (room "Forest track": fight with a bandit captain): Lior: Stay close, Isolde.
+n2 (room "Kennel": Snarling hound (needs Animal Handling) to get past it; a fail hurts whoever tries. Odds: very likely): actor: Easy, girl. Good dog.
+
+=== user
+Quest: Hunt in the frozen fjord. Mermen gather near the frozen fjord.
+Place: the frozen fjord. Weather: dust. Foes: Mermen (sea folk: trident fighters, net throwers, tide callers).
+Mercs:
+m1 Eilaria Dusklight: Mad scientist; Diligent. Background: friend of Patik Eftekhari.
+m35 Patik Eftekhari: Shrinking violet; Humble, Diligent. Background: friend of Eilaria Dusklight.
+n1: room "Net racks": Whale-oil kegs and cod (needs Athletics) to win a haul of rope there; a fail loses it. Odds: very likely.
+n2: room "Coral shrine": fight with Elite Merman Thrower.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["n1","n2","intro"],"properties":{"n1":{"type":"object","additionalProperties":false,"required":["before"],"properties":{"before":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["actor","m1","m35"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":1}}},"n2":{"type":"object","additionalProperties":false,"required":["before"],"properties":{"before":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m1","m35"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":1}}},"intro":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m1","m35"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":2}}}

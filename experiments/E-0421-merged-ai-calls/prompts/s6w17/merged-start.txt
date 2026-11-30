@@ -1,0 +1,18 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Three quest cards on the company's board, each below with its own foes, place and job. Write each card under its own key; each card stands alone.
+
+pair: what the card's strange foes are weak to and resist, from its pairs.
+foes: as many different foe names as the card says, singular, one to three words each, as "Bone Hound".
+title: the card's headline, two to four words naming the foes, the place or the prize.
+hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job. As: "Bandits infest a deep cave rumoured full of riches!" or "Hunt the wolf that drags off the miller's goats!"
+drops: on a card with finds, a line for each find in its order, each under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
+
+q1: Foes: Unknown (something nobody can name). Place: the empty village. Job: burn their nest. Foe names: one. May mention mushrooms or bones, as things found there. Pairs: "no weakness, no resistance", "weak to frost, resists lightning", "weak to physical, resists frost", "weak to lightning, resists physical".
+q2: Foes: Greenskins (orc bruisers, goblin sneaks and archers with their bombs, a goblin shaman, wolf riders). Place: the outlaw fort. Job: escort someone through. Foe names: one. May mention kettle or hooks, as things found there. Finds, in this order: a common recruit.
+q3: Foes: Soldiers (a drilled company: shield line, crossbows, sergeants, a chaplain). Place: the witch hunt. Job: scare them off for good. Foe names: three. May mention reeds or pigs, as things found there.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["q1","q2","q3"],"properties":{"q1":{"type":"object","additionalProperties":false,"required":["pair","foes","title","hook"],"properties":{"pair":{"type":"string","enum":["no weakness, no resistance","weak to frost, resists lightning","weak to physical, resists frost","weak to lightning, resists physical"]},"foes":{"type":"array","items":{"type":"string"},"minItems":1,"maxItems":1},"title":{"type":"string"},"hook":{"type":"string"}}},"q2":{"type":"object","additionalProperties":false,"required":["foes","title","hook","drops"],"properties":{"foes":{"type":"array","items":{"type":"string"},"minItems":1,"maxItems":1},"title":{"type":"string"},"hook":{"type":"string"},"drops":{"type":"array","items":{"type":"string"},"minItems":1,"maxItems":1}}},"q3":{"type":"object","additionalProperties":false,"required":["foes","title","hook"],"properties":{"foes":{"type":"array","items":{"type":"string"},"minItems":3,"maxItems":3},"title":{"type":"string"},"hook":{"type":"string"}}}}}

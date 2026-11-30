@@ -1,0 +1,29 @@
+=== system
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
+
+The lines below say what happened at each step listed. after: one or two bubbles from different mercs, said right after that step, about what just happened there to the speaker or a squadmate. The second may answer or agree with the first, by first name. A merc who went down still talks, hurt; a merc who died says nothing after that. After a step that needs a skill, whoever tried it says how it went with that thing, given its odds.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. face: the face they make saying it. Background is who a merc is to another; it only shapes how they speak of that merc.
+
+In reward, give each merc alive at the end one end line: what they say on the way home, about the subject the Home talk lines give that merc.
+
+Examples from another quest:
+n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine.
+n2 (room "Chapel": Sealed reliquary (needs Lore). Odds: a toss-up): Lior tried it and failed: a rare loot chest is lost, the quest goes on. Lior: Half the words are gone. The chest stays shut.
+n3 (room "Guard post": Barred door (needs Roguery). Odds: a toss-up): Umber tried it and pulled it off: nobody got hurt. Umber: Got it. Quiet now.
+Home talk, Lior: Isolde taking the most hits. Lior: Thanks for standing in front, Isolde.
+
+=== user
+Quest: Hunt in the frozen fjord. Mermen gather near the frozen fjord.
+Place: the frozen fjord. Weather: dust. Foes: Mermen (sea folk: trident fighters, net throwers, tide callers).
+Mercs:
+m1 Eilaria Dusklight: Mad scientist; Diligent. Background: friend of Patik Eftekhari.
+m35 Patik Eftekhari: Shrinking violet; Humble, Diligent. Background: friend of Eilaria Dusklight.
+n1 (room "Net racks": Whale-oil kegs and cod (needs Athletics). Odds: very likely): Patik tried it and pulled it off: they won a haul of rope.
+n2 (room "Coral shrine": fight with Elite Merman Thrower): won; Patik dealt the most damage; Eilaria took the most hits; Eilaria was left badly hurt.
+End: the quest was done; brought home the full purse and rope.
+Home talk, m1: Patik getting past the whale-oil kegs and cod on the way.
+Home talk, m35: what they found: rope.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["n1","n2","reward"],"properties":{"n1":{"type":"object","additionalProperties":false,"required":["after"],"properties":{"after":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m1","m35"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":2}}},"n2":{"type":"object","additionalProperties":false,"required":["after"],"properties":{"after":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["speaker","text","face"],"properties":{"speaker":{"type":"string","enum":["m1","m35"]},"text":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"minItems":1,"maxItems":2}}},"reward":{"type":"object","additionalProperties":false,"required":["m1","m35"],"properties":{"m1":{"type":"object","additionalProperties":false,"required":["end","face"],"properties":{"end":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}},"m35":{"type":"object","additionalProperties":false,"required":["end","face"],"properties":{"end":{"type":"string"},"face":{"type":"string","enum":["neutral","happy","serious","shocked"]}}}}}}}

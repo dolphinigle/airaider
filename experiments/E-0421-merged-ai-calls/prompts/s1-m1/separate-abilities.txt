@@ -1,0 +1,19 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Eilaria Dusklight, a mercenary: elf woman.
+Personality: Diligent.
+They fight as Ranged: shots from range.
+
+style: how they fight, from: Throwing, Firearm, Crossbow.
+weapon: the missile weapon they fight with, two to four words, as "worn yew bow", fitting the style.
+move: the move that fits them best:
+- Execute: hits harder the more hurt the foe is
+- Weaken: hits the front foe and weakens its hits for a while
+- Heavy Attack: slow, heavy hits on the front foe
+mods: four different touches that shape the move, from: Poisonous (its hits poison), Leeching (heals itself as it hits), Guarded (blocks part of the next hit), Slow Start (grows stronger with each hit), Lumbering (strong at first, then fading), to Dark (turns it to dark), Stunning (knocks the foe's attack back), to Lightning (turns it to lightning). At most one "to".
+name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["style","weapon","move","mods","name"],"properties":{"style":{"type":"string","enum":["Throwing","Firearm","Crossbow"]},"weapon":{"type":"string"},"move":{"type":"string","enum":["Execute","Weaken","Heavy Attack"]},"mods":{"type":"array","items":{"type":"string","enum":["Poisonous","Leeching","Guarded","Slow Start","Lumbering","to Dark","Stunning","to Lightning"]},"minItems":4,"maxItems":4},"name":{"type":"string"}}}

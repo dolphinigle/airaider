@@ -1,0 +1,12 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A quest card on the company's board. Foes: Spirits (nature and ancestor spirits: wisps, totems, spirit animals). Place: the standing stones. The card may mention smoke or lantern, as things found there.
+
+foes: one different foe names, singular, one to three words each, as "Bone Hound".
+title: the card's headline, two to four words naming the foes, the place or the prize.
+hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: clear them out. As: "Bandits infest a deep cave rumoured full of riches!"
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["foes","title","hook"],"properties":{"foes":{"type":"array","items":{"type":"string"},"minItems":1,"maxItems":1},"title":{"type":"string"},"hook":{"type":"string"}}}

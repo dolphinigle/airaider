@@ -1,0 +1,20 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Patik Eftekhari, a mercenary: Persian, Polynesian or island human man.
+Personality: Humble, Diligent.
+They fight as Magic: elemental spells.
+
+style: the flavour of their magic, from: Lightning, Dark, Blood.
+element: what their magic deals, from: Lightning, Dark.
+weapon: the focus or weapon they fight with, two to four words, as "rune-cut staff", fitting the style.
+move: the move that fits them best:
+- Area Stun: hits every foe and knocks their attacks back
+- Slow Pure DoT: slow, a light hit that keeps hurting for a few seconds
+- Weaken: hits the front foe and weakens its hits for a while
+mods: two different touches that shape the move, from: Poisonous (its hits poison), Hardy (a tougher body), Slow Start (grows stronger with each hit), Potent (more damage).
+name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["style","element","weapon","move","mods","name"],"properties":{"style":{"type":"string","enum":["Lightning","Dark","Blood"]},"element":{"type":"string","enum":["Lightning","Dark"]},"weapon":{"type":"string"},"move":{"type":"string","enum":["Area Stun","Slow Pure DoT","Weaken"]},"mods":{"type":"array","items":{"type":"string","enum":["Poisonous","Hardy","Slow Start","Potent"]},"minItems":2,"maxItems":2},"name":{"type":"string"}}}

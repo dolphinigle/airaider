@@ -1,0 +1,19 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Shahinaz Norouzian, a mercenary: Persian, Polynesian or island human woman.
+Personality: Lustful, Deceitful.
+They fight as Ranged: shots from range.
+
+style: how they fight, from: Throwing, Unorthodox, Crossbow.
+weapon: the missile weapon they fight with, two to four words, as "worn yew bow", fitting the style.
+move: the move that fits them best:
+- Heavy Attack: slow, heavy hits on the front foe
+- Execute: hits harder the more hurt the foe is
+- Double Attack: hits the front two foes
+mods: the touch that shapes the move, from: to Lightning (turns it to lightning), to Dark (turns it to dark). At most one "to".
+name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["style","weapon","move","mods","name"],"properties":{"style":{"type":"string","enum":["Throwing","Unorthodox","Crossbow"]},"weapon":{"type":"string"},"move":{"type":"string","enum":["Heavy Attack","Execute","Double Attack"]},"mods":{"type":"array","items":{"type":"string","enum":["to Lightning","to Dark"]},"minItems":1,"maxItems":1},"name":{"type":"string"}}}

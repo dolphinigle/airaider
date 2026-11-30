@@ -1,0 +1,17 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Quicklarch Evenbloom, a mercenary: elf man.
+Personality: Wrathful, Stubborn, Greedy.
+They fight as Melee: close combat. Untrained in fighting, they use their Mining (digging and rock) skill.
+
+move: the move that fits them best:
+- Stun: hits the front foe and knocks its attack back
+- Brace: hits, then takes a little less from the next hit
+- Slow Cleave: slow, heavy swings at the front foe and the next one for half
+mods: two different touches that shape the move, from: Strengthening (makes an ally hit harder), to Frost (turns it to frost), Berserking (stronger as it gets hurt), Poisonous (its hits poison).
+name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["move","mods","name"],"properties":{"move":{"type":"string","enum":["Stun","Brace","Slow Cleave"]},"mods":{"type":"array","items":{"type":"string","enum":["Strengthening","to Frost","Berserking","Poisonous"]},"minItems":2,"maxItems":2},"name":{"type":"string"}}}

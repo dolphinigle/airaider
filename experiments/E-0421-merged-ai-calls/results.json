@@ -1,0 +1,2813 @@
+[
+ {
+  "id": "s1w4/separate-run-before",
+  "group": "run",
+  "bundle": "s1w4",
+  "mode": "separate",
+  "ms": 7958,
+  "estIn": 693,
+  "estOut": 101,
+  "haikuIn": 2199,
+  "haikuOut": 1345,
+  "kinds": [
+   "run"
+  ],
+  "arts": [
+   {
+    "id": "run:q26",
+    "kind": "run",
+    "out": {
+     "intro": [
+      {
+       "speaker": "m2",
+       "text": "The beasts gather at the frontier post. We clear it.",
+       "face": "serious"
+      },
+      {
+       "speaker": "m1",
+       "text": "Wolves, bears, boars, pack leaders. All noted.",
+       "face": "happy"
+      }
+     ],
+     "n1": {
+      "before": [
+       {
+        "speaker": "actor",
+        "text": "Coin bag in that pelt. Let's see.",
+        "face": "neutral"
+       }
+      ]
+     },
+     "n2": {
+      "before": [
+       {
+        "speaker": "m2",
+        "text": "Their champion and heavyweight await us inside.",
+        "face": "serious"
+       }
+      ]
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w4/separate-run-after",
+  "group": "run",
+  "bundle": "s1w4",
+  "mode": "separate",
+  "ms": 11914,
+  "estIn": 929,
+  "estOut": 135,
+  "haikuIn": 2558,
+  "haikuOut": 2251,
+  "kinds": [
+   "run-after"
+  ],
+  "arts": [
+   {
+    "id": "runAfter:q26",
+    "kind": "run-after",
+    "out": {
+     "n1": {
+      "after": [
+       {
+        "speaker": "m1",
+        "text": "Fifty-fifty odds. Hypothesis confirmed, thankfully.",
+        "face": "happy"
+       },
+       {
+        "speaker": "m2",
+        "text": "Clean work, Eilaria. Unexpectedly clean.",
+        "face": "neutral"
+       }
+      ]
+     },
+     "n2": {
+      "after": [
+       {
+        "speaker": "m2",
+        "text": "Ribs are bruised. Fight's still ours.",
+        "face": "serious"
+       },
+       {
+        "speaker": "m1",
+        "text": "Sahar, rest. My arm's wrecked, though.",
+        "face": "serious"
+       }
+      ]
+     },
+     "reward": {
+      "m2": {
+       "end": "Full purse, and honest weight. Eilaria earned it.",
+       "face": "happy"
+      },
+      "m1": {
+       "end": "Back at the fort, my lab. Samples await.",
+       "face": "happy"
+      }
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w4/merged-run",
+  "group": "run",
+  "bundle": "s1w4",
+  "mode": "merged",
+  "ms": 17015,
+  "estIn": 1329,
+  "estOut": 226,
+  "haikuIn": 3234,
+  "haikuOut": 3608,
+  "kinds": [
+   "run",
+   "run-after"
+  ],
+  "arts": [
+   {
+    "id": "run:q26",
+    "kind": "run",
+    "out": {
+     "intro": [
+      {
+       "speaker": "m2",
+       "text": "Rain on the frontier. Beasts won't wait.",
+       "face": "serious"
+      },
+      {
+       "speaker": "m1",
+       "text": "Pack leaders too. Fascinating specimens, mostly fangs.",
+       "face": "happy"
+      }
+     ],
+     "n1": {
+      "before": [
+       {
+        "speaker": "actor",
+        "text": "Coin in those pelts. Could go either way.",
+        "face": "neutral"
+       }
+      ]
+     },
+     "n2": {
+      "before": [
+       {
+        "speaker": "m2",
+        "text": "Their chieftain's hall. Something big waits inside.",
+        "face": "serious"
+       }
+      ]
+     }
+    },
+    "rejected": []
+   },
+   {
+    "id": "runAfter:q26",
+    "kind": "run-after",
+    "out": {
+     "reward": {
+      "m2": {
+       "end": "Full purse home. Worth every bruise.",
+       "face": "happy"
+      },
+      "m1": {
+       "end": "Back at the fort, my lab awaits.",
+       "face": "happy"
+      }
+     },
+     "n1": {
+      "after": [
+       {
+        "speaker": "m1",
+        "text": "Got it. The purse is ours now.",
+        "face": "happy"
+       },
+       {
+        "speaker": "m2",
+        "text": "Clean hands, quick fingers. Impressive, I admit.",
+        "face": "happy"
+       }
+      ]
+     },
+     "n2": {
+      "after": [
+       {
+        "speaker": "m2",
+        "text": "Ribs bruised. That brute nearly ended me.",
+        "face": "serious"
+       },
+       {
+        "speaker": "m1",
+        "text": "Sahar held the line. Mine's worse, though.",
+        "face": "serious"
+       }
+      ]
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w4/separate-report",
+  "group": "end",
+  "bundle": "s1w4",
+  "mode": "separate",
+  "ms": 4453,
+  "estIn": 339,
+  "estOut": 52,
+  "haikuIn": 1564,
+  "haikuOut": 513,
+  "kinds": [
+   "report"
+  ],
+  "arts": [
+   {
+    "id": "report:4",
+    "kind": "report",
+    "out": {
+     "n1": {
+      "text": "I levelled up. Finally got stronger.",
+      "face": "happy"
+     },
+     "n2": {
+      "text": "Bruised ribs, but I'm still standing.",
+      "face": "serious"
+     },
+     "n3": {
+      "text": "The purse came back heavy tonight.",
+      "face": "happy"
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w4/separate-moment",
+  "group": "end",
+  "bundle": "s1w4",
+  "mode": "separate",
+  "ms": 4629,
+  "estIn": 196,
+  "estOut": 29,
+  "haikuIn": 1297,
+  "haikuOut": 508,
+  "kinds": [
+   "moment"
+  ],
+  "arts": [
+   {
+    "id": "moment:4",
+    "kind": "moment",
+    "out": {
+     "line": "Sahar stayed silent while Haishan bellowed jokes, then laughed when he tripped over a barrel at the fort."
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w4/merged-end",
+  "group": "end",
+  "bundle": "s1w4",
+  "mode": "merged",
+  "ms": 6929,
+  "estIn": 519,
+  "estOut": 82,
+  "haikuIn": 1820,
+  "haikuOut": 1227,
+  "kinds": [
+   "report",
+   "moment"
+  ],
+  "arts": [
+   {
+    "id": "report:4",
+    "kind": "report",
+    "out": {
+     "n1": {
+      "text": "I levelled up. Finally, no more waiting.",
+      "face": "happy"
+     },
+     "n2": {
+      "text": "My ribs are bruised, but I'm fine.",
+      "face": "neutral"
+     },
+     "n3": {
+      "text": "Good coin this time. Purse is heavy.",
+      "face": "happy"
+     }
+    },
+    "rejected": []
+   },
+   {
+    "id": "moment:4",
+    "kind": "moment",
+    "out": {
+     "line": "Haishan roared a challenge at Sahar, and Sahar answered with a calm nod, then they held the gate together."
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w4/separate-quest1",
+  "group": "start",
+  "bundle": "s1w4",
+  "mode": "separate",
+  "ms": 5829,
+  "estIn": 236,
+  "estOut": 37,
+  "haikuIn": 1362,
+  "haikuOut": 831,
+  "kinds": [
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q31",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Smoke Wisp"
+     ],
+     "title": "Wisps at the Standing Stones",
+     "hook": "Wisps haunt the standing stones where lanterns gutter, so clear them out!"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w4/separate-quest2",
+  "group": "start",
+  "bundle": "s1w4",
+  "mode": "separate",
+  "ms": 6529,
+  "estIn": 238,
+  "estOut": 44,
+  "haikuIn": 1365,
+  "haikuOut": 1240,
+  "kinds": [
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q32",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Walking Thorn",
+      "Carnivorous Bloom",
+      "Vine Wall"
+     ],
+     "title": "Thorns of the Oasis",
+     "hook": "Thorns, blooms and vine walls guard the hungry oasis: find what went missing!"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w4/separate-quest3",
+  "group": "start",
+  "bundle": "s1w4",
+  "mode": "separate",
+  "ms": 6458,
+  "estIn": 244,
+  "estOut": 39,
+  "haikuIn": 1379,
+  "haikuOut": 1176,
+  "kinds": [
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q33",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Goblin Archer"
+     ],
+     "title": "Goblin Bombers, Scorched Peak",
+     "hook": "Goblin archers hurling bombs swarm the scorched peak; hold the ridge until dawn!"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w4/merged-start",
+  "group": "start",
+  "bundle": "s1w4",
+  "mode": "merged",
+  "ms": 14681,
+  "estIn": 535,
+  "estOut": 120,
+  "haikuIn": 1876,
+  "haikuOut": 3267,
+  "kinds": [
+   "quest",
+   "quest",
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q31",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Stone Wisp"
+     ],
+     "title": "Stone Wisp Clearance",
+     "hook": "Clear the wisps haunting the standing stones, where lantern smoke still drifts!"
+    },
+    "rejected": []
+   },
+   {
+    "id": "quest:q32",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Thorn Walker",
+      "Maw Bloom",
+      "Spore Pod"
+     ],
+     "title": "Hungry Oasis Search",
+     "hook": "Thorn walkers, maw blooms, spore pods guard the hungry oasis: find what's missing!"
+    },
+    "rejected": []
+   },
+   {
+    "id": "quest:q33",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Greenskin Raider"
+     ],
+     "title": "Scorched Peak Watch",
+     "hook": "Greenskin raiders storm the scorched peak; hold it through the ash until dawn!"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w16/separate-run-before",
+  "group": "run",
+  "bundle": "s1w16",
+  "mode": "separate",
+  "ms": 8222,
+  "estIn": 731,
+  "estOut": 100,
+  "haikuIn": 2257,
+  "haikuOut": 1457,
+  "kinds": [
+   "run"
+  ],
+  "arts": [
+   {
+    "id": "run:q86",
+    "kind": "run",
+    "out": {
+     "intro": [
+      {
+       "speaker": "m1",
+       "text": "Mermen gathering in the frozen fjord. Fascinating!",
+       "face": "happy"
+      },
+      {
+       "speaker": "m35",
+       "text": "Dust is thick here. Let's be careful.",
+       "face": "neutral"
+      }
+     ],
+     "n1": {
+      "before": [
+       {
+        "speaker": "actor",
+        "text": "Slick kegs and cod. Rope's just above. Climb.",
+        "face": "serious"
+       }
+      ]
+     },
+     "n2": {
+      "before": [
+       {
+        "speaker": "m1",
+        "text": "Elite thrower, my favorite kind of trouble.",
+        "face": "happy"
+       }
+      ]
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w16/separate-run-after",
+  "group": "run",
+  "bundle": "s1w16",
+  "mode": "separate",
+  "ms": 9459,
+  "estIn": 959,
+  "estOut": 125,
+  "haikuIn": 2602,
+  "haikuOut": 1785,
+  "kinds": [
+   "run-after"
+  ],
+  "arts": [
+   {
+    "id": "runAfter:q86",
+    "kind": "run-after",
+    "out": {
+     "n1": {
+      "after": [
+       {
+        "speaker": "m35",
+        "text": "Got the rope. Mostly luck.",
+        "face": "neutral"
+       },
+       {
+        "speaker": "m1",
+        "text": "Rope's still rope, Patik. Good work.",
+        "face": "happy"
+       }
+      ]
+     },
+     "n2": {
+      "after": [
+       {
+        "speaker": "m35",
+        "text": "Thrower's down! Eilaria, you're hurt.",
+        "face": "shocked"
+       },
+       {
+        "speaker": "m1",
+        "text": "Badly hurt, Patik. Still breathing, though.",
+        "face": "serious"
+       }
+      ]
+     },
+     "reward": {
+      "m1": {
+       "end": "Past the kegs and cod, Patik. Nicely done.",
+       "face": "happy"
+      },
+      "m35": {
+       "end": "We found rope. Plenty of it.",
+       "face": "neutral"
+      }
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w16/merged-run",
+  "group": "run",
+  "bundle": "s1w16",
+  "mode": "merged",
+  "ms": 11985,
+  "estIn": 1366,
+  "estOut": 211,
+  "haikuIn": 3283,
+  "haikuOut": 2286,
+  "kinds": [
+   "run",
+   "run-after"
+  ],
+  "arts": [
+   {
+    "id": "run:q86",
+    "kind": "run",
+    "out": {
+     "intro": [
+      {
+       "speaker": "m1",
+       "text": "Mermen by the frozen fjord. Hunt's on.",
+       "face": "neutral"
+      },
+      {
+       "speaker": "m35",
+       "text": "Dust in the air. Stay close.",
+       "face": "neutral"
+      }
+     ],
+     "n1": {
+      "before": [
+       {
+        "speaker": "actor",
+        "text": "Kegs and cod ahead. Shouldn't take long.",
+        "face": "neutral"
+       }
+      ]
+     },
+     "n2": {
+      "before": [
+       {
+        "speaker": "m1",
+        "text": "Coral shrine ahead. Something's waiting inside.",
+        "face": "serious"
+       }
+      ]
+     }
+    },
+    "rejected": []
+   },
+   {
+    "id": "runAfter:q86",
+    "kind": "run-after",
+    "out": {
+     "reward": {
+      "m1": {
+       "end": "Patik, you were brilliant on those kegs.",
+       "face": "happy"
+      },
+      "m35": {
+       "end": "Good rope. We'll need every bit.",
+       "face": "happy"
+      }
+     },
+     "n1": {
+      "after": [
+       {
+        "speaker": "m35",
+        "text": "Rope's ours. Didn't even slip.",
+        "face": "happy"
+       },
+       {
+        "speaker": "m1",
+        "text": "Told you, Patik. You've got the knack.",
+        "face": "happy"
+       }
+      ]
+     },
+     "n2": {
+      "after": [
+       {
+        "speaker": "m1",
+        "text": "Ow. Think my ribs went.",
+        "face": "serious"
+       },
+       {
+        "speaker": "m35",
+        "text": "Eilaria! Sit down, I've got you.",
+        "face": "shocked"
+       }
+      ]
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w16/separate-report",
+  "group": "end",
+  "bundle": "s1w16",
+  "mode": "separate",
+  "ms": 8673,
+  "estIn": 639,
+  "estOut": 105,
+  "haikuIn": 2051,
+  "haikuOut": 1382,
+  "kinds": [
+   "report"
+  ],
+  "arts": [
+   {
+    "id": "report:16",
+    "kind": "report",
+    "out": {
+     "n1": {
+      "text": "We climbed up. Still the lowest name.",
+      "face": "serious"
+     },
+     "n2": {
+      "text": "A step up, still last in town.",
+      "face": "neutral"
+     },
+     "n3": {
+      "text": "Still last, Sahar. Better than before, though.",
+      "face": "neutral"
+     },
+     "n4": {
+      "text": "Better is not the same as good.",
+      "face": "serious"
+     },
+     "n5": {
+      "text": "Agreed. Let us earn the next step.",
+      "face": "neutral"
+     },
+     "n6": {
+      "text": "Work Yard yields far more this week.",
+      "face": "happy"
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w16/separate-moment",
+  "group": "end",
+  "bundle": "s1w16",
+  "mode": "separate",
+  "ms": 4950,
+  "estIn": 208,
+  "estOut": 26,
+  "haikuIn": 1321,
+  "haikuOut": 396,
+  "kinds": [
+   "moment"
+  ],
+  "arts": [
+   {
+    "id": "moment:16",
+    "kind": "moment",
+    "out": {
+     "line": "Eilaria tested an untried potion on Patik during the frozen fjord hunt, and he nearly froze."
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w16/merged-end",
+  "group": "end",
+  "bundle": "s1w16",
+  "mode": "merged",
+  "ms": 13023,
+  "estIn": 830,
+  "estOut": 123,
+  "haikuIn": 2331,
+  "haikuOut": 2608,
+  "kinds": [
+   "report",
+   "moment"
+  ],
+  "arts": [
+   {
+    "id": "report:16",
+    "kind": "report",
+    "out": {
+     "n1": {
+      "text": "We moved up, at least.",
+      "face": "neutral"
+     },
+     "n2": {
+      "text": "Up a step, still near the bottom.",
+      "face": "serious"
+     },
+     "n3": {
+      "text": "Near the bottom is still the bottom.",
+      "face": "serious"
+     },
+     "n4": {
+      "text": "Nobody in town knows us yet.",
+      "face": "neutral"
+     },
+     "n5": {
+      "text": "Give it time, Howard. We will climb.",
+      "face": "happy"
+     },
+     "n6": {
+      "text": "The Work Yard is blessed. More comes out.",
+      "face": "happy"
+     }
+    },
+    "rejected": []
+   },
+   {
+    "id": "moment:16",
+    "kind": "moment",
+    "out": {
+     "line": "Eilaria tested a bubbling brew on Patik in the frozen fjord and Patik said nothing."
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w16/separate-quest1",
+  "group": "start",
+  "bundle": "s1w16",
+  "mode": "separate",
+  "ms": 5485,
+  "estIn": 236,
+  "estOut": 34,
+  "haikuIn": 1359,
+  "haikuOut": 736,
+  "kinds": [
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q92",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Horned Demon"
+     ],
+     "title": "Demons Under the Temple",
+     "hook": "Horned demons drum in the temple under town, so go burn their nest!"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w16/separate-quest2",
+  "group": "start",
+  "bundle": "s1w16",
+  "mode": "separate",
+  "ms": 6900,
+  "estIn": 321,
+  "estOut": 46,
+  "haikuIn": 1494,
+  "haikuOut": 1115,
+  "kinds": [
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q93",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Merman"
+     ],
+     "title": "Mermen of the Undersea",
+     "hook": "Mermen swarm the underground sea, hold the shore until dawn!",
+     "drops": [
+      "a tarred sailcloth lantern from the sunken dock"
+     ]
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w16/separate-quest3",
+  "group": "start",
+  "bundle": "s1w16",
+  "mode": "separate",
+  "ms": 8633,
+  "estIn": 236,
+  "estOut": 44,
+  "haikuIn": 1363,
+  "haikuOut": 1263,
+  "kinds": [
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q94",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Frost Cutthroat",
+      "Snow Archer",
+      "Ice Thug"
+     ],
+     "title": "Frozen Field Raiders",
+     "hook": "Cutthroats, archers and thugs hog the frozen field's silk: hunt down their leader!"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w16/merged-start",
+  "group": "start",
+  "bundle": "s1w16",
+  "mode": "merged",
+  "ms": 8744,
+  "estIn": 627,
+  "estOut": 131,
+  "haikuIn": 2005,
+  "haikuOut": 1762,
+  "kinds": [
+   "quest",
+   "quest",
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q92",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Horned Demon"
+     ],
+     "title": "Burn the Demon Nest",
+     "hook": "Horned demons have nested beneath the town temple; burn their nest out!"
+    },
+    "rejected": []
+   },
+   {
+    "id": "quest:q93",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Merman"
+     ],
+     "title": "Hold the Underground Sea",
+     "hook": "Mermen rise from the underground sea; hold the place until dawn!",
+     "drops": [
+      "a cloth-wrapped common relic from the sunken altar"
+     ]
+    },
+    "rejected": []
+   },
+   {
+    "id": "quest:q94",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Cutthroat",
+      "Bandit Archer",
+      "Bandit Thug"
+     ],
+     "title": "Hunt the Bandit Leader",
+     "hook": "Cutthroats, archers and thugs roam the frozen battlefield; hunt down their leader!"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6w17/separate-run-before",
+  "group": "run",
+  "bundle": "s6w17",
+  "mode": "separate",
+  "ms": 8837,
+  "estIn": 672,
+  "estOut": 77,
+  "haikuIn": 5642,
+  "haikuOut": 1502,
+  "kinds": [
+   "run"
+  ],
+  "arts": [
+   {
+    "id": "run:q85",
+    "kind": "run",
+    "out": {
+     "intro": [
+      {
+       "speaker": "m1",
+       "text": "Rain, ruins, and restless beasts. Let's go.",
+       "face": "neutral"
+      }
+     ],
+     "n1": {
+      "before": [
+       {
+        "speaker": "actor",
+        "text": "Roots grip the counter. I'll coax them.",
+        "face": "serious"
+       }
+      ]
+     },
+     "n2": {
+      "before": [
+       {
+        "speaker": "m1",
+        "text": "Big bruiser and its pack leader. Stay calm.",
+        "face": "serious"
+       }
+      ]
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6w17/separate-run-after",
+  "group": "run",
+  "bundle": "s6w17",
+  "mode": "separate",
+  "ms": 6827,
+  "estIn": 764,
+  "estOut": 64,
+  "haikuIn": 2273,
+  "haikuOut": 987,
+  "kinds": [
+   "run-after"
+  ],
+  "arts": [
+   {
+    "id": "runAfter:q85",
+    "kind": "run-after",
+    "out": {
+     "n1": {
+      "after": [
+       {
+        "speaker": "m1",
+        "text": "Ah, the purse. Gone.",
+        "face": "neutral"
+       }
+      ]
+     },
+     "n2": {
+      "after": [
+       {
+        "speaker": "m1",
+        "text": "Big beast down. Hard fight, though.",
+        "face": "happy"
+       }
+      ]
+     },
+     "reward": {
+      "m1": {
+       "end": "Sorry for the lost gold, friends.",
+       "face": "neutral"
+      }
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6w17/merged-run",
+  "group": "run",
+  "bundle": "s6w17",
+  "mode": "merged",
+  "ms": 8809,
+  "estIn": 1169,
+  "estOut": 140,
+  "haikuIn": 2944,
+  "haikuOut": 1665,
+  "kinds": [
+   "run",
+   "run-after"
+  ],
+  "arts": [
+   {
+    "id": "run:q85",
+    "kind": "run",
+    "out": {
+     "intro": [
+      {
+       "speaker": "m1",
+       "text": "Rain, wolves, and a ruined city. Let's go.",
+       "face": "neutral"
+      }
+     ],
+     "n1": {
+      "before": [
+       {
+        "speaker": "actor",
+        "text": "Thick roots. Long shot, but I'll try.",
+        "face": "neutral"
+       }
+      ]
+     },
+     "n2": {
+      "before": [
+       {
+        "speaker": "m1",
+        "text": "Something big is growling up ahead.",
+        "face": "serious"
+       }
+      ]
+     }
+    },
+    "rejected": []
+   },
+   {
+    "id": "runAfter:q85",
+    "kind": "run-after",
+    "out": {
+     "reward": {
+      "m1": {
+       "end": "Roots ate most of it. Some gold's home.",
+       "face": "happy"
+      }
+     },
+     "n1": {
+      "after": [
+       {
+        "speaker": "m1",
+        "text": "Well, that purse is gone. Onward.",
+        "face": "neutral"
+       }
+      ]
+     },
+     "n2": {
+      "after": [
+       {
+        "speaker": "m1",
+        "text": "Big one's down. Everybody still standing?",
+        "face": "happy"
+       }
+      ]
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6w17/separate-report",
+  "group": "end",
+  "bundle": "s6w17",
+  "mode": "separate",
+  "ms": 8009,
+  "estIn": 465,
+  "estOut": 65,
+  "haikuIn": 1771,
+  "haikuOut": 886,
+  "kinds": [
+   "report"
+  ],
+  "arts": [
+   {
+    "id": "report:17",
+    "kind": "report",
+    "out": {
+     "n1": {
+      "text": "I finally levelled up.",
+      "face": "happy"
+     },
+     "n2": {
+      "text": "The overgrown city hunt is ours.",
+      "face": "happy"
+     },
+     "n3": {
+      "text": "Fishing work pays better this week.",
+      "face": "neutral"
+     },
+     "n4": {
+      "text": "Look at those green and violet lights.",
+      "face": "shocked"
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6w17/separate-moment",
+  "group": "end",
+  "bundle": "s6w17",
+  "mode": "separate",
+  "ms": 4978,
+  "estIn": 204,
+  "estOut": 30,
+  "haikuIn": 1316,
+  "haikuOut": 383,
+  "kinds": [
+   "moment"
+  ],
+  "arts": [
+   {
+    "id": "moment:17",
+    "kind": "moment",
+    "out": {
+     "line": "Eukleides sneered at Dazi's hidden past, and Dazi calmly lied about it while Eukleides refused to back down."
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6w17/merged-end",
+  "group": "end",
+  "bundle": "s6w17",
+  "mode": "merged",
+  "ms": 8160,
+  "estIn": 652,
+  "estOut": 89,
+  "haikuIn": 2046,
+  "haikuOut": 1476,
+  "kinds": [
+   "report",
+   "moment"
+  ],
+  "arts": [
+   {
+    "id": "report:17",
+    "kind": "report",
+    "out": {
+     "n1": {
+      "text": "Finally, I reached the next level.",
+      "face": "happy"
+     },
+     "n2": {
+      "text": "The overgrown city hunt is ours.",
+      "face": "happy"
+     },
+     "n3": {
+      "text": "Waterside jobs pay more gold this week.",
+      "face": "neutral"
+     },
+     "n4": {
+      "text": "Lights in the Sky, look at that!",
+      "face": "shocked"
+     }
+    },
+    "rejected": []
+   },
+   {
+    "id": "moment:17",
+    "kind": "moment",
+    "out": {
+     "line": "Eukleides caught Dazi lying at the fort gate, and neither would back down."
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6w17/separate-quest1",
+  "group": "start",
+  "bundle": "s6w17",
+  "mode": "separate",
+  "ms": 6231,
+  "estIn": 322,
+  "estOut": 44,
+  "haikuIn": 1487,
+  "haikuOut": 988,
+  "kinds": [
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q88",
+    "kind": "quest",
+    "out": {
+     "pair": "weak to frost, resists lightning",
+     "foes": [
+      "Bone Spore Thing"
+     ],
+     "title": "Bone Spore Things",
+     "hook": "Nameless spore things brood in the empty village: burn their nest!"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6w17/separate-quest2",
+  "group": "start",
+  "bundle": "s6w17",
+  "mode": "separate",
+  "ms": 9766,
+  "estIn": 324,
+  "estOut": 51,
+  "haikuIn": 1506,
+  "haikuOut": 1830,
+  "kinds": [
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q89",
+    "kind": "quest",
+    "out": {
+     "title": "Outlaw Fort Greenskins",
+     "foes": [
+      "Orc Bruiser"
+     ],
+     "hook": "Orcs, goblin bombers and wolf riders hold the outlaw fort; escort captives through!",
+     "drops": [
+      "a hooded tinker from the kettle stores"
+     ]
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6w17/separate-quest3",
+  "group": "start",
+  "bundle": "s6w17",
+  "mode": "separate",
+  "ms": 7934,
+  "estIn": 237,
+  "estOut": 44,
+  "haikuIn": 1367,
+  "haikuOut": 1396,
+  "kinds": [
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q90",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Shieldman",
+      "Crossbowman",
+      "Sergeant"
+     ],
+     "title": "Witch Hunt Soldiers",
+     "hook": "Shieldmen, crossbowmen, sergeants hold the witch hunt's reeds: scare them off for good!"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6w17/merged-start",
+  "group": "start",
+  "bundle": "s6w17",
+  "mode": "merged",
+  "ms": 11092,
+  "estIn": 722,
+  "estOut": 136,
+  "haikuIn": 2160,
+  "haikuOut": 2123,
+  "kinds": [
+   "quest",
+   "quest",
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q88",
+    "kind": "quest",
+    "out": {
+     "pair": "weak to frost, resists lightning",
+     "foes": [
+      "Nameless Thing"
+     ],
+     "title": "The Nameless Nest",
+     "hook": "Something nobody can name nests in the empty village; burn its nest!"
+    },
+    "rejected": []
+   },
+   {
+    "id": "quest:q89",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Greenskin"
+     ],
+     "title": "Outlaw Fort Escort",
+     "hook": "Greenskins guard the outlaw fort, so escort the caravan through its gates!",
+     "drops": [
+      "a hooded common recruit from the hooks"
+     ]
+    },
+    "rejected": []
+   },
+   {
+    "id": "quest:q90",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Shieldman",
+      "Crossbowman",
+      "Sergeant"
+     ],
+     "title": "Witch Hunt Soldiers",
+     "hook": "Soldiers hunt witches through the reed marsh; scare the company off for good!"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w29/separate-run-before",
+  "group": "run",
+  "bundle": "s1w29",
+  "mode": "separate",
+  "ms": 8159,
+  "estIn": 730,
+  "estOut": 93,
+  "haikuIn": 2249,
+  "haikuOut": 1271,
+  "kinds": [
+   "run"
+  ],
+  "arts": [
+   {
+    "id": "run:q150",
+    "kind": "run",
+    "out": {
+     "intro": [
+      {
+       "speaker": "m2",
+       "text": "Stay sharp. This chapel feels wrong.",
+       "face": "serious"
+      },
+      {
+       "speaker": "m1",
+       "text": "Unknown foe, unknown reward. Delightful!",
+       "face": "happy"
+      }
+     ],
+     "n1": {
+      "before": [
+       {
+        "speaker": "actor",
+        "text": "Gold on that plate. I'll pry it free.",
+        "face": "happy"
+       }
+      ]
+     },
+     "n2": {
+      "before": [
+       {
+        "speaker": "m2",
+        "text": "They're unseen. Stay close, Eilaria.",
+        "face": "serious"
+       }
+      ]
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w29/separate-run-after",
+  "group": "run",
+  "bundle": "s1w29",
+  "mode": "separate",
+  "ms": 9387,
+  "estIn": 943,
+  "estOut": 122,
+  "haikuIn": 2568,
+  "haikuOut": 1818,
+  "kinds": [
+   "run-after"
+  ],
+  "arts": [
+   {
+    "id": "runAfter:q150",
+    "kind": "run-after",
+    "out": {
+     "n1": {
+      "after": [
+       {
+        "speaker": "m1",
+        "text": "Odds were good. I still missed.",
+        "face": "serious"
+       },
+       {
+        "speaker": "m2",
+        "text": "Let the lost gold go, Eilaria.",
+        "face": "neutral"
+       }
+      ]
+     },
+     "n2": {
+      "after": [
+       {
+        "speaker": "m1",
+        "text": "Three of them, and I had them.",
+        "face": "happy"
+       },
+       {
+        "speaker": "m2",
+        "text": "Your shots did most of it, Eilaria.",
+        "face": "happy"
+       }
+      ]
+     },
+     "reward": {
+      "m2": {
+       "end": "Eilaria did the most damage. Well earned.",
+       "face": "happy"
+      },
+      "m1": {
+       "end": "My workbench at the fort. And my notes.",
+       "face": "happy"
+      }
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w29/merged-run",
+  "group": "run",
+  "bundle": "s1w29",
+  "mode": "merged",
+  "ms": 12179,
+  "estIn": 1337,
+  "estOut": 214,
+  "haikuIn": 3236,
+  "haikuOut": 2416,
+  "kinds": [
+   "run",
+   "run-after"
+  ],
+  "arts": [
+   {
+    "id": "run:q150",
+    "kind": "run",
+    "out": {
+     "intro": [
+      {
+       "speaker": "m2",
+       "text": "Empty chapel, gloomy skies. Stay sharp.",
+       "face": "serious"
+      },
+      {
+       "speaker": "m1",
+       "text": "Something unnamed gathers nearby. Fascinating.",
+       "face": "happy"
+      }
+     ],
+     "n1": {
+      "before": [
+       {
+        "speaker": "actor",
+        "text": "The plate's untouched. I can slip it free.",
+        "face": "neutral"
+       }
+      ]
+     },
+     "n2": {
+      "before": [
+       {
+        "speaker": "m2",
+        "text": "Shapes moving above the altar. Ready.",
+        "face": "serious"
+       }
+      ]
+     }
+    },
+    "rejected": []
+   },
+   {
+    "id": "runAfter:q150",
+    "kind": "run-after",
+    "out": {
+     "reward": {
+      "m2": {
+       "end": "Eilaria, your flasks did most of the fighting.",
+       "face": "happy"
+      },
+      "m1": {
+       "end": "Back at the fort, I want my workbench.",
+       "face": "neutral"
+      }
+     },
+     "n1": {
+      "after": [
+       {
+        "speaker": "m1",
+        "text": "Jammed on me. Gold's gone.",
+        "face": "serious"
+       },
+       {
+        "speaker": "m2",
+        "text": "Leave it. The quest goes on.",
+        "face": "neutral"
+       }
+      ]
+     },
+     "n2": {
+      "after": [
+       {
+        "speaker": "m1",
+        "text": "Flasks did most of it. Good.",
+        "face": "happy"
+       },
+       {
+        "speaker": "m2",
+        "text": "Your flasks carried us, Eilaria.",
+        "face": "happy"
+       }
+      ]
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w29/separate-report",
+  "group": "end",
+  "bundle": "s1w29",
+  "mode": "separate",
+  "ms": 12119,
+  "estIn": 725,
+  "estOut": 122,
+  "haikuIn": 2208,
+  "haikuOut": 2134,
+  "kinds": [
+   "report"
+  ],
+  "arts": [
+   {
+    "id": "report:29",
+    "kind": "report",
+    "out": {
+     "n1": {
+      "text": "We rose. Now the Valley knows our name.",
+      "face": "happy"
+     },
+     "n2": {
+      "text": "Known, yes. But still near the bottom.",
+      "face": "serious"
+     },
+     "n3": {
+      "text": "Bottom is still bottom, Howard.",
+      "face": "neutral"
+     },
+     "n4": {
+      "text": "Nobody thought we would climb this far!",
+      "face": "shocked"
+     },
+     "n5": {
+      "text": "Far enough for me, Sahar.",
+      "face": "neutral"
+     },
+     "n6": {
+      "text": "Farm yield is down. Scarecrow's fault, surely.",
+      "face": "serious"
+     },
+     "n7": {
+      "text": "The Tailor is busy, and it shows.",
+      "face": "happy"
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w29/separate-moment",
+  "group": "end",
+  "bundle": "s1w29",
+  "mode": "separate",
+  "ms": 5679,
+  "estIn": 203,
+  "estOut": 30,
+  "haikuIn": 1311,
+  "haikuOut": 391,
+  "kinds": [
+   "moment"
+  ],
+  "arts": [
+   {
+    "id": "moment:29",
+    "kind": "moment",
+    "out": {
+     "line": "Eilaria rigged a glowing vial to calm the chapel's ghosts while Sahar sat in silent meditation beside her."
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w29/merged-end",
+  "group": "end",
+  "bundle": "s1w29",
+  "mode": "merged",
+  "ms": 12226,
+  "estIn": 912,
+  "estOut": 156,
+  "haikuIn": 2478,
+  "haikuOut": 2624,
+  "kinds": [
+   "report",
+   "moment"
+  ],
+  "arts": [
+   {
+    "id": "report:29",
+    "kind": "report",
+    "out": {
+     "n1": {
+      "text": "We were the lowest known in the Valley.",
+      "face": "serious"
+     },
+     "n2": {
+      "text": "Not anymore, Patik. We climbed out of that.",
+      "face": "happy"
+     },
+     "n3": {
+      "text": "Howard's right, we are known now.",
+      "face": "happy"
+     },
+     "n4": {
+      "text": "Known is not the same as respected, Haishan.",
+      "face": "serious"
+     },
+     "n5": {
+      "text": "Respect came with the new contracts, Sahar.",
+      "face": "happy"
+     },
+     "n6": {
+      "text": "Scarecrow fell, and the Farm yields less now.",
+      "face": "serious"
+     },
+     "n7": {
+      "text": "Fine flax means the Tailor makes more now.",
+      "face": "happy"
+     }
+    },
+    "rejected": []
+   },
+   {
+    "id": "moment:29",
+    "kind": "moment",
+    "out": {
+     "line": "Eilaria rigged a lantern in the empty chapel, and Sahar calmly stilled the flickering light."
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w29/separate-quest1",
+  "group": "start",
+  "bundle": "s1w29",
+  "mode": "separate",
+  "ms": 6309,
+  "estIn": 328,
+  "estOut": 45,
+  "haikuIn": 1532,
+  "haikuOut": 971,
+  "kinds": [
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q154",
+    "kind": "quest",
+    "out": {
+     "mods": [
+      "Ambush"
+     ],
+     "foes": [
+      "Cutthroat"
+     ],
+     "boss": "Captain Rusk",
+     "title": "Cutthroats in the Mine",
+     "hook": "Cutthroats hide in the empty mine, crows circling above: clear them out!"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w29/separate-quest2",
+  "group": "start",
+  "bundle": "s1w29",
+  "mode": "separate",
+  "ms": 8223,
+  "estIn": 475,
+  "estOut": 82,
+  "haikuIn": 1718,
+  "haikuOut": 1562,
+  "kinds": [
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q155",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Trident Warden",
+      "Net Reaver",
+      "Tide Caller"
+     ],
+     "boss": "Hermit Tidesworn",
+     "title": "Frozen Fjord Mermen",
+     "hook": "By royal decree of His Majesty King Edmund Hale: the company is hereby called upon to avenge the lost garrison, slain by mermen in the frozen fjord.",
+     "drops": [
+      "a sackcloth wine flask from the drowned hall"
+     ]
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w29/separate-quest3",
+  "group": "start",
+  "bundle": "s1w29",
+  "mode": "separate",
+  "ms": 6264,
+  "estIn": 239,
+  "estOut": 43,
+  "haikuIn": 1366,
+  "haikuOut": 1081,
+  "kinds": [
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q156",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Shieldman",
+      "Crossbowman",
+      "Sergeant"
+     ],
+     "title": "Soldiers at Galley Docks",
+     "hook": "Soldiers hold the galley docks amid kettles and teeth; escort a client through!"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1w29/merged-start",
+  "group": "start",
+  "bundle": "s1w29",
+  "mode": "merged",
+  "ms": 20690,
+  "estIn": 947,
+  "estOut": 172,
+  "haikuIn": 2506,
+  "haikuOut": 4209,
+  "kinds": [
+   "quest",
+   "quest",
+   "quest"
+  ],
+  "arts": [
+   {
+    "id": "quest:q154",
+    "kind": "quest",
+    "out": {
+     "mods": [
+      "Ambush"
+     ],
+     "foes": [
+      "Bandit"
+     ],
+     "boss": "Captain Morrow",
+     "title": "Empty Mine Bandits",
+     "hook": "Clear the bandits from the empty mine, where Captain Morrow's ambushers hide!"
+    },
+    "rejected": []
+   },
+   {
+    "id": "quest:q155",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Trident Warrior",
+      "Net Thrower",
+      "Tide Caller"
+     ],
+     "boss": "Hermit Ulric",
+     "title": "Mermen of the Fjord",
+     "hook": "By order of His Majesty King Edmund Hale, the company is hereby charged to avenge the fishers the mermen slew in the frozen fjord.",
+     "drops": [
+      "a sealskin-wrapped common relic from the ice-bound longhouse"
+     ]
+    },
+    "rejected": []
+   },
+   {
+    "id": "quest:q156",
+    "kind": "quest",
+    "out": {
+     "foes": [
+      "Shieldman",
+      "Crossbowman",
+      "Sergeant"
+     ],
+     "title": "Galley Dock Soldiers",
+     "hook": "Escort the merchant safely through the galley docks past sergeants and crossbowmen!"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1-m1/separate-recruit",
+  "group": "recruit",
+  "bundle": "s1-m1",
+  "mode": "separate",
+  "ms": 12441,
+  "estIn": 1335,
+  "estOut": 189,
+  "haikuIn": 3210,
+  "haikuOut": 2540,
+  "kinds": [
+   "recruit"
+  ],
+  "arts": [
+   {
+    "id": "recruit:m1",
+    "kind": "recruit",
+    "out": {
+     "background": "Coach robber",
+     "archetypes": [
+      "workaholic",
+      "by-the-book"
+     ],
+     "persona": "Workaholic by-the-book",
+     "voice": "workaholic",
+     "speech": "brisk, earnest",
+     "speechExamples": [
+      "Good, you're here. Let's get moving, eh?",
+      "Rain's coming, so I'll check the roof."
+     ],
+     "bio": "A former coach robber, taught to shoot by a camp captain, now an eager hired hand.",
+     "quarters": {
+      "simple": [
+       "practice weapons",
+       "woodenware"
+      ],
+      "fine": [
+       "cloak",
+       "iron tools"
+      ],
+      "rich": [
+       "steel tools",
+       "medicines"
+      ]
+     },
+     "greeting": "I shoot bows and slings, and throw knives from afar. Got work for me, eh?",
+     "lines": {
+      "job": [
+       "Fine. I'll get started.",
+       "Right, I'm on it."
+      ],
+      "quest": [
+       "Understood. Leaving at once.",
+       "Consider it done, eh?"
+      ],
+      "gift": [
+       "Thank you. I'll put it to use.",
+       "Oh, that's useful. Thanks."
+      ]
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1-m1/separate-abilities",
+  "group": "recruit",
+  "bundle": "s1-m1",
+  "mode": "separate",
+  "ms": 5111,
+  "estIn": 407,
+  "estOut": 37,
+  "haikuIn": 1688,
+  "haikuOut": 629,
+  "kinds": [
+   "abilities"
+  ],
+  "arts": [
+   {
+    "id": "abilities:m1:Ranged",
+    "kind": "abilities",
+    "out": {
+     "style": "Crossbow",
+     "weapon": "worn yew crossbow",
+     "move": "Weaken",
+     "mods": [
+      "Poisonous",
+      "Slow Start",
+      "Guarded",
+      "Stunning"
+     ],
+     "name": "Steady Bolt Down"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1-m1/merged-recruit",
+  "group": "recruit",
+  "bundle": "s1-m1",
+  "mode": "merged",
+  "ms": 17769,
+  "estIn": 1709,
+  "estOut": 220,
+  "haikuIn": 3843,
+  "haikuOut": 3623,
+  "kinds": [
+   "recruit",
+   "abilities"
+  ],
+  "arts": [
+   {
+    "id": "recruit:m1",
+    "kind": "recruit",
+    "out": {
+     "background": "Toll robber",
+     "archetypes": [
+      "workaholic",
+      "klutz"
+     ],
+     "persona": "Workaholic klutz",
+     "voice": "workaholic",
+     "speech": "brisk, earnest, flustered",
+     "speechExamples": [
+      "Good, you're here. Got more work, eh?",
+      "Tired, but I'll finish this shelf."
+     ],
+     "bio": "A former toll robber who waylaid merchant wagons on the north road, now working hard to stay clean.",
+     "quarters": {
+      "simple": [
+       "flowers",
+       "boots"
+      ],
+      "fine": [
+       "gloves",
+       "cloak"
+      ],
+      "rich": [
+       "books",
+       "medicines"
+      ]
+     },
+     "greeting": "I hit things from far off, mostly with bows. Got any work?",
+     "lines": {
+      "job": [
+       "Good. Give me the list.",
+       "Right, I'm on it now."
+      ],
+      "quest": [
+       "Lead on, I'm ready.",
+       "Fine, I'll be back soon."
+      ],
+      "gift": [
+       "Thanks. I won't waste it.",
+       "Oh, that's kind of you."
+      ]
+     }
+    },
+    "rejected": []
+   },
+   {
+    "id": "abilities:m1:Ranged",
+    "kind": "abilities",
+    "out": {
+     "style": "Throwing",
+     "weapon": "worn throwing knives",
+     "move": "Execute",
+     "mods": [
+      "Poisonous",
+      "Stunning",
+      "Guarded",
+      "Slow Start"
+     ],
+     "name": "Finish the wounded"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1-m35/separate-recruit",
+  "group": "recruit",
+  "bundle": "s1-m35",
+  "mode": "separate",
+  "ms": 14621,
+  "estIn": 1414,
+  "estOut": 191,
+  "haikuIn": 3351,
+  "haikuOut": 2982,
+  "kinds": [
+   "recruit"
+  ],
+  "arts": [
+   {
+    "id": "recruit:m35",
+    "kind": "recruit",
+    "out": {
+     "battle": [
+      "Melee",
+      "Ranged"
+     ],
+     "background": "Pikeman",
+     "archetypes": [
+      "shrinking violet",
+      "workaholic"
+     ],
+     "persona": "Shrinking workaholic",
+     "voice": "shrinking violet",
+     "speech": "quiet, earnest, brief",
+     "speechExamples": [
+      "Um, sorry. I'm just sorting my paints.",
+      "Um, the rain got in my boots."
+     ],
+     "bio": "A former pikeman who now paints signs and sings in market towns for coin.",
+     "greeting": "Um, hello. I'm Patik. I paint, sing, and do shows. Need any help?",
+     "quarters": {
+      "simple": [
+       "instruments",
+       "parchment"
+      ],
+      "fine": [
+       "dye",
+       "iron tools"
+      ],
+      "rich": [
+       "fine art",
+       "books"
+      ]
+     },
+     "lines": {
+      "job": [
+       "Okay. I'll start on it now.",
+       "Right away. I'll get to it."
+      ],
+      "quest": [
+       "Right. I'll be back soon.",
+       "Yes. I'll go right now."
+      ],
+      "gift": [
+       "Oh, thank you. Really.",
+       "I didn't expect this. Thank you."
+      ]
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1-m35/separate-abilities",
+  "group": "recruit",
+  "bundle": "s1-m35",
+  "mode": "separate",
+  "ms": 4501,
+  "estIn": 394,
+  "estOut": 38,
+  "haikuIn": 1669,
+  "haikuOut": 551,
+  "kinds": [
+   "abilities"
+  ],
+  "arts": [
+   {
+    "id": "abilities:m35:Magic",
+    "kind": "abilities",
+    "out": {
+     "style": "Lightning",
+     "element": "Lightning",
+     "weapon": "rune-cut staff",
+     "move": "Slow Pure DoT",
+     "mods": [
+      "Slow Start",
+      "Hardy"
+     ],
+     "name": "Patient Spark Burn"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1-m35/merged-recruit",
+  "group": "recruit",
+  "bundle": "s1-m35",
+  "mode": "merged",
+  "ms": 15518,
+  "estIn": 1766,
+  "estOut": 238,
+  "haikuIn": 3952,
+  "haikuOut": 3249,
+  "kinds": [
+   "recruit",
+   "abilities"
+  ],
+  "arts": [
+   {
+    "id": "recruit:m35",
+    "kind": "recruit",
+    "out": {
+     "battle": [
+      "Magic",
+      "Melee"
+     ],
+     "background": "Pikeman",
+     "archetypes": [
+      "shrinking violet",
+      "workaholic"
+     ],
+     "persona": "Shrinking workaholic",
+     "voice": "shrinking violet",
+     "speech": "quiet, hesitant, earnest",
+     "speechExamples": [
+      "Oh! Um, hello. Just tidying up.",
+      "Um, the stew smells good tonight."
+     ],
+     "bio": "A former pikeman who painted shields and banners for a captain's company, now singing and performing for coin.",
+     "quarters": {
+      "simple": [
+       "instruments",
+       "ink"
+      ],
+      "fine": [
+       "dye",
+       "soap"
+      ],
+      "rich": [
+       "fine art",
+       "books"
+      ]
+     },
+     "greeting": "Patik here. I paint, sing, and put on shows. Um, is that any use?",
+     "lines": {
+      "job": [
+       "Fine. I'll get started.",
+       "Um, yes. I can do that."
+      ],
+      "quest": [
+       "Right. I'll be careful out there.",
+       "Okay. I'll try my best."
+      ],
+      "gift": [
+       "Oh! You didn't have to.",
+       "Thank you. I'll take care of it."
+      ]
+     }
+    },
+    "rejected": []
+   },
+   {
+    "id": "abilities:m35:Magic",
+    "kind": "abilities",
+    "out": {
+     "style": "Lightning",
+     "element": "Lightning",
+     "weapon": "ink-stained brush staff",
+     "move": "Weaken",
+     "mods": [
+      "Hardy",
+      "Slow Start"
+     ],
+     "name": "Dull their edge"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1-m43/separate-recruit",
+  "group": "recruit",
+  "bundle": "s1-m43",
+  "mode": "separate",
+  "ms": 12514,
+  "estIn": 1393,
+  "estOut": 181,
+  "haikuIn": 3324,
+  "haikuOut": 2382,
+  "kinds": [
+   "recruit"
+  ],
+  "arts": [
+   {
+    "id": "recruit:m43",
+    "kind": "recruit",
+    "out": {
+     "work": [
+      "Lore",
+      "Negotiation",
+      "Survival"
+     ],
+     "background": "Field surgeon",
+     "archetypes": [
+      "lusty",
+      "blunt"
+     ],
+     "persona": "Lusty blunt",
+     "voice": "lusty",
+     "speech": "loud, honest, warm",
+     "speechExamples": [
+      "Ah, you're just in time.",
+      "Thought I'd burn the porridge again."
+     ],
+     "bio": "A field surgeon who patched up hired swords in muddy camps and still loves a good meal.",
+     "quarters": {
+      "simple": [
+       "candles",
+       "mead"
+      ],
+      "fine": [
+       "honey",
+       "wine"
+      ],
+      "rich": [
+       "sweets",
+       "medicines"
+      ]
+     },
+     "greeting": "I cook food for a living, mostly stews. You look hungry, friend.",
+     "lines": {
+      "job": [
+       "Fine. I'll get started.",
+       "Right, I'm on it now."
+      ],
+      "quest": [
+       "Lead on, I'm ready.",
+       "Alright, let's see what waits."
+      ],
+      "gift": [
+       "Well, that's kind of you.",
+       "Oh, this is very welcome."
+      ]
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1-m43/separate-abilities",
+  "group": "recruit",
+  "bundle": "s1-m43",
+  "mode": "separate",
+  "ms": 4012,
+  "estIn": 317,
+  "estOut": 22,
+  "haikuIn": 1528,
+  "haikuOut": 428,
+  "kinds": [
+   "abilities"
+  ],
+  "arts": [
+   {
+    "id": "abilities:m43:Ranged",
+    "kind": "abilities",
+    "out": {
+     "move": "Quick Attack",
+     "mods": [
+      "Dexterous",
+      "Stunning"
+     ],
+     "name": "Flying Needle Stitch"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s1-m43/merged-recruit",
+  "group": "recruit",
+  "bundle": "s1-m43",
+  "mode": "merged",
+  "ms": 16057,
+  "estIn": 1664,
+  "estOut": 201,
+  "haikuIn": 3778,
+  "haikuOut": 3367,
+  "kinds": [
+   "recruit",
+   "abilities"
+  ],
+  "arts": [
+   {
+    "id": "recruit:m43",
+    "kind": "recruit",
+    "out": {
+     "work": [
+      "Lore",
+      "Negotiation",
+      "Animal Handling"
+     ],
+     "background": "Leech-doctor",
+     "archetypes": [
+      "lusty",
+      "casanova"
+     ],
+     "persona": "Loud charmer",
+     "voice": "lusty",
+     "speech": "loud, warm, frank",
+     "speechExamples": [
+      "Ah, boss! Hungry? Come smell this.",
+      "Smells like rain, and my boots are soaked."
+     ],
+     "bio": "A river-town leech-doctor who bled the sick for coin and loved a good drink.",
+     "quarters": {
+      "simple": [
+       "mead",
+       "fruit"
+      ],
+      "fine": [
+       "wine",
+       "honey"
+      ],
+      "rich": [
+       "liqueur",
+       "sweets"
+      ]
+     },
+     "greeting": "I make food for hungry folk, and I'm good at it. Care for a bite?",
+     "lines": {
+      "job": [
+       "Aye, I'll see to it.",
+       "Right, I'm on it now."
+      ],
+      "quest": [
+       "Off I go, then.",
+       "Let's see what waits."
+      ],
+      "gift": [
+       "Well, that's very kind.",
+       "Oh, you shouldn't have."
+      ]
+     }
+    },
+    "rejected": []
+   },
+   {
+    "id": "abilities:m43:Ranged",
+    "kind": "abilities",
+    "out": {
+     "move": "Quick Attack",
+     "mods": [
+      "Dexterous",
+      "Leeching"
+     ],
+     "name": "Needle Jab"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6-m34/separate-recruit",
+  "group": "recruit",
+  "bundle": "s6-m34",
+  "mode": "separate",
+  "ms": 14085,
+  "estIn": 1424,
+  "estOut": 192,
+  "haikuIn": 3386,
+  "haikuOut": 2819,
+  "kinds": [
+   "recruit"
+  ],
+  "arts": [
+   {
+    "id": "recruit:m34",
+    "kind": "recruit",
+    "out": {
+     "work": [
+      "Crafting"
+     ],
+     "battle": [
+      "Ranged"
+     ],
+     "background": "Belly dancer",
+     "archetypes": [
+      "trickster",
+      "secret pervert"
+     ],
+     "persona": "Sly prude",
+     "voice": "trickster",
+     "speech": "sly, teasing, giggly",
+     "speechExamples": [
+      "Oh, it's you. Come sit, love.",
+      "The cook burned supper again. Hee."
+     ],
+     "bio": "A former belly dancer who sold poisons and sweet lies to drifters and sailors on the road.",
+     "quarters": {
+      "simple": [
+       "instruments",
+       "charms"
+      ],
+      "fine": [
+       "velvet",
+       "poison"
+      ],
+      "rich": [
+       "fine clothes",
+       "jewelry"
+      ]
+     },
+     "greeting": "Shahinaz, at your service. I mix potions and poisons, love. Care to buy one?",
+     "lines": {
+      "job": [
+       "Easy. Give me a minute.",
+       "Done before you blink."
+      ],
+      "quest": [
+       "Adventure, right up my alley.",
+       "Lead on. I'll keep up."
+      ],
+      "gift": [
+       "Oh, for me? Sweet.",
+       "Now that's a lovely gift."
+      ]
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6-m34/separate-abilities",
+  "group": "recruit",
+  "bundle": "s6-m34",
+  "mode": "separate",
+  "ms": 6451,
+  "estIn": 338,
+  "estOut": 31,
+  "haikuIn": 1575,
+  "haikuOut": 900,
+  "kinds": [
+   "abilities"
+  ],
+  "arts": [
+   {
+    "id": "abilities:m34:Ranged",
+    "kind": "abilities",
+    "out": {
+     "style": "Throwing",
+     "weapon": "gilded throwing knives",
+     "move": "Double Attack",
+     "mods": [
+      "to Dark"
+     ],
+     "name": "Velvet Kiss Cut"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6-m34/merged-recruit",
+  "group": "recruit",
+  "bundle": "s6-m34",
+  "mode": "merged",
+  "ms": 18620,
+  "estIn": 1717,
+  "estOut": 227,
+  "haikuIn": 3890,
+  "haikuOut": 3894,
+  "kinds": [
+   "recruit",
+   "abilities"
+  ],
+  "arts": [
+   {
+    "id": "recruit:m34",
+    "kind": "recruit",
+    "out": {
+     "work": [
+      "Crafting"
+     ],
+     "battle": [
+      "Ranged"
+     ],
+     "background": "Fire dancer",
+     "archetypes": [
+      "two-faced",
+      "secret pervert"
+     ],
+     "persona": "Two-faced pervert",
+     "voice": "two-faced",
+     "speech": "warm, sly",
+     "speechExamples": [
+      "Hey, Chief! Sit down. Heard any gossip?",
+      "Ugh, the cook burned the stew again."
+     ],
+     "bio": "A former fire dancer who drifted from port to port, trading potions and whispered secrets.",
+     "quarters": {
+      "simple": [
+       "candles",
+       "flowers"
+      ],
+      "fine": [
+       "velvet",
+       "sweet resin"
+      ],
+      "rich": [
+       "fine clothes",
+       "fragrance"
+      ]
+     },
+     "greeting": "Hi, I'm Shahinaz. I mix potions and poisons. Buying, or just looking?",
+     "lines": {
+      "job": [
+       "Sure thing, I'm on it.",
+       "Easy coin. Consider it done."
+      ],
+      "quest": [
+       "Let's see what's out there.",
+       "Watch my back, will you?"
+      ],
+      "gift": [
+       "Oh, you shouldn't have.",
+       "Aww, for me? Lovely."
+      ]
+     }
+    },
+    "rejected": []
+   },
+   {
+    "id": "abilities:m34:Ranged",
+    "kind": "abilities",
+    "out": {
+     "style": "Throwing",
+     "weapon": "Brass throwing knives",
+     "move": "Execute",
+     "mods": [
+      "to Dark"
+     ],
+     "name": "Finish Them Sweetly"
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6-m91/separate-recruit",
+  "group": "recruit",
+  "bundle": "s6-m91",
+  "mode": "separate",
+  "ms": 13106,
+  "estIn": 1370,
+  "estOut": 183,
+  "haikuIn": 3306,
+  "haikuOut": 2547,
+  "kinds": [
+   "recruit"
+  ],
+  "arts": [
+   {
+    "id": "recruit:m91",
+    "kind": "recruit",
+    "out": {
+     "work": [
+      "Mining",
+      "Animal Handling"
+     ],
+     "background": "Fire-eater",
+     "archetypes": [
+      "bully",
+      "curmudgeon"
+     ],
+     "persona": "Pushy curmudgeon",
+     "voice": "bully",
+     "speech": "Loud, blunt, sneering",
+     "speechExamples": [
+      "Oh, it's you again. Make it quick.",
+      "Dug that trench myself. Nobody helped."
+     ],
+     "bio": "A former fire-eater who still wants a bigger cut of every job and won't back down.",
+     "quarters": {
+      "simple": [
+       "candles",
+       "mead"
+      ],
+      "fine": [
+       "armaments",
+       "wine"
+      ],
+      "rich": [
+       "gems",
+       "jewelry"
+      ]
+     },
+     "greeting": "I climb anything and outrun most dogs. You hiring, or just staring?",
+     "lines": {
+      "job": [
+       "Fine. I'll get started.",
+       "Good. Pay me first."
+      ],
+      "quest": [
+       "Lead on. I'm ready.",
+       "Fine. Let's get moving."
+      ],
+      "gift": [
+       "Better than nothing. Thanks.",
+       "Now that's more like it."
+      ]
+     }
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6-m91/separate-abilities",
+  "group": "recruit",
+  "bundle": "s6-m91",
+  "mode": "separate",
+  "ms": 5266,
+  "estIn": 313,
+  "estOut": 20,
+  "haikuIn": 1516,
+  "haikuOut": 631,
+  "kinds": [
+   "abilities"
+  ],
+  "arts": [
+   {
+    "id": "abilities:m91:Melee",
+    "kind": "abilities",
+    "out": {
+     "name": "Skull-Grinder Spite",
+     "move": "Stun",
+     "mods": [
+      "Berserking",
+      "Poisonous"
+     ]
+    },
+    "rejected": []
+   }
+  ]
+ },
+ {
+  "id": "s6-m91/merged-recruit",
+  "group": "recruit",
+  "bundle": "s6-m91",
+  "mode": "merged",
+  "ms": 16641,
+  "estIn": 1644,
+  "estOut": 208,
+  "haikuIn": 3753,
+  "haikuOut": 3390,
+  "kinds": [
+   "recruit",
+   "abilities"
+  ],
+  "arts": [
+   {
+    "id": "recruit:m91",
+    "kind": "recruit",
+    "out": {
+     "work": [
+      "Lore",
+      "Mining"
+     ],
+     "background": "Rope dancer",
+     "archetypes": [
+      "bully",
+      "grump"
+     ],
+     "persona": "Bully grump",
+     "voice": "bully",
+     "speech": "blunt, sneering",
+     "speechExamples": [
+      "Oh, it's you again. Make it quick.",
+      "Boots wore through. Cost me two silver."
+     ],
+     "bio": "A rope dancer who spent years on fair wires, climbing and running from angry town guards.",
+     "quarters": {
+      "simple": [
+       "practice weapons",
+       "boots"
+      ],
+      "fine": [
+       "armaments",
+       "moonshine"
+      ],
+      "rich": [
+       "jewelry",
+       "fine boots"
+      ]
+     },
+     "greeting": "I scale walls and outrun anyone. You look soft. Got coin for me?",
+     "lines": {
+      "job": [
+       "Fine. I'll get started.",
+       "Pay first, then I work."
+      ],
+      "quest": [
+       "Long road. Fair pay, though.",
+       "Don't slow me down."
+      ],
+      "gift": [
+       "Hm. Not bad, I suppose.",
+       "Good. Now it's mine."
+      ]
+     }
+    },
+    "rejected": []
+   },
+   {
+    "id": "abilities:m91:Melee",
+    "kind": "abilities",
+    "out": {
+     "move": "Slow Cleave",
+     "mods": [
+      "Berserking",
+      "Strengthening"
+     ],
+     "name": "Rockfall Wrath"
+    },
+    "rejected": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,17 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Three quest cards on the company's board, each below with its own foes, place and job. Write each card under its own key; each card stands alone.
+
+foes: as many different foe names as the card says, singular, one to three words each, as "Bone Hound".
+title: the card's headline, two to four words naming the foes, the place or the prize.
+hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job. As: "Bandits infest a deep cave rumoured full of riches!" or "Hunt the wolf that drags off the miller's goats!"
+drops: on a card with finds, a line for each find in its order, each under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
+
+q1: Foes: Demons (muscular brutes from below: horned bruisers, hellfire blades). Place: the temple under the town. Job: burn their nest. Foe names: one. May mention drums or goats, as things found there.
+q2: Foes: Mermen (sea folk: trident fighters, net throwers, tide callers). Place: the underground sea. Job: hold the place until dawn. Foe names: one. May mention candles or lantern, as things found there. Finds, in this order: a common relic (an old thing).
+q3: Foes: Bandits (outlaws of every people: cutthroats, archers, thugs). Place: the frozen battlefield. Job: hunt down their leader. Foe names: three. May mention hooks or silk, as things found there.
+
+=== schema
+{"type":"object","additionalProperties":false,"required":["q1","q2","q3"],"properties":{"q1":{"type":"object","additionalProperties":false,"required":["foes","title","hook"],"properties":{"foes":{"type":"array","items":{"type":"string"},"minItems":1,"maxItems":1},"title":{"type":"string"},"hook":{"type":"string"}}},"q2":{"type":"object","additionalProperties":false,"required":["foes","title","hook","drops"],"properties":{"foes":{"type":"array","items":{"type":"string"},"minItems":1,"maxItems":1},"title":{"type":"string"},"hook":{"type":"string"},"drops":{"type":"array","items":{"type":"string"},"minItems":1,"maxItems":1}}},"q3":{"type":"object","additionalProperties":false,"required":["foes","title","hook"],"properties":{"foes":{"type":"array","items":{"type":"string"},"minItems":3,"maxItems":3},"title":{"type":"string"},"hook":{"type":"string"}}}}}
