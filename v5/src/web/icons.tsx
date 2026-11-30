@@ -87,7 +87,7 @@ export const TraitIcon = ({ kind, name, lean, extra }: { kind: string; name: str
 /** A relic quality as an icon with its star row (D-1178: it works at its own stars). */
 export function QualityStar({ group, value, star, lean, hit }: { group: string; value: string; star: number; lean?: boolean; hit?: boolean }) {
   return (
-    <span className={`sk${hit ? ' qhit' : ''}`} {...tipProps([`${group}: ${value} ${starNum(star)}`, lean ? 'from a lean on the Unknown' : '', hit ? 'a quality this slot wants' : ''])}>
+    <span className={`sk${hit ? ' qhit' : ''}`} {...tipProps([`${group}: ${value} ${starNum(star)}`, lean ? 'from a lean on the Unknown' : '', hit ? 'it works on this unit' : ''])}>
       <Icon shape={group === 'Skill' ? 'skill' : 'quality'} glyph={qualityIcon(group, value, qualityGlyph(group, value))} lean={lean} /><StarRow n={star} size="xs" tip={false} />
     </span>
   );

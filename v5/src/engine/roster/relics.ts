@@ -132,7 +132,7 @@ export const marketPrice = (x: { star: number; value: number }): number => Math.
  * power: the stars that land on the unit (a Skill quality on a skill or class it holds, an Attribute quality, and the relic's own star
  * for Morale), x Value's small bonus and the fit (Claude's: the sort key the menu and the auto-player rank by).
  */
-export interface RelicFor { relic: Relic; fit: number; wrong: boolean; power: number; effect: string; morale: number; holder: Merc | undefined; works: number | null }
+export interface RelicFor { relic: Relic; fit: number; wrong: boolean; power: number; effect: string; morale: number; holder: Merc | undefined; works: number | null; lands: boolean[] }
 const isMagicClass = (k: string): boolean => k === 'Magic' || k === 'Spirit';
 /** Does a Skill quality land on the unit (a work skill it holds, or Combat / Magic with a battle skill of that umbrella)? */
 const qualityLands = (u: Merc, v: string): boolean => {
@@ -151,7 +151,9 @@ export function relicFor(s: GameState, u: Merc, r: Relic): RelicFor {
   const fit = typeFit(u, r), morale = relicMoraleFor(u, r), fx = roomEffectText(r, u);
   const effect = [fx === 'no Skill or Attribute quality' ? '' : fx, `+${Math.round(morale * 10) / 10} ${u.thrall ? 'Terror' : 'Morale'}`].filter(Boolean).join(', ');
   const works = r.holder && !relicWorks(s, r) && holderOf(s, r) ? worksFrom(r) : null;
-  return { relic: r, fit, wrong: fit < 1, power: relicPower(u, r), effect, morale, holder: holderOf(s, r), works };
+  // which qualities count on this unit (an Attribute always; a Skill on a skill or class it holds), for the menu's highlights
+  const lands = r.qualities.map(q => q.group === 'Attribute' || (q.group === 'Skill' && qualityLands(u, q.value)));
+  return { relic: r, fit, wrong: fit < 1, power: relicPower(u, r), effect, morale, holder: holderOf(s, r), works, lands };
 }
 /** D-1179 (D-1103 point 703): "Picking a unit sorts the stock by the effect each relic would give it": every relic it does not hold, the
  *  best power first (the stock's before another's held one at a tie). */

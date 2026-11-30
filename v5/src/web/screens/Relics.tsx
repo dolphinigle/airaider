@@ -12,7 +12,7 @@ import { TYPE_GLYPH, choices, relicFor, relicHolders, relicMenuState, relicOf, r
 import { TypeIcon } from '../TypeIcon';
 import { StarRow, ValueChip, starNum } from '../icons';
 import { ChoiceBtn } from '../ui';
-import { Chip, Panel, PortraitCard, ScreenHead, Slot, tip } from '../kit';
+import { Chip, Panel, PortraitCard, ScreenHead, tip } from '../kit';
 import { QChip } from './parts';
 import type { ScreenProps } from './props';
 import './relics.css';
@@ -30,11 +30,16 @@ function UnitRow({ s, u, cs, send, act, picked }: { s: GameState; u: Merc; cs: C
     <button type="button" className={`rl-unit${picked ? ' on' : ''}`} data-testid="relic-unit" disabled={!go && !picked} onClick={() => go?.()}
       {...tip([u.name, `wants ${u.relicType}`, r ? `${r.name}: ${f!.effect}` : 'holds no relic'])}>
       <PortraitCard m={u} size="sm" level={false} name={false} tip={[]} />
-      <span className="rl-uname"><b>{u.name}</b><span className="rl-want"><TypeIcon type={u.relicType} className="rl-wic" />wants {u.relicType}</span></span>
-      {r ? <span className="rl-held"><TypeIcon type={r.type} className="rl-hic" /><StarRow n={r.star} size="xs" tip={false} /><b className="rl-pow">⚡{f!.power}</b></span>
-        : <Slot state="ghost" size="sm" icon={<TypeIcon type={u.relicType} className="k-slot-pic" />} label="No relic" tip={['No relic', `wants ${u.relicType}`]} />}
-      {f?.wrong && <span className="rl-wrong">Wrong Type: half effect</span>}
-      {f?.works && <span className="rl-works">works from week {f.works}</span>}
+      <span className="rl-uinfo">
+        <b className="rl-uname">{u.name}</b>
+        <span className="rl-want"><TypeIcon type={u.relicType} className="rl-wic" />wants <b>{u.relicType}</b></span>
+        {r ? <span className={`rl-held${f!.wrong ? ' wrong' : ' match'}`}>
+            <TypeIcon type={r.type} className="rl-hic" /><span className="rl-hname">{r.name}</span><StarRow n={r.star} size="xs" tip={false} /><b className="rl-pow">⚡{f!.power}</b>
+          </span>
+          : <span className="rl-none">No relic</span>}
+        {r && (f!.wrong ? <span className="rl-wrong">Wrong Type: half effect</span> : <span className="rl-ok">✓ Right Type</span>)}
+        {f?.works && <span className="rl-works">works from week {f.works}</span>}
+      </span>
     </button>
   );
 }
@@ -43,15 +48,15 @@ function UnitRow({ s, u, cs, send, act, picked }: { s: GameState; u: Merc; cs: C
 function RelicTile({ s, f, children }: { s: GameState; f: RelicFor; children?: ReactNode }) {
   const r = f.relic, full = f.wrong ? Math.round((f.power / f.fit) * 10) / 10 : null;
   return (
-    <article className={`rl-card${f.wrong ? ' wrong' : ''}`} data-testid="relic-offer" data-relic={r.id}>
+    <article className={`rl-card${f.wrong ? ' wrong' : ' match'}`} data-testid="relic-offer" data-relic={r.id}>
       <div className="rl-top">
         <span className="rl-pic" {...tip([r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}${r.subtype ? ` (${r.subtype})` : ''}`, r.text])}><TypeIcon type={r.type} className="rl-picic" /></span>
         <span className="rl-id"><b className="rl-name">{r.name}</b><span className="note small">{r.type}{r.subtype ? ` · ${r.subtype}` : ''}</span><StarRow n={r.star} size="sm" tip={[`Star ${starNum(r.star)}`, 'its rarity']} /></span>
-        <span className="rl-key" {...tip(['Power', 'the stars that land on this unit, x its Value bonus and its Type fit'])}><b>⚡{f.power}</b>{full != null && <span className="rl-full">{full} of its Type</span>}</span>
+        <span className="rl-key" {...tip(['Power', 'the stars that land on this unit, x its Value bonus and its Type fit'])}><b>⚡{f.power}</b>{full != null && <span className="rl-full">{full} if the right Type</span>}</span>
       </div>
-      <div className="rl-chips"><ValueChip value={r.value} />{r.qualities.map((q, i) => <QChip key={i} q={q} />)}</div>
+      {f.wrong ? <p className="rl-wrongline" data-testid="relic-wrong">⚠ Wrong Type: half effect</p> : <p className="rl-okline" data-testid="relic-right">✓ Right Type: full effect</p>}
+      <div className="rl-chips"><ValueChip value={r.value} />{r.qualities.map((q, i) => <span key={i} className={f.lands[i] ? 'rl-q hit' : 'rl-q miss'}><QChip q={q} hit={f.lands[i]} /></span>)}</div>
       <p className="rl-effect" data-testid="relic-effect">{f.effect}</p>
-      {f.wrong && <p className="rl-wrongline" data-testid="relic-wrong">⚠ Wrong Type: half effect (wants another Type; the numbers above are halved)</p>}
       {f.holder && <p className="note small">now held by {f.holder.name}{f.works ? ` · works from week ${f.works}` : ''}</p>}
       {children && <div className="rl-btns">{children}</div>}
     </article>
