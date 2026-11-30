@@ -1801,3 +1801,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 774. **The Morale menu shows the next two levels' needs.** The designer, verbatim: "morale menus hould also show morale required for level +1 and level +2"
 
 775. **Captive to thrall in the Training Pit, with the Obedience lesson; captive to merc likewise, over weeks.** The designer, verbatim: "its very unclear to new players how to upgrade captive into thrall" Then: "captive -> thrall conversion should work like this now with the new obedience change -- it is done in Training Pit -- when training obedience, there should be an option to ALSO convert it to thrall in thes ame training." Then: "captive -> merc is done similarly, but instead of taking only 1 week, it takes variable week according to the old formula."
+
+776. **Captive conversion needs no upgrade.** The designer, verbatim: "for captive conversion remove the upgrade required for it" So the Training Pit's conversion options (point 775) are open from its build; the upgrade that gated the old conversion goes (built with point 775).
