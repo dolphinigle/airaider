@@ -146,6 +146,7 @@ function CondRow2({ s, c }: { s: ScreenProps['s']; c: PaperCondition }) {
         {data ? <span className="pp-answer">
           {c.staff && (staff.length ? <span className="wr-hand">{staff.map(m => <span key={m.id} className="wr-fwho" {...cardPress(() => card.openUnit(m.id))}><PortraitCard m={m} size="xs" level={false} tip={[m.name]} /></span>)}</span> : <Chip size="sm" icon="👷" text="nobody works it" tone="bad" />)}
           {staff.length > 0 && <span className="pp-names">{staff.map(m => m.name).join(', ')}</span>}
+          {c.by != null && <Chip size="sm" icon="🏠" text={c.by ? `served by the ${c.by}` : 'its building is not built'} tone={c.by ? 'plain' : 'bad'} />}
           {(c.stock ?? []).map(g => <Chip key={g.good} size="sm" icon={<GoodIcon good={g.good} />} n={g.n} text={g.good} tone={g.n > 0 ? 'plain' : 'bad'} />)}
           {c.stock && !c.stock.length && <Chip size="sm" icon="📦" text="none in stock" tone="bad" />}
         </span> : <span className="pp-line">{c.answer}</span>}

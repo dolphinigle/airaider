@@ -5,7 +5,7 @@
 import { BUILDINGS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, goodGlyph } from '../data';
 import type { GameState, PostedEvent } from '../types';
 import { servedItems, unlockedGoods } from '../base';
-import { EVENT_BY_ID, WINTER, type CondEffect } from './data';
+import { EVENT_BY_ID, REGION, WINTER, type CondEffect } from './data';
 import { CONDITIONS, activeDefs, effectText } from './read';
 
 export interface EventBanner {
@@ -53,11 +53,11 @@ function chipsOf(s: GameState, e: CondEffect | undefined, weeks: number, p: Post
   }
   switch (e.kind) {
     case 'output': { const b = s.base.buildings[e.building], made = b ? unlockedGoods(s, b) : BUILDINGS[e.building]?.base.goods ?? []; return [c(made[0] ? goodGlyph(made[0]) : RESOURCE_GLYPH.work, `${e.building} ${pct(e.pct)}`, made[0]), wk]; }
-    case 'drain': return [c(NEED_GLYPH[e.need] ?? '📦', `×${e.mult} use`), wk];
-    case 'free': return [c(NEED_GLYPH[e.need] ?? '📦', 'Free'), wk];
+    case 'drain': return [c(NEED_GLYPH[e.need] ?? '📦', `${e.need} ×${e.mult} use`), wk]; // D-1187: the need named (the paper's chips carry the fact in words)
+    case 'free': return [c(NEED_GLYPH[e.need] ?? '📦', `${e.need} free`), wk];
     case 'marketClosed': return [c(MARKET, 'Closed'), wk];
-    case 'quest': return [...(e.foes ? [c(FOES, `Foes ${pct(e.foes)}`)] : []), ...(e.startHp != null ? [c('❤️', `Start HP ${pct(e.startHp - 1)}`)] : []), ...(e.rewards ? [c('🎁', `Rewards ${pct(e.rewards)}`)] : []), ...(e.gold ? [c(RESOURCE_GLYPH.gold, `Gold ${pct(e.gold)}`)] : []), wk];
-    case 'halt': return [c('❄️', 'Food −100%'), wk];
+    case 'quest': return [...(e.region ? [c('📍', `quests in ${REGION[e.region] ? `${REGION[e.region]!.name} (${REGION[e.region]!.biomes.join(', ')})` : e.region}`)] : []), ...(e.foes ? [c(FOES, `Foes ${pct(e.foes)}`)] : []), ...(e.startHp != null ? [c('❤️', `Start HP ${pct(e.startHp - 1)}`)] : []), ...(e.rewards ? [c('🎁', `Rewards ${pct(e.rewards)}`)] : []), ...(e.gold ? [c(RESOURCE_GLYPH.gold, `Gold ${pct(e.gold)}`)] : []), wk];
+    case 'halt': return [c('❄️', `${e.buildings.join(', ')} food −100%`), c('🛒', `Market food ×${e.foodPrice}`), wk]; // D-1187: the gatherers named, the Market's price
     case 'work': return [c('📜', `+${e.deals} work a week`), wk]; // D-1187: a faction relation's extra work (the paper's This week)
     default: return [];
   }

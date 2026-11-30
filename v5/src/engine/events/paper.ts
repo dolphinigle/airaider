@@ -32,7 +32,7 @@ export interface PaperItem {
 }
 /** D-1187: `chips` the effect and the weeks left; `staff` and `stock` the answer's facts as data where it has them (a building's workers and
  *  goods, a need's or the food's goods), the `answer` sentence the text UI's. */
-export interface PaperCondition { name: string; good: boolean; text: string; left: string; source: string; answer: string; chips: EventChip[]; staff?: string[]; stock?: { good: string; n: number }[] }
+export interface PaperCondition { name: string; good: boolean; text: string; left: string; source: string; answer: string; chips: EventChip[]; staff?: string[]; stock?: { good: string; n: number }[]; by?: string } // by: the building serving the need ('' none built)
 /** D-1147: what a coming item is, for the paper's 12-week strip (its icon): a rumoured event, a threat's deadline, the seasons' turns, the
  * New Year, a wedding, a faction relation starting or ending. `star` where the thing has one on the game's star scale. */
 export type ComingKind = 'event' | 'threat' | 'winter' | 'spring' | 'year' | 'wedding' | 'faction';
@@ -75,11 +75,11 @@ function itemChips(s: GameState, e: PostedEvent): EventChip[] {
     ...(t.kind === 'escape' ? [] : [{ icon: '🪙', text: `−${raidTake(q)} if lost`, tone: 'bad' as const }, { icon: '🙂', text: `−${Math.abs(P.moodlets.kinds.raided!.points)} Morale if lost`, tone: 'bad' as const }])];
   return postChips(s, e);
 }
-/** D-1187: the answer's facts as data: who works the building and its goods in stock; the goods serving a need; the food in stock in winter. */
-function answerParts(s: GameState, c: ConditionView): Pick<PaperCondition, 'staff' | 'stock'> {
+/** D-1187: the answer's facts as data: who works the building and its goods in stock; the building serving a need and its goods; the food in stock in winter. */
+function answerParts(s: GameState, c: ConditionView): Pick<PaperCondition, 'staff' | 'stock' | 'by'> {
   const e = c.effect, stock = (gs: string[]): { good: string; n: number }[] => [...new Set(gs)].map(g => ({ good: g, n: r1(s.stock[g] ?? 0) }));
   if (e.kind === 'output') { const b = s.base.buildings[e.building]; return b ? { staff: b.jobs.flatMap(j => j.workers), stock: stock(unlockedGoods(s, b)) } : {}; }
-  if (e.kind === 'drain' || e.kind === 'free') return { stock: stock(servedItems(s, e.need).flatMap(i => i.goods)) };
+  if (e.kind === 'drain' || e.kind === 'free') return { by: NEED_BUILDING[e.need as keyof typeof NEED_BUILDING] ?? '', stock: stock(servedItems(s, e.need).flatMap(i => i.goods)) };
   if (e.kind === 'halt') return { stock: stock([...FOOD_GOODS].filter(g => (s.stock[g] ?? 0) > 1e-9)) };
   return {};
 }
