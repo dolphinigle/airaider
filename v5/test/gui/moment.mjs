@@ -67,6 +67,8 @@ const facts = (page, sel) => page.evaluate(s => {
     wide: r.right > vw + 1 || r.left < -1, w: Math.round(r.width), h: Math.round(r.height) };
 }, sel);
 const PAIR = '[data-testid="paper-moment-scene"]', SOLO = '[data-testid="paper-solo-scene"]';
+/** D-1187: the paper's pages (Front page, World, Company): open one by its tab. */
+const tab = async (page, key) => { await page.locator(`[data-testid="pp-tab"][data-tab="${key}"]`).click(); await page.waitForTimeout(200); };
 
 // 0. the strip of the coming 12 weeks
 const game = JSON.parse(save);
@@ -81,18 +83,21 @@ for (const q of game.quest.board.filter(q => q.threat && q.stands >= game.week &
   const cell = strip.find(c => c.week === q.stands);
   if (!cell?.items.some(t => t.includes(`Deadline: ${q.title}`))) fails.push(`strip: the deadline "${q.title}" is not on W${q.stands}`);
 }
-const coming = await page.locator('[data-testid="paper-coming"] li').allInnerTexts();
+await tab(page, 'world'); // D-1187: Coming up is on the World page, each row its week and its title
+const coming = await page.evaluate(() => [...document.querySelectorAll('[data-testid="paper-coming"] li')].map(li => ({
+  week: Number(li.querySelector('.pp-when b')?.textContent.replace('W', '')), title: (li.querySelector('.pp-tt')?.childNodes[0]?.textContent ?? '').trim() })));
 for (const l of coming) {
-  const m = l.match(/^W(\d+) (.+?):/), cell = m && strip.find(c => c.week === Number(m[1]));
-  if (!cell?.items.some(t => t.includes(m[2]))) fails.push(`strip: the Coming up line "${l.slice(0, 60)}" has no item on its week`);
+  const cell = strip.find(c => c.week === l.week);
+  if (!l.title || !cell?.items.some(t => t.includes(l.title))) fails.push(`strip: the Coming up row W${l.week} "${l.title}" has no item on its week`);
 }
 if (!coming.length) fails.push('strip: the save forecasts nothing (no Coming up lines)');
 const rs = await page.evaluate(() => { const r = document.querySelector('[data-testid="ahead-strip"]').getBoundingClientRect(); return { right: r.right, vw: document.documentElement.clientWidth }; });
 if (rs.right > rs.vw + 1) fails.push('strip: past the viewport');
 await shot(page, 'ahead', '[data-testid="paper-ahead"]');
 
-// 1. the pair's scene plays in turn and holds
+// 1. the pair's scene plays in turn and holds (D-1187: on the Company page)
 page = await paperPage();
+await tab(page, 'company');
 const line = await page.locator('[data-testid="paper-moment"] p').first().innerText().catch(() => '');
 console.log(`moment line (text): ${line}`);
 if (line.length < 10) fails.push('moment: the line is not printed as text');
@@ -142,6 +147,7 @@ else {
   if (f4.step !== 'end' || f4.bubbles.length !== 2) fails.push(`pair: a click mid-play did not skip to the end (step ${f4.step})`);
 }
 // D-1155, D-1159 (points 642, 646): the front page's merc comments as the merc's face with the line in a speech bubble (still text)
+await tab(page, 'front');
 const said = game.events.log.filter(e => e.paper === game.week && e.class === 'headline' && e.comment).sort((a, b) => b.star - a.star); // the paper's order
 const says = await page.evaluate(() => [...document.querySelectorAll('[data-testid="paper-says"]')].map(d => {
   const img = d.querySelector('.says-fig img.face'), b = d.querySelector('.says-b'), r = d.getBoundingClientRect();
@@ -170,12 +176,13 @@ else {
   if (s1.units !== 1 || s1.think !== 1 || s1.loaded < 1) fails.push(`solo: ${JSON.stringify(s1)}`);
   if (s1.wide) fails.push('solo: past the viewport');
   await page.locator(SOLO).evaluate(e => e.scrollIntoView({ block: 'center' }));
-  await shot(page, 'moment-solo', '.pp-solo');
+  await shot(page, 'moment-solo', '[data-testid="paper-news"]:has([data-testid="paper-solo-scene"])');
 }
 await shot(page, 'paper');
 
 // 2. reduced motion: the end at once
 page = await paperPage({ reducedMotion: 'reduce' });
+await tab(page, 'company');
 const r0 = await facts(page, PAIR);
 console.log('reduced motion', JSON.stringify(r0));
 if (!r0 || r0.step !== 'end' || r0.bubbles.length !== 2) fails.push(`reduced motion: not at the end at once (${JSON.stringify(r0)})`);

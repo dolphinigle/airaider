@@ -26,6 +26,7 @@ const FOES = '⚔️', MARKET = '🛒', UNKNOWN = '🎟️';
 
 function targetOf(s: GameState, e: CondEffect | undefined, id: string): EventBanner['target'] {
   if (!e) {
+    if (id.startsWith('threat.') && id !== 'threat.raided') return { screen: 'board' }; // D-1187: a threat's camp is a card on the board
     const g = EVENT_BY_ID[id]?.give;
     return g?.kind === 'goods' ? { screen: 'stock' } : g?.kind === 'item' ? { screen: 'inventory' } : g?.kind === 'favour' ? { screen: 'factions' } : g ? { screen: 'unknowns' } : {};
   }
@@ -57,18 +58,26 @@ function chipsOf(s: GameState, e: CondEffect | undefined, weeks: number, p: Post
     case 'marketClosed': return [c(MARKET, 'Closed'), wk];
     case 'quest': return [...(e.foes ? [c(FOES, `Foes ${pct(e.foes)}`)] : []), ...(e.startHp != null ? [c('❤️', `Start HP ${pct(e.startHp - 1)}`)] : []), ...(e.rewards ? [c('🎁', `Rewards ${pct(e.rewards)}`)] : []), ...(e.gold ? [c(RESOURCE_GLYPH.gold, `Gold ${pct(e.gold)}`)] : []), wk];
     case 'halt': return [c('❄️', 'Food −100%'), wk];
+    case 'work': return [c('📜', `+${e.deals} work a week`), wk]; // D-1187: a faction relation's extra work (the paper's This week)
     default: return [];
   }
 }
 
+const condOf = (p: PostedEvent) => { const cid = p.conds?.[0]; return cid ? CONDITIONS[cid] ?? (cid === WINTER.id ? WINTER : undefined) : undefined; };
+
 /** This week's headlines as banner entries (empty when none). Fixed order: as posted (the director's, the milestones', the calendar's, others). */
 export function eventBanner(s: GameState): EventBanner[] {
   return (s.events?.log ?? []).filter(p => p.paper === s.week && p.class === 'headline').map(p => {
-    const cid = p.conds?.[0], cd = cid ? CONDITIONS[cid] ?? (cid === WINTER.id ? WINTER : undefined) : undefined, e = cd?.effect;
+    const cd = condOf(p), e = cd?.effect;
     const effects = [...(cd ? [`${effectText(cd.effect)}, ${cd.weeks === 1 ? 'this week' : `${cd.weeks} weeks`}.`] : []), ...(p.gave ? [p.gave] : [])];
-    return { id: p.id, tag: p.good === false ? 'BAD' as const : 'GOOD' as const, title: p.title, flavor: p.line, effects, target: targetOf(s, e, p.id), chips: chipsOf(s, e, cd?.weeks ?? 1, p) };
+    return { id: p.id, tag: p.good === false ? 'BAD' as const : 'GOOD' as const, title: p.title, flavor: p.line, effects, target: targetOf(s, e, p.id), chips: postChips(s, p) };
   });
 }
+
+/** D-1187: any posted event's chips (the banner's: its condition's effect and weeks, or what it gave), for the paper's cards. */
+export const postChips = (s: GameState, p: PostedEvent): EventChip[] => { const cd = condOf(p); return chipsOf(s, cd?.effect, cd?.weeks ?? 1, p); };
+/** D-1187: a condition's effect as chips, `weeks` the weeks it has left (the paper's This week; a coming event's its length). */
+export const effectChips = (s: GameState, e: CondEffect, weeks: number, good: boolean): EventChip[] => chipsOf(s, e, weeks, { id: '', good } as PostedEvent);
 
 /** The headlines as plain text lines, for the text UI and logs. */
 export function bannerLines(s: GameState): string[] {

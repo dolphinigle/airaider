@@ -1,85 +1,188 @@
-// D-1126: the week's paper, the Conditions panel and the calendar, plain and readable (the layout goes to playtest). Each reads the
+// D-1126: the week's paper, the Conditions panel and the calendar. D-1187: the paper gamified as the week report was (D-1184). Each reads the
 // engine's views only (paperView, conditions, yearView); the CLI prints the same reads (paperLines, conditionLines, calendarLines).
 
+import { useState, type CSSProperties } from 'react';
 import { aheadView, conditions, effectText, eventBanner, nextThreat, paperView, yearView, type AheadCell, type ConditionView } from '../../engine/index';
 import { ScreenHead, eventPath } from './common';
 import type { ScreenProps } from './props';
 import type { Merc } from '../../engine/types';
 import type { MomentChange } from '../../engine/index';
-import { unitById } from '../look';
+import { unitById, type Mood } from '../look';
 import { MomentScene, PAIR_MARKS, SaysLine, soloMark } from './MomentScene';
-import type { PaperItem } from '../../engine/events/paper';
+import type { PaperCondition, PaperItem } from '../../engine/events/paper';
+import type { EventChip } from '../../engine/events/banner';
+import { Chip, PortraitCard, useUnitCard } from '../kit';
+import { GoodIcon } from '../GoodIcon';
+import './results.css';
 import './paper.css';
 
 const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
 
-/** The week's paper: front page, this week, coming up, abroad, in the company. */
+/** D-1187 (D-1103 point 764): the paper's pages (ui-language.md section 11 rule 8): the front page (the headlines as cards, the news),
+ *  the world (the conditions in force, what is coming, abroad) and the company (the moment of the week, the notices). */
+type PaperPage = 'front' | 'world' | 'company';
+const ICON_OF = (x: { good?: boolean }): string => (x.good === false ? '⚠️' : '✨');
+/** A face opens its unit's card, on a click and a right-click (the report's way). */
+const cardPress = (open: () => void) => ({ style: { cursor: 'pointer' }, onClick: open, onContextMenu: (e: { preventDefault: () => void }) => { e.preventDefault(); open(); } });
+
+/**
+ * The week's paper, gamified (D-1187, the week report's rules, D-1184): it opens with the coming 12 weeks (D-1147, point 618), then three
+ * pages. Each headline is a card: its title and stars, its facts as chips, its line small, Go ▸, and the merc's comment as a face and a
+ * bubble under it (the comment the week report's call wrote ahead, D-1187). The news, the conditions and the notices are cards and tiles
+ * with faces and chips; every fact the text UI prints is still on its page (the conditions' answers as faces and goods).
+ */
 export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
   const v = paperView(s), speed = prefs.speed, banner = eventBanner(s);
+  const [page, setPage] = useState<PaperPage>('front');
   // D-1147: a moment's units for its scene (a merc who has since left has no sprite: the line alone stands)
   const units = (ids: string[] | undefined): Merc[] => (ids ?? []).map(id => unitById(s, id)).filter((m): m is Merc => !!m);
   const pair = v.moment && v.moment.ids.length === 2 ? units(v.moment.ids) : [];
+  const pages: { key: PaperPage; icon: string; label: string; count: number; warn?: boolean }[] = [
+    { key: 'front', icon: '📰', label: 'Front page', count: v.front.length + v.news.length + (v.review ? 1 : 0), warn: v.front.some(f => f.good === false) },
+    { key: 'world', icon: '🌍', label: 'World', count: v.thisWeek.length + v.coming.length + v.abroad.length, warn: v.thisWeek.some(c => !c.good) },
+    { key: 'company', icon: '🏰', label: 'Company', count: (v.moment ? 1 : 0) + v.notices.length },
+  ];
+  let i = 0; // the cards' order of entry (--i)
+  const at = (): CSSProperties => ({ '--i': i++ } as CSSProperties);
   return (
-    <section className="screen paper" data-testid="paper">
+    <section className="screen paper pp2" data-testid="paper">
       <ScreenHead title="The week's paper" icon="📰" cs={cs} send={send} right={<span className="note">{v.date} · week {v.week}</span>} />
-      <div className="pp-sec" data-testid="paper-ahead">{/* D-1147 (D-1103 point 618): the coming 12 weeks, drawn; the written lines below, shorter */}
-        <h3 className="pp-h">The next {AHEAD_WEEKS} weeks</h3>
+      <div className="pp-ahead" data-testid="paper-ahead">{/* D-1147 (D-1103 point 618): the paper starts with the coming 12 weeks, drawn */}
         <AheadStrip cells={aheadView(s)} />
-        {v.coming.length > 0 && <ul className="pp-list pp-coming" data-testid="paper-coming">{v.coming.map((c, i) => <li key={i} className={c.bad ? 'bad' : ''}><b>W{c.week} {c.title}:</b> {c.text}</li>)}</ul>}
       </div>
-      {v.review && (
-        <div className="pp-sec pp-review" data-testid="paper-review">
-          <h3 className="pp-h">Year {v.review.year} in review</h3>
-          {v.review.lines.length ? <ul className="pp-list">{v.review.lines.map((l, i) => <li key={i}>{l}</li>)}</ul> : <p className="note">A quiet year.</p>}
-        </div>
-      )}
-      <div className="pp-sec" data-testid="paper-front">
-        <h3 className="pp-h">Front page</h3>
-        {!v.front.length && !v.news.length && <p className="note">A quiet week: no headlines.</p>}
-        {v.front.map((f, i) => (
-          <article key={i} className={`pp-head ${f.good === false ? 'bad' : 'good'}`}>
-            <h4>{f.title} <span className="pp-star">{STAR(f.star)}</span></h4>
-            <p>{f.line}{f.gave ? ` ${f.gave}` : ''}</p>
-            {f.comment && <Says s={s} c={f.comment} good={f.good !== false} />}
-            {/* D-1150 (point 634): the Go ▸ the event banner offered, to the screen its answer points at */}
-            {(() => { const b = banner.find(x => x.id === f.id), path = b && eventPath(s, b); return path ? <button type="button" className="btn small go pp-go" data-testid="paper-go" onClick={() => { for (const c of path) act(c.cmd); }}>Go ▸</button> : null; })()}
-          </article>
-        ))}
-        {v.news.length > 0 && <ul className="pp-list">{v.news.map((n, i) => {
-          const text = <><b>{n.title}:</b> {n.line}{n.gave ? ` ${n.gave}` : ''}</>, one = n.id.startsWith('solo.') ? units(n.people).slice(0, 1) : [];
-          // D-1147: a solo moment shows its merc with a thought bubble beside the line
-          return one.length ? <li key={i} className="pp-solo"><MomentScene units={one} good={n.good !== false} marks={[soloMark(n.id)]} speed={speed} small testid="paper-solo-scene" /><span>{text}</span></li> : <li key={i}>{text}</li>;
-        })}</ul>}
+      <div className="wr-pagebar pp-pagebar">
+        <span className="wr-pages" role="tablist">{pages.map(p => (
+          <button key={p.key} type="button" role="tab" aria-selected={p.key === page} className={`wr-page${p.key === page ? ' on' : ''}${p.warn ? ' warn' : ''}`} data-testid="pp-tab" data-tab={p.key} onClick={() => setPage(p.key)}>
+            <span className="wr-pgic" aria-hidden="true">{p.icon}</span><span className="wr-pglab">{p.label}</span>{p.count > 0 && <b className="wr-pgn">{p.count}</b>}
+          </button>
+        ))}</span>
       </div>
-      <div className="pp-sec" data-testid="paper-week">
-        <h3 className="pp-h">This week</h3>
-        {v.thisWeek.length ? <ul className="pp-list">{v.thisWeek.map((c, i) => (
-          <li key={i} className={c.good ? 'good' : 'bad'}><b>{c.good ? '▲' : '▼'} {c.name}:</b> {c.text} <span className="note">({c.left}; from {c.source})</span><br /><span className="pp-answer">{c.answer}</span></li>
-        ))}</ul> : <p className="note">No conditions in force.</p>}
-      </div>
-      <div className="pp-sec" data-testid="paper-abroad">
-        <h3 className="pp-h">Abroad</h3>
-        {v.abroad.length ? <ul className="pp-list">{v.abroad.map((a, i) => <li key={i}>{a}</li>)}</ul> : <p className="note">All quiet between the factions.</p>}
-      </div>
-      {v.moment && <div className="pp-sec" data-testid="paper-moment">{/* D-1127 (point 492): the moment of the week */}
-        <h3 className="pp-h">Moment of the week · {v.moment.names.join(' and ')}</h3>
-        {pair.length === 2 && <MomentScene units={pair} good={v.moment.good} marks={PAIR_MARKS[v.moment.good ? 'good' : 'bad']} speed={speed} testid="paper-moment-scene" />}
-        <p>{v.moment.line}</p>
-        {v.moment.change && <MomentChangeLine c={v.moment.change} />}
-      </div>}
-      <div className="pp-sec" data-testid="paper-company">
-        <h3 className="pp-h">In the company</h3>
-        {v.company.length ? <ul className="pp-list">{v.company.map((a, i) => <li key={i}>{a}</li>)}</ul> : <p className="note">Nothing new.</p>}
+      <div className="pp-body" key={page} data-page={page}>
+        {page === 'front' && <>
+          {v.review && <div className="pp-card pp-review" data-testid="paper-review" data-card="review" style={at()}>
+            <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">🎉</span>Year {v.review.year} in review</h3>
+            {v.review.lines.length ? <ul className="pp-rows">{v.review.lines.map((l, k) => <li key={k} className="pp-row"><span className="pp-line">{l}</span></li>)}</ul> : <p className="note">A quiet year.</p>}
+          </div>}
+          {!v.front.length && !v.news.length && <p className="pp-quiet" data-testid="paper-front">📰 A quiet week: no headlines.</p>}
+          {v.front.length > 0 && <div className="pp-heads" data-testid="paper-front">{v.front.map((f, k) => {
+            const b = banner.find(x => x.id === f.id), path = b && eventPath(s, b);
+            return (
+              <article key={k} className={`pp-card pp-head ${f.good === false ? 'bad' : 'good'}${k === 0 ? ' lead' : ''}`} data-testid="pp-headline" data-card={`head-${k}`} style={at()}>
+                <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">{ICON_OF(f)}</span><span className="pp-ct">{f.title}</span><span className="pp-star">{STAR(f.star)}</span></h3>
+                <Chips chips={f.chips} />
+                <p className="pp-line">{f.line}{f.gave ? ` ${f.gave}` : ''}</p>
+                {/* D-1150 (point 634): the Go ▸ the event banner offered, to the screen its answer points at */}
+                {path && <button type="button" className="btn small go pp-go" data-testid="paper-go" onClick={() => { for (const c of path) act(c.cmd); }}>Go ▸</button>}
+                {f.comment && <Says s={s} c={f.comment} good={f.good !== false} />}
+              </article>
+            );
+          })}</div>}
+          {v.news.length > 0 && <div className="pp-card pp-news" data-card="news" style={at()}>
+            <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">🗞️</span>News<b className="pp-n">{v.news.length}</b></h3>
+            <ul className="pp-tiles">{v.news.map((n, k) => {
+              const one = n.id.startsWith('solo.') ? units(n.people).slice(0, 1) : [];
+              return (
+                <li key={k} className={`pp-tile ${n.good === false ? 'bad' : 'good'}`} data-testid="paper-news">
+                  {/* D-1147: a solo moment shows its merc with a thought bubble */}
+                  {one.length ? <MomentScene units={one} good={n.good !== false} marks={[soloMark(n.id)]} speed={speed} small testid="paper-solo-scene" /> : <span className="pp-tic" aria-hidden="true">{ICON_OF(n)}</span>}
+                  <span className="pp-tbody"><b className="pp-tt">{n.title}</b><Chips chips={n.chips} /><span className="pp-line">{n.line}{n.gave && !n.id.startsWith('solo.') ? ` ${n.gave}` : ''}</span></span>
+                </li>
+              );
+            })}</ul>
+          </div>}
+        </>}
+        {page === 'world' && <>
+          <div className="pp-card pp-conds" data-testid="paper-week" data-card="week" style={at()}>
+            <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">⚖️</span>This week<b className="pp-n">{v.thisWeek.length}</b></h3>
+            {v.thisWeek.length ? <ul className="pp-rows">{v.thisWeek.map((c, k) => <CondRow2 key={k} s={s} c={c} />)}</ul> : <p className="note">No conditions in force.</p>}
+          </div>
+          <div className="pp-card" data-testid="paper-coming-card" data-card="coming" style={at()}>
+            <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">🔮</span>Coming up<b className="pp-n">{v.coming.length}</b></h3>
+            {v.coming.length ? <ul className="pp-rows pp-coming" data-testid="paper-coming">{v.coming.map((c, k) => (
+              <li key={k} className={`pp-row${c.bad ? ' bad' : ''}`}>
+                <span className="pp-when"><b>W{c.week}</b><span>{c.in === 1 ? 'next week' : `in ${c.in} wk`}</span></span>
+                <span className="pp-tic" aria-hidden="true">{AHEAD_ICON[c.kind] ?? (c.bad ? '⚠️' : '✨')}</span>
+                <span className="pp-tbody"><b className="pp-tt">{c.title}{c.star ? <span className="pp-star"> {STAR(c.star)}</span> : null}</b>{c.chips?.length ? <Chips chips={c.chips} /> : <span className="pp-line">{c.text}</span>}</span>
+              </li>
+            ))}</ul> : <p className="note">Nothing announced for the next weeks.</p>}
+          </div>
+          <div className="pp-card" data-testid="paper-abroad" data-card="abroad" style={at()}>
+            <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">🏳️</span>Abroad<b className="pp-n">{v.abroad.length}</b></h3>
+            {v.abroad.length ? <ul className="pp-rows">{v.abroad.map((a, k) => <li key={k} className="pp-row"><span className="pp-tic" aria-hidden="true">🏳️</span><span className="pp-line">{a}</span></li>)}</ul> : <p className="note">All quiet between the factions.</p>}
+          </div>
+        </>}
+        {page === 'company' && <>
+          {v.moment && <div className="pp-card pp-moment" data-testid="paper-moment" data-card="moment" style={at()}>{/* D-1127 (point 492): the moment of the week */}
+            <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">💬</span>Moment of the week<span className="pp-sub">{v.moment.names.join(' and ')}</span></h3>
+            {pair.length === 2 && <MomentScene units={pair} good={v.moment.good} marks={PAIR_MARKS[v.moment.good ? 'good' : 'bad']} speed={speed} testid="paper-moment-scene" />}
+            <p className="pp-mline">{v.moment.line}</p>
+            {v.moment.change && <MomentChangeLine c={v.moment.change} />}
+          </div>}
+          <div className="pp-card" data-testid="paper-company" data-card="company" style={at()}>
+            <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">🏰</span>In the company<b className="pp-n">{v.notices.length}</b></h3>
+            {v.notices.length ? <ul className="pp-tiles">{v.notices.map((n, k) => <Notice key={k} s={s} n={n} />)}</ul> : <p className="note">Nothing new.</p>}
+          </div>
+        </>}
       </div>
     </section>
   );
 }
 
-/** D-1155, D-1159 (D-1103 points 642, 646): a merc's comment as its face with a speech bubble; a unit since gone keeps the plain quote. The
- *  comment is the engine's template (no AI call writes it), so its face is the item's way: good news happy, bad news serious. */
+/** D-1187: an item's chips (the engine's EventChip: a good's picture, else its icon; the tone its colour). */
+function Chips({ chips }: { chips: EventChip[] }) {
+  return chips.length ? <span className="pp-chips">{chips.map((c, k) => <Chip key={k} size="sm" icon={c.good ? <GoodIcon good={c.good} /> : c.icon} text={c.text} tone={c.tone === 'bad' ? 'bad' : 'ok'} />)}</span> : null;
+}
+
+/** D-1187: a condition in force: ▲/▼ and its name, the effect and weeks left as chips, its answer as faces (who works it) and goods (the
+ *  stock), else its answer's sentence; where it came from small. */
+function CondRow2({ s, c }: { s: ScreenProps['s']; c: PaperCondition }) {
+  const card = useUnitCard(), staff = (c.staff ?? []).map(id => unitById(s, id)).filter((m): m is Merc => !!m), data = c.staff || c.stock;
+  return (
+    <li className={`pp-row pp-cond ${c.good ? 'good' : 'bad'}`} data-testid="paper-cond">
+      <span className="pp-tic" aria-hidden="true">{c.good ? '▲' : '▼'}</span>
+      <span className="pp-tbody">
+        <b className="pp-tt">{c.name}</b>
+        <Chips chips={c.chips} />
+        {data ? <span className="pp-answer">
+          {c.staff && (staff.length ? <span className="wr-hand">{staff.map(m => <span key={m.id} className="wr-fwho" {...cardPress(() => card.openUnit(m.id))}><PortraitCard m={m} size="xs" level={false} tip={[m.name]} /></span>)}</span> : <Chip size="sm" icon="👷" text="nobody works it" tone="bad" />)}
+          {staff.length > 0 && <span className="pp-names">{staff.map(m => m.name).join(', ')}</span>}
+          {(c.stock ?? []).map(g => <Chip key={g.good} size="sm" icon={<GoodIcon good={g.good} />} n={g.n} text={g.good} tone={g.n > 0 ? 'plain' : 'bad'} />)}
+          {c.stock && !c.stock.length && <Chip size="sm" icon="📦" text="none in stock" tone="bad" />}
+        </span> : <span className="pp-line">{c.answer}</span>}
+        <span className="pp-src">from {c.source}</span>
+      </span>
+    </li>
+  );
+}
+
+/** D-1187: a notice's kind (its post id after `co.` or `rel.`) as an icon and a short bold label; the whole line stays under it. */
+const NOTICE: Record<string, [string, string]> = {
+  joined: ['➕', 'Joined'], wonOver: ['🤝', 'Won over'], captured: ['⛓️', 'Captive taken'], enthralled: ['⛓️', 'Became a thrall'], skill_star: ['⭐', 'New star'],
+  left: ['🚪', 'Left'], sold: ['💰', 'Sold'], escaped: ['🏃', 'Escaped'], year: ['🎂', 'A year with us'],
+  friend: ['🤝', 'Friends'], goodFriend: ['🤝', 'Good friends'], bestFriend: ['🤝', 'Best friends'], rival: ['⚔️', 'Rivals'], nemesis: ['⚔️', 'Nemeses'], drifted: ['💨', 'Drifted apart'],
+  hatchet: ['🕊️', 'Made peace'], love: ['💞', 'In love'], trouble: ['💢', 'Trouble'], brokeUp: ['💔', 'Broke up'], madeUp: ['💞', 'Made up'], kinFound: ['👪', 'Kin found'],
+};
+const BAD_NOTICE = new Set(['left', 'sold', 'escaped', 'rival', 'nemesis', 'drifted', 'trouble', 'brokeUp']);
+/** D-1187: a company notice as a tile: the faces of the people it names (a unit gone: the kind's icon), the kind's label and stars, its line. */
+function Notice({ s, n }: { s: ScreenProps['s']; n: PaperItem }) {
+  const card = useUnitCard(), who = (n.people ?? []).map(id => unitById(s, id)).filter((m): m is Merc => !!m);
+  const kind = n.id.replace(/^(co|rel)\./, ''), [icon, label] = NOTICE[kind] ?? ['🏰', ''];
+  return (
+    <li className={`pp-tile ${BAD_NOTICE.has(kind) ? 'bad' : 'good'}`} data-testid="paper-notice" data-kind={kind}>
+      {who.length ? <span className="wr-hand">{who.map(m => <span key={m.id} className="wr-fwho" {...cardPress(() => card.openUnit(m.id))}><PortraitCard m={m} size="xs" level={false} tip={[m.name]} /></span>)}</span> : <span className="pp-tic big" aria-hidden="true">{icon}</span>}
+      <span className="pp-tbody">
+        <b className="pp-tt">{who.length > 0 && label ? <span className="pp-pic" aria-hidden="true">{icon} </span> : null}{label}{label ? ' ' : ''}<span className="pp-star">{STAR(n.star)}</span></b>
+        <span className="pp-line">{n.title}</span>
+      </span>
+    </li>
+  );
+}
+
+/** D-1155, D-1159 (D-1103 points 642, 646): a merc's comment as its face with a speech bubble; a unit since gone keeps the plain quote.
+ *  D-1187: the line is the week report's call's (written ahead) with the face that call picked; the template's face is the item's way. */
 function Says({ s, c, good }: { s: ScreenProps['s']; c: NonNullable<PaperItem['comment']>; good: boolean }) {
-  const u = unitById(s, c.unit);
-  return u ? <SaysLine unit={u} name={c.name} line={c.line} mood={good ? 'happy' : 'serious'} testid="paper-says" /> : <p className="pp-comment"><b>{c.name}:</b> “{c.line}”</p>;
+  const u = unitById(s, c.unit), mood = (c.face as Mood | undefined) ?? (good ? 'happy' : 'serious');
+  return u ? <SaysLine unit={u} name={c.name} line={c.line} mood={mood} testid="paper-says" /> : <p className="pp-comment"><b>{c.name}:</b> “{c.line}”</p>;
 }
 
 /** D-1155 (D-1103 point 639): what the moment changed, the engine's own line with its ▲/▼ and the tie it tipped in the ok/bad colours. */

@@ -71,9 +71,11 @@ export function adoptPrep(s: GameState, p: PrepWeek, ev: GameEvent[]): void {
 /** Read helper (the run's Skip waits on it, D-1101 point 2): the end-of-week report's AI call not answered yet (0 or 1). */
 export const reportPending = (s: GameState): number => (s.report ? s.ai.requests.filter(r => r.kind === 'report' && r.ref === String(s.report!.week)).length : 0);
 
-/** Read helper (the GUI's wait on leaving the report): the prepared quests' AI calls not answered yet. */
+/** Read helper (the GUI's wait on leaving the report): the prepared quests' AI calls not answered yet, and the paper's comments (D-1187). */
 export const prepPending = (s: GameState): number => {
   const ids = new Set((s.prep?.board ?? []).map(q => q.id));
   // D-0804: a standing nightmare's card was asked the week it was dealt, not for the prepared week: it is not waited on
-  return ids.size ? s.ai.requests.filter(r => r.kind === 'quest' && ids.has(r.ref) && r.week === s.prep!.week).length : 0;
+  const quests = ids.size ? s.ai.requests.filter(r => r.kind === 'quest' && ids.has(r.ref) && r.week === s.prep!.week).length : 0;
+  // D-1187: and the report's call while it writes the next paper's comments (the paper shows them complete, preload.md)
+  return quests + s.ai.requests.filter(r => r.kind === 'report' && r.speakers.some(x => x.paper)).length;
 };

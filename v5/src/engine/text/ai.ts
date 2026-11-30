@@ -24,7 +24,7 @@ import {
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, Quest, QuestDeal, Relic, Run, Ticket,
+  AbilityMod, AiRequest, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
 import { attackOf, bestSkill, leanedSubtype, handStars, improvisedAttack, rollCombat, styleOf, unitArchetypes } from '../roster';
@@ -299,7 +299,9 @@ export function themeRequest(s: GameState, b: BuildingState): void {
  */
 export function reportRequest(s: GameState): void {
   const r = s.report;
-  if (!r?.notes?.length) return;
+  if (!r) return;
+  const heads = paperHeads(s);
+  if (!r.notes?.length && !heads.length) { s.ai.requests = s.ai.requests.filter(x => x.id !== `report:${r.week}`); return; }
   // D-0548: the speaker's tone in brackets; race, gender and trade stay out (the trade became the joke). A quirk (after the semicolon)
   // stays on one week in P.ai.quirkEvery, by hash, so it stays rare.
   const tone = (m: Merc | undefined): string => quirkSpeech(m?.speech ?? '', `${s.seed}:${r.week}:${m?.id ?? ''}:quirk`);
@@ -309,12 +311,40 @@ export function reportRequest(s: GameState): void {
     const first = findMerc(s, x.unit)?.name.split(' ')[0];
     return !!first && n.why.split(/[^\p{L}'-]+/u).includes(first);
   };
-  const speakers: Req<'report'>['speakers'] = r.notes.map(n => {
-    const m = findMerc(s, n.unit), ties = tiesAmong(s, n.unit, r.notes!.filter(x => x !== n && names(n, x)).map(x => x.unit)).join('; ');
+  const notes = r.notes ?? [], speakers: Req<'report'>['speakers'] = notes.map(n => {
+    const m = findMerc(s, n.unit), ties = tiesAmong(s, n.unit, notes.filter(x => x !== n && names(n, x)).map(x => x.unit)).join('; ');
     return { unit: n.unit, who: `${m?.name ?? n.unit} (${tone(m) || 'plain'})`, about: n.why, ...(ties ? { ties } : {}) };
   });
-  put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: s.week, speakers, fallback: { lines: r.notes.map(n => n.line) } });
+  // D-1187 (D-1103 points 764, 765): the next paper's headline comments ride on this call (no call of their own): each headline's speaker
+  // (post.ts picked it) with the news in words; the request then lives through the paper's week, so a late reply still lands
+  for (const e of heads) {
+    const m = findMerc(s, e.comment!.unit);
+    speakers.push({ unit: e.comment!.unit, who: `${m?.name ?? e.comment!.unit} (${tone(m) || 'plain'})`, about: newsWords(e), paper: { id: e.id, week: e.week, title: e.title } });
+  }
+  put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: heads.length ? s.week + 1 : s.week, speakers,
+    fallback: { lines: notes.map(n => n.line), ...(heads.length ? { paper: heads.map(e => e.comment!.line) } : {}) } });
 }
+
+/** D-1187: the next paper's headlines with a merc's comment: the week's own posts (paper s.week + 1) and the prepared week's start. */
+function paperHeads(s: GameState): PostedEvent[] {
+  const wk = s.week + 1, prep = s.prep?.week === wk ? s.prep.posted ?? [] : [];
+  return [...(s.events?.log ?? []), ...prep].filter(e => e.paper === wk && e.class === 'headline' && e.comment && findMerc(s, e.comment.unit));
+}
+/** D-1187: a headline as the model's words (no number, D-0278): good or bad, its title, then its line's sentences (up to about 120
+ *  characters) and the first of what it gave, their brackets and counts dropped ("took 123 gold" reads "took gold"); a sentence still holding a number (a date) or an engine
+ *  sign (a ticket's ★, its leans) is left out. */
+export function newsWords(e: Pick<PostedEvent, 'title' | 'line' | 'gave' | 'good'>): string {
+  const plain = (x: string): string[] => x.replace(/\s*\([^)]*\)/g, '').replace(/[−-]?\b\d+(?:\.\d+)?\s+(?=\p{Ll})/gu, '').split(/(?<=[.!?])\s+/)
+    .map(y => y.trim()).filter(y => y && /^[\p{L}\s.,:;'"!?’-]+$/u.test(y));
+  const line = plain(e.line).filter((_, i, xs) => i === 0 || xs.slice(0, i + 1).join(' ').length <= 120); // a long line (a milestone's how-to) keeps its first sentence
+  const said = [...line, ...plain(e.gave ?? '').slice(0, 1)].filter(y => y.replace(/\.$/, '') !== e.title).map(y => y.replace(/\.$/, '')).join('. ');
+  return `hears the ${e.good === false ? 'bad' : 'good'} news "${e.title.replace(/\d+/g, '').trim()}"${said ? `: ${said}` : ''}`;
+}
+/** D-1187: where a paper speaker's headline is now: the log, or the prepared week's posts (until the week is adopted). */
+const paperHead = (s: GameState, x: { unit: string; paper?: { id: string; week: number; title: string } }): PostedEvent | undefined => {
+  const p = x.paper;
+  return p ? [...(s.events?.log ?? []), ...(s.prep?.posted ?? [])].find(e => e.id === p.id && e.week === p.week && e.title === p.title && e.comment?.unit === x.unit) : undefined;
+};
 
 /**
  * D-1127 (D-1103 point 492): the paper's moment of the week, one call a week, asked as the week resolves and written ahead of the paper
@@ -714,10 +744,14 @@ function applyTheme(s: GameState, req: Req<'theme'>, ok: Record<string, unknown>
 
 /** D-0320: the bubbles land on the report they were asked for; a field that failed its check is skipped (no fallback line). */
 function applyReport(s: GameState, req: Req<'report'>, ok: Record<string, unknown>): void {
+  req.speakers.forEach((x, i) => { // D-1187: a paper speaker's line lands on its headline's comment (the template stands for a field that failed)
+    const v = ok[`n${i + 1}`] as { text: string; face?: string } | undefined, e = v && paperHead(s, x);
+    if (e?.comment) e.comment = { unit: x.unit, line: v!.text, ...(v!.face ? { face: v!.face } : {}) };
+  });
   if (s.report?.week !== Number(req.ref)) return;
   s.report.bubbles = req.speakers.flatMap((x, i) => {
     const v = ok[`n${i + 1}`] as { text: string; face?: string } | undefined;
-    return v ? [{ unit: x.unit, line: v.text, about: x.about, ...(v.face ? { face: v.face } : {}) }] : []; // D-0627
+    return v && !x.paper ? [{ unit: x.unit, line: v.text, about: x.about, ...(v.face ? { face: v.face } : {}) }] : []; // D-0627
   });
 }
 
@@ -736,7 +770,7 @@ function alive(s: GameState, r: AiRequest): boolean {
     case 'abilities': { const u = anyUnit(s, r.ref); return r.uses ? !!u && !u.battle.length && u.improvised?.skill === r.skill : !!u?.battle.some(b => b.skill === r.skill); }
     case 'relic': return s.roster.relics.some(x => x.id === r.ref) || s.inv?.combineAhead?.relic === r.ref; // D-0968: the relic being combined this week
     case 'theme': return s.base.buildings[r.building]?.theme?.text === r.theme;
-    case 'report': return s.report?.week === Number(r.ref);
+    case 'report': return s.report?.week === Number(r.ref) || r.speakers.some(x => !!paperHead(s, x)); // D-1187: or a paper headline it writes for
     case 'moment': return !!s.events?.log?.some(x => x.id === 'moment' && x.week === Number(r.ref));
   }
 }

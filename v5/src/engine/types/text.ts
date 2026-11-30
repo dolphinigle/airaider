@@ -96,8 +96,11 @@ export interface ThemeReq extends ReqBase {
 /** The Base report's speech bubbles (D-0320): two or three speakers the engine picked, each with what they react to. */
 export interface ReportReq extends ReqBase {
   kind: 'report';
-  speakers: { unit: string; who: string; about: string; ties?: string }[]; // ties: D-1123's blurb for each other speaker with family or a status // who: name, race, gender, background; about: the week's event in words
+  speakers: { unit: string; who: string; about: string; ties?: string; paper?: PaperRef }[]; // ties: D-1123's blurb for each other speaker with family or a status // who: name, race, gender, background; about: the week's event in words
 }
+/** D-1187 (D-1103 points 764, 765): a paper headline's comment rides on the week report's call: the headline its line lands on (the log's
+ *  id, week and title), found in the log or in the prepared week's posts. */
+export interface PaperRef { id: string; week: number; title: string }
 
 /**
  * D-1127 (D-1103 point 492): the paper's moment of the week, one interaction between two mercs: good or bad, the place in words, and

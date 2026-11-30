@@ -7,6 +7,8 @@ import { aiRequests, newGame, step } from '../engine/index';
 import type { AiRequest, GameEvent, GameState, Lean } from '../engine/types';
 import { newMerc, newRelic } from '../engine/roster';
 import { abilitiesRequest, recruitRequest } from '../engine/text';
+import { newsWords } from '../engine/text/ai';
+import { CALENDAR_EVENTS } from '../engine/events/data';
 import { AI_MODES, promptFor, settle, type AiMode, type AiOptions } from '../ai/index';
 import { logToFile, nodeTransport, tailLog, V5_ROOT } from '../ai/node';
 import { logTotals, prettyJson } from '../ai/log';
@@ -94,7 +96,10 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   const rec = out.get('recruit'), quirkReq = rec?.kind === 'recruit' ? { ...rec, quirk: rec.quirk ?? QUIRKS[0]! } : undefined;
   // D-0821: the recruit card once for each other human race, so each mask is pinned in place (the sample recruit is a northern human)
   const masks = rec?.kind === 'recruit' ? (['westerner', 'easterner', 'southerner'] as const).map(r => [`recruit-${r}`, { ...rec, race: raceForAi(r) }] as [string, AiRequest]) : [];
-  return [...out.entries(), ...(capReq ? [['recruit-captive', capReq] as [string, AiRequest]] : []), ...(quirkReq ? [['recruit-quirk', quirkReq] as [string, AiRequest]] : []), ...masks];
+  // D-1187: the week report's call also writing the next paper's headline comments (a winter week's, the calendar's own words)
+  const rep = out.get('report'), rm = s.roster.mercs.at(-1);
+  const paperReq = rep?.kind === 'report' && rm ? { ...rep, speakers: [...rep.speakers, { unit: rm.id, who: `${rm.name} (plain)`, about: newsWords({ title: CALENDAR_EVENTS.winter.title, line: CALENDAR_EVENTS.winter.flavor, good: false }), paper: { id: CALENDAR_EVENTS.winter.id, week: s.week + 1, title: CALENDAR_EVENTS.winter.title } }] } : undefined;
+  return [...out.entries(), ...(capReq ? [['recruit-captive', capReq] as [string, AiRequest]] : []), ...(quirkReq ? [['recruit-quirk', quirkReq] as [string, AiRequest]] : []), ...(paperReq ? [['report-paper', paperReq] as [string, AiRequest]] : []), ...masks];
 }
 
 /** `prompts [--seed 7]`: render one prompt of each kind to test/prompts/<kind>.txt; prints each one's size in characters */

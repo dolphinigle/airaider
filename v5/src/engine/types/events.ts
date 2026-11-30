@@ -32,7 +32,7 @@ export interface PostedEvent {
   conds?: string[]; gave?: string; people?: string[]; faction?: string;
   deals?: string[];        // the work it put on the board (quest ids; part 2's threats)
   about?: { event: string; week: number };
-  flavor?: string; comment?: { unit: string; line: string };
+  flavor?: string; comment?: { unit: string; line: string; face?: string }; // D-1187: the line the week report's call wrote ahead (its face), else the template
   start?: boolean; memory?: boolean; review?: string[];
 }
 

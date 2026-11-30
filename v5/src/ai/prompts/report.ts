@@ -9,7 +9,7 @@ import { FACES, SYSTEM, TIES, obj, str, strEnum } from './common';
 /** D-0627: each speaker's reply is its text, then its face (E-0218 samples/faces.md: either order varied the faces; after had no rejected line) */
 export function reportPrompt(r: ReportReq): AiPrompt {
   const user = [
-    "The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about their own entry below, in the tone in brackets.", // D-1180: each remark shows in its own topic section (the context-free verifier: "their own entry", not "what their line says")
+    "The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about the entry after their name, in the tone in brackets.", // D-1180: each remark shows in its own topic section (the context-free verifier: "their own entry", not "what their line says")
     // D-0548: a dealt quirk rides after a semicolon in the tone, on one week in P.ai.quirkEvery; the sentence shows only then
     ...(r.speakers.some(x => /\(.*;.*\)/.test(x.who)) ? ['A habit after a semicolon in the brackets: that speaker uses it in their remark.'] : []),
     // D-0629: a big occasion several speak of (the same line after their names); the clause shows only that week

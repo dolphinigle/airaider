@@ -14,8 +14,9 @@ import { servedItems, unlockedGoods } from '../base';
 import { relationText, relationsOf, shapeName } from '../factions/relations';
 import { interactionChange } from '../relations';
 import { MEMORY_KINDS } from '../chronicle';
-import { CALENDAR_EVENTS, ESCAPE, EVENT_BY_ID, POSTS, WINTER, moodText } from './data';
-import { threatStakes } from './threats';
+import { CALENDAR_EVENTS, ESCAPE, EVENT_BY_ID, POSTS, SOLO, WINTER, moodText } from './data';
+import { effectChips, postChips, type EventChip } from './banner';
+import { raidTake, threatStakes } from './threats';
 import { conditions, effectText, leftText, questRegion, rumoured, type ConditionView } from './read';
 
 const r1 = (x: number): number => Math.round(x * 10) / 10;
@@ -24,12 +25,18 @@ const nameOf = (s: GameState, id: string): string => s.roster.mercs.find(m => m.
 const names = (xs: string[]): string => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`);
 
 /** One paper item: an event as posted, with its comment's speaker named. */
-export interface PaperItem { id: string; title: string; line: string; star: number; good?: boolean; gave?: string; comment?: { unit: string; name: string; line: string }; people?: string[] } // people: the units it names (D-1147: a solo moment's scene)
-export interface PaperCondition { name: string; good: boolean; text: string; left: string; source: string; answer: string }
+export interface PaperItem {
+  id: string; title: string; line: string; star: number; good?: boolean; gave?: string; comment?: { unit: string; name: string; line: string; face?: string };
+  people?: string[]; // the units it names (D-1147: a solo moment's scene)
+  chips: EventChip[]; // D-1187: its facts as chips (the banner's: the effect and its weeks, what it gave; a solo moment's moodlet)
+}
+/** D-1187: `chips` the effect and the weeks left; `staff` and `stock` the answer's facts as data where it has them (a building's workers and
+ *  goods, a need's or the food's goods), the `answer` sentence the text UI's. */
+export interface PaperCondition { name: string; good: boolean; text: string; left: string; source: string; answer: string; chips: EventChip[]; staff?: string[]; stock?: { good: string; n: number }[] }
 /** D-1147: what a coming item is, for the paper's 12-week strip (its icon): a rumoured event, a threat's deadline, the seasons' turns, the
  * New Year, a wedding, a faction relation starting or ending. `star` where the thing has one on the game's star scale. */
 export type ComingKind = 'event' | 'threat' | 'winter' | 'spring' | 'year' | 'wedding' | 'faction';
-export interface PaperComing { week: number; date: string; in: number; title: string; text: string; bad: boolean; kind: ComingKind; star?: number }
+export interface PaperComing { week: number; date: string; in: number; title: string; text: string; bad: boolean; kind: ComingKind; star?: number; chips?: EventChip[] } // D-1187: a rumoured event's effect as chips
 /** D-1147 (D-1103 point 618): one week of the paper's strip, this week first: its season, this week's headlines, the coming items. */
 export interface AheadCell { week: number; date: string; season: string; seasonIndex: number; now: boolean; items: { kind: ComingKind | 'headline'; title: string; bad: boolean; star?: number }[] }
 export interface PaperView {
@@ -40,7 +47,8 @@ export interface PaperView {
   thisWeek: PaperCondition[];
   coming: PaperComing[];
   abroad: string[];
-  company: string[];
+  company: string[];       // the notices as the text UI prints them ("★★ Ren Sato joined the company: ...")
+  notices: PaperItem[];    // D-1187: the same notices as items (their people's faces, their star)
   moment: PaperMoment | null; // D-1127 (point 492): the moment of the week (its line the AI's, written ahead; a template with the AI off)
 }
 /** D-1155 (D-1103 point 639): what the moment's interaction changed: the pair's opinion of each other (shared both ways, D-1123) by its
@@ -51,7 +59,30 @@ export interface PaperMoment { names: string[]; ids: string[]; good: boolean; li
 const item = (s: GameState, e: PostedEvent): PaperItem => ({
   id: e.id, title: e.title, line: e.line, star: e.star, ...(e.good != null ? { good: e.good } : {}), ...(e.gave ? { gave: e.gave } : {}),
   ...(e.comment ? { comment: { ...e.comment, name: nameOf(s, e.comment.unit) } } : {}), ...(e.people?.length ? { people: e.people } : {}),
+  chips: itemChips(s, e),
 });
+/** D-1187: an item's chips: the banner's (a condition, a gift); a moodlet's (a solo moment's, a mood event's: its Morale points and weeks); a
+ *  threat's (its camp on the board and its deadline, what it takes). */
+function itemChips(s: GameState, e: PostedEvent): EventChip[] {
+  const solo = e.id.startsWith('solo.') ? SOLO.find(([id]) => `solo.${id}` === e.id) : undefined, mood = EVENT_BY_ID[e.id]?.mood;
+  const k = solo ? P.moodlets.kinds[solo[3]] : mood ? P.moodlets.kinds[mood.moodlet] : undefined;
+  if (k) {
+    const tone = k.points > 0 ? 'good' as const : 'bad' as const;
+    return [{ icon: '🙂', text: `${k.points > 0 ? '+' : '−'}${Math.abs(k.points)} Morale`, tone }, { icon: '📅', text: k.weeks ? `${k.weeks} wk` : 'while it lasts', tone }];
+  }
+  const q = e.deals?.length ? s.quest.board.find(x => x.id === e.deals![0] && x.threat) : undefined, t = q?.threat;
+  if (q && t) return [{ icon: '⚔️', text: 'camp on the board', tone: 'bad' }, { icon: '📅', text: `by W${t.due}`, tone: 'bad' },
+    ...(t.kind === 'escape' ? [] : [{ icon: '🪙', text: `−${raidTake(q)} if lost`, tone: 'bad' as const }, { icon: '🙂', text: `−${Math.abs(P.moodlets.kinds.raided!.points)} Morale if lost`, tone: 'bad' as const }])];
+  return postChips(s, e);
+}
+/** D-1187: the answer's facts as data: who works the building and its goods in stock; the goods serving a need; the food in stock in winter. */
+function answerParts(s: GameState, c: ConditionView): Pick<PaperCondition, 'staff' | 'stock'> {
+  const e = c.effect, stock = (gs: string[]): { good: string; n: number }[] => [...new Set(gs)].map(g => ({ good: g, n: r1(s.stock[g] ?? 0) }));
+  if (e.kind === 'output') { const b = s.base.buildings[e.building]; return b ? { staff: b.jobs.flatMap(j => j.workers), stock: stock(unlockedGoods(s, b)) } : {}; }
+  if (e.kind === 'drain' || e.kind === 'free') return { stock: stock(servedItems(s, e.need).flatMap(i => i.goods)) };
+  if (e.kind === 'halt') return { stock: stock([...FOOD_GOODS].filter(g => (s.stock[g] ?? 0) > 1e-9)) };
+  return {};
+}
 
 /** The ties an interaction tips (relations: the statuses, and a good one's romance roll), the bad ones apart; words from the tie memory's. */
 const TIPS = ['friend', 'goodFriend', 'bestFriend', 'rival', 'nemesis', 'drifted', 'hatchet', 'love', 'madeUp'], BAD_TIPS = ['rival', 'nemesis', 'drifted'];
@@ -101,7 +132,11 @@ function comingAt(s: GameState, wk: number): PaperComing[] {
   const out: PaperComing[] = [], at = (kind: ComingKind, title: string, text: string, bad: boolean, star?: number): void => {
     out.push({ week: wk, date: dateShort(s, wk), in: wk - s.week, title, text, bad, kind, ...(star != null ? { star } : {}) });
   };
-  for (const p of s.events?.ahead ?? []) if (p.week === wk && rumoured(p, s.week)) { const d = EVENT_BY_ID[p.id]!, c = d.condition; at('event', d.title, c ? `${effectText(c.effect)}, ${c.weeks === 1 ? '1 week' : `${c.weeks} weeks`}` : d.mood ? moodText(d) : d.flavor, !d.good, d.star); }
+  for (const p of s.events?.ahead ?? []) if (p.week === wk && rumoured(p, s.week)) {
+    const d = EVENT_BY_ID[p.id]!, c = d.condition;
+    at('event', d.title, c ? `${effectText(c.effect)}, ${c.weeks === 1 ? '1 week' : `${c.weeks} weeks`}` : d.mood ? moodText(d) : d.flavor, !d.good, d.star);
+    if (c) out.at(-1)!.chips = effectChips(s, c.effect, c.weeks, d.good); // D-1187
+  }
   if (isHalt(s, wk) && !isHalt(s, wk - 1)) { const h = nextHalt(s, wk)!; at('winter', CALENDAR_EVENTS.winter.title, `${effectText(WINTER.effect)}, weeks ${h.from} to ${h.to}`, true, CALENDAR_EVENTS.winter.star); }
   if (!isHalt(s, wk) && isHalt(s, wk - 1)) at('spring', CALENDAR_EVENTS.spring.title, "Winter's condition ends", false, CALENDAR_EVENTS.spring.star);
   if (yearWeek(s, wk) === 1) at('year', CALENDAR_EVENTS.newYear.title, `Year ${yearOf(s, wk)} begins; Year ${yearOf(s, wk) - 1} in review`, false, CALENDAR_EVENTS.newYear.star);
@@ -123,6 +158,7 @@ function comingAt(s: GameState, wk: number): PaperComing[] {
 export function paperView(s: GameState): PaperView {
   const now = (s.events?.log ?? []).filter(e => e.paper === s.week);
   const year = now.find(e => e.id === CALENDAR_EVENTS.newYear.id), moment = now.find(e => e.id === POSTS.moment.id);
+  const notices = now.filter(e => e.class === 'notice' && e.id !== POSTS.moment.id);
   const coming: PaperComing[] = [];
   for (let wk = s.week + 1; wk <= s.week + P.events.paperWeeks; wk++) coming.push(...comingAt(s, wk));
   const abroad = [...now.filter(e => e.poster === 'factions' && e.id.startsWith('rel.')).map(e => e.line),
@@ -132,9 +168,11 @@ export function paperView(s: GameState): PaperView {
     review: year ? { year: yearOf(s, s.week) - 1, lines: year.review ?? [] } : null,
     front: now.filter(e => e.class === 'headline').sort((a, b) => b.star - a.star).map(e => item(s, e)), // D-1127: the biggest leads
     news: now.filter(e => e.class === 'news' && e.id !== 'rumour' && !(e.poster === 'factions' && e.id.startsWith('rel.')) && e.id !== CALENDAR_EVENTS.newYear.id).map(e => item(s, e)),
-    thisWeek: conditions(s).map(c => ({ name: c.name, good: c.good, text: effectText(c.effect), left: leftText(c, s.week), source: c.source, answer: conditionAnswer(s, c) })),
+    thisWeek: conditions(s).map(c => ({ name: c.name, good: c.good, text: effectText(c.effect), left: leftText(c, s.week), source: c.source, answer: conditionAnswer(s, c),
+      chips: effectChips(s, c.effect, Math.max(1, c.to - s.week + 1), c.good), ...answerParts(s, c) })),
     coming, abroad,
-    company: now.filter(e => e.class === 'notice' && e.id !== POSTS.moment.id).map(e => `${STAR(e.star)} ${e.title}`),
+    company: notices.map(e => `${STAR(e.star)} ${e.title}`),
+    notices: notices.map(e => item(s, e)),
     moment: moment ? { names: (moment.people ?? []).map(id => nameOf(s, id)), ids: moment.people ?? [], good: moment.good !== false, line: moment.line, change: momentChange(s, moment) } : null,
   };
 }

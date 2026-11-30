@@ -247,6 +247,7 @@ export function endWeek(s: GameState, ev: GameEvent[]): void {
   resolveWeek(s, [], ev);
   prepareWeek(s, { ...clone({ ...s, history: [] }), history: s.history.slice() }, []);
   checkPrep(s); // the copy is this very week: it stands, its ids reserved
+  reportRequest(s); // D-1187: asked again with the prepared week's headlines, whose comments ride on the report's call
   s.phase = 'report';
   s.screen = { name: 'report' };
 }
@@ -280,6 +281,7 @@ export function settle(s: GameState, ev: GameEvent[]): void {
   if (s.phase === 'run' && s.quest.run?.result) {
     resolveWeek(s, s.quest.run.squad, ev);
     checkPrep(s);
+    reportRequest(s); // D-1187: the prepared week checked: its headlines' comments ride on the report's call
     s.phase = 'reward';
     s.screen = { name: 'reward' };
   }
