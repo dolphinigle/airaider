@@ -1,6 +1,6 @@
 // D-1181 (D-1103 points 716-718; docs/design/relics.md section 7): the Reliquary's worker crafts the relic. The Artisan (any unit, one
 // place) works at its best skill, or the one the Skill notice names (even a low one); the relic leans to that skill and (D-1182, point
-// 723) to one of its subtypes (data SKILL_SUBTYPE_LEANS) at Likely, its Type following; the Type notice names one of those Types (point 724). From the Reliquary's tier 2 a stock relic sacrificed as the
+// 723; D-1183's table, point 727) to one of its subtypes (data SKILL_SUBTYPE_LEANS) at Likely, its Type following; the Type notice names one of those Types (point 724). From the Reliquary's tier 2 a stock relic sacrificed as the
 // material gives the crafted relic its value and is consumed; with no crafter it stays. D-1182 (points 719-721): the material's
 // carry-over rolls (its value shrinks 5% or 10% half the time; one quality 25%, its Type 20%) replace point 718's Slight leans; a Mining
 // Artisan's Baubles is a Material. The relic stores its crafter and material as data; its lore is the AI's alone (none with the AI off).
@@ -9,7 +9,7 @@ import { choices, newGame, P, step } from '../src/engine';
 import { RELIQUARY, SKILL_NOTICE, TYPE_NOTICE, makeBuilding, workJob } from '../src/engine/base';
 import { nextWeekQuest } from '../src/engine/quest';
 import { artisanSkill, craftLines, craftPlan, effLevel, madeText, materialOpen, newMerc, newRelic, reliquaryMaterial, reliquaryTicket, shrinkValue, skillQuality, ticketCarryText, carryText, craftTypes, noticeLines } from '../src/engine/roster';
-import { ALL_SKILLS, JOBS, RELIC_SUBTYPES, SKILL_SUBTYPE_LEANS, SUBTYPE_TYPE } from '../src/engine/data';
+import { ALL_SKILLS, JOBS, RELIC_SUBTYPES, SKILL_SUBTYPE_LEANS, SUBTYPE_TYPE, type SkillName } from '../src/engine/data';
 import { seedRng } from '../src/engine/rng';
 import type { GameEvent, GameState, Lean, Merc, Relic, RelicMade, RelicMaterial, RelicReq } from '../src/engine/types';
 import { relicPrompt } from '../src/ai/prompts/relic';
@@ -75,20 +75,36 @@ describe('D-1181: the Artisan works at its best skill, or the Skill notice\'s', 
   });
 });
 
-describe('D-1182: the relic leans to one of the crafting skill\'s subtypes (D-1103 point 723), its Type following', () => {
-  it('the subtype table covers every skill, each subtype one of a Type\'s; Metalwork has Gear, Ammunition and Machinery', () => {
+describe('D-1183: the designer\'s final subtype table (D-1103 point 727); D-1182: the relic leans to one of the crafting skill\'s subtypes, its Type following', () => {
+  it('the six Types\' subtypes, in full; every skill\'s leans name real subtypes and cover three Types or more', () => {
+    expect(RELIC_SUBTYPES).toEqual({
+      Furniture: ['Chair', 'Table', 'Storage', 'Bed', 'Lighting'],
+      Clothing: ['Cape', 'Hat', 'Boots', 'Gloves', 'Clothes', 'Accessory'],
+      Metalwork: ['Melee Weapon', 'Ranged Weapon', 'Firearm', 'Armour', 'Restraints', 'Tool', 'Tableware', 'Contraption'],
+      Baubles: ['Valuables', 'Curio', 'Ingredient', 'Potion', 'Material'],
+      Literature: ['Scroll', 'Map', 'Book', 'Journal', 'Recipes'],
+      Artwork: ['Painting', 'Statue', 'Tapestry', 'Instruments', 'Trophy'],
+    });
+    const all = Object.values(RELIC_SUBTYPES).flat();
+    expect(new Set(all).size).toBe(all.length); // each subtype in one Type
+    for (const gone of ['Shield', 'Gear', 'Ammunition', 'Cookware', 'Coat', 'Cloak', 'Robe', 'Tome', 'Loot', 'Trinkets', 'Machinery', 'Weapon']) expect(all).not.toContain(gone);
     expect(Object.keys(SKILL_SUBTYPE_LEANS).sort()).toEqual([...ALL_SKILLS].sort());
-    for (const xs of Object.values(SKILL_SUBTYPE_LEANS)) for (const x of xs) expect(SUBTYPE_TYPE[x], x).toBeTruthy();
-    expect(SKILL_SUBTYPE_LEANS).toMatchObject({ Melee: ['Weapon', 'Shield', 'Gear'], Mining: ['Material', 'Tool'], Leadership: ['Map', 'Tapestry'], Cooking: ['Cookware', 'Tableware', 'Recipes', 'Ingredient'] });
-    expect(RELIC_SUBTYPES.Metalwork).toEqual(expect.arrayContaining(['Gear', 'Ammunition', 'Machinery']));
-    expect(craftTypes('Cooking')).toEqual(['Metalwork', 'Literature', 'Baubles']);
-    expect(craftTypes('Smithing')).toEqual(['Metalwork']);
+    for (const [k, xs] of Object.entries(SKILL_SUBTYPE_LEANS)) {
+      for (const x of xs) expect(all, `${k}: ${x}`).toContain(x);
+      expect(craftTypes(k as SkillName).length, k).toBeGreaterThanOrEqual(3);
+    }
+    expect(SKILL_SUBTYPE_LEANS).toMatchObject({
+      Melee: ['Melee Weapon', 'Journal', 'Curio'], Ranged: ['Firearm', 'Ranged Weapon', 'Trophy', 'Cape'], Mining: ['Material', 'Tool', 'Storage'],
+      Leadership: ['Map', 'Tapestry', 'Accessory'], Cooking: ['Tableware', 'Ingredient', 'Recipes'], Roguery: ['Contraption', 'Map', 'Valuables', 'Curio'],
+    });
+    expect(craftTypes('Cooking')).toEqual(['Metalwork', 'Baubles', 'Literature']);
+    expect(craftTypes('Smithing')).toEqual(['Metalwork', 'Artwork', 'Clothing']);
   });
 
   it('a Likely Skill lean on its skill and a Likely Type lean carrying one of its subtypes, winning over a dealt lean of their kind', () => {
     const { s } = craft(6, { Mining: 9 });
     const seen = new Set<string>();
-    for (let i = 0; i < 60; i++) {
+    for (let i = 0; i < 90; i++) {
       const t = reliquaryTicket(s)!;
       expect(t.leans.filter(l => l.group === 'Skill')).toEqual([{ group: 'Skill', name: 'Mining', strength: 'likely' }]);
       const ty = t.leans.filter(l => l.kind === 'Type');
@@ -97,9 +113,9 @@ describe('D-1182: the relic leans to one of the crafting skill\'s subtypes (D-11
       expect(SUBTYPE_TYPE[ty[0]!.subtype!]).toBe(ty[0]!.name);
       seen.add(ty[0]!.subtype!);
     }
-    expect([...seen].sort()).toEqual(['Material', 'Tool']); // one of the two, at random
-    expect(craftPlan(s).subtypes).toEqual(['Material', 'Tool']);
-    expect(craftLines(s).join('\n')).toContain('one of Material / Tool (its Type follows)');
+    expect([...seen].sort()).toEqual(['Material', 'Storage', 'Tool']); // one of the three, at random
+    expect(craftPlan(s).subtypes).toEqual(['Material', 'Tool', 'Storage']);
+    expect(craftLines(s).join('\n')).toContain('one of Material / Tool / Storage (its Type follows)');
   });
 
   it('a hit subtype lean names the relic\'s subtype and Type, with the AI off; the relic call is given it as its one kind', () => {
@@ -110,38 +126,44 @@ describe('D-1182: the relic leans to one of the crafting skill\'s subtypes (D-11
     expect(r.subtype).toBe('Material');
     expect(r.name.endsWith('Material')).toBe(true);
     expect((s.ai.requests.find(q => q.id === `relic:${r.id}`) as RelicReq).kinds).toEqual(['material']);
+    // a two-word subtype, written in full, lower-cased for the call
+    const w = newRelic(s, 2, 0, '', [{ group: 'Trait', kind: 'Type', name: 'Metalwork', subtype: 'Melee Weapon', strength: 'guaranteed' }], [], { by: 'm1', name: 'Ilse Varn', skill: 'Melee' });
+    expect(w).toMatchObject({ type: 'Metalwork', subtype: 'Melee Weapon' });
+    expect((s.ai.requests.find(q => q.id === `relic:${w.id}`) as RelicReq).kinds).toEqual(['melee weapon']);
     // a missed lean: the Type and subtype are dealt as any relic's, and the call picks among its Type's
     const o = newRelic(s, 2, 0, '', [{ ...lean, strength: 'maybe' }], [], { by: 'm1', name: 'Ilse Varn', skill: 'Mining' });
     if (!o.leans![0]!.hit) expect((s.ai.requests.find(q => q.id === `relic:${o.id}`) as RelicReq).kinds).toEqual(RELIC_SUBTYPES[o.type].map(x => x.toLowerCase()));
   });
 
-  it('the Type notice names one of the skill\'s Types only and narrows the subtype lean to that Type\'s (Cooking: Metalwork is Cookware or Tableware)', () => {
-    const c = craft(8, { Cooking: 9 });
+  it('the Type notice names one of the skill\'s Types only and narrows the subtype lean to that Type\'s (Smithing: Clothing is Boots or Gloves)', () => {
+    const c = craft(8, { Smithing: 9 });
     c.s.base.buildings[RELIQUARY]!.nodes[TYPE_NOTICE] = 1;
     const offered = choices(c.s).filter(x => x.cmd.t === 'relicNotice' && x.cmd.notice === 'type').map(x => (x.cmd as { value: string }).value);
-    expect(offered.sort()).toEqual(['Baubles', 'Literature', 'Metalwork']);
-    expect(step(c.s, { t: 'relicNotice', notice: 'type', value: 'Artwork' }).events.some(e => e.t === 'error')).toBe(true);
-    const x = send(c.s, { t: 'relicNotice', notice: 'type', value: 'Metalwork' }).s;
+    expect(offered.sort()).toEqual(['Artwork', 'Clothing', 'Metalwork']);
+    expect(step(c.s, { t: 'relicNotice', notice: 'type', value: 'Literature' }).events.some(e => e.t === 'error')).toBe(true);
+    const x = send(c.s, { t: 'relicNotice', notice: 'type', value: 'Clothing' }).s;
     const seen = new Set<string>();
-    for (let i = 0; i < 40; i++) { const l = reliquaryTicket(x)!.leans.find(v => v.kind === 'Type')!; expect(l).toMatchObject({ name: 'Metalwork', strength: 'likely' }); seen.add(l.subtype!); }
-    expect([...seen].sort()).toEqual(['Cookware', 'Tableware']);
-    expect(craftPlan(x)).toMatchObject({ named: 'Metalwork', lapsed: null, subtypes: ['Cookware', 'Tableware'] });
-    // a one-Type skill has nothing to pick
-    const sm = craft(9, { Smithing: 9 });
-    sm.s.base.buildings[RELIQUARY]!.nodes[TYPE_NOTICE] = 1;
-    expect(choices(sm.s).some(v => v.cmd.t === 'relicNotice' && v.cmd.notice === 'type' && v.cmd.value)).toBe(false);
+    for (let i = 0; i < 40; i++) { const l = reliquaryTicket(x)!.leans.find(v => v.kind === 'Type')!; expect(l).toMatchObject({ name: 'Clothing', strength: 'likely' }); seen.add(l.subtype!); }
+    expect([...seen].sort()).toEqual(['Boots', 'Gloves']);
+    expect(craftPlan(x)).toMatchObject({ named: 'Clothing', lapsed: null, subtypes: ['Boots', 'Gloves'] });
+    // the designer's own example (point 724): Leadership picks between its Map, Tapestry and Accessory's Types only
+    const ld = craft(9, { Leadership: 9 });
+    ld.s.base.buildings[RELIQUARY]!.nodes[TYPE_NOTICE] = 1;
+    const picks = choices(ld.s).filter(v => v.cmd.t === 'relicNotice' && v.cmd.notice === 'type').map(v => (v.cmd as { value: string }).value);
+    expect(picks.sort()).toEqual(['Artwork', 'Clothing', 'Literature']);
+    for (const t of ['Metalwork', 'Furniture', 'Baubles']) expect(step(ld.s, { t: 'relicNotice', notice: 'type', value: t }).events.some(e => e.t === 'error'), t).toBe(true);
   });
 
   it('a named Type the new crafting skill does not cover lapses: the card says so and the skill\'s own leans apply', () => {
     const c = craft(10, { Cooking: 9 });
     c.s.base.buildings[RELIQUARY]!.nodes[TYPE_NOTICE] = 1;
-    const x = send(c.s, { t: 'relicNotice', notice: 'type', value: 'Literature' }).s;
+    const x = send(c.s, { t: 'relicNotice', notice: 'type', value: 'Metalwork' }).s;
     const m = x.roster.mercs.at(-1)!;
-    m.skills = { Melee: { star: 3, level: 12, xp: 0 } } as Merc['skills']; // the crafter now crafts at Melee
-    expect(craftPlan(x)).toMatchObject({ named: null, lapsed: 'Literature', subtypes: ['Weapon', 'Shield', 'Gear'] });
-    expect(craftLines(x).join('\n')).toContain('Type notice: Literature: not this crafter\'s');
-    expect(noticeLines(x).join('\n')).toContain('Literature: not this crafter\'s');
-    for (let i = 0; i < 20; i++) expect(['Weapon', 'Shield', 'Gear']).toContain(reliquaryTicket(x)!.leans.find(v => v.kind === 'Type')!.subtype);
+    m.skills = { Leadership: { star: 3, level: 12, xp: 0 } } as Merc['skills']; // the crafter now crafts at Leadership (no Metalwork)
+    expect(craftPlan(x)).toMatchObject({ named: null, lapsed: 'Metalwork', subtypes: ['Map', 'Tapestry', 'Accessory'] });
+    expect(craftLines(x).join('\n')).toContain('Type notice: Metalwork: not this crafter\'s');
+    expect(noticeLines(x).join('\n')).toContain('Metalwork: not this crafter\'s');
+    for (let i = 0; i < 20; i++) expect(['Map', 'Tapestry', 'Accessory']).toContain(reliquaryTicket(x)!.leans.find(v => v.kind === 'Type')!.subtype);
   });
 });
 

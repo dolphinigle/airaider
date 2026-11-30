@@ -253,27 +253,31 @@ export const FOUND_GROUPS = ['Element', 'Style', 'Attribute'] as const;
 /** Each quality group's values (D-0299, D-0427). */
 export const QUALITY_VALUES: Record<QualityGroup, readonly string[]> = { Skill: RELIC_SKILLS, Element: ELEMENTS, Style: STYLES, Attribute: ATTRS };
 /** D-1178 (D-1103 points 696-698, the designer's subtypes): flavour only, as a merc's combat style; the AI writing a relic picks one,
- *  with the AI off the engine deals one (hashed). No rule reads a subtype: a unit's wanted Type reads the Type (D-1179). */
-export const RELIC_SUBTYPES: Record<RelicType, readonly string[]> = {
-  Furniture: ['Chair', 'Bed', 'Storage', 'Table', 'Lighting'],
-  Clothing: ['Cloak', 'Coat', 'Robe', 'Hat', 'Boots', 'Gloves', 'Clothes', 'Accessory'],
-  Metalwork: ['Weapon', 'Armour', 'Shield', 'Restraints', 'Tool', 'Cookware', 'Tableware', 'Gear', 'Ammunition', 'Machinery'], // D-1182 (D-1103 point 723): Gear (whetstones, oils, straps, belts), Ammunition (arrows, bolts, quivers), Machinery (clockwork, crossbow works)
-  Baubles: ['Valuables', 'Trinkets', 'Ingredient', 'Potion', 'Loot', 'Curio', 'Material'],
-  Literature: ['Tome', 'Scroll', 'Map', 'Book', 'Journal', 'Recipes'],
+ *  with the AI off the engine deals one (hashed). A unit's wanted Type reads the Type (D-1179); only the Artisan's lean reads a subtype (D-1182). */
+export const RELIC_SUBTYPES: Record<RelicType, readonly string[]> = { // D-1183 (D-1103 point 727): the designer's final table
+  Furniture: ['Chair', 'Table', 'Storage', 'Bed', 'Lighting'],
+  Clothing: ['Cape', 'Hat', 'Boots', 'Gloves', 'Clothes', 'Accessory'],
+  Metalwork: ['Melee Weapon', 'Ranged Weapon', 'Firearm', 'Armour', 'Restraints', 'Tool', 'Tableware', 'Contraption'],
+  Baubles: ['Valuables', 'Curio', 'Ingredient', 'Potion', 'Material'],
+  Literature: ['Scroll', 'Map', 'Book', 'Journal', 'Recipes'],
   Artwork: ['Painting', 'Statue', 'Tapestry', 'Instruments', 'Trophy'],
 };
-/** D-1182 (D-1103 point 723, the designer's table; was D-1181's SKILL_TYPE_LEANS): the subtypes a crafting skill leans its relic to, at
- *  Likely (one picked at random); the subtype decides the Type (each subtype belongs to one Type, SUBTYPE_TYPE). The Reliquary's Type
- *  notice narrows the pick to the subtypes of one of these Types (point 724). Mining's Material is point 720's "(its from Miners)". */
+/** D-1183 (D-1103 points 725-727, the designer's final table; was D-1182's, and D-1181's SKILL_TYPE_LEANS before): the subtypes a skill
+ *  MAKES, which an Artisan at that skill leans its relic to at Likely (one picked at random); the subtype decides the Type (each subtype
+ *  belongs to one Type, SUBTYPE_TYPE); every skill covers three Types or more. The Reliquary's Type notice narrows the pick to the
+ *  subtypes of one of these Types (point 724). */
 export const SKILL_SUBTYPE_LEANS: Record<SkillName, readonly string[]> = {
-  Melee: ['Weapon', 'Shield', 'Gear'], Ranged: ['Weapon', 'Ammunition', 'Machinery'], Smithing: ['Weapon', 'Armour', 'Tool'],
-  Intimidation: ['Restraints', 'Weapon'], Mining: ['Material', 'Tool'], Cooking: ['Cookware', 'Tableware', 'Recipes', 'Ingredient'],
-  Alchemy: ['Potion', 'Ingredient'], Doctor: ['Potion', 'Journal', 'Book'], Nature: ['Ingredient', 'Curio'], Magic: ['Tome', 'Scroll', 'Curio'],
-  Spirit: ['Trinkets', 'Curio', 'Statue'], Lore: ['Book', 'Tome', 'Journal'], Crafting: ['Chair', 'Table', 'Storage', 'Bed', 'Lighting'],
-  Tailoring: ['Cloak', 'Coat', 'Robe', 'Hat', 'Clothes'], Artistry: ['Painting', 'Statue', 'Tapestry', 'Instruments'],
-  'Animal Handling': ['Restraints', 'Trophy'], Survival: ['Trophy', 'Ingredient', 'Loot'], Athletics: ['Boots', 'Gear', 'Trophy'],
-  Leadership: ['Map', 'Tapestry'], Negotiation: ['Valuables', 'Accessory'],
-  Roguery: ['Loot', 'Valuables', 'Map'], // D-1103 point 723: Claude's proposed row, which the designer's edits left as it was (a thief's take, a stolen map)
+  Melee: ['Melee Weapon', 'Journal', 'Curio'], Ranged: ['Firearm', 'Ranged Weapon', 'Trophy', 'Cape'],
+  Smithing: ['Melee Weapon', 'Firearm', 'Armour', 'Tool', 'Restraints', 'Statue', 'Boots', 'Gloves'],
+  Intimidation: ['Restraints', 'Accessory', 'Table'], Mining: ['Material', 'Tool', 'Storage'], Cooking: ['Tableware', 'Ingredient', 'Recipes'],
+  Alchemy: ['Lighting', 'Potion', 'Material', 'Recipes'], Doctor: ['Tool', 'Potion', 'Journal', 'Book'], Nature: ['Hat', 'Ingredient', 'Tapestry'],
+  Magic: ['Lighting', 'Book', 'Scroll', 'Clothes', 'Hat', 'Accessory'], Spirit: ['Accessory', 'Curio', 'Statue'],
+  Lore: ['Book', 'Journal', 'Scroll', 'Painting', 'Curio'],
+  Crafting: ['Tool', 'Tableware', 'Contraption', 'Ranged Weapon', 'Chair', 'Table', 'Storage', 'Bed', 'Instruments'],
+  Tailoring: ['Cape', 'Hat', 'Clothes', 'Gloves', 'Boots', 'Tapestry', 'Bed'], Artistry: ['Painting', 'Statue', 'Instruments', 'Book', 'Accessory'],
+  'Animal Handling': ['Restraints', 'Ingredient', 'Accessory'], Survival: ['Contraption', 'Ingredient', 'Material', 'Trophy'],
+  Athletics: ['Material', 'Melee Weapon', 'Chair'], Leadership: ['Map', 'Tapestry', 'Accessory'],
+  Negotiation: ['Valuables', 'Curio', 'Journal', 'Scroll', 'Painting'], Roguery: ['Contraption', 'Map', 'Valuables', 'Curio'],
 };
 /** D-1182: the Type each subtype belongs to (RELIC_SUBTYPES read the other way). */
 export const SUBTYPE_TYPE: Record<string, RelicType> = Object.fromEntries((Object.entries(RELIC_SUBTYPES) as [RelicType, readonly string[]][]).flatMap(([t, xs]) => xs.map(x => [x, t])));

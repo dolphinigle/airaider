@@ -97,7 +97,7 @@ export function craftLeans(r: RngState, k: SkillName, notices: readonly Lean[], 
  *  is given it as its one kind (the AI may pick another subtype only when none is fixed). */
 export const leanedSubtype = (x: Pick<Relic, 'leans' | 'subtype' | 'type'>): string | undefined =>
   (x.leans ?? []).find(l => l.kind === 'Type' && l.hit && l.subtype && l.subtype === x.subtype && l.name === x.type)?.subtype;
-/** A subtype lean in words: "one of Weapon / Shield / Gear". */
+/** A subtype lean in words: "one of Melee Weapon / Journal / Curio". */
 export const subtypesText = (xs: readonly string[]): string => (xs.length > 1 ? `one of ${xs.join(' / ')}` : xs[0] ?? 'none');
 
 /** D-1181 (point 717): the material slot opens at the Reliquary's bought tier 2 (P.relic.materialTier). */
@@ -197,7 +197,7 @@ export function craftPlan(s: GameState): CraftPlan {
     leans: [...notices, ...craft.filter(l => !notices.some(g => leanKind(g) === leanKind(l)))], carry: material ? materialOf(material) : null,
   };
 }
-/** The subtype lean in words for both UIs: "◉ Likely one of Weapon / Shield / Gear (its Type follows)"; '' with no crafter. */
+/** The subtype lean in words for both UIs: "◉ Likely one of Melee Weapon / Journal / Curio (its Type follows)"; '' with no crafter. */
 export const subtypeLeanText = (p: Pick<CraftPlan, 'subtypes'>): string => (p.subtypes.length ? `◉ Likely ${subtypesText(p.subtypes)} (its Type follows)` : '');
 
 /** Why the Artisan crafts at its skill, in words: "its best skill" or "the Skill notice's". */

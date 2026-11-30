@@ -261,7 +261,7 @@ function NoticeRow({ what, now, list, send, stop, icon, cs }: { what: string; no
 /**
  * D-1181 (D-1103 points 716-718): the Reliquary's craft. The Artisan's face, the skill it crafts at (its best, or the Skill notice's) and
  * that level; the leans the next relic will carry as chips, and (D-1182, D-1103 points 723-724) the subtypes it leans to, each with its
- * Type's picture ("leans: Weapon / Shield / Gear"; a Type notice the skill does not cover written as lapsed); and, from
+ * Type's picture ("leans: Melee Weapon / Journal / Curio"; a Type notice the skill does not cover written as lapsed); and, from
  * tier 2, the material slot: the relic in it (Type, stars, Value) with Change (a popover of the stock's rmt choices) and Empty (rmtx).
  */
 function ArtisanPanel({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
