@@ -10,7 +10,7 @@ import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS, SUBTYPE_TYPE, raceLabel } from '../../engine/data';
-import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, YARD, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText, RELIQUARY, noticeLines, relicMenuOpen
+import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText, RELIQUARY, noticeLines, relicMenuOpen
 } from '../../engine/index';
 import { focusResearch } from '../researchView';
 import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
@@ -18,7 +18,6 @@ import { ChoiceBtn, Face } from '../ui';
 import { LeanChips, StarRow, ValueChip } from '../icons';
 import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, Panel, Pips, Popover, PortraitCard, ScreenHead, Slot, Toggle, num, signed, tip } from '../kit';
 import { JobSlots } from './JobSlots';
-import { WardPanel } from './Ward';
 import { CropCards, TileGrid } from './Tiles';
 import { GoodIcon } from '../GoodIcon';
 import { PlaceBuys, Rest, UnitRelic, unitOf, walkToRelics } from './parts';
@@ -493,7 +492,6 @@ export function Building({ s, cs, send, act, aiOn }: ScreenProps) {
         {name === RELIQUARY && <RelicNotices s={s} cs={cs} send={send} />}
         {name === RELIQUARY && relicMenuOpen(s) && <Panel className="bs-office" testid="reliquary-menu"><p className="note">🏺 The Relic menu is open: give each unit one relic there.</p><button type="button" className="btn small go" data-testid="reliquary-to-menu" onClick={() => walkMenu(cs, act)}>🏺 Relic menu ▸</button></Panel>}
         <Captives s={s} name={name} cs={cs} send={send} />
-        {name === YARD && <WardPanel s={s} cs={cs} send={send} />}
         {name === TORTURE && (() => { const h = controlView(s); return <Panel className="bs-office" testid="control"><p className={h.share < 1 ? 'warnline' : 'note'}>🔗 {h.text}</p><p className="note">Control is {P.captives.controlPerWp} × the Thrall masters&apos; work here (their skill, this building&apos;s effectiveness and its switched-on goods). Each thrall&apos;s Defiance grows with its level; short of Control, every thrall&apos;s Terror falls in proportion.</p></Panel>; })()}
         {name === OFFICE && <Panel className="bs-office" testid="office-tiers">{officeLines(s).map(l => <p key={l} className="note">📜 {l}</p>)}</Panel>}
       </div>

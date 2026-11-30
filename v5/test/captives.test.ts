@@ -208,7 +208,8 @@ describe('D-0428: the text UI', () => {
     const ids = choices(s).map(x => x.id);
     expect(new Set(ids).size).toBe(ids.length);
     for (const p of ['pn', 'sell']) expect(ids.some(i => i.startsWith(p))).toBe(true);
-    expect(text0(s)).toMatch(/Interrogation Room: not bought/); // D-0857: the Warden's pair opens with its upgrade
+    expect(ids).toContain(`pp${idNum(c.id)}t${idNum(s.roster.mercs[0]!.id)}k0l4th`); // D-1188: the conversion is a Pit lesson, no upgrade
+    expect(text0(s)).toMatch(/Make a captive a thrall or a merc here/);
     const text = renderScreen(s, choices(s));
     expect(text).toMatch(/Pens 1\/4/);
     expect(text).toContain(`${c.name}`);

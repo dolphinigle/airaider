@@ -11,7 +11,7 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { err, findMerc, idNum, tally } from '../util';
 import { power, restOfRun } from '../fight';
-import { dealtStar, downText, captiveMarketTicket, reliquaryLookFor, reliquaryTicket, lookFor, isLocked, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, sellables, sellThing } from '../roster';
+import { dealtStar, downText, captiveMarketTicket, reliquaryLookFor, reliquaryTicket, lookFor, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, sellables, sellThing } from '../roster';
 import { CAPTIVE_MARKET, RELIQUARY, awayCost, buildingOutput, buyGoods, buyWhy, resting, stallCost, stallGoods, stallUnit } from '../base';
 import { starText } from '../text';
 import { isLoaned } from '../contracts/read';
@@ -81,7 +81,7 @@ export function newQuestState(): QuestState {
 
 const mercNo = (s: GameState, id: string): number => s.roster.mercs.findIndex(m => m.id === id) + 1;
 /** Mercs free to go (D-0299: thralls never quest; D-0308: a merc with no battle skill may go, for checks). */
-const goers = (s: GameState) => s.roster.mercs.filter(m => !isLoaned(s, m.id) && !isLocked(s, m.id)); // a merc on a Merc loan (D-0405) is away already; D-0859: a locked Warden stays home
+const goers = (s: GameState) => s.roster.mercs.filter(m => !isLoaned(s, m.id)); // a merc on a Merc loan (D-0405) is away already
 /** Auto-pick's order (fillSquad, shownSquad): Patients last (playtest round 6: Fill sent a hurt merc off its Infirmary bed), then the strongest by Power, then the fewest injuries. */
 const autoOrder = (s: GameState, ms: GameState['roster']['mercs']) => {
   const rest = (id: string): number => (resting(s, id) ? 1 : 0);

@@ -23,7 +23,7 @@ import { chance, pick, shuffle } from '../rng';
 import { err, idNum, newId, tally } from '../util';
 import { activeNodes, buildingEff } from '../base';
 import { TARGET_KINDS } from '../quest/board';
-import { OBEDIENCE, baseLevel, captivePrice, goneCard, isLocked, lessonWeeksAt, pensOpen, pickRace, skillXpTo } from '../roster';
+import { OBEDIENCE, baseLevel, captivePrice, goneCard, lessonWeeksAt, pensOpen, pickRace, skillXpTo } from '../roster';
 import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
 import { goldShare } from '../loot/table';
 import { clientOf } from './index';
@@ -87,9 +87,9 @@ export const requestBudget = (s: GameState, d: RequestDifficulty, askXp: number)
 
 /** Does a captive hold a request's trait? */
 const holdsTrait = (c: Merc, t: CaptiveRequest['trait']): boolean => !t || c.traits.some(x => x.name === t.value && (t.kind === 'trait' || x.kind === t.kind));
-/** The captives in the pens that fill a request now: every asked skill at its level, the trait, not locked by the Warden (D-0859). */
+/** The captives in the pens that fill a request now: every asked skill at its level, the trait. */
 export const requestMatches = (s: GameState, r: BrokerRequest): Merc[] =>
-  (s.roster.pens ?? []).filter(c => !isLocked(s, c.id) && holdsTrait(c, r.trait) && r.asks.every(a => baseLevel(c, a.skill) >= a.level));
+  (s.roster.pens ?? []).filter(c => holdsTrait(c, r.trait) && r.asks.every(a => baseLevel(c, a.skill) >= a.level));
 /** The captives that hold every asked skill and the trait but sit below a level: trained at the Pit, they fill it. */
 export const requestNear = (s: GameState, r: BrokerRequest): Merc[] =>
   (s.roster.pens ?? []).filter(c => holdsTrait(c, r.trait) && r.asks.every(a => baseLevel(c, a.skill) > 0) && r.asks.some(a => baseLevel(c, a.skill) < a.level));

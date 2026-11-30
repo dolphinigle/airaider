@@ -74,7 +74,7 @@ Click Prestige in the top bar during planning, or open Prestige from Base. The m
 | Section | Tree |
 |---|---|
 | Morale | Dormitory ✓ → Mess Hall, Tavern, Bathhouse, Laundry, Infirmary, Common Room (the six needs, in any order) |
-| Captives | Prison (thrall cells, the pens) → Torture Chamber (Control) → Captive Yard (Wellbeing, the Warden); Thrall Mess, Discipline Yard, Training Pit under the Prison (D-0428, D-1063) |
+| Captives | Prison (thrall cells, the pens) → Torture Chamber (Control) → Captive Yard (Wellbeing); Thrall Mess, Discipline Yard, Training Pit under the Prison (D-0428, D-1063) |
 | Production | Farm ✓ → Tailor, Kitchen (→ Shrine), Pasture, Alchemy Lab (D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory) |
 | Production | Work Yard ✓ → Hunter's Lodge, Smithy (→ Laboratory), Workshop, Mine |
 | Prestige | Library (unlocked, built first) → Garden, Guild Hall, Museum, Armory, Salon, Zoo, Colosseum |

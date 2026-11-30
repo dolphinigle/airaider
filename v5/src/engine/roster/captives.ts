@@ -3,8 +3,8 @@
 // Morale, wage or needs, and it costs nothing. Its level is its top skill (D-1094 point 33); its Obedience (D-1096) caps its other
 // skills. The pens belong to the Prison (D-1063): P.captives.pens when built, + P.captives.pensPerTier a Prison tier. Captive tickets
 // are dealt only once the pens stand. A captive learns at the Training Pit (base/training.ts, the one lesson rule), sells at the
-// Captive Market at half its price (D-1094 point 13), fills a Broker's Hall request (contracts/broker.ts), or is broken into a thrall
-// or won over into a merc by the Yard's Warden (ward.ts, D-0857). The Warden's choice ids are ward.ts's (bk wo ulk pb); selling is the
+// Captive Market at half its price (D-1094 point 13), fills a Broker's Hall request (contracts/broker.ts), or becomes a thrall or a
+// merc in the Training Pit's Obedience lesson (convert.ts, D-1188). A thrall's way back is convert.ts's `pb`; selling is the
 // quest module's `sell<id number>`. Hook contract as in index.ts: commands get the state step() cloned; nothing here draws from s.rng.
 
 import { P } from '../params';
@@ -14,7 +14,7 @@ import { idNum, round1 } from '../util';
 import { starText } from '../text';
 import { unitTicketValue } from '../loot/table';
 import { OBEDIENCE, heldXp, marketSale, skillXpNeed, unitStar } from './index';
-import { captiveWardNote, wardLines } from './ward';
+import { captiveConvertHint, captiveConvertNote } from './convert';
 
 export const YARD = 'Captive Yard';
 /** D-1063: the pens' building, the Prison (the thralls' cells' too; base/tree's PRISON). */
@@ -59,7 +59,7 @@ export function captiveSkillsText(c: Merc): string {
 
 /** D-0428 (ui-ai.md Pens: "opens its card"): a captive card's status line, both UIs: in the pens, its price, its Obedience. */
 export function captiveStatus(s: GameState, c: Merc): string {
-  return `Captive ${starText(unitStar(c))} in the pens (${PENS}) · Lv ${c.level} · Obedience ${c.obedience?.level ?? 1} · worth ${captivePrice(c)}g (the Captive Market pays ${marketSale(c)}g) · train it at the ${PIT}, fill a Broker's Hall request, sell, break or win it over on Pens.${captiveWardNote(s, c) ? ` ${captiveWardNote(s, c)}.` : ''}`;
+  return `Captive ${starText(unitStar(c))} in the pens (${PENS}) · Lv ${c.level} · Obedience ${c.obedience?.level ?? 1} · worth ${captivePrice(c)}g (the Captive Market pays ${marketSale(c)}g) · train it at the ${PIT}, fill a Broker's Hall request or sell it. ${captiveConvertNote(s, c) ? `${captiveConvertNote(s, c)}.` : captiveConvertHint(s, c)}`;
 }
 
 /** D-0438: the captive Strangers waiting on Unknowns, for the Pens screen ('' when none); with no free pen the screen adds `pensFull`. */
@@ -70,11 +70,11 @@ export function pensWaiting(s: GameState): string {
 /** D-0438: the Roster's line on the captives held ('' when none), both UIs. */
 export function captivesHeld(s: GameState): string {
   const n = s.roster.pens?.length ?? 0;
-  return n ? `${n} captive${n === 1 ? '' : 's'} in the pens (they never work; train, sell, break or win them over on Pens). Thralls are the cells' workers.` : '';
+  return n ? `${n} captive${n === 1 ? '' : 's'} in the pens (they never work; train, sell, or make them thralls or mercs in the Training Pit's Obedience lesson, on Pens). Thralls are the cells' workers.` : '';
 }
 
 /**
- * The pens screen as text (the CLI prints it; the GUI's Pens screen draws the same reads, D-0438): the cap, the Warden's pair, the captive
+ * The pens screen as text (the CLI prints it; the GUI's Pens screen draws the same reads, D-0438): the cap, the captive
  * Strangers waiting, and each captive's stars, Obedience and skills, traits and price. The Pit's lessons and the Broker's Hall's requests
  * are their own modules' lines (base/training, contracts/broker).
  */
@@ -82,8 +82,7 @@ export function pensLines(s: GameState): string[] {
   const ro = s.roster;
   if (!pensOpen(s)) return [`No pens: build the ${PENS} (research it in the Captives tree). Captive Unknowns are found only once the pens stand.`];
   const out = [
-    `Pens ${ro.pens.length}/${penCap(s)} (${PENS} T${s.base.buildings[PENS]!.tier}; +${P.captives.pensPerTier} a tier). Captives cost nothing and never work; train them at the ${PIT} (Obedience first: it caps every other skill), fill a Broker's Hall request, sell at the Captive Market for half their worth, or break into a thrall or win over into a merc at the ${YARD}'s Warden.`,
-    ...wardLines(s),
+    `Pens ${ro.pens.length}/${penCap(s)} (${PENS} T${s.base.buildings[PENS]!.tier}; +${P.captives.pensPerTier} a tier). Captives cost nothing and never work; train them at the ${PIT} (Obedience first: it caps every other skill), fill a Broker's Hall request, sell at the Captive Market for half their worth, or make one a thrall (1 week) or win it over as a merc in the ${PIT}'s Obedience lesson (tick it on the lesson).`,
   ];
   const waiting = pensWaiting(s);
   if (waiting) out.push(waiting, ...(freePens(s) <= 0 ? [pensFull(s)] : []));
@@ -92,7 +91,7 @@ export function pensLines(s: GameState): string[] {
     out.push(`  ${i + 1}. ${c.name} ${starText(unitStar(c))} · Lv ${c.level} · worth ${captivePrice(c)}g (Market ${marketSale(c)}g)`,
       `     skills (BASE levels): ${captiveSkillsText(c)}`,
       `     traits: ${c.traits.map(t => t.name).join(', ')}`,
-      ...(captiveWardNote(s, c) ? [`     ${captiveWardNote(s, c)}`] : []));
+      `     ${captiveConvertNote(s, c) || captiveConvertHint(s, c)}`);
   });
   // D-0857 point 1: the thralls can go back to the pens (pb<n>), free
   if (ro.thralls.length) out.push(`Thralls (${ro.thralls.length}): send one back to the pens for free with a free pen (keeps its skills, traits and Obedience; frees its cell): ${ro.thralls.map(t => `${t.name} Lv ${t.level} [pb${idNum(t.id)}]`).join(', ')}`);

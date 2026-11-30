@@ -52,7 +52,8 @@ One formula for mercs, captives and thralls (§32 (1)). Both buildings work the 
 | Typical lesson | any skill | Obedience (Intimidation) and the asked skill |
 | Toggles | Manuals (parchment), Armed Drills (practice weapons), Steel Drills: kept | Ring Ropes (rope), Cage Fights (cages), Beast Bouts (beasts): kept |
 
-- Trained skills carry when a captive is broken into a thrall or won over into a merc (§32 (8)); Obedience stays on a thrall and goes on a merc.
+- Trained skills carry when a captive is made a thrall or won over into a merc (§32 (8)); Obedience stays on a thrall and goes on a merc.
+- **The Obedience lesson also converts** (D-1188, D-1103 points 775, 776): ticked on a captive's Obedience lesson, **make a thrall** (when the lesson week runs, 1 week) or **win over as a merc** (1 + 6.25 × (1 − the Trainer's work ÷ the captive's Resistance) weeks, the old Warden formula). No upgrade opens it. Detail: [mercs.md](mercs.md) "Captives and thralls".
 - The pillar's size is the Pit's Trainers a week. On the key table it folds into the squad column: up to 3 units on gold-gaining work, on a quest, a lesson or more, each paying about the same per WP (§36a).
 
 ## 4. The Broker's Hall (captive requests)
@@ -123,7 +124,7 @@ Where: `v5/src/engine/roster/index.ts` (the skill XP table `skillXpTo` / `skillX
 Claude's readings in the build (the spec was silent; each the simplest):
 - **Obedience** is stored apart from the skills (`m.obedience`), so no quest check, Job or relic reads it; its star is the unit's star when made (it trains as far as its best skill), Lv 1. It is held only by its Trainer's Intimidation (not by itself, Terror or Morale).
 - **The level** follows the top skill at every gain (`syncLevel`), also when an item adds or annuls a skill; a rise is a `levelUp` event (the GUI's popup), never a click.
-- **Quest skill XP** splits evenly over the skills a merc used (its fights' class, its checks); one that used none puts it on its attack's skill. A Trainer's and the Warden's week give organic XP to the skill they worked.
+- **Quest skill XP** splits evenly over the skills a merc used (its fights' class, its checks); one that used none puts it on its attack's skill. A Trainer's week gives organic XP to the skill it worked.
 - **One trainee a building**: a lesson for a new trainee replaces the building's lessons; one lesson a Trainer. The Trainer Jobs keep a nominal skill for the Job board (the Ground's Leadership, the Pit's Intimidation); with a lesson the Trainer works at the taught skill. The Pit's lessons are set on the Pens.
 - **The Hall's unlock**: researched under the Training Pit (a research node needs its parents researched; D-1178: the "or the Forge" path went with the relic request). It deals captive requests only while the pens stand and it is lit.
 - **The board's mix** (the War Room's ladder one place smaller): two easy at the start; Medium Requests: easy, medium; tier 2: three places (easy, medium, medium); Hard Requests: easy, medium, hard; Nightmare Requests: easy, hard, nightmare. A standing request keeps its place; a place with none of its difficulty gets a new one at the week's start.

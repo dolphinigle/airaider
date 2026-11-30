@@ -32,7 +32,7 @@ export function staffOf(s: GameState, b: BuildingState, ctx: WpCtx, act = active
   const jobs = jobsOf(b.name), wi = jobs.findIndex(j => j.kind === 'worker');
   // present workers in the worker Job (the first `activeSlots` hold the usable slots)
   const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !ctx.gone.has(m.id) && !ctx.taught.has(m.id));
-  const powers = present.map(m => { const j = workJob(s, b.name, jobs[wi]!, m); return workerW(m, j) * (1 + workerMods(m, j, b, s)); }); // the Warden at its order's skill
+  const powers = present.map(m => { const j = workJob(s, b.name, jobs[wi]!, m); return workerW(m, j) * (1 + workerMods(m, j, b, s)); }); // a Trainer at its taught skill
   return { present, powers, raw: powers.reduce((a, x) => a + x, 0) };
 }
 
@@ -125,7 +125,7 @@ export interface WpOpts {
 export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
   const b = s.base.buildings[name];
   if (!b) return { base: 0, eff: 0, wp: 0, work: 0, parts: [] };
-  const act = o.act ?? activeNodes(s, b), jobs = jobsOf(name), hasJob = hasWorkerJob(name); // D-0857: the Yard's Warden is not its output's worker
+  const act = o.act ?? activeNodes(s, b), jobs = jobsOf(name), hasJob = hasWorkerJob(name); // the Captive Yard has no worker
   const st = o.staff ?? staffOf(s, b, o.ctx ?? wpCtx(s), act);
   const tiled = isProduction(name) && hasJob;
   // D-0800: the toggles the stock covers on the work they are charged on (toggleWork); the plan with none running is that work
@@ -156,10 +156,10 @@ const planWorkers = (st: Staff, name: string): PlanWorker[] => {
 };
 
 /** One worker's share of a Job's work points as runHomeWork would count it now, toggles not counted (the Job board's and Building card's preview).
- *  `skill`: read it at this skill instead (D-0857: a Warden's forecast for either order). */
+ *  `skill`: read it at this skill instead (a Trainer's at the skill it teaches with). */
 export function workerWp(s: GameState, m: Merc, building: string, job: number, skill?: SkillName): number {
   const b = s.base.buildings[building], j0 = jobsOf(building)[job];
-  if (!b || !j0 || (j0.kind !== 'worker' && j0.kind !== 'warden')) return 0; // D-0857: the Warden's work, read against its captive
+  if (!b || !j0 || j0.kind !== 'worker') return 0;
   const jw = workJob(s, building, j0, m), j = skill ? { ...jw, skill } : jw, E = 1 + sumMods(buildingModParts(s, b, activeNodes(s, b), 0));
   return workerW(m, j) * (1 + workerMods(m, j, b, s)) * E * b.eff;
 }

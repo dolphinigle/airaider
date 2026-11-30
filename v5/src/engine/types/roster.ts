@@ -189,12 +189,6 @@ export interface Relic {
   made?: RelicMade;        // D-1181: crafted at the Reliquary: "Made by <name>" and "Material: <relic>" (its text is the AI's alone: none with the AI off)
 }
 
-/** D-0857: the Warden's order on the captive in the Captive Yard's Captive place: break it into a thrall (Intimidation) or win it over into a merc (Negotiation). */
-export type WardOrder = 'break' | 'win';
-/** D-0857, D-0859: the Yard's pair at work: the captive in the Captive place (it stays in the pens), its order, the Warden locked with it,
- *  its progress (0 to 1; it converts at 1) and the weeks worked so far. Both stay locked until it converts or the player unlocks (progress lost). */
-export interface Ward { captive: string; order: WardOrder; warden: string; progress: number; weeks: number }
-
 export interface RosterState {
   mercs: Merc[];
   thralls: Merc[];   // D-0428: the shipped captives, in Prison cells
@@ -203,7 +197,6 @@ export interface RosterState {
   hidden?: Record<string, Merc>; // D-0721 part 3: a unit ticket's recruit, rolled before the reveal (its AI calls asked then), by ticket id; never shown
   met: Merc[];             // revealed Strangers waiting for hire / keep / pass (a captive one, captive: true, also sells)
   relics: Relic[];         // every relic owned, held or in the stock
-  ward?: Ward | null;      // D-0857, D-0859: the Captive Yard's Warden and captive locked at work (absent or null: the Captive place is empty)
   fallen: GoneCard[];      // D-1121: every unit that went (merc, thrall, captive from the pens) keeps a card; D-0426: 'hunger', a merc who left over Food, D-0449: 'thirst', over Drink (not deaths)
 }
 
@@ -214,8 +207,6 @@ export type RosterCommand =
   | { t: 'reveal'; ticket: string }                 // Meet / Identify, instant (D-0304); ticket 'all' reveals every Unknown at once
   | { t: 'hire'; unit: string }                     // a met recruit → a free Dormitory room (D-0300)
   | { t: 'keep'; unit: string }                     // D-0428: a met Stranger from a captive ticket → a free pen, as a captive
-  | { t: 'ward'; unit: string; order: WardOrder }   // D-0857, D-0859: seat a captive from the pens in the Yard's Captive place with an order, beside the Warden (locks the pair)
-  | { t: 'unward' }                                 // D-0859: unlock the pair: both are free, the captive's progress goes to 0
   | { t: 'toPens'; unit: string }                   // D-0857 point 1: a thrall back to the pens, free and at once (a free pen)
   | { t: 'pass'; unit: string }                     // let a met Stranger go
   | { t: 'starUp'; unit: string; skill: SkillName }; // D-0308, D-0468, D-0474: raise one held skill of a merc or thrall ½★ for gold and goods (the Library first)
@@ -231,7 +222,8 @@ export type RosterEvent =
   // ref the ticket or the relic). `headline` is the engine's short line ("A 4★ relic!"); the UIs read the thing by `ref` for its
   // name and AI flavor line as they stand now; `detail` what it was when found (the line to show once it is gone)
   | { t: 'find'; at: FindAt; kind: FindKind; star: number; ref: string; headline: string; detail: string; text: string }
-  | { t: 'hire' | 'keep' | 'pass' | 'dismiss' | 'death' | 'leave' | 'enthrall' | 'winOver' | 'toPens'; unit: string; text: string } // D-0426: 'leave', a merc gone over Food; D-0857: 'enthrall' a captive broken into a thrall, 'winOver' won over into a merc, 'toPens' a thrall sent back
+  | { t: 'hire' | 'keep' | 'pass' | 'dismiss' | 'death' | 'leave' | 'toPens'; unit: string; text: string } // D-0426: 'leave', a merc gone over Food; D-0857: 'toPens' a thrall sent back
+  | { t: 'enthrall' | 'winOver'; unit: string; text: string; by?: string } // D-1188: a captive made a thrall or won over into a merc in the Training Pit's Obedience lesson; `by` its Trainer
   | { t: 'injury'; unit: string; injury: string; healed?: boolean; fee?: number; short?: number; text: string } // D-0662: a heal's treatment fee; `short`: ready to heal, the fee unpaid (healed false)
   | { t: 'wage'; amount: number; gold: number; text: string }
   | { t: 'skillUp'; unit: string; skill: string; level: number; text: string }

@@ -7,7 +7,7 @@ import { P } from '../params';
 import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, RELIC_SKILLS, RELIC_TYPES, RESEARCH, RESEARCH_NODES, parentsMet, type RelicType } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Wp } from '../types';
 import { seedRng } from '../rng';
-import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, isLocked, PIT, effLevel, effLevelText, minStar, timesText, marketPrice, materialOpen, relicForLine, relicFor, relicsFor, reliquaryMaterial, skillNoticeOpen, typeNoticeOpen, sellables, valueText, craftSkill, craftTypes, craftOptions, subtypesText } from '../roster';
+import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, PIT, effLevel, effLevelText, minStar, timesText, marketPrice, materialOpen, relicForLine, relicFor, relicsFor, reliquaryMaterial, skillNoticeOpen, typeNoticeOpen, sellables, valueText, craftSkill, craftTypes, craftOptions, subtypesText } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -17,7 +17,7 @@ import {
   workJob, workerMods, workerW,
 } from './rules';
 import { bark } from '../quest/dialogue';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, RELIQUARY, WARD_NODE, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isHousing, isPrestigeBuilding, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isHousing, isPrestigeBuilding, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
@@ -390,7 +390,7 @@ const jobLabel = (s: GameState, m: Merc, b: string, k: number): string => {
  */
 export function jobOutput(s: GameState, unit: string, building: string, job: number): number {
   const b = s.base.buildings[building], j = JOBS[building]?.[job], m = findUnit(s, unit);
-  if (!b || !j || !m || (j.kind !== 'worker' && j.kind !== 'warden')) return 0;
+  if (!b || !j || !m || j.kind !== 'worker') return 0;
   return round1(workerWp(s, m, building, job));
 }
 
@@ -413,7 +413,7 @@ function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNo
       return skips.length ? `the other tiles skip (${skips.join(', ')}): buy a tile or repaint` : 'no tile left for it: buy a tile';
     };
     const unusedText = (w: Wp | null): string => { const u = unused(w); return u > 0.05 ? `; ${u} WP of its work unused, ${why(w!)}` : ''; };
-    units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id) && !((b.name === TRAINING || b.name === PIT) && lessonsFor(s, m.id).some(l => l.building === b.name)) && !isLocked(s, m.id)).sort((x, y) => skillOf(s, y, b.name, k) - skillOf(s, x, b.name, k)) // D-0859: a locked Warden stays
+    units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id) && !((b.name === TRAINING || b.name === PIT) && lessonsFor(s, m.id).some(l => l.building === b.name))).sort((x, y) => skillOf(s, y, b.name, k) - skillOf(s, x, b.name, k)) // D-0859: a locked Warden stays
       .forEach(m => { const w = sim(m); out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}${unusedText(w)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k }, preview: { level: round1(skillOf(s, m, b.name, k)), wp: jobOutput(s, m.id, b.name, k), from: now, to: after(w), ...(unused(w) > 0.05 ? { unused: unused(w), unusedWhy: why(w!) } : {}) } }); });
   });
   return out;
@@ -427,7 +427,7 @@ const numbered = (cs: Choice[], prefix: string): Choice[] => cs.map((c, i) => ({
 const unitNo = (s: GameState, m: Merc): string => (m.thrall ? `th${s.roster.thralls.indexOf(m) + 1}` : `${s.roster.mercs.indexOf(m) + 1}`);
 const buildingNo = (s: GameState, name: string): number => Object.values(s.base.buildings).sort((x, y) => x.pos - y.pos).findIndex(b => b.name === name) + 1;
 function unassignFor(s: GameState, bs: BuildingState[]): Choice[] {
-  return bs.flatMap(b => b.jobs.flatMap((j, k) => j.workers.filter(id => !isLocked(s, id)).map(id => { // D-0859: a locked Warden is freed by the unlock, not here
+  return bs.flatMap(b => b.jobs.flatMap((j, k) => j.workers.map(id => {
     const m = findUnit(s, id);
     return { id: m ? `un${unitNo(s, m)}` : `un${id}`, label: `Unassign ${m?.name ?? id} from ${JOBS[b.name]![k]!.name} @ ${b.name}`, group: 'jobs', cmd: { t: 'unassign', unit: id } } as Choice;
   })));
@@ -632,7 +632,7 @@ export function makeBuilding(name: string, pos: number): BuildingState {
   const rooms = name === 'Dormitory' ? P.base.dormRooms[0]! : name === 'Prison' ? P.base.cells[0]! : 0;
   return {
     // D-0760, D-1016: a Morale building's worker place is not there until its place upgrade (the Market's Trader until its tier)
-    name, tier: 1, nodes: {}, jobs: (JOBS[name] ?? []).map((j, k) => ({ slots: (j.kind === 'worker' && placeTier(name) > 1) || j.kind === 'patient' || j.kind === 'warden' ? 0 : baseSlots(name, k), workers: [] })), toggles: {}, // D-0799: no Patient bed before its upgrade; D-0857: no Warden before the Interrogation Room
+    name, tier: 1, nodes: {}, jobs: (JOBS[name] ?? []).map((j, k) => ({ slots: (j.kind === 'worker' && placeTier(name) > 1) || j.kind === 'patient' ? 0 : baseSlots(name, k), workers: [] })), toggles: {}, // D-0799: no Patient bed before its upgrade; D-0857: no Warden before the Interrogation Room
     tiles: startTiles(name),
     rooms: Array.from({ length: rooms }, (_, i) => ({ variant: i % 4, occupant: null })), theme: null, eff: 1, pos,
   };
@@ -715,7 +715,6 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (n.kind === 'toggle') b.toggles[n.id] = true;
       if (n.id === PLACE_NODE) jobsOf(b.name).forEach((j, k) => { if (j.kind === 'worker') b.jobs[k]!.slots += baseSlots(b.name, k); }); // D-1016: the worker place
       if (n.id === BEDS_NODE) jobsOf(b.name).forEach((j, k) => { if (j.kind === 'patient') b.jobs[k]!.slots += baseSlots(b.name, k); }); // D-0799: the first bed
-      if (n.id === WARD_NODE) jobsOf(b.name).forEach((j, k) => { if (j.kind === 'warden') b.jobs[k]!.slots += baseSlots(b.name, k); }); // D-0857: the Warden's place
       tally(s, 'upgrade');
       ev.push({ t: 'upgraded', building: b.name, node: n.id, text: `${b.name}: bought ${lbl} (${costText(st.cost)}).` });
       applyEff(s);

@@ -110,7 +110,7 @@ Claude's readings in the build (the spec was silent; each the simplest):
 - **The Warehouse combine** takes no Craftsmanship and no traits: the Type of one of the two, the value between theirs, 2-4 qualities from their pool.
 - **The War Room's reward targeting** never names a relic (a rare find, D-0426 item 4).
 - **E-0398's curios that held a 'material'** hold a relic now (`port-locations.mjs` maps the word).
-- **The Warden's Resistance** keeps the old Forge need table's written method; its two inputs (the Forge's tier-step and upgrade mods, 0.05 and 0.25) are frozen as `OLD_FORGE_MODS` in the paper's tunables.
+- **A captive's Resistance** (D-1188: won over in the Training Pit's Obedience lesson, was the Warden's) keeps the old Forge need table's written method; its two inputs (the Forge's tier-step and upgrade mods, 0.05 and 0.25) are frozen as `OLD_FORGE_MODS` in the paper's tunables.
 - **The paper's relic supply**: the relic row is fitted to the relic slots' anchors as before, now counted from T1; a relic keeps its ticket's whole value (`D.relicValue`: no pick cut, no Forge upgrades).
 
 ## Built (2026-11-29, D-1179)

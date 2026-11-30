@@ -48,13 +48,13 @@ describe('D-1063: the buildings', () => {
     expect(s.base.buildings.Prison.rooms.length).toBe(P.base.cells[0]);
     expect(JOBS.Prison).toEqual([]);
   });
-  it('the thralls\' need buildings: the Thrall Mess and the Discipline Yard have no Job; the Captive Yard only its Warden', () => {
+  it('the thralls\' need buildings: the Thrall Mess and the Discipline Yard have no Job; the Captive Yard none either (D-1188: its Warden went)', () => {
     expect(DREADS).toEqual(['ThrallFood', 'Discipline', 'Wellbeing']);
     expect([NEED_BUILDING.ThrallFood, NEED_BUILDING.Discipline, NEED_BUILDING.Wellbeing]).toEqual(['Thrall Mess', 'Discipline Yard', 'Captive Yard']);
     expect(needName('ThrallFood')).toBe('Food');
     expect(JOBS['Thrall Mess']).toEqual([]);
     expect(JOBS['Discipline Yard']).toEqual([]);
-    expect(JOBS['Captive Yard']!.map(j => j.kind)).toEqual(['warden']);
+    expect(JOBS['Captive Yard']).toEqual([]); // D-1188: the Warden went to the Training Pit's Obedience lesson
   });
   it('research: Prison, then the Torture Chamber, then the Captive Yard; the Mess, the Discipline Yard and the Pit under the Prison', () => {
     expect(RESEARCH_NODES.Prison!.parents).toEqual([]);

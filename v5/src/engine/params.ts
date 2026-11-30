@@ -108,7 +108,7 @@ export const P = {
     },
   },
 
-  // ------------------------------------------------------------ captives in the pens, thralls and mercs by the Warden (D-0428, D-0857; design/mercs.md "Captives", training.md; every number a placeholder for the balancer, BT-011)
+  // ------------------------------------------------------------ captives in the pens, thralls and mercs made in the Training Pit (D-0428, D-0857, D-1188; design/mercs.md "Captives", training.md; every number a placeholder for the balancer, BT-011)
   captives: {
     pens: 4,                 // D-0428 sketch (D-0404 item 2): 4 pens when the Prison is built (D-1063: the pens moved there from the Yard) ...
     pensPerTier: 4,          //   ... + 4 a Prison tier above 1
@@ -123,12 +123,13 @@ export const P = {
     // D-1063: a thrall's Defiance by its EARNED level (index L; 0 unused): the key table's Merc WP, base x (1 + the row's Effectiveness).
     // Placeholder (base 1 + 0.5 (L - 1), E linear on 1:0 2:0 6:0.1 11:0.5 16:1.2 21:2.5); the balance pass writes it (tools/balance-apply.mjs)
     defiance: [0, 1, 1.5, 2.05, 2.63, 3.22, 3.85, 4.72, 5.67, 6.7, 7.81, 9, 10.66, 12.46, 14.4, 16.48, 18.7, 22.14, 25.84, 29.8, 34.02, 38.5], // balance-numbers.md "morale": a thrall's Defiance by its earned level = the key table's Merc WP, base x (1 + the row's Effectiveness) (D-1063; index 0 unused)
-    // D-0857, D-0859: the Captive Yard's Warden breaks a captive into a thrall or wins it over into a merc; no gold fee. Its Resistance is
-    // this table by the captive's unit star (a half star midway; the old Forge need table, kept when the Forge went, D-1178); the balancer's numbers
+    // D-1188 (D-1103 points 775, 776; was the Captive Yard's Warden, D-0857): a captive's Obedience lesson at the Training Pit makes it a thrall
+    // (that lesson week) or wins it over into a merc over the weeks below; no gold fee, no upgrade. Winning over needs its Resistance: this
+    // table by the captive's unit star (a half star midway; the old Forge need table, kept when the Forge went, D-1178) x winOverMult
     resistance: [2, 3.3, 5.5, 9.2, 15.2], // balance-numbers.md "misc": 1★ a skill-3 worker in a bare building, 5★ a skill-15 one with every step and upgrade, at base WP 1 + INCREMENT x (skill - 1) (the old Forge need table)
     winOverMult: 1.5,        // D-0857 point 3: winning over needs this x the Resistance (loyalty is harder to win than obedience)
-    slope: 6.25,             // D-0902 (was 11.25, D-0857 point 4): weeks = 1 + slope x (1 - share), share = the Warden's work / Resistance, at most 1 (100%: 1 week; 20%: 6)
-    minShare: 0.2,           // D-0857 point 4: under this share the Captive place refuses the captive ("too strong for this worker: needs work N")
+    slope: 6.25,             // D-0902 (was 11.25, D-0857 point 4): weeks = 1 + slope x (1 - share), share = the Trainer's work teaching Obedience / Resistance x winOverMult, at most 1 (100%: 1 week; 20%: 6)
+    minShare: 0.2,           // D-0857 point 4: under this share winning over is refused ("too strong for this Trainer: needs work N")
   },
 
   // ------------------------------------------------------------ weekly events (D-0406, design/events.md; D-1126, docs/design/events.artifact.html and its
@@ -453,32 +454,32 @@ export const P = {
       // paid). Past the last row the last row's step and manpower repeat. Starting values: the old formula (33 + 10 k + 0.7 k^2, + 16 from
       // rung 1) at the new unit (x 10 / 31, prestige.buildingPerW), 0.4 manpower a rung (D-0847)
       rungs: [
-        [24, 2], [34, 3], [40, 0], [43, 0], [47, 0], [50, 0], [54, 0], [58, 0], [62, 0], [67, 0],
-        [71, 0], [77, 0], [85, 0], [94, 0], [103, 0], [111, 1], [119, 0], [126, 0], [133, 0], [141, 0],
-        [148, 0], [155, 0], [163, 2], [171, 0], [181, 0], [190, 0], [199, 0], [208, 0], [218, 0], [227, 2],
-        [237, 0], [249, 0], [260, 0], [272, 0], [283, 0], [294, 0], [306, 2], [319, 0], [332, 0], [346, 0],
-        [360, 0], [373, 0], [387, 0], [401, 2], [419, 0], [439, 0], [459, 0], [480, 0], [500, 0], [520, 0],
-        [541, 1], [557, 0], [570, 0], [583, 0], [596, 0], [609, 0], [623, 0], [636, 0], [649, 0], [662, 0],
-        [675, 0], [688, 0], [701, 0], [715, 2], [729, 0], [744, 0], [760, 0], [776, 0], [791, 0], [807, 0],
-        [823, 0], [838, 0], [854, 0], [869, 0], [885, 0], [901, 0], [916, 2], [933, 0], [951, 0], [969, 0],
-        [988, 0], [1006, 0], [1024, 0], [1043, 0], [1061, 0], [1079, 0], [1097, 0], [1116, 0], [1134, 0], [1152, 2],
-        [1171, 0], [1193, 0], [1214, 0], [1235, 0], [1256, 0], [1277, 0], [1298, 0], [1320, 0], [1341, 0], [1362, 0],
-        [1383, 0], [1404, 0], [1425, 2], [1450, 0], [1486, 0], [1521, 0], [1557, 0], [1593, 0], [1629, 0], [1665, 0],
-        [1701, 0], [1736, 0], [1772, 0], [1808, 0], [1844, 0], [1880, 2], [1914, 0], [1934, 0], [1955, 0], [1976, 0],
-        [1997, 0], [2017, 0], [2038, 0], [2059, 0], [2080, 0], [2100, 0], [2121, 0], [2142, 0], [2163, 0], [2183, 0],
-        [2204, 0], [2225, 0], [2246, 0], [2266, 0], [2287, 0], [2308, 0], [2329, 0], [2349, 0], [2370, 0], [2391, 0],
-        [2412, 0], [2432, 0], [2453, 1], [2475, 0], [2499, 0], [2524, 0], [2548, 0], [2572, 0], [2597, 0], [2621, 0],
-        [2645, 0], [2669, 0], [2694, 0], [2718, 0], [2742, 0], [2767, 0], [2791, 0], [2815, 0], [2839, 0], [2864, 0],
-        [2888, 0], [2912, 0], [2936, 0], [2961, 0], [2985, 0], [3009, 0], [3034, 0], [3058, 0], [3082, 0], [3106, 2],
-        [3133, 0], [3161, 0], [3189, 0], [3217, 0], [3245, 0], [3273, 0], [3301, 0], [3329, 0], [3357, 0], [3385, 0],
-        [3413, 0], [3441, 0], [3469, 0], [3497, 0], [3525, 0], [3553, 0], [3581, 0], [3609, 0], [3637, 0], [3665, 0],
-        [3693, 0], [3721, 0], [3749, 0], [3777, 0], [3805, 0], [3833, 0], [3861, 1], [3879, 0], [3896, 0], [3912, 0],
-        [3928, 0], [3944, 0], [3960, 0], [3976, 0], [3992, 0], [4008, 0], [4024, 0], [4040, 0], [4056, 0], [4072, 0],
-        [4088, 0], [4104, 0], [4120, 0], [4136, 0], [4152, 0], [4168, 0], [4184, 0], [4200, 0], [4216, 0], [4232, 0],
-        [4248, 0], [4264, 0], [4280, 0], [4296, 0], [4312, 0], [4328, 0], [4344, 0], [4360, 0], [4376, 0], [4392, 0],
-        [4408, 0], [4424, 0], [4440, 0], [4456, 0], [4472, 0], [4488, 0], [4504, 0], [4520, 0], [4536, 0], [4552, 0],
-        [4568, 0], [4584, 0], [4600, 0], [4616, 0], [4632, 0], [4648, 0], [4664, 0], [4680, 0], [4696, 0], [4712, 2],
-        [4728, 0],
+        [24, 2], [34, 3], [40, 0], [43, 0], [47, 0], [50, 0], [54, 0], [58, 0], [63, 0], [67, 0],
+        [71, 0], [78, 0], [86, 0], [95, 0], [104, 0], [112, 1], [120, 0], [127, 0], [134, 0], [142, 0],
+        [149, 0], [156, 0], [164, 2], [173, 0], [182, 0], [191, 0], [200, 0], [210, 0], [219, 0], [228, 2],
+        [239, 0], [250, 0], [262, 0], [273, 0], [284, 0], [296, 0], [307, 2], [320, 0], [334, 0], [348, 0],
+        [361, 0], [375, 0], [389, 0], [403, 2], [421, 0], [442, 0], [462, 0], [482, 0], [503, 0], [523, 0],
+        [543, 1], [559, 0], [572, 0], [585, 0], [598, 0], [611, 0], [624, 0], [638, 0], [651, 0], [664, 0],
+        [677, 0], [690, 0], [703, 0], [716, 2], [731, 0], [747, 0], [762, 0], [778, 0], [793, 0], [809, 0],
+        [825, 0], [840, 0], [856, 0], [871, 0], [887, 0], [903, 0], [918, 2], [935, 0], [954, 0], [972, 0],
+        [990, 0], [1008, 0], [1027, 0], [1045, 0], [1063, 0], [1082, 0], [1100, 0], [1118, 0], [1136, 0], [1155, 2],
+        [1174, 0], [1195, 0], [1217, 0], [1238, 0], [1259, 0], [1280, 0], [1301, 0], [1322, 0], [1344, 0], [1365, 0],
+        [1386, 0], [1407, 0], [1428, 2], [1455, 0], [1490, 0], [1526, 0], [1562, 0], [1598, 0], [1634, 0], [1670, 0],
+        [1705, 0], [1741, 0], [1777, 0], [1813, 0], [1849, 0], [1885, 2], [1916, 0], [1937, 0], [1958, 0], [1979, 0],
+        [1999, 0], [2020, 0], [2041, 0], [2062, 0], [2082, 0], [2103, 0], [2124, 0], [2145, 0], [2165, 0], [2186, 0],
+        [2207, 0], [2228, 0], [2248, 0], [2269, 0], [2290, 0], [2311, 0], [2331, 0], [2352, 0], [2373, 0], [2394, 0],
+        [2415, 0], [2435, 0], [2456, 1], [2478, 0], [2503, 0], [2527, 0], [2551, 0], [2576, 0], [2600, 0], [2624, 0],
+        [2648, 0], [2673, 0], [2697, 0], [2721, 0], [2746, 0], [2770, 0], [2794, 0], [2818, 0], [2843, 0], [2867, 0],
+        [2891, 0], [2915, 0], [2940, 0], [2964, 0], [2988, 0], [3013, 0], [3037, 0], [3061, 0], [3085, 0], [3110, 2],
+        [3136, 0], [3164, 0], [3192, 0], [3220, 0], [3248, 0], [3276, 0], [3304, 0], [3332, 0], [3360, 0], [3388, 0],
+        [3416, 0], [3444, 0], [3472, 0], [3500, 0], [3528, 0], [3556, 0], [3584, 0], [3612, 0], [3640, 0], [3668, 0],
+        [3696, 0], [3724, 0], [3752, 0], [3781, 0], [3809, 0], [3837, 0], [3865, 1], [3882, 0], [3898, 0], [3914, 0],
+        [3930, 0], [3946, 0], [3962, 0], [3978, 0], [3994, 0], [4010, 0], [4026, 0], [4042, 0], [4058, 0], [4074, 0],
+        [4090, 0], [4106, 0], [4122, 0], [4138, 0], [4154, 0], [4170, 0], [4186, 0], [4202, 0], [4218, 0], [4234, 0],
+        [4250, 0], [4266, 0], [4282, 0], [4298, 0], [4314, 0], [4330, 0], [4346, 0], [4362, 0], [4378, 0], [4394, 0],
+        [4410, 0], [4426, 0], [4442, 0], [4458, 0], [4474, 0], [4490, 0], [4506, 0], [4522, 0], [4538, 0], [4554, 0],
+        [4570, 0], [4586, 0], [4602, 0], [4618, 0], [4634, 0], [4650, 0], [4666, 0], [4682, 0], [4698, 0], [4714, 2],
+        [4730, 0],
       ] as [number, number][],
       firstStar: 4,            // D-1103 point 327 (the designer: "the FIRST recruit ticket reward should be a 4*, after that it can decrease again. this is to make player get the early dopamine"); was 3 (D-0366)
       cycle: ['item', 'item', 'item', 'prize'] as ('item' | 'prize')[], // D-0976: the three small rungs pay a consumable each (was gold, goods, gold: D-0426 item 4), then a prize
@@ -590,7 +591,7 @@ export const P = {
     // the paper's D.weeks): a week of a Job gives its skill the bar at the merc's level / this, so a working merc reaches each level when it
     // did; a quest's skills share P.quest.mult[d] / P.quest.mult.easy of it (today's per-difficulty amounts as a share of the bar); a loan
     // one week. Was skillXpToNext / skillXpWork (10). PLACEHOLDER copy until agent 4 (paper) writes it from D.weeks
-    levelWeeks: [0, 1, 2, 4, 13.92, 13.92, 13.92, 21.11, 21.11, 21.11, 21.11, 21.11, 39.26, 39.26, 39.26, 39.26, 39.26, 80.36, 80.36, 80.36, 160.73] as number[], // balance-numbers.md "time": the key table's weeks at each level: a week of a Job gives the bar at the merc's level / this (D-1094 point 30)
+    levelWeeks: [0, 1, 2, 4, 13.78, 13.78, 13.78, 21.11, 21.11, 21.11, 21.11, 21.11, 39.26, 39.26, 39.26, 39.26, 39.26, 80.36, 80.36, 80.36, 160.73] as number[], // balance-numbers.md "time": the key table's weeks at each level: a week of a Job gives the bar at the merc's level / this (D-1094 point 30)
     xpBank: 1,               // D-0390: every skill's XP bar holds this many levels' worth (the full bar for the next level) and takes no more; none at all while the earned level is above what Morale/Terror supports
     wagePerW: 0.35, // balance-numbers.md "misc": wages about 10% of progress at the T2 middle level; was 0.34
     wagePerLevel: 0, // balance-numbers.md "misc": the wage follows base work alone; was 0.06
@@ -861,7 +862,7 @@ export const P = {
     // E-0387 (R100): the enemy budget, the boss share, the squad-size threat and the foe count are gone: the foe generator (P.foes) derives every fight
     nightmareWeeks: 4,       // D-0804 (designer: "only gets rerolled once you do it or after 4 weeks"): the weeks a nightmare quest stands on the board
     // balance.md: the rest are Unknowns; D-1178: a relic Unknown from week 1 (roster's ticketKinds); D-0428: a captive only once the pens stand
-    unknownKinds: { recruit: 51.24, captive: 9.63, relic: 39.14 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 51.21, captive: 9.63, relic: 39.16 }
+    unknownKinds: { recruit: 51.23, captive: 9.63, relic: 39.14 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 51.24, captive: 9.63, relic: 39.14 }
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
     // R99 (Enemy Mods section 1, point 134): the T3 counter mods a quest carries, on every foe: hard and nightmare one (the nightmare's T4 is
     // Quest.elite), easy and medium none ("easy and medium are plain"); picked from a deal of modDeal (D-0310). Was 1 / 1 / 2 / 2 starred mods

@@ -9,7 +9,7 @@
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
 import { ABILITY_WORDS, JOBS, isWorkSkill } from '../../engine/data';
-import { P, awayIds, bestSkill, fighterView, controlView, hungerStatus, improvisedText, injuryLabel, jobOf, levelGate, lockText, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar, xpBar } from '../../engine/index';
+import { P, awayIds, bestSkill, fighterView, controlView, hungerStatus, improvisedText, injuryLabel, jobOf, levelGate, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar, xpBar } from '../../engine/index';
 import { SKILL_ICON, classIcon, buildingImg, findChoice, initials } from '../look';
 import { SkillStars } from '../icons';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
@@ -89,7 +89,6 @@ function Card({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; 
               tip={[`${stat} Lv ${m.level + 1} waits on ${g.stat}`, `needs ${num(g.need!)}, has ${num(g.morale)}`, `after this week ${num(g.projected)}`]} />
             : <Gauge size="sm" tone="xp" value={xp.need == null ? 1 : xp.xp} max={xp.need ?? 1}
               tip={['XP', xp.need == null ? 'top level' : `${num(xp.xp)} of ${num(xp.need)}`, xp.why || null]} />}</span>
- {lockText(s, m.id) && <span className="note small" data-testid="roster-lock">🔒 {lockText(s, m.id)}</span>}
       </span>
       <Peek s={s} m={m} />
     </div>

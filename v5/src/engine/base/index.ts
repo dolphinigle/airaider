@@ -35,13 +35,13 @@ export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianc
 export type { ControlView, ManKind, ManpowerView } from './manpower';
 export { warehouseE, decayFactor, decayLevels, decayRate, decayText, decayWeek, goldDecay, goodDecay } from './decay';
 export type { Rung, RungKind, RungView, Standing } from './ladder';
-export { activeNodes, activeSlots, activeTier, placeTier, nodeEffs, tierWeight, canWork, jobWho, whoRefused, whoRefusedText, costText, coveredWp, materialUnits, ownGoods, pay, prestigeFree, seedShort, prestigeInUse, shortOf, workerMods, workerW, workJob, ORDER_SKILL, wardSkill, hasWorkerJob, jobsOf,
+export { activeNodes, activeSlots, activeTier, placeTier, nodeEffs, tierWeight, canWork, jobWho, whoRefused, whoRefusedText, costText, coveredWp, materialUnits, ownGoods, pay, prestigeFree, seedShort, prestigeInUse, shortOf, workerMods, workerW, workJob, hasWorkerJob, jobsOf,
   canHoldRelic, holderOf, relicHolders, relicMenuOpen, relicOf, relicsInUse, relicWorks, syncWorn, thrallRelicsOpen, worksFrom } from './rules';
 export type { JobWho } from './rules';
 export { LESSON_BUILDINGS, TRAINING, activeLessons, awayNow, capNote, dropLessons, isTrainer, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonSummary, lessonsFor, lessonsOf, homeJobsOf, idlesText, paceRule, studentsOf, taughtStudents, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText } from './training';
 export type { LessonStatus } from './training';
 export { LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, recipeText, recipeViews, type RecipeView } from './tree';
-export { AUTO_NODE, BEDS_NODE, CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES, WARD_NODE, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, YARD_NAME, PRISON, DECAY_NODE, RELIQUARY, TYPE_NOTICE, SKILL_NOTICE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, buildCost, buildTier, goodValue, stallGold, hasEff, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputUnits, itemPoints, itemWp, rationDraw, NEED_OF } from './tree';
+export { AUTO_NODE, BEDS_NODE, CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, YARD_NAME, PRISON, DECAY_NODE, RELIQUARY, TYPE_NOTICE, SKILL_NOTICE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, buildCost, buildTier, goodValue, stallGold, hasEff, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputUnits, itemPoints, itemWp, rationDraw, NEED_OF } from './tree';
 export type { Cost } from './tree';
 export { MARKET, STALL_FAMILIES, STALL_NODE, STALL_START, familyGoods, goodFamily, stallFree, stallLabel } from './tree';
 export { buyGoods, buyTopUp, buyWhy, familyOpen, onStall, stallCost, stallFamilies, stallGoods, stallSelling, stallTopUp, stallUnit, topUpGoodsText, type StallFamilyView, type StallTopUp, type TopUpGood } from './stall';
@@ -89,7 +89,7 @@ export const moraleOf = (s: GameState, unit: string): number => [...s.roster.mer
 export function buildingOutput(s: GameState, name: string): number {
   const b = s.base.buildings[name];
   if (!b) return 0;
-  return s.base.output[name] ?? (hasWorkerJob(name) ? 0 : buildingWp(s, name).wp); // D-0857: the Yard's Warden is not its output's worker
+  return s.base.output[name] ?? (hasWorkerJob(name) ? 0 : buildingWp(s, name).wp); // the Captive Yard has no worker: it serves with nobody in it
 }
 
 /**

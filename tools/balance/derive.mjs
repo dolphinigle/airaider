@@ -647,7 +647,7 @@ function deriveOnce(C) {
   // ---------------------------------------------------------- 6b. the thrall walkthrough (balance.md section 0: the paper walkthrough)
   // What a company that builds the Prison when T2 opens meets, tier by tier, read from the rows (nothing here is written into the game):
   // captives a week = the Unknowns a week x the captive kind's weight share (the pens stand, so the kind is dealt); every captive broken into
-  // a thrall at the company's level (an upper bound: a Warden may win one over as a merc); the dread items a thrall needs on to hold the
+  // a thrall at the company's level (an upper bound: the Pit's Obedience lesson may win one over as a merc instead, D-1188); the dread items a thrall needs on to hold the
   // tier's first level and to climb to the next tier (Terror to reach / 10 x the tier's item, the building at the tier's spending level);
   // masters for the thralls at the peak (toggles on, Control / Defiance); and the thralls' net (W - T each, less the masters' own W taken
   // from production and their upkeep) against the company's WP at the peak.

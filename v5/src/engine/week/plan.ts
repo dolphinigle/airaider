@@ -13,7 +13,7 @@ import { hungerPreview, idleUnits, previewWeek, shortAfterWork, unmetText } from
 import { tileWastes } from './views';
 import { NEED_BUILDING } from '../data';
 import { P } from '../params';
-import { lockText, maxHp, wardWarning } from '../roster';
+import { convertWarning, maxHp } from '../roster';
 import { calendarView } from '../calendar';
 import { allUnits, findUnit } from '../util';
 import { TORTURE, controlView, controlWarning, levelsLost, manpowerOver, overWarning } from '../base/manpower';
@@ -60,8 +60,6 @@ export function weekPlan(s: GameState): WeekPlan {
       const at = { building: home.building, job: def.name };
       if (def.kind === 'patient') return { ...base, ...at, kind: 'rest' as const, what: `resting in the ${home.building}` };
       if (!usable) return { ...base, ...at, kind: 'idle' as const, what: `no usable slot at ${home.building}/${def.name} (the slot is dark or not bought)` };
-      // D-0857, D-0859: the Warden works only with a captive seated; locked, it says so
-      if (def.kind === 'warden') return lockText(s, m.id) ? { ...base, ...at, kind: 'work' as const, what: `${def.name} at ${home.building}: ${lockText(s, m.id)}` } : { ...base, ...at, kind: 'idle' as const, what: `${def.name} at ${home.building} with no captive seated (seat one on Pens)` };
       return { ...base, ...at, kind: 'work' as const, what: `working at ${home.building}/${def.name}`, ...(paused ? { note: `lesson paused: ${paused.reason}` } : {}) };
     }
     const paused = lessonsOf(s).filter(l => l.student === m.id || l.trainer === m.id).map(l => lessonStatus(s, l, undefined, false)).find(st => !st.teaching && !st.reason.startsWith('target reached'));
@@ -78,8 +76,8 @@ export function weekPlan(s: GameState): WeekPlan {
     const xs = hunger.filter(h => h.need === need && !h.leaving);
     if (xs.length) warnings.push({ text: `${need === 'Food' ? 'Hungry' : 'Thirsty'} (${need} short last week): ${xs.map(h => `${h.name}${h.shortNow ? ', short again this week' : ''}`).join('; ')}`, fix: fixAt(need), kind: need === 'Food' ? 'hungry' : 'thirsty', units: xs.map(h => h.unit), need });
   }
-  const ward = wardWarning(s); // D-0857 point 7: the captive converts (or is done) with no free cell or room: it waits locked
-  if (ward) warnings.push({ text: ward, fix: { screen: 'pens', label: 'Open the Pens' }, kind: 'ward', building: "Captive Yard" });
+  const ward = convertWarning(s); // D-0857 point 7, D-1188: the captive converts (or is done) with no free cell or room: it waits in its lesson
+  if (ward) warnings.push({ text: ward, fix: { screen: 'pens', label: 'Open the Pens' }, kind: 'ward', building: 'Training Pit' });
   // D-1063: the thralls' Defiance over Control this week as planned (too few Thrall masters home): every thrall's Terror falls to the share
   const underHeld = controlWarning(s);
   if (underHeld) { const v = controlView(s); warnings.push({ text: underHeld, fix: { screen: 'building', id: TORTURE, label: `Open ${TORTURE}` }, kind: 'control', building: TORTURE, n: Math.round(v.control * 10) / 10, of: Math.round(v.defiance * 10) / 10 }); }

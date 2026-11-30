@@ -1,9 +1,9 @@
 // Writes a game with the Prison (the pens, D-1063) holding three captives, the Training Pit with a Trainer at work, Captive
-// Quarters with a free cell, the Interrogation Room with a Warden (D-0857), the Broker's Hall with a request a captive fills now (D-1094), a met captive Stranger
+// Quarters with a free cell (D-1188: a captive becomes a thrall or a merc in the Pit's Obedience lesson), the Broker's Hall with a request a captive fills now (D-1094), a met captive Stranger
 // and gold, for test/gui/pens.mjs and CLI checks (D-0428): `npx tsx test/gui/pens-save.ts <path>`.
 import { writeFileSync } from 'node:fs';
 import { newGame } from '../../src/engine';
-import { WARD_NODE, makeBuilding } from '../../src/engine/base';
+import { makeBuilding } from '../../src/engine/base';
 import { BROKER, dealBroker, requestMatches } from '../../src/engine/contracts';
 import { PIT, YARD, newMerc, skillXpTo } from '../../src/engine/roster';
 import type { CaptiveRequest, Merc } from '../../src/engine/types';
@@ -27,11 +27,6 @@ two.skills.Nature = { ...two.skills.Nature!, level: 2, xp: 0 };
 three.skills.Mining = { ...three.skills.Mining!, level: 3, xp: 0 }; three.obedience = { ...three.obedience!, level: 3 };
 two.obedience = { ...two.obedience!, level: 2 };
 s.roster.met.push(newMerc(s, { captive: true, leans: [{ group: 'Skill', name: 'Smithing', star: 2, strength: 'guaranteed' }], dropLevel: 4 }));
-// D-0857: the Interrogation Room bought, a Warden (the third starter, Intimidation 8) in its place
-const warden = s.roster.mercs[2]!, yard = s.base.buildings[YARD]!;
-warden.skills.Intimidation = { star: 3, level: 8, xp: 0 }; warden.level = 10; warden.morale = 1e6; warden.moraleLevel = 10;
-for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(x => x !== warden.id);
-yard.nodes[WARD_NODE] = 1; yard.jobs[0]!.slots = 1; yard.jobs[0]!.workers = [warden.id];
 // the Hall's dealt board, plus one request the Mining captive fills now (hand-made, so the GUI's fill step is sure)
 dealBroker(s, []);
 const askXp = 2 * skillXpTo(3);

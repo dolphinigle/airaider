@@ -1,6 +1,6 @@
 // GUI check, the Pens (D-0428): loads a save with the Prison's pens (D-1063) holding three captives, the Training Pit with a Trainer,
 // a free cell, the Contracts Office with a Captive buyer a captive fills, and a captive Stranger met (made with
-// `npx tsx test/gui/pens-save.ts <path>`). Drives the Pens screen (a lesson, a sale, D-0857: a Warden seat and its unlock, a captive's card and back), the buyer
+// `npx tsx test/gui/pens-save.ts <path>`). Drives the Pens screen (a lesson, a sale, D-1188: Make a thrall on a captive card starts its converting Obedience lesson, a captive's card and back), the buyer
 // on the Contracts screen, the keep on Unknowns, the Yard's and the Pit's cards, then phone width; screenshots to --out (default test/screens/).
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/pens.mjs --save <path> [--out <dir>] [--url http://localhost:5199/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
@@ -61,19 +61,14 @@ await page.waitForFunction(k => JSON.parse(localStorage.getItem('airaider.v5.sav
 st = await state();
 check(st.gold > gold0 && st.roster.pens.length === pens0 - 1, 'a captive sold from the Pens');
 
-// D-0857, D-0859: seat the first remaining captive to break beside the Warden (the forecast on the button), then unlock (a confirm first)
-const brk = page.locator('[data-testid="captive"] [data-testid="ward-break"] button').first();
-check(await brk.isEnabled(), 'Break is listed with its forecast');
-await brk.click();
-await page.waitForFunction(() => !!JSON.parse(localStorage.getItem('airaider.v5.save')).roster.ward);
-check((await page.locator('[data-testid="ward"]').textContent()).includes('LOCKED'), 'the Warden panel shows the lock');
-await shot('pens-warden-locked');
-page.once('dialog', d => d.accept());
-await click('[data-testid="ward"] button:has-text("Unlock")');
-await page.waitForFunction(() => !JSON.parse(localStorage.getItem('airaider.v5.save')).roster.ward);
-st = await state();
-check(!st.roster.ward && st.roster.pens.length === pens0 - 1, 'unlocked: the pair freed, the captive still in the pens');
-await shot('pens-unlocked');
+// D-1188: Make a thrall on the first remaining captive (the weeks on the button) starts its Obedience lesson at the Pit with the tick
+const mk = page.locator('[data-testid="captive"] button:has-text("Make a thrall")').first();
+check(await mk.isEnabled(), 'Make a thrall is listed with its weeks');
+await mk.click();
+await page.waitForFunction(() => (JSON.parse(localStorage.getItem('airaider.v5.save')).base.lessons ?? []).some(l => l.convert === 'thrall'));
+await page.waitForSelector('[data-testid="seat-convert"]');
+check((await page.locator('[data-testid="seat-convert"]').first().textContent()).includes('make a thrall'), 'the lesson card shows the tick');
+await shot('pens-convert');
 
 // the captive's card and its way back to the Pens
 await click('[data-testid="captive-face"] >> nth=0');

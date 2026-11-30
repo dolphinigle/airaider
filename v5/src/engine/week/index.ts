@@ -12,7 +12,7 @@ import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkil
 import { weekNotes } from './notes';
 import { weekTopics } from './topics';
 import { relicMenuOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
-import { supported, wardWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
+import { supported, convertWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
 import { needItems } from '../base/tree';
 import { unmetShown } from './unmet';
@@ -90,7 +90,7 @@ export function projectHome(s: GameState): HomeProjection {
   for (const b of Object.values(projected.base.buildings)) ranEff[b.name] = b.eff;
   const lines = runHomeWork(projected, away, ev, away.length ? planUpkeep(s) : undefined), treatment = lines.reduce((a, w) => a + (w.fee ?? 0), 0); // D-0662
   combineWeek(projected, ev); // D-0968: the Warehouse's combine, its gold paid (its own dice stream)
-  wardWeek(projected, away, lines, ev); // D-0857: the Warden's week on its captive (a conversion joins before the needs and wages)
+  convertWeek(projected, lines, ev); // D-1188: the Pit's conversions (a converted captive joins before the needs and wages)
   recountPrestige(projected, ev, true); // D-1103 point 612: the copy reads the grace pool as the week would (the real pool never moves)
   const fed = noFed();
   consumeNeeds(projected, ev, fed);
@@ -308,7 +308,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const work: WorkLine[] = runHomeWork(s, away, ev, away.length ? s.quest.run?.upkeep : undefined); // 3. home work; D-0993: the pack's upkeep drawn first (D-0302, D-0320; runHomeWork adds the loans itself)
   const ev3c = ev.length, combineLines = combineWeek(s, ev); // 3c'. D-0968: the Warehouse's combinator (its own dice stream)
   const combined = ev.slice(ev3c).find((e): e is Extract<GameEvent, { t: 'combined' }> => e.t === 'combined');
-  const wardLines = wardWeek(s, away, work, ev);  // 3d. D-0857: the Warden works its captive; at full progress it converts into a free cell or room
+  const wardLines = convertWeek(s, work, ev);     // 3d. D-1188: a captive's Obedience lesson that converts it; at full progress it becomes a thrall or a merc in a free cell or room
   recountPrestige(s, ev, true);                   // 3b. Prestige held from what ran (prestige.md Open details); D-1103 point 612: the week's one grace read
   const fed = noFed();
   const used = consumeNeeds(s, ev, fed);          // 4. need and dread baskets; the five basic rations always (D-0300, D-0302, D-0451)

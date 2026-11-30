@@ -9,7 +9,7 @@ import {
   P, SHORTAGE_RULE, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, accessView, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
   relicSummary, servedItems, shortOf, effLevelText, treeOf, heldRelicLine, holderOf, relicMenuState, RELIQUARY, noticeLines, craftLines,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
-  OFFICE, officeLines, PIT, YARD, penCap, wardLines, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
+  OFFICE, officeLines, PIT, penCap, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
   choices, buildingTree, basePlots, tileView, tileWaste, healFeeText, injuryLabel, worstInjury,
   assignAdd, buildingKey, jobWho, whoRefusedText, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, conditions, effectText, needFree, outputMult, outputWhy, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, studentsOf, teachable, trainerOutput, trainersOf,
@@ -31,7 +31,7 @@ const unit = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs,
 const STEPS = 4;
 const pips = (tier: number): string => '●'.repeat(tier) + '○'.repeat(Math.max(0, STEPS - tier));
 /** A single-Job building names no Job (the designer, 2026-11-09: "Work Yard: Laborer ... why is the laborer even necessary here?"). */
-const singleJob = (b: BuildingState): boolean => (JOBS[b.name]?.length ?? 0) === 1 && JOBS[b.name]![0]!.kind !== 'warden'; // D-0857: the Warden is named
+const singleJob = (b: BuildingState): boolean => (JOBS[b.name]?.length ?? 0) === 1;
 
 /**
  * One worker in a Job: "Ulla Dunmore 🏃 Athletics Lv 4 (works at Lv 3.8 with CON 9.7, INT 7.3) · 2.1 WP a week" (the Job skill and level, no stars,
@@ -57,7 +57,6 @@ function jobsLine(s: GameState, b: BuildingState): string {
       ? `${tag}no Trader place until Tier ${placeTier(b.name)} (the stall sells the small stock of goods; Strangers turn up rarely, more often with a Trader)`
       : `${tag}no place until the ${placeName(b.name)} upgrade${b.tier < placeTier(b.name) ? ` (Tier ${placeTier(b.name)})` : ''}; it serves with nobody in it`;
     if (def.kind === 'patient' && j.slots === 0 && !j.workers.length) return `${def.name} (${jobWho(def).text}): no bed until the Patient Beds upgrade`; // D-0799
-    if (def.kind === 'warden' && j.slots === 0 && !j.workers.length) return `${def.name} (${jobWho(def).text}): no place until the Interrogation Room upgrade`; // D-0857
     return `${tag}${j.workers.length}/${j.slots}${def.max == null ? '' : ` (max ${def.max})`}${j.slots === 0 ? ` [${def.note}]` : ''}${who.length ? ` [${who.join('; ')}]` : ''}`;
   }).join(' · ');
 }
@@ -234,7 +233,6 @@ const BUILDING: Render = s => {
   }
   if (b.name === OFFICE) out.push(...officeLines(s).map(l => `  ${l}`)); // D-0644: the office's offers by tier
   if (b.name === 'Prison') out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a tier)`); // D-0428, D-1063: the pens are the Prison's
-  if (b.name === YARD) out.push(...wardLines(s).map(l => `  ${l}`)); // D-0857: the Warden's pair
   if (b.name === PIT) out.push(`  Lessons: ${lessonsOf(s, PIT).map(l => lessonLine(s, l)).join(' | ') || 'none (set them on the Pens: show pens)'} · ${pitXp(s)} skill XP this week`); // D-1096 point 40
   // D-0453, D-0462 item 7: every purchase is on Research; the card sums up what can be bought there now
   const ready = buildingTree(s, b.name).ready; // the same count as Research's rail and the Base tile's ▲N
@@ -268,6 +266,8 @@ export function lessonBlock(s: GameState, building: string): string[] {
     out.push(`Trainer ${t.name}${s.quest.plan.squad.includes(t.id) ? ' (on the quest plan)' : ''}: ${l ? lessonLine(s, l) : 'no lesson'}${l ? ` (${teacherSkill(l.skill)} ${effLevelText(t, teacherSkill(l.skill))}, ${r1(trainerOutput(s, t, l.skill, building))} work)` : ''}`);
   }
   for (const l of lessonsOf(s, building).filter(l => !trainers.some(t => t.id === l.trainer))) out.push(`  Unattached: ${lessonLine(s, l)}`);
+  // D-1188 (D-1103 point 775): the conversion, said plainly where the lessons are set
+  if (building === PIT) out.push(`Make a captive a thrall or a merc here: its Obedience lesson can also make it a thrall (when the lesson week runs, 1 week) or win it over as a merc (1 + ${P.captives.slope} x (1 - the Trainer's work / its Resistance) weeks; under ${Math.round(P.captives.minShare * 100)}% refused). Tick it on the lesson (pc<n>th / wo, pc<n>no unticks) or start it from a captive (pp…th / wo).`);
   const free = studentsOf(s, building).filter(m => trainers.some(t => t.id !== m.id && teachable(m, t, building).length));
   if (free.length) out.push(`Could learn now: ${free.map(m => m.name).join(', ')}${cur ? ' (a new trainee replaces the current one)' : ''}`);
   // what a Trainer assign costs before it is pressed: the Job it leaves and the projected Prestige (the GUI's trainer picker shows the same)

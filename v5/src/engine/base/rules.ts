@@ -4,12 +4,12 @@
 
 import { P, workW } from '../params';
 import { COMMON_SKILLS, JOBS, tierMaterials, type JobDef, type SkillName } from '../data';
-import type { BuildingState, GameState, Merc, Relic, WardOrder } from '../types';
+import type { BuildingState, GameState, Merc, Relic } from '../types';
 import { artisanSkill, effLevel, roomEffect, hasTrait, maxHp, teacherSkill, typeFit } from '../roster';
 import { allUnits } from '../util';
 import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
-import { BEDS_NODE, PLACE_NODE, RELIQUARY, WARD_NODE, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, treeOf, type Cost } from './tree';
+import { BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, treeOf, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
 
@@ -119,10 +119,10 @@ const tierOf = (act: Record<string, number>): number => 1 + ['t2', 't3', 't4'].f
 export const placeTier = (building: string): number => P.base.placeTier[building] ?? 1;
 /** A Job's usable places: its base place and the bought ones; D-1016 (amends D-0760): a Morale building's worker places none before its
  *  place upgrade runs (PLACE_NODE), D-0780: the Market's Trader none below its place tier;
- *  D-0799: the Patient beds none before the Patient beds upgrade runs; D-0857: the Warden none before the Interrogation Room runs. */
+ *  D-0799: the Patient beds none before the Patient beds upgrade runs. */
 export const activeSlots = (act: Record<string, number>, job: number, building: string): number => {
   const kind = JOBS[building]?.[job]?.kind;
-  if ((kind === 'worker' && (hasPlaceNode(building) ? !act[PLACE_NODE] : tierOf(act) < placeTier(building))) || (kind === 'patient' && !act[BEDS_NODE]) || (kind === 'warden' && !act[WARD_NODE])) return 0;
+  if ((kind === 'worker' && (hasPlaceNode(building) ? !act[PLACE_NODE] : tierOf(act) < placeTier(building))) || (kind === 'patient' && !act[BEDS_NODE])) return 0;
   return baseSlots(building, job) + (act[`slot${job}`] ?? 0);
 };
 
@@ -194,17 +194,9 @@ export function buildingModParts(s: GameState, b: BuildingState, act: Record<str
 /** The mods' sum, left to right (the order the parts list them). */
 export const sumMods = (parts: { value: number }[]): number => parts.reduce((a, p) => a + p.value, 0);
 
-/** D-0857: the skill a Warden's order reads: Intimidation to break, Negotiation to win over. */
-export const ORDER_SKILL: Record<WardOrder, SkillName> = { break: 'Intimidation', win: 'Negotiation' };
-/** D-0857: the skill the Warden works at: the seated captive's order's; with none seated, the better of the two at its working level. */
-export function wardSkill(s: GameState, m: Merc, order: WardOrder | null = s.roster.ward?.order ?? null): SkillName {
-  if (order) return ORDER_SKILL[order];
-  return effLevel(m, 'Negotiation') > effLevel(m, 'Intimidation') ? 'Negotiation' : 'Intimidation';
-}
-/** The Job as this worker works it: the Job itself, but the Warden its order's skill (D-0857), the Reliquary's Artisan its own best skill (D-1181), and a Trainer at the Training Ground or the Training Pit the skill its lesson teaches with (D-1094 point 32:
+/** The Job as this worker works it: the Job itself, but the Reliquary's Artisan its own best skill (D-1181), and a Trainer at the Training Ground or the Training Pit the skill its lesson teaches with (D-1094 point 32:
  *  "each Trainer works at the skill it teaches"; Obedience on Intimidation); a Trainer with no lesson its Job's skill. */
 export const workJob = (s: GameState, building: string, j: JobDef, m: Merc): JobDef => {
-  if (j.kind === 'warden') return { ...j, skill: wardSkill(s, m) };
   if (j.bestSkill) return { ...j, skill: artisanSkill(s, m) }; // D-1181 (D-1103 point 716): the Artisan at its best skill, or the Skill notice's
   if ((building === 'Training Ground' || building === 'Training Pit') && j.kind === 'worker') {
     const l = (s.base.lessons ?? []).find(x => x.building === building && x.trainer === m.id);
@@ -212,7 +204,7 @@ export const workJob = (s: GameState, building: string, j: JobDef, m: Merc): Job
   }
   return j;
 };
-/** Does the building have a worker Job (its output's)? D-0857: the Captive Yard's Warden is not one: the Yard serves Wellbeing with nobody in it. */
+/** Does the building have a worker Job (its output's)? The Captive Yard has none: it serves Wellbeing with nobody in it (D-1188: its Warden went). */
 export const hasWorkerJob = (name: string): boolean => (JOBS[name] ?? []).some(j => j.kind === 'worker');
 
 /**

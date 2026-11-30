@@ -408,8 +408,6 @@ export const goldLevelCap = (name: string, tier: number): number | null => (isPr
 
 /** D-0799: the Infirmary's tier-1 upgrade that opens its Patient beds (rules' activeSlots; none before it). */
 export const BEDS_NODE = 'special:Patient beds';
-/** D-0857 (D-0799: a named upgrade the player clicks): the Captive Yard's tier-1 Interrogation Room, which opens its Warden place (rules' activeSlots; none before it). */
-export const WARD_NODE = 'special:Interrogation Room';
 /** D-1016 (amends D-0760, D-0771): a Morale building's named upgrade at its place tier (P.base.placeTier) that opens its worker place
  *  (rules' activeSlots; none before it; a bought copy of the place only after it). The Market's Trader place still opens with its tier step (D-0780). */
 export const PLACE_NODE = 'special:place';
@@ -434,7 +432,7 @@ export function placeBuyName(building: string, id: string): string {
 /** D-1016, D-0780: the building's worker place is shut: a Morale building before its place upgrade is bought, the Market below its Trader tier. */
 export const placeShut = (b: { name: string; tier: number; nodes: Record<string, number> }): boolean =>
   hasPlaceNode(b.name) ? !b.nodes[PLACE_NODE] : b.tier < (P.base.placeTier[b.name] ?? 1);
-/** D-0857, D-1063: the Captive Yard (Wellbeing, and the Warden's pair once the Interrogation Room is bought; its pens moved to the Prison). */
+/** D-1063: the Captive Yard (Wellbeing; its pens moved to the Prison; D-1188: its Warden and Interrogation Room went to the Training Pit's Obedience lesson). */
 export const YARD_NAME = 'Captive Yard';
 /** D-1068: the Captive Market, the Inn for captives (a Trafficker deals one captive for sale a week; it opens selling captives and the Captive buyers). */
 export const CAPTIVE_MARKET = 'Captive Market';

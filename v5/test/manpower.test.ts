@@ -10,8 +10,7 @@ import {
   applyBaseCommand, canWork, workerWp, claimRungs, consumeNeeds, houseUnit, joinBlock, levelsLost, levelsLostAt, limitLines, makeBuilding, manpowerFits, manpowerLimit, manpowerUsed,
   manpowerView, manpowerWarn, nextRung, nodeCost, nodeState, overLine, overWarning, pastCapText, rungAt, rungManpower, runHomeWork, syncOver, treeOf,
 } from '../src/engine/base';
-import { YARD, effLevel, newMerc, skillXpNeed, supportLevel, trainedLevel, workingLevel, xpBar } from '../src/engine/roster';
-import { WARD_NODE } from '../src/engine/base';
+import { PIT, YARD, effLevel, newMerc, skillXpNeed, supportLevel, trainedLevel, workingLevel, xpBar } from '../src/engine/roster';
 import { resolveWeek } from '../src/engine/week';
 import { header, renderScreen } from '../src/cli/screen';
 import { pensLines } from '../src/engine/roster';
@@ -128,29 +127,29 @@ describe('D-0839: the overall limit blocks nothing; rooms and cells still do', (
     mercs(s, 6);                                  // 9 of 8
     expect(manpowerWarn(s, 'merc')).toMatch(/^Still over the manpower limit with this hire \(10 of 8; a merc takes 1\): everyone's Morale will support 12 levels fewer \(6 now\)\. Back within: the Prestige rung at ◆\d+ raises the limit to 10, or dismiss a merc \(its card\)\.$/);
   });
-  it.skip('D-0857: seating a captive to break over the limit is listed with its warning (both UIs) and converts; nothing blocks it', () => {
+  it('D-1188: making a thrall over the limit is listed with its warning (the Pit\'s Obedience lesson, both UIs) and converts; nothing blocks it', () => {
     let s = on(game(), 'pens');
     s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 8);
-    const y = makeBuilding(YARD, 9); y.nodes[WARD_NODE] = 1; y.jobs[0]!.slots = 1; s.base.buildings[YARD] = y;
+    const y = makeBuilding(PIT, 9); s.base.buildings[PIT] = y;
     mercs(s, 5);                                  // 8 mercs: at the limit
     const w = s.roster.mercs[0]!;
     w.skills.Intimidation = { star: 4, level: 12, xp: 0 }; w.level = 12; w.morale = 1e9; w.moraleLevel = 12;
     for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(x => x !== w.id);
     y.jobs[0]!.workers = [w.id];
     const c = newMerc(s, { captive: true }); s.roster.pens.push(c);
-    const seat = (x: Choice): boolean => x.cmd.t === 'ward' && x.cmd.unit === c.id && x.cmd.order === 'break';
+    const seat = (x: Choice): boolean => x.cmd.t === 'lesson' && x.cmd.student === c.id && x.cmd.convert === 'thrall';
     expect(manpowerFits(s, 'thrall')).toBe(false);
-    const warn = `Over the manpower limit with this thrall (8.5 of 8; a thrall takes 0.5): everyone's Morale and Terror will support 3 levels fewer. Back within: the Prestige rung at ◆${rungAt(1)} raises the limit to 8.8, or dismiss a merc (its card), sell a thrall (Market) or send a thrall back to the pens (Pens).`;
-    expect(manpowerWarn(s, 'thrall')).toBe(warn);
-    expect(pensLines(s)).toContain(`Manpower: to break: ${warn}`);
+    const warn = manpowerWarn(s, 'thrall'), used = manpowerUsed(s); // the warning's own words (its numbers are the limit's tests above)
+    expect(warn).toMatch(/over the manpower limit with this thrall .*send a thrall back to the pens \(Pens\)\.$/i);
     expect(has(s, seat)!.label).toContain(warn);
+    expect(renderScreen(s, choices(s))).toContain(warn);
     s = step(s, has(s, seat)!.cmd).state;
     const ev: GameEvent[] = [];
     resolveWeek(s, [], ev);
     syncOver(s);
     expect(s.roster.thralls).toHaveLength(1);
-    expect(manpowerUsed(s)).toBe(8.5);
-    expect(s.roster.thralls[0]!.over).toBe(3);
+    expect(manpowerUsed(s)).toBe(used + 0.5);
+    expect(s.roster.thralls[0]!.over).toBeGreaterThan(0);
   });
 });
 

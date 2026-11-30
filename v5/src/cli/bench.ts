@@ -159,7 +159,7 @@ const NEED_CHAIN = new Set(['Gatherers', 'Workshops', 'Morale']);
 /** D-0468, D-0474 (BT-012): units are grown, not replaced: the star-ups bought (each one's target star), the starting roster's ids. */
 interface UnitsSeen { starUps: number; gold: number; to: number[]; firstWeek: number | null; starters: string[]; went: Record<string, number> } // went: each merc's last week on a quest
 /** D-0428, BT-011: what the pens did so far in a seed (cumulative over its weeks). */
-interface PensSeen { xp: number; sold: number; soldGold: number; buyer: number; buyerGold: number; upgraded: number; wonOver: number; toPens: number; bought: number; boughtGold: number } // D-0857: upgraded = broken into thralls by the Warden
+interface PensSeen { xp: number; sold: number; soldGold: number; buyer: number; buyerGold: number; upgraded: number; wonOver: number; toPens: number; bought: number; boughtGold: number } // D-1188: upgraded = made thralls in the Pit's Obedience lesson
 
 /** D-0426 item 4: what a seed found: Unknowns gained by kind and source, the first relic Unknown's week, the pens' first week and the
  *  captive Unknowns gained after it, the rare-find moments (`find` events) by where and kind, the relics a Prestige prize paid. */

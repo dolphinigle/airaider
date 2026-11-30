@@ -8,14 +8,20 @@
 //   caps hold as well (Morale or Terror, Obedience, its star's soft cap), through gainSkillXp.
 // - At the Pit a Trainer on Intimidation teaches Obedience; captives and thralls never learn Intimidation (D-1096 point 22).
 // - The Trainer's week is teaching; a trainee's home Job idles that week. A lesson that cannot run pauses with a reason and charges nothing.
+// - D-1188 (D-1103 points 775, 776): a captive's Obedience lesson at the Pit can also convert it, ticked on the lesson (`convert`): make a
+//   thrall (when the lesson week runs) or win over as a merc (roster/convert.ts: the old Warden formula on the Trainer's work). A converting
+//   lesson keeps running (for the conversion) when its Obedience can rise no further. No upgrade opens it.
 // Choice ids: on the Training Ground ('training' screen) tn<student> choose, tp<student>t<trainer>k<skill>l<target> pick, tx<trainer> stop,
 // tt<trainer>l<target> retarget, tov back; on the Pens screen (the Pit) the same with a `p` in place of the `t` (pn pp px pt pov).
+// D-1188: pp<captive>t<trainer>k0l<target>th / wo an Obedience lesson that also makes a thrall / wins over (also on the Pens list at the
+// best Trainer's level, the captive cards' buttons); pc<trainer>th / wo / no ticks or unticks it on a running Obedience lesson.
 // Student and trainer numbers are their id numbers; skill numbers ALL_SKILLS' places (1-based), 0 for Obedience.
 
 import { P } from '../params';
 import { ALL_SKILLS, JOBS, type SkillName } from '../data';
-import type { BaseCommand, Choice, GameEvent, GameState, Lesson, Merc, WorkLine } from '../types';
-import { OBEDIENCE, baseLevel, isLocked, lessonWeeks, skillCap, skillCapWhy, skillStateOf, teacherSkill } from '../roster';
+import type { BaseCommand, Choice, Convert, GameEvent, GameState, Lesson, Merc, WorkLine } from '../types';
+import { OBEDIENCE, baseLevel, convertForecast, convertProgress, convertShort, convertText, lessonWeeks, skillCap, skillCapWhy, skillStateOf, teacherSkill } from '../roster';
+import { manpowerWarn } from './manpower';
 import { err, findUnit, idNum, info, round1 } from '../util';
 import { loanedOut } from '../contracts/read';
 import { activeNodes, activeSlots, jobsOf } from './rules';
@@ -60,7 +66,7 @@ export const paceRule = (): string => `Each lesson gives ${P.training.xpPerWp} s
 
 /** Who may be a building's trainee: the Training Ground's mercs (not a Trainer, not locked); the Pit's captives in the pens and the thralls. */
 export function studentsOf(s: GameState, building: string = TRAINING): Merc[] {
-  const ok = (m: Merc): boolean => !isTrainer(s, m.id) && !isLocked(s, m.id); // D-0859: a locked Warden or captive takes no lesson
+  const ok = (m: Merc): boolean => !isTrainer(s, m.id);
   return building === PIT ? [...(s.roster.pens ?? []), ...s.roster.thralls].filter(ok) : s.roster.mercs.filter(ok);
 }
 
@@ -114,9 +120,12 @@ export function lessonStatus(s: GameState, l: Lesson, away: string[] = awayNow(s
   if (away.includes(student.id)) return pause(`${student.name} is away ${loanedOut(s).includes(student.id) ? 'on loan' : 'on the quest'}`);
   if (isTrainer(s, student.id)) return pause(`${student.name} is a Trainer: a Trainer's week is teaching`);
   if (isPatient(s, student.id)) return pause(`${student.name} is resting in the Infirmary`);
-  if (level >= l.target) return pause(`target reached (Lv ${l.target}): stop it or set a higher target`);
-  if (trainerLevel <= level) return pause(`Trainer too low: ${trainer.name} has ${tk} ${trainerLevel || 'none'}, ${student.name} is at ${level}`);
-  if (level >= skillCap(student, l.skill)) return pause(`skill capped at Lv ${skillCap(student, l.skill)} (${skillCapWhy(student, l.skill)})`);
+  // D-1188: a converting lesson runs for its conversion when its Obedience can rise no further (no XP that week)
+  const converts = !!l.convert && !!student.captive && convertForecast(s, student, trainer, l.convert, l.progress ?? 0).weeks != null;
+  const forConvert = (): LessonStatus => ({ teaching: true, reason: '', level, trainerLevel, goal, reach: level, wp, xpWeek: 0, weeks: null });
+  if (level >= l.target) return converts ? forConvert() : pause(`target reached (Lv ${l.target}): stop it or set a higher target`);
+  if (trainerLevel <= level) return converts ? forConvert() : pause(`Trainer too low: ${trainer.name} has ${tk} ${trainerLevel || 'none'}, ${student.name} is at ${level}`);
+  if (level >= skillCap(student, l.skill)) return converts ? forConvert() : pause(`skill capped at Lv ${skillCap(student, l.skill)} (${skillCapWhy(student, l.skill)})`);
   return { teaching: true, reason: '', level, trainerLevel, goal, reach, wp, xpWeek, weeks: withWeeks ? lessonWeeks(student, l.skill, reach, xpWeek) : null };
 }
 
@@ -142,8 +151,10 @@ export function capNote(student: Merc, goal: number, skill?: string): string {
 export function lessonLine(s: GameState, l: Lesson): string {
   const student = unitAt(s, l.student), trainer = findUnit(s, l.trainer), st = lessonStatus(s, l);
   const head = `${student?.name ?? l.student}: ${l.skill} Lv ${st.level} → ${l.target} from ${trainer?.name ?? l.trainer}`, idle = idlesText(s, l.student);
-  return st.teaching ? `${head} · +${round1(st.xpWeek)} XP a week${idle ? ` · ${idle}` : ''}${st.goal < l.target ? ` (stops at Lv ${st.goal}, the Trainer's level)` : ''} · ${weeksText(st.weeks)} to Lv ${st.reach}${student ? capNote(student, st.goal, l.skill) : ''}`
-    : `${head} · PAUSED: ${st.reason}`;
+  const conv = l.convert ? ` · and ${l.convert === 'thrall' ? 'makes it a thrall' : 'wins it over as a merc'}: ${convertProgress(s, l).text}` : ''; // D-1188
+  if (st.teaching && l.convert && st.xpWeek <= 0) return `${head} · Obedience held at Lv ${st.level}${conv}`;
+  return st.teaching ? `${head} · +${round1(st.xpWeek)} XP a week${idle ? ` · ${idle}` : ''}${st.goal < l.target ? ` (stops at Lv ${st.goal}, the Trainer's level)` : ''} · ${weeksText(st.weeks)} to Lv ${st.reach}${student ? capNote(student, st.goal, l.skill) : ''}${conv}`
+    : `${head} · PAUSED: ${st.reason}${conv}`;
 }
 
 // ------------------------------------------------------------ the week
@@ -207,6 +218,52 @@ function previewOf(s: GameState, building: string, student: Merc, trainer: Merc,
   return { building, skill, from: baseLevel(student, skill), target, goal, reach, trainer: trainer.id, wp: round1(wp), xpWeek: round1(xpWeek), weeks: lessonWeeks(student, skill, reach, xpWeek), cap: capNote(student, goal, skill).trim(), idles: idlesText(s, student.id) };
 }
 
+const TICK: Record<Convert, string> = { thrall: 'th', merc: 'wo' };
+/** D-1188: what a conversion would do, in words and as a preview: "makes NAME a thrall when the lesson week runs" (and its housing, manpower). */
+function convertWords(s: GameState, c: Merc, t: Merc, to: Convert): { text: string; pv: Record<string, unknown> } | null {
+  const f = convertForecast(s, c, t, to);
+  if (f.refused) return null;
+  const room = convertShort(s, to), over = manpowerWarn(s, to);
+  const text = `${to === 'thrall' ? `makes ${c.name} a thrall when the lesson week runs (1 week)` : `wins ${c.name} over as a merc (${convertText(f)}: work ${f.work} of Resistance ${f.need})`}${room ? `; now ${room}` : ''}${over ? `. ${over}` : ''}`;
+  return { text, pv: { convert: to, convertWeeks: f.left, work: f.work, need: f.need, room, over } };
+}
+/**
+ * D-1188 (D-1103 point 775): Obedience lessons that also convert captive `c` with Trainer `t` (it must hold Intimidation): one per
+ * target with `all` (the picker), else at its top only (the Pens list, the captive cards' buttons). The top is the Trainer's level, or
+ * Obedience held where it is when the Trainer cannot raise it (the lesson then runs for the conversion alone).
+ */
+function convertChoices(s: GameState, c: Merc, t: Merc, all: boolean): Choice[] {
+  const tl = baseLevel(t, 'Intimidation'), lv = baseLevel(c, OBEDIENCE), cur = traineeOf(s, PIT), out: Choice[] = [];
+  if (tl <= 0 || t.id === c.id || !c.captive) return out;
+  const running = lessonsOf(s, PIT).find(l => l.student === c.id && l.trainer === t.id && l.skill === OBEDIENCE);
+  const targets = tl <= lv ? [lv] : all ? Array.from({ length: tl - lv }, (_, i) => tl - i) : [tl];
+  for (const to of ['thrall', 'merc'] as const) {
+    if (!all && running?.convert === to) continue; // already ticked on its lesson
+    const w = convertWords(s, c, t, to);
+    if (!w) continue;
+    for (const target of targets) {
+      const pv = { ...previewOf(s, PIT, c, t, OBEDIENCE, target), ...w.pv };
+      out.push({
+        id: `pp${idNum(c.id)}t${idNum(t.id)}k0l${target}${TICK[to]}`, group: 'lesson',
+        label: `${t.name} teaches ${c.name} Obedience ${target > lv ? `Lv ${lv} → ${target}` : `(held at Lv ${lv})`} and ${w.text}${cur && cur !== c.id ? `; replaces ${unitAt(s, cur)?.name}'s lessons (one trainee at a time)` : ''}`,
+        cmd: { t: 'lesson', building: PIT, student: c.id, trainer: t.id, skill: OBEDIENCE, target, convert: to }, preview: pv,
+      });
+    }
+  }
+  return out;
+}
+/** D-1188: the ticks on a captive's running Obedience lesson: make a thrall / win over (pc<trainer>th / wo), or untick (pc<trainer>no, its progress lost). */
+function tickChoices(s: GameState, l: Lesson, c: Merc, t: Merc): Choice[] {
+  const n = idNum(t.id), out: Choice[] = [];
+  for (const to of ['thrall', 'merc'] as const) {
+    if (l.convert === to) continue;
+    const w = convertWords(s, c, t, to);
+    if (w) out.push({ id: `pc${n}${TICK[to]}`, group: 'lesson', label: `Tick on ${c.name}'s Obedience lesson: also ${to === 'thrall' ? 'make a thrall' : 'win over as a merc'}: ${w.text}${l.convert ? ` (in place of ${l.convert === 'thrall' ? 'making a thrall' : 'winning over'}: its progress is lost)` : ''}`, cmd: { t: 'lesson', building: PIT, student: c.id, trainer: t.id, skill: OBEDIENCE, target: l.target, convert: to }, preview: { ...previewOf(s, PIT, c, t, OBEDIENCE, l.target), ...w.pv } });
+  }
+  if (l.convert && l.target > baseLevel(c, OBEDIENCE)) out.push({ id: `pc${n}no`, group: 'lesson', label: `Untick ${l.convert === 'thrall' ? 'making a thrall' : 'winning over'} on ${c.name}'s Obedience lesson (keeps teaching Obedience; the progress is lost)`, cmd: { t: 'lesson', building: PIT, student: c.id, trainer: t.id, skill: OBEDIENCE, target: l.target } });
+  return out;
+}
+
 /** The open screen's building for lessons: the Training Ground on 'training', the Pit on 'pens' (or its card). */
 function screenBuilding(s: GameState): string | null {
   const sc = s.screen;
@@ -237,6 +294,7 @@ export function trainingChoices(s: GameState): Choice[] {
           });
         }
       }
+      if (building === PIT) out.push(...convertChoices(s, picked, t, true)); // D-1188: the same Obedience lesson, ticked to convert
     }
     return out;
   }
@@ -244,17 +302,20 @@ export function trainingChoices(s: GameState): Choice[] {
     const student = unitAt(s, l.student), trainer = findUnit(s, l.trainer);
     if (!student || !trainer) continue;
     const n = idNum(trainer.id);
-    out.push({ id: `${x}x${n}`, label: `Stop ${trainer.name}'s ${l.skill} lesson to ${student.name}`, group: 'lesson', cmd: { t: 'endLesson', building, trainer: l.trainer } });
+    out.push({ id: `${x}x${n}`, label: `Stop ${trainer.name}'s ${l.skill} lesson to ${student.name}${l.convert ? ` (and its ${l.convert === 'thrall' ? 'making a thrall' : 'winning over'}: the progress is lost)` : ''}`, group: 'lesson', cmd: { t: 'endLesson', building, trainer: l.trainer } });
+    if (building === PIT && l.skill === OBEDIENCE && student.captive && trainersOf(s, building).some(t => t.id === trainer.id)) out.push(...tickChoices(s, l, student, trainer)); // D-1188
     if (trainersOf(s, building).some(t => t.id === trainer.id)) {
       for (let L = baseLevel(student, l.skill) + 1; L <= baseLevel(trainer, teacherSkill(l.skill)); L++) {
         if (L === l.target) continue;
         const pv = previewOf(s, building, student, trainer, l.skill, L);
-        out.push({ id: `${x}t${n}l${L}`, label: `Set ${student.name}'s ${l.skill} target from ${trainer.name} to Lv ${L} (${weeksText(pv.weeks as number | null)}${pv.cap ? ' ' + pv.cap : ''})`, group: 'lesson', cmd: { t: 'lesson', building, student: l.student, trainer: l.trainer, skill: l.skill, target: L }, preview: pv });
+        out.push({ id: `${x}t${n}l${L}`, label: `Set ${student.name}'s ${l.skill} target from ${trainer.name} to Lv ${L} (${weeksText(pv.weeks as number | null)}${pv.cap ? ' ' + pv.cap : ''})`, group: 'lesson', cmd: { t: 'lesson', building, student: l.student, trainer: l.trainer, skill: l.skill, target: L, ...(l.convert ? { convert: l.convert } : {}) }, preview: pv });
       }
     }
   }
+  // D-1188 (point 775: plain for a new player): each captive's quick conversion at the best Trainer's level (the Pens cards' buttons)
+  if (building === PIT) { const t = trainers.filter(x => baseLevel(x, 'Intimidation') > 0).sort((a, b) => baseLevel(b, 'Intimidation') - baseLevel(a, 'Intimidation') || a.id.localeCompare(b.id))[0]; if (t) for (const c of studentsOf(s, PIT).filter(m => m.captive)) out.push(...convertChoices(s, c, t, false)); }
   for (const m of studentsOf(s, building)) {
-    if (!trainers.some(t => t.id !== m.id && teachable(m, t, building).length)) continue;
+    if (!trainers.some(t => t.id !== m.id && (teachable(m, t, building).length || (building === PIT && m.captive && baseLevel(t, 'Intimidation') > 0)))) continue;
     out.push({ id: `${x}n${idNum(m.id)}`, label: `${m.id === cur ? 'Change' : 'Choose'} a lesson for ${m.name}${cur && cur !== m.id ? ` (in place of ${unitAt(s, cur)?.name}: one trainee at a time)` : ''}`, group: 'open', cmd: { t: 'open', screen: scr, id: m.id } });
   }
   return out;
@@ -274,12 +335,24 @@ export function applyLessonCommand(s: GameState, cmd: Extract<BaseCommand, { t: 
   if (!trainer) return err(ev, 'That unit is not in a Trainer place.');
   if (trainer.id === student.id) return err(ev, 'Nobody teaches themselves.');
   if (!learnable(student, cmd.building).includes(cmd.skill)) return err(ev, `${student.name} cannot learn ${cmd.skill} here.`);
-  const top = baseLevel(trainer, teacherSkill(cmd.skill));
-  if (cmd.target <= baseLevel(student, cmd.skill) || cmd.target > top) return err(ev, `${trainer.name} teaches ${cmd.skill} from Lv ${baseLevel(student, cmd.skill) + 1} up to Lv ${top}, their own level.`);
-  // one trainee at a time (D-1094 point 36a): a new trainee replaces the building's lessons; one lesson a Trainer
+  const top = baseLevel(trainer, teacherSkill(cmd.skill)), lv = baseLevel(student, cmd.skill);
+  // D-1188: a conversion rides only on a captive's Obedience lesson at the Pit; it may hold Obedience where it is (target = its level)
+  if (cmd.convert) {
+    if (cmd.building !== PIT || cmd.skill !== OBEDIENCE || !student.captive) return err(ev, `Only a captive's Obedience lesson at the ${PIT} makes a thrall or wins it over.`);
+    const f = convertForecast(s, student, trainer, cmd.convert);
+    if (f.refused) return err(ev, `${student.name}: ${f.refused}.`);
+  }
+  const hold = !!cmd.convert && cmd.target === lv;
+  if (!hold && (cmd.target <= lv || cmd.target > top)) return err(ev, `${trainer.name} teaches ${cmd.skill} from Lv ${lv + 1} up to Lv ${top}, their own level.`);
+  // one trainee at a time (D-1094 point 36a): a new trainee replaces the building's lessons; one lesson a Trainer. D-1188: the same
+  // lesson re-set with the same tick keeps its conversion's progress; one conversion a trainee (the other lessons' ticks cleared)
+  const prev = s.base.lessons.find(l => l.building === cmd.building && l.student === student.id && l.trainer === trainer.id && l.skill === cmd.skill);
+  const keep = !!cmd.convert && prev?.convert === cmd.convert;
   s.base.lessons = [...s.base.lessons.filter(l => l.building !== cmd.building || (l.student === student.id && l.trainer !== trainer.id)),
-    { building: cmd.building, student: student.id, trainer: trainer.id, skill: cmd.skill, target: cmd.target }];
+    { building: cmd.building, student: student.id, trainer: trainer.id, skill: cmd.skill, target: cmd.target, ...(cmd.convert ? { convert: cmd.convert, progress: keep ? prev!.progress ?? 0 : 0, weeks: keep ? prev!.weeks ?? 0 : 0 } : {}) }];
+  if (cmd.convert) for (const l of s.base.lessons) if (l.student === student.id && l.trainer !== trainer.id) { delete l.convert; delete l.progress; delete l.weeks; }
   const scr = lessonScreen(cmd.building);
   if (s.screen.name === scr && s.screen.id) s.screen = { name: scr, ...(s.screen.from ? { from: s.screen.from } : {}) };
-  info(ev, `${trainer.name} will teach ${student.name} ${cmd.skill} up to Lv ${cmd.target}.`);
+  const conv = cmd.convert ? convertForecast(s, student, trainer, cmd.convert) : null;
+  info(ev, `${trainer.name} will teach ${student.name} ${cmd.skill} ${hold ? `(held at Lv ${lv})` : `up to Lv ${cmd.target}`}${conv ? ` and ${cmd.convert === 'thrall' ? `make ${student.name} a thrall when the lesson week runs` : `win ${student.name} over as a merc (${convertText(conv)})`}` : ''}.`);
 }

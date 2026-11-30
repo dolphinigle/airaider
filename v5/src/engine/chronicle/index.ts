@@ -144,7 +144,7 @@ export function chronicleStep(input: GameState, s: GameState, ev: GameEvent[]): 
     switch (e.t) {
       case 'hire': { const m = s.roster.mercs.find(x => x.id === e.unit); if (m) notice(s, remember(s, { kind: 'joined', people: who(m.id), about: { ...(m.origin ? { ref: m.origin.from } : {}), star: starOf(m) } })); break; }
       case 'winOver': case 'enthrall': {
-        const m = [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === e.unit), w = input.roster.ward?.captive === e.unit ? input.roster.ward.warden : null;
+        const m = [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === e.unit), w = e.by ?? null; // D-1188: its Trainer
         if (m) notice(s, remember(s, { kind: e.t === 'winOver' ? 'joined' : 'enthralled', people: [...who(m.id), ...(w ? withs(w) : [])], about: { ...(e.t === 'winOver' ? { ref: 'pens' } : {}), star: starOf(m) } }), e.t === 'winOver' ? 'wonOver' : undefined);
         break;
       }

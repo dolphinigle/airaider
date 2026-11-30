@@ -101,7 +101,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect([job('Captive Market').name, job('Captive Market').skill, job('Captive Market').max, job('Captive Market').who]).toEqual(['Trafficker', 'Leadership', 1, 'merc']); // D-1068: the Inn for captives; D-1103 point 561: Leadership
     expect([job('Dormitory').name, job('Dormitory').skill, job('Dormitory').max]).toEqual(['Maid', 'Athletics', 1]); // D-1103 point 542
     expect([job('Common Room').max, job('Brewery').skill, job('Scriptorium').name, job('Atelier').skill]).toEqual([1, 'Roguery', 'Scribe', 'Artistry']); // points 532, 559, 562, 553
-    expect(JOBS['Captive Yard']!.map(j => [j.name, j.kind, j.who])).toEqual([['Warden', 'warden', 'merc']]); // D-0857: no worker Job, its Warden works a captive
+    expect(JOBS['Captive Yard']).toEqual([]); // D-1188: no Job (its Warden went to the Training Pit's Obedience lesson)
   });
   it('B2, B3: Build costs goods and gold, no Prestige, and is instant; an upgrade costs Prestige + goods + gold', () => {
     const s = rich();

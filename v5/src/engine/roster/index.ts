@@ -31,7 +31,7 @@ import { STRENGTH_WORD, pickRace, dealRelicLeans, dealUnitLeans, leanResultsText
 
 export * from './relics';
 export * from './captives';
-export * from './ward';
+export * from './convert';
 export * from './injury';
 export * from './hunger';
 export * from './finds';
@@ -48,9 +48,9 @@ import { pushFind, rareReveal } from './finds';
 import { injuryFee, injuryLabel, injuryStarText, injuryTenths, landInjury } from './injury';
 import { marketMult } from '../calendar';
 import { RARITY, lootTable, tierOdds } from '../loot/table';
-import { applyWardCommand, isLocked, wardChoices, wardOf } from './ward';
+import { applyToPens, toPensChoices } from './convert';
 import { rollOrientation } from '../relations';
-import { PENS, YARD, captivePrice, freePens, penCap as penCapOf, pensFull, pensOpen } from './captives';
+import { PENS, captivePrice, freePens, penCap as penCapOf, pensFull, pensOpen } from './captives';
 import { FACTION } from '../data/factions';
 import { CAPTIVE_MARKET, EXACT_NODE, KIN_NODE, RELIQUARY, SHARP_NODE, SKILL_NOTICE, TYPE_NOTICE, NEED_OF, activeNodes, activeSlots, buildingEff, buildingWp, buildingOutput, evictUnit, dropLessons, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, stallGold } from '../base';
 
@@ -759,7 +759,7 @@ export function sellables(s: GameState): Sellable[] {
   for (const x of ro.relics) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}${where(x)}`, price: marketPrice(x) }); // relics.md section 5: at the Market's half
   for (const c of ro.thralls) out.push({ kind: 'thrall', id: c.id, name: `${c.name} ${starText(unitStar(c))} (thrall)`, price: marketSale(c) }); // D-1094 point 13: at the Market's half
   const captives = captiveMarketOpen(s); // D-1068: captives sell once the Captive Market stands
-  for (const c of (ro.pens ?? []).filter(x => captives && !isLocked(s, x.id))) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (captive)`, price: marketSale(c) }); // D-0859: a locked captive does not sell; D-1094 point 13: half its price
+  for (const c of (ro.pens ?? []).filter(() => captives)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (captive)`, price: marketSale(c) }); // D-1094 point 13: half its price (D-1188: a captive in a conversion sells too; its lesson goes)
   for (const c of ro.met.filter(m => captives && m.captive)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (met Stranger, a captive if kept)`, price: marketSale(c) });
   // D-1094 point 13 (Claude's): a captive Unknown sells as the captive it holds would, at the Market's half
   for (const t of ro.tickets) if (t.kind === 'relic' || (t.kind === 'captive' && captives)) out.push({ kind: 'ticket', id: t.id, name: ticketShown(t), price: Math.round(ticketValue(t) * P.captives.marketCut) }); // relics.md section 5: a relic Unknown at the Market's half too
@@ -1269,7 +1269,7 @@ const KIND_VERB: Record<TicketKind, string> = { recruit: 'Meet', captive: 'Meet'
 
 /** Choices on the roster, merc, unknowns, reward and pens screens (ids: rv hire keep pass dm; the pens' cpt cpx cup, captives.ts; the merc card's su<k>, starup.ts). */
 export function rosterChoices(s: GameState): Choice[] {
-  const out: Choice[] = [...wardChoices(s), ...starUpChoices(s)], sc = s.screen.name, ro = s.roster, plan = s.phase === 'plan';
+  const out: Choice[] = [...toPensChoices(s), ...starUpChoices(s)], sc = s.screen.name, ro = s.roster, plan = s.phase === 'plan';
   if (plan && sc === 'merc') {
     const m = findUnit(s, s.screen.id ?? '');
     if (m) {
@@ -1345,7 +1345,7 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
       ev.push({ t: 'hire', unit: m.id, text: `Hired ${m.name}.${over ? ` ${over}` : ''}` }); // D-0327: its art is the fixed set's (artKey), no image call
       return;
     }
-    case 'ward': case 'unward': case 'toPens': return applyWardCommand(s, cmd, ev); // D-0857, D-0859
+    case 'toPens': return applyToPens(s, cmd, ev); // D-0857 point 1
     case 'pass': {
       const m = ro.met.find(x => x.id === cmd.unit);
       if (!m) return err(ev, 'No such Stranger.');
@@ -1367,7 +1367,6 @@ export function goneCard(s: GameState, m: Merc, cause: GoneCard['cause']): GoneC
 export function removeUnit(s: GameState, id: string, cause: 'dismissed' | 'hunger' | 'thirst', ev: GameEvent[]): void {
   const ro = s.roster, m = findUnit(s, id);
   if (!m) return;
-  const ward = wardOf(s), lost = ward?.warden === id ? ro.pens.find(c => c.id === ward.captive) : undefined;
   evictUnit(s, id);
   ro.mercs = ro.mercs.filter(x => x.id !== id);
   ro.thralls = ro.thralls.filter(x => x.id !== id);
@@ -1377,20 +1376,19 @@ export function removeUnit(s: GameState, id: string, cause: 'dismissed' | 'hunge
   ev.push(cause === 'hunger' ? { t: 'leave', unit: id, text: `${m.name} leaves for good: Food was short ${m.hunger ?? P.food.leaveAt} weeks in a row.` }
     : cause === 'thirst' ? { t: 'leave', unit: id, text: `${m.name} leaves for good: Drink was short ${m.thirst ?? P.food.leaveAt} weeks in a row.` }
     : { t: 'dismiss', unit: id, text: `${m.name} is dismissed and leaves for good.` });
-  if (lost) { ro.ward = null; ev.push({ t: 'info', text: `The ${YARD}'s Captive place is unlocked: the work on ${lost.name} is lost.` }); } // D-0859: the Warden gone ends the pair
   if (s.screen.name === 'merc' && s.screen.id === id) s.screen = { name: s.screen.from ?? 'base' };
 }
 
 /**
  * D-1127 (D-1103 point 482): a captive or thrall whose escape attempt was not stopped is gone for good (the one event that can cost a
- * unit): out of the pens (its Warden's work with it) or out of its Job and room; its card kept. False when it is no longer held.
+ * unit): out of the pens (its lessons with it) or out of its Job and room; its card kept. False when it is no longer held.
  */
 export function escapeUnit(s: GameState, id: string, ev: GameEvent[]): boolean {
   const ro = s.roster, c = ro.pens.find(x => x.id === id), th = ro.thralls.find(x => x.id === id), m = c ?? th;
   if (!m) return false;
   ro.fallen.push(goneCard(s, m, 'escaped'));
   if (th) { evictUnit(s, id); ro.thralls = ro.thralls.filter(x => x.id !== id); s.quest.plan.squad = s.quest.plan.squad.filter(x => x !== id); }
-  if (c) { ro.pens = ro.pens.filter(x => x.id !== id); dropLessons(s, id); if (ro.ward?.captive === id) ro.ward = null; }
+  if (c) { ro.pens = ro.pens.filter(x => x.id !== id); dropLessons(s, id); }
   ev.push({ t: 'leave', unit: id, text: `${m.name} escaped and is gone for good.` });
   return true;
 }
@@ -1417,7 +1415,7 @@ export function payWages(s: GameState, ev: GameEvent[]): number {
 /**
  * Step 7: skill XP from work, lessons and the quest (D-1094 points 30, 33, 36c; captives.md section 2). Character XP is gone: a unit's
  * level follows its top skill (gainSkillXp's syncLevel).
- * - Work: a week of a Job gives the skill it works (the Job's, or the line's: a Trainer's taught skill, the Warden's
+ * - Work: a week of a Job gives the skill it works (the Job's, or the line's: a Trainer's taught skill
  *   order) organicXp at the unit's level: the bar at that level / the key table's weeks there. Patients rest: none (Claude's reading).
  * - A lesson (the Training Ground's, the Training Pit's): P.training.xpPerWp a point of its Trainer's work, never past the lesson's goal
  *   (`w.target`, already held to the Trainer's level); the trainee may be a captive in the pens.
@@ -1440,7 +1438,7 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
     }
     const job = JOBS[w.building]?.find(j => j.name === w.job);
     if (job?.kind === 'patient' || job?.kind === 'trainee') continue;
-    const k = (w.skill && m.skills[w.skill as SkillName] ? w.skill as SkillName : null) ?? job?.skill ?? null; // a Trainer's taught one, the Warden's order's
+    const k = (w.skill && m.skills[w.skill as SkillName] ? w.skill as SkillName : null) ?? job?.skill ?? null; // a Trainer's taught one
     if (k) gainSkillXp(m, k, organicXp(m.skills[k]?.level ?? m.level), ev, 'work', true); // D-1158: the skill's own level, x its headroom
   }
   const run = s.quest.run;

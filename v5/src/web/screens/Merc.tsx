@@ -15,7 +15,7 @@ import {
   P, awayIds, jobOf, TYPE_GLYPH, quartersPicks, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, marketSale, captiveWants, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, starCap, starUpOpen, starUpRows,
   tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, improvisedText, healFee, healFeeText, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, type StarUpRow,
-  captiveWardNote, lockText, xpBoostText, type AbilityView,
+  captiveConvertHint, captiveConvertNote, xpBoostText, type AbilityView,
 } from '../../engine/index';
 import { CLASS_IMG, SKILL_ICON, TYPE_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
 import { ChoiceBtn, Frames, SpeechBubble, Splash, type Send } from '../ui';
@@ -429,7 +429,7 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
             </span>
           </div>
           {wants.map(w => <p key={w} data-testid="captive-want">⚖️ {w}</p>)}
-          {captiveWardNote(s, m) && <p className="warnline" data-testid="captive-ward">🔒 {captiveWardNote(s, m)}</p>}
+          <p className={captiveConvertNote(s, m) ? 'warnline' : 'note'} data-testid="captive-convert">⛓ {captiveConvertNote(s, m) || captiveConvertHint(s, m)}</p>
           <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
           <EpithetLine m={m} />
           <Bio m={m} />
@@ -507,7 +507,7 @@ export function MercCard({ s, cs, send, act }: ScreenProps) {
   const captive = m ? undefined : findCaptive(s, s.screen.id ?? '');
   if (captive) return <CaptiveCard s={s} cs={cs} send={send} m={captive} />;
   if (!m) return <section className="screen"><ScreenHead title="Gone" cs={cs} send={send} /></section>;
-  const lv = byId(cs, 'lv'), dm = byId(cs, 'dm'), pb = cs.find(c => c.cmd.t === 'toPens'), lock = lockText(s, m.id);
+  const lv = byId(cs, 'lv'), dm = byId(cs, 'dm'), pb = cs.find(c => c.cmd.t === 'toPens');
   return (
     <section className="screen">
       <ScreenHead title={<>{m.name} <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send}
@@ -521,7 +521,6 @@ export function MercCard({ s, cs, send, act }: ScreenProps) {
             <Who s={s} m={m} />
             {!m.thrall && <PowerEmblem s={s} m={m} />}
           </div>
-          {lock && <p className="warnline" data-testid="merc-lock">🔒 {lock} (unlock it on the {"Captive Yard"} card or Pens: the progress resets)</p>}
           {pb && <p className="row" data-testid="to-pens"><ChoiceBtn c={pb} send={send} kind="small" title={pb.label}>↩ Back to the pens</ChoiceBtn><span className="note small"> free: keeps its skills and traits, loses its level; frees its cell</span></p>}
           <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
           <EpithetLine m={m} />

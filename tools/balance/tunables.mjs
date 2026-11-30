@@ -85,7 +85,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // walkthrough's merc's Morale less one everyday moodlet's (Beside a rival, the engine's moodletMoraleOf: a fixed 1 at every level since
   // D-1133, D-1103 point 516, so the cap does not bind), at most this (derive.mjs, R34)
   LEEWAY_MAX: 2,
-  // D-1178: the Warden's Resistance keeps the old Forge need table's own written method (1★ a skill-3 worker in a bare building, 5★ a
+  // D-1178: a captive's Resistance (D-1188: won over in the Training Pit's Obedience lesson, was the Warden's) keeps the old Forge need table's own written method (1★ a skill-3 worker in a bare building, 5★ a
   // skill-15 one with every step and upgrade); its inputs were the Forge's mods, frozen here as numbers when the Forge was removed
   OLD_FORGE_MODS: { tierStep: 0.05, upgrade: 0.25 },
   OLD_MORALE_POINTS: { traits: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2 } }, // D-1178: the Blessed relic trait is gone                                         // the display scale: 1 WP = 10 Morale = 10 Terror = 10 Prestige = 10 gold

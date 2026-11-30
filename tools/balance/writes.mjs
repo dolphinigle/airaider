@@ -74,7 +74,7 @@ export function writes(D, C) {
     { path: 'roster.injuryFee', value: D.misc.injuryFee, cite: `${doc('misc')}: geometric from T.INJURY_FIRST to the weekly quest's injury cap (injuryCapShare x (1 - 1/mult) x its reward) at T.MAX_LEVEL (D-1112, D-1113)` },
     { path: 'roster.injuryCapShare', value: T.INJURY_CAP_SHARE, cite: `${doc('misc')}: INJURY_CAP_SHARE (D-1112)` },
     { path: 'food.fedShare', value: D.morale.fedShare, cite: `${doc('misc')}: fed = 1 / the basic needs (data BASIC_NEEDS, five) of the Food (Drink) item (one basic need of the Lv 1 row's five)` },
-    // relics.md section 8, D-1178: the Forge is gone; the Warden's Resistance keeps the old Forge need table's numbers (P.captives.resistance)
+    // relics.md section 8, D-1178: the Forge is gone; a captive's Resistance (D-1188: the Pit's win-over, was the Warden's) keeps the old Forge need table's numbers (P.captives.resistance)
     { path: 'captives.resistance', value: D.misc.forgeNeed, cite: `${doc('misc')}: 1★ a skill-3 worker in a bare building, 5★ a skill-15 one with every step and upgrade, at base WP 1 + INCREMENT x (skill - 1) (the old Forge need table)` },
     // ---- quests, the office, the Market
     { path: 'quest.wpPerLevel', value: T.INCREMENT, cite: `${doc('key-table')}: the key table's increment`, from: A },

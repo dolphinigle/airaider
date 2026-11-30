@@ -17,7 +17,7 @@ import { chance, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
 import { activeNodes, activeTier, buildingEff, dropLessons, goodValue, holderOf, homeJobsOf, lessonsOf, ownGoods, resting, unlockedGoods } from '../base';
 import { worldLevel, worldSquad } from '../quest/board';
-import { isLocked, baseLevel, captivePrice, gainSkillXp, goneCard, organicXp, pensOpen, thingPrice } from '../roster';
+import { baseLevel, captivePrice, gainSkillXp, goneCard, organicXp, pensOpen, thingPrice } from '../roster';
 import { OFFICE, loansOf, offerById } from './read';
 import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
 import { goldShare } from '../loot/table';
@@ -109,7 +109,7 @@ export const supplyUnit = (g: string): number => goldValue(g) * supplyMultOf(g);
 /** The mercs who can take a loan now: BASE skill at the ask or better, at home (not in the planned squad, not on another loan, not resting as a Patient). */
 export function loanCandidates(s: GameState, o: LoanOffer): Merc[] {
   const taken = new Set(loansOf(s).filter(x => x.id !== o.id).map(x => x.unit));
-  return s.roster.mercs.filter(m => baseLevel(m, o.skill as SkillName) >= o.level && !s.quest.plan.squad.includes(m.id) && !taken.has(m.id) && !resting(s, m.id) && !isLocked(s, m.id)); // D-0859: a locked Warden stays home
+  return s.roster.mercs.filter(m => baseLevel(m, o.skill as SkillName) >= o.level && !s.quest.plan.squad.includes(m.id) && !taken.has(m.id) && !resting(s, m.id)); // D-0859's lock went with the Warden (D-1188); a locked Warden stays home
 }
 
 
@@ -153,8 +153,8 @@ function dealLoan(s: GameState, pay: OfficePay, dealt: DealPick | null = null): 
 
 /** The captive sale's ask kinds: its race, a trait (personality, body, mark) or its background (the page's "a captive request's race and trait", "background"). */
 const ASK_KIND: Record<string, CaptiveOffer['trait']['kind']> = { race: 'race', background: 'background', personality: 'trait', body: 'trait', mark: 'trait' };
-/** The captives in the pens a sale could ask about (not locked by the Warden, D-0859). */
-const saleCaptives = (s: GameState): Merc[] => (pensOpen(s) ? s.roster.pens ?? [] : []).filter(c => !isLocked(s, c.id));
+/** The captives in the pens a sale could ask about. */
+const saleCaptives = (s: GameState): Merc[] => (pensOpen(s) ? s.roster.pens ?? [] : []);
 /** The relics held with a Style quality (a relic request asks one Style). */
 const styledRelics = (s: GameState): Relic[] => s.roster.relics.filter(x => x.qualities.some(q => q.group === 'Style'));
 /** The extra offer kinds a relation event can deal this week (D-1137): a captive sale while a captive sits in the pens, a relic request while a relic with a Style is held. */

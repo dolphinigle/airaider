@@ -5,7 +5,7 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { bedsInfirmary, openBeds } from './unlock-helpers';
 import { aiRequests, choices, freePens, newGame, step } from '../src/engine';
-import { WARD_NODE, makeBuilding } from '../src/engine/base';
+import { makeBuilding } from '../src/engine/base';
 import { BROKER } from '../src/engine/contracts';
 import { OBEDIENCE, PIT, YARD, newMerc, newTicket, skillXpTo } from '../src/engine/roster';
 import { HABITS, autoPick, candidates, setIgnoreOptional } from '../src/cli/policy';
@@ -101,24 +101,6 @@ describe('D-0428 S5: the auto-player with the pens', () => {
     expect(caps.map(c => c.id)).toContain((r.cmd as { student: string }).student);
   });
 
-  it.skip('D-0857: buys the Interrogation Room once the pens hold captives, and seats a captive to break only with a free cell', () => {
-    const { s, caps } = pensBase([1, 1]);
-    s.gold = 400;
-    s.stock.wood = 50;
-    s.base.buildings.Library ??= makeBuilding('Library', 13); // Prestige (an upgrade holds it)
-    s.base.prestige.held = 50;
-    expect(candidates(s).some(c => c.kind === 'node' && c.building === YARD && c.node === WARD_NODE)).toBe(true);
-    const y = s.base.buildings[YARD]!; y.nodes[WARD_NODE] = 1; y.jobs[0]!.slots = 1;
-    const w = s.roster.mercs.find(m => !m.battle.length) ?? s.roster.mercs[0]!;
-    w.battle = []; w.skills.Intimidation = { star: 3, level: 8, xp: 0 }; w.level = 10; w.morale = 1e9; w.moraleLevel = 10;
-    const d = s.base.buildings.Dormitory!; // spare hands: the ration and food places take the starters first
-    for (let i = 0; i < 4; i++) { const m = newMerc(s); s.roster.mercs.push(m); while (d.rooms.length <= s.roster.mercs.length) d.rooms.push({ variant: 0, occupant: null }); d.rooms.find(r => !r.occupant)!.occupant = m.id; }
-    expect(playUntil(clone(s), c => c.t === 'ward').cmd).toBeNull(); // no Prison: no thrall
-    s.base.buildings[QUARTERS] ??= makeBuilding(QUARTERS, 13);
-    const r = playUntil(s, c => c.t === 'ward');
-    expect(r.cmd).toMatchObject({ t: 'ward', order: 'break' });
-    expect(caps.map(c => c.id)).toContain((r.cmd as { unit: string }).unit);
-  });
 });
 
 describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens)', () => {
@@ -139,7 +121,7 @@ describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens)', () =
     let s = newGame({ seed: 3 });
     for (let i = 0; i < 20000 && s.history.length < 10; i++) {
       const c = autoPick(s, choices(s))!;
-      expect(c.cmd.t === 'ward' || (c.cmd.t === 'lesson' && c.cmd.building === PIT)).toBe(false);
+      expect(c.cmd.t === 'lesson' && c.cmd.building === PIT).toBe(false);
       s = step(s, c.cmd).state;
     }
     expect(s.history.length).toBe(10);

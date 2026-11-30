@@ -4,15 +4,16 @@
 // Trainers). The Broker's Hall's open requests as small cards: the asked skills and levels, the trait, the budget, the captives that fill
 // it (a face with ✓) or could train toward it, the weeks left as Pips; a tap walks to the requests screen. One card per captive: a big
 // portrait (opens its card), stars, race and gender, Obedience (⛓, its cap) and the skills as icon tiles with stars and level (lit while
-// taught), traits as icons, its worth; Sell at the Market's half; D-0857: Break / Win over with the forecast written on them (or why
-// not), the Captive place note. The Warden panel (Ward.tsx) heads the list; the thralls can go back to the pens (pb). Every number is the
-// engine's (captivePrice, marketSale, pitXp, penCap, freePens, freeCells, openRequests, requestMatches, requestNear, wardForecast, wardWhy,
+// taught), traits as icons, its worth; Sell at the Market's half; D-1188 (D-1103 point 775): the plain how-to line (or its conversion's
+// progress) and Make a thrall / Win over buttons with the weeks on them: each starts the captive's Obedience lesson at the Training Pit with
+// the tick (the engine's pp…th / wo choices), or says why not. The thralls can go back to the pens (pb). Every number is the
+// engine's (captivePrice, marketSale, pitXp, penCap, freePens, freeCells, openRequests, requestMatches, requestNear, convertForecast,
 // skillBar); every press a listed choice or a walk through listed ones. The CLI prints the same screen from `pensLines` (text parity).
 
-import type { BrokerRequest, GameState, Merc } from '../../engine/types';
+import type { BrokerRequest, Choice, Convert, GameState, Merc } from '../../engine/types';
 import { ALL_SKILLS, raceLabel, type SkillName } from '../../engine/data';
 import {
-  PIT, PENS, YARD, captivePrice, captiveWants, captiveWardNote, freeCells, freePens, lessonsFor, marketSale, openRequests, penCap, pensFull, pensLines,
+  PIT, PENS, captiveConvertHint, captiveConvertNote, convertForecast, convertTrainer, captivePrice, captiveWants, freeCells, freePens, lessonsFor, marketSale, openRequests, penCap, pensFull, pensLines,
   pensOpen, pensWaiting, pitXp, requestAskText, requestMatches, requestNear, requestWeeksLeft, skillBar, skillXpNeed, starCap, traitGlyph,
 } from '../../engine/index';
 import { byId, findChoice } from '../look';
@@ -25,7 +26,6 @@ import type { ScreenProps } from './props';
 import './housing.css';
 import { SkillIcon } from '../SkillIcon';
 import { TraitArt } from '../TraitArt';
-import { WardButtons, WardPanel } from './Ward';
 import { LessonBench } from './Training';
 
 type Cs = Pick<ScreenProps, 's' | 'cs' | 'send'>;
@@ -53,8 +53,20 @@ function ObedienceTile({ s, c }: { s: GameState; c: Merc }) {
   );
 }
 
+/** D-1188: the captive card's Make a thrall / Win over buttons: each starts its Obedience lesson at the Pit with the tick, weeks on it (or why not). */
+function ConvertButtons({ s, cs, send, c }: Cs & { c: Merc }) {
+  const t = convertTrainer(s);
+  const btn = (to: Convert) => {
+    const ch = cs.find((x): x is Choice => x.cmd.t === 'lesson' && x.cmd.student === c.id && x.cmd.convert === to);
+    const f = t ? convertForecast(s, c, t, to) : null;
+    const why = !s.base.buildings[PIT] ? `build the ${PIT}` : !t ? `put a Trainer with Intimidation in the ${PIT}` : f?.refused || undefined;
+    return <ChoiceBtn key={to} c={ch} send={send} kind="small" title={ch?.label} why={why}>{to === 'thrall' ? '⛓ Make a thrall' : '🤝 Win over'}{ch && f ? ` · ${to === 'thrall' ? '1 wk' : `${f.left} wk`}` : ''}</ChoiceBtn>;
+  };
+  return <>{btn('thrall')}{btn('merc')}</>;
+}
+
 function CaptiveCard({ s, cs, send, c }: Cs & { c: Merc }) {
-  const sell = findChoice(cs, 'sell', x => x.id === c.id), note = captiveWardNote(s, c);
+  const sell = findChoice(cs, 'sell', x => x.id === c.id), note = captiveConvertNote(s, c);
   const open = cs.find(x => x.cmd.t === 'open' && x.cmd.screen === 'merc' && x.cmd.id === c.id);
   const skills = ALL_SKILLS.filter(k => c.skills[k]).sort((a, b) => c.skills[b]!.star - c.skills[a]!.star || c.skills[b]!.level - c.skills[a]!.level);
   const who = c.traits.filter(t => WHO.includes(t.kind)), traits = c.traits.filter(t => !WHO.includes(t.kind));
@@ -69,10 +81,10 @@ function CaptiveCard({ s, cs, send, c }: Cs & { c: Merc }) {
         <span className="pn-skills"><ObedienceTile s={s} c={c} />{skills.map(k => <SkillTile key={k} s={s} c={c} k={k} />)}</span>
         {traits.length > 0 && <span className="pn-traits">{traits.map((t, i) => <span key={i} className="pn-ti" {...tip([t.name, t.kind])}><TraitArt kind={t.kind} name={t.name} /></span>)}</span>}
         <span className="pn-worth"><Chip size="sm" icon="💰" n={price} tone="gold" tip={['Worth', `${price} gold: its star and the XP its skills hold`, 'a Broker\'s Hall request pays all of it and a bonus']} /></span>
-        {note && <p className="note" data-testid="captive-ward">🔒 {note}</p>}
+        <p className={note ? 'warnline' : 'note'} data-testid="captive-convert">⛓ {note || captiveConvertHint(s, c)}</p>
         <span className="pn-acts">
-          <ChoiceBtn c={sell} send={send} kind="small" title={sell?.label} why={note ? 'locked in the Captive place' : undefined}>🪙{sale} Sell</ChoiceBtn>
-          {!note && <WardButtons s={s} cs={cs} send={send} c={c} />}
+          <ChoiceBtn c={sell} send={send} kind="small" title={sell?.label}>🪙{sale} Sell</ChoiceBtn>
+          {!note && <ConvertButtons s={s} cs={cs} send={send} c={c} />}
         </span>
       </div>
     </div>
@@ -95,7 +107,7 @@ function Request({ s, r, go }: { s: GameState; r: BrokerRequest; go?: () => void
 }
 
 export function Pens({ s, cs, send, act }: ScreenProps) {
-  const rules = ['Pens', 'Captives never work, quest or draw a wage.', `Train them at the ${PIT}: Obedience first, it caps every other skill. Sell to a Broker's Hall request (its full worth and a bonus), at the Captive Market for half, or have the ${YARD}'s Warden break one into a thrall or win it over into a merc.`, 'A thrall can come back to the pens for free.'];
+  const rules = ['Pens', 'Captives never work, quest or draw a wage.', `Train them at the ${PIT}: Obedience first, it caps every other skill. Its Obedience lesson can also make a captive a thrall (1 week) or win it over as a merc (more weeks): tick it on the lesson. Sell to a Broker's Hall request (its full worth and a bonus) or at the Captive Market for half.`, 'A thrall can come back to the pens for free.'];
   const title = <>Pens <span className="pn-info" tabIndex={0} {...tip(rules)}>ⓘ</span></>;
   if (!pensOpen(s)) return <section className="screen pn" data-testid="pens"><ScreenHead title={title} cs={cs} send={send} /><p className="note" {...tip([pensLines(s)[0]])}>🔒 Build the {PENS}</p></section>;
   const ro = s.roster, pit = s.base.buildings[PIT], xp = pitXp(s);
@@ -113,7 +125,6 @@ export function Pens({ s, cs, send, act }: ScreenProps) {
         {strangers > 0 && <Chip icon="❔" n={strangers} tone={freePens(s) <= 0 ? 'warn' : 'plain'} tip={['Captive Strangers', waiting, freePens(s) <= 0 ? pensFull(s) : null]}
           onClick={() => walkTo(cs, act, now => byId(now, 'unknowns'))} />}
       </span>} />
-      <WardPanel s={s} cs={cs} send={send} />
       {pit && <LessonBench s={s} cs={cs} send={send} act={act} building={PIT} />}
       {bs.length > 0 && <div className="pn-buyers" data-testid="captive-requests">{bs.map(({ r }) => <Request key={r.id} s={s} r={r} go={() => walkTo(cs, act, now => byId(now, 'contracts'))} />)}</div>}
       {ro.pens.length
@@ -121,7 +132,7 @@ export function Pens({ s, cs, send, act }: ScreenProps) {
         : <p className="note pn-empty">⛓ No captives yet: keep one on Unknowns</p>}
       {back.length > 0 && <div className="row" data-testid="to-pens"><span className="note">↩ Back to the pens (free, keeps its skills, traits and Obedience):</span>
         {back.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small" title={c.label}>↩ {s.roster.thralls.find(t => t.id === (c.cmd as { unit: string }).unit)?.name ?? '?'}</ChoiceBtn>)}</div>}
-      <Rest cs={cs} send={send} handled={['sell', 'lesson', 'endLesson', 'assign', 'unassign', 'ward', 'unward', 'toPens', 'open']} />
+      <Rest cs={cs} send={send} handled={['sell', 'lesson', 'endLesson', 'assign', 'unassign', 'toPens', 'open']} />
     </section>
   );
 }

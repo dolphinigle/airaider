@@ -6425,14 +6425,7 @@
    "category": "Captives",
    "name": "Captive Yard",
    "status": "settled",
-   "jobs": [
-    {
-     "name": "Warden",
-     "skill": "the order's skill: Intimidation to break, Negotiation to win over; mercs only",
-     "slots": 1,
-     "note": "with the Interrogation Room"
-    }
-   ],
+   "jobs": [],
    "base": {
     "goods": [
      "herbs",
@@ -6442,11 +6435,6 @@
    },
    "opens": null,
    "upgrades": [
-    {
-     "kind": "special",
-     "name": "Interrogation Room",
-     "tier": 1
-    },
     {
      "kind": "toggle",
      "name": "Basic clothes",
@@ -6545,7 +6533,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "The Interrogation Room opens the Warden and the Captive place beside it: a merc breaks a captive into a thrall or wins it over into a merc over the weeks. The Warden's work is not Wellbeing's: the Yard serves Wellbeing with nobody in it."
+   "note": "The thralls' Wellbeing, served with nobody in it. A captive becomes a thrall or a merc in the Training Pit's Obedience lesson (the Warden, its Captive place and the Interrogation Room went with that)."
   },
   {
    "category": "Captives",
@@ -7033,7 +7021,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Captives and thralls never learn Intimidation."
+   "note": "Captives and thralls never learn Intimidation. A captive's Obedience lesson can also make it a thrall (that lesson week) or win it over as a merc (1 + slope x (1 - the Trainer's work / its Resistance) weeks), with no upgrade."
   },
   {
    "category": "Quest and other",
