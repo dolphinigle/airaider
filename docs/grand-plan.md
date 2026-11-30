@@ -79,6 +79,7 @@ Sources: partner.steamgames.com docs on the Content Survey, Early Access, the ap
 - **D-0247:** the shipped game sends every AI call through our server; players buy AI tokens.
 - **D-0248:** a token pack sells at about twice its provider cost ($6 buys $3 of calls).
 - **D-0124, D-0209:** `gpt-6-luna` for text; play-time images on a cheap model.
+- **D-1103 point 722: GAMIFICATION of the UIs is a major key point of the real game.** The designer, verbatim: "(add the GAMIFICATION as a major key point in when making the real game)" "GAMIFICATION of uis". Every screen is a game surface, not a spreadsheet: icons and art over words, one key number, gauges and slots, drag and drop, juicy feedback on every action (a match glows, a level-up pops), roleplaying names, no jargon or raw tables, no hover-only facts. The prototype's screens are the floor, not the target.
 
 ## Risks to watch
 
