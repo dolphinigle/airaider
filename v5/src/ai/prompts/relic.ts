@@ -13,14 +13,16 @@ export function relicPrompt(r: RelicReq): AiPrompt {
   const carries = `It carries ${list(r.qualities.map(q => (q.startsWith('help with ') ? `help with ${gloss(q.slice(10))}` : q)))}.`;
   const kinds = [`kind: what it is, one of ${list(r.kinds)}.`, 'name: two to four words naming it as that kind, with its look.'];
   if (r.maker) {
+    const may = [r.memory ? 'the memory' : '', r.material ? `the relic it was made from (${r.material.name})` : ''].filter(Boolean).join(' or ');
     const user = [
       `A relic ${r.maker} made: ${typeWord(r.type)}.`,
       carries,
-      ...(r.material ? [`It was made from ${r.material.name}, ${typeWord(r.material.type)} given up for it.`] : []),
+      ...(r.material ? [`It was made from another relic given up for it: ${r.material.name}, ${typeWord(r.material.type)}.`] : []),
       ...(r.memory ? [`A memory of ${r.maker}'s: ${r.memory}`] : []),
       '',
-      ...kinds,
-      `line: two plain sentences describing the piece as a work of art, under thirty words: what it shows, and how ${r.maker} made it${r.memory || r.material ? `. It may show the memory${r.material ? ' or what it was made from' : ''}` : ''}.`,
+      `kind: the kind of piece its powers suit, one of ${list(r.kinds)}.`,
+      'name: two to four words: a word for the item itself and its look.',
+      `line: two plain sentences, under thirty words in total, describing the piece as a work of art: the picture worked into it, and how ${r.maker} made it.${may ? ` For its picture, pick ${may}.` : ''} Call any person shown by name.`,
     ].join('\n');
     return { name: 'relic', system: SYSTEM, user, schema: obj({ kind: strEnum(r.kinds.length ? r.kinds : ['thing']), name: str, line: str }) };
   }

@@ -49,7 +49,7 @@
 .rl-hint { margin: 6px 0; }
 /* D-1181: a crafted relic's facts (Made by with the face, the material chip), its lore, and the stock's material slot */
 .rl-made { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; }
-.rl-maker, .rl-mat { display: inline-flex; align-items: center; gap: 6px; }
+.rl-maker, .rl-mat { display: inline-flex; align-items: center; gap: 6px; --face-size: 28px; }
 .rl-mat { padding: 1px 8px; border-radius: 999px; border: 1px solid var(--hair); background: var(--panel); }
 .rl-gone { font-family: "Game Emoji", sans-serif; }
 .rl-lore { margin: 0; font-size: 13px; font-style: italic; color: var(--ink); }

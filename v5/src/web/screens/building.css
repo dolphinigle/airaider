@@ -164,7 +164,7 @@
 .bs-seekodds { font: 600 var(--t-sm) var(--body); color: var(--muted); }
 .bs-seekbtns { margin-left: auto; display: inline-flex; gap: var(--s1); }
 .bs-craft { margin: 0 0 var(--s1); } /* D-1181: the Reliquary's craft */
-.bs-artisan { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
+.bs-artisan { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s1); --face-size: 36px; }
 .bs-oneof { display: inline-flex; align-items: center; gap: 4px; padding: 0 6px; border: 1px dashed var(--line, #8886); border-radius: 8px; }
 /* the Patient picker: the injury and its treatment fee, written before the pick */
 .jb-pinj { flex-basis: 100%; font: 600 var(--t-sm) var(--body); color: var(--ink); }

@@ -1,5 +1,6 @@
-// GUI look, the Relic menu (D-1179): loads a save with the Reliquary built (`npx tsx test/gui/relics-save.ts <path>`), opens the Relic
-// menu, picks a unit; screenshots to --out (default test/screens/).
+// GUI look, the Relic menu (D-1179): loads a save with the Reliquary built (`npx tsx test/gui/relics-save.ts <path>`), shows the
+// Reliquary's card (D-1181: the craft panel, the Artisan, the next relic's leans, the material slot), opens the Relic menu, picks a unit;
+// screenshots to --out (default test/screens/).
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/relics.mjs --save <path> [--out <dir>] [--url http://localhost:5199/]
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -30,9 +31,12 @@ await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), save);
 await page.reload();
 await page.locator('button:has-text("Continue")').first().click();
+await page.waitForSelector('[data-testid="artisan-panel"]');
+await shot('reliquary-craft');
+await page.locator('[data-testid="reliquary-to-menu"]').click();
 await page.waitForSelector('[data-testid="relics-screen"]');
 await shot('menu');
-await page.locator('[data-testid="relic-unit"]').nth(2).click();
+await page.locator('[data-testid="relic-unit"]').nth(2).click(); // a unit holding none: the crafted relic's Made by among the offers
 await page.waitForSelector('[data-testid="relic-picked"]');
 await shot('picked');
 await page.locator('[data-testid="relic-unit"]').first().click();
