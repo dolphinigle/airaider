@@ -476,6 +476,6 @@ The designer, verbatim: "pls add todo for final game to "integerize" most things
 
 ## FT-053 — Design character names
 
-**Status:** todo, not designed · **Reported:** 2026-11-30 (D-1103 point 729)
+**Status:** being designed by Claude (D-1103 point 730: "names should be engine-given not ai-given") · **Reported:** 2026-11-30 (D-1103 point 729)
 
 The designer, verbatim: "pls add todo: character names havent been designe/worked on i think". Today a unit's name is dealt by the engine (`v5/src/engine/text/index.ts`: short fixed first-name and surname lists per people in `PEOPLE_NAMES`, a generic `FIRST` / `LAST` fallback), and the recruit call takes the dealt name as given (D-0614). Nothing has designed them: how names sound per race and people, how many there are (repeats show up fast with ~10 names a list), whether surnames, titles or nicknames are used, and whether thralls and foes are named the same way. The design is the designer's to open.
