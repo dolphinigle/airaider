@@ -5,6 +5,7 @@
 // D-0607: every merc whose level-up Morale holds speaks first, on top of the others. Dialogue only: no rule, no rng (hashed).
 // D-1180 (D-1103 point 714: "Mercs should COMMENT on context"): each note sits in a topic section (TOPIC_OF), under that section's facts
 // (week/topics.ts); D-1103 point 745: as many bubbles as before the sections (pickNotes), so a section may hold none or one.
+import { unmetShown } from './unmet';
 import { P } from '../params';
 import type { GameEvent, GameState, Merc, NoteKind, ReportNote, ReportTopic, Ticket, WeekReport } from '../types';
 import { hungerStatus, moraleNeed, unitStar, xpBar } from '../roster';
@@ -82,7 +83,7 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
       own(m, 'newcomer', `is new to the company this week, ${grade('recruit', st) === 'a rare talent' ? 'a rare talent' : grade('recruit', st)}`);
       if (rare(st) && m.ticket) raw.push({ kind: 'rare', why: `saw ${m.name} join, a rare talent`, who: all.filter(id => id !== m.id), topic: 'company' });
     }
-    const short = hungerStatus(m)[0]?.need ?? m.unmet?.[0];
+    const short = hungerStatus(m)[0]?.need ?? m.unmet?.find(n => unmetShown(s, n)); // D-1103 point 758
     if (short) own(m, 'hungry', `went without ${short.toLowerCase()}`);
     const mo = r.morale.find(y => y.unit === m.id), swing = m.joined === s.week ? undefined : mo; // D-1180: a newcomer had no Morale before this week, so no swing
     if (swing && swing.after - swing.before >= P.ai.moraleSwing) own(m, 'cheered', 'is in better spirits');

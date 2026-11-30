@@ -4,6 +4,7 @@
 // section's facts, written out to read on their own, built once as the week resolves and stored on the report (WeekReport.topics),
 // then the comments of the mercs it concerns (the week's notes, week/notes.ts, in their topic). A section shows when it has a fact or
 // a comment, so a card stands even when nobody speaks of it. Both UIs print the same (reportSections). Read only: no rule, no rng.
+import { unmetShown } from './unmet';
 import { P } from '../params';
 import type { GameEvent, GameState, Merc, ReportTopic, TopicFact, WeekReport } from '../types';
 import { BUILDINGS, RUNG_GLYPH } from '../data';
@@ -124,9 +125,9 @@ export function weekTopics(s: GameState, r: WeekReport, away: string[], evs: Gam
   const out0 = [...new Set(evs.flatMap(e => (e.t === 'shortage' ? [e.good.split('/')[0]!] : [])))];
   for (const g of out0) add('needs', { icon: '⚠', tone: 'bad', text: `Out of ${g}.`, kind: 'out', good: g, short: 'out' });
   const unmet = new Map<string, string[]>();
-  for (const m of s.roster.mercs) for (const n of m.unmet ?? []) unmet.set(n, [...(unmet.get(n) ?? []), m.name]);
+  for (const m of s.roster.mercs) for (const n of m.unmet ?? []) if (unmetShown(s, n)) unmet.set(n, [...(unmet.get(n) ?? []), m.name]); // D-1103 point 758
   const unmetIds = new Map<string, string[]>();
-  for (const m of s.roster.mercs) for (const n of m.unmet ?? []) unmetIds.set(n, [...(unmetIds.get(n) ?? []), m.id]);
+  for (const m of s.roster.mercs) for (const n of m.unmet ?? []) if (unmetShown(s, n)) unmetIds.set(n, [...(unmetIds.get(n) ?? []), m.id]);
   for (const [n, who] of unmet) add('needs', { icon: '🍽', tone: 'bad', text: `${n} unmet for ${who.length} merc${who.length === 1 ? '' : 's'}: ${who.join(', ')}`, kind: 'unmet', units: unmetIds.get(n), short: `${n} unmet` });
   for (const m of s.roster.mercs) for (const h of hungerStatus(m)) add('needs', { icon: h.need === 'Food' ? '🍞' : '💧', unit: m.id, tone: h.leaving ? 'bad' : 'warn', text: `${name(m)}: ${h.text}`,
     kind: 'hunger', short: h.leaving ? 'leaves if short again' : `${h.need} short`, parts: [{ icon: h.need === 'Food' ? '🍞' : '💧', n: `${h.streak} / ${P.food.leaveAt}`, text: 'weeks', tone: h.leaving ? 'bad' : 'warn' }] });

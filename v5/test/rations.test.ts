@@ -320,3 +320,24 @@ describe('determinism', () => {
     expect(play()).toBe(play());
   });
 });
+
+describe('D-1103 points 758-759: unmet needs and the banner rows', () => {
+  it('an unmet need is an alert only once its building stands; Entertainment and Quarters get a banner row once in stock or served', async () => {
+    const { unmetByNeed, unmetShown } = await import('../src/engine/week');
+    const { makeBuilding } = await import('../src/engine/base');
+    const s = newGame({ seed: 5 });
+    for (const m of s.roster.mercs) m.unmet = ['Clothing'];
+    delete s.base.buildings.Laundry;
+    expect(unmetShown(s, 'Clothing')).toBe(false);
+    expect(unmetByNeed(s).Clothing).toBeUndefined();
+    s.base.buildings.Laundry = makeBuilding('Laundry', 40);
+    expect(unmetByNeed(s).Clothing).toHaveLength(s.roster.mercs.length);
+    const rows = (x: GameState) => rationView({ ...x, screen: { name: 'base' } }, null).map(r => r.need);
+    delete s.base.buildings.Dormitory; delete s.base.buildings['Common Room'];
+    s.stock.hides = 0; s.stock.smokeleaf = 0;
+    expect(rows(s)).not.toContain('Quarters');
+    s.stock.hides = 3; s.stock.smokeleaf = 2;
+    expect(rows(s)).toEqual(expect.arrayContaining(['Quarters', 'Entertainment']));
+    expect(rationView(s, null).find(r => r.need === 'Quarters')).toMatchObject({ goods: expect.arrayContaining(['hides']), out: false, low: false });
+  });
+});

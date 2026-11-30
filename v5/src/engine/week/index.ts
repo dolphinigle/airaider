@@ -13,7 +13,10 @@ import { weekNotes } from './notes';
 import { weekTopics } from './topics';
 import { relicMenuOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { supported, wardWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
-import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data';
+import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
+import { needItems } from '../base/tree';
+import { unmetShown } from './unmet';
+export { unmetShown } from './unmet';
 import type { SkillName } from '../data/content';
 import { RATION_GOOD, madeAt, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
@@ -53,7 +56,7 @@ export interface WeekPreview {
 /** D-0546: each basic need left unmet in a state's last consumption (Merc.unmet), with the mercs' names. */
 export function unmetByNeed(st: GameState): Record<string, string[]> {
   const out: Record<string, string[]> = {};
-  for (const m of st.roster.mercs) for (const need of m.unmet ?? []) (out[need] ??= []).push(m.name);
+  for (const m of st.roster.mercs) for (const need of m.unmet ?? []) if (unmetShown(st, need)) (out[need] ??= []).push(m.name);
   return out;
 }
 /** D-0546: the End week and Week plan line on the needs left unmet this week, or null: "unmet: Drink −2 Morale (Ann, Bo), Hygiene −1 (3 mercs)". */
@@ -508,7 +511,7 @@ export function needNotes(s: GameState, need: string, unmet: string[] = []): str
 
 export interface RationView { need: string; goods: string[]; stock: number; change: number; weeks: number | null; low: boolean; out: boolean; note: string | null }
 /**
- * D-0451, D-0452: the five basic rations, the text UI's and the GUI's resource view: each basic need's consumed tab goods
+ * D-0451, D-0452: the five basic rations (D-1103 point 759: and Entertainment and Quarters), the text UI's and the GUI's resource view: each basic need's consumed tab goods
  * (base's rationItems: its ration good before the building, the served goods after), their stock now, the expected change this
  * week (previewWeek: made less used; quest rewards unknown; `expected` null: none) and, while falling, about how many weeks the stock lasts.
  * The stock, change, weeks and `low` are the drawn goods' alone (the herbs clock, D-0452 item 2). `out`: the need is out (its
@@ -517,11 +520,17 @@ export interface RationView { need: string; goods: string[]; stock: number; chan
  */
 export function rationView(s: GameState, expected: WeekPreview | null = previewWeek(s)): RationView[] {
   const net = new Map((expected?.goods ?? []).map(g => [g.good, g.net])); // null: the stock alone (outside planning)
-  return BASIC_NEEDS.map(need => {
-    const goods = [...new Set(rationItems(s, need).flatMap(i => i.goods))].filter(isConsumed);
+  // D-1103 point 759 (the designer: "some needs good are not shown at the top left goods banner? for xample Hides and Smokeleaf?"): every
+  // need has its row, Entertainment and Quarters too: its served goods once its building stands, else its tier-1 goods
+  // (shown once its building stands or it is in stock or moving; red only once served, as point 758's unmet needs)
+  return NEEDS.flatMap(need => {
+    const basic = (BASIC_NEEDS as readonly string[]).includes(need), served = basic || !!s.base.buildings[NEED_BUILDING[need]];
+    const items = served ? rationItems(s, need) : needItems(need).filter(i => i.tier === 1);
+    const goods = [...new Set(items.flatMap(i => i.goods))].filter(g => isConsumed(g) || !basic);
     const stock = goods.reduce((a, g) => a + (s.stock[g] ?? 0), 0), change = goods.reduce((a, g) => a + (net.get(g) ?? 0), 0);
-    const weeks = lastsWeeks(stock, change), out = stock <= 1e-9;
-    return { need, goods, stock, change, weeks, low: isLow(stock, weeks), out, note: null };
+    if (!served && stock <= 1e-9 && Math.abs(change) <= 1e-9) return [];
+    const weeks = lastsWeeks(stock, change), out = served && stock <= 1e-9;
+    return [{ need, goods, stock, change, weeks, low: served && isLow(stock, weeks), out, note: null }];
   });
 }
 /** Whole weeks a stock lasts at a falling weekly change (null: not falling). */
