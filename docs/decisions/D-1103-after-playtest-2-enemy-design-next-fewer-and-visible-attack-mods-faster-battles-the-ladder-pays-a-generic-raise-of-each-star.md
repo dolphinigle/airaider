@@ -1815,3 +1815,5 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 781. **Todo: the week's AI work in three calls.** The designer's words are in FT-058 (the run, the week's end, the week's start), with a report first on whether merging costs more or breaks anything.
 
 782. **Todo: hit sounds by attack type.** The designer's words are in FT-059 (the real game).
+
+783. **Why the recruit's abilities are their own call.** The designer, verbatim: "for the recruit, why do you split ability generation from the recruit as two prompts?" Answered: no design reason; D-0561 item 8 kept v5's separate ability call as "the smallest change" during the combat overhaul (folding it in was "a prompt restructure with no gain in play" then). The fold is added to FT-058's test (E-0421).
