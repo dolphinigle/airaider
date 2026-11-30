@@ -19,7 +19,6 @@ import './paper.css';
 const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
 /** D-1187 (D-1103 point 764), D-1103 point 777: one page: the front page (the headlines as cards, the news) and the company (the moment
  *  of the week, the notices) in the main column, the world (the conditions in force, what is coming, abroad) small beside it. */
- *  the world (the conditions in force, what is coming, abroad) and the company (the moment of the week, the notices). */
 const ICON_OF = (x: { good?: boolean }): string => (x.good === false ? '⚠️' : '✨');
 /** A face opens its unit's card, on a click and a right-click (the report's way). */
 const cardPress = (open: () => void) => ({ style: { cursor: 'pointer' }, onClick: open, onContextMenu: (e: { preventDefault: () => void }) => { e.preventDefault(); open(); } });
