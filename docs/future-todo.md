@@ -503,3 +503,9 @@ The designer, verbatim: "(2) research menu needs to be reworked completely, spec
 **Status:** open, the real game (D-1103 point 779); v5: built (D-1190) · **Reported:** 2026-11-30
 
 The designer, verbatim: "add todo for real game, construction should be animated (if you can do in v5 too would be nice), .e.g construct then celebrate with sound or somthg" So building (and raising a tier) plays a short construction animation on the base, then a celebration with a sound.
+
+## FT-058 — Three AI calls a week: the run, the week's end, the week's start
+
+**Status:** open (D-1103 point 781) · **Reported:** 2026-12-01
+
+The designer, verbatim: "add a todo to merge the quest prompts into one prompt instead of several prompts. same for run after, should be combined. in general, the prompts are: (1) run prompt. (2) end of week prompt. (3) start of week prompt (including quest generation)" Then: "but do report if combining them cause issues / make the cost actually higher". So the week's AI work folds into three calls: the run's (everything the quest run says), the end of week's (the report, its comments, the paper's comments), and the start of week's (the board's quest cards and anything else written for the new week). Before merging, measure and report on paper: each call's prompt and output tokens today against the merged call's (a merged call can cost more: a longer prompt re-sent, a larger schema, a failure that loses everything at once, a cheap model's quality dropping on a long prompt), and say per merge whether it is cheaper and whether quality holds (the single-shot rule: one call per artifact, no re-rolls).
