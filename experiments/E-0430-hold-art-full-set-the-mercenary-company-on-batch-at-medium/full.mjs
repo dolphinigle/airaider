@@ -134,5 +134,11 @@ if (mode === 'dry') {
   for (const r of all) if (r.stage === 2) { const src = path.basename(r.ref, '.png'); fs.rmSync(path.join(REF, src + '.png'), { force: true }); makeRef(src); }
   await submit(all);
 } else if (mode === 'poll') await poll();
+else if (mode === 'rows') { // check.py's labels
+  const o = {};
+  for (const b of BUILDINGS) { for (const pl of b.places) o[`room-${slug(b.key)}-${pl}`] = { room: `${b.short.replace(/^the /, '')}, ${pl} ground`, cloth: b.cloth }; o[`chibi-${slug(b.key)}`] = { room: b.short.replace(/^the /, ''), cloth: b.cloth }; }
+  for (const k of Object.keys(BIOMES)) o[`pano-${k}`] = { room: k + ': ' + BIOMES[k].land.split(':')[0], cloth: '' };
+  fs.writeFileSync(path.join(here, 'rows.json'), JSON.stringify(o, null, 1)); console.log(Object.keys(o).length, 'rows');
+}
 else if (mode === 'cost') console.log('spent $' + spent().toFixed(3), 'of cap $' + CAP);
 else console.error('usage: node full.mjs dry|submit 1|2|poll|redo <id>...|cost');
