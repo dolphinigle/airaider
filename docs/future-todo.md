@@ -376,7 +376,7 @@ The designer, verbatim: "ending with prestige is fine for now. e.g., ending is r
 
 ## FT-040 — More enemy types: Spirit in the Weak and Resist table
 
-**Status:** todo, in v5 (the designer, 2026-12-01, verbatim: "adding a few new enemy types that weak to spirit / strong against spirit is a todo that we want to do"); not designed · **Reported:** 2026-11-25 (D-1103 point 340)
+**Status:** designed (D-1218: 36 types, 30 on the six-element table, 6 neutral; the Foe Archetypes page, section 6); to build in v5 (the designer, 2026-12-01, verbatim: "adding a few new enemy types that weak to spirit / strong against spirit is a todo that we want to do") · **Reported:** 2026-11-25 (D-1103 point 340)
 
 The designer, verbatim: "need to add more enemies. specifically, rpeviously we only have enemies weak/resist to 5 damage types, with spirit neutral to everything. we need to include spirit int he table. so number of combination grows from 20 to 30 i think".
 
@@ -464,7 +464,7 @@ The designer, verbatim: "merc dont recall memories: future todo, not in v5." D-1
 
 ## FT-051 — A "supremacist" enemy type for each race, the factions' own
 
-**Status:** todo, not designed · **Reported:** 2026-11-28 (D-1103 point 641)
+**Status:** designed (D-1218: the nine faction types, each its faction's own forces, on the 6 × 6 table; used above all in faction conflict quests, point 875); to build with the factions' quests · **Reported:** 2026-11-28 (D-1103 point 641)
 
 The designer, verbatim: "btw add todo for enemy types: there should be a "supremacist" enemy type for each race, i.e., an enemy type consisting solely of a specific race." and "it corresponds to the factions -- it is used for raids by that faction when your favor is negative w/ them and for quests that lowerse their favor only". So each of the nine races gets an enemy type whose foes are all of that race, tied to that race's faction (D-1122's roster, one faction a race). It appears only in two places: the raids that faction sends while your favour with it is below 0 (point 637's debt raids), and the quests that lower that faction's favour. It is never a random enemy type on the board. Its foes, archetypes and look come from the foe tables (Foe Archetypes, D-1109) and the unit art for that race; the art waits on tokens (D-1103 point 609).
 
