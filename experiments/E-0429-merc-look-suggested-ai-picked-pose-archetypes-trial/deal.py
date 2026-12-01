@@ -1,6 +1,6 @@
 """E-0429: the engine's deal for one merc (D-1209), seeded and code only.
-DEALT (stored, not the AI's): body (from the body traits, else the race's art-table mix), bulge (D-0838, men), furry (kin men), height
-(the race's range for that body, Tall/Short shift it), work trade (the top work skill).
+DEALT (stored, not the AI's): body (the art table's quota for the race and gender, D-1211), bulge (D-0838, men), furry (kin men), height
+(a height from that table's rows of the dealt body), work trade (the top work skill).
 SUGGESTED (the AI picks one or writes its own): 4 look families (archetype family + twist), 4 outfits (clothing family, subtype, line),
 a list of 9 single colours with hex (the AI picks three, may add its own), 4 gear lines (the fight style's rows; a non-fighter: its trade's
 tool), and 3 pose archetypes per slot (pose-archetypes.json, by the merc's temperaments and kit).
@@ -30,12 +30,6 @@ def spread(r, pool, n, weight, same):
         ws = [w * (0.0 if same(q, p) == 2 else 0.15 if same(q, p) == 1 else 1.0) for q, w in zip(pool, ws)]
     return out
 
-BODY_SHIFT = {  # a body trait leans the art body
-    'Fat': {'musclegut': 8, 'bear': 8, 'thick': 40, 'voluptuous': 2, 'slender': 0.05, 'lean': 0.05, 'athletic': 0.3, 'hunk': 0.5},
-    'Skinny': {'lean': 5, 'slender': 5, 'thick': 0.05, 'voluptuous': 0.3, 'musclegut': 0.05, 'bear': 0.05, 'bara': 0.3}, 'Strong': {'hunk': 2, 'bara': 3, 'athletic': 4},
-    'Weak': {'lean': 3, 'slender': 3, 'mature': 2, 'hunk': 0.5, 'bara': 0.3}, 'Tough': {'bara': 2, 'bear': 2, 'athletic': 2, 'thick': 2},
-    'Nimble': {'lean': 2, 'athletic': 2, 'slender': 1.5}}
-
 def temps(m): return sorted({TEMP.get(a, 'any') for a in (m.get('archetypes') or [])})
 
 def kit(m):
@@ -55,18 +49,12 @@ def lab(hx):
 def deal(m, tag=None):
     tag = tag or m['id']; r = rng(tag); g = m['gender']; rows = table_rows(m['race'], g); T = temps(m); K = kit(m)
     # ── dealt: body, bulge, furry, height, work ──
-    counts = {}
-    for row in rows: counts[row['body']] = counts.get(row['body'], 0) + 1
-    w = dict(counts)
-    for t in m['body_traits']:
-        for b, f in BODY_SHIFT.get(t, {}).items():
-            if b in w: w[b] *= f
-    body = wpick(r, list(w), list(w.values()))
-    hs = sorted(row['height_cm'] for row in rows if row['body'] == body) or sorted(row['height_cm'] for row in rows)
-    lo, hi = hs[len(hs) // 10], hs[-1 - len(hs) // 10]
-    if 'Tall' in m['body_traits']: lo = (lo + hi) // 2 + 2; hi = max(hs) + 4
-    if 'Short' in m['body_traits']: hi = (lo + hi) // 2 - 2; lo = min(hs) - 4
-    height = r.randint(lo, max(lo, hi))
+    # D-1211: body and height are dealt at the start with race and gender, from the art table's golden distribution for that
+    # (race, gender): the body from its quota (E-0354 quotas-v4.json), the height from that table's rows of the dealt body
+    Q = json.load(open(os.path.join(E54, 'quotas-v4.json')))['tables'][f"{TABLE_RACE.get(m['race'], m['race'])}-{g}"]['body']
+    counts = {k: v for k, v in Q.items() if v > 0}
+    body = wpick(r, list(counts), list(counts.values()))
+    height = r.choice([row['height_cm'] for row in rows if row['body'] == body] or [row['height_cm'] for row in rows])
     bulge = None
     if g == 'man':
         hunks = counts.get('hunk', 1)

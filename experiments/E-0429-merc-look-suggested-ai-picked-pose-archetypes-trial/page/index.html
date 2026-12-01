@@ -232,7 +232,7 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
 
 <section class="band alt"><div class="wrap">
   <h2>Who fills each field</h2>
-  <p>Everything below is stored on the merc and the player can edit it (D-1209). Regenerate redraws the art from what is stored.</p>
+  <p>Everything below is stored on the merc and the player can edit it (D-1209). Body, height and work job are dealt when the merc is made; the look and poses are filled only when the player regenerates the unit's image (D-1211). Regenerate redraws the art from what is stored.</p>
   <div class="scroll"><table class="stack" id="fields"></table></div>
 </div></section>
 
@@ -452,14 +452,14 @@ const F = [
   ['Race, gender, skills', 'The ticket\'s deal; the AI picks skills from it', 'Stored', 'Not edited'],
   ['Personality archetype', 'Engine deals one or two, the AI picks (D-0619)', 'Stored', 'Steers the next regenerate'],
   ['Bio and lore', 'AI writes the bio on recruit; lore is the player\'s', 'Bio stored', 'Shown at once; the AI\'s calls read it'],
-  ['Body', 'Engine deals', 'New', 'Next regenerate'],
-  ['Height', 'Engine, with the body, from the race\'s range', 'New', 'Rescales at once, no redraw'],
-  ['Work job', 'Engine deals (the work pose\'s trade)', 'New', 'Next regenerate'],
-  ['Look family', 'Engine suggests 4; Luna picks one or writes its own', 'New', 'Next regenerate'],
-  ['Clothes', 'Engine suggests 4; Luna picks or writes', 'New', 'Next regenerate'],
-  ['Gear', 'Engine suggests 3 or 4 from the fight style; Luna picks or writes', 'New', 'Next regenerate'],
-  ['Colours', 'Engine deals 9 single colours as inspiration; Luna picks 3 and may add its own', 'New', 'Next regenerate'],
-  ['Poses (14 slots, 4 faces)', 'Engine deals 3 pose ideas per slot by archetype; Luna builds on one or writes its own', 'New', 'Next regenerate'],
+  ['Body', 'Engine deals at the start, with race and gender, from the art table\'s body quota for that race and gender (D-1211)', 'New', 'Next regenerate'],
+  ['Height', 'Engine deals at the start, from that table\'s heights for the race, gender and body (D-1211)', 'New', 'Rescales at once, no redraw'],
+  ['Work job', 'Engine deals at the start (the work pose\'s trade)', 'New', 'Next regenerate'],
+  ['Look family', 'Only on regenerate: engine suggests 4; Luna picks one or writes its own', 'New', 'Next regenerate'],
+  ['Clothes', 'Only on regenerate: engine suggests 4; Luna picks or writes', 'New', 'Next regenerate'],
+  ['Gear', 'Only on regenerate: engine suggests 3 or 4 from the fight style; Luna picks or writes', 'New', 'Next regenerate'],
+  ['Colours', 'Only on regenerate: engine deals 9 single colours as inspiration; Luna picks 3 and may add its own', 'New', 'Next regenerate'],
+  ['Poses (14 slots, 4 faces)', 'Only on regenerate: engine deals 3 pose ideas per slot by archetype; Luna builds on one or writes its own', 'New', 'Next regenerate'],
   ['Art', 'Drawn from all of the above, then the height read', 'New (today: a shared set by race, gender, top skill)', 'Regenerate; Keep new or Keep old'],
 ];
 document.getElementById('fields').innerHTML = `<thead><tr>${F[0].map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${F.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-l="${F[0][i]}">${i === 0 ? '<b>' + c + '</b>' : c}</td>`).join('')}</tr>`).join('')}</tbody>`;
