@@ -527,3 +527,5 @@ The designer, verbatim: "full game require: save slots pls add to todo" So the r
 **Status:** open, in v5, later (D-1103 point 798) · **Reported:** 2026-12-01
 
 The designer, verbatim: "build and building plot needs to be redesigned later to make them more engaging, pls add todo in v5." So, in v5 and after the build menu's tree (point 797), the act of building and the Base's building plots (picking a plot, placing, moving, what a plot shows) get a redesign to make them more engaging (ui-language.md: gamified, juicy feedback, one screen).
+
+Then, verbatim (D-1103 point 799): "i think the issue is mostly "presentational", in the sense the building list doesnt feel like a proper base". The research and proposal page come first.
