@@ -529,3 +529,5 @@ The designer, verbatim: "full game require: save slots pls add to todo" So the r
 The designer, verbatim: "build and building plot needs to be redesigned later to make them more engaging, pls add todo in v5." So, in v5 and after the build menu's tree (point 797), the act of building and the Base's building plots (picking a plot, placing, moving, what a plot shows) get a redesign to make them more engaging (ui-language.md: gamified, juicy feedback, one screen).
 
 Then, verbatim (D-1103 point 799): "i think the issue is mostly "presentational", in the sense the building list doesnt feel like a proper base". The research and proposal page come first.
+
+**The room pictures follow E-0425 (D-1103 point 808):** every building room is drawn with its floor filling the bottom band to the picture's bottom edge, edge to edge, and any drop, water or wall behind it, with the ground line placed after the room's own description (E-0398 prompts3.mjs ROOMLINE and GROUND); each new set's bottom band is checked on Haiku.
