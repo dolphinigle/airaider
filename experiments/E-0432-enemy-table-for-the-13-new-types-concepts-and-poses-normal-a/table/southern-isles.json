@@ -1,0 +1,1298 @@
+[
+ {
+  "type": "Southern Isles",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Harbour spear-guard",
+  "member": "the Prince's guard",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "desert",
+  "skin": "brown",
+  "height_cm": 184,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest, a narrow waist, long strong legs, warm brown skin",
+  "face": "a desert face: warm brown skin, a strong hooked nose, kohl-lined dark eyes, a close black beard, black curls under a saffron turban",
+  "expression": "a contemptuous, lordly glare over the shield",
+  "archetype_family": "tyrant",
+  "twist": "taxes every boat that ties up at his stretch of the quay and sinks the ones that argue",
+  "personality": "arrogant, petty, quick to the spear",
+  "clothing_family": "uniform, plain",
+  "clothes": "a saffron sleeveless coat over a white linen shirt, a wide maroon sash, loose white trousers, a saffron turban, leather sandals",
+  "details": "a brass sun badge on the turban, gold hoop earrings",
+  "gear": "a tall oval wooden shield painted saffron with a teal wave on his left arm and a long spear in his right hand",
+  "item": "shield + point",
+  "colors": [
+   [
+    "saffron",
+    "#d99a2b"
+   ],
+   [
+    "linen white",
+    "#f2eee4"
+   ],
+   [
+    "maroon",
+    "#6a2a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "Bosun Tano Hatch-Shield",
+  "member": "ship crews",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "height_cm": 228,
+  "build": "bara",
+  "body": "a towering bara build: a massive chest and shoulders, a thick waist, enormous arms, olive skin with tattooed waves on the forearms",
+  "face": "a Mediterranean face: olive skin, a broad hooked nose, heavy-lidded dark eyes, a thick black beard braided with brass beads, black hair tied back with a red cloth",
+  "expression": "a greedy, imperious sneer",
+  "archetype_family": "glutton for power",
+  "twist": "wants a ship of his own and is counting the officers between him and the captain's chair",
+  "personality": "loud, grasping, fearless",
+  "clothing_family": "skimpy",
+  "clothes": "a short open sleeveless leather vest over his bare chest, a wide red sash, loose striped canvas trousers rolled to the calf, bare feet",
+  "details": "a brass ring in one ear, wave tattoos on both forearms",
+  "gear": "a ship's hatch cover of oak planks bound in iron, as tall as his chest, held as a shield on his left arm, and a short boarding axe in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "oak",
+    "#8a6440"
+   ],
+   [
+    "red sash",
+    "#b03028"
+   ],
+   [
+    "sand",
+    "#e4d2a8"
+   ]
+  ],
+  "signature": "a ship's hatch cover torn from a sunk warship, bound in iron, for a shield",
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Capstan-bar brawler",
+  "member": "ship crews",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "beach",
+  "skin": "tanned",
+  "height_cm": 182,
+  "build": "musclegut",
+  "body": "a musclegut build: a broad chest, huge arms, a big hard belly, tanned skin with sea-salt scars",
+  "face": "a Polynesian islander face: tanned golden-brown skin, a broad flat nose, wide dark eyes, a heavy jaw, black hair in a high knot, a short black beard",
+  "expression": "a greedy, brutal snarl",
+  "archetype_family": "glutton for power",
+  "twist": "takes the biggest share of every prize and breaks the head of anyone who counts it",
+  "personality": "loud, greedy, swings first",
+  "clothing_family": "skimpy",
+  "clothes": "a short teal wrap cloth tied at the hip over fitted canvas shorts, a wide rope belt, bare chest, bare feet",
+  "details": "bold black band tattoos round both arms, a shark-tooth necklace",
+  "gear": "a heavy wooden capstan bar as long as he is tall, studded with iron, held in both hands",
+  "item": "haft: the capstan bar",
+  "colors": [
+   [
+    "sea teal",
+    "#1f7a73"
+   ],
+   [
+    "golden brown",
+    "#b8804a"
+   ],
+   [
+    "iron",
+    "#5c6066"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "Big Coralie the Shipwright",
+  "member": "ship crews",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "height_cm": 214,
+  "build": "thick",
+  "body": "a tall thick, powerful build: broad shoulders, heavy arms, a large bust, a solid waist, wide hips and heavy thighs, olive skin",
+  "face": "a Mediterranean face: olive skin, a strong straight nose, bold dark eyes, a wide mouth, thick black curls tied up in a red scarf",
+  "expression": "a mocking, gloating grin",
+  "archetype_family": "mocking duelist",
+  "twist": "builds the Prince's ships by day and laughs as she smashes other people's by night",
+  "personality": "booming, crude, delighted by wreckage",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a sleeveless canvas work bodice laced over a linen shirt, a leather apron, loose rolled canvas trousers, heavy boots",
+  "details": "a red head scarf, a belt of shipwright's tools",
+  "gear": "a shipwright's great maul with an iron-bound head as big as a keg, on a long haft, held in both hands",
+  "item": "haft: the maul head",
+  "colors": [
+   [
+    "coral",
+    "#e0705a"
+   ],
+   [
+    "canvas",
+    "#c8b890"
+   ],
+   [
+    "red scarf",
+    "#a82a2a"
+   ]
+  ],
+  "signature": "the great shipwright's maul that drives the keel pins of the Prince's warships",
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Twin-cutlass corsair",
+  "member": "ship crews",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "beach",
+  "skin": "tanned",
+  "height_cm": 168,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, long legs, tanned golden skin",
+  "face": "a Polynesian islander face: tanned golden skin, wide dark eyes, a soft broad nose, full lips, long wavy black hair with a red hibiscus behind one ear",
+  "expression": "a mocking, wicked grin",
+  "archetype_family": "mocking duelist",
+  "twist": "kisses her blades before a boarding and blows the kiss to whoever she kills first",
+  "personality": "brash, playful, vicious",
+  "clothing_family": "revealing",
+  "clothes": "a short saffron bodice laced over the bust, an open short teal jacket, a short sarong over fitted black shorts to mid-thigh, bare feet with ankle cords",
+  "details": "a gold hoop in one ear, a red hibiscus in her hair",
+  "gear": "two short curved cutlasses, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "saffron",
+    "#d99a2b"
+   ],
+   [
+    "sea teal",
+    "#1f7a73"
+   ],
+   [
+    "hibiscus red",
+    "#d0303a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "Kawika the Reef Shark",
+  "member": "ship crews",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "tribal",
+  "skin": "brown",
+  "height_cm": 208,
+  "build": "hunk",
+  "body": "a tall hunk build: broad shoulders, a hard chest, a narrow waist, powerful legs, deep brown skin covered in black tattooed bands",
+  "face": "a tribal face: deep brown skin, a broad nose, fierce dark eyes, a strong jaw, black hair shaved at the sides with a long crest",
+  "expression": "a savage, hungry snarl",
+  "archetype_family": "savage",
+  "twist": "swims to enemy ships at night with a blade in each fist and climbs aboard wet and silent",
+  "personality": "wild, fast, merciless",
+  "clothing_family": "skimpy",
+  "clothes": "a short deep-blue wrap cloth over fitted dark shorts, a wide belt of braided cord, bare chest, bare feet",
+  "details": "black shark-tooth tattoos across the chest, a shark-tooth necklace",
+  "gear": "two curved karambit claw-knives, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "deep sea blue",
+    "#1e3a5a"
+   ],
+   [
+    "tattoo black",
+    "#1a1a1c"
+   ],
+   [
+    "shark grey",
+    "#8a9298"
+   ]
+  ],
+  "signature": "a full tattoo of a shark's jaws across his chest and back, the mark of the Prince's night-swimmers",
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Sun-guard swordsman",
+  "member": "the Prince's guard",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "desert",
+  "skin": "tanned",
+  "height_cm": 182,
+  "build": "lean",
+  "body": "a lean build: wiry shoulders, a flat hard chest, long arms, tanned skin",
+  "face": "a desert face: tanned skin, a long hooked nose, narrow kohl-lined eyes, a thin black beard, black hair under a white head cloth",
+  "expression": "a domineering, cold stare",
+  "archetype_family": "tyrant",
+  "twist": "beats the market porters for the Prince's amusement and calls it keeping order",
+  "personality": "haughty, cruel to the weak, servile upward",
+  "clothing_family": "uniform, body-hugging",
+  "clothes": "a fitted saffron coat to the knee with brass buttons, a teal sash, close white trousers, soft leather boots, a white head cloth with a brass band",
+  "details": "a brass sun badge on the head band, a ring on each thumb",
+  "gear": "a broad curved scimitar in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "saffron",
+    "#d99a2b"
+   ],
+   [
+    "white",
+    "#f2f0ea"
+   ],
+   [
+    "brass",
+    "#b8903a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "Captain Marisol Redsail",
+  "member": "ship crews",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "height_cm": 212,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, rounded hips, long legs, olive skin",
+  "face": "a Mediterranean face: olive skin, a straight nose, full red lips, flashing dark eyes, long black curls under a wide red tricorn hat",
+  "expression": "a hungry, imperious stare",
+  "archetype_family": "glutton for power",
+  "twist": "has taken eleven ships and means to take the Prince's harbour next",
+  "personality": "bold, greedy, magnetic",
+  "clothing_family": "costume",
+  "clothes": "a long crimson captain's coat with gold buttons open over a laced black corset and a white shirt, a wide sash, fitted black breeches, tall black boots",
+  "details": "a red tricorn with a white plume, gold rings on every finger",
+  "gear": "a heavy cutlass with a brass basket guard in her right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "captain red",
+    "#a82a2a"
+   ],
+   [
+    "black",
+    "#1c1c1e"
+   ],
+   [
+    "saffron",
+    "#d99a2b"
+   ]
+  ],
+  "signature": "a crimson captain's coat and the red sails of eleven taken ships sewn into its lining",
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Pearl-stock musketeer",
+  "member": "ship crews",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "height_cm": 180,
+  "build": "lean",
+  "body": "a lean build: wiry shoulders, a flat chest, long steady arms, olive skin",
+  "face": "a Mediterranean face: olive skin, a long straight nose, narrow dark eyes, a thin black moustache, short black hair under a teal head scarf",
+  "expression": "a mocking, half-lidded aim",
+  "archetype_family": "mocking duelist",
+  "twist": "shoots the hats off officers first, then the officers, to make a point",
+  "personality": "cocky, idle, precise",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted teal waistcoat over a loose white shirt with rolled sleeves, a red sash, fitted grey breeches, short boots",
+  "details": "a powder horn of polished shell, a single gold earring",
+  "gear": "a long musket with a stock inlaid with mother-of-pearl, held in both hands",
+  "item": "launcher (musket) · fires from the muzzle",
+  "colors": [
+   [
+    "sea teal",
+    "#1f7a73"
+   ],
+   [
+    "pearl",
+    "#e8e4dc"
+   ],
+   [
+    "red sash",
+    "#a83030"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "Old Gunner Rashid",
+  "member": "ship crews",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "indian",
+  "skin": "brown",
+  "height_cm": 214,
+  "build": "bara",
+  "body": "a tall bara build: a massive chest and shoulders, thick arms, a solid waist, warm brown skin",
+  "face": "an Indian-style face: warm brown skin, a broad nose, deep-set dark eyes, a thick grey-shot black moustache, a shaved head under a saffron head wrap",
+  "expression": "a cold, butcherous squint",
+  "archetype_family": "butcher",
+  "twist": "sweeps a whole deck with one shot and counts the bodies before the smoke clears",
+  "personality": "slow, heavy, satisfied",
+  "clothing_family": "skimpy",
+  "clothes": "an open sleeveless saffron vest over his bare chest, a wide emerald sash, loose white trousers rolled to the calf, bare feet",
+  "details": "powder-burn scars on his forearms, a gold ring in his nose",
+  "gear": "a long brass wall gun as long as he is tall, braced in both hands",
+  "item": "launcher (wall gun) · fires from the muzzle",
+  "colors": [
+   [
+    "saffron",
+    "#d99a2b"
+   ],
+   [
+    "brass",
+    "#c09a40"
+   ],
+   [
+    "emerald",
+    "#2a7a4a"
+   ]
+  ],
+  "signature": "a brass wall gun taken from the harbour fort, as long as a man",
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Blunderbuss powder-maker",
+  "member": "firepot makers",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "beach",
+  "skin": "tanned",
+  "height_cm": 180,
+  "build": "musclegut",
+  "body": "a musclegut build: a thick chest, heavy arms, a round hard belly, tanned skin",
+  "face": "a Polynesian islander face: tanned skin, a broad nose, round dark eyes, full cheeks, black hair cut short, a thin black moustache",
+  "expression": "a greedy, eager sneer",
+  "archetype_family": "glutton for power",
+  "twist": "packs his own powder twice as strong as the workshop allows and sells the rest",
+  "personality": "greedy, reckless, loud",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a short sleeved coral-red work shirt, a leather apron, loose canvas trousers rolled to the knee, sandals",
+  "details": "soot on the hands and cheeks, a powder bag on a cord",
+  "gear": "a short brass blunderbuss with a flared mouth, held at his hip in both hands",
+  "item": "launcher (blunderbuss) · fires from the flared mouth",
+  "colors": [
+   [
+    "coral",
+    "#e0705a"
+   ],
+   [
+    "canvas",
+    "#c8b890"
+   ],
+   [
+    "soot",
+    "#2a2a2c"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "Lady Saffron, the Prince's Gunner",
+  "member": "ship crews",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "desert",
+  "skin": "tanned",
+  "height_cm": 210,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a narrow waist, wide hips, tanned skin",
+  "face": "a desert face: tanned skin, a fine hooked nose, kohl-lined amber eyes, full lips, long black hair in a thick braid wound with gold thread",
+  "expression": "a domineering, contemptuous stare",
+  "archetype_family": "tyrant",
+  "twist": "commands the Prince's flagship guns and keelhauls any crewman who flinches at the noise",
+  "personality": "imperious, harsh, proud",
+  "clothing_family": "military",
+  "clothes": "a fitted saffron-and-black officer's coat with gold frogging over a laced bodice, a wide teal sash, fitted black breeches, tall boots",
+  "details": "a gold sun pin on the lapel, gold bangles on both wrists",
+  "gear": "a great brass blunderbuss with a flared mouth as wide as a plate, held at her hip in both hands",
+  "item": "launcher (blunderbuss) · fires from the flared mouth",
+  "colors": [
+   [
+    "saffron",
+    "#d99a2b"
+   ],
+   [
+    "black",
+    "#1c1c1e"
+   ],
+   [
+    "sea teal",
+    "#1f7a73"
+   ]
+  ],
+  "signature": "the flagship's brass blunderbuss with a mouth as wide as a plate",
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Shark-tooth stick thrower",
+  "member": "reef hunters",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "tribal",
+  "skin": "brown",
+  "height_cm": 170,
+  "build": "slender",
+  "body": "a slender build: long limbs, a narrow waist, small hips, warm brown skin with white dot paint on the arms",
+  "face": "a tribal face: warm brown skin, a broad soft nose, long dark eyes, full lips, black hair in many thin braids tied back",
+  "expression": "a cold, calculating stare",
+  "archetype_family": "schemer",
+  "twist": "leads strangers onto the reef at low tide and waits for the water to come back",
+  "personality": "patient, sly, sure-footed",
+  "clothing_family": "revealing",
+  "clothes": "a short wrap top of tapa cloth over the bust, a short tapa wrap skirt over fitted shorts to mid-thigh, a cord belt, bare feet",
+  "details": "white dot paint on her arms and cheeks, a shell necklace",
+  "gear": "a bundle of curved hardwood throwing sticks edged with shark teeth at her hip, one raised in her right hand",
+  "item": "thrown (throwing stick)",
+  "colors": [
+   [
+    "tapa brown",
+    "#8a5a3a"
+   ],
+   [
+    "bone white",
+    "#ece4d4"
+   ],
+   [
+    "sea teal",
+    "#1f7a73"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "Bosun Kahale Cannon-Hand",
+  "member": "ship crews",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "beach",
+  "skin": "tanned",
+  "height_cm": 226,
+  "build": "bara",
+  "body": "a towering bara build: a massive chest, huge shoulders and arms, a thick waist, tanned golden-brown skin",
+  "face": "a Polynesian islander face: tanned golden-brown skin, a broad nose, wide cruel dark eyes, a heavy jaw, black hair in a topknot",
+  "expression": "a mocking, booming laugh",
+  "archetype_family": "mocking duelist",
+  "twist": "throws cannonballs by hand when the guns run dry and laughs at every hull he cracks",
+  "personality": "huge, loud, unstoppable",
+  "clothing_family": "skimpy",
+  "clothes": "a short saffron wrap cloth over fitted canvas shorts, a wide rope belt, bare chest, bare feet",
+  "details": "black band tattoos round his arms and shoulders, a sky-blue headband, a brass bosun's whistle on a cord",
+  "gear": "a net bag of iron cannonballs at his hip, one cannonball raised in his right hand to throw",
+  "item": "thrown (cannonball)",
+  "colors": [
+   [
+    "saffron",
+    "#d99a2b"
+   ],
+   [
+    "golden brown",
+    "#b8804a"
+   ],
+   [
+    "sky blue",
+    "#8ac0e0"
+   ]
+  ],
+  "signature": "a net bag of cannonballs he throws by hand, the strength no common has",
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Coconut-bomb cook",
+  "member": "firepot makers",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "indian",
+  "skin": "brown",
+  "height_cm": 178,
+  "build": "musclegut",
+  "body": "a musclegut build: a broad chest, strong arms, a big round belly, warm brown skin",
+  "face": "an Indian-style face: warm brown skin, a broad nose, deep-set dark eyes, a thick black moustache, black hair under a red head cloth",
+  "expression": "a brutal, narrow-eyed glare",
+  "archetype_family": "brute",
+  "twist": "cooks for the crew by day and packs coconut shells with powder by night, and treats both as the same job",
+  "personality": "blunt, heavy-handed, loud",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a sleeveless white cook's tunic, a stained saffron apron, loose white trousers, sandals",
+  "details": "burn scars on both forearms, a red head cloth",
+  "gear": "a basket of coconut-shell bombs with fuses in the eyes at his hip, one bomb held up in his right hand",
+  "item": "thrown (coconut bomb)",
+  "colors": [
+   [
+    "saffron",
+    "#d99a2b"
+   ],
+   [
+    "coconut brown",
+    "#6a4a2a"
+   ],
+   [
+    "cook white",
+    "#f0ece4"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "Mother Anjali of the Fire-Pots",
+  "member": "firepot makers",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "indian",
+  "skin": "brown",
+  "height_cm": 208,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a soft waist, wide hips, warm brown skin",
+  "face": "an Indian-style face: warm brown skin, large kohl-lined dark eyes, thick arched brows, a fine nose with a gold stud, long black hair in a thick braid",
+  "expression": "a cruel, gloating stare",
+  "archetype_family": "butcher",
+  "twist": "firebombs a ship's hold with its crew still inside and calls it clearing the harbour",
+  "personality": "calm, practical, horribly thorough",
+  "clothing_family": "revealing",
+  "clothes": "a short coral-red silk choli covering the bust, a bare midriff, a long turquoise skirt slit to mid-thigh over fitted coral shorts, gold anklets, bare feet",
+  "details": "gold bangles on both arms, soot smudged on one cheek",
+  "gear": "a long bamboo pole hung with clay firepots held upright in her left hand, one firepot raised in her right hand",
+  "item": "thrown (clay firepot)",
+  "colors": [
+   [
+    "coral",
+    "#e0705a"
+   ],
+   [
+    "turquoise",
+    "#2aa0a0"
+   ],
+   [
+    "gold",
+    "#d0a840"
+   ]
+  ],
+  "signature": "the bamboo pole of firepots, a whole ship's worth of fire carried at once",
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Cowrie-rattle tide caller",
+  "member": "tide callers",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "beach",
+  "skin": "tanned",
+  "height_cm": 168,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, tanned golden skin",
+  "face": "a Polynesian islander face: tanned golden skin, wide dark eyes, a soft nose, full lips, long black hair loose and salted with white shells",
+  "expression": "a feral, staring trance",
+  "archetype_family": "savage",
+  "twist": "shakes her rattle until the sea answers and drowns whoever it answers about",
+  "personality": "wild, entranced, sudden",
+  "clothing_family": "revealing",
+  "clothes": "a short teal wrap top over the bust, a long lavender sarong slit to mid-thigh over fitted shorts, strings of shells at the hips, bare feet",
+  "details": "white shells in her hair, a shell anklet",
+  "gear": "a rattle of strung cowrie shells on a short driftwood handle, held up in her right hand",
+  "item": "focus (rattle) · casts from the shells",
+  "colors": [
+   [
+    "sea teal",
+    "#1f7a73"
+   ],
+   [
+    "shell white",
+    "#f0ebe0"
+   ],
+   [
+    "lavender",
+    "#9a8ac8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "Grandmother Nalu of the Glass Float",
+  "member": "tide callers",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "beach",
+  "skin": "brown",
+  "height_cm": 206,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a soft waist, wide hips, warm brown skin",
+  "face": "a Polynesian islander face: warm brown skin, a broad nose, heavy-lidded dark eyes, full lips, long silver-streaked black hair to the waist",
+  "expression": "a mocking, knowing sneer",
+  "archetype_family": "mocking duelist",
+  "twist": "tells each sailor exactly how he will drown, and laughs when he does",
+  "personality": "teasing, slow, terrible",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long deep-blue wrap dress to the ankle, a woven shawl of saffron and teal, shell bracelets, bare feet",
+  "details": "a crown of white shells, a fishbone necklace",
+  "gear": "a great green glass fishing float in a rope net, swung on a long cord from her right hand",
+  "item": "focus (glass float) · casts from the glass ball",
+  "colors": [
+   [
+    "deep sea blue",
+    "#1e3a5a"
+   ],
+   [
+    "float green",
+    "#4a9a6a"
+   ],
+   [
+    "saffron",
+    "#d99a2b"
+   ]
+  ],
+  "signature": "a crown of white shells and the great glass float that holds a drowned storm",
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Rain-stick caller",
+  "member": "tide callers",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "tribal",
+  "skin": "brown",
+  "height_cm": 182,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest, a narrow waist, warm brown skin painted with white spirals",
+  "face": "a tribal face: warm brown skin, a broad nose, wild dark eyes, a strong jaw, long black hair in matted locks tied back",
+  "expression": "a savage, rolling-eyed roar",
+  "archetype_family": "savage",
+  "twist": "turns his rain-stick until the storm comes and stands laughing in it",
+  "personality": "wild, loud, ecstatic",
+  "clothing_family": "skimpy",
+  "clothes": "a short loincloth of tapa cloth over fitted shorts, a belt of braided cord, bare chest, bare feet",
+  "details": "white spiral paint on his chest and arms, a necklace of shark teeth",
+  "gear": "a long rain-stick of carved bamboo as tall as he is, held upright in both hands",
+  "item": "focus (rain-stick) · casts from the stick's end",
+  "colors": [
+   [
+    "bamboo",
+    "#b8a860"
+   ],
+   [
+    "tapa brown",
+    "#8a5a3a"
+   ],
+   [
+    "sea teal",
+    "#1f7a73"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "Princess Vasanti of the Parasol",
+  "member": "tide callers",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "indian",
+  "skin": "brown",
+  "height_cm": 212,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, rounded hips, warm brown skin",
+  "face": "an Indian-style face: warm brown skin, large almond eyes lined with kohl, a fine nose with a gold ring, full lips, long black hair in a braid wound with pearls",
+  "expression": "a mocking, imperious look down at the viewer",
+  "archetype_family": "mocking duelist",
+  "twist": "the Prince's sister, who calls storms down on rival fleets and watches them sink from under her parasol",
+  "personality": "lofty, amused, cruel",
+  "clothing_family": "costume",
+  "clothes": "a saffron silk choli covering the bust, a long saffron-and-ruby sari draped over one shoulder, a ruby-jewelled belt, gold anklets, jewelled slippers",
+  "details": "a gold headpiece with a pearl at the brow, gold bangles",
+  "gear": "a great saffron silk parasol on a long gold pole, its ribs hung with pearls, held upright in her right hand",
+  "item": "focus (parasol) · casts from the parasol's ribs",
+  "colors": [
+   [
+    "saffron silk",
+    "#e0a030"
+   ],
+   [
+    "pearl",
+    "#ece8e0"
+   ],
+   [
+    "ruby",
+    "#a02040"
+   ]
+  ],
+  "signature": "the royal parasol of saffron silk hung with pearls, the Prince's house only",
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Spyglass tide caller",
+  "member": "tide callers",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "height_cm": 170,
+  "build": "slender",
+  "body": "a slender build: long limbs, a narrow waist, a small bust, olive skin",
+  "face": "a Mediterranean face: olive skin, a long straight nose, narrow green eyes, thin lips, short black hair cut at the jaw under a teal bandana",
+  "expression": "a cold, scheming squint",
+  "archetype_family": "schemer",
+  "twist": "spies out each ship's captain through her glass and sends a single curse at him alone",
+  "personality": "watchful, patient, sly",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted deep-blue coat to mid-thigh with brass buttons, a white shirt, a teal sash, fitted grey breeches, tall boots",
+  "details": "a brass compass on a chain, a gull feather in the bandana",
+  "gear": "a long brass spyglass held out in her right hand like a wand",
+  "item": "focus (spyglass) · casts from the lens",
+  "colors": [
+   [
+    "deep sea blue",
+    "#1e3a5a"
+   ],
+   [
+    "brass",
+    "#c09a40"
+   ],
+   [
+    "olive skin",
+    "#a88a64"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "Makoa the Whale-Singer",
+  "member": "tide callers",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "tribal",
+  "skin": "brown",
+  "height_cm": 214,
+  "build": "bara",
+  "body": "a tall bara build: a massive chest and shoulders, a thick waist, heavy arms, deep brown skin covered in black tattooed waves",
+  "face": "a tribal face: deep brown skin, a broad nose, fierce dark eyes, a heavy jaw, black hair in a high topknot bound with whale bone",
+  "expression": "a savage, wrathful glare",
+  "archetype_family": "savage",
+  "twist": "sings the whales to ram ships and swims out to finish the survivors",
+  "personality": "wild, proud, merciless at sea",
+  "clothing_family": "skimpy",
+  "clothes": "a short deep-blue wrap cloth over fitted shorts, a wide belt of braided coconut fibre, bare chest, bare feet",
+  "details": "black wave tattoos covering the chest and arms, a whale-tooth pendant",
+  "gear": "a long wand of carved whale tooth scratched with ink pictures, held out in his right hand",
+  "item": "focus (wand) · casts from the whale-tooth tip",
+  "colors": [
+   [
+    "deep sea blue",
+    "#1e3a5a"
+   ],
+   [
+    "whale tooth",
+    "#ece2cc"
+   ],
+   [
+    "tattoo black",
+    "#1a1a1c"
+   ]
+  ],
+  "signature": "a wand cut from a single whale tooth, and tattoos of the whales that answer him",
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Coral-kampilan boarder",
+  "member": "ship crews",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "height_cm": 182,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest, a narrow waist, olive skin",
+  "face": "a Mediterranean face: olive skin, a hooked nose, narrow dark eyes, a short black beard, curly black hair under a red cloth cap",
+  "expression": "a scheming, sidelong glare",
+  "archetype_family": "schemer",
+  "twist": "was given his coral sword by a tide caller for a favour he has not yet been asked to pay",
+  "personality": "shifty, bold in a fight, worried about the debt",
+  "clothing_family": "revealing",
+  "clothes": "an open sleeveless striped shirt over his bare chest, a wide teal sash, loose canvas trousers, short boots",
+  "details": "a red cloth cap, a brass ring through one ear",
+  "gear": "a long kampilan, a single-edged sword with a forked tip, its blade inlaid with coral, held in both hands",
+  "item": "blade: the coral inlay glows",
+  "colors": [
+   [
+    "coral",
+    "#e0705a"
+   ],
+   [
+    "olive",
+    "#8a8a4a"
+   ],
+   [
+    "canvas",
+    "#c8b890"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "Zahira of the Burning Wake",
+  "member": "ship crews",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "desert",
+  "skin": "tanned",
+  "height_cm": 212,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a narrow waist, wide hips, long strong legs, tanned skin",
+  "face": "a desert face: tanned skin, a fine hooked nose, kohl-lined dark eyes, full lips, long black hair loose under a coral silk head scarf",
+  "expression": "a sadistic, heavy-lidded stare",
+  "archetype_family": "sadist",
+  "twist": "sets the rigging alight on every ship she boards and fights in the burning",
+  "personality": "slow, sensual, cruel",
+  "clothing_family": "revealing",
+  "clothes": "a short coral silk bodice laced over the bust, an open sleeveless black coat to the knee, a wide gold sash, loose coral silk trousers gathered at the ankle, soft boots",
+  "details": "gold coins sewn on the head scarf, gold armlets",
+  "gear": "a great two-handed kampilan as tall as she is, its forked blade inlaid with coral, held in both hands",
+  "item": "blade: the coral inlay glows",
+  "colors": [
+   [
+    "coral silk",
+    "#e8806a"
+   ],
+   [
+    "black",
+    "#1c1c1e"
+   ],
+   [
+    "gold",
+    "#d0a840"
+   ]
+  ],
+  "signature": "a great kampilan inlaid with coral from the Prince's own reef",
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Ship's bell-ringer",
+  "member": "ship crews",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "indian",
+  "skin": "brown",
+  "height_cm": 178,
+  "build": "lean",
+  "body": "a lean build: wiry shoulders, a flat chest, long arms, warm brown skin",
+  "face": "an Indian-style face: warm brown skin, a long nose, deep-set dark eyes, a neat black beard, black hair under a teal head wrap",
+  "expression": "a cold, indifferent stare",
+  "archetype_family": "cold killer",
+  "twist": "rings the bell for the boarding and never once looks at who dies",
+  "personality": "flat, dutiful, unmoved",
+  "clothing_family": "uniform, plain",
+  "clothes": "a short slate-grey jacket with brass buttons, a black sash, loose plum trousers, sandals",
+  "details": "a brass bosun's whistle, rope burns on his palms",
+  "gear": "a brass ship's bell on a short pole, held upright in his left hand, and a wooden belaying pin in his right",
+  "item": "focus (bell) · casts from the bell",
+  "colors": [
+   [
+    "slate grey",
+    "#5a6068"
+   ],
+   [
+    "bell brass",
+    "#c8a040"
+   ],
+   [
+    "plum",
+    "#5a2a4a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "Sun-Queen Amaya",
+  "member": "tide callers",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "tribal",
+  "skin": "brown",
+  "height_cm": 208,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a narrow waist, wide hips, warm brown skin painted with saffron suns",
+  "face": "a tribal face: warm brown skin, a broad soft nose, fierce dark eyes, full lips, thick black curls crowned with saffron feathers",
+  "expression": "a savage, ecstatic glare",
+  "archetype_family": "savage",
+  "twist": "dances the crews into a frenzy and offers the first captive to the sea with her own hands",
+  "personality": "fiery, wild, commanding",
+  "clothing_family": "revealing",
+  "clothes": "a saffron feather-trimmed top covering the bust, a long split skirt of saffron and teal cloth over fitted shorts, gold anklets, bare feet",
+  "details": "a crown of saffron feathers, painted sun discs on her shoulders",
+  "gear": "a tall staff hung with brass sun-discs that clash when shaken, held upright in her right hand",
+  "item": "focus (staff) · casts from the sun-discs",
+  "colors": [
+   [
+    "saffron",
+    "#d99a2b"
+   ],
+   [
+    "feather orange",
+    "#e08a3a"
+   ],
+   [
+    "deep brown",
+    "#5a3a2a"
+   ]
+  ],
+  "signature": "a crown of saffron feathers and the staff of brass suns",
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Shark-jaw witch",
+  "member": "tide callers",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "tribal",
+  "skin": "brown",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, warm brown skin with white dot paint",
+  "face": "a tribal face: warm brown skin, a broad nose, burning dark eyes, full lips, black hair in long locks tied with red cord",
+  "expression": "a fanatic, wide-eyed stare",
+  "archetype_family": "fanatic",
+  "twist": "believes the sharks are her ancestors and feeds them anyone who insults the Prince",
+  "personality": "devout, fierce, sudden",
+  "clothing_family": "revealing",
+  "clothes": "a short wrap top of red cloth over the bust, a long deep-blue wrap skirt slit to mid-thigh over fitted shorts, a belt of shark teeth, bare feet",
+  "details": "white dot paint on her face and arms, red cords in her hair",
+  "gear": "a great shark's jaw held open in both hands",
+  "item": "focus (shark jaw) · casts from the jaws",
+  "colors": [
+   [
+    "red cord",
+    "#a82a2a"
+   ],
+   [
+    "bone white",
+    "#ece4d4"
+   ],
+   [
+    "deep sea blue",
+    "#1e3a5a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Bottle Siren",
+  "member": "tide callers",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "height_cm": 204,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, rounded hips, olive skin",
+  "face": "a Mediterranean face: olive skin, a straight nose, full dark-red lips, heavy-lidded sea-green eyes, long black waves to the waist",
+  "expression": "a mocking, cruel smile",
+  "archetype_family": "mocking duelist",
+  "twist": "keeps a tiny ship in a bottle for every crew she has sunk and shakes it in front of their widows",
+  "personality": "seductive, cruel, amused",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a long close-fitted sea-green gown to the ankle with long sleeves, a deep-blue sash, a net shawl hung with tiny shells, bare feet",
+  "details": "a necklace of tiny glass bottles, a pearl at each ear",
+  "gear": "a glass bottle holding a tiny ship, held up in her right hand",
+  "item": "focus (bottle) · casts from the bottle's neck",
+  "colors": [
+   [
+    "sea green",
+    "#2a7a6a"
+   ],
+   [
+    "deep sea blue",
+    "#1e3a5a"
+   ],
+   [
+    "pearl",
+    "#ece8e0"
+   ]
+  ],
+  "signature": "a necklace of little bottles, one ship sunk in each",
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Sun-shield guard",
+  "member": "the Prince's guard",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "indian",
+  "skin": "brown",
+  "height_cm": 182,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest, a narrow waist, warm brown skin",
+  "face": "an Indian-style face: warm brown skin, a strong nose, deep-set dark eyes, a thick black moustache, black hair under a saffron turban",
+  "expression": "a greedy, contemptuous glare",
+  "archetype_family": "glutton for power",
+  "twist": "bought his place in the Prince's guard and means to buy the captaincy with what he takes in the fight",
+  "personality": "vain, grasping, brave enough",
+  "clothing_family": "armored",
+  "clothes": "a gilded scale shirt over a teal tunic to mid-thigh, fitted white trousers, a saffron turban with a brass sun, leather sandals with greaves",
+  "details": "a brass sun on the turban, gold armlets",
+  "gear": "a round brass shield with a saffron sun boss on his left arm and a curved tulwar sword in his right hand",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "brass",
+    "#c09a40"
+   ],
+   [
+    "sea teal",
+    "#1f7a73"
+   ],
+   [
+    "white",
+    "#f2f0ea"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "Champion of the Sun-Throne",
+  "member": "the Prince's guard",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "tribal",
+  "skin": "brown",
+  "height_cm": 222,
+  "build": "bara",
+  "body": "a towering bara build: a massive chest and shoulders, a thick waist, heavy arms, deep brown skin painted with saffron bars",
+  "face": "a tribal face: deep brown skin, a broad nose, fierce dark eyes, a heavy jaw, black hair shaved at the sides into a high crest",
+  "expression": "a savage, triumphant roar",
+  "archetype_family": "savage",
+  "twist": "won the Prince's favour by fighting a shark in the harbour pool and has wanted a bigger fight ever since",
+  "personality": "fierce, proud, hungry for a challenge",
+  "clothing_family": "armored",
+  "clothes": "a breastplate of beaten gold over a bare midriff, a short saffron wrap over fitted shorts, gold greaves, bare feet",
+  "details": "saffron bars painted on the chest, a necklace of shark teeth",
+  "gear": "a great round shield of beaten gold with a sun face on his left arm and a heavy wooden war club edged with shark teeth in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "beaten gold",
+    "#d8b040"
+   ],
+   [
+    "deep brown",
+    "#5a3a2a"
+   ],
+   [
+    "sea teal",
+    "#1f7a73"
+   ]
+  ],
+  "signature": "a great golden sun shield from the Prince's throne room",
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Cassowary keeper",
+  "member": "reef hunters",
+  "people": true,
+  "race": "southerner",
+  "gender": "woman",
+  "heritage": "beach",
+  "skin": "tanned",
+  "height_cm": 168,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, strong legs, tanned golden skin",
+  "face": "a Polynesian islander face: tanned golden skin, wide dark eyes, a soft broad nose, full lips, black hair in a thick braid with blue feathers",
+  "expression": "a fanatic, protective glare",
+  "archetype_family": "fanatic",
+  "twist": "raised the cassowary from the egg and would kill anyone who frightens it, which is everyone",
+  "personality": "devoted to the bird, fierce, distrustful",
+  "clothing_family": "revealing",
+  "clothes": "a short teal wrap top over the bust, a short wrap skirt of saffron cloth over fitted shorts to mid-thigh, a cord belt, bare feet",
+  "details": "blue cassowary feathers in her braid, a claw pendant",
+  "gear": "a short fishing spear in her right hand; at her side a tall black cassowary as high as her shoulder, its blue head and dagger claws on show",
+  "item": "companion (cassowary) + point",
+  "colors": [
+   [
+    "sea teal",
+    "#1f7a73"
+   ],
+   [
+    "cassowary blue",
+    "#3a6ab0"
+   ],
+   [
+    "feather black",
+    "#1c1c20"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Southern Isles",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "Old Kekoa and the Reef-King",
+  "member": "reef hunters",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "beach",
+  "skin": "brown",
+  "height_cm": 218,
+  "build": "bara",
+  "body": "a towering bara build: a massive chest, huge arms, a thick waist, deep brown skin with old claw scars",
+  "face": "a Polynesian islander face: deep brown skin, a broad flat nose, deep-set dark eyes, a grey-shot black beard, grey-shot black hair tied in a knot",
+  "expression": "a brutal, contemptuous glare",
+  "archetype_family": "brute",
+  "twist": "lets the crab crack a man's shield and then cracks the man himself",
+  "personality": "blunt, heavy, slow to speak and quick to strike",
+  "clothing_family": "skimpy",
+  "clothes": "a short tapa loincloth over fitted shorts, a belt of braided coconut fibre hung with claws, bare chest, bare feet",
+  "details": "scars from crab claws on both arms, a shell crown",
+  "gear": "a long fishing spear in his right hand; standing at his side a giant coconut crab as tall as his chest, with huge blue-purple claws",
+  "item": "companion (giant crab) + point",
+  "colors": [
+   [
+    "crab blue",
+    "#4a4a8a"
+   ],
+   [
+    "tapa brown",
+    "#8a5a3a"
+   ],
+   [
+    "sand",
+    "#e4d2a8"
+   ]
+  ],
+  "signature": "the Reef-King, a coconut crab as tall as a man's chest, the beast no common could hold",
+  "change": ""
+ }
+]

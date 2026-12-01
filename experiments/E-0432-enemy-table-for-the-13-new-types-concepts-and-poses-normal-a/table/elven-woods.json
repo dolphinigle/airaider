@@ -1,0 +1,1234 @@
+[
+ {
+  "type": "Elven Woods",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Root-gate warden",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 192,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a lean muscled chest, a narrow waist, long legs, pale skin",
+  "face": "a stern elven face: pale skin, long pointed ears, cold grey-green eyes, high sharp cheekbones, long straight black hair tied back with a silver leaf clasp",
+  "expression": "a cold, empty stare that looks straight through you",
+  "archetype_family": "hollow puppet",
+  "twist": "has held the same root-gate for three hundred years and no longer remembers whom he keeps out, only that he does",
+  "personality": "motionless and silent; answers nothing",
+  "clothing_family": "armored",
+  "clothes": "a long coat of overlapping leaf-shaped silver scales over a moss-green tunic, a white sash, fitted grey-green trousers, tall soft boots of grey hide",
+  "details": "a silver leaf clasp in his hair, a thin silver circlet",
+  "gear": "a tall leaf-shaped shield of white-lacquered wood veined in silver on his left arm, and a short leaf-bladed spear in his right hand",
+  "item": "shield + point",
+  "colors": [
+   [
+    "leaf green",
+    "#3f6b3a"
+   ],
+   [
+    "silver scale",
+    "#b8bcc4"
+   ],
+   [
+    "white lacquer",
+    "#f0f0ea"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Moon-Gate Warden",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 235,
+  "build": "bara",
+  "body": "a towering bara build: a massive chest and shoulders, thick arms, a heavy waist, light olive skin",
+  "face": "a broad, severe elven face: light olive skin, long pointed ears hung with silver rings, deep-set pale gold eyes, a strong jaw, long silver-white hair in a thick braid",
+  "expression": "an implacable, contemptuous glare down at intruders",
+  "archetype_family": "zealot",
+  "twist": "holds that no mortal foot may touch the forest floor, and has buried every one that did beneath it",
+  "personality": "grave and unmoving; speaks only the old law",
+  "clothing_family": "armored",
+  "clothes": "full plate of white-enamelled steel with silver leaf-vein inlay, a long deep-green surcoat to the knee, fitted grey trousers, silver greaves",
+  "details": "a circlet of silver leaves, a green leaf painted on the breastplate",
+  "gear": "a huge crescent-moon shield of silvered steel covering him from chin to knee on his left arm, and a heavy silver-headed war mace in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "white enamel",
+    "#eceee6"
+   ],
+   [
+    "deep forest",
+    "#1f3a2a"
+   ],
+   [
+    "pale gold",
+    "#d8c070"
+   ]
+  ],
+  "signature": "the chin-to-knee crescent-moon shield and the full white plate",
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Silver-bardiche warden",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 196,
+  "build": "bara",
+  "body": "a bara build: a heavy chest and shoulders, thick arms, a solid waist, warm golden-brown skin",
+  "face": "a hard elven face: warm golden-brown skin, long pointed ears, narrow hazel eyes, a broken nose, short-cropped auburn hair shaved at the sides",
+  "expression": "a grim, contemptuous scowl",
+  "archetype_family": "butcher",
+  "twist": "fells trespassers the way he fells deadwood, at the root, and stacks them neatly by the path",
+  "personality": "plain-spoken, tireless and methodical",
+  "clothing_family": "military",
+  "clothes": "a sleeveless coat of green-dyed scale over a white linen shirt, a broad belt with a silver leaf buckle, fitted steel-blue trousers, heavy wrapped boots",
+  "details": "a green leaf tattooed on each forearm, a silver ring in one ear",
+  "gear": "a long two-handed bardiche with a broad crescent axe blade of silvered steel",
+  "item": "haft: the bardiche blade",
+  "colors": [
+   [
+    "green scale",
+    "#3f6b3a"
+   ],
+   [
+    "auburn",
+    "#8a3a1e"
+   ],
+   [
+    "steel blue",
+    "#4a5a7a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Elder's Axe",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "hunk",
+  "body": "a towering hunk build: broad shoulders, a hard muscled chest, a narrow waist, long powerful legs, pale moon-white skin",
+  "face": "a fierce elven face: pale moon-white skin, long pointed ears, burning green eyes, a scar from brow to chin, long white hair falling loose to the waist",
+  "expression": "a wrathful, zealous glare",
+  "archetype_family": "fanatic",
+  "twist": "carries the axe that cut the first branch of the tree city, and swears to cut every mortal road with it",
+  "personality": "fierce and grave; speaks of the woods as if they were his own blood",
+  "clothing_family": "armored",
+  "clothes": "a breastplate of white-gold steel shaped with leaf veins over a sleeveless green tunic, a blood-red sash, fitted grey trousers, silver greaves, soft boots",
+  "details": "a living ivy vine wound round his left arm, silver rings in his ears",
+  "gear": "a colossal two-handed bardiche with a crescent blade as long as his arm, carved with leaf veins, on a haft of white ash",
+  "item": "haft: the bardiche blade",
+  "colors": [
+   [
+    "autumn gold",
+    "#c89a3a"
+   ],
+   [
+    "ivy",
+    "#2a4a1e"
+   ],
+   [
+    "scar red",
+    "#a83a3a"
+   ]
+  ],
+  "signature": "the first-branch bardiche with a crescent blade as long as his arm",
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Leaf-blade dancer",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "slender",
+  "body": "a slender build: long legs, a narrow waist, a small bust, toned arms, pale skin",
+  "face": "a sharp elven face: pale skin, long pointed ears, tilted silver-grey eyes, a thin straight nose, short silver hair cut in a sharp fringe",
+  "expression": "a mocking, narrow-lidded sneer",
+  "archetype_family": "mocking duelist",
+  "twist": "dances the old sword-steps with every intruder and names each mistake aloud before the last cut",
+  "personality": "light, swift and insufferably precise",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted long-sleeved jerkin of green-dyed suede laced at the sides, a short white half-cape, fitted slate leggings, soft knee boots of grey hide",
+  "details": "silver cuffs at the tips of her ears, a green leaf pinned at the throat",
+  "gear": "two short swords with leaf-shaped silver blades, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "suede green",
+    "#4a7040"
+   ],
+   [
+    "slate",
+    "#3a3e48"
+   ],
+   [
+    "silver hair",
+    "#d0d4dc"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Unseen Emissary",
+  "member": "emissaries",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 222,
+  "build": "slender",
+  "body": "a tall slender build: long limbs, narrow shoulders, a lean waist, pale grey-white skin",
+  "face": "a fine, unreadable elven face: pale grey-white skin, long pointed ears, colourless pale eyes, a long straight nose, long black hair falling loose over one eye",
+  "expression": "a cold, utterly still stare",
+  "archetype_family": "cold killer",
+  "twist": "is simply there by the fire one evening, and leaves a pale leaf on whoever is gone by morning",
+  "personality": "soundless and patient; never speaks above a whisper",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long hooded grey-green cloak over a fitted dark tunic, a white sash, fitted dark trousers, soft grey boots",
+  "details": "a pale leaf pinned at his collar, thin silver rings on his fingers",
+  "gear": "two long thin swords of pale green glass like blades of grass, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "cloak grey-green",
+    "#5a6a5a"
+   ],
+   [
+    "deep forest",
+    "#1f3a2a"
+   ],
+   [
+    "pale leaf",
+    "#d8e4c8"
+   ]
+  ],
+  "signature": "the two glass grass-blade swords and the bundle of pale leaves he leaves on the dead",
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Leaf-sword warden",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 186,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a lean muscled chest, a narrow waist, light tan skin",
+  "face": "a proud elven face: light tan skin, long pointed ears, keen blue eyes, a straight nose, chestnut hair to the shoulders held back by a silver band",
+  "expression": "a haughty, contemptuous look down the nose",
+  "archetype_family": "glutton for power",
+  "twist": "means to be the Elder's own blade, and counts each kill a step up the tree",
+  "personality": "ambitious and polished; cruel to those beneath him",
+  "clothing_family": "military",
+  "clothes": "a fitted green brigandine studded with silver over a white shirt, silver pauldrons, a grey-green half-cloak, fitted brown trousers, tall boots",
+  "details": "a silver leaf brooch at the shoulder, a silver band in his hair",
+  "gear": "a long straight sword with a leaf-shaped blade and a silver crossguard in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "brigandine green",
+    "#2f5a30"
+   ],
+   [
+    "chestnut",
+    "#7a4a2a"
+   ],
+   [
+    "silver",
+    "#b8bcc4"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Thorn of the Elder",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 215,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, rounded hips and long legs, pale golden skin",
+  "face": "a beautiful, cold elven face: pale golden skin, long pointed ears, almond-shaped violet eyes, full lips, long honey-blonde hair in a crown of braids",
+  "expression": "a cold, scornful smile at the edge of the lips",
+  "archetype_family": "schemer",
+  "twist": "keeps the Elder's ear by bringing back a mortal sword for every council she means to win",
+  "personality": "gracious and poised; always plotting",
+  "clothing_family": "armored",
+  "clothes": "a fitted cuirass of silvered scale over a long white silk gown split to mid-thigh over fitted green leggings, a green mantle on one shoulder, silver greaves",
+  "details": "a circlet of silver thorns, a single green gem at her throat",
+  "gear": "a long silver sword with a leaf-shaped blade and a white-wood hilt wound with a living vine, in her right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "honey blonde",
+    "#d8b060"
+   ],
+   [
+    "white silk",
+    "#f0f0ea"
+   ],
+   [
+    "violet eye",
+    "#7a5aa8"
+   ]
+  ],
+  "signature": "the vine-hilted silver sword and the circlet of silver thorns",
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Birch-bow warden",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 176,
+  "build": "slender",
+  "body": "a slender build: long legs, a narrow waist, a small bust, strong shoulders for the bow, fair freckled skin",
+  "face": "a narrow elven face: fair freckled skin, long pointed ears, sharp green eyes, a thin mouth, red hair in a long single braid",
+  "expression": "a cold, zealous squint down the arrow",
+  "archetype_family": "zealot",
+  "twist": "carves the name of the tree each intruder stepped on into her arrow, and shoots it home in the tree's name",
+  "personality": "pious toward the woods, merciless to those who walk them",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted moss-green hooded tunic to mid-thigh, a broad belt of grey hide, fitted teal leggings, soft knee boots, a white bracer on the left arm",
+  "details": "white fletching feathers in her braid",
+  "gear": "a tall bow of pale birch wood with leaf-shaped limbs, taller than she is, and a quiver of white-fletched arrows at her hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "birch",
+    "#e6e2d0"
+   ],
+   [
+    "red hair",
+    "#a83a20"
+   ],
+   [
+    "teal",
+    "#2a6a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Eye of the Canopy",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 228,
+  "build": "lean",
+  "body": "a tall lean build: wiry shoulders, long hard arms, a narrow waist, pale skin",
+  "face": "a hawk-like elven face: pale skin, long pointed ears, piercing yellow-gold eyes, a hooked nose, long ash-grey hair pulled back tight",
+  "expression": "an imperious, unblinking stare from far above",
+  "archetype_family": "tyrant",
+  "twist": "decides from the high branches who may walk the forest road, and no one has asked him twice",
+  "personality": "aloof, absolute and unhurried",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long deep-green coat cut to the knee with a high collar, a silver-buckled belt, fitted grey trousers, soft tall boots, a short white mantle",
+  "details": "an owl feather and a silver ring at each ear, a silver gorget shaped like a leaf set with an amber stone",
+  "gear": "a huge greatbow of black heartwood taller than he is, its limbs carved as silver leaves, and a white quiver of long arrows at his hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "deep green",
+    "#244a30"
+   ],
+   [
+    "black heartwood",
+    "#2a2420"
+   ],
+   [
+    "owl amber",
+    "#c8862a"
+   ]
+  ],
+  "signature": "the greatbow of black heartwood taller than himself, with silver leaf limbs",
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Three-arrow skirmisher",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 186,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest, a narrow waist, sun-browned skin",
+  "face": "a sharp elven face: sun-browned skin, long pointed ears, cold amber eyes, a narrow nose, dark brown hair cropped short with two long braids at the temples",
+  "expression": "a thin, cruel sneer",
+  "archetype_family": "sadist",
+  "twist": "shoots three arrows at once and makes sure only the third one kills",
+  "personality": "restless and cruel; enjoys the chase more than the catch",
+  "clothing_family": "revealing",
+  "clothes": "a short sleeveless green vest laced loosely over his bare chest, a white sash, fitted brown breeches, wrapped calves, soft boots",
+  "details": "teal leaf paint across the eyes, a silver arm-ring",
+  "gear": "a short bow of white horn and silver held flat with three arrows nocked at once, and a hip quiver of green-fletched arrows",
+  "item": "launcher (bow, three arrows at once)",
+  "colors": [
+   [
+    "white horn",
+    "#e8e2d0"
+   ],
+   [
+    "sun-brown",
+    "#9a6a40"
+   ],
+   [
+    "leaf-paint teal",
+    "#2a7a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Moon Huntress",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 216,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips and strong thighs, luminous pale skin",
+  "face": "a cold, beautiful elven face: luminous pale skin, long pointed ears, silver eyes with dark lashes, high cheekbones, long silver-white hair falling to the hips",
+  "expression": "a cold, hungry stare as she draws",
+  "archetype_family": "cold killer",
+  "twist": "hunts only by moonlight and lets the full moon choose her quarry",
+  "personality": "silent and patient; merciless once the moon is up",
+  "clothing_family": "revealing",
+  "clothes": "a silver-scaled bodice covering the bust, a short night-blue cape, a long white skirt slit to mid-thigh over fitted night-blue leggings, silver bracers, soft white boots",
+  "details": "a crescent moon of silver on her brow, silver chains at her hips",
+  "gear": "a short crescent bow of white horn and silver with a moonstone grip, three arrows nocked at once, and a back quiver of moon-white arrows",
+  "item": "launcher (bow, three arrows at once)",
+  "colors": [
+   [
+    "moon silver",
+    "#b8bcc4"
+   ],
+   [
+    "night blue",
+    "#1e2a4a"
+   ],
+   [
+    "moonstone violet",
+    "#8a7ab8"
+   ]
+  ],
+  "signature": "the silver crescent bow with its moonstone grip and the silver moon on her brow",
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Silver-leaf emissary",
+  "member": "emissaries",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, warm olive skin",
+  "face": "a quiet elven face: warm olive skin, long pointed ears, dark green eyes, a small mouth, black hair in a low knot pinned with a silver leaf",
+  "expression": "a cold, blank stare",
+  "archetype_family": "cold killer",
+  "twist": "delivers the Elder's message in two rhymed lines, and the second line is a blade",
+  "personality": "polite and soft-voiced, without pity",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long grey-green travelling coat over a white high-collared blouse, a plum sash, fitted dark grey trousers, soft boots",
+  "details": "a rolled pale-leaf letter at her belt, silver rings at her ears",
+  "gear": "a bandolier of thin silver throwing blades shaped like leaves across her chest, one held between the fingers of her right hand",
+  "item": "thrown (leaf blade)",
+  "colors": [
+   [
+    "grey-green",
+    "#5a6a58"
+   ],
+   [
+    "plum",
+    "#5a2a4a"
+   ],
+   [
+    "silver",
+    "#b8bcc4"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Falling Leaf",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 232,
+  "build": "hunk",
+  "body": "a towering hunk build: broad shoulders, a powerful chest, a narrow waist, long legs, bronze-tan skin painted with green leaf patterns",
+  "face": "a wild elven face: bronze-tan skin with green leaf paint across the brow, long pointed ears, fierce green eyes, long tangled dark hair woven with leaves",
+  "expression": "a savage, bared-teeth snarl",
+  "archetype_family": "savage",
+  "twist": "comes from the deep wood beyond the city, where the elves never learned to speak to strangers at all",
+  "personality": "wild, wordless and fast",
+  "clothing_family": "revealing",
+  "clothes": "his bare chest crossed by a strap of silver blades, fitted brown breeches, wrapped forearms, bare feet",
+  "details": "green leaf paint over his arms and chest, a necklace of red seeds and silver",
+  "gear": "a great silver leaf-blade as long as his forearm raised in his right hand to throw, a sheaf of them fanned in a sheath at his hip",
+  "item": "thrown (leaf blade)",
+  "colors": [
+   [
+    "leaf paint",
+    "#3f7a3a"
+   ],
+   [
+    "bronze-tan",
+    "#a87a50"
+   ],
+   [
+    "seed red",
+    "#8a2a2a"
+   ]
+  ],
+  "signature": "the forearm-long silver leaf-blades and the leaf-painted body",
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Acorn-bomb druid",
+  "member": "druids and sages",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 182,
+  "build": "lean",
+  "body": "a lean build: narrow shoulders, wiry arms, a flat stomach, pale skin",
+  "face": "a narrow elven face: pale skin, long pointed ears, pale green eyes, a sharp chin, long brown hair braided with oak leaves",
+  "expression": "a fervent, unblinking glare",
+  "archetype_family": "zealot",
+  "twist": "plants a seed in every grave he fills, so the forest grows over its enemies",
+  "personality": "reverent, quick and utterly certain",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long hooded brown druid's robe over a dusk-blue undertunic, belted with a cord, soft sandals",
+  "details": "oak leaves in his hair, a sickle-shaped gold pendant",
+  "gear": "a belt of silver-capped glass bombs shaped like acorns, one raised in his right hand to throw",
+  "item": "thrown (acorn bomb)",
+  "colors": [
+   [
+    "oak brown",
+    "#6a4a2a"
+   ],
+   [
+    "autumn gold",
+    "#c89a3a"
+   ],
+   [
+    "dusk blue",
+    "#3a4a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Elder's Apothecary",
+  "member": "druids and sages",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 212,
+  "build": "slender",
+  "body": "a tall slender build: long limbs, a narrow waist, a small bust, cool ivory skin",
+  "face": "an ageless elven face: cool ivory skin, long pointed ears, pale lavender eyes, fine lines at the eyes, long straight silver hair to the waist",
+  "expression": "a cold, scornful look",
+  "archetype_family": "cold killer",
+  "twist": "brews the cures the mortal kings beg for, and slips the poison into the same bottle",
+  "personality": "gracious and unhurried; never wrong",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted long-sleeved white gown with a high collar, a laced green bodice over it, a belt of silver chains hung with vials, soft white slippers",
+  "details": "silver rings on every finger, a green gem on her brow",
+  "gear": "a silver-caged glass globe of moon-dew on a chain in her left hand, and a belt of acorn-glass bombs, one raised in her right hand to throw",
+  "item": "thrown (acorn bomb)",
+  "colors": [
+   [
+    "white gown",
+    "#f0efe8"
+   ],
+   [
+    "green bodice",
+    "#2f5a2e"
+   ],
+   [
+    "lavender",
+    "#a898c8"
+   ]
+  ],
+  "signature": "the silver-caged globe of moon-dew and the belt of acorn-glass bombs",
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Fate-weaver emissary",
+  "member": "emissaries",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 174,
+  "build": "slender",
+  "body": "a slender build: long limbs, a narrow waist, a small bust, pale skin",
+  "face": "a dreamy, cold elven face: pale skin, long pointed ears, wide pale blue eyes that never quite focus, a long nose, ash-blonde hair loose to the waist",
+  "expression": "a distant, pitiless stare",
+  "archetype_family": "fanatic",
+  "twist": "weaves the fate she has foreseen, and cuts the thread herself when the world is slow to follow",
+  "personality": "dreamy and absolute; speaks in rhymed lines",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long pale grey-green gown with wide sleeves, a white overdress laced at the front, a silver cord belt, bare feet",
+  "details": "silver threads wound round her fingers",
+  "gear": "a silver loom-hoop strung with a web of silver threads, held up in her left hand",
+  "item": "focus (loom-hoop) · casts from the threads",
+  "colors": [
+   [
+    "pale green",
+    "#a8c0a0"
+   ],
+   [
+    "birch white",
+    "#e9ece4"
+   ],
+   [
+    "ash blonde",
+    "#c8b890"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Prophet of the Thin Moon",
+  "member": "druids and sages",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 230,
+  "build": "mature",
+  "body": "a tall mature build: lean and hard, a long frame, long arms, grey-pale skin",
+  "face": "an ancient elven face: grey-pale skin, long pointed ears, sunken silver eyes, deep lines, a long hooked nose, white hair and a long white beard",
+  "expression": "a cold, prophetic glare",
+  "archetype_family": "zealot",
+  "twist": "foretold every war of the woods, and is whispered to have started half of them to keep his word",
+  "personality": "grave and pronouncing; never doubts",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long heavy white robe embroidered with silver moons, a deep-green mantle, a silver belt, soft grey slippers",
+  "details": "silver moon charms woven into the beard",
+  "gear": "a tall staff of white wood whose head is a silver crescent moon with a moonstone hanging from it",
+  "item": "focus (staff) · casts from the moonstone",
+  "colors": [
+   [
+    "white robe",
+    "#ecece6"
+   ],
+   [
+    "moon silver",
+    "#b8bcc4"
+   ],
+   [
+    "grey skin",
+    "#8a8a88"
+   ]
+  ],
+  "signature": "the crescent-moon staff and the moon-charmed beard",
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Storm-leaf druid",
+  "member": "druids and sages",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 188,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a muscled chest, a narrow waist, deep tan skin marked with green whorls",
+  "face": "a fierce elven face: deep tan skin, long pointed ears, wild green eyes, a strong jaw, a mane of green-black hair",
+  "expression": "a fervent, furious glare",
+  "archetype_family": "fanatic",
+  "twist": "calls the forest down on any fire, and counts a burned village fair payment for a burned tree",
+  "personality": "hot-tempered, devout and loud",
+  "clothing_family": "revealing",
+  "clothes": "his bare chest under a mantle of green leaves pinned at one shoulder, bracers of bark, a hide belt, fitted brown breeches, bare feet",
+  "details": "green whorl tattoos over the chest and arms, a torc of twisted gold",
+  "gear": "a tall staff of living white wood crowned with a cluster of silver leaves",
+  "item": "focus (staff) · casts from the leaf crown",
+  "colors": [
+   [
+    "leaf mantle",
+    "#3f6b3a"
+   ],
+   [
+    "green-black hair",
+    "#1a2a22"
+   ],
+   [
+    "torc gold",
+    "#d8b040"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Grove-Caller",
+  "member": "druids and sages",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 228,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips and strong thighs, warm brown skin",
+  "face": "a commanding elven face: warm brown skin, long pointed ears hung with gold acorns, deep amber eyes, full lips, thick dark hair crowned with antlers of white wood",
+  "expression": "a cruel, triumphant smile as the trees answer her",
+  "archetype_family": "sadist",
+  "twist": "makes the old trees close round her enemies slowly, so they have time to beg",
+  "personality": "regal and savouring; merciless",
+  "clothing_family": "revealing",
+  "clothes": "a bodice of overlapping green leaves covering the bust, a long split skirt of rust and gold silk slit to mid-thigh over fitted green shorts, a white mantle of feathers, bare feet",
+  "details": "gold acorns in her ears, a crown of white-wood antlers",
+  "gear": "a staff of a whole white sapling with its roots still on it, a moonstone caught in the roots at the top",
+  "item": "focus (sapling staff) · casts from the moonstone",
+  "colors": [
+   [
+    "autumn gold",
+    "#c89a3a"
+   ],
+   [
+    "feather white",
+    "#f0ece0"
+   ],
+   [
+    "rust silk",
+    "#a8462a"
+   ]
+  ],
+  "signature": "the sapling staff with its roots and the crown of white-wood antlers",
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Glass-leaf wandbearer",
+  "member": "druids and sages",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, pale peach skin",
+  "face": "a sharp, lovely elven face: pale peach skin, long pointed ears, mocking blue-green eyes, a small upturned nose, wavy copper hair to the shoulders",
+  "expression": "a mocking, half-lidded look",
+  "archetype_family": "mocking duelist",
+  "twist": "picks one intruder from the line and taunts him by name until her wand finds him",
+  "personality": "arch and needling; never misses",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted long-sleeved green velvet dress to the knee over fitted grey leggings, a silver girdle, a short plum capelet, soft ankle boots",
+  "details": "copper hair pinned with silver leaves",
+  "gear": "a slender silver wand tipped with a single leaf of green glass, held out in her right hand",
+  "item": "focus (wand) · casts from the glass leaf",
+  "colors": [
+   [
+    "velvet green",
+    "#2f5a3a"
+   ],
+   [
+    "copper",
+    "#b0622a"
+   ],
+   [
+    "plum",
+    "#6a2a5a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Whisper in the Branches",
+  "member": "emissaries",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 225,
+  "build": "slender",
+  "body": "a tall slender build: long limbs, narrow shoulders, a lean waist, pale skin with a faint green cast",
+  "face": "a beautiful, cold elven face: pale skin with a faint green cast, long pointed ears, dark green eyes, a fine nose, long straight dark green hair to the waist",
+  "expression": "a cold, unreadable stare",
+  "archetype_family": "cold killer",
+  "twist": "has whispered one word into the ear of every king who later died in his sleep",
+  "personality": "soft-spoken and exact; never seen arriving",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long dark-green coat with a high collar and silver clasps, a night-violet sash, fitted pale grey trousers, soft grey boots",
+  "details": "a pale leaf pinned at the collar, silver rings at the ear tips",
+  "gear": "a long rod of pale white wood with a living green bud at its tip, pointed in his right hand",
+  "item": "focus (rod) · casts from the bud",
+  "colors": [
+   [
+    "dark green",
+    "#1f3a2a"
+   ],
+   [
+    "pale grey",
+    "#c8ccc8"
+   ],
+   [
+    "night violet",
+    "#3a2a5a"
+   ]
+  ],
+  "signature": "the white-wood rod with its living bud, and the pale leaf he leaves at every bedside",
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Moon-glaive warden",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 174,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, strong arms, light olive skin",
+  "face": "a fierce elven face: light olive skin, long pointed ears, hard grey eyes, a scar across the bridge of the nose, black hair in a high warrior's tail",
+  "expression": "a zealous, hard glare",
+  "archetype_family": "zealot",
+  "twist": "blessed her glaive in the moon-pool and will not let it touch the ground until it has drunk",
+  "personality": "devout, fierce and unbending",
+  "clothing_family": "armored",
+  "clothes": "a fitted silver scale shirt over a green tunic to mid-thigh, fitted grey leggings, silver greaves, a blood-red sash",
+  "details": "a moon-sign painted in white on her brow",
+  "gear": "a long-hafted moon-glaive with a crescent silver blade",
+  "item": "haft: the crescent blade glows",
+  "colors": [
+   [
+    "silver scale",
+    "#b0b4bc"
+   ],
+   [
+    "blood red",
+    "#8a1a1a"
+   ],
+   [
+    "black hair",
+    "#18181c"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Crescent Knight",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "hunk",
+  "body": "a towering hunk build: broad shoulders, a hard chest, a narrow waist, long legs, pale skin",
+  "face": "a proud elven face: pale skin, long pointed ears, ice-blue eyes, a cleft chin, long platinum hair swept back",
+  "expression": "a haughty, contemptuous glare",
+  "archetype_family": "glutton for power",
+  "twist": "won his knighthood by killing his teacher in a sparring bout and wants the Elder's seat the same way",
+  "personality": "arrogant and brilliant; dangerous to his own",
+  "clothing_family": "armored",
+  "clothes": "full silver plate etched with crescents over a deep-green surcoat, a white half-cloak, fitted grey trousers, silver sabatons",
+  "details": "a silver crescent crest on his pauldron",
+  "gear": "a great moon-glaive with two crescent blades of silver on a long haft of white ash",
+  "item": "haft: the crescent blades glow",
+  "colors": [
+   [
+    "silver plate",
+    "#c0c4cc"
+   ],
+   [
+    "deep green",
+    "#1f3a2a"
+   ],
+   [
+    "platinum",
+    "#e0dcc8"
+   ]
+  ],
+  "signature": "the double-crescent moon-glaive and the crescent-etched silver plate",
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Silver-harp sage",
+  "member": "druids and sages",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "slender",
+  "body": "a slender build: long limbs, a narrow waist, a small bust, pale skin",
+  "face": "a serene, cold elven face: pale skin, long pointed ears, grey eyes, a long straight nose, long ash-brown hair crowned with small white flowers",
+  "expression": "a cold, distant look as she plays",
+  "archetype_family": "schemer",
+  "twist": "plays the song that slows the squad's feet, and has the archers time their shots to it",
+  "personality": "serene and calculating; never stops playing",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long flowing white dress with wide sleeves, a sky-blue over-tunic belted with a silver chain, soft white slippers",
+  "details": "a crown of small white flowers",
+  "gear": "a small silver harp held against her left hip, its strings plucked with her right hand",
+  "item": "focus (harp) · casts from the strings",
+  "colors": [
+   [
+    "white dress",
+    "#f0f0ea"
+   ],
+   [
+    "sky blue",
+    "#7aa8d8"
+   ],
+   [
+    "ash brown",
+    "#8a7460"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Swan-Neck Harper",
+  "member": "druids and sages",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 230,
+  "build": "mature",
+  "body": "a tall mature build: lean and hard, a broad chest, long arms, ivory skin",
+  "face": "an ancient, severe elven face: ivory skin, long pointed ears, sharp green eyes, high cheekbones, long silver hair and a short silver beard",
+  "expression": "a zealous, unforgiving stare",
+  "archetype_family": "zealot",
+  "twist": "plays only the songs of the first trees, and holds any ear that cannot hear them unfit to live",
+  "personality": "austere, ancient and unbending",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long midnight-blue robe with silver leaf embroidery at the hem, a leaf-green stole, a white mantle pinned with a silver swan, a silver belt, soft boots",
+  "details": "a silver swan brooch, silver rings on his long fingers",
+  "gear": "a tall harp of white wood carved as a swan's neck, held upright against his left side and plucked with his right hand",
+  "item": "focus (harp) · casts from the strings",
+  "colors": [
+   [
+    "leaf green",
+    "#3f6b3a"
+   ],
+   [
+    "swan white",
+    "#f0efe8"
+   ],
+   [
+    "midnight",
+    "#1a1e3a"
+   ]
+  ],
+  "signature": "the tall swan-neck harp of white wood",
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Mistletoe witch",
+  "member": "druids and sages",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "voluptuous",
+  "body": "a voluptuous build: a full bust, a narrow waist, wide hips and thick thighs, pale skin with a dusting of freckles",
+  "face": "a sly elven face: pale freckled skin, long pointed ears, heavy-lidded gold-green eyes, full lips, thick dark red hair loose to the hips",
+  "expression": "a cold, greedy stare",
+  "archetype_family": "tyrant",
+  "twist": "cuts a sprig of mistletoe for every curse, and rules the border hamlets by what she might cut next",
+  "personality": "sly and patient; demands a tithe from every hearth",
+  "clothing_family": "revealing",
+  "clothes": "a laced green bodice cut low, the bust fully covered, over a white chemise, a long dark green skirt slit to mid-thigh over fitted green shorts, bare feet",
+  "details": "a crown of mistletoe and silver, white berries at her throat",
+  "gear": "a small sickle of white bronze in her right hand and a sprig of mistletoe in her left",
+  "item": "focus (sickle) · casts from the sickle's edge",
+  "colors": [
+   [
+    "dark green",
+    "#2a4a2a"
+   ],
+   [
+    "white berry",
+    "#ecece0"
+   ],
+   [
+    "red hair",
+    "#8a2a1a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Bough-Witch",
+  "member": "druids and sages",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 222,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a soft narrow waist and full hips, ashen-pale skin",
+  "face": "a cold, haunting elven face: ashen-pale skin, long pointed ears, black-ringed grey eyes, dark lips, long black hair falling straight to the knees",
+  "expression": "a fanatical, glassy stare",
+  "archetype_family": "fanatic",
+  "twist": "hangs a mortal's curse-doll from every bough of the border trees, and lets the wind do the rest",
+  "personality": "eerie and devoted; speaks to the trees and not to people",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted black-green gown with long sleeves to the fingers, a silver chain girdle, a long dark green mantle, bare feet",
+  "details": "small curse dolls of bark tied in her hair",
+  "gear": "a long staff of white wood with a great white-bronze sickle blade at its head",
+  "item": "focus (sickle staff) · casts from the sickle",
+  "colors": [
+   [
+    "black-green",
+    "#1a2a20"
+   ],
+   [
+    "ashen",
+    "#c8c4bc"
+   ],
+   [
+    "bronze",
+    "#a88a4a"
+   ]
+  ],
+  "signature": "the great sickle-staff of white bronze and the curse dolls in her hair",
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Leaf-shield knight",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 190,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a deep chest, a narrow waist, light golden skin",
+  "face": "a proud elven face: light golden skin, long pointed ears, cold grey eyes, a firm mouth, short golden hair under a silver circlet",
+  "expression": "an imperious, cold glare",
+  "archetype_family": "tyrant",
+  "twist": "holds the bridge to the tree city and taxes every passer a drop of blood",
+  "personality": "rigid, arrogant and absolute",
+  "clothing_family": "armored",
+  "clothes": "a white-enamelled breastplate over a green mail shirt, a white tabard bearing a green leaf, fitted grey trousers, silver greaves",
+  "details": "a silver circlet, a green plume on the pauldron",
+  "gear": "a tall teardrop shield of white enamel bearing a green leaf on his left arm, and a leaf-bladed arming sword in his right hand",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "white enamel",
+    "#ecece4"
+   ],
+   [
+    "golden hair",
+    "#d8b050"
+   ],
+   [
+    "royal green",
+    "#1a5a4a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Oak-Sworn Champion",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 222,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips and powerful thighs, deep olive skin",
+  "face": "a stern, striking elven face: deep olive skin, long pointed ears, burning green eyes, a scar along the jaw, long black hair in a heavy braid bound with silver",
+  "expression": "a cold, merciless stare over the shield",
+  "archetype_family": "cold killer",
+  "twist": "swore her oath on the oldest tree's bark, and the tree is the only one she still answers to",
+  "personality": "quiet and implacable; unmoved by pleas",
+  "clothing_family": "armored",
+  "clothes": "full plate of green-lacquered steel with silver leaf edging over an oxblood gambeson, fitted grey trousers, silver greaves",
+  "details": "a sprig of living oak leaves on her pauldron",
+  "gear": "a great tower shield of white-lacquered oak carved with a tree whose roots spread to the rim on her left arm, and a long silver-headed war hammer in her right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "green lacquer",
+    "#2f5a2e"
+   ],
+   [
+    "silver edging",
+    "#c0c4cc"
+   ],
+   [
+    "oxblood",
+    "#6a2020"
+   ]
+  ],
+  "signature": "the tower shield carved with the great tree and the green-lacquered plate",
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Owl-caller",
+  "member": "druids and sages",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, pale skin",
+  "face": "a wild elven face: pale skin, long pointed ears, round amber eyes, a narrow nose, short tousled white-blonde hair with grey owl feathers in it",
+  "expression": "a savage, unblinking stare, like her owl's",
+  "archetype_family": "savage",
+  "twist": "has lived so long among the owls that she hunts by night and swallows her words",
+  "personality": "feral, silent and sudden",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted grey-brown feathered jerkin to mid-thigh, a white sash, fitted grey leggings, soft boots, a thick hide glove on her left arm",
+  "details": "owl feathers in her hair, a silver talon pendant",
+  "gear": "a short leaf-bladed spear in her right hand; a huge snowy owl perched on her gloved left arm",
+  "item": "companion (owl) + point",
+  "colors": [
+   [
+    "owl grey-brown",
+    "#8a7a68"
+   ],
+   [
+    "snow white",
+    "#f0f0ea"
+   ],
+   [
+    "amber eye",
+    "#d89a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Elven Woods",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Stag Lord",
+  "member": "wardens",
+  "people": true,
+  "race": "elf",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "hunk",
+  "body": "a towering hunk build: broad shoulders, a powerful chest, a narrow waist, long legs, warm tan skin",
+  "face": "a handsome, cruel elven face: warm tan skin, long pointed ears, cold hazel eyes, a strong jaw, long chestnut hair crowned with a circlet of small silver antlers",
+  "expression": "a mocking, predatory stare",
+  "archetype_family": "mocking duelist",
+  "twist": "gives intruders a head start through the woods, then hunts them down with the white stag for sport",
+  "personality": "charming, cruel and sporting",
+  "clothing_family": "military",
+  "clothes": "a fitted coat of brown suede and silver scale to mid-thigh, a green hunting mantle, fitted brown breeches, tall boots",
+  "details": "a circlet of small silver antlers, a hunting horn of white horn at his hip",
+  "gear": "a long hunting spear with a leaf-shaped silver head in his right hand; at his side a great white stag with silver-tipped antlers, its shoulder at his chest",
+  "item": "companion (stag) + point",
+  "colors": [
+   [
+    "suede brown",
+    "#7a5a3a"
+   ],
+   [
+    "hunting green",
+    "#2f5a2a"
+   ],
+   [
+    "silver antler",
+    "#c0c4cc"
+   ]
+  ],
+  "signature": "the great white stag with silver-tipped antlers and the circlet of silver antlers",
+  "change": ""
+ }
+]

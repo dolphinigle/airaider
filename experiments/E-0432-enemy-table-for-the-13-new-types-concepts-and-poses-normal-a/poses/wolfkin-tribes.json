@@ -1,0 +1,676 @@
+[
+ {
+  "name": "Log-shield pack warrior",
+  "rank": "normal",
+  "archetype": "Guardian",
+  "held": [
+   "shield",
+   "spear"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the tall log shield held upright before him on his left arm, the spear upright in his right hand, tail low, a cold stare over the rim",
+   "hurt": "shoved back a step on his left foot, the log shield knocked aside, the spear tilted, the hide kilt torn at the hip, ears flat, snarling",
+   "cry": "feet planted wide, the shield braced before him, the spear raised upright to head height, muzzle open in a deep barking roar",
+   "kneel": "down on his right knee, the log shield planted upright before him, the spear upright beside it, tail curled, eyes cold on the right",
+   "windup": "feet braced wide, the shield held before him, the spear drawn up beside his ear above the rim, point tilted toward the right",
+   "attack": "a heavy step to the right, the shield held tight to his chest, the spear thrust out over the rim at full reach, the flint point leading",
+   "corpse": "crumpled dead on his side behind the fallen log shield, knees drawn up, tail limp, the spear dropped across his legs, eyes blank",
+   "castWindup": "feet braced wide, the log shield drawn in against his chest, his shoulder set behind it, the spear upright at his side, head down",
+   "cast": "a hard lunge to the right, the log shield rammed forward at full reach on his left arm, his weight behind it, the spear upright at his side"
+  }
+ },
+ {
+  "name": "Grey Elder Hrok",
+  "rank": "boss",
+  "archetype": "Guardian",
+  "held": [
+   "shield",
+   "spear"
+  ],
+  "poses": {
+   "idle": "feet planted wide on bare clawed feet, the antler-framed shield held upright before his chest, the bone-tipped spear upright in his right hand, a deep snarl",
+   "hurt": "rocked back on his heels, the bear-hide shield jolted aside, the spear tilted, the bearskin cloak torn off one shoulder, fangs bared",
+   "cry": "feet planted wide, the shield braced before him, the spear lifted upright to head height, muzzle wide in a savage roar",
+   "kneel": "sunk on one knee, the great shield planted before him, the spear upright beside it, the grizzled tail curled, glaring right",
+   "windup": "feet braced wide, the shield set before him, the spear drawn up level with his jaw above the antler rim, point aimed right",
+   "attack": "a crushing step to the right, the shield held to his chest, the bone-tipped spear driven out over the rim at full reach",
+   "corpse": "collapsed dead on his back under the bear-hide shield, one arm flung out, the spear fallen beside him, the tail limp, the eyes blank",
+   "castWindup": "feet set wide, the great shield drawn in tight, his whole bulk hunched behind its antler frame, the spear upright at his side",
+   "cast": "a charging step to the right, the antler-framed shield slammed forward at full reach, his whole weight behind it, the spear upright at his side"
+  },
+  "splash": {
+   "expression": "a savage, wrathful snarl down at the viewer, pale yellow eyes blazing under the white brows, the broken fang bared",
+   "pose": "stepping heavily toward the viewer, the antler-framed shield held before his chest, the bone-tipped spear upright in his right fist, the bearskin cloak hanging wide, feet planted apart"
+  }
+ },
+ {
+  "name": "Flint-club bruiser",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [
+   "club"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the ironwood club held upright in both hands before his chest, its flint-studded head at his brow, tail stiff, a cold stare",
+   "hurt": "staggered back on his left foot, the club dropped low in one hand, the hide kilt torn, the free arm up to guard, teeth bared",
+   "cry": "feet planted wide, the club raised upright in both fists to head height, muzzle wide in a grim roar",
+   "kneel": "down on one knee, leaning on the club planted upright beside him, one hand on his thigh, panting, eyes cold on the right",
+   "windup": "feet braced wide, the club drawn back across his chest in both hands, its studded head beside his left shoulder, body coiled",
+   "attack": "a stamping lunge to the right, the club swung level in both hands at full reach, the flint-studded head leading",
+   "corpse": "slumped dead on his knees against the club stuck upright in the ground, head hung, arms limp, tail flat, eyes blank",
+   "castWindup": "feet planted wide, the club held upright before his chest in both hands, studded head up, about to bring it down",
+   "cast": "crouched low on bent knees, the club slammed head-first into the ground at arm's length to the right, both hands on the haft"
+  }
+ },
+ {
+  "name": "Garm the Chieftain's Brother",
+  "rank": "boss",
+  "archetype": "Heavyweight",
+  "held": [
+   "maul"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the boulder maul held upright in both hands before him, its stone head at his chest, braided mane hanging, a fanatic glare",
+   "hurt": "rocked back on his heels, the maul sagging in one hand, crossed straps torn from his furred chest, the pelt slipping, roaring in pain",
+   "cry": "feet planted wide, the boulder maul raised upright in both fists to head height, muzzle wide in a furious howl",
+   "kneel": "down on one knee, the maul planted head-down beside him, both hands on the haft, chest heaving, glaring right",
+   "windup": "feet braced wide, the maul drawn across his body in both hands, the boulder head by his left hip at the front, shoulders twisted",
+   "attack": "a huge stride to the right, the boulder maul swung level at full reach in both hands, the stone head leading",
+   "corpse": "fallen dead face-down across the boulder maul, arms spread limp, the braided mane spilled, tail flat, eyes blank and open",
+   "castWindup": "feet planted wide, the maul lifted upright before his face in both hands, the boulder head at his brow, ready to drop",
+   "cast": "crouched deep on bent knees, the boulder maul smashed down into the ground at arm's length to the right, both hands on the haft"
+  },
+  "splash": {
+   "expression": "a fanatic, roaring glare straight at the viewer, burning orange eyes, scarred muzzle wide and every fang bared",
+   "pose": "planted wide toward the viewer, the boulder maul held head-down before him with both hands stacked on the haft, shoulders hunched forward, the grey pelt hanging from one shoulder"
+  }
+ },
+ {
+  "name": "Antler-knife huntress",
+  "rank": "normal",
+  "archetype": "Rogue",
+  "held": [
+   "daggers"
+  ],
+  "poses": {
+   "idle": "a low crouch on the balls of her feet, both antler daggers held reversed at her hips, ears forward, tail out stiff, a cold hungry stare",
+   "hurt": "jolted back onto her left foot, both antler daggers flung wide, her hide leg-wraps torn below the knee, ears flat, teeth gritted",
+   "cry": "feet apart, both antler daggers raised at head height, ears pinned back, mouth open in a sharp wild howl",
+   "kneel": "sunk on one knee, both antler daggers held ready, one braced on the ground and one at her chest, tail low, eyes cold on the right",
+   "windup": "a deep crouch, feet wide, both antler daggers crossed before her chest, body coiled to spring toward the right",
+   "attack": "a low darting lunge to the right, front knee bent, both antler daggers stabbing out at waist height, one after the other",
+   "corpse": "crumpled dead on her side, knees drawn up, both antler daggers fallen beside her hands, tail limp, eyes blank",
+   "castWindup": "feet together, both antler daggers flipped point-down in her fists before her chest, ears forward, weight sinking low",
+   "cast": "a spinning cut to the right on one foot, both antler daggers slashing out in a wide low arc at full reach"
+  }
+ },
+ {
+  "name": "Varr the Chain-Scarred",
+  "rank": "boss",
+  "archetype": "Rogue",
+  "held": [
+   "knives"
+  ],
+  "poses": {
+   "idle": "a loose crouch on light feet, both curved knives held low at his sides, the broken shackle on his wrist, ice-blue eyes fixed and fervent",
+   "hurt": "twisted back on his left foot, both knives flung wide, the green jerkin torn open across his black-furred chest, ears flat, fangs bared",
+   "cry": "feet apart, both curved knives raised at head height, muzzle open in a long rasping howl, the shackle chain swinging",
+   "kneel": "down on one knee, both curved knives held ready, one braced flat on the ground and one at his chest, tail low, glaring right",
+   "windup": "a deep crouch, feet wide, both knives drawn across his chest, the shackle wrist on top, body wound tight",
+   "attack": "a long low lunge to the right, rear leg straight, both curved knives raking out at full reach in a crossing cut",
+   "corpse": "fallen dead on his back, one arm flung out with the shackle, both knives dropped beside him, tail limp, eyes blank",
+   "castWindup": "feet together, both knives held point-down before his face, the shackle wrist raised, the ice-blue eyes narrowed",
+   "cast": "a sudden double thrust to the right from a crouch, both curved knives driven straight out together at chest height"
+  },
+  "splash": {
+   "expression": "a fervent, dead-eyed stare at the viewer, ice-blue eyes unblinking, the collar scars bare at his throat",
+   "pose": "a low lunge toward the viewer on bent knees, both curved knives out, one thrust forward and one held back at his hip, the broken shackle swinging from his wrist"
+  }
+ },
+ {
+  "name": "Flint-spear warrior woman",
+  "rank": "normal",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "spear"
+  ],
+  "poses": {
+   "idle": "feet apart, the ash spear held upright in her right hand, its butt by her boot, the left hand on her hip, ears forward, a sly cruel look",
+   "hurt": "knocked back onto her left foot, the spear tilted in her grip, a sleeve of her fur trim torn, ears flat, wincing",
+   "cry": "feet apart, the spear raised upright in her right fist to head height, mouth open in a fierce howl, tail high",
+   "kneel": "down on one knee, leaning on the spear planted upright beside her, one hand on her thigh, eyes narrowed on the right",
+   "windup": "feet braced, the spear drawn back upright beside her ear in both hands, the flint point tilted steeply up toward the right",
+   "attack": "a deep lunge to the right, front knee bent, the ash spear thrust out low at full reach, the flint point leading",
+   "corpse": "crumpled dead on her side, the spear fallen across her legs, tail limp, hair spilled, eyes blank",
+   "castWindup": "feet set wide, the spear held level before her waist in both hands, the butt end turned toward the right",
+   "cast": "a pivot on her front foot to the right, the spear's ash butt jabbed out at full reach into the foe's knees"
+  }
+ },
+ {
+  "name": "The Chieftain's Fang",
+  "rank": "boss",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "spear"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the fang spear held upright in his right hand, its bone head above his ears, the left fist on his belt, a proud sneer",
+   "hurt": "rocked back on his heels, the spear tilted, the grey pelt cape torn loose, the belt of bone plates cracked, snarling",
+   "cry": "feet planted wide, the fang spear raised upright to head height, muzzle wide in a booming roar, mane flying",
+   "kneel": "down on one knee, the fang spear planted upright beside him, both hands on the shaft, panting, glaring right",
+   "windup": "feet braced wide, the spear drawn back upright beside his head in both hands, the fang head tilted up toward the right",
+   "attack": "a long striding thrust to the right, the fang spear driven out level at full reach in both hands, the bone fang leading",
+   "corpse": "fallen dead on his back, the fang spear across his chest, the pelt cape spread, tail limp, eyes blank",
+   "castWindup": "feet planted, the fang spear swung across his body in both hands, the shaft level at his waist, the head to the left",
+   "cast": "a sweeping step to the right, the fang spear swung low in a wide flat arc at knee height, the bone head leading"
+  },
+  "splash": {
+   "expression": "a proud, brutal sneer down at the viewer, fierce golden eyes, the silver mane blowing back",
+   "pose": "striding toward the viewer, the fang spear held upright at his side in his right hand, the left fist on his belt of bone plates, the pelt cape swinging, feet apart"
+  }
+ },
+ {
+  "name": "Ridge tracker",
+  "rank": "normal",
+  "archetype": "Sniper",
+  "held": [
+   "bow"
+  ],
+  "poses": {
+   "idle": "feet apart in a steady stance, the tall ash bow held upright at his left side, an arrow loose in his right hand, a cold narrow squint",
+   "hurt": "jolted back onto his heels, the bow swinging low, the hood of his coat torn, ears flat, teeth gritted",
+   "cry": "feet planted, the bow raised upright in his left fist to head height, muzzle open in a short sharp howl",
+   "kneel": "down on one knee, the bow planted upright before him, an arrow held against it, tail curled, eyes on the right",
+   "windup": "down on one knee, the bow upright before him, an arrow nocked and the string drawn to his cheek, the point toward the right",
+   "attack": "kneeling steady, the tall ash bow held out at arm's length to the right, the string drawn full to his jaw, the arrow just loosed",
+   "corpse": "sprawled dead on his side, the bow fallen beside him, an arrow spilled from the quiver, tail limp, eyes blank",
+   "castWindup": "feet apart, two arrows nocked together on the bow, held upright before his chest, eyes narrowed",
+   "cast": "a crouch with feet wide, the bow tilted level and drawn to the right, two arrows nocked together, both just loosed"
+  }
+ },
+ {
+  "name": "Silent Ulv",
+  "rank": "boss",
+  "archetype": "Sniper",
+  "held": [
+   "bow"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the huge horn bow held upright at his left side, taller than his ears, an arrow in his right hand, a fixed silver stare",
+   "hurt": "rocked back on one foot, the bow sagging, the long coat torn open across his white-furred chest, ears flat, silent snarl",
+   "cry": "feet planted wide, the huge bow raised upright in his left fist to head height, muzzle wide in a single long howl",
+   "kneel": "down on one knee, the bow planted upright beside him, one hand on its grip, the scarred eyes fixed on the right",
+   "windup": "feet braced wide, the huge bow held upright before him, an arrow nocked and the string drawn back to his chin",
+   "attack": "a wide braced stance, the huge horn bow held out at full reach to the right, the string drawn to his ear, the arrow just loosed",
+   "corpse": "fallen dead on his back, the huge bow across his body, the long braids spilled, tail limp, eyes blank",
+   "castWindup": "down on one knee, the huge bow upright before him, three arrows fanned between his fingers on the string",
+   "cast": "kneeling braced, the huge bow drawn level toward the right, three arrows loosed together in a fan at full reach"
+  },
+  "splash": {
+   "expression": "a fanatic, unblinking stare along the arrow at the viewer, the scarred pale silver eyes cold and fixed",
+   "pose": "a wide braced stance facing the viewer, the huge horn bow drawn full with the arrow aimed at the viewer, the long braids and coat swept back, feet apart"
+  }
+ },
+ {
+  "name": "Shackle-wrist raider",
+  "rank": "normal",
+  "archetype": "Shooter",
+  "held": [
+   "bow"
+  ],
+  "poses": {
+   "idle": "feet apart, the short bow held low in her left hand with three arrows against the grip, the shackle on her wrist, a wild-eyed glare",
+   "hurt": "jolted back onto her left foot, the short bow flung wide, a sleeve of her jerkin torn, ears flat, snarling",
+   "cry": "feet apart, the short bow raised upright to head height, mouth open in a savage howl, black ears pinned back",
+   "kneel": "down on one knee, the short bow held upright before her, an arrow nocked, tail low, glaring right",
+   "windup": "feet apart, the short bow raised before her, an arrow nocked and drawn quickly to her chin, two more held at the grip",
+   "attack": "a quick step to the right, the short bow thrust out level, the string snapped from her cheek, the arrow just loosed",
+   "corpse": "crumpled dead on her side, the short bow dropped by her hand, arrows spilled, the shackle on her limp wrist, eyes blank",
+   "castWindup": "a running crouch, feet wide, the short bow held sideways before her chest, an arrow nocked flat",
+   "cast": "a skidding crouch to the right, the short bow held sideways and drawn, the arrow loosed low at full reach"
+  }
+ },
+ {
+  "name": "Yrsa, the Chieftain's Daughter",
+  "rank": "boss",
+  "archetype": "Shooter",
+  "held": [
+   "bow"
+  ],
+  "poses": {
+   "idle": "feet apart, the black antler bow held loosely at her left side, an arrow in her right hand, silver tail swaying, a cold scheming smirk",
+   "hurt": "jolted back onto her heels, the antler bow swinging low, her fur boot-tops torn below the knee, ears flat, teeth bared",
+   "cry": "feet planted, the antler bow raised upright to head height, mouth open in a sharp commanding howl",
+   "kneel": "down on one knee, the antler bow upright before her, an arrow nocked, braids spilling, eyes narrowed on the right",
+   "windup": "feet apart, the antler bow held up before her, an arrow nocked and drawn back to her lips, eyes along the shaft",
+   "attack": "a sideways step to the right, the black antler bow held out level, the string drawn full, the arrow just loosed",
+   "corpse": "fallen dead on her back, the antler bow across her waist, silver hair spread, tail limp, eyes blank",
+   "castWindup": "a quick turn on her toes, the antler bow held flat before her chest, two arrows nocked",
+   "cast": "a spinning step to the right, the antler bow drawn flat at full reach, two arrows loosed together at the right"
+  },
+  "splash": {
+   "expression": "a cold, scheming smirk aimed at the viewer over the drawn arrow, sharp golden eyes half-lidded",
+   "pose": "turned three-quarters toward the viewer, the black antler bow drawn with the arrow aimed past her cheek, one hip cocked, feet apart, the silver braids and tail swinging"
+  }
+ },
+ {
+  "name": "Flint-hatchet outcast",
+  "rank": "normal",
+  "archetype": "Thrower",
+  "held": [
+   "hatchet"
+  ],
+  "poses": {
+   "idle": "feet apart and slouched, a flint hatchet in his right hand, more on his belt, the left hand on his belly, a toothy sadistic leer",
+   "hurt": "staggered back on his heels, the hatchet dropped low, the frayed vest torn open across his furred belly, ears back, yelping",
+   "cry": "feet planted wide, the hatchet raised to head height in his right fist, muzzle wide in a mocking bark",
+   "kneel": "down on one knee, a hand on the ground, the hatchet held ready by his ear, the ragged tail low, leering right",
+   "windup": "feet set, the flint hatchet drawn up beside his right ear, the left arm pointing ahead toward the right, body twisted",
+   "attack": "a stamping step to the right, the right arm whipped forward at full reach, the flint hatchet just leaving his hand",
+   "corpse": "collapsed dead on his side, a hatchet slipped from his belt, the hatchet he held fallen beside him, eyes blank",
+   "castWindup": "feet apart, two hatchets pulled from the belt, one in each hand, both held up at chest height",
+   "cast": "a twisting step to the right, both arms flung forward, the left hatchet thrown and the right one just leaving his hand"
+  }
+ },
+ {
+  "name": "Ashka Stone-Sling",
+  "rank": "boss",
+  "archetype": "Thrower",
+  "held": [
+   "sling"
+  ],
+  "poses": {
+   "idle": "feet apart, the hair sling hanging from her right hand with a stone in its pouch, the left hand on a stone pouch, a cold squint",
+   "hurt": "knocked back onto her left foot, the sling swinging loose, a sleeve of her tunic torn, ears flat, grimacing",
+   "cry": "feet planted, the sling held up at head height with its stone, mouth open in a hard barking howl",
+   "kneel": "down on one knee, the sling coiled in her fist on her thigh, a stone ready in the other hand, eyes on the right",
+   "windup": "feet braced, the sling whirled in a tight loop beside her right side, the stone pouch at her hip, eyes on the target",
+   "attack": "a long step to the right, the right arm whipped forward at full reach, the sling snapped open, the stone just leaving it",
+   "corpse": "fallen dead on her side, knees bent, the hair sling loose in her limp hand, stones spilled from the pouch, eyes blank",
+   "castWindup": "feet apart, the sling held doubled in both hands before her chest, a stone pinched into the pouch",
+   "cast": "a low sidearm cast to the right on a bent knee, the sling released level, the river stone skipping out at full reach"
+  },
+  "splash": {
+   "expression": "a cold, scheming squint at the viewer, pale eyes narrowed over the hard mouth",
+   "pose": "a twisting throw toward the viewer, the hair sling whipping round beside her with a stone in its pouch, the left arm pointing at the viewer, feet planted apart"
+  }
+ },
+ {
+  "name": "Nightshade flask witch",
+  "rank": "normal",
+  "archetype": "Alchemist",
+  "held": [
+   "flask"
+  ],
+  "poses": {
+   "idle": "feet apart, a bone flask held up in her right hand, the left on the bandolier, ears forward, a cold calculating stare",
+   "hurt": "jolted back onto her left foot, the flask clutched to her chest, the fur cape torn, ears flat, hissing",
+   "cry": "feet planted, the bone flask raised to head height, mouth open in a sharp snarling howl",
+   "kneel": "down on one knee, the bone flask held ready in her lap, the other hand on the ground, glaring right",
+   "windup": "feet apart, the bone flask drawn up beside her right ear, the left hand pointing ahead toward the right",
+   "attack": "a step to the right, the right arm flung forward in a high lob at full reach, the bone flask just leaving her fingers",
+   "corpse": "crumpled dead on her side, the bandolier spilled, a bone flask rolled from her limp hand, eyes blank",
+   "castWindup": "feet together, the stopper pulled from a bone flask with her teeth, the flask held out before her chest",
+   "cast": "a sweeping step to the right, the open bone flask flung sideways at full reach, its contents spilling out to the right"
+  }
+ },
+ {
+  "name": "Smoke-Father Brann",
+  "rank": "boss",
+  "archetype": "Alchemist",
+  "held": [
+   "bark bomb"
+  ],
+  "poses": {
+   "idle": "bare clawed feet apart, a bark bomb held up in his right hand, the sack at his hip, hunched, a fervent gloating stare",
+   "hurt": "rocked back on his heels, the bark bomb clutched close, the grey robe torn open across his bony chest, ears flat, cackling hoarsely",
+   "cry": "feet planted, the bark bomb raised to head height, muzzle wide in a cracked shrieking howl",
+   "kneel": "down on one knee, the bark bomb held in his lap, the other hand gripping the sack, milky eyes on the right",
+   "windup": "feet apart, the bark bomb drawn up beside his right ear, the left hand reaching into the sack",
+   "attack": "a lurching step to the right, the right arm flung out underhand, the bark bomb lobbed in a low arc at full reach",
+   "corpse": "fallen dead on his back, the sack split open, bark bombs rolled beside his limp hand, tail flat, eyes blank",
+   "castWindup": "feet set wide, two bark bombs held together in both hands before his chest, the sinew ties pulled",
+   "cast": "a two-handed heave to the right from bent knees, both bark bombs tossed together at full reach"
+  },
+  "splash": {
+   "expression": "a fervent, gloating stare at the viewer, milky blue eyes wide, the lined muzzle split in a cackle",
+   "pose": "hunched forward toward the viewer, a bark bomb held out in his right hand, the left hand deep in the sack, the white hair tangled, bare clawed feet apart"
+  }
+ },
+ {
+  "name": "Skull-reading bone witch",
+  "rank": "normal",
+  "archetype": "Hexer",
+  "held": [
+   "skull"
+  ],
+  "poses": {
+   "idle": "feet together, the wolf skull held up at chest height in her left hand, the right hand open below it, a cold unblinking stare",
+   "hurt": "jolted back onto her left foot, the skull clutched to her chest, the black fur mantle torn at the edge, ears flat",
+   "cry": "feet planted, the wolf skull raised to head height, her mouth open in a low eerie howl",
+   "kneel": "down on one knee, the skull held in both hands in her lap, white hair falling forward, eyes on the right",
+   "windup": "feet apart, the wolf skull drawn in close before her face, its eye sockets level with her eyes",
+   "attack": "a gliding step to the right, the wolf skull thrust out at arm's length, its empty sockets turned toward the right",
+   "corpse": "fallen dead on her side, legs folded, the painted skull rolled from her limp hand, white hair spread, eyes blank",
+   "castWindup": "feet together, the wolf skull lowered to her waist, the right hand passing slowly across its brow",
+   "cast": "a step to the right, the skull held at her hip, the right palm flung open toward the right at full reach"
+  }
+ },
+ {
+  "name": "Mother Moon-Howl",
+  "rank": "boss",
+  "archetype": "Hexer",
+  "held": [
+   "staff"
+  ],
+  "poses": {
+   "idle": "feet apart, the skull staff held upright in her right hand, the wolf skull above her ears, the left hand raised open, a fanatic stare",
+   "hurt": "rocked back on her heels, the staff tilted, the white fur mantle torn at the shoulder, ears flat, hissing",
+   "cry": "feet planted, the skull staff held upright beside her, her head thrown back in a long high howl",
+   "kneel": "down on one knee, the staff planted upright beside her, both hands on it, the circlet of fangs askew, glaring right",
+   "windup": "feet apart, the staff drawn upright before her, both hands on it, the skull level with her face",
+   "attack": "a sweeping step to the right, the skull staff thrust out at full reach in both hands, the wolf skull leading",
+   "corpse": "collapsed dead on her side, the staff fallen across her, the skull cracked from the crescent, eyes blank",
+   "castWindup": "feet apart, the staff held upright at her side, the left hand sweeping across her chest, palm down",
+   "cast": "a step to the right, the staff upright at her side, the left palm thrust out at full reach toward the right"
+  },
+  "splash": {
+   "expression": "a fanatic, imperious stare down at the viewer, silver eyes wide, lips parted as if about to howl",
+   "pose": "standing tall toward the viewer, the skull staff planted upright with both hands stacked on it, the white fur mantle spread, the silver tail curled round her feet"
+  }
+ },
+ {
+  "name": "Bone-chime howler",
+  "rank": "normal",
+  "archetype": "Area Damage Wizard",
+  "held": [
+   "staff"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the antler staff held upright in both hands before him, its bone chimes hanging, the mane loose, a fervent stare",
+   "hurt": "staggered back on his left foot, the staff tilted, the grey pelt torn from his shoulder, ears flat, yelping",
+   "cry": "feet planted wide, the antler staff raised upright beside him, his head thrown back in a long howl",
+   "kneel": "down on one knee, the antler staff planted upright beside him, chimes still, tail curled, glaring right",
+   "windup": "feet braced, the antler staff shaken upright before his chest, the bone chimes swinging, muzzle open",
+   "attack": "a wide stance, the antler staff swept out to the right at full reach in both hands, the chimes leading, muzzle howling",
+   "corpse": "fallen dead on his back, the antler staff across his body, chimes scattered, tail limp, eyes blank",
+   "castWindup": "feet wide, the antler staff planted upright at his side, his free hand cupped to his muzzle",
+   "cast": "a stamping step to the right, the staff upright at his side, his muzzle thrust toward the right in a full howl"
+  }
+ },
+ {
+  "name": "The Howling King",
+  "rank": "boss",
+  "archetype": "Area Damage Wizard",
+  "held": [
+   "staff"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the huge antler staff held upright in his right hand, chimes and fangs hanging, the silver mane down his back, a terrible stare",
+   "hurt": "rocked back on his heels, the staff tilted, the black bear-fur cloak torn from one shoulder, ears flat, roaring",
+   "cry": "feet planted wide, the antler staff upright beside him, his huge muzzle thrown back in a deafening howl",
+   "kneel": "down on one knee, the antler staff planted upright, both hands on it, chest heaving, pale-blue eyes on the right",
+   "windup": "feet braced wide, the staff upright at his side, his chest swelling, muzzle closed, head drawn back",
+   "attack": "a wide braced stance, the antler staff planted at his side, his whole head thrust toward the right, the huge muzzle wide in a howl",
+   "corpse": "collapsed dead face-down, the huge antler staff fallen beside him, the silver mane spread, tail limp, eyes blank",
+   "castWindup": "feet wide, the staff lifted upright and shaken before his chest, the chimes and fangs swinging",
+   "cast": "a crushing step to the right, the antler staff driven down butt-first at arm's length to the right, the chimes swinging"
+  },
+  "splash": {
+   "expression": "a terrible roar straight at the viewer, the huge muzzle wide, pale-blue eyes fixed, every fang bared",
+   "pose": "a massive power stance toward the viewer, feet planted wide, the huge antler staff upright in his right fist, head thrown forward in a howl, the bear-fur cloak flaring"
+  }
+ },
+ {
+  "name": "Fang-wand witch",
+  "rank": "normal",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "wand"
+  ],
+  "poses": {
+   "idle": "feet together, the fang wand held at her side in her right hand, the left hand limp, russet braids hanging, a blank glazed stare",
+   "hurt": "jolted back onto her left foot, the wand flung wide, her split skirt's hem torn below the knee, ears flat",
+   "cry": "feet apart, the fang wand raised to head height, her mouth open in a flat empty howl",
+   "kneel": "down on one knee, legs folded to one side, the fang wand held in her lap, eyes glazed on the right",
+   "windup": "feet apart, the fang wand drawn across her chest to her left shoulder, the arm cocked",
+   "attack": "a straight step to the right, the fang wand thrust out at full reach, its tip pointed at the right",
+   "corpse": "crumpled dead on her side, the fang wand fallen from her limp fingers, braids spread, eyes blank",
+   "castWindup": "feet apart, the fang wand held upright before her face in both hands, eyes half closed",
+   "cast": "a step to the right, the left palm thrust out open at full reach, the fang wand held back at her hip"
+  }
+ },
+ {
+  "name": "Grey Seer Odvar",
+  "rank": "boss",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "staff"
+  ],
+  "poses": {
+   "idle": "feet together, the moonstone staff held upright in his right hand, the orb above his ears, the left arm still, a cold blind stare",
+   "hurt": "rocked back on his heels, the staff tilted, the white fur mantle torn from his shoulder, ears flat, grimacing",
+   "cry": "feet planted, the moonstone staff raised upright beside him, muzzle open in a dry rasping howl",
+   "kneel": "down on one knee, the staff planted upright, both hands on it, the blind eye turned to the right",
+   "windup": "feet apart, the moonstone staff drawn level across his chest, the orb by his left shoulder",
+   "attack": "a slow step to the right, the moonstone staff pointed out at full reach, the caged orb aimed right",
+   "corpse": "collapsed dead on his back, the moonstone staff across his body, the mantle spread, tail limp, eyes blank",
+   "castWindup": "feet together, the staff upright at his side, the left hand raised with one clawed finger pointed",
+   "cast": "a step to the right, the staff upright at his side, the left arm thrust out, one clawed finger pointing at full reach"
+  },
+  "splash": {
+   "expression": "a cold, unblinking stare at the viewer, one blind white eye and one amber, the narrow muzzle still",
+   "pose": "standing still toward the viewer, the moonstone staff held out level with the caged orb aimed at the viewer, the white fur mantle hanging, feet together"
+  }
+ },
+ {
+  "name": "Moon-claw berserker",
+  "rank": "normal",
+  "archetype": "Frontline Mage",
+  "held": [],
+  "poses": {
+   "idle": "feet planted wide in a low crouch, both clawed hands spread open at his sides, the shaggy mop over wild yellow eyes, a hungry snarl",
+   "hurt": "staggered back on his left foot, one clawed hand clutching his chest, the crossed straps torn loose, ears flat, howling in pain",
+   "cry": "feet planted wide, both clawed fists raised beside his head, muzzle wide in a frenzied roar",
+   "kneel": "down on one knee, the claws of one hand dug into the ground, the other raised ready, panting, glaring right",
+   "windup": "a deep crouch, feet wide, the right claws drawn up beside his jaw, the left claws reaching ahead",
+   "attack": "a leaping slash to the right, the right claws raking out at full reach in a long downward arc, the front foot stamped",
+   "corpse": "sprawled dead on his side, the clawed hands limp and open, the mop of hair spilled, tail flat, eyes blank",
+   "castWindup": "feet wide in a low crouch, both clawed hands crossed before his chest, the claws spread, muzzle low and growling",
+   "cast": "a lunging double rake to the right, both clawed hands driven out together at full reach, claws spread wide"
+  }
+ },
+ {
+  "name": "Skarn Moonblood",
+  "rank": "boss",
+  "archetype": "Frontline Mage",
+  "held": [],
+  "poses": {
+   "idle": "feet planted apart, both silver-capped claws hanging open at his sides, the white mane falling, a cold deadly calm",
+   "hurt": "rocked back on his heels, one silver-capped hand raised to guard, the black loincloth belt torn, ears flat, snarling",
+   "cry": "feet planted wide, both silver-capped claws raised to head height, muzzle open in a low rolling howl",
+   "kneel": "down on one knee, the silver claws of one hand braced on the ground, the other open at his chest, eyes ice-blue on the right",
+   "windup": "feet braced, the silver-capped right claws drawn back across his chest to his left shoulder, the left claws low",
+   "attack": "a single long stride to the right, the silver-capped right claws slashing across at full reach in one clean cut",
+   "corpse": "collapsed dead on his back, both silver-capped hands open and limp, the white mane spread, tail flat, eyes blank",
+   "castWindup": "feet apart, both silver-capped hands raised open before his face, the claws spread like a cage",
+   "cast": "a low step to the right, both silver-capped hands thrust out flat at full reach, the claws spread wide"
+  },
+  "splash": {
+   "expression": "a cold, deadly calm toward the viewer, ice-blue eyes level and unblinking, the red crescent on his brow",
+   "pose": "stepping slowly toward the viewer, both silver-capped hands open at his sides, the claws spread, the wild white mane loose, feet apart"
+  }
+ },
+ {
+  "name": "Hoof-rattle singer",
+  "rank": "normal",
+  "archetype": "Support Mage",
+  "held": [
+   "staff"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the hoof-rattle staff held upright in his right hand, the left fist on his belly, a booming domineering glare",
+   "hurt": "staggered back on his heels, the staff tilted, the fur mantle torn from his shoulder, ears flat, barking in pain",
+   "cry": "feet planted wide, the hoof-rattle staff raised upright beside him, muzzle wide in a booming war song",
+   "kneel": "down on one knee, the staff planted upright beside him, the rattles still, one hand on his knee, glaring right",
+   "windup": "feet apart, the hoof-rattle staff shaken upright before his chest, the deer hooves swinging, muzzle open",
+   "attack": "a stamping step to the right, the hoof-rattle staff thrust out at full reach, the rattles shaken toward the right",
+   "corpse": "fallen dead on his back, the hoof-rattle staff across his belly, the mantle spread, tail limp, eyes blank",
+   "castWindup": "feet wide, the staff planted upright beside him, the free hand beating his chest, head back",
+   "cast": "a heavy stamp to the right, the staff butt driven into the ground at arm's length to the right, the hooves rattling"
+  }
+ },
+ {
+  "name": "Howl-Mother Siv",
+  "rank": "boss",
+  "archetype": "Support Mage",
+  "held": [
+   "standard"
+  ],
+  "poses": {
+   "idle": "feet apart, the fang standard held upright in her right hand, its bone fang above her head, streamers hanging, a cold commanding stare",
+   "hurt": "rocked back on her heels, the standard tilted, the corded mantle torn at the edge, ears flat, teeth bared",
+   "cry": "feet planted, the fang standard raised upright beside her, head thrown back in a long commanding howl",
+   "kneel": "down on one knee, the standard planted upright beside her, both hands on the pole, glaring right",
+   "windup": "feet apart, the fang standard drawn in before her body in both hands, the streamers gathered",
+   "attack": "a long step to the right, the fang standard swept out at full reach in both hands, the bone fang pointed right",
+   "corpse": "collapsed dead on her side, the fang standard fallen across her, the streamers spread, tail limp, eyes blank",
+   "castWindup": "feet apart, the fang standard planted upright at her side, the left hand raised open beside her face",
+   "cast": "a step to the right, the standard upright at her side, the left arm flung out wide toward the right, palm open"
+  },
+  "splash": {
+   "expression": "a cold, commanding stare down at the viewer, grey eyes hard, chin raised under the fang crown",
+   "pose": "planting the fang standard beside her with one hand high on the pole, stepping toward the viewer, the grey streamers and black gown swept sideways, feet apart"
+  }
+ },
+ {
+  "name": "Hair-cord curse witch",
+  "rank": "normal",
+  "archetype": "Witch",
+  "held": [
+   "cord"
+  ],
+  "poses": {
+   "idle": "feet apart, the hair cord held taut between her hands at chest height, teeth hanging from it, a cold spiteful glare",
+   "hurt": "jolted back onto her left foot, the cord snapped loose in one hand, the fur shawl torn, ears flat, hissing",
+   "cry": "feet planted, the hair cord held up taut at head height in both hands, mouth open in a spiteful howl",
+   "kneel": "down on one knee, the cord wound round both fists in her lap, the wild hair forward, eyes on the right",
+   "windup": "feet apart, the hair cord pulled into a knot before her face, both fists tight",
+   "attack": "a step to the right, the hair cord whipped out at full reach in her right hand, the hung teeth swinging toward the right",
+   "corpse": "crumpled dead on her side, the hair cord tangled in her limp fingers, the wild hair spread, eyes blank",
+   "castWindup": "feet together, the cord looped round her left wrist, the right hand drawing the knot tight at her chest",
+   "cast": "a step to the right, the knotted cord held up in her left fist, the right palm thrust out open toward the right"
+  }
+ },
+ {
+  "name": "The Jaw-Hook Crone",
+  "rank": "boss",
+  "archetype": "Witch",
+  "held": [
+   "staff"
+  ],
+  "poses": {
+   "idle": "feet apart, the jaw-hook staff held upright in her right hand, the hook above her ears, the feather mantle hanging, a burning fanatic stare",
+   "hurt": "rocked back on her heels, the staff tilted, the feather mantle torn at the edge, ears flat, a hiss",
+   "cry": "feet planted, the jaw-hook staff raised upright beside her, mouth open in a cracked shriek",
+   "kneel": "down on one knee, the staff planted upright beside her, both hands on it, grey hair hanging, glaring right",
+   "windup": "feet apart, the jaw-hook staff drawn across her body in both hands, the hook by her left shoulder",
+   "attack": "a reaching step to the right, the jaw-hook staff swept out at full reach, the wolf jaw hooking toward the right",
+   "corpse": "collapsed dead on her side, the jaw-hook staff fallen across her, the feathers spread, tail limp, eyes blank",
+   "castWindup": "feet apart, the staff upright at her side, the left hand clawed before her face",
+   "cast": "a step to the right, the staff upright at her side, the clawed left hand thrust out at full reach toward the right"
+  },
+  "splash": {
+   "expression": "a fanatic, burning stare at the viewer, pale yellow eyes wide, the thin mouth pulled back",
+   "pose": "leaning forward toward the viewer, the jaw-hook staff held upright beside her, the clawed left hand reaching at the viewer, the black feather mantle spread, feet apart"
+  }
+ },
+ {
+  "name": "Bear-shield warrior",
+  "rank": "normal",
+  "archetype": "Paladin",
+  "held": [
+   "shield",
+   "axe"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the bear-pelt shield on his left arm, the bone axe held upright in his right hand, tail stiff, a cold sadistic glare",
+   "hurt": "staggered back on his left foot, the shield knocked wide, the axe dropped low, the bone-plate vest torn open on his chest, ears flat, snarling",
+   "cry": "feet planted wide, the shield braced, the bone axe raised upright to head height, muzzle wide in a roar",
+   "kneel": "down on one knee, the shield planted before him, the axe held upright beside it, glaring right",
+   "windup": "feet braced wide, the shield held before him, the bone axe drawn up beside his right ear",
+   "attack": "a stride to the right, the shield held to his chest, the bone axe chopped down across the right at full reach",
+   "corpse": "crumpled dead on his side under the bear-pelt shield, the axe fallen from his limp hand, tail flat, eyes blank",
+   "castWindup": "feet braced, the shield drawn in against his chest, shoulder set behind it, the axe low at his side",
+   "cast": "a driving step to the right, the bear-pelt shield shoved out at full reach, the axe held low at his side"
+  }
+ },
+ {
+  "name": "Ulfgar the Chieftain's Champion",
+  "rank": "boss",
+  "archetype": "Paladin",
+  "held": [
+   "shield",
+   "axe"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the breastbone shield on his left arm, the fang axe held upright in his right hand, antler crown on his brow, a triumphant glare",
+   "hurt": "rocked back on his heels, the shield jolted aside, the axe sagging, the rib breastplate torn loose from his furred chest, roaring",
+   "cry": "feet planted wide, the shield braced, the fang axe raised upright to head height, muzzle wide in a thunderous roar",
+   "kneel": "down on one knee, the breastbone shield planted before him, the axe upright beside it, chest heaving, glaring right",
+   "windup": "feet braced wide, the shield before him, the fang axe drawn back upright beside his head",
+   "attack": "a crushing stride to the right, the shield held to his chest, the fang axe swung down at full reach, the bone head leading",
+   "corpse": "collapsed dead on his back, the breastbone shield on his chest, the fang axe fallen beside him, tail limp, eyes blank",
+   "castWindup": "feet wide, the shield drawn in tight, the fang axe held across the top of its rim",
+   "cast": "a heavy charging step to the right, the breastbone shield slammed out at full reach, the axe raised behind its rim"
+  },
+  "splash": {
+   "expression": "a triumphant, butcherous roar at the viewer, deep-set orange eyes blazing under the antler crown",
+   "pose": "looming over the viewer, the breastbone shield set before him, the fang axe raised upright beside his head, the pelt cloak spread wide, feet planted apart"
+  }
+ },
+ {
+  "name": "Lynx-keeper huntress",
+  "rank": "normal",
+  "archetype": "Animal Master",
+  "held": [
+   "spear",
+   "lynx"
+  ],
+  "poses": {
+   "idle": "feet apart, the flint spear upright in her right hand, the grey lynx crouched close at her hip, both glaring right, a predatory stare",
+   "hurt": "jolted back onto her left foot, the spear tilted, the lynx flinching at her feet, her leg-wraps torn below the knee, snarling",
+   "cry": "feet apart, the spear raised upright to head height, the lynx rearing at her hip, both with mouths open in a snarl",
+   "kneel": "down on one knee, the spear planted upright, the lynx pressed against her side, both glaring right",
+   "windup": "a low crouch on all fours beside the lynx, the spear gripped flat in her right hand, both coiled to spring",
+   "attack": "a step to the right, the flint spear swept forward to point at the foe, the lynx leaping out to the right ahead of her, claws out",
+   "corpse": "crumpled dead on her side, the spear fallen beside her, the lynx lying dead against her, both limp, eyes blank",
+   "castWindup": "feet apart, the spear held level at her waist, her left hand pointing right, the lynx crouched low at her feet",
+   "cast": "a low crouch, feet wide, the spear planted upright, her left fingers whistling at her lips, the lynx pouncing low to the right just ahead of her"
+  }
+ },
+ {
+  "name": "Hawk-Lord Torvi",
+  "rank": "boss",
+  "archetype": "Animal Master",
+  "held": [
+   "staff",
+   "goshawk"
+  ],
+  "poses": {
+   "idle": "feet apart, the hooked staff upright in his right hand, the hooded goshawk standing at his left side as tall as his hip, a cold scheming stare",
+   "hurt": "rocked back on his heels, the staff tilted, the goshawk flaring at his side, his coat torn open across his white-furred chest, snarling",
+   "cry": "feet planted, the hooked staff raised upright to head height, the goshawk beside him with beak open, his muzzle wide in a howl",
+   "kneel": "down on one knee, the staff planted upright, the goshawk standing close at his side, both facing right",
+   "windup": "feet apart, the hooked staff pointed upward before him, the goshawk's hood pulled off, its wings half raised beside him",
+   "attack": "a step to the right, the hooked staff thrust out at full reach, the goshawk lunging right beside him, talons out",
+   "corpse": "fallen dead on his side, the hooked staff beside him, the goshawk slumped dead against him, both limp, eyes blank",
+   "castWindup": "feet apart, the staff held level at his chest, his left forearm guard raised, the goshawk crouched at his feet",
+   "cast": "a step to the right, the staff swept out to the right at full reach, the goshawk launching low beside him, wings half spread"
+  },
+  "splash": {
+   "expression": "a cold, scheming stare at the viewer, sharp golden eyes narrowed under the swept black crest",
+   "pose": "standing tall toward the viewer, the hooked staff upright in his right hand, the hooded goshawk standing at his side with wings half raised, feet apart, the coat swaying"
+  }
+ }
+]

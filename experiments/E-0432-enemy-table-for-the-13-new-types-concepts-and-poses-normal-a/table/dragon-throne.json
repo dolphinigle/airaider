@@ -1,0 +1,1234 @@
+[
+ {
+  "type": "Dragon Throne",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Scale-shield warden",
+  "member": "vault wardens",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 196,
+  "build": "bara",
+  "body": "a bara dragonkin build: a massive scaled chest and shoulders, thick arms, a heavy waist, slate-grey scales with a pale ash belly, a thick tail",
+  "face": "a dragonkin head: a broad slate-grey snout, a pale jaw, two short thick horns capped in bronze, small cold ember eyes, a row of spines down the neck",
+  "expression": "a cold, unblinking stare over the shield rim",
+  "archetype_family": "cold killer",
+  "twist": "has never once asked what is in the vault he guards, and kills anyone who does",
+  "personality": "silent, immovable and utterly incurious",
+  "clothing_family": "armored",
+  "clothes": "black iron plate on the shoulders and forearms over a short crimson tunic, a broad bronze-studded belt, black iron greaves, bare clawed feet",
+  "details": "an ember-in-a-chest seal stamped on each pauldron",
+  "gear": "a tall shield of overlapping black-iron scales like a dragon's belly plates, rimmed in bronze, on his left arm, and a short heavy bronze sword in his right hand",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "black iron",
+    "#1d1d1d"
+   ],
+   [
+    "slate scale",
+    "#5a6068"
+   ],
+   [
+    "crimson",
+    "#8a2020"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Anvil Wall",
+  "member": "vault wardens",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 250,
+  "build": "bear",
+  "body": "a huge bear-built dragonkin: massive and broad, a deep scaled barrel chest and belly, enormous arms, soot-black scales with dull red at the seams, a thick spiked tail",
+  "face": "a dragonkin head: a massive soot-black snout, a heavy jaw, four short horns banded in gold, deep-set ember eyes, a scarred brow ridge",
+  "expression": "a heavy, contemptuous glower",
+  "archetype_family": "brute",
+  "twist": "lets the squad tire itself out on the anvil-face before he takes a single step",
+  "personality": "patient and heavy; scornful of anything quick",
+  "clothing_family": "armored",
+  "clothes": "a full harness of black iron plate with bronze rivets, an ember-orange cloth tabard to the knee, black iron sabatons",
+  "details": "gold bands round the horns, the Hoardlord's ember-in-a-chest seal in gold on the tabard",
+  "gear": "a huge shield forged from a single anvil-face slab of black iron marked with countless hammer blows on his left arm, and a short-hafted forge hammer in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "soot black",
+    "#1d1d1d"
+   ],
+   [
+    "ember orange",
+    "#d9672b"
+   ],
+   [
+    "gold band",
+    "#d8a83a"
+   ]
+  ],
+  "signature": "the anvil-slab shield and the full black-iron harness",
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Sledge-smith",
+  "member": "forge-masters",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 196,
+  "build": "musclegut",
+  "body": "a musclegut dragonkin build: a broad round belly over a heavy muscled frame, thick scaled arms, copper-red scales with a cream belly, a heavy tail",
+  "face": "a dragonkin head: a blunt copper-red snout, two horns filed short, hard orange eyes, a soot-smudged jaw, a short crest of black spines",
+  "expression": "a hard, impatient glare",
+  "archetype_family": "zealot",
+  "twist": "strikes every foe as if tempering steel: three blows and a quench",
+  "personality": "gruff, devout to the forge and short of speech",
+  "clothing_family": "revealing",
+  "clothes": "a heavy smith's apron of thick dark hide over his bare scaled chest, a broad iron-buckled belt, thick brown work trousers, iron-toed boots",
+  "details": "iron rings through both horns, old burn scars along the forearms",
+  "gear": "a huge two-handed smith's sledgehammer with a black iron head",
+  "item": "haft: the hammer head",
+  "colors": [
+   [
+    "copper scale",
+    "#b0582a"
+   ],
+   [
+    "hide brown",
+    "#5a3a22"
+   ],
+   [
+    "iron",
+    "#4a4a4e"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Hammer of the Deep Forge",
+  "member": "forge-masters",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 252,
+  "build": "bara",
+  "body": "a colossal bara dragonkin: a gigantic scaled chest and shoulders, huge arms, a thick waist, deep bronze scales with a gold-cream belly, a heavy tail",
+  "face": "a dragonkin head: a broad deep-bronze snout, a gold-cream jaw, two great backswept horns, molten gold eyes, a mane of black hair tied back in an iron ring",
+  "expression": "a wrathful, imperious glare",
+  "archetype_family": "glutton for power",
+  "twist": "forged the Hoardlord's crown and keeps the mould, waiting for a head that pays more",
+  "personality": "proud, loud and ambitious",
+  "clothing_family": "revealing",
+  "clothes": "his bare scaled chest under a short open sleeveless coat of crimson hide, a wide belt of gold plates, fitted black trousers, iron-shod boots",
+  "details": "gold rings on his horns, a gold crown-mould hung at his belt",
+  "gear": "a colossal two-handed hammer whose head is a whole black-iron anvil on a long iron haft",
+  "item": "haft: the anvil head",
+  "colors": [
+   [
+    "bronze scale",
+    "#8a5a2a"
+   ],
+   [
+    "crimson hide",
+    "#7a1a1a"
+   ],
+   [
+    "gold",
+    "#d8a83a"
+   ]
+  ],
+  "signature": "the hammer with a whole anvil for a head and the gold crown-mould",
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Katar vault-knife",
+  "member": "vault wardens",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 176,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, warm bronze skin, a long black-scaled tail, black scales over her shoulders and the backs of her hands",
+  "face": "a sharp dragonkin face: warm bronze skin, two short swept-back black horns, slit-pupilled ember eyes, black scales along the jaw, black hair cut short at the nape",
+  "expression": "a cold, calculating stare",
+  "archetype_family": "schemer",
+  "twist": "guards the vault by night and sells its floor plans by day, then kills the buyers inside",
+  "personality": "quiet and patient; two moves ahead",
+  "clothing_family": "skintight",
+  "clothes": "a fitted black scale-leather bodysuit with full-length legs and long sleeves, a short verdigris tabard to mid-thigh, a bronze belt, soft black boots",
+  "details": "a ring of vault keys at her hip, bronze cuffs over the knuckles",
+  "gear": "two short black-iron punch-daggers with gold H-shaped grips, one in each fist",
+  "item": "blade ×2 (katar)",
+  "colors": [
+   [
+    "black scale",
+    "#1d1d1d"
+   ],
+   [
+    "verdigris",
+    "#4a8a7a"
+   ],
+   [
+    "bronze skin",
+    "#a8744a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Vault Hunter",
+  "member": "vault wardens",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 236,
+  "build": "hunk",
+  "body": "a towering hunk dragonkin: broad shoulders, a hard scaled chest, a narrow waist, long legs, glossy obsidian scales with a pale ice-blue belly, a long whip tail",
+  "face": "a dragonkin head: a sleek obsidian snout, an ice-blue throat, two long thin horns swept back, narrow molten-gold eyes, a black frill edged in ice blue",
+  "expression": "a cold, predatory stare",
+  "archetype_family": "hollow puppet",
+  "twist": "was set to hunt every thief who ever got out of the vault a century ago, and no one has told him to stop",
+  "personality": "tireless, quiet and patient as stone",
+  "clothing_family": "military",
+  "clothes": "a fitted black lamellar coat to mid-thigh laced with ice-blue cord, black iron vambraces, fitted black trousers, soft black boots",
+  "details": "a glass jar of thieves' claws at his hip, ice-blue cord round his horns",
+  "gear": "two long black-iron punch-daggers with gold grips and blades as long as his forearms, one in each fist",
+  "item": "blade ×2 (katar)",
+  "colors": [
+   [
+    "obsidian",
+    "#1a181c"
+   ],
+   [
+    "ice blue",
+    "#8ac8e8"
+   ],
+   [
+    "molten gold",
+    "#e0b040"
+   ]
+  ],
+  "signature": "the forearm-long gold-gripped punch-daggers and the jar of thieves' claws",
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Khopesh warden",
+  "member": "vault wardens",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 194,
+  "build": "hunk",
+  "body": "a hunk dragonkin build: broad shoulders, a lean scaled chest, a narrow waist, jade-green scales with a pale gold belly, a long tail",
+  "face": "a dragonkin head: a narrow jade-green snout, a pale gold jaw, two curved black horns, fierce amber eyes, a short black crest",
+  "expression": "a fervent, hostile glare",
+  "archetype_family": "fanatic",
+  "twist": "believes the Hoardlord's vault holds the first ember of the world, and that every thief would put it out",
+  "personality": "devout, hot-blooded and swift to strike",
+  "clothing_family": "armored",
+  "clothes": "a bronze scale corselet over a crimson tunic to mid-thigh, a gold-studded belt, black iron greaves, sandals bound to the knee",
+  "details": "an ember-orange sash knotted at the hip, bronze rings on the horns",
+  "gear": "a curved bronze khopesh with a gold-wound grip in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "jade scale",
+    "#3a8a5a"
+   ],
+   [
+    "bronze",
+    "#8a5a2a"
+   ],
+   [
+    "crimson",
+    "#8a2a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Hoardlord's Champion",
+  "member": "vault wardens",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 226,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips and strong thighs, golden-tan skin, a long gold-scaled tail, gold scales on her shoulders and thighs",
+  "face": "a regal dragonkin face: golden-tan skin, two long curling gold horns, slit-pupilled molten amber eyes, gold scales across the cheekbones, long thick black hair bound in gold rings",
+  "expression": "a zealous, imperious glare",
+  "archetype_family": "zealot",
+  "twist": "has duelled for the Hoardlord's honour a hundred times and keeps a gold scale from every challenger's hide",
+  "personality": "proud, ceremonious and merciless",
+  "clothing_family": "armored",
+  "clothes": "a fitted black-iron cuirass inlaid with gold scales over an ivory silk skirt to mid-thigh over fitted black leggings, gold pauldrons, black iron greaves",
+  "details": "a necklace of gold scales, gold rings bound in her hair",
+  "gear": "a great curved khopesh of black iron inlaid with gold down its spine, in her right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "gold",
+    "#d8a83a"
+   ],
+   [
+    "black iron",
+    "#222024"
+   ],
+   [
+    "ivory",
+    "#ece4d0"
+   ]
+  ],
+  "signature": "the gold-inlaid great khopesh and the necklace of challengers' scales",
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Iron-bow vault sentry",
+  "member": "vault wardens",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 176,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, pale ivory skin, a long rust-red scaled tail, rust-red scales over her shoulders",
+  "face": "a cold dragonkin face: pale ivory skin, two short straight rust-red horns, slit-pupilled green eyes, a line of small red scales along the brow, copper hair in a long braid",
+  "expression": "a cold, patient squint",
+  "archetype_family": "sadist",
+  "twist": "shoots through the knees first, so the thief crawls back to the vault door to die",
+  "personality": "patient and cruel; keeps a tally of knees",
+  "clothing_family": "uniform, body-hugging",
+  "clothes": "a fitted black quilted gambeson to mid-thigh with bronze buttons, a crimson sash, fitted black trousers, bronze-capped boots, a bronze helm-cap",
+  "details": "a bronze tally plate on her belt scratched with marks",
+  "gear": "a long bow of black iron strung with fine chain, taller than she is, and a quiver of bronze-headed arrows at her hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "rust scale",
+    "#a8462a"
+   ],
+   [
+    "black gambeson",
+    "#1d1d1d"
+   ],
+   [
+    "bronze",
+    "#a8783a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Appraiser's Eye",
+  "member": "appraisers",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 228,
+  "build": "lean",
+  "body": "a tall lean dragonkin build: wiry shoulders, long hard scaled limbs, a narrow waist, pale grey-blue scales with an ivory belly, a long thin tail",
+  "face": "a dragonkin head: a long narrow grey-blue snout, an ivory jaw, two thin horns curving forward, cold pale gold eyes, a gold loupe over the right eye, a fine white crest",
+  "expression": "a cold, appraising stare down the shaft",
+  "archetype_family": "glutton for power",
+  "twist": "charges the Throne for every arrow he looses, and has never once missed a payment",
+  "personality": "precise, greedy and dry as a ledger",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long black coat buttoned to the throat with gold buttons, an ember-orange sash, fitted grey trousers, black boots",
+  "details": "a gold loupe over one eye, a small ledger and quill at his belt",
+  "gear": "a long bow of black iron strung with chain, taller than he is, with a brass sighting loupe on its grip, and a quiver of gold-headed arrows",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "grey-blue scale",
+    "#7a8a9a"
+   ],
+   [
+    "black coat",
+    "#1d1d1d"
+   ],
+   [
+    "gold",
+    "#d8a83a"
+   ]
+  ],
+  "signature": "the gold-headed arrows and the chain-strung iron bow with its brass loupe",
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Bolt-gauntlet smith",
+  "member": "forge-masters",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 192,
+  "build": "hunk",
+  "body": "a hunk dragonkin build: broad shoulders, a hard scaled chest, a narrow waist, dark green scales with a bronze belly, a long tail",
+  "face": "a dragonkin head: a dark green snout, a bronze jaw, two horns ringed with iron bands, hard yellow eyes, smith's goggles pushed up between the horns",
+  "expression": "a hard, brutish scowl",
+  "archetype_family": "brute",
+  "twist": "built the launcher on his arm himself and settles every argument by firing it first",
+  "personality": "blunt, loud and quick-tempered",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a sleeveless work tunic of heavy black cloth under a thick hide apron, iron-studded bracers, fitted brown trousers, iron-toed boots",
+  "details": "smith's goggles between his horns, a pouch of iron bolts at his hip",
+  "gear": "a black-iron vambrace on his left forearm with a spring launcher of short iron bolts along it, and a short hammer in his right hand",
+  "item": "launcher (forearm launcher)",
+  "colors": [
+   [
+    "dark green scale",
+    "#2a4a32"
+   ],
+   [
+    "black",
+    "#1d1d1d"
+   ],
+   [
+    "bronze",
+    "#8a5a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Bolt-Mistress",
+  "member": "forge-masters",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 222,
+  "build": "thick",
+  "body": "a tall thick build: broad shoulders, strong heavy arms, a full bust, a thick waist, wide hips and heavy thighs, dark brown skin, a heavy copper-scaled tail, copper scales on her forearms",
+  "face": "a hard dragonkin face: dark brown skin, two thick copper horns curving back, slit-pupilled orange eyes, copper scales at the temples, a shaved head with a short black crest of hair",
+  "expression": "an imperious, contemptuous glare",
+  "archetype_family": "tyrant",
+  "twist": "rules the forge-halls by the bolts in her drums, and counts them out loud",
+  "personality": "domineering, loud and exacting",
+  "clothing_family": "armored",
+  "clothes": "a heavy black-iron breastplate over a thick steel-grey quilted coat to mid-thigh, iron pauldrons, fitted black trousers, iron-shod boots",
+  "details": "a drum of bolts strapped on her back, copper rings in her horns",
+  "gear": "a black-iron gauntlet launcher on each forearm, a drum of iron bolts on her back feeding both",
+  "item": "launcher (forearm launchers ×2)",
+  "colors": [
+   [
+    "copper scale",
+    "#b06a3a"
+   ],
+   [
+    "dark brown",
+    "#4a2c1c"
+   ],
+   [
+    "steel",
+    "#8a9098"
+   ]
+  ],
+  "signature": "the twin gauntlet launchers fed by the bolt drum on her back",
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Hammer-hurler",
+  "member": "vault wardens",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 178,
+  "build": "voluptuous",
+  "body": "a voluptuous build: a full bust, a narrow waist, wide hips and thick thighs, warm olive skin, a long bronze-scaled tail, bronze scales over the shoulders",
+  "face": "a fierce dragonkin face: warm olive skin, two backswept bronze horns, slit-pupilled amber eyes, small bronze scales under the eyes, thick dark auburn hair in a high tail",
+  "expression": "a cold, flat stare",
+  "archetype_family": "cold killer",
+  "twist": "throws each hammer with the name of a debtor scratched on its head",
+  "personality": "steady and unhurried; never wastes a throw",
+  "clothing_family": "military",
+  "clothes": "a fitted crimson gambeson to mid-thigh under a bronze-plated harness, fitted black trousers, black iron greaves, a broad belt with hammer loops",
+  "details": "names scratched on every hammer head, bronze rings in her ears",
+  "gear": "a belt of short black-iron throwing hammers, one raised in her right hand to throw",
+  "item": "thrown (hammer)",
+  "colors": [
+   [
+    "crimson",
+    "#7a1a1a"
+   ],
+   [
+    "bronze plate",
+    "#a8783a"
+   ],
+   [
+    "olive skin",
+    "#b89a70"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Tribute-Taker",
+  "member": "vault wardens",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 248,
+  "build": "bara",
+  "body": "a colossal bara dragonkin: a gigantic scaled chest and shoulders, huge arms, a thick waist, gold scales with a cream belly, a heavy tail",
+  "face": "a dragonkin head: a broad golden snout, a cream jaw, two great curling horns hung with gold chains, heavy-lidded ember eyes, a gold ring through the snout",
+  "expression": "a gloating, heavy-lidded sneer",
+  "archetype_family": "schemer",
+  "twist": "throws gold at his enemies and sends the bill to their next of kin",
+  "personality": "smug and calculating; never pays for anything himself",
+  "clothing_family": "revealing",
+  "clothes": "his bare scaled chest under gold chains crossed like a harness, a short crimson cape, fitted black trousers with a gold-plated belt, gold-capped boots",
+  "details": "gold chains on his horns, a gold ring in his snout",
+  "gear": "a stack of heavy gold ingots in a sling at his hip, one raised in his right hand to throw",
+  "item": "thrown (ingot)",
+  "colors": [
+   [
+    "gold scale",
+    "#d8a83a"
+   ],
+   [
+    "crimson cape",
+    "#8a1a1a"
+   ],
+   [
+    "cream",
+    "#ece0c0"
+   ]
+  ],
+  "signature": "the sling of gold ingots and the chain-hung horns",
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Crucible-thrower",
+  "member": "fire priests",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 194,
+  "build": "hunk",
+  "body": "a hunk dragonkin build: broad shoulders, a hard scaled chest, a narrow waist, ember-orange scales darkening to black at the edges, a long tail",
+  "face": "a dragonkin head: an ember-orange snout fading to black, two black horns, burning yellow eyes, a crest of black spines tied with red cord",
+  "expression": "a fervent, wide-eyed glare",
+  "archetype_family": "fanatic",
+  "twist": "pours molten offerings on the shrine stair each dawn, and on intruders the rest of the day",
+  "personality": "chanting, reckless and ecstatic",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a sleeveless crimson priest's robe split at the sides over fitted black trousers, a broad ash-grey sash, thick hide gloves, iron-shod sandals",
+  "details": "gold flame sigils on the robe, red cord in his spines",
+  "gear": "a small clay crucible of molten bronze held out in long iron tongs in his right hand, more crucibles in a padded yoke at his hips",
+  "item": "thrown (crucible)",
+  "colors": [
+   [
+    "ember scale",
+    "#d9672b"
+   ],
+   [
+    "crimson robe",
+    "#8a1a1a"
+   ],
+   [
+    "ash grey",
+    "#8a8680"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Slag-Mother",
+  "member": "fire priests",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 226,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a soft narrow waist and full hips, deep copper-brown skin, a long black-scaled tail, black scales over her shoulders and down her arms",
+  "face": "a fierce dragonkin face: deep copper-brown skin, two great curved black horns, slit-pupilled molten orange eyes, black scales at the temples, a mane of thick black hair bound with gold wire",
+  "expression": "a zealous, triumphant glare",
+  "archetype_family": "zealot",
+  "twist": "has poured every heretic of the shrine into the foundations of its new altar",
+  "personality": "solemn and fierce; motherly to her acolytes and to no one else",
+  "clothing_family": "costume",
+  "clothes": "a heavy gold-trimmed ash-white priestess's robe split to mid-thigh over fitted black trousers, a wide gold collar, gold armbands, thick hide gauntlets",
+  "details": "a gold collar of flame shapes, gold wire in her hair",
+  "gear": "a big iron crucible of molten bronze held in long iron tongs in both hands, more crucibles hung from a yoke at her hips",
+  "item": "thrown (crucible)",
+  "colors": [
+   [
+    "copper skin",
+    "#a0603a"
+   ],
+   [
+    "gold trim",
+    "#d8a83a"
+   ],
+   [
+    "ash white",
+    "#e0dcd4"
+   ]
+  ],
+  "signature": "the great iron crucible in its long tongs and the gold flame collar",
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Scale-weighing appraiser",
+  "member": "appraisers",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 174,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, pale cream skin, a long silver-grey scaled tail, silver scales on the backs of her hands",
+  "face": "a precise dragonkin face: pale cream skin, two neat swept-back silver horns, slit-pupilled grey eyes behind small gold spectacles, silver scales along the jaw, black hair in a tight bun",
+  "expression": "a cold, imperious stare over the spectacles",
+  "archetype_family": "tyrant",
+  "twist": "weighs a squad's worth on her scales, and whatever she finds wanting is taken",
+  "personality": "dry and exacting; never raises her voice",
+  "clothing_family": "uniform, body-hugging",
+  "clothes": "a fitted black high-collared coat to mid-thigh with gold buttons, an ember-orange cravat, fitted grey trousers, polished black boots",
+  "details": "gold spectacles, a ledger chained at her belt",
+  "gear": "a set of gold balance scales held up in her left hand, a long quill in her right",
+  "item": "focus (scales) · casts from the scale pans",
+  "colors": [
+   [
+    "black coat",
+    "#1d1d1d"
+   ],
+   [
+    "ember cravat",
+    "#d9672b"
+   ],
+   [
+    "silver",
+    "#b0b4bc"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Grand Appraiser",
+  "member": "appraisers",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 232,
+  "build": "mature",
+  "body": "a tall mature dragonkin: lean and hard, a long frame, a scaled chest gone pale, long arms, faded bronze scales with an ivory belly, a long tail",
+  "face": "an old dragonkin head: a long faded-bronze snout, an ivory jaw, two long horns ringed with a gold band for each decade, cold milky-gold eyes, a long white beard of fine spines",
+  "expression": "a cold, pitiless appraisal",
+  "archetype_family": "cold killer",
+  "twist": "has set the price of every life in the mountain, and his own has never been for sale",
+  "personality": "ancient, dry and absolute",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long heavy black robe embroidered in gold with columns of tally marks, a slate-blue stole, soft black slippers",
+  "details": "gold bands on his horns, a gold chain of office",
+  "gear": "a great gold balance-scale hung from a tall iron staff, held upright in his right hand",
+  "item": "focus (scale-staff) · casts from the scale pans",
+  "colors": [
+   [
+    "black robe",
+    "#1d1d1d"
+   ],
+   [
+    "slate blue",
+    "#4a5a7a"
+   ],
+   [
+    "faded bronze",
+    "#9a7a50"
+   ]
+  ],
+  "signature": "the scale-staff with its great gold pans and the decade-banded horns",
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Brazier priestess",
+  "member": "fire priests",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 178,
+  "build": "voluptuous",
+  "body": "a voluptuous build: a full bust, a narrow waist, wide hips and thick thighs, warm tan skin, a long crimson-scaled tail, crimson scales on her shoulders and hips",
+  "face": "a fervent dragonkin face: warm tan skin, two long crimson horns hung with small gold bells, slit-pupilled ember eyes, crimson scales on the cheekbones, long dark red hair loose to the hips",
+  "expression": "a zealous, rapt glare",
+  "archetype_family": "zealot",
+  "twist": "has never let the shrine brazier cool, and believes the mountain dies the day it does",
+  "personality": "rapt, intense and chanting",
+  "clothing_family": "revealing",
+  "clothes": "a gold-scaled bodice covering the bust, a long crimson skirt slit to mid-thigh over fitted black shorts, a sheer ember-orange shawl, gold arm cuffs, bare feet",
+  "details": "gold bells on her horns, flame sigils painted on her arms",
+  "gear": "a tall bronze staff topped with a small brazier bowl of coals",
+  "item": "focus (brazier staff) · casts from the brazier bowl",
+  "colors": [
+   [
+    "crimson",
+    "#9a1a24"
+   ],
+   [
+    "gold scale",
+    "#d8a83a"
+   ],
+   [
+    "tan skin",
+    "#c49a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Shrine-Flame Hierophant",
+  "member": "fire priests",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 250,
+  "build": "bara",
+  "body": "a colossal bara dragonkin: a huge scaled chest and shoulders, massive arms, a heavy waist, deep red scales going black at the edges, a thick tail",
+  "face": "a dragonkin head: a heavy deep-red snout, a black jaw, a crown of six backswept horns capped in gold, blazing orange eyes, a long black crest",
+  "expression": "a wrathful, majestic glare",
+  "archetype_family": "fanatic",
+  "twist": "carries the shrine's first flame himself and would burn the mountain down to keep it lit",
+  "personality": "thundering, grave and fanatical",
+  "clothing_family": "costume",
+  "clothes": "a long sleeveless robe of black and gold brocade open over his bare scaled chest, a wide gold belt, a gold collar, fitted black trousers, gold-shod sandals",
+  "details": "gold caps on his six horns, a gold collar shaped like flames",
+  "gear": "a great bronze brazier bowl as wide as a shield on a tall pole like a standard, held upright in both hands",
+  "item": "focus (brazier pole) · casts from the brazier bowl",
+  "colors": [
+   [
+    "deep red scale",
+    "#7a1a1a"
+   ],
+   [
+    "black brocade",
+    "#222020"
+   ],
+   [
+    "gold",
+    "#e0b040"
+   ]
+  ],
+  "signature": "the shield-wide brazier on its pole and the six gold-capped horns",
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Ember-rod priest",
+  "member": "fire priests",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 192,
+  "build": "hunk",
+  "body": "a hunk dragonkin build: broad shoulders, a lean scaled chest, a narrow waist, white-gold scales with a pale belly, a long tail",
+  "face": "a dragonkin head: a fine white-gold snout, two straight swept-back horns, narrow red eyes, a short crest of white spines",
+  "expression": "a thin, cruel stare",
+  "archetype_family": "sadist",
+  "twist": "points his rod at one heretic at a time and makes the rest watch",
+  "personality": "soft-spoken, deliberate and savouring",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted crimson high-collared priest's coat to mid-thigh with gold clasps, a black sash, fitted black trousers, soft boots",
+  "details": "a gold flame pin at the collar",
+  "gear": "a long bronze rod tipped with a gold dragon's claw gripping a red ember-stone, pointed in his right hand",
+  "item": "focus (rod) · casts from the ember-stone",
+  "colors": [
+   [
+    "white-gold scale",
+    "#e8d8a8"
+   ],
+   [
+    "crimson coat",
+    "#8a1a20"
+   ],
+   [
+    "black",
+    "#1d1d1d"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Ember-Voiced Oracle",
+  "member": "fire priests",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 224,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips, pale ivory skin, a long obsidian-scaled tail, obsidian scales on her shoulders and thighs",
+  "face": "a cold, beautiful dragonkin face: pale ivory skin, two long obsidian horns sweeping up, empty eyes glowing ember-orange, black lips, long straight black hair to the waist under a gold veil-crown",
+  "expression": "an empty, burning stare",
+  "archetype_family": "hollow puppet",
+  "twist": "speaks only the Hoardlord's words, in his voice, and has not said one of her own in years",
+  "personality": "still and hollow; terrible when she speaks",
+  "clothing_family": "costume",
+  "clothes": "a deep violet silk gown with a high gold collar, the bust fully covered by a gold-scaled bodice, the skirt slit to mid-thigh over fitted black shorts, long gold gauntlets, gold sandals",
+  "details": "a gold veil-crown, gold paint at the corners of her eyes",
+  "gear": "a long gold sceptre topped by a small locked gold casket with an ember-glass keyhole, held out in her right hand",
+  "item": "focus (sceptre) · casts from the keyhole",
+  "colors": [
+   [
+    "obsidian",
+    "#1a1820"
+   ],
+   [
+    "veil gold",
+    "#d8a83a"
+   ],
+   [
+    "deep violet",
+    "#4a2a5a"
+   ]
+  ],
+  "signature": "the sceptre crowned by the locked gold casket and the gold veil-crown",
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Falchion forge-knight",
+  "member": "vault wardens",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 198,
+  "build": "bara",
+  "body": "a bara dragonkin build: a massive scaled chest, thick arms, a solid waist, gunmetal-grey scales with a rust-orange belly, a thick tail",
+  "face": "a dragonkin head: a heavy gunmetal snout, a rust-orange jaw, two thick horns sawn flat and capped in iron, small orange eyes, a scar across the snout",
+  "expression": "a savage, teeth-bared glare",
+  "archetype_family": "butcher",
+  "twist": "quenches his falchion in the last foe's blood and swears it keeps the edge hard",
+  "personality": "coarse, eager and relentless",
+  "clothing_family": "armored",
+  "clothes": "heavy black-iron plate on the chest and shoulders over a rust-orange quilted coat to mid-thigh, a bone-white sash, iron greaves, iron-shod boots",
+  "details": "iron caps on his horns, notches filed along his pauldron edge",
+  "gear": "a heavy single-edged falchion of black iron with a gold spine, in his right hand",
+  "item": "blade: the falchion's edge glows",
+  "colors": [
+   [
+    "gunmetal",
+    "#4a4e54"
+   ],
+   [
+    "rust orange",
+    "#c0602a"
+   ],
+   [
+    "bone white",
+    "#e8e0cc"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Ember Knight",
+  "member": "vault wardens",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 252,
+  "build": "hunk",
+  "body": "a towering hunk dragonkin: broad shoulders, a powerful scaled chest, a narrow waist, long legs, black scales with lines of ember-orange between them, a long tail",
+  "face": "a dragonkin head: a sleek black snout, ember-orange lines between the scales, two long swept-back horns, blazing yellow eyes, a long black mane tied high",
+  "expression": "an imperious, mocking glare",
+  "archetype_family": "mocking duelist",
+  "twist": "was made the Throne's champion in the deep forge itself, and tells each challenger exactly which flaw will kill them",
+  "personality": "arrogant, taunting and contemptuous",
+  "clothing_family": "armored",
+  "clothes": "full plate of black iron with steel edging, an ember-orange surcoat split front and back, black iron sabatons",
+  "details": "a gold ember-in-a-chest crest on the breastplate",
+  "gear": "a great two-handed falchion of black iron with a gold dragon-scale guard",
+  "item": "blade: the great falchion's edge glows",
+  "colors": [
+   [
+    "black iron",
+    "#1d1d1d"
+   ],
+   [
+    "ember surcoat",
+    "#d9672b"
+   ],
+   [
+    "steel edging",
+    "#a0a6ae"
+   ]
+  ],
+  "signature": "the great falchion with its gold dragon-scale guard and the black plate with its gold crest",
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Singing-bowl priestess",
+  "member": "fire priests",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 174,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, light golden skin, a long white-gold scaled tail, white-gold scales on her shoulders",
+  "face": "a serene, cold dragonkin face: light golden skin, two short white-gold horns, slit-pupilled pale gold eyes, small white scales along the brow, long white hair in a single braid",
+  "expression": "a cold, calculating calm",
+  "archetype_family": "cold killer",
+  "twist": "rings the bowl to steady the wardens' hands, and rings it off-key when she wants one of them dead",
+  "personality": "serene and careful; watches everyone",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long ember-orange robe with wide sleeves, a black stole embroidered in gold, a gold cord belt, soft slippers",
+  "details": "a gold flame-shaped pin in her braid",
+  "gear": "a bronze singing bowl held on her left palm and a short wooden striker in her right hand",
+  "item": "focus (singing bowl) · casts from the bowl's rim",
+  "colors": [
+   [
+    "ember robe",
+    "#d9672b"
+   ],
+   [
+    "white-gold",
+    "#e8dcb0"
+   ],
+   [
+    "black stole",
+    "#1d1d1d"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Keeper of the First Ember",
+  "member": "fire priests",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "musclegut",
+  "body": "a towering musclegut dragonkin: a great round belly over a heavy muscled frame, thick scaled arms, dusky orange scales with a cream belly, a heavy tail",
+  "face": "a dragonkin head: a broad dusky-orange snout, a cream jaw, two thick horns wrapped in gold wire, heavy-lidded red eyes, a long beard of fine black spines",
+  "expression": "a solemn, empty-eyed glare",
+  "archetype_family": "hollow puppet",
+  "twist": "carries the mountain's first ember in a locked chest on a pole and has not set it down, or thought for himself, in forty years",
+  "personality": "slow, solemn and immovable",
+  "clothing_family": "costume",
+  "clothes": "a heavy indigo and gold brocade robe open over his scaled belly, a wide gold belt, a gold collar, black trousers, gold-shod sandals",
+  "details": "gold wire on his horns, a gold key on a chain at his belt",
+  "gear": "a tall gold processional standard topped with a small locked chest of black iron and gold with an ember-glass window in its lid, held upright in his right hand",
+  "item": "focus (standard) · casts from the chest's ember window",
+  "colors": [
+   [
+    "dusky orange",
+    "#c87a4a"
+   ],
+   [
+    "indigo brocade",
+    "#2a2a5a"
+   ],
+   [
+    "gold",
+    "#d8a83a"
+   ]
+  ],
+  "signature": "the processional standard crowned with the locked ember-chest",
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Hourglass appraiser",
+  "member": "appraisers",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 172,
+  "build": "slender",
+  "body": "a slender build: long limbs, a narrow waist, a small bust, pale grey-white skin, a long thin grey-scaled tail, grey scales on her wrists",
+  "face": "a narrow dragonkin face: pale grey-white skin, two thin horns curling back like quills, slit-pupilled pale green eyes, grey scales at the jaw, black hair cut in a sharp bob",
+  "expression": "a cold, greedy stare",
+  "archetype_family": "glutton for power",
+  "twist": "turns the glass on every debtor, and whatever is left of them when it runs out belongs to her",
+  "personality": "dry, patient and acquisitive",
+  "clothing_family": "uniform, plain",
+  "clothes": "a black high-collared coat to the knee with silver buttons, a narrow ember-orange sash, fitted grey trousers, black boots",
+  "details": "a quill behind one horn, ink-stained fingers",
+  "gear": "a gold-framed hourglass of black sand held up in her right hand, a black ledger in her left",
+  "item": "focus (hourglass) · casts from the falling sand",
+  "colors": [
+   [
+    "black coat",
+    "#1d1d1d"
+   ],
+   [
+    "grey-white",
+    "#d0d0cc"
+   ],
+   [
+    "pale green",
+    "#8ab89a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Debt-Mother",
+  "member": "appraisers",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 222,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full heavy bust, a narrow waist, wide hips and thick thighs, deep bronze skin, a long gold-scaled tail, gold scales on her shoulders",
+  "face": "a cold, beautiful dragonkin face: deep bronze skin, two great curling gold horns hung with tiny gold weights, slit-pupilled amber eyes, gold scales at the temples, long black hair coiled high and pinned with quills",
+  "expression": "a cold, gloating stare",
+  "archetype_family": "schemer",
+  "twist": "holds the contract of every house in the mountain, and calls in one debt a year to remind them",
+  "personality": "icily polite and utterly merciless",
+  "clothing_family": "revealing",
+  "clothes": "a black velvet bodice laced tight, the bust fully covered, a long open coat of crimson brocade lined with teal, a long black skirt slit to mid-thigh over fitted black shorts, gold-heeled boots",
+  "details": "tiny gold weights hanging from her horns, a ring of seals at her belt",
+  "gear": "a tall iron staff topped with a great gold hourglass of black sand",
+  "item": "focus (hourglass staff) · casts from the falling sand",
+  "colors": [
+   [
+    "crimson brocade",
+    "#8a1a2a"
+   ],
+   [
+    "teal lining",
+    "#2a6a6a"
+   ],
+   [
+    "gold",
+    "#d8a83a"
+   ]
+  ],
+  "signature": "the hourglass staff of black sand and the gold weights on her horns",
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Ember-shield priestess",
+  "member": "fire priests",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 180,
+  "build": "voluptuous",
+  "body": "a voluptuous build: a full bust, a narrow waist, wide hips, strong arms and thighs, warm brown skin, a long ember-orange scaled tail, ember scales on her shoulders",
+  "face": "a fierce dragonkin face: warm brown skin, two thick ember-orange horns, slit-pupilled yellow eyes, ember scales on the cheekbones, short black hair swept back",
+  "expression": "a fierce, brutal glare",
+  "archetype_family": "brute",
+  "twist": "answers every question about the faith with the mace",
+  "personality": "hot-blooded, loud and quick to anger",
+  "clothing_family": "armored",
+  "clothes": "a bronze breastplate embossed with a flame over a crimson tunic to mid-thigh, fitted black leggings, bronze greaves, a short black cape",
+  "details": "flame sigils painted on her arms",
+  "gear": "a round bronze shield embossed with a sunburst flame on her left arm, and a heavy bronze flanged mace in her right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "bronze",
+    "#a8783a"
+   ],
+   [
+    "crimson",
+    "#8a1a24"
+   ],
+   [
+    "ember scale",
+    "#e07a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Flame-Warden of the Deep Vault",
+  "member": "vault wardens",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 250,
+  "build": "bara",
+  "body": "a colossal bara dragonkin: a gigantic scaled chest and shoulders, huge arms, a thick waist, charcoal scales with a deep red belly, a heavy tail",
+  "face": "a dragonkin head: a massive charcoal snout, a deep red jaw, two great horns banded in bronze, burning ember eyes, a short black crest",
+  "expression": "a fanatical, unyielding glare",
+  "archetype_family": "fanatic",
+  "twist": "carries a living ember from the vault in his shield and believes his heart stops the day it goes out",
+  "personality": "grave, fervent and utterly fearless",
+  "clothing_family": "armored",
+  "clothes": "full plate of black iron and bronze, a bronze-brown surcoat bearing the gold ember-in-a-chest, black iron sabatons",
+  "details": "bronze bands on his horns, a gold seal on the surcoat",
+  "gear": "a great black-iron tower shield set with a round window of ember-glass at its heart on his left arm, and a long bronze-headed war pick in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "charcoal",
+    "#2a2a2a"
+   ],
+   [
+    "bronze",
+    "#8a5a2a"
+   ],
+   [
+    "ember-glass",
+    "#ff8a3a"
+   ]
+  ],
+  "signature": "the tower shield with the ember-glass window and the long war pick",
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Pangolin-goad warden",
+  "member": "vault wardens",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 194,
+  "build": "hunk",
+  "body": "a hunk dragonkin build: broad shoulders, a hard scaled chest, a narrow waist, sandy-brown scales with a cream belly, a long tail",
+  "face": "a dragonkin head: a sandy-brown snout, a cream jaw, two short curved horns, sharp green eyes, a crest of brown spines",
+  "expression": "a greedy, hostile stare",
+  "archetype_family": "glutton for power",
+  "twist": "trained the vault's pangolin to sniff out gold, and takes a tenth of every pocket it finds",
+  "personality": "sly, greedy and ambitious",
+  "clothing_family": "military",
+  "clothes": "a fitted dark green brigandine studded with bronze over a sand-coloured tunic, a bronze-buckled belt, fitted brown trousers, bronze-capped boots",
+  "details": "a pouch of gold scales at his hip",
+  "gear": "a long bronze goad in his right hand; at his side a great armoured pangolin with dark iron-grey scales, its back at his hip",
+  "item": "companion (pangolin) + point (goad)",
+  "colors": [
+   [
+    "sandy scale",
+    "#b09060"
+   ],
+   [
+    "forest green",
+    "#2a4a2a"
+   ],
+   [
+    "bronze",
+    "#8a5a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Dragon Throne",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Hoard-Keeper",
+  "member": "vault wardens",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "woman",
+  "height_cm": 226,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a soft narrow waist and full hips, light olive skin, a long jade-scaled tail, jade scales over her shoulders",
+  "face": "a proud dragonkin face: light olive skin, two long jade-green horns ringed in gold, slit-pupilled gold eyes, jade scales along the cheekbones, long black hair in a heavy braid",
+  "expression": "a zealous, possessive glare",
+  "archetype_family": "zealot",
+  "twist": "believes the hoard is holy and its keeper beasts its saints, and feeds them thieves",
+  "personality": "possessive, devout and fierce",
+  "clothing_family": "armored",
+  "clothes": "a fitted gold-scale coat to mid-thigh over a jade silk tunic, fitted black leggings, gold greaves, a black sash",
+  "details": "gold rings on her horns, a gold-scale collar",
+  "gear": "a long gilded goad in her right hand; at her side a giant pangolin as tall as her shoulder, its armoured scales gilded",
+  "item": "companion (pangolin) + point (goad)",
+  "colors": [
+   [
+    "gold scale",
+    "#d8a83a"
+   ],
+   [
+    "jade",
+    "#3a8a6a"
+   ],
+   [
+    "black",
+    "#1d1d1d"
+   ]
+  ],
+  "signature": "a giant gilded pangolin as tall as her shoulder",
+  "change": ""
+ }
+]

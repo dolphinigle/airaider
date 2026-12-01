@@ -1,0 +1,1246 @@
+[
+ {
+  "type": "Devils",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Pit warden devil",
+  "member": "pit devils",
+  "people": true,
+  "race": "devil",
+  "gender": "woman",
+  "height_cm": 198,
+  "build": "curvy",
+  "body": "a tall curvy build, a full bust, strong round hips, scarlet skin, digitigrade goat legs ending in black hooves, a long thin tail with a spade tip",
+  "face": "a sharp handsome face, two short black goat horns, slit gold eyes, high cheekbones, a pointed chin, cropped black hair",
+  "expression": "a cruel, measuring stare over the shield",
+  "archetype_family": "sadist",
+  "twist": "hooks anyone who reaches past her shield and pulls them in by the wrist to watch them squirm",
+  "personality": "sets the pavise down, waits, and hooks whoever comes closest",
+  "clothing_family": "armored",
+  "clothes": "a black iron breastplate fully covering the bust, iron pauldrons, a short skirt of riveted black hide strips over fitted black breeches cut for goat legs",
+  "details": "gold rings down both horns, the gold seal of her pit stamped on the breastplate",
+  "gear": "a tall black iron pavise stamped with a gold seal on her left arm, and a short barbed iron hook in her right hand",
+  "item": "shield + hook",
+  "colors": [
+   [
+    "devil scarlet",
+    "#c41e2a"
+   ],
+   [
+    "iron blue-grey",
+    "#4a5a6a"
+   ],
+   [
+    "hide umber",
+    "#6a4a30"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Notary of the Gate",
+  "member": "archdevils",
+  "people": true,
+  "race": "devil",
+  "gender": "man",
+  "height_cm": 245,
+  "build": "mature",
+  "body": "a tall mature build, broad shoulders, a lean strong frame, deep crimson skin, a long thin spade-tipped tail",
+  "face": "a long clever face, two black ram horns curling back round the ears, slit gold eyes behind gold half-spectacles, a neat silver goatee, swept-back silver hair",
+  "expression": "a dry, superior disdain",
+  "archetype_family": "schemer",
+  "twist": "has notarised every pact signed at the gate for a thousand years and reads every one aloud to its signer's face",
+  "personality": "raises the ledger, lets the blows land on it, and notes each one down",
+  "clothing_family": "costume",
+  "clothes": "a long black frock coat with gold buttons and wide gold-braided cuffs, a crimson waistcoat, a white cravat, black breeches, polished black boots",
+  "details": "gold half-spectacles on a chain, ink stains on the fingers, a ring of office",
+  "gear": "a great ledger as tall as himself, bound in black iron and gold, held as a shield on his left arm, and a long steel-nibbed quill-spear in his right hand",
+  "item": "shield (ledger) + point (quill-spear)",
+  "colors": [
+   [
+    "black silk",
+    "#18121c"
+   ],
+   [
+    "crimson waistcoat",
+    "#9a1a22"
+   ],
+   [
+    "cravat white",
+    "#f0ece4"
+   ]
+  ],
+  "signature": "a ledger as tall as himself, bound in iron, holding every pact ever signed at the gate",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Fork tormentor",
+  "member": "pit devils",
+  "people": true,
+  "race": "devil",
+  "gender": "man",
+  "height_cm": 212,
+  "build": "hunk",
+  "body": "a tall hunk build, broad shoulders, a hard chest, a narrow waist, scarlet skin, digitigrade goat legs with black hooves, a long spade-tipped tail",
+  "face": "a hard handsome face, two thick black horns swept back, slit gold eyes, a black goatee, short black hair",
+  "expression": "a cruel, eager glare",
+  "archetype_family": "sadist",
+  "twist": "counts the souls he has forked in the pit and starts again whenever he loses count",
+  "personality": "swings the great fork in slow sweeps and pins whoever falls",
+  "clothing_family": "revealing",
+  "clothes": "a black hide harness crossing the bare scarlet chest, a wide studded belt with nothing hanging from it, a black hide kilt of strips over fitted breeches cut for goat legs",
+  "details": "gold rings in both pointed ears, a tally of notches cut on the fork's haft",
+  "gear": "a great two-handed iron fork with three barbed tines, longer than he is tall, held in both hands",
+  "item": "haft: the barbed tines",
+  "colors": [
+   [
+    "devil scarlet",
+    "#c41e2a"
+   ],
+   [
+    "hide black",
+    "#1e1a1a"
+   ],
+   [
+    "iron grey",
+    "#6a6e74"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Stoker",
+  "member": "pit devils",
+  "people": true,
+  "race": "devil",
+  "gender": "man",
+  "height_cm": 265,
+  "build": "musclegut",
+  "body": "a towering musclegut build, huge arms and shoulders, a heavy hard belly, soot-darkened crimson skin, goat legs with great black hooves, a thick spade-tipped tail",
+  "face": "a broad heavy face, two short thick horns like a bull's, slit orange-gold eyes, a soot-black beard, a shaven scalp",
+  "expression": "a hot, contemptuous glower",
+  "archetype_family": "butcher",
+  "twist": "has fed the furnaces below for an age and thinks of the squad as more coal",
+  "personality": "shovels the squad off their feet one scoop at a time",
+  "clothing_family": "revealing",
+  "clothes": "a heavy scorch-browned hide apron over a bare chest, wide black trousers tucked into iron-shod hoof-boots, a wide black belt",
+  "details": "soot to the elbows, a ring of iron keys to the furnace doors at the belt",
+  "gear": "a colossal iron furnace shovel as tall as he is, held in both hands",
+  "item": "haft: the shovel blade",
+  "colors": [
+   [
+    "wine",
+    "#5c1630"
+   ],
+   [
+    "ember orange",
+    "#e06a20"
+   ],
+   [
+    "soot black",
+    "#201c1c"
+   ]
+  ],
+  "signature": "a furnace shovel as tall as he is, which has fed the fires below for an age",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Knife-dancer devil",
+  "member": "pit devils",
+  "people": true,
+  "race": "devil",
+  "gender": "woman",
+  "height_cm": 186,
+  "build": "slender",
+  "body": "a tall slender build, long legs, a narrow waist, dusky rose-red skin, digitigrade goat legs with small black hooves, a long whip-thin spade-tipped tail",
+  "face": "a narrow sharp face, two thin black horns curving back, slit gold eyes, a mocking mouth, a black bob cut sharp at the jaw",
+  "expression": "a mocking, sidelong glare",
+  "archetype_family": "mocking duelist",
+  "twist": "cuts a small notch in each foe's ear first, so they know whose dance they are in",
+  "personality": "spins in, cuts twice, spins out, laughing",
+  "clothing_family": "skintight",
+  "clothes": "a fitted black hide bodice laced up the front over the bust, a short wrap skirt of black silk over fitted black leggings cut for goat legs, wrist-guards",
+  "details": "a gold chain round the waist, gold cuffs on both horns",
+  "gear": "two long curved knives with gold hilts, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "wine",
+    "#5c1630"
+   ],
+   [
+    "rose red",
+    "#c85a6a"
+   ],
+   [
+    "blade steel",
+    "#b8bcc4"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Grinning Debt",
+  "member": "archdevils",
+  "people": true,
+  "race": "devil",
+  "gender": "woman",
+  "height_cm": 228,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build, a full bust, a narrow waist, wide hips, pale ivory skin, a long black spade-tipped tail",
+  "face": "a striking face, two long black horns swept straight back, slit crimson eyes, full dark red lips, long black hair in a high tail",
+  "expression": "a cruel, knowing smile",
+  "archetype_family": "cold killer",
+  "twist": "collects every debt in person, and the interest in blood",
+  "personality": "drifts in close, smiling, and opens two arteries before the squad can raise a guard",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a plum velvet coat cut close to the body over a laced gold-brocade bodice, black fitted breeches, tall black boots",
+  "details": "a gold debt-collector's chain of office, black lace gloves",
+  "gear": "two long gold-hilted stilettos, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "contract gold",
+    "#d4a838"
+   ],
+   [
+    "velvet plum",
+    "#4a2a5a"
+   ],
+   [
+    "ivory",
+    "#f0e8dc"
+   ]
+  ],
+  "signature": "a gold chain of office that binds every debtor in the room",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Sabre devil",
+  "member": "pit devils",
+  "people": true,
+  "race": "devil",
+  "gender": "man",
+  "height_cm": 194,
+  "build": "lean",
+  "body": "a tall lean build, long ropy muscle, scarlet skin, digitigrade goat legs with black hooves, a long spade-tipped tail",
+  "face": "a lean hard face, two curved black horns, slit gold eyes, sharp cheekbones, a thin black moustache, slicked black hair",
+  "expression": "a cold butcher's stare",
+  "archetype_family": "butcher",
+  "twist": "never strikes the same place twice and never needs to",
+  "personality": "steps in, cuts once, steps out",
+  "clothing_family": "military",
+  "clothes": "a short black military coat with gold frogging over a bare chest, a red sash, fitted black breeches cut for goat legs",
+  "details": "a gold earring, a thin scar across the chest",
+  "gear": "a broad curved black iron sabre in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "devil scarlet",
+    "#c41e2a"
+   ],
+   [
+    "frogging gold",
+    "#c8a040"
+   ],
+   [
+    "coat black",
+    "#1a1820"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Duelling Marquis",
+  "member": "archdevils",
+  "people": true,
+  "race": "devil",
+  "gender": "man",
+  "height_cm": 232,
+  "build": "hunk",
+  "body": "a tall hunk build, broad shoulders, a strong chest, a narrow waist, deep crimson skin, a long spade-tipped tail",
+  "face": "a handsome arrogant face, two black ram horns curling forward, slit gold eyes, a sharp black goatee, long black hair tied back with a ribbon",
+  "expression": "a mocking, superior smirk",
+  "archetype_family": "mocking duelist",
+  "twist": "has won every duel he ever fought and has never once fought fair",
+  "personality": "salutes, then strikes during the salute",
+  "clothing_family": "costume",
+  "clothes": "an emerald brocade frock coat with gold buttons over a black waistcoat, a lace cravat, black breeches, tall black boots, a black tricorn hat",
+  "details": "a gold signet ring, a duelling scar along one cheekbone",
+  "gear": "a long rapier with a gold swept hilt in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "wine",
+    "#5c1630"
+   ],
+   [
+    "brocade emerald",
+    "#1e6a4a"
+   ],
+   [
+    "lace white",
+    "#f2ece0"
+   ]
+  ],
+  "signature": "a rapier with a gold swept hilt that has never been sheathed clean",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Catkin bound musketeer",
+  "member": "the bound",
+  "people": true,
+  "race": "catkin",
+  "gender": "man",
+  "height_cm": 182,
+  "build": "hunk",
+  "body": "a furry catkin hunk build, broad shoulders, a strong furry chest, short tawny fur with black rosettes, a long spotted tail",
+  "face": "a furry leopard-catkin head, tawny fur with black rosettes, green slit eyes, a short black mane swept back",
+  "expression": "a cold, hungry stare down the barrel",
+  "archetype_family": "glutton for power",
+  "twist": "traded his nine lives for a musket that never misses and is down to the last one",
+  "personality": "kneels behind the line and picks off whoever matters most",
+  "clothing_family": "military",
+  "clothes": "a long black coat with gold cuffs, a crimson waistcoat, a gold chain from collar to belt, fitted black breeches, tall boots",
+  "details": "a gold contract seal hanging from the chain at his chest, a notched ear",
+  "gear": "a long-barrelled flintlock musket with a gold-chased lock, and a powder horn at his hip",
+  "item": "launcher (musket)",
+  "colors": [
+   [
+    "contract gold",
+    "#d4a838"
+   ],
+   [
+    "coat black",
+    "#1e1c22"
+   ],
+   [
+    "fur tawny",
+    "#c8964a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Long Bargain",
+  "member": "archdevils",
+  "people": true,
+  "race": "devil",
+  "gender": "woman",
+  "height_cm": 222,
+  "build": "curvy",
+  "body": "a tall curvy build, a full bust, a narrow waist, full hips, deep rose-red skin, a long spade-tipped tail",
+  "face": "a cool elegant face, two long black horns curving up like a lyre, slit gold eyes, a beauty mark under one eye, long dark red hair in a low knot",
+  "expression": "a cool, patient contempt",
+  "archetype_family": "cold killer",
+  "twist": "offers her targets one shot of their own first, and they always miss",
+  "personality": "stands still at the back and takes one long shot at a time",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted dark blue velvet hunting coat buttoned over the bust, a gold-buttoned waistcoat, fitted black breeches, tall black boots",
+  "details": "a gold scope ring on the barrel, gold cuffs on the horns",
+  "gear": "a very long gold-chased musket as tall as she is, and a powder flask of black horn at her hip",
+  "item": "launcher (musket)",
+  "colors": [
+   [
+    "contract gold",
+    "#d4a838"
+   ],
+   [
+    "hunting blue",
+    "#2a4a7a"
+   ],
+   [
+    "rose red",
+    "#b04a5a"
+   ]
+  ],
+  "signature": "a gold-chased musket as tall as she is that never needs a second shot",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Crossbow imp",
+  "member": "imps",
+  "people": false,
+  "race": "imp",
+  "gender": "none",
+  "height_cm": 95,
+  "build": "small",
+  "body": "a small wiry imp, scarlet skin, small bat wings, goat legs with tiny hooves, a long spade-tipped tail, sharp claws",
+  "face": "a sharp wedge-shaped face, two stubby black horns, big slit gold eyes, a wide mouth of needle teeth, pointed ears",
+  "expression": "a spiteful, gleeful glare",
+  "archetype_family": "cunning stalker",
+  "twist": "steals one bolt from every crossbowman it meets and keeps them in a sack",
+  "personality": "flutters behind cover and looses bolt after bolt at the squad's backs",
+  "clothing_family": "worn",
+  "clothes": "a tiny teal waistcoat with brass buttons, nothing else",
+  "details": "a gold ring through one ear, a sack of stolen bolts on a cord",
+  "gear": "a small brass hand crossbow in its claws and a quiver of short bolts at its hip",
+  "item": "launcher (hand crossbow)",
+  "colors": [
+   [
+    "devil scarlet",
+    "#c41e2a"
+   ],
+   [
+    "brass",
+    "#c8a050"
+   ],
+   [
+    "waistcoat teal",
+    "#2a6a6a"
+   ]
+  ],
+  "look": "A spiteful little winged imp with a brass hand crossbow",
+  "tone": "cute",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Brace of Pistols",
+  "member": "archdevils",
+  "people": true,
+  "race": "devil",
+  "gender": "man",
+  "height_cm": 228,
+  "build": "lean",
+  "body": "a tall lean build, long legs, hard lean muscle, scarlet skin, a long spade-tipped tail",
+  "face": "a narrow devilish face, two short swept-back black horns, slit gold eyes, a thin black moustache, long black hair under a tricorn",
+  "expression": "a mocking, eager glare",
+  "archetype_family": "mocking duelist",
+  "twist": "carries two pistols because one was never enough to settle a wager",
+  "personality": "walks forward firing, one pistol then the other, never reloading slow",
+  "clothing_family": "costume",
+  "clothes": "a long midnight-blue frock coat with crimson lining and gold buttons, a cream waistcoat, a black cravat, black breeches, tall boots, a black tricorn with a red plume",
+  "details": "a gold pocket watch on a chain, a pair of loaded dice on a cord",
+  "gear": "a long-barrelled flintlock pistol with a gold lock in each hand",
+  "item": "launcher ×2 (pistols)",
+  "colors": [
+   [
+    "parchment",
+    "#e4d4ae"
+   ],
+   [
+    "coat midnight blue",
+    "#1e2a4a"
+   ],
+   [
+    "lining red",
+    "#c02a2a"
+   ]
+  ],
+  "signature": "two gold-locked pistols that reload themselves between wagers",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Coin imp",
+  "member": "imps",
+  "people": false,
+  "race": "imp",
+  "gender": "none",
+  "height_cm": 90,
+  "build": "small",
+  "body": "a small round-bellied imp, deep red skin, small bat wings, goat legs with tiny hooves, a curling spade-tipped tail",
+  "face": "a round sly face, two small curling horns, big slit gold eyes, a wide toothy mouth, long pointed ears",
+  "expression": "a greedy, spiteful glare",
+  "archetype_family": "cunning stalker",
+  "twist": "files the edges of stolen coins sharp and pays the squad back with them",
+  "personality": "flits about the edge of the fight flicking coins at faces",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "gold rings on every claw, a fat violet coin purse tied at the hip",
+  "gear": "a fat purse of sharpened gold coins at its hip, one coin held up in its claws to throw",
+  "item": "thrown (coin)",
+  "colors": [
+   [
+    "contract gold",
+    "#d4a838"
+   ],
+   [
+    "imp red",
+    "#a8202a"
+   ],
+   [
+    "purse violet",
+    "#6a4a9a"
+   ]
+  ],
+  "look": "A spiteful little round-bellied imp flicking sharpened coins",
+  "tone": "cute",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Card Mistress",
+  "member": "archdevils",
+  "people": true,
+  "race": "devil",
+  "gender": "woman",
+  "height_cm": 216,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build, a full bust, a narrow waist, wide hips, ash-grey skin with red horns, a long spade-tipped tail",
+  "face": "a sharp lovely face, two red horns curving back, slit gold eyes, dark lips, long silver-white hair in loose curls",
+  "expression": "a sly, scheming glare",
+  "archetype_family": "schemer",
+  "twist": "deals every foe a hand, and the hand is always the one that kills them",
+  "personality": "fans the deck, picks the card, and throws it edge-first",
+  "clothing_family": "revealing",
+  "clothes": "a black velvet corset fully covering the bust, a long black skirt slit to mid-thigh over fitted black shorts, a short rose silk jacket, long black gloves",
+  "details": "a gold card-suit charm on a choker, a red ribbon in the hair",
+  "gear": "a fan of iron-edged playing cards in each hand",
+  "item": "thrown (cards ×3)",
+  "colors": [
+   [
+    "black silk",
+    "#18121c"
+   ],
+   [
+    "ash grey",
+    "#8a8a8e"
+   ],
+   [
+    "jacket rose",
+    "#d86a8a"
+   ]
+  ],
+  "signature": "a deck whose cards come back to her hand",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Sulphur-flask devil",
+  "member": "pit devils",
+  "people": true,
+  "race": "devil",
+  "gender": "woman",
+  "height_cm": 188,
+  "build": "curvy",
+  "body": "a curvy build, a full bust, wide hips, scarlet skin, digitigrade goat legs with black hooves, a long spade-tipped tail",
+  "face": "a sharp face, two short black goat horns, slit yellow eyes, a sharp nose, black hair tied up in a scarf",
+  "expression": "a cruel, delighted sneer",
+  "archetype_family": "sadist",
+  "twist": "brews her sulphur in the pit's cauldrons and likes to see who coughs longest",
+  "personality": "lobs a flask and leans in to watch it work",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a laced black hide bodice over a long-sleeved yellow-stained linen shirt, a long work apron, black breeches cut for goat legs",
+  "details": "yellow stains on the fingers, a crimson head-scarf",
+  "gear": "a bandolier of round glass flasks of yellow sulphur, one raised in her right hand to throw",
+  "item": "thrown (flask)",
+  "colors": [
+   [
+    "devil scarlet",
+    "#c41e2a"
+   ],
+   [
+    "sulphur yellow",
+    "#e0c840"
+   ],
+   [
+    "apron brown",
+    "#6a4a30"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Apothecary of Bargains",
+  "member": "archdevils",
+  "people": true,
+  "race": "devil",
+  "gender": "man",
+  "height_cm": 222,
+  "build": "mature",
+  "body": "a tall mature build, broad shoulders, a lean frame, deep crimson skin, a long spade-tipped tail",
+  "face": "a long dignified face, two black horns sweeping back, slit amber eyes, a grey-shot black goatee, grey-streaked hair combed back",
+  "expression": "a patient, scheming stare",
+  "archetype_family": "schemer",
+  "twist": "sells every cure in the world, and each one costs exactly a year",
+  "personality": "opens his case, picks the right vial, and throws it",
+  "clothing_family": "costume",
+  "clothes": "a long dark green apothecary's coat with gold buttons, a crimson waistcoat, a black cravat, black breeches, buckled shoes",
+  "details": "a gold-rimmed monocle, a measuring spoon on a chain",
+  "gear": "an open case of corked glass vials hung from his shoulder by a strap, one vial raised in his right hand to throw",
+  "item": "thrown (vial)",
+  "colors": [
+   [
+    "wine",
+    "#5c1630"
+   ],
+   [
+    "apothecary green",
+    "#2a5a4a"
+   ],
+   [
+    "vial blue",
+    "#4a7aba"
+   ]
+  ],
+  "signature": "a case of vials, each sealed with a bargain",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Hourglass imp",
+  "member": "imps",
+  "people": false,
+  "race": "imp",
+  "gender": "none",
+  "height_cm": 100,
+  "build": "small",
+  "body": "a small lean imp, deep crimson skin, small bat wings, goat legs with tiny hooves, a long spade-tipped tail",
+  "face": "a narrow sharp face, two thin straight horns, big slit violet-gold eyes, a thin mouth of needle teeth",
+  "expression": "a cold, gloating stare",
+  "archetype_family": "cunning stalker",
+  "twist": "turns its hourglass over and steals whatever time runs out",
+  "personality": "perches out of reach and turns the glass on whoever is fastest",
+  "clothing_family": "worn",
+  "clothes": "a tiny black tailcoat with gold buttons, nothing else",
+  "details": "a gold chain round its neck, sand in its claws",
+  "gear": "a small brass hourglass held up in both claws",
+  "item": "focus (hourglass) · casts from the glass",
+  "colors": [
+   [
+    "contract gold",
+    "#d4a838"
+   ],
+   [
+    "tailcoat black",
+    "#16141a"
+   ],
+   [
+    "sand pale",
+    "#e8dcc0"
+   ]
+  ],
+  "look": "A cool, sly little imp turning a brass hourglass",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Lady of Scales",
+  "member": "archdevils",
+  "people": true,
+  "race": "devil",
+  "gender": "woman",
+  "height_cm": 232,
+  "build": "curvy",
+  "body": "a tall curvy build, a full bust, a narrow waist, full hips, deep crimson skin, a long spade-tipped tail",
+  "face": "a severe beautiful face, two tall black horns rising straight up, slit gold eyes, dark red lips, black hair pinned up under a gold net",
+  "expression": "a cruel, weighing stare",
+  "archetype_family": "sadist",
+  "twist": "weighs every soul that passes her gate, and her thumb is always on the pan",
+  "personality": "holds out the scales and tips them against the squad",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a high-collared gown of deep sapphire silk fitted to the body, long tight sleeves, a gold brocade stomacher over the bust, a long train",
+  "details": "a gold net over the hair, a gold weight hung on a chain at the waist",
+  "gear": "a tall gold balance scale held up in her right hand",
+  "item": "focus (scales) · casts from the pans",
+  "colors": [
+   [
+    "black silk",
+    "#18121c"
+   ],
+   [
+    "gown sapphire",
+    "#24407a"
+   ],
+   [
+    "brocade gold",
+    "#d8b040"
+   ]
+  ],
+  "signature": "gold scales that weigh a soul and always find it wanting",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Bellows devil",
+  "member": "pit devils",
+  "people": true,
+  "race": "devil",
+  "gender": "man",
+  "height_cm": 198,
+  "build": "lean",
+  "body": "a tall lean build, wiry strong arms, soot-streaked scarlet skin, digitigrade goat legs with black hooves, a long spade-tipped tail",
+  "face": "a lean sharp face, two short curved black horns, slit orange eyes, a soot-black stubble, wild black hair",
+  "expression": "a savage, eager leer",
+  "archetype_family": "savage",
+  "twist": "stoked the pit fires until his own breath came out hot, and now he blows them on the living",
+  "personality": "pumps the bellows and turns the nozzle on the thickest knot of the squad",
+  "clothing_family": "revealing",
+  "clothes": "a short scorch-browned hide apron over a bare soot-streaked chest, black breeches cut for goat legs, an iron-studded belt",
+  "details": "soot handprints on the chest, gold hoops in both ears",
+  "gear": "a great pair of iron-nozzled forge bellows held in both hands",
+  "item": "focus (bellows) · casts from the nozzle",
+  "colors": [
+   [
+    "devil scarlet",
+    "#c41e2a"
+   ],
+   [
+    "soot grey",
+    "#4a4448"
+   ],
+   [
+    "ember orange",
+    "#e0702a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Lord Chancellor of Embers",
+  "member": "archdevils",
+  "people": true,
+  "race": "devil",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "lean",
+  "body": "a very tall lean build, long legs, a hard narrow frame, deep crimson skin, a long spade-tipped tail",
+  "face": "a long imperious face, two long black horns sweeping back and up, slit gold eyes, a long pointed black beard, black hair to the shoulders",
+  "expression": "an imperious, cold wrath",
+  "archetype_family": "tyrant",
+  "twist": "seals every law of the courts below and enforces the ones he likes",
+  "personality": "raises the Great Seal and brings it down on the squad's ranks",
+  "clothing_family": "costume",
+  "clothes": "long chancellor's robes of black and violet brocade with a gold chain of office over the shoulders, black breeches, black boots",
+  "details": "a heavy gold chain of office, rings on every finger",
+  "gear": "a tall gold staff topped with a round seal as wide as a shield, held in his right hand",
+  "item": "focus (staff) · casts from the seal",
+  "colors": [
+   [
+    "parchment",
+    "#e4d4ae"
+   ],
+   [
+    "robe black",
+    "#1c1a20"
+   ],
+   [
+    "chancellor violet",
+    "#5a2a6a"
+   ]
+  ],
+  "signature": "the Great Seal of the courts below, as wide as a shield",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Japanese bound scrivener",
+  "member": "the bound",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 170,
+  "build": "slender",
+  "body": "a slender build, long legs, a narrow waist, fair skin, long ink-stained fingers",
+  "face": "a Japanese face: fair skin, single-lidded dark eyes, a small straight nose, a thin mouth, long straight black hair held with a gold pin",
+  "expression": "a cold, hungry stare",
+  "archetype_family": "glutton for power",
+  "twist": "signed away her name for a pen that writes a man's death in one stroke",
+  "personality": "points the quill at one foe and writes them out",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted black silk dress buttoned high at the collar, long sleeves, a jade-green sash, a short black jacket, black boots",
+  "details": "a gold chain from collar to sash, ink-black nails, a gold contract seal at the throat",
+  "gear": "a long black quill pen with a gold nib, pointed in her right hand",
+  "item": "focus (quill) · casts from the nib",
+  "colors": [
+   [
+    "wine",
+    "#5c1630"
+   ],
+   [
+    "ink black",
+    "#121216"
+   ],
+   [
+    "jade",
+    "#3a8a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Signatory",
+  "member": "archdevils",
+  "people": true,
+  "race": "devil",
+  "gender": "woman",
+  "height_cm": 226,
+  "build": "slender",
+  "body": "a very tall slender build, long legs, a narrow waist, pale ivory skin with crimson fingertips, a long black spade-tipped tail",
+  "face": "a cold refined face, two slender black horns curving back, slit crimson eyes, a thin red mouth, short silver-white hair cut sharp",
+  "expression": "a cold, final stare",
+  "archetype_family": "cold killer",
+  "twist": "has signed ten thousand death warrants and remembers each signature",
+  "personality": "raises the quill, writes one name in the air, and that foe falls",
+  "clothing_family": "uniform, body-hugging",
+  "clothes": "a fitted slate-grey frock coat buttoned to the throat over a high parchment collar, black fitted trousers, tall black boots, long black gloves",
+  "details": "a crimson ribbon at the collar, an ink-dark pearl at each ear",
+  "gear": "a gold quill pen as long as a sword, held in her right hand",
+  "item": "focus (quill) · casts from the nib",
+  "colors": [
+   [
+    "parchment",
+    "#e4d4ae"
+   ],
+   [
+    "coat slate",
+    "#3a4048"
+   ],
+   [
+    "ribbon crimson",
+    "#b81e30"
+   ]
+  ],
+  "signature": "a gold quill as long as a sword that signs death warrants",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Brand-fork devil",
+  "member": "pit devils",
+  "people": true,
+  "race": "devil",
+  "gender": "woman",
+  "height_cm": 192,
+  "build": "athletic",
+  "body": "a tall athletic build, strong shoulders, hard abs, scarlet skin, digitigrade goat legs with black hooves, a long spade-tipped tail",
+  "face": "a fierce face, two curved black horns, slit gold eyes, a scar across the lips, long black hair in a tight braid",
+  "expression": "a savage, hungry snarl",
+  "archetype_family": "savage",
+  "twist": "heats her fork in the pit fires until the tines take a shape no foe forgets",
+  "personality": "charges in and drives the tines into the nearest foe",
+  "clothing_family": "armored",
+  "clothes": "a dark bronze cuirass fully covering the bust, bronze vambraces, a short black hide skirt over fitted black breeches cut for goat legs",
+  "details": "a gold ring through one horn, black tally-marks on the arms",
+  "gear": "a long black iron trident with three hooked tines, held in both hands",
+  "item": "haft: the tines glow",
+  "colors": [
+   [
+    "devil scarlet",
+    "#c41e2a"
+   ],
+   [
+    "cuirass bronze",
+    "#8a6a3a"
+   ],
+   [
+    "braid black",
+    "#141214"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Warden of the Ninth Pit",
+  "member": "pit devils",
+  "people": true,
+  "race": "devil",
+  "gender": "man",
+  "height_cm": 258,
+  "build": "hunk",
+  "body": "a towering hunk build, broad shoulders, a hard broad chest, deep scarlet skin, goat legs with great black hooves, a thick spade-tipped tail",
+  "face": "a hard handsome face, two great black horns curving forward, slit gold eyes, a short black beard, black hair in a war-knot",
+  "expression": "an imperious, burning wrath",
+  "archetype_family": "tyrant",
+  "twist": "rules the deepest pit and comes up only to drag new tenants down",
+  "personality": "wades in and brings the glaive round in a long burning arc",
+  "clothing_family": "armored",
+  "clothes": "black iron plate on the shoulders and arms, a black hide harness across the bare chest, a long armoured war-skirt, iron-shod hooves",
+  "details": "gold chains hung from the pauldrons, a gold warden's key at the belt",
+  "gear": "a great barbed glaive of black iron as long as he is tall, held in both hands",
+  "item": "haft: the glaive blade glows",
+  "colors": [
+   [
+    "wine",
+    "#5c1630"
+   ],
+   [
+    "plate black",
+    "#1e1e24"
+   ],
+   [
+    "chain gold",
+    "#d8b04a"
+   ]
+  ],
+  "signature": "a barbed glaive of black iron and the gold key to the ninth pit",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Drum imp",
+  "member": "imps",
+  "people": false,
+  "race": "imp",
+  "gender": "none",
+  "height_cm": 95,
+  "build": "small",
+  "body": "a small stocky imp, scarlet skin, small bat wings, goat legs with tiny hooves, a curling spade-tipped tail",
+  "face": "a round sharp face, two stubby curling horns, big slit gold eyes, a wide mouth of needle teeth",
+  "expression": "a spiteful, drumming glare",
+  "archetype_family": "hive mind",
+  "twist": "beats the march for the pit devils and beats it faster for every one that falls",
+  "personality": "squats behind the line and drums the devils on",
+  "clothing_family": "worn",
+  "clothes": "a tiny crimson drummer's jacket with gold braid, nothing else",
+  "details": "a gold braid cord across the chest, a notched drumstick",
+  "gear": "a small kettle drum strapped at its belly and two short bone drumsticks in its claws",
+  "item": "focus (drum) · casts from the drumhead",
+  "colors": [
+   [
+    "devil scarlet",
+    "#c41e2a"
+   ],
+   [
+    "braid gold",
+    "#d8b050"
+   ],
+   [
+    "drumhead cream",
+    "#e8dcc0"
+   ]
+  ],
+  "look": "A spiteful little imp beating a kettle drum",
+  "tone": "cute",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Fiddler at the Crossroads",
+  "member": "archdevils",
+  "people": true,
+  "race": "devil",
+  "gender": "man",
+  "height_cm": 230,
+  "build": "lean",
+  "body": "a tall lean build, long legs, long clever fingers, dusky crimson skin, a long spade-tipped tail",
+  "face": "a lean handsome face, two short black horns curving back, slit gold eyes, a black goatee, long black hair under a wide-brimmed hat",
+  "expression": "a sly, cruel grin",
+  "archetype_family": "mocking duelist",
+  "twist": "has never lost a fiddling contest, and has never once played fair",
+  "personality": "plays faster and faster, and the devils fight to the tune",
+  "clothing_family": "costume",
+  "clothes": "a long bottle-green coat with gold buttons, a rust-red waistcoat, a black string tie, black breeches, black boots, a wide-brimmed black hat",
+  "details": "a gold tooth, a rosin-dusted cuff, a crossroads token on a cord",
+  "gear": "a black fiddle strung with gold in his left hand and its bow in his right",
+  "item": "focus (fiddle) · casts from the fiddle",
+  "colors": [
+   [
+    "contract gold",
+    "#d4a838"
+   ],
+   [
+    "coat bottle green",
+    "#1e3a2a"
+   ],
+   [
+    "waistcoat rust",
+    "#a0482a"
+   ]
+  ],
+  "signature": "a black fiddle strung with gold, won at a crossroads",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Roman bound hedge-witch",
+  "member": "the bound",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "roman",
+  "skin": "fair",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build, a full bust, a narrow waist, full hips, fair skin",
+  "face": "a Roman face: fair skin, a straight high-bridged nose, dark brown eyes under strong brows, full lips, thick dark chestnut hair in coiled braids",
+  "expression": "a cold, covetous glare",
+  "archetype_family": "glutton for power",
+  "twist": "traded her own beauty to her mirror for its curses and has not looked into it since",
+  "personality": "holds up the mirror and turns a foe's own reflection against them",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long dark wine-red wool dress with a laced black bodice over it, a hooded black cloak, soft boots",
+  "details": "a gold chain at the throat with a contract seal, gold hoops in the ears",
+  "gear": "a small hand mirror in a gold frame, held up in her left hand",
+  "item": "focus (hand mirror) · casts from the glass",
+  "colors": [
+   [
+    "wine",
+    "#5c1630"
+   ],
+   [
+    "chestnut",
+    "#6a3a22"
+   ],
+   [
+    "cloak black",
+    "#1a1a1e"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Collector of Names",
+  "member": "archdevils",
+  "people": true,
+  "race": "devil",
+  "gender": "woman",
+  "height_cm": 226,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build, a full bust, a narrow waist, wide hips, deep crimson skin, a long spade-tipped tail",
+  "face": "a cruelly beautiful face, two curling black horns, slit gold eyes, dark lips, long black hair falling in waves",
+  "expression": "a cruel, gloating stare",
+  "archetype_family": "sadist",
+  "twist": "keeps every name she has taken in her mirror and makes them watch",
+  "personality": "raises the mirror and shows each foe their own death",
+  "clothing_family": "revealing",
+  "clothes": "a black silk gown with a boned bodice fully covering the bust, the skirt slit to mid-thigh over black fitted shorts, long black gloves, a rose velvet shawl",
+  "details": "a choker of tiny gold seals, gold rings on the horns",
+  "gear": "a long-handled gold mirror like a sceptre, held up in her right hand",
+  "item": "focus (mirror) · casts from the glass",
+  "colors": [
+   [
+    "wine",
+    "#5c1630"
+   ],
+   [
+    "shawl rose",
+    "#d87a8a"
+   ],
+   [
+    "mirror gold",
+    "#e0c060"
+   ]
+  ],
+  "signature": "a gold mirror holding every name she has taken",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Dragonkin oath-knight of the pit",
+  "member": "the bound",
+  "people": true,
+  "race": "dragonkin",
+  "gender": "man",
+  "height_cm": 194,
+  "build": "hunk",
+  "body": "a hunk build, broad shoulders, a strong scaled chest, black scales with a red sheen, a long scaled tail",
+  "face": "a scaled dragonkin face, black scales with a red sheen, two swept-back horns capped in gold, slit gold eyes, a long jaw",
+  "expression": "a hollow, unyielding glare",
+  "archetype_family": "hollow puppet",
+  "twist": "swore his line to a devil for one victory and has fought for it every day since",
+  "personality": "stands before the devils' casters and turns every blow on the shield",
+  "clothing_family": "armored",
+  "clothes": "steel plate armour trimmed in gold, a crimson tabard with a gold seal, a gold chain from the gorget to the belt, iron boots",
+  "details": "a gold contract seal on the chain, gold caps on the horns",
+  "gear": "a black heater shield stamped with a gold seal on his left arm and a longsword in his right hand",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "devil scarlet",
+    "#c41e2a"
+   ],
+   [
+    "plate steel",
+    "#9aa0aa"
+   ],
+   [
+    "scale black-red",
+    "#3a1a1a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Iron Contract",
+  "member": "archdevils",
+  "people": true,
+  "race": "devil",
+  "gender": "man",
+  "height_cm": 252,
+  "build": "hunk",
+  "body": "a towering hunk build, broad shoulders, a broad hard chest, deep crimson skin, a thick spade-tipped tail",
+  "face": "a hard noble face, two great black ram horns, slit gold eyes, a short black beard, black hair swept back",
+  "expression": "an imperious, iron contempt",
+  "archetype_family": "glutton for power",
+  "twist": "is the contract itself, walking, and every clause is a blow",
+  "personality": "plants the tower shield and hammers the mace down over it",
+  "clothing_family": "armored",
+  "clothes": "gunmetal plate armour chased with gold script-squiggles, an ivory half-cape, a gold seal on the breastplate, armoured boots",
+  "details": "gold squiggles of clauses etched over every plate, a gold seal on the breastplate",
+  "gear": "a great black tower shield shaped like a sealed scroll on his left arm and a gold flanged mace in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "contract gold",
+    "#d4a838"
+   ],
+   [
+    "plate gunmetal",
+    "#4a4e58"
+   ],
+   [
+    "half-cape ivory",
+    "#ece4d4"
+   ]
+  ],
+  "signature": "a tower shield shaped like a sealed scroll, every clause a blow",
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Hellcat keeper devil",
+  "member": "pit devils",
+  "people": true,
+  "race": "devil",
+  "gender": "woman",
+  "height_cm": 186,
+  "build": "curvy",
+  "body": "a curvy build, a full bust, round hips, dusky crimson skin, digitigrade goat legs with black hooves, a long spade-tipped tail",
+  "face": "a sly sharp face, two short black horns, slit gold eyes, dark lips, black hair cut in a bob",
+  "expression": "a savage, satisfied sneer",
+  "archetype_family": "savage",
+  "twist": "feeds her hellcat on whatever the squad leaves behind",
+  "personality": "cracks the whip, lets the cat go, and watches",
+  "clothing_family": "military",
+  "clothes": "a short sky-blue military jacket with gold frogging buttoned over a laced cream bodice, fitted black breeches cut for goat legs",
+  "details": "a gold whistle on a chain, claw marks on one forearm",
+  "gear": "a black whip in her right hand; at her side a black horned hellcat the size of a lynx",
+  "item": "companion (hellcat) + whip",
+  "colors": [
+   [
+    "devil scarlet",
+    "#c41e2a"
+   ],
+   [
+    "jacket sky",
+    "#5a7aa8"
+   ],
+   [
+    "bodice cream",
+    "#e8dcc0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Devils",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Goat Lord",
+  "member": "archdevils",
+  "people": true,
+  "race": "devil",
+  "gender": "man",
+  "height_cm": 246,
+  "build": "mature",
+  "body": "a tall mature build, broad shoulders, a strong frame, deep crimson skin, digitigrade goat legs with black hooves, a long spade-tipped tail",
+  "face": "a heavy-browed noble face, two great curling black horns, slit gold eyes, a long black goatee shot with silver, long black hair",
+  "expression": "an imperious, gloating stare",
+  "archetype_family": "glutton for power",
+  "twist": "was worshipped once as a goat and has never forgiven the world for stopping",
+  "personality": "lowers the cane, and the great goat charges",
+  "clothing_family": "costume",
+  "clothes": "a long black velvet coat with gold buttons over a deep purple waistcoat, a gold cravat pin, black breeches cut for goat legs",
+  "details": "gold rings on the horns, a gold goat-head cravat pin",
+  "gear": "a gold-headed black cane in his right hand; at his side a black goat as big as a bull with gold horns",
+  "item": "companion (black goat) + point (cane)",
+  "colors": [
+   [
+    "black silk",
+    "#18121c"
+   ],
+   [
+    "waistcoat purple",
+    "#5a2a7a"
+   ],
+   [
+    "horn gold",
+    "#e0b440"
+   ]
+  ],
+  "signature": "a black goat as big as a bull with horns of gold",
+  "change": ""
+ }
+]

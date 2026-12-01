@@ -1,0 +1,1298 @@
+[
+ {
+  "type": "Western Kingdom",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Pavise man-at-arms",
+  "member": "men-at-arms",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 186,
+  "build": "bara",
+  "body": "a bara build: a massive chest, thick shoulders and arms, a solid waist, fair skin",
+  "face": "a European face: fair skin, a high-bridged broken nose, deep-set hazel eyes, a heavy jaw with a short chestnut beard, chestnut hair cropped under a steel kettle hat",
+  "expression": "a sadistic, heavy-lidded sneer over the pavise",
+  "archetype_family": "sadist",
+  "twist": "lets the enemy break on the pavise, then grinds the fallen under its iron foot",
+  "personality": "patient, heavy, enjoys the crunch",
+  "clothing_family": "uniform, plain",
+  "clothes": "a navy padded jack with gold lion buttons over mail sleeves, a steel kettle hat, navy hose, buckled leather boots",
+  "details": "a gold lion badge sewn on the chest, a dented steel gorget",
+  "gear": "a tall rectangular pavise painted navy with a gold lion held before him on his left arm, a short steel-headed spear in his right hand",
+  "item": "shield + point",
+  "colors": [
+   [
+    "royal navy",
+    "#1f3a5f"
+   ],
+   [
+    "chestnut",
+    "#7a4a2a"
+   ],
+   [
+    "steel",
+    "#9aa0a8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "Dame Aveline of the Lion Gate",
+  "member": "knights of the court",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 218,
+  "build": "athletic",
+  "body": "a tall athletic build: broad strong shoulders, a firm bust, a hard waist, powerful legs, fair skin",
+  "face": "a European face: fair skin, a high-bridged nose, a strong jaw, deep-set steel-blue eyes, dark-gold hair cut short at the jaw",
+  "expression": "a cold, righteous glare",
+  "archetype_family": "zealot",
+  "twist": "swore to hold the castle's lion gate for the King and has never once let it open to a stranger",
+  "personality": "unbending, dutiful, deaf to bargains",
+  "clothing_family": "armored",
+  "clothes": "full gilded steel plate shaped to her body, a navy surcoat with a gold lion rampant, a gold-crested open helm, armoured boots",
+  "details": "a lion-head pauldron on the left shoulder, an ermine-trimmed half cape",
+  "gear": "a great gilded tower shield shaped like a castle gate with a gold lion on its face on her left arm, a steel war-spear in her right hand",
+  "item": "shield + point",
+  "colors": [
+   [
+    "lion gold",
+    "#d9b44a"
+   ],
+   [
+    "royal navy",
+    "#1f3a5f"
+   ],
+   [
+    "ermine white",
+    "#f2eee4"
+   ]
+  ],
+  "signature": "a tower shield shaped and gilded like the castle's lion gate, and a gold-crested helm",
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Greatsword man-at-arms",
+  "member": "men-at-arms",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "roman",
+  "skin": "fair",
+  "height_cm": 188,
+  "build": "bara",
+  "body": "a bara build: a huge chest and shoulders, thick arms, a heavy waist, fair skin",
+  "face": "a Roman face: fair skin, a strong aquiline nose, heavy brows, flat dark eyes, black hair cut short and close, clean-shaven",
+  "expression": "a blank, empty stare",
+  "archetype_family": "hollow puppet",
+  "twist": "was hired for his reach, drilled until he forgot the rest, and now swings when the sergeant points",
+  "personality": "mute, tireless, empty",
+  "clothing_family": "military",
+  "clothes": "a paned and puffed doublet in black and gold over a steel breastplate, a steel burgonet helm, striped puffed breeches, steel greaves, flat shoes",
+  "details": "a gold lion embroidered on each sleeve, a white feather in the helm",
+  "gear": "a two-handed greatsword as tall as he is, with a long ricasso and curled quillons, held upright in both hands",
+  "item": "blade: the greatsword",
+  "colors": [
+   [
+    "black",
+    "#1a1a1e"
+   ],
+   [
+    "lion gold",
+    "#d9b44a"
+   ],
+   [
+    "white feather",
+    "#f0f0ea"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "Sir Bertrand the Butcher of Tourneys",
+  "member": "knights of the court",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 232,
+  "build": "hunk",
+  "body": "a towering hunk build: broad shoulders, a deep chest, a narrow waist, powerful legs, fair skin",
+  "face": "a European face: fair skin, a high-bridged nose, a cleft chin, deep-set pale blue eyes, honey-brown hair in waves to the jaw, a neat short beard",
+  "expression": "a cruel, satisfied sneer",
+  "archetype_family": "sadist",
+  "twist": "has never lost a tourney, and never let a fallen opponent leave the lists on his feet",
+  "personality": "charming at court, cruel in the lists",
+  "clothing_family": "armored",
+  "clothes": "polished steel plate etched with gold vines, a crimson velvet tabard with a gold lion, a great crested helm carried open, armoured boots",
+  "details": "a lady's crimson sleeve tied to his arm, gold spurs on his heels",
+  "gear": "a great two-handed sword as tall as he is with a gold lion-head crossguard, held upright in both hands",
+  "item": "blade: the greatsword",
+  "colors": [
+   [
+    "crimson velvet",
+    "#8a1e2e"
+   ],
+   [
+    "polished steel",
+    "#b4b8be"
+   ],
+   [
+    "honey brown",
+    "#a07a3a"
+   ]
+  ],
+  "signature": "a lion-hilted greatsword and the crested tourney helm of a champion never beaten",
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Court hairpin assassin",
+  "member": "courtiers",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "european",
+  "skin": "pale",
+  "height_cm": 168,
+  "build": "slender",
+  "body": "a slender build: long limbs, a narrow waist, a small bust, pale porcelain skin",
+  "face": "a European face: pale porcelain skin, a fine high-bridged nose, deep-set green eyes, a beauty mark on one cheek, black hair piled high and pinned",
+  "expression": "a cold, calculating stare behind a polite face",
+  "archetype_family": "schemer",
+  "twist": "dances with the man she is paid to kill and leaves before the music ends",
+  "personality": "graceful, patient, never in a hurry",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a close-fitting gown of navy velvet with a gold-laced bodice and long tight sleeves, the skirt cut for movement over fitted navy breeches, soft slippers",
+  "details": "a black velvet ribbon at her throat, a small gold lion brooch",
+  "gear": "two long jewelled hairpin daggers, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "royal navy",
+    "#1f3a5f"
+   ],
+   [
+    "black",
+    "#1a1a20"
+   ],
+   [
+    "emerald",
+    "#2a7a4a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "Prince Lucan the Third Son",
+  "member": "courtiers",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 208,
+  "build": "slender",
+  "body": "a tall slender build: narrow shoulders, a lean chest, long elegant limbs, fair skin",
+  "face": "a European face: fair skin, a fine high-bridged nose, high cheekbones, deep-set grey eyes, auburn hair falling in loose waves to the shoulders, clean-shaven",
+  "expression": "a hungry, knowing smirk",
+  "archetype_family": "glutton for power",
+  "twist": "the King's third son, two brothers short of the throne and working on it",
+  "personality": "smooth, idle-seeming, quick as a snake when it matters",
+  "clothing_family": "costume",
+  "clothes": "a short crimson velvet doublet paned with gold silk, a short ermine-lined cape, fitted crimson hose, soft knee-high boots",
+  "details": "a thin gold circlet, a ring on every finger",
+  "gear": "two slim gilded smallswords, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "crimson velvet",
+    "#8a1e2e"
+   ],
+   [
+    "lion gold",
+    "#d9b44a"
+   ],
+   [
+    "auburn",
+    "#8a3a1e"
+   ]
+  ],
+  "signature": "a prince's gold circlet and a pair of gilded smallswords from the royal armoury",
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Tourney knight",
+  "member": "knights of the court",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 186,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest, a narrow waist, strong legs, fair skin",
+  "face": "a European face: fair skin, a straight high-bridged nose, a square jaw, bright blue eyes, dark-gold hair swept back, clean-shaven",
+  "expression": "a mocking, arrogant smirk",
+  "archetype_family": "mocking duelist",
+  "twist": "salutes every foe with his sword, then laughs at how they fall",
+  "personality": "vain, quick, loves an audience",
+  "clothing_family": "armored",
+  "clothes": "a steel breastplate over a quartered sky-blue-and-white arming doublet, steel vambraces and tassets, fitted hose, steel sabatons",
+  "details": "a gold lion on the breastplate, a plum-red plume on the helm at his hip",
+  "gear": "a plain steel longsword in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "ermine white",
+    "#f2eee4"
+   ],
+   [
+    "sky blue",
+    "#6a9ad0"
+   ],
+   [
+    "plum",
+    "#5a2a4a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "Lady Isolde of the Black Rose",
+  "member": "knights of the court",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "roman",
+  "skin": "fair",
+  "height_cm": 218,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, rounded hips, long strong legs, fair skin",
+  "face": "a Roman face: fair skin, a straight aquiline nose, full lips, cool deep-set grey eyes, black hair in a braided crown",
+  "expression": "a cold, cruel stare down the blade",
+  "archetype_family": "sadist",
+  "twist": "pins a black rose to the breast of every knight she leaves crippled",
+  "personality": "elegant, slow, lingering",
+  "clothing_family": "armored",
+  "clothes": "black-enamelled plate shaped to her curves, a crimson velvet surcoat to mid-thigh over black fitted breeches, black armoured boots",
+  "details": "a black silk rose pinned at her throat, gold vine etching on the plate",
+  "gear": "a long estoc, a thrusting sword with a narrow diamond blade and a gold guard, in her right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "black",
+    "#1a1a1e"
+   ],
+   [
+    "crimson velvet",
+    "#8a1e2e"
+   ],
+   [
+    "gold",
+    "#c8a040"
+   ]
+  ],
+  "signature": "black-enamelled plate etched in gold and the black-rose estoc of the court champion",
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Yeoman longbowman",
+  "member": "men-at-arms",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 188,
+  "build": "bara",
+  "body": "a bara build: a massive chest, a huge drawing arm and shoulder, a solid waist, fair sun-browned skin",
+  "face": "a European face: fair sun-browned skin, a broad high-bridged nose, deep-set brown eyes, a thick chestnut beard, chestnut hair under a steel cap",
+  "expression": "a hard, brutal glare",
+  "archetype_family": "brute",
+  "twist": "draws a bow no other man in the shire can bend and boasts of the bones his arrows broke",
+  "personality": "proud of his strength, coarse, blunt",
+  "clothing_family": "uniform, plain",
+  "clothes": "a navy padded jack with a gold lion, a steel cap, loose brown breeches, leather boots, a leather bracer on the left forearm",
+  "details": "a bag of arrows in his belt, his two drawing fingers callused flat",
+  "gear": "a yew longbow taller than he is, a canvas bag of white-fletched arrows at his hip",
+  "item": "launcher (longbow)",
+  "colors": [
+   [
+    "royal navy",
+    "#1f3a5f"
+   ],
+   [
+    "yew",
+    "#a0682e"
+   ],
+   [
+    "white fletch",
+    "#ecece4"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The King's Huntress",
+  "member": "royal huntsmen",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 220,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a narrow waist, wide hips, long strong legs, fair skin",
+  "face": "a European face: fair skin, a high-bridged nose, full lips, deep-set hazel eyes, auburn hair in a long braid over one shoulder",
+  "expression": "a mocking, narrow-eyed sight along the arrow",
+  "archetype_family": "mocking duelist",
+  "twist": "hunts men in the royal forest for the court's sport and calls her shot before she looses",
+  "personality": "playful with prey, exact, boastful",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted forest-green hunting coat with gold buttons to mid-thigh, a laced leather bodice, fitted buckskin breeches, tall green boots, a feathered cap",
+  "details": "a gold hunting horn at her hip, a lion badge on the cap",
+  "gear": "a great longbow of yew painted navy and gold, taller than she is, a gold-trimmed back quiver of white-fletched arrows",
+  "item": "launcher (longbow)",
+  "colors": [
+   [
+    "forest green",
+    "#2a5a3a"
+   ],
+   [
+    "lion gold",
+    "#d9b44a"
+   ],
+   [
+    "auburn",
+    "#8a3a1e"
+   ]
+  ],
+  "signature": "the royal longbow painted navy and gold, that only the King's own huntress may draw",
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Stonebow sergeant",
+  "member": "men-at-arms",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 180,
+  "build": "lean",
+  "body": "a lean build: wiry shoulders, a flat hard chest, long sinewy arms, fair skin",
+  "face": "a European face: fair skin, a sharp high-bridged nose, deep-set pale grey eyes, a thin black moustache, black hair cut short",
+  "expression": "a narrow, fanatic stare",
+  "archetype_family": "zealot",
+  "twist": "believes the King hears every shot fired in his name, and never wastes one",
+  "personality": "stiff, devout to the crown, quick to report",
+  "clothing_family": "uniform, body-hugging",
+  "clothes": "a fitted navy-and-gold quartered doublet, a steel gorget, fitted navy hose, short buckled boots, a flat navy cap",
+  "details": "a sergeant's gold cord on the shoulder, a pouch of lead balls",
+  "gear": "a stonebow, a light steel crossbow that shoots lead balls, held at the ready",
+  "item": "launcher (stonebow)",
+  "colors": [
+   [
+    "royal navy",
+    "#1f3a5f"
+   ],
+   [
+    "lead grey",
+    "#6a6e74"
+   ],
+   [
+    "gold cord",
+    "#c8a040"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "Captain Roland Deadshot",
+  "member": "men-at-arms",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "roman",
+  "skin": "fair",
+  "height_cm": 218,
+  "build": "mature",
+  "body": "a tall mature build: broad bony shoulders, a lean chest, long arms, fair weathered skin",
+  "face": "a Roman face: fair weathered skin, a strong hooked nose, deep lines round cold dark eyes, a grey-shot black beard cut close, grey-shot black hair",
+  "expression": "a cold, unblinking aim",
+  "archetype_family": "cold killer",
+  "twist": "keeps one ball in his pocket for the officer who gives the order to retreat",
+  "personality": "quiet, efficient, utterly without pity",
+  "clothing_family": "military",
+  "clothes": "a long navy officer's coat with gold braid over a steel cuirass, a crimson sash, fitted breeches, tall black boots, a broad-brimmed hat with a gold band",
+  "details": "a powder flask of horn and gold, a scar through one eyebrow",
+  "gear": "a long double-barrelled wheel-lock arquebus inlaid with gold lions, held at the ready",
+  "item": "launcher (arquebus)",
+  "colors": [
+   [
+    "royal navy",
+    "#1f3a5f"
+   ],
+   [
+    "crimson sash",
+    "#a02a2a"
+   ],
+   [
+    "grey",
+    "#8a8c90"
+   ]
+  ],
+  "signature": "a double-barrelled wheel-lock inlaid with gold lions, the King's gift",
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Knife-throwing lady-in-waiting",
+  "member": "courtiers",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "roman",
+  "skin": "fair",
+  "height_cm": 170,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, fair skin",
+  "face": "a Roman face: fair skin, a straight nose, full lips, dark deep-set eyes under arched brows, dark chestnut hair in a netted snood",
+  "expression": "a cold, scheming look under lowered lashes",
+  "archetype_family": "schemer",
+  "twist": "carries the Queen's letters, and the knives that keep them unread",
+  "personality": "demure in company, ruthless alone",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted dove-grey gown with a square neckline that covers the bust, a crimson-laced bodice, long sleeves, a gold girdle, the skirt to the ankle, soft slippers",
+  "details": "a gold net over her hair, a lion signet on a chain",
+  "gear": "a baldric of slim steel throwing knives across her chest, one knife raised in her right hand",
+  "item": "thrown (knife)",
+  "colors": [
+   [
+    "dove grey",
+    "#a8a8b0"
+   ],
+   [
+    "crimson velvet",
+    "#8a1e2e"
+   ],
+   [
+    "dark chestnut",
+    "#5a3a28"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "Sir Gawen Lance-Breaker",
+  "member": "knights of the court",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 228,
+  "build": "hunk",
+  "body": "a towering hunk build: broad shoulders, a deep chest, a narrow waist, heavy arms, fair skin",
+  "face": "a European face: fair skin, a high-bridged nose, a square jaw, burning deep-set blue eyes, dark-gold hair to the collar, a short beard",
+  "expression": "a fanatic, wrathful glare",
+  "archetype_family": "fanatic",
+  "twist": "swore never to lose a joust again and now hurls the lances he no longer has a horse to carry",
+  "personality": "furious, devoted to the vow, reckless",
+  "clothing_family": "armored",
+  "clothes": "steel plate with gold edges, a scarlet-and-white striped surcoat, an open-faced helm with a gold lion crest, armoured boots",
+  "details": "splinters of broken lances bound to his belt as trophies",
+  "gear": "a bundle of short heavy lances painted navy and gold in a quiver on his back, one raised in his right hand to throw",
+  "item": "thrown (short lance)",
+  "colors": [
+   [
+    "polished steel",
+    "#b4b8be"
+   ],
+   [
+    "scarlet",
+    "#c02a2a"
+   ],
+   [
+    "white",
+    "#f0f0ea"
+   ]
+  ],
+  "signature": "a gold lion crest on his helm and a quiver of tourney lances cut short for throwing",
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Court fire-alchemist",
+  "member": "court mages",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 180,
+  "build": "mature",
+  "body": "a mature build: narrow shoulders, a soft chest, long thin arms, fair pale skin",
+  "face": "a European face: fair pale skin, a long high-bridged nose, deep-set watery blue eyes, a pointed grey-brown beard, thinning grey-brown hair under a velvet cap",
+  "expression": "a haughty, domineering glare",
+  "archetype_family": "tyrant",
+  "twist": "rules the castle's laboratory like a kingdom and burns any assistant who spills",
+  "personality": "pompous, demanding, quick to punish",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long crimson velvet robe trimmed with brown fur, a leather apron over it, a velvet cap, soft shoes",
+  "details": "scorched fingertips, a gold chain of office",
+  "gear": "a brass-bound case of round glass grenades at his hip, one grenade held up in his right hand",
+  "item": "thrown (glass grenade)",
+  "colors": [
+   [
+    "crimson velvet",
+    "#8a1e2e"
+   ],
+   [
+    "brown fur",
+    "#6a4a30"
+   ],
+   [
+    "brass",
+    "#b8903a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "Mistress Corvina, Royal Alchemist",
+  "member": "court mages",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "european",
+  "skin": "pale",
+  "height_cm": 212,
+  "build": "slender",
+  "body": "a tall slender build: long limbs, a narrow waist, a small bust, pale skin",
+  "face": "a European face: pale skin, a sharp high-bridged nose, deep-set amber-hazel eyes, thin arched brows, black hair in a sleek knot pinned with a gold needle",
+  "expression": "a mocking, cruel smile",
+  "archetype_family": "mocking duelist",
+  "twist": "bets the court on how long each victim will dance after her bomb lands",
+  "personality": "witty, cold, never raises her voice",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted black velvet gown with a high lace collar and a gold-laced bodice, long tight sleeves, black gloves, a gold girdle hung with small vials",
+  "details": "gold spectacles pushed up in her hair, a lion signet ring",
+  "gear": "a velvet-lined gold coffer of gold-capped glass bombs open on her left arm, one bomb raised in her right hand",
+  "item": "thrown (glass bomb)",
+  "colors": [
+   [
+    "black",
+    "#1a1a1e"
+   ],
+   [
+    "lion gold",
+    "#d9b44a"
+   ],
+   [
+    "amber",
+    "#c07a2a"
+   ]
+  ],
+  "signature": "the royal coffer of gold-capped bombs, carried open like a jewel box",
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Card-reading courtesan",
+  "member": "court mages",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "roman",
+  "skin": "fair",
+  "height_cm": 172,
+  "build": "voluptuous",
+  "body": "a voluptuous build: a large bust, a soft waist, wide hips, full thighs, fair skin",
+  "face": "a Roman face: fair skin, a straight nose, full red lips, heavy-lidded dark eyes, glossy black hair in loose curls",
+  "expression": "a cold, appraising stare",
+  "archetype_family": "cold killer",
+  "twist": "reads a man's death in her painted cards and then arranges it",
+  "personality": "languid, precise, unmoved",
+  "clothing_family": "revealing",
+  "clothes": "a low-cut crimson silk gown that still covers the bust, a laced black bodice, a skirt slit to mid-thigh over fitted black silk shorts, black lace gloves",
+  "details": "a black velvet choker with a gold lion, a jewelled hair comb",
+  "gear": "a fan of large painted cards held up in her right hand",
+  "item": "focus (cards) · casts from the fanned cards",
+  "colors": [
+   [
+    "crimson velvet",
+    "#8a1e2e"
+   ],
+   [
+    "black lace",
+    "#1c1a1e"
+   ],
+   [
+    "ivory",
+    "#ece4d4"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "Master Orsino of the Gilded Deck",
+  "member": "court mages",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "roman",
+  "skin": "fair",
+  "height_cm": 214,
+  "build": "lean",
+  "body": "a tall lean build: narrow shoulders, a flat chest, long fine hands, fair skin",
+  "face": "a Roman face: fair skin, a long aquiline nose, high cheekbones, heavy-lidded dark eyes, a thin black moustache and pointed beard, black hair oiled back",
+  "expression": "a scheming, contemptuous look",
+  "archetype_family": "schemer",
+  "twist": "deals the King his fortune every morning and has never dealt him the truth",
+  "personality": "silken, flattering, poisonous",
+  "clothing_family": "costume",
+  "clothes": "a long navy velvet gown-coat embroidered with gold stars, a stiff lace ruff, fitted black hose, soft black shoes",
+  "details": "gold rings on every finger, a gold earring",
+  "gear": "a gold-edged card in each hand, a jewelled card case at his belt",
+  "item": "focus (cards) · casts from the gold cards",
+  "colors": [
+   [
+    "royal navy",
+    "#1f3a5f"
+   ],
+   [
+    "star gold",
+    "#e0c060"
+   ],
+   [
+    "black",
+    "#1a1a20"
+   ]
+  ],
+  "signature": "the Gilded Deck, gold-edged cards that only the King's card-reader may touch",
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Hourglass magister",
+  "member": "court mages",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 182,
+  "build": "slender",
+  "body": "a slender build: narrow shoulders, a slim chest, long legs, fair skin",
+  "face": "a European face: fair skin, a thin high-bridged nose, deep-set pale blue eyes behind round spectacles, clean-shaven, honey-brown hair to the jaw",
+  "expression": "a sadistic, clinical stare",
+  "archetype_family": "sadist",
+  "twist": "times how long each man takes to fall and writes it down",
+  "personality": "precise, curious, delighted by suffering",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long navy scholar's gown with wide teal-lined sleeves, a square black cap, a belt with a gold buckle, soft shoes",
+  "details": "an ink-stained hand, a small notebook on a cord",
+  "gear": "a tall staff of black wood topped by a large gilt hourglass",
+  "item": "focus (staff) · casts from the hourglass",
+  "colors": [
+   [
+    "royal navy",
+    "#1f3a5f"
+   ],
+   [
+    "teal",
+    "#2a6a6a"
+   ],
+   [
+    "honey brown",
+    "#a07a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Lord High Magister",
+  "member": "court mages",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 224,
+  "build": "mature",
+  "body": "a tall mature build: broad shoulders, a full chest, a thick waist, fair skin",
+  "face": "a European face: fair skin, a heavy high-bridged nose, deep-set cold blue eyes under bushy brows, a long silver-and-chestnut beard, long silver-chestnut hair",
+  "expression": "a wrathful, imperious stare",
+  "archetype_family": "schemer",
+  "twist": "has outlived three kings by advising each one into an early grave",
+  "personality": "grand, patient, ravenous for power",
+  "clothing_family": "costume",
+  "clothes": "a long ermine-trimmed robe of deep violet velvet sewn with gold stars, a high collar, a heavy gold chain of office, velvet slippers",
+  "details": "a gold crown-shaped cap, sapphire rings",
+  "gear": "a long gold sceptre topped by a sapphire orb as big as a fist",
+  "item": "focus (sceptre) · casts from the sapphire orb",
+  "colors": [
+   [
+    "deep violet",
+    "#4a2a6a"
+   ],
+   [
+    "ermine white",
+    "#f2eee4"
+   ],
+   [
+    "gold",
+    "#d0a840"
+   ]
+  ],
+  "signature": "the sapphire sceptre of the realm and the ermine robe of the High Magister",
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Signet-ring mage",
+  "member": "court mages",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "roman",
+  "skin": "fair",
+  "height_cm": 182,
+  "build": "lean",
+  "body": "a lean build: wiry shoulders, a flat chest, long arms, fair skin",
+  "face": "a Roman face: fair skin, a strong aquiline nose, thin lips, deep-set black eyes, short curled black hair, clean-shaven",
+  "expression": "a domineering, contemptuous stare",
+  "archetype_family": "tyrant",
+  "twist": "a minor lord who seals a death warrant with a point of his ring",
+  "personality": "petty, proud, cruel to inferiors",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted black doublet with gold buttons, a short navy cape on one shoulder, fitted black hose, short black boots",
+  "details": "a lace collar, a gold lion signet ring on his pointing finger",
+  "gear": "a heavy gold signet ring set with a sapphire on his right forefinger, the hand pointed like a blade",
+  "item": "focus (ring) · casts from the signet ring",
+  "colors": [
+   [
+    "black",
+    "#1a1a1e"
+   ],
+   [
+    "royal navy",
+    "#1f3a5f"
+   ],
+   [
+    "sapphire",
+    "#2a5ab0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "Countess Amaranthe",
+  "member": "court mages",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 212,
+  "build": "slender",
+  "body": "a tall slender build: long limbs, a narrow waist, a small bust, fair skin",
+  "face": "a European face: fair skin, a fine high-bridged nose, high cheekbones, deep-set violet-grey eyes, honey-gold hair in long ringlets",
+  "expression": "a mocking, contemptuous sneer",
+  "archetype_family": "mocking duelist",
+  "twist": "duels with a wand as other nobles duel with swords, and calls the hits aloud",
+  "personality": "arch, playful, merciless",
+  "clothing_family": "costume",
+  "clothes": "a pale gold satin gown with a stiff navy bodice and puffed sleeves, a lace ruff, a gold girdle, the skirt to the floor, satin slippers",
+  "details": "a sapphire pendant, a tiny gold lion at each ear",
+  "gear": "a long silver wand as thin as a rapier, tipped with a sapphire, held out like a duellist's blade",
+  "item": "focus (wand) · casts from the sapphire tip",
+  "colors": [
+   [
+    "pale gold",
+    "#e0c880"
+   ],
+   [
+    "royal navy",
+    "#1f3a5f"
+   ],
+   [
+    "silver",
+    "#c0c4c8"
+   ]
+  ],
+  "signature": "a duelling wand of silver as long as a rapier, and a sapphire pendant as big as an egg",
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Sapphire-blade knight",
+  "member": "knights of the court",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 176,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, strong legs, fair skin",
+  "face": "a European face: fair skin, a high-bridged nose, deep-set blue eyes, a determined mouth, chestnut hair tied in a high tail",
+  "expression": "a proud, hungry glare",
+  "archetype_family": "glutton for power",
+  "twist": "paid a court mage to bind a spell into her sword and means to earn a lordship with it",
+  "personality": "ambitious, bold, impatient",
+  "clothing_family": "armored",
+  "clothes": "a steel breastplate shaped to her bust over a navy arming doublet, steel pauldrons and vambraces, a short navy skirt over fitted navy breeches, steel greaves",
+  "details": "a gold lion on the breastplate, a sapphire set in the sword pommel",
+  "gear": "a longsword with a blued steel blade and a sapphire pommel in her right hand",
+  "item": "blade: the blued blade glows sapphire",
+  "colors": [
+   [
+    "royal navy",
+    "#1f3a5f"
+   ],
+   [
+    "blued steel",
+    "#4a5a7a"
+   ],
+   [
+    "chestnut",
+    "#7a4a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "Sir Percival of the Blue Flame",
+  "member": "knights of the court",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 226,
+  "build": "hunk",
+  "body": "a towering hunk build: broad shoulders, a deep chest, a narrow waist, fair skin",
+  "face": "a European face: fair skin, a high-bridged nose, a strong jaw, deep-set pale eyes, long dark-gold hair, a short dark-gold beard",
+  "expression": "a cold, scheming stare",
+  "archetype_family": "schemer",
+  "twist": "burned his own order's chapter house to become its last and only master",
+  "personality": "courteous, measured, utterly faithless",
+  "clothing_family": "armored",
+  "clothes": "blued steel plate etched with gold flames, a long oxblood surcoat, a gold lion crest on the open helm, armoured boots",
+  "details": "a gold chain of knighthood, a burn scar on one hand",
+  "gear": "a long hand-and-a-half sword with a blued steel blade etched with gold, held in both hands",
+  "item": "blade: the etched blade glows sapphire",
+  "colors": [
+   [
+    "blued steel",
+    "#3a4a6a"
+   ],
+   [
+    "lion gold",
+    "#d9b44a"
+   ],
+   [
+    "oxblood",
+    "#5a1a1a"
+   ]
+  ],
+  "signature": "blued plate etched with gold flames and the gold lion crest of a master of the order",
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Trumpet herald",
+  "member": "men-at-arms",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 182,
+  "build": "musclegut",
+  "body": "a musclegut build: a thick chest, heavy arms, a round hard belly, fair ruddy skin",
+  "face": "a European face: fair ruddy skin, a broad high-bridged nose, small deep-set brown eyes, full cheeks, a chestnut moustache, short chestnut hair",
+  "expression": "a scheming, contemptuous look",
+  "archetype_family": "schemer",
+  "twist": "sounds the King's call and pockets whatever the dead carry",
+  "personality": "pompous in the open, greedy in the shadows",
+  "clothing_family": "costume",
+  "clothes": "a navy-and-gold quartered herald's tabard with a gold lion over a padded doublet, fitted scarlet hose, a flat velvet cap, buckled shoes",
+  "details": "a gold chain, a purse heavy with coins",
+  "gear": "a long straight brass trumpet hung with a navy banner of a gold lion, held in both hands",
+  "item": "focus (trumpet) · casts from the trumpet's mouth",
+  "colors": [
+   [
+    "royal navy",
+    "#1f3a5f"
+   ],
+   [
+    "brass",
+    "#c09a40"
+   ],
+   [
+    "scarlet",
+    "#b02a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "Lady Herald Ysolde",
+  "member": "court mages",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 212,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a narrow waist, wide hips, fair skin",
+  "face": "a European face: fair skin, a high-bridged nose, a firm mouth, deep-set grey-green eyes, dark-gold hair in a long braid wound with gold ribbon",
+  "expression": "a righteous, imperious glare",
+  "archetype_family": "zealot",
+  "twist": "believes every note of the King's trumpet is a command from the crown itself, and obeys it to the death",
+  "personality": "grand, devout to the crown, merciless to rebels",
+  "clothing_family": "costume",
+  "clothes": "a long navy velvet gown with a gold lion embroidered on the bodice, a cape of rose-pink silk lined with ermine, long sleeves, the skirt to the floor, gold slippers",
+  "details": "a tall gold circlet, a gold chain of office",
+  "gear": "a great gold trumpet as long as she is tall, hung with the royal banner of a gold lion on navy, held in both hands",
+  "item": "focus (trumpet) · casts from the trumpet's bell",
+  "colors": [
+   [
+    "royal navy",
+    "#1f3a5f"
+   ],
+   [
+    "rose pink",
+    "#d07a8a"
+   ],
+   [
+    "trumpet gold",
+    "#e0b840"
+   ]
+  ],
+  "signature": "the great gold trumpet of the royal herald with the King's own banner",
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Pomander poisoner",
+  "member": "courtiers",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "european",
+  "skin": "pale",
+  "height_cm": 168,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, pale skin",
+  "face": "a European face: pale skin, a fine high-bridged nose, deep-set dark eyes, red lips, auburn hair coiled under a jewelled gable hood",
+  "expression": "a hungry, greedy look under the lashes",
+  "archetype_family": "glutton for power",
+  "twist": "poisons her way up the court one dinner at a time",
+  "personality": "sweet-voiced, patient, insatiable",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted dark-green velvet gown with a square neckline over the bust, long tight sleeves, a gold girdle, the skirt to the floor",
+  "details": "a jewelled gable hood, a ring with a hidden compartment",
+  "gear": "a gold pomander, a pierced gold ball of poisoned perfume, on a long chain held up in her right hand",
+  "item": "focus (pomander) · casts from the gold ball",
+  "colors": [
+   [
+    "bottle green",
+    "#1e4a34"
+   ],
+   [
+    "lion gold",
+    "#d9b44a"
+   ],
+   [
+    "auburn",
+    "#8a3a1e"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Spindle Duchess",
+  "member": "court mages",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "roman",
+  "skin": "pale",
+  "height_cm": 208,
+  "build": "slender",
+  "body": "a tall slender build: long limbs, a narrow waist, a small bust, pale skin",
+  "face": "a Roman face: pale skin, a long aquiline nose, high cheekbones, deep-set black eyes, black hair streaked with silver under a tall jewelled headdress",
+  "expression": "a cold, deathly stare",
+  "archetype_family": "cold killer",
+  "twist": "spins a thread for each enemy of the crown and cuts it when she is done",
+  "personality": "silent, unhurried, final",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long black velvet gown buttoned to the throat, wide hanging sleeves lined with crimson, a black lace veil from the headdress",
+  "details": "a pair of silver scissors on a chain at her girdle",
+  "gear": "a long silver spindle in her right hand trailing a thread of black wool",
+  "item": "focus (spindle) · casts from the spindle",
+  "colors": [
+   [
+    "black",
+    "#1a1a1e"
+   ],
+   [
+    "crimson velvet",
+    "#8a1e2e"
+   ],
+   [
+    "silver",
+    "#c0c4c8"
+   ]
+  ],
+  "signature": "the silver spindle and the jewelled headdress of a duchess of the blood",
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Lion-shield knight",
+  "member": "knights of the court",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 188,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a deep chest, a narrow waist, strong legs, fair skin",
+  "face": "a European face: fair skin, a straight high-bridged nose, a square jaw, deep-set hazel eyes, short honey-brown hair, a trimmed beard",
+  "expression": "a domineering, contemptuous glare",
+  "archetype_family": "tyrant",
+  "twist": "holds his manor by the sword and expects the field to kneel as his peasants do",
+  "personality": "lordly, harsh, sure of his right",
+  "clothing_family": "armored",
+  "clothes": "steel plate over mail, a navy surcoat with a gold lion rampant, a steel bascinet with the visor raised, armoured boots",
+  "details": "a gold knight's belt, a lion-head pommel on his dagger",
+  "gear": "a navy heater shield with a gold lion on his left arm and a steel morning star in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "royal navy",
+    "#1f3a5f"
+   ],
+   [
+    "polished steel",
+    "#b4b8be"
+   ],
+   [
+    "honey",
+    "#b08840"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "Duke Godfrey the Lion's Paw",
+  "member": "knights of the court",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 232,
+  "build": "bara",
+  "body": "a giant bara build: a massive chest and shoulders, a thick waist, heavy arms, fair skin",
+  "face": "a European face: fair skin, a broad high-bridged nose, deep-set grey eyes, a heavy jaw with a full auburn beard, auburn hair to the shoulders",
+  "expression": "a triumphant, cruel sneer",
+  "archetype_family": "sadist",
+  "twist": "the King's cousin, who hangs captured rebels from his castle walls in their own colours",
+  "personality": "jovial at feasts, savage in war",
+  "clothing_family": "armored",
+  "clothes": "gilded plate over mail, a crimson velvet surcoat with a gold lion, a ducal coronet on an open helm, armoured boots",
+  "details": "an ermine mantle on his shoulders, a lion-paw clasp",
+  "gear": "a great gilded shield shaped like a lion's head on his left arm and a long gilded morning star in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "crimson velvet",
+    "#8a1e2e"
+   ],
+   [
+    "lion gold",
+    "#d9b44a"
+   ],
+   [
+    "ermine white",
+    "#f2eee4"
+   ]
+  ],
+  "signature": "a ducal coronet on his helm and a shield cast as a gilded lion's head",
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Leopard-keeper of the royal hunt",
+  "member": "royal huntsmen",
+  "people": true,
+  "race": "westerner",
+  "gender": "woman",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, long legs, fair skin",
+  "face": "a European face: fair skin, a high-bridged nose, deep-set hazel eyes, a beauty mark by the mouth, chestnut hair in a long braid",
+  "expression": "a hungry, predatory stare",
+  "archetype_family": "glutton for power",
+  "twist": "keeps the King's hunting leopard and lets it hunt whoever she wants out of the way",
+  "personality": "ambitious, cool, possessive of the cat",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted navy hunting coat to mid-thigh with gold frogging, fitted buckskin breeches, tall brown boots, a leather glove on the left hand",
+  "details": "a gold lion badge, a leopard-tooth earring",
+  "gear": "a short boar-spear in her right hand; at her side a lean spotted hunting leopard on a jewelled leash",
+  "item": "companion (hunting leopard) + point",
+  "colors": [
+   [
+    "royal navy",
+    "#1f3a5f"
+   ],
+   [
+    "buckskin",
+    "#c8a878"
+   ],
+   [
+    "leopard gold",
+    "#d0a050"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Western Kingdom",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "Master of the Royal Hunt",
+  "member": "royal huntsmen",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 226,
+  "build": "bear",
+  "body": "a towering bear build: a huge barrel chest and belly, thick arms, heavy legs, fair skin",
+  "face": "a European face: fair weathered skin, a broad high-bridged nose, small deep-set brown eyes, a huge chestnut beard, chestnut hair under a fur hat",
+  "expression": "a cold, merciless stare",
+  "archetype_family": "cold killer",
+  "twist": "has run down every kind of game in the realm and now hunts men because they are harder",
+  "personality": "slow-spoken, patient, without mercy",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long forest-green hunting coat with brown fur at the collar, a wide leather belt, heavy breeches, tall boots, a fur hat",
+  "details": "a gold hunting horn, a necklace of boar tusks",
+  "gear": "a long boar-spear with a crossbar in his right hand; standing at his side a black aurochs bull as tall as his hip, standing close, its horns tipped with gold",
+  "item": "companion (aurochs) + point",
+  "colors": [
+   [
+    "forest green",
+    "#2a5a3a"
+   ],
+   [
+    "aurochs black",
+    "#22201e"
+   ],
+   [
+    "lion gold",
+    "#d9b44a"
+   ]
+  ],
+  "signature": "the King's black aurochs bull with gold-tipped horns, the beast no common could hold",
+  "change": ""
+ }
+]

@@ -1,0 +1,670 @@
+[
+ {
+  "name": "Coffin-lid shambler",
+  "rank": "normal",
+  "archetype": "Guardian",
+  "held": [
+   "coffin lid",
+   "spade"
+  ],
+  "poses": {
+   "idle": "bare grey feet planted apart, the coffin lid held upright before it in its left hand, the spade low in its right, the milky eyes fixed right",
+   "hurt": "rocked back on its heels, the coffin lid knocked aside, the spade flung out wide, a strip of burial shirt torn away, the jaw hanging slack",
+   "cry": "feet planted wide, the coffin lid stamped down before it, the spade raised to head height in its right fist, the jaw gaping in a groan",
+   "kneel": "down on one knee, the coffin lid planted upright before it like a wall, the spade braced on the ground, the head lolling, eyes still fixed right",
+   "windup": "feet planted, the coffin lid held before its chest, the spade drawn back upright beside its right ear, the head lowered behind the lid",
+   "attack": "a heavy plodding step to the right, the coffin lid shoved forward, the spade chopped down over its edge at full reach",
+   "corpse": "collapsed dead on its back under the coffin lid, the grey arms limp at its sides, the milky eyes blank, the spade fallen beside it",
+   "castWindup": "feet planted wide, the coffin lid gripped in both hands before its chest by the iron handles, the spade hooked through its belt, leaning in",
+   "cast": "a lurching step to the right, the coffin lid rammed out at full reach in both hands like a door, the spade swinging at its belt"
+  }
+ },
+ {
+  "name": "The Bloated Gate",
+  "rank": "boss",
+  "archetype": "Guardian",
+  "held": [],
+  "poses": {
+   "idle": "stubby legs planted wide, the vast iron-hooped belly turned to the right like a wall, both grey fists hanging low at its sides, the small head lolling",
+   "hurt": "rocked back on its stubby legs, the hooped belly shuddering, one rot-sac split on the flank, both fists thrown up, the mouth gaping",
+   "cry": "stubby legs planted wide, both grey fists raised to head height and beaten on the iron hoops, the wide mouth open in a bellow",
+   "kneel": "sagged down on its haunches, the hooped belly resting on the ground before it, both fists braced at its sides, the white eyes on the right",
+   "windup": "stubby legs planted, the body twisted a little, the right fist drawn back across the top of the belly, the head sunk low",
+   "attack": "a ponderous step to the right, the hooped belly shoved forward, the right fist swung round at full reach in a slow crushing hook",
+   "corpse": "toppled dead in a vast slumped heap where it stood, the belly sagging, the iron hoops loose, the arms limp, the white eyes blank",
+   "castWindup": "stubby legs braced wide, both arms spread out at its sides, the belly drawn in, the head pulled down into the shoulders",
+   "cast": "a heavy lurch to the right on its stubby legs, the iron-hooped belly thrown forward at full reach like a battering ram, the arms flung wide"
+  },
+  "splash": {
+   "expression": "a vast, mindless hunger, the small white eyes fixed on the viewer over the swollen cheeks",
+   "pose": "stubby legs planted wide across the whole panel, the iron-hooped belly filling the way, both grey fists raised, the small head thrust down toward the viewer"
+  }
+ },
+ {
+  "name": "Anvil-chain bloat",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [
+   "anvil"
+  ],
+  "poses": {
+   "idle": "bare feet planted wide, the anvil hanging on its short chain from both fists before its knees, the heavy belly sagging, the one white eye fixed right",
+   "hurt": "rocked back on its heels, the anvil swinging loose on its chain, the hide apron torn, a rot-sac split on its flank, the mouth gaping",
+   "cry": "feet planted wide, the anvil hoisted to head height on its chain in both fists, the jowls shaking in a bellow toward the right",
+   "kneel": "down on one knee, the anvil resting on the ground beside it, the chain slack in both fists, the head sunk, the eye on the right",
+   "windup": "feet planted wide, the body twisted, the anvil drawn up on its chain across the chest to the left shoulder, ready to swing",
+   "attack": "a heavy step to the right, the anvil swung round on its chain at full reach in a wide low arc, the belly swaying with it",
+   "corpse": "fallen dead on its side in a slumped heap, the anvil lying on its chain beside it, the arms limp, the eye blank",
+   "castWindup": "feet planted wide, the anvil lifted before its belly in both fists, the chain wrapped twice round one forearm, the knees bent",
+   "cast": "a stamping step to the right, the anvil slammed down to the ground at full reach on its chain, the belly lurching after it"
+  }
+ },
+ {
+  "name": "The Mill Giant",
+  "rank": "boss",
+  "archetype": "Heavyweight",
+  "held": [
+   "mill-shaft"
+  ],
+  "poses": {
+   "idle": "bare feet planted wide, the mill-shaft held upright beside it in its right hand, the millstone resting on the ground, the long grey face turned right",
+   "hurt": "rocked back on its heels, the mill-shaft tilted, the miller's smock torn at the chest, fungus plates cracked on its back, the jaw hanging open",
+   "cry": "feet planted wide, the mill-shaft gripped upright in both fists, the millstone lifted off the ground, the jaw gaping in a long groan",
+   "kneel": "down on one knee, leaning on the mill-shaft planted upright beside it, the millstone on the ground, the milky eyes fixed right",
+   "windup": "feet planted wide, the mill-shaft hauled up across its chest in both hands, the millstone at its left side, the body twisted",
+   "attack": "a huge step to the right, the mill-shaft swung round level at full reach, the millstone sweeping through the air at its end",
+   "corpse": "fallen dead on its back, the mill-shaft across its legs, the millstone on the ground beside it, the arms limp, the eyes blank",
+   "castWindup": "feet planted wide, the mill-shaft raised upright before it in both hands, the millstone hanging at head height, ready to drop",
+   "cast": "a stamping step to the right, the mill-shaft brought straight down, the millstone grinding into the ground at full reach"
+  },
+  "splash": {
+   "expression": "a slow, colossal hunger, the milky eyes looking down on the viewer from a great height",
+   "pose": "a looming lean down toward the viewer, the mill-shaft planted beside it with the millstone on the ground, one huge grey hand reaching out, straw in its hair"
+  }
+ },
+ {
+  "name": "Ghoul",
+  "rank": "normal",
+  "archetype": "Rogue",
+  "held": [],
+  "poses": {
+   "idle": "a low crouch on its clawed feet, both long clawed hands spread low before it, the ears laid back, the white eyes fixed right",
+   "hurt": "flung back on its clawed feet, both claws thrown up, the loincloth torn at the hip, the needle teeth bared in a hiss",
+   "cry": "crouched on its clawed feet, both claws raised to head height and spread, the head thrust forward, the jaws wide in a shriek",
+   "kneel": "sagged down on its haunches, one clawed hand braced on the ground, the other claws raised, the white eyes still fixed right",
+   "windup": "coiled low in a deep crouch on its clawed feet, both claws drawn back across its chest, the haunches bunched to spring",
+   "attack": "a long leaping pounce to the right, the lean body stretched out flat, both claws raking forward at full reach",
+   "corpse": "sprawled dead on its side, the long limbs limp, the clawed hands curled, the jaws slack, the white eyes blank",
+   "castWindup": "dropped on all fours, the head low, the claws dug into the ground before it, the lean back arched, the eyes narrowed",
+   "cast": "a low running lunge to the right on all fours, then rearing up, one clawed hand slashing forward at full reach, the other low"
+  }
+ },
+ {
+  "name": "The Hook-Handed Glutton",
+  "rank": "boss",
+  "archetype": "Rogue",
+  "held": [
+   "meat hook"
+  ],
+  "poses": {
+   "idle": "long clawed feet apart, the meat hooks hanging from both hands at its sides, the long jaw closed, the small white eyes fixed right",
+   "hurt": "rocked back on its left foot, the meat hooks flung wide, the butcher's coat torn open on one side, the jaw unhinged in a hiss",
+   "cry": "feet planted apart, both meat hooks raised to head height, the jaw unhinged down to the chest in a wet roar",
+   "kneel": "down on one knee, one meat hook dug into the ground to hold it up, the other held ready, the jaw hanging, glaring right",
+   "windup": "feet apart, the body turned side on, both meat hooks drawn back across its chest, crossed at the left shoulder, the jaw opening",
+   "attack": "a long gliding stride to the right, both meat hooks swung forward at full reach in two crossing hooking strokes, the jaw gaping",
+   "corpse": "collapsed dead in a long heap of black coat and grey limbs, the jaw slack, the meat hooks fallen from the limp hands, eyes blank",
+   "castWindup": "feet apart, one meat hook held forward low and one held back at the hip, the long arms bent, the jaw opening wide",
+   "cast": "a lunge to the right, the right meat hook hooked forward at full reach, the left drawing back toward its gaping jaw as if reeling in"
+  },
+  "splash": {
+   "expression": "a vast, gloating hunger, the jaw unhinged down to the chest, the small eyes fixed on the viewer",
+   "pose": "a low crouching crawl toward the viewer, both meat hooks reaching forward, the unhinged jaw gaping, the long black coat spread on the ground behind it"
+  }
+ },
+ {
+  "name": "Plague-town watchman",
+  "rank": "normal",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "falchion"
+  ],
+  "poses": {
+   "idle": "grey feet apart in cracked boots, the falchion held low in its right hand, the left arm hanging, the head bent at its angle, eyes fixed right",
+   "hurt": "rocked back on its left foot, the falchion flung wide, the padded jack torn open, the kettle hat knocked crooked, the jaw slack",
+   "cry": "feet planted apart, the falchion raised to head height, the left hand reaching right, the mouth gaping in a dry groan",
+   "kneel": "down on one knee, the falchion braced point-down on the ground, the kettle hat tilted forward, the milky eyes on the right",
+   "windup": "feet apart, the falchion drawn back upright beside its right ear, the left arm out, the bent head turned right",
+   "attack": "a stiff step to the right, the falchion chopped down and across at full reach in one heavy cut",
+   "corpse": "sprawled dead on its back, the kettle hat rolled aside, the falchion dropped from the limp hand, the milky eyes blank",
+   "castWindup": "feet apart, the falchion held across its body at the waist, the left hand on the flat of the blade, the head lowered",
+   "cast": "a stumbling lunge to the right, the falchion thrust straight out at full reach, the body leaning after it"
+  }
+ },
+ {
+  "name": "The Bog King",
+  "rank": "boss",
+  "archetype": "Balanced Fighter",
+  "held": [
+   "bronze sword"
+  ],
+  "poses": {
+   "idle": "dark bare feet apart, the bronze sword held low in its right hand, the peat-stained cloak hanging, the white eyes fixed right",
+   "hurt": "rocked back on its left foot, the bronze sword flung out, the wool cloak torn from the pin, the twisted cord pulled tight, the jaw open",
+   "cry": "feet planted apart, the bronze sword raised upright to head height, the left fist clenched before the torc, the jaw open in a dry roar",
+   "kneel": "down on one knee, the bronze sword planted point-down before it, both hands on the hilt, the dark head bowed, eyes fixed right",
+   "windup": "feet apart, the bronze sword drawn back upright beside its right shoulder, the left arm reaching out right",
+   "attack": "a long kingly stride to the right, the bronze sword swept round level at full reach in one wide cut",
+   "corpse": "lying dead on its back as if sunk in the bog, the arms limp at its sides, the bronze sword across its chest, the eyes blank",
+   "castWindup": "feet apart, the bronze sword held level before it at eye height in both hands, the point aimed right, the head lowered",
+   "cast": "a long lunge to the right, the bronze sword driven straight out at full reach, the cloak swinging behind"
+  },
+  "splash": {
+   "expression": "an ancient, kingly disdain, the dark leathery face lifted, the white eyes looking down on the viewer",
+   "pose": "standing tall with both hands stacked on the pommel of the bronze sword planted before it, the peat-stained cloak hanging from one shoulder, the torc gleaming"
+  }
+ },
+ {
+  "name": "Risen poacher",
+  "rank": "normal",
+  "archetype": "Sniper",
+  "held": [
+   "longbow"
+  ],
+  "poses": {
+   "idle": "feet apart in cracked boots, the longbow held upright in its left hand beside it, an arrow nocked and lowered, the hood turned right",
+   "hurt": "rocked back on its heels, the longbow flung out wide, the green hood torn back, the hanging rope swinging, the jaw slack",
+   "cry": "feet planted apart, the longbow raised upright to head height in its left fist, the right hand clawing right, the jaw open in a groan",
+   "kneel": "down on its right knee, the longbow held upright before it, an arrow nocked, the milky eyes narrowed right",
+   "windup": "feet apart, side on, the longbow held upright before it, the string drawn back to the cheek, the eyes narrowed",
+   "attack": "feet planted side on, the longbow held out level toward the right at full draw, the arrow loosed, the string arm back at its ear",
+   "corpse": "fallen dead on its side, the longbow beside it, the arrows spilled from the quiver, the limbs limp, the eyes blank",
+   "castWindup": "down on one knee, the longbow held upright, two arrows nocked together, the head tilted down the shaft",
+   "cast": "kneeling on one knee, the longbow aimed up toward the right, two arrows loosed at once, the string arm drawn back past the cheek"
+  }
+ },
+ {
+  "name": "The Antlered Ghoul",
+  "rank": "boss",
+  "archetype": "Sniper",
+  "held": [
+   "warbow"
+  ],
+  "poses": {
+   "idle": "crouched on its long clawed feet, the warbow held upright beside it in its left hand, the antlered head turned right, the white eyes fixed",
+   "hurt": "flung back on its clawed feet, the warbow swung wide, the deer-hide cloak torn, one antler tine knocked loose, the teeth bared",
+   "cry": "rearing up on its clawed feet, the warbow raised upright to head height, the antlered head thrown back in a shriek",
+   "kneel": "sagged down on its haunches, the warbow planted upright before it, the antlers lowered, the white eyes still on the right",
+   "windup": "feet apart, side on, the warbow upright before it, the string drawn back to the cheek with its claws, the antlers lowered",
+   "attack": "crouched low on its clawed feet, the warbow held level to the right at full draw, the long arrow loosed, the antlers tilted back",
+   "corpse": "sprawled dead on its side, the antlered head on the ground, the warbow fallen across its legs, the limbs limp, the eyes blank",
+   "castWindup": "squatting low on its clawed feet, the warbow held upright, the arrow pointed at the ground, sniffing the air, the head turning",
+   "cast": "springing up off its clawed feet, the warbow aimed high to the right, an arrow loosed in a long arc, the antlers thrown back"
+  },
+  "splash": {
+   "expression": "a cold, majestic hunter's stare, the antlered head lowered, the white eyes fixed on the viewer as on quarry",
+   "pose": "crouched low on its long legs, the warbow drawn and aimed past the viewer, the antlers spread wide above it, the deer-hide cloak hanging down its back"
+  }
+ },
+ {
+  "name": "Bloatling",
+  "rank": "normal",
+  "archetype": "Shooter",
+  "held": [],
+  "poses": {
+   "idle": "standing on its stubby legs, the round belly thrust out, the short arms at its sides, the cheeks puffed, the big milky eyes glaring right",
+   "hurt": "knocked back on its stubby legs, the belly wobbling, the short arms flung up, the cheeks deflating, the eyes squeezed shut",
+   "cry": "stubby legs planted, the short arms thrown up to head height, the cheeks puffed huge, the mouth wide in a gurgling squeal",
+   "kneel": "sagged down on its haunches, the round belly on the ground, one short arm braced, the cheeks half puffed, glaring right",
+   "windup": "stubby legs braced, leaning back, the cheeks swelling, the short arms pressed to its belly, the eyes narrowed right",
+   "attack": "rocking forward on its stubby legs, the head thrust out to the right, the mouth wide, a quick gob spat at full reach",
+   "corpse": "flat on its back in a small round heap, the stubby legs limp in the air, the belly deflated, the milky eyes blank",
+   "castWindup": "stubby legs braced, the short arms squeezing its own belly, the cheeks puffing out round, the eyes bulging",
+   "cast": "hopping forward on its stubby legs, the head jerked to the right, three quick gobs spat at full reach in a row"
+  }
+ },
+ {
+  "name": "The Plague Fountain",
+  "rank": "boss",
+  "archetype": "Shooter",
+  "held": [],
+  "poses": {
+   "idle": "stubby legs planted wide, the vast throat-sac hanging on its chest, the arms hanging, the wide mouth slack, the white eyes turned right",
+   "hurt": "rocked back on its stubby legs, the throat-sac jolted, the sackcloth smock torn, a rot-sac split, the arms flung up",
+   "cry": "stubby legs planted wide, both fists raised to head height, the throat-sac swelling, the well of a mouth open in a gurgling roar",
+   "kneel": "sagged down on its haunches, the throat-sac resting on its belly, the arms braced on the ground, the white eyes fixed right",
+   "windup": "stubby legs braced, the body rearing back, the throat-sac swelling huge, both hands pressed under it, the mouth shut",
+   "attack": "lurching forward on its stubby legs, the head thrown out to the right, the mouth gaping, gob after gob spat at full reach",
+   "corpse": "collapsed dead in a vast slumped heap where it stood, the throat-sac emptied flat, the well bucket on its chain, the eyes blank",
+   "castWindup": "stubby legs braced wide, both arms wrapped round its own belly, the throat-sac filling, the head tipped back",
+   "cast": "rocking forward on its stubby legs, the throat-sac squeezed, the mouth aimed high toward the right, a great gob arcing out"
+  },
+  "splash": {
+   "expression": "a vast, gurgling menace, the swollen face tipped toward the viewer, the white eyes half sunk",
+   "pose": "rearing back on its stubby legs, the vast throat-sac swelling, the mouth gaping toward the viewer, both arms spread wide, the well bucket swinging on its chain"
+  }
+ },
+ {
+  "name": "Hatchet dead",
+  "rank": "normal",
+  "archetype": "Thrower",
+  "held": [
+   "hatchet"
+  ],
+  "poses": {
+   "idle": "feet apart in wrapped boots, a hatchet held low in its right hand, the belt of hatchets at its waist, the mossy head turned right",
+   "hurt": "rocked back on its heels, the hatchet flung out, the wool tunic torn at the chest, the stitches pulled, the jaw slack",
+   "cry": "feet planted apart, the hatchet raised to head height in its right fist, the left hand reaching right, the jaw open in a groan",
+   "kneel": "down on one knee, the hatchet held ready across its thigh, the left hand on the belt of hatchets, the milky eyes on the right",
+   "windup": "feet apart, the left foot forward, the hatchet drawn back upright beside its right ear, the left arm pointing right",
+   "attack": "a stiff stride to the right, the right arm whipped forward at full reach, the hatchet just leaving the hand, spinning",
+   "corpse": "sprawled dead on its face, the belt of hatchets spilled, one hatchet beside the limp hand, the milky eyes blank",
+   "castWindup": "feet apart, a hatchet drawn from the belt in each hand, both held crossed before its chest, the head lowered",
+   "cast": "a lurching step to the right, both arms flung forward at full reach, a hatchet leaving each hand"
+  }
+ },
+ {
+  "name": "The Cleaver Ghoul",
+  "rank": "boss",
+  "archetype": "Thrower",
+  "held": [
+   "cleaver"
+  ],
+  "poses": {
+   "idle": "long clawed feet apart, a cleaver held low in its right hand, the belt of cleavers at its waist, the white eyes fixed right",
+   "hurt": "rocked back on its clawed feet, the cleaver flung wide, the butcher's apron torn at the side, the jaw split open in a hiss",
+   "cry": "crouched on its clawed feet, the cleaver raised to head height, the left claws spread, the jaw split wide in a shriek",
+   "kneel": "sagged down on one knee, the cleaver held ready by its face, the left hand on the ground, the jaw open, glaring right",
+   "windup": "feet apart, side on, the cleaver drawn back upright beside its right ear, the left arm pointing right, the haunches low",
+   "attack": "a long stride to the right, the right arm snapped forward at full reach, the cleaver just leaving the hand, spinning edge first",
+   "corpse": "sprawled dead on its back, the belt of cleavers spilled round it, one cleaver beside the limp hand, the eyes blank",
+   "castWindup": "crouched low on its clawed feet, a cleaver in each hand held crossed before its chest, the jaw opening",
+   "cast": "a spinning stride to the right on its clawed feet, both arms flung forward at full reach, a cleaver leaving each hand"
+  },
+  "splash": {
+   "expression": "a cold, gleeful hunger, the split jaw half open, the white eyes fixed on the viewer",
+   "pose": "a sideways twist toward the viewer, one cleaver raised beside its face ready to throw, the other held low, the apron swinging, the long clawed feet spread"
+  }
+ },
+ {
+  "name": "Slavic rot-brewer",
+  "rank": "normal",
+  "archetype": "Alchemist",
+  "held": [
+   "clay jar"
+  ],
+  "poses": {
+   "idle": "booted feet apart, a clay jar raised in her right hand, the left hand on the sash of jars, a cruel delighted sneer turned right",
+   "hurt": "stepping back on her left foot, the clay jar held up out of harm, the mossy shawl torn off one shoulder, the sleeve ripped, a sneer",
+   "cry": "feet planted apart, the clay jar raised to head height in her right fist, the left hand pointing right, a cruel shout",
+   "kneel": "down on her right knee, the clay jar held ready at her shoulder, the left hand on the ground, the skirt over her knees, sneering right",
+   "windup": "feet apart, the left foot forward, the clay jar drawn back upright beside her right ear, the left arm pointing right",
+   "attack": "a step to the right, the right arm flung forward at full reach, the clay jar just leaving her hand in a high lob",
+   "corpse": "sprawled dead on her side, the clay jar rolled from her limp hand, the sash of jars spilled, the braid across her face, the eyes blank",
+   "castWindup": "feet apart, a clay jar held in each hand before her chest, thumbing out the stoppers, a cruel sneer",
+   "cast": "a skipping step to the right, both arms swung forward at full reach, a clay jar leaving each hand"
+  }
+ },
+ {
+  "name": "The Rot-Sac Giant",
+  "rank": "boss",
+  "archetype": "Alchemist",
+  "held": [
+   "rot-sac"
+  ],
+  "poses": {
+   "idle": "bare feet planted wide, a ripe rot-sac held in its right hand, the others hanging from its body, the white eyes turned right",
+   "hurt": "rocked back on its heels, the rot-sac clutched to its chest, the sackcloth tunic torn, two rot-sacs split on the flank, the mouth gaping",
+   "cry": "feet planted wide, the rot-sac raised to head height in its right fist, the left fist beating its chest, the mouth open in a bellow",
+   "kneel": "down on one knee, the rot-sac held ready at its side, the left hand braced on the ground, the head sunk, eyes on the right",
+   "windup": "feet planted wide, the body twisted, the rot-sac drawn back upright beside its right ear, the left arm out toward the right",
+   "attack": "a heavy step to the right, the right arm heaved forward at full reach, the rot-sac just leaving the hand in a high lob",
+   "corpse": "toppled dead in a slumped heap where it stood, the rot-sacs flattened, one rot-sac rolled from its limp hand, the eyes blank",
+   "castWindup": "feet planted wide, the left hand plucking a rot-sac off its own flank, the right hand already holding a rot-sac, the head bowed",
+   "cast": "a lurching step to the right, both arms swung forward at full reach, a rot-sac leaving each hand"
+  },
+  "splash": {
+   "expression": "a vast, idle cruelty, the heavy head tilted, the white eyes on the viewer",
+   "pose": "a heavy wide stance, one ripe rot-sac raised high beside its head toward the viewer, the other hand plucking another from its flank, the rot-sacs hanging all over it"
+  }
+ },
+ {
+  "name": "European hand-of-glory caller",
+  "rank": "normal",
+  "archetype": "Hexer",
+  "held": [
+   "hand of glory"
+  ],
+  "poses": {
+   "idle": "feet apart in muddy boots, the hand of glory held out low in his left hand, the right hand at his side, a cold covetous stare to the right",
+   "hurt": "stepping back on his left foot, the hand of glory clutched to his chest, the long coat torn open at the chest, a cold snarl",
+   "cry": "feet planted apart, the hand of glory held up to head height, its fingers spread, the right hand pointing right, a hissed curse",
+   "kneel": "down on his right knee, the hand of glory held up before his face, the right hand braced on the ground, a cold glare right",
+   "windup": "feet apart, the hand of glory drawn in to his chest, the right hand cupped over its candle stubs, the eyes narrowed right",
+   "attack": "a step to the right, the hand of glory thrust out at full reach, its dried fingers spread toward the enemy, a cold stare",
+   "corpse": "sprawled dead on his back, the long coat spread, the hand of glory dropped from his limp fingers, the grey eyes blank",
+   "castWindup": "feet apart, the hand of glory held low, the right hand raised palm out beside his face, the lips moving, the eyes half shut",
+   "cast": "feet planted, the hand of glory at his chest, the right arm thrust out to the right at full reach, the palm open toward the enemy"
+  }
+ },
+ {
+  "name": "The Mould Crown",
+  "rank": "boss",
+  "archetype": "Hexer",
+  "held": [
+   "sceptre"
+  ],
+  "poses": {
+   "idle": "bare grey feet apart under the gown, the sceptre held upright in its right hand, the mould train spread on the ground, the head turned right",
+   "hurt": "rocked back on its heels, the sceptre tilted, the velvet gown torn at the chest, flakes of shelf fungus knocked from the crown",
+   "cry": "feet planted apart, the sceptre raised to head height, the left hand spread out right, the mouth opening in a dry hiss",
+   "kneel": "down on one knee, leaning on the sceptre planted upright beside it, the fungus crown tilted, the milky eyes fixed right",
+   "windup": "feet apart, the sceptre drawn back upright beside its right shoulder, the left arm reaching out right, the head lowered",
+   "attack": "a slow step to the right, the sceptre thrust out at full reach, the fungus at its tip pointed at the enemy",
+   "corpse": "collapsed dead in a heap of grey velvet, the fungus crown rolled aside, the sceptre beside the limp hand, the eyes blank",
+   "castWindup": "feet apart, the sceptre held level before it in both hands, the fungus crown bowed over it, the gown pooled round its feet",
+   "cast": "feet apart, the sceptre planted at its side, the left arm swept out to the right at full reach, the grey fingers spread"
+  },
+  "splash": {
+   "expression": "an ancient, smothering stillness, the mould-veiled face lifted, the milky eyes looking down on the viewer",
+   "pose": "seated upright as on a throne that is not there, the sceptre held out toward the viewer, the mould train spreading round its feet, the fungus crown towering"
+  }
+ },
+ {
+  "name": "Splitting bloat",
+  "rank": "normal",
+  "archetype": "Area Damage Wizard",
+  "held": [],
+  "poses": {
+   "idle": "bare feet planted wide, both hands resting on the stitched belly seam, the small head lolling, the white eyes turned right",
+   "hurt": "rocked back on its heels, both arms flung up, a few stitches of the seam snapped, a rot-sac split high on the chest",
+   "cry": "feet planted wide, both fists beaten on the swollen belly, the head thrown back, the mouth open in a gurgling bellow",
+   "kneel": "sagged down on its haunches, the belly resting on its knees, both hands holding the seam shut, the white eyes on the right",
+   "windup": "feet braced wide, both hands hooked into the stitched seam, the body hunched over the belly, the head sunk",
+   "attack": "lurching forward on its feet, both hands tearing the belly seam open toward the right at full reach, the body thrown forward",
+   "corpse": "toppled dead in a slumped heap, the belly seam split open and empty, the arms limp, the white eyes blank",
+   "castWindup": "feet planted wide, both arms wrapped round its swollen belly, squeezing, the seam straining, the head tipped back",
+   "cast": "a lurching step to the right, the split belly seam thrust out toward the enemy, both arms flung wide behind it"
+  }
+ },
+ {
+  "name": "The Lord of the Plague Pits",
+  "rank": "boss",
+  "archetype": "Area Damage Wizard",
+  "held": [
+   "staff"
+  ],
+  "poses": {
+   "idle": "sandalled feet apart, the staff held upright in his right hand, its rot-pots hanging, the left hand on his sash, an imperious sneer right",
+   "hurt": "rocked back on his left foot, the staff tilted, the brocade robe torn open on the chest, the rot-pots swinging, a snarl",
+   "cry": "feet planted wide, the staff thrust upright in his right fist, the left arm swept out right, the bearded mouth open in a roar",
+   "kneel": "down on his right knee, leaning on the staff planted upright beside him, the rot-pots clinking, glaring right",
+   "windup": "feet apart, the staff drawn back upright beside his right shoulder in both hands, the rot-pots swinging, the eyes narrowed",
+   "attack": "a heavy step to the right, the staff swung down and forward at full reach, the rot-pots flung out on their chains",
+   "corpse": "sprawled dead on his back, the brocade robe spread, the staff fallen across him, the rot-pots spilled, the eyes blank",
+   "castWindup": "feet planted wide, the staff held level before his belly in both hands, the rot-pots hanging below it, the head bowed",
+   "cast": "feet planted wide, the staff planted, the left arm thrust out to the right at full reach, the palm down over the enemy"
+  },
+  "splash": {
+   "expression": "an imperious, rotten contempt, the heavy-lidded eyes looking down the nose at the viewer",
+   "pose": "a broad planted stance, the staff held out across the panel's diagonal toward the viewer, the rot-pots swinging on their chains, the brocade robe falling open"
+  }
+ },
+ {
+  "name": "Elf fungus-staff caller",
+  "rank": "normal",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "staff"
+  ],
+  "poses": {
+   "idle": "feet together in soft boots, the staff held upright in her right hand, the fungus caps at its top by her head, a cold killing calm turned right",
+   "hurt": "stepping back on her left foot, the staff tilted, the half-cape torn at the shoulder, a sleeve ripped, a cold glare",
+   "cry": "feet planted apart, the staff held upright to head height, the left hand pointing right, a cold hiss",
+   "kneel": "down on her right knee, the staff held upright beside her, the left hand on the ground, the long hair forward, glaring right",
+   "windup": "feet apart, the staff drawn back upright beside her right shoulder, the left hand reaching toward the right",
+   "attack": "a step to the right, the staff thrust out at full reach, the fungus caps at its top aimed at one enemy",
+   "corpse": "sprawled dead on her side, the staff beside her, the dark hair spread, the arms limp, the green eyes blank",
+   "castWindup": "feet together, the staff held before her in both hands, the fungus caps at eye height, the head bowed, the eyes closed",
+   "cast": "feet apart, the staff planted, the left arm thrust out to the right at full reach, one finger pointing at one enemy"
+  }
+ },
+ {
+  "name": "The Grey Seer",
+  "rank": "boss",
+  "archetype": "Single Target Wizard",
+  "held": [
+   "staff"
+  ],
+  "poses": {
+   "idle": "bare grey feet apart under the robe, the staff held upright in its right hand, the blind face tilted, listening to the right",
+   "hurt": "rocked back on its heels, the staff tilted, the grave-cloth robe torn at the chest, the blind face jerked aside, hissing",
+   "cry": "feet planted apart, the staff thrust upright in its right fist, the blind face turned right, the needle teeth bared in a shriek",
+   "kneel": "down on one knee, leaning on the staff planted upright beside it, the blind face cocked to the right, listening",
+   "windup": "feet apart, the staff drawn back upright beside its right shoulder, the left claws reaching right, the head tilted",
+   "attack": "a long stride to the right, the staff thrust out at full reach, the great fungus cap aimed at one heartbeat",
+   "corpse": "collapsed dead in a heap of grey robe and long limbs, the staff fallen beside it, the blind eyes blank",
+   "castWindup": "feet apart, the staff held before its face in both hands, the blind head pressed to the shaft as if listening",
+   "cast": "feet apart, the staff at its side, the left arm thrust to the right at full reach, a long claw pointed at one enemy"
+  },
+  "splash": {
+   "expression": "a blind, knowing hunger, the pupil-less white eyes turned straight on the viewer as if hearing its heart",
+   "pose": "a slow lean forward toward the viewer, one long claw reaching out, the staff held upright in the other hand, the grave-cloth robe hanging from the gaunt frame"
+  }
+ },
+ {
+  "name": "Grave-spade dead",
+  "rank": "normal",
+  "archetype": "Frontline Mage",
+  "held": [
+   "grave spade"
+  ],
+  "poses": {
+   "idle": "bare feet apart, the grave spade held upright beside it in both hands, the blade on the ground, the milky eyes fixed right",
+   "hurt": "rocked back on its heels, the grave spade swung wide, the leather jerkin torn open, earth spilling off it, the jaw slack",
+   "cry": "feet planted wide, the grave spade raised upright to head height in both fists, the jaw gaping in a groan",
+   "kneel": "down on one knee, leaning on the grave spade planted upright beside it, the head sunk, the milky eyes on the right",
+   "windup": "feet planted, the grave spade drawn up across its chest to the left shoulder, the blade edge outward, the head lowered",
+   "attack": "a heavy step to the right, the grave spade chopped down and forward at full reach like cutting turf",
+   "corpse": "lying dead on its back as if in a grave, the grave spade across its chest, the arms limp, the eyes blank",
+   "castWindup": "feet planted wide, the grave spade held point-down before it, a boot on the blade, both hands on the haft, leaning in",
+   "cast": "a lunge to the right, the grave spade thrust straight out at full reach, the sharpened edge leading"
+  }
+ },
+ {
+  "name": "The Swollen Knight",
+  "rank": "boss",
+  "archetype": "Frontline Mage",
+  "held": [
+   "greatsword"
+  ],
+  "poses": {
+   "idle": "iron boots planted wide, the greatsword held point-down before it in both hands, the swollen flesh bulging between the plates, the visor turned right",
+   "hurt": "rocked back on its heels in iron boots, the greatsword swung wide, a plate torn loose from the swollen arm, the visor knocked open",
+   "cry": "iron boots planted wide, the greatsword raised upright to head height, the swollen face roaring through the cracked visor",
+   "kneel": "down on one knee, the greatsword planted point-down before it, both hands on the hilt, the swollen head bowed, eyes on the right",
+   "windup": "iron boots planted, the greatsword drawn up across its body to the left shoulder in both hands, the visor lowered",
+   "attack": "a heavy stride to the right, the greatsword brought down in a long diagonal cut at full reach",
+   "corpse": "toppled dead in a heap of split armour and swollen flesh, the greatsword beside it, the visor open, the eyes blank",
+   "castWindup": "iron boots planted wide, the greatsword held level before its chest in both hands, the point aimed right, the shoulders hunched",
+   "cast": "a lurching lunge to the right, the greatsword driven straight out at full reach, the swollen body lumbering after it"
+  },
+  "splash": {
+   "expression": "a hulking, festering wrath, the white eyes glaring at the viewer through the cracked open visor",
+   "pose": "a heavy forward step toward the viewer, the greatsword dragged point-down beside it, the swollen flesh bulging out of the split plate, one gauntlet reaching out"
+  }
+ },
+ {
+  "name": "Death-cart bell-ringer",
+  "rank": "normal",
+  "archetype": "Support Mage",
+  "held": [
+   "handbell"
+  ],
+  "poses": {
+   "idle": "feet apart in cracked boots, the handbell held low in its right hand, the head hanging forward, the milky eyes on the right",
+   "hurt": "rocked back on its heels, the handbell clanging in its fist, the black coat torn at the chest, the broad hat knocked crooked",
+   "cry": "feet planted apart, the handbell raised to head height and shaken, the mouth hanging open in a long drone",
+   "kneel": "down on one knee, the handbell held upright on its thigh, the left hand on the ground, the head hanging, eyes on the right",
+   "windup": "feet apart, the handbell drawn back upright beside its right ear, the left arm held out toward the right",
+   "attack": "a stooped step to the right, the handbell swung forward at full reach toward the enemy, ringing",
+   "corpse": "sprawled dead on its side, the broad hat rolled away, the handbell beside its limp hand, the milky eyes blank",
+   "castWindup": "feet apart, the handbell held still before its chest in both hands, the head bowed over it",
+   "cast": "feet apart, the handbell held up and shaken toward the right at full reach, the left hand beckoning"
+  }
+ },
+ {
+  "name": "The Plague Herald",
+  "rank": "boss",
+  "archetype": "Support Mage",
+  "held": [
+   "crier's bell"
+  ],
+  "poses": {
+   "idle": "bare feet planted wide, the crier's bell held before its belly in both hands, the tricorn tilted, the white eyes turned right",
+   "hurt": "rocked back on its heels, the crier's bell swinging, the scarlet coat torn open over the belly, a rot-sac split, the mouth gaping",
+   "cry": "feet planted wide, the crier's bell raised to head height in both fists, the great mouth open in a bellow",
+   "kneel": "sagged down on its haunches, the crier's bell resting on its knees, the head sunk, the white eyes on the right",
+   "windup": "feet planted wide, the crier's bell drawn back upright beside its right shoulder in both hands, the belly braced",
+   "attack": "a heavy step to the right, the crier's bell swung forward at full reach like a club, the clapper flying",
+   "corpse": "toppled dead in a vast heap where it stood, the crier's bell rolled beside it, the tricorn fallen, the eyes blank",
+   "castWindup": "feet planted wide, the crier's bell held still before its face in both hands, the mouth drawing breath, the belly swelling",
+   "cast": "feet planted wide, the crier's bell shaken out to the right at full reach, the great mouth bellowing the news"
+  },
+  "splash": {
+   "expression": "a vast, bellowing menace, the great mouth open on the viewer, the white eyes wide",
+   "pose": "feet planted wide, the crier's bell swung up toward the viewer in both hands, the scarlet coat stretched over the vast belly, the tricorn tipped back, the mouth bellowing"
+  }
+ },
+ {
+  "name": "Wolfkin poppet-maker",
+  "rank": "normal",
+  "archetype": "Witch",
+  "held": [
+   "poppet"
+  ],
+  "poses": {
+   "idle": "wrapped boots apart, the poppet held up in her left hand, an iron needle in her right, the tail curled, a fanatic gloating glare right",
+   "hurt": "stepping back on her left foot, the poppet clutched to her chest, the mossy shawl torn, a sleeve ripped, the ears flat, snarling",
+   "cry": "feet planted apart, the poppet raised to head height, the needle pointed right, the lips drawn back from her teeth in a fanatic howl",
+   "kneel": "down on her right knee, the poppet held before her face, the needle poised over it, the tail curled round her foot, glaring right",
+   "windup": "feet apart, the poppet held at her chest, the needle drawn back upright beside her face, the ears pricked right",
+   "attack": "a step to the right, the poppet thrust out at full reach, the needle stabbed into it, the gaze fixed on the enemy",
+   "corpse": "fallen dead on her side, the poppet dropped from her limp hand, the needles spilled, the tail limp, the amber eyes blank",
+   "castWindup": "feet apart, the poppet held up in both hands, twisting its limbs, the head bowed over it, a fanatic gloating glare",
+   "cast": "feet planted, the poppet held out to the right at full reach, its head turned toward the enemy, the needle buried in it"
+  }
+ },
+ {
+  "name": "The Rot Matron",
+  "rank": "boss",
+  "archetype": "Witch",
+  "held": [
+   "poppet"
+  ],
+  "poses": {
+   "idle": "bare grey feet apart under the mourning dress, the great poppet held in both arms, the veiled head turned right",
+   "hurt": "rocked back on its heels, the great poppet clutched to its chest, the lace veil torn, the mould shawl ripped, the mouth gaping",
+   "cry": "feet planted apart, the great poppet raised to head height in both hands, the lipless mouth opened in a croon",
+   "kneel": "down on one knee, the great poppet cradled across its thigh, the left hand on the ground, the veiled face fixed right",
+   "windup": "feet apart, the great poppet drawn in to its chest, both hands gripping its limbs, the head bowed over it",
+   "attack": "a slow step to the right, the great poppet thrust out at full reach in both hands, its nailed face toward the enemy",
+   "corpse": "collapsed dead in a heap of black dress and grey limbs, the great poppet across its body, the veil fallen, the eyes blank",
+   "castWindup": "feet apart, the great poppet held up before its face, one hand pressing a nail deeper into it",
+   "cast": "feet planted, the great poppet held out to the right at full reach, its arms twisted back, the veiled head thrust forward"
+  },
+  "splash": {
+   "expression": "an ancient, smothering malice, the milky eyes glaring at the viewer through the mouldering veil",
+   "pose": "cradling the great poppet in one arm like a beloved thing, the other grey hand reaching toward the viewer, the black mourning dress pooling round its bare feet"
+  }
+ },
+ {
+  "name": "Risen sworn knight",
+  "rank": "normal",
+  "archetype": "Paladin",
+  "held": [
+   "shield",
+   "war pick"
+  ],
+  "poses": {
+   "idle": "iron greaves planted apart, the shield held before it on its left arm, the war pick low in its right hand, the milky eyes fixed right",
+   "hurt": "rocked back on its heels, the shield knocked aside, the war pick flung wide, the surcoat torn from the mail, the jaw slack",
+   "cry": "feet planted wide, the shield stamped down before it, the war pick raised to head height, the jaw gaping in a groan",
+   "kneel": "down on one knee behind the shield planted upright before it, the war pick resting on its thigh, the milky eyes on the right",
+   "windup": "feet planted, the shield before it, the war pick drawn back upright beside its right ear over the shield's rim",
+   "attack": "a heavy step to the right, the shield held to its chest, the war pick hooked down over its rim at full reach",
+   "corpse": "fallen dead on its back, the shield across its legs, the war pick dropped beside the limp hand, the milky eyes blank",
+   "castWindup": "feet planted wide, the shield raised before its face, the war pick tucked behind the shield's edge, the shoulder braced",
+   "cast": "a driving step to the right, the shield slammed forward at full reach, the war pick held ready behind it"
+  }
+ },
+ {
+  "name": "The Black-Hand Champion",
+  "rank": "boss",
+  "archetype": "Paladin",
+  "held": [
+   "tower shield",
+   "flail"
+  ],
+  "poses": {
+   "idle": "iron boots planted wide, the tower shield held before it on its left arm, the flail hanging low in its right hand, the one eye fixed right",
+   "hurt": "rocked back on its heels, the tower shield jolted aside, the flail swinging loose, the surcoat torn, the black twine stitches pulled",
+   "cry": "feet planted wide, the tower shield stamped down before it, the flail raised to head height, the helm thrown back in a roar",
+   "kneel": "down on one knee behind the tower shield planted upright, the flail resting across its thigh, the one eye glaring right",
+   "windup": "feet planted wide, the tower shield before it, the flail drawn up beside its helm, the chain swinging over the rim",
+   "attack": "a heavy stride to the right, the tower shield held firm, the flail swung over its rim at full reach, the head smashing down",
+   "corpse": "sprawled dead on its back, the tower shield across its chest, the flail beside its limp hand, the one eye blank",
+   "castWindup": "feet planted wide, the tower shield set before it, both arms braced behind it, the head lowered, the flail wound round its forearm",
+   "cast": "a driving step to the right, the tower shield rammed forward at full reach, the flail swinging low beside it"
+  },
+  "splash": {
+   "expression": "a cold, ancient wrath, the one milky eye glaring at the viewer over the rim of the tower shield",
+   "pose": "the tower shield planted before it on the ground, the flail resting across its top, leaning over the rim toward the viewer, the black hand on the shield's face"
+  }
+ },
+ {
+  "name": "Bear-chain dead",
+  "rank": "normal",
+  "archetype": "Animal Master",
+  "held": [
+   "chain",
+   "goad",
+   "risen bear"
+  ],
+  "poses": {
+   "idle": "feet apart in cracked boots, the chain in its left hand, the goad in its right, the tiger-sized risen bear on all fours at its side, both glaring right",
+   "hurt": "rocked back on its heels, the chain pulled taut, the goad flung out, the red waistcoat torn, the risen bear rearing beside it",
+   "cry": "feet planted apart, the goad raised to head height, the chain slack, the risen bear on its hind legs at its side roaring",
+   "kneel": "down on one knee, the chain wound round its fist, the goad across its thigh, the risen bear crouched low beside it, both glaring right",
+   "windup": "feet apart, the goad drawn back upright beside its ear, the chain in its left hand, the risen bear crouched to spring at its feet",
+   "attack": "the risen bear lunging right at full reach on all fours, jaws wide, the chain let out, the keeper a step behind, the goad pointed right",
+   "corpse": "fallen dead on its side, the chain loose from its limp hand, the goad beside it, the risen bear slumped lifeless over its legs",
+   "castWindup": "feet apart, the chain hauled short, the risen bear rearing at its side, the goad held across its chest",
+   "cast": "a step to the right, the goad thrust out at full reach, the chain slack, the risen bear swiping right with one paw beside it"
+  }
+ },
+ {
+  "name": "The Rat Piper",
+  "rank": "boss",
+  "archetype": "Animal Master",
+  "held": [
+   "bone pipe",
+   "plague rat"
+  ],
+  "poses": {
+   "idle": "long clawed feet apart, the bone pipe held at its lips in its left hand, the boar-sized plague rat crouched at its side, both turned right",
+   "hurt": "rocked back on its clawed feet, the bone pipe jerked from its mouth, the motley coat torn, the plague rat hunched and hissing beside it",
+   "cry": "feet planted apart, the bone pipe raised to head height, the jaws bared in a shriek, the plague rat rearing at its side",
+   "kneel": "sagged down on one knee, the bone pipe at its lips, the plague rat crouched low beside it, both glaring right",
+   "windup": "feet apart, the bone pipe drawn to its lips, the right claws raised, the plague rat crouched at its feet, haunches bunched",
+   "attack": "the plague rat leaping to the right at full reach, teeth bared, the piper a step behind, the bone pipe at its lips, one claw pointing right",
+   "corpse": "sprawled dead on its back, the bone pipe fallen from its limp hand, the plague rat slumped lifeless at its side, the eyes blank",
+   "castWindup": "feet apart, the bone pipe held to its lips in both hands, the head bowed over it, the plague rat sitting up at its side",
+   "cast": "a dancing step to the right, the bone pipe at its lips, the right claw slashing out at full reach, the plague rat lunging beside it"
+  },
+  "splash": {
+   "expression": "a cold, piping malice, the white eyes fixed on the viewer over the bone pipe",
+   "pose": "a sideways dancing step toward the viewer, the bone pipe raised to its lips, the boar-sized plague rat rearing behind its legs, teeth bared at the viewer"
+  }
+ }
+]
