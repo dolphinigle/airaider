@@ -1,0 +1,198 @@
+<title>Jobs Board Proposal</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* VOICE everyday-work: a proposal for the designer, research behind it
+   IDEA the jobs board as the hold's twin: the same floors and places, every slot on one screen, faces you drag
+   PICTURE three mock screens of the board (the week opens, mid-drag, the drop and the week's payoff)
+   COLOUR parchment and wood like the game; area colours on tile edges; green for a good fit, gold for the best
+   TYPE Cinzel + Source Sans 3
+   LAYOUT finding + first mock; then the drag and the payoff mocks; the five rules; the games last */
+:root{color-scheme:light dark;--bg:light-dark(#f3ece0,#16130f);--panel:light-dark(#fbf7ef,#201b16);--ink:light-dark(#2a2118,#efe6d6);--mut:light-dark(#6e604f,#a99a85);--rule:light-dark(#dccfb9,#3a3128);--gold:light-dark(#9a6b00,#e8b64a);--good:light-dark(#2f6b2a,#7fc96f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,44px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1280px;margin:0 auto}
+h1,h2{font-family:Cinzel,Georgia,serif;letter-spacing:-.01em;line-height:1.08;margin:0 0 10px;text-wrap:balance}
+h1{font-size:clamp(28px,3.8vw,42px)}
+h2{font-size:clamp(22px,2.5vw,28px)}
+h3{font-size:17px;margin:10px 0 4px}
+p{margin:0 0 12px;max-width:78ch}
+.mut{color:var(--mut)}
+.mock{background:#1b1712;border-radius:12px;padding:6px}
+.mock svg{display:block;width:100%;height:auto;border-radius:8px}
+.cap{font-size:14px;color:var(--mut);margin-top:6px}
+.rules{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:12px 14px}
+.card b.t{display:block;font-family:Cinzel,Georgia,serif;font-size:15px;margin-bottom:4px}
+.card p{font-size:14px;margin:0}
+.card .e{color:var(--mut);font-size:13px;margin-top:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:700}
+a{color:var(--gold)}
+.alt-band{background:var(--panel)}.alt-band .card{background:var(--bg)}
+@media(max-width:1000px){.rules{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.rules{grid-template-columns:minmax(0,1fr)}table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+
+<section class="band"><div class="wrap">
+  <h1>The jobs board: the hold's twin, every slot on one screen</h1>
+  <p>The hold shows where your people live and work; the jobs board is where you move them. It lays the same buildings out in the hold's own floors, so the Smithy sits in the same place on both. Every slot shows on one screen, the idle mercs wait on a bench underneath, and picking up a face lights every slot with how well that merc would do there. A click on a room in the hold opens the board on that room, and back.</p>
+  <div class="mock"><svg id="j1" viewBox="0 0 1280 800" role="img" aria-label="The jobs board as the week opens"></svg></div>
+  <p class="cap">The week opens on what changed: the Smithy's slot is empty (its smith is injured, red pulse), two new recruits sit on the bench marked NEW, and the Brewery is newly built (gold outline). Each placed face wears its fit as pips (0–3); each empty slot shows a faint ghost of its best idle candidate; each idle face carries the icon of its best open job. The count of idle mercs is on End week too. Building pictures are today's placeholders.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Picking up a face lights the whole board</h2>
+  <div class="mock"><svg id="j2" viewBox="0 0 1280 800" role="img" aria-label="The jobs board mid-drag"></svg></div>
+  <p class="cap">Mid-drag: the face lifts and tilts. Every slot this merc can take shows the level she would work at; the best one gets the gold star (Fallout Shelter's green outline and Tiny Tower's dream job in one mark); slots she can't take dim. Over the Smithy, its gauge shows the ghost of the change, +3.2 a week; over a full slot it would show the swap, ±N.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>The drop, and the week's payoff on the workers</h2>
+  <div class="mock"><svg id="j3" viewBox="0 0 1280 800" role="img" aria-label="The drop and the payoff"></svg></div>
+  <p class="cap">The drop snaps in with a squash, the gauge's ghost turns solid and the number ticks up, all in under a fifth of a second so ten drops stay quick. At the week's end each building pops its output over its workers' faces, with a gold star on any merc in their best job; in the hold, she now stands at the forge.</p>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>Five rules, from the research</h2>
+  <div class="rules">
+    <div class="card"><b class="t">Its own screen</b><p>A board laid out as the hold's twin, not an overlay on the hold.</p><p class="e">Dragging in the drawn base fails near 30 units: Fallout Shelter's dwellers "hide behind other dwellers"; Against the Storm's assign overlay "overlaps heavily". Players moved to a board.</p></div>
+    <div class="card"><b class="t">Fit before the drop</b><p>Pick up a face: every slot shows the level, the best gets a star, the gauge shows ±N.</p><p class="e">Fallout Shelter's live ±N and green outline is its most-cited guide tip; Book of Hours made suitable cards glow. Facts are data (D-0467).</p></div>
+    <div class="card"><b class="t">A quick, juicy drop</b><p>Lift, snap, tick-up, one sound per kind of building; never blocking.</p><p class="e">Marvel Snap's live totals, Dungeon Keeper's dangling hand; Kairosoft's icons over heads as the payoff.</p></div>
+    <div class="card"><b class="t">A loud bench</b><p>Idle mercs and thralls on a bench, counted on End week; one Fill bench button that never moves anyone you placed.</p><p class="e">XCOM Chimera Squad's idle warning; Football Manager's Quick Pick follows the player's rules; Surviving Mars' auto-assign broke trust.</p></div>
+    <div class="card"><b class="t">Open on what changed</b><p>Workers stay put, so the board opens on holes, new recruits and new buildings. No priority grids, presets or sliders.</p><p class="e">The chore is redoing it every turn (Princess Maker's "excruciating" months, Arknights' shifts); RimWorld's grid is "the worst part of this game".</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>The games read</h2>
+  <div class="scroll"><table id="games"></table></div>
+  <p class="mut" style="margin-top:8px">One research agent, about 70 searches. Reddit and some wikis could not be reached; details of Darkest Dungeon, XCOM 2, Marvel Snap and EA FC came from memory, and Ratopia's job screen could not be checked.</p>
+</div></section>
+
+<script>
+{
+const IMG = __IMG__, FACE = __FACE__;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const FK = Object.keys(FACE);
+const AREA = { m: ['#e0a04a', 'Morale'], f: ['#7fb24a', 'Farmland'], i: ['#c0703a', 'Industry'], p: ['#9a7be0', 'Prestige'], q: ['#5aa0d8', 'Quests'], t: ['#d0605a', 'Thralls'] };
+// the hold's twin: floors top to bottom, 6 places each; [img, name, area, slots: [face index | -1 empty | 'x' injured], gauge last, ghost]
+const FLOORS = [
+  ['Upper floor', [['library', 'Library', 'p', [3], .55, .55], ['guildhall', 'Guild Hall', 'p', [8, -1], .4, .4], ['shrine', 'Shrine', 'f', [5], .62, .62], ['tailor', 'Tailor', 'f', [-1], .1, .1], null, null]],
+  ['First floor', [['dormitory', 'Dormitory', 'm', [], .8, .8], ['commonroom', 'Common Room', 'm', [10], .5, .5], ['infirmary', 'Infirmary', 'm', [12], .45, .45], ['market', 'Market', 'q', [1], .7, .7], ['warroom', 'War Room', 'q', [7, 9], .65, .65], null]],
+  ['Ground', [['kitchen', 'Kitchen', 'f', [4, 13], .72, .72], ['tavern', 'Tavern', 'm', [6], .6, .6], ['messhall', 'Mess Hall', 'm', [2], .66, .66], ['farm', 'Farm', 'f', [0, 11, -1], .5, .5], ['pasture', 'Pasture', 'f', [14], .4, .4], ['hunterslodge', "Hunter's Lodge", 'f', [-1], .0, .0]]],
+  ['Dug 1', [['workshop', 'Workshop', 'i', [15], .55, .55], ['smithy', 'Smithy', 'i', ['x'], .0, .0], ['mine', 'Mine', 'i', [16, -1], .45, .45], ['warehouse', 'Brewery', 'f', [-1, -1], .0, .0, 'new'], ['prison', 'Prison', 't', [17], .3, .3], null]],
+  ['Dug 2', [['reliquary', 'Reliquary', 'q', [-1], .2, .2], ['trainingground', 'Training Pit', 't', [], .0, .0], null, null, null, null]],
+];
+const BENCH = [['fresh', 0], ['fresh', 1], ['idle', 2], ['thrall', 3]].map(([k, i]) => ({ k, f: FK[(i + 5) % FK.length] }));
+const W = 1280, TW = 192, TH = 118, X0 = 70, Y0 = 70, GX = 200, GY = 124;
+const face = (k, x, y, r, o = {}) => `<g transform="translate(${x},${y})${o.rot ? ` rotate(${o.rot})` : ''}"><circle r="${r + 2.5}" fill="${o.ring || '#f3ece0'}"/><clipPath id="c${x | 0}${y | 0}${r}"><circle r="${r}"/></clipPath><image href="${FACE[k]}" x="${-r}" y="${-r}" width="${2 * r}" height="${2 * r}" clip-path="url(#c${x | 0}${y | 0}${r})"/></g>`;
+const pips = (x, y, n) => [0, 1, 2].map(i => `<rect x="${x + i * 9}" y="${y}" width="7" height="7" rx="1.5" fill="${i < n ? '#7fc96f' : '#3a3128'}" stroke="#1b1712"/>`).join('');
+const txt = (x, y, t, o = {}) => `<text x="${x}" y="${y}" text-anchor="${o.a || 'start'}" font-size="${o.s || 12}" font-weight="${o.w || 700}" fill="${o.c || '#efe6d6'}" ${o.f ? `font-family="${o.f}"` : ''}>${esc(t)}</text>`;
+function board(mode) {
+  let g = `<defs><filter id="sh"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-opacity=".5"/></filter><filter id="glow"><feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#ffd75a" flood-opacity="1"/></filter></defs>`;
+  g += `<rect width="${W}" height="800" fill="#241e18"/>`;
+  // header
+  g += `<rect width="${W}" height="54" fill="#2f271f"/>` + txt(20, 35, 'Jobs', { s: 24, f: 'Cinzel,serif' }) + txt(110, 34, 'Week 31 · 22 mercs · 6 thralls', { s: 14, w: 600, c: '#a99a85' });
+  g += `<rect x="470" y="12" width="${mode === 'pay' ? 0 : 330}" height="30" rx="15" fill="#3a2f25"/>` + (mode === 'pay' ? '' : txt(486, 32, '⚠ This week: 1 hurt · 2 new · 1 new building', { s: 13, c: '#ffcf70' }));
+  g += `<rect x="1050" y="10" width="210" height="34" rx="8" fill="#e8b64a" stroke="#7a5a10"/>` + txt(1155, 33, `End week ▸   ${mode === 'pay' ? 1 : 4} idle`, { a: 'middle', s: 15, c: '#2a2118' });
+  // floors
+  FLOORS.forEach(([fname, row], fi) => {
+    const y = Y0 + fi * GY;
+    g += `<rect x="10" y="${y}" width="${W - 20}" height="${TH}" rx="6" fill="${fi < 3 ? '#2c2a26' : '#2a221c'}"/>`;
+    g += txt(40, y + TH / 2 + 4, fname, { a: 'middle', s: 11, c: '#8f8270' });
+    if (fi === 2) g += `<line x1="10" y1="${y + TH + 3}" x2="${W - 10}" y2="${y + TH + 3}" stroke="#6e8f48" stroke-width="3"/>`;
+    row.forEach((b, ci) => {
+      const x = X0 + ci * GX;
+      if (!b) { g += `<rect x="${x}" y="${y + 4}" width="${TW}" height="${TH - 8}" rx="8" fill="none" stroke="#4a4036" stroke-dasharray="5 4"/>`; return; }
+      const [img, name, area, slots, last, ghost, flag] = b, col = AREA[area][0];
+      const lit = mode === 'drag', ok = lit && ['smithy', 'workshop', 'mine', 'hunterslodge', 'farm', 'guildhall', 'tailor'].includes(img), best = lit && img === 'smithy';
+      g += `<g opacity="${lit && !ok ? .38 : 1}">`;
+      g += `<rect x="${x}" y="${y + 4}" width="${TW}" height="${TH - 8}" rx="8" fill="#3a3129" stroke="${flag === 'new' ? '#e8b64a' : best ? '#ffd75a' : '#1b1712'}" stroke-width="${flag === 'new' || best ? 3 : 1.5}" ${best ? 'filter="url(#glow)"' : ''}/>`;
+      g += `<rect x="${x}" y="${y + 4}" width="6" height="${TH - 8}" rx="3" fill="${col}"/>`;
+      g += `<clipPath id="p${fi}${ci}"><rect x="${x + 10}" y="${y + 10}" width="56" height="56" rx="6"/></clipPath><image href="${IMG[img]}" x="${x + 10}" y="${y + 10}" width="56" height="56" clip-path="url(#p${fi}${ci})" preserveAspectRatio="xMidYMid slice"/>`;
+      g += txt(x + 74, y + 26, name, { s: 13 }) + (flag === 'new' ? txt(x + TW - 8, y + 24, 'NEW', { a: 'end', s: 11, c: '#e8b64a' }) : '');
+      // gauge: last week filled, this week's ghost
+      const gw = TW - 84, gx = x + 74, gy = y + 36;
+      g += `<rect x="${gx}" y="${gy}" width="${gw}" height="9" rx="4" fill="#1b1712"/>`;
+      const gh = mode === 'drag' && img === 'smithy' ? .62 : mode === 'pay' && img === 'smithy' ? .62 : ghost;
+      g += `<rect x="${gx}" y="${gy}" width="${gw * gh}" height="9" rx="4" fill="${col}" opacity=".35"/><rect x="${gx}" y="${gy}" width="${gw * (mode === 'pay' && img === 'smithy' ? .62 : last)}" height="9" rx="4" fill="${col}"/>`;
+      if (mode === 'drag' && img === 'smithy') g += txt(gx + gw, gy - 3, '+3.2 a week', { a: 'end', s: 11, c: '#7fc96f' });
+      // slots
+      slots.forEach((s, si) => {
+        const sx = x + 92 + si * 40, sy = y + 76;
+        if (s === 'x') {
+          if (mode === 'pay') { g += face(FK[2], sx, sy, 15, { ring: '#ffd75a' }) + pips(sx - 13, sy + 19, 3) + `<text x="${sx + 12}" y="${sy - 12}" font-size="16">⭐</text>`; return; }
+          g += `<circle cx="${sx}" cy="${sy}" r="17" fill="none" stroke="#ff6a5a" stroke-width="3"><animate attributeName="r" values="16;20;16" dur="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.35;1" dur="1.4s" repeatCount="indefinite"/></circle>`;
+          g += mode === 'drag' ? `<circle cx="${sx}" cy="${sy}" r="16" fill="#2f6b2a"/>` + txt(sx, sy + 5, 'Lv 4', { a: 'middle', s: 11 }) + `<text x="${sx + 12}" y="${sy - 12}" font-size="16">⭐</text>` : txt(sx, sy + 5, '🩹', { a: 'middle', s: 16 }) + txt(sx, sy + 30, 'hurt', { a: 'middle', s: 10, c: '#ff8f7a' });
+          return;
+        }
+        if (s === -1) {
+          if (mode === 'drag' && ok) { const lv = { workshop: 2, mine: 3, hunterslodge: 1, farm: 2, guildhall: 1, tailor: 2 }[img] || 2; g += `<circle cx="${sx}" cy="${sy}" r="16" fill="${lv >= 3 ? '#2f6b2a' : '#5a4a2a'}"/>` + txt(sx, sy + 5, `Lv ${lv}`, { a: 'middle', s: 11 }); return; }
+          g += `<circle cx="${sx}" cy="${sy}" r="15" fill="none" stroke="#a99a85" stroke-dasharray="4 3" stroke-width="1.6"/>`;
+          if (mode === 'open') g += `<g opacity=".3">${face(BENCH[(si + ci) % 4].f, sx, sy, 13)}</g>`;
+          g += txt(sx, sy + 5, '+', { a: 'middle', s: 15, c: '#efe6d6' });
+          return;
+        }
+        g += face(FK[s], sx, sy, 15) + pips(sx - 13, sy + 19, [3, 2, 1, 3, 2, 3, 1, 2, 3, 2, 2, 3, 1, 2, 3, 2, 3, 1][s]);
+        if (mode === 'pay') g += `<g transform="translate(${sx},${sy - 26})"><rect x="-17" y="-11" width="34" height="18" rx="9" fill="#2a2118" stroke="${col}"/>` + txt(0, 3, ['+2', '+1', '+3'][si % 3], { a: 'middle', s: 11, c: '#ffe9a8' }) + `</g>`;
+      });
+      if (!slots.length) g += txt(x + 74, y + 80, mode === 'pay' ? '' : 'no workers', { s: 11, w: 400, c: '#8f8270' });
+      g += `</g>`;
+    });
+  });
+  // the bench
+  const by = 690;
+  g += `<rect x="10" y="${by}" width="${W - 20}" height="100" rx="10" fill="#2f271f" stroke="#4a4036"/>` + txt(28, by + 26, 'Bench', { s: 17, f: 'Cinzel,serif' }) + txt(28, by + 46, mode === 'pay' ? '1 idle' : '4 idle', { s: 12, w: 600, c: '#a99a85' });
+  BENCH.forEach((u, i) => {
+    if (mode === 'pay' && i < 3) return;
+    const bx = 150 + i * 92, byy = by + 50;
+    if (mode === 'drag' && i === 2) { g += `<circle cx="${bx}" cy="${byy}" r="27" fill="none" stroke="#a99a85" stroke-dasharray="5 4"/>`; return; }
+    g += face(u.f, bx, byy, 25, { ring: u.k === 'thrall' ? '#d0605a' : '#f3ece0' });
+    if (u.k === 'fresh') g += `<rect x="${bx - 22}" y="${byy - 40}" width="44" height="16" rx="8" fill="#e8b64a"/>` + txt(bx, byy - 28, 'NEW', { a: 'middle', s: 10.5, c: '#2a2118' });
+    g += `<g transform="translate(${bx + 20},${byy + 18})"><circle r="11" fill="#2a2118" stroke="#a99a85"/><text y="5" text-anchor="middle" font-size="12">${['⚒️', '🌾', '⚒️', '⛓️'][i]}</text></g>`;
+  });
+  if (mode !== 'pay') g += `<rect x="560" y="${by + 30}" width="170" height="42" rx="10" fill="#7fc96f" stroke="#2f6b2a"/>` + txt(645, by + 57, '✨ Fill bench', { a: 'middle', s: 16, c: '#1b2a14' }) + txt(745, by + 48, 'places idle mercs in their best open slots,', { s: 12, w: 400, c: '#a99a85' }) + txt(745, by + 64, 'shown as ghosts to confirm; never moves anyone you placed', { s: 12, w: 400, c: '#a99a85' });
+  // the dragged face
+  if (mode === 'drag') {
+    const fx = 330, fy = 430;
+    g += `<g filter="url(#sh)">${face(BENCH[2].f, fx, fy, 30, { rot: -8, ring: '#ffd75a' })}</g>` + txt(fx + 40, fy + 6, 'Riyuu · Smithing 4', { s: 14, c: '#ffe9a8' });
+    g += `<path d="M${fx + 10},${fy - 20} C${fx + 60},${fy - 90} ${X0 + GX + 60},${Y0 + 3 * GY + 120} ${X0 + GX + 92},${Y0 + 3 * GY + 92}" stroke="#ffd75a" stroke-width="2.5" stroke-dasharray="6 5" fill="none"/>`;
+  }
+  if (mode === 'pay') {
+    g += `<g transform="translate(${X0 + GX + 92},${Y0 + 3 * GY + 76})"><circle r="26" fill="none" stroke="#ffd75a" stroke-width="3" opacity=".6"/><circle r="34" fill="none" stroke="#ffd75a" stroke-width="2" opacity=".3"/></g>`;
+    g += txt(W - 20, 772, 'Week 32 opens: the Smithy is staffed, the bench holds one thrall', { a: 'end', s: 13, w: 600, c: '#a99a85' });
+  }
+  return g;
+}
+document.getElementById('j1').innerHTML = board('open');
+document.getElementById('j2').innerHTML = board('drag');
+document.getElementById('j3').innerHTML = board('pay');
+
+const G = [
+  ['Fallout Shelter', 'Drag a dweller onto a room: live ±N while dragging, green outline for the right room; dense vaults: dwellers hide, players use the assign window', 'https://www.gamesradar.com/fallout-shelter-guide-tips'],
+  ['Tiny Tower', 'A dream job per worker, gold and silver stars seen everywhere', 'https://support.nimblebit.com/support/solutions/articles/150000013149-stars-gold-coins-and-stats-faq'],
+  ['XCOM 2 / Chimera Squad', 'Few staff slots with named effects, an overview screen, a warning about idle agents', 'https://www.pcgamer.com/xcom-chimera-squad-tips-guide'],
+  ['Darkest Dungeon', 'Roster portraits dragged into building slots each week; quirks refuse a drop', 'https://darkestdungeon.wiki.gg/wiki/Abbey'],
+  ['Arknights (RIIC)', 'About 30 operators in rooms; morale forces shifts, so presets and quick-switch were added', 'https://arknights.wiki.gg/wiki/Gameplay_and_Base_Changes'],
+  ['Two Point Hospital / Campus', 'Pick up and drop staff; at scale players use the staff overview to catch idle staff', 'https://steamcommunity.com/app/535930/discussions/0/1737715419896717968'],
+  ['Sultan\'s Game', 'Character cards into ritual slots; "fiddly" when the slot\'s effect is hidden; Quick Execution added', 'https://www.rpgfan.com/review/sultans-game'],
+  ['Cultist Simulator / Book of Hours', 'Cards into verb slots; Book of Hours makes suitable cards glow', 'https://thenerdstash.com/book-of-hours-beginners-guide-tips-tricks/'],
+  ['Monster Train', 'Units onto floors of a side-on train, capacity as pips, a drop legal or not', 'https://bo3.gg/games/articles/how-deployment-phase-works-in-monster-train-2'],
+  ['Football Manager', 'Drag shirts onto a pitch, role ability as stars, Quick Pick by the player\'s guidelines', 'https://footballmanager.com/node/488'],
+  ['EA FC Ultimate Team', 'Chemistry pips 0–3 on every placed card', 'https://www.fut.gg/news/new-fifa23-chemistry-system-explained-how-to-gain-chemistry-points-and-more/'],
+  ['Kairosoft (Game Dev Story)', 'Icons pop over workers\' heads as they improve the work', 'https://appadvice.com/appnn/2010/10/review-game-dev-story'],
+  ['RimWorld / ONI / Dwarf Fortress', 'Priority grids: "the worst part of this game"; mods replace them', 'https://steamcommunity.com/app/294100/discussions/0/1736594593603694059'],
+  ['Frostpunk 1 and 2', 'Counts and sliders; Frostpunk 2 "more detached from your people"', 'https://pcgamer.com/games/city-builder/frostpunk-2-review'],
+  ['Against the Storm', 'Species picked in a radial menu with fit icons; the assign overlay overlaps in dense areas', 'https://steamcommunity.com/app/1336490/discussions/0/565867707171410523'],
+  ['Princess Maker 2', 'Monthly scheduling; 96 cycles "excruciating"', 'https://crpgaddict.blogspot.com/2024/05/game-514-princess-maker-2-1993.html'],
+  ['Surviving Mars', 'Auto-assign ignored fit; players asked to lock workplaces', 'https://surviving-mars-relaunched-wiki.pages.dev/colonists'],
+];
+document.getElementById('games').innerHTML = '<thead><tr><th>Game</th><th>What it showed</th></tr></thead><tbody>' + G.map(r => `<tr><td><a href="${esc(r[2])}" target="_blank" rel="noopener"><b>${esc(r[0])}</b></a></td><td>${esc(r[1])}</td></tr>`).join('') + '</tbody>';
+}
+</script>
