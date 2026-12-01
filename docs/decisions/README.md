@@ -1047,5 +1047,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1190](D-1190-construction-is-animated-in-v5-a-scaffold-and-hammer-beat-on.md) | Construction is animated in v5: a scaffold-and-hammer beat on the tile, then a celebration with the level-up chime | accepted | claude | 2026-11-30 |
 | [D-1191](D-1191-the-run-and-the-week-start-are-one-ai-call-each-cut-back-into-the-engine-s-per-artifact-requests.md) | The run and the week start are one AI call each, cut back into the engine's one-request-per-artifact answers | accepted | claude | 2026-12-01 |
 | [D-1192](D-1192-the-build-menu-pays-a-building-s-prestige-and-its-build-in-o.md) | The build menu pays a building's Prestige and its build in one purchase; each building's upgrades on its own screen | accepted | designer | 2026-12-01 |
-| [D-1193](D-1193-the-base-is-drawn-side-on-as-ratopia-draws-a-city.md) | The base is drawn side-on, a cross-section as Ratopia draws a city, built up above the ground and dug down below it | accepted | designer | 2026-12-01 |
+| [D-1193](D-1193-the-base-is-drawn-side-on-as-ratopia-draws-a-city.md) | The base is drawn side-on, a cross-section as Ratopia draws a city, built up above the ground and dug down below it | accepted, amended by D-1194 | designer | 2026-12-01 |
+| [D-1194](D-1194-the-hold-s-layout-placement-ladders-and-life.md) | The hold - a side-on slot grid about six rooms wide, two placement rules, special cells, foreground ladders, walking and lounging as flavour | accepted | designer | 2026-12-01 |
 <!-- index:end -->
