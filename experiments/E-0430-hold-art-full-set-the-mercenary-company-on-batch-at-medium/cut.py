@@ -81,8 +81,11 @@ def pano(n, N=4):
 def decor(n, k=12, rows=3):
     base = (int(n.split('-')[1]) - 1) * k
     im = fixalpha(Image.open(os.path.join(RAW, n + '.png'))); a = np.array(im)
-    m = a[..., 3] > 30; lab, _ = ndimage.label(ndimage.binary_dilation(m, iterations=3)); objs = ndimage.find_objects(lab)
-    big = [s for _, s in sorted(((s[0].stop - s[0].start) * (s[1].stop - s[1].start), s) for s in objs)[-k:]]
+    m = a[..., 3] > 30
+    for it in (3, 1, 0):   # objects standing close merge at a wide dilation (decor-1's bear and banner): retry narrower
+        lab, _ = ndimage.label(ndimage.binary_dilation(m, iterations=it) if it else m); objs = ndimage.find_objects(lab)
+        big = [s for _, s in sorted(((s[0].stop - s[0].start) * (s[1].stop - s[1].start), s) for s in objs)[-k:]]
+        if len(big) == k and min((s[0].stop - s[0].start) * (s[1].stop - s[1].start) for s in big) > im.width * im.height / 400: break
     rh = im.height / rows; big = sorted(big, key=lambda s: (int(((s[0].start + s[0].stop) / 2) // rh), s[1].start))
     if len(big) != k: print('  decor objects', n, len(big))
     for j, s in enumerate(big, 1):
