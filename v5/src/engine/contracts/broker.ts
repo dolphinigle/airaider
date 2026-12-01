@@ -127,12 +127,13 @@ function askable(s: GameState, d: RequestDifficulty): SkillName[] {
   for (const c of s.roster.pens ?? []) for (const k of Object.keys(c.skills) as SkillName[]) held.add(k);
   return all.filter(k => held.has(k));
 }
-/** Hard's trait from a captive in the pens (not a background or a style), nightmare's freely (Claude's: a race or a gender); null below hard. */
+/** Hard's trait from a captive in the pens (not a background, a style or D-1212's Body type, a noun: "one who is Bear"), nightmare's freely (Claude's: a race or a gender); null below hard. */
+const askTrait = (t: Merc['traits'][number]): boolean => t.kind !== 'background' && t.kind !== 'style' && t.kind !== 'build';
 function dealTrait(s: GameState, d: RequestDifficulty): CaptiveRequest['trait'] {
   if (d !== 'hard' && d !== 'nightmare') return null;
-  const pens = (s.roster.pens ?? []).filter(c => c.traits.some(t => t.kind !== 'background' && t.kind !== 'style'));
+  const pens = (s.roster.pens ?? []).filter(c => c.traits.some(askTrait));
   if (d === 'hard' && pens.length) {
-    const t = pick(s.rng, pick(s.rng, pens).traits.filter(x => x.kind !== 'background' && x.kind !== 'style'));
+    const t = pick(s.rng, pick(s.rng, pens).traits.filter(askTrait));
     return { kind: t.kind === 'gender' || t.kind === 'race' ? t.kind : 'trait', value: t.name };
   }
   return chance(s.rng, 0.5) ? { kind: 'gender', value: pick(s.rng, GENDERS) } : { kind: 'race', value: pickRace(s.rng) };

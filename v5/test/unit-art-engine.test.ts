@@ -138,4 +138,11 @@ describe('D-1215: the new art waits for Keep new / Keep old', () => {
     expect(old.artNew).toBeUndefined();
     expect(choices({ ...s, roster: { ...s.roster, mercs: [kept, ...s.roster.mercs.slice(1)] } }).some(c => c.cmd.t === 'artKeep')).toBe(false);
   });
+  it('a captive in the pens: its card lists the keeps too', () => {
+    const s0 = newGame({ seed: 4 }), c = newMerc(s0, { captive: true, rng: seedRng(11), id: 'c77' });
+    s0.roster.pens = [...(s0.roster.pens ?? []), c];
+    const s: GameState = { ...step(s0, { t: 'artDrawn', merc: c.id, look, art: art('img/gen/c/u') }).state, screen: { name: 'merc', id: c.id, from: 'pens' } };
+    expect(choices(s).filter(x => x.cmd.t === 'artKeep').length).toBe(2);
+    expect(step(s, { t: 'artKeep', merc: c.id, keep: 'new' }).state.roster.pens!.find(x => x.id === c.id)!.artSet?.base).toBe('img/gen/c/u');
+  });
 });

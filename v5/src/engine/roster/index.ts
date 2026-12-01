@@ -1278,10 +1278,11 @@ export function rosterChoices(s: GameState): Choice[] {
     if (m) {
       out.push({ id: 'dm', label: `Dismiss ${m.name} for good`, group: 'dismiss', cmd: { t: 'dismiss', unit: m.id } });
     }
-    // D-1215: a finished regenerate waits beside the old art until the player keeps one
-    if (m?.artNew) {
-      out.push({ id: 'artn', label: 'Keep new art', group: 'art', cmd: { t: 'artKeep', merc: m.id, keep: 'new' } });
-      out.push({ id: 'arto', label: 'Keep old art', group: 'art', cmd: { t: 'artKeep', merc: m.id, keep: 'old' } });
+    // D-1215: a finished regenerate waits beside the old art until the player keeps one (any unit whose card this is: a captive's too)
+    const u = rosterUnit(s, s.screen.id ?? '');
+    if (u?.artNew) {
+      out.push({ id: 'artn', label: 'Keep new art', group: 'art', cmd: { t: 'artKeep', merc: u.id, keep: 'new' } });
+      out.push({ id: 'arto', label: 'Keep old art', group: 'art', cmd: { t: 'artKeep', merc: u.id, keep: 'old' } });
     }
   }
   // D-0304: reveals and the hire / keep / pass that follow, on the Unknowns screen and on the Reward screen
