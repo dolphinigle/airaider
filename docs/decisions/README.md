@@ -323,7 +323,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0314](D-0314-v5-images-one-gpt-image-2-low-call-per-character-draws-its-s.md) | v5 images: one gpt-image-2 low call per character draws its splash and three battle poses at 1536x640 | superseded → D-0319 | designer | 2026-11-01 |
 | [D-0315](D-0315-v5-foe-attacks-one-timed-attack-on-the-front-merc-untyped-st.md) | v5 foe attacks: one timed attack on the front merc, untyped, staggered start | accepted | designer | 2026-11-01 |
 | [D-0316](D-0316-v5-merc-and-captive-images-are-generated-only-when-the-playe.md) | v5 merc and captive images are generated only when the player hires or keeps them | superseded → D-0327 | designer | 2026-11-01 |
-| [D-0317](D-0317-v5-base-grid-is-show-only-each-building-gets-one-four-tier-i.md) | v5 base grid is show-only; each building gets one four-tier image sheet, made once and reused | accepted | designer | 2026-11-01 |
+| [D-0317](D-0317-v5-base-grid-is-show-only-each-building-gets-one-four-tier-i.md) | v5 base grid is show-only; each building gets one four-tier image sheet, made once and reused | accepted, amended by D-1193 | designer | 2026-11-01 |
 | [D-0318](D-0318-v5-dormitory-and-captive-quarters-open-their-own-grid-of-roo.md) | v5 Dormitory and Captive Quarters open their own grid of rooms or cells | accepted | designer | 2026-11-01 |
 | [D-0319](D-0319-v5-images-one-gpt-image-2-low-call-per-character-at-2048x102.md) | v5 images: one gpt-image-2 low call per character at 2048x1024 draws the splash plus six poses in a 3x2 grid | accepted | designer | 2026-11-01 |
 | [D-0320](D-0320-v5-screens-the-ui-mock-s-15-screens-and-the-weekly-path.md) | v5 screens: the UI mock's 15 screens and the weekly path | accepted | designer | 2026-11-01 |
@@ -1047,4 +1047,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1190](D-1190-construction-is-animated-in-v5-a-scaffold-and-hammer-beat-on.md) | Construction is animated in v5: a scaffold-and-hammer beat on the tile, then a celebration with the level-up chime | accepted | claude | 2026-11-30 |
 | [D-1191](D-1191-the-run-and-the-week-start-are-one-ai-call-each-cut-back-into-the-engine-s-per-artifact-requests.md) | The run and the week start are one AI call each, cut back into the engine's one-request-per-artifact answers | accepted | claude | 2026-12-01 |
 | [D-1192](D-1192-the-build-menu-pays-a-building-s-prestige-and-its-build-in-o.md) | The build menu pays a building's Prestige and its build in one purchase; each building's upgrades on its own screen | accepted | designer | 2026-12-01 |
+| [D-1193](D-1193-the-base-is-drawn-side-on-as-ratopia-draws-a-city.md) | The base is drawn side-on, a cross-section as Ratopia draws a city, built up above the ground and dug down below it | accepted | designer | 2026-12-01 |
 <!-- index:end -->
