@@ -1,0 +1,341 @@
+<title>The Hold: Side-View Base</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* VOICE everyday-work: a second-round design proposal answering the designer's six questions
+   IDEA a cross-section of the company's hold: surface village above, dug halls below, as Ratopia and XCOM draw it
+   PICTURE four mock screens (late hold, early hold, Ratopia-style storeys, the room view) with the game's merc sprites inside rooms
+   COLOUR parchment ground and wood ink as the game; in the mocks sky, soil, stone and a deep glow band
+   TYPE Cinzel (the game's headings) + Source Sans 3
+   LAYOUT finding + main mock first; the six answers as a grid; each option mock-left, facts-right; games last */
+:root{color-scheme:light dark;--bg:light-dark(#f3ece0,#16130f);--panel:light-dark(#fbf7ef,#201b16);--ink:light-dark(#2a2118,#efe6d6);--mut:light-dark(#6e604f,#a99a85);--rule:light-dark(#dccfb9,#3a3128);--gold:light-dark(#9a6b00,#e8b64a);--good:light-dark(#2f6b2a,#7fc96f);--bad:light-dark(#9b2c1f,#ff8f7a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Cinzel,Georgia,serif;letter-spacing:-.01em;line-height:1.08;margin:0 0 10px;text-wrap:balance}
+h1{font-size:clamp(30px,4vw,46px)}
+h2{font-size:clamp(23px,2.6vw,30px)}
+h3{font-size:18px;margin:14px 0 6px}
+p{margin:0 0 12px;max-width:72ch}
+.lede{font-size:18px}
+.mut{color:var(--mut)}
+.small{font-size:14px}
+.top{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(20px,3vw,40px);align-items:start}
+.opt{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(18px,2.6vw,36px);align-items:start}
+.mock{background:#1b1712;border-radius:12px;padding:8px}
+.mock svg{display:block;width:100%;height:auto;border-radius:8px}
+.cap{font-size:13px;color:var(--mut);margin-top:6px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:14px 16px}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;border:1px solid currentColor;margin-bottom:8px}
+.tag.rec{color:var(--good)}.tag.alt{color:var(--gold)}
+dl{display:grid;grid-template-columns:7em minmax(0,1fr);gap:6px 12px;margin:8px 0 0;font-size:15px}
+dt{font-weight:700;color:var(--mut)}
+dd{margin:0}
+.qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.qs .card b.q{display:block;font-family:Cinzel,Georgia,serif;font-size:16px;margin-bottom:6px}
+.qs .card .a{font-weight:700;margin:0 0 6px}
+.qs .card .e{font-size:14px;color:var(--mut);margin:0}
+ul.tight{margin:6px 0 10px;padding-left:20px}ul.tight li{margin:3px 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,2.6vw,36px)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:700}
+a{color:var(--gold)}
+.alt-band{background:var(--panel)}.alt-band .card{background:var(--bg)}
+@media(max-width:900px){.top,.opt,.two{grid-template-columns:minmax(0,1fr)}.qs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+
+<section class="band"><div class="wrap top">
+  <div>
+    <h1>Dig the Hold: a side-on base on one screen</h1>
+    <p class="lede">The base is drawn the way Ratopia and XCOM draw theirs: a cross-section with the village on the surface and halls dug below. Buildings sit in fixed slots, so the whole hold fits one screen. Depth and a few special cells give a place its meaning, and walking is only animation.</p>
+    <div class="card">
+      <b>Why slots and not Ratopia's free tiles</b>
+      <p class="small" style="margin:6px 0 0">Ratopia's own developers say their tiles were "too large and viewpoint was much close and limited", and players say "the city takes a LOT of space" and complain of "turning 2 seconds into 2 minutes on a round trip". The bases that read at a glance are slot grids on one screen: XCOM's 24 rooms, XCOM 2's 12, Darkest Dungeon's hamlet. We take Ratopia's look (wide, low rooms, layers by depth, a landmark on the surface, workers inside) and leave its tiles, ladders and walking.</p>
+    </div>
+  </div>
+  <div>
+    <div class="mock"><svg id="m1" viewBox="0 0 800 600" role="img" aria-label="Mock: the late hold in cross-section"></svg></div>
+    <p class="cap">Mock 1, the hold late in a game on a hills base. Our merc sprites stand in their rooms. The rooms are drawn as placeholder shapes, since the room art will be redrawn side-on. Undug rock shows its price. The ore vein, spring and vent are special cells.</p>
+  </div>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>Your six questions, answered from the research</h2>
+  <div class="qs">
+    <div class="card"><b class="q">Decorations between?</b><p class="a">No building of decor. Trophies and memorials come from play, and each tier redraws a room richer.</p><p class="e">Decor with a score turned into a chore wherever it was measured per tile: Oxygen Not Included ("a spectacularly pointless mechanic"), Two Point, RimWorld's "decor bombing". Ratopia's decor is cosmetic and players asked whether it does anything. What players keep is XCOM's memorial wall, kept "so losing soldiers hits harder". If decor ever needs a number: Valheim's rule, the best of each kind counted once.</p></div>
+    <div class="card"><b class="q">Pathways?</b><p class="a">Drawn by the game: one stair and lift shaft, and paths on the surface. Never built, never walked by rule.</p><p class="e">Built roads add play only when travel time is simulated (Banished, Anno, Oxygen Not Included), and ours is weekly. Spiritfarer auto-builds its ladders and Foundation wears paths into the grass; players loved both. Ratopia's placed lifts jam, and players call them "a trap".</p></div>
+    <div class="card"><b class="q">A grid like the world map?</b><p class="a">Yes: a cell grid with 4–5 kinds of cell, taken from the base's world-map cell and its neighbours.</p><p class="e">Readable when the cell kinds are few, the overall shape is fixed and only the details vary (Kingdom's islands; Anno's hand-made islands with dealt fertility), and the kind shows when placing (Against the Storm's fertile soil). Fully random decisive cells made players reroll seeds (Oxygen Not Included, Banished). A mountain beside the base cell puts ore in its rock; water beside it puts a spring.</p></div>
+    <div class="card"><b class="q">Does location matter?</b><p class="a">Yes, as yes/no gates and one flat bonus. Fields and the gate need sky, the mine and prison go below, and a building on its matching special cell gets +X.</p><p class="e">XCOM's steam vents (thermo generators must sit on them) and Banished's hillside mines read at a glance. Civ VI's adjacency is "one of the most difficult aspects to balance" and can't be checked mid-game; Anno and Terraria grew layout calculators. Free moving keeps a bad spot from being a trap (Frostpunk reversed its no-demolish rule).</p></div>
+    <div class="card"><b class="q">Annoying to move workers?</b><p class="a">Not if workers stay put, you drag faces onto slots (not sprites), the fit shows before the drop, and a "fill empty slots" button never moves your own picks.</p><p class="e">The complaint is never dragging itself, but redoing it every cycle (Darkest Dungeon: "I don't want to play HR director"), lists that don't scale (Fallout Shelter, RimWorld's work tab), and picking overlapped sprites (Fallout Shelter). Tiny Tower's "dream job" marker makes the drag a choice.</p></div>
+    <div class="card"><b class="q">Does it fit the room view?</b><p class="a">Better than top-down: the room view is the same room box, zoomed. It is also where you staff and upgrade the room.</p><p class="e">Every game with one continuous look into rooms is side-on: XCOM ("we really like ... the ant farm view, the side view"), Fallout Shelter, This War of Mine ("the top-down view didn't really work for showing people living in a multi-storey building"). The room view must hold a decision: XCOM's "ants never express themselves", and Children of Morta's home was "a bit of a chore".</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Option 1. The Hold: a slot grid in cross-section</h2>
+  <div class="opt">
+    <div>
+      <div class="mock"><svg id="m2" viewBox="0 0 800 600" role="img" aria-label="Mock: the hold in week 3"></svg></div>
+      <p class="cap">Mock 2, the same site in week 3: a few houses on the surface and the mine dug into the first row on its ore vein. The deeper rows are unknown until a neighbour is dug.</p>
+    </div>
+    <div class="card">
+      <span class="tag rec">Recommended</span>
+      <dl>
+        <dt>Grid</dt><dd>7 columns: 1 surface row and 4 dug rows, about 35 slots, all on one screen. Most buildings take 1 slot; a few big ones (Farm, Training Ground, Guild Hall) take 2.</dd>
+        <dt>Surface</dt><dd>The village: houses with roofs, fields, the gate with trophies, the graves of the fallen, the season's sky. A landmark in the middle (Ratopia's giant tree; ours could be the company's banner hall).</dd>
+        <dt>Below</dt><dd>Soil, then stone, then a deep band. Each row costs more gold to dig, one slot per click (XCOM, Fallout Shelter).</dd>
+        <dt>Special cells</dt><dd>2–4 per base, from the world map: an ore vein (Mine), a spring (Brewery or Bathhouse), a hot vent (Forge), a cave (Prison). Each shows itself when a neighbour is dug. A matching building on it gets one flat bonus.</dd>
+        <dt>Gates</dt><dd>Needs sky: Farm, Pasture, Training Ground, the gate. Goes below: Mine, Prison, Torture Chamber, vaults. Everything else goes anywhere.</dd>
+        <dt>Workers</dt><dd>Dragged as today, onto the room's slots. They stay until moved and walk in only as animation.</dd>
+        <dt>Art</dt><dd>Room art redrawn side-on per tier (wood, brick, stone; FT-055), with a front layer so workers stand inside. One surface backdrop and one set of rock bands per biome.</dd>
+      </dl>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>Option 2. Ratopia storeys: free width along fixed floors</h2>
+  <div class="opt">
+    <div>
+      <div class="mock"><svg id="m3" viewBox="0 0 800 600" role="img" aria-label="Mock: Ratopia-style storeys with free widths"></svg></div>
+      <p class="cap">Mock 3: the same base with Ratopia's freedom kept on one axis. Floors have fixed heights, rooms have their own widths and slide along a floor, stairs place themselves in the gaps, and banners and torches fill the space between.</p>
+    </div>
+    <div class="card">
+      <span class="tag alt">Closer to Ratopia, more to manage</span>
+      <dl>
+        <dt>Grid</dt><dd>Tiles along x and fixed storeys along z. A room is 3–6 tiles wide by its building and tier, like Ratopia's wide, low structures (3×2 to 6×3).</dd>
+        <dt>Gains</dt><dd>Your own layout: crowded or spacious floors, gaps for decor, bases that differ more.</dd>
+        <dt>Costs</dt><dd>Fitting widths becomes a puzzle, and rooms that widen at a tier push their neighbours. 30 buildings at 3–6 tiles needs about 4 floors × 40 tiles, so rooms shrink to fit one screen. Ratopia's players say even its small cities fill "1-2 screens".</dd>
+        <dt>Rules</dt><dd>As option 1, plus widths per building and tier.</dd>
+      </dl>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>The room view is the building's screen</h2>
+  <div class="opt">
+    <div>
+      <div class="mock"><svg id="m4" viewBox="0 0 800 520" role="img" aria-label="Mock: a room view of the kitchen with its workers"></svg></div>
+      <p class="cap">Mock 4: click the Kitchen in the hold and it zooms into the same room, drawn big. The workers stand in their slots, their fit is shown, the empty slot waits for a drag, and the upgrades sit along the bottom (D-1192's board).</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">Why it works side-on</h3>
+      <ul class="tight">
+        <li>One layout for both views: the room in the hold and the room view are the same box, so they never drift apart.</li>
+        <li>The room view holds the decisions (staff, upgrade, its goods), so it is never a stop between actions.</li>
+        <li>Merc bedrooms (FT-046, FT-047) are rooms in the Dormitory's row, opened the same way.</li>
+        <li>The camera never goes closer than the art can carry (Will Wright's rule for The Sims).</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt-band"><div class="wrap two">
+  <div>
+    <h2>From Ratopia: take</h2>
+    <ul class="tight">
+      <li>The cross-section look, with a landmark on the surface (its giant tree).</li>
+      <li>Biome bands by depth, the best and most dangerous at the bottom.</li>
+      <li>Seasons repainting the surface: rain, snow.</li>
+      <li>Wide, low buildings, and workers animated inside them behind a front layer (DevDiary #4).</li>
+      <li>Looks that grow richer with wealth: tidier, with flowers.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>From Ratopia: leave</h2>
+    <ul class="tight">
+      <li>Tile-by-tile digging and hauling, and placed ladders and lifts ("a trap"; lifts jam).</li>
+      <li>Walking that costs time, its top complaint ("2 seconds into 2 minutes").</li>
+      <li>Needing every resource in storage before placing a plan ("could not be more convoluted").</li>
+      <li>A camera too close for planning, and an avatar you walk to build.</li>
+      <li>A controller-first UI on a mouse game.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>For you to pick</h2>
+  <div class="qs">
+    <div class="card"><b class="q">Slots or storeys?</b><p class="e">Option 1, the slot grid, is my pick. Option 2 keeps Ratopia's free widths at the cost of fitting work and a tighter screen.</p></div>
+    <div class="card"><b class="q">The special-cell bonus</b><p class="e">My pick: a matching building on its special cell gets one flat bonus (a number for the paper), and gates stay yes/no. Or the cells could be gates only: the Mine must sit on an ore vein.</p></div>
+    <div class="card"><b class="q">Digging</b><p class="e">My pick: gold per slot, rising with depth, one click (unlock by clicking). Or rows could open with the company's tier instead, at no cost.</p></div>
+  </div>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>The games read for this round</h2>
+  <div class="scroll"><table id="games"></table></div>
+  <p class="mut small" style="margin-top:8px">Two research agents read Ratopia in depth (its developer diaries, the wiki, Steam reviews and discussions) and 30 other games for your six questions. Reddit and some forums could not be reached, and where a claim came from memory rather than a source the report says so (kept in E-0424).</p>
+</div></section>
+
+<script>
+{
+const SP = __SPRITES__;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let seed = 5; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const CAT = { morale: '#c9883a', farm: '#6a9a3a', ind: '#a0522d', pres: '#7d5bbf', quest: '#3d7fb0', thr: '#9b3d3d' };
+const TIER = { wood: ['#8a5a32', '#6b4424', '#a8743f'], brick: ['#9c4a35', '#6f2f22', '#b9654c'], stone: ['#8d877d', '#5f5a52', '#a7a196'] };
+const label = (x, y, t, o = {}) => `<text x="${x}" y="${y}" text-anchor="${o.a || 'middle'}" font-size="${o.s || 11}" font-weight="700" fill="${o.c || '#fff8e8'}" paint-order="stroke" stroke="#1b1712" stroke-width="3" font-family="${o.f || 'Source Sans 3,sans-serif'}">${esc(t)}</text>`;
+const sprite = (k, x, floor, h, flip) => { const s = SP[k]; if (!s) return ''; const w = s[1] * h / s[2]; return `<image href="${s[0]}" x="${flip ? -(x + w) : x}" y="${floor - h}" width="${w}" height="${h}"${flip ? ' transform="scale(-1,1)"' : ''}/>`; };
+// a room box seen side-on: back wall by tier, a floor, beams, its sign, furniture glyph, workers standing inside
+function room(x, y, w, h, o) {
+  const [a, b, c] = TIER[o.tier || 'wood'], col = CAT[o.cat] || '#888';
+  let g = `<g><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${a}"/>`;
+  if (o.tier === 'brick') for (let r = 0; r < h - 12; r += 9) for (let q = (r / 9) % 2 ? 0 : 7; q < w; q += 14) g += `<rect x="${x + q}" y="${y + r + 2}" width="12" height="7" fill="${b}" opacity=".35"/>`;
+  if (o.tier === 'stone') for (let r = 0; r < h - 12; r += 14) for (let q = (r / 14) % 2 ? 0 : 10; q < w; q += 20) g += `<rect x="${x + q}" y="${y + r + 2}" width="18" height="12" rx="2" fill="${c}" opacity=".35"/>`;
+  if (o.tier === 'wood') for (let q = 8; q < w; q += 16) g += `<rect x="${x + q}" y="${y}" width="2" height="${h}" fill="${b}" opacity=".45"/>`;
+  g += `<rect x="${x}" y="${y + h - 9}" width="${w}" height="9" fill="${b}"/><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="#2b1d10" stroke-width="2.5"/>`;
+  g += `<rect x="${x}" y="${y}" width="${w}" height="5" fill="${col}"/>`;
+  if (o.glyph) g += `<text x="${x + w - 18}" y="${y + h - 14}" font-size="${Math.min(22, h * .26)}" text-anchor="middle">${o.glyph}</text>`;
+  (o.w || []).forEach((k, i) => g += sprite(k, x + 6 + i * (w * .32), y + h - 8, h * .66, i % 2));
+  if (o.name) g += label(x + w / 2, y + 17, o.name, { s: 10.5 });
+  if (o.up) g += `<circle cx="${x + w - 9}" cy="${y + 13}" r="7" fill="#f2c230" stroke="#2b1d10"/><text x="${x + w - 9}" y="${y + 17}" text-anchor="middle" font-size="10" font-weight="700" fill="#2b1d10">▲</text>`;
+  return g + `</g>`;
+}
+function roof(x, y, w, t) { const [, b] = TIER[t || 'wood']; return `<polygon points="${x - 6},${y} ${x + w / 2},${y - 26} ${x + w + 6},${y}" fill="${b}" stroke="#2b1d10" stroke-width="2"/>`; }
+function smoke(x, y) { let g = ''; for (let i = 0; i < 3; i++) g += `<circle cx="${x + i * 5}" cy="${y - i * 10}" r="${4 + i * 2.5}" fill="#eee8dd" opacity="${.55 - i * .15}"/>`; return g; }
+function rock(x, y, w, h, band, cost, special) {
+  const fill = { soil: '#6b4a2e', stone: '#5b5650', deep: '#3b2a3f' }[band];
+  let g = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}"/>`;
+  seed = Math.floor(x * 7 + y * 13) + 3; for (let i = 0; i < 9; i++) g += `<circle cx="${x + 6 + rnd() * (w - 12)}" cy="${y + 6 + rnd() * (h - 12)}" r="${2 + rnd() * 4}" fill="#000" opacity=".18"/>`;
+  if (band === 'deep') for (let i = 0; i < 4; i++) g += `<circle cx="${x + 10 + rnd() * (w - 20)}" cy="${y + 10 + rnd() * (h - 20)}" r="2.5" fill="#d07bff" opacity=".8"/>`;
+  if (special === 'ore') for (let i = 0; i < 7; i++) g += `<polygon points="${x + 14 + i * 11},${y + 30 + (i % 3) * 14} ${x + 19 + i * 11},${y + 24 + (i % 3) * 14} ${x + 22 + i * 11},${y + 33 + (i % 3) * 14}" fill="#f2c230"/>`;
+  if (special === 'spring') g += `<ellipse cx="${x + w / 2}" cy="${y + h - 18}" rx="${w * .35}" ry="10" fill="#4fa3d1"/><ellipse cx="${x + w / 2}" cy="${y + h - 21}" rx="${w * .22}" ry="4" fill="#bfe6f7"/>`;
+  if (special === 'vent') g += `<ellipse cx="${x + w / 2}" cy="${y + h - 14}" rx="18" ry="7" fill="#ff7a2a"/><circle cx="${x + w / 2}" cy="${y + h - 34}" r="11" fill="#ffb35a" opacity=".5"/>`;
+  if (special === 'cave') g += `<ellipse cx="${x + w / 2}" cy="${y + h / 2 + 6}" rx="${w * .32}" ry="${h * .3}" fill="#120d0a"/>`;
+  if (special) g += label(x + w / 2, y + 16, { ore: 'ore vein', spring: 'spring', vent: 'hot vent', cave: 'cave' }[special], { s: 10.5, c: '#ffe9a8' });
+  if (cost === '?') g += `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#0b0907" opacity=".55"/>` + label(x + w / 2, y + h / 2 + 5, '?', { s: 16, c: '#a99a85' });
+  else if (cost) g += label(x + w / 2, y + h - 10, `⛏ ${cost} g`, { s: 11, c: '#f3ece0' });
+  return g;
+}
+// the hold: 7 columns and a shaft; surface row + 4 dug rows
+const COLX = c => 14 + c * 106 + (c >= 4 ? 40 : 0), CW = 100, ROWY = [148, 236, 328, 420, 512], RH = 82;
+function surface(late) {
+  let g = `<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc7e6"/><stop offset="1" stop-color="#dcecf2"/></linearGradient></defs><rect width="800" height="240" fill="url(#sky)"/>`;
+  g += `<path d="M0,140 L70,70 L130,110 L210,45 L300,120 L380,80 L450,125 L540,60 L620,110 L700,70 L800,120 L800,240 L0,240 Z" fill="#8e95a3" opacity=".75"/>`;
+  g += `<path d="M0,150 C150,120 260,140 400,128 C560,116 680,140 800,126 L800,240 L0,240 Z" fill="#7d9a52"/>`;
+  g += `<rect x="0" y="226" width="800" height="8" fill="#5f7f3e"/>`;
+  // the landmark at the top of the shaft: the company's banner tree
+  g += `<rect x="434" y="96" width="10" height="134" fill="#5e3b1e"/><polygon points="444,100 486,112 444,124" fill="#b02e26" stroke="#2b1d10"/>` + label(440, 92, 'the banner', { s: 10 });
+  if (late) { g += `<g>${[0, 1, 2].map(i => `<g transform="translate(${592 + i * 16},208)"><rect x="-5" y="0" width="10" height="16" rx="5" fill="#cfc8bb" stroke="#5d5952"/><line x1="0" y1="4" x2="0" y2="11" stroke="#5d5952" stroke-width="1.5"/><line x1="-3" y1="6.5" x2="3" y2="6.5" stroke="#5d5952" stroke-width="1.5"/></g>`).join('')}</g>` + label(608, 202, 'the fallen', { s: 9.5 }); }
+  return g;
+}
+function shaft(y0, y1) {
+  let g = `<rect x="${COLX(4) - 40 + 4}" y="${y0}" width="32" height="${y1 - y0}" fill="#2a2018"/>`;
+  for (let y = y0 + 8; y < y1; y += 14) g += `<line x1="${COLX(4) - 32}" y1="${y}" x2="${COLX(4) - 12}" y2="${y}" stroke="#8b6a42" stroke-width="3"/>`;
+  g += `<line x1="${COLX(4) - 34}" y1="${y0}" x2="${COLX(4) - 34}" y2="${y1}" stroke="#8b6a42" stroke-width="3"/><line x1="${COLX(4) - 10}" y1="${y0}" x2="${COLX(4) - 10}" y2="${y1}" stroke="#8b6a42" stroke-width="3"/>`;
+  return g;
+}
+function hold(svg, late) {
+  let g = surface(late);
+  // ground bands behind the dug rows
+  g += `<rect x="0" y="232" width="800" height="96" fill="#6b4a2e"/><rect x="0" y="326" width="800" height="186" fill="#5b5650"/><rect x="0" y="510" width="800" height="90" fill="#3b2a3f"/>`;
+  g += label(6, 250, 'soil', { a: 'start', s: 10 }) + label(6, 342, 'stone', { a: 'start', s: 10 }) + label(6, 526, 'the deep', { a: 'start', s: 10 });
+  const band = r => r === 1 ? 'soil' : r === 4 ? 'deep' : 'stone';
+  const S = 'westerner-woman/fire-magic:idle', T = 'elf-man/bow:idle';
+  if (late) {
+    const top = [['Mess Hall', 'morale', 'brick', ['easterner-woman/cooking:idle', 'elf-woman/holy:idle'], '🍲', 1, 1], ['Dormitory', 'morale', 'brick', [], '🛏️', 0, 0], ['Guild Hall', 'pres', 'stone', ['northerner-man/weapon-and-shield:idle'], '🏛️', 1, 0], null, ['Kitchen', 'farm', 'brick', ['easterner-woman/cooking:work'], '🥘', 0, 1], ['Market', 'pres', 'wood', [S], '⚖️', 0, 0], ['Farm', 'farm', 'wood', ['wolfkin-man/animal-companion:idle'], '🌾', 0, 0]];
+    top.forEach((r, c) => { if (!r) return; const x = COLX(c), y = ROWY[0] - 4; g += roof(x, y, CW, r[2]) + room(x, y, CW, RH, { name: r[0], cat: r[1], tier: r[2], w: r[3], glyph: r[4], up: r[5] }) + (r[6] ? smoke(x + CW - 20, y - 30) : ''); });
+    const rows = [
+      [['Workshop', 'ind', 'wood', ['catkin-man/alchemy:work'], '🔨'], ['Tavern', 'morale', 'wood', ['orc-woman/two-handed-graceful:idle'], '🍺'], ['Mine', 'ind', 'stone', ['dragonkin-man/draconic:work'], '⛏️', 'ore'], ['Infirmary', 'morale', 'wood', [], '⚕️'], ['Brewery', 'farm', 'wood', [], '🍯', 'spring'], ['Library', 'pres', 'brick', ['elf-woman/holy:idle'], '📚'], ['Storeroom', 'ind', 'wood', [], '📦']],
+      [['Smithy', 'ind', 'stone', ['northerner-man/weapon-and-shield:work'], '⚒️', 'vent', 1], ['War Room', 'quest', 'stone', [T], '🗺️'], ['Prison', 'thr', 'stone', [], '⛓️'], ['Training Pit', 'thr', 'stone', [], '🥊'], null, null, null],
+      [['Reliquary', 'quest', 'stone', [], '🏺'], null, null, null, 'rock', 'rock', 'cave'],
+      ['?', '?', 'rock', '?', '?', 'vent', '?'],
+    ];
+    rows.forEach((row, ri) => row.forEach((r, c) => {
+      const x = COLX(c), y = ROWY[ri + 1];
+      if (Array.isArray(r)) g += room(x, y, CW, RH, { name: r[0], cat: r[1], tier: r[2], w: r[3], glyph: r[4], up: r[6] }) + (r[5] ? label(x + CW / 2, y + 31, `on its ${r[5] === 'ore' ? 'ore vein' : r[5] === 'vent' ? 'hot vent' : r[5]} +X`, { s: 9.5, c: '#ffe9a8' }) : '');
+      else if (r === null) g += `<rect x="${x}" y="${y}" width="${CW}" height="${RH}" fill="#2c231b" stroke="#f3ece0" stroke-opacity=".5" stroke-dasharray="5 4"/>` + label(x + CW / 2, y + RH / 2 + 6, '+', { s: 20, c: '#f3ece0' });
+      else if (r === '?') g += rock(x, y, CW, RH, band(ri + 1), '?');
+      else if (r === 'rock') g += rock(x, y, CW, RH, band(ri + 1), [0, 20, 40, 70, 110][ri + 1]);
+      else g += rock(x, y, CW, RH, band(ri + 1), [0, 20, 40, 70, 110][ri + 1], r);
+    }));
+    g += shaft(ROWY[0] + 40, 596);
+    g += `<rect x="335" y="138" width="34" height="18" rx="3" fill="#5a3d22" stroke="#2b1d10"/><text x="352" y="152" text-anchor="middle" font-size="12">💀🐉</text>`;
+  } else {
+    const top = [['Mess Hall', 'morale', 'wood', ['easterner-woman/cooking:idle'], '🍲', 0, 1], ['Dormitory', 'morale', 'wood', ['elf-man/bow:idle'], '🛏️', 0, 0], null, null, ['Kitchen', 'farm', 'wood', ['elf-woman/holy:work'], '🥘', 0, 1], null, ['Farm', 'farm', 'wood', ['wolfkin-man/animal-companion:idle'], '🌾']];
+    top.forEach((r, c) => { const x = COLX(c), y = ROWY[0] - 4; if (!r) { g += `<rect x="${x}" y="${y + 20}" width="${CW}" height="${RH - 20}" fill="rgba(255,255,255,.14)" stroke="#2b1d10" stroke-opacity=".6" stroke-dasharray="5 4"/>` + label(x + CW / 2, y + RH / 2 + 14, '+', { s: 20, c: '#2b1d10' }); return; } g += roof(x, y, CW, r[2]) + room(x, y, CW, RH, { name: r[0], cat: r[1], tier: r[2], w: r[3], glyph: r[4] }) + (r[6] ? smoke(x + CW - 20, y - 30) : ''); });
+    const row1 = ['rock', 'rock', ['Mine', 'ind', 'wood', ['dragonkin-man/draconic:work'], '⛏️', 'ore'], 'rock', 'spring', 'rock', 'rock'];
+    row1.forEach((r, c) => { const x = COLX(c), y = ROWY[1]; if (Array.isArray(r)) g += room(x, y, CW, RH, { name: r[0], cat: r[1], tier: r[2], w: r[3], glyph: r[4] }) + label(x + CW / 2, y + 31, "on its ore vein +X", { s: 9.5, c: '#ffe9a8' }); else if (r === 'rock') g += rock(x, y, CW, RH, 'soil', 20); else g += rock(x, y, CW, RH, 'soil', 20, r); });
+    for (let ri = 2; ri <= 4; ri++) for (let c = 0; c < 7; c++) g += rock(COLX(c), ROWY[ri], CW, RH, band(ri), ri === 2 && (c === 2 || c === 4) ? 40 : '?');
+    g += shaft(ROWY[0] + 40, ROWY[1] + RH);
+    g += label(400, 30, 'week 3', { s: 14, f: 'Cinzel,serif' });
+  }
+  svg.innerHTML = g;
+}
+hold(document.getElementById('m1'), true);
+hold(document.getElementById('m2'), false);
+
+// option 2: Ratopia-style storeys, free widths along fixed floors
+function storeys(svg) {
+  let g = surface(true);
+  g += `<rect x="0" y="232" width="800" height="368" fill="#5b5650"/><rect x="0" y="232" width="800" height="90" fill="#6b4a2e"/>`;
+  const floors = [146, 240, 334, 428, 522], H = 78;
+  const rows = [
+    [[14, 150, 'Mess Hall', 'morale', 'brick', ['easterner-woman/cooking:idle', 'elf-woman/holy:idle', 'elf-man/bow:idle'], '🍲'], [180, 90, 'Dormitory', 'morale', 'brick', [], '🛏️'], [290, 120, 'Guild Hall', 'pres', 'stone', ['northerner-man/weapon-and-shield:idle'], '🏛️'], [470, 100, 'Kitchen', 'farm', 'brick', ['easterner-woman/cooking:work'], '🥘'], [600, 186, 'Farm', 'farm', 'wood', ['wolfkin-man/animal-companion:idle'], '🌾']],
+    [[14, 130, 'Workshop', 'ind', 'wood', ['catkin-man/alchemy:work'], '🔨'], [170, 70, 'Tavern', 'morale', 'wood', [], '🍺'], [300, 140, 'Mine', 'ind', 'stone', ['dragonkin-man/draconic:work', 'orc-woman/two-handed-graceful:idle'], '⛏️'], [470, 90, 'Library', 'pres', 'brick', ['elf-woman/holy:idle'], '📚'], [590, 110, 'Brewery', 'farm', 'wood', [], '🍯']],
+    [[14, 110, 'Smithy', 'ind', 'stone', ['northerner-man/weapon-and-shield:work'], '⚒️'], [150, 170, 'War Room', 'quest', 'stone', ['elf-man/bow:idle'], '🗺️'], [470, 80, 'Prison', 'thr', 'stone', [], '⛓️'], [580, 120, 'Training Pit', 'thr', 'stone', [], '🥊']],
+    [[14, 100, 'Reliquary', 'quest', 'stone', [], '🏺']],
+  ];
+  rows.forEach((row, ri) => {
+    const y = floors[ri];
+    if (ri > 0) g += `<rect x="0" y="${y - 6}" width="800" height="${H + 12}" fill="#2c231b" opacity=".8"/>`;
+    row.forEach(r => { if (ri === 0) g += roof(r[0], y - 4, r[1], r[4]); g += room(r[0], ri === 0 ? y - 4 : y, r[1], H, { name: r[2], cat: r[3], tier: r[4], w: r[5], glyph: r[6] }); });
+    // auto stairs in the first gap, banners and torches in the others
+    if (ri < 3) { const gx = ri === 0 ? 418 : ri === 1 ? 210 : 340; g += `<g opacity=".95">${[0, 1, 2, 3, 4].map(i => `<rect x="${gx + i * 8}" y="${y + H - 6 + i * 18}" width="20" height="5" fill="#8b6a42"/>`).join('')}</g>`; }
+    if (ri === 1) g += `<rect x="252" y="${y + 18}" width="16" height="36" fill="#b02e26"/><polygon points="252,${y + 54} 260,${y + 46} 268,${y + 54}" fill="#2c231b"/>` + `<circle cx="452" cy="${y + 28}" r="6" fill="#ffb35a"/><rect x="450" y="${y + 33}" width="4" height="16" fill="#5e3b1e"/>`;
+    if (ri === 2) g += `<circle cx="352" cy="${y + 28}" r="6" fill="#ffb35a"/><rect x="350" y="${y + 33}" width="4" height="16" fill="#5e3b1e"/>` + `<text x="400" y="${y + 52}" font-size="20">🗿</text>`;
+  });
+  g += label(470, floors[3] + 40, 'undug: 40 tiles of stone', { s: 11, c: '#e6dccb' });
+  svg.innerHTML = g;
+}
+storeys(document.getElementById('m3'));
+
+// the room view: the kitchen, big
+function roomView(svg) {
+  let g = `<rect width="800" height="520" fill="#1b1712"/>`;
+  g += room(30, 24, 740, 360, { tier: 'brick', cat: 'farm' });
+  g += `<rect x="560" y="120" width="140" height="150" rx="10" fill="#6f6a62" stroke="#2b1d10" stroke-width="3"/><rect x="590" y="190" width="80" height="60" rx="30" fill="#ff8a2a"/><rect x="598" y="200" width="64" height="48" rx="24" fill="#ffd27a" opacity=".8"/>` + label(630, 112, 'oven', { s: 12 });
+  g += `<rect x="90" y="250" width="200" height="16" fill="#6b4424"/><rect x="100" y="266" width="10" height="100" fill="#5e3b1e"/><rect x="270" y="266" width="10" height="100" fill="#5e3b1e"/><text x="130" y="246" font-size="28">🥕🍞🧀</text>`;
+  g += `<rect x="70" y="70" width="150" height="10" fill="#5e3b1e"/><text x="80" y="66" font-size="24">🍯🧂🍷</text>`;
+  g += label(400, 58, 'Kitchen · tier 2, brick', { s: 20, f: 'Cinzel,serif' });
+  g += sprite('easterner-woman/cooking:work', 330, 376, 210) + sprite('elf-woman/holy:work', 470, 376, 205, 1);
+  const chip = (x, name, fit, col) => `<rect x="${x}" y="392" width="160" height="40" rx="8" fill="#2a2118" stroke="${col}" stroke-width="2"/><text x="${x + 10}" y="410" font-size="13" font-weight="700" fill="#efe6d6">${esc(name)}</text><text x="${x + 10}" y="426" font-size="12" fill="${col}">${esc(fit)}</text>`;
+  g += chip(300, 'Yunqiao', 'Cooking 4 · great fit', '#7fc96f') + chip(470, 'Tavi', 'Cooking 1 · weak fit', '#e8b64a');
+  g += `<rect x="640" y="392" width="130" height="40" rx="8" fill="none" stroke="#f3ece0" stroke-opacity=".6" stroke-dasharray="5 4"/>` + label(705, 417, '+ drag a merc', { s: 12 });
+  g += `<rect x="30" y="444" width="740" height="62" rx="10" fill="#efe6d6"/>`;
+  ['Woodenware ✓', 'Pottery', 'Fine supplies 🔒', 'Brick oven ▲'].forEach((t, i) => g += `<rect x="${44 + i * 182}" y="456" width="170" height="38" rx="8" fill="${i === 3 ? '#f2c230' : '#fbf7ef'}" stroke="#2b1d10"/><text x="${129 + i * 182}" y="480" text-anchor="middle" font-size="14" font-weight="700" fill="#2a2118">${esc(t)}</text>`);
+  g += `<rect x="40" y="32" width="96" height="28" rx="6" fill="#efe6d6" stroke="#2b1d10"/><text x="88" y="51" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2118">← the hold</text>`;
+  svg.innerHTML = g;
+}
+roomView(document.getElementById('m4'));
+
+const G = [
+  ['Ratopia', 'Side-on rat city: 1×1 tiles, buildings 2×2 to 8×3, biomes by depth, a giant tree on the surface; top complaints travel time and space', 'https://casselgames-eng.imweb.me/ratopiadevdiary/?bmode=view&idx=12837061'],
+  ['XCOM (2012)', 'The "ant farm": 24 slots under a fixed top, digging costs more by depth, steam vents on the lowest rows', 'https://www.ufopaedia.org/index.php/XCOM_HQ'],
+  ['XCOM 2', 'The Avenger: 12 rooms, rubble cleared by engineers, power coils in lower rows, "the ant farm view, the side view"', 'https://www.gamegrin.com/previews/xcom-2-gamescom-interview/'],
+  ['Fallout Shelter', 'Vault rooms 3 wide merging to 9, dwellers dragged onto rooms; overlapped sprites hard to pick', 'https://fallout.wiki/wiki/Fallout_Shelter_rooms'],
+  ['Oxygen Not Included', 'Enclosure rooms with sizes, decor radius sums, biomes by depth; "the travel times ... kill my fun"', 'https://oxygennotincluded.wiki.gg/wiki/Room'],
+  ['This War of Mine', 'A fixed cut-away house: "side-scroll view turned out to be the best"', 'https://80.lv/articles/this-war-of-mine-a-game-about-civilians-in-war'],
+  ['Darkest Dungeon', 'A mercenary company\'s hamlet, weekly; heroes dragged into building slots; tiers from run-down to welcoming', 'https://darkestdungeon.wiki.gg/wiki/Hamlet'],
+  ['Tiny Tower', 'One floor one business, three workers, a "dream job" each', 'https://en.wikipedia.org/wiki/Tiny_Tower'],
+  ['Spiritfarer', 'Buildings stack on a boat, ladders placed for you, free to rearrange', 'https://www.thegamer.com/spiritfarer-best-boat-layouts-tips/'],
+  ['Sheltered 1 and 2', 'A side-on bunker; "agonising amount of micromanagement and clicking"', 'https://pcgamesn.com/sheltered/sheltered-review'],
+  ['Hammerting', 'A side-on dwarf mountain, better materials deeper; Mixed, "feels like a chore"', 'https://pcgamer.com/hammerting-review'],
+  ['Mr. Prepper', 'A plain house above a secret bunker: the ground line at its clearest', 'https://www.thexboxhub.com/mr-prepper-review/'],
+  ['Against the Storm', 'Decor as counts toward a hearth level, "without the micromanagement"', 'https://eremitegames.com/hubs-system/'],
+  ['Valheim', 'Comfort counts only the best item of each kind', 'https://www.pcgamer.com/increase-valheim-comfort-level-max'],
+  ['Foundation, Songs of Syx', 'Paths worn by walking, loved; optional speed roads', 'https://www.pcgamesn.com/foundation/roads-desire-paths-city-builders'],
+  ['Banished, Northgard, Anno 1800', 'Terrain gates (hillside mines), cell slots, hand-made islands with dealt fertility', 'https://banished.fandom.com/wiki/Mine'],
+  ['Civilization VI, Terraria', 'Adjacency and happiness that grew calculators and mods to remove them', 'https://www.pcgamer.com/14-tiny-things-that-drive-me-crazy-about-civ-6'],
+];
+document.getElementById('games').innerHTML = '<thead><tr><th>Game</th><th>What it showed</th></tr></thead><tbody>' + G.map(r => `<tr><td><a href="${esc(r[2])}" target="_blank" rel="noopener"><b>${esc(r[0])}</b></a></td><td>${esc(r[1])}</td></tr>`).join('') + '</tbody>';
+}
+</script>
