@@ -52,7 +52,7 @@ th.n,td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 #scr[data-fg=hidden] .deco{opacity:0}
 #scr[data-fg=hidden] .stair:not(.inuse){opacity:0}
 #scr[data-art=chibi] .deco{display:none}
-#scr[data-layer=decorate] .deco,#scr[data-layer=decorate] .stair{opacity:1}
+#scr[data-layer=decorate] .deco,#scr[data-layer=decorate] .stair,#scr[data-fg=full] .stair{opacity:1}
 .dh{display:none}#scr[data-layer=decorate] .dh{display:inline}
 #scr[data-layer=decorate] .deco,#scr[data-layer=decorate] .stair{cursor:grab}
 .tray{display:none}#scr[data-layer=decorate] .tray{display:inline}
@@ -434,10 +434,10 @@ function hud() {
   g += T(328, 1041, 'Art', { s: 13, c: '#f0e6d2', st: false });
   [['painted', 'Painted'], ['chibi', 'Chibi']].forEach(([k, t], i) => g += chip(358 + i * 70, 1020, 66, 32, t, { act: 'art-' + k, on: art === k, s: 12.5 }));
   g += T(494, 1041, 'Foreground', { s: 13, c: '#f0e6d2', st: false });
-  [['solid', 'Solid'], ['faded', 'Faded'], ['hidden', 'Hidden']].forEach(([k, t], i) => g += chip(574 + i * 58, 1020, 54, 32, t, { act: 'fg-' + k, on: fg === k, s: 12 }));
-  g += T(750, 1041, 'Labels', { s: 13, c: '#f0e6d2', st: false });
-  [['all', 'All'], ['titles', 'Titles'], ['off', 'Off']].forEach(([k, t], i) => g += chip(804 + i * 56, 1020, 52, 32, t, { act: 'lab-' + k, on: lab === k, s: 12 }));
-  g += chip(984, 1020, 74, 32, 'ⓘ Key', { act: 'key', on: scr.hasAttribute('data-key'), onFill: '#36c3d9', s: 12.5 });
+  [['full', 'Full'], ['solid', 'Solid'], ['faded', 'Faded'], ['hidden', 'Hidden']].forEach(([k, t], i) => g += chip(574 + i * 58, 1020, 54, 32, t, { act: 'fg-' + k, on: fg === k, s: 12 }));
+  g += T(808, 1041, 'Labels', { s: 13, c: '#f0e6d2', st: false });
+  [['all', 'All'], ['titles', 'Titles'], ['off', 'Off']].forEach(([k, t], i) => g += chip(862 + i * 56, 1020, 52, 32, t, { act: 'lab-' + k, on: lab === k, s: 12 }));
+  g += chip(1042, 1020, 74, 32, 'ⓘ Key', { act: 'key', on: scr.hasAttribute('data-key'), onFill: '#36c3d9', s: 12.5 });
   g += chip(1150, 1020, 52, 32, '−', { act: 'zoom-out', s: 18 }) + chip(1208, 1020, 56, 32, '+', { act: 'zoom-in', s: 18 });
   return g;
 }
@@ -728,6 +728,7 @@ if (h === 'chibi') setArt('chibi');
 if (h === 'key') { scr.setAttribute('data-key', ''); redrawHud(); }
 if (h === 'titles') { lab = 'titles'; scr.dataset.lab = lab; redrawHud(); }
 if (h === 'zoom2') zoomAt(400, 420, 2.2, false);
+if (h === 'full') { fg = 'full'; scr.dataset.fg = fg; redrawHud(); }
 // ---- the 1920 x 1080 screen scales to the page width
 const st9 = document.getElementById('st9'), box9 = document.getElementById('box9');
 const fit9 = () => { const k = Math.min(1, document.getElementById('fit9').clientWidth / 1920); st9.style.transform = `scale(${k})`; box9.style.height = 1080 * k + 'px'; };

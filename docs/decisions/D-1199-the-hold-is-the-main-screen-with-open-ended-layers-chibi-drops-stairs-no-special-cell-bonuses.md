@@ -28,3 +28,5 @@ E-0426 round 8 put the jobs board into the hold's Jobs layer and proposed chibi 
 ## Consequences
 
 Special cells leave the hold's design entirely; the placement rules are now: Farm and Pasture on the ground floor, the Mine below ground, everything else anywhere (the Torture Chamber too, D-1103 point 828).
+
+The foreground toggle has four levels (D-1103 point 829, "have an extra foreground option that also make stairs solid"): Full (decorations and stairs solid), Solid (decorations solid, stairs ghosted unless in use), Faded and Hidden; built in the mock (page version 10).
