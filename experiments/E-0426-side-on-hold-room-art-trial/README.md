@@ -35,3 +35,12 @@ The four-tiers-per-call sheet keeps a room recognisable when its three pieces ar
 ## Next
 
 The designer's call on the room view; the jobs menu redesign (research running).
+
+## Rounds 2 and 3 (D-1103 points 813-814)
+
+- **Round 2** (`gen.mjs` sheet2, $0.094): six tier sheets with a palette per tier (dark logs, honey wood and whitewash, blue-grey stone, marble and gold), the signature piece's shape named, four free spots kept; and a stage-style Kitchen view. Haiku: same room 7-9, tiers distinct 7-8 (was 7), the weakest step mostly T1 to T2.
+- **Round 3** (`views4`, 2048x1536, $0.019 a call, four calls): the four tiers as four 1024x768 room views in one call. Haiku: same room 9 on all four, tiers distinct 8-9, floors to the bottom edge. One call per building and place gives pictures for both the hold and the zoom, so the room view needs no separate art: a full set about $0.90 on Batch.
+- **The page:** The Hold, Near-Final, https://claude.ai/artifact/Roff3BsWLAKrMEbNzeop6i (`page/hold-source.html`): a clickable 1280x800 base screen (top bar, the hold with shared roofs, a timber frame, foreground ladders with handles, every room indicator: tier numeral, name, upgrades ready, alert, key number, slots, special cell, dig prices), mercs at work, rest and leisure in two-frame loops with an outline and shadow, a reassigned merc walking, particles and props; click a room to zoom into its view with its panel (workers, upgrades) and a moment's line. Haiku on the zoom: "the zoomed room reads as much richer and livelier than a tile".
+- **Spend:** OpenAI $0.24 of $1 (16 calls); Haiku about $0.05.
+- **Props per building** (engine trees, `tree.ts` treeOf): 3 tiers; 2-12 product unlocks on production buildings; 3-15 specials (Market and Arsenal 15); a few toggles. Proposed: products as goods icons on a display shelf, physical specials as props in four spots, toggles nothing.
+

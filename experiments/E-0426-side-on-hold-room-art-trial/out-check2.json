@@ -1,0 +1,52 @@
+{
+ "kitchen2-above": {
+  "same_room": 8,
+  "tiers_distinct": 8,
+  "weakest_step": "T2 and T4 look most alike. Both have pale plaster or marble walls, exposed timber beams, a warm wood floor, and the same arched hearth silhouette. The main differences are brick versus white marble and the red banners and gold trim in T4.",
+  "floor_to_bottom": true,
+  "clean": true
+ },
+ "dormitory2-above": {
+  "same_room": 8,
+  "tiers_distinct": 8,
+  "weakest_step": "T3 to T4. Both use the same dark wood wardrobe, blue bedding, and window placement. T4's gold trim, red rug, banners, and sconces are the main changes, so the step is mostly additive rather than a shift in material or base colour.",
+  "floor_to_bottom": true,
+  "clean": true
+ },
+ "smithy2-below": {
+  "same_room": 9,
+  "tiers_distinct": 8,
+  "weakest_step": "T1 and T2 look most alike. Both use warm brown and orange tones, wooden posts, and the same firelit furnace glow. T2 mainly differs by its cream walls and plank floor, which is a smaller colour and material shift than the other steps.",
+  "floor_to_bottom": true,
+  "clean": true
+ },
+ "guildhall2-above": {
+  "same_room": 7,
+  "tiers_distinct": 8,
+  "weakest_step": "T1 and T2 look most alike. Both use warm brown wood, the same furniture layout, and the same purple banner. T2 separates itself only through its cream plaster walls and lighter floor, so at a glance the wood tones blur together.",
+  "floor_to_bottom": true,
+  "clean": true
+ },
+ "prison2-below": {
+  "same_room": 8,
+  "tiers_distinct": 8,
+  "weakest_step": "T1 and T2 look most alike. Both have exposed wooden beams, warm lamplight, a key banner by the table and a red cloth behind the bars, so the step from T1 to T2 reads mainly as a wall-colour change from dark stone to pale plaster and brick.",
+  "floor_to_bottom": true,
+  "clean": true
+ },
+ "library2-above": {
+  "same_room": 8,
+  "tiers_distinct": 7,
+  "weakest_step": "T1 and T2 look most alike. Both use warm brown and orange wood with the same arched bookshelf, desk, globe, and chest. The main difference is the walls (dark logs in T1, cream plaster in T2), so a player could miss the upgrade at a glance.",
+  "floor_to_bottom": true,
+  "clean": true
+ },
+ "kitchen-above": {
+  "same_room": 7,
+  "tiers_distinct": 7,
+  "weakest_step": "T2 and T3: both have a brick firebox with the cauldron hung over it, the same shelf and table placement, and similar warm brown tones at a glance. The main differences are the wall material (wood in T2, grey stone in T3) and the lantern.",
+  "floor_to_bottom": true,
+  "clean": false
+ },
+ "_cost": 0.0196
+}

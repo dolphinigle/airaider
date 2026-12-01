@@ -1,0 +1,31 @@
+{
+ "views-kitchen": {
+  "same_room": 9,
+  "tiers_distinct": 8,
+  "weakest_step": "T1 vs T2",
+  "floor_to_bottom": true,
+  "clean": true
+ },
+ "views-smithy": {
+  "same_room": 9,
+  "tiers_distinct": 8,
+  "weakest_step": "T1 vs T2",
+  "floor_to_bottom": true,
+  "clean": true
+ },
+ "views-dormitory": {
+  "same_room": 9,
+  "tiers_distinct": 9,
+  "weakest_step": "T1 vs T2",
+  "floor_to_bottom": true,
+  "clean": false
+ },
+ "views-guildhall": {
+  "same_room": 9,
+  "tiers_distinct": 8,
+  "weakest_step": "T2 and T3",
+  "floor_to_bottom": true,
+  "clean": true
+ },
+ "_cost": 0.0116
+}

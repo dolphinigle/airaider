@@ -20,7 +20,7 @@ for f in sorted(os.listdir(os.path.join(H, 'raw'))):
         big = sorted([s for _, s in big], key=lambda s: (round(s[0].start / 300), s[1].start))
         for j, s in enumerate(big): im.crop((s[1].start, s[0].start, s[1].stop, s[0].stop)).save(os.path.join(H, 'cut', f'prop-{j + 1}.png'))
         continue
-    if n.endswith('-view'): im.convert('RGB').save(os.path.join(H, 'cut', f'{n}.jpg'), quality=90); continue
+    if n.endswith('-view') or n == 'stage': im.convert('RGB').save(os.path.join(H, 'cut', f'{n}.jpg'), quality=90); continue
     x0, x1 = gutter(a, 0); y0, y1 = gutter(a, 1)
     boxes = [(0, 0, x0, y0), (x1, 0, im.width, y0), (0, y1, x0, im.height), (x1, y1, im.width, im.height)]
     for t, b in enumerate(boxes): im.crop(b).convert('RGB').save(os.path.join(H, 'cut', f'{n}-t{t + 1}.jpg'), quality=90)
