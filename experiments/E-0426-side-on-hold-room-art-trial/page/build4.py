@@ -12,5 +12,8 @@ for k in (1, 2):
 for t in range(1, 5):
     for pre, key in (('views-kitchen', 'vk'), ('one-kitchen', 'ok')):
         im = Image.open(os.path.join(E, f'{pre}-t{t}.jpg')).convert('RGB'); im = im.resize((560, int(im.height * 560 / im.width)), Image.LANCZOS); A[f'{key}{t}'] = uri(im, 'JPEG', quality=84)
+for t in range(1, 7):
+    for pre, key in (('six-kitchen', 'sk'), ('six-smithy', 'ss')):
+        im = Image.open(os.path.join(E, f'{pre}-t{t}.jpg')).convert('RGB'); im = im.resize((420, int(im.height * 420 / im.width)), Image.LANCZOS); A[f'{key}{t}'] = uri(im, 'JPEG', quality=84)
 json.dump({'A': A, 'DIM': DIM}, open(os.path.join(T, 'hold4-art.json'), 'w'))
 print(len(A), round(sum(len(v) for v in A.values()) / 1e6, 2), 'MB', DIM)

@@ -29,4 +29,7 @@ D-1194 linked the hold's floors by foreground ladders. The designer ruled the ar
 
 ## Consequences
 
+Round 5 (D-1103 point 820, accepted as "very cute"): the hold zooms freely; mercs keep the outline (glow dropped); the room labels (title, effect) get their own toggle; a sheet of six tiers (3072x1536, 3x2) holds up, so later tiers 5 and 6 are full redraws in the same call; raids draw their 16:9 battle stage on demand from the room's panel (proposal).
+
+
 Art per building and place stays one 2048x1536 call for the four tiers (E-0426 round 4: four separate calls cost 2.2 times as much and stop being the same room). New art: decorations (twelve came from one transparent 1536x1024 call, $0.012) and two stair flights (one call). The corridor is game-drawn strips. No chibi room set (Claude's answer to point 817's question, the designer to confirm).

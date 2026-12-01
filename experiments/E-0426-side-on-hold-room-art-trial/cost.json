@@ -284,5 +284,44 @@
     "cost": 0.01086,
     "ms": 25195,
     "ok": true
+  },
+  {
+    "at": "2026-12-01T11:55:36.510Z",
+    "sheet": "six-smithy",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3072x1536",
+    "quality": "medium",
+    "status": 200,
+    "in": 657,
+    "out": 484,
+    "cost": 0.01781,
+    "ms": 37258,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T11:55:39.007Z",
+    "sheet": "six-kitchen",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3072x1536",
+    "quality": "medium",
+    "status": 200,
+    "in": 639,
+    "out": 484,
+    "cost": 0.01772,
+    "ms": 39761,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T11:57:11.639Z",
+    "sheet": "six-kitchen-xl",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3840x1920",
+    "quality": "medium",
+    "status": 200,
+    "in": 639,
+    "out": 675,
+    "cost": 0.02345,
+    "ms": 48425,
+    "ok": true
   }
 ]

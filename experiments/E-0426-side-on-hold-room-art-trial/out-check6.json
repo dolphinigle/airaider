@@ -1,0 +1,43 @@
+{
+ "six-kitchen": {
+  "same_room": 9,
+  "tiers_distinct": 9,
+  "weakest_step": "T1 vs T2",
+  "t5_t6_clearly_better_than_t4": 9,
+  "t5_t6_look_good": 8,
+  "floor_to_bottom": true,
+  "clean_cuts": true,
+  "detail_quality": 8,
+  "notes": "Fireplace, cauldron, shelves, table and window hold position across all six. T1 and T2 share the same cabin layout and differ mainly in floor and wall tone. T5 and T6 add clear gold, marble, and glow upgrades over T4. Floors reach the bottom edge in every panel. Cuts are clean with no neighbour bleed."
+ },
+ "six-smithy": {
+  "same_room": 9,
+  "tiers_distinct": 7,
+  "weakest_step": "T1 vs T2",
+  "t5_t6_clearly_better_than_t4": 8,
+  "t5_t6_look_good": 7,
+  "floor_to_bottom": true,
+  "clean_cuts": true,
+  "detail_quality": 8,
+  "notes": "Same forge layout across all six. T4-T6 escalate clearly (banners, gold trim, chandeliers, marble, blue glow). T1-T3 share beams, barrel, and rack and differ mainly in lighting and floor, so they read as close. T6 blue glow is slightly overdone."
+ },
+ "_cost": 0.0035,
+ "six-kitchen-xl": {
+  "same_room": 9,
+  "tiers_distinct": 8,
+  "weakest_step": "T1 and T2 (same wooden beams, table, and shelf layout; mainly a lighting and wall-colour change)",
+  "t5_t6_clearly_better_than_t4": 8,
+  "t5_t6_look_good": 8,
+  "floor_to_bottom": true,
+  "clean_cuts": true,
+  "detail_quality": 7,
+  "notes": "Shared fireplace, window, shelf, and table layout holds across all tiers. Richness rises from rustic wood (T1) through stone (T3) to gilded marble (T5) and teal crystal with blue fire (T6). T4 and T5 share a layout, so the step there relies on palette and materials. Floors reach the bottom edge in every panel."
+ },
+ "xl_vs_3072_t3": {
+  "A": 7,
+  "B": 8,
+  "better": "B",
+  "why": "B has crisper stone and wood detail, cleaner lighting, and fewer visible artifacts. A is clean but softer, with a blurrier window view and less defined background textures.",
+  "A_is": "xl"
+ }
+}

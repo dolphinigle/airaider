@@ -1,0 +1,20 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' }); const p = await b.newPage({ viewport: { width: 1400, height: 1100 } });
+const errs = []; p.on('pageerror', e => errs.push(e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text()));
+await p.goto('file:///home/irvan/.claude/jobs/83f622ce/tmp/side/hold4-page.html'); await p.waitForTimeout(800);
+const tf = () => p.evaluate(() => document.querySelector('#world').style.transform || 'none');
+const box = await p.locator('#scr').boundingBox(); const sx = box.width / 1280;
+await p.mouse.move(box.x + 400 * sx, box.y + 420 * sx); await p.mouse.wheel(0, -400); await p.waitForTimeout(200); console.log('after wheel', await tf());
+await p.mouse.down(); await p.mouse.move(box.x + 300 * sx, box.y + 380 * sx, { steps: 5 }); await p.mouse.up(); await p.waitForTimeout(100); console.log('after pan', await tf());
+await p.mouse.click(box.x + 1212 * sx + 20, box.y + 770 * sx); await p.waitForTimeout(800); console.log('after + button', await tf());
+await p.mouse.click(box.x + 1050 * sx, box.y + 30 * sx); await p.waitForTimeout(900); console.log('after back', await tf());
+const k = await p.locator('#scr .room[data-room="kitchen"]').boundingBox(); await p.mouse.click(k.x + k.width / 2, k.y + 40); await p.waitForTimeout(900);
+console.log('after room click', await tf(), 'panel', await p.evaluate(() => document.querySelector('#panel').style.display));
+await p.mouse.click(box.x + 1050 * sx, box.y + 30 * sx); await p.waitForTimeout(900);
+await p.mouse.click(box.x + 982 * sx, box.y + 770 * sx); await p.waitForTimeout(100); console.log('labels', await p.evaluate(() => document.querySelector('#scr').dataset.lab), 'ixe visible', await p.evaluate(() => getComputedStyle(document.querySelector('.ixe')).display));
+// decorate: drag a decoration from the tray onto a corridor
+await p.mouse.click(box.x + 530 * sx, box.y + 770 * sx); await p.waitForTimeout(100);
+const n0 = await p.locator('#decos .deco').count();
+await p.mouse.move(box.x + 70 * sx, box.y + 750 * sx); await p.mouse.down(); await p.mouse.move(box.x + 500 * sx, box.y + 450 * sx, { steps: 6 }); await p.mouse.up();
+console.log('decos', n0, '->', await p.locator('#decos .deco').count(), 'mode', await p.evaluate(() => document.querySelector('#scr').dataset.mode));
+console.log('errors', errs); await b.close();

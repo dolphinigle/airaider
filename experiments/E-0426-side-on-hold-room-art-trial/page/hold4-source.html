@@ -30,6 +30,8 @@ p{margin:0 0 12px;max-width:80ch}
 .layers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .layers figure{margin:0}.layers svg{width:100%;height:auto;display:block;border-radius:8px;background:#1a1510}
 .layers figcaption{font-size:14px;margin-top:4px}.layers figcaption b{font-family:Cinzel,serif}
+.six{display:grid;grid-template-columns:110px repeat(6,minmax(0,1fr));gap:6px;align-items:center}.six img{width:100%;border-radius:5px;display:block}.six .lab{font-size:14px;font-weight:700}
+@media(max-width:800px){.six{grid-template-columns:repeat(3,minmax(0,1fr))}.six .lab{grid-column:1/-1}}
 .cmp{display:grid;grid-template-columns:120px repeat(4,minmax(0,1fr));gap:8px;align-items:center}
 .cmp img{width:100%;border-radius:6px;display:block}
 .cmp .lab{font-size:14px;font-weight:700}
@@ -59,6 +61,9 @@ th.n,td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .tray{display:none}#scr[data-mode=decorate] .tray{display:inline}
 #scr[data-mode=decorate] .hud{display:none}
 #scr[data-zoom] .hud,#scr[data-zoom] #ind{display:none}
+#scr[data-lab=titles] .ixe,#scr[data-lab=off] .ixe,#scr[data-lab=off] .ixt,#scr[data-lab=titles] #wtag,#scr[data-lab=off] #wtag{display:none}
+#scr.panning{cursor:grabbing}
+#scr[data-mode=play] .stair,#scr[data-mode=play] .deco,#walkers,#ind{pointer-events:none}
 .key{display:none}#scr[data-key] .key{display:inline}
 .btn{cursor:pointer}
 @keyframes rise{0%{transform:translateY(0) scale(.6);opacity:0}20%{opacity:.85}100%{transform:translateY(-40px) scale(1.5);opacity:0}}
@@ -72,8 +77,8 @@ th.n,td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <section class="band"><div class="wrap">
   <h1>The hold in three layers: rooms, corridors, decorations</h1>
   <p>The room pictures at the back, where mercs on duty stand. In front of every floor, a corridor where mercs walk. In front of that, the decoration layer: the stairs and whatever the player places. Try the buttons at the bottom right of the screen.</p>
-  <div class="screen"><svg id="scr" viewBox="0 0 1280 800" role="img" aria-label="The base screen with the hold" data-fg="solid" data-mode="play"></svg></div>
-  <p class="hint"><b>Decorate</b>: shows every stair, lets you drag decorations along any corridor, drag new ones in from the chest, and slide stairs along their floor. <b>Foreground</b>: decorations solid, faded or hidden. <b>Mercs</b>: outline or glow. <b>Key</b>: numbers every room indicator. Click a room to step inside. The merc in the corridors was just reassigned to the Smithy: watch the stairs light up as they walk down them.</p>
+  <div class="screen"><svg id="scr" viewBox="0 0 1280 800" role="img" aria-label="The base screen with the hold" data-fg="solid" data-mode="play" data-lab="all"></svg></div>
+  <p class="hint"><b>Zoom</b>: the mouse wheel or − / +, drag to pan, or click a room to fly into it; "← the hold" steps back out. <b>Decorate</b>: shows every stair, lets you drag decorations along any corridor, drag new ones in from the chest, and slide stairs along their floor. <b>Foreground</b>: decorations solid, faded or hidden. <b>Labels</b>: all, titles only, or off. <b>Key</b>: numbers every room indicator. The merc in the corridors was just reassigned to the Smithy: watch the stairs light up as they walk down them.</p>
 </div></section>
 
 <section class="band alt-band"><div class="wrap">
@@ -88,11 +93,11 @@ th.n,td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
     <div class="card"><h3>2. Three layers</h3><p><b>Back:</b> the room picture, with mercs on duty or using the room standing on its floor. <b>Middle:</b> the corridor, a walkway along the front of every built floor, drawn by the game in that floor's material; reassigned or idle mercs walk here, in front of the rooms. <b>Front:</b> decorations and stairs. Rooms never need a door: the corridor runs past them all.</p></div>
     <div class="card"><h3>3. Decorations, a new item type</h3><p>Purely cosmetic: no stats, no upkeep. They sit in the decoration chest until placed, then stand on any corridor or the open ground outside. Free to move or put back anytime. Getting them is a detail for later (bought at the Market, found as quest loot). The chest here holds the twelve from this round's single picture.</p></div>
     <div class="card"><h3>4. Foreground toggle</h3><p>Solid, faded (30%) or hidden. It applies to the whole front layer: decorations, and the stairs too. A stair someone is walking on still shows, so movement never vanishes. Decorate mode always shows everything solid, since that's where you arrange it.</p></div>
-    <div class="card"><h3>5. Outline or glow</h3><p>Both are on the Mercs toggle: a dark outline with a soft shadow, or a warm glow. The glow reads better on dark rooms (the Mine, the Prison); the outline reads better on bright ones. One could be a setting.</p></div>
-    <div class="card"><h3>6. The indicators</h3><p>They were in the last page, but drawn at 11 px on a 1280 screen, so they shrank to about 6 px in the page and were easy to miss. They are now larger. Press <b>Key</b> to number them on the Kitchen: (1) tier, (2) name, (3) upgrades ready or a problem, (4) the room's key number a week, (5) worker slots, (6) a special cell's bonus. Undug rock shows its dig price.</p></div>
+    <div class="card"><h3>5. Outline</h3><p>Mercs keep the dark outline with a soft shadow; the glow is gone. The graveyard is gone too: it was my own filler for fallen mercs, not from any design.</p></div>
+    <div class="card"><h3>6. The indicators</h3><p>They were in the last page, but drawn at 11 px on a 1280 screen, so they shrank to about 6 px in the page and were easy to miss. They are now larger, and <b>Labels</b> shows all of them, only the titles (tier and name), or none. Press <b>Key</b> to number them on the Kitchen: (1) tier, (2) name, (3) upgrades ready or a problem, (4) the room's key number a week, (5) worker slots, (6) a special cell's bonus. Undug rock shows its dig price.</p></div>
     <div class="card"><h3>7. Props shelved</h3><p>Taken out of the screen. Rooms keep their particles (fire, smoke, lamp glow, ore glitter), read once per picture by Haiku.</p></div>
     <div class="card"><h3>Chibi rooms for the jobs board or a map?</h3><p>No, I'd skip them. A chibi set is a second picture for every building, place and tier (about 370), to keep in step with every redraw. The jobs board only needs to say which room this is, and the room's own picture scaled to a strip plus its icon, name and tier numeral already does that. The hold is the base's map. If a minimap is ever wanted, flat blocks in each room's sector colour need no art.</p></div>
-    <div class="card"><h3>The room view: one sheet or four calls?</h3><p>Keep the one sheet. Four separate calls are a little sharper (Haiku, blind: 8 against 7 on three of four tiers), but they stop being the same room (5 of 10 against the sheet's 9), and they cost 2.2 times as much. Details below.</p></div>
+    <div class="card"><h3>The room view: one sheet or four calls?</h3><p>Keep the one sheet, now with six tiers (below). Four separate calls are a little sharper (Haiku, blind: 8 against 7 on three of four tiers), but they stop being the same room (5 of 10 against the sheet's 9), and they cost 2.2 times as much. Details below.</p></div>
   </div>
 </div></section>
 
@@ -114,13 +119,40 @@ th.n,td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 </div></section>
 
 <section class="band"><div class="wrap">
+  <h2>Six tiers in one sheet</h2>
+  <p>One 3072 × 1536 call: six panels, three across and two down, each about 1015 × 759 (the same size as the four-tier panels). $0.018 a building and place, slightly less than the four-tier 2048 sheet ($0.019), so the full set stays about $0.85 on Batch. Tier 4 became "rich" (wood panelling, red rug, gold trim), tier 5 "royal" (white-and-gold marble, sapphire cloth, crystal chandeliers), tier 6 "legendary" (dark marble with glowing runes, silver, floating lights).</p>
+  <div class="six" id="six"></div>
+  <div class="scroll" style="margin-top:14px"><table>
+    <thead><tr><th>Haiku, 0-10</th><th class="n">Kitchen (above ground)</th><th class="n">Smithy (below ground)</th></tr></thead>
+    <tbody>
+      <tr><td>Same room across all six</td><td class="n win">9</td><td class="n win">9</td></tr>
+      <tr><td>Tiers distinct</td><td class="n">9</td><td class="n">7 (tiers 1-3 close below ground)</td></tr>
+      <tr><td>Tiers 5 and 6 clearly richer than tier 4</td><td class="n">9</td><td class="n">8</td></tr>
+      <tr><td>Tiers 5 and 6 look good</td><td class="n">8</td><td class="n">7 (tier 6's blue glow a bit much)</td></tr>
+      <tr><td>Floors to the bottom edge, clean cuts</td><td class="n">yes</td><td class="n">yes</td></tr>
+    </tbody>
+  </table></div>
+  <p class="mut" style="margin-top:8px">So six tiers hold up; tiers 5 and 6 need not fall back to minor upgrades. The weak step is tier 1 to 2 (and 1 to 3 underground), a palette question for the prompt. A 3840 × 1920 sheet works too ($0.023, panels 1270 × 950), but Haiku found it softer than the 3072 one (7 against 8), so 3072 × 1536 is the size.</p>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>Is this the right size, and is it the battle rooms' size?</h2>
+  <div class="qa">
+    <div class="card"><h3>Not the same picture</h3><p>Quest battle rooms are 1824 × 1024 (16:9), transparent around the stage. A hold room panel is about 1015 × 759 (4:3), solid. The hold wants 4:3: rooms sit six across and the zoom fills the screen height.</p></div>
+    <div class="card"><h3>For the hold: right</h3><p>A tile shows at about 190 px, and the zoomed room fills a 1080-high screen at about 1.4 times the panel's size: a little soft, but fine for flavour. Bigger sheets come out softer, not sharper.</p></div>
+    <div class="card"><h3>For raids in the fort</h3><p>My proposal: when a raid is announced, draw that one room's battle stage at 1824 × 1024 at its current tier, with its hold panel as the reference picture, so it is the same room (about $0.02, preloaded like the quest rooms). Stretching the 1015 panel to battle size would be visibly soft on Steam.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
   <h2>Spent</h2>
   <div class="scroll"><table>
     <thead><tr><th>What</th><th class="n">Calls</th><th class="n">Cost</th></tr></thead>
     <tbody>
       <tr><td>Rounds 1-3: tier sheets, room views, props</td><td class="n">16</td><td class="n">$0.240</td></tr>
       <tr><td>Round 4: four single-tier Kitchens, twelve decorations (one transparent picture), two stairs (one transparent picture)</td><td class="n">6</td><td class="n">$0.066</td></tr>
-      <tr><td><b>OpenAI in all</b> (of the $1 allowed)</td><td class="n">22</td><td class="n"><b>$0.31</b></td></tr>
+      <tr><td>Round 5: six-tier sheets, Kitchen and Smithy at 3072 × 1536, Kitchen at 3840 × 1920</td><td class="n">3</td><td class="n">$0.059</td></tr>
+      <tr><td><b>OpenAI in all</b> (of the $1 allowed)</td><td class="n">25</td><td class="n"><b>$0.37</b></td></tr>
       <tr><td>Haiku: checks, reads and render checks, all rounds</td><td class="n">about 50</td><td class="n">about $0.06</td></tr>
     </tbody>
   </table></div>
@@ -188,15 +220,17 @@ function roomG(R) {
 function indicators(R) {
   const x = COL(R.c), y = ROW[R.r]; let g = '';
   const pw = Math.min(RW - 34, 40 + R.name.length * 8);
+  g += `<g class="ixt">`;
   g += `<rect x="${x + 4}" y="${y + 4}" width="${pw}" height="25" rx="6" fill="#1d1712" opacity=".92" stroke="#5a4a38"/>`;
   g += `<rect x="${x + 7}" y="${y + 7}" width="27" height="19" rx="4" fill="#2a2118" stroke="#f2c230"/>` + T(x + 20.5, y + 21.5, ROMAN[R.tier], { a: 'middle', s: 13, c: '#f2c230', f: 'Cinzel,serif', st: false });
-  g += T(x + 40, y + 22, R.name, { s: 14, st: false });
+  g += T(x + 40, y + 22, R.name, { s: 14, st: false }) + `</g><g class="ixe">`;
   if (R.up) g += `<g transform="translate(${x + RW - 16},${y + 17})"><circle r="13" fill="#f2c230" stroke="#5a3e00" stroke-width="1.5"/>` + T(0, 4.5, `▲${R.up}`, { a: 'middle', s: 12, c: '#2a2118', st: false }) + '</g>';
   if (R.alert) g += `<g class="pulse" style="animation:pulse 1.4s ease-in-out infinite" transform="translate(${x + RW - 16},${y + 17})"><circle r="13" fill="#c8392b" stroke="#5a1410"/>` + T(0, 6, '!', { a: 'middle', s: 16, st: false }) + '</g>';
   const ow = 14 + R.out.length * 7.1;
   g += `<rect x="${x + 4}" y="${y + RH - 27}" width="${ow}" height="23" rx="6" fill="#1d1712" opacity=".92" stroke="#5a4a38"/>` + T(x + 11, y + RH - 10.5, R.out, { s: 13, st: false });
   if (R.slots[1]) { const n = R.slots[1], bx = x + RW - 9 - n * 15; g += `<rect x="${bx - 7}" y="${y + RH - 27}" width="${n * 15 + 12}" height="23" rx="6" fill="#1d1712" opacity=".92" stroke="#5a4a38"/>`; for (let i = 0; i < n; i++) g += `<circle cx="${bx + 4 + i * 15}" cy="${y + RH - 15.5}" r="5.5" fill="${i < R.slots[0] ? '#7fc96f' : 'none'}" stroke="${i < R.slots[0] ? '#2f6b2a' : '#cbbca5'}" stroke-width="1.8"/>`; }
   if (R.special) g += `<rect x="${x + RW - 126}" y="${y + 34}" width="120" height="20" rx="10" fill="#3a2a10" stroke="#e8b64a"/>` + T(x + RW - 66, y + 48.5, R.special, { a: 'middle', s: 12, c: '#ffe9a8', st: false });
+  g += `</g>`;
   if (R.k === 'kitchen') g += `<g class="key"><line x1="${x + 20}" y1="${y - 4}" x2="${x + 20}" y2="${y + 8}" stroke="#36c3d9" stroke-width="2"/><line x1="${x + 40 + R.name.length * 4}" y1="${y - 4}" x2="${x + 40 + R.name.length * 4}" y2="${y + 8}" stroke="#36c3d9" stroke-width="2"/></g>` + badge(x + 20, y - 4, 1) + badge(x + 40 + R.name.length * 4, y - 4, 2) + badge(x + RW - 16, y - 2, 3) + badge(x + ow / 2, y + RH - 34, 4) + badge(x + RW - 30, y + RH - 34, 5);
   if (R.k === 'smithy') g += badge(x + RW - 136, y + 44, 6);
   return g;
@@ -251,8 +285,6 @@ function backdrop() {
   g += `<rect x="0" y="${GL}" width="1280" height="${ROW.b2 - GL - 6}" fill="#6b4a2e"/><rect x="0" y="${ROW.b2 - 6}" width="1280" height="200" fill="#57524c"/><rect x="0" y="${GL - 4}" width="1280" height="9" fill="#5f7f3e"/>`;
   seed = 77; for (let i = 0; i < 70; i++) g += `<circle cx="${rnd() * 1280}" cy="${GL + 10 + rnd() * 330}" r="${1.5 + rnd() * 5}" fill="#000" opacity=".12"/>`;
   g += `<rect x="${COL(5) + 40}" y="${GL - 190}" width="9" height="190" fill="#5e3b1e"/><polygon points="${COL(5) + 49},${GL - 186} ${COL(5) + 106},${GL - 170} ${COL(5) + 49},${GL - 154}" fill="#b02e26" stroke="#2b1d10"/>`;
-  for (let i = 0; i < 3; i++) g += `<g transform="translate(${COL(5) + 110 + i * 22},${GL - 22})"><rect x="-6" y="0" width="12" height="20" rx="6" fill="#cfc8bb" stroke="#5d5952"/><line x1="0" y1="5" x2="0" y2="14" stroke="#5d5952" stroke-width="1.6"/><line x1="-3.5" y1="8" x2="3.5" y2="8" stroke="#5d5952" stroke-width="1.6"/></g>`;
-  g += T(COL(5) + 132, GL - 30, 'the fallen', { a: 'middle', s: 12 });
   return g;
 }
 function back() {   // layer 1: the room pictures and everyone on duty
@@ -275,15 +307,16 @@ const DEFS = `<defs>
 // ---- the screen
 const scr = document.getElementById('scr');
 function chip(x, y, w, h, t, o = {}) { return `<g class="btn" data-act="${o.act || ''}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${o.rx ?? 8}" fill="${o.on ? (o.onFill || '#e8b64a') : '#3a2f25'}" stroke="${o.stroke || '#5a4a38'}"/>${T(x + w / 2, y + h / 2 + 5, t, { a: 'middle', s: o.s || 13, c: o.on ? '#2a2118' : (o.c || '#efe6d6'), st: false })}</g>`; }
-let fg = 'solid', mercs = 'outline';
+let fg = 'solid', lab = 'all';
 function hud() {
-  let g = `<rect x="560" y="748" width="712" height="44" rx="10" fill="#1d1712" opacity=".94" stroke="#c9a24a"/>`;
-  g += chip(568, 754, 120, 32, '🪴 Decorate', { act: 'decorate', c: '#bff3fb', stroke: '#36c3d9' });
-  g += T(700, 775, 'Foreground', { s: 12, c: '#cfc3ae', st: false });
-  [['solid', 'Solid'], ['faded', 'Faded'], ['hidden', 'Hidden']].forEach(([k, t], i) => g += chip(772 + i * 62, 754, 58, 32, t, { act: 'fg-' + k, on: fg === k, s: 12.5 }));
-  g += T(966, 775, 'Mercs', { s: 12, c: '#cfc3ae', st: false });
-  [['outline', 'Outline'], ['glow', 'Glow']].forEach(([k, t], i) => g += chip(1008 + i * 70, 754, 66, 32, t, { act: 'm-' + k, on: mercs === k, s: 12.5 }));
-  g += chip(1152, 754, 112, 32, 'ⓘ Key', { act: 'key', on: scr.hasAttribute('data-key'), onFill: '#36c3d9' });
+  let g = `<rect x="470" y="748" width="802" height="44" rx="10" fill="#1d1712" opacity=".94" stroke="#c9a24a"/>`;
+  g += chip(478, 754, 118, 32, '🪴 Decorate', { act: 'decorate', c: '#bff3fb', stroke: '#36c3d9' });
+  g += T(606, 775, 'Foreground', { s: 12, c: '#cfc3ae', st: false });
+  [['solid', 'Solid'], ['faded', 'Faded'], ['hidden', 'Hidden']].forEach(([k, t], i) => g += chip(674 + i * 58, 754, 54, 32, t, { act: 'fg-' + k, on: fg === k, s: 12 }));
+  g += T(856, 775, 'Labels', { s: 12, c: '#cfc3ae', st: false });
+  [['all', 'All'], ['titles', 'Titles'], ['off', 'Off']].forEach(([k, t], i) => g += chip(900 + i * 56, 754, 52, 32, t, { act: 'lab-' + k, on: lab === k, s: 12 }));
+  g += chip(1074, 754, 74, 32, 'ⓘ Key', { act: 'key', on: scr.hasAttribute('data-key'), onFill: '#36c3d9', s: 12.5 });
+  g += chip(1156, 754, 50, 32, '−', { act: 'zoom-out', s: 18 }) + chip(1212, 754, 52, 32, '+', { act: 'zoom-in', s: 18 });
   return g;
 }
 function tray() {
@@ -350,9 +383,14 @@ function tick(now) {
 requestAnimationFrame(tick);
 // ---- zoom into a room
 const world = $('#world'), panel = $('#panel'), backB = $('#backB');
+const V = { k: 1, tx: 0, ty: 0 };
+function apply(anim) { world.style.transition = anim ? '' : 'none'; world.style.transform = V.k === 1 && !V.tx && !V.ty ? '' : `translate(${V.tx}px,${V.ty}px) scale(${V.k})`; }
+function clampV() { V.k = Math.max(1, Math.min(4.5, V.k)); V.tx = Math.max(1280 - 1280 * V.k, Math.min(0, V.tx)); V.ty = Math.max(800 - 800 * V.k, Math.min(0, V.ty)); }
+function zoomAt(px, py, k2, anim) { const wx = (px - V.tx) / V.k, wy = (py - V.ty) / V.k; V.k = k2; V.tx = px - wx * V.k; V.ty = py - wy * V.k; clampV(); leaveRoom(); apply(anim); }
+function leaveRoom() { panel.style.display = 'none'; backB.style.display = V.k > 1 ? '' : 'none'; scr.removeAttribute('data-zoom'); }
 function zoom(R) {
   const x = COL(R.c), y = ROW[R.r], hh = RH + CH + BM, k = Math.min(1200 / RW, 560 / hh), tx = 640 - (x + RW / 2) * k, ty = 56 + 300 - (y + hh / 2) * k;
-  world.style.transform = `translate(${tx}px,${ty}px) scale(${k})`; scr.setAttribute('data-zoom', ''); backB.style.display = '';
+  Object.assign(V, { k, tx, ty }); apply(true); scr.setAttribute('data-zoom', ''); backB.style.display = '';
   let p = `<rect x="40" y="680" width="1200" height="110" rx="12" fill="#1d1712" opacity=".95" stroke="#c9a24a"/>`;
   p += `<rect x="58" y="694" width="38" height="26" rx="5" fill="#2a2118" stroke="#f2c230"/>` + T(77, 713, ROMAN[R.tier], { a: 'middle', s: 15, c: '#f2c230', f: 'Cinzel,serif', st: false }) + T(106, 714, R.name, { s: 20, f: 'Cinzel,serif', st: false }) + T(106, 738, R.out, { s: 14, w: 600, c: '#cfc3ae', st: false });
   R.w.forEach(([k], i) => { const s = SP[`${k}:idle`]; p += `<g transform="translate(${430 + i * 160},736)"><circle r="27" fill="#3a2f25" stroke="#7fc96f" stroke-width="2"/><image href="${s[0]}" x="-22" y="-30" width="${s[1] * 52 / s[2]}" height="52" clip-path="circle(27px at 22px 30px)"/></g>` + T(464 + i * 160, 731, ['Yunqiao', 'Tavi', 'Riyuu'][i] || 'Merc', { s: 14, st: false }) + T(464 + i * 160, 750, 'fit ■■■', { s: 12, c: '#7fc96f', st: false }); });
@@ -360,7 +398,9 @@ function zoom(R) {
   if (R.say) p += `<g transform="translate(560,250)"><rect x="-10" y="-32" width="${R.say.length * 8 + 40}" height="48" rx="14" fill="#fbf7ef" stroke="#2a2118" stroke-width="2"/><polygon points="20,16 34,16 18,34" fill="#fbf7ef" stroke="#2a2118" stroke-width="2"/><rect x="21" y="12" width="12" height="6" fill="#fbf7ef"/>${T(10, -12, 'Yunqiao', { s: 13, c: '#9a6b00', st: false })}${T(10, 6, R.say, { s: 15, c: '#2a2118', st: false })}</g>`;
   panel.innerHTML = p; panel.style.display = '';
 }
-function unzoom() { world.style.transform = ''; panel.style.display = 'none'; backB.style.display = 'none'; scr.removeAttribute('data-zoom'); }
+function unzoom() { Object.assign(V, { k: 1, tx: 0, ty: 0 }); apply(true); leaveRoom(); }
+scr.addEventListener('wheel', e => { e.preventDefault(); const p = scrPt(e); zoomAt(p.x, p.y, V.k * Math.exp(-e.deltaY * .0016), false); }, { passive: false });
+let pan = null, swallow = false;
 // ---- decorate mode: drag decorations and stairs
 const svgPt = e => { const p = scr.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; return p.matrixTransform(world.getScreenCTM().inverse()); };
 const scrPt = e => { const p = scr.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; return p.matrixTransform(scr.getScreenCTM().inverse()); };
@@ -369,41 +409,47 @@ const nearestRow = y => Object.keys(SPAN).reduce((b, r) => Math.abs(y - WL(r) + 
 scr.addEventListener('pointerdown', e => {
   const act = e.target.closest('[data-act]')?.dataset.act;
   if (act) return;
-  if (scr.dataset.mode !== 'decorate') return;
+  const startPan = () => { const p = scrPt(e); pan = { x: p.x, y: p.y, tx: V.tx, ty: V.ty, moved: false, id: e.pointerId }; };
+  if (scr.dataset.mode !== 'decorate') { startPan(); return; }
   const ti = e.target.closest('.tray-item');
   if (ti) { const d = +ti.dataset.d; if (!OWN[d - 1]) return; OWN[d - 1]--; const p = svgPt(e); DECOS.push({ d, r: nearestRow(p.y), x: p.x }); drag = { kind: 'deco', i: DECOS.length - 1 }; redrawDecos(); redrawHud(); }
   else if (e.target.closest('.deco')) drag = { kind: 'deco', i: +e.target.closest('.deco').dataset.i };
   else if (e.target.closest('.stair')) { const s = STAIRS.find(s => s.id === e.target.closest('.stair').dataset.stair); drag = { kind: 'stair', s, dx: svgPt(e).x - s.x }; }
-  if (drag) { scr.setPointerCapture(e.pointerId); e.preventDefault(); }
+  if (drag) { scr.setPointerCapture(e.pointerId); e.preventDefault(); } else if (!e.target.closest('.tray')) startPan();
 });
 scr.addEventListener('pointermove', e => {
+  if (pan) { const p = scrPt(e), dx = p.x - pan.x, dy = p.y - pan.y; if (!pan.moved && Math.hypot(dx, dy) < 5) return; if (!pan.moved) { pan.moved = true; scr.classList.add('panning'); try { scr.setPointerCapture(pan.id); } catch (_) {} } if (V.k > 1) { V.tx = pan.tx + dx; V.ty = pan.ty + dy; clampV(); if (scr.hasAttribute('data-zoom')) leaveRoom(); apply(false); } return; }
   if (!drag) return; const p = svgPt(e);
   if (drag.kind === 'deco') { const o = DECOS[drag.i]; o.r = nearestRow(p.y); const [a, b] = spanX(o.r); o.x = Math.max(a + 12, Math.min(b - 12, p.x)); redrawDecos(); }
   else { const s = drag.s, G = sGeo(s), [a, b] = spanX(s.lo), [c, d] = spanX(s.up); s.x = Math.max(Math.max(a, c), Math.min(Math.min(b, d) - G.W, p.x - drag.dx)); redrawStairs(); }
 });
 scr.addEventListener('pointerup', e => {
+  if (pan) { swallow = pan.moved; pan = null; scr.classList.remove('panning'); return; }
   if (!drag) return;
   if (drag.kind === 'deco' && scrPt(e).y > 688) { const o = DECOS.splice(drag.i, 1)[0]; OWN[o.d - 1]++; redrawDecos(); redrawHud(); }
   drag = null;
 });
 scr.addEventListener('click', e => {
   const act = e.target.closest('[data-act]')?.dataset.act;
+  if (swallow) { swallow = false; return; }
   if (act === 'back') return unzoom();
+  if (act === 'zoom-in' || act === 'zoom-out') return zoomAt(640, 428, V.k * (act === 'zoom-in' ? 1.5 : 1 / 1.5), true);
+  if (act && act.startsWith('lab-')) { lab = act.slice(4); scr.dataset.lab = lab; redrawHud(); return; }
   if (act === 'decorate') { unzoom(); scr.dataset.mode = 'decorate'; return; }
   if (act === 'done') { scr.dataset.mode = 'play'; return; }
   if (act && act.startsWith('fg-')) { fg = act.slice(3); scr.dataset.fg = fg; redrawHud(); return; }
-  if (act && act.startsWith('m-')) { mercs = act.slice(2); mercFilter = mercs === 'glow' ? 'url(#gl)' : 'url(#ol)'; scr.querySelectorAll('.merc').forEach(im => im.setAttribute('filter', mercFilter)); redrawHud(); return; }
   if (act === 'key') { scr.toggleAttribute('data-key'); redrawHud(); return; }
   if (scr.dataset.mode === 'decorate' || scr.hasAttribute('data-zoom')) return;
   const r = e.target.closest('.room'); if (r) zoom(ROOMS.find(R => R.k === r.dataset.room));
 });
-// state from the address for checks: #zoom-kitchen, #decorate, #key, #faded, #glow
+// state from the address for checks: #zoom-kitchen, #decorate, #key, #faded, #titles, #zoom2
 const h = location.hash.slice(1);
-if (h.startsWith('zoom-')) { const R = ROOMS.find(R => R.k === h.slice(5)); if (R) { world.style.transition = 'none'; zoom(R); } }
+if (h.startsWith('zoom-')) { const R = ROOMS.find(R => R.k === h.slice(5)); if (R) { zoom(R); apply(false); } }
 if (h === 'decorate') scr.dataset.mode = 'decorate';
 if (h === 'key') { scr.setAttribute('data-key', ''); redrawHud(); }
 if (h === 'faded') { fg = 'faded'; scr.dataset.fg = fg; redrawHud(); }
-if (h === 'glow') { mercs = 'glow'; mercFilter = 'url(#gl)'; scr.querySelectorAll('.merc').forEach(im => im.setAttribute('filter', mercFilter)); redrawHud(); }
+if (h === 'titles') { lab = 'titles'; scr.dataset.lab = lab; redrawHud(); }
+if (h === 'zoom2') zoomAt(400, 420, 2.2, false);
 // ---- the layers figure: the Kitchen and Tavern block, one layer per frame, then all three
 const vb = `${COL(1) - 8} ${ROW.gr - 44} ${2 * RW + GAP + 16} ${RH + CH + BM + 56}`;
 const wpos = [COL(2) + 60, WL('gr')], wfig = `<image class="merc" href="${ws[0]}" x="${wpos[0] - ww / 2}" y="${wpos[1] - wh}" width="${ww}" height="${wh}" filter="url(#ol)"/>`;
@@ -415,6 +461,7 @@ const figs = [
   ['Together', 'stairs ghosted until used', `<rect x="0" y="0" width="1280" height="800" fill="#1a1510"/>` + ROOMS.filter(R => R.r === 'gr').map(roomG).join('') + corridor('gr') + wfig + STAIRS.filter(s => s.lo === 'gr').map(stairG).join('') + decoLayer()],
 ];
 document.getElementById('layers').innerHTML = figs.map(([t, s, g]) => `<figure><svg viewBox="${vb}" role="img" aria-label="${t} layer">${g}</svg><figcaption><b>${t}</b> · ${s}</figcaption></figure>`).join('');
+document.getElementById('six').innerHTML = [['sk', 'Kitchen', 'above ground'], ['ss', 'Smithy', 'below ground']].map(([p, n, w]) => `<div class="lab">${n}<span class="mut" style="display:block;font-weight:400;font-size:13px">${w}</span></div>` + [1, 2, 3, 4, 5, 6].map(t => `<img src="${A[p + t]}" alt="${n} tier ${t}" title="Tier ${t}">`).join('')).join('');
 document.getElementById('cmp').innerHTML = `<div class="lab">One sheet<span>2048 × 1536, $0.019</span></div>` + [1, 2, 3, 4].map(t => `<img src="${A['vk' + t]}" alt="Kitchen tier ${t}, from the sheet">`).join('') + `<div class="lab">Four calls<span>1024 × 768 each, $0.043</span></div>` + [1, 2, 3, 4].map(t => `<img src="${A['ok' + t]}" alt="Kitchen tier ${t}, drawn alone">`).join('');
 }
 </script>
