@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Can a cheap vision model read a sprite's ground line and standing head line (in the same call as the effects read) well enough to size units better than the template's drawn head line, and which model, at what price?
 verdict: Yes, as a check on the line rather than a replacement. The template line alone leaves units 8.7 cm off their height (ears, horns, hair and helmets touch the line, not the skull). A gpt-6-luna read at medium effort of the idle head on a full-size ruler, kept only when it agrees with the coarse per-cell read and the line, gets it to 4.4 cm, as good as Haiku (4.8 cm) for half Haiku's price. Sol reads 2.8 cm at ten times Luna's price. One scale per sheet, never per frame (repeat reads differ by 6 to 11 cm). Proposal page published; nothing built.
-decisions: []             # the designer picks from the proposal page
+decisions: [D-1208]       # the read; regenerate still open
 commit: dda1c06a6         # main at the start; nothing in the game changed
 ---
 
