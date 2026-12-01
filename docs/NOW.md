@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1213, E-0430, FT-063 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1214, E-0430, FT-063 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -10,7 +10,7 @@
 
 - **Names built (D-1186; E-0418). Southern 667/506 (sources dry). FT-058 built (D-1191).**
 - **Hold art: slice done (r6); Batch ~$3.15 awaits OK (D-1206). E-0422 waits.**
-- **Merc art per unit (D-1209 to D-1212; E-0429, $1.10 of $2):** splashes accepted (point 861). Sprites: the 75% stand-in template with no head line (point 860) is as clean as the head-line one (22 of 28 frames clear), one size per sheet, Haiku's idle read sets the height; the attack runs off the right edge in every round. On the Unit Art Pipeline page (https://claude.ai/artifact/YUaNiAUBZoFiSqNp8iqJYj, v14; source `experiments/E-0429-*/page/index.html`). **Waiting on the designer:** faces back to gaps; keep the 75% template and give the attack sample a short effect inside its cell; archetype edit rewrites the bio?; looks as inspiration only. To build (build session): body, height, work job dealt at recruit from the art table (D-1211); Fat/Skinny out, Body type trait, Tall/Short from height (D-1212). Thrall and enemy pipelines switch to D-1210 when next run.
+- **Merc art per unit (D-1209 to D-1213; faces by gaps, D-1213; E-0429, $1.10 of $2):** splashes accepted (point 861). Sprites: the 75% stand-in template with no head line (point 860) is as clean as the head-line one (22 of 28 frames clear), one size per sheet, Haiku's idle read sets the height; the attack runs off the right edge in every round. On the Unit Art Pipeline page (https://claude.ai/artifact/YUaNiAUBZoFiSqNp8iqJYj, v14; source `experiments/E-0429-*/page/index.html`). **Waiting on the designer:** keep the 75% template (bottom row stands on the image edge, no line) and give the attack sample a short effect inside its cell; archetype edit rewrites the bio?; looks as inspiration only. To build (build session): body, height, work job dealt at recruit from the art table (D-1211); Fat/Skinny out, Body type trait, Tall/Short from height (D-1212). Thrall and enemy pipelines switch to D-1210 when next run.
 - **Jobs board (E-0427 v6): being built** (the designer, 2026-12-01), https://claude.ai/artifact/MX6XdHhJUx2897piZhUWPY.
 - **Relics D-1178 to D-1183 and their pictures (E-0417) on main, to playtest.** Parked (D-1103 point 728): BT-022 (remind), R35/R38/R87 until the playtest.
 
