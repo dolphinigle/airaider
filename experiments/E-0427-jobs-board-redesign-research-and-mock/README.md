@@ -5,7 +5,7 @@ date: 2026-12-01
 status: done              # planned | running | done | abandoned
 type: research            # sim | playtest | lab | judge | research
 question: How should the jobs board, now the main way to move workers (D-1103 point 803), make assigning about 30 mercs and thralls to about 30 buildings in the hold satisfying, not a spreadsheet?
-verdict: v5 (D-1103 point 820; one artifact, tabs) adds the whole picture, the tier numeral, reordering, every building on one screen (38 at eight across) and the level caps (amber at rest, numbers on the one picked). v4 (D-1103 point 819) keeps the grouping by function and the game's own art, shows five things a building with the detail on the one picked, and lists the company on the right; awaiting the designer. v3 (point 818, six dense districts) was overwhelming. v1's verdict, since overruled on the layout - Its own one-screen board laid out as the hold's twin (the same floors and places), every slot visible; picking up a face lights every slot with the level it would work at, a star on the best and a ghost of the gauge's change; a quick juicy drop; a loud bench of idle units with one Fill bench button that never moves anyone placed; the board opens on what changed. No priority grids, presets or sliders. Awaiting the designer.
+verdict: v6 (D-1103 point 823) makes each card its chibi room under a dark wash, and the board scrolls and zooms (5 to 8 cards across); awaiting the designer. v5 (D-1103 point 820; one artifact, tabs) adds the whole picture, the tier numeral, reordering, every building on one screen (38 at eight across) and the level caps (amber at rest, numbers on the one picked). v4 (D-1103 point 819) keeps the grouping by function and the game's own art, shows five things a building with the detail on the one picked, and lists the company on the right; awaiting the designer. v3 (point 818, six dense districts) was overwhelming. v1's verdict, since overruled on the layout - Its own one-screen board laid out as the hold's twin (the same floors and places), every slot visible; picking up a face lights every slot with the level it would work at, a star on the best and a ghost of the gauge's change; a quick juicy drop; a loud bench of idle units with one Fill bench button that never moves anyone placed; the board opens on what changed. No priority grids, presets or sliders. Awaiting the designer.
 decisions: []
 commit: 6d08baa26         # main at the start; nothing in the game changed
 ---
@@ -90,6 +90,22 @@ Checks: in code on both tabs (rest, a held unit, eight buildings picked, Fill th
 
 Claude's drafts in it, for the designer: the working folding into faces late in the game (against two pages of rows); reordering only inside a group; amber with no number for "at its cap" at rest.
 
+## v6: the card is its room; scroll and zoom (D-1103 point 823)
+
+The designer, verbatim, on v5: "everything built looks bad. i think its fine if you have to scroll DOWN or have an option to zoom in/out. image will help a lot too i think, try instead of having the square image tiny, pls check the chibi room images generated (by another session) (only few, just use as samples, its fine to copy paste) and make them as the BACKGROUND for the cards (with dark opacityo rsomeng)."
+
+v6 (`page/v6/index.html`, same artifact, https://claude.ai/artifact/MX6XdHhJUx2897piZhUWPY):
+
+- **The card is its room:** the chibi room tile (E-0426 round 6, `chibi8-t1..8.jpg`, copied by `page/v6/chibi.py` from the other session's worktree) fills the card under a dark wash (lighter over the middle, darker under the name and under the number and the faces); name and tier, the skill and goods on light chips, one number, the faces with their level. Seven cards carry their own room (Library, Guild Hall, Dormitory, Kitchen, Tavern, Smithy, Mine); the other 31 borrow one of the eight as a stand-in.
+- **Scroll:** the board scrolls down; so does the company list, which is full rows for everyone again (v5's fold into faces is dropped).
+- **Zoom:** − and + in the top bar set the cards across, 5 to 8 (card 286 x 254, 237 x 214, 202 x 188, 176 x 166). Mid game at 7 across fits with no scroll (four rows). Everything built opens at 6 across: nine rows, 2,174px of board against 1,024 visible; at 8 across 1,193px; at 5 across 2,796px.
+- **Groups flow:** each group is as wide as its cards, so small groups share a row when they fit (Prestige, Company and Thralls in mid game).
+- Kept: tier numeral, one number, goods, faces, the caps (amber at rest, numbers on the one picked), drag a face to place, drag a card to reorder inside its group, the detail panel on the right.
+
+Checks: in code on both tabs at 5, 6/7 and 8 across (rest, held, eight buildings picked): nothing spilling, overlapping or running past its card, every image loaded, scroll heights as above, no sideways scroll, both drags work, 400px holds; one Haiku read of four crops (`page/v6/read.py`, $0.006): rooms still recognisable under the wash, "easy to scan"; the dim 0.0 values and the red number on a red wash were the weak spots, both fixed after it (brighter zeros, the unmet number on a red pill, no red wash).
+
+Claude's drafts in it, for the designer: how dark the wash is; zoom as four "cards across" steps against a free zoom; reordering inside a group only; amber for "at its cap".
+
 ## Next
 
-The designer's read of v5.
+The designer's read of v6.

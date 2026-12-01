@@ -10,7 +10,7 @@
 
 - **Names built (D-1186; E-0418). Southern 667/506 (sources dry). FT-058 built (D-1191).**
 - **Awaiting the designer: art pipeline (E-0422); the hold (D-1195 to D-1197, E-0426).**
-- **Jobs board (E-0427 v5): awaits the designer,** https://claude.ai/artifact/MX6XdHhJUx2897piZhUWPY.
+- **Jobs board (E-0427 v6): awaits the designer,** https://claude.ai/artifact/MX6XdHhJUx2897piZhUWPY.
 - **Relics D-1178 to D-1183 and their pictures (E-0417) on main, to playtest.** Parked (D-1103 point 728): BT-022 (remind), R35/R38/R87 until the playtest.
 
 
