@@ -25,7 +25,7 @@ import { preloadVoices, speak } from '../voice';
 import { ModChips, TypeChips } from './parts';
 import type { ScreenProps } from './props';
 import { SkillIcon } from '../SkillIcon';
-import { StageView, foeSheet, mercSheet, type Quality, type Stage, type StageBeat } from '../stage';
+import { StageView, foeSheet, type Quality, type Stage, type StageBeat } from '../stage';
 import { chimeOf, newMemo, nodeHour, nodeRoom, planNode, questAssets, type BossView, type CheckView, type LootFrom, type LootPiece, type QItem, type UiStep, pieceHtml } from '../quest/beats';
 import { stageSound } from '../quest/sound';
 import './run.css';
@@ -352,7 +352,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
         const a = questAssets(cur), q = r0.quest;
         st.setPlace({ location: a.location, hour: nodeHour(q, r0.at), weather: q.place?.weather ?? 'clear' });
         st.speed = c.speed;
-        const sheets = [...a.mercs.map(k => mercSheet(k)), foeSheet(a.foe)];
+        const sheets = [...a.mercs, foeSheet(a.foe)];
         await Promise.race([st.preload({ rooms: [nodeRoom(q, r0.at)], curios: a.curios, sheets }).catch(() => undefined), new Promise(r => setTimeout(r, 8000))]);
         void st.preload({ rooms: a.rooms }).catch(() => undefined);
       }

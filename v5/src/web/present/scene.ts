@@ -2,7 +2,7 @@
 // Quest.place, the nodes' rooms and curios). Pure: no canvas, so the tests read it.
 import type { Merc, Quest } from '../../engine/types';
 import { artKey, locationOf, questLocation, type Location } from '../../engine/index';
-import { foeArchSheet, hasFoeSheet, mercSheet } from '../stage/assets';
+import { foeArchSheet, hasFoeSheet, mercSheetOf } from '../stage/assets';
 import { ARCHETYPES } from '../../engine/data/foes';
 import type { ActorSpec } from '../stage/stage';
 
@@ -35,10 +35,10 @@ export const PRIZE_AT = { x: 0.5, scale: 0.75 };
 /** The yard the squad walks home into (Claude's pick, D-1117): the fort's training yard at dusk, clear. */
 export const HOME = { location: locationOf('Stronghold', 'Soldiers')!, room: 'training-yard', hour: 18, weather: 'clear' };
 
-/** A merc on the stage: its sheet by the engine's art key, in squad slot `slot` (front 0); null without art. */
+/** A merc on the stage: its own sheet (mercSheetOf), in squad slot `slot` (front 0); null without art. */
 export function mercSpec(m: Merc, slot: number, extra: Partial<ActorSpec> = {}): ActorSpec | null {
-  const key = artKey(m);
-  return key ? { id: m.id, side: 'squad', sheet: mercSheet(key), slot, ...extra } : null;
+  const sheet = mercSheetOf(m);
+  return sheet ? { id: m.id, side: 'squad', sheet, slot, ...extra } : null;
 }
 /** A merc's battle cry by its art's gender (sounds.json cry-man / cry-woman). */
 export const cryOf = (m: Merc): 'cry-man' | 'cry-woman' => (artKey(m)?.split('/')[0]?.endsWith('-woman') ? 'cry-woman' : 'cry-man');

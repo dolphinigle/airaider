@@ -1,0 +1,97 @@
+// D-1211, D-1215 (docs/design/unit-art.md sections 2-3): the GUI's art paths and stored scale for a regenerated set and a height edit,
+// the stage's merc sheet, and the redraw client (web/redraw.ts) against a stubbed proxy: a finished job lands as artDrawn with the week,
+// a failed one sends nothing. No network, no images.
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import { choices, newGame, step } from '../src/engine';
+import type { ArtSet, Choice, Merc, UnitLook } from '../src/engine/types';
+import { artBase, frameClass, isV3, mercFace, mercImg, mercPlay, sheetCm, shownCm } from '../src/web/look';
+import { mercSheetOf } from '../src/web/stage/assets';
+import { startRedraw } from '../src/web/redraw';
+import { pushToast } from '../src/web/kit';
+
+vi.mock('../src/web/kit', async orig => ({ ...(await orig<typeof import('../src/web/kit')>()), pushToast: vi.fn() }));
+
+const ART: ArtSet = { base: 'img/gen/m9-abc/u', drawnCm: 190, week: 2, checks: { ok: true, flags: [] }, costUsd: 0.06 };
+const LOOK = { seed: 1, look: { look: 'a', clothes: 'b', gear: 'c', colours: [] }, sources: {}, spec: {} } as UnitLook;
+const merc = (): Merc => newGame({ seed: 4 }).roster.mercs[0]!;
+
+describe('D-1215: a regenerated set\'s paths', () => {
+  it('every picture comes from the set\'s base; the frames and four faces are there; the canvas is v3', () => {
+    const m = { ...merc(), artSet: ART };
+    expect(artBase(m)).toBe('img/gen/m9-abc/u');
+    expect(mercImg(m, 'splash')).toBe('img/gen/m9-abc/u-splash.webp');
+    expect(mercFace(m, 'happy')).toBe('img/gen/m9-abc/u-face-happy.webp');
+    expect(mercPlay(m, 'walk')!.src).toEqual(['img/gen/m9-abc/u-walk.webp', 'img/gen/m9-abc/u-walk-b.webp']);
+    expect(isV3(m)).toBe(true);
+    expect(frameClass('img/gen/m9-abc/u-idle-b.webp')).toBe('v3');
+    expect(frameClass('img/gen/m9-abc/u-attack.webp')).toBe('v3 wide');
+    expect(frameClass('img/gen/m9-abc/u-splash.webp')).toBe('');
+  });
+  it('a unit never regenerated keeps its shared sheet', () => {
+    const m = merc();
+    expect(artBase(m)).toMatch(/^img\/units\/[a-z]+-(man|woman)\/[a-z0-9-]+$/);
+    expect(mercImg(m, 'idle')).toBe(`${artBase(m)}-idle.webp`);
+  });
+});
+
+describe('D-1211: the shown height', () => {
+  it('a unit shows at its own height; its art scales from the height it is drawn at', () => {
+    const m = merc(), own = { ...m, artSet: ART };
+    expect(shownCm(m)).toBe(m.heightCm);
+    expect(sheetCm(own)).toBe(190);
+    const old = { ...m }; delete old.heightCm;
+    expect(shownCm(old)).toBe(sheetCm(old)); // an old save without a height looks as before
+  });
+  it('a height edit changes the shown height and the stage sheet at once (same pictures, new cm)', () => {
+    let s = newGame({ seed: 4 });
+    const id = s.roster.mercs[0]!.id, before = mercSheetOf(s.roster.mercs[0]!)!;
+    s = step(s, { t: 'edit', merc: id, field: 'height', value: String((s.roster.mercs[0]!.heightCm ?? 170) + 6) }).state;
+    const m = s.roster.mercs[0]!, after = mercSheetOf(m)!;
+    expect(after.base).toBe(before.base);
+    expect(after.cm).toBe(m.heightCm);
+    expect(after.cm).not.toBe(before.cm);
+  });
+});
+
+describe('D-1215: the redraw client', () => {
+  afterEach(() => { vi.unstubAllGlobals(); vi.useRealTimers(); vi.mocked(pushToast).mockClear(); });
+  const toasts = (): string[] => vi.mocked(pushToast).mock.calls.map(c => c[0].text ?? '');
+  const reply = (body: unknown, ok = true) => Promise.resolve({ ok, status: ok ? 200 : 503, json: () => Promise.resolve(body) });
+
+  it('posts the merc\'s facts, polls the job and sends artDrawn with the week it finished in', async () => {
+    vi.useFakeTimers();
+    const calls: string[] = [], sent: Choice[] = [];
+    let polls = 0;
+    vi.stubGlobal('fetch', (url: string, init?: { body?: string }) => {
+      calls.push(url);
+      if (url.endsWith('/art/start')) { expect(JSON.parse(init!.body!).input.id).toBe(m.id); return reply({ job: 'j1' }); }
+      return reply(polls++ ? { step: 11, of: 11, label: 'Done', done: true, result: { look: LOOK, art: { ...ART, week: 0 } } } : { step: 3, of: 11, label: 'Drawing splash and faces', done: false });
+    });
+    const s = newGame({ seed: 4 }), m = s.roster.mercs[0]!;
+    await startRedraw(m, 5, c => sent.push(c));
+    expect(sent).toEqual([]);
+    await vi.advanceTimersByTimeAsync(1600);
+    expect(calls.filter(u => u.includes('/art/job?id=j1'))).toHaveLength(2);
+    expect(sent).toHaveLength(1);
+    const cmd = sent[0]!.cmd as Extract<Choice['cmd'], { t: 'artDrawn' }>;
+    expect(cmd).toMatchObject({ t: 'artDrawn', merc: m.id, art: { base: ART.base, week: 5 } });
+    // the engine takes it as new art waiting, and lists Keep new / Keep old on the card
+    let g = step(s, { t: 'open', screen: 'merc', id: m.id }).state;
+    g = step(g, cmd).state;
+    expect(choices(g).filter(c => c.cmd.t === 'artKeep').map(c => c.label)).toEqual(['Keep new art', 'Keep old art']);
+  });
+  it('a failed job stores nothing and says why in a toast', async () => {
+    const sent: Choice[] = [], m = newGame({ seed: 4 }).roster.mercs[1]!;
+    vi.stubGlobal('fetch', (url: string) => (url.endsWith('/art/start') ? reply({ job: 'j2' }) : reply({ step: 4, of: 11, label: 'x', done: true, error: 'The image call failed' })));
+    await startRedraw(m, 1, c => sent.push(c));
+    expect(sent).toEqual([]);
+    expect(toasts()).toEqual([`${m.name}'s redraw failed: The image call failed`]);
+  });
+  it('a proxy that cannot draw art stores nothing', async () => {
+    const sent: Choice[] = [];
+    vi.stubGlobal('fetch', () => reply({ error: 'no key' }, false));
+    await startRedraw(newGame({ seed: 4 }).roster.mercs[2]!, 1, c => sent.push(c));
+    expect(sent).toEqual([]);
+    expect(toasts()[0]).toMatch(/redraw failed: no key$/);
+  });
+});

@@ -94,9 +94,10 @@ function fallbackFrame(role: string, im: HTMLImageElement): FxFrame {
 }
 
 const sheetCache = new Map<string, Promise<Sheet>>();
-/** Loads a sheet once (its read and every frame the read names; without a read, the kind's usual frames and a fallback read). */
+/** Loads a sheet once (its read and every frame the read names; without a read, the kind's usual frames and a fallback read). The same
+ * pictures at another height (a merc's height edit, D-1211) share the load and take the asked cm. */
 export function loadSheet(ref: SheetRef): Promise<Sheet> {
-  const hit = sheetCache.get(ref.base); if (hit) return hit;
+  const hit = sheetCache.get(ref.base); if (hit) return hit.then(sh => (sh.cm === ref.cm ? sh : { ...sh, cm: ref.cm }));
   const p = (async (): Promise<Sheet> => {
     let read: FxRead | null = null;
     try { const r = await fetch(`${ref.base}.fx.json`); if (r.ok) read = await r.json() as FxRead; } catch { read = null; }

@@ -5,6 +5,7 @@ import UNIT_ART from '../unit-art.json';
 import FOE_ART from '../foe-art.json';
 import FOE_ARCH from '../foe-arch.json';
 import type { SheetRef } from './actor';
+import { artBase, shownCm, type ArtUnit } from '../look';
 
 export const roomSrc = (loc: Pick<Location, 'dir'>, slug: string, base = ''): string => `${base}loc/${loc.dir}/cut/room-${slug}.png`;
 export const curioSrc = (loc: Pick<Location, 'dir'>, slug: string, state: 'closed' | 'open', base = ''): string => `${base}loc/${loc.dir}/cut/curio-${slug}-${state}.png`;
@@ -19,6 +20,8 @@ export const foeSlugOf = (type: string): string => type.toLowerCase().replace(/[
 
 /** A merc's sheet by its art key ('northerner-man/weapon-and-shield'): frames `img/units/<key>-<pose>.webp`, read `<key>.fx.json`. */
 export const mercSheet = (key: string, base = ''): SheetRef => ({ base: `${base}img/units/${key}`, kind: 'merc', cm: V3[key]?.cm ?? 180, material: 'flesh' });
+/** A merc's own sheet (D-1215, D-1211): its regenerated set or its shared one (look.ts artBase), shown at its own height (shownCm). */
+export const mercSheetOf = (m: ArtUnit): SheetRef | null => { const base = artBase(m); return base ? { base, kind: 'merc', cm: shownCm(m), material: 'flesh' } : null; };
 /** A foe type's sheet (foe-art.json; E-0388's type sheets): `img/units/foes/type/<slug>-<pose>.webp` and `<slug>.fx.json`. */
 export const foeSheet = (typeOrSlug: string, base = ''): SheetRef => {
   const slug = foeSlugOf(typeOrSlug);

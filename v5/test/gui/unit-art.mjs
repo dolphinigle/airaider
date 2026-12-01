@@ -1,0 +1,88 @@
+// GUI check, the merc card's own-look parts (D-1211, D-1215, D-1216; MercArt.tsx, web/redraw.ts): from a new game saved on a merc's card
+// (unit-art-save.ts): edit the name (the head shows it), edit the height (the figure's --k scales by new cm / old cm), press Redraw art against a
+// stubbed proxy (the progress line shows its step, then the new splash waits with Keep new / Keep old), press Keep new (the card's splash
+// is the new set's, and its look line shows). An existing shared sheet stands in for the redrawn files: nothing is drawn or written.
+//   AI_PROXY_PORT=3299 npx vite --port 5199 --strictPort &   (then)   node test/gui/unit-art.mjs [--url http://localhost:5199/]
+// The proxy is stubbed (/ai/ping, /ai/art/start, /ai/art/job) and every other /ai/ call aborted; the AI mode is off. Exits 1 on a failed
+// check or a console error.
+import { chromium } from 'playwright';
+import { execFileSync } from 'node:child_process';
+import { mkdirSync, readFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
+const URL = arg('--url', 'http://localhost:5199/'), ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
+const OUT = join(ROOT, 'test', 'screens', 'unit-art');
+mkdirSync(OUT, { recursive: true });
+execFileSync('npx', ['tsx', 'test/gui/unit-art-save.ts', join(OUT, 'unit-art.json')], { cwd: ROOT, stdio: 'pipe' });
+const { save, merc } = JSON.parse(readFileSync(join(OUT, 'unit-art.json'), 'utf8'));
+const STUB = 'img/units/dragonkin-man/two-handed-graceful', NAME = 'Testa Renamed';
+const LOOK = { seed: 1, look: { look: 'a rugged ranger', clothes: 'a moss-green coat', gear: 'a long bow', colours: [{ name: 'moss', hex: '#4a6b3a', source: 1 }, { name: 'rust', hex: '#a0522d', source: 2 }, { name: 'bone', hex: '#e8dcc0', source: 'own' }] }, sources: {}, spec: {} };
+const ART = { base: STUB, drawnCm: 190, week: 0, checks: { ok: false, flags: ['walk: touches its left edge'] }, costUsd: 0.06 };
+
+const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const ctx = await browser.newContext({ viewport: { width: 1366, height: 900 } });
+const json = body => ({ status: 200, contentType: 'application/json', body: JSON.stringify(body) });
+let polls = 0;
+// Playwright tries the last route added first: the catch-all abort first, then the three stubs
+await ctx.route(u => new globalThis.URL(u).pathname.startsWith('/ai/'), r => r.abort());
+await ctx.route('**/ai/ping', r => r.fulfill(json({ ok: true, art: true })));
+await ctx.route('**/ai/art/start', r => r.fulfill(json({ job: 'j1' })));
+await ctx.route('**/ai/art/job*', r => r.fulfill(json(polls++ ? { step: 11, of: 11, label: 'Done', done: true, result: { look: LOOK, art: ART } } : { step: 3, of: 11, label: 'Drawing splash and faces', done: false })));
+await ctx.addInitScript(() => { try { localStorage.setItem('airaider.v5.ai', 'off'); } catch { /* */ } });
+const page = await ctx.newPage();
+const errors = [], fails = [];
+page.on('console', m => { if (m.type() === 'error' && !/ai\/|Failed to load resource/.test(m.text())) errors.push(m.text()); });
+page.on('pageerror', e => errors.push(String(e)));
+const click = sel => page.locator(sel).first().click();
+const check = (ok, what) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${what}`); if (!ok) fails.push(what); };
+const k = () => page.locator('.mc-fig .spr').first().evaluate(e => parseFloat(e.style.getPropertyValue('--k')));
+
+await page.goto(URL);
+await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), JSON.stringify(save));
+await page.reload();
+await click('button:has-text("Continue")'); // the save stands on the merc's card
+await page.waitForSelector('.mcard [data-testid="art-panel"]');
+check(await page.locator('.mc-who').first().innerText().then(t => t.includes(`${merc.heightCm} cm`) && /Body type: \w+/.test(t)), `the who row shows "${merc.heightCm} cm" and the Body type`);
+
+// the name
+await click('[data-testid="edit-name"] button'); await page.locator('[data-testid="editing-name"] input').fill(NAME); await page.keyboard.press('Enter');
+await page.waitForSelector(`[data-testid="merc-name"]:has-text("${NAME}")`, { timeout: 5000 }).catch(() => {});
+check((await page.locator('[data-testid="merc-name"]').innerText()) === NAME, `the name edit shows "${NAME}" on the card`);
+
+// the height: the figure rescales by new / old at once
+const k0 = await k(), want = merc.heightCm === merc.maxCm ? merc.minCm : merc.maxCm; // the far end of the race's range
+await click('[data-testid="edit-height"] button'); await page.locator('[data-testid="editing-height"] input').fill(String(want)); await page.keyboard.press('Enter');
+await page.waitForFunction(old => parseFloat(document.querySelector('.mc-fig .spr')?.style.getPropertyValue('--k') ?? '0') !== old, k0, { timeout: 5000 }).catch(() => {});
+const h1 = Number((await page.locator('.mc-who').first().innerText()).match(/(\d+) cm/)?.[1]), k1 = await k();
+check(h1 === want && Math.abs(k1 / k0 - h1 / merc.heightCm) < 1e-6, `the height edit ${merc.heightCm} → ${h1} cm scales the figure ${k0.toFixed(4)} → ${k1.toFixed(4)} (× ${(h1 / merc.heightCm).toFixed(4)})`);
+
+// Redraw art: the progress line, then the new art beside the old
+check(await page.locator('[data-testid="redraw"]').isEnabled(), 'Redraw art is on (the stubbed ping says art: true)');
+await click('[data-testid="redraw"]');
+const prog = await page.waitForSelector('[data-testid="redraw-progress"]:has-text("Step 3 of 11")', { timeout: 5000 }).then(e => e.innerText(), () => '');
+check(prog.includes('Step 3 of 11: Drawing splash and faces'), `the progress line reads "${prog.replace(/\s+/g, ' ')}"`);
+await page.waitForSelector('[data-testid="art-new"]', { timeout: 8000 }).catch(() => {});
+const newSrc = await page.locator('[data-testid="art-new-splash"]').getAttribute('src').catch(() => '');
+check(newSrc === `${STUB}-splash.webp`, `the new splash waits beside the old (${newSrc})`);
+check(await page.locator('[data-testid="art-new"] button:has-text("Keep new")').isEnabled() && await page.locator('[data-testid="art-new"] button:has-text("Keep old")').isEnabled(), 'Keep new and Keep old are offered');
+check(await page.locator('[data-testid="art-checks"]').isVisible(), 'the checks line shows for a flagged set');
+check(await page.locator('.mc-fig').count() === 2, 'the new figure stands beside the old');
+await page.waitForTimeout(400);
+await page.screenshot({ path: join(OUT, 'new-art.png'), fullPage: true });
+
+// Keep new: the card shows the new set and its look
+await click('[data-testid="art-new"] button:has-text("Keep new")');
+await page.waitForSelector('[data-testid="art-new"]', { state: 'detached', timeout: 5000 }).catch(() => {});
+const splash = await page.locator('.mc-splashimg img').first().getAttribute('src');
+check(splash?.startsWith(STUB) === true, `after Keep new the card's splash is the new set's (${splash})`);
+const look = await page.locator('[data-testid="merc-look"]').innerText().catch(() => '');
+check(look.includes('a rugged ranger') && look.includes('moss'), 'the look line shows the kept look and its colours');
+await page.screenshot({ path: join(OUT, 'kept.png'), fullPage: true });
+console.log(join(OUT, 'new-art.png'), join(OUT, 'kept.png'));
+
+await browser.close();
+if (errors.length) console.log('CONSOLE ERRORS:\n' + errors.join('\n'));
+if (errors.length || fails.length) process.exit(1);
+console.log('ok: name and height edits, Redraw art with its progress, Keep new; no console errors');

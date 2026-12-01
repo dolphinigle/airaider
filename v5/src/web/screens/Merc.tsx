@@ -26,6 +26,7 @@ import { Badge, Chip, Cost, Gauge, IconBtn, MoraleArrow, Popover, PortraitCard, 
 import { ATTR_DOES, ATTR_ICON, AheadChips, UnitRelic, traitIcon, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import { Memories } from './Chronicle';
+import { ArtPanel, Edit, LookLine, SizeChips, WhoLines } from './MercArt';
 import { Relations } from './Relations';
 import './merc.css';
 import { SkillIcon } from '../SkillIcon';
@@ -59,7 +60,7 @@ const POSES: Pose[] = ['idle', 'walk', 'attack', 'hurt', 'celebrate', 'work'];
 const ACTS: [Act, string][] = [['idle', 'Idle'], ['walk', 'Walk'], ['attack', 'Attack'], ['hurt', 'Hurt'], ['celebrate', 'Victory'], ['serious', 'Serious'], ['leisure', 'Leisure'], ['rest', 'Rest'], ['work', 'Work']];
 const MOODS: [Mood, string][] = [['neutral', 'Neutral'], ['happy', 'Happy'], ['serious', 'Serious'], ['shocked', 'Shocked']];
 /** The splash; the six poses play as a small idle loop in its corner, and a tap shows them as a strip. */
-function Art({ m }: { m: Merc }) {
+function Art({ m, children }: { m: Merc; children?: ReactNode }) {
   const [strip, setStrip] = useState(false);
   const has = !!mercImg(m, 'idle'), v2 = mercPlay(m, 'idle');
   return (
@@ -76,20 +77,23 @@ function Art({ m }: { m: Merc }) {
         {ACTS.map(([a, label]) => <span key={a} className={`mc-act${a === 'attack' ? ' wide' : ''}`} {...tip([label])}><Frames play={a === 'attack' ? { ...mercPlay(m, a)!, ms: 520, loop: true } : mercPlay(m, a)!} alt={label} /></span>)}
         {MOODS.map(([md, label]) => <img key={md} className="face big" src={mercFace(m, md)!} alt={label} {...tip([label])} />)}
       </div>}
+      {children}
     </div>
   );
 }
 
 // ------------------------------------------------------------ the head: level, who, the key number
 
-function Who({ s, m }: { s: GameState; m: Merc }) {
+function Who({ s, m, children }: { s: GameState; m: Merc; children?: ReactNode }) {
   const mor = m.thrall || m.captive ? [] : moraleParts(s, m).traits;
   // D-0818: the race reads as a word too (four human peoples share no one face, so the icon alone would hide which)
   // D-1102 point 4 (the designer: "you want to put the traits all above, next to ghe dner and backgrounds"): every trait here, who it is first
   const who = [...m.traits.filter(t => WHO.includes(t.kind)), ...m.traits.filter(t => !WHO.includes(t.kind))];
   return <span className="mc-who" data-testid="traits-who">{who.map(t => t.kind === 'race'
     ? <Chip key={t.name} size="sm" icon={<TraitArt kind={t.kind} name={t.name} />} text={raceLabel(t.name)} tip={[raceLabel(t.name), 'Race', traitLines(m, t, mor).join(' · ')]} />
-    : <TraitIcon key={t.name} kind={t.kind} name={t.name} extra={traitLines(m, t, mor).join(' · ')} />)}</span>;
+    : t.kind === 'build' // D-1212: the Body type in words (it carries no stat)
+      ? <Chip key={t.name} size="sm" icon={<TraitArt kind={t.kind} name={t.name} />} text={`Body type: ${t.name}`} tip={['Body type', t.name, 'how they are drawn; no effect on skills']} />
+      : <TraitIcon key={t.name} kind={t.kind} name={t.name} extra={traitLines(m, t, mor).join(' · ')} />)}{children}</span>;
 }
 
 function PowerEmblem({ s, m }: { s: GameState; m: Merc }) {
@@ -411,13 +415,13 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
   const pens = byId(cs, 'pens'), ls = lessonsFor(s, m.id), st = ls.map(l => ({ l, st: lessonStatus(s, l) })), ob = m.obedience ?? { level: 1, xp: 0, star: 1 }, wants = captiveWants(s, m);
   return (
     <section className="screen">
-      <ScreenHead title={<>{m.name} <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send} right={<More cs={cs} send={send} name={m.name} handled={['open']} />} />
+      <ScreenHead title={<><Edit m={m} field="name" send={send} what="name">{m.name}</Edit> <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send} right={<More cs={cs} send={send} name={m.name} handled={['open', 'artKeep']} />} />
       <Switcher s={s} cs={cs} send={send} />
       <div className="mcard mc" data-testid="captive-card">
-        <Art m={m} />
+        <Art m={m}><ArtPanel s={s} cs={cs} send={send} m={m} /></Art>
         <div className="mc-sheet">
           <div className="mc-head">
-            <Who s={s} m={m} />
+            <Who s={s} m={m}><SizeChips m={m} send={send} /></Who>
             <span className="mc-emblem gold" data-testid="captive-price" {...tip(['💰 Worth', `${captivePrice(m)} gold: its star and the XP its skills hold`, `the Captive Market pays half: ${marketSale(m)}`])}><span className="mc-eic" aria-hidden="true">💰</span><b className="mc-en">{captivePrice(m)}</b></span>
             <span className="mc-emblem" data-testid="captive-obedience" {...tip(['⛓ Obedience', `Lv ${ob.level}: no other skill rises above it`, `XP ${num(Math.round(ob.xp))} / ${num(skillXpNeed(ob.level))}`, 'Trained at the Training Pit by a Trainer on Intimidation'])}><span className="mc-eic" aria-hidden="true">⛓</span><b className="mc-en">{ob.level}</b></span>
             <span data-testid="captive-lesson">
@@ -433,6 +437,8 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
           <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
           <EpithetLine m={m} />
           <Bio m={m} />
+          <WhoLines m={m} send={send} />
+          <LookLine m={m} />
           <Attrs m={m} />
           <Skills s={s} cs={cs} send={send} m={m} />
           <Traits s={s} m={m} />
@@ -465,7 +471,7 @@ export function MercInspect({ s, m, open, onClose, actions }: { s: GameState; m:
           <span aria-hidden="true">{away ? '⚔️' : job ? '⚒️' : '💤'}</span>
           <span>{away ? 'Away this week' : job ? `${job.building}${(JOBS[job.building]?.length ?? 0) > 1 ? ` · ${JOBS[job.building]![job.job]?.name ?? ''}` : ''}` : 'No Job'}</span>
           {!away && job && JOBS[job.building]?.[job.job] && <JobWhoIcons j={JOBS[job.building]![job.job]!} small />}
-          <Who s={s} m={m} />
+          <Who s={s} m={m}><SizeChips m={m} /></Who>
         </div>
         <LevelBlock s={s} m={m} send={() => undefined} />
         <Vitals m={m} />
@@ -510,21 +516,23 @@ export function MercCard({ s, cs, send, act }: ScreenProps) {
   const lv = byId(cs, 'lv'), dm = byId(cs, 'dm'), pb = cs.find(c => c.cmd.t === 'toPens');
   return (
     <section className="screen">
-      <ScreenHead title={<>{m.name} <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send}
-        right={<More cs={cs} send={send} dm={dm} name={m.name} handled={['dismiss', 'starUp', 'toPens']} />} />
+      <ScreenHead title={<><Edit m={m} field="name" send={send} what="name"><span data-testid="merc-name">{m.name}</span></Edit> <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send}
+        right={<More cs={cs} send={send} dm={dm} name={m.name} handled={['dismiss', 'starUp', 'toPens', 'artKeep']} />} />
       <Switcher s={s} cs={cs} send={send} />
       <div className="mcard mc">
-        <Art m={m} />
+        <Art m={m}><ArtPanel s={s} cs={cs} send={send} m={m} /></Art>
         <div className="mc-sheet">
           <div className="mc-head">
             <span className="mc-lvbadge" {...tip([`Level ${m.level}`, m.thrall ? 'thrall' : 'merc'])}>{m.level}</span>
-            <Who s={s} m={m} />
+            <Who s={s} m={m}><SizeChips m={m} send={send} /></Who>
             {!m.thrall && <PowerEmblem s={s} m={m} />}
           </div>
           {pb && <p className="row" data-testid="to-pens"><ChoiceBtn c={pb} send={send} kind="small" title={pb.label}>↩ Back to the pens</ChoiceBtn><span className="note small"> free: keeps its skills and traits, loses its level; frees its cell</span></p>}
           <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
           <EpithetLine m={m} />
           <Bio m={m} />
+          <WhoLines m={m} send={send} />
+          <LookLine m={m} />
           <p className="note small" data-testid="merc-origin" {...tip(['Origin', 'the faction this unit comes from: flavour'])}>Origin: {originText(s, m)}</p>
           <LevelBlock s={s} m={m} lv={lv} send={send} />
           <Vitals m={m} />

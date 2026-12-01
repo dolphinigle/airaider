@@ -1,0 +1,152 @@
+// D-1211, D-1215, D-1216 (docs/design/unit-art.md sections 2-3): the merc card's own-look parts. The player's edits (name, height,
+// archetype, lore: stored as typed, no AI call; free text, so outside choices like a building theme), the height and trade chips, the
+// look the last kept redraw wrote, and the Redraw art button with its progress and the new art waiting beside the old (Keep new / Keep
+// old). Only Redraw calls the AI (web/redraw.ts).
+
+import { useEffect, useState, type ReactNode } from 'react';
+import type { Choice, GameState, Merc } from '../../engine/types';
+import { ARCHETYPES, LORE_MAX, NAME_MAX, archetypeName, artTable } from '../../engine/index';
+import { mercImg } from '../look';
+import { ChoiceBtn, Sprite, type Send } from '../ui';
+import { Chip, Gauge, IconBtn, tip } from '../kit';
+import { SkillIcon } from '../SkillIcon';
+import { bindRedraw, startRedraw, useArtReady, useRedraw } from '../redraw';
+
+type Field = 'name' | 'height' | 'archetype' | 'lore';
+const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.name ?? '';
+const cap = (x: string): string => x.charAt(0).toUpperCase() + x.slice(1);
+/** The archetypes a unit may take (its gender's or any), as the unit names them (the gendered word where there is one). */
+const archetypesFor = (gender: string): { name: string; shown: string }[] => ARCHETYPES
+  .filter(a => a.gender === 'any' || a.gender === gender)
+  .map(a => ({ name: a.name, shown: cap(((gender === 'man' || gender === 'woman') && a.words?.[gender]) || a.name) }))
+  .sort((a, b) => a.shown.localeCompare(b.shown));
+
+/** What a field holds now, as its editor starts. */
+function current(m: Merc, field: Field): string {
+  if (field === 'name') return m.name;
+  if (field === 'height') return m.heightCm != null ? String(m.heightCm) : '';
+  if (field === 'lore') return m.lore ?? '';
+  return (m.archetypes ?? []).map(a => archetypeName(a) ?? '').filter(Boolean).join(', ');
+}
+
+/**
+ * A pencil beside a fact; pressed, an inline editor in its place: Enter or ✓ sends the edit, Esc or ✕ closes. The height takes a
+ * whole cm in the race's range (the engine clamps); the archetype one or two from the list; the lore up to LORE_MAX letters.
+ */
+export function Edit({ m, field, send, what, children }: { m: Merc; field: Field; send: Send; what: string; children: ReactNode }) {
+  const [open, setOpen] = useState(false), [v, setV] = useState('');
+  const start = (): void => { setV(current(m, field)); setOpen(true); };
+  const ok = field === 'archetype' ? !!v.split(',')[0]?.trim() : !!v.trim();
+  const save = (): void => {
+    if (!ok) return;
+    send({ id: 'edit', label: `Change ${what}`, cmd: { t: 'edit', merc: m.id, field, value: v } });
+    setOpen(false);
+  };
+  const keys = (e: React.KeyboardEvent): void => { if (e.key === 'Enter') { e.preventDefault(); save(); } else if (e.key === 'Escape') setOpen(false); };
+  if (!open) return <span className="mc-ed">{children}<span data-testid={`edit-${field}`}><IconBtn icon="✏️" size="sm" tip={[`Change ${what}`, 'no AI: stored as you type it']} onClick={start} /></span></span>;
+  let input: ReactNode;
+  if (field === 'archetype') {
+    const list = archetypesFor(traitOf(m, 'gender')), [a = '', b = ''] = v.split(',').map(x => x.trim());
+    const pick = (i: 0 | 1, x: string): void => setV([i === 0 ? x : a, i === 1 ? x : b].filter(Boolean).join(', '));
+    input = <>
+      <select className="txt" aria-label="Archetype" value={a} autoFocus onKeyDown={keys} onChange={e => pick(0, e.target.value)}>
+        {!a && <option value="">Pick one</option>}{list.map(x => <option key={x.name} value={x.name}>{x.shown}</option>)}
+      </select>
+      <select className="txt" aria-label="Second archetype" value={b} onKeyDown={keys} onChange={e => pick(1, e.target.value)}>
+        <option value="">No second</option>{list.filter(x => x.name !== a).map(x => <option key={x.name} value={x.name}>{x.shown}</option>)}
+      </select>
+    </>;
+  } else {
+    const t = field === 'height' ? artTable(traitOf(m, 'race'), traitOf(m, 'gender')) : undefined;
+    input = <input className="txt" autoFocus aria-label={cap(what)} value={v} onKeyDown={keys} onChange={e => setV(e.target.value)}
+      {...(field === 'height' ? { type: 'number', min: t?.minCm, max: t?.maxCm, step: 1 } : { maxLength: field === 'name' ? NAME_MAX : LORE_MAX })}
+      placeholder={field === 'lore' ? 'a line of your own about them' : undefined} />;
+  }
+  return (
+    <span className="mc-ed open" data-testid={`editing-${field}`}>
+      {input}{field === 'height' && <small className="note">cm</small>}
+      <IconBtn icon="✓" size="sm" kind="go" tip={['Save']} onClick={ok ? save : undefined} why="Type something first" />
+      <IconBtn icon="✕" size="sm" tip={['Cancel']} onClick={() => setOpen(false)} />
+    </span>
+  );
+}
+
+/** The height (editable) and the trade the work pose shows (D-1211, fixed): two chips beside the who icons. */
+export function SizeChips({ m, send }: { m: Merc; send?: Send }) {
+  const t = artTable(traitOf(m, 'race'), traitOf(m, 'gender'));
+  const h = m.heightCm != null && <Chip size="sm" icon="📏" text={`${m.heightCm} cm`} tip={['Height', t ? `their people stand ${t.minCm} to ${t.maxCm} cm` : null, 'Tall and Short follow it']} />;
+  return <>
+    {h && (send ? <Edit m={m} field="height" send={send} what="height">{h}</Edit> : h)}
+    {m.job && <Chip size="sm" icon={<SkillIcon skill={m.job} />} text={`Trade: ${m.job}`} tip={['Trade', `${m.job}: what they are drawn working at`]} />}
+  </>;
+}
+
+/** The archetype line and the lore line under the bio, each with its pencil (the bio itself is never rewritten, D-1216). */
+export function WhoLines({ m, send }: { m: Merc; send: Send }) {
+  const arch = (m.archetypes ?? []).map(cap).join(', ');
+  return <>
+    <p className="mc-line" data-testid="merc-archetype"><span aria-hidden="true">🎭</span> <Edit m={m} field="archetype" send={send} what="archetype">
+      <span {...tip(['Archetype', 'steers how the next redraw dresses and poses them'])}>Archetype: {arch || 'none'}</span></Edit></p>
+    <p className="mc-line" data-testid="merc-lore"><span aria-hidden="true">📜</span> <Edit m={m} field="lore" send={send} what="lore">
+      {m.lore ? <span className="mc-lore">Lore: {m.lore}</span> : <span className="note">Add your own lore</span>}</Edit></p>
+  </>;
+}
+
+/** The look the last kept redraw wrote (D-1211): its family, clothes, gear and three colours. Display only. */
+export function LookLine({ m }: { m: Merc }) {
+  const l = m.look?.look;
+  if (!l) return null;
+  return (
+    <div className="mc-look" data-testid="merc-look">
+      <span><b>Look</b> {l.look}</span>
+      <span><b>Clothes</b> {l.clothes}</span>
+      <span><b>Gear</b> {l.gear}</span>
+      <span className="mc-swatches">{l.colours.map(c => <span key={c.hex} className="mc-sw"><i style={{ background: c.hex }} aria-hidden="true" />{c.name}</span>)}</span>
+    </div>
+  );
+}
+
+/**
+ * The art column's own-look part: the unit's idle figure at its shown height (a height edit resizes it at once); for a merc (not a
+ * thrall or captive, D-0911), Redraw art with its progress; and new art waiting: the old and new splash side by side, the new figure
+ * beside the old, the check line, Keep new / Keep old (the listed artKeep choices).
+ */
+export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send: Send; m: Merc }) {
+  const job = useRedraw(m.id), ready = useArtReady(), can = !m.thrall && !m.captive;
+  useEffect(() => bindRedraw(m.id, s.week, send));
+  const nw = m.artNew, newM: Merc | undefined = nw ? { ...m, artSet: nw.art } : undefined;
+  const keepNew = cs.find(c => c.cmd.t === 'artKeep' && c.cmd.keep === 'new'), keepOld = cs.find(c => c.cmd.t === 'artKeep' && c.cmd.keep === 'old');
+  if (!mercImg(m, 'idle') && !can) return null;
+  return (
+    <div className="mc-redraw" data-testid="art-panel">
+      {nw && newM && <div className="mc-new" data-testid="art-new">
+        <b>New art is ready</b>
+        <div className="mc-pair">
+          <figure><img src={mercImg(m, 'splash')!} alt={`${m.name}, current splash`} /><figcaption>Now</figcaption></figure>
+          <figure><img src={mercImg(newM, 'splash')!} alt={`${m.name}, new splash`} data-testid="art-new-splash" /><figcaption>New</figcaption></figure>
+        </div>
+        {!nw.art.checks.ok && <p className="warnline small" data-testid="art-checks" {...tip(['What the checks found', ...nw.art.checks.flags])}>Some frames may be cut off; you can redraw again</p>}
+        <span className="row">
+          <ChoiceBtn c={keepNew} send={send} kind="small go">Keep new</ChoiceBtn>
+          <ChoiceBtn c={keepOld} send={send} kind="small">Keep old</ChoiceBtn>
+        </span>
+      </div>}
+      <div className="mc-figs">
+        {mercImg(m, 'idle') && <figure className="mc-fig"><Sprite m={m} pose="idle" name={m.name} />{nw && <figcaption>Now</figcaption>}</figure>}
+        {newM && <figure className="mc-fig"><Sprite m={newM} pose="idle" name={`${m.name}, new`} /><figcaption>New</figcaption></figure>}
+      </div>
+      {can && m.artSet && !nw && !m.artSet.checks.ok && <p className="note small">Some frames may be cut off; you can redraw again</p>}
+      {can && (job
+        ? <div className="mc-job" data-testid="redraw-progress">
+            <Gauge tone="xp" value={job.step} max={Math.max(1, job.of)} tip={['Redrawing', 'about 2 minutes; you can leave this card']} />
+            <small>{job.step ? `Step ${job.step} of ${job.of}: ${job.label}` : 'Starting the redraw'}</small>
+          </div>
+        : <div className="mc-job">
+            <button type="button" className="btn small" data-testid="redraw" disabled={ready !== true}
+              {...tip(['Redraw art', 'splash, faces and every pose, in a new look', 'keeps who they are; you pick the old or the new after'])}
+              onClick={() => void startRedraw(m, s.week, send)}>🎨 Redraw art</button>
+            <small className="note">{ready === false ? 'Art drawing is off: no AI key or tools' : 'About 2 minutes · about $0.06'}</small>
+          </div>)}
+    </div>
+  );
+}

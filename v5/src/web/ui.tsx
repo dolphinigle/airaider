@@ -8,7 +8,7 @@ import { SkillStar, StarRow, type StarSize } from './icons';
 import { tip, type TipLines } from './kit/tip';
 import { useUnitCard } from './kit/portrait';
 import { useSpeakOnShow, type VoiceKey } from './voice';
-import { BATTLE_CM, SKILL_ICON, V3_K, foeFrames, foePlay, frameClass, initials, isV3, mercFace, mercImg, mercPlay, stillPose, unitCm, type Act, type Mood, type Pose } from './look';
+import { BATTLE_CM, SKILL_ICON, V3_K, foeFrames, foePlay, frameClass, initials, isV3, mercFace, mercImg, mercPlay, sheetCm, shownCm, stillPose, type Act, type Mood, type Pose } from './look';
 
 export type Send = (c: Choice) => void;
 
@@ -88,12 +88,13 @@ export function Silhouette({ name, tone, pose }: { name: string; tone: 'merc' | 
 }
 
 /** A battle sprite (D-0327): a box one narrow cell wide, its height the stage's sprite height × the unit's cm ÷ BATTLE_CM (v3 art: V3_K,
- * its height is in the picture). The image
+ * its drawn height is in the picture, × its shown cm ÷ its drawn cm). The image
  * stands on its bottom left corner, so a double-wide pose (attack) reaches right past the box and the body stays put; the silhouette until it has art. */
 export function Sprite({ m, pose, name }: { m?: Merc; pose: Act; name?: string }) {
   const play = mercPlay(m, pose), src = mercImg(m, stillPose(pose));
   if (!src) return <Silhouette name={m?.name ?? name ?? '?'} tone={m?.thrall ? 'cap' : 'merc'} pose={stillPose(pose)} />;
-  return <span className="spr" style={{ ['--k' as string]: isV3(m) ? V3_K : unitCm(m) / BATTLE_CM }}>
+  // D-1211, D-1215: v3 and regenerated art at one scale, × the unit's own height over the height its art is drawn at (a height edit rescales at once)
+  return <span className="spr" style={{ ['--k' as string]: isV3(m) ? V3_K * shownCm(m) / sheetCm(m) : shownCm(m) / BATTLE_CM }}>
     {play ? <Frames play={play} alt={m?.name ?? name ?? ''} all={unitFrames(m)} /> : <img className={`cell ${frameClass(src)}`} src={src} alt={m?.name ?? name ?? ''} />}
   </span>;
 }

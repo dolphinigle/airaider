@@ -41,16 +41,27 @@ const V2 = new Set<string>((UNIT_ART as { v2?: string[] }).v2 ?? []);
  * (a 220 cm box on a 512 px canvas, the torso on x 320 of 640), so the GUI shows them at one scale (V3_K) and shifts them (frameClass). */
 const V3 = ((UNIT_ART as { v3?: Record<string, { cm: number; posture?: string }> }).v3 ?? {});
 const hasArt = (k: string): boolean => k in V3 || V2.has(k);
-const shownKey = (m: Pick<Merc, 'skills' | 'traits'> | undefined): string | null => {
+/** What the art lookups read of a unit: its art key's facts, and its own drawn set and height (D-1215, D-1211). */
+export type ArtUnit = Pick<Merc, 'skills' | 'traits'> & Partial<Pick<Merc, 'artSet' | 'heightCm' | 'art' | 'battle' | 'thrall' | 'captive'>>;
+const shownKey = (m: ArtUnit | undefined): string | null => {
   const k = m ? artKey(m) : null;
   if (!k || !ART_STANDIN || hasArt(k)) return k;
   const woman = k.split('/')[0]!.endsWith('-woman'), mine = (x: string): boolean => x.split('/')[0]!.endsWith(woman ? '-woman' : '-man');
   return Object.keys(V3).find(mine) ?? [...V2].find(mine) ?? k;
 };
-/** A merc's or thrall's sheet: the engine's artKey (race, gender, top skill); null keeps the silhouette and initials. */
-export const mercImg = (m: Pick<Merc, 'skills' | 'traits'> | undefined, pose: Pose | 'face' | 'splash'): string | null => {
+/** D-1215: where a unit's pictures live, without the pose: its own regenerated set ('img/gen/<run>/u'), else the shared sheet by the
+ * engine's artKey (race, gender, top skill); null keeps the silhouette and initials. */
+export const artBase = (m: ArtUnit | undefined): string | null => {
+  if (m?.artSet) return m.artSet.base;
   const k = shownKey(m);
-  return k ? `img/units/${k}-${pose}.webp` : null;
+  return k ? `img/units/${k}` : null;
+};
+/** Whether a unit's art has the frames and four faces (its own set, or v2 / v3 shared art). */
+const framed = (m: ArtUnit | undefined): boolean => { if (m?.artSet) return true; const k = shownKey(m); return !!k && hasArt(k); };
+/** A merc's or thrall's picture for a pose (artBase); null keeps the silhouette and initials. */
+export const mercImg = (m: ArtUnit | undefined, pose: Pose | 'face' | 'splash'): string | null => {
+  const b = artBase(m);
+  return b ? `${b}-${pose}.webp` : null;
 };
 /** V3 frames stand at one scale: a 220 cm canvas shown as tall as an old 192 cm unit's sprite box × 417/501 (the old figure share), so a
  * merc's drawn height reads true next to the old art and the foes. */
@@ -59,9 +70,10 @@ export const V3_K = (417 * 220) / (192 * 501);
  * 341); 'v3 wide' the same for the 1280-wide attack (styles.css). Empty for older art. */
 export const frameClass = (src: string | null | undefined): string => {
   const m = src?.match(FRAME_FILE);
-  return !m || !(m[1]! in V3) ? '' : m[2] === 'attack' ? 'v3 wide' : 'v3';
+  return !m || (m[1] !== undefined && !(m[1] in V3)) ? '' : m[2] === 'attack' ? 'v3 wide' : 'v3';
 };
-const FRAME_FILE = /^img\/units\/(.+)-(idle-b|idle|leisure|rest-b|rest|serious|hurt|celebrate|work-b|work|walk-b|walk|windup|attack)\.webp$/;
+/** A shared sheet's frame (its key in group 1) or a regenerated set's (D-1215: 'img/gen/<run>/u-<frame>.webp', the v3 canvas; no group 1). */
+const FRAME_FILE = /^img\/(?:units\/(.+)|gen\/[^/]+\/u)-(idle-b|idle|leisure|rest-b|rest|serious|hurt|celebrate|work-b|work|walk-b|walk|windup|attack)\.webp$/;
 /** D-0565/D-0569 art (unit-art.json "v2", cut by scripts/cut-unit-v2.py) and the v3 set: the same file names as above, plus the second
  * frames, the wind-up, serious, leisure, rest and three more faces. The frames a pose plays, in order (D-0565 to D-0567): idle, walk, work and
  * rest loop their two frames; victory alternates with idle A; serious and leisure are held; the attack plays the wind-up, then holds
@@ -80,19 +92,19 @@ const PLAYS: Record<Act, { f: string[]; ms: number; loop: boolean }> = {
  * beat's wind-up stands idle and its blow is the attack (D-0592). */
 export const stillPose = (a: Act): Pose => (a === 'serious' || a === 'leisure' || a === 'rest' || a === 'windup' ? 'idle' : a === 'blow' ? 'attack' : a);
 /** A unit's frames for an act, with the frame time and whether it loops; null without v2 or v3 art (the screen keeps mercImg's one pose). */
-export const mercPlay = (m: Pick<Merc, 'skills' | 'traits'> | undefined, act: Act): { src: string[]; ms: number; loop: boolean } | null => {
-  const k = shownKey(m);
-  if (!k || !hasArt(k)) return null;
+export const mercPlay = (m: ArtUnit | undefined, act: Act): { src: string[]; ms: number; loop: boolean } | null => {
+  const b = artBase(m);
+  if (!b || !framed(m)) return null;
   const p = PLAYS[act];
-  return { src: p.f.map(f => `img/units/${k}-${f}.webp`), ms: p.ms, loop: p.loop };
+  return { src: p.f.map(f => `${b}-${f}.webp`), ms: p.ms, loop: p.loop };
 };
-/** Whether a unit shows v3 art (the battle sprite then stands at V3_K). */
-export const isV3 = (m: Pick<Merc, 'skills' | 'traits'> | undefined): boolean => { const k = shownKey(m); return !!k && k in V3; };
+/** Whether a unit shows v3 art (the battle sprite then stands at V3_K): a regenerated set is drawn on the v3 canvas too. */
+export const isV3 = (m: ArtUnit | undefined): boolean => { if (m?.artSet) return true; const k = shownKey(m); return !!k && k in V3; };
 /** A unit's face for a moment (D-0565: neutral the base card; happy a quest success or level-up; serious a boss or lost Morale;
  * shocked a failed check or botched job). Art without the four faces shows its one face. */
-export const mercFace = (m: Pick<Merc, 'skills' | 'traits'> | undefined, mood: Mood = 'neutral'): string | null => {
-  const k = shownKey(m);
-  return k ? `img/units/${k}-face${mood !== 'neutral' && hasArt(k) ? '-' + mood : ''}.webp` : null;
+export const mercFace = (m: ArtUnit | undefined, mood: Mood = 'neutral'): string | null => {
+  const b = artBase(m);
+  return b ? `${b}-face${mood !== 'neutral' && framed(m) ? '-' + mood : ''}.webp` : null;
 };
 /** The old six family sheets (D-0310) stand in for an enemy type without its own sheet (today Spirits; D-1110): each type's nearest
  * family (E-0387 build spec section 2); the people types Humanoid. */
@@ -151,12 +163,16 @@ const HEIGHTS: Record<string, [number, number]> = {
   human: [178, 166], elf: [186, 176], wolfkin: [192, 178], catkin: [168, 156], dragonkin: [205, 188], orc: [200, 184],
 };
 export const BATTLE_CM = 192; // the stage's sprite height (--sh) is a unit this tall
-export const unitCm = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number => {
+/** The height a unit's pictures are drawn at: its own set's (D-1215), else the shared v3 sheet's, else its race's usual height. */
+export const sheetCm = (m: ArtUnit | undefined): number => {
+  if (m?.artSet) return m.artSet.drawnCm;
   const k = shownKey(m);
   if (k && V3[k]) return V3[k]!.cm;
   const [race, gender] = (m && artKey(m)?.split('/')[0]?.split('-')) ?? [];
   return HEIGHTS[race ?? '']?.[gender === 'woman' ? 1 : 0] ?? BATTLE_CM;
 };
+/** The height a unit is shown at: its own (D-1211; an edit rescales at once, no redraw), else the height its art is drawn at. */
+export const shownCm = (m: ArtUnit | undefined): number => m?.heightCm ?? sheetCm(m);
 /** A skill's transparent icon (public/img/skills, E-0212; spaces as hyphens); the SkillIcon component falls back to the emoji. */
 export const skillImg = (skill: string): string => `img/skills/${skill.toLowerCase().replace(/ /g, '-')}.png`;
 /** A relic Type's transparent icon (public/img/relics, E-0214, D-0589); no Type or an unknown one: the plain relic. TypeIcon falls back to the emoji. */

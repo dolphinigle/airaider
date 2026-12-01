@@ -200,3 +200,28 @@
 .mc-adps { padding: 0 var(--s1); border-radius: var(--r-sm); background: var(--dark); color: var(--gold-l); font: 600 var(--t-xs) var(--mono); }
 .mc-agive { font-size: var(--t-xs); }
 .mc-ahead { grid-column: 2; min-width: 0; } /* D-1189: Lv +1 and +2 Morale chips under the gauge */
+/* D-1211, D-1215, D-1216 (MercArt.tsx): the pencil edits, the archetype, lore and look lines, the figure at its height, Redraw art and
+   the new art beside the old */
+.mc-ed { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
+.mc-ed .k-ibtn.sm { opacity: .7; }
+.mc-ed .k-ibtn.sm:hover, .mc-ed .k-ibtn.sm:focus-visible { opacity: 1; }
+.mc-ed.open .txt { flex: 0 1 220px; font-size: var(--t-sm); }
+.mc-ed.open input[type=number] { flex-basis: 80px; }
+.mc-line { margin: 0; font: 500 var(--t-sm) var(--body); color: var(--ink); }
+.mc-lore { white-space: pre-wrap; }
+.mc-look { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s3); font: 400 var(--t-sm) var(--body); color: var(--ink); }
+.mc-look b { font-weight: 700; margin-right: 2px; }
+.mc-swatches { display: inline-flex; flex-wrap: wrap; gap: var(--s1); }
+.mc-sw { display: inline-flex; align-items: center; gap: 4px; padding: 1px var(--s2) 1px 2px; border: 1px solid var(--edge); border-radius: var(--r-pill); background: var(--card); font-size: var(--t-xs); }
+.mc-sw i { width: 14px; height: 14px; border-radius: 50%; border: 1px solid var(--edge); }
+.mc-redraw { display: grid; gap: var(--s2); padding: var(--s2); background: var(--card); border: 1px solid var(--edge); border-radius: var(--r-lg); }
+.mc-figs { --sh: 150px; display: flex; align-items: flex-end; justify-content: center; gap: var(--s4); }
+.mc-fig { margin: 0; display: grid; justify-items: center; gap: 2px; font: 600 var(--t-xs) var(--body); color: var(--muted); }
+.mc-fig .spr { position: relative; display: block; height: calc(var(--sh) * var(--k, 1)); width: calc(var(--sh) * var(--k, 1) * 341 / 512); overflow: visible; }
+.mc-fig .spr img { position: absolute; left: 0; bottom: 0; height: 100%; }
+.mc-job { display: grid; gap: var(--s1); justify-items: start; }
+.mc-job .k-gauge { width: 100%; }
+.mc-new { display: grid; gap: var(--s2); }
+.mc-pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s2); }
+.mc-pair figure { margin: 0; display: grid; gap: 2px; justify-items: center; font: 700 var(--t-sm) var(--body); }
+.mc-pair img { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: var(--sunk); border-radius: var(--r); }
