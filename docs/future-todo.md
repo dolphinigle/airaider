@@ -531,3 +531,5 @@ The designer, verbatim: "build and building plot needs to be redesigned later to
 Then, verbatim (D-1103 point 799): "i think the issue is mostly "presentational", in the sense the building list doesnt feel like a proper base". The research and proposal page come first.
 
 **The room pictures follow E-0425 (D-1103 point 808):** every building room is drawn with its floor filling the bottom band to the picture's bottom edge, edge to edge, and any drop, water or wall behind it, with the ground line placed after the room's own description (E-0398 prompts3.mjs ROOMLINE and GROUND); each new set's bottom band is checked on Haiku.
+
+**The hold in three layers (D-1195, D-1103 point 817):** room picture, a corridor in front of every floor, a decoration layer (ghosted stairs, cosmetic decorations, a solid/faded/hidden toggle); one 2048 sheet per building and place for the four tiers (E-0426 round 4); props shelved.

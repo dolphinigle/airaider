@@ -206,5 +206,83 @@
     "cost": 0.01939,
     "ms": 29734,
     "ok": true
+  },
+  {
+    "at": "2026-12-01T11:37:41.870Z",
+    "sheet": "decor",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1536x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 349,
+    "out": 343,
+    "cost": 0.01204,
+    "ms": 22963,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T11:37:42.236Z",
+    "sheet": "one-kitchen-t4",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x768",
+    "quality": "medium",
+    "status": 200,
+    "in": 363,
+    "out": 301,
+    "cost": 0.01085,
+    "ms": 23329,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T11:37:42.722Z",
+    "sheet": "stairs",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1536x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 240,
+    "out": 343,
+    "cost": 0.01149,
+    "ms": 23831,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T11:37:42.830Z",
+    "sheet": "one-kitchen-t2",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x768",
+    "quality": "medium",
+    "status": 200,
+    "in": 368,
+    "out": 301,
+    "cost": 0.01087,
+    "ms": 23910,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T11:37:42.953Z",
+    "sheet": "one-kitchen-t3",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x768",
+    "quality": "medium",
+    "status": 200,
+    "in": 357,
+    "out": 301,
+    "cost": 0.01081,
+    "ms": 24033,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T11:37:44.113Z",
+    "sheet": "one-kitchen-t1",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1024x768",
+    "quality": "medium",
+    "status": 200,
+    "in": 367,
+    "out": 301,
+    "cost": 0.01086,
+    "ms": 25195,
+    "ok": true
   }
 ]

@@ -6,7 +6,7 @@ date: 2026-12-01
 decided-by: designer      # the rulings are the designer's (D-1103 points 805, 809, 810); the placement table and the special cells are Claude's proposal, unobjected (point 809 reply)
 supersedes: []
 amends: [D-1193]
-superseded-by:
+superseded-by:          # ladders replaced by stairs, and the corridor and decoration layers added: D-1195 (point 817)
 evidence: [E-0424, E-0425]
 sources: []
 ---

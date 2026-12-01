@@ -1,0 +1,72 @@
+{
+ "singles_set": {
+  "same_room": 5,
+  "tiers_distinct": 9,
+  "what_moved": "Floor: dirt (T1) to wood planks (T2) to grey stone tiles (T3) to marble with a red patterned carpet (T4). Walls: log cabin (T1) to timber-frame with plaster (T2) to grey stone with gothic arched windows (T3) to white marble with dark wood panelling (T4). Hearth: stone arch on a low plinth (T1), red brick with side log nooks (T2), arched stone with a hanging cauldron (T3), white marble arch with a large banner above (T4). Ceiling: exposed beams only (T1-T2), hanging chandeliers added (T3-T4). Banners: one small orange cloth (T1), several orange banners (T2-T3), large crested banner over the hearth plus side banners (T4). Shelving: pantry shelf moved from the right wall (T1-T2) to beside the hearth (T3), then a tall ornate dark wood cabinet on the right (T4). Prep table: rough plank table on the left (T1), larger table with produce (T2), stone-topped table (T3), ornate carved table (T4). Barrels and sacks: scattered rustic barrels and sacks (T1-T2), barrels grouped by the hearth (T3), replaced by neat crates and sacks (T4).",
+  "floor_to_bottom": true
+ },
+ "ab_t1": {
+  "A": 8,
+  "B": 7,
+  "better": "A",
+  "why": "A has crisper lines, a more coherent fireplace and warm lighting, and fewer odd artifacts, while B has richer props but softer edges and a less grounded table and stool.",
+  "single_is": "A"
+ },
+ "ab_t2": {
+  "A": 7,
+  "B": 8,
+  "better": "B",
+  "why": "B has richer, more detailed props, warmer lighting, and a more polished, balanced composition, while A is cleaner but sparser and has a cropped table on the left.",
+  "single_is": "B"
+ },
+ "ab_t3": {
+  "A": 7,
+  "B": 8,
+  "better": "B",
+  "why": "B has crisper lines, a cleaner focal composition around the hearth, and fewer visual artifacts, while A has more detail but softer edges and a busier layout.",
+  "single_is": "A"
+ },
+ "ab_t4": {
+  "A": 7,
+  "B": 8,
+  "better": "B",
+  "why": "B has sharper detail, richer lighting, and better depth in the floor and background, while A is clean but a bit softer and more cramped.",
+  "single_is": "B"
+ },
+ "decor": {
+  "matches": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "whole": true,
+  "clean_edges": false,
+  "front_on": true,
+  "notes": "All 12 items match their expected labels. Soft magenta-tinted contact shadows under several items look like leftover background. The wheelbarrow is shown at a slight three-quarter angle."
+ },
+ "stairs": {
+  "side_view": false,
+  "rises_left_to_right": [
+   true,
+   true
+  ],
+  "angle_deg": [
+   40,
+   43
+  ],
+  "whole": true,
+  "clean_edges": true,
+  "walkable_look": 8,
+  "notes": "Both are oblique 3/4 views showing tread tops, not pure side profiles. Left is wood with a rope-wrapped rail; right is pale stone with a dark iron rail. Both are complete with clean dark outlines on magenta. Treads and risers read clearly as walkable."
+ },
+ "_cost": 0.0052
+}
