@@ -458,7 +458,7 @@ function cellsG() {
     if (roomIn(c, r)) continue; const o = openIn(c, r);
     if (o) g += openCell(o); else if (BELOW(r)) g += rockCell(c, r); else if (ABOVE(r)) g += airCell(c, r);
   }
-  return g + frame() + `<g class="roofs">${roofs()}</g>` + gate();
+  return g + frame() + `<g class="roofs">${roofs()}</g>`;
 }
 function plot(c) { const x = COL(c), y = ROW.gr; return `<rect x="${x + 8}" y="${y + 30}" width="${RW - 16}" height="${GL - y - 38}" rx="10" fill="rgba(255,255,255,.1)" stroke="#f3ece0" stroke-opacity=".65" stroke-dasharray="7 5" stroke-width="2"/>` + T(x + RW / 2, y + 100, '+ Build', { a: 'middle', s: 17 }); }
 function roof(c0, c1, y) { const x0 = COL(c0) - 12, x1 = COL(c1) + RW + 12; return `<polygon points="${x0},${y} ${x0 + 30},${y - 40} ${x1 - 30},${y - 40} ${x1},${y}" fill="#7a3b26" stroke="#2b1d10" stroke-width="3"/><polygon points="${x0 + 30},${y - 40} ${x1 - 30},${y - 40} ${x1 - 38},${y - 46} ${x0 + 38},${y - 46}" fill="#5a2a1a"/>` + Array.from({ length: Math.floor((x1 - x0 - 60) / 16) }, (_, i) => `<line x1="${x0 + 34 + i * 16}" y1="${y - 38}" x2="${x0 + 14 + i * 16}" y2="${y - 2}" stroke="#5a2a1a" stroke-width="2"/>`).join(''); }

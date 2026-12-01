@@ -43,7 +43,9 @@ After D-1199 the designer listed the hold's undesigned systems (D-1103 point 829
   - One upgrade raises every slot of that building at once; the tier belongs to the building type.
   - An extra slot costs about 4 times today's room price.
   - The price bands step every 12 beds (3 slots) instead of every 10 rooms, rounded up (ceiling). Manpower stays the real limit.
-- **The gate** stands at the ground floor's open end, on the edge of the next lot (no column of its own). Recruits wait there; squads leave and return through it.
+- **No gate for now** (D-1103 point 831: "gate looks bad, remove for now"); round 10's gate at the ground floor's end is taken out of the mock.
+- **The panorama shares the rooms' art style** (point 831): one call per region, four seasons, the same style line as every room and icon sheet.
+- **Decorations:** the twelve in the mock are samples; the game's catalogue is larger (Claude's sizing with the prompts).
 - **The week's end** plays on the hold:
   - goods fly from the rooms to the stock;
   - Morale pops over the need rooms;
