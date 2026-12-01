@@ -24,18 +24,24 @@ const PALETTES = {
 const palette = (type) => `The palette for the whole place: ${PALETTES[type] || PALETTES.Wilderness}.`;
 // a sign that is a creature (bats, crows) would break "no creatures": skip it here; the particle read adds flocks where the image has a roost
 const CREATURE = /^(bats|crows|ravens|rats|spiders|flies|gulls)$/i;
-const ROOMLINE = 'This picture is one room of a walk through a single place, seen side-on like a theatre stage from the stalls, at standing height. The walking ground is open and level across the full width, its top edge three quarters of the way down from the top, so the ground fills the bottom quarter, and it runs out through the left edge and the right edge at that same height, so characters can walk in from the left and out to the right. Nothing stands on the walking ground or in front of it: the scene\'s detail stands behind the ground and at the sides. The place shows no people or creatures (statues and carvings are part of the place): it waits for the units the game places on it. Scale: an adult standing on the walking ground would be about two fifths of the picture\'s height, so draw doors, furniture, crates and trees to that scale. Lit by plain, even daylight.';
+// D-1103 point 806 (E-0425): the walking ground is the whole bottom quarter down to the bottom edge, and any water, drop or wall lies
+// beyond its far edge; "a theatre stage from the stalls" had invited a stage lip with a drop in front, and some looks' water or
+// cliff landed under the units' feet (the stage's walking line is 0.865 of the height, inside that quarter)
+const ROOMLINE = 'This picture is one room of a walk through a single place, seen by a viewer standing on this same ground, looking straight ahead across it. The walking ground fills the whole bottom quarter of the picture, from three quarters of the way down to the very bottom edge and from the left edge to the right edge: one flat, unbroken, bare stretch of this spot\'s own ground (its stone floor, packed earth, planks, sand or grass), solid to stand on everywhere, so characters walk in from the left, stand anywhere on it and walk out to the right. The place shows no people or creatures (statues and carvings are part of the place): it waits for the units the game places on it. Scale: an adult standing on the walking ground would be about two fifths of the picture\'s height, so draw doors, furniture, crates and trees to that scale. Lit by plain, even daylight.';
+// after the room's own look, so it governs whatever the look names its ground (zero-context reads: "ledge", "shelf", "jetty deck",
+// "a sinkhole dropping into darkness" each pulled a lip with a drop or water under it into the bottom quarter)
+const GROUND = 'However this room names its walking ground, only its wide, flat top surface shows, filling the bottom quarter: its one edge is its far edge at the three-quarter line, and toward the viewer it runs on past the bottom edge of the picture. Any water, cliff, drop, pit, wall or rubble stands behind it, above the three-quarter line, further back.';
 const SKY = 'Every part of the picture where sky would show, the open sky and each gap of sky between trees or through windows, is left fully transparent, with crisp edges and no haze, mist or soft fading into it; the land and buildings themselves are fully opaque.'; // D-1103 point 283: real transparency, never magenta
 const SAME = 'The input image is an earlier room of this same place: keep its art style, palette, materials and light exactly; this is a different spot further along the same walk.';
 // a boss room keeps the back centre clear: the game places the hoard's curios there behind the boss (points 176-178)
-const HOARD = 'Behind the walking ground at the centre, leave an open, empty patch of floor: the game places a treasure pile there.';
+const HOARD = 'At the back of the walking ground at the centre, keep an open, empty patch of the same floor: the game places a treasure pile there.';
 
 export function roomPrompt(loc, room, first, signs, line, i = 0) {
   const sg = signs.split(', ').filter((x) => !CREATURE.test(x)), sign = sg[i % sg.length]; // one sign of the enemy a room, in turn (round B); no creatures
   return [
     STYLE, palette(loc.locationType), ROOMLINE,
-    `The place: ${loc.location.replace(/^The /, 'the ')}, ${line}, held by ${loc.enemy.toLowerCase()}; in this spot one small sign of them shows at the side: ${sign}.`,
-    `This room: ${room.look}.`,
+    `The place: ${loc.location.replace(/^The /, 'the ')}, ${line}, held by ${loc.enemy.toLowerCase()}; in this spot one small sign of them shows in the background at one side, above the three-quarter line: ${sign}.`,
+    `This room: ${room.look}.`, GROUND,
     room.hosts.includes('boss') ? HOARD : '',
     SKY,
   ].filter(Boolean).join(' ');
