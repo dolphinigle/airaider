@@ -240,21 +240,13 @@
 1600,
 214
 ],
-"stairs6-above-1": [
-483,
-485
-],
 "pillars6-above-1": [
 200,
 984
 ],
 "corridor6-above-1": [
 2048,
-93
-],
-"stairs6-above-2": [
-480,
-485
+81
 ],
 "pillars6-above-2": [
 214,
@@ -262,11 +254,7 @@
 ],
 "corridor6-above-2": [
 2048,
-97
-],
-"stairs6-above-3": [
-479,
-491
+101
 ],
 "pillars6-above-3": [
 203,
@@ -274,11 +262,7 @@
 ],
 "corridor6-above-3": [
 2048,
-94
-],
-"stairs6-above-4": [
-486,
-505
+99
 ],
 "pillars6-above-4": [
 212,
@@ -286,11 +270,7 @@
 ],
 "corridor6-above-4": [
 2048,
-101
-],
-"stairs6-above-5": [
-481,
-506
+109
 ],
 "pillars6-above-5": [
 213,
@@ -298,11 +278,7 @@
 ],
 "corridor6-above-5": [
 2048,
-86
-],
-"stairs6-above-6": [
-480,
-505
+85
 ],
 "pillars6-above-6": [
 210,
@@ -310,11 +286,7 @@
 ],
 "corridor6-above-6": [
 2048,
-99
-],
-"stairs6-below-1": [
-460,
-467
+93
 ],
 "pillars6-below-1": [
 205,
@@ -322,11 +294,7 @@
 ],
 "corridor6-below-1": [
 2048,
-96
-],
-"stairs6-below-2": [
-453,
-472
+97
 ],
 "pillars6-below-2": [
 206,
@@ -334,11 +302,7 @@
 ],
 "corridor6-below-2": [
 2048,
-99
-],
-"stairs6-below-3": [
-451,
-474
+103
 ],
 "pillars6-below-3": [
 199,
@@ -346,11 +310,7 @@
 ],
 "corridor6-below-3": [
 2048,
-100
-],
-"stairs6-below-4": [
-461,
-493
+99
 ],
 "pillars6-below-4": [
 200,
@@ -358,11 +318,7 @@
 ],
 "corridor6-below-4": [
 2048,
-102
-],
-"stairs6-below-5": [
-456,
-495
+105
 ],
 "pillars6-below-5": [
 201,
@@ -370,11 +326,7 @@
 ],
 "corridor6-below-5": [
 2048,
-98
-],
-"stairs6-below-6": [
-454,
-497
+93
 ],
 "pillars6-below-6": [
 205,
@@ -382,7 +334,163 @@
 ],
 "corridor6-below-6": [
 2048,
-107
+100
+],
+"stairs12-1": [
+485,
+677
+],
+"anchor-stairs12-1": {
+"top": 0.0044,
+"bot": 0.9941,
+"w": 485,
+"h": 677,
+"steps": 17
+},
+"stairs12-2": [
+486,
+676
+],
+"anchor-stairs12-2": {
+"top": 0.0059,
+"bot": 0.9941,
+"w": 486,
+"h": 676,
+"steps": 13
+},
+"stairs12-3": [
+486,
+676
+],
+"anchor-stairs12-3": {
+"top": 0.0059,
+"bot": 0.9941,
+"w": 486,
+"h": 676,
+"steps": 15
+},
+"stairs12-4": [
+485,
+677
+],
+"anchor-stairs12-4": {
+"top": 0.0059,
+"bot": 0.9941,
+"w": 485,
+"h": 677,
+"steps": 14
+},
+"stairs12-5": [
+489,
+677
+],
+"anchor-stairs12-5": {
+"top": 0.0059,
+"bot": 0.9941,
+"w": 489,
+"h": 677,
+"steps": 14
+},
+"stairs12-6": [
+486,
+676
+],
+"anchor-stairs12-6": {
+"top": 0.0059,
+"bot": 0.9956,
+"w": 486,
+"h": 676,
+"steps": 12
+},
+"stairs12-7": [
+485,
+660
+],
+"anchor-stairs12-7": {
+"top": 0.0045,
+"bot": 0.9939,
+"w": 485,
+"h": 660,
+"steps": 15
+},
+"stairs12-8": [
+485,
+658
+],
+"anchor-stairs12-8": {
+"top": 0.0061,
+"bot": 0.9939,
+"w": 485,
+"h": 658,
+"steps": 12
+},
+"stairs12-9": [
+482,
+657
+],
+"anchor-stairs12-9": {
+"top": 0.0061,
+"bot": 0.9939,
+"w": 482,
+"h": 657,
+"steps": 12
+},
+"stairs12-10": [
+484,
+658
+],
+"anchor-stairs12-10": {
+"top": 0.0061,
+"bot": 0.9939,
+"w": 484,
+"h": 658,
+"steps": 12
+},
+"stairs12-11": [
+486,
+657
+],
+"anchor-stairs12-11": {
+"top": 0.0061,
+"bot": 0.9939,
+"w": 486,
+"h": 657,
+"steps": 12
+},
+"stairs12-12": [
+485,
+657
+],
+"anchor-stairs12-12": {
+"top": 0.0046,
+"bot": 0.9939,
+"w": 485,
+"h": 657,
+"steps": 12
+},
+"roof6-1": [
+2048,
+69
+],
+"roof6-2": [
+2048,
+84
+],
+"roof6-3": [
+2048,
+77
+],
+"roof6-4": [
+2048,
+86
+],
+"roof6-5": [
+2048,
+97
+],
+"roof6-6": [
+2048,
+109
 ],
 "pano-old-s2": [
 1600,
@@ -397,17 +505,19 @@
 "chibi-dormitory": "Use: six square chibi icons of one room of a fantasy base-building game, the same room at its six upgrade tiers, shown small on research, building and job buttons and behind the job cards; each must read as this room and its tier at a glance, even very small.\nThe attached picture is this same room painted at its six tiers in two columns: its top row is tiers 1 and 2, its middle row tiers 3 and 4, its bottom row tiers 5 and 6. Make each icon the matching tier of that room, simplified, keeping its colours and materials.\nLayout: six equal squares, three across and two down, each square filled edge to edge by its room, with even straight dark gutters between them; the icons are unlabelled. Reading order: top row tiers 1, 2, 3; bottom row tiers 4, 5, 6.\nEvery icon: the room seen from the front as a tiny cutaway, drawn as a cute toy-like miniature: chunky rounded shapes, thick dark outlines, flat bright colours with one soft shade, very few details. The room's signature piece is big, whole and centred, the same shape at every tier, the room's other pieces small at the square's left and right edges; behind it a short stretch of back wall; under it a flat floor band along the bottom edge.\nThe room: the Dormitory; its signature piece: one big two-high bunk bed with soft blue blankets, the wardrobe small beside it; its cloth soft blue. No people or animals.\nIcon 1, tier 1: rough grey logs with mud chinking, scrap wood.\nIcon 2, tier 2: honey wood frames and whitewash, a plank floor.\nIcon 3, tier 3: blue-grey stone and iron.\nIcon 4, tier 4: dark wood panelling, a rich rug, gold trim.\nIcon 5, tier 5: white-and-gold marble, a chandelier.\nIcon 6, tier 6: dark marble with glowing blue runes and floating lights.\nStyle: cute chibi game icon art like a cosy mobile game, the same palette and outline colour as the attached picture, bold and readable at a small size. No text, letters or numbers anywhere.",
 "chibi-kitchen": "Use: six square chibi icons of one room of a fantasy base-building game, the same room at its six upgrade tiers, shown small on research, building and job buttons and behind the job cards; each must read as this room and its tier at a glance, even very small.\nThe attached picture is this same room painted at its six tiers in two columns: its top row is tiers 1 and 2, its middle row tiers 3 and 4, its bottom row tiers 5 and 6. Make each icon the matching tier of that room, simplified, keeping its colours and materials.\nLayout: six equal squares, three across and two down, each square filled edge to edge by its room, with even straight dark gutters between them; the icons are unlabelled. Reading order: top row tiers 1, 2, 3; bottom row tiers 4, 5, 6.\nEvery icon: the room seen from the front as a tiny cutaway, drawn as a cute toy-like miniature: chunky rounded shapes, thick dark outlines, flat bright colours with one soft shade, very few details. The room's signature piece is big, whole and centred, the same shape at every tier, the room's other pieces small at the square's left and right edges; behind it a short stretch of back wall; under it a flat floor band along the bottom edge.\nThe room: the Kitchen; its signature piece: an arched hearth with a big cauldron over the fire; its cloth warm orange. No people or animals.\nIcon 1, tier 1: rough grey logs with mud chinking, scrap wood.\nIcon 2, tier 2: honey wood frames and whitewash, a plank floor.\nIcon 3, tier 3: blue-grey stone and iron.\nIcon 4, tier 4: dark wood panelling, a rich rug, gold trim.\nIcon 5, tier 5: white-and-gold marble, a chandelier.\nIcon 6, tier 6: dark marble with glowing blue runes and floating lights.\nStyle: cute chibi game icon art like a cosy mobile game, the same palette and outline colour as the attached picture, bold and readable at a small size. No text, letters or numbers anywhere.",
 "chibi-smithy": "Use: six square chibi icons of one room of a fantasy base-building game, the same room at its six upgrade tiers, shown small on research, building and job buttons and behind the job cards; each must read as this room and its tier at a glance, even very small.\nThe attached picture is this same room painted at its six tiers in two columns: its top row is tiers 1 and 2, its middle row tiers 3 and 4, its bottom row tiers 5 and 6. Make each icon the matching tier of that room, simplified, keeping its colours and materials.\nLayout: six equal squares, three across and two down, each square filled edge to edge by its room, with even straight dark gutters between them; the icons are unlabelled. Reading order: top row tiers 1, 2, 3; bottom row tiers 4, 5, 6.\nEvery icon: the room seen from the front as a tiny cutaway, drawn as a cute toy-like miniature: chunky rounded shapes, thick dark outlines, flat bright colours with one soft shade, very few details. The room's signature piece is big, whole and centred, the same shape at every tier, the room's other pieces small at the square's left and right edges; behind it a short stretch of back wall; under it a flat floor band along the bottom edge.\nThe room: the Smithy; its signature piece: a round-mouthed hooded forge with an anvil in front; its cloth deep red. No people or animals.\nIcon 1, tier 1: bare brown rock, rough timber props, scraps.\nIcon 2, tier 2: whitewash between honey timber posts, a cream stone floor.\nIcon 3, tier 3: blue-grey stone and iron.\nIcon 4, tier 4: dark wood panelling, a rich rug, gold trim.\nIcon 5, tier 5: white-and-gold marble, a chandelier.\nIcon 6, tier 6: dark marble with glowing blue runes and floating lights.\nStyle: cute chibi game icon art like a cosy mobile game, the same palette and outline colour as the attached picture, bold and readable at a small size. No text, letters or numbers anywhere.",
-"corridor6-above": "Use: the walkway in front of the rooms of a mercenary company's hold in a 2D side-view base-building game above ground, at its six upgrade tiers, matching the rooms' tiers. Each floor of rooms has this walkway running along its front edge; the game's characters walk along it, and the game repeats a strip side by side to any length.\nThe attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.\nLayout: six very wide, short horizontal strips stacked from top to bottom, each strip the full width of the picture and the same height, with thin transparent gaps between them. Order: the plainest at the top, each one richer, down to the richest at the bottom.\nEvery strip: seen from the side, flat on, with the eye just above floor level: a thin flat band of the walking surface along the top, then the thick front edge of the floor below it, filling the strip from its top to its bottom; the pattern repeats evenly and its left and right ends match, so strips can sit end to end with no visible join. No railings, no walls, no furniture, no scenery, no people.\nTop strip: rough grey log boards laid on a round log beam.\nSecond strip: honey-coloured planks on a squared timber beam with a red brick course below.\nThird strip: grey flagstones on a dressed blue-grey stone ledge with black iron bolts.\nFourth strip: dark polished floorboards with a deep red runner on a carved dark wood beam with gold trim.\nFifth strip: white-and-gold marble on a gilded marble ledge.\nBottom strip: dark green-black marble with a softly glowing pale-blue band of simple repeating geometric marks along its front, silver trim.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nBackground: fully transparent in the gaps between the strips.",
-"corridor6-below": "Use: the walkway in front of the rooms of a mercenary company's hold in a 2D side-view base-building game below ground, at its six upgrade tiers, matching the rooms' tiers. Each floor of rooms has this walkway running along its front edge; the game's characters walk along it, and the game repeats a strip side by side to any length.\nThe attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.\nLayout: six very wide, short horizontal strips stacked from top to bottom, each strip the full width of the picture and the same height, with thin transparent gaps between them. Order: the plainest at the top, each one richer, down to the richest at the bottom.\nEvery strip: seen from the side, flat on, with the eye just above floor level: a thin flat band of the walking surface along the top, then the thick front edge of the floor below it, filling the strip from its top to its bottom; the pattern repeats evenly and its left and right ends match, so strips can sit end to end with no visible join. No railings, no walls, no furniture, no scenery, no people.\nTop strip: packed brown earth held by rough timber edge boards.\nSecond strip: pale cream stone flags on a whitewashed ledge framed in honey timber.\nThird strip: grey flagstones on a dressed blue-grey stone ledge with black iron bolts.\nFourth strip: a carved stone floor with a deep red runner on top, its front edge carved stone with dark wood and gold trim.\nFifth strip: white-and-gold marble on a gilded marble ledge.\nBottom strip: dark green-black marble with a softly glowing pale-blue band of simple repeating geometric marks along its front, silver trim.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nBackground: fully transparent in the gaps between the strips.",
+"corridor6-above": "Use: the walkway in front of the rooms of a mercenary company's hold in a 2D side-view base-building game above ground, at its six upgrade tiers, matching the rooms' tiers. Each floor of rooms has this walkway running along its front edge; the game's characters walk along it, and the game repeats a strip side by side to any length.\nThe attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.\nLayout: six very wide, short horizontal strips stacked from top to bottom, each strip the full width of the picture and the same height, with thin transparent gaps between them. Order: the plainest at the top, each one richer, down to the richest at the bottom.\nEvery strip: seen from the front and a little above, at a gentle downward angle with no vanishing point, so the walking surface shows as a wide flat band across the top two thirds of the strip, deep enough for people and objects to stand on, and the floor's front edge fills the bottom third; the pattern repeats evenly and its left and right ends match, so strips can sit end to end with no visible join. No railings, no walls, no furniture, no scenery, no people.\nTop strip: rough grey log boards laid on a round log beam.\nSecond strip: honey-coloured planks on a squared timber beam with a red brick course below.\nThird strip: grey flagstones on a dressed blue-grey stone ledge with black iron bolts.\nFourth strip: dark polished floorboards with a deep red runner on a carved dark wood beam with gold trim.\nFifth strip: white-and-gold marble on a gilded marble ledge.\nBottom strip: dark green-black marble with a softly glowing pale-blue band of simple repeating geometric marks along its front, silver trim.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nBackground: fully transparent in the gaps between the strips.",
+"corridor6-below": "Use: the walkway in front of the rooms of a mercenary company's hold in a 2D side-view base-building game below ground, at its six upgrade tiers, matching the rooms' tiers. Each floor of rooms has this walkway running along its front edge; the game's characters walk along it, and the game repeats a strip side by side to any length.\nThe attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.\nLayout: six very wide, short horizontal strips stacked from top to bottom, each strip the full width of the picture and the same height, with thin transparent gaps between them. Order: the plainest at the top, each one richer, down to the richest at the bottom.\nEvery strip: seen from the front and a little above, at a gentle downward angle with no vanishing point, so the walking surface shows as a wide flat band across the top two thirds of the strip, deep enough for people and objects to stand on, and the floor's front edge fills the bottom third; the pattern repeats evenly and its left and right ends match, so strips can sit end to end with no visible join. No railings, no walls, no furniture, no scenery, no people.\nTop strip: packed brown earth held by rough timber edge boards.\nSecond strip: pale cream stone flags on a whitewashed ledge framed in honey timber.\nThird strip: grey flagstones on a dressed blue-grey stone ledge with black iron bolts.\nFourth strip: a carved stone floor with a deep red runner on top, its front edge carved stone with dark wood and gold trim.\nFifth strip: white-and-gold marble on a gilded marble ledge.\nBottom strip: dark green-black marble with a softly glowing pale-blue band of simple repeating geometric marks along its front, silver trim.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nBackground: fully transparent in the gaps between the strips.",
 "decor": "Use: 12 separate decorations that the player wins and places in the corridors of a mercenary company's hold in a 2D side-view fantasy management game, purely for looks; they are trophies and treasures the company shows off.\nThe attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.\nLayout: exactly 12 separate objects in an even grid of four columns and 3 rows, each centred in its own equal cell, with clear empty space between them so none touch. Reading order: left to right, top row first.\nEvery object: seen straight from the front at standing height, standing upright on its own base, with no shadow; all share one scale: the tallest (as tall as a person) fill their cell's height and everything else keeps its true size beside them, so a cup on its plinth is about half the cell; flames are solid shapes with no glow; no floor, no wall, no scenery around it. No people; animals only where named, and then as stuffed or caged trophies.\nObject 1: a gilded trophy cup on a dark wooden plinth.\nObject 2: a mounted dragon skull on a carved wooden stand.\nObject 3: a marble bust of a bearded hero on a column.\nObject 4: a tall potted palm in a blue glazed pot.\nObject 5: a weapon rack holding a greatsword, a halberd and a round shield.\nObject 6: a stone fountain basin with a lion head spout, its water drawn as solid stylised blue.\nObject 7: a brass telescope on a wooden tripod.\nObject 8: a stuffed bear standing on its hind legs on a log base.\nObject 9: a big world globe on a brass stand.\nObject 10: a lit iron candelabra as tall as a man.\nObject 11: a domed brass cage on a tall stand with a live bright red parrot inside.\nObject 12: a captured enemy war banner, torn and black with a plain white skull shape, on a pole stand.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nBackground: fully transparent everywhere around the objects.",
 "open": "Use: the two pictures of an open, empty room slot in a mercenary company's hold in a 2D side-view fantasy base-building game. The player has paid to open the slot but has not put a building in it yet; it is shown at the same size as the finished rooms.\nThe attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.\nLayout: two equal panels stacked one above the other, each a wide 16:9 rectangle, with a thin dark gutter between them.\nView: each panel is a wide view seen by a viewer standing on its floor, looking straight ahead. No people or animals. The panels are unlabelled.\nTop panel, above ground: a new timber foundation, built but still empty: a level floor of fresh pale planks, only its flat top showing, a bare frame of new posts and beams marking the room's walls and roof line with nothing between them, a few stacked spare planks, a coil of rope and a wooden ladder leaning on a post; no furniture and no walls, so the frame stands open, and behind it there is nothing at all: no landscape, no horizon, no ground.\nBottom panel, below ground: a freshly dug room, still empty: rough-hewn brown rock walls and ceiling, three rough timber props holding the ceiling, a level packed-earth floor, one lantern hanging from a prop, a pickaxe and a shovel leaning on the left prop and a small heap of loose stones; no furniture at all.\nIn both panels the walking ground fills the whole bottom quarter, from three quarters of the way down to the very bottom edge and from the left edge to the right edge: one flat, unbroken floor, only its flat top showing; every object stands with its base on the three-quarter line.\nBoth panels are plainly unfinished and empty, ready for a building, yet tidy and inviting.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nSky: in the top panel, everywhere behind and around the open frame is fully transparent, with crisp edges and no haze; the frame, the floor and all the bottom panel are fully opaque.",
 "pano": "Use: the distant landscape behind a mercenary company's hold in a 2D side-view fantasy base-building game. The game draws its own sky and everything in front, so this picture is only the far land on the horizon, seen from the side, with nothing in front of it.\nThe attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.\nLayout: four very wide horizontal strips stacked from top to bottom, each strip the full width of the picture and the same height, with thin transparent gaps between them. The same view in all four strips, the same hills, village, lake and mountains in the same places at the same size; only the season changes. From top to bottom: spring, summer, autumn, winter.\nSubject: a green temperate valley: rolling hills, a pine and oak forest, a small farming village of a dozen houses with chimneys and a stone bridge over a river, a lake in the middle distance, and blue snow-capped mountains on the horizon. No people or animals.\nIn every strip the low hills fill the bottom two thirds and the land runs unbroken from the left edge to the right edge; its bottom edge is a straight, flat band of meadow or field (snow-covered in winter) across the whole width, with no river, road or water touching it; only the mountain peaks rise into the top third, and the highest peak stays clearly below the top of its strip.\nDrawn exactly like the attached room: every hill, tree clump, house, field and mountain has a crisp dark outline and is filled with flat colour blocks and one cel-shade step, like the background of a modern anime mobile game; few, big, simple shapes, with trees as rounded clumps and the village as a handful of simple houses.\nDepth: the near hills strongest in colour, the far mountains paler and bluer with thinner outlines, so the land sits calmly behind the rooms.\nSpring: fresh light green grass, blossoming trees in pink and white, the river full and bright.\nSummer: deep green fields and forest, golden wheat fields near the village, the strongest colours.\nAutumn: orange, red and gold trees, brown harvested fields, haystacks by the village.\nWinter: everything under clean white snow, dark green pines dusted white, the river and lake frozen pale blue.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nSky: everywhere above the land is fully transparent, with crisp edges along the hilltops and mountains and no haze; the land itself is fully opaque.",
 "pillars6-above": "Use: the pillars of a mercenary company's hold in a 2D side-view base-building game above ground, the same pillar at its six upgrade tiers, matching the rooms' tiers. Rooms sit side by side in rows; a pillar stands in front of the seam where two room pictures meet and at the outer ends of each row, holding up the floor above. The game stretches each pillar to a room's height.\nThe attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.\nLayout: six separate upright pillars side by side, each centred in its own sixth of the picture, with clear empty space between them so none touch. Reading order: left to right, tiers 1 to 6.\nEvery pillar: seen straight from the front, flat front face, no perspective; a tall narrow upright about eight times as tall as it is wide, filling the full height of the picture, with a base at the bottom and a short bracket or capital at the top spreading to both sides, no wider than three quarters of its sixth; drawn as a flat front-on shape, round columns shown only by flat shading bands; the same outline in every tier, plain and sturdy so it reads at a small size. No floor, no wall, no scenery, no people.\nTier 1: a rough grey log post on a flat stone, a rough log bracket.\nTier 2: a square honey-coloured timber post on a red brick footing, a timber bracket.\nTier 3: a blue-grey dressed stone pillar with black iron bands, a round stone capital.\nTier 4: a dark polished wood column with gold trim on a stone base, a carved bracket.\nTier 5: a white-and-gold marble column with a gilded capital.\nTier 6: a dark green-black marble column inlaid with softly glowing pale-blue runes, a silver capital.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nBackground: fully transparent everywhere around the pillars.",
 "pillars6-below": "Use: the pillars of a mercenary company's hold in a 2D side-view base-building game below ground, the same pillar at its six upgrade tiers, matching the rooms' tiers. Rooms sit side by side in rows; a pillar stands in front of the seam where two room pictures meet and at the outer ends of each row, holding up the floor above. The game stretches each pillar to a room's height.\nThe attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.\nLayout: six separate upright pillars side by side, each centred in its own sixth of the picture, with clear empty space between them so none touch. Reading order: left to right, tiers 1 to 6.\nEvery pillar: seen straight from the front, flat front face, no perspective; a tall narrow upright about eight times as tall as it is wide, filling the full height of the picture, with a base at the bottom and a short bracket or capital at the top spreading to both sides, no wider than three quarters of its sixth; drawn as a flat front-on shape, round columns shown only by flat shading bands; the same outline in every tier, plain and sturdy so it reads at a small size. No floor, no wall, no scenery, no people.\nTier 1: a rough timber prop on a brown rock footing, a timber cross-piece.\nTier 2: a whitewashed pier framed in honey-coloured timber, a timber bracket.\nTier 3: a blue-grey dressed stone pier, a round stone capital.\nTier 4: a carved stone pier faced with dark polished wood and gold trim.\nTier 5: a white-and-gold marble pier with a gilded capital.\nTier 6: a dark green-black marble pier inlaid with softly glowing pale-blue runes, a silver capital.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nBackground: fully transparent everywhere around the pillars.",
+"roof6": "Use: the flat roof on top of the rooms of a mercenary company's hold in a 2D side-view base-building game, at its six upgrade tiers, matching the rooms' tiers. It sits along the top of the highest floor of rooms; the game repeats a strip side by side to any length.\nThe attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.\nLayout: six very wide, short horizontal strips stacked from top to bottom, each strip the full width of the picture and the same height, with thin transparent gaps between them. Order: the plainest at the top, each one richer, down to the richest at the bottom.\nEvery strip: a flat roof seen exactly from the side, flat on, no perspective: a thick flat roof slab along the bottom of the strip with a low parapet or trim along its top edge, filling the strip from its top to its bottom; the pattern repeats evenly and its left and right ends match, so strips can sit end to end with no visible join. No sloped roof, no chimneys, no towers, no scenery, no people.\nTop strip: rough grey logs laid flat under patched canvas and turf, a rough log edge.\nSecond strip: honey-coloured timber boards with a red clay tile edge and a low timber rail.\nThird strip: grey stone slabs with a low dressed blue-grey stone parapet.\nFourth strip: dark polished wood with a carved wooden balustrade and gold trim.\nFifth strip: white-and-gold marble with a gilded marble balustrade.\nBottom strip: dark green-black marble with a silver balustrade and a softly glowing pale-blue band of simple repeating geometric marks.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nBackground: fully transparent in the gaps between the strips.",
 "room-dormitory": "Use: six close-up room views of one room of a mercenary company's hold in a 2D side-view fantasy game, the same room at its six upgrade tiers, each tier clearly richer than the one before; each is shown full screen when the player opens the room, and the game's characters walk and fight across it like actors on a stage.\nLayout: a grid of six equal panels, two across and three down, each panel a wide 16:9 rectangle, with thin dark gutters between them. Reading order: top row tiers 1 and 2, middle row tiers 3 and 4, bottom row tiers 5 and 6.\nView: every panel is a wide cutaway of the room seen by a viewer standing on its floor, looking straight ahead across it at the back wall. Rich detail on every surface.\nSubject: the Dormitory, where four of the company's mercenaries sleep. No people or animals.\nThis room stands above ground: two windows high on its back wall, one each side of the centre piece, in the same places in every tier, show the sky.\nThe same room in all six panels, with the same pieces in the same places at the same size: on the left a two-high bunk bed; in the centre a big wardrobe with a round-topped mirror, the same round top in every tier; on the right a second two-high bunk bed, the same as the first. Walls, floor and trim follow the tier; the room's own cloth (blankets, curtains and cushions) is soft blue in every tier. Exactly four beds in every tier: the two bunk beds, two beds each, made up with the same soft blue blankets in every tier. The mirror shows only a pale silvery sheen, no reflection.\nIn every panel the walking ground fills the whole bottom quarter, from three quarters of the way down to the very bottom edge and from the left edge to the right edge: one flat, unbroken floor, solid everywhere; only its wide, flat top shows, running on past the bottom edge toward the viewer; every piece of furniture stands with its feet on the three-quarter line, and nothing stands in the bottom quarter.\nEach panel is filled edge to edge by the room's inside: no outer walls, no ground or sky around the room. The panels are unlabelled.\nEach tier is plainly a step up from the one before: a different wall material, a different floor and a different light, so no two neighbouring tiers could be mistaken for each other.\nTier 1, a makeshift start: walls of rough grey logs chinked with mud, a sagging canvas ceiling, a bare earth floor, dim cool daylight through two small windows with their shutters open, patched sacking; the three pieces cobbled together from scraps.\nTier 2, a proper timber hall: honey-coloured planed wood frames with whitewashed plaster between them, a warm plank floor, red brick footings, bright warm daylight; the three pieces sturdy and new.\nTier 3, a stone keep: cool blue-grey dressed stone walls with round arches, a grey flagstone floor, black iron fittings and hanging iron lamps, the company's plain banners with a simple shield shape.\nTier 4, a fine manor: dark polished wood panelling, a deep red patterned rug, brass lamps glowing amber, gold trim, rich hangings.\nTier 5, a royal palace: gleaming white-and-gold marble, its two windows tall and arched, ivory and gold trim, crystal chandeliers, the three pieces gilded and carved.\nTier 6, legendary and enchanted: dark green-black marble inlaid with softly glowing pale-blue runes, polished silver fittings, small floating lights, the three pieces at their most magnificent.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nWindows: every window shows only a flat, plain pale-blue daytime sky, one even colour with no clouds, scenery or pattern.",
 "room-kitchen": "Use: six close-up room views of one room of a mercenary company's hold in a 2D side-view fantasy game, the same room at its six upgrade tiers, each tier clearly richer than the one before; each is shown full screen when the player opens the room, and the game's characters walk and fight across it like actors on a stage.\nLayout: a grid of six equal panels, two across and three down, each panel a wide 16:9 rectangle, with thin dark gutters between them. Reading order: top row tiers 1 and 2, middle row tiers 3 and 4, bottom row tiers 5 and 6.\nView: every panel is a wide cutaway of the room seen by a viewer standing on its floor, looking straight ahead across it at the back wall. Rich detail on every surface.\nSubject: the Kitchen, where the company's cooks make its meals. No people or animals.\nThis room stands above ground: two windows high on its back wall, one each side of the centre piece, in the same places in every tier, show the sky.\nThe same room in all six panels, with the same pieces in the same places at the same size: on the left a long work table with a chopping board; in the centre an arched hearth with a big cauldron hanging over the fire, the same arch shape in every tier; on the right a tall pantry shelf of jars and sacks. Walls, floor and trim follow the tier; the room's own cloth (curtains, aprons and sack covers) is warm orange in every tier.\nIn every panel the walking ground fills the whole bottom quarter, from three quarters of the way down to the very bottom edge and from the left edge to the right edge: one flat, unbroken floor, solid everywhere; only its wide, flat top shows, running on past the bottom edge toward the viewer; every piece of furniture stands with its feet on the three-quarter line, and nothing stands in the bottom quarter.\nEach panel is filled edge to edge by the room's inside: no outer walls, no ground or sky around the room. The panels are unlabelled.\nEach tier is plainly a step up from the one before: a different wall material, a different floor and a different light, so no two neighbouring tiers could be mistaken for each other.\nTier 1, a makeshift start: walls of rough grey logs chinked with mud, a sagging canvas ceiling, a bare earth floor, dim cool daylight through two small windows with their shutters open, patched sacking; the three pieces cobbled together from scraps.\nTier 2, a proper timber hall: honey-coloured planed wood frames with whitewashed plaster between them, a warm plank floor, red brick footings, bright warm daylight; the three pieces sturdy and new.\nTier 3, a stone keep: cool blue-grey dressed stone walls with round arches, a grey flagstone floor, black iron fittings and hanging iron lamps, the company's plain banners with a simple shield shape.\nTier 4, a fine manor: dark polished wood panelling, a deep red patterned rug, brass lamps glowing amber, gold trim, rich hangings.\nTier 5, a royal palace: gleaming white-and-gold marble, its two windows tall and arched, ivory and gold trim, crystal chandeliers, the three pieces gilded and carved.\nTier 6, legendary and enchanted: dark green-black marble inlaid with softly glowing pale-blue runes, polished silver fittings, small floating lights, the three pieces at their most magnificent.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nSky: wherever sky would show (through a window or an open frame), it is left fully transparent, with crisp edges and no haze; everything built is fully opaque.",
 "room-smithy": "Use: six close-up room views of one room of a mercenary company's hold in a 2D side-view fantasy game, the same room at its six upgrade tiers, each tier clearly richer than the one before; each is shown full screen when the player opens the room, and the game's characters walk and fight across it like actors on a stage.\nLayout: a grid of six equal panels, two across and three down, each panel a wide 16:9 rectangle, with thin dark gutters between them. Reading order: top row tiers 1 and 2, middle row tiers 3 and 4, bottom row tiers 5 and 6.\nView: every panel is a wide cutaway of the room seen by a viewer standing on its floor, looking straight ahead across it at the back wall. Rich detail on every surface.\nSubject: the Smithy, where the company's smith forges weapons and armour. No people or animals.\nThis room is dug below ground: no windows, lit by its own fire and lamps.\nThe same room in all six panels, with the same pieces in the same places at the same size: on the left a water quench barrel and a tool rack; in the centre a round-mouthed forge with a hood above it and the anvil in front, the same hooded round shape in every tier; on the right a rack of swords and shields. Walls, floor and trim follow the tier; the room's own cloth (aprons, banners and the bellows' leather) is deep red in every tier.\nIn every panel the walking ground fills the whole bottom quarter, from three quarters of the way down to the very bottom edge and from the left edge to the right edge: one flat, unbroken floor, solid everywhere; only its wide, flat top shows, running on past the bottom edge toward the viewer; every piece of furniture stands with its feet on the three-quarter line, and nothing stands in the bottom quarter.\nEach panel is filled edge to edge by the room's inside: no outer walls, no ground or sky around the room. The panels are unlabelled.\nEach tier is plainly a step up from the one before: a different wall material, a different floor and a different light, so no two neighbouring tiers could be mistaken for each other.\nTier 1, a rough cellar: bare brown rock walls held up by rough timber props, a floor of rough dark planks laid level on the dirt, two hanging lanterns, patched sacking; the three pieces cobbled together from scraps.\nTier 2, a bright cellar: smooth whitewashed plaster walls between honey-coloured timber posts and beams, a floor of pale cream stone flags, many bright warm oil lamps so the whole room glows; the three pieces sturdy and new.\nTier 3, a stone vault: cool blue-grey dressed stone with round vaulted arches, a grey flagstone floor, black iron fittings and iron lamps, the company's plain banners with a simple shield shape.\nTier 4, a fine undercroft: dark polished wood panelling under carved stone vaults, a deep red patterned rug, brass lamps glowing amber, gold trim.\nTier 5, a palace vault: gleaming white-and-gold marble vaults, ivory and gold trim, crystal chandeliers, the three pieces gilded and carved.\nTier 6, legendary and enchanted: dark green-black marble inlaid with softly glowing pale-blue runes, polished silver fittings, small floating lights, the three pieces at their most magnificent.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.",
 "stairs": "Use: two staircases that link the floors of a 2D side-view fantasy management game; the game's characters walk up and down them in front of the rooms.\nThe attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.\nLayout: two separate staircases side by side, each centred in its own half of the picture, with clear empty space between them so they do not touch.\nEach staircase: seen exactly from the side, one straight flight of about twelve steps rising from its bottom left to its top right at forty-five degrees, as wide as it is tall, centred in its half, with a handrail on posts along it; open underneath so the space below the flight shows through; no floor, no wall, no landing, no scenery.\nLeft staircase, for the upper floors: rough weathered wooden steps on one wooden stringer, a pole handrail on wooden posts.\nRight staircase, for the cellar floors: dressed grey stone steps on a thin sloping stone slab with empty space below it, a black iron handrail.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nBackground: fully transparent everywhere around and under the staircases.",
+"stairs12": "Use: twelve staircases that link the floors of a mercenary company's hold in a 2D side-view base-building game: one staircase at its six upgrade tiers above ground, and one at its six tiers below ground, matching the rooms' tiers; the game's characters walk up and down them in front of the rooms, from one floor to the next.\nThe attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.\nLayout: twelve separate staircases in an even grid of six across and two down, each centred in its own equal tall cell, with clear empty space between them so none touch. Top row: the above-ground staircase, the plainest on the left, each one richer to the right. Bottom row: the below-ground staircase, the same way.\nEvery staircase: seen exactly from the side, flat on; one straight, steep flight of twenty small, even steps, many and tightly packed, each riser taller than its tread is deep, the same in every cell, rising from lower left to upper right at about fifty-five degrees, about two thirds as wide as it is tall; the flight fills its cell with an even margin all round, its bottom step near the lower left and its top step a flat tread near the upper right, ending cleanly inside the margin; the steps sit on a notched side stringer that follows each step's sawtooth profile, and the triangle under the flight is empty and see-through; the step edges are the top edge of the drawing, with open air above them. No floor, no wall, no landing, no scenery, no people.\nTop row, first: rough log steps on one log stringer.\nTop row, second: honey-coloured planed plank steps on a timber stringer.\nTop row, third: grey dressed stone steps on a stone stringer with black iron bolts.\nTop row, fourth: dark polished wood steps with a deep red runner and brass nosings.\nTop row, fifth: white-and-gold marble steps with gilded nosings, bare steps, open above.\nTop row, sixth: dark green-black marble steps edged with a softly glowing pale-blue inlaid line of small repeating diamonds, silver nosings, bare steps, open above.\nBottom row, first: rough-hewn rock steps on a timber stringer.\nBottom row, second: pale cream stone steps on a honey-coloured timber stringer.\nBottom row, third: blue-grey dressed stone steps on a stone stringer.\nBottom row, fourth: carved stone steps with a deep red runner and brass nosings.\nBottom row, fifth: white-and-gold marble steps with gilded nosings, bare steps, open above.\nBottom row, sixth: dark green-black marble steps edged with a softly glowing pale-blue inlaid line of small repeating diamonds, silver nosings, bare steps, open above.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nBackground: fully transparent everywhere around and under the staircases.",
 "stairs6-above": "Use: six staircases that link the floors of a mercenary company's hold in a 2D side-view base-building game, the same staircase at its six upgrade tiers, matching the rooms' tiers above ground; the game's characters walk up and down them in front of the rooms.\nThe attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.\nLayout: six separate staircases in an even grid of three across and two down, each centred in its own equal square cell, with clear empty space between them so none touch. Order: the plainest top left, each one richer, left to right along the top row and then the bottom row.\nEvery staircase: seen exactly from the side, one straight flight of about twelve steps rising from its bottom left to its top right at forty-five degrees, as wide as it is tall, the same size and shape in every cell, with a handrail on posts along it; the steps sit on a side stringer and the triangle under the flight is empty and see-through; no floor, no wall, no landing, no scenery, no people.\nTier 1: rough log steps on one log stringer, a pole handrail on rough posts.\nTier 2: honey-coloured planed plank steps, a turned wooden handrail.\nTier 3: grey dressed stone steps, a black iron handrail.\nTier 4: dark polished wood steps with a deep red runner, a brass handrail.\nTier 5: white-and-gold marble steps, gilded balusters.\nTier 6: dark green-black marble steps edged with softly glowing pale-blue runes, a polished silver handrail.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nBackground: fully transparent everywhere around and under the staircases.",
 "stairs6-below": "Use: six staircases that link the floors of a mercenary company's hold in a 2D side-view base-building game, the same staircase at its six upgrade tiers, matching the rooms' tiers below ground; the game's characters walk up and down them in front of the rooms.\nThe attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.\nLayout: six separate staircases in an even grid of three across and two down, each centred in its own equal square cell, with clear empty space between them so none touch. Order: the plainest top left, each one richer, left to right along the top row and then the bottom row.\nEvery staircase: seen exactly from the side, one straight flight of about twelve steps rising from its bottom left to its top right at forty-five degrees, as wide as it is tall, the same size and shape in every cell, with a handrail on posts along it; the steps sit on a side stringer and the triangle under the flight is empty and see-through; no floor, no wall, no landing, no scenery, no people.\nTier 1: rough-hewn rock steps, a rope handrail on timber props.\nTier 2: pale cream stone steps, a honey-coloured wooden handrail.\nTier 3: blue-grey dressed stone steps, a black iron handrail.\nTier 4: carved stone steps with a deep red runner, a brass handrail.\nTier 5: white-and-gold marble steps, gilded balusters.\nTier 6: dark green-black marble steps edged with softly glowing pale-blue runes, a polished silver handrail.\nStyle: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.\nBackground: fully transparent everywhere around and under the staircases."
 }

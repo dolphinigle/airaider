@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do one prompt template per art type, filled from scenario and building data and drawn at final quality, give a hold whose rooms, empty slots, icons, decorations, stairs and panorama read as one game?
 verdict: Yes, mostly. One template per type, filled from data, with a finished room attached as a style reference, gives rooms at final quality 8/10 (same room 9), empty slots that read as empty (8-9), icons that read as their room (9-10), clean trophies and stairs, and a panorama in the rooms' cel style after one re-roll (9). The composed hold reads as one game at 9/10; prop sprites against room scenes score 6 side by side. $1.16 for 12 calls at quality high.
-decisions: [D-1201, D-1202, D-1203]
+decisions: [D-1201, D-1202, D-1203, D-1204]
 commit: 28ea09bef         # the commit or tag of the code it ran on, if any
 ---
 
@@ -70,6 +70,28 @@ D-1103 point 833 (verbatim there): write the prompts with care for the style, sa
   - **Pillars:** same outline 7; richer by tier 8 and 7; front-on, clean cut-outs; read as a wall between rooms 6.
   - **Corridors:** richer by tier 6 above ground, 9 below; read as a walkway 7 and 8; seams on repeat 2-5, so each room's segment starts its strip and the pillar covers the join.
 - **The page, version 3:** the scene draws each room's corridor segment in its tier, pillars over every seam and row end (the higher neighbour's tier), and stairs in their room's tier. The foreground has four levels (D-1202). The code roof is gone. Haiku: one game 7-8, walkway fits 7, pillars as walls 5-7. Driven in Chrome: no errors, no broken images, each foreground level sets the right opacities, 400 px holds.
+
+## Round 3 (D-1103 points 838-840; D-1204)
+
+- **Six calls at medium, $0.138:**
+  - the stairs three times: one sheet for both places, then steeper with 20 small steps asked, then without rails;
+  - the roof;
+  - both corridors, deeper.
+
+  With E-0426, $2.05 of the $3 cap (point 839). Each changed prompt had a zero-context read first. Those reads fixed: corner-to-corner flights touching across cells, glyph-like "runes", the corridor's eye level against a deep walking surface, the roof ends not set to repeat, and closed stringers hiding the steps.
+- **Stairs:**
+  - Railed flights fooled every way of finding the top tread (the right-edge coverage, erosion, the last run per column, an underside line fit), and Haiku confirmed the misses with drawn lines.
+  - Without rails, the top of the picture is the top tread. `stairanchor.py` reads it, and also counts the steps from the top edge: 12-17 per flight, against 8-11 in round 2.
+  - Haiku: no handrails on any of the 12, the same shape 9, richer by tier 6 and 5, clean edges.
+  - In the scene, both flights measure from walking line to walking line: y 566 to 296 and 836 to 566.
+- **Corridors:** the walking surface measures 40-60% of the strip (Haiku). The scene draws them 72 px tall, with feet at the floor line minus 34.
+- **Page version 4:**
+  - pillars sit under the corridors (DOM order checked);
+  - a flat roof sits over the built top room;
+  - decorations are moved to the walking line;
+  - stairs are pinned to the walkways.
+
+  Haiku: one game 7-8, walkway depth 5, decorations sit 6, roof fits 4-7.
 
 ## Verdict
 

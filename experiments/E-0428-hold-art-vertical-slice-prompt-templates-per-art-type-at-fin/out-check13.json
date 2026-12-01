@@ -1,0 +1,36 @@
+{
+ "r4-t2": {
+  "looks_like_one_game": 8,
+  "walkway_deep_enough_for_people_and_props": 5,
+  "decorations_sit_comfortably": 6,
+  "pillars_behind_walkways": false,
+  "stairs_fit": 6,
+  "roof_fits": 4,
+  "jarring_piece": "The open Foundation's bare timber frame and bear statue sit against plain sky, with no roof or enclosing wall, unlike the enclosed rooms beside it.",
+  "layout_faults": [
+   "The top-left roof covers only the Dormitory, leaving the Foundation and the pillar at its right edge uncapped.",
+   "Floor slabs look thin, so the walkway reads as a strip rather than a deep standing surface for props.",
+   "Pillars at the seams appear to sit in front of the room boundaries instead of behind the walkways.",
+   "The Dug room extends below the ground line into the earth with no visible foundation or support.",
+   "The second Dormitory label overlaps the beam at the top of its room."
+  ],
+  "notes": "Painted style is consistent across rooms and the season palette works. Walkway depth and roof coverage are the weakest parts. Pillar layering needs checking at the seams."
+ },
+ "r4-t5": {
+  "looks_like_one_game": 7,
+  "walkway_deep_enough_for_people_and_props": 5,
+  "decorations_sit_comfortably": 6,
+  "pillars_behind_walkways": true,
+  "stairs_fit": 6,
+  "roof_fits": 7,
+  "jarring_piece": "The open timber Foundation frame with its rough wooden deck sits beside the ornate gold-and-marble rooms and clashes with their style.",
+  "layout_faults": [
+   "The candelabra on the top-left Dormitory's walkway edge appears to float rather than rest on a surface.",
+   "The walkways are thin strips, so props like the bear and bust crowd their edges.",
+   "The diagonal stairs run across room interiors and walkways, making the floor boundaries hard to read.",
+   "The Dug room's stone back wall does not align cleanly with the painted rooms' pillar seams."
+  ],
+  "notes": "Consistent painted style and a coherent tiered layout. Walkways are shallow, and the rough Foundation and Dug room read as a different visual language. Pillar placement is uncertain from the image alone."
+ },
+ "_cost": 0.0022
+}

@@ -1,0 +1,64 @@
+{
+ "r3-t2": {
+  "stairs_start_on_lower_walkway": true,
+  "stairs_end_level_with_upper_walkway": true,
+  "stairs_gap_or_overshoot": "Both stair runs appear to meet their floors closely, with no obvious gap. The top steps may rise slightly above the upper walkway line, but the overshoot is small and hard to measure at this resolution.",
+  "pillars_behind_walkways": false,
+  "walkway_deep_enough_for_people_and_props": 4,
+  "decorations_stand_on_walkway_surface": 7,
+  "roof_fits": 7,
+  "looks_like_one_game": 8,
+  "layout_faults": [
+   "Walkway strips are thin, leaving little depth for people and props.",
+   "Pillar at the mid-level seam appears to overlap the walkway edge instead of sitting behind it.",
+   "Top-right foundation pillar looks drawn in front of the beam and walkway.",
+   "Stair-top overshoot is possible but hard to confirm at this resolution."
+  ],
+  "notes": "Overall layout reads clearly with consistent palette and style. The main issues are shallow walkways and pillar layering. Pillar judgment is uncertain at this resolution."
+ },
+ "r3-t4": {
+  "stairs_start_on_lower_walkway": true,
+  "stairs_end_level_with_upper_walkway": false,
+  "stairs_gap_or_overshoot": "Lower end: the stair foot sits on the lower walkway strip near the Smithy and Kitchen floor line, with no visible gap. Upper end: the top of the Kitchen-to-Dormitory stair stops roughly 30-40px above the top-floor walkway surface, inside the room, so it overshoots the walkway level rather than meeting it.",
+  "pillars_behind_walkways": true,
+  "walkway_deep_enough_for_people_and_props": 3,
+  "decorations_stand_on_walkway_surface": 6,
+  "roof_fits": 7,
+  "looks_like_one_game": 8,
+  "layout_faults": [
+   "Upper stair top ends above the top-floor walkway surface, inside the Dormitory room, instead of level with the walkway.",
+   "Walkway strips are thin (about 20px), too shallow for people and props to read as standing on them.",
+   "Bear on the Foundation walkway and the potted plant on the middle-right floor appear to sit at the walkway line but with little visible depth."
+  ],
+  "notes": "Stairs and pillars read well overall, and the painted style is consistent across rooms. The main fault is the upper stair top, which needs to be lowered to meet the walkway. Pillar-to-walkway depth ordering is hard to verify at this resolution."
+ },
+ "r3-t1": {
+  "stairs_start_on_lower_walkway": false,
+  "stairs_end_level_with_upper_walkway": true,
+  "stairs_gap_or_overshoot": "Lower stair: its bottom end sits a few pixels above the bottom walkway strip rather than on it, a small gap at the start. Its top end roughly meets the middle walkway, with slight overshoot into the right pillar. Upper stair: its bottom end meets the middle walkway level, and its top end sits roughly level with the top walkway with minor overshoot.",
+  "pillars_behind_walkways": false,
+  "walkway_deep_enough_for_people_and_props": 4,
+  "decorations_stand_on_walkway_surface": 6,
+  "roof_fits": 7,
+  "looks_like_one_game": 8,
+  "layout_faults": [
+   "Walkway strips are very thin, leaving little room for people and props.",
+   "Bottom stair start does not sit on the lower walkway surface.",
+   "Seam pillars appear to overlap the walkway edges rather than sitting clearly behind them.",
+   "Stair ends overshoot slightly into adjacent walls and pillars."
+  ],
+  "notes": "Autumn tier I scene is coherent in style and palette. Stair alignment is close but not exact at the bottom end. Walkway depth is the main limitation. Judgments are approximate from the image."
+ },
+ "stairs-zoom": {
+  "upper_stair_bottom": "on the walkway surface (its bottom step sits on the Kitchen floor)",
+  "upper_stair_top": "below the upper walkway by roughly one step (~40-60px in this crop)",
+  "lower_stair_bottom": "on the walkway surface (its bottom step sits on the Smithy floor)",
+  "lower_stair_top": "below the middle walkway by roughly one step (~40-60px in this crop)",
+  "step_count_about": [
+   6,
+   8
+  ],
+  "notes": "Estimates from a zoomed crop; step counts are approximate for each stair. Top treads end in the floor-beam band, slightly under the walkway planks above."
+ },
+ "_cost": 0.005
+}

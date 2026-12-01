@@ -19,9 +19,13 @@ for k in range(1, 5):
     dims[f'pano-r1-s{k}'] = save(f'{C}/pano-r1-s{k}.webp', f'pano-r1-s{k}', 1600, 84)
 for pl in ('above', 'below'):
     for k in range(1, 7):
-        dims[f'stairs6-{pl}-{k}'] = save(f'{C}/stairs6-{pl}-{k}.png', f'stairs6-{pl}-{k}', 540)
         dims[f'pillars6-{pl}-{k}'] = save(f'{C}/pillars6-{pl}-{k}.png', f'pillars6-{pl}-{k}', 240)
         dims[f'corridor6-{pl}-{k}'] = save(f'{C}/corridor6-{pl}-{k}.png', f'corridor6-{pl}-{k}', 2048)
+import importlib.util, sys as _s
+_s.path.insert(0, H); from stairanchor import anchor
+for k in range(1, 13):
+    dims[f'stairs12-{k}'] = save(f'{C}/stairs12-{k}.png', f'stairs12-{k}', 540); dims[f'anchor-stairs12-{k}'] = anchor(f'{C}/stairs12-{k}.png')
+for k in range(1, 7): dims[f'roof6-{k}'] = save(f'{C}/roof6-{k}.png', f'roof6-{k}', 2048)
 dims['pano-old-s2'] = save(os.path.join(H, '..', 'E-0426-side-on-hold-room-art-trial', 'cut', 'pano4-s2.webp'), 'pano-old-s2', 1600, 84)
 dims['dorm-r1-t2'] = save(f'{C}/room-dormitory-r1-t2.png', 'dorm-r1-t2', 900)
 P = {f[:-4]: open(os.path.join(H, 'prompts', f)).read() for f in sorted(os.listdir(os.path.join(H, 'prompts')))}
