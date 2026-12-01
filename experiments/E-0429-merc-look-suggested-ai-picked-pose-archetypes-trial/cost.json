@@ -992,5 +992,147 @@
   },
   "seconds": 27.705,
   "cost": 0.02891
+ },
+ {
+  "at": "2026-12-01T17:37:16.781Z",
+  "run": "sep",
+  "tag": "firoz-sep",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 925,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 925
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1364
+  },
+  "seconds": 36.653,
+  "cost": 0.01779
+ },
+ {
+  "at": "2026-12-01T17:37:40.406Z",
+  "run": "sep",
+  "tag": "hedran-sep",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 988,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 988
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1427
+  },
+  "seconds": 23.624,
+  "cost": 0.01811
+ },
+ {
+  "at": "2026-12-01T17:39:05.722Z",
+  "run": "sep",
+  "tag": "firoz-sep-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3763,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1907
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4141
+  },
+  "seconds": 44.237,
+  "cost": 0.03572
+ },
+ {
+  "at": "2026-12-01T17:39:50.934Z",
+  "run": "sep",
+  "tag": "hedran-sep-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3824,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1968
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4202
+  },
+  "seconds": 45.204,
+  "cost": 0.03603
+ },
+ {
+  "at": "2026-12-02T00:41:01",
+  "run": "read",
+  "tag": "firoz-sep",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4373,
+   "completion_tokens": 3544,
+   "total_tokens": 7917,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2428,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 29.7,
+  "cost": 0.002209
+ },
+ {
+  "at": "2026-12-02T00:41:31",
+  "run": "read",
+  "tag": "hedran-sep",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4369,
+   "completion_tokens": 3364,
+   "total_tokens": 7733,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2135,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 27.3,
+  "cost": 0.002119
  }
 ]

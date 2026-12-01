@@ -4385,5 +4385,379 @@
     "splash_v1_with_faces": "raw/art/nozomi-regen-splash-prompt.txt"
    }
   }
+ ],
+ "sep_test": [
+  {
+   "tag": "firoz-sep",
+   "merc": "firoz",
+   "what": "splash and faces in one 1024x1024 generation with one cyan separator line only; the sheet on a template with separator lines only (no outer border)",
+   "separator": {
+    "found": true,
+    "x": [
+     715,
+     719
+    ],
+    "width_px": 5,
+    "median_row_width_px": 5.0,
+    "rows_drawn": "1024/1024",
+    "other_cyan_px": 4187,
+    "figure_px_inside_line": 0,
+    "touch_px_left": 0,
+    "touch_px_right": 0
+   },
+   "splash_check": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "separator": 0
+    },
+    "pass": true,
+    "margins_px": {
+     "top": 24,
+     "bottom": 29,
+     "left": 18,
+     "separator": 24
+    }
+   },
+   "faces_split": {
+    "how": "empty-row gaps",
+    "bands": [
+     [
+      4,
+      245
+     ],
+     [
+      251,
+      488
+     ],
+     [
+      494,
+      729
+     ],
+     [
+      739,
+      992
+     ]
+    ]
+   },
+   "faces_check": {
+    "face": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      4,
+      245
+     ],
+     "gap_above_px": 4
+    },
+    "face-happy": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      251,
+      488
+     ],
+     "gap_above_px": 5
+    },
+    "face-serious": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      494,
+      729
+     ],
+     "gap_above_px": 5
+    },
+    "face-shocked": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      739,
+      992
+     ],
+     "gap_above_px": 9
+    }
+   },
+   "sheet_check": {
+    "cutter_canvas_edges": {
+     "pass": 14,
+     "fails": {}
+    },
+    "boxes_found": 14,
+    "cyan_on_outer_3px": {
+     "top": 0.026,
+     "bottom": 0.0,
+     "left": 0.063,
+     "right": 0.063
+    }
+   },
+   "scale": {
+    "height_cm": 177,
+    "template_line_px": 97.9,
+    "skull_top_read_px": 85,
+    "idle_stand_px": 87.0,
+    "kept": true,
+    "why": "read agrees with its coarse read and the line",
+    "read_vs_line_cm": 5.7,
+    "ground_px": 501,
+    "skull_used_px": 85,
+    "scale": 0.9689,
+    "read_usd": 0.002209,
+    "read_seconds": 29.7
+   },
+   "images": {
+    "splash": "out/firoz-sep-splash.webp",
+    "faces": "out/firoz-sep-faces.webp",
+    "strip": "out/firoz-sep-strip.webp",
+    "strip_order": [
+     "idle",
+     "idle-b",
+     "leisure",
+     "rest",
+     "rest-b",
+     "serious",
+     "hurt",
+     "celebrate",
+     "work",
+     "work-b",
+     "walk",
+     "walk-b",
+     "windup",
+     "attack"
+    ],
+    "sheet": "out/firoz-sep-sheet.webp",
+    "raw": "out/raw/firoz-sep-raw.webp",
+    "raw_sheet": "out/raw/firoz-sep-sheet.webp"
+   },
+   "cost": [
+    {
+     "what": "firoz-sep",
+     "usd": 0.01779,
+     "seconds": 36.653
+    },
+    {
+     "what": "firoz-sep-sheet",
+     "usd": 0.03572,
+     "seconds": 44.237
+    },
+    {
+     "what": "firoz-sep",
+     "usd": 0.002209,
+     "seconds": 29.7
+    }
+   ],
+   "prompts": {
+    "splash_faces": "raw/sep/firoz-sep-prompt.txt",
+    "sheet": "raw/art/firoz-sep-sheet-prompt.txt",
+    "template": "templates/t-177-sep.png"
+   }
+  },
+  {
+   "tag": "hedran-sep",
+   "merc": "hedran",
+   "what": "splash and faces in one 1024x1024 generation with one cyan separator line only; the sheet on a template with separator lines only (no outer border)",
+   "separator": {
+    "found": true,
+    "x": [
+     757,
+     759
+    ],
+    "width_px": 3,
+    "median_row_width_px": 3.0,
+    "rows_drawn": "1024/1024",
+    "other_cyan_px": 93703,
+    "figure_px_inside_line": 0,
+    "touch_px_left": 0,
+    "touch_px_right": 0
+   },
+   "splash_check": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "separator": 0
+    },
+    "pass": true,
+    "margins_px": {
+     "top": 17,
+     "bottom": 38,
+     "left": 16,
+     "separator": 21
+    }
+   },
+   "faces_split": {
+    "how": "empty-row gaps",
+    "bands": [
+     [
+      11,
+      250
+     ],
+     [
+      266,
+      503
+     ],
+     [
+      518,
+      757
+     ],
+     [
+      772,
+      1010
+     ]
+    ]
+   },
+   "faces_check": {
+    "face": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      11,
+      250
+     ],
+     "gap_above_px": 11
+    },
+    "face-happy": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      266,
+      503
+     ],
+     "gap_above_px": 15
+    },
+    "face-serious": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      518,
+      757
+     ],
+     "gap_above_px": 14
+    },
+    "face-shocked": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      772,
+      1010
+     ],
+     "gap_above_px": 14
+    }
+   },
+   "sheet_check": {
+    "cutter_canvas_edges": {
+     "pass": 14,
+     "fails": {}
+    },
+    "boxes_found": 14,
+    "cyan_on_outer_3px": {
+     "top": 0.004,
+     "bottom": 0.0,
+     "left": 0.007,
+     "right": 0.29
+    }
+   },
+   "scale": {
+    "height_cm": 194,
+    "template_line_px": 59.2,
+    "skull_top_read_px": 165,
+    "idle_stand_px": 76.8,
+    "kept": false,
+    "why": "more than 30 cm off the line",
+    "read_vs_line_cm": -46.5,
+    "ground_px": 501,
+    "skull_used_px": 59.2,
+    "scale": 1.0,
+    "read_usd": 0.002119,
+    "read_seconds": 27.3
+   },
+   "images": {
+    "splash": "out/hedran-sep-splash.webp",
+    "faces": "out/hedran-sep-faces.webp",
+    "strip": "out/hedran-sep-strip.webp",
+    "strip_order": [
+     "idle",
+     "idle-b",
+     "leisure",
+     "rest",
+     "rest-b",
+     "serious",
+     "hurt",
+     "celebrate",
+     "work",
+     "work-b",
+     "walk",
+     "walk-b",
+     "windup",
+     "attack"
+    ],
+    "sheet": "out/hedran-sep-sheet.webp",
+    "raw": "out/raw/hedran-sep-raw.webp",
+    "raw_sheet": "out/raw/hedran-sep-sheet.webp"
+   },
+   "cost": [
+    {
+     "what": "hedran-sep",
+     "usd": 0.01811,
+     "seconds": 23.624
+    },
+    {
+     "what": "hedran-sep-sheet",
+     "usd": 0.03603,
+     "seconds": 45.204
+    },
+    {
+     "what": "hedran-sep",
+     "usd": 0.002119,
+     "seconds": 27.3
+    }
+   ],
+   "prompts": {
+    "splash_faces": "raw/sep/hedran-sep-prompt.txt",
+    "sheet": "raw/art/hedran-sep-sheet-prompt.txt",
+    "template": "templates/t-194-sep.png"
+   }
+  }
  ]
 }

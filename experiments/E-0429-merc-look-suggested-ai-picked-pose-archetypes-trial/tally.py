@@ -19,7 +19,7 @@ for k, v in S.items():
 chk = {t: json.load(open(os.path.join(HERE, 'looks', t + '.json'))).get('check', {}) for t in SIX + ['nozomi-regen']}
 out = {'fields': F, 'slots': S, 'poses_all': dict(poses), 'faces_all': dict(faces), 'picked_number': N, 'regen': dict(zip(['fields', 'slots', 'picked_number'], tally(['nozomi-regen']))),
        'spec_check': {t: {'slots_passed_first': c.get('slots_passed_first'), 'slots_total': c.get('slots_total'), 'errors_first': c.get('errors_first'), 'fallback': c.get('fallback')} for t, c in chk.items()},
-       'spend': {r: round(sum(e['cost'] for e in cost.log() if e['run'] == r), 5) for r in ['write', 'art', 'read', 'art2']} | {'total': round(cost.total(), 5)}}
+       'spend': {r: round(sum(e['cost'] for e in cost.log() if e['run'] == r), 5) for r in ['write', 'art', 'read', 'art2', 'sep']} | {'total': round(cost.total(), 5)}}
 json.dump(out, open(os.path.join(HERE, 'tally.json'), 'w'), indent=1)
 print(json.dumps({k: out[k] for k in ['fields', 'poses_all', 'faces_all', 'picked_number', 'spend']}))
 for k, v in S.items(): print(f'  {k:13s} {v}')

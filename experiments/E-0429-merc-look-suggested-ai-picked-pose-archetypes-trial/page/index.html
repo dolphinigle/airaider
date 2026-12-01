@@ -121,7 +121,7 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
 <section class="band"><div class="wrap top">
   <div>
     <h1>Luna makes every look its own and builds most poses on the dealt ideas</h1>
-    <p class="lede">Six mercs from your games and one regenerate, run end to end: the engine's deal, one Luna call, then the splash, the sheet and the height read. The trial cost $0.70 in all, including redrawing the splashes and faces after the first set came out clipped. Per merc it comes to about $0.07 and two minutes.</p>
+    <p class="lede">Six mercs from your games and one regenerate, run end to end: the engine's deal, one Luna call, then the splash, the sheet and the height read. The trial cost $0.81 in all, including a redraw after the first splashes and faces came out clipped, and the separator test that fixed it. Per merc it comes to about $0.07 and two minutes.</p>
     <div class="ask">
       <b>For you to decide</b>
       <ol>
@@ -136,6 +136,37 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
     <div class="key"><span><span class="sw" style="background:var(--read)"></span>built on a dealt idea</span><span><span class="sw" style="background:var(--line)"></span>Luna's own</span></div>
     <p class="mut" style="font-size:13px;margin-top:8px">When it used a dealt idea, it spread its choices across the options: idea 1 23 times, idea 2 27 times, idea 3 25 times. Its own leisure pose in 5 of 6 mercs. Wind-up, attack, hurt, victory, rest and the four faces were always built on a dealt idea.</p>
   </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Separator test: one line between parts, nothing around them, and every cut is clean</h2>
+  <p>Your idea, tried on Firoz and Hedran. The splash and faces are one image again, and the only line is a thin cyan separator between the splash and the faces. The faces are stacked with gaps and no boxes. The sprite template keeps its lines between frames but loses the border around the outside.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Check</th><th>Lines around everything (first draw)</th><th>Separator only</th></tr></thead><tbody>
+    <tr><td data-l="Check"><b>Splashes clear of every edge</b></td><td data-l="Before">0 of 7</td><td data-l="Separator">2 of 2</td></tr>
+    <tr><td data-l="Check"><b>Faces with the whole head inside</b></td><td data-l="Before">2 of 28</td><td data-l="Separator">8 of 8</td></tr>
+    <tr><td data-l="Check"><b>Line as drawn</b></td><td data-l="Before">bands 30 to 180 px</td><td data-l="Separator">3 to 5 px, straight, nothing touches it</td></tr>
+    <tr><td data-l="Check"><b>Sprite frames clear of their edge</b></td><td data-l="Before">98 of 98</td><td data-l="Separator">28 of 28</td></tr>
+    <tr><td data-l="Check"><b>Head line the model redraws, off the template's</b></td><td data-l="Before">7 to 19 cm higher</td><td data-l="Separator">0.7 and 1.9 cm</td></tr>
+    <tr><td data-l="Check"><b>Idle head over the line</b></td><td data-l="Before">13 to 39 cm</td><td data-l="Separator">7.4 and 7.6 cm (horns and hair)</td></tr>
+    <tr><td data-l="Check"><b>Cost a merc (splash, faces, sheet, read)</b></td><td data-l="Before">about $0.058</td><td data-l="Separator">about $0.056</td></tr>
+  </tbody></table></div>
+  <p class="mut" style="font-size:14px;margin-top:10px">So the border around everything looks like the cause of the tall sprites too: without it the cells come out full height and the drawn head line stays where the template puts it. Two mercs is a small run, so the next set confirms it before it becomes the template. Hedran's height read was a wild miss again, and the check fell back to the line.</p>
+  <article class="merc"><p class="mname">Firoz</p><p class="mut" style="margin:0 0 10px">Splash, faces and sheet on separators</p>
+    <div class="rawgrid">
+      <figure><div class="ck"><img src="e0429/raw/firoz-sep-raw.webp" alt="Firoz: splash and faces as drawn, one separator line" loading="lazy"></div><figcaption>As drawn: one image, one separator line</figcaption></figure>
+      <figure><div class="ck"><img src="e0429/raw/firoz-sep-sheet.webp" alt="Firoz: sprite sheet as drawn on the separator template" loading="lazy"></div><figcaption>Sheet as drawn on the separator template</figcaption></figure>
+    </div>
+    <div class="mgrid" style="margin-top:12px"><div><div class="splash"><img src="e0429/firoz-sep-splash.webp" alt="Firoz: cut splash" loading="lazy"></div></div>
+    <div><div class="faces" style="margin-top:0"><img src="e0429/firoz-sep-faces.webp" alt="Firoz: cut faces" loading="lazy"></div></div></div>
+    <div class="plate strip"><img src="e0429/firoz-sep-strip.webp" alt="Firoz: cut sprite frames" loading="lazy"></div></article>
+  <article class="merc"><p class="mname">Hedran</p><p class="mut" style="margin:0 0 10px">Last time his faces ran off the image; with the separator layout all four are inside</p>
+    <div class="rawgrid">
+      <figure><div class="ck"><img src="e0429/raw/hedran-sep-raw.webp" alt="Hedran: splash and faces as drawn, one separator line" loading="lazy"></div><figcaption>As drawn: one image, one separator line</figcaption></figure>
+      <figure><div class="ck"><img src="e0429/raw/hedran-sep-sheet.webp" alt="Hedran: sprite sheet as drawn on the separator template" loading="lazy"></div><figcaption>Sheet as drawn on the separator template</figcaption></figure>
+    </div>
+    <div class="mgrid" style="margin-top:12px"><div><div class="splash"><img src="e0429/hedran-sep-splash.webp" alt="Hedran: cut splash" loading="lazy"></div></div>
+    <div><div class="faces" style="margin-top:0"><img src="e0429/hedran-sep-faces.webp" alt="Hedran: cut faces" loading="lazy"></div></div></div>
+    <div class="plate strip"><img src="e0429/hedran-sep-strip.webp" alt="Hedran: cut sprite frames" loading="lazy"></div></article>
 </div></section>
 
 <section class="band alt"><div class="wrap">
@@ -160,7 +191,7 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
   <div>
     <h2>What I fix before building</h2>
     <ul class="tight">
-      <li><b>Heights come out 10 to 20% tall.</b> In all seven sheets the image model redrew the template's head line 7 to 19 cm higher than the template has it. The read corrected four sheets (scales 0.86 to 0.92). The check caught Veylan's wild miss, and Hedran's read disagreed with itself, so the line was used. But the check rejected the regenerated Nozomi's correct read, which would draw her about 33 cm too tall. I'll measure the check against the line as it was drawn, not the template's.</li>
+      <li><b>Heights came out 10 to 20% tall: the separator template fixes it (see the test above).</b> In all seven sheets the image model redrew the template's head line 7 to 19 cm higher than the template has it. The read corrected four sheets (scales 0.86 to 0.92). The check caught Veylan's wild miss, and Hedran's read disagreed with itself, so the line was used. But the check rejected the regenerated Nozomi's correct read, which would draw her about 33 cm too tall. With the separator template the drawn line stays within 2 cm of the template's, so the check works as built.</li>
       <li><b>The same splash.</b> "Striding across, face to the viewer" went to 4 of 7 runs. The splash deal will spread its ideas across personalities.</li>
       <li><b>Weapon wording on a clawed merc.</b> Veylan's idle was dealt "weapon upright at the side" and came out as claws that "hang upright at his side". Unarmed mercs get their own idle ideas.</li>
       <li><b>Skin colour missing</b> from two body lines (Gordana and the regenerate). The spec check flagged it; the prompt will ask for it.</li>
@@ -175,7 +206,7 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
       <li>The engine dealt 9 single colours as inspiration. Luna picked 14 of its 18 colours from them and added 4 of its own, for example Gordana's "moss wool" for her moss-green coat.</li>
       <li>The new pose-archetype list has 12 to 18 ideas per slot, tagged by the personality types they suit. It was built from the 810 written sets.</li>
     </ul>
-    <p class="mut" style="font-size:14px">Spend: 7 Luna writes $0.015, 14 images $0.373, 7 reads $0.017, the redraw of splashes and faces $0.297 (gpt-image-2.5 at medium, direct). Record: E-0429, D-1209.</p>
+    <p class="mut" style="font-size:14px">Spend: 7 Luna writes $0.015, 14 images $0.373, 7 reads $0.017, the redraw of splashes and faces $0.297, the separator test $0.112 (total $0.81) (gpt-image-2.5 at medium, direct). Record: E-0429, D-1209.</p>
   </div>
 </div></section>
 </div>
