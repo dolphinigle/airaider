@@ -1,0 +1,374 @@
+{
+ "template": "templates/t-177-sep2.png",
+ "size": [
+  640,
+  504
+ ],
+ "vertical": [
+  {
+   "at": 125,
+   "from": 0,
+   "to": 503,
+   "drawn_px": 504
+  },
+  {
+   "at": 126,
+   "from": 0,
+   "to": 503,
+   "drawn_px": 504
+  },
+  {
+   "at": 127,
+   "from": 0,
+   "to": 503,
+   "drawn_px": 504
+  },
+  {
+   "at": 254,
+   "from": 0,
+   "to": 503,
+   "drawn_px": 504
+  },
+  {
+   "at": 255,
+   "from": 0,
+   "to": 503,
+   "drawn_px": 504
+  },
+  {
+   "at": 256,
+   "from": 0,
+   "to": 503,
+   "drawn_px": 504
+  },
+  {
+   "at": 382,
+   "from": 0,
+   "to": 503,
+   "drawn_px": 504
+  },
+  {
+   "at": 383,
+   "from": 0,
+   "to": 503,
+   "drawn_px": 504
+  },
+  {
+   "at": 384,
+   "from": 0,
+   "to": 503,
+   "drawn_px": 504
+  },
+  {
+   "at": 511,
+   "from": 0,
+   "to": 337,
+   "drawn_px": 338
+  },
+  {
+   "at": 512,
+   "from": 0,
+   "to": 337,
+   "drawn_px": 338
+  },
+  {
+   "at": 513,
+   "from": 0,
+   "to": 337,
+   "drawn_px": 338
+  }
+ ],
+ "horizontal": [
+  {
+   "at": 166,
+   "from": 0,
+   "to": 639,
+   "drawn_px": 640
+  },
+  {
+   "at": 167,
+   "from": 0,
+   "to": 639,
+   "drawn_px": 640
+  },
+  {
+   "at": 168,
+   "from": 0,
+   "to": 639,
+   "drawn_px": 640
+  },
+  {
+   "at": 335,
+   "from": 0,
+   "to": 639,
+   "drawn_px": 640
+  },
+  {
+   "at": 336,
+   "from": 0,
+   "to": 639,
+   "drawn_px": 640
+  },
+  {
+   "at": 337,
+   "from": 0,
+   "to": 639,
+   "drawn_px": 640
+  }
+ ],
+ "outer_border_px": 33,
+ "samples_fullsize": [
+  {
+   "cell": 0,
+   "standing": true,
+   "cell_box": [
+    0,
+    0,
+    251,
+    332
+   ],
+   "sample_box": [
+    35,
+    0,
+    216,
+    332
+   ],
+   "height_fill": 1.0,
+   "width_fill": 0.721
+  },
+  {
+   "cell": 1,
+   "standing": true,
+   "cell_box": [
+    257,
+    0,
+    508,
+    332
+   ],
+   "sample_box": [
+    294,
+    -1,
+    471,
+    332
+   ],
+   "height_fill": 1.003,
+   "width_fill": 0.705
+  },
+  {
+   "cell": 2,
+   "standing": true,
+   "cell_box": [
+    514,
+    0,
+    765,
+    332
+   ],
+   "sample_box": [
+    542,
+    0,
+    736,
+    332
+   ],
+   "height_fill": 1.0,
+   "width_fill": 0.773
+  },
+  {
+   "cell": 3,
+   "standing": false,
+   "cell_box": [
+    771,
+    0,
+    1022,
+    332
+   ],
+   "sample_box": [
+    777,
+    8,
+    1016,
+    332
+   ],
+   "height_fill": 0.976,
+   "width_fill": 0.952
+  },
+  {
+   "cell": 4,
+   "standing": false,
+   "cell_box": [
+    1028,
+    0,
+    1280,
+    332
+   ],
+   "sample_box": [
+    1038,
+    6,
+    1271,
+    332
+   ],
+   "height_fill": 0.982,
+   "width_fill": 0.925
+  },
+  {
+   "cell": 5,
+   "standing": true,
+   "cell_box": [
+    0,
+    338,
+    251,
+    670
+   ],
+   "sample_box": [
+    40,
+    339,
+    211,
+    670
+   ],
+   "height_fill": 0.997,
+   "width_fill": 0.681
+  },
+  {
+   "cell": 6,
+   "standing": false,
+   "cell_box": [
+    257,
+    338,
+    508,
+    670
+   ],
+   "sample_box": [
+    263,
+    345,
+    502,
+    670
+   ],
+   "height_fill": 0.979,
+   "width_fill": 0.952
+  },
+  {
+   "cell": 7,
+   "standing": true,
+   "cell_box": [
+    514,
+    338,
+    765,
+    670
+   ],
+   "sample_box": [
+    550,
+    341,
+    728,
+    670
+   ],
+   "height_fill": 0.991,
+   "width_fill": 0.709
+  },
+  {
+   "cell": 8,
+   "standing": true,
+   "cell_box": [
+    771,
+    338,
+    1022,
+    670
+   ],
+   "sample_box": [
+    808,
+    338,
+    986,
+    670
+   ],
+   "height_fill": 1.0,
+   "width_fill": 0.709
+  },
+  {
+   "cell": 9,
+   "standing": true,
+   "cell_box": [
+    1028,
+    338,
+    1280,
+    670
+   ],
+   "sample_box": [
+    1064,
+    339,
+    1243,
+    670
+   ],
+   "height_fill": 0.997,
+   "width_fill": 0.71
+  },
+  {
+   "cell": 10,
+   "standing": true,
+   "cell_box": [
+    0,
+    676,
+    251,
+    1008
+   ],
+   "sample_box": [
+    16,
+    675,
+    236,
+    1008
+   ],
+   "height_fill": 1.003,
+   "width_fill": 0.876
+  },
+  {
+   "cell": 11,
+   "standing": true,
+   "cell_box": [
+    257,
+    676,
+    508,
+    1008
+   ],
+   "sample_box": [
+    314,
+    677,
+    452,
+    1008
+   ],
+   "height_fill": 0.997,
+   "width_fill": 0.55
+  },
+  {
+   "cell": 12,
+   "standing": false,
+   "cell_box": [
+    514,
+    676,
+    765,
+    1008
+   ],
+   "sample_box": [
+    520,
+    765,
+    759,
+    1008
+   ],
+   "height_fill": 0.732,
+   "width_fill": 0.952
+  },
+  {
+   "cell": 13,
+   "standing": false,
+   "cell_box": [
+    771,
+    676,
+    1280,
+    1008
+   ],
+   "sample_box": [
+    777,
+    716,
+    1274,
+    1008
+   ],
+   "height_fill": 0.88,
+   "width_fill": 0.976
+  }
+ ]
+}

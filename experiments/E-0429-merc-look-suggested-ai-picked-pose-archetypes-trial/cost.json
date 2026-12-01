@@ -1134,5 +1134,51 @@
   },
   "seconds": 27.3,
   "cost": 0.002119
+ },
+ {
+  "at": "2026-12-01T17:47:07.055Z",
+  "run": "sep",
+  "tag": "firoz-sep2",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 963,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 963
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1402
+  },
+  "seconds": 46.264,
+  "cost": 0.01799
+ },
+ {
+  "at": "2026-12-01T17:47:45.494Z",
+  "run": "sep",
+  "tag": "hedran-sep2",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1026,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1026
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1465
+  },
+  "seconds": 38.431,
+  "cost": 0.0183
  }
 ]

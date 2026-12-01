@@ -138,6 +138,20 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
   </div>
 </div></section>
 
+<section class="band alt"><div class="wrap">
+  <h2>The sprite templates used so far</h2>
+  <p>The sheet is an edit drawn onto one of these, with the merc's splash as the look reference. Each template is made for the merc's height (177 cm for Firoz, 194 cm for Hedran). Each one has 14 cells, and each cell is boxed by its own cyan rectangle. Inside it stands a drawn stand-in character (E-0211's unarmed man) in that cell's pose, with a dashed yellow head line. Every cell is scaled as a 220 cm box, so the stand-in fills only height ÷ 220 of it: 80% for Firoz, 88% for Hedran. It is 640 x 512 and sent scaled to the 1280 x 1024 sheet.</p>
+  <h3>Original (E-0213): used for every first sheet</h3>
+  <div class="rawgrid"><figure><div class="ck"><img src="e0429/raw/tpl-orig-177.webp" alt="Original template, 177 cm (Firoz)" loading="lazy"></div><figcaption>Original template, 177 cm (Firoz)</figcaption></figure><figure><div class="ck"><img src="e0429/raw/tpl-orig-194.webp" alt="Original template, 194 cm (Hedran)" loading="lazy"></div><figcaption>Original template, 194 cm (Hedran)</figcaption></figure></div>
+  <h3>First separator template: used in the separator test</h3>
+  <p class="mut" style="font-size:14px">Only the border around the outside was removed. The lines between cells were not extended, and the samples were not moved or resized. Round 2 below fixes both.</p>
+  <div class="rawgrid"><figure><div class="ck"><img src="e0429/raw/tpl-sep1-177.webp" alt="First separator template, 177 cm" loading="lazy"></div><figcaption>First separator template, 177 cm</figcaption></figure><figure><div class="ck"><img src="e0429/raw/tpl-sep1-194.webp" alt="First separator template, 194 cm" loading="lazy"></div><figcaption>First separator template, 194 cm</figcaption></figure></div>
+  <h3>Round 2 template: for you to check before anything is drawn on it</h3>
+  <p>All three rows are exactly 166 px, with 3 px separators between them (504 px in all, so the sheet would be drawn at 1280 x 1008). Every separator is drawn from the first pixel to the last. The only short one is the line above the double-wide attack cell, which stops at the bottom row. Each sample fills its cell, from the yellow head line 6 px under the top down to its feet on the cell's bottom edge, with a 0 px gap in all 14 cells. The wind-up and attack samples are wide poses, so they hit the cell's sides first and fill 74% and 88% of its height.</p>
+  <div class="rawgrid"><figure><div class="ck"><img src="e0429/raw/template-sep2-177.webp" alt="Round 2 template (the 177 and 194 cm versions are now the same picture)" loading="lazy"></div><figcaption>Round 2 template (the 177 and 194 cm versions are now the same picture)</figcaption></figure></div>
+  <p class="mut" style="font-size:14px;margin-top:10px">Since every sample fills its cell, the template no longer carries the height. The game would scale each sprite so its cell matches the merc's stored height, and the read only checks the head (horns, ears, hair).</p>
+</div></section>
+
 <section class="band"><div class="wrap">
   <h2>Separator test: one line between parts, nothing around them, and every cut is clean</h2>
   <p>Your idea, tried on Firoz and Hedran. The splash and faces are one image again, and the only line is a thin cyan separator between the splash and the faces. The faces are stacked with gaps and no boxes. The sprite template keeps its lines between frames but loses the border around the outside.</p>
