@@ -1,4 +1,5 @@
 // The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Inn, Market).
+import { forCmd, forPick, toBoard } from './board';
 import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, hardGame, openBeds, openHard, openNightmare } from './unlock-helpers';
 import { attrTenths, choices, effLevel, newGame, P, skillAttr, step, worldView } from '../src/engine';
@@ -18,13 +19,14 @@ import { itemGold } from '../src/engine/inventory';
 
 const ids = (s: GameState): string[] => choices(s).map(c => c.id);
 const doId = (s: GameState, id: string): GameState => {
+  s = forPick(s, x => x.id === id);
   const c = choices(s).find(x => x.id === id);
   expect(c, `choice ${id} in ${ids(s).join(' ')}`).toBeTruthy();
   const r = step(s, c!.cmd);
   expect(r.events.filter(e => e.t === 'error')).toEqual([]);
   return r.state;
 };
-const doCmd = (s: GameState, cmd: Command): GameState => step(s, cmd).state;
+const doCmd = (s: GameState, cmd: Command): GameState => step(forCmd(s, cmd), cmd).state;
 /** Many boards from one state, each from its own rng (a clone with a reseeded stream). */
 function boards(s: GameState, n: number, setup: (x: GameState) => void = () => {}): Quest[][] {
   return Array.from({ length: n }, (_, i) => {
@@ -409,7 +411,7 @@ describe('a run (quests.md "A run")', () => {
     expect(x.roster.tickets.length - t0).toBe(drops.filter(d => d.kind === 'ticket').length);
     expect(run.payout).toEqual({ cha, omens: q.goldMult ?? 1 });
     // the board lists each card's reward as dealt; the Reward screen the gold paid
-    const text = renderScreen(s, choices(s));
+    const text = renderScreen(toBoard(s), choices(toBoard(s)));
     for (const b of s.quest.board) expect(text).toContain(`REWARD on a win: ${rewardText(b)}`);
     expect(rewardText(q).startsWith(`${questGold(q)} gold + `)).toBe(true);
     x.phase = 'reward'; x.screen = { name: 'reward' };

@@ -1,4 +1,5 @@
 // E-0043 round 8a: the shown odds play the real fight out (HP carried, injuries, D-0324's heal) (D-0730: no Retreat).
+import { toBoard } from './board';
 import { describe, expect, it } from 'vitest';
 import { choices, estimateQuest, maxHp, newGame, nextFight, step } from '../src/engine';
 import type { Command, FightInput, GameState, Quest } from '../src/engine/types';
@@ -10,7 +11,7 @@ import { hardGame } from './unlock-helpers';
 
 /** A game on its run screen with quest `q` of its board and its strongest squad. */
 function onRun(s0: GameState, pick: (q: Quest, i: number) => boolean): GameState {
-  let s = s0;
+  let s = toBoard(s0);
   const q = s.quest.board.find(pick)!;
   s = step(s, { t: 'selectQuest', quest: q.id }).state;
   s = step(s, { t: 'fillSquad' }).state;

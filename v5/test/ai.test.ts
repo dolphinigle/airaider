@@ -1,5 +1,6 @@
 // Stage 6 (D-0323), ui-ai.md "The AI calls": requests, prompts, the field checks and the rng contract. Fake transports only:
 // no model is called and no claude process is spawned here (D-0322: tests never use the OpenAI key).
+import { forCmd } from './board';
 import { describe, expect, it, vi } from 'vitest';
 import { existsSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -114,7 +115,7 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     let s = newGame({ seed: 5 });
     const board = aiRequests(s).filter(r => r.kind === 'quest');
     expect(callGroups(aiRequests(s)).filter(g => g[0]!.kind === 'quest')).toEqual([board]);
-    for (const cmd of [{ t: 'selectQuest', quest: s.quest.board[0]!.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as const) s = step(s, cmd).state;
+    for (const cmd of [{ t: 'selectQuest', quest: s.quest.board[0]!.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as const) s = step(forCmd(s, cmd), cmd).state;
     const groups = callGroups(aiRequests(s)), run = groups.find(g => g[0]!.kind === 'run')!, next = groups.find(g => g[0]!.kind === 'quest')!;
     expect(run.map(r => r.id)).toEqual([`run:${s.quest.board[0]!.id}`, `runAfter:${s.quest.board[0]!.id}`]);
     expect(next.length).toBeGreaterThan(1);

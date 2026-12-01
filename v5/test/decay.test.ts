@@ -1,12 +1,13 @@
 // D-0790: Song of Syx style decay: each week every good in stock and the gold held lose a share (perishable goods more), as the week
 // resolves (step 7e); the Market's tier-4 research slows it 10% a level. In the report, the goods breakdown and the End week preview.
+import { forCmd } from './board';
 import { describe, expect, it } from 'vitest';
 import { P, newGame, step } from '../src/engine';
 import type { Command, GameState } from '../src/engine/types';
 import { DECAY_NODE, decayFactor, decayWeek, goldDecay, goodDecay, makeBuilding } from '../src/engine/base';
 import { GOODS } from '../src/engine/data';
 
-const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cmds) { const r = step(s, c); if (r.events.some(e => e.t === 'error')) throw new Error(JSON.stringify(r.events)); s = r.state; } return s; };
+const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cmds) { const r = step(forCmd(s, c), c); if (r.events.some(e => e.t === 'error')) throw new Error(JSON.stringify(r.events)); s = r.state; } return s; };
 
 describe('D-0790: weekly decay', () => {
   it('a durable good loses goods × stock, a perishable one perishable × stock, the gold floor(gold × rate); a small purse and a debt lose nothing', () => {

@@ -96,6 +96,7 @@ describe('D-0428 S5: the auto-player with the pens', () => {
     const { s, caps } = pensBase([2, 3], 14); // D-0556 re-rolled the starters: on seed 11 the Trainer is the one hand home and goes to the Work Yard
     pit(s);
     buyer(s, 'Nature', 3); // Nature: a common skill every captive holds
+    s.quest.board = []; // D-1199: this week's quest settled (none), as the base screen stood before the hold opened the week
     const r = playUntil(s, c => c.t === 'lesson' && c.building === PIT);
     expect(r.cmd).toMatchObject({ t: 'lesson', building: PIT, skill: OBEDIENCE, target: 3 });
     expect(caps.map(c => c.id)).toContain((r.cmd as { student: string }).student);

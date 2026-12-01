@@ -51,6 +51,12 @@ await click('[data-testid="options-btn"]'); // the seed is in the ⚙ Options dr
 await page.fill('input.seed', '7');
 await page.keyboard.press('Escape');
 await click('[data-testid="new-game"]');
+// D-1199: a new game opens on the hold (the week's paper over it first); the quest board is the hold's Quests door
+await page.waitForSelector('[data-testid="hold"], [data-testid="paper"]');
+await page.waitForTimeout(400);
+if (await page.locator('.k-modal-layer button:has-text("Begin")').count()) { await page.locator('.k-modal-layer button:has-text("Begin")').first().click(); await page.waitForTimeout(400); }
+if (await page.locator('[data-testid="paper"]').count()) await page.locator('.shead button:has-text("←")').first().click();
+await page.locator('[data-door="board"] button').first().click();
 await page.waitForSelector('[data-testid="poster"]');
 check((await panel.count()) === 1 && await panel.isVisible(), 'the resource panel is on the board');
 const box = await panel.boundingBox(), stage = await page.locator('.stagecol').boundingBox();

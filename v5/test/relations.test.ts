@@ -1,4 +1,5 @@
 // D-1123: relationships and the Morale moodlets (design/relationships.artifact.html; D-1103 points 431-450, 491-492). Golden values on seed 7.
+import { forPick } from './board';
 import { describe, expect, it } from 'vitest';
 import { P, choices, memoryText, newGame, step } from '../src/engine';
 import {
@@ -11,6 +12,7 @@ import { clone } from '../src/engine/util';
 import { autoPick } from '../src/cli/policy';
 
 const go = (s: GameState, f: (c: Choice) => boolean): GameState => {
+  s = forPick(s, f);
   const c = choices(s).find(f);
   if (!c) throw new Error(`no such choice in ${choices(s).map(x => x.id).join(' ')}`);
   const r = step(s, c.cmd);

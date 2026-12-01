@@ -1,4 +1,5 @@
 // D-1121: memories and the chronicle (design/memories.artifact.html; D-1103 points 336-338, 449, 464-466). Golden values on seed 7.
+import { forPick } from './board';
 import { describe, expect, it } from 'vitest';
 import { P, choices, chronicleView, memoriesOf, memoryRows, memoryText, newGame, remember, sharedMemories, step } from '../src/engine';
 import { chronicleStep } from '../src/engine/chronicle';
@@ -8,6 +9,7 @@ import { clone } from '../src/engine/util';
 import { renderScreen, textChoices } from '../src/cli/screen';
 
 const go = (s: GameState, f: (c: Choice) => boolean): GameState => {
+  s = forPick(s, f);
   const c = choices(s).find(f);
   if (!c) throw new Error(`no such choice in ${choices(s).map(x => x.id).join(' ')}`);
   const r = step(s, c.cmd);

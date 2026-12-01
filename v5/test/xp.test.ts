@@ -1,5 +1,6 @@
 // D-0390: every skill's XP bar holds one level of overflow; the support gate; loss of support. D-1094 point 33: character XP is gone, the
 // unit's level is its top skill, its XP bar the top skill's bar.
+import { forPick } from './board';
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step, xpBar, skillBar, workingLevel } from '../src/engine';
 import { gainSkillXp, maxHp, skillXpNeed, trainedLevel, wage, weeklyXp } from '../src/engine/roster';
@@ -66,7 +67,7 @@ describe('D-0390: support falls after the level was earned', () => {
     let { s } = setup();
     const m0 = s.roster.mercs[0]!;
     m0.skills.Nature = { ...m0.skills.Nature!, level: 8, xp: 10 }; m0.level = 8; // far above the opening Morale: frozen
-    for (const id of ['skip', 'end']) s = step(s, choices(s).find(c => c.id === id)!.cmd).state;
+    for (const id of ['skip', 'end']) { s = forPick(s, c => c.id === id); s = step(s, choices(s).find(c => c.id === id)!.cmd).state; }
     const left = s.history.at(-1)!;
     expect(left.xpBlocked).toBe(s.roster.mercs.filter(m => xpBar(m).blocked).length);
     expect(xpBar(s.roster.mercs[0]!).frozen).toBe(true);

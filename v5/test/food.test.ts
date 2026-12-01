@@ -1,6 +1,7 @@
 // D-0426 items 1 to 3, D-0449: Food (and Drink, test/rations.test.ts) is a requirement mercs leave over (mercs.md "Food and Drink
 // leave", loop.md rule 14) and the calendar's winter halts food gathering (base.md "Calendar"). Ladder, leave order, winter halt,
 // forecast, the Market's winter price, events, the calendar's migration.
+import { forPick } from './board';
 import { describe, expect, it } from 'vitest';
 import { P, calendarView, choices, isHalt, nextHalt, newGame, step, topBar, weekPlan } from '../src/engine';
 import { makeBuilding, runHomeWork } from '../src/engine/base';
@@ -12,6 +13,7 @@ import { EVENT_BY_ID } from '../src/engine/events/data';
 import type { GameEvent, GameState } from '../src/engine/types';
 
 function by(s: GameState, id: string): GameState {
+  s = forPick(s, x => x.id === id);
   const c = choices(s).find(x => x.id === id);
   expect(c, `choice ${id} on ${s.phase}/${s.screen.name}: ${choices(s).map(x => x.id).join(' ')}`).toBeDefined();
   const r = step(s, c!.cmd);

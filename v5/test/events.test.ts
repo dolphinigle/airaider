@@ -1,6 +1,7 @@
 // D-0406, D-1126: events and conditions (docs/design/events.artifact.html and its Event list tab; D-1103 points 467-497): the tables,
 // the director drawing ahead with its pacing kept, the conditions (one list, stacking and refresh, the "why"), the forecast's rumours
 // coming true, the regional conditions by biome group, the routed posters, the week's paper and the calendar with years.
+import { forPick } from './board';
 import { describe, expect, it } from 'vitest';
 import { choices, eventBanner, makeFoes, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
@@ -336,7 +337,7 @@ describe('D-1126: the quest conditions (all quests, and a region\'s by biome gro
   it('Dread Fog: the squad starts a quest at half HP', () => {
     let s = force(newGame({ seed: 8 }), 'danger.fog');
     expect(startHpShare(s)).toBe(0.5);
-    for (const id of ['q1', 'fill', 'ok', 'end']) s = step(s, choices(s).find(c => c.id === id)!.cmd).state;
+    for (const id of ['q1', 'fill', 'ok', 'end']) { s = forPick(s, c => c.id === id); s = step(s, choices(s).find(c => c.id === id)!.cmd).state; }
     for (const id of s.quest.run!.squad) expect(s.quest.run!.hp[id]).toBe(Math.round(s.roster.mercs.find(x => x.id === id)!.hp * 0.5));
   });
 });

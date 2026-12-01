@@ -157,7 +157,7 @@ const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'mo
 /** loop.md "The opening" (D-0298, D-0307, D-0309): the starting base, 3 starters (2 fighters), gold and goods, the first board. */
 export function newGame(opts: NewGameOpts): GameState {
   const s: GameState = {
-    v: 5, seed: opts.seed, rng: seedRng(opts.seed), week: 1, phase: 'plan', screen: { name: 'board' },
+    v: 5, seed: opts.seed, rng: seedRng(opts.seed), week: 1, phase: 'plan', screen: { name: 'base' }, // D-1199: the hold is the main screen; the quest board is one door away
     gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] }, events: { active: [], past: [], keysDone: [] }, contracts: newContracts(), calendar: { startAt: P.calendar.startAt }, inv: newInventory(),
     report: null, history: [], tally: {}, nextId: 1,
     map: settleBase(opts.seed), // D-1125: the base's random spot on the world map (hashed from the seed, no s.rng draw)

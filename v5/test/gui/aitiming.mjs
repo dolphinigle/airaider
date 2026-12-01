@@ -52,6 +52,12 @@ async function play(aiOn) {
   await page.fill('input.seed', SEED);
   await page.keyboard.press('Escape');
   await page.locator('[data-testid="new-game"]').first().click();
+  // D-1199: the week opens on the hold (the week's paper or its headline over it first); the quest board is its Quests door
+  await page.waitForSelector('[data-testid="hold"], [data-testid="paper"]');
+  await page.waitForTimeout(400);
+  if (await page.locator('.k-modal-layer button:has-text("Begin")').count()) { await page.locator('.k-modal-layer button:has-text("Begin")').first().click(); await page.waitForTimeout(400); }
+  if (await page.locator('[data-testid="paper"]').count()) await page.locator('.shead button:has-text("←")').first().click();
+  await page.locator('[data-door="board"] button').first().click();
   await page.waitForSelector('[data-testid="poster"]');
   await page.locator('[data-testid="poster"]').first().click();
   await page.locator('[data-testid="squad-fill"]').first().click();

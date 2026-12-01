@@ -1,4 +1,5 @@
 // Bugs found by playing the text UI (E-0039 playtest rounds): one test per fix.
+import { forCmd, forPick, toBoard } from './board';
 import { itemDrawShare } from '../src/engine/base/tree';
 import { describe, expect, it } from 'vitest';
 import { hardGame, openBeds, roomyHold } from './unlock-helpers';
@@ -251,7 +252,7 @@ describe('E-0039 playtest r5 fixes', () => {
   });
 
   it('the heal after a won fight is whole HP (the run line read 235.75 HP)', () => {
-    const doId = (st: GameState, id: string): GameState => step(st, choices(st).find(c => c.id === id)!.cmd).state;
+    const doId = (st: GameState, id: string): GameState => { st = forPick(st, c => c.id === id); return step(st, choices(st).find(c => c.id === id)!.cmd).state; };
     // BT-003 (E-0101): the founder alone meets stronger foes, so look for a seed whose first quest wins a fight
     let s = newGame({ seed: 1 });
     for (let seed = 1; seed <= 16; seed++) {
@@ -349,7 +350,7 @@ describe('E-0042 playtest round 6 fixes', () => {
   });
 
   it('D-1112: the Add choice says what a down would cost the merc: a new injury at the dealt star, or a held one stacked', () => {
-    let s = newGame({ seed: 4 });
+    let s = toBoard(newGame({ seed: 4 }));
     const m = s.roster.mercs[0]!, q = s.quest.board[0]!;
     s = step(s, { t: 'selectQuest', quest: q.id } as never).state;
     const add = () => choices(s).find(c => c.cmd.t === 'squad' && (c.cmd as { unit?: string }).unit === m.id && (c.cmd as { op?: string }).op === 'add')!;
@@ -465,7 +466,7 @@ describe('E-0043 playtest round 9 fixes', () => {
     const { restOfRun } = await import('../src/engine/fight');
     // D-1102 point 7: an easy quest is a check and its boss, so the run is a medium's: a fight, then its checks before the boss
     let s: GameState = hardGame(109);
-    const go = (c: Parameters<typeof step>[1]): void => { const r = step(s, c); expect(r.events.filter(e => e.t === 'error')).toEqual([]); s = r.state; };
+    const go = (c: Parameters<typeof step>[1]): void => { const r = step(forCmd(s, c), c); expect(r.events.filter(e => e.t === 'error')).toEqual([]); s = r.state; };
     const q = s.quest.board.find(x => x.difficulty === 'medium' && x.nodes[0]?.kind === 'fight' && x.nodes[1]?.kind === 'check')!;
     expect(q).toBeDefined();
     go({ t: 'selectQuest', quest: q.id });

@@ -83,6 +83,7 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   const th = step(s, { t: 'theme', building: 'Work Yard', text: 'a moonlit grove tended by woodcutters' }).state;
   take(th);
   // a run: the first quest with its squad, then End week
+  s = step(s, { t: 'open', screen: 'board' }).state; // D-1199: the week opens on the hold, the board one door away
   for (const cmd of [{ t: 'selectQuest', quest: s.quest.board[0]!.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as const) s = step(s, cmd).state;
   take(s);
   // the Base report's bubbles: the run played out, the week resolved

@@ -659,6 +659,8 @@ export function autoPick(s: GameState, cs: Choice[]): Choice | undefined {
   if (s.phase === 'reward') return rewardPick(s, cs) ?? byId(cs, 'next') ?? cs[0];
   if (s.phase === 'report') return byId(cs, 'next') ?? cs[0];
   if (s.screen.name === 'board') return boardPick(s, cs) ?? cs[0];
+  // D-1199: the week opens on the hold; the quest is picked first, one door away (as before: the board, then the base tasks)
+  if (s.screen.name === 'base' && !s.quest.plan.quest && chooseQuest(s)) { const b = byId(cs, 'board'); if (b) return b; }
   const act = baseAct(s);
   if (!act) return byId(cs, 'end') ?? byId(cs, 'back') ?? cs[0];
   return walk(s, cs, act) ?? byId(cs, 'end') ?? byId(cs, 'back') ?? cs[0];

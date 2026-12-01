@@ -5,6 +5,7 @@ import { stepHp } from '../src/engine/fight/steps';
 import { sameCmd } from '../src/engine/util';
 import type { GameState } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
+import { forPick, toBoard } from './board';
 
 /** Play n picks with the auto-player; returns the state and every command sent. */
 function play(s: GameState, picks: number): GameState {
@@ -29,10 +30,10 @@ function walk(seed: number, weeks: number, visit: (s: GameState) => void): GameS
 }
 
 describe('new game (loop.md "The opening")', () => {
-  it('starts on the board with 3 mercs, the first a fighter, the starting buildings and a board of three easy quests (D-0991)', () => {
+  it('starts on the hold (D-1199) with 3 mercs, the first a fighter, the starting buildings and a board of three easy quests (D-0991)', () => {
     const s = newGame({ seed: 7 });
     expect(s.phase).toBe('plan');
-    expect(s.screen.name).toBe('board');
+    expect(s.screen.name).toBe('base');
     expect(s.roster.mercs).toHaveLength(3);
     expect(s.roster.mercs[0]!.battle.length).toBeGreaterThan(0); // D-0331: the 4★ starter is the one sure to fight
     expect(Object.keys(s.base.buildings).sort()).toEqual(['Dormitory', 'War Room', 'Work Yard']);
@@ -50,7 +51,7 @@ describe('new game (loop.md "The opening")', () => {
 
 describe('engine contract (ARCHITECTURE.md rules 2–3)', () => {
   it('step never mutates its input and refuses an illegal command', () => {
-    const s = newGame({ seed: 3 }), before = JSON.stringify(s);
+    const s = toBoard(newGame({ seed: 3 })), before = JSON.stringify(s);
     const r = step(s, { t: 'endWeek' }); // End week is on the base, not the board
     expect(JSON.stringify(s)).toBe(before);
     expect(r.events[0]?.t).toBe('error');
@@ -85,29 +86,30 @@ describe('engine contract (ARCHITECTURE.md rules 2–3)', () => {
 
 describe('the weekly path (D-0320)', () => {
   const by = (s: GameState, id: string): GameState => {
+    s = forPick(s, x => x.id === id);
     const c = choices(s).find(x => x.id === id);
     expect(c, `choice ${id} on ${s.phase}/${s.screen.name}`).toBeDefined();
     const r = step(s, c!.cmd);
     expect(r.events.filter(e => e.t === 'error')).toEqual([]);
     return r.state;
   };
-  it('skip: board → base → End week → report → next week\'s board', () => {
+  it('skip: hold → board → hold → End week → report → next week\'s hold (D-1199)', () => {
     let s = newGame({ seed: 2 });
     s = by(s, 'skip'); expect(s.screen.name).toBe('base');
     s = by(s, 'end'); expect(s.phase).toBe('report');
     expect(s.week).toBe(1);
     expect(s.history).toHaveLength(1);
-    s = by(s, 'next'); expect(s.screen.name).toBe('board');
+    s = by(s, 'next'); expect(s.screen.name).toBe('base');
     expect(s.week).toBe(2);
     expect(s.quest.board).toHaveLength(3); // D-0991: three cards a week
   });
-  it('quest: board → base → run → reward → report → board', () => {
+  it('quest: hold → board → hold → run → reward → report → hold (D-1199)', () => {
     let s = newGame({ seed: 2 });
     for (const id of ['q1', 'fill', 'ok', 'end']) s = by(s, id);
     expect(s.phase).toBe('run');
     s = by(s, 'goall'); expect(s.phase).toBe('reward');
     s = by(s, 'next'); expect(s.phase).toBe('report');
-    s = by(s, 'next'); expect(s.screen.name).toBe('board');
+    s = by(s, 'next'); expect(s.screen.name).toBe('base');
     expect(s.week).toBe(2);
     expect(s.history[0]!.quest).not.toBeNull();
   });
@@ -125,7 +127,7 @@ describe('the weekly path (D-0320)', () => {
 
 describe('history and tally (balance.md §2)', () => {
   it('logs one line a week with the tally, and resets the tally each week', () => {
-    let s = newGame({ seed: 4 });
+    let s = toBoard(newGame({ seed: 4 }));
     s.tally.build = 1; // as a module would count it
     s = step(s, choices(s).find(c => c.id === 'skip')!.cmd).state;
     s = step(s, choices(s).find(c => c.id === 'end')!.cmd).state;

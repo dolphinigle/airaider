@@ -1,6 +1,7 @@
 // D-0449 to D-0452: the five basic needs are always on. The starting stock (D-0452), the rations drawn with no building and no
 // Morale before the building (D-0449, D-0451), the floor (D-0450), the Drink leave ladder and no forage grace (D-0449), and the
 // Medicine shortage (D-0451). mercs.md "Food and Drink leave", base.md "Morale: the six needs", loop.md step 2.
+import { forPick } from './board';
 import { traitMoraleOf } from '../src/engine/base/week';
 import { unmetPenaltyOf } from '../src/engine/base/week';
 import { describe, expect, it } from 'vitest';
@@ -14,6 +15,7 @@ import { BASIC_NEEDS } from '../src/engine/data';
 import type { Command, GameEvent, GameState } from '../src/engine/types';
 
 function by(s: GameState, id: string): GameState {
+  s = forPick(s, x => x.id === id);
   const c = choices(s).find(x => x.id === id);
   expect(c, `choice ${id} on ${s.phase}/${s.screen.name}: ${choices(s).map(x => x.id).join(' ')}`).toBeDefined();
   const r = step(s, c!.cmd);

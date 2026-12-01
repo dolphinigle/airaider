@@ -1,3 +1,4 @@
+import { forCmd } from './board';
 import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, hardGame, openBeds, openRooms } from './unlock-helpers';
 import { aiRequests, checkPreview, checkReply, choices, greetingOf, mercCardLine, newGame, rewardComment, step, type GameEvent, type GameState, type RunReq } from '../src/engine';
@@ -418,7 +419,7 @@ describe('D-1156 (D-1103 point 640): a merc\'s check comment follows its odds', 
   const planned = (seed: number) => {
     let s = newGame({ seed });
     const q = s.quest.board.find(x => x.nodes.some(n => n.kind === 'check'))!;
-    for (const cmd of [{ t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }] as const) s = step(s, cmd).state;
+    for (const cmd of [{ t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }] as const) s = step(forCmd(s, cmd), cmd).state;
     return { s, q };
   };
   /** the run's two requests as departure asks them (D-1191: one call; nothing at plan time) */

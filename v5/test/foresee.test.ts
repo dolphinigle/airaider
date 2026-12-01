@@ -1,5 +1,6 @@
 // D-0599: quest dialogue reacts to what happened. The run is foreseen at departure on a copy (the real state untouched), the
 // departure call is given the facts, the stage and the Reward screen say the lines for what really happened, stock lines without the AI.
+import { forCmd } from './board';
 import { describe, expect, it } from 'vitest';
 import { hardGame } from './unlock-helpers';
 import { aiRequests, newGame, rewardComment, step, type GameEvent, type GameState, type NodeFacts, type RunReq } from '../src/engine';
@@ -17,7 +18,7 @@ function depart(seed: number, qi = 0, size: 1 | 2 | 3 = 3, up = 0): GameState {
   const q = s.quest.board[qi]!;
   q.size = size; q.level += up;
   for (const n of q.nodes) if (n.kind === 'fight') delete n.line; // E-0387: the foes re-dealt (makeFoes' seeded line) for this squad and level
-  for (const cmd of [{ t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as const) s = step(s, cmd).state;
+  for (const cmd of [{ t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as const) s = step(forCmd(s, cmd), cmd).state;
   if (!s.quest.run) throw new Error(`seed ${seed}: no run`);
   return s;
 }

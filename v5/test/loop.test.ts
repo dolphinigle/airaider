@@ -2,6 +2,7 @@
 // path"; L8 base.test B2/B3; L9 base.test B14, P20; L11 base.test B22/B25; L12, L13, L18, L22 roster.test M1–M4; L17 roster.test
 // M21; L19, L20 engine.test "new game", base.test B21; L21 base.test B8/P2; L25 base.test P26/B32, roster.test, engine.test
 // "every listed choice"; L26 the Stock screen (cli/screens/base.ts) and End week's SHORT line (playtest.test r5).
+import { forCmd, forPick } from './board';
 import { traitMoraleOf } from '../src/engine/base/week';
 import { unmetPenaltyOf } from '../src/engine/base/week';
 import { describe, expect, it } from 'vitest';
@@ -13,6 +14,7 @@ import type { Command, GameEvent, GameState } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
 
 function by(s: GameState, id: string): GameState {
+  s = forPick(s, x => x.id === id);
   const c = choices(s).find(x => x.id === id);
   expect(c, `choice ${id} on ${s.phase}/${s.screen.name}: ${choices(s).map(x => x.id).join(' ')}`).toBeDefined();
   const r = step(s, c!.cmd);
@@ -20,7 +22,7 @@ function by(s: GameState, id: string): GameState {
   return r.state;
 }
 const send = (s: GameState, cmd: Command): GameState => {
-  const r = step(s, cmd);
+  const r = step(forCmd(s, cmd), cmd);
   expect(r.events.filter(e => e.t === 'error')).toEqual([]);
   return r.state;
 };

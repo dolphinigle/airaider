@@ -1,0 +1,118 @@
+// The hold's life (D-1200, D-1205; the E-0426 round 10 mock): all flavour, no clock. Workers stand at their posts in the work pose;
+// idle mercs lounge in a Morale room picked for the week (the Dormitory: the rest pose, elsewhere the leisure pose); the quest squad
+// stands in the War Room under a ⚔. A merc moved to another room walks there along the walking lines (F-32) and the stairs; every
+// 20-40 s one worker walks out for a break (a Morale room) or to admire a Prestige room, and back. The pure parts are here (who stands
+// where, the path, the picks) with the one RAF loop and the End week registry; Life.tsx draws them. Thralls draw no sprite (plan Q8).
+
+import { useEffect, useRef } from 'react';
+import type { GameState } from '../../engine/types';
+import { awayIds, slotOf, type Cell } from '../../engine/index';
+import { BUILDINGS } from '../../engine/data';
+
+export type Pt = [number, number];
+export type Pose = 'work' | 'rest' | 'leisure' | 'idle';
+/** One merc drawn in a room: the room's first cell, its pose, and its place among the room's bodies (i of n). */
+export interface Body { id: string; room: string; cell: Cell; pose: Pose; i: number; n: number; away: boolean }
+
+export const SPEED = 80;                           // walkers, world units a second
+export const BREAK = { min: 20, max: 40, stay: 4 }; // seconds between breaks, and away on one
+
+const isMorale = (name: string): boolean => BUILDINGS[name]?.category === 'Morale';
+const isPrestige = (name: string): boolean => BUILDINGS[name]?.category === 'Prestige';
+const WAR_ROOM = 'War Room', DORM = 'Dormitory';
+
+/** A post's x in its room (0..1): one in the middle, more spread over .22-.78. */
+export const postX = (i: number, n: number): number => (n <= 1 ? 0.5 : 0.22 + (0.56 * i) / (n - 1));
+
+/** A small stable hash (FNV-1a) of a string. */
+const hash = (t: string): number => { let h = 2166136261; for (let i = 0; i < t.length; i++) h = Math.imul(h ^ t.charCodeAt(i), 16777619); return h >>> 0; };
+/** The Morale room an idle merc lounges in this week (stable within the week; undefined: none built). */
+export const loungeOf = (rooms: string[], week: number, id: string): string | undefined => (rooms.length ? rooms[hash(`${week}:${id}`) % rooms.length] : undefined);
+
+/** Mercs a Dormitory drop sent to rest, for the rest of the week (the session's; the Jobs layer's drop writes it, plan Q5). */
+const resting = new Map<string, number>();
+export const restInDorm = (id: string, week: number): void => { resting.set(id, week); };
+
+/** Where every merc stands now: workers in their building, the squad (and loans) in the War Room, the idle in their week's lounge. */
+export function lifeOf(s: GameState): Body[] {
+  const built = (n: string): boolean => !!s.base.buildings[n] && slotOf(s, n).length > 0;
+  const away = new Set(awayIds(s)), job = new Map<string, string>();
+  for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) for (const id of j.workers) if (!job.has(id)) job.set(id, b.name);
+  const lounges = Object.keys(s.base.buildings).filter(n => isMorale(n) && built(n)).sort();
+  const at: { id: string; room: string; pose: Pose; away: boolean; rank: number }[] = [];
+  for (const m of s.roster.mercs) {
+    const w = job.get(m.id);
+    if (away.has(m.id)) { if (built(WAR_ROOM)) at.push({ id: m.id, room: WAR_ROOM, pose: 'idle', away: true, rank: 2 }); continue; }
+    if (w && built(w)) { at.push({ id: m.id, room: w, pose: 'work', away: false, rank: 0 }); continue; }
+    const room = resting.get(m.id) === s.week && built(DORM) ? DORM : loungeOf(lounges, s.week, m.id);
+    if (room) at.push({ id: m.id, room, pose: room === DORM ? 'rest' : 'leisure', away: false, rank: 1 });
+  }
+  const out: Body[] = [];
+  for (const room of new Set(at.map(x => x.room))) {
+    const here = at.filter(x => x.room === room).sort((a, b) => a.rank - b.rank); // workers first, then the idle, then the squad
+    here.forEach((x, i) => out.push({ id: x.id, room, cell: slotOf(s, room)[0]!, pose: x.pose, i, n: here.length, away: x.away }));
+  }
+  return out;
+}
+
+/** A stair flight's foot and head: its bottom step on the lower walking line, its top tread on the upper (left foot, right head). */
+export interface Flight { bot: Pt; top: Pt }
+/** A walk: its points, the floor each stands on, and for each leg the flight it climbs (its lower floor; null on a walkway). */
+export interface Path { pts: Pt[]; floors: number[]; stair: (number | null)[]; len: number }
+
+/** The way from one floor's spot to another's along the walking lines and the flights (null: a floor change with no flight). */
+export function pathTo(walk: (floor: number) => number, flights: Record<number, Flight>, a: { floor: number; x: number }, b: { floor: number; x: number }): Path | null {
+  const pts: Pt[] = [[a.x, walk(a.floor)]], floors = [a.floor], stair: (number | null)[] = [];
+  for (let f = a.floor; f !== b.floor;) {
+    const up = b.floor > f, lower = up ? f : f - 1, fl = flights[lower];
+    if (!fl) return null;
+    const [from, to] = up ? [fl.bot, fl.top] : [fl.top, fl.bot];
+    pts.push(from); floors.push(f); stair.push(null);
+    f += up ? 1 : -1;
+    pts.push(to); floors.push(f); stair.push(lower);
+  }
+  pts.push([b.x, walk(b.floor)]); floors.push(b.floor); stair.push(null);
+  let len = 0;
+  for (let i = 1; i < pts.length; i++) len += Math.hypot(pts[i]![0] - pts[i - 1]![0], pts[i]![1] - pts[i - 1]![1]);
+  return { pts, floors, stair, len };
+}
+
+/** Where a walk is after `d` units: the point, the facing, the flight underfoot (null: a walkway), the floor, done at the end. */
+export function along(p: Path, d: number): { at: Pt; dir: 1 | -1; stair: number | null; floor: number; done: boolean } {
+  for (let i = 1; i < p.pts.length; i++) {
+    const [x0, y0] = p.pts[i - 1]!, [x1, y1] = p.pts[i]!, l = Math.hypot(x1 - x0, y1 - y0);
+    if (d <= l) { const f = l ? d / l : 1; return { at: [x0 + (x1 - x0) * f, y0 + (y1 - y0) * f], dir: x1 >= x0 ? 1 : -1, stair: p.stair[i - 1]!, floor: p.stair[i - 1] != null ? p.floors[i]! : p.floors[i - 1]!, done: false }; }
+    d -= l;
+  }
+  return { at: p.pts.at(-1)!, dir: 1, stair: null, floor: p.floors.at(-1)!, done: true };
+}
+
+/** A break's pick: a random worker at its post (not away, not already walking) and a Morale or Prestige room other than its own. */
+export function pickBreak(bodies: Body[], busy: ReadonlySet<string>, rooms: string[], rnd: () => number): { id: string; to: string } | null {
+  const pool = bodies.filter(b => b.pose === 'work' && !b.away && !busy.has(b.id));
+  if (!pool.length) return null;
+  const m = pool[Math.floor(rnd() * pool.length)]!, to = rooms.filter(r => r !== m.room && (isMorale(r) || isPrestige(r)));
+  return to.length ? { id: m.id, to: to[Math.floor(rnd() * to.length)]! } : null;
+}
+
+/** The mercs walking now (WP4's "on the way" refusal reads it). Life.tsx keeps it. */
+export const walking = new Set<string>();
+
+/** The one RAF loop: `tick(now)` every frame while `on`. */
+export function useLoop(tick: (now: number) => void, on: boolean): void {
+  const cb = useRef(tick); cb.current = tick;
+  useEffect(() => {
+    if (!on) return;
+    let id = 0;
+    const f = (now: number): void => { cb.current(now); id = requestAnimationFrame(f); };
+    id = requestAnimationFrame(f);
+    return () => cancelAnimationFrame(id);
+  }, [on]);
+}
+
+// D-1200: the week's end plays on the hold before the week turns. A shown hold registers its beats; App.tsx awaits them all after
+// End week is confirmed and before the step (nothing registered, or reduced motion: no wait). Cosmetic only, as raised.ts.
+type Beats = () => Promise<void>;
+const beats = new Set<Beats>();
+export function onEndWeek(b: Beats): () => void { beats.add(b); return () => { beats.delete(b); }; }
+export const beforeEndWeek = (): Promise<void> => Promise.all([...beats].map(b => b().catch(() => undefined))).then(() => undefined);

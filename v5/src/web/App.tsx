@@ -12,6 +12,7 @@ import { ResourcePanel, TopBar, StartScreen, stepToasts } from './shell';
 import { ToastLayer } from './kit';
 import { Board } from './screens/Board';
 import { Hold, type HoldView } from './hold/Hold';
+import { beforeEndWeek } from './hold/life';
 import { Run } from './screens/Run';
 import { Reward } from './screens/Reward';
 import { Report } from './screens/Report';
@@ -170,7 +171,14 @@ export function App() {
     else sendNow(c);
   }, [sendNow, continueNow]);
   const closeAsk = useCallback(() => setAsking(null), []);
-  const confirmEnd = useCallback(() => { const a = asking; setAsking(null); if (a) sendNow(a); }, [asking, sendNow]);
+  // D-1200: the hold's week-end beats (goods to the stock, Morale, level-ups) play first, then the week turns; a second confirm waits
+  const ending = useRef(false);
+  const confirmEnd = useCallback(() => {
+    const a = asking; setAsking(null);
+    if (!a || ending.current) return;
+    ending.current = true;
+    void beforeEndWeek().then(() => { ending.current = false; sendNow(a); });
+  }, [asking, sendNow]);
 
   const closePull = useCallback(() => setPull(null), []);
   // D-0547: the week the event card was put away for (the shell's own state, not the save: a reload shows it again)

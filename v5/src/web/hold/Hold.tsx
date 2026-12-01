@@ -21,6 +21,8 @@ import { Weather, skyOf } from './Backdrop';
 import { RoomFx } from './RoomFx';
 import { RaiseOverlay, useRaiseFxs, type RaiseFx } from './raise';
 import { BuildMarks, BuildTray, useBuild, type BuildWorld } from './BuildLayer';
+import { WEEK_END_MS, WeekEnd, beatsOf, useLife, type Beats } from './Life';
+import { onEndWeek } from './life';
 import './hold.css';
 import '../screens/inventory.css';
 
@@ -80,17 +82,21 @@ function Draw({ it, fx, hit }: { it: Item; fx?: RaiseFx; hit?: boolean }) {
 }
 
 /** The world's picture: the land, the weather, the rooms with their particles, then the parts in front (D-1205's order). Pure display. */
-const World = memo(function World({ items, ground, w, season, painted, fx, hits, sources }: {
+const World = memo(function World({ items, ground, w, season, painted, fx, hits, sources, posts, walkers }: {
   items: Item[]; ground: number; w: number; season: number; painted: boolean; fx: Record<string, RaiseFx>; hits: Set<string>; sources: ReturnType<typeof useHoldData>['particles'];
+  posts: ReactNode; walkers: ReactNode; // the life layer (Life.tsx): workers after the rooms, walkers after the stairs
 }) {
   const pano = items.filter(i => i.cls === 'pano'), rest = items.filter(i => i.cls !== 'pano');
-  const rooms = rest.filter(i => i.layer <= 1), front = rest.filter(i => i.layer > 1);
+  const rooms = rest.filter(i => i.layer <= 1), mid = rest.filter(i => i.layer > 1 && i.layer <= 6), front = rest.filter(i => i.layer > 6);
   const fxBoxes = painted ? [...pano, ...items.filter(i => i.cls === 'room')].flatMap(i => (i.src ? [{ key: i.key, rect: i.rect, src: i.src }] : [])) : [];
   return <>
     {pano.map(i => <Draw key={i.key} it={i} />)}
     {painted && <Weather season={season} w={w} ground={ground} />}
     {rooms.map(i => <Draw key={i.key} it={i} fx={i.name ? fx[i.name] : undefined} hit={!!i.name && hits.has(i.name)} />)}
     <RoomFx boxes={fxBoxes} sources={sources} />
+    {posts}
+    {mid.map(i => <Draw key={i.key} it={i} />)}
+    {walkers}
     {front.map(i => <Draw key={i.key} it={i} />)}
   </>;
 });
@@ -205,6 +211,9 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     return () => window.removeEventListener('keydown', key);
   });
   // drag to pan (past 4 px; the click that ends a drag is swallowed)
+  // the life layer (Life.tsx): painted only; breaks only on the Rooms layer at the full view
+  const worldEl = useRef<HTMLDivElement | null>(null);
+  const life = useLife({ s, fr, items, on: painted, breaks: v.layer === 'rooms' && !cam.fly && cam.k <= 1.001, root: worldEl });
   const drag = useRef<{ x: number; y: number; c: Cam; moved: boolean } | null>(null);
   const down = (e: RPointerEvent<HTMLDivElement>): void => {
     if (e.button !== 0 || (e.target as HTMLElement).closest('.hui, button')) return;
@@ -234,6 +243,16 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     const r = stage.current?.getBoundingClientRect(), S = p.S || 1;
     return r ? { x: (cx - r.left - p.tx) / S, y: (cy - r.top - p.ty) / S, inside: cx >= r.left && cx <= r.right && cy >= r.top && cy <= r.bottom } : { x: 0, y: 0, inside: false };
   } };
+  // D-1200: the week's end plays here, between End week's confirm and the step (App awaits it; reduced motion: none)
+  const [beats, setBeats] = useState<Beats | null>(null);
+  const beatsNow = useRef<() => Beats>(() => ({ goods: [], morale: [], levels: [] }));
+  beatsNow.current = () => beatsOf(s, cs, fr, life.bodies, (wx, wy) => { const r = stage.current?.getBoundingClientRect(); return r ? [r.left + p.tx + wx * p.S, r.top + p.ty + wy * p.S] : [0, 0]; });
+  useEffect(() => onEndWeek(async () => {
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+    setBeats(beatsNow.current());
+    await new Promise(r => setTimeout(r, WEEK_END_MS));
+    setBeats(null);
+  }), []);
   const par = Math.max(-fr.w * 0.05, Math.min(fr.w * 0.05, ((size.w / 2 - p.tx) / (p.S || 1) - fr.w / 2) * 0.3));
   const flown = cam.fly ? s.base.buildings[cam.fly] : undefined;
   const [menu, setMenu] = useState<{ at?: Cell } | null>(null); // the build menu, for an open slot ("+ Build here") or the first that fits
@@ -252,10 +271,11 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   return (
     <section className="screen hold" data-testid="hold" data-art={v.art} data-lab={v.labels} data-layer={v.layer} data-fg={v.fg} data-zoom={cam.fly ? 'room' : cam.k > 1.001 ? 'in' : undefined}>
       <div className="hstage" ref={stage} style={{ background: skyOf(season) }} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} onClick={click}>
-        <div className={`hworld${cam.anim ? ' anim' : ''}`} data-testid="hold-world"
+        <div className={`hworld${cam.anim ? ' anim' : ''}`} data-testid="hold-world" ref={worldEl}
           style={{ width: fr.w, height: fr.h, transform: `translate(${p.tx}px, ${p.ty}px) scale(${p.S})`, ['--s' as string]: p.S || 1, ['--inv' as string]: 1 / (p.S || 1), ['--par' as string]: `${par}px` }}>
-          <World items={items} ground={groundLine(fr)} w={fr.w} season={season} painted={painted} fx={fx} hits={hits} sources={data.particles} />
+          <World items={items} ground={groundLine(fr)} w={fr.w} season={season} painted={painted} fx={fx} hits={hits} sources={data.particles} posts={life.posts} walkers={life.walkers} />
           {rooms.map(it => <RoomLabel key={it.key} s={s} cs={cs} send={send} it={it} chibi={!painted} fx={it.name ? fx[it.name] : undefined} />)}
+          {beats && <WeekEnd b={beats} />}
           {building && <BuildMarks s={s} cs={cs} send={send} fr={fr} items={items} drag={bm.drag} names={v.labels === 'all'} onHere={at => setMenu({ at })} />}
         </div>
         <nav className="hdoors hui" data-testid="doors" aria-label="Doors">

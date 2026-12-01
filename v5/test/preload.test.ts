@@ -1,5 +1,6 @@
 // D-0720, D-0721 (design/preload.md): next week is prepared at the End week click and adopted on leaving the report; game facts
 // freeze when a thing is shown; a ticket's recruit exists before the reveal. AI off throughout (fake replies only).
+import { forCmd } from './board';
 import { describe, expect, it } from 'vitest';
 import { P, aiRequests, choices, estimateQuest, newGame, shownSquad, step } from '../src/engine/index';
 import type { Command, GameState, QuestReq, RecruitReq, Ticket } from '../src/engine/types';
@@ -7,7 +8,7 @@ import { newTicket, prepareUnit } from '../src/engine/roster';
 import { clone } from '../src/engine/util';
 import { questDrops } from '../src/engine/quest/board';
 
-const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cmds) { const r = step(s, c); if (r.events.some(e => e.t === 'error')) throw new Error(JSON.stringify(r.events)); s = r.state; } return s; };
+const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cmds) { const r = step(forCmd(s, c), c); if (r.events.some(e => e.t === 'error')) throw new Error(JSON.stringify(r.events)); s = r.state; } return s; };
 /** a new game whose first End week sends board quest `qi` with a filled squad (the run not played yet) */
 const depart = (seed: number, qi = 1): GameState => { const s = newGame({ seed }); return go(s, { t: 'selectQuest', quest: s.quest.board[qi]!.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }); };
 /** a new game whose first week ends with no quest (straight to the report) */

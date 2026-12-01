@@ -95,7 +95,7 @@ const settled = (s: GameState, print = true): Promise<GameState> => settleAi(s, 
 async function autoWeeks(s: GameState, weeks: number, quiet: boolean): Promise<GameState> {
   const end = s.week + weeks;
   let picks = 0, guard = 0;
-  while (s.week < end || s.phase !== 'plan' || s.screen.name !== 'board') {
+  while (s.week < end || s.phase !== 'plan' || s.screen.name !== 'base') { // D-1199: a week opens on the hold
     const c = autoPick(s, choices(s));
     if (!c) { console.log(`! STUCK: no choice at week ${s.week} ${s.phase}/${s.screen.name}`); break; }
     if (++guard > P.week.maxStepsPerWeek) { console.log(`! STUCK: week ${s.week} did not end after ${guard - 1} picks (${s.phase}/${s.screen.name})`); break; }

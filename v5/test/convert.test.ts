@@ -209,6 +209,7 @@ describe('D-1188: the auto-player', () => {
   it('starts a conversion on the Pit\'s Intimidation Trainer and keeps that Trainer home through the week', () => {
     const { s, t, c } = pit(2, 8);
     s.screen = { name: 'base' };
+    s.quest.board = []; // D-1199: this week's quest settled (none), as the base screen stood before the hold opened the week
     t.battle = []; // a home hand, not a fighter the quest needs
     s.base.buildings['Torture Chamber'] = makeBuilding('Torture Chamber');
     s.base.buildings['Torture Chamber']!.jobs[0]!.slots = 1; // a Thrall master place (Control before the first thrall)

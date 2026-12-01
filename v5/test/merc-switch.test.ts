@@ -1,11 +1,13 @@
 // D-0601: the merc card lists the other units (the roster's ids) and ◀ ▶ through them; back still returns to where the card was
 // first opened from.
+import { forPick, toBoard } from './board';
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, step } from '../src/engine';
 import { mercRing } from '../src/engine/week';
 import type { GameState } from '../src/engine/types';
 
 function by(s: GameState, id: string): GameState {
+  s = forPick(s, x => x.id === id);
   const c = choices(s).find(x => x.id === id);
   expect(c, `choice ${id} on ${s.phase}/${s.screen.name}: ${choices(s).map(x => x.id).join(' ')}`).toBeDefined();
   const r = step(s, c!.cmd);
@@ -15,7 +17,7 @@ function by(s: GameState, id: string): GameState {
 
 describe('D-0601 merc card switcher', () => {
   it('lists the other mercs, steps with mnext and mprev, and back returns to the first screen', () => {
-    let s = newGame({ seed: 7 });
+    let s = toBoard(newGame({ seed: 7 })); // the card opened from the quest board
     expect(s.roster.mercs.length).toBeGreaterThan(2);
     const start = s.screen.name;
     s = by(s, 'm1');
@@ -36,8 +38,7 @@ describe('D-0601 merc card switcher', () => {
   });
 
   it('opened from the roster, merc to merc keeps the roster\'s way back', () => {
-    let s = newGame({ seed: 7 });
-    if (s.screen.name === 'board') s = by(s, 'roster');
+    let s = by(newGame({ seed: 7 }), 'roster');
     const from = s.screen.from;
     s = by(s, 'm2');
     s = by(s, 'm1');

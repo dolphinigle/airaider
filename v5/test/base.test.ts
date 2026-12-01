@@ -1,4 +1,5 @@
 // The base system against the Build checklists of docs/design/base.md (B#) and prestige.md (P#).
+import { toBoard } from './board';
 import balanceJson from '../src/engine/data/balance.json';
 import { describe, expect, it } from 'vitest';
 import { unmetPenaltyOf } from '../src/engine/base/week';
@@ -897,7 +898,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(s.base.prestige.sources['Guild Hall']!).toBeGreaterThan(before);
   });
   it('P26, D-1192: the build menu opens each building\'s own upgrade screen, and that screen its card', () => {
-    let s = newGame({ seed: 4 });
+    let s = toBoard(newGame({ seed: 4 }));
     s = step(s, choices(s).find(c => c.id === 'skip')!.cmd).state;
     s = step(s, choices(s).find(c => c.cmd.t === 'build' && c.cmd.building === 'Library')!.cmd).state; // the Library
     s.base.prestige.held = 40; // D-0363: a standing base holds no Prestige; the tree's buys need a held level
@@ -913,7 +914,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(choices(s).some(c => c.cmd.t === 'buy')).toBe(true);
   });
   it('P26 / B32: the base screens play as text: every listed base choice steps without an error', () => {
-    let s = newGame({ seed: 4 });
+    let s = toBoard(newGame({ seed: 4 }));
     s = step(s, choices(s).find(c => c.id === 'skip')!.cmd).state;
     expect(s.screen.name).toBe('base');
     s.gold = 5000; s.stock.wood = 500;
