@@ -1,0 +1,194 @@
+// E-0428 (D-1103 point 833): the hold's art as prompt templates, one per art type, filled from scenario and building data, drawn at
+// final quality (high). Every type shares one STYLE line; every call after the room sheets also gets a finished room picture as a style
+// reference (images/edits), so all types read as one game.
+//   node art.mjs <job> [--dry]          jobs: room-<building> open chibi-<building> decor stairs pano
+//   node art.mjs --all-dry              print every rendered prompt (for the zero-context read)
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const here = path.dirname(fileURLToPath(import.meta.url));
+const MODEL = 'gpt-image-2.5-sunburst', QUALITY = process.env.QUALITY || 'high';
+
+// ---------- shared lines (every art type) ----------
+const STYLE = 'Style: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.';
+const STYLE_REF = 'The attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.';
+const FLOOR = 'In every panel the walking ground fills the whole bottom quarter, from three quarters of the way down to the very bottom edge and from the left edge to the right edge: one flat, unbroken floor, solid everywhere; only its wide, flat top shows, running on past the bottom edge toward the viewer; every piece of furniture stands with its feet on the three-quarter line, and nothing stands in the bottom quarter.';
+const INSIDE = 'Each panel is filled edge to edge by the room\'s inside: no outer walls, no ground or sky around the room. The panels are unlabelled.';
+// round 1: asked for a transparent window sky at quality high, the model painted a fake checkerboard (Dormitory) or white (Kitchen); a flat sky colour is keyable
+const WINDOW_SKY = 'Windows: every window shows only a flat, plain pale-blue daytime sky, one even colour with no clouds, scenery or pattern.';
+const TRANSPARENT = 'Background: fully transparent everywhere around the objects.';
+
+// ---------- scenario data ----------
+const MERC = {
+  owner: 'a mercenary company',
+  ladder: {
+    above: [
+      'Tier 1, a makeshift start: walls of rough grey logs chinked with mud, a sagging canvas ceiling, a bare earth floor, dim cool daylight through two small windows with their shutters open, patched sacking; the three pieces cobbled together from scraps.',
+      'Tier 2, a proper timber hall: honey-coloured planed wood frames with whitewashed plaster between them, a warm plank floor, red brick footings, bright warm daylight; the three pieces sturdy and new.',
+      'Tier 3, a stone keep: cool blue-grey dressed stone walls with round arches, a grey flagstone floor, black iron fittings and hanging iron lamps, the company\'s plain banners with a simple shield shape.',
+      'Tier 4, a fine manor: dark polished wood panelling, a deep red patterned rug, brass lamps glowing amber, gold trim, rich hangings.',
+      'Tier 5, a royal palace: gleaming white-and-gold marble, its two windows tall and arched, ivory and gold trim, crystal chandeliers, the three pieces gilded and carved.',
+      'Tier 6, legendary and enchanted: dark green-black marble inlaid with softly glowing pale-blue runes, polished silver fittings, small floating lights, the three pieces at their most magnificent.',
+    ],
+    below: [
+      'Tier 1, a rough cellar: bare brown rock walls held up by rough timber props, a floor of rough dark planks laid level on the dirt, two hanging lanterns, patched sacking; the three pieces cobbled together from scraps.',
+      'Tier 2, a bright cellar: smooth whitewashed plaster walls between honey-coloured timber posts and beams, a floor of pale cream stone flags, many bright warm oil lamps so the whole room glows; the three pieces sturdy and new.',
+      'Tier 3, a stone vault: cool blue-grey dressed stone with round vaulted arches, a grey flagstone floor, black iron fittings and iron lamps, the company\'s plain banners with a simple shield shape.',
+      'Tier 4, a fine undercroft: dark polished wood panelling under carved stone vaults, a deep red patterned rug, brass lamps glowing amber, gold trim.',
+      'Tier 5, a palace vault: gleaming white-and-gold marble vaults, ivory and gold trim, crystal chandeliers, the three pieces gilded and carved.',
+      'Tier 6, legendary and enchanted: dark green-black marble inlaid with softly glowing pale-blue runes, polished silver fittings, small floating lights, the three pieces at their most magnificent.',
+    ],
+  },
+  // the icon tiers, short, in step with the ladder
+  icons: { above: ['tier 1: rough grey logs with mud chinking, scrap wood', 'tier 2: honey wood frames and whitewash, a plank floor'], below: ['tier 1: bare brown rock, rough timber props, scraps', 'tier 2: whitewash between honey timber posts, a cream stone floor'] },
+  iconsUp: [ 'tier 3: blue-grey stone and iron', 'tier 4: dark wood panelling, a rich rug, gold trim', 'tier 5: white-and-gold marble, a chandelier', 'tier 6: dark marble with glowing blue runes and floating lights'],
+  open: {
+    above: 'a new timber foundation, built but still empty: a level floor of fresh pale planks, only its flat top showing, a bare frame of new posts and beams marking the room\'s walls and roof line with nothing between them, a few stacked spare planks, a coil of rope and a wooden ladder leaning on a post; no furniture and no walls, so the frame stands open, and behind it there is nothing at all: no landscape, no horizon, no ground',
+    below: 'a freshly dug room, still empty: rough-hewn brown rock walls and ceiling, three rough timber props holding the ceiling, a level packed-earth floor, one lantern hanging from a prop, a pickaxe and a shovel leaning on the left prop and a small heap of loose stones; no furniture at all',
+  },
+  stairs: { above: 'rough weathered wooden steps on one wooden stringer, a pole handrail on wooden posts', below: 'dressed grey stone steps on a thin sloping stone slab with empty space below it, a black iron handrail' },
+  region: {
+    land: 'a green temperate valley: rolling hills, a pine and oak forest, a small farming village of a dozen houses with chimneys and a stone bridge over a river, a lake in the middle distance, and blue snow-capped mountains on the horizon',
+    seasons: [
+      'Spring: fresh light green grass, blossoming trees in pink and white, the river full and bright.',
+      'Summer: deep green fields and forest, golden wheat fields near the village, the strongest colours.',
+      'Autumn: orange, red and gold trees, brown harvested fields, haystacks by the village.',
+      'Winter: everything under clean white snow, dark green pines dusted white, the river and lake frozen pale blue.',
+    ],
+  },
+};
+
+// ---------- building data (the room's three pieces, the signature's shape named, its cloth colour) ----------
+const B = {
+  kitchen: { place: 'above', name: 'the Kitchen, where the company\'s cooks make its meals', short: 'the Kitchen', left: 'a long work table with a chopping board', centre: 'an arched hearth with a big cauldron hanging over the fire, the same arch shape in every tier', right: 'a tall pantry shelf of jars and sacks', icon: 'an arched hearth with a big cauldron over the fire', cloth: 'warm orange', clothOn: 'curtains, aprons and sack covers' },
+  dormitory: { place: 'above', name: 'the Dormitory, where four of the company\'s mercenaries sleep', short: 'the Dormitory', left: 'a two-high bunk bed', centre: 'a big wardrobe with a round-topped mirror, the same round top in every tier', right: 'a second two-high bunk bed, the same as the first', icon: 'one big two-high bunk bed with soft blue blankets, the wardrobe small beside it', cloth: 'soft blue', clothOn: 'blankets, curtains and cushions', extra: 'Exactly four beds in every tier: the two bunk beds, two beds each, made up with the same soft blue blankets in every tier. The mirror shows only a pale silvery sheen, no reflection.' },
+  smithy: { place: 'below', name: 'the Smithy, where the company\'s smith forges weapons and armour', short: 'the Smithy', left: 'a water quench barrel and a tool rack', centre: 'a round-mouthed forge with a hood above it and the anvil in front, the same hooded round shape in every tier', right: 'a rack of swords and shields', icon: 'a round-mouthed hooded forge with an anvil in front', cloth: 'deep red', clothOn: 'aprons, banners and the bellows\' leather' },
+};
+const WHERE = { above: 'This room stands above ground: two windows high on its back wall, one each side of the centre piece, in the same places in every tier, show the sky.', below: 'This room is dug below ground: no windows, lit by its own fire and lamps.' };
+
+// ---------- decorations: the catalogue grows by data; one sheet draws twelve ----------
+const DECOR = [
+  'a gilded trophy cup on a dark wooden plinth', 'a mounted dragon skull on a carved wooden stand', 'a marble bust of a bearded hero on a column',
+  'a tall potted palm in a blue glazed pot', 'a weapon rack holding a greatsword, a halberd and a round shield', 'a stone fountain basin with a lion head spout, its water drawn as solid stylised blue',
+  'a brass telescope on a wooden tripod', 'a stuffed bear standing on its hind legs on a log base', 'a big world globe on a brass stand',
+  'a lit iron candelabra as tall as a man', 'a domed brass cage on a tall stand with a live bright red parrot inside', 'a captured enemy war banner, torn and black with a plain white skull shape, on a pole stand',
+];
+
+// ---------- templates ----------
+const grid = (n) => n === 6
+  ? 'Layout: a grid of six equal panels, two across and three down, each panel a wide 16:9 rectangle, with thin dark gutters between them. Reading order: top row tiers 1 and 2, middle row tiers 3 and 4, bottom row tiers 5 and 6.'
+  : 'Layout: two equal panels stacked one above the other, each a wide 16:9 rectangle, with a thin dark gutter between them.';
+const STEP = 'Each tier is plainly a step up from the one before: a different wall material, a different floor and a different light, so no two neighbouring tiers could be mistaken for each other.';
+
+export const T = {
+  room: (s, b) => [
+    `Use: six close-up room views of one room of ${s.owner}'s hold in a 2D side-view fantasy game, the same room at its six upgrade tiers, each tier clearly richer than the one before; each is shown full screen when the player opens the room, and the game's characters walk and fight across it like actors on a stage.`,
+    grid(6),
+    'View: every panel is a wide cutaway of the room seen by a viewer standing on its floor, looking straight ahead across it at the back wall. Rich detail on every surface.',
+    `Subject: ${b.name}. No people or animals.`,
+    WHERE[b.place],
+    `The same room in all six panels, with the same pieces in the same places at the same size: on the left ${b.left}; in the centre ${b.centre}; on the right ${b.right}. Walls, floor and trim follow the tier; the room's own cloth (${b.clothOn}) is ${b.cloth} in every tier.${b.extra ? ' ' + b.extra : ''}`,
+    FLOOR, INSIDE, STEP, ...s.ladder[b.place], STYLE, ...(b.place === 'above' ? [WINDOW_SKY] : []),
+  ].join('\n'),
+
+  open: (s) => [
+    `Use: the two pictures of an open, empty room slot in ${s.owner}'s hold in a 2D side-view fantasy base-building game. The player has paid to open the slot but has not put a building in it yet; it is shown at the same size as the finished rooms.`,
+    STYLE_REF, grid(2),
+    'View: each panel is a wide view seen by a viewer standing on its floor, looking straight ahead. No people or animals. The panels are unlabelled.',
+    `Top panel, above ground: ${s.open.above}.`,
+    `Bottom panel, below ground: ${s.open.below}.`,
+    'In both panels the walking ground fills the whole bottom quarter, from three quarters of the way down to the very bottom edge and from the left edge to the right edge: one flat, unbroken floor, only its flat top showing; every object stands with its base on the three-quarter line.',
+    'Both panels are plainly unfinished and empty, ready for a building, yet tidy and inviting.',
+    STYLE, 'Sky: in the top panel, everywhere behind and around the open frame is fully transparent, with crisp edges and no haze; the frame, the floor and all the bottom panel are fully opaque.',
+  ].join('\n'),
+
+  chibi: (s, b) => [
+    `Use: six square chibi icons of one room of a fantasy base-building game, the same room at its six upgrade tiers, shown small on research, building and job buttons and behind the job cards; each must read as this room and its tier at a glance, even very small.`,
+    'The attached picture is this same room painted at its six tiers in two columns: its top row is tiers 1 and 2, its middle row tiers 3 and 4, its bottom row tiers 5 and 6. Make each icon the matching tier of that room, simplified, keeping its colours and materials.',
+    'Layout: six equal squares, three across and two down, each square filled edge to edge by its room, with even straight dark gutters between them; the icons are unlabelled. Reading order: top row tiers 1, 2, 3; bottom row tiers 4, 5, 6.',
+    'Every icon: the room seen from the front as a tiny cutaway, drawn as a cute toy-like miniature: chunky rounded shapes, thick dark outlines, flat bright colours with one soft shade, very few details. The room\'s signature piece is big, whole and centred, the same shape at every tier, the room\'s other pieces small at the square\'s left and right edges; behind it a short stretch of back wall; under it a flat floor band along the bottom edge.',
+    `The room: ${b.short}; its signature piece: ${b.icon}; its cloth ${b.cloth}. No people or animals.`,
+    ...[...s.icons[b.place], ...s.iconsUp].map((t, k) => `Icon ${k + 1}, ${t}.`),
+    'Style: cute chibi game icon art like a cosy mobile game, the same palette and outline colour as the attached picture, bold and readable at a small size. No text, letters or numbers anywhere.',
+  ].join('\n'),
+
+  decor: (s, list) => [
+    `Use: ${list.length} separate decorations that the player wins and places in the corridors of ${s.owner}'s hold in a 2D side-view fantasy management game, purely for looks; they are trophies and treasures the company shows off.`,
+    STYLE_REF,
+    `Layout: exactly ${list.length} separate objects in an even grid of four columns and ${Math.ceil(list.length / 4)} rows, each centred in its own equal cell, with clear empty space between them so none touch. Reading order: left to right, top row first.`,
+    'Every object: seen straight from the front at standing height, standing upright on its own base, with no shadow; all share one scale: the tallest (as tall as a person) fill their cell\'s height and everything else keeps its true size beside them, so a cup on its plinth is about half the cell; flames are solid shapes with no glow; no floor, no wall, no scenery around it. No people; animals only where named, and then as stuffed or caged trophies.',
+    ...list.map((d, i) => `Object ${i + 1}: ${d}.`),
+    STYLE, TRANSPARENT,
+  ].join('\n'),
+
+  stairs: (s) => [
+    'Use: two staircases that link the floors of a 2D side-view fantasy management game; the game\'s characters walk up and down them in front of the rooms.',
+    STYLE_REF,
+    'Layout: two separate staircases side by side, each centred in its own half of the picture, with clear empty space between them so they do not touch.',
+    'Each staircase: seen exactly from the side, one straight flight of about twelve steps rising from its bottom left to its top right at forty-five degrees, as wide as it is tall, centred in its half, with a handrail on posts along it; open underneath so the space below the flight shows through; no floor, no wall, no landing, no scenery.',
+    `Left staircase, for the upper floors: ${s.stairs.above}.`,
+    `Right staircase, for the cellar floors: ${s.stairs.below}.`,
+    STYLE, 'Background: fully transparent everywhere around and under the staircases.',
+  ].join('\n'),
+
+  pano: (s) => [
+    `Use: the distant landscape behind ${s.owner}'s hold in a 2D side-view fantasy base-building game. The game draws its own sky and everything in front, so this picture is only the far land on the horizon, seen from the side, with nothing in front of it.`,
+    STYLE_REF,
+    'Layout: four very wide horizontal strips stacked from top to bottom, each strip the full width of the picture and the same height, with thin transparent gaps between them. The same view in all four strips, the same hills, village, lake and mountains in the same places at the same size; only the season changes. From top to bottom: spring, summer, autumn, winter.',
+    `Subject: ${s.region.land}. No people or animals.`,
+    'In every strip the low hills fill the bottom two thirds and the land runs unbroken from the left edge to the right edge; its bottom edge is a straight, flat band of meadow or field (snow-covered in winter) across the whole width, with no river, road or water touching it; only the mountain peaks rise into the top third, and the highest peak stays clearly below the top of its strip.',
+    'Drawn exactly like the attached room: every hill, tree clump, house, field and mountain has a crisp dark outline and is filled with flat colour blocks and one cel-shade step, like the background of a modern anime mobile game; few, big, simple shapes, with trees as rounded clumps and the village as a handful of simple houses.',
+    'Depth: the near hills strongest in colour, the far mountains paler and bluer with thinner outlines, so the land sits calmly behind the rooms.',
+    ...s.region.seasons,
+    STYLE,
+    'Sky: everywhere above the land is fully transparent, with crisp edges along the hilltops and mountains and no haze; the land itself is fully opaque.',
+  ].join('\n'),
+};
+
+// ---------- jobs: template, size, transparency, style reference ----------
+const REF_STYLE = path.join(here, 'ref', 'style.png');            // a finished room panel (made by ref.py from the room sheets)
+const JOBS = {
+  'room-kitchen': { p: () => T.room(MERC, B.kitchen), size: '3072x2592' },
+  'room-dormitory': { p: () => T.room(MERC, B.dormitory), size: '3072x2592' },
+  'room-smithy': { p: () => T.room(MERC, B.smithy), size: '3072x2592' },
+  open: { p: () => T.open(MERC), size: '1536x1728', bg: 'transparent', ref: [REF_STYLE] },
+  'chibi-kitchen': { p: () => T.chibi(MERC, B.kitchen), size: '1536x1024', ref: [path.join(here, 'ref', 'room-kitchen.png')] },
+  'chibi-dormitory': { p: () => T.chibi(MERC, B.dormitory), size: '1536x1024', ref: [path.join(here, 'ref', 'room-dormitory.png')] },
+  'chibi-smithy': { p: () => T.chibi(MERC, B.smithy), size: '1536x1024', ref: [path.join(here, 'ref', 'room-smithy.png')] },
+  decor: { p: () => T.decor(MERC, DECOR), size: '1536x1024', bg: 'transparent', ref: [REF_STYLE] },
+  stairs: { p: () => T.stairs(MERC), size: '1536x1024', bg: 'transparent', ref: [REF_STYLE] },
+  pano: { p: () => T.pano(MERC), size: '3840x2048', bg: 'transparent', ref: [REF_STYLE] },
+};
+
+const arg = process.argv[2];
+if (arg === '--all-dry') { for (const [k, j] of Object.entries(JOBS)) console.log(`===== ${k} (${j.size}${j.bg ? ', transparent' : ''}${j.ref ? ', reference: ' + j.ref.map(f => path.basename(f)).join(', ') : ''})\n${j.p()}\n`); process.exit(0); }
+const job = JOBS[arg];
+if (!job) { console.error('jobs: ' + Object.keys(JOBS).join(' ')); process.exit(1); }
+const prompt = job.p();
+if (process.argv.includes('--dry')) { console.log(prompt); process.exit(0); }
+const KEY = process.env.OPENAI_API_KEY;
+if (!KEY) { console.error('No OPENAI_API_KEY'); process.exit(1); }
+for (const d of ['raw', 'prompts']) fs.mkdirSync(path.join(here, d), { recursive: true });
+fs.writeFileSync(path.join(here, 'prompts', `${arg}.txt`), prompt);
+const t0 = Date.now(); let r, j;
+try {
+  if (!job.ref) {
+    r = await fetch('https://api.openai.com/v1/images/generations', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + KEY },
+      body: JSON.stringify({ model: MODEL, prompt, size: job.size, quality: QUALITY, n: 1, output_format: 'png', ...(job.bg ? { background: job.bg } : {}) }) });
+  } else {
+    const fd = new FormData();
+    for (const [a, b] of Object.entries({ model: MODEL, prompt, size: job.size, quality: QUALITY, n: '1', output_format: 'png', ...(job.bg ? { background: job.bg } : {}) })) fd.append(a, b);
+    for (const f of job.ref) fd.append('image[]', new Blob([fs.readFileSync(f)], { type: 'image/png' }), path.basename(f));
+    r = await fetch('https://api.openai.com/v1/images/edits', { method: 'POST', headers: { Authorization: 'Bearer ' + KEY }, body: fd });
+  }
+  j = await r.json();
+} catch (e) { j = { error: { message: e.message } }; }
+const u = j?.usage, img = u?.input_tokens_details?.image_tokens || 0;
+const cost = u ? ((u.input_tokens - img) * 5 + img * 8 + u.output_tokens * 30) / 1e6 : 0;
+const rec = { at: new Date().toISOString(), job: arg, model: MODEL, size: job.size, quality: QUALITY, ref: !!job.ref, status: r?.status ?? null, in: u?.input_tokens ?? null, inImg: img, out: u?.output_tokens ?? null, cost: +cost.toFixed(5), ms: Date.now() - t0, ok: !!j?.data };
+if (!j?.data) rec.error = String(j?.error?.message ?? '').replace(/sk-[A-Za-z0-9_*.-]+/g, 'sk-…').slice(0, 300);
+const cf = path.join(here, 'cost.json'), log = fs.existsSync(cf) ? JSON.parse(fs.readFileSync(cf, 'utf8')) : [];
+log.push(rec); fs.writeFileSync(cf, JSON.stringify(log, null, 2));
+if (!j?.data) { console.error('FAIL', JSON.stringify(rec)); process.exit(1); }
+fs.writeFileSync(path.join(here, 'raw', `${arg}.png`), Buffer.from(j.data[0].b64_json, 'base64'));
+console.log('ok', arg, job.size, rec.in, rec.out, rec.cost, Math.round(rec.ms / 1000) + 's');

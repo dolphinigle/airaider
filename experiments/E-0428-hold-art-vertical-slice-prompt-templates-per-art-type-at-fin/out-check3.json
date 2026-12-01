@@ -1,0 +1,34 @@
+{
+ "blind": {
+  "A": 8,
+  "B": 4,
+  "C": 7,
+  "best": "A",
+  "calm_behind_buildings": {
+   "A": 4,
+   "B": 6,
+   "C": 5
+  },
+  "why": "A has clear dark outlines, cel-style flat blocks and a warm, saturated palette close to R. B is painterly with soft textures and no outlines. C is close in line work but more muted and less cel-shaded. A's village sits on busy trees and houses, while B's forest band is more uniform behind the buildings.",
+  "_key": {
+   "A": "r1",
+   "B": "e0426",
+   "C": "r2"
+  }
+ },
+ "pano_r2": {
+  "same_land_all_four": 9,
+  "seasons_read": [
+   10,
+   10,
+   10,
+   9
+  ],
+  "sky_cut_clean": 8,
+  "bottom_edge_flat_and_unbroken": 6,
+  "calm_enough_behind_buildings": 7,
+  "lineart_cel_style": 9,
+  "notes": "Same mountains, lake, bridge, church tower and village layout in all four strips. Spring, summer and autumn read clearly; winter reads well as snow. Sky is a flat uniform blue with clean silhouette edges. Bottom edges are mostly flat but the strips have a green or tan ground band that varies by season, and the winter strip shows a slightly uneven snow line. Behind the buildings the scene is busy with trees and bushes, so it is only moderately calm. Dark ink outlines and flat cel fills are consistent throughout."
+ },
+ "_cost": 0.0013
+}

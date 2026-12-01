@@ -1,0 +1,85 @@
+{
+ "spring-t2": {
+  "looks_like_one_game": 8,
+  "odd_one_out": "the globe and the sword-and-shield rack, which sit on the earth outside the rooms",
+  "layout_faults": [
+   "sword-and-shield rack at bottom left straddles the Smithy's left edge and sits on the dirt, not on a floor",
+   "globe at bottom right floats on the earth beside the Dug room, not on any floor",
+   "candelabra at the top-floor Dormitory's right edge overlaps the room boundary and runs into the floor line",
+   "bear on the empty Foundation stands below the floor line, into the corridor strip",
+   "palm pot in the ground-floor Dormitory extends slightly past the floor line into the corridor strip",
+   "roof strip covers only the top-floor Dormitory, leaving the Foundation without roof (reads as a gap, possibly intentional)"
+  ],
+  "stairs_connect_floors": true,
+  "decorations_stand_on_corridors": false,
+  "season_reads": 9,
+  "appeal": 8,
+  "notes": "Painted art is consistent and the spring palette (blossoms, petals, bright grass, blue sky) reads clearly. Most faults come from decorations placed on or past floor lines, and the outside-the-building items on the earth are the weakest part of the composition."
+ },
+ "winter-t4": {
+  "looks_like_one_game": 8,
+  "odd_one_out": "the Smithy weapon rack, which sits outside the room edge on the earth instead of on a floor",
+  "layout_faults": [
+   "Top-floor Dormitory roof and snow cap sit higher than the Foundation roof, so the top edges don't align",
+   "Top-floor candelabra extends below its room floor into the corridor strip",
+   "Smithy weapon rack hangs past the room's left edge and stands on the earth, not on a floor",
+   "Smithy trophy cup sits on the bottom corridor edge and overlaps the gray strip",
+   "Kitchen staircase top overlaps the corridor strip above the room",
+   "Dug room staircase railing top overlaps the corridor strip above",
+   "Palm pot base straddles the ground-floor floor line and the corridor strip"
+  ],
+  "stairs_connect_floors": true,
+  "decorations_stand_on_corridors": true,
+  "season_reads": 9,
+  "appeal": 8,
+  "notes": "Winter reads clearly through snow, bare trees, and the panorama. Painted rooms share a consistent warm palette and look like one game. Most faults are small anchoring issues where props and stairs cross corridor strips, plus the roof misalignment on the top floor."
+ },
+ "autumn-t1": {
+  "looks_like_one_game": 8,
+  "odd_one_out": "globe: it sits on bare earth with no base or shadow and reads more like a UI icon than a painted room object",
+  "layout_faults": [
+   "roof strip above the top floor covers only the left Dormitory column, so the Foundation's top edge is exposed and the roof is misaligned",
+   "candelabra base drops past the Dormitory floor into the corridor strip",
+   "palm pot sits on the ground-floor corridor edge and overlaps the strip below",
+   "trophy cup floats below the Smithy floor, overlapping the bottom corridor strip edge",
+   "weapon rack at bottom-left extends past the corridor strip into the earth with no clear floor contact",
+   "globe floats on the earth with no base",
+   "bear's plinth sits on the corridor edge rather than the room floor"
+  ],
+  "stairs_connect_floors": true,
+  "decorations_stand_on_corridors": false,
+  "season_reads": 9,
+  "appeal": 8,
+  "notes": "Strong autumn mood from the orange sky, falling leaves, and foliage. The painted rooms share one style and the code-drawn strips blend in. Main problems are decorations sitting on or below the corridor strips and a roof strip that covers only half the top row."
+ },
+ "summer-t5-hidden": {
+  "looks_like_one_game": 7,
+  "odd_one_out": "Top-right Foundation: its flat, cartoon-style timber frame doesn't match the painted rooms or the stone-textured dug room.",
+  "layout_faults": [
+   "Roof bar over the top-left Dormitory starts about 8px left of the building's left wall and sits about 15px higher than the Foundation roof beside it.",
+   "Dark vertical seam between the ground-floor Kitchen and Dormitory at x\u2248620 reads as a gap.",
+   "Thin dark stripe along the left edge of the top-left Dormitory frame."
+  ],
+  "stairs_connect_floors": false,
+  "decorations_stand_on_corridors": false,
+  "season_reads": 9,
+  "appeal": 7,
+  "notes": "Summer reads clearly from the blue sky, green hills and bright interiors. Painted rooms share a palette, but the open Foundation and dug room are less finished. Foreground is hidden, so no stairs or decorations are visible to check connections or footing."
+ },
+ "chibi-t3": {
+  "looks_like_one_game": 8,
+  "odd_one_out": "The painted staircases. Their diagonal perspective and dark iron railings don't match the flat, front-on room icons and the code-drawn corridor strips.",
+  "layout_faults": [
+   "Upper staircase overlaps the 'Kitchen' room label, cutting it to 'Kitch' and hiding the 'Tier III' subtitle.",
+   "Lower staircase overlaps the 'Dug room: open' label, cutting it off at 'open'.",
+   "Top roof tab (brown bar) spans only the left part of the building instead of the full width, so it floats misaligned above the top floor.",
+   "The top-floor timber foundation has no visible floor or ceiling connection to the room above, so its edges look unfinished."
+  ],
+  "stairs_connect_floors": true,
+  "decorations_stand_on_corridors": false,
+  "season_reads": 9,
+  "appeal": 8,
+  "notes": "Autumn reads clearly through orange foliage, the amber sky and the warm panorama. The chibi rooms are consistent and charming. The main issues are the stairs overlapping labels and the misaligned roof tab. No decorations are visible on the corridors in this shot, so this is a 'not shown' rather than a confirmed pass."
+ },
+ "_cost": 0.0074
+}

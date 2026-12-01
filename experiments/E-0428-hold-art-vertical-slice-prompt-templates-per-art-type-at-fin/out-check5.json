@@ -1,0 +1,43 @@
+{
+ "spring-t2": {
+  "layout_faults": [],
+  "looks_like_one_game": 9,
+  "notes": "Painted rooms share one palette, lighting and line style, and the sky, grass and earth read as one scene. Decorations sit on the corridor strips or grass, with no floating items, label overlaps, or bare-earth placement seen."
+ },
+ "chibi-t3": {
+  "layout_faults": [
+   "Kitchen: faded stairs overlap the 'Tier III' label",
+   "Dug room: faded stairs run past the room edge at the bottom-right"
+  ],
+  "looks_like_one_game": 8,
+  "notes": "Consistent stone-and-wood art style, palette and UI across all rooms and the scene, so it reads as one game. The only layout issues are the faded stairs crossing labels and room edges."
+ },
+ "page0": {
+  "readable": 9,
+  "faults": [
+   "Caption text under the six-tier room panels is very small and low contrast against the dark background",
+   "Tier IV and Tier V caption labels are partly cut off at the bottom edge of the viewport, so the section is clipped",
+   "Score or quality chips are not visible in this view, so their readability cannot be confirmed"
+  ],
+  "notes": "Art panels render cleanly with no broken images or empty boxes. Headings and body copy are legible. The main issues are the tiny muted captions and the clipped bottom row."
+ },
+ "page1": {
+  "readable": 8,
+  "faults": [
+   "small gray captions and score chips have low contrast on the dark background",
+   "top and bottom of the page are cut off mid-section, clipping the first row of chips and the Chibi icons heading",
+   "the empty foundation image's checkered transparency pattern may read as a placeholder rather than art"
+  ],
+  "notes": "Headings, tier labels, and most chips are legible. Images render correctly with no broken or overlapping elements. Main issues are small low-contrast text and the crop edges."
+ },
+ "page2": {
+  "readable": 8,
+  "faults": [
+   "Stairs section heading and image are cut off at the bottom of the screenshot",
+   "Score chips and small captions (e.g., 'Tier 1', 'Trophy cup') are very small and low-contrast against dark backgrounds",
+   "Decoration captions sit on a busy checkered background, reducing contrast"
+  ],
+  "notes": "Layout is clean with no overlapping text or broken images. Tiles, captions, and chips are well aligned. Main issues are tiny low-contrast labels and the cropped stairs section at the bottom."
+ },
+ "_cost": 0.0036
+}

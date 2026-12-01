@@ -1,0 +1,139 @@
+{
+ "room-dormitory": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 9,
+   "3-4": 9,
+   "4-5": 9,
+   "5-6": 8
+  },
+  "beds_counted_per_tier": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "windows": "T1: two small shuttered windows showing blue sky. T2: two small wooden-framed windows showing blue sky. T3: two tall gothic arched windows showing blue sky. T4: two rectangular windows with blue drapes showing blue sky. T5: two tall arched windows showing blue sky. T6: two tall arched windows showing blue sky.",
+  "floor_to_bottom": true,
+  "any_text_or_people": true,
+  "final_game_quality": 8,
+  "notes": "Consistent layout across tiers: two two-tier bunk frames flanking a central mirrored wardrobe, with 4 beds per tier. Each tier has a clearly different material and theme (log cabin, timber frame, stone castle, panelled wood, marble palace, glowing teal magic). T5 and T6 share nearly identical composition and window placement, so they are the least distinct pair. The yellow T1-T6 labels are the only text. No people are visible."
+ },
+ "open": {
+  "A_reads_as_empty_built_frame": 8,
+  "C_reads_as_empty_dug_room": 8,
+  "A_clearly_not_a_finished_room": 9,
+  "C_clearly_different_from_D": 9,
+  "same_art_style_as_B_D": 6,
+  "floor_to_bottom": [
+   true,
+   true
+  ],
+  "background_behind_A": "Transparent (magenta key color), so nothing shows: open air between the posts and beams, with no wall or sky.",
+  "notes": "A's timber frame, planks, ladder, and floor read as an unfinished foundation. C's stone walls and floor are clearly distinct from D's furnished forge, though the pickaxe, shovel, and lantern add some clutter to the empty read. A is flatter and lighter than the more painterly, detailed B and D."
+ },
+ "chibi-kitchen": {
+  "reads_as_kitchen": 9,
+  "same_room_across_tiers": 9,
+  "tiers_distinct": 8,
+  "weakest_step": "2 to 3: the change is mostly a wall color and stone swap, so it reads as lateral rather than an upgrade",
+  "cute": 7,
+  "clean_square_cuts": true,
+  "any_text": false,
+  "notes": "Shared layout (fireplace with cauldron, right shelf, left table, banner, windows) holds across all six tiers. Escalation runs rustic cabin, tavern, stone, red palace, gold-white hall, blue crystal magic. The yellow 1-6 numbers are sheet labels outside the icons, not text in the art."
+ },
+ "chibi-dormitory": {
+  "reads_as_dormitory": 9,
+  "same_room_across_tiers": 7,
+  "tiers_distinct": 9,
+  "weakest_step": "1 to 2: both are warm wood rooms with near-identical bunk beds and wardrobes, and only the wall and lighting change",
+  "cute": 7,
+  "clean_square_cuts": true,
+  "any_text": false,
+  "notes": "Consistent bunk-bed, wardrobe, and window layout across all six tiers. Palette and decor escalate clearly from log cabin to stone, ornate red, gold marble, and glowing blue. Yellow 1-6 numbers are sheet labels, not part of the icons. Tiers 1 and 2 need more separation at small button sizes."
+ },
+ "chibi-smithy": {
+  "reads_as_smithy": 10,
+  "same_room_across_tiers": 8,
+  "tiers_distinct": 9,
+  "weakest_step": "4 to 5: both have gold trim and red or gold accents, so the step is mostly a floor and wall swap",
+  "cute": 8,
+  "clean_square_cuts": true,
+  "any_text": true,
+  "notes": "Forge, anvil, chimney, barrel, and shield layout stay fixed while wall, floor, and magic motifs escalate from rustic wood to blue runic. The yellow tier numbers 1-6 are labels outside the icons."
+ },
+ "decor": {
+  "matches": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "whole": true,
+  "clean_edges": true,
+  "front_on": true,
+  "any_text": true,
+  "looks_final_quality": 8,
+  "notes": "All 12 match the expected order and subjects. Items are complete, front-facing, with consistent outlined pixel-art style and no visible halo or shadow smear. The only text is the yellow 1-12 index labels on the sheet, not part of the art."
+ },
+ "stairs": {
+  "side_view": true,
+  "rises_left_to_right": [
+   true,
+   true
+  ],
+  "angle_deg": [
+   42,
+   43
+  ],
+  "whole": true,
+  "clean_edges": true,
+  "open_underneath": [
+   false,
+   false
+  ],
+  "walkable_look": 8,
+  "notes": "Both are complete, solid-bodied side-view stairs with railings. Wood has a slightly darker outline; stone is lighter with clear tread nosings. Walkable look is similar for both."
+ },
+ "pano": {
+  "same_land_all_four": 9,
+  "seasons_read": [
+   9,
+   9,
+   9,
+   9
+  ],
+  "sky_cut_clean": 8,
+  "bottom_edge_flat_and_unbroken": 7,
+  "calm_enough_behind_buildings": 5,
+  "lineart_cel_style": 4,
+  "notes": "Same composition, mountains, village, bridge and lake in all four strips; each season reads clearly. Sky cutout is clean. Bottom edges look level but may need checking at the seams. Village area is busy with trees, bushes and fences. Rendering is painterly with soft gradients and fine detail rather than crisp flat cel colour."
+ },
+ "one_style": {
+  "one_art_style": 6,
+  "odd_one_out": "5 decoration: the bust is the only sprite with a heavy black outline, a pale grey stone palette, and a realistic sculpted face, while the rest use warm wood tones and painterly cartoon shading.",
+  "lineart_consistent": 4,
+  "palette_consistent": 6,
+  "notes": "Rooms and backdrop are unoutlined painterly scenes, while the decoration, stairs, and bust are outlined sprites, so the line treatment splits into two groups. The warm wood and lantern tones unify rooms 1 and 3, the empty slot, and the stairs. The forge (2) is cooler and greyer, and the backdrop adds saturated greens. The empty slot is simpler and flatter than the rooms, so detail density varies across the set."
+ },
+ "_cost": 0.0086
+}

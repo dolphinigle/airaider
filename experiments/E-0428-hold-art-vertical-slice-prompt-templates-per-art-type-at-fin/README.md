@@ -1,0 +1,68 @@
+---
+id: E-0428
+title: Hold art vertical slice: prompt templates per art type at final quality
+date: 2026-12-01
+status: done              # planned | running | done | abandoned
+type: lab                 # sim | playtest | lab | judge | research
+question: Do one prompt template per art type, filled from scenario and building data and drawn at final quality, give a hold whose rooms, empty slots, icons, decorations, stairs and panorama read as one game?
+verdict: Yes, mostly. One template per type, filled from data, with a finished room attached as a style reference, gives rooms at final quality 8/10 (same room 9), empty slots that read as empty (8-9), icons that read as their room (9-10), clean trophies and stairs, and a panorama in the rooms' cel style after one re-roll (9). The composed hold reads as one game at 9/10; prop sprites against room scenes score 6 side by side. $1.16 for 12 calls at quality high.
+decisions: [D-1201]
+commit: 28ea09bef         # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+D-1103 point 833 (verbatim there): write the prompts with care for the style, sample a few at final quality and show them as artifacts, including the "scaffolding" picture (a built but empty room above ground) and the dug but empty room below ground, and the panorama redone in the proper style; a vertical slice. The image cap is $2 across E-0426 and this (point 832; $0.62 spent before). A result that would change course: a type that does not match the rooms' style even with a style reference attached, or empty slots that read as a finished tier 1 room.
+
+## Setup
+
+`art.mjs` holds the templates and their data (one file, so the game's pipeline can lift it):
+- **Shared lines:** one STYLE line for every type (round 7's, with "dark" lineart named); the floor rule (E-0425); the sky rule; for every call after the room sheets a style reference line, with a finished room panel attached (images/edits), so decorations, stairs, empty slots and the panorama copy the rooms' lineart, colour blocks and shading.
+- **Scenario data** (the mercenary company): the two six-tier ladders (below ground tiers 1 and 2 reworded: dark planks on the dirt against pale cream stone flags and bright lamps, the open step from round 7), the icon tier lines, the two empty-slot looks, the two stair flights, the region and its four seasons.
+- **Building data:** the three pieces with the signature's shape named, the cloth colour, the icon piece, an optional extra line (the Dormitory's four beds, D-1200's 4 a slot).
+- **Templates:** `room` (six tiers, 3072x2592), `open` (the two empty slots, 16:9 each, 1536x1728), `chibi` (six square icons; the building's room sheet attached so each icon is its tier), `decor` (twelve a sheet from a growing catalogue), `stairs` (two flights), `pano` (four seasons, 3840x2048, a flat meadow bottom with no river at the edge, paler far mountains).
+- **The slice:** the Kitchen and the Dormitory above ground, the Smithy below, both empty slots, the three buildings' icons, twelve trophy decorations, the stairs and the panorama: ten calls at quality high, direct (trials go direct; the full set goes on Batch). `ref.py` makes the references from the room sheets; `cutgrid.py`, `trimsq.py` and `cutpano.py` (from E-0426) cut the sheets.
+- **Checks:** a zero-context Opus read of every rendered prompt before spending; Haiku reads each result and one side-by-side of all types for one art style (point 807).
+
+## Result
+
+- **Prompt reads (zero-context Opus, two rounds):** 15 fixes before any call, then 4 more:
+  - the room's cloth colour fought colours in the tier lines (tier lines now give materials and trim only);
+  - the windows had no set place;
+  - "cutaway" could draw the building's outside;
+  - the chibi grid (3x2) against the reference sheet (2x3);
+  - the foundation would paint a horizon behind its open frame;
+  - decorations had no shared scale, and soft shadows would turn into haze;
+  - the stairs' angle fought their corners;
+  - the panorama's chimney smoke (now a particle) and its river at the bottom edge.
+- **Spend:** OpenAI $1.161 for 12 calls at high, direct: room sheets $0.148, icons $0.056, the empty slots $0.085, decorations $0.054, stairs $0.053, the panorama $0.106. One room and one panorama were re-rolled. With E-0426, $1.78 of the $2 cap. Haiku $0.024.
+- **High quality vs medium:** about 3.8 times the output tokens (a room sheet goes from 1,250 to 4,783).
+- **Rooms (Haiku):**
+  - Kitchen: same room 9, final quality 8, tiers 6 8 8 8 9 7, steps 6 8 8 7 8.
+  - Dormitory (re-roll): same room 9, final quality 8, 4 beds in every tier, steps 8 9 9 9 8.
+  - Smithy: same room 9, final quality 8, steps 8 8 9 9 9. Below ground, the tier 1 to 2 step is now 8 (round 7: 6), with dark planks on the dirt against pale cream stone flags and many lamps.
+- **Transparency fails at high on big scenes:** the transparent room sheets came back alpha 243-249 everywhere, with the window sky painted, not cut. The Dormitory painted a fake checkerboard in its windows, so it was re-rolled. Rooms are now drawn opaque with flat pale-blue sky in the windows, which code can key out. `fixalpha.py` makes the near-opaque sheets solid. The four cut-out types (foundation, decorations, stairs, panorama) kept real transparency, with 0.01-0.05 semi-transparent pixels.
+- **Empty slots:**
+  - reads as an empty frame 8, as an empty dug room 8;
+  - plainly not a finished room 9 and 9;
+  - the same style as the rooms 6 (flatter and lighter).
+- **Chibi icons** (with the room sheet attached):
+  - read as their room: Kitchen 9, Dormitory 9, Smithy 10;
+  - the same room across tiers: 9, 7, 8;
+  - tiers distinct: 8, 9, 9.
+- **Decorations:** all 12 match, whole, clean edges, front on, quality 8.
+- **Stairs:** side view, 42 and 43 degrees, clean edges, walkable 8. They are drawn solid underneath, not open.
+- **Panorama:**
+  - The first try scored 4 on outline and cel style over the whole strip.
+  - The re-roll asks for dark outlines and flat cel colour on every shape, with few big shapes. It scores 9, with the seasons at 10 10 10 9, the same land 9, calm 7 and the flat bottom 6.
+  - Blind crops matched to a room: the first try 8, the re-roll 7, E-0426's 4. The re-roll is kept.
+- **One style, side by side:** 6/10. The rooms are detailed scenes; the decorations and stairs are outlined sprites. The composed hold (the page's scene) scores 8-9 as one game once placement was fixed. Haiku found the mock's own faults (decorations on bare earth, a candelabra across a wall, stairs over chibi labels); all are fixed.
+- **The page:** Hold Art Slice, https://claude.ai/artifact/9Uu7K8233ooC5Y1TRCvw8g (source `page/slice.html`, `page/assets.py`, `page/build.py`; its pictures, as WebP, in `page/pub/img`; `cut/` and `ref/` stay local like `raw/`). A playable mini hold: season, tier, Painted or Chibi, and foreground. Then every type with its prompt, scores and cost. Driven in Chrome: no page errors, no broken images, 400 px holds.
+
+## Verdict
+
+The templates hold at final quality. Rooms set the style, and everything after them is drawn with a finished room attached. Rooms are opaque with keyable window sky, because a transparent background at high fails on big scenes. A building and place costs about $0.10 on Batch for rooms and icons. Open for the designer: whether the prop sprites (decorations, stairs) should be pulled closer to the rooms' denser painting.
+
+## Next
+
+The designer's look at the slice; then the full mercenary set on Batch, and the vampire ladder.

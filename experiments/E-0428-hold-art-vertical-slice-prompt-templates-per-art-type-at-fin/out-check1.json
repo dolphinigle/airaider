@@ -1,0 +1,75 @@
+{
+ "room-kitchen": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   6,
+   8,
+   8,
+   8,
+   9,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 7,
+   "5-6": 8
+  },
+  "room_colour_kept": 8,
+  "windows": "Lattice-paned arched or rectangular windows showing a plain, pale white/light grey backdrop with no outside scene (no sky, landscape, or view). T1 and T2 have small shuttered windows; T3-T6 have taller arched or rectangular windows.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "final_game_quality": 8,
+  "notes": "Layout, fireplace, cauldron, shelving, and table stay consistent across all six tiers, so it reads as one room upgrading. T1 to T2 is the weakest step, since the walls and floor change but the furniture barely does. T5 is the most polished tier. T6 changes the palette strongly to teal and blue with glowing runes, which fits a magical theme but departs from the warm orange cloth identity, so it scores lower on colour retention. Orange cloth and banners appear in every tier. Floors reach the bottom edge in all tiers, and no text or people appear."
+ },
+ "room-dormitory": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   6,
+   7,
+   8,
+   8,
+   9,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 6
+  },
+  "room_colour_kept": 9,
+  "windows": "T1 shows no real view (small square openings with transparent/checkerboard placeholder fill). T2-T6 also show transparent/checkerboard placeholder areas instead of a scene, so no actual exterior view is rendered.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "final_game_quality": 8,
+  "notes": "Same room layout, bunks, central wardrobe and mirror-door carried through all six tiers, so the upgrade reads clearly. Blue cloth/banners are present in every tier, and the palette progresses from rough log cabin to gold-and-marble royal hall to glowing crystal sanctum. T5 to T6 is the largest jump in style and is the least consistent with the others, since T6 switches to dark teal stone and cool blue lighting. Window placeholders are transparent/checkerboard in all tiers and need real backgrounds before shipping. Tier 1 floor is plain dirt, and it's the only tier where the floor is not clearly a finished surface."
+ },
+ "room-smithy": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   8,
+   8,
+   7,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 8,
+   "3-4": 9,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "room_colour_kept": 7,
+  "windows": "none visible in any tier; light comes from lanterns and wall sconces",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "final_game_quality": 8,
+  "notes": "Layout, forge, anvil, stump, barrel, weapon rack and shields stay fixed across tiers, so it reads as one room. Palette steps are clear: dark rustic, bright cream, cool grey, wood and carpet, gold marble, then cyan magic. T3 is the flattest. T6 swaps the banners to blue, so the red is weaker there, though a red drape remains. T5 is the busiest tier."
+ },
+ "_cost": 0.0025
+}
