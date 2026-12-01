@@ -102,3 +102,14 @@ The designer's call on the room view; the jobs menu redesign (research running).
   - The Kitchen and the Smithy use this round's pictures; Chibi mode shows their square icons on the room's colour.
   - In the browser: every control, drag and click works, with no page errors after one fix (the panel drew before its position was set). Haiku checked the screens.
 - **Spend:** OpenAI $0.59 of $1 (34 calls).
+
+## Round 8 (D-1103 point 825; D-1198)
+
+- **No new pictures.** The game's own faces, skill and goods icons come from `v5/public/img`, as the jobs board's do (`page/build9.py`).
+- **The frame:** the page is now the game's 1920x1080 grid like the jobs board: top bar, stock on the left, the hold in the middle, the company on the right in every layer, as the current game's tray (`v5/src/web/tray/Tray.tsx`). More dug rock fills the hold's cell, and the bottom bar sits under it.
+- **The Jobs layer** is the jobs board v6 (E-0427):
+  - the board's card on each room, its click-to-hold and drag, the green / gold / dim lighting, a lit seat with "+work";
+  - its refusals (no skill, full, on the way), and its right panel (company rows, unit detail with "where they fit", room page with "works here" and "who fits"), with the board's own CSS.
+- **Chibi mode** keeps 16:9 cells: the square icon on the left, the numbers and face tokens on the right, flat corridors, solid plain stairs, no decorations.
+- **Checks:** driven in the browser (hold, drop, refusal, room page, click-to-place, fill, zoom, layers; no page errors). Haiku checked the screens and found three bugs, now fixed: Sael's level over the cap, card labels and level badges too small, the empty strip under the hold.
+- **The page, version 6** (same link; source `page/hold9-source.html`).
