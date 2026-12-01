@@ -121,7 +121,12 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     const rep = JSON.parse(readFileSync(join(run, 'report.json'), 'utf8')), ref = json('looks/firoz-v76.json').v76;
     expect(rep.read.source).toBe('haiku');
     expect(Math.abs(rep.read.px_per_cm / ref.idle_read.px_per_cm - 1)).toBeLessThan(0.01);
-    expect(rep.checks.frames_pass).toBe(ref.frames_pass);
+    // E-0429 failed rest (left 19 px) and attack (top 4 px) on the separators' anti-aliased teal edge, not the figure (a Haiku read of
+    // the two cells, 2026-12-02: nothing touches); the cut now strips that edge with the line, so all 14 pass and nothing else changes
+    expect(ref.frames_pass).toBe(12);
+    expect(rep.checks.frames_pass).toBe(14);
+    expect(rep.checks.frames.idle.alpha_bottom).toBe(ref.frames.idle.alpha_bottom);
+    expect(rep.checks.splash.faces_split.how).toBe('empty-row gaps');
     expect(rep.checks.cells_found).toBe(14);
     expect(rep.checks.flags).toEqual(r.art.checks.flags);
     expect(r.art.checks.ok).toBe(rep.checks.flags.length === 0);

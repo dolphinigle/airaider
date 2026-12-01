@@ -61,8 +61,11 @@ def step(n, label): print(f'STEP {n} {label}', flush=True)
 
 
 def masks(im):
+    """cyan (the separators, as sep3 finds them), line (cyan with the line's darker anti-aliased teal edge: removed from a figure
+    next to a line, as the fringe column beside a separator otherwise reads as figure; m702's live splash), alpha."""
     r, g, b, a = [im[..., i].astype(int) for i in range(4)]
-    return (b > 150) & (g > 100) & (b - r > 50) & (a > 40), a > 40
+    cy = (b > 150) & (g > 100) & (b - r > 50) & (a > 40)
+    return cy, cy | ((g - r > 50) & (b - r > 50) & (a > 40)), a > 40
 
 
 def bands(idx):
@@ -90,13 +93,13 @@ def square(img, m, side_px=256):
 def splash_gaps(im, rundir):
     """D-1213: one vertical separator; the splash left of it (its alpha box), the faces right of it split by empty-row gaps, or at the
     thinnest row near each quarter when they touch. Not exactly one separator: the band nearest x = W - 256, else a split at x = 768."""
-    H, W = im.shape[:2]; cy, a = masks(im)
+    H, W = im.shape[:2]; cy, line, a = masks(im)
     vb = [b for b in bands(np.where(cy.mean(0) > 0.5)[0]) if 0.55 * W < b[0] < 0.9 * W]
     res = {'size': [W, H], 'border_cyan_pct': border(cy), 'separators_found': len(vb)}
     if vb: v0, v1 = min(vb, key=lambda b: abs((b[0] + b[1]) / 2 - (W - 256))); res['separator'] = 'drawn' if len(vb) == 1 else 'nearest of several'
     else: v0, v1 = 768, 767; res['separator'] = 'none drawn: split at x 768'
     res['separator_px'] = [int(v0), int(v1)]
-    near = np.zeros_like(cy); near[:, max(0, v0 - 6):v1 + 7] = True; fig = a & ~(cy & near)
+    near = np.zeros_like(cy); near[:, max(0, v0 - 6):v1 + 7] = True; fig = a & ~(line & near)
     L = fig[:, :v0]; e = edges(L); ys, xs = np.where(L)
     if not len(ys): res['splash'] = {'pass': False, 'missing': True}
     else:
@@ -126,7 +129,7 @@ def splash_gaps(im, rundir):
 
 def cells_of(im):
     """free.py cells_of on t-v76's geometry: the drawn cyan lines nearest the template's, within 40 px; else the template's own."""
-    H, W = im.shape[:2]; fx, fy = W / T_SIZE[0], H / T_SIZE[1]; cy, a = masks(im)
+    H, W = im.shape[:2]; fx, fy = W / T_SIZE[0], H / T_SIZE[1]; cy, _, a = masks(im)
     def match(tb, drawn, sc):
         c = (tb[0] + tb[1] + 1) / 2 * sc; best = min(drawn, key=lambda b: abs((b[0] + b[1]) / 2 - c)) if drawn else None
         return best if best and abs((best[0] + best[1]) / 2 - c) < MATCH_PX else None
@@ -147,8 +150,8 @@ def cells_of(im):
 
 
 def figure(c):
-    ccy, ca = masks(c); near = np.zeros_like(ccy); near[:6] = near[-6:] = True; near[:, :6] = near[:, -6:] = True
-    return ca & ~(ccy & near)
+    _, cl, ca = masks(c); near = np.zeros_like(cl); near[:6] = near[-6:] = True; near[:, :6] = near[:, -6:] = True
+    return ca & ~(cl & near)
 
 
 def ruler(cell, path):
