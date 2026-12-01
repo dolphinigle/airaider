@@ -33,7 +33,7 @@ await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), readFileSync(join(DIR, 'autolv.json'), 'utf8'));
 await page.reload();
 await page.locator('button:has-text("Continue")').first().click();
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await page.locator('button:has-text("End week")').first().click();
 await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
 const ok = page.locator('[data-testid="end-ok"] button, button:has-text("End week anyway")');

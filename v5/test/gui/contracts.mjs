@@ -33,21 +33,21 @@ await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), save);
 await page.reload();
 await click('button:has-text("Continue")');
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await shot('base');
-await click('[data-door="contracts"]');
+await page.locator('.hroom[data-door="contracts"]').first().dispatchEvent('click'); await click('[data-testid="room-open"]'); // the hold: the room flies in; Open
 await page.waitForSelector('[data-testid="contracts"]');
 await shot('contracts');
 const accept = page.locator('button:has-text("Deliver")').first();
 if (await accept.count() && await accept.isEnabled()) { await accept.click(); await shot('contracts-accepted'); }
 await click('.shead button:has-text("←")');
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 // D-0428: the Pens door opens the Pens screen (test/gui/pens.mjs drives it)
-await click('[data-door="pens"]');
+await page.locator('.hroom[data-door="pens"]').first().dispatchEvent('click'); await click('[data-testid="room-open"]'); // the hold: the room flies in; Open
 await page.waitForSelector('[data-testid="pens"]');
 await shot('pens');
 await click('.shead button:has-text("←")');
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await click('[data-door="weekplan"]');
 await page.waitForSelector('[data-testid="weekplan-lanes"]');
 await shot('weekplan');

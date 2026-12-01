@@ -2,7 +2,7 @@
 // `npx tsx test/gui/buy-up-save.ts <dir>` (the Library and the Market standing, no wood, stone or clay, a build researched). Research:
 // the Work Yard's Tier 2 is short, its side panel shows the reasons and the Buy & upgrade button (its tip the goods and their price);
 // a press buys the goods and the step, the gold falls by both. The Work Yard's card: its short place buy has the button too. The Base's
-// Build palette: the short build has Buy & build, which asks for a plot and builds there.
+// Build menu: the short build has Buy & build, which buys and builds into the first open slot.
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/buy-up.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a check that failed.
 import { chromium } from 'playwright';
@@ -38,16 +38,16 @@ const load = async () => {
   await page.evaluate(x => { localStorage.setItem('airaider.v5.save', x); localStorage.removeItem('airaider.v5.research'); }, SAVE);
   await page.reload();
   await page.locator('button:has-text("Continue")').first().click();
-  await page.waitForSelector('[data-testid="paper"], .tile');
+  await page.waitForSelector('[data-testid="paper"], [data-testid="hold"]');
   if (await page.locator('[data-testid="paper"]').count()) await page.locator('.shead button:has-text("←")').first().click();
-  await page.waitForSelector('.tile');
+  await page.waitForSelector('[data-testid="hold"]');
   const begin = page.locator('.k-modal-layer button:has-text("Begin")');
   if (await begin.count()) { await begin.first().click(); await page.locator('.k-modal-layer').first().waitFor({ state: 'detached' }); await page.waitForTimeout(300); }
 };
 
 // 1. the Work Yard's own screen (D-1192): its second step, short of wood and stone (both on the stall)
 await load();
-await page.locator('[data-testid="plot"]').first().click(); // D-1192: the build menu, then the Work Yard's own screen
+await page.locator('[data-testid="build-open"]').first().click(); // D-1192: the build menu, then the Work Yard's own screen
 await page.locator('[data-testid="built-Work Yard"]').first().click(); await page.locator('[data-testid="bm-open"]').click();
 await page.waitForSelector('[data-testid="rs-tree"][data-building="Work Yard"]');
 await page.locator('[data-testid="rs-tree"] [data-node="t2"]').first().click();
@@ -69,8 +69,8 @@ await shot('research-bought');
 
 // 2. the Work Yard's card: its short place buy (a Laborer place, short of clay) has the button too
 await page.locator('.shead button:has-text("Back"), .shead button:has-text("←")').first().click();
-await page.waitForSelector('.tile');
-{ const pic = page.locator('.tile:has-text("Work Yard") button.pic').first(), pb = await pic.boundingBox(); await pic.click({ position: { x: pb.width - 10, y: pb.height / 2 } }); }
+await page.waitForSelector('[data-testid="hold"]');
+await page.locator('.hroom[data-building="Work Yard"]').dispatchEvent('click'); await page.locator('[data-testid="room-open"]').click(); // the hold: the room flies in; Open
 await page.waitForSelector('[data-testid="building-card"]');
 const pbtn = page.locator('[data-testid="place-buy"] [data-testid="topup"] button');
 check((await pbtn.count()) >= 1, 'the card\'s short place buy shows Buy & upgrade');
@@ -83,20 +83,18 @@ if (await pbtn.count()) {
   check(s1.base.buildings['Work Yard'].jobs[0].slots === slots0 + 1 && s1.gold < g0, `a press buys the place (${slots0} → ${s1.base.buildings['Work Yard'].jobs[0].slots} places, gold ${g0} → ${s1.gold})`);
 }
 
-// 3. the Base's build menu (D-1192): the researched build short of stall goods has Buy & build; it asks for a plot, then builds there
+// 3. the hold's build menu (D-1192): the researched build short of stall goods has Buy & build; it buys and builds into the first open slot
 await page.locator('.shead button:has-text("←")').first().click();
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 const built0 = Object.keys((await save()).base.buildings).length;
-await page.locator('[data-testid="plot"]').click();
+await page.locator('[data-testid="build-open"]').click();
 await page.locator('[data-testid="build"] .bt-node[data-state="short"]').first().click(); // D-1103 point 797: pick the short node in the tree
 const bb = page.locator('[data-testid="build-picked"] .topup-btn'); // D-1192: its bar's 🛒 Buy & build
 check((await bb.count()) === 1, 'the build menu shows Buy & build for the short build');
 if (await bb.count()) {
   await shot('palette');
-  await bb.first().click(); await page.waitForTimeout(200);
-  check((await page.locator('[data-testid="placing"]').count()) === 1, 'Buy & build asks for a plot');
-  await page.locator('[data-testid="map"] [data-testid="empty-plot"]').first().click(); await page.waitForTimeout(300);
-  check(Object.keys((await save()).base.buildings).length === built0 + 1, 'the plot pressed buys the goods and builds');
+  await bb.first().click(); await page.waitForTimeout(300);
+  check(Object.keys((await save()).base.buildings).length === built0 + 1, 'Buy & build buys the goods and builds');
   await shot('built');
 }
 

@@ -33,5 +33,9 @@ const askXp = 2 * skillXpTo(3);
 const r: CaptiveRequest = { id: 'br990', kind: 'captive', status: 'open', difficulty: 'easy', level: 3, asks: [{ skill: 'Mining', level: 3 }], trait: null, askXp, budget: Math.round(askXp * 1.75), weeks: 2, until: s.week + 4, pay: { gold: Math.round(askXp * 0.875), drops: [] }, client: 'a guild factor', text: 'a guild factor wants a captive with Mining 3.' };
 s.broker!.requests.unshift(r);
 if (!requestMatches(s, r).length) console.warn('the hand-made request is not fillable');
+// the hold (D-1200): the buildings made here take a dug slot each, left to right on floor -1 (with its stair)
+let col = 0;
+for (const n of Object.keys(s.base.buildings)) if (!Object.values(s.base.hold.slots).includes(n)) s.base.hold.slots[`${col++},-1`] = n;
+if (col) s.base.hold.stairs['-1'] = 0.5;
 writeFileSync(process.argv[2]!, JSON.stringify(s));
 console.log(s.broker!.requests.map(x => x.text).join('\n'));

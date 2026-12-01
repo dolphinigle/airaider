@@ -32,7 +32,7 @@ const shot = async (name, full = true) => { const f = join(OUT, `r${String(++n).
 const click = sel => page.locator(sel).first().click();
 const check = (ok, what) => { if (!ok) { fails.push(what); console.log(`FAIL: ${what}`); } else console.log(`ok: ${what}`); };
 const panel = page.locator('[data-testid="respanel"]');
-const load = async (file, wait = '.tile') => {
+const load = async (file, wait = '[data-testid="hold"]') => {
   await page.goto(URL);
   await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), readFileSync(join(DIR, file), 'utf8'));
   await page.reload();
@@ -41,7 +41,7 @@ const load = async (file, wait = '.tile') => {
 };
 /** An element's words: its text and every tip in it (the End-week dock's warnings are icon chips with their sentence in the tip). */
 const tips = loc => loc.first().evaluate(e => [e.innerText, ...[e, ...e.querySelectorAll('[data-tip]')].map(x => x.getAttribute('data-tip') ?? '')].join(' '));
-const toBase = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); };
+const toBase = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('[data-testid="hold"]'); };
 
 // 1. a new game: the panel at the top left, collapsed, the five rations and the groups, each with this week's change
 await page.goto(URL);
@@ -61,7 +61,7 @@ check(/Food/.test(txt) && /Water/.test(txt) && /Herbs/.test(txt) && /Linen/.test
 check(/[−+▲▼]\d/.test(txt) && /wk/.test(txt), "the rows show this week's change and the weeks of stock left");
 await shot('board-panel');
 await click('[data-testid="skip"]');
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await shot('base-panel');
 
 // 2. pressed: each row's details (made, used, after, where it is made) on a second line, the panel's width unchanged; pressed again: hidden

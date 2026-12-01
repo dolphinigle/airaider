@@ -1,0 +1,162 @@
+/* The hold (hold/Hold.tsx; the E-0428 slice's CSS, the E-0426 round 10 labels and switches). The world is drawn in room units (a room
+   480 x 270) and scaled as one; --s is the world's scale on screen and --inv its inverse, so labels, panels and weather pieces keep
+   their screen size at every zoom. Only rooms and the label buttons take the pointer. */
+
+.stagewrap.wide { max-width: none; }
+.hold { display: grid; gap: var(--s2); padding-bottom: 0; }
+.hold > * { min-width: 0; }
+
+/* ---------------------------------------------------------------- the stage and the world */
+.hstage { position: relative; height: calc(100vh - 190px); min-height: 380px; overflow: hidden; border-radius: var(--r-lg); border: 2px solid var(--dark);
+  user-select: none; touch-action: none; transition: background .6s; }
+.hold[data-zoom] .hstage { cursor: grab; }
+.hworld { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.hworld.anim { transition: transform .45s ease-in-out; }
+.hworld > * { position: absolute; pointer-events: none; }
+.hworld > .hroom { pointer-events: auto; }
+
+.hpano { transform: translateX(var(--par, 0px)); max-width: none; }
+.hearth { background: linear-gradient(#6b4a2e 0 10px, #5a3d26 10px 40%, #4a321f); overflow: hidden; }
+.hearth::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(circle at 20% 30%, rgba(0,0,0,.18) 0 6px, transparent 7px),
+  radial-gradient(circle at 70% 60%, rgba(255,255,255,.05) 0 9px, transparent 10px), radial-gradient(circle at 45% 80%, rgba(0,0,0,.15) 0 5px, transparent 6px);
+  background-size: 90px 70px, 130px 110px, 70px 60px; }
+.hgrass { border-radius: 4px; background: linear-gradient(#86b55a, #6f9a44); }
+.hgrass.hs2 { background: linear-gradient(#6f9a3e, #58802e); }
+.hgrass.hs3 { background: linear-gradient(#a08a48, #7f6c34); }
+.hgrass.hs4 { background: linear-gradient(#eef3f6, #d6e0e6); }
+
+.hroom { overflow: hidden; background: #000; cursor: zoom-in; }
+.hroom > img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hroom.open { cursor: default; }
+.hroom.open.above { background: transparent; }
+.hroom.chibi { display: flex; align-items: center; padding: 16px; box-sizing: border-box; background: var(--c, #5b86c4); }
+.hroom.chibi::after { content: ""; position: absolute; top: 0; bottom: 0; left: 270px; right: 0; background: rgba(0,0,0,.22); }
+.hroom.chibi > .ico { width: 238px; height: 238px; border-radius: 14px; border: 3px solid rgba(0,0,0,.45); object-fit: cover; }
+.hroom.open.chibi { background: repeating-linear-gradient(45deg, #3b3229 0 14px, #332b23 14px 28px); }
+.hroom.open.chibi::after { display: none; }
+.hroom.evt { outline: calc(4px * var(--inv)) solid var(--focus); outline-offset: calc(-4px * var(--inv)); }
+
+.hpillar { object-fit: cover; object-position: top; filter: drop-shadow(0 0 2px rgba(0,0,0,.35)); }
+.hcorr, .hroof, .hdirt { background-repeat: no-repeat; }
+.hcorr, .hdirt { background-size: auto 60px; }
+.hroof { background-size: auto 46px; }
+.hcap { filter: drop-shadow(0 0 2px rgba(0,0,0,.35)); }
+.hcap.mid, .hdecor { width: auto; max-width: none; transform: translateX(-50%); }
+.hcap.mid.flip { transform: translateX(-50%) scaleX(-1); }
+.hstair, .hdecor { transition: opacity .25s; }
+.hsnow { border-radius: 10px 10px 6px 6px; background: #fbfdff; box-shadow: 0 2px 0 #c9d6df; }
+.hcorr.hflat.hwood { background: linear-gradient(#b7814c, #8d5f35); box-shadow: inset 0 2px 0 #d9a26b, 0 2px 0 #4a2f18; }
+.hcorr.hflat.hstone { background: linear-gradient(#8c8a86, #6d6a66); box-shadow: inset 0 2px 0 #aaa7a1, 0 2px 0 #3e3b37; }
+.hfx { pointer-events: none; }
+
+/* the season's weather (E-0426 H10): a piece a few screen pixels across, drifting down (motes up) and fading in and out */
+.hwx { left: 0; top: 0; overflow: hidden; }
+.wx { position: absolute; display: block; width: calc(7px * var(--inv)); height: calc(7px * var(--inv)); border-radius: 50%; animation: hfall linear infinite; }
+.wx.flake { background: #fff; box-shadow: 0 0 0 calc(1px * var(--inv)) #8ea4b8; }
+.wx.petal { width: calc(8px * var(--inv)); height: calc(5px * var(--inv)); border-radius: 60% 40%; background: #ffc6dc; }
+.wx.leaf { width: calc(10px * var(--inv)); height: calc(5px * var(--inv)); border-radius: 70% 10%; background: #d9772b; }
+.wx.leaf.dark { background: #b8461f; }
+.wx.mote { width: calc(4px * var(--inv)); height: calc(4px * var(--inv)); background: #fff3a0; opacity: .9; }
+@keyframes hfall { 0% { transform: translate(0, 0) rotate(0); opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; }
+  100% { transform: translate(var(--dx), var(--dy)) rotate(var(--rot)); opacity: 0; } }
+
+/* ---------------------------------------------------------------- labels: drawn at screen size over the room (All / Titles / Off) */
+.hworld > .hlab { transform: scale(var(--inv)); transform-origin: 0 0; }
+.hlab button, .hlab [data-tip] { pointer-events: auto; }
+.hplate { position: absolute; left: calc(36px * var(--s)); top: calc(18px * var(--s)); display: inline-flex; align-items: flex-start; gap: 6px; max-width: calc(100% - 60px * var(--s));
+  padding: 4px 9px 4px 4px; border-radius: 6px; background: rgba(18,14,10,.82); color: #fff; font: 700 var(--t-sm)/1.25 var(--display); }
+.hplate > span { overflow-wrap: anywhere; } /* a long name wraps, never cut */
+.hplate .tn { display: inline-grid; place-items: center; min-width: 22px; height: 20px; padding: 0 3px; border-radius: 4px; background: var(--gold-l); color: #2a1c08; font: 800 var(--t-xs)/1 var(--display); }
+.hplate small { color: var(--gold-l); font-size: var(--t-xs); }
+.hplate.open { padding-left: 9px; background: rgba(18,14,10,.6); color: #e8dcc8; font-weight: 600; }
+.hix-br { position: absolute; right: calc(36px * var(--s)); bottom: calc(56px * var(--s)); display: inline-flex; gap: 3px; } /* clear of the plate at the top, above the corridor */
+.hix-bl { position: absolute; left: calc(36px * var(--s)); bottom: calc(56px * var(--s)); }
+.hix .k-chip { box-shadow: var(--sh1); }
+.hbadge { display: inline-flex; align-items: center; gap: 4px; min-height: 22px; padding: 0 7px; border-radius: 11px; border: 1px solid var(--edge); font: 700 var(--t-xs)/1 var(--body); cursor: pointer; box-shadow: var(--sh1); }
+.hbadge.up { background: var(--gold-l); color: #2a1c08; }
+.hbadge.tile { background: var(--warn-soft, #fff1c9); color: var(--ink); }
+.hbadge:hover, .hbadge:focus-visible { filter: brightness(1.1); }
+.hold[data-lab="titles"] .hix, .hold[data-lab="off"] .hix, .hold[data-lab="off"] .hplate { display: none; }
+
+/* chibi (D-1199): the cell's right part carries the name, the tier, the output and the faces */
+.hlab.chibi .hcb { position: absolute; left: calc(262px * var(--s)); right: 6px; top: calc(16px * var(--s)); display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.hlab.chibi .hplate { position: static; max-width: 100%; padding: 3px 6px 3px 3px; font-size: var(--t-xs); }
+.hlab.chibi .hix-br { position: static; }
+.htok { display: flex; flex-wrap: wrap; gap: 2px; }
+.htok .tok { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; overflow: hidden; border: 2px solid #6fd08a; background: #222; color: #fff; font: 700 11px var(--body); }
+.htok .tok img { width: 100%; height: 100%; object-fit: cover; }
+.htok .tok.thrall { border-color: #f28cc0; }
+.htok .tok.away { filter: grayscale(1); opacity: .6; }
+
+/* ---------------------------------------------------------------- overlays on the stage: the doors, the guide, the flown-in room's panel */
+.hui { position: absolute; z-index: 2; }
+.hdoors { left: 8px; top: 8px; display: flex; flex-wrap: wrap; gap: 4px; max-width: calc(100% - 400px); padding: 4px; border-radius: var(--r); background: color-mix(in srgb, var(--dark) 55%, transparent); }
+.hold .door { display: inline-grid; padding: 0; border: 0; background: none; box-shadow: none; border-radius: var(--r); }
+.hguide { right: 8px; top: 8px; max-width: 380px; }
+.hguide .box { margin: 0; padding: var(--s2) var(--s3); }
+.hpanel { left: 0; right: 0; bottom: 0; box-sizing: border-box; display: grid; grid-template-columns: auto minmax(0, auto) minmax(0, 1fr) auto; gap: var(--s3); align-items: center;
+  padding: var(--s2) var(--s4); background: #17110c; color: #fff; border-top: 2px solid var(--gold); }
+.hp-tier { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 8px; background: var(--gold-l); color: #2a1c08; font: 800 var(--t-lg)/1 var(--display); }
+.hp-what { display: grid; gap: 4px; justify-items: start; }
+.hp-what b { font: 700 var(--t-lg) var(--display); }
+.hp-faces { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; min-width: 0; }
+.hp-faces .muted { color: #cbbfae; }
+.hp-go { display: flex; gap: var(--s2); align-items: center; }
+
+/* ---------------------------------------------------------------- the bottom bar */
+.hbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); padding: var(--s2) var(--s3); border-radius: var(--r-lg); background: var(--dark); color: var(--dark-ink); }
+.hseg { display: inline-flex; align-items: center; gap: 2px; }
+.hseg-l { margin-right: 4px; font: 600 var(--t-xs) var(--body); color: var(--dark-muted); }
+.hseg button { min-height: 30px; padding: 0 10px; border: 1px solid var(--dark-2); background: var(--dark-2); color: var(--dark-ink); font: 600 var(--t-sm) var(--body); cursor: pointer; }
+.hseg button:first-of-type { border-radius: var(--r) 0 0 var(--r); }
+.hseg button:last-of-type { border-radius: 0 var(--r) var(--r) 0; }
+.hseg button.on { background: var(--gold-l); border-color: var(--gold-l); color: #2a1c08; }
+.hseg button:disabled { opacity: .45; cursor: not-allowed; }
+.hseg button:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.hnew { margin-left: auto; }
+.hcount { display: inline-grid; place-items: center; min-width: 20px; height: 20px; margin-left: 6px; padding: 0 4px; border-radius: 10px; background: var(--bad); color: #fff; font: 700 var(--t-xs)/1 var(--mono); }
+
+/* ---------------------------------------------------------------- FT-057 (D-1190): a room just built or raised a tier. build: the art
+   dims under wooden scaffold, dust rises, a hammer knocks, the room shakes; party: the new art pops, sparkles fly, the "Built!" /
+   "Tier N" tag bumps in; calm (reduced motion): a gold highlight and the tag, nothing moves. The overlay (on the label) takes no pointer. */
+.hroom.raise-build > img { filter: saturate(.35) brightness(.8); }
+.hroom.raise-build { animation: braise-shake .16s linear 6 alternate; }
+.hroom.raise-party > img { animation: braise-pop .55s ease-out; }
+.hroom.raise-party, .hroom.raise-calm { outline: calc(4px * var(--inv)) solid var(--gold-l); outline-offset: calc(-4px * var(--inv)); }
+.braise { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+.braise-scaf { position: absolute; inset: 0; opacity: .85;
+  background: repeating-linear-gradient(90deg, transparent 0 22%, #8a5a2b 22% 25%, transparent 25% 50%),
+    repeating-linear-gradient(0deg, transparent 0 30%, #a06a34 30% 33%),
+    repeating-linear-gradient(45deg, transparent 0 18px, color-mix(in srgb, #a06a34 70%, transparent) 18px 21px);
+  animation: braise-rise .35s ease-out both; }
+.braise-dust { position: absolute; left: 0; right: 0; bottom: 0; height: 45%;
+  background: radial-gradient(circle at 20% 90%, rgba(214,196,160,.9) 0 14%, transparent 15%), radial-gradient(circle at 50% 100%, rgba(214,196,160,.85) 0 18%, transparent 19%),
+    radial-gradient(circle at 80% 90%, rgba(214,196,160,.9) 0 13%, transparent 14%);
+  animation: braise-dust .5s ease-out 2 both; }
+.braise-ham { position: absolute; top: 34%; left: 50%; font-size: 40px; line-height: 1; transform: translate(-50%, -50%) rotate(-35deg); transform-origin: 80% 80%;
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,.5)); animation: braise-knock .32s ease-in 3; }
+.braise-spark i { position: absolute; top: 45%; left: 50%; font-style: normal; font-size: 22px; color: var(--gold-l); text-shadow: 0 0 6px rgba(0,0,0,.55);
+  --a: calc(var(--k) * 60deg); animation: braise-fly .9s ease-out both; }
+.braise-tag { position: absolute; top: 40%; left: 50%; transform: translate(-50%, -50%); padding: 4px 12px; border-radius: 999px; white-space: nowrap;
+  background: var(--dark); color: var(--gold-l); border: 2px solid var(--gold-l); font: 700 var(--t-sm)/1.2 var(--display); box-shadow: var(--sh2);
+  animation: braise-bump .5s cubic-bezier(.3, 1.6, .5, 1) both; }
+@keyframes braise-shake { from { transform: translate(-1px, 0) rotate(-.4deg); } to { transform: translate(1px, 1px) rotate(.4deg); } }
+@keyframes braise-rise { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes braise-dust { from { opacity: .9; transform: translateY(0) scale(.8); } to { opacity: 0; transform: translateY(-18px) scale(1.25); } }
+@keyframes braise-knock { 0% { transform: translate(-50%, -50%) rotate(-35deg); } 70% { transform: translate(-50%, -50%) rotate(20deg); } 100% { transform: translate(-50%, -50%) rotate(-35deg); } }
+@keyframes braise-pop { 0% { transform: scale(.86); filter: brightness(1.6); } 60% { transform: scale(1.06); } 100% { transform: scale(1); filter: none; } }
+@keyframes braise-fly { from { opacity: 1; transform: translate(-50%, -50%) rotate(var(--a)) translateY(0) scale(.6); }
+  to { opacity: 0; transform: translate(-50%, -50%) rotate(var(--a)) translateY(-70px) scale(1.2); } }
+@keyframes braise-bump { from { transform: translate(-50%, -50%) scale(.3); opacity: 0; } to { transform: translate(-50%, -50%) scale(1); opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .hroom.raise-build, .hroom.raise-party > img, .braise *, .wx { animation: none !important; }
+  .hworld.anim { transition: none; }
+}
+/* phone: the stage keeps a playable height; the doors wrap under the guide */
+@media (max-width: 700px) {
+  .hstage { height: 60vh; min-height: 300px; }
+  .hdoors { max-width: calc(100% - 16px); }
+  .hguide { top: auto; bottom: 8px; }
+  .hpanel { grid-template-columns: auto minmax(0, 1fr); }
+}

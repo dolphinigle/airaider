@@ -58,7 +58,7 @@ async function play(aiOn) {
   await page.waitForTimeout(400);
   if (aiOn && runCalls.length) fail('the run call started while the squad was still being picked on the Board');
   await page.locator('[data-testid="squad-send"]').first().click();
-  await page.waitForSelector('.tile');
+  await page.waitForSelector('[data-testid="hold"]');
   // staff two Jobs (the week.mjs way), so the week makes goods as well as using them
   await page.locator('[data-door="jobs"]').first().click();
   await page.waitForSelector('[data-testid="job-tile"]');
@@ -71,7 +71,7 @@ async function play(aiOn) {
   }
   await page.screenshot({ path: join(OUT, `aitiming-jobs-${tag}.png`), fullPage: true });
   await page.locator('.shead button:has-text("←")').first().click();
-  await page.waitForSelector('.tile');
+  await page.waitForSelector('[data-testid="hold"]');
   await page.waitForTimeout(300);
   if (aiOn && runCalls.length !== 1) fail(`confirming the plan should start one run call, saw ${runCalls.length}`);
   const tClick = Date.now();

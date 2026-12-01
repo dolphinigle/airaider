@@ -27,7 +27,7 @@ await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), readFileSync(SAVE, 'utf8'));
 await page.reload();
 await page.locator('button:has-text("Continue")').first().click();
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 for (let i = 0; i < 3; i++) { const x = page.locator('.k-modal-layer .k-x'); if (await x.count()) await x.first().click(); else break; } // the week's event card
 const pop = page.locator('[data-testid="endweek-confirm"]');
 await page.locator('button:has-text("End week")').first().click();
@@ -39,7 +39,7 @@ await page.waitForTimeout(400);
 await page.screenshot({ path: join(OUT, 'endweek-popup.png') });
 await page.keyboard.press('Escape');
 await pop.waitFor({ state: 'detached' });
-check((await page.locator('.tile').count()) > 0, 'Esc closes it and the week has not ended');
+check((await page.locator('[data-testid="hold"]').count()) > 0, 'Esc closes it and the week has not ended');
 await page.locator('button:has-text("End week")').first().click();
 await pop.waitFor();
 await page.keyboard.press('Enter');

@@ -48,7 +48,7 @@ await page.waitForSelector('[data-testid="poster"]');
 await click(`[data-testid="poster"] >> nth=${POSTER}`);
 await click('[data-testid="squad-fill"]');
 await click('[data-testid="squad-send"]');
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await click('button:has-text("End week")');
 await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
 await page.waitForSelector('.qstage');

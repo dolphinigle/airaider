@@ -1,0 +1,289 @@
+// The hold (D-1193..D-1207): the base screen as a painted side-on cross-section. The world (scene.ts) sits in a stage with free zoom
+// (wheel and -/+, k 1..4.5), drag to pan, and a click on a room flies in to its picture with a panel (name, tier, output, faces, its
+// door); Esc or "← the hold" flies back. The bottom bar holds the view switches, kept in the prefs: the layer (Rooms; Jobs and Build
+// come later), Painted / Chibi, the foreground level, the labels (All / Titles / Off) and the zoom. Labels and panels are drawn at screen
+// size over the world (the --inv counter-scale), so they read at every zoom. The doors, the Library guide and the build menu stay.
+
+import { memo, useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent, type PointerEvent as RPointerEvent, type ReactNode } from 'react';
+import type { BuildingState, Choice, GameState } from '../../engine/types';
+import { awayIds, baseBiome, baseBiomeLine, buildingKey, buildingTree, eventBanner, inventoryLine, inventoryOpen, relicMenuOpen, relicMenuState, seasonAt, sectorOf, tileWaste } from '../../engine/index';
+import { GoodOr } from '../GoodIcon';
+import { byId, findChoice, mercFace, unitById } from '../look';
+import { Badge, Chip, IconBtn, PortraitCard, num, tip, type BadgeSpec } from '../kit';
+import { LibraryGuide } from '../screens/common';
+import { Rest } from '../screens/parts';
+import { BuildMenu, SECTOR_TONE } from '../screens/BuildMenu';
+import type { ScreenProps } from '../screens/props';
+import { artTier, useHoldData } from './art';
+import { RH, RW, groundLine, type Rect } from './geom';
+import { sceneOf, type Art, type Fg, type Item, type Layer } from './scene';
+import { Weather, skyOf } from './Backdrop';
+import { RoomFx } from './RoomFx';
+import { RaiseOverlay, useRaiseFxs, type RaiseFx } from './raise';
+import './hold.css';
+import '../screens/inventory.css';
+
+export type Labels = 'all' | 'titles' | 'off';
+export interface HoldView { layer: Layer; art: Art; fg: Fg; labels: Labels }
+const VIEW: HoldView = { layer: 'rooms', art: 'painted', fg: 'full', labels: 'all' };
+
+/** The doors with no room of their own (ui-language.md: names in the tips). */
+const DOORS: [string, string, string][] = [
+  ['board', 'Quests', '⚔️'], ['weekplan', 'Week plan', '📋'], ['jobs', 'Jobs', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['inventory', 'Inventory', '🎒'], ['relics', 'Relics', '🏺'], ['needs', 'Needs', '🍲'], ['stock', 'Stock', '📦'], ['prestige', 'Prestige', '◆'], ['map', 'World map', '🗺️'],
+];
+/** A building that owns a screen opens it (the base screen's listed open choice); its card is the second door. */
+const SCREEN_OF: Record<string, string> = {
+  Market: 'market', Dormitory: 'dorm', Prison: 'cells', 'Training Ground': 'training', 'Contracts Office': 'contracts', "Broker's Hall": 'contracts', 'Training Pit': 'pens',
+};
+const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI'];
+const OPEN_NAME = (floor: number): string => (floor > 0 ? 'Foundation' : floor === 0 ? 'Open lot' : 'Dug room');
+const KMAX = 4.5, PANEL = 132; // the wheel's zoom limit; the fly-in panel's height (px)
+
+/** A display-only switch from the page's address (?tier=1..6 paints every room in one tier; ?season=1..4), for reviewing the art. */
+const dev = (k: string, max: number): number | undefined => {
+  try { const v = Number(new URLSearchParams(location.search).get(k)); return Number.isInteger(v) && v >= 1 && v <= max ? v : undefined; } catch { return undefined; }
+};
+const box = (r: Rect): CSSProperties => ({ left: r.x, top: r.y, width: r.w, height: r.h });
+
+/** The output chip (ui-language.md section 6): this week's projection in the building's own unit, buildingKey's tip. */
+function OutputChip({ s, name }: { s: GameState; name: string }) {
+  const k = buildingKey(s, name);
+  if (k.kind === 'none') return null;
+  const n = k.kind === 'need' ? (k.serves ? '✓' : '❗') : k.kind === 'housing' ? `${k.value}/${k.slots}` : num(k.value);
+  return <Chip size="sm" icon={<GoodOr good={k.good} icon={k.icon} />} n={n} short={k.kind === 'need' && !k.serves} tone={k.kind === 'prestige' ? 'prestige' : 'plain'} tip={k.tip} />;
+}
+
+/** A picture with its fallback (the old square building art), hidden when both are missing. */
+function HImg({ src, fb, className, style, k }: { src?: string; fb?: string; className?: string; style?: CSSProperties; k?: string }) {
+  const [at, setAt] = useState(0); // 0 its own, 1 the fallback, 2 hidden
+  useEffect(() => setAt(0), [src]);
+  const url = at === 0 ? src : at === 1 ? fb : undefined;
+  if (!url) return null;
+  return <img className={className} style={style} data-k={k} src={url} alt="" draggable={false} onError={() => setAt(a => (a === 0 && fb ? 1 : 2))} />;
+}
+
+/** One draw item. Rooms carry data-cell (and data-building) for the click; everything else takes no pointer. */
+function Draw({ it, fx, hit }: { it: Item; fx?: RaiseFx; hit?: boolean }) {
+  const r = it.rect;
+  if (it.name !== undefined) {
+    const chibi = it.cls.includes('chibi'), cls = `h${it.cls}${fx ? ` raise-${fx.phase}` : ''}${hit ? ' evt' : ''}`;
+    const tone = it.name && chibi ? { ['--c' as string]: SECTOR_TONE[sectorOf(it.name)] } : {};
+    if (it.cls.startsWith('decor')) return <HImg k={it.key} className="hdecor fg" src={it.src} fb={it.fb} style={{ left: r.x, top: r.y, height: r.h, opacity: it.opacity }} />;
+    return <div className={cls} data-k={it.key} data-cell={`${it.col},${it.floor}`} data-building={it.name || undefined} data-door={it.name ? SCREEN_OF[it.name] : undefined} style={{ ...box(r), ...tone }}>
+      {it.src && <HImg className={chibi ? 'ico' : undefined} src={it.src} fb={it.fb} />}</div>;
+  }
+  if (it.strip) return <div className={`h${it.cls}`} data-k={it.key} style={{ ...box(r), backgroundImage: it.src ? `url(${it.src})` : undefined, backgroundPosition: it.strip.replace(/ repeat-x$/, ''), backgroundRepeat: it.strip.endsWith('repeat-x') ? 'repeat-x' : 'no-repeat' }} />;
+  if (!it.src) return <div className={`h${it.cls.split(' ').join(' h')}`} data-k={it.key} style={box(r)} />;
+  if (it.mid) return <HImg k={it.key} className={`h${it.cls.split(' ')[0]} mid${it.flip ? ' flip' : ''}`} src={it.src} fb={it.fb} style={{ left: r.x, top: r.y, height: r.h, opacity: it.opacity }} />;
+  return <HImg k={it.key} className={`h${it.cls.split(' ').join(' h')}`} src={it.src} fb={it.fb} style={{ ...box(r), opacity: it.opacity }} />;
+}
+
+/** The world's picture: the land, the weather, the rooms with their particles, then the parts in front (D-1205's order). Pure display. */
+const World = memo(function World({ items, ground, w, season, painted, fx, hits, sources }: {
+  items: Item[]; ground: number; w: number; season: number; painted: boolean; fx: Record<string, RaiseFx>; hits: Set<string>; sources: ReturnType<typeof useHoldData>['particles'];
+}) {
+  const pano = items.filter(i => i.cls === 'pano'), rest = items.filter(i => i.cls !== 'pano');
+  const rooms = rest.filter(i => i.layer <= 1), front = rest.filter(i => i.layer > 1);
+  const fxBoxes = painted ? [...pano, ...items.filter(i => i.cls === 'room')].flatMap(i => (i.src ? [{ key: i.key, rect: i.rect, src: i.src }] : [])) : [];
+  return <>
+    {pano.map(i => <Draw key={i.key} it={i} />)}
+    {painted && <Weather season={season} w={w} ground={ground} />}
+    {rooms.map(i => <Draw key={i.key} it={i} fx={i.name ? fx[i.name] : undefined} hit={!!i.name && hits.has(i.name)} />)}
+    <RoomFx boxes={fxBoxes} sources={sources} />
+    {front.map(i => <Draw key={i.key} it={i} />)}
+  </>;
+});
+
+/** The labels over one room, at screen size: the plate (Titles), the Rooms layer's own labels (All), the build animation. */
+function RoomLabel({ s, cs, send, it, chibi, fx }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { it: Item; chibi: boolean; fx?: RaiseFx }) {
+  const name = it.name!, b = name ? s.base.buildings[name] : undefined, r = it.rect;
+  const style: CSSProperties = { left: r.x, top: r.y, width: `calc(${RW}px * var(--s))`, height: `calc(${RH}px * var(--s))` };
+  if (!b) return chibi ? null : <div className="hlab" style={style}><span className="hplate open"><span>{OPEN_NAME(it.floor!)}</span><small>open</small></span></div>;
+  const key = buildingKey(s, name);
+  const up = buildingTree(s, name).ready, rs = up ? findChoice(cs, 'open', x => x.screen === 'research' && x.id === name) : undefined;
+  const card = findChoice(cs, 'open', c => c.screen === 'building' && c.id === name), waste = tileWaste(s, name);
+  const badges: BadgeSpec[] = [
+    ...(key.idle ? [{ kind: 'idle' as const, tip: ['Idle', key.workers.length ? 'every worker is away' : 'nobody works here'] }] : []),
+    ...(key.eff != null ? [{ kind: 'lowEff' as const, tip: ['Efficiency', `${Math.round(key.eff * 100)}%: Prestige short`] }] : []),
+    ...(key.short ? [{ kind: 'short' as const, tip: ['Not served', key.short] }] : []),
+  ];
+  const marks = (badges.length > 0 || rs || waste) && <span className="hix hix-br">
+    {waste && <button type="button" className="hbadge tile" data-testid="tile-need" onClick={() => card && send(card)} {...tip(['Needs a tile', waste.text, `Open ${name}`])}>+ Tile <small>{waste.unused} WP</small></button>}
+    {rs && <button type="button" className="hbadge up" data-testid="tile-up" onClick={() => send(rs)} {...tip(['Upgrades', `▲${up} can be bought now`, 'Open its upgrades'])}>▲{up}</button>}
+    {badges.map(x => <Badge key={x.kind} kind={x.kind} tip={x.tip} />)}</span>;
+  const tier = it.tier ?? b.tier;
+  if (chibi) {
+    const away = new Set(awayIds(s)), faces = b.jobs.flatMap(j => j.workers).map(id => unitById(s, id)).filter(m => !!m);
+    return <div className="hlab chibi" data-building={name} data-cell={`${it.col},${it.floor}`} style={style}>
+      {fx && <RaiseOverlay fx={fx} />}
+      <span className="hcb">
+        <span className="hplate"><b className="tn">{ROMAN[tier]}</b><span>{name}</span></span>
+        <span className="hix"><OutputChip s={s} name={name} /></span>
+        {faces.length > 0 && <span className="hix htok">{faces.map(m => { const f = mercFace(m); return <span key={m.id} className={`tok${away.has(m.id) ? ' away' : ''}${m.thrall ? ' thrall' : ''}`} {...tip([m.name])}>{f ? <img src={f} alt="" /> : m.name.charAt(0)}</span>; })}</span>}
+        {marks}
+      </span>
+    </div>;
+  }
+  return <div className="hlab" data-building={name} data-cell={`${it.col},${it.floor}`} style={style}>
+    {fx && <RaiseOverlay fx={fx} />}
+    <span className="hplate"><b className="tn">{ROMAN[tier]}</b><span>{name}</span></span>
+    {marks}
+    <span className="hix hix-bl"><OutputChip s={s} name={name} /></span>
+  </div>;
+}
+
+/** A segmented switch of the bottom bar. */
+function Seg<T extends string>({ label, value, items, onPick, testid }: { label: string; value: T; items: [T, ReactNode, string?][]; onPick: (v: T) => void; testid: string }) {
+  return <span className="hseg" role="group" aria-label={label} data-testid={testid}>
+    <span className="hseg-l">{label}</span>
+    {items.map(([v, text, why]) => <button key={v} type="button" data-v={v} aria-pressed={v === value} disabled={!!why} className={v === value ? 'on' : undefined}
+      {...(why ? tip([String(label), why]) : {})} onClick={() => onPick(v)}>{text}</button>)}
+  </span>;
+}
+
+type Cam = { k: number; fx: number; fy: number; fly?: string; anim?: boolean };
+
+export function Hold({ s, cs, send, prefs, setPrefs }: ScreenProps) {
+  const v: HoldView = { ...VIEW, ...prefs.hold };
+  const set = <K extends keyof HoldView>(k: K, x: HoldView[K]): void => setPrefs(p => ({ ...p, hold: { ...VIEW, ...p.hold, [k]: x } }));
+  const season = dev('season', 4) ?? seasonAt(s, s.week).index + 1, tier = dev('tier', 6), biome = baseBiome(s);
+  const data = useHoldData(), painted = v.art === 'painted';
+  const { frame: fr, items } = useMemo(() => sceneOf(s, { art: v.art, fg: v.fg, layer: v.layer, season, biome, tier, anchors: data.anchors }), [s, v.art, v.fg, v.layer, season, biome, tier, data.anchors]);
+  const rooms = items.filter(i => i.name !== undefined && i.layer === 1);
+  const fx = useRaiseFxs(useMemo(() => Object.values(s.base.buildings).map(b => [b.name, b.tier] as [string, number]), [s]));
+  const hits = useMemo(() => new Set(eventBanner(s).map(b => b.target.building).filter((x): x is string => !!x)), [s]); // D-0406
+
+  // the camera: the zoom k over the fit, and the world point at the stage's centre; a fly-in is not held inside the world's edges
+  const stage = useRef<HTMLDivElement | null>(null);
+  const [size, setSize] = useState({ w: 0, h: 0 });
+  useEffect(() => {
+    const el = stage.current;
+    if (!el || typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(() => setSize({ w: el.clientWidth, h: el.clientHeight }));
+    ro.observe(el); setSize({ w: el.clientWidth, h: el.clientHeight });
+    return () => ro.disconnect();
+  }, []);
+  const fit = size.w && size.h ? Math.min(size.w / fr.w, size.h / fr.h) : 0;
+  const [cam, setCam] = useState<Cam>({ k: 1, fx: 0, fy: 0 });
+  const place = (c: Cam): { S: number; tx: number; ty: number } => {
+    const S = fit * c.k;
+    let tx = size.w / 2 - c.fx * S, ty = size.h / 2 - c.fy * S;
+    if (!c.fly) {
+      const ww = fr.w * S, wh = fr.h * S;
+      tx = ww <= size.w ? (size.w - ww) / 2 : Math.min(0, Math.max(size.w - ww, tx));
+      ty = wh <= size.h ? size.h - wh : Math.min(0, Math.max(size.h - wh, ty));
+    }
+    return { S, tx, ty };
+  };
+  const held = (c: Cam): Cam => { const p = place(c); return { ...c, fx: (size.w / 2 - p.tx) / (p.S || 1), fy: (size.h / 2 - p.ty) / (p.S || 1) }; };
+  const geo = useRef({ place, held, fit }); geo.current = { place, held, fit };
+  const zoomAt = (mx: number, my: number, by: number, anim = false): void => setCam(c => {
+    const g = geo.current, p = g.place(c), k = Math.min(Math.max(KMAX, c.k), Math.max(1, c.k * by)), S = g.fit * k;
+    if (!S || !p.S) return c;
+    const wx = (mx - p.tx) / p.S, wy = (my - p.ty) / p.S;
+    return g.held({ k, fx: wx + (size.w / 2 - mx) / S, fy: wy + (size.h / 2 - my) / S, anim });
+  });
+  useEffect(() => {
+    const el = stage.current;
+    if (!el) return;
+    const wheel = (e: WheelEvent): void => { e.preventDefault(); const r = el.getBoundingClientRect(); zoomAt(e.clientX - r.left, e.clientY - r.top, Math.exp(-e.deltaY * 0.0015)); };
+    el.addEventListener('wheel', wheel, { passive: false });
+    return () => el.removeEventListener('wheel', wheel);
+  });
+  const back = (): void => setCam(c => geo.current.held({ k: 1, fx: c.fx, fy: c.fy, anim: true }));
+  const flyTo = (it: Item): void => {
+    const k = (Math.min(size.w / RW, (size.h - PANEL) / RH) * 0.96) / (fit || 1), S = fit * k;
+    setCam({ k, fx: it.rect.x + RW / 2, fy: it.rect.y + RH / 2 + PANEL / 2 / (S || 1), fly: it.name, anim: true });
+  };
+  useEffect(() => {
+    if (!cam.fly) return;
+    const key = (e: KeyboardEvent): void => { if (e.key === 'Escape') back(); };
+    window.addEventListener('keydown', key);
+    return () => window.removeEventListener('keydown', key);
+  });
+  // drag to pan (past 4 px; the click that ends a drag is swallowed)
+  const drag = useRef<{ x: number; y: number; c: Cam; moved: boolean } | null>(null);
+  const down = (e: RPointerEvent<HTMLDivElement>): void => {
+    if (e.button !== 0 || (e.target as HTMLElement).closest('.hui')) return;
+    drag.current = { x: e.clientX, y: e.clientY, c: cam, moved: false };
+  };
+  const move = (e: RPointerEvent<HTMLDivElement>): void => {
+    const d = drag.current;
+    if (!d) return;
+    const dx = e.clientX - d.x, dy = e.clientY - d.y;
+    if (!d.moved && Math.hypot(dx, dy) < 4) return;
+    if (!d.moved) { d.moved = true; stage.current?.setPointerCapture?.(e.pointerId); }
+    const S = fit * d.c.k || 1;
+    setCam(geo.current.held({ k: d.c.k, fx: d.c.fx - dx / S, fy: d.c.fy - dy / S }));
+  };
+  const up = (): void => { const d = drag.current; drag.current = null; if (d?.moved) skipClick.current = true; };
+  const skipClick = useRef(false);
+  const click = (e: MouseEvent<HTMLDivElement>): void => {
+    if (skipClick.current) { skipClick.current = false; return; }
+    const at = (e.target as HTMLElement).closest('[data-cell]')?.getAttribute('data-cell');
+    const it = at ? rooms.find(i => `${i.col},${i.floor}` === at) : undefined;
+    if (it?.name && v.layer === 'rooms') flyTo(it);
+  };
+
+  const p = place(cam), par = Math.max(-fr.w * 0.05, Math.min(fr.w * 0.05, ((size.w / 2 - p.tx) / (p.S || 1) - fr.w / 2) * 0.3));
+  const flown = cam.fly ? s.base.buildings[cam.fly] : undefined;
+  const [building, setBuilding] = useState(false);
+  const doors = DOORS.flatMap(([id, label, icon]) => { const c = byId(cs, id); return c ? [{ id, label, icon, c }] : []; });
+  const names = Object.keys(s.base.buildings);
+  const shown = new Set(['end', 'board', ...doors.map(d => d.id), ...names.map(n => SCREEN_OF[n] ?? ''), ...cs.filter(c => c.cmd.t === 'open' && (c.cmd.screen === 'building' || c.cmd.screen === 'research')).map(c => c.id)]);
+  const builds = cs.filter(c => c.cmd.t === 'build').length;
+  return (
+    <section className="screen hold" data-testid="hold" data-art={v.art} data-lab={v.labels} data-layer={v.layer} data-fg={v.fg} data-zoom={cam.fly ? 'room' : cam.k > 1.001 ? 'in' : undefined}>
+      <div className="hstage" ref={stage} style={{ background: skyOf(season) }} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} onClick={click}>
+        <div className={`hworld${cam.anim ? ' anim' : ''}`} data-testid="hold-world"
+          style={{ width: fr.w, height: fr.h, transform: `translate(${p.tx}px, ${p.ty}px) scale(${p.S})`, ['--s' as string]: p.S || 1, ['--inv' as string]: 1 / (p.S || 1), ['--par' as string]: `${par}px` }}>
+          <World items={items} ground={groundLine(fr)} w={fr.w} season={season} painted={painted} fx={fx} hits={hits} sources={data.particles} />
+          {rooms.map(it => <RoomLabel key={it.key} s={s} cs={cs} send={send} it={it} chibi={!painted} fx={it.name ? fx[it.name] : undefined} />)}
+        </div>
+        <nav className="hdoors hui" data-testid="doors" aria-label="Doors">
+          {doors.map(d => <span key={d.id} className="door" data-door={d.id}><IconBtn icon={d.icon} tip={[d.label]} c={d.c} send={send}
+            badge={d.id === 'unknowns' && s.roster.tickets.length ? s.roster.tickets.length : d.id === 'inventory' ? (s.inv?.stacks ?? []).reduce((n, x) => n + x.n, 0) || undefined : d.id === 'relics' ? s.roster.relics.filter(r => !r.holder).length || undefined : undefined} /></span>)}
+          {!relicMenuOpen(s) && <span className="door" data-door="relics-locked" data-testid="relics-locked"><IconBtn icon="🏺" tip={['Relics', relicMenuState(s).state]} why={relicMenuState(s).state} badge={{ kind: 'lock' }} onClick={undefined} /></span>}
+          {!inventoryOpen(s) && <span className="door" data-door="inventory-locked" data-testid="inventory-locked"><IconBtn icon="🎒" tip={['Inventory', inventoryLine(s)]} why={inventoryLine(s)} badge={{ kind: 'lock' }} onClick={undefined} /></span>}
+        </nav>
+        <div className="hguide hui"><LibraryGuide s={s} cs={cs} send={send} /></div>
+        {flown && <RoomPanel s={s} cs={cs} send={send} b={flown} onBack={back} />}
+      </div>
+      <div className="hbar" data-testid="hold-bar">
+        <Seg label="Layer" testid="hold-layer" value={v.layer} onPick={x => set('layer', x)} items={[['rooms', '🏠 Rooms'], ['jobs', '👥 Jobs', 'Coming soon'], ['build', '🔨 Build', 'Coming soon']]} />
+        <Seg label="Art" testid="hold-art" value={v.art} onPick={x => set('art', x)} items={[['painted', 'Painted'], ['chibi', 'Chibi']]} />
+        <Seg label="Front" testid="hold-fg" value={v.fg} onPick={x => set('fg', x)} items={[['full', 'Full'], ['stairs', 'Faded stairs only'], ['faded', 'Faded'], ['hidden', 'Hidden']]} />
+        <Seg label="Labels" testid="hold-labels" value={v.labels} onPick={x => set('labels', x)} items={[['all', 'All'], ['titles', 'Titles'], ['off', 'Off']]} />
+        <span className="hseg" role="group" aria-label="Zoom">
+          <button type="button" data-testid="zoom-out" {...tip(['Zoom out'])} disabled={cam.k <= 1.001} onClick={() => zoomAt(size.w / 2, size.h / 2, 0.8, true)}>−</button>
+          <button type="button" data-testid="zoom-in" {...tip(['Zoom in'])} disabled={cam.k >= KMAX - 0.001} onClick={() => zoomAt(size.w / 2, size.h / 2, 1.25, true)}>+</button>
+        </span>
+        <button type="button" className="btn go hnew" data-testid="build-open" onClick={() => setBuilding(true)} {...tip(['New building', builds ? `${builds} affordable now` : 'nothing affordable yet'])}>
+          🏗️ New building{builds > 0 && <span className="hcount">{builds}</span>}</button>
+      </div>
+      {!inventoryOpen(s) && (s.inv?.stacks ?? []).some(x => x.n > 0) && <p className="binvlock" data-testid="inventory-lock-line">🎒 {inventoryLine(s)}</p>}
+      <p className="note" data-testid="base-biome">🗺️ {baseBiomeLine(s)}</p>
+      <Rest cs={cs} send={send} handled={['build', 'buyAndUpgrade', 'endWeek']} skip={[...shown]} />
+      <BuildMenu s={s} cs={cs} send={send} open={building} onClose={() => setBuilding(false)} onPick={send} />
+    </section>
+  );
+}
+
+/** The flown-in room's panel: its tier and name, output, the faces working there, its door (its own screen, else its card). */
+function RoomPanel({ s, cs, send, b, onBack }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { b: BuildingState; onBack: () => void }) {
+  const away = new Set(awayIds(s)), card = findChoice(cs, 'open', c => c.screen === 'building' && c.id === b.name);
+  const own: Choice | undefined = SCREEN_OF[b.name] ? byId(cs, SCREEN_OF[b.name]!) : undefined, door = own ?? card;
+  const faces = b.jobs.flatMap(j => j.workers).map(id => unitById(s, id)).filter(m => !!m);
+  return (
+    <div className="hpanel hui" data-testid="room-panel" style={{ height: PANEL }}>
+      <span className="hp-tier">{ROMAN[artTier(b)]}</span>
+      <div className="hp-what"><b>{b.name}</b><OutputChip s={s} name={b.name} /></div>
+      <div className="hp-faces">{faces.length ? faces.map(m => <PortraitCard key={m.id} m={m} size="xs" level={false} dim={away.has(m.id)} tip={[m.name, away.has(m.id) ? 'Away this week' : null]} />) : <span className="muted">Nobody works here</span>}</div>
+      <div className="hp-go">
+        {door && <button type="button" className="btn go" data-testid="room-open" onClick={() => send(door)}>Open ▸</button>}
+        {own && card && <button type="button" className="btn small" data-testid="room-card" onClick={() => send(card)} {...tip([`${b.name}: card`])}>⋯ Card</button>}
+        <button type="button" className="btn small" data-testid="room-back" onClick={onBack}>← the hold</button>
+      </div>
+    </div>
+  );
+}

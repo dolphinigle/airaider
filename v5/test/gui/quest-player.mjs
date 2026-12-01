@@ -39,7 +39,7 @@ const begin = page.locator('.k-modal-layer button:has-text("Begin the week")');
 if (await begin.count()) { await begin.first().click(); await page.waitForTimeout(300); }
 await page.waitForSelector('[data-testid="squad-send"]');
 await page.locator('[data-testid="squad-send"]').click();
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await page.locator('button:has-text("End week")').first().click();
 await page.locator('[data-testid="ew-confirm"]').click();
 check(await seen('[data-testid="run-stage"]'), 'the quest player opens');

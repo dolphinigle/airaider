@@ -43,7 +43,7 @@ await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), saveText);
 await page.reload();
 await click('button:has-text("Continue")');
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 for (const [i, n] of NAMES.entries()) {
   await click('[data-door="roster"]'); await page.waitForSelector('[data-testid="roster-cards"]');
   if (i === 0) await shot('roster');
@@ -53,15 +53,15 @@ for (const [i, n] of NAMES.entries()) {
   await click('.mc-loop'); await page.waitForSelector('.mc-strip.v2', { timeout: 5000 }).catch(() => console.log('no v2 strip for', n));
   await page.waitForTimeout(300);
   await shot(`merc-${i}`);
-  await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
+  await click('.shead button:has-text("←")'); await page.waitForSelector('[data-testid="hold"]');
 }
 // the fields: the first production building whose tiles have a worker, its card's tiles playing the work loop (D-0572)
 for (const name of ['Farm', 'Work Yard', "Hunter's Lodge", 'Mine', 'Pasture', 'Kitchen', 'Workshop']) {
-  const bt = page.locator(`[data-building="${name}"] button.pic`);
+  const bt = page.locator(`.hroom[data-building="${name}"]`);
   if (!(await bt.count())) continue;
-  await bt.first().click(); await page.waitForTimeout(600);
-  if (await page.locator('.tl-worker').count()) { await page.waitForTimeout(500); await shot('fields'); await page.locator('.tl-map').first().screenshot({ path: join(OUT, 'fields-map.png') }); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); break; }
-  await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
+  await bt.first().dispatchEvent('click'); await click('[data-testid="room-open"]'); await page.waitForTimeout(600);
+  if (await page.locator('.tl-worker').count()) { await page.waitForTimeout(500); await shot('fields'); await page.locator('.tl-map').first().screenshot({ path: join(OUT, 'fields-map.png') }); await click('.shead button:has-text("←")'); await page.waitForSelector('[data-testid="hold"]'); break; }
+  await click('.shead button:has-text("←")'); await page.waitForSelector('[data-testid="hold"]');
 }
 await page.screenshot({ path: join(OUT, 'base.png') });
 await click('[data-door="board"]'); await page.waitForSelector('[data-testid="poster"]'); await shot('board');
@@ -77,7 +77,7 @@ for (let k = 0; k < 8; k++) { // one toggle at a time, reading the grid afresh: 
 }
 await page.waitForTimeout(300);
 await shot('squad');
-await click('[data-testid="squad-send"]'); await page.waitForSelector('.tile');
+await click('[data-testid="squad-send"]'); await page.waitForSelector('[data-testid="hold"]');
 await click('button:has-text("End week")');
 await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
 const caught = sel => page.waitForFunction(q => !!document.querySelector(q), sel, { polling: 'raf', timeout: 20000 }).then(() => true, () => false);
