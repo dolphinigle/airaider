@@ -9,7 +9,7 @@
 - **Quest play: built for the designer's playthrough (D-1103 points 160-162; E-0387, D-1107, D-1108), on main.** The full list: E-0387; the one ability system D-1109; hits in steps D-1111 (E-0392: easy, medium, hard packed 12/12, nightmare packed 10/12). Pages: Quest Play (https://claude.ai/artifact/9vTR4x1u9P2BFGgMpFFnka), Foe Archetypes (https://claude.ai/artifact/WBVCxrsRuj9LB9Z81KsYk7), Enemy Mods (https://claude.ai/artifact/PwsoTFfzSgQnbsFKBcdMxG); balance.md R93, R100-R102.
 
 - **Names built (D-1186; E-0418). Southern 667/506 (sources dry). FT-058 built (D-1191).**
-- **Awaiting the designer: art pipeline (E-0422); the hold (D-1195 to D-1199, E-0426).**
+- **Hold settled (D-1193-D-1199, E-0426). Next: room, chibi prompts. Awaiting: E-0422.**
 - **Jobs board (E-0427 v6): awaits the designer,** https://claude.ai/artifact/MX6XdHhJUx2897piZhUWPY.
 - **Relics D-1178 to D-1183 and their pictures (E-0417) on main, to playtest.** Parked (D-1103 point 728): BT-022 (remind), R35/R38/R87 until the playtest.
 

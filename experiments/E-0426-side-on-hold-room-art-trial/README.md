@@ -116,7 +116,7 @@ The designer's call on the room view; the jobs menu redesign (research running).
 
 ## Round 9 (D-1103 point 826; D-1199)
 
-- **Page version 7** (same link):
+- **Page versions 7 and 8** (same link; version 8 drops the Mine's ore vein too, D-1103 point 827):
   - chibi mode drops the stairs and the scenery (decorations were already gone);
   - the special-cell bonus chips (hot vent +10%, ore vein) and the spring cell are removed, and so are the key's "special cell" entry and badge;
   - the bottom bar's labels are fixed after Haiku found "Foreground" clipped.

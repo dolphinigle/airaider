@@ -3,7 +3,7 @@ id: D-1199
 title: The hold is the game's main screen with open-ended layers (like Civilization's lenses); chibi mode is square icons in 16:9 cells, with corridors but no stairs, decorations or scenery; special cells give no bonuses
 status: accepted
 date: 2026-12-01
-decided-by: designer      # the rulings are the designer's (D-1103 point 826); hiding the scenery in chibi mode and keeping the Mine's ore-vein placement rule are Claude's
+decided-by: designer      # the rulings are the designer's (D-1103 points 826, 827); hiding the scenery in chibi mode is Claude's; the ore vein's removal is point 827
 supersedes: []
 amends: [D-1194, D-1198]
 superseded-by:
@@ -23,8 +23,8 @@ E-0426 round 8 put the jobs board into the hold's Jobs layer and proposed chibi 
   - corridors stay;
   - stairs and decorations go;
   - Claude's addition: the scenery (clouds, mountains, soil specks) goes too.
-- **Special cells give no bonuses** (amends D-1194): no "+10%" on a hot vent or an ore vein, and no spring or cave bonuses. Claude kept one placement rule, a Mine digs on an ore vein, since it is not a bonus; the designer may drop it too.
+- **No special cells** (amends D-1194): no bonuses (no "+10%" on a hot vent or an ore vein, no spring or cave), and, per D-1103 point 827 ("mine one: yea just remove, its annoying"), no ore vein for the Mine either. A Mine is placed below ground like any dug room.
 
 ## Consequences
 
-The hold's special cells shrink to the ore vein; the spring, hot vent and cave leave the design.
+Special cells leave the hold's design entirely; the placement rules are now: Farm and Pasture on the ground floor, Mine and Torture Chamber below ground, everything else anywhere.
