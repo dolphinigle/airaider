@@ -542,3 +542,16 @@ Then, verbatim (D-1103 point 799): "i think the issue is mostly "presentational"
 
 Once the final game has achievements, each one rewards a cosmetic trophy decoration that names its deed (a boss's horn, a captured banner) and is placed in the hold's corridors in Build mode. Until then, decorations come as Prestige rewards.
 
+
+## FT-063 — Our own AI server for the real game
+
+**Status:** for the real game. The designer, verbatim (D-1103 point 856): "for real game, we want to make our AI server with our AI tokens -- our ai server forwwards the requests to openai, for example, the image generation clients just send their inputs, our ai server will do the heavy lifting such as creating the templates etc"
+
+The shipped game holds no provider keys. Clients send only their inputs (a unit's look, a building, a quest's beats) to our AI server. The server:
+- owns the prompt templates, such as E-0428's `art.mjs` and the quest prompts;
+- fills the templates in;
+- calls OpenAI and the other providers with our tokens;
+- does the post-processing (cutting, checks, particle reads);
+- returns finished assets or text.
+
+Today's v5 proxy (`v5/server`, `src/ai/proxy.ts`) is the seed: it forwards text calls for the prototype.
