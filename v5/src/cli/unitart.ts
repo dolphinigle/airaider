@@ -72,7 +72,7 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
   try {
     r = await t.regenerate(artInput(m), { key: t.key, onStep: (n, of, label) => out(`[${n}/${of}] ${label}`) });
   } catch (e) {
-    out(`! The redraw failed: ${e instanceof Error ? e.message : String(e)}. Nothing was kept; you can try again.`);
+    out(`! The redraw failed: ${(e instanceof Error ? e.message : String(e)).replace(/[.\s]+$/, '')}. Nothing was kept; you can try again.`);
     return s;
   }
   const res = step(s, { t: 'artDrawn', merc: m.id, look: r.look, art: { ...r.art, week: s.week } });
