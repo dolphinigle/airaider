@@ -5,7 +5,7 @@
 //   POST /ai/log   an AiCallRecord → appended to saves/ai-calls.jsonl
 //   GET  /ai/log?n=N → the last N records (default 200, at most 1000), newest first (the GUI's AI log)
 //   POST /ai/crash a GUI crash report (error, stack, screen, the saves) → appended to saves/crashes.jsonl, for Claude to read
-//   POST /ai/art/start { input: ArtInput } → { job }: one unit art regenerate (D-1215, server/unitart.ts; one at a time, about 2 minutes)
+//   POST /ai/art/start { input: ArtInput } → { job }: one unit art regenerate (D-1215, server/unitart.ts; one at a time, about 3 minutes)
 //   GET  /ai/art/job?id=… → { step, of, label, done, error?, result?: { look, art } } (jobs kept an hour; a reload loses the id, not the run)
 //   /ai/ping's `art` is true when the regenerate can run: the OpenAI key, the claude CLI (Haiku reads) and python3 with numpy and PIL
 // Run: npm run ai-proxy (npm run gui starts it beside Vite). Port 3212 (AI_PROXY_PORT to change); v4's 3211 is never touched.
@@ -55,7 +55,7 @@ createServer(async (req, res) => {
     if (req.method === 'POST' && req.url === '/ai/art/start') { // D-1215: the unit art regenerate
       const { input } = JSON.parse(await body(req)) as { input?: ArtInput };
       if (!art || !key) return send(res, 503, { error: 'The art regenerate needs the OpenAI key, the claude CLI and python3 on the server' });
-      if (!input || typeof input.id !== 'string' || typeof input.heightCm !== 'number' || typeof input.race !== 'string') return send(res, 400, { error: 'no unit given' });
+      if (!input || typeof input.id !== 'string' || typeof input.heightCm !== 'number' || !(input.heightCm > 0 && input.heightCm < 1000) || typeof input.race !== 'string') return send(res, 400, { error: 'no unit given' });
       return send(res, 200, { job: startJob(onStep => regenerate(input, { key, onStep })) });
     }
     if (req.method === 'GET' && req.url?.split('?')[0] === '/ai/art/job') {

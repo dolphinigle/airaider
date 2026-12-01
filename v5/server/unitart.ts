@@ -118,13 +118,13 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<{ look: Uni
 
     step(LABELS[2]!);
     t = Date.now();
-    const sp = await generateImage(o.key, pSplash, f);
+    const sp = await generateImage(o.key, pSplash, f).catch(e => { throw new Error(`The splash and faces could not be drawn (${e instanceof Error ? e.message : String(e)})`); });
     calls.push({ step: 'splash', model: 'gpt-image-2.5-sunburst', tokensIn: sp.usage?.input_tokens ?? 0, tokensOut: sp.usage?.output_tokens ?? 0, usd: sp.usd, seconds: (Date.now() - t) / 1000 });
     writeFileSync(join(run, 'splash.png'), sp.png);
 
     step(LABELS[3]!);
     t = Date.now();
-    const sh = await editImage(o.key, pSheet, [readFileSync(TEMPLATE), sp.png], SHEET_SIZE, f);
+    const sh = await editImage(o.key, pSheet, [readFileSync(TEMPLATE), sp.png], SHEET_SIZE, f).catch(e => { throw new Error(`The sprite sheet could not be drawn (${e instanceof Error ? e.message : String(e)})`); });
     calls.push({ step: 'sheet', model: 'gpt-image-2.5-sunburst', tokensIn: sh.usage?.input_tokens ?? 0, tokensOut: sh.usage?.output_tokens ?? 0, usd: sh.usd, seconds: (Date.now() - t) / 1000 });
     writeFileSync(join(run, 'sheet.png'), sh.png);
 

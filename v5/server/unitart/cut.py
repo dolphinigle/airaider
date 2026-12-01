@@ -6,7 +6,8 @@ figure, the ruler and the Haiku idle read, the canvas) and sep3.py (masks, bands
 
 Reads <rundir>/splash.png (the splash and four faces, 1024x1024) and <rundir>/sheet.png (the 14 frames, 1280x1008, drawn on t-v76.png).
 Writes into <rundir>: u-splash.webp, u-face{,-happy,-serious,-shocked}.webp (256x256), u-<frame>.webp (640x512, the attack 1280x512;
-2.2773 px a cm, the lowest figure row on y 501), idle-ruler.jpg, u.fx.json and u-overlay.jpg (tools/fx-read.py), report.json.
+2.2773 px a cm, the lowest figure row on y 501; a part with nothing drawn gets a blank file and a flag), idle-ruler.jpg, u.fx.json
+and u-overlay.jpg (tools/fx-read.py), report.json.
   --no-ai   no claude CLI call: the height read falls back to the idle's alpha box (or UNITART_READ), no image check
   --no-fx   no effects read (tools/fx-read.py calls Haiku itself)
   UNITART_READ=<json file>  a canned height read ({"answer_raw": "..."} or {"skull_top", "feet_bottom"}) in place of the Haiku call
@@ -60,12 +61,21 @@ SHEET_Q = ("Image 1 is a character's sprite sheet; image 2 is the same character
 def step(n, label): print(f'STEP {n} {label}', flush=True)
 
 
+def grow(m, r):
+    """m widened by r px up, down, left and right."""
+    out = m.copy()
+    for d in range(1, r + 1):
+        out[d:] |= m[:-d]; out[:-d] |= m[d:]; out[:, d:] |= m[:, :-d]; out[:, :-d] |= m[:, d:]
+    return out
+
+
 def masks(im):
-    """cyan (the separators, as sep3 finds them), line (cyan with the line's darker anti-aliased teal edge: removed from a figure
-    next to a line, as the fringe column beside a separator otherwise reads as figure; m702's live splash), alpha."""
+    """cyan (the separators, as sep3 finds them), line (cyan with the line's darker anti-aliased teal edge within 3 px of it: removed from
+    a figure next to a line, as the fringe column beside a separator otherwise reads as figure, m702's live splash; a teal figure away
+    from any line stays figure), alpha."""
     r, g, b, a = [im[..., i].astype(int) for i in range(4)]
     cy = (b > 150) & (g > 100) & (b - r > 50) & (a > 40)
-    return cy, cy | ((g - r > 50) & (b - r > 50) & (a > 40)), a > 40
+    return cy, cy | ((g - r > 50) & (b - r > 50) & (a > 40) & grow(cy, 3)), a > 40
 
 
 def bands(idx):
@@ -149,8 +159,9 @@ def cells_of(im):
     return cells, rows, lines, d_h, border(cy)
 
 
-def figure(c):
-    _, cl, ca = masks(c); near = np.zeros_like(cl); near[:6] = near[-6:] = True; near[:, :6] = near[:, -6:] = True
+def figure(cl, ca):
+    """A cell's figure: its alpha minus the line (masks() on the whole sheet, cropped: the line itself lies outside the cell) within 6 px of its border."""
+    near = np.zeros_like(cl); near[:6] = near[-6:] = True; near[:, :6] = near[:, -6:] = True
     return ca & ~(cl & near)
 
 
@@ -178,7 +189,7 @@ def haiku(images, text, system):
     images: [(bytes, media_type)]. Returns (result text, the CLI's list cost)."""
     msg = {'type': 'user', 'message': {'role': 'user', 'content': [
         *[{'type': 'image', 'source': {'type': 'base64', 'media_type': mt, 'data': base64.b64encode(b).decode()}} for b, mt in images], {'type': 'text', 'text': text}]}}
-    env = {k: v for k, v in os.environ.items() if k != 'ANTHROPIC_API_KEY'}
+    env = {k: v for k, v in os.environ.items() if k not in ('ANTHROPIC_API_KEY', 'OPENAI_API_KEY')}
     out = subprocess.run([claude_bin() or 'claude', '-p', '--model', 'haiku', '--input-format', 'stream-json', '--output-format', 'stream-json', '--verbose', '--tools', '',
                           '--strict-mcp-config', '--disable-slash-commands', '--no-session-persistence', '--system-prompt', system],
                          input=json.dumps(msg) + '\n', capture_output=True, text=True, cwd=tempfile.mkdtemp(prefix='unitart-'), env=env, timeout=300).stdout
@@ -260,9 +271,9 @@ def main():
     im = np.asarray(Image.open(sh_path).convert('RGBA')); H, W = im.shape[:2]
     cells, rows, lines, d_h, bcy = cells_of(im)
     if len(cells) != len(NAMES): print(f'{len(cells)} cells found, {len(NAMES)} expected', file=sys.stderr); sys.exit(4)
-    frames, figs = {}, {}
+    frames, figs = {}, {}; _, LN, AL = masks(im)
     for (x0, y0, x1, y1), n in zip(cells, NAMES):
-        c = im[y0:y1, x0:x1]; f = figure(c); ys, xs = np.where(f)
+        c = im[y0:y1, x0:x1]; f = figure(LN[y0:y1, x0:x1], AL[y0:y1, x0:x1]); ys, xs = np.where(f)
         if not len(ys): frames[n] = {'cell': [int(x0), int(y0), int(x1), int(y1)], 'empty': True, 'pass': False}; continue
         e = edges(f); figs[n] = (c, f)
         frames[n] = {'cell': [int(x0), int(y0), int(x1), int(y1)], 'edges_px': e, 'pass': ok(e), 'feet_gap_px': int(c.shape[0] - 1 - ys.max()),
@@ -275,10 +286,12 @@ def main():
     checks = {'splash': splash, 'size': [W, H], 'row_heights': [y1 - y0 for y0, y1 in rows], 'lines': lines, 'cells_found': len(cells),
               'stray': {'row_lines_drawn': [list(map(int, b)) for b in d_h]}, 'border_cyan_pct': bcy, 'frames': frames,
               'frames_pass': sum(1 for v in frames.values() if v['pass']), 'standing_vs_idle_pct': stand}
-    bad = [n for n in NAMES if not frames[n]['pass']]
+    empty = [n for n in NAMES if frames[n].get('empty')] + [k for k, v in {'splash': splash['splash'], **splash['faces']}.items() if v.get('missing')]
+    if empty: flags.append('Nothing drawn for: ' + ', '.join(empty))
+    bad = [n for n in NAMES if not frames[n]['pass'] and not frames[n].get('empty')]
     if bad: flags.append('Some frames touch their edge: ' + ', '.join(bad))
-    if not splash['splash'].get('pass'): flags.append('The splash touches its edge or the line')
-    badf = [k.replace('face-', '') if k != 'face' else 'neutral' for k, v in splash['faces'].items() if not v.get('pass')]
+    if not splash['splash'].get('pass') and not splash['splash'].get('missing'): flags.append('The splash touches its edge or the line')
+    badf = [k.replace('face-', '') if k != 'face' else 'neutral' for k, v in splash['faces'].items() if not v.get('pass') and not v.get('missing')]
     if badf: flags.append('Some faces touch an edge: ' + ', '.join(badf))
     if len(d_h) != 2: flags.append(f'The sheet has {len(d_h)} row lines, 2 expected (a stray line or a missing one)')
     sb = {**{'sheet ' + k: v for k, v in bcy.items() if v > BORDER_PCT}, **{'splash ' + k: v for k, v in splash['border_cyan_pct'].items() if v > BORDER_PCT}}
@@ -301,10 +314,12 @@ def main():
         if n == 'attack': bandm = bandm[:, :bandm.shape[1] // 2]
         bx = np.where(bandm)[1]; ax = float(np.median(bx)) if len(bx) else c.shape[1] / 2
         img = Image.fromarray(c, 'RGBA'); img = img.resize((max(1, round(img.width * s)), max(1, round(img.height * s))), Image.LANCZOS)
-        cv = Image.new('RGBA', (2 * CW if n == 'attack' else CW, CH)); cv.paste(img, (round(CW / 2 - ax * s), round(GROUND - g * s)), img)
+        cv = Image.new('RGBA', (2 * CW if n == 'attack' else CW, CH)); cv.paste(img, (round(CW / 2 - ax * s), round(GROUND - g * s)))
         cv.save(os.path.join(rundir, f'u-{n}.webp'), 'WEBP', lossless=True, exact=True); canv[n] = cv
         ce = edges(np.asarray(cv)[..., 3] > 40); frames[n]['canvas_edges_px'] = ce
         if any(v > TOUCH_PX for v in ce.values()): clip.append(n)
+    for n, (w, h) in [(n, (2 * CW if n == 'attack' else CW, CH)) for n in NAMES if n not in canv] + [(k, (256, 256)) for k in FACES] + [('splash', (256, 256))]:
+        if not os.path.exists(os.path.join(rundir, f'u-{n}.webp')): Image.new('RGBA', (w, h)).save(os.path.join(rundir, f'u-{n}.webp'), 'WEBP', lossless=True, exact=True)
     checks['canvas_clip'] = clip; checks['scale'] = round(s, 4)
     if clip: flags.append('Cut off at the frame edge in the game: ' + ', '.join(clip))
 
@@ -326,7 +341,8 @@ def main():
     if no_fx or no_ai: report['fx'] = {'skipped': True}
     else:
         spec = f'u={os.path.join(rundir, "u")}:merc' + (f'|{hint}' if hint else '')
-        p = subprocess.run(['python3', os.path.join(REPO, 'tools', 'fx-read.py'), rundir, spec], capture_output=True, text=True, cwd=REPO, timeout=900)
+        p = subprocess.run(['python3', os.path.join(REPO, 'tools', 'fx-read.py'), rundir, spec], capture_output=True, text=True, cwd=REPO, timeout=900,
+                           env={k: v for k, v in os.environ.items() if k not in ('ANTHROPIC_API_KEY', 'OPENAI_API_KEY')})  # Haiku on the login, as haiku()
         fxp = os.path.join(rundir, 'u.fx.json')
         if p.returncode == 0 and os.path.exists(fxp):
             fx = json.load(open(fxp)); report['fx'] = {'ok': fx['checks']['ok'], 'flags': fx['checks']['flags'], 'cli_cost_usd': fx.get('cost', 0)}
