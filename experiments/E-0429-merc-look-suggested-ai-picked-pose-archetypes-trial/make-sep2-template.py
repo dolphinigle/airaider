@@ -34,7 +34,13 @@ for r, (y0, y1) in enumerate(ROWS):
         wd = x1 - x0; top, ground = y0 + TOPM, y1 - 1  # ground: the cell's last row
         f, bh = pick[k]
         fa = np.asarray(f)[..., 3] > 40; fy = np.where(fa.any(1))[0]; ftop, fbot = int(fy.min()), int(fy.max())
-        if VAR == 'sep3':
+        if VAR == 'free75':
+            # the designer: "the sample unit should be so it with its head is roughly 75%": one scale for the sheet, a standing sample's hair
+            # top at 75% of the cell height above the cell bottom; the other poses at that scale (E-0211's serious-figure rule); no shrinking
+            sf, sbh = G['sf'], G['sbh']; sfa = np.asarray(sf)[..., 3] > 40; sbot = int(np.where(sfa.any(1))[0].max())
+            s = 0.75 * CELL_H / (fbot - hair_top(f)) if k in STAND else (0.75 * CELL_H / (sbot - hair_top(sf))) * sbh / bh
+            hy = None
+        elif VAR == 'sep3':
             # E-0211's scale: a standing sample's hair top meets the head line at ground - height_cm * px-per-cm; the others keep the
             # straight-standing serious figure's scale with E-0211's head-size factors; any pose too wide for its cell is capped
             sf, sbh = G['sf'], G['sbh']; sfa = np.asarray(sf)[..., 3] > 40; sbot = int(np.where(sfa.any(1))[0].max())
@@ -47,13 +53,14 @@ for r, (y0, y1) in enumerate(ROWS):
         f2 = f.resize((max(1, round(f.width * s)), max(1, round(f.height * s))), Image.LANCZOS)
         a = np.asarray(f2)[..., 3] > 40; ys, xs = np.where(a)
         px, py = round(x0 + wd / 2 - f2.width / 2), ground - int(ys.max())  # its lowest opaque row on the ground row
-        if VAR == 'sep3': px = min(max(px, x0 + 4), x1 - 4 - f2.width)  # E-0211's position clamp (when wider than the cell it ends past the left edge)
+        if VAR in ('sep3', 'free75'): px = min(max(px, x0 + 4), x1 - 4 - f2.width)  # E-0211's position clamp (when wider than the cell it ends past the left edge)
         im.paste(f2, (px, py), f2)
         meas.append({'cell': k, 'standing': k in STAND, 'cell_box': [x0, y0, x1, y1], 'sample_box': [px + int(xs.min()), py + int(ys.min()), px + int(xs.max()) + 1, py + int(ys.max()) + 1],
                      'height_fill': round((ys.max() - ys.min() + 1) / (y1 - y0), 3), 'width_fill': round((xs.max() - xs.min() + 1) / (x1 - x0), 3),
-                     'scale_capped': bool(s == (wd - 12) / f.width), 'head_line_y_full': hy,
+                     'scale_capped': bool(s == (wd - 12) / f.width), 'head_line_y_full': hy, 'hair_top_pct': round(100 * (ground - (py + (hair_top(f2) if k in STAND else int(ys.min())))) / CELL_H, 1),
+                     'width_over_cell_px': max(0, int(xs.max() - xs.min() + 1) - wd),
                      'past_left_px': max(0, x0 - (px + int(xs.min()))), 'past_right_px': max(0, (px + int(xs.max()) + 1) - x1)})
-        if wd < 300:  # the head line in the narrow cells only, as E-0211 (not the wide attack cell)
+        if wd < 300 and VAR != 'free75':  # the head line in the narrow cells only, as E-0211 (not the wide attack cell); free75 has none
             for xx in range(x0 + 8, x1 - 8, 24): d.line((xx, hy, xx + 12, hy), fill=YEL, width=LW)
         k += 1
 for r in range(2): d.rectangle((0, ROWS[r][1], W - 1, ROWS[r][1] + LW - 1), fill=CYAN)  # the row separators, edge to edge

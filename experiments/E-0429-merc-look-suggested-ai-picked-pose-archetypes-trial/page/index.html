@@ -123,12 +123,12 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
 <section class="band"><div class="wrap top">
   <div>
     <h1>Luna makes every look its own and builds most poses on the dealt ideas</h1>
-    <p class="lede">Six mercs from your games and one regenerate, run end to end: the engine's deal, one Luna call, then the splash, the sheet and the height read. The trial cost $1.03 in all, including a redraw after the first splashes and faces came out clipped, the separator test that fixed it, a round on the new template, and the no-head-line and square-faces tests. Per merc it comes to about $0.07 and two minutes.</p>
+    <p class="lede">Six mercs from your games and one regenerate, run end to end: the engine's deal, one Luna call, then the splash, the sheet and the height read. The trial cost $1.10 in all, including a redraw after the first splashes and faces came out clipped, the separator test that fixed it, a round on the new template, the no-head-line and square-faces tests, and the 75% sample. Per merc it comes to about $0.07 and two minutes.</p>
     <div class="ask">
       <b>For you to decide</b>
       <ol>
         <li><b>Faces: gaps again, not lines?</b> With gaps between the faces, 8 of 8 were clear. With lines between them, 0 of 8, square parts or not: each face grows to fill its part. My pick: one line beside the faces, gaps between them, square wording kept.</li>
-        <li><b>Sprites without the head line: keep it, with room asked for?</b> Haiku's read of the idle put the feet within 2 px and Firoz's head within 1 px, and the frames held one size, so the scale can come from the read. What failed is "as large as fits". My pick: keep this, and ask for one size that leaves clear space above the tallest pose in every cell, then one more try on Firoz and Hedran ($0.07).</li>
+        <li><b>Sprites: the 75% sample, no head line?</b> As clean as the head-line template (22 of 28 frames clear against 21), one size across each sheet, and Haiku's idle read sets the height. My pick: keep it, give the attack sample a short effect that ends inside its cell, and one more try on Firoz and Hedran ($0.07).</li>
         <li><b>Does an archetype edit rewrite the bio too?</b> In the regenerate, Nozomi became a "Sunny foodie", but her AI-written bio still says "still keeping score of every slight", so her new look kept "a private ledger of every slight". My pick: an archetype edit rewrites the bio the AI wrote, and lore the player typed stays.</li>
         <li><b>Look family and clothes are always Luna's own (0 of 6 taken as dealt).</b> It reads the four suggestions and writes something new from the merc's background and personality, for example the whaler's astrolabe or the armorsmith's pay ledger. My pick: keep it, since the suggestions are doing their job as inspiration.</li>
       </ol>
@@ -140,6 +140,31 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
     <div class="key"><span><span class="sw" style="background:var(--read)"></span>built on a dealt idea</span><span><span class="sw" style="background:var(--line)"></span>Luna's own</span></div>
     <p class="mut" style="font-size:13px;margin-top:8px">When it used a dealt idea, it spread its choices across the options: idea 1 23 times, idea 2 27 times, idea 3 25 times. Its own leisure pose in 5 of 6 mercs. Wind-up, attack, hurt, victory, rest and the four faces were always built on a dealt idea.</p>
   </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Sample at 75%, no head line: as clean as the head line, the scale holds, and the attack still runs off the edge</h2>
+  <p>Your setup. The template has the stand-in samples back, every standing one with its head top at 75% of the cell, feet on the cell bottom, all at one scale, and no head line. The prompt gives no size: it says to draw the character at the stand-in's scale, one size throughout. Haiku reads the idle's head and feet, and the sheet is scaled to the merc's height.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Check</th><th>Head line (new template)</th><th>No line, no sample</th><th>Sample at 75%</th></tr></thead><tbody>
+    <tr><td data-l="Check"><b>Frames clear, Firoz</b></td><td data-l="Head line">12 of 14</td><td data-l="No line, no sample">4 of 14</td><td data-l="Sample at 75%">12 of 14</td></tr>
+    <tr><td data-l="Check"><b>Frames clear, Hedran</b></td><td data-l="Head line">9 of 14</td><td data-l="No line, no sample">9 of 14</td><td data-l="Sample at 75%">10 of 14</td></tr>
+    <tr><td data-l="Check"><b>Idle height, % of the cell (Firoz / Hedran, horns in)</b></td><td data-l="Head line">85 / 93</td><td data-l="No line, no sample">99 / 95</td><td data-l="Sample at 75%">85 / 86</td></tr>
+    <tr><td data-l="Check"><b>Standing frames against the idle (walk aside)</b></td><td data-l="Head line">not measured</td><td data-l="No line, no sample">99 to 101% / 95 to 100%</td><td data-l="Sample at 75%">98 to 101% / 98 to 102%</td></tr>
+    <tr><td data-l="Check"><b>Attack off the right edge</b></td><td data-l="Head line">both</td><td data-l="No line, no sample">both</td><td data-l="Sample at 75%">both</td></tr>
+    <tr><td data-l="Check"><b>Border drawn</b></td><td data-l="Head line">no</td><td data-l="No line, no sample">no</td><td data-l="Sample at 75%"><b>Hedran: yes</b>, on three sides</td></tr>
+    <tr><td data-l="Check"><b>Rows (template: equal), Firoz / Hedran</b></td><td data-l="Head line">345-342-306 / 333-327-332</td><td data-l="No line, no sample">344-343-311 / 344-324-327</td><td data-l="Sample at 75%">348-337-309 / 336-316-338</td></tr>
+  </tbody></table></div>
+  <ul class="tight" style="margin-top:12px">
+    <li><b>Haiku's idle read:</b> Firoz head 2 px and feet 3 px from the figure's edges; Hedran feet exact, head under the horns as asked. Scaled: Firoz 177 cm, Hedran 194 cm to the skull.</li>
+    <li><b>The model draws bigger than the sample</b> (85% against 75%), but at one size across the sheet, so the read corrects it.</li>
+    <li><b>The attack ran off the right edge in every round, on both mercs.</b> The attack cell's sample has no effect drawn, so nothing shows where the effect stops. Next fix: give that sample a short effect ending well inside the cell.</li>
+    <li><b>Haiku missed Hedran's border;</b> code caught it.</li>
+  </ul>
+  <div class="rawgrid"><figure><div class="ck0"><img src="e0429/raw/template-free75.webp" alt="Template: samples at 75%, no head line" loading="lazy"></div><figcaption>Template: samples at 75%, one for every height</figcaption></figure><figure><div class="ck0"><img src="e0429/raw/firoz-free75-sheet.webp" alt="Firoz: sheet as drawn on the 75% template" loading="lazy"></div><figcaption>Firoz, as drawn</figcaption></figure><figure><div class="ck0"><img src="e0429/raw/hedran-free75-sheet.webp" alt="Hedran: sheet as drawn on the 75% template" loading="lazy"></div><figcaption>Hedran, as drawn</figcaption></figure></div>
+  <p class="mut" style="font-size:14px;margin:12px 0 4px">Cut and scaled by Haiku's read, both strips at one scale and shown at the same zoom, so their heights compare (scroll sideways):</p>
+  <div class="scroll plate" style="line-height:0"><img src="e0429/firoz-free75-strip.webp" alt="Firoz: frames scaled by the idle read" loading="lazy" style="width:1903px;max-width:none;height:auto"></div>
+  <div class="scroll plate" style="line-height:0;margin-top:8px"><img src="e0429/hedran-free75-strip.webp" alt="Hedran: frames scaled by the idle read" loading="lazy" style="width:2376px;max-width:none;height:auto"></div>
+  <p class="mut" style="font-size:14px;margin-top:12px">My choices, not from a rule: the 75% is taken at the standing samples' hair top, the other poses at E-0211's scale; the prompt says "the stand-in's scale" and adds a line for seated poses; the strips sit on one ground row with 16 px above the tallest frame. Spend so far $1.10 of $2.</p>
 </div></section>
 
 <section class="band"><div class="wrap">

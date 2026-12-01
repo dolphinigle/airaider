@@ -46,15 +46,22 @@ const FREE = {
   8: 'Size: choose one size for the character, as large as possible while every frame, the widest pose included, still fits its cell, and draw every frame at that same size. The feet rest on the bottom edge of the cell; apart from the feet, everything stays inside its cell, touching no line and no image edge; a long weapon is angled to fit and a spell or effect is drawn short.',
   13: 'Background: transparent in every cell; the image holds only the cyan separator lines, the figures, their tools and small effects.',
 };
+// free75 (the designer: "still have the sample unit in the template. the sample unit should be so it with its head is roughly 75%" /
+// "we dont want "as large as fits". we want to aim 75%" / "best i think if we dont tell them"): templates/t-free75.png (the free separators plus E-0211's stand-ins, a standing
+// sample's hair top at 75% of the cell height, feet on the cell bottom); the free lines with the stand-in and the 75% target said outright.
+const FREE75 = {
+  0: "The first input image is the empty sprite sheet at half size: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are and the cells' backgrounds transparent. Each cell holds a plain stand-in figure that only shows the size and where the feet go: replace it with the character in that cell's pose, and leave no stand-in. The second input image is this character's splash art (left of its vertical cyan line) and four face portraits (right of it): draw the sprites as exactly this character, with the same face, hair, fur or skin, build, outfit, colors and gear.",
+  8: "Size: in every cell draw the character at the stand-in's scale, one consistent size throughout (a sitting or crouching pose keeps that scale and is lower). The figure rests on the cell's bottom edge (the feet, or the seat when sitting); apart from that, everything stays inside its cell, touching no line and no image edge; a long weapon is angled to fit and a spell or effect is drawn short.",  // the designer: "best i think if we dont tell them": the 75% only in the template, no number here
+};
 const want = { 0: 'The first input image is the empty sprite sheet', 3: 'Layout: the image (1280 by 1024 pixels)', 8: 'All sprites face right', 13: 'Background: transparent inside every box' };
 for (const tag of process.argv.slice(2)) {
   const out = path.join(here, 'raw', 'art', `${tag}-${V}-sheet.png`); if (fs.existsSync(out)) continue;
   if (total() + 0.04 > STOP) { console.error('BUDGET stop'); process.exit(2); }
   const L = JSON.parse(fs.readFileSync(path.join(here, 'looks', tag + '.json'), 'utf8')), sp = L.spec_drawn ?? L.spec;
   let p = spritePrompt(sp, { template: true, standin: true });
-  if (V === 'free') {
+  if (V === 'free' || V === 'free75') {
     const lines = p.split('\n');
-    for (const [i, start] of Object.entries(want)) { if (!lines[i].startsWith(start)) { console.error('line', i, 'is not', start); process.exit(1); } lines[i] = FREE[i]; }
+    for (const [i, start] of Object.entries(want)) { if (!lines[i].startsWith(start)) { console.error('line', i, 'is not', start); process.exit(1); } lines[i] = (V === 'free75' && FREE75[i]) || FREE[i]; }
     lines[2] = lines[2].replace(/,?\s*\d{3}\s*cm( tall)?/g, '');  // no height anywhere (the body line carried "177 cm")
     p = lines.join('\n').replace(/\bboxes\b/g, 'cells').replace(/\bbox\b/g, 'cell');
   } else if (V === 'sep3') {
@@ -65,9 +72,9 @@ for (const tag of process.argv.slice(2)) {
   if (process.env.RENDER_ONLY) { fs.mkdirSync(path.join(here, 'raw', 'art'), { recursive: true }); fs.writeFileSync(out.replace('.png', '-prompt.txt'), p); console.log('rendered', out.replace('.png', '-prompt.txt')); continue; }
   fs.writeFileSync(out.replace('.png', '-prompt.txt'), p);
   const fd = new FormData();
-  for (const [k, v] of Object.entries({ model: MODEL, prompt: p, size: V === 'sep3' || V === 'free' ? '1280x1008' : '1280x1024', quality: Q, background: 'transparent', output_format: 'png' })) fd.append(k, v);
-  fd.append('image[]', new Blob([fs.readFileSync(path.join(here, 'templates', V === 'free' ? 't-free.png' : `t-${sp.height_cm}-${V}.png`))], { type: 'image/png' }), 'template.png');
-  fd.append('image[]', new Blob([fs.readFileSync(path.join(here, 'raw', 'sep', `${tag}-${V === 'sep3' || V === 'free' ? 'sep2' : V}.png`))], { type: 'image/png' }), 'splash.png');
+  for (const [k, v] of Object.entries({ model: MODEL, prompt: p, size: ['sep3', 'free', 'free75'].includes(V) ? '1280x1008' : '1280x1024', quality: Q, background: 'transparent', output_format: 'png' })) fd.append(k, v);
+  fd.append('image[]', new Blob([fs.readFileSync(path.join(here, 'templates', V === 'free' || V === 'free75' ? `t-${V}.png` : `t-${sp.height_cm}-${V}.png`))], { type: 'image/png' }), 'template.png');
+  fd.append('image[]', new Blob([fs.readFileSync(path.join(here, 'raw', 'sep', `${tag}-${['sep3', 'free', 'free75'].includes(V) ? 'sep2' : V}.png`))], { type: 'image/png' }), 'splash.png');
   const t0 = Date.now();
   const r = await fetch('https://api.openai.com/v1/images/edits', { method: 'POST', headers: { Authorization: 'Bearer ' + KEY }, body: fd });
   const j = await r.json(); if (!r.ok) { console.log('FAILED', tag, JSON.stringify(j).slice(0, 300)); continue; }

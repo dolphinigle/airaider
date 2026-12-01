@@ -79,8 +79,11 @@ def haiku(img_path):
     return res['result'], res.get('total_cost_usd')
 
 
+VAR = os.environ.get('VARIANT', 'free')  # free75: the same cut, read and checks on the sheet drawn on templates/t-free75.png
+
+
 def run(merc):
-    tag = merc + '-free'; L = json.load(open(os.path.join(HERE, 'looks', merc + '.json'))); cm = (L.get('spec_drawn') or L['spec'])['height_cm']
+    tag = f'{merc}-{VAR}'; L = json.load(open(os.path.join(HERE, 'looks', merc + '.json'))); cm = (L.get('spec_drawn') or L['spec'])['height_cm']
     src = os.path.join(HERE, 'raw', 'art', f'{tag}-sheet.png'); im = np.asarray(Image.open(src).convert('RGBA')); H, W = im.shape[:2]
     cells, rows, lines, border = cells_of(im)
     res = {'source': os.path.relpath(src, HERE), 'size': [W, H], 'transparent_pct': round(100 * float((im[..., 3] < 10).mean()), 1), 'row_heights': [y1 - y0 for y0, y1 in rows],
@@ -107,6 +110,10 @@ def run(merc):
                         'feet_vs_alpha_bottom_cm': round((feet - fi['alpha_bottom']) / ppc, 1), 'px_per_cm': round(ppc, 4)}
     # one scale per sheet; scale consistency of the standing frames against the idle (alpha heights)
     res['standing_vs_idle_pct'] = {n: round(100 * frames[n]['alpha_height_px'] / fi['alpha_height_px'], 1) for n in NAMES if n in STAND}
+    # the drawn standing height as a share of its cell (the free75 template's stand-in hair top at 75%): Haiku's head-to-feet on the idle,
+    # and every standing frame's alpha height (horns, ears and raised hands included) over its own cell height
+    res['idle_head_to_feet_pct_of_cell'] = round(100 * (feet - head) / (frames['idle']['cell'][3] - frames['idle']['cell'][1]), 1)
+    res['standing_alpha_pct_of_cell'] = {n: round(100 * frames[n]['alpha_height_px'] / (frames[n]['cell'][3] - frames[n]['cell'][1]), 1) for n in NAMES if n in STAND}
     res['idle_alpha_height_cm'] = round(fi['alpha_height_px'] / ppc, 1)
     s = PPC_CANVAS / ppc; CW = 640
     for (x0, y0, x1, y1), n in zip(cells, NAMES):
@@ -126,7 +133,8 @@ def run(merc):
     for f in frs: strip.paste(f, (x, Hh - f.height)); x += f.width + 16
     strip.save(os.path.join(OUT, f'{tag}-strip.webp'), 'WEBP', lossless=True, exact=True)
     Image.open(src).convert('RGBA').save(os.path.join(OUT, 'raw', f'{tag}-sheet.webp'), 'WEBP', lossless=True, exact=True)
-    out = {'free': res}; json.dump(out, open(os.path.join(HERE, 'looks', f'{tag}.json'), 'w'), indent=1)
+    p = os.path.join(HERE, 'looks', f'{tag}.json'); out = json.load(open(p)) if os.path.exists(p) else {}
+    out[VAR] = res | {k: v for k, v in out.get(VAR, {}).items() if k == 'idle_height_by_round_cm'}; json.dump(out, open(p, 'w'), indent=1)
     return res
 
 
@@ -135,4 +143,6 @@ if __name__ == '__main__':
         r = run(merc)
         print(json.dumps({'merc': merc, 'rows': r['row_heights'], 'lines': r['lines'], 'border': r['border_cyan_pct'], 'frames_pass': r['frames_pass'],
                           'fails': {k: v['edges_px'] for k, v in r['frames'].items() if not v['pass']}, 'feet_gaps': {k: v['feet_gap_px'] for k, v in r['frames'].items()},
-                          'idle_read': r['idle_read'], 'standing_vs_idle_pct': r['standing_vs_idle_pct'], 'idle_alpha_height_cm': r['idle_alpha_height_cm']}))
+                          'idle_read': r['idle_read'], 'standing_vs_idle_pct': r['standing_vs_idle_pct'], 'idle_alpha_height_cm': r['idle_alpha_height_cm'],
+                          'idle_head_to_feet_pct_of_cell': r['idle_head_to_feet_pct_of_cell'], 'standing_alpha_pct_of_cell': r['standing_alpha_pct_of_cell'],
+                          'attack_edges': r['frames']['attack']['edges_px']}))

@@ -1,0 +1,408 @@
+{
+ "free75": {
+  "source": "raw/art/firoz-free75-sheet.png",
+  "size": [
+   1280,
+   1008
+  ],
+  "transparent_pct": 55.1,
+  "row_heights": [
+   348,
+   337,
+   309
+  ],
+  "lines": {
+   "horizontal": [
+    {
+     "template_px": [
+      332,
+      337
+     ],
+     "drawn_px": [
+      348,
+      354
+     ],
+     "from_x": 0,
+     "to_x": 1279
+    },
+    {
+     "template_px": [
+      670,
+      675
+     ],
+     "drawn_px": [
+      692,
+      698
+     ],
+     "from_x": 0,
+     "to_x": 1279
+    }
+   ],
+   "vertical": [
+    {
+     "template_px": [
+      250,
+      255
+     ],
+     "drawn_px": [
+      252,
+      258
+     ],
+     "from_y": 0,
+     "to_y": 1007
+    },
+    {
+     "template_px": [
+      508,
+      513
+     ],
+     "drawn_px": [
+      509,
+      514
+     ],
+     "from_y": 0,
+     "to_y": 1007
+    },
+    {
+     "template_px": [
+      764,
+      769
+     ],
+     "drawn_px": [
+      765,
+      771
+     ],
+     "from_y": 0,
+     "to_y": 1007
+    },
+    {
+     "template_px": [
+      1022,
+      1027
+     ],
+     "drawn_px": [
+      1022,
+      1028
+     ],
+     "from_y": 0,
+     "to_y": 698
+    }
+   ]
+  },
+  "border_cyan_pct": {
+   "top": 2.1,
+   "bottom": 1.6,
+   "left": 1.4,
+   "right": 8.0
+  },
+  "cells_found": 14,
+  "height_cm": 177,
+  "frames": {
+   "idle": {
+    "cell": [
+     0,
+     0,
+     252,
+     348
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 195,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 53,
+    "alpha_bottom": 347,
+    "alpha_height_px": 295
+   },
+   "idle-b": {
+    "cell": [
+     259,
+     0,
+     509,
+     348
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 197,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 51,
+    "alpha_bottom": 347,
+    "alpha_height_px": 297
+   },
+   "leisure": {
+    "cell": [
+     515,
+     0,
+     765,
+     348
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 195,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 59,
+    "alpha_bottom": 347,
+    "alpha_height_px": 289
+   },
+   "rest": {
+    "cell": [
+     772,
+     0,
+     1022,
+     348
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 324,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 160,
+    "alpha_bottom": 347,
+    "alpha_height_px": 188
+   },
+   "rest-b": {
+    "cell": [
+     1029,
+     0,
+     1280,
+     348
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 322,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 147,
+    "alpha_bottom": 347,
+    "alpha_height_px": 201
+   },
+   "serious": {
+    "cell": [
+     0,
+     355,
+     252,
+     692
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 186,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 46,
+    "alpha_bottom": 336,
+    "alpha_height_px": 291
+   },
+   "hurt": {
+    "cell": [
+     259,
+     355,
+     509,
+     692
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 170,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 61,
+    "alpha_bottom": 336,
+    "alpha_height_px": 276
+   },
+   "celebrate": {
+    "cell": [
+     515,
+     355,
+     765,
+     692
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 145,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 46,
+    "alpha_bottom": 336,
+    "alpha_height_px": 291
+   },
+   "work": {
+    "cell": [
+     772,
+     355,
+     1022,
+     692
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 181,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 43,
+    "alpha_bottom": 336,
+    "alpha_height_px": 294
+   },
+   "work-b": {
+    "cell": [
+     1029,
+     355,
+     1280,
+     692
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 189,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 43,
+    "alpha_bottom": 336,
+    "alpha_height_px": 294
+   },
+   "walk": {
+    "cell": [
+     0,
+     699,
+     252,
+     1008
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 2,
+    "alpha_top": 34,
+    "alpha_bottom": 306,
+    "alpha_height_px": 273
+   },
+   "walk-b": {
+    "cell": [
+     259,
+     699,
+     509,
+     1008
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 2,
+    "alpha_top": 30,
+    "alpha_bottom": 306,
+    "alpha_height_px": 277
+   },
+   "windup": {
+    "cell": [
+     515,
+     699,
+     765,
+     1008
+    ],
+    "edges_px": {
+     "top": 6,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": false,
+    "feet_gap_px": 2,
+    "alpha_top": 0,
+    "alpha_bottom": 306,
+    "alpha_height_px": 307
+   },
+   "attack": {
+    "cell": [
+     772,
+     699,
+     1280,
+     1008
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 48
+    },
+    "pass": false,
+    "feet_gap_px": 4,
+    "alpha_top": 58,
+    "alpha_bottom": 304,
+    "alpha_height_px": 247
+   }
+  },
+  "frames_pass": 12,
+  "idle_read": {
+   "ruler_image": "raw/reads/firoz-free75-idle-ruler.jpg",
+   "answer": "{\"skull_top\": 55, \"feet_bottom\": 350}",
+   "cli_cost_usd": 0.0004755,
+   "skull_top_px": 55.0,
+   "feet_bottom_px": 350.0,
+   "alpha_top_px": 53,
+   "alpha_bottom_px": 347,
+   "head_vs_alpha_top_px": 2.0,
+   "head_vs_alpha_top_cm": 1.2,
+   "feet_vs_alpha_bottom_px": 3.0,
+   "feet_vs_alpha_bottom_cm": 1.8,
+   "px_per_cm": 1.6667
+  },
+  "standing_vs_idle_pct": {
+   "idle": 100.0,
+   "idle-b": 100.7,
+   "leisure": 98.0,
+   "serious": 98.6,
+   "celebrate": 98.6,
+   "work": 99.7,
+   "work-b": 99.7,
+   "walk": 92.5,
+   "walk-b": 93.9
+  },
+  "idle_head_to_feet_pct_of_cell": 84.8,
+  "standing_alpha_pct_of_cell": {
+   "idle": 84.8,
+   "idle-b": 85.3,
+   "leisure": 83.0,
+   "serious": 86.4,
+   "celebrate": 86.4,
+   "work": 87.2,
+   "work-b": 87.2,
+   "walk": 88.3,
+   "walk-b": 89.6
+  },
+  "idle_alpha_height_cm": 177.0
+ }
+}
