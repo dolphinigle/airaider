@@ -2,7 +2,7 @@
 
 The build handover for v5's regenerate button (D-1215) and the spec the real game reuses for offline merc art and the missing enemy and boss images: what a unit stores, what the player edits, how one regenerate draws, cuts, reads and checks its images, and what is still open.
 
-**Start gate:** build only once every pose source follows D-1103 point 864 (attack and wind-up effects at most a short burst at the hand or weapon), point 865. Status: the E-0206 writer rules, E-0429 `write.py` and the 15 attack ideas in `pose-archetypes.json` are fixed; the art tables' stored attack and wind-up lines (E-0354 merc specs, E-0359 thrall table, E-0213 pose chart, E-0359 pose brief) are being fixed by agents. NOW.md says when the gate is open.
+**Start gate: open (2026-12-02).** Every pose source follows D-1103 point 864 (attack and wind-up effects at most a short burst at the hand or weapon; point 865): the E-0206 writer rules, examples and `prompt-final.mjs` attack wording, E-0429 `write.py` and `pose-archetypes.json`, and the stored lines of the E-0354 merc table (479 attack lines rewritten), the E-0359 thrall table (261) and the E-0213 pose chart. Enemy pose lines are not yet fixed (section 8).
 
 ## 1. Scope (D-1215)
 
@@ -14,10 +14,12 @@ The build handover for v5's regenerate button (D-1215) and the spec the real gam
 
 | Field | Filled | By | Player edit |
 |---|---|---|---|
-| Name, race, gender, skills, archetype(s), persona, bio | At recruit (today's recruit call) | Engine and the recruit AI (D-0619, D-1186) | Name, archetype, lore: stored at once; archetype and lore steer the next regenerate |
+| Name, race, gender, skills, archetype(s), persona, bio | At recruit (today's recruit call) | Engine and the recruit AI (D-0619, D-1186) | Name, archetype, lore: stored as typed, no AI call, the bio is never rewritten (D-1216); archetype and lore steer the next regenerate |
 | **Body** | At recruit | Engine: the art table's body quota for the race and gender (E-0354 `quotas-v4.json`, 45 a table) (D-1211) | No (Claude's reading) |
 | **Height (cm)** | At recruit | Engine: a height from that table's rows with the dealt body; all its rows if none has it (D-1211, Claude's reading flagged there) | Yes: rescales the shown sprite at once, no redraw (Claude's) |
 | **Work job** | At recruit | Engine: the work pose's trade (D-1211) | No |
+| **Bulge** (men) | At recruit, with the body | Engine: D-0838's shares; part of the body (D-1216) | No |
+| **Fur** (kin men) | At recruit, with the race | Engine: the art table's furry share for the race (D-1216; the share is Claude's reading) | No |
 | **Body type trait; Tall, Short** | At recruit | Body type = the dealt body; Tall = top fifth of the race and gender's table heights, Short = bottom fifth (D-1212; the fifths are Claude's) | Follows height edits |
 | Look family, clothes, gear, colours, 14 pose lines, 4 face lines | **Only on regenerate** (D-1211) | Engine suggests several, one AI call picks or writes its own (D-1209, point 849) | Stored; each field keeps its source (dealt idea number or own) |
 | Art: splash, 4 faces, 14 frames, scale, effects points | On regenerate | Section 4 | Regenerate again |
@@ -28,14 +30,15 @@ The build handover for v5's regenerate button (D-1215) and the spec the real gam
 ## 3. The regenerate: what the player sees
 
 - One button on the merc (card or detail) redraws splash, faces and sprites together (point 792). It takes about a minute (E-0429: 24-32 s a sheet call, about the same for the splash) and costs about $0.06 (section 6).
-- What is kept: who the merc is (race, gender, skills, archetype, persona, bio and lore) and the dealt body, height and work job. What is dealt again: the suggestions and the pose ideas, with a new seed each time (E-0429's Nozomi demo, `regen.py`).
+- **Only the regenerate calls the AI;** edits never do (D-1216).
+- What is kept: who the merc is (race, gender, skills, archetype, persona, bio and lore) and the dealt body, bulge, fur, height and work job. What is dealt again: the suggestions and the pose ideas, with a new seed each time (E-0429's Nozomi demo, `regen.py`).
 - **Claude's proposal, flagged (on the Unit Art Pipeline page, not ruled by the designer):** the new art shows beside the old with Keep new / Keep old.
 
 ## 4. The pipeline, step by step
 
 Every step has a working reference in E-0429 (`experiments/E-0429-merc-look-suggested-ai-picked-pose-archetypes-trial/`); the setup is D-1214's v76 round.
 
-1. **Deal the suggestions** (`deal.py`, seeded): 4 look families (archetype family and a twist, toward the merc's temperaments), 4 outfits (toward the body; a large-bulge man gets no front flap, apron, kilt or robe), 9 single named colours with hex spread over the table's colours (point 849), 4 gear lines (the fight style's rows, the merc's race first; a non-fighter gets its trade's tool), 3 pose ideas per slot from `pose-archetypes.json` (the merc's temperaments first, spread apart, filtered by kit). The pools are E-0354's art table (`table/<race>-<gender>.json`, 810 rows) and `pose-archetypes.json`; both become game data.
+1. **Deal the suggestions** (`deal.py`, seeded; its body, bulge, fur and height part moves to recruit): 4 look families (archetype family and a twist, toward the merc's temperaments), 4 outfits (toward the body; a large-bulge man gets no front flap, apron, kilt or robe), 9 single named colours with hex spread over the table's colours (point 849), 4 gear lines (the fight style's rows, the merc's race first; a non-fighter gets its trade's tool), 3 pose ideas per slot from `pose-archetypes.json` (the merc's temperaments first, spread apart, filtered by kit). The pools are E-0354's art table (`table/<race>-<gender>.json`, 810 rows) and `pose-archetypes.json`; both become game data.
 2. **Write the look** (`write.py`): one gpt-6-luna call, reasoning medium, JSON mode, about 4,200 tokens in. It gets the game facts, the dealt fields, the numbered suggestions and pose ideas, 14 short pose rules and the answer shape; each field comes back as an idea number or its own text, colours as three entries. `build()` turns it into the stored look and an E-0206 spec, puts the bulge phrase (D-0837) after the lower garment, and tidies every field for mid-sentence use (lower-case leading article, no trailing full stop; `tidy.mjs` is the same rule).
 3. **Check the spec** (`check.py`, E-0354's `spec-check.mjs`): a failing pose slot falls back to its first dealt idea's line, the wind-up and faces to the template's own lines.
 4. **Splash and faces** (`sep.mjs`, VARIANT=v76): `images/generations` 1024x1024, no template. The splash prompt as accepted (point 861); one cyan vertical line between the splash and the faces column; four square chest-up faces stacked with clear empty gaps and no lines (D-1213).
@@ -69,10 +72,7 @@ Every step has a working reference in E-0429 (`experiments/E-0429-merc-look-sugg
 
 ## 7. Still open
 
-For the designer:
-- Does an archetype edit rewrite the bio, or is the writer told the bio predates the edit?
-- Look family, outfit and gear: Luna wrote its own 6 of 6 times from the lore, so the suggestions act as inspiration. Keep it so, or offer shorter parts it can pick?
-- Bulge and fur (D-0838 shares, kin men): E-0429 dealt them with the look. Claude's reading: dealt at recruit with the body, as body facts.
+Settled by the designer (D-1216): edits never call the AI and never rewrite the bio; the suggestions stay inspiration; bulge is dealt with the body, fur with the race.
 
 For the builder (Claude's, flagged):
 - A failed height read (no answer, or head or feet off the idle's own alpha box by more than about 20 px): fall back to the idle's alpha box. Untested.
@@ -82,5 +82,5 @@ For the builder (Claude's, flagged):
 ## 8. Later, in the real game (FT-063)
 
 - **Offline merc art:** the same pipeline, run outside the game on the Batch API at half price (D-0581), Haiku reading (D-1208), shipped as the offline set.
-- **Enemies and bosses:** the same image rules (D-1210, D-1213, D-1214: separators only, the stand-in template, short effects, the idle read). An enemy has no recruit deal or look write: its spec comes from its enemy type (E-0388's sheets, `cut-foe-sheets.py`). Bosses wear their type's sheet today; only bosses get splash art (presentation.md), so a boss needs a splash and a sheet. Its height comes from its type.
+- **Enemies and bosses:** first fix their pose lines to point 864 as the unit tables were (E-0388 `specs.json` casts such as "a jet of orange flame right across the box"; E-0403: 14 of 1,419 attack or cast lines use a large-effect word). Then the same image rules (D-1210, D-1213, D-1214: separators only, the stand-in template, short effects, the idle read). An enemy has no recruit deal or look write: its spec comes from its enemy type (E-0388's sheets, `cut-foe-sheets.py`). Bosses wear their type's sheet today; only bosses get splash art (presentation.md), so a boss needs a splash and a sheet. Its height comes from its type.
 - **All unit art redrawn:** mercs, thralls and enemies on this setup; until then the existing art stays (FT-063).

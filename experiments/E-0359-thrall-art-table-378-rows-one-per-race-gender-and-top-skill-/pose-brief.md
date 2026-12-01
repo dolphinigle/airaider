@@ -49,7 +49,7 @@ E-0358's sample poses were mostly standing still with the job piece held. Give e
   - Victory is a real reaction for this temperament: the Defiant shake the chain at the sky, the Cheerful hop as the fetters allow, the Docile beam with the load held up, the Schemer palms a coin.
   - Leisure and rest are this person's own stolen moment, not a pose for the viewer.
   - Work is the trade's real job, in mid-motion.
-  - The attack fights with what a thrall has: the job piece swung or thrown, the wrist chain whipped out, a shove, or the old magic leaking out. It is the signature move of this person, to the right, ending inside the wide box.
+  - The attack fights with what a thrall has: the job piece swung or thrown, the wrist chain whipped out, a shove, or a short burst of the old magic at the hands. It is the signature move of this person, to the right, well inside the wide box; the game adds big effects as particles (D-1103 point 864).
 - **Vary across the table and against E-0358.** No two splashes in your two tables should read alike. The stand-with-the-thing-held-in-front idle should be rare.
 
 ## The restraints move the body (keep it in every box)
