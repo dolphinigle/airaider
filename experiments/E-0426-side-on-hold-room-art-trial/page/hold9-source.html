@@ -129,7 +129,7 @@ th.n,td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 #scr[data-layer=jobs] #mercs,#scr[data-layer=jobs] #ind{display:none}
 #scr[data-lab=titles] .jk,#scr[data-lab=off] .jk,#scr[data-lab=off] .jt{display:none}
 .seat{cursor:grab}
-#scr[data-art=chibi] .stair{opacity:.95}.ntag{pointer-events:none}
+#scr[data-art=chibi] .stair,#scr[data-art=chibi] .bgd{display:none}.ntag{pointer-events:none}
 .key{display:none}#scr[data-key] .key{display:inline}
 .btn{cursor:pointer}
 .mh{cursor:grab}
@@ -153,10 +153,12 @@ th.n,td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <section class="band alt-band"><div class="wrap">
   <h2>This round, then the earlier points</h2>
   <div class="qa">
-    <div class="card"><h3>The jobs board, on the hold</h3><p>The Jobs layer takes the board as it stands. On each room: the dark wash, name and tier, skill icon, one number (work, a need, Prestige or control), goods, and faces in seats, with level badges amber at the cap. Picking someone up works the same way: green, gold, dim, a lit seat with "+work" and "→ total". The right panel is the board's: unit detail with "where they fit", or room detail with "works here" and "who fits". The game's own faces and icons are used.</p></div>
+    <div class="card"><h3>The jobs board, on the hold</h3><p><b>The first of many layers:</b> the bottom bar's Layer group is open-ended, so the hold works like Civilization's main screen with its lenses. Each later layer (Needs, Morale, Raids) brings its own room labels and right panel. The Jobs layer takes the board as it stands. On each room: the dark wash, name and tier, skill icon, one number (work, a need, Prestige or control), goods, and faces in seats, with level badges amber at the cap. Picking someone up works the same way: green, gold, dim, a lit seat with "+work" and "→ total". The right panel is the board's: unit detail with "where they fit", or room detail with "works here" and "who fits". The game's own faces and icons are used.</p></div>
     <div class="card"><h3>The company list: a stand-in</h3><p>The right-hand list is the board's, kept in every layer as in today's game. You said its final form is a universal list, maybe cards along the bottom as in Sultan's Game, designed later. When that lands, the Jobs layer keeps its cards and lit rooms and takes its faces from it. I'll be implementing both screens, so they will share one model: one click-to-hold, one refusal list, one panel.</p></div>
-    <div class="card"><h3>Chibi: keep 16:9 cells</h3><p>I'd keep each room's 16:9 cell, not turn it square. Switching modes then moves nothing: every room, floor and click target stays where it was, as Civilization keeps the same map in both views. The square icon sits on the cell's left, on the room's colour, and the room's numbers and worker tokens fill the right. Empty seats show as dashed rings. The square icon is the same picture used in research, building and job buttons.</p></div>
-    <div class="card"><h3>Chibi: what stays</h3><p><b>Corridors stay</b> as plain flat strips: they show the floors and where people walk. <b>Stairs stay</b> as a plain solid flight, not a picture and not ghosted: in a map view they show how floors connect. <b>Decorations go</b>: they are only for looks. Walking mercs become tokens too. Labels follow the layer, as in the painted view.</p></div>
+    <div class="card"><h3>Chibi: square icons in 16:9 cells</h3><p>As you said: each chibi picture is a square icon, and each room keeps its 16:9 cell, so nothing moves when the mode switches. The icon sits on the cell's left on the room's colour; the numbers and worker face tokens fill the right. The same square serves research, building and job buttons.</p></div>
+    <div class="card"><h3>Chibi: what stays, what goes</h3><p><b>Stays:</b> the corridors (flat strips), the room labels for the layer, the worker tokens, the walkers (tokens). <b>Goes:</b> stairs, decorations, and, my addition, the scenery: clouds, mountains and soil specks, so the map reads clean. Particles were never in chibi. One more question for later: dig prices and undug "?" cells could also go flat (plain blocks with the price) if they look busy.</p></div>
+    <div class="card"><h3>No special-cell bonuses</h3><p>Removed: no "+10%" on a hot vent, no bonus on an ore vein, no spring, no cave bonuses. The Smithy and Mine chips are gone from the hold. What remains of D-1194's special cells is one placement rule: a Mine digs on an ore vein. I've kept that because it isn't a bonus. Say if it should go too.</p></div>
+
     <div class="card"><h3>1. Labels follow the layer</h3><p>Labels stay All, Titles, Off. Titles is the plate (tier, name) in every layer. All adds the layer's own labels. <b>Rooms:</b> what the room makes a week, upgrades ready or a problem, the special cell. <b>Jobs:</b> the job, seats filled and work a week on each room; name tags on the mercs; the lounges' "rest" or "lounge". <b>Decorate:</b> each decoration's name.</p></div>
     <div class="card"><h3>2. Merc cards on the right</h3><p>In the Jobs layer the company sits on the right as cards, as on the jobs board: face, name, where they work, "Lv 8 of 8", top skills; grouped Idle, Walking, Working. Drag a card onto a room. The hold shrinks to make room.</p></div>
     <div class="card"><h3>3. Mirrors the jobs board</h3><p>Click a room in the Jobs layer: the panel turns into that room's page, as on the jobs board v5: its icon, the job and skill, "Works here" (click to bench) and "Who fits", ranked by level with the work they'd add. These are placeholders for whatever your jobs board session settles on.</p></div>
@@ -229,8 +231,8 @@ const ROOMS = [
   { k: 'dorm', short: '🛏 7/8', c: 0, r: 'gr', art: 'views-dormitory-t2', chibi: 'chibi8-t3', name: 'Dormitory', tier: 2, out: '🛏 7 / 8 beds', slots: 1, lounge: 'rest', kind: 'n', job: 'Maid', skill: 'Athletics', need: 'Quarters', eats: ['hides'], col: '#4f78a8' },
   { k: 'kitchen', short: '🍲 14/wk', c: 1, r: 'gr', art: 'k16b-t2', chibi: 'cqk-t2', sq: 1, name: 'Kitchen', tier: 2, out: '🍲 14 meals / wk', slots: 2, up: 2, say: 'Stew again? Fine. But the good bowls.', kind: 'p', job: 'Cook', skill: 'Cooking', tiles: [['soup', 3], ['gruel', 1]], col: '#d9792b' },
   { k: 'tavern', short: '🙂 +2', c: 2, r: 'gr', art: 'tavern-above-t3', chibi: 'chibi8-t5', name: 'Tavern', tier: 3, out: '🙂 +2 Morale', slots: 1, lounge: 'leisure', kind: 'n', job: 'Barkeep', skill: 'Lore', need: 'Drink', eats: ['water', 'grog'], col: '#3f7a3a' },
-  { k: 'smithy', short: '⚒ 6/wk', c: 0, r: 'b1', art: 'sm16-t3', chibi: 'cqs-t3', sq: 1, name: 'Smithy', tier: 3, out: '⚒ 6 tools / wk', slots: 2, special: '🔥 hot vent +10%', kind: 'p', job: 'Smith', skill: 'Smithing', tiles: [['iron', 2], ['iron tools', 1]], col: '#9a2a22' },
-  { k: 'mine', short: '⛏ 9/wk', c: 1, r: 'b1', art: 'mine-below-t2', chibi: 'chibi8-t7', name: 'Mine', tier: 2, out: '⛏ 9 ore / wk', slots: 3, special: '✨ ore vein', kind: 'p', job: 'Miner', skill: 'Mining', tiles: [['stone', 2], ['iron ore', 2], ['coal', 1]], col: '#b08a2a' },
+  { k: 'smithy', short: '⚒ 6/wk', c: 0, r: 'b1', art: 'sm16-t3', chibi: 'cqs-t3', sq: 1, name: 'Smithy', tier: 3, out: '⚒ 6 tools / wk', slots: 2, kind: 'p', job: 'Smith', skill: 'Smithing', tiles: [['iron', 2], ['iron tools', 1]], col: '#9a2a22' },
+  { k: 'mine', short: '⛏ 9/wk', c: 1, r: 'b1', art: 'mine-below-t2', chibi: 'chibi8-t7', name: 'Mine', tier: 2, out: '⛏ 9 ore / wk', slots: 3, kind: 'p', job: 'Miner', skill: 'Mining', tiles: [['stone', 2], ['iron ore', 2], ['coal', 1]], col: '#b08a2a' },
   { k: 'prison', short: '⛓ 2/3', c: 2, r: 'b1', art: 'prison2-below-t2', chibi: 'chibi8-t8', name: 'Prison', tier: 2, out: '⛓ 2 / 3 cells', slots: 1, guard: 1, kind: 'c', job: 'Warden', skill: 'Intimidation', lab: 'control', col: '#7a1f2a' },
 ];
 const RK = k => ROOMS.find(R => R.k === k);
@@ -331,7 +333,6 @@ function indicators(R) {
   else if (R.lounge) { const t = R.lounge === 'rest' ? `🛏 rest · ${idlers(R.k).length} here` : `🙂 lounge · ${idlers(R.k).length} here`, w = t.length * 6.9 + 18; g += `<rect x="${x + 4}" y="${y + RH - 27}" width="${w}" height="23" rx="6" fill="#1d2a3a" opacity=".94" stroke="#9fc3e8"/>` + T(x + 12, y + RH - 10.5, t, { s: 12.5, c: '#dcebf7', st: false }); }
   g += `</g>`;
   if (R.k === 'kitchen') g += badge(x + 20, y - 4, 1) + badge(x + 40 + R.name.length * 4, y - 4, 2) + badge(x + RW - 16, y - 2, 3) + badge(x + ow / 2, y + RH - 34, 4);
-  if (R.k === 'smithy') g += badge(x + RW - 136, y + 44, 5);
   return g;
 }
 function chibiInd(R) {
@@ -390,18 +391,18 @@ function decoG(o, i) {
 const decoLayer = () => DECOS.map(decoG).join('');
 function backdrop() {
   let g = `<rect x="0" y="0" width="1280" height="${GL}" fill="url(#sky)"/>`;
-  [[180, 100, 1], [620, 84, 1.3], [1000, 110, .9]].forEach(([x, y, s]) => g += `<g opacity=".9" transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="0" rx="46" ry="14" fill="#fff"/><ellipse cx="24" cy="-8" rx="30" ry="14" fill="#fff"/><ellipse cx="-22" cy="-5" rx="24" ry="11" fill="#fff"/></g>`);
-  g += `<path d="M0,${GL - 130} L120,${GL - 210} L230,${GL - 160} L360,${GL - 240} L500,${GL - 150} L640,${GL - 220} L780,${GL - 160} L930,${GL - 250} L1080,${GL - 170} L1280,${GL - 230} L1280,${GL} L0,${GL} Z" fill="#8e95a3" opacity=".65"/>`;
+  [[180, 100, 1], [620, 84, 1.3], [1000, 110, .9]].forEach(([x, y, s]) => g += `<g class="bgd" opacity=".9" transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="0" rx="46" ry="14" fill="#fff"/><ellipse cx="24" cy="-8" rx="30" ry="14" fill="#fff"/><ellipse cx="-22" cy="-5" rx="24" ry="11" fill="#fff"/></g>`);
+  g += `<path class="bgd" d="M0,${GL - 130} L120,${GL - 210} L230,${GL - 160} L360,${GL - 240} L500,${GL - 150} L640,${GL - 220} L780,${GL - 160} L930,${GL - 250} L1080,${GL - 170} L1280,${GL - 230} L1280,${GL} L0,${GL} Z" fill="#8e95a3" opacity=".65"/>`;
   g += `<path d="M0,${GL - 30} C220,${GL - 56} 480,${GL - 36} 700,${GL - 48} C900,${GL - 58} 1100,${GL - 36} 1280,${GL - 46} L1280,${GL} L0,${GL} Z" fill="#7d9a52"/>`;
   g += `<rect x="0" y="${GL}" width="1280" height="${ROW.b2 - GL - 6}" fill="#6b4a2e"/><rect x="0" y="${ROW.b2 - 6}" width="1280" height="420" fill="#57524c"/><rect x="0" y="${GL - 4}" width="1280" height="9" fill="#5f7f3e"/>`;
-  seed = 77; for (let i = 0; i < 70; i++) g += `<circle cx="${rnd() * 1280}" cy="${GL + 10 + rnd() * 330}" r="${1.5 + rnd() * 5}" fill="#000" opacity=".12"/>`;
+  seed = 77; for (let i = 0; i < 70; i++) g += `<circle class="bgd" cx="${rnd() * 1280}" cy="${GL + 10 + rnd() * 330}" r="${1.5 + rnd() * 5}" fill="#000" opacity=".12"/>`;
   return g;
 }
 function back() {
   let g = frame() + roof(0, 1, ROW.up - 6) + roof(2, 2, ROW.gr - 6);
   g += `<g id="rooms">${ROOMS.map(roomPic).join('')}</g><g id="hl"></g><g id="mercs"></g>`;
   g += plot(3) + plot(4);
-  g += rockCell(3, 'b1', 20, 'spring') + rockCell(4, 'b1', 20);
+  g += rockCell(3, 'b1', 20) + rockCell(4, 'b1', 20);
   for (let c = 0; c < 5; c++) g += rockCell(c, 'b2', c < 2 ? 40 : '?');
   for (let c = 0; c < 5; c++) g += rockCell(c, 'b3', '?');
   return g;
@@ -428,13 +429,13 @@ function chip(x, y, w, h, t, o = {}) { return `<g class="btn" data-act="${o.act 
 let fg = 'solid', lab = 'all', layer = 'rooms';
 function hud() {
   let g = `<rect x="8" y="1014" width="1264" height="44" rx="10" fill="#1d1712" opacity=".94" stroke="#c9a24a"/>`;
-  g += T(18, 1041, 'Layer', { s: 14, c: '#f0e6d2', st: false });
+  g += T(16, 1041, 'Layer', { s: 13, c: '#f0e6d2', st: false });
   [['rooms', 'Rooms', '#e8b64a'], ['jobs', '👥 Jobs', '#7fc96f'], ['decorate', '🪴 Decorate', '#36c3d9']].forEach(([k, t, c], i) => g += chip(58 + [0, 70, 156][i], 1020, [66, 82, 104][i], 32, t, { act: 'layer-' + k, on: layer === k, onFill: c, s: 12.5 }));
-  g += T(332, 1041, 'Art', { s: 14, c: '#f0e6d2', st: false });
+  g += T(328, 1041, 'Art', { s: 13, c: '#f0e6d2', st: false });
   [['painted', 'Painted'], ['chibi', 'Chibi']].forEach(([k, t], i) => g += chip(358 + i * 70, 1020, 66, 32, t, { act: 'art-' + k, on: art === k, s: 12.5 }));
-  g += T(504, 1041, 'Foreground', { s: 14, c: '#f0e6d2', st: false });
+  g += T(494, 1041, 'Foreground', { s: 13, c: '#f0e6d2', st: false });
   [['solid', 'Solid'], ['faded', 'Faded'], ['hidden', 'Hidden']].forEach(([k, t], i) => g += chip(574 + i * 58, 1020, 54, 32, t, { act: 'fg-' + k, on: fg === k, s: 12 }));
-  g += T(760, 1041, 'Labels', { s: 14, c: '#f0e6d2', st: false });
+  g += T(750, 1041, 'Labels', { s: 13, c: '#f0e6d2', st: false });
   [['all', 'All'], ['titles', 'Titles'], ['off', 'Off']].forEach(([k, t], i) => g += chip(804 + i * 56, 1020, 52, 32, t, { act: 'lab-' + k, on: lab === k, s: 12 }));
   g += chip(984, 1020, 74, 32, 'ⓘ Key', { act: 'key', on: scr.hasAttribute('data-key'), onFill: '#36c3d9', s: 12.5 });
   g += chip(1150, 1020, 52, 32, '−', { act: 'zoom-out', s: 18 }) + chip(1208, 1020, 56, 32, '+', { act: 'zoom-in', s: 18 });
@@ -451,9 +452,9 @@ function tray() {
   return g;
 }
 function keyPanel() {
-  const L = ['Tier, I to VI', 'Room name', 'Upgrades ready (▲) or a problem (!)', 'Key number a week', 'Special cell bonus', 'Jobs layer: job, seats, work'];
-  let g = `<rect x="972" y="70" width="296" height="176" rx="10" fill="#0c2a30" opacity=".95" stroke="#36c3d9" stroke-width="2"/>` + T(988, 94, 'Room indicators', { s: 15, c: '#bff3fb', f: 'Cinzel,serif', st: false });
-  L.forEach((t, i) => g += (i < 5 ? badge(998, 115 + i * 22, i + 1) : `<rect x="989" y="${106 + i * 22}" width="18" height="18" rx="4" fill="#15301a" stroke="#7fc96f"/>`) + T(1016, 119 + i * 22, t, { s: 13, c: '#e6f7fa', st: false }));
+  const L = ['Tier, I to VI', 'Room name', 'Upgrades ready (▲) or a problem (!)', 'Key number a week', 'Jobs layer: the job card'];
+  let g = `<rect x="972" y="70" width="296" height="154" rx="10" fill="#0c2a30" opacity=".95" stroke="#36c3d9" stroke-width="2"/>` + T(988, 94, 'Room indicators', { s: 15, c: '#bff3fb', f: 'Cinzel,serif', st: false });
+  L.forEach((t, i) => g += (i < 4 ? badge(998, 115 + i * 22, i + 1) : `<rect x="989" y="${106 + i * 22}" width="18" height="18" rx="4" fill="#15301a" stroke="#7fc96f"/>`) + T(1016, 119 + i * 22, t, { s: 13, c: '#e6f7fa', st: false }));
   return `<g class="key">${g}</g>`;
 }
 function render() {

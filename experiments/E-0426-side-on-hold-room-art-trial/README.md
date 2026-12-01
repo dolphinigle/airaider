@@ -113,3 +113,11 @@ The designer's call on the room view; the jobs menu redesign (research running).
 - **Chibi mode** keeps 16:9 cells: the square icon on the left, the numbers and face tokens on the right, flat corridors, solid plain stairs, no decorations.
 - **Checks:** driven in the browser (hold, drop, refusal, room page, click-to-place, fill, zoom, layers; no page errors). Haiku checked the screens and found three bugs, now fixed: Sael's level over the cap, card labels and level badges too small, the empty strip under the hold.
 - **The page, version 6** (same link; source `page/hold9-source.html`).
+
+## Round 9 (D-1103 point 826; D-1199)
+
+- **Page version 7** (same link):
+  - chibi mode drops the stairs and the scenery (decorations were already gone);
+  - the special-cell bonus chips (hot vent +10%, ore vein) and the spring cell are removed, and so are the key's "special cell" entry and badge;
+  - the bottom bar's labels are fixed after Haiku found "Foreground" clipped.
+  - Checked in the browser: in chibi, stairs and scenery are hidden, no bonus chips remain, no page errors. Haiku checked chibi in the Rooms and Jobs layers.
