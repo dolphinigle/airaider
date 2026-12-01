@@ -2689,14 +2689,14 @@
    "A narrow box is taller than wide, so a gun in it points up or down, not level. Level aim is for the wide attack box; serious may sight a short gun (a pistol, a crossbow) close in.",
    "NIKKE's lobby holds that fit: the long gun near-vertical on the shoulder, diagonally across the hips muzzle-down, or cradled against the chest; the pistol muzzle-up beside the cheek.",
    "Period drill gives readable, upright holds: order arms (butt on the ground beside the right boot), shoulder arms (upright against the shoulder, butt in the palm), ramming the charge (upright in front).",
-   "A flintlock fires with a flash in the pan and a big white smoke cloud; use the smoke as the attack's line of action to the right, ending inside the box."
+   "A flintlock fires with a flash in the pan and a puff of white smoke at the muzzle; the gun arm, level to the right, is the attack's line of action, and the game adds the big smoke as particles (D-1103 point 864)."
   ],
   "flintlock pistol": {
    "idle": "Feet apart, facing right: the pistol in the right hand pointing down along the thigh, the left hand on a second pistol or the belt (ID11); or muzzle-up beside the shoulder (ID12).",
    "walk": "The idle carry, muzzle down along the thigh, so the gun arm swings with the stride.",
    "serious": "Muzzle-up beside the cheek, a thumb pulling back the hammer, a sidelong stare (SE03); or crossed at the wrists with a cutlass (SE18).",
    "windup": "Side stance facing right, the gun arm bent with the pistol pulled in by the chest, muzzle angled right.",
-   "attack": "Wide box: the arm thrust straight out to the right, a flash at the pan and a burst of smoke and fire from the muzzle, the back heel lifting in recoil; the smoke ends inside the box.",
+   "attack": "Wide box: the arm thrust straight out to the right, a flash at the pan and a short burst of smoke and fire at the muzzle, the back heel lifting in recoil.",
    "splash": "SP01 sheriff's draw, SP02 smoke off the muzzle, SP07 crossed pistols, SP08 pistols both ways."
   },
   "musket": {
@@ -2704,7 +2704,7 @@
    "walk": "Shoulder arms: upright against the right shoulder, the butt in the right palm, the left arm swinging.",
    "serious": "Ramming the charge with the musket upright in front (SE02); or kneeling on the right knee and sighting a short carbine (SE05, short guns only).",
    "windup": "Kneeling or standing side-on, the musket coming up from low-ready to the shoulder, the muzzle still angled down-right.",
-   "attack": "Wide box: shouldered and fired level to the right, cheek on the stock, a flash at the pan and a long plume of smoke ending inside the box; or kneeling, if the wind-up kneels.",
+   "attack": "Wide box: shouldered and fired level to the right, cheek on the stock, a flash at the pan and a puff of smoke at the muzzle; or kneeling, if the wind-up kneels.",
    "splash": "SP03 low-ready, SP04 barrel up on the shoulder, SP06 ramrod kneel, SP41 one knee up."
   },
   "hand cannon / blunderbuss": {
@@ -2712,7 +2712,7 @@
    "walk": "Hugged upright against the chest, or slung on the back muzzle-up.",
    "serious": "Hugged upright, the smouldering slow match held by the touch-hole (SE19).",
    "windup": "A wide braced stance facing right, the cannon lowered to the hip with both hands, the muzzle angled right and down.",
-   "attack": "Wide box: braced on the hip and fired level to the right, a big flare-mouthed blast and a smoke ball, the body rocking back on the rear foot.",
+   "attack": "Wide box: braced on the hip and fired level to the right, a short flash and a puff of smoke at the flared muzzle, the body rocking back on the rear foot.",
    "splash": "SP05 throne of iron (sitting on it), SP09 hip-braced cannon, SP04 barrel up."
   },
   "avoid": [

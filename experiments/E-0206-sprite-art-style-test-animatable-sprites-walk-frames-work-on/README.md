@@ -266,6 +266,10 @@ The designer: "go ahead and let fable refine the prompt as best as it can", with
   - **The sheet:** row heights 341/340/343, so the grid is even. The work frames now show her whole body, feet apart, so the feet rule works. The four faces move with each expression: a tilt on the grin, a glare, a blushing recoil on shocked.
   - Sample: `samples/batch-alch-b1.jpg`. This led to D-0581 (all image work on the Batch API).
 
+## Attack effects in the example specs (D-1103 point 864, 2026-12-02)
+
+`pose-writer-rules.md` points writers to `specs-final.json` and `specs-final-extra.json` as filled examples, so their three large attack effects are now short. The crossbow bolt is "just leaving the prod", the pyromancer has "a short roaring burst of fire at his palm", and the alchemist's flask is "just leaving his hand with a wisp of green smoke".
+
 ## Verdict
 
 **Final (2026-11-13, D-0565):** the designer accepted the FINAL design: the splash + four faces call (round 9 draw c's wording), then the round 12 sheet with that image supplied. Samples: `samples/final-splashfaces-<c>.jpg`, `samples/final-sprites-<c>.jpg`, with the exact prompts in `samples/final-prompt-*.txt`. The prompt wording is open to improvement (next: Fable refines it, then a confirm round).

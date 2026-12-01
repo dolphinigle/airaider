@@ -1,0 +1,4763 @@
+{
+ "mercs": [
+  {
+   "tag": "veylan",
+   "merc": {
+    "id": "veylan",
+    "name": "Veylan",
+    "race": "wolfkin",
+    "gender": "man",
+    "background": "botanical scholar",
+    "body_traits": [],
+    "mark": [],
+    "personality": [
+     "Kind",
+     "Lustful",
+     "Zealous"
+    ],
+    "mood": [],
+    "work_skills": [
+     "Smithing",
+     "Nature"
+    ],
+    "battle": [
+     "Melee"
+    ],
+    "fight_style": "Natural weapons",
+    "weapon": "scarred wolf claws",
+    "improvised": null,
+    "archetypes": [
+     "sweetheart",
+     "lecher"
+    ],
+    "persona": "Gentle admirer",
+    "voice": "sweetheart",
+    "bio": "A botanical scholar turned smith, tending plants and weather between fights.",
+    "lore": null,
+    "source": {
+     "log": "v5/saves/ai-calls.jsonl",
+     "line": 2195,
+     "recruit_call": "recruit:m1",
+     "at": "2026-11-17T17:39:14.926Z",
+     "model": "gpt-6-luna",
+     "abilities_call": "abilities:m1:Melee"
+    }
+   },
+   "deal": {
+    "dealt": {
+     "body": "musclegut",
+     "height_cm": 189,
+     "bulge": "large",
+     "furry": "furry",
+     "work": "Smithing"
+    },
+    "temperaments": [
+     "Charmer",
+     "Devoted"
+    ],
+    "kit": "unarmed",
+    "seed": "e0429:veylan",
+    "suggest": {
+     "look": [
+      {
+       "family": "nice guy",
+       "twist": "soft-hearted foreman who can't bring himself to fire anyone, so his crew has doubled",
+       "from": "Wolfkin mine foreman"
+      },
+      {
+       "family": "genki",
+       "twist": "booming drummer whose rhythm spells set the camp dancing and the enemy stumbling",
+       "from": "Wolfkin war-drummer"
+      },
+      {
+       "family": "bad boy",
+       "twist": "cocky dropout mage expelled for torching the academy, still grinning",
+       "from": "Wolfkin pyromancer"
+      },
+      {
+       "family": "jaded cynic",
+       "twist": "burnt-out guild thief stealing only to pay a dead partner's debts",
+       "from": "Wolfkin thief"
+      }
+     ],
+     "clothes": [
+      {
+       "family": "skimpy",
+       "subtype": "gorget and pauldron over bare chest",
+       "line": "a blackened-bronze gorget and one bronze pauldron over his furry chest, a long blood-red cloak with a dark fur collar, a wide bronze-buckled war belt with nothing hanging from it, fitted dark leather pants, bronze-plated greaves"
+      },
+      {
+       "family": "revealing",
+       "subtype": "cut-off undershirt and cleaver belt",
+       "line": "a tight charcoal sleeveless undershirt cut off above his round furry belly, a soot-grey neckerchief, a wide hickory-brown belt with the cleaver tucked at his hip and nothing else hanging from it, fitted charcoal trousers, heavy boots"
+      },
+      {
+       "family": "non-revealing, body-hugging",
+       "subtype": "fitted alchemist's coat",
+       "line": "a fitted dark teal leather alchemist coat with brass buttons, buttoned to the collarbone and hugging his broad chest and round belly, the sleeves cut short at the elbow over his thick furry forearms, a bandolier of flasks across the chest, fitted dark brown trousers, brass-buckled boots"
+      },
+      {
+       "family": "non-revealing, plain",
+       "subtype": "hooded waxed travel greatcoat",
+       "line": "a hooded brown waxed-leather travel greatcoat buttoned to the throat and belted snug over his barrel chest, the sleeves pushed up his thick furry forearms, a saffron wool scarf, a belt of pouches, snug slate-grey trousers, tall laced boots"
+      }
+     ],
+     "colours": [
+      {
+       "name": "hunt black",
+       "hex": "#1a1820"
+      },
+      {
+       "name": "saffron",
+       "hex": "#f4b400"
+      },
+      {
+       "name": "spirit green",
+       "hex": "#5ad0a0"
+      },
+      {
+       "name": "hot pink",
+       "hex": "#e8358f"
+      },
+      {
+       "name": "cornflower blue",
+       "hex": "#6488d8"
+      },
+      {
+       "name": "tan leather",
+       "hex": "#b08354"
+      },
+      {
+       "name": "crimson",
+       "hex": "#b81c26"
+      },
+      {
+       "name": "white",
+       "hex": "#f4f7fa"
+      },
+      {
+       "name": "sea grey",
+       "hex": "#6a7a86"
+      }
+     ],
+     "gear": [
+      {
+       "line": "nothing in his hands: he fights with his claws and fangs",
+       "from": "Wolfkin ravager"
+      },
+      {
+       "line": "no weapon: his own long hooked claws, his fangs and his lashing jaguar tail",
+       "from": "Catkin feral raider"
+      },
+      {
+       "line": "no weapon: he fights with his claws, fangs, horns and a heavy lashing tail",
+       "from": "Dragonkin pit escapee"
+      }
+     ]
+    }
+   },
+   "picked": {
+    "look": {
+     "value": "gentle greenhand: kind-hearted former botanist who tends camp plants and weather, then greets danger with a devoted admirer’s confidence",
+     "source": "own"
+    },
+    "clothes": {
+     "value": "A fitted spirit-green short-sleeved smith’s shirt, snug over his chest and ending above his round furry belly; tan leather wrist wraps, a plain broad belt with nothing hanging from it, fitted dark-brown trousers, and sturdy saffron-laced boots, with a tail opening.",
+     "source": "own"
+    },
+    "gear": {
+     "value": "No carried weapon; his scarred wolf claws, fangs, and strong wolf tail.",
+     "source": "own"
+    },
+    "colours": [
+     {
+      "name": "spirit green",
+      "hex": "#5ad0a0",
+      "source": 3
+     },
+     {
+      "name": "tan leather",
+      "hex": "#b08354",
+      "source": 6
+     },
+     {
+      "name": "saffron",
+      "hex": "#f4b400",
+      "source": 2
+     }
+    ]
+   },
+   "written": {
+    "name": "Wolfkin natural clawfighter",
+    "body": "Adult 189 cm wolfkin, massively muscled with a broad chest, thick limbs, and a prominent round belly; dense fur covers his body, tail full.",
+    "face": "Thick charcoal-grey fur frames a long wolf muzzle, cream throat ruff and dark nose leather; amber eyes, expressive brows, one small fang, and a tidy russet forelock soften his broad face.",
+    "details": "A tiny brass leaf pin; one pale nick through his left ear.",
+    "expression": "Warm, confident grin with an inviting glint.",
+    "posture": null,
+    "_kit": []
+   },
+   "clothes_drawn": "A fitted spirit-green short-sleeved smith’s shirt, snug over his chest and ending above his round furry belly; tan leather wrist wraps, a plain broad belt with nothing hanging from it, fitted dark-brown trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape,, and sturdy saffron-laced boots, with a tail opening.",
+   "bulge_anchored": true,
+   "poses": [
+    {
+     "slot": "splash",
+     "dealt": [
+      "striding across, face to the viewer",
+      "arms folded high, looking down",
+      "crouch, blade along the forearm"
+     ],
+     "from": 1,
+     "archetype": "striding across, face to the viewer",
+     "written": "Striding left to right, left foot forward, right trailing, right hand swept back, left scarred wolf claws flexed ahead; chest twists, face turned to viewer, warmly confident.",
+     "drawn": "Striding left to right, left foot forward, right trailing, right hand swept back, left scarred wolf claws flexed ahead; chest twists, face turned to viewer, warmly confident.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "idle",
+     "dealt": [
+      "hip cocked, hand on the hip",
+      "slouched, thumb hooked in the belt",
+      "weapon upright at the side"
+     ],
+     "from": 3,
+     "archetype": "weapon upright at the side",
+     "written": "Feet apart, weight settled on one hip; right scarred claws hang upright at his side, left hand rests loosely at his hip, smiling toward the right.",
+     "drawn": "Feet apart, weight settled on one hip; right scarred claws hang upright at his side, left hand rests loosely at his hip, smiling toward the right.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "windup",
+     "dealt": [
+      "spell forming over a drawn-back palm",
+      "low crouch, claws drawn back"
+     ],
+     "from": 2,
+     "archetype": "low crouch, claws drawn back",
+     "written": "Crouched low, left foot planted forward and right leg braced behind, both scarred-clawed hands drawn back across his chest, eyes narrowed toward the right.",
+     "drawn": "Crouched low, left foot planted forward and right leg braced behind, both scarred-clawed hands drawn back across his chest, eyes narrowed toward the right.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "attack",
+     "dealt": [
+      "brought down two-handed into the ground",
+      "low pounce, claws raking",
+      "straight punch or high kick"
+     ],
+     "from": 2,
+     "archetype": "low pounce, claws raking",
+     "written": "Left foot launches as the right leg stretches behind; both scarred wolf claws rake forward at full reach, carving short trails right, his eyes fierce and muzzle snarling.",
+     "drawn": "Left foot launches as the right leg stretches behind; both scarred wolf claws rake forward at full reach, carving short trails right, his eyes fierce and muzzle snarling.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "hurt",
+     "dealt": [
+      "forearm thrown up before the face",
+      "twisted aside, weapon flung for balance",
+      "rocked back but laughing"
+     ],
+     "from": 1,
+     "archetype": "forearm thrown up before the face",
+     "written": "Right-side blow rocks him onto one heel; one forearm shields his face, other scarred claws hang low. Top bursts open on chest, exposing fur; sleeves and trouser legs tear, lower garment whole.",
+     "drawn": "Right-side blow rocks him onto one heel; one forearm shields his face, other scarred claws hang low. Top bursts open on chest, exposing fur; sleeves and trouser legs tear, lower garment whole.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "victory",
+     "dealt": [
+      "coin flicked up from the thumb",
+      "blown kiss and a wink",
+      "one-arm flex, booming laugh"
+     ],
+     "from": 2,
+     "archetype": "blown kiss and a wink",
+     "written": "Feet crossed, hip cocked; right fingertips blow a kiss, left scarred wolf claws curl bared at his side, one eye winking in a pleased, affectionate grin.",
+     "drawn": "Feet crossed, hip cocked; right fingertips blow a kiss, left scarred wolf claws curl bared at his side, one eye winking in a pleased, affectionate grin.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "serious",
+     "dealt": [
+      "palm raised to halt, jaw set",
+      "head lowered, knuckles cracking",
+      "arms folded, cold stare"
+     ],
+     "from": 1,
+     "archetype": "palm raised to halt, jaw set",
+     "written": "Feet apart facing right, right palm raised to halt with scarred claws spread, left hand low and flexed; jaw set, eyes intent.",
+     "drawn": "Feet apart facing right, right palm raised to halt with scarred claws spread, left hand low and flexed; jaw set, eyes intent.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "leisure",
+     "dealt": [
+      "admiring oneself in a hand mirror",
+      "knitting, legs folded to one side",
+      "walking a coin across the knuckles"
+     ],
+     "from": "own",
+     "archetype": "own",
+     "written": "Standing with feet apart beside one potted herb, right hand cups its pot, left scarred claws delicately loosen soil; he smiles fondly at the leaves.",
+     "drawn": "Standing with feet apart beside one potted herb, right hand cups its pot, left scarred claws delicately loosen soil; he smiles fondly at the leaves.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "rest",
+     "dealt": [
+      "a keepsake clasped at the lips",
+      "standing, hands on the lower back",
+      "seiza, fanning a flushed face"
+     ],
+     "from": 2,
+     "archetype": "standing, hands on the lower back",
+     "written": {
+      "pose": "Standing feet apart, both scarred-clawed hands brace his lower back, chest lifted, eyes gently closed in a relieved, contented expression.",
+      "a": "Leaning back with a groan",
+      "b": "Upright again, sighing contentedly"
+     },
+     "drawn": {
+      "pose": "Standing feet apart, both scarred-clawed hands brace his lower back, chest lifted, eyes gently closed in a relieved, contented expression.",
+      "a": "Leaning back with a groan",
+      "b": "Upright again, sighing contentedly"
+     },
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "work",
+     "dealt": [
+      "sharpening a company blade",
+      "quenching a glowing blade",
+      "pumping a small hand bellows"
+     ],
+     "from": 3,
+     "archetype": "pumping a small hand bellows",
+     "written": {
+      "trade": "Smithing",
+      "pose": "Kneeling on one knee, right hand grips one hand bellows, left steadies its handle, scarred wolf claws carefully curled clear; cheeks flushed, focused gaze on the forge.",
+      "a": "Bellows handles drawn open beside forge",
+      "b": "Bellows squeezed, puffing air into forge"
+     },
+     "drawn": {
+      "trade": "Smithing",
+      "pose": "Kneeling on one knee, right hand grips one hand bellows, left steadies its handle, scarred wolf claws carefully curled clear; cheeks flushed, focused gaze on the forge.",
+      "a": "Bellows handles drawn open beside forge",
+      "b": "Bellows squeezed, puffing air into forge"
+     },
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-neutral",
+     "dealt": [
+      "an earnest, determined look",
+      "a warm, kind smile",
+      "a heavy-lidded half-smile"
+     ],
+     "from": 2,
+     "archetype": "a warm, kind smile",
+     "written": "A soft, warm smile, amber eyes kind and relaxed beneath easy brows.",
+     "drawn": "A soft, warm smile, amber eyes kind and relaxed beneath easy brows.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-happy",
+     "dealt": [
+      "a lazy, pleased grin",
+      "a warm, crinkle-eyed smile",
+      "a cocky grin and a wink"
+     ],
+     "from": 2,
+     "archetype": "a warm, crinkle-eyed smile",
+     "written": "Warm, crinkle-eyed smile, muzzle lifted with affectionate delight and one small fang showing.",
+     "drawn": "Warm, crinkle-eyed smile, muzzle lifted with affectionate delight and one small fang showing.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-serious",
+     "dealt": [
+      "a fierce, blazing glare",
+      "cold, narrowed eyes",
+      "a steady, aiming squint"
+     ],
+     "from": 3,
+     "archetype": "a steady, aiming squint",
+     "written": "A steady, focused squint, brows drawn down and lips pressed in resolve.",
+     "drawn": "A steady, focused squint, brows drawn down and lips pressed in resolve.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-shocked",
+     "dealt": [
+      "a frozen smile, one eye twitching",
+      "a wobbling lip, holding it in",
+      "a gasp behind one hand"
+     ],
+     "from": 1,
+     "archetype": "a frozen smile, one eye twitching",
+     "written": "Polite smile frozen in place, one amber eye twitching as sweat slides down.",
+     "drawn": "Polite smile frozen in place, one amber eye twitching as sweat slides down.",
+     "fell_back": false,
+     "check_errors": []
+    }
+   ],
+   "spec_check": {
+    "errors_first": [],
+    "warnings": [],
+    "fallback": [],
+    "errors_after": [],
+    "slots_total": 14,
+    "slots_passed_first": 14
+   },
+   "scale": {
+    "height_cm": 189,
+    "template_line_px": 70.6,
+    "skull_top_read_px": 150,
+    "idle_stand_px": 61.4,
+    "kept": false,
+    "why": "more than 30 cm off the line",
+    "read_vs_line_cm": -34.9,
+    "ground_px": 502,
+    "skull_used_px": 70.6,
+    "scale": 0.9977,
+    "read_usd": 0.001936,
+    "read_seconds": 26.4
+   },
+   "cut": {
+    "report": []
+   },
+   "split_check": {
+    "splash": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "transparent": 0.55,
+     "size": [
+      960,
+      1500
+     ]
+    },
+    "faces": {
+     "face": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       8,
+       7,
+       509,
+       499
+      ]
+     },
+     "face-happy": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       522,
+       3,
+       1019,
+       499
+      ]
+     },
+     "face-serious": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.001,
+      "box": [
+       9,
+       505,
+       510,
+       1007
+      ]
+     },
+     "face-shocked": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       518,
+       506,
+       1019,
+       1007
+      ]
+     }
+    },
+    "pass": true
+   },
+   "cost": {
+    "items": [
+     {
+      "what": "veylan",
+      "model": "gpt-6-luna",
+      "usd": 0.002473,
+      "seconds": 37.2
+     },
+     {
+      "what": "splash-veylan",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.01788,
+      "seconds": 25.566
+     },
+     {
+      "what": "sheet-veylan",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.03574,
+      "seconds": 31.634
+     },
+     {
+      "what": "veylan",
+      "model": "gpt-6-luna",
+      "usd": 0.001936,
+      "seconds": 26.4
+     },
+     {
+      "what": "splash2-veylan",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.01362,
+      "seconds": 20.137
+     },
+     {
+      "what": "faces2-veylan",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.0292,
+      "seconds": 23.639
+     },
+     {
+      "what": "read-veylan",
+      "model": "gpt-6-luna",
+      "usd": 0.001936,
+      "seconds": 26.4
+     }
+    ],
+    "luna_tokens": {
+     "prompt_tokens": 4142,
+     "completion_tokens": 4118,
+     "total_tokens": 8260,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 4139,
+      "audio_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 3043,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+     }
+    }
+   },
+   "images": {
+    "splash": "out/veylan-splash.webp",
+    "faces": "out/veylan-faces.webp",
+    "strip": "out/veylan-strip.webp",
+    "strip_order": [
+     "idle",
+     "idle-b",
+     "leisure",
+     "rest",
+     "rest-b",
+     "serious",
+     "hurt",
+     "celebrate",
+     "work",
+     "work-b",
+     "walk",
+     "walk-b",
+     "windup",
+     "attack"
+    ],
+    "sheet": "out/veylan-sheet.webp"
+   },
+   "spec_path": "specs/veylan.json",
+   "prompts": {
+    "luna": "raw/luna/veylan.json",
+    "splash": "raw/art2/veylan-splash-prompt.txt",
+    "faces": "raw/art2/veylan-faces-prompt.txt",
+    "sheet": "raw/art/veylan-sheet-prompt.txt",
+    "splash_v1_with_faces": "raw/art/veylan-splash-prompt.txt"
+   }
+  },
+  {
+   "tag": "hedran",
+   "merc": {
+    "id": "hedran",
+    "name": "Hedran",
+    "race": "dragonkin",
+    "gender": "man",
+    "background": "court poisoner",
+    "body_traits": [],
+    "mark": [],
+    "personality": [
+     "Lazy",
+     "Cruel"
+    ],
+    "mood": [],
+    "work_skills": [
+     "Mining",
+     "Crafting"
+    ],
+    "battle": [
+     "Magic"
+    ],
+    "fight_style": "Frost",
+    "weapon": "icebound rune staff",
+    "improvised": null,
+    "archetypes": [
+     "airhead",
+     "sadist"
+    ],
+    "persona": "Dreamy sadist",
+    "voice": "sadist",
+    "bio": "A court poisoner who outlived his employers and now avoids any work he can.",
+    "lore": null,
+    "source": {
+     "log": "v5/saves/ai-calls.jsonl",
+     "line": 2523,
+     "recruit_call": "recruit:m289",
+     "at": "2026-11-19T18:07:44.363Z",
+     "model": "gpt-6-luna",
+     "abilities_call": "abilities:m289:Magic"
+    }
+   },
+   "deal": {
+    "dealt": {
+     "body": "bear",
+     "height_cm": 194,
+     "bulge": "none",
+     "furry": "scales",
+     "work": "Mining"
+    },
+    "temperaments": [
+     "Cheerful survivor",
+     "Menacing"
+    ],
+    "kit": "caster",
+    "seed": "e0429:hedran",
+    "suggest": {
+     "look": [
+      {
+       "family": "cool guy",
+       "twist": "winter envoy who negotiates truces in a blizzard",
+       "from": "Dragonkin ice king"
+      },
+      {
+       "family": "sadistic villain",
+       "twist": "laughing warlord who tries to kill every recruit, keeps survivors",
+       "from": "Dragonkin tyrant"
+      },
+      {
+       "family": "sly rogue",
+       "twist": "jovial merchant who sells a man his own boots, leaves him grateful",
+       "from": "Dragonkin merchant prince"
+      },
+      {
+       "family": "foodie",
+       "twist": "pit-roast cook who trades recipes the way spies trade secrets, and has one from every enemy camp",
+       "from": "Dragonkin pit-roast master"
+      }
+     ],
+     "clothes": [
+      {
+       "family": "armored",
+       "subtype": "studded brigandine",
+       "line": "a heavy iron-studded teal brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a black leather war belt, tight black leather pants, iron-capped boots"
+      },
+      {
+       "family": "uniform, plain",
+       "subtype": "guild surveyor's coat",
+       "line": "the cartographers' guild uniform: a long buttoned burgundy coat covered in map pockets, a brass compass badge, a wide-brimmed hat between his horns, a scroll tube across his back, dark breeches, buckled shoes"
+      },
+      {
+       "family": "military",
+       "subtype": "fitted cavalry jacket and gorget",
+       "line": "a fitted cobalt cavalry jacket with brass frogging buttoned tight over his broad scaled chest, a brass gorget, brass-trimmed gauntlets, a cream half-cape on one shoulder, tight dark leather breeches, tall boots"
+      },
+      {
+       "family": "revealing",
+       "subtype": "open-sided pit-cook's tabard",
+       "line": "a mustard butcher's tabard hanging front and back from his shoulders, open at the sides to bare his scaled flanks, a wide flame-red sash wrapped high round his gut, a towel over one shoulder, rolled-up charcoal trousers, sturdy boots"
+      }
+     ],
+     "colours": [
+      {
+       "name": "black",
+       "hex": "#121212"
+      },
+      {
+       "name": "spark yellow",
+       "hex": "#f0d040"
+      },
+      {
+       "name": "orchid",
+       "hex": "#e2a6dc"
+      },
+      {
+       "name": "blood crimson",
+       "hex": "#b0142a"
+      },
+      {
+       "name": "emerald",
+       "hex": "#0c9167"
+      },
+      {
+       "name": "violet",
+       "hex": "#6b3fb8"
+      },
+      {
+       "name": "tan",
+       "hex": "#c9a77a"
+      },
+      {
+       "name": "flash orange",
+       "hex": "#f07a1a"
+      },
+      {
+       "name": "sky blue",
+       "hex": "#7ab8e8"
+      }
+     ],
+     "gear": [
+      {
+       "line": "a silver-capped walking cane trailing frost, and a steaming silver teapot",
+       "from": "European winter lord"
+      },
+      {
+       "line": "a frost-rimed tome",
+       "from": "Wolfkin frost mage"
+      },
+      {
+       "line": "a frost-rimed rune staff topped with a jagged ice crystal",
+       "from": "Nordic frozen-hall jarl"
+      },
+      {
+       "line": "a frost-rimed crystal wand",
+       "from": "Catkin drowsy frost mage"
+      }
+     ]
+    }
+   },
+   "picked": {
+    "look": {
+     "value": "dreamy sadist: an indolent former court poisoner who makes cruelty feel like a private joke",
+     "source": "own"
+    },
+    "clothes": {
+     "value": "A fitted deep-violet court jacket with brass frog closures, its high collar framing his scaled chest; a short frost-blue half-cape; a black leather belt, dark fitted breeches, and polished brass-capped boots.",
+     "source": "own"
+    },
+    "gear": {
+     "value": "a frost-rimed rune staff topped with a jagged ice crystal",
+     "source": 3
+    },
+    "colours": [
+     {
+      "name": "violet",
+      "hex": "#6b3fb8",
+      "source": 6
+     },
+     {
+      "name": "sky blue",
+      "hex": "#7ab8e8",
+      "source": 9
+     },
+     {
+      "name": "black",
+      "hex": "#121212",
+      "source": 1
+     }
+    ]
+   },
+   "written": {
+    "name": "Dragonkin frost poisoner",
+    "body": "A tall adult with a broad, soft-muscled chest and belly, heavy arms, dense dragon scales, and a thick tail that lends his relaxed stance weight.",
+    "face": "A long dragon snout, swept-back horns, and small swept-back ridges frame his face; dark violet scales, pale icy-blue eyes, and a lazy, slightly lopsided mouth make him distinctive.",
+    "details": "A tiny gold poison-vial charm at his belt; one horn bears a fine crack.",
+    "expression": "Dreamy amusement, with a hint of cruel delight.",
+    "posture": null,
+    "_kit": [
+     "staff"
+    ]
+   },
+   "clothes_drawn": "A fitted deep-violet court jacket with brass frog closures, its high collar framing his scaled chest; a short frost-blue half-cape; a black leather belt, dark fitted breeches, and polished brass-capped boots.",
+   "bulge_anchored": null,
+   "poses": [
+    {
+     "slot": "splash",
+     "dealt": [
+      "arms folded high, looking down",
+      "courtly bow or curtsy, eyes up",
+      "deep lunge, weapon swept back"
+     ],
+     "from": "own",
+     "archetype": "own",
+     "written": "In a sweeping side-lunge, front foot planted and rear foot skidding, both hands grip the icebound rune staff swept behind him; face turned to viewer, sly smile.",
+     "drawn": "In a sweeping side-lunge, front foot planted and rear foot skidding, both hands grip the icebound rune staff swept behind him; face turned to viewer, sly smile.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "idle",
+     "dealt": [
+      "weapon upright at the side",
+      "companion sitting at the boot",
+      "slouched, thumb hooked in the belt"
+     ],
+     "from": 3,
+     "archetype": "slouched, thumb hooked in the belt",
+     "written": "Feet planted loosely apart, left thumb hooked in his belt, right hand letting the icebound rune staff hang by his thigh; bored squint to the right.",
+     "drawn": "Feet planted loosely apart, left thumb hooked in his belt, right hand letting the icebound rune staff hang by his thigh; bored squint to the right.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "windup",
+     "dealt": [
+      "spell forming over a drawn-back palm",
+      "throw cocked by the ear",
+      "focus up, power swelling at its tip"
+     ],
+     "from": 3,
+     "archetype": "focus up, power swelling at its tip",
+     "written": "Feet apart in the attack stance, both hands hold the icebound rune staff upright across his chest, frost gathering at its tip; eyes narrow right.",
+     "drawn": "Feet apart in the attack stance, both hands hold the icebound rune staff upright across his chest, frost gathering at its tip; eyes narrow right.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "attack",
+     "dealt": [
+      "focus thrust out, a stream of magic",
+      "long lunge, thrust out level",
+      "arm swept out, the companion leaps"
+     ],
+     "from": 1,
+     "archetype": "focus thrust out, a stream of magic",
+     "written": "Standing on the left, feet apart, both hands thrust the icebound rune staff right; a level stream of frost ends inside the box, his eyes cold.",
+     "drawn": "Standing on the left, feet apart, both hands thrust the icebound rune staff right; a level stream of frost ends inside the box, his eyes cold.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "hurt",
+     "dealt": [
+      "twisted aside, weapon flung for balance",
+      "stumbling back, free arm flailing",
+      "rocked back but laughing"
+     ],
+     "from": 3,
+     "archetype": "rocked back but laughing",
+     "written": "Feet stumbling back from the right-side blow, left hand flung wide, right hand gripping the icebound rune staff; top bursts open on chest, scales beneath, sleeves and trouser legs tear, lower garment whole; he laughs.",
+     "drawn": "Feet stumbling back from the right-side blow, left hand flung wide, right hand gripping the icebound rune staff; top bursts open on chest, scales beneath, sleeves and trouser legs tear, lower garment whole; he laughs.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "victory",
+     "dealt": [
+      "showman's ta-da with sparks",
+      "a huge relieved breath",
+      "fist pumped, a cheer"
+     ],
+     "from": 1,
+     "archetype": "showman's ta-da with sparks",
+     "written": "Feet apart, right hand holds the icebound rune staff low, left hand flourishes a showman's ta-da as frost sparks pop; he wears a broad, cruel grin.",
+     "drawn": "Feet apart, right hand holds the icebound rune staff low, left hand flourishes a showman's ta-da as frost sparks pop; he wears a broad, cruel grin.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "serious",
+     "dealt": [
+      "hand on the companion, hackles up",
+      "one eye showing past the blade",
+      "weapon pointed down at the foe"
+     ],
+     "from": 3,
+     "archetype": "weapon pointed down at the foe",
+     "written": "Feet apart, left hand behind his back, right hand points the icebound rune staff down toward the foe; his smile vanishes, eyes cold.",
+     "drawn": "Feet apart, left hand behind his back, right hand points the icebound rune staff down toward the foe; his smile vanishes, eyes cold.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "leisure",
+     "dealt": [
+      "a toast with one tankard",
+      "admiring oneself in a hand mirror",
+      "juggling three apples"
+     ],
+     "from": "own",
+     "archetype": "own",
+     "written": "Standing with feet apart, left hand raises one iced cordial to his nose, right hand rests at his belt, the icebound rune staff slung on his back; he smiles dreamily.",
+     "drawn": "Standing with feet apart, left hand raises one iced cordial to his nose, right hand rests at his belt, the icebound rune staff slung on his back; he smiles dreamily.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "rest",
+     "dealt": [
+      "a bun, legs folded to one side",
+      "standing, hands on the lower back",
+      "bent over, hands on the knees"
+     ],
+     "from": 2,
+     "archetype": "standing, hands on the lower back",
+     "written": {
+      "pose": "Standing feet apart, both hands pressed to his lower back, the icebound rune staff leaning upright against his hip; he looks pleasantly weary.",
+      "a": "He leans back with a long groan.",
+      "b": "He straightens with a satisfied sigh."
+     },
+     "drawn": {
+      "pose": "Standing feet apart, both hands pressed to his lower back, the icebound rune staff leaning upright against his hip; he looks pleasantly weary.",
+      "a": "He leans back with a long groan.",
+      "b": "He straightens with a satisfied sigh."
+     },
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "work",
+     "dealt": [
+      "washing ore in a bucket",
+      "hauling a sack of ore",
+      "chiselling ore from a rock"
+     ],
+     "from": 2,
+     "archetype": "hauling a sack of ore",
+     "written": {
+      "trade": "Mining",
+      "pose": "Feet apart, left arm hugs one sack of ore to his chest, right hand holds a pickaxe head-down, the icebound rune staff slung on his back; he looks mildly put out.",
+      "a": "Pickaxe lifts; sack of ore rises against his chest.",
+      "b": "Pickaxe hangs low; sack of ore settles against his chest."
+     },
+     "drawn": {
+      "trade": "Mining",
+      "pose": "Feet apart, left arm hugs one sack of ore to his chest, right hand holds a pickaxe head-down, the icebound rune staff slung on his back; he looks mildly put out.",
+      "a": "Pickaxe lifts; sack of ore rises against his chest.",
+      "b": "Pickaxe hangs low; sack of ore settles against his chest."
+     },
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-neutral",
+     "dealt": [
+      "a bright, eager grin",
+      "a cool look down the nose",
+      "a thin, cruel little smile"
+     ],
+     "from": 3,
+     "archetype": "a thin, cruel little smile",
+     "written": "A thin, cruel little smile; his half-lidded eyes look amused by an idle thought.",
+     "drawn": "A thin, cruel little smile; his half-lidded eyes look amused by an idle thought.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-happy",
+     "dealt": [
+      "a big open-mouthed laugh",
+      "a cocky grin and a wink",
+      "a wild, toothy grin"
+     ],
+     "from": 1,
+     "archetype": "a big open-mouthed laugh",
+     "written": "A lazy open-mouthed laugh, eyes squeezed shut as if cruelty were a delightful daydream.",
+     "drawn": "A lazy open-mouthed laugh, eyes squeezed shut as if cruelty were a delightful daydream.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-serious",
+     "dealt": [
+      "the grin gone flat",
+      "the smile stays, the eyes go empty",
+      "a tight grin, eyes glinting"
+     ],
+     "from": 2,
+     "archetype": "the smile stays, the eyes go empty",
+     "written": "His smile stays in place, but his pale eyes turn empty, wide, and unblinking.",
+     "drawn": "His smile stays in place, but his pale eyes turn empty, wide, and unblinking.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-shocked",
+     "dealt": [
+      "white-circle eyes, squiggle mouth",
+      "a nervous, gritted grin",
+      "the smirk stuck, the eyes snapped wide"
+     ],
+     "from": 3,
+     "archetype": "the smirk stuck, the eyes snapped wide",
+     "written": "His smirk sticks as his eyes snap wide; one brow twitches in offended surprise.",
+     "drawn": "His smirk sticks as his eyes snap wide; one brow twitches in offended surprise.",
+     "fell_back": false,
+     "check_errors": []
+    }
+   ],
+   "spec_check": {
+    "errors_first": [],
+    "warnings": [
+     "serious names an enemy figure (\"the foe\"): it can be drawn; say \"to the right\""
+    ],
+    "fallback": [],
+    "errors_after": [],
+    "slots_total": 14,
+    "slots_passed_first": 14
+   },
+   "scale": {
+    "height_cm": 194,
+    "template_line_px": 59.2,
+    "skull_top_read_px": 55,
+    "idle_stand_px": 92.2,
+    "kept": false,
+    "why": "disagrees with its own coarse read by more than 12 cm",
+    "read_vs_line_cm": 1.8,
+    "ground_px": 501,
+    "skull_used_px": 59.2,
+    "scale": 1.0,
+    "read_usd": 0.003057,
+    "read_seconds": 44.8
+   },
+   "cut": {
+    "report": []
+   },
+   "split_check": {
+    "splash": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "transparent": 0.51,
+     "size": [
+      1019,
+      1430
+     ]
+    },
+    "faces": {
+     "_split_rows": [
+      502,
+      502
+     ],
+     "face": {
+      "edges_px": {
+       "top": 3,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       4,
+       0,
+       504,
+       503
+      ]
+     },
+     "face-happy": {
+      "edges_px": {
+       "top": 4,
+       "bottom": 0,
+       "left": 0,
+       "right": 216
+      },
+      "pass": false,
+      "crosses_quadrant": 0.0,
+      "box": [
+       524,
+       0,
+       1024,
+       502
+      ]
+     },
+     "face-serious": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 1012,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       4,
+       503,
+       510,
+       1024
+      ]
+     },
+     "face-shocked": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 998,
+       "left": 0,
+       "right": 257
+      },
+      "pass": false,
+      "crosses_quadrant": 0.0,
+      "box": [
+       525,
+       503,
+       1024,
+       1024
+      ]
+     }
+    },
+    "pass": false
+   },
+   "cost": {
+    "items": [
+     {
+      "what": "hedran",
+      "model": "gpt-6-luna",
+      "usd": 0.001612,
+      "seconds": 23.8
+     },
+     {
+      "what": "splash-hedran",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.01792,
+      "seconds": 27.052
+     },
+     {
+      "what": "sheet-hedran",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.03585,
+      "seconds": 32.009
+     },
+     {
+      "what": "hedran",
+      "model": "gpt-6-luna",
+      "usd": 0.003057,
+      "seconds": 44.8
+     },
+     {
+      "what": "splash2-hedran",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.01359,
+      "seconds": 25.257
+     },
+     {
+      "what": "faces2-hedran",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.02901,
+      "seconds": 26.956
+     },
+     {
+      "what": "read-hedran",
+      "model": "gpt-6-luna",
+      "usd": 0.003057,
+      "seconds": 44.8
+     }
+    ],
+    "luna_tokens": {
+     "prompt_tokens": 4157,
+     "completion_tokens": 2392,
+     "total_tokens": 6549,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 4154,
+      "audio_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1339,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+     }
+    }
+   },
+   "images": {
+    "splash": "out/hedran-splash.webp",
+    "faces": "out/hedran-faces.webp",
+    "strip": "out/hedran-strip.webp",
+    "strip_order": [
+     "idle",
+     "idle-b",
+     "leisure",
+     "rest",
+     "rest-b",
+     "serious",
+     "hurt",
+     "celebrate",
+     "work",
+     "work-b",
+     "walk",
+     "walk-b",
+     "windup",
+     "attack"
+    ],
+    "sheet": "out/hedran-sheet.webp"
+   },
+   "spec_path": "specs/hedran.json",
+   "prompts": {
+    "luna": "raw/luna/hedran.json",
+    "splash": "raw/art2/hedran-splash-prompt.txt",
+    "faces": "raw/art2/hedran-faces-prompt.txt",
+    "sheet": "raw/art/hedran-sheet-prompt.txt",
+    "splash_v1_with_faces": "raw/art/hedran-splash-prompt.txt"
+   }
+  },
+  {
+   "tag": "firoz",
+   "merc": {
+    "id": "firoz",
+    "name": "Firoz",
+    "race": "southerner",
+    "gender": "man",
+    "background": "Whaler",
+    "body_traits": [
+     "Weak"
+    ],
+    "mark": [
+     "Scarred"
+    ],
+    "personality": [
+     "Lazy",
+     "Lustful",
+     "Proud"
+    ],
+    "mood": [],
+    "work_skills": [
+     "Artistry",
+     "Cooking"
+    ],
+    "battle": [
+     "Spirit",
+     "Ranged"
+    ],
+    "fight_style": "Unorthodox",
+    "weapon": "old brass astrolabe",
+    "improvised": null,
+    "archetypes": [
+     "braggart",
+     "narcissist"
+    ],
+    "persona": "Proud showboat",
+    "voice": "braggart",
+    "bio": "A scarred whaler who sings for his supper and saves his strength for the show.",
+    "lore": null,
+    "source": {
+     "log": "v5/saves/ai-calls.jsonl",
+     "line": 2262,
+     "recruit_call": "recruit:m3",
+     "at": "2026-11-17T17:54:32.053Z",
+     "model": "gpt-6-luna",
+     "abilities_call": "abilities:m3:Spirit"
+    }
+   },
+   "deal": {
+    "dealt": {
+     "body": "lean",
+     "height_cm": 177,
+     "bulge": "none",
+     "furry": null,
+     "work": "Artistry"
+    },
+    "temperaments": [
+     "Captured noble",
+     "Dramatic"
+    ],
+    "kit": "caster",
+    "seed": "e0429:firoz",
+    "suggest": {
+     "look": [
+      {
+       "family": "daddy",
+       "twist": "wayfinder who crosses the open sea by stars and swells and teaches every recruit one star a night",
+       "from": "Island star-path wayfinder"
+      },
+      {
+       "family": "cool guy",
+       "twist": "desert guide who crosses the dunes by night without a star or a map, steering by the singing of the sand",
+       "from": "Desert night-walking guide"
+      },
+      {
+       "family": "jaded cynic",
+       "twist": "old rattle-shaker who has outlived everyone he knew, shakes their ghosts loose for company at night and complains about their snoring",
+       "from": "Tribal gourd-rattle elder"
+      },
+      {
+       "family": "stoic warrior",
+       "twist": "crucible-steel smith who keeps his recipe in his head and forges only one blade each new moon",
+       "from": "Indian-style crucible-steel smith"
+      }
+     ],
+     "clothes": [
+      {
+       "family": "military",
+       "subtype": "sleeveless militia jerkin and morion helmet",
+       "line": "a steel morion helmet, a sleeveless sea-green buff-leather militia jerkin laced over a loose white shirt with the sleeves rolled, a leather bolt baldric, fitted dark breeches, buckled shoes",
+       "dress": "western"
+      },
+      {
+       "family": "non-revealing, plain",
+       "subtype": "hooded swan-feather elven cloak",
+       "line": "a long hooded elven cloak of white swan feathers clasped with a silver leaf, over a fitted moss-green wool jerkin, a cream scarf, snug grey trousers, soft felt boots",
+       "dress": "elven"
+      },
+      {
+       "family": "armored",
+       "subtype": "patinated copper breastplate with wave motifs",
+       "line": "a green-patinated copper breastplate embossed with old-empire wave and reed motifs over a long-sleeved white linen tunic, a broad turquoise-and-copper ritual collar, copper scale shoulder guards, fitted sand-coloured trousers, soft leather boots",
+       "dress": "dragonkin"
+      },
+      {
+       "family": "skimpy",
+       "subtype": "ragged",
+       "line": "bare-chested, a lei of yellow flowers, short frayed patterned wrap shorts knotted at the side, faded by years of sun, a woven palm hat, barefoot",
+       "dress": "southern"
+      }
+     ],
+     "colours": [
+      {
+       "name": "bull red",
+       "hex": "#bc4a43"
+      },
+      {
+       "name": "sash turquoise",
+       "hex": "#30c0b8"
+      },
+      {
+       "name": "turmeric",
+       "hex": "#e0d818"
+      },
+      {
+       "name": "tattoo black",
+       "hex": "#16161a"
+      },
+      {
+       "name": "storm violet",
+       "hex": "#6a4ac0"
+      },
+      {
+       "name": "olive bough",
+       "hex": "#6b6b2a"
+      },
+      {
+       "name": "smock white",
+       "hex": "#f4f4ee"
+      },
+      {
+       "name": "ochre",
+       "hex": "#c8842a"
+      },
+      {
+       "name": "sea blue",
+       "hex": "#2a7fb0"
+      }
+     ],
+     "gear": [
+      {
+       "line": "a purse of haunted gold coins, pale coin-ghosts swirling out to seize the foe",
+       "from": "Dragonkin haunted-coin steward"
+      },
+      {
+       "line": "a short miner's pick, and two knee-high glowing knocker spirits: lumpy little mine-goblins of grey light with big ears and tiny hammers",
+       "from": "European knocker-friend tin miner"
+      },
+      {
+       "line": "a beaded gourd rattle that shakes loose pale glowing wisps",
+       "from": "Tribal gourd-rattle elder"
+      },
+      {
+       "line": "a knee-high living clay tanuki statue in a straw hat, with a little plain unmarked sake flask tied at its belly",
+       "from": "Japanese tanuki-statue thief"
+      }
+     ]
+    }
+   },
+   "picked": {
+    "look": {
+     "value": "showboat: scarred ex-whaler charts spirit tides by brass stars, saving his strength for a dazzling song-and-sorcery act.",
+     "source": "own"
+    },
+    "clothes": {
+     "value": "A loose cream linen shirt with rolled sleeves under a fitted sea-green, brass-buttoned whaler's vest, a turquoise sash, narrow ochre piping, dark fitted trousers, and worn buckled ankle boots.",
+     "source": "own"
+    },
+    "gear": {
+     "value": "An old brass astrolabe whose spinning rings loose pale spirit-tides in ranged, wavering bursts.",
+     "source": "own"
+    },
+    "colours": [
+     {
+      "name": "sash turquoise",
+      "hex": "#30c0b8",
+      "source": 2
+     },
+     {
+      "name": "smock white",
+      "hex": "#f4f4ee",
+      "source": 7
+     },
+     {
+      "name": "ochre",
+      "hex": "#c8842a",
+      "source": 8
+     }
+    ]
+   },
+   "written": {
+    "name": "Persian spirit showman",
+    "body": "Adult human man, 177 cm, lean and wiry with modest strength, warm olive-brown skin, whaler's shoulders held with deliberate theatrical ease.",
+    "face": "a Persian face: warm olive-brown skin, dark wavy shoulder-length hair, deep brown eyes, a handsome hooked nose, and a pale scar cutting through one brow.",
+    "details": "A second small scar crosses his jaw; one brass hoop earring.",
+    "expression": "A smug showman's grin, daring the viewer to applaud.",
+    "posture": null,
+    "_kit": [
+     "old brass astrolabe"
+    ]
+   },
+   "clothes_drawn": "A loose cream linen shirt with rolled sleeves under a fitted sea-green, brass-buttoned whaler's vest, a turquoise sash, narrow ochre piping, dark fitted trousers, and worn buckled ankle boots.",
+   "bulge_anchored": null,
+   "poses": [
+    {
+     "slot": "splash",
+     "dealt": [
+      "mid-spin, weapon flung out wide",
+      "floating, magic circling the body",
+      "on tiptoe, throwing pieces fanned high"
+     ],
+     "from": 1,
+     "archetype": "mid-spin, weapon flung out wide",
+     "written": "Mid-spin on his right foot, left leg sweeping outward, right hand flings the old brass astrolabe wide, left hand flourishes; spectral rings flare, face turned to viewer, smug.",
+     "drawn": "Mid-spin on his right foot, left leg sweeping outward, right hand flings the old brass astrolabe wide, left hand flourishes; spectral rings flare, face turned to viewer, smug.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "idle",
+     "dealt": [
+      "hand on the planted weapon's top",
+      "hip cocked, hand on the hip",
+      "weapon upright at the side"
+     ],
+     "from": 2,
+     "archetype": "hip cocked, hand on the hip",
+     "written": "Feet apart, he holds the old brass astrolabe upright in his right hand, left hand on hip, chin tilted toward the right with a knowing smile.",
+     "drawn": "Feet apart, he holds the old brass astrolabe upright in his right hand, left hand on hip, chin tilted toward the right with a knowing smile.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "windup",
+     "dealt": [
+      "spell forming over a drawn-back palm",
+      "throw cocked by the ear",
+      "focus up, power swelling at its tip"
+     ],
+     "from": 3,
+     "archetype": "focus up, power swelling at its tip",
+     "written": "Feet set apart, both hands draw the old brass astrolabe upright before his chest, pale spirit-light swelling at its tip, eyes narrowed to the right.",
+     "drawn": "Feet set apart, both hands draw the old brass astrolabe upright before his chest, pale spirit-light swelling at its tip, eyes narrowed to the right.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "attack",
+     "dealt": [
+      "long lunge, thrust out level",
+      "focus thrust out, a stream of magic",
+      "arm swept out, the companion leaps"
+     ],
+     "from": 2,
+     "archetype": "focus thrust out, a stream of magic",
+     "written": "Standing at the left, feet apart, he grips the old brass astrolabe in both hands and thrusts it right; a level spirit-stream ends inside the box, focused stare.",
+     "drawn": "Standing at the left, feet apart, he grips the old brass astrolabe in both hands and thrusts it right; a level spirit-stream ends inside the box, focused stare.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "hurt",
+     "dealt": [
+      "a scandalized gasp, hand to the chest",
+      "stumbling back, free arm flailing",
+      "focus raised, its magic scattering"
+     ],
+     "from": 3,
+     "archetype": "focus raised, its magic scattering",
+     "written": "Blow from the right knocks him back onto one heel; right hand raises the old brass astrolabe, left to chest; top bursts, sleeves and trouser legs tear, lower garment whole; he winces.",
+     "drawn": "Blow from the right knocks him back onto one heel; right hand raises the old brass astrolabe, left to chest; top bursts, sleeves and trouser legs tear, lower garment whole; he winces.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "victory",
+     "dealt": [
+      "blown kiss and a wink",
+      "gloves pulled tight, a cruel smile",
+      "small curtsy or bow"
+     ],
+     "from": 1,
+     "archetype": "blown kiss and a wink",
+     "written": "Feet crossed, hip cocked, he holds the old brass astrolabe upright in his left hand and blows a kiss right with his right fingertips, winking.",
+     "drawn": "Feet crossed, hip cocked, he holds the old brass astrolabe upright in his left hand and blows a kiss right with his right fingertips, winking.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "serious",
+     "dealt": [
+      "weapon planted, hands stacked on it",
+      "weapon pointed down at the foe",
+      "one eye showing past the blade"
+     ],
+     "from": 2,
+     "archetype": "weapon pointed down at the foe",
+     "written": "Feet apart, he points the old brass astrolabe down toward the foe in his right hand, left hand behind his back, smile gone, cold stare right.",
+     "drawn": "Feet apart, he points the old brass astrolabe down toward the foe in his right hand, left hand behind his back, smile gone, cold stare right.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "leisure",
+     "dealt": [
+      "juggling three apples",
+      "one keepsake held up to the light",
+      "reading one small book"
+     ],
+     "from": "own",
+     "archetype": "own",
+     "written": "Standing feet apart, weight on one leg, he lifts one pearlescent shell between right fingers, left hand on hip; old brass astrolabe slung on his back, admiring smirk.",
+     "drawn": "Standing feet apart, weight on one leg, he lifts one pearlescent shell between right fingers, left hand on hip; old brass astrolabe slung on his back, admiring smirk.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "rest",
+     "dealt": [
+      "a small cup, sitting cross-legged",
+      "seiza, fanning a flushed face",
+      "tearing into a roast leg"
+     ],
+     "from": 1,
+     "archetype": "a small cup, sitting cross-legged",
+     "written": {
+      "pose": "Sitting cross-legged, ankles folded, he cradles one cup in both hands; old brass astrolabe leans upright against his shoulder, eyes closed in a weary, contented smile.",
+      "a": "A small sip, eyes closed.",
+      "b": "Cup lowered; a contented sigh."
+     },
+     "drawn": {
+      "pose": "Sitting cross-legged, ankles folded, he cradles one cup in both hands; old brass astrolabe leans upright against his shoulder, eyes closed in a weary, contented smile.",
+      "a": "A small sip, eyes closed.",
+      "b": "Cup lowered; a contented sigh."
+     },
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "work",
+     "dealt": [
+      "a rhythm on a hand drum",
+      "playing a fiddle for the room",
+      "juggling three balls for the room"
+     ],
+     "from": 2,
+     "archetype": "playing a fiddle for the room",
+     "written": {
+      "trade": "Artistry",
+      "pose": "Standing feet apart, he draws the bow across the fiddle with his right hand while fingering its neck with his left; old brass astrolabe slung on his back, pleased.",
+      "a": "Bow drawn down across fiddle.",
+      "b": "Bow pushed up across fiddle."
+     },
+     "drawn": {
+      "trade": "Artistry",
+      "pose": "Standing feet apart, he draws the bow across the fiddle with his right hand while fingering its neck with his left; old brass astrolabe slung on his back, pleased.",
+      "a": "Bow drawn down across fiddle.",
+      "b": "Bow pushed up across fiddle."
+     },
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-neutral",
+     "dealt": [
+      "a poised stage look",
+      "a cool look down the nose",
+      "a cocky, lopsided half-grin"
+     ],
+     "from": 1,
+     "archetype": "a poised stage look",
+     "written": "Chin high, a poised stage smirk suggests he expects the room's attention.",
+     "drawn": "Chin high, a poised stage smirk suggests he expects the room's attention.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-happy",
+     "dealt": [
+      "a big open-mouthed laugh",
+      "a haughty laugh behind the hand",
+      "an earnest, proud blush"
+     ],
+     "from": 2,
+     "archetype": "a haughty laugh behind the hand",
+     "written": "He laughs haughtily behind one hand, chin high and eyes shining with self-satisfaction.",
+     "drawn": "He laughs haughtily behind one hand, chin high and eyes shining with self-satisfaction.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-serious",
+     "dealt": [
+      "a stern stare down the nose",
+      "cold, narrowed eyes",
+      "a fierce, blazing glare"
+     ],
+     "from": 2,
+     "archetype": "cold, narrowed eyes",
+     "written": "Cold, narrowed eyes and a still mouth replace his usual showman's smile.",
+     "drawn": "Cold, narrowed eyes and a still mouth replace his usual showman's smile.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-shocked",
+     "dealt": [
+      "a frozen smile, one eye twitching",
+      "white-circle eyes, squiggle mouth",
+      "red to the ears, steam puffing"
+     ],
+     "from": 1,
+     "archetype": "a frozen smile, one eye twitching",
+     "written": "His polite smile freezes, one eye twitching as a sweat drop slides down.",
+     "drawn": "His polite smile freezes, one eye twitching as a sweat drop slides down.",
+     "fell_back": false,
+     "check_errors": []
+    }
+   ],
+   "spec_check": {
+    "errors_first": [],
+    "warnings": [
+     "serious names an enemy figure (\"the foe\"): it can be drawn; say \"to the right\""
+    ],
+    "fallback": [],
+    "errors_after": [],
+    "slots_total": 14,
+    "slots_passed_first": 14
+   },
+   "scale": {
+    "height_cm": 177,
+    "template_line_px": 97.9,
+    "skull_top_read_px": 65,
+    "idle_stand_px": 66.6,
+    "kept": true,
+    "why": "read agrees with its coarse read and the line",
+    "read_vs_line_cm": 14.5,
+    "ground_px": 501,
+    "skull_used_px": 65,
+    "scale": 0.9245,
+    "read_usd": 0.001978,
+    "read_seconds": 23.8
+   },
+   "cut": {
+    "report": []
+   },
+   "split_check": {
+    "splash": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "transparent": 0.57,
+     "size": [
+      1003,
+      1469
+     ]
+    },
+    "faces": {
+     "face": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       12,
+       10,
+       497,
+       491
+      ]
+     },
+     "face-happy": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       521,
+       16,
+       1017,
+       493
+      ]
+     },
+     "face-serious": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.002,
+      "box": [
+       14,
+       503,
+       494,
+       1003
+      ]
+     },
+     "face-shocked": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.001,
+      "box": [
+       521,
+       509,
+       1008,
+       1007
+      ]
+     }
+    },
+    "pass": true
+   },
+   "cost": {
+    "items": [
+     {
+      "what": "firoz",
+      "model": "gpt-6-luna",
+      "usd": 0.002264,
+      "seconds": 28
+     },
+     {
+      "what": "splash-firoz",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.0176,
+      "seconds": 25.264
+     },
+     {
+      "what": "sheet-firoz",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.03554,
+      "seconds": 28.15
+     },
+     {
+      "what": "firoz",
+      "model": "gpt-6-luna",
+      "usd": 0.001978,
+      "seconds": 23.8
+     },
+     {
+      "what": "splash2-firoz",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.0134,
+      "seconds": 24.516
+     },
+     {
+      "what": "faces2-firoz",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.02891,
+      "seconds": 25.732
+     },
+     {
+      "what": "read-firoz",
+      "model": "gpt-6-luna",
+      "usd": 0.001978,
+      "seconds": 23.8
+     }
+    ],
+    "luna_tokens": {
+     "prompt_tokens": 4292,
+     "completion_tokens": 3669,
+     "total_tokens": 7961,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 4289,
+      "audio_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2593,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+     }
+    }
+   },
+   "images": {
+    "splash": "out/firoz-splash.webp",
+    "faces": "out/firoz-faces.webp",
+    "strip": "out/firoz-strip.webp",
+    "strip_order": [
+     "idle",
+     "idle-b",
+     "leisure",
+     "rest",
+     "rest-b",
+     "serious",
+     "hurt",
+     "celebrate",
+     "work",
+     "work-b",
+     "walk",
+     "walk-b",
+     "windup",
+     "attack"
+    ],
+    "sheet": "out/firoz-sheet.webp"
+   },
+   "spec_path": "specs/firoz.json",
+   "prompts": {
+    "luna": "raw/luna/firoz.json",
+    "splash": "raw/art2/firoz-splash-prompt.txt",
+    "faces": "raw/art2/firoz-faces-prompt.txt",
+    "sheet": "raw/art/firoz-sheet-prompt.txt",
+    "splash_v1_with_faces": "raw/art/firoz-splash-prompt.txt"
+   }
+  },
+  {
+   "tag": "gordana",
+   "merc": {
+    "id": "gordana",
+    "name": "Gordana",
+    "race": "northerner",
+    "gender": "woman",
+    "background": "Sheep farmer",
+    "body_traits": [
+     "Fat",
+     "Clumsy"
+    ],
+    "mark": [
+     "Scarred"
+    ],
+    "personality": [
+     "Chaste",
+     "Calm"
+    ],
+    "mood": [],
+    "work_skills": [
+     "Mining",
+     "Survival",
+     "Negotiation"
+    ],
+    "battle": [
+     "Spirit"
+    ],
+    "fight_style": "Fae",
+    "weapon": "winter birch charm",
+    "improvised": null,
+    "archetypes": [
+     "gentle giant",
+     "zen master"
+    ],
+    "persona": "Gentle sage",
+    "voice": "gentle giant",
+    "bio": "A sheep farmer who left the fields for the open road, carrying old scars and a steady hand.",
+    "lore": null,
+    "source": {
+     "log": "v5/saves/ai-calls.jsonl",
+     "line": 2214,
+     "recruit_call": "recruit:m3",
+     "at": "2026-11-17T17:40:55.677Z",
+     "model": "gpt-6-luna",
+     "abilities_call": "abilities:m3:Spirit"
+    }
+   },
+   "deal": {
+    "dealt": {
+     "body": "voluptuous",
+     "height_cm": 171,
+     "bulge": null,
+     "furry": null,
+     "work": "Mining"
+    },
+    "temperaments": [
+     "Docile",
+     "Serene"
+    ],
+    "kit": "caster",
+    "seed": "e0429:gordana",
+    "suggest": {
+     "look": [
+      {
+       "family": "gentle giant",
+       "twist": "towering bogatyr who carries the wounded off the field two at a time and apologises to every doorframe she ducks under",
+       "from": "Slavic bogatyr maiden"
+      },
+      {
+       "family": "strict disciplinarian",
+       "twist": "blood-ice witch who keeps a ledger of every drop she spends and makes the company pay it back in drill",
+       "from": "Nordic blood-ice witch"
+      },
+      {
+       "family": "sweetheart",
+       "twist": "sweet bog-witch who forgives everyone, except poachers, whom she feeds to the bog",
+       "from": "Slavic bog-witch herbalist"
+      },
+      {
+       "family": "genki",
+       "twist": "show-off who juggles her throwing axes on the march and calls every throw before it lands",
+       "from": "Nordic axe juggler"
+      }
+     ],
+     "clothes": [
+      {
+       "family": "skintight",
+       "subtype": "sheepskin-lined jerkin and buckskin breeches",
+       "line": "a fitted sleeveless sheepskin-lined leather jerkin buttoned high to the collar and falling to mid-thigh, skin-tight buckskin breeches, long fingerless gloves, a slate-grey wool hood down on her back, felt-lined boots",
+       "dress": "northern"
+      },
+      {
+       "family": "revealing",
+       "subtype": "off-shoulder crop top and slit hide skirt",
+       "line": "an orange off-shoulder wool crop top tied under her bust, a bare midriff, a teal waist sash, a bone-bead necklace, a low-slung brown hide skirt slit to mid-thigh on one side over fitted brown shorts, fur-trimmed knee boots",
+       "dress": "wolfkin"
+      },
+      {
+       "family": "non-revealing, plain",
+       "subtype": "loose linen forest robe",
+       "line": "a loose moss-green linen robe with a wide neckline off the shoulders, a living ivy vine girdling it at the waist, sleeves pushed up, the robe falling to her ankles, birch-bark sandals",
+       "dress": "northern"
+      },
+      {
+       "family": "non-revealing, body-hugging",
+       "subtype": "gothic Victorian gown",
+       "line": "a black gothic Victorian gown: a structured, boned midnight-blue velvet corset bodice cut low with the bust fully covered, a high black lace collar open at the throat, long sheer black lace sleeves, a full floor-length black skirt over a layered midnight-blue underskirt, black heeled boots",
+       "dress": "western"
+      }
+     ],
+     "colours": [
+      {
+       "name": "haori cornflower",
+       "hex": "#6488d8"
+      },
+      {
+       "name": "painted gold",
+       "hex": "#e5a51f"
+      },
+      {
+       "name": "collar emerald",
+       "hex": "#11845b"
+      },
+      {
+       "name": "ribbon red",
+       "hex": "#ee1236"
+      },
+      {
+       "name": "linen white",
+       "hex": "#f2ede4"
+      },
+      {
+       "name": "swan black",
+       "hex": "#18181c"
+      },
+      {
+       "name": "copper",
+       "hex": "#b86a3a"
+      },
+      {
+       "name": "madder pink",
+       "hex": "#e05a7a"
+      },
+      {
+       "name": "lightning violet",
+       "hex": "#8a4fbf"
+      }
+     ],
+     "gear": [
+      {
+       "line": "a pair of glowing goblin dice and a fae glamour of blue goblin-fire",
+       "from": "Korean goblin-gambler"
+      },
+      {
+       "line": "a fae knight's glass sword and a ring of toadstools that springs up around foes",
+       "from": "Orc toadstool fae-bargainer"
+      },
+      {
+       "line": "a long-handled iron lantern holding a captive will-o'-wisp whose light leads foes astray",
+       "from": "European wisp-lantern smuggler"
+      },
+      {
+       "line": "a fae glamour of dancing fairy lights and small glowing moths",
+       "from": "Wolfkin fae-ring dancer"
+      }
+     ]
+    }
+   },
+   "picked": {
+    "look": {
+     "value": "gentle sage: broad-shouldered road pilgrim who brings a farmer’s patient calm to the uncanny work of fae magic",
+     "source": "own"
+    },
+    "clothes": {
+     "value": "A high-neck ivory linen blouse with long sleeves, a dark moss-green wool coat belted over a long modest skirt and fitted charcoal wool trousers, leather gloves, and fur-lined boots.",
+     "source": "own"
+    },
+    "gear": {
+     "value": "The winter birch charm, wreathed in dancing fairy lights and drifting luminous moths.",
+     "source": "own"
+    },
+    "colours": [
+     {
+      "name": "moss wool",
+      "hex": "#526b4c",
+      "source": "own"
+     },
+     {
+      "name": "linen white",
+      "hex": "#f2ede4",
+      "source": 5
+     },
+     {
+      "name": "copper",
+      "hex": "#b86a3a",
+      "source": 7
+     }
+    ]
+   },
+   "written": {
+    "name": "Northerner fae spiritweaver",
+    "body": "A grown adult, voluptuous and softly fat, with a full bust, broad shoulders, and wide hips; 171 cm tall, sturdy and grounded.",
+    "face": "A Nordic face: fair peach skin, ash-blonde hair in a loose braid, pale grey-green eyes, broad soft cheeks, a blunt nose, and fine old scars crossing one cheek.",
+    "details": "A thin scar across one cheek; a tiny carved sheep charm at her belt.",
+    "expression": "A serene, welcoming smile with quiet confidence.",
+    "posture": null,
+    "_kit": [
+     "charm"
+    ]
+   },
+   "clothes_drawn": "A high-neck ivory linen blouse with long sleeves, a dark moss-green wool coat belted over a long modest skirt and fitted charcoal wool trousers, leather gloves, and fur-lined boots.",
+   "bulge_anchored": null,
+   "poses": [
+    {
+     "slot": "splash",
+     "dealt": [
+      "floating, magic circling the body",
+      "deep lunge, weapon swept back",
+      "magic curling up from an open palm"
+     ],
+     "from": 3,
+     "archetype": "magic curling up from an open palm",
+     "written": "Striding sideways with feet wide, she raises her left palm into curling fae light and grips the winter birch charm in her right, smiling gently at the viewer.",
+     "drawn": "Striding sideways with feet wide, she raises her left palm into curling fae light and grips the winter birch charm in her right, smiling gently at the viewer.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "idle",
+     "dealt": [
+      "hand on the planted weapon's top",
+      "companion sitting at the boot",
+      "held before the chest like a shield"
+     ],
+     "from": "own",
+     "archetype": "own",
+     "written": "Feet comfortably apart, she holds the winter birch charm upright in her right hand at chest height, left hand resting on her belt, calmly watching right.",
+     "drawn": "Feet comfortably apart, she holds the winter birch charm upright in her right hand at chest height, left hand resting on her belt, calmly watching right.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "windup",
+     "dealt": [
+      "hand raised, companion crouched to spring",
+      "focus up, power swelling at its tip",
+      "spell forming over a drawn-back palm"
+     ],
+     "from": 2,
+     "archetype": "focus up, power swelling at its tip",
+     "written": "Feet set apart, she cups the winter birch charm upright before her chest in both hands as pale spirit-light swells at its tip, eyes focused right.",
+     "drawn": "Feet set apart, she cups the winter birch charm upright before her chest in both hands as pale spirit-light swells at its tip, eyes focused right.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "attack",
+     "dealt": [
+      "focus thrust out, a stream of magic",
+      "arm swept out, the companion leaps",
+      "long lunge, thrust out level"
+     ],
+     "from": 1,
+     "archetype": "focus thrust out, a stream of magic",
+     "written": "Standing on the left with feet apart, she thrusts the winter birch charm right in her right hand, left palm bracing her wrist as level fae light streams inside the box.",
+     "drawn": "Standing on the left with feet apart, she thrusts the winter birch charm right in her right hand, left palm bracing her wrist as level fae light streams inside the box.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "hurt",
+     "dealt": [
+      "weapon hugged to the chest, eyes shut",
+      "jolted back, guard kept, a flat wince",
+      "the cherished thing held safe"
+     ],
+     "from": 1,
+     "archetype": "weapon hugged to the chest, eyes shut",
+     "written": "Stumbling back onto her rear foot, she hugs the winter birch charm to her chest with both hands, wincing; her sleeves, coat, and trouser legs below the knees tear, blouse and skirt intact.",
+     "drawn": "Stumbling back onto her rear foot, she hugs the winter birch charm to her chest with both hands, wincing; her sleeves, coat, and trouser legs below the knees tear, blouse and skirt intact.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "victory",
+     "dealt": [
+      "a huge relieved breath",
+      "the companion ruffled and praised",
+      "two fingers raised in blessing"
+     ],
+     "from": 3,
+     "archetype": "two fingers raised in blessing",
+     "written": "Feet together, she cradles the winter birch charm in her left arm and raises two blessing fingers with her right, eyes closed in a serene smile.",
+     "drawn": "Feet together, she cradles the winter birch charm in her left arm and raises two blessing fingers with her right, eyes closed in a serene smile.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "serious",
+     "dealt": [
+      "hand on the companion, hackles up",
+      "upright guard, head by the face",
+      "weapon planted, hands stacked on it"
+     ],
+     "from": "own",
+     "archetype": "own",
+     "written": "Feet planted wide, she holds the winter birch charm upright beside her face in her right hand, left palm open in warding, her steady gaze fixed right.",
+     "drawn": "Feet planted wide, she holds the winter birch charm upright beside her face in her right hand, left palm open in warding, her steady gaze fixed right.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "leisure",
+     "dealt": [
+      "juggling three apples",
+      "knitting, legs folded to one side",
+      "one keepsake held up to the light"
+     ],
+     "from": 2,
+     "archetype": "knitting, legs folded to one side",
+     "written": "Seated with both feet folded to one side, she knits a short scarf with both hands, the winter birch charm leaning upright against her shoulder, content.",
+     "drawn": "Seated with both feet folded to one side, she knits a short scarf with both hands, the winter birch charm leaning upright against her shoulder, content.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "rest",
+     "dealt": [
+      "a bun, legs folded to one side",
+      "arms folded on the planted weapon",
+      "seiza, slow breathing"
+     ],
+     "from": 3,
+     "archetype": "seiza, slow breathing",
+     "written": {
+      "pose": "Kneeling on her heels with knees together, she rests both hands on her thighs, back straight, the winter birch charm leaning upright against her shoulder.",
+      "a": "Eyes closed, breathing in slowly.",
+      "b": "Breathing out, shoulders gently dropping."
+     },
+     "drawn": {
+      "pose": "Kneeling on her heels with knees together, she rests both hands on her thighs, back straight, the winter birch charm leaning upright against her shoulder.",
+      "a": "Eyes closed, breathing in slowly.",
+      "b": "Breathing out, shoulders gently dropping."
+     },
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "work",
+     "dealt": [
+      "washing ore in a bucket",
+      "swinging the pickaxe into a rock",
+      "chiselling ore from a rock"
+     ],
+     "from": 2,
+     "archetype": "swinging the pickaxe into a rock",
+     "written": {
+      "trade": "Mining",
+      "pose": "Standing with feet apart over one small rock, she grips a pickaxe in both hands, winter birch charm slung on her back, jaw set in patient focus.",
+      "a": "Pickaxe drawn back over the rock.",
+      "b": "Pickaxe strikes the rock, chips flying."
+     },
+     "drawn": {
+      "trade": "Mining",
+      "pose": "Standing with feet apart over one small rock, she grips a pickaxe in both hands, winter birch charm slung on her back, jaw set in patient focus.",
+      "a": "Pickaxe drawn back over the rock.",
+      "b": "Pickaxe strikes the rock, chips flying."
+     },
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-neutral",
+     "dealt": [
+      "a calm, level stare",
+      "a warm, kind smile",
+      "a shy small smile"
+     ],
+     "from": 1,
+     "archetype": "a calm, level stare",
+     "written": "A calm, level gaze; her mouth rests in a quiet, gentle line.",
+     "drawn": "A calm, level gaze; her mouth rests in a quiet, gentle line.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-happy",
+     "dealt": [
+      "an earnest, proud blush",
+      "a smug, closed-eyed smile",
+      "a warm, crinkle-eyed smile"
+     ],
+     "from": 3,
+     "archetype": "a warm, crinkle-eyed smile",
+     "written": "A warm, crinkle-eyed smile, tender and unhurried.",
+     "drawn": "A warm, crinkle-eyed smile, tender and unhurried.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-serious",
+     "dealt": [
+      "the grin gone flat",
+      "the heavy lids lifted for once",
+      "a calm, unbreakable stare"
+     ],
+     "from": 3,
+     "archetype": "a calm, unbreakable stare",
+     "written": "A calm, unbreakable stare, eyes fixed still and jaw softly set.",
+     "drawn": "A calm, unbreakable stare, eyes fixed still and jaw softly set.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-shocked",
+     "dealt": [
+      "dot eyes, the jaw dropped",
+      "a deadpan blink, dot eyes",
+      "a gasp behind one hand"
+     ],
+     "from": 2,
+     "archetype": "a deadpan blink, dot eyes",
+     "written": "A deadpan blink, eyes briefly reduced to dots, mouth a small straight line.",
+     "drawn": "A deadpan blink, eyes briefly reduced to dots, mouth a small straight line.",
+     "fell_back": false,
+     "check_errors": []
+    }
+   ],
+   "spec_check": {
+    "errors_first": [
+     "body does not carry the skin colour (from body_note)"
+    ],
+    "warnings": [],
+    "fallback": [],
+    "errors_after": [
+     "body does not carry the skin colour (from body_note)"
+    ],
+    "slots_total": 14,
+    "slots_passed_first": 14
+   },
+   "scale": {
+    "height_cm": 171,
+    "template_line_px": 111.6,
+    "skull_top_read_px": 60,
+    "idle_stand_px": 56.3,
+    "kept": true,
+    "why": "read agrees with its coarse read and the line",
+    "read_vs_line_cm": 22.7,
+    "ground_px": 502,
+    "skull_used_px": 60,
+    "scale": 0.881,
+    "read_usd": 0.002806,
+    "read_seconds": 48.5
+   },
+   "cut": {
+    "report": []
+   },
+   "split_check": {
+    "splash": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "transparent": 0.44,
+     "size": [
+      942,
+      1502
+     ]
+    },
+    "faces": {
+     "face": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       9,
+       5,
+       512,
+       505
+      ]
+     },
+     "face-happy": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       532,
+       3,
+       1021,
+       506
+      ]
+     },
+     "face-serious": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       10,
+       512,
+       513,
+       1016
+      ]
+     },
+     "face-shocked": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       526,
+       511,
+       1020,
+       1019
+      ]
+     }
+    },
+    "pass": true
+   },
+   "cost": {
+    "items": [
+     {
+      "what": "gordana",
+      "model": "gpt-6-luna",
+      "usd": 0.001996,
+      "seconds": 30.2
+     },
+     {
+      "what": "splash-gordana",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.0175,
+      "seconds": 31.541
+     },
+     {
+      "what": "sheet-gordana",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.03548,
+      "seconds": 27.997
+     },
+     {
+      "what": "gordana",
+      "model": "gpt-6-luna",
+      "usd": 0.002806,
+      "seconds": 48.5
+     },
+     {
+      "what": "splash2-gordana",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.01332,
+      "seconds": 30.893
+     },
+     {
+      "what": "faces2-gordana",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.02885,
+      "seconds": 27.49
+     },
+     {
+      "what": "read-gordana",
+      "model": "gpt-6-luna",
+      "usd": 0.002806,
+      "seconds": 48.5
+     }
+    ],
+    "luna_tokens": {
+     "prompt_tokens": 4248,
+     "completion_tokens": 3143,
+     "total_tokens": 7391,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 4245,
+      "audio_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2096,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+     }
+    }
+   },
+   "images": {
+    "splash": "out/gordana-splash.webp",
+    "faces": "out/gordana-faces.webp",
+    "strip": "out/gordana-strip.webp",
+    "strip_order": [
+     "idle",
+     "idle-b",
+     "leisure",
+     "rest",
+     "rest-b",
+     "serious",
+     "hurt",
+     "celebrate",
+     "work",
+     "work-b",
+     "walk",
+     "walk-b",
+     "windup",
+     "attack"
+    ],
+    "sheet": "out/gordana-sheet.webp"
+   },
+   "spec_path": "specs/gordana.json",
+   "prompts": {
+    "luna": "raw/luna/gordana.json",
+    "splash": "raw/art2/gordana-splash-prompt.txt",
+    "faces": "raw/art2/gordana-faces-prompt.txt",
+    "sheet": "raw/art/gordana-sheet-prompt.txt",
+    "splash_v1_with_faces": "raw/art/gordana-splash-prompt.txt"
+   }
+  },
+  {
+   "tag": "nozomi",
+   "merc": {
+    "id": "nozomi",
+    "name": "Nozomi",
+    "race": "easterner",
+    "gender": "woman",
+    "background": "militia officer",
+    "body_traits": [],
+    "mark": [
+     "Sharp-eyed"
+    ],
+    "personality": [
+     "Cynical",
+     "Wrathful"
+    ],
+    "mood": [],
+    "work_skills": [
+     "Intimidation"
+    ],
+    "battle": [
+     "Ranged"
+    ],
+    "fight_style": "Firearm",
+    "weapon": "worn hand cannon",
+    "improvised": null,
+    "archetypes": [
+     "cynic",
+     "vengeful"
+    ],
+    "persona": "Cynic avenger",
+    "voice": "vengeful",
+    "bio": "A militia officer turned bow-for-hire, still keeping score of every slight.",
+    "lore": null,
+    "source": {
+     "log": "v5/saves/ai-calls.jsonl",
+     "line": 2338,
+     "recruit_call": "recruit:m2",
+     "at": "2026-11-19T03:34:52.880Z",
+     "model": "gpt-6-luna",
+     "abilities_call": "abilities:m2:Ranged"
+    }
+   },
+   "deal": {
+    "dealt": {
+     "body": "curvy",
+     "height_cm": 163,
+     "bulge": null,
+     "furry": null,
+     "work": "Intimidation"
+    },
+    "temperaments": [
+     "Menacing",
+     "Resigned"
+    ],
+    "kit": "gun",
+    "seed": "e0429:nozomi",
+    "suggest": {
+     "look": [
+      {
+       "family": "schemer",
+       "twist": "caravan-master who runs ginseng south and spices north, and has bribed both sides of every war in between",
+       "from": "Korean caravan-master"
+      },
+      {
+       "family": "genki",
+       "twist": "opera-troupe acrobat who somersaults over the shield wall and lands every time in the same flourish",
+       "from": "Chinese red-tassel spear acrobat"
+      },
+      {
+       "family": "kuudere",
+       "twist": "castle-wall gunner who lays a gun longer than she is tall in its forked rest and drops a rider at five hundred paces without a word",
+       "from": "Japanese castle-wall gunner"
+      },
+      {
+       "family": "stoic warrior",
+       "twist": "ridge ascetic who has lived nine winters on the high ridges and still stands under a frozen waterfall every dawn",
+       "from": "Japanese yamabushi ridge-walker"
+      }
+     ],
+     "clothes": [
+      {
+       "family": "skintight",
+       "subtype": "white quilted jacket and leggings under a bearskin mantle",
+       "line": "a fitted sleeveless white quilted jacket shaped to her waist and full bust, falling to mid-thigh over close white quilted leggings, a heavy brown bearskin mantle hanging at her back from a cord at the throat, a white sash hung with six purple wool pompoms down the front, a small black cap tied on her brow, straw snow boots",
+       "dress": "northern"
+      },
+      {
+       "family": "skimpy",
+       "subtype": "silk bra top and wrap shorts",
+       "line": "a red brocade bra top with copper frog buttons, a bare toned midriff, short black silk wrap shorts with a long red sash, a long white bandage wound round her right arm, a gold-embroidered guard on her left forearm, black cloth shoes",
+       "dress": "eastern"
+      },
+      {
+       "family": "military",
+       "subtype": "officer's coat and belted over-vest",
+       "line": "a fitted crimson officer's coat with dark-blue sleeves and a high collar, a black sleeveless over-vest cinched with a wide blue sash, fitted dark trousers, black boots",
+       "dress": "eastern"
+      },
+      {
+       "family": "skintight",
+       "subtype": "sleeveless ninja bodysuit and short kimono",
+       "line": "a skin-tight sleeveless charcoal ninja bodysuit with snug legs to mid-thigh, a short violet kimono jacket tied over it with a red obi and cut high on the thighs, black thigh wraps, a long violet scarf, split-toe tabi",
+       "dress": "eastern"
+      }
+     ],
+     "colours": [
+      {
+       "name": "cord cream",
+       "hex": "#d8c8a0"
+      },
+      {
+       "name": "herb violet",
+       "hex": "#8a4fbf"
+      },
+      {
+       "name": "qipao black",
+       "hex": "#0d0b0e"
+      },
+      {
+       "name": "thread red",
+       "hex": "#f70028"
+      },
+      {
+       "name": "opera sky",
+       "hex": "#5fa7e0"
+      },
+      {
+       "name": "beacon flame",
+       "hex": "#f08a24"
+      },
+      {
+       "name": "brigandine red",
+       "hex": "#8f2231"
+      },
+      {
+       "name": "imugi jade",
+       "hex": "#0f6a5a"
+      },
+      {
+       "name": "electric yellow",
+       "hex": "#f2e04a"
+      }
+     ],
+     "gear": [
+      {
+       "line": "a long rifled musket with a brass-bound stock and a slim bayonet",
+       "from": "Elf rifle sharpshooter"
+      },
+      {
+       "line": "a long wheel-lock musket and a pistol tucked in her sash",
+       "from": "Dragonkin musketeer captain"
+      },
+      {
+       "line": "a brass-mouthed blunderbuss",
+       "from": "Orc blunderbuss quartermaster"
+      },
+      {
+       "line": "a very long jezail musket with a curved stock inlaid with brass",
+       "from": "Desert jezail sniper"
+      }
+     ]
+    }
+   },
+   "picked": {
+    "look": {
+     "value": "avenger: former militia officer turned hand-cannon-for-hire, keeping a cold tally of every insult and settling accounts at gunpoint",
+     "source": "own"
+    },
+    "clothes": {
+     "value": "A fitted crimson officer's coat with dark-blue sleeves and a high collar, a black sleeveless over-vest cinched by a wide blue sash, fitted dark trousers tucked into polished black boots, leather gloves, brass buttons, and a narrow shoulder strap.",
+     "source": "own"
+    },
+    "gear": {
+     "value": "A scarred, brass-trimmed worn hand cannon, powder flask, and spare-shot pouch.",
+     "source": "own"
+    },
+    "colours": [
+     {
+      "name": "brigandine red",
+      "hex": "#8f2231",
+      "source": 7
+     },
+     {
+      "name": "qipao black",
+      "hex": "#0d0b0e",
+      "source": 3
+     },
+     {
+      "name": "aged brass",
+      "hex": "#b08a48",
+      "source": "own"
+     }
+    ]
+   },
+   "written": {
+    "name": "Easterner hand-cannon avenger",
+    "body": "An adult woman, 163 cm tall, with a curvy hourglass build, confident carriage, and warm ivory skin.",
+    "face": "a Japanese face: warm ivory skin, straight black hair tied in a low knot, sharp dark-brown eyes, strong brows, and a fine scar crossing one cheek.",
+    "details": "A small brass score-mark charm at her sash; a fine cheek scar.",
+    "expression": "A thin, knowing smile with a cold edge.",
+    "posture": null,
+    "_kit": [
+     "hand cannon"
+    ]
+   },
+   "clothes_drawn": "A fitted crimson officer's coat with dark-blue sleeves and a high collar, a black sleeveless over-vest cinched by a wide blue sash, fitted dark trousers tucked into polished black boots, leather gloves, brass buttons, and a narrow shoulder strap.",
+   "bulge_anchored": null,
+   "poses": [
+    {
+     "slot": "splash",
+     "dealt": [
+      "full draw aimed up the diagonal",
+      "arms folded high, looking down",
+      "striding across, face to the viewer"
+     ],
+     "from": 3,
+     "archetype": "striding across, face to the viewer",
+     "written": "Striding hard right, right foot forward and left heel lifted; right hand grips the worn hand cannon upright, left hand flares back, face turned to viewer with a cold, knowing smirk.",
+     "drawn": "Striding hard right, right foot forward and left heel lifted; right hand grips the worn hand cannon upright, left hand flares back, face turned to viewer with a cold, knowing smirk.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "idle",
+     "dealt": [
+      "slouched, thumb hooked in the belt",
+      "side-on, ranged weapon held low",
+      "weapon upright at the side"
+     ],
+     "from": 1,
+     "archetype": "slouched, thumb hooked in the belt",
+     "written": "Feet apart, slouched onto her left leg; right hand lets the worn hand cannon hang along her thigh, left thumb hooks her sash, bored eyes squint right.",
+     "drawn": "Feet apart, slouched onto her left leg; right hand lets the worn hand cannon hang along her thigh, left thumb hooks her sash, bored eyes squint right.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "windup",
+     "dealt": [
+      "dropped to one knee, gun coming up",
+      "short weapon pulled in by the chest",
+      "lifted from the hip to the cheek"
+     ],
+     "from": 2,
+     "archetype": "short weapon pulled in by the chest",
+     "written": "Feet braced apart, right hand on the worn hand cannon's grip and left hand under its barrel, drawing it across her chest, muzzle angled down-right; eyes narrowed.",
+     "drawn": "Feet braced apart, right hand on the worn hand cannon's grip and left hand under its barrel, drawing it across her chest, muzzle angled down-right; eyes narrowed.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "attack",
+     "dealt": [
+      "kneeling on one knee, aimed level",
+      "fired with flash and smoke",
+      "side-on, shot loosed level"
+     ],
+     "from": 2,
+     "archetype": "fired with flash and smoke",
+     "written": "Feet wide, left foot forward; right hand fires the worn hand cannon while the left supports its barrel, muzzle level right, flash and smoke ending inside the box; eyes hard.",
+     "drawn": "Feet wide, left foot forward; right hand fires the worn hand cannon while the left supports its barrel, muzzle level right, flash and smoke ending inside the box; eyes hard.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "hurt",
+     "dealt": [
+      "forearm thrown up before the face",
+      "rocked back but laughing",
+      "jolted back, guard kept, a flat wince"
+     ],
+     "from": 3,
+     "archetype": "jolted back, guard kept, a flat wince",
+     "written": "Rocked onto her left heel by a blow from the right, right forearm guarding her face, left hand holding the worn hand cannon low; she flatly winces as coat sleeves, coat hem, and trouser legs below the knees tear; her top stays whole.",
+     "drawn": "Rocked onto her left heel by a blow from the right, right forearm guarding her face, left hand holding the worn hand cannon low; she flatly winces as coat sleeves, coat hem, and trouser legs below the knees tear; her top stays whole.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "victory",
+     "dealt": [
+      "gloves pulled tight, a cruel smile",
+      "coin flicked up from the thumb",
+      "arms folded, one grudging nod"
+     ],
+     "from": 3,
+     "archetype": "arms folded, one grudging nod",
+     "written": "Feet apart, both arms folded and hands tucked in; the worn hand cannon leans upright against her body at the shoulder as she closes her eyes for one grudging nod.",
+     "drawn": "Feet apart, both arms folded and hands tucked in; the worn hand cannon leans upright against her body at the shoulder as she closes her eyes for one grudging nod.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "serious",
+     "dealt": [
+      "head lowered, knuckles cracking",
+      "slowly loading the next shot",
+      "arms folded, cold stare"
+     ],
+     "from": 2,
+     "archetype": "slowly loading the next shot",
+     "written": "Feet apart, right hand holds the worn hand cannon upright before her chest while the left slowly loads a charge; she fixes a flat, focused stare right.",
+     "drawn": "Feet apart, right hand holds the worn hand cannon upright before her chest while the left slowly loads a charge; she fixes a flat, focused stare right.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "leisure",
+     "dealt": [
+      "a toast with one tankard",
+      "admiring oneself in a hand mirror",
+      "reading one small book"
+     ],
+     "from": "own",
+     "archetype": "own",
+     "written": "Feet apart, the worn hand cannon slung on her back; left hand holds one small tally book, right finger traces a mark, her mouth curls in faint amusement.",
+     "drawn": "Feet apart, the worn hand cannon slung on her back; left hand holds one small tally book, right finger traces a mark, her mouth curls in faint amusement.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "rest",
+     "dealt": [
+      "chin in the hand, a big yawn",
+      "tearing into a roast leg",
+      "arms folded on the planted weapon"
+     ],
+     "from": 1,
+     "archetype": "chin in the hand, a big yawn",
+     "written": {
+      "pose": "Seated cross-legged, right elbow on her knee and chin in her right hand, left hand loose on her thigh; the worn hand cannon leans upright against her body, eyes tired.",
+      "a": "A huge, unguarded yawn.",
+      "b": "Mouth shut, eyes half-lidded."
+     },
+     "drawn": {
+      "pose": "Seated cross-legged, right elbow on her knee and chin in her right hand, left hand loose on her thigh; the worn hand cannon leans upright against her body, eyes tired.",
+      "a": "A huge, unguarded yawn.",
+      "b": "Mouth shut, eyes half-lidded."
+     },
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "work",
+     "dealt": [
+      "drawing a chain through the fist",
+      "rattling a ring of keys",
+      "a fist smacked into the palm"
+     ],
+     "from": "own",
+     "archetype": "own",
+     "written": {
+      "trade": "Intimidation",
+      "pose": "Feet planted wide, worn hand cannon slung on her back; right hand raises an iron baton over one dented token in her left palm, staring coldly right.",
+      "a": "Baton poised over the dented token.",
+      "b": "Baton taps the dented token in her palm."
+     },
+     "drawn": {
+      "trade": "Intimidation",
+      "pose": "Feet planted wide, worn hand cannon slung on her back; right hand raises an iron baton over one dented token in her left palm, staring coldly right.",
+      "a": "Baton poised over the dented token.",
+      "b": "Baton taps the dented token in her palm."
+     },
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-neutral",
+     "dealt": [
+      "tired, unbothered eyes",
+      "a thin, cruel little smile",
+      "a calm, level stare"
+     ],
+     "from": 1,
+     "archetype": "tired, unbothered eyes",
+     "written": "Half-lidded, tired eyes and a flat, unbothered mouth; she looks as if unimpressed by the world's excuses.",
+     "drawn": "Half-lidded, tired eyes and a flat, unbothered mouth; she looks as if unimpressed by the world's excuses.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-happy",
+     "dealt": [
+      "a lazy, pleased grin",
+      "a wild, toothy grin",
+      "a big open-mouthed laugh"
+     ],
+     "from": 2,
+     "archetype": "a wild, toothy grin",
+     "written": "A thin, cruel little smile, eyes narrowed and amused by someone else's misfortune.",
+     "drawn": "A thin, cruel little smile, eyes narrowed and amused by someone else's misfortune.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-serious",
+     "dealt": [
+      "a bared-teeth snarl",
+      "the heavy lids lifted for once",
+      "a calm, unbreakable stare"
+     ],
+     "from": 2,
+     "archetype": "the heavy lids lifted for once",
+     "written": "Heavy lids lifted, sharp eyes fixed, jaw set with quiet, deliberate resolve.",
+     "drawn": "Heavy lids lifted, sharp eyes fixed, jaw set with quiet, deliberate resolve.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-shocked",
+     "dealt": [
+      "drained pale and frozen",
+      "dot eyes, the jaw dropped",
+      "a nervous, gritted grin"
+     ],
+     "from": 3,
+     "archetype": "a nervous, gritted grin",
+     "written": "A nervous, gritted grin, one sweat drop, eyes darting aside in disbelieving alarm.",
+     "drawn": "A nervous, gritted grin, one sweat drop, eyes darting aside in disbelieving alarm.",
+     "fell_back": false,
+     "check_errors": []
+    }
+   ],
+   "spec_check": {
+    "errors_first": [],
+    "warnings": [
+     "hurt 43 words (15-30)"
+    ],
+    "fallback": [],
+    "errors_after": [],
+    "slots_total": 14,
+    "slots_passed_first": 14
+   },
+   "scale": {
+    "height_cm": 163,
+    "template_line_px": 129.8,
+    "skull_top_read_px": 70,
+    "idle_stand_px": 71.7,
+    "kept": true,
+    "why": "read agrees with its coarse read and the line",
+    "read_vs_line_cm": 26.3,
+    "ground_px": 501,
+    "skull_used_px": 70,
+    "scale": 0.8613,
+    "read_usd": 0.002899,
+    "read_seconds": 43.1
+   },
+   "cut": {
+    "report": []
+   },
+   "split_check": {
+    "splash": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "transparent": 0.65,
+     "size": [
+      799,
+      1517
+     ]
+    },
+    "faces": {
+     "face": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       43,
+       10,
+       504,
+       502
+      ]
+     },
+     "face-happy": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       528,
+       8,
+       1002,
+       502
+      ]
+     },
+     "face-serious": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.001,
+      "box": [
+       32,
+       510,
+       516,
+       1012
+      ]
+     },
+     "face-shocked": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       541,
+       512,
+       996,
+       1012
+      ]
+     }
+    },
+    "pass": true
+   },
+   "cost": {
+    "items": [
+     {
+      "what": "nozomi",
+      "model": "gpt-6-luna",
+      "usd": 0.001871,
+      "seconds": 25.1
+     },
+     {
+      "what": "splash-nozomi",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.0177,
+      "seconds": 29.438
+     },
+     {
+      "what": "sheet-nozomi",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.03565,
+      "seconds": 24.376
+     },
+     {
+      "what": "nozomi",
+      "model": "gpt-6-luna",
+      "usd": 0.002899,
+      "seconds": 43.1
+     },
+     {
+      "what": "splash2-nozomi",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.01342,
+      "seconds": 24.772
+     },
+     {
+      "what": "faces2-nozomi",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.02901,
+      "seconds": 31.055
+     },
+     {
+      "what": "read-nozomi",
+      "model": "gpt-6-luna",
+      "usd": 0.002899,
+      "seconds": 43.1
+     }
+    ],
+    "luna_tokens": {
+     "prompt_tokens": 4242,
+     "completion_tokens": 2893,
+     "total_tokens": 7135,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 4239,
+      "audio_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1789,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+     }
+    }
+   },
+   "images": {
+    "splash": "out/nozomi-splash.webp",
+    "faces": "out/nozomi-faces.webp",
+    "strip": "out/nozomi-strip.webp",
+    "strip_order": [
+     "idle",
+     "idle-b",
+     "leisure",
+     "rest",
+     "rest-b",
+     "serious",
+     "hurt",
+     "celebrate",
+     "work",
+     "work-b",
+     "walk",
+     "walk-b",
+     "windup",
+     "attack"
+    ],
+    "sheet": "out/nozomi-sheet.webp"
+   },
+   "spec_path": "specs/nozomi.json",
+   "prompts": {
+    "luna": "raw/luna/nozomi.json",
+    "splash": "raw/art2/nozomi-splash-prompt.txt",
+    "faces": "raw/art2/nozomi-faces-prompt.txt",
+    "sheet": "raw/art/nozomi-sheet-prompt.txt",
+    "splash_v1_with_faces": "raw/art/nozomi-splash-prompt.txt"
+   }
+  },
+  {
+   "tag": "arda",
+   "merc": {
+    "id": "arda",
+    "name": "Arda",
+    "race": "orc",
+    "gender": "woman",
+    "background": "Armorsmith",
+    "body_traits": [],
+    "mark": [
+     "Sharp-eyed"
+    ],
+    "personality": [
+     "Gregarious",
+     "Kind"
+    ],
+    "mood": [],
+    "work_skills": [
+     "Mining",
+     "Animal Handling",
+     "Negotiation"
+    ],
+    "battle": [],
+    "fight_style": null,
+    "weapon": null,
+    "improvised": "fights with its Mining skill (no combat skill)",
+    "archetypes": [
+     "tease",
+     "team mom"
+    ],
+    "persona": "Teasing caretaker",
+    "voice": "team mom",
+    "bio": "An armorsmith who left the forge to dig stone and keep rough folk fed.",
+    "lore": null,
+    "source": {
+     "log": "v5/saves/ai-calls.jsonl",
+     "line": 2267,
+     "recruit_call": "recruit:m2",
+     "at": "2026-11-17T17:55:22.047Z",
+     "model": "gpt-6-luna",
+     "abilities_call": "abilities:m2:Melee"
+    }
+   },
+   "deal": {
+    "dealt": {
+     "body": "curvy",
+     "height_cm": 176,
+     "bulge": null,
+     "furry": null,
+     "work": "Mining"
+    },
+    "temperaments": [
+     "Enduring",
+     "Unruffled"
+    ],
+    "kit": "tool",
+    "seed": "e0429:arda",
+    "suggest": {
+     "look": [
+      {
+       "family": "hot-blooded",
+       "twist": "clan-games wrestling champion who has never been pinned and is desperate for someone, anyone, to finally manage it",
+       "from": "Orc arena queen"
+      },
+      {
+       "family": "stoic warrior",
+       "twist": "knows every fallen soldier's name, carves each on her banner pole",
+       "from": "Orc war-chief"
+      },
+      {
+       "family": "onee-san",
+       "twist": "tavern-keeper who throws brawlers out with an iron frying pan and puts the dents on their tab",
+       "from": "Orc frying-pan tavernkeeper"
+      },
+      {
+       "family": "kuudere",
+       "twist": "cool sniper who names each bolt and writes it a short eulogy when it misses",
+       "from": "Orc crossbow sniper"
+      }
+     ],
+     "clothes": [
+      {
+       "family": "revealing",
+       "subtype": "low waistcoat over lace bra top",
+       "line": "a fitted dusty-rose tailor's waistcoat buttoned low over a black lace bra top, a bare toned midriff, high-waisted olive trousers, a tape measure around her neck, black heeled boots"
+      },
+      {
+       "family": "uniform, plain",
+       "subtype": "sleeveless smock with charm-chain belt",
+       "line": "a sleeveless woad-blue linen smock belted with a chain of little verdigris copper charms, a split leather apron-skirt, bare muscled arms smudged with soot, leather gauntlets, heavy boots"
+      },
+      {
+       "family": "skimpy",
+       "subtype": "harness or bondage straps",
+       "line": "a riveted iron-ring halter top across her bust, a bare soft belly painted with blue woad swirls, a crimson war-sash loincloth with long knotted tails over short iron-ringed leather shorts, chains wrapped around both forearms, heavy iron-shod boots"
+      },
+      {
+       "family": "skintight",
+       "subtype": "studded catsuit",
+       "line": "a hot-pink leather catsuit studded with steel, a steel-studded black leather corset over its chest, a short studded hot-pink leather skirt over its hips, a spiked steel shoulder plate on one shoulder, a violet studded belt slung low on her hips, heavy iron-capped violet boots"
+      }
+     ],
+     "colours": [
+      {
+       "name": "pumpkin orange",
+       "hex": "#e57a28"
+      },
+      {
+       "name": "violet",
+       "hex": "#7a4bc2"
+      },
+      {
+       "name": "turquoise",
+       "hex": "#30c0b8"
+      },
+      {
+       "name": "black lace",
+       "hex": "#1a1718"
+      },
+      {
+       "name": "acid green",
+       "hex": "#8fdc2a"
+      },
+      {
+       "name": "dusty rose",
+       "hex": "#b97a80"
+      },
+      {
+       "name": "white",
+       "hex": "#f6f8fb"
+      },
+      {
+       "name": "magenta",
+       "hex": "#c0187a"
+      },
+      {
+       "name": "steppe blue",
+       "hex": "#2f5a9a"
+      }
+     ],
+     "gear": [
+      {
+       "line": "a pickaxe",
+       "from": "Dragonkin ore-seer"
+      },
+      {
+       "line": "a long iron salt-cutting bar and an axe",
+       "from": "Desert salt-flat miner"
+      },
+      {
+       "line": "a pickaxe and a candle lantern",
+       "from": "Elf lamp miner"
+      },
+      {
+       "line": "a pickaxe and a small pay ledger on her belt",
+       "from": "Orc mine foreman"
+      }
+     ]
+    }
+   },
+   "picked": {
+    "look": {
+     "value": "forge-matron: A gregarious former armorsmith who left the forge to mine stone, tease the crew, and make sure nobody goes hungry.",
+     "source": "own"
+    },
+    "clothes": {
+     "value": "A woad-blue, long-sleeved linen shirt under a fitted soot-brown leather vest, with a split leather apron-skirt over sturdy olive trousers; leather gauntlets, a copper-charm belt, and heavy work boots.",
+     "source": "own"
+    },
+    "gear": {
+     "value": "a pickaxe and a small pay ledger on her belt",
+     "source": 4
+    },
+    "colours": [
+     {
+      "name": "steppe blue",
+      "hex": "#2f5a9a",
+      "source": "own"
+     },
+     {
+      "name": "verdigris copper",
+      "hex": "#548c78",
+      "source": "own"
+     },
+     {
+      "name": "pumpkin orange",
+      "hex": "#e57a28",
+      "source": 1
+     }
+    ]
+   },
+   "written": {
+    "name": "Orc stonebreaker miner",
+    "body": "A grown adult orc woman, 176 cm tall, with a confident curvy hourglass build, strong shoulders, and the sturdy arms of a working miner.",
+    "face": "Deep moss-green skin, a thick black braid threaded with copper, and keen amber eyes beneath expressive brows; a broad nose and small lower tusks give her grin a teasing warmth.",
+    "details": "A tiny hammer-shaped copper earring; pale old forge-burn marks on one forearm.",
+    "expression": "Warm, teasing confidence with a knowing, caretaking smile.",
+    "posture": null,
+    "_kit": [
+     "pickaxe"
+    ]
+   },
+   "clothes_drawn": "A woad-blue, long-sleeved linen shirt under a fitted soot-brown leather vest, with a split leather apron-skirt over sturdy olive trousers; leather gauntlets, a copper-charm belt, and heavy work boots.",
+   "bulge_anchored": null,
+   "poses": [
+    {
+     "slot": "splash",
+     "dealt": [
+      "arms folded high, looking down",
+      "weapon planted, hands stacked on it",
+      "striding across, face to the viewer"
+     ],
+     "from": 3,
+     "archetype": "striding across, face to the viewer",
+     "written": "Striding left to right, feet crossing in motion; one hand grips the pickaxe upright at her side, the other waves teasingly, face turned warmly to the viewer.",
+     "drawn": "Striding left to right, feet crossing in motion; one hand grips the pickaxe upright at her side, the other waves teasingly, face turned warmly to the viewer.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "idle",
+     "dealt": [
+      "weapon low, point angled ahead",
+      "hand on the planted weapon's top",
+      "slouched, thumb hooked in the belt"
+     ],
+     "from": 2,
+     "archetype": "hand on the planted weapon's top",
+     "written": "Facing right with feet apart, one hand resting atop the pickaxe planted upright beside her right boot, the other hooked in her belt; she gives a friendly, knowing look.",
+     "drawn": "Facing right with feet apart, one hand resting atop the pickaxe planted upright beside her right boot, the other hooked in her belt; she gives a friendly, knowing look.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "windup",
+     "dealt": [
+      "coiled, weapon standing up by the shoulder",
+      "tool raised, the work held out",
+      "weapon drawn across the body"
+     ],
+     "from": 3,
+     "archetype": "weapon drawn across the body",
+     "written": "Side-on facing right, feet apart and knees flexed, both hands draw the pickaxe across her body toward the opposite hip; eyes sharpen with playful focus.",
+     "drawn": "Side-on facing right, feet apart and knees flexed, both hands draw the pickaxe across her body toward the opposite hip; eyes sharpen with playful focus.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "attack",
+     "dealt": [
+      "level sweep at full reach",
+      "high lob dropping onto the far end",
+      "straight punch or high kick"
+     ],
+     "from": 1,
+     "archetype": "level sweep at full reach",
+     "written": "On a bent front leg, she sweeps the pickaxe level to the right at full reach, both hands gripping the handle; the bright arc ends inside the box, jaw set.",
+     "drawn": "On a bent front leg, she sweeps the pickaxe level to the right at full reach, both hands gripping the handle; the bright arc ends inside the box, jaw set.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "hurt",
+     "dealt": [
+      "pushed back, weapon upright to block",
+      "jolted back, guard kept, a flat wince",
+      "a scandalized gasp, hand to the chest"
+     ],
+     "from": 1,
+     "archetype": "pushed back, weapon upright to block",
+     "written": "Pushed onto her rear foot, she braces the pickaxe upright before her with both hands, wincing; sleeves, vest, and trouser legs below the knees tear, while shirt and apron-skirt stay whole.",
+     "drawn": "Pushed onto her rear foot, she braces the pickaxe upright before her with both hands, wincing; sleeves, vest, and trouser legs below the knees tear, while shirt and apron-skirt stay whole.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "victory",
+     "dealt": [
+      "blown kiss and a wink",
+      "wiping the weapon clean",
+      "arms folded, one grudging nod"
+     ],
+     "from": 2,
+     "archetype": "wiping the weapon clean",
+     "written": "Feet apart, she wipes the pickaxe clean with a cloth in one hand while the other steadies its handle; she gives a sidelong, warm-eyed smile.",
+     "drawn": "Feet apart, she wipes the pickaxe clean with a cloth in one hand while the other steadies its handle; she gives a sidelong, warm-eyed smile.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "serious",
+     "dealt": [
+      "palm raised to halt, jaw set",
+      "upright guard, head by the face",
+      "arms folded, cold stare"
+     ],
+     "from": 1,
+     "archetype": "palm raised to halt, jaw set",
+     "written": "Feet planted apart, she raises one palm toward the right to halt someone, holding the pickaxe low in her other hand; her jaw is firm, eyes alert.",
+     "drawn": "Feet planted apart, she raises one palm toward the right to halt someone, holding the pickaxe low in her other hand; her jaw is firm, eyes alert.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "leisure",
+     "dealt": [
+      "knitting, legs folded to one side",
+      "a smoke ring from a long pipe",
+      "reading one small book"
+     ],
+     "from": "own",
+     "archetype": "own",
+     "written": "Seated with legs folded to one side, she cradles one covered bowl in both hands, the pickaxe leaning upright against her body; she smiles as if saving supper for someone.",
+     "drawn": "Seated with legs folded to one side, she cradles one covered bowl in both hands, the pickaxe leaning upright against her body; she smiles as if saving supper for someone.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "rest",
+     "dealt": [
+      "dozing on the feet, arms folded",
+      "arms folded on the planted weapon",
+      "a small cup, sitting cross-legged"
+     ],
+     "from": 3,
+     "archetype": "a small cup, sitting cross-legged",
+     "written": {
+      "pose": "Sitting with legs folded to one side, she holds one small cup in both hands at her chest; the pickaxe leans upright against her body, her face relaxed.",
+      "a": "She takes a small sip, eyes closed.",
+      "b": "She lowers the cup with a contented sigh."
+     },
+     "drawn": {
+      "pose": "Sitting with legs folded to one side, she holds one small cup in both hands at her chest; the pickaxe leans upright against her body, her face relaxed.",
+      "a": "She takes a small sip, eyes closed.",
+      "b": "She lowers the cup with a contented sigh."
+     },
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "work",
+     "dealt": [
+      "washing ore in a bucket",
+      "chiselling ore from a rock",
+      "hauling a sack of ore"
+     ],
+     "from": "own",
+     "archetype": "own",
+     "written": {
+      "trade": "Mining",
+      "pose": "Kneeling on one knee beside a small rock, she grips the pickaxe in both hands, poised to mine; her eyes are intent and her posture steady.",
+      "a": "Pickaxe raised over the rock.",
+      "b": "Pickaxe strikes rock; one chip breaks free."
+     },
+     "drawn": {
+      "trade": "Mining",
+      "pose": "Kneeling on one knee beside a small rock, she grips the pickaxe in both hands, poised to mine; her eyes are intent and her posture steady.",
+      "a": "Pickaxe raised over the rock.",
+      "b": "Pickaxe strikes rock; one chip breaks free."
+     },
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-neutral",
+     "dealt": [
+      "a heavy-lidded half-smile",
+      "a calm, level stare",
+      "tired, unbothered eyes"
+     ],
+     "from": 1,
+     "archetype": "a heavy-lidded half-smile",
+     "written": "Heavy-lidded amber eyes, a tilted head, and a patient half-smile that hints at a teasing remark.",
+     "drawn": "Heavy-lidded amber eyes, a tilted head, and a patient half-smile that hints at a teasing remark.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-happy",
+     "dealt": [
+      "a smug, closed-eyed smile",
+      "a warm, crinkle-eyed smile",
+      "the barest smile and a nod"
+     ],
+     "from": 2,
+     "archetype": "a warm, crinkle-eyed smile",
+     "written": "A warm, crinkle-eyed smile, as if the whole crew has finally eaten well.",
+     "drawn": "A warm, crinkle-eyed smile, as if the whole crew has finally eaten well.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-serious",
+     "dealt": [
+      "a steady, aiming squint",
+      "a calm, unbreakable stare",
+      "a hard glare, jaw set"
+     ],
+     "from": 1,
+     "archetype": "a steady, aiming squint",
+     "written": "One amber eye narrowed in a steady, sharp-eyed squint; lips pressed, attention fixed.",
+     "drawn": "One amber eye narrowed in a steady, sharp-eyed squint; lips pressed, attention fixed.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-shocked",
+     "dealt": [
+      "the soul drifting out",
+      "a wobbling lip, holding it in",
+      "a deadpan blink, dot eyes"
+     ],
+     "from": 3,
+     "archetype": "a deadpan blink, dot eyes",
+     "written": "A deadpan blink, amber eyes gone to dots, and a short, disbelieving line of a mouth.",
+     "drawn": "A deadpan blink, amber eyes gone to dots, and a short, disbelieving line of a mouth.",
+     "fell_back": false,
+     "check_errors": []
+    }
+   ],
+   "spec_check": {
+    "errors_first": [],
+    "warnings": [],
+    "fallback": [],
+    "errors_after": [],
+    "slots_total": 14,
+    "slots_passed_first": 14
+   },
+   "scale": {
+    "height_cm": 176,
+    "template_line_px": 100.2,
+    "skull_top_read_px": 50,
+    "idle_stand_px": 51.2,
+    "kept": true,
+    "why": "read agrees with its coarse read and the line",
+    "read_vs_line_cm": 22.0,
+    "ground_px": 501,
+    "skull_used_px": 50,
+    "scale": 0.8887,
+    "read_usd": 0.002171,
+    "read_seconds": 29.9
+   },
+   "cut": {
+    "report": []
+   },
+   "split_check": {
+    "splash": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "transparent": 0.64,
+     "size": [
+      850,
+      1521
+     ]
+    },
+    "faces": {
+     "face": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       19,
+       4,
+       514,
+       497
+      ]
+     },
+     "face-happy": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       546,
+       6,
+       1016,
+       497
+      ]
+     },
+     "face-serious": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.003,
+      "box": [
+       10,
+       506,
+       517,
+       1010
+      ]
+     },
+     "face-shocked": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       539,
+       510,
+       1017,
+       1010
+      ]
+     }
+    },
+    "pass": true
+   },
+   "cost": {
+    "items": [
+     {
+      "what": "arda",
+      "model": "gpt-6-luna",
+      "usd": 0.001829,
+      "seconds": 23.8
+     },
+     {
+      "what": "splash-arda",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.01767,
+      "seconds": 25.433
+     },
+     {
+      "what": "sheet-arda",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.03553,
+      "seconds": 28.647
+     },
+     {
+      "what": "arda",
+      "model": "gpt-6-luna",
+      "usd": 0.002171,
+      "seconds": 29.9
+     },
+     {
+      "what": "splash2-arda",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.01338,
+      "seconds": 20.538
+     },
+     {
+      "what": "faces2-arda",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.02901,
+      "seconds": 25.521
+     },
+     {
+      "what": "read-arda",
+      "model": "gpt-6-luna",
+      "usd": 0.002171,
+      "seconds": 29.9
+     }
+    ],
+    "luna_tokens": {
+     "prompt_tokens": 4108,
+     "completion_tokens": 2836,
+     "total_tokens": 6944,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 4105,
+      "audio_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1744,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+     }
+    }
+   },
+   "images": {
+    "splash": "out/arda-splash.webp",
+    "faces": "out/arda-faces.webp",
+    "strip": "out/arda-strip.webp",
+    "strip_order": [
+     "idle",
+     "idle-b",
+     "leisure",
+     "rest",
+     "rest-b",
+     "serious",
+     "hurt",
+     "celebrate",
+     "work",
+     "work-b",
+     "walk",
+     "walk-b",
+     "windup",
+     "attack"
+    ],
+    "sheet": "out/arda-sheet.webp"
+   },
+   "spec_path": "specs/arda.json",
+   "prompts": {
+    "luna": "raw/luna/arda.json",
+    "splash": "raw/art2/arda-splash-prompt.txt",
+    "faces": "raw/art2/arda-faces-prompt.txt",
+    "sheet": "raw/art/arda-sheet-prompt.txt",
+    "splash_v1_with_faces": "raw/art/arda-splash-prompt.txt"
+   }
+  },
+  {
+   "tag": "nozomi-regen",
+   "merc": {
+    "id": "nozomi",
+    "name": "Nozomi",
+    "race": "easterner",
+    "gender": "woman",
+    "background": "militia officer",
+    "body_traits": [],
+    "mark": [
+     "Sharp-eyed"
+    ],
+    "personality": [
+     "Cynical",
+     "Wrathful"
+    ],
+    "mood": [],
+    "work_skills": [
+     "Intimidation"
+    ],
+    "battle": [
+     "Ranged"
+    ],
+    "fight_style": "Firearm",
+    "weapon": "worn hand cannon",
+    "improvised": null,
+    "archetypes": [
+     "genki",
+     "foodie"
+    ],
+    "persona": "Sunny foodie",
+    "voice": "vengeful",
+    "bio": "A militia officer turned bow-for-hire, still keeping score of every slight.",
+    "lore": "She quit the militia the day they cut the noodle ration, and still cooks a pot for anyone who wins a fight beside her.",
+    "source": {
+     "log": "v5/saves/ai-calls.jsonl",
+     "line": 2338,
+     "recruit_call": "recruit:m2",
+     "at": "2026-11-19T03:34:52.880Z",
+     "model": "gpt-6-luna",
+     "abilities_call": "abilities:m2:Ranged"
+    }
+   },
+   "deal": {
+    "dealt": {
+     "body": "curvy",
+     "height_cm": 163,
+     "bulge": null,
+     "furry": null,
+     "work": "Intimidation"
+    },
+    "temperaments": [
+     "Cheerful survivor"
+    ],
+    "kit": "gun",
+    "seed": "e0429:nozomi-regen",
+    "suggest": {
+     "look": [
+      {
+       "family": "klutz",
+       "twist": "plate-spinning acrobat who has never once dropped a spinning plate, and drops everything else",
+       "from": "Chinese plate-spinning acrobat"
+      },
+      {
+       "family": "sweetheart",
+       "twist": "New Year battledore champion who has never let a shuttlecock touch the ground, and sweetly paints an ink mark on the face of every foe she knocks down, as the game's loser must wear",
+       "from": "Japanese battledore champion"
+      },
+      {
+       "family": "tsundere",
+       "twist": "storm-kite witch who calls the lightning down her kite string and insists she only helped the company because she was flying that way anyway",
+       "from": "Chinese storm-kite witch"
+      },
+      {
+       "family": "kuudere",
+       "twist": "kettle caster who casts iron tea kettles and judges a merc by the way he pours from one",
+       "from": "Japanese iron-kettle caster"
+      }
+     ],
+     "clothes": [
+      {
+       "family": "uniform, body-hugging",
+       "subtype": "scholar's gown",
+       "line": "a long open maroon scholar's gown worn over her shoulders, a fitted cream blouse unbuttoned at the collar with a loose ink-blue cravat, a maroon corset waistcoat, a fitted high-waisted maroon wool kirtle slit at the thigh over maroon shorts reaching to mid-thigh, ink-blue stockings, brown heeled ankle boots",
+       "dress": "western"
+      },
+      {
+       "family": "skintight",
+       "subtype": "sleeveless silk bodysuit with a cloud collar",
+       "line": "a skin-tight sleeveless electric-yellow silk bodysuit with full-length legs under a stiff black cloud-collar capelet covering her shoulders and bust, black silk thigh wraps, a knee-length black skirt sewn closed all round, gold arm cuffs, black slippers",
+       "dress": "eastern"
+      },
+      {
+       "family": "revealing",
+       "subtype": "off-shoulder dancer hanbok",
+       "line": "a short off-shoulder jade-green jeogori jacket tied with a long red ribbon over a fitted bodice, a full high-waisted plum-pink chima skirt with a thigh-high slit over fitted plum-pink dancer's shorts, a long trailing hair ribbon, soft embroidered dance shoes",
+       "dress": "eastern"
+      },
+      {
+       "family": "skimpy",
+       "subtype": "short open-back kimono-dress",
+       "line": "a short orange-and-white checked kimono-dress cut at the upper thigh over fitted black shorts reaching to mid-thigh, with an open back, a wide yellow obi tied in a big bow, red-thonged geta, a lantern charm at her hip",
+       "dress": "eastern"
+      }
+     ],
+     "colours": [
+      {
+       "name": "thread red",
+       "hex": "#f70028"
+      },
+      {
+       "name": "turquoise",
+       "hex": "#30c0b8"
+      },
+      {
+       "name": "herb violet",
+       "hex": "#8a4fbf"
+      },
+      {
+       "name": "electric yellow",
+       "hex": "#f2e04a"
+      },
+      {
+       "name": "silk black",
+       "hex": "#141214"
+      },
+      {
+       "name": "feather tawny",
+       "hex": "#a57a4c"
+      },
+      {
+       "name": "pearl",
+       "hex": "#ece6dc"
+      },
+      {
+       "name": "goblin blue",
+       "hex": "#1a5f8a"
+      },
+      {
+       "name": "lantern red",
+       "hex": "#a83038"
+      }
+     ],
+     "gear": [
+      {
+       "line": "a brass-mouthed blunderbuss",
+       "from": "Orc blunderbuss quartermaster"
+      },
+      {
+       "line": "a short brass hand cannon",
+       "from": "Catkin hand-cannon gunner"
+      },
+      {
+       "line": "a pair of long wheel-lock cavalry pistols",
+       "from": "Slavic winged-hussar pistoleer"
+      },
+      {
+       "line": "a long brass-mounted sea-service musket with a fixed bayonet",
+       "from": "European marine lieutenant"
+      }
+     ]
+    }
+   },
+   "picked": {
+    "look": {
+     "value": "ration-cut veteran: sunny noodle cook turned gun-for-hire, keeping a private ledger of every slight and paying comrades in hot bowls",
+     "source": "own"
+    },
+    "clothes": {
+     "value": "A cropped lantern-red militia coat with rolled sleeves over a pearl wrap blouse and black fitted waistcoat, a high-waisted red split-front skirt over knee-length shorts, dark stockings, and sturdy black ankle boots.",
+     "source": "own"
+    },
+    "gear": {
+     "value": "A worn short brass hand cannon, leather holster, powder flask, and cartridge loops.",
+     "source": "own"
+    },
+    "colours": [
+     {
+      "name": "lantern red",
+      "hex": "#a83038",
+      "source": 9
+     },
+     {
+      "name": "pearl",
+      "hex": "#ece6dc",
+      "source": 7
+     },
+     {
+      "name": "silk black",
+      "hex": "#141214",
+      "source": 5
+     }
+    ]
+   },
+   "written": {
+    "name": "Japanese human gunner",
+    "body": "A grown adult with a curvy hourglass build and compact 163 cm stature, standing with the assured balance of a former officer.",
+    "face": "a Japanese face: warm light-ivory skin, sharp dark-brown eyes, and straight black hair tied in a practical high knot, with a few loose wisps framing an angular cheeked face.",
+    "details": "A small notch in one eyebrow and a red cord bracelet.",
+    "expression": "A bright, sardonic grin that dares anyone to complain.",
+    "posture": null,
+    "_kit": [
+     "hand cannon"
+    ]
+   },
+   "clothes_drawn": "A cropped lantern-red militia coat with rolled sleeves over a pearl wrap blouse and black fitted waistcoat, a high-waisted red split-front skirt over knee-length shorts, dark stockings, and sturdy black ankle boots.",
+   "bulge_anchored": null,
+   "poses": [
+    {
+     "slot": "splash",
+     "dealt": [
+      "striding across, face to the viewer",
+      "full draw aimed up the diagonal",
+      "arms folded high, looking down"
+     ],
+     "from": 1,
+     "archetype": "striding across, face to the viewer",
+     "written": "Striding left to right, front foot forward and rear foot lifting; right hand carries the worn hand cannon upright, left arm swings, face turned toward viewer with a sardonic grin.",
+     "drawn": "Striding left to right, front foot forward and rear foot lifting; right hand carries the worn hand cannon upright, left arm swings, face turned toward viewer with a sardonic grin.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "idle",
+     "dealt": [
+      "weapon upright at the side",
+      "hip cocked, hand on the hip",
+      "side-on, ranged weapon held low"
+     ],
+     "from": 2,
+     "archetype": "hip cocked, hand on the hip",
+     "written": "Feet apart, weight cocked on one hip; right hand holds the worn hand cannon upright at her side, left hand rests on hip, chin tilted with a knowing, wary smile.",
+     "drawn": "Feet apart, weight cocked on one hip; right hand holds the worn hand cannon upright at her side, left hand rests on hip, chin tilted with a knowing, wary smile.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "windup",
+     "dealt": [
+      "dropped to one knee, gun coming up",
+      "lifted from the hip to the cheek",
+      "short weapon pulled in by the chest"
+     ],
+     "from": 3,
+     "archetype": "short weapon pulled in by the chest",
+     "written": "Side-on, feet braced wide; right hand grips the worn hand cannon across her chest, left supports its barrel, muzzle angled down-right, eyes narrowing.",
+     "drawn": "Side-on, feet braced wide; right hand grips the worn hand cannon across her chest, left supports its barrel, muzzle angled down-right, eyes narrowing.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "attack",
+     "dealt": [
+      "long lunge, thrust out level",
+      "kneeling on one knee, aimed level",
+      "fired with flash and smoke"
+     ],
+     "from": 3,
+     "archetype": "fired with flash and smoke",
+     "written": "Feet braced wide, body side-on; right hand fires the worn hand cannon level right, left supports its barrel, muzzle flash and smoke end inside the box, eyes hard.",
+     "drawn": "Feet braced wide, body side-on; right hand fires the worn hand cannon level right, left supports its barrel, muzzle flash and smoke end inside the box, eyes hard.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "hurt",
+     "dealt": [
+      "twisted aside, weapon flung for balance",
+      "rocked back but laughing",
+      "stumbling back, free arm flailing"
+     ],
+     "from": 3,
+     "archetype": "stumbling back, free arm flailing",
+     "written": "Reeling left from right-side blow, feet staggered; right hand grips worn hand cannon, left arm flails, snarling. Coat sleeves and stockings below knee tear; blouse and skirt stay whole.",
+     "drawn": "Reeling left from right-side blow, feet staggered; right hand grips worn hand cannon, left arm flails, snarling. Coat sleeves and stockings below knee tear; blouse and skirt stay whole.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "victory",
+     "dealt": [
+      "coin flicked up from the thumb",
+      "a huge relieved breath",
+      "fist pumped, a cheer"
+     ],
+     "from": 1,
+     "archetype": "coin flicked up from the thumb",
+     "written": "Feet apart, right thumb flicking one coin at chest height, left arm pins the worn hand cannon beneath it; her eyes track the coin, sly relieved grin.",
+     "drawn": "Feet apart, right thumb flicking one coin at chest height, left arm pins the worn hand cannon beneath it; her eyes track the coin, sly relieved grin.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "serious",
+     "dealt": [
+      "slowly loading the next shot",
+      "kneeling, sighted level, one eye shut",
+      "head lowered, knuckles cracking"
+     ],
+     "from": 1,
+     "archetype": "slowly loading the next shot",
+     "written": "Feet planted apart; left hand holds the worn hand cannon upright at her chest while right seats a charge, gaze flat and focused to the right.",
+     "drawn": "Feet planted apart; left hand holds the worn hand cannon upright at her chest while right seats a charge, gaze flat and focused to the right.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "leisure",
+     "dealt": [
+      "juggling three apples",
+      "curling one heavy round stone",
+      "a toast with one tankard"
+     ],
+     "from": "own",
+     "archetype": "own",
+     "written": "Standing feet apart, both hands cradle one steaming noodle bowl at chest height; the worn hand cannon is slung on her back, her face softened by a pleased grin.",
+     "drawn": "Standing feet apart, both hands cradle one steaming noodle bowl at chest height; the worn hand cannon is slung on her back, her face softened by a pleased grin.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "rest",
+     "dealt": [
+      "a bun, legs folded to one side",
+      "bent over, hands on the knees",
+      "standing, hands on the lower back"
+     ],
+     "from": 1,
+     "archetype": "a bun, legs folded to one side",
+     "written": {
+      "pose": "Seated with legs folded to one side, both hands cradle one noodle bowl; the worn hand cannon leans upright against her shoulder, eyes relaxed and content.",
+      "a": "She leans in over the steaming bowl.",
+      "b": "She slurps a mouthful, eyes closing."
+     },
+     "drawn": {
+      "pose": "Seated with legs folded to one side, both hands cradle one noodle bowl; the worn hand cannon leans upright against her shoulder, eyes relaxed and content.",
+      "a": "She leans in over the steaming bowl.",
+      "b": "She slurps a mouthful, eyes closing."
+     },
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "work",
+     "dealt": [
+      "rattling a ring of keys",
+      "cracking the whip at the ground",
+      "a fist smacked into the palm"
+     ],
+     "from": 3,
+     "archetype": "a fist smacked into the palm",
+     "written": {
+      "trade": "Intimidation",
+      "pose": "Feet planted wide, worn hand cannon slung on her back; right fist closes around one cartridge above her open left palm, eyes glaring right.",
+      "a": "Cannon slung back; cartridge in raised fist.",
+      "b": "Cannon slung back; cartridge fist smacks palm."
+     },
+     "drawn": {
+      "trade": "Intimidation",
+      "pose": "Feet planted wide, worn hand cannon slung on her back; right fist closes around one cartridge above her open left palm, eyes glaring right.",
+      "a": "Cannon slung back; cartridge in raised fist.",
+      "b": "Cannon slung back; cartridge fist smacks palm."
+     },
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-neutral",
+     "dealt": [
+      "a cocky, lopsided half-grin",
+      "a warm, kind smile",
+      "a bright, eager grin"
+     ],
+     "from": 1,
+     "archetype": "a cocky, lopsided half-grin",
+     "written": "A cocky, lopsided half-grin, one brow cocked as if tallying another slight.",
+     "drawn": "A cocky, lopsided half-grin, one brow cocked as if tallying another slight.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-happy",
+     "dealt": [
+      "a cocky grin and a wink",
+      "a big open-mouthed laugh",
+      "a lazy, pleased grin"
+     ],
+     "from": 2,
+     "archetype": "a big open-mouthed laugh",
+     "written": "A big open-mouthed laugh, eyes squeezed shut, delighted by a steaming bowl.",
+     "drawn": "A big open-mouthed laugh, eyes squeezed shut, delighted by a steaming bowl.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-serious",
+     "dealt": [
+      "a tight grin, eyes glinting",
+      "the grin gone flat",
+      "a bitter, curled lip"
+     ],
+     "from": 2,
+     "archetype": "the grin gone flat",
+     "written": "The grin gone flat, a determined frown and bright, hard eyes fixed on danger.",
+     "drawn": "The grin gone flat, a determined frown and bright, hard eyes fixed on danger.",
+     "fell_back": false,
+     "check_errors": []
+    },
+    {
+     "slot": "face-shocked",
+     "dealt": [
+      "white-circle eyes, squiggle mouth",
+      "spiral eyes, a blushing zigzag mouth",
+      "pinprick pupils, ears shot up"
+     ],
+     "from": 1,
+     "archetype": "white-circle eyes, squiggle mouth",
+     "written": "Blank white-circle eyes, a tiny squiggle mouth, and one enormous sweat drop.",
+     "drawn": "Blank white-circle eyes, a tiny squiggle mouth, and one enormous sweat drop.",
+     "fell_back": false,
+     "check_errors": []
+    }
+   ],
+   "spec_check": {
+    "errors_first": [
+     "body does not carry the skin colour (from body_note)"
+    ],
+    "warnings": [],
+    "fallback": [],
+    "errors_after": [
+     "body does not carry the skin colour (from body_note)"
+    ],
+    "slots_total": 14,
+    "slots_passed_first": 14
+   },
+   "scale": {
+    "height_cm": 163,
+    "template_line_px": 129.8,
+    "skull_top_read_px": 55,
+    "idle_stand_px": 56.3,
+    "kept": false,
+    "why": "more than 30 cm off the line",
+    "read_vs_line_cm": 32.8,
+    "ground_px": 501,
+    "skull_used_px": 129.8,
+    "scale": 1.0,
+    "read_usd": 0.00242,
+    "read_seconds": 39.5
+   },
+   "cut": {
+    "report": []
+   },
+   "split_check": {
+    "splash": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "transparent": 0.67,
+     "size": [
+      730,
+      1518
+     ]
+    },
+    "faces": {
+     "_split_rows": [
+      510
+     ],
+     "face": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       6,
+       3,
+       492,
+       511
+      ]
+     },
+     "face-happy": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       528,
+       3,
+       1010,
+       511
+      ]
+     },
+     "face-serious": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       17,
+       511,
+       499,
+       1022
+      ]
+     },
+     "face-shocked": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       542,
+       517,
+       1018,
+       1021
+      ]
+     }
+    },
+    "pass": true
+   },
+   "cost": {
+    "items": [
+     {
+      "what": "nozomi-regen",
+      "model": "gpt-6-luna",
+      "usd": 0.002993,
+      "seconds": 40.3
+     },
+     {
+      "what": "splash-nozomi-regen",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.01765,
+      "seconds": 23.51
+     },
+     {
+      "what": "sheet-nozomi-regen",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.03556,
+      "seconds": 27.083
+     },
+     {
+      "what": "nozomi-regen",
+      "model": "gpt-6-luna",
+      "usd": 0.00242,
+      "seconds": 39.5
+     },
+     {
+      "what": "splash2-nozomi-regen",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.0134,
+      "seconds": 19.238
+     },
+     {
+      "what": "faces2-nozomi-regen",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.02891,
+      "seconds": 27.705
+     },
+     {
+      "what": "read-nozomi-regen",
+      "model": "gpt-6-luna",
+      "usd": 0.00242,
+      "seconds": 39.5
+     }
+    ],
+    "luna_tokens": {
+     "prompt_tokens": 4277,
+     "completion_tokens": 5131,
+     "total_tokens": 9408,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 4274,
+      "audio_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 4053,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+     }
+    }
+   },
+   "images": {
+    "splash": "out/nozomi-regen-splash.webp",
+    "faces": "out/nozomi-regen-faces.webp",
+    "strip": "out/nozomi-regen-strip.webp",
+    "strip_order": [
+     "idle",
+     "idle-b",
+     "leisure",
+     "rest",
+     "rest-b",
+     "serious",
+     "hurt",
+     "celebrate",
+     "work",
+     "work-b",
+     "walk",
+     "walk-b",
+     "windup",
+     "attack"
+    ],
+    "sheet": "out/nozomi-regen-sheet.webp"
+   },
+   "spec_path": "specs/nozomi-regen.json",
+   "prompts": {
+    "luna": "raw/luna/nozomi-regen.json",
+    "splash": "raw/art2/nozomi-regen-splash-prompt.txt",
+    "faces": "raw/art2/nozomi-regen-faces-prompt.txt",
+    "sheet": "raw/art/nozomi-regen-sheet-prompt.txt",
+    "splash_v1_with_faces": "raw/art/nozomi-regen-splash-prompt.txt"
+   }
+  }
+ ],
+ "sep_test": [
+  {
+   "tag": "firoz-sep",
+   "merc": "firoz",
+   "what": "splash and faces in one 1024x1024 generation with one cyan separator line only; the sheet on a template with separator lines only (no outer border)",
+   "separator": {
+    "found": true,
+    "x": [
+     715,
+     719
+    ],
+    "width_px": 5,
+    "median_row_width_px": 5.0,
+    "rows_drawn": "1024/1024",
+    "other_cyan_px": 4187,
+    "figure_px_inside_line": 0,
+    "touch_px_left": 0,
+    "touch_px_right": 0
+   },
+   "splash_check": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "separator": 0
+    },
+    "pass": true,
+    "margins_px": {
+     "top": 24,
+     "bottom": 29,
+     "left": 18,
+     "separator": 24
+    }
+   },
+   "faces_split": {
+    "how": "empty-row gaps",
+    "bands": [
+     [
+      4,
+      245
+     ],
+     [
+      251,
+      488
+     ],
+     [
+      494,
+      729
+     ],
+     [
+      739,
+      992
+     ]
+    ]
+   },
+   "faces_check": {
+    "face": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      4,
+      245
+     ],
+     "gap_above_px": 4
+    },
+    "face-happy": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      251,
+      488
+     ],
+     "gap_above_px": 5
+    },
+    "face-serious": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      494,
+      729
+     ],
+     "gap_above_px": 5
+    },
+    "face-shocked": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      739,
+      992
+     ],
+     "gap_above_px": 9
+    }
+   },
+   "sheet_check": {
+    "cutter_canvas_edges": {
+     "pass": 14,
+     "fails": {}
+    },
+    "boxes_found": 14,
+    "cyan_on_outer_3px": {
+     "top": 0.026,
+     "bottom": 0.0,
+     "left": 0.063,
+     "right": 0.063
+    }
+   },
+   "scale": {
+    "height_cm": 177,
+    "template_line_px": 97.9,
+    "skull_top_read_px": 85,
+    "idle_stand_px": 87.0,
+    "kept": true,
+    "why": "read agrees with its coarse read and the line",
+    "read_vs_line_cm": 5.7,
+    "ground_px": 501,
+    "skull_used_px": 85,
+    "scale": 0.9689,
+    "read_usd": 0.002209,
+    "read_seconds": 29.7
+   },
+   "images": {
+    "splash": "out/firoz-sep-splash.webp",
+    "faces": "out/firoz-sep-faces.webp",
+    "strip": "out/firoz-sep-strip.webp",
+    "strip_order": [
+     "idle",
+     "idle-b",
+     "leisure",
+     "rest",
+     "rest-b",
+     "serious",
+     "hurt",
+     "celebrate",
+     "work",
+     "work-b",
+     "walk",
+     "walk-b",
+     "windup",
+     "attack"
+    ],
+    "sheet": "out/firoz-sep-sheet.webp",
+    "raw": "out/raw/firoz-sep-raw.webp",
+    "raw_sheet": "out/raw/firoz-sep-sheet.webp"
+   },
+   "cost": [
+    {
+     "what": "firoz-sep",
+     "usd": 0.01779,
+     "seconds": 36.653
+    },
+    {
+     "what": "firoz-sep-sheet",
+     "usd": 0.03572,
+     "seconds": 44.237
+    },
+    {
+     "what": "firoz-sep",
+     "usd": 0.002209,
+     "seconds": 29.7
+    }
+   ],
+   "prompts": {
+    "splash_faces": "raw/sep/firoz-sep-prompt.txt",
+    "sheet": "raw/art/firoz-sep-sheet-prompt.txt",
+    "template": "templates/t-177-sep.png"
+   }
+  },
+  {
+   "tag": "hedran-sep",
+   "merc": "hedran",
+   "what": "splash and faces in one 1024x1024 generation with one cyan separator line only; the sheet on a template with separator lines only (no outer border)",
+   "separator": {
+    "found": true,
+    "x": [
+     757,
+     759
+    ],
+    "width_px": 3,
+    "median_row_width_px": 3.0,
+    "rows_drawn": "1024/1024",
+    "other_cyan_px": 93703,
+    "figure_px_inside_line": 0,
+    "touch_px_left": 0,
+    "touch_px_right": 0
+   },
+   "splash_check": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "separator": 0
+    },
+    "pass": true,
+    "margins_px": {
+     "top": 17,
+     "bottom": 38,
+     "left": 16,
+     "separator": 21
+    }
+   },
+   "faces_split": {
+    "how": "empty-row gaps",
+    "bands": [
+     [
+      11,
+      250
+     ],
+     [
+      266,
+      503
+     ],
+     [
+      518,
+      757
+     ],
+     [
+      772,
+      1010
+     ]
+    ]
+   },
+   "faces_check": {
+    "face": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      11,
+      250
+     ],
+     "gap_above_px": 11
+    },
+    "face-happy": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      266,
+      503
+     ],
+     "gap_above_px": 15
+    },
+    "face-serious": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      518,
+      757
+     ],
+     "gap_above_px": 14
+    },
+    "face-shocked": {
+     "edges_px": {
+      "top": 0,
+      "right": 0,
+      "separator": 0,
+      "bottom": 0
+     },
+     "pass": true,
+     "rows": [
+      772,
+      1010
+     ],
+     "gap_above_px": 14
+    }
+   },
+   "sheet_check": {
+    "cutter_canvas_edges": {
+     "pass": 14,
+     "fails": {}
+    },
+    "boxes_found": 14,
+    "cyan_on_outer_3px": {
+     "top": 0.004,
+     "bottom": 0.0,
+     "left": 0.007,
+     "right": 0.29
+    }
+   },
+   "scale": {
+    "height_cm": 194,
+    "template_line_px": 59.2,
+    "skull_top_read_px": 165,
+    "idle_stand_px": 76.8,
+    "kept": false,
+    "why": "more than 30 cm off the line",
+    "read_vs_line_cm": -46.5,
+    "ground_px": 501,
+    "skull_used_px": 59.2,
+    "scale": 1.0,
+    "read_usd": 0.002119,
+    "read_seconds": 27.3
+   },
+   "images": {
+    "splash": "out/hedran-sep-splash.webp",
+    "faces": "out/hedran-sep-faces.webp",
+    "strip": "out/hedran-sep-strip.webp",
+    "strip_order": [
+     "idle",
+     "idle-b",
+     "leisure",
+     "rest",
+     "rest-b",
+     "serious",
+     "hurt",
+     "celebrate",
+     "work",
+     "work-b",
+     "walk",
+     "walk-b",
+     "windup",
+     "attack"
+    ],
+    "sheet": "out/hedran-sep-sheet.webp",
+    "raw": "out/raw/hedran-sep-raw.webp",
+    "raw_sheet": "out/raw/hedran-sep-sheet.webp"
+   },
+   "cost": [
+    {
+     "what": "hedran-sep",
+     "usd": 0.01811,
+     "seconds": 23.624
+    },
+    {
+     "what": "hedran-sep-sheet",
+     "usd": 0.03603,
+     "seconds": 45.204
+    },
+    {
+     "what": "hedran-sep",
+     "usd": 0.002119,
+     "seconds": 27.3
+    }
+   ],
+   "prompts": {
+    "splash_faces": "raw/sep/hedran-sep-prompt.txt",
+    "sheet": "raw/art/hedran-sep-sheet-prompt.txt",
+    "template": "templates/t-194-sep.png"
+   }
+  }
+ ]
+}

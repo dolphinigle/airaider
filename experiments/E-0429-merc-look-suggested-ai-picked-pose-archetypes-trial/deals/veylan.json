@@ -1,0 +1,349 @@
+{
+ "merc": "veylan",
+ "seed": "e0429:veylan",
+ "temperaments": [
+  "Charmer",
+  "Devoted"
+ ],
+ "kit": "unarmed",
+ "dealt": {
+  "body": "musclegut",
+  "height_cm": 189,
+  "bulge": "large",
+  "furry": "furry",
+  "work": "Smithing"
+ },
+ "suggest": {
+  "look": [
+   {
+    "family": "nice guy",
+    "twist": "soft-hearted foreman who can't bring himself to fire anyone, so his crew has doubled",
+    "from": "Wolfkin mine foreman"
+   },
+   {
+    "family": "genki",
+    "twist": "booming drummer whose rhythm spells set the camp dancing and the enemy stumbling",
+    "from": "Wolfkin war-drummer"
+   },
+   {
+    "family": "bad boy",
+    "twist": "cocky dropout mage expelled for torching the academy, still grinning",
+    "from": "Wolfkin pyromancer"
+   },
+   {
+    "family": "jaded cynic",
+    "twist": "burnt-out guild thief stealing only to pay a dead partner's debts",
+    "from": "Wolfkin thief"
+   }
+  ],
+  "clothes": [
+   {
+    "family": "skimpy",
+    "subtype": "gorget and pauldron over bare chest",
+    "line": "a blackened-bronze gorget and one bronze pauldron over his furry chest, a long blood-red cloak with a dark fur collar, a wide bronze-buckled war belt with nothing hanging from it, fitted dark leather pants, bronze-plated greaves"
+   },
+   {
+    "family": "revealing",
+    "subtype": "cut-off undershirt and cleaver belt",
+    "line": "a tight charcoal sleeveless undershirt cut off above his round furry belly, a soot-grey neckerchief, a wide hickory-brown belt with the cleaver tucked at his hip and nothing else hanging from it, fitted charcoal trousers, heavy boots"
+   },
+   {
+    "family": "non-revealing, body-hugging",
+    "subtype": "fitted alchemist's coat",
+    "line": "a fitted dark teal leather alchemist coat with brass buttons, buttoned to the collarbone and hugging his broad chest and round belly, the sleeves cut short at the elbow over his thick furry forearms, a bandolier of flasks across the chest, fitted dark brown trousers, brass-buckled boots"
+   },
+   {
+    "family": "non-revealing, plain",
+    "subtype": "hooded waxed travel greatcoat",
+    "line": "a hooded brown waxed-leather travel greatcoat buttoned to the throat and belted snug over his barrel chest, the sleeves pushed up his thick furry forearms, a saffron wool scarf, a belt of pouches, snug slate-grey trousers, tall laced boots"
+   }
+  ],
+  "colours": [
+   {
+    "name": "hunt black",
+    "hex": "#1a1820"
+   },
+   {
+    "name": "saffron",
+    "hex": "#f4b400"
+   },
+   {
+    "name": "spirit green",
+    "hex": "#5ad0a0"
+   },
+   {
+    "name": "hot pink",
+    "hex": "#e8358f"
+   },
+   {
+    "name": "cornflower blue",
+    "hex": "#6488d8"
+   },
+   {
+    "name": "tan leather",
+    "hex": "#b08354"
+   },
+   {
+    "name": "crimson",
+    "hex": "#b81c26"
+   },
+   {
+    "name": "white",
+    "hex": "#f4f7fa"
+   },
+   {
+    "name": "sea grey",
+    "hex": "#6a7a86"
+   }
+  ],
+  "gear": [
+   {
+    "line": "nothing in his hands: he fights with his claws and fangs",
+    "from": "Wolfkin ravager"
+   },
+   {
+    "line": "no weapon: his own long hooked claws, his fangs and his lashing jaguar tail",
+    "from": "Catkin feral raider"
+   },
+   {
+    "line": "no weapon: he fights with his claws, fangs, horns and a heavy lashing tail",
+    "from": "Dragonkin pit escapee"
+   }
+  ]
+ },
+ "poses": {
+  "splash": [
+   {
+    "id": "strut-across",
+    "name": "striding across, face to the viewer",
+    "line": "mid-stride from left to right, the weapon carried upright at the side, the free arm and the clothes swinging, the face turned to the viewer"
+   },
+   {
+    "id": "arms-folded-tall",
+    "name": "arms folded high, looking down",
+    "line": "weight on one leg, arms folded high, the weapon upright in the crook of one arm, chin lifted, a stare down at the viewer"
+   },
+   {
+    "id": "predator-crouch",
+    "name": "crouch, blade along the forearm",
+    "line": "crouched on the balls of the feet, one hand on the ground, the blade or claws along the forearm before the face, eyes on the viewer"
+   }
+  ],
+  "idle": [
+   {
+    "id": "hand-on-hip",
+    "name": "hip cocked, hand on the hip",
+    "line": "weight on one hip, feet apart, the weapon upright in one hand, the other hand on the hip, chin tilted, a knowing smile to the right"
+   },
+   {
+    "id": "bored-slouch",
+    "name": "slouched, thumb hooked in the belt",
+    "line": "slouched on one leg, shoulders loose, the weapon hanging from one hand along the thigh, the other thumb in the belt, a bored squint right"
+   },
+   {
+    "id": "upright-at-side",
+    "name": "weapon upright at the side",
+    "line": "feet apart, the weapon held upright at the right side by the grip, the free hand loose at the hip, a level look to the right"
+   }
+  ],
+  "windup": [
+   {
+    "id": "palm-drawn-back",
+    "name": "spell forming over a drawn-back palm",
+    "line": "feet apart, the focus in one hand, the other hand drawn back beside the ear with a spell forming over the palm, eyes narrowed right"
+   },
+   {
+    "id": "pounce-crouch",
+    "name": "low crouch, claws drawn back",
+    "line": "crouched low on wide-planted feet, hips up, both hands drawn back to the chest with claws or blades spread, ready to spring, eyes fixed right"
+   }
+  ],
+  "attack": [
+   {
+    "id": "ground-smash",
+    "name": "brought down two-handed into the ground",
+    "line": "stepping in from the left, the weapon brought down two-handed at full reach, smashing the ground to the right in a burst inside the box, roaring"
+   },
+   {
+    "id": "low-claw-pounce",
+    "name": "low pounce, claws raking",
+    "line": "a long low pounce to the right, the body stretched above the ground, both clawed hands raking forward at full reach, claw trails inside the box"
+   },
+   {
+    "id": "punch-or-kick",
+    "name": "straight punch or high kick",
+    "line": "a straight punch or high kick to the right off a planted foot, the body behind it, a shock ring at full reach inside the box"
+   }
+  ],
+  "hurt": [
+   {
+    "id": "forearm-over-face",
+    "name": "forearm thrown up before the face",
+    "line": "rocked onto one heel, a forearm up before the face, the weapon low, a hiss; his top rips open on the chest, her cloak tears"
+   },
+   {
+    "id": "twisted-aside",
+    "name": "twisted aside, weapon flung for balance",
+    "line": "twisted aside on one foot by the blow, the weapon flung out for balance, a yelp; his top bursts open, her sleeves tear"
+   },
+   {
+    "id": "laughing-through-it",
+    "name": "rocked back but laughing",
+    "line": "rocked back onto one heel but laughing, chin up, the weapon held loose; his top torn open on the chest, her legwear torn below the knee"
+   }
+  ],
+  "victory": [
+   {
+    "id": "coin-flick",
+    "name": "coin flicked up from the thumb",
+    "line": "feet apart, a coin or small prize flicked up from the thumb at chest height, eyes following it, the weapon under the arm, a sly grin"
+   },
+   {
+    "id": "blown-kiss",
+    "name": "blown kiss and a wink",
+    "line": "hip cocked with the feet crossed, blowing a kiss to the right from the fingertips with a wink, the weapon upright in the other hand"
+   },
+   {
+    "id": "flex-and-laugh",
+    "name": "one-arm flex, booming laugh",
+    "line": "feet wide, one arm curled in a biceps flex with the fist by the ear, the other hand on the planted weapon, a booming laugh"
+   }
+  ],
+  "serious": [
+   {
+    "id": "halt-palm",
+    "name": "palm raised to halt, jaw set",
+    "line": "feet apart, one hand raised palm-out at shoulder height toward the right, the weapon low in the other hand, jaw set"
+   },
+   {
+    "id": "knuckle-crack",
+    "name": "head lowered, knuckles cracking",
+    "line": "feet planted wide, head lowered, slowly cracking the knuckles or flexing the claws at chest height, the weapon slung on the back, a low growl right"
+   },
+   {
+    "id": "arms-folded-stare",
+    "name": "arms folded, cold stare",
+    "line": "feet apart, arms folded, the weapon slung on the back or the companion at the boots, chin down, a cold stare to the right"
+   }
+  ],
+  "leisure": [
+   {
+    "id": "hand-mirror",
+    "name": "admiring oneself in a hand mirror",
+    "line": "Standing, one hip out, one small hand mirror held at face height, the other hand fixing a lock of hair, the weapon slung on the back."
+   },
+   {
+    "id": "knitting-in-the-lap",
+    "name": "knitting, legs folded to one side",
+    "line": "Sitting with the legs folded to one side, knitting one short scarf on two needles in the lap, the weapon leaning upright against the shoulder, content."
+   },
+   {
+    "id": "coin-across-the-knuckles",
+    "name": "walking a coin across the knuckles",
+    "line": "Standing, ankles crossed, one coin walking across the knuckles of a raised hand at chest height, the weapon slung on the back, a sly watchful smile."
+   }
+  ],
+  "rest": [
+   {
+    "id": "keepsake-at-the-lips",
+    "name": "a keepsake clasped at the lips",
+    "line": "Sitting with the legs folded to one side, one small keepsake clasped in both hands at the lips, the weapon leaning upright against the shoulder. A: eyes closed, a sweet smile / B: one eye opening to check it"
+   },
+   {
+    "id": "standing-back-stretch",
+    "name": "standing, hands on the lower back",
+    "line": "Standing, feet apart, both hands pressed to the lower back, the weapon leaning upright against the hip, the chest pushed out. A: leaning back, a long groan / B: upright again, a satisfied sigh"
+   },
+   {
+    "id": "seiza-fanning",
+    "name": "seiza, fanning a flushed face",
+    "line": "Kneeling on the heels, knees together, fanning the flushed face with one open hand, the weapon leaning upright against the shoulder. A: fanning fast, cheeks puffed / B: fanning slow, eyes closed"
+   }
+  ],
+  "work": [
+   {
+    "id": "whetstone-edge",
+    "name": "sharpening a company blade",
+    "line": "Standing, feet apart, one company blade held in one hand, a whetstone drawn along its edge in the other, the weapon slung on the back. A: the whetstone at the blade's heel / B: the whetstone drawn to the blade's tip"
+   },
+   {
+    "id": "quenching-a-blade",
+    "name": "quenching a glowing blade",
+    "line": "Standing, feet apart over one small bucket of water, the tongs holding a glowing blade, the weapon slung on the back, a cool stare. A: the glowing blade held over the bucket / B: the blade plunged into the bucket, steam bursting up"
+   },
+   {
+    "id": "pumping-bellows",
+    "name": "pumping a small hand bellows",
+    "line": "Kneeling on one knee, one small hand bellows worked at the knee, the weapon slung on the back, cheeks red from the heat. A: the bellows handles pulled open / B: the bellows squeezed shut, a puff of air"
+   }
+  ],
+  "face-neutral": [
+   {
+    "id": "earnest-focus",
+    "name": "an earnest, determined look",
+    "line": "a determined, earnest look, the brows knit, the chin up"
+   },
+   {
+    "id": "warm-smile",
+    "name": "a warm, kind smile",
+    "line": "a soft, warm smile, the eyes kind and relaxed"
+   },
+   {
+    "id": "heavy-lidded-half-smile",
+    "name": "a heavy-lidded half-smile",
+    "line": "a slow, heavy-lidded half-smile, the head tilted a touch"
+   }
+  ],
+  "face-happy": [
+   {
+    "id": "lazy-grin",
+    "name": "a lazy, pleased grin",
+    "line": "a lazy, easy grin, the eyes half-lidded and pleased"
+   },
+   {
+    "id": "crinkled-smile",
+    "name": "a warm, crinkle-eyed smile",
+    "line": "a warm, gentle smile, the eyes crinkled nearly shut"
+   },
+   {
+    "id": "cocky-wink",
+    "name": "a cocky grin and a wink",
+    "line": "a cocky grin and a wink, one fang or tooth showing"
+   }
+  ],
+  "face-serious": [
+   {
+    "id": "blazing-glare",
+    "name": "a fierce, blazing glare",
+    "line": "a fierce, blazing glare, the brows angled high, the teeth showing"
+   },
+   {
+    "id": "cold-narrowed-eyes",
+    "name": "cold, narrowed eyes",
+    "line": "the eyes cold and narrowed, the mouth a thin, still line"
+   },
+   {
+    "id": "steady-squint",
+    "name": "a steady, aiming squint",
+    "line": "a steady, focused squint, one eye narrowed, the lips pressed"
+   }
+  ],
+  "face-shocked": [
+   {
+    "id": "twitching-smile",
+    "name": "a frozen smile, one eye twitching",
+    "line": "a polite smile frozen in place, one eye twitching, a sweat drop sliding down"
+   },
+   {
+    "id": "wobbling-lip",
+    "name": "a wobbling lip, holding it in",
+    "line": "the eyes watery and wide, the lower lip wobbling, a stubborn pout held in"
+   },
+   {
+    "id": "hand-over-the-mouth",
+    "name": "a gasp behind one hand",
+    "line": "the eyes wide and shining, one hand pressed over the mouth, a small gasp"
+   }
+  ]
+ }
+}

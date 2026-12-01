@@ -64,6 +64,10 @@ The standard check (`test/gui/art-v2.mjs`) passes: 0 broken images, no console e
 - Cutter fixes found on the way: the splash and face crops were fixed coordinates, so 314 of 540 splashes carried a strip of the blue divider (high quality moves it to x 750); the crops now read the lines from the picture, faces are cut square, and the head line's dark leftover bits are dropped. All 540 recut.
 - Prompt: a furry or scaled man's chest under the hurt tears is "the same thick fur (scales) as the rest of him, never bare skin" (four bald hurt chests).
 
+## Gun attacks in the pose chart (D-1103 point 864, 2026-12-02)
+
+`research/build-pose-chart.py`, rebuilt into `pose-chart.json` and `pose-chart.md`: the guns note and the three gun attack cells used to say the smoke plume or blast ran to the end of the box. They now say a flash at the pan and a puff of smoke at the muzzle, because the game adds big effects as particles. `specs/` (the 540 E-0213 specs) are left as they are: they record what this run drew, and E-0354 `specs/` carries the live copies, which have been fixed.
+
 ## Verdict
 
 The E-0211 method scales: per-table writers plus a by-key and by-slot variety pass give 540 varied specs that follow the pose rules, and the Batch API carries both the splash and the two-image sheet edit at half price, held only by the organisation's queue cap (about 4 batches of 100 sheet edits in flight). The image model's slips at this scale are SFW on clingy or slit cloth and the women's hurt box; prompt structure (named garments, where rips go) fixes them, adjectives don't. All 540 mercs are in the game. D-0588 (the bulge is the men's bust size, hinted by heavy cloth, fixed in the poser) was accepted by the designer.

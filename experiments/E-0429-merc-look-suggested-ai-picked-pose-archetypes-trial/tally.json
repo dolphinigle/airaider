@@ -1,0 +1,203 @@
+{
+ "fields": {
+  "look": {
+   "own": 6
+  },
+  "clothes": {
+   "own": 6
+  },
+  "gear": {
+   "own": 4,
+   "picked": 2
+  },
+  "colours": {
+   "picked": 14,
+   "own": 4
+  }
+ },
+ "slots": {
+  "splash": {
+   "picked": 5,
+   "own": 1
+  },
+  "idle": {
+   "picked": 5,
+   "own": 1
+  },
+  "windup": {
+   "picked": 6
+  },
+  "attack": {
+   "picked": 6
+  },
+  "hurt": {
+   "picked": 6
+  },
+  "victory": {
+   "picked": 6
+  },
+  "serious": {
+   "picked": 5,
+   "own": 1
+  },
+  "leisure": {
+   "own": 5,
+   "picked": 1
+  },
+  "rest": {
+   "picked": 6
+  },
+  "work": {
+   "picked": 4,
+   "own": 2
+  },
+  "face-neutral": {
+   "picked": 6
+  },
+  "face-happy": {
+   "picked": 6
+  },
+  "face-serious": {
+   "picked": 6
+  },
+  "face-shocked": {
+   "picked": 6
+  }
+ },
+ "poses_all": {
+  "picked": 50,
+  "own": 10
+ },
+ "faces_all": {
+  "picked": 24
+ },
+ "picked_number": {
+  "own": 0,
+  "1": 23,
+  "3": 25,
+  "2": 27,
+  "4": 1
+ },
+ "regen": {
+  "fields": {
+   "look": {
+    "own": 1
+   },
+   "clothes": {
+    "own": 1
+   },
+   "gear": {
+    "own": 1
+   },
+   "colours": {
+    "picked": 3
+   }
+  },
+  "slots": {
+   "splash": {
+    "picked": 1
+   },
+   "idle": {
+    "picked": 1
+   },
+   "windup": {
+    "picked": 1
+   },
+   "attack": {
+    "picked": 1
+   },
+   "hurt": {
+    "picked": 1
+   },
+   "victory": {
+    "picked": 1
+   },
+   "serious": {
+    "picked": 1
+   },
+   "leisure": {
+    "own": 1
+   },
+   "rest": {
+    "picked": 1
+   },
+   "work": {
+    "picked": 1
+   },
+   "face-neutral": {
+    "picked": 1
+   },
+   "face-happy": {
+    "picked": 1
+   },
+   "face-serious": {
+    "picked": 1
+   },
+   "face-shocked": {
+    "picked": 1
+   }
+  },
+  "picked_number": {
+   "own": 0,
+   "1": 6,
+   "2": 3,
+   "3": 4
+  }
+ },
+ "spec_check": {
+  "veylan": {
+   "slots_passed_first": 14,
+   "slots_total": 14,
+   "errors_first": [],
+   "fallback": []
+  },
+  "hedran": {
+   "slots_passed_first": 14,
+   "slots_total": 14,
+   "errors_first": [],
+   "fallback": []
+  },
+  "firoz": {
+   "slots_passed_first": 14,
+   "slots_total": 14,
+   "errors_first": [],
+   "fallback": []
+  },
+  "gordana": {
+   "slots_passed_first": 14,
+   "slots_total": 14,
+   "errors_first": [
+    "body does not carry the skin colour (from body_note)"
+   ],
+   "fallback": []
+  },
+  "nozomi": {
+   "slots_passed_first": 14,
+   "slots_total": 14,
+   "errors_first": [],
+   "fallback": []
+  },
+  "arda": {
+   "slots_passed_first": 14,
+   "slots_total": 14,
+   "errors_first": [],
+   "fallback": []
+  },
+  "nozomi-regen": {
+   "slots_passed_first": 14,
+   "slots_total": 14,
+   "errors_first": [
+    "body does not carry the skin colour (from body_note)"
+   ],
+   "fallback": []
+  }
+ },
+ "spend": {
+  "write": 0.01504,
+  "art": 0.37327,
+  "read": 0.02159,
+  "art2": 0.29703,
+  "sep": 0.10765,
+  "total": 0.81458
+ }
+}

@@ -153,6 +153,10 @@ E-0077 is the accepted authored target. E-0079 implements typed speech events, n
 - **In the game (D-0571):** `scripts/cut-unit-v2.py` cuts a merc's two images into the D-0327 file names plus the new frames and faces, and lists the key in `unit-art.json` `v2`. The battle sprite and the Merc card play the frames by act (look.ts `mercPlay`). Speech bubbles show the face for the moment: quest stage before an encounter serious, after it happy; Reward win happy, loss serious; Report level-up happy. The two test mercs (`wolfkin-man/two-handed`, `human-woman/alchemy`) have it now.
 - **Where it is used:** a fixed set made once for the prototype and the offline game. The online AI game generates each merc's two images on demand with the same recipe (designer: "these images we just reuse for the prototype and theo ffline version. in the online ai version its created on demand"). Until the set is regenerated, the D-0319 sheets above stay in use.
 
+### Characters: per-merc art and the regenerate (D-1209 to D-1215)
+
+- **v5 builds an in-game regenerate** of a unit's splash, faces and sprites, with the edits that feed it (name, height, archetype, lore) and the body, height and work job dealt at recruit (D-1215, amending D-0327). The spec and build handover: [unit-art.md](unit-art.md). Units never regenerated keep the fixed set above.
+
 ### Made once and reused
 
 - **Buildings:** one call per building, `gpt-image-2.5-sunburst` (D-0570), `low`, 1024x1024, a 2x2 sheet of its four tiers (tier 1 top left to tier 4 bottom right), RimWorld-like from straight above, roofless, full bleed; about $0.008 a building, $0.31 for all 39. A fixed set for every game; a tile shows its current tier's panel (D-0317).
@@ -164,7 +168,7 @@ E-0077 is the accepted authored target. E-0079 implements typed speech events, n
 - The AI game master, evolving stories, relationships, AI-written merc quests (D-0289, D-0298).
 - AI-generated foe families and AI-chosen materials (D-0310, NOW).
 - A building theme redrawing its image; images for tier 5 (D-0317).
-- Generated unit images in a game (D-0327); medium or high image quality (D-0319).
+- Medium or high image quality outside the unit art (D-0319).
 - Building images generated per game (D-0317).
 - A Relics screen or a Training screen (D-0320).
 

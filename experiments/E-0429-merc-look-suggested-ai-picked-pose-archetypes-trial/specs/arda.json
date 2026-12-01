@@ -1,0 +1,68 @@
+{
+ "arda": {
+  "_sheet": {
+   "body": "curvy",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "forge-matron: A gregarious former armorsmith who left the forge to mine stone, tease the crew, and make sure nobody goes hungry."
+  },
+  "name": "Orc stonebreaker miner",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Mining",
+  "furry": false,
+  "body": "A grown adult orc woman, 176 cm tall, with a confident curvy hourglass build, strong shoulders, and the sturdy arms of a working miner.",
+  "face": "Deep moss-green skin, a thick black braid threaded with copper, and keen amber eyes beneath expressive brows; a broad nose and small lower tusks give her grin a teasing warmth.",
+  "details": "A tiny hammer-shaped copper earring; pale old forge-burn marks on one forearm.",
+  "clothes": "A woad-blue, long-sleeved linen shirt under a fitted soot-brown leather vest, with a split leather apron-skirt over sturdy olive trousers; leather gauntlets, a copper-charm belt, and heavy work boots.",
+  "gear": "a pickaxe and a small pay ledger on her belt",
+  "colors": [
+   [
+    "steppe blue",
+    "#2f5a9a"
+   ],
+   [
+    "verdigris copper",
+    "#548c78"
+   ],
+   [
+    "pumpkin orange",
+    "#e57a28"
+   ]
+  ],
+  "persona": "Teasing caretaker",
+  "personality": "gregarious, kind; A gregarious former armorsmith who left the forge to mine stone, tease the crew, and make sure nobody goes hungry.",
+  "expression": "Warm, teasing confidence with a knowing, caretaking smile.",
+  "height_cm": 176,
+  "faces": {
+   "neutral": "Heavy-lidded amber eyes, a tilted head, and a patient half-smile that hints at a teasing remark.",
+   "happy": "A warm, crinkle-eyed smile, as if the whole crew has finally eaten well.",
+   "serious": "One amber eye narrowed in a steady, sharp-eyed squint; lips pressed, attention fixed.",
+   "shocked": "A deadpan blink, amber eyes gone to dots, and a short, disbelieving line of a mouth."
+  },
+  "poses": {
+   "splash": "Striding left to right, feet crossing in motion; one hand grips the pickaxe upright at her side, the other waves teasingly, face turned warmly to the viewer.",
+   "idle": "Facing right with feet apart, one hand resting atop the pickaxe planted upright beside her right boot, the other hooked in her belt; she gives a friendly, knowing look.",
+   "windup": "Side-on facing right, feet apart and knees flexed, both hands draw the pickaxe across her body toward the opposite hip; eyes sharpen with playful focus.",
+   "attack": "On a bent front leg, she sweeps the pickaxe level to the right at full reach, both hands gripping the handle; the bright arc ends inside the box, jaw set.",
+   "hurt": "Pushed onto her rear foot, she braces the pickaxe upright before her with both hands, wincing; sleeves, vest, and trouser legs below the knees tear, while shirt and apron-skirt stay whole.",
+   "victory": "Feet apart, she wipes the pickaxe clean with a cloth in one hand while the other steadies its handle; she gives a sidelong, warm-eyed smile.",
+   "serious": "Feet planted apart, she raises one palm toward the right to halt someone, holding the pickaxe low in her other hand; her jaw is firm, eyes alert.",
+   "leisure": "Seated with legs folded to one side, she cradles one covered bowl in both hands, the pickaxe leaning upright against her body; she smiles as if saving supper for someone.",
+   "rest": {
+    "pose": "Sitting with legs folded to one side, she holds one small cup in both hands at her chest; the pickaxe leans upright against her body, her face relaxed.",
+    "a": "She takes a small sip, eyes closed.",
+    "b": "She lowers the cup with a contented sigh."
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "Kneeling on one knee beside a small rock, she grips the pickaxe in both hands, poised to mine; her eyes are intent and her posture steady.",
+    "a": "Pickaxe raised over the rock.",
+    "b": "Pickaxe strikes rock; one chip breaks free."
+   }
+  },
+  "_kit": [
+   "pickaxe"
+  ]
+ }
+}

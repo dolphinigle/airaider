@@ -1,0 +1,734 @@
+{
+ "merc": "hedran",
+ "look": {
+  "look": {
+   "value": "dreamy sadist: an indolent former court poisoner who makes cruelty feel like a private joke",
+   "source": "own"
+  },
+  "clothes": {
+   "value": "A fitted deep-violet court jacket with brass frog closures, its high collar framing his scaled chest; a short frost-blue half-cape; a black leather belt, dark fitted breeches, and polished brass-capped boots.",
+   "source": "own"
+  },
+  "gear": {
+   "value": "a frost-rimed rune staff topped with a jagged ice crystal",
+   "source": 3
+  },
+  "colours": [
+   {
+    "name": "violet",
+    "hex": "#6b3fb8",
+    "source": 6
+   },
+   {
+    "name": "sky blue",
+    "hex": "#7ab8e8",
+    "source": 9
+   },
+   {
+    "name": "black",
+    "hex": "#121212",
+    "source": 1
+   }
+  ]
+ },
+ "pose_sources": {
+  "splash": {
+   "from": "own",
+   "archetype": "own"
+  },
+  "idle": {
+   "from": 3,
+   "archetype": "slouched, thumb hooked in the belt"
+  },
+  "windup": {
+   "from": 3,
+   "archetype": "focus up, power swelling at its tip"
+  },
+  "attack": {
+   "from": 1,
+   "archetype": "focus thrust out, a stream of magic"
+  },
+  "hurt": {
+   "from": 3,
+   "archetype": "rocked back but laughing"
+  },
+  "victory": {
+   "from": 1,
+   "archetype": "showman's ta-da with sparks"
+  },
+  "serious": {
+   "from": 3,
+   "archetype": "weapon pointed down at the foe"
+  },
+  "leisure": {
+   "from": "own",
+   "archetype": "own"
+  },
+  "rest": {
+   "from": 2,
+   "archetype": "standing, hands on the lower back"
+  },
+  "work": {
+   "from": 2,
+   "archetype": "hauling a sack of ore"
+  },
+  "face-neutral": {
+   "from": 3,
+   "archetype": "a thin, cruel little smile"
+  },
+  "face-happy": {
+   "from": 1,
+   "archetype": "a big open-mouthed laugh"
+  },
+  "face-serious": {
+   "from": 2,
+   "archetype": "the smile stays, the eyes go empty"
+  },
+  "face-shocked": {
+   "from": 3,
+   "archetype": "the smirk stuck, the eyes snapped wide"
+  }
+ },
+ "bulge_anchored": null,
+ "spec": {
+  "_sheet": {
+   "body": "bear",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "dreamy sadist: an indolent former court poisoner who makes cruelty feel like a private joke"
+  },
+  "name": "Dragonkin frost poisoner",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Frost",
+  "furry": "scales",
+  "body": "A tall adult with a broad, soft-muscled chest and belly, heavy arms, dense dragon scales, and a thick tail that lends his relaxed stance weight.",
+  "face": "A long dragon snout, swept-back horns, and small swept-back ridges frame his face; dark violet scales, pale icy-blue eyes, and a lazy, slightly lopsided mouth make him distinctive.",
+  "details": "A tiny gold poison-vial charm at his belt; one horn bears a fine crack.",
+  "clothes": "A fitted deep-violet court jacket with brass frog closures, its high collar framing his scaled chest; a short frost-blue half-cape; a black leather belt, dark fitted breeches, and polished brass-capped boots.",
+  "gear": "a frost-rimed rune staff topped with a jagged ice crystal",
+  "colors": [
+   [
+    "violet",
+    "#6b3fb8"
+   ],
+   [
+    "sky blue",
+    "#7ab8e8"
+   ],
+   [
+    "black",
+    "#121212"
+   ]
+  ],
+  "persona": "Dreamy sadist",
+  "personality": "lazy, cruel; an indolent former court poisoner who makes cruelty feel like a private joke",
+  "expression": "Dreamy amusement, with a hint of cruel delight.",
+  "height_cm": 194,
+  "faces": {
+   "neutral": "A thin, cruel little smile; his half-lidded eyes look amused by an idle thought.",
+   "happy": "A lazy open-mouthed laugh, eyes squeezed shut as if cruelty were a delightful daydream.",
+   "serious": "His smile stays in place, but his pale eyes turn empty, wide, and unblinking.",
+   "shocked": "His smirk sticks as his eyes snap wide; one brow twitches in offended surprise."
+  },
+  "poses": {
+   "splash": "In a sweeping side-lunge, front foot planted and rear foot skidding, both hands grip the icebound rune staff swept behind him; face turned to viewer, sly smile.",
+   "idle": "Feet planted loosely apart, left thumb hooked in his belt, right hand letting the icebound rune staff hang by his thigh; bored squint to the right.",
+   "windup": "Feet apart in the attack stance, both hands hold the icebound rune staff upright across his chest, frost gathering at its tip; eyes narrow right.",
+   "attack": "Standing on the left, feet apart, both hands thrust the icebound rune staff right; a level stream of frost ends inside the box, his eyes cold.",
+   "hurt": "Feet stumbling back from the right-side blow, left hand flung wide, right hand gripping the icebound rune staff; top bursts open on chest, scales beneath, sleeves and trouser legs tear, lower garment whole; he laughs.",
+   "victory": "Feet apart, right hand holds the icebound rune staff low, left hand flourishes a showman's ta-da as frost sparks pop; he wears a broad, cruel grin.",
+   "serious": "Feet apart, left hand behind his back, right hand points the icebound rune staff down toward the foe; his smile vanishes, eyes cold.",
+   "leisure": "Standing with feet apart, left hand raises one iced cordial to his nose, right hand rests at his belt, the icebound rune staff slung on his back; he smiles dreamily.",
+   "rest": {
+    "pose": "Standing feet apart, both hands pressed to his lower back, the icebound rune staff leaning upright against his hip; he looks pleasantly weary.",
+    "a": "He leans back with a long groan.",
+    "b": "He straightens with a satisfied sigh."
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "Feet apart, left arm hugs one sack of ore to his chest, right hand holds a pickaxe head-down, the icebound rune staff slung on his back; he looks mildly put out.",
+    "a": "Pickaxe lifts; sack of ore rises against his chest.",
+    "b": "Pickaxe hangs low; sack of ore settles against his chest."
+   }
+  },
+  "_kit": [
+   "staff"
+  ]
+ },
+ "check": {
+  "errors_first": [],
+  "warnings": [
+   "serious names an enemy figure (\"the foe\"): it can be drawn; say \"to the right\""
+  ],
+  "by_slot": {},
+  "fallback": [],
+  "errors_after": [],
+  "warnings_after": [
+   "serious names an enemy figure (\"the foe\"): it can be drawn; say \"to the right\""
+  ],
+  "slots_total": 14,
+  "slots_passed_first": 14
+ },
+ "spec_drawn": {
+  "_sheet": {
+   "body": "bear",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "dreamy sadist: an indolent former court poisoner who makes cruelty feel like a private joke"
+  },
+  "name": "Dragonkin frost poisoner",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Frost",
+  "furry": "scales",
+  "body": "A tall adult with a broad, soft-muscled chest and belly, heavy arms, dense dragon scales, and a thick tail that lends his relaxed stance weight.",
+  "face": "A long dragon snout, swept-back horns, and small swept-back ridges frame his face; dark violet scales, pale icy-blue eyes, and a lazy, slightly lopsided mouth make him distinctive.",
+  "details": "A tiny gold poison-vial charm at his belt; one horn bears a fine crack.",
+  "clothes": "A fitted deep-violet court jacket with brass frog closures, its high collar framing his scaled chest; a short frost-blue half-cape; a black leather belt, dark fitted breeches, and polished brass-capped boots.",
+  "gear": "a frost-rimed rune staff topped with a jagged ice crystal",
+  "colors": [
+   [
+    "violet",
+    "#6b3fb8"
+   ],
+   [
+    "sky blue",
+    "#7ab8e8"
+   ],
+   [
+    "black",
+    "#121212"
+   ]
+  ],
+  "persona": "Dreamy sadist",
+  "personality": "lazy, cruel; an indolent former court poisoner who makes cruelty feel like a private joke",
+  "expression": "Dreamy amusement, with a hint of cruel delight.",
+  "height_cm": 194,
+  "faces": {
+   "neutral": "A thin, cruel little smile; his half-lidded eyes look amused by an idle thought.",
+   "happy": "A lazy open-mouthed laugh, eyes squeezed shut as if cruelty were a delightful daydream.",
+   "serious": "His smile stays in place, but his pale eyes turn empty, wide, and unblinking.",
+   "shocked": "His smirk sticks as his eyes snap wide; one brow twitches in offended surprise."
+  },
+  "poses": {
+   "splash": "In a sweeping side-lunge, front foot planted and rear foot skidding, both hands grip the icebound rune staff swept behind him; face turned to viewer, sly smile.",
+   "idle": "Feet planted loosely apart, left thumb hooked in his belt, right hand letting the icebound rune staff hang by his thigh; bored squint to the right.",
+   "windup": "Feet apart in the attack stance, both hands hold the icebound rune staff upright across his chest, frost gathering at its tip; eyes narrow right.",
+   "attack": "Standing on the left, feet apart, both hands thrust the icebound rune staff right; a level stream of frost ends inside the box, his eyes cold.",
+   "hurt": "Feet stumbling back from the right-side blow, left hand flung wide, right hand gripping the icebound rune staff; top bursts open on chest, scales beneath, sleeves and trouser legs tear, lower garment whole; he laughs.",
+   "victory": "Feet apart, right hand holds the icebound rune staff low, left hand flourishes a showman's ta-da as frost sparks pop; he wears a broad, cruel grin.",
+   "serious": "Feet apart, left hand behind his back, right hand points the icebound rune staff down toward the foe; his smile vanishes, eyes cold.",
+   "leisure": "Standing with feet apart, left hand raises one iced cordial to his nose, right hand rests at his belt, the icebound rune staff slung on his back; he smiles dreamily.",
+   "rest": {
+    "pose": "Standing feet apart, both hands pressed to his lower back, the icebound rune staff leaning upright against his hip; he looks pleasantly weary.",
+    "a": "He leans back with a long groan.",
+    "b": "He straightens with a satisfied sigh."
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "Feet apart, left arm hugs one sack of ore to his chest, right hand holds a pickaxe head-down, the icebound rune staff slung on his back; he looks mildly put out.",
+    "a": "Pickaxe lifts; sack of ore rises against his chest.",
+    "b": "Pickaxe hangs low; sack of ore settles against his chest."
+   }
+  },
+  "_kit": [
+   "staff"
+  ]
+ },
+ "cut": {
+  "report": []
+ },
+ "scale": {
+  "height_cm": 194,
+  "template_line_px": 59.2,
+  "skull_top_read_px": 165,
+  "idle_stand_px": 76.8,
+  "kept": false,
+  "why": "more than 30 cm off the line",
+  "read_vs_line_cm": -46.5,
+  "ground_px": 501,
+  "skull_used_px": 59.2,
+  "scale": 1.0,
+  "read_usd": 0.002119,
+  "read_seconds": 27.3
+ },
+ "split_check": {
+  "splash": {
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "transparent": 0.51,
+   "size": [
+    1019,
+    1430
+   ]
+  },
+  "faces": {
+   "_split_rows": [
+    502,
+    502
+   ],
+   "face": {
+    "edges_px": {
+     "top": 3,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     4,
+     0,
+     504,
+     503
+    ]
+   },
+   "face-happy": {
+    "edges_px": {
+     "top": 4,
+     "bottom": 0,
+     "left": 0,
+     "right": 216
+    },
+    "pass": false,
+    "crosses_quadrant": 0.0,
+    "box": [
+     524,
+     0,
+     1024,
+     502
+    ]
+   },
+   "face-serious": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 1012,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     4,
+     503,
+     510,
+     1024
+    ]
+   },
+   "face-shocked": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 998,
+     "left": 0,
+     "right": 257
+    },
+    "pass": false,
+    "crosses_quadrant": 0.0,
+    "box": [
+     525,
+     503,
+     1024,
+     1024
+    ]
+   }
+  },
+  "pass": false
+ },
+ "sep_check": {
+  "separator": {
+   "found": true,
+   "x": [
+    757,
+    759
+   ],
+   "width_px": 3,
+   "median_row_width_px": 3.0,
+   "rows_drawn": "1024/1024",
+   "other_cyan_px": 93703,
+   "figure_px_inside_line": 0,
+   "touch_px_left": 0,
+   "touch_px_right": 0
+  },
+  "splash": {
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "separator": 0
+   },
+   "pass": true,
+   "margins_px": {
+    "top": 17,
+    "bottom": 38,
+    "left": 16,
+    "separator": 21
+   }
+  },
+  "faces_split": {
+   "how": "empty-row gaps",
+   "bands": [
+    [
+     11,
+     250
+    ],
+    [
+     266,
+     503
+    ],
+    [
+     518,
+     757
+    ],
+    [
+     772,
+     1010
+    ]
+   ]
+  },
+  "faces": {
+   "face": {
+    "edges_px": {
+     "top": 0,
+     "right": 0,
+     "separator": 0,
+     "bottom": 0
+    },
+    "pass": true,
+    "rows": [
+     11,
+     250
+    ],
+    "gap_above_px": 11
+   },
+   "face-happy": {
+    "edges_px": {
+     "top": 0,
+     "right": 0,
+     "separator": 0,
+     "bottom": 0
+    },
+    "pass": true,
+    "rows": [
+     266,
+     503
+    ],
+    "gap_above_px": 15
+   },
+   "face-serious": {
+    "edges_px": {
+     "top": 0,
+     "right": 0,
+     "separator": 0,
+     "bottom": 0
+    },
+    "pass": true,
+    "rows": [
+     518,
+     757
+    ],
+    "gap_above_px": 14
+   },
+   "face-shocked": {
+    "edges_px": {
+     "top": 0,
+     "right": 0,
+     "separator": 0,
+     "bottom": 0
+    },
+    "pass": true,
+    "rows": [
+     772,
+     1010
+    ],
+    "gap_above_px": 14
+   }
+  },
+  "pass": true,
+  "sheet": {
+   "boxes_found": 14,
+   "frames": {
+    "idle": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 77,
+      "left": 0,
+      "right": 0
+     },
+     "pass": false
+    },
+    "idle-b": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 80,
+      "left": 0,
+      "right": 8
+     },
+     "pass": false
+    },
+    "leisure": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 81,
+      "left": 35,
+      "right": 0
+     },
+     "pass": false
+    },
+    "rest": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 83,
+      "left": 0,
+      "right": 0
+     },
+     "pass": false
+    },
+    "rest-b": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 92,
+      "left": 0,
+      "right": 0
+     },
+     "pass": false
+    },
+    "serious": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 21,
+      "left": 0,
+      "right": 4
+     },
+     "pass": false
+    },
+    "hurt": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 13,
+      "left": 51,
+      "right": 23
+     },
+     "pass": false
+    },
+    "celebrate": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 16,
+      "left": 0,
+      "right": 3
+     },
+     "pass": false
+    },
+    "work": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 17,
+      "left": 4,
+      "right": 0
+     },
+     "pass": false
+    },
+    "work-b": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 16,
+      "left": 0,
+      "right": 0
+     },
+     "pass": false
+    },
+    "walk": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 18
+     },
+     "pass": false
+    },
+    "walk-b": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true
+    },
+    "windup": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true
+    },
+    "attack": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 2
+     },
+     "pass": true
+    }
+   },
+   "frames_pass": 3,
+   "cyan_on_outer_3px": {
+    "top": 0.004,
+    "bottom": 0.0,
+    "left": 0.007,
+    "right": 0.29
+   }
+  },
+  "sheet_first_run": {
+   "boxes_found": 14,
+   "frames": {
+    "idle": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 110,
+      "left": 61,
+      "right": 6
+     },
+     "pass": false
+    },
+    "idle-b": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 111,
+      "left": 66,
+      "right": 0
+     },
+     "pass": false
+    },
+    "leisure": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 123,
+      "left": 53,
+      "right": 13
+     },
+     "pass": false
+    },
+    "rest": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 120,
+      "left": 67,
+      "right": 53
+     },
+     "pass": false
+    },
+    "rest-b": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 119,
+      "left": 45,
+      "right": 10
+     },
+     "pass": false
+    },
+    "serious": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 86,
+      "left": 87,
+      "right": 52
+     },
+     "pass": false
+    },
+    "hurt": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 78,
+      "left": 93,
+      "right": 57
+     },
+     "pass": false
+    },
+    "celebrate": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 101,
+      "left": 63,
+      "right": 32
+     },
+     "pass": false
+    },
+    "work": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 83,
+      "left": 71,
+      "right": 15
+     },
+     "pass": false
+    },
+    "work-b": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 79,
+      "left": 83,
+      "right": 0
+     },
+     "pass": false
+    },
+    "walk": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 86,
+      "right": 68
+     },
+     "pass": false
+    },
+    "walk-b": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 40,
+      "right": 8
+     },
+     "pass": false
+    },
+    "windup": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 1,
+      "left": 85,
+      "right": 27
+     },
+     "pass": false
+    },
+    "attack": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 10,
+      "left": 91,
+      "right": 28
+     },
+     "pass": false
+    }
+   },
+   "frames_pass": 0,
+   "cyan_on_outer_3px": {
+    "top": 1.0,
+    "bottom": 0.984,
+    "left": 1.0,
+    "right": 1.0
+   }
+  },
+  "sheet_canvas_edges": {
+   "pass": 14,
+   "fails": {}
+  }
+ }
+}

@@ -1,0 +1,358 @@
+{
+ "merc": "arda",
+ "seed": "e0429:arda",
+ "temperaments": [
+  "Enduring",
+  "Unruffled"
+ ],
+ "kit": "tool",
+ "dealt": {
+  "body": "curvy",
+  "height_cm": 176,
+  "bulge": null,
+  "furry": null,
+  "work": "Mining"
+ },
+ "suggest": {
+  "look": [
+   {
+    "family": "hot-blooded",
+    "twist": "clan-games wrestling champion who has never been pinned and is desperate for someone, anyone, to finally manage it",
+    "from": "Orc arena queen"
+   },
+   {
+    "family": "stoic warrior",
+    "twist": "knows every fallen soldier's name, carves each on her banner pole",
+    "from": "Orc war-chief"
+   },
+   {
+    "family": "onee-san",
+    "twist": "tavern-keeper who throws brawlers out with an iron frying pan and puts the dents on their tab",
+    "from": "Orc frying-pan tavernkeeper"
+   },
+   {
+    "family": "kuudere",
+    "twist": "cool sniper who names each bolt and writes it a short eulogy when it misses",
+    "from": "Orc crossbow sniper"
+   }
+  ],
+  "clothes": [
+   {
+    "family": "revealing",
+    "subtype": "low waistcoat over lace bra top",
+    "line": "a fitted dusty-rose tailor's waistcoat buttoned low over a black lace bra top, a bare toned midriff, high-waisted olive trousers, a tape measure around her neck, black heeled boots"
+   },
+   {
+    "family": "uniform, plain",
+    "subtype": "sleeveless smock with charm-chain belt",
+    "line": "a sleeveless woad-blue linen smock belted with a chain of little verdigris copper charms, a split leather apron-skirt, bare muscled arms smudged with soot, leather gauntlets, heavy boots"
+   },
+   {
+    "family": "skimpy",
+    "subtype": "harness or bondage straps",
+    "line": "a riveted iron-ring halter top across her bust, a bare soft belly painted with blue woad swirls, a crimson war-sash loincloth with long knotted tails over short iron-ringed leather shorts, chains wrapped around both forearms, heavy iron-shod boots"
+   },
+   {
+    "family": "skintight",
+    "subtype": "studded catsuit",
+    "line": "a hot-pink leather catsuit studded with steel, a steel-studded black leather corset over its chest, a short studded hot-pink leather skirt over its hips, a spiked steel shoulder plate on one shoulder, a violet studded belt slung low on her hips, heavy iron-capped violet boots"
+   }
+  ],
+  "colours": [
+   {
+    "name": "pumpkin orange",
+    "hex": "#e57a28"
+   },
+   {
+    "name": "violet",
+    "hex": "#7a4bc2"
+   },
+   {
+    "name": "turquoise",
+    "hex": "#30c0b8"
+   },
+   {
+    "name": "black lace",
+    "hex": "#1a1718"
+   },
+   {
+    "name": "acid green",
+    "hex": "#8fdc2a"
+   },
+   {
+    "name": "dusty rose",
+    "hex": "#b97a80"
+   },
+   {
+    "name": "white",
+    "hex": "#f6f8fb"
+   },
+   {
+    "name": "magenta",
+    "hex": "#c0187a"
+   },
+   {
+    "name": "steppe blue",
+    "hex": "#2f5a9a"
+   }
+  ],
+  "gear": [
+   {
+    "line": "a pickaxe",
+    "from": "Dragonkin ore-seer"
+   },
+   {
+    "line": "a long iron salt-cutting bar and an axe",
+    "from": "Desert salt-flat miner"
+   },
+   {
+    "line": "a pickaxe and a candle lantern",
+    "from": "Elf lamp miner"
+   },
+   {
+    "line": "a pickaxe and a small pay ledger on her belt",
+    "from": "Orc mine foreman"
+   }
+  ]
+ },
+ "poses": {
+  "splash": [
+   {
+    "id": "arms-folded-tall",
+    "name": "arms folded high, looking down",
+    "line": "weight on one leg, arms folded high, the weapon upright in the crook of one arm, chin lifted, a stare down at the viewer"
+   },
+   {
+    "id": "planted-hands-stacked",
+    "name": "weapon planted, hands stacked on it",
+    "line": "standing tall on wide-planted feet, the weapon planted upright before them, both hands stacked on its top, chin high, a challenging look at the viewer"
+   },
+   {
+    "id": "strut-across",
+    "name": "striding across, face to the viewer",
+    "line": "mid-stride from left to right, the weapon carried upright at the side, the free arm and the clothes swinging, the face turned to the viewer"
+   }
+  ],
+  "idle": [
+   {
+    "id": "low-point-ready",
+    "name": "weapon low, point angled ahead",
+    "line": "front foot toward the right, knees soft, the weapon low at the side, point angled down ahead, the free hand on the hip, eyes calm"
+   },
+   {
+    "id": "pommel-hand",
+    "name": "hand on the planted weapon's top",
+    "line": "feet apart, the weapon planted beside the right boot, one hand resting on its top, the other thumb hooked in the belt, a cool look right"
+   },
+   {
+    "id": "bored-slouch",
+    "name": "slouched, thumb hooked in the belt",
+    "line": "slouched on one leg, shoulders loose, the weapon hanging from one hand along the thigh, the other thumb in the belt, a bored squint right"
+   }
+  ],
+  "windup": [
+   {
+    "id": "coiled-heavy-upright",
+    "name": "coiled, weapon standing up by the shoulder",
+    "line": "feet planted wide, knees bent, torso coiled away, both hands on the grip at the right hip, the weapon standing straight up beside the shoulder"
+   },
+   {
+    "id": "tool-raised",
+    "name": "tool raised, the work held out",
+    "line": "feet apart, the tool raised beside the head in one fist, the trade's object held out before the chest in the other, eyes on the right"
+   },
+   {
+    "id": "across-the-body",
+    "name": "weapon drawn across the body",
+    "line": "side-on with the feet apart, the weapon drawn across the body to the opposite hip, edge out, ready to sweep backhand to the right, eyes right"
+   }
+  ],
+  "attack": [
+   {
+    "id": "level-sweep",
+    "name": "level sweep at full reach",
+    "line": "a level sweep to the right on a bent front leg, the weapon swung at full reach, a bright arc ending inside the box, jaw set"
+   },
+   {
+    "id": "high-lob",
+    "name": "high lob dropping onto the far end",
+    "line": "side-on, feet apart, a shot or throw lobbed high to the right, arcing up and dropping steeply onto the far end of the box"
+   },
+   {
+    "id": "punch-or-kick",
+    "name": "straight punch or high kick",
+    "line": "a straight punch or high kick to the right off a planted foot, the body behind it, a shock ring at full reach inside the box"
+   }
+  ],
+  "hurt": [
+   {
+    "id": "block-upright",
+    "name": "pushed back, weapon upright to block",
+    "line": "pushed back onto the rear foot, the weapon upright before the body to block, wincing; his top bursts open on the chest, her sleeves tear"
+   },
+   {
+    "id": "cold-wince",
+    "name": "jolted back, guard kept, a flat wince",
+    "line": "jolted back onto one heel, the weapon kept in guard before the chest, a flat wince; his top splits open, her cloak and sleeve tear"
+   },
+   {
+    "id": "scandalized-gasp",
+    "name": "a scandalized gasp, hand to the chest",
+    "line": "knocked back onto the heels, a hand pressed to the chest, a scandalized gasp, the weapon held up; his top torn open, her outer layer torn"
+   }
+  ],
+  "victory": [
+   {
+    "id": "blown-kiss",
+    "name": "blown kiss and a wink",
+    "line": "hip cocked with the feet crossed, blowing a kiss to the right from the fingertips with a wink, the weapon upright in the other hand"
+   },
+   {
+    "id": "wipe-the-weapon",
+    "name": "wiping the weapon clean",
+    "line": "feet apart, wiping the weapon clean on a cloth at chest height, a cool sidelong look, a tiny hidden smile"
+   },
+   {
+    "id": "grudging-nod",
+    "name": "arms folded, one grudging nod",
+    "line": "feet apart, arms folded with the weapon leaning upright against the shoulder, eyes closed, a single grudging nod"
+   }
+  ],
+  "serious": [
+   {
+    "id": "halt-palm",
+    "name": "palm raised to halt, jaw set",
+    "line": "feet apart, one hand raised palm-out at shoulder height toward the right, the weapon low in the other hand, jaw set"
+   },
+   {
+    "id": "upright-guard-by-face",
+    "name": "upright guard, head by the face",
+    "line": "feet planted, the weapon held upright before the body in both hands, its head or blade beside the face, a cold stare to the right"
+   },
+   {
+    "id": "arms-folded-stare",
+    "name": "arms folded, cold stare",
+    "line": "feet apart, arms folded, the weapon slung on the back or the companion at the boots, chin down, a cold stare to the right"
+   }
+  ],
+  "leisure": [
+   {
+    "id": "knitting-in-the-lap",
+    "name": "knitting, legs folded to one side",
+    "line": "Sitting with the legs folded to one side, knitting one short scarf on two needles in the lap, the weapon leaning upright against the shoulder, content."
+   },
+   {
+    "id": "long-pipe",
+    "name": "a smoke ring from a long pipe",
+    "line": "Sitting with one knee up, one long-stemmed pipe at the lips, a slow smoke ring drifting up, the weapon leaning upright against the shoulder, eyes half-lidded."
+   },
+   {
+    "id": "book-held-open",
+    "name": "reading one small book",
+    "line": "Standing, ankles crossed, one small book held open in one hand at chest height, the weapon leaning upright against the shoulder, a faint absorbed smile."
+   }
+  ],
+  "rest": [
+   {
+    "id": "sentry-doze",
+    "name": "dozing on the feet, arms folded",
+    "line": "Standing, feet together and the arms folded, the weapon leaning upright against the shoulder, dozing like a sentry. A: the head nodding forward / B: snapping awake, blinking hard"
+   },
+   {
+    "id": "arms-folded-on-the-planted-weapon",
+    "name": "arms folded on the planted weapon",
+    "line": "Standing, ankles crossed, both forearms folded on top of the weapon planted upright before the body, the cheek on the arms. A: eyes closed, a slow breath / B: a sleepy blink, the cheek shifted"
+   },
+   {
+    "id": "cross-legged-sip",
+    "name": "a small cup, sitting cross-legged",
+    "line": "Sitting cross-legged, one small cup held in both hands at the chest, steam curling up, the weapon leaning upright against the shoulder. A: a small sip, eyes closed / B: the cup lowered, a contented sigh"
+   }
+  ],
+  "work": [
+   {
+    "id": "washing-ore",
+    "name": "washing ore in a bucket",
+    "line": "Kneeling on one knee beside one small bucket of water, washing one lump of ore in both hands, the weapon slung on the back, calm. A: the ore dipped into the bucket / B: the ore lifted out of the bucket, dripping, glinting"
+   },
+   {
+    "id": "chiselling-a-rock",
+    "name": "chiselling ore from a rock",
+    "line": "Kneeling on one knee over one small rock, a chisel set on it, a small hammer in hand, the weapon slung on the back, intent. A: the hammer lifted over the chisel on the rock / B: the hammer struck, a chip of ore off the rock"
+   },
+   {
+    "id": "hauling-an-ore-sack",
+    "name": "hauling a sack of ore",
+    "line": "Standing, feet apart, one sack of ore hugged to the chest, the pickaxe hanging head-down from the other hand, the weapon slung on the back. A: the sack hefted up against the chest / B: the sack settled, a puff of breath"
+   }
+  ],
+  "face-neutral": [
+   {
+    "id": "heavy-lidded-half-smile",
+    "name": "a heavy-lidded half-smile",
+    "line": "a slow, heavy-lidded half-smile, the head tilted a touch"
+   },
+   {
+    "id": "level-stare",
+    "name": "a calm, level stare",
+    "line": "a calm, level gaze, the mouth a quiet, straight line"
+   },
+   {
+    "id": "tired-flat",
+    "name": "tired, unbothered eyes",
+    "line": "half-lidded, tired eyes and a flat, unbothered mouth"
+   }
+  ],
+  "face-happy": [
+   {
+    "id": "knew-it-all-along",
+    "name": "a smug, closed-eyed smile",
+    "line": "a smug, closed-eyed smile, as if they knew it all along"
+   },
+   {
+    "id": "crinkled-smile",
+    "name": "a warm, crinkle-eyed smile",
+    "line": "a warm, gentle smile, the eyes crinkled nearly shut"
+   },
+   {
+    "id": "barest-smile",
+    "name": "the barest smile and a nod",
+    "line": "the barest smile at one corner of the mouth, a short nod"
+   }
+  ],
+  "face-serious": [
+   {
+    "id": "steady-squint",
+    "name": "a steady, aiming squint",
+    "line": "a steady, focused squint, one eye narrowed, the lips pressed"
+   },
+   {
+    "id": "unbreakable-calm",
+    "name": "a calm, unbreakable stare",
+    "line": "a calm, unbreakable stare, the eyes fixed and perfectly still"
+   },
+   {
+    "id": "hard-glare",
+    "name": "a hard glare, jaw set",
+    "line": "a hard glare, the brows down, the jaw set"
+   }
+  ],
+  "face-shocked": [
+   {
+    "id": "soul-escaping",
+    "name": "the soul drifting out",
+    "line": "a little white ghost puff drifting out of the open mouth, the eyes blank"
+   },
+   {
+    "id": "wobbling-lip",
+    "name": "a wobbling lip, holding it in",
+    "line": "the eyes watery and wide, the lower lip wobbling, a stubborn pout held in"
+   },
+   {
+    "id": "deadpan-dots",
+    "name": "a deadpan blink, dot eyes",
+    "line": "a flat blink, the eyes gone to dots, the mouth a short straight line"
+   }
+  ]
+ }
+}

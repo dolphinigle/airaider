@@ -1,0 +1,86 @@
+{
+ "_about": "E-0429 v76: the contradiction audit's fixes to the Luna-written specs, made by Claude, applied by tidy.mjs v76spec() when the v76 prompts are built (looks/*.json stays as Luna wrote it). Each value replaces the field; the reason is in _why.",
+ "firoz": {
+  "_why": {
+   "body": "spliced 'with Adult human man, 177 cm' and then 'with lean and wiry' (the second audit); the skin is in the face line, and a whaler's shoulders fought 'lean' (the third audit)",
+   "windup": "an astrolabe has rings, not a tip; small effect only (the designer: no big effects, particles later); 'draw' reads as illustrate",
+   "attack": "small effect only: a short burst, not a stream",
+   "gear": "the gear line goes into every cell: no effect in it",
+   "serious": "'toward the foe' can draw an enemy figure",
+   "hurt": "'trouser legs tear, lower garment whole' contradicts itself; 'a blow from the right' said twice; sleeves read as torn at the thigh",
+   "rest": "the astrolabe leaned on a seated man's shoulder with both hands busy; 'eyes closed' twice",
+   "colors": "'smock white' invites a smock the outfit does not have",
+   "work": "'the fiddle' never introduced; the frames repeated the clause",
+   "leisure": "'between right fingers'"
+  },
+  "body": "a lean, wiry build with modest strength",
+  "gear": "an old brass astrolabe with spinning rings",
+  "poses": {
+   "windup": "feet set apart, both hands raise the old brass astrolabe upright before his chest, a faint spirit-light at its rings, eyes narrowed to the right",
+   "attack": "standing at the left, feet apart, he thrusts the old brass astrolabe right in both hands; a short burst of pale spirit-light leaves its rings, focused stare",
+   "serious": "feet apart, he points the old brass astrolabe down and to the right in his right hand, left hand behind his back, smile gone, cold stare right",
+   "hurt": "knocked back onto one heel by the blow; right hand raises the old brass astrolabe, left to chest; his top bursts open, his sleeves tear, and his trouser legs tear below mid-thigh; he winces",
+   "rest": {
+    "pose": "sitting cross-legged, ankles folded, he cradles one cup in both hands, the old brass astrolabe set on the ground beside him, a weary, contented smile",
+    "a": "a small sip, eyes closed",
+    "b": "the cup lowered, a contented sigh"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "standing feet apart, he plays a small fiddle tucked under his chin, the bow in his right hand; the old brass astrolabe slung on his back, pleased",
+    "a": "the bow drawn down across the fiddle",
+    "b": "the bow pushed up across the fiddle"
+   },
+   "leisure": "standing feet apart, weight on one leg, he lifts one pearlescent shell between the fingers of his right hand, left hand on hip; the old brass astrolabe slung on his back, admiring smirk"
+  },
+  "colors": [
+   [
+    "sash turquoise",
+    "#30c0b8"
+   ],
+   [
+    "white",
+    "#f4f4ee"
+   ],
+   [
+    "ochre",
+    "#c8842a"
+   ]
+  ]
+ },
+ "hedran": {
+  "_why": {
+   "body": "'with A tall adult with' spliced; 'relaxed stance' against posed cells",
+   "gear": "'frost-rimed rune staff' against 'icebound rune staff' in every pose",
+   "idle": "a long staff hanging down past the feet crosses the cell's bottom; the walk copies the idle carry, so the staff is held just off the ground",
+   "serious": "'down toward the foe': past the feet, and can draw an enemy figure",
+   "windup": "small effect only; 'upright across his chest' contradicts itself",
+   "attack": "small effect only: a short burst, not a stream",
+   "hurt": "'trouser legs tear, lower garment whole' contradicts itself; sleeves read as torn at the thigh; he wears breeches",
+   "rest": "comma splices in the frames",
+   "work": "two positions for the pickaxe in one frame; comma splices",
+   "victory": "'a showman's ta-da' is the other merc's wording; small effect only"
+  },
+  "body": "a broad, soft-muscled chest and belly, heavy arms, dense dragon scales and a thick tail",
+  "gear": "an icebound rune staff topped with a jagged ice crystal",
+  "poses": {
+   "idle": "feet planted loosely apart, left thumb hooked in his belt, right hand holding the icebound rune staff upright at his side, its foot just off the ground; bored squint to the right",
+   "windup": "feet apart in the attack stance, both hands hold the icebound rune staff diagonally across his chest, a little frost at its crystal; eyes narrow right",
+   "attack": "standing on the left, feet apart, both hands thrust the icebound rune staff right; a short burst of frost leaves its crystal, his eyes cold",
+   "serious": "feet apart, left hand behind his back, right hand holding the icebound rune staff upright beside him, its foot on the ground; his smile vanishes, eyes cold to the right",
+   "hurt": "stumbling back from the blow, left hand flung out, right hand gripping the icebound rune staff; his top bursts open on his scaled chest, his sleeves tear, and his breeches tear below mid-thigh; he laughs",
+   "rest": {
+    "pose": "standing feet apart, both hands pressed to his lower back, the icebound rune staff leaning upright against his hip; he looks pleasantly weary",
+    "a": "leaning back with a long groan",
+    "b": "straightening with a satisfied sigh"
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "feet apart, left arm hugging one sack of ore to his chest, a pickaxe in his right hand, the icebound rune staff slung on his back; he looks mildly put out",
+    "a": "the pickaxe lifted to his hip, the sack of ore against his chest",
+    "b": "the pickaxe head resting on the ground by his boot, the sack of ore settled against his chest"
+   },
+   "victory": "feet apart, right hand holds the icebound rune staff low, left hand flourishes with a few frost sparks; he wears a broad, cruel grin"
+  }
+ }
+}

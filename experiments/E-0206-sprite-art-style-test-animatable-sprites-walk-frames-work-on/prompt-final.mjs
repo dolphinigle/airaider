@@ -32,7 +32,7 @@ export const SPEC_FIELDS = {
   poses: {
     splash: 'The big dynamic pose, the face turned to the viewer.',
     idle: 'The battle stance, facing right; says how the weapon is held.',
-    attack: 'The signature attack to the right, written for a box twice as wide as the others: the body on the left, the reach on the right.',
+    attack: 'The signature attack to the right, written for a box twice as wide as the others: the body on the left, the strike reaching right, any effect only a short burst at the hand or weapon.',
     hurt: 'Hit from the right, and what tears. The only pose with torn clothes.',
     victory: 'The win pose.',
     windup: 'The wind-up before the attack, matched to it (same stance, the weapon or spell drawn back); Beast form mercs show the change under way (D-0586). Left out, the template line is used.',
@@ -174,7 +174,7 @@ const hurtTears = sp => sp.gender === 'man'
 // FIXED: minimal props. The game stands these sprites on a building tile that already shows the room.
 const PROPS = 'The leisure, rest and work boxes show only the character, what they hold and at most one small object: the game places them on a building tile that brings the furniture and the room.';
 // FIXED: the animation-frame rules.
-const FRAMES = 'Each A and B pair, and the wind-up with the attack, are animation frames: the same character at the same size, the body in the same spot inside its box, only the pose changing. The walk alternates step, passing, step, passing, so its two frames have clearly different leg outlines. The attacker stands in the left half of the wide box and the reach fills the right half.';
+const FRAMES = 'Each A and B pair, and the wind-up with the attack, are animation frames: the same character at the same size, the body in the same spot inside its box, only the pose changing. The walk alternates step, passing, step, passing, so its two frames have clearly different leg outlines. The attacker stands in the left half of the wide box and strikes to the right; any effect stays a short burst at the hand or weapon.';
 // FIXED: scale and framing, r13's wording with the whole-body sentence folded in.
 // Heights (designer, 2026-11-14: "Not all of them should be as tall as the cell. i think youd want to try assigning HEIGHTS to the character"):
 // a box stands for BOX_CM of height; with height_cm set, the standing figure is told its share of the box in percent and pixels.

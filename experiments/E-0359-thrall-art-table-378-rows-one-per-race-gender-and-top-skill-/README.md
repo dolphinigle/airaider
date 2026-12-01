@@ -53,6 +53,10 @@ D-0861 to D-0865 set the thrall look on 23 samples (E-0358); the game needs one 
   - **Run heavy2:** 57 splashes and 57 sheets on the Batch API, 0 failed, $1.57. The sheet download dropped on a network timeout and a second poll saved the sheets.
   - **Cut:** `EXP=E-0359 PREFIX=thrall- python3 scripts/cut-unit-v3.py heavy2 t1 t2 t6` cut all 60 cleanly (1,140 frames). No per-image check. The gallery "Heavy Thralls Redo" is up for the designer's picks.
 
+## Attack effects shortened (D-1103 point 864, 2026-12-02)
+
+This is the merc rule (E-0354's note), applied to the thrall sheets. `specs/*.json`: in 261 of the 378 `sheet.attack` lines, the effect clause is now a short one at the hand or job piece: a thrown piece "just leaving her hand", "a small ring of sound at the drum", "a puff of violet perfume at its mouth". In 20 lines that left no "right", the direction was put back to pass `spec-check.py`. No wind-up needed a change. Before the rewrite, 222 attack lines used a large-effect word; after it, 45 do, all judged small (sparks or chips at a tool's head, the thrall's own chain or hair flying, a held bandage or rope at full reach). `pose-brief.md`'s attack bullet now says the same. `spec-check.py`: 0 errors, and 9 attack length warnings, down from 13. The images already drawn are unchanged.
+
 ## Verdict
 
 Yes. The dealt-field tables plus pose writers carrying the merc image lessons drew all 378 thralls in one Batch pass for about $10.8, and every one is wired into the game. Thralls skip the per-image check (rarely seen), so any defects wait on the designer's picks. Defiant poses stay on the originals (D-0910).

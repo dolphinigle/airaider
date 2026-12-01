@@ -1,0 +1,281 @@
+[
+ {
+  "id": "veylan",
+  "source": {
+   "log": "v5/saves/ai-calls.jsonl",
+   "line": 2195,
+   "recruit_call": "recruit:m1",
+   "at": "2026-11-17T17:39:14.926Z",
+   "model": "gpt-6-luna",
+   "abilities_call": "abilities:m1:Melee"
+  },
+  "name": "Veylan",
+  "race": "wolfkin",
+  "gender": "man",
+  "background": "botanical scholar",
+  "background_kind": "scholar",
+  "body_traits": [],
+  "mark": [],
+  "personality": [
+   "Kind",
+   "Lustful",
+   "Zealous"
+  ],
+  "mood": [],
+  "work_skills": [
+   "Smithing",
+   "Nature"
+  ],
+  "battle": [
+   "Melee"
+  ],
+  "fight_style": "Natural weapons",
+  "weapon": "scarred wolf claws",
+  "improvised": null,
+  "move": "Guarded Claw",
+  "archetypes": [
+   "sweetheart",
+   "lecher"
+  ],
+  "persona": "Gentle admirer",
+  "voice": "sweetheart",
+  "speech": "soft, kind, admiring",
+  "quirk": "speaks of themselves by their own name.",
+  "bio": "A botanical scholar turned smith, tending plants and weather between fights.",
+  "room": "Martial"
+ },
+ {
+  "id": "hedran",
+  "source": {
+   "log": "v5/saves/ai-calls.jsonl",
+   "line": 2523,
+   "recruit_call": "recruit:m289",
+   "at": "2026-11-19T18:07:44.363Z",
+   "model": "gpt-6-luna",
+   "abilities_call": "abilities:m289:Magic"
+  },
+  "name": "Hedran",
+  "race": "dragonkin",
+  "gender": "man",
+  "background": "court poisoner",
+  "background_kind": "assassin",
+  "body_traits": [],
+  "mark": [],
+  "personality": [
+   "Lazy",
+   "Cruel"
+  ],
+  "mood": [],
+  "work_skills": [
+   "Mining",
+   "Crafting"
+  ],
+  "battle": [
+   "Magic"
+  ],
+  "fight_style": "Frost",
+  "weapon": "icebound rune staff",
+  "improvised": null,
+  "move": "Mercy Denied",
+  "archetypes": [
+   "airhead",
+   "sadist"
+  ],
+  "persona": "Dreamy sadist",
+  "voice": "sadist",
+  "speech": "calm, lazy",
+  "quirk": null,
+  "bio": "A court poisoner who outlived his employers and now avoids any work he can.",
+  "room": "Medieval"
+ },
+ {
+  "id": "firoz",
+  "source": {
+   "log": "v5/saves/ai-calls.jsonl",
+   "line": 2262,
+   "recruit_call": "recruit:m3",
+   "at": "2026-11-17T17:54:32.053Z",
+   "model": "gpt-6-luna",
+   "abilities_call": "abilities:m3:Spirit"
+  },
+  "name": "Firoz",
+  "race": "southerner",
+  "gender": "man",
+  "background": "Whaler",
+  "background_kind": "sailor",
+  "body_traits": [
+   "Weak"
+  ],
+  "mark": [
+   "Scarred"
+  ],
+  "personality": [
+   "Lazy",
+   "Lustful",
+   "Proud"
+  ],
+  "mood": [],
+  "work_skills": [
+   "Artistry",
+   "Cooking"
+  ],
+  "battle": [
+   "Spirit",
+   "Ranged"
+  ],
+  "fight_style": "Unorthodox",
+  "weapon": "old brass astrolabe",
+  "improvised": null,
+  "move": "Sultan\u2019s Command",
+  "archetypes": [
+   "braggart",
+   "narcissist"
+  ],
+  "persona": "Proud showboat",
+  "voice": "braggart",
+  "speech": "boastful, vain",
+  "quirk": null,
+  "bio": "A scarred whaler who sings for his supper and saves his strength for the show.",
+  "room": "Tropical"
+ },
+ {
+  "id": "gordana",
+  "source": {
+   "log": "v5/saves/ai-calls.jsonl",
+   "line": 2214,
+   "recruit_call": "recruit:m3",
+   "at": "2026-11-17T17:40:55.677Z",
+   "model": "gpt-6-luna",
+   "abilities_call": "abilities:m3:Spirit"
+  },
+  "name": "Gordana",
+  "race": "northerner",
+  "gender": "woman",
+  "background": "Sheep farmer",
+  "background_kind": "farmer",
+  "body_traits": [
+   "Fat",
+   "Clumsy"
+  ],
+  "mark": [
+   "Scarred"
+  ],
+  "personality": [
+   "Chaste",
+   "Calm"
+  ],
+  "mood": [],
+  "work_skills": [
+   "Mining",
+   "Survival",
+   "Negotiation"
+  ],
+  "battle": [
+   "Spirit"
+  ],
+  "fight_style": "Fae",
+  "weapon": "winter birch charm",
+  "improvised": null,
+  "move": "Steady Hearts",
+  "archetypes": [
+   "gentle giant",
+   "zen master"
+  ],
+  "persona": "Gentle sage",
+  "voice": "gentle giant",
+  "speech": "slow, soft, careful",
+  "quirk": "tells everyone \"easy now\".",
+  "bio": "A sheep farmer who left the fields for the open road, carrying old scars and a steady hand.",
+  "room": "Rustic"
+ },
+ {
+  "id": "nozomi",
+  "source": {
+   "log": "v5/saves/ai-calls.jsonl",
+   "line": 2338,
+   "recruit_call": "recruit:m2",
+   "at": "2026-11-19T03:34:52.880Z",
+   "model": "gpt-6-luna",
+   "abilities_call": "abilities:m2:Ranged"
+  },
+  "name": "Nozomi",
+  "race": "easterner",
+  "gender": "woman",
+  "background": "militia officer",
+  "background_kind": "officer",
+  "body_traits": [],
+  "mark": [
+   "Sharp-eyed"
+  ],
+  "personality": [
+   "Cynical",
+   "Wrathful"
+  ],
+  "mood": [],
+  "work_skills": [
+   "Intimidation"
+  ],
+  "battle": [
+   "Ranged"
+  ],
+  "fight_style": "Firearm",
+  "weapon": "worn hand cannon",
+  "improvised": null,
+  "move": "Bitter Rebuke",
+  "archetypes": [
+   "cynic",
+   "vengeful"
+  ],
+  "persona": "Cynic avenger",
+  "voice": "vengeful",
+  "speech": "quiet, dry, hard",
+  "quirk": null,
+  "bio": "A militia officer turned bow-for-hire, still keeping score of every slight.",
+  "room": "Japanese"
+ },
+ {
+  "id": "arda",
+  "source": {
+   "log": "v5/saves/ai-calls.jsonl",
+   "line": 2267,
+   "recruit_call": "recruit:m2",
+   "at": "2026-11-17T17:55:22.047Z",
+   "model": "gpt-6-luna",
+   "abilities_call": "abilities:m2:Melee"
+  },
+  "name": "Arda",
+  "race": "orc",
+  "gender": "woman",
+  "background": "Armorsmith",
+  "background_kind": "smith",
+  "body_traits": [],
+  "mark": [
+   "Sharp-eyed"
+  ],
+  "personality": [
+   "Gregarious",
+   "Kind"
+  ],
+  "mood": [],
+  "work_skills": [
+   "Mining",
+   "Animal Handling",
+   "Negotiation"
+  ],
+  "battle": [],
+  "fight_style": null,
+  "weapon": null,
+  "improvised": "fights with its Mining skill (no combat skill)",
+  "move": "Stoneguard Strike",
+  "archetypes": [
+   "tease",
+   "team mom"
+  ],
+  "persona": "Teasing caretaker",
+  "voice": "team mom",
+  "speech": "warm, practical, fussing",
+  "quirk": null,
+  "bio": "An armorsmith who left the forge to dig stone and keep rough folk fed.",
+  "room": "Martial"
+ }
+]

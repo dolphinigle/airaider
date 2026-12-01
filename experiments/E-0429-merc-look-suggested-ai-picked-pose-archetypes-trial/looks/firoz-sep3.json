@@ -1,0 +1,1062 @@
+{
+ "merc": "firoz",
+ "look": {
+  "look": {
+   "value": "showboat: scarred ex-whaler charts spirit tides by brass stars, saving his strength for a dazzling song-and-sorcery act.",
+   "source": "own"
+  },
+  "clothes": {
+   "value": "A loose cream linen shirt with rolled sleeves under a fitted sea-green, brass-buttoned whaler's vest, a turquoise sash, narrow ochre piping, dark fitted trousers, and worn buckled ankle boots.",
+   "source": "own"
+  },
+  "gear": {
+   "value": "An old brass astrolabe whose spinning rings loose pale spirit-tides in ranged, wavering bursts.",
+   "source": "own"
+  },
+  "colours": [
+   {
+    "name": "sash turquoise",
+    "hex": "#30c0b8",
+    "source": 2
+   },
+   {
+    "name": "smock white",
+    "hex": "#f4f4ee",
+    "source": 7
+   },
+   {
+    "name": "ochre",
+    "hex": "#c8842a",
+    "source": 8
+   }
+  ]
+ },
+ "pose_sources": {
+  "splash": {
+   "from": 1,
+   "archetype": "mid-spin, weapon flung out wide"
+  },
+  "idle": {
+   "from": 2,
+   "archetype": "hip cocked, hand on the hip"
+  },
+  "windup": {
+   "from": 3,
+   "archetype": "focus up, power swelling at its tip"
+  },
+  "attack": {
+   "from": 2,
+   "archetype": "focus thrust out, a stream of magic"
+  },
+  "hurt": {
+   "from": 3,
+   "archetype": "focus raised, its magic scattering"
+  },
+  "victory": {
+   "from": 1,
+   "archetype": "blown kiss and a wink"
+  },
+  "serious": {
+   "from": 2,
+   "archetype": "weapon pointed down at the foe"
+  },
+  "leisure": {
+   "from": "own",
+   "archetype": "own"
+  },
+  "rest": {
+   "from": 1,
+   "archetype": "a small cup, sitting cross-legged"
+  },
+  "work": {
+   "from": 2,
+   "archetype": "playing a fiddle for the room"
+  },
+  "face-neutral": {
+   "from": 1,
+   "archetype": "a poised stage look"
+  },
+  "face-happy": {
+   "from": 2,
+   "archetype": "a haughty laugh behind the hand"
+  },
+  "face-serious": {
+   "from": 2,
+   "archetype": "cold, narrowed eyes"
+  },
+  "face-shocked": {
+   "from": 1,
+   "archetype": "a frozen smile, one eye twitching"
+  }
+ },
+ "bulge_anchored": null,
+ "spec": {
+  "_sheet": {
+   "body": "lean",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "showboat: scarred ex-whaler charts spirit tides by brass stars, saving his strength for a dazzling song-and-sorcery act."
+  },
+  "name": "Persian spirit showman",
+  "race": "southerner",
+  "gender": "man",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "Adult human man, 177 cm, lean and wiry with modest strength, warm olive-brown skin, whaler's shoulders held with deliberate theatrical ease.",
+  "face": "a Persian face: warm olive-brown skin, dark wavy shoulder-length hair, deep brown eyes, a handsome hooked nose, and a pale scar cutting through one brow.",
+  "details": "A second small scar crosses his jaw; one brass hoop earring.",
+  "clothes": "A loose cream linen shirt with rolled sleeves under a fitted sea-green, brass-buttoned whaler's vest, a turquoise sash, narrow ochre piping, dark fitted trousers, and worn buckled ankle boots.",
+  "gear": "An old brass astrolabe whose spinning rings loose pale spirit-tides in ranged, wavering bursts.",
+  "colors": [
+   [
+    "sash turquoise",
+    "#30c0b8"
+   ],
+   [
+    "smock white",
+    "#f4f4ee"
+   ],
+   [
+    "ochre",
+    "#c8842a"
+   ]
+  ],
+  "persona": "Proud showboat",
+  "personality": "lazy, lustful, proud; scarred ex-whaler charts spirit tides by brass stars, saving his strength for a dazzling song-and-sorcery act.",
+  "expression": "A smug showman's grin, daring the viewer to applaud.",
+  "height_cm": 177,
+  "faces": {
+   "neutral": "Chin high, a poised stage smirk suggests he expects the room's attention.",
+   "happy": "He laughs haughtily behind one hand, chin high and eyes shining with self-satisfaction.",
+   "serious": "Cold, narrowed eyes and a still mouth replace his usual showman's smile.",
+   "shocked": "His polite smile freezes, one eye twitching as a sweat drop slides down."
+  },
+  "poses": {
+   "splash": "Mid-spin on his right foot, left leg sweeping outward, right hand flings the old brass astrolabe wide, left hand flourishes; spectral rings flare, face turned to viewer, smug.",
+   "idle": "Feet apart, he holds the old brass astrolabe upright in his right hand, left hand on hip, chin tilted toward the right with a knowing smile.",
+   "windup": "Feet set apart, both hands draw the old brass astrolabe upright before his chest, pale spirit-light swelling at its tip, eyes narrowed to the right.",
+   "attack": "Standing at the left, feet apart, he grips the old brass astrolabe in both hands and thrusts it right; a level spirit-stream ends inside the box, focused stare.",
+   "hurt": "Blow from the right knocks him back onto one heel; right hand raises the old brass astrolabe, left to chest; top bursts, sleeves and trouser legs tear, lower garment whole; he winces.",
+   "victory": "Feet crossed, hip cocked, he holds the old brass astrolabe upright in his left hand and blows a kiss right with his right fingertips, winking.",
+   "serious": "Feet apart, he points the old brass astrolabe down toward the foe in his right hand, left hand behind his back, smile gone, cold stare right.",
+   "leisure": "Standing feet apart, weight on one leg, he lifts one pearlescent shell between right fingers, left hand on hip; old brass astrolabe slung on his back, admiring smirk.",
+   "rest": {
+    "pose": "Sitting cross-legged, ankles folded, he cradles one cup in both hands; old brass astrolabe leans upright against his shoulder, eyes closed in a weary, contented smile.",
+    "a": "A small sip, eyes closed.",
+    "b": "Cup lowered; a contented sigh."
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "Standing feet apart, he draws the bow across the fiddle with his right hand while fingering its neck with his left; old brass astrolabe slung on his back, pleased.",
+    "a": "Bow drawn down across fiddle.",
+    "b": "Bow pushed up across fiddle."
+   }
+  },
+  "_kit": [
+   "old brass astrolabe"
+  ]
+ },
+ "check": {
+  "errors_first": [],
+  "warnings": [
+   "serious names an enemy figure (\"the foe\"): it can be drawn; say \"to the right\""
+  ],
+  "by_slot": {},
+  "fallback": [],
+  "errors_after": [],
+  "warnings_after": [
+   "serious names an enemy figure (\"the foe\"): it can be drawn; say \"to the right\""
+  ],
+  "slots_total": 14,
+  "slots_passed_first": 14
+ },
+ "spec_drawn": {
+  "_sheet": {
+   "body": "lean",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "showboat: scarred ex-whaler charts spirit tides by brass stars, saving his strength for a dazzling song-and-sorcery act."
+  },
+  "name": "Persian spirit showman",
+  "race": "southerner",
+  "gender": "man",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "Adult human man, 177 cm, lean and wiry with modest strength, warm olive-brown skin, whaler's shoulders held with deliberate theatrical ease.",
+  "face": "a Persian face: warm olive-brown skin, dark wavy shoulder-length hair, deep brown eyes, a handsome hooked nose, and a pale scar cutting through one brow.",
+  "details": "A second small scar crosses his jaw; one brass hoop earring.",
+  "clothes": "A loose cream linen shirt with rolled sleeves under a fitted sea-green, brass-buttoned whaler's vest, a turquoise sash, narrow ochre piping, dark fitted trousers, and worn buckled ankle boots.",
+  "gear": "An old brass astrolabe whose spinning rings loose pale spirit-tides in ranged, wavering bursts.",
+  "colors": [
+   [
+    "sash turquoise",
+    "#30c0b8"
+   ],
+   [
+    "smock white",
+    "#f4f4ee"
+   ],
+   [
+    "ochre",
+    "#c8842a"
+   ]
+  ],
+  "persona": "Proud showboat",
+  "personality": "lazy, lustful, proud; scarred ex-whaler charts spirit tides by brass stars, saving his strength for a dazzling song-and-sorcery act.",
+  "expression": "A smug showman's grin, daring the viewer to applaud.",
+  "height_cm": 177,
+  "faces": {
+   "neutral": "Chin high, a poised stage smirk suggests he expects the room's attention.",
+   "happy": "He laughs haughtily behind one hand, chin high and eyes shining with self-satisfaction.",
+   "serious": "Cold, narrowed eyes and a still mouth replace his usual showman's smile.",
+   "shocked": "His polite smile freezes, one eye twitching as a sweat drop slides down."
+  },
+  "poses": {
+   "splash": "Mid-spin on his right foot, left leg sweeping outward, right hand flings the old brass astrolabe wide, left hand flourishes; spectral rings flare, face turned to viewer, smug.",
+   "idle": "Feet apart, he holds the old brass astrolabe upright in his right hand, left hand on hip, chin tilted toward the right with a knowing smile.",
+   "windup": "Feet set apart, both hands draw the old brass astrolabe upright before his chest, pale spirit-light swelling at its tip, eyes narrowed to the right.",
+   "attack": "Standing at the left, feet apart, he grips the old brass astrolabe in both hands and thrusts it right; a level spirit-stream ends inside the box, focused stare.",
+   "hurt": "Blow from the right knocks him back onto one heel; right hand raises the old brass astrolabe, left to chest; top bursts, sleeves and trouser legs tear, lower garment whole; he winces.",
+   "victory": "Feet crossed, hip cocked, he holds the old brass astrolabe upright in his left hand and blows a kiss right with his right fingertips, winking.",
+   "serious": "Feet apart, he points the old brass astrolabe down toward the foe in his right hand, left hand behind his back, smile gone, cold stare right.",
+   "leisure": "Standing feet apart, weight on one leg, he lifts one pearlescent shell between right fingers, left hand on hip; old brass astrolabe slung on his back, admiring smirk.",
+   "rest": {
+    "pose": "Sitting cross-legged, ankles folded, he cradles one cup in both hands; old brass astrolabe leans upright against his shoulder, eyes closed in a weary, contented smile.",
+    "a": "A small sip, eyes closed.",
+    "b": "Cup lowered; a contented sigh."
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "Standing feet apart, he draws the bow across the fiddle with his right hand while fingering its neck with his left; old brass astrolabe slung on his back, pleased.",
+    "a": "Bow drawn down across fiddle.",
+    "b": "Bow pushed up across fiddle."
+   }
+  },
+  "_kit": [
+   "old brass astrolabe"
+  ]
+ },
+ "cut": {
+  "report": []
+ },
+ "scale": {
+  "height_cm": 177,
+  "template_line_px": 97.9,
+  "skull_top_read_px": 65,
+  "idle_stand_px": 66.6,
+  "kept": true,
+  "why": "read agrees with its coarse read and the line",
+  "read_vs_line_cm": 14.5,
+  "ground_px": 501,
+  "skull_used_px": 65,
+  "scale": 0.9245,
+  "read_usd": 0.001978,
+  "read_seconds": 23.8
+ },
+ "split_check": {
+  "splash": {
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "transparent": 0.57,
+   "size": [
+    1003,
+    1469
+   ]
+  },
+  "faces": {
+   "face": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     12,
+     10,
+     497,
+     491
+    ]
+   },
+   "face-happy": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     521,
+     16,
+     1017,
+     493
+    ]
+   },
+   "face-serious": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.002,
+    "box": [
+     14,
+     503,
+     494,
+     1003
+    ]
+   },
+   "face-shocked": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.001,
+    "box": [
+     521,
+     509,
+     1008,
+     1007
+    ]
+   }
+  },
+  "pass": true
+ },
+ "sep3": {
+  "splash": {
+   "source": "raw/sep/firoz-sep2.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "transparent_pct": 55.4,
+   "lines": {
+    "vertical": {
+     "px": [
+      711,
+      715
+     ],
+     "width": 5,
+     "from_y": 0,
+     "to_y": 1023,
+     "last_y": 1023
+    },
+    "horizontal": [
+     {
+      "px": [
+       253,
+       256
+      ],
+      "width": 4,
+      "from_x": 716,
+      "to_x": 1023,
+      "last_x": 1023
+     },
+     {
+      "px": [
+       510,
+       513
+      ],
+      "width": 4,
+      "from_x": 716,
+      "to_x": 1023,
+      "last_x": 1023
+     },
+     {
+      "px": [
+       765,
+       768
+      ],
+      "width": 4,
+      "from_x": 716,
+      "to_x": 1023,
+      "last_x": 1023
+     }
+    ]
+   },
+   "splash": {
+    "crop": [
+     0,
+     0,
+     711,
+     1024
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "margins_px": {
+     "top": 59,
+     "bottom": 48,
+     "left": 12,
+     "right_to_separator": 22
+    },
+    "file": "out/firoz-sep3-splash.webp"
+   },
+   "faces": {
+    "face": {
+     "crop": [
+      716,
+      0,
+      1024,
+      253
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 573,
+      "left": 81,
+      "right": 0
+     },
+     "pass": false,
+     "space_above_px": 5
+    },
+    "face-happy": {
+     "crop": [
+      716,
+      257,
+      1024,
+      510
+     ],
+     "edges_px": {
+      "top": 12,
+      "bottom": 616,
+      "left": 113,
+      "right": 30
+     },
+     "pass": false,
+     "space_above_px": 0
+    },
+    "face-serious": {
+     "crop": [
+      716,
+      514,
+      1024,
+      765
+     ],
+     "edges_px": {
+      "top": 35,
+      "bottom": 582,
+      "left": 91,
+      "right": 0
+     },
+     "pass": false,
+     "space_above_px": 0
+    },
+    "face-shocked": {
+     "crop": [
+      716,
+      769,
+      1024,
+      1024
+     ],
+     "edges_px": {
+      "top": 30,
+      "bottom": 591,
+      "left": 131,
+      "right": 0
+     },
+     "pass": false,
+     "space_above_px": 0
+    }
+   },
+   "faces_found": 4,
+   "faces_file": "out/firoz-sep3-faces.webp",
+   "raw_file": "out/raw/firoz-sep3-raw.webp",
+   "pass": false
+  },
+  "sheet": {
+   "source": "raw/art/firoz-sep3-sheet.png",
+   "size": [
+    1280,
+    1008
+   ],
+   "transparent_pct": 59.0,
+   "row_heights": [
+    345,
+    342,
+    306
+   ],
+   "lines": {
+    "horizontal": [
+     {
+      "template_px": [
+       332,
+       337
+      ],
+      "drawn_px": [
+       345,
+       351
+      ],
+      "from_x": 0,
+      "to_x": 1279
+     },
+     {
+      "template_px": [
+       670,
+       675
+      ],
+      "drawn_px": [
+       694,
+       701
+      ],
+      "from_x": 0,
+      "to_x": 1279
+     }
+    ],
+    "vertical": [
+     {
+      "template_px": [
+       250,
+       255
+      ],
+      "drawn_px": [
+       248,
+       253
+      ],
+      "from_y": 0,
+      "to_y": 1007
+     },
+     {
+      "template_px": [
+       508,
+       513
+      ],
+      "drawn_px": [
+       507,
+       513
+      ],
+      "from_y": 0,
+      "to_y": 1007
+     },
+     {
+      "template_px": [
+       764,
+       769
+      ],
+      "drawn_px": [
+       766,
+       772
+      ],
+      "from_y": 0,
+      "to_y": 1007
+     },
+     {
+      "template_px": [
+       1022,
+       1027
+      ],
+      "drawn_px": [
+       1028,
+       1034
+      ],
+      "from_y": 0,
+      "to_y": 701
+     }
+    ]
+   },
+   "cells_found": 14,
+   "border_cyan_pct": {
+    "top": 2.1,
+    "bottom": 1.6,
+    "left": 1.5,
+    "right": 6.5
+   },
+   "frames": {
+    "idle": {
+     "cell": [
+      0,
+      0,
+      248,
+      345
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 191,
+      "left": 0,
+      "right": 3
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 56.5,
+     "template_head_line_y": 66.4,
+     "head_line_drift_cm": 6.3,
+     "figure_top_over_template_line_cm": 9.8
+    },
+    "idle-b": {
+     "cell": [
+      254,
+      0,
+      507,
+      345
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 187,
+      "left": 1,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 56.5,
+     "template_head_line_y": 66.4,
+     "head_line_drift_cm": 6.3,
+     "figure_top_over_template_line_cm": 9.8
+    },
+    "leisure": {
+     "cell": [
+      514,
+      0,
+      766,
+      345
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 195,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 56.5,
+     "template_head_line_y": 66.4,
+     "head_line_drift_cm": 6.3,
+     "figure_top_over_template_line_cm": 9.2
+    },
+    "rest": {
+     "cell": [
+      773,
+      0,
+      1028,
+      345
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 275,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 56.5,
+     "template_head_line_y": 66.4,
+     "head_line_drift_cm": 6.3,
+     "figure_top_over_template_line_cm": 7.9
+    },
+    "rest-b": {
+     "cell": [
+      1035,
+      0,
+      1280,
+      345
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 269,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 56.5,
+     "template_head_line_y": 66.4,
+     "head_line_drift_cm": 6.3,
+     "figure_top_over_template_line_cm": 7.9
+    },
+    "serious": {
+     "cell": [
+      0,
+      352,
+      248,
+      694
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 178,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 56.5,
+     "template_head_line_y": 63.4,
+     "head_line_drift_cm": 4.4,
+     "figure_top_over_template_line_cm": 6.7
+    },
+    "hurt": {
+     "cell": [
+      254,
+      352,
+      507,
+      694
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 167,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 56.5,
+     "template_head_line_y": 63.4,
+     "head_line_drift_cm": 4.4,
+     "figure_top_over_template_line_cm": 6.0
+    },
+    "celebrate": {
+     "cell": [
+      514,
+      352,
+      766,
+      694
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 89,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 56.5,
+     "template_head_line_y": 63.4,
+     "head_line_drift_cm": 4.4,
+     "figure_top_over_template_line_cm": 6.7
+    },
+    "work": {
+     "cell": [
+      773,
+      352,
+      1028,
+      694
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 185,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 56.5,
+     "template_head_line_y": 63.4,
+     "head_line_drift_cm": 4.4,
+     "figure_top_over_template_line_cm": 6.7
+    },
+    "work-b": {
+     "cell": [
+      1035,
+      352,
+      1280,
+      694
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 189,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 56.5,
+     "template_head_line_y": 63.4,
+     "head_line_drift_cm": 4.4,
+     "figure_top_over_template_line_cm": 6.7
+    },
+    "walk": {
+     "cell": [
+      0,
+      702,
+      248,
+      1008
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 3,
+      "right": 4
+     },
+     "pass": false,
+     "feet_gap_px": 6,
+     "drawn_head_line_y": 45.0,
+     "template_head_line_y": 27.4,
+     "head_line_drift_cm": -11.2,
+     "figure_top_over_template_line_cm": -9.3
+    },
+    "walk-b": {
+     "cell": [
+      254,
+      702,
+      507,
+      1008
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 2,
+     "drawn_head_line_y": 45.0,
+     "template_head_line_y": 27.4,
+     "head_line_drift_cm": -11.2,
+     "figure_top_over_template_line_cm": -8.7
+    },
+    "windup": {
+     "cell": [
+      514,
+      702,
+      766,
+      1008
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 21,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 1,
+     "drawn_head_line_y": 45.0,
+     "template_head_line_y": 27.4,
+     "head_line_drift_cm": -11.2,
+     "figure_top_over_template_line_cm": -9.3
+    },
+    "attack": {
+     "cell": [
+      773,
+      702,
+      1280,
+      1008
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 52,
+      "left": 0,
+      "right": 30
+     },
+     "pass": false,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": null,
+     "template_head_line_y": 27.4,
+     "head_line_drift_cm": null,
+     "figure_top_over_template_line_cm": -20.8
+    }
+   },
+   "frames_pass": 12,
+   "canvas_report": [],
+   "head_line_drift_cm": {
+    "mean": 1.5,
+    "max_abs": 11.2,
+    "cells_with_line": 13
+   },
+   "idle_top_over_line_cm": 9.8,
+   "head_line_vs_template": {
+    "idle": {
+     "drawn_y": 56.5,
+     "template_y_x2": 65.0,
+     "drift_vs_template_px": 8.5,
+     "drift_vs_template_cm": 5.6,
+     "line_vs_own_cell_formula_cm": 6.3
+    },
+    "idle-b": {
+     "drawn_y": 56.5,
+     "template_y_x2": 65.0,
+     "drift_vs_template_px": 8.5,
+     "drift_vs_template_cm": 5.6,
+     "line_vs_own_cell_formula_cm": 6.3
+    },
+    "leisure": {
+     "drawn_y": 56.5,
+     "template_y_x2": 65.0,
+     "drift_vs_template_px": 8.5,
+     "drift_vs_template_cm": 5.6,
+     "line_vs_own_cell_formula_cm": 6.3
+    },
+    "rest": {
+     "drawn_y": 56.5,
+     "template_y_x2": 65.0,
+     "drift_vs_template_px": 8.5,
+     "drift_vs_template_cm": 5.6,
+     "line_vs_own_cell_formula_cm": 6.3
+    },
+    "rest-b": {
+     "drawn_y": 56.5,
+     "template_y_x2": 65.0,
+     "drift_vs_template_px": 8.5,
+     "drift_vs_template_cm": 5.6,
+     "line_vs_own_cell_formula_cm": 6.3
+    },
+    "serious": {
+     "drawn_y": 408.5,
+     "template_y_x2": 403.0,
+     "drift_vs_template_px": -5.5,
+     "drift_vs_template_cm": -3.6,
+     "line_vs_own_cell_formula_cm": 6.0
+    },
+    "hurt": {
+     "drawn_y": 408.5,
+     "template_y_x2": 403.0,
+     "drift_vs_template_px": -5.5,
+     "drift_vs_template_cm": -3.6,
+     "line_vs_own_cell_formula_cm": 6.0
+    },
+    "celebrate": {
+     "drawn_y": 408.5,
+     "template_y_x2": 403.0,
+     "drift_vs_template_px": -5.5,
+     "drift_vs_template_cm": -3.6,
+     "line_vs_own_cell_formula_cm": 6.0
+    },
+    "work": {
+     "drawn_y": 408.5,
+     "template_y_x2": 403.0,
+     "drift_vs_template_px": -5.5,
+     "drift_vs_template_cm": -3.6,
+     "line_vs_own_cell_formula_cm": 6.0
+    },
+    "work-b": {
+     "drawn_y": 408.5,
+     "template_y_x2": 403.0,
+     "drift_vs_template_px": -5.5,
+     "drift_vs_template_cm": -3.6,
+     "line_vs_own_cell_formula_cm": 6.0
+    },
+    "walk": {
+     "drawn_y": 747.0,
+     "template_y_x2": 741.0,
+     "drift_vs_template_px": -6.0,
+     "drift_vs_template_cm": -4.0,
+     "line_vs_own_cell_formula_cm": 9.9
+    },
+    "walk-b": {
+     "drawn_y": 747.0,
+     "template_y_x2": 741.0,
+     "drift_vs_template_px": -6.0,
+     "drift_vs_template_cm": -4.0,
+     "line_vs_own_cell_formula_cm": 9.9
+    },
+    "windup": {
+     "drawn_y": 747.0,
+     "template_y_x2": 741.0,
+     "drift_vs_template_px": -6.0,
+     "drift_vs_template_cm": -4.0,
+     "line_vs_own_cell_formula_cm": 9.9
+    },
+    "attack": {
+     "drawn_y": null,
+     "template_y_x2": null,
+     "drift_vs_template_px": null,
+     "drift_vs_template_cm": null,
+     "line_vs_own_cell_formula_cm": null
+    }
+   }
+  },
+  "scale": {
+   "height_cm": 177,
+   "template_line_px": 97.9,
+   "skull_top_read_px": 75,
+   "idle_stand_px": 81.4,
+   "kept": true,
+   "read_vs_line_cm": 10.1,
+   "why": "agrees with its coarse read and the line",
+   "ground_px": 501,
+   "scale": 0.9462,
+   "usd": 0.002314
+  },
+  "display_files": {
+   "firoz-sep3-splash.webp": {
+    "mode": "RGBA",
+    "size": [
+     693,
+     933
+    ],
+    "lossless": null,
+    "transparent_pct": 60.9,
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "firoz-sep3-faces.webp": {
+    "mode": "RGBA",
+    "size": [
+     1048,
+     256
+    ],
+    "lossless": null,
+    "transparent_pct": 52.9,
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "firoz-sep3-strip.webp": {
+    "mode": "RGBA",
+    "size": [
+     4185,
+     363
+    ],
+    "lossless": null,
+    "transparent_pct": 69.9,
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "raw/firoz-sep3-raw.webp": {
+    "mode": "RGBA",
+    "size": [
+     1024,
+     1024
+    ],
+    "lossless": null,
+    "transparent_pct": 55.4,
+    "edges_px": {
+     "top": 9,
+     "bottom": 601,
+     "left": 0,
+     "right": 54
+    }
+   },
+   "raw/firoz-sep3-sheet.webp": {
+    "mode": "RGBA",
+    "size": [
+     1280,
+     1008
+    ],
+    "lossless": null,
+    "transparent_pct": 59.0,
+    "edges_px": {
+     "top": 54,
+     "bottom": 113,
+     "left": 46,
+     "right": 177
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,335 @@
+{
+ "merc": "arda",
+ "look": {
+  "look": {
+   "value": "forge-matron: A gregarious former armorsmith who left the forge to mine stone, tease the crew, and make sure nobody goes hungry.",
+   "source": "own"
+  },
+  "clothes": {
+   "value": "A woad-blue, long-sleeved linen shirt under a fitted soot-brown leather vest, with a split leather apron-skirt over sturdy olive trousers; leather gauntlets, a copper-charm belt, and heavy work boots.",
+   "source": "own"
+  },
+  "gear": {
+   "value": "a pickaxe and a small pay ledger on her belt",
+   "source": 4
+  },
+  "colours": [
+   {
+    "name": "steppe blue",
+    "hex": "#2f5a9a",
+    "source": "own"
+   },
+   {
+    "name": "verdigris copper",
+    "hex": "#548c78",
+    "source": "own"
+   },
+   {
+    "name": "pumpkin orange",
+    "hex": "#e57a28",
+    "source": 1
+   }
+  ]
+ },
+ "pose_sources": {
+  "splash": {
+   "from": 3,
+   "archetype": "striding across, face to the viewer"
+  },
+  "idle": {
+   "from": 2,
+   "archetype": "hand on the planted weapon's top"
+  },
+  "windup": {
+   "from": 3,
+   "archetype": "weapon drawn across the body"
+  },
+  "attack": {
+   "from": 1,
+   "archetype": "level sweep at full reach"
+  },
+  "hurt": {
+   "from": 1,
+   "archetype": "pushed back, weapon upright to block"
+  },
+  "victory": {
+   "from": 2,
+   "archetype": "wiping the weapon clean"
+  },
+  "serious": {
+   "from": 1,
+   "archetype": "palm raised to halt, jaw set"
+  },
+  "leisure": {
+   "from": "own",
+   "archetype": "own"
+  },
+  "rest": {
+   "from": 3,
+   "archetype": "a small cup, sitting cross-legged"
+  },
+  "work": {
+   "from": "own",
+   "archetype": "own"
+  },
+  "face-neutral": {
+   "from": 1,
+   "archetype": "a heavy-lidded half-smile"
+  },
+  "face-happy": {
+   "from": 2,
+   "archetype": "a warm, crinkle-eyed smile"
+  },
+  "face-serious": {
+   "from": 1,
+   "archetype": "a steady, aiming squint"
+  },
+  "face-shocked": {
+   "from": 3,
+   "archetype": "a deadpan blink, dot eyes"
+  }
+ },
+ "bulge_anchored": null,
+ "spec": {
+  "_sheet": {
+   "body": "curvy",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "forge-matron: A gregarious former armorsmith who left the forge to mine stone, tease the crew, and make sure nobody goes hungry."
+  },
+  "name": "Orc stonebreaker miner",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Mining",
+  "furry": false,
+  "body": "A grown adult orc woman, 176 cm tall, with a confident curvy hourglass build, strong shoulders, and the sturdy arms of a working miner.",
+  "face": "Deep moss-green skin, a thick black braid threaded with copper, and keen amber eyes beneath expressive brows; a broad nose and small lower tusks give her grin a teasing warmth.",
+  "details": "A tiny hammer-shaped copper earring; pale old forge-burn marks on one forearm.",
+  "clothes": "A woad-blue, long-sleeved linen shirt under a fitted soot-brown leather vest, with a split leather apron-skirt over sturdy olive trousers; leather gauntlets, a copper-charm belt, and heavy work boots.",
+  "gear": "a pickaxe and a small pay ledger on her belt",
+  "colors": [
+   [
+    "steppe blue",
+    "#2f5a9a"
+   ],
+   [
+    "verdigris copper",
+    "#548c78"
+   ],
+   [
+    "pumpkin orange",
+    "#e57a28"
+   ]
+  ],
+  "persona": "Teasing caretaker",
+  "personality": "gregarious, kind; A gregarious former armorsmith who left the forge to mine stone, tease the crew, and make sure nobody goes hungry.",
+  "expression": "Warm, teasing confidence with a knowing, caretaking smile.",
+  "height_cm": 176,
+  "faces": {
+   "neutral": "Heavy-lidded amber eyes, a tilted head, and a patient half-smile that hints at a teasing remark.",
+   "happy": "A warm, crinkle-eyed smile, as if the whole crew has finally eaten well.",
+   "serious": "One amber eye narrowed in a steady, sharp-eyed squint; lips pressed, attention fixed.",
+   "shocked": "A deadpan blink, amber eyes gone to dots, and a short, disbelieving line of a mouth."
+  },
+  "poses": {
+   "splash": "Striding left to right, feet crossing in motion; one hand grips the pickaxe upright at her side, the other waves teasingly, face turned warmly to the viewer.",
+   "idle": "Facing right with feet apart, one hand resting atop the pickaxe planted upright beside her right boot, the other hooked in her belt; she gives a friendly, knowing look.",
+   "windup": "Side-on facing right, feet apart and knees flexed, both hands draw the pickaxe across her body toward the opposite hip; eyes sharpen with playful focus.",
+   "attack": "On a bent front leg, she sweeps the pickaxe level to the right at full reach, both hands gripping the handle; the bright arc ends inside the box, jaw set.",
+   "hurt": "Pushed onto her rear foot, she braces the pickaxe upright before her with both hands, wincing; sleeves, vest, and trouser legs below the knees tear, while shirt and apron-skirt stay whole.",
+   "victory": "Feet apart, she wipes the pickaxe clean with a cloth in one hand while the other steadies its handle; she gives a sidelong, warm-eyed smile.",
+   "serious": "Feet planted apart, she raises one palm toward the right to halt someone, holding the pickaxe low in her other hand; her jaw is firm, eyes alert.",
+   "leisure": "Seated with legs folded to one side, she cradles one covered bowl in both hands, the pickaxe leaning upright against her body; she smiles as if saving supper for someone.",
+   "rest": {
+    "pose": "Sitting with legs folded to one side, she holds one small cup in both hands at her chest; the pickaxe leans upright against her body, her face relaxed.",
+    "a": "She takes a small sip, eyes closed.",
+    "b": "She lowers the cup with a contented sigh."
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "Kneeling on one knee beside a small rock, she grips the pickaxe in both hands, poised to mine; her eyes are intent and her posture steady.",
+    "a": "Pickaxe raised over the rock.",
+    "b": "Pickaxe strikes rock; one chip breaks free."
+   }
+  },
+  "_kit": [
+   "pickaxe"
+  ]
+ },
+ "check": {
+  "errors_first": [],
+  "warnings": [],
+  "by_slot": {},
+  "fallback": [],
+  "errors_after": [],
+  "warnings_after": [],
+  "slots_total": 14,
+  "slots_passed_first": 14
+ },
+ "spec_drawn": {
+  "_sheet": {
+   "body": "curvy",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "forge-matron: A gregarious former armorsmith who left the forge to mine stone, tease the crew, and make sure nobody goes hungry."
+  },
+  "name": "Orc stonebreaker miner",
+  "race": "orc",
+  "gender": "woman",
+  "skill": "Mining",
+  "furry": false,
+  "body": "A grown adult orc woman, 176 cm tall, with a confident curvy hourglass build, strong shoulders, and the sturdy arms of a working miner.",
+  "face": "Deep moss-green skin, a thick black braid threaded with copper, and keen amber eyes beneath expressive brows; a broad nose and small lower tusks give her grin a teasing warmth.",
+  "details": "A tiny hammer-shaped copper earring; pale old forge-burn marks on one forearm.",
+  "clothes": "A woad-blue, long-sleeved linen shirt under a fitted soot-brown leather vest, with a split leather apron-skirt over sturdy olive trousers; leather gauntlets, a copper-charm belt, and heavy work boots.",
+  "gear": "a pickaxe and a small pay ledger on her belt",
+  "colors": [
+   [
+    "steppe blue",
+    "#2f5a9a"
+   ],
+   [
+    "verdigris copper",
+    "#548c78"
+   ],
+   [
+    "pumpkin orange",
+    "#e57a28"
+   ]
+  ],
+  "persona": "Teasing caretaker",
+  "personality": "gregarious, kind; A gregarious former armorsmith who left the forge to mine stone, tease the crew, and make sure nobody goes hungry.",
+  "expression": "Warm, teasing confidence with a knowing, caretaking smile.",
+  "height_cm": 176,
+  "faces": {
+   "neutral": "Heavy-lidded amber eyes, a tilted head, and a patient half-smile that hints at a teasing remark.",
+   "happy": "A warm, crinkle-eyed smile, as if the whole crew has finally eaten well.",
+   "serious": "One amber eye narrowed in a steady, sharp-eyed squint; lips pressed, attention fixed.",
+   "shocked": "A deadpan blink, amber eyes gone to dots, and a short, disbelieving line of a mouth."
+  },
+  "poses": {
+   "splash": "Striding left to right, feet crossing in motion; one hand grips the pickaxe upright at her side, the other waves teasingly, face turned warmly to the viewer.",
+   "idle": "Facing right with feet apart, one hand resting atop the pickaxe planted upright beside her right boot, the other hooked in her belt; she gives a friendly, knowing look.",
+   "windup": "Side-on facing right, feet apart and knees flexed, both hands draw the pickaxe across her body toward the opposite hip; eyes sharpen with playful focus.",
+   "attack": "On a bent front leg, she sweeps the pickaxe level to the right at full reach, both hands gripping the handle; the bright arc ends inside the box, jaw set.",
+   "hurt": "Pushed onto her rear foot, she braces the pickaxe upright before her with both hands, wincing; sleeves, vest, and trouser legs below the knees tear, while shirt and apron-skirt stay whole.",
+   "victory": "Feet apart, she wipes the pickaxe clean with a cloth in one hand while the other steadies its handle; she gives a sidelong, warm-eyed smile.",
+   "serious": "Feet planted apart, she raises one palm toward the right to halt someone, holding the pickaxe low in her other hand; her jaw is firm, eyes alert.",
+   "leisure": "Seated with legs folded to one side, she cradles one covered bowl in both hands, the pickaxe leaning upright against her body; she smiles as if saving supper for someone.",
+   "rest": {
+    "pose": "Sitting with legs folded to one side, she holds one small cup in both hands at her chest; the pickaxe leans upright against her body, her face relaxed.",
+    "a": "She takes a small sip, eyes closed.",
+    "b": "She lowers the cup with a contented sigh."
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "Kneeling on one knee beside a small rock, she grips the pickaxe in both hands, poised to mine; her eyes are intent and her posture steady.",
+    "a": "Pickaxe raised over the rock.",
+    "b": "Pickaxe strikes rock; one chip breaks free."
+   }
+  },
+  "_kit": [
+   "pickaxe"
+  ]
+ },
+ "cut": {
+  "report": []
+ },
+ "scale": {
+  "height_cm": 176,
+  "template_line_px": 100.2,
+  "skull_top_read_px": 50,
+  "idle_stand_px": 51.2,
+  "kept": true,
+  "why": "read agrees with its coarse read and the line",
+  "read_vs_line_cm": 22.0,
+  "ground_px": 501,
+  "skull_used_px": 50,
+  "scale": 0.8887,
+  "read_usd": 0.002171,
+  "read_seconds": 29.9
+ },
+ "split_check": {
+  "splash": {
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "transparent": 0.64,
+   "size": [
+    850,
+    1521
+   ]
+  },
+  "faces": {
+   "face": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     19,
+     4,
+     514,
+     497
+    ]
+   },
+   "face-happy": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     546,
+     6,
+     1016,
+     497
+    ]
+   },
+   "face-serious": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.003,
+    "box": [
+     10,
+     506,
+     517,
+     1010
+    ]
+   },
+   "face-shocked": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     539,
+     510,
+     1017,
+     1010
+    ]
+   }
+  },
+  "pass": true
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "merc": "nozomi",
+ "seed": "e0429:nozomi",
+ "temperaments": [
+  "Menacing",
+  "Resigned"
+ ],
+ "kit": "gun",
+ "dealt": {
+  "body": "curvy",
+  "height_cm": 163,
+  "bulge": null,
+  "furry": null,
+  "work": "Intimidation"
+ },
+ "suggest": {
+  "look": [
+   {
+    "family": "schemer",
+    "twist": "caravan-master who runs ginseng south and spices north, and has bribed both sides of every war in between",
+    "from": "Korean caravan-master"
+   },
+   {
+    "family": "genki",
+    "twist": "opera-troupe acrobat who somersaults over the shield wall and lands every time in the same flourish",
+    "from": "Chinese red-tassel spear acrobat"
+   },
+   {
+    "family": "kuudere",
+    "twist": "castle-wall gunner who lays a gun longer than she is tall in its forked rest and drops a rider at five hundred paces without a word",
+    "from": "Japanese castle-wall gunner"
+   },
+   {
+    "family": "stoic warrior",
+    "twist": "ridge ascetic who has lived nine winters on the high ridges and still stands under a frozen waterfall every dawn",
+    "from": "Japanese yamabushi ridge-walker"
+   }
+  ],
+  "clothes": [
+   {
+    "family": "skintight",
+    "subtype": "white quilted jacket and leggings under a bearskin mantle",
+    "line": "a fitted sleeveless white quilted jacket shaped to her waist and full bust, falling to mid-thigh over close white quilted leggings, a heavy brown bearskin mantle hanging at her back from a cord at the throat, a white sash hung with six purple wool pompoms down the front, a small black cap tied on her brow, straw snow boots",
+    "dress": "northern"
+   },
+   {
+    "family": "skimpy",
+    "subtype": "silk bra top and wrap shorts",
+    "line": "a red brocade bra top with copper frog buttons, a bare toned midriff, short black silk wrap shorts with a long red sash, a long white bandage wound round her right arm, a gold-embroidered guard on her left forearm, black cloth shoes",
+    "dress": "eastern"
+   },
+   {
+    "family": "military",
+    "subtype": "officer's coat and belted over-vest",
+    "line": "a fitted crimson officer's coat with dark-blue sleeves and a high collar, a black sleeveless over-vest cinched with a wide blue sash, fitted dark trousers, black boots",
+    "dress": "eastern"
+   },
+   {
+    "family": "skintight",
+    "subtype": "sleeveless ninja bodysuit and short kimono",
+    "line": "a skin-tight sleeveless charcoal ninja bodysuit with snug legs to mid-thigh, a short violet kimono jacket tied over it with a red obi and cut high on the thighs, black thigh wraps, a long violet scarf, split-toe tabi",
+    "dress": "eastern"
+   }
+  ],
+  "colours": [
+   {
+    "name": "cord cream",
+    "hex": "#d8c8a0"
+   },
+   {
+    "name": "herb violet",
+    "hex": "#8a4fbf"
+   },
+   {
+    "name": "qipao black",
+    "hex": "#0d0b0e"
+   },
+   {
+    "name": "thread red",
+    "hex": "#f70028"
+   },
+   {
+    "name": "opera sky",
+    "hex": "#5fa7e0"
+   },
+   {
+    "name": "beacon flame",
+    "hex": "#f08a24"
+   },
+   {
+    "name": "brigandine red",
+    "hex": "#8f2231"
+   },
+   {
+    "name": "imugi jade",
+    "hex": "#0f6a5a"
+   },
+   {
+    "name": "electric yellow",
+    "hex": "#f2e04a"
+   }
+  ],
+  "gear": [
+   {
+    "line": "a long rifled musket with a brass-bound stock and a slim bayonet",
+    "from": "Elf rifle sharpshooter"
+   },
+   {
+    "line": "a long wheel-lock musket and a pistol tucked in her sash",
+    "from": "Dragonkin musketeer captain"
+   },
+   {
+    "line": "a brass-mouthed blunderbuss",
+    "from": "Orc blunderbuss quartermaster"
+   },
+   {
+    "line": "a very long jezail musket with a curved stock inlaid with brass",
+    "from": "Desert jezail sniper"
+   }
+  ]
+ },
+ "poses": {
+  "splash": [
+   {
+    "id": "aimed-up-the-diagonal",
+    "name": "full draw aimed up the diagonal",
+    "line": "front foot planted, back heel up, the body arched back, the bow or gun aimed steeply up the diagonal, the face turned to the viewer"
+   },
+   {
+    "id": "arms-folded-tall",
+    "name": "arms folded high, looking down",
+    "line": "weight on one leg, arms folded high, the weapon upright in the crook of one arm, chin lifted, a stare down at the viewer"
+   },
+   {
+    "id": "strut-across",
+    "name": "striding across, face to the viewer",
+    "line": "mid-stride from left to right, the weapon carried upright at the side, the free arm and the clothes swinging, the face turned to the viewer"
+   }
+  ],
+  "idle": [
+   {
+    "id": "bored-slouch",
+    "name": "slouched, thumb hooked in the belt",
+    "line": "slouched on one leg, shoulders loose, the weapon hanging from one hand along the thigh, the other thumb in the belt, a bored squint right"
+   },
+   {
+    "id": "ranged-low-carry",
+    "name": "side-on, ranged weapon held low",
+    "line": "side-on, feet apart, the ranged weapon hanging low at the side in one hand, the other on the quiver or pouch at the hip"
+   },
+   {
+    "id": "upright-at-side",
+    "name": "weapon upright at the side",
+    "line": "feet apart, the weapon held upright at the right side by the grip, the free hand loose at the hip, a level look to the right"
+   }
+  ],
+  "windup": [
+   {
+    "id": "kneel-and-raise",
+    "name": "dropped to one knee, gun coming up",
+    "line": "dropped onto the right knee, the crossbow or long gun brought up toward the shoulder in both hands, the muzzle still angled down, one eye narrowing"
+   },
+   {
+    "id": "short-pulled-in",
+    "name": "short weapon pulled in by the chest",
+    "line": "side stance, feet apart, the short gun or small throwing weapon pulled in close by the chest, angled right, the free hand on the belt"
+   },
+   {
+    "id": "brought-to-the-cheek",
+    "name": "lifted from the hip to the cheek",
+    "line": "feet braced apart, side-on, the crossbow or long gun lifted from the hip toward the cheek in both hands, muzzle still angled down-right, eyes narrowed"
+   }
+  ],
+  "attack": [
+   {
+    "id": "kneeling-shot",
+    "name": "kneeling on one knee, aimed level",
+    "line": "kneeling on one knee on the left, the crossbow or long gun shouldered and aimed level to the right, the shot streaking to inside the box"
+   },
+   {
+    "id": "gun-blast",
+    "name": "fired with flash and smoke",
+    "line": "braced on the left with the feet wide, the gun fired level to the right, a muzzle flash and a smoke plume ending inside the box"
+   },
+   {
+    "id": "level-shot",
+    "name": "side-on, shot loosed level",
+    "line": "side-on on the left, feet planted, the ranged weapon loosed level to the right, one shot streaking out and ending inside the box, one eye narrowed"
+   }
+  ],
+  "hurt": [
+   {
+    "id": "forearm-over-face",
+    "name": "forearm thrown up before the face",
+    "line": "rocked onto one heel, a forearm up before the face, the weapon low, a hiss; his top rips open on the chest, her cloak tears"
+   },
+   {
+    "id": "laughing-through-it",
+    "name": "rocked back but laughing",
+    "line": "rocked back onto one heel but laughing, chin up, the weapon held loose; his top torn open on the chest, her legwear torn below the knee"
+   },
+   {
+    "id": "cold-wince",
+    "name": "jolted back, guard kept, a flat wince",
+    "line": "jolted back onto one heel, the weapon kept in guard before the chest, a flat wince; his top splits open, her cloak and sleeve tear"
+   }
+  ],
+  "victory": [
+   {
+    "id": "gloves-pulled-tight",
+    "name": "gloves pulled tight, a cruel smile",
+    "line": "heels together, pulling one glove tight finger by finger at chest height, the weapon at the hip, eyes half-lidded, a sweet cruel smile"
+   },
+   {
+    "id": "coin-flick",
+    "name": "coin flicked up from the thumb",
+    "line": "feet apart, a coin or small prize flicked up from the thumb at chest height, eyes following it, the weapon under the arm, a sly grin"
+   },
+   {
+    "id": "grudging-nod",
+    "name": "arms folded, one grudging nod",
+    "line": "feet apart, arms folded with the weapon leaning upright against the shoulder, eyes closed, a single grudging nod"
+   }
+  ],
+  "serious": [
+   {
+    "id": "knuckle-crack",
+    "name": "head lowered, knuckles cracking",
+    "line": "feet planted wide, head lowered, slowly cracking the knuckles or flexing the claws at chest height, the weapon slung on the back, a low growl right"
+   },
+   {
+    "id": "slow-reload",
+    "name": "slowly loading the next shot",
+    "line": "feet apart, the weapon held upright before the chest, one bolt, arrow or charge slid slowly into it, a flat focused stare to the right"
+   },
+   {
+    "id": "arms-folded-stare",
+    "name": "arms folded, cold stare",
+    "line": "feet apart, arms folded, the weapon slung on the back or the companion at the boots, chin down, a cold stare to the right"
+   }
+  ],
+  "leisure": [
+   {
+    "id": "tankard-toast",
+    "name": "a toast with one tankard",
+    "line": "Standing, feet apart, one tankard raised to head height in a toast, foam slopping, the other fist on the hip, the weapon slung on the back."
+   },
+   {
+    "id": "hand-mirror",
+    "name": "admiring oneself in a hand mirror",
+    "line": "Standing, one hip out, one small hand mirror held at face height, the other hand fixing a lock of hair, the weapon slung on the back."
+   },
+   {
+    "id": "book-held-open",
+    "name": "reading one small book",
+    "line": "Standing, ankles crossed, one small book held open in one hand at chest height, the weapon leaning upright against the shoulder, a faint absorbed smile."
+   }
+  ],
+  "rest": [
+   {
+    "id": "chin-in-hand-yawn",
+    "name": "chin in the hand, a big yawn",
+    "line": "Sitting cross-legged, an elbow on the knee and the chin in the hand, the weapon leaning upright against the shoulder. A: a huge yawn / B: the mouth shut, eyes half-lidded"
+   },
+   {
+    "id": "knee-up-roast-leg",
+    "name": "tearing into a roast leg",
+    "line": "Sitting with one knee up, one roast leg of meat in one fist, the forearm on the knee, the weapon leaning upright against the shoulder. A: tearing off a big bite / B: chewing, a rumbling satisfied grin"
+   },
+   {
+    "id": "arms-folded-on-the-planted-weapon",
+    "name": "arms folded on the planted weapon",
+    "line": "Standing, ankles crossed, both forearms folded on top of the weapon planted upright before the body, the cheek on the arms. A: eyes closed, a slow breath / B: a sleepy blink, the cheek shifted"
+   }
+  ],
+  "work": [
+   {
+    "id": "chain-through-the-fist",
+    "name": "drawing a chain through the fist",
+    "line": "Standing, feet apart, one heavy chain drawn slowly through one fist, the weapon slung on the back, staring to the right. A: the chain gripped at chest height / B: the chain drawn down through the fist, rattling"
+   },
+   {
+    "id": "key-ring-rattle",
+    "name": "rattling a ring of keys",
+    "line": "Standing, feet apart, one big iron ring of keys rattled at chest height, the weapon tucked under the arm, a flat stare to the right. A: the key ring lifted / B: the key ring shaken, keys swinging"
+   },
+   {
+    "id": "fist-into-palm",
+    "name": "a fist smacked into the palm",
+    "line": "Feet planted wide, the weapon slung on the back, smacking one fist into the open palm, glaring to the right. A: the fist drawn back at the chest / B: the fist smacked into the palm"
+   }
+  ],
+  "face-neutral": [
+   {
+    "id": "tired-flat",
+    "name": "tired, unbothered eyes",
+    "line": "half-lidded, tired eyes and a flat, unbothered mouth"
+   },
+   {
+    "id": "thin-cruel-smile",
+    "name": "a thin, cruel little smile",
+    "line": "a thin, cruel little smile, the eyes narrowed and amused"
+   },
+   {
+    "id": "level-stare",
+    "name": "a calm, level stare",
+    "line": "a calm, level gaze, the mouth a quiet, straight line"
+   }
+  ],
+  "face-happy": [
+   {
+    "id": "lazy-grin",
+    "name": "a lazy, pleased grin",
+    "line": "a lazy, easy grin, the eyes half-lidded and pleased"
+   },
+   {
+    "id": "wild-grin",
+    "name": "a wild, toothy grin",
+    "line": "a wild toothy grin, the eyes blazing with glee"
+   },
+   {
+    "id": "big-laugh",
+    "name": "a big open-mouthed laugh",
+    "line": "a big open-mouthed laugh, the eyes squeezed shut, the head tipped back"
+   }
+  ],
+  "face-serious": [
+   {
+    "id": "bared-snarl",
+    "name": "a bared-teeth snarl",
+    "line": "a bared-teeth snarl, the eyes burning, the brows slammed down"
+   },
+   {
+    "id": "lids-lifted",
+    "name": "the heavy lids lifted for once",
+    "line": "the heavy lids lifted for once, the eyes sharp, the jaw set"
+   },
+   {
+    "id": "unbreakable-calm",
+    "name": "a calm, unbreakable stare",
+    "line": "a calm, unbreakable stare, the eyes fixed and perfectly still"
+   }
+  ],
+  "face-shocked": [
+   {
+    "id": "drained-pale",
+    "name": "drained pale and frozen",
+    "line": "the face drained pale, blue shadow lines down the brow, the eyes wide and frozen"
+   },
+   {
+    "id": "dot-eyes-jaw-drop",
+    "name": "dot eyes, the jaw dropped",
+    "line": "tiny dot eyes, the jaw dropped long and slack, shock lines beside the head"
+   },
+   {
+    "id": "nervous-grin",
+    "name": "a nervous, gritted grin",
+    "line": "gritted teeth in a nervous grin, a sweat drop, the eyes darting aside"
+   }
+  ]
+ }
+}

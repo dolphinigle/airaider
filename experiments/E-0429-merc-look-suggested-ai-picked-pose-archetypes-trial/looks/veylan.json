@@ -1,0 +1,331 @@
+{
+ "merc": "veylan",
+ "look": {
+  "look": {
+   "value": "gentle greenhand: kind-hearted former botanist who tends camp plants and weather, then greets danger with a devoted admirer\u2019s confidence",
+   "source": "own"
+  },
+  "clothes": {
+   "value": "A fitted spirit-green short-sleeved smith\u2019s shirt, snug over his chest and ending above his round furry belly; tan leather wrist wraps, a plain broad belt with nothing hanging from it, fitted dark-brown trousers, and sturdy saffron-laced boots, with a tail opening.",
+   "source": "own"
+  },
+  "gear": {
+   "value": "No carried weapon; his scarred wolf claws, fangs, and strong wolf tail.",
+   "source": "own"
+  },
+  "colours": [
+   {
+    "name": "spirit green",
+    "hex": "#5ad0a0",
+    "source": 3
+   },
+   {
+    "name": "tan leather",
+    "hex": "#b08354",
+    "source": 6
+   },
+   {
+    "name": "saffron",
+    "hex": "#f4b400",
+    "source": 2
+   }
+  ]
+ },
+ "pose_sources": {
+  "splash": {
+   "from": 1,
+   "archetype": "striding across, face to the viewer"
+  },
+  "idle": {
+   "from": 3,
+   "archetype": "weapon upright at the side"
+  },
+  "windup": {
+   "from": 2,
+   "archetype": "low crouch, claws drawn back"
+  },
+  "attack": {
+   "from": 2,
+   "archetype": "low pounce, claws raking"
+  },
+  "hurt": {
+   "from": 1,
+   "archetype": "forearm thrown up before the face"
+  },
+  "victory": {
+   "from": 2,
+   "archetype": "blown kiss and a wink"
+  },
+  "serious": {
+   "from": 1,
+   "archetype": "palm raised to halt, jaw set"
+  },
+  "leisure": {
+   "from": "own",
+   "archetype": "own"
+  },
+  "rest": {
+   "from": 2,
+   "archetype": "standing, hands on the lower back"
+  },
+  "work": {
+   "from": 3,
+   "archetype": "pumping a small hand bellows"
+  },
+  "face-neutral": {
+   "from": 2,
+   "archetype": "a warm, kind smile"
+  },
+  "face-happy": {
+   "from": 2,
+   "archetype": "a warm, crinkle-eyed smile"
+  },
+  "face-serious": {
+   "from": 3,
+   "archetype": "a steady, aiming squint"
+  },
+  "face-shocked": {
+   "from": 1,
+   "archetype": "a frozen smile, one eye twitching"
+  }
+ },
+ "bulge_anchored": true,
+ "spec": {
+  "_sheet": {
+   "body": "musclegut",
+   "bulge": "large",
+   "body_hair": "no",
+   "look_family": "gentle greenhand: kind-hearted former botanist who tends camp plants and weather, then greets danger with a devoted admirer\u2019s confidence"
+  },
+  "name": "Wolfkin natural clawfighter",
+  "race": "wolfkin",
+  "gender": "man",
+  "skill": "Natural weapons",
+  "furry": true,
+  "body": "Adult 189 cm wolfkin, massively muscled with a broad chest, thick limbs, and a prominent round belly; dense fur covers his body, tail full.",
+  "face": "Thick charcoal-grey fur frames a long wolf muzzle, cream throat ruff and dark nose leather; amber eyes, expressive brows, one small fang, and a tidy russet forelock soften his broad face.",
+  "details": "A tiny brass leaf pin; one pale nick through his left ear.",
+  "clothes": "A fitted spirit-green short-sleeved smith\u2019s shirt, snug over his chest and ending above his round furry belly; tan leather wrist wraps, a plain broad belt with nothing hanging from it, fitted dark-brown trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape,, and sturdy saffron-laced boots, with a tail opening.",
+  "gear": "No carried weapon; his scarred wolf claws, fangs, and strong wolf tail.",
+  "colors": [
+   [
+    "spirit green",
+    "#5ad0a0"
+   ],
+   [
+    "tan leather",
+    "#b08354"
+   ],
+   [
+    "saffron",
+    "#f4b400"
+   ]
+  ],
+  "persona": "Gentle admirer",
+  "personality": "kind, lustful, zealous; kind-hearted former botanist who tends camp plants and weather, then greets danger with a devoted admirer\u2019s confidence",
+  "expression": "Warm, confident grin with an inviting glint.",
+  "height_cm": 189,
+  "faces": {
+   "neutral": "A soft, warm smile, amber eyes kind and relaxed beneath easy brows.",
+   "happy": "Warm, crinkle-eyed smile, muzzle lifted with affectionate delight and one small fang showing.",
+   "serious": "A steady, focused squint, brows drawn down and lips pressed in resolve.",
+   "shocked": "Polite smile frozen in place, one amber eye twitching as sweat slides down."
+  },
+  "poses": {
+   "splash": "Striding left to right, left foot forward, right trailing, right hand swept back, left scarred wolf claws flexed ahead; chest twists, face turned to viewer, warmly confident.",
+   "idle": "Feet apart, weight settled on one hip; right scarred claws hang upright at his side, left hand rests loosely at his hip, smiling toward the right.",
+   "windup": "Crouched low, left foot planted forward and right leg braced behind, both scarred-clawed hands drawn back across his chest, eyes narrowed toward the right.",
+   "attack": "Left foot launches as the right leg stretches behind; both scarred wolf claws rake forward at full reach, carving short trails right, his eyes fierce and muzzle snarling.",
+   "hurt": "Right-side blow rocks him onto one heel; one forearm shields his face, other scarred claws hang low. Top bursts open on chest, exposing fur; sleeves and trouser legs tear, lower garment whole.",
+   "victory": "Feet crossed, hip cocked; right fingertips blow a kiss, left scarred wolf claws curl bared at his side, one eye winking in a pleased, affectionate grin.",
+   "serious": "Feet apart facing right, right palm raised to halt with scarred claws spread, left hand low and flexed; jaw set, eyes intent.",
+   "leisure": "Standing with feet apart beside one potted herb, right hand cups its pot, left scarred claws delicately loosen soil; he smiles fondly at the leaves.",
+   "rest": {
+    "pose": "Standing feet apart, both scarred-clawed hands brace his lower back, chest lifted, eyes gently closed in a relieved, contented expression.",
+    "a": "Leaning back with a groan",
+    "b": "Upright again, sighing contentedly"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "Kneeling on one knee, right hand grips one hand bellows, left steadies its handle, scarred wolf claws carefully curled clear; cheeks flushed, focused gaze on the forge.",
+    "a": "Bellows handles drawn open beside forge",
+    "b": "Bellows squeezed, puffing air into forge"
+   }
+  },
+  "_kit": []
+ },
+ "check": {
+  "errors_first": [],
+  "warnings": [],
+  "by_slot": {},
+  "fallback": [],
+  "errors_after": [],
+  "warnings_after": [],
+  "slots_total": 14,
+  "slots_passed_first": 14
+ },
+ "spec_drawn": {
+  "_sheet": {
+   "body": "musclegut",
+   "bulge": "large",
+   "body_hair": "no",
+   "look_family": "gentle greenhand: kind-hearted former botanist who tends camp plants and weather, then greets danger with a devoted admirer\u2019s confidence"
+  },
+  "name": "Wolfkin natural clawfighter",
+  "race": "wolfkin",
+  "gender": "man",
+  "skill": "Natural weapons",
+  "furry": true,
+  "body": "Adult 189 cm wolfkin, massively muscled with a broad chest, thick limbs, and a prominent round belly; dense fur covers his body, tail full.",
+  "face": "Thick charcoal-grey fur frames a long wolf muzzle, cream throat ruff and dark nose leather; amber eyes, expressive brows, one small fang, and a tidy russet forelock soften his broad face.",
+  "details": "A tiny brass leaf pin; one pale nick through his left ear.",
+  "clothes": "A fitted spirit-green short-sleeved smith\u2019s shirt, snug over his chest and ending above his round furry belly; tan leather wrist wraps, a plain broad belt with nothing hanging from it, fitted dark-brown trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape,, and sturdy saffron-laced boots, with a tail opening.",
+  "gear": "No carried weapon; his scarred wolf claws, fangs, and strong wolf tail.",
+  "colors": [
+   [
+    "spirit green",
+    "#5ad0a0"
+   ],
+   [
+    "tan leather",
+    "#b08354"
+   ],
+   [
+    "saffron",
+    "#f4b400"
+   ]
+  ],
+  "persona": "Gentle admirer",
+  "personality": "kind, lustful, zealous; kind-hearted former botanist who tends camp plants and weather, then greets danger with a devoted admirer\u2019s confidence",
+  "expression": "Warm, confident grin with an inviting glint.",
+  "height_cm": 189,
+  "faces": {
+   "neutral": "A soft, warm smile, amber eyes kind and relaxed beneath easy brows.",
+   "happy": "Warm, crinkle-eyed smile, muzzle lifted with affectionate delight and one small fang showing.",
+   "serious": "A steady, focused squint, brows drawn down and lips pressed in resolve.",
+   "shocked": "Polite smile frozen in place, one amber eye twitching as sweat slides down."
+  },
+  "poses": {
+   "splash": "Striding left to right, left foot forward, right trailing, right hand swept back, left scarred wolf claws flexed ahead; chest twists, face turned to viewer, warmly confident.",
+   "idle": "Feet apart, weight settled on one hip; right scarred claws hang upright at his side, left hand rests loosely at his hip, smiling toward the right.",
+   "windup": "Crouched low, left foot planted forward and right leg braced behind, both scarred-clawed hands drawn back across his chest, eyes narrowed toward the right.",
+   "attack": "Left foot launches as the right leg stretches behind; both scarred wolf claws rake forward at full reach, carving short trails right, his eyes fierce and muzzle snarling.",
+   "hurt": "Right-side blow rocks him onto one heel; one forearm shields his face, other scarred claws hang low. Top bursts open on chest, exposing fur; sleeves and trouser legs tear, lower garment whole.",
+   "victory": "Feet crossed, hip cocked; right fingertips blow a kiss, left scarred wolf claws curl bared at his side, one eye winking in a pleased, affectionate grin.",
+   "serious": "Feet apart facing right, right palm raised to halt with scarred claws spread, left hand low and flexed; jaw set, eyes intent.",
+   "leisure": "Standing with feet apart beside one potted herb, right hand cups its pot, left scarred claws delicately loosen soil; he smiles fondly at the leaves.",
+   "rest": {
+    "pose": "Standing feet apart, both scarred-clawed hands brace his lower back, chest lifted, eyes gently closed in a relieved, contented expression.",
+    "a": "Leaning back with a groan",
+    "b": "Upright again, sighing contentedly"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "Kneeling on one knee, right hand grips one hand bellows, left steadies its handle, scarred wolf claws carefully curled clear; cheeks flushed, focused gaze on the forge.",
+    "a": "Bellows handles drawn open beside forge",
+    "b": "Bellows squeezed, puffing air into forge"
+   }
+  },
+  "_kit": []
+ },
+ "cut": {
+  "report": []
+ },
+ "scale": {
+  "height_cm": 189,
+  "template_line_px": 70.6,
+  "skull_top_read_px": 150,
+  "idle_stand_px": 61.4,
+  "kept": false,
+  "why": "more than 30 cm off the line",
+  "read_vs_line_cm": -34.9,
+  "ground_px": 502,
+  "skull_used_px": 70.6,
+  "scale": 0.9977,
+  "read_usd": 0.001936,
+  "read_seconds": 26.4
+ },
+ "split_check": {
+  "splash": {
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "transparent": 0.55,
+   "size": [
+    960,
+    1500
+   ]
+  },
+  "faces": {
+   "face": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     8,
+     7,
+     509,
+     499
+    ]
+   },
+   "face-happy": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     522,
+     3,
+     1019,
+     499
+    ]
+   },
+   "face-serious": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.001,
+    "box": [
+     9,
+     505,
+     510,
+     1007
+    ]
+   },
+   "face-shocked": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     518,
+     506,
+     1019,
+     1007
+    ]
+   }
+  },
+  "pass": true
+ }
+}

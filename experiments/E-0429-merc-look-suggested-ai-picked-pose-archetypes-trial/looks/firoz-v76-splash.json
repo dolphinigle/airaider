@@ -1,0 +1,150 @@
+{
+ "v76_splash": {
+  "source": "raw/sep/firoz-v76.png",
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent_pct": 55.4,
+  "lines": {
+   "vertical": {
+    "px": [
+     751,
+     755
+    ],
+    "width": 5,
+    "from_y": 0,
+    "to_y": 1023,
+    "last_y": 1023,
+    "asked_x": 768
+   },
+   "horizontal_in_faces_column": [],
+   "border_cyan_pct": {
+    "top": 0.5,
+    "bottom": 0.5,
+    "left": 0.0,
+    "right": 0.0
+   }
+  },
+  "splash": {
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "margins_px": {
+    "top": 16,
+    "bottom": 30,
+    "left": 12,
+    "right_to_separator": 13
+   },
+   "file": "out/firoz-v76-splash.webp"
+  },
+  "faces_split": {
+   "how": "empty-row gaps",
+   "bands": [
+    [
+     13,
+     254
+    ],
+    [
+     266,
+     490
+    ],
+    [
+     505,
+     736
+    ],
+    [
+     749,
+     995
+    ]
+   ],
+   "gaps_px": [
+    11,
+    14,
+    12
+   ]
+  },
+  "faces": {
+   "face": {
+    "box_w_h": [
+     242,
+     242
+    ],
+    "squareness_w_over_h": 1.0,
+    "edges_px": {
+     "top": 0,
+     "right": 0,
+     "separator": 0,
+     "bottom": 0
+    },
+    "pass": true,
+    "rows": [
+     13,
+     254
+    ]
+   },
+   "face-happy": {
+    "box_w_h": [
+     244,
+     225
+    ],
+    "squareness_w_over_h": 1.084,
+    "edges_px": {
+     "top": 0,
+     "right": 0,
+     "separator": 0,
+     "bottom": 0
+    },
+    "pass": true,
+    "rows": [
+     266,
+     490
+    ]
+   },
+   "face-serious": {
+    "box_w_h": [
+     227,
+     232
+    ],
+    "squareness_w_over_h": 0.978,
+    "edges_px": {
+     "top": 0,
+     "right": 0,
+     "separator": 0,
+     "bottom": 0
+    },
+    "pass": true,
+    "rows": [
+     505,
+     736
+    ]
+   },
+   "face-shocked": {
+    "box_w_h": [
+     237,
+     247
+    ],
+    "squareness_w_over_h": 0.96,
+    "edges_px": {
+     "top": 0,
+     "right": 0,
+     "separator": 0,
+     "bottom": 0
+    },
+    "pass": true,
+    "rows": [
+     749,
+     995
+    ]
+   }
+  },
+  "faces_file": "out/firoz-v76-faces.webp",
+  "raw_file": "out/raw/firoz-v76-raw.webp",
+  "faces_clear": 4,
+  "pass": true
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "firoz": {
+  "_sheet": {
+   "body": "lean",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "showboat: scarred ex-whaler charts spirit tides by brass stars, saving his strength for a dazzling song-and-sorcery act."
+  },
+  "name": "Persian spirit showman",
+  "race": "southerner",
+  "gender": "man",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "Adult human man, 177 cm, lean and wiry with modest strength, warm olive-brown skin, whaler's shoulders held with deliberate theatrical ease.",
+  "face": "a Persian face: warm olive-brown skin, dark wavy shoulder-length hair, deep brown eyes, a handsome hooked nose, and a pale scar cutting through one brow.",
+  "details": "A second small scar crosses his jaw; one brass hoop earring.",
+  "clothes": "A loose cream linen shirt with rolled sleeves under a fitted sea-green, brass-buttoned whaler's vest, a turquoise sash, narrow ochre piping, dark fitted trousers, and worn buckled ankle boots.",
+  "gear": "An old brass astrolabe whose spinning rings loose pale spirit-tides in ranged, wavering bursts.",
+  "colors": [
+   [
+    "sash turquoise",
+    "#30c0b8"
+   ],
+   [
+    "smock white",
+    "#f4f4ee"
+   ],
+   [
+    "ochre",
+    "#c8842a"
+   ]
+  ],
+  "persona": "Proud showboat",
+  "personality": "lazy, lustful, proud; scarred ex-whaler charts spirit tides by brass stars, saving his strength for a dazzling song-and-sorcery act.",
+  "expression": "A smug showman's grin, daring the viewer to applaud.",
+  "height_cm": 177,
+  "faces": {
+   "neutral": "Chin high, a poised stage smirk suggests he expects the room's attention.",
+   "happy": "He laughs haughtily behind one hand, chin high and eyes shining with self-satisfaction.",
+   "serious": "Cold, narrowed eyes and a still mouth replace his usual showman's smile.",
+   "shocked": "His polite smile freezes, one eye twitching as a sweat drop slides down."
+  },
+  "poses": {
+   "splash": "Mid-spin on his right foot, left leg sweeping outward, right hand flings the old brass astrolabe wide, left hand flourishes; spectral rings flare, face turned to viewer, smug.",
+   "idle": "Feet apart, he holds the old brass astrolabe upright in his right hand, left hand on hip, chin tilted toward the right with a knowing smile.",
+   "windup": "Feet set apart, both hands draw the old brass astrolabe upright before his chest, pale spirit-light swelling at its tip, eyes narrowed to the right.",
+   "attack": "Standing at the left, feet apart, he grips the old brass astrolabe in both hands and thrusts it right; a level spirit-stream ends inside the box, focused stare.",
+   "hurt": "Blow from the right knocks him back onto one heel; right hand raises the old brass astrolabe, left to chest; top bursts, sleeves and trouser legs tear, lower garment whole; he winces.",
+   "victory": "Feet crossed, hip cocked, he holds the old brass astrolabe upright in his left hand and blows a kiss right with his right fingertips, winking.",
+   "serious": "Feet apart, he points the old brass astrolabe down toward the foe in his right hand, left hand behind his back, smile gone, cold stare right.",
+   "leisure": "Standing feet apart, weight on one leg, he lifts one pearlescent shell between right fingers, left hand on hip; old brass astrolabe slung on his back, admiring smirk.",
+   "rest": {
+    "pose": "Sitting cross-legged, ankles folded, he cradles one cup in both hands; old brass astrolabe leans upright against his shoulder, eyes closed in a weary, contented smile.",
+    "a": "A small sip, eyes closed.",
+    "b": "Cup lowered; a contented sigh."
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "Standing feet apart, he draws the bow across the fiddle with his right hand while fingering its neck with his left; old brass astrolabe slung on his back, pleased.",
+    "a": "Bow drawn down across fiddle.",
+    "b": "Bow pushed up across fiddle."
+   }
+  },
+  "_kit": [
+   "old brass astrolabe"
+  ]
+ }
+}

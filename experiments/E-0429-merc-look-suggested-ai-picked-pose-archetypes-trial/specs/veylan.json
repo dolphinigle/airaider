@@ -1,0 +1,66 @@
+{
+ "veylan": {
+  "_sheet": {
+   "body": "musclegut",
+   "bulge": "large",
+   "body_hair": "no",
+   "look_family": "gentle greenhand: kind-hearted former botanist who tends camp plants and weather, then greets danger with a devoted admirer\u2019s confidence"
+  },
+  "name": "Wolfkin natural clawfighter",
+  "race": "wolfkin",
+  "gender": "man",
+  "skill": "Natural weapons",
+  "furry": true,
+  "body": "Adult 189 cm wolfkin, massively muscled with a broad chest, thick limbs, and a prominent round belly; dense fur covers his body, tail full.",
+  "face": "Thick charcoal-grey fur frames a long wolf muzzle, cream throat ruff and dark nose leather; amber eyes, expressive brows, one small fang, and a tidy russet forelock soften his broad face.",
+  "details": "A tiny brass leaf pin; one pale nick through his left ear.",
+  "clothes": "A fitted spirit-green short-sleeved smith\u2019s shirt, snug over his chest and ending above his round furry belly; tan leather wrist wraps, a plain broad belt with nothing hanging from it, fitted dark-brown trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape,, and sturdy saffron-laced boots, with a tail opening.",
+  "gear": "No carried weapon; his scarred wolf claws, fangs, and strong wolf tail.",
+  "colors": [
+   [
+    "spirit green",
+    "#5ad0a0"
+   ],
+   [
+    "tan leather",
+    "#b08354"
+   ],
+   [
+    "saffron",
+    "#f4b400"
+   ]
+  ],
+  "persona": "Gentle admirer",
+  "personality": "kind, lustful, zealous; kind-hearted former botanist who tends camp plants and weather, then greets danger with a devoted admirer\u2019s confidence",
+  "expression": "Warm, confident grin with an inviting glint.",
+  "height_cm": 189,
+  "faces": {
+   "neutral": "A soft, warm smile, amber eyes kind and relaxed beneath easy brows.",
+   "happy": "Warm, crinkle-eyed smile, muzzle lifted with affectionate delight and one small fang showing.",
+   "serious": "A steady, focused squint, brows drawn down and lips pressed in resolve.",
+   "shocked": "Polite smile frozen in place, one amber eye twitching as sweat slides down."
+  },
+  "poses": {
+   "splash": "Striding left to right, left foot forward, right trailing, right hand swept back, left scarred wolf claws flexed ahead; chest twists, face turned to viewer, warmly confident.",
+   "idle": "Feet apart, weight settled on one hip; right scarred claws hang upright at his side, left hand rests loosely at his hip, smiling toward the right.",
+   "windup": "Crouched low, left foot planted forward and right leg braced behind, both scarred-clawed hands drawn back across his chest, eyes narrowed toward the right.",
+   "attack": "Left foot launches as the right leg stretches behind; both scarred wolf claws rake forward at full reach, carving short trails right, his eyes fierce and muzzle snarling.",
+   "hurt": "Right-side blow rocks him onto one heel; one forearm shields his face, other scarred claws hang low. Top bursts open on chest, exposing fur; sleeves and trouser legs tear, lower garment whole.",
+   "victory": "Feet crossed, hip cocked; right fingertips blow a kiss, left scarred wolf claws curl bared at his side, one eye winking in a pleased, affectionate grin.",
+   "serious": "Feet apart facing right, right palm raised to halt with scarred claws spread, left hand low and flexed; jaw set, eyes intent.",
+   "leisure": "Standing with feet apart beside one potted herb, right hand cups its pot, left scarred claws delicately loosen soil; he smiles fondly at the leaves.",
+   "rest": {
+    "pose": "Standing feet apart, both scarred-clawed hands brace his lower back, chest lifted, eyes gently closed in a relieved, contented expression.",
+    "a": "Leaning back with a groan",
+    "b": "Upright again, sighing contentedly"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "Kneeling on one knee, right hand grips one hand bellows, left steadies its handle, scarred wolf claws carefully curled clear; cheeks flushed, focused gaze on the forge.",
+    "a": "Bellows handles drawn open beside forge",
+    "b": "Bellows squeezed, puffing air into forge"
+   }
+  },
+  "_kit": []
+ }
+}

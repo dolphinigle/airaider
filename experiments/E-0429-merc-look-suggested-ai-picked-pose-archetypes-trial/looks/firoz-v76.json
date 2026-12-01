@@ -1,0 +1,424 @@
+{
+ "v76": {
+  "source": "raw/art/firoz-v76-sheet.png",
+  "size": [
+   1280,
+   1008
+  ],
+  "transparent_pct": 57.2,
+  "row_heights": [
+   350,
+   334,
+   310
+  ],
+  "lines": {
+   "horizontal": [
+    {
+     "template_px": [
+      332,
+      337
+     ],
+     "drawn_px": [
+      350,
+      356
+     ],
+     "from_x": 0,
+     "to_x": 1279
+    },
+    {
+     "template_px": [
+      670,
+      675
+     ],
+     "drawn_px": [
+      691,
+      697
+     ],
+     "from_x": 0,
+     "to_x": 1279
+    }
+   ],
+   "vertical": [
+    {
+     "template_px": [
+      250,
+      255
+     ],
+     "drawn_px": [
+      248,
+      253
+     ],
+     "from_y": 0,
+     "to_y": 1007
+    },
+    {
+     "template_px": [
+      508,
+      513
+     ],
+     "drawn_px": [
+      506,
+      512
+     ],
+     "from_y": 0,
+     "to_y": 1007
+    },
+    {
+     "template_px": [
+      764,
+      769
+     ],
+     "drawn_px": [
+      767,
+      773
+     ],
+     "from_y": 0,
+     "to_y": 1007
+    },
+    {
+     "template_px": [
+      1022,
+      1027
+     ],
+     "drawn_px": [
+      1027,
+      1032
+     ],
+     "from_y": 0,
+     "to_y": 697
+    }
+   ]
+  },
+  "border_cyan_pct": {
+   "top": 2.1,
+   "bottom": 1.6,
+   "left": 1.2,
+   "right": 1.2
+  },
+  "cells_found": 14,
+  "height_cm": 177,
+  "frames": {
+   "idle": {
+    "cell": [
+     0,
+     0,
+     248,
+     350
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 171,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 60,
+    "alpha_bottom": 349,
+    "alpha_height_px": 290
+   },
+   "idle-b": {
+    "cell": [
+     254,
+     0,
+     506,
+     350
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 151,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 57,
+    "alpha_bottom": 349,
+    "alpha_height_px": 293
+   },
+   "leisure": {
+    "cell": [
+     513,
+     0,
+     767,
+     350
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 168,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 59,
+    "alpha_bottom": 349,
+    "alpha_height_px": 291
+   },
+   "rest": {
+    "cell": [
+     774,
+     0,
+     1027,
+     350
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 364,
+     "left": 19,
+     "right": 0
+    },
+    "pass": false,
+    "feet_gap_px": 0,
+    "alpha_top": 157,
+    "alpha_bottom": 349,
+    "alpha_height_px": 193
+   },
+   "rest-b": {
+    "cell": [
+     1033,
+     0,
+     1280,
+     350
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 355,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 140,
+    "alpha_bottom": 349,
+    "alpha_height_px": 210
+   },
+   "serious": {
+    "cell": [
+     0,
+     357,
+     248,
+     691
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 140,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 43,
+    "alpha_bottom": 333,
+    "alpha_height_px": 291
+   },
+   "hurt": {
+    "cell": [
+     254,
+     357,
+     506,
+     691
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 127,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 51,
+    "alpha_bottom": 333,
+    "alpha_height_px": 283
+   },
+   "celebrate": {
+    "cell": [
+     513,
+     357,
+     767,
+     691
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 105,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 38,
+    "alpha_bottom": 333,
+    "alpha_height_px": 296
+   },
+   "work": {
+    "cell": [
+     774,
+     357,
+     1027,
+     691
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 147,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 43,
+    "alpha_bottom": 333,
+    "alpha_height_px": 291
+   },
+   "work-b": {
+    "cell": [
+     1033,
+     357,
+     1280,
+     691
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 147,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 42,
+    "alpha_bottom": 333,
+    "alpha_height_px": 292
+   },
+   "walk": {
+    "cell": [
+     0,
+     698,
+     247,
+     1008
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 35,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 39,
+    "alpha_bottom": 309,
+    "alpha_height_px": 271
+   },
+   "walk-b": {
+    "cell": [
+     254,
+     698,
+     506,
+     1008
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 63,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 39,
+    "alpha_bottom": 309,
+    "alpha_height_px": 271
+   },
+   "windup": {
+    "cell": [
+     513,
+     698,
+     767,
+     1008
+    ],
+    "edges_px": {
+     "top": 2,
+     "bottom": 118,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 0,
+    "alpha_bottom": 309,
+    "alpha_height_px": 310
+   },
+   "attack": {
+    "cell": [
+     774,
+     698,
+     1280,
+     1008
+    ],
+    "edges_px": {
+     "top": 4,
+     "bottom": 76,
+     "left": 0,
+     "right": 0
+    },
+    "pass": false,
+    "feet_gap_px": 0,
+    "alpha_top": 0,
+    "alpha_bottom": 309,
+    "alpha_height_px": 310
+   }
+  },
+  "frames_pass": 12,
+  "stray": {
+   "row_lines_drawn": [
+    [
+     350,
+     356
+    ],
+    [
+     691,
+     697
+    ]
+   ],
+   "bottom_40_rows_max_cyan_pct": 1.6,
+   "top_8_rows_max_cyan_pct": 2.1,
+   "left_8_cols_max_cyan_pct": 1.3,
+   "right_8_cols_max_cyan_pct": 1.3
+  },
+  "idle_read": {
+   "ruler_image": "raw/reads/firoz-v76-idle-ruler.jpg",
+   "answer": "{\"skull_top\": 60, \"feet_bottom\": 345}",
+   "cli_cost_usd": 0.0005070000000000001,
+   "skull_top_px": 60.0,
+   "feet_bottom_px": 345.0,
+   "alpha_top_px": 60,
+   "alpha_bottom_px": 349,
+   "head_vs_alpha_top_px": 0.0,
+   "head_vs_alpha_top_cm": 0.0,
+   "feet_vs_alpha_bottom_px": -4.0,
+   "feet_vs_alpha_bottom_cm": -2.5,
+   "px_per_cm": 1.6102
+  },
+  "standing_vs_idle_pct": {
+   "idle": 100.0,
+   "idle-b": 101.0,
+   "leisure": 100.3,
+   "serious": 100.3,
+   "celebrate": 102.1,
+   "work": 100.3,
+   "work-b": 100.7,
+   "walk": 93.4,
+   "walk-b": 93.4
+  },
+  "idle_head_to_feet_pct_of_cell": 81.4,
+  "standing_alpha_pct_of_cell": {
+   "idle": 82.9,
+   "idle-b": 83.7,
+   "leisure": 83.1,
+   "serious": 87.1,
+   "celebrate": 88.6,
+   "work": 87.1,
+   "work-b": 87.4,
+   "walk": 87.4,
+   "walk-b": 87.4
+  },
+  "idle_alpha_height_cm": 180.1
+ }
+}

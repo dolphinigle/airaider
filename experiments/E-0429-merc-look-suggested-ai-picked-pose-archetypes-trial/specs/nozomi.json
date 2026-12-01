@@ -1,0 +1,68 @@
+{
+ "nozomi": {
+  "_sheet": {
+   "body": "curvy",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "avenger: former militia officer turned hand-cannon-for-hire, keeping a cold tally of every insult and settling accounts at gunpoint"
+  },
+  "name": "Easterner hand-cannon avenger",
+  "race": "easterner",
+  "gender": "woman",
+  "skill": "Firearm",
+  "furry": false,
+  "body": "An adult woman, 163 cm tall, with a curvy hourglass build, confident carriage, and warm ivory skin.",
+  "face": "a Japanese face: warm ivory skin, straight black hair tied in a low knot, sharp dark-brown eyes, strong brows, and a fine scar crossing one cheek.",
+  "details": "A small brass score-mark charm at her sash; a fine cheek scar.",
+  "clothes": "A fitted crimson officer's coat with dark-blue sleeves and a high collar, a black sleeveless over-vest cinched by a wide blue sash, fitted dark trousers tucked into polished black boots, leather gloves, brass buttons, and a narrow shoulder strap.",
+  "gear": "A scarred, brass-trimmed worn hand cannon, powder flask, and spare-shot pouch.",
+  "colors": [
+   [
+    "brigandine red",
+    "#8f2231"
+   ],
+   [
+    "qipao black",
+    "#0d0b0e"
+   ],
+   [
+    "aged brass",
+    "#b08a48"
+   ]
+  ],
+  "persona": "Cynic avenger",
+  "personality": "cynical, wrathful; former militia officer turned hand-cannon-for-hire, keeping a cold tally of every insult and settling accounts at gunpoint",
+  "expression": "A thin, knowing smile with a cold edge.",
+  "height_cm": 163,
+  "faces": {
+   "neutral": "Half-lidded, tired eyes and a flat, unbothered mouth; she looks as if unimpressed by the world's excuses.",
+   "happy": "A thin, cruel little smile, eyes narrowed and amused by someone else's misfortune.",
+   "serious": "Heavy lids lifted, sharp eyes fixed, jaw set with quiet, deliberate resolve.",
+   "shocked": "A nervous, gritted grin, one sweat drop, eyes darting aside in disbelieving alarm."
+  },
+  "poses": {
+   "splash": "Striding hard right, right foot forward and left heel lifted; right hand grips the worn hand cannon upright, left hand flares back, face turned to viewer with a cold, knowing smirk.",
+   "idle": "Feet apart, slouched onto her left leg; right hand lets the worn hand cannon hang along her thigh, left thumb hooks her sash, bored eyes squint right.",
+   "windup": "Feet braced apart, right hand on the worn hand cannon's grip and left hand under its barrel, drawing it across her chest, muzzle angled down-right; eyes narrowed.",
+   "attack": "Feet wide, left foot forward; right hand fires the worn hand cannon while the left supports its barrel, muzzle level right, flash and smoke ending inside the box; eyes hard.",
+   "hurt": "Rocked onto her left heel by a blow from the right, right forearm guarding her face, left hand holding the worn hand cannon low; she flatly winces as coat sleeves, coat hem, and trouser legs below the knees tear; her top stays whole.",
+   "victory": "Feet apart, both arms folded and hands tucked in; the worn hand cannon leans upright against her body at the shoulder as she closes her eyes for one grudging nod.",
+   "serious": "Feet apart, right hand holds the worn hand cannon upright before her chest while the left slowly loads a charge; she fixes a flat, focused stare right.",
+   "leisure": "Feet apart, the worn hand cannon slung on her back; left hand holds one small tally book, right finger traces a mark, her mouth curls in faint amusement.",
+   "rest": {
+    "pose": "Seated cross-legged, right elbow on her knee and chin in her right hand, left hand loose on her thigh; the worn hand cannon leans upright against her body, eyes tired.",
+    "a": "A huge, unguarded yawn.",
+    "b": "Mouth shut, eyes half-lidded."
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "Feet planted wide, worn hand cannon slung on her back; right hand raises an iron baton over one dented token in her left palm, staring coldly right.",
+    "a": "Baton poised over the dented token.",
+    "b": "Baton taps the dented token in her palm."
+   }
+  },
+  "_kit": [
+   "hand cannon"
+  ]
+ }
+}

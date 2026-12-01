@@ -1,0 +1,4225 @@
+{
+ "_about": "E-0429 pose archetypes per slot (D-1209): the engine deals 3 per slot by the merc temperaments (v5 archetypes.json) and kit; work by trade. Clustered by two Opus writers from the 810 written E-0354 specs and the E-0213 pose chart (raw/dump, pose-archetype-brief.md). Attack lines draw only a short effect at the hand or weapon; the game adds the big effects as particles (D-1103 point 864).",
+ "splash": [
+  {
+   "id": "planted-hands-stacked",
+   "name": "weapon planted, hands stacked on it",
+   "line": "standing tall on wide-planted feet, the weapon planted upright before them, both hands stacked on its top, chin high, a challenging look at the viewer",
+   "temperaments": [
+    "Captured noble",
+    "Enduring",
+    "Devoted",
+    "Cold",
+    "Shy"
+   ],
+   "kits": [
+    "heavy",
+    "melee",
+    "shield",
+    "caster",
+    "tool"
+   ],
+   "count": 6
+  },
+  {
+   "id": "strut-across",
+   "name": "striding across, face to the viewer",
+   "line": "mid-stride from left to right, the weapon carried upright at the side, the free arm and the clothes swinging, the face turned to the viewer",
+   "temperaments": [
+    "any"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 9
+  },
+  {
+   "id": "arms-folded-tall",
+   "name": "arms folded high, looking down",
+   "line": "weight on one leg, arms folded high, the weapon upright in the crook of one arm, chin lifted, a stare down at the viewer",
+   "temperaments": [
+    "Cold",
+    "Resentful",
+    "Resigned",
+    "Unruffled",
+    "Enduring",
+    "Menacing"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 7
+  },
+  {
+   "id": "hero-landing",
+   "name": "hero landing, fist to the ground",
+   "line": "a hero landing on one knee and one fist, the other hand holding the weapon out to the side, head up, a grin at the viewer",
+   "temperaments": [
+    "Cheerful survivor",
+    "Defiant",
+    "Earnest worker",
+    "Masochistic"
+   ],
+   "kits": [
+    "melee",
+    "heavy",
+    "unarmed",
+    "dual"
+   ],
+   "count": 2
+  },
+  {
+   "id": "mid-spin-wide",
+   "name": "mid-spin, weapon flung out wide",
+   "line": "mid-spin on the ball of one foot, the weapon swung out wide in a gleaming arc, the clothes swirling, a sidelong look at the viewer",
+   "temperaments": [
+    "Charmer",
+    "Dramatic",
+    "Cheerful survivor",
+    "Menacing",
+    "Cold"
+   ],
+   "kits": [
+    "dual",
+    "melee",
+    "heavy",
+    "caster",
+    "tool"
+   ],
+   "count": 10
+  },
+  {
+   "id": "floating-orbit",
+   "name": "floating, magic circling the body",
+   "line": "floating a hand's width off the ground, legs together, the focus in one hand, magic circling the body, hair drifting up, eyes on the viewer",
+   "temperaments": [
+    "Serene",
+    "Dramatic",
+    "Captured noble",
+    "Obsessive",
+    "Defiant"
+   ],
+   "kits": [
+    "caster"
+   ],
+   "count": 8
+  },
+  {
+   "id": "magic-off-the-palm",
+   "name": "magic curling up from an open palm",
+   "line": "hip cocked, feet apart, magic curling up from one open palm into a shape, the focus in the other hand, a sly smile at the viewer",
+   "temperaments": [
+    "Charmer",
+    "Menacing",
+    "Schemer",
+    "Cheerful survivor",
+    "Docile"
+   ],
+   "kits": [
+    "caster"
+   ],
+   "count": 16
+  },
+  {
+   "id": "deep-lunge-diagonal",
+   "name": "deep lunge, weapon swept back",
+   "line": "a deep lunge across the panel, the weapon swept back along the diagonal in both hands, the cloak streaming, a fierce look at the viewer",
+   "temperaments": [
+    "Devoted",
+    "Serene",
+    "Defiant",
+    "Menacing",
+    "Earnest worker"
+   ],
+   "kits": [
+    "heavy",
+    "melee",
+    "caster",
+    "tool"
+   ],
+   "count": 6
+  },
+  {
+   "id": "aimed-up-the-diagonal",
+   "name": "full draw aimed up the diagonal",
+   "line": "front foot planted, back heel up, the body arched back, the bow or gun aimed steeply up the diagonal, the face turned to the viewer",
+   "temperaments": [
+    "Cold",
+    "Defiant",
+    "Unruffled",
+    "Earnest worker",
+    "Resigned"
+   ],
+   "kits": [
+    "bow",
+    "gun"
+   ],
+   "count": 6
+  },
+  {
+   "id": "showgirl-fan",
+   "name": "on tiptoe, throwing pieces fanned high",
+   "line": "on tiptoe, three throwing pieces fanned in one hand beside the head, the other hand on the hip, a vain smile at the viewer",
+   "temperaments": [
+    "Charmer",
+    "Dramatic",
+    "Cheerful survivor",
+    "Schemer"
+   ],
+   "kits": [
+    "thrown",
+    "caster",
+    "tool"
+   ],
+   "count": 5
+  },
+  {
+   "id": "prize-held-to-viewer",
+   "name": "the work's prize held to the viewer",
+   "line": "feet apart, the tool hanging in one hand, the trade's small prize held up toward the viewer in the other, one brow raised, a proud look",
+   "temperaments": [
+    "Earnest worker",
+    "Obsessive",
+    "Resentful",
+    "Docile",
+    "Shy",
+    "Fearful"
+   ],
+   "kits": [
+    "tool",
+    "thrown"
+   ],
+   "count": 22
+  },
+  {
+   "id": "courtly-bow",
+   "name": "courtly bow or curtsy, eyes up",
+   "line": "a courtly bow or curtsy, one foot slid behind, one hand on the chest, the weapon held low to the side, eyes up on the viewer",
+   "temperaments": [
+    "Captured noble",
+    "Menacing",
+    "Schemer",
+    "Devoted",
+    "Fearful"
+   ],
+   "kits": [
+    "melee",
+    "shield",
+    "caster",
+    "heavy",
+    "tool"
+   ],
+   "count": 6
+  },
+  {
+   "id": "predator-crouch",
+   "name": "crouch, blade along the forearm",
+   "line": "crouched on the balls of the feet, one hand on the ground, the blade or claws along the forearm before the face, eyes on the viewer",
+   "temperaments": [
+    "Menacing",
+    "Obsessive",
+    "Shy",
+    "Enduring",
+    "Schemer",
+    "Masochistic"
+   ],
+   "kits": [
+    "dual",
+    "unarmed",
+    "melee",
+    "thrown"
+   ],
+   "count": 6
+  },
+  {
+   "id": "companion-pillow",
+   "name": "sitting against the big companion",
+   "line": "sitting back against the big companion curled behind, one knee up under a draped arm, the weapon against the shoulder, both looking at the viewer",
+   "temperaments": [
+    "Unruffled",
+    "Enduring",
+    "Shy",
+    "Devoted",
+    "Resigned"
+   ],
+   "kits": [
+    "companion",
+    "caster"
+   ],
+   "count": 4
+  },
+  {
+   "id": "two-in-one-beast",
+   "name": "two-in-one with the beast form",
+   "line": "two-in-one: the merc centred in a wide-footed power stance, weapon in hand, the beast form behind mirroring the pose, larger, both eyes on the viewer",
+   "temperaments": [
+    "any"
+   ],
+   "kits": [
+    "unarmed"
+   ],
+   "count": 4
+  }
+ ],
+ "idle": [
+  {
+   "id": "upright-at-side",
+   "name": "weapon upright at the side",
+   "line": "feet apart, the weapon held upright at the right side by the grip, the free hand loose at the hip, a level look to the right",
+   "temperaments": [
+    "any"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 40
+  },
+  {
+   "id": "pommel-hand",
+   "name": "hand on the planted weapon's top",
+   "line": "feet apart, the weapon planted beside the right boot, one hand resting on its top, the other thumb hooked in the belt, a cool look right",
+   "temperaments": [
+    "Captured noble",
+    "Enduring",
+    "Serene",
+    "Resigned",
+    "Devoted"
+   ],
+   "kits": [
+    "heavy",
+    "melee",
+    "caster",
+    "tool",
+    "shield"
+   ],
+   "count": 10
+  },
+  {
+   "id": "low-point-ready",
+   "name": "weapon low, point angled ahead",
+   "line": "front foot toward the right, knees soft, the weapon low at the side, point angled down ahead, the free hand on the hip, eyes calm",
+   "temperaments": [
+    "Cold",
+    "Serene",
+    "Enduring",
+    "Unruffled",
+    "Captured noble"
+   ],
+   "kits": [
+    "melee",
+    "heavy",
+    "dual",
+    "tool"
+   ],
+   "count": 12
+  },
+  {
+   "id": "hand-on-hip",
+   "name": "hip cocked, hand on the hip",
+   "line": "weight on one hip, feet apart, the weapon upright in one hand, the other hand on the hip, chin tilted, a knowing smile to the right",
+   "temperaments": [
+    "Charmer",
+    "Schemer",
+    "Captured noble",
+    "Unruffled",
+    "Dramatic",
+    "Masochistic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 20
+  },
+  {
+   "id": "glow-over-palm",
+   "name": "focus in hand, magic over the palm",
+   "line": "feet apart, the focus upright in one hand, a small glow of magic floating over the other palm at chest height, eyes to the right",
+   "temperaments": [
+    "Serene",
+    "Cold",
+    "Devoted",
+    "Obsessive",
+    "Charmer"
+   ],
+   "kits": [
+    "caster"
+   ],
+   "count": 20
+  },
+  {
+   "id": "hugged-before-chest",
+   "name": "held before the chest like a shield",
+   "line": "feet together, shoulders hunched, the weapon held upright before the chest in both hands like a little shield, peeking over it to the right",
+   "temperaments": [
+    "Shy",
+    "Fearful",
+    "Docile",
+    "Devoted"
+   ],
+   "kits": [
+    "bow",
+    "caster",
+    "tool",
+    "heavy",
+    "thrown"
+   ],
+   "count": 12
+  },
+  {
+   "id": "reverse-grip-coil",
+   "name": "on the toes, blades along the forearms",
+   "line": "knees bent on the balls of the feet, the blades in reverse grip at the hips laid along the forearms, eyes narrowed to the right",
+   "temperaments": [
+    "Schemer",
+    "Menacing",
+    "Cold",
+    "Resigned",
+    "Defiant"
+   ],
+   "kits": [
+    "dual",
+    "melee",
+    "thrown",
+    "tool"
+   ],
+   "count": 8
+  },
+  {
+   "id": "hunched-claws",
+   "name": "hunched, claws open at the waist",
+   "line": "feet wide and knees bent, shoulders hunched, both hands open at waist height with claws or fists ready, head low, a glare to the right",
+   "temperaments": [
+    "Menacing",
+    "Defiant",
+    "Obsessive",
+    "Resentful",
+    "Masochistic"
+   ],
+   "kits": [
+    "unarmed"
+   ],
+   "count": 6
+  },
+  {
+   "id": "eager-bounce",
+   "name": "bouncing on the toes, eager",
+   "line": "bouncing on the balls of the feet, the fists or the weapon up at the chest, an eager grin to the right",
+   "temperaments": [
+    "Cheerful survivor",
+    "Earnest worker",
+    "Defiant",
+    "Masochistic",
+    "Dramatic"
+   ],
+   "kits": [
+    "unarmed",
+    "thrown",
+    "melee",
+    "dual"
+   ],
+   "count": 9
+  },
+  {
+   "id": "ranged-low-carry",
+   "name": "side-on, ranged weapon held low",
+   "line": "side-on, feet apart, the ranged weapon hanging low at the side in one hand, the other on the quiver or pouch at the hip",
+   "temperaments": [
+    "Cold",
+    "Resigned",
+    "Unruffled",
+    "Enduring",
+    "Shy"
+   ],
+   "kits": [
+    "bow",
+    "gun",
+    "thrown"
+   ],
+   "count": 12
+  },
+  {
+   "id": "long-arm-hugged",
+   "name": "long arm hugged upright, muzzle up",
+   "line": "feet planted wide, the crossbow or long gun hugged upright against the chest in one arm, muzzle up, the other hand stroking its stock, eyes right",
+   "temperaments": [
+    "Defiant",
+    "Devoted",
+    "Dramatic",
+    "Obsessive",
+    "Fearful"
+   ],
+   "kits": [
+    "bow",
+    "gun"
+   ],
+   "count": 8
+  },
+  {
+   "id": "companion-at-heel",
+   "name": "companion sitting at the boot",
+   "line": "feet apart, the companion sitting close at the right boot facing right, one hand on its head, the weapon in the other, a calm look",
+   "temperaments": [
+    "Devoted",
+    "Docile",
+    "Shy",
+    "Serene",
+    "Resigned"
+   ],
+   "kits": [
+    "companion",
+    "caster"
+   ],
+   "count": 8
+  },
+  {
+   "id": "tool-and-object",
+   "name": "tool in hand, the work held up",
+   "line": "feet apart, the tool held at the hip in one hand, the trade's small object held at chest height in the other, eyes on the right",
+   "temperaments": [
+    "Earnest worker",
+    "Obsessive",
+    "Resentful",
+    "Docile",
+    "Cheerful survivor"
+   ],
+   "kits": [
+    "tool"
+   ],
+   "count": 35
+  },
+  {
+   "id": "shield-first",
+   "name": "shield forward, weapon low behind it",
+   "line": "left foot forward, the shield on the left arm turned forward at chest height, the weapon low at the right hip, eyes over the rim",
+   "temperaments": [
+    "Devoted",
+    "Enduring",
+    "Resentful",
+    "Fearful"
+   ],
+   "kits": [
+    "shield"
+   ],
+   "count": 4
+  },
+  {
+   "id": "bored-slouch",
+   "name": "slouched, thumb hooked in the belt",
+   "line": "slouched on one leg, shoulders loose, the weapon hanging from one hand along the thigh, the other thumb in the belt, a bored squint right",
+   "temperaments": [
+    "Resigned",
+    "Unruffled",
+    "Resentful",
+    "Charmer",
+    "Schemer"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 12
+  }
+ ],
+ "windup": [
+  {
+   "id": "upright-by-cheek",
+   "name": "weapon drawn back upright by the cheek",
+   "line": "feet set apart, front foot toward the right, the weapon drawn back upright beside the cheek, point up, the free hand forward, eyes narrowed",
+   "temperaments": [
+    "Captured noble",
+    "Cheerful survivor",
+    "Defiant",
+    "Charmer",
+    "Devoted"
+   ],
+   "kits": [
+    "melee",
+    "dual",
+    "shield",
+    "tool",
+    "companion",
+    "heavy"
+   ],
+   "count": 18
+  },
+  {
+   "id": "coiled-heavy-upright",
+   "name": "coiled, weapon standing up by the shoulder",
+   "line": "feet planted wide, knees bent, torso coiled away, both hands on the grip at the right hip, the weapon standing straight up beside the shoulder",
+   "temperaments": [
+    "Docile",
+    "Menacing",
+    "Enduring",
+    "Resigned",
+    "Serene",
+    "Masochistic"
+   ],
+   "kits": [
+    "heavy",
+    "tool",
+    "melee"
+   ],
+   "count": 22
+  },
+  {
+   "id": "across-the-body",
+   "name": "weapon drawn across the body",
+   "line": "side-on with the feet apart, the weapon drawn across the body to the opposite hip, edge out, ready to sweep backhand to the right, eyes right",
+   "temperaments": [
+    "Cold",
+    "Schemer",
+    "Unruffled",
+    "Resigned",
+    "Captured noble"
+   ],
+   "kits": [
+    "melee",
+    "dual",
+    "tool",
+    "thrown",
+    "shield",
+    "heavy"
+   ],
+   "count": 9
+  },
+  {
+   "id": "cocked-by-the-ear",
+   "name": "throw cocked by the ear",
+   "line": "side-on, front foot forward, the throwing weapon drawn back beside the ear, elbow up, the free arm pointed to the right to aim, eyes narrowed",
+   "temperaments": [
+    "Defiant",
+    "Dramatic",
+    "Earnest worker",
+    "Cheerful survivor",
+    "Resentful"
+   ],
+   "kits": [
+    "thrown",
+    "tool",
+    "caster",
+    "companion"
+   ],
+   "count": 20
+  },
+  {
+   "id": "bow-half-drawn",
+   "name": "bow upright, string half drawn",
+   "line": "side-on to the right, feet apart, an arrow nocked, the bow raised upright before the body, the string half drawn to the chest, eyes narrowed",
+   "temperaments": [
+    "Enduring",
+    "Resigned",
+    "Shy",
+    "Captured noble",
+    "Serene"
+   ],
+   "kits": [
+    "bow"
+   ],
+   "count": 6
+  },
+  {
+   "id": "brought-to-the-cheek",
+   "name": "lifted from the hip to the cheek",
+   "line": "feet braced apart, side-on, the crossbow or long gun lifted from the hip toward the cheek in both hands, muzzle still angled down-right, eyes narrowed",
+   "temperaments": [
+    "Cold",
+    "Resentful",
+    "Earnest worker",
+    "Devoted",
+    "Fearful"
+   ],
+   "kits": [
+    "bow",
+    "gun"
+   ],
+   "count": 6
+  },
+  {
+   "id": "kneel-and-raise",
+   "name": "dropped to one knee, gun coming up",
+   "line": "dropped onto the right knee, the crossbow or long gun brought up toward the shoulder in both hands, the muzzle still angled down, one eye narrowing",
+   "temperaments": [
+    "Docile",
+    "Devoted",
+    "Resigned",
+    "Fearful",
+    "Shy"
+   ],
+   "kits": [
+    "bow",
+    "gun"
+   ],
+   "count": 2
+  },
+  {
+   "id": "short-pulled-in",
+   "name": "short weapon pulled in by the chest",
+   "line": "side stance, feet apart, the short gun or small throwing weapon pulled in close by the chest, angled right, the free hand on the belt",
+   "temperaments": [
+    "Unruffled",
+    "Defiant",
+    "Schemer",
+    "Cold",
+    "Charmer"
+   ],
+   "kits": [
+    "gun",
+    "thrown"
+   ],
+   "count": 5
+  },
+  {
+   "id": "focus-gathering",
+   "name": "focus up, power swelling at its tip",
+   "line": "feet set apart, the focus held up before the chest in both hands, the magic gathering into a swelling ball at its tip, eyes right",
+   "temperaments": [
+    "Serene",
+    "Shy",
+    "Dramatic",
+    "Obsessive",
+    "Cold",
+    "Earnest worker"
+   ],
+   "kits": [
+    "caster"
+   ],
+   "count": 30
+  },
+  {
+   "id": "palm-drawn-back",
+   "name": "spell forming over a drawn-back palm",
+   "line": "feet apart, the focus in one hand, the other hand drawn back beside the ear with a spell forming over the palm, eyes narrowed right",
+   "temperaments": [
+    "Menacing",
+    "Schemer",
+    "Defiant",
+    "Charmer",
+    "Dramatic"
+   ],
+   "kits": [
+    "caster",
+    "unarmed"
+   ],
+   "count": 10
+  },
+  {
+   "id": "pounce-crouch",
+   "name": "low crouch, claws drawn back",
+   "line": "crouched low on wide-planted feet, hips up, both hands drawn back to the chest with claws or blades spread, ready to spring, eyes fixed right",
+   "temperaments": [
+    "Menacing",
+    "Obsessive",
+    "Defiant",
+    "Masochistic",
+    "Schemer"
+   ],
+   "kits": [
+    "unarmed",
+    "dual",
+    "companion"
+   ],
+   "count": 6
+  },
+  {
+   "id": "companion-set",
+   "name": "hand raised, companion crouched to spring",
+   "line": "feet apart, one hand raised beside the cheek to signal, the companion crouched low at the boots facing right, haunches up, the weapon in the other",
+   "temperaments": [
+    "Shy",
+    "Docile",
+    "Charmer",
+    "Devoted",
+    "Serene"
+   ],
+   "kits": [
+    "companion",
+    "caster"
+   ],
+   "count": 6
+  },
+  {
+   "id": "shield-braced",
+   "name": "braced behind the shield, weapon at hip",
+   "line": "feet staggered, crouched behind the shield pulled tight to the chest, the weapon drawn back at the hip with its point forward, ready to charge",
+   "temperaments": [
+    "Fearful",
+    "Resentful",
+    "Enduring",
+    "Devoted",
+    "Docile"
+   ],
+   "kits": [
+    "shield"
+   ],
+   "count": 6
+  },
+  {
+   "id": "beast-change",
+   "name": "mid-change into the beast form",
+   "line": "mid-change into the beast form, crouched on wide feet, fur or scales surging up the arms, claws growing, one clawed hand drawn back by the ear",
+   "temperaments": [
+    "any"
+   ],
+   "kits": [
+    "unarmed"
+   ],
+   "count": 4
+  },
+  {
+   "id": "tool-raised",
+   "name": "tool raised, the work held out",
+   "line": "feet apart, the tool raised beside the head in one fist, the trade's object held out before the chest in the other, eyes on the right",
+   "temperaments": [
+    "Earnest worker",
+    "Resentful",
+    "Obsessive",
+    "Docile",
+    "Masochistic",
+    "Unruffled"
+   ],
+   "kits": [
+    "tool"
+   ],
+   "count": 15
+  }
+ ],
+ "attack": [
+  {
+   "id": "level-sweep",
+   "name": "level sweep at full reach",
+   "line": "a level sweep to the right on a bent front leg, the weapon swung at full reach, a short bright arc at the blade, jaw set",
+   "temperaments": [
+    "Serene",
+    "Unruffled",
+    "Docile",
+    "Captured noble",
+    "Enduring"
+   ],
+   "kits": [
+    "heavy",
+    "melee",
+    "tool",
+    "shield"
+   ],
+   "count": 20
+  },
+  {
+   "id": "long-lunge-thrust",
+   "name": "long lunge, thrust out level",
+   "line": "a long lunge to the right, back leg straight, the weapon thrust out level at full reach, a small gleam at its tip, eyes hard",
+   "temperaments": [
+    "Captured noble",
+    "Charmer",
+    "Earnest worker",
+    "Resentful",
+    "Cold"
+   ],
+   "kits": [
+    "melee",
+    "heavy",
+    "dual",
+    "caster",
+    "tool",
+    "shield",
+    "gun"
+   ],
+   "count": 15
+  },
+  {
+   "id": "ground-smash",
+   "name": "brought down two-handed into the ground",
+   "line": "stepping in from the left, the weapon brought down two-handed at full reach, a small burst where it strikes the ground, roaring",
+   "temperaments": [
+    "Defiant",
+    "Menacing",
+    "Docile",
+    "Resentful",
+    "Masochistic"
+   ],
+   "kits": [
+    "heavy",
+    "tool",
+    "melee",
+    "unarmed"
+   ],
+   "count": 12
+  },
+  {
+   "id": "rising-cut",
+   "name": "rising cut on a forward step",
+   "line": "a rising cut to the right on a forward step, the weapon swept up from the hip to head height, a short curved trail at the blade",
+   "temperaments": [
+    "Cold",
+    "Schemer",
+    "Unruffled",
+    "Enduring",
+    "Captured noble"
+   ],
+   "kits": [
+    "melee",
+    "shield",
+    "heavy",
+    "dual"
+   ],
+   "count": 8
+  },
+  {
+   "id": "twin-blade-whirl",
+   "name": "whirling step, both blades out",
+   "line": "a whirling step to the right, both blades sweeping out at full reach one above the other, a short arc at each blade",
+   "temperaments": [
+    "Charmer",
+    "Dramatic",
+    "Obsessive",
+    "Resigned",
+    "Schemer"
+   ],
+   "kits": [
+    "dual"
+   ],
+   "count": 8
+  },
+  {
+   "id": "low-claw-pounce",
+   "name": "low pounce, claws raking",
+   "line": "a long low pounce to the right, the body stretched above the ground, both clawed hands raking forward at full reach, short claw trails at the fingertips",
+   "temperaments": [
+    "Menacing",
+    "Obsessive",
+    "Defiant",
+    "Masochistic"
+   ],
+   "kits": [
+    "unarmed"
+   ],
+   "count": 6
+  },
+  {
+   "id": "punch-or-kick",
+   "name": "straight punch or high kick",
+   "line": "a straight punch or high kick to the right off a planted foot, the body behind it, a small shock ring at the fist or foot",
+   "temperaments": [
+    "Earnest worker",
+    "Docile",
+    "Cheerful survivor",
+    "Masochistic",
+    "Defiant"
+   ],
+   "kits": [
+    "unarmed",
+    "tool"
+   ],
+   "count": 4
+  },
+  {
+   "id": "level-shot",
+   "name": "side-on, shot loosed level",
+   "line": "side-on on the left, feet planted, the ranged weapon loosed level to the right, the shot just leaving it, one eye narrowed",
+   "temperaments": [
+    "Cold",
+    "Enduring",
+    "Shy",
+    "Earnest worker",
+    "Resentful",
+    "Obsessive"
+   ],
+   "kits": [
+    "bow",
+    "gun",
+    "thrown"
+   ],
+   "count": 14
+  },
+  {
+   "id": "kneeling-shot",
+   "name": "kneeling on one knee, aimed level",
+   "line": "kneeling on one knee on the left, the crossbow or long gun shouldered and aimed level to the right, the shot just leaving it",
+   "temperaments": [
+    "Docile",
+    "Resigned",
+    "Devoted",
+    "Fearful"
+   ],
+   "kits": [
+    "bow",
+    "gun"
+   ],
+   "count": 3
+  },
+  {
+   "id": "high-lob",
+   "name": "high lob dropping onto the far end",
+   "line": "side-on, feet apart, the arm swung high to the right, a shot or throw just leaving the hand on a high angle",
+   "temperaments": [
+    "Resigned",
+    "Unruffled",
+    "Cheerful survivor",
+    "Fearful",
+    "Schemer"
+   ],
+   "kits": [
+    "bow",
+    "thrown",
+    "tool"
+   ],
+   "count": 3
+  },
+  {
+   "id": "gun-blast",
+   "name": "fired with flash and smoke",
+   "line": "braced on the left with the feet wide, the gun fired level to the right, a small muzzle flash and a puff of smoke at the barrel",
+   "temperaments": [
+    "Defiant",
+    "Unruffled",
+    "Resigned",
+    "Schemer",
+    "Devoted"
+   ],
+   "kits": [
+    "gun"
+   ],
+   "count": 6
+  },
+  {
+   "id": "sidearm-throw",
+   "name": "whipping sidearm throw",
+   "line": "a whipping sidearm throw to the right off the front foot, the thrown weapon just leaving the hand, spinning",
+   "temperaments": [
+    "Dramatic",
+    "Cheerful survivor",
+    "Charmer",
+    "Schemer",
+    "Shy"
+   ],
+   "kits": [
+    "thrown",
+    "tool",
+    "companion"
+   ],
+   "count": 20
+  },
+  {
+   "id": "spell-stream",
+   "name": "focus thrust out, a stream of magic",
+   "line": "standing on the left, feet apart, the focus thrust out to the right, a short burst of the element just leaving its tip",
+   "temperaments": [
+    "Menacing",
+    "Serene",
+    "Obsessive",
+    "Cold",
+    "Dramatic",
+    "Charmer"
+   ],
+   "kits": [
+    "caster"
+   ],
+   "count": 45
+  },
+  {
+   "id": "summon-leaps-out",
+   "name": "arm swept out, the companion leaps",
+   "line": "standing on the left, one arm swept out in command, the companion or spirit leaping out to the right beside them, inside the box",
+   "temperaments": [
+    "Shy",
+    "Unruffled",
+    "Devoted",
+    "Enduring",
+    "Resigned",
+    "Serene"
+   ],
+   "kits": [
+    "companion",
+    "caster"
+   ],
+   "count": 10
+  },
+  {
+   "id": "lash-crack",
+   "name": "lash or rope cracked out level",
+   "line": "feet set apart on the left, the whip, chain or rope flung out level to the right, a small burst where its end snaps",
+   "temperaments": [
+    "Shy",
+    "Menacing",
+    "Charmer",
+    "Resigned",
+    "Fearful",
+    "Dramatic"
+   ],
+   "kits": [
+    "tool",
+    "melee",
+    "companion",
+    "thrown"
+   ],
+   "count": 12
+  }
+ ],
+ "hurt": [
+  {
+   "id": "block-upright",
+   "name": "pushed back, weapon upright to block",
+   "line": "pushed back onto the rear foot, the weapon upright before the body to block, wincing; his top bursts open on the chest, her sleeves tear",
+   "temperaments": [
+    "Enduring",
+    "Devoted",
+    "Earnest worker",
+    "Resentful",
+    "Serene"
+   ],
+   "kits": [
+    "heavy",
+    "melee",
+    "caster",
+    "tool",
+    "bow"
+   ],
+   "count": 45
+  },
+  {
+   "id": "forearm-over-face",
+   "name": "forearm thrown up before the face",
+   "line": "rocked onto one heel, a forearm up before the face, the weapon low, a hiss; his top rips open on the chest, her cloak tears",
+   "temperaments": [
+    "Menacing",
+    "Charmer",
+    "Schemer",
+    "Defiant",
+    "Cold"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 15
+  },
+  {
+   "id": "hugged-to-chest",
+   "name": "weapon hugged to the chest, eyes shut",
+   "line": "stumbling back onto the rear foot, the weapon hugged to the chest, eyes squeezed shut; his top torn open, her legwear torn below the knee",
+   "temperaments": [
+    "Shy",
+    "Fearful",
+    "Docile",
+    "Devoted",
+    "Obsessive"
+   ],
+   "kits": [
+    "bow",
+    "caster",
+    "tool",
+    "companion"
+   ],
+   "count": 40
+  },
+  {
+   "id": "behind-the-shield",
+   "name": "driven back behind the shield",
+   "line": "shoved back onto the rear foot behind the shield, the weapon low, gritting teeth; his straps snap and top bursts open, her sleeve and cape tear",
+   "temperaments": [
+    "Resentful",
+    "Enduring",
+    "Devoted",
+    "Defiant"
+   ],
+   "kits": [
+    "shield"
+   ],
+   "count": 5
+  },
+  {
+   "id": "down-on-one-knee",
+   "name": "knocked down onto one knee",
+   "line": "knocked down onto one knee, one hand on the ground, the weapon clutched, a hiss; his top ripped open, her legwear torn below the knee",
+   "temperaments": [
+    "Obsessive",
+    "Masochistic",
+    "Resigned",
+    "Menacing"
+   ],
+   "kits": [
+    "unarmed",
+    "dual",
+    "thrown",
+    "melee"
+   ],
+   "count": 3
+  },
+  {
+   "id": "twisted-aside",
+   "name": "twisted aside, weapon flung for balance",
+   "line": "twisted aside on one foot by the blow, the weapon flung out for balance, a yelp; his top bursts open, her sleeves tear",
+   "temperaments": [
+    "Dramatic",
+    "Cheerful survivor",
+    "Charmer",
+    "Fearful"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 4
+  },
+  {
+   "id": "saves-the-treasure",
+   "name": "the cherished thing held safe",
+   "line": "knocked back on one heel, the cherished object hugged away from the blow, the tool raised, wincing; his buttons burst on the chest, her sleeve tears",
+   "temperaments": [
+    "Devoted",
+    "Earnest worker",
+    "Obsessive",
+    "Cheerful survivor",
+    "Docile"
+   ],
+   "kits": [
+    "tool",
+    "caster"
+   ],
+   "count": 12
+  },
+  {
+   "id": "laughing-through-it",
+   "name": "rocked back but laughing",
+   "line": "rocked back onto one heel but laughing, chin up, the weapon held loose; his top torn open on the chest, her legwear torn below the knee",
+   "temperaments": [
+    "Masochistic",
+    "Defiant",
+    "Menacing",
+    "Cheerful survivor"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 4
+  },
+  {
+   "id": "scandalized-gasp",
+   "name": "a scandalized gasp, hand to the chest",
+   "line": "knocked back onto the heels, a hand pressed to the chest, a scandalized gasp, the weapon held up; his top torn open, her outer layer torn",
+   "temperaments": [
+    "Captured noble",
+    "Charmer",
+    "Dramatic",
+    "Schemer"
+   ],
+   "kits": [
+    "melee",
+    "caster",
+    "tool",
+    "companion"
+   ],
+   "count": 15
+  },
+  {
+   "id": "cold-wince",
+   "name": "jolted back, guard kept, a flat wince",
+   "line": "jolted back onto one heel, the weapon kept in guard before the chest, a flat wince; his top splits open, her cloak and sleeve tear",
+   "temperaments": [
+    "Cold",
+    "Unruffled",
+    "Serene",
+    "Enduring",
+    "Resigned"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 12
+  },
+  {
+   "id": "crossed-guard",
+   "name": "forearms or blades crossed before the face",
+   "line": "knocked back onto the rear foot, forearms or blades crossed before the face, teeth gritted; his straps snap, top bursts open, her sleeves tear",
+   "temperaments": [
+    "Defiant",
+    "Earnest worker",
+    "Resentful",
+    "Masochistic",
+    "Obsessive"
+   ],
+   "kits": [
+    "unarmed",
+    "dual"
+   ],
+   "count": 8
+  },
+  {
+   "id": "flailing-stumble",
+   "name": "stumbling back, free arm flailing",
+   "line": "stumbling back on one heel, the free arm flailing, the weapon clutched, a cartoon yelp; his top bursts open, her legwear tears below the knee",
+   "temperaments": [
+    "Cheerful survivor",
+    "Fearful",
+    "Docile",
+    "Dramatic",
+    "Shy"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 4
+  },
+  {
+   "id": "magic-scatters",
+   "name": "focus raised, its magic scattering",
+   "line": "pushed back onto one heel, the focus raised before the face, its magic scattering, wincing; his robe rips open, her hem tears below the knee",
+   "temperaments": [
+    "Serene",
+    "Shy",
+    "Obsessive",
+    "Charmer",
+    "Unruffled",
+    "Captured noble"
+   ],
+   "kits": [
+    "caster"
+   ],
+   "count": 20
+  }
+ ],
+ "victory": [
+  {
+   "id": "sheathe-click",
+   "name": "blade slid home, eyes closed",
+   "line": "feet together, sliding the weapon home into its sheath at the hip with a click, eyes closed, chin raised, a small smirk",
+   "temperaments": [
+    "Captured noble",
+    "Cold",
+    "Serene",
+    "Unruffled"
+   ],
+   "kits": [
+    "melee",
+    "dual",
+    "heavy"
+   ],
+   "count": 4
+  },
+  {
+   "id": "flex-and-laugh",
+   "name": "one-arm flex, booming laugh",
+   "line": "feet wide, one arm curled in a biceps flex with the fist by the ear, the other hand on the planted weapon, a booming laugh",
+   "temperaments": [
+    "Charmer",
+    "Docile",
+    "Menacing",
+    "Defiant",
+    "Masochistic"
+   ],
+   "kits": [
+    "heavy",
+    "unarmed",
+    "tool",
+    "melee"
+   ],
+   "count": 6
+  },
+  {
+   "id": "fist-pump-cheer",
+   "name": "fist pumped, a cheer",
+   "line": "front foot forward, one fist pumped up to shoulder height, mouth open in a cheer, the weapon held low in the other hand",
+   "temperaments": [
+    "Cheerful survivor",
+    "Earnest worker",
+    "Devoted",
+    "Shy",
+    "Fearful",
+    "Defiant"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 8
+  },
+  {
+   "id": "curtsy-or-bow",
+   "name": "small curtsy or bow",
+   "line": "a small curtsy or bow, one foot slid behind the other, one hand on the chest, the weapon held low at the side, a prim smile",
+   "temperaments": [
+    "Captured noble",
+    "Dramatic",
+    "Schemer",
+    "Cold",
+    "Devoted"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 8
+  },
+  {
+   "id": "blown-kiss",
+   "name": "blown kiss and a wink",
+   "line": "hip cocked with the feet crossed, blowing a kiss to the right from the fingertips with a wink, the weapon upright in the other hand",
+   "temperaments": [
+    "Charmer",
+    "Unruffled",
+    "Schemer",
+    "Dramatic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 5
+  },
+  {
+   "id": "coin-flick",
+   "name": "coin flicked up from the thumb",
+   "line": "feet apart, a coin or small prize flicked up from the thumb at chest height, eyes following it, the weapon under the arm, a sly grin",
+   "temperaments": [
+    "Schemer",
+    "Resigned",
+    "Charmer",
+    "Cheerful survivor"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 10
+  },
+  {
+   "id": "admire-the-work",
+   "name": "admiring the finished work",
+   "line": "feet apart, the finished piece of the trade held up at eye level and admired, the tool in the other hand, a proud half-smile",
+   "temperaments": [
+    "Earnest worker",
+    "Obsessive",
+    "Resentful",
+    "Docile"
+   ],
+   "kits": [
+    "tool"
+   ],
+   "count": 15
+  },
+  {
+   "id": "grudging-nod",
+   "name": "arms folded, one grudging nod",
+   "line": "feet apart, arms folded with the weapon leaning upright against the shoulder, eyes closed, a single grudging nod",
+   "temperaments": [
+    "Resentful",
+    "Resigned",
+    "Cold",
+    "Enduring",
+    "Earnest worker"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 10
+  },
+  {
+   "id": "wipe-the-weapon",
+   "name": "wiping the weapon clean",
+   "line": "feet apart, wiping the weapon clean on a cloth at chest height, a cool sidelong look, a tiny hidden smile",
+   "temperaments": [
+    "Cold",
+    "Menacing",
+    "Unruffled",
+    "Resigned",
+    "Enduring"
+   ],
+   "kits": [
+    "melee",
+    "tool",
+    "dual",
+    "heavy",
+    "thrown"
+   ],
+   "count": 5
+  },
+  {
+   "id": "companion-reward",
+   "name": "the companion ruffled and praised",
+   "line": "feet apart, the companion sitting at the side looking up, one hand ruffling its head, the weapon in the other, a warm laugh",
+   "temperaments": [
+    "Docile",
+    "Devoted",
+    "Shy",
+    "Enduring",
+    "Unruffled"
+   ],
+   "kits": [
+    "companion",
+    "caster"
+   ],
+   "count": 8
+  },
+  {
+   "id": "blessing-fingers",
+   "name": "two fingers raised in blessing",
+   "line": "feet together, the focus in the crook of one arm, two fingers raised in blessing at face height, eyes closed, a serene smile",
+   "temperaments": [
+    "Serene",
+    "Devoted",
+    "Enduring",
+    "Docile"
+   ],
+   "kits": [
+    "caster"
+   ],
+   "count": 8
+  },
+  {
+   "id": "keepsake-to-cheek",
+   "name": "keepsake held to the cheek",
+   "line": "feet together, one small keepsake cradled against the cheek in both hands, eyes closed, a dreamy smile, the weapon tucked at the hip",
+   "temperaments": [
+    "Obsessive",
+    "Devoted",
+    "Shy",
+    "Masochistic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 8
+  },
+  {
+   "id": "ta-da-flourish",
+   "name": "showman's ta-da with sparks",
+   "line": "feet apart, the free hand flung out at chest height in a showman's ta-da, sparks popping round, the weapon in the other hand, a huge grin",
+   "temperaments": [
+    "Dramatic",
+    "Cheerful survivor",
+    "Charmer",
+    "Schemer"
+   ],
+   "kits": [
+    "caster",
+    "tool",
+    "thrown",
+    "melee"
+   ],
+   "count": 8
+  },
+  {
+   "id": "gloves-pulled-tight",
+   "name": "gloves pulled tight, a cruel smile",
+   "line": "heels together, pulling one glove tight finger by finger at chest height, the weapon at the hip, eyes half-lidded, a sweet cruel smile",
+   "temperaments": [
+    "Menacing",
+    "Cold",
+    "Captured noble",
+    "Masochistic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 4
+  },
+  {
+   "id": "relieved-exhale",
+   "name": "a huge relieved breath",
+   "line": "feet apart, knees a little shaky, blowing out a huge relieved breath, one hand on the chest, the weapon held low, a shaky smile",
+   "temperaments": [
+    "Fearful",
+    "Docile",
+    "Shy",
+    "Cheerful survivor"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 4
+  }
+ ],
+ "serious": [
+  {
+   "id": "stacked-on-the-pommel",
+   "name": "weapon planted, hands stacked on it",
+   "line": "feet apart, the weapon planted point-down in front, both hands stacked on its top, chin down, a hard glare to the right",
+   "temperaments": [
+    "Devoted",
+    "Enduring",
+    "Captured noble",
+    "Serene"
+   ],
+   "kits": [
+    "heavy",
+    "melee",
+    "caster",
+    "tool",
+    "shield"
+   ],
+   "count": 8
+  },
+  {
+   "id": "upright-guard-by-face",
+   "name": "upright guard, head by the face",
+   "line": "feet planted, the weapon held upright before the body in both hands, its head or blade beside the face, a cold stare to the right",
+   "temperaments": [
+    "Cold",
+    "Enduring",
+    "Resentful",
+    "Docile",
+    "Serene"
+   ],
+   "kits": [
+    "heavy",
+    "caster",
+    "tool",
+    "melee",
+    "bow"
+   ],
+   "count": 20
+  },
+  {
+   "id": "eye-past-the-blade",
+   "name": "one eye showing past the blade",
+   "line": "side stance, feet apart, the weapon held upright a hand's width from the face, one narrowed eye showing past it to the right",
+   "temperaments": [
+    "Schemer",
+    "Obsessive",
+    "Dramatic",
+    "Menacing"
+   ],
+   "kits": [
+    "melee",
+    "dual",
+    "caster",
+    "thrown"
+   ],
+   "count": 6
+  },
+  {
+   "id": "pointed-at-the-foe",
+   "name": "weapon pointed down at the foe",
+   "line": "feet apart, the weapon pointed down toward the right, the free hand behind the back, the smile gone, a cold stare",
+   "temperaments": [
+    "Captured noble",
+    "Earnest worker",
+    "Cold",
+    "Charmer",
+    "Cheerful survivor"
+   ],
+   "kits": [
+    "melee",
+    "caster",
+    "tool"
+   ],
+   "count": 10
+  },
+  {
+   "id": "beast-crouch",
+   "name": "low crouch, hand on the ground",
+   "line": "a low crouch on wide feet, one hand flat on the ground, the weapon gripped at the side, eyes locked right, ready to spring",
+   "temperaments": [
+    "Defiant",
+    "Menacing",
+    "Obsessive",
+    "Masochistic"
+   ],
+   "kits": [
+    "unarmed",
+    "heavy",
+    "dual"
+   ],
+   "count": 6
+  },
+  {
+   "id": "knuckle-crack",
+   "name": "head lowered, knuckles cracking",
+   "line": "feet planted wide, head lowered, slowly cracking the knuckles or flexing the claws at chest height, the weapon slung on the back, a low growl right",
+   "temperaments": [
+    "Defiant",
+    "Docile",
+    "Masochistic",
+    "Menacing",
+    "Resigned"
+   ],
+   "kits": [
+    "unarmed",
+    "gun",
+    "heavy"
+   ],
+   "count": 6
+  },
+  {
+   "id": "kneeling-sight",
+   "name": "kneeling, sighted level, one eye shut",
+   "line": "kneeling on the right knee, the crossbow or short gun shouldered and sighted level to the right, one eye shut, utterly still",
+   "temperaments": [
+    "Devoted",
+    "Cold",
+    "Earnest worker",
+    "Shy"
+   ],
+   "kits": [
+    "bow",
+    "gun"
+   ],
+   "count": 3
+  },
+  {
+   "id": "slow-reload",
+   "name": "slowly loading the next shot",
+   "line": "feet apart, the weapon held upright before the chest, one bolt, arrow or charge slid slowly into it, a flat focused stare to the right",
+   "temperaments": [
+    "Resigned",
+    "Obsessive",
+    "Resentful",
+    "Shy",
+    "Fearful"
+   ],
+   "kits": [
+    "bow",
+    "gun"
+   ],
+   "count": 5
+  },
+  {
+   "id": "arms-folded-stare",
+   "name": "arms folded, cold stare",
+   "line": "feet apart, arms folded, the weapon slung on the back or the companion at the boots, chin down, a cold stare to the right",
+   "temperaments": [
+    "Cold",
+    "Resigned",
+    "Enduring",
+    "Unruffled",
+    "Captured noble"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 5
+  },
+  {
+   "id": "magic-flares",
+   "name": "focus up, the magic flaring hard",
+   "line": "feet planted, the focus held up before the chest, its magic flaring hard and creeping out from the feet, eyes glowing, staring right",
+   "temperaments": [
+    "Serene",
+    "Devoted",
+    "Cold",
+    "Defiant",
+    "Unruffled"
+   ],
+   "kits": [
+    "caster"
+   ],
+   "count": 30
+  },
+  {
+   "id": "companion-hackles",
+   "name": "hand on the companion, hackles up",
+   "line": "feet planted wide, one hand on the companion's back, its hackles up and teeth bared, the weapon in the other hand, both staring right",
+   "temperaments": [
+    "Shy",
+    "Devoted",
+    "Menacing",
+    "Docile"
+   ],
+   "kits": [
+    "companion",
+    "caster"
+   ],
+   "count": 6
+  },
+  {
+   "id": "tool-raised-guard",
+   "name": "tool raised, the work as a guard",
+   "line": "feet planted wide, the tool raised beside the head in one fist, the trade's object held before the chest as a guard, a hard glare right",
+   "temperaments": [
+    "Earnest worker",
+    "Resentful",
+    "Docile",
+    "Obsessive",
+    "Cheerful survivor"
+   ],
+   "kits": [
+    "tool"
+   ],
+   "count": 25
+  },
+  {
+   "id": "halt-palm",
+   "name": "palm raised to halt, jaw set",
+   "line": "feet apart, one hand raised palm-out at shoulder height toward the right, the weapon low in the other hand, jaw set",
+   "temperaments": [
+    "Earnest worker",
+    "Devoted",
+    "Enduring",
+    "Fearful",
+    "Unruffled"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 5
+  },
+  {
+   "id": "fanned-to-throw",
+   "name": "throwing weapons fanned in the fingers",
+   "line": "side-on with the feet apart, three throwing weapons fanned between the fingers at chest height, the other hand forward, palm out, eyes narrowed right",
+   "temperaments": [
+    "Charmer",
+    "Schemer",
+    "Dramatic",
+    "Cold"
+   ],
+   "kits": [
+    "thrown",
+    "tool"
+   ],
+   "count": 6
+  },
+  {
+   "id": "over-the-rim",
+   "name": "only the eyes over the shield",
+   "line": "feet braced apart, the shield raised to the eyes facing right, the weapon's tip resting on its rim, only the eyes showing above it",
+   "temperaments": [
+    "Fearful",
+    "Devoted",
+    "Enduring",
+    "Resentful",
+    "Shy"
+   ],
+   "kits": [
+    "shield"
+   ],
+   "count": 5
+  }
+ ],
+ "leisure": [
+  {
+   "id": "book-held-open",
+   "name": "reading one small book",
+   "line": "Standing, ankles crossed, one small book held open in one hand at chest height, the weapon leaning upright against the shoulder, a faint absorbed smile.",
+   "temperaments": [
+    "Captured noble",
+    "Cold",
+    "Resigned",
+    "Fearful",
+    "Earnest worker",
+    "Unruffled"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 14
+  },
+  {
+   "id": "letter-with-a-blush",
+   "name": "one letter read with a blush",
+   "line": "Standing, feet together, one folded letter held open in both hands at chest height, the weapon slung on the back, reading it with a deep blush.",
+   "temperaments": [
+    "Obsessive",
+    "Devoted",
+    "Shy",
+    "Masochistic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 4
+  },
+  {
+   "id": "hand-mirror",
+   "name": "admiring oneself in a hand mirror",
+   "line": "Standing, one hip out, one small hand mirror held at face height, the other hand fixing a lock of hair, the weapon slung on the back.",
+   "temperaments": [
+    "Captured noble",
+    "Dramatic",
+    "Charmer",
+    "Menacing"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 5
+  },
+  {
+   "id": "flower-under-the-nose",
+   "name": "one flower under the nose",
+   "line": "Standing, heels together, one flower held under the nose in one hand, eyes closed, a soft smile, the weapon leaning upright against the shoulder.",
+   "temperaments": [
+    "Devoted",
+    "Serene",
+    "Docile",
+    "Charmer"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 6
+  },
+  {
+   "id": "petals-one-by-one",
+   "name": "plucking a daisy's petals",
+   "line": "Standing, feet together, pulling the petals from one daisy one by one, lips moving, a fixed little smile, the weapon slung on the back.",
+   "temperaments": [
+    "Obsessive",
+    "Menacing",
+    "Shy",
+    "Fearful"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 4
+  },
+  {
+   "id": "tankard-toast",
+   "name": "a toast with one tankard",
+   "line": "Standing, feet apart, one tankard raised to head height in a toast, foam slopping, the other fist on the hip, the weapon slung on the back.",
+   "temperaments": [
+    "Cheerful survivor",
+    "Defiant",
+    "Dramatic",
+    "Resigned"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 3
+  },
+  {
+   "id": "long-pipe",
+   "name": "a smoke ring from a long pipe",
+   "line": "Sitting with one knee up, one long-stemmed pipe at the lips, a slow smoke ring drifting up, the weapon leaning upright against the shoulder, eyes half-lidded.",
+   "temperaments": [
+    "Unruffled",
+    "Cold",
+    "Resigned",
+    "Enduring"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 4
+  },
+  {
+   "id": "coin-across-the-knuckles",
+   "name": "walking a coin across the knuckles",
+   "line": "Standing, ankles crossed, one coin walking across the knuckles of a raised hand at chest height, the weapon slung on the back, a sly watchful smile.",
+   "temperaments": [
+    "Schemer",
+    "Charmer",
+    "Cold",
+    "Resigned"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 6
+  },
+  {
+   "id": "juggling-three-apples",
+   "name": "juggling three apples",
+   "line": "Standing, feet apart, juggling three apples in an arc at chest height, the weapon slung on the back, eyes on the apples, a big grin.",
+   "temperaments": [
+    "Cheerful survivor",
+    "Dramatic",
+    "Docile",
+    "Defiant"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 4
+  },
+  {
+   "id": "whittling-a-figure",
+   "name": "whittling one small wooden figure",
+   "line": "Sitting with one knee up, whittling one small wooden figure with a short knife, the weapon leaning upright against the shoulder, brows knit.",
+   "temperaments": [
+    "Resentful",
+    "Enduring",
+    "Earnest worker",
+    "Shy"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 6
+  },
+  {
+   "id": "sketchbook-on-the-knee",
+   "name": "sketching in a book on the knee",
+   "line": "Sitting on the heels, one small sketchbook on the knee, a charcoal stick in hand, the weapon leaning upright against the shoulder, a focused frown.",
+   "temperaments": [
+    "Shy",
+    "Earnest worker",
+    "Devoted",
+    "Obsessive",
+    "Serene"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 8
+  },
+  {
+   "id": "treat-for-the-companion",
+   "name": "a treat for the companion",
+   "line": "Crouched on the heels, one treat held out on the palm to the companion at the knee, the weapon slung on the back, a fond smile.",
+   "temperaments": [
+    "Docile",
+    "Devoted",
+    "Resigned",
+    "Menacing",
+    "Cheerful survivor"
+   ],
+   "kits": [
+    "companion"
+   ],
+   "count": 7
+  },
+  {
+   "id": "knitting-in-the-lap",
+   "name": "knitting, legs folded to one side",
+   "line": "Sitting with the legs folded to one side, knitting one short scarf on two needles in the lap, the weapon leaning upright against the shoulder, content.",
+   "temperaments": [
+    "Docile",
+    "Serene",
+    "Enduring",
+    "Devoted",
+    "Resentful"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 10
+  },
+  {
+   "id": "stone-curl",
+   "name": "curling one heavy round stone",
+   "line": "Standing, feet apart, curling one heavy round stone in one fist, the other on the hip, the weapon slung on the back, a flushed grin.",
+   "temperaments": [
+    "Masochistic",
+    "Cheerful survivor",
+    "Defiant",
+    "Earnest worker"
+   ],
+   "kits": [
+    "melee",
+    "heavy",
+    "shield",
+    "dual",
+    "unarmed",
+    "thrown",
+    "tool",
+    "gun"
+   ],
+   "count": 2
+  },
+  {
+   "id": "keepsake-to-the-light",
+   "name": "one keepsake held up to the light",
+   "line": "Standing, weight on one leg, one small keepsake held up to the light between two fingers, the weapon slung on the back, wide-eyed and hushed.",
+   "temperaments": [
+    "Obsessive",
+    "Fearful",
+    "Docile",
+    "Captured noble",
+    "Schemer",
+    "Masochistic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 8
+  }
+ ],
+ "rest": [
+  {
+   "id": "hands-on-knees-panting",
+   "name": "bent over, hands on the knees",
+   "line": "Standing, feet apart, bent forward with both hands braced on the knees, the weapon slung on the back. A: panting, the head hung / B: half straightened, wiping the brow with a wrist",
+   "temperaments": [
+    "Cheerful survivor",
+    "Earnest worker",
+    "Fearful",
+    "Masochistic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 3
+  },
+  {
+   "id": "arms-folded-on-the-planted-weapon",
+   "name": "arms folded on the planted weapon",
+   "line": "Standing, ankles crossed, both forearms folded on top of the weapon planted upright before the body, the cheek on the arms. A: eyes closed, a slow breath / B: a sleepy blink, the cheek shifted",
+   "temperaments": [
+    "Unruffled",
+    "Resigned",
+    "Serene",
+    "Docile"
+   ],
+   "kits": [
+    "heavy",
+    "shield",
+    "caster",
+    "tool",
+    "gun",
+    "bow"
+   ],
+   "count": 6
+  },
+  {
+   "id": "seiza-breathing",
+   "name": "seiza, slow breathing",
+   "line": "Kneeling on the heels, knees together, the hands on the thighs, the back straight, the weapon leaning upright against the shoulder. A: eyes closed, breathing in / B: a slow breath out, the shoulders dropping",
+   "temperaments": [
+    "Serene",
+    "Cold",
+    "Enduring",
+    "Captured noble",
+    "Obsessive"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 9
+  },
+  {
+   "id": "knees-hugged-doze",
+   "name": "knees hugged, chin on them",
+   "line": "Sitting with the knees drawn up and the arms around them, the chin on the knees, the weapon leaning upright against the shoulder. A: eyes half-lidded, blinking slowly / B: the head nodded onto the knees",
+   "temperaments": [
+    "Shy",
+    "Fearful",
+    "Resigned",
+    "Defiant"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 8
+  },
+  {
+   "id": "cross-legged-sip",
+   "name": "a small cup, sitting cross-legged",
+   "line": "Sitting cross-legged, one small cup held in both hands at the chest, steam curling up, the weapon leaning upright against the shoulder. A: a small sip, eyes closed / B: the cup lowered, a contented sigh",
+   "temperaments": [
+    "Captured noble",
+    "Unruffled",
+    "Serene",
+    "Charmer",
+    "Cold",
+    "Schemer"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 22
+  },
+  {
+   "id": "side-sit-bun",
+   "name": "a bun, legs folded to one side",
+   "line": "Sitting with the legs folded to one side, one round bun held in both hands, the weapon leaning upright against the shoulder. A: a big happy bite / B: cheeks full, chewing, eyes closed in bliss",
+   "temperaments": [
+    "Docile",
+    "Cheerful survivor",
+    "Shy",
+    "Devoted"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 22
+  },
+  {
+   "id": "knee-up-roast-leg",
+   "name": "tearing into a roast leg",
+   "line": "Sitting with one knee up, one roast leg of meat in one fist, the forearm on the knee, the weapon leaning upright against the shoulder. A: tearing off a big bite / B: chewing, a rumbling satisfied grin",
+   "temperaments": [
+    "Menacing",
+    "Defiant",
+    "Resentful",
+    "Dramatic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 10
+  },
+  {
+   "id": "kneading-a-sore-shoulder",
+   "name": "kneading a sore shoulder",
+   "line": "Sitting cross-legged, one hand kneading the opposite shoulder, the weapon standing upright against the free shoulder, the head tilted. A: pressing in hard, wincing / B: rolling the shoulder, relieved",
+   "temperaments": [
+    "Enduring",
+    "Masochistic",
+    "Resentful",
+    "Earnest worker"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 10
+  },
+  {
+   "id": "standing-back-stretch",
+   "name": "standing, hands on the lower back",
+   "line": "Standing, feet apart, both hands pressed to the lower back, the weapon leaning upright against the hip, the chest pushed out. A: leaning back, a long groan / B: upright again, a satisfied sigh",
+   "temperaments": [
+    "Resentful",
+    "Cheerful survivor",
+    "Dramatic",
+    "Charmer"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 4
+  },
+  {
+   "id": "seiza-fanning",
+   "name": "seiza, fanning a flushed face",
+   "line": "Kneeling on the heels, knees together, fanning the flushed face with one open hand, the weapon leaning upright against the shoulder. A: fanning fast, cheeks puffed / B: fanning slow, eyes closed",
+   "temperaments": [
+    "Charmer",
+    "Dramatic",
+    "Captured noble",
+    "Shy"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 6
+  },
+  {
+   "id": "sentry-doze",
+   "name": "dozing on the feet, arms folded",
+   "line": "Standing, feet together and the arms folded, the weapon leaning upright against the shoulder, dozing like a sentry. A: the head nodding forward / B: snapping awake, blinking hard",
+   "temperaments": [
+    "Resigned",
+    "Cold",
+    "Enduring",
+    "Menacing"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 4
+  },
+  {
+   "id": "cheek-on-the-companion",
+   "name": "cheek resting on the companion",
+   "line": "Sitting, legs folded to one side, the cheek resting on the head of the companion curled against the hip, the weapon upright against the shoulder. A: eyes closed, both breathing slow / B: its ear flicks, a sleepy smile",
+   "temperaments": [
+    "Docile",
+    "Devoted",
+    "Shy",
+    "Serene"
+   ],
+   "kits": [
+    "companion"
+   ],
+   "count": 6
+  },
+  {
+   "id": "ladle-of-cold-water",
+   "name": "cold water ladled over the head",
+   "line": "Kneeling upright on both knees, tipping one ladle of cold water over the head, the weapon leaning upright against the shoulder. A: water splashing down, eyes squeezed shut / B: shaking the head, droplets flying",
+   "temperaments": [
+    "Defiant",
+    "Masochistic",
+    "Resentful",
+    "Cheerful survivor"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 3
+  },
+  {
+   "id": "chin-in-hand-yawn",
+   "name": "chin in the hand, a big yawn",
+   "line": "Sitting cross-legged, an elbow on the knee and the chin in the hand, the weapon leaning upright against the shoulder. A: a huge yawn / B: the mouth shut, eyes half-lidded",
+   "temperaments": [
+    "Unruffled",
+    "Schemer",
+    "Resigned",
+    "Menacing"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 3
+  },
+  {
+   "id": "keepsake-at-the-lips",
+   "name": "a keepsake clasped at the lips",
+   "line": "Sitting with the legs folded to one side, one small keepsake clasped in both hands at the lips, the weapon leaning upright against the shoulder. A: eyes closed, a sweet smile / B: one eye opening to check it",
+   "temperaments": [
+    "Obsessive",
+    "Devoted",
+    "Fearful"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 3
+  }
+ ],
+ "work": {
+  "Alchemy": [
+   {
+    "id": "mortar-on-the-thigh",
+    "name": "grinding herbs in a mortar",
+    "line": "Kneeling on one knee, the mortar held on the raised thigh, grinding herbs with the pestle, the weapon laid beside the knee, eyes on the bowl. A: the pestle pressed down into the mortar / B: the pestle ground round the mortar, green dust puffing",
+    "temperaments": [
+     "Shy",
+     "Earnest worker",
+     "Enduring",
+     "Resigned"
+    ],
+    "count": 8
+   },
+   {
+    "id": "flask-over-a-candle",
+    "name": "a flask heated over a candle",
+    "line": "Standing, feet apart, one small flask held over the candle in the other hand, the weapon slung on the back, squinting at the bubbles. A: the flask over the candle, bubbling / B: the flask lifted to eye level, the candle below, steam puffing",
+    "temperaments": [
+     "Captured noble",
+     "Obsessive",
+     "Dramatic",
+     "Cold"
+    ],
+    "count": 7
+   },
+   {
+    "id": "pouring-into-a-vial",
+    "name": "pouring a potion into a vial",
+    "line": "Standing, feet together, pouring a thin stream from one flask into one small vial held at chest height, the weapon slung on the back, steady-eyed. A: the flask tipped, the stream running into the vial / B: the flask upright, the full vial corked",
+    "temperaments": [
+     "Earnest worker",
+     "Serene",
+     "Schemer",
+     "Devoted"
+    ],
+    "count": 10
+   },
+   {
+    "id": "small-oil-press",
+    "name": "turning a small oil press",
+    "line": "Standing, feet apart over one knee-high oil press at the boots, both hands on its screw handle, the weapon leaning upright beside the leg. A: the handle gripped and pulled round / B: the handle turned, oil dripping from the press",
+    "temperaments": [
+     "Docile",
+     "Enduring",
+     "Defiant",
+     "Masochistic"
+    ],
+    "count": 4
+   },
+   {
+    "id": "stirring-a-small-cauldron",
+    "name": "stirring a small cauldron",
+    "line": "Standing, feet apart over one small knee-high cauldron, stirring it with a long wooden paddle, the weapon slung on the back, a pleased look. A: the paddle pushed round the cauldron / B: the paddle lifted, a bubble popping in the cauldron",
+    "temperaments": [
+     "Menacing",
+     "Cheerful survivor",
+     "Unruffled",
+     "Resentful",
+     "Fearful"
+    ],
+    "count": 6
+   }
+  ],
+  "Animal handling": [
+   {
+    "id": "scattering-feed",
+    "name": "scattering feed from a bucket",
+    "line": "Standing, feet apart, one feed bucket on the hip, scattering feed with the other hand, the weapon slung on the back, a fond smile. A: the hand dipped into the bucket / B: the feed flung out in a spray at the boots",
+    "temperaments": [
+     "Docile",
+     "Devoted",
+     "Cheerful survivor",
+     "Charmer"
+    ],
+    "count": 8
+   },
+   {
+    "id": "brushing-a-small-animal",
+    "name": "brushing a small animal's coat",
+    "line": "Kneeling on one knee beside one knee-high goat, brushing its coat with a stiff brush, the weapon slung on the back, humming. A: the brush set at the goat's neck / B: the brush drawn along the goat's back, loose hair puffing",
+    "temperaments": [
+     "Shy",
+     "Serene",
+     "Docile",
+     "Fearful"
+    ],
+    "count": 6
+   },
+   {
+    "id": "shearing-a-lamb",
+    "name": "shearing a lamb",
+    "line": "Kneeling on one knee, one small lamb held still against the knee, clipping its fleece with hand shears, the weapon slung on the back, intent. A: the shears opened at the lamb's flank / B: the shears closed, a tuft of fleece falling",
+    "temperaments": [
+     "Enduring",
+     "Earnest worker",
+     "Resigned",
+     "Masochistic"
+    ],
+    "count": 2
+   },
+   {
+    "id": "milking-a-goat",
+    "name": "milking a goat into a pail",
+    "line": "Sitting on the heels beside one knee-high goat, milking it into one small pail, the weapon slung on the back, cheek close to its flank. A: one hand squeezing, milk streaming into the pail / B: the other hand squeezing, the pail fuller",
+    "temperaments": [
+     "Devoted",
+     "Docile",
+     "Captured noble"
+    ],
+    "count": 1
+   },
+   {
+    "id": "oiling-a-bridle",
+    "name": "oiling a leather bridle",
+    "line": "Standing, feet apart, one leather bridle held up in one hand, rubbing oil into it with a rag, the weapon slung on the back, unhurried. A: the rag pressed to the bridle's strap / B: the rag drawn down the bridle, the leather shining",
+    "temperaments": [
+     "Captured noble",
+     "Cold",
+     "Unruffled",
+     "Schemer"
+    ],
+    "count": 4
+   },
+   {
+    "id": "fish-for-the-beast",
+    "name": "a fish held up for the beast",
+    "line": "Standing, feet apart, one fish held up by the tail for the beast begging at the boots, the weapon slung on the back, teasing. A: the fish dangled above the beast's snout / B: the fish dropped, the beast's jaws snapping it up",
+    "temperaments": [
+     "Menacing",
+     "Charmer",
+     "Dramatic",
+     "Defiant"
+    ],
+    "count": 3
+   }
+  ],
+  "Artistry": [
+   {
+    "id": "fiddle-for-the-room",
+    "name": "playing a fiddle for the room",
+    "line": "Standing, feet apart, one fiddle tucked under the chin, the bow sweeping the strings, the weapon slung on the back, swaying to the tune. A: the bow drawn down across the fiddle / B: the bow pushed back up the fiddle, the head tipped",
+    "temperaments": [
+     "Dramatic",
+     "Defiant",
+     "Captured noble",
+     "Cheerful survivor"
+    ],
+    "count": 4
+   },
+   {
+    "id": "crooning-with-a-lute",
+    "name": "crooning to a lute",
+    "line": "Sitting on the heels, one small lute on the thigh, strumming and crooning, the weapon slung on the back, eyes half-lidded. A: the hand strumming down across the lute, mouth open in song / B: the hand lifted off the lute, a held note",
+    "temperaments": [
+     "Charmer",
+     "Devoted",
+     "Shy",
+     "Unruffled"
+    ],
+    "count": 5
+   },
+   {
+    "id": "singing-hand-out",
+    "name": "singing with one hand held out",
+    "line": "Standing, feet together, one hand on the heart, the other held out at shoulder height, singing, the weapon slung on the back, eyes closed. A: the hand held out, a full note / B: the hand drawn back to the chest, a soft note",
+    "temperaments": [
+     "Serene",
+     "Captured noble",
+     "Charmer",
+     "Dramatic",
+     "Masochistic"
+    ],
+    "count": 6
+   },
+   {
+    "id": "dance-turn",
+    "name": "a dance turn on the toes",
+    "line": "Rising on the toes of one foot in a dance turn, the arms curved at shoulder height, the weapon slung on the back, a bright smile. A: up on the toes, the arms out / B: the heel down, the turn finished, the hem or coat tail swinging",
+    "temperaments": [
+     "Charmer",
+     "Cheerful survivor",
+     "Dramatic",
+     "Cold"
+    ],
+    "count": 10
+   },
+   {
+    "id": "juggling-for-the-room",
+    "name": "juggling three balls for the room",
+    "line": "Standing, feet apart, juggling three leather balls in an arc at chest height, the weapon slung on the back, eyes on the balls. A: two balls in the air, one in the hand / B: one ball in the air, one caught in each hand",
+    "temperaments": [
+     "Cheerful survivor",
+     "Schemer",
+     "Defiant",
+     "Docile"
+    ],
+    "count": 5
+   },
+   {
+    "id": "hand-drum-rhythm",
+    "name": "a rhythm on a hand drum",
+    "line": "Sitting cross-legged, one small hand drum on the knee, tapping out a beat, the weapon slung on the back, the head bobbing. A: both palms raised over the drum / B: both palms slapped down on the drum",
+    "temperaments": [
+     "Docile",
+     "Enduring",
+     "Resigned",
+     "Serene",
+     "Fearful"
+    ],
+    "count": 2
+   }
+  ],
+  "Athletics": [
+   {
+    "id": "splitting-a-log",
+    "name": "splitting a log on a stump",
+    "line": "Feet planted wide over one short log on a low stump, the axe in both hands, the weapon slung on the back, jaw set. A: the axe drawn up to head height, the log whole on the stump / B: the axe struck down, the log split on the stump",
+    "temperaments": [
+     "Defiant",
+     "Devoted",
+     "Enduring",
+     "Menacing",
+     "Masochistic"
+    ],
+    "count": 10
+   },
+   {
+    "id": "bow-saw-on-a-sawhorse",
+    "name": "sawing a log on a sawhorse",
+    "line": "Feet planted apart, one short log on a low sawhorse, sawing it with a bow saw in both hands, the weapon slung on the back, steady. A: the bow saw pushed forward through the log / B: the bow saw drawn back, sawdust falling from the log",
+    "temperaments": [
+     "Docile",
+     "Earnest worker",
+     "Resentful"
+    ],
+    "count": 5
+   },
+   {
+    "id": "hoisting-a-sack",
+    "name": "hoisting a sack of sand",
+    "line": "Standing, feet apart, hoisting one full sack of sand from the boots to the chest, the weapon slung on the back, cheeks puffed. A: bent at the knees, both hands gripping the sack at the boots / B: upright, the sack hugged to the chest",
+    "temperaments": [
+     "Captured noble",
+     "Dramatic",
+     "Cheerful survivor",
+     "Fearful"
+    ],
+    "count": 3
+   },
+   {
+    "id": "digging-a-sand-heap",
+    "name": "digging a heap of sand",
+    "line": "Standing, feet apart beside one small heap of sand, a spade in both hands, the weapon slung on the back, a steady rhythm. A: the spade driven into the sand heap / B: the spade lifted, full of sand, beside the heap",
+    "temperaments": [
+     "Cheerful survivor",
+     "Resigned",
+     "Unruffled"
+    ],
+    "count": 6
+   },
+   {
+    "id": "stacking-the-woodpile",
+    "name": "stacking split logs",
+    "line": "Standing, feet apart beside one knee-high woodpile, one split log in both hands, the weapon slung on the back, neat and careful. A: the split log lifted at the chest / B: the split log set square on top of the woodpile",
+    "temperaments": [
+     "Docile",
+     "Shy",
+     "Serene",
+     "Obsessive"
+    ],
+    "count": 4
+   }
+  ],
+  "Cooking": [
+   {
+    "id": "stirring-the-pot",
+    "name": "stirring a pot with a ladle",
+    "line": "Standing, feet apart over one small pot at the boots, stirring it with a long ladle, the weapon slung on the back, sniffing the steam. A: the ladle pushed round the pot / B: the ladle lifted to the lips, a taste",
+    "temperaments": [
+     "Docile",
+     "Unruffled",
+     "Resigned",
+     "Devoted"
+    ],
+    "count": 10
+   },
+   {
+    "id": "kneading-dough",
+    "name": "kneading bread dough",
+    "line": "Kneeling upright on both knees over one small floured board, kneading one round of dough, the weapon slung on the back, flour on the cheek. A: the heels of the hands pushed into the dough / B: the dough folded back over on the board",
+    "temperaments": [
+     "Earnest worker",
+     "Enduring",
+     "Shy",
+     "Serene"
+    ],
+    "count": 6
+   },
+   {
+    "id": "flipping-a-pancake",
+    "name": "flipping a pancake in a pan",
+    "line": "Standing, feet apart, one frying pan held out at waist height, the weapon slung on the back, a show-off grin. A: the pan jerked up, the pancake flipping at chest height / B: the pancake caught flat in the pan",
+    "temperaments": [
+     "Cheerful survivor",
+     "Dramatic",
+     "Defiant",
+     "Charmer"
+    ],
+    "count": 3
+   },
+   {
+    "id": "fish-over-the-fire",
+    "name": "a fish turned over a small fire",
+    "line": "Crouched on the heels, one fish on a stick held over a small campfire at the boots, the weapon slung on the back, watching it close. A: the fish held low over the campfire / B: the stick turned, the fish's browned side up",
+    "temperaments": [
+     "Resigned",
+     "Fearful",
+     "Cold",
+     "Cheerful survivor"
+    ],
+    "count": 6
+   },
+   {
+    "id": "chopping-on-a-board",
+    "name": "chopping a carrot on a board",
+    "line": "Standing, feet apart, one small cutting board in the crook of the arm, chopping one carrot, the weapon slung on the back, eyes narrowed. A: the knife lifted over the carrot on the board / B: the knife down, carrot slices on the board",
+    "temperaments": [
+     "Menacing",
+     "Cold",
+     "Schemer",
+     "Obsessive"
+    ],
+    "count": 4
+   },
+   {
+    "id": "serving-a-tray",
+    "name": "serving a tray of bread rolls",
+    "line": "Standing, feet together, one tray of bread rolls balanced on one palm, glazing them with a brush, the weapon slung on the back, a proud smile. A: the brush dipped to the rolls on the tray / B: the tray lifted a little, the rolls shining",
+    "temperaments": [
+     "Captured noble",
+     "Devoted",
+     "Masochistic"
+    ],
+    "count": 2
+   }
+  ],
+  "Crafting": [
+   {
+    "id": "planing-a-plank",
+    "name": "planing a plank on the knee",
+    "line": "Kneeling on one knee, one short plank laid across the raised knee, pushing a hand plane along it, the weapon slung on the back, absorbed. A: the plane set at the near end of the plank / B: the plane pushed along the plank, a curl of shaving rising",
+    "temperaments": [
+     "Earnest worker",
+     "Enduring",
+     "Serene",
+     "Docile"
+    ],
+    "count": 3
+   },
+   {
+    "id": "sawing-a-plank",
+    "name": "sawing the end off a plank",
+    "line": "Standing, one boot on one short plank across a low block, sawing its end off with a handsaw, the weapon slung on the back, scowling. A: the handsaw drawn back on the plank / B: the handsaw pushed through, the plank's end dropping",
+    "temperaments": [
+     "Defiant",
+     "Resentful",
+     "Cheerful survivor"
+    ],
+    "count": 3
+   },
+   {
+    "id": "carving-a-spoon",
+    "name": "carving a wooden spoon",
+    "line": "Sitting on the heels, carving one small wooden spoon with a short knife, the weapon slung on the back, shavings in the lap, intent. A: the knife set to the spoon's bowl / B: the knife pared through, a shaving curling off the spoon",
+    "temperaments": [
+     "Shy",
+     "Cold",
+     "Obsessive",
+     "Resigned"
+    ],
+    "count": 5
+   },
+   {
+    "id": "twisting-rope",
+    "name": "twisting a length of rope",
+    "line": "Standing, feet apart, one length of rope stretched between the hands at chest height, twisting it tight, the weapon slung on the back, patient. A: the rope's strands twisted apart in each hand / B: the rope twisted tight together between the hands",
+    "temperaments": [
+     "Docile",
+     "Fearful",
+     "Unruffled"
+    ],
+    "count": 3
+   },
+   {
+    "id": "mallet-on-a-stool",
+    "name": "knocking a stool leg home",
+    "line": "Kneeling on one knee beside one small stool, knocking its leg home with a wooden mallet, the weapon slung on the back, focused. A: the mallet drawn back to the shoulder by the stool / B: the mallet struck, the leg set in the stool",
+    "temperaments": [
+     "Menacing",
+     "Masochistic",
+     "Devoted",
+     "Schemer"
+    ],
+    "count": 4
+   }
+  ],
+  "Doctor": [
+   {
+    "id": "rolling-a-bandage",
+    "name": "rolling a clean bandage",
+    "line": "Standing, feet together, rolling one clean bandage tight between the hands at chest height, the weapon slung on the back, a gentle look. A: the bandage loose, unrolled from the hands / B: the bandage rolled tight in the hands",
+    "temperaments": [
+     "Devoted",
+     "Docile",
+     "Shy",
+     "Serene"
+    ],
+    "count": 6
+   },
+   {
+    "id": "measuring-a-dose",
+    "name": "measuring a dose into a spoon",
+    "line": "Standing, feet together, tipping one small bottle over a spoon held at chest height, the weapon slung on the back, eyes on the drops. A: the bottle tipped, a drop falling into the spoon / B: the bottle upright, the full spoon held level",
+    "temperaments": [
+     "Cold",
+     "Earnest worker",
+     "Schemer",
+     "Fearful"
+    ],
+    "count": 5
+   },
+   {
+    "id": "tying-a-poultice",
+    "name": "tying a herb poultice",
+    "line": "Standing, feet apart, folding crushed herbs into one linen pad and tying it with twine, the weapon slung on the back, a soft hum. A: the herbs folded inside the linen pad / B: the twine pulled tight round the poultice",
+    "temperaments": [
+     "Enduring",
+     "Devoted",
+     "Resigned"
+    ],
+    "count": 3
+   },
+   {
+    "id": "binding-splints",
+    "name": "binding two splints",
+    "line": "Kneeling on one knee, two wooden splints held on the raised thigh, winding a bandage round them, the weapon slung on the back, brisk. A: the bandage drawn round the splints / B: the bandage pulled tight and tied on the splints",
+    "temperaments": [
+     "Earnest worker",
+     "Enduring",
+     "Defiant"
+    ],
+    "count": 3
+   },
+   {
+    "id": "wringing-a-towel",
+    "name": "wringing a bath towel",
+    "line": "Kneeling upright on both knees, wringing one towel over a small wooden bucket, the weapon slung on the back, cheeks pink from the steam. A: the towel twisted over the bucket / B: the towel shaken out, water dripping into the bucket",
+    "temperaments": [
+     "Unruffled",
+     "Charmer",
+     "Docile",
+     "Masochistic"
+    ],
+    "count": 3
+   },
+   {
+    "id": "heating-a-blade",
+    "name": "heating a small blade clean",
+    "line": "Standing, feet apart, one small knife's blade held in the flame of a candle in the other hand, the weapon slung on the back. A: the knife's blade in the candle flame / B: the knife lifted, the blade glowing, the candle steady",
+    "temperaments": [
+     "Menacing",
+     "Cold",
+     "Obsessive"
+    ],
+    "count": 3
+   }
+  ],
+  "Medicine": [
+   {
+    "id": "shaking-a-tonic",
+    "name": "shaking a tonic bottle",
+    "line": "Standing, feet apart, one small bottle of tonic shaken beside the ear, the weapon slung on the back, listening. A: the bottle shaken hard by the ear / B: the bottle held still, peering at its glow",
+    "temperaments": [
+     "Cheerful survivor",
+     "Fearful",
+     "Docile"
+    ],
+    "count": 1
+   },
+   {
+    "id": "warming-a-poultice",
+    "name": "warming a cloth poultice",
+    "line": "Kneeling on one knee, one folded cloth poultice held between both palms at chest height, the weapon slung on the back, eyes closed. A: the poultice pressed between the palms / B: the palms opened, steam rising off the poultice",
+    "temperaments": [
+     "Serene",
+     "Devoted",
+     "Enduring"
+    ],
+    "count": 1
+   },
+   {
+    "id": "cutting-bandage-strips",
+    "name": "cutting bandage into strips",
+    "line": "Kneeling on one knee, one roll of linen on the raised thigh, cutting strips off with a small knife, the weapon slung on the back, brisk. A: the knife set to the linen roll / B: one strip cut free, laid over the knee",
+    "temperaments": [
+     "Earnest worker",
+     "Cold",
+     "Resigned"
+    ],
+    "count": 2
+   }
+  ],
+  "Intimidation": [
+   {
+    "id": "whip-crack",
+    "name": "cracking the whip at the ground",
+    "line": "Standing, feet apart, the whip in one hand, the free fist on the hip, the weapon slung on the back, a slow grin to the right. A: the whip drawn back at shoulder height / B: the whip cracked at the ground, dust puffing",
+    "temperaments": [
+     "Menacing",
+     "Charmer",
+     "Defiant",
+     "Resentful"
+    ],
+    "count": 4
+   },
+   {
+    "id": "fist-into-palm",
+    "name": "a fist smacked into the palm",
+    "line": "Feet planted wide, the weapon slung on the back, smacking one fist into the open palm, glaring to the right. A: the fist drawn back at the chest / B: the fist smacked into the palm",
+    "temperaments": [
+     "Defiant",
+     "Enduring",
+     "Masochistic",
+     "Docile"
+    ],
+    "count": 5
+   },
+   {
+    "id": "key-ring-rattle",
+    "name": "rattling a ring of keys",
+    "line": "Standing, feet apart, one big iron ring of keys rattled at chest height, the weapon tucked under the arm, a flat stare to the right. A: the key ring lifted / B: the key ring shaken, keys swinging",
+    "temperaments": [
+     "Cold",
+     "Schemer",
+     "Resigned",
+     "Menacing"
+    ],
+    "count": 3
+   },
+   {
+    "id": "chain-through-the-fist",
+    "name": "drawing a chain through the fist",
+    "line": "Standing, feet apart, one heavy chain drawn slowly through one fist, the weapon slung on the back, staring to the right. A: the chain gripped at chest height / B: the chain drawn down through the fist, rattling",
+    "temperaments": [
+     "Cold",
+     "Obsessive",
+     "Unruffled",
+     "Fearful"
+    ],
+    "count": 3
+   },
+   {
+    "id": "club-into-palm",
+    "name": "thumping a club into the palm",
+    "line": "Feet planted apart, one short club thumped into the open palm, the weapon slung on the back, a heavy look to the right. A: the club lifted to the shoulder / B: the club thumped into the palm",
+    "temperaments": [
+     "Docile",
+     "Dramatic",
+     "Captured noble",
+     "Resentful"
+    ],
+    "count": 3
+   }
+  ],
+  "Leadership": [
+   {
+    "id": "drill-cadence",
+    "name": "calling a drill cadence",
+    "line": "Standing, feet apart, the weapon held upright at the side, calling the drill count, the free hand on the hip. A: the weapon lifted a hand's width / B: the weapon thumped down, the mouth open on the count",
+    "temperaments": [
+     "Earnest worker",
+     "Defiant",
+     "Enduring",
+     "Dramatic"
+    ],
+    "count": 8
+   },
+   {
+    "id": "whistle-and-point",
+    "name": "a whistle blast and a pointing arm",
+    "line": "Standing, feet apart, one whistle at the lips, one arm pointing to the right at shoulder height, the weapon slung on the back. A: the cheeks puffed on the whistle / B: the whistle dropped, a shouted order",
+    "temperaments": [
+     "Cheerful survivor",
+     "Cold",
+     "Devoted",
+     "Masochistic"
+    ],
+    "count": 3
+   },
+   {
+    "id": "waving-the-banner",
+    "name": "waving the company banner",
+    "line": "Standing, feet apart, the banner pole held upright in both hands, the weapon slung on the back, chin up, rallying. A: the banner pole leaned left, the cloth swinging / B: the banner pole leaned right, the cloth swinging",
+    "temperaments": [
+     "Dramatic",
+     "Cheerful survivor",
+     "Devoted"
+    ],
+    "count": 4
+   },
+   {
+    "id": "hiring-poster",
+    "name": "calling out a hiring poster",
+    "line": "Standing, feet apart, one hiring poster unrolled at chest height toward the right, the weapon slung on the back, calling out. A: the poster held up, the mouth open / B: the poster tapped with one finger, a wink",
+    "temperaments": [
+     "Charmer",
+     "Schemer",
+     "Resigned"
+    ],
+    "count": 2
+   },
+   {
+    "id": "stamping-a-contract",
+    "name": "stamping a hiring contract",
+    "line": "Standing, feet together, one contract on a small board held on the forearm, a seal stamp in the other hand, the weapon slung on the back. A: the stamp lifted over the contract / B: the stamp pressed down on the contract",
+    "temperaments": [
+     "Captured noble",
+     "Cold",
+     "Earnest worker",
+     "Obsessive"
+    ],
+    "count": 3
+   },
+   {
+    "id": "laying-the-table",
+    "name": "snapping out a tablecloth",
+    "line": "Standing, feet together, one small tablecloth held by two corners at chest height, the weapon slung on the back, a polite smile. A: the tablecloth snapped out flat / B: the tablecloth settling, smoothed with one hand",
+    "temperaments": [
+     "Docile",
+     "Shy",
+     "Serene",
+     "Fearful"
+    ],
+    "count": 3
+   }
+  ],
+  "Lore": [
+   {
+    "id": "ledger-on-the-forearm",
+    "name": "writing in a ledger on the forearm",
+    "line": "Standing, feet apart, one ledger open on the forearm, writing with a quill, the weapon slung on the back, eyes on the page. A: the quill set at the top of the ledger page / B: the quill at the bottom of the ledger page",
+    "temperaments": [
+     "Earnest worker",
+     "Cold",
+     "Obsessive",
+     "Schemer"
+    ],
+    "count": 10
+   },
+   {
+    "id": "dusting-a-relic",
+    "name": "dusting a relic for the shelf",
+    "line": "Standing, feet together, one small relic held in one hand, dusting it with a soft brush, the weapon slung on the back, careful. A: the brush set on the relic / B: the brush swept off the relic, dust drifting",
+    "temperaments": [
+     "Serene",
+     "Shy",
+     "Captured noble",
+     "Devoted"
+    ],
+    "count": 5
+   },
+   {
+    "id": "stamping-a-record",
+    "name": "stamping a record",
+    "line": "Standing, feet apart, one ledger open on the forearm, an iron record stamp in the other fist, the weapon slung on the back. A: the stamp lifted to the chest over the ledger / B: the stamp thumped down onto the ledger",
+    "temperaments": [
+     "Resentful",
+     "Defiant",
+     "Enduring",
+     "Masochistic"
+    ],
+    "count": 3
+   },
+   {
+    "id": "tying-a-scroll",
+    "name": "rolling and tying a scroll",
+    "line": "Kneeling on the heels, one long scroll rolled tight across the lap, tying it with a ribbon, the weapon slung on the back, tidy. A: the scroll rolled tight across the lap / B: the ribbon knotted round the scroll",
+    "temperaments": [
+     "Docile",
+     "Serene",
+     "Fearful",
+     "Resigned"
+    ],
+    "count": 3
+   },
+   {
+    "id": "pouring-at-the-bar",
+    "name": "pouring ale at the tavern",
+    "line": "Standing, feet apart, pouring ale from one jug into one tankard held at chest height, the weapon slung on the back, a barkeep's grin. A: the jug tipped, ale running into the tankard / B: the full tankard held out, foam on top",
+    "temperaments": [
+     "Cheerful survivor",
+     "Unruffled",
+     "Charmer",
+     "Resigned"
+    ],
+    "count": 1
+   }
+  ],
+  "Mining": [
+   {
+    "id": "pick-into-a-rock",
+    "name": "swinging the pickaxe into a rock",
+    "line": "Standing, feet apart over one small rock, the pickaxe in both hands, the weapon slung on the back, jaw set. A: the pickaxe drawn back to shoulder height over the rock / B: the pickaxe struck into the rock, chips flying",
+    "temperaments": [
+     "Defiant",
+     "Enduring",
+     "Docile",
+     "Masochistic"
+    ],
+    "count": 6
+   },
+   {
+    "id": "chiselling-a-rock",
+    "name": "chiselling ore from a rock",
+    "line": "Kneeling on one knee over one small rock, a chisel set on it, a small hammer in hand, the weapon slung on the back, intent. A: the hammer lifted over the chisel on the rock / B: the hammer struck, a chip of ore off the rock",
+    "temperaments": [
+     "Earnest worker",
+     "Shy",
+     "Obsessive",
+     "Resentful"
+    ],
+    "count": 4
+   },
+   {
+    "id": "hauling-an-ore-sack",
+    "name": "hauling a sack of ore",
+    "line": "Standing, feet apart, one sack of ore hugged to the chest, the pickaxe hanging head-down from the other hand, the weapon slung on the back. A: the sack hefted up against the chest / B: the sack settled, a puff of breath",
+    "temperaments": [
+     "Cheerful survivor",
+     "Docile",
+     "Unruffled"
+    ],
+    "count": 3
+   },
+   {
+    "id": "prying-a-gem",
+    "name": "prying a gem out of a rock",
+    "line": "Kneeling on one knee over one small rock, prying a gem out of it with the pick's point, the weapon slung on the back, greedy eyes. A: the pick's point wedged in the rock / B: the handle levered, the gem popping free of the rock",
+    "temperaments": [
+     "Schemer",
+     "Cold",
+     "Obsessive",
+     "Charmer"
+    ],
+    "count": 2
+   },
+   {
+    "id": "washing-ore",
+    "name": "washing ore in a bucket",
+    "line": "Kneeling on one knee beside one small bucket of water, washing one lump of ore in both hands, the weapon slung on the back, calm. A: the ore dipped into the bucket / B: the ore lifted out of the bucket, dripping, glinting",
+    "temperaments": [
+     "Serene",
+     "Resigned",
+     "Unruffled",
+     "Fearful"
+    ],
+    "count": 2
+   }
+  ],
+  "Nature": [
+   {
+    "id": "hoeing-a-furrow",
+    "name": "hoeing a patch of soil",
+    "line": "Standing, feet apart over one small patch of soil, a hoe in both hands, the weapon slung on the back, steady. A: the hoe raised to chest height over the soil / B: the hoe chopped into the soil, a furrow opening",
+    "temperaments": [
+     "Enduring",
+     "Docile",
+     "Earnest worker",
+     "Resigned"
+    ],
+    "count": 3
+   },
+   {
+    "id": "planting-a-seedling",
+    "name": "planting a seedling",
+    "line": "Kneeling on one knee, lowering one seedling into a small hole at the knee, the weapon slung on the back, a soft smile. A: the seedling held over the hole / B: the soil patted round the seedling",
+    "temperaments": [
+     "Devoted",
+     "Shy",
+     "Serene",
+     "Fearful"
+    ],
+    "count": 8
+   },
+   {
+    "id": "watering-can",
+    "name": "watering a sprout",
+    "line": "Standing, feet apart, a watering can tipped over one small sprout at the boots, the weapon slung on the back, humming. A: the watering can tipped, water sprinkling the sprout / B: the watering can lifted, the sprout glistening",
+    "temperaments": [
+     "Cheerful survivor",
+     "Docile",
+     "Unruffled",
+     "Captured noble"
+    ],
+    "count": 4
+   },
+   {
+    "id": "sickle-harvest",
+    "name": "cutting wheat with a sickle",
+    "line": "Kneeling on one knee by one small stand of ripe wheat, a sickle in one hand, the weapon slung on the back, unhurried. A: the free hand gathering the wheat stalks, the sickle set / B: the sickle drawn through, a sheaf of wheat in the hand",
+    "temperaments": [
+     "Menacing",
+     "Resigned",
+     "Enduring",
+     "Cold"
+    ],
+    "count": 2
+   },
+   {
+    "id": "pruning-a-rose",
+    "name": "pruning a rose stem",
+    "line": "Standing, feet together, one rose stem held in one hand, pruning shears in the other, the weapon slung on the back, fussy. A: the pruning shears opened at the rose stem / B: the pruning shears snipped, a twig falling from the rose",
+    "temperaments": [
+     "Captured noble",
+     "Charmer",
+     "Cold",
+     "Obsessive"
+    ],
+    "count": 2
+   },
+   {
+    "id": "pulling-a-turnip",
+    "name": "pulling up a big turnip",
+    "line": "Bent at the knees with the feet apart, both hands round one big turnip's leaves, the weapon slung on the back, straining. A: leaning back, the turnip stuck in the soil / B: the turnip popped free, held up at the chest",
+    "temperaments": [
+     "Cheerful survivor",
+     "Defiant",
+     "Dramatic",
+     "Masochistic"
+    ],
+    "count": 2
+   }
+  ],
+  "Negotiation": [
+   {
+    "id": "weighing-coins",
+    "name": "weighing coins on a hand scale",
+    "line": "Standing, feet apart, one small hand scale held at chest height, dropping coins into its pan, the weapon slung on the back, eyes on the beam. A: one coin dropped into the scale pan / B: the scale beam settled level",
+    "temperaments": [
+     "Schemer",
+     "Cold",
+     "Earnest worker"
+    ],
+    "count": 4
+   },
+   {
+    "id": "sealing-with-wax",
+    "name": "sealing a letter with a ring",
+    "line": "Standing, feet together, one folded letter held at chest height, pressing a signet ring into its red wax, the weapon slung on the back. A: the ring held over the wax on the letter / B: the ring pressed into the wax, sealed",
+    "temperaments": [
+     "Captured noble",
+     "Cold",
+     "Serene",
+     "Devoted"
+    ],
+    "count": 3
+   },
+   {
+    "id": "abacus-on-the-forearm",
+    "name": "flicking beads on an abacus",
+    "line": "Standing, feet apart, one small abacus on the forearm, flicking its beads with one finger, the weapon slung on the back, a stern tally. A: a bead flicked left on the abacus / B: a row of beads flicked right on the abacus",
+    "temperaments": [
+     "Schemer",
+     "Obsessive",
+     "Earnest worker",
+     "Resentful"
+    ],
+    "count": 3
+   },
+   {
+    "id": "offering-a-ware",
+    "name": "holding up a ware, naming a price",
+    "line": "Standing, feet apart, one small ware held up at chest height toward the right, the weapon slung on the back, a sales smile. A: the ware held up, turned to catch the light / B: the free hand's fingers raised, naming a price",
+    "temperaments": [
+     "Charmer",
+     "Cheerful survivor",
+     "Docile",
+     "Fearful",
+     "Dramatic"
+    ],
+    "count": 6
+   },
+   {
+    "id": "biting-a-coin",
+    "name": "biting a coin to test it",
+    "line": "Standing, feet apart, one gold coin between the teeth, the other hand on the hip, the weapon slung on the back, eyes narrowed. A: the coin bitten, the eyes narrowed / B: the coin held up at eye level, checked for the dent",
+    "temperaments": [
+     "Defiant",
+     "Resigned",
+     "Menacing",
+     "Masochistic"
+    ],
+    "count": 3
+   }
+  ],
+  "Roguery": [
+   {
+    "id": "pouring-with-a-flourish",
+    "name": "pouring wine with a flourish",
+    "line": "Standing, feet together, pouring from one long-spouted jug held up at head height into one goblet at the chest, the weapon slung on the back. A: the jug lifted, a long stream into the goblet / B: the jug righted with a flick, the goblet full",
+    "temperaments": [
+     "Charmer",
+     "Unruffled",
+     "Captured noble",
+     "Masochistic"
+    ],
+    "count": 3
+   },
+   {
+    "id": "riffling-cards",
+    "name": "a riffle of cards for the salon",
+    "line": "Standing, feet apart, one deck of cards riffled from hand to hand at chest height, the weapon slung on the back, a sly grin. A: the deck arched in one hand / B: the cards cascading into the other hand",
+    "temperaments": [
+     "Schemer",
+     "Cold",
+     "Defiant",
+     "Resigned"
+    ],
+    "count": 4
+   },
+   {
+    "id": "court-bow-with-a-rose",
+    "name": "a court bow with a rose",
+    "line": "One foot forward in a court bow, one red rose offered to the right, a hand on the chest, the weapon slung on the back. A: bowing low, the rose held out / B: straightening, the rose lifted to the lips",
+    "temperaments": [
+     "Charmer",
+     "Devoted",
+     "Dramatic",
+     "Captured noble"
+    ],
+    "count": 3
+   },
+   {
+    "id": "gossip-behind-a-fan",
+    "name": "gossip behind an open fan",
+    "line": "Standing, one hip cocked, one open fan held beside the mouth, leaning to whisper toward the right, the weapon slung on the back, sly eyes. A: the fan up, whispering behind it / B: the fan snapped shut, a knowing smile",
+    "temperaments": [
+     "Schemer",
+     "Menacing",
+     "Charmer",
+     "Obsessive"
+    ],
+    "count": 3
+   },
+   {
+    "id": "tray-of-sweets",
+    "name": "offering a tray of sweets",
+    "line": "Standing, feet together, one small silver tray of sweets held flat on one palm toward the right, the weapon slung on the back, a polite bow. A: the tray held out, a small bow / B: one sweet lifted off the tray, offered",
+    "temperaments": [
+     "Docile",
+     "Shy",
+     "Fearful",
+     "Earnest worker"
+    ],
+    "count": 4
+   },
+   {
+    "id": "vanishing-coin",
+    "name": "a coin trick for the nobles",
+    "line": "Standing, feet apart, one silver coin walked across the knuckles at chest height, the weapon slung on the back, a showman's smile. A: the coin on the knuckles / B: the hand opened empty, the coin vanished",
+    "temperaments": [
+     "Dramatic",
+     "Cheerful survivor",
+     "Schemer",
+     "Enduring"
+    ],
+    "count": 3
+   }
+  ],
+  "Smithing": [
+   {
+    "id": "hammer-on-the-anvil",
+    "name": "hammering a bar on the anvil",
+    "line": "Standing, feet apart over one small anvil, the tongs holding a glowing bar on it, the hammer in hand, the weapon slung on the back. A: the hammer drawn up to head height over the anvil / B: the hammer struck down on the glowing bar, sparks flying",
+    "temperaments": [
+     "Enduring",
+     "Defiant",
+     "Earnest worker",
+     "Docile"
+    ],
+    "count": 8
+   },
+   {
+    "id": "quenching-a-blade",
+    "name": "quenching a glowing blade",
+    "line": "Standing, feet apart over one small bucket of water, the tongs holding a glowing blade, the weapon slung on the back, a cool stare. A: the glowing blade held over the bucket / B: the blade plunged into the bucket, steam bursting up",
+    "temperaments": [
+     "Cold",
+     "Serene",
+     "Dramatic",
+     "Menacing"
+    ],
+    "count": 7
+   },
+   {
+    "id": "pumping-bellows",
+    "name": "pumping a small hand bellows",
+    "line": "Kneeling on one knee, one small hand bellows worked at the knee, the weapon slung on the back, cheeks red from the heat. A: the bellows handles pulled open / B: the bellows squeezed shut, a puff of air",
+    "temperaments": [
+     "Docile",
+     "Shy",
+     "Resigned",
+     "Fearful"
+    ],
+    "count": 4
+   },
+   {
+    "id": "whetstone-edge",
+    "name": "sharpening a company blade",
+    "line": "Standing, feet apart, one company blade held in one hand, a whetstone drawn along its edge in the other, the weapon slung on the back. A: the whetstone at the blade's heel / B: the whetstone drawn to the blade's tip",
+    "temperaments": [
+     "Cold",
+     "Schemer",
+     "Obsessive",
+     "Resentful"
+    ],
+    "count": 3
+   },
+   {
+    "id": "oiling-a-spearhead",
+    "name": "oiling a spearhead for the rack",
+    "line": "Standing, feet apart, one company spearhead laid across the forearm, rubbing it with an oiled rag, the weapon slung on the back, unhurried. A: the rag pressed to the spearhead / B: the rag drawn off, the spearhead gleaming",
+    "temperaments": [
+     "Unruffled",
+     "Captured noble",
+     "Devoted"
+    ],
+    "count": 3
+   },
+   {
+    "id": "beating-out-a-dent",
+    "name": "beating a dent out of a helmet",
+    "line": "Kneeling on one knee by one small anvil, a company helmet on it, a small hammer in the other hand, the weapon slung on the back. A: the hammer lifted over the helmet / B: the hammer struck on the helmet's dent",
+    "temperaments": [
+     "Masochistic",
+     "Resentful",
+     "Enduring",
+     "Defiant"
+    ],
+    "count": 2
+   }
+  ],
+  "Survival": [
+   {
+    "id": "herbs-into-a-basket",
+    "name": "picking herbs into a basket",
+    "line": "Kneeling on one knee beside one small basket, picking herbs at the knee, the weapon slung on the back, a quiet smile. A: the fingers pinching an herb stem / B: the herb dropped into the basket",
+    "temperaments": [
+     "Devoted",
+     "Shy",
+     "Serene",
+     "Docile"
+    ],
+    "count": 4
+   },
+   {
+    "id": "gutting-a-fish",
+    "name": "gutting a fish held by the tail",
+    "line": "Standing, feet apart, one fish held up by the tail at chest height, a short knife in the other hand, the weapon slung on the back. A: the knife set at the fish's belly / B: the knife drawn down, the fish opened",
+    "temperaments": [
+     "Menacing",
+     "Resigned",
+     "Cheerful survivor",
+     "Cold"
+    ],
+    "count": 5
+   },
+   {
+    "id": "scraping-a-hide",
+    "name": "scraping a hide on a hoop",
+    "line": "Kneeling on one knee, one small hide laced on a willow hoop on the thigh, scraping it with a knife, the weapon slung on the back. A: the knife set at the top of the hide / B: the knife drawn down the hide, scrapings falling",
+    "temperaments": [
+     "Enduring",
+     "Earnest worker",
+     "Resentful",
+     "Masochistic"
+    ],
+    "count": 4
+   },
+   {
+    "id": "setting-a-snare",
+    "name": "setting a wire snare",
+    "line": "Crouched on the heels, setting one wire snare on a small stake at the boots, the weapon slung on the back, eyes darting up. A: the wire loop opened over the stake / B: the snare set, the hands drawn back slowly",
+    "temperaments": [
+     "Schemer",
+     "Fearful",
+     "Cold"
+    ],
+    "count": 5
+   },
+   {
+    "id": "plucking-a-bird",
+    "name": "plucking a game bird",
+    "line": "Sitting on the heels, one game bird held across the knees, plucking its feathers, the weapon slung on the back, patient. A: a pinch of feathers gripped on the bird / B: the feathers pulled free and drifting",
+    "temperaments": [
+     "Docile",
+     "Resigned",
+     "Unruffled"
+    ],
+    "count": 3
+   },
+   {
+    "id": "hanging-a-brace",
+    "name": "hanging a brace of hares",
+    "line": "Standing, feet apart, one brace of hares held up by the hind legs to a hook at head height, the weapon slung on the back, proud. A: the hares lifted toward the hook / B: the hares hung on the hook, swinging",
+    "temperaments": [
+     "Defiant",
+     "Charmer",
+     "Dramatic"
+    ],
+    "count": 1
+   }
+  ],
+  "Tailoring": [
+   {
+    "id": "cutting-cloth",
+    "name": "cutting cloth with long shears",
+    "line": "Standing, feet together, one length of cloth draped over the forearm, cutting it with long shears, the weapon slung on the back, precise. A: the shears opened on the cloth / B: the shears closed, a clean edge in the cloth",
+    "temperaments": [
+     "Captured noble",
+     "Cold",
+     "Obsessive"
+    ],
+    "count": 4
+   },
+   {
+    "id": "sewing-a-button",
+    "name": "sewing a button on a coat",
+    "line": "Standing, feet apart, one coat panel draped over the forearm, sewing a button on with a needle, the weapon slung on the back. A: the needle pushed through the button / B: the thread drawn out at arm's length from the coat",
+    "temperaments": [
+     "Docile",
+     "Devoted",
+     "Earnest worker",
+     "Shy"
+    ],
+    "count": 8
+   },
+   {
+    "id": "embroidery-hoop",
+    "name": "stitching an embroidery hoop",
+    "line": "Standing, feet together, one embroidery hoop held at chest height, a needle in the other hand, the weapon slung on the back. A: the needle pushed into the hoop / B: the thread drawn out from the hoop at shoulder height",
+    "temperaments": [
+     "Serene",
+     "Shy",
+     "Obsessive",
+     "Charmer"
+    ],
+    "count": 5
+   },
+   {
+    "id": "washboard-scrub",
+    "name": "scrubbing a shirt on a washboard",
+    "line": "Kneeling upright on both knees, one small washboard propped in a tub, scrubbing one shirt on it, the weapon slung on the back, huffing. A: the shirt pushed down the washboard / B: the shirt dragged back up the washboard, suds flying",
+    "temperaments": [
+     "Resentful",
+     "Enduring",
+     "Cheerful survivor",
+     "Masochistic"
+    ],
+    "count": 3
+   },
+   {
+    "id": "wringing-a-sheet",
+    "name": "wringing and snapping a sheet",
+    "line": "Standing, feet apart, one wet sheet held in both hands at chest height, the weapon slung on the back, a hard grip. A: the sheet wrung tight between the fists / B: the sheet snapped out, water spraying",
+    "temperaments": [
+     "Defiant",
+     "Unruffled",
+     "Resigned",
+     "Fearful"
+    ],
+    "count": 3
+   },
+   {
+    "id": "drop-spindle",
+    "name": "spinning thread on a drop spindle",
+    "line": "Standing, feet together, a drop spindle twirling at knee height below one hand, a tuft of wool in the other, the weapon slung on the back. A: the spindle twirled, thread lengthening / B: the thread wound onto the spindle",
+    "temperaments": [
+     "Serene",
+     "Resigned",
+     "Cold"
+    ],
+    "count": 2
+   }
+  ]
+ },
+ "face-neutral": [
+  {
+   "id": "warm-smile",
+   "name": "a warm, kind smile",
+   "line": "a soft, warm smile, the eyes kind and relaxed",
+   "temperaments": [
+    "Devoted",
+    "Docile",
+    "Serene",
+    "Cheerful survivor"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 30
+  },
+  {
+   "id": "bright-grin",
+   "name": "a bright, eager grin",
+   "line": "a bright open grin, the eyes wide and eager",
+   "temperaments": [
+    "Cheerful survivor",
+    "Docile",
+    "Earnest worker"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 18
+  },
+  {
+   "id": "cool-down-the-nose",
+   "name": "a cool look down the nose",
+   "line": "a cool look down the nose, one brow faintly raised",
+   "temperaments": [
+    "Captured noble",
+    "Cold",
+    "Schemer",
+    "Menacing"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 20
+  },
+  {
+   "id": "heavy-lidded-half-smile",
+   "name": "a heavy-lidded half-smile",
+   "line": "a slow, heavy-lidded half-smile, the head tilted a touch",
+   "temperaments": [
+    "Charmer",
+    "Unruffled",
+    "Masochistic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 20
+  },
+  {
+   "id": "thin-cruel-smile",
+   "name": "a thin, cruel little smile",
+   "line": "a thin, cruel little smile, the eyes narrowed and amused",
+   "temperaments": [
+    "Menacing",
+    "Schemer",
+    "Obsessive"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 14
+  },
+  {
+   "id": "level-stare",
+   "name": "a calm, level stare",
+   "line": "a calm, level gaze, the mouth a quiet, straight line",
+   "temperaments": [
+    "Enduring",
+    "Cold",
+    "Resigned",
+    "Serene"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 25
+  },
+  {
+   "id": "sulky-scowl",
+   "name": "a sulky scowl",
+   "line": "a sulky scowl, the brows pulled down, the lips pushed out",
+   "temperaments": [
+    "Defiant",
+    "Resentful"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 15
+  },
+  {
+   "id": "wary-look",
+   "name": "a wary, nervous look",
+   "line": "a wary, nervous look, the brows tilted up, the lips pressed together",
+   "temperaments": [
+    "Fearful",
+    "Shy"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 2
+  },
+  {
+   "id": "earnest-focus",
+   "name": "an earnest, determined look",
+   "line": "a determined, earnest look, the brows knit, the chin up",
+   "temperaments": [
+    "Earnest worker",
+    "Devoted",
+    "Enduring"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 12
+  },
+  {
+   "id": "stage-poise",
+   "name": "a poised stage look",
+   "line": "a poised stage look, the chin high, a knowing little smirk",
+   "temperaments": [
+    "Dramatic",
+    "Captured noble",
+    "Charmer"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 15
+  },
+  {
+   "id": "tired-flat",
+   "name": "tired, unbothered eyes",
+   "line": "half-lidded, tired eyes and a flat, unbothered mouth",
+   "temperaments": [
+    "Resigned",
+    "Unruffled",
+    "Resentful"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 12
+  },
+  {
+   "id": "flushed-eager",
+   "name": "a faint flush, a small eager smile",
+   "line": "a faint flush on the cheeks, a small eager smile, the eyes bright",
+   "temperaments": [
+    "Masochistic",
+    "Obsessive",
+    "Fearful"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 4
+  },
+  {
+   "id": "cocky-half-grin",
+   "name": "a cocky, lopsided half-grin",
+   "line": "a cocky, lopsided half-grin, one brow cocked up",
+   "temperaments": [
+    "Defiant",
+    "Dramatic",
+    "Cheerful survivor",
+    "Charmer"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 12
+  },
+  {
+   "id": "shy-small-smile",
+   "name": "a shy small smile",
+   "line": "a shy small smile, the cheeks faintly pink, the chin tucked",
+   "temperaments": [
+    "Shy",
+    "Docile",
+    "Fearful"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 10
+  }
+ ],
+ "face-happy": [
+  {
+   "id": "big-laugh",
+   "name": "a big open-mouthed laugh",
+   "line": "a big open-mouthed laugh, the eyes squeezed shut, the head tipped back",
+   "temperaments": [
+    "Cheerful survivor",
+    "Dramatic",
+    "Defiant",
+    "Menacing"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 30
+  },
+  {
+   "id": "cocky-wink",
+   "name": "a cocky grin and a wink",
+   "line": "a cocky grin and a wink, one fang or tooth showing",
+   "temperaments": [
+    "Charmer",
+    "Defiant",
+    "Schemer",
+    "Cheerful survivor"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 20
+  },
+  {
+   "id": "crinkled-smile",
+   "name": "a warm, crinkle-eyed smile",
+   "line": "a warm, gentle smile, the eyes crinkled nearly shut",
+   "temperaments": [
+    "Devoted",
+    "Docile",
+    "Serene",
+    "Enduring"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 30
+  },
+  {
+   "id": "barest-smile",
+   "name": "the barest smile and a nod",
+   "line": "the barest smile at one corner of the mouth, a short nod",
+   "temperaments": [
+    "Cold",
+    "Enduring",
+    "Resigned",
+    "Resentful",
+    "Earnest worker"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 25
+  },
+  {
+   "id": "haughty-laugh",
+   "name": "a haughty laugh behind the hand",
+   "line": "a haughty laugh behind the back of one hand, the chin high",
+   "temperaments": [
+    "Captured noble",
+    "Dramatic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 12
+  },
+  {
+   "id": "proud-blush",
+   "name": "an earnest, proud blush",
+   "line": "an earnest, proud smile, a small blush, the chest puffed out",
+   "temperaments": [
+    "Earnest worker",
+    "Shy",
+    "Docile",
+    "Captured noble"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 15
+  },
+  {
+   "id": "relieved-teary",
+   "name": "a relieved, teary smile",
+   "line": "a relieved, teary smile, one hand pressed to the chest",
+   "temperaments": [
+    "Fearful",
+    "Devoted",
+    "Shy"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 3
+  },
+  {
+   "id": "wild-grin",
+   "name": "a wild, toothy grin",
+   "line": "a wild toothy grin, the eyes blazing with glee",
+   "temperaments": [
+    "Menacing",
+    "Masochistic",
+    "Obsessive"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 12
+  },
+  {
+   "id": "knew-it-all-along",
+   "name": "a smug, closed-eyed smile",
+   "line": "a smug, closed-eyed smile, as if they knew it all along",
+   "temperaments": [
+    "Schemer",
+    "Cold",
+    "Unruffled",
+    "Serene"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 15
+  },
+  {
+   "id": "lazy-grin",
+   "name": "a lazy, pleased grin",
+   "line": "a lazy, easy grin, the eyes half-lidded and pleased",
+   "temperaments": [
+    "Unruffled",
+    "Resigned",
+    "Charmer"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 12
+  },
+  {
+   "id": "flushed-dreamy",
+   "name": "a flushed, dreamy smile",
+   "line": "a flushed, dreamy smile, the eyes glazed and shining",
+   "temperaments": [
+    "Obsessive",
+    "Masochistic",
+    "Fearful"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 6
+  },
+  {
+   "id": "grudging-smirk",
+   "name": "a grudging smirk",
+   "line": "a grudging smirk, the eyes rolled aside, the cheeks a touch pink",
+   "temperaments": [
+    "Resentful",
+    "Defiant",
+    "Shy"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 8
+  }
+ ],
+ "face-serious": [
+  {
+   "id": "hard-glare",
+   "name": "a hard glare, jaw set",
+   "line": "a hard glare, the brows down, the jaw set",
+   "temperaments": [
+    "Defiant",
+    "Enduring",
+    "Earnest worker"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 30
+  },
+  {
+   "id": "cold-narrowed-eyes",
+   "name": "cold, narrowed eyes",
+   "line": "the eyes cold and narrowed, the mouth a thin, still line",
+   "temperaments": [
+    "Cold",
+    "Captured noble",
+    "Schemer",
+    "Charmer"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 30
+  },
+  {
+   "id": "smile-left-eyes-empty",
+   "name": "the smile stays, the eyes go empty",
+   "line": "the smile still there, the eyes gone wide, dark and unblinking",
+   "temperaments": [
+    "Obsessive",
+    "Menacing",
+    "Schemer"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 8
+  },
+  {
+   "id": "bared-snarl",
+   "name": "a bared-teeth snarl",
+   "line": "a bared-teeth snarl, the eyes burning, the brows slammed down",
+   "temperaments": [
+    "Menacing",
+    "Defiant",
+    "Resentful"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 12
+  },
+  {
+   "id": "steady-squint",
+   "name": "a steady, aiming squint",
+   "line": "a steady, focused squint, one eye narrowed, the lips pressed",
+   "temperaments": [
+    "Devoted",
+    "Earnest worker",
+    "Enduring"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 12
+  },
+  {
+   "id": "stern-down-the-nose",
+   "name": "a stern stare down the nose",
+   "line": "a stern stare down the nose, the chin raised, the nostrils flared",
+   "temperaments": [
+    "Captured noble",
+    "Dramatic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 10
+  },
+  {
+   "id": "unbreakable-calm",
+   "name": "a calm, unbreakable stare",
+   "line": "a calm, unbreakable stare, the eyes fixed and perfectly still",
+   "temperaments": [
+    "Serene",
+    "Unruffled",
+    "Docile",
+    "Resigned"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 12
+  },
+  {
+   "id": "scared-but-set",
+   "name": "pale, but the jaw set",
+   "line": "pale and sweating, the brows tilted up, but the jaw set firm",
+   "temperaments": [
+    "Fearful",
+    "Shy"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 2
+  },
+  {
+   "id": "lids-lifted",
+   "name": "the heavy lids lifted for once",
+   "line": "the heavy lids lifted for once, the eyes sharp, the jaw set",
+   "temperaments": [
+    "Resigned",
+    "Unruffled",
+    "Serene"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 6
+  },
+  {
+   "id": "blazing-glare",
+   "name": "a fierce, blazing glare",
+   "line": "a fierce, blazing glare, the brows angled high, the teeth showing",
+   "temperaments": [
+    "Dramatic",
+    "Charmer"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 8
+  },
+  {
+   "id": "thrilled-glint",
+   "name": "a tight grin, eyes glinting",
+   "line": "a tight, flushed grin, the eyes glinting at the danger",
+   "temperaments": [
+    "Masochistic",
+    "Cheerful survivor"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 3
+  },
+  {
+   "id": "grin-gone-flat",
+   "name": "the grin gone flat",
+   "line": "the grin gone flat, a determined frown, the eyes bright and hard",
+   "temperaments": [
+    "Cheerful survivor",
+    "Docile",
+    "Devoted"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 15
+  },
+  {
+   "id": "bitter-sneer",
+   "name": "a bitter, curled lip",
+   "line": "a bitter, curled lip, the eyes narrowed in contempt",
+   "temperaments": [
+    "Resentful",
+    "Cold",
+    "Masochistic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 5
+  },
+  {
+   "id": "quiet-resolve",
+   "name": "quiet, shining resolve",
+   "line": "the eyes wet but lifted, the lips pressed tight in quiet resolve",
+   "temperaments": [
+    "Fearful",
+    "Shy",
+    "Obsessive"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 3
+  }
+ ],
+ "face-shocked": [
+  {
+   "id": "white-circle-eyes",
+   "name": "white-circle eyes, squiggle mouth",
+   "line": "the eyes turned to big blank white circles, a squiggle mouth, a huge sweat drop",
+   "temperaments": [
+    "Cheerful survivor",
+    "Docile",
+    "Dramatic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 25
+  },
+  {
+   "id": "dot-eyes-jaw-drop",
+   "name": "dot eyes, the jaw dropped",
+   "line": "tiny dot eyes, the jaw dropped long and slack, shock lines beside the head",
+   "temperaments": [
+    "Docile",
+    "Earnest worker",
+    "Resigned"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 15
+  },
+  {
+   "id": "pinprick-pupils",
+   "name": "pinprick pupils, ears shot up",
+   "line": "bulging eyes, the pupils shrunk to pinpricks, the ears and hair shot straight up",
+   "temperaments": [
+    "Fearful",
+    "Earnest worker",
+    "Defiant"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 15
+  },
+  {
+   "id": "steam-from-the-ears",
+   "name": "red to the ears, steam puffing",
+   "line": "bright red to the ears, steam puffs rising, the eyes squeezed into arcs",
+   "temperaments": [
+    "Shy",
+    "Captured noble",
+    "Masochistic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 18
+  },
+  {
+   "id": "vein-mark-shout",
+   "name": "a mid-shout with a vein mark",
+   "line": "the brows shot up and together, the mouth open mid-shout, a cross-shaped vein mark",
+   "temperaments": [
+    "Defiant",
+    "Resentful",
+    "Dramatic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 15
+  },
+  {
+   "id": "drained-pale",
+   "name": "drained pale and frozen",
+   "line": "the face drained pale, blue shadow lines down the brow, the eyes wide and frozen",
+   "temperaments": [
+    "Fearful",
+    "Schemer",
+    "Resigned"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 8
+  },
+  {
+   "id": "twitching-smile",
+   "name": "a frozen smile, one eye twitching",
+   "line": "a polite smile frozen in place, one eye twitching, a sweat drop sliding down",
+   "temperaments": [
+    "Captured noble",
+    "Charmer",
+    "Schemer",
+    "Cold"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 18
+  },
+  {
+   "id": "hand-over-the-mouth",
+   "name": "a gasp behind one hand",
+   "line": "the eyes wide and shining, one hand pressed over the mouth, a small gasp",
+   "temperaments": [
+    "Devoted",
+    "Shy",
+    "Serene"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 12
+  },
+  {
+   "id": "spiral-eyes",
+   "name": "spiral eyes, a blushing zigzag mouth",
+   "line": "swirling spiral eyes, a blushing face, the mouth a wobbly zigzag",
+   "temperaments": [
+    "Obsessive",
+    "Cheerful survivor",
+    "Masochistic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 4
+  },
+  {
+   "id": "deadpan-dots",
+   "name": "a deadpan blink, dot eyes",
+   "line": "a flat blink, the eyes gone to dots, the mouth a short straight line",
+   "temperaments": [
+    "Cold",
+    "Enduring",
+    "Unruffled",
+    "Serene"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 15
+  },
+  {
+   "id": "wobbling-lip",
+   "name": "a wobbling lip, holding it in",
+   "line": "the eyes watery and wide, the lower lip wobbling, a stubborn pout held in",
+   "temperaments": [
+    "Resentful",
+    "Enduring",
+    "Devoted"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 5
+  },
+  {
+   "id": "soul-escaping",
+   "name": "the soul drifting out",
+   "line": "a little white ghost puff drifting out of the open mouth, the eyes blank",
+   "temperaments": [
+    "Resigned",
+    "Unruffled",
+    "Dramatic"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 3
+  },
+  {
+   "id": "smirk-stuck-eyes-wide",
+   "name": "the smirk stuck, the eyes snapped wide",
+   "line": "the cold smirk stuck in place, the eyes snapped wide, a vein throbbing at the temple",
+   "temperaments": [
+    "Menacing",
+    "Obsessive",
+    "Charmer"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 10
+  },
+  {
+   "id": "nervous-grin",
+   "name": "a nervous, gritted grin",
+   "line": "gritted teeth in a nervous grin, a sweat drop, the eyes darting aside",
+   "temperaments": [
+    "Charmer",
+    "Menacing",
+    "Defiant"
+   ],
+   "kits": [
+    "any"
+   ],
+   "count": 12
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "sq": {
+  "source": "raw/sep/hedran-sq.png",
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent_pct": 45.2,
+  "lines": {
+   "vertical": {
+    "px": [
+     739,
+     745
+    ],
+    "width": 7,
+    "from_y": 0,
+    "to_y": 1023,
+    "last_y": 1023
+   },
+   "horizontal": [
+    {
+     "px": [
+      256,
+      260
+     ],
+     "width": 5,
+     "from_x": 746,
+     "to_x": 1023,
+     "last_x": 1023
+    },
+    {
+     "px": [
+      500,
+      504
+     ],
+     "width": 5,
+     "from_x": 746,
+     "to_x": 1023,
+     "last_x": 1023
+    },
+    {
+     "px": [
+      756,
+      761
+     ],
+     "width": 6,
+     "from_x": 746,
+     "to_x": 1023,
+     "last_x": 1023
+    }
+   ]
+  },
+  "splash": {
+   "crop": [
+    0,
+    0,
+    739,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "margins_px": {
+    "top": 7,
+    "bottom": 18,
+    "left": 15,
+    "right_to_separator": 20
+   },
+   "file": "out/hedran-sq-splash.webp"
+  },
+  "faces": {
+   "face": {
+    "crop": [
+     746,
+     0,
+     1024,
+     256
+    ],
+    "part_w_h": [
+     278,
+     256
+    ],
+    "squareness_w_over_h": 1.086,
+    "edges_px": {
+     "top": 0,
+     "bottom": 335,
+     "left": 8,
+     "right": 0
+    },
+    "pass": false,
+    "space_above_px": 5
+   },
+   "face-happy": {
+    "crop": [
+     746,
+     261,
+     1024,
+     500
+    ],
+    "part_w_h": [
+     278,
+     239
+    ],
+    "squareness_w_over_h": 1.163,
+    "edges_px": {
+     "top": 21,
+     "bottom": 368,
+     "left": 0,
+     "right": 0
+    },
+    "pass": false,
+    "space_above_px": 0
+   },
+   "face-serious": {
+    "crop": [
+     746,
+     505,
+     1024,
+     756
+    ],
+    "part_w_h": [
+     278,
+     251
+    ],
+    "squareness_w_over_h": 1.108,
+    "edges_px": {
+     "top": 38,
+     "bottom": 391,
+     "left": 1,
+     "right": 0
+    },
+    "pass": false,
+    "space_above_px": 0
+   },
+   "face-shocked": {
+    "crop": [
+     746,
+     762,
+     1024,
+     1024
+    ],
+    "part_w_h": [
+     278,
+     262
+    ],
+    "squareness_w_over_h": 1.061,
+    "edges_px": {
+     "top": 0,
+     "bottom": 540,
+     "left": 41,
+     "right": 0
+    },
+    "pass": false,
+    "space_above_px": 6
+   }
+  },
+  "faces_found": 4,
+  "faces_file": "out/hedran-sq-faces.webp",
+  "raw_file": "out/raw/hedran-sq-raw.webp",
+  "pass": false
+ }
+}
