@@ -6,6 +6,7 @@ import { choices, newGame, step } from '../src/engine';
 import type { ArtSet, Choice, Merc, UnitLook } from '../src/engine/types';
 import { artBase, frameClass, isV3, mercFace, mercImg, mercPlay, sheetCm, shownCm } from '../src/web/look';
 import { mercSheetOf } from '../src/web/stage/assets';
+import { Actor, CANVAS_PPC, type Sheet } from '../src/web/stage/actor';
 import { redrawGame, startRedraw } from '../src/web/redraw';
 import { pushToast } from '../src/web/kit';
 
@@ -50,6 +51,24 @@ describe('D-1211: the shown height', () => {
     expect(after.base).toBe(before.base);
     expect(after.cm).toBe(m.heightCm);
     expect(after.cm).not.toBe(before.cm);
+  });
+});
+
+describe('D-1215: a regenerated set on the stage', () => {
+  // the 2026-12-02 live run: a 182 cm halberdier whose idle box (502 px) runs from the halberd tip to the feet; on the box he stood 17% short
+  const sheet = (ref: ReturnType<typeof mercSheetOf>): Sheet => ({ ...ref!, read: { frames: { idle: { role: 'idle', size: [640, 512], box: [207, 0, 457, 502], items: [], sources: [], points: { ground: [339, 501.8] } } }, arcs: {} }, img: {}, material: 'flesh', body: '#fff', fallback: false } as unknown as Sheet);
+  it('stands at the scale its height read set, not at its idle box (a weapon held up is not height)', () => {
+    const m = { ...merc(), heightCm: 182, artSet: { ...ART, drawnCm: 182 } }, ref = mercSheetOf(m)!;
+    expect(ref).toMatchObject({ cm: 182, drawnCm: 182 });
+    const a = new Actor({} as never, m.id, sheet(ref), 0, 1, 0.85);
+    expect(182 * CANVAS_PPC * a.k).toBeCloseTo(182 * 0.85, 6); // 182 cm of the canvas is 182 cm on the stage
+    const taller = new Actor({} as never, m.id, sheet(mercSheetOf({ ...m, heightCm: 190 })), 0, 1, 0.85);
+    expect(taller.k / a.k).toBeCloseTo(190 / 182, 9); // a height edit rescales from the drawn height
+  });
+  it('a shared sheet still maps its idle box to its height', () => {
+    const ref = mercSheetOf(merc())!;
+    expect(ref.drawnCm).toBeUndefined();
+    expect(new Actor({} as never, 'x', sheet(ref), 0, 1, 0.85).figH()).toBeCloseTo(ref.cm * 0.85, 6);
   });
 });
 

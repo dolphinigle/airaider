@@ -14,7 +14,11 @@ export interface FxArc { item?: string; shape: string; from: P2; to: P2; via?: P
 export interface FxRead { v?: number; set?: string; layout?: string; frames: Record<string, FxFrame>; arcs: Record<string, FxArc>; checks?: { ok: boolean; flags: string[] } }
 
 /** Where a unit's art lives. `base` is the sheet's URL prefix: frames at `${base}-${role}.webp`, the read at `${base}.fx.json`. */
-export interface SheetRef { base: string; kind: 'merc' | 'foe'; cm: number; material?: string }
+/** `drawnCm`: a regenerated set (D-1215) is cut at one scale, CANVAS_PPC px a cm at this height (its height read), so the actor scales by
+ * it; any other sheet maps its idle's box to `cm`, which counts a weapon held up over the head as height. */
+export interface SheetRef { base: string; kind: 'merc' | 'foe'; cm: number; material?: string; drawnCm?: number }
+/** The regenerate's cut canvas: 220 cm on 501 px (server/unitart/cut.py PPC_CANVAS). */
+export const CANVAS_PPC = 501 / 220;
 /** A loaded sheet: the read (or a fallback built from the frames' alpha when the read is missing) and the frame images. */
 export interface Sheet extends SheetRef { read: FxRead; img: Record<string, HTMLImageElement>; material: string; body: string; fallback: boolean }
 
@@ -146,7 +150,7 @@ export class Actor {
   onFrame: ((u: Actor, role: string, prev: string) => void) | null = null;
   constructor(public w: World, public id: string, sheet: Sheet, public x: number, public f: 1 | -1, pxPerCm: number, public side: 'squad' | 'foe' = 'squad', public boss = false) {
     this.S = sheet; const idle = sheet.read.frames.idle!; this.fh = idle.box[3] - idle.box[1];
-    this.k = (sheet.cm * pxPerCm) / this.fh; this.gx0 = idle.points.ground[0]; this.H = idle.size[1];
+    this.k = sheet.drawnCm ? (sheet.cm / sheet.drawnCm) * pxPerCm / CANVAS_PPC : (sheet.cm * pxPerCm) / this.fh; this.gx0 = idle.points.ground[0]; this.H = idle.size[1];
     if (boss) this.st.aura = 'boss';
   }
   has(role: string): boolean { return !!this.S.read.frames[role]; }

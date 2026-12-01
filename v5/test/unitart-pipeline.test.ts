@@ -2,7 +2,7 @@
 // answer and its two v76 images (Firoz) as the canned replies, the real cut.py with a canned height read (E-0429's Haiku read), no effects
 // read and no Haiku check (--no-ai, --no-fx). Also the job store, the prices and the image calls' request shapes.
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs';
+import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { afterAll, describe, expect, it } from 'vitest';
@@ -138,4 +138,23 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     for (const x of files) if (/\.(json|txt)$/.test(x)) expect(readFileSync(join(run, x), 'utf8')).not.toContain('sk-');
     expect(existsSync(join(run, 'u.fx.json'))).toBe(false); // --no-fx
   }, 180_000);
+});
+
+describe('the height read check (cut.py)', () => {
+  it('keeps a head read below a haft held up over the head (the 2026-12-02 live run: halberd tip 57 px above the skull)', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'unitart-')); tmp.push(dir);
+    const read = join(dir, 'read.json');
+    // an idle: a 4 px haft from row 10, a 40 px head from row 60, a 60 px body to row 350; the read puts the skull at 62, the feet at 350
+    const py = `import sys, json; sys.path.insert(0, sys.argv[1]); import numpy as np; import cut
+a = np.zeros((356, 255, 4), np.uint8); a[10:60, 100:104] = 255; a[60:100, 80:120] = 255; a[100:351, 70:130] = 255
+fi = {'alpha_top': 10, 'alpha_bottom': 350, 'alpha_height_px': 341}
+print(json.dumps(cut.height_read(a, fi, 180.0, sys.argv[2], False)))`;
+    writeFileSync(read, JSON.stringify({ skull_top: 62, feet_bottom: 350 }));
+    const r = spawnSync('python3', ['-c', py, resolve(__dirname, '../server/unitart'), dir], { encoding: 'utf8', env: { ...process.env, UNITART_READ: read } });
+    const out = JSON.parse(r.stdout) as Record<string, unknown>;
+    expect(out).toMatchObject({ wide_top_px: 60, source: 'haiku', skull_top_px: 62 });
+    writeFileSync(read, JSON.stringify({ skull_top: 120, feet_bottom: 350 })); // a read at the chest still falls back to the alpha box
+    const bad = JSON.parse(spawnSync('python3', ['-c', py, resolve(__dirname, '../server/unitart'), dir], { encoding: 'utf8', env: { ...process.env, UNITART_READ: read } }).stdout) as Record<string, unknown>;
+    expect(bad).toMatchObject({ source: 'alpha', skull_top_px: 10 });
+  });
 });

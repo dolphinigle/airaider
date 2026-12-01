@@ -31,7 +31,8 @@ TOUCH_PX = 3           # a side is touched when more than 3 px of figure lie on 
 BORDER_PCT = 10        # a border line: an outer 2 px side more than 10% cyan (the separators that end at an edge give 1-3%)
 STAND_BAND = (90, 110) # a standing frame's height against the idle's, in %
 READ_OFF_PX = 20       # the height read is kept when the feet are within 20 px of the idle's alpha bottom, the head within 20 px above
-HEAD_BELOW = 0.15      # its alpha top and at most 15% of its alpha height below it (horns, ears, a crest lie above the skull; Hedran: 22 px)
+HEAD_BELOW = 0.15      # its alpha top and at most 15% of its alpha height below it (horns, ears, a crest lie above the skull; Hedran: 22 px),
+HEAD_WIDE = 0.10       # or within 20 px of the first row a head wide (10% of the alpha height): a polearm held up stands above the head
 
 ASK = """The image shows one game character sprite (a standing idle pose) on a grey background, with a ruler on both sides: a tick every 5 px and a number every 25 px, the numbers counting px from the top of the sprite's frame.
 Give two ruler readings, each to 5 px:
@@ -212,10 +213,19 @@ def first_json(text):
         except ValueError: return None
 
 
+def wide_top(mask, w):
+    """The first row whose longest run of figure is at least w px (the top of the head when a narrow haft or horn stands above it)."""
+    for y, row in enumerate(mask):
+        d = np.diff(np.concatenate(([0], row.astype(np.int8), [0]))); starts, ends = np.where(d == 1)[0], np.where(d == -1)[0]
+        if len(starts) and (ends - starts).max() >= w: return int(y)
+    return int(mask.shape[0])
+
+
 def height_read(idle_rgba, fi, cm, rundir, no_ai):
     """free.py's idle read, checked against the idle's own alpha box; failing that, the alpha box itself (unit-art.md section 7)."""
     rp = os.path.join(rundir, 'idle-ruler.jpg'); ruler(idle_rgba, rp)
-    r = {'alpha_top_px': fi['alpha_top'], 'alpha_bottom_px': fi['alpha_bottom'], 'height_cm': cm, 'cli_cost_usd': 0}
+    r = {'alpha_top_px': fi['alpha_top'], 'alpha_bottom_px': fi['alpha_bottom'], 'wide_top_px': wide_top(idle_rgba[..., 3] > 0, HEAD_WIDE * fi['alpha_height_px']),
+         'height_cm': cm, 'cli_cost_usd': 0}
     raw = None; canned = os.environ.get('UNITART_READ')
     if canned:
         d = json.load(open(canned)); raw = d['answer_raw'] if 'answer_raw' in d else json.dumps(d); r['from'] = 'fixture'
@@ -228,8 +238,8 @@ def height_read(idle_rgba, fi, cm, rundir, no_ai):
     num = lambda v: isinstance(v, (int, float)) and not isinstance(v, bool)
     if num(head) and num(feet):
         r['skull_top_read_px'], r['feet_bottom_read_px'] = float(head), float(feet)
-        below = max(READ_OFF_PX, HEAD_BELOW * fi['alpha_height_px'])
-        good = (fi['alpha_top'] - READ_OFF_PX <= head <= fi['alpha_top'] + below) and abs(feet - fi['alpha_bottom']) <= READ_OFF_PX and feet > head
+        below = max(fi['alpha_top'] + max(READ_OFF_PX, HEAD_BELOW * fi['alpha_height_px']), r['wide_top_px'] + READ_OFF_PX)
+        good = (fi['alpha_top'] - READ_OFF_PX <= head <= below) and abs(feet - fi['alpha_bottom']) <= READ_OFF_PX and feet > head
         if not good: r['why_alpha'] = 'the read is too far from the figure'
     else:
         good = False; r['why_alpha'] = 'no read' if not raw else 'no usable numbers in the read'

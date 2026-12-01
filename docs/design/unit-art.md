@@ -75,7 +75,7 @@ Every step has a working reference in E-0429 (`experiments/E-0429-merc-look-sugg
 Settled by the designer (D-1216): edits never call the AI and never rewrite the bio; the suggestions stay inspiration; bulge is dealt with the body, fur with the race.
 
 For the builder (Claude's, flagged):
-- A failed height read (no answer, or head or feet off the idle's own alpha box by more than about 20 px): fall back to the idle's alpha box. Untested.
+- A failed height read (no answer, or head or feet off the idle's own alpha box by more than about 20 px): fall back to the idle's alpha box. The first live run (2026-12-02) showed the check too strict: a halberd held up stood 57 px above the skull, so a right read was thrown away and the merc came out 18% short. The head may now also lie within 20 px of the idle's first head-wide row (10% of its alpha height; cut.py `wide_top`).
 - Hedran's bottom row stood 10-12 px above the image bottom in all four of his sheets; the cutter and the read tolerate it, the ground comes from the pixels.
 - A frame that fails the edge check is shown anyway (no re-rolls); the player can regenerate.
 

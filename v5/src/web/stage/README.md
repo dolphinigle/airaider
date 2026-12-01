@@ -37,7 +37,7 @@ await stage.preload({ rooms: [...slugs], curios: [...slugs], sheets: [mercSheet(
 await stage.play(beats);    // resolves when the last beat has played (or Skip)
 ```
 
-- **Merc sheets:** `mercSheet('northerner-man/weapon-and-shield')` takes the art key (`img/units/<key>-<pose>.webp` + `<key>.fx.json`). The cm come from `unit-art.json`. A merc on the stage uses `mercSheetOf(m)`: its own regenerated set (`img/gen/<run>/u`, D-1215) or its shared sheet, at its own height (`heightCm`, D-1211).
+- **Merc sheets:** `mercSheet('northerner-man/weapon-and-shield')` takes the art key (`img/units/<key>-<pose>.webp` + `<key>.fx.json`). The cm come from `unit-art.json`. A merc on the stage uses `mercSheetOf(m)`: its own regenerated set (`img/gen/<run>/u`, D-1215) or its shared sheet, at its own height (`heightCm`, D-1211). A shared sheet maps its idle's box to the height; a regenerated set carries `drawnCm` and stands at the cut's canvas scale (`CANVAS_PPC`), so a weapon held up over the head does not count as height.
 - **Foe sheets:** `foeSheet('Cultists')` takes a type name or slug (`img/units/foes/type/<slug>-<pose>.webp` + `.fx.json`). The cm come from `foe-art.json`, the material from `FOE_MATERIAL`.
 - **Missing reads:** a missing or broken read falls back to body points from the frame's alpha, with centre hits and a body aura (point 196).
 - **Room and curio art:** read from `loc/<location.dir>/cut/room-<slug>.png` and `curio-<slug>-closed|open.png`, each with its `.particles.json`. `v5/public/loc` must link to `/home/irvan/airaider-assets/locations`.
