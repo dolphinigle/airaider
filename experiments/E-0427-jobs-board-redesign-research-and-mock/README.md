@@ -5,7 +5,7 @@ date: 2026-12-01
 status: done              # planned | running | done | abandoned
 type: research            # sim | playtest | lab | judge | research
 question: How should the jobs board, now the main way to move workers (D-1103 point 803), make assigning about 30 mercs and thralls to about 30 buildings in the hold satisfying, not a spreadsheet?
-verdict: v3 (D-1103 point 818) groups the board by function, six districts, with the game's own art; awaiting the designer. v1's verdict, since overruled on the layout - Its own one-screen board laid out as the hold's twin (the same floors and places), every slot visible; picking up a face lights every slot with the level it would work at, a star on the best and a ghost of the gauge's change; a quick juicy drop; a loud bench of idle units with one Fill bench button that never moves anyone placed; the board opens on what changed. No priority grids, presets or sliders. Awaiting the designer.
+verdict: v4 (D-1103 point 819) keeps the grouping by function and the game's own art, shows five things a building with the detail on the one picked, and lists the company on the right; awaiting the designer. v3 (point 818, six dense districts) was overwhelming. v1's verdict, since overruled on the layout - Its own one-screen board laid out as the hold's twin (the same floors and places), every slot visible; picking up a face lights every slot with the level it would work at, a star on the best and a ghost of the gauge's change; a quick juicy drop; a loud bench of idle units with one Fill bench button that never moves anyone placed; the board opens on what changed. No priority grids, presets or sliders. Awaiting the designer.
 decisions: []
 commit: 6d08baa26         # main at the start; nothing in the game changed
 ---
@@ -54,6 +54,23 @@ Checks: in code, no element clipped or off the screen in four states, every imag
 
 Claude's drafts in it, for the designer: the six names (the build menu says Morale, Farmland, Industry, Prestige, Quests, Thralls); two card sizes against one; the top bar leading with what is wrong; a district paging when the late game outgrows one view (eleven workshops, eight Prestige buildings). Not in the mock: dragging, tile painting, upgrades.
 
+## v4 (D-1103 point 819)
+
+The designer, verbatim, on v3: "thats overwhelming. -- i think in general we want the merc list to be on the right like before? can you figure out / draft way to make it not that crazy?"
+
+v4 (`page/v4/index.html`, https://claude.ai/artifact/MX6XdHhJUx2897piZhUWPY; the art from `page/v3/assets.py`) keeps v3's grouping by function and its real art, and shows far less at once:
+
+- **A building at rest shows five things:** picture and name (with the upgrade pips), the skill it wants as its icon, ONE number (work, a need's Morale, Prestige, Control), the goods it makes or serves as pictures only (red frame: none left), the faces with their level in that skill and "+" for open places. A flag only when something is wrong (unmet, unruly, squad away).
+- **Four plain rows:** Gathering, Crafting, Needs, then Prestige, Company and Thralls sharing the last; every tile the same size on a seven-column grid. Group labels are plain text; colour means state only (red needs action, green fits, gold is held).
+- **The company is a list on the right:** Idle first, then Working, then Away; each row a face, the name, where they are, their three best skills with levels. It replaces the bottom tray on this screen.
+- **Detail for the one building picked:** clicking a building turns the right panel into that building: its number, the tiles filled and spare work, each good made with stock and trend, what it uses and where that comes from (red when short), who works there with the work each adds, and who fits, best first, with the work they would add; one click places them.
+- **The top bar says one thing:** what you are doing (moving a unit, with the best fit named), or what needs action; each chip opens the building that fixes it ("Clothing unmet" opens the Tailor).
+- A held face lights the buildings it can take, the best flagged, with the number's `from -> to` and the work added on the seat; the rest dim.
+
+Checks: in code, nothing clipped, spilling or off the screen in the rest, held, picked, placed and filled states and with six different buildings picked; one Haiku read of four crops (`page/v4/read.py`, $0.005): nothing cut off, "busy but orderly" for the board, "mostly calm" for the list; low-contrast greys raised after it.
+
+Claude's drafts in it, for the designer: the right list replacing the bottom tray on this screen only or on every screen (D-0700 put the tray at the bottom); what a building shows at rest (the goods pictures are the next to go if it is still too much); the group names.
+
 ## Next
 
-The designer's read of v3.
+The designer's read of v4.
