@@ -325,7 +325,7 @@ export function pairWeight(s: GameState, a: Merc, b: Merc, ta = tiesOf(s, a.id))
   return 2 ** (Math.abs(chemistry(s, a, b)) / 2) * (1 + Math.abs(opinion(s, a, b)) / R_.weightOpinion) * (busy ? R_.busyMult : 1);
 }
 
-/** Each building's mercs at work this week (in any of its Jobs, not away or taught), in the plots' order. */
+/** Each building's mercs at work this week (in any of its Jobs, not away or taught), in the hold's order. */
 export function buildingCrews(s: GameState, gone: string[] = []): [string, Merc[]][] {
   const out: [string, Merc[]][] = [];
   for (const b of holdOrder(s).map(n => s.base.buildings[n]!)) {
