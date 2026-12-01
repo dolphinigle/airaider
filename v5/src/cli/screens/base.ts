@@ -4,9 +4,9 @@
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import { traitMoraleOf } from '../../engine/base/week';
 import { payWords } from '../../engine/contracts';
-import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, needName } from '../../engine/data';
+import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, decorName, needName } from '../../engine/data';
 import {
-  P, SHORTAGE_RULE, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, accessView, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
+  P, SHORTAGE_RULE, slotOf, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, placeName, placeShut, accessLock, accessView, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
   relicSummary, servedItems, shortOf, effLevelText, treeOf, heldRelicLine, holderOf, relicMenuState, RELIQUARY, noticeLines, craftLines,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, penCap, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
@@ -98,12 +98,16 @@ function holdLines(s: GameState): string[] {
   }
   const st = Object.entries(h.stairs).map(([f, x]) => `${floorName(Number(f))} to ${floorName(Number(f) + 1)} at column ${Math.round((x + 0.5) * 10) / 10}`);
   if (st.length) out.push(`Stairs: ${st.join('; ')} (cli stair <floor> <col>: flavour only)`);
+  // D-1200: the decorations (Prestige prizes): where each stands, and the chest (cli decor <n> <floor> <col> | cli decor <n> chest)
+  const col = (x: number): number => Math.round((x + 0.5) * 10) / 10;
+  if (h.decor.length || h.chest.length) out.push(`Decorations (cli decor <n> <floor> <col> places or moves one, the ground's dirt walk columns 0 and 6; cli decor <n> chest puts it away): ${[
+    ...h.decor.map(d => `${decorName(d.n)} [${d.n}] on ${floorName(d.floor)} at column ${col(d.x)}`), ...h.chest.map(n => `${decorName(n)} [${n}] in the chest`)].join('; ')}`);
   return out;
 }
 
 const BASE: Render = s => {
   const out = byPos(s).map((b, i) => {
-    const jobs = jobsLine(s, b), extra = b.rooms.length ? ` · ${b.rooms.filter(r => r.occupant).length}/${b.rooms.length} ${b.name === 'Dormitory' ? 'rooms' : 'cells'}` : '';
+    const jobs = jobsLine(s, b), extra = b.rooms.length ? ` · ${b.rooms.filter(r => r.occupant).length}/${b.rooms.length} ${b.name === 'Dormitory' ? 'beds' : 'cells'}` : '';
     const idle = b.jobs.some(j => j.slots > 0) && !b.jobs.some(j => j.workers.length), key = idle ? '' : keyOf(s, b);
     const w = tileWaste(s, b.name), waste = w ? ` · ⚠ ${w.short} (b${i + 1}, then tb)` : ''; // D-1154: work past its tiles
     return `b${i + 1} ${b.name} ${pips(b.tier)}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''}${jobs ? ' · ' + jobs : ''}${extra}${idle ? ' · IDLE (no worker: makes nothing)' : ''}${key ? ` · ${key}` : ''}${waste}`;
@@ -240,7 +244,7 @@ const BUILDING: Render = s => {
     if (hint.length) out.push(`  Notices and material: ${hint.join(' · ')}`);
     out.push(...craftLines(s).map(l => `  ${l}`), ...noticeLines(s).map(l => `  ${l}`), `  ${relicMenuState(s).state} (show relics)`); // D-1181: the Artisan, the next relic's leans, the material
   }
-  if (b.rooms.length) out.push(`  ${b.name === 'Dormitory' ? 'Rooms' : 'Cells'}: ${b.rooms.length} (see ${b.name === 'Dormitory' ? 'dorm' : 'cells'})`);
+  if (b.rooms.length) out.push(`  ${b.name === 'Dormitory' ? 'Beds' : 'Cells'}: ${b.rooms.length} (see ${b.name === 'Dormitory' ? 'dorm' : 'cells'})`);
   if (b.name === 'Inn' || b.name === CAPTIVE_MARKET) { // D-0669, D-0690, D-0939, D-1068: the bought notices (what each looks for is in the work lines above)
     const hint = [['innSeek', 'sk<n> names a skill, skx stops'], ['kinTick', 'rc<n> ticks or unticks a race, gd<n> a gender'], ['kinScope', 'ksa / kso: every Unknown of its kind or its own'], ['kinStrength', 'kst<n> picks the strength']].filter(([t]) => cs.some(c => c.cmd.t === t)).map(([, h]) => h);
     if (hint.length) out.push(`  Notices: ${hint.join(' · ')}`);
@@ -303,8 +307,8 @@ const TRAINING_SCREEN: Render = s => lessonBlock(s, 'Training Ground');
 const housing = (name: 'Dormitory' | 'Prison'): Render => s => {
   const h = s.base.buildings[name];
   if (!h) return [`${name}: not built`];
-  const kind = name === 'Dormitory' ? 'room' : 'cell', cap = housingCap(s, name);
-  const out = [`${name} ${pips(h.tier)}: ${h.rooms.length} ${kind}s (up to ${cap} at this tier) · ${h.rooms.filter(r => r.occupant).length} occupied`];
+  const kind = name === 'Dormitory' ? 'bed' : 'cell', cap = housingCap(s, name);
+  const out = [`${name} ${pips(h.tier)}: ${h.rooms.length} ${kind}s in ${slotOf(s, name).length} slot(s) of ${P.base.housing.beds} (up to ${cap} at this tier) · ${h.rooms.filter(r => r.occupant).length} occupied`]; // D-1200
   h.rooms.forEach((r, i) => {
     // D-1179: the unit's own relic, read only (the Relic menu gives it: show relics)
     const u = r.occupant ? [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === r.occupant) : undefined;

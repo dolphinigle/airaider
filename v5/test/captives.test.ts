@@ -269,8 +269,8 @@ describe('the read helpers both UIs show (housing cap)', () => {
     delete s.base.buildings[QUARTERS]; // yard() builds the Prison for its pens (D-1063)
     expect(housingCap(s, QUARTERS)).toBe(0);
     s.base.buildings[QUARTERS] = makeBuilding(QUARTERS);
-    expect(housingCap(s, QUARTERS)).toBe(P.base.cells[1]); // a built step-1 building: the step-1 maximum
-    expect(housingCap(s, 'Dormitory')).toBe(P.base.dormRooms[1]);
+    expect(housingCap(s, QUARTERS)).toBe(P.base.housing.beds * P.base.housing.band); // a built step-1 building: the step-1 band (D-1200)
+    expect(housingCap(s, 'Dormitory')).toBe(P.base.housing.beds * P.base.housing.band);
     expect(housingCap(s, QUARTERS)).toBeGreaterThanOrEqual(s.base.buildings[QUARTERS]!.rooms.length);
   });
 });

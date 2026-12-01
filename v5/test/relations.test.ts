@@ -323,19 +323,18 @@ describe('D-1123 a seeded game: the week step', () => {
     // buys and company move from week 2: Bruzga Dreadsmasher joins the ties, Asuro Bansag and Bruzga fall in love at week 30
     // D-1200 (the hold: a building goes only into an open slot, opened for gold): the auto-player pays its slots from week 2, so seed 9's buys
     // and company move: Sylvar Glimmerbower joins the ties, a friendship drifts apart at week 16, no romance by week 30 (nothing posted then)
+    // D-1200 (housing as hold slots of 4 beds: 4 at the start, another room 4x a room's price): seed 9's room buys and hires move from
+    // week 2: Sylvar Glimmerbower never joins, three ties, a friendship drifts apart at week 17
     expect(ties).toEqual([
-      "8 Shurka Tarclub and Sylvar Glimmerbower became friends (a good time at the base).",
-      "9 Savka Roslaniec and Asuro Bansag became friends (a good time at the base).",
-      "16 Shurka Tarclub and Sylvar Glimmerbower drifted apart.",
+      "8 Asuro Bansag and Shurka Tarclub became friends (a good time at the base).",
+      "17 Asuro Bansag and Shurka Tarclub drifted apart.",
       "19 Savka Roslaniec and Shurka Tarclub became friends (a good time at the base).",
-      "21 Shurka Tarclub and Sylvar Glimmerbower became friends (a good time at the base).",
-      "22 Savka Roslaniec and Asuro Bansag became good friends (a good time on the quest \"Clear the broken laboratory\").",
-      "25 Asuro Bansag and Sylvar Glimmerbower became friends (a good time at the base).",
     ]);
     expect(s.report!.company ?? []).toEqual([]);
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "good friend of Asuro Bansag \u00b7 46 \u00b7 1 \u00b7 bad on the quest \"Hunt in the deep mine\" (week 29)", // D-1200: seed 9's m1
-      "friend of Shurka Tarclub \u00b7 13 \u00b7 -1 \u00b7 good at the base (week 26)",
+      "friend of Shurka Tarclub \u00b7 21 \u00b7 -1 \u00b7 good at the base (week 26)", // D-1200 (housing slots): seed 9's m1
+      "on bad terms with Rujiwati Tambunan \u00b7 -16 \u00b7 -1 \u00b7 bad at the base (week 30)",
+      "on good terms with Asuro Bansag \u00b7 9 \u00b7 1 \u00b7 bad at the base (week 28)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

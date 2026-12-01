@@ -11,7 +11,10 @@ import { EMBASSY, FAVOUR_KEYS, T5_NODE, isFavourKey } from '../factions/keys';
 
 /** D-1063: the Prison (was the Prison) houses the thralls' cells and the captives' pens. */
 export const PRISON = 'Prison';
-export const HOUSING: Record<string, number[]> = { Dormitory: P.base.dormRooms, [PRISON]: P.base.cells }; // D-0300
+/** D-1200: the beds (Dormitory) or cells (Prison) housing holds at a tier: P.base.housing's band of slots a tier step, `beds` a slot (T1 12, T4 48). */
+export const housingCapAt = (tier: number): number => P.base.housing.beds * P.base.housing.band * Math.min(4, Math.max(1, tier));
+/** D-1200: a housing slot in words: "beds" / "cells". */
+export const bedWord = (name: string): string => (name === 'Dormitory' ? 'beds' : 'cells');
 export const isHousing = (name: string): boolean => name === 'Dormitory' || name === PRISON;
 /** D-1136 (D-1103 point 531): the Dormitory is housing AND Quarters' need building, with a need building's Effectiveness, tiers and
  *  Job; the Prison stays housing only (D-0300: no Effectiveness, no gold level). */
@@ -161,13 +164,13 @@ function buildTree(name: string): NodeDef[] {
   if (!def) return [];
   const out: NodeDef[] = [];
   const tierParent = (t: number): string => (t <= 1 ? 'b' : `t${t}`);
-  // housing: the repeatable room/cell (the card's "Rooms up to N" specials stand for it; D-1179: no room or cell relic node)
+  // housing: the repeatable room (cell block), a hold slot of P.base.housing.beds (D-1200; the card's "Rooms up to N" specials stand for it;
+  // D-1179: no room or cell relic node). Slot n (the first comes with the build) opens at tier ceil(n / band): 2-3 at T1, 4-6 T2, 7-9 T3,
+  // 10-12 T4; D-0809 point 3: no hard cap; past the last each further slot is dearer by P.base.extraRoomGrowth (nodeCost)
   const housingNodes = (): NodeDef[] => {
-    const caps = HOUSING[name]!, start = caps[0]!;
-    const copyTiers: number[] = [];
-    for (let n = start + 1; n <= caps[4]!; n++) copyTiers.push(caps.findIndex((c, i) => i >= 1 && c >= n));
-    // D-0809 point 3: no hard cap; past the top tier's cap (copyTiers' length) each further copy is dearer by P.base.extraRoomGrowth (nodeCost)
-    return [{ id: 'room', label: name === 'Dormitory' ? 'Room' : 'Cell', kind: 'room', tier: copyTiers[0] ?? 1, parent: 'b', max: null, copyTiers }];
+    const { band } = P.base.housing, copyTiers: number[] = [];
+    for (let n = 2; n <= band * 4; n++) copyTiers.push(Math.ceil(n / band));
+    return [{ id: 'room', label: name === 'Dormitory' ? 'Another room' : 'Another cell block', kind: 'room', tier: copyTiers[0] ?? 1, parent: 'b', max: null, copyTiers }];
   };
   const housingSpecial = (u: { kind: string; name: string }): boolean => isHousing(name) && u.kind === 'special' && /^(Rooms|Cells) up to \d+$/.test(u.name);
   if (isHousing(name) && !hasEff(name)) {
@@ -348,9 +351,9 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
       return priced(building, c.slot![t - 1]!, tierHalf(t), 1, n.max == null ? 0 : held(t));
     }
     case 'room': {
-      // D-0809 point 3: a room or cell past the top tier's cap: its half's price x extraRoomGrowth per room past it. E-0357 (D-0854: the
+      // D-0809 point 3: a slot past the top tier's band: its half's price x extraRoomGrowth per slot past it. E-0357 (D-0854: the
       // manpower limit is the gate, not the rooms): a room or cell holds P.prestige.roomPrestige (rungs already raise the limit)
-      return priced(building, c.half![h!]!, h!, Math.pow(P.base.extraRoomGrowth, roomsPastCap(n, copies)), pr.roomPrestige);
+      return priced(building, c.half![h!]!, h!, P.base.housing.price * Math.pow(P.base.extraRoomGrowth, roomsPastCap(n, copies)), pr.roomPrestige); // D-1200: a slot of beds, x price
     }
     default: {
       // D-0790: the decay research: each level its half's price × growth^level, its Prestige + level
@@ -425,7 +428,7 @@ export const isPlaceNode = (building: string, id: string): boolean => {
 export function placeBuyName(building: string, id: string): string {
   const n = treeOf(building).find(x => x.id === id);
   if (!n) return id;
-  if (n.kind === 'room') return building === 'Dormitory' ? 'a room' : 'a cell';
+  if (n.kind === 'room') return building === 'Dormitory' ? 'another room' : 'another cell block';
   if (n.id === PLACE_NODE) return `the ${placeName(building)}`;
   return `a ${JOBS[building]?.[n.job ?? 0]?.name ?? 'Worker'} place`;
 }

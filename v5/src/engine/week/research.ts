@@ -17,7 +17,7 @@ import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialUnits, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildGate, buildId, buildPrice, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, researchId, topUpFor } from '../base/actions';
 import { topUpGoodsText, type TopUpGood } from '../base/stall';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIQUARY, SKILL_NOTICE, TYPE_NOTICE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, bedWord, housingCapAt, hasPlaceNode, NEED_OF, RELIQUARY, SKILL_NOTICE, TYPE_NOTICE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { goodsMult } from '../base/wp';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
@@ -88,7 +88,7 @@ const SERVICE_KEY: Record<string, Omit<KeyInfo, 'kind'>> = {
 export function keyInfo(name: string): KeyInfo {
   const need = NEED_OF[name];
   if (need) return { kind: 'need', label: needName(need), icon: NEED_GLYPH[need] ?? RESOURCE_GLYPH.morale, unit: isDread(need) ? 'a thrall' : 'a merc' };
-  if (isHousing(name)) return { kind: 'housing', label: name === 'Dormitory' ? 'rooms' : 'cells', icon: name === 'Dormitory' ? RESOURCE_GLYPH.room : RESOURCE_GLYPH.cell, unit: '' };
+  if (isHousing(name)) return { kind: 'housing', label: bedWord(name), icon: name === 'Dormitory' ? RESOURCE_GLYPH.room : RESOURCE_GLYPH.cell, unit: '' };
   if (isProduction(name)) { const g = BUILDINGS[name]?.base.goods[0]; return { kind: 'goods', label: 'goods', icon: goodGlyph(g ?? ''), unit: 'a week', ...(g ? { good: g } : {}) }; }
   if (isPrestigeBuilding(name)) return { kind: 'prestige', label: 'Prestige', icon: RESOURCE_GLYPH.prestige, unit: '' };
   return { kind: 'service', ...(SERVICE_KEY[name] ?? { label: 'output', icon: '⚙️', unit: 'a week' }) };
@@ -174,7 +174,7 @@ export function gaugeScale(s: GameState, name: string, good?: string): number {
   if (hit != null) return hit;
   const now = keyValue(s, name, good);
   let full: number;
-  if (isHousing(name) && !NEED_OF[name]) full = HOUSING[name]?.[b.tier - 1] ?? b.rooms.length;
+  if (isHousing(name) && !NEED_OF[name]) full = housingCapAt(b.tier); // D-1200: the beds (cells) its tier's band holds
   else {
     const nodes = { ...b.nodes }, toggles = { ...b.toggles }, entries = [...s.base.prestige.entries];
     for (const n of treeOf(name)) {
@@ -308,7 +308,7 @@ function nodeName(name: string, n: NodeDef): string {
   const nm = namesOf(name);
   if (n.kind === 'tier') return stepName(name, n.tier);
   if (n.kind === 'slot') return JOBS[name]!.length > 1 ? `${JOBS[name]![n.job!]!.name} place` : 'Extra place';
-  if (n.kind === 'room') return name === 'Dormitory' ? 'New room' : 'New cell';
+  if (n.kind === 'room') return name === 'Dormitory' ? 'Another room' : 'Another cell block';
   return nm.items?.[n.id] ?? nm.items?.[n.label] ?? cap(n.label);
 }
 const nodeIcon = (name: string, n: NodeDef): string => {
@@ -323,7 +323,7 @@ const nodeIcon = (name: string, n: NodeDef): string => {
 
 /** The places of a slot or room node now (Build's plus the copies bought), for "+1 place (2 → 3)". */
 function placesNow(name: string, n: NodeDef, b: BuildingState | undefined): number {
-  if (n.kind === 'room') return b ? b.rooms.length : HOUSING[name]?.[0] ?? 0;
+  if (n.kind === 'room') return b ? b.rooms.length : P.base.housing.beds;
   if (n.kind === 'slot') {
     if (!b) return baseSlots(name, n.job!);
     // D-0799: the Patient beds upgrade opens the first bed, so before it is bought the next bed is counted after that one
@@ -347,8 +347,8 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       const names = [...opens.filter(o => !lift.includes(o)).map(o => nodeName(name, o)), ...items.map(i => namesOf(name).items?.[i.label] ?? i.label)];
       const opened = [names.length === 0 ? '' : names.length <= 2 ? `opens ${names.join(', ')}` : `opens ${names.length} ${nm.noun ?? 'upgrades'}`, ...lift.map(o => nodeName(name, o))].filter(Boolean).join(', ');
       if (isHousing(name)) {
-        const caps = HOUSING[name]!, word = name === 'Dormitory' ? 'rooms' : 'cells';
-        return { effect: e('place', 'housing', caps[n.tier]! - caps[n.tier - 1]!, 'places', null, opens.map(o => o.id)), line: [`${word} up to ${caps[n.tier]}`, raisesText(rs), opened].filter(Boolean).join(' · ') }; // D-1136: the Dormitory's step adds Effectiveness too
+        const up = housingCapAt(n.tier); // D-1200: a tier step opens the next band of slots
+        return { effect: e('place', 'housing', up - housingCapAt(n.tier - 1), 'places', null, opens.map(o => o.id)), line: [`${bedWord(name)} up to ${up}`, raisesText(rs), opened].filter(Boolean).join(' · ') }; // D-1136: the Dormitory's step adds Effectiveness too
       }
       // a step gives a tier step's Effectiveness; it says what else it gives (the War Room's quest pay, D-1019; what it opens). D-0666: no ◆ by itself
       const parts = [raisesText(rs)];
@@ -362,8 +362,8 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       return { effect: e('place', 'building', 1, 'places'), line: `+1 ${many ? `${job.name} ` : ''}place (${now} → ${now + 1})` };
     }
     case 'room': {
-      const now = placesNow(name, n, b), word = name === 'Dormitory' ? 'room' : 'cell';
-      return { effect: e('place', 'housing', 1, 'places'), line: `+1 ${word} (${now} → ${now + 1})` };
+      const now = placesNow(name, n, b), k = P.base.housing.beds; // D-1200: a slot of beds (cells)
+      return { effect: e('place', 'housing', k, 'places'), line: `+${k} ${bedWord(name)} (${now} → ${now + k})` };
     }
     case 'yield': { // D-0552: a gated good says so ("Needs Cooking 3")
       const gate = tileGate(name, n.good!), sk = JOBS[name]?.find(j => j.kind === 'worker')?.skill;
@@ -609,7 +609,7 @@ export function cardLine(name: string): string {
 function buildLine(name: string): string {
   const need = NEED_OF[name];
   if (need) return cardLine(name);
-  if (isHousing(name)) return `${HOUSING[name]![0]} ${name === 'Dormitory' ? 'rooms' : 'cells'}`;
+  if (isHousing(name)) return `${P.base.housing.beds} ${bedWord(name)}`;
   return cardLine(name);
 }
 

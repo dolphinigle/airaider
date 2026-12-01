@@ -364,8 +364,12 @@ export const P = {
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
       // walled weeks 5–13 while 472 g sat idle until the Market came in week 13)
     } as Record<string, number>,
-    dormRooms: [3, 10, 20, 30, 40], // balance-numbers.md "opening": rooms at build (the manpower row at Lv 2), then the designer's price bands ROOM_BANDS (D-1161: "1-10, 11-20, 21-30, 31-40, 41+ instead"); was [3, 8, 18, 27, 34]
-    cells: [3, 10, 20, 30, 40], // balance-numbers.md "opening": as the rooms (D-1161: "thrall rooms should be the same"); was [3, 8, 18, 27, 34]
+    // D-1200 (D-1103 point 830, BT-023): housing is hold slots of beds: a Dormitory (Prison) slot holds `beds` beds (cells); the
+    // building comes with one slot; another slot costs `price` x the room price of its band (the designer: "roughly the same as the current
+    // \"build new room\" multiplied by 4"), the bands every `band` slots (12 beds, "ceiling" it), each band opened by the next tier step:
+    // T1 holds 12 beds, T4 48; past that each slot costs extraRoomGrowth x more. Claude's numbers (4 beds, a band of 3 slots), paper to re-derive
+    // (BT-023); was dormRooms and cells [3, 10, 20, 30, 40] (D-1161: rooms at build, then the bands of ten)
+    housing: { beds: 4, band: 3, price: 4 },
     relicModByStar: [0.028, 0.063, 0.111, 0.174, 0.25], // balance-numbers.md "effectiveness": a relic's share by star (1 to 5★), on the unit holding it (D-1179: no building holds one): the quadratic through the anchors' relics' share / relics (D-1046); was [0.047, 0.101, 0.179, 0.279, 0.402]
   },
 

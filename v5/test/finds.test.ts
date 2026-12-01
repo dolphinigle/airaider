@@ -145,7 +145,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     expect(finds(ev)).toEqual([]);
     const g = topBar(s).goal;
     expect(g).toMatchObject({ at: rungAt(2), prize: false, reward: `${rungFor(s, 2).text} (kept until you build a Warehouse)` }); // D-0976, D-0994
-    expect(g.next).toMatchObject({ at: rungAt(4), prize: true, reward: 'a 3★ relic' }); // D-1022 point 5: it opens no slot
+    expect(g.next).toMatchObject({ at: rungAt(4), prize: true, reward: 'a 3★ relic + a decoration: Trophy cup' }); // D-1022 point 5: it opens no slot; D-1200: the first prize's decoration
     expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`next ◆${rungAt(2)} (${rungAt(2) - s.base.prestige.held} to go): ${rungFor(s, 2).text} (kept until you build a Warehouse), +${rungManpower(2)} manpower limit (to ${limitAfter(2)}) · prize at ◆${rungAt(4)}: a 3★ relic`);
     s.base.prestige.rungs = 4;
     expect(topBar(s).goal).toMatchObject({ prize: true, next: null });

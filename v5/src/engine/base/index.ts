@@ -15,8 +15,9 @@ import type { BaseState, BuildingState, GameState } from '../types';
 import { activeNodes, activeTier, hasWorkerJob } from './rules';
 import { buildingWp } from './wp';
 import { makeBuilding } from './actions';
+import { housingCapAt } from './tree';
 import { newHold } from './hold';
-export { canOpen, cellKey, firstSlotFor, frontier, holdOrder, newHold, openPrice, parseCell, placeWhy, slotOf, span, stairClamp, type Cell } from './hold';
+export { OPEN_SLOT, canOpen, cellKey, firstSlotFor, frontier, holdOrder, newHold, openPrice, parseCell, placeWhy, slotOf, span, stairClamp, walkSpan, type Cell } from './hold';
 export type { BoostView } from './actions';
 export type { FedShares } from './week';
 import { dropLessons } from './training';
@@ -32,7 +33,7 @@ export { buildingWp, weekTiles, toggleUnits, toggleWork, toggleCap, toggleLevel,
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './outline';
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './outline';
 export { boxRung, boxRungs, boxesPaid, type BoxRung } from './ladder';
-export { claimRungs, firstRelicRung, limitAfter, manpowerAt, manpowerWords, nextRung, rung, rungAt, rungFor, rungManpower, rungsHeld, rungsPaid, rungsReached, standingAt, standingOf } from './ladder';
+export { claimRungs, firstRelicRung, rungReward, limitAfter, manpowerAt, manpowerWords, nextRung, rung, rungAt, rungFor, rungManpower, rungsHeld, rungsPaid, rungsReached, standingAt, standingOf } from './ladder';
 export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, levelsLost, levelsLostAt, manpowerFits, manpowerOver, manpowerWarn, overLine, overWarning, pastCapText, syncOver, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './manpower';
 export type { ControlView, ManKind, ManpowerView } from './manpower';
 export { warehouseE, decayFactor, decayLevels, decayRate, decayText, decayWeek, goldDecay, goodDecay } from './decay';
@@ -43,7 +44,7 @@ export type { JobWho } from './rules';
 export { LESSON_BUILDINGS, TRAINING, activeLessons, awayNow, capNote, dropLessons, isTrainer, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonSummary, lessonsFor, lessonsOf, homeJobsOf, idlesText, paceRule, studentsOf, taughtStudents, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText } from './training';
 export type { LessonStatus } from './training';
 export { LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, recipeText, recipeViews, type RecipeView } from './tree';
-export { AUTO_NODE, BEDS_NODE, CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, YARD_NAME, PRISON, DECAY_NODE, RELIQUARY, TYPE_NOTICE, SKILL_NOTICE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, buildCost, buildTier, goodValue, stallGold, hasEff, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputUnits, itemPoints, itemWp, rationDraw, NEED_OF } from './tree';
+export { AUTO_NODE, BEDS_NODE, bedWord, housingCapAt, CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, YARD_NAME, PRISON, DECAY_NODE, RELIQUARY, TYPE_NOTICE, SKILL_NOTICE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, buildCost, buildTier, goodValue, stallGold, hasEff, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, inputUnits, itemPoints, itemWp, rationDraw, NEED_OF } from './tree';
 export type { Cost } from './tree';
 export { MARKET, STALL_FAMILIES, STALL_NODE, STALL_START, familyGoods, goodFamily, stallFree, stallLabel } from './tree';
 export { buyGoods, buyTopUp, buyWhy, familyOpen, onStall, stallCost, stallFamilies, stallGoods, stallSelling, stallTopUp, stallUnit, topUpGoodsText, type StallFamilyView, type StallTopUp, type TopUpGood } from './stall';
@@ -75,11 +76,10 @@ export const resting = (s: GameState, unit: string): boolean => { const j = jobO
 /** Free rooms (mercs) and cells (thralls): the roster caps (D-0300: each room +1 max mercs, each cell +1 max thralls, D-0428). */
 export const freeRooms = (s: GameState): number => (s.base.buildings.Dormitory?.rooms.length ?? 0) - s.roster.mercs.length;
 export const freeCells = (s: GameState): number => (s.base.buildings['Prison']?.rooms.length ?? 0) - s.roster.thralls.length;
-/** The most rooms (Dormitory) or cells (Prison) the building's research step allows (P.base.dormRooms / P.base.cells), for both UIs; 0 if not built. */
+/** The most beds (Dormitory) or cells (Prison) the building's tier allows at the band price (D-1200: beds x band x tier), for both UIs; 0 if not built. */
 export function housingCap(s: GameState, name: 'Dormitory' | 'Prison'): number {
   const h = s.base.buildings[name];
-  if (!h) return 0;
-  return (name === 'Dormitory' ? P.base.dormRooms : P.base.cells)[activeTier(activeNodes(s, h))] ?? h.rooms.length;
+  return h ? housingCapAt(activeTier(activeNodes(s, h))) : 0;
 }
 /** A unit's Morale (a thrall's Terror) as last set at End week, for the roster's level gate (D-0298, D-0299). */
 export const moraleOf = (s: GameState, unit: string): number => [...s.roster.mercs, ...s.roster.thralls].find(m => m.id === unit)?.morale ?? 0;

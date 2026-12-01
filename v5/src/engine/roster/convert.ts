@@ -69,7 +69,7 @@ export const convertText = (f: ConvertForecast): string => (f.left == null ? f.r
 /** The housing a conversion needs, '' when there is one free: a cell (a thrall) or a Dormitory room (a merc). */
 export function convertShort(s: GameState, to: Convert): string {
   if (to === 'thrall') return !s.base.buildings['Prison'] ? 'no Prison (build it: its cells hold thralls)' : freeCells(s) <= 0 ? 'no free cell (buy one at the Prison, or send a thrall back to the pens)' : '';
-  return freeRooms(s) <= 0 ? 'no free Dormitory room (buy one at the Dormitory)' : '';
+  return freeRooms(s) <= 0 ? 'no free Dormitory bed (add another room at the Dormitory)' : '';
 }
 
 // ------------------------------------------------------------ reads

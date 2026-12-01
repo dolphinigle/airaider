@@ -14,7 +14,7 @@ export const parseCell = (k: string): Cell => { const [col, floor] = k.split(','
 export function newHold(start: readonly string[]): HoldState {
   const slots: Record<string, string> = {};
   for (let col = 0; col < P.hold.cols; col++) slots[cellKey({ col, floor: 0 })] = start[col] ?? '';
-  return { slots, stairs: {} };
+  return { slots, stairs: {}, decor: [], chest: [] };
 }
 
 /** Top floor first, then left to right: the hold's reading order. */
@@ -43,6 +43,9 @@ export function frontier(s: GameState): Cell[] {
   for (let floor = P.hold.high; floor >= P.hold.low; floor--) for (let col = 0; col < P.hold.cols; col++) if (canOpen(s, { col, floor })) out.push({ col, floor });
   return out;
 }
+
+/** D-1200: why a build or another housing slot waits: no open slot it may stand on. */
+export const OPEN_SLOT = 'needs an open slot';
 
 /** D-1199, D-1103 point 828: why a building can't stand on this slot ('' it can): Farm and Pasture on the ground floor only, the Mine
  *  below ground only, everything else anywhere. */
@@ -79,6 +82,13 @@ export function stairClamp(s: GameState, floor: number, x: number): number | nul
   if (!a || !b) return null;
   const lo = Math.max(a.min, b.min) + 0.5, hi = Math.min(a.max, b.max) + 0.5;
   return Math.min(hi, Math.max(lo, x));
+}
+
+/** D-1205, D-1207: a floor's walkway in columns, its left end to its right end (where a decoration may stand): over its slots, the
+ *  ground floor's run on over the dirt walk a column each side (null: the floor has no slot). */
+export function walkSpan(s: GameState, floor: number): { min: number; max: number } | null {
+  const sp = span(s, floor);
+  return !sp ? null : floor === 0 ? { min: -1, max: P.hold.cols + 1 } : { min: sp.min, max: sp.max + 1 };
 }
 
 /** Building names by their first slot, top floor first, then left to right; a building with no slot (a hand-made state) after, as stored. */

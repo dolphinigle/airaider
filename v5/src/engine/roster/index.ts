@@ -1335,7 +1335,7 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
     case 'hire': {
       const m = ro.met.find(x => x.id === cmd.unit);
       if (!m || m.captive) return err(ev, 'No such Stranger.');
-      if (freeRooms(s) <= 0) return err(ev, 'No free Dormitory room.'); // D-0300
+      if (freeRooms(s) <= 0) return err(ev, 'No free Dormitory bed.'); // D-0300
       const over = manpowerWarn(s, 'merc'); // D-0839: the overall manpower limit blocks nothing; the hire's line says what going over costs
       ro.met = ro.met.filter(x => x.id !== m.id);
       m.joined = s.week;

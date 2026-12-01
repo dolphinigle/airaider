@@ -660,7 +660,7 @@ D-1179 (Claude's pick, D-1103 point 706): no building holds a relic, so the buil
 - Designer: "1-10, 11-20, 21-30, 31-40, 41+ instead" and "thrall rooms should be the same" (D-1161, D-1103 point 648; replacing the reading "each tier's cap the limit at its peak").
 - **Reads:** `ROOM_BANDS` (10 / 20 / 30 / 40, the designer's); the rooms at build (the row at Lv 2); the manpower block.
 - **Check:** `R121` (`base.dormRooms` and `base.cells` written as the rooms at build then the bands; the company's rooms within the top band).
-- **Status:** holds (D-1161): rooms and cells 3 / 10 / 20 / 30 / 40 (were 3 / 8 / 18 / 27 / 34, the manpower row at Lv 2 and each peak).
+- **Status:** holds (D-1161): rooms and cells 3 / 10 / 20 / 30 / 40 (were 3 / 8 / 18 / 27 / 34, the manpower row at Lv 2 and each peak). **To re-derive (BT-023, D-1200):** the engine now holds housing as hold slots of 4 beds (`base.housing` { beds 4, band 3, price 4 }: bands of 12 beds, each slot 4x its band's room price; 4 beds at build); `base.dormRooms` / `base.cells` are gone, so this rule's check and writes read keys that no longer exist.
 
 **R78. The ladder's prizes:** its first relic prize is a finished relic, later ones relic tickets (D-1027; D-1178: were Material tickets); its first two unit tickets are recruits and its later recruit prizes are boxes (D-1028, D-1099 point 25); a ladder box is worth one week of progress at the level where its rung lands, 1★ to 5★ (D-1099 point 23).
 - Designer: "4 yes agree" (D-1099 point 25, keeping only the first two recruit prizes); the box worth is D-1099 point 23's call (the designer's words are in D-1099).

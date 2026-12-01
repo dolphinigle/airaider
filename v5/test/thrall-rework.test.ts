@@ -45,7 +45,7 @@ describe('D-1063: the buildings', () => {
     s.base.buildings.Prison = makeBuilding('Prison');
     expect(pensOpen(s)).toBe(true);
     expect(penCap(s)).toBe(P.captives.pens);
-    expect(s.base.buildings.Prison.rooms.length).toBe(P.base.cells[0]);
+    expect(s.base.buildings.Prison.rooms.length).toBe(P.base.housing.beds);
     expect(JOBS.Prison).toEqual([]);
   });
   it('the thralls\' need buildings: the Thrall Mess and the Discipline Yard have no Job; the Captive Yard none either (D-1188: its Warden went)', () => {

@@ -16,7 +16,7 @@ import { healFee } from '../src/engine/base/week';
 import { clone } from '../src/engine/util';
 import { applyEff, buildingMods, entryEffs, shortOf } from '../src/engine/base/rules';
 import { toggleShown } from '../src/engine/base/wp';
-import { inputUnits, itemDrawShare, itemPoints, rationDraw, stallGold } from '../src/engine/base/tree';
+import { housingCapAt, inputUnits, itemDrawShare, itemPoints, rationDraw, stallGold } from '../src/engine/base/tree';
 import { servicePoints } from '../src/engine/base/wp';
 import { questBudget, questWp } from '../src/engine/quest/board';
 import type { BaseCommand, GameEvent, GameState, Merc, Relic } from '../src/engine/types';
@@ -568,14 +568,14 @@ describe('Morale and Terror (B21–B26)', () => {
 });
 
 describe('housing, relics, theme (B15–B17, B27)', () => {
-  it('B27: each room adds 1 to max mercs; housing has no Job, consumption or effectiveness node', () => {
+  it('B27: each room adds its beds to max mercs (D-1200); housing has no Job, consumption or effectiveness node', () => {
     const s = rich(), free = freeRooms(s);
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
-    expect(freeRooms(s)).toBe(free + 1);
+    expect(freeRooms(s)).toBe(free + P.base.housing.beds);
     expect(treeOf('Dormitory').some(n => n.id === 'eff')).toBe(false);
     expect(JOBS.Prison).toEqual([]); // D-1136: the Prison is housing only; the Dormitory serves Quarters with its Maid (point 542)
     expect(JOBS.Dormitory!.map(j => j.name)).toEqual(['Maid']);
-    while (s.base.buildings.Dormitory!.rooms.length < P.base.dormRooms[1]!) run(s, { t: 'buy', building: 'Dormitory', node: 'room' }); // the T1 max
+    while (s.base.buildings.Dormitory!.rooms.length < housingCapAt(1)) run(s, { t: 'buy', building: 'Dormitory', node: 'room' }); // the T1 max
     expect(refused(s, { t: 'buy', building: 'Dormitory', node: 'room' })).toBe(true);
     run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
@@ -735,7 +735,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
   it.skip('P13: repeatable nodes buy up to max and cost only the next copy (D-0809 point 3: a room has no max, the price past the cap is the cap)', () => {
     const s = rich(), room = treeOf('Dormitory').find(n => n.id === 'room')!;
     expect(room.max).toBeNull();
-    expect(room.copyTiers).toHaveLength(P.base.dormRooms[4]! - P.base.dormRooms[0]!);
+    expect(room.copyTiers).toHaveLength(P.base.housing.band * 4 - 1);
     const c0 = nodeCost('Dormitory', room, 0), c1 = nodeCost('Dormitory', room, 1);
     expect(c1.prestige).toBe(P.prestige.roomPrestige); expect(c0.prestige).toBe(P.prestige.roomPrestige); // E-0357 (D-0854): a room holds a flat P.prestige.roomPrestige (0), not 1 + copies
     expect(c1.gold).toBeGreaterThan(c0.gold);

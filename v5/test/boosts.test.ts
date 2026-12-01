@@ -324,7 +324,7 @@ describe('the text UI\'s build menu and upgrade screens (research-screen.md "Tex
     expect(textChoices(card).filter(c => c.cmd.t === 'buy').every(c => c.cmd.t === 'buy' && isPlaceNode(c.cmd.building, c.cmd.node))).toBe(true);
     expect(choices(card).some(c => c.cmd.t === 'buy' && !isPlaceNode(c.cmd.building, c.cmd.node))).toBe(true);
     const dorm = { ...s, screen: { name: 'dorm' as const, from: 'base' as const } };
-    expect(renderScreen(dorm, textChoices(dorm))).toMatch(/Buy a room: .* or on its upgrades \(do research\)/);
+    expect(renderScreen(dorm, textChoices(dorm))).toMatch(/Buy another room: .* or on its upgrades \(do research\)/);
   });
 
   it('the grid\'s hint works: `do research` (or `show research Dormitory`) from the Dormitory opens its own screen (the GUI tile\'s one choice)', async () => {

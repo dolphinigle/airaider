@@ -17,7 +17,7 @@ import {
   workJob, workerMods, workerW,
 } from './rules';
 import { bark } from '../quest/dialogue';
-import { AUTO_NODE, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isHousing, isPrestigeBuilding, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
+import { AUTO_NODE, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
@@ -28,7 +28,8 @@ import { AUTO_NEXT, autoNodeReady, autoOn, boostMods, lastGood, skipWords, start
 import { T5_NODE, hasBlueprint, raceSearched, t5Blueprint } from '../factions/keys';
 import { FACTION_OF_RACE } from '../data/factions';
 import { buyTopUp, stallTopUp, topUpGoodsText, type StallTopUp } from './stall';
-import { canOpen, cellKey, firstSlotFor, frontier, holdOrder, openPrice, parseCell, placeWhy, stairClamp, type Cell } from './hold';
+import { OPEN_SLOT, canOpen, cellKey, firstSlotFor, frontier, holdOrder, openPrice, parseCell, placeWhy, stairClamp, walkSpan, type Cell } from './hold';
+import { decorName } from '../data/decor';
 
 // ------------------------------------------------------------ reads the screens share
 
@@ -72,7 +73,7 @@ export function buildGate(s: GameState, name: string): string | null {
   if (!buildable(s).includes(name)) return `after the ${(RESEARCH_NODES[name]?.parents ?? []).filter(x => !s.base.research.includes(x)).join(' or the ') || 'parent building'}`;
   if (buildPrice(s, name).prestige > 0 && !libraryOpen(s)) return firstPrestigeText; // D-0300, D-0307, D-1136
   if (s.base.prestige.entries.some(e => e.kind === 'research' && e.building === name && e.disabled)) return 'its Prestige is switched off';
-  if (!firstSlotFor(s, name)) return name === 'Mine' ? 'needs an open dug slot' : placeWhy(name, { col: 0, floor: 1 }) ? 'needs an open ground-floor slot' : 'needs an open slot'; // D-1200: a building goes only into an open slot
+  if (!firstSlotFor(s, name)) return name === 'Mine' ? 'needs an open dug slot' : placeWhy(name, { col: 0, floor: 1 }) ? 'needs an open ground-floor slot' : OPEN_SLOT; // D-1200: a building goes only into an open slot
   return null;
 }
 /** Every research node not yet owned, in data order (the rs<n> numbering), with whether its parents are owned. */
@@ -84,9 +85,9 @@ export function researchOpen(s: GameState): { id: string; section: string; ready
 
 /** The tier a building must run at to buy a node's next copy: a tier step from the tier below, the rest at their own (D-0303). */
 export const needTier = (n: NodeDef, copies: number): number => (n.kind === 'tier' ? n.tier - 1 : copyTier(n, copies));
-/** A node's next copy as shown: "Farmer slot 2", "Room 5", "Tier 2". */
+/** A node's next copy as shown: "Farmer slot 2", "Another room (+4 beds)", "Tier 2". */
 export const nodeLabel = (b: BuildingState, n: NodeDef, copies: number): string =>
-  n.kind === 'slot' ? `${n.label} ${b.jobs[n.job!]!.slots + 1}` : n.kind === 'room' ? `${n.label} ${b.rooms.length + 1}` : n.kind === 'yield' ? `Yield: ${n.label}` : n.max === 1 ? n.label : `${n.label} #${copies + 1}`;
+  n.kind === 'slot' ? `${n.label} ${b.jobs[n.job!]!.slots + 1}` : n.kind === 'room' ? `${n.label} (+${P.base.housing.beds} ${bedWord(b.name)})` : n.kind === 'yield' ? `Yield: ${n.label}` : n.max === 1 ? n.label : `${n.label} #${copies + 1}`;
 
 /** One node's state on a building's tree: copies owned, the next copy's cost, and why it can't be bought now (or null). `gate`: the
  *  reason before its cost (null: only the cost stands in the way, or nothing), which D-1157's buy-and-upgrade reads. */
@@ -98,6 +99,7 @@ export function nodeState(s: GameState, b: BuildingState, n: NodeDef, act = acti
   else if (n.kind === 'slot' && JOBS[b.name]?.[n.job!]?.kind === 'patient' && !act[BEDS_NODE]) blocked = 'needs Patient beds'; // D-0799: a second bed after the first
   else if (n.kind === 'slot' && JOBS[b.name]?.[n.job!]?.kind === 'worker' && hasPlaceNode(b.name) && !act[PLACE_NODE]) blocked = `needs ${placeName(b.name)}`; // D-1016: a second place after the first
   else if (needTier(n, copies) > activeTier(act)) blocked = `opens at T${needTier(n, copies)}`;
+  else if (n.kind === 'room' && !firstSlotFor(s, b.name)) blocked = OPEN_SLOT; // D-1200: another room takes an open slot of the hold
   else if (n.id === T5_NODE && !hasBlueprint(s, t5Blueprint(b.name))) blocked = `needs the ${b.name} T5 blueprint (a faction's gift at favour 1000)`; // D-1122 (D-1103 points 368, 409)
   else if (!libraryOpen(s)) blocked = firstPrestigeText; // D-0307, D-1136: Prestige opens with any Prestige building
   else { const sh = shortOf(s, cost); if (sh.length) blocked = `short of ${sh.join(', ')}`; return { copies, cost, blocked, gate }; }
@@ -247,12 +249,13 @@ export function unstaffedNeeds(_s: GameState): { need: string; building: string 
  * cell of the tier stood, and the cells screen offered none; the next step is the tier that opens one).
  */
 export function housingFull(s: GameState, kind: 'room' | 'cell'): string {
-  const name = kind === 'room' ? 'Dormitory' : 'Prison', b = s.base.buildings[name];
+  const name = kind === 'room' ? 'Dormitory' : 'Prison', b = s.base.buildings[name], what = kind === 'room' ? 'room' : 'cell block';
   const n = b ? treeOf(name).find(x => x.kind === 'room') : undefined;
   const blocked = b && n ? nodeState(s, b, n).blocked : null;
   const tier = blocked?.match(/^opens at T(\d)/)?.[1];
-  const step = !b ? `build the ${name}` : tier ? `the next ${kind} opens at ${name} Tier ${tier}` : blocked === 'maxed' ? `every ${kind} is built` : `buy a ${kind} at the ${name}`;
-  return kind === 'room' ? `No free Dormitory room: ${step}; or dismiss a merc (its card) to hire.` : `No free cell: ${step}; or sell a thrall (Market) or send one back to the pens (Pens).`; // D-0857: a thrall comes only from the Warden breaking a captive
+  // D-1200: housing grows by hold slots of beds (cells)
+  const step = !b ? `build the ${name}` : tier ? `the next ${what} opens at ${name} Tier ${tier}` : blocked === OPEN_SLOT ? `open a slot in the hold, then add another ${what} at the ${name}` : `add another ${what} at the ${name}`;
+  return kind === 'room' ? `No free Dormitory bed: ${step}; or dismiss a merc (its card) to hire.` : `No free cell: ${step}; or sell a thrall (Market) or send one back to the pens (Pens).`; // D-0857: a thrall comes only from the Warden breaking a captive
 }
 
 /** Where Terror comes from (D-0299, D-1063: a thrall's Terror is its three needs' scores; low, it caps the thrall's level): each need, its
@@ -660,7 +663,7 @@ function newEntry(s: GameState, e: Omit<PrestigeEntry, 'id' | 'eff' | 'disabled'
 export function makeBuilding(name: string): BuildingState {
   const def = BUILDINGS[name];
   if (!def) throw new Error(`no building ${name}`);
-  const rooms = name === 'Dormitory' ? P.base.dormRooms[0]! : name === 'Prison' ? P.base.cells[0]! : 0;
+  const rooms = isHousing(name) ? P.base.housing.beds : 0; // D-1200: housing comes with one slot of beds (cells)
   return {
     // D-0760, D-1016: a Morale building's worker place is not there until its place upgrade (the Market's Trader until its tier)
     name, tier: 1, nodes: {}, jobs: (JOBS[name] ?? []).map((j, k) => ({ slots: (j.kind === 'worker' && placeTier(name) > 1) || j.kind === 'patient' ? 0 : baseSlots(name, k), workers: [] })), toggles: {}, // D-0799: no Patient bed before its upgrade; D-0857: no Warden before the Interrogation Room
@@ -717,7 +720,10 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (n.kind === 'tier') { b.tier = Math.max(b.tier, n.tier) as BuildingState['tier']; (s.raised ??= []).push({ building: b.name, built: false }); } // D-0600
       if (n.kind === 'tier' && n.tier === placeTier(b.name) && !hasPlaceNode(b.name)) jobsOf(b.name).forEach((j, k) => { if (j.kind === 'worker') b.jobs[k]!.slots += baseSlots(b.name, k); }); // D-0780: the Market's Trader place opens (D-1016: a Morale building's with its place upgrade)
       if (n.kind === 'slot') b.jobs[n.job!]!.slots++;
-      if (n.kind === 'room') b.rooms.push({ variant: b.rooms.length % 4, occupant: null });
+      if (n.kind === 'room') { // D-1200: another slot of beds (cells), in the first open slot of the hold (nodeState checked one is there)
+        s.base.hold.slots[cellKey(firstSlotFor(s, b.name)!)] = b.name;
+        for (let i = 0; i < P.base.housing.beds; i++) b.rooms.push({ variant: b.rooms.length % 4, occupant: null });
+      }
       if (n.kind === 'toggle') b.toggles[n.id] = true;
       if (n.id === PLACE_NODE) jobsOf(b.name).forEach((j, k) => { if (j.kind === 'worker') b.jobs[k]!.slots += baseSlots(b.name, k); }); // D-1016: the worker place
       if (n.id === BEDS_NODE) jobsOf(b.name).forEach((j, k) => { if (j.kind === 'patient') b.jobs[k]!.slots += baseSlots(b.name, k); }); // D-0799: the first bed
@@ -841,6 +847,20 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (x == null) return err(ev, `No stair goes up from ${floorName(cmd.floor)}.`);
       s.base.hold.stairs[String(cmd.floor)] = x;
       return;
+    }
+    case 'decor': { // D-1195, D-1200: a decoration from the chest to a walkway, moved along one, or put back (null); free; kept on the walkway
+      const h = s.base.hold, i = h.decor.findIndex(d => d.n === cmd.n), name = decorName(cmd.n);
+      if (i < 0 && !h.chest.includes(cmd.n)) return err(ev, `You have no ${name}.`);
+      if (!cmd.at) {
+        if (i < 0) return err(ev, `${name} is already in the chest.`);
+        h.decor.splice(i, 1); h.chest.push(cmd.n);
+        return info(ev, `${name} goes back in the chest.`);
+      }
+      const w = Number.isFinite(cmd.at.x) ? walkSpan(s, cmd.at.floor) : null;
+      if (!w) return err(ev, `No walkway on ${floorName(cmd.at.floor)}.`);
+      const spot = { n: cmd.n, floor: cmd.at.floor, x: Math.min(w.max, Math.max(w.min, cmd.at.x)) };
+      if (i >= 0) h.decor[i] = spot; else { h.chest = h.chest.filter(n => n !== cmd.n); h.decor.push(spot); }
+      return info(ev, `${name} stands on ${floorName(spot.floor)}.`);
     }
     case 'makeUntil': { // D-0324: any whole number ≥ 0 (outside choices, checked here)
       const b = s.base.buildings[cmd.building];

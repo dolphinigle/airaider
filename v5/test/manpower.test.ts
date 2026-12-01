@@ -96,7 +96,7 @@ describe('D-0815: the overall manpower limit follows the Prestige ladder', () =>
     expect(v.breakdown).toBe('mercs 4, thralls 3 x 0.5');
     expect(header(s)).toContain('Manpower 5.5 / 8 (mercs 4, thralls 3 x 0.5)');
     expect(header(s)).toContain('+0.4 manpower limit (to 8.4)');
-    expect(limitLines(s)).toEqual(['Mercs 4 of 5 rooms', 'Thralls 3 of 5 cells', `Manpower 5.5 of 8 (mercs 4, thralls 3 x 0.5); the next Prestige rung (◆${rungAt(0)}) raises it to 8.4`]);
+    expect(limitLines(s)).toEqual(['Mercs 4 of 5 beds', 'Thralls 3 of 5 cells', `Manpower 5.5 of 8 (mercs 4, thralls 3 x 0.5); the next Prestige rung (◆${rungAt(0)}) raises it to 8.4`]);
   });
 });
 
@@ -285,15 +285,15 @@ describe('D-0809 point 3: past the top tier the rooms and cells go on, at the st
       for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e5;
       const b = s.base.buildings[name] ?? (s.base.buildings[name] = makeBuilding(name));
       Object.assign(b.nodes, { t2: 1, t3: 1, t4: 1, room: L }); b.tier = 4;
-      const caps = name === 'Dormitory' ? P.base.dormRooms : P.base.cells;
-      while (b.rooms.length < caps[4]!) b.rooms.push({ variant: 0, occupant: null });
+      const top = P.base.housing.beds * P.base.housing.band * 4; // D-1200: T4's band
+      while (b.rooms.length < top) b.rooms.push({ variant: 0, occupant: null });
       const st = nodeState(s, b, n);
       expect(st.blocked).toBeNull();
-      expect(pastCapText(s, name)).toMatch(new RegExp(`past the top tier's ${caps[4]} .* this one x${P.base.extraRoomGrowth} the usual price`));
+      expect(pastCapText(s, name)).toMatch(new RegExp(`past the top tier's ${top} .* this one x${P.base.extraRoomGrowth} the usual price`));
       const ev: GameEvent[] = [];
       applyBaseCommand(s, { t: 'buy', building: name, node: 'room' }, ev);
       expect(ev.filter(e => e.t === 'error')).toEqual([]);
-      expect(b.rooms.length).toBe(caps[4]! + 1);
+      expect(b.rooms.length).toBe(top + P.base.housing.beds);
     });
   }
 });
