@@ -542,3 +542,14 @@ Then, verbatim (D-1103 point 799): "i think the issue is mostly "presentational"
 
 Once the final game has achievements, each one rewards a cosmetic trophy decoration that names its deed (a boss's horn, a captured banner) and is placed in the hold's corridors in Build mode. Until then, decorations come as Prestige rewards.
 
+
+## FT-063 — Regenerate every unit image under the new art rules
+
+**Status:** later, when closer to making the real game. The designer, verbatim (D-1103 point 863): "ok pls note that the new rules should be used when we later regenerate ALL o the unit images. by later, when we are closer to creating the real game".
+
+When all unit art is redrawn (mercs, thralls, enemies), every pipeline uses the rules settled in E-0429:
+- cyan lines are separators only, never borders (D-1210);
+- the splash and faces are one image with one line beside the faces and gaps between them (D-1213); the faces are squares (point 857); the splash prompt as accepted (point 861);
+- sprite sheets go on a template with stand-ins at about 75% of the cell and no head line, and the prompt names no size, only the stand-in's scale (points 856 and 860); a cheap vision read of the idle's head and feet scales each sheet to the unit's height (D-1208);
+- the prompt fixes and contradiction audit from E-0429's last round;
+- body, height and work job dealt from the art table's quota per race and gender (D-1211), and Body type as a trait (D-1212).
