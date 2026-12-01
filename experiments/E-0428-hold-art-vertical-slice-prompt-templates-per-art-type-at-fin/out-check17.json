@@ -1,0 +1,109 @@
+{
+ "room-kitchen-r:style": {
+  "outlines": [
+   7,
+   3,
+   2,
+   6,
+   4,
+   3
+  ],
+  "cel_not_painterly": [
+   6,
+   3,
+   2,
+   6,
+   5,
+   4
+  ],
+  "style_match_to_ref": [
+   8,
+   3,
+   2,
+   6,
+   4,
+   3
+  ],
+  "notes": "REF has dark outlines and flat cel colour with simple shading. T1 is painterly with soft textures and no clear outlines. T2 is nearly identical to REF, so it's the closest match. T3 has defined stone-block outlines and cel-like shading but a more detailed, greyer look. T4 has a dark, painterly rendering with rich texture. T5 is semi-realistic with glossy marble and soft gradients. T6 has glowing, detailed, semi-realistic effects and a painterly finish."
+ },
+ "room-kitchen-r": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   6,
+   8,
+   8,
+   8,
+   8,
+   6
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 7,
+   "3-4": 6,
+   "4-5": 7,
+   "5-6": 8
+  },
+  "room_colour_kept": 8,
+  "windows": "Arched or shuttered windows showing a plain pale blue sky, no scenery visible. T1 and T2 have shuttered rectangular windows; T3 has grey arched stone windows; T4 and T5 have arched wooden or stone windows; T6 has arched windows with blue sky behind cold teal stone.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "final_game_quality": 8,
+  "notes": "Same kitchen layout across all six tiers: stone hearth with hanging cauldron, shelving with orange-cloth jars, prep table with orange runner, hanging pans and garlic. Progression runs from rough log cabin (T1) to half-timbered (T2), grey stone (T3), wood-panelled with red rug (T4), marble and gold (T5), and glowing teal magic (T6). Tier 1 is the weakest, looking unfinished with a torn ceiling cloth and bare dirt floor. T6 drifts into a different aesthetic with cyan glow and runic patterns, which may read as a separate fantasy theme. Step 1-2 and 3-4 changes are mostly surface material swaps, so they are less distinct. Orange cloth accents are kept in every tier, though T6 shifts the palette toward teal.",
+  "six_distinct_panels": true,
+  "content_from_another_room": "none"
+ },
+ "room-smithy-r:style": {
+  "outlines": [
+   5,
+   6,
+   6,
+   5,
+   4,
+   4
+  ],
+  "cel_not_painterly": [
+   3,
+   6,
+   4,
+   3,
+   3,
+   2
+  ],
+  "style_match_to_ref": [
+   3,
+   6,
+   4,
+   3,
+   3,
+   2
+  ],
+  "notes": "T2 is closest: clean plaster and timber shapes, visible outlines, flat-ish cel shading. T1 and T3 have textured, semi-realistic walls. T4 and T5 add ornate gradients and gloss. T6 is the furthest, with glows, reflections and heavy rendering."
+ },
+ "room-smithy-r": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   7,
+   7,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 7,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "room_colour_kept": 7,
+  "windows": "none visible",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "final_game_quality": 7,
+  "notes": "Same forge, anvil, quench barrel, rack and shield layout in all six tiers, so the room reads as one smithy. Tiers progress from rustic wood (T1-T2) to grey stone (T3), red-carpeted panelled hall (T4), marble and gold (T5), and teal crystal sci-fi (T6). T1 and T2 are the closest pair. The red apron is present in all tiers, though it is less saturated in T6. Only the T1-T6 labels are text, and they sit outside the art.",
+  "six_distinct_panels": true,
+  "content_from_another_room": "T5 chandeliers and lion statues and T6 glowing crystal pillars read more like a grand hall than a smithy; otherwise none"
+ },
+ "_cost": 0.0035
+}

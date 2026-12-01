@@ -1,0 +1,48 @@
+{
+ "medium": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   6,
+   7,
+   8,
+   8,
+   9,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 7,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 5
+  },
+  "room_colour_kept": 8,
+  "windows": "T1-T2: small square windows showing pale blue sky. T3, T5, T6: tall arched windows showing blue sky. T4: tall windows with orange curtains showing blue sky. No other scenery visible.",
+  "floor_to_bottom": true,
+  "any_text_or_people": false,
+  "final_game_quality": 8,
+  "notes": "Same room layout and cauldron-fireplace kitchen carried through all six tiers, with a clear material progression from log cabin to wood, stone, gilded palace, and magical crystal. Orange cloth, sacks, and shelves persist in every tier. T5 and T6 are the most visually distinct and most impressive; T1 and T2 are the closest pair in look, and T6's floor-and-magic treatment is a bit busy compared with T5 for a side-view game. Floors reach the bottom edge in all tiers, with T1 showing a slight dark border strip at the very bottom."
+ },
+ "t1": {
+  "A_quality": 6,
+  "B_quality": 8,
+  "same_art_style": 8,
+  "would_sit_together_in_one_game": 6,
+  "differences": "A: window panes are transparent checkerboard (missing background), flatter detail, sparser props, cleaner but less textured lines, warmer fire glow. B: blue sky visible through windows, stone-arch fireplace with more convincing depth, denser props (jars, baskets, sacks), more painterly line work and wall texture, slightly darker floor with dirt texture, minor cropping and a dark bar along the bottom edge."
+ },
+ "t3": {
+  "A_quality": 7,
+  "B_quality": 7,
+  "same_art_style": 4,
+  "would_sit_together_in_one_game": 4,
+  "differences": "A: flat cartoon look with dark outlines, pale lavender stone, clean readable silhouettes, good fit for side-view layering, but the window openings show a baked-in transparency checkerboard. B: painterly, semi-realistic rendering with no outlines, darker grey stone, richer lighting and clutter, blue sky visible through the windows, and a more cluttered right-side shelf. Both share the orange banners, cauldron hearth and table layout, but the rendering style and palette differ noticeably."
+ },
+ "t5": {
+  "A_quality": 6,
+  "B_quality": 9,
+  "same_art_style": 8,
+  "would_sit_together_in_one_game": 6,
+  "differences": "B has richer detail: ornate lion-head crest over the hearth, marble floor with inlaid gold medallion and reflections, a detailed cauldron with crest, more chandeliers, clear sky through arched windows, and fuller shelving with jars and baskets. A is flatter and sparser: the windows are blank translucent lattice (looks like an unfinished or transparent placeholder), the floor is plain with faint lines, the cauldron and fireplace are simpler, and the banners and props are less refined. Colour: both share cream, white and gold with orange accents, but B has cooler blue sky and stronger marble highlights, while A is warmer and more uniformly lit. Lines: A has softer, lighter linework; B has crisper outlines and more contrast. Faults: A's window panes look like a rendering artifact; B's left wall plank and some jars are slightly inconsistent in scale, and B's sky breaks the indoor enclosure, which may clash with a base-building interior."
+ },
+ "_cost": 0.0028
+}

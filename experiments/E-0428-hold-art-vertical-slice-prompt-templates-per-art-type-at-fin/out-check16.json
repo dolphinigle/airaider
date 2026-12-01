@@ -1,0 +1,57 @@
+{
+ "medium": {
+  "outlines": [
+   3,
+   8,
+   4,
+   4,
+   3,
+   3
+  ],
+  "cel_not_painterly": [
+   3,
+   8,
+   3,
+   3,
+   2,
+   2
+  ],
+  "style_match_to_ref": [
+   2,
+   9,
+   3,
+   3,
+   2,
+   2
+  ],
+  "notes": "T2 is nearly REF's style, with clear outlines and flat cel colour. T1 is painterly with soft textures. T3-T6 are semi-realistic with glossy or glowing rendering, and outlines are weak or absent."
+ },
+ "high": {
+  "outlines": [
+   5,
+   10,
+   7,
+   5,
+   3,
+   4
+  ],
+  "cel_not_painterly": [
+   4,
+   10,
+   7,
+   5,
+   3,
+   3
+  ],
+  "style_match_to_ref": [
+   4,
+   10,
+   7,
+   5,
+   3,
+   3
+  ],
+  "notes": "T2 appears identical to REF. T1 has softer, textured edges and a grungy painterly finish. T3 is close: clean outlines and flat cel shading, but cool palette. T4 has soft gradient lighting and a more painterly rendering. T5 is semi-realistic with bloom and marble sheen. T6 has glow effects and painterly rendering, with weak outlines."
+ },
+ "_cost": 0.0017
+}

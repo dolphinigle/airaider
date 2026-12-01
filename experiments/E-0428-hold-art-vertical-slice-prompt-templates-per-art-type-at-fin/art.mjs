@@ -12,6 +12,7 @@ const MODEL = 'gpt-image-2.5-sunburst', QUALITY = 'medium'; // D-1103 point 835:
 // ---------- shared lines (every art type) ----------
 const STYLE = 'Style: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.';
 const STYLE_REF = 'The attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.';
+const STYLE_REF_ROOM = 'The attached picture is one panel from this game\'s rooms, shown only for its drawing style: draw with the same lineart weight, flat colour blocks and cel shading. Each tier keeps its own materials, colours and light as written below, and the room\'s pieces come from this text, not from the picture. Draw the full six-panel grid, not one panel like the attached picture.';
 const FLOOR = 'In every panel the walking ground fills the whole bottom quarter, from three quarters of the way down to the very bottom edge and from the left edge to the right edge: one flat, unbroken floor, solid everywhere; only its wide, flat top shows, running on past the bottom edge toward the viewer; every piece of furniture stands with its feet on the three-quarter line, and nothing stands in the bottom quarter.';
 const INSIDE = 'Each panel is filled edge to edge by the room\'s inside: no outer walls, no ground or sky around the room. The panels are unlabelled.';
 // round 1: asked for a transparent window sky at quality high, the model painted a fake checkerboard (Dormitory) or white (Kitchen); a flat sky colour is keyable
@@ -96,9 +97,9 @@ const grid = (n) => n === 6
 const STEP = 'Each tier is plainly a step up from the one before: a different wall material, a different floor and a different light, so no two neighbouring tiers could be mistaken for each other.';
 
 export const T = {
-  room: (s, b) => [
+  room: (s, b, ref) => [
     `Use: six close-up room views of one room of ${s.owner}'s hold in a 2D side-view fantasy game, the same room at its six upgrade tiers, each tier clearly richer than the one before; each is shown full screen when the player opens the room, and the game's characters walk and fight across it like actors on a stage.`,
-    grid(6),
+    ...(ref ? [STYLE_REF_ROOM] : []), grid(6),
     'View: every panel is a wide cutaway of the room seen by a viewer standing on its floor, looking straight ahead across it at the back wall. Rich detail on every surface.',
     `Subject: ${b.name}. No people or animals.`,
     WHERE[b.place],
@@ -207,6 +208,9 @@ const JOBS = {
   'room-kitchen': { p: () => T.room(MERC, B.kitchen), size: '3072x2592' },
   'room-dormitory': { p: () => T.room(MERC, B.dormitory), size: '3072x2592' },
   'room-smithy': { p: () => T.room(MERC, B.smithy), size: '3072x2592' },
+  // the full set's room sheets: the style reference attached too (medium drifted painterly on tiers 1 and 3-6 without it, check16)
+  'room-kitchen-r': { p: () => T.room(MERC, B.kitchen, true), size: '3072x2592', ref: [REF_STYLE] },
+  'room-smithy-r': { p: () => T.room(MERC, B.smithy, true), size: '3072x2592', ref: [REF_STYLE] },
   open: { p: () => T.open(MERC), size: '1536x1728', bg: 'transparent', ref: [REF_STYLE] },
   'chibi-kitchen': { p: () => T.chibi(MERC, B.kitchen), size: '1536x1024', ref: [path.join(here, 'ref', 'room-kitchen.png')] },
   'chibi-dormitory': { p: () => T.chibi(MERC, B.dormitory), size: '1536x1024', ref: [path.join(here, 'ref', 'room-dormitory.png')] },

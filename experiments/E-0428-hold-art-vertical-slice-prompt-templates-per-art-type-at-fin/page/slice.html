@@ -84,10 +84,10 @@ table{border-collapse:collapse;font-size:15px;min-width:420px}td,th{border-botto
   <h1>Hold Art Slice</h1>
   <p class="lede">The prompt templates drawn at final quality: three buildings at six tiers, the two empty slots, their chibi icons, twelve trophy decorations, the stairs and the four-season panorama, put together as one hold.</p>
   <div class="kpis">
-    <div class="kpi"><span>Calls</span><b>24</b></div>
-    <div class="kpi"><span>This slice</span><b id="k-cost">$1.43</b></div>
-    <div class="kpi"><span>Cap used</span><b id="k-cap">$2.05 / $3</b></div>
-    <div class="kpi"><span>Quality</span><b>12 high, 12 medium</b></div>
+    <div class="kpi"><span>Calls</span><b>28</b></div>
+    <div class="kpi"><span>This slice</span><b id="k-cost">$1.60</b></div>
+    <div class="kpi"><span>Cap used</span><b id="k-cap">$2.22 / $3</b></div>
+    <div class="kpi"><span>Quality</span><b>12 high, 16 medium</b></div>
   </div>
 </header>
 
@@ -102,6 +102,25 @@ table{border-collapse:collapse;font-size:15px;min-width:420px}td,th{border-botto
     <div class="stage-outer" id="outer"><div class="stage" id="stage"></div></div>
     <div class="note">Stairs, pillars and corridors follow the tier: a stair and a corridor segment take their room's tier, a pillar the higher of its two rooms (the empty slots count as tier I). Chibi mode drops the stairs and decorations (D-1199). Sky, grass, earth and weather are drawn in code. Click a room for its full picture. Top floor: a second Dormitory slot and an empty foundation. Ground: Kitchen and Dormitory. Cellar: Smithy and a dug, empty room.</div>
   </div>
+</section>
+
+<section class="wrap" id="batch">
+  <h2>Round 5: before the full set, the rooms at medium and the price</h2>
+  <p>This slice's three room sheets were drawn at high, and the full set will be medium. So the Kitchen was redrawn once at medium with the same prompt ($0.040). Haiku scores it 8 for final quality and 9 for same room, with floors to the bottom edge, as the accepted sheet got. Medium gives a little more painterly detail. Tiers 5 and 6 turn glossy at either quality, because their tier lines ask for marble and glowing runes. Attaching a room as a style reference didn't pull the tiers closer (Kitchen style match 4.3 against 4.2 without it), so the room sheets stay as they are.</p>
+  <div class="g g2" id="medcmp"></div>
+  <h3>The full mercenary set on Batch (half price)</h3>
+  <div class="tbl"><table>
+    <tr><th>Part</th><th>Calls</th><th class="n">Each</th><th class="n">$</th></tr>
+    <tr><td>Room sheets: 44 buildings × above and below ground, plus Farm and Pasture (above only), Mine and Torture Chamber (below only)</td><td>92</td><td class="n">0.020</td><td class="n">1.84</td></tr>
+    <tr><td>Chibi icons, six tiers per building, its room sheet attached</td><td>48</td><td class="n">0.012</td><td class="n">0.60</td></tr>
+    <tr><td>Panoramas, four seasons, one per land biome the base can sit in</td><td>13</td><td class="n">0.018</td><td class="n">0.24</td></tr>
+    <tr><td>Decorations, twelve per sheet (about 48)</td><td>4</td><td class="n">0.012</td><td class="n">0.05</td></tr>
+    <tr><td>Empty slots (redrawn at medium)</td><td>1</td><td class="n">0.016</td><td class="n">0.02</td></tr>
+    <tr><td>Stairs, pillars, corridors, roof: kept from this slice (already medium)</td><td>0</td><td class="n">&ndash;</td><td class="n">0</td></tr>
+    <tr><td>Re-roll reserve (about 15%: the sheets Haiku fails)</td><td>~20</td><td class="n">&ndash;</td><td class="n">0.40</td></tr>
+    <tr><td><b>Total</b></td><td>~178</td><td></td><td class="n"><b>~3.15</b></td></tr>
+  </table></div>
+  <p style="color:var(--dim)">The Haiku checks and the particle reads (one per room panel: fires, lamps, forge glow, smoke) are Claude tokens, not OpenAI spend.</p>
 </section>
 
 <section class="wrap">
@@ -224,6 +243,8 @@ SC('s-xbelow',[['stairs same shape','7'],['stairs richer by tier','7'],['pillars
 
 const pg=document.getElementById('pano');['Spring','Summer','Autumn','Winter'].forEach((n,j)=>{const f=document.createElement('figure');const i=document.createElement('img');i.src=IMG('pano-s'+(j+1));i.alt=n;f.appendChild(i);const c=document.createElement('figcaption');c.textContent=n;f.appendChild(c);pg.appendChild(f);});
 SC('s-pano',[['same land','9','good'],['seasons read','10 10 10 9','good'],['outline + cel','9','good'],['calm','7'],['flat bottom','6','warn']]);
+// medium vs high
+{const m=document.getElementById('medcmp');for(let t=1;t<=6;t++){for(const [k,l] of [['kitchen-t'+t,'Tier '+t+', high (accepted)'],['kitchen-med-t'+t,'Tier '+t+', medium']]){const f=document.createElement('figure'),i=document.createElement('img'),c=document.createElement('figcaption');i.src=IMG(k);i.loading='lazy';i.alt=l;c.textContent=l;f.append(i,c);m.append(f);}}}
 // spend
 const sp=document.getElementById('spend');D.cost.forEach(r=>{const tr=document.createElement('tr');[r.job+(r.note?' ('+r.note+')':''),r.size,r.cost.toFixed(3)].forEach((v,j)=>{const td=document.createElement('td');td.textContent=v;if(j==2)td.className='n';tr.appendChild(td);});sp.appendChild(tr);});
 // ---------- the scene ----------

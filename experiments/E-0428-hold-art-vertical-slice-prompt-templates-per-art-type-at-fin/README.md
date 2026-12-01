@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do one prompt template per art type, filled from scenario and building data and drawn at final quality, give a hold whose rooms, empty slots, icons, decorations, stairs and panorama read as one game?
 verdict: Yes, mostly. One template per type, filled from data, with a finished room attached as a style reference, gives rooms at final quality 8/10 (same room 9), empty slots that read as empty (8-9), icons that read as their room (9-10), clean trophies and stairs, and a panorama in the rooms' cel style after one re-roll (9). The composed hold reads as one game at 9/10; prop sprites against room scenes score 6 side by side. $1.16 for 12 calls at quality high.
-decisions: [D-1201, D-1202, D-1203, D-1204, D-1205]
+decisions: [D-1201, D-1202, D-1203, D-1204, D-1205, D-1206]
 commit: 28ea09bef         # the commit or tag of the code it ran on, if any
 ---
 
@@ -102,10 +102,19 @@ D-1103 point 833 (verbatim there): write the prompts with care for the style, sa
 - **Haiku (page version 5):** sprites fit the rooms 7, workers on the floor, walkers on the walkway, the climber on the stair, the labels clear, one game 8.
 - **Spend:** with E-0426, $2.08 of $3, all at medium since point 835.
 
+## Round 5: the rooms at medium, before the full set
+
+D-1103 point 844 (verbatim there): 5 columns, the mercenary company only, the full set on Batch after a price, particles, both pages as the target.
+
+- **The Kitchen sheet at medium** (same prompt, $0.0399 direct: 807 in, 1196 out): Haiku scored it 8 for final quality and 9 for same room, with floors to the bottom edge (check15). Against the accepted high sheet per tier, medium is more detailed and a touch more painterly (A/B quality 6/8, 7/7, 6/9).
+- **Style against ref/style.png** (check16): medium's outline and cel scores were 3, 8, 4, 4, 3, 3; high's were 5, 10, 7, 5, 3, 4. Both drift on tiers 5 and 6, whose tier lines ask for marble and glowing runes.
+- **The style reference attached to room sheets** (`room-kitchen-r`, `room-smithy-r`, $0.0507 each; the cold read's three fixes went into STYLE_REF_ROOM before the call): Kitchen 8, 3, 2, 6, 4, 3 (mean 4.3 against 4.2 without); Smithy 3, 6, 4, 3, 3, 2. Content stayed each room's own (six panels, no Kitchen in the Smithy). It doesn't earn its cost, so room sheets stay unreferenced.
+- **The price** (page section "Round 5"): about $3.15 on Batch for the full mercenary set (D-1206).
+
 ## Verdict
 
 The templates hold at final quality. Rooms set the style, and everything after them is drawn with a finished room attached. Rooms are opaque with keyable window sky, because a transparent background at high fails on big scenes. A building and place costs about $0.10 on Batch for rooms and icons. The designer accepted it as is (point 834).
 
 ## Next
 
-The designer's look at the slice; then the full mercenary set on Batch, and the vampire ladder.
+The data for the full set (45 buildings, the decoration catalogue, 13 biomes), a cold read, then the Batch run after the designer's OK on the price (D-1206). The vampire ladder is off the list.

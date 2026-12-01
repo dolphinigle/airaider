@@ -373,5 +373,50 @@
     "cost": 0.02766,
     "ms": 39047,
     "ok": true
+  },
+  {
+    "at": "2026-12-01T15:43:54.145Z",
+    "job": "room-kitchen",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3072x2592",
+    "quality": "medium",
+    "ref": false,
+    "status": 200,
+    "in": 807,
+    "inImg": 0,
+    "out": 1196,
+    "cost": 0.03991,
+    "ms": 40751,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T15:46:33.635Z",
+    "job": "room-smithy-r",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3072x2592",
+    "quality": "medium",
+    "ref": true,
+    "status": 200,
+    "in": 2150,
+    "inImg": 1296,
+    "out": 1196,
+    "cost": 0.05052,
+    "ms": 43682,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T15:46:34.162Z",
+    "job": "room-kitchen-r",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3072x2592",
+    "quality": "medium",
+    "ref": true,
+    "status": 200,
+    "in": 2190,
+    "inImg": 1296,
+    "out": 1196,
+    "cost": 0.05072,
+    "ms": 44209,
+    "ok": true
   }
 ]
