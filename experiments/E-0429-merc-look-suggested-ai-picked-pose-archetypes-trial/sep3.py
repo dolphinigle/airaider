@@ -94,6 +94,49 @@ def splash(merc, src_v='sep2', tag_v='sep3'):
     return res
 
 
+def splash_gaps(merc, v='v76'):
+    """D-1213: one vertical separator, the faces stacked with gaps (no lines). Splash left of the line (alpha box); faces right of it split by
+    empty-row gaps (or, when they touch, at the three largest gaps between their shapes); each face's own box is measured for squareness."""
+    from scipy import ndimage
+    tag = f'{merc}-{v}'; src = os.path.join(HERE, 'raw', 'sep', f'{tag}.png'); im = np.asarray(Image.open(src).convert('RGBA')); H, W = im.shape[:2]; cy, yel, a = masks(im)
+    vb = [b for b in bands(np.where(cy.mean(0) > 0.5)[0]) if 0.55 * W < b[0] < 0.9 * W]
+    res = {'source': os.path.relpath(src, HERE), 'size': [W, H], 'transparent_pct': round(100 * float((im[..., 3] < 10).mean()), 1)}
+    if len(vb) != 1: res['error'] = f'{len(vb)} vertical separators'; return res
+    v0, v1 = vb[0]; col = np.where(cy[:, v0])[0]
+    right_cy = cy[:, v1 + 1:]; stray = bands(np.where(right_cy.mean(1) > 0.3)[0])
+    res['lines'] = {'vertical': {'px': [v0, v1], 'width': v1 - v0 + 1, 'from_y': int(col.min()), 'to_y': int(col.max()), 'last_y': H - 1, 'asked_x': W - 256},
+                    'horizontal_in_faces_column': [list(b) for b in stray], 'border_cyan_pct': {k: round(100 * float(x.mean()), 1) for k, x in {'top': cy[:2], 'bottom': cy[-2:], 'left': cy[:, :2], 'right': cy[:, -2:]}.items()}}
+    near = np.zeros_like(cy); near[:, max(0, v0 - 6):v1 + 7] = True; fig = a & ~(cy & near)
+    L = fig[:, :v0]; e = edges(L); ys, xs = np.where(L)
+    res['splash'] = {'edges_px': e, 'pass': ok(e) and e['bottom'] <= 3, 'margins_px': {'top': int(ys.min()), 'bottom': int(H - 1 - ys.max()), 'left': int(xs.min()), 'right_to_separator': int(v0 - 1 - xs.max())}}
+    p = 8; crop = im[max(0, ys.min() - p):ys.max() + p + 1, max(0, xs.min() - p):min(v0, xs.max() + p + 1)].copy()
+    cm_ = fig[max(0, ys.min() - p):ys.max() + p + 1, max(0, xs.min() - p):min(v0, xs.max() + p + 1)]; crop[..., 3] = np.where(cm_, crop[..., 3], 0)
+    res['splash']['file'] = save(crop, os.path.join(OUT, f'{tag}-splash.webp')); save(crop, os.path.join(CUT, f'{tag}-splash.webp'))
+    R = fig[:, v1 + 1:]; RW = R.shape[1]
+    bands_ = [b for b in bands(np.where(R.any(1))[0]) if b[1] - b[0] > 40]; how = 'empty-row gaps'
+    if len(bands_) != 4:
+        lab, n = ndimage.label(R); objs = ndimage.find_objects(lab); sz = ndimage.sum(R, lab, range(1, n + 1))
+        big = sorted([o for o, s_ in zip(objs, sz) if s_ > 300], key=lambda o: o[0].start)
+        prof = R.sum(1); cand = []
+        for k in range(1, 4):  # the thinnest row near each quarter
+            lo, hi = int(H * (k / 4 - 0.08)), int(H * (k / 4 + 0.08)); y = lo + int(np.argmin(prof[lo:hi])); cand.append(y)
+        cuts = [0] + cand + [H]; bands_ = [(cuts[i], cuts[i + 1] - 1) for i in range(4)]; how = 'thinnest rows near the quarters (faces touching)'
+    res['faces_split'] = {'how': how, 'bands': [list(map(int, b)) for b in bands_], 'gaps_px': [int(bands_[i + 1][0] - bands_[i][1] - 1) for i in range(len(bands_) - 1)]}
+    res['faces'] = {}; sq = []
+    for k, (y0, y1) in enumerate(bands_[:4]):
+        m = np.zeros_like(R); m[y0:y1 + 1] = R[y0:y1 + 1]; yy, xx = np.where(m)
+        e = {'top': int(m[:2].sum()), 'right': int(m[:, -2:].sum()), 'separator': int(m[:, :2].sum()), 'bottom': int(m[-2:].sum())}
+        w, h = int(xx.max() - xx.min() + 1), int(yy.max() - yy.min() + 1)
+        res['faces'][FACES[k]] = {'box_w_h': [w, h], 'squareness_w_over_h': round(w / h, 3), 'edges_px': e, 'pass': e['top'] <= 3 and e['right'] <= 3 and e['separator'] <= 3 and (k == 3 or e['bottom'] <= 3),
+                                  'rows': [int(y0), int(y1)]}
+        s_ = square(im[:, v1 + 1:], m); sq.append(s_); save(s_, os.path.join(CUT, f'{tag}-{FACES[k]}.webp'))
+    row_ = np.zeros((256, 256 * 4 + 24, 4), np.uint8)
+    for i, s_ in enumerate(sq): row_[:, i * 264:i * 264 + 256] = s_
+    res['faces_file'] = save(row_, os.path.join(OUT, f'{tag}-faces.webp')); res['raw_file'] = save(im, os.path.join(OUT, 'raw', f'{tag}-raw.webp'))
+    res['faces_clear'] = sum(f['pass'] for f in res['faces'].values()); res['pass'] = res['splash']['pass'] and res['faces_clear'] == 4
+    return res
+
+
 def sheet(merc):
     """Cells from the template json's separators (the half-size template x 2), matched to the lines drawn in the sheet; each frame checked,
     cut onto the 512-tall canvas (220 cm on 501 px, feet on 501), the head-line drift measured, then the E-0422 read (cut_read.py)."""
@@ -122,7 +165,7 @@ def sheet(merc):
         band = cy[y0 + 10:y1 - 10]; d_v = bands(np.where(band.mean(0) > 0.5)[0])
         xs = []
         for tb in t_v:
-            if ri == 2 and t_vto[tb] < (rows_y[1][1] + 1) / fy: continue  # the attack cell's line stops at the bottom row
+            if ri == 2 and t_vto[tb] < TH - 10: continue  # the attack cell's line stops at the bottom row (the template's own extent)
             b = match(tb, d_v, fx); xs.append(b if b else (round(tb[0] * fx), round((tb[1] + 1) * fx) - 1))
             if ri == 0: lines['vertical'].append({'template_px': [round(tb[0] * fx), round((tb[1] + 1) * fx) - 1], 'drawn_px': list(b) if b else None,
                                                    'from_y': int(np.where(cy[:, b[0]])[0].min()) if b else None, 'to_y': int(np.where(cy[:, b[0]])[0].max()) if b else None})
@@ -220,7 +263,11 @@ def files(merc):
 if __name__ == '__main__':
     mode, mercs = sys.argv[1], sys.argv[2:]
     for merc in mercs:
-        if mode == 'splash-sq':  # the square-faces variant (raw/sep/<merc>-sq.png), its results in looks/<merc>-sq.json
+        if mode == 'splash-v76':
+            r = splash_gaps(merc); json.dump({'v76_splash': r}, open(os.path.join(HERE, 'looks', f'{merc}-v76-splash.json'), 'w'), indent=1)
+            print(json.dumps({'merc': merc, 'pass': r.get('pass'), 'lines': r.get('lines'), 'splash': {k: v for k, v in r['splash'].items() if k != 'file'},
+                              'faces_split': r['faces_split'], 'faces': {k: (v['box_w_h'], v['squareness_w_over_h'], v['pass'], v['edges_px']) for k, v in r['faces'].items()}}))
+        elif mode == 'splash-sq':  # the square-faces variant (raw/sep/<merc>-sq.png), its results in looks/<merc>-sq.json
             r = splash(merc, 'sq', 'sq'); json.dump({'sq': r}, open(os.path.join(HERE, 'looks', f'{merc}-sq.json'), 'w'), indent=1)
             print(json.dumps({'merc': merc, 'pass': r.get('pass'), 'lines': r.get('lines'), 'splash': {k: v for k, v in r['splash'].items() if k != 'file'},
                               'faces': {k: (v['part_w_h'], v['squareness_w_over_h'], v['pass'], v['edges_px'], v['space_above_px']) for k, v in r['faces'].items()}}))

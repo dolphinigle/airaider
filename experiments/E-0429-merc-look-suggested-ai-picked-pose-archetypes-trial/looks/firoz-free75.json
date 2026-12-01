@@ -366,6 +366,22 @@
    }
   },
   "frames_pass": 12,
+  "stray": {
+   "row_lines_drawn": [
+    [
+     348,
+     354
+    ],
+    [
+     692,
+     698
+    ]
+   ],
+   "bottom_40_rows_max_cyan_pct": 1.6,
+   "top_8_rows_max_cyan_pct": 2.1,
+   "left_8_cols_max_cyan_pct": 1.4,
+   "right_8_cols_max_cyan_pct": 9.6
+  },
   "idle_read": {
    "ruler_image": "raw/reads/firoz-free75-idle-ruler.jpg",
    "answer": "{\"skull_top\": 55, \"feet_bottom\": 350}",

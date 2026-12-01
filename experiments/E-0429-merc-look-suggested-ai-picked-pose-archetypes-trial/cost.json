@@ -1414,5 +1414,97 @@
   },
   "seconds": 45.422,
   "cost": 0.0349
+ },
+ {
+  "at": "2026-12-01T18:37:06.369Z",
+  "run": "sep",
+  "tag": "firoz-v76",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 933,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 933
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1372
+  },
+  "seconds": 27.107,
+  "cost": 0.01784
+ },
+ {
+  "at": "2026-12-01T18:37:34.563Z",
+  "run": "sep",
+  "tag": "hedran-v76",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 995,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 995
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1434
+  },
+  "seconds": 28.163,
+  "cost": 0.01815
+ },
+ {
+  "at": "2026-12-01T18:38:17.969Z",
+  "run": "sep",
+  "tag": "firoz-v76-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3622,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1766
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 3998
+  },
+  "seconds": 29.933,
+  "cost": 0.03496
+ },
+ {
+  "at": "2026-12-01T18:38:44.430Z",
+  "run": "sep",
+  "tag": "hedran-v76-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3694,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1838
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 4070
+  },
+  "seconds": 26.45,
+  "cost": 0.03532
  }
 ]

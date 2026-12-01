@@ -33,7 +33,7 @@ def cells_of(im):
     for ri, (y0, y1) in enumerate(rows):
         d_v = bands(np.where(cy[y0 + 10:y1 - 10].mean(0) > 0.5)[0]); xs = []
         for tb in t_v:
-            if ri == 2 and t_vto[tb] < (ry[1][1] + 1) / fy: continue
+            if ri == 2 and t_vto[tb] < TH - 10: continue  # the template's line over the attack cell stops at the bottom row (was compared with the drawn row line, which cut Hedran's free75 and v76 attack cells at x 1022 when his second row line sat above the template's)
             b = match(tb, d_v, fx); xs.append(b or (round(tb[0] * fx), round((tb[1] + 1) * fx) - 1))
             if ri == 0: lines['vertical'].append({'template_px': [round(tb[0] * fx), round((tb[1] + 1) * fx) - 1], 'drawn_px': list(b) if b else None,
                                                    'from_y': int(np.where(cy[:, b[0]])[0].min()) if b else None, 'to_y': int(np.where(cy[:, b[0]])[0].max()) if b else None})
@@ -94,6 +94,10 @@ def run(merc):
         frames[n] = {'cell': [int(x0), int(y0), int(x1), int(y1)], 'edges_px': e, 'pass': ok(e), 'feet_gap_px': int(c.shape[0] - 1 - ys.max()),
                      'alpha_top': int(ys.min()), 'alpha_bottom': int(ys.max()), 'alpha_height_px': int(ys.max() - ys.min() + 1)}
     res['frames'] = frames; res['frames_pass'] = sum(v['pass'] for v in frames.values())
+    cy_, _, _ = masks(im)  # stray lines: every drawn row line (expect 2), and any cyan run along the bottom 40 rows or the image's sides
+    res['stray'] = {'row_lines_drawn': [list(map(int, b)) for b in bands(np.where(cy_.mean(1) > 0.5)[0])],
+                    'bottom_40_rows_max_cyan_pct': round(100 * float(cy_[-40:].mean(1).max()), 1), 'top_8_rows_max_cyan_pct': round(100 * float(cy_[:8].mean(1).max()), 1),
+                    'left_8_cols_max_cyan_pct': round(100 * float(cy_[:, :8].mean(0).max()), 1), 'right_8_cols_max_cyan_pct': round(100 * float(cy_[:, -8:].mean(0).max()), 1)}
     # the idle read
     x0, y0, x1, y1 = frames['idle']['cell']; idle = im[y0:y1, x0:x1].copy(); idle[..., 3] = np.where(figure(idle), idle[..., 3], 0)
     rp = os.path.join(HERE, 'raw', 'reads', f'{tag}-idle-ruler.jpg'); os.makedirs(os.path.dirname(rp), exist_ok=True); ruler(idle, rp)
@@ -145,4 +149,4 @@ if __name__ == '__main__':
                           'fails': {k: v['edges_px'] for k, v in r['frames'].items() if not v['pass']}, 'feet_gaps': {k: v['feet_gap_px'] for k, v in r['frames'].items()},
                           'idle_read': r['idle_read'], 'standing_vs_idle_pct': r['standing_vs_idle_pct'], 'idle_alpha_height_cm': r['idle_alpha_height_cm'],
                           'idle_head_to_feet_pct_of_cell': r['idle_head_to_feet_pct_of_cell'], 'standing_alpha_pct_of_cell': r['standing_alpha_pct_of_cell'],
-                          'attack_edges': r['frames']['attack']['edges_px']}))
+                          'attack_edges': r['frames']['attack']['edges_px'], 'stray': r['stray']}))

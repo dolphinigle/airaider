@@ -366,6 +366,22 @@
    }
   },
   "frames_pass": 4,
+  "stray": {
+   "row_lines_drawn": [
+    [
+     344,
+     348
+    ],
+    [
+     692,
+     696
+    ]
+   ],
+   "bottom_40_rows_max_cyan_pct": 1.1,
+   "top_8_rows_max_cyan_pct": 1.6,
+   "left_8_cols_max_cyan_pct": 2.8,
+   "right_8_cols_max_cyan_pct": 5.0
+  },
   "idle_read": {
    "ruler_image": "raw/reads/firoz-free-idle-ruler.jpg",
    "answer": "{\"skull_top\": 5, \"feet_bottom\": 345}",
@@ -390,6 +406,18 @@
    "work-b": 100.9,
    "walk": 91.2,
    "walk-b": 90.9
+  },
+  "idle_head_to_feet_pct_of_cell": 98.8,
+  "standing_alpha_pct_of_cell": {
+   "idle": 98.8,
+   "idle-b": 99.1,
+   "leisure": 98.0,
+   "serious": 100.0,
+   "celebrate": 100.0,
+   "work": 100.0,
+   "work-b": 100.0,
+   "walk": 99.7,
+   "walk-b": 99.4
   },
   "idle_alpha_height_cm": 177.0,
   "idle_height_by_round_cm": {

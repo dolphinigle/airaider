@@ -95,7 +95,7 @@
    "left": 100.0,
    "right": 100.0
   },
-  "cells_found": 15,
+  "cells_found": 14,
   "height_cm": 194,
   "frames": {
    "idle": {
@@ -349,23 +349,47 @@
     "cell": [
      750,
      670,
-     1022,
+     1280,
      1008
     ],
     "edges_px": {
      "top": 0,
      "bottom": 0,
      "left": 1,
-     "right": 231
+     "right": 0
     },
-    "pass": false,
+    "pass": true,
     "feet_gap_px": 13,
     "alpha_top": 37,
     "alpha_bottom": 324,
     "alpha_height_px": 288
    }
   },
-  "frames_pass": 10,
+  "frames_pass": 11,
+  "stray": {
+   "row_lines_drawn": [
+    [
+     0,
+     1
+    ],
+    [
+     336,
+     343
+    ],
+    [
+     660,
+     669
+    ],
+    [
+     989,
+     994
+    ]
+   ],
+   "bottom_40_rows_max_cyan_pct": 100.0,
+   "top_8_rows_max_cyan_pct": 100.0,
+   "left_8_cols_max_cyan_pct": 100.0,
+   "right_8_cols_max_cyan_pct": 100.0
+  },
   "idle_read": {
    "ruler_image": "raw/reads/hedran-free75-idle-ruler.jpg",
    "answer": "{\"skull_top\": 75, \"feet_bottom\": 335}",

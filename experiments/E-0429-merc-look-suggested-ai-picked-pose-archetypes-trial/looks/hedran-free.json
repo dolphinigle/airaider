@@ -366,6 +366,22 @@
    }
   },
   "frames_pass": 9,
+  "stray": {
+   "row_lines_drawn": [
+    [
+     344,
+     349
+    ],
+    [
+     674,
+     680
+    ]
+   ],
+   "bottom_40_rows_max_cyan_pct": 1.6,
+   "top_8_rows_max_cyan_pct": 1.8,
+   "left_8_cols_max_cyan_pct": 1.3,
+   "right_8_cols_max_cyan_pct": 8.9
+  },
   "idle_read": {
    "ruler_image": "raw/reads/hedran-free-idle-ruler.jpg",
    "answer": "{\"skull_top\": 35, \"feet_bottom\": 345}",
@@ -388,6 +404,18 @@
    "celebrate": 99.1,
    "work": 99.1,
    "work-b": 99.1,
+   "walk": 92.0,
+   "walk-b": 93.0
+  },
+  "idle_head_to_feet_pct_of_cell": 90.1,
+  "standing_alpha_pct_of_cell": {
+   "idle": 95.1,
+   "idle-b": 95.3,
+   "leisure": 95.3,
+   "serious": 96.3,
+   "celebrate": 100.0,
+   "work": 100.0,
+   "work-b": 100.0,
    "walk": 92.0,
    "walk-b": 93.0
   },

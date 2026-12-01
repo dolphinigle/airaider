@@ -1,0 +1,424 @@
+{
+ "v76": {
+  "source": "raw/art/hedran-v76-sheet.png",
+  "size": [
+   1280,
+   1008
+  ],
+  "transparent_pct": 50.0,
+  "row_heights": [
+   333,
+   323,
+   335
+  ],
+  "lines": {
+   "horizontal": [
+    {
+     "template_px": [
+      332,
+      337
+     ],
+     "drawn_px": [
+      333,
+      342
+     ],
+     "from_x": 0,
+     "to_x": 1279
+    },
+    {
+     "template_px": [
+      670,
+      675
+     ],
+     "drawn_px": [
+      666,
+      672
+     ],
+     "from_x": 0,
+     "to_x": 1279
+    }
+   ],
+   "vertical": [
+    {
+     "template_px": [
+      250,
+      255
+     ],
+     "drawn_px": [
+      251,
+      259
+     ],
+     "from_y": 0,
+     "to_y": 1007
+    },
+    {
+     "template_px": [
+      508,
+      513
+     ],
+     "drawn_px": [
+      507,
+      515
+     ],
+     "from_y": 0,
+     "to_y": 1007
+    },
+    {
+     "template_px": [
+      764,
+      769
+     ],
+     "drawn_px": [
+      764,
+      773
+     ],
+     "from_y": 0,
+     "to_y": 1007
+    },
+    {
+     "template_px": [
+      1022,
+      1027
+     ],
+     "drawn_px": [
+      1022,
+      1031
+     ],
+     "from_y": 0,
+     "to_y": 673
+    }
+   ]
+  },
+  "border_cyan_pct": {
+   "top": 2.9,
+   "bottom": 2.3,
+   "left": 1.8,
+   "right": 1.9
+  },
+  "cells_found": 14,
+  "height_cm": 194,
+  "frames": {
+   "idle": {
+    "cell": [
+     0,
+     0,
+     251,
+     333
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 167,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 43,
+    "alpha_bottom": 332,
+    "alpha_height_px": 290
+   },
+   "idle-b": {
+    "cell": [
+     260,
+     0,
+     507,
+     333
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 170,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 41,
+    "alpha_bottom": 332,
+    "alpha_height_px": 292
+   },
+   "leisure": {
+    "cell": [
+     516,
+     0,
+     764,
+     333
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 170,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 45,
+    "alpha_bottom": 332,
+    "alpha_height_px": 288
+   },
+   "rest": {
+    "cell": [
+     774,
+     0,
+     1022,
+     333
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 175,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 73,
+    "alpha_bottom": 332,
+    "alpha_height_px": 260
+   },
+   "rest-b": {
+    "cell": [
+     1032,
+     0,
+     1280,
+     333
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 172,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 64,
+    "alpha_bottom": 332,
+    "alpha_height_px": 269
+   },
+   "serious": {
+    "cell": [
+     0,
+     343,
+     251,
+     666
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 169,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 18,
+    "alpha_bottom": 322,
+    "alpha_height_px": 305
+   },
+   "hurt": {
+    "cell": [
+     260,
+     343,
+     507,
+     666
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 178,
+     "left": 0,
+     "right": 3
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 37,
+    "alpha_bottom": 322,
+    "alpha_height_px": 286
+   },
+   "celebrate": {
+    "cell": [
+     517,
+     343,
+     764,
+     666
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 165,
+     "left": 1,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 39,
+    "alpha_bottom": 322,
+    "alpha_height_px": 284
+   },
+   "work": {
+    "cell": [
+     774,
+     343,
+     1022,
+     666
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 170,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 27,
+    "alpha_bottom": 322,
+    "alpha_height_px": 296
+   },
+   "work-b": {
+    "cell": [
+     1032,
+     343,
+     1280,
+     666
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 202,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 0,
+    "alpha_top": 28,
+    "alpha_bottom": 322,
+    "alpha_height_px": 295
+   },
+   "walk": {
+    "cell": [
+     0,
+     673,
+     251,
+     1008
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 11,
+    "alpha_top": 42,
+    "alpha_bottom": 323,
+    "alpha_height_px": 282
+   },
+   "walk-b": {
+    "cell": [
+     260,
+     673,
+     507,
+     1008
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 12,
+    "alpha_top": 38,
+    "alpha_bottom": 322,
+    "alpha_height_px": 285
+   },
+   "windup": {
+    "cell": [
+     516,
+     673,
+     764,
+     1008
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 10,
+    "alpha_top": 62,
+    "alpha_bottom": 324,
+    "alpha_height_px": 263
+   },
+   "attack": {
+    "cell": [
+     774,
+     673,
+     1280,
+     1008
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "feet_gap_px": 10,
+    "alpha_top": 59,
+    "alpha_bottom": 324,
+    "alpha_height_px": 266
+   }
+  },
+  "frames_pass": 14,
+  "stray": {
+   "row_lines_drawn": [
+    [
+     333,
+     342
+    ],
+    [
+     666,
+     672
+    ]
+   ],
+   "bottom_40_rows_max_cyan_pct": 2.3,
+   "top_8_rows_max_cyan_pct": 2.9,
+   "left_8_cols_max_cyan_pct": 1.9,
+   "right_8_cols_max_cyan_pct": 1.9
+  },
+  "idle_read": {
+   "ruler_image": "raw/reads/hedran-v76-idle-ruler.jpg",
+   "answer": "{\"skull_top\": 65, \"feet_bottom\": 330}",
+   "cli_cost_usd": 0.0005392000000000001,
+   "skull_top_px": 65.0,
+   "feet_bottom_px": 330.0,
+   "alpha_top_px": 43,
+   "alpha_bottom_px": 332,
+   "head_vs_alpha_top_px": 22.0,
+   "head_vs_alpha_top_cm": 16.1,
+   "feet_vs_alpha_bottom_px": -2.0,
+   "feet_vs_alpha_bottom_cm": -1.5,
+   "px_per_cm": 1.366
+  },
+  "standing_vs_idle_pct": {
+   "idle": 100.0,
+   "idle-b": 100.7,
+   "leisure": 99.3,
+   "serious": 105.2,
+   "celebrate": 97.9,
+   "work": 102.1,
+   "work-b": 101.7,
+   "walk": 97.2,
+   "walk-b": 98.3
+  },
+  "idle_head_to_feet_pct_of_cell": 79.6,
+  "standing_alpha_pct_of_cell": {
+   "idle": 87.1,
+   "idle-b": 87.7,
+   "leisure": 86.5,
+   "serious": 94.4,
+   "celebrate": 87.9,
+   "work": 91.6,
+   "work-b": 91.3,
+   "walk": 84.2,
+   "walk-b": 85.1
+  },
+  "idle_alpha_height_cm": 212.3
+ }
+}
