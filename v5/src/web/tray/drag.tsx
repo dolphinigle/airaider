@@ -28,6 +28,8 @@ export interface TrayDrag {
   state: (at: DropAt) => { lit: boolean; dim: boolean; over: boolean };
   /** the refusal under the pointer, in the engine's words (the tray's strip writes it) */
   overWhy: string | null;
+  /** what the drop under the pointer does besides (D-1103 point 816: the worker it sends to the bench) */
+  overNote: string | null;
   /** the last drop's refusal, for a few seconds */
   refused: string | null;
   pick: (unit: string, from: HoldFrom) => void;
@@ -42,7 +44,7 @@ export interface TrayDrag {
 
 const Ctx = createContext<TrayDrag | null>(null);
 const NONE: TrayDrag = {
-  hold: null, mode: null, plans: null, over: null, overWhy: null, refused: null, state: () => ({ lit: false, dim: false, over: false }),
+  hold: null, mode: null, plans: null, over: null, overWhy: null, overNote: null, refused: null, state: () => ({ lit: false, dim: false, over: false }),
   pick: () => undefined, put: () => undefined, drop: () => undefined, grab: () => () => undefined, squadClick: () => undefined,
 };
 export const useTrayDrag = (): TrayDrag => useContext(Ctx) ?? NONE;
@@ -94,6 +96,7 @@ export function TrayDragProvider({ s, act, toast, children }: {
     if (p?.ok) {
       const assigns = p.steps.some(c => c.cmd.t === 'assign'); // a move says where each one went; the tray, who lost a Job
       for (const c of p.steps) { const x = act(c.cmd); if (!x) break; r = x; if (!assigns || c.cmd.t === 'assign') said.push(...x.events); }
+      if (p.note) said.push({ t: 'info', text: p.note }); // D-1103 point 816: the worker a drop sent to the bench, named
     }
     if (route.length && r) { const back = choices(r.state).find(c => c.cmd.t === 'back'); if (back) act(back.cmd); }
     if (p && !p.ok) { toast([{ t: 'error', text: p.why }]); setRefused({ why: p.why, n: Date.now() }); } else { sfx('drop'); toast(said); } // D-1118: a refusal's toast denies
@@ -148,12 +151,12 @@ export function TrayDragProvider({ s, act, toast, children }: {
     return { lit: !!p && p.ok, dim: !!p && !p.ok, over: over === k };
   }, [hold, plans, over]);
   const op = over && plans ? plans.get(over) : null;
-  const overWhy = op && !op.ok ? op.why : null;
+  const overWhy = op && !op.ok ? op.why : null, overNote = op?.ok ? op.note ?? null : null;
 
   const value = useMemo<TrayDrag>(() => ({
-    hold, mode, plans, over, state, overWhy, refused: refused?.why ?? null, put, drop, grab, squadClick,
+    hold, mode, plans, over, state, overWhy, overNote, refused: refused?.why ?? null, put, drop, grab, squadClick,
     pick: (unit, from) => { setOver(null); setRefused(null); if (hold?.unit !== unit) sfx('pick-up'); setHold(h => (h?.unit === unit ? null : { unit, from, drag: false })); },
-  }), [hold, mode, plans, over, state, overWhy, refused, put, drop, grab, squadClick]);
+  }), [hold, mode, plans, over, state, overWhy, overNote, refused, put, drop, grab, squadClick]);
 
   const m = hold?.drag ? unitById(s, hold.unit) : undefined;
   return (

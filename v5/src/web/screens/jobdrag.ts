@@ -12,8 +12,9 @@ export type JobAt = { building: string; job: number; unit?: string };
 export type SquadAt = { squad: number; unit?: string };
 export type DropAt = JobAt | SquadAt | 'bench';
 export const isSquadAt = (at: DropAt): at is SquadAt => at !== 'bench' && 'squad' in at;
-/** A drop's plan: the Job board's choices in order, or the engine's reason it is refused; null when the drop changes nothing. */
-export type Plan = { ok: true; steps: Choice[] } | { ok: false; why: string } | null;
+/** A drop's plan: the Job board's choices in order (`note`: what the drop did besides, said on the drop; D-1103 point 816: the worker it
+ *  sent to the bench), or the engine's reason it is refused; null when the drop changes nothing. */
+export type Plan = { ok: true; steps: Choice[]; note?: string } | { ok: false; why: string } | null;
 
 export const dropKey = (at: DropAt): string => (at === 'bench' ? 'bench' : isSquadAt(at) ? `squad|${at.squad}|${at.unit ?? ''}` : `${at.building}|${at.job}|${at.unit ?? ''}`);
 
@@ -35,7 +36,9 @@ export const boardOf = (s: GameState, door: Choice): GameState => step(s, door.c
 /**
  * The Job board's commands for one drop (`board`: the state with the Job board open): to the bench, the unit's `unassign`; to a
  * free slot, its `unassign` (when it works) then its `assign`; onto a worker, a swap: both `unassign`s, the unit's `assign` there,
- * the worker's `assign` into the unit's old Job (from the bench, the worker goes to the bench).
+ * the worker's `assign` into the unit's old Job (from the bench, the worker goes to the bench). D-1103 point 816: when the
+ * worker cannot take the unit's old Job (the board does not list that `assign`), it goes to the bench instead, the plan's note
+ * saying so in the engine's words; only the unit's own move can refuse a drop.
  */
 export function planDrop(board: GameState, unit: string, to: DropAt): Plan {
   if (isSquadAt(to)) return null; // a squad slot is the quest board's (tray/drops.ts planSquad)
@@ -48,7 +51,6 @@ export function planDrop(board: GameState, unit: string, to: DropAt): Plan {
     if (from) cmds.push({ t: 'unassign', unit });
     if (to.unit) cmds.push({ t: 'unassign', unit: to.unit });
     cmds.push({ t: 'assign', unit, building: to.building, job: to.job });
-    if (to.unit && from) cmds.push({ t: 'assign', unit: to.unit, building: from.building, job: from.job });
   }
   let sim = board;
   const steps: Choice[] = [];
@@ -58,7 +60,12 @@ export function planDrop(board: GameState, unit: string, to: DropAt): Plan {
     steps.push(c);
     sim = step(sim, c.cmd).state;
   }
-  return { ok: true, steps };
+  if (to === 'bench' || !to.unit || !from) return { ok: true, steps };
+  const back: Command = { t: 'assign', unit: to.unit, building: from.building, job: from.job }; // the swap's other half
+  const c = choices(sim).find(x => sameCmd(x.cmd, back));
+  if (c) return { ok: true, steps: [...steps, c] };
+  const name = [...board.roster.mercs, ...board.roster.thralls].find(m => m.id === to.unit)?.name ?? to.unit;
+  return { ok: true, steps, note: `${refusal(sim, back).replace(/\.$/, '')}, so ${name} goes idle.` };
 }
 
 /** Which drop targets the unit may fill now (dropKey → true; false when refused, null when the drop changes nothing), each one

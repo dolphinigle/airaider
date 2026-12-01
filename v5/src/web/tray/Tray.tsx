@@ -176,7 +176,7 @@ export function Tray({ s, cs }: { s: GameState; cs: Choice[] }) {
   const heldM = d.hold ? units.find(m => m.id === d.hold!.unit) : undefined;
   const benchOk = !!d.hold && d.plans?.get('bench')?.ok === true;
   const why = d.overWhy ?? d.refused; // a refusal: under the pointer now, or the drop just refused
-  const note = why ?? (heldM ? `Moving ${first(heldM)}: click a place (Esc)` : '');
+  const note = why ?? d.overNote ?? (heldM ? `Moving ${first(heldM)}: click a place (Esc)` : '');
 
   const sorts: { key: Sort; icon: string; label: string }[] = [
     { key: 'place', icon: '📍', label: 'Place' }, { key: 'power', icon: '⚔', label: q ? 'Fit' : 'Power' }, { key: 'level', icon: '⤒', label: 'Level' },
