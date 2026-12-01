@@ -22,7 +22,6 @@ describe('E-0043 r8b: Send says what the squad leaves at home', () => {
     const base = (c: BaseCommand): void => { const ev: GameEvent[] = []; applyBaseCommand(s, c, ev); expect(ev.filter(e => e.t === 'error')).toEqual([]); };
     base({ t: 'build', building: 'Library' });
     s.base.prestige.held = 100;
-    base({ t: 'research', building: 'Mess Hall' });
     base({ t: 'build', building: 'Mess Hall' });
     base({ t: 'assign', unit: cook.id, building: 'Mess Hall', job: 0 });
     for (const m of s.roster.mercs) m.needs = { Food: 1.4 };

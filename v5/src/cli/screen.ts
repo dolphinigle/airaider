@@ -140,9 +140,12 @@ const RENDER: Partial<Record<GameState['screen']['name'], Render>> = { ...WEEK_S
 /** The whole screen: header, the screen's lines (generic fallback: the screen name), numbered choices. */
 export function renderScreen(s: GameState, cs: Choice[], view?: string[]): string {
   const body = [...(RENDER[s.screen.name] ?? (() => [`(${s.screen.name}: no text view yet)`]))(s, view), ...(FIGHT_EXTRAS[s.screen.name]?.(s) ?? [])];
-  // Research prints its buys and upkeep switches inline with their ids (research-screen.md "Text UI"): its list keeps the rest,
-  // each with its own number in the full list, so `do <n>` still means the same choice
-  const list = cs.flatMap((c, i) => (s.screen.name === 'research' && (RESEARCH_INLINE.has(c.cmd.t) || (c.cmd.t === 'open' && c.cmd.screen === 'building')) ? [] : [`${String(i + 1).padStart(2)}. [${c.id}] ${c.label}`]));
+  // A building's upgrade screen prints its buys and Prestige switches inline with their ids, and the Base screen's build menu its
+  // builds and the upgrade screens' doors (research-screen.md "Text UI", D-1192): the list keeps the rest, each with its own number
+  // in the full list, so `do <n>` still means the same choice
+  const inline = (c: Choice): boolean => (s.screen.name === 'research' && (RESEARCH_INLINE.has(c.cmd.t) || (c.cmd.t === 'open' && c.cmd.screen === 'building')))
+    || (s.screen.name === 'base' && (c.cmd.t === 'build' || (c.cmd.t === 'buyAndUpgrade' && c.cmd.node == null) || (c.cmd.t === 'open' && c.cmd.screen === 'research')));
+  const list = cs.flatMap((c, i) => (inline(c) ? [] : [`${String(i + 1).padStart(2)}. [${c.id}] ${c.label}`]));
   const guide = !s.base.buildings.Library && ['board', 'base'].includes(s.screen.name)
     ? ['Build the Library next. It opens Prestige and research for more rooms.'] : [];
   // D-0406: the week's event banner, on the screens where the week is planned; D-1126: all the week's headlines (the popup), then the paper's door
@@ -155,7 +158,7 @@ export function renderScreen(s: GameState, cs: Choice[], view?: string[]): strin
 
 /**
  * The choices the text UI lists and accepts (by id or number): the engine's, less the upgrade buys of a building card and of the
- * Dormitory's and Prison's grids (D-0453, D-0462 item 7: purchases are bought on Research, `show research`), but for the place
+ * Dormitory's and Prison's grids (D-0453, D-1192: purchases are bought on the building's own upgrade screen, `do research`), but for the place
  * buys (the designer, 2026-11-20: a room, a cell or a Job's place is bought from the building itself too; the GUI cards show the same).
  */
 const CARD_SCREENS = new Set(['building', 'dorm', 'cells']);
@@ -163,13 +166,14 @@ export const textChoices = (s: GameState): Choice[] => choices(s).filter(c => !(
 
 /**
  * `show <screen>` (ui-ai.md Open details): open a screen by name with the listed choices the GUI sends: `back` for the screen's
- * home, or its open choice; from a planning sub-screen with neither (the Dormitory's or Prison's grid: their hint names
- * `show research <building>`), `back` and then that screen's open choice, as the GUI's Housing tile links to Research (D-0463
- * item 7). `go` applies one choice. Null when no listed choice reaches it.
+ * home, or its open choice; from a planning sub-screen with neither, `back` and then that screen's open choice. `id`: the screen's
+ * id (D-1192: `show research <building>` opens that building's upgrade screen from the Base screen's build menu). `go` applies one
+ * choice. Null when no listed choice reaches it.
  */
-export async function openByName(s: GameState, name: string, go: (s: GameState, c: Choice) => Promise<GameState>): Promise<GameState | null> {
+export async function openByName(s: GameState, name: string, go: (s: GameState, c: Choice) => Promise<GameState>, id?: string): Promise<GameState | null> {
   const direct = (t: GameState): Choice | undefined => {
     const cs = textChoices(t), home = t.screen.from ?? (t.phase === 'plan' ? 'base' : t.phase);
+    if (id) return cs.find(x => x.cmd.t === 'open' && x.cmd.screen === name && x.cmd.id === id);
     return (name === home ? cs.find(x => x.cmd.t === 'back') : undefined)
       ?? cs.find(x => x.cmd.t === 'open' && x.cmd.screen === name && !x.cmd.id) ?? cs.find(x => x.id === name && x.cmd.t === 'open');
   };

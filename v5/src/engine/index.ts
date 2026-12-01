@@ -77,7 +77,7 @@ export type { ControlView, ManKind, ManpowerView } from './base';
 export type { JobWho, AccessView } from './base';
 export { basePlots, buildingOutput, healFee, healFeeText, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse } from './base';
 export {
-  SHORTAGE_RULE, LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, recipeText, recipeViews, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, goodLevel, levelCap, levelText, accessLock, accessView, goodAccess, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, jobWho, whoRefused, whoRefusedText, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, topUpFor, projectDims,
+  SHORTAGE_RULE, LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, recipeText, recipeViews, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, goodLevel, levelCap, levelText, accessLock, accessView, goodAccess, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, buildGate, buildPrice, buildId, researchId, canWork, jobWho, whoRefused, whoRefusedText, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, topUpFor, projectDims,
   researchCost, researchOpen, servedItems, shortOf, treeOf, unlockedGoods, NEED_OF, AUTO_NODE, BEDS_NODE, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, workJob, autoNodeCost, autoNodeReady, autoOn,
   boostCost, boostPct, boostMods, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost,
 } from './base';
@@ -99,12 +99,12 @@ export type { SkillXpGroup, SkillXpView } from './week/views';
 export { homecoming, homeCardText, recapText, type HomeBadge, type HomeBadgeKind, type HomeCard } from './week/homecoming'; // D-1117
 export { assignAdd, assignEffect, buildingKey, tileView, tileWaste, tileWastes, type TileWaste, workNote, workText, costView, levelGate, levelNote, levelGain, levelSummary, moraleBreakdown, moraleParts, moraleSources, needScore, pitXp, prestigeBar, ladderView, LADDER_AHEAD, MANPOWER_AHEAD, previewMorale, unmetMercs, workDoes, goodsBreakdown, goodsCardText, flowFig, quartersPicks, quartersText } from './week/views';
 export type { AssignEffect, TileCell, TileGood, TilePick, TileView, BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, LevelUpPreview, MoraleBreakdown, MoraleBreakdownRow, MoraleParts, MoraleRow, MoraleSources, NeedScore, PrestigeBar, PrestigeRung, LadderRow, LadderView, GoodsBreakdown, GoodsCard } from './week/views';
-// research-screen.md (week/research.ts): the Research screen's view models (building trees, the map, Ready now, the needs bar, buy previews, upkeep)
+// research-screen.md (week/research.ts): the build menu's and each building's upgrade screen's view models (D-1192: trees, the build menu, buy previews, upkeep)
 export {
-  GOALS, LANES, LANE_BUILDINGS, buildingTree, cardLine, jobLine, treeJob, defaultBuilding, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, needsBar, previewBuy, buyPreviewText, workChange, readyCount, readyList,
-  autoNode, globalNodes, GLOBAL_LANE, researchMap, sourceOf, stepName, treeNodes, upkeep, upkeepState, placeBuys,
+  LANES, LANE_BUILDINGS, buildingTree, buildBuy, buildMenu, cardLine, jobLine, treeJob, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, previewBuy, buyPreviewText, workChange,
+  autoNode, sourceOf, stepName, treeNodes, upkeep, upkeepState, placeBuys,
 } from './week/research';
-export type { Branch, BuyPreview, Goal, KeyInfo, KeyKind, Lane, MapCard, MapLane, NeedChip, NeedsBar, NodeTopUp, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';
+export type { Branch, BuildCard, BuildLane, BuyPreview, Goal, KeyInfo, KeyKind, Lane, NodeTopUp, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';
 // D-0968, D-0970 to D-0976 (engine/inventory): the consumables, the Inventory's rows and targets, the Warehouse's combinator
 export { COMBINE_NODE, RARITY, RARITY_COLOR, combineCost, combineView, combinatorOpen, drawItem, giftItem, inventoryLine, inventoryOpen, inventoryView, itemKey, itemLabel, itemName, itemTargets, itemText, itemTier, itemGold, itemSellGold, rarityColor, rarityWord,  stackOf, starColor, starRarity, starTier, unitOf, xpOf, withSkill } from './inventory';
 export { RARITY as LOOT_RARITY, boxIr, boxText, difficultyOdds, drawTier, dropLabel, easyReward, itemLevel, itemValue, lootTable, revealStars, tierOdds, unitTicketValue, wordOdds, type LootOption, type LootRow, type LootPull } from './loot';

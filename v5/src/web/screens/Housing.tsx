@@ -10,7 +10,7 @@ import type { Choice, Merc } from '../../engine/types';
 import { NEED_GLYPH, TORTURE, activeNodes, choices, controlView, dreadStatus, housingCap, levelGate, limitLines, nodeState, pastCapText, penCap, treeOf } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
 import { byId, findChoice } from '../look';
-import { focusResearch, walkToResearch } from '../researchView';
+import { walkToResearch } from '../researchView';
 import { Chip, IconBtn, PortraitCard, ScreenHead, Slot, tip, type BadgeSpec } from '../kit';
 import { PlaceBuys, Rest, UnitRelic, unitOf } from './parts';
 import type { ScreenProps } from './props';
@@ -32,7 +32,7 @@ export function walkTo(cs: Choice[], act: Act, find: (now: Choice[]) => Choice |
   }
 }
 const openBuilding = (cs: Choice[], act: Act, name: string): void => walkTo(cs, act, now => findChoice(now, 'open', x => x.screen === 'building' && x.id === name));
-export const toResearch = (cs: Choice[], act: Act, name: string): void => { focusResearch(BUILDINGS[name]?.category ?? '', name); walkToResearch(cs, act); };
+export const toResearch = (cs: Choice[], act: Act, name: string): void => walkToResearch(cs, act, name); // D-1192: its own upgrade screen
 const stepWords = (why: string): string => why.replace(/\bT(\d)\b/g, 'step $1');
 
 function Bed({ s, cs, act, m, index, dorm }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'> & { m: Merc | undefined; index: number; dorm: boolean }) {
@@ -57,7 +57,8 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
   const act0 = activeNodes(s, h), node = treeOf(name).find(n => n.kind === 'room'), st = node ? nodeState(s, h, node, act0) : null;
   const cap = housingCap(s, name);
   const used = h.rooms.filter(r => r.occupant).length, full = used >= h.rooms.length;
-  const research = byId(cs, 'back') ? () => toResearch(cs, act, name) : undefined;
+  const up = byId(cs, 'research'); // D-1192: the grid lists its own upgrade screen's door
+  const research = up ? () => send(up) : undefined;
   const maxed = st?.blocked === 'maxed';
   return (
     <section className="screen hs">
@@ -82,13 +83,13 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
       <div className="grid rooms hs-grid">
         {h.rooms.map((r, i) => <Bed key={i} s={s} cs={cs} send={send} act={act} m={r.occupant ? unitOf(s, r.occupant) : undefined} index={i} dorm={dorm} />)}
         <div className="hs-bed hs-add" data-testid="room-next">
-          <span className="hs-plus" {...tip([`Next ${Kind.toLowerCase()}`, maxed ? `every ${Kind.toLowerCase()} is built` : st?.blocked ? stepWords(st.blocked) : 'buy it here or on Research'])}>+ {Kind}</span>
+          <span className="hs-plus" {...tip([`Next ${Kind.toLowerCase()}`, maxed ? `every ${Kind.toLowerCase()} is built` : st?.blocked ? stepWords(st.blocked) : 'buy it here or on its upgrades (🌳)'])}>+ {Kind}</span>
           {/* the designer, 2026-11-20: "you should be able to buy a room directly from dormitory, instead of in research" */}
           {maxed ? <span className="note">every {Kind.toLowerCase()} is built</span> : <PlaceBuys s={s} name={name} cs={cs} send={send} />}
-          <span data-testid="room-research"><IconBtn icon="🌳" tip={['Upgrades', `the ${name} on Research`]} onClick={research} /></span>
+          <span data-testid="room-research"><IconBtn icon="🌳" tip={['Upgrades', `the ${name}'s own upgrades`]} onClick={research} /></span>
         </div>
       </div>
-      <Rest cs={cs} send={send} handled={['buy']} />
+      <Rest cs={cs} send={send} handled={['buy']} skip={['research']} />
     </section>
   );
 }

@@ -85,20 +85,21 @@ describe('E-0039 playtest r3 fixes', () => {
     expect(un.map(c => c.id)).toEqual(un.map(c => `un${s.roster.mercs.findIndex(m => m.id === (c.cmd as { unit: string }).unit) + 1}`));
   });
 
-  it('research and build ids stay the same after another research or build', () => {
+  it('build ids (and the upgrade screens\' doors) stay the same after another build (D-1192: one purchase, the Base screen\'s build menu)', () => {
     let s = planBase(1);
     s.gold = 1000;
     s.stock.wood = 50;
     s = step(s, { t: 'build', building: 'Library' }).state;
     s.base.prestige.held = 500;
-    s = step(s, { t: 'open', screen: 'research' }).state;
-    const ids = (st: GameState): Map<string, string> => new Map(choices(st).filter(c => c.cmd.t === 'research').map(c => [(c.cmd as { building: string }).building, c.id]));
-    const a = ids(s), firstRes = [...a.keys()][0]!;
-    s = step(s, { t: 'research', building: firstRes }).state;
-    const b = ids(s);
+    const ids = (st: GameState, t: 'build' | 'open'): Map<string, string> => new Map(choices(st).filter(c => c.cmd.t === t && (t === 'build' || (c.cmd.t === 'open' && c.cmd.screen === 'research'))).map(c => [(c.cmd as { building?: string; id?: string }).building ?? (c.cmd as { id: string }).id, c.id]));
+    const a = ids(s, 'build'), doors = ids(s, 'open'), first = [...a.keys()][0]!;
+    s = step(s, { t: 'build', building: first }).state;
+    const b = ids(s, 'build');
+    expect(b.has(first)).toBe(false);
     for (const [name, id] of b) if (a.has(name)) expect(id).toBe(a.get(name));
-    // a need building's research names what it serves
-    const tavern = choices(s).find(c => c.cmd.t === 'research' && (c.cmd as { building: string }).building === 'Tavern');
+    expect(ids(s, 'open')).toEqual(doors); // every building's door, built or not
+    // a need building's build names what it serves
+    const tavern = choices(s).find(c => c.cmd.t === 'build' && (c.cmd as { building: string }).building === 'Tavern');
     expect(tavern?.label).toContain('serves Drink: Water (water)');
   });
 
@@ -124,7 +125,7 @@ describe('E-0039 playtest r4 fixes', () => {
     s.gold = 1e4; s.stock.wood = 100;
     const m = s.roster.mercs[0]!;
     (m.skills as Record<string, unknown>).Cooking = { star: 1, level: 1, xp: 0 };
-    for (const cmd of [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Mess Hall' }, { t: 'build', building: 'Mess Hall' }, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 }] as const) {
+    for (const cmd of [{ t: 'build', building: 'Library' }, { t: 'build', building: 'Mess Hall' }, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 }] as const) {
       s.base.prestige.held = 1000;
       const ev: GameEvent[] = []; applyBaseCommand(s, cmd as never, ev);
       expect(ev.filter(e => e.t === 'error')).toEqual([]);
@@ -235,7 +236,7 @@ describe('E-0039 playtest r5 fixes', () => {
     s.gold = 1e4; s.stock.wood = 100;
     const m = s.roster.mercs[0]!;
     (m.skills as Record<string, unknown>).Cooking = { star: 1, level: 1, xp: 0 };
-    for (const cmd of [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Mess Hall' }, { t: 'build', building: 'Mess Hall' }, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 }] as const) {
+    for (const cmd of [{ t: 'build', building: 'Library' }, { t: 'build', building: 'Mess Hall' }, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 }] as const) {
       s.base.prestige.held = 1000;
       const ev: GameEvent[] = []; applyBaseCommand(s, cmd as never, ev);
       expect(ev.filter(e => e.t === 'error')).toEqual([]);
@@ -279,7 +280,7 @@ describe('E-0042 playtest round 6 fixes', () => {
     const { renderScreen } = await import('../src/cli/screen');
     let s = planBase(4);
     s.gold = 1e4; s.stock.wood = 100;
-    run(s, [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Market' }, { t: 'build', building: 'Market' }]);
+    run(s, [{ t: 'build', building: 'Library' }, { t: 'build', building: 'Market' }]);
     expect(stallSelling(s)).toBe(true);
     s.quest.plan.squad = [s.roster.mercs[0]!.id];
     s = step(s, { t: 'open', screen: 'market' }).state;
@@ -293,7 +294,7 @@ describe('E-0042 playtest round 6 fixes', () => {
     s.gold = 1e4; s.stock.wood = 100;
     const top = [...s.roster.mercs].sort((a, b) => b.hp - a.hp)[0]!;
     top.injuries.push('Black Eye' as never);
-    run(s, [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Infirmary' }, { t: 'build', building: 'Infirmary' }]);
+    run(s, [{ t: 'build', building: 'Library' }, { t: 'build', building: 'Infirmary' }]);
     openBeds(s.base.buildings.Infirmary!); // D-0799: the beds are an upgrade
     run(s, [{ t: 'assign', unit: top.id, building: 'Infirmary', job: 1 }]);
     s.phase = 'plan'; s.screen = { name: 'board' }; s.quest.plan = { quest: null, squad: [] };
@@ -313,7 +314,7 @@ describe('E-0042 playtest round 6 fixes', () => {
     s.gold = 1e4; s.stock.wood = 100; s.stock.linen = 100; s.stock.herbs = 100; // D-1046: the opening has no linen, no herbs
     const m = s.roster.mercs[0]!;
     (m.skills as Record<string, unknown>).Cooking = { star: 1, level: 1, xp: 0 };
-    run(s, [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Mess Hall' }, { t: 'build', building: 'Mess Hall' }, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 }]);
+    run(s, [{ t: 'build', building: 'Library' }, { t: 'build', building: 'Mess Hall' }, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 }]);
     const end = () => choices(s).find(c => c.id === 'end')!;
     s.stock.vegetables = 5;
     expect(end().label).not.toContain('SHORT');
@@ -339,7 +340,7 @@ describe('E-0042 playtest round 6 fixes', () => {
     s.gold = 1e4; s.stock.wood = 100;
     const m = s.roster.mercs[0]!;
     (m.skills as Record<string, unknown>).Cooking = { star: 1, level: 1, xp: 0 };
-    run(s, [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Mess Hall' }, { t: 'build', building: 'Mess Hall' }, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 }]);
+    run(s, [{ t: 'build', building: 'Library' }, { t: 'build', building: 'Mess Hall' }, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 }]);
     const need = s.roster.mercs.length * itemDrawShare('Food', 'vegetables', 1); // E-0368 (D-0927)
     s.stock.vegetables = need - 0.002;
     const v = needsShort(s).find(x => x.good === 'vegetables')!;
@@ -415,7 +416,6 @@ describe('E-0043 playtest round 9 fixes', () => {
     s.gold = 1e4; s.stock.wood = 100;
     applyBaseCommand(s, { t: 'build', building: 'Library' }, ev);
     s.base.prestige.held = 100;
-    applyBaseCommand(s, { t: 'research', building: 'Mess Hall' }, ev);
     applyBaseCommand(s, { t: 'build', building: 'Mess Hall' }, ev);
     (cook.skills as Record<string, unknown>).Cooking = { star: 1, level: 1, xp: 0 };
     applyBaseCommand(s, { t: 'assign', unit: cook.id, building: 'Mess Hall', job: 0 }, ev);

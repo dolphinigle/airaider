@@ -23,7 +23,7 @@ function rich(): GameState {
   for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'bricks', 'rope', 'linen']) s.stock[g] = 500; // D-1103 points 619, 622: hides for the Halls T2 step
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 500;
-  run(s, { t: 'research', building: 'Farm' }); run(s, { t: 'build', building: 'Farm' });
+  run(s, { t: 'build', building: 'Farm' });
   return s;
 }
 const on = (s: GameState, name: GameState['screen']['name'], id?: string): GameState => ({ ...s, screen: { name, id, from: 'base' } });

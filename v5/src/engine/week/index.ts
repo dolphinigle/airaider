@@ -159,9 +159,9 @@ export function prestigeBreakdown(s: GameState) {
 }
 
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
-const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'inventory', 'relics', 'needs', 'stock', 'market', 'research', 'chronicle', 'factions', 'map', 'paper', 'conditions', 'calendar']; // D-1121: the chronicle; D-1122: the factions; D-1125: the world map; D-1126: the paper, the conditions, the calendar
+const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'inventory', 'relics', 'needs', 'stock', 'market', 'chronicle', 'factions', 'map', 'paper', 'conditions', 'calendar']; // D-1121: the chronicle; D-1122: the factions; D-1125: the world map; D-1126: the paper, the conditions, the calendar
 const LABEL: Partial<Record<ScreenName, string>> = {
-  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', dorm: 'Dormitory', cells: 'Prison', pens: 'Pens (Prison)', roster: 'Roster', unknowns: 'Unknowns', inventory: 'Inventory (consumables)', relics: 'Relics (give each unit its relic)', needs: 'Needs', stock: 'Stock', market: 'Market', research: 'Research', chronicle: 'Chronicle (the company\'s story and the memorial)', factions: 'Factions (favour)', map: 'World map (this week\'s quests, the faction homes, the base\'s biome)',
+  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', dorm: 'Dormitory', cells: 'Prison', pens: 'Pens (Prison)', roster: 'Roster', unknowns: 'Unknowns', inventory: 'Inventory (consumables)', relics: 'Relics (give each unit its relic)', needs: 'Needs', stock: 'Stock', market: 'Market', chronicle: 'Chronicle (the company\'s story and the memorial)', factions: 'Factions (favour)', map: 'World map (this week\'s quests, the faction homes, the base\'s biome)',
   paper: "The week's paper (headlines, this week, coming up, abroad, the company)", conditions: 'Conditions (the buffs and debuffs in force)', calendar: 'Calendar (the year)',
 };
 
@@ -205,8 +205,9 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'pens' && pensOpen(s)) (s.roster.pens ?? []).forEach(c => out.push({ id: `cpo${idNum(c.id)}`, label: `Open ${c.name}'s card`, group: 'open', cmd: { t: 'open', screen: 'merc', id: c.id } }));
     // D-0428 (ui-ai.md Pens), D-1063: the pens also open from the Prison's cells screen and card, and from a captive's card (its way back)
     if (pensOpen(s) && ((sc === 'building' && s.screen.id === 'Prison') || sc === 'cells' || sc === 'roster' || (sc === 'merc' && (s.roster.pens ?? []).some(c => c.id === s.screen.id)))) out.push({ id: 'pens', label: LABEL.pens!, group: 'open', cmd: { t: 'open', screen: 'pens' } });
-    // D-0453 item 1: a building's card links to Research, where its upgrades and gold levels are bought
-    if (sc === 'building' && s.base.buildings[s.screen.id ?? '']) out.push({ id: 'research', label: `Research (buy ${s.screen.id}'s upgrades and gold levels)`, group: 'open', cmd: { t: 'open', screen: 'research' } });
+    // D-1192: a building's card (and the Dormitory's and Prison's grids) links to its own upgrade screen, where its upgrades and gold levels are bought
+    const own = sc === 'building' ? s.screen.id ?? '' : sc === 'dorm' ? 'Dormitory' : sc === 'cells' ? 'Prison' : '';
+    if (own && s.base.buildings[own]) out.push({ id: 'research', label: `${own}'s upgrades (buy its upgrades and gold levels)`, group: 'open', cmd: { t: 'open', screen: 'research', id: own } });
     if (sc === 'board') out.push({ id: 'roster', label: 'Roster', group: 'open', cmd: { t: 'open', screen: 'roster' } });
     if (sc === 'board' || sc === 'roster') out.push({ id: 'chronicle', label: LABEL.chronicle!, group: 'open', cmd: { t: 'open', screen: 'chronicle' } }); // D-1121: also from the board and the Roster
     if (sc === 'board') out.push({ id: 'map', label: LABEL.map!, group: 'open', cmd: { t: 'open', screen: 'map' } }); // D-1125: the map shows the board's quests as pins

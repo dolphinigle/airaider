@@ -179,7 +179,7 @@ describe('D-1018 (amends D-0453, D-0549): a production good\'s gold levels, +10%
 describe('D-0453: Research holds every purchase (choice ids ru and bo)', () => {
   it('lists every buyable tree node of every built building and every boost, with unique ids, each accepted', () => {
     const s = base();
-    for (const b of ['Farm', 'Mess Hall', 'Workshop']) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
+    for (const b of ['Farm', 'Mess Hall', 'Workshop']) { run(s, { t: 'build', building: b }); }
     run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
     const r = research(s), cs = choices(r);
     expect(new Set(cs.map(c => c.id)).size).toBe(cs.length);
@@ -200,7 +200,7 @@ describe('D-0491, D-1018: no Effectiveness node; a building-wide gold level, gol
   it('no tree holds an Effectiveness node, and buy ids keep its retired place (ru<b>n2 is still the second step)', () => {
     for (const b of Object.keys(BUILDINGS)) expect(treeOf(b).some(n => n.id === 'eff'), b).toBe(false);
     const s = base();
-    run(s, { t: 'research', building: 'Farm' }); run(s, { t: 'build', building: 'Farm' });
+    run(s, { t: 'build', building: 'Farm' });
     const t2 = choices(research(s)).find(c => c.cmd.t === 'buy' && c.cmd.building === 'Farm' && c.cmd.node === 't2')!;
     expect(t2.id).toMatch(/^ru\d+n2$/);
   });
@@ -224,7 +224,7 @@ describe('D-0491, D-1018: no Effectiveness node; a building-wide gold level, gol
     expect(prestigeInUse(s) - u2).toBe(g.prestige + g.prestigeStep);
   });
   it('is held like every Prestige cost: a shortfall dims the newest level first, Disable switches one off (D-0292, D-0307)', () => {
-    const s = base(), mess = (() => { run(s, { t: 'research', building: 'Mess Hall' }); run(s, { t: 'build', building: 'Mess Hall' }); return s.base.buildings['Mess Hall']!; })();
+    const s = base(), mess = (() => { run(s, { t: 'build', building: 'Mess Hall' }); return s.base.buildings['Mess Hall']!; })();
     for (let k = 0; k < 2; k++) run(s, { t: 'goldLevel', building: 'Mess Hall' });
     const es = s.base.prestige.entries.filter(e => e.kind === 'level'), newest = es.at(-1)!, part = (): number => buildingMods(s, mess, activeNodes(s, mess), 0);
     const full = part();
@@ -255,7 +255,7 @@ describe('D-0491, D-1018: no Effectiveness node; a building-wide gold level, gol
     run(s, { t: 'buy', building: 'Library', node: 't2' });
     run(s, { t: 'goldLevel', building: 'Library' });
     expect(s.base.buildings.Library!.goldLevels).toBe(cap + 1);
-    run(s, { t: 'research', building: 'Mess Hall' }); run(s, { t: 'build', building: 'Mess Hall' });
+    run(s, { t: 'build', building: 'Mess Hall' });
     for (let k = 0; k < cap + 2; k++) run(s, { t: 'goldLevel', building: 'Mess Hall' });
     expect(s.base.buildings['Mess Hall']!.goldLevels).toBe(cap + 2);
   });
@@ -280,7 +280,7 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
   /** The fixture: the Library, the Work Yard with its water yield, last week's wood made, the Farm and Mess Hall researched and built. */
   function late(): GameState {
     const s = base();
-    for (const b of ['Farm', 'Mess Hall']) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
+    for (const b of ['Farm', 'Mess Hall']) { run(s, { t: 'build', building: b }); }
     run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
     s.base.made = { 'Work Yard': { wood: 6 } };
     s.stock.wood = 5; s.stock.water = 50; // wood the lowest stock: this week's work goes to it (the gold line reads this week as planned)

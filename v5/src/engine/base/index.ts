@@ -22,7 +22,7 @@ import { dropLoans } from '../contracts/read';
 import { joinAccess } from './week';
 
 export { levelText } from './actions';
-export { SPARE_PLOTS, topUpFor, applyBaseCommand, awayCost, baseChoices, basePlots, boostText, boostTotals, boostView, paybackText, dreadStatus, housingFull, buildable, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, projectDims, relicChoices, researchCost, researchOpen, takeOffPreview, unstaffedNeeds } from './actions';
+export { SPARE_PLOTS, topUpFor, applyBaseCommand, awayCost, baseChoices, basePlots, boostText, boostTotals, boostView, paybackText, dreadStatus, housingFull, buildable, buildGate, buildPrice, buildId, researchId, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, projectDims, relicChoices, researchCost, researchOpen, takeOffPreview, unstaffedNeeds } from './actions';
 export { goodLevel, levelCap } from './week';
 export { SHORTAGE_RULE, healFee, healFeeText, accessLock, accessView, goodAccess, hasAccess, holdNobody, joinAccess, setGoodAccess, type AccessView, isConsumed, noFed, rationItems, liftDims, recountPrestige, graceLine, graceShort, graceView, runHomeWork, consumeNeeds, needsShort, setMorale, unmetMorale, traitPointOf, relicMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeWp } from './week';
 export { autoNodeReady, autoOn, autoPaint, boostMods, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, startTiles, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield, type PlanInput, type PlanWorker } from './tiles';

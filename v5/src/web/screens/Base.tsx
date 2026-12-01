@@ -5,20 +5,21 @@
 // slot or the tray takes it; every drop is the Job board's own listed choices (tray/drag.tsx), a refused one shows the engine's
 // reason. The week's warnings and End week sit in the tray's head.
 
-import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
 import type { BuildingState, Choice, Command, GameEvent, GameState } from '../../engine/types';
 import { BUILDINGS, DREADS, JOBS } from '../../engine/data';
 import type { SkillName } from '../../engine/data/content';
 import { GoodIcon, GoodOr } from '../GoodIcon';
-import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, baseBiomeLine, needName, nodeRecipes, inventoryLine, inventoryOpen, starCap, awayIds, basePlots, buildCost, buildable, buildingKey, buildingTree, laneOf, costView, eventBanner, relicMenuOpen, relicMenuState, skillGlyph } from '../../engine/index';
+import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, baseBiomeLine, needName, nodeRecipes, recipeText, inventoryLine, inventoryOpen, starCap, awayIds, basePlots, buildMenu, buildingKey, buildingTree, namesOf, eventBanner, relicMenuOpen, relicMenuState, skillGlyph } from '../../engine/index';
 import { buildingImg, byId, findChoice, unitById } from '../look';
-import { Badge, Chip, Drawer, IconBtn, NodeCard, PortraitCard, Slot, num, tip, useNarrow, type BadgeSpec, type NodeState } from '../kit';
-import { LibraryGuide, RecipeNote } from './common';
-import { Rest, TopUpBtn } from './parts';
+import { Badge, Chip, Cost, IconBtn, Modal, PortraitCard, Slot, num, tip, useNarrow, type BadgeSpec } from '../kit';
+import { ChoiceBtn } from '../ui';
+import { LibraryGuide } from './common';
+import { Rest } from './parts';
 import type { DropAt } from './jobdrag';
 import { useTrayDrag } from '../tray/drag';
 import type { ScreenProps } from './props';
-import { focusResearch } from '../researchView';
+
 import './base-grid.css';
 import './inventory.css';
 import { SkillIcon } from '../SkillIcon';
@@ -26,10 +27,10 @@ import { tileWaste } from '../../engine/index'; // D-1154
 import { takeRaised, type Raised } from '../raised';
 import { playOnce } from '../present/sound';
 
-/** The doors with no cell of their own (ui-language.md: names in the tips). D-0596: Quests (the quest board) and Research are doors;
+/** The doors with no cell of their own (ui-language.md: names in the tips). D-0596: Quests (the quest board) is a door (D-1192: the build menu, the + plot, replaced Research's);
  *  the Library's cell opens its own card. */
 const DOORS: [string, string, string][] = [
-  ['board', 'Quests', '⚔️'], ['research', 'Research', '🌳'], ['weekplan', 'Week plan', '📋'], ['jobs', 'Jobs', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['inventory', 'Inventory', '🎒'], ['relics', 'Relics', '🏺'], ['needs', 'Needs', '🍲'], ['stock', 'Stock', '📦'], ['prestige', 'Prestige', '◆'], ['map', 'World map', '🗺️'],
+  ['board', 'Quests', '⚔️'], ['weekplan', 'Week plan', '📋'], ['jobs', 'Jobs', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['inventory', 'Inventory', '🎒'], ['relics', 'Relics', '🏺'], ['needs', 'Needs', '🍲'], ['stock', 'Stock', '📦'], ['prestige', 'Prestige', '◆'], ['map', 'World map', '🗺️'],
 ];
 /** A building that owns a screen opens it from its cell (the base screen's listed open choice); the ⋯ opens its card. */
 const SCREEN_OF: Record<string, string> = {
@@ -156,8 +157,8 @@ function Tile({ s, b, cs, send, hit, narrow, plots, plot }: { s: GameState; b: B
     // a need not served shows as the output chip's ❗ (its tip names it), no second badge
     ...(key.eff != null ? [{ kind: 'lowEff' as const, tip: ['Efficiency', `${Math.round(key.eff * 100)}%: Prestige short`] }] : []),
   ];
-  // research-screen.md "Ties to the Base grid": ▲N when something in its tree can be bought, straight to Research on it
-  const up = buildingTree(s, b.name).ready, rs = up ? byId(cs, 'research') : undefined;
+  // research-screen.md "Ties to the Base grid": ▲N when something in its tree can be bought, straight to its own upgrade screen (D-1192)
+  const up = buildingTree(s, b.name).ready, rs = up ? findChoice(cs, 'open', x => x.screen === 'research' && x.id === b.name) : undefined; // D-1192: its own upgrade screen
   const waste = tileWaste(s, b.name); // D-1154: work past its tiles, a badge that opens the building
   const fx = useRaiseFx(b.name, b.tier); // FT-057
   return (
@@ -169,8 +170,8 @@ function Tile({ s, b, cs, send, hit, narrow, plots, plot }: { s: GameState; b: B
       {(badges.length > 0 || rs || waste) && <span className="bc-badges">
         {waste && <button type="button" className="bc-tile" data-testid="tile-need" onClick={e => { e.stopPropagation(); if (card) send(card); }}
           {...tip(['Needs a tile', waste.text, `Open ${b.name}`])}>+ Tile <small>{waste.unused} WP</small></button>}
-        {rs && <button type="button" className="bc-up" data-testid="tile-up" onClick={e => { e.stopPropagation(); focusResearch(laneOf(b.name), b.name); send(rs); }}
-          {...tip(['Upgrades', `▲${up} can be bought now`, 'Open Research on it'])}>▲{up}</button>}
+        {rs && <button type="button" className="bc-up" data-testid="tile-up" onClick={e => { e.stopPropagation(); send(rs); }}
+          {...tip(['Upgrades', `▲${up} can be bought now`, 'Open its upgrades'])}>▲{up}</button>}
         {badges.map(x => <Badge key={x.kind} kind={x.kind} tip={x.tip} />)}</span>}
       <span className="bc-out"><OutputChip s={s} b={b} /></span>
       <span className="bc-foot">
@@ -190,39 +191,74 @@ function effectChip(name: string): ReactNode {
   if (need) return <Chip size="sm" icon={NEED_GLYPH[need] ?? RESOURCE_GLYPH.work} text={`serves ${needName(need)}${(DREADS as readonly string[]).includes(need) ? ' (thralls)' : ''}`} tip={t} />;
   if (d?.category === 'Prestige') return <Chip size="sm" icon={RESOURCE_GLYPH.prestige} text="Prestige" tone="prestige" tip={t} />;
   const goods = d?.base.goods ?? [];
-  // D-1103 point 318: a made good says its materials on the card ("from wood"), the text UI's Build line too
-  if (goods.length) return <><Chip size="sm" icon={<>{goods.map(g => <GoodIcon key={g} good={g} />)}</>} text={`makes ${goods.join(', ')}`} tip={t} /><RecipeNote rs={nodeRecipes(name, 'build')} /></>;
+  // D-1103 point 318: a made good says its materials (the build menu card's tip; the text UI's build line)
+  if (goods.length) return <Chip size="sm" icon={<>{goods.map(g => <GoodIcon key={g} good={g} />)}</>} text={`makes ${goods.join(', ')}`} tip={[...t, recipeText(nodeRecipes(name, 'build'), true) || null]} />; // D-1192: the materials in the tip (the menu's card stays one line)
   const skill = JOBS[name]?.[0]?.skill; // a service building: its Job's skill (what it takes to run it), the role in the tip
   return <Chip size="sm" icon={skill ? <SkillIcon skill={skill} /> : RESOURCE_GLYPH.work} tip={t} />;
 }
 
-/** The Build palette: one NodeCard per building research has unlocked; a listed build choice builds it, a short one is grey. */
-function BuildPalette({ s, cs, open, onClose, onPick }: Pick<ScreenProps, 's' | 'cs'> & { open: boolean; onClose: () => void; onPick: (c: Choice) => void }) {
-  const names = buildable(s);
+/** A building's picture at its first step, grey until built (its glyph while the art is missing). */
+function MenuArt({ name, grey }: { name: string; grey: boolean }) {
+  const src = buildingImg(name, 1), [bad, setBad] = useState('');
+  return bad === src ? <span className="bm-noart" aria-hidden="true">{namesOf(name).icon}</span> : <img className={grey ? 'grey' : undefined} src={src} alt="" draggable={false} onError={() => setBad(src)} />;
+}
+
+/**
+ * D-1192 (D-1103 points 778, 796: "choosing "which building you want to build?" and it should immediately cost both prestige and the
+ * building cost"; "that individual research screen should be clikcable directly from the building menu"): the build menu, one column
+ * a lane. Each building to build is a card: its picture and name (press: its own upgrade screen, its board greyed with Build first),
+ * what it is for, and its one purchase (◆ and the build together) on the Build button, red where short; the ones behind a parent and
+ * the ones built are small faces under it, each opening its own screen too.
+ */
+function BuildMenu({ s, cs, send, open, onClose, onPick }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { open: boolean; onClose: () => void; onPick: (c: Choice) => void }) {
+  const lanes = useMemo(() => (open ? buildMenu(s) : []), [s, open]);
+  const door = (b: string): Choice | undefined => findChoice(cs, 'open', x => x.screen === 'research' && x.id === b);
+  const go = (b: string): void => { const c = door(b); if (c) { onClose(); send(c); } };
+  const pick = (c: Choice): void => { onPick(c); onClose(); };
   return (
-    <Drawer open={open} onClose={onClose} title="Build" icon="🔨" testid="build">
-      <div className="bpal">
-        {names.map(n => {
-          const c = findChoice(cs, 'build', x => x.building === n), items = costView(s, buildCost(n)), short = items.some(i => i.short);
-          const state: NodeState = c ? 'ready' : short ? 'short' : 'locked';
-          const tu = c ? undefined : findChoice(cs, 'buyAndUpgrade', x => x.building === n && x.node == null); // D-1157: short only of stall goods
-          const card = <NodeCard key={n} art={buildingImg(n, 1)} title={n} effect={effectChip(n)} cost={items} state={state} c={c} testid={`build-${n}`}
-            send={x => { onPick(x); onClose(); }} why={short ? 'Short of the cost' : 'Its research is switched off (Prestige in use)'} />;
-          return tu ? <div key={n} className="bpal-topup">{card}<TopUpBtn c={tu} send={x => { onPick(x); onClose(); }} verb="build" /></div> : card;
+    <Modal open={open} onClose={onClose} title="Which building do you want to build?" icon="🔨" wide testid="build">
+      <div className="bmenu">
+        {lanes.map(l => {
+          const to = l.cards.filter(c => !c.built && c.state !== 'locked'), later = l.cards.filter(c => !c.built && c.state === 'locked'), built = l.cards.filter(c => c.built);
+          return (
+            <section key={l.name} className="bm-lane" data-lane={l.name}>
+              <h4 className="bm-lhead">{l.icon} {l.label}</h4>
+              {to.map(c => {
+                const b = c.choice ? byId(cs, c.choice) : undefined, tu = c.topUp ? byId(cs, c.topUp.choice) : undefined;
+                return (
+                  <div key={c.building} className={`bm-card st-${c.state}`} data-testid={`build-${c.building}`} data-state={c.state}>
+                    <button type="button" className="bm-face" onClick={() => go(c.building)} {...tip([c.building, c.line, c.recipeLine || null, 'Press: its upgrades'], { named: true })}>
+                      <MenuArt name={c.building} grey />
+                      <span className="bm-title"><b className="bm-name">{c.building}</b><span className="bm-eff">{effectChip(c.building)}</span></span>
+                    </button>
+                    <span className="bm-buy">
+                      {b ? <ChoiceBtn c={b} send={pick} kind="small go bm-btn">🔨 <Cost items={c.chips} size="sm" /></ChoiceBtn>
+                        : <span className="bm-short" {...tip(['Not yet', ...c.why])}><Cost items={c.chips} size="sm" /></span>}
+                      {tu && c.topUp && <ChoiceBtn c={tu} send={pick} kind="small topup-btn" title="Buy & build"
+                        more={['Buys the missing goods at the stall first:', c.topUp.text, `then builds it (${c.topUp.gold} g at the stall on top of its price)`]}>🛒 +{c.topUp.gold} g</ChoiceBtn>}{/* D-1157: short only of stall goods */}
+                    </span>
+                  </div>
+                );
+              })}
+              {(later.length > 0 || built.length > 0) && (
+                <div className="bm-more">
+                  {built.map(c => <button key={c.building} type="button" className="bm-mini built" data-testid={`built-${c.building}`} onClick={() => go(c.building)} {...tip([c.building, c.line, c.ready ? `▲${c.ready} can be bought now` : null, 'Press: its upgrades'], { named: true })}>
+                    <MenuArt name={c.building} grey={false} />{c.ready > 0 && <b className="bm-up">▲{c.ready}</b>}</button>)}
+                  {later.map(c => <button key={c.building} type="button" className="bm-mini locked" data-testid={`later-${c.building}`} onClick={() => go(c.building)} {...tip([c.building, c.line, c.gate, 'Press: what it becomes'], { named: true })}>
+                    <MenuArt name={c.building} grey /><span className="bm-lock" aria-hidden="true">🔒</span></button>)}
+                </div>
+              )}
+            </section>
+          );
         })}
       </div>
-    </Drawer>
+    </Modal>
   );
 }
 
-/** The + plot at the end of the map: the Build palette, or, with nothing left to build, Research. */
-function PlotCell({ s, cs, send, onBuild }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { onBuild: () => void }) {
-  const builds = cs.filter(c => c.cmd.t === 'build').length, any = buildable(s).length > 0, research = byId(cs, 'research');
-  if (!any) return (
-    <button type="button" className="tile add bcell bplot" data-testid="plot" disabled={!research} {...tip(['More in Research'])} onClick={() => research && send(research)}>
-      <span className="bp-ic" aria-hidden="true">📚</span>
-    </button>
-  );
+/** The + plot at the end of the map: the build menu (its badge: the builds affordable now). */
+function PlotCell({ cs, onBuild }: Pick<ScreenProps, 'cs'> & { onBuild: () => void }) {
+  const builds = cs.filter(c => c.cmd.t === 'build').length;
   return (
     <button type="button" className="tile add bcell bplot" data-testid="plot" {...tip(['Build', builds ? `${builds} affordable now` : 'nothing affordable yet'])} onClick={onBuild}>
       <span className="bp-ic" aria-hidden="true">+</span>
@@ -343,8 +379,8 @@ export function BaseGrid({ s, cs, send, act, toast }: ScreenProps) {
   const hitBuildings = new Set(eventBanner(s).map(b => b.target.building)); // D-0406: the banner's building is outlined
   const list = map.flatMap(p => (p.building ? [s.base.buildings[p.building]!] : []));
   const doors = DOORS.flatMap(([id, label, icon]) => { const c = byId(cs, id); return c ? [{ id, label, icon, c }] : []; });
-  // what this screen shows: the doors, the cells' own screens and cards, the + plot's research; the rest of the list goes to Rest
-  const shown = new Set(['end', 'board', ...doors.map(d => d.id), ...list.flatMap(b => [SCREEN_OF[b.name] ?? '']), ...cs.filter(c => c.cmd.t === 'open' && c.cmd.screen === 'building').map(c => c.id)]);
+  // what this screen shows: the doors, the cells' own screens and cards, the + plot's build menu and its doors; the rest of the list goes to Rest
+  const shown = new Set(['end', 'board', ...doors.map(d => d.id), ...list.flatMap(b => [SCREEN_OF[b.name] ?? '']), ...cs.filter(c => c.cmd.t === 'open' && (c.cmd.screen === 'building' || c.cmd.screen === 'research')).map(c => c.id)]); // D-1192: the build menu holds the upgrade screens' doors
   return (
     <section className="screen bscreen">
       <div className="bguide"><LibraryGuide s={s} cs={cs} send={send} /></div>
@@ -364,7 +400,7 @@ export function BaseGrid({ s, cs, send, act, toast }: ScreenProps) {
               return b ? <Tile key={b.name} s={s} b={b} cs={cs} send={send} hit={hitBuildings.has(b.name)} narrow={narrow} plots={plots} plot={p.plot} />
                 : <EmptyPlot key={`p${p.plot}`} plot={p.plot} plots={plots} onBuild={x => { setAt(x); setBuilding(true); }} />;
             })}
-            <PlotCell s={s} cs={cs} send={send} onBuild={() => { setAt(null); setBuilding(true); }} />
+            <PlotCell cs={cs} onBuild={() => { setAt(null); setBuilding(true); }} />
           </div>
           <Rest cs={cs} send={send} handled={['build', 'buyAndUpgrade', 'endWeek']} skip={[...shown]} />
         </div>
@@ -372,7 +408,7 @@ export function BaseGrid({ s, cs, send, act, toast }: ScreenProps) {
       {(plots.placing || plots.moving) && <div className="bplace" data-testid="placing" role="status">
         <span>{plots.placing ? `🔨 ${(plots.placing.cmd as { building?: string }).building ?? ''}: pick a plot` : `✥ ${plots.moving}: pick a plot`}</span>
         <button type="button" className="btn sm" onClick={plots.cancel}>Cancel</button></div>}
-      <BuildPalette s={s} cs={cs} open={building} onClose={() => setBuilding(false)} onPick={c => (at != null ? plots.buildAt(c, at) : plots.build(c))} />
+      <BuildMenu s={s} cs={cs} send={send} open={building} onClose={() => setBuilding(false)} onPick={c => (at != null ? plots.buildAt(c, at) : plots.build(c))} />
       {plots.ghost}
     </section>
   );

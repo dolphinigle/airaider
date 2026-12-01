@@ -85,11 +85,33 @@
   border: 1px solid var(--edge); box-shadow: var(--sh2); opacity: .9; }
 .plotghost img, .plotghost .bc-noart { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-/* the Build palette */
-.bpal { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3); }
-.bpal .k-node { width: 100%; }
-.bpal-topup { display: grid; gap: var(--s1); align-content: start; } /* D-1157: a build short only of stall goods: its card, then Buy & build */
-.bpal-topup .topup .btn { width: 100%; }
+/* the build menu (D-1192): one column a lane; a card a building to build (its face opens its upgrades, its button pays ◆ and the
+   build at once); the built and the later ones as small faces under it */
+.bmenu { display: grid; gap: var(--s1); }
+.bm-lane { display: flex; flex-wrap: wrap; gap: var(--s1); align-items: stretch; padding: var(--s1); border: 1px solid var(--hair); border-radius: var(--r); background: var(--card); min-width: 0; }
+.bm-lhead { flex: 0 0 100%; margin: 0; font: 700 var(--t-sm) var(--display); }
+.bm-card { flex: 0 1 262px; display: grid; gap: 2px; align-content: space-between; padding: 3px var(--s1); border: 1px solid var(--edge); border-radius: var(--r); background: var(--panel); min-width: 0; }
+.bm-card.st-ready { border: 2px solid var(--ok); box-shadow: 0 0 0 2px var(--ok-soft); }
+.bm-face { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 0 var(--s1); align-items: center; padding: 0; border: 0; background: none; color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
+.bm-face:focus-visible, .bm-mini:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.bm-face img, .bm-face .bm-noart { width: 32px; height: 32px; object-fit: cover; border-radius: var(--r-sm); }
+.bm-noart { display: grid; place-items: center; background: var(--sunk); font-family: "Game Emoji", var(--body); }
+.bm-title { display: flex; flex-wrap: wrap; gap: 2px var(--s1); align-items: center; min-width: 0; }
+.bm-name { font: 700 var(--t-xs) var(--body); line-height: 1.15; }
+.bm-eff { min-width: 0; display: flex; }
+.bm-eff .k-chip { max-width: 100%; flex-wrap: wrap; }
+.bm-buy { display: flex; flex-wrap: wrap; gap: 2px; align-items: center; justify-content: space-between; }
+.bm-btn { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 2px; padding-inline: var(--s1); }
+.bm-short .k-cost, .bm-btn .k-cost { flex-wrap: wrap; }
+.bm-buy .topup-btn { padding-inline: var(--s1); }
+.bm-more { display: flex; flex-wrap: wrap; gap: 3px; align-items: center; align-content: center; }
+.bm-mini { position: relative; width: 32px; height: 32px; padding: 0; border: 1px solid var(--edge); border-radius: var(--r-sm); background: var(--sunk); cursor: pointer; overflow: visible; }
+.bm-mini img, .bm-mini .bm-noart { width: 30px; height: 30px; object-fit: cover; border-radius: var(--r-sm); display: block; }
+.bm-mini.built { border-color: var(--gold); }
+.bm-mini.locked { border-style: dashed; }
+.bm-up { position: absolute; right: -4px; top: -6px; padding: 0 3px; border-radius: var(--r-pill); background: var(--ok); color: var(--panel); font: 700 var(--t-xs) var(--mono); }
+.bm-lock { position: absolute; right: -3px; bottom: -4px; font-size: 11px; font-family: "Game Emoji", var(--body); }
+@media (max-width: 700px) { .bm-card { flex-basis: 100%; } .bm-mini { width: 44px; height: 44px; } }
 
 /* phone (ui-language.md section 8): three cells a row, the doors a strip above the dock */
 @media (max-width: 700px) {

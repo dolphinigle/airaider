@@ -24,7 +24,7 @@ function rich(seed = 1): GameState {
   for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e4; // D-1103 points 619, 622: hides for the Halls T2 step
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1e5;
-  run(s, { t: 'research', building: 'Farm' }); run(s, { t: 'build', building: 'Farm' });
+  run(s, { t: 'build', building: 'Farm' });
   for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = [];
   const m = s.roster.mercs[0]!;
   m.level = 9; m.moraleLevel = 20; m.skills.Nature = { star: 5, level: 5, xp: 0 }; m.traits = m.traits.filter(t => t.kind === 'race' || t.kind === 'gender'); m.injuries = [];
@@ -166,7 +166,7 @@ describe('D-1026: the War Room and the Contracts Office get a toggle a tier; oth
   });
   it('the Contracts Office\'s W is its side income at 0 Effectiveness by its tier (P.base.officeW)', () => {
     const s = rich();
-    run(s, { t: 'research', building: 'Contracts Office' }); run(s, { t: 'build', building: 'Contracts Office' });
+    run(s, { t: 'build', building: 'Contracts Office' });
     expect(toggleWork(s, 'Contracts Office')).toBe(P.base.officeW[0]);
     buy(s, 'Contracts Office', 't2', 'toggle:Ink and Seals');
     expect(toggleWork(s, 'Contracts Office')).toBe(P.base.officeW[1]);

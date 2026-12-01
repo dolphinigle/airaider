@@ -5,6 +5,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { P, choices, inventoryView, newGame, pullCards, pullOrRevealText, stallGoods, step } from '../engine/index';
+import { BUILDING_NAMES } from '../engine/data';
 import type { Choice, Command, GameEvent, GameState } from '../engine/types';
 import { autoPick, setIgnoreOptional } from './policy';
 import { applySets, bench } from './bench';
@@ -21,7 +22,7 @@ const DEFAULT_SAVE = resolve(ROOT, 'saves/cli.json');
 const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli show [screen] [--json]            the open screen, or open a screen by name (jobs, needs …); --json: the whole state
        cli show ladder                       the Prestige ladder: rungs paid, Prestige held, the rungs ahead and the manpower each adds
-       cli show research [<building>|look <id>|want <goal>|map|upkeep]   Research: Ready now and the lanes, a building's tree, one node, I want more, the map, the Prestige upkeep
+       cli show research <building> · cli show research look <id>   a building's own upgrade screen (built or not: its build first), one node in full; the build menu is on the Base screen (show base)
        cli do <id or number...>              apply choices in a row, then show (End week asks first: 'do end' shows the week's summary, 'do end yes' ends it)
        cli auto --weeks N [--quiet false] [--ignore]   the auto-player plays N whole weeks (--ignore: it ignores the pens, BT-011)
        cli bench --seeds N --weeks N [--from S] [--set k=v,k2=v2] [--profile spread|quest|requests] [--ignore] [--dump file.json] [--quick|--full] [--jobs N] [--baseline <commit>]   the balance bench: seeds S..S+N-1 (S 1) offline, progress metrics (balance.md §2); the profile is the auto-player's gold-avenue spec (BT-009); --ignore plays a player who ignores the pens and the forge (BT-011); --quick seeds 1-2 x 60 wk and seed 1 x 120 (the prototype default; --seeds/--from/--weeks ignored), --full 8 x 120 (on request); --jobs seeds in parallel (default min(3, cores-1)); --baseline the same bench of another commit, cached (bench.ts header)
@@ -126,10 +127,15 @@ async function main(): Promise<void> {
       s = load(path);
       // `show ladder`: the Prestige screen's ladder alone (every rung paid, held, the rungs ahead and the manpower each adds)
       const name = rest[0] === 'ladder' ? 'prestige' : rest[0]; // ui-ai.md Open details: `show <screen>` opens any screen by name (the same 'open' choice the GUI sends)
-      // D-0462 item 8: `show research <building|look|want|map|upkeep>`: a render filter for the text view, not engine state
-      const view = name === 'research' && rest.length > 1 ? rest.slice(1) : rest[0] === 'ladder' ? ['ladder'] : undefined;
-      if (name && name !== s.screen.name) {
-        const t = await openByName(s, name, (x, c) => play(x, c, false));
+      // D-1192: `show research <building>` opens that building's own upgrade screen (the build menu's door); `show research look <id>`
+      // shows one node of the open one in full (a render filter for the text view, not engine state)
+      const look = name === 'research' && rest[1]?.toLowerCase() === 'look';
+      const words = name === 'research' && rest.length > 1 && !look ? rest.slice(1).join(' ').toLowerCase() : '';
+      const id = words ? BUILDING_NAMES.find(b => b.toLowerCase() === words) : undefined;
+      if (words && !id) { console.log(`! No building "${rest.slice(1).join(' ')}".`); return; }
+      const view = look ? rest.slice(1) : rest[0] === 'ladder' ? ['ladder'] : undefined;
+      if (name && (name !== s.screen.name || (id && id !== s.screen.id))) {
+        const t = await openByName(s, name, (x, c) => play(x, c, false), id);
         if (!t) { console.log(`! Can't open "${name}" from ${s.phase}/${s.screen.name}.`); return; }
         s = t;
         save(path, s);

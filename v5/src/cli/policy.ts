@@ -22,7 +22,7 @@ import { COMBINE_NODE, combinatorOpen, combineCost, inventoryOpen, itemKey, item
 import { MEDIUM_NODE, SUPER_LEAN_NODE, answers, questDrops, hardOpen, arsenalOpen, canCarry, canPack, itemCost, itemSlots, mediumOpen, nightmareOpen, unlockedItems } from '../engine/index';
 import { BATTLE_ITEMS, type BattleItemDef } from '../engine/data';
 import type { Stack } from '../engine/types';
-import { MARKET, goodFamily, isDread, stallGold } from '../engine/base/tree';
+import { MARKET, goodFamily, isDread, isProduction as isProd, stallGold } from '../engine/base/tree';
 import { buyWhy, familyOpen, onStall, stallCost, stallFamilies, stallGoods, stallUnit } from '../engine/base/stall';
 import { coveredWp, materialUnits } from '../engine/base/rules';
 import {
@@ -38,7 +38,7 @@ import {
   healFee, dealtStar, injuryFee, itemGold, innSeekOpen, INN_SEEK_NODE, PLACE_NODE, placeShut, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
   supported, xpBar, defianceOf, defianceSum, mastersAtWork, convertForecast, convertLesson, convertTrainer, manpowerOver,
 } from '../engine/index';
-import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, tierMaterials, type SkillName } from '../engine/data';
+import { BASIC_NEEDS, BUILDINGS, BUILDING_NAMES, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, tierMaterials, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
 import { raidTake, rumoured } from '../engine/events';
 import { levelTier } from '../engine/loot/table';
@@ -677,10 +677,17 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
   if (here.name === at.screen) { const tab = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === at.screen && c.cmd.id === at.id); if (tab) return tab; } // a tab (Needs)
   if (here.name === 'base') {
     const want = at.screen === 'merc' ? 'roster' : at.screen;
-    return cs.find(c => c.cmd.t === 'open' && c.cmd.screen === want && (want !== 'building' || c.cmd.id === at.id));
+    return cs.find(c => c.cmd.t === 'open' && c.cmd.screen === want && ((want !== 'building' && want !== 'research') || c.cmd.id === at.id));
   }
   return byId(cs, 'back');
 }
+/** D-1192: a building's own upgrade screen, where its buys, gold levels and Prestige switches are listed. */
+const upgradesOf = (building: string): Target => ({ screen: 'research', id: building });
+/** D-1192: a Prestige entry's switches sit on its building's upgrade screen. */
+const entryAt = (s: GameState, entry: string): Target => upgradesOf(s.base.prestige.entries.find(e => e.id === entry)?.building ?? '');
+/** D-1192: every built building's upgrade-screen choices of one kind, each with the screen it is listed on. */
+const peekUpgrades = (s: GameState, t: Command['t']): { at: Target; c: Choice }[] =>
+  BUILDING_NAMES.filter(b => s.base.buildings[b]).flatMap(b => { const at = upgradesOf(b); return peek(s, at).filter(c => c.cmd.t === t).map(c => ({ at, c })); }); // ledger order, as the old one list
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
@@ -1026,7 +1033,7 @@ function prestigeAct(s: GameState): Act | null {
     const e = (HABITS.staffBeforePrestige ? [...es].reverse().find(x => !x.disabled && x.kind === 'research' && unst.has(x.building)) : undefined)
       ?? [...es].reverse().find(x => !x.disabled && !essential(s, x) && !(HABITS.staffBeforePrestige && x.building === 'Dormitory'))
       ?? [...es].reverse().find(x => !x.disabled && !essential(s, x));
-    return e ? listed(s, { screen: 'research' }, { t: 'disable', entry: e.id }) : null;
+    return e ? listed(s, entryAt(s, e.id), { t: 'disable', entry: e.id }) : null;
   }
   // D-1140: or the re-enable of a standing Prestige building's research (a dip switched it off, so its worker earns nothing): seed 5 sat at
   // held 12 of 12 from week 37 to 60 with the Garden and the Guild Hall dark and staffed, every free point gone, no entry left to free
@@ -1038,7 +1045,7 @@ function prestigeAct(s: GameState): Act | null {
   // comes before any re-enable spends it: the building earns the entries back
   if (es.some(e => e.disabled)) {
     const r = rawCandidates(s).find(c => target(c) && !c.short.length);
-    const a = r && (r.kind === 'enable' ? listed(s, { screen: 'research' }, { t: 'enable', entry: r.building }) : listed(s, { screen: 'research' }, { t: 'research', building: r.building }));
+    const a = r && (r.kind === 'enable' ? listed(s, entryAt(s, r.building), { t: 'enable', entry: r.building }) : listed(s, { screen: 'base' }, { t: 'build', building: r.building }));
     if (a) return a;
   }
   // the free: the goal (or, while freed Prestige is unspent, the purchase it was freed for), only when the entries that may go cover it
@@ -1055,7 +1062,7 @@ function prestigeAct(s: GameState): Act | null {
   const pick: PrestigeEntry[] = [];
   for (let n = 0; n < gap && pool.length;) { const x = pool.shift()!; pick.push(x); n += x.cost; }
   for (let k = 0; k < pick.length; k++) if (pick.reduce((a, x) => a + x.cost, 0) - pick[k]!.cost >= gap) pick.splice(k--, 1);
-  return listed(s, { screen: 'research' }, { t: 'disable', entry: pick[0]!.id });
+  return listed(s, entryAt(s, pick[0]!.id), { t: 'disable', entry: pick[0]!.id });
 }
 
 /** Reveal every Unknown; hire recruits into free rooms (buying a room, or replacing the weakest merc, for a better one); keep captives (a captive ticket's Strangers, D-0428) into free pens; with the pens full, sell the weakest captive no buyer wants for a better one, else sell the Stranger. */
@@ -1103,7 +1110,7 @@ const keptStarter = (m: Merc): boolean => HABITS.keepStarters && m.joined <= 1 &
 
 /** The Dormitory's next room, if it can be bought now (gold reserve kept). */
 function roomAct(s: GameState): Act | null {
-  const at: Target = { screen: 'research' }; // D-0453: every purchase is on Research
+  const at = upgradesOf('Dormitory'); // D-1192: on its own upgrade screen
   const c = peek(s, at).find(x => x.cmd.t === 'buy' && x.cmd.building === 'Dormitory' && x.cmd.node === 'room');
   if (!c || s.gold - Number(c.preview?.gold ?? 0) < goldReserve(s) + rationBaseGold(s)) return null; // D-0440, D-0449: the food and drink base's gold stays put
   return { at, cmd: c.cmd };
@@ -1935,7 +1942,7 @@ function paintAct(s: GameState): Act | null {
 }
 /** D-0549: buy the Auto tiles research once it is offered and the gold is spare (past the reserve and the ration base's), then switch every production building to Auto. */
 function autoAct(s: GameState): Act | null {
-  if (autoNodeReady(s) && s.gold - autoNodeCost().gold >= goldReserve(s) + rationBaseGold(s)) { const a = listed(s, { screen: 'research' }, { t: 'research', building: AUTO_NODE }); if (a) return a; }
+  if (autoNodeReady(s) && s.gold - autoNodeCost().gold >= goldReserve(s) + rationBaseGold(s)) { const a = listed(s, upgradesOf(Object.keys(s.base.buildings).find(isProd) ?? ''), { t: 'research', building: AUTO_NODE }); if (a) return a; }
   if (!s.base.autoTiles) return null;
   for (const b of Object.values(s.base.buildings)) if (b.tiles.length && !b.auto) { const a = listed(s, { screen: 'building', id: b.name }, { t: 'tileMode', building: b.name, auto: true }); if (a) return a; }
   return null;
@@ -2687,7 +2694,7 @@ function rawCandidates(s: GameState): Candidate[] {
   const heldAway = s.base.prestige.held - [...goersAt].reduce((a, b) => a + (s.base.prestige.sources[b] ?? 0), 0); // D-0794: held with this week's squad away
   // E-0362: "finish what it started" counts only a researched building that can be built: a research dimmed by a Prestige shortfall
   // cannot (seed 2's thrall company held 3 dimmed ones from week 27 and never researched the Torture Chamber, 4 thralls on no master)
-  const unbuilt = buildable(s).filter(b => !HABITS.buildableOnly || !s.base.prestige.entries.some(e => e.kind === 'research' && e.building === b && e.disabled)).length, foodBase = foodBaseDue(s); // D-0440: the food base is not held back by "finish what it started"
+  const unbuilt = buildable(s).filter(b => s.base.research.includes(b)).filter(b => !HABITS.buildableOnly || !s.base.prestige.entries.some(e => e.kind === 'research' && e.building === b && e.disabled)).length, foodBase = foodBaseDue(s); // D-0440: the food base is not held back by "finish what it started"
   const spare = spareHands(s), idle = spare;
   // manpower (the walk's main wall): a new building with a Job needs a hand to run it
   const hurt = s.roster.mercs.some(m => m.injuries.length >= 2);
@@ -2716,10 +2723,11 @@ function rawCandidates(s: GameState): Candidate[] {
       if (category(r.id) === 'Prestige' && prestigeOpenBlocked(s, r.cost, heldAway)) continue; // D-0794
       // E-0362: the thralls' Discipline (the Torture Chamber with thralls standing) is not held back by "finish what it started" either
       const score = researchScore(s, r.id, wanted, foodBase.has(r.id) || rationMakers(s).has(r.id) || r.id === 'Contracts Office' || (heldBars && moraleFor(r.id)) || (r.id === TORTURE && s.roster.thralls.length) ? 0 : unbuilt) + hands(r.id) + ladderPush(s, r.id);
-      out.push({ kind: 'research', building: r.id, label: `research ${r.id}`, score, prestige: r.cost, gold: 0, wp: 0, materials: [], short: lack({ prestige: r.cost, gold: 0, wp: 0, materials: [] }, category(r.id) === 'Prestige') });
+      const bc = buildCost(r.id), price = { prestige: r.cost, gold: bc.gold, wp: bc.wp, materials: bc.materials }; // D-1192: the research and the build are one purchase
+      out.push({ kind: 'research', building: r.id, label: `build ${r.id}`, score, ...price, short: lack(price, category(r.id) === 'Prestige', winterSource(s, { kind: 'build', building: r.id })) });
     }
   }
-  for (const name of buildable(s)) {
+  for (const name of buildable(s).filter(n => s.base.research.includes(n))) { // the start's researched buildings (D-1192: the rest come as one purchase, above)
     if (ignored(name)) continue;
     if (category(name) === 'Prestige' && HABITS.staffBeforePrestige && unstaffedPrestige(s).filter(b => b !== name).length > HABITS.prestigeAhead) continue; // D-0794: its research is paid; build it, but not ahead of staffing another
     const c = buildCost(name), prod = category(name) === 'Gatherers' || category(name) === 'Workshops';
@@ -2752,11 +2760,10 @@ export function wantedGoal(s: GameState): Candidate | null {
 }
 
 /** The act for a candidate on its screen. */
-function candidateAct(c: Candidate): Act {
-  if (c.kind === 'research') return { at: { screen: 'research' }, cmd: { t: 'research', building: c.building } };
-  if (c.kind === 'enable') return { at: { screen: 'research' }, cmd: { t: 'enable', entry: c.building } };
-  if (c.kind === 'build') return { at: { screen: 'base' }, cmd: { t: 'build', building: c.building } };
-  return { at: { screen: 'research' }, cmd: { t: 'buy', building: c.building, node: c.node! } }; // D-0453: every purchase is on Research
+function candidateAct(s: GameState, c: Candidate): Act {
+  if (c.kind === 'research' || c.kind === 'build') return { at: { screen: 'base' }, cmd: { t: 'build', building: c.building } }; // D-1192: one purchase, its Prestige and its build
+  if (c.kind === 'enable') return { at: entryAt(s, c.building), cmd: { t: 'enable', entry: c.building } };
+  return { at: upgradesOf(c.building), cmd: { t: 'buy', building: c.building, node: c.node! } }; // D-1192: on the building's own upgrade screen
 }
 
 /** D-1138: does the stall sell one of the goods a goal lacks (it has no limit, so any of them on the stall covers the shortfall)? */
@@ -2904,7 +2911,7 @@ function buyAct(s: GameState): Act | null {
     // saving for the goal holds back other buys of what it lacks, except buys that make its goods (or earn its Prestige)
     if (c !== top && !c.serves && ((reserved.has('gold') && c.gold > 0) || (reserved.has('Prestige') && c.prestige > 0 && category(c.building) !== 'Prestige'))) continue;
     if (c.seed) { const a = stallBuy(s, c.seed.good, c.seed.qty); if (a) return a; continue; } // D-1103 point 617: the seed at the stall first, then the yield
-    const act = candidateAct(c);
+    const act = candidateAct(s, c);
     if (find(peek(s, act.at), act.cmd)) return act;
   }
   return null;
@@ -2946,14 +2953,14 @@ function starUpAct(s: GameState): Act | null {
  * within HABITS.boostPaybackWeeks. After every other buy (the Market's included), so it only sinks what is left.
  */
 function boostAct(s: GameState): Act | null {
-  const at: Target = { screen: 'research' }, cs = peek(s, at).filter(c => c.cmd.t === 'boost');
+  const cs = peekUpgrades(s, 'boost'); // D-1192: each on its building's own upgrade screen
   if (!cs.length) return null;
   const top = candidates(s)[0];
   const keep = goldReserve(s) + rationBaseGold(s) + (top?.gold ?? 0) + HABITS.boostKeepWeeks * weeklyWages(s);
-  const best = cs.map(c => ({ c, gold: Number(c.preview?.gold ?? 0), pb: c.preview?.payback as number | null | undefined }))
+  const best = cs.map(({ at, c }) => ({ at, c, gold: Number(c.preview?.gold ?? 0), pb: c.preview?.payback as number | null | undefined }))
     .filter(x => x.pb != null && x.pb <= HABITS.boostPaybackWeeks && s.gold - x.gold >= keep)
     .sort((a, b) => a.pb! - b.pb! || a.gold - b.gold)[0];
-  return best ? { at, cmd: best.c.cmd } : null;
+  return best ? { at: best.at, cmd: best.c.cmd } : null;
 }
 
 /**
@@ -2964,17 +2971,17 @@ function boostAct(s: GameState): Act | null {
  * goal's and the margin a player keeps free, as every Prestige-held buy: it never dims the base).
  */
 function goldLevelAct(s: GameState): Act | null {
-  const at: Target = { screen: 'research' }, cs = peek(s, at).filter(c => c.cmd.t === 'goldLevel');
+  const cs = peekUpgrades(s, 'goldLevel'); // D-1192: each on its building's own upgrade screen
   if (!cs.length) return null;
   const top = candidates(s)[0], staffed = staffedBuildings(s);
   // idle gold only (past pileWeeks of wages, as the Market's spare-gold stock buys): bought from any gold past the goal's, levels took
   // 90-140 gold a week in weeks 1-60 from the Market's goods and rungs did not rise (E-0355 round 1)
   const keep = goldReserve(s) + rationBaseGold(s) + (top?.gold ?? 0) + HABITS.pileWeeks * weeklyWages(s);
   const spare = prestigeFree(s) - (top?.prestige ?? 0) - HABITS.prestigeMargin * s.base.prestige.held;
-  const best = cs.map(c => ({ c, b: c.cmd.t === 'goldLevel' ? c.cmd.building : '', gold: Number(c.preview?.gold ?? 0), pr: Number(c.preview?.prestige ?? 0) }))
+  const best = cs.map(({ at, c }) => ({ at, c, b: c.cmd.t === 'goldLevel' ? c.cmd.building : '', gold: Number(c.preview?.gold ?? 0), pr: Number(c.preview?.prestige ?? 0) }))
     .filter(x => staffed.has(x.b) && (category(x.b) === 'Prestige' || !!NEED_OF[x.b]) && s.gold - x.gold >= keep && x.pr <= spare)
     .sort((a, b) => a.gold - b.gold || a.b.localeCompare(b.b))[0];
-  return best ? { at, cmd: best.c.cmd } : null;
+  return best ? { at: best.at, cmd: best.c.cmd } : null;
 }
 
 // ------------------------------------------------------------ the Market and the War Room

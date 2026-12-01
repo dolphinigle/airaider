@@ -50,12 +50,28 @@ export const libraryOpen = (s: GameState): boolean => Object.keys(s.base.buildin
 /** The words for a shut research: the first Prestige building the company owns (the default company's Library). */
 export const firstPrestigeText = 'build a Prestige building first (the Library)';
 
-/** Buildings research has unlocked and that are not built yet (+ Build lists these, D-0317, D-0320). */
-export const buildable = (s: GameState): string[] => s.base.research.filter(n => BUILDINGS[n] && !s.base.buildings[n]);
+/** The research tree's buildings in data order (the build menu's order and the rs<n> numbering). */
+const RESEARCH_ORDER = RESEARCH.sections.flatMap(sec => sec.nodes.map(n => n.id));
+/** D-1192 (FT-056): the build menu's buildings: not built, and researched (the start's) or with their research parents built (D-0307's
+ *  tree; a building's research comes with its build), in the research tree's order. */
+export const buildable = (s: GameState): string[] =>
+  RESEARCH_ORDER.filter(n => BUILDINGS[n] && !s.base.buildings[n] && (s.base.research.includes(n) || parentsMet(RESEARCH_NODES[n], s.base.research)));
 
 /** D-0307: research costs Prestige only: one Prestige price a tier (P.prestige.purchase, balance-numbers.md "Time"), read at the building's build tier. */
 export function researchCost(_s: GameState, id: string): number {
   return P.prestige.purchase[nodeBuildTier(id) - 1] ?? 0;
+}
+/** D-1192 (D-1103 points 778, 796): the build menu's one purchase: the build's goods and gold (buildCost) and, until the building is
+ *  researched, its research's Prestige (researchCost), held by its entry as before. No number changes: the two prices, paid at once. */
+export const buildPrice = (s: GameState, name: string): Cost => ({ ...buildCost(name), prestige: s.base.research.includes(name) ? 0 : researchCost(s, name) });
+/** D-1192: why a building can't be built now, before its price ("after the Kitchen", "build the Library first"); null: only the price
+ *  (or nothing) stands in the way. */
+export function buildGate(s: GameState, name: string): string | null {
+  if (s.base.buildings[name]) return 'built';
+  if (!buildable(s).includes(name)) return `after the ${(RESEARCH_NODES[name]?.parents ?? []).filter(x => !s.base.research.includes(x)).join(' or the ') || 'parent building'}`;
+  if (buildPrice(s, name).prestige > 0 && !libraryOpen(s)) return firstPrestigeText; // D-0300, D-0307, D-1136
+  if (s.base.prestige.entries.some(e => e.kind === 'research' && e.building === name && e.disabled)) return 'its Prestige is switched off';
+  return null;
 }
 /** Every research node not yet owned, in data order (the rs<n> numbering), with whether its parents are owned. */
 export function researchOpen(s: GameState): { id: string; section: string; ready: boolean; cost: number }[] {
@@ -94,8 +110,8 @@ export function nodeState(s: GameState, b: BuildingState, n: NodeDef, act = acti
  */
 export function topUpFor(s: GameState, building: string, node?: string): { cost: Cost; topUp: StallTopUp; what: string; label: string } | null {
   if (node == null) {
-    const res = s.base.prestige.entries.find(e => e.kind === 'research' && e.building === building), cost = buildCost(building);
-    if (!buildable(s).includes(building) || res?.disabled || !shortOf(s, cost).length) return null;
+    const cost = buildPrice(s, building); // D-1192: the Prestige too
+    if (buildGate(s, building) || !shortOf(s, cost).length) return null;
     const t = stallTopUp(s, cost);
     return t ? { cost, topUp: t, what: `building the ${building}`, label: `build ${building}` } : null;
   }
@@ -279,9 +295,10 @@ export function baseChoices(s: GameState): Choice[] {
   if (s.phase !== 'plan') return [];
   const sc = s.screen;
   switch (sc.name) {
-    case 'base': return buildChoices(s);
-    // the designer, 2026-11-14: "disable building straight from research screen. makes no sense": a building is built on the Base screen only
-    case 'research': return [...researchChoices(s), ...treeBuyChoices(s), ...boostChoices(s), ...goldLevelChoices(s), ...entryChoices(s, () => true), ...treeChoices(s)];
+    case 'base': return [...buildChoices(s), ...upgradeDoors(s)];
+    // D-1192 (D-1103 points 778, 796): one building's own upgrade screen (its id): its build while it stands not, else its tree's buys,
+    // its gold levels, its Prestige entries' switches and its card; Auto tiles on a production building's
+    case 'research': return sc.id && BUILDINGS[sc.id] ? upgradeChoices(s, sc.id) : [];
     case 'building': return sc.id && s.base.buildings[sc.id] ? [...buildingChoices(s, s.base.buildings[sc.id]!), ...(sc.id === PIT ? trainingChoices(s) : [])] : [];
     // D-1096 point 40: the Training Pit's lessons are set on the Pens (its trainees live there), with its Trainer places
     case 'pens': return s.base.buildings[PIT] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[PIT]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[PIT]!])] : trainingChoices(s);
@@ -295,17 +312,31 @@ export function baseChoices(s: GameState): Choice[] {
   }
 }
 
-function buildChoices(s: GameState): Choice[] {
-  return buildable(s).flatMap(name => {
-    const cost = buildCost(name), res = s.base.prestige.entries.find(e => e.kind === 'research' && e.building === name);
-    if (res?.disabled) return [];
+/** D-1192: the build menu's buys (the Base screen's, and an unbuilt building's own screen): one purchase pays the Prestige and the build. */
+function buildChoices(s: GameState, only?: string): Choice[] {
+  return buildable(s).filter(name => !only || name === only).flatMap(name => {
+    if (buildGate(s, name)) return [];
+    const cost = buildPrice(s, name);
     if (shortOf(s, cost).length) return topUpChoice(s, buildId(name), name); // D-1157: short only of stall goods
     // ids stable across builds: the building's place in the ledger (E-0039 playtest r3)
-    return [{ id: buildId(name), label: `Build ${name} (${costText(cost)}${madeHint(name)})`, group: 'build', cmd: { t: 'build', building: name }, preview: { ...cost } }];
+    return [{ id: buildId(name), label: `Build ${name} (${costText(cost)}${jobHint(name)})`, group: 'build', cmd: { t: 'build', building: name }, preview: { ...cost, freeAfter: prestigeFree(s) - cost.prestige } }];
   });
 }
+/** D-1192 (D-1103 point 796: "that individual research screen should be clikcable directly from the building menu"): each building's
+ *  own upgrade screen from the Base screen's build menu, built or not (rs<n>: its place in the research tree). */
+function upgradeDoors(s: GameState): Choice[] {
+  return RESEARCH_ORDER.filter(n => BUILDINGS[n]).map(name => ({ id: researchId(name), label: `${name}: its upgrades${s.base.buildings[name] ? '' : ' (and its build)'}`, group: 'open', cmd: { t: 'open', screen: 'research', id: name } as const }));
+}
+/** D-1192: one building's upgrade screen: its build while it stands not; else its tree's buys, its gold levels, its Prestige entries'
+ *  switches, the door to its card, and (a production building) the Auto tiles research. */
+function upgradeChoices(s: GameState, name: string): Choice[] {
+  const b = s.base.buildings[name];
+  if (!b) return buildChoices(s, name);
+  const auto = isProduction(name) ? researchChoices(s) : [];
+  return [...treeBuyChoices(s, name), ...boostChoices(s).filter(c => (c.cmd as { building: string }).building === name), ...goldLevelChoices(s).filter(c => (c.cmd as { building: string }).building === name),
+    ...auto, ...entryChoices(s, e => e.building === name), { id: 'card', label: `Open ${name}'s card`, group: 'open', cmd: { t: 'open', screen: 'building', id: name } }];
+}
 
-const RESEARCH_ORDER = RESEARCH.sections.flatMap(sec => sec.nodes.map(n => n.id));
 /** The choice ids both UIs show for one building's buys (stable across buys: the building's ledger place, its research place, its
  * node's place in treeOf), so a read helper can name the id a listed choice will carry. */
 export const buildId = (name: string): string => `bd${BUILDING_NAMES.indexOf(name) + 1}`;
@@ -314,33 +345,26 @@ export const researchId = (name: string): string => `rs${RESEARCH_ORDER.indexOf(
 export const buyId = (name: string, nodeIndex: number): string => `ru${BUILDING_NAMES.indexOf(name) + 1}n${nodeIndex + 1 + (isHousing(name) ? 0 : 1)}`;
 export const goldLevelId = (name: string): string => `gb${BUILDING_NAMES.indexOf(name) + 1}`;
 export const boostId = (name: string, goodIndex: number): string => `bo${BUILDING_NAMES.indexOf(name) + 1}g${goodIndex + 1}`;
+/** D-0549: the paid Auto tiles research (gold only), the one research left beside the builds (D-1192): on a production building's screen. */
 function researchChoices(s: GameState): Choice[] {
-  if (!libraryOpen(s)) return [];
-  const free = prestigeFree(s), out: Choice[] = [];
-  researchOpen(s).forEach(r => { // ids stable across research: the node's place in the tree (E-0039 playtest r3)
-    if (r.ready && prestigeCovers(r.cost, free)) out.push({ id: researchId(r.id), label: `Research ${r.id} (${r.section}, ◆${r.cost}; then build ${costText(buildCost(r.id))}${jobHint(r.id)})`, group: 'research', cmd: { t: 'research', building: r.id }, preview: { prestige: r.cost, freeAfter: free - r.cost } });
-  });
-  const ac = autoNodeCost(); // D-0549: the paid Auto tiles research (gold only)
-  if (autoNodeReady(s) && !shortOf(s, ac).length) out.push({ id: 'rsauto', label: `Research ${AUTO_NODE}: a Manual/Auto switch on every production building (${costText(ac)}; Auto makes the lowest stock first until its target)`, group: 'research', cmd: { t: 'research', building: AUTO_NODE }, preview: { ...ac } });
-  return out;
+  const ac = autoNodeCost();
+  if (!libraryOpen(s) || !autoNodeReady(s) || shortOf(s, ac).length) return [];
+  return [{ id: 'rsauto', label: `Research ${AUTO_NODE}: a Manual/Auto switch on every production building (${costText(ac)}; Auto makes the lowest stock first until its target)`, group: 'research', cmd: { t: 'research', building: AUTO_NODE }, preview: { ...ac } }];
 }
 
 /**
- * D-0453: Research holds every purchase: each built building's tree nodes that can be bought now (the same `buy` command as its
- * card's up<n>), ids stable across buys: ru<the building's ledger place>n<the node's place in its tree>.
+ * D-0453, D-1192: one built building's tree nodes that can be bought now on its upgrade screen (the same `buy` command as its card's
+ * up<n>), ids stable across buys: ru<the building's ledger place>n<the node's place in its tree>.
  */
-function treeBuyChoices(s: GameState): Choice[] {
-  const out: Choice[] = [];
-  for (const name of BUILDING_NAMES) {
-    const b = s.base.buildings[name];
-    if (!b) continue;
-    const act = activeNodes(s, b);
-    treeOf(name).forEach((n, i) => {
-      const st = nodeState(s, b, n, act);
-      if (!st.blocked) out.push({ id: buyId(name, i), label: `Buy ${name}: ${buyLabel(b, n, st.copies)} (${costText(st.cost, s)})`, group: 'upgrade', cmd: { t: 'buy', building: name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } });
-      else if (!st.gate) out.push(...topUpChoice(s, buyId(name, i), name, n.id)); // D-1157
-    });
-  }
+function treeBuyChoices(s: GameState, name: string): Choice[] {
+  const out: Choice[] = [], b = s.base.buildings[name];
+  if (!b) return out;
+  const act = activeNodes(s, b);
+  treeOf(name).forEach((n, i) => {
+    const st = nodeState(s, b, n, act);
+    if (!st.blocked) out.push({ id: buyId(name, i), label: `Buy ${name}: ${buyLabel(b, n, st.copies)} (${costText(st.cost, s)})`, group: 'upgrade', cmd: { t: 'buy', building: name, node: n.id }, preview: { ...st.cost, freeAfter: prestigeFree(s) - st.cost.prestige } });
+    else if (!st.gate) out.push(...topUpChoice(s, buyId(name, i), name, n.id)); // D-1157
+  });
   return out;
 }
 /** D-0453, D-1018: the production gold levels that can be bought now (gold only), each with its cost, output now and next, and payback. */
@@ -349,14 +373,6 @@ function boostChoices(s: GameState): Choice[] {
     id: v.id, label: `Gold level ${v.copies + 1} for ${v.good} at ${v.building} (+${Math.round(v.factor * 100)}% → +${Math.round(v.next * 100)}% ${v.good} effectiveness; ${v.cost.gold} g; ${paybackText(v)})`,
     group: 'boost', cmd: { t: 'boost', building: v.building, good: v.good },
     preview: { gold: v.cost.gold, prestige: 0, copies: v.copies, factor: v.factor, next: v.next, made: v.made, nextMade: v.nextMade, payback: v.payback, capped: v.capped },
-  }));
-}
-
-/** prestige.md "The mock": an owned building's node opens its own tree (rsb<n>: the building card, by grid order). */
-function treeChoices(s: GameState): Choice[] {
-  if (!libraryOpen(s)) return [];
-  return Object.values(s.base.buildings).sort((x, y) => x.pos - y.pos).map((b, i) => ({
-    id: `rsb${i + 1}`, label: `Open ${b.name}'s tree`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } as const,
   }));
 }
 
@@ -665,10 +681,16 @@ export function basePlots(s: GameState): { plot: number; building: string | null
 export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]): void {
   switch (cmd.t) {
     case 'build': {
-      const name = cmd.building, cost = buildCost(name);
-      if (!buildable(s).includes(name)) return err(ev, `${name} is not researched or already built.`); // D-0301, D-0307
+      // D-1192 (D-1103 points 778, 796): one purchase pays both: the research's Prestige (held by its entry, D-0307) and the build's goods and gold
+      const name = cmd.building, cost = buildPrice(s, name), gate = buildGate(s, name);
+      if (gate) return err(ev, `${name}: ${gate}.`); // D-0301, D-0307
       if (shortOf(s, cost).length) return err(ev, `${name}: short of ${shortOf(s, cost).join(', ')}.`);
-      pay(s, cost); // D-0307: goods and gold, no Prestige
+      pay(s, cost);
+      if (!s.base.research.includes(name)) {
+        s.base.research.push(name);
+        newEntry(s, { kind: 'research', building: name, node: null, label: name, cost: cost.prestige });
+        tally(s, 'research');
+      }
       const pos = Math.max(-1, ...Object.values(s.base.buildings).map(b => b.pos)) + 1;
       s.base.buildings[name] = makeBuilding(name, pos); // D-1179: no relic slot, so no wants dealt
       applyEff(s);
@@ -688,15 +710,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
         ev.push({ t: 'researched', building: '', node: AUTO_NODE, text: `Researched ${AUTO_NODE} (${costText(c)}): each production building has a Manual/Auto switch.` });
         return;
       }
-      const r = researchOpen(s).find(x => x.id === cmd.building);
-      if (!r || !r.ready) return err(ev, `${cmd.building} can't be researched now (its parent first).`);
-      if (!prestigeCovers(r.cost, prestigeFree(s))) return err(ev, `${cmd.building}: needs ◆${r.cost} free.`); // D-0308
-      s.base.research.push(r.id);
-      newEntry(s, { kind: 'research', building: r.id, node: null, label: `Research: ${r.id}`, cost: r.cost });
-      tally(s, 'research');
-      ev.push({ t: 'researched', building: r.id, text: `Researched ${r.id} (◆${r.cost}); build it with goods and gold.` });
-      applyEff(s);
-      return;
+      return err(ev, `${cmd.building}: build it from the build menu (its Prestige and its build in one purchase).`); // D-1192
     }
     case 'buy': {
       const b = s.base.buildings[cmd.building], n = treeOf(cmd.building).find(x => x.id === cmd.node);

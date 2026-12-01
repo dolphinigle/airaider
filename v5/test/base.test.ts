@@ -36,7 +36,7 @@ function rich(seed = 1): GameState {
   for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'water', 'herbs', 'linen']) s.stock[g] = 1e4; // D-1049: the basics a test's weeks draw (the opening holds little); hides: the Halls T2 step (D-1103 points 619, 622)
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1000;
-  for (const building of ['Farm', 'Inn']) { run(s, { t: 'research', building }); run(s, { t: 'build', building }); }
+  for (const building of ['Farm', 'Inn']) { run(s, { t: 'build', building }); }
   RICH.add(s);
   return s;
 }
@@ -75,8 +75,8 @@ function plain(m: Merc, skills: Record<string, number> = {}): Merc {
   PLAIN.add(m);
   return m;
 }
-const research = (s: GameState, b: string): void => { run(s, { t: 'research', building: b }); };
-const build = (s: GameState, b: string): void => { if (!s.base.research.includes(b)) research(s, b); run(s, { t: 'build', building: b }); };
+
+const build = (s: GameState, b: string): void => { run(s, { t: 'build', building: b }); }; // D-1192: its research's Prestige and its build in one purchase
 const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => ({
   id, name: `Relic ${id}`, type: 'Artwork', star, value: 0, qualities: [], holder: null, text: '', ...extra,
 });
@@ -103,20 +103,20 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect([job('Common Room').max, job('Brewery').skill, job('Scriptorium').name, job('Atelier').skill]).toEqual([1, 'Roguery', 'Scribe', 'Artistry']); // points 532, 559, 562, 553
     expect(JOBS['Captive Yard']).toEqual([]); // D-1188: no Job (its Warden went to the Training Pit's Obedience lesson)
   });
-  it('B2, B3: Build costs goods and gold, no Prestige, and is instant; an upgrade costs Prestige + goods + gold', () => {
+  it('B2, B3, D-1192: Build pays its research\'s Prestige and its goods and gold in one purchase, and is instant; an upgrade costs Prestige + goods + gold', () => {
     const s = rich();
-    research(s, 'Mess Hall');
     const gold = s.gold, wood = s.stock.wood!, inUse = prestigeInUse(s);
     run(s, { t: 'build', building: 'Mess Hall' });
     expect(s.base.buildings['Mess Hall']).toBeDefined();
+    expect(s.base.research).toContain('Mess Hall');
     expect(s.gold).toBe(gold - buildCost('Mess Hall').gold);
     expect(buildCost('Mess Hall').materials).toEqual(['wood']); // D-1165: a build is a T1 purchase, the Halls line's T1 row wood alone
     expect(s.stock.wood).toBeCloseTo(wood - buildCost('Mess Hall').wp);
-    expect(prestigeInUse(s)).toBe(inUse);
+    expect(prestigeInUse(s)).toBe(inUse + researchCost(s, 'Mess Hall')); // held by its entry, as the research's was
     const g2 = s.gold;
     s.stock.flax = 10; // its seed (D-0305)
     run(s, { t: 'buy', building: 'Farm', node: 'yield:flax' });
-    expect(prestigeInUse(s)).toBe(inUse + P.prestige.purchase[0]!);
+    expect(prestigeInUse(s)).toBe(inUse + researchCost(s, 'Mess Hall') + P.prestige.purchase[0]!);
     expect(s.gold).toBeLessThan(g2);
   });
   it('D-0352: Farm and Inn require Library research before construction', () => {
@@ -124,24 +124,23 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     for (const building of ['Farm', 'Inn']) {
       expect(s.base.research).not.toContain(building);
       expect(refused(s, { t: 'build', building })).toBe(true);
-      expect(refused(s, { t: 'research', building })).toBe(true);
+      expect(refused(s, { t: 'research', building })).toBe(true); // D-1192: no research step of its own
     }
     run(s, { t: 'build', building: 'Library' });
     s.gold = 1000; s.stock.wood = 100;
-    s.base.prestige.held = 40; // D-0363: a standing base holds no Prestige, so the research needs a held level
+    expect(refused(s, { t: 'build', building: 'Farm' })).toBe(true); // D-0363: a standing base holds no Prestige, so its Prestige is short
+    s.base.prestige.held = 40;
     for (const building of ['Farm', 'Inn']) {
-      expect(refused(s, { t: 'build', building })).toBe(true);
-      run(s, { t: 'research', building });
       run(s, { t: 'build', building });
       expect(s.base.buildings[building]).toBeDefined();
     }
     expect(s.base.buildings.Inn!.jobs[0]!.slots).toBe(1);
   });
-  it('B4: a building is built only after research has unlocked it', () => {
+  it('B4, D-1192: a building is built only once its research parent stands', () => {
     const s = rich();
-    expect(refused(s, { t: 'build', building: 'Mess Hall' })).toBe(true);
-    research(s, 'Mess Hall');
-    run(s, { t: 'build', building: 'Mess Hall' });
+    expect(refused(s, { t: 'build', building: 'Shrine' })).toBe(true); // needs the Kitchen
+    build(s, 'Kitchen');
+    build(s, 'Shrine');
   });
   it('B5: Build gives the first Job slot and the one starting good; other yields are tiered upgrades', () => {
     const s = rich();
@@ -199,17 +198,17 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(buildingOutput(s, 'Dormitory')).toBe(0); // D-1136: the Dormitory has a Job now (the Maid, point 542): unstaffed it makes no work, as a Mess Hall
     expect(s.base.buildings.Dormitory!.eff).toBeGreaterThan(0); // and still serves Quarters, built and lit (D-0495)
     build(s, 'Prison');
-    research(s, 'Torture Chamber'); // D-1063: the Captive Yard comes after it
+    build(s, 'Torture Chamber'); // D-1063: the Captive Yard comes after it
     build(s, 'Captive Yard');
     week(s);
     expect(buildingOutput(s, 'Captive Yard')).toBe(1);
   });
   it('B8 / P2: the Library opens Prestige and research once built, unstaffed', () => {
     const s = newGame({ seed: 1 });
-    s.base.prestige.held = 100;
-    expect(refused(s, { t: 'research', building: 'Mess Hall' })).toBe(true);
+    s.base.prestige.held = 100; s.gold = 1000; s.stock.wood = 100;
+    expect(refused(s, { t: 'build', building: 'Mess Hall' })).toBe(true); // D-1192: its Prestige needs the Library
     run(s, { t: 'build', building: 'Library' });
-    run(s, { t: 'research', building: 'Mess Hall' });
+    run(s, { t: 'build', building: 'Mess Hall' });
   });
   it('B33: a specific or battle skill Job takes only holders; a common-skill Job takes anyone', () => {
     const s = rich(), [a, b] = s.roster.mercs;
@@ -550,7 +549,7 @@ describe('Morale and Terror (B21–B26)', () => {
     const s = rich(), c = plain(s.roster.mercs.pop()!);
     c.thrall = true;
     s.roster.thralls.push(c);
-    build(s, 'Prison'); research(s, 'Torture Chamber'); build(s, 'Captive Yard'); build(s, 'Mess Hall');
+    build(s, 'Prison'); build(s, 'Torture Chamber'); build(s, 'Captive Yard'); build(s, 'Mess Hall');
     s.stock.water = 100; s.stock.vegetables = 100; s.stock.herbs = 0; s.stock.rags = 100; // D-1136: Wellbeing's T1 is herbs and rags
     week(s);
     expect(Object.keys(c.needs)).toEqual(['Wellbeing']); // D-0903: Food's and Discipline's tier-1 goods are drawn as a ration with no Thrall Mess or Discipline Yard, no Terror
@@ -658,14 +657,13 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(s.base.prestige.held).toBe(3 * P.prestige.perBuilding);
     expect(Object.keys(s.base.buildings).sort()).toEqual(['Dormitory', 'War Room', 'Work Yard']);
   });
-  it('P3, P4: research costs only Prestige and builds nothing; a node needs its parent', () => {
+  it('P3, P4, D-1192: a building\'s research is no buy of its own (it comes with its build); a node needs its parent', () => {
     const s = rich(), gold = s.gold;
-    research(s, 'Prison');
+    expect(refused(s, { t: 'research', building: 'Prison' })).toBe(true);
     expect(s.gold).toBe(gold);
-    expect(s.base.buildings['Prison']).toBeUndefined();
-    expect(refused(s, { t: 'research', building: 'Shrine' })).toBe(true); // needs the Kitchen
-    research(s, 'Kitchen');
-    research(s, 'Shrine');
+    expect(refused(s, { t: 'build', building: 'Shrine' })).toBe(true); // needs the Kitchen
+    build(s, 'Kitchen');
+    build(s, 'Shrine');
   });
   it.skip('P6: research and upgrades need free Prestige', () => {
     const s = rich();
@@ -680,8 +678,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     const s = rich();
     const baseline = prestigeInUse(s);
     const cM = P.prestige.purchase[0]!, cT = cM; // one Prestige price a tier (balance-numbers.md "Time")
-    research(s, 'Mess Hall'); research(s, 'Tavern');
-    run(s, { t: 'build', building: 'Tavern' });
+    build(s, 'Mess Hall'); build(s, 'Tavern');
     s.base.prestige.held = baseline + cM / 2; // cT + cM / 2 short: Tavern to 0%, Mess Hall at half (D-1049: a T1 purchase may hold 1)
     applyEff(s);
     const [a, b] = s.base.prestige.entries.filter(e => ['Mess Hall', 'Tavern'].includes(e.building));
@@ -718,7 +715,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(s.gold).toBe(gold);
     expect(s.base.prestige.entries.at(-1)!.id).toBe(t2.id);
     expect(activeNodes(s, s.base.buildings.Farm!)['toggle:Fertilizing']).toBe(1);
-    research(s, 'Mess Hall'); run(s, { t: 'build', building: 'Mess Hall' });
+    build(s, 'Mess Hall');
     run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Mess Hall')!.id });
     expect(s.base.buildings['Mess Hall']!.eff).toBe(0); // disabled research darkens its building
   });
@@ -748,7 +745,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
   it('P14: a research holds its tier\'s one Prestige price (its building\'s build tier), with no ramp', () => {
     const s = rich();
     expect(researchCost(s, 'Tavern')).toBe(P.prestige.purchase[0]);
-    research(s, 'Laundry');
+    build(s, 'Laundry');
     expect(researchCost(s, 'Tavern')).toBe(P.prestige.purchase[0]);
     expect(researchCost(s, 'Mess Hall')).toBe(researchCost(s, 'Tavern'));
     expect(researchCost(s, 'Laboratory')).toBe(P.prestige.purchase[2]); // a tier-3 building (D-1136: the Smithy opens at T1 now)
@@ -960,7 +957,7 @@ describe('D-0800: one value for every price, the cheapest recipe, toggles charge
   });
   it('the Market prices every goods ware at the markup over its value, so the stall never sells at or below the making cost', () => {
     const s = rich();
-    for (const b of ['Mine', 'Smithy', 'Laboratory', 'Workshop']) if (!s.base.buildings[b]) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
+    for (const b of ['Mine', 'Smithy', 'Laboratory', 'Workshop']) if (!s.base.buildings[b]) { run(s, { t: 'build', building: b }); }
     s.base.buildings.Market ??= mkBuilding('Market', 30); // D-1122: the Market's own tier is the top tier of the goods it sells
     for (const b of Object.values(s.base.buildings)) b.tier = 4; // every tier's goods on the stall
     const m = s.base.buildings.Market!; // D-1138: every family's upgrade bought

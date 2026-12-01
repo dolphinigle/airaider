@@ -22,7 +22,7 @@ function base(): GameState {
   for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'grain', 'fruit', 'salt']) s.stock[g] = 200;
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 200;
-  for (const b of ['Farm', 'Kitchen']) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
+  for (const b of ['Farm', 'Kitchen']) { run(s, { t: 'build', building: b }); }
   run(s, { t: 'buy', building: 'Kitchen', node: 't2' }); // opens the sugar yield (D-1136)
   return { ...s, screen: { name: 'research' } };
 }

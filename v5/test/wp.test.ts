@@ -23,7 +23,7 @@ function base(seed = 1): GameState {
   for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = [];
   return s;
 }
-const build = (s: GameState, b: string): void => { if (!s.base.research.includes(b)) run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); };
+const build = (s: GameState, b: string): void => { if (!s.base.research.includes(b)) run(s, { t: 'build', building: b }); };
 const week = (s: GameState): void => { const ev: GameEvent[] = []; runHomeWork(s, [], ev); recountPrestige(s, ev); };
 const worker = (s: GameState, skill: string, level: number): Merc => {
   const m = s.roster.mercs[0]!;

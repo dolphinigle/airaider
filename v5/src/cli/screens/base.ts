@@ -17,7 +17,7 @@ import {
 } from '../../engine/index';
 import { PORTIONS_NAME, SUPPLIES_NAME, goodLevel, levelCap, levelText, tileLabel, toggleCap, toggleLevel, toggleText, toggleUnits, toggleWork } from '../../engine/base';
 import { gateText, r1, unitName, type Render } from './common';
-import { RESEARCH_SCREEN } from './research';
+import { RESEARCH_SCREEN, buildMenuLines } from './research';
 import { INVENTORY, warehouseLines } from './inventory';
 import { RELICS } from './relics';
 import { baseBiomeLine, inventoryLine, arsenalE, unlockedItems, raceLabel, CAPTIVE_MARKET, kinOf, kinOpen, kinStrength, gendersWord, ticketShown, workJob } from '../../engine/index';
@@ -96,9 +96,8 @@ const BASE: Render = s => {
   const free = basePlots(s).filter(p => !p.building).map(p => p.plot + 1);
   out.push(inventoryLine(s)); // D-0968, D-0970: the Inventory, or the lock until the Warehouse stands
   out.push(`Free plots: ${free.join(', ')} (cli move <building> <plot>: show only, a plot changes no number)`);
-  const bl = buildable(s);
-  // E-0039 playtest r2: an unaffordable build said nothing of what it lacked (its choice just stayed off the list)
-  if (bl.length) out.push(`+ Build: ${bl.map(n => { const c = buildCost(n), sh = shortOf(s, c); const made = recipeText(nodeRecipes(n, 'build'), true); return `${n} (${costText(c, s)}${sh.length ? `; short of ${sh.join(', ')}` : ''}${made ? `; makes ${made}` : ''})`; }).join(' · ')}`); // D-1103 point 318: what it makes, from what
+  // D-1192: the build menu (E-0039 playtest r2: an unaffordable build says what it lacks; D-1103 point 318: what it makes, from what)
+  out.push(...buildMenuLines(s));
   const stock = Object.entries(s.stock).filter(([, n]) => n > 0.05).map(([g, n]) => `${g} ${r1(n)}`).join(', ');
   out.push(`Stock: ${stock || 'empty'}`);
   const warn = shortWarning(s);
@@ -234,9 +233,9 @@ const BUILDING: Render = s => {
   if (b.name === OFFICE) out.push(...officeLines(s).map(l => `  ${l}`)); // D-0644: the office's offers by tier
   if (b.name === 'Prison') out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a tier)`); // D-0428, D-1063: the pens are the Prison's
   if (b.name === PIT) out.push(`  Lessons: ${lessonsOf(s, PIT).map(l => lessonLine(s, l)).join(' | ') || 'none (set them on the Pens: show pens)'} · ${pitXp(s)} skill XP this week`); // D-1096 point 40
-  // D-0453, D-0462 item 7: every purchase is on Research; the card sums up what can be bought there now
-  const ready = buildingTree(s, b.name).ready; // the same count as Research's rail and the Base tile's ▲N
-  out.push(`  Upgrades${ready ? ` ▲${ready}` : ''} (show research ${b.name})`);
+  // D-1192: its upgrades are bought on its own upgrade screen; the card sums up what can be bought there now
+  const ready = buildingTree(s, b.name).ready; // the same count as the build menu's and the Base tile's ▲N
+  out.push(`  Upgrades${ready ? ` ▲${ready}` : ''} (do research)`);
   const es = s.base.prestige.entries.filter(e => e.building === b.name);
   if (es.length) out.push(`  In use: ${es.map(e => `${e.label} ◆${e.cost} ${e.disabled ? 'DISABLED' : pct(e.eff)}`).join(' · ')}`);
   return out;
@@ -295,8 +294,8 @@ const housing = (name: 'Dormitory' | 'Prison'): Render => s => {
     out.push(`  ${kind} ${i + 1} (image ${r.variant + 1}): ${r.occupant ? unitName(s, r.occupant) : '(empty)'}${u ? ` · ${heldRelicLine(s, u)}` : ''}`);
   });
   // E-0039 playtest: the next room's price and what stops it (the buy choice alone vanished when short); the designer, 2026-11-20:
-  // bought here (its listed id), Research keeps it too
-  out.push(...placeBuyLines(s, name).map(l => `${l}${pastCapText(s, name) ? ` · ${pastCapText(s, name)}` : ''} · or on Research (show research ${name})`)); // D-0809 point 3
+  // bought here (its listed id), its upgrade screen keeps it too (D-1192)
+  out.push(...placeBuyLines(s, name).map(l => `${l}${pastCapText(s, name) ? ` · ${pastCapText(s, name)}` : ''} · or on its upgrades (do research)`)); // D-0809 point 3
   out.push(`  Limits: ${limitLines(s).join(' · ')}`); // D-0813: the three limits and what is used
   if (name === 'Prison') out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a Prison tier)`, terrorLine(s)); // D-1063: the pens are the Prison's
   return out;

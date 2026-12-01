@@ -1,6 +1,6 @@
 // Building card (D-0303, D-0307, D-0308, D-0317, D-0320, D-0492; ui-language.md; the designer's "the BUILDING SCREN should be
 // revamped"): a game sheet around ONE number. The head: Back, the name (no step pips: designer 2026-11-13 "remove that dot beside farm then"), the
-// Prestige in use chip (its Drawer holds Disable and Enable), 🌳 Upgrades (Research) and ⋯ (the theme, Rest). The hero: the current
+// Prestige in use chip (its Drawer holds Disable and Enable), 🌳 Upgrades (its own upgrade screen, D-1192) and ⋯ (the theme, Rest). The hero: the current
 // step's art and the key number from buildingKey on a Gauge (last week, this week's projection as the ghost, so a worker added moves
 // it at once), the goods it makes, its toggles and its relic socket. Then the workers (JobSlots), a production building's tiles and
 // its crop cards (D-0549, Tiles.tsx), the War Room's Hunt for toggles, and the Captive Yard's pens or the Training Pit's lessons.
@@ -10,9 +10,9 @@ import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS, SUBTYPE_TYPE, raceLabel } from '../../engine/data';
-import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText, RELIQUARY, noticeLines, relicMenuOpen
+import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, skillGlyph, treeOf, prestigeFormula, workDoes, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText, RELIQUARY, noticeLines, relicMenuOpen
 } from '../../engine/index';
-import { focusResearch } from '../researchView';
+
 import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
 import { ChoiceBtn, Face } from '../ui';
 import { LeanChips, StarRow, ValueChip } from '../icons';
@@ -127,7 +127,7 @@ function Toggles({ s, name, cs, send }: { s: GameState; name: string; cs: Choice
     if (!n || n.item) return sw;
     const l = toggleLevel(b, n, act), g = n.consumes?.[0];
     const up = findChoice(cs, 'toggleLevel', x => x.toggle === n.id && (x.level as number) > l), down = findChoice(cs, 'toggleLevel', x => x.toggle === n.id && (x.level as number) < l);
-    const why = !up && l < 4 ? `buy ${SUPPLIES_NAME(l + 1)} on Research to raise it` : null;
+    const why = !up && l < 4 ? `buy ${SUPPLIES_NAME(l + 1)} on its upgrades (🌳) to raise it` : null;
     return (
       <span key={c.id} className="bs-tstep" data-testid={`tstep-${n.label}`} {...tip([n.label, toggleText(n, l), g ? `${num(toggleUnits(g, work, l))} ${g} a week now` : null, up ? `+ ${toggleText(n, l + 1)}` : why, down ? `− ${toggleText(n, l - 1)}` : null])}>
         {sw}
@@ -317,7 +317,7 @@ function WorkerRelics({ s, b, cs, act }: { s: GameState; b: BuildingState; cs: C
   );
 }
 /** The Prestige in use chip and its Drawer: each entry with its cost and Disable or Enable (dis/en choices). */
-function InUse({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
+export function InUse({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
   const [open, setOpen] = useState(false);
   const entries = s.base.prestige.entries.filter(e => e.building === name);
   if (!entries.length) return null;
@@ -419,7 +419,7 @@ function Warehouse({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) 
       <p className="note">Effectiveness <b>{pct(e)}</b>: every decay rate × 1/{Math.round(e * 100) / 100} (gold {pct(P.base.decay.gold / e)}, goods {pct(decayRate(s, 'wood'))}, perishable {pct(P.base.decay.perishable / e)} a week).</p>
       <p className="note">🎒 {inventoryLine(s)}</p>
       <h4 className="uh">Combinator</h4>
-      {!combinatorOpen(s) ? <p className="note">A tier-3 upgrade (Research): two loose relics combine into one new relic as the week ends, for gold.</p> : <>
+      {!combinatorOpen(s) ? <p className="note">A tier-3 upgrade (its upgrades, 🌳): two loose relics combine into one new relic as the week ends, for gold.</p> : <>
         <p className="note" data-testid="combine-state">{cv.relics.length ? cv.relics.map(x => `${x.name} (${x.type}, ${starText(x.star)})`).join(' + ') : 'Empty.'}
           {cv.cost != null && ` → combines as the week ends for ${cv.cost} gold.`}{cv.why && ` (${cv.why})`}</p>
         {off.length > 0 && <div className="wh-row">{off.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small">{c.label}</ChoiceBtn>)}</div>}
@@ -431,7 +431,7 @@ function Warehouse({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) 
 
 /**
  * D-0978: the Arsenal's card: its effectiveness on the items' goods, the battle items it unlocked (who carries each, its goods, what it
- * does) and the upgrades still to buy by tier. Its upgrades are bought on Research (gold and goods, no Prestige); items are packed on
+ * does) and the upgrades still to buy by tier. Its upgrades are bought on its own upgrade screen (gold and goods, no Prestige); items are packed on
  * the quest board.
  */
 function Arsenal({ s }: { s: GameState }) {
@@ -452,18 +452,18 @@ function ArsenalItems({ s }: { s: GameState }) {
       {on.length ? <div className="ar-items">{on.map(d => (
         <span key={d.id} className="ar-item" data-testid="arsenal-item">
           <b>{d.name}</b><span className="ar-who">{d.who === 'any' ? 'anyone' : d.who}</span><span className="ar-goods">{d.goods.map(g => <GoodIcon key={g} good={g} />)} {d.goods.join(' + ')}</span><span className="ar-text">{d.text}</span>
-        </span>))}</div> : <p className="note">Nothing yet: buy an upgrade on Research (gold and goods, no Prestige).</p>}
+        </span>))}</div> : <p className="note">Nothing yet: buy an upgrade on its upgrades (🌳; gold and goods, no Prestige).</p>}
       {rest.length > 0 && <p className="note">Still to unlock: {rest.join(', ')}.</p>}
     </Panel>
   );
 }
 
-/** 🌳 Upgrades: the card's `research` choice, opening Research on this building; the count of what it can buy now as a Badge. */
+/** 🌳 Upgrades: the card's `research` choice, opening this building's own upgrade screen (D-1192); the count of what it can buy now as a Badge. */
 function Upgrades({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
   const go = byId(cs, 'research');
   if (!go) return null;
-  const ready = buildingTree(s, name).ready; // the same count as Research's rail and the Base tile's ▲N
-  return <span data-testid="card-upgrades"><IconBtn icon="🌳" tip={['Upgrades', ready ? `▲${ready} can be bought now` : 'nothing to buy now']} badge={ready || undefined} c={go} send={c => { focusResearch(laneOf(name), name); send(c); }} /></span>;
+  const ready = buildingTree(s, name).ready; // the same count as the build menu's and the Base tile's ▲N
+  return <span data-testid="card-upgrades"><IconBtn icon="🌳" tip={['Upgrades', ready ? `▲${ready} can be bought now` : 'nothing to buy now']} badge={ready || undefined} c={go} send={send} /></span>;
 }
 
 export function Building({ s, cs, send, act, aiOn }: ScreenProps) {

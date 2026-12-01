@@ -1,8 +1,9 @@
-// engine/week/research.ts: the Research screen's view models (docs/design/research-screen.md; D-0491, D-0492, D-0453). Pure reads:
+// engine/week/research.ts: the build menu's and each building's upgrade screen's view models (docs/design/research-screen.md; D-0491,
+// D-0492, D-0453, D-1192). Pure reads:
 // no rule of their own, no s.rng draw, the state never changed. Both UIs draw them line for line:
 // - buildingTree: one building's tree in rows (Build, then each named step, then the repeatable gold row), every node with
 //   its roleplaying name (data/names.ts), one effect line made from the tree and params, its state, its cost chips and its choice id;
-// - researchMap: the five research lanes, each building's card; readyList: what can be bought now; needsBar: the six needs;
+// - buildMenu: the five lanes, each building's card with its one purchase (D-1192: the Prestige and the build together);
 // - previewBuy: a buy's before and after, from the engine itself (the state stepped by the buy's command, then the End-week
 //   projection read on both), so the UI does no maths;
 // - upkeep: the Prestige in use, newest first, with its switch off / on choices.
@@ -14,7 +15,7 @@ import { BUILDING_NAMES_DATA, type BuildingNames } from '../data/names';
 import { autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialUnits, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
-import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, researchId, researchOpen, topUpFor } from '../base/actions';
+import { boostId, boostView, buildGate, buildId, buildPrice, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, researchId, topUpFor } from '../base/actions';
 import { topUpGoodsText, type TopUpGood } from '../base/stall';
 import { AUTO_NODE, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, HOUSING, hasPlaceNode, NEED_OF, RELIQUARY, SKILL_NOTICE, TYPE_NOTICE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
@@ -47,12 +48,8 @@ export const LANES: Lane[] = RESEARCH.sections.map(sec => ({ name: sec.name, lab
 /** A building's lane: its research section. */
 export const laneOf = (name: string): string => RESEARCH_NODES[name]?.section ?? 'Quest';
 
-/** The "I want more" chips (research-screen.md "Navigation"). */
+/** What a building's buys serve (the gauge's tone; research-screen.md "Data needed"). */
 export type Goal = 'Morale' | 'Prestige' | 'Goods' | 'Recruits' | 'Quests';
-export const GOALS: { goal: Goal; icon: string }[] = [
-  { goal: 'Morale', icon: RESOURCE_GLYPH.morale }, { goal: 'Prestige', icon: RESOURCE_GLYPH.prestige }, { goal: 'Goods', icon: '📦' },
-  { goal: 'Recruits', icon: '🧑' }, { goal: 'Quests', icon: '🗺️' },
-];
 const QUEST_BUILDINGS = ['War Room', 'Market', 'Training Ground', 'Contracts Office', 'Training Pit'];
 /** The goals a building's buys serve (from NEED_OF, the lane and its kind; Claude's reading of research-screen.md "Data needed"). */
 export function goalsOf(name: string): Goal[] {
@@ -234,7 +231,6 @@ export interface RNode {
   max: number | null;      // its cap (null: none)
   cost: Cost | null;       // the next copy's (owned: null)
   chips: CostItem[];       // costView of it (every state but owned: a locked node shows its price too)
-  then?: CostItem[];       // Research only: the building's build cost, paid after the research (gold and goods)
   choice: string | null;   // the listed choice id while it can be bought now (the UI finds it in choices())
   cmd: Command | null;     // the command that buys it (the preview steps it)
   gate: string | null;     // locked: what opens it, in words ("after Long Tables")
@@ -440,6 +436,20 @@ function gateText(name: string, blocked: string): string {
 const buildingState = (s: GameState, name: string): RTree['state'] =>
   s.base.buildings[name] ? 'built' : s.base.research.includes(name) ? 'researched' : parentsMet(RESEARCH_NODES[name], s.base.research) ? 'open' : 'locked';
 
+/** D-1192 (D-1103 points 778, 796): an unbuilt building's one purchase as the build menu and its own screen show it: the Prestige and
+ *  the build together (buildPrice), its state, its chips, its choice id while it can be bought, its gate or what it lacks, and the
+ *  stall's buy-and-build when it is short only of goods the stall sells (D-1157). */
+export function buildBuy(s: GameState, name: string): Pick<RNode, 'state' | 'cost' | 'chips' | 'choice' | 'gate' | 'why' | 'topUp'> {
+  const cost = buildPrice(s, name), chips = costView(s, cost), gate = buildGate(s, name);
+  if (gate) return { state: gate === 'built' ? 'owned' : 'locked', cost, chips, choice: null, gate, why: [cap(gate)] };
+  if (!shortOf(s, cost).length) return { state: 'ready', cost, chips, choice: buildId(name), gate: null, why: [] };
+  const tu = topUpFor(s, name);
+  return {
+    state: 'short', cost, chips, choice: null, gate: null, why: shortWhy(s, cost),
+    ...(tu ? { topUp: { choice: `${buildId(name)}buy`, label: `Buy ${topUpGoodsText(tu.topUp)} (${tu.topUp.gold} g) and ${tu.label}`, text: topUpGoodsText(tu.topUp), gold: tu.topUp.gold, goods: tu.topUp.goods } } : {}),
+  };
+}
+
 /** One building's tree (research-screen.md "Desktop, building view"): rows Build, then each named step, then the gold row. It
  * runs for a building not yet built too: its whole tree greyed, with Research and Build first in the Build row. Made once per
  * state object (a state is read as immutable). */
@@ -452,7 +462,7 @@ export function buildingTree(s: GameState, name: string): RTree {
   return t;
 }
 function makeTree(s: GameState, name: string): RTree {
-  const b = s.base.buildings[name], st = buildingState(s, name), nm = namesOf(name), lib = libraryOpen(s), free = prestigeFree(s);
+  const b = s.base.buildings[name], st = buildingState(s, name), nm = namesOf(name);
   const goals = goalsOf(name), act = b ? activeNodes(s, b) : {};
   const rows: RRow[] = [1, 2, 3, 4].map(t => ({ tier: t, name: stepName(name, t), step: null, nodes: [] }));
   const parentRes = RESEARCH_NODES[name]?.parents ?? [];
@@ -462,31 +472,11 @@ function makeTree(s: GameState, name: string): RTree {
     choice: null, cmd: null, gate: null, why: [], note: null, sources: [], idle: false, goals, recipes: [], recipeLine: '',
   });
 
-  // the Build row: Research (until researched) and Build (until built)
-  if (st !== 'built' && st !== 'researched') {
-    const r = researchOpen(s).find(x => x.id === name), cost = r?.cost ?? 0;
-    const fx = { effect: { lever: 'opens' as const, scope: 'building', amount: 0, unit: '', cond: null, opens: ['build'], raises: [] }, line: cardLine(name) };
-    const n = base('research', 'research', 0, `Research ${name}`, nm.icon, fx);
-    Object.assign(n, recipesOf(name, 'build'));
-    n.cost = { prestige: cost, gold: 0, wp: 0, materials: [], seed: null, tier: 1 };
-    n.chips = costView(s, n.cost); n.then = costView(s, buildCost(name));
-    n.cmd = { t: 'research', building: name };
-    if (st === 'locked') { n.gate = `after ${lockedGate ?? 'its parent'}`; n.why = [`Research ${lockedGate ?? 'its parent'} first`]; }
-    else if (!lib) { n.gate = 'build the Library first'; n.why = ['Build the Library first']; }
-    else if (!prestigeCovers(cost, free)) { n.state = 'short'; n.why = [`Need ${cost - free} more ◆ free`]; }
-    else { n.state = 'ready'; n.choice = researchId(name); }
-    rows[0]!.nodes.push(n);
-  }
+  // the Build row: Build (until built), one purchase of its research's Prestige and its build's goods and gold (D-1192)
   if (st !== 'built') {
-    const cost = buildCost(name), entry = s.base.prestige.entries.find(e => e.kind === 'research' && e.building === name);
     const n = base('build', 'build', 0, `Build ${name}`, nm.icon, { effect: { lever: 'opens', scope: 'building', amount: 0, unit: '', cond: null, opens: [], raises: [] }, line: buildLine(name) });
-    n.tier = 1; n.flavour = nm.build; n.cost = cost; n.chips = costView(s, cost); n.cmd = { t: 'build', building: name };
-    Object.assign(n, recipesOf(name, 'build'));
-    if (st !== 'researched') { n.gate = 'after its research'; n.why = [`Research ${name} first`]; }
-    else if (entry?.disabled) { n.gate = 'its research is switched off'; n.why = ['Switch its research back on (Prestige upkeep)']; }
-    else if (shortOf(s, cost).length) { n.state = 'short'; n.why = shortWhy(s, cost); }
-    // not bought here (the designer, 2026-11-14): the Build node shows the building and its cost; the Base screen builds it
-    else { n.gate = 'build it on the Base screen'; n.why = ['Build it on the Base screen']; }
+    n.tier = 1; n.flavour = nm.build; n.cmd = { t: 'build', building: name };
+    Object.assign(n, recipesOf(name, 'build'), buildBuy(s, name));
     rows[0]!.nodes.push(n);
   }
   // the need's tier-1 items come with Build
@@ -575,6 +565,7 @@ function makeTree(s: GameState, name: string): RTree {
     gold.push(n);
   }
 
+  if (b && isProduction(name)) gold.push(autoNode(s, name)); // D-1192: the Auto tiles research on each production building's own screen
   const all = [...rows.flatMap(r => [...(r.step ? [r.step] : []), ...r.nodes]), ...gold];
   const tier = b?.tier ?? 0, k = keyInfo(name);
   return {
@@ -622,11 +613,11 @@ function buildLine(name: string): string {
   return cardLine(name);
 }
 
-/** D-0549: the paid Auto tiles research (gold only, one node, in the Production lane). */
-export function autoNode(s: GameState): RNode {
+/** D-0549: the paid Auto tiles research (gold only, one node), D-1192: in each production building's gold row (it switches them all). */
+export function autoNode(s: GameState, building: string): RNode {
   const c = autoNodeCost(), owned = !!s.base.autoTiles, ready = autoNodeReady(s), sh = shortOf(s, c);
   const n: RNode = {
-    key: 'auto', building: '', branch: 'research', row: 0, name: AUTO_NODE, icon: '🤖', tier: null, flavour: null,
+    key: 'auto', building, branch: 'research', row: 4, name: AUTO_NODE, icon: '🤖', tier: null, flavour: null,
     effect: { lever: 'special', scope: 'building', amount: 0, unit: '', cond: null, opens: [], raises: [] }, line: 'a Manual/Auto switch on every production building: Auto makes the lowest stock first until its target',
     state: owned ? 'owned' : 'locked', repeat: false, copies: owned ? 1 : 0, max: 1, cost: owned ? null : c, chips: owned ? [] : costView(s, c),
     choice: null, cmd: { t: 'research', building: AUTO_NODE }, gate: null, why: [], note: null, sources: [], idle: false, goals: ['Goods'], recipes: [], recipeLine: '',
@@ -637,104 +628,34 @@ export function autoNode(s: GameState): RNode {
   else { n.state = 'ready'; n.choice = 'rsauto'; }
   return n;
 }
-/** The research nodes that belong to no building: the relic slots (Prestige lane) and Auto tiles (Production lane). */
-export const globalNodes = (s: GameState): RNode[] => [autoNode(s)]; // D-1179: no Relic slots research
-export const GLOBAL_LANE: Record<string, string> = { auto: 'Production' };
 
-// ------------------------------------------------------------ the research map, the rail and what is ready
+// ------------------------------------------------------------ the build menu (D-1192)
 
-export interface MapCard {
-  building: string; lane: string; depth: number; parent: string | null; icon: string;
-  state: RTree['state']; tier: number; stepName: string;
+/** One building in the build menu (D-1192, D-1103 points 778, 796: "which building you want to build?"): its picture and line, the
+ *  one purchase (◆ and the build together) with its state, and the door to its own upgrade screen (`door`, rs<n>). */
+export interface BuildCard extends Pick<RNode, 'state' | 'chips' | 'choice' | 'gate' | 'why' | 'topUp' | 'recipes' | 'recipeLine'> {
+  building: string; lane: string; icon: string;
+  built: boolean; tier: number; stepName: string;
   line: string;              // what it opens, makes or serves (built: its key number in words)
-  research: number;          // its research price in ◆ (0 once researched)
-  ready: number;             // buys ready now in its tree
-  badge: string;             // the rail's mark: "▲3", "◆7", "ready to build", "after Farm"
-  build?: CostItem[];        // not built yet: its build cost (gold and goods), paid after the research
-  goals: Goal[];
-  recipes?: RecipeView[];    // not built yet: the goods it opens making of and their materials (D-1103 point 318; RNode's)
-  recipeLine?: string;       // ... in words ("woodenware from wood")
+  ready: number;             // its upgrades that can be bought now (built)
+  door: string;              // the choice id of its own upgrade screen (rs<n>)
 }
-export interface MapLane extends Lane { next: number | null; ramp: number; cards: MapCard[] }
+export interface BuildLane extends Lane { cards: BuildCard[] }
 
-/** The research map (research-screen.md "map view"): the five lanes, each building's card; the lane header states its price ramp. */
-export function researchMap(s: GameState): MapLane[] {
-  const open = researchOpen(s);
-  return LANES.map(l => {
-    const sec = RESEARCH.sections.find(x => x.name === l.name)!;
-    const ramp = 0; // one Prestige price a tier (P.prestige.purchase): no ramp by nodes bought
-    const prices = open.filter(r => r.section === l.name && r.ready).map(r => r.cost);
-    const cards = sec.nodes.map((nd): MapCard => {
-      const t = buildingTree(s, nd.id), r = open.find(x => x.id === nd.id);
-      const keyLine = t.state === 'built' ? `${t.key.kind === 'goods' ? `${t.key.icon} ` : `${t.key.label} `}${n1(t.key.value)}${!t.key.unit ? '' : t.key.unit.startsWith('%') ? t.key.unit : ` ${t.key.unit}`}`.trim() : cardLine(nd.id);
-      const badge = t.state === 'built' ? (t.ready ? `▲${t.ready}` : '')
-        : t.state === 'researched' ? (t.ready ? 'ready to build' : 'to build')
-          : t.state === 'open' ? `◆${r?.cost ?? 0}` : '🔒';
+/** The build menu: the five lanes, each building's card (built ones carry their key number and ▲ ready count; the rest their one purchase). */
+export function buildMenu(s: GameState): BuildLane[] {
+  return LANES.map(l => ({
+    ...l,
+    cards: RESEARCH.sections.find(x => x.name === l.name)!.nodes.filter(nd => BUILDINGS[nd.id]).map((nd): BuildCard => {
+      const t = buildingTree(s, nd.id), built = t.state === 'built';
+      const keyLine = built ? `${t.key.kind === 'goods' ? `${t.key.icon} ` : `${t.key.label} `}${n1(t.key.value)}${!t.key.unit ? '' : t.key.unit.startsWith('%') ? t.key.unit : ` ${t.key.unit}`}`.trim() : cardLine(nd.id);
+      const buy = buildBuy(s, nd.id);
       return {
-        building: nd.id, lane: l.name, depth: researchDepth(nd.id), parent: nd.parents[0] ?? null, icon: t.icon, state: t.state, tier: t.tier, stepName: t.stepName,
-        line: keyLine, research: r?.cost ?? 0, ready: t.ready, badge, goals: goalsOf(nd.id), ...(t.state === 'built' ? {} : { build: costView(s, buildCost(nd.id)), ...recipesOf(nd.id, 'build') }),
+        building: nd.id, lane: l.name, icon: t.icon, built, tier: t.tier, stepName: t.stepName, line: keyLine, ready: t.ready, door: researchId(nd.id),
+        state: buy.state, chips: built ? [] : buy.chips, choice: buy.choice, gate: built ? null : buy.gate, why: built ? [] : buy.why, ...(buy.topUp ? { topUp: buy.topUp } : {}), ...(built ? { recipes: [], recipeLine: '' } : recipesOf(nd.id, 'build')),
       };
-    });
-    return { ...l, next: prices.length ? Math.min(...prices) : null, ramp, cards };
-  });
-}
-
-/** A rough price to rank buys "cheapest first": Prestige first (it is the limited one), then gold and goods at the gold peg. */
-const priceKey = (c: Cost | null): number => (c ? c.prestige * 1e6 + c.gold + c.wp * P.base.wpToGold : 0);
-/** What can be bought now (research-screen.md "Ready now"): nodes matching `goal` first, then the cheapest; at most one per building. */
-export function readyList(s: GameState, goal?: Goal | null): RNode[] {
-  const all: RNode[] = [];
-  for (const sec of RESEARCH.sections) for (const nd of sec.nodes) all.push(...treeNodes(buildingTree(s, nd.id)).filter(n => n.state === 'ready'));
-  all.push(...globalNodes(s).filter(n => n.state === 'ready'));
-  const fit = (n: RNode): number => (goal && n.goals.includes(goal) ? 0 : 1);
-  // Claude's reading (KISS): a new building or a named step first, then extras and gold levels, then places; a buy that adds nothing
-  // this week last; inside each, the cheapest
-  const kind = (n: RNode): number => (n.idle ? 4 : n.branch === 'research' || n.branch === 'build' || n.branch === 'step' ? 0 : n.branch === 'place' ? 3 : 1);
-  const sorted = all.sort((a, z) => fit(a) - fit(z) || kind(a) - kind(z) || priceKey(a.cost) - priceKey(z.cost));
-  const seen = new Set<string>(), out: RNode[] = [];
-  for (const n of sorted) { const k = n.building || n.key; if (seen.has(k)) continue; seen.add(k); out.push(n); }
-  return out;
-}
-/** Every node that can be bought now (the Ready strip's "all N"). */
-export const readyCount = (s: GameState): number =>
-  RESEARCH.sections.reduce((a, sec) => a + sec.nodes.reduce((b2, nd) => b2 + buildingTree(s, nd.id).ready, 0), 0) + globalNodes(s).filter(n => n.state === 'ready').length;
-
-/** The building the screen opens on (research-screen.md, the designer's open question settled by Claude's lean): the Library while
- *  it is not built, else (with a goal on) the building with the most ready buys for it, else the building of the first Ready buy. */
-export function defaultBuilding(s: GameState, goal?: Goal | null): string {
-  if (!s.base.buildings.Library) return 'Library';
-  if (goal) {
-    let best = '', most = 0;
-    for (const sec of RESEARCH.sections) for (const nd of sec.nodes) {
-      if (!goalsOf(nd.id).includes(goal)) continue;
-      const t = buildingTree(s, nd.id);
-      if (t.ready > most) { most = t.ready; best = nd.id; }
-    }
-    if (best) return best;
-  }
-  return readyList(s, goal).find(n => n.building)?.building ?? 'Library';
-}
-
-// ------------------------------------------------------------ "I want more: Morale": the six needs
-
-export interface NeedChip { need: string; icon: string; building: string; state: RTree['state'] | 'serving'; value: number; research: number; lowest: boolean; line: string }
-export interface NeedsBar { needs: NeedChip[]; morale: { now: number; projected: number }; below: number; mercs: number }
-/** The needs bar under the Morale chip: each need's state ("Food +1.4 a merc", "Hygiene: research ◆7"), the mean Morale now and after
- *  this week, and how many mercs sit below their next level's mark after this week. */
-export function needsBar(s: GameState): NeedsBar {
-  const open = researchOpen(s);
-  const chips = (NEEDS as readonly string[]).map((need): NeedChip => {
-    const building = Object.keys(NEED_OF).find(b => NEED_OF[b] === need)!, st = buildingState(s, building), b = s.base.buildings[building];
-    const value = b ? needScore(s, need).projected : 0, research = open.find(r => r.id === building)?.cost ?? 0;
-    const line = b ? `${need} ${value >= 0 ? '+' : ''}${n1(value)} a merc` : st === 'researched' ? `${need}: build it` : st === 'open' ? `${need}: research ◆${research}` : `${need}: after ${RESEARCH_NODES[building]?.parents[0] ?? ''}`;
-    return { need, icon: NEED_GLYPH[need] ?? '•', building, state: b ? 'serving' : st, value, research, lowest: false, line };
-  });
-  const low = chips.reduce((m, c) => Math.min(m, c.value), Infinity);
-  for (const c of chips) if (c.value === low) { c.lowest = true; break; }
-  const ms = s.roster.mercs, pm = previewMorale(s);
-  const mean = (xs: number[]): number => (xs.length ? xs.reduce((a, x) => a + x, 0) / xs.length : 0);
-  const below = ms.filter(m => { const g = levelGate(s, m); return g.need != null && g.projected + EPS < g.need; }).length;
-  return { needs: chips, morale: { now: mean(ms.map(m => m.morale)), projected: mean(ms.map(m => pm[m.id] ?? m.morale)) }, below, mercs: ms.length };
+    }),
+  }));
 }
 
 // ------------------------------------------------------------ the preview: a buy's before and after (the engine's own numbers)
@@ -848,7 +769,7 @@ export function upkeep(s: GameState): UpkeepRow[] {
   return s.base.prestige.entries.map((e, i): UpkeepRow => {
     const node = e.node?.split('#')[0], copy = e.node?.split('#')[1];
     const def = node && e.building ? treeOf(e.building).find(n => n.id === node) : undefined;
-    const name = e.kind === 'research' ? `Research ${e.building}` : def ? `${nodeName(e.building, def)}${copy ? ` ${Number(copy) + 1}` : ''}` : e.label;
+    const name = e.kind === 'research' ? e.building : def ? `${nodeName(e.building, def)}${copy ? ` ${Number(copy) + 1}` : ''}` : e.label;
     const on = e.disabled && prestigeCovers(e.cost, free);
     return {
       id: e.id, index: i + 1, name, building: e.building, icon: e.building ? namesOf(e.building).icon : '🏺', cost: e.cost, eff: e.eff, disabled: e.disabled,
@@ -859,9 +780,9 @@ export function upkeep(s: GameState): UpkeepRow[] {
 /** "working at 70% (short of ◆)", "switched off": an upkeep row's state in words; '' at full. */
 export const upkeepState = (r: UpkeepRow): string => (r.disabled ? 'switched off' : r.eff < 1 - EPS ? `working at ${pctText(r.eff)} (short of ◆)` : '');
 
-/** Every node of every building's tree (and the relic-slot research): the wording lint's input. */
+/** Every node of every building's tree: the wording lint's input. */
 export function everyNode(s: GameState): RNode[] {
-  return [...RESEARCH.sections.flatMap(sec => sec.nodes.flatMap(nd => treeNodes(buildingTree(s, nd.id)))), ...globalNodes(s)];
+  return RESEARCH.sections.flatMap(sec => sec.nodes.flatMap(nd => treeNodes(buildingTree(s, nd.id))));
 }
 /** The lanes' order of every building (rail and text UI). */
 export const LANE_BUILDINGS: string[] = RESEARCH.sections.flatMap(sec => sec.nodes.map(n => n.id));

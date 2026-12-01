@@ -12,7 +12,7 @@ import { Badge, Chip, Delta, Drawer, Gauge, MoraleArrow, Panel, Pips, PortraitCa
 import { ScreenHead } from './common';
 import { AheadChips, Rest } from './parts';
 import type { ScreenProps } from './props';
-import { focusResearch, focusResearchGoal, walkToResearch } from '../researchView';
+import { walkToResearch } from '../researchView';
 import './needs.css';
 import { GoodIcon } from '../GoodIcon';
 
@@ -191,11 +191,11 @@ function LevelBar({ s, need, good, cs, send }: { s: GameState; need: string; goo
 
 function NeedDrawer({ s, need, onClose, ...p }: { s: GameState; need: string; onClose: () => void } & Pick<ScreenProps, 'cs' | 'act' | 'toast' | 'send'>) {
   const goods = [...new Set(rationItems(s, need).flatMap(i => i.goods))]; // D-0451: before the building, the ration good
-  // research-screen.md "Links in": a need opens its building on Research (its ▲N: what can be bought there now)
+  // research-screen.md "Links in": a need opens its building's own upgrade screen (D-1192) (its ▲N: what can be bought there now)
   const home = NEED_BUILDING[need as keyof typeof NEED_BUILDING], up = home ? buildingTree(s, home).ready : 0;
   return (
     <Drawer open onClose={onClose} title={needName(need)} icon={NEED_GLYPH[need]} testid="need-drawer">
-      {home && <button type="button" className="btn small nd-up" data-testid="need-research" onClick={() => { focusResearch(laneOf(home), home); walkToResearch(p.cs, p.act); }}
+      {home && <button type="button" className="btn small nd-up" data-testid="need-research" onClick={() => walkToResearch(p.cs, p.act, home)}
         {...tip(['Upgrades', home, up ? `▲${up} can be bought now` : 'Open its tree on Research'], { named: true })}>🌳 {home}{up ? ` ▲${up}` : ''}</button>}
       {goods.length
         ? goods.map(g => <GoodRow key={`${need}-${g}`} s={s} need={need} good={g} {...p} />)
@@ -245,10 +245,10 @@ function MercGate({ s, m, g, cs, send, act }: { s: GameState; m: Merc; g: LevelG
     <div className={`lv-row${g.ready ? ' ready' : ''}${g.blockedBy === 'morale' ? ' blocked' : ''}`} data-testid="lv-row">
       <PortraitCard m={m} size="sm" c={open} send={send} />
       <div className="lv-body">
-        <button type="button" className="lv-gbtn" data-testid="lv-research" onClick={() => { focusResearchGoal('Morale'); walkToResearch(cs, act); }}>
+        <span className="lv-gbtn" data-testid="lv-research">{/* D-1192: no global Research screen to open; each need's building is one click away in its drawer */}
           <Gauge size="md" tone="morale" value={g.morale} max={gateMax(g)} ghost={g.projected}
-            target={g.need != null ? { at: g.need, icon: num(g.need) } : undefined} tip={[...gateTip, 'Press: Research with Morale on']} />
-        </button>
+            target={g.need != null ? { at: g.need, icon: num(g.need) } : undefined} tip={gateTip} />
+        </span>
         <div className="lv-nums">
           {scored ? <span className="lv-marr"><MoraleArrow now={g.morale} after={g.projected} /></span> : <><span className="lv-new">new</span>{Math.abs(g.projected) >= 0.05 && <span className="lv-proj">→ {num(g.projected)}</span>}</>}
           {Math.abs(own) >= 0.05 && <Chip size="sm" icon="±" n={sg(own)} tone={own > 0 ? 'ok' : 'bad'} tip={ownTip} />}

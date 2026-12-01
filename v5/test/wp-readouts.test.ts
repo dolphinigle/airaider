@@ -26,7 +26,7 @@ function rich(): GameState {
   for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e3; // D-1103 points 619, 622: hides for the Halls T2 step
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1000;
-  for (const b of ['Garden', 'Mess Hall', 'Farm']) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
+  for (const b of ['Garden', 'Mess Hall', 'Farm']) { run(s, { t: 'build', building: b }); }
   s.stock.mushrooms = 30;
   return { ...s, screen: { name: 'research' } };
 }
