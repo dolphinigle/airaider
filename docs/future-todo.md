@@ -524,7 +524,7 @@ The designer, verbatim: "full game require: save slots pls add to todo" So the r
 
 ## FT-061 — Build and the building plots, redesigned to engage
 
-**Status:** open, in v5, later (D-1103 point 798) · **Reported:** 2026-12-01
+**Status:** proposed in E-0423 (three layouts with mock screens, https://claude.ai/artifact/M6Br9aqxhJZnoJAeioXVhx; A, the Compound, recommended), awaiting the designer's pick (D-1103 points 798-800) · **Reported:** 2026-12-01
 
 The designer, verbatim: "build and building plot needs to be redesigned later to make them more engaging, pls add todo in v5." So, in v5 and after the build menu's tree (point 797), the act of building and the Base's building plots (picking a plot, placing, moving, what a plot shows) get a redesign to make them more engaging (ui-language.md: gamified, juicy feedback, one screen).
 

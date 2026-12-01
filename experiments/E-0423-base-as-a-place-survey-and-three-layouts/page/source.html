@@ -1,0 +1,369 @@
+<title>Base Layout Proposals</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* VOICE everyday-work: a design proposal for the designer, three options with mock screens
+   IDEA the game's own parchment-and-wood look; each option drawn as a real screen of the base
+   PICTURE three mock base screens built from the game's real building art and merc faces
+   COLOUR parchment ground, dark wood ink, grass and stone in the mocks, gold accent like the game's buttons
+   TYPE Cinzel (the game's headings) + Source Sans 3
+   LAYOUT finding + recommended mock first; then each option: mock left, what it needs right; games table last */
+:root{color-scheme:light dark;--bg:light-dark(#f3ece0,#16130f);--panel:light-dark(#fbf7ef,#201b16);--ink:light-dark(#2a2118,#efe6d6);--mut:light-dark(#6e604f,#a99a85);--rule:light-dark(#dccfb9,#3a3128);--gold:light-dark(#9a6b00,#e8b64a);--good:light-dark(#2f6b2a,#7fc96f);--bad:light-dark(#9b2c1f,#ff8f7a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Cinzel,Georgia,serif;letter-spacing:-.01em;line-height:1.08;margin:0 0 10px;text-wrap:balance}
+h1{font-size:clamp(30px,4vw,46px)}
+h2{font-size:clamp(23px,2.6vw,30px)}
+h3{font-size:18px;margin:16px 0 6px}
+p{margin:0 0 12px;max-width:72ch}
+.lede{font-size:18px}
+.mut{color:var(--mut)}
+.small{font-size:14px}
+.top{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,3vw,40px);align-items:start}
+.opt{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:clamp(18px,2.6vw,36px);align-items:start}
+.mock{background:#1b1712;border-radius:12px;padding:8px;box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.mock svg{display:block;width:100%;height:auto;border-radius:8px}
+.cap{font-size:13px;color:var(--mut);margin-top:6px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:14px 16px}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;border:1px solid currentColor;margin-bottom:8px}
+.tag.rec{color:var(--good)}
+.tag.alt{color:var(--gold)}
+.tag.no{color:var(--bad)}
+dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:6px 12px;margin:8px 0 0;font-size:15px}
+dt{font-weight:700;color:var(--mut)}
+dd{margin:0}
+ul.tight{margin:6px 0 10px;padding-left:20px}
+ul.tight li{margin:3px 0}
+.bar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.bar .card b{display:block;font-family:Cinzel,Georgia,serif;font-size:16px;margin-bottom:4px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:700}
+a{color:var(--gold)}
+.alt-band{background:var(--panel)}
+.alt-band .card{background:var(--bg)}
+.q{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.top,.opt{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:repeat(2,minmax(0,1fr))}.q{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr)}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:2px 0}}
+</style>
+
+<section class="band"><div class="wrap top">
+  <div>
+    <h1>Make the Base a place: put the buildings on a map</h1>
+    <p class="lede">The Base reads as a list because of how it is laid out, not because of its art. Every game in the survey whose base feels like home puts its buildings in one shared scene, at spots that stay put, with its people in it and its history piling up. Our building art is already top-down rooms, the RimWorld view, so a compound map can use every picture we have.</p>
+    <div class="card">
+      <span class="tag rec">Recommended: A, the Compound</span>
+      <p style="margin:0">One top-down map of the base site for each biome, with mountains, river and forest that never move. Buildings sit in lots inside a palisade, and fields and the mine sit outside it. Mercs show at the building they work in, and the dead lie in a graveyard. No new rule: a lot still changes no number.</p>
+    </div>
+  </div>
+  <div>
+    <div class="mock"><svg id="m1" viewBox="0 0 800 560" role="img" aria-label="Mock: the Compound, a top-down base map"></svg></div>
+    <p class="cap">Mock A at mid-game, on a hills base, with the game's real building art and merc faces. Faces are the mercs at work and the gold ring marks an upgrade ready. The dashed lots are empty, and the dark lots past the river need the land cleared first.</p>
+  </div>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>The bar: one look, and it is your base</h2>
+  <p>What makes a RimWorld base recognisable, and what of it survives a one-screen 2D view with painted building art (from the survey, section 2):</p>
+  <div class="bar">
+    <div class="card"><b>Where things stand</b><p class="small" style="margin:0">Free building is lost, but which building sits on which spot survives: "my forge is by the river". This needs lots that are different places, not tiles in a row.</p></div>
+    <div class="card"><b>A wall around home</b><p class="small" style="margin:0">A palisade that becomes stone, then a gatehouse, as the base grows. The boundary gives home its shape, as in Kingdom and Frostpunk.</p></div>
+    <div class="card"><b>My people in it</b><p class="small" style="margin:0">Mercs and thralls drawn where they work, the idle ones at the fire. The survey rates this the biggest lever (the XCOM ant farm, Fallout Shelter), and we already have the assignments and the faces.</p></div>
+    <div class="card"><b>What happened here</b><p class="small" style="margin:0">Graves of fallen mercs, boss trophies over the gate, scorch marks after a raid. This is what makes two bases differ, and it only shows events the game already logs.</p></div>
+    <div class="card"><b>It grows</b><p class="small" style="margin:0">Tier art read in place (FT-055: wood, brick, stone), dark lots at the edge that open, smoke from staffed chimneys.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>A. The Compound: a top-down site map per biome</h2>
+  <div class="opt">
+    <div>
+      <div class="mock"><svg id="m1b" viewBox="0 0 800 560" role="img" aria-label="Mock A again, an early game"></svg></div>
+      <p class="cap">The same site in week 3: a small palisade, five buildings, most lots still empty, the far bank dark. The mountains and the river are where they were.</p>
+    </div>
+    <div class="card">
+      <span class="tag rec">Recommended</span>
+      <dl>
+        <dt>Looks like</dt><dd>The RimWorld view: room art with the roof off on a grass map, joined by dirt paths. Each biome has its own hand-drawn site, and the land itself never moves.</dd>
+        <dt>Lots</dt><dd>About 30 fixed lots. <b>Inner</b> lots sit inside the wall. <b>Field</b> lots sit outside it, by the land (the farm on flat ground, the mine at the mountain foot, the lodge at the forest). A few <b>far</b> lots are dark until cleared. Drag and drop to move, as today.</dd>
+        <dt>Life</dt><dd>Each worker's face pinned on their building, the idle ones round the fire, smoke from staffed chimneys, the week's event marker on its building.</dd>
+        <dt>History</dt><dd>A grave with a name for each fallen merc, by the Pyre. Beaten bosses' trophies on the gate. The wall's tier follows the building count.</dd>
+        <dt>Land</dt><dd>The far lots start blocked by rocks, forest or ruins and are shown from the start. A click with one price clears one, so the map grows (unlock by clicking). Survey players disliked lots that appear only when needed (Thronefall), so these never do.</dd>
+        <dt>Rules</dt><dd>None needed. One optional rule: field lots take only gatherers, a placement rule with no number.</dd>
+        <dt>Art</dt><dd>Every building picture we have. One painted ground per biome (about 8 images on the Batch API, under $0.50), or drawn in code at first.</dd>
+        <dt>Work</dt><dd>Engine: a lot list per biome, so plots get places. GUI: the map view replaces the tile grid, and the tile's badges move onto the lot.</dd>
+      </dl>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>B. The Hamlet: one painted scene with fixed sockets</h2>
+  <div class="opt">
+    <div>
+      <div class="mock"><svg id="m2" viewBox="0 0 800 560" role="img" aria-label="Mock B: a painted hamlet scene with building sockets"></svg></div>
+      <p class="cap">Mock B, drawn as placeholder shapes. The real thing needs new outside art for every building and tier: wood, brick, then stone.</p>
+    </div>
+    <div class="card">
+      <span class="tag alt">The most charm, the most art</span>
+      <dl>
+        <dt>Looks like</dt><dd>Heroes 3's town screen or Darkest Dungeon's hamlet: a side-on painted scene with depth, each building drawn outside at its tier.</dd>
+        <dt>Lots</dt><dd>Fixed sockets in three depth rows. Big buildings in front, small ones behind.</dd>
+        <dt>Life</dt><dd>Small figures at doors, lit windows, smoke, and the same history layer.</dd>
+        <dt>Rules</dt><dd>None.</dd>
+        <dt>Art</dt><dd>New outside art for about 50 buildings × 4 tiers (about 200 images) plus a backdrop per biome. Several art-direction rounds, about $2 to $4 on Batch. The room art we have would only show inside each building's own screen.</dd>
+        <dt>Risk</dt><dd>Our art is top-down: a second style to keep consistent. With 30 buildings, depth sorting gets crowded.</dd>
+      </dl>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>C. The Camp Ring: the build tree as the base</h2>
+  <div class="opt">
+    <div>
+      <div class="mock"><svg id="m3" viewBox="0 0 800 560" role="img" aria-label="Mock C: a radial camp with quarters"></svg></div>
+      <p class="cap">Mock C: the fire and hall at the centre, quarters named for what they do, the same sectors as the new build menu tree (point 797).</p>
+    </div>
+    <div class="card">
+      <span class="tag alt">Tidy and cheap; less of a place</span>
+      <dl>
+        <dt>Looks like</dt><dd>Frostpunk's circle or a Wartales camp: rings round the fire, each quarter one specialisation (Morale, Goods, Thralls, Prestige, Quests), fields on the outer ring.</dd>
+        <dt>Lots</dt><dd>Each building goes to its own quarter automatically. You only pick its spot within the quarter.</dd>
+        <dt>Life</dt><dd>As A: faces, smoke, the history layer at the edge.</dd>
+        <dt>Rules</dt><dd>None.</dd>
+        <dt>Art</dt><dd>Only what we have.</dd>
+        <dt>Risk</dt><dd>Every base comes out the same shape, so "this is my base" leans on residents and history alone. It reads as a diagram more than a place.</dd>
+      </dl>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>Kept for any of the three</h2>
+  <div class="opt" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">
+    <div>
+      <h3>Shown, from what the game already knows</h3>
+      <ul class="tight">
+        <li><b>Residents:</b> the worker's face on the building, an idle merc at the fire, thralls in the yard.</li>
+        <li><b>Tiers in place:</b> FT-055's wood, brick and stone tiers, read on the map.</li>
+        <li><b>History:</b> graves, boss trophies, raid scorch that fades when repaired, the company banner.</li>
+        <li><b>The week:</b> the season's tint (snow in winter), an event's marker on its building, smoke from staffed chimneys.</li>
+        <li><b>The build moment:</b> D-1190's scaffold and hammer, now on a lot of the map.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Left out, on the survey's evidence</h3>
+      <ul class="tight">
+        <li><b>Adjacency bonuses</b> (Civ VI, Islanders): a puzzle, not recognition. Players trade looks for points and rearrange as a chore.</li>
+        <li><b>Decor scoring</b> (Two Point, RimWorld beauty): the most-cited tedium.</li>
+        <li><b>A walkable hub</b> (Fire Emblem's monastery): a place should never cost walking time.</li>
+        <li><b>A cross-section keep</b> (XCOM, Fallout Shelter): strong, but it needs side-view room art, and ours is top-down.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>For you to pick</h2>
+  <div class="q">
+    <div class="card"><b>Which base?</b><p class="mut small" style="margin:6px 0 0">A (my pick), B or C. Or A with C's quarters, the inner lots grouped by specialisation.</p></div>
+    <div class="card"><b>Field lots for gatherers only?</b><p class="mut small" style="margin:6px 0 0">My pick: yes. The farm and the mine outside the wall make the map read right, at the cost of one placement rule and no number.</p></div>
+    <div class="card"><b>Land: fixed per biome, or dealt per game?</b><p class="mut small" style="margin:6px 0 0">My pick: one hand-drawn site per biome to start. A dealt site (the river and the mountains moved) can come later.</p></div>
+  </div>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>The games looked at</h2>
+  <div class="scroll"><table class="stack" id="games"></table></div>
+  <p class="mut small" style="margin-top:8px">From a survey agent's web research. Where it went from memory rather than a source, the line says so.</p>
+</div></section>
+
+<script>
+{
+const IMG = __IMG__, FACE = __FACE__;
+const NS = 'http://www.w3.org/2000/svg';
+let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const defs = id => `<defs>
+  <clipPath id="${id}r"><rect width="64" height="64" rx="8"/></clipPath>
+  <clipPath id="${id}c"><circle r="11"/></clipPath>
+  <linearGradient id="${id}mt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a958c"/><stop offset="1" stop-color="#5d5952"/></linearGradient>
+  <linearGradient id="${id}wa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aa6c9"/><stop offset="1" stop-color="#3d7ea3"/></linearGradient>
+  <filter id="${id}sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity=".45"/></filter>
+</defs>`;
+// a lot with a building's art (top-down room), its faces and badges
+function lot(id, x, y, k, o = {}) {
+  const s = o.s || 64, sc = s / 64;
+  let g = `<g transform="translate(${x},${y}) scale(${sc})" filter="url(#${id}sh)">`;
+  g += `<rect x="-3" y="-3" width="70" height="70" rx="10" fill="#4a3a28"/>`;
+  g += `<image href="${IMG[k]}" width="64" height="64" clip-path="url(#${id}r)" preserveAspectRatio="xMidYMid slice"/>`;
+  if (o.up) g += `<rect x="-3" y="-3" width="70" height="70" rx="10" fill="none" stroke="#f2c230" stroke-width="3"/>`;
+  g += `</g>`;
+  (o.faces || []).forEach((f, i) => { const fx = x + s - 8 - i * 17, fy = y + s - 6; g += `<g transform="translate(${fx},${fy})"><circle r="12.5" fill="#f3ece0"/><image href="${FACE[f]}" x="-11" y="-11" width="22" height="22" clip-path="url(#${id}c)"/></g>`; });
+  if (o.smoke) for (let i = 0; i < 3; i++) g += `<circle cx="${x + 12 + i * 6}" cy="${y - 6 - i * 9}" r="${4 + i * 2}" fill="#e8e4dc" opacity="${.55 - i * .15}"/>`;
+  if (o.label) g += `<text x="${x + s / 2}" y="${y + s + 13}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff8e8" paint-order="stroke" stroke="#2a2118" stroke-width="3">${esc(o.label)}</text>`;
+  return g;
+}
+const empty = (x, y, s = 64) => `<rect x="${x}" y="${y}" width="${s}" height="${s}" rx="9" fill="rgba(255,255,255,.08)" stroke="#f3ece0" stroke-opacity=".7" stroke-dasharray="5 4" stroke-width="2"/><text x="${x + s / 2}" y="${y + s / 2 + 8}" text-anchor="middle" font-size="24" fill="#f3ece0" opacity=".8">+</text>`;
+const dark = (x, y, s = 64) => `<rect x="${x}" y="${y}" width="${s}" height="${s}" rx="9" fill="rgba(10,12,8,.55)" stroke="#000" stroke-opacity=".4"/><text x="${x + s / 2}" y="${y + s / 2 + 5}" text-anchor="middle" font-size="16">🪓</text>`;
+const tree = (x, y, r) => `<circle cx="${x + 2}" cy="${y + 3}" r="${r}" fill="#1f3a1c" opacity=".5"/><circle cx="${x}" cy="${y}" r="${r}" fill="#2f5a2a"/><circle cx="${x - r * .3}" cy="${y - r * .3}" r="${r * .55}" fill="#3f7136"/>`;
+const label = (x, y, t, o = {}) => `<text x="${x}" y="${y}" text-anchor="${o.a || 'middle'}" font-size="${o.s || 12}" font-weight="700" fill="${o.c || '#fff8e8'}" paint-order="stroke" stroke="#1b1712" stroke-width="3.5" font-family="Cinzel,Georgia,serif">${esc(t)}</text>`;
+function terrain(id, o) {
+  let g = `<rect width="800" height="560" fill="${o.winter ? '#cfd6d8' : '#6e8f48'}"/>`;
+  seed = 11; for (let i = 0; i < 380; i++) g += `<circle cx="${rnd() * 800}" cy="${rnd() * 560}" r="${1 + rnd() * 2.5}" fill="${o.winter ? '#e9eef0' : (rnd() > .5 ? '#7d9e55' : '#5f7f3e')}" opacity=".7"/>`;
+  // mountains along the top left: impassable
+  const peaks = [[-20, 150, 70], [40, 120, 80], [110, 95, 70], [175, 80, 75], [240, 70, 60], [300, 60, 55], [355, 55, 45], [5, 200, 60], [70, 175, 50]];
+  peaks.forEach(([x, y, w]) => { g += `<polygon points="${x - w},${y + w * .9} ${x},${y - w * .55} ${x + w},${y + w * .9}" fill="url(#${id}mt)" stroke="#3c3934" stroke-width="2"/><polygon points="${x},${y - w * .55} ${x - w * .28},${y - w * .1} ${x - w * .05},${y - w * .18} ${x + w * .25},${y - w * .08}" fill="#f4f2ee"/>`; });
+  g += `<rect x="0" y="0" width="800" height="18" fill="#5d5952"/>`;
+  // the river down the right
+  g += `<path d="M640,0 C610,90 700,150 660,240 C620,330 700,400 650,560 L720,560 C770,400 690,330 730,240 C770,150 680,90 710,0 Z" fill="url(#${id}wa)" stroke="#2f6688" stroke-width="2"/>`;
+  // forest bottom left
+  seed = 23; for (let i = 0; i < 38; i++) { const x = rnd() * 170, y = 390 + rnd() * 170; g += tree(x, y, 10 + rnd() * 9); }
+  // road from the gate down and the bridge
+  g += `<path d="M400,470 C400,510 420,540 430,560" stroke="#a98a5c" stroke-width="16" fill="none" stroke-linecap="round"/>`;
+  return g;
+}
+function wall(x, y, w, h, kind) {
+  const col = kind === 'stone' ? '#8a8379' : '#6b4a2b', dash = kind === 'stone' ? '' : 'stroke-dasharray="7 3"';
+  return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="18" fill="rgba(160,128,84,.25)" stroke="${col}" stroke-width="${kind === 'stone' ? 9 : 7}" ${dash}/>`;
+}
+function gate(x, y, trophies) {
+  let g = `<rect x="${x - 26}" y="${y - 12}" width="52" height="24" rx="4" fill="#5a3d22" stroke="#2b1d10" stroke-width="2"/>`;
+  if (trophies) { g += `<text x="${x - 14}" y="${y + 6}" font-size="15">💀</text><text x="${x + 2}" y="${y + 6}" font-size="15">🐉</text>`; }
+  return g;
+}
+function graves(x, y, n) {
+  let g = `<rect x="${x - 6}" y="${y - 6}" width="${n * 20 + 10}" height="34" rx="6" fill="rgba(60,52,40,.35)"/>`;
+  for (let i = 0; i < n; i++) g += `<g transform="translate(${x + i * 20 + 6},${y})"><rect x="-5" y="2" width="10" height="16" rx="5" fill="#cfc8bb" stroke="#5d5952"/><line x1="0" y1="6" x2="0" y2="13" stroke="#5d5952" stroke-width="1.5"/><line x1="-3" y1="8.5" x2="3" y2="8.5" stroke="#5d5952" stroke-width="1.5"/></g>`;
+  return g;
+}
+function fire(x, y, faces) {
+  let g = `<circle cx="${x}" cy="${y}" r="22" fill="#b79b6a" opacity=".6"/><circle cx="${x}" cy="${y}" r="9" fill="#ff9d2e"/><circle cx="${x}" cy="${y - 3}" r="5" fill="#ffe08a"/>`;
+  faces.forEach((f, i) => { const a = -1.2 + i * 1.6, fx = x + Math.cos(a) * 30, fy = y + Math.sin(a) * 26; g += `<g transform="translate(${fx},${fy})"><circle r="12.5" fill="#f3ece0"/><image href="${FACE[f]}" x="-11" y="-11" width="22" height="22" clip-path="url(#m1c)"/></g>`; });
+  return g;
+}
+const F = Object.keys(FACE);
+function compound(svg, id, late) {
+  let g = defs(id) + terrain(id, {});
+  if (late) {
+    g += wall(170, 150, 440, 318, 'stone');
+    g += gate(400, 468, true);
+    // inner lots: 5 x 3 around the yard
+    const inner = [['guildhall', 190, 170, { up: 1, faces: [F[0]], label: 'Guild Hall' }], ['warroom', 270, 170, { label: 'War Room' }], ['library', 350, 170, { faces: [F[2]] }], ['reliquary', 430, 170, {}], ['shrine', 510, 170, { faces: [F[5]] }],
+      ['dormitory', 190, 270, { label: 'Dormitory' }], ['messhall', 270, 270, { smoke: 1, faces: [F[4]] }], ['kitchen', 430, 270, { smoke: 1, up: 1, faces: [F[3]], label: 'Kitchen' }], ['commonroom', 510, 270, {}],
+      ['infirmary', 190, 370, {}], ['tavern', 270, 370, { smoke: 1 }], ['market', 430, 370, { faces: [F[1]], label: 'Market' }], ['prison', 510, 370, { label: 'Prison' }]];
+    inner.forEach(([k, x, y, o]) => g += lot(id, x, y, k, o));
+    g += fire(382, 302, [F[6], F[2]].slice(0, 2));
+    g += label(382, 352, 'the yard', { s: 11 });
+    // field lots outside the wall
+    g += lot(id, 32, 250, 'mine', { label: 'Mine', faces: [F[6]] });
+    g += lot(id, 32, 330, 'hunterslodge', { label: "Hunter's Lodge" });
+    g += lot(id, 196, 486, 'farm', { s: 60, label: 'Farm', faces: [F[4]] }) + lot(id, 270, 486, 'pasture', { s: 60 });
+    g += lot(id, 528, 480, 'workyard', { s: 60, label: 'Work Yard' }) + lot(id, 595, 480, 'smithy', { s: 60 });
+    g += empty(96, 250) + empty(330, 486, 60);
+    // the far bank: dark lots, and the bridge
+    g += dark(728, 120) + dark(728, 260) + dark(722, 400);
+    g += `<rect x="606" y="316" width="132" height="20" rx="3" fill="#8b6a42" stroke="#4a3520" stroke-width="2"/>`;
+    g += graves(606, 196, 3) + label(640, 186, 'the fallen', { s: 10.5 });
+    g += label(110, 40, 'the Teeth: impassable', { s: 13, c: '#ffffff' });
+    g += label(745, 96, 'far bank', { s: 10.5 });
+  } else {
+    g += wall(250, 220, 280, 230, 'wood');
+    g += gate(390, 450, false);
+    g += lot(id, 270, 240, 'dormitory', { label: 'Dormitory', faces: [F[0]] }) + lot(id, 350, 240, 'messhall', { smoke: 1 }) + lot(id, 430, 240, 'kitchen', { smoke: 1, faces: [F[4]] });
+    g += fire(390, 380, [F[2], F[6]]);
+    g += empty(270, 330) + empty(450, 330);
+    g += lot(id, 196, 486, 'farm', { s: 60, label: 'Farm', faces: [F[3]] }) + empty(270, 486, 60);
+    g += lot(id, 32, 250, 'mine', { label: 'Mine' }) + empty(32, 330);
+    g += dark(728, 120) + dark(728, 260) + dark(722, 400);
+    g += label(110, 40, 'the Teeth: impassable', { s: 13 });
+    g += label(390, 210, 'week 3', { s: 12 });
+  }
+  svg.innerHTML = g;
+}
+compound(document.getElementById('m1'), 'm1', true);
+compound(document.getElementById('m1b'), 'm1b', false);
+
+// B: a side-on hamlet, placeholder shapes, tiers by colour
+function hamlet(svg) {
+  const id = 'm2';
+  let g = defs(id) + `<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1c98a"/><stop offset="1" stop-color="#f7e6c4"/></linearGradient><rect width="800" height="560" fill="url(#sky)"/>`;
+  g += `<path d="M0,250 L90,150 L170,215 L260,120 L360,210 L450,140 L560,220 L650,130 L800,230 L800,330 L0,330 Z" fill="#8f8a9c" opacity=".8"/>`;
+  g += `<path d="M0,300 C200,260 400,290 800,270 L800,560 L0,560 Z" fill="#7d9a52"/><path d="M0,390 C220,360 520,380 800,360 L800,560 L0,560 Z" fill="#6f8c45"/>`;
+  const TIER = { wood: ['#8a5a32', '#5e3b1e'], brick: ['#a3503a', '#6b2f22'], stone: ['#9d978c', '#5f5a52'] };
+  const house = (x, y, w, t, name, o = {}) => {
+    const [a, b] = TIER[t], h = w * .62;
+    let s = `<g filter="url(#${id}sh)"><rect x="${x}" y="${y - h}" width="${w}" height="${h}" fill="${a}" stroke="#2b1d10" stroke-width="2"/><polygon points="${x - 8},${y - h} ${x + w / 2},${y - h - w * .45} ${x + w + 8},${y - h}" fill="${b}" stroke="#2b1d10" stroke-width="2"/>`;
+    s += `<rect x="${x + w * .4}" y="${y - h * .55}" width="${w * .2}" height="${h * .55}" fill="#3b2614"/>`;
+    if (o.lit) s += `<rect x="${x + w * .12}" y="${y - h * .75}" width="${w * .16}" height="${w * .14}" fill="#ffd27a"/><rect x="${x + w * .72}" y="${y - h * .75}" width="${w * .16}" height="${w * .14}" fill="#ffd27a"/>`;
+    if (o.smoke) for (let i = 0; i < 3; i++) s += `<circle cx="${x + w * .78 + i * 5}" cy="${y - h - w * .3 - i * 12}" r="${5 + i * 3}" fill="#efe9df" opacity="${.6 - i * .15}"/>`;
+    s += `</g>` + label(x + w / 2, y + 16, name, { s: 11 });
+    return s;
+  };
+  // back row (small), mid row, front row (big)
+  g += house(70, 262, 60, 'wood', 'Library') + house(190, 258, 58, 'brick', 'Shrine', { lit: 1 }) + house(560, 258, 60, 'wood', 'Reliquary') + house(670, 262, 58, 'stone', 'War Room');
+  g += house(40, 400, 92, 'brick', 'Dormitory', { lit: 1 }) + house(160, 405, 88, 'stone', 'Guild Hall', { lit: 1 }) + house(520, 405, 90, 'brick', 'Kitchen', { smoke: 1, lit: 1 }) + house(640, 400, 96, 'wood', 'Market');
+  g += house(110, 520, 120, 'brick', 'Mess Hall', { smoke: 1, lit: 1 }) + house(560, 525, 124, 'wood', 'Prison');
+  // empty sockets: signposts
+  const sign = (x, y) => `<rect x="${x - 2}" y="${y - 30}" width="4" height="30" fill="#5e3b1e"/><rect x="${x - 18}" y="${y - 40}" width="36" height="16" rx="3" fill="#c9a56a" stroke="#5e3b1e"/><text x="${x}" y="${y - 28}" text-anchor="middle" font-size="12" font-weight="700" fill="#3b2614">+</text>`;
+  g += sign(320, 262) + sign(470, 262) + sign(330, 520);
+  // the yard: fire and figures
+  g += `<ellipse cx="400" cy="430" rx="70" ry="22" fill="#b79b6a" opacity=".55"/><circle cx="400" cy="425" r="9" fill="#ff9d2e"/><circle cx="400" cy="421" r="5" fill="#ffe08a"/>`;
+  [[360, 428], [440, 430], [385, 445]].forEach(([x, y], i) => { g += `<g transform="translate(${x},${y - 14})"><circle r="12.5" fill="#f3ece0"/><image href="${FACE[F[i]]}" x="-11" y="-11" width="22" height="22" clip-path="url(#${id}c)"/></g>`; });
+  g += label(400, 60, 'placeholder shapes: the real scene needs new outside art', { s: 13 });
+  svg.innerHTML = g;
+}
+hamlet(document.getElementById('m2'));
+
+// C: the camp ring with quarters
+function ring(svg) {
+  const id = 'm3', cx = 400, cy = 285;
+  let g = defs(id) + `<rect width="800" height="560" fill="#6e8f48"/>`;
+  seed = 31; for (let i = 0; i < 300; i++) g += `<circle cx="${rnd() * 800}" cy="${rnd() * 560}" r="${1 + rnd() * 2.5}" fill="${rnd() > .5 ? '#7d9e55' : '#5f7f3e'}" opacity=".7"/>`;
+  g += `<circle cx="${cx}" cy="${cy}" r="250" fill="rgba(160,128,84,.18)"/><circle cx="${cx}" cy="${cy}" r="205" fill="none" stroke="#6b4a2b" stroke-width="7" stroke-dasharray="7 3"/>`;
+  const Q = [['Morale', '#e8b64a', -150, ['dormitory', 'messhall', 'tavern', 'commonroom']], ['Prestige', '#b48cff', -78, ['guildhall', 'library', 'warroom']], ['Thralls', '#e06b5c', -6, ['prison', 'captiveyard']], ['Goods', '#7fc96f', 66, ['kitchen', 'workshop', 'smithy', 'tailor']], ['Quests', '#6fb7e8', 138, ['reliquary', 'shrine', 'infirmary']]];
+  Q.forEach(([n, col, a0, bs]) => {
+    const a1 = a0 + 72, r0 = 52, r1 = 204, p = (r, a) => [cx + r * Math.cos(a * Math.PI / 180), cy + r * Math.sin(a * Math.PI / 180)];
+    const [x0, y0] = p(r0, a0), [x1, y1] = p(r1, a0), [x2, y2] = p(r1, a1), [x3, y3] = p(r0, a1);
+    g += `<path d="M${x0},${y0} L${x1},${y1} A${r1},${r1} 0 0 1 ${x2},${y2} L${x3},${y3} A${r0},${r0} 0 0 0 ${x0},${y0} Z" fill="${col}" opacity=".16" stroke="${col}" stroke-opacity=".6"/>`;
+    const inner = Math.ceil(bs.length / 2);
+    bs.forEach((k, i) => { const ring = i < inner ? 0 : 1, m = ring ? bs.length - inner : inner, j = ring ? i - inner : i, a = a0 + 72 * (j + .5) / m, r = ring ? 168 : 108; const [x, y] = p(r, a); g += lot(id, x - 25, y - 25, k, { s: 50, faces: i === 0 ? [F[Math.abs(a0) % F.length]] : [], smoke: k === 'kitchen' || k === 'messhall' }); });
+    const [lx, ly] = p(232, a0 + 36); g += label(lx, ly, n, { s: 15, c: col });
+  });
+  g += `<circle cx="${cx}" cy="${cy}" r="30" fill="#b79b6a"/><circle cx="${cx}" cy="${cy}" r="10" fill="#ff9d2e"/><circle cx="${cx}" cy="${cy - 3}" r="5" fill="#ffe08a"/>`;
+  [['farm', 40, 40], ['pasture', 40, 470], ['mine', 700, 40], ['hunterslodge', 700, 470]].forEach(([k, x, y]) => g += lot(id, x, y, k, { s: 56 }));
+  g += label(70, 120, 'fields', { s: 11 }) + label(730, 120, 'fields', { s: 11 });
+  svg.innerHTML = g;
+}
+ring(document.getElementById('m3'));
+
+const G = [
+  ['Darkest Dungeon 1', 'One painted hamlet, buildings as hotspots that brighten as upgraded; heroes sit in the tavern and abbey', 'Scene + sockets', 'https://darkestdungeon.wiki.gg/wiki/Districts'],
+  ['Heroes of Might and Magic III', 'Each building appears at its own drawn spot on the town screen; about 30 on one screen', 'Scene + sockets', 'https://issuu.com/ngutri.com/docs/heroes3_manual/s/13274881'],
+  ['Thronefall', '"Predefined buildings on predefined slots"; more plots as the castle grows', 'Fixed sites on a map', 'https://gamedeveloper.com/design/mastering-minimalism-and-layering-complexity-with-strategy-game-thronefall'],
+  ['Kingdom Two Crowns', 'Fixed build spots; builders walk out; players grow "a natural attachment to their Kingdom"', 'Growing camp', 'https://gamedeveloper.com/design/-i-kingdom-two-crowns-i-and-the-practical-intersection-of-pixel-art-and-roguelike-design'],
+  ['XCOM (2012), XCOM 2', 'The "ant farm": staff seen going about their day in a cross-section', 'Visible residents', 'https://gameinformer.com/b/features/archive/2012/02/03/interactive-ant-farm-exploring-xcom-s-hq.aspx'],
+  ['Fallout Shelter', 'Every dweller visible at work; praised for charm, faulted for busywork', 'Visible residents', 'https://gamesbeat.com/fallout-shelter-makes-living-in-a-postapocalyptic-bunker-adorable-and-totally-free/'],
+  ['RimWorld', 'Recognition from layout, colonists and history (graves, trophies), not the room score', 'The bar', 'https://rimworldwiki.com/wiki/Impressiveness'],
+  ['Cult of the Lamb', '"Seeing my cult base grow into a hub of activity"; the cleaning chore is the top complaint', 'Residents, decor', 'https://www.nme.com/reviews/cult-of-the-lamb-review-3287112'],
+  ['Frostpunk 1 and 2', 'A radial city round the generator reads as home; FP2\'s hex districts lost the layout joy', 'Ring', 'https://news.xbox.com/en-us/2019/09/20/frostpunk-console-edition-radial-driven-design-of-gameplay-and-controls/'],
+  ['Pillars of Eternity: Caed Nua', 'Upgrades in a menu; "still kind of feels like a ruin"', 'Warning case', 'https://forums.obsidian.net/topic/83406-how-to-dramatically-improve-the-stronghold-with-simple-things'],
+  ['Iratus', 'Run base with staffed buildings, our closest match in rules; look "serviceable, not astonishing"', 'Scene + sockets', 'https://rpgwatch.com/games/iratus--lord-of-the-dead-1454/articles/iratus--lord-of-the-dead-review-502.html'],
+  ['Moonlighter', 'The town "grew organically as more NPCs arrived"', 'Growth', 'https://rpgsite.net/review/7210-moonlighter-review'],
+  ['Book of Hours', 'A map of dark rooms filled in as unlocked', 'Reveal', 'https://aiptcomics.com/2023/08/25/book-of-hours-satisfying-frustration'],
+  ['Wartales', 'Structures round a campfire with companions at stations', 'Camp', 'https://www.gameskinny.com/tips/wartales-camp-structure-guide/'],
+  ['Suikoden', 'The castle levels by recruits; facilities appear as characters join', 'People become places', 'https://gensopedia.org/w/Recruitment_guide_(Suikoden)'],
+  ['Against the Storm', 'Hearth radius makes a hub that levels up', 'Radius', 'https://eremitegames.com/hubs-system/'],
+  ['Islanders, Civ VI', 'Adjacency scoring: a puzzle; players trade looks for points', 'Left out', 'https://en.wikipedia.org/wiki/Islanders_(video_game)'],
+  ['Two Point, Songs of Syx, ONI', 'Room and decor rules: much cost, little recognition; decor tedium', 'Left out', 'https://steamcommunity.com/app/535930/discussions/0/2590022385668034960'],
+  ['Fire Emblem: Three Houses', 'A walkable hub; walking became tedious', 'Left out', 'https://rawg.io/reviews/920422'],
+];
+document.getElementById('games').innerHTML = '<thead><tr><th>Game</th><th>What it does</th><th>Kind</th></tr></thead><tbody>' + G.map(r => `<tr><td><a href="${esc(r[3])}" target="_blank" rel="noopener"><b>${esc(r[0])}</b></a></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('') + '</tbody>';
+}
+</script>
