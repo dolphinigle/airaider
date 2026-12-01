@@ -1,0 +1,174 @@
+<title>Jobs Board v2</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* VOICE work tool inside a game: the screen a player lives in
+   IDEA a foreman's board: the company on the left, the hold's rooms as job cards with their numbers, the selected room's ledger on the right, the week's totals underneath
+   PICTURE one 1280x800 game screen, interactive (pick a merc to light their fit on every card; pick a card for its ledger)
+   COLOUR the game's dark wood chrome; area colours on cards; green fit, gold best, red short
+   TYPE Cinzel + Source Sans 3
+   LAYOUT the screen first, full width; then what each part answers; then the questions it settles */
+:root{color-scheme:light dark;--bg:light-dark(#f3ece0,#16130f);--panel:light-dark(#fbf7ef,#201b16);--ink:light-dark(#2a2118,#efe6d6);--mut:light-dark(#6e604f,#a99a85);--rule:light-dark(#dccfb9,#3a3128)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1300px;margin:0 auto}
+h1,h2{font-family:Cinzel,Georgia,serif;letter-spacing:-.01em;line-height:1.08;margin:0 0 10px;text-wrap:balance}
+h1{font-size:clamp(26px,3.4vw,40px)}
+h2{font-size:clamp(21px,2.4vw,27px)}
+p{margin:0 0 12px;max-width:80ch}
+.mut{color:var(--mut)}
+.screen{background:#120f0c;border-radius:12px;padding:6px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.screen svg{display:block;width:100%;height:auto;border-radius:8px}
+.hint{font-size:14px;color:var(--mut);margin-top:6px}
+.parts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:12px 14px}
+.card b.q{display:block;font-family:Cinzel,Georgia,serif;font-size:15px;margin-bottom:4px}
+.card p,.card li{font-size:14.5px}
+.card ul{margin:4px 0 0;padding-left:18px}
+.alt-band{background:var(--panel)}.alt-band .card{background:var(--bg)}
+@media(max-width:1000px){.parts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.parts{grid-template-columns:minmax(0,1fr)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.pulse{animation:pulse 1.4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none}}
+</style>
+
+<section class="band"><div class="wrap">
+  <h1>The jobs board, v2: the numbers a foreman lives by</h1>
+  <p>Built as the screen a player keeps open most: the whole company on the left, every room as a job card with its work points, tier, goods and who works it, the picked room's ledger on the right, and the week's totals underneath. Pick a merc on the left (Riyuu is picked) to light the level they would work at on every card; pick a card to open its ledger.</p>
+  <div class="screen"><svg id="scr" viewBox="0 0 1280 800" role="img" aria-label="The jobs board"></svg></div>
+  <p class="hint">Numbers are made up but in the game's own units (WP = base × effectiveness, D-0492). Room pictures are the trial's throwaway art and today's placeholders.</p>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>What each part answers</h2>
+  <div class="parts">
+    <div class="card"><b class="q">The company (left)</b><ul><li>Who is free: the Idle filter and count.</li><li>Each merc's best skills with levels, so you know where they belong.</li><li>Morale, hurt or away, and ⤒ when they level this week.</li><li>Likes and dislikes (♥ cooking, ✗ mining) as the fit they feel.</li><li>Their current job as an icon.</li></ul></div>
+    <div class="card"><b class="q">A job card (centre)</b><ul><li>Tier (I-IV), the room, its area colour.</li><li>Work points this week against what the room can use (tiles), with last week's as a tick.</li><li>Effectiveness when it isn't 100%.</li><li>Goods made a week and the stock left in weeks.</li><li>Each worker's level in the room's skill and their fit pips; empty slots and their best candidate.</li><li>Alerts: a need unserved, an input short, upgrades ready.</li></ul></div>
+    <div class="card"><b class="q">The ledger (right)</b><ul><li>How the work adds up: each worker's part, tools, the tier, × effectiveness.</li><li>Each good: made, used, stock and what it waits on.</li><li>Who could work here, ranked, with the work they would add.</li><li>The next tier and its price.</li></ul></div>
+    <div class="card"><b class="q">The week (bottom)</b><ul><li>Each need: made against wanted (food, rest, fun...).</li><li>Work points by area, Prestige held, rooms below full effectiveness.</li><li>Goods about to run out.</li><li>The idle count, Fill bench and End week.</li></ul></div>
+  </div>
+</div></section>
+
+<script>
+{
+const IMG = __IMG__, FACE = __FACE__;
+const FK = Object.keys(FACE);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const T = (x, y, t, o = {}) => `<text x="${x}" y="${y}" text-anchor="${o.a || 'start'}" font-size="${o.s || 12}" font-weight="${o.w || 700}" fill="${o.c || '#efe6d6'}" ${o.f ? `font-family="${o.f}"` : ''}>${esc(t)}</text>`;
+const AREA = { m: '#e0a04a', f: '#7fb24a', i: '#c0703a', p: '#9a7be0', q: '#5aa0d8', t: '#d0605a' };
+const ROMAN = ['', 'I', 'II', 'III', 'IV'];
+const face = (f, x, y, r, ring = '#f3ece0') => `<g transform="translate(${x},${y})"><circle r="${r + 2}" fill="${ring}"/><clipPath id="f${Math.round(x)}${Math.round(y)}"><circle r="${r}"/></clipPath><image href="${FACE[f]}" x="${-r}" y="${-r}" width="${2 * r}" height="${2 * r}" clip-path="url(#f${Math.round(x)}${Math.round(y)})"/></g>`;
+const pips = (x, y, n) => [0, 1, 2].map(i => `<rect x="${x + i * 7}" y="${y}" width="5.5" height="5.5" rx="1" fill="${i < n ? '#7fc96f' : '#3a3128'}"/>`).join('');
+// the company
+const U = [
+  ['Riyuu', 0, 7, '⚒️4 ⛏️2 🍲1', .72, 'idle', '', 1],
+  ['Tavi', 1, 5, '📚3 🙏2', .55, '📚', '', 0],
+  ['Ithilaren', 2, 6, '🏹4 🌾2', .8, '🌾', '⤒', 0],
+  ['Sabinella', 3, 6, '🔥3 ⚖️2', .64, '⚖️', '', 0],
+  ['Yunqiao', 4, 5, '🍲4 ♥🍲', .9, '🍲', '', 0],
+  ['Sazros', 5, 8, '⛏️3 ⚒️2 ✗⛏️', .41, '⛏️', '', 0],
+  ['Qianyun', 6, 4, '🗡️3 🗺️2', .6, 'hurt', '🩹', 0],
+  ['Brann', 7, 7, '⚒️3 🔨2', .7, 'idle', '', 0],
+  ['Mirela', 8, 3, '🍲2 🧵2', .5, 'idle', 'NEW', 0],
+  ['Old Gust', 9, 6, '🌾3 🐄3', .66, '🐄', '', 0],
+  ['Kael', 10, 5, '🗺️3 ⚔️3', .58, '🗺️', '', 0],
+  ['Lysa', 11, 4, '🙏3 ⚕️2', .77, '⚕️', '', 0],
+  ['Dorn (thrall)', 12, 3, '⛏️2', .3, '⛓️', '', 0],
+  ['Pell (thrall)', 13, 2, '🧺1', .35, 'idle', '', 0],
+];
+// the rooms as cards: [art, name, area, tier, wp, cap, last, eff, goods, slots [[face idx, level, fit] | null], alerts, riyuuLevel]
+const R = [
+  [['library2-above-t2', 'Library', 'p', 2, 2.1, 3, 2.0, 1, '📚 +1 XP each', [[1, 3, 3], null], '', 0], ['views-guildhall-t3', 'Guild Hall', 'p', 3, 0, 0, 0, 1, '◆ +3 Prestige', [null, null], '▲1', 1], ['old-shrine', 'Shrine', 'f', 2, 1.8, 3, 1.8, 1, '🕯 4 candles · 6 wk', [[11, 2, 2]], '', 0], ['old-warroom', 'War Room', 'q', 2, 2.4, 3, 2.2, 1, '🗺 2 leads /wk', [[10, 3, 3], null], '', 0]],
+  [['views-dormitory-t2', 'Dormitory', 'm', 2, 0, 0, 0, 1, '🛏 7 / 8 beds', [], '', 0], ['views-kitchen-t2', 'Kitchen', 'f', 2, 4.6, 6, 4.1, 1.15, '🍲 14 /wk · 3 wk left', [[4, 4, 3], [8, 2, 2], null], '▲2', 1], ['tavern-above-t3', 'Tavern', 'm', 3, 1.2, 3, 1.5, .9, '🙂 Fun 6 / 8', [[3, 2, 1], null], '🔻', 0], ['old-farm', 'Farm', 'f', 2, 5.1, 8, 5.0, 1, '🌾 22 /wk · 5 wk', [[2, 2, 2], [9, 3, 3], null], '', 0]],
+  [['views-smithy-t3', 'Smithy', 'i', 3, 0, 6, 3.0, 1.1, '⚒ 0 /wk · tools 1 wk ⚠', [null, null], '❗', 4], ['mine-below-t2', 'Mine', 'i', 2, 2.8, 6, 2.6, 1, '⛏ 9 ore /wk', [[5, 3, 1], null, null], '', 2], ['prison2-below-t2', 'Prison', 't', 2, 0, 0, 0, 1, '⛓ 2 / 3 cells', [[12, 0, 0]], '❗', 0], ['old-workshop', 'Workshop', 'i', 2, 2.0, 4, 2.1, 1, '🪵 6 planks /wk', [[7, 2, 2], null], '', 2]],
+  [['old-reliquary', 'Reliquary', 'q', 1, 0.8, 2, 0.8, 1, '🏺 1 relic in 3 wk', [null], '', 0], ['old-pasture', 'Pasture', 'f', 1, 2.2, 4, 2.0, 1, '🥛 8 milk /wk', [[9, 3, 3]], '', 0], ['old-infirmary', 'Infirmary', 'm', 1, 1.6, 2, 1.6, 1, '⚕ heals 2', [[11, 2, 2]], '', 0], ['old-hunterslodge', "Hunter's Lodge", 'f', 1, 0, 3, 0, 1, '🦌 0 /wk', [null], '', 1]],
+];
+const FLOORS = ['Upper', 'Ground', 'Dug 1', 'Dug 2'];
+let pickU = 0, pickR = [2, 0];
+function screen() {
+  let g = `<rect width="1280" height="800" fill="#221c16"/>`;
+  // top bar
+  g += `<rect width="1280" height="52" fill="#2a2118"/><rect y="50" width="1280" height="3" fill="#c9a24a"/>` + T(18, 34, 'Jobs', { s: 24, f: 'Cinzel,serif' }) + T(100, 33, 'Week 31 · 14 shown of 22 mercs and 6 thralls', { s: 13, w: 600, c: '#a99a85' });
+  g += `<rect x="520" y="11" width="380" height="30" rx="15" fill="#3a2f25"/>` + T(536, 31, '⚠ This week: Qianyun hurt · Mirela new · Smithy empty', { s: 13, c: '#ffcf70' });
+  g += `<rect x="912" y="10" width="110" height="32" rx="8" fill="#3a2f25" stroke="#e8b64a"/>` + T(967, 31, '🏰 The hold', { a: 'middle', s: 13, c: '#ffe9a8' });
+  g += `<rect x="1032" y="9" width="236" height="34" rx="8" fill="#e8b64a" stroke="#7a5a10"/>` + T(1150, 32, 'End week ▸   3 idle', { a: 'middle', s: 15, c: '#2a2118' });
+  // left: the company
+  g += `<rect x="6" y="58" width="246" height="682" rx="8" fill="#2a2118" stroke="#4a4036"/>` + T(16, 80, 'The company', { s: 15, f: 'Cinzel,serif' });
+  ['All 28', 'Idle 3', 'Mercs', 'Thralls'].forEach((t, i) => g += `<rect x="${14 + i * 59}" y="88" width="55" height="22" rx="11" fill="${i === 1 ? '#e8b64a' : '#3a2f25'}" stroke="#5a4a38"/>` + T(41.5 + i * 59, 103, t, { a: 'middle', s: 11, c: i === 1 ? '#2a2118' : '#efe6d6' }));
+  U.forEach((u, i) => {
+    const y = 116 + i * 44.5, sel = i === pickU;
+    g += `<rect x="12" y="${y}" width="234" height="40" rx="7" fill="${sel ? '#4a3a22' : u[5] === 'idle' ? '#33291f' : '#2d251d'}" stroke="${sel ? '#ffd75a' : u[5] === 'idle' ? '#7fc96f' : '#3a3128'}" stroke-width="${sel ? 2 : 1}"/>`;
+    g += face(FK[u[1] % FK.length], 33, y + 20, 15, u[0].includes('thrall') ? '#d0605a' : '#f3ece0');
+    g += T(54, y + 16, u[0], { s: 12.5 }) + T(54, y + 32, u[3], { s: 11, w: 600, c: '#cfc3ae' });
+    g += `<rect x="168" y="${y + 8}" width="40" height="5" rx="2.5" fill="#1b1712"/><rect x="168" y="${y + 8}" width="${40 * u[4]}" height="5" rx="2.5" fill="${u[4] < .45 ? '#e06b5c' : '#7fc96f'}"/>` + T(168, y + 30, `Lv ${u[2]}`, { s: 11, c: '#a99a85' });
+    const st = u[5] === 'idle' ? 'idle' : u[5] === 'hurt' ? '🩹' : u[5];
+    g += `<rect x="212" y="${y + 9}" width="28" height="22" rx="6" fill="${u[5] === 'idle' ? '#2f4a22' : '#3a2f25'}"/>` + T(226, y + 24.5, st, { a: 'middle', s: st === 'idle' ? 10 : 12, c: u[5] === 'idle' ? '#bfe8b0' : '#efe6d6' });
+    if (u[6] === 'NEW') g += `<rect x="20" y="${y - 3}" width="28" height="12" rx="6" fill="#e8b64a"/>` + T(34, y + 6, 'NEW', { a: 'middle', s: 8.5, c: '#2a2118' });
+    if (u[6] === '⤒') g += T(150, y + 16, '⤒', { s: 13, c: '#e8b64a' });
+  });
+  // centre: the hold-twin cards
+  const CX = 262, CW = 184, CH = 164, GXs = 188, GYs = 170, CY = 60;
+  R.forEach((row, ri) => {
+    g += T(CX - 2, CY + ri * GYs + 12, '', { s: 1 });
+    row.forEach((c, ci) => {
+      const [art, name, area, tier, wp, cap, last, eff, goods, slots, alert, rl] = c, x = CX + ci * GXs, y = CY + ri * GYs, sel = pickR[0] === ri && pickR[1] === ci;
+      const lit = pickU === 0, can = rl > 0, best = lit && name === 'Smithy';
+      g += `<g opacity="${lit && !can ? .62 : 1}">`;
+      g += `<rect x="${x}" y="${y}" width="${CW}" height="${CH}" rx="9" fill="#2f271f" stroke="${sel ? '#e8b64a' : best ? '#ffd75a' : '#463b30'}" stroke-width="${sel || best ? 2.5 : 1.2}"/>`;
+      g += `<clipPath id="a${ri}${ci}"><rect x="${x + 1}" y="${y + 1}" width="${CW - 2}" height="46" rx="8"/></clipPath><image href="${IMG[art]}" x="${x}" y="${y - 20}" width="${CW}" height="${CW * .75}" preserveAspectRatio="xMidYMid slice" clip-path="url(#a${ri}${ci})" opacity=".85"/>`;
+      g += `<rect x="${x}" y="${y}" width="${CW}" height="47" rx="9" fill="url(#shade)"/><rect x="${x}" y="${y + 6}" width="4" height="36" rx="2" fill="${AREA[area]}"/>`;
+      g += `<rect x="${x + 8}" y="${y + 8}" width="24" height="17" rx="4" fill="#2a2118" stroke="#f2c230"/>` + T(x + 20, y + 21, ROMAN[tier], { a: 'middle', s: 11, c: '#f2c230', f: 'Cinzel,serif' }) + T(x + 37, y + 21, name, { s: 13 });
+      if (alert) g += `<g ${alert === '❗' ? 'class="pulse"' : ''} transform="translate(${x + CW - 14},${y + 16})"><circle r="10" fill="${alert === '▲1' || alert === '▲2' ? '#f2c230' : alert === '🔻' ? '#8a5a1c' : '#c8392b'}"/>${T(0, 4, alert === '❗' ? '!' : alert, { a: 'middle', s: alert.length > 1 ? 9.5 : 12, c: alert.startsWith('▲') ? '#2a2118' : '#fff' })}</g>`;
+      // WP bar: this week's against the capacity, last week's tick
+      const by = y + 54, bw = CW - 16;
+      if (cap) {
+        g += T(x + 8, by + 3, `⚒ WP ${wp.toFixed(1)}`, { s: 11.5 }) + T(x + CW - 8, by + 3, eff !== 1 ? `×${eff.toFixed(2)}` : `of ${cap} tiles`, { a: 'end', s: 10.5, c: eff > 1 ? '#7fc96f' : eff < 1 ? '#e06b5c' : '#a99a85' });
+        g += `<rect x="${x + 8}" y="${by + 8}" width="${bw}" height="8" rx="4" fill="#1b1712"/><rect x="${x + 8}" y="${by + 8}" width="${bw * Math.min(1, wp / cap)}" height="8" rx="4" fill="${AREA[area]}"/><rect x="${x + 8 + bw * Math.min(1, last / cap) - 1}" y="${by + 5}" width="2" height="14" fill="#efe6d6"/>`;
+        if (lit && can && name === 'Smithy') g += `<rect x="${x + 8}" y="${by + 8}" width="${bw * .55}" height="8" rx="4" fill="#ffd75a" opacity=".45"/>` + T(x + CW - 8, by + 28, '+3.3 with Riyuu', { a: 'end', s: 10, c: '#ffd75a' });
+      } else g += T(x + 8, by + 8, 'no work points', { s: 10.5, w: 600, c: '#8f8270' });
+      g += T(x + 8, y + 96, goods, { s: 11, w: 600, c: goods.includes('⚠') ? '#ffcf70' : '#cfc3ae' });
+      // slots
+      slots.forEach((s, si) => {
+        const sx = x + 20 + si * 44, sy = y + 128;
+        if (!s) {
+          if (lit && can) { g += `<circle cx="${sx}" cy="${sy}" r="15" fill="${rl >= 4 ? '#2f6b2a' : '#5a4a2a'}" stroke="${best ? '#ffd75a' : 'none'}" stroke-width="2"/>` + T(sx, sy + 4.5, `Lv${rl}`, { a: 'middle', s: 10 }) + (best ? `<text x="${sx + 10}" y="${sy - 10}" font-size="13">⭐</text>` : ''); return; }
+          g += `<circle cx="${sx}" cy="${sy}" r="14" fill="none" stroke="#a99a85" stroke-dasharray="4 3" stroke-width="1.5"/>` + T(sx, sy + 5, '+', { a: 'middle', s: 14 });
+          return;
+        }
+        const [fi, lv, fit] = s;
+        g += face(FK[fi % FK.length], sx, sy, 14) + `<circle cx="${sx + 11}" cy="${sy - 11}" r="7.5" fill="#2a2118" stroke="#e8b64a"/>` + T(sx + 11, sy - 7.5, String(lv), { a: 'middle', s: 9.5, c: '#ffe9a8' }) + pips(sx - 10, sy + 18, fit);
+      });
+      if (!slots.length) g += T(x + 8, y + 132, 'rooms, no workers', { s: 10.5, w: 600, c: '#8f8270' });
+      g += `</g>`;
+    });
+  });
+  // right: the Smithy's ledger
+  const LX = 1018;
+  g += `<rect x="${LX}" y="58" width="256" height="682" rx="8" fill="#2a2118" stroke="#c9a24a"/>`;
+  g += `<rect x="${LX + 10}" y="68" width="30" height="20" rx="4" fill="#2a2118" stroke="#f2c230"/>` + T(LX + 25, 83, 'III', { a: 'middle', s: 12, c: '#f2c230', f: 'Cinzel,serif' }) + T(LX + 48, 84, 'Smithy', { s: 18, f: 'Cinzel,serif' });
+  g += T(LX + 12, 108, 'Smith · Smithing · 2 slots · dug, on a hot vent', { s: 11, w: 600, c: '#a99a85' });
+  g += `<rect x="${LX + 10}" y="118" width="236" height="96" rx="6" fill="#33291f"/>` + T(LX + 18, 136, 'Work this week', { s: 12, c: '#e8b64a' });
+  [['Riyuu (Smithing 4), if placed', '2.4', '#ffd75a'], ['Iron tools (stocked)', '+0.4', '#efe6d6'], ['Tier III', '+0.2', '#efe6d6'], ['× effectiveness (hot vent +10%)', '×1.10', '#7fc96f']].forEach(([a, b, c], i) => g += T(LX + 18, 154 + i * 15, a, { s: 11, w: 600, c: '#cfc3ae' }) + T(LX + 238, 154 + i * 15, b, { a: 'end', s: 11, c }));
+  g += `<rect x="${LX + 10}" y="222" width="236" height="104" rx="6" fill="#33291f"/>` + T(LX + 18, 240, 'Goods', { s: 12, c: '#e8b64a' }) + T(LX + 150, 240, 'made · used · stock', { s: 10, w: 600, c: '#8f8270' });
+  [['⚒ iron tools', '3 · 2 · 1 wk', '#ffcf70'], ['🔩 steel', '1 · 0 · 4 wk', '#cfc3ae'], ['⛓ cages', 'off', '#8f8270'], ['🛡 armaments', 'waits on coal ⚠', '#ffcf70']].forEach(([a, b, c], i) => g += T(LX + 18, 258 + i * 16, a, { s: 11.5, w: 600, c: '#efe6d6' }) + T(LX + 238, 258 + i * 16, b, { a: 'end', s: 11, c }));
+  g += `<rect x="${LX + 10}" y="334" width="236" height="200" rx="6" fill="#33291f"/>` + T(LX + 18, 352, 'Who could work here', { s: 12, c: '#e8b64a' });
+  [[0, 'Riyuu', 'Lv 4 · idle', '+3.3', 3], [7, 'Brann', 'Lv 3 · idle', '+2.5', 2], [5, 'Sazros', 'Lv 2 · at the Mine', '+1.6', 1], [8, 'Mirela', 'Lv 1 · new', '+0.8', 1]].forEach(([f, n, s, w, p], i) => {
+    const y = 372 + i * 40; g += face(FK[f % FK.length], LX + 34, y + 10, 14) + T(LX + 56, y + 6, n, { s: 12.5 }) + T(LX + 56, y + 21, s, { s: 10.5, w: 600, c: '#a99a85' }) + pips(LX + 160, y + 2, p) + T(LX + 238, y + 14, w, { a: 'end', s: 12.5, c: '#7fc96f' });
+  });
+  g += `<rect x="${LX + 10}" y="542" width="236" height="80" rx="6" fill="#33291f"/>` + T(LX + 18, 560, 'Next: tier IV, Master Forge', { s: 12, c: '#e8b64a' }) + T(LX + 18, 578, '+1 slot · steel tools · ×1.15', { s: 11, w: 600, c: '#cfc3ae' }) + T(LX + 18, 596, '◆ 2 · 🪙 180 · 🧱 4 bricks', { s: 11, w: 600, c: '#cfc3ae' }) + T(LX + 18, 613, 'in the room\'s upgrades', { s: 10.5, w: 600, c: '#8f8270' });
+  g += `<rect x="${LX + 10}" y="632" width="236" height="44" rx="8" fill="#3a2f25" stroke="#e8b64a"/>` + T(LX + 128, 659, '🏰 Show it in the hold', { a: 'middle', s: 13, c: '#ffe9a8' });
+  g += `<rect x="${LX + 10}" y="684" width="236" height="44" rx="8" fill="#2f6b2a" stroke="#7fc96f"/>` + T(LX + 128, 711, 'Place Riyuu here (+3.3)', { a: 'middle', s: 13, c: '#e8f7e0' });
+  // bottom: the week
+  g += `<rect x="6" y="746" width="1268" height="48" rx="8" fill="#2a2118" stroke="#4a4036"/>`;
+  const chips = [['🍲 Food 31 / 28', '#7fc96f'], ['🛏 Rest 7 / 7', '#7fc96f'], ['🙂 Fun 6 / 8', '#e06b5c'], ['⚕ Care 2 / 2', '#7fc96f'], ['⚒ Goods 18.4 WP', '#efe6d6'], ['◆ Prestige 12 held', '#c4a8ff'], ['🔻 1 room below 100%', '#e8b64a'], ['⚠ tools run out in 1 wk', '#ffcf70']];
+  let cx = 16; chips.forEach(([t, c]) => { const w = 18 + t.length * 6.7; g += `<rect x="${cx}" y="756" width="${w}" height="28" rx="14" fill="#33291f" stroke="${c}"/>` + T(cx + w / 2, 775, t, { a: 'middle', s: 12, c }); cx += w + 8; });
+  g += `<rect x="1124" y="754" width="142" height="32" rx="8" fill="#7fc96f" stroke="#2f6b2a"/>` + T(1195, 775, '✨ Fill bench (3)', { a: 'middle', s: 13, c: '#1b2a14' });
+  return `<defs><linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120f0c" stop-opacity=".1"/><stop offset="1" stop-color="#120f0c" stop-opacity=".75"/></linearGradient></defs>` + g;
+}
+document.getElementById('scr').innerHTML = screen();
+}
+</script>
