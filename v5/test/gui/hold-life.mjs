@@ -123,6 +123,20 @@ check(t.goods != null && t.morale != null && t.level != null, 'the three beats s
 check(t.goods < t.morale && t.morale < t.level, 'in order: goods, then Morale, then the level-up');
 check(t.report != null && t.report > t.level && t.report >= 2400, `the report opens after the beats (${t.report} ms)`);
 
+// 3b. a door opened while the beats play: the week still ends (back to the base, then End week), with no error
+await page.goto(URL);
+await page.evaluate(x => localStorage.setItem('airaider.v5.save', x), SAVE);
+await page.reload();
+await page.locator('button:has-text("Continue")').first().click();
+await settle();
+await page.locator('[data-testid="end"] button, button:has-text("End week")').first().click();
+await page.locator('[data-testid="ew-confirm"]').click();
+await page.waitForTimeout(400);
+await page.locator('[data-door="board"] button').first().click();
+const away = await page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save')).screen.name);
+const ended = await page.waitForSelector('.screen.wr', { timeout: 20000 }).then(() => true, () => false);
+check(away === 'board' && ended, `a door opened during the beats (${away}): the week still ends on the report`);
+
 // 4. a new game opens on the hold
 await page.goto(URL);
 await page.evaluate(() => localStorage.removeItem('airaider.v5.save'));

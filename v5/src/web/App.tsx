@@ -13,6 +13,7 @@ import { ToastLayer } from './kit';
 import { Board } from './screens/Board';
 import { Hold, type HoldView } from './hold/Hold';
 import { beforeEndWeek } from './hold/life';
+import { screenPath } from './screens/common';
 import { Run } from './screens/Run';
 import { Reward } from './screens/Reward';
 import { Report } from './screens/Report';
@@ -177,8 +178,15 @@ export function App() {
     const a = asking; setAsking(null);
     if (!a || ending.current) return;
     ending.current = true;
-    void beforeEndWeek().then(() => { ending.current = false; sendNow(a); });
-  }, [asking, sendNow]);
+    void beforeEndWeek().then(() => {
+      ending.current = false;
+      // a door opened while the beats played: back to the base first, then its End week as it stands now
+      const g = gameRef.current;
+      if (g && g.phase === 'plan' && g.screen.name !== 'base') for (const c of screenPath(g, 'base') ?? []) act(c.cmd);
+      const now = gameRef.current, end = now?.phase === 'plan' ? choices(now).find(c => c.cmd.t === 'endWeek') : undefined;
+      if (end) sendNow(end);
+    });
+  }, [asking, sendNow, act]);
 
   const closePull = useCallback(() => setPull(null), []);
   // D-0547: the week the event card was put away for (the shell's own state, not the save: a reload shows it again)

@@ -62,7 +62,7 @@ export function useLife({ s, fr, items, on, breaks, root }: { s: GameState; fr: 
       const p = walk(was, sp);
       if (p) add.push({ id: b.id, path: p, t0: performance.now(), kind: 'move' });
     }
-    if (brk && !bodies.some(b => b.id === brk.id && b.pose === 'work')) setBrk(null); // moved or sent away mid-break: the break ends
+    if (brk && (add.some(a => a.id === brk.id) || !bodies.some(b => b.id === brk.id && b.pose === 'work'))) setBrk(null); // moved or sent away mid-break: the break ends
     if (add.length) setTrips(t => [...t.filter(x => !add.some(a => a.id === x.id)), ...add]);
   }, [bodies]); // eslint-disable-line react-hooks/exhaustive-deps
 

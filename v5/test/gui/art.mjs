@@ -21,8 +21,7 @@ mkdirSync(dirname(SAVE), { recursive: true });
 if (!existsSync(SAVE)) {
   const cli = (...a) => execFileSync('npx', ['tsx', 'src/cli/main.ts', ...a, '--save', SAVE], { cwd: ROOT, stdio: 'pipe' });
   cli('new', '--seed', SEED);
-  cli('auto', '--weeks', WEEKS);
-  cli('do', 'skip');
+  cli('auto', '--weeks', WEEKS); // D-1199: auto stops on the base at a week's start
 }
 const save = readFileSync(SAVE, 'utf8');
 

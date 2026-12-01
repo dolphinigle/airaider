@@ -37,6 +37,10 @@ const load = async (file, wait = '[data-testid="hold"]') => {
   await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), readFileSync(join(DIR, file), 'utf8'));
   await page.reload();
   await click('button:has-text("Continue")');
+  // D-1126: the week's headline, then its paper, open over the screen first: put them away
+  await page.waitForTimeout(600);
+  if (await page.locator('.k-modal-layer button:has-text("Begin")').count()) { await page.locator('.k-modal-layer button:has-text("Begin")').first().click(); await page.waitForTimeout(400); }
+  if (await page.locator('[data-testid="paper"]').count()) await click('.shead button:has-text("←")');
   await page.waitForSelector(wait);
 };
 /** An element's words: its text and every tip in it (the End-week dock's warnings are icon chips with their sentence in the tip). */
@@ -89,7 +93,7 @@ await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week as
 await page.waitForSelector('button:has-text("Next week ▸")');
 await shot('report-panel');
 await click('button:has-text("Next week ▸")');
-await page.waitForSelector('[data-testid="poster"]');
+await page.waitForSelector('[data-testid="hold"], [data-testid="paper"]'); // D-1199: the next week opens on the hold (its paper over it)
 const after = await page.locator('[data-testid="ration-Drink"]').innerText();
 check(before !== after, `the Drink row moved after a week (${before.replace(/\s+/g, ' ')} → ${after.replace(/\s+/g, ' ')})`);
 

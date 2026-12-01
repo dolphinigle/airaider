@@ -19,12 +19,11 @@ const OUT = resolve(arg('--out', join(ROOT, 'test', 'screens'))), SAVE = resolve
 mkdirSync(OUT, { recursive: true });
 mkdirSync(dirname(SAVE), { recursive: true });
 
-// a mid-game save from the auto-player, standing on the base (the week's quest skipped)
+// a mid-game save from the auto-player, standing on the base at a week's start (D-1199: auto stops there, no quest picked yet)
 if (!existsSync(SAVE)) {
   const cli = (...a) => execFileSync('npx', ['tsx', 'src/cli/main.ts', ...a, '--save', SAVE], { cwd: ROOT, stdio: 'pipe' });
   cli('new', '--seed', SEED);
   cli('auto', '--weeks', WEEKS);
-  cli('do', 'skip');
 }
 const save = readFileSync(SAVE, 'utf8');
 
