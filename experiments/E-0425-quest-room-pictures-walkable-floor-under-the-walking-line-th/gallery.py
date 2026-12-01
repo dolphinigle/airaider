@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw
 root, out = sys.argv[1], sys.argv[2]
 minshare = float(sys.argv[3]) if len(sys.argv) > 3 else 0
 here = os.path.dirname(os.path.abspath(__file__))
-FOOT, TOP, TW = 0.865, 0.5, 520
+FOOT, TOP, TW = 0.865, 0.6, 400
 reads = [json.load(open(f)) for f in glob.glob(os.path.join(here, 'raw/floor/*.json'))]
 sus = sorted([r for r in reads if r.get('floats') is True and (r.get('share') or 0) >= minshare], key=lambda r: (-(r.get('share') or 0), r['id']))
 
@@ -21,7 +21,7 @@ def thumb(rid):
     bg = Image.new('RGBA', im.size, (205, 205, 205, 255)); bg.alpha_composite(im)
     y = round((FOOT - TOP) * H * s)
     ImageDraw.Draw(bg).line([(0, y), (TW, y)], fill=(255, 40, 40, 255), width=2)
-    b = io.BytesIO(); bg.convert('RGB').save(b, 'JPEG', quality=72)
+    b = io.BytesIO(); bg.convert('RGB').save(b, 'JPEG', quality=60)
     return base64.b64encode(b.getvalue()).decode()
 
 
@@ -38,7 +38,7 @@ body{{margin:0;padding:16px;background:var(--bg);color:var(--fg);font:14px/1.4 s
 h1{{font-size:20px;margin:0 0 6px}} p{{margin:4px 0 12px;color:var(--mut);max-width:70ch}}
 .bar{{position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:1;display:flex;gap:10px;align-items:center;flex-wrap:wrap}}
 button{{font:inherit;padding:6px 12px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}}
-.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:12px}}
+.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:12px}}
 .card{{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer}}
 .card img{{width:100%;height:auto;display:block}} .row{{padding:6px 8px 0;display:flex;gap:6px;align-items:center;flex-wrap:wrap}}
 .row code{{font-size:12px;word-break:break-all}} .what{{padding:0 8px 8px;color:var(--mut);font-size:13px}}
@@ -47,7 +47,7 @@ textarea{{width:100%;box-sizing:border-box;height:90px;font:12px monospace;backg
 <h1>Floating rooms: pick the redraws</h1>
 <p>{len(sus)} of {n_all} quest room pictures where a cheap vision check (Haiku, one question a room) says units standing on the walking line
 (red, 86.5% down) would float: the ground's top surface ends above the line and its front face, water, a pit or rubble shows below it.
-Worst first; the number is the share of the line's width affected. Only the lower half of each picture is shown. Tick the rooms to redraw,
+Worst first; the number is the share of the line's width affected. Only the lower 40% of each picture is shown. Tick the rooms to redraw,
 then copy the list (E-0425; D-1103 point 806). A redraw costs about $0.0056 a room on the Batch API.</p>
 <div class="bar"><button id="all">Tick all</button><button id="none">Clear</button><button id="copy">Copy ticked ids</button><span id="n">0 ticked</span></div>
 <textarea id="out" readonly placeholder="ticked ids appear here"></textarea>
