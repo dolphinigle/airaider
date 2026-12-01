@@ -1,0 +1,16 @@
+{
+ "template_measured": "rows 332 / 332 / 332 px; separators 6 px at full size (3 px at half size) at x 315, 636 (top to bottom) and 958 (top row only), y 332 and 670 (edge to edge); no border (the only cyan on the image edges is the separators' own ends); every stand-in's feet on its cell bottom (0 px gap); standing stand-ins' hair top at 74.7-75.0% of the cell; every stand-in 54-95 px clear of the cell's sides and 75-129 px below its top; each wide cell's burst (8-point star, radius 24 px) ends 164 px inside the cell's right edge.",
+ "choices": [
+  "The four rows: who each enemy is (a Nordic shieldmaiden, an elf longbowman, an orc maul-bruiser, a masked winged host-knight), their members, persona families, twists, outfits, colours and heights (186, 188, 205, 210 cm).",
+  "The four new types' faction data in quotas-new.json (members, five-swatch palettes from the factions.ts banner colours, cast colours, body leanings): E-0403 has no quotas for them.",
+  "The Celestials Paladin is a monster (people: false) drawn as faceless armour with a blank gold mask, so it has no face or gender; its halo is a flat gold ring fixed behind the head, a solid object, not a glow.",
+  "The elf's longbow is 'a white-wood longbow' (first 'as tall as he is', cut in the prompt audit) so its top stays inside a narrow cell.",
+  "Template size 1280 x 1008 (D-1214's merc size) in place of E-0403's 1280 x 1024; columns 315, 315, 316 and 316 px, so four columns and three 6 px separators fill 1280.",
+  "Stand-in per enemy cell from E-0211's library: idle A0, idle B A1, hurt A6, cry A5 (standing, arms folded), kneel B0 (on one knee), wind-up A12, attack A13, corpse B6 (knocked down onto one knee; the library has no lying figure), cast wind-up B7 (standing), cast A13 again.",
+  "The burst on both wide stand-ins (attack and cast), not only the attack's; the wide stand-ins centred at 40% of the cell width so the body stands in the left half.",
+  "Prompt: E-0403's lines kept except the six v76 lines (template, layout, frames, size, effects, background) and the audit's fixes (prompt-fixes.json); designer-set rule lines left as they are (the hurt tears, the mini style's 'broad body', the adult line).",
+  "The effects line: E-0403's 'No effects are painted at all' became v76's 'at most a short burst just leaving the hand, weapon or focus ... like the stand-in's burst', so the template's burst and the words agree (point 864).",
+  "One Haiku call per sheet holds both the layout questions and the D-1214 idle head and feet ruler read (two images in one call); the cut frames are scaled by that read to each row's height_cm at 2.2773 px a cm.",
+  "The E-0403 comparisons: Soldiers Guardian, Tribesmen Sniper (an elf), Greenskins Heavyweight (an orc) and Gargoyles Paladin (a monster), each the same archetype, picked for the nearest look."
+ ]
+}

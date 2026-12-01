@@ -1,0 +1,423 @@
+{
+ "source": "raw/elven-woods-sheet.png",
+ "size": [
+  1280,
+  1008
+ ],
+ "transparent_pct": 63.8,
+ "alpha_partial_pct": 12.0,
+ "row_heights": [
+  326,
+  323,
+  336
+ ],
+ "lines": {
+  "horizontal": [
+   {
+    "template_px": [
+     332,
+     337
+    ],
+    "drawn_px": [
+     326,
+     337
+    ],
+    "from_x": 0,
+    "to_x": 1279
+   },
+   {
+    "template_px": [
+     670,
+     675
+    ],
+    "drawn_px": [
+     661,
+     671
+    ],
+    "from_x": 0,
+    "to_x": 1279
+   }
+  ],
+  "vertical": [
+   {
+    "row": 0,
+    "template_px": [
+     315,
+     320
+    ],
+    "drawn_px": [
+     311,
+     319
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   },
+   {
+    "row": 0,
+    "template_px": [
+     636,
+     641
+    ],
+    "drawn_px": [
+     637,
+     642
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   },
+   {
+    "row": 0,
+    "template_px": [
+     958,
+     963
+    ],
+    "drawn_px": [
+     958,
+     968
+    ],
+    "from_y": 0,
+    "to_y": 669
+   },
+   {
+    "row": 1,
+    "template_px": [
+     315,
+     320
+    ],
+    "drawn_px": [
+     313,
+     319
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   },
+   {
+    "row": 1,
+    "template_px": [
+     636,
+     641
+    ],
+    "drawn_px": [
+     637,
+     642
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   },
+   {
+    "row": 2,
+    "template_px": [
+     315,
+     320
+    ],
+    "drawn_px": [
+     311,
+     319
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   },
+   {
+    "row": 2,
+    "template_px": [
+     636,
+     641
+    ],
+    "drawn_px": [
+     637,
+     642
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   }
+  ]
+ },
+ "lines_matched": 9,
+ "lines_expected": 9,
+ "border_cyan_pct": {
+  "top": 2.4,
+  "bottom": 1.6,
+  "left": 2.1,
+  "right": 2.1
+ },
+ "height_cm": 188,
+ "frames": {
+  "idle": {
+   "cell": [
+    0,
+    0,
+    311,
+    326
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 160,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 42,
+   "alpha_bottom": 325,
+   "alpha_height_px": 284,
+   "alpha_left": 28,
+   "alpha_right": 249,
+   "clear_right_px": 61
+  },
+  "idle-b": {
+   "cell": [
+    320,
+    0,
+    637,
+    326
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 158,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 42,
+   "alpha_bottom": 325,
+   "alpha_height_px": 284,
+   "alpha_left": 32,
+   "alpha_right": 249,
+   "clear_right_px": 67
+  },
+  "hurt": {
+   "cell": [
+    643,
+    0,
+    958,
+    326
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 159,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 67,
+   "alpha_bottom": 325,
+   "alpha_height_px": 259,
+   "alpha_left": 14,
+   "alpha_right": 252,
+   "clear_right_px": 62
+  },
+  "cry": {
+   "cell": [
+    969,
+    0,
+    1280,
+    326
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 157,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 66,
+   "alpha_bottom": 325,
+   "alpha_height_px": 260,
+   "alpha_left": 30,
+   "alpha_right": 279,
+   "clear_right_px": 31
+  },
+  "kneel": {
+   "cell": [
+    0,
+    338,
+    313,
+    661
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 286,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 80,
+   "alpha_bottom": 322,
+   "alpha_height_px": 243,
+   "alpha_left": 45,
+   "alpha_right": 253,
+   "clear_right_px": 59
+  },
+  "windup": {
+   "cell": [
+    320,
+    338,
+    637,
+    661
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 207,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 39,
+   "alpha_bottom": 322,
+   "alpha_height_px": 284,
+   "alpha_left": 31,
+   "alpha_right": 312,
+   "clear_right_px": 4
+  },
+  "attack": {
+   "cell": [
+    643,
+    338,
+    1280,
+    661
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 189,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 40,
+   "alpha_bottom": 322,
+   "alpha_height_px": 283,
+   "alpha_left": 57,
+   "alpha_right": 599,
+   "clear_right_px": 37
+  },
+  "corpse": {
+   "cell": [
+    0,
+    672,
+    311,
+    1008
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 4,
+   "alpha_top": 213,
+   "alpha_bottom": 331,
+   "alpha_height_px": 119,
+   "alpha_left": 13,
+   "alpha_right": 308,
+   "clear_right_px": 2
+  },
+  "cast-windup": {
+   "cell": [
+    320,
+    672,
+    637,
+    1008
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 44,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 4,
+   "alpha_bottom": 335,
+   "alpha_height_px": 332,
+   "alpha_left": 40,
+   "alpha_right": 247,
+   "clear_right_px": 69
+  },
+  "cast": {
+   "cell": [
+    643,
+    672,
+    1280,
+    1008
+   ],
+   "edges_px": {
+    "top": 22,
+    "bottom": 46,
+    "left": 0,
+    "right": 0
+   },
+   "pass": false,
+   "feet_gap_px": 1,
+   "alpha_top": 0,
+   "alpha_bottom": 334,
+   "alpha_height_px": 335,
+   "alpha_left": 53,
+   "alpha_right": 571,
+   "clear_right_px": 65
+  }
+ },
+ "frames_pass": 9,
+ "stray": {
+  "row_lines_drawn": [
+   [
+    326,
+    337
+   ],
+   [
+    661,
+    671
+   ]
+  ],
+  "bottom_40_rows_max_cyan_pct": 1.7,
+  "top_8_rows_max_cyan_pct": 2.4,
+  "left_8_cols_max_cyan_pct": 2.2,
+  "right_8_cols_max_cyan_pct": 2.2
+ },
+ "standing_frames": [
+  "idle",
+  "idle-b",
+  "cry",
+  "cast-windup"
+ ],
+ "standing_vs_idle_pct": {
+  "idle": 100.0,
+  "idle-b": 100.0,
+  "cry": 91.5,
+  "cast-windup": 116.9
+ },
+ "alpha_pct_of_cell": {
+  "idle": 87.1,
+  "idle-b": 87.1,
+  "hurt": 79.4,
+  "cry": 79.8,
+  "kneel": 75.2,
+  "windup": 87.9,
+  "attack": 87.6,
+  "corpse": 35.4,
+  "cast-windup": 98.8,
+  "cast": 99.7
+ },
+ "haiku": {
+  "answer": "1. **Yes.** The cyan lines separate the cells and run edge to edge, with no border around the image.\n2. **Yes.** The top, middle, and bottom rows are about the same height (roughly 330, 335, and 343 px).\n3. **Yes.** Each standing, kneeling, or lying figure sits on its cell's bottom edge.\n4. **Yes.** The bow tip in the bottom-right wide cell reaches up to the top cyan line, and the bottom-middle cell's arrow fletching comes very close to it.\n5. **Yes.** Every cell shows plain transparent grey with no painted backdrop or stand-in figure.\n6. **Yes.** It is the same character at a consistent size in every cell, with no cell clearly bigger or smaller.\n7. **Yes.** The middle-right wide cell has a green trail on one arrow, about 160 px long, and the bottom-right wide cell has three green-trailed arrows, each about 130 px long.\n8. **No.** The bottom-left figure lies limp with no clear sign of death rather than sleep, and both wide cells show shots, not a clear second move.\n9. **skull_top** is about 55: the hair crown sits near the 50\u201375 ruler span, roughly 7 px below 50. **feet_bottom** reads 325: the boots run off the bottom edge of the image at the 325 mark, so the true sole position may be lower.\n\n{\"skull_top\": 55, \"feet_bottom\": 325}",
+  "cli_cost_usd": 0.0021365
+ },
+ "idle_read": {
+  "skull_top_px": 55.0,
+  "feet_bottom_px": 325.0,
+  "alpha_top_px": 42,
+  "alpha_bottom_px": 325,
+  "head_vs_alpha_top_px": 13.0,
+  "feet_vs_alpha_bottom_px": 0.0,
+  "head_to_feet_pct_of_cell": 82.8,
+  "px_per_cm": 1.4362
+ },
+ "cut_scale": 1.5857,
+ "cut_frames_touching_canvas_edge": []
+}

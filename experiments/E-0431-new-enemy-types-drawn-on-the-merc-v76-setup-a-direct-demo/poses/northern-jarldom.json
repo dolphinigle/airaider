@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Northern shieldmaiden",
+  "rank": "normal",
+  "archetype": "Guardian",
+  "held": [
+   "round shield",
+   "hand axe"
+  ],
+  "poses": {
+   "idle": "feet planted apart, the round shield held upright before her on her left arm, the hand axe low at her right side, a cold flat stare over the rim",
+   "hurt": "knocked back onto her left foot, the round shield jolted aside, the hand axe flung out wide in her right hand, the teeth gritted, the eyes narrowed",
+   "cry": "feet planted apart, the round shield braced before her, the hand axe raised in her right fist to head height, the mouth wide in a hard war shout",
+   "kneel": "down on her right knee, the round shield planted upright on the ground before her, the hand axe resting on her thigh, glaring right over the rim",
+   "windup": "feet planted apart, the round shield held before her, the hand axe drawn back upright beside her right shoulder, the eyes fixed on the right",
+   "attack": "a hard step to the right, the round shield tucked to her chest, the hand axe chopped down and forward at full reach, her weight behind the blow",
+   "corpse": "crumpled dead in a heap, the braids spilled, the eyes blank, the round shield leaning against her, its rim on the ground, the hand axe dropped",
+   "castWindup": "feet braced wide, the round shield drawn in close against her left shoulder, the head ducked low, glaring over the rim, the hand axe low at her hip",
+   "cast": "a driving step to the right, the round shield rammed forward at full reach on her left arm, her shoulder behind it, the hand axe low at her side"
+  }
+ }
+]

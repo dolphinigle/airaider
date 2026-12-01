@@ -1,0 +1,49 @@
+{
+ "note": "E-0431: the faction data for the four new types of this demo, in E-0403 quotas.json's shape (Claude's draft, flagged: members, palettes, casts and body leanings). Faction types are the faction's own forces, all of its race (D-1218); palettes start from the banner colours in v5/src/engine/data/factions.ts; Weak and Resist from D-1218; the cast colour is never the Weakness colour (notes.md section 3).",
+ "types": {
+  "northern-jarldom": {
+   "name": "Northern Jarldom", "weak": "Dark", "resist": "Frost",
+   "members": [
+    ["huscarls", "main", "the Jarl's sworn axemen and shieldmaidens in mail and fur, round shields and axes, all northerners"],
+    ["raiders", "main", "ship raiders and berserkers in wool, fur and war paint, all northerners"],
+    ["skalds", "minor", "war-singers, rune-carvers and seeresses of the timber hall, all northerners"]
+   ],
+   "palette": [["slate", "#4a5560"], ["snow white", "#f1f1ec"], ["iron", "#6b6f73"], ["fur brown", "#6b4f36"], ["ice blue", "#a9c8dc"]],
+   "cast": ["pale ice-white rune light", "#e4f2ff"],
+   "body": { "man": "bara and bear, a hunk raider, a mature huscarl", "woman": "voluptuous and curvy, a thick shieldmaiden" }
+  },
+  "elven-woods": {
+   "name": "Elven Woods", "weak": "Physical", "resist": "Spirit",
+   "members": [
+    ["wardens", "main", "the Elder's archers and blade-dancers in leaf-green leather, all elves"],
+    ["druids", "main", "druids and sages of the great trees with staves, all elves"],
+    ["grove guard", "minor", "heavy wardens in bark-and-silver plate who hold the stair to the city, all elves"]
+   ],
+   "palette": [["birch white", "#e9ece4"], ["leaf green", "#3f6b3a"], ["silver", "#b8bcc0"], ["moss", "#6f8a4a"], ["autumn gold", "#c89a3c"]],
+   "cast": ["spring-green leaf light", "#9fdc7a"],
+   "body": { "man": "lean and slender, a hunk grove guard", "woman": "slender and curvy" }
+  },
+  "orc-horde": {
+   "name": "Orc Horde", "weak": "Dark", "resist": "Physical",
+   "members": [
+    ["warband", "main", "the Warchief's bruisers, axe-throwers and war drummers in iron and red, all orcs"],
+    ["cage-takers", "main", "the traders' takers with nets, chains and clubs, all orcs"],
+    ["war shamans", "minor", "bone-rattling shamans and war-witches, all orcs"]
+   ],
+   "palette": [["war red", "#8f2b22"], ["iron", "#3b3b3b"], ["bone", "#e2d6b8"], ["rust", "#9a5a2a"], ["ash", "#8a8a84"]],
+   "cast": ["blood-red war fury", "#d0402a"],
+   "body": { "man": "bara and musclegut, a hunk thrower", "woman": "thick and voluptuous, an athletic thrower" }
+  },
+  "celestials": {
+   "name": "Celestials", "weak": "Dark", "resist": "Spirit",
+   "members": [
+    ["host", "main", "winged knights and spear-bearers of the heavenly host in white-gold armour with blank gold masks"],
+    ["choir", "main", "haloed choir-callers and wardens, robed and masked"],
+    ["heralds", "minor", "towering many-winged heralds of judgement"]
+   ],
+   "palette": [["white gold", "#efe6c8"], ["gold", "#d4af37"], ["sky blue", "#8ec5ff"], ["pearl", "#dcdad2"], ["deep blue", "#2c3e7a"]],
+   "cast": ["pale gold holy light", "#ffe9a8"],
+   "body": {}
+  }
+ }
+}
