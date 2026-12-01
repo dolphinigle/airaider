@@ -80,11 +80,12 @@ function runCut(run: string, input: ArtInput, o: RegenOpts, step: (label: string
 const queue = limiter(1);
 
 /** One regenerate (queued: one at a time per server). Throws a plain error when a call fails; the run folder then stays unused. */
-export function regenerate(input: ArtInput, o: RegenOpts): Promise<{ look: UnitLook; art: ArtSet; run: string }> {
+export interface RegenResult { look: UnitLook; art: ArtSet; run: string; readSource?: string } // readSource: cut.py's height read ('haiku', or 'alpha' when it fell back)
+export function regenerate(input: ArtInput, o: RegenOpts): Promise<RegenResult> {
   return queue(() => regenerateNow(input, o));
 }
 
-async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<{ look: UnitLook; art: ArtSet; run: string }> {
+async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult> {
   const f = o.fetch ?? fetch, t0 = Date.now(), dir = o.dir ?? artDir();
   try { mkdirSync(dir, { recursive: true }); } catch { /* a link to a folder that is there */ }
   const name = `${input.id.replace(/[^A-Za-z0-9_-]/g, '')}-${Date.now().toString(36)}`, run = join(dir, name);
@@ -137,7 +138,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<{ look: Uni
       checks: { ok: !!report.checks?.ok, flags: Array.isArray(report.checks?.flags) ? report.checks.flags as string[] : [] }, costUsd: usd,
     };
     runLog({ ok: true, art, readSource: report.read?.source, haikuListUsd: report.cost?.haiku_list_usd ?? 0 });
-    return { look, art, run };
+    return { look, art, run, ...(typeof report.read?.source === 'string' ? { readSource: report.read.source as string } : {}) };
   } catch (e) {
     const msg = mask(e instanceof Error ? e.message : String(e));
     try { runLog({ ok: false, error: msg }); } catch { /* the folder is gone */ }

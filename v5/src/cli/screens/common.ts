@@ -17,6 +17,11 @@ export function skillXpLines(s: GameState, head: string, only?: readonly string[
   const groups = skillXpGroups(s, only);
   return [`  ✦ ${head}`, ...(groups.length ? groups.map(g => `    ${g.name}${did ? ` (${did(g.unit)})` : ''}: ${g.rows.map(skillXpText).join(' · ')}`) : ['    no skill trained'])];
 }
+/** D-1215, D-1216: how the text UI names a unit in a command (edit, regen, art): the roster's own choice ids (m1, th1), a captive's id. */
+export function unitRef(s: GameState, m: Merc): string {
+  const i = s.roster.mercs.findIndex(x => x.id === m.id), t = s.roster.thralls.findIndex(x => x.id === m.id);
+  return i >= 0 ? `m${i + 1}` : t >= 0 ? `th${t + 1}` : m.id;
+}
 export const unitName = (s: GameState, id: string): string => [...s.roster.mercs, ...s.roster.thralls, ...s.roster.met].find(m => m.id === id)?.name ?? id;
 
 

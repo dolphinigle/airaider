@@ -15,6 +15,7 @@ import { calib, curve } from './calib';
 import { eventLine, itemLines, openByName, renderScreen, textChoices } from './screen';
 import { endWeekText } from './screens/contracts';
 import { aiOptions, printAiLog, renderPrompts, settleAi } from './ai';
+import { artCmd, editCmd, regenCmd } from './unitart';
 import type { AiOptions } from '../ai/index';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
@@ -29,6 +30,9 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli calib --seeds N --weeks N [--every 3] [--runs 40] [--node-runs 6] [--from S] [--set k=v]   shown odds against the real run (calibration bins)
        cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest)
+       cli edit <unit> name|height|archetype|lore <text...>   change a unit's name, height (cm), archetype (one or two, comma-separated) or lore (empty clears it); no AI call
+       cli regen <unit>                      redraw a merc's art: splash, faces and every pose in a new look (about 2 minutes, about $0.06; needs the OpenAI key, python3 and the claude CLI)
+       cli art <unit> new|old                keep the redrawn art or the old art (a unit: its roster number m1, a thrall's th1, a captive's id, or its name)
        cli target <building> <good> <n|off>  make a good until n in stock (quote a building name with spaces)
        cli buy <good|w<n>> <n>               buy n units of a good on the Market's stall (any amount)
        cli move <building> <plot>            move a building to a base plot, swapping with the one there (show only)
@@ -188,6 +192,13 @@ async function main(): Promise<void> {
       s = await settled(r.state);
       save(path, s);
       console.log(renderScreen(s, textChoices(s)));
+      return;
+    }
+    case 'edit': case 'regen': case 'art': { // D-1215, D-1216: the unit art (text parity with the merc card's pencils, Redraw art, Keep new / Keep old)
+      s = load(path);
+      const out = (l: string): void => console.log(l);
+      s = cmd === 'edit' ? editCmd(s, rest, out) : cmd === 'art' ? artCmd(s, rest, out) : await regenCmd(s, rest, out);
+      save(path, s);
       return;
     }
     case 'buy': { // D-1138: any amount of a good on the stall, outside choices (text parity with the Market's amount box): buy <good|w<n>> <n>

@@ -7,9 +7,9 @@ import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, freePens, controlView, defianceOf, joinBlock, manpowerWarn, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
   quartersText, roomEffectText, fighterView, abilityLine, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, heldRelicLine, holderOf, relicMenuState, whoText, starUpLines, metWeeksLeft,
-  healFeeText, injuryFee, injuryLabel, injuryTenths, worstInjury, ticketFrom, starRarity, xpBoostText,
+  healFeeText, injuryFee, injuryLabel, injuryTenths, worstInjury, ticketFrom, starRarity, xpBoostText, artKey, artTable,
 } from '../../engine/index';
-import { gateText, mercLine, r1, type Render } from './common';
+import { gateText, mercLine, r1, unitRef, type Render } from './common';
 import { lessonBlock } from './base';
 import { memoryLines } from './chronicle';
 import { relationLines } from './relations';
@@ -69,6 +69,36 @@ function fighterLines(s: GameState, m: Merc): string[] {
   ];
 }
 
+const traitName = (m: Merc, kind: string, names?: readonly string[]): string | undefined => m.traits.find(t => t.kind === kind && (!names || names.includes(t.name)))?.name;
+const FUR_WORD: Record<NonNullable<Merc['fur']>, string> = { furry: 'furry', ears: 'animal ears', scales: 'scales' };
+const cap = (x: string): string => x.charAt(0).toUpperCase() + x.slice(1);
+
+/** D-1211, D-1212: the Body type, the height (its Tall or Short, the race's range: an edit clamps to it), the trade the work pose shows, fur. */
+function bodyLines(m: Merc): string[] {
+  const t = artTable(traitName(m, 'race') ?? '', traitName(m, 'gender') ?? ''), size = traitName(m, 'body', ['Tall', 'Short']), build = traitName(m, 'build');
+  const parts = [
+    build,
+    m.heightCm != null ? `${m.heightCm} cm${size ? ` (${size})` : ''}${t ? `, their people stand ${t.minCm} to ${t.maxCm} cm` : ''}` : undefined,
+    m.job ? `Trade: ${m.job} (the work pose)` : undefined,
+    m.fur ? FUR_WORD[m.fur] : undefined,
+  ].filter(Boolean);
+  return parts.length ? [`  Body: ${parts.join(' · ')}`] : [];
+}
+/** D-1216: the archetype and the player's own lore (under the bio, which is never rewritten). */
+const whoLines = (m: Merc): string[] => [`  Archetype: ${(m.archetypes ?? []).map(cap).join(', ') || 'none'}`, ...(m.lore ? [`  Lore: ${m.lore}`] : [])];
+
+/** D-1211, D-1215: the look the last kept redraw wrote, the art shown (the shared set or its own), the checks, new art waiting, the commands. */
+function artLines(s: GameState, m: Merc): string[] {
+  const l = m.look?.look, a = m.artSet, ref = unitRef(s, m), out: string[] = [];
+  if (l) out.push(`  Look: ${l.look}; wears ${l.clothes}; carries ${l.gear}; colours ${l.colours.map(c => c.name).join(', ')}`);
+  if (a) out.push(`  Art: own art ${a.base} (drawn at ${a.drawnCm} cm, shown at ${m.heightCm ?? a.drawnCm} cm; drawn in week ${a.week})`);
+  else { const k = artKey(m); out.push(`  Art: ${k ? `shared set ${k}` : 'none (initials)'}`); }
+  if (a?.checks.flags.length) out.push(`  Checks: ${a.checks.flags.join('; ')}`);
+  if (m.artNew) out.push(`  New art waiting: ${m.artNew.art.base}${m.artNew.art.checks.flags.length ? ` (checks: ${m.artNew.art.checks.flags.join('; ')})` : ''}. Keep it with \`art ${ref} new\`, or \`art ${ref} old\``);
+  out.push(`  Change: \`edit ${ref} name|height|archetype|lore <text>\` (no AI)${m.thrall || m.captive ? '' : ` · Redraw art: \`regen ${ref}\` (about 2 minutes, about $0.06)`}`);
+  return out;
+}
+
 /** The merc card (ui-ai.md screen table): everything on the card as text. */
 function mercCard(s: GameState, m: Merc): string[] {
   const held = Object.keys(m.skills) as SkillName[], work = held.filter(k => !isBattleSkill(k) || k !== m.battle[0]?.skill); // D-0332; D-0585: a second combat skill lists with the work skills
@@ -77,9 +107,11 @@ function mercCard(s: GameState, m: Merc): string[] {
     ...(m.epithet ? [`  Called ${m.epithet.word} (${m.epithet.why}; flavor only)`] : []), // D-1186: the epithet and its reason
     `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} (its top skill) · top skill XP ${r1(xpBar(m).xp)}/${xpBar(m).need ?? '-'}${xpBoostText(m) ? ` (${xpBoostText(m)}: Job and quest XP)` : ''} · ${gateText(s, m)} · wage ${wage(m)} · joined week ${m.joined}${m.obedience ? ` · Obedience ${m.obedience.level} (caps its skills)` : ''}${m.thrall ? ` · sells ${marketSale(m)}g (worth ${captivePrice(m)}g)` : ''}`,
     ...(xpBar(m).why ? [`  XP bar (one level held): ${xpBar(m).why}`] : []),
+    ...bodyLines(m),
     ...moraleLines(s, m),
     ...hungerStatus(m).map(h => `  ${h.text}`),
     `  ${m.backstory}`,
+    ...whoLines(m),
     `  Origin: ${originText(s, m)} (flavour)`,
     ...(m.persona ? [`  ${m.persona}`] : []),
     ...(mercCardLine(s, m) ? [`  “${mercCardLine(s, m)}”`] : []),
@@ -89,6 +121,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     ...starUpLines(s, m), // D-0308, D-0468, D-0474: every skill's next ½★ and its cost (the listed su<k> choices buy it)
     `  Traits: ${m.traits.map(t => `${t.name} (${traitKindLabel(t.kind).toLowerCase()}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
     `  Injuries: ${m.injuries.map(i => `${injuryLabel(i)} ${i.attr} ${signedTenths(injuryTenths(i))} (${injuryFee(i.star)} gold)`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries}; a down past them stacks on one)${m.injuries.length ? ` · a bed heals the worst first: ${injuryLabel(worstInjury(m)!)}, ${healFeeText(s, m)}` : ''}`,
+    ...artLines(s, m),
     ...slotLines(s, m),
     ...relationLines(s, m.id), // D-1123: the card's Relations row
     ...memoryLines(s, m.id), // D-1121: the card's Memories
@@ -101,12 +134,15 @@ function captiveCard(s: GameState, c: Merc): string[] {
   return [
     `${c.name} ${starText(unitStar(c))}: ${unitSummary(c)}`,
     `  ${captiveStatus(s, c)}`,
+    ...bodyLines(c),
     `  ${c.backstory}`,
+    ...whoLines(c),
     ...(c.persona ? [`  ${c.persona}`] : []),
     `  Obedience L${c.obedience?.level ?? 1} xp ${r1(c.obedience?.xp ?? 0)}/${skillXpNeed(c.obedience?.level ?? 1)} (caps every other skill; trained at the Training Pit by a Trainer on Intimidation)`,
     `  Skills (BASE levels): ${ALL_SKILLS.filter(k => c.skills[k]).map(row).join(' · ')}`,
     ...captiveWants(s, c).map(w => `  Broker's Hall: ${w}`),
     `  Traits: ${c.traits.map(t => `${t.name} (${traitKindLabel(t.kind).toLowerCase()}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
+    ...artLines(s, c),
     ...relationLines(s, c.id), // D-1123: a captive's family
   ];
 }
