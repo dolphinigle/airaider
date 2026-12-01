@@ -556,3 +556,18 @@ When all unit art is redrawn (mercs, thralls, enemies), every pipeline uses the 
 - body, height and work job dealt from the art table's quota per race and gender (D-1211), and Body type as a trait (D-1212).
 
 v5 builds the in-game regenerate on this setup first (D-1215, spec [design/unit-art.md](design/unit-art.md)); this entry stays for the full redraw, run with the same instructions: the offline merc images, the thralls, and the enemy images, first the bosses with none (D-1103 point 867).
+
+## FT-064 — Our own AI server for the real game
+
+**Status:** for the real game. The designer, verbatim (D-1103 point 870): "for real game, we want to make our AI server with our AI tokens -- our ai server forwwards the requests to openai, for example, the image generation clients just send their inputs, our ai server will do the heavy lifting such as creating the templates etc"
+
+The shipped game holds no provider keys. Clients send only their inputs (a unit's look, a building, a quest's beats) to our AI server. The server:
+- owns the prompt templates, such as E-0428's `art.mjs` and the quest prompts;
+- fills the templates in;
+- calls OpenAI and the other providers with our tokens;
+- does the post-processing (cutting, checks, particle reads);
+- returns finished assets or text.
+
+Today's v5 proxy (`v5/server`, `src/ai/proxy.ts`) is the seed: it forwards text calls for the prototype.
+
+This builds on D-0247 (every shipped AI call goes through our server; players spend AI tokens, an in-game currency, and can buy more) and D-0248, amended by D-1217 (sold on Steam first; $10 buys about $4 of provider spend). Point 871 adds the metering: each call takes tokens in proportion to what the server actually spent at the provider (its measured usage, such as image and text tokens, times our price), never a flat fee per call.

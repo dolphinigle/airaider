@@ -1,0 +1,618 @@
+{
+ "room-library-above": {
+  "room": "Library, above ground",
+  "cloth": "bright emerald green"
+ },
+ "room-library-below": {
+  "room": "Library, below ground",
+  "cloth": "bright emerald green"
+ },
+ "chibi-library": {
+  "room": "Library",
+  "cloth": "bright emerald green"
+ },
+ "room-colosseum-above": {
+  "room": "Colosseum, above ground",
+  "cloth": "scarlet with cream trim"
+ },
+ "room-colosseum-below": {
+  "room": "Colosseum, below ground",
+  "cloth": "scarlet with cream trim"
+ },
+ "chibi-colosseum": {
+  "room": "Colosseum",
+  "cloth": "scarlet with cream trim"
+ },
+ "room-salon-above": {
+  "room": "Salon, above ground",
+  "cloth": "plum purple"
+ },
+ "room-salon-below": {
+  "room": "Salon, below ground",
+  "cloth": "plum purple"
+ },
+ "chibi-salon": {
+  "room": "Salon",
+  "cloth": "plum purple"
+ },
+ "room-armory-above": {
+  "room": "Armory, above ground",
+  "cloth": "navy blue"
+ },
+ "room-armory-below": {
+  "room": "Armory, below ground",
+  "cloth": "navy blue"
+ },
+ "chibi-armory": {
+  "room": "Armory",
+  "cloth": "navy blue"
+ },
+ "room-museum-above": {
+  "room": "Museum, above ground",
+  "cloth": "teal"
+ },
+ "room-museum-below": {
+  "room": "Museum, below ground",
+  "cloth": "teal"
+ },
+ "chibi-museum": {
+  "room": "Museum",
+  "cloth": "teal"
+ },
+ "room-garden-above": {
+  "room": "Garden, above ground",
+  "cloth": "sunny yellow"
+ },
+ "room-garden-below": {
+  "room": "Garden, below ground",
+  "cloth": "sunny yellow"
+ },
+ "chibi-garden": {
+  "room": "Garden",
+  "cloth": "sunny yellow"
+ },
+ "room-zoo-above": {
+  "room": "Zoo, above ground",
+  "cloth": "leaf green"
+ },
+ "room-zoo-below": {
+  "room": "Zoo, below ground",
+  "cloth": "leaf green"
+ },
+ "chibi-zoo": {
+  "room": "Zoo",
+  "cloth": "leaf green"
+ },
+ "room-guild-hall-above": {
+  "room": "Guild Hall, above ground",
+  "cloth": "burgundy"
+ },
+ "room-guild-hall-below": {
+  "room": "Guild Hall, below ground",
+  "cloth": "burgundy"
+ },
+ "chibi-guild-hall": {
+  "room": "Guild Hall",
+  "cloth": "burgundy"
+ },
+ "room-farm-above": {
+  "room": "Farm, above ground",
+  "cloth": "straw yellow"
+ },
+ "chibi-farm": {
+  "room": "Farm",
+  "cloth": "straw yellow"
+ },
+ "room-pasture-above": {
+  "room": "Pasture, above ground",
+  "cloth": "barn red"
+ },
+ "chibi-pasture": {
+  "room": "Pasture",
+  "cloth": "barn red"
+ },
+ "room-hunters-lodge-above": {
+  "room": "Hunter's Lodge, above ground",
+  "cloth": "bright moss green"
+ },
+ "room-hunters-lodge-below": {
+  "room": "Hunter's Lodge, below ground",
+  "cloth": "bright moss green"
+ },
+ "chibi-hunters-lodge": {
+  "room": "Hunter's Lodge",
+  "cloth": "bright moss green"
+ },
+ "room-work-yard-above": {
+  "room": "Work Yard, above ground",
+  "cloth": "rust orange"
+ },
+ "room-work-yard-below": {
+  "room": "Work Yard, below ground",
+  "cloth": "rust orange"
+ },
+ "chibi-work-yard": {
+  "room": "Work Yard",
+  "cloth": "rust orange"
+ },
+ "room-mine-below": {
+  "room": "Mine, below ground",
+  "cloth": "ochre"
+ },
+ "chibi-mine": {
+  "room": "Mine",
+  "cloth": "ochre"
+ },
+ "room-workshop-above": {
+  "room": "Workshop, above ground",
+  "cloth": "moss green"
+ },
+ "room-workshop-below": {
+  "room": "Workshop, below ground",
+  "cloth": "moss green"
+ },
+ "chibi-workshop": {
+  "room": "Workshop",
+  "cloth": "moss green"
+ },
+ "room-tailor-above": {
+  "room": "Tailor's room, above ground",
+  "cloth": "rose pink"
+ },
+ "room-tailor-below": {
+  "room": "Tailor's room, below ground",
+  "cloth": "rose pink"
+ },
+ "chibi-tailor": {
+  "room": "Tailor's room",
+  "cloth": "rose pink"
+ },
+ "room-smithy-above": {
+  "room": "Smithy, above ground",
+  "cloth": "deep red"
+ },
+ "room-smithy-below": {
+  "room": "Smithy, below ground",
+  "cloth": "deep red"
+ },
+ "chibi-smithy": {
+  "room": "Smithy",
+  "cloth": "deep red"
+ },
+ "room-alchemy-lab-above": {
+  "room": "Alchemy Lab, above ground",
+  "cloth": "lilac"
+ },
+ "room-alchemy-lab-below": {
+  "room": "Alchemy Lab, below ground",
+  "cloth": "lilac"
+ },
+ "chibi-alchemy-lab": {
+  "room": "Alchemy Lab",
+  "cloth": "lilac"
+ },
+ "room-apothecary-above": {
+  "room": "Apothecary, above ground",
+  "cloth": "olive green"
+ },
+ "room-apothecary-below": {
+  "room": "Apothecary, below ground",
+  "cloth": "olive green"
+ },
+ "chibi-apothecary": {
+  "room": "Apothecary",
+  "cloth": "olive green"
+ },
+ "room-kitchen-above": {
+  "room": "Kitchen, above ground",
+  "cloth": "warm orange"
+ },
+ "room-kitchen-below": {
+  "room": "Kitchen, below ground",
+  "cloth": "warm orange"
+ },
+ "chibi-kitchen": {
+  "room": "Kitchen",
+  "cloth": "warm orange"
+ },
+ "room-brewery-above": {
+  "room": "Brewery, above ground",
+  "cloth": "bright tangerine orange"
+ },
+ "room-brewery-below": {
+  "room": "Brewery, below ground",
+  "cloth": "bright tangerine orange"
+ },
+ "chibi-brewery": {
+  "room": "Brewery",
+  "cloth": "bright tangerine orange"
+ },
+ "room-shrine-above": {
+  "room": "Shrine, above ground",
+  "cloth": "white with a broad saffron border"
+ },
+ "room-shrine-below": {
+  "room": "Shrine, below ground",
+  "cloth": "white with a broad saffron border"
+ },
+ "chibi-shrine": {
+  "room": "Shrine",
+  "cloth": "white with a broad saffron border"
+ },
+ "room-laboratory-above": {
+  "room": "Laboratory, above ground",
+  "cloth": "deep indigo edged in gold"
+ },
+ "room-laboratory-below": {
+  "room": "Laboratory, below ground",
+  "cloth": "deep indigo edged in gold"
+ },
+ "chibi-laboratory": {
+  "room": "Laboratory",
+  "cloth": "deep indigo edged in gold"
+ },
+ "room-scriptorium-above": {
+  "room": "Scriptorium, above ground",
+  "cloth": "russet brown"
+ },
+ "room-scriptorium-below": {
+  "room": "Scriptorium, below ground",
+  "cloth": "russet brown"
+ },
+ "chibi-scriptorium": {
+  "room": "Scriptorium",
+  "cloth": "russet brown"
+ },
+ "room-atelier-above": {
+  "room": "Atelier, above ground",
+  "cloth": "turquoise"
+ },
+ "room-atelier-below": {
+  "room": "Atelier, below ground",
+  "cloth": "turquoise"
+ },
+ "chibi-atelier": {
+  "room": "Atelier",
+  "cloth": "turquoise"
+ },
+ "room-mess-hall-above": {
+  "room": "Mess Hall, above ground",
+  "cloth": "red-and-white checked"
+ },
+ "room-mess-hall-below": {
+  "room": "Mess Hall, below ground",
+  "cloth": "red-and-white checked"
+ },
+ "chibi-mess-hall": {
+  "room": "Mess Hall",
+  "cloth": "red-and-white checked"
+ },
+ "room-tavern-above": {
+  "room": "Tavern, above ground",
+  "cloth": "forest green"
+ },
+ "room-tavern-below": {
+  "room": "Tavern, below ground",
+  "cloth": "forest green"
+ },
+ "chibi-tavern": {
+  "room": "Tavern",
+  "cloth": "forest green"
+ },
+ "room-bathhouse-above": {
+  "room": "Bathhouse, above ground",
+  "cloth": "aqua"
+ },
+ "room-bathhouse-below": {
+  "room": "Bathhouse, below ground",
+  "cloth": "aqua"
+ },
+ "chibi-bathhouse": {
+  "room": "Bathhouse",
+  "cloth": "aqua"
+ },
+ "room-laundry-above": {
+  "room": "Laundry, above ground",
+  "cloth": "lavender"
+ },
+ "room-laundry-below": {
+  "room": "Laundry, below ground",
+  "cloth": "lavender"
+ },
+ "chibi-laundry": {
+  "room": "Laundry",
+  "cloth": "lavender"
+ },
+ "room-infirmary-above": {
+  "room": "Infirmary, above ground",
+  "cloth": "pale sea green"
+ },
+ "room-infirmary-below": {
+  "room": "Infirmary, below ground",
+  "cloth": "pale sea green"
+ },
+ "chibi-infirmary": {
+  "room": "Infirmary",
+  "cloth": "pale sea green"
+ },
+ "room-common-room-above": {
+  "room": "Common Room, above ground",
+  "cloth": "warm terracotta"
+ },
+ "room-common-room-below": {
+  "room": "Common Room, below ground",
+  "cloth": "warm terracotta"
+ },
+ "chibi-common-room": {
+  "room": "Common Room",
+  "cloth": "warm terracotta"
+ },
+ "room-dormitory-above": {
+  "room": "Dormitory, above ground",
+  "cloth": "soft blue"
+ },
+ "room-dormitory-below": {
+  "room": "Dormitory, below ground",
+  "cloth": "soft blue"
+ },
+ "chibi-dormitory": {
+  "room": "Dormitory",
+  "cloth": "soft blue"
+ },
+ "room-prison-above": {
+  "room": "Prison, above ground",
+  "cloth": "rust red"
+ },
+ "room-prison-below": {
+  "room": "Prison, below ground",
+  "cloth": "rust red"
+ },
+ "chibi-prison": {
+  "room": "Prison",
+  "cloth": "rust red"
+ },
+ "room-torture-chamber-above": {
+  "room": "Discipline Hall, above ground",
+  "cloth": "deep wine red"
+ },
+ "room-torture-chamber-below": {
+  "room": "Discipline Hall, below ground",
+  "cloth": "deep wine red"
+ },
+ "chibi-torture-chamber": {
+  "room": "Discipline Hall",
+  "cloth": "deep wine red"
+ },
+ "room-thrall-mess-above": {
+  "room": "Servants' Mess, above ground",
+  "cloth": "undyed beige with dark brown stripes"
+ },
+ "room-thrall-mess-below": {
+  "room": "Servants' Mess, below ground",
+  "cloth": "undyed beige with dark brown stripes"
+ },
+ "chibi-thrall-mess": {
+  "room": "Servants' Mess",
+  "cloth": "undyed beige with dark brown stripes"
+ },
+ "room-discipline-yard-above": {
+  "room": "Drill Hall, above ground",
+  "cloth": "slate blue"
+ },
+ "room-discipline-yard-below": {
+  "room": "Drill Hall, below ground",
+  "cloth": "slate blue"
+ },
+ "chibi-discipline-yard": {
+  "room": "Drill Hall",
+  "cloth": "slate blue"
+ },
+ "room-captive-yard-above": {
+  "room": "Rest Hall, above ground",
+  "cloth": "faded teal"
+ },
+ "room-captive-yard-below": {
+  "room": "Rest Hall, below ground",
+  "cloth": "faded teal"
+ },
+ "chibi-captive-yard": {
+  "room": "Rest Hall",
+  "cloth": "faded teal"
+ },
+ "room-captive-market-above": {
+  "room": "Sale Hall, above ground",
+  "cloth": "saffron"
+ },
+ "room-captive-market-below": {
+  "room": "Sale Hall, below ground",
+  "cloth": "saffron"
+ },
+ "chibi-captive-market": {
+  "room": "Sale Hall",
+  "cloth": "saffron"
+ },
+ "room-brokers-hall-above": {
+  "room": "Broker's Hall, above ground",
+  "cloth": "emerald"
+ },
+ "room-brokers-hall-below": {
+  "room": "Broker's Hall, below ground",
+  "cloth": "emerald"
+ },
+ "chibi-brokers-hall": {
+  "room": "Broker's Hall",
+  "cloth": "emerald"
+ },
+ "room-war-room-above": {
+  "room": "War Room, above ground",
+  "cloth": "royal blue"
+ },
+ "room-war-room-below": {
+  "room": "War Room, below ground",
+  "cloth": "royal blue"
+ },
+ "chibi-war-room": {
+  "room": "War Room",
+  "cloth": "royal blue"
+ },
+ "room-arsenal-above": {
+  "room": "Arsenal, above ground",
+  "cloth": "khaki"
+ },
+ "room-arsenal-below": {
+  "room": "Arsenal, below ground",
+  "cloth": "khaki"
+ },
+ "chibi-arsenal": {
+  "room": "Arsenal",
+  "cloth": "khaki"
+ },
+ "room-inn-above": {
+  "room": "Inn, above ground",
+  "cloth": "warm red"
+ },
+ "room-inn-below": {
+  "room": "Inn, below ground",
+  "cloth": "warm red"
+ },
+ "chibi-inn": {
+  "room": "Inn",
+  "cloth": "warm red"
+ },
+ "room-reliquary-above": {
+  "room": "Reliquary, above ground",
+  "cloth": "deep purple"
+ },
+ "room-reliquary-below": {
+  "room": "Reliquary, below ground",
+  "cloth": "deep purple"
+ },
+ "chibi-reliquary": {
+  "room": "Reliquary",
+  "cloth": "deep purple"
+ },
+ "room-training-ground-above": {
+  "room": "Training Ground, above ground",
+  "cloth": "cornflower blue"
+ },
+ "room-training-ground-below": {
+  "room": "Training Ground, below ground",
+  "cloth": "cornflower blue"
+ },
+ "chibi-training-ground": {
+  "room": "Training Ground",
+  "cloth": "cornflower blue"
+ },
+ "room-training-pit-above": {
+  "room": "Training Pit, above ground",
+  "cloth": "burnt orange"
+ },
+ "room-training-pit-below": {
+  "room": "Training Pit, below ground",
+  "cloth": "burnt orange"
+ },
+ "chibi-training-pit": {
+  "room": "Training Pit",
+  "cloth": "burnt orange"
+ },
+ "room-market-above": {
+  "room": "Market, above ground",
+  "cloth": "red-and-yellow striped"
+ },
+ "room-market-below": {
+  "room": "Market, below ground",
+  "cloth": "red-and-yellow striped"
+ },
+ "chibi-market": {
+  "room": "Market",
+  "cloth": "red-and-yellow striped"
+ },
+ "room-contracts-office-above": {
+  "room": "Contracts Office, above ground",
+  "cloth": "sealing-wax red"
+ },
+ "room-contracts-office-below": {
+  "room": "Contracts Office, below ground",
+  "cloth": "sealing-wax red"
+ },
+ "chibi-contracts-office": {
+  "room": "Contracts Office",
+  "cloth": "sealing-wax red"
+ },
+ "room-warehouse-above": {
+  "room": "Warehouse, above ground",
+  "cloth": "canvas brown"
+ },
+ "room-warehouse-below": {
+  "room": "Warehouse, below ground",
+  "cloth": "canvas brown"
+ },
+ "chibi-warehouse": {
+  "room": "Warehouse",
+  "cloth": "canvas brown"
+ },
+ "room-embassy-above": {
+  "room": "Embassy, above ground",
+  "cloth": "royal purple"
+ },
+ "room-embassy-below": {
+  "room": "Embassy, below ground",
+  "cloth": "royal purple"
+ },
+ "chibi-embassy": {
+  "room": "Embassy",
+  "cloth": "royal purple"
+ },
+ "pano-plains": {
+  "room": "plains: wide green plains",
+  "cloth": ""
+ },
+ "pano-forest": {
+  "room": "forest: a deep temperate forest",
+  "cloth": ""
+ },
+ "pano-jungle": {
+  "room": "jungle: a lush tropical jungle",
+  "cloth": ""
+ },
+ "pano-riverlands": {
+  "room": "riverlands: rich riverlands",
+  "cloth": ""
+ },
+ "pano-savanna": {
+  "room": "savanna: a warm savanna",
+  "cloth": ""
+ },
+ "pano-hills": {
+  "room": "hills: green rolling hills",
+  "cloth": ""
+ },
+ "pano-mountains": {
+  "room": "mountains: high mountains",
+  "cloth": ""
+ },
+ "pano-waterside": {
+  "room": "waterside: a seaside coast",
+  "cloth": ""
+ },
+ "pano-marsh": {
+  "room": "marsh: a still marsh",
+  "cloth": ""
+ },
+ "pano-taiga": {
+  "room": "taiga: a northern taiga",
+  "cloth": ""
+ },
+ "pano-tundra": {
+  "room": "tundra: a cold tundra",
+  "cloth": ""
+ },
+ "pano-desert": {
+  "room": "desert: a hot desert",
+  "cloth": ""
+ },
+ "pano-volcanic": {
+  "room": "volcanic: a volcanic land",
+  "cloth": ""
+ }
+}

@@ -97,8 +97,10 @@ async function poll() {
     let saved = 0, failed = 0, cost = 0;
     const log = readJ(COST, []);
     if (b.output_file_id) {
-      const text = (await api(`files/${b.output_file_id}/content`, { raw: true })).toString('utf8');
-      for (const line of text.split('\n')) {
+      const buf = await api(`files/${b.output_file_id}/content`, { raw: true }); // 40 room sheets pass 512 MB: split the Buffer, one line at a time
+      for (let s = 0; s < buf.length;) {
+        let e = buf.indexOf(10, s); if (e < 0) e = buf.length;
+        const line = buf.subarray(s, e).toString('utf8'); s = e + 1;
         if (!line.trim()) continue;
         const o = JSON.parse(line), body = o.response?.body;
         if (!body?.data) { failed++; fs.appendFileSync(path.join(here, 'errors.jsonl'), JSON.stringify({ id: o.custom_id, batch: bt.id, error: body?.error ?? o.error ?? o.response?.status_code }) + '\n'); continue; }
@@ -126,13 +128,21 @@ if (mode === 'dry') {
   else { for (const r of all) console.log(r.stage, r.id, r.body.size, r.ref ? path.basename(r.ref) : ''); console.log(all.length, 'requests, est $' + all.reduce((a, r) => a + EST[r.kind], 0).toFixed(2)); }
 } else if (mode === 'submit') {
   const stage = +rest[0], all = requests().filter((r) => r.stage === stage && !has(r.id));
-  if (stage === 2) for (const r of all) { const src = path.basename(r.ref, '.png'); if (!has(src)) { console.error('room sheet missing for', r.id); process.exit(1); } makeRef(src); }
-  await submit(all.filter((r) => stage !== 2 || fs.existsSync(r.ref)));
+  // stage 2 goes out in parts: a chibi sheet is submitted once its room sheet is in (the rest wait for the next submit)
+  const ready = all.filter((r) => stage !== 2 || has(path.basename(r.ref, '.png')));
+  if (stage === 2) { for (const r of ready) makeRef(path.basename(r.ref, '.png')); console.log('waiting for their room sheet:', all.length - ready.length); }
+  await submit(ready);
 } else if (mode === 'redo') {
   const all = requests().filter((r) => rest.includes(r.id));
   for (const r of all) if (has(r.id)) fs.renameSync(path.join(RAW, r.id + '.png'), path.join(RAW, 'old', `${r.id}-${Date.now()}.png`));
   for (const r of all) if (r.stage === 2) { const src = path.basename(r.ref, '.png'); fs.rmSync(path.join(REF, src + '.png'), { force: true }); makeRef(src); }
   await submit(all);
 } else if (mode === 'poll') await poll();
+else if (mode === 'rows') { // check.py's labels
+  const o = {};
+  for (const b of BUILDINGS) { for (const pl of b.places) o[`room-${slug(b.key)}-${pl}`] = { room: `${b.short.replace(/^the /, '')}, ${pl} ground`, cloth: b.cloth }; o[`chibi-${slug(b.key)}`] = { room: b.short.replace(/^the /, ''), cloth: b.cloth }; }
+  for (const k of Object.keys(BIOMES)) o[`pano-${k}`] = { room: k + ': ' + BIOMES[k].land.split(':')[0], cloth: '' };
+  fs.writeFileSync(path.join(here, 'rows.json'), JSON.stringify(o, null, 1)); console.log(Object.keys(o).length, 'rows');
+}
 else if (mode === 'cost') console.log('spent $' + spent().toFixed(3), 'of cap $' + CAP);
 else console.error('usage: node full.mjs dry|submit 1|2|poll|redo <id>...|cost');
