@@ -132,7 +132,7 @@ function spendCat(s: GameState, cmd: Command): string {
 }
 const SPEND = ['wages', 'builds', 'upgrades', 'unlocks', 'goldLevels', 'boosts', 'tiles', 'research', 'mktGoods', 'tickets', 'premiums', 'vaults', 'heal', 'starUps', 'other', 'decay'];
 /**
- * E-0353: a merc's basket as the engine sets it for the week to come (week.ts baskets and draws, without Fat / Skinny, Need Drain,
+ * E-0353: a merc's basket as the engine sets it for the week to come (week.ts baskets and draws, without Need Drain,
  * Need Met Free or a short good's share): WP of goods a week (each goods item's share x its tier's budget, D-0791) and item points.
  */
 function basketOf(s: GameState, m: Merc): [number, number] {

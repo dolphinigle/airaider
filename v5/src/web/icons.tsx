@@ -10,7 +10,7 @@ import type { Lean, LeanResult, Merc, Strength } from '../engine/types';
 import { SKILL_ATTR, type JobDef, type SkillName } from '../engine/data';
 import type { IconShape } from '../engine/index';
 import {
-  P, skillAttrText, BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, WHO_GLYPH, jobWho, leanIcon, leanShape, leanTip, qualityGlyph, raceLabel, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons, starColor, VALUE_GLYPH, valueStar,
+  P, skillAttrText, traitKindLabel, BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, WHO_GLYPH, jobWho, leanIcon, leanShape, leanTip, qualityGlyph, raceLabel, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons, starColor, VALUE_GLYPH, valueStar,
 } from '../engine/index';
 import { tip } from './kit/tip';
 import { Modal } from './kit/frames';
@@ -83,7 +83,7 @@ export function SkillStar({ name, star, battle, lean, level }: { name: string; s
 }
 /** A trait as an icon (race, gender, body, mark, personality, mood): the name and kind in the tooltip. */
 export const TraitIcon = ({ kind, name, lean, extra }: { kind: string; name: string; lean?: boolean; extra?: string }) =>
-  <Icon shape="trait" glyph={<TraitArt kind={kind} name={name} />} lean={lean} tip={[kind === 'race' ? raceLabel(name) : name.charAt(0).toUpperCase() + name.slice(1), `${kind.charAt(0).toUpperCase() + kind.slice(1)}${lean ? ', from a lean on the Unknown' : ''}`, extra ?? '']} />;
+  <Icon shape="trait" glyph={<TraitArt kind={kind} name={name} />} lean={lean} tip={[kind === 'race' ? raceLabel(name) : name.charAt(0).toUpperCase() + name.slice(1), `${traitKindLabel(kind)}${lean ? ', from a lean on the Unknown' : ''}`, extra ?? '']} />;
 /** A relic quality as an icon with its star row (D-1178: it works at its own stars). */
 export function QualityStar({ group, value, star, lean, hit }: { group: string; value: string; star: number; lean?: boolean; hit?: boolean }) {
   return (

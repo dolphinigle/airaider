@@ -179,6 +179,7 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     if (req.work.n) for (const k of out.work as string[]) expect(m.skills[k as keyof typeof m.skills]).toBeTruthy();
     for (const k of req.known) expect(m.skills[k as keyof typeof m.skills]).toBeTruthy(); // D-0466: the given facts (the wild, a lean's skill) stand
     expect(m.name).toBe(m0.name); // D-1186: the engine's name; a name in the reply is ignored
+    expect(m.job).toBe(bestSkill(m)); // D-1211: the work pose's trade follows the picks that landed
     expect(m.backstory).toBe('A cold wind moves through the reeds.');
     expect(s2.rng).toEqual(s.rng); // ui-ai.md checklist 18
     expect(aiRequests(s2).filter(r => r.kind === 'abilities').length).toBe(1); // D-0561 item 8: one fight call a merc

@@ -4,7 +4,7 @@
 // the emoji.
 
 import { useState } from 'react';
-import { BACKGROUNDS, BODY_AXES, FIGHT_STYLES, GENDERS, MARKS, MOODS, PERSONALITY_PAIRS, RACES, traitGlyph } from '../engine/data';
+import { BACKGROUNDS, BODY_AXES, FIGHT_STYLES, GENDERS, MARKS, MOODS, PERSONALITY_PAIRS, RACES, SIZE_TRAITS, traitGlyph } from '../engine/data';
 
 /** A trait's picture path: kind and name, lower case, spaces as hyphens. */
 export const traitImg = (kind: string, name: string): string => `img/traits/${kind}-${name.toLowerCase().replace(/ /g, '-')}.png`;
@@ -12,12 +12,12 @@ export const traitImg = (kind: string, name: string): string => `img/traits/${ki
 const LOOKS = ['Handsome', 'Very Handsome', 'Beautiful', 'Very Beautiful', 'Ugly', 'Very Ugly'];
 /** Every trait with a picture, by kind (the lists the game deals from). */
 export const TRAIT_ART: Record<string, readonly string[]> = {
-  race: RACES, gender: GENDERS, background: Object.keys(BACKGROUNDS), body: [...new Set([...BODY_AXES.flat(), ...LOOKS])], mark: MARKS,
+  race: RACES, gender: GENDERS, background: Object.keys(BACKGROUNDS), body: [...new Set([...BODY_AXES.flat(), ...SIZE_TRAITS, ...LOOKS])], mark: MARKS,
   personality: PERSONALITY_PAIRS.flat(), mood: MOODS, style: [...new Set(Object.values(FIGHT_STYLES).flat())],
 };
 const HAS_IMG = new Set(Object.entries(TRAIT_ART).flatMap(([k, ns]) => ns.map(n => traitImg(k, n))));
 /** The icon key's trait sets (ICON_SETS labels) to their trait kind. */
-export const SET_KIND: Record<string, string> = { Race: 'race', Gender: 'gender', 'Body traits': 'body', Marks: 'mark', Personality: 'personality', Mood: 'mood' };
+export const SET_KIND: Record<string, string> = { Race: 'race', Gender: 'gender', 'Body type': 'build', 'Body traits': 'body', Marks: 'mark', Personality: 'personality', Mood: 'mood' };
 
 export function TraitArt({ kind, name, className }: { kind: string; name: string; className?: string }) {
   const src = traitImg(kind, name), [bad, setBad] = useState('');

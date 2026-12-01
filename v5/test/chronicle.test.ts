@@ -51,7 +51,7 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
       // D-1153 (D-1103 point 635): no random event before week 10, so week 3's scripted good event (Dry Logs) is gone
       '3 event 2: An Old Comrade: An old comrade from Orc Horde sends Garlak Flintshank word from home.',
       "3 moment 0: Awaz and Bruzzog got in each other's way around the fort.",
-      '3 injured 0: Garlak Flintshank was hurt: Twisted Ankle (1★) at the taken temple.',
+      '3 injured 0: Garlak Flintshank was hurt: Ringing Ears (1★) at the taken temple.',
       '3 quest_lost 0: Garlak Flintshank lost the quest "Secure the taken temple" at the taken temple, on easy.',
     ]);
     const first = s.chronicle![5]!;
@@ -70,7 +70,7 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
       'Y1 Spr | Garlak said something that stung Awaz around the fort. | Common | 1',
       // D-1153 (point 635): week 3's Dry Logs gone (no random event before week 10)
       'Y1 Sum | An Old Comrade: An old comrade from Orc Horde sends Garlak Flintshank word from home. | Uncommon | 1', // D-1127: a solo moment
-      'Y1 Sum | Garlak Flintshank was hurt: Twisted Ankle (1★) at the taken temple. | Common | 1',
+      'Y1 Sum | Garlak Flintshank was hurt: Ringing Ears (1★) at the taken temple. | Common | 1',
       'Y1 Sum | Garlak Flintshank lost the quest "Secure the taken temple" at the taken temple, on easy. | Common | 1',
     ]);
     // Awaz Matini never went: only its joining and, as one of the whole company, the first win and (D-1126) the week's event; D-1127: its moments of the week

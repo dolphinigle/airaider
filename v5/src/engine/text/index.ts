@@ -66,7 +66,7 @@ const RACE_FLAVOR: Record<string, string> = { wolfkin: 'a tail swishing under th
   northerner: 'Viking-built, from the cold north', westerner: 'from the western kingdoms', easterner: 'from the far eastern lands', southerner: 'from the sunlit south' };
 const BODY_FLAVOR: Record<string, string> = {
   Strong: 'lifts the bench to sweep under it', Weak: 'thin wrists', Tough: 'shrugs off the cold', Frail: 'a cough in the cold', Nimble: 'never spills a drop', Clumsy: 'already knocked over a stool',
-  Clever: 'answers before the question ends', Dim: 'a slow, friendly stare', Tall: 'ducks under every beam', Short: 'feet that do not reach the floor', Fat: 'a third bowl of stew', Skinny: 'all elbows',
+  Clever: 'answers before the question ends', Dim: 'a slow, friendly stare', Tall: 'ducks under every beam', Short: 'feet that do not reach the floor',
 };
 // D-1178: the six Types
 const TYPE_FLAVOR: Record<string, string> = {

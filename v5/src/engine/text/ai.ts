@@ -187,7 +187,7 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
   put(s, {
     id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, thrall: m.thrall, fixed, ...(m.captive ? { captive: true as const } : {}),
     race: raceForAi(traitOf(m, 'race')), gender: traitOf(m, 'gender'), background: traitOf(m, 'background'),
-    traits: m.traits.filter(t => ['body', 'mark', 'personality'].includes(t.kind)).map(t => t.name), // D-0624: mood traits stay off (mechanics; they drew doom lines)
+    traits: m.traits.filter(t => ['body', 'build', 'mark', 'personality'].includes(t.kind)).map(t => t.name), // D-0624: mood traits stay off (mechanics; they drew doom lines); D-1212: the Body type rides along
     found: m.ticket ? foundWords(m.ticket) : '',
     known, fights, ...(does && !m.captive ? { does } : {}),
     work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
@@ -629,6 +629,7 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   if (open && !req.fixed && m.deal) {
     const work = (ok.work as SkillName[] | undefined) ?? m.deal.picked.work, battle = (ok.battle as BattleSkill[] | undefined) ?? m.deal.picked.battle;
     if (!sameSet(work, m.deal.picked.work) || !sameSet(battle, m.deal.picked.battle)) repick(s, m, work, battle); // the engine's own picks: nothing moves
+    m.job = bestSkill(m); // D-1211: the work pose's trade follows the picks that landed, then stays fixed
   }
   if (open && ok.quarters && m.quarters && !m.captive && !m.thrall) m.quarters = ok.quarters as Record<string, string[]>; // D-1145: its own Quarters goods (picks: only while not shown)
   if (typeof ok.persona === 'string') m.persona = ok.persona;

@@ -41,6 +41,8 @@ export * from './starup';
 export * from './archetypes';
 export * from './value';
 export * from './artisan';
+export * from './body';
+import { ART_RACE, applyArtDrawn, applyArtKeep, applyBodyDeal, applyEdit } from './body';
 import { artisanOf, artisanSkill, craftLeans, craftSkill, leanKind, madeText, materialOf, noticeOn, reliquaryMaterial, shrinkValue, subtypesText, craftOptions, ticketMade } from './artisan';
 import { fallbackPersona, unitArchetypes } from './archetypes';
 import { applyStarUp, starUpChoices } from './starup';
@@ -668,6 +670,8 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   // D-0619: the Persona with the AI off (and when the reply's is rejected): the first dealt archetype, hashed (no s.rng draw)
   const arch = unitArchetypes(s.seed, m)[0];
   if (arch) { m.persona = fallbackPersona([arch]); m.archetypes = [arch.name]; }
+  applyBodyDeal(s.seed, m); // D-1211, D-1212: body, height, bulge, fur and the Body type, Tall, Short traits (hashed, no s.rng draw)
+  m.job = bestSkill(m);     // D-1211: the work pose's trade (set again when the recruit call's work picks land)
   m.hp = maxHp(m);
   if (held) { const k = artKey(m); if (k) m.art = k; } // D-0911: a held unit's image is fixed now and kept, also if it converts to a merc
   return m;
@@ -1082,7 +1086,6 @@ export function topSkill(m: Pick<Merc, 'skills'>, skip?: ReadonlySet<SkillName>)
 /** Skills whose art row is not made yet: the sheet falls back to the unit's next-highest skill. Empty since Berserk's 12 sheets landed (E-0041). */
 export const ART_PENDING: ReadonlySet<SkillName> = new Set<SkillName>();
 /** D-0818, E-0354: each of the four human races has its own sheets. */
-const ART_RACE: Record<Race, string> = { northerner: 'northerner', westerner: 'westerner', easterner: 'easterner', southerner: 'southerner', elf: 'elf', wolfkin: 'wolfkin', catfolk: 'catkin', dragonkin: 'dragonkin', orc: 'orc' };
 /**
  * D-0561 item 13, D-0576: a combat skill's art slug is its fight style's row key in the E-0208 unit art table (E-0213 cut it); Unorthodox has
  * one row per class, and the Spirit class's Nature is "spirit-nature" (the work skill Nature keeps "nature").
@@ -1275,6 +1278,11 @@ export function rosterChoices(s: GameState): Choice[] {
     if (m) {
       out.push({ id: 'dm', label: `Dismiss ${m.name} for good`, group: 'dismiss', cmd: { t: 'dismiss', unit: m.id } });
     }
+    // D-1215: a finished regenerate waits beside the old art until the player keeps one
+    if (m?.artNew) {
+      out.push({ id: 'artn', label: 'Keep new art', group: 'art', cmd: { t: 'artKeep', merc: m.id, keep: 'new' } });
+      out.push({ id: 'arto', label: 'Keep old art', group: 'art', cmd: { t: 'artKeep', merc: m.id, keep: 'old' } });
+    }
   }
   // D-0304: reveals and the hire / keep / pass that follow, on the Unknowns screen and on the Reward screen
   if ((plan && sc === 'unknowns') || (s.phase === 'reward' && sc === 'reward')) {
@@ -1305,6 +1313,9 @@ export function rosterChoices(s: GameState): Choice[] {
   // D-1102 point 6: the Market no longer reveals the Unknowns (was X2's multi-pull there); they open on the Unknowns screen
   return out;
 }
+
+/** A unit on the roster (merc, thrall) or in the pens (captive). */
+const rosterUnit = (s: GameState, id: string): Merc | undefined => findUnit(s, id) ?? s.roster.pens.find(x => x.id === id);
 
 /** Apply a RosterCommand (already checked against choices()). */
 export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEvent[]): void {
@@ -1354,6 +1365,10 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
       return;
     }
     case 'starUp': return applyStarUp(s, cmd, ev); // D-0474
+    // D-1216: edits on any unit on the roster or in the pens; D-1215: the regenerate's art and the player's keep
+    case 'edit': { const m = rosterUnit(s, cmd.merc); return m ? applyEdit(m, cmd.field, cmd.value, ev) : err(ev, 'No such unit.'); }
+    case 'artDrawn': return applyArtDrawn(rosterUnit(s, cmd.merc), cmd.look, cmd.art, ev);
+    case 'artKeep': return applyArtKeep(rosterUnit(s, cmd.merc), cmd.keep, ev);
     default: err(ev, `roster: unknown command`);
   }
 }

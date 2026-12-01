@@ -98,6 +98,29 @@ export interface Merc {
   /** D-1103 points 538-540, 594-595 (D-1136): its own Quarters goods, `picks` a tier at T2-T4 from the tier's fixed pool, optional extras
    *  beside the fixed goods; dealt when the unit is made from a hashed stream (the AI-off path; the AI's pick from the bio is not built). */
   quarters?: Record<string, string[]>;
+  // D-1211, D-1216 (design/unit-art.md section 2): the art deal at recruit (roster dealBody, hashed: no s.rng draw), stored; absent on older saves
+  body?: string;           // the art table's body word (hunk, bara, curvy, ...): also its Body type trait
+  heightCm?: number;       // a height of the table's rows with that body; the player may edit it (clamped to the table's range)
+  job?: WorkSkill;         // the work pose's trade: its best work skill once the recruit call's picks land, then fixed
+  bulge?: boolean;         // men only, D-0838's shares; absent: none
+  fur?: 'furry' | 'ears' | 'scales'; // kin men: wolfkin and catfolk furry or ears, dragonkin scales
+  lore?: string;           // D-1216: the player's own lore line (no AI call; it steers the next regenerate)
+  look?: UnitLook;         // D-1211: the look the last kept regenerate wrote (absent: never regenerated)
+  artSet?: ArtSet;         // D-1215: its own drawn art (absent: the shared sheet by artKey)
+  artNew?: { look: UnitLook; art: ArtSet }; // a finished regenerate waiting for Keep new / Keep old
+}
+
+/** D-1215: a regenerated unit's art on disk (paths only, never bytes): `base` + '-idle.webp' etc. (e.g. 'img/gen/m12-lx3k/u'). */
+export interface ArtSet { base: string; drawnCm: number; week: number; checks: { ok: boolean; flags: string[] }; costUsd: number }
+/** D-1209, D-1211: the look one regenerate wrote (the unit-art build() fills it); each field's source is a dealt idea number or 'own'. */
+export interface UnitLook {
+  seed: number;
+  look: { look: string; clothes: string; gear: string; colours: { name: string; hex: string; source: string }[] };
+  carried?: string;
+  poses: Record<string, string>;
+  faces: Record<string, string>;
+  sources: Record<string, string>;
+  spec: Record<string, unknown>;
 }
 
 /**
@@ -209,7 +232,11 @@ export type RosterCommand =
   | { t: 'keep'; unit: string }                     // D-0428: a met Stranger from a captive ticket → a free pen, as a captive
   | { t: 'toPens'; unit: string }                   // D-0857 point 1: a thrall back to the pens, free and at once (a free pen)
   | { t: 'pass'; unit: string }                     // let a met Stranger go
-  | { t: 'starUp'; unit: string; skill: SkillName }; // D-0308, D-0468, D-0474: raise one held skill of a merc or thrall ½★ for gold and goods (the Library first)
+  | { t: 'starUp'; unit: string; skill: SkillName } // D-0308, D-0468, D-0474: raise one held skill of a merc or thrall ½★ for gold and goods (the Library first)
+  // D-1216: the player's edits, stored as typed, no AI call (free text: outside choices, like theme); any unit on the roster or in the pens
+  | { t: 'edit'; merc: string; field: 'name' | 'height' | 'archetype' | 'lore'; value: string }
+  | { t: 'artDrawn'; merc: string; look: UnitLook; art: ArtSet } // D-1215: a regenerate's result (the server's, async like aiText): waits as artNew
+  | { t: 'artKeep'; merc: string; keep: 'new' | 'old' };          // the player's pick while artNew waits (Claude's proposal, unit-art.md section 3)
 
 export type RosterEvent =
   | { t: 'levelUp'; unit: string; level: number; text: string }

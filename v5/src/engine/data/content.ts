@@ -50,7 +50,7 @@ export const isWorkSkill = (s: string): s is WorkSkill => (WORK_SKILLS as readon
 
 // ------------------------------------------------------------ traits (mercs.md Traits, D-0298)
 
-export type TraitKind = 'race' | 'gender' | 'background' | 'body' | 'mark' | 'personality' | 'mood' | 'injury' | 'style'; // D-0584: a fighter's style is a trait
+export type TraitKind = 'race' | 'gender' | 'background' | 'body' | 'build' | 'mark' | 'personality' | 'mood' | 'injury' | 'style'; // D-0584: a fighter's style is a trait; D-1212: 'build' is the Body type
 
 /** D-0818: the four human peoples are races in their own right (Northerner, Westerner, Easterner, Southerner); "human" is no race value. */
 export const HUMAN_RACES = ['northerner', 'westerner', 'easterner', 'southerner'] as const;
@@ -128,16 +128,21 @@ export const PERSONALITY_PAIRS: [string, string][] = [
 /** Attribute shifts of the traits that have them (D-0298 Traits), in whole tenths (D-0457: +1 is 10). Effects beyond attributes (wage, output, Morale, damage) are read by name. */
 export const TRAIT_ATTRS: Record<string, Partial<Record<Attr, number>>> = {
   Strong: { STR: 10 }, Weak: { STR: -10 }, Tough: { CON: 10 }, Frail: { CON: -10 }, Nimble: { DEX: 10 }, Clumsy: { DEX: -10 }, Clever: { INT: 10 }, Dim: { INT: -10 },
-  Fat: { CON: 10 }, Skinny: { CON: -10 }, Handsome: { CHA: 10 }, 'Very Handsome': { CHA: 20 }, Beautiful: { CHA: 10 }, 'Very Beautiful': { CHA: 20 }, Ugly: { CHA: -10 }, 'Very Ugly': { CHA: -20 },
+  Handsome: { CHA: 10 }, 'Very Handsome': { CHA: 20 }, Beautiful: { CHA: 10 }, 'Very Beautiful': { CHA: 20 }, Ugly: { CHA: -10 }, 'Very Ugly': { CHA: -20 },
   Brave: { STR: 10, DEX: -10 }, Craven: { DEX: 10, STR: -10 }, Calm: { CON: 10, STR: -10 }, Wrathful: { STR: 10, CON: -10 }, Humble: { CON: 10, CHA: -10 }, Proud: { CHA: 10, CON: -10 },
   Patient: { CON: 10, DEX: -10 }, Reckless: { DEX: 10, CON: -10 }, Gregarious: { CHA: 10, INT: -10 }, Quiet: { INT: 10, CHA: -10 }, Kind: { CHA: 10, STR: -10 }, Cruel: { STR: 10, CHA: -10 },
   Stubborn: { STR: 10, INT: -10 }, Fickle: { INT: 10, STR: -10 }, Zealous: { CON: 10, INT: -10 }, Cynical: { INT: 10, CON: -10 }, Chaste: { INT: 10, DEX: -10 }, Lustful: { DEX: 10, INT: -10 },
   Honest: { CHA: 10, DEX: -10 }, Deceitful: { DEX: 10, CHA: -10 },
 };
-/** Body axes (D-0298): one trait per axis at most. */
+/** Body axes (D-0298): one trait per axis at most. D-1212: Fat and Skinny are gone; Tall and Short are no longer dealt here but follow the
+ *  dealt height (SIZE_TRAITS, roster sizeTrait); the dealt body shows as the Body type trait (kind 'build'). */
 export const BODY_AXES: [string, string][] = [
-  ['Strong', 'Weak'], ['Tough', 'Frail'], ['Nimble', 'Clumsy'], ['Clever', 'Dim'], ['Tall', 'Short'], ['Fat', 'Skinny'], ['Handsome', 'Ugly'],
+  ['Strong', 'Weak'], ['Tough', 'Frail'], ['Nimble', 'Clumsy'], ['Clever', 'Dim'], ['Handsome', 'Ugly'],
 ];
+/** D-1212: the two body traits the height sets (top and bottom fifth of the race and gender's art-table heights). */
+export const SIZE_TRAITS = ['Tall', 'Short'] as const;
+/** D-1212: the Body type trait's names, the art tables' body words capitalised (men's, then women's). */
+export const BODY_TYPES = ['Hunk', 'Bara', 'Musclegut', 'Bear', 'Lean', 'Mature', 'Slender', 'Curvy', 'Voluptuous', 'Athletic', 'Thick'] as const;
 export const MARKS = ['Sharp-eyed', 'Scarred'] as const;
 export const MOODS = ['Depressive', 'Pessimist', 'Optimist', 'Sanguine'] as const;
 

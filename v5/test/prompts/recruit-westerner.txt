@@ -2,37 +2,36 @@
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a European or Greco-Roman human man, once a priest. How they were met: a drifter from the salt marsh.
-Traits: Lazy, Cruel, Reckless.
-They already know Doctor (wounds and sickness), Intimidation (threats).
+A character's card: Rosinberg Hoglund, a European or Greco-Roman human man, once a wizard. How they were met: a drifter from the salt marsh.
+Traits: Cruel, Lustful, Bear, Tall.
+They already know Doctor (wounds and sickness), Alchemy (potions and poisons).
 They fight with Magic (battle spells).
-background: their exact former trade in one or two words, a specific kind of priest.
-name: a given name that fits them, starting with Ya.
+background: their exact former trade in one or two words, a specific kind of wizard.
 Archetypes that fit them, and how each talks:
-- slacker: lazy drawl, yawns; dodges work wherever they can
-- laid-back: relaxed, "no rush"; tells you to slow down and take it easy
 - blunt: plain and direct; says exactly what they think of you, no softening
 - bully: pushy and rough; sneers at anyone who looks soft
-- masochist: cheery about pain; shows off bruises, wants the rough work
+- two-faced: sweet to your face; fishes for gossip about the others
+- narcissist: admires themselves out loud; fishes for compliments on their hair
+- bad boy: cocky, grins; scorns rules and anyone who follows them
 - wild barbarian: loud short bursts, grunts; hungry for meat, hates sitting still
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 voice: the one of the archetypes you took that leads how they talk.
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
 speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark like the Remark below.
-greeting: their first words to the leader, a stranger, starting with what they do, Magic (battle spells), in their own words; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+greeting: their first words to the leader, a stranger, starting with what they do, Doctor (wounds and sickness), in their own words; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
 lines: what they say when given a job, sent on a quest, or given an item: two of each, three to seven words, plain, not about any one job, quest or item, as "Fine. I'll get started."
-bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far; anyone else in it goes by a role (a mentor, a captain), never a name.
 quarters: what they would like to keep in their room, to suit who they are, even before they own it: two different goods from each list.
 - simple: rugs, candles, wool, linen, pottery, woodenware, flowers, fruit, parchment, ink, games, charms, instruments, art, hats, boots, practice weapons, leather, pipeweed, mead
 - fine: velvet, figurines, glassware, armaments, cloak, gloves, buckles, incense, soap, wine, moonshine, sweet resin, holy water, potion, cages, poison, bombs, dye, iron tools, honey
 - rich: fine art, jewelry, gems, fine clothes, fine boots, mail, fragrance, lotions, liqueur, tea, sweets, opium, beasts, steel tools, medicines, books, magic scrolls
 Bio and speech fit in a hundred forty characters. Examples from other characters:
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
-Greeting (Tough survivor): You the one hiring? I can live off the land. Don't need much looking after.
-Greeting (Smug opportunist): Hey, Chief. I make bows. I shoot 'em better than anyone here. What's it pay?
-Card line (Cynical saint): Bless you. You still look awful.
-Remark: My feet hurt from all that walking.
+Greeting (Lazy delinquent): Yeah, I raised hogs. I can boss people around. I'm not lifting stuff, though.
+Greeting (Cynical saint): I look after animals, and people. Your lot look like they need it.
+Card line (Stoic himbo): Fed the horses. Should I feed them again?
+Remark: Whoever made the porridge, thank you.
 
 === schema
 {
@@ -40,7 +39,6 @@ Remark: My feet hurt from all that walking.
  "additionalProperties": false,
  "required": [
   "background",
-  "name",
   "archetypes",
   "persona",
   "voice",
@@ -55,19 +53,16 @@ Remark: My feet hurt from all that walking.
   "background": {
    "type": "string"
   },
-  "name": {
-   "type": "string"
-  },
   "archetypes": {
    "type": "array",
    "items": {
     "type": "string",
     "enum": [
-     "slacker",
-     "laid-back",
      "blunt",
      "bully",
-     "masochist",
+     "two-faced",
+     "narcissist",
+     "bad boy",
      "wild barbarian"
     ]
    },
@@ -80,11 +75,11 @@ Remark: My feet hurt from all that walking.
   "voice": {
    "type": "string",
    "enum": [
-    "slacker",
-    "laid-back",
     "blunt",
     "bully",
-    "masochist",
+    "two-faced",
+    "narcissist",
+    "bad boy",
     "wild barbarian"
    ]
   },

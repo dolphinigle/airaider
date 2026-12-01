@@ -221,7 +221,8 @@ describe('mercs.md checklist: rolling a merc', () => {
       const pers = m.traits.filter(t => t.kind === 'personality').map(t => t.name);
       expect(pers.length).toBeGreaterThanOrEqual(1); expect(pers.length).toBeLessThanOrEqual(3);
       for (const [a, b] of PERSONALITY_PAIRS) expect(pers.includes(a) && pers.includes(b)).toBe(false);
-      expect(m.traits.filter(t => t.kind === 'body').length).toBeLessThanOrEqual(2);
+      expect(m.traits.filter(t => t.kind === 'body' && t.name !== 'Tall' && t.name !== 'Short').length).toBeLessThanOrEqual(2); // D-1212: Tall or Short follow the height
+      expect(m.traits.filter(t => t.kind === 'build')).toHaveLength(1);
       expect(TRAIT_ATTRS[m.traits.find(t => t.kind === 'background')!.name]).toBeUndefined();
     }
   });
@@ -296,23 +297,6 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
     expect(paid).toBe(s.roster.mercs.reduce((a, m) => a + wage(m), 0));
     expect(paid).toBeGreaterThan(0);
     expect(s.gold).toBe(-paid);
-  });
-  it('D-0298 Build axis: a Fat merc eats +25% food and a Skinny one −25%; its Food score is unchanged', () => {
-    const s = game(4);
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 1);
-    const [a, b, c] = s.roster.mercs as [Merc, Merc, Merc];
-    for (const m of [a, b, c]) m.traits = m.traits.filter(t => t.name !== 'Fat' && t.name !== 'Skinny');
-    b.traits.push({ kind: 'body', name: 'Fat' });
-    c.traits.push({ kind: 'body', name: 'Skinny' });
-    s.base.buildings['Mess Hall']!.jobs[0]!.workers.push(a.id);
-    s.stock = { vegetables: 100 };
-    const ev: GameEvent[] = [];
-    runHomeWork(s, [], ev);
-    consumeNeeds(s, ev);
-    const q = P.morale.levelWp[0]!; // the vegetables item's WP a merc-week (vegetables at 1 WP)
-    expect(100 - s.stock.vegetables!).toBeCloseTo(q * (1 + 1.25 + 0.75));
-    expect(b.needs.Food).toBeCloseTo(a.needs.Food!);
-    expect(c.needs.Food).toBeCloseTo(a.needs.Food!);
   });
 });
 

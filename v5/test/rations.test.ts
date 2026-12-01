@@ -48,7 +48,7 @@ describe('D-0452: the starting stock', () => {
     const view = rationView({ ...s, screen: { name: 'base' } });
     expect(view.map(r => r.need)).toEqual([...BASIC_NEEDS]);
     expect(view.find(r => r.need === 'Food')).toMatchObject({ goods: ['vegetables'], stock: s.stock.vegetables });
-    const drink = view.find(r => r.need === 'Drink')!; // Drink: no trait changes the draw (Fat and Skinny eat more or less Food)
+    const drink = view.find(r => r.need === 'Drink')!; // Drink: no trait changes the draw
     expect(drink).toMatchObject({ goods: ['water'], stock: s.stock.water });
     const loss = draw + (s.stock.water! - draw) * P.base.decay.goods; // D-0790: the week's draw, then decay on what is left
     expect(drink.change).toBeCloseTo(-loss, 5);
@@ -63,7 +63,7 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     s.base.flows = {};
     consumeNeeds(s, ev, fed);
     for (const need of BASIC_NEEDS) {
-      const g = RATION_GOOD[need]!, eats = need === 'Food' ? s.roster.mercs.reduce((a, m) => a + 1 + m.traits.reduce((x, t) => x + (P.roster.traitFood[t.name] ?? 0), 0), 0) : n;
+      const g = RATION_GOOD[need]!, eats = n; // D-1212: no trait changes a draw (Fat and Skinny are gone)
       expect(before[g]! - s.stock[g]!).toBeCloseTo((before[g] ?? 0) > 0 ? eats * rationDraw(g) : 0, 6); // D-0791, D-0927: a tier-1 good's X at its value
     }
     expect(s.roster.mercs.every(m => Object.keys(m.needs).filter(k => k !== 'Quarters').length === 0)).toBe(true); // a ration gives no Morale (D-0449 item 3); D-1136: the starting Dormitory serves Quarters (0 with no hides)

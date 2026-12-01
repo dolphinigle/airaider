@@ -2,25 +2,24 @@
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a Nordic or Slavic human man, once a mercenary. How they were met: a chained smuggler from the river docks.
-Traits: Cynical.
-They already know Roguery (locks, traps and sneaking), Negotiation (talk and bargains).
-work: the other skill that fits them best, from: Intimidation (threats), Athletics (climbing and running).
+A character's card: Iveta Pamfilov, a Nordic or Slavic human woman, once a mercenary. How they were met: a chained smuggler from the river docks.
+Traits: Proud, Zealous, Curvy, Short.
+They already know Roguery (locks, traps and sneaking).
+battle: the two ways of fighting that fit them best, from: Melee (close combat, with weapons or bare hands), Magic (battle spells), Spirit (holy, nature or fae powers that strike and help), Ranged (bows, slings and thrown weapons).
 background: their exact former trade in one or two words, a specific kind of mercenary.
-name: a given name that fits them, starting with Dre.
 Archetypes that fit them, and how each talks:
-- death seeker: calm and flat, careless about danger; volunteers for the worst job
-- mercenary professional: calm and matter-of-fact; all business: the job and the terms
-- lone wolf: short and guarded; keeps to themselves, trusts no one quickly
-- miser: short and sharp; counts every coin, hates waste
-- deadpan snarker: flat and dry; says "great" when something goes wrong
-- jerk: rude and quick; points out what is wrong with you first
+- ice queen: cold and clipped, "I see."; keeps you at a distance, no chat
+- tsundere: snappy, then flustered; helps you, then says it was nothing
+- genius: quick and confident, a bit impatient; has already worked it out
+- kekkondere: dreamy and eager; already imagining the two of you together
+- mad scientist: excited, cackles; itching to experiment on whatever is nearby
+- kamidere: slow and certain, like a ruler; expects thanks for joining
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 voice: the one of the archetypes you took that leads how they talk.
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
 speechExamples: two plain everyday remarks in their tone, three to eight words each, no numbers, as "Fine. I'll go." or "Oh, lovely, soup again!"
-bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far; anyone else in it goes by a role (a mentor, a captain), never a name.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
 
@@ -29,9 +28,8 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "work",
+  "battle",
   "background",
-  "name",
   "archetypes",
   "persona",
   "voice",
@@ -40,22 +38,21 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "bio"
  ],
  "properties": {
-  "work": {
+  "battle": {
    "type": "array",
    "items": {
     "type": "string",
     "enum": [
-     "Intimidation",
-     "Athletics"
+     "Melee",
+     "Magic",
+     "Spirit",
+     "Ranged"
     ]
    },
-   "minItems": 1,
-   "maxItems": 1
+   "minItems": 2,
+   "maxItems": 2
   },
   "background": {
-   "type": "string"
-  },
-  "name": {
    "type": "string"
   },
   "archetypes": {
@@ -63,12 +60,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "items": {
     "type": "string",
     "enum": [
-     "death seeker",
-     "mercenary professional",
-     "lone wolf",
-     "miser",
-     "deadpan snarker",
-     "jerk"
+     "ice queen",
+     "tsundere",
+     "genius",
+     "kekkondere",
+     "mad scientist",
+     "kamidere"
     ]
    },
    "minItems": 1,
@@ -80,12 +77,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "voice": {
    "type": "string",
    "enum": [
-    "death seeker",
-    "mercenary professional",
-    "lone wolf",
-    "miser",
-    "deadpan snarker",
-    "jerk"
+    "ice queen",
+    "tsundere",
+    "genius",
+    "kekkondere",
+    "mad scientist",
+    "kamidere"
    ]
   },
   "speech": {

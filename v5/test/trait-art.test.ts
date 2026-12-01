@@ -13,6 +13,7 @@ describe('E-0384: trait icons', () => {
   });
   it('every trait a rolled merc carries has a picture', () => {
     const s = newGame({ seed: 7 }), rng = seedRng(11);
-    for (let i = 0; i < 80; i++) for (const t of newMerc(s, { rng }).traits) expect(TRAIT_ART[t.kind]?.includes(t.name), `${t.kind} ${t.name}`).toBe(true);
+    // D-1212: the Body type (kind 'build') has no picture; it shows its emoji
+    for (let i = 0; i < 80; i++) for (const t of newMerc(s, { rng }).traits) if (t.kind !== 'build') expect(TRAIT_ART[t.kind]?.includes(t.name), `${t.kind} ${t.name}`).toBe(true);
   });
 });

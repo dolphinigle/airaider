@@ -501,15 +501,13 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
           for (const g of u.quarters?.[i.tier] ?? []) if (hasAccess(s, u.id, g) && (free || (s.stock[g] ?? 0) > EPS))
             items.push({ tier: goodLevel(s, need, g, i.tier), own: i.tier, good: g, cover: 1, eff: ne[i.node!] ?? 1 });
       } else for (const i of needItems(need).filter(x => x.tier === 1 && x.goods.length)) items.push({ tier: 1, own: 1, good: i.goods[0]!, cover: 1, eff: 1 });
-      // D-0298: Fat eats +25% food, Skinny −25% (the Food basket only)
-      const eats = need === 'Food' ? 1 + u.traits.reduce((a, t) => a + (P.roster.traitFood[t.name] ?? 0), 0) : 1;
-      out.push({ unit: u, need, items, mult: eats * drainMult(s, need), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
+      out.push({ unit: u, need, items, mult: drainMult(s, need), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
     }
   }
   return out;
 }
 /** Units of each good a basket asks for: D-0927, each goods item the unit gets draws its own tier's X WP a week over the good's value
- *  (itemDrawShare, D-0791), whatever else is on, times the basket's multiplier (Fat or Skinny, Need Drain); a thrall's dread items alike. */
+ *  (itemDrawShare, D-0791), whatever else is on, times the basket's multiplier (Need Drain); a thrall's dread items alike. */
 function draws(b: Basket): Record<string, number> {
   if (b.free) return {}; // D-0406: met free, nothing drawn
   const out: Record<string, number> = {};

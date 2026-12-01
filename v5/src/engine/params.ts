@@ -596,7 +596,6 @@ export const P = {
     wagePerW: 0.35, // balance-numbers.md "misc": wages about 10% of progress at the T2 middle level; was 0.34
     wagePerLevel: 0, // balance-numbers.md "misc": the wage follows base work alone; was 0.06
     traitWage: { Temperate: -0.2, Greedy: 0.2 } as Record<string, number>, // D-0298
-    traitFood: { Fat: 0.25, Skinny: -0.25 } as Record<string, number>, // D-0298: Fat eats +25% food, Skinny −25% (its Food basket)
     pastCapXp: [0.2, 0.02, 0.002], // D-0298 sketch: XP cut for the 1st, 2nd, 3rd+ level past the star cap
     // D-1158 (D-1103 point 644, the designer: "there is the "expected week on that level" right? that should ONLy be true if the morale cap is
     // like only 1 away" / "skill elve cap (the minimum b/w morale cap and soft cap)" / "dont overdo it, but we want low lever skills to level

@@ -1,7 +1,7 @@
 // Text views of the roster module's screens: roster, merc card, unknowns (roster agent's file).
 
 import type { GameState, Merc } from '../../engine/types';
-import { ALL_SKILLS, ATTRS, isBattleSkill, type SkillName } from '../../engine/data';
+import { ALL_SKILLS, ATTRS, isBattleSkill, traitKindLabel, type SkillName } from '../../engine/data';
 import { originText, ticketCarryText } from '../../engine/index';
 import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, freePens, controlView, defianceOf, joinBlock, manpowerWarn, pensFull, pensLines,
@@ -87,7 +87,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     ...fighterLines(s, m),
     `  Work skills: ${work.map(k => skillRow(m, k)).join(' · ')}`,
     ...starUpLines(s, m), // D-0308, D-0468, D-0474: every skill's next ½★ and its cost (the listed su<k> choices buy it)
-    `  Traits: ${m.traits.map(t => `${t.name} (${t.kind}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
+    `  Traits: ${m.traits.map(t => `${t.name} (${traitKindLabel(t.kind).toLowerCase()}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
     `  Injuries: ${m.injuries.map(i => `${injuryLabel(i)} ${i.attr} ${signedTenths(injuryTenths(i))} (${injuryFee(i.star)} gold)`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries}; a down past them stacks on one)${m.injuries.length ? ` · a bed heals the worst first: ${injuryLabel(worstInjury(m)!)}, ${healFeeText(s, m)}` : ''}`,
     ...slotLines(s, m),
     ...relationLines(s, m.id), // D-1123: the card's Relations row
@@ -106,7 +106,7 @@ function captiveCard(s: GameState, c: Merc): string[] {
     `  Obedience L${c.obedience?.level ?? 1} xp ${r1(c.obedience?.xp ?? 0)}/${skillXpNeed(c.obedience?.level ?? 1)} (caps every other skill; trained at the Training Pit by a Trainer on Intimidation)`,
     `  Skills (BASE levels): ${ALL_SKILLS.filter(k => c.skills[k]).map(row).join(' · ')}`,
     ...captiveWants(s, c).map(w => `  Broker's Hall: ${w}`),
-    `  Traits: ${c.traits.map(t => `${t.name} (${t.kind}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
+    `  Traits: ${c.traits.map(t => `${t.name} (${traitKindLabel(t.kind).toLowerCase()}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
     ...relationLines(s, c.id), // D-1123: a captive's family
   ];
 }

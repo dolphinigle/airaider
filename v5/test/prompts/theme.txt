@@ -7,7 +7,7 @@ The player's theme for it: "a moonlit grove tended by woodcutters".
 
 title: what a Laborer here is called under this theme, one to three words.
 flavor: one short sentence on how the place looks under this theme.
-traits: none, one or two worker traits that suit this place, from: Calm, Cruel, Nimble, Quiet, Clever.
+traits: none, one or two worker traits that suit this place, from: Clever, Calm, Fickle, Strong, Wrathful.
 
 === schema
 {
@@ -30,11 +30,11 @@ traits: none, one or two worker traits that suit this place, from: Calm, Cruel, 
    "items": {
     "type": "string",
     "enum": [
+     "Clever",
      "Calm",
-     "Cruel",
-     "Nimble",
-     "Quiet",
-     "Clever"
+     "Fickle",
+     "Strong",
+     "Wrathful"
     ]
    },
    "minItems": 0,

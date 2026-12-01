@@ -2,18 +2,18 @@
 You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-Erik Berg, a mercenary: Nordic or Slavic human man.
-Personality: Lazy, Cruel, Reckless.
+Rosinberg Hoglund, a mercenary: Nordic or Slavic human man.
+Personality: Cruel, Lustful.
 They fight as Magic: elemental spells.
 
-style: the flavour of their magic, from: Dark, Fire, Unorthodox.
-element: what their magic deals, from: Dark, Fire.
+style: the flavour of their magic, from: Lightning, Frost, Blood.
+element: what their magic deals, from: Lightning, Frost.
 weapon: the focus or weapon they fight with, two to four words, as "rune-cut staff", fitting the style.
 move: the move that fits them best:
-- Heavy Attack: slow, heavy hits on the front foe
+- Slow Pure DoT: slow, a light hit that keeps hurting for a few seconds
+- Area Stun: hits every foe and knocks their attacks back
 - Cleave: hits the front foe and the next one for half
-- Weaken: hits the front foe and weakens its hits for a while
-mods: the touch that shapes the move, from: Slow Start (grows stronger with each hit), Potent (more damage).
+mods: the touch that shapes the move, from: Slow Start (grows stronger with each hit), Guarded (blocks part of the next hit).
 name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
 
 === schema
@@ -32,16 +32,16 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
   "style": {
    "type": "string",
    "enum": [
-    "Dark",
-    "Fire",
-    "Unorthodox"
+    "Lightning",
+    "Frost",
+    "Blood"
    ]
   },
   "element": {
    "type": "string",
    "enum": [
-    "Dark",
-    "Fire"
+    "Lightning",
+    "Frost"
    ]
   },
   "weapon": {
@@ -50,9 +50,9 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
   "move": {
    "type": "string",
    "enum": [
-    "Heavy Attack",
-    "Cleave",
-    "Weaken"
+    "Slow Pure DoT",
+    "Area Stun",
+    "Cleave"
    ]
   },
   "mods": {
@@ -61,7 +61,7 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
     "type": "string",
     "enum": [
      "Slow Start",
-     "Potent"
+     "Guarded"
     ]
    },
    "minItems": 1,

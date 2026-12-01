@@ -70,12 +70,12 @@ export function unitIcons(m: Merc): { skills: PullSkill[]; traits: PullTrait[] }
   const traitLean = (kind: string, name: string): boolean => (m.leans ?? []).some(l => l.hit && l.group === 'Trait' && l.kind === kind && l.name === name);
   const skills = ALL_SKILLS.filter(k => (m.skills[k]?.star ?? 0) > 1).map(k => ({ name: k, star: m.skills[k]!.star, battle: isBattleSkill(k), lean: leaned(k), icon: skillGlyph(k) }))
     .sort((a, b) => b.star - a.star || Number(b.battle) - Number(a.battle));
-  const traits = m.traits.filter(t => ['race', 'gender', 'body', 'mark'].includes(t.kind)).map(t => ({ kind: t.kind, name: t.name, lean: traitLean(t.kind, t.name), icon: traitGlyph(t.kind, t.name) }));
+  const traits = m.traits.filter(t => ['race', 'gender', 'build', 'body', 'mark'].includes(t.kind)).map(t => ({ kind: t.kind, name: t.name, lean: traitLean(t.kind, t.name), icon: traitGlyph(t.kind, t.name) }));
   return { skills, traits };
 }
 
 /** Who a unit is in words (race, gender, body, marks; "(lean)" where a lean gave it): the pull card's line, the met card and the find card (X2 review, D-0473: the text UI says what the GUI's icons draw). */
-export const traitsText = (traits: readonly PullTrait[]): string => traits.map(t => `${t.icon} ${t.kind === 'race' ? raceLabel(t.name) : t.name}${t.lean ? ' (lean)' : ''}`).join(' · ');
+export const traitsText = (traits: readonly PullTrait[]): string => traits.map(t => `${t.icon} ${t.kind === 'race' ? raceLabel(t.name) : t.kind === 'build' ? `Body type: ${t.name}` : t.name}${t.lean ? ' (lean)' : ''}`).join(' · ');
 export const whoText = (m: Merc): string => traitsText(unitIcons(m).traits);
 /** An Unknown's place on the list (1-based, 0 when gone): every ticket line's "#n", the pull card's "Ticket #n" (X2 review, E-0127). */
 export const ticketNo = (s: GameState, id: string): number => s.roster.tickets.findIndex(t => t.id === id) + 1;

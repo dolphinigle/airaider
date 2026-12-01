@@ -8,7 +8,7 @@ import {
 } from '../src/engine/roster';
 import { makeBuilding } from '../src/engine/base';
 import {
-  BACKGROUNDS, BATTLE_SKILLS, BODY_AXES, ELEMENTS, GENDERS, ICON_SETS, MARKS, MOODS, PERSONALITY_PAIRS, RACES, RELIC_TYPES, raceLabel, STRENGTH_GLYPH, STYLES, WORK_SKILLS,
+  BACKGROUNDS, BATTLE_SKILLS, BODY_AXES, ELEMENTS, GENDERS, ICON_SETS, MARKS, MOODS, PERSONALITY_PAIRS, RACES, RELIC_TYPES, raceLabel, SIZE_TRAITS, STRENGTH_GLYPH, STYLES, WORK_SKILLS,
 } from '../src/engine/data';
 import { LEAN_FLAVOR, PEOPLE, THINGS, starText } from '../src/engine/text';
 import { clone } from '../src/engine/util';
@@ -51,7 +51,7 @@ describe('X2: lean words for both UIs (D-0467: the facts beside the flavor)', ()
 describe('D-0467: the template flavor never carries a fact the chips lack', () => {
   // every name a unit or relic can turn out to have; a flavor word "names" one when it is that word, its plural or its root ("scars" for Scarred)
   const names = [
-    ...WORK_SKILLS, ...BATTLE_SKILLS, ...RACES, ...GENDERS, ...BODY_AXES.flat(), 'Beautiful', 'Very Beautiful', 'Very Handsome', 'Very Ugly', ...MARKS,
+    ...WORK_SKILLS, ...BATTLE_SKILLS, ...RACES, ...GENDERS, ...BODY_AXES.flat(), ...SIZE_TRAITS, 'Beautiful', 'Very Beautiful', 'Very Handsome', 'Very Ugly', ...MARKS,
     ...PERSONALITY_PAIRS.flat(), ...MOODS, ...Object.keys(BACKGROUNDS), ...RELIC_TYPES, ...ELEMENTS, ...STYLES,
   ];
   const forms = (name: string): string[] => name.toLowerCase().split(/[\s-]+/).filter(w => w.length >= 3 && !['and', 'very', 'magic', 'two'].includes(w))
@@ -204,7 +204,8 @@ describe('X2 review: the "Ticket #n" a pull card names is on every list it comes
   it('a met Stranger\'s card, waiting, says who they are (the GUI\'s trait icons) in the CLI and the find card', () => {
     const r = step(setup('unknowns'), { t: 'reveal', ticket: 'all' }), s = r.state, m = s.roster.met[0]!;
     const who = whoText(m);
-    expect(who).toBe(unitIcons(m).traits.map(t => `${t.icon} ${t.kind === 'race' ? raceLabel(t.name) : t.name}${t.lean ? ' (lean)' : ''}`).join(' · '));
+    expect(who).toBe(unitIcons(m).traits.map(t => `${t.icon} ${t.kind === 'race' ? raceLabel(t.name) : t.kind === 'build' ? `Body type: ${t.name}` : t.name}${t.lean ? ' (lean)' : ''}`).join(' · '));
+    expect(who).toContain('Body type: '); // D-1212
     expect(who).toContain(raceLabel(m.traits.find(t => t.kind === 'race')!.name)); // D-0821: the race by its game name
     expect(metLines(s).join('\n')).toContain(`Who they are: ${who}`);
     expect(findView(s, { kind: 'recruit', ref: m.id })!.lines).toContain(`Who they are: ${who}`);

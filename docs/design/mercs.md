@@ -115,7 +115,7 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
   | Agility | Nimble: DEX +1 | Clumsy: DEX −1 |
   | Wits | Clever: INT +1 | Dim: INT −1 |
   | Height | Tall: +5% damage, +5% cooldowns | Short: +5% dodge, −5% damage |
-  | Build | Fat: CON +1, eats +25% food | Skinny: CON −1, eats −25% food |
+  | Body type (D-1212) | The dealt body (hunk, bara, curvy, ...), no stat; Fat and Skinny are gone, and Tall and Short follow the dealt height (top and bottom fifth), not this deal | |
   | Looks | Handsome / Very Handsome: CHA +1 / +2 (Beautiful by gender) | Ugly / Very Ugly: CHA −1 / −2 |
 
   Marks (40%, at most one): Sharp-eyed +5% crit chance; Scarred, looks only (D-0298).

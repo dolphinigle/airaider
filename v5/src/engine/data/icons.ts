@@ -4,7 +4,7 @@
 // the glyph beside the NAME and the strength word (text-UI parity: words in the text UI, icons in the GUI). Display only: no rule reads it.
 
 import { BATTLE_ITEM } from './battleItems';
-import { ATTRS, BATTLE_SKILLS, BODY_AXES, ELEMENTS, GENDERS, MARKS, MOODS, PERSONALITY_PAIRS, RACES, RELIC_TYPES, STYLES, WORK_SKILLS } from './content';
+import { ATTRS, BATTLE_SKILLS, BODY_AXES, BODY_TYPES, ELEMENTS, GENDERS, MARKS, MOODS, PERSONALITY_PAIRS, RACES, RELIC_TYPES, SIZE_TRAITS, STYLES, WORK_SKILLS } from './content';
 
 /** The work skills (the common three first) and the relic Skill umbrellas Combat and Magic (a relic ticket's Skill lean, D-0299). */
 export const SKILL_GLYPH: Record<string, string> = {
@@ -20,16 +20,20 @@ export const RACE_GLYPH: Record<string, string> = { northerner: '❄️', wester
 export const GENDER_GLYPH: Record<string, string> = { man: '♂️', woman: '♀️' };
 /** Body traits (the Looks steps by gender included), marks, personality and moods. A background has its kind's glyph. */
 export const TRAIT_GLYPH: Record<string, string> = {
-  Strong: '🏋️', Weak: '🍂', Tough: '🧱', Frail: '🦴', Nimble: '🐇', Clumsy: '🤕', Clever: '🦉', Dim: '💤', Tall: '🦒', Short: '🍄', Fat: '🍖', Skinny: '🦩',
+  Strong: '🏋️', Weak: '🍂', Tough: '🧱', Frail: '🦴', Nimble: '🐇', Clumsy: '🤕', Clever: '🦉', Dim: '💤', Tall: '🦒', Short: '🍄',
   Handsome: '🌹', 'Very Handsome': '💐', Beautiful: '🌷', 'Very Beautiful': '🌺', Ugly: '🐸', 'Very Ugly': '👺',
   'Sharp-eyed': '👁️', Scarred: '🩸',
   Brave: '🦁', Craven: '🐔', Calm: '🧘', Wrathful: '🌋', Humble: '🙇', Proud: '🦚', Patient: '⏳', Reckless: '🧨', Gregarious: '🎉', Quiet: '🤫',
   Kind: '🤲', Cruel: '🔪', Stubborn: '🐂', Fickle: '🌪️', Zealous: '🕯️', Cynical: '🙄', Chaste: '🕊️', Lustful: '💋', Honest: '⚖️', Deceitful: '🃏',
   Temperate: '🍵', Greedy: '💰', Diligent: '🐜', Lazy: '🦥',
   Depressive: '🌧️', Pessimist: '☁️', Optimist: '🌈', Sanguine: '😄',
+  // D-1212: the Body type (the dealt body; no pictures, the emoji everywhere)
+  Hunk: '🦾', Bara: '🦬', Musclegut: '🍺', Bear: '🐻', Lean: '🐆', Mature: '🧔', Slender: '🎋', Curvy: '🍐', Voluptuous: '🍒', Athletic: '🤸', Thick: '🌳',
 };
 /** A trait kind's glyph, for a trait with none of its own (a background, an injury). */
-export const TRAIT_KIND_GLYPH: Record<string, string> = { race: '🧬', gender: '⚥', background: '🎒', body: '🧍', mark: '✳️', personality: '💭', mood: '🌤️', injury: '✚', style: '🤺' };
+export const TRAIT_KIND_GLYPH: Record<string, string> = { race: '🧬', gender: '⚥', background: '🎒', body: '🧍', mark: '✳️', personality: '💭', mood: '🌤️', injury: '✚', style: '🤺', build: '🧍' };
+/** A trait kind in the player's words ("Body type" for D-1212's build; the kind capitalised otherwise). */
+export const traitKindLabel = (kind: string): string => (kind === 'build' ? 'Body type' : kind.charAt(0).toUpperCase() + kind.slice(1));
 export const TYPE_GLYPH: Record<string, string> = { Furniture: '🪑', Clothing: '🧥', Metalwork: '⚒️', Baubles: '🧿', Literature: '📖', Artwork: '🖼️' }; // D-1178: the six relic Types
 export const ELEMENT_GLYPH: Record<string, string> = { Fire: '🔥', Frost: '🧊', Lightning: '🌩️', Spirit: '💫', Dark: '🌚', Physical: '🪨' }; // D-0635: one glyph per damage-type name
 export const STYLE_GLYPH: Record<string, string> = {
@@ -111,7 +115,8 @@ export const ICON_SETS: { label: string; shape: IconShape; names: readonly strin
   { label: 'Relic Skill leanings', shape: 'skill', names: ['Combat', 'Magic'], glyph: skillGlyph },
   { label: 'Race', shape: 'trait', names: RACES, glyph: n => traitGlyph('race', n) },
   { label: 'Gender', shape: 'trait', names: GENDERS, glyph: n => traitGlyph('gender', n) },
-  { label: 'Body traits', shape: 'trait', names: [...BODY_AXES.flat().filter(n => n !== 'Handsome' && n !== 'Ugly'), 'Handsome', 'Very Handsome', 'Beautiful', 'Very Beautiful', 'Ugly', 'Very Ugly'], glyph: n => traitGlyph('body', n) },
+  { label: 'Body type', shape: 'trait', names: BODY_TYPES, glyph: n => traitGlyph('build', n) },
+  { label: 'Body traits', shape: 'trait', names: [...BODY_AXES.flat().filter(n => n !== 'Handsome' && n !== 'Ugly'), ...SIZE_TRAITS, 'Handsome', 'Very Handsome', 'Beautiful', 'Very Beautiful', 'Ugly', 'Very Ugly'], glyph: n => traitGlyph('body', n) },
   { label: 'Marks', shape: 'trait', names: MARKS, glyph: n => traitGlyph('mark', n) },
   { label: 'Personality', shape: 'trait', names: PERSONALITY_PAIRS.flat(), glyph: n => traitGlyph('personality', n) },
   { label: 'Mood', shape: 'trait', names: MOODS, glyph: n => traitGlyph('mood', n) },
