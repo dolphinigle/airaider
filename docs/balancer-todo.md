@@ -203,6 +203,16 @@ Designer, verbatim:
 
 The designer's lead: raise the Prestige prices of most purchases (`P.prestige.purchase`, written by the paper from the Prestige spent model; `tools/balance/derive.mjs` "prestige"). Start on paper (balance.md section 0): what Prestige the rows make a week at Lv 1-11 against what the half-tiers' purchases ask (D-1165 moved most upgrades into TX / TX.5 halves, which may have thinned the Prestige-priced purchases early), find the formula line that leaves it unspent, then fix the class. No bench.
 
+### BT-023 — Housing becomes slots of beds: price bands every 12 beds (designer, 2026-12-01)
+
+**Priority:** medium · **Status:** open, for the hold's build (D-1200; paper only) · **Reported:** 2026-12-01 (D-1103 point 830)
+
+Designer, verbatim:
+
+> housing: yes good idea. for both prison and dormitory. just make it not annoying: upgrading dormitory UPGRADES ALL dormitories. build cost for extra dorms etc should be roughly the same as the current "build new room" multiplied by 4. currently the price jumps every 10, its fine that it jumps every 12 instead, just "ceiling" it. the main bottleneck is manpower anyways, its fine.
+
+A Dormitory or Prison slot holds 4 beds or cells (Claude's), and an extra slot costs about 4 times the room price of its band. `ROOM_BANDS` [10, 20, 30, 40] become bands of 12 beds (3 slots), rounded up. The tier caps (`base.dormRooms`, `base.cells` [3, 10, 20, 30, 40]) become slot caps by ceiling to 4 beds. Re-derive the manpower table's housing rows (D-1161) on paper. The tier is one per building type.
+
 ## Balance-pass context
 
 Use the accepted progress criteria in [design/balance.md](design/balance.md); collect further playtest feedback here. Latest work order is D-0363: new-feature proposal/review, agreed feature implementation, fast balance pass, designer playtest. The old full round-11 sweep does not override that sequence.

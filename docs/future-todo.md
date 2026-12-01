@@ -533,3 +533,12 @@ Then, verbatim (D-1103 point 799): "i think the issue is mostly "presentational"
 **The room pictures follow E-0425 (D-1103 point 808):** every building room is drawn with its floor filling the bottom band to the picture's bottom edge, edge to edge, and any drop, water or wall behind it, with the ground line placed after the room's own description (E-0398 prompts3.mjs ROOMLINE and GROUND); each new set's bottom band is checked on Haiku.
 
 **The hold in three layers (D-1195, D-1103 point 817):** room picture, a corridor in front of every floor, a decoration layer (ghosted stairs, cosmetic decorations, a solid/faded/hidden toggle); one 2048 sheet per building and place for the four tiers (E-0426 round 4); props shelved.
+
+**The hold's life and Build mode (D-1200, D-1103 points 829-830):** one worker at a time takes a break; the quest squad waits in the War Room; a timber foundation above ground mirrors digging, with one Build mode; rooms move freely; Dormitory and Prison slots hold beds; a four-season panorama; the week's end plays on the hold.
+
+## FT-062 — Decorations become trophies from achievements
+
+**Status:** waits for the final game (D-1200). The designer, verbatim (D-1103 point 830): "decoration: trophies is better yea, it should be from ACHIEVEMENTS. a TODO for after we have the final game. For now, can just put them as prestige rewards."
+
+Once the final game has achievements, each one rewards a cosmetic trophy decoration that names its deed (a boss's horn, a captured banner) and is placed in the hold's corridors in Build mode. Until then, decorations come as Prestige rewards.
+

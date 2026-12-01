@@ -121,3 +121,29 @@ The designer's call on the room view; the jobs menu redesign (research running).
   - the special-cell bonus chips (hot vent +10%, ore vein) and the spring cell are removed, and so are the key's "special cell" entry and badge;
   - the bottom bar's labels are fixed after Haiku found "Foreground" clipped.
   - Checked in the browser: in chibi, stairs and scenery are hidden, no bonus chips remain, no page errors. Haiku checked chibi in the Rooms and Jobs layers.
+
+## Round 10 (D-1103 points 829-830; D-1200)
+
+- **Foreground Full** (point 829): stairs solid too; page version 10.
+- **The panorama:** `gen7.mjs pano4` drew one region's four seasons as four strips in one 3840x2048 call with a transparent sky ($0.025, 42 s). `cutpano.py` cuts the strips with their land bottoms aligned (each 3840x498).
+  - Haiku scores:
+    - same land in all four: 9;
+    - each season reads: 8 (spring and summer the closest);
+    - the sky cut cleanly: 7;
+    - calm behind buildings: 7;
+    - flat bottom edge: 5 (the river runs off the bottom; the hold's ground strip covers it; the next prompt puts the river in the middle distance);
+    - the strip as a repeating tile: 5, not needed, because 3840 px covers the hold with slow scrolling for depth.
+- **The page, version 11** (same link; source `page/hold10-source.html`, built by `page/p10.py`):
+  - breaks to the Tavern (🍺) or to admire the Guild Hall (✨), one at a time;
+  - the War Room with the quest squad (⚔; Riyuu keeps his Mine seat, shown away);
+  - one Build mode: dig and frame slots with prices, + Build here, drag to move or swap rooms (the Mine refuses to go above ground), a new floor gets its stairs;
+  - three Dormitories of 4 beds;
+  - the gate at the ground floor's end;
+  - season switch in the top bar: sky colours, panorama, petals, motes, leaves, snow, snow on roofs;
+  - End week: goods fly to the stock, Morale and a level-up pop, then the week turns.
+- **Checks:** Playwright over 11 states, no page errors; a break followed from start to return. Haiku read the screens (about $0.02 in all) and found four problems, now fixed:
+  - the new floor's stairs covered "+ Build here" (the label now sits on top, the stairs at the room's edge);
+  - the snowflakes were too faint;
+  - the Morale pop sat on the room name;
+  - the build tag covered the name.
+- **Spend:** OpenAI $0.62 of $1 (36 calls, one refused).

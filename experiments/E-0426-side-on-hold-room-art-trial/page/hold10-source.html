@@ -1,0 +1,948 @@
+<title>The Hold, Three Layers</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=JetBrains+Mono:wght@500;700&family=Source+Sans+3:wght@400;600;700&family=Spectral+SC:wght@600;700&display=swap">
+<style>
+/* VOICE a game screen inside a work page: the screen is the picture, the cards answer the designer's points
+   IDEA the hold with view layers (Rooms, Jobs, Decorate) and two art modes (Painted, Chibi); rooms at the battle rooms' 16:9
+   COLOUR the game's dark wood chrome; sky, grass, soil, stone; gold for ready, red for alerts; cyan for Decorate, green for Jobs
+   TYPE Cinzel (game headings) + Source Sans 3 */
+:root{--bg:#f3ece0;--panel:#fbf7ef;--ink:#2a2118;--mut:#6e604f;--rule:#dccfb9;--gold:#9a6b00;--good:#2f6b2a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16130f;--panel:#201b16;--ink:#efe6d6;--mut:#a99a85;--rule:#3a3128;--gold:#e8b64a;--good:#8fd07f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#16130f;--panel:#201b16;--ink:#efe6d6;--mut:#a99a85;--rule:#3a3128;--gold:#e8b64a;--good:#8fd07f;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1300px;margin:0 auto}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;letter-spacing:-.01em;line-height:1.1;margin:0 0 10px;text-wrap:balance}
+h1{font-size:clamp(26px,3.4vw,40px)}h2{font-size:clamp(21px,2.4vw,27px)}h3{font-size:16px;margin:0 0 4px}
+p{margin:0 0 12px;max-width:80ch}
+.mut{color:var(--mut)}
+.screen{background:#120f0c;border-radius:12px;padding:6px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.screen svg{display:block;width:100%;height:auto;border-radius:8px;touch-action:none;user-select:none;-webkit-user-select:none}
+.hint{font-size:14.5px;color:var(--mut);margin-top:8px}
+.qa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:12px 14px}
+.card p{font-size:14.5px;margin:0}.card p+p{margin-top:6px}
+.alt-band{background:var(--panel)}.alt-band .card{background:var(--bg)}
+.layers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.layers figure{margin:0}.layers svg{width:100%;height:auto;display:block;border-radius:8px;background:#1a1510}
+.layers figcaption{font-size:14px;margin-top:4px}.layers figcaption b{font-family:Cinzel,serif}
+.six{display:grid;grid-template-columns:120px repeat(6,minmax(0,1fr));gap:6px;align-items:center}
+.six img{width:100%;border-radius:5px;display:block}
+.lab{font-size:14px;font-weight:700}.lab span{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.stage{position:relative;aspect-ratio:1824/1024;max-width:100%;background:#000;border-radius:10px;overflow:hidden}
+.stage svg{position:absolute;inset:0;width:100%;height:100%}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:700}
+th.n,td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.win{color:var(--good);font-weight:700}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:1000px){.qa{grid-template-columns:repeat(2,minmax(0,1fr))}.layers{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.qa{grid-template-columns:minmax(0,1fr)}.six{grid-template-columns:repeat(3,minmax(0,1fr))}.six .lab{grid-column:1/-1}}
+/* the screen's states */
+#world{transition:transform .7s cubic-bezier(.6,.05,.25,1)}
+.pt{transform-box:fill-box;transform-origin:center}
+.stair{opacity:.2;transition:opacity .35s}.stair.inuse{opacity:1}
+.deco{transition:opacity .3s}
+#scr[data-fg=faded] .deco,#scr[data-layer=jobs] .deco{opacity:.25}
+#scr[data-fg=faded] .stair:not(.inuse){opacity:.08}
+#scr[data-fg=hidden] .deco{opacity:0}
+#scr[data-fg=hidden] .stair:not(.inuse){opacity:0}
+#scr[data-art=chibi] .deco{display:none}
+#scr[data-layer=build] .deco,#scr[data-layer=build] .stair,#scr[data-fg=full] .stair{opacity:1}
+.dh{display:none}#scr[data-layer=build] .dh{display:inline}
+#scr[data-layer=build] .deco,#scr[data-layer=build] .stair{cursor:grab}
+.tray{display:none}#scr[data-layer=build] .tray{display:inline}
+#scr[data-layer=build] .hud{display:none}#scr[data-zoom] .hud{display:inline}
+#scr[data-zoom] .hud,#scr[data-zoom] #ind{display:none}
+.jobs-only{display:none}#scr[data-layer=jobs] .jobs-only{display:inline}
+.ixj,.dname{display:none}#scr[data-layer=jobs] .ixj{display:inline}#scr[data-layer=jobs] .ixr{display:none}#scr[data-layer=build] .ixr{display:none}#scr[data-layer=build] .dname{display:inline}
+#scr[data-lab=titles] .ixr,#scr[data-lab=titles] .ixj,#scr[data-lab=titles] .dname,#scr[data-lab=titles] .ntag,#scr[data-lab=titles] .wtag,#scr[data-lab=off] .ixr,#scr[data-lab=off] .ixj,#scr[data-lab=off] .dname,#scr[data-lab=off] .ntag,#scr[data-lab=off] .wtag,#scr[data-lab=off] .ixt{display:none}
+.crow{cursor:grab}
+/* ---------- the game screen, 1920 x 1080, scaled to fit; the right panel uses the jobs board's own styles (E-0427 v6) */
+.fit9{border-radius:12px;background:#120f0c;box-shadow:0 8px 30px rgba(0,0,0,.35);overflow:hidden}
+.st9{--panel:#fbfaf7;--card:#f4efe4;--sunk:#e4ddd0;--edge:#8c8170;--hair:#d8d2c6;--ink:#23201b;--muted:#4f493f;--dark:#2a221a;--dark2:#3a2f24;--dink:#f6eedc;--dmut:#cdbb92;--dtrack:#4a3f33;--ok:#2f7a4f;--oksoft:#e1f0e6;--warn:#a64f15;--capbg:#c96a12;--bad:#a3332b;--badsoft:#f6dcd8;--focus:#e8c25a;--thralls:#6e2f63;--display:"Spectral SC",Georgia,serif;--body:"Source Sans 3",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+  width:1920px;height:1080px;transform-origin:0 0;background:#1a1510;color:var(--ink);font:16px/1.25 var(--body);display:grid;grid-template-columns:210px minmax(0,1fr) 416px;grid-template-rows:56px minmax(0,1fr);user-select:none;overflow:hidden;color-scheme:light}
+.st9 button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;text-align:inherit}
+.st9 img{display:block;max-width:none}
+.top{grid-column:1/4;background:var(--dark);color:var(--dink);display:flex;align-items:center;gap:14px;padding:0 16px;border-bottom:3px solid #c9a24a}
+.top h4{font:700 28px var(--display);margin:0 4px 0 0}
+.top .wk{font:600 16px var(--body);color:var(--dmut)} .top .sp{flex:1}
+.chip{display:inline-flex!important;align-items:center;gap:7px;height:36px;padding:0 13px 0 5px!important;border-radius:18px;background:var(--dark2)!important;border:2px solid #e0705f!important;font:700 16px var(--body)!important;color:#ffe3dd!important}
+.chip img{width:28px;height:28px} .chip.plain{padding-left:13px!important}
+.res{display:inline-flex;align-items:center;height:32px;padding:0 12px;border-radius:16px;background:var(--dark2);border:1.5px solid var(--dtrack);font:700 15px var(--body)}
+.say{font:600 17px var(--body);color:#ffe9a8} .say b{color:#fff}
+.tbtn{height:38px;padding:0 16px!important;border-radius:9px;font:700 16px var(--body)!important;background:var(--dark2)!important;border:1.5px solid var(--dtrack)!important}
+.tbtn.fill{background:#3d6b34!important;color:#eaf7e4!important} .tbtn.fill[disabled]{opacity:.4;cursor:default}
+.tbtn.end{background:var(--focus)!important;color:#2a221a!important} .tbtn.back{background:var(--focus)!important;color:#2a221a!important}
+.stock9{background:#211b15;border-right:2px solid #3a2f24;padding:10px 8px;display:flex;flex-direction:column;gap:5px;color:var(--dink)}
+.stock9 h6{font:700 20px var(--display);margin:2px 4px 4px} .stock9 .r{display:grid;grid-template-columns:28px 1fr auto auto;gap:6px;align-items:center;background:#2c241c;border-radius:7px;padding:4px 8px;font:600 15px var(--body)}
+.stock9 .r img{width:26px;height:26px} .stock9 .r b{font:700 15px var(--mono)} .stock9 .r i{font:700 12px var(--mono);font-style:normal;color:#9fe08f} .stock9 .r i.dn{color:#ff9a8a}
+.mid9{min-width:0;min-height:0;position:relative;background:#16120e}
+.mid9 svg{display:block;width:100%;height:auto;touch-action:none;user-select:none;-webkit-user-select:none}
+.side{background:var(--panel);border-left:2px solid var(--edge);padding:8px 6px 10px 10px;display:flex;flex-direction:column;gap:3px;overflow-y:auto;scrollbar-gutter:stable;scrollbar-color:#8c8170 transparent}
+.side>header{display:flex;align-items:center;gap:8px;height:34px;flex:none}
+.side>header b{font:700 22px var(--display);white-space:nowrap} .side>header span{font:600 15px var(--body);color:var(--muted)}
+.side>header .x{margin-left:auto;font:700 15px var(--body)!important;border:1.5px solid var(--edge)!important;border-radius:8px;padding:3px 10px!important;white-space:nowrap}
+.side>header .x+.x{margin-left:0}
+.side h5{margin:4px 0 0;font:700 14px var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);height:20px;flex:none}
+.tier{font:700 14px/1 var(--display);background:var(--dark);color:var(--focus);border-radius:5px;padding:3px 5px;min-width:22px;text-align:center;flex:none;border:1px solid #6b5a33}
+.u{display:flex;align-items:center;gap:7px;height:56px;padding:0 5px 0 3px;border-radius:9px;border:1.5px solid transparent;cursor:pointer;flex:none;touch-action:none}
+.u:hover{background:var(--card)}
+.u>img{width:50px;height:50px;border-radius:8px;object-fit:cover;border:2px solid var(--rar,#8c8170);flex:none}
+.u .un{flex:1;display:flex;flex-direction:column;line-height:1.15}
+.u .un b{font:700 17px var(--body);white-space:nowrap} .u .un b .tier{display:inline-block;margin-left:5px;vertical-align:1px}
+.u .un i{font:600 14px var(--body);font-style:normal;color:var(--muted);white-space:nowrap} .u .un i.idle{color:#8a4a00;font-weight:700} .u .un i.walk{color:#7a5a10;font-weight:700}
+.ul{display:flex;flex-direction:column;align-items:center;line-height:1.05;flex:none;width:50px} .ul b{font:700 16px var(--mono);white-space:nowrap} .ul i{font:600 12.5px var(--body);font-style:normal;color:var(--muted)}
+.ul.mx b,.ul.mx i{color:var(--warn)}
+.u .sk{display:flex;gap:5px;flex:none} .u .sk span{display:inline-flex;align-items:center;gap:1px;font:700 16px var(--mono)} .u .sk img{width:28px;height:28px} .u .sk span.mx{color:var(--warn)}
+.fs{display:flex;flex-direction:column;align-items:flex-start;line-height:1.1;flex:none;width:112px}
+.fs span{display:inline-flex;align-items:center;gap:3px;font:700 17px var(--mono)} .fs img{width:28px;height:28px} .fs small{font:600 13px var(--body);color:var(--muted)}
+.fs i{font:600 13px var(--body);font-style:normal;color:var(--muted);white-space:nowrap} .fs i.mx{color:var(--warn);font-weight:700}
+.u .gain{font:700 20px/1 var(--mono);color:var(--ok);flex:none;width:54px;text-align:right;display:flex;flex-direction:column;align-items:flex-end} .u .gain small{font:600 12.5px var(--body);color:var(--muted);margin-top:2px}
+.u .gain.now{color:var(--ink)}
+.u.fit{background:var(--oksoft);border-color:var(--ok)} .u.go>img{border-color:var(--hair)} .u.held{border-color:var(--focus);box-shadow:0 0 0 3px var(--focus)}
+.rest{font:600 15px var(--body);color:var(--ink);padding:6px 4px}
+.det{background:var(--card);border:1.5px solid var(--hair);border-radius:10px;padding:9px 10px;display:flex;flex-direction:column;gap:7px;flex:none}
+.d-head{display:flex;gap:10px;align-items:center}
+.d-head>img.art2{width:76px;height:76px;border-radius:8px;object-fit:cover;flex:none}
+.d-head>img.face2{width:76px;height:76px;border-radius:8px;object-fit:cover;flex:none;border:3px solid var(--rar,#8c8170)}
+.d-head .big{font:700 30px/1 var(--mono)} .d-head .big.bad{color:var(--bad)} .d-head .big.mx{color:var(--warn)} .d-head .big small{font:600 17px var(--body);color:var(--muted)}
+.d-head .lab{font:600 15px var(--body);color:var(--muted)}
+.d-head .job{display:flex;align-items:center;gap:5px;font:600 15px var(--body);margin-top:5px} .d-head .job img{width:28px;height:28px}
+.gauge{display:flex;gap:3px;align-items:center} .gauge span{flex:1;height:14px;background:var(--sunk);border:1.5px solid var(--edge);border-radius:3px;overflow:hidden} .gauge span i{display:block;height:100%;background:var(--ok)}
+.gauge em{font:700 14px var(--body);font-style:normal;margin-left:6px;white-space:nowrap} .gauge em.warn{color:var(--warn)}
+.gl{display:grid;grid-template-columns:34px 1fr auto auto;gap:2px 8px;align-items:center;font:600 15px var(--body)}
+.gl img{width:32px;height:32px} .gl .n{font:700 17px var(--mono)} .gl .s{font:600 14px var(--mono);color:var(--ink);text-align:right}
+.gl .hd{grid-column:1/-1;font:700 13px var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.why{font:600 15px/1.3 var(--body);color:var(--ink)} .why.bad{color:var(--bad)}
+.xp{height:8px;background:var(--sunk);border:1px solid var(--edge);border-radius:4px;overflow:hidden;display:block} .xp i{display:block;height:100%;background:#b08a3a} .xp.mx i{background:var(--capbg)}
+.srs{display:grid;grid-template-columns:30px 1fr auto 78px 66px;gap:5px 7px;align-items:center;font:600 15px var(--body)}
+.srs img{width:30px;height:30px} .srs .st{font:700 13px var(--body);color:#8a6a1f;white-space:nowrap} .srs .lc{font:700 16px var(--mono);white-space:nowrap} .srs .lc small{font:600 13px var(--body);color:var(--muted)} .srs .lc.mx{color:var(--warn)}
+.srs .wk{font:600 12.5px/1.1 var(--body);color:var(--muted);display:block;margin-top:2px} .srs .wk.mx{color:var(--warn);font-weight:700}
+.side .note{font:600 13.5px/1.35 var(--body);color:var(--muted);padding:8px 4px 0;margin-top:auto}
+/* the hold's job cards (SVG), the board's card drawn on the room */
+.jc{display:none}#scr[data-layer=jobs] .jc{display:inline}
+#scr[data-layer=jobs] #mercs,#scr[data-layer=jobs] #ind{display:none}
+#scr[data-lab=titles] .jk,#scr[data-lab=off] .jk,#scr[data-lab=off] .jt{display:none}
+.seat{cursor:grab}
+#scr[data-art=chibi] .stair,#scr[data-art=chibi] .bgd{display:none}
+.bo{display:none}#scr[data-layer=build] .bo{display:inline}#scr[data-layer=build] .room{cursor:grab}
+.ghostc{cursor:pointer}.ghostc:hover rect.gl{stroke:#fff}
+@keyframes fall{0%{transform:translate(0,0) rotate(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translate(var(--dx),var(--dy)) rotate(var(--rot));opacity:0}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.bub{animation:bob 1.6s ease-in-out infinite;transform-box:fill-box}
+#stock9 .r.flash{background:#3a5a2a;transition:background .2s}.ntag{pointer-events:none}
+.key{display:none}#scr[data-key] .key{display:inline}
+.btn{cursor:pointer}
+.mh{cursor:grab}
+#scr.panning{cursor:grabbing}
+#scr:not([data-layer=build]) .stair,#scr:not([data-layer=build]) .deco,#walkers,#ind,#ghost,#hl{pointer-events:none}
+@keyframes rise{0%{transform:translateY(0) scale(.6);opacity:0}20%{opacity:.85}100%{transform:translateY(-40px) scale(1.5);opacity:0}}
+@keyframes ember{0%{transform:translate(0,0);opacity:0}15%{opacity:1}100%{transform:translate(var(--dx),-30px);opacity:0}}
+@keyframes flick{0%,100%{opacity:.45}50%{opacity:.85}}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.pt,.pulse{animation:none!important}#world{transition:none}}
+</style>
+
+<section class="band"><div class="wrap">
+  <h1>The hold: breaks, the War Room, one Build mode, beds and seasons</h1>
+  <p>Round 10 adds your point-830 rulings to the main screen. Workers stay at their posts; every few seconds one walks off for a short break at the Tavern (🍺) or to admire the Guild Hall (✨), then walks back. The quest squad waits in the <b>War Room</b>. <b>Build</b> mode now covers everything: open slots, move rooms, slide stairs, place decorations. There are three Dormitories of four beds each, and the gate sits at the ground floor's end. Click the season in the top bar to switch between the painted panorama's four seasons, each with its own weather, or press <b>End week</b>.</p>
+  <div class="fit9" id="fit9"><div id="box9"><div class="st9" id="st9"><div class="top" id="top9"></div><aside class="stock9" id="stock9"></aside><div class="mid9"><svg id="scr" viewBox="0 56 1280 1012" role="img" aria-label="The hold" data-fg="solid" data-layer="rooms" data-lab="all" data-art="painted"></svg></div><aside class="side" id="side"></aside></div></div></div>
+  <p class="hint"><b>Build</b> (🔨 in the top bar or the bottom bar):
+<ul>
+<li>click a <b>⛏ dig</b> or <b>🪵 frame</b> slot to open it (it costs 20 g one floor from the ground, 40 g two floors), then <b>+ Build here</b>;</li>
+<li>drag a room onto an open slot to move it, or onto another room to swap them (the Mine refuses to go above ground);</li>
+<li>slide the stairs with ⇆;</li>
+<li>drag decorations from the chest.</li>
+</ul>
+<b>Season:</b> click "Week 31 · Autumn". <b>End week ▸</b> plays the week's end. <b>Jobs:</b> as before. Riyuu's Mine seat shows him away (⚔), and clicking a merc on a quest says so.</p>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>Round 10: your rulings in the mock</h2>
+  <div class="qa">
+    <div class="card"><h3>Breaks and admiring</h3><p>Workers are at their posts almost all the time. Every few seconds (20 to 40 in the game) one worker is picked at random. They walk to a Morale room for a quick break (🍺 at the Tavern) or to a Prestige room to admire it (✨ at the Guild Hall), stay a moment, then walk back. Only one is out at a time, and none during the Jobs layer. The company list says "☕ Break at the Tavern" and the job card still counts them. Moving a merc cancels their break. Flavour only.</p></div>
+    <div class="card"><h3>The War Room holds the quest squad</h3><p>Mercs away on a quest stand in the War Room with a ⚔ bubble, and the room's label names the quest and the week they return. A merc keeps their job while away: Riyuu's Mine seat stays his, shown dim with ⚔, and the Mine idles, as the rule already says. They are listed under "On a quest". Picking them up is refused with the reason. No clock: it is always the same day.</p></div>
+    <div class="card"><h3>One Build mode, with foundations</h3><p>Decorate merged into Build. Every slot is one of four things:
+<ul>
+<li>solid earth (⛏ dig);</li>
+<li>open air (🪵 frame: a timber foundation on a built slot);</li>
+<li>an open, empty room (+ Build here);</li>
+<li>a building.</li>
+</ul>
+Ground-floor lots are always open. The price is one table mirrored up and down: 20 g one floor from the ground, 40 g two floors, 60 g three. A new floor gets its stairs. Moving or swapping a room is free in any week, and the slot it leaves stays open. No demolishing.</p></div>
+    <div class="card"><h3>Beds: Dormitory and Prison slots</h3><p>A Dormitory slot holds 4 beds, and the mock has three (9 mercs, 12 beds; the third is underground). The Prison works the same way, with cells. One upgrade raises every Dormitory at once, so the tier sits on the building type, not on each slot. Each extra slot costs about 4 times today's room price. The price bands now jump every 12 beds (3 slots) instead of every 10 rooms, rounded up. Manpower stays the real limit.</p></div>
+    <div class="card"><h3>The gate costs no column</h3><p>The gate stands at the open end of the ground floor, on the edge of the next lot, and moves out as the hold grows. Recruits wait there ("🚪 2 recruits wait"; clicking it opens the Recruit screen), and squads leave and return through it. There is no yard slot.</p></div>
+    <div class="card"><h3>Seasons, weather and the week's end</h3><p>The sky is drawn by code with its own colours for each season; the land is the painted panorama, four seasons in one call. Each season has its own particles: petals, pollen motes, falling leaves, snow, plus snow on the roofs in winter. <b>End week</b> sends each workshop's goods flying to the stock, pops Morale over the need rooms and shows a level-up, then the week turns. Week events go into the newspaper with the room's picture (no scene played on the hold).</p></div>
+    <div class="card"><h3>Decorations: Prestige rewards for now</h3><p>Decorations come as Prestige rewards for now. They become trophies from <b>achievements</b> once the final game exists (logged as a to-do). The chest in Build mode is unchanged: drag pieces onto a corridor.</p></div>
+    <div class="card"><h3>How many images per call</h3><p>
+<ul>
+<li>Room pictures: one building and place, six tiers, one 3072 × 2592 call.</li>
+<li>Chibi icons: one building's six squares, one call.</li>
+<li>Decorations: about 12 per transparent call.</li>
+<li>Stairs: 2 flights per call.</li>
+<li>Panorama: one region's four seasons, one 3840 × 2048 call.</li>
+</ul>
+They all share one art-style line, the one already used for the rooms.</p></div>
+  </div>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>The panorama: four seasons in one call</h2>
+  <div id="pano4" style="display:grid;gap:6px"></div>
+  <div class="scroll" style="margin-top:14px"><table>
+    <thead><tr><th>Haiku, 0-10</th><th class="n">Score</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>The same land in all four</td><td class="n win">9</td><td>Hills, river, bridge, village and mountains all in the same places</td></tr>
+      <tr><td>Each season reads</td><td class="n">8</td><td>Autumn and winter are unmistakable; spring and summer are closer</td></tr>
+      <tr><td>The sky cut away cleanly</td><td class="n">7</td><td>Clean silhouettes; maybe a faint fringe on the snowy peaks</td></tr>
+      <tr><td>Calm behind the buildings</td><td class="n">7</td><td>The open middle suits it; the busy trees at the ends compete a little</td></tr>
+      <tr><td>Flat bottom edge</td><td class="n">5</td><td>The river runs off the bottom. Harmless, because the hold's ground strip covers it. The prompt will move the river into the middle distance</td></tr>
+    </tbody>
+  </table></div>
+  <p class="mut" style="margin-top:8px">The strip is 3840 px wide, so it never has to repeat: a hold of 6 to 7 rooms with slow scrolling for depth fits inside it. The particles that belong to the picture itself (smoke from the village chimney, mist off a waterfall) take anchors the way the rooms' fires do, read from the picture once. Weather is drawn by code. $0.025 at medium quality; on Batch about $0.013 a region.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Tiers 1 to 5, tuned</h2>
+  <div class="six" id="six"></div>
+  <div class="scroll" style="margin-top:14px"><table>
+    <thead><tr><th>Haiku, 0-10</th><th class="n">Kitchen, tuned</th><th class="n">Kitchen, round 6</th><th class="n">Smithy, tuned (below)</th><th class="n">Chibi icons</th></tr></thead>
+    <tbody>
+      <tr><td>Same room across the tiers</td><td class="n">9</td><td class="n">8</td><td class="n">9</td><td class="n">8</td></tr>
+      <tr><td>Each tier looks good, tiers 1-5</td><td class="n win">7, 8, 8, 8, 9</td><td class="n">6, 7, 6, 8, 9</td><td class="n">7, 7, 7, 8, 8</td><td class="n">reads 9</td></tr>
+      <tr><td>Steps 1-2, 2-3, 3-4, 4-5</td><td class="n win">8, 8, 8, 9</td><td class="n">7, 8, 8, 8</td><td class="n">6, 7, 7, 9</td><td class="n">distinct 9</td></tr>
+      <tr><td>Each tier one clear theme</td><td class="n">7</td><td class="n">6</td><td class="n">8</td><td class="n">cute 8</td></tr>
+    </tbody>
+  </table></div>
+  <p class="mut" style="margin-top:8px">Below ground, tiers 1 and 2 remain the closest pair: raw rock against whitewashed plaster still reads as one warm cellar. A paler stone floor for tier 2 is the next thing to try. The vampire Crypt from round 6 is the last row: a scenario's own ladder needs the same tuning.</p>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>The same Kitchen as a raid stage</h2>
+  <div class="two">
+    <div class="stage"><svg id="stage" viewBox="0 0 1824 1024" role="img" aria-label="The Kitchen at tier 4 on the battle stage with mercs"></svg></div>
+    <div><p>The tier 4 panel on the 1824 × 1024 battle canvas, scaled up only 1.2 times. The floor fills the bottom quarter like the quest stages, so the stage code's ground line fits it as is. The windows are transparent, so the stage draws its own sky behind them.</p><p class="mut">The hold, the zoomed room and a raid all use this one picture; no on-demand battle stage is needed.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>The three layers, pulled apart</h2>
+  <div class="layers" id="layers"></div>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>Spent</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>What</th><th class="n">Calls</th><th class="n">Cost</th></tr></thead>
+    <tbody>
+      <tr><td>Rounds 1-5: tier sheets, room views, props, single tiers, decorations, stairs, six-tier sheets</td><td class="n">25</td><td class="n">$0.365</td></tr>
+      <tr><td>Round 6: six 16:9 tiers at 3072 × 2592, eight chibi tiles, the vampire Crypt's six tiers (one refused call, free)</td><td class="n">3</td><td class="n">$0.068</td></tr>
+      <tr><td>Round 7: the tuned ladders (Kitchen, Smithy twice), twelve chibi icons in one sheet (uneven), two six-tier chibi sheets</td><td class="n">6</td><td class="n">$0.161</td></tr>
+      <tr><td>Rounds 8-9: the tuned Smithy again (below ground, tier 1 to 2)</td><td class="n">1</td><td class="n">$0.039</td></tr>
+      <tr><td>Round 10: the four-season panorama, 3840 × 2048</td><td class="n">1</td><td class="n">$0.025</td></tr>
+      <tr><td><b>OpenAI in all</b> (of the $1 allowed)</td><td class="n">36</td><td class="n"><b>$0.62</b></td></tr>
+      <tr><td>Haiku: checks, reads and render checks, all rounds</td><td class="n">about 70</td><td class="n">about $0.10</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<script>
+{
+const D = __DATA__, A = D.A, DIM = D.DIM, SP = __SPRITES__, SRC = __SRC__;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let seed = 3; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const T = (x, y, t, o = {}) => `<text x="${x}" y="${y}" text-anchor="${o.a || 'start'}" font-size="${o.s || 12}" font-weight="${o.w || 700}" fill="${o.c || '#f3ece0'}" ${o.f ? `font-family="${o.f}"` : ''} ${o.st !== false ? 'paint-order="stroke" stroke="#120f0c" stroke-width="3"' : ''}>${esc(t)}</text>`;
+// ---- geometry: 5 columns of 16:9 rooms; a floor is a room, its corridor and the corridor's front beam
+const RW = 232, RH = 130, CH = 24, BM = 6, GAP = 10, X0 = 40, COL = c => X0 + c * (RW + GAP);
+const ROW = { up: 112, gr: 278, b1: 444, b2: 610, b3: 776 };
+let ROWS = ['up', 'gr', 'b1'];
+const WL = r => ROW[r] + RH + 17;
+const GL = ROW.gr + RH + CH + BM;
+let SPAN = { up: [0, 1], gr: [0, 2], b1: [0, 2] };
+const spanX = r => [COL(SPAN[r][0]) - GAP / 2, COL(SPAN[r][1]) + RW + GAP / 2];
+const MH = RH * .56;   // a merc's height in the hold
+const ROOMS = [
+  { k: 'library', short: '📚 +1 XP', c: 0, r: 'up', art: 'library2-above-t2', chibi: 'chibi8-t1', name: 'Library', tier: 2, out: '📚 +1 XP each', slots: 1, kind: 'r', job: 'Librarian', skill: 'Lore', col: '#2f7f7a' },
+  { k: 'war', short: '⚔ 2 away', c: 2, r: 'up', art: 'warroom-t2', chibi: 'warroom-t2', name: 'War Room', tier: 2, out: '⚔ Bandit Ford · back wk 33', slots: 0, kind: 'q', col: '#8a3a2a' },
+  { k: 'guild', short: '◆ +3', c: 1, r: 'up', art: 'views-guildhall-t3', chibi: 'chibi8-t2', name: 'Guild Hall', tier: 3, out: '◆ +3 Prestige', slots: 1, up: 1, lounge: 'leisure', kind: 'r', job: 'Steward', skill: 'Leadership', col: '#6b3f8f' },
+  { k: 'dorm', short: '🛏 7/8', c: 0, r: 'gr', art: 'views-dormitory-t2', chibi: 'chibi8-t3', name: 'Dormitory', tier: 2, out: '🛏 4 beds · 9 / 12 in all', slots: 1, lounge: 'rest', kind: 'n', job: 'Maid', skill: 'Athletics', need: 'Quarters', eats: ['hides'], col: '#4f78a8' },
+  { k: 'dorm2', short: '🛏 4 beds', c: 3, r: 'gr', art: 'views-dormitory-t2', chibi: 'chibi8-t3', name: 'Dormitory', tier: 2, out: '🛏 4 beds', slots: 0, lounge: 'rest', kind: 'h', col: '#4f78a8' },
+  { k: 'dorm3', short: '🛏 4 beds', c: 3, r: 'b1', art: 'views-dormitory-t2', chibi: 'chibi8-t3', name: 'Dormitory', tier: 2, out: '🛏 4 beds', slots: 0, lounge: 'rest', kind: 'h', col: '#4f78a8' },
+  { k: 'kitchen', short: '🍲 14/wk', c: 1, r: 'gr', art: 'k16b-t2', chibi: 'cqk-t2', sq: 1, name: 'Kitchen', tier: 2, out: '🍲 14 meals / wk', slots: 2, up: 2, say: 'Stew again? Fine. But the good bowls.', kind: 'p', job: 'Cook', skill: 'Cooking', tiles: [['soup', 3], ['gruel', 1]], col: '#d9792b' },
+  { k: 'tavern', short: '🙂 +2', c: 2, r: 'gr', art: 'tavern-above-t3', chibi: 'chibi8-t5', name: 'Tavern', tier: 3, out: '🙂 +2 Morale', slots: 1, lounge: 'leisure', kind: 'n', job: 'Barkeep', skill: 'Lore', need: 'Drink', eats: ['water', 'grog'], col: '#3f7a3a' },
+  { k: 'smithy', short: '⚒ 6/wk', c: 0, r: 'b1', art: 'sm16-t3', chibi: 'cqs-t3', sq: 1, name: 'Smithy', tier: 3, out: '⚒ 6 tools / wk', slots: 2, kind: 'p', job: 'Smith', skill: 'Smithing', tiles: [['iron', 2], ['iron tools', 1]], col: '#9a2a22' },
+  { k: 'mine', short: '⛏ 9/wk', c: 1, r: 'b1', art: 'mine-below-t2', chibi: 'chibi8-t7', name: 'Mine', tier: 2, out: '⛏ miner away · 0 / wk', slots: 3, kind: 'p', job: 'Miner', skill: 'Mining', tiles: [['stone', 2], ['iron ore', 2], ['coal', 1]], col: '#b08a2a' },
+  { k: 'prison', short: '⛓ 2/3', c: 2, r: 'b1', art: 'prison2-below-t2', chibi: 'chibi8-t8', name: 'Prison', tier: 2, out: '⛓ 4 cells · 2 held', slots: 1, guard: 1, kind: 'c', job: 'Warden', skill: 'Intimidation', lab: 'control', col: '#7a1f2a' },
+];
+const RK = k => ROOMS.find(R => R.k === k);
+const MERCS = [
+  { id: 'sael', key: 'elf-woman/holy', name: 'Sael', room: 'library', role: 'work', sk: [['Spirit', 7, 3], ['Lore', 6, 2.5], ['Doctor', 3, 1.5]], rar: 'r' },
+  { id: 'maren', key: 'westerner-woman/fire-magic', name: 'Maren', room: 'war', role: 'quest', sk: [['Magic', 7, 3], ['Leadership', 6, 2], ['Lore', 4, 1.5]], rar: 'e' },
+  { id: 'garr', key: 'wolfkin-man/animal-companion', name: 'Garr', room: null, role: 'work', sk: [['Animal Handling', 7, 2.5], ['Smithing', 5, 2], ['Mining', 3, 1]], rar: 'u' },
+  { id: 'yunqiao', key: 'easterner-woman/cooking', name: 'Yunqiao', room: 'kitchen', role: 'work', sk: [['Cooking', 7, 3], ['Doctor', 4, 1.5], ['Artistry', 2, 1]], rar: 'r' },
+  { id: 'tavi', key: 'catkin-man/alchemy', name: 'Tavi', room: 'kitchen', role: 'work', sk: [['Alchemy', 6, 3], ['Cooking', 4, 1.5], ['Lore', 3, 1]], rar: 'u' },
+  { id: 'urza', key: 'orc-woman/two-handed-graceful', name: 'Urza', room: 'dorm', role: 'idle', sk: [['Melee', 7, 3.5], ['Intimidation', 6, 2], ['Mining', 5, 1.5]], rar: 'e' },
+  { id: 'ilen', key: 'elf-man/bow', name: 'Ilen', room: 'tavern', role: 'work', sk: [['Ranged', 7, 3], ['Roguery', 4, 1.5], ['Lore', 3, 1]], rar: 'r' },
+  { id: 'bjorn', key: 'northerner-man/weapon-and-shield', name: 'Bjorn', room: 'smithy', role: 'work', sk: [['Smithing', 6, 2.5], ['Melee', 5, 2], ['Athletics', 3, 1]], rar: 'u' },
+  { id: 'riyuu', key: 'dragonkin-man/draconic', name: 'Riyuu', room: 'war', role: 'quest', qjob: 'mine', sk: [['Mining', 5, 2], ['Magic', 5, 2.5], ['Smithing', 4, 1.5]], rar: 'l' },
+];
+const MK = id => MERCS.find(m => m.id === id);
+const X = { mc: 7 }, RAR = { c: '#8c8170', u: '#3f8a4f', r: '#3d6fb8', e: '#7d4bb7', l: '#c97a1a' };
+const f1 = x => (Math.round(x * 10) / 10).toFixed(1);
+const starCap = s => s >= 5 ? 99 : Math.max(5, 4 * s + 1), starTxt = s => '★'.repeat(Math.floor(s)) + (s % 1 ? '½' : '');
+const skAt = (m, R) => R.skill ? m.sk.find(e => e[0] === R.skill) : m.sk[0];
+const lvAt = (m, R) => (skAt(m, R) || [0, 0])[1], wpAt = (m, R) => lvAt(m, R) ? .5 + .5 * lvAt(m, R) : 0;
+const capOf = e => Math.min(starCap(e[2]), X.mc), atCap = e => e[1] >= capOf(e);
+const weeksOf = e => { const h = capOf(e) - e[1]; return h <= 0 ? 0 : Math.max(1, Math.round((2 + e[1] * .8) / Math.min(2.5, 1 + .5 * (h - 1)))); };
+const xpOf = (m, e) => atCap(e) ? 100 : ([...(m.id + e[0])].reduce((a, c) => a + c.charCodeAt(0), 0) * 37) % 86 + 8;
+const jobOf = m => m.brk ? m.brk : m.role === 'quest' ? (m.qjob || null) : m.dest ? (m.nextRole === 'work' ? m.dest : null) : (m.role === 'work' ? m.room : null);
+const staff = k => MERCS.filter(m => jobOf(m) === k);
+const whereTxt = m => m.role === 'quest' ? '⚔ On a quest' : m.brk ? (m.dest && m.nextRole === 'brk' ? `☕ To the ${RK(m.dest).name} for a break` : m.role === 'brk' ? `☕ Break at the ${RK(m.room).name}` : `→ Back to the ${RK(m.brk).name}`) : m.dest ? '→ ' + RK(m.dest).name : jobOf(m) ? RK(jobOf(m)).name : 'Idle';
+const workers = k => MERCS.filter(m => m.room === k && m.role === 'work');
+const idlers = k => MERCS.filter(m => m.room === k && (m.role === 'idle' || m.role === 'brk' || m.role === 'quest'));
+const STOCK = { soup: 4, gruel: 1, iron: 2, 'iron tools': 1, stone: 8, 'iron ore': 5, coal: 2, water: 5.3, grog: 1.2, hides: 2.2 };
+const SI = Object.fromEntries(ROOMS.filter(R => R.skill).map(R => [R.skill, '']));
+const NAMES = ['Potted fern', 'Street lantern', 'Bench', 'Flower barrel', 'Knight statue', 'Crates', 'Company banner', 'Brazier', 'Orange tree', 'Spear rack', 'Armour stand', 'Flower barrow'];
+const DH = [44, 76, 28, 34, 58, 44, 80, 44, 54, 60, 66, 36];
+const OWN = [3, 2, 1, 2, 1, 2, 1, 2, 1, 1, 1, 1];
+let DECOS = [
+  { d: 1, r: 'gr', x: COL(0) + 18 }, { d: 2, r: 'gr', x: COL(1) - 5 }, { d: 7, r: 'up', x: COL(0) + RW - 14 }, { d: 9, r: 'up', x: COL(0) + 24 },
+  { d: 4, r: 'gr', x: COL(2) + RW - 18 }, { d: 8, r: 'b1', x: COL(0) + 26 }, { d: 11, r: 'b1', x: COL(1) + 20 }, { d: 6, r: 'b1', x: COL(1) + RW - 40 },
+];
+DECOS.forEach(o => OWN[o.d - 1]--);
+let STAIRS = [ { id: 's1', lo: 'gr', up: 'up', x: COL(1) + 26, flip: false, art: 'stairs-1' }, { id: 's2', lo: 'b1', up: 'gr', x: COL(2) + 20, flip: true, art: 'stairs-2' } ];
+const sGeo = s => { const h = WL(s.lo) - WL(s.up), [aw, ah] = DIM[s.art], H = h * 1.12, W = H * aw / ah; return { h, W, H, y: WL(s.lo) - H, top: s.flip ? [s.x + W * .1, WL(s.up)] : [s.x + W * .9, WL(s.up)], bot: s.flip ? [s.x + W * .9, WL(s.lo)] : [s.x + W * .1, WL(s.lo)] }; };
+let art = 'painted';
+const ALLR = ['up', 'gr', 'b1', 'b2', 'b3'], NCOL = 5, ABOVE = r => r === 'up', BELOW = r => r[0] === 'b';
+let OPEN = [{ c: 4, r: 'gr', t: 'lot' }, { c: 3, r: 'up', t: 'frame' }];
+const roomIn = (c, r) => ROOMS.find(R => R.c === c && R.r === r), openIn = (c, r) => OPEN.find(o => o.c === c && o.r === r);
+const solid = (c, r) => roomIn(c, r) || (openIn(c, r) && openIn(c, r).t !== 'lot');      // a built slot: a room, a foundation or a dug room
+const PRICE = { up: 20, b1: 20, b2: 40, b3: 60 };                                           // mirrored: one step from the ground costs the same up or down
+function canOpen(c, r) {
+  if (c < 0 || c >= NCOL || roomIn(c, r) || openIn(c, r) || r === 'gr') return false;
+  if (ABOVE(r)) return !!solid(c, 'gr');                                                     // a foundation stands on a built slot
+  const up = ALLR[ALLR.indexOf(r) - 1];
+  return r === 'b1' || !!solid(c, up) || !!solid(c - 1, r) || !!solid(c + 1, r);            // dug from the ground, or next to a dug slot
+}
+function respan() {
+  ROWS = ALLR.filter(r => ROOMS.some(R => R.r === r) || OPEN.some(o => o.r === r && o.t !== 'lot'));
+  SPAN = {}; ROWS.forEach(r => { const cs = [...ROOMS.filter(R => R.r === r).map(R => R.c), ...OPEN.filter(o => o.r === r && o.t !== 'lot').map(o => o.c)]; SPAN[r] = [Math.min(...cs), Math.max(...cs)]; });
+}
+respan();
+// ---- pieces
+const spriteOf = (key, pose) => SP[`${key}:${pose}`] || SP[`${key}:idle`];
+function mercSvg(m, pose, x, floor, flip, cls = '') {
+  if (art === 'chibi') { const r = MH * .38, cy = floor - r - 4; return `<g class="${cls}" data-merc="${m.id}"><circle cx="${x}" cy="${cy}" r="${r + 3}" fill="${m.role === 'work' ? '#7fc96f' : '#cbbca5'}" stroke="#120f0c" stroke-width="2"/><circle cx="${x}" cy="${cy}" r="${r}" fill="url(#tok-${m.id})"/></g>`; }
+  const s = spriteOf(m.key, pose), w = s[1] * MH / s[2];
+  return `<g class="${cls}" data-merc="${m.id}"><image ${cls.includes('anim') ? `data-k="${esc(m.key)}" data-p="${pose}"` : ''} href="${s[0]}" x="${flip ? -(x + w / 2) : x - w / 2}" y="${floor - MH}" width="${w}" height="${MH}" filter="url(#ol)"${flip ? ' transform="scale(-1,1)"' : ''}/></g>`;
+}
+function fx(src, x, y, w, h, k = 1) {
+  let g = '';
+  (src || []).forEach((s, i) => {
+    const cx = x + s.x * w, cy = y + s.y * h, r = Math.max(3, s.w * w * .45);
+    if (s.type === 'fire') { g += `<ellipse class="pt" cx="${cx}" cy="${cy}" rx="${r * 1.5}" ry="${r}" fill="#ffb347" opacity=".45" style="animation:flick 1.1s ease-in-out infinite"/>`; for (let j = 0; j < 6; j++) g += `<circle class="pt" cx="${cx + (j - 3) * r * .25}" cy="${cy}" r="${1.4 * k}" fill="#ffd27a" style="--dx:${(j - 3) * 3}px;animation:ember ${1.2 + (j % 3) * .35}s linear ${j * .23}s infinite"/>`; for (let j = 0; j < 3; j++) g += `<circle class="pt" cx="${cx}" cy="${cy - r * 1.3}" r="${r * .6}" fill="#d9d4cc" opacity="0" style="animation:rise ${2.6 + j * .3}s ease-out ${j * .8}s infinite"/>`; }
+    else if (s.type === 'smoke') for (let j = 0; j < 3; j++) g += `<circle class="pt" cx="${cx}" cy="${cy}" r="${r * .6}" fill="#d9d4cc" opacity="0" style="animation:rise 3s ease-out ${j}s infinite"/>`;
+    else if (s.type === 'glow') g += `<circle class="pt" cx="${cx}" cy="${cy}" r="${Math.max(r * 1.6, 5 * k)}" fill="#ffe2a0" opacity=".5" style="animation:flick ${1.4 + (i % 3) * .4}s ease-in-out infinite;mix-blend-mode:screen"/>`;
+    else if (s.type === 'sparkle') g += `<path class="pt" d="M${cx},${cy - 4 * k} L${cx + 1.2 * k},${cy - 1.2 * k} L${cx + 4 * k},${cy} L${cx + 1.2 * k},${cy + 1.2 * k} L${cx},${cy + 4 * k} L${cx - 1.2 * k},${cy + 1.2 * k} L${cx - 4 * k},${cy} L${cx - 1.2 * k},${cy - 1.2 * k} Z" fill="#fff3b0" style="animation:twinkle ${1.3 + (i % 4) * .3}s ease-in-out ${i * .2}s infinite"/>`;
+  });
+  return g;
+}
+const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI'];
+const badge = (x, y, n) => `<g class="key"><circle cx="${x}" cy="${y}" r="10" fill="#36c3d9" stroke="#0c3640" stroke-width="2"/>${T(x, y + 4.5, n, { a: 'middle', s: 12.5, c: '#0c2a30', st: false })}</g>`;
+function roomPic(R) {
+  const x = COL(R.c), y = ROW[R.r], s = art === 'painted' ? (SRC[R.art] || {}) : {};
+  const href = A[art === 'chibi' ? R.chibi : R.art];
+  const pic = art === 'chibi' ? `<rect x="${x}" y="${y}" width="${RW}" height="${RH}" fill="${R.col}"/><rect x="${x + RH}" y="${y}" width="${RW - RH}" height="${RH}" fill="#000" opacity=".22"/><image href="${href}" x="${x}" y="${y}" width="${RH}" height="${RH}" preserveAspectRatio="xMidYMid slice"/>` : `<image href="${href}" x="${x}" y="${y}" width="${RW}" height="${RH}" preserveAspectRatio="xMidYMax slice" ${art === 'painted' ? 'filter="url(#dim)"' : ''}/>`;
+  return `<g class="room" data-room="${R.k}" style="cursor:pointer">${pic}${(() => { const h = RW * .75; return R.art.includes('16') ? fx(s.sources, x, y, RW, RH, .75) : fx(s.sources, x, y + RH - h, RW, h, .75); })()}</g>`;
+}
+const slotX = (R, i) => COL(R.c) + RW * (R.slots === 1 ? .5 : .22 + i * (.56 / Math.max(1, R.slots - 1)));
+const idleX = (R, i) => COL(R.c) + RW * [.3, .7, .5][i % 3];
+function chibiTokens(R) {
+  const x0 = COL(R.c) + RH + 8, cy = ROW[R.r] + RH * .56, list = [...workers(R.k), ...idlers(R.k)], r = 12.5;
+  let g = '';
+  list.forEach((m, i) => { const cx = x0 + 15 + i * 30; g += `<g class="mh" data-merc="${m.id}"><circle cx="${cx}" cy="${cy}" r="${r + 2.5}" fill="${m.role === 'work' ? '#7fc96f' : '#cbbca5'}" stroke="#120f0c" stroke-width="1.5"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#tok-${m.id})"/></g>`; });
+  for (let i = workers(R.k).length; i < R.slots; i++) { const cx = x0 + 15 + (idlers(R.k).length + i) * 30; g += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="rgba(0,0,0,.2)" stroke="#e6f3dc" stroke-width="1.6" stroke-dasharray="4 3"/>`; }
+  return g;
+}
+function roomMercs(R) {
+  if (art === 'chibi') return chibiTokens(R);
+  let g = '';
+  workers(R.k).forEach((m, i) => { g += mercSvg(m, 'work', slotX(R, i), ROW[R.r] + RH - 3, i % 2 === 1, 'mh anim'); g += nameTag(m, slotX(R, i), ROW[R.r] + RH - MH - 6); });
+  idlers(R.k).forEach((m, i) => { g += mercSvg(m, m.role === 'idle' ? (R.lounge || 'idle') : 'idle', idleX(R, i), ROW[R.r] + RH - 3, i % 2 === 0, 'mh anim'); g += nameTag(m, idleX(R, i), ROW[R.r] + RH - MH - 6, true); const b = m.role === 'quest' ? '⚔' : m.role === 'brk' ? m.bub : ''; if (b) g += bubble(idleX(R, i) + 14, ROW[R.r] + RH - MH - 4, b); });
+  for (let i = workers(R.k).length; i < R.slots; i++) g += `<g class="jobs-only"><circle cx="${slotX(R, i)}" cy="${ROW[R.r] + RH - 24}" r="17" fill="rgba(18,15,12,.35)" stroke="#bfe8b0" stroke-width="2" stroke-dasharray="5 4"/>${T(slotX(R, i), ROW[R.r] + RH - 18, '+', { a: 'middle', s: 18, c: '#bfe8b0' })}</g>`;
+  return g;
+}
+const bubble = (x, y, t) => `<g class="bub"><circle cx="${x}" cy="${y}" r="13" fill="#fbf7ef" stroke="#2a2118" stroke-width="1.6"/><polygon points="${x - 7},${y + 9} ${x - 1},${y + 11} ${x - 10},${y + 18}" fill="#fbf7ef" stroke="#2a2118" stroke-width="1.2"/>${T(x, y + 5, t, { a: 'middle', s: 14, st: false })}</g>`;
+function nameTag(m, x, y, idle) { const w = m.name.length * 7 + 14; return `<g class="jobs-only ntag"><rect x="${x - w / 2}" y="${y - 15}" width="${w}" height="17" rx="8.5" fill="${idle ? '#3a2f25' : '#1f3a1b'}" stroke="${idle ? '#a99a85' : '#7fc96f'}" opacity=".95"/>${T(x, y - 2.5, m.name, { a: 'middle', s: 11, c: idle ? '#e6dccb' : '#d8f5cf', st: false })}</g>`; }
+function indicators(R) {
+  if (art === 'chibi') return chibiInd(R);
+  const x = COL(R.c), y = ROW[R.r]; let g = '';
+  const pw = Math.min(RW - 34, 40 + R.name.length * 8), filled = workers(R.k).length, alert = R.guard && !filled;
+  g += `<g class="ixt"><rect x="${x + 4}" y="${y + 4}" width="${pw}" height="25" rx="6" fill="#1d1712" opacity=".92" stroke="#5a4a38"/><rect x="${x + 7}" y="${y + 7}" width="27" height="19" rx="4" fill="#2a2118" stroke="#f2c230"/>` + T(x + 20.5, y + 21.5, ROMAN[R.tier], { a: 'middle', s: 13, c: '#f2c230', f: 'Cinzel,serif', st: false }) + T(x + 40, y + 22, R.name, { s: 14, st: false }) + `</g><g class="ixr">`;
+  if (R.up) g += `<g transform="translate(${x + RW - 16},${y + 17})"><circle r="13" fill="#f2c230" stroke="#5a3e00" stroke-width="1.5"/>` + T(0, 4.5, `▲${R.up}`, { a: 'middle', s: 12, c: '#2a2118', st: false }) + '</g>';
+  if (alert) g += `<g class="pulse" style="animation:pulse 1.4s ease-in-out infinite" transform="translate(${x + RW - 16},${y + 17})"><circle r="13" fill="#c8392b" stroke="#5a1410"/>` + T(0, 6, '!', { a: 'middle', s: 16, st: false }) + '</g>';
+  const ow = 14 + R.out.length * 7.1;
+  g += `<rect x="${x + 4}" y="${y + RH - 27}" width="${ow}" height="23" rx="6" fill="#1d1712" opacity=".92" stroke="#5a4a38"/>` + T(x + 11, y + RH - 10.5, R.out, { s: 13, st: false });
+  if (R.special) g += `<rect x="${x + RW - 126}" y="${y + 34}" width="120" height="20" rx="10" fill="#3a2a10" stroke="#e8b64a"/>` + T(x + RW - 66, y + 48.5, R.special, { a: 'middle', s: 12, c: '#ffe9a8', st: false });
+  g += `</g><g class="ixj">`;
+  if (R.slots) { const wp = workers(R.k).reduce((a, m) => a + wpAt(m, R), 0), t = `${SI[R.skill]} ${R.job} · ${filled} of ${R.slots} · ${wp.toFixed(1)} work`, w = t.length * 6.9 + 18; g += `<rect x="${x + 4}" y="${y + RH - 27}" width="${w}" height="23" rx="6" fill="#15301a" opacity=".94" stroke="#7fc96f"/>` + T(x + 12, y + RH - 10.5, t, { s: 12.5, c: '#d8f5cf', st: false }); }
+  else if (R.lounge) { const t = R.lounge === 'rest' ? `🛏 rest · ${idlers(R.k).length} here` : `🙂 lounge · ${idlers(R.k).length} here`, w = t.length * 6.9 + 18; g += `<rect x="${x + 4}" y="${y + RH - 27}" width="${w}" height="23" rx="6" fill="#1d2a3a" opacity=".94" stroke="#9fc3e8"/>` + T(x + 12, y + RH - 10.5, t, { s: 12.5, c: '#dcebf7', st: false }); }
+  g += `</g>`;
+  if (R.k === 'kitchen') g += badge(x + 20, y - 4, 1) + badge(x + 40 + R.name.length * 4, y - 4, 2) + badge(x + RW - 16, y - 2, 3) + badge(x + ow / 2, y + RH - 34, 4);
+  return g;
+}
+function chibiInd(R) {
+  const x = COL(R.c), y = ROW[R.r], ax = x + RH + 4, aw = RW - RH - 8, filled = workers(R.k).length, alert = R.guard && !filled;
+  let g = `<g class="ixt"><rect x="${ax}" y="${y + 4}" width="${aw}" height="22" rx="6" fill="#1d1712" opacity=".92"/><rect x="${ax + 3}" y="${y + 7}" width="24" height="16" rx="4" fill="#2a2118" stroke="#f2c230"/>` + T(ax + 15, y + 19.5, ROMAN[R.tier], { a: 'middle', s: 11.5, c: '#f2c230', f: 'Cinzel,serif', st: false }) + T(ax + 31, y + 20, R.name, { s: 11.5, st: false }) + `</g>`;
+  g += `<g class="ixr"><rect x="${ax}" y="${y + RH - 26}" width="${aw}" height="21" rx="6" fill="#1d1712" opacity=".92"/>` + T(ax + 6, y + RH - 11, R.short, { s: 12, st: false });
+  if (R.up) g += `<g transform="translate(${x + RH - 14},${y + 14})"><circle r="11" fill="#f2c230" stroke="#5a3e00"/>` + T(0, 4, `▲${R.up}`, { a: 'middle', s: 10.5, c: '#2a2118', st: false }) + '</g>';
+  if (alert) g += `<g class="pulse" style="animation:pulse 1.4s ease-in-out infinite" transform="translate(${x + RH - 14},${y + 14})"><circle r="11" fill="#c8392b"/>` + T(0, 5, '!', { a: 'middle', s: 14, st: false }) + '</g>';
+  if (R.special) g += `<g transform="translate(${x + 14},${y + 14})"><circle r="11" fill="#3a2a10" stroke="#e8b64a"/>` + T(0, 4.5, [...R.special][0] === '🔥' ? '🔥' : '✨', { a: 'middle', s: 11, st: false }) + '</g>';
+  g += `</g><g class="ixj">`;
+  if (R.slots) { const wp = workers(R.k).reduce((a, m) => a + wpAt(m, R), 0); g += `<rect x="${ax}" y="${y + RH - 26}" width="${aw}" height="21" rx="6" fill="#15301a" opacity=".94" stroke="#7fc96f"/>` + T(ax + 6, y + RH - 11, `${filled}/${R.slots} · ${wp.toFixed(1)}`, { s: 12, c: '#d8f5cf', st: false }); }
+  else if (R.lounge) g += `<rect x="${ax}" y="${y + RH - 26}" width="${aw}" height="21" rx="6" fill="#1d2a3a" opacity=".94" stroke="#9fc3e8"/>` + T(ax + 6, y + RH - 11, R.lounge === 'rest' ? '🛏 rest' : '🙂 lounge', { s: 12, c: '#dcebf7', st: false });
+  return g + `</g>`;
+}
+function rockCellOld(c, r, cost, special) {
+  const x = COL(c), y = ROW[r], fill = r === 'b1' ? '#6b4a2e' : '#57524c';
+  let g = `<rect x="${x - GAP / 2}" y="${y - 6}" width="${RW + GAP}" height="${RH + CH + BM + 6}" fill="${fill}"/>`;
+  seed = c * 31 + y; for (let i = 0; i < 16; i++) g += `<circle cx="${x + 10 + rnd() * (RW - 20)}" cy="${y + 10 + rnd() * (RH - 20)}" r="${2 + rnd() * 7}" fill="#000" opacity=".15"/>`;
+  if (special === 'spring') g += `<ellipse cx="${x + RW / 2}" cy="${y + RH - 40}" rx="58" ry="13" fill="#4fa3d1"/><ellipse cx="${x + RW / 2}" cy="${y + RH - 44}" rx="32" ry="5" fill="#bfe6f7"/><rect x="${x + RW / 2 - 46}" y="${y + 12}" width="92" height="20" rx="10" fill="#10304a" stroke="#7fbde8"/>` + T(x + RW / 2, y + 26.5, '💧 spring', { a: 'middle', s: 12.5, c: '#cfe9f7', st: false });
+  if (cost === '?') g += `<rect x="${x - GAP / 2}" y="${y - 6}" width="${RW + GAP}" height="${RH + CH + BM + 6}" fill="#0b0907" opacity=".6"/>` + T(x + RW / 2, y + RH / 2 + 7, '?', { a: 'middle', s: 22, c: '#8f8270' });
+  else g += `<rect x="${x + RW / 2 - 52}" y="${y + RH / 2 - 4}" width="104" height="25" rx="12" fill="#1d1712" stroke="#a99a85"/>` + T(x + RW / 2, y + RH / 2 + 13.5, `⛏ dig ${cost} g`, { a: 'middle', s: 13.5, st: false });
+  return g;
+}
+function rockCell(c, r) {
+  const x = COL(c), y = ROW[r], fill = r === 'b1' ? '#6b4a2e' : '#57524c';
+  let g = `<rect x="${x - GAP / 2}" y="${y - 6}" width="${RW + GAP}" height="${RH + CH + BM + 6}" fill="${fill}"/>`;
+  seed = c * 31 + y; for (let i = 0; i < 16; i++) g += `<circle class="bgd" cx="${x + 10 + rnd() * (RW - 20)}" cy="${y + 10 + rnd() * (RH - 20)}" r="${2 + rnd() * 7}" fill="#000" opacity=".15"/>`;
+  if (canOpen(c, r)) g += ghostLabel(c, r, `⛏ dig · ${PRICE[r]} g`);
+  return g;
+}
+const ghostLabel = (c, r, t) => { const x = COL(c), y = ROW[r]; return `<g class="bo ghostc" data-open="${c},${r}"><rect class="gl" x="${x + 6}" y="${y + 6}" width="${RW - 12}" height="${RH - 12}" rx="10" fill="rgba(54,195,217,.12)" stroke="#36c3d9" stroke-width="2.5" stroke-dasharray="8 5"/><rect x="${x + RW / 2 - 62}" y="${y + RH / 2 - 15}" width="124" height="30" rx="15" fill="#0c3640" stroke="#36c3d9" stroke-width="2"/>${T(x + RW / 2, y + RH / 2 + 5.5, t, { a: 'middle', s: 14, c: '#bff3fb', st: false })}</g>`; };
+function airCell(c, r) { return canOpen(c, r) ? ghostLabel(c, r, `🪵 frame · ${PRICE[r]} g`) : ''; }
+function openCell(o) {
+  const x = COL(o.c), y = ROW[o.r];
+  let g = '';
+  if (o.t === 'frame') {                                                                     // a timber foundation: the sky shows through
+    g += `<rect x="${x}" y="${y}" width="${RW}" height="${RH}" fill="#f6efe2" opacity=".14"/><line x1="${x}" y1="${y + RH * .45}" x2="${x + RW}" y2="${y + RH * .45}" stroke="#8a5a30" stroke-width="7"/><line x1="${x + 6}" y1="${y + RH}" x2="${x + RW / 2}" y2="${y + RH * .45}" stroke="#8a5a30" stroke-width="5"/><line x1="${x + RW - 6}" y1="${y + RH}" x2="${x + RW / 2}" y2="${y + RH * .45}" stroke="#8a5a30" stroke-width="5"/><rect x="${x}" y="${y + RH - 8}" width="${RW}" height="8" fill="#b07a45"/>`;
+  } else if (o.t === 'dug') {                                                                // a dug room: rough rock held by timber props
+    g += `<rect x="${x}" y="${y}" width="${RW}" height="${RH}" fill="#3b2a1c"/>`; seed = o.c * 17 + y; for (let i = 0; i < 10; i++) g += `<circle class="bgd" cx="${x + 10 + rnd() * (RW - 20)}" cy="${y + 10 + rnd() * (RH - 30)}" r="${2 + rnd() * 6}" fill="#000" opacity=".22"/>`;
+    g += [26, RW - 26].map(dx => `<rect x="${x + dx - 7}" y="${y + 8}" width="14" height="${RH - 8}" fill="#a8763f" stroke="#4a3018" stroke-width="1.5"/>`).join('') + `<rect x="${x + 12}" y="${y + 6}" width="${RW - 24}" height="13" fill="#a8763f" stroke="#4a3018" stroke-width="1.5"/>`;
+  } else g += `<rect class="bo" x="${x + 8}" y="${y + 30}" width="${RW - 16}" height="${GL - y - 38}" rx="10" fill="rgba(255,255,255,.1)" stroke="#f3ece0" stroke-opacity=".65" stroke-dasharray="7 5" stroke-width="2"/>`;
+  return g;
+}
+// the '+ Build here' pills sit on top of the stairs and decorations (a new floor's stairs run through its one room)
+const pillsG = () => OPEN.map(o => { const x = COL(o.c), y = ROW[o.r], px = o.t === 'lot' ? x + RW / 2 : x + RW - 64; return `<g class="bo ghostc" data-empty="${o.c},${o.r}"><rect x="${px - 56}" y="${y + 24}" width="112" height="30" rx="15" fill="#1d1712" stroke="#f3ece0" stroke-width="1.5"/>${T(px, y + 44.5, '+ Build here', { a: 'middle', s: 14, st: false })}</g>`; }).join('');
+function gate() {                                                                            // the gate stands at the ground floor's open end, on the next slot's edge: no column of its own
+  const x = spanX('gr')[1] + 4, y = WL('gr') + 6, H = 104, W = 58;
+  let g = `<g class="gate"><rect x="${x}" y="${y - H}" width="10" height="${H}" fill="#6b4424" stroke="#2b1d10" stroke-width="1.5"/><rect x="${x + W - 10}" y="${y - H}" width="10" height="${H}" fill="#6b4424" stroke="#2b1d10" stroke-width="1.5"/><path d="M${x - 4},${y - H} Q${x + W / 2},${y - H - 26} ${x + W + 4},${y - H}" fill="none" stroke="#5a3a1e" stroke-width="8"/><rect x="${x + 10}" y="${y - H + 14}" width="${W - 20}" height="${H - 14}" fill="#8a5a30" stroke="#2b1d10" stroke-width="1.2"/>` + [0, 1, 2].map(i => `<line x1="${x + 10 + (i + 1) * (W - 20) / 4}" y1="${y - H + 14}" x2="${x + 10 + (i + 1) * (W - 20) / 4}" y2="${y}" stroke="#5a3a1e" stroke-width="1.5"/>`).join('') + `<circle cx="${x + W / 2 + 8}" cy="${y - H / 2 + 6}" r="3" fill="#2b1d10"/></g>`;
+  g += `<g class="ixr" data-act="gate" style="cursor:pointer"><rect x="${x - 34}" y="${y - H - 58}" width="126" height="24" rx="12" fill="#1d1712" opacity=".94" stroke="#e8b64a"/>${T(x + 29, y - H - 41.5, '🚪 2 recruits wait', { a: 'middle', s: 12.5, c: '#ffe9a8', st: false })}</g>`;
+  return g;
+}
+function roofs() {                                                                           // a roof over each column's top built slot, joined along a row
+  const tops = []; for (let c = 0; c < NCOL; c++) tops.push(solid(c, 'up') ? 'up' : roomIn(c, 'gr') ? 'gr' : null);
+  let g = '';
+  for (let c = 0; c < NCOL;) { const r = tops[c]; if (!r) { c++; continue; } let e = c; while (e + 1 < NCOL && tops[e + 1] === r) e++; g += roof(c, e, ROW[r] - 6); c = e + 1; }
+  return g;
+}
+function cellsG() {
+  let g = '';
+  for (const r of ALLR) for (let c = 0; c < NCOL; c++) {
+    if (roomIn(c, r)) continue; const o = openIn(c, r);
+    if (o) g += openCell(o); else if (BELOW(r)) g += rockCell(c, r); else if (ABOVE(r)) g += airCell(c, r);
+  }
+  return g + frame() + `<g class="roofs">${roofs()}</g>` + gate();
+}
+function plot(c) { const x = COL(c), y = ROW.gr; return `<rect x="${x + 8}" y="${y + 30}" width="${RW - 16}" height="${GL - y - 38}" rx="10" fill="rgba(255,255,255,.1)" stroke="#f3ece0" stroke-opacity=".65" stroke-dasharray="7 5" stroke-width="2"/>` + T(x + RW / 2, y + 100, '+ Build', { a: 'middle', s: 17 }); }
+function roof(c0, c1, y) { const x0 = COL(c0) - 12, x1 = COL(c1) + RW + 12; return `<polygon points="${x0},${y} ${x0 + 30},${y - 40} ${x1 - 30},${y - 40} ${x1},${y}" fill="#7a3b26" stroke="#2b1d10" stroke-width="3"/><polygon points="${x0 + 30},${y - 40} ${x1 - 30},${y - 40} ${x1 - 38},${y - 46} ${x0 + 38},${y - 46}" fill="#5a2a1a"/>` + Array.from({ length: Math.floor((x1 - x0 - 60) / 16) }, (_, i) => `<line x1="${x0 + 34 + i * 16}" y1="${y - 38}" x2="${x0 + 14 + i * 16}" y2="${y - 2}" stroke="#5a2a1a" stroke-width="2"/>`).join(''); }
+function frame() {
+  let g = '';
+  for (const r of ROWS) {
+    const [c0, c1] = SPAN[r], y = ROW[r], below = r === 'b1';
+    for (let c = c0; c <= c1 + 1; c++) { const x = c > c1 ? COL(c1) + RW : COL(c) - GAP; g += `<rect x="${x}" y="${y - 6}" width="${GAP}" height="${RH + 8}" fill="${below ? '#5a3a1e' : '#6b4424'}" stroke="#3b2614" stroke-width="1.2"/>`; }
+    g += `<rect x="${COL(c0) - GAP}" y="${y - 6}" width="${COL(c1) + RW + GAP - COL(c0) + GAP}" height="6" fill="${below ? '#4d3219' : '#5a3a1e'}"/>`;
+  }
+  return g;
+}
+function corridor(r) {
+  const [x0, x1] = spanX(r), y = ROW[r] + RH, below = r === 'b1', w = x1 - x0, flat = art === 'chibi';
+  const top = below ? '#9a958c' : '#c08d55', top2 = below ? '#8a857c' : '#ad7b45', line = below ? '#6d6962' : '#7d5329', beam = below ? '#4a4741' : '#5f3b1b';
+  let g = `<rect x="${x0}" y="${y}" width="${w}" height="${CH}" fill="${top}"/>` + (flat ? '' : `<rect x="${x0}" y="${y + CH / 2}" width="${w}" height="${CH / 2}" fill="${top2}"/>`);
+  g += `<rect x="${x0}" y="${y}" width="${w}" height="4" fill="#000" opacity=".28"/>`;
+  if (!flat) {
+    if (below) { seed = y; for (let xx = x0, k = 0; xx < x1; k++) { const fw = 34 + rnd() * 26; g += `<rect x="${xx}" y="${y + (k % 2 ? CH / 2 : 0)}" width="${Math.min(fw, x1 - xx)}" height="${CH / 2}" fill="none" stroke="${line}" stroke-width="1.2"/>`; xx += fw; } }
+    else { for (const yy of [y + 8, y + 16]) g += `<line x1="${x0}" y1="${yy}" x2="${x1}" y2="${yy}" stroke="${line}" stroke-width="1"/>`; seed = y; for (let xx = x0 + 20; xx < x1; xx += 46 + rnd() * 30) { const row = Math.floor(rnd() * 3); g += `<line x1="${xx}" y1="${y + row * 8}" x2="${xx}" y2="${y + row * 8 + 8}" stroke="${line}" stroke-width="1"/>`; } }
+  }
+  g += `<rect x="${x0}" y="${y + CH}" width="${w}" height="${BM}" fill="${beam}" stroke="#2b1d10" stroke-width="1"/>`;
+  return g;
+}
+function stairG(s) {
+  const G = sGeo(s);
+  if (art === 'chibi') { const [bx, by] = G.bot, [tx, ty] = G.top, n = 9; let st = ''; for (let i = 0; i < n; i++) { const f = i / n, f2 = (i + 1) / n, x1 = bx + (tx - bx) * f, x2 = bx + (tx - bx) * f2, y1 = by + (ty - by) * f; st += `<rect x="${Math.min(x1, x2)}" y="${y1 - (by - ty) / n}" width="${Math.abs(x2 - x1) + 1}" height="${(by - ty) / n + 3}" fill="#d8c49a" stroke="#5a4a38" stroke-width="1.2"/>`; } return `<g class="stair chibi-st" id="${s.id}" data-stair="${s.id}">${st}</g>`; }
+  return `<g class="stair" id="${s.id}" data-stair="${s.id}"><image href="${A[s.art]}" x="${s.flip ? -(s.x + G.W) : s.x}" y="${G.y}" width="${G.W}" height="${G.H}" preserveAspectRatio="none" ${s.flip ? 'transform="scale(-1,1)"' : ''} filter="url(#sh)"/><g class="dh"><rect x="${s.x + G.W / 2 - 22}" y="${WL(s.lo) - G.h / 2 - 12}" width="44" height="24" rx="6" fill="#0c3640" stroke="#36c3d9" stroke-width="2"/>${T(s.x + G.W / 2, WL(s.lo) - G.h / 2 + 5, '⇆', { a: 'middle', s: 15, c: '#bff3fb', st: false })}</g></g>`;
+}
+function decoG(o, i) {
+  const k = `decor-${o.d}`, [aw, ah] = DIM[k], h = DH[o.d - 1], w = h * aw / ah, y = WL(o.r) + 5 - h;
+  return `<g class="deco" data-i="${i}"><image href="${A[k]}" x="${o.x - w / 2}" y="${y}" width="${w}" height="${h}"/><g class="dname">${T(o.x, y - 6, NAMES[o.d - 1], { a: 'middle', s: 11, c: '#bff3fb' })}</g><rect class="dh" x="${o.x - w / 2 - 3}" y="${y - 3}" width="${w + 6}" height="${h + 6}" rx="5" fill="none" stroke="#36c3d9" stroke-width="2" stroke-dasharray="5 4"/></g>`;
+}
+const decoLayer = () => DECOS.map(decoG).join('');
+function backdrop() {
+  let g = `<rect x="0" y="0" width="1280" height="${GL}" fill="url(#sky)"/><g id="sun"></g>`;
+  [[180, 100, 1], [620, 84, 1.3], [1000, 110, .9]].forEach(([x, y, s]) => g += `<g class="bgd" opacity=".9" transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="0" rx="46" ry="14" fill="#fff"/><ellipse cx="24" cy="-8" rx="30" ry="14" fill="#fff"/><ellipse cx="-22" cy="-5" rx="24" ry="11" fill="#fff"/></g>`);
+  { const [pw, ph] = DIM['pano-s1'], w = 1400, h = w * ph / pw; g += `<image id="pano" class="bgd" href="${A['pano-s' + (SEAS.indexOf(season) + 1)]}" x="-60" y="${GL - 18 - h}" width="${w}" height="${h}"/>`; }
+  g += `<g id="wx" class="bgd"></g>`;
+  g += `<path id="grass" d="M0,${GL - 30} C220,${GL - 56} 480,${GL - 36} 700,${GL - 48} C900,${GL - 58} 1100,${GL - 36} 1280,${GL - 46} L1280,${GL} L0,${GL} Z" fill="#7d9a52"/>`;
+  g += `<rect x="0" y="${GL}" width="1280" height="${ROW.b2 - GL - 6}" fill="#6b4a2e"/><rect x="0" y="${ROW.b2 - 6}" width="1280" height="420" fill="#57524c"/><rect id="grass2" x="0" y="${GL - 4}" width="1280" height="9" fill="#5f7f3e"/>`;
+  seed = 77; for (let i = 0; i < 70; i++) g += `<circle class="bgd" cx="${rnd() * 1280}" cy="${GL + 10 + rnd() * 330}" r="${1.5 + rnd() * 5}" fill="#000" opacity=".12"/>`;
+  return g;
+}
+function back() {
+  return `<g id="cells">${cellsG()}</g><g id="rooms">${ROOMS.map(roomPic).join('')}</g><g id="hl"></g><g id="mercs"></g>`;
+}
+const mid = () => ROWS.map(corridor).join('');
+const tokDefs = () => MERCS.map(m => { const s = spriteOf(m.key, 'idle'), ar = s[2] / s[1]; return `<pattern id="tok-${m.id}" patternContentUnits="objectBoundingBox" width="1" height="1"><rect width="1" height="1" fill="#efe2c8"/><image href="${s[0]}" x="-.35" y="-.08" width="1.7" height="${1.7 * ar}" preserveAspectRatio="none"/></pattern>`; }).join('');
+const SEAS = ['spring', 'summer', 'autumn', 'winter'];
+let season = 'autumn', week = 31;
+const SKY = { spring: ['#8cc4ea', '#e6f4f7'], summer: ['#5aa6e8', '#d7eef8'], autumn: ['#9fb6c9', '#f1dfc0'], winter: ['#a9b8c8', '#eef2f5'] };
+const GRASS = { spring: ['#86b55a', '#6f9a44'], summer: ['#6f9a3e', '#58802e'], autumn: ['#a08a48', '#7f6c34'], winter: ['#eef3f6', '#d6e0e6'] };
+// weather particles by season, in front of the panorama and behind the hold (only the open sky shows them)
+const WX = { spring: ['#ffc6dc', 'petal'], summer: ['#fff3a0', 'mote'], autumn: ['#d9772b', 'leaf'], winter: ['#ffffff', 'snow'] };
+function weather() {
+  const [col, kind] = WX[season]; seed = 11; let g = '';
+  for (let i = 0; i < (kind === 'snow' ? 80 : 46); i++) {
+    const x = rnd() * 1300 - 10, y = 40 + rnd() * (GL - 120), d = 6 + rnd() * 7, del = -rnd() * d, dx = (kind === 'mote' ? (rnd() - .5) * 60 : 40 + rnd() * 80) + 'px', dy = (kind === 'mote' ? -30 - rnd() * 40 : 160 + rnd() * 160) + 'px', rot = (kind === 'leaf' || kind === 'petal' ? 200 + rnd() * 300 : 0) + 'deg';
+    const sh = kind === 'leaf' ? `<ellipse cx="0" cy="0" rx="5" ry="2.6" fill="${i % 3 ? col : '#b8461f'}"/>` : kind === 'petal' ? `<ellipse cx="0" cy="0" rx="3.4" ry="2" fill="${col}"/>` : kind === 'snow' ? `<circle r="${3.4 + rnd() * 2.6}" fill="${col}" stroke="#8ea4b8" stroke-width="1"/>` : `<circle r="1.8" fill="${col}" opacity=".9"/>`;
+    g += `<g transform="translate(${x},${y})"><g class="pt" style="--dx:${dx};--dy:${dy};--rot:${rot};animation:fall ${d}s linear ${del}s infinite">${sh}</g></g>`;
+  }
+  return g;
+}
+function setSeason(sn) {
+  season = sn; const [a, b] = SKY[sn], st = scr.querySelectorAll('#sky stop'); st[0].setAttribute('stop-color', a); st[1].setAttribute('stop-color', b);
+  $('#pano').setAttribute('href', A['pano-s' + (SEAS.indexOf(sn) + 1)]); $('#grass').setAttribute('fill', GRASS[sn][0]); $('#grass2').setAttribute('fill', GRASS[sn][1]);
+  $('#wx').innerHTML = weather(); $('#sun').innerHTML = sn === 'summer' ? `<circle class="bgd" cx="1130" cy="120" r="34" fill="#fff4b8" opacity=".9"/>` : '';
+  scr.querySelectorAll('.roofs').forEach(el => el.classList.toggle('snow', sn === 'winter')); redrawSnow();
+  const t = document.getElementById('seasonB'); if (t) t.textContent = `Week ${week} · ${sn[0].toUpperCase() + sn.slice(1)}`;
+}
+// snow lies on the roofs in winter
+function redrawSnow() { const el = $('#snowcaps'); if (!el) return; if (season !== 'winter') { el.innerHTML = ''; return; } let g = ''; for (let c = 0; c < NCOL; c++) { const r = solid(c, 'up') ? 'up' : roomIn(c, 'gr') ? 'gr' : null; if (!r) continue; const y = ROW[r] - 6 - 46, x0 = COL(c) - 4, x1 = COL(c) + RW + 4; g += `<path d="M${x0},${y + 2} Q${(x0 + x1) / 2},${y - 9} ${x1},${y + 2} L${x1 - 4},${y + 9} Q${(x0 + x1) / 2},${y + 3} ${x0 + 4},${y + 9} Z" fill="#fbfdff" stroke="#c9d6df" stroke-width="1"/>`; } el.innerHTML = g; }
+const SS = 1430 / 1280, SX = 222, SY = 60 - 56 * SS;
+const GOODS = [['🪙', 'Gold', 156, '+12'], ['🍞', 'Food', 34, '+6'], ['🍲', 'Meals', 14, '+2'], ['🍺', 'Ale', 8, '−1'], ['🪵', 'Wood', 22, '+4'], ['🪨', 'Stone', 18, '+3'], ['⛏', 'Ore', 9, '+9'], ['⚒', 'Tools', 6, '+6'], ['🌿', 'Herbs', 5, '+1'], ['📜', 'Scrolls', 2, '']];
+function stockPanel() {
+  let g = `<rect x="8" y="64" width="206" height="1008" rx="10" fill="#1d1712" stroke="#5a4a38"/>` + T(20, 92, 'Stock', { s: 19, f: 'Cinzel,serif', st: false }) + T(20, 112, 'this week', { s: 11.5, c: '#b9ab95', st: false });
+  GOODS.forEach(([i, n, v, d], k) => { const y = 126 + k * 40; g += `<rect x="14" y="${y}" width="194" height="34" rx="7" fill="#2a2118"/>` + T(24, y + 23, i, { s: 17, st: false }) + T(50, y + 22, n, { s: 13.5, w: 600, st: false }) + T(150, y + 22, String(v), { a: 'end', s: 15, st: false, f: 'ui-monospace,monospace' }) + T(200, y + 22, d, { a: 'end', s: 12, c: d.startsWith('−') ? '#ff9a8a' : '#9fe08f', st: false }); });
+  return g + T(20, 1056, 'as in the game: goods on the left', { s: 11, c: '#8f8270', st: false });
+}
+const DEFS = () => `<defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120d09" stop-opacity=".8"/><stop offset=".3" stop-color="#120d09" stop-opacity=".3"/><stop offset=".42" stop-color="#120d09" stop-opacity=".36"/><stop offset=".64" stop-color="#120d09" stop-opacity=".88"/><stop offset="1" stop-color="#120d09" stop-opacity=".94"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb2da"/><stop offset="1" stop-color="#dfeef4"/></linearGradient>
+  <filter id="dim"><feComponentTransfer><feFuncR type="linear" slope=".88"/><feFuncG type="linear" slope=".88"/><feFuncB type="linear" slope=".88"/></feComponentTransfer></filter>
+  <filter id="ol" x="-15%" y="-10%" width="130%" height="125%"><feMorphology in="SourceAlpha" operator="dilate" radius="1.5" result="d"/><feFlood flood-color="#120f0c"/><feComposite in2="d" operator="in" result="o"/><feDropShadow in="SourceGraphic" dx="0" dy="2" stdDeviation="1.5" flood-opacity=".55" result="s"/><feMerge><feMergeNode in="o"/><feMergeNode in="s"/></feMerge></filter>
+  <filter id="sh"><feDropShadow dx="2" dy="3" stdDeviation="2" flood-opacity=".45"/></filter>
+  <clipPath id="view"><rect x="0" y="56" width="1280" height="948"/></clipPath>${tokDefs()}
+</defs>`;
+const scr = document.getElementById('scr');
+function chip(x, y, w, h, t, o = {}) { return `<g class="btn" data-act="${o.act || ''}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${o.rx ?? 8}" fill="${o.on ? (o.onFill || '#e8b64a') : '#3a2f25'}" stroke="${o.stroke || '#5a4a38'}"/>${T(x + w / 2, y + h / 2 + 5, t, { a: 'middle', s: o.s || 13, c: o.on ? '#2a2118' : (o.c || '#efe6d6'), st: false })}</g>`; }
+let fg = 'solid', lab = 'all', layer = 'rooms';
+function hud() {
+  let g = `<rect x="8" y="1014" width="1264" height="44" rx="10" fill="#1d1712" opacity=".94" stroke="#c9a24a"/>`;
+  g += T(16, 1041, 'Layer', { s: 13, c: '#f0e6d2', st: false });
+  [['rooms', 'Rooms', '#e8b64a'], ['jobs', '👥 Jobs', '#7fc96f'], ['build', '🔨 Build', '#36c3d9']].forEach(([k, t, c], i) => g += chip(58 + [0, 70, 156][i], 1020, [66, 82, 104][i], 32, t, { act: 'layer-' + k, on: layer === k, onFill: c, s: 12.5 }));
+  g += T(328, 1041, 'Art', { s: 13, c: '#f0e6d2', st: false });
+  [['painted', 'Painted'], ['chibi', 'Chibi']].forEach(([k, t], i) => g += chip(358 + i * 70, 1020, 66, 32, t, { act: 'art-' + k, on: art === k, s: 12.5 }));
+  g += T(494, 1041, 'Foreground', { s: 13, c: '#f0e6d2', st: false });
+  [['full', 'Full'], ['solid', 'Solid'], ['faded', 'Faded'], ['hidden', 'Hidden']].forEach(([k, t], i) => g += chip(574 + i * 58, 1020, 54, 32, t, { act: 'fg-' + k, on: fg === k, s: 12 }));
+  g += T(808, 1041, 'Labels', { s: 13, c: '#f0e6d2', st: false });
+  [['all', 'All'], ['titles', 'Titles'], ['off', 'Off']].forEach(([k, t], i) => g += chip(862 + i * 56, 1020, 52, 32, t, { act: 'lab-' + k, on: lab === k, s: 12 }));
+  g += chip(1042, 1020, 74, 32, 'ⓘ Key', { act: 'key', on: scr.hasAttribute('data-key'), onFill: '#36c3d9', s: 12.5 });
+  g += chip(1150, 1020, 52, 32, '−', { act: 'zoom-out', s: 18 }) + chip(1208, 1020, 56, 32, '+', { act: 'zoom-in', s: 18 });
+  return g;
+}
+function tray() {
+  let g = `<rect x="8" y="958" width="1264" height="104" rx="12" fill="#10272c" opacity=".96" stroke="#36c3d9" stroke-width="2"/>`;
+  g += T(24, 981, '🔨 Build: click ⛏ dig or 🪵 frame to open a slot · drag a room to move or swap it · slide stairs by ⇆ · decorations: drag onto a corridor, back here to put away', { s: 13, c: '#bff3fb', st: false });
+  for (let i = 0; i < 12; i++) {
+    const k = `decor-${i + 1}`, [aw, ah] = DIM[k], x = 24 + i * 92, h = 44, w = Math.min(80, h * aw / ah), hh = w * ah / aw;
+    g += `<g class="tray-item" data-d="${i + 1}" style="cursor:${OWN[i] ? 'grab' : 'not-allowed'}" opacity="${OWN[i] ? 1 : .55}"><rect x="${x}" y="988" width="86" height="68" rx="8" fill="#183a41" stroke="#2c6b76"/><image href="${A[k]}" x="${x + 43 - w / 2}" y="${1036 - hh}" width="${w}" height="${hh}"/>${T(x + 43, 1051, NAMES[i], { a: 'middle', s: 10.5, c: '#cfeff4', st: false })}<rect x="${x + 60}" y="991" width="23" height="16" rx="8" fill="#0c3640"/>${T(x + 71.5, 1003, '×' + OWN[i], { a: 'middle', s: 10.5, c: '#bff3fb', st: false })}</g>`;
+  }
+  g += chip(1132, 988, 128, 68, 'Done ✓', { act: 'layer-rooms', on: true, onFill: '#36c3d9', s: 16, rx: 10 });
+  return g;
+}
+function keyPanel() {
+  const L = ['Tier, I to VI', 'Room name', 'Upgrades ready (▲) or a problem (!)', 'Key number a week', 'Jobs layer: the job card'];
+  let g = `<rect x="972" y="70" width="296" height="154" rx="10" fill="#0c2a30" opacity=".95" stroke="#36c3d9" stroke-width="2"/>` + T(988, 94, 'Room indicators', { s: 15, c: '#bff3fb', f: 'Cinzel,serif', st: false });
+  L.forEach((t, i) => g += (i < 4 ? badge(998, 115 + i * 22, i + 1) : `<rect x="989" y="${106 + i * 22}" width="18" height="18" rx="4" fill="#15301a" stroke="#7fc96f"/>`) + T(1016, 119 + i * 22, t, { s: 13, c: '#e6f7fa', st: false }));
+  return `<g class="key">${g}</g>`;
+}
+function render() {
+  let g = DEFS() + `<g id="hstage"><g clip-path="url(#view)"><rect x="0" y="56" width="1280" height="948" fill="#2a241e"/><g id="lay"><g id="world">` + backdrop() + back() + `<g id="snowcaps"></g><g id="mid">${mid()}</g><g id="stairs">${STAIRS.map(stairG).join('')}</g><g id="walkers"></g><g id="decos">${decoLayer()}</g><g id="pills">${pillsG()}</g><g id="ind"></g><g id="jc" class="jc"></g><g id="ghost"></g></g></g></g>`;
+  g += `<g id="toast"></g><g class="hud" id="hud">${hud()}</g><g class="tray" id="tray">${tray()}</g>${keyPanel()}<g id="panel" style="display:none"></g></g>`;
+  scr.innerHTML = g;
+}
+render();
+const $ = s => scr.querySelector(s);
+const redrawMercs = () => { $('#mercs').innerHTML = ROOMS.map(roomMercs).join(''); $('#ind').innerHTML = ROOMS.map(indicators).join(''); };
+const redrawRooms = () => { respan(); $('#cells').innerHTML = cellsG(); $('#rooms').innerHTML = ROOMS.map(roomPic).join(''); $('#mid').innerHTML = mid(); $('#pills').innerHTML = pillsG(); redrawSnow(); };
+const redrawStairs = () => { $('#stairs').innerHTML = STAIRS.map(stairG).join(''); };
+const redrawDecos = () => { $('#decos').innerHTML = decoLayer(); };
+const redrawHud = () => { $('#hud').innerHTML = hud(); $('#tray').innerHTML = tray(); };
+redrawMercs();
+const loops = { work: 'work-b', 'work-b': 'work', rest: 'rest-b', 'rest-b': 'rest' };
+setInterval(() => { scr.querySelectorAll('image[data-p]').forEach(im => { const n = loops[im.dataset.p]; if (!n) return; const s = SP[`${im.dataset.k}:${n}`]; if (!s) return; im.setAttribute('href', s[0]); im.dataset.p = n; }); }, 650);
+let toastT = 0;
+function toast(t, c = '#ffe9a8') { const w = t.length * 7.4 + 30; $('#toast').innerHTML = `<rect x="${640 - w / 2 + 120}" y="62" width="${w}" height="28" rx="14" fill="#2a2118" stroke="${c}" opacity=".96"/>` + T(640 + 120, 81, t, { a: 'middle', s: 13.5, c, st: false }); clearTimeout(toastT); toastT = setTimeout(() => $('#toast').innerHTML = '', 4200); }
+// ---- walkers: a reassigned merc walks along corridors and stairs to the new room
+const WALK = [];
+function pathTo(fromK, fromX, toK) {
+  const a = fromK ? RK(fromK).r : 'up', b = RK(toK).r, pts = [{ p: [fromX, WL(a)] }];
+  let i = ROWS.indexOf(a); const j = ROWS.indexOf(b);
+  while (i !== j) {
+    const down = j > i, hi = down ? ROWS[i] : ROWS[i - 1], s = STAIRS.find(s => s.up === hi), G = sGeo(s);
+    if (down) { pts.push({ p: G.top }); pts.push({ p: G.bot, stair: s.id }); } else { pts.push({ p: G.bot }); pts.push({ p: G.top, stair: s.id }); }
+    i += down ? 1 : -1;
+  }
+  pts.push({ p: [COL(RK(toK).c) + RW * .5, WL(b)] });
+  return pts;
+}
+function walkerSvg(m) {
+  if (art === 'chibi') { const r = MH * .38; return `<circle cy="${-r - 4}" r="${r + 3}" fill="#7fc96f" stroke="#120f0c" stroke-width="2"/><circle cy="${-r - 4}" r="${r}" fill="url(#tok-${m.id})"/><g class="wtag" transform="translate(0,${-2 * r - 12})"><rect x="-44" y="-17" width="88" height="17" rx="8.5" fill="#2a2118" stroke="#e8b64a" opacity=".92"/>${T(0, -4.5, wTag(m), { a: 'middle', s: 11, c: '#ffe9a8', st: false })}</g>`; }
+  const s = spriteOf(m.key, 'walk'), w = s[1] * MH / s[2];
+  return `<image class="wim" href="${s[0]}" x="${-w / 2}" y="${-MH}" width="${w}" height="${MH}" filter="url(#ol)"/><g class="wtag" transform="translate(0,${-MH - 8})"><rect x="-44" y="-17" width="88" height="17" rx="8.5" fill="#2a2118" stroke="#e8b64a" opacity=".92"/>${T(0, -4.5, wTag(m), { a: 'middle', s: 11, c: '#ffe9a8', st: false })}</g>`;
+}
+const wTag = m => m.brk && m.nextRole === 'brk' ? m.bub + ' break' : m.brk ? '→ back to work' : '→ ' + RK(m.dest).name;
+function sendWalk(m, fromK, fromX, toK, role) {
+  m.room = null; m.dest = toK; m.nextRole = role;
+  const P = pathTo(fromK, fromX, toK), L = P.slice(1).map((q, i) => Math.hypot(q.p[0] - P[i].p[0], q.p[1] - P[i].p[1]));
+  const el = document.createElementNS('http://www.w3.org/2000/svg', 'g'); el.innerHTML = walkerSvg(m); $('#walkers').appendChild(el);
+  WALK.push({ m, P, L, d: 0, el });
+}
+const SPEED = 80; let last = performance.now();
+function tick(now) {
+  const dt = Math.min(.05, (now - last) / 1000); last = now; const using = new Set();
+  for (let wi = WALK.length - 1; wi >= 0; wi--) {
+    const w = WALK[wi]; w.d += dt * SPEED; let d = w.d, pos = w.P[w.P.length - 1].p, dir = 1, done = true;
+    for (let i = 1; i < w.P.length; i++) { const [x0, y0] = w.P[i - 1].p, [x1, y1] = w.P[i].p; if (d <= w.L[i - 1]) { const f = d / w.L[i - 1]; pos = [x0 + (x1 - x0) * f, y0 + (y1 - y0) * f]; dir = x1 >= x0 ? 1 : -1; if (w.P[i].stair) using.add(w.P[i].stair); done = false; break; } d -= w.L[i - 1]; }
+    if (done) { w.el.remove(); WALK.splice(wi, 1); w.m.room = w.m.dest; w.m.role = w.m.nextRole; delete w.m.dest; if (w.m.role === 'brk') breakBack(w.m); else if (w.m.role === 'work') delete w.m.brk; renderAll(); continue; }
+    w.el.setAttribute('transform', `translate(${pos[0]},${pos[1] - Math.abs(Math.sin(w.d / 9)) * 2})`);
+    const im = w.el.querySelector('.wim'); if (im) im.setAttribute('transform', dir > 0 ? '' : 'scale(-1,1)');
+  }
+  STAIRS.forEach(s => { const el = scr.querySelector(`#${s.id}`); if (el) el.classList.toggle('inuse', using.has(s.id)); });
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+sendWalk(MK('garr'), 'guild', COL(1) + 40, 'smithy', 'work');
+// ---- zoom
+const world = $('#world'), panel = $('#panel'), backB = { style: {} };
+const V = { k: 1, tx: 0, ty: 0 };
+function apply(anim) { world.style.transition = anim ? '' : 'none'; world.style.transform = V.k === 1 && !V.tx && !V.ty ? '' : `translate(${V.tx}px,${V.ty}px) scale(${V.k})`; }
+function clampV() { V.k = Math.max(1, Math.min(4.5, V.k)); V.tx = Math.max(1280 - 1280 * V.k, Math.min(0, V.tx)); V.ty = Math.max(1004 - 1004 * V.k, Math.min(0, V.ty)); }
+function leaveRoom() { panel.style.display = 'none'; const b = document.getElementById('backB'); if (b) b.hidden = !(V.k > 1); scr.removeAttribute('data-zoom'); }
+const LAY = { s: 1, oy: 0 };
+function zoomAt(px, py, k2, anim) { px = px / LAY.s; py = (py - LAY.oy) / LAY.s; const wx = (px - V.tx) / V.k, wy = (py - V.ty) / V.k; V.k = k2; V.tx = px - wx * V.k; V.ty = py - wy * V.k; clampV(); leaveRoom(); apply(anim); }
+function zoom(R) {
+  const x = COL(R.c), y = ROW[R.r], hh = RH + CH + BM, k = Math.min(1200 / RW, 560 / hh), tx = 640 - (x + RW / 2) * k, ty = 56 + 300 - (y + hh / 2) * k;
+  Object.assign(V, { k, tx, ty }); apply(true); scr.setAttribute('data-zoom', ''); const bb = document.getElementById('backB'); if (bb) bb.hidden = false;
+  const ws = workers(R.k);
+  let p = `<rect x="40" y="680" width="1200" height="110" rx="12" fill="#1d1712" opacity=".95" stroke="#c9a24a"/>`;
+  p += `<rect x="58" y="694" width="38" height="26" rx="5" fill="#2a2118" stroke="#f2c230"/>` + T(77, 713, ROMAN[R.tier], { a: 'middle', s: 15, c: '#f2c230', f: 'Cinzel,serif', st: false }) + T(106, 714, R.name, { s: 20, f: 'Cinzel,serif', st: false }) + T(106, 738, R.out, { s: 14, w: 600, c: '#cfc3ae', st: false });
+  ws.forEach((m, i) => { p += `<g transform="translate(${430 + i * 160},736)"><circle r="29" fill="#7fc96f"/><image href="${D.F[m.id]}" x="-27" y="-27" width="54" height="54" clip-path="circle(27px)"/></g>` + T(466 + i * 160, 731, m.name, { s: 14, st: false }) + T(466 + i * 160, 750, 'fit ■■■', { s: 12, c: '#7fc96f', st: false }); });
+  for (let i = ws.length; i < R.slots; i++) p += `<g transform="translate(${430 + i * 160},736)"><circle r="27" fill="none" stroke="#a99a85" stroke-dasharray="5 4" stroke-width="2"/>${T(0, 7, '+', { a: 'middle', s: 20, st: false })}</g>`;
+  if (R.say && ws.length) p += `<g transform="translate(${tx + slotX(R, 0) * k - 26},${ty + (ROW[R.r] + RH - MH) * k - 46})"><rect x="-10" y="-32" width="${R.say.length * 8 + 40}" height="48" rx="14" fill="#fbf7ef" stroke="#2a2118" stroke-width="2"/><polygon points="20,16 34,16 18,34" fill="#fbf7ef" stroke="#2a2118" stroke-width="2"/><rect x="21" y="12" width="12" height="6" fill="#fbf7ef"/>${T(10, -12, ws[0].name, { s: 13, c: '#9a6b00', st: false })}${T(10, 6, R.say, { s: 15, c: '#2a2118', st: false })}</g>`;
+  panel.innerHTML = p; panel.style.display = '';
+}
+function unzoom() { Object.assign(V, { k: 1, tx: 0, ty: 0 }); apply(true); leaveRoom(); }
+const svgPt = e => { const p = scr.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; return p.matrixTransform(world.getScreenCTM().inverse()); };
+const scrPt = e => { const p = scr.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; return p.matrixTransform(scr.querySelector("#hstage").getScreenCTM().inverse()); };
+scr.addEventListener('wheel', e => { e.preventDefault(); const p = scrPt(e); zoomAt(p.x, p.y, V.k * Math.exp(-e.deltaY * .0016), false); }, { passive: false });
+// ---- pointer: drag a merc (Rooms, Jobs), drag decorations and stairs (Decorate), else pan
+let drag = null, pan = null, swallow = false;
+const nearestRow = y => ROWS.reduce((b, r) => Math.abs(y - WL(r) + 20) < Math.abs(y - WL(b) + 20) ? r : b, 'gr');
+const roomAt = p => ROOMS.find(R => p.x >= COL(R.c) && p.x <= COL(R.c) + RW && p.y >= ROW[R.r] && p.y <= ROW[R.r] + RH + CH);
+// ---------- the jobs board's model (E-0427 v6), on the hold
+const S = { hold: null, job: null, msg: '' };
+const fi = m => `<img src="${D.F[m.id]}" alt="${m.name}" draggable="false">`, si = k => k ? `<img src="${D.S[k]}" alt="${k}" draggable="false">` : '', gi = g => `<img src="${D.G[g]}" alt="${g}" draggable="false">`;
+const tierB = R => `<span class="tier">${ROMAN[R.tier]}</span>`, icon = R => A[R.chibi];
+function refuse(m, R) {
+  if (m.role === 'quest') return `${m.name} is away on a quest (back week 33)`;
+  if (m.dest) return `${m.name} is on the way to the ${RK(m.dest).name}`;
+  if (!R.slots) return `${R.name} has no job`;
+  if (jobOf(m) === R.k) return `${m.name} already works here`;
+  if (!lvAt(m, R)) return `${m.name} has no ${R.skill}`;
+  if (staff(R.k).length >= R.slots && R.slots > 1) return `${R.name} is full`;
+  if (staff(R.k).length >= R.slots && staff(R.k)[0].dest) return `${staff(R.k)[0].name} is still on the way there`;
+  return '';
+}
+const gainAt = (m, R) => wpAt(m, R) - (staff(R.k).length >= R.slots ? wpAt(staff(R.k)[0], R) : 0);
+const fitsOf = m => ROOMS.filter(R => R.slots && !refuse(m, R) && gainAt(m, R) > 0).sort((a, b) => gainAt(m, b) - gainAt(m, a));
+const bestFor = m => (fitsOf(m)[0] || {}).k || null;
+function keyOf(R) {
+  const W = staff(R.k).reduce((a, m) => a + wpAt(m, R), 0), eff = 1 + .05 * (R.tier - 1);
+  if (R.kind === 'p') return [f1(W), 'work', W ? '' : 'zero', W];
+  if (R.kind === 'n') return ['+' + f1(3 + .15 * W), R.need, '', W];
+  if (R.kind === 'r') return [f1(4 * W * eff), '◆ Prestige', W ? '' : 'zero', W];
+  return [W ? '+' + f1(W * .5) : '0', R.lab, W ? '' : 'bad', W];
+}
+// a room's job card, drawn on the room in the Jobs layer
+function jcard(R) {
+  if (!R.slots) return '';
+  const x = COL(R.c), y = ROW[R.r], held = S.hold && MK(S.hold), ok = held && !refuse(held, R), best = held && S.best === R.k, [num, lb, kc, W] = keyOf(R), st = staff(R.k);
+  const disp = "'Spectral SC',Georgia,serif", mono = "'JetBrains Mono',ui-monospace,monospace";
+  let g = `<g class="jcard" data-room="${R.k}"><rect x="${x}" y="${y}" width="${RW}" height="${RH}" fill="url(#wash)"/>`;
+  g += `<g class="jt">${T(x + 8, y + 21, R.name, { s: 17, f: disp, c: '#fff' })}<rect x="${x + 16 + R.name.length * 10.8}" y="${y + 7}" width="24" height="18" rx="4" fill="#2a221a" stroke="#6b5a33"/>${T(x + 28 + R.name.length * 10.8, y + 20.5, ROMAN[R.tier], { a: 'middle', s: 12.5, f: disp, c: '#e8c25a', st: false })}</g>`;
+  const yk = y + RH - 52, after = ok && R.kind === 'p' ? '→ ' + f1(W + wpAt(held, R)) : lb;
+  g += `<g class="jk"><circle cx="${x + 19}" cy="${yk}" r="13" fill="#fbfaf7"/><image href="${D.S[R.skill]}" x="${x + 8}" y="${yk - 11}" width="22" height="22"/>` +
+    (kc === 'bad' ? `<rect x="${x + 36}" y="${yk - 15}" width="${num.length * 12.5 + 10}" height="24" rx="6" fill="#c0392b"/>` : '') +
+    T(x + 40, yk + 3, num, { s: 21, f: mono, c: kc === 'zero' ? '#efe6cf' : '#fff' }) + T(x + 48 + num.length * 12.5, yk + 3, after, { s: 15, c: ok && R.kind === 'p' ? '#8fe0a6' : '#f0e6cf', f: ok && R.kind === 'p' ? mono : '' });
+  if (!ok) { const goods = R.tiles ? R.tiles.map(t => t[0]) : R.eats || []; goods.forEach((gd, i) => { const gx = x + RW - 8 - (goods.length - i) * 26; g += `<rect x="${gx}" y="${yk - 12}" width="24" height="24" rx="6" fill="#fbfaf7" opacity=".92" ${gd === 'grog' ? 'stroke="#ff7a66" stroke-width="2.5"' : ''}/><image href="${D.G[gd]}" x="${gx + 1}" y="${yk - 11}" width="22" height="22"/>`; }); }
+  g += `</g>`;
+  const ys = y + RH - 34, z = 28; let lit = false;
+  for (let i = 0; i < Math.max(R.slots, st.length); i++) {
+    const u = st[i], sx = x + 8 + i * 34, swap = u && ok && R.slots === 1;
+    if ((!u || swap) && ok && !lit) { lit = true; g += `<rect x="${sx - 1}" y="${ys - 1}" width="${z + 2}" height="${z + 2}" rx="7" fill="#e1f0e6" stroke="#6fd08a" stroke-width="3"/><image href="${D.F[held.id]}" x="${sx}" y="${ys}" width="${z}" height="${z}" opacity=".6" clip-path="inset(0 round 6px)"/><rect x="${sx + z - 14}" y="${ys - 10}" width="${f1(wpAt(held, R)).length * 8 + 12}" height="16" rx="6" fill="#2f7a4f"/>${T(sx + z - 8, ys + 2, '+' + f1(wpAt(held, R)), { s: 11.5, f: mono, c: '#fff', st: false })}`; }
+    else if (u) { const e = skAt(u, R), mx = e && atCap(e); g += `<g class="seat" data-u="${u.id}"><rect x="${sx - 1}" y="${ys - 1}" width="${z + 2}" height="${z + 2}" rx="7" fill="#f4efe4" stroke="${S.hold === u.id ? '#e8c25a' : '#f3ead6'}" stroke-width="2"/><image href="${D.F[u.id]}" x="${sx}" y="${ys}" width="${z}" height="${z}" clip-path="inset(0 round 6px)" ${u.dest || u.role === 'quest' ? 'opacity=".45"' : ''}/>${u.role === 'quest' ? T(sx + z / 2, ys + z / 2 + 6, '⚔', { a: 'middle', s: 16 }) : ''}<rect x="${sx - 5}" y="${ys + z - 13}" width="${String(lvAt(u, R)).length * 9 + 9}" height="18" rx="5" fill="${mx ? '#c96a12' : '#2a221a'}" stroke="#f3ead6" stroke-width="1"/>${T(sx - 0.5, ys + z + 1, String(lvAt(u, R)), { s: 13.5, f: mono, c: '#fff', st: false })}${u.dest ? T(sx + z - 2, ys + 10, '→', { a: 'end', s: 13, c: '#ffe9a8' }) : ''}</g>`; }
+    else g += `<rect x="${sx}" y="${ys}" width="${z}" height="${z}" rx="7" fill="rgba(20,15,10,.35)" stroke="rgba(255,255,255,.75)" stroke-width="2" stroke-dasharray="5 3"/>${T(sx + z / 2, ys + z / 2 + 6, '+', { a: 'middle', s: 18, c: '#fff', st: false })}`;
+  }
+  const edge = best ? ['#e8c25a', 4] : ok ? ['#6fd08a', 3] : S.job === R.k ? ['#ffffff', 3] : kc === 'bad' ? ['#e0503f', 3] : null;
+  if (held && !ok) g += `<rect x="${x}" y="${y}" width="${RW}" height="${RH}" fill="#000" opacity=".58"/>`;
+  if (edge) g += `<rect x="${x + 1.5}" y="${y + 1.5}" width="${RW - 3}" height="${RH - 3}" rx="4" fill="none" stroke="${edge[0]}" stroke-width="${edge[1]}"/>`;
+  return g + `</g>`;
+}
+// pointer: a face (a seat, a merc in the hold, a row on the right) is picked up by a click or dragged; decorations and stairs in Decorate; else pan
+let cand = null;
+function startCand(e, m) { cand = { m, x: e.clientX, y: e.clientY, drag: false }; e.preventDefault(); }
+window.addEventListener('pointermove', e => {
+  if (!cand) return;
+  if (!cand.drag && Math.hypot(e.clientX - cand.x, e.clientY - cand.y) < 6) return;
+  if (!cand.drag) { cand.drag = true; S.hold = cand.m.id; S.best = bestFor(cand.m); S.msg = ''; renderAll(); }
+  const p = svgPt(e); $('#ghost').innerHTML = `<g opacity=".9"><rect x="${p.x - 22}" y="${p.y - 22}" width="44" height="44" rx="9" fill="#fff" stroke="#e8c25a" stroke-width="3"/><image href="${D.F[cand.m.id]}" x="${p.x - 20}" y="${p.y - 20}" width="40" height="40" clip-path="inset(0 round 7px)"/></g>`;
+});
+window.addEventListener('pointerup', e => {
+  if (!cand) return; const c = cand; cand = null; $('#ghost').innerHTML = '';
+  if (c.drag) { swallow = true; const p = svgPt(e), r = scr.getBoundingClientRect(), inside = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom, R = inside ? roomAt(p) : null; if (R && c.m.role !== 'quest') assign(c.m, R); else { S.hold = null; S.msg = c.m.role === 'quest' ? refuse(c.m, R || RK('kitchen')) : ''; renderAll(); } }
+  else if (c.m.role === 'quest') { S.hold = null; S.msg = refuse(c.m, RK('kitchen')); renderAll(); }
+  else { S.hold = S.hold === c.m.id ? null : c.m.id; S.best = S.hold ? bestFor(c.m) : null; S.msg = S.hold && c.m.dest ? `${c.m.name} is on the way to the ${RK(c.m.dest).name}` : ''; if (c.m.dest) S.hold = null; S.job = null; renderAll(); }
+});
+scr.addEventListener('pointerdown', e => {
+  swallow = false;
+  if (e.target.closest('[data-act]')) return;
+  const seat = e.target.closest('[data-u]'), mh = e.target.closest('.mh');
+  if (layer !== 'build' && (seat || mh)) { startCand(e, MK(seat ? seat.dataset.u : mh.dataset.merc)); return; }
+  const p0 = scrPt(e); pan = { x: p0.x, y: p0.y, tx: V.tx, ty: V.ty, moved: false, id: e.pointerId };
+  if (layer === 'build') {
+    const rm = e.target.closest('.room'), gc = e.target.closest('.ghostc');
+    if (gc) { pan = null; return; }
+    if (rm && !e.target.closest('.tray')) { const R = RK(rm.dataset.room), p = svgPt(e); drag = { kind: 'room', R, dx: p.x - COL(R.c), dy: p.y - ROW[R.r] }; pan = null; scr.setPointerCapture(e.pointerId); e.preventDefault(); return; }
+    const ti = e.target.closest('.tray-item');
+    if (ti) { const d = +ti.dataset.d; if (!OWN[d - 1]) return; OWN[d - 1]--; const p = svgPt(e); DECOS.push({ d, r: nearestRow(p.y), x: p.x }); drag = { kind: 'deco', i: DECOS.length - 1 }; redrawDecos(); redrawHud(); }
+    else if (e.target.closest('.deco')) drag = { kind: 'deco', i: +e.target.closest('.deco').dataset.i };
+    else if (e.target.closest('.stair')) { const s = STAIRS.find(s => s.id === e.target.closest('.stair').dataset.stair); drag = { kind: 'stair', s, dx: svgPt(e).x - s.x }; }
+    if (drag) pan = null; else if (e.target.closest('.tray')) pan = null;
+  }
+  if (drag) { scr.setPointerCapture(e.pointerId); e.preventDefault(); }
+});
+scr.addEventListener('pointermove', e => {
+  if (pan) { const p = scrPt(e), dx = p.x - pan.x, dy = p.y - pan.y; if (!pan.moved && Math.hypot(dx, dy) < 5) return; if (!pan.moved) { pan.moved = true; scr.classList.add('panning'); try { scr.setPointerCapture(pan.id); } catch (_) {} } if (V.k > 1) { V.tx = pan.tx + dx; V.ty = pan.ty + dy; clampV(); if (scr.hasAttribute('data-zoom')) leaveRoom(); apply(false); } return; }
+  if (!drag) return; const p = svgPt(e);
+  if (drag.kind === 'room') { const R = drag.R, [aw, ah] = [RW, RH], tg = cellAtPt(p), ok = tg && moveWhy(R, tg.c, tg.r) === ''; $('#ghost').innerHTML = (tg ? `<rect x="${COL(tg.c)}" y="${ROW[tg.r]}" width="${RW}" height="${RH}" rx="6" fill="${ok ? 'rgba(111,208,138,.25)' : 'rgba(224,80,63,.25)'}" stroke="${ok ? '#6fd08a' : '#e0503f'}" stroke-width="4"/>` : '') + `<g opacity=".8"><image href="${A[art === 'chibi' ? R.chibi : R.art]}" x="${p.x - drag.dx}" y="${p.y - drag.dy}" width="${aw}" height="${ah}" preserveAspectRatio="xMidYMax slice"/><rect x="${p.x - drag.dx}" y="${p.y - drag.dy}" width="${aw}" height="${ah}" fill="none" stroke="#36c3d9" stroke-width="3"/></g>`; return; }
+  if (drag.kind === 'deco') { const o = DECOS[drag.i]; o.r = nearestRow(p.y); const [a, b] = spanX(o.r); o.x = Math.max(a + 12, Math.min(b - 12, p.x)); redrawDecos(); }
+  else { const s = drag.s, G = sGeo(s), [a, b] = spanX(s.lo), [c, d] = spanX(s.up); s.x = Math.max(Math.max(a, c), Math.min(Math.min(b, d) - G.W, p.x - drag.dx)); redrawStairs(); }
+});
+scr.addEventListener('pointerup', e => {
+  if (pan) { swallow = pan.moved; pan = null; scr.classList.remove('panning'); return; }
+  if (!drag) return;
+  if (drag.kind === 'room') { $('#ghost').innerHTML = ''; const tg = cellAtPt(svgPt(e)), R = drag.R; drag = null; if (tg && !(tg.c === R.c && tg.r === R.r)) moveRoom(R, tg.c, tg.r); return; }
+  if (drag.kind === 'deco' && scrPt(e).y > 950) { const o = DECOS.splice(drag.i, 1)[0]; OWN[o.d - 1]++; redrawDecos(); redrawHud(); }
+  drag = null;
+});
+const cellAtPt = p => { const c = Math.floor((p.x - X0 + GAP / 2) / (RW + GAP)), r = ALLR.find(r => p.y >= ROW[r] - 6 && p.y < ROW[r] + RH + CH + BM); return c >= 0 && c < NCOL && r ? { c, r } : null; };
+const placeWhy = (R, r) => R.k === 'mine' && !BELOW(r) ? 'The Mine stays below ground' : (R.k === 'farm' || R.k === 'pasture') && r !== 'gr' ? `The ${R.name} stays on the ground floor` : '';
+function moveWhy(R, c, r) {
+  const O = roomIn(c, r);
+  if (O && O !== R) return placeWhy(R, r) || placeWhy(O, R.r);
+  if (!O && !openIn(c, r)) return BELOW(r) ? 'Dig this slot first' : ABOVE(r) ? 'Build a foundation here first' : '';
+  return placeWhy(R, r);
+}
+const leftAs = r => ABOVE(r) ? 'frame' : BELOW(r) ? 'dug' : 'lot';
+function moveRoom(R, c, r) {
+  const why = moveWhy(R, c, r); if (why) return toast(why, '#ffb4a8');
+  const O = roomIn(c, r), oc = R.c, or = R.r;
+  if (O) { O.c = oc; O.r = or; } else { OPEN = OPEN.filter(o => !(o.c === c && o.r === r)); OPEN.push({ c: oc, r: or, t: leftAs(or) }); }
+  R.c = c; R.r = r; redrawRooms(); redrawMercs(); redrawStairs(); renderJobs();
+  toast(O ? `Swapped the ${R.name} and the ${O.name}: free, any week` : `Moved the ${R.name}: free, any week; its workers come along`, '#bff3fb'); poof(c, r, 'Moved');
+}
+function openSlot(c, r) {
+  if (!canOpen(c, r)) return; const t = ABOVE(r) ? 'frame' : 'dug', newRow = !ROWS.includes(r);
+  OPEN.push({ c, r, t }); gold -= PRICE[r]; renderGold();
+  if (newRow) { const up = ALLR[ALLR.indexOf(r) - 1]; STAIRS.push({ id: 's' + (STAIRS.length + 1), lo: ABOVE(r) ? up : r, up: ABOVE(r) ? r : up, x: COL(c) + 4, flip: STAIRS.length % 2 === 1, art: 'stairs-' + (1 + STAIRS.length % 2) }); }
+  redrawRooms(); redrawStairs(); poof(c, r, t === 'frame' ? 'Foundation built' : 'Dug out');
+  toast(`${t === 'frame' ? 'A foundation' : 'A dug room'} for ${PRICE[r]} g: now pick a building for it${newRow ? '; a new floor gets its stairs' : ''}`, '#bff3fb');
+}
+function poof(c, r, t) {                                                                     // the construction beat (D-1190): scaffold, dust, a tag
+  const x = COL(c), y = ROW[r], el = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+  let g = `<g class="scaf">` + [0, 1, 2, 3].map(i => `<line x1="${x + 10 + i * (RW - 20) / 3}" y1="${y + RH}" x2="${x + 10 + i * (RW - 20) / 3}" y2="${y}" stroke="#a87a4a" stroke-width="4"/>`).join('') + [.3, .65].map(f => `<line x1="${x}" y1="${y + RH * f}" x2="${x + RW}" y2="${y + RH * f}" stroke="#a87a4a" stroke-width="4"/>`).join('') + `</g>`;
+  for (let i = 0; i < 8; i++) g += `<circle class="pt" cx="${x + RW * (.15 + i * .1)}" cy="${y + RH - 8}" r="9" fill="#d9cbb4" opacity="0" style="animation:rise 1.2s ease-out ${i * .06}s 1"/>`;
+  g += `<g class="pt" style="animation:twinkle 1.6s ease-out 1"><rect x="${x + RW / 2 - 70}" y="${y + RH / 2 - 4}" width="140" height="28" rx="14" fill="#f2c230" stroke="#5a3e00"/>${T(x + RW / 2, y + RH / 2 + 15, t + '!', { a: 'middle', s: 15, c: '#2a2118', st: false })}</g>`;
+  el.innerHTML = g; $('#ghost').appendChild(el); setTimeout(() => el.remove(), 1600);
+}
+let gold = 156; const renderGold = () => { const el = document.getElementById('goldB'); if (el) el.textContent = '🪙 ' + gold; };
+// ---- breaks (flavour only): every few seconds one worker walks to a Morale room for a quick break, or to a Prestige room to admire it, then walks back
+const BREAKS = [['tavern', '🍺'], ['guild', '✨']];
+function breakNow() {
+  const pool = MERCS.filter(m => m.role === 'work' && !m.dest && !m.brk && m.room); if (!pool.length) return;
+  const m = pool[Math.floor(Math.random() * pool.length)], opts = BREAKS.filter(([k]) => k !== m.room), [k, b] = opts[Math.floor(Math.random() * opts.length)];
+  m.brk = m.room; m.bub = b; sendWalk(m, m.room, slotX(RK(m.room), 0), k, 'brk'); renderAll();
+}
+function breakBack(m) { setTimeout(() => { if (!m.brk || m.role !== 'brk' || m.dest) return; sendWalk(m, m.room, idleX(RK(m.room), 0), m.brk, 'work'); renderAll(); }, 4200); }
+setInterval(() => { if (layer === 'rooms' && !scr.hasAttribute('data-zoom') && !MERCS.some(m => m.brk)) breakNow(); }, 6500);
+// ---- the end of the week: goods fly from the rooms to the stock, Morale pops over the need rooms, a level-up, the week turns
+function endWeek() {
+  const host = $('#ghost'); let n = 0;
+  ROOMS.forEach(R => {
+    const goods = R.kind === 'p' && workers(R.k).length ? R.tiles.map(t => t[0]) : [], x = COL(R.c) + RW / 2, y = ROW[R.r] + RH / 2;
+    goods.forEach((gd, i) => { const el = document.createElementNS('http://www.w3.org/2000/svg', 'g'); el.innerHTML = `<rect x="-17" y="-17" width="34" height="34" rx="8" fill="#fbfaf7" stroke="#e8b64a" stroke-width="2"/><image href="${D.G[gd]}" x="-15" y="-15" width="30" height="30"/>`; el.setAttribute('transform', `translate(${x},${y})`); host.appendChild(el); const d = 300 + n++ * 120; el.animate([{ transform: `translate(${x}px,${y}px) scale(.4)`, opacity: 0 }, { transform: `translate(${x}px,${y - 40}px) scale(1.2)`, opacity: 1, offset: .3 }, { transform: `translate(-30px,${200 + i * 50}px) scale(.7)`, opacity: .9 }], { duration: 1500, delay: d, easing: 'cubic-bezier(.5,0,.3,1)', fill: 'both' }).onfinish = () => el.remove(); });
+    if (R.kind === 'n' && R.k !== 'dorm') { const el = document.createElementNS('http://www.w3.org/2000/svg', 'g'); el.innerHTML = T(0, 0, '🙂 +2 Morale', { a: 'middle', s: 17, c: '#bff3a8' }); host.appendChild(el); el.animate([{ transform: `translate(${x}px,${y + 28}px)`, opacity: 0 }, { transform: `translate(${x}px,${y + 8}px)`, opacity: 1, offset: .3 }, { transform: `translate(${x}px,${y - 12}px)`, opacity: 0 }], { duration: 1800, delay: 400, fill: 'both' }).onfinish = () => el.remove(); }
+  });
+  const m = MK('sael'), R = RK(m.room || 'library'), el = document.createElementNS('http://www.w3.org/2000/svg', 'g'); el.innerHTML = `<rect x="-58" y="-16" width="116" height="26" rx="13" fill="#f2c230" stroke="#5a3e00"/>` + T(0, 3, '▲ Spirit Lv 8!', { a: 'middle', s: 14, c: '#2a2118', st: false }); host.appendChild(el);
+  const lx = slotX(R, 0), ly = ROW[R.r] + RH - MH - 14; el.animate([{ transform: `translate(${lx}px,${ly + 20}px) scale(.5)`, opacity: 0 }, { transform: `translate(${lx}px,${ly}px) scale(1.1)`, opacity: 1, offset: .25 }, { transform: `translate(${lx}px,${ly - 10}px) scale(1)`, opacity: 1, offset: .85 }, { transform: `translate(${lx}px,${ly - 20}px)`, opacity: 0 }], { duration: 2600, delay: 900, fill: 'both' }).onfinish = () => el.remove();
+  setTimeout(() => { document.querySelectorAll('#stock9 .r').forEach((r, i) => setTimeout(() => { r.classList.add('flash'); setTimeout(() => r.classList.remove('flash'), 400); }, i * 60)); }, 1500);
+  setTimeout(() => { week++; setSeason(season); toast(`Week ${week} begins`, '#ffe9a8'); }, 2600);
+}
+function setLayer(l) { layer = l; scr.dataset.layer = l; unzoom(); S.job = null; redrawHud(); renderAll(); }
+const loungeFor = b => ROOMS.find(L => L.lounge === 'leisure' && L.k !== b.room && idlers(L.k).length < 2) || RK('tavern');
+function bench(m) { const L = loungeFor(m); sendWalk(m, m.room, COL(RK(m.room).c) + RW / 2, L.k, 'idle'); return L; }
+function assign(m, R) {
+  const why = refuse(m, R); S.hold = null; S.best = null;
+  if (why) { S.msg = why; return renderAll(); }
+  delete m.brk;
+  const st = staff(R.k);
+  if (st.length >= R.slots) { const b = st[0], L = bench(b); S.msg = `${m.name} takes ${b.name}'s place in the ${R.name}; ${b.name} goes idle (${L.name})`; }
+  else S.msg = `${m.name} → ${R.name}: walking there now`;
+  sendWalk(m, m.room, m.room ? COL(RK(m.room).c) + RW / 2 : COL(0), R.k, 'work'); renderAll();
+}
+function unitRow(m) {
+  const w = whereTxt(m), cls = m.dest ? 'walk' : jobOf(m) ? '' : 'idle';
+  return `<div class="u ${S.hold === m.id ? 'held' : ''}" data-u="${m.id}" style="--rar:${RAR[m.rar]}">${fi(m)}<span class="un"><b>${m.name}</b><i class="${cls}">${w}</i></span><span class="ul ${m.sk[0][1] >= X.mc ? 'mx' : ''}"><b>Lv ${m.sk[0][1]}</b><i>of ${X.mc}</i></span><span class="sk">${m.sk.slice(0, 3).map(e => `<span class="${atCap(e) ? 'mx' : ''}">${si(e[0])}${e[1]}</span>`).join('')}</span></div>`;
+}
+const fsOf = (m, R) => { const e = skAt(m, R), w = weeksOf(e); return `<span class="fs"><span>${si(e[0])}${e[1]}<small>of ${capOf(e)}</small></span><i class="${w ? '' : 'mx'}">${w ? `next level ${w} wk` : 'at its cap'}</i></span>`; };
+function fitRow(m, R, here) { return `<div class="u ${here ? '' : 'fit'}" data-u="${m.id}" data-fit="${here ? 'here' : 'go'}" style="--rar:${RAR[m.rar]}">${fi(m)}<span class="un"><b>${m.name}</b><i>${here ? (m.dest ? 'on the way' : 'click to bench') : whereTxt(m)}</i></span>${fsOf(m, R)}<span class="gain ${here ? 'now' : ''}">${here ? f1(wpAt(m, R)) : '+' + f1(wpAt(m, R))}<small>work</small></span></div>`; }
+function goRow(R, m) { const st = staff(R.k), swap = st.length >= R.slots; return `<div class="u go fit" data-go="${R.k}"><img src="${icon(R)}" alt="" draggable="false" style="object-fit:cover"><span class="un"><b>${R.name}${tierB(R)}</b><i>${swap ? 'swaps with ' + st[0].name : st.length + ' of ' + R.slots + ' places'}</i></span>${fsOf(m, R)}<span class="gain">+${f1(gainAt(m, R))}<small>work</small></span></div>`; }
+function buildingDetail(R) {
+  const [num, lb, kc, W] = keyOf(R), st = staff(R.k); let body = '';
+  if (R.kind === 'p') {
+    const n = R.tiles.reduce((a, t) => a + t[1], 0), fill = Math.min(W, n), spare = Math.max(0, W - n);
+    body += `<div class="gauge">${[...Array(n)].map((_, i) => `<span><i style="width:${Math.round(100 * Math.max(0, Math.min(1, fill - i)))}%"></i></span>`).join('')}<em class="${spare > .05 || !W ? 'warn' : ''}">${!W ? 'nobody works here' : spare > .05 ? f1(spare) + ' work spare: buy a tile' : f1(fill) + ' of ' + n + ' tiles'}</em></div>`;
+    body += `<div class="gl"><span class="hd">Makes a week</span>${R.tiles.map(([g, c]) => `${gi(g)}<span>${g}</span><span class="n">+${f1(c / n * fill * (1 + .05 * (R.tier - 1)))}</span><span class="s">stock ${f1(STOCK[g])}</span>`).join('')}</div>`;
+  } else if (R.kind === 'n') body += `<div class="why">Served this week. A ${R.job} here adds a little.</div><div class="gl"><span class="hd">Serves</span>${R.eats.map(g => `${gi(g)}<span>${g}</span><span class="s" style="grid-column:3/5">stock ${f1(STOCK[g])}${g === 'grog' ? ' · 2 wk left' : ''}</span>`).join('')}</div>`;
+  else body += `<div class="why ${kc === 'bad' ? 'bad' : ''}">${R.kind === 'r' ? 'Holds Prestige only while someone works here.' : 'A Warden keeps the captives in line; with nobody here they may slip out.'}</div>`;
+  return `<div class="det"><div class="d-head"><img class="art2" src="${icon(R)}" alt="" draggable="false"><div><span class="big ${kc === 'bad' ? 'bad' : ''}">${num}</span> <span class="lab">${lb}</span><div class="job">${si(R.skill)}${R.job} · ${R.skill} · ${st.length} of ${R.slots}</div></div></div>${body}</div>`;
+}
+function unitDetail(m) {
+  const lv = m.sk[0][1], mx = lv >= X.mc;
+  return `<div class="det"><div class="d-head" style="--rar:${RAR[m.rar]}"><img class="face2" src="${D.F[m.id]}" alt="" draggable="false"><div style="flex:1"><span class="big ${mx ? 'mx' : ''}">Lv ${lv} <small>of ${X.mc}</small></span><div class="lab">${mx ? `Morale allows level ${X.mc}: raise Morale to grow.` : `Morale allows level ${X.mc}.`}</div><div class="lab" style="margin-top:3px">${whereTxt(m)}</div></div></div>
+    <div class="srs">${m.sk.map(e => { const w = weeksOf(e); return `${si(e[0])}<span>${e[0]}</span><span class="st">${starTxt(e[2])}</span><span class="lc ${w ? '' : 'mx'}">${e[1]} <small>of ${capOf(e)}</small></span><span><span class="xp ${w ? '' : 'mx'}"><i style="width:${xpOf(m, e)}%"></i></span><span class="wk ${w ? '' : 'mx'}">${w ? w + ' wk on the job' : 'at its cap'}</span></span>`; }).join('')}</div></div>`;
+}
+function renderSide() {
+  const el = document.getElementById('side'), held = S.hold && MK(S.hold), jb = S.job && RK(S.job);
+  let h;
+  if (held) { const fits = fitsOf(held); h = `<header><b>${held.name}</b>${jobOf(held) ? '<button type="button" class="x" data-act="bench">To the bench</button>' : ''}<button type="button" class="x" data-act="clear">Cancel</button></header>${unitDetail(held)}<h5>Where ${held.name} fits · ${fits.length}</h5>${fits.map(R => goRow(R, held)).join('') || '<div class="rest">No open place wants these skills.</div>'}`; }
+  else if (jb) { const here = staff(jb.k), fits = MERCS.filter(m => !refuse(m, jb)).sort((a, b) => wpAt(b, jb) - wpAt(a, jb)); h = `<header><b>${jb.name}</b>${tierB(jb)}<button type="button" class="x" data-act="clear">Back to the company</button></header>${buildingDetail(jb)}${here.length ? `<h5>Works here · ${here.length}</h5>${here.map(m => fitRow(m, jb, true)).join('')}` : ''}<h5>Who fits · ${fits.length}</h5>${fits.map(m => fitRow(m, jb)).join('') || `<div class="rest">Nobody free has ${jb.skill}.</div>`}`; }
+  else { const away = MERCS.filter(m => m.role === 'quest'), idle = MERCS.filter(m => !jobOf(m) && !m.dest && m.role !== 'quest'), work = MERCS.filter(m => (jobOf(m) || m.dest) && m.role !== 'quest'); h = `<header><b>Company</b><span>${MERCS.length} · Morale allows level ${X.mc}</span></header>${idle.length ? `<h5>Idle · ${idle.length}</h5>${idle.map(unitRow).join('')}` : ''}<h5>Working · ${work.length}</h5>${work.map(unitRow).join('')}${away.length ? `<h5>On a quest · ${away.length}</h5>${away.map(unitRow).join('')}` : ''}<div class="note">This list stands in for the company: its final form, universal across screens, is designed later. Click or drag a face onto a room.</div>`; }
+  el.innerHTML = h;
+}
+function renderTop() {
+  const held = S.hold && MK(S.hold), idle = MERCS.filter(m => !jobOf(m) && !m.dest && m.role !== 'quest');
+  let mid = '';
+  if (S.msg) mid = `<span class="say"><b>${esc(S.msg)}</b></span>`;
+  else if (held) mid = `<span class="say">Moving <b>${held.name}</b>: click a room that lights up${S.best ? `. Best: <b>${RK(S.best).name}</b>` : ''}</span>`;
+  else { mid = `<button type="button" class="chip" data-fix="tavern">${gi('grog')}grog: 2 wk left</button>`; if (!staff('prison').length) mid += `<button type="button" class="chip plain" data-fix="prison">Prison: no Warden</button>`; }
+  document.getElementById('topmid').innerHTML = mid;
+  const f = document.getElementById('fillB'); f.disabled = !idle.some(m => fitsOf(m).some(R => staff(R.k).length < R.slots)); f.textContent = `Fill the idle (${idle.length})`;
+}
+function renderJobs() { const el = $('#jc'); if (el) el.innerHTML = ROOMS.map(jcard).join(''); }
+function renderAll() { renderSide(); renderTop(); renderJobs(); redrawMercs(); }
+document.getElementById('top9').innerHTML = `<h4>The Hold</h4><button type="button" class="wk" id="seasonB" data-act="season" title="Click: preview the four seasons" style="cursor:pointer;border:0;background:none;color:inherit;font:inherit">Week 31 · Autumn</button><span id="topmid" style="display:flex;gap:8px;align-items:center"></span><span class="sp"></span><span class="res" id="goldB">🪙 156</span><span class="res" style="color:#d7c2ff">◆ 3 free</span><span class="res">🙂 10.9</span><button type="button" class="tbtn" data-act="build">🔨 Build</button><button type="button" class="tbtn back" id="backB" data-act="back" hidden>← the hold</button><button type="button" class="tbtn fill" id="fillB" data-act="fill"></button><button type="button" class="tbtn end" data-act="end">End week ▸</button>`;
+document.getElementById('stock9').innerHTML = `<h6>Stock</h6>` + [['soup', 4, '+2'], ['gruel', 1, '+0'], ['water', 5.3, '+1'], ['grog', 1.2, '−.6'], ['hides', 2.2, '+0'], ['stone', 8, '+3'], ['iron ore', 5, '+3'], ['coal', 2, '+1'], ['iron', 2, '+2'], ['iron tools', 1, '+1']].map(([g, v, d]) => `<div class="r">${gi(g)}<span>${g}</span><b>${v}</b><i class="${d.startsWith('−') ? 'dn' : ''}">${d}</i></div>`).join('') + `<div class="r" style="margin-top:6px"><span>🪙</span><span>gold</span><b>156</b><i>+12</i></div>`;
+document.getElementById('top9').addEventListener('click', e => {
+  const a = e.target.closest('[data-act]')?.dataset.act, fx = e.target.closest('[data-fix]');
+  if (a === 'back') return unzoom();
+  if (a === 'season') return setSeason(SEAS[(SEAS.indexOf(season) + 1) % 4]);
+  if (a === 'build') return setLayer(layer === 'build' ? 'rooms' : 'build');
+  if (a === 'end') return endWeek();
+  if (a === 'fill') { MERCS.filter(m => !jobOf(m) && !m.dest && m.role !== 'quest').forEach(m => { const R = fitsOf(m).find(R => staff(R.k).length < R.slots); if (R) assign(m, R); }); S.msg = 'The idle went to their best open places'; return renderAll(); }
+  if (fx) { S.job = fx.dataset.fix; S.hold = null; S.msg = ''; return renderAll(); }
+});
+const side = document.getElementById('side');
+side.addEventListener('pointerdown', e => { const r = e.target.closest('[data-u]'); if (r && !r.dataset.fit) startCand(e, MK(r.dataset.u)); });
+side.addEventListener('click', e => {
+  const a = e.target.closest('[data-act]')?.dataset.act, fit = e.target.closest('[data-fit]'), go = e.target.closest('[data-go]');
+  if (a === 'clear') { S.hold = null; S.job = null; S.msg = ''; return renderAll(); }
+  if (a === 'bench') { const m = MK(S.hold), L = bench(m); S.msg = `${m.name} goes idle (${L.name})`; S.hold = null; return renderAll(); }
+  if (go) return assign(MK(S.hold), RK(go.dataset.go));
+  if (fit) { const m = MK(fit.dataset.u), R = RK(S.job); if (fit.dataset.fit === 'here') { if (m.dest) return; const L = bench(m); S.msg = `${m.name} leaves the ${R.name} and goes idle (${L.name})`; return renderAll(); } return assign(m, R); }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && (S.hold || S.job)) { S.hold = null; S.job = null; S.msg = ''; renderAll(); } });
+function setArt(a) { art = a; scr.dataset.art = a; redrawRooms(); redrawMercs(); redrawStairs(); WALK.forEach(w => w.el.innerHTML = walkerSvg(w.m)); redrawHud(); }
+scr.addEventListener('click', e => {
+  if (swallow) { swallow = false; return; }
+  const act = e.target.closest('[data-act]')?.dataset.act;
+  if (act === 'back') return unzoom();
+  if (act === 'zoom-in' || act === 'zoom-out') return zoomAt(640, 500, V.k * (act === 'zoom-in' ? 1.5 : 1 / 1.5), true);
+  if (act && act.startsWith('layer-')) return setLayer(act.slice(6));
+  if (act && act.startsWith('art-')) return setArt(act.slice(4));
+  if (act && act.startsWith('lab-')) { lab = act.slice(4); scr.dataset.lab = lab; redrawHud(); return; }
+  if (act && act.startsWith('fg-')) { fg = act.slice(3); scr.dataset.fg = fg; redrawHud(); return; }
+  if (act === 'key') { scr.toggleAttribute('data-key'); redrawHud(); return; }
+  if (act === 'gate') return toast('The gate: two recruits wait to be seen (the Recruit screen opens)', '#ffe9a8');
+  if (layer === 'build') { const go = e.target.closest('[data-open]'), em = e.target.closest('[data-empty]'); if (go) { const [c, r] = go.dataset.open.split(','); return openSlot(+c, r); } if (em) return toast('The build menu opens: pick a building for this slot (D-1192)', '#bff3fb'); return; }
+  if (layer !== 'build' && S.hold) { const R = roomAt(svgPt(e)); if (R) assign(MK(S.hold), R); return; }
+  if (layer === 'jobs') { const R = roomAt(svgPt(e)); S.job = R && R.slots && S.job !== R.k ? R.k : null; S.msg = ''; return renderAll(); }
+  if (layer !== 'rooms' || scr.hasAttribute('data-zoom')) return;
+  if (e.target.closest('.mh')) return;
+  const r = e.target.closest('.room'); if (r) zoom(RK(r.dataset.room));
+});
+renderAll();
+// states from the address for checks: #zoom-kitchen, #jobs, #build, #chibi, #key, #titles, #zoom2, #full, #spring/#summer/#winter, #break, #endweek, #build-moved, #build-dug
+const h = location.hash.slice(1);
+if (h.startsWith('zoom-')) { const R = RK(h.slice(5)); if (R) { zoom(R); apply(false); } }
+if (h === 'jobs') setLayer('jobs');
+if (h === 'jobs-kitchen') { setLayer('jobs'); S.job = 'kitchen'; renderAll(); }
+if (h === 'jobs-held') { setLayer('jobs'); S.hold = 'urza'; S.best = bestFor(MK('urza')); renderAll(); }
+if (h === 'build' || h === 'decorate') setLayer('build');
+if (h === 'chibi') setArt('chibi');
+if (h === 'key') { scr.setAttribute('data-key', ''); redrawHud(); }
+if (h === 'titles') { lab = 'titles'; scr.dataset.lab = lab; redrawHud(); }
+if (h === 'zoom2') zoomAt(400, 420, 2.2, false);
+if (h === 'full') { fg = 'full'; scr.dataset.fg = fg; redrawHud(); }
+setSeason(SEAS.includes(h) ? h : 'autumn');
+if (h === 'break') breakNow();
+if (h === 'endweek') setTimeout(endWeek, 300);
+if (h === 'build-moved') { setLayer('build'); moveRoom(RK('smithy'), 3, 'up'); }
+if (h === 'build-dug') { setLayer('build'); openSlot(1, 'b2'); }
+if (h === 'jobs-quest') { setLayer('jobs'); }
+// ---- the 1920 x 1080 screen scales to the page width
+const st9 = document.getElementById('st9'), box9 = document.getElementById('box9');
+const fit9 = () => { const k = Math.min(1, document.getElementById('fit9').clientWidth / 1920); st9.style.transform = `scale(${k})`; box9.style.height = 1080 * k + 'px'; };
+fit9(); addEventListener('resize', fit9);
+// ---- below the screen
+const vb = `${COL(1) - 8} ${ROW.gr - 44} ${2 * RW + GAP + 16} ${RH + CH + BM + 56}`;
+const ws = spriteOf('wolfkin-man/animal-companion', 'walk'), ww = ws[1] * MH / ws[2];
+const wfig = `<image href="${ws[0]}" x="${COL(2) + 60 - ww / 2}" y="${WL('gr') - MH}" width="${ww}" height="${MH}" filter="url(#ol)"/>`;
+const gr = ROOMS.filter(R => R.r === 'gr' && R.c > 0 && R.c < 3), backFig = gr.map(roomPic).join('') + gr.map(roomMercs).join('').replace(/class="jobs-only"/g, 'style="display:none"');
+const st1 = STAIRS.filter(s => s.lo === 'gr').map(stairG).join(''), bg0 = `<rect x="0" y="0" width="1280" height="800" fill="#1a1510"/>`;
+const figs = [['Back', 'room pictures, mercs on duty', bg0 + backFig], ['Middle', 'the corridor, mercs walking', bg0 + corridor('gr') + wfig], ['Front', 'stairs and decorations', bg0 + st1.replace('class="stair"', 'class="stair" style="opacity:1"') + decoLayer()], ['Together', 'stairs ghosted until used', bg0 + backFig + corridor('gr') + wfig + st1 + decoLayer()]];
+document.getElementById('layers').innerHTML = figs.map(([t, s, g]) => `<figure><svg viewBox="${vb}" role="img" aria-label="${t} layer">${g}</svg><figcaption><b>${t}</b> · ${s}</figcaption></figure>`).join('');
+document.getElementById('six').innerHTML = [['k16bs-t', 'Kitchen', 'tuned, above ground'], ['sm16s-t', 'Smithy', 'tuned, below ground'], ['cqk-t', 'Kitchen icon', 'chibi, square'], ['cqs-t', 'Smithy icon', 'chibi, square'], ['k16s-t', 'Kitchen', 'round 6, before'], ['vc', 'Crypt', 'vampire company, round 6']].map(([p, n, w]) => `<div class="lab">${n}<span>${w}</span></div>` + [1, 2, 3, 4, 5, 6].map(t => `<img src="${A[p + t]}" alt="${n} tier ${t}" title="Tier ${t}" ${p.startsWith('cq') ? 'style="width:64%;margin:auto"' : ''}>`).join('')).join('');
+document.getElementById('pano4').innerHTML = SEAS.map((n, i) => `<figure style="margin:0"><img src="${A['pano-s' + (i + 1)]}" alt="The valley in ${n}" style="width:100%;display:block;background:linear-gradient(${SKY[n][0]},${SKY[n][1]});border-radius:6px"><figcaption style="font-size:13px">${n[0].toUpperCase() + n.slice(1)}</figcaption></figure>`).join('');
+// the raid stage: tier 4 on the 1824 x 1024 canvas, a few mercs on its floor
+const st = document.getElementById('stage');
+let sg = `<rect width="1824" height="1024" fill="#7fb2da"/><image href="${A['k16b-t4']}" x="0" y="0" width="1824" height="1024" preserveAspectRatio="xMidYMax slice"/>`;
+['northerner-man/weapon-and-shield', 'elf-man/bow', 'westerner-woman/fire-magic', 'orc-woman/two-handed-graceful'].forEach((k, i) => { const s = spriteOf(k, 'idle'), hh = 330, w = s[1] * hh / s[2]; sg += `<image href="${s[0]}" x="${200 + i * 190 - w / 2}" y="${960 - hh}" width="${w}" height="${hh}"/>`; });
+st.innerHTML = sg;
+}
+</script>

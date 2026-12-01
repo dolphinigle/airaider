@@ -454,5 +454,18 @@
     "cost": 0.03932,
     "ms": 42260,
     "ok": true
+  },
+  {
+    "at": "2026-12-01T13:32:59.823Z",
+    "sheet": "pano4",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3840x2048",
+    "quality": "medium",
+    "status": 200,
+    "in": 412,
+    "out": 770,
+    "cost": 0.02516,
+    "ms": 42037,
+    "ok": true
   }
 ]
