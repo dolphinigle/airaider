@@ -376,7 +376,7 @@ The designer, verbatim: "ending with prestige is fine for now. e.g., ending is r
 
 ## FT-040 — More enemy types: Spirit in the Weak and Resist table
 
-**Status:** wanted · **Reported:** 2026-11-25 (D-1103 point 340)
+**Status:** todo, in v5 (the designer, 2026-12-01, verbatim: "adding a few new enemy types that weak to spirit / strong against spirit is a todo that we want to do"); not designed · **Reported:** 2026-11-25 (D-1103 point 340)
 
 The designer, verbatim: "need to add more enemies. specifically, rpeviously we only have enemies weak/resist to 5 damage types, with spirit neutral to everything. we need to include spirit int he table. so number of combination grows from 20 to 30 i think".
 

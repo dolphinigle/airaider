@@ -1,4 +1,4 @@
-// E-0429 (D-1206, D-1103 point 847): the full mercenary set's data, filled into E-0428's templates (art.mjs).
+// E-0430 (D-1206, D-1103 point 850): the full mercenary set's data, filled into E-0428's templates (art.mjs).
 // Every building of the game (v5 BUILDING_NAMES, 48): its three pieces (the centre piece's shape named so it holds across tiers), the icon's
 // signature piece, its cloth colour and what the cloth is on, and where it may stand (D-1199, point 828: Farm and Pasture above only, the Mine
 // below only, the rest both). The Kitchen, Dormitory and Smithy rows are E-0428's own (imported, unchanged).

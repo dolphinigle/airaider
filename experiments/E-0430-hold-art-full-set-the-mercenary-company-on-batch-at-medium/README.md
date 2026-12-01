@@ -1,5 +1,5 @@
 ---
-id: E-0429
+id: E-0430
 title: Hold art full set: the mercenary company on Batch at medium
 date: 2026-12-01
 status: running           # planned | running | done | abandoned
@@ -12,7 +12,7 @@ commit:
 
 ## Question
 
-D-1103 point 847 (verbatim there): do the art and the code, all of it. D-1206 priced the full set at about $3.15 on Batch with a $3.50 hard cap. A result that would change course: a class of rooms (the open-ground ones, the captive rooms) that fails the Haiku check on the first pass, or a spend heading past the cap.
+D-1103 point 850 (verbatim there): do the art and the code, all of it. D-1206 priced the full set at about $3.15 on Batch with a $3.50 hard cap. A result that would change course: a class of rooms (the open-ground ones, the captive rooms) that fails the Haiku check on the first pass, or a spend heading past the cap.
 
 ## Setup
 

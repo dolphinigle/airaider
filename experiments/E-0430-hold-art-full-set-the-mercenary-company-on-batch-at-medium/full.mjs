@@ -1,7 +1,7 @@
-// E-0429 (D-1206, D-1103 point 847): the full mercenary set on the OpenAI Batch API (half price), medium only, E-0428's templates.
+// E-0430 (D-1206, D-1103 point 850): the full mercenary set on the OpenAI Batch API (half price), medium only, E-0428's templates.
 // Stage 1: 92 room sheets (generations, opaque), 13 panoramas, 4 decoration sheets and the empty slots (edits, ref/style.png, transparent).
 // Stage 2: 48 chibi sheets (edits, each building's room sheet attached at 1536 wide), once its room sheet is in.
-// The hard cap (point 847: $3.50) is checked before every submit against spent + the pending requests' estimate.
+// The hard cap (D-1206, point 850: $3.50) is checked before every submit against spent + the pending requests' estimate.
 //   node full.mjs dry [id]            list requests (or print one prompt)
 //   node full.mjs submit 1|2          submit a stage (skips what has an image or is pending)
 //   node full.mjs poll                save finished batches' images, log cost
