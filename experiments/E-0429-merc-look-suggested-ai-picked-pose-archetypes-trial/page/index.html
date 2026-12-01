@@ -104,6 +104,11 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
 .rg h3{margin-top:0}
 .rg .splash img{height:min(340px,70vw)}
 .rg dl.look{margin-top:12px}
+.rawgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin-top:10px}
+.rawgrid figure{margin:0}
+.rawgrid .ck{border-radius:8px;padding:6px;background:repeating-conic-gradient(#3a3d44 0 25%,#2a2d33 0 50%) 0 0/20px 20px}
+.rawgrid img{display:block;width:100%;height:auto}
+.rawgrid figcaption{font-size:13px;color:var(--mut);margin-top:4px}
 @media(max-width:700px){.mgrid{grid-template-columns:minmax(0,1fr)}.pvr{grid-template-columns:6.2em minmax(0,1fr) 3.8em}}
 </style>
 
@@ -116,7 +121,7 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
 <section class="band"><div class="wrap top">
   <div>
     <h1>Luna makes every look its own and builds most poses on the dealt ideas</h1>
-    <p class="lede">Six mercs from your games and one regenerate, run end to end: the engine's deal, one Luna call, then the splash, the sheet and the height read. The trial cost $0.41, about $0.058 and two minutes per merc.</p>
+    <p class="lede">Six mercs from your games and one regenerate, run end to end: the engine's deal, one Luna call, then the splash, the sheet and the height read. The trial cost $0.70 in all, including redrawing the splashes and faces after the first set came out clipped. Per merc it comes to about $0.07 and two minutes.</p>
     <div class="ask">
       <b>For you to decide</b>
       <ol>
@@ -164,12 +169,13 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
   <div>
     <h2>What it checked</h2>
     <ul class="tight">
+      <li><b>Splashes and faces redrawn.</b> The first splashes and faces were clipped. On the transparent canvas the model drew the layout's cyan lines as thick bands, which shrank the panels and cut the figures off. Now the splash is drawn on its own (1024 x 1536) and the four faces in a separate 2 x 2 image, with no lines, both cut by shape. All 7 splashes clear every edge, and 6 of 7 face sets do. Hedran's two right-hand faces still run off the image (shown as drawn, not redrawn).</li>
       <li>98 of 98 pose and face slots passed the spec check, and none fell back to the template's default. Arda's first build failed 10 slots because Luna listed two carried items; the build now keeps the first one.</li>
       <li>Three zero-context readers went through the full prompt before any spend, and their findings were fixed.</li>
       <li>The engine dealt 9 single colours as inspiration. Luna picked 14 of its 18 colours from them and added 4 of its own, for example Gordana's "moss wool" for her moss-green coat.</li>
       <li>The new pose-archetype list has 12 to 18 ideas per slot, tagged by the personality types they suit. It was built from the 810 written sets.</li>
     </ul>
-    <p class="mut" style="font-size:14px">Spend: 7 Luna writes $0.015, 14 images $0.373, 7 reads $0.017 (gpt-image-2.5 at medium, direct). Record: E-0429, D-1209.</p>
+    <p class="mut" style="font-size:14px">Spend: 7 Luna writes $0.015, 14 images $0.373, 7 reads $0.017, the redraw of splashes and faces $0.297 (gpt-image-2.5 at medium, direct). Record: E-0429, D-1209.</p>
   </div>
 </div></section>
 </div>
@@ -374,6 +380,8 @@ const look = m => `<dl class="look">
   <dt>Colours</dt><dd>${cols(m)}</dd></dl>`;
 const scaleLine = m => m.scale.kept ? `Height read kept: scale ${m.scale.k.toFixed(2)}` : `Height read not kept (${esc(m.scale.why)}): template line used`;
 const poses = m => `<details class="poses"><summary>Poses: the dealt ideas and what Luna wrote</summary><div class="scroll"><table class="pt stack"><thead><tr><th>Slot</th><th>Dealt ideas</th><th>Written</th></tr></thead><tbody>${m.poses.map(p => `<tr><td data-l="Slot">${esc(p.s)}</td><td data-l="Dealt">${p.d.map((x, i) => i + 1 === p.f ? `<b>${esc(x)}</b>` : `<span class="alt">${esc(x)}</span>`).join('<br>')}</td><td data-l="Written">${esc(p.w)} ${tag(p.f)}</td></tr>`).join('')}</tbody></table></div></details>`;
+const RAW = [['splash', 'Splash as drawn, 1024 x 1536 (the redraw)'], ['faces', 'Faces as drawn, 1024 x 1024 (the redraw)'], ['sheet', 'Sprite sheet as drawn, 1280 x 1024, on the height template'], ['first', 'First draw, clipped: splash and faces in one image with cyan lines']];
+const raw = m => `<details class="poses"><summary>Raw images as drawn, full size, before cutting</summary><div class="rawgrid">${RAW.map(([k, c]) => `<figure><div class="ck"><img src="e0429/raw/${esc(m.tag)}-${k}.webp" alt="${esc(m.name)}: ${esc(c)}" loading="lazy"></div><figcaption>${esc(c)}</figcaption></figure>`).join('')}</div></details>`;
 const card = m => `<article class="merc"><div class="mgrid">
   <div><div class="splash"><img src="${esc(m.img.splash)}" alt="${esc(m.name)}, splash art" loading="lazy"></div><div class="faces"><img src="${esc(m.img.faces)}" alt="${esc(m.name)}, four faces" loading="lazy"></div></div>
   <div>
@@ -384,10 +392,10 @@ const card = m => `<article class="merc"><div class="mgrid">
     <p class="mut" style="font-size:14px;margin:10px 0 0">${scaleLine(m)}</p>
   </div></div>
   <div class="plate strip"><img src="${esc(m.img.strip)}" alt="${esc(m.name)}, sprite frames" loading="lazy"></div>
-  ${poses(m)}</article>`;
+  ${poses(m)}${raw(m)}</article>`;
 document.getElementById('gal').innerHTML = D.filter(m => m.tag !== 'nozomi-regen').map(card).join('');
 
-const rg = (m, h) => `<div class="rg"><h3>${h}</h3><p class="mut" style="margin:0 0 8px">${esc(m.persona)} (${m.arch.map(esc).join(', ')})</p><div class="splash"><img src="${esc(m.img.splash)}" alt="${esc(m.name)}, ${h}" loading="lazy"></div>${look(m)}</div>`;
+const rg = (m, h) => `<div class="rg"><h3>${h}</h3><p class="mut" style="margin:0 0 8px">${esc(m.persona)} (${m.arch.map(esc).join(', ')})</p><div class="splash"><img src="${esc(m.img.splash)}" alt="${esc(m.name)}, ${h}" loading="lazy"></div>${look(m)}${raw(m)}</div>`;
 const nz = D.find(m => m.tag === 'nozomi'), nr = D.find(m => m.tag === 'nozomi-regen');
 document.getElementById('regen').innerHTML = rg(nz, 'Before') + rg(nr, 'After');
 

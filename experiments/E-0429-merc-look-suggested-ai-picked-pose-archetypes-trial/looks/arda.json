@@ -248,5 +248,88 @@
   "scale": 0.8887,
   "read_usd": 0.002171,
   "read_seconds": 29.9
+ },
+ "split_check": {
+  "splash": {
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "transparent": 0.64,
+   "size": [
+    850,
+    1521
+   ]
+  },
+  "faces": {
+   "face": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     19,
+     4,
+     514,
+     497
+    ]
+   },
+   "face-happy": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     546,
+     6,
+     1016,
+     497
+    ]
+   },
+   "face-serious": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.003,
+    "box": [
+     10,
+     506,
+     517,
+     1010
+    ]
+   },
+   "face-shocked": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     539,
+     510,
+     1017,
+     1010
+    ]
+   }
+  },
+  "pass": true
  }
 }

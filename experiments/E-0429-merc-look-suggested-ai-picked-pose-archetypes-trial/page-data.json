@@ -438,6 +438,89 @@
    "cut": {
     "report": []
    },
+   "split_check": {
+    "splash": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "transparent": 0.55,
+     "size": [
+      960,
+      1500
+     ]
+    },
+    "faces": {
+     "face": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       8,
+       7,
+       509,
+       499
+      ]
+     },
+     "face-happy": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       522,
+       3,
+       1019,
+       499
+      ]
+     },
+     "face-serious": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.001,
+      "box": [
+       9,
+       505,
+       510,
+       1007
+      ]
+     },
+     "face-shocked": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       518,
+       506,
+       1019,
+       1007
+      ]
+     }
+    },
+    "pass": true
+   },
    "cost": {
     "items": [
      {
@@ -463,6 +546,18 @@
       "model": "gpt-6-luna",
       "usd": 0.001936,
       "seconds": 26.4
+     },
+     {
+      "what": "splash2-veylan",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.01362,
+      "seconds": 20.137
+     },
+     {
+      "what": "faces2-veylan",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.0292,
+      "seconds": 23.639
      },
      {
       "what": "read-veylan",
@@ -513,8 +608,10 @@
    "spec_path": "specs/veylan.json",
    "prompts": {
     "luna": "raw/luna/veylan.json",
-    "splash": "raw/art/veylan-splash-prompt.txt",
-    "sheet": "raw/art/veylan-sheet-prompt.txt"
+    "splash": "raw/art2/veylan-splash-prompt.txt",
+    "faces": "raw/art2/veylan-faces-prompt.txt",
+    "sheet": "raw/art/veylan-sheet-prompt.txt",
+    "splash_v1_with_faces": "raw/art/veylan-splash-prompt.txt"
    }
   },
   {
@@ -963,6 +1060,93 @@
    "cut": {
     "report": []
    },
+   "split_check": {
+    "splash": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "transparent": 0.51,
+     "size": [
+      1019,
+      1430
+     ]
+    },
+    "faces": {
+     "_split_rows": [
+      502,
+      502
+     ],
+     "face": {
+      "edges_px": {
+       "top": 3,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       4,
+       0,
+       504,
+       503
+      ]
+     },
+     "face-happy": {
+      "edges_px": {
+       "top": 4,
+       "bottom": 0,
+       "left": 0,
+       "right": 216
+      },
+      "pass": false,
+      "crosses_quadrant": 0.0,
+      "box": [
+       524,
+       0,
+       1024,
+       502
+      ]
+     },
+     "face-serious": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 1012,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       4,
+       503,
+       510,
+       1024
+      ]
+     },
+     "face-shocked": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 998,
+       "left": 0,
+       "right": 257
+      },
+      "pass": false,
+      "crosses_quadrant": 0.0,
+      "box": [
+       525,
+       503,
+       1024,
+       1024
+      ]
+     }
+    },
+    "pass": false
+   },
    "cost": {
     "items": [
      {
@@ -988,6 +1172,18 @@
       "model": "gpt-6-luna",
       "usd": 0.003057,
       "seconds": 44.8
+     },
+     {
+      "what": "splash2-hedran",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.01359,
+      "seconds": 25.257
+     },
+     {
+      "what": "faces2-hedran",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.02901,
+      "seconds": 26.956
      },
      {
       "what": "read-hedran",
@@ -1038,8 +1234,10 @@
    "spec_path": "specs/hedran.json",
    "prompts": {
     "luna": "raw/luna/hedran.json",
-    "splash": "raw/art/hedran-splash-prompt.txt",
-    "sheet": "raw/art/hedran-sheet-prompt.txt"
+    "splash": "raw/art2/hedran-splash-prompt.txt",
+    "faces": "raw/art2/hedran-faces-prompt.txt",
+    "sheet": "raw/art/hedran-sheet-prompt.txt",
+    "splash_v1_with_faces": "raw/art/hedran-splash-prompt.txt"
    }
   },
   {
@@ -1498,6 +1696,89 @@
    "cut": {
     "report": []
    },
+   "split_check": {
+    "splash": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "transparent": 0.57,
+     "size": [
+      1003,
+      1469
+     ]
+    },
+    "faces": {
+     "face": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       12,
+       10,
+       497,
+       491
+      ]
+     },
+     "face-happy": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       521,
+       16,
+       1017,
+       493
+      ]
+     },
+     "face-serious": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.002,
+      "box": [
+       14,
+       503,
+       494,
+       1003
+      ]
+     },
+     "face-shocked": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.001,
+      "box": [
+       521,
+       509,
+       1008,
+       1007
+      ]
+     }
+    },
+    "pass": true
+   },
    "cost": {
     "items": [
      {
@@ -1523,6 +1804,18 @@
       "model": "gpt-6-luna",
       "usd": 0.001978,
       "seconds": 23.8
+     },
+     {
+      "what": "splash2-firoz",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.0134,
+      "seconds": 24.516
+     },
+     {
+      "what": "faces2-firoz",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.02891,
+      "seconds": 25.732
      },
      {
       "what": "read-firoz",
@@ -1573,8 +1866,10 @@
    "spec_path": "specs/firoz.json",
    "prompts": {
     "luna": "raw/luna/firoz.json",
-    "splash": "raw/art/firoz-splash-prompt.txt",
-    "sheet": "raw/art/firoz-sheet-prompt.txt"
+    "splash": "raw/art2/firoz-splash-prompt.txt",
+    "faces": "raw/art2/firoz-faces-prompt.txt",
+    "sheet": "raw/art/firoz-sheet-prompt.txt",
+    "splash_v1_with_faces": "raw/art/firoz-splash-prompt.txt"
    }
   },
   {
@@ -2035,6 +2330,89 @@
    "cut": {
     "report": []
    },
+   "split_check": {
+    "splash": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "transparent": 0.44,
+     "size": [
+      942,
+      1502
+     ]
+    },
+    "faces": {
+     "face": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       9,
+       5,
+       512,
+       505
+      ]
+     },
+     "face-happy": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       532,
+       3,
+       1021,
+       506
+      ]
+     },
+     "face-serious": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       10,
+       512,
+       513,
+       1016
+      ]
+     },
+     "face-shocked": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       526,
+       511,
+       1020,
+       1019
+      ]
+     }
+    },
+    "pass": true
+   },
    "cost": {
     "items": [
      {
@@ -2060,6 +2438,18 @@
       "model": "gpt-6-luna",
       "usd": 0.002806,
       "seconds": 48.5
+     },
+     {
+      "what": "splash2-gordana",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.01332,
+      "seconds": 30.893
+     },
+     {
+      "what": "faces2-gordana",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.02885,
+      "seconds": 27.49
      },
      {
       "what": "read-gordana",
@@ -2110,8 +2500,10 @@
    "spec_path": "specs/gordana.json",
    "prompts": {
     "luna": "raw/luna/gordana.json",
-    "splash": "raw/art/gordana-splash-prompt.txt",
-    "sheet": "raw/art/gordana-sheet-prompt.txt"
+    "splash": "raw/art2/gordana-splash-prompt.txt",
+    "faces": "raw/art2/gordana-faces-prompt.txt",
+    "sheet": "raw/art/gordana-sheet-prompt.txt",
+    "splash_v1_with_faces": "raw/art/gordana-splash-prompt.txt"
    }
   },
   {
@@ -2565,6 +2957,89 @@
    "cut": {
     "report": []
    },
+   "split_check": {
+    "splash": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "transparent": 0.65,
+     "size": [
+      799,
+      1517
+     ]
+    },
+    "faces": {
+     "face": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       43,
+       10,
+       504,
+       502
+      ]
+     },
+     "face-happy": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       528,
+       8,
+       1002,
+       502
+      ]
+     },
+     "face-serious": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.001,
+      "box": [
+       32,
+       510,
+       516,
+       1012
+      ]
+     },
+     "face-shocked": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       541,
+       512,
+       996,
+       1012
+      ]
+     }
+    },
+    "pass": true
+   },
    "cost": {
     "items": [
      {
@@ -2590,6 +3065,18 @@
       "model": "gpt-6-luna",
       "usd": 0.002899,
       "seconds": 43.1
+     },
+     {
+      "what": "splash2-nozomi",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.01342,
+      "seconds": 24.772
+     },
+     {
+      "what": "faces2-nozomi",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.02901,
+      "seconds": 31.055
      },
      {
       "what": "read-nozomi",
@@ -2640,8 +3127,10 @@
    "spec_path": "specs/nozomi.json",
    "prompts": {
     "luna": "raw/luna/nozomi.json",
-    "splash": "raw/art/nozomi-splash-prompt.txt",
-    "sheet": "raw/art/nozomi-sheet-prompt.txt"
+    "splash": "raw/art2/nozomi-splash-prompt.txt",
+    "faces": "raw/art2/nozomi-faces-prompt.txt",
+    "sheet": "raw/art/nozomi-sheet-prompt.txt",
+    "splash_v1_with_faces": "raw/art/nozomi-splash-prompt.txt"
    }
   },
   {
@@ -3089,6 +3578,89 @@
    "cut": {
     "report": []
    },
+   "split_check": {
+    "splash": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "transparent": 0.64,
+     "size": [
+      850,
+      1521
+     ]
+    },
+    "faces": {
+     "face": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       19,
+       4,
+       514,
+       497
+      ]
+     },
+     "face-happy": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       546,
+       6,
+       1016,
+       497
+      ]
+     },
+     "face-serious": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.003,
+      "box": [
+       10,
+       506,
+       517,
+       1010
+      ]
+     },
+     "face-shocked": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       539,
+       510,
+       1017,
+       1010
+      ]
+     }
+    },
+    "pass": true
+   },
    "cost": {
     "items": [
      {
@@ -3114,6 +3686,18 @@
       "model": "gpt-6-luna",
       "usd": 0.002171,
       "seconds": 29.9
+     },
+     {
+      "what": "splash2-arda",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.01338,
+      "seconds": 20.538
+     },
+     {
+      "what": "faces2-arda",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.02901,
+      "seconds": 25.521
      },
      {
       "what": "read-arda",
@@ -3164,8 +3748,10 @@
    "spec_path": "specs/arda.json",
    "prompts": {
     "luna": "raw/luna/arda.json",
-    "splash": "raw/art/arda-splash-prompt.txt",
-    "sheet": "raw/art/arda-sheet-prompt.txt"
+    "splash": "raw/art2/arda-splash-prompt.txt",
+    "faces": "raw/art2/arda-faces-prompt.txt",
+    "sheet": "raw/art/arda-sheet-prompt.txt",
+    "splash_v1_with_faces": "raw/art/arda-splash-prompt.txt"
    }
   },
   {
@@ -3620,6 +4206,92 @@
    "cut": {
     "report": []
    },
+   "split_check": {
+    "splash": {
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "transparent": 0.67,
+     "size": [
+      730,
+      1518
+     ]
+    },
+    "faces": {
+     "_split_rows": [
+      510
+     ],
+     "face": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       6,
+       3,
+       492,
+       511
+      ]
+     },
+     "face-happy": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       528,
+       3,
+       1010,
+       511
+      ]
+     },
+     "face-serious": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       17,
+       511,
+       499,
+       1022
+      ]
+     },
+     "face-shocked": {
+      "edges_px": {
+       "top": 0,
+       "bottom": 0,
+       "left": 0,
+       "right": 0
+      },
+      "pass": true,
+      "crosses_quadrant": 0.0,
+      "box": [
+       542,
+       517,
+       1018,
+       1021
+      ]
+     }
+    },
+    "pass": true
+   },
    "cost": {
     "items": [
      {
@@ -3645,6 +4317,18 @@
       "model": "gpt-6-luna",
       "usd": 0.00242,
       "seconds": 39.5
+     },
+     {
+      "what": "splash2-nozomi-regen",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.0134,
+      "seconds": 19.238
+     },
+     {
+      "what": "faces2-nozomi-regen",
+      "model": "gpt-image-2.5-sunburst",
+      "usd": 0.02891,
+      "seconds": 27.705
      },
      {
       "what": "read-nozomi-regen",
@@ -3695,8 +4379,10 @@
    "spec_path": "specs/nozomi-regen.json",
    "prompts": {
     "luna": "raw/luna/nozomi-regen.json",
-    "splash": "raw/art/nozomi-regen-splash-prompt.txt",
-    "sheet": "raw/art/nozomi-regen-sheet-prompt.txt"
+    "splash": "raw/art2/nozomi-regen-splash-prompt.txt",
+    "faces": "raw/art2/nozomi-regen-faces-prompt.txt",
+    "sheet": "raw/art/nozomi-regen-sheet-prompt.txt",
+    "splash_v1_with_faces": "raw/art/nozomi-regen-splash-prompt.txt"
    }
   }
  ]

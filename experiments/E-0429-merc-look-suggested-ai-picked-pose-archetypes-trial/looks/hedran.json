@@ -252,5 +252,92 @@
   "scale": 1.0,
   "read_usd": 0.003057,
   "read_seconds": 44.8
+ },
+ "split_check": {
+  "splash": {
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "transparent": 0.51,
+   "size": [
+    1019,
+    1430
+   ]
+  },
+  "faces": {
+   "_split_rows": [
+    502,
+    502
+   ],
+   "face": {
+    "edges_px": {
+     "top": 3,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     4,
+     0,
+     504,
+     503
+    ]
+   },
+   "face-happy": {
+    "edges_px": {
+     "top": 4,
+     "bottom": 0,
+     "left": 0,
+     "right": 216
+    },
+    "pass": false,
+    "crosses_quadrant": 0.0,
+    "box": [
+     524,
+     0,
+     1024,
+     502
+    ]
+   },
+   "face-serious": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 1012,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     4,
+     503,
+     510,
+     1024
+    ]
+   },
+   "face-shocked": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 998,
+     "left": 0,
+     "right": 257
+    },
+    "pass": false,
+    "crosses_quadrant": 0.0,
+    "box": [
+     525,
+     503,
+     1024,
+     1024
+    ]
+   }
+  },
+  "pass": false
  }
 }

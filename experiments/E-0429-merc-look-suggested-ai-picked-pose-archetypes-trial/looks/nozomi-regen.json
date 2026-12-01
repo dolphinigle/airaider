@@ -256,5 +256,91 @@
   "scale": 1.0,
   "read_usd": 0.00242,
   "read_seconds": 39.5
+ },
+ "split_check": {
+  "splash": {
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "transparent": 0.67,
+   "size": [
+    730,
+    1518
+   ]
+  },
+  "faces": {
+   "_split_rows": [
+    510
+   ],
+   "face": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     6,
+     3,
+     492,
+     511
+    ]
+   },
+   "face-happy": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     528,
+     3,
+     1010,
+     511
+    ]
+   },
+   "face-serious": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     17,
+     511,
+     499,
+     1022
+    ]
+   },
+   "face-shocked": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     542,
+     517,
+     1018,
+     1021
+    ]
+   }
+  },
+  "pass": true
  }
 }

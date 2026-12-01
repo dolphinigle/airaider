@@ -1,4 +1,4 @@
-"""E-0429: the gallery data for the Unit Art Pipeline page. Writes out/<tag>-splash.webp (the cut splash, long side 768), out/<tag>-faces.webp
+"""E-0429: the gallery data (splash and faces from the split redraw, split.mjs + cut2.py; frames from the first sheets) for the Unit Art Pipeline page. Writes out/<tag>-splash.webp (the cut splash, long side 768), out/<tag>-faces.webp
 (the four faces in a row), out/<tag>-strip.webp (the 14 cut frames in sheet order side by side on one ground line, each at the sheet's
 read scale), out/<tag>-sheet.webp (the whole sheet as drawn, long side 768), all transparent; and page-data.json.
   python3 page_data.py <tag> ...      (the regenerate demo's tag is "<merc>-regen")"""
@@ -43,7 +43,7 @@ def entry(tag):
     dpath = os.path.join(HERE, 'deals', tag + '.json'); D = json.load(open(dpath))
     m = M[tag.split('-')[0]] | D.get('merc_edit', {})
     luna = json.load(open(os.path.join(HERE, 'raw', 'luna', tag + '.json')))
-    C = [c for c in json.load(open(os.path.join(HERE, 'cost.json'))) if c['tag'] in (tag, 'splash-' + tag, 'sheet-' + tag)]
+    C = [c for c in json.load(open(os.path.join(HERE, 'cost.json'))) if c['tag'] in (tag, 'splash-' + tag, 'sheet-' + tag, 'splash2-' + tag, 'faces2-' + tag)]
     sp = L.get('spec_drawn') or L['spec']; written = L['spec']; ps = L['pose_sources']; chk = L.get('check', {})
     poses = []
     for slot in ['splash', 'idle', 'windup', 'attack', 'hurt', 'victory', 'serious', 'leisure', 'rest', 'work', 'face-neutral', 'face-happy', 'face-serious', 'face-shocked']:
@@ -57,12 +57,13 @@ def entry(tag):
             'picked': L['look'], 'written': {k: written.get(k) for k in ['name', 'body', 'face', 'details', 'expression', 'posture', '_kit']},
             'clothes_drawn': sp['clothes'], 'bulge_anchored': L.get('bulge_anchored'), 'poses': poses,
             'spec_check': {k: chk.get(k) for k in ['errors_first', 'warnings', 'fallback', 'errors_after', 'slots_total', 'slots_passed_first']},
-            'scale': L.get('scale'), 'cut': L.get('cut'),
+            'scale': L.get('scale'), 'cut': L.get('cut'), 'split_check': L.get('split_check'),
             'cost': {'items': [{'what': c['tag'], 'model': c.get('model'), 'usd': c['cost'], 'seconds': c.get('seconds')} for c in C] +
                      ([{'what': 'read-' + tag, 'model': 'gpt-6-luna', 'usd': L['scale']['read_usd'], 'seconds': L['scale']['read_seconds']}] if L.get('scale') else []),
                      'luna_tokens': luna['usage']},
             'images': images(tag, (L.get('scale') or {}).get('scale', 1.0)), 'spec_path': f'specs/{tag}.json',
-            'prompts': {'luna': f'raw/luna/{tag}.json', 'splash': f'raw/art/{tag}-splash-prompt.txt', 'sheet': f'raw/art/{tag}-sheet-prompt.txt'}}
+            'prompts': {'luna': f'raw/luna/{tag}.json', 'splash': f'raw/art2/{tag}-splash-prompt.txt', 'faces': f'raw/art2/{tag}-faces-prompt.txt',
+                        'sheet': f'raw/art/{tag}-sheet-prompt.txt', 'splash_v1_with_faces': f'raw/art/{tag}-splash-prompt.txt'}}
 
 
 if __name__ == '__main__':

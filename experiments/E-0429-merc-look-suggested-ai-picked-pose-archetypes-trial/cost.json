@@ -670,5 +670,327 @@
   },
   "seconds": 39.5,
   "cost": 0.00242
+ },
+ {
+  "at": "2026-12-01T17:23:04.233Z",
+  "run": "art2",
+  "tag": "splash2-firoz",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 622,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 622
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 965
+  },
+  "seconds": 24.516,
+  "cost": 0.0134
+ },
+ {
+  "at": "2026-12-01T17:23:29.971Z",
+  "run": "art2",
+  "tag": "faces2-firoz",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2227,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 691
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2666
+  },
+  "seconds": 25.732,
+  "cost": 0.02891
+ },
+ {
+  "at": "2026-12-01T17:23:57.301Z",
+  "run": "art2",
+  "tag": "splash2-veylan",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 667,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 667
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1010
+  },
+  "seconds": 20.137,
+  "cost": 0.01362
+ },
+ {
+  "at": "2026-12-01T17:24:02.453Z",
+  "run": "art2",
+  "tag": "splash2-hedran",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 661,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 661
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1004
+  },
+  "seconds": 25.257,
+  "cost": 0.01359
+ },
+ {
+  "at": "2026-12-01T17:24:20.945Z",
+  "run": "art2",
+  "tag": "faces2-veylan",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2285,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 749
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2724
+  },
+  "seconds": 23.639,
+  "cost": 0.0292
+ },
+ {
+  "at": "2026-12-01T17:24:29.413Z",
+  "run": "art2",
+  "tag": "faces2-hedran",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2247,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 711
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2686
+  },
+  "seconds": 26.956,
+  "cost": 0.02901
+ },
+ {
+  "at": "2026-12-01T17:24:51.839Z",
+  "run": "art2",
+  "tag": "splash2-gordana",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 606,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 606
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 949
+  },
+  "seconds": 30.893,
+  "cost": 0.01332
+ },
+ {
+  "at": "2026-12-01T17:24:54.187Z",
+  "run": "art2",
+  "tag": "splash2-nozomi",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 626,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 626
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 969
+  },
+  "seconds": 24.772,
+  "cost": 0.01342
+ },
+ {
+  "at": "2026-12-01T17:25:19.333Z",
+  "run": "art2",
+  "tag": "faces2-gordana",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2214,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 678
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2653
+  },
+  "seconds": 27.49,
+  "cost": 0.02885
+ },
+ {
+  "at": "2026-12-01T17:25:25.244Z",
+  "run": "art2",
+  "tag": "faces2-nozomi",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2247,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 711
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2686
+  },
+  "seconds": 31.055,
+  "cost": 0.02901
+ },
+ {
+  "at": "2026-12-01T17:25:39.873Z",
+  "run": "art2",
+  "tag": "splash2-arda",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 618,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 618
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 961
+  },
+  "seconds": 20.538,
+  "cost": 0.01338
+ },
+ {
+  "at": "2026-12-01T17:25:44.488Z",
+  "run": "art2",
+  "tag": "splash2-nozomi-regen",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 622,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 622
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 965
+  },
+  "seconds": 19.238,
+  "cost": 0.0134
+ },
+ {
+  "at": "2026-12-01T17:26:05.396Z",
+  "run": "art2",
+  "tag": "faces2-arda",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2246,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 710
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2685
+  },
+  "seconds": 25.521,
+  "cost": 0.02901
+ },
+ {
+  "at": "2026-12-01T17:26:12.195Z",
+  "run": "art2",
+  "tag": "faces2-nozomi-regen",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2226,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 690
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2665
+  },
+  "seconds": 27.705,
+  "cost": 0.02891
  }
 ]
