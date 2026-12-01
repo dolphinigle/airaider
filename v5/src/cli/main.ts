@@ -136,7 +136,7 @@ async function main(): Promise<void> {
       const view = look ? rest.slice(1) : rest[0] === 'ladder' ? ['ladder'] : undefined;
       if (name && (name !== s.screen.name || (id && id !== s.screen.id))) {
         const t = await openByName(s, name, (x, c) => play(x, c, false), id);
-        if (!t) { console.log(`! Can't open "${name}" from ${s.phase}/${s.screen.name}.`); return; }
+        if (!t) { console.log(`! Can't open "${name}" from ${s.phase}/${s.screen.name}.${name === 'research' && !id ? ' Name a building: show research <building> (each building has its own upgrade screen).' : ''}`); return; }
         s = t;
         save(path, s);
         console.log(`(now on ${s.phase}/${s.screen.name}${s.screen.id ? ':' + s.screen.id : ''}: \`do\` runs from this screen until you open another; \`show ${s.screen.from ?? (s.phase === 'plan' ? 'base' : s.phase)}\` goes back)`); // D-1143
