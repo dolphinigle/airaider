@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do one prompt template per art type, filled from scenario and building data and drawn at final quality, give a hold whose rooms, empty slots, icons, decorations, stairs and panorama read as one game?
 verdict: Yes, mostly. One template per type, filled from data, with a finished room attached as a style reference, gives rooms at final quality 8/10 (same room 9), empty slots that read as empty (8-9), icons that read as their room (9-10), clean trophies and stairs, and a panorama in the rooms' cel style after one re-roll (9). The composed hold reads as one game at 9/10; prop sprites against room scenes score 6 side by side. $1.16 for 12 calls at quality high.
-decisions: [D-1201]
+decisions: [D-1201, D-1202, D-1203]
 commit: 28ea09bef         # the commit or tag of the code it ran on, if any
 ---
 
@@ -59,9 +59,21 @@ D-1103 point 833 (verbatim there): write the prompts with care for the style, sa
 - **One style, side by side:** 6/10. The rooms are detailed scenes; the decorations and stairs are outlined sprites. The composed hold (the page's scene) scores 8-9 as one game once placement was fixed. Haiku found the mock's own faults (decorations on bare earth, a candelabra across a wall, stairs over chibi labels); all are fixed.
 - **The page:** Hold Art Slice, https://claude.ai/artifact/9Uu7K8233ooC5Y1TRCvw8g (source `page/slice.html`, `page/assets.py`, `page/build.py`; its pictures, as WebP, in `page/pub/img`; `cut/` and `ref/` stay local like `raw/`). A playable mini hold: season, tier, Painted or Chibi, and foreground. Then every type with its prompt, scores and cost. Driven in Chrome: no page errors, no broken images, 400 px holds.
 
+- **The designer (D-1103 point 834):** the slice is fine as it is. Transparency stays at high for cut-outs, and opaque room windows are acceptable. Page version 2 adds the fifth foreground level, "Faded stairs only" (D-1202). In Chrome, each level sets the right opacities and the page shows no errors.
+
+## Round 2 (D-1103 points 835-837; D-1202, D-1203)
+
+- **Quality:** the first 12 calls ran at quality high. Claude read "FINAL quality" as high, a mistake. The designer ruled medium only, with high never used without explicit permission. `art.mjs` is fixed at medium.
+- **The panorama re-cut** (`cutpano.py` rewritten). The old cutter assumed equal quarters, but the strips are 517, 521, 515 and 419 rows of land. So strips 1-3 lost their bottom land, and winter carried a band of autumn on top. The new cutter splits at the real seams: a solid land row followed within two rows by the next strip's sky. Each strip ends on a fully solid row and is padded at the top so the bottoms line up. Haiku: each strip shows one season, bottoms aligned, no peak cut.
+- **Six new calls at medium, $0.13** (`stairs6`, `pillars6`, `corridor6`, above and below ground; zero-context reads first, which made the stairs open underneath, the pillars narrower, the corridor's eye just above floor level, and the rune bands geometric marks). With E-0426, $1.91 of the $2 cap.
+  - **Stairs:** same shape 7 and 7; richer by tier 6 above ground, 7 below; drawn as a three-quarter view with solid undersides.
+  - **Pillars:** same outline 7; richer by tier 8 and 7; front-on, clean cut-outs; read as a wall between rooms 6.
+  - **Corridors:** richer by tier 6 above ground, 9 below; read as a walkway 7 and 8; seams on repeat 2-5, so each room's segment starts its strip and the pillar covers the join.
+- **The page, version 3:** the scene draws each room's corridor segment in its tier, pillars over every seam and row end (the higher neighbour's tier), and stairs in their room's tier. The foreground has four levels (D-1202). The code roof is gone. Haiku: one game 7-8, walkway fits 7, pillars as walls 5-7. Driven in Chrome: no errors, no broken images, each foreground level sets the right opacities, 400 px holds.
+
 ## Verdict
 
-The templates hold at final quality. Rooms set the style, and everything after them is drawn with a finished room attached. Rooms are opaque with keyable window sky, because a transparent background at high fails on big scenes. A building and place costs about $0.10 on Batch for rooms and icons. Open for the designer: whether the prop sprites (decorations, stairs) should be pulled closer to the rooms' denser painting.
+The templates hold at final quality. Rooms set the style, and everything after them is drawn with a finished room attached. Rooms are opaque with keyable window sky, because a transparent background at high fails on big scenes. A building and place costs about $0.10 on Batch for rooms and icons. The designer accepted it as is (point 834).
 
 ## Next
 

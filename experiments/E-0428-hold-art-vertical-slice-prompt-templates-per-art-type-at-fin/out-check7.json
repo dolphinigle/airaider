@@ -1,0 +1,33 @@
+{
+ "above": {
+  "tiers_rise_in_richness": 6,
+  "reads_as_walkway_floor_edge": 7,
+  "side_view_consistent": 8,
+  "seam_invisible": [
+   4,
+   3,
+   3,
+   4,
+   2,
+   3
+  ],
+  "any_text": true,
+  "notes": "T1-T6 are plain front-elevation trim strips that gain ornament toward T6. Tier order is not strictly monotonic: T3 steel reads close to T2 wood. All joins show a magenta transparency bleed at the seam, most visible in J5 and J6. J1-J3 have mismatched pillar or bracket placement, and J4 is somewhat better. The seams are visible in every join."
+ },
+ "below": {
+  "tiers_rise_in_richness": 9,
+  "reads_as_walkway_floor_edge": 8,
+  "side_view_consistent": 9,
+  "seam_invisible": [
+   5,
+   5,
+   5,
+   4,
+   5,
+   4
+  ],
+  "any_text": true,
+  "notes": "Tiers progress clearly from plain wood to teal crystal, with a consistent ledge silhouette. Each join has a V-notch at the top, but the doubled pillar at the seam is conspicuous, most visibly in J4 and J6. The labels are yellow text overlaid on the image."
+ },
+ "_cost": 0.0022
+}

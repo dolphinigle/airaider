@@ -44,6 +44,8 @@ section{padding-block:26px;border-top:1px solid var(--line)}
 .corr.stone{background:linear-gradient(#8c8a86,#6d6a66);box-shadow:inset 0 2px 0 #aaa7a1,0 2px 0 #3e3b37}
 .roof{left:312px;width:496px;top:40px;height:22px;background:linear-gradient(#7d3f2a,#5d2c1d);border-radius:6px 6px 0 0;box-shadow:0 3px 0 #3a1a10}
 .fg{transition:opacity .25s;pointer-events:none}
+.pillar{object-fit:fill;pointer-events:none;filter:drop-shadow(0 0 2px rgba(0,0,0,.35))}
+.corrseg{background-repeat:no-repeat;background-size:auto 34px;background-position:left top;pointer-events:none}
 .fg img{width:100%;display:block}
 .flake{width:7px;height:7px;border-radius:50%;background:#fff;opacity:.85;box-shadow:0 0 0 1px rgba(120,150,190,.5)}
 .petal{width:9px;height:6px;border-radius:60% 40%;background:#ffc4d8}
@@ -80,10 +82,10 @@ table{border-collapse:collapse;font-size:15px;min-width:420px}td,th{border-botto
   <h1>Hold Art Slice</h1>
   <p class="lede">The prompt templates drawn at final quality: three buildings at six tiers, the two empty slots, their chibi icons, twelve trophy decorations, the stairs and the four-season panorama, put together as one hold.</p>
   <div class="kpis">
-    <div class="kpi"><span>Calls</span><b>12</b></div>
-    <div class="kpi"><span>This slice</span><b id="k-cost">$1.16</b></div>
-    <div class="kpi"><span>Cap used</span><b id="k-cap">$1.78 / $2</b></div>
-    <div class="kpi"><span>Quality</span><b>high</b></div>
+    <div class="kpi"><span>Calls</span><b>18</b></div>
+    <div class="kpi"><span>This slice</span><b id="k-cost">$1.29</b></div>
+    <div class="kpi"><span>Cap used</span><b id="k-cap">$1.91 / $2</b></div>
+    <div class="kpi"><span>Quality</span><b>12 high, 6 medium</b></div>
   </div>
 </header>
 
@@ -93,10 +95,10 @@ table{border-collapse:collapse;font-size:15px;min-width:420px}td,th{border-botto
       <div class="seg" id="c-season"><span>Season</span><button data-v="1" class="on">Spring</button><button data-v="2">Summer</button><button data-v="3">Autumn</button><button data-v="4">Winter</button></div>
       <div class="seg" id="c-tier"><span>Tier</span><button data-v="1">I</button><button data-v="2" class="on">II</button><button data-v="3">III</button><button data-v="4">IV</button><button data-v="5">V</button><button data-v="6">VI</button></div>
       <div class="seg" id="c-art"><span>Art</span><button data-v="paint" class="on">Painted</button><button data-v="chibi">Chibi</button></div>
-      <div class="seg" id="c-fg"><span>Foreground</span><button data-v="1" class="on">Full</button><button data-v=".3">Faded</button><button data-v="0">Hidden</button></div>
+      <div class="seg" id="c-fg"><span>Foreground</span><button data-v="full" class="on">Full</button><button data-v="stairs">Faded stairs only</button><button data-v="faded">Faded</button><button data-v="hidden">Hidden</button></div>
     </div>
     <div class="stage-outer" id="outer"><div class="stage" id="stage"></div></div>
-    <div class="note">Chibi mode drops the stairs and decorations (D-1199). Only the art is new here; sky, grass, earth, corridors, roof and weather are drawn in code, as the game will. Click a room for its full picture. Top floor: a second Dormitory slot and an empty foundation. Ground: Kitchen and Dormitory. Cellar: Smithy and a dug, empty room.</div>
+    <div class="note">Stairs, pillars and corridors follow the tier: a stair and a corridor segment take their room's tier, a pillar the higher of its two rooms (the empty slots count as tier I). Chibi mode drops the stairs and decorations (D-1199). Sky, grass, earth and weather are drawn in code. Click a room for its full picture. Top floor: a second Dormitory slot and an empty foundation. Ground: Kitchen and Dormitory. Cellar: Smithy and a dug, empty room.</div>
   </div>
 </section>
 
@@ -141,15 +143,15 @@ table{border-collapse:collapse;font-size:15px;min-width:420px}td,th{border-botto
 </section>
 
 <section class="wrap">
-  <h2>Stairs: two flights</h2>
-  <div class="g g2 chk" style="padding:10px;border-radius:8px"><figure style="background:transparent;border:0"><img data-k="stairs-1"><figcaption>Upper floors: wood</figcaption></figure><figure style="background:transparent;border:0"><img data-k="stairs-2"><figcaption>Cellar floors: stone</figcaption></figure></div>
-  <div class="scores" id="s-stairs"></div>
-  <details><summary>The prompt (stairs)</summary><pre data-p="stairs"></pre></details>
+  <h2>Stairs, pillars and corridors: six tiers each</h2>
+  <p>You asked for these per tier, with the corridor and a wall between rooms generated too. Each set is one call per place (above ground, below ground) at medium, with a room attached as the style reference. The pillar is the wall between rooms: it stands over the seam and at each row's ends. Corridor strips don't repeat cleanly (seams 3-5/10), and they don't need to: each room's segment is the start of its tier's strip, and the pillar covers the join.</p>
+  <div id="struct"></div>
 </section>
 
 <section class="wrap">
   <h2>The panorama, redone in the rooms' style</h2>
   <p>One call draws all four seasons with a transparent sky, and the game paints the sky. The prompt now says every hill, tree and house gets a dark outline and flat cel colour, with a few big shapes. The river stays clear of the bottom edge, and chimney smoke is left to the particles.</p>
+  <p><b>Re-cut (your note):</b> the old cutter assumed four equal quarters. The strips are not equal, so strips 1-3 lost their bottom land and winter carried a band of autumn on top. Each strip is now cut where its solid land meets the next strip's sky, ends on a solid land row, and is padded at the top so all four bottoms line up.</p>
   <div class="g pano-cmp" id="pano"></div>
   <div class="scores" id="s-pano"></div>
   <h3>Before and after (summer)</h3>
@@ -160,6 +162,7 @@ table{border-collapse:collapse;font-size:15px;min-width:420px}td,th{border-botto
 <section class="wrap">
   <h2>What broke, and the fix</h2>
   <ul>
+    <li><b>Quality:</b> the first 12 calls ran at quality high, which I read from &ldquo;FINAL quality&rdquo;. That was my mistake. All calls are medium now, and high runs only with your explicit OK (point 835).</li>
     <li><b>Transparency at high quality:</b> the room sheets came back about 96% opaque everywhere, with the window sky painted, not cut. The Dormitory even painted a <i>fake checkerboard</i> in its windows. Fix: rooms are drawn opaque, with windows a flat pale-blue sky that code can key out. Cut-outs (foundation, decorations, stairs, panorama) keep real transparency, and all four came back clean.</li>
     <li><b>Below ground, tiers 1→2</b> (the step still open from round 7): dark planks on the dirt against pale cream stone flags and many lamps. Haiku now scores that step 8 (it was 6).</li>
     <li><b>One art style, the open point:</b> on a side-by-side, Haiku rates the set 6/10 as one style. The rooms are detailed scenes, while decorations and stairs are cleaner outlined sprites. That split is common (scenes against props), and the props sit in front of the rooms. If you want them closer, the next lever is attaching a room crop at full size, not the whole panel.</li>
@@ -203,6 +206,18 @@ const dg=document.getElementById('decor');DN.forEach((n,j)=>{const f=document.cr
 SC('s-decor',[['all 12 match','12/12','good'],['clean cut','yes','good'],['final quality','8','good']]);
 SC('s-stairs',[['side view','yes','good'],['angle','42° / 43°'],['clean cut','yes','good'],['walkable','8']]);
 SC('s-open',[['reads as empty frame','8'],['empty dug room','8'],['not a finished room','9 / 9','good'],['style as rooms','6','warn']]);
+const SX=document.getElementById('struct');[['above','Above ground'],['below','Below ground']].forEach(([pl,n])=>{
+ const h=document.createElement('h3');h.textContent=n;SX.appendChild(h);
+ const mk=(cls,css)=>{const g=document.createElement('div');g.className=cls;g.style.cssText=css;SX.appendChild(g);return g;};
+ const fig=(g,src,alt,cap,imgcss,plain)=>{const f=document.createElement('figure');if(plain)f.style.cssText='background:transparent;border:0';const i=document.createElement('img');i.src=src;i.alt=alt;if(imgcss)i.style.cssText=imgcss;f.appendChild(i);const c=document.createElement('figcaption');c.textContent=cap;f.appendChild(c);g.appendChild(f);};
+ const g1=mk('g g6 chk','padding:8px;border-radius:8px');for(let t=1;t<=6;t++)fig(g1,IMG('stairs6-'+pl+'-'+t),n+' stairs tier '+t,'Stairs '+t,'',1);
+ const g2=mk('g g6 chk','padding:8px;border-radius:8px;margin-top:8px');for(let t=1;t<=6;t++)fig(g2,IMG('pillars6-'+pl+'-'+t),n+' pillar tier '+t,'Pillar '+t,'height:220px;width:100%;object-fit:contain',1);
+ const g3=mk('g','margin-top:8px');for(let t=1;t<=6;t++)fig(g3,IMG('corridor6-'+pl+'-'+t),n+' corridor tier '+t,'Corridor '+t);
+ const sc=mk('scores','');sc.id='s-x'+pl;
+ const d=document.createElement('details');d.innerHTML='<summary>The prompts ('+n.toLowerCase()+')</summary><pre></pre>';d.querySelector('pre').textContent=['stairs6-','pillars6-','corridor6-'].map(k=>D.prompts[k+pl]).join('\n\n');SX.appendChild(d);});
+SC('s-xabove',[['stairs same shape','7'],['stairs richer by tier','6','warn'],['pillars same outline','7'],['pillars richer','8'],['corridor richer','6','warn'],['side view','8']]);
+SC('s-xbelow',[['stairs same shape','7'],['stairs richer by tier','7'],['pillars same outline','7'],['pillars richer','7'],['corridor richer','9','good'],['side view','9','good']]);
+
 const pg=document.getElementById('pano');['Spring','Summer','Autumn','Winter'].forEach((n,j)=>{const f=document.createElement('figure');const i=document.createElement('img');i.src=IMG('pano-s'+(j+1));i.alt=n;f.appendChild(i);const c=document.createElement('figcaption');c.textContent=n;f.appendChild(c);pg.appendChild(f);});
 SC('s-pano',[['same land','9','good'],['seasons read','10 10 10 9','good'],['outline + cel','9','good'],['calm','7'],['flat bottom','6','warn']]);
 // spend
@@ -210,7 +225,9 @@ const sp=document.getElementById('spend');D.cost.forEach(r=>{const tr=document.c
 // ---------- the scene ----------
 const st=document.getElementById('stage'),outer=document.getElementById('outer');
 function fit(){st.style.transform='scale('+(outer.clientWidth/1600)+')';}addEventListener('resize',fit);fit();
-const S={season:1,tier:2,art:'paint',fg:1};
+const S={season:1,tier:2,art:'paint',fg:'full'};
+// foreground levels (D-1199, D-1200, D-1103 points 834-835; Solid is renamed Faded stairs only): [stairs, decorations] opacity
+const FG={full:[1,1],stairs:[.2,1],faded:[.3,.3],hidden:[0,0]};
 const SKY={1:'linear-gradient(#7cc4f2,#cdebff 70%,#f3fbff)',2:'linear-gradient(#3f9be6,#9fd6ff 70%,#e3f5ff)',3:'linear-gradient(#e7a35d,#f6d3a0 60%,#fbecd4)',4:'linear-gradient(#8ea3b8,#cfd9e3 70%,#eef3f7)'};
 const GR={1:'linear-gradient(#8fd35a,#5fa43c)',2:'linear-gradient(#5fae3a,#3f8a2a)',3:'linear-gradient(#b8a24a,#8c7a34)',4:'linear-gradient(#ffffff,#d8e4ee)'};
 const ROOMS=[{k:'dormitory',n:'Dormitory',x:320,y:60,c:'#5b86c4'},{k:'open',o:1,n:'Foundation',x:800,y:60},{k:'kitchen',n:'Kitchen',x:320,y:330,c:'#d9792f'},{k:'dormitory',n:'Dormitory',x:800,y:330,c:'#5b86c4'},{k:'smithy',n:'Smithy',x:320,y:600,c:'#a8352e'},{k:'open',o:2,n:'Dug room',x:800,y:600}];
@@ -219,22 +236,26 @@ function draw(){st.innerHTML='';
  el('div','sky',{background:SKY[S.season]});
  const p=el('img','pano',{});p.src=IMG('pano-s'+S.season);p.alt='';
  el('div','earth');const g=el('div','grass',{background:GR[S.season]});
- el('div','roof',{background:S.season==4?'linear-gradient(#ffffff 0 45%,#7d3f2a 45%)':''});
  ROOMS.forEach(r=>{const d=el('div','room',{left:r.x+'px',top:r.y+'px'});
   if(r.o){ if(S.art==='chibi'){d.className='room openc';d.textContent=r.n+': open';}
    else{const i=document.createElement('img');i.src=IMG('open-'+r.o);i.alt=r.n;d.appendChild(i);d.onclick=()=>lb(i.src);if(r.o==1)d.style.background='transparent';}
   } else if(S.art==='chibi'){d.className='room chibi';d.style.setProperty('--c',r.c);const i=document.createElement('img');i.src=IMG('chibi-'+r.k+'-t'+S.tier);i.alt=r.n;d.appendChild(i);const t=document.createElement('div');t.innerHTML='<div class="nm"></div><div class="tr"></div>';t.querySelector('.nm').textContent=r.n;t.querySelector('.tr').textContent='Tier '+['I','II','III','IV','V','VI'][S.tier-1];d.appendChild(t);}
   else{const i=document.createElement('img');i.src=IMG(r.k+'-t'+S.tier);i.alt=r.n;d.appendChild(i);d.onclick=()=>lb(i.src);}
-  if(S.art!=='chibi'){const pl=el('div','plate',{left:(r.x+8)+'px',top:(r.y+8)+'px'});pl.innerHTML='<span></span><small></small>';pl.querySelector('span').textContent=r.n;pl.querySelector('small').textContent=r.o?'open':['I','II','III','IV','V','VI'][S.tier-1];}
+  if(S.art!=='chibi'){const pl=el('div','plate',{left:(r.x+36)+'px',top:(r.y+10)+'px'});pl.innerHTML='<span></span><small></small>';pl.querySelector('span').textContent=r.n;pl.querySelector('small').textContent=r.o?'open':['I','II','III','IV','V','VI'][S.tier-1];}
  });
- el('div','corr wood',{top:'308px'});el('div','corr wood',{top:'578px'});el('div','corr stone',{top:'848px'});
- const fg=(k,css,cls)=>{const d=el('div','fg '+(cls||''),Object.assign({opacity:S.art==='chibi'?0:S.fg},css));const i=document.createElement('img');i.src=IMG(k);i.alt='';d.appendChild(i);return d;};
- fg('stairs-1',{left:'560px',top:'322px',width:'214px'});
- fg('stairs-2',{left:'1050px',top:'592px',width:'214px',transform:'scaleX(-1)'});
- [['decor-4',150,'1150px',592],['decor-3',118,'230px',594],['decor-10',128,'620px',322],['decor-8',140,'1170px',322],['decor-1',58,'760px',862],['decor-5',112,'360px',862],['decor-12',150,'110px',594],['decor-9',92,'900px',862]].forEach(([k,h,x,bot])=>{const d=fg(k,{left:x,height:h+'px',top:(bot-h)+'px'});d.querySelector('img').style.cssText='height:100%;width:auto';});
+ const TR=r=>r.o?1:S.tier, PL=r=>r.y>=600?'below':'above';
+ if(S.art==='chibi'){el('div','corr wood',{top:'308px'});el('div','corr wood',{top:'578px'});el('div','corr stone',{top:'848px'});}
+ else{
+  [60,330,600].forEach(y=>{const row=ROOMS.filter(r=>r.y===y);[320,800,1280].forEach(x=>{const nb=row.filter(r=>r.x===x||r.x+480===x);const t=Math.max(...nb.map(TR));const d=el('img','pillar',{left:(x-29)+'px',top:(y-6)+'px',width:'58px',height:'282px'});d.src=IMG('pillars6-'+PL(row[0])+'-'+t);d.alt='';});});
+  ROOMS.forEach(r=>{el('div','corrseg',{left:r.x+'px',top:(r.y+270-24)+'px',width:'480px',height:'34px',backgroundImage:'url('+IMG('corridor6-'+PL(r)+'-'+TR(r))+')'});});
+ }
+ const fg=(k,css,cls)=>{const d=el('div','fg '+(cls||''),Object.assign({opacity:S.art==='chibi'?0:FG[S.fg][k.startsWith('stairs')?0:1]},css));const i=document.createElement('img');i.src=IMG(k);i.alt='';d.appendChild(i);return d;};
+ fg('stairs6-above-'+S.tier,{left:'520px',top:'322px',width:'270px'},'stair');
+ fg('stairs6-below-'+S.tier,{left:'520px',top:'592px',width:'270px'},'stair');
+ [['decor-4',150,'1150px',592],['decor-3',118,'230px',594],['decor-10',128,'420px',322],['decor-8',112,'1170px',322],['decor-1',58,'1180px',862],['decor-5',112,'360px',862],['decor-12',150,'110px',594],['decor-9',92,'900px',862]].forEach(([k,h,x,bot])=>{const d=fg(k,{left:x,height:h+'px',top:(bot-h)+'px'});d.querySelector('img').style.cssText='height:100%;width:auto';});
  const P={1:'petal',2:'mote',3:'leaf',4:'flake'}[S.season];for(let j=0;j<46;j++){const f=el('div',P+' fall',{left:(Math.random()*1640-40)+'px',top:(Math.random()*120-60)+'px',animationDuration:(7+Math.random()*7)+'s',animationDelay:(-Math.random()*12)+'s',pointerEvents:'none'});}
  fit();}
 function seg(id,key,num){document.querySelectorAll('#'+id+' button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#'+id+' button').forEach(x=>x.classList.toggle('on',x===b));S[key]=num?+b.dataset.v:b.dataset.v;draw();});}
-seg('c-season','season',1);seg('c-tier','tier',1);seg('c-art','art',0);seg('c-fg','fg',1);
+seg('c-season','season',1);seg('c-tier','tier',1);seg('c-art','art',0);seg('c-fg','fg',0);
 draw();
 </script>

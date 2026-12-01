@@ -6,7 +6,7 @@ os.makedirs(O, exist_ok=True)
 def save(src, name, w=None, q=88):
     im = Image.open(src); im = im.convert('RGBA') if im.mode in ('RGBA', 'LA', 'P') else im.convert('RGB')
     if w and im.width > w: im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
-    im.save(os.path.join(O, name + '.webp'), quality=q, method=6); return im.size
+    im.save(os.path.join(O, name + '.webp'), quality=q, method=4); return im.size
 dims = {}
 for b, ext in (('kitchen', 'png'), ('dormitory', 'png'), ('smithy', 'jpg')):
     for t in range(1, 7): dims[f'{b}-t{t}'] = save(f'{C}/room-{b}-t{t}.{ext}', f'{b}-t{t}', 1520)
@@ -17,6 +17,11 @@ for k in (1, 2): dims[f'stairs-{k}'] = save(f'{C}/stairs-{k}.png', f'stairs-{k}'
 for k in range(1, 5):
     dims[f'pano-s{k}'] = save(f'{C}/pano-s{k}.webp', f'pano-s{k}', 3200, 86)
     dims[f'pano-r1-s{k}'] = save(f'{C}/pano-r1-s{k}.webp', f'pano-r1-s{k}', 1600, 84)
+for pl in ('above', 'below'):
+    for k in range(1, 7):
+        dims[f'stairs6-{pl}-{k}'] = save(f'{C}/stairs6-{pl}-{k}.png', f'stairs6-{pl}-{k}', 540)
+        dims[f'pillars6-{pl}-{k}'] = save(f'{C}/pillars6-{pl}-{k}.png', f'pillars6-{pl}-{k}', 240)
+        dims[f'corridor6-{pl}-{k}'] = save(f'{C}/corridor6-{pl}-{k}.png', f'corridor6-{pl}-{k}', 2048)
 dims['pano-old-s2'] = save(os.path.join(H, '..', 'E-0426-side-on-hold-room-art-trial', 'cut', 'pano4-s2.webp'), 'pano-old-s2', 1600, 84)
 dims['dorm-r1-t2'] = save(f'{C}/room-dormitory-r1-t2.png', 'dorm-r1-t2', 900)
 P = {f[:-4]: open(os.path.join(H, 'prompts', f)).read() for f in sorted(os.listdir(os.path.join(H, 'prompts')))}

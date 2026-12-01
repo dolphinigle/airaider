@@ -1,0 +1,59 @@
+{
+ "t2": {
+  "looks_like_one_game": 8,
+  "walkway_fits_rooms": 7,
+  "pillars_read_as_walls_between_rooms": 6,
+  "stairs_fit": 7,
+  "jarring_piece": "The large brown bear on the Foundation floor is scaled and detailed more heavily than the other props.",
+  "layout_faults": [
+   "The room labels 'Foundation' and 'Dug room' are clipped by the left pillars",
+   "The roof beam spans only the left upper room and stops short of the Foundation room",
+   "The candelabra overlaps the upper-left bunk bed",
+   "The dark ceiling strip under the Foundation room runs past the pillar line on the right",
+   "The bear and the Foundation floor sit on different baselines"
+  ],
+  "notes": "Consistent painted style and sensible tier logic. Pillars mark the seams, but they read more as frame posts than walls. Stairs are well integrated. Main issues are label clipping and the roof and ceiling strips not aligning with the room edges."
+ },
+ "t1": {
+  "looks_like_one_game": 8,
+  "walkway_fits_rooms": 7,
+  "pillars_read_as_walls_between_rooms": 6,
+  "stairs_fit": 7,
+  "jarring_piece": "Skull banner on the grass at left, which is darker and flatter than the rest of the painted scene",
+  "layout_faults": [
+   "Brown roof slab spans only the left half of the top floor, so it looks misaligned with the building's width",
+   "Foundation (top right) has no roof or ceiling, so its frame looks unfinished next to the roofed Dormitory",
+   "Kitchen staircase's upper steps run up into the floor seam above and overlap the Dormitory wall",
+   "Middle pillars sit on the room seams but do not fully separate the rooms, so they read more as posts than walls"
+  ],
+  "notes": "Consistent painted style and palette hold the scene together. Walkways and pillars are coherent, but the roof and top-floor framing look incomplete, and the staircases sit a little loosely against the walls."
+ },
+ "t4-winter": {
+  "looks_like_one_game": 8,
+  "walkway_fits_rooms": 7,
+  "pillars_read_as_walls_between_rooms": 7,
+  "stairs_fit": 8,
+  "jarring_piece": "The bear on the Foundation walkway is scaled larger than the beds and furniture in the adjacent rooms, so it reads as oversized.",
+  "layout_faults": [
+   "floating: white bar above the top-left Dormitory roof (around x 243-625, y 85)",
+   "misaligned: Foundation floor edge sits a few pixels off the ceiling beam of the middle-right Dormitory",
+   "cut off: Dug room floor strip runs past the right pillar at the building edge"
+  ],
+  "notes": "Painted style is consistent across rooms, stairs, and decorations. Pillars at seams read clearly as dividers. The stairs match the room art. The main faults are the stray white bar and small height mismatches at the Foundation/Dormitory seam."
+ },
+ "t5-fadedstairs": {
+  "looks_like_one_game": 7,
+  "walkway_fits_rooms": 7,
+  "pillars_read_as_walls_between_rooms": 5,
+  "stairs_fit": 5,
+  "jarring_piece": "The unpainted timber frame and plank floor of the Foundation room, which is much rougher and flatter than the glossy painted marble rooms beside it",
+  "layout_faults": [
+   "red roof slab at top left sits above the Dormitory and extends past the building edge, so it reads as floating",
+   "the Foundation's top beam and right pillar overlap the Dormitory floor seam at the top right",
+   "the Dug room pillar and right-hand pillar overlap the walkway strip at the bottom right",
+   "the top-floor walkway strip is cut off where it meets the Foundation room"
+  ],
+  "notes": "The painted rooms share one style and lighting, and the chibi/painted toggle is clear. Pillars mostly read as frames at the seams rather than walls, though a few sit awkwardly over the walkway strips. Stairs are faded as requested, so their fit is hard to judge. The Foundation and Dug room use different rendering, which weakens the cohesion slightly."
+ },
+ "_cost": 0.0039
+}

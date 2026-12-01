@@ -1,0 +1,48 @@
+{
+ "stairs-above": {
+  "same_shape_and_angle": 7,
+  "tiers_rise_in_richness": 6,
+  "side_view": false,
+  "whole_and_clean_edges": true,
+  "open_or_solid_underneath": "solid",
+  "weakest_step": "T1: the treads look like detached rounded wedges floating over the stringer, and the rope-wrapped posts don't match the others.",
+  "notes": "All six share a diagonal rise and roughly the same step count, but the view is a 3/4 oblique, not pure side. Richness climbs from rough wood (T1) to glowing crystal (T6), though T3 (iron and stone) and T4 (red carpet) are close in value. Edges are clean on magenta, and the undersides are solid."
+ },
+ "pillars-above": {
+  "same_outline": 7,
+  "tiers_rise_in_richness": 8,
+  "front_on_flat": true,
+  "whole_and_clean_edges": true,
+  "reads_as_a_wall_post_between_rooms": 6,
+  "notes": "All six share a capital, shaft, and base silhouette at similar height, though widths vary (T2 narrow, T1 wide base). Richness climbs from log and wood to stone, metal bands, gold trim, marble, and glowing runes; T3 vs T4 ordering is arguable. Front-on, complete, clean edges on magenta. Reads as a column or post, but freestanding full-height shafts with no wall or door context make the between-rooms role less clear."
+ },
+ "stairs-below": {
+  "same_shape_and_angle": 7,
+  "tiers_rise_in_richness": 7,
+  "side_view": false,
+  "whole_and_clean_edges": true,
+  "open_or_solid_underneath": "solid",
+  "weakest_step": "T1: irregular, uneven stone blocks and a mismatched bottom block break the shape match with the other tiers",
+  "notes": "All six share a similar diagonal rise and about five steps, drawn in a 3/4 oblique view rather than pure side view. Richness climbs from rope and stone (T1) to wood, iron, gold, marble, and glowing crystal (T6), though wood and iron are close in value. Edges are clean on magenta and the bases are solid."
+ },
+ "pillars-below": {
+  "same_outline": 7,
+  "tiers_rise_in_richness": 7,
+  "front_on_flat": true,
+  "whole_and_clean_edges": true,
+  "reads_as_a_wall_post_between_rooms": 6,
+  "notes": "Shared capital-shaft-base silhouette; T2 is narrower and T3 is plain stone, so richness is not strictly monotonic. Gold trim, marble, and glowing gems rise clearly through T4-T6. Clean cut-outs with no clipping. Freestanding column reads well as a post, though it is not clearly a wall divider."
+ },
+ "pano-cut": {
+  "each_strip_one_season_only": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "bottoms_aligned": true,
+  "anything_cut_off": "Foreground land is cut flat at the bottom edge of every strip (spring, summer, autumn, winter). In winter, the tree bases and snow touch the bottom edge. No peaks are cut at the top of any strip.",
+  "notes": "Strip bottoms sit at the same height (about 225 px apart). Winter's mountains sit about 35 px lower than the others, from the sky area, not a cut."
+ },
+ "_cost": 0.0038
+}

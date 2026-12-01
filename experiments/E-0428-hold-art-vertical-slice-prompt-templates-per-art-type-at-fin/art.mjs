@@ -1,5 +1,5 @@
 // E-0428 (D-1103 point 833): the hold's art as prompt templates, one per art type, filled from scenario and building data, drawn at
-// final quality (high). Every type shares one STYLE line; every call after the room sheets also gets a finished room picture as a style
+// medium quality (point 835). Every type shares one STYLE line; every call after the room sheets also gets a finished room picture as a style
 // reference (images/edits), so all types read as one game.
 //   node art.mjs <job> [--dry]          jobs: room-<building> open chibi-<building> decor stairs pano
 //   node art.mjs --all-dry              print every rendered prompt (for the zero-context read)
@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
-const MODEL = 'gpt-image-2.5-sunburst', QUALITY = process.env.QUALITY || 'high';
+const MODEL = 'gpt-image-2.5-sunburst', QUALITY = 'medium'; // D-1103 point 835: medium only; quality high never without the designer's explicit permission (the slice's first 12 calls ran at high by mistake)
 
 // ---------- shared lines (every art type) ----------
 const STYLE = 'Style: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.';
@@ -45,6 +45,18 @@ const MERC = {
   open: {
     above: 'a new timber foundation, built but still empty: a level floor of fresh pale planks, only its flat top showing, a bare frame of new posts and beams marking the room\'s walls and roof line with nothing between them, a few stacked spare planks, a coil of rope and a wooden ladder leaning on a post; no furniture and no walls, so the frame stands open, and behind it there is nothing at all: no landscape, no horizon, no ground',
     below: 'a freshly dug room, still empty: rough-hewn brown rock walls and ceiling, three rough timber props holding the ceiling, a level packed-earth floor, one lantern hanging from a prop, a pickaxe and a shovel leaning on the left prop and a small heap of loose stones; no furniture at all',
+  },
+  tierStairs: {
+    above: ['rough log steps on one log stringer, a pole handrail on rough posts', 'honey-coloured planed plank steps, a turned wooden handrail', 'grey dressed stone steps, a black iron handrail', 'dark polished wood steps with a deep red runner, a brass handrail', 'white-and-gold marble steps, gilded balusters', 'dark green-black marble steps edged with softly glowing pale-blue runes, a polished silver handrail'],
+    below: ['rough-hewn rock steps, a rope handrail on timber props', 'pale cream stone steps, a honey-coloured wooden handrail', 'blue-grey dressed stone steps, a black iron handrail', 'carved stone steps with a deep red runner, a brass handrail', 'white-and-gold marble steps, gilded balusters', 'dark green-black marble steps edged with softly glowing pale-blue runes, a polished silver handrail'],
+  },
+  tierCorridor: {
+    above: ['rough grey log boards laid on a round log beam', 'honey-coloured planks on a squared timber beam with a red brick course below', 'grey flagstones on a dressed blue-grey stone ledge with black iron bolts', 'dark polished floorboards with a deep red runner on a carved dark wood beam with gold trim', 'white-and-gold marble on a gilded marble ledge', 'dark green-black marble with a softly glowing pale-blue band of simple repeating geometric marks along its front, silver trim'],
+    below: ['packed brown earth held by rough timber edge boards', 'pale cream stone flags on a whitewashed ledge framed in honey timber', 'grey flagstones on a dressed blue-grey stone ledge with black iron bolts', 'a carved stone floor with a deep red runner on top, its front edge carved stone with dark wood and gold trim', 'white-and-gold marble on a gilded marble ledge', 'dark green-black marble with a softly glowing pale-blue band of simple repeating geometric marks along its front, silver trim'],
+  },
+  tierPillars: {
+    above: ['a rough grey log post on a flat stone, a rough log bracket', 'a square honey-coloured timber post on a red brick footing, a timber bracket', 'a blue-grey dressed stone pillar with black iron bands, a round stone capital', 'a dark polished wood column with gold trim on a stone base, a carved bracket', 'a white-and-gold marble column with a gilded capital', 'a dark green-black marble column inlaid with softly glowing pale-blue runes, a silver capital'],
+    below: ['a rough timber prop on a brown rock footing, a timber cross-piece', 'a whitewashed pier framed in honey-coloured timber, a timber bracket', 'a blue-grey dressed stone pier, a round stone capital', 'a carved stone pier faced with dark polished wood and gold trim', 'a white-and-gold marble pier with a gilded capital', 'a dark green-black marble pier inlaid with softly glowing pale-blue runes, a silver capital'],
   },
   stairs: { above: 'rough weathered wooden steps on one wooden stringer, a pole handrail on wooden posts', below: 'dressed grey stone steps on a thin sloping stone slab with empty space below it, a black iron handrail' },
   region: {
@@ -121,6 +133,35 @@ export const T = {
     STYLE, TRANSPARENT,
   ].join('\n'),
 
+  // D-1103 point 835: stairs change per tier; pillars separate the rooms, per tier too (a stair takes its room's tier, a pillar the higher neighbour's)
+  stairs6: (s, place) => [
+    `Use: six staircases that link the floors of ${s.owner}'s hold in a 2D side-view base-building game, the same staircase at its six upgrade tiers, matching the rooms' tiers ${place === 'above' ? 'above ground' : 'below ground'}; the game's characters walk up and down them in front of the rooms.`,
+    STYLE_REF,
+    'Layout: six separate staircases in an even grid of three across and two down, each centred in its own equal square cell, with clear empty space between them so none touch. Order: the plainest top left, each one richer, left to right along the top row and then the bottom row.',
+    'Every staircase: seen exactly from the side, one straight flight of about twelve steps rising from its bottom left to its top right at forty-five degrees, as wide as it is tall, the same size and shape in every cell, with a handrail on posts along it; the steps sit on a side stringer and the triangle under the flight is empty and see-through; no floor, no wall, no landing, no scenery, no people.',
+    ...s.tierStairs[place].map((t, k) => `Tier ${k + 1}: ${t}.`),
+    STYLE, 'Background: fully transparent everywhere around and under the staircases.',
+  ].join('\n'),
+
+  // D-1103 point 836: the corridor (the walkway in front of each floor, D-1195) is art too, per tier
+  corridor6: (s, place) => [
+    `Use: the walkway in front of the rooms of ${s.owner}'s hold in a 2D side-view base-building game ${place === 'above' ? 'above ground' : 'below ground'}, at its six upgrade tiers, matching the rooms' tiers. Each floor of rooms has this walkway running along its front edge; the game's characters walk along it, and the game repeats a strip side by side to any length.`,
+    STYLE_REF,
+    'Layout: six very wide, short horizontal strips stacked from top to bottom, each strip the full width of the picture and the same height, with thin transparent gaps between them. Order: the plainest at the top, each one richer, down to the richest at the bottom.',
+    'Every strip: seen from the side, flat on, with the eye just above floor level: a thin flat band of the walking surface along the top, then the thick front edge of the floor below it, filling the strip from its top to its bottom; the pattern repeats evenly and its left and right ends match, so strips can sit end to end with no visible join. No railings, no walls, no furniture, no scenery, no people.',
+    ...s.tierCorridor[place].map((t, k) => `${['Top', 'Second', 'Third', 'Fourth', 'Fifth', 'Bottom'][k]} strip: ${t}.`),
+    STYLE, 'Background: fully transparent in the gaps between the strips.',
+  ].join('\n'),
+
+  pillars6: (s, place) => [
+    `Use: the pillars of ${s.owner}'s hold in a 2D side-view base-building game ${place === 'above' ? 'above ground' : 'below ground'}, the same pillar at its six upgrade tiers, matching the rooms' tiers. Rooms sit side by side in rows; a pillar stands in front of the seam where two room pictures meet and at the outer ends of each row, holding up the floor above. The game stretches each pillar to a room's height.`,
+    STYLE_REF,
+    'Layout: six separate upright pillars side by side, each centred in its own sixth of the picture, with clear empty space between them so none touch. Reading order: left to right, tiers 1 to 6.',
+    'Every pillar: seen straight from the front, flat front face, no perspective; a tall narrow upright about eight times as tall as it is wide, filling the full height of the picture, with a base at the bottom and a short bracket or capital at the top spreading to both sides, no wider than three quarters of its sixth; drawn as a flat front-on shape, round columns shown only by flat shading bands; the same outline in every tier, plain and sturdy so it reads at a small size. No floor, no wall, no scenery, no people.',
+    ...s.tierPillars[place].map((t, k) => `Tier ${k + 1}: ${t}.`),
+    STYLE, 'Background: fully transparent everywhere around the pillars.',
+  ].join('\n'),
+
   stairs: (s) => [
     'Use: two staircases that link the floors of a 2D side-view fantasy management game; the game\'s characters walk up and down them in front of the rooms.',
     STYLE_REF,
@@ -156,6 +197,12 @@ const JOBS = {
   'chibi-dormitory': { p: () => T.chibi(MERC, B.dormitory), size: '1536x1024', ref: [path.join(here, 'ref', 'room-dormitory.png')] },
   'chibi-smithy': { p: () => T.chibi(MERC, B.smithy), size: '1536x1024', ref: [path.join(here, 'ref', 'room-smithy.png')] },
   decor: { p: () => T.decor(MERC, DECOR), size: '1536x1024', bg: 'transparent', ref: [REF_STYLE] },
+  'stairs6-above': { p: () => T.stairs6(MERC, 'above'), size: '1536x1024', bg: 'transparent', ref: [REF_STYLE] },
+  'stairs6-below': { p: () => T.stairs6(MERC, 'below'), size: '1536x1024', bg: 'transparent', ref: [REF_STYLE] },
+  'corridor6-above': { p: () => T.corridor6(MERC, 'above'), size: '3072x1024', bg: 'transparent', ref: [REF_STYLE] },
+  'corridor6-below': { p: () => T.corridor6(MERC, 'below'), size: '3072x1024', bg: 'transparent', ref: [REF_STYLE] },
+  'pillars6-above': { p: () => T.pillars6(MERC, 'above'), size: '1536x1024', bg: 'transparent', ref: [REF_STYLE] },
+  'pillars6-below': { p: () => T.pillars6(MERC, 'below'), size: '1536x1024', bg: 'transparent', ref: [REF_STYLE] },
   stairs: { p: () => T.stairs(MERC), size: '1536x1024', bg: 'transparent', ref: [REF_STYLE] },
   pano: { p: () => T.pano(MERC), size: '3840x2048', bg: 'transparent', ref: [REF_STYLE] },
 };
