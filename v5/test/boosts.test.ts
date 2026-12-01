@@ -9,6 +9,7 @@ import { BUILDINGS, GOODS } from '../src/engine/data';
 import type { BaseCommand, Choice, GameEvent, GameState } from '../src/engine/types';
 import { openByName, renderScreen, textChoices } from '../src/cli/screen';
 import { HABITS, autoPick } from '../src/cli/policy';
+import { roomyHold } from './unlock-helpers';
 
 function run(s: GameState, cmd: BaseCommand): GameEvent[] {
   const ev: GameEvent[] = [];
@@ -18,7 +19,7 @@ function run(s: GameState, cmd: BaseCommand): GameEvent[] {
 }
 /** A new game in planning with the Library built, plenty of gold, Prestige and building goods, a free hand at the Work Yard. */
 function base(seed = 1): GameState {
-  const s = newGame({ seed });
+  const s = roomyHold(newGame({ seed }));
   s.phase = 'plan';
   s.gold = 1e7;
   for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e4; // hides: the Halls T2 step (D-1103 points 619, 622)

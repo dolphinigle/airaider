@@ -2,7 +2,7 @@
 import balanceJson from '../src/engine/data/balance.json';
 import { describe, expect, it } from 'vitest';
 import { unmetPenaltyOf } from '../src/engine/base/week';
-import { openBeds } from './unlock-helpers';
+import { openBeds, roomyHold } from './unlock-helpers';
 import { makeBuilding as mkBuilding } from '../src/engine/base/actions';
 import { FOOD_GOODS, MAP_BIO, choices, effLevel, newGame, P, rung, rungFor, step, workW } from '../src/engine';
 import {
@@ -29,7 +29,7 @@ P.base.placeTier = {}; P.base.needStanding = 0; // each test file runs in its ow
 const RICH = new WeakSet<GameState>(), PLAIN = new WeakSet<Merc>();
 /** A new game with plenty of gold, building goods and Prestige (kept through weeks), the Library built. */
 function rich(seed = 1): GameState {
-  const s = newGame({ seed });
+  const s = roomyHold(newGame({ seed }));
   s.map = { base: MAP_BIO.indexOf('plains'), moved: null }; // D-1125: a Plains base (no biome effect), so the tile sums read their own formula (the biome's: world-map.test.ts)
   s.gold = 1e6;
   s.phase = 'plan';
@@ -397,7 +397,7 @@ describe('work and production (B9–B14, B28)', () => {
       const s = rich(), [a, b] = s.roster.mercs.map(m => plain(m, { Nature: 3, Athletics: 3 }));
       run(s, { t: 'assign', unit: a!.id, building: 'Farm', job: 0 });
       run(s, { t: 'assign', unit: b!.id, building: 'Work Yard', job: 0 });
-      if (flip) Object.values(s.base.buildings).forEach(x => { x.pos = 100 - x.pos; });
+      if (flip) { const h = s.base.hold.slots, g = [0, 1, 2, 3, 4].map(c => h[`${c},0`]!); g.forEach((v, c) => { h[`${4 - c},0`] = v; }); } // D-1200: the ground floor reversed
       week(s);
       return s;
     };
@@ -939,7 +939,7 @@ describe('goods (B19, B20, B31)', () => {
     s.stock.vegetables = 500;
     expect(sellables(s).map(x => String(x.kind))).not.toContain('goods');
     expect(sellables(s).some(x => x.name.includes('vegetables') || x.name.includes('wood'))).toBe(false);
-    s.base.buildings.Market ??= mkBuilding('Market', 30);
+    s.base.buildings.Market ??= mkBuilding('Market');
     expect(stallGoods(s)).toContain('wood'); // D-1138: T1 Materials come with the Market
     expect(stallCost(s, 'wood', 5)).toBe(Math.round(P.quest.goodsMarkup[0]! * 5 * goodValue('wood') * P.base.wpToGold)); // D-0800: the one value; D-1085: wood's tier-1 markup
   });
@@ -960,7 +960,7 @@ describe('D-0800: one value for every price, the cheapest recipe, toggles charge
   it('the Market prices every goods ware at the markup over its value, so the stall never sells at or below the making cost', () => {
     const s = rich();
     for (const b of ['Mine', 'Smithy', 'Laboratory', 'Workshop']) if (!s.base.buildings[b]) { run(s, { t: 'build', building: b }); }
-    s.base.buildings.Market ??= mkBuilding('Market', 30); // D-1122: the Market's own tier is the top tier of the goods it sells
+    s.base.buildings.Market ??= mkBuilding('Market'); // D-1122: the Market's own tier is the top tier of the goods it sells
     for (const b of Object.values(s.base.buildings)) b.tier = 4; // every tier's goods on the stall
     const m = s.base.buildings.Market!; // D-1138: every family's upgrade bought
     for (const n of treeOf('Market')) m.nodes[n.id] = 1;

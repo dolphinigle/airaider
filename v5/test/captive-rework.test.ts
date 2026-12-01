@@ -41,8 +41,8 @@ describe('the level is the top skill (D-1094 point 33)', () => {
 function pitBase(seed = 5): { s: GameState; t: Merc; c: Merc } {
   const s = newGame({ seed });
   s.phase = 'plan'; s.screen = { name: 'base' };
-  s.base.buildings.Prison = makeBuilding('Prison', 30);
-  s.base.buildings[PIT] = makeBuilding(PIT, 31);
+  s.base.buildings.Prison = makeBuilding('Prison');
+  s.base.buildings[PIT] = makeBuilding(PIT);
   const t = s.roster.mercs[0]!;
   t.skills.Intimidation = { star: 4, level: 8, xp: 0 }; t.morale = 1e9; t.moraleLevel = 21;
   s.base.buildings[PIT]!.jobs[0]!.workers = [t.id];
@@ -95,7 +95,7 @@ describe('the captive price (D-1094 points 11, 13, 32 (4))', () => {
 /** A base with the Broker's Hall, the pens, a merc at Lv `top` and the slider at `level`. */
 function hall(top = 11, level = 11, seed = 5): GameState {
   const { s } = pitBase(seed);
-  s.base.buildings[BROKER] = makeBuilding(BROKER, 40);
+  s.base.buildings[BROKER] = makeBuilding(BROKER);
   const m = s.roster.mercs[2]!; m.skills.Nature = { ...m.skills.Nature!, level: top }; m.level = top;
   s.broker = { level, requests: [], lean: [], taken: { captive: 0, gold: 0 } };
   s.week = 10;
@@ -187,7 +187,7 @@ describe('the Inn\'s and the Captive Market\'s ticket by rarity (D-1095, D-1099 
   });
   it('D-1099 points 13 to 15: the ticket\'s increased rarity = P.roster.ticketIrPerWp x the staff\'s base WP x the Effectiveness bonus', () => {
     const s = newGame({ seed: 5 });
-    s.base.buildings.Inn = makeBuilding('Inn', 3);
+    s.base.buildings.Inn = makeBuilding('Inn');
     delete s.base.wp.Inn;
     expect(ticketIr(s, 'Inn')).toBe(0); // nobody at work: no base WP
     const m = s.roster.mercs[0]!;

@@ -24,7 +24,7 @@ const relic = (id: string, x: Partial<Relic> = {}): Relic => ({ id, name: `Relic
 /** A game with the Reliquary at `tier`, `m` (made by `skills`) its Artisan, staffed last week. */
 function craft(seed: number, skills: Partial<Record<string, number>>, tier: 1 | 2 = 1): { s: GameState; m: Merc } {
   const s = newGame({ seed });
-  s.base.buildings[RELIQUARY] = makeBuilding(RELIQUARY, 30);
+  s.base.buildings[RELIQUARY] = makeBuilding(RELIQUARY);
   const b = s.base.buildings[RELIQUARY]!;
   b.tier = tier;
   for (let t = 2; t <= tier; t++) b.nodes[`t${t}`] = 1;

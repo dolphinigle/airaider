@@ -31,7 +31,9 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest)
        cli target <building> <good> <n|off>  make a good until n in stock (quote a building name with spaces)
        cli buy <good|w<n>> <n>               buy n units of a good on the Market's stall (any amount)
-       cli move <building> <plot>            move a building to a base plot, swapping with the one there (show only)
+       cli open <col> <floor>                open a slot in the hold (dig below ground, frame above; gold by floor; columns 1-5, floor 0 the ground)
+       cli move <col>,<floor> <col>,<floor>  move a room to an open slot, or swap it with the room there (free; Farm and Pasture ground only, Mine below)
+       cli stair <floor> <col>               slide the stair from that floor up to the column (flavour only)
        cli tile <building> <n|a-b|all> <good|recipe key|none>   paint tiles (free; a good with several recipes is painted by one key, "oil/fish": the card lists them) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once researched)
        cli inv [n]                           the Inventory (consumables, rarest first); n opens one: its targets, lit or dimmed with the reason, and the odds
        cli use <n> on <k>                    use consumable n of \`inv\` on its target k (as listed by \`inv n\`)
@@ -236,10 +238,13 @@ async function main(): Promise<void> {
       console.log(renderScreen(s, textChoices(s)));
       return;
     }
-    case 'move': { // D-0317: a building to a plot (show only), any plot, outside choices (text parity with the Base map's drag)
+    case 'open': case 'move': case 'stair': { // D-1200: the hold (text parity with Build mode): open a slot (the listed ho choice), move or swap a room, slide a stair
       s = load(path);
-      const [building, plot] = rest;
-      const r = step(s, { t: 'place', building: building ?? '', plot: Number(plot) - 1 });
+      const cell = (x?: string): string => { const [c, f] = (x ?? '').split(','); return `${Number(c) - 1},${Number(f)}`; }; // columns 1-5 as shown
+      const c: Command = cmd === 'open' ? { t: 'openSlot', col: Number(rest[0]) - 1, floor: Number(rest[1]) }
+        : cmd === 'move' ? { t: 'move', from: cell(rest[0]), to: cell(rest[1]) } : { t: 'stair', floor: Number(rest[0]), x: Number(rest[1]) - 0.5 };
+      if (c.t === 'openSlot' && s.phase === 'plan') s = { ...s, screen: { name: 'base' } }; // a listed choice of the Base screen
+      const r = step(s, c);
       for (const e of r.events) printEvent(e);
       s = await settled(r.state);
       save(path, s);

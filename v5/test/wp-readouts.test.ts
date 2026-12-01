@@ -7,6 +7,7 @@ import { applyBaseCommand, buildingWp, raisesOf, raisesText, treeOf } from '../s
 import { P } from '../src/engine/params';
 import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
 import { renderScreen, textChoices } from '../src/cli/screen';
+import { roomyHold } from './unlock-helpers';
 
 // D-0760 (E-0340): these tests read rules from before a Morale building's worker place moved to tier 2 and its standing work
 // (they put a worker in a tier-1 Mess Hall or Infirmary); D-0760's own rules are tested in need-places.test.ts
@@ -20,7 +21,7 @@ function run(s: GameState, cmd: BaseCommand): void {
 }
 /** Planning with the Library, a Garden, a Mess Hall and a Farm built; plenty of gold, goods and Prestige. */
 function rich(): GameState {
-  const s = newGame({ seed: 2 });
+  const s = roomyHold(newGame({ seed: 2 }));
   s.phase = 'plan';
   s.gold = 1e6;
   for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e3; // D-1103 points 619, 622: hides for the Halls T2 step

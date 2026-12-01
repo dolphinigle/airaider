@@ -28,9 +28,9 @@ const week = (s: GameState): { s: GameState; ev: GameEvent[] } => { const c = cl
 function yard(seed = 5): GameState {
   const s = newGame({ seed });
   s.phase = 'plan'; s.screen = { name: 'base' };
-  s.base.buildings[YARD] = makeBuilding(YARD, 9);
-  s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
-  s.base.buildings['Captive Market'] ??= makeBuilding('Captive Market', 31); // D-1068: captives sell, and Captive buyers come, once it stands
+  s.base.buildings[YARD] = makeBuilding(YARD);
+  s.base.buildings.Prison ??= makeBuilding('Prison'); // D-1063: the pens are the Prison's
+  s.base.buildings['Captive Market'] ??= makeBuilding('Captive Market'); // D-1068: captives sell, and Captive buyers come, once it stands
   return s;
 }
 /** A captive put straight into the pens (the reveal and keep path has its own test); `star` above 1: a Guaranteed Smithing lean at it (D-0466). */
@@ -41,7 +41,7 @@ function pen(s: GameState, star = 1, dropLevel = 3): Merc {
 }
 /** The Training Pit with a Trainer (mercs[0], Intimidation 4) at work. */
 function pit(s: GameState): Merc {
-  s.base.buildings[PIT] = makeBuilding(PIT, 10);
+  s.base.buildings[PIT] = makeBuilding(PIT);
   const t = s.roster.mercs[0]!;
   t.skills.Intimidation = { star: 3, level: 4, xp: 0 };
   t.level = 6; t.morale = 1e9; t.moraleLevel = 6;
@@ -52,7 +52,7 @@ function pit(s: GameState): Merc {
 describe('D-0428: the pens and the gate on captive Unknowns', () => {
   it('no pens: no captive Unknown is dealt (quest drops, the Market, a free Unknown), and a captive rung pays a recruit Unknown', () => {
     const s = newGame({ seed: 3 });
-    s.base.buildings.Market = makeBuilding('Market', 9);
+    s.base.buildings.Market = makeBuilding('Market');
     expect(ticketKinds(s)).not.toContain('captive');
     for (let i = 0; i < 40; i++) {
       expect(drawKind(s)).not.toBe('captive');
@@ -66,13 +66,13 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     claimRungs(t, []);
     // D-1178: a ladder box's contents may hold a relic Unknown (relic tickets deal from week 1), so the prize is the last non-relic one
     expect(t.roster.tickets.filter(x => x.kind !== 'relic').at(-1)).toMatchObject({ kind: 'recruit', from: 'prestige' });
-    const y = clone(t); y.base.buildings.Prison = makeBuilding('Prison', 11); // D-1063: the pens are the Prison's
+    const y = clone(t); y.base.buildings.Prison = makeBuilding('Prison'); // D-1063: the pens are the Prison's
     expect(rungFor(y, k).kind).toBe('captive');
   });
 
   it('pens: captive Unknowns are dealt; the cap is 4 at the Prison\'s tier 1, +4 a tier (D-1063)', () => {
     const s = yard(3);
-    s.base.buildings.Market = makeBuilding('Market', 10);
+    s.base.buildings.Market = makeBuilding('Market');
     expect(ticketKinds(s)).toContain('captive');
     const kinds = new Set<string>();
     for (let i = 0; i < 600; i++) kinds.add(drawKind(s)); // D-1138: the stall sells no Unknowns now; a free Unknown's kind draw deals the captive
@@ -116,7 +116,7 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     expect(JOBS.Colosseum!.find(j => j.name === 'Gladiator')!.who).toBe('thrall');
     expect(JOBS[PIT]!.map(j => j.name)).toEqual(['Trainer']); // D-1096 point 22: no Trainee Job
     expect(JOBS['Torture Chamber']!.find(j => j.name === 'Thrall master')!.who).toBe('merc');
-    s.base.buildings.Colosseum = makeBuilding('Colosseum', 12);
+    s.base.buildings.Colosseum = makeBuilding('Colosseum');
     pit(s);
     for (const sc of [on(s, 'jobs'), on(s, 'building', 'Colosseum'), on(s, 'building', PIT)]) {
       expect(choices(sc).filter(x => x.cmd.t === 'assign').some(x => (x.cmd as { unit: string }).unit === c.id)).toBe(false);
@@ -200,7 +200,7 @@ describe('D-0428: the text UI', () => {
     expect(choices(none).some(c => c.id === 'pens')).toBe(false);
     let s = yard(4);
     pit(s);
-    s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 14);
+    s.base.buildings[QUARTERS] = makeBuilding(QUARTERS);
     s.gold = 200;
     const c = pen(s, 2);
     expect(choices(s).some(x => x.id === 'pens')).toBe(true);
@@ -219,8 +219,8 @@ describe('D-0428: the text UI', () => {
 
   it('D-0438 text parity: the CLI pens screen shows what the Broker\'s Hall\'s requests want of each captive, the waiting Strangers and pensFull; the roster names the captives held', () => {
     let s = yard(4);
-    s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 14);
-    s.base.buildings[BROKER] = makeBuilding(BROKER, 15);
+    s.base.buildings[QUARTERS] = makeBuilding(QUARTERS);
+    s.base.buildings[BROKER] = makeBuilding(BROKER);
     s.gold = 200;
     const a = pen(s, 2), b = pen(s, 2), others = [pen(s), pen(s)];
     a.skills.Cooking = { star: 2, level: 3, xp: 0 };
@@ -268,7 +268,7 @@ describe('the read helpers both UIs show (housing cap)', () => {
     const s = yard();
     delete s.base.buildings[QUARTERS]; // yard() builds the Prison for its pens (D-1063)
     expect(housingCap(s, QUARTERS)).toBe(0);
-    s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 14);
+    s.base.buildings[QUARTERS] = makeBuilding(QUARTERS);
     expect(housingCap(s, QUARTERS)).toBe(P.base.cells[1]); // a built step-1 building: the step-1 maximum
     expect(housingCap(s, 'Dormitory')).toBe(P.base.dormRooms[1]);
     expect(housingCap(s, QUARTERS)).toBeGreaterThanOrEqual(s.base.buildings[QUARTERS]!.rooms.length);

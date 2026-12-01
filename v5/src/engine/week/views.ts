@@ -7,7 +7,7 @@
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P } from '../params';
 import { stallFamilies } from '../base/stall';
-import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
+import { holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialUnits, placeTier, prestigeCovers } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding, needItems } from '../base/tree';
 import { buildingTicketOdds, ticketIr, moraleNeed, overLost, innLookFor, looksLines, noticeLines, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
@@ -471,7 +471,7 @@ export function tileWaste(s: GameState, name: string): TileWaste | null {
 }
 /** D-1154: every production building wasting work this week, in base order (the week plan's warning, the End week preview). */
 export const tileWastes = (s: GameState): TileWaste[] =>
-  Object.values(s.base.buildings).sort((x, y) => x.pos - y.pos).flatMap(b => { const w = tileWaste(s, b.name); return w ? [w] : []; });
+  holdOrder(s).flatMap(name => { const w = tileWaste(s, name); return w ? [w] : []; });
 
 /** A building's key number for its tile and card: this week's projected output in its own unit, with last week's in the tip. */
 export function buildingKey(s: GameState, name: string): BuildingKey {

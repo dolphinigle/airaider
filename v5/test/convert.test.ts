@@ -26,8 +26,8 @@ const week = (s: GameState): { s: GameState; ev: GameEvent[] } => { const c = cl
 function pit(star = 2, lv = 6, seed = 5): { s: GameState; t: Merc; c: Merc } {
   const s = newGame({ seed });
   s.phase = 'plan'; s.screen = { name: 'pens', from: 'base' }; s.gold = 500;
-  s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 14);
-  s.base.buildings[PIT] = makeBuilding(PIT, 15);
+  s.base.buildings[QUARTERS] = makeBuilding(QUARTERS);
+  s.base.buildings[PIT] = makeBuilding(PIT);
   const t = s.roster.mercs[0]!;
   t.skills.Intimidation = { star: 3, level: lv, xp: 0 };
   t.level = 10; t.morale = 1e9; t.moraleLevel = 10;
@@ -177,7 +177,7 @@ describe('D-1188: the ticks on a running Obedience lesson (pc)', () => {
 
   it('a captive in a conversion still sells (its lesson goes with it)', () => {
     let { s, c } = pit(2, 6);
-    s.base.buildings['Captive Market'] = makeBuilding('Captive Market', 16);
+    s.base.buildings['Captive Market'] = makeBuilding('Captive Market');
     s = play(s, tick(s, c, 'thrall'));
     expect(sellables(s).some(x => x.id === c.id)).toBe(true);
   });
@@ -210,7 +210,7 @@ describe('D-1188: the auto-player', () => {
     const { s, t, c } = pit(2, 8);
     s.screen = { name: 'base' };
     t.battle = []; // a home hand, not a fighter the quest needs
-    s.base.buildings['Torture Chamber'] = makeBuilding('Torture Chamber', 16);
+    s.base.buildings['Torture Chamber'] = makeBuilding('Torture Chamber');
     s.base.buildings['Torture Chamber']!.jobs[0]!.slots = 1; // a Thrall master place (Control before the first thrall)
     const t2 = s.roster.mercs[1]!; // a second Intimidation hand: the masters come first (E-0357), the other trains
     t2.skills.Intimidation = { star: 3, level: 6, xp: 0 }; t2.morale = 1e9; t2.moraleLevel = 10;

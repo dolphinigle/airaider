@@ -1,0 +1,89 @@
+// The hold (D-1193, D-1194, D-1199, D-1200, D-1206): a side-on grid of slots, P.hold.cols wide, from floor P.hold.low (dug) to
+// P.hold.high (built up); floor 0 is the ground. Pure reads over BaseState.hold; the commands (open, move, stair) are in actions.ts.
+// A slot is earth (absent, below ground), air (absent, above), an open empty room ('') or a building (its name). Where a building
+// stands changes no number (the work order is the ledger's, D-0317): only placement rules and the opening price read it.
+
+import { P } from '../params';
+import type { GameState, HoldState } from '../types';
+
+export type Cell = { col: number; floor: number };
+export const cellKey = (c: Cell): string => `${c.col},${c.floor}`;
+export const parseCell = (k: string): Cell => { const [col, floor] = k.split(',').map(Number); return { col: col!, floor: floor! }; };
+
+/** The opening layout: the start buildings on the ground floor, left to right, the rest of the ground open (D-1200: ground lots are always open). */
+export function newHold(start: readonly string[]): HoldState {
+  const slots: Record<string, string> = {};
+  for (let col = 0; col < P.hold.cols; col++) slots[cellKey({ col, floor: 0 })] = start[col] ?? '';
+  return { slots, stairs: {} };
+}
+
+/** Top floor first, then left to right: the hold's reading order. */
+const order = (a: Cell, b: Cell): number => b.floor - a.floor || a.col - b.col;
+const inBounds = (c: Cell): boolean => Number.isInteger(c.col) && Number.isInteger(c.floor) && c.col >= 0 && c.col < P.hold.cols && c.floor >= P.hold.low && c.floor <= P.hold.high;
+
+/** A building's cells, in hold order (housing may hold several, D-1200). */
+export const slotOf = (s: GameState, name: string): Cell[] =>
+  Object.entries(s.base.hold.slots).filter(([, v]) => v === name).map(([k]) => parseCell(k)).sort(order);
+
+/** D-1200: can this slot be opened now? In bounds and still earth or air; above ground it stands on a building, a foundation or a
+ *  higher room (an open ground lot is no footing); floor -1 is dug from the ground; deeper, it is dug under or beside a dug slot.
+ *  Support is read only here: moving a room later never brings anything down. */
+export function canOpen(s: GameState, c: Cell): boolean {
+  const at = (col: number, floor: number): string | undefined => s.base.hold.slots[cellKey({ col, floor })];
+  if (!inBounds(c) || at(c.col, c.floor) !== undefined) return false;
+  if (c.floor > 0) { const below = at(c.col, c.floor - 1); return c.floor === 1 ? !!below : below !== undefined; }
+  if (c.floor === -1) return true;
+  return at(c.col, c.floor + 1) !== undefined || at(c.col - 1, c.floor) !== undefined || at(c.col + 1, c.floor) !== undefined;
+}
+/** D-1200 (Claude's sketch numbers): gold per floor away from the ground, the same up and down (20 / 40 / 60 g). */
+export const openPrice = (c: Cell): number => P.hold.step * Math.abs(c.floor);
+/** Every slot that can be opened now, in hold order. */
+export function frontier(s: GameState): Cell[] {
+  const out: Cell[] = [];
+  for (let floor = P.hold.high; floor >= P.hold.low; floor--) for (let col = 0; col < P.hold.cols; col++) if (canOpen(s, { col, floor })) out.push({ col, floor });
+  return out;
+}
+
+/** D-1199, D-1103 point 828: why a building can't stand on this slot ('' it can): Farm and Pasture on the ground floor only, the Mine
+ *  below ground only, everything else anywhere. */
+export function placeWhy(name: string, c: Cell): string {
+  if ((name === 'Farm' || name === 'Pasture') && c.floor !== 0) return 'goes on the ground floor only';
+  if (name === 'Mine' && c.floor >= 0) return 'goes below ground only';
+  return '';
+}
+
+/** Floors nearest the ground first (0, 1, -1, 2, -2, -3), each left to right: where a new building goes. */
+const searchFloors = (): number[] => {
+  const out = [0];
+  for (let d = 1; d <= Math.max(P.hold.high, -P.hold.low); d++) { if (d <= P.hold.high) out.push(d); if (-d >= P.hold.low) out.push(-d); }
+  return out;
+};
+/** The first open slot a building may stand on (null: none). */
+export function firstSlotFor(s: GameState, name: string): Cell | null {
+  for (const floor of searchFloors()) for (let col = 0; col < P.hold.cols; col++) {
+    const c = { col, floor };
+    if (s.base.hold.slots[cellKey(c)] === '' && !placeWhy(name, c)) return c;
+  }
+  return null;
+}
+
+/** The floor's first and last column (null: the floor has no slot). */
+export function span(s: GameState, floor: number): { min: number; max: number } | null {
+  const cols = Object.keys(s.base.hold.slots).map(parseCell).filter(c => c.floor === floor).map(c => c.col);
+  return cols.length ? { min: Math.min(...cols), max: Math.max(...cols) } : null;
+}
+/** A stair's x (columns, its centre) kept where both its floors are: between the first and last column centres the two floors share
+ *  (null: one floor has no slot). */
+export function stairClamp(s: GameState, floor: number, x: number): number | null {
+  const a = span(s, floor), b = span(s, floor + 1);
+  if (!a || !b) return null;
+  const lo = Math.max(a.min, b.min) + 0.5, hi = Math.min(a.max, b.max) + 0.5;
+  return Math.min(hi, Math.max(lo, x));
+}
+
+/** Building names by their first slot, top floor first, then left to right; a building with no slot (a hand-made state) after, as stored. */
+export function holdOrder(s: GameState): string[] {
+  const placed = Object.entries(s.base.hold.slots).filter(([, v]) => v).map(([k, v]) => ({ c: parseCell(k), v })).sort((a, b) => order(a.c, b.c));
+  const out = [...new Set(placed.map(x => x.v))].filter(n => s.base.buildings[n]);
+  return [...out, ...Object.keys(s.base.buildings).filter(n => !out.includes(n))];
+}

@@ -24,7 +24,7 @@ describe('D-1126: Market Closed on both UIs (D-1103 point 478: was Washed-Out Ro
   const week = (closed: boolean): GameState => {
     const s = newGame({ seed: 4 });
     s.gold = 1000;
-    s.base.buildings.Market = makeBuilding('Market', 3);
+    s.base.buildings.Market = makeBuilding('Market');
     if (closed) force(s, 'market.closed');
     nextWeekQuest(s, []);
     return onScreen(s, 'market');
@@ -51,7 +51,7 @@ describe('D-0406: a need met free on the Needs screens and the warnings', () => 
   const freeWeek = (): GameState => {
     const s = newGame({ seed: 5 });
     s.base.research.push('Mess Hall');
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall');
     s.base.buildings['Mess Hall'].jobs.forEach(j => { j.workers = []; });
     s.base.output['Mess Hall'] = 0;
     return s;

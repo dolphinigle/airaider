@@ -18,7 +18,7 @@ type Skill = keyof Merc['skills'];
 function ground(seed = 5): { s: GameState; trainer: Merc; student: Merc; other: Merc } {
   const s = newGame({ seed });
   s.phase = 'plan'; s.screen = { name: 'base' };
-  s.base.buildings[TRAINING] = makeBuilding(TRAINING, 9);
+  s.base.buildings[TRAINING] = makeBuilding(TRAINING);
   const [trainer, student, other] = s.roster.mercs as [Merc, Merc, Merc];
   for (const m of [trainer, student, other]) { m.level = 12; m.morale = 1e9; m.moraleLevel = 12; }
   trainer.skills.Cooking = { star: 4, level: 5, xp: 0 };
@@ -349,7 +349,7 @@ describe('D-0405: the auto-player teaches', () => {
 describe('D-0405: a lesson and the home Job it idles', () => {
   it.skip('a student who is a Patient is not taught: the lesson pauses ("resting in the Infirmary") and the Patient keeps healing', () => {
     const { s, trainer, student } = ground();
-    s.base.buildings.Infirmary = bedsInfirmary(8);
+    s.base.buildings.Infirmary = bedsInfirmary();
     student.injuries = [{ name: 'Broken arm', wp: 0 }] as never;
     s.base.buildings.Infirmary.jobs[1]!.workers = [student.id];
     const l = { building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 5 };
@@ -362,7 +362,7 @@ describe('D-0405: a lesson and the home Job it idles', () => {
 
   it('a need building staffed only by a taught student shows no NOT SERVED (D-0495: it serves unstaffed); the lesson still names the Job it idles', () => {
     const { s, trainer, student } = ground();
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 7);
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall');
     s.base.buildings['Mess Hall']!.jobs[0]!.workers = [student.id];
     const end = (x: GameState): Choice => choices(x).find(c => c.id === 'end')!;
     expect(end(s).label).not.toContain('NOT SERVED');

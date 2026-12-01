@@ -75,7 +75,8 @@ export type { Rung, RungView } from './base';
 export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, levelsLost, levelsLostAt, manpowerFits, manpowerOver, manpowerWarn, overLine, overWarning, pastCapText, syncOver, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './base'; // D-0813, D-0815, D-0812 point 3
 export type { ControlView, ManKind, ManpowerView } from './base';
 export type { JobWho, AccessView } from './base';
-export { basePlots, buildingOutput, healFee, healFeeText, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse } from './base';
+export { canOpen, cellKey, firstSlotFor, floorName, frontier, holdOrder, openPrice, parseCell, placeWhy, slotOf, span, stairClamp, type Cell } from './base'; // D-1200: the hold
+export { buildingOutput, healFee, healFeeText, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse } from './base';
 export {
   SHORTAGE_RULE, LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, recipeText, recipeViews, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, goodLevel, levelCap, levelText, accessLock, accessView, goodAccess, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, buildGate, buildPrice, buildId, researchId, canWork, jobWho, whoRefused, whoRefusedText, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, topUpFor, projectDims,
   researchCost, researchOpen, servedItems, shortOf, treeOf, unlockedGoods, NEED_OF, AUTO_NODE, BEDS_NODE, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, workJob, autoNodeCost, autoNodeReady, autoOn,
@@ -141,7 +142,7 @@ export type { EndWeekGood, EndWeekLane, EndWeekSummary } from './week/summary';
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts' | 'inventory' | 'factions'> = {
   open: 'week', back: 'week', endWeek: 'week', continue: 'week',
   build: 'base', buy: 'base', buyAndUpgrade: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', kinTick: 'base', kinScope: 'base', kinStrength: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', assign: 'base', unassign: 'base',
-  lesson: 'base', endLesson: 'base', access: 'base', accessMode: 'base', accessRecruits: 'base', giveRelic: 'base', takeRelic: 'base', relicNotice: 'base', relicMaterial: 'base', theme: 'base', makeUntil: 'base', place: 'base',
+  lesson: 'base', endLesson: 'base', access: 'base', accessMode: 'base', accessRecruits: 'base', giveRelic: 'base', takeRelic: 'base', relicNotice: 'base', relicMaterial: 'base', theme: 'base', makeUntil: 'base', openSlot: 'base', move: 'base', stair: 'base',
   dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', toPens: 'roster', starUp: 'roster',
   selectQuest: 'quest', squad: 'quest', packItem: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',
   target: 'quest', buyGoods: 'quest', sell: 'quest',
@@ -151,7 +152,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   raceSearch: 'factions',
 };
 /** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */
-const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'place', 'paint', 'buyGoods']); // free text; D-0324's make-until target, a base plot and D-0549's tile paint take any number (any tile, any good)
+const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'move', 'stair', 'paint', 'buyGoods']); // free text; D-0324's make-until target, D-1200's room move and stair slide and D-0549's tile paint take any number (any slot, any tile, any good)
 
 /** loop.md "The opening" (D-0298, D-0307, D-0309): the starting base, 3 starters (2 fighters), gold and goods, the first board. */
 export function newGame(opts: NewGameOpts): GameState {

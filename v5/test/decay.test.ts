@@ -28,7 +28,7 @@ describe('D-0790: weekly decay', () => {
   });
 
   it('D-0968: the Warehouse\'s tier steps and Guild Vaults levels each add 10% to its effectiveness E, every rate x 1/E', () => {
-    const s = newGame({ seed: 5 }), b = makeBuilding('Warehouse', 20);
+    const s = newGame({ seed: 5 }), b = makeBuilding('Warehouse');
     expect(decayFactor(s)).toBe(1); // no Warehouse
     s.base.buildings.Warehouse = b;
     expect(decayFactor(s)).toBe(1); // a bare one

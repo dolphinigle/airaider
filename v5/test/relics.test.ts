@@ -86,7 +86,7 @@ describe('D-1178: relic tickets drop from week 1, before any Forge', () => {
     const kinds = new Set<string>();
     for (let i = 0; i < 3000; i++) kinds.add(drawKind(s));
     expect(kinds.has('relic')).toBe(true);
-    s.base.buildings.Prison = makeBuilding('Prison', 11); // D-0428, D-1063: the pens open captive Unknowns
+    s.base.buildings.Prison = makeBuilding('Prison'); // D-0428, D-1063: the pens open captive Unknowns
     expect(ticketKinds(s)).toEqual(['recruit', 'captive', 'relic']);
   });
 });

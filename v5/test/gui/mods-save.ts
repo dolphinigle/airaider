@@ -15,7 +15,7 @@ mkdirSync(dir, { recursive: true });
 let s = newGame({ seed: 4 });
 while (s.week < 30) { const c = autoPick(s, choices(s)); if (!c) break; s = step(s, c.cmd).state; }
 while (!(s.phase === 'plan' && s.screen.name === 'board')) { const c = autoPick(s, choices(s)); if (!c) break; s = step(s, c.cmd).state; }
-const a = (s.base.buildings.Arsenal ??= makeBuilding('Arsenal', 40));
+const a = (s.base.buildings.Arsenal ??= makeBuilding('Arsenal'));
 a.tier = 3; a.nodes.t2 = 1; a.nodes.t3 = 1;
 for (const d of BATTLE_ITEMS) if (d.tier <= 3) a.nodes[`special:${d.unlock}`] = 1;
 const w = s.base.buildings['War Room']!;

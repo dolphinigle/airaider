@@ -19,9 +19,9 @@ const QUARTERS = 'Prison';
 function pensBase(stars: number[], seed = 11): { s: GameState; caps: Merc[] } {
   const s = newGame({ seed });
   s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 14; s.gold = 30;
-  s.base.buildings[YARD] = makeBuilding(YARD, 9);
-  s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
-  s.base.buildings['Captive Market'] = makeBuilding('Captive Market', 31); // D-1068: captives sell once it stands
+  s.base.buildings[YARD] = makeBuilding(YARD);
+  s.base.buildings.Prison ??= makeBuilding('Prison'); // D-1063: the pens are the Prison's
+  s.base.buildings['Captive Market'] = makeBuilding('Captive Market'); // D-1068: captives sell once it stands
   // D-0466: a star above 1 is a Guaranteed skill lean at it (its best skill star at least that); a 1★ one keeps only plain 1½★ skills
   // (D-0464: a unit's star is its best skill star)
   const caps = stars.map(star => newMerc(s, { captive: true, leans: star > 1 ? [{ group: 'Skill', name: 'Smithing', star, strength: 'guaranteed' }] : [], dropLevel: 3 }));
@@ -31,7 +31,7 @@ function pensBase(stars: number[], seed = 11): { s: GameState; caps: Merc[] } {
 }
 /** The Training Pit with a Trainer (mercs[0], Intimidation 4) at work. */
 function pit(s: GameState): void {
-  s.base.buildings[PIT] = makeBuilding(PIT, 10);
+  s.base.buildings[PIT] = makeBuilding(PIT);
   const t = s.roster.mercs[0]!;
   t.skills.Intimidation = { star: 3, level: 4, xp: 0 };
   t.level = 6; t.morale = 50; t.moraleLevel = 6;
@@ -39,7 +39,7 @@ function pit(s: GameState): void {
 }
 /** The Broker's Hall with one captive request on its board, asking `skill` at `level` (Obedience to the same row). */
 function buyer(s: GameState, skill: string, level: number): CaptiveRequest {
-  s.base.buildings[BROKER] = makeBuilding(BROKER, 12);
+  s.base.buildings[BROKER] = makeBuilding(BROKER);
   const askXp = skillXpTo(level) * 2;
   const r: CaptiveRequest = { id: 'br900', kind: 'captive', status: 'open', difficulty: 'easy', level, asks: [{ skill, level }], trait: null, askXp, budget: Math.round(askXp * 1.75), weeks: 2, until: s.week + 4, pay: { gold: 50, drops: [] }, client: 'a collector', text: 'a buyer' };
   s.broker = { level, requests: [r], lean: [], taken: { captive: 0, gold: 0 } };
@@ -107,7 +107,7 @@ describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens)', () =
   it('never wants the Captives group, the Training Pit or a thralls-only building', () => {
     const s = newGame({ seed: 5 });
     s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 12; s.gold = 900;
-    s.base.buildings.Library ??= makeBuilding('Library', 13);
+    s.base.buildings.Library ??= makeBuilding('Library');
     s.roster.mercs[0]!.skills.Smithing = { star: 3, level: 5, xp: 0 };
     setIgnoreOptional(true);
     expect(HABITS.ignoreOptional).toBe(true);

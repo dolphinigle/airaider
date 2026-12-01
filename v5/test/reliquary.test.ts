@@ -24,7 +24,7 @@ const relic = (id: string, type: Relic['type'], x: Partial<Relic> = {}): Relic =
 /** A game with the Reliquary standing at `tier` (its nodes bought as a test needs). */
 function withReliquary(seed: number, tier: 1 | 2 | 3 | 4 = 1): GameState {
   const s = newGame({ seed });
-  s.base.buildings[RELIQUARY] = makeBuilding(RELIQUARY, 30);
+  s.base.buildings[RELIQUARY] = makeBuilding(RELIQUARY);
   s.base.buildings[RELIQUARY]!.tier = tier;
   for (let t = 2; t <= tier; t++) s.base.buildings[RELIQUARY]!.nodes[`t${t}`] = 1;
   s.screen = { name: 'relics', from: 'base' };

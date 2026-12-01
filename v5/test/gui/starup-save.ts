@@ -9,7 +9,7 @@ const dir = process.argv[2] ?? '.';
 mkdirSync(dir, { recursive: true });
 const s = newGame({ seed: 9 });
 s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 12; s.gold = 400; s.stock.wood = 30;
-s.base.buildings.Library = makeBuilding('Library', 4);
+s.base.buildings.Library = makeBuilding('Library');
 s.events.active = [];
 writeFileSync(join(dir, 'starup.json'), JSON.stringify(s));
 console.log(join(dir, 'starup.json'));

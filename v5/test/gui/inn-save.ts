@@ -8,7 +8,7 @@ import { KIN_NODE } from '../../src/engine/base';
 
 const s = newGame({ seed: 11 });
 s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 20; s.gold = 400;
-const inn = makeBuilding('Inn', 4);
+const inn = makeBuilding('Inn');
 inn.tier = 2;
 Object.assign(inn.nodes, { t2: 1, [INN_SEEK_NODE]: 1, [KIN_NODE]: 1 });
 s.base.buildings.Inn = inn;

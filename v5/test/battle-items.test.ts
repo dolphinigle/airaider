@@ -21,7 +21,7 @@ const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cm
 const diffs = (s: GameState): string[] => s.quest.board.map(q => q.difficulty);
 /** A built Arsenal at `tier` with every listed upgrade bought. */
 function arsenal(s: GameState, tier: number, unlocks: string[]): GameState {
-  const b = (s.base.buildings[P.items.building] ??= makeBuilding(P.items.building, 90));
+  const b = (s.base.buildings[P.items.building] ??= makeBuilding(P.items.building));
   b.tier = tier as 1 | 2 | 3 | 4;
   for (let t = 2; t <= tier; t++) b.nodes[`t${t}`] = 1;
   for (const u of unlocks) b.nodes[`special:${u}`] = 1;

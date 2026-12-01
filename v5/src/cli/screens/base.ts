@@ -10,7 +10,7 @@ import {
   relicSummary, servedItems, shortOf, effLevelText, treeOf, heldRelicLine, holderOf, relicMenuState, RELIQUARY, noticeLines, craftLines,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, penCap, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
-  choices, buildingTree, basePlots, tileView, tileWaste, healFeeText, injuryLabel, worstInjury,
+  choices, buildingTree, canOpen, cellKey, floorName, holdOrder, openPrice, tileView, tileWaste, healFeeText, injuryLabel, worstInjury,
   assignAdd, buildingKey, jobWho, whoRefusedText, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, conditions, effectText, needFree, outputMult, outputWhy, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, studentsOf, teachable, trainerOutput, trainersOf,
   supported, placeBuys, placeBuyName, ladderView,
@@ -23,7 +23,7 @@ import { RELICS } from './relics';
 import { baseBiomeLine, inventoryLine, arsenalE, unlockedItems, raceLabel, CAPTIVE_MARKET, kinOf, kinOpen, kinStrength, gendersWord, ticketShown, workJob } from '../../engine/index';
 
 const pct = (x: number): string => `${Math.round(x * 100)}%`;
-const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
+const byPos = (s: GameState): BuildingState[] => holdOrder(s).map(n => s.base.buildings[n]!);
 const away = (s: GameState): Set<string> => new Set(awayIds(s)); // the planned squad and the mercs on a Merc loan (D-0405)
 const unit = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs, ...s.roster.thralls].find(m => m.id === id);
 
@@ -82,20 +82,37 @@ const keyOf = (s: GameState, b: BuildingState): string => {
   return b.jobs.some(j => j.workers.length) ? `makes nothing this week${k.away.length ? ` (${k.away.length} away)` : ''}` : '';
 };
 
+/** D-1200: the hold, one line per floor top-down (columns 1-5): each slot's building, an open room, a slot to open with its price, air
+ *  or earth; then the stairs. Text parity with the hold screen and its Build mode (the ho choices, `cli move`, `cli stair`). */
+function holdLines(s: GameState): string[] {
+  const h = s.base.hold, out = ['Hold (columns 1-5; open a slot: its ho choice; cli move <col>,<floor> <col>,<floor> moves or swaps a room, free; where a room stands changes no number):'];
+  for (let floor = P.hold.high; floor >= P.hold.low; floor--) {
+    const cells = Array.from({ length: P.hold.cols }, (_, col) => {
+      const v = h.slots[cellKey({ col, floor })], c = { col, floor };
+      if (v) { const b = s.base.buildings[v]; return b ? `${v} T${b.tier}` : v; }
+      if (v === '') return floor > 0 ? 'open frame' : floor < 0 ? 'open dug room' : 'open lot';
+      return canOpen(s, c) ? `${floor < 0 ? 'dig' : 'frame'} ${openPrice(c)} g` : floor < 0 ? 'earth' : 'air';
+    });
+    if (cells.every(x => x === 'air' || x === 'earth')) continue;
+    out.push(`${floor > 0 ? '+' : floor < 0 ? '' : ' '}${floor} | ${cells.join(' | ')}`);
+  }
+  const st = Object.entries(h.stairs).map(([f, x]) => `${floorName(Number(f))} to ${floorName(Number(f) + 1)} at column ${Math.round((x + 0.5) * 10) / 10}`);
+  if (st.length) out.push(`Stairs: ${st.join('; ')} (cli stair <floor> <col>: flavour only)`);
+  return out;
+}
+
 const BASE: Render = s => {
   const out = byPos(s).map((b, i) => {
     const jobs = jobsLine(s, b), extra = b.rooms.length ? ` · ${b.rooms.filter(r => r.occupant).length}/${b.rooms.length} ${b.name === 'Dormitory' ? 'rooms' : 'cells'}` : '';
     const idle = b.jobs.some(j => j.slots > 0) && !b.jobs.some(j => j.workers.length), key = idle ? '' : keyOf(s, b);
-    const plot = b.pos !== i ? ` (plot ${b.pos + 1})` : ''; // a plot shows only off the list's own order (D-0317, show only)
     const w = tileWaste(s, b.name), waste = w ? ` · ⚠ ${w.short} (b${i + 1}, then tb)` : ''; // D-1154: work past its tiles
-    return `b${i + 1} ${b.name}${plot} ${pips(b.tier)}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''}${jobs ? ' · ' + jobs : ''}${extra}${idle ? ' · IDLE (no worker: makes nothing)' : ''}${key ? ` · ${key}` : ''}${waste}`;
+    return `b${i + 1} ${b.name} ${pips(b.tier)}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''}${jobs ? ' · ' + jobs : ''}${extra}${idle ? ' · IDLE (no worker: makes nothing)' : ''}${key ? ` · ${key}` : ''}${waste}`;
   });
   out.unshift(`${baseBiomeLine(s)} · \`show map\`: this week's quests by region and biome`); // D-1125: the base's biome and its effect
   const idle = idleUnits(s);
   if (idle.length) out.push(`No Job: ${idle.map(id => unitName(s, id)).join(', ')}`);
-  const free = basePlots(s).filter(p => !p.building).map(p => p.plot + 1);
   out.push(inventoryLine(s)); // D-0968, D-0970: the Inventory, or the lock until the Warehouse stands
-  out.push(`Free plots: ${free.join(', ')} (cli move <building> <plot>: show only, a plot changes no number)`);
+  out.push(...holdLines(s));
   // D-1192: the build menu (E-0039 playtest r2: an unaffordable build says what it lacks; D-1103 point 318: what it makes, from what)
   out.push(...buildMenuLines(s));
   const stock = Object.entries(s.stock).filter(([, n]) => n > 0.05).map(([g, n]) => `${g} ${r1(n)}`).join(', ');

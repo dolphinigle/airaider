@@ -15,6 +15,8 @@ import type { BaseState, BuildingState, GameState } from '../types';
 import { activeNodes, activeTier, hasWorkerJob } from './rules';
 import { buildingWp } from './wp';
 import { makeBuilding } from './actions';
+import { newHold } from './hold';
+export { canOpen, cellKey, firstSlotFor, frontier, holdOrder, newHold, openPrice, parseCell, placeWhy, slotOf, span, stairClamp, type Cell } from './hold';
 export type { BoostView } from './actions';
 export type { FedShares } from './week';
 import { dropLessons } from './training';
@@ -22,7 +24,7 @@ import { dropLoans } from '../contracts/read';
 import { joinAccess } from './week';
 
 export { levelText } from './actions';
-export { SPARE_PLOTS, topUpFor, applyBaseCommand, awayCost, baseChoices, basePlots, boostText, boostTotals, boostView, paybackText, dreadStatus, housingFull, buildable, buildGate, buildPrice, buildId, researchId, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, projectDims, relicChoices, researchCost, researchOpen, takeOffPreview, unstaffedNeeds } from './actions';
+export { topUpFor, applyBaseCommand, awayCost, baseChoices, boostText, boostTotals, boostView, paybackText, dreadStatus, housingFull, buildable, buildGate, buildPrice, buildId, floorName, researchId, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, projectDims, relicChoices, researchCost, researchOpen, takeOffPreview, unstaffedNeeds } from './actions';
 export { goodLevel, levelCap } from './week';
 export { SHORTAGE_RULE, healFee, healFeeText, accessLock, accessView, goodAccess, hasAccess, holdNobody, joinAccess, setGoodAccess, type AccessView, isConsumed, noFed, rationItems, liftDims, recountPrestige, graceLine, graceShort, graceView, runHomeWork, consumeNeeds, needsShort, setMorale, unmetMorale, traitPointOf, relicMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeWp } from './week';
 export { autoNodeReady, autoOn, autoPaint, boostMods, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, startTiles, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield, type PlanInput, type PlanWorker } from './tiles';
@@ -51,9 +53,9 @@ export { buyGoods, buyTopUp, buyWhy, familyOpen, onStall, stallCost, stallFamili
 /** D-0307: the starting base: P.start.buildings at tier 1, the start research owned (the Library unlocked, unbuilt). */
 export function newBase(): BaseState {
   const buildings: Record<string, BuildingState> = {};
-  P.start.buildings.forEach((b, i) => { buildings[b] = makeBuilding(b, i); });
+  P.start.buildings.forEach(b => { buildings[b] = makeBuilding(b); });
   return {
-    buildings, research: [...START_RESEARCH],
+    buildings, hold: newHold(P.start.buildings), research: [...START_RESEARCH],
     lessons: [], prestige: { held: 0, entries: [], sources: {}, grace: { left: P.prestige.grace.weeks, week: 0, on: false } }, noAccess: {}, flows: {}, output: {}, wp: {}, made: {}, starved: {},
   };
 }

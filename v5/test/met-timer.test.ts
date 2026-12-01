@@ -48,7 +48,7 @@ describe('D-0605: the timer on a met Stranger', () => {
     for (let i = 1; i < P.roster.metWeeks; i++) nextWeek(s);
     const [r, c] = s.roster.met;
     s.screen = { name: 'unknowns' };
-    s.base.buildings.Prison = makeBuilding('Prison', 20); // D-1063: the pens are the Prison's
+    s.base.buildings.Prison = makeBuilding('Prison'); // D-1063: the pens are the Prison's
     s.base.buildings.Dormitory!.rooms.push({ variant: 3, occupant: null }); // D-1144: 3 rooms at build (the manpower row at Lv 2); the 4th merc's room is bought
     s = step(s, { t: 'hire', unit: r!.id }).state;
     s = step(s, { t: 'keep', unit: c!.id }).state;

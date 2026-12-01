@@ -13,7 +13,7 @@ const best = (star: number): Item => ({ kind: 'raise', form: 'best', star });
 /** A planning game with the Warehouse built; the first merc's skills set to `stars` (its other skills gone). */
 function game(stars: Record<string, number>): { s: GameState; m: Merc } {
   const s = newGame({ seed: 1 });
-  s.base.buildings[P.inventory.building] = makeBuilding(P.inventory.building, 9);
+  s.base.buildings[P.inventory.building] = makeBuilding(P.inventory.building);
   s.screen = { name: 'base' };
   const m = s.roster.mercs[0]!;
   m.skills = Object.fromEntries(Object.entries(stars).map(([k, star]) => [k, { star, level: 5, xp: 7 }])) as Merc['skills'];

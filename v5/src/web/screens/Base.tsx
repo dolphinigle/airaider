@@ -5,12 +5,12 @@
 // slot or the tray takes it; every drop is the Job board's own listed choices (tray/drag.tsx), a refused one shows the engine's
 // reason. The week's warnings and End week sit in the tray's head.
 
-import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
-import type { BuildingState, Choice, Command, GameEvent, GameState } from '../../engine/types';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import type { BuildingState, Choice, GameState } from '../../engine/types';
 import { BUILDINGS, DREADS, JOBS } from '../../engine/data';
 import type { SkillName } from '../../engine/data/content';
 import { GoodIcon, GoodOr } from '../GoodIcon';
-import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, baseBiomeLine, needName, nodeRecipes, recipeText, inventoryLine, inventoryOpen, starCap, awayIds, basePlots, buildMenu, type BuildCard, type BuildSector, buildingKey, buildingTree, namesOf, eventBanner, relicMenuOpen, relicMenuState, skillGlyph } from '../../engine/index';
+import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, baseBiomeLine, needName, nodeRecipes, recipeText, inventoryLine, inventoryOpen, starCap, awayIds, holdOrder, buildMenu, type BuildCard, type BuildSector, buildingKey, buildingTree, namesOf, eventBanner, relicMenuOpen, relicMenuState, skillGlyph } from '../../engine/index';
 import { buildingImg, byId, findChoice, unitById } from '../look';
 import { Badge, Chip, Cost, IconBtn, Modal, PortraitCard, Slot, num, tip, useNarrow, type BadgeSpec } from '../kit';
 import { ChoiceBtn } from '../ui';
@@ -131,7 +131,7 @@ function faceBudget(jobs: readonly { n: number; workers: number }[], multi: bool
   return b;
 }
 
-function Tile({ s, b, cs, send, hit, narrow, plots, plot }: { s: GameState; b: BuildingState; hit?: boolean; narrow: boolean; plots: Plots; plot: number } & Pick<ScreenProps, 'cs' | 'send'>) {
+function Tile({ s, b, cs, send, hit, narrow }: { s: GameState; b: BuildingState; hit?: boolean; narrow: boolean } & Pick<ScreenProps, 'cs' | 'send'>) {
   const away = new Set(awayIds(s)), key = buildingKey(s, b.name);
   const card = findChoice(cs, 'open', c => c.screen === 'building' && c.id === b.name);
   const own = SCREEN_OF[b.name] ? byId(cs, SCREEN_OF[b.name]!) : undefined, door = own ?? card;
@@ -162,10 +162,10 @@ function Tile({ s, b, cs, send, hit, narrow, plots, plot }: { s: GameState; b: B
   const waste = tileWaste(s, b.name); // D-1154: work past its tiles, a badge that opens the building
   const fx = useRaiseFx(b.name, b.tier); // FT-057
   return (
-    <div className={`tile bcell${fx ? ` raise-${fx.phase}` : ''}${hit ? ' evt' : ''}${plots.moving === b.name ? ' moving' : ''}${plots.moving && plots.moving !== b.name ? ' can' : ''}${plots.over === plot && plots.moving !== b.name ? ' over' : ''}`}
-      onClick={e => { if (plots.moving) { e.stopPropagation(); plots.drop(plot); } else if (door) send(door); }} data-building={b.name} data-plot={plot}>
-      <button type="button" className="pic" data-door={own ? own.id : undefined} onPointerDown={plots.grab(b.name)} onContextMenu={e => { e.preventDefault(); plots.pick(b.name); }}
-        {...tip([b.name, 'Drag to another plot to move it (or hold, then tap a plot)', 'show only: a plot changes no number'])}><CellArt name={b.name} tier={b.tier} /></button>
+    <div className={`tile bcell${fx ? ` raise-${fx.phase}` : ''}${hit ? ' evt' : ''}`}
+      onClick={() => { if (door) send(door); }} data-building={b.name}>
+      <button type="button" className="pic" data-door={own ? own.id : undefined}
+        {...tip([b.name])}><CellArt name={b.name} tier={b.tier} /></button>
       {fx && <RaiseOverlay fx={fx} />}
       {(badges.length > 0 || rs || waste) && <span className="bc-badges">
         {waste && <button type="button" className="bc-tile" data-testid="tile-need" onClick={e => { e.stopPropagation(); if (card) send(card); }}
@@ -386,117 +386,11 @@ function PlotCell({ cs, onBuild }: Pick<ScreenProps, 'cs'> & { onBuild: () => vo
   );
 }
 
-/** The map's plot state (D-0317, show only; the designer 2026-11-09 "when you decide to build something you have to pick a
- *  location"): a building picked in the Build palette waits for a plot; a tile dragged (mouse) or held then tapped moves to a plot,
- *  swapping with the one there. Both send the engine's outside-choice place command; a plot changes no number. */
-interface Plots {
-  placing: Choice | null; moving: string | null; over: number | null;
-  /** a building's name picked up to move (hold or right-click on its picture) */
-  pick: (building: string) => void;
-  grab: (building: string) => (e: ReactPointerEvent) => void;
-  /** the plot pressed while placing or moving */
-  drop: (plot: number) => void;
-  build: (c: Choice) => void;
-  /** build the palette's pick straight onto a plot (the palette opened from an empty plot) */
-  buildAt: (c: Choice, plot: number) => void;
-  cancel: () => void;
-}
-
-const plotAt = (x: number, y: number): number | null => {
-  const el = (document.elementFromPoint(x, y) as HTMLElement | null)?.closest<HTMLElement>('[data-plot]');
-  return el ? Number(el.dataset.plot) : null;
-};
-
-function usePlots({ s, act, toast }: Pick<ScreenProps, 's' | 'act' | 'toast'>): Plots & { ghost: ReactNode } {
-  const [placing, setPlacing] = useState<Choice | null>(null);
-  const [moving, setMoving] = useState<{ b: string; drag: boolean } | null>(null);
-  const [over, setOver] = useState<number | null>(null);
-  const ghost = useRef<HTMLDivElement | null>(null), pos = useRef({ x: 0, y: 0 });
-  const live = useRef(s); live.current = s;
-  const cancel = (): void => { setPlacing(null); setMoving(null); setOver(null); };
-  useEffect(() => {
-    if (!placing && !moving) return;
-    const esc = (e: KeyboardEvent): void => { if (e.key === 'Escape') cancel(); };
-    window.addEventListener('keydown', esc);
-    return () => window.removeEventListener('keydown', esc);
-  }, [placing, moving]);
-  const place = (building: string, plot: number): GameEvent[] => {
-    const cmd: Command = { t: 'place', building, plot };
-    return act(cmd)?.events.filter(e => e.t === 'error') ?? [];
-  };
-  const move = (building: string, plot: number): void => {
-    cancel();
-    const b = live.current.base.buildings[building];
-    if (!b) return;
-    const said = place(building, plot);
-    if (said.length) toast(said);
-  };
-  /** build the palette's pick, then put it on the plot (two steps: the listed build choice, then the outside-choice place) */
-  const buildAt = (c: Choice, plot: number): void => {
-    cancel();
-    const r = act(c.cmd);
-    if (!r) return;
-    const built = r.events.find(e => e.t === 'built') as { building: string } | undefined;
-    const said = built ? place(built.building, plot) : [];
-    toast([...r.events, ...said]);
-  };
-  const drop = (plot: number): void => {
-    if (placing) { if (!basePlots(live.current).some(p => p.plot === plot && p.building)) buildAt(placing, plot); return; } // a building stands there: pick another
-    if (moving) move(moving.b, plot);
-  };
-  const grab = (building: string) => (e: ReactPointerEvent): void => {
-    if (e.button !== 0 || e.pointerType !== 'mouse' || placing) return; // touch: hold the picture, then tap a plot
-    const id = e.pointerId, x0 = e.clientX, y0 = e.clientY;
-    let dragging = false;
-    const mv = (ev: PointerEvent): void => {
-      if (ev.pointerId !== id) return;
-      if (!dragging && Math.hypot(ev.clientX - x0, ev.clientY - y0) < 8) return;
-      if (!dragging) { dragging = true; setMoving({ b: building, drag: true }); }
-      pos.current = { x: ev.clientX, y: ev.clientY };
-      if (ghost.current) ghost.current.style.transform = `translate(${ev.clientX}px, ${ev.clientY}px)`;
-      setOver(plotAt(ev.clientX, ev.clientY));
-    };
-    const end = (ev: PointerEvent): void => {
-      if (ev.pointerId !== id) return;
-      window.removeEventListener('pointermove', mv); window.removeEventListener('pointerup', end); window.removeEventListener('pointercancel', end);
-      if (!dragging) return; // a click: the cell opens its screen
-      const swallow = (c: MouseEvent): void => { c.stopPropagation(); c.preventDefault(); };
-      window.addEventListener('click', swallow, { capture: true, once: true }); // the click a drag ends with opens nothing
-      setTimeout(() => window.removeEventListener('click', swallow, { capture: true }), 350);
-      const plot = ev.type === 'pointerup' ? plotAt(ev.clientX, ev.clientY) : null;
-      if (plot != null) move(building, plot); else cancel();
-    };
-    window.addEventListener('pointermove', mv); window.addEventListener('pointerup', end); window.addEventListener('pointercancel', end);
-  };
-  const dragged = moving?.drag ? s.base.buildings[moving.b] : undefined;
-  return {
-    placing, moving: moving?.b ?? null, over, drop, grab, cancel, buildAt,
-    pick: b => { setPlacing(null); setMoving(m => (m?.b === b ? null : { b, drag: false })); },
-    build: c => { setMoving(null); setPlacing(c); },
-    ghost: dragged ? <div className="plotghost" ref={ghost} style={{ transform: `translate(${pos.current.x}px, ${pos.current.y}px)` }} aria-hidden><CellArt name={dragged.name} tier={dragged.tier} /></div> : null,
-  };
-}
-
-/** An empty plot: lit while a building waits for one (the palette's pick or a tile picked up); pressed alone it opens the palette there. */
-function EmptyPlot({ plot, plots, onBuild }: { plot: number; plots: Plots; onBuild: (plot: number) => void }) {
-  const lit = !!plots.placing || !!plots.moving;
-  return (
-    <button type="button" className={`tile bcell bempty${lit ? ' can' : ''}${lit && plots.over === plot ? ' over' : ''}`} data-plot={plot} data-testid="empty-plot"
-      {...tip(plots.placing ? [`Build ${(plots.placing.cmd as { building?: string }).building ?? ''} here`] : plots.moving ? [`Move ${plots.moving} here`] : ['Empty plot', 'Build here'])}
-      onClick={e => { e.stopPropagation(); if (lit) plots.drop(plot); else onBuild(plot); }}>
-      {lit && <span className="bp-ic" aria-hidden="true">⬇</span>}
-    </button>
-  );
-}
-
-export function BaseGrid({ s, cs, send, act, toast }: ScreenProps) {
+export function BaseGrid({ s, cs, send }: ScreenProps) {
   const [building, setBuilding] = useState(false);
-  const [at, setAt] = useState<number | null>(null); // the empty plot the palette was opened from
   const narrow = useNarrow();
-  const plots = usePlots({ s, act, toast });
-  const map = basePlots(s);
   const hitBuildings = new Set(eventBanner(s).map(b => b.target.building)); // D-0406: the banner's building is outlined
-  const list = map.flatMap(p => (p.building ? [s.base.buildings[p.building]!] : []));
+  const list = holdOrder(s).map(n => s.base.buildings[n]!); // D-1200: in the hold's order (the hold screen itself replaces this grid)
   const doors = DOORS.flatMap(([id, label, icon]) => { const c = byId(cs, id); return c ? [{ id, label, icon, c }] : []; });
   // what this screen shows: the doors, the cells' own screens and cards, the + plot's build menu and its doors; the rest of the list goes to Rest
   const shown = new Set(['end', 'board', ...doors.map(d => d.id), ...list.flatMap(b => [SCREEN_OF[b.name] ?? '']), ...cs.filter(c => c.cmd.t === 'open' && (c.cmd.screen === 'building' || c.cmd.screen === 'research')).map(c => c.id)]); // D-1192: the build menu holds the upgrade screens' doors
@@ -514,21 +408,13 @@ export function BaseGrid({ s, cs, send, act, toast }: ScreenProps) {
         <div className="bmain">
           {!inventoryOpen(s) && (s.inv?.stacks ?? []).some(x => x.n > 0) && <p className="binvlock" data-testid="inventory-lock-line">🎒 {inventoryLine(s)}</p>}
           <div className="bmap" data-testid="map">
-            {map.map(p => {
-              const b = p.building ? s.base.buildings[p.building] : undefined;
-              return b ? <Tile key={b.name} s={s} b={b} cs={cs} send={send} hit={hitBuildings.has(b.name)} narrow={narrow} plots={plots} plot={p.plot} />
-                : <EmptyPlot key={`p${p.plot}`} plot={p.plot} plots={plots} onBuild={x => { setAt(x); setBuilding(true); }} />;
-            })}
-            <PlotCell cs={cs} onBuild={() => { setAt(null); setBuilding(true); }} />
+            {list.map(b => <Tile key={b.name} s={s} b={b} cs={cs} send={send} hit={hitBuildings.has(b.name)} narrow={narrow} />)}
+            <PlotCell cs={cs} onBuild={() => setBuilding(true)} />
           </div>
           <Rest cs={cs} send={send} handled={['build', 'buyAndUpgrade', 'endWeek']} skip={[...shown]} />
         </div>
       </div>
-      {(plots.placing || plots.moving) && <div className="bplace" data-testid="placing" role="status">
-        <span>{plots.placing ? `🔨 ${(plots.placing.cmd as { building?: string }).building ?? ''}: pick a plot` : `✥ ${plots.moving}: pick a plot`}</span>
-        <button type="button" className="btn sm" onClick={plots.cancel}>Cancel</button></div>}
-      <BuildMenu s={s} cs={cs} send={send} open={building} onClose={() => setBuilding(false)} onPick={c => (at != null ? plots.buildAt(c, at) : plots.build(c))} />
-      {plots.ghost}
+      <BuildMenu s={s} cs={cs} send={send} open={building} onClose={() => setBuilding(false)} onPick={send} />
     </section>
   );
 }

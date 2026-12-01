@@ -12,8 +12,8 @@ import { captivePrice, newMerc, newTicket, thingPrice, ticketUnit, PENS } from '
 
 function withEvent(kind: 'trade' | 'intelligence', seed = 5): GameState {
   const s = newGame({ seed });
-  s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20);
-  s.base.buildings[OFFICE] = makeBuilding(OFFICE, 21);
+  s.base.buildings[EMBASSY] = makeBuilding(EMBASSY);
+  s.base.buildings[OFFICE] = makeBuilding(OFFICE);
   s.factions = { lanes: {}, blueprints: [], searches: [] };
   for (const id of ['woods', 'horde']) s.stock[favourKey(id)] = 12;
   s.week = 10;
@@ -43,7 +43,7 @@ describe('D-1137: a relation event deals one-off relic requests and captive sale
   });
   it('an intelligence event deals captive sales while a captive sits in the pens (at any office tier), and the sale pays the captive\'s worth plus the pull', () => {
     const s = withEvent('intelligence');
-    s.base.buildings[PENS] = makeBuilding(PENS, 22);
+    s.base.buildings[PENS] = makeBuilding(PENS);
     s.base.buildings[OFFICE]!.tier = 1; // a Supply-only office: the event's captive sale still comes (its own kind)
     const c = newMerc(s, { captive: true });
     s.roster.pens.push(c);

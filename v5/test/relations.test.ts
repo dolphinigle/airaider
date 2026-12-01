@@ -321,18 +321,21 @@ describe('D-1123 a seeded game: the week step', () => {
     // D-1103 points 766-772 (the relic re-paper, the Training Pit and the Broker's Hall at T1 and the paper's purchases after them): seed 9's company moves from week 8; D-1186: the engine's names
     // D-1192 (a building's research and its build are one purchase): the auto-player opens its buildings with their gold in hand, so seed 9's
     // buys and company move from week 2: Bruzga Dreadsmasher joins the ties, Asuro Bansag and Bruzga fall in love at week 30
+    // D-1200 (the hold: a building goes only into an open slot, opened for gold): the auto-player pays its slots from week 2, so seed 9's buys
+    // and company move: Sylvar Glimmerbower joins the ties, a friendship drifts apart at week 16, no romance by week 30 (nothing posted then)
     expect(ties).toEqual([
-      "6 Asuro Bansag and Bruzga Dreadsmasher became friends (a good time at the base).",
-      "12 Savka Roslaniec and Shurka Tarclub became friends (a good time at the base).",
-      "14 Asuro Bansag and Bruzga Dreadsmasher became good friends (a good time at the base).",
-      "21 Asuro Bansag and Shurka Tarclub became friends (a good time at the base).",
-      "30 Bruzga Dreadsmasher and Asuro Bansag fell in love.",
+      "8 Shurka Tarclub and Sylvar Glimmerbower became friends (a good time at the base).",
+      "9 Savka Roslaniec and Asuro Bansag became friends (a good time at the base).",
+      "16 Shurka Tarclub and Sylvar Glimmerbower drifted apart.",
+      "19 Savka Roslaniec and Shurka Tarclub became friends (a good time at the base).",
+      "21 Shurka Tarclub and Sylvar Glimmerbower became friends (a good time at the base).",
+      "22 Savka Roslaniec and Asuro Bansag became good friends (a good time on the quest \"Clear the broken laboratory\").",
+      "25 Asuro Bansag and Sylvar Glimmerbower became friends (a good time at the base).",
     ]);
-    expect(s.report!.company ?? []).toEqual(['★★★ Bruzga Dreadsmasher and Asuro Bansag fell in love.']);
+    expect(s.report!.company ?? []).toEqual([]);
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "friend of Shurka Tarclub \u00b7 13 \u00b7 -1 \u00b7 bad at the base (week 26)", // D-1192: seed 9's m1
-      "just met Leofweald Shelley \u00b7 -12 \u00b7 -4 \u00b7 bad at the base (week 30)",
-      "on good terms with Asuro Bansag \u00b7 6 \u00b7 1 \u00b7 good on the quest \"Escort through the city of gears\" (week 27)",
+      "good friend of Asuro Bansag \u00b7 46 \u00b7 1 \u00b7 bad on the quest \"Hunt in the deep mine\" (week 29)", // D-1200: seed 9's m1
+      "friend of Shurka Tarclub \u00b7 13 \u00b7 -1 \u00b7 good at the base (week 26)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

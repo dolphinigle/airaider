@@ -196,7 +196,7 @@ describe('the value budget (quests.md "The value budget")', () => {
 describe('the War Room (quests.md "The War Room")', () => {
   const t2 = (s: GameState): GameState => { const x = clone(s); x.base.buildings['War Room']!.tier = 2; return x; };
   /** D-0428: captive Unknowns are dealt only once the pens (the Prison, D-1063) stand. */
-  const pens = (s: GameState): GameState => { s.base.buildings.Prison = makeBuilding('Prison', 20); return s; };
+  const pens = (s: GameState): GameState => { s.base.buildings.Prison = makeBuilding('Prison'); return s; };
 
   it('7. targeting set this week changes only next week\'s board, whose quests lean their loot to the ticked kind (D-1099 point 6)', () => {
     let s = t2(newGame({ seed: 11 }));
@@ -421,7 +421,7 @@ describe('a run (quests.md "A run")', () => {
 describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
   it('22. a staffed Inn yields one recruit Stranger at week\'s end, an unstaffed one none, whatever the output', () => {
     const s = newGame({ seed: 31 });
-    s.base.buildings.Inn = makeBuilding('Inn', 3);
+    s.base.buildings.Inn = makeBuilding('Inn');
     for (const [out, n] of [[0, 0], [1, 1], [2.5, 1]] as const) {
       const x = clone(s);
       x.base.output.Inn = out;
@@ -471,7 +471,7 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
   it('17. only a Patient (2 slots at most) loses injuries, the worst first (D-1112); an injured merc at another Job keeps them', () => {
     const s = newGame({ seed: 36 });
     s.gold = 5000; // D-1112: fees by star
-    s.base.buildings.Infirmary = bedsInfirmary(9);
+    s.base.buildings.Infirmary = bedsInfirmary();
     expect(JOBS.Infirmary![1]).toMatchObject({ kind: 'patient', max: 2 });
     expect(JSON.stringify(treeOf('Infirmary')).match(/slot1"/g)).toHaveLength(1); // 1 slot + one copy node
     const [, pat, other] = s.roster.mercs; // no Doctor: a Patient heals a share of an injury a week alone (Open details)

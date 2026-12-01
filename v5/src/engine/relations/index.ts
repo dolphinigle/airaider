@@ -21,6 +21,7 @@ import { postEvent } from '../events/post';
 import { starTier } from '../inventory';
 import { giveMoodlet, dropMoodlet, pruneMoodlets } from './moodlets';
 import { familyOf, genderOf, joinKin, kinName, kinOffset, kinTie, kinWord, raceOf, rel } from './kin';
+import { holdOrder } from '../base/hold';
 
 export * from './moodlets';
 export { KIN_WORD, familyOf, joinKin, kinName, kinOffset, kinTie, kinWord, newRelations, type KinTie } from './kin';
@@ -327,7 +328,7 @@ export function pairWeight(s: GameState, a: Merc, b: Merc, ta = tiesOf(s, a.id))
 /** Each building's mercs at work this week (in any of its Jobs, not away or taught), in the plots' order. */
 export function buildingCrews(s: GameState, gone: string[] = []): [string, Merc[]][] {
   const out: [string, Merc[]][] = [];
-  for (const b of Object.values(s.base.buildings).sort((x, y) => x.pos - y.pos)) {
+  for (const b of holdOrder(s).map(n => s.base.buildings[n]!)) {
     const ids = [...new Set(b.jobs.flatMap(j => j.workers))].filter(id => !gone.includes(id));
     const crew = s.roster.mercs.filter(m => ids.includes(m.id));
     if (crew.length > 1) out.push([b.name, crew]);

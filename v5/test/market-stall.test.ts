@@ -11,7 +11,7 @@ import {
 
 const market = (seed = 3): GameState => {
   const s = newGame({ seed });
-  s.base.buildings.Market = makeBuilding('Market', 30);
+  s.base.buildings.Market = makeBuilding('Market');
   s.phase = 'plan'; s.screen = { name: 'market' }; s.gold = 1e5;
   return s;
 };

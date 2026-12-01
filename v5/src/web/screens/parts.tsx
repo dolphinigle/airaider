@@ -6,7 +6,7 @@ import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, Command, GameState, Lean, Merc, Quality, Quest, Relic, StepResult } from '../../engine/types';
 import { TypeIcon } from '../TypeIcon';
 import { typeLabel } from '../../engine/data';
-import { P, choices, modChips, ATTR_GLYPH, canHoldRelic, heldRelicLine, holderOf, relicFor, relicMenuOpen, relicOf, traitGlyph, traitWants, placeBuys, placeBuyName, type GoodLine, type LevelGate } from '../../engine/index';
+import { P, choices, holdOrder, modChips, ATTR_GLYPH, canHoldRelic, heldRelicLine, holderOf, relicFor, relicMenuOpen, relicOf, traitGlyph, traitWants, placeBuys, placeBuyName, type GoodLine, type LevelGate } from '../../engine/index';
 import { QualityStar, StarRow, ValueChip, starNum, tipProps } from '../icons';
 import { MOD_ICON, TYPE_ICON, buildingImg, findChoice, goodIcon, hireWarning, r1 } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -66,7 +66,7 @@ export function TopUpBtn({ c, send, verb = 'upgrade', kind = 'small' }: { c: Cho
   );
 }
 
-export const byPos = (s: GameState): BuildingState[] => Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos);
+export const byPos = (s: GameState): BuildingState[] => holdOrder(s).map(n => s.base.buildings[n]!);
 
 /**
  * The designer, 2026-11-20 ("buy a room directly from dormitory, instead of in research"; "same with job slots"): the building's place

@@ -30,7 +30,7 @@ const on = (s: GameState, name: 'base' | 'market' | 'unknowns' | 'research' | 'b
 /** A new game whose first two mercs work the Farm and the Work Yard. */
 function staffed(seed = 7): GameState {
   const s = newGame({ seed }), [a, b] = s.roster.mercs;
-  s.base.buildings.Farm = makeBuilding('Farm', 3); // the Farm needs Library research (D-0352), so a new game does not start with it
+  s.base.buildings.Farm = makeBuilding('Farm'); // the Farm needs Library research (D-0352), so a new game does not start with it
   s.base.buildings.Farm.jobs[0]!.workers = [a!.id];
   s.base.buildings['Work Yard']!.jobs[0]!.workers = [b!.id];
   return s;
@@ -132,8 +132,8 @@ describe('loop.md checklist: the week', () => {
     for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s0.stock[g] = 1e4;
     applyBaseCommand(s0, { t: 'build', building: 'Library' }, ev);
     s0.base.prestige.held = 1000;
-    s0.base.buildings.Farm = makeBuilding('Farm', 8); // D-0352: the Farm needs research, so the opening has no Farm and the rich-buyer case builds it
-    s0.base.buildings.Market = makeBuilding('Market', 10);
+    s0.base.buildings.Farm = makeBuilding('Farm'); // D-0352: the Farm needs research, so the opening has no Farm and the rich-buyer case builds it
+    s0.base.buildings.Market = makeBuilding('Market');
     newRelic(s0, 1, 10, 'x'); // a relic to sell
     s0.base.research.push('Garden');
     expect(ev.filter(e => e.t === 'error')).toEqual([]);

@@ -12,10 +12,11 @@ import type { GameEvent, GameState } from '../src/engine/types';
 import { renderScreen, textChoices } from '../src/cli/screen';
 import { chipsText } from '../src/cli/screens/research';
 import { Research } from '../src/web/screens/Research';
+import { roomyHold } from './unlock-helpers';
 
 /** Planning on the Base screen with the Library built, gold and building goods to spare, and Prestige held. */
 function libraryOnly(held = 200): GameState {
-  const s = newGame({ seed: 2 });
+  const s = roomyHold(newGame({ seed: 2 }));
   s.phase = 'plan';
   s.gold = 5000;
   for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 200;

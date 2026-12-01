@@ -8,6 +8,7 @@ import { applyBaseCommand, buildingWp, treeOf, figText, trainerOutput, workerWp,
 import { P } from '../src/engine/params';
 import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
 import { renderScreen, textChoices } from '../src/cli/screen';
+import { roomyHold } from './unlock-helpers';
 
 function run(s: GameState, cmd: BaseCommand): void {
   const ev: GameEvent[] = [];
@@ -15,7 +16,7 @@ function run(s: GameState, cmd: BaseCommand): void {
   expect(ev.filter(e => e.t === 'error')).toEqual([]);
 }
 function rich(): GameState {
-  const s = newGame({ seed: 2 });
+  const s = roomyHold(newGame({ seed: 2 }));
   s.phase = 'plan';
   s.gold = 1e6;
   for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e3; // D-1103 points 619, 622: hides for the Halls T2 step
@@ -89,7 +90,7 @@ describe('the trainer output is workerWp (review fix 2)', () => {
   it('trainerOutput is the one per-worker figure, whatever the building\'s parts', () => {
     const s = rich();
     s.gold = 1e6;
-    s.base.buildings[TRAINING] = makeBuilding(TRAINING, 9);
+    s.base.buildings[TRAINING] = makeBuilding(TRAINING);
     const c = assigns(s, TRAINING)[0];
     if (c) run(s, c.cmd as BaseCommand);
     const m = s.roster.mercs.find(x => s.base.buildings[TRAINING]!.jobs[0]!.workers.includes(x.id))!;

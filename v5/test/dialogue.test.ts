@@ -368,7 +368,7 @@ describe('D-0625, D-0626: a merc\'s lines for a job, a quest and a gift', () => 
   });
   it('D-0784: put in a Patient bed, a merc says its thanks (the given-an-item line), not the job line', () => {
     const s = newGame({ seed: 9 }), m = s.roster.mercs[0]!;
-    s.base.buildings.Infirmary = bedsInfirmary(11);
+    s.base.buildings.Infirmary = bedsInfirmary();
     m.injuries = [{ kind: 'chest' as const, star: 1, name: 'Fever', attr: 'CON' as const, week: 1 }];
     s.phase = 'plan'; s.screen = { name: 'jobs' };
     const r = step(s, { t: 'assign', unit: m.id, building: 'Infirmary', job: 1 });

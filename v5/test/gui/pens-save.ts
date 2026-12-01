@@ -11,15 +11,15 @@ import type { CaptiveRequest, Merc } from '../../src/engine/types';
 const s = newGame({ seed: 11 });
 s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 14; s.gold = 400;
 const [trainer] = s.roster.mercs as [Merc];
-s.base.buildings[YARD] = makeBuilding(YARD, 9);
-s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
-s.base.buildings[PIT] = makeBuilding(PIT, 9);
+s.base.buildings[YARD] = makeBuilding(YARD);
+s.base.buildings.Prison ??= makeBuilding('Prison'); // D-1063: the pens are the Prison's
+s.base.buildings[PIT] = makeBuilding(PIT);
 trainer.skills.Intimidation = { star: 3, level: 4, xp: 0 };
 trainer.level = 6; trainer.morale = 60; trainer.moraleLevel = 6;
 s.base.buildings[PIT]!.jobs[0]!.workers = [trainer.id];
 s.base.output[PIT] = 2;
-if (!s.base.buildings['Prison']) s.base.buildings['Prison'] = makeBuilding('Prison', 9);
-s.base.buildings[BROKER] = makeBuilding(BROKER, 9);
+if (!s.base.buildings['Prison']) s.base.buildings['Prison'] = makeBuilding('Prison');
+s.base.buildings[BROKER] = makeBuilding(BROKER);
 for (const [star, level] of [[1, 3], [2, 4], [3, 6]] as const) s.roster.pens.push(newMerc(s, { captive: true, leans: (star > 1 ? [{ group: 'Skill' as const, name: 'Smithing', star, strength: 'guaranteed' as const }] : []), dropLevel: level }));
 // as if trained at the Pit already: a skill above BASE 1 (and the Obedience that lets it), so a request on it can be filled now
 const [, two, three] = s.roster.pens as [Merc, Merc, Merc];

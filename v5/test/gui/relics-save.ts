@@ -10,7 +10,7 @@ import { reliquaryTicket } from '../../src/engine/roster';
 
 const s = newGame({ seed: 11 });
 s.phase = 'plan'; s.screen = { name: 'building', id: RELIQUARY, from: 'base' }; s.week = 20; s.gold = 400;
-s.base.buildings[RELIQUARY] = makeBuilding(RELIQUARY, 4);
+s.base.buildings[RELIQUARY] = makeBuilding(RELIQUARY);
 const rq = s.base.buildings[RELIQUARY]!; rq.tier = 2; rq.nodes.t2 = 1;
 const types = ['Metalwork', 'Furniture', 'Clothing', 'Baubles', 'Literature', 'Artwork'] as const;
 for (let i = 0; i < 9; i++) (newRelic(s, 1 + (i % 4) + (i % 3 === 2 ? 0.5 : 0), 100 + 50 * i, `Relic ${i}`, [], [types[i % 6]!]));

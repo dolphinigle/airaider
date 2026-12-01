@@ -18,7 +18,7 @@ function game(seed = 3): GameState {
   return s;
 }
 function prison(s: GameState, cells = 12): void {
-  const b = (s.base.buildings.Prison ??= makeBuilding('Prison', 20));
+  const b = (s.base.buildings.Prison ??= makeBuilding('Prison'));
   while (b.rooms.length < cells) b.rooms.push({ variant: 0, occupant: null });
 }
 function thralls(s: GameState, n: number, level = 1): Merc[] {
@@ -29,7 +29,7 @@ function thralls(s: GameState, n: number, level = 1): Merc[] {
 }
 /** A merc with Intimidation as the Torture Chamber's one Thrall master. */
 function master(s: GameState, level = 4): Merc {
-  const b = (s.base.buildings[TORTURE] ??= makeBuilding(TORTURE, 21));
+  const b = (s.base.buildings[TORTURE] ??= makeBuilding(TORTURE));
   const m = s.roster.mercs[0]!;
   m.skills.Intimidation = { star: 3, level, xp: 0 };
   b.jobs[0]!.workers = [m.id];
@@ -40,9 +40,9 @@ describe('D-1063: the buildings', () => {
   it('the Prison is housing (cells) and holds the pens; the Captive Yard alone holds none', () => {
     const s = game();
     expect(pensOpen(s)).toBe(false);
-    s.base.buildings['Captive Yard'] = makeBuilding('Captive Yard', 20);
+    s.base.buildings['Captive Yard'] = makeBuilding('Captive Yard');
     expect(penCap(s)).toBe(0);
-    s.base.buildings.Prison = makeBuilding('Prison', 21);
+    s.base.buildings.Prison = makeBuilding('Prison');
     expect(pensOpen(s)).toBe(true);
     expect(penCap(s)).toBe(P.captives.pens);
     expect(s.base.buildings.Prison.rooms.length).toBe(P.base.cells[0]);
@@ -155,7 +155,7 @@ describe('D-1063, D-1064: three thrall needs from goods only', () => {
   it('no master\'s service: a thrall\'s need is its goods\' points alone', () => {
     const s = game(), [t] = thralls(s, 1, 3);
     master(s);
-    s.base.buildings['Thrall Mess'] = makeBuilding('Thrall Mess', 22);
+    s.base.buildings['Thrall Mess'] = makeBuilding('Thrall Mess');
     s.stock.vegetables = 100; s.stock.water = 100;
     const ev: GameEvent[] = [];
     runHomeWork(s, [], ev);
@@ -174,7 +174,7 @@ describe('D-1063, D-1064: three thrall needs from goods only', () => {
 describe('D-1063, D-1179: a thrall\'s relic mirrors a merc\'s, Terror for Morale', () => {
   it('its star x cellRelicPerPoint x Value\'s bonus, once it works (the Reliquary at tier 2)', () => {
     const s = game(), [t] = thralls(s, 1);
-    s.base.buildings.Reliquary = makeBuilding('Reliquary', 40);
+    s.base.buildings.Reliquary = makeBuilding('Reliquary');
     s.base.buildings.Reliquary.tier = 2; s.base.buildings.Reliquary.nodes.t2 = 1;
     const r: Relic = { id: 'r1', name: 'Old Chain', type: t!.relicType, star: 2, value: 0, qualities: [], holder: t!.id, given: 0, text: '' };
     s.roster.relics.push(r);

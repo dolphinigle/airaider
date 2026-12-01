@@ -14,10 +14,10 @@ mkdirSync(dir, { recursive: true });
 const make = (week: number): GameState => {
   const s = newGame({ seed: 7 });
   s.phase = 'plan'; s.screen = { name: 'base' }; s.week = week; s.gold = 300;
-  s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
+  s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall');
   const cook = s.roster.mercs.find(m => m.skills.Cooking) ?? s.roster.mercs[0]!;
   s.base.buildings['Mess Hall'].jobs[0]!.workers = [cook.id];
-  s.base.buildings.Farm = makeBuilding('Farm', 5);
+  s.base.buildings.Farm = makeBuilding('Farm');
   s.events.active = [];
   return s;
 };
@@ -28,7 +28,7 @@ a!.hunger = 2; b!.hunger = 1;
 writeFileSync(join(dir, 'food-forecast.json'), JSON.stringify(f));
 const w = make(10);
 w.stock = { wood: 6, vegetables: 4 };
-w.base.buildings.Market = makeBuilding('Market', 6);
+w.base.buildings.Market = makeBuilding('Market');
 writeFileSync(join(dir, 'food-winter.json'), JSON.stringify(w));
 const g = newGame({ seed: 7 }); // D-0451: week 6, no Medicine good in stock, a merc carrying a wound: End week says the wounded stay wounded
 g.phase = 'plan'; g.screen = { name: 'base' }; g.week = 6; g.events.active = [];

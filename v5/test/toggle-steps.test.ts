@@ -9,6 +9,7 @@ import { BUILDINGS } from '../src/engine/data';
 import { clone } from '../src/engine/util';
 import { autoPick } from '../src/cli/policy';
 import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
+import { roomyHold } from './unlock-helpers';
 
 function run(s: GameState, cmd: BaseCommand): GameEvent[] {
   const ev: GameEvent[] = [];
@@ -19,7 +20,7 @@ function run(s: GameState, cmd: BaseCommand): GameEvent[] {
 const refused = (s: GameState, cmd: BaseCommand): boolean => { const ev: GameEvent[] = []; applyBaseCommand(clone(s), cmd, ev); return ev.some(e => e.t === 'error'); };
 /** A new game in planning with plenty to pay with, the Library and a staffed Farm. */
 function rich(seed = 1): GameState {
-  const s = newGame({ seed });
+  const s = roomyHold(newGame({ seed }));
   s.gold = 1e7; s.phase = 'plan';
   for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e4; // D-1103 points 619, 622: hides for the Halls T2 step
   run(s, { t: 'build', building: 'Library' });

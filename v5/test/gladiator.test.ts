@@ -21,7 +21,7 @@ describe('D-0866: the Gladiator works at Melee', () => {
   it('reads Melee; any thrall may take it, never a merc; Melee raises the work, none works at the floor (W 1)', () => {
     const s = newGame({ seed: 4 });
     s.phase = 'plan';
-    s.base.buildings.Colosseum = makeBuilding('Colosseum', 12);
+    s.base.buildings.Colosseum = makeBuilding('Colosseum');
     const j = JOBS.Colosseum!.find(x => x.name === 'Gladiator')!;
     expect(j).toMatchObject({ skill: 'Melee', who: 'thrall', kind: 'worker' });
     const none = thrall(s, null), good = thrall(s, 8);

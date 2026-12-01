@@ -20,7 +20,7 @@ import {
 /** A game with the Embassy built (factions open). */
 function withEmbassy(seed = 5): GameState {
   const s = newGame({ seed });
-  s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20);
+  s.base.buildings[EMBASSY] = makeBuilding(EMBASSY);
   return s;
 }
 /** One faction week with `add` favour made first (the Embassy's work, as the week's home work adds it). */
@@ -169,7 +169,7 @@ describe('saved rewards and leftover fill (point 382)', () => {
 describe('blueprints (points 368, 385, 399, 409)', () => {
   it('the race blueprint makes the race search a free upgrade; bought, the Inn\'s Kin notice can tick that race', () => {
     let s = withEmbassy(41);
-    s.base.buildings.Inn = makeBuilding('Inn', 3);
+    s.base.buildings.Inn = makeBuilding('Inn');
     Object.assign(s.base.buildings.Inn.nodes, { t2: 1, [KIN_NODE]: 1 }); // a tier-2 node runs under its tier step
     s.screen = { name: 'building', id: 'Inn' };
     const raceTicks = (x: GameState): string[] => choices(x).filter(c => c.cmd.t === 'kinTick' && c.cmd.axis === 'race').map(c => (c.cmd as { value: string }).value);
@@ -183,7 +183,7 @@ describe('blueprints (points 368, 385, 399, 409)', () => {
     expect(step(s, { t: 'kinTick', building: 'Inn', axis: 'race', value: 'elf', on: true }).events.some(e => e.t === 'error')).toBe(false);
   });
   it('the T5 upgrade: blocked without its blueprint; bought, +10% Effectiveness flat', () => {
-    const s = withEmbassy(5), b = makeBuilding('Library', 21);
+    const s = withEmbassy(5), b = makeBuilding('Library');
     s.base.buildings.Library = b;
     Object.assign(b.nodes, { t2: 1, t3: 1, t4: 1 }); b.tier = 4;
     const n = treeOf('Library').find(x => x.id === T5_NODE)!;
@@ -237,7 +237,7 @@ describe('a merc\'s origin (point 425) and the Market without a Trader (point 35
   // D-1138 (FT-049) replaces "its tier + 1 is the top tier of its goods": building it opens T1 Food and Drink and T1 Materials, upgrades the rest
   it('the Market has no Job and no toggles; built, it sells the T1 goods of Food and Drink and of Materials', () => {
     const s = newGame({ seed: 9 });
-    s.base.buildings.Market = makeBuilding('Market', 9);
+    s.base.buildings.Market = makeBuilding('Market');
     expect(s.base.buildings.Market.jobs).toEqual([]);
     expect(treeOf('Market').some(n => n.kind === 'toggle')).toBe(false);
     const gs = stallGoods(s);

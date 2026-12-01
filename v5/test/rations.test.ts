@@ -23,7 +23,7 @@ function by(s: GameState, id: string): GameState {
 /** Skip the quest, end the week, read the report, on to the next board (no events, so nothing is met free). */
 const weekOn = (s: GameState): GameState => { s.events.active = []; let x = by(s, 'skip'); x = by(x, 'end'); return by(x, 'next'); };
 const staffedMessHall = (s: GameState): void => {
-  s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
+  s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall');
   s.base.buildings['Mess Hall'].jobs[0]!.workers = [s.roster.mercs[0]!.id];
 };
 
@@ -106,7 +106,7 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     expect(s.roster.mercs.every(m => m.needs.Food == null)).toBe(true); // no building: a ration only
     consumeNeeds(s, []);
     expect(s.roster.mercs.every(m => m.needs.Food == null)).toBe(true);
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall');
     s.base.output = {};
     s.stock.vegetables = 10; // a stock for the next weeks (the opening holds about a week's draw, R24)
     const veg = s.stock.vegetables!;
@@ -148,7 +148,7 @@ describe('D-0450: the floor', () => {
     applyBaseCommand(raw, { t: 'access', unit: m.id, good: 'vegetables', on: false }, ev);
     expect(ev.some(e => e.t === 'error' && /last Food good/.test(e.text))).toBe(true);
     // a Mess Hall at tier 2 serving Meat too (D-1136: the page's Food T2; was mushrooms): vegetables may go, then Meat is the last
-    const b = makeBuilding('Mess Hall', 4), t2 = treeOf('Mess Hall').find(n => n.kind === 'tier' && n.tier === 2)!;
+    const b = makeBuilding('Mess Hall'), t2 = treeOf('Mess Hall').find(n => n.kind === 'tier' && n.tier === 2)!;
     const meat = needItems('Food').find(i => i.label === 'Meat')!.node!;
     b.nodes[t2.id] = 1; b.nodes[meat] = 1; b.tier = 2;
     s.base.buildings['Mess Hall'] = b;
@@ -192,7 +192,7 @@ describe('D-0450: the floor', () => {
   it('after a building toggle, every listed access choice changes the good (D-0877: no good serves two needs)', () => {
     let s: GameState = { ...newGame({ seed: 5 }), screen: { name: 'needs', id: 'Drink', from: 'base' } };
     const m = s.roster.mercs[1]!;
-    const b = makeBuilding('Tavern', 4), t2 = treeOf('Tavern').find(n => n.kind === 'tier' && n.tier === 2)!;
+    const b = makeBuilding('Tavern'), t2 = treeOf('Tavern').find(n => n.kind === 'tier' && n.tier === 2)!;
     b.nodes[t2.id] = 1; b.nodes[needItems('Drink').find(i => i.label === 'Milk')!.node!] = 1; b.tier = 2;
     s.base.buildings.Tavern = b;
     s = step(s, { t: 'access', unit: m.id, good: 'water', on: false }).state; // Milk on: water may go
@@ -330,7 +330,7 @@ describe('D-1103 points 758-759: unmet needs and the banner rows', () => {
     delete s.base.buildings.Laundry;
     expect(unmetShown(s, 'Clothing')).toBe(false);
     expect(unmetByNeed(s).Clothing).toBeUndefined();
-    s.base.buildings.Laundry = makeBuilding('Laundry', 40);
+    s.base.buildings.Laundry = makeBuilding('Laundry');
     expect(unmetByNeed(s).Clothing).toHaveLength(s.roster.mercs.length);
     const rows = (x: GameState) => rationView({ ...x, screen: { name: 'base' } }, null).map(r => r.need);
     delete s.base.buildings.Dormitory; delete s.base.buildings['Common Room'];

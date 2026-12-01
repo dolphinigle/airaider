@@ -9,7 +9,7 @@ function fixture(buildings = ['Work Yard', 'Workshop', 'Library']): GameState {
   s.stock = { wood: 10, vegetables: 10 };
   s.base.prestige.rungs = 3; s.base.prestige.boxes = 1; // E-0383: the first rungs and box rung paid already (the Library's week would reach them, and a rung's reward is not a home result)
   buildings.forEach((name, i) => {
-    const b = s.base.buildings[name] ??= makeBuilding(name, i + 3), m = s.roster.mercs[i]!;
+    const b = s.base.buildings[name] ??= makeBuilding(name), m = s.roster.mercs[i]!;
     const skill = JOBS[name]![0]!.skill;
     m.skills[skill as keyof typeof m.skills] = { star: 3, level: 3, xp: 0 };
     m.moraleLevel = 20;
@@ -64,7 +64,7 @@ describe('expected weekly home results (D-0350)', () => {
     const s = newGame({ seed: 1 });
     delete s.base.prestige.sourceDetails;
     expect(prestigeBreakdown(s).sources.find(x => x.name === 'Buildings standing')!.details.every(d => d.now === 3)).toBe(true);
-    s.base.buildings.Library = makeBuilding('Library', 3);
+    s.base.buildings.Library = makeBuilding('Library');
     const before = JSON.stringify(s);
     const old = prestigeBreakdown(s).sources.find(x => x.name === 'Buildings standing')!;
     expect(old.now).toBe(9);

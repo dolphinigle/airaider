@@ -127,7 +127,7 @@ describe('D-1127 threats: the debt collectors (points 481, 486-488)', () => {
     let cards = 0, weird = 0, weeks = 0;
     for (let seed = 1; seed <= 4; seed++) {
       const s = newGame({ seed });
-      s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20);
+      s.base.buildings[EMBASSY] = makeBuilding(EMBASSY);
       s.stock[favourKey('horde')] = -12; // in debt; the other factions at 0 (no debt: nothing)
       for (let w = 10; w < 100; w++) {
         s.week = w; s.quest.board = makeBoard(s, null);
@@ -145,7 +145,7 @@ describe('D-1127 threats: the debt collectors (points 481, 486-488)', () => {
     }
     expect([weeks, cards, weird]).toEqual(DEBT_COUNTS); // about 1 in 18 of the weeks with no card up; about half with the weird mod
     const s = newGame({ seed: 2 });
-    s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20);
+    s.base.buildings[EMBASSY] = makeBuilding(EMBASSY);
     s.stock[favourKey('horde')] = -9.5; // a little debt is tolerated (point 488): no roll above −10
     let n = 0, raids = 0;
     for (let w = 10; w < 100; w++) { s.week = w; s.quest.board = makeBoard(s, null); threatStart(s, []); n += s.quest.board.filter(q => q.threat?.kind === 'debt').length; raids += s.quest.board.filter(q => q.threat?.kind === 'raid').length; }
@@ -305,7 +305,7 @@ describe('D-1127 the company and the factions\' standing (points 488, 490, 493)'
   });
   it('the standing notices: a new highest step, out of favour under 10, in debt at −10, debt settled above it; a regained step is silent', () => {
     const s = newGame({ seed: 3 });
-    s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20);
+    s.base.buildings[EMBASSY] = makeBuilding(EMBASSY);
     const k = favourKey('woods'), at = (fav: number): string[] => { s.stock[k] = fav; const n = (s.events.log ?? []).length; standingWeek(s, []); return (s.events.log ?? []).slice(n).map(e => `${e.class} ${e.star} ${e.title}`); };
     expect(at(0)).toEqual([]);
     expect(at(22)).toEqual(['notice 1 New standing with Elven Woods']);

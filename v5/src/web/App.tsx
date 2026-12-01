@@ -64,8 +64,8 @@ const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, J
 /** The stored save as it was written (D-0449: no save migration; the designer: "ignore OLD SAVES"). */
 export function loadSave(): GameState | null {
   try {
-    const raw = localStorage.getItem(SAVE);
-    return raw ? (JSON.parse(raw) as GameState) : null;
+    const raw = localStorage.getItem(SAVE), g = raw ? (JSON.parse(raw) as GameState) : null;
+    return g?.base?.hold ? g : null; // a save from before the hold (D-1200) starts a new game
   } catch { return null; }
 }
 

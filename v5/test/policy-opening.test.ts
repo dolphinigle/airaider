@@ -39,7 +39,7 @@ describe('E-0102: a squad that leaves a need building without its only hand is p
   it('with two equal fighters, the one who alone staffs the Mess Hall stays home', () => {
     const s: GameState = newGame({ seed: 4 });
     s.phase = 'plan';
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 2);
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall');
     const fighters = s.roster.mercs.filter(m => m.battle.length);
     // make the board's squad of 1 a free choice between two fighters of the same strength: the Cook is one of them
     expect(fighters.length).toBeGreaterThanOrEqual(1);

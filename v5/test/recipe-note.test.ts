@@ -8,6 +8,7 @@ import { applyBaseCommand } from '../src/engine/base';
 import { GOODS } from '../src/engine/data';
 import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
 import { renderScreen, textChoices } from '../src/cli/screen';
+import { roomyHold } from './unlock-helpers';
 
 function run(s: GameState, cmd: BaseCommand): void {
   const ev: GameEvent[] = [];
@@ -16,7 +17,7 @@ function run(s: GameState, cmd: BaseCommand): void {
 }
 /** Planning on the Base screen with the Library, the Farm and the Kitchen built, the Workshop open to research; plenty of gold, goods and Prestige. */
 function base(): GameState {
-  const s = newGame({ seed: 2 });
+  const s = roomyHold(newGame({ seed: 2 }));
   s.phase = 'plan';
   s.gold = 5000;
   for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'grain', 'fruit', 'salt']) s.stock[g] = 200;

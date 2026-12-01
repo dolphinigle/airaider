@@ -11,7 +11,7 @@ function fixture(): GameState {
   s.screen = { name: 'base' };
   s.stock = { wood: 10, vegetables: 10 };
   ['Work Yard', 'Workshop'].forEach((name, i) => {
-    const b = s.base.buildings[name] ??= makeBuilding(name, i + 3), m = s.roster.mercs[i]!;
+    const b = s.base.buildings[name] ??= makeBuilding(name), m = s.roster.mercs[i]!;
     b.jobs[0]!.workers = [m.id];
   });
   return s;
@@ -71,7 +71,7 @@ describe('End week summary (D-0628)', () => {
     expect(text).toContain('do end yes');
   });
   it('D-0662: a heal due this week shows its treatment fee in the expected gold, and one short of gold says so', () => {
-    const s = fixture(), m = s.roster.mercs[2]!, inf = s.base.buildings.Infirmary ??= bedsInfirmary(6);
+    const s = fixture(), m = s.roster.mercs[2]!, inf = s.base.buildings.Infirmary ??= bedsInfirmary();
     inf.jobs[1]!.workers = [m.id];
     m.injuries = [{ kind: 'chest' as const, star: 1, name: 'Fever', attr: 'CON' as const, week: 1 }];
     const fee = healFee(m);

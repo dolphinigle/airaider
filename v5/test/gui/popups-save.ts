@@ -15,8 +15,8 @@ mkdirSync(dir, { recursive: true });
 function report(ups: number, from: number, to: number): GameState {
   let s = newGame({ seed: 7 });
   s.phase = 'plan'; s.screen = { name: 'base' };
-  s.base.buildings.Library = makeBuilding('Library', 4);
-  s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50;
+  s.base.buildings.Library = makeBuilding('Library');
+  s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall'); s.stock.vegetables = 50;
   for (const m of s.roster.mercs.slice(0, ups)) { for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(x => x !== m.id); s.base.buildings['Work Yard']!.jobs[0]!.workers.push(m.id); m.skills.Athletics!.xp = skillXpNeed(m.skills.Athletics!.level) - 0.01; }
   s.events.active = [];
   s = step(s, choices(s).find(c => c.id === 'end')!.cmd).state;

@@ -369,6 +369,11 @@ export const P = {
     relicModByStar: [0.028, 0.063, 0.111, 0.174, 0.25], // balance-numbers.md "effectiveness": a relic's share by star (1 to 5★), on the unit holding it (D-1179: no building holds one): the quadratic through the anchors' relics' share / relics (D-1046); was [0.047, 0.101, 0.179, 0.279, 0.402]
   },
 
+  // ------------------------------------------------------------ the hold (D-1200, D-1206; base/hold.ts)
+  // 5 columns, the ground and 2 floors up, 3 dug down (D-1206: ~30 buildings, six floors); a slot costs step x its floors from the
+  // ground, mirrored up and down (D-1200's sketch table 20 / 40 / 60 g)
+  hold: { cols: 5, low: -3, high: 2, step: 20 },
+
   // ------------------------------------------------------------ Morale and Terror (base.md, D-0291, D-0300; balance.md "Mercs", "Baskets")
   morale: {
     // D-0927 (supersedes D-0830, the split basket and basketQ 0.15): each item a unit gets draws its tier's X WP a week, whatever else is on

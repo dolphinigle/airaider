@@ -31,7 +31,7 @@ function mid(seed = 1, week = 40): GameState {
   const s = newGame({ seed });
   s.week = week;
   ['Farm', 'Pasture', "Hunter's Lodge", 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Apothecary', 'Kitchen', 'Shrine', 'Laboratory',
-    'Bathhouse', 'Mess Hall', 'Tavern', 'Laundry', 'Infirmary', 'Inn', 'Market'].forEach((b, i) => { s.base.buildings[b] = makeBuilding(b, 10 + i); });
+    'Bathhouse', 'Mess Hall', 'Tavern', 'Laundry', 'Infirmary', 'Inn', 'Market'].forEach((b, i) => { s.base.buildings[b] = makeBuilding(b); });
   for (const b of Object.keys(s.base.buildings)) s.base.output[b] = 2;
   s.roster.mercs[0]!.injuries.push({ kind: 'chest' as const, star: 1, name: 'Bruised', attr: 'CON' as const, week: 1 });
   s.events.keysDone = ['key.inn', 'key.warehouse', 'key.embassy']; // a mid-game base's milestones fired long ago
@@ -273,7 +273,7 @@ describe('D-1126: conditions (one list; stacking, refresh, nothing below zero; t
   it('Need Drain draws x2 and Need Met Free uses no stock (the conditions read by the baskets)', () => {
     const feed = (event: string | null, vegetables = 100): number => {
       const s = newGame({ seed: 3 });
-      s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 5);
+      s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall');
       s.base.buildings['Mess Hall']!.jobs[0]!.workers = [s.roster.mercs[0]!.id];
       s.stock.vegetables = vegetables; s.stock.mushrooms = vegetables;
       if (event) force(s, event);
@@ -363,7 +363,7 @@ describe('D-1126: the week\'s paper and the calendar', () => {
   /** Seed 7 at week 8: Shaft Collapse drawn for week 9 (rumoured at week 8), Blizzard for week 10, a war forecast; the Mine staffed. */
   const paperWeek = (): GameState => {
     const s = newGame({ seed: 7 });
-    s.base.buildings.Mine = makeBuilding('Mine', 10);
+    s.base.buildings.Mine = makeBuilding('Mine');
     s.base.buildings.Mine.jobs[0]!.workers = [s.roster.mercs[1]!.id];
     s.base.output.Mine = 2;
     s.stock.coal = 12;

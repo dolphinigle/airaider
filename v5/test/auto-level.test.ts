@@ -11,7 +11,7 @@ import type { GameState, Merc } from '../src/engine/types';
 /** A fresh game with a Mess Hall serving vegetables, so the week's Morale is not under 0 (D-0495: unstaffed serves). */
 function fed(): GameState {
   const s = newGame({ seed: 7 });
-  s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50;
+  s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall'); s.stock.vegetables = 50;
   return s;
 }
 /** Put a merc on the Work Yard's Laborer Job (Athletics) with its Athletics bar a hair short of the next level. */

@@ -24,7 +24,7 @@ const weekOn = (s: GameState): GameState => { let x = by(s, 'skip'); x = by(x, '
 /** A new game with a staffed Mess Hall (the Cook). */
 function fedBase(seed = 7): GameState {
   const s = newGame({ seed });
-  s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
+  s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall');
   const cook = s.roster.mercs.find(m => m.skills.Cooking) ?? s.roster.mercs[0]!;
   s.base.buildings['Mess Hall'].jobs[0]!.workers = [cook.id];
   return s;
@@ -60,9 +60,9 @@ describe('D-0426: the calendar', () => {
   });
   it('in a winter week the Farm gathers no vegetables; the same work makes them in autumn; the Kitchen still cooks from stock', () => {
     const s = newGame({ seed: 1 }), [a, b] = s.roster.mercs;
-    s.base.buildings.Farm = makeBuilding('Farm', 3);
+    s.base.buildings.Farm = makeBuilding('Farm');
     s.base.buildings.Farm.jobs[0]!.workers = [a!.id];
-    s.base.buildings.Kitchen = makeBuilding('Kitchen', 4);
+    s.base.buildings.Kitchen = makeBuilding('Kitchen');
     s.base.buildings.Kitchen.jobs[0]!.workers = [b!.id];
     s.stock.vegetables = 5; s.stock.meat = 5; s.stock.fish = 5;
     const made = (week: number): Record<string, number> => {
@@ -76,14 +76,14 @@ describe('D-0426: the calendar', () => {
   });
   it('the Market sells food at ×winterFoodMult in a winter week, other goods at their price', () => {
     const s = newGame({ seed: 2 });
-    s.base.buildings.Market = makeBuilding('Market', 5);
+    s.base.buildings.Market = makeBuilding('Market');
     const price = (week: number, good: string): number => stallCost({ ...JSON.parse(JSON.stringify(s)), week }, good, 5); // D-1138: any amount; five units
     expect(price(9, 'vegetables')).toBe(Math.round(price(8, 'vegetables') * P.calendar.winterFoodMult));
     expect(price(9, 'wood')).toBe(price(8, 'wood'));
   });
   it('events: in winter no output event lands on a halt building (no double halt); elsewhere and in autumn it may', () => {
     const s = newGame({ seed: 1 });
-    s.base.buildings.Farm = makeBuilding('Farm', 3);
+    s.base.buildings.Farm = makeBuilding('Farm');
     s.base.output = { Farm: 2, 'Work Yard': 2 };
     const farmDown = EVENT_BY_ID['out.farm.down.strong']!, yardDown = EVENT_BY_ID['out.work yard.down.mild']!;
     expect(fit({ ...s, week: 8 }, farmDown)).toBe(1);
