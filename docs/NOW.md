@@ -10,6 +10,7 @@
 
 - **Names built (D-1186; E-0418). Southern 667/506 (sources dry). FT-058 built (D-1191).**
 - **Hold art: slice done (r6); Batch ~$3.15 awaits OK (D-1206). E-0422 waits.**
+- **Merc art per unit (D-1209, D-1210; E-0429, $0.85 of the $1 so far): sep3 sprite template accepted (point 854). Next:** cut and edge-check the round-2 splash+faces images for Firoz and Hedran (`raw/sep/`, separators only), then their sheets on `templates/t-177-sep3.png` / `t-194-sep3.png` (1280 x 1008, untried size), checked in code and by Haiku on the exact display copies before they go on the Unit Art Pipeline page (https://claude.ai/artifact/YUaNiAUBZoFiSqNp8iqJYj; source `experiments/E-0429-*/page/index.html`). Open designer questions there: archetype edit rewrites the bio?; looks as inspiration only. Thrall and enemy pipelines switch to D-1210 when next run.
 - **Jobs board (E-0427 v6): being built** (the designer, 2026-12-01), https://claude.ai/artifact/MX6XdHhJUx2897piZhUWPY.
 - **Relics D-1178 to D-1183 and their pictures (E-0417) on main, to playtest.** Parked (D-1103 point 728): BT-022 (remind), R35/R38/R87 until the playtest.
 
