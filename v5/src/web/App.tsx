@@ -65,7 +65,7 @@ const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, J
 export function loadSave(): GameState | null {
   try {
     const raw = localStorage.getItem(SAVE), g = raw ? (JSON.parse(raw) as GameState) : null;
-    return g?.base?.hold ? g : null; // a save from before the hold (D-1200) starts a new game
+    return g?.base?.hold?.chest ? g : null; // a save from before the hold and its decorations (D-1200) starts a new game
   } catch { return null; }
 }
 

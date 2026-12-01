@@ -240,6 +240,7 @@ async function main(): Promise<void> {
       return;
     }
     case 'open': case 'move': case 'stair': case 'decor': { // D-1200: the hold (text parity with Build mode): open a slot (the listed ho choice), move or swap a room, slide a stair, place a decoration
+      if (cmd === 'open' && !Number.isFinite(Number(rest[0]))) { console.log(`! cli open takes a column and a floor (open a slot); a screen opens with cli show ${rest[0] ?? '<screen>'}.`); return; }
       s = load(path);
       const cell = (x?: string): string => { const [c, f] = (x ?? '').split(','); return `${Number(c) - 1},${Number(f)}`; }; // columns 1-5 as shown
       const c: Command = cmd === 'open' ? { t: 'openSlot', col: Number(rest[0]) - 1, floor: Number(rest[1]) }

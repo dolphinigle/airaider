@@ -516,7 +516,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
   const why = kind === 'goods' ? biomeWhy(s, name) : null;
   const tip = [
     name,
-    kind === 'housing' ? `${value} of ${b.rooms.length} ${name === 'Dormitory' ? 'rooms' : 'cells'} filled`
+    kind === 'housing' ? `${value} of ${b.rooms.length} ${name === 'Dormitory' ? 'beds' : 'cells'} filled`
       : kind === 'goods' && goods.length > 1 ? `this week ${goods.map(g => `${g.icon} ${n1(g.units)}`).join(' · ')}` : `this week ${icon} ${n1(value)}${unit}`,
     ...(kind === 'housing' ? [] : [kind === 'goods' && goods.length > 1 ? `last week ${goods.map(g => `${g.icon} ${n1(g.last)}`).join(' · ')}` : `last week ${icon} ${n1(last)}${unit}`]),
     ...(kind === 'prestige' ? [`part of ${RESOURCE_GLYPH.prestige} held`] : []),

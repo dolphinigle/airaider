@@ -137,7 +137,7 @@ function convert(s: GameState, c: Merc, l: Lesson, ev: GameEvent[]): string {
   houseUnit(s, c.id, thrall);
   tally(s, thrall ? 'enthrall' : 'winOver');
   const text = thrall ? `${t?.name ?? 'The Trainer'}'s Obedience lesson made ${c.name} a thrall: in a cell (Lv ${c.level}, under Terror).${over ? ` ${over}` : ''}`
-    : `${t?.name ?? 'The Trainer'} won ${c.name} over: a merc in a Dormitory room (Lv ${c.level}, wage from next week).${over ? ` ${over}` : ''}`;
+    : `${t?.name ?? 'The Trainer'} won ${c.name} over: a merc in a Dormitory bed (Lv ${c.level}, wage from next week).${over ? ` ${over}` : ''}`;
   ev.push({ t: thrall ? 'enthrall' : 'winOver', unit: c.id, text, ...(t ? { by: t.id } : {}) });
   return text;
 }
