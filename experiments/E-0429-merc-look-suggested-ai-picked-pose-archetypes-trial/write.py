@@ -76,7 +76,7 @@ def render(m, d):
         place,
         f"The same outfit in every pose. Only hurt changes it, and the hurt line says what tears: {hurt}.",
         'splash: a big dynamic full-body pose, moving across or to the side, the face to the viewer, no scenery.',
-        'attack and windup are one pair: choose the attack first (the body on the left, the strike, shot or spell reaching right and ending inside the box), then a windup in the same stance with the weapon or spell drawn back upright or across the body.',
+        'attack and windup are one pair: choose the attack first (the body on the left, the strike or shot reaching right; any spell or weapon effect only a short burst just leaving the hand or weapon, as the game adds the big effects), then a windup in the same stance with the weapon or spell drawn back upright or across the body.',
         'rest: a compact sitting, kneeling, leaning or standing rest about as wide as standing; frame A and frame B are one small change each (a sip, then a sigh). In a skirt: seiza or legs folded to one side.',
         'work: the trade\'s real job with one tool and at most one small object; frame A and frame B are the two ends of one motion, each naming the tool and the object.',
         'For rest and work, "line" holds the pose, and the two frames go in "a" and "b".',
@@ -138,6 +138,13 @@ def add_bulge(clothes):
     return clothes[:m.end()] + ' ' + BULGE + ('' if rest.lstrip().startswith((',', ';', '.')) or not rest.strip() else ',') + rest, True  # no doubled comma (Veylan's run drew with ",,")
 
 
+def tidy(v):
+    """E-0429 v76: a field that starts with a capital article or ends with a full stop breaks prompt-final's sentences ("with A tall adult",
+    "bursts.."): lower-case the leading article, drop trailing full stops and semicolons (tidy.mjs does the same for specs already written)."""
+    if not isinstance(v, str): return v
+    v = re.sub(r'[.;\s]+$', '', v.strip()); return re.sub(r'^(A|An|The)\b', lambda m: m.group(0).lower(), v)
+
+
 def build(m, d, a):
     """The stored look (each field with its source) and the E-0206 spec."""
     s = d['suggest']; dl = d['dealt']; look = {}
@@ -178,7 +185,7 @@ def build(m, d, a):
     spec = {'_sheet': {'body': dl['body'], 'bulge': dl['bulge'] or 'none', 'body_hair': 'no', 'look_family': look['look']['value']},
             'name': (a.get('name') or '').strip(), 'race': race, 'gender': m['gender'], 'skill': m.get('fight_style') or m['work_skills'][0],
             'furry': True if dl['furry'] == 'furry' else 'scales' if dl['furry'] == 'scales' else False,
-            'body': (a.get('body') or '').strip(), 'face': (a.get('face') or '').strip(), 'details': (a.get('details') or '').strip(),
+            'body': tidy(a.get('body') or ''), 'face': tidy(a.get('face') or ''), 'details': tidy(a.get('details') or ''),
             'clothes': clothes, 'gear': gv, 'colors': [[c['name'], c['hex']] for c in cols], 'persona': m['persona'],
             'personality': ', '.join(t.lower() for t in m['personality']) + '; ' + twist, 'expression': (a.get('expression') or '').strip(),
             'height_cm': dl['height_cm'], **({'posture': a['posture']} if a.get('posture') in ('kneeling', 'crouching', 'sitting') else {}),

@@ -1,5 +1,5 @@
 {
- "_about": "E-0429 pose archetypes per slot (D-1209): the engine deals 3 per slot by the merc temperaments (v5 archetypes.json) and kit; work by trade. Clustered by two Opus writers from the 810 written E-0354 specs and the E-0213 pose chart (raw/dump, pose-archetype-brief.md).",
+ "_about": "E-0429 pose archetypes per slot (D-1209): the engine deals 3 per slot by the merc temperaments (v5 archetypes.json) and kit; work by trade. Clustered by two Opus writers from the 810 written E-0354 specs and the E-0213 pose chart (raw/dump, pose-archetype-brief.md). Attack lines draw only a short effect at the hand or weapon; the game adds the big effects as particles (D-1103 point 864).",
  "splash": [
   {
    "id": "planted-hands-stacked",
@@ -786,7 +786,7 @@
   {
    "id": "level-sweep",
    "name": "level sweep at full reach",
-   "line": "a level sweep to the right on a bent front leg, the weapon swung at full reach, a bright arc ending inside the box, jaw set",
+   "line": "a level sweep to the right on a bent front leg, the weapon swung at full reach, a short bright arc at the blade, jaw set",
    "temperaments": [
     "Serene",
     "Unruffled",
@@ -805,7 +805,7 @@
   {
    "id": "long-lunge-thrust",
    "name": "long lunge, thrust out level",
-   "line": "a long lunge to the right, back leg straight, the weapon thrust out level at full reach, a thin gleam ending inside the box, eyes hard",
+   "line": "a long lunge to the right, back leg straight, the weapon thrust out level at full reach, a small gleam at its tip, eyes hard",
    "temperaments": [
     "Captured noble",
     "Charmer",
@@ -827,7 +827,7 @@
   {
    "id": "ground-smash",
    "name": "brought down two-handed into the ground",
-   "line": "stepping in from the left, the weapon brought down two-handed at full reach, smashing the ground to the right in a burst inside the box, roaring",
+   "line": "stepping in from the left, the weapon brought down two-handed at full reach, a small burst where it strikes the ground, roaring",
    "temperaments": [
     "Defiant",
     "Menacing",
@@ -846,7 +846,7 @@
   {
    "id": "rising-cut",
    "name": "rising cut on a forward step",
-   "line": "a rising cut to the right on a forward step, the weapon swept up from the hip to head height, a curved trail inside the box",
+   "line": "a rising cut to the right on a forward step, the weapon swept up from the hip to head height, a short curved trail at the blade",
    "temperaments": [
     "Cold",
     "Schemer",
@@ -865,7 +865,7 @@
   {
    "id": "twin-blade-whirl",
    "name": "whirling step, both blades out",
-   "line": "a whirling step to the right, both blades sweeping out at full reach one above the other, two crossing arcs ending inside the box",
+   "line": "a whirling step to the right, both blades sweeping out at full reach one above the other, a short arc at each blade",
    "temperaments": [
     "Charmer",
     "Dramatic",
@@ -881,7 +881,7 @@
   {
    "id": "low-claw-pounce",
    "name": "low pounce, claws raking",
-   "line": "a long low pounce to the right, the body stretched above the ground, both clawed hands raking forward at full reach, claw trails inside the box",
+   "line": "a long low pounce to the right, the body stretched above the ground, both clawed hands raking forward at full reach, short claw trails at the fingertips",
    "temperaments": [
     "Menacing",
     "Obsessive",
@@ -896,7 +896,7 @@
   {
    "id": "punch-or-kick",
    "name": "straight punch or high kick",
-   "line": "a straight punch or high kick to the right off a planted foot, the body behind it, a shock ring at full reach inside the box",
+   "line": "a straight punch or high kick to the right off a planted foot, the body behind it, a small shock ring at the fist or foot",
    "temperaments": [
     "Earnest worker",
     "Docile",
@@ -913,7 +913,7 @@
   {
    "id": "level-shot",
    "name": "side-on, shot loosed level",
-   "line": "side-on on the left, feet planted, the ranged weapon loosed level to the right, one shot streaking out and ending inside the box, one eye narrowed",
+   "line": "side-on on the left, feet planted, the ranged weapon loosed level to the right, the shot just leaving it, one eye narrowed",
    "temperaments": [
     "Cold",
     "Enduring",
@@ -932,7 +932,7 @@
   {
    "id": "kneeling-shot",
    "name": "kneeling on one knee, aimed level",
-   "line": "kneeling on one knee on the left, the crossbow or long gun shouldered and aimed level to the right, the shot streaking to inside the box",
+   "line": "kneeling on one knee on the left, the crossbow or long gun shouldered and aimed level to the right, the shot just leaving it",
    "temperaments": [
     "Docile",
     "Resigned",
@@ -948,7 +948,7 @@
   {
    "id": "high-lob",
    "name": "high lob dropping onto the far end",
-   "line": "side-on, feet apart, a shot or throw lobbed high to the right, arcing up and dropping steeply onto the far end of the box",
+   "line": "side-on, feet apart, the arm swung high to the right, a shot or throw just leaving the hand on a high angle",
    "temperaments": [
     "Resigned",
     "Unruffled",
@@ -966,7 +966,7 @@
   {
    "id": "gun-blast",
    "name": "fired with flash and smoke",
-   "line": "braced on the left with the feet wide, the gun fired level to the right, a muzzle flash and a smoke plume ending inside the box",
+   "line": "braced on the left with the feet wide, the gun fired level to the right, a small muzzle flash and a puff of smoke at the barrel",
    "temperaments": [
     "Defiant",
     "Unruffled",
@@ -982,7 +982,7 @@
   {
    "id": "sidearm-throw",
    "name": "whipping sidearm throw",
-   "line": "a whipping sidearm throw to the right off the front foot, the thrown weapon spinning out level with a trail, ending inside the box",
+   "line": "a whipping sidearm throw to the right off the front foot, the thrown weapon just leaving the hand, spinning",
    "temperaments": [
     "Dramatic",
     "Cheerful survivor",
@@ -1000,7 +1000,7 @@
   {
    "id": "spell-stream",
    "name": "focus thrust out, a stream of magic",
-   "line": "standing on the left, feet apart, the focus thrust out to the right, a stream of the element pouring out level and ending inside the box",
+   "line": "standing on the left, feet apart, the focus thrust out to the right, a short burst of the element just leaving its tip",
    "temperaments": [
     "Menacing",
     "Serene",
@@ -1017,7 +1017,7 @@
   {
    "id": "summon-leaps-out",
    "name": "arm swept out, the companion leaps",
-   "line": "standing on the left, one arm swept out in command, the companion or spirit leaping out to the right at full length, ending inside the box",
+   "line": "standing on the left, one arm swept out in command, the companion or spirit leaping out to the right beside them, inside the box",
    "temperaments": [
     "Shy",
     "Unruffled",
@@ -1035,7 +1035,7 @@
   {
    "id": "lash-crack",
    "name": "lash or rope cracked out level",
-   "line": "feet set apart on the left, the whip, chain or rope flung out level to the right, its end snapping in a burst inside the box",
+   "line": "feet set apart on the left, the whip, chain or rope flung out level to the right, a small burst where its end snaps",
    "temperaments": [
     "Shy",
     "Menacing",
