@@ -28,7 +28,7 @@ import { AUTO_NEXT, autoNodeReady, autoOn, boostMods, lastGood, skipWords, start
 import { T5_NODE, hasBlueprint, raceSearched, t5Blueprint } from '../factions/keys';
 import { FACTION_OF_RACE } from '../data/factions';
 import { buyTopUp, stallTopUp, topUpGoodsText, type StallTopUp } from './stall';
-import { OPEN_SLOT, canOpen, cellKey, firstSlotFor, frontier, holdOrder, openPrice, parseCell, placeWhy, stairClamp, walkSpan, type Cell } from './hold';
+import { OPEN_SLOT, canOpen, cellKey, firstSlotFor, frontier, holdOrder, moveWhy, openPrice, parseCell, placeWhy, stairClamp, walkSpan, type Cell } from './hold';
 import { decorName } from '../data/decor';
 
 // ------------------------------------------------------------ reads the screens share
@@ -833,12 +833,9 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       return info(ev, `${c.floor < 0 ? 'Dug' : 'Framed'} a room at ${cellName(c)} (${openPrice(c)} g).`);
     }
     case 'move': { // D-1200: free and instant; the slot left stays open; onto a building, the two swap; the placement rules hold both ways
-      const slots = s.base.hold.slots, a = slots[cmd.from], b = slots[cmd.to];
-      if (!a) return err(ev, 'No building stands there.');
-      if (b === undefined) return err(ev, 'That slot is not open yet.');
-      if (a === b) return err(ev, cmd.from === cmd.to ? `${a} is already there.` : `${a} already stands there.`);
-      const why = placeWhy(a, parseCell(cmd.to)) || (b ? placeWhy(b, parseCell(cmd.from)) : '');
-      if (why) return err(ev, `${placeWhy(a, parseCell(cmd.to)) ? a : b}: ${why}.`);
+      const why = moveWhy(s, cmd.from, cmd.to);
+      if (why) return err(ev, `${why}.`);
+      const slots = s.base.hold.slots, a = slots[cmd.from]!, b = slots[cmd.to]!;
       slots[cmd.to] = a; slots[cmd.from] = b;
       return info(ev, b ? `${a} and ${b} swap places.` : `${a} moves to ${cellName(parseCell(cmd.to))}.`);
     }

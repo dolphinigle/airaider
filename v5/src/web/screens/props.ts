@@ -8,7 +8,7 @@ export interface ScreenProps {
   cs: Choice[];                                  // choices(s)
   send: (c: Choice) => void;                     // apply a choice (events shown as toasts)
   act: (cmd: Command) => StepResult | null;      // apply a listed choice's command and get its events (the run screen animates them)
-  toast: (events: GameEvent[]) => void;          // show events as toasts (a chain of `act`s, or a refused drag's reason as an error)
+  toast: (events: GameEvent[], before?: GameState | null, after?: GameState | null) => void; // show events as toasts (a chain of `act`s, or a refused drag's reason as an error); with the states, the gold it cost too
   prefs: Prefs;
   setPrefs: Dispatch<SetStateAction<Prefs>>;
   aiWait?: boolean;                              // the report is waiting for next week's quest cards (D-0721; D-1191: End week waits for nothing): a spinner on the button

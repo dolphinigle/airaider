@@ -1,9 +1,10 @@
 // The hold's painted scene (web/hold/scene.ts, D-1203, D-1204, D-1205, D-1207): pure layout checks on a small hold over three floors.
 import { describe, expect, it } from 'vitest';
 import { T5_NODE, newGame, type GameState } from '../src/engine';
-import { sceneOf, type Item, type SceneOpts } from '../src/web/hold/scene';
+import { decorSpot, sceneOf, type Item, type SceneOpts } from '../src/web/hold/scene';
 import { artTier } from '../src/web/hold/art';
-import { STAIR_DEFAULT, colX, floorLine, walkLine } from '../src/web/hold/geom';
+import { RH, RW, STAIR_DEFAULT, cellAt, colX, floorLine, rowTop, walkLine } from '../src/web/hold/geom';
+import { moveWhy } from '../src/engine';
 
 /** Ground: Dormitory t1, Work Yard t3, three open lots; floor 1: the War Room (t2) over the Work Yard and a foundation; floor -1: two
  *  dug rooms; a stair up from the ground at 1.5 and from -1 at 0.5; a Trophy cup on the first floor. */
@@ -123,6 +124,39 @@ describe('the hold scene', () => {
     const s = hold();
     s.base.buildings.Inn = { ...s.base.buildings['War Room']!, name: 'Inn' };
     expect(one(sceneOf(s, O).items, 'room:2,0').name).toBe('Inn');
+  });
+
+  it('Build mode: the world takes in the floors a slot can be opened on (floor 2 over the foundation, floor -2 under the dug rooms)', () => {
+    expect(scene().frame).toMatchObject({ top: 1, bot: -1 });
+    const { frame } = scene({ layer: 'build' });
+    expect(frame).toMatchObject({ top: 2, bot: -2 });
+  });
+
+  it('Build mode: the cell under a world point, none off the columns or the floors', () => {
+    const { frame: f } = scene();
+    expect(cellAt(f, colX(1) + 10, rowTop(f, 1) + 5)).toEqual({ col: 1, floor: 1 });
+    expect(cellAt(f, colX(4) + RW - 1, rowTop(f, -1) + RH - 1)).toEqual({ col: 4, floor: -1 });
+    expect(cellAt(f, colX(0) - 1, rowTop(f, 0) + 5)).toBeNull(); // the dirt walk's column
+    expect(cellAt(f, colX(5) + 1, rowTop(f, 0) + 5)).toBeNull();
+    expect(cellAt(f, colX(2), rowTop(f, 1) - 5)).toBeNull(); // the sky band over the top floor
+  });
+
+  it('Build mode: a dragged decoration lands on the nearest walkway, held on it; the ground runs on over the dirt walk', () => {
+    const s = hold(), { frame: f } = sceneOf(s, O);
+    expect(decorSpot(s, f, colX(2.5), floorLine(f, 1) - 16 + 30)).toEqual({ floor: 1, x: 2.5 });
+    expect(decorSpot(s, f, colX(4.5), floorLine(f, 1) - 40)).toEqual({ floor: 1, x: 3 }); // floor 1 runs over columns 1-2: its right end
+    expect(decorSpot(s, f, colX(-0.6), floorLine(f, 0) - 10)).toEqual({ floor: 0, x: -0.6 }); // the dirt walk left of the hold
+    expect(decorSpot(s, f, colX(0.25), floorLine(f, -1) + 100)).toEqual({ floor: -1, x: 0.25 });
+  });
+
+  it('Build mode: a drag reads the move rule the engine applies (open slot, swap, placement both ways)', () => {
+    const s = hold();
+    expect(moveWhy(s, '0,0', '2,0')).toBe('');
+    expect(moveWhy(s, '0,0', '1,0')).toBe('');
+    expect(moveWhy(s, '0,0', '3,1')).toBe('That slot is not open yet');
+    s.base.hold.slots['0,-1'] = 'Mine';
+    expect(moveWhy(s, '0,-1', '2,0')).toBe('Mine: goes below ground only');
+    expect(moveWhy(s, '1,0', '0,-1')).toBe('Mine: goes below ground only'); // the swap would bring the Mine up
   });
 
   it('the art tier is the engine tier, plus one once the T5 upgrade is bought', () => {

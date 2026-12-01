@@ -5,7 +5,7 @@
 // a stair the lower floor's room at its x, an end piece its end room's. Chibi (D-1199) keeps the cells and flat corridor strips only.
 
 import type { GameState } from '../../engine/types';
-import { firstSlotFor, parseCell } from '../../engine/index';
+import { firstSlotFor, frontier, parseCell, walkSpan } from '../../engine/index';
 import { decorName } from '../../engine/data';
 import { artTier, chibiKey, decorH, fallbackOf, holdImg, roomKey } from './art';
 import { CORR_H, CORR_TOP, DECOR, EDGE, PILLAR, RH, ROOF, RW, STAIR_DEFAULT, cellRect, colX, floorLine, frameOf, groundLine, rowTop, stairRect, type Anchor, type Frame, type Rect } from './geom';
@@ -43,7 +43,8 @@ function drawnSlots(s: GameState): Record<string, string> {
 
 export function sceneOf(s: GameState, o: SceneOpts): Scene {
   const slots = drawnSlots(s), cells = Object.keys(slots).map(parseCell);
-  const f = frameOf(cells.map(c => c.floor)), items: Item[] = [], chibi = o.art === 'chibi';
+  // Build mode shows the slots that can be opened too, so a floor not yet begun (dug or framed) is in the world
+  const f = frameOf([...cells, ...(o.layer === 'build' ? frontier(s) : [])].map(c => c.floor)), items: Item[] = [], chibi = o.art === 'chibi';
   const at = (col: number, floor: number): string | undefined => slots[`${col},${floor}`];
   const tierAt = (col: number, floor: number): number => { const n = at(col, floor), b = n ? s.base.buildings[n] : undefined; return b ? o.tier ?? artTier(b) : 1; };
   const floors: number[] = [];
@@ -123,4 +124,15 @@ export function sceneOf(s: GameState, o: SceneOpts): Scene {
     });
   }
   return { frame: f, items: items.sort((a, b) => a.layer - b.layer) };
+}
+
+/** Where a dragged decoration lands (Build mode): on the walkway whose base line (F-16) is nearest the point, its x (columns) held on
+ *  that walkway (the engine's own clamp; null: no floor has a walkway). */
+export function decorSpot(s: GameState, f: Frame, wx: number, wy: number): { floor: number; x: number } | null {
+  let best: { floor: number; x: number; d: number } | null = null;
+  for (let floor = f.top; floor >= f.bot; floor--) {
+    const w = walkSpan(s, floor), d = Math.abs(wy - (floorLine(f, floor) - DECOR));
+    if (w && (!best || d < best.d)) best = { floor, x: Math.min(w.max, Math.max(w.min, wx / RW - 1)), d };
+  }
+  return best && { floor: best.floor, x: best.x };
 }

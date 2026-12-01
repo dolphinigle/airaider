@@ -1,11 +1,12 @@
 // The build menu (D-1192; D-1103 points 778, 796, 797): which building to build, as a tree from the centre. Opened from the hold's
-// bottom bar (hold/Hold.tsx); a build lands in the first open slot it may stand on (engine base/hold.ts firstSlotFor).
+// bottom bar (hold/Hold.tsx); a build lands in the first open slot it may stand on (engine base/hold.ts firstSlotFor). From an open
+// slot's "+ Build here" (Build mode) it carries that slot: a building that can't stand there shows why instead of its Build button.
 
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { Choice } from '../../engine/types';
 import { BUILDINGS, DREADS, JOBS } from '../../engine/data';
 import { GoodIcon } from '../GoodIcon';
-import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, needName, nodeRecipes, recipeText, buildMenu, type BuildCard, type BuildSector, namesOf } from '../../engine/index';
+import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, needName, nodeRecipes, placeWhy, recipeText, buildMenu, type BuildCard, type BuildSector, type Cell, namesOf } from '../../engine/index';
 import { buildingImg, byId, findChoice } from '../look';
 import { Chip, Cost, Modal, tip, useNarrow } from '../kit';
 import { ChoiceBtn } from '../ui';
@@ -131,7 +132,7 @@ const nodeMark = (c: BuildCard): ReactNode => (c.built ? (c.ready ? <b className
  * facts (what it is for, its one price, what it lacks) with Build (◆ and the build together), Buy & build when only stall goods are
  * short, and Open its upgrades (its own screen, built or not). A phone lists the sectors instead.
  */
-export function BuildMenu({ s, cs, send, open, onClose, onPick }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { open: boolean; onClose: () => void; onPick: (c: Choice) => void }) {
+export function BuildMenu({ s, cs, send, open, at: slot, onClose, onPick }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { open: boolean; at?: Cell; onClose: () => void; onPick: (c: Choice) => void }) {
   // the sector with the most roots (Quests) at the top, where the wide board has the most room between neighbours
   const sectors = useMemo(() => (open ? [...buildMenu(s)].sort((a, z) => ORDER.indexOf(a.name) - ORDER.indexOf(z.name)) : []), [s, open]);
   const narrow = useNarrow();
@@ -160,9 +161,10 @@ export function BuildMenu({ s, cs, send, open, onClose, onPick }: Pick<ScreenPro
       <span className="bt-name">{c.building}</span>
     </button>
   );
-  const p = picked?.c, b = p?.choice ? byId(cs, p.choice) : undefined, tu = p?.topUp ? byId(cs, p.topUp.choice) : undefined;
+  const p = picked?.c, here = p && slot && !p.built ? placeWhy(p.building, slot) : ''; // D-1200: the slot's own rule (Farm on the ground, the Mine below)
+  const b = p?.choice && !here ? byId(cs, p.choice) : undefined, tu = p?.topUp && !here ? byId(cs, p.topUp.choice) : undefined;
   return (
-    <Modal open={open} onClose={onClose} title="Which building do you want to build?" icon="🔨" wide testid="build">
+    <Modal open={open} onClose={onClose} title={slot ? 'Which building goes here?' : 'Which building do you want to build?'} icon="🔨" wide testid="build">
       {narrow ? (
         <div className="bt-list">{sectors.map(x => (
           <section key={x.name} className="bt-lsec" data-lane={x.name} style={{ ['--tone' as string]: SECTOR_TONE[x.name] }}>
@@ -195,6 +197,7 @@ export function BuildMenu({ s, cs, send, open, onClose, onPick }: Pick<ScreenPro
           <div className="bt-bbuy">
             {p.built ? <span className="bt-bstate ok">✓ Built{p.ready ? ` · ▲${p.ready} upgrades ready` : ''}</span>
               : b ? <ChoiceBtn c={b} send={pick} kind="go bm-btn">🔨 Build <Cost items={p.chips} size="sm" /></ChoiceBtn>
+                : here ? <><button type="button" className="btn go bm-btn" disabled data-testid="build-here-no">🔨 Build</button><span className="bt-bwhy" data-testid="build-here-why">{p.building} {here}</span></>
                 : <><Cost items={p.chips} size="sm" /><span className="bt-bwhy">{(p.gate ? [p.gate.charAt(0).toUpperCase() + p.gate.slice(1)] : p.why).join(' · ')}</span></>}
             {tu && p.topUp && <ChoiceBtn c={tu} send={pick} kind="small topup-btn" title="Buy & build"
               more={['Buys the missing goods at the stall first:', p.topUp.text, `then builds it (${p.topUp.gold} g at the stall on top of its price)`]}>🛒 Buy & build +{p.topUp.gold} g</ChoiceBtn>}{/* D-1157: short only of stall goods */}

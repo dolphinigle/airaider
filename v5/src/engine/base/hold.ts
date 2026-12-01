@@ -55,6 +55,17 @@ export function placeWhy(name: string, c: Cell): string {
   return '';
 }
 
+/** D-1200: why the building on `from` can't move to `to` ('' it can): to an open slot or onto another building (the two swap), never
+ *  onto another slot of its own; the placement rules hold for both. The move command and the Build mode's drag read this one rule. */
+export function moveWhy(s: GameState, from: string, to: string): string {
+  const slots = s.base.hold.slots, a = slots[from], b = slots[to];
+  if (!a) return 'No building stands there';
+  if (b === undefined) return 'That slot is not open yet';
+  if (a === b) return from === to ? `${a} is already there` : `${a} already stands there`;
+  const wa = placeWhy(a, parseCell(to)), wb = b ? placeWhy(b, parseCell(from)) : '';
+  return wa ? `${a}: ${wa}` : wb ? `${b}: ${wb}` : '';
+}
+
 /** Floors nearest the ground first (0, 1, -1, 2, -2, -3), each left to right: where a new building goes. */
 const searchFloors = (): number[] => {
   const out = [0];

@@ -17,7 +17,7 @@ import { buildingWp } from './wp';
 import { makeBuilding } from './actions';
 import { housingCapAt } from './tree';
 import { newHold } from './hold';
-export { OPEN_SLOT, canOpen, cellKey, firstSlotFor, frontier, holdOrder, newHold, openPrice, parseCell, placeWhy, slotOf, span, stairClamp, walkSpan, type Cell } from './hold';
+export { OPEN_SLOT, canOpen, cellKey, firstSlotFor, frontier, holdOrder, moveWhy, newHold, openPrice, parseCell, placeWhy, slotOf, span, stairClamp, walkSpan, type Cell } from './hold';
 export type { BoostView } from './actions';
 export type { FedShares } from './week';
 import { dropLessons } from './training';

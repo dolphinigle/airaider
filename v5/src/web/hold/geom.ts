@@ -36,6 +36,12 @@ export const walkLine = (f: Frame, floor: number): number => floorLine(f, floor)
 export const groundLine = (f: Frame): number => floorLine(f, 0);
 export const cellRect = (f: Frame, col: number, floor: number): Rect => ({ x: colX(col), y: rowTop(f, floor), w: RW, h: RH });
 
+/** The hold cell under a world point (null: off the hold's columns or the world's floors). */
+export function cellAt(f: Frame, wx: number, wy: number): { col: number; floor: number } | null {
+  const col = Math.floor(wx / RW) - 1, floor = f.top + 1 - Math.floor(wy / RH);
+  return col >= 0 && col < P.hold.cols && floor <= f.top && floor >= f.bot ? { col, floor } : null;
+}
+
 /** A stair flight from `lower` up one floor, centred on x (columns): its bottom step on the lower walking line, its top tread on the
  *  upper one (the slice's H = 270 / (bot - top)). */
 export function stairRect(f: Frame, a: Anchor, x: number, lower: number): Rect {

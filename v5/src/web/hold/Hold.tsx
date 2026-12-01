@@ -1,12 +1,12 @@
 // The hold (D-1193..D-1207): the base screen as a painted side-on cross-section. The world (scene.ts) sits in a stage with free zoom
 // (wheel and -/+, k 1..4.5), drag to pan, and a click on a room flies in to its picture with a panel (name, tier, output, faces, its
-// door); Esc or "← the hold" flies back. The bottom bar holds the view switches, kept in the prefs: the layer (Rooms; Jobs and Build
-// come later), Painted / Chibi, the foreground level, the labels (All / Titles / Off) and the zoom. Labels and panels are drawn at screen
+// door); Esc or "← the hold" flies back. The bottom bar holds the view switches, kept in the prefs: the layer (Rooms; Build, BuildLayer.tsx;
+// Jobs comes later), Painted / Chibi, the foreground level, the labels (All / Titles / Off) and the zoom. Labels and panels are drawn at screen
 // size over the world (the --inv counter-scale), so they read at every zoom. The doors, the Library guide and the build menu stay.
 
 import { memo, useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent, type PointerEvent as RPointerEvent, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
-import { awayIds, baseBiome, baseBiomeLine, buildingKey, buildingTree, eventBanner, inventoryLine, inventoryOpen, relicMenuOpen, relicMenuState, seasonAt, sectorOf, tileWaste } from '../../engine/index';
+import { awayIds, baseBiome, baseBiomeLine, buildingKey, buildingTree, cellKey, eventBanner, inventoryLine, inventoryOpen, relicMenuOpen, relicMenuState, seasonAt, sectorOf, slotOf, tileWaste, type Cell } from '../../engine/index';
 import { GoodOr } from '../GoodIcon';
 import { byId, findChoice, mercFace, unitById } from '../look';
 import { Badge, Chip, IconBtn, PortraitCard, num, tip, type BadgeSpec } from '../kit';
@@ -20,6 +20,7 @@ import { sceneOf, type Art, type Fg, type Item, type Layer } from './scene';
 import { Weather, skyOf } from './Backdrop';
 import { RoomFx } from './RoomFx';
 import { RaiseOverlay, useRaiseFxs, type RaiseFx } from './raise';
+import { BuildMarks, BuildTray, useBuild, type BuildWorld } from './BuildLayer';
 import './hold.css';
 import '../screens/inventory.css';
 
@@ -143,12 +144,14 @@ function Seg<T extends string>({ label, value, items, onPick, testid }: { label:
 
 type Cam = { k: number; fx: number; fy: number; fly?: string; anim?: boolean };
 
-export function Hold({ s, cs, send, prefs, setPrefs }: ScreenProps) {
+export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) {
   const v: HoldView = { ...VIEW, ...prefs.hold };
   const set = <K extends keyof HoldView>(k: K, x: HoldView[K]): void => setPrefs(p => ({ ...p, hold: { ...VIEW, ...p.hold, [k]: x } }));
   const season = dev('season', 4) ?? seasonAt(s, s.week).index + 1, tier = dev('tier', 6), biome = baseBiome(s);
-  const data = useHoldData(), painted = v.art === 'painted';
-  const { frame: fr, items } = useMemo(() => sceneOf(s, { art: v.art, fg: v.fg, layer: v.layer, season, biome, tier, anchors: data.anchors }), [s, v.art, v.fg, v.layer, season, biome, tier, data.anchors]);
+  const data = useHoldData(), painted = v.art === 'painted', building = v.layer === 'build';
+  const world = useRef<BuildWorld>({ fr: { top: 0, bot: 0, w: 0, h: 0 }, items: [], toWorld: () => ({ x: 0, y: 0, inside: false }) });
+  const bm = useBuild({ s, act, toast, world });
+  const { frame: fr, items } = useMemo(() => sceneOf(bm.view, { art: v.art, fg: v.fg, layer: v.layer, season, biome, tier, anchors: data.anchors }), [bm.view, v.art, v.fg, v.layer, season, biome, tier, data.anchors]);
   const rooms = items.filter(i => i.name !== undefined && i.layer === 1);
   const fx = useRaiseFxs(useMemo(() => Object.values(s.base.buildings).map(b => [b.name, b.tier] as [string, number]), [s]));
   const hits = useMemo(() => new Set(eventBanner(s).map(b => b.target.building).filter((x): x is string => !!x)), [s]); // D-0406
@@ -204,7 +207,8 @@ export function Hold({ s, cs, send, prefs, setPrefs }: ScreenProps) {
   // drag to pan (past 4 px; the click that ends a drag is swallowed)
   const drag = useRef<{ x: number; y: number; c: Cam; moved: boolean } | null>(null);
   const down = (e: RPointerEvent<HTMLDivElement>): void => {
-    if (e.button !== 0 || (e.target as HTMLElement).closest('.hui')) return;
+    if (e.button !== 0 || (e.target as HTMLElement).closest('.hui, button')) return;
+    if (building && bm.down(e)) return; // Build mode: a room, a stair or a decoration drags instead of the view
     drag.current = { x: e.clientX, y: e.clientY, c: cam, moved: false };
   };
   const move = (e: RPointerEvent<HTMLDivElement>): void => {
@@ -225,9 +229,22 @@ export function Hold({ s, cs, send, prefs, setPrefs }: ScreenProps) {
     if (it?.name && v.layer === 'rooms') flyTo(it);
   };
 
-  const p = place(cam), par = Math.max(-fr.w * 0.05, Math.min(fr.w * 0.05, ((size.w / 2 - p.tx) / (p.S || 1) - fr.w / 2) * 0.3));
+  const p = place(cam);
+  world.current = { fr, items, toWorld: (cx, cy) => {
+    const r = stage.current?.getBoundingClientRect(), S = p.S || 1;
+    return r ? { x: (cx - r.left - p.tx) / S, y: (cy - r.top - p.ty) / S, inside: cx >= r.left && cx <= r.right && cy >= r.top && cy <= r.bottom } : { x: 0, y: 0, inside: false };
+  } };
+  const par = Math.max(-fr.w * 0.05, Math.min(fr.w * 0.05, ((size.w / 2 - p.tx) / (p.S || 1) - fr.w / 2) * 0.3));
   const flown = cam.fly ? s.base.buildings[cam.fly] : undefined;
-  const [building, setBuilding] = useState(false);
+  const [menu, setMenu] = useState<{ at?: Cell } | null>(null); // the build menu, for an open slot ("+ Build here") or the first that fits
+  /** "+ Build here": the listed build (or buy and build), then the move from the slot it landed in to the chosen one (free). */
+  const buildHere = (at: Cell) => (c: Choice): void => {
+    const r = act(c.cmd);
+    if (!r) return;
+    toast(r.events, s, r.state); // the gold and goods it cost, as a build from the menu shows them
+    const name = Object.keys(r.state.base.buildings).find(n => !s.base.buildings[n]), from = name ? slotOf(r.state, name)[0] : undefined;
+    if (from && cellKey(from) !== cellKey(at)) { const m = act({ t: 'move', from: cellKey(from), to: cellKey(at) }); if (m) toast(m.events.filter(e => e.t === 'error')); }
+  };
   const doors = DOORS.flatMap(([id, label, icon]) => { const c = byId(cs, id); return c ? [{ id, label, icon, c }] : []; });
   const names = Object.keys(s.base.buildings);
   const shown = new Set(['end', 'board', ...doors.map(d => d.id), ...names.map(n => SCREEN_OF[n] ?? ''), ...cs.filter(c => c.cmd.t === 'open' && (c.cmd.screen === 'building' || c.cmd.screen === 'research')).map(c => c.id)]);
@@ -239,6 +256,7 @@ export function Hold({ s, cs, send, prefs, setPrefs }: ScreenProps) {
           style={{ width: fr.w, height: fr.h, transform: `translate(${p.tx}px, ${p.ty}px) scale(${p.S})`, ['--s' as string]: p.S || 1, ['--inv' as string]: 1 / (p.S || 1), ['--par' as string]: `${par}px` }}>
           <World items={items} ground={groundLine(fr)} w={fr.w} season={season} painted={painted} fx={fx} hits={hits} sources={data.particles} />
           {rooms.map(it => <RoomLabel key={it.key} s={s} cs={cs} send={send} it={it} chibi={!painted} fx={it.name ? fx[it.name] : undefined} />)}
+          {building && <BuildMarks s={s} cs={cs} send={send} fr={fr} items={items} drag={bm.drag} names={v.labels === 'all'} onHere={at => setMenu({ at })} />}
         </div>
         <nav className="hdoors hui" data-testid="doors" aria-label="Doors">
           {doors.map(d => <span key={d.id} className="door" data-door={d.id}><IconBtn icon={d.icon} tip={[d.label]} c={d.c} send={send}
@@ -249,8 +267,9 @@ export function Hold({ s, cs, send, prefs, setPrefs }: ScreenProps) {
         <div className="hguide hui"><LibraryGuide s={s} cs={cs} send={send} /></div>
         {flown && <RoomPanel s={s} cs={cs} send={send} b={flown} onBack={back} />}
       </div>
+      {building && <BuildTray s={s} chibi={!painted} grab={bm.grab} onDone={() => set('layer', 'rooms')} />}
       <div className="hbar" data-testid="hold-bar">
-        <Seg label="Layer" testid="hold-layer" value={v.layer} onPick={x => set('layer', x)} items={[['rooms', '🏠 Rooms'], ['jobs', '👥 Jobs', 'Coming soon'], ['build', '🔨 Build', 'Coming soon']]} />
+        <Seg label="Layer" testid="hold-layer" value={v.layer} onPick={x => set('layer', x)} items={[['rooms', '🏠 Rooms'], ['jobs', '👥 Jobs', 'Coming soon'], ['build', '🔨 Build']]} />
         <Seg label="Art" testid="hold-art" value={v.art} onPick={x => set('art', x)} items={[['painted', 'Painted'], ['chibi', 'Chibi']]} />
         <Seg label="Front" testid="hold-fg" value={v.fg} onPick={x => set('fg', x)} items={[['full', 'Full'], ['stairs', 'Faded stairs only'], ['faded', 'Faded'], ['hidden', 'Hidden']]} />
         <Seg label="Labels" testid="hold-labels" value={v.labels} onPick={x => set('labels', x)} items={[['all', 'All'], ['titles', 'Titles'], ['off', 'Off']]} />
@@ -258,13 +277,13 @@ export function Hold({ s, cs, send, prefs, setPrefs }: ScreenProps) {
           <button type="button" data-testid="zoom-out" {...tip(['Zoom out'])} disabled={cam.k <= 1.001} onClick={() => zoomAt(size.w / 2, size.h / 2, 0.8, true)}>−</button>
           <button type="button" data-testid="zoom-in" {...tip(['Zoom in'])} disabled={cam.k >= KMAX - 0.001} onClick={() => zoomAt(size.w / 2, size.h / 2, 1.25, true)}>+</button>
         </span>
-        <button type="button" className="btn go hnew" data-testid="build-open" onClick={() => setBuilding(true)} {...tip(['New building', builds ? `${builds} affordable now` : 'nothing affordable yet'])}>
+        <button type="button" className="btn go hnew" data-testid="build-open" onClick={() => setMenu({})} {...tip(['New building', builds ? `${builds} affordable now` : 'nothing affordable yet'])}>
           🏗️ New building{builds > 0 && <span className="hcount">{builds}</span>}</button>
       </div>
       {!inventoryOpen(s) && (s.inv?.stacks ?? []).some(x => x.n > 0) && <p className="binvlock" data-testid="inventory-lock-line">🎒 {inventoryLine(s)}</p>}
       <p className="note" data-testid="base-biome">🗺️ {baseBiomeLine(s)}</p>
       <Rest cs={cs} send={send} handled={['build', 'buyAndUpgrade', 'endWeek']} skip={[...shown]} />
-      <BuildMenu s={s} cs={cs} send={send} open={building} onClose={() => setBuilding(false)} onPick={send} />
+      <BuildMenu s={s} cs={cs} send={send} open={!!menu} at={menu?.at} onClose={() => setMenu(null)} onPick={menu?.at ? buildHere(menu.at) : send} />
     </section>
   );
 }
