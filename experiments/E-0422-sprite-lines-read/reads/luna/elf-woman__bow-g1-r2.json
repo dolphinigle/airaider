@@ -1,0 +1,331 @@
+{
+ "set": "elf-woman/bow",
+ "kind": "mercs",
+ "group": 1,
+ "roles": [
+  "walk",
+  "walk-b",
+  "work",
+  "work-b",
+  "rest",
+  "leisure"
+ ],
+ "model": "luna",
+ "rep": 2,
+ "seconds": 8.5,
+ "tokens_in": 3402,
+ "tokens_out": 1200,
+ "usd": 0.00094,
+ "extra": {
+  "prompt_tokens": 3402,
+  "completion_tokens": 1200,
+  "total_tokens": 4602,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 449,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "answer": {
+  "cells": [
+   {
+    "cell": "walk",
+    "pose": "walking",
+    "stand": [
+     0.53,
+     0.17
+    ],
+    "points": {
+     "head": [
+      0.54,
+      0.29
+     ],
+     "mouth": [
+      0.57,
+      0.38
+     ],
+     "neck": [
+      0.53,
+      0.46
+     ],
+     "chest": [
+      0.5,
+      0.53
+     ],
+     "handF": [
+      0.64,
+      0.53
+     ],
+     "handB": [
+      0.46,
+      0.51
+     ],
+     "belt": [
+      0.5,
+      0.68
+     ],
+     "ground": [
+      0.5,
+      0.96
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "launcher",
+      "grip": [
+       0.65,
+       0.54
+      ],
+      "emit": [
+       0.66,
+       0.33
+      ],
+      "glow": []
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "walk-b",
+    "pose": "walking",
+    "stand": [
+     0.53,
+     0.17
+    ],
+    "points": {
+     "head": [
+      0.54,
+      0.28
+     ],
+     "mouth": [
+      0.57,
+      0.37
+     ],
+     "neck": [
+      0.53,
+      0.45
+     ],
+     "chest": [
+      0.5,
+      0.53
+     ],
+     "handF": [
+      0.64,
+      0.53
+     ],
+     "handB": [
+      0.46,
+      0.5
+     ],
+     "belt": [
+      0.5,
+      0.68
+     ],
+     "ground": [
+      0.5,
+      0.96
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "launcher",
+      "grip": [
+       0.65,
+       0.54
+      ],
+      "emit": [
+       0.66,
+       0.33
+      ],
+      "glow": []
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "work",
+    "pose": "kneeling",
+    "stand": [
+     0.52,
+     0.12
+    ],
+    "points": {
+     "head": [
+      0.55,
+      0.52
+     ],
+     "mouth": [
+      0.58,
+      0.59
+     ],
+     "neck": [
+      0.55,
+      0.65
+     ],
+     "chest": [
+      0.51,
+      0.7
+     ],
+     "handF": [
+      0.58,
+      0.83
+     ],
+     "handB": [
+      0.48,
+      0.78
+     ],
+     "belt": [
+      0.48,
+      0.83
+     ],
+     "ground": [
+      0.51,
+      0.97
+     ]
+    },
+    "items": [],
+    "sources": []
+   },
+   {
+    "cell": "work-b",
+    "pose": "kneeling",
+    "stand": [
+     0.52,
+     0.12
+    ],
+    "points": {
+     "head": [
+      0.55,
+      0.47
+     ],
+     "mouth": [
+      0.59,
+      0.54
+     ],
+     "neck": [
+      0.55,
+      0.6
+     ],
+     "chest": [
+      0.5,
+      0.67
+     ],
+     "handF": [
+      0.62,
+      0.68
+     ],
+     "handB": [
+      0.49,
+      0.72
+     ],
+     "belt": [
+      0.48,
+      0.81
+     ],
+     "ground": [
+      0.5,
+      0.97
+     ]
+    },
+    "items": [],
+    "sources": []
+   },
+   {
+    "cell": "rest",
+    "pose": "sitting",
+    "stand": [
+     0.5,
+     0.12
+    ],
+    "points": {
+     "head": [
+      0.51,
+      0.57
+     ],
+     "mouth": [
+      0.54,
+      0.64
+     ],
+     "neck": [
+      0.51,
+      0.69
+     ],
+     "chest": [
+      0.48,
+      0.74
+     ],
+     "handF": [
+      0.66,
+      0.81
+     ],
+     "handB": [
+      0.4,
+      0.83
+     ],
+     "belt": [
+      0.47,
+      0.83
+     ],
+     "ground": [
+      0.5,
+      0.97
+     ]
+    },
+    "items": [],
+    "sources": []
+   },
+   {
+    "cell": "leisure",
+    "pose": "standing",
+    "stand": [
+     0.52,
+     0.2
+    ],
+    "points": {
+     "head": [
+      0.52,
+      0.34
+     ],
+     "mouth": [
+      0.56,
+      0.42
+     ],
+     "neck": [
+      0.53,
+      0.48
+     ],
+     "chest": [
+      0.5,
+      0.56
+     ],
+     "handF": [
+      0.67,
+      0.44
+     ],
+     "handB": [
+      0.43,
+      0.43
+     ],
+     "belt": [
+      0.5,
+      0.68
+     ],
+     "ground": [
+      0.52,
+      0.96
+     ]
+    },
+    "items": [],
+    "sources": []
+   }
+  ]
+ }
+}

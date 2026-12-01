@@ -1,0 +1,381 @@
+{
+ "set": "orc-woman/two-handed-graceful",
+ "kind": "mercs",
+ "group": 0,
+ "roles": [
+  "idle",
+  "idle-b",
+  "windup",
+  "attack",
+  "hurt",
+  "celebrate"
+ ],
+ "model": "luna",
+ "rep": 1,
+ "seconds": 26.0,
+ "tokens_in": 4342,
+ "tokens_out": 3764,
+ "usd": 0.002316,
+ "extra": {
+  "prompt_tokens": 4342,
+  "completion_tokens": 3764,
+  "total_tokens": 8106,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2858,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "answer": {
+  "cells": [
+   {
+    "cell": "idle",
+    "pose": "standing",
+    "stand": [
+     0.54,
+     0.14
+    ],
+    "points": {
+     "head": [
+      0.53,
+      0.3
+     ],
+     "mouth": [
+      0.56,
+      0.35
+     ],
+     "neck": [
+      0.53,
+      0.43
+     ],
+     "chest": [
+      0.53,
+      0.5
+     ],
+     "handF": [
+      0.62,
+      0.54
+     ],
+     "handB": [
+      0.37,
+      0.54
+     ],
+     "belt": [
+      0.53,
+      0.55
+     ],
+     "ground": [
+      0.52,
+      0.96
+     ]
+    },
+    "items": [],
+    "sources": []
+   },
+   {
+    "cell": "idle-b",
+    "pose": "standing",
+    "stand": [
+     0.54,
+     0.14
+    ],
+    "points": {
+     "head": [
+      0.53,
+      0.3
+     ],
+     "mouth": [
+      0.56,
+      0.35
+     ],
+     "neck": [
+      0.53,
+      0.43
+     ],
+     "chest": [
+      0.53,
+      0.5
+     ],
+     "handF": [
+      0.62,
+      0.54
+     ],
+     "handB": [
+      0.37,
+      0.54
+     ],
+     "belt": [
+      0.53,
+      0.55
+     ],
+     "ground": [
+      0.52,
+      0.96
+     ]
+    },
+    "items": [],
+    "sources": []
+   },
+   {
+    "cell": "windup",
+    "pose": "crouching",
+    "stand": [
+     0.5,
+     0.14
+    ],
+    "points": {
+     "head": [
+      0.57,
+      0.39
+     ],
+     "mouth": [
+      0.62,
+      0.42
+     ],
+     "neck": [
+      0.54,
+      0.49
+     ],
+     "chest": [
+      0.53,
+      0.54
+     ],
+     "handF": [
+      0.39,
+      0.63
+     ],
+     "handB": [
+      0.34,
+      0.66
+     ],
+     "belt": [
+      0.52,
+      0.67
+     ],
+     "ground": [
+      0.5,
+      0.96
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "blade",
+      "grip": [
+       0.36,
+       0.66
+      ],
+      "base": [
+       0.3,
+       0.69
+      ],
+      "tip": [
+       0.2,
+       0.76
+      ],
+      "glow": [
+       [
+        0.28,
+        0.71,
+        0.012
+       ],
+       [
+        0.25,
+        0.73,
+        0.012
+       ],
+       [
+        0.22,
+        0.75,
+        0.012
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "attack",
+    "pose": "lunging",
+    "stand": [
+     0.26,
+     0.13
+    ],
+    "points": {
+     "head": [
+      0.33,
+      0.42
+     ],
+     "mouth": [
+      0.35,
+      0.46
+     ],
+     "neck": [
+      0.33,
+      0.56
+     ],
+     "chest": [
+      0.28,
+      0.54
+     ],
+     "handF": [
+      0.41,
+      0.71
+     ],
+     "handB": [
+      0.39,
+      0.68
+     ],
+     "belt": [
+      0.25,
+      0.67
+     ],
+     "ground": [
+      0.26,
+      0.95
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "blade",
+      "grip": [
+       0.41,
+       0.72
+      ],
+      "base": [
+       0.45,
+       0.73
+      ],
+      "tip": [
+       0.62,
+       0.85
+      ],
+      "glow": [
+       [
+        0.48,
+        0.75,
+        0.012
+       ],
+       [
+        0.52,
+        0.77,
+        0.012
+       ],
+       [
+        0.56,
+        0.8,
+        0.012
+       ],
+       [
+        0.6,
+        0.83,
+        0.012
+       ]
+      ],
+      "swing": [
+       0.41,
+       0.81
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "hurt",
+    "pose": "crouching",
+    "stand": [
+     0.53,
+     0.14
+    ],
+    "points": {
+     "head": [
+      0.54,
+      0.36
+     ],
+     "mouth": [
+      0.57,
+      0.41
+     ],
+     "neck": [
+      0.53,
+      0.48
+     ],
+     "chest": [
+      0.5,
+      0.53
+     ],
+     "handF": [
+      0.62,
+      0.51
+     ],
+     "handB": [
+      0.56,
+      0.49
+     ],
+     "belt": [
+      0.52,
+      0.67
+     ],
+     "ground": [
+      0.53,
+      0.95
+     ]
+    },
+    "items": [],
+    "sources": []
+   },
+   {
+    "cell": "celebrate",
+    "pose": "standing",
+    "stand": [
+     0.54,
+     0.1
+    ],
+    "points": {
+     "head": [
+      0.54,
+      0.22
+     ],
+     "mouth": [
+      0.56,
+      0.27
+     ],
+     "neck": [
+      0.54,
+      0.34
+     ],
+     "chest": [
+      0.53,
+      0.42
+     ],
+     "handF": [
+      0.74,
+      0.36
+     ],
+     "handB": [
+      0.37,
+      0.44
+     ],
+     "belt": [
+      0.53,
+      0.53
+     ],
+     "ground": [
+      0.52,
+      0.96
+     ]
+    },
+    "items": [],
+    "sources": []
+   }
+  ],
+  "skull_top": 210
+ }
+}

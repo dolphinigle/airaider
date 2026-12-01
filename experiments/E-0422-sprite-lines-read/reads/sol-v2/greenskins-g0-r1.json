@@ -1,0 +1,444 @@
+{
+ "set": "greenskins",
+ "kind": "foes",
+ "group": 0,
+ "roles": [
+  "idle",
+  "idle-b",
+  "windup",
+  "attack",
+  "hurt",
+  "victory"
+ ],
+ "model": "sol",
+ "rep": 1,
+ "seconds": 21.6,
+ "tokens_in": 4681,
+ "tokens_out": 1075,
+ "usd": 0.020112,
+ "extra": {
+  "prompt_tokens": 4681,
+  "completion_tokens": 1075,
+  "total_tokens": 5756,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 57,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "answer": {
+  "skull_top": 355,
+  "cells": [
+   {
+    "cell": "idle",
+    "pose": "standing",
+    "stand": [
+     0.509,
+     0.472
+    ],
+    "points": {
+     "head": [
+      0.516,
+      0.575
+     ],
+     "mouth": [
+      0.549,
+      0.613
+     ],
+     "neck": [
+      0.484,
+      0.656
+     ],
+     "chest": [
+      0.44,
+      0.709
+     ],
+     "handF": [
+      0.67,
+      0.76
+     ],
+     "handB": [
+      0.308,
+      0.826
+     ],
+     "belt": [
+      0.514,
+      0.805
+     ],
+     "ground": [
+      0.458,
+      0.985
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "haft",
+      "grip": [
+       0.67,
+       0.76
+      ],
+      "base": [
+       0.667,
+       0.582
+      ],
+      "head": [
+       0.791,
+       0.589
+      ],
+      "glow": [
+       [
+        0.742,
+        0.586,
+        0.112
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "idle-b",
+    "pose": "standing",
+    "stand": [
+     0.478,
+     0.42
+    ],
+    "points": {
+     "head": [
+      0.491,
+      0.52
+     ],
+     "mouth": [
+      0.542,
+      0.558
+     ],
+     "neck": [
+      0.473,
+      0.608
+     ],
+     "chest": [
+      0.439,
+      0.677
+     ],
+     "handF": [
+      0.674,
+      0.758
+     ],
+     "handB": [
+      0.327,
+      0.81
+     ],
+     "belt": [
+      0.53,
+      0.777
+     ],
+     "ground": [
+      0.475,
+      0.985
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "haft",
+      "grip": [
+       0.674,
+       0.758
+      ],
+      "base": [
+       0.67,
+       0.584
+      ],
+      "head": [
+       0.805,
+       0.593
+      ],
+      "glow": [
+       [
+        0.754,
+        0.59,
+        0.112
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "windup",
+    "pose": "standing",
+    "stand": [
+     0.564,
+     0.481
+    ],
+    "points": {
+     "head": [
+      0.587,
+      0.579
+     ],
+     "mouth": [
+      0.633,
+      0.622
+     ],
+     "neck": [
+      0.554,
+      0.663
+     ],
+     "chest": [
+      0.54,
+      0.743
+     ],
+     "handF": [
+      0.692,
+      0.701
+     ],
+     "handB": [
+      0.351,
+      0.561
+     ],
+     "belt": [
+      0.534,
+      0.821
+     ],
+     "ground": [
+      0.525,
+      0.985
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "haft",
+      "grip": [
+       0.351,
+       0.561
+      ],
+      "base": [
+       0.338,
+       0.439
+      ],
+      "head": [
+       0.448,
+       0.39
+      ],
+      "glow": [
+       [
+        0.37,
+        0.391,
+        0.077
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "attack",
+    "pose": "lunging",
+    "stand": [
+     0.183,
+     0.457
+    ],
+    "points": {
+     "head": [
+      0.286,
+      0.608
+     ],
+     "mouth": [
+      0.315,
+      0.655
+     ],
+     "neck": [
+      0.256,
+      0.665
+     ],
+     "chest": [
+      0.238,
+      0.736
+     ],
+     "handF": [
+      0.417,
+      0.78
+     ],
+     "belt": [
+      0.219,
+      0.825
+     ],
+     "ground": [
+      0.173,
+      0.983
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "haft",
+      "grip": [
+       0.417,
+       0.78
+      ],
+      "base": [
+       0.6,
+       0.751
+      ],
+      "head": [
+       0.618,
+       0.878
+      ],
+      "glow": [
+       [
+        0.615,
+        0.765,
+        0.139
+       ]
+      ],
+      "swing": [
+       0.564,
+       0.457
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "hurt",
+    "pose": "standing",
+    "stand": [
+     0.418,
+     0.406
+    ],
+    "points": {
+     "head": [
+      0.442,
+      0.497
+     ],
+     "mouth": [
+      0.498,
+      0.538
+     ],
+     "neck": [
+      0.429,
+      0.598
+     ],
+     "chest": [
+      0.475,
+      0.658
+     ],
+     "handF": [
+      0.632,
+      0.44
+     ],
+     "handB": [
+      0.253,
+      0.805
+     ],
+     "belt": [
+      0.578,
+      0.749
+     ],
+     "ground": [
+      0.544,
+      0.983
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "haft",
+      "grip": [
+       0.253,
+       0.805
+      ],
+      "base": [
+       0.43,
+       0.859
+      ],
+      "head": [
+       0.502,
+       0.964
+      ],
+      "glow": [
+       [
+        0.402,
+        0.927,
+        0.116
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "victory",
+    "pose": "standing",
+    "stand": [
+     0.491,
+     0.398
+    ],
+    "points": {
+     "head": [
+      0.504,
+      0.472
+     ],
+     "mouth": [
+      0.544,
+      0.487
+     ],
+     "neck": [
+      0.489,
+      0.566
+     ],
+     "chest": [
+      0.51,
+      0.635
+     ],
+     "handB": [
+      0.323,
+      0.692
+     ],
+     "belt": [
+      0.578,
+      0.71
+     ],
+     "ground": [
+      0.555,
+      0.983
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "haft",
+      "grip": [
+       0.323,
+       0.692
+      ],
+      "base": [
+       0.318,
+       0.854
+      ],
+      "head": [
+       0.174,
+       0.869
+      ],
+      "glow": [
+       [
+        0.237,
+        0.865,
+        0.115
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,650 @@
+{
+ "set": "dragonkin-man/draconic",
+ "kind": "mercs",
+ "group": 0,
+ "roles": [
+  "idle",
+  "idle-b",
+  "windup",
+  "attack",
+  "hurt",
+  "celebrate"
+ ],
+ "model": "haiku",
+ "rep": 2,
+ "seconds": 54.6,
+ "tokens_in": 6119,
+ "tokens_out": 12143,
+ "usd": 0.006683,
+ "extra": {
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 361,
+   "cache_read_input_tokens": 5756,
+   "output_tokens": 12143,
+   "output_tokens_details": {
+    "thinking_tokens": 9990
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 361,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 12143,
+     "cache_read_input_tokens": 5756,
+     "cache_creation_input_tokens": 361,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 361
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cli_cost": 0.006201459999999999,
+  "modelUsage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 12143,
+    "cacheReadInputTokens": 5756,
+    "cacheCreationInputTokens": 361,
+    "webSearchRequests": 0,
+    "costUSD": 0.006201459999999999,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 9990,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 361,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  }
+ },
+ "answer": {
+  "cells": [
+   {
+    "cell": "idle",
+    "pose": "standing",
+    "stand": [
+     0.46,
+     0.15
+    ],
+    "points": {
+     "head": [
+      0.51,
+      0.24
+     ],
+     "mouth": [
+      0.56,
+      0.31
+     ],
+     "neck": [
+      0.51,
+      0.44
+     ],
+     "chest": [
+      0.51,
+      0.47
+     ],
+     "handF": [
+      0.6,
+      0.58
+     ],
+     "handB": [
+      0.39,
+      0.61
+     ],
+     "belt": [
+      0.51,
+      0.56
+     ],
+     "ground": [
+      0.51,
+      0.97
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "blade",
+      "grip": [
+       0.39,
+       0.62
+      ],
+      "base": [
+       0.37,
+       0.68
+      ],
+      "tip": [
+       0.31,
+       0.98
+      ],
+      "glow": [
+       [
+        0.37,
+        0.68,
+        0.015
+       ],
+       [
+        0.35,
+        0.78,
+        0.015
+       ],
+       [
+        0.33,
+        0.88,
+        0.015
+       ],
+       [
+        0.31,
+        0.96,
+        0.015
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.62,
+      "y": 0.24,
+      "w": 0.12,
+      "h": 0.17,
+      "color": "#b070ff",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "idle-b",
+    "pose": "standing",
+    "stand": [
+     0.46,
+     0.15
+    ],
+    "points": {
+     "head": [
+      0.5,
+      0.24
+     ],
+     "mouth": [
+      0.55,
+      0.31
+     ],
+     "neck": [
+      0.5,
+      0.44
+     ],
+     "chest": [
+      0.5,
+      0.47
+     ],
+     "handF": [
+      0.59,
+      0.58
+     ],
+     "handB": [
+      0.38,
+      0.61
+     ],
+     "belt": [
+      0.5,
+      0.56
+     ],
+     "ground": [
+      0.5,
+      0.97
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "blade",
+      "grip": [
+       0.38,
+       0.64
+      ],
+      "base": [
+       0.36,
+       0.69
+      ],
+      "tip": [
+       0.31,
+       0.98
+      ],
+      "glow": [
+       [
+        0.36,
+        0.69,
+        0.015
+       ],
+       [
+        0.35,
+        0.79,
+        0.015
+       ],
+       [
+        0.33,
+        0.88,
+        0.015
+       ],
+       [
+        0.31,
+        0.96,
+        0.015
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.62,
+      "y": 0.24,
+      "w": 0.12,
+      "h": 0.17,
+      "color": "#b070ff",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "windup",
+    "pose": "standing",
+    "stand": [
+     0.44,
+     0.16
+    ],
+    "points": {
+     "head": [
+      0.46,
+      0.24
+     ],
+     "mouth": [
+      0.52,
+      0.3
+     ],
+     "neck": [
+      0.45,
+      0.42
+     ],
+     "chest": [
+      0.46,
+      0.5
+     ],
+     "handF": [
+      0.44,
+      0.44
+     ],
+     "handB": [
+      0.4,
+      0.49
+     ],
+     "belt": [
+      0.46,
+      0.58
+     ],
+     "ground": [
+      0.54,
+      0.97
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "blade",
+      "grip": [
+       0.41,
+       0.46
+      ],
+      "base": [
+       0.4,
+       0.41
+      ],
+      "tip": [
+       0.36,
+       0.03
+      ],
+      "glow": [
+       [
+        0.4,
+        0.41,
+        0.015
+       ],
+       [
+        0.39,
+        0.27,
+        0.015
+       ],
+       [
+        0.37,
+        0.14,
+        0.015
+       ],
+       [
+        0.36,
+        0.05,
+        0.015
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.64,
+      "y": 0.24,
+      "w": 0.12,
+      "h": 0.17,
+      "color": "#b070ff",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "attack",
+    "pose": "lunging",
+    "stand": [
+     0.2,
+     0.13
+    ],
+    "points": {
+     "head": [
+      0.26,
+      0.37
+     ],
+     "mouth": [
+      0.31,
+      0.4
+     ],
+     "neck": [
+      0.25,
+      0.51
+     ],
+     "chest": [
+      0.26,
+      0.54
+     ],
+     "handF": [
+      0.38,
+      0.44
+     ],
+     "handB": [
+      0.28,
+      0.51
+     ],
+     "belt": [
+      0.24,
+      0.68
+     ],
+     "ground": [
+      0.2,
+      0.95
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "blade",
+      "grip": [
+       0.39,
+       0.47
+      ],
+      "base": [
+       0.42,
+       0.48
+      ],
+      "tip": [
+       0.57,
+       0.52
+      ],
+      "glow": [
+       [
+        0.42,
+        0.48,
+        0.015
+       ],
+       [
+        0.47,
+        0.49,
+        0.015
+       ],
+       [
+        0.52,
+        0.5,
+        0.015
+       ],
+       [
+        0.57,
+        0.52,
+        0.015
+       ]
+      ],
+      "swing": [
+       0.47,
+       0.27
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.56,
+      "y": 0.41,
+      "w": 0.16,
+      "h": 0.24,
+      "color": "#c080ff",
+      "strength": 3
+     },
+     {
+      "type": "magic",
+      "x": 0.42,
+      "y": 0.27,
+      "w": 0.14,
+      "h": 0.2,
+      "color": "#b070ff",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "hurt",
+    "pose": "standing",
+    "stand": [
+     0.4,
+     0.14
+    ],
+    "points": {
+     "head": [
+      0.4,
+      0.3
+     ],
+     "mouth": [
+      0.46,
+      0.32
+     ],
+     "neck": [
+      0.45,
+      0.45
+     ],
+     "chest": [
+      0.5,
+      0.47
+     ],
+     "handF": [
+      0.61,
+      0.33
+     ],
+     "handB": [
+      0.5,
+      0.52
+     ],
+     "belt": [
+      0.51,
+      0.62
+     ],
+     "ground": [
+      0.55,
+      0.93
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "blade",
+      "grip": [
+       0.61,
+       0.3
+      ],
+      "base": [
+       0.62,
+       0.33
+      ],
+      "tip": [
+       0.8,
+       0.89
+      ],
+      "glow": [
+       [
+        0.62,
+        0.33,
+        0.015
+       ],
+       [
+        0.66,
+        0.47,
+        0.015
+       ],
+       [
+        0.73,
+        0.66,
+        0.015
+       ],
+       [
+        0.8,
+        0.87,
+        0.015
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.34,
+      "y": 0.3,
+      "w": 0.12,
+      "h": 0.17,
+      "color": "#b070ff",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "celebrate",
+    "pose": "standing",
+    "stand": [
+     0.48,
+     0.13
+    ],
+    "points": {
+     "head": [
+      0.48,
+      0.18
+     ],
+     "mouth": [
+      0.53,
+      0.23
+     ],
+     "neck": [
+      0.48,
+      0.34
+     ],
+     "chest": [
+      0.47,
+      0.42
+     ],
+     "handF": [
+      0.7,
+      0.17
+     ],
+     "handB": [
+      0.42,
+      0.61
+     ],
+     "belt": [
+      0.49,
+      0.59
+     ],
+     "ground": [
+      0.49,
+      0.97
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "blade",
+      "grip": [
+       0.41,
+       0.6
+      ],
+      "base": [
+       0.4,
+       0.66
+      ],
+      "tip": [
+       0.32,
+       0.96
+      ],
+      "glow": [
+       [
+        0.4,
+        0.66,
+        0.015
+       ],
+       [
+        0.37,
+        0.76,
+        0.015
+       ],
+       [
+        0.34,
+        0.86,
+        0.015
+       ],
+       [
+        0.32,
+        0.95,
+        0.015
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.62,
+      "y": 0.17,
+      "w": 0.12,
+      "h": 0.17,
+      "color": "#b070ff",
+      "strength": 2
+     }
+    ]
+   }
+  ],
+  "skull_top": 75
+ }
+}

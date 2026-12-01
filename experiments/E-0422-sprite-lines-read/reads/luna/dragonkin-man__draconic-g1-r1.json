@@ -1,0 +1,467 @@
+{
+ "set": "dragonkin-man/draconic",
+ "kind": "mercs",
+ "group": 1,
+ "roles": [
+  "walk",
+  "walk-b",
+  "work",
+  "work-b",
+  "rest",
+  "leisure"
+ ],
+ "model": "luna",
+ "rep": 1,
+ "seconds": 11.6,
+ "tokens_in": 3416,
+ "tokens_out": 1582,
+ "usd": 0.001133,
+ "extra": {
+  "prompt_tokens": 3416,
+  "completion_tokens": 1582,
+  "total_tokens": 4998,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 422,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "answer": {
+  "cells": [
+   {
+    "cell": "walk",
+    "pose": "walking",
+    "stand": [
+     0.46,
+     0.11
+    ],
+    "points": {
+     "head": [
+      0.48,
+      0.22
+     ],
+     "mouth": [
+      0.54,
+      0.27
+     ],
+     "neck": [
+      0.5,
+      0.34
+     ],
+     "chest": [
+      0.48,
+      0.45
+     ],
+     "handF": [
+      0.66,
+      0.55
+     ],
+     "handB": [
+      0.39,
+      0.52
+     ],
+     "belt": [
+      0.48,
+      0.65
+     ],
+     "ground": [
+      0.49,
+      0.98
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.67,
+       0.56
+      ],
+      "glow": [
+       [
+        0.67,
+        0.56,
+        0.025
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.63,
+      "y": 0.25,
+      "w": 0.13,
+      "h": 0.2,
+      "color": "#bc54ff",
+      "strength": 3
+     }
+    ]
+   },
+   {
+    "cell": "walk-b",
+    "pose": "walking",
+    "stand": [
+     0.46,
+     0.11
+    ],
+    "points": {
+     "head": [
+      0.48,
+      0.22
+     ],
+     "mouth": [
+      0.54,
+      0.27
+     ],
+     "neck": [
+      0.5,
+      0.34
+     ],
+     "chest": [
+      0.48,
+      0.45
+     ],
+     "handF": [
+      0.66,
+      0.55
+     ],
+     "handB": [
+      0.39,
+      0.52
+     ],
+     "belt": [
+      0.48,
+      0.65
+     ],
+     "ground": [
+      0.49,
+      0.98
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.67,
+       0.56
+      ],
+      "glow": [
+       [
+        0.67,
+        0.56,
+        0.025
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.63,
+      "y": 0.25,
+      "w": 0.13,
+      "h": 0.2,
+      "color": "#bc54ff",
+      "strength": 3
+     }
+    ]
+   },
+   {
+    "cell": "work",
+    "pose": "standing",
+    "stand": [
+     0.44,
+     0.11
+    ],
+    "points": {
+     "head": [
+      0.47,
+      0.22
+     ],
+     "mouth": [
+      0.53,
+      0.27
+     ],
+     "neck": [
+      0.49,
+      0.34
+     ],
+     "chest": [
+      0.48,
+      0.45
+     ],
+     "handF": [
+      0.64,
+      0.47
+     ],
+     "handB": [
+      0.52,
+      0.48
+     ],
+     "belt": [
+      0.49,
+      0.64
+     ],
+     "ground": [
+      0.49,
+      0.98
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "focus",
+      "grip": [
+       0.61,
+       0.49
+      ],
+      "emit": [
+       0.64,
+       0.43
+      ],
+      "glow": [
+       [
+        0.62,
+        0.47,
+        0.055
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.65,
+      "y": 0.26,
+      "w": 0.13,
+      "h": 0.2,
+      "color": "#bc54ff",
+      "strength": 3
+     }
+    ]
+   },
+   {
+    "cell": "work-b",
+    "pose": "standing",
+    "stand": [
+     0.44,
+     0.13
+    ],
+    "points": {
+     "head": [
+      0.49,
+      0.24
+     ],
+     "mouth": [
+      0.55,
+      0.29
+     ],
+     "neck": [
+      0.5,
+      0.36
+     ],
+     "chest": [
+      0.48,
+      0.48
+     ],
+     "handF": [
+      0.64,
+      0.51
+     ],
+     "handB": [
+      0.52,
+      0.52
+     ],
+     "belt": [
+      0.49,
+      0.67
+     ],
+     "ground": [
+      0.49,
+      0.98
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "focus",
+      "grip": [
+       0.61,
+       0.54
+      ],
+      "emit": [
+       0.66,
+       0.48
+      ],
+      "glow": [
+       [
+        0.63,
+        0.52,
+        0.055
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.66,
+      "y": 0.29,
+      "w": 0.14,
+      "h": 0.23,
+      "color": "#bc54ff",
+      "strength": 3
+     }
+    ]
+   },
+   {
+    "cell": "rest",
+    "pose": "sitting",
+    "stand": [
+     0.49,
+     0.13
+    ],
+    "points": {
+     "head": [
+      0.49,
+      0.42
+     ],
+     "mouth": [
+      0.55,
+      0.45
+     ],
+     "neck": [
+      0.51,
+      0.49
+     ],
+     "chest": [
+      0.49,
+      0.57
+     ],
+     "handF": [
+      0.64,
+      0.49
+     ],
+     "handB": [
+      0.42,
+      0.56
+     ],
+     "belt": [
+      0.49,
+      0.75
+     ],
+     "ground": [
+      0.5,
+      0.98
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.64,
+       0.49
+      ],
+      "glow": [
+       [
+        0.64,
+        0.49,
+        0.025
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.43,
+      "y": 0.52,
+      "w": 0.13,
+      "h": 0.16,
+      "color": "#bc54ff",
+      "strength": 3
+     }
+    ]
+   },
+   {
+    "cell": "leisure",
+    "pose": "sitting",
+    "stand": [
+     0.49,
+     0.13
+    ],
+    "points": {
+     "head": [
+      0.49,
+      0.43
+     ],
+     "mouth": [
+      0.55,
+      0.46
+     ],
+     "neck": [
+      0.51,
+      0.5
+     ],
+     "chest": [
+      0.49,
+      0.58
+     ],
+     "handF": [
+      0.65,
+      0.62
+     ],
+     "handB": [
+      0.42,
+      0.62
+     ],
+     "belt": [
+      0.49,
+      0.77
+     ],
+     "ground": [
+      0.5,
+      0.98
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.65,
+       0.62
+      ],
+      "glow": [
+       [
+        0.65,
+        0.62,
+        0.025
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.75,
+      "y": 0.76,
+      "w": 0.14,
+      "h": 0.22,
+      "color": "#bc54ff",
+      "strength": 3
+     }
+    ]
+   }
+  ]
+ }
+}

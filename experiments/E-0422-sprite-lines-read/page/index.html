@@ -1,0 +1,229 @@
+<title>Unit Art Pipeline</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+/* VOICE work: a proposal with its test results, for the designer to pick from
+   IDEA the sprite sheet's own head line: yellow template line, white true skull, cyan read
+   PICTURE the error bars (cm off the true skull) per system with cost beside, then the 12-unit lineup
+   COLOUR white ground, ink, cyan for the read, amber for the template line, slate for sprite plates
+   TYPE Figtree 800 + Figtree
+   LAYOUT finding and chart first; then three parts (read, cost, regenerate) as bands; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101215);--ink:light-dark(#14161a,#e9ebef);--mut:light-dark(#5b6170,#9aa1ae);--rule:light-dark(#dfe2e8,#2a2e36);--panel:light-dark(#f4f6f9,#181b20);--read:light-dark(#0891a8,#3fd3ea);--line:light-dark(#b98a00,#f2c230);--bad:light-dark(#c2410c,#ff8a5c);--slate:#2f3238;--good:light-dark(#0a7d4f,#43d18f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 12px;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(24px,2.8vw,32px);line-height:1.1;letter-spacing:-.015em;margin:0 0 10px;font-weight:800;text-wrap:balance}
+h3{font-size:18px;margin:18px 0 6px}
+p{margin:0 0 12px;max-width:72ch}
+.lede{font-size:18px;color:var(--ink)}
+.mut{color:var(--mut)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,3vw,44px);align-items:start}
+.ask{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:16px 18px}
+.ask ol{margin:6px 0 0;padding-left:20px}.ask li{margin:4px 0}
+.chart{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr) 5.2em;gap:10px;align-items:center}
+.row .nm{font-weight:600;font-size:15px;line-height:1.2}.row .nm small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.track{position:relative;height:26px;background:var(--panel);border-radius:5px}
+.bar{position:absolute;left:0;top:0;bottom:0;border-radius:5px}
+.worst{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--bad);border-radius:2px}
+.val{position:absolute;top:3px;font-weight:800;font-size:14px;white-space:nowrap;padding-left:6px}
+.cost{font-variant-numeric:tabular-nums;text-align:right;font-weight:600;white-space:nowrap}
+.cost small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mut);margin-top:6px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:5px}
+.plate{background:var(--slate);border-radius:10px;overflow-x:auto;padding:10px}
+.plate img{display:block;max-width:none;height:clamp(150px,18vw,200px);width:auto}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:10px 0 0}
+.dash{display:inline-block;width:26px;height:0;border-top:3px dashed;vertical-align:4px;margin-right:6px}
+.solid{display:inline-block;width:26px;height:0;border-top:3px solid;vertical-align:4px;margin-right:6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--rule);border-radius:10px;padding:14px 16px;background:var(--bg)}
+.card b.big{display:block;font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--mut);font-size:13px}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.pick td{background:color-mix(in srgb,var(--read) 10%,transparent)}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;counter-reset:s}
+.st{position:relative;padding:14px 14px 14px 16px;border-top:4px solid var(--read);background:var(--panel)}
+.st:nth-child(1){border-color:var(--line)}
+.st+.st{border-left:1px solid var(--rule)}
+.st h4{margin:0 0 4px;font-size:16px}.st p{font-size:14px;margin:0 0 6px;color:var(--mut)}
+.st .who{font-size:13px;font-weight:600;color:var(--ink)}
+.band.alt{background:var(--panel)}
+.band.alt .card{background:var(--bg)}
+ul.tight{margin:6px 0 12px;padding-left:20px}ul.tight li{margin:3px 0}
+.q{border-left:4px solid var(--line);padding:6px 0 6px 14px;margin:10px 0}
+code{font-size:14px;background:var(--panel);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.ruler img{border-radius:8px;width:100%;height:auto}
+@media(max-width:900px){.top,.two{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:minmax(0,1fr)}.st+.st{border-left:0}.three{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.row{grid-template-columns:7.4em minmax(0,1fr) 4.4em}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--mut);font-size:13px}}
+</style>
+
+<section class="band"><div class="wrap top">
+  <div>
+    <h1>Keep the head line, add one Luna read: heights come out twice as true</h1>
+    <p class="lede">Tested on 12 drawn sheets (7 mercs, 5 foes). The template's head line alone leaves units on average 8.7 cm off their height, because the image model touches the line with ears, horns, hair or a helmet. A Luna read of the idle head, checked against that line, gets it to 4.4 cm for about half a cent a sheet, and the same call still does the effects read.</p>
+    <div class="ask">
+      <b>What I propose</b>
+      <ol>
+        <li><b>The read:</b> gpt-6-luna at medium effort, one call per six-frame montage as today, plus a ruler image of the idle head. One scale for the whole sheet; feet from the pixels.</li>
+        <li><b>The cost split:</b> splash + faces for every potential recruit (about $0.018), and the sheet + read only on hire (about $0.04).</li>
+        <li><b>Regenerate:</b> deal the look from the art tables, store it, have Luna write the spec and poses from dealt examples, then draw, read and store. About $0.06 and two minutes a merc.</li>
+      </ol>
+    </div>
+  </div>
+  <div>
+    <h3 style="margin-top:4px">Idle head line, cm off the true skull top</h3>
+    <div class="chart" id="chart"></div>
+    <div class="key"><span><span class="sw" style="background:var(--read)"></span>average miss</span><span><span class="sw" style="background:var(--bad)"></span>worst miss</span><span>right column: cost per montage call, seconds</span></div>
+    <p class="mut" style="font-size:13px;margin-top:8px">Truth is my label of the skull top on each idle frame, read off a full-size ruler (ears, horns, crests, plumes and spikes left out; ±2 cm). 24 reads per model (each sheet read twice), Sol once. "With check" falls back to the template line when the read is more than 30 cm off it.</p>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="plate"><img src="lineup.jpg" alt="Twelve idle sprites on one ground at one scale, each with three head lines: the template line, the true skull top, and Luna's read"></div>
+  <div class="legend"><span><span class="dash" style="color:#f2c230"></span>template line: where the sheet asked the head to be (the line system)</span><span><span class="solid" style="color:#9aa1ae"></span>true skull top (my label)</span><span><span class="dash" style="color:#3fd3ea"></span>Luna's read, with the check</span></div>
+  <p class="mut" style="margin-top:8px">Plain-haired humans meet their line within 3 cm. The dragonkin's horns, the wolfkin's ears, the drake's horns, the bear's ears and the orc's topknot sit on the line instead of the skull, so those units are drawn 10 to 22 cm short. The read sees the skull and fixes the scale.</p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>1. The read: one call per sheet montage, lines and effects together</h2>
+  <div class="two">
+    <div>
+      <p>The call is today's effects read (<code>tools/fx-read.py</code>: body points, items, glow, sources, swing points), with three things added:</p>
+      <ul class="tight">
+        <li><b>A ruler image of the idle head</b> at full size, ticks every 5 px. The model names the tick at the skull top ("skull_top"). On a montage the cells are too small for this: Luna's per-cell head line missed by 15 cm on average.</li>
+        <li><b>A "stand" point per cell</b>, where the head would be if the unit stood up. It is coarse (Luna misses by 17 cm on bent poses), so it only checks the ruler read: when the two disagree by more than 12 cm, the template line is kept. That caught all 3 of Luna's wild misses in 24, with 3 false alarms that also just keep the line.</li>
+        <li><b>A "pose" word per cell</b> (standing, crouching, lying, flying...). This marks the frames where the feet leave the ground.</li>
+      </ul>
+      <h3>What code does with it</h3>
+      <ul class="tight">
+        <li><b>One scale per sheet</b>, from the idle skull: <code>k = height_cm × px_per_cm / (ground − skull_top)</code>. Not per frame: two reads of the same frame differ by 11 cm (Luna) or 6 cm (Haiku), so a per-frame scale would make the sprite pulse between frames.</li>
+        <li><b>The ground from the pixels</b> (the lowest opaque row under the read's ground point). The read's own ground is within 2 cm (Luna), so it is used only when the pose word says the unit is off the ground.</li>
+        <li><b>Stored with the sheet:</b> <code>skull_top</code>, <code>height_cm</code>, the source (read, or line when checked out), and the effects points as today's <code>.fx.json</code>.</li>
+        <li><b>Imported art with no template</b> (point 196): the same read. When it fails the check, the skull falls back to the alpha top less a share for headgear, and the player can nudge the height.</li>
+      </ul>
+    </div>
+    <div class="ruler">
+      <img src="ruler.jpg" alt="The wolfkin's idle head on a pixel ruler, the second image the model sees">
+      <p class="mut" style="font-size:13px;margin-top:6px">The second image in the call (wolfkin, shrunk here). Luna at medium effort read 75 and 80 for a true 75; at low effort it once read 10.</p>
+    </div>
+  </div>
+  <h3>The models, side by side</h3>
+  <div class="scroll"><table class="stack" id="models"></table></div>
+  <p class="mut" style="font-size:13px;margin-top:8px">Effects quality is fx-read's own code checks on the 72 frames of the idle montages, and each point's distance from Sol's read (the best reader here) as a share of the figure's height. Haiku runs through the Claude CLI at $0.10 / $0.50 a million tokens, the same list price as Luna. It costs more here because it thinks for 4,000 to 7,000 tokens a call; with thinking off it would be cheaper but was not tested. Haiku's GPT counterpart by price is Luna; Sol ($2 / $10) is priced with Sonnet. Nano was not tried, per your call.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>2. What a merc's art costs: splash with faces, then the sheet</h2>
+  <div class="three" id="costs"></div>
+  <div class="two" style="margin-top:20px">
+    <div>
+      <h3>Your split: splash for every potential recruit, sheet on hire</h3>
+      <p>The splash with its four faces is one image and the cheapest part, so drawing it for every candidate is affordable. It is drawn when the candidate is dealt, before the player sees them (the preload rule). The sheet and read start when the merc is hired, or when a captive is made a thrall or merc. Until they land, about two minutes later, the unit uses its splash and a silhouette on the stage.</p>
+      <p>How many candidates a game deals is the open number. Your playtests' call log has 747 recruit calls against 541 week reports (re-asks included), so about one a week. The auto-player meets one about every 6 weeks.</p>
+    </div>
+    <div>
+      <h3>A 100-week game, drawn in play (direct API)</h3>
+      <div class="scroll"><table id="game"></table></div>
+      <p class="mut" style="font-size:13px;margin-top:8px">In play, art has to go direct; the Batch API is half price but takes 30 to 100 minutes. Prices are gpt-image-2.5-sunburst at medium, measured in E-0213 and E-0401. The newer 2.6 models have not been priced or tried.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>3. Regenerate: deal the character, write the poses, draw, read</h2>
+  <p>This is what the edit and regenerate features need. A merc stores what it is drawn from, so the art can be redrawn on demand and every edit has a home. It is the E-0208 table, E-0213 specs and E-0391 cutter pipeline, run for one unit in play.</p>
+  <div class="flow" id="flow"></div>
+  <div class="two" style="margin-top:22px">
+    <div>
+      <h3>Poses come from dealt inspirations, not a blank page</h3>
+      <p>Luna writes every pose slot (splash, idle, wind-up, attack, hurt, victory, serious, leisure, rest A/B, work A/B) and the four faces. For each slot the engine deals what to build on:</p>
+      <ul class="tight">
+        <li><b>2–3 example lines</b> from the 540 accepted E-0213 specs of the same fight style, taken from other races so they are not copied. These carry what worked: the weapon's place, the feet, how it fits one cell.</li>
+        <li><b>The splash pose ideas</b> per weapon from the E-0041 research (Fire Emblem Heroes, Live A Hero), filtered by build: heavy builds plant wide, lean builds twist and leap.</li>
+        <li><b>The work job</b> for the trade from E-0213's work list, and the leisure and rest picks from the unit's traits, so the leisure moment is theirs.</li>
+        <li><b>The pose rules</b>, cut to about twelve lines for a cheap model: say where the feet are, place the weapon in every pose, fit one cell, keep raised things at head height or below, same clothes except hurt, one gaze, the companion sized and placed.</li>
+      </ul>
+      <p>The code checks from E-0213 (<code>spec-check.mjs</code>) run on the answer. A slot that fails falls back to the template's default line for it: one call, no re-roll.</p>
+    </div>
+    <div>
+      <h3>Stored on the unit, and what each edit does</h3>
+      <div class="scroll"><table class="stack" id="edits"></table></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>For you to decide</h2>
+  <div class="three">
+    <div class="card"><b>What does regenerate keep?</b><p class="mut" style="margin-top:6px">My pick: it keeps who the merc is (race, gender, name, height, archetype, lore, fight style) and re-deals the look (colours, clothes, hair, body). The new art shows next to the old one, with <i>Keep new</i> and <i>Keep old</i> buttons.</p></div>
+    <div class="card"><b>Does an archetype edit change more than the art?</b><p class="mut" style="margin-top:6px">My pick: it is stored and steers the next regenerate (the deal and the writing), and the merc's lore line stays as the player wrote it. Or should it also re-roll the personality text?</p></div>
+    <div class="card"><b>Next test before building</b><p class="mut" style="margin-top:6px">Six mercs regenerated end to end (deal, Luna spec, splash, sheet, read), shown in a gallery for you to judge the Luna-written poses against the Opus-written ones. About $0.40 direct.</p></div>
+  </div>
+  <p class="mut" style="font-size:13px;margin-top:16px">E-0422 (experiments/E-0422-sprite-lines-read): spent $0.44 of OpenAI (Luna $0.14, Sol $0.30) and $0.34 of Haiku through the CLI. Nothing in the game changed.</p>
+</div></section>
+
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SYS = [
+  {n:'Line system', s:'template line alone (today)', mae:8.7, worst:22.4, cost:'free', t:'', col:'var(--line)'},
+  {n:'Luna, low', s:'ruler read', mae:12.3, worst:58.8, cost:'$0.0013', t:'11 s', col:'var(--read)'},
+  {n:'Luna, medium', s:'ruler read', mae:9.1, worst:58.8, cost:'$0.0025', t:'28 s', col:'var(--read)'},
+  {n:'Luna, medium', s:'with the check', mae:4.4, worst:19.1, cost:'$0.0025', t:'28 s', col:'var(--read)', pick:1},
+  {n:'Haiku', s:'ruler read', mae:4.8, worst:14.5, cost:'$0.0058', t:'47 s', col:'var(--read)'},
+  {n:'Sol', s:'ruler read', mae:2.8, worst:12.3, cost:'$0.025', t:'27 s', col:'var(--read)'},
+];
+const MAX = 60;
+document.getElementById('chart').innerHTML = SYS.map(r => `<div class="row"><div class="nm">${r.pick ? '★ ' : ''}${esc(r.n)}<small>${esc(r.s)}</small></div><div class="track"><div class="bar" style="width:${r.mae / MAX * 100}%;background:${r.col};opacity:${r.pick ? 1 : .55}"></div><div class="worst" style="left:calc(${Math.min(r.worst, MAX) / MAX * 100}% - 2px)" title="worst ${r.worst} cm"></div><div class="val" style="left:${r.mae / MAX * 100}%">${r.mae} cm</div></div><div class="cost">${esc(r.cost)}<small>${esc(r.t)}</small></div></div>`).join('');
+
+const M = [
+  ['Model', 'Head line, avg / worst', 'Within 5 cm', 'Effects flags per frame', 'Items failed', 'Points vs Sol (median)', 'Per montage', 'Per sheet', 'Time'],
+  ['gpt-6-luna, low', '12.3 / 58.8 cm', '13 of 24', '0.38', '5', '6.0%', '$0.0013', '≈ $0.003', '11 s'],
+  ['gpt-6-luna, medium ★', '4.4 / 19.1 cm (with check)', '17 of 24', '0.14', '1', '4.5%', '$0.0025', '≈ $0.005', '28 s', 1],
+  ['Claude Haiku 5.5', '4.8 / 14.5 cm', '17 of 24', '0.22', '3', '4.9%', '$0.0058', '≈ $0.010', '47 s'],
+  ['gpt-6.1-sol, low', '2.8 / 12.3 cm', '10 of 12', '0.25', '0', '(reference)', '$0.025', '≈ $0.045', '27 s'],
+];
+const H = M[0];
+document.getElementById('models').innerHTML = `<thead><tr>${H.map((h, i) => `<th${i > 1 ? ' class="n"' : ''}>${esc(h)}</th>`).join('')}</tr></thead><tbody>${M.slice(1).map(r => `<tr${r[9] ? ' class="pick"' : ''}>${r.slice(0, 9).map((c, i) => `<td data-l="${esc(H[i])}"${i > 1 ? ' class="n"' : ''}>${i === 0 ? '<b>' + esc(c) + '</b>' : esc(c)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+
+const C = [
+  ['Splash + 4 faces', '$0.018', 'one image, direct · $0.009 on Batch', 'Every potential recruit and captive, when dealt'],
+  ['Sprite sheet', '$0.035', 'edit with the template and the splash, direct · $0.017 on Batch', 'On hire, or when a captive becomes a thrall or merc'],
+  ['The read', '$0.005', 'two Luna calls (lines + effects)', 'With the sheet; again only when art is imported'],
+];
+document.getElementById('costs').innerHTML = C.map(c => `<div class="card"><span class="mut" style="font-size:14px">${esc(c[0])}</span><b class="big">${esc(c[1])}</b><p class="mut" style="font-size:14px;margin:4px 0 8px">${esc(c[2])}</p><p style="font-size:14px;margin:0">${esc(c[3])}</p></div>`).join('');
+
+const G = [['', 'Few candidates', 'Many candidates'], ['Candidates dealt (splash each)', '17', '100'], ['Splashes', '$0.30', '$1.75'], ['Hires (sheet + read each)', '15', '30'], ['Sheets and reads', '$0.60', '$1.20'], ['A few regenerates (10)', '$0.60', '$0.60'], ['Total', '$1.50', '$3.55']];
+document.getElementById('game').innerHTML = `<thead><tr>${G[0].map((h, i) => `<th${i ? ' class="n"' : ''}>${esc(h)}</th>`).join('')}</tr></thead><tbody>${G.slice(1).map((r, k) => `<tr>${r.map((c, i) => `<td${i ? ' class="n"' : ''}>${k === G.length - 2 ? '<b>' + esc(c) + '</b>' : esc(c)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+
+const F = [
+  ['Deal', 'Engine, stored', 'Race and gender (kept), body type, archetype family and twist, clothing family and subtype, a three-colour scheme with hex, species, fur and hair for kin, bulge, gear from the fight style, work trade, beast form, height. Weighted by the E-0208 quotas, and away from looks the company already has.'],
+  ['Write', 'One Luna call, stored', 'From the deal and the merc\'s game facts: the name line, body, face, details, clothes, faces, and every pose slot, built on the dealt inspirations. The spec checks run on it.'],
+  ['Splash', 'Image, about 40 s', 'Splash with four faces, from the spec (the E-0213 splash prompt).'],
+  ['Sheet', 'Image edit, about 70 s', 'The 14-box sheet on the template with the head line at the stored height, and the splash as the look reference. Then the cutter.'],
+  ['Read', 'Luna, two calls', 'Lines and effects as in part 1: the scale, ground, points, glow and sources are stored beside the frames.'],
+];
+document.getElementById('flow').innerHTML = F.map(f => `<div class="st"><h4>${esc(f[0])}</h4><p class="who">${esc(f[1])}</p><p>${esc(f[2])}</p></div>`).join('');
+
+const E = [
+  ['Field', 'Stored as', 'When the player edits it'],
+  ['Name', 'text', 'Shown at once; the writing calls use it from then on.'],
+  ['Height', 'cm', 'Rescales the sprite and splash at once from the stored skull line. No redraw.'],
+  ['Archetype', 'one of the table\'s families', 'Stored; steers the next regenerate\'s deal and writing.'],
+  ['Lore', 'text', 'Shown at once; the writing calls read it.'],
+  ['Look deal', 'the dealt fields', 'Not edited by hand; regenerate re-deals it.'],
+  ['Spec and poses', 'the written spec', 'Rewritten by regenerate.'],
+  ['Art', 'splash, faces, frames, read, version', 'Regenerate draws a new set; the old one stays until the player keeps one.'],
+];
+document.getElementById('edits').innerHTML = `<thead><tr>${E[0].map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${E.slice(1).map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(E[0][i])}">${i === 0 ? '<b>' + esc(c) + '</b>' : esc(c)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+}
+</script>

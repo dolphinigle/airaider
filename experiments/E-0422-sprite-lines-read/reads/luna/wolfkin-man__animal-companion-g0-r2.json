@@ -1,0 +1,422 @@
+{
+ "set": "wolfkin-man/animal-companion",
+ "kind": "mercs",
+ "group": 0,
+ "roles": [
+  "idle",
+  "idle-b",
+  "windup",
+  "attack",
+  "hurt",
+  "celebrate"
+ ],
+ "model": "luna",
+ "rep": 2,
+ "seconds": 9.5,
+ "tokens_in": 3343,
+ "tokens_out": 1441,
+ "usd": 0.001055,
+ "extra": {
+  "prompt_tokens": 3343,
+  "completion_tokens": 1441,
+  "total_tokens": 4784,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 479,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "answer": {
+  "cells": [
+   {
+    "cell": "idle",
+    "pose": "standing",
+    "stand": [
+     0.53,
+     0.12
+    ],
+    "points": {
+     "head": [
+      0.6,
+      0.25
+     ],
+     "mouth": [
+      0.63,
+      0.29
+     ],
+     "neck": [
+      0.57,
+      0.38
+     ],
+     "chest": [
+      0.59,
+      0.49
+     ],
+     "handF": [
+      0.71,
+      0.57
+     ],
+     "handB": [
+      0.35,
+      0.57
+     ],
+     "belt": [
+      0.58,
+      0.61
+     ],
+     "ground": [
+      0.54,
+      0.96
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "companion",
+      "strike": [
+       0.76,
+       0.87
+      ],
+      "glow": [
+       [
+        0.76,
+        0.87,
+        0.035
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "idle-b",
+    "pose": "standing",
+    "stand": [
+     0.53,
+     0.12
+    ],
+    "points": {
+     "head": [
+      0.6,
+      0.25
+     ],
+     "mouth": [
+      0.63,
+      0.29
+     ],
+     "neck": [
+      0.57,
+      0.38
+     ],
+     "chest": [
+      0.59,
+      0.49
+     ],
+     "handF": [
+      0.71,
+      0.57
+     ],
+     "handB": [
+      0.35,
+      0.57
+     ],
+     "belt": [
+      0.58,
+      0.61
+     ],
+     "ground": [
+      0.54,
+      0.96
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "companion",
+      "strike": [
+       0.76,
+       0.87
+      ],
+      "glow": [
+       [
+        0.76,
+        0.87,
+        0.035
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "windup",
+    "pose": "standing",
+    "stand": [
+     0.53,
+     0.2
+    ],
+    "points": {
+     "head": [
+      0.6,
+      0.37
+     ],
+     "mouth": [
+      0.64,
+      0.4
+     ],
+     "neck": [
+      0.58,
+      0.48
+     ],
+     "chest": [
+      0.58,
+      0.57
+     ],
+     "handF": [
+      0.69,
+      0.62
+     ],
+     "handB": [
+      0.34,
+      0.43
+     ],
+     "belt": [
+      0.56,
+      0.67
+     ],
+     "ground": [
+      0.55,
+      0.96
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "companion",
+      "strike": [
+       0.77,
+       0.74
+      ],
+      "glow": [
+       [
+        0.77,
+        0.74,
+        0.035
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "attack",
+    "pose": "lunging",
+    "stand": [
+     0.48,
+     -0.05
+    ],
+    "points": {
+     "head": [
+      0.3,
+      0.27
+     ],
+     "mouth": [
+      0.32,
+      0.3
+     ],
+     "neck": [
+      0.3,
+      0.36
+     ],
+     "chest": [
+      0.29,
+      0.48
+     ],
+     "handF": [
+      0.54,
+      0.43
+     ],
+     "handB": [
+      0.19,
+      0.48
+     ],
+     "belt": [
+      0.26,
+      0.59
+     ],
+     "ground": [
+      0.33,
+      0.97
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "unarmed",
+      "strike": [
+       0.59,
+       0.41
+      ],
+      "glow": [
+       [
+        0.59,
+        0.41,
+        0.035
+       ]
+      ],
+      "swing": [
+       0.62,
+       0.53
+      ]
+     },
+     {
+      "slot": "off",
+      "shape": "companion",
+      "strike": [
+       0.59,
+       0.6
+      ],
+      "glow": [
+       [
+        0.59,
+        0.6,
+        0.035
+       ]
+      ],
+      "swing": [
+       0.68,
+       0.76
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "hurt",
+    "pose": "standing",
+    "stand": [
+     0.47,
+     0.13
+    ],
+    "points": {
+     "head": [
+      0.47,
+      0.26
+     ],
+     "mouth": [
+      0.49,
+      0.29
+     ],
+     "neck": [
+      0.49,
+      0.39
+     ],
+     "chest": [
+      0.51,
+      0.49
+     ],
+     "handF": [
+      0.7,
+      0.61
+     ],
+     "handB": [
+      0.29,
+      0.64
+     ],
+     "belt": [
+      0.55,
+      0.63
+     ],
+     "ground": [
+      0.54,
+      0.97
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "companion",
+      "strike": [
+       0.69,
+       0.56
+      ],
+      "glow": [
+       [
+        0.69,
+        0.56,
+        0.035
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "celebrate",
+    "pose": "standing",
+    "stand": [
+     0.48,
+     0.12
+    ],
+    "points": {
+     "head": [
+      0.54,
+      0.24
+     ],
+     "mouth": [
+      0.57,
+      0.28
+     ],
+     "neck": [
+      0.52,
+      0.37
+     ],
+     "chest": [
+      0.55,
+      0.48
+     ],
+     "handF": [
+      0.73,
+      0.43
+     ],
+     "handB": [
+      0.34,
+      0.56
+     ],
+     "belt": [
+      0.56,
+      0.62
+     ],
+     "ground": [
+      0.54,
+      0.96
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "companion",
+      "strike": [
+       0.75,
+       0.81
+      ],
+      "glow": [
+       [
+        0.75,
+        0.81,
+        0.035
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,275 @@
+{
+ "set": "dragons",
+ "kind": "foes",
+ "group": 1,
+ "roles": [
+  "cast-windup",
+  "cast",
+  "corpse"
+ ],
+ "model": "haiku",
+ "rep": 2,
+ "seconds": 36.2,
+ "tokens_in": 4801,
+ "tokens_out": 7573,
+ "usd": 0.004267,
+ "extra": {
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 360,
+   "cache_read_input_tokens": 4439,
+   "output_tokens": 7573,
+   "output_tokens_details": {
+    "thinking_tokens": 6804
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 360,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 7573,
+     "cache_read_input_tokens": 4439,
+     "cache_creation_input_tokens": 360,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 360
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cli_cost": 0.00390309,
+  "modelUsage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 7573,
+    "cacheReadInputTokens": 4439,
+    "cacheCreationInputTokens": 360,
+    "webSearchRequests": 0,
+    "costUSD": 0.00390309,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 6804,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 360,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  }
+ },
+ "answer": {
+  "cells": [
+   {
+    "cell": "cast-windup",
+    "pose": "standing",
+    "stand": [
+     0.6,
+     0.37
+    ],
+    "points": {
+     "head": [
+      0.6,
+      0.43
+     ],
+     "mouth": [
+      0.59,
+      0.47
+     ],
+     "neck": [
+      0.58,
+      0.53
+     ],
+     "chest": [
+      0.52,
+      0.67
+     ],
+     "handF": [
+      0.76,
+      0.67
+     ],
+     "handB": [
+      0.55,
+      0.71
+     ],
+     "belt": [
+      0.52,
+      0.81
+     ],
+     "ground": [
+      0.52,
+      0.97
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.59,
+       0.47
+      ],
+      "glow": [
+       [
+        0.59,
+        0.47,
+        0.03
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "flame",
+      "x": 0.54,
+      "y": 0.42,
+      "w": 0.45,
+      "h": 0.14,
+      "color": "#ff8a30",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "cast",
+    "pose": "standing",
+    "stand": [
+     0.31,
+     0.46
+    ],
+    "points": {
+     "head": [
+      0.34,
+      0.52
+     ],
+     "mouth": [
+      0.35,
+      0.58
+     ],
+     "neck": [
+      0.3,
+      0.6
+     ],
+     "chest": [
+      0.25,
+      0.7
+     ],
+     "handF": [
+      0.35,
+      0.76
+     ],
+     "belt": [
+      0.21,
+      0.8
+     ],
+     "ground": [
+      0.15,
+      0.97
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.36,
+       0.6
+      ],
+      "swing": [
+       0.35,
+       0.56
+      ],
+      "glow": [
+       [
+        0.36,
+        0.6,
+        0.03
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "flame",
+      "x": 0.57,
+      "y": 0.65,
+      "w": 0.46,
+      "h": 0.55,
+      "color": "#ffb030",
+      "strength": 3
+     }
+    ]
+   },
+   {
+    "cell": "corpse",
+    "pose": "lying",
+    "stand": [
+     0.46,
+     0.02
+    ],
+    "points": {
+     "head": [
+      0.175,
+      0.91
+     ],
+     "mouth": [
+      0.15,
+      0.94
+     ],
+     "neck": [
+      0.24,
+      0.86
+     ],
+     "chest": [
+      0.44,
+      0.84
+     ],
+     "handF": [
+      0.6,
+      0.93
+     ],
+     "handB": [
+      0.33,
+      0.94
+     ],
+     "belt": [
+      0.5,
+      0.8
+     ],
+     "ground": [
+      0.46,
+      0.96
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.15,
+       0.94
+      ],
+      "glow": [
+       [
+        0.15,
+        0.94,
+        0.03
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "haiku-v2": {
+  "frames": 72,
+  "flags_per_frame": 0.22,
+  "items": 82,
+  "items_failed": 3,
+  "fallback_points": 9,
+  "sources": 26,
+  "vs_sol_median_dist_pct": 4.9,
+  "vs_sol_within_5pct": 0.51,
+  "vs_sol_points_missing": 41
+ },
+ "luna-v2": {
+  "frames": 72,
+  "flags_per_frame": 0.38,
+  "items": 80,
+  "items_failed": 5,
+  "fallback_points": 0,
+  "sources": 32,
+  "vs_sol_median_dist_pct": 6.0,
+  "vs_sol_within_5pct": 0.41,
+  "vs_sol_points_missing": 51
+ },
+ "luna-v2-med": {
+  "frames": 72,
+  "flags_per_frame": 0.14,
+  "items": 84,
+  "items_failed": 1,
+  "fallback_points": 1,
+  "sources": 41,
+  "vs_sol_median_dist_pct": 4.5,
+  "vs_sol_within_5pct": 0.54,
+  "vs_sol_points_missing": 49
+ },
+ "sol-v2": {
+  "frames": 72,
+  "flags_per_frame": 0.25,
+  "items": 101,
+  "items_failed": 0,
+  "fallback_points": 12,
+  "sources": 44,
+  "vs_sol_median_dist_pct": 0.0,
+  "vs_sol_within_5pct": 1.0,
+  "vs_sol_points_missing": 0
+ },
+ "haiku": {
+  "frames": 129,
+  "flags_per_frame": 0.45,
+  "items": 157,
+  "items_failed": 4,
+  "fallback_points": 24,
+  "sources": 35,
+  "vs_sol_median_dist_pct": 5.4,
+  "vs_sol_within_5pct": 0.46,
+  "vs_sol_points_missing": 40
+ },
+ "luna": {
+  "frames": 129,
+  "flags_per_frame": 0.42,
+  "items": 155,
+  "items_failed": 10,
+  "fallback_points": 4,
+  "sources": 42,
+  "vs_sol_median_dist_pct": 5.2,
+  "vs_sol_within_5pct": 0.49,
+  "vs_sol_points_missing": 47
+ }
+}

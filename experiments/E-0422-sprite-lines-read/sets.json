@@ -1,0 +1,20 @@
+{
+  "mercs": {"ground": 501, "ppc": 2.2773, "dir": "../../v5/public/img/units", "groups": [["idle", "idle-b", "windup", "attack", "hurt", "celebrate"], ["walk", "walk-b", "work", "work-b", "rest", "leisure"]],
+    "sets": {
+      "catkin-man/alchemy": {"cm": 181, "hint": "a catkin man (cat ears and tail) whose fight style is alchemy (thrown flasks)"},
+      "dragonkin-man/draconic": {"cm": 195, "hint": "a dragonkin man (horns, tail) whose fight style is draconic magic (breath and claws)"},
+      "elf-woman/bow": {"cm": 176, "hint": "an elf woman whose fight style is the bow"},
+      "northerner-man/weapon-and-shield": {"cm": 190, "hint": "a northerner man whose fight style is weapon and shield"},
+      "orc-woman/two-handed-graceful": {"cm": 184, "hint": "an orc woman whose fight style is a graceful two-handed weapon"},
+      "wolfkin-man/animal-companion": {"cm": 197, "hint": "a wolfkin man (wolf ears) whose fight style is an animal companion"},
+      "southerner-woman/holy": {"cm": 165, "hint": "a southerner woman whose fight style is holy magic"}
+    }},
+  "foes": {"ground": 757, "ppc": 2.2773, "cap": 200, "dir": "../E-0391-enemy-sprite-sheets-second-layout-three-rows-the-2-m-line-fi/samples/frames", "groups": [["idle", "idle-b", "windup", "attack", "hurt", "victory"], ["cast-windup", "cast", "corpse"]],
+    "sets": {
+      "beasts": {"cm": 240, "hint": "a beast (a huge bear): claws and jaws (natural)"},
+      "dragons": {"cm": 270, "hint": "a drake: claws and jaws (natural), fire breath from the mouth"},
+      "greenskins": {"cm": 205, "hint": "an orc warrior with an axe; the cast is a thrown bomb"},
+      "skeletons": {"cm": 180, "hint": "a skeleton soldier with a sword"},
+      "slimes": {"cm": 130, "hint": "a slime: its whole body strikes (natural), acid spit"}
+    }}
+}

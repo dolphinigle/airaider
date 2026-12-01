@@ -1,0 +1,506 @@
+{
+ "set": "catkin-man/alchemy",
+ "kind": "mercs",
+ "group": 1,
+ "roles": [
+  "walk",
+  "walk-b",
+  "work",
+  "work-b",
+  "rest",
+  "leisure"
+ ],
+ "model": "haiku",
+ "rep": 2,
+ "seconds": 40.3,
+ "tokens_in": 4862,
+ "tokens_out": 9014,
+ "usd": 0.004993,
+ "extra": {
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 360,
+   "cache_read_input_tokens": 4500,
+   "output_tokens": 9014,
+   "output_tokens_details": {
+    "thinking_tokens": 7301
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 360,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 9014,
+     "cache_read_input_tokens": 4500,
+     "cache_creation_input_tokens": 360,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 360
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cli_cost": 0.004624199999999999,
+  "modelUsage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 9014,
+    "cacheReadInputTokens": 4500,
+    "cacheCreationInputTokens": 360,
+    "webSearchRequests": 0,
+    "costUSD": 0.004624199999999999,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 7301,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 360,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  }
+ },
+ "answer": {
+  "cells": [
+   {
+    "cell": "walk",
+    "pose": "walking",
+    "stand": [
+     0.51,
+     0.2
+    ],
+    "points": {
+     "head": [
+      0.52,
+      0.26
+     ],
+     "mouth": [
+      0.55,
+      0.31
+     ],
+     "neck": [
+      0.46,
+      0.36
+     ],
+     "chest": [
+      0.43,
+      0.47
+     ],
+     "handF": [
+      0.68,
+      0.48
+     ],
+     "handB": [
+      0.39,
+      0.54
+     ],
+     "belt": [
+      0.4,
+      0.7
+     ],
+     "ground": [
+      0.47,
+      0.95
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "thrown",
+      "emit": [
+       0.68,
+       0.48
+      ],
+      "glow": [
+       [
+        0.67,
+        0.41,
+        0.03
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.4,
+      "y": 0.7,
+      "w": 0.07,
+      "h": 0.09,
+      "color": "#9dff3a",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "walk-b",
+    "pose": "walking",
+    "stand": [
+     0.49,
+     0.19
+    ],
+    "points": {
+     "head": [
+      0.49,
+      0.24
+     ],
+     "mouth": [
+      0.52,
+      0.29
+     ],
+     "neck": [
+      0.46,
+      0.36
+     ],
+     "chest": [
+      0.46,
+      0.46
+     ],
+     "handF": [
+      0.67,
+      0.45
+     ],
+     "handB": [
+      0.45,
+      0.5
+     ],
+     "belt": [
+      0.46,
+      0.68
+     ],
+     "ground": [
+      0.46,
+      0.95
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "thrown",
+      "emit": [
+       0.67,
+       0.45
+      ],
+      "glow": [
+       [
+        0.66,
+        0.38,
+        0.03
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.43,
+      "y": 0.66,
+      "w": 0.07,
+      "h": 0.09,
+      "color": "#9dff3a",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "work",
+    "pose": "standing",
+    "stand": [
+     0.48,
+     0.19
+    ],
+    "points": {
+     "head": [
+      0.48,
+      0.25
+     ],
+     "mouth": [
+      0.5,
+      0.32
+     ],
+     "neck": [
+      0.44,
+      0.38
+     ],
+     "chest": [
+      0.44,
+      0.5
+     ],
+     "handF": [
+      0.57,
+      0.57
+     ],
+     "handB": [
+      0.42,
+      0.4
+     ],
+     "belt": [
+      0.4,
+      0.7
+     ],
+     "ground": [
+      0.48,
+      0.96
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "thrown",
+      "emit": [
+       0.57,
+       0.57
+      ],
+      "glow": [
+       [
+        0.55,
+        0.52,
+        0.04
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.4,
+      "y": 0.7,
+      "w": 0.07,
+      "h": 0.09,
+      "color": "#9dff3a",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "work-b",
+    "pose": "standing",
+    "stand": [
+     0.46,
+     0.19
+    ],
+    "points": {
+     "head": [
+      0.46,
+      0.24
+     ],
+     "mouth": [
+      0.48,
+      0.29
+     ],
+     "neck": [
+      0.45,
+      0.35
+     ],
+     "chest": [
+      0.46,
+      0.46
+     ],
+     "handF": [
+      0.69,
+      0.4
+     ],
+     "handB": [
+      0.4,
+      0.52
+     ],
+     "belt": [
+      0.42,
+      0.7
+     ],
+     "ground": [
+      0.5,
+      0.95
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "thrown",
+      "emit": [
+       0.69,
+       0.4
+      ],
+      "glow": [
+       [
+        0.68,
+        0.36,
+        0.03
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.42,
+      "y": 0.7,
+      "w": 0.07,
+      "h": 0.09,
+      "color": "#9dff3a",
+      "strength": 2
+     },
+     {
+      "type": "fumes",
+      "x": 0.67,
+      "y": 0.24,
+      "w": 0.1,
+      "h": 0.1,
+      "color": "#b8ff6a",
+      "strength": 1
+     }
+    ]
+   },
+   {
+    "cell": "rest",
+    "pose": "sitting",
+    "stand": [
+     0.46,
+     0.18
+    ],
+    "points": {
+     "head": [
+      0.45,
+      0.52
+     ],
+     "mouth": [
+      0.47,
+      0.56
+     ],
+     "neck": [
+      0.45,
+      0.63
+     ],
+     "chest": [
+      0.49,
+      0.72
+     ],
+     "handF": [
+      0.64,
+      0.64
+     ],
+     "handB": [
+      0.38,
+      0.72
+     ],
+     "belt": [
+      0.52,
+      0.76
+     ],
+     "ground": [
+      0.46,
+      0.95
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "thrown",
+      "emit": [
+       0.64,
+       0.64
+      ],
+      "glow": [
+       [
+        0.64,
+        0.59,
+        0.03
+       ]
+      ]
+     },
+     {
+      "slot": "off",
+      "shape": "thrown",
+      "emit": [
+       0.38,
+       0.8
+      ],
+      "glow": [
+       [
+        0.4,
+        0.91,
+        0.03
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.4,
+      "y": 0.91,
+      "w": 0.06,
+      "h": 0.07,
+      "color": "#9dff3a",
+      "strength": 1
+     }
+    ]
+   },
+   {
+    "cell": "leisure",
+    "pose": "standing",
+    "stand": [
+     0.5,
+     0.22
+    ],
+    "points": {
+     "head": [
+      0.5,
+      0.33
+     ],
+     "mouth": [
+      0.5,
+      0.38
+     ],
+     "neck": [
+      0.46,
+      0.45
+     ],
+     "chest": [
+      0.46,
+      0.52
+     ],
+     "handF": [
+      0.68,
+      0.41
+     ],
+     "handB": [
+      0.36,
+      0.54
+     ],
+     "belt": [
+      0.45,
+      0.7
+     ],
+     "ground": [
+      0.46,
+      0.95
+     ]
+    },
+    "items": [],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.41,
+      "y": 0.72,
+      "w": 0.07,
+      "h": 0.09,
+      "color": "#9dff3a",
+      "strength": 2
+     }
+    ]
+   }
+  ]
+ }
+}

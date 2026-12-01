@@ -1,0 +1,461 @@
+{
+ "set": "dragonkin-man/draconic",
+ "kind": "mercs",
+ "group": 0,
+ "roles": [
+  "idle",
+  "idle-b",
+  "windup",
+  "attack",
+  "hurt",
+  "celebrate"
+ ],
+ "model": "luna",
+ "rep": 1,
+ "seconds": 10.1,
+ "tokens_in": 3351,
+ "tokens_out": 1568,
+ "usd": 0.001119,
+ "extra": {
+  "prompt_tokens": 3351,
+  "completion_tokens": 1568,
+  "total_tokens": 4919,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 416,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "answer": {
+  "cells": [
+   {
+    "cell": "idle",
+    "pose": "standing",
+    "stand": [
+     0.44,
+     0.14
+    ],
+    "points": {
+     "head": [
+      0.46,
+      0.19
+     ],
+     "mouth": [
+      0.49,
+      0.21
+     ],
+     "neck": [
+      0.51,
+      0.29
+     ],
+     "chest": [
+      0.51,
+      0.42
+     ],
+     "handF": [
+      0.64,
+      0.63
+     ],
+     "handB": [
+      0.39,
+      0.61
+     ],
+     "belt": [
+      0.52,
+      0.59
+     ],
+     "ground": [
+      0.56,
+      0.97
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.64,
+       0.63
+      ],
+      "glow": []
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.63,
+      "y": 0.25,
+      "w": 0.14,
+      "h": 0.2,
+      "color": "#b76cff",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "idle-b",
+    "pose": "standing",
+    "stand": [
+     0.44,
+     0.14
+    ],
+    "points": {
+     "head": [
+      0.46,
+      0.19
+     ],
+     "mouth": [
+      0.49,
+      0.21
+     ],
+     "neck": [
+      0.51,
+      0.29
+     ],
+     "chest": [
+      0.51,
+      0.42
+     ],
+     "handF": [
+      0.64,
+      0.63
+     ],
+     "handB": [
+      0.39,
+      0.61
+     ],
+     "belt": [
+      0.52,
+      0.59
+     ],
+     "ground": [
+      0.56,
+      0.97
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.64,
+       0.63
+      ],
+      "glow": []
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.63,
+      "y": 0.25,
+      "w": 0.14,
+      "h": 0.2,
+      "color": "#b76cff",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "windup",
+    "pose": "standing",
+    "stand": [
+     0.41,
+     0.14
+    ],
+    "points": {
+     "head": [
+      0.62,
+      0.23
+     ],
+     "mouth": [
+      0.65,
+      0.24
+     ],
+     "neck": [
+      0.58,
+      0.32
+     ],
+     "chest": [
+      0.54,
+      0.46
+     ],
+     "handF": [
+      0.59,
+      0.39
+     ],
+     "handB": [
+      0.42,
+      0.43
+     ],
+     "belt": [
+      0.51,
+      0.61
+     ],
+     "ground": [
+      0.54,
+      0.97
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.59,
+       0.39
+      ],
+      "glow": []
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.64,
+      "y": 0.27,
+      "w": 0.12,
+      "h": 0.19,
+      "color": "#b76cff",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "attack",
+    "pose": "lunging",
+    "stand": [
+     0.26,
+     0.14
+    ],
+    "points": {
+     "head": [
+      0.26,
+      0.37
+     ],
+     "mouth": [
+      0.3,
+      0.4
+     ],
+     "neck": [
+      0.29,
+      0.45
+     ],
+     "chest": [
+      0.29,
+      0.53
+     ],
+     "handF": [
+      0.4,
+      0.5
+     ],
+     "handB": [
+      0.34,
+      0.51
+     ],
+     "belt": [
+      0.26,
+      0.67
+     ],
+     "ground": [
+      0.34,
+      0.96
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "blade",
+      "grip": [
+       0.4,
+       0.5
+      ],
+      "base": [
+       0.47,
+       0.51
+      ],
+      "tip": [
+       0.64,
+       0.49
+      ],
+      "glow": [
+       [
+        0.49,
+        0.505,
+        0.018
+       ],
+       [
+        0.53,
+        0.502,
+        0.018
+       ],
+       [
+        0.57,
+        0.499,
+        0.018
+       ],
+       [
+        0.61,
+        0.495,
+        0.018
+       ],
+       [
+        0.64,
+        0.49,
+        0.018
+       ]
+      ],
+      "swing": [
+       0.58,
+       0.5
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.52,
+      "y": 0.3,
+      "w": 0.3,
+      "h": 0.3,
+      "color": "#b76cff",
+      "strength": 3
+     }
+    ]
+   },
+   {
+    "cell": "hurt",
+    "pose": "standing",
+    "stand": [
+     0.41,
+     0.14
+    ],
+    "points": {
+     "head": [
+      0.44,
+      0.24
+     ],
+     "mouth": [
+      0.48,
+      0.25
+     ],
+     "neck": [
+      0.49,
+      0.33
+     ],
+     "chest": [
+      0.52,
+      0.47
+     ],
+     "handF": [
+      0.63,
+      0.39
+     ],
+     "handB": [
+      0.4,
+      0.43
+     ],
+     "belt": [
+      0.53,
+      0.63
+     ],
+     "ground": [
+      0.55,
+      0.97
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.63,
+       0.39
+      ],
+      "glow": []
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.37,
+      "y": 0.3,
+      "w": 0.13,
+      "h": 0.18,
+      "color": "#b76cff",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "celebrate",
+    "pose": "standing",
+    "stand": [
+     0.43,
+     0.14
+    ],
+    "points": {
+     "head": [
+      0.46,
+      0.21
+     ],
+     "mouth": [
+      0.49,
+      0.23
+     ],
+     "neck": [
+      0.51,
+      0.31
+     ],
+     "chest": [
+      0.5,
+      0.45
+     ],
+     "handF": [
+      0.7,
+      0.22
+     ],
+     "handB": [
+      0.39,
+      0.62
+     ],
+     "belt": [
+      0.52,
+      0.6
+     ],
+     "ground": [
+      0.56,
+      0.97
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.7,
+       0.22
+      ],
+      "glow": []
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.63,
+      "y": 0.27,
+      "w": 0.13,
+      "h": 0.18,
+      "color": "#b76cff",
+      "strength": 2
+     }
+    ]
+   }
+  ]
+ }
+}

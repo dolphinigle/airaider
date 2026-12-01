@@ -1,0 +1,15 @@
+{
+ "_note": "Claude's eye labels from the full-size ruler crops (out/label-rulers-*.jpg; the first pass from 2x crops, out/label-heads.jpg, was off by up to 25 px and is replaced): the skull top on the idle frame in frame px, hair lying on it counted; ears, horns, helmet crests, plumes and spikes not; a helmet's dome counts. About +-5 px (2 cm).",
+ "catkin-man/alchemy": 108,
+ "dragonkin-man/draconic": 108,
+ "elf-woman/bow": 100,
+ "northerner-man/weapon-and-shield": 62,
+ "orc-woman/two-handed-graceful": 76,
+ "wolfkin-man/animal-companion": 75,
+ "southerner-woman/holy": 125,
+ "beasts": 330,
+ "dragons": 345,
+ "greenskins": 337,
+ "skeletons": 360,
+ "slimes": 450
+}

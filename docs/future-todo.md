@@ -482,7 +482,7 @@ The designer, verbatim: "pls add todo: character names havent been designe/worke
 
 ## FT-054 — Sprite lines and sizes read by Haiku, in one call
 
-**Status:** later, closer to the real game (D-1103 point 741) · **Reported:** 2026-11-30
+**Status:** tested in E-0422 (D-1103 points 791-795): gpt-6-luna at medium effort, the idle head on a ruler, checked against the template line; proposal page https://claude.ai/artifact/YUaNiAUBZoFiSqNp8iqJYj awaits the designer's picks (D-1103 point 741) · **Reported:** 2026-11-30
 
 The designer, verbatim: "for LATER when we design SPRITES in general, both for enemies and allies, need to have HAIKU draw the head/foot lines for each sprites, so theyre aligned properly also need to change the prompt so height no longer derived from the head line thing we had, and instead ask haiku to name for each sprite. this is ideally done in the same prompt that asks haiku to look at the sprites and assign particle locations too. also asking haiku if the character is X meters tall what the sprite size should be. but yea for later closer to the real game". So when sprites are designed for the real game (allies and enemies alike), one Haiku call per sprite sheet reads: the head and foot lines of every frame (so frames align), the particle locations (as today's sheet read), and the height, asked directly ("if the character is X meters tall, what should the sprite's size be") instead of derived from the head line.
 

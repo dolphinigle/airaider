@@ -1,0 +1,357 @@
+{
+ "set": "skeletons",
+ "kind": "foes",
+ "group": 1,
+ "roles": [
+  "cast-windup",
+  "cast",
+  "corpse"
+ ],
+ "model": "luna",
+ "rep": 1,
+ "seconds": 8.7,
+ "tokens_in": 3286,
+ "tokens_out": 1273,
+ "usd": 0.000965,
+ "extra": {
+  "prompt_tokens": 3286,
+  "completion_tokens": 1273,
+  "total_tokens": 4559,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 439,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "answer": {
+  "cells": [
+   {
+    "cell": "cast-windup",
+    "pose": "standing",
+    "stand": [
+     0.46,
+     0.53
+    ],
+    "points": {
+     "head": [
+      0.46,
+      0.59
+     ],
+     "mouth": [
+      0.48,
+      0.62
+     ],
+     "neck": [
+      0.5,
+      0.65
+     ],
+     "chest": [
+      0.47,
+      0.73
+     ],
+     "handF": [
+      0.57,
+      0.65
+     ],
+     "handB": [
+      0.47,
+      0.75
+     ],
+     "belt": [
+      0.48,
+      0.79
+     ],
+     "ground": [
+      0.48,
+      0.98
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "blade",
+      "grip": [
+       0.57,
+       0.65
+      ],
+      "base": [
+       0.57,
+       0.61
+      ],
+      "tip": [
+       0.57,
+       0.34
+      ],
+      "glow": [
+       [
+        0.57,
+        0.59,
+        0.018
+       ],
+       [
+        0.57,
+        0.53,
+        0.018
+       ],
+       [
+        0.57,
+        0.47,
+        0.018
+       ],
+       [
+        0.57,
+        0.4,
+        0.018
+       ]
+      ]
+     },
+     {
+      "slot": "off",
+      "shape": "shield",
+      "face": [
+       0.66,
+       0.83
+      ],
+      "rim": [
+       0.72,
+       0.84
+      ],
+      "glow": [
+       [
+        0.66,
+        0.83,
+        0.07
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.57,
+      "y": 0.49,
+      "w": 0.1,
+      "h": 0.32,
+      "color": "#7b63ff",
+      "strength": 3
+     }
+    ]
+   },
+   {
+    "cell": "cast",
+    "pose": "standing",
+    "stand": [
+     0.29,
+     0.53
+    ],
+    "points": {
+     "head": [
+      0.29,
+      0.62
+     ],
+     "mouth": [
+      0.3,
+      0.64
+     ],
+     "neck": [
+      0.31,
+      0.67
+     ],
+     "chest": [
+      0.28,
+      0.75
+     ],
+     "handF": [
+      0.4,
+      0.72
+     ],
+     "handB": [
+      0.3,
+      0.77
+     ],
+     "belt": [
+      0.28,
+      0.81
+     ],
+     "ground": [
+      0.28,
+      0.98
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "blade",
+      "grip": [
+       0.4,
+       0.72
+      ],
+      "base": [
+       0.45,
+       0.72
+      ],
+      "tip": [
+       0.52,
+       0.72
+      ],
+      "glow": [
+       [
+        0.46,
+        0.72,
+        0.014
+       ],
+       [
+        0.48,
+        0.72,
+        0.014
+       ],
+       [
+        0.5,
+        0.72,
+        0.014
+       ]
+      ]
+     },
+     {
+      "slot": "off",
+      "shape": "shield",
+      "face": [
+       0.18,
+       0.82
+      ],
+      "rim": [
+       0.14,
+       0.82
+      ],
+      "glow": [
+       [
+        0.18,
+        0.82,
+        0.06
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "magic",
+      "x": 0.79,
+      "y": 0.72,
+      "w": 0.45,
+      "h": 0.4,
+      "color": "#66aaff",
+      "strength": 3
+     }
+    ]
+   },
+   {
+    "cell": "corpse",
+    "pose": "lying",
+    "stand": [
+     0.21,
+     0.53
+    ],
+    "points": {
+     "head": [
+      0.23,
+      0.9
+     ],
+     "mouth": [
+      0.25,
+      0.92
+     ],
+     "neck": [
+      0.31,
+      0.91
+     ],
+     "chest": [
+      0.4,
+      0.92
+     ],
+     "handF": [
+      0.63,
+      0.9
+     ],
+     "handB": [
+      0.35,
+      0.91
+     ],
+     "belt": [
+      0.48,
+      0.93
+     ],
+     "ground": [
+      0.48,
+      0.98
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "blade",
+      "grip": [
+       0.59,
+       0.96
+      ],
+      "base": [
+       0.62,
+       0.96
+      ],
+      "tip": [
+       0.77,
+       0.98
+      ],
+      "glow": [
+       [
+        0.64,
+        0.96,
+        0.012
+       ],
+       [
+        0.68,
+        0.97,
+        0.012
+       ],
+       [
+        0.72,
+        0.97,
+        0.012
+       ],
+       [
+        0.76,
+        0.98,
+        0.012
+       ]
+      ]
+     },
+     {
+      "slot": "off",
+      "shape": "shield",
+      "face": [
+       0.74,
+       0.87
+      ],
+      "rim": [
+       0.81,
+       0.89
+      ],
+      "glow": [
+       [
+        0.74,
+        0.87,
+        0.06
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   }
+  ]
+ }
+}

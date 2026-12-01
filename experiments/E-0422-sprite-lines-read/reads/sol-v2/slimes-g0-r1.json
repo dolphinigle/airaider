@@ -1,0 +1,325 @@
+{
+ "set": "slimes",
+ "kind": "foes",
+ "group": 0,
+ "roles": [
+  "idle",
+  "idle-b",
+  "windup",
+  "attack",
+  "hurt",
+  "victory"
+ ],
+ "model": "sol",
+ "rep": 1,
+ "seconds": 20.7,
+ "tokens_in": 4943,
+ "tokens_out": 1186,
+ "usd": 0.021746,
+ "extra": {
+  "prompt_tokens": 4943,
+  "completion_tokens": 1186,
+  "total_tokens": 6129,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 109,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "answer": {
+  "skull_top": 440,
+  "cells": [
+   {
+    "cell": "idle",
+    "pose": "standing",
+    "stand": [
+     0.5,
+     0.575
+    ],
+    "points": {
+     "mouth": [
+      0.62,
+      0.807
+     ],
+     "handF": [
+      0.79,
+      0.883
+     ],
+     "handB": [
+      0.253,
+      0.88
+     ],
+     "ground": [
+      0.5,
+      0.978
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.76,
+       0.81
+      ],
+      "glow": [
+       [
+        0.52,
+        0.8,
+        0.2
+       ]
+      ],
+      "swing": null
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "idle-b",
+    "pose": "standing",
+    "stand": [
+     0.5,
+     0.54
+    ],
+    "points": {
+     "mouth": [
+      0.61,
+      0.759
+     ],
+     "handF": [
+      0.794,
+      0.835
+     ],
+     "handB": [
+      0.25,
+      0.83
+     ],
+     "ground": [
+      0.5,
+      0.978
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.77,
+       0.79
+      ],
+      "glow": [
+       [
+        0.51,
+        0.77,
+        0.21
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "windup",
+    "pose": "crouching",
+    "stand": [
+     0.535,
+     0.575
+    ],
+    "points": {
+     "mouth": [
+      0.655,
+      0.929
+     ],
+     "handF": [
+      0.768,
+      0.946
+     ],
+     "handB": [
+      0.278,
+      0.784
+     ],
+     "ground": [
+      0.535,
+      0.978
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.775,
+       0.92
+      ],
+      "glow": [
+       [
+        0.54,
+        0.851,
+        0.155
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "attack",
+    "pose": "lunging",
+    "stand": [
+     0.235,
+     0.575
+    ],
+    "points": {
+     "mouth": [
+      0.327,
+      0.839
+     ],
+     "handB": [
+      0.088,
+      0.857
+     ],
+     "ground": [
+      0.235,
+      0.978
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.739,
+       0.738
+      ],
+      "glow": [
+       [
+        0.27,
+        0.808,
+        0.17
+       ],
+       [
+        0.436,
+        0.798,
+        0.055
+       ],
+       [
+        0.526,
+        0.775,
+        0.055
+       ],
+       [
+        0.626,
+        0.744,
+        0.09
+       ],
+       [
+        0.697,
+        0.772,
+        0.1
+       ]
+      ],
+      "swing": [
+       0.53,
+       0.82
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "hurt",
+    "pose": "standing",
+    "stand": [
+     0.49,
+     0.585
+    ],
+    "points": {
+     "mouth": [
+      0.585,
+      0.775
+     ],
+     "handF": [
+      0.75,
+      0.861
+     ],
+     "handB": [
+      0.246,
+      0.87
+     ],
+     "ground": [
+      0.49,
+      0.978
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.72,
+       0.816
+      ],
+      "glow": [
+       [
+        0.5,
+        0.806,
+        0.185
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "victory",
+    "pose": "standing",
+    "stand": [
+     0.51,
+     0.55
+    ],
+    "points": {
+     "mouth": [
+      0.58,
+      0.754
+     ],
+     "handF": [
+      0.773,
+      0.702
+     ],
+     "handB": [
+      0.236,
+      0.715
+     ],
+     "ground": [
+      0.51,
+      0.978
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.75,
+       0.8
+      ],
+      "glow": [
+       [
+        0.51,
+        0.789,
+        0.195
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   }
+  ]
+ }
+}

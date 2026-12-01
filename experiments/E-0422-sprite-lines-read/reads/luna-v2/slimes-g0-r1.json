@@ -1,0 +1,464 @@
+{
+ "set": "slimes",
+ "kind": "foes",
+ "group": 0,
+ "roles": [
+  "idle",
+  "idle-b",
+  "windup",
+  "attack",
+  "hurt",
+  "victory"
+ ],
+ "model": "luna",
+ "rep": 1,
+ "seconds": 9.6,
+ "tokens_in": 4943,
+ "tokens_out": 1481,
+ "usd": 0.001235,
+ "extra": {
+  "prompt_tokens": 4943,
+  "completion_tokens": 1481,
+  "total_tokens": 6424,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 317,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "answer": {
+  "skull_top": 450,
+  "cells": [
+   {
+    "cell": "idle",
+    "pose": "standing",
+    "stand": [
+     0.51,
+     0.58
+    ],
+    "points": {
+     "head": [
+      0.54,
+      0.73
+     ],
+     "mouth": [
+      0.59,
+      0.81
+     ],
+     "neck": [
+      0.51,
+      0.81
+     ],
+     "chest": [
+      0.52,
+      0.83
+     ],
+     "handF": [
+      0.7,
+      0.88
+     ],
+     "handB": [
+      0.36,
+      0.88
+     ],
+     "belt": [
+      0.5,
+      0.94
+     ],
+     "ground": [
+      0.51,
+      0.99
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.52,
+       0.79
+      ],
+      "glow": [
+       [
+        0.52,
+        0.79,
+        0.3
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "bubbles",
+      "x": 0.53,
+      "y": 0.8,
+      "w": 0.36,
+      "h": 0.35,
+      "color": "#76ff35",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "idle-b",
+    "pose": "standing",
+    "stand": [
+     0.52,
+     0.56
+    ],
+    "points": {
+     "head": [
+      0.53,
+      0.72
+     ],
+     "mouth": [
+      0.6,
+      0.78
+     ],
+     "neck": [
+      0.52,
+      0.81
+     ],
+     "chest": [
+      0.53,
+      0.83
+     ],
+     "handF": [
+      0.72,
+      0.88
+     ],
+     "handB": [
+      0.34,
+      0.88
+     ],
+     "belt": [
+      0.51,
+      0.94
+     ],
+     "ground": [
+      0.52,
+      0.99
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.53,
+       0.78
+      ],
+      "glow": [
+       [
+        0.53,
+        0.78,
+        0.3
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "bubbles",
+      "x": 0.52,
+      "y": 0.8,
+      "w": 0.36,
+      "h": 0.35,
+      "color": "#76ff35",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "windup",
+    "pose": "crouching",
+    "stand": [
+     0.5,
+     -0.02
+    ],
+    "points": {
+     "head": [
+      0.55,
+      0.78
+     ],
+     "mouth": [
+      0.64,
+      0.86
+     ],
+     "neck": [
+      0.5,
+      0.84
+     ],
+     "chest": [
+      0.5,
+      0.86
+     ],
+     "handF": [
+      0.79,
+      0.91
+     ],
+     "handB": [
+      0.34,
+      0.9
+     ],
+     "belt": [
+      0.5,
+      0.95
+     ],
+     "ground": [
+      0.52,
+      0.99
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.52,
+       0.83
+      ],
+      "glow": [
+       [
+        0.52,
+        0.83,
+        0.3
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "bubbles",
+      "x": 0.52,
+      "y": 0.83,
+      "w": 0.36,
+      "h": 0.3,
+      "color": "#76ff35",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "attack",
+    "pose": "lunging",
+    "stand": [
+     0.37,
+     0.55
+    ],
+    "points": {
+     "head": [
+      0.28,
+      0.78
+     ],
+     "mouth": [
+      0.37,
+      0.82
+     ],
+     "neck": [
+      0.28,
+      0.86
+     ],
+     "chest": [
+      0.29,
+      0.88
+     ],
+     "handF": [
+      0.58,
+      0.86
+     ],
+     "handB": [
+      0.13,
+      0.88
+     ],
+     "belt": [
+      0.24,
+      0.95
+     ],
+     "ground": [
+      0.31,
+      0.99
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.69,
+       0.76
+      ],
+      "glow": [
+       [
+        0.69,
+        0.76,
+        0.22
+       ]
+      ],
+      "swing": [
+       0.6,
+       0.79
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "bubbles",
+      "x": 0.68,
+      "y": 0.78,
+      "w": 0.27,
+      "h": 0.35,
+      "color": "#76ff35",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "hurt",
+    "pose": "crouching",
+    "stand": [
+     0.51,
+     0.55
+    ],
+    "points": {
+     "head": [
+      0.54,
+      0.78
+     ],
+     "mouth": [
+      0.61,
+      0.83
+     ],
+     "neck": [
+      0.5,
+      0.84
+     ],
+     "chest": [
+      0.51,
+      0.86
+     ],
+     "handF": [
+      0.75,
+      0.89
+     ],
+     "handB": [
+      0.27,
+      0.9
+     ],
+     "belt": [
+      0.5,
+      0.95
+     ],
+     "ground": [
+      0.52,
+      0.99
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.52,
+       0.82
+      ],
+      "glow": [
+       [
+        0.52,
+        0.82,
+        0.3
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "bubbles",
+      "x": 0.53,
+      "y": 0.81,
+      "w": 0.35,
+      "h": 0.32,
+      "color": "#76ff35",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "victory",
+    "pose": "standing",
+    "stand": [
+     0.51,
+     0.56
+    ],
+    "points": {
+     "head": [
+      0.53,
+      0.72
+     ],
+     "mouth": [
+      0.59,
+      0.79
+     ],
+     "neck": [
+      0.51,
+      0.81
+     ],
+     "chest": [
+      0.52,
+      0.83
+     ],
+     "handF": [
+      0.75,
+      0.87
+     ],
+     "handB": [
+      0.3,
+      0.88
+     ],
+     "belt": [
+      0.51,
+      0.94
+     ],
+     "ground": [
+      0.52,
+      0.99
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.52,
+       0.77
+      ],
+      "glow": [
+       [
+        0.52,
+        0.77,
+        0.3
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "bubbles",
+      "x": 0.52,
+      "y": 0.8,
+      "w": 0.35,
+      "h": 0.34,
+      "color": "#76ff35",
+      "strength": 2
+     }
+    ]
+   }
+  ]
+ }
+}

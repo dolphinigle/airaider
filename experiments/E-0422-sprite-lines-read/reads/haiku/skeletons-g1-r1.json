@@ -1,0 +1,414 @@
+{
+ "set": "skeletons",
+ "kind": "foes",
+ "group": 1,
+ "roles": [
+  "cast-windup",
+  "cast",
+  "corpse"
+ ],
+ "model": "haiku",
+ "rep": 1,
+ "seconds": 34.0,
+ "tokens_in": 4790,
+ "tokens_out": 6991,
+ "usd": 0.003974,
+ "extra": {
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4788,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 6991,
+   "output_tokens_details": {
+    "thinking_tokens": 5703
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 4788,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 6991,
+     "cache_read_input_tokens": 0,
+     "cache_creation_input_tokens": 4788,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 4788
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cli_cost": 0.0044533,
+  "modelUsage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 6991,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4788,
+    "webSearchRequests": 0,
+    "costUSD": 0.0044533,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 5703,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 4788,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  }
+ },
+ "answer": {
+  "cells": [
+   {
+    "cell": "cast-windup",
+    "pose": "standing",
+    "stand": [
+     0.49,
+     0.53
+    ],
+    "points": {
+     "head": [
+      0.49,
+      0.57
+     ],
+     "mouth": [
+      0.5,
+      0.62
+     ],
+     "neck": [
+      0.47,
+      0.65
+     ],
+     "chest": [
+      0.47,
+      0.73
+     ],
+     "handF": [
+      0.57,
+      0.66
+     ],
+     "handB": [
+      0.51,
+      0.7
+     ],
+     "belt": [
+      0.52,
+      0.76
+     ],
+     "ground": [
+      0.48,
+      0.98
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "blade",
+      "grip": [
+       0.57,
+       0.66
+      ],
+      "base": [
+       0.57,
+       0.64
+      ],
+      "tip": [
+       0.57,
+       0.41
+      ],
+      "glow": [
+       [
+        0.57,
+        0.6,
+        0.015
+       ],
+       [
+        0.57,
+        0.53,
+        0.015
+       ],
+       [
+        0.57,
+        0.46,
+        0.015
+       ],
+       [
+        0.57,
+        0.42,
+        0.015
+       ]
+      ]
+     },
+     {
+      "slot": "off",
+      "shape": "shield",
+      "face": [
+       0.66,
+       0.81
+      ],
+      "rim": [
+       0.73,
+       0.81
+      ],
+      "glow": [
+       [
+        0.66,
+        0.81,
+        0.09
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "flame",
+      "x": 0.58,
+      "y": 0.48,
+      "w": 0.16,
+      "h": 0.29,
+      "color": "#6a8cff",
+      "strength": 2
+     },
+     {
+      "type": "magic",
+      "x": 0.49,
+      "y": 0.57,
+      "w": 0.03,
+      "h": 0.02,
+      "color": "#66d9ff",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "cast",
+    "pose": "standing",
+    "stand": [
+     0.28,
+     0.56
+    ],
+    "points": {
+     "head": [
+      0.28,
+      0.64
+     ],
+     "mouth": [
+      0.28,
+      0.69
+     ],
+     "neck": [
+      0.27,
+      0.71
+     ],
+     "chest": [
+      0.26,
+      0.78
+     ],
+     "handF": [
+      0.36,
+      0.72
+     ],
+     "handB": [
+      0.32,
+      0.74
+     ],
+     "belt": [
+      0.27,
+      0.81
+     ],
+     "ground": [
+      0.25,
+      0.98
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "blade",
+      "grip": [
+       0.36,
+       0.72
+      ],
+      "base": [
+       0.4,
+       0.72
+      ],
+      "tip": [
+       0.53,
+       0.72
+      ],
+      "swing": [
+       0.55,
+       0.57
+      ],
+      "glow": [
+       [
+        0.42,
+        0.72,
+        0.014
+       ],
+       [
+        0.46,
+        0.72,
+        0.014
+       ],
+       [
+        0.5,
+        0.72,
+        0.014
+       ],
+       [
+        0.53,
+        0.72,
+        0.014
+       ]
+      ]
+     },
+     {
+      "slot": "off",
+      "shape": "shield",
+      "face": [
+       0.17,
+       0.76
+      ],
+      "rim": [
+       0.14,
+       0.76
+      ],
+      "glow": [
+       [
+        0.17,
+        0.76,
+        0.09
+       ]
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "type": "flame",
+      "x": 0.62,
+      "y": 0.66,
+      "w": 0.44,
+      "h": 0.4,
+      "color": "#5fb8ff",
+      "strength": 3
+     },
+     {
+      "type": "magic",
+      "x": 0.27,
+      "y": 0.65,
+      "w": 0.03,
+      "h": 0.02,
+      "color": "#66d9ff",
+      "strength": 2
+     }
+    ]
+   },
+   {
+    "cell": "corpse",
+    "pose": "lying",
+    "stand": [
+     0.44,
+     0.51
+    ],
+    "points": {
+     "head": [
+      0.27,
+      0.88
+     ],
+     "mouth": [
+      0.27,
+      0.93
+     ],
+     "neck": [
+      0.3,
+      0.89
+     ],
+     "chest": [
+      0.39,
+      0.89
+     ],
+     "handF": [
+      0.58,
+      0.92
+     ],
+     "handB": [
+      0.16,
+      0.93
+     ],
+     "ground": [
+      0.44,
+      0.94
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "blade",
+      "grip": [
+       0.59,
+       0.93
+      ],
+      "base": [
+       0.61,
+       0.94
+      ],
+      "tip": [
+       0.76,
+       0.97
+      ],
+      "glow": [
+       [
+        0.63,
+        0.94,
+        0.012
+       ],
+       [
+        0.7,
+        0.95,
+        0.012
+       ],
+       [
+        0.75,
+        0.96,
+        0.012
+       ]
+      ]
+     },
+     {
+      "slot": "off",
+      "shape": "shield",
+      "face": [
+       0.74,
+       0.85
+      ],
+      "rim": [
+       0.8,
+       0.85
+      ],
+      "glow": [
+       [
+        0.74,
+        0.85,
+        0.07
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   }
+  ]
+ }
+}

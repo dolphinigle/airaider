@@ -1,0 +1,308 @@
+{
+ "set": "slimes",
+ "kind": "foes",
+ "group": 0,
+ "roles": [
+  "idle",
+  "idle-b",
+  "windup",
+  "attack",
+  "hurt",
+  "victory"
+ ],
+ "model": "luna",
+ "rep": 2,
+ "seconds": 24.9,
+ "tokens_in": 4943,
+ "tokens_out": 3464,
+ "usd": 0.002226,
+ "extra": {
+  "prompt_tokens": 4943,
+  "completion_tokens": 3464,
+  "total_tokens": 8407,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2768,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "answer": {
+  "cells": [
+   {
+    "cell": "idle",
+    "pose": "standing",
+    "stand": [
+     0.53,
+     0.58
+    ],
+    "points": {
+     "head": [
+      0.54,
+      0.73
+     ],
+     "mouth": [
+      0.56,
+      0.81
+     ],
+     "chest": [
+      0.54,
+      0.87
+     ],
+     "ground": [
+      0.52,
+      0.99
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.83,
+       0.89
+      ],
+      "glow": [
+       [
+        0.79,
+        0.88,
+        0.1
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "idle-b",
+    "pose": "standing",
+    "stand": [
+     0.52,
+     0.55
+    ],
+    "points": {
+     "head": [
+      0.54,
+      0.71
+     ],
+     "mouth": [
+      0.61,
+      0.75
+     ],
+     "chest": [
+      0.55,
+      0.86
+     ],
+     "ground": [
+      0.5,
+      0.99
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.84,
+       0.88
+      ],
+      "glow": [
+       [
+        0.8,
+        0.88,
+        0.1
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "windup",
+    "pose": "crouching",
+    "stand": [
+     0.53,
+     0.57
+    ],
+    "points": {
+     "head": [
+      0.6,
+      0.83
+     ],
+     "mouth": [
+      0.65,
+      0.87
+     ],
+     "chest": [
+      0.54,
+      0.91
+     ],
+     "ground": [
+      0.52,
+      0.99
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.85,
+       0.9
+      ],
+      "glow": [
+       [
+        0.81,
+        0.89,
+        0.1
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "attack",
+    "pose": "lunging",
+    "stand": [
+     0.31,
+     0.58
+    ],
+    "points": {
+     "head": [
+      0.31,
+      0.77
+     ],
+     "mouth": [
+      0.37,
+      0.79
+     ],
+     "chest": [
+      0.28,
+      0.86
+     ],
+     "ground": [
+      0.31,
+      0.99
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.76,
+       0.77
+      ],
+      "glow": [
+       [
+        0.73,
+        0.77,
+        0.1
+       ]
+      ],
+      "swing": [
+       0.8,
+       0.83
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "hurt",
+    "pose": "crouching",
+    "stand": [
+     0.5,
+     0.57
+    ],
+    "points": {
+     "head": [
+      0.5,
+      0.76
+     ],
+     "mouth": [
+      0.6,
+      0.77
+     ],
+     "chest": [
+      0.51,
+      0.86
+     ],
+     "ground": [
+      0.5,
+      0.99
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.79,
+       0.89
+      ],
+      "glow": [
+       [
+        0.77,
+        0.88,
+        0.1
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   },
+   {
+    "cell": "victory",
+    "pose": "standing",
+    "stand": [
+     0.55,
+     0.58
+    ],
+    "points": {
+     "head": [
+      0.57,
+      0.74
+     ],
+     "mouth": [
+      0.58,
+      0.78
+     ],
+     "chest": [
+      0.55,
+      0.86
+     ],
+     "ground": [
+      0.52,
+      0.99
+     ]
+    },
+    "items": [
+     {
+      "slot": "main",
+      "shape": "natural",
+      "strike": [
+       0.83,
+       0.8
+      ],
+      "glow": [
+       [
+        0.8,
+        0.81,
+        0.1
+       ]
+      ]
+     }
+    ],
+    "sources": []
+   }
+  ],
+  "skull_top": 445
+ }
+}
