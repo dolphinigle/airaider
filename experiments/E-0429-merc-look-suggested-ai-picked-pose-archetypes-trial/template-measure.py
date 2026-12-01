@@ -26,7 +26,6 @@ for cm in ('177', '194'):
                 'horizontal': [(int(y), int(np.where(cy[y])[0].min()), int(np.where(cy[y])[0].max()), int(cy[y].sum())) for y in np.where(cy.sum(1) > 100)[0]]}
         res[f'{cm}-{name}'] = {'size': list(im.size), 'fills': fills, 'mean_height_fill': round(float(np.mean([f['height_fill'] for f in fills])), 3) if fills else None,
                                'head_line_rows_top_row': yl, 'separators_(at,from,to,drawn)': seps}
-        bg = Image.new('RGBA', im.size, (40, 44, 52, 255)); bg.alpha_composite(im)  # a dark plate so the grey samples and lines show
-        bg.save(os.path.join(HERE, 'out', 'raw', f'template-{name}-{cm}.webp'), 'WEBP', quality=92)
+        im.save(os.path.join(HERE, 'out', 'raw', f'template-{name}-{cm}.webp'), 'WEBP', lossless=True, exact=True)  # the template itself, alpha kept (round 3: the first copies were flattened on a dark plate)
 json.dump(res, open(os.path.join(HERE, 'templates', 'measure.json'), 'w'), indent=1)
 for k, v in res.items(): print(k, 'mean height fill', v['mean_height_fill'], [f['height_fill'] for f in v['fills']], 'head line rows', v['head_line_rows_top_row'][:2], 'seps', v['separators_(at,from,to,drawn)'])

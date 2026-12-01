@@ -109,6 +109,8 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
 .rawgrid .ck{border-radius:8px;padding:6px;background:repeating-conic-gradient(#3a3d44 0 25%,#2a2d33 0 50%) 0 0/20px 20px}
 .rawgrid img{display:block;width:100%;height:auto}
 .rawgrid figcaption{font-size:13px;color:var(--mut);margin-top:4px}
+.ck0{background:repeating-conic-gradient(#8a8d94 0 25%,#6f7279 0 50%) 0 0/20px 20px;line-height:0}
+.ck0 img{display:block;width:100%;height:auto}
 @media(max-width:700px){.mgrid{grid-template-columns:minmax(0,1fr)}.pvr{grid-template-columns:6.2em minmax(0,1fr) 3.8em}}
 </style>
 
@@ -146,15 +148,15 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
   <h3>First separator template: used in the separator test</h3>
   <p class="mut" style="font-size:14px">Only the border around the outside was removed. The lines between cells were not extended, and the samples were not moved or resized. Round 2 below fixes both.</p>
   <div class="rawgrid"><figure><div class="ck"><img src="e0429/raw/tpl-sep1-177.webp" alt="First separator template, 177 cm" loading="lazy"></div><figcaption>First separator template, 177 cm</figcaption></figure><figure><div class="ck"><img src="e0429/raw/tpl-sep1-194.webp" alt="First separator template, 194 cm" loading="lazy"></div><figcaption>First separator template, 194 cm</figcaption></figure></div>
-  <h3>Round 2 template: for you to check before anything is drawn on it</h3>
-  <p>All three rows are exactly 166 px, with 3 px separators between them (504 px in all, so the sheet would be drawn at 1280 x 1008). Every separator is drawn from the first pixel to the last. The only short one is the line above the double-wide attack cell, which stops at the bottom row. Each sample fills its cell, from the yellow head line 6 px under the top down to its feet on the cell's bottom edge, with a 0 px gap in all 14 cells. The wind-up and attack samples are wide poses, so they hit the cell's sides first and fill 74% and 88% of its height.</p>
-  <div class="rawgrid"><figure><div class="ck"><img src="e0429/raw/template-sep2-177.webp" alt="Round 2 template (the 177 and 194 cm versions are now the same picture)" loading="lazy"></div><figcaption>Round 2 template (the 177 and 194 cm versions are now the same picture)</figcaption></figure></div>
-  <p class="mut" style="font-size:14px;margin-top:10px">Since every sample fills its cell, the template no longer carries the height. The game would scale each sprite so its cell matches the merc's stored height, and the read only checks the head (horns, ears, hair).</p>
-</div></section>
-
-<section class="band"><div class="wrap">
-  <h2>Separator test: one line between parts, nothing around them, and every cut is clean</h2>
-  <p>Your idea, tried on Firoz and Hedran. The splash and faces are one image again, and the only line is a thin cyan separator between the splash and the faces. The faces are stacked with gaps and no boxes. The sprite template keeps its lines between frames but loses the border around the outside.</p>
+  <h3>New template: for you to check before anything is drawn on it</h3>
+  <p>Shown as is: transparent, on a grey checkerboard with no frame, so the line ends sit on the image edge.</p>
+  <ul class="tight">
+    <li><b>Height (E-0211's rule):</b> every cell is a 220 cm box, so every merc is on one scale (0.7545 px per cm). The yellow head line sits at the merc's height above the ground: 177 cm leaves 31 px above it, 194 cm leaves 18 px. The attack cell has no head line, as in the original.</li>
+    <li><b>Samples:</b> standing ones have their hair top on the head line. The others keep the same scale. All 14 sit with their feet on the cell's bottom edge, 0 px gap, measured on these copies. Nothing is shrunk, and nothing touches a line: the tightest is the 194 cm wind-up, 2 px from each side.</li>
+    <li><b>Lines (your rules):</b> rows exactly 166 px. Separators are drawn from the first pixel to the last, with no border. The only short line is the one above the double-wide attack cell.</li>
+    <li><b>My choices, not from a rule:</b> separators 3 px wide (the original is 2 px) and the canvas 640 x 504, so the rows divide exactly. That makes the sheet 1280 x 1008, a size not yet tried with the image API.</li>
+  </ul>
+  <div class="rawgrid"><figure><div class="ck0"><img src="e0429/raw/template-sep3-177.webp" alt="177 cm (Firoz)" loading="lazy"></div><figcaption>177 cm (Firoz)</figcaption></figure><figure><div class="ck0"><img src="e0429/raw/template-sep3-194.webp" alt="194 cm (Hedran)" loading="lazy"></div><figcaption>194 cm (Hedran)</figcaption></figure></div>
   <div class="scroll"><table class="stack"><thead><tr><th>Check</th><th>Lines around everything (first draw)</th><th>Separator only</th></tr></thead><tbody>
     <tr><td data-l="Check"><b>Splashes clear of every edge</b></td><td data-l="Before">0 of 7</td><td data-l="Separator">2 of 2</td></tr>
     <tr><td data-l="Check"><b>Faces with the whole head inside</b></td><td data-l="Before">2 of 28</td><td data-l="Separator">8 of 8</td></tr>

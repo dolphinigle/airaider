@@ -9,18 +9,21 @@ three cells of 332 px height with two 6 px separators between them (332 + 6 + 33
 image edge. Every separator is drawn fresh from pixel 0 to the last pixel; the one exception is the cell line between the 4th and 5th
 columns, which ends at the bottom row's top separator (the wide attack cell spans those two columns). Feet on the ground (the designer):
 each sample's lowest opaque pixel sits on its cell's last row, i.e. on the separator below it or the image's bottom edge.
-  python3 make-sep2-template.py <cm>   -> templates/t-<cm>-sep2.png (640x504, half size as E-0213's) and prints the measurements
+  python3 make-sep2-template.py <cm> [sep3]   -> templates/t-<cm>-sep2.png, or -sep3: E-0211's scale rule (each cell a 220 cm box, the
+  head line at ground - height_cm x 332/220 px at full size, in every cell; the samples at that one scale, feet on the cell bottom) (640x504, half size as E-0213's) and prints the measurements
 (The cm only picks E-0211's figure set as make-template.py does; at fill-the-slot every height draws the same.)"""
 import glob, json, os, sys
 import numpy as np
 from PIL import Image, ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__)); E11 = glob.glob(os.path.join(HERE, '..', 'E-0211-*', 'make-pose-template2.py'))[0]
-cm = sys.argv[1]
+cm = sys.argv[1]; VAR = sys.argv[2] if len(sys.argv) > 2 else 'sep2'  # sep3: E-0211's 220 cm box, the head line at ground - cm x px-per-cm
 src = open(E11).read(); src = src[:src.index('W, H, BOX_CM = 1280')]
 sys.argv = ['make-pose-template2.py', 'smith', os.devnull, '--scale', '0.5', '--cm', cm]
 G = {'__file__': os.path.abspath(E11), '__name__': 'e0211'}; exec(compile(src, E11, 'exec'), G)
 pick, hair_top, STAND = G['pick'], G['hair_top'], G['STAND']
-W, H, LW, TOPM, CELL_H = 1280, 1008, 6, 6, 332
+W, H, LW, CELL_H = 1280, 1008, 6, 332
+TOPM = 6  # sep2: samples from 6 px under the cell top
+PPC = CELL_H / 220  # sep3 (the coordinator's correction): E-0211's rule, every cell a fixed 220 cm box (BOX_CM), one px-per-cm for every merc
 ROWS = [(r * (CELL_H + LW), r * (CELL_H + LW) + CELL_H) for r in range(3)]          # (top, bottom+1) of each cell row
 XS = [0, 257, 514, 771, 1028]; CW = [251, 251, 251, 251, 252]                        # cell starts and widths; lines at 251, 508, 765, 1022
 CYAN, YEL = (0, 255, 255, 255), (255, 255, 0, 255)
@@ -31,21 +34,32 @@ for r, (y0, y1) in enumerate(ROWS):
         wd = x1 - x0; top, ground = y0 + TOPM, y1 - 1  # ground: the cell's last row
         f, bh = pick[k]
         fa = np.asarray(f)[..., 3] > 40; fy = np.where(fa.any(1))[0]; ftop, fbot = int(fy.min()), int(fy.max())
-        ht = hair_top(f) if k in STAND else ftop  # a standing sample fills from its hair top (the head line), the others from their top
-        s = min((ground - top) / (fbot - ht), (wd - 12) / f.width)  # never wider than its cell
+        if VAR == 'sep3':
+            # E-0211's scale: a standing sample's hair top meets the head line at ground - height_cm * px-per-cm; the others keep the
+            # straight-standing serious figure's scale with E-0211's head-size factors; any pose too wide for its cell is capped
+            sf, sbh = G['sf'], G['sbh']; sfa = np.asarray(sf)[..., 3] > 40; sbot = int(np.where(sfa.any(1))[0].max())
+            s = int(cm) * PPC / (fbot - hair_top(f)) if k in STAND else (int(cm) * PPC / (sbot - hair_top(sf))) * sbh / bh
+            hy = round(ground - int(cm) * PPC)  # no shrinking (the coordinator): E-0211 only clamps the position, so a wide pose may overlap
+        else:
+            ht = hair_top(f) if k in STAND else ftop  # a standing sample fills from its hair top (the head line), the others from their top
+            s = min((ground - top) / (fbot - ht), (wd - 12) / f.width)  # never wider than its cell
+            hy = top
         f2 = f.resize((max(1, round(f.width * s)), max(1, round(f.height * s))), Image.LANCZOS)
         a = np.asarray(f2)[..., 3] > 40; ys, xs = np.where(a)
         px, py = round(x0 + wd / 2 - f2.width / 2), ground - int(ys.max())  # its lowest opaque row on the ground row
+        if VAR == 'sep3': px = min(max(px, x0 + 4), x1 - 4 - f2.width)  # E-0211's position clamp (when wider than the cell it ends past the left edge)
         im.paste(f2, (px, py), f2)
         meas.append({'cell': k, 'standing': k in STAND, 'cell_box': [x0, y0, x1, y1], 'sample_box': [px + int(xs.min()), py + int(ys.min()), px + int(xs.max()) + 1, py + int(ys.max()) + 1],
-                     'height_fill': round((ys.max() - ys.min() + 1) / (y1 - y0), 3), 'width_fill': round((xs.max() - xs.min() + 1) / (x1 - x0), 3)})
-        if wd < 300:
-            for xx in range(x0 + 8, x1 - 8, 24): d.line((xx, top, xx + 12, top), fill=YEL, width=LW)
+                     'height_fill': round((ys.max() - ys.min() + 1) / (y1 - y0), 3), 'width_fill': round((xs.max() - xs.min() + 1) / (x1 - x0), 3),
+                     'scale_capped': bool(s == (wd - 12) / f.width), 'head_line_y_full': hy,
+                     'past_left_px': max(0, x0 - (px + int(xs.min()))), 'past_right_px': max(0, (px + int(xs.max()) + 1) - x1)})
+        if wd < 300:  # the head line in the narrow cells only, as E-0211 (not the wide attack cell)
+            for xx in range(x0 + 8, x1 - 8, 24): d.line((xx, hy, xx + 12, hy), fill=YEL, width=LW)
         k += 1
 for r in range(2): d.rectangle((0, ROWS[r][1], W - 1, ROWS[r][1] + LW - 1), fill=CYAN)  # the row separators, edge to edge
 for c in range(4):  # the cell lines: top edge to bottom edge, but the 4th one stops at the bottom row's top separator
     xv = XS[c] + CW[c]; d.rectangle((xv, 0, xv + LW - 1, (ROWS[2][0] - 1) if c == 3 else H - 1), fill=CYAN)
-im = im.resize((W // 2, H // 2), Image.NEAREST); out = os.path.join(HERE, 'templates', f't-{cm}-sep2.png'); im.save(out)
+im = im.resize((W // 2, H // 2), Image.NEAREST); out = os.path.join(HERE, 'templates', f't-{cm}-{VAR}.png'); im.save(out)
 # measure on the saved template
 A = np.asarray(im).astype(int); cy = (A[..., 2] > 150) & (A[..., 1] > 100) & (A[..., 2] - A[..., 0] > 50) & (A[..., 3] > 0)
 def lines(mask, axis):
@@ -56,7 +70,7 @@ def lines(mask, axis):
     return res
 info = {'template': os.path.relpath(out, HERE), 'size': list(im.size), 'vertical': lines(cy, 0), 'horizontal': lines(cy, 1),
         'outer_border_px': int(cy[0].sum() + cy[-1].sum() + cy[:, 0].sum() + cy[:, -1].sum()), 'samples_fullsize': meas}
-json.dump(info, open(os.path.join(HERE, 'templates', f't-{cm}-sep2.json'), 'w'), indent=1)
-json.dump(info, open(os.path.join(HERE, 'templates', f't-{cm}-sep2.json'), 'w'), indent=1)
+json.dump(info, open(os.path.join(HERE, 'templates', f't-{cm}-{VAR}.json'), 'w'), indent=1)
+json.dump(info, open(os.path.join(HERE, 'templates', f't-{cm}-{VAR}.json'), 'w'), indent=1)
 print(json.dumps({k: v for k, v in info.items() if k not in ('samples_fullsize', 'cells_half_size')}))
 print('fill (height, width):', [(m['cell'], m['height_fill'], m['width_fill']) for m in meas])
