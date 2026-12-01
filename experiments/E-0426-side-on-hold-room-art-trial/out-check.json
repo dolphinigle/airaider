@@ -1,0 +1,77 @@
+{
+ "kitchen-above": {
+  "clean": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true
+  },
+  "floor_to_bottom": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true
+  },
+  "same_room": 7,
+  "moved": "Hearth changes kind: open stone ring with crane (T1), brick fireplace (T2), stone fireplace (T3), marble fireplace with fleur-de-lis (T4). Stool and chest under/beside the table appear from T2 or T3. Wall sconces appear at T3, banners at T4. Floor changes from straw/dirt to wood to stone tile to tile with rug. Table, pantry shelf, window and cauldron stay in place.",
+  "people_or_text": true,
+  "notes": "No people in the room pictures; the yellow T1-T4 labels sit on the sheet outside the pictures, not inside them."
+ },
+ "mine-below": {
+  "clean": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true
+  },
+  "floor_to_bottom": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true
+  },
+  "same_room": 8,
+  "moved": "Wall, floor and pillar materials change each tier (rough rock/dirt, planks, stone blocks, gold-trimmed wood). The winch changes finish from wood (T1) to stone base (T2) to dark metal (T3) to gold (T4). Tool rack and wall shelf appear from T2. Banners appear from T2 on the right wall and on both pillars in T4. The T1 leaning shovel is replaced by a wall tool rack from T2.",
+  "people_or_text": true,
+  "notes": "Layout of cart, ore-vein rock face and winch is identical across all four tiers; the only text is the T1\u2013T4 panel labels."
+ },
+ "tavern-above": {
+  "clean": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true
+  },
+  "floor_to_bottom": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true
+  },
+  "same_room": 8,
+  "moved": "Walls change from log (T1) to plank (T2) to stone (T3) to paneled wood (T4). Floor changes from straw to planks to stone tiles to a green rug. Stool style changes from plain wood to barrel-banded to green-cushioned to gold-trimmed. Chandelier appears only in T4. Lanterns appear in T2 and T3 but not T1. Fireplace changes from plain stone to white marble with gold ornament in T4. Shield moves from centre-right wall (T1) to a weapon rack (T2) to lower-left wall (T3), and a banner appears in T3 and T4. Bar runner appears from T2 onward. Barrels, bar, round table, window, fireplace and cauldron stay in place.",
+  "people_or_text": true,
+  "notes": "No people in any panel; T1\u2013T4 labels sit in the gutters outside the pictures, and the panels themselves are clean with the same layout throughout."
+ },
+ "prop-1": {
+  "object": "stone wishing well with wooden roof, crank, and rope bucket",
+  "one_whole_object": true,
+  "front_view": true
+ },
+ "prop-2": {
+  "object": "wooden wall-mounted spice rack with glass jars of spices, a bowl of garlic, and hanging bundles of herbs, lavender, garlic, and chili peppers",
+  "one_whole_object": true,
+  "front_view": true
+ },
+ "prop-3": {
+  "object": "stone pizza oven with brick dome, chimney, fire, firewood, pizza peel, and log bucket",
+  "one_whole_object": false,
+  "front_view": true
+ },
+ "prop-4": {
+  "object": "smoking rack over a campfire with hanging ham, sausage-like meats, and fish",
+  "one_whole_object": true,
+  "front_view": true
+ },
+ "_cost": 0.0052
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "at": "2026-12-01T09:03:54.384Z",
+    "sheet": "kitchen-above-view",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1536x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 370,
+    "out": 343,
+    "cost": 0.01214,
+    "ms": 24347,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T09:04:05.829Z",
+    "sheet": "props",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1536x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 278,
+    "out": 439,
+    "cost": 0.01456,
+    "ms": 35793,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T09:04:06.560Z",
+    "sheet": "kitchen-above",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1536x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 610,
+    "out": 343,
+    "cost": 0.01334,
+    "ms": 36523,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T09:04:54.801Z",
+    "sheet": "mine-below",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1536x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 618,
+    "out": 343,
+    "cost": 0.01338,
+    "ms": 32989,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T09:04:59.412Z",
+    "sheet": "tavern-above",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1536x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 601,
+    "out": 343,
+    "cost": 0.01329,
+    "ms": 37601,
+    "ok": true
+  }
+]

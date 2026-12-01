@@ -1,0 +1,248 @@
+<title>Hold Room Art Trial</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* VOICE everyday-work: a trial's results for the designer
+   IDEA the hold drawn with real generated rooms, mercs and live particles, then the four questions answered beside it
+   PICTURE the hold mock full width, animated; then tier rows, the prop before/after, the room view triptych
+   COLOUR parchment and wood like the game; sky, grass, soil and stone in the mock
+   TYPE Cinzel + Source Sans 3
+   LAYOUT hero mock; four answer sections each picture-first; cost last */
+:root{color-scheme:light dark;--bg:light-dark(#f3ece0,#16130f);--panel:light-dark(#fbf7ef,#201b16);--ink:light-dark(#2a2118,#efe6d6);--mut:light-dark(#6e604f,#a99a85);--rule:light-dark(#dccfb9,#3a3128);--gold:light-dark(#9a6b00,#e8b64a);--good:light-dark(#2f6b2a,#7fc96f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,44px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Cinzel,Georgia,serif;letter-spacing:-.01em;line-height:1.08;margin:0 0 10px;text-wrap:balance}
+h1{font-size:clamp(28px,3.8vw,42px)}
+h2{font-size:clamp(22px,2.5vw,28px)}
+h3{font-size:17px;margin:10px 0 4px}
+p{margin:0 0 12px;max-width:76ch}
+.mut{color:var(--mut)}
+.mock{background:#1b1712;border-radius:12px;padding:8px}
+.mock svg{display:block;width:100%;height:auto;border-radius:8px}
+.cap{font-size:14px;color:var(--mut);margin-top:6px}
+.tiers{display:grid;grid-template-columns:9em repeat(4,minmax(0,1fr));gap:8px;align-items:center;margin-bottom:10px}
+.tiers img{width:100%;border-radius:6px;display:block}
+.tiers .lab{font-weight:700;font-size:15px}
+.tiers .lab small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.three{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:end}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:14px 16px}
+ul.tight{margin:6px 0 10px;padding-left:20px}ul.tight li{margin:3px 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:700}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.alt-band{background:var(--panel)}.alt-band .card{background:var(--bg)}
+@media(max-width:900px){.two,.three{grid-template-columns:minmax(0,1fr)}.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}.tiers .lab{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){.pt{animation:none!important}}
+.pt{transform-box:fill-box;transform-origin:center}
+@keyframes rise{0%{transform:translateY(0) scale(.6);opacity:0}20%{opacity:.9}100%{transform:translateY(-46px) scale(1.4);opacity:0}}
+@keyframes ember{0%{transform:translate(0,0);opacity:0}15%{opacity:1}100%{transform:translate(var(--dx),-34px);opacity:0}}
+@keyframes flick{0%,100%{opacity:.55}50%{opacity:.9}}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1)}}
+</style>
+
+<section class="band"><div class="wrap">
+  <h1>The hold, near-final: generated rooms, our mercs, live effects</h1>
+  <p>Five throwaway pictures, $0.07 in all: three rooms (Kitchen and Tavern above ground, Mine below), each drawn at its four tiers in one call, one detailed room view and one sheet of four upgrade props. The mock below uses them as they came, with the game's merc sprites, foreground ladders, particles placed by a Haiku read, and two bought upgrades standing in the Kitchen.</p>
+  <div class="mock"><svg id="hold" viewBox="0 0 1200 700" role="img" aria-label="The hold with generated rooms"></svg></div>
+  <p class="cap">Week 6. The Kitchen (tier 2, with its Spice Rack and Brick Oven bought) and the Tavern (tier 3) stand on the ground floor; the Mine (tier 2) is dug on its ore vein. The cook is at the hearth, a merc with no task lounges in the Tavern, the miner works the vein; one ladder per floor, placed when the floor was first built. Fire, smoke, lamp glow and ore glitter are code-drawn effects at the spots Haiku read off each picture.</p>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>1. Do rooms have particle effects? Yes: read once, drawn in code</h2>
+  <div class="two">
+    <div class="card">
+      <p style="margin:0">Each room picture gets one cheap Haiku read when it enters the game, like the sprites' effects read (fx-read). It marks the picture's fires, smoke, lamps and glittering ore as points with a size. The particle system we already have then draws them: flames and embers over a hearth, smoke rising from it, a soft flicker on lamps, a twinkle on ore. One read cost about $0.0014 a room. Because the read is per picture, the tier 4 Kitchen's two wall lamps light up even though tier 2 had none.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">What the reads found</h3>
+      <ul class="tight">
+        <li><b>Kitchen tier 2:</b> the hearth fire.</li>
+        <li><b>Kitchen tier 4:</b> the hearth fire, two wall lamps.</li>
+        <li><b>Tavern tier 3:</b> the fireplace, six lamps and candles, a glinting mug.</li>
+        <li><b>Mine tier 2:</b> three lanterns, five glitters on the ore vein.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>2. Upgrades add things to the room: props in the room's free spots</h2>
+  <div class="two">
+    <div><div class="mock"><svg id="before" viewBox="0 0 768 512" role="img" aria-label="Kitchen before upgrades"></svg></div><p class="cap">Kitchen tier 2 as drawn.</p></div>
+    <div><div class="mock"><svg id="after" viewBox="0 0 768 512" role="img" aria-label="Kitchen after two upgrades"></svg></div><p class="cap">After buying Spice Rack and Brick Oven: each stands in a free spot the same read found, one on the wall and one on the floor.</p></div>
+  </div>
+  <div class="two" style="margin-top:16px">
+    <div class="card">
+      <h3 style="margin-top:0">How it works</h3>
+      <ul class="tight">
+        <li>A tier redraws the whole room (four tiers, one picture each).</li>
+        <li>An upgrade that is a thing (a Well, an Oven, a Rack) gets a <b>prop</b>: one object on a transparent background, four per call like icons ($0.015 direct, about $0.007 on Batch).</li>
+        <li>The room prompt asks for one bare patch of wall and one empty patch of floor in every tier; the read finds them; the bought prop stands there.</li>
+        <li>A new tier redraws the room, and the props move into the new picture's free spots.</li>
+        <li>Upgrades that are numbers only (+10% output) add nothing to the picture.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">The four props from one call</h3>
+      <svg id="props" viewBox="0 0 760 230" style="width:100%;height:auto" role="img" aria-label="Four upgrade props"></svg>
+      <p class="cap">Well (Work Yard), Spice Rack, Brick Oven, Smokehouse Rack (Kitchen). All four came out whole and front-on (Haiku); the oven brought a peel and a log bucket with it.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>3. A room view on top of the room: worth it for the room's own screen</h2>
+  <div class="three">
+    <div><div class="mock"><svg id="v0" viewBox="0 0 768 512"></svg></div><p class="cap">In the hold: the quarter as it shows in a slot.</p></div>
+    <div><div class="mock"><svg id="v1" viewBox="0 0 768 512"></svg></div><p class="cap">Zoomed: the same quarter blown up to the room screen (768 px wide, so it softens at full size).</p></div>
+    <div><div class="mock"><svg id="v2" viewBox="0 0 1152 768"></svg></div><p class="cap">Its own room view: one picture at 1536 px with more detail, the same pieces in the same places.</p></div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <p style="margin:0">My read: the room's own screen (its staff and upgrades, D-1193) fills the window, so a picture made for that size is worth having, while the hold keeps the cheap quarter. It doubles the room pictures: 368 more at about $0.006 each on Batch, about $2.20. If the zoomed quarter looks good enough to you, we save that. Judge the middle and right pictures above.</p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>4. Keeping a room recognisable from tier to tier</h2>
+  <div id="tiers"></div>
+  <div class="two">
+    <div class="card">
+      <h3 style="margin-top:0">The rules in the prompt</h3>
+      <ul class="tight">
+        <li><b>One signature piece</b> in the centre, a third of the width: the hearth, the round table, the ore face.</li>
+        <li><b>Three fixed places:</b> left, centre, right, named, the same size, never moving.</li>
+        <li><b>The room's own colour</b> in its cloth in every tier (the Kitchen's orange, the Tavern's green).</li>
+        <li><b>One material ladder</b> for every building: timber, then plank and brick, then stone, then grand (FT-055).</li>
+        <li>All four tiers in <b>one call</b>, so the model draws them side by side.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">What Haiku saw, and the fix</h3>
+      <p style="margin:0">Same room, out of 10: Kitchen 7, Tavern 8, Mine 8. Every piece stayed in place, but the Kitchen's hearth changed kind each tier (an open fire ring, then brick, stone and marble fireplaces), and a Tavern shield wandered. The fix by class: name the signature piece's shape as well as what it is ("an arched stone hearth, the same arch in every tier"), and keep small hung things off the list of what may move.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>What it cost</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Call</th><th class="n">Pictures</th><th class="n">Cost</th></tr></thead>
+    <tbody>
+      <tr><td>Kitchen, Tavern, Mine: four tiers each, 1536 × 1024, medium</td><td class="n">3 calls</td><td class="n">$0.040</td></tr>
+      <tr><td>Kitchen room view, 1536 × 1024, medium</td><td class="n">1</td><td class="n">$0.012</td></tr>
+      <tr><td>Four upgrade props, 1024 × 1024, medium, transparent</td><td class="n">1</td><td class="n">$0.015</td></tr>
+      <tr><td><b>OpenAI in all</b> (of the $1 allowed)</td><td class="n"></td><td class="n"><b>$0.067</b></td></tr>
+      <tr><td>Haiku checks and reads (Claude)</td><td class="n">8 calls</td><td class="n">$0.012</td></tr>
+    </tbody>
+  </table></div>
+  <p class="mut" style="margin-top:8px">A full room set at this quality on the Batch API: 92 rooms × one four-tier call at about $0.0067 is about $0.62, plus room views ($2.20) and props ($0.007 per four).</p>
+</div></section>
+
+<script>
+{
+const A = __ART__, SP = __SPRITES__, SRC = __SRC__;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let seed = 9; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const label = (x, y, t, o = {}) => `<text x="${x}" y="${y}" text-anchor="${o.a || 'middle'}" font-size="${o.s || 13}" font-weight="700" fill="${o.c || '#fff8e8'}" paint-order="stroke" stroke="#1b1712" stroke-width="3.5" font-family="${o.f || 'Source Sans 3,sans-serif'}">${esc(t)}</text>`;
+const sprite = (k, x, floor, h, flip) => { const s = SP[k]; if (!s) return ''; const w = s[1] * h / s[2]; return flip ? `<image href="${s[0]}" x="${-(x + w)}" y="${floor - h}" width="${w}" height="${h}" transform="scale(-1,1)"/>` : `<image href="${s[0]}" x="${x}" y="${floor - h}" width="${w}" height="${h}"/>`; };
+// particles at a read source, in a room drawn at (x, y, w, h)
+function fx(src, x, y, w, h, k = 1) {
+  let g = '';
+  (src || []).forEach((s, i) => {
+    const cx = x + s.x * w, cy = y + s.y * h, r = Math.max(4, s.w * w * .5);
+    if (s.type === 'fire') {
+      g += `<ellipse class="pt" cx="${cx}" cy="${cy}" rx="${r * 1.6}" ry="${r}" fill="#ffb347" opacity=".5" style="animation:flick 1.1s ease-in-out infinite"/>`;
+      for (let j = 0; j < 7; j++) g += `<circle class="pt" cx="${cx + (j - 3) * r * .25}" cy="${cy}" r="${1.6 * k}" fill="#ffd27a" style="--dx:${(j - 3) * 3}px;animation:ember ${1.2 + (j % 3) * .35}s linear ${j * .23}s infinite"/>`;
+      for (let j = 0; j < 4; j++) g += `<circle class="pt" cx="${cx}" cy="${cy - r * 1.2}" r="${r * .7}" fill="#d9d4cc" opacity="0" style="animation:rise ${2.6 + j * .3}s ease-out ${j * .7}s infinite"/>`;
+    } else if (s.type === 'smoke') {
+      for (let j = 0; j < 3; j++) g += `<circle class="pt" cx="${cx}" cy="${cy}" r="${r * .6}" fill="#d9d4cc" opacity="0" style="animation:rise 3s ease-out ${j}s infinite"/>`;
+    } else if (s.type === 'glow') {
+      g += `<circle class="pt" cx="${cx}" cy="${cy}" r="${Math.max(r * 1.8, 7 * k)}" fill="#ffe2a0" opacity=".55" style="animation:flick ${1.4 + (i % 3) * .4}s ease-in-out infinite;mix-blend-mode:screen"/>`;
+    } else if (s.type === 'sparkle') {
+      g += `<path class="pt" d="M${cx},${cy - 5 * k} L${cx + 1.5 * k},${cy - 1.5 * k} L${cx + 5 * k},${cy} L${cx + 1.5 * k},${cy + 1.5 * k} L${cx},${cy + 5 * k} L${cx - 1.5 * k},${cy + 1.5 * k} L${cx - 5 * k},${cy} L${cx - 1.5 * k},${cy - 1.5 * k} Z" fill="#fff3b0" style="animation:twinkle ${1.3 + (i % 4) * .3}s ease-in-out ${i * .2}s infinite"/>`;
+    }
+  });
+  return g;
+}
+// a prop standing in a free spot (bottom-centre on the spot's bottom for floor; centred for wall)
+function prop(key, spot, x, y, w, h, scale) {
+  const sx = x + spot.x * w, sy = y + spot.y * h, ph = scale * h, src = A[key];
+  return `<image href="${src}" x="${sx - ph * .45}" y="${spot.type === 'floor' ? sy + spot.h * h * .5 - ph : sy - ph / 2}" height="${ph}" width="${ph * .9}" preserveAspectRatio="xMidYMax meet"/>`;
+}
+function roomAt(key, x, y, w, h) { return `<image href="${A[key]}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice"/><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="#2b1d10" stroke-width="4"/>`; }
+function ladder(x, y0, y1) {
+  let g = `<g filter="url(#sh)"><rect x="${x}" y="${y0}" width="6" height="${y1 - y0}" rx="2" fill="#8b5e34" stroke="#3b2614" stroke-width="1.5"/><rect x="${x + 30}" y="${y0}" width="6" height="${y1 - y0}" rx="2" fill="#8b5e34" stroke="#3b2614" stroke-width="1.5"/>`;
+  for (let yy = y0 + 10; yy < y1 - 4; yy += 16) g += `<rect x="${x + 3}" y="${yy}" width="30" height="5" rx="1.5" fill="#a8743f" stroke="#3b2614" stroke-width="1.2"/>`;
+  return g + '</g>';
+}
+function rock(x, y, w, h, band, cost, special) {
+  const fill = { soil: '#6b4a2e', stone: '#5b5650' }[band];
+  let g = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}"/>`;
+  seed = Math.floor(x * 3 + y * 7) + 1; for (let i = 0; i < 14; i++) g += `<circle cx="${x + 8 + rnd() * (w - 16)}" cy="${y + 8 + rnd() * (h - 16)}" r="${2 + rnd() * 6}" fill="#000" opacity=".16"/>`;
+  if (special === 'spring') g += `<ellipse cx="${x + w / 2}" cy="${y + h - 26}" rx="${w * .3}" ry="12" fill="#4fa3d1"/><ellipse cx="${x + w / 2}" cy="${y + h - 30}" rx="${w * .18}" ry="4" fill="#bfe6f7"/>` + label(x + w / 2, y + 22, 'spring', { s: 12, c: '#ffe9a8' });
+  if (cost === '?') g += `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#0b0907" opacity=".55"/>` + label(x + w / 2, y + h / 2 + 6, '?', { s: 20, c: '#a99a85' });
+  else if (cost) g += label(x + w / 2, y + h - 12, `⛏ dig ${cost} g`, { s: 12.5 });
+  return g;
+}
+// ---- the hold
+(() => {
+  const RW = 228, RH = 152, X = c => 18 + c * 236, G = 330;
+  const F = { ground: G - RH, b1: G + 8, b2: G + 8 + RH + 8 };
+  let g = `<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fbde0"/><stop offset="1" stop-color="#e3eef2"/></linearGradient><filter id="sh"><feDropShadow dx="2" dy="3" stdDeviation="2" flood-opacity=".45"/></filter></defs>`;
+  g += `<rect width="1200" height="${G}" fill="url(#sky)"/><path d="M0,150 L90,90 L170,130 L270,60 L380,140 L470,95 L560,140 L680,70 L790,135 L900,90 L1010,140 L1100,85 L1200,120 L1200,${G} L0,${G} Z" fill="#8e95a3" opacity=".7"/>`;
+  g += `<path d="M0,${G - 40} C200,${G - 70} 420,${G - 50} 600,${G - 62} C800,${G - 74} 1000,${G - 48} 1200,${G - 60} L1200,${G} L0,${G} Z" fill="#7d9a52"/>`;
+  g += `<rect x="0" y="${G}" width="1200" height="${RH + 16}" fill="#6b4a2e"/><rect x="0" y="${G + RH + 16}" width="1200" height="400" fill="#5b5650"/><rect x="0" y="${G - 4}" width="1200" height="10" fill="#5f7f3e"/>`;
+  // ground floor: Kitchen T2 (with props), Tavern T3, three empty plots
+  const K = SRC['kitchen-above-t2'], T = SRC['tavern-above-t3'], M = SRC['mine-below-t2'];
+  g += roomAt('kitchen-above-t2', X(0), F.ground, RW, RH);
+  g += prop('prop-2', K.free[0], X(0), F.ground, RW, RH, .3) + prop('prop-3', K.free[1], X(0), F.ground, RW, RH, .42);
+  g += fx(K.sources, X(0), F.ground, RW, RH, .8);
+  g += `<polygon points="${X(0) - 8},${F.ground} ${X(0) + RW / 2},${F.ground - 40} ${X(0) + RW + 8},${F.ground}" fill="#7a3b26" stroke="#2b1d10" stroke-width="3"/>`;
+  g += roomAt('tavern-above-t3', X(1), F.ground, RW, RH) + fx(T.sources, X(1), F.ground, RW, RH, .8);
+  g += `<polygon points="${X(1) - 8},${F.ground} ${X(1) + RW / 2},${F.ground - 40} ${X(1) + RW + 8},${F.ground}" fill="#5f5a52" stroke="#2b1d10" stroke-width="3"/>`;
+  for (const c of [2, 3, 4]) g += `<rect x="${X(c) + 6}" y="${F.ground + 30}" width="${RW - 12}" height="${RH - 34}" rx="8" fill="rgba(255,255,255,.12)" stroke="#2b1d10" stroke-opacity=".55" stroke-dasharray="7 5" stroke-width="2"/>` + label(X(c) + RW / 2, F.ground + RH / 2 + 22, '+ build', { s: 16 });
+  g += label(X(0) + RW / 2, F.ground - 46, 'Kitchen', { s: 15, f: 'Cinzel,serif' }) + label(X(1) + RW / 2, F.ground - 46, 'Tavern', { s: 15, f: 'Cinzel,serif' });
+  // below 1: rock, Mine T2, rock, spring, rock; below 2: fog
+  g += rock(X(0), F.b1, RW, RH, 'soil', 20);
+  g += roomAt('mine-below-t2', X(1), F.b1, RW, RH) + fx(M.sources, X(1), F.b1, RW, RH, .8) + label(X(1) + RW / 2, F.b1 + 20, 'Mine · on its ore vein', { s: 13 });
+  g += rock(X(2), F.b1, RW, RH, 'soil', 20) + rock(X(3), F.b1, RW, RH, 'soil', 20, 'spring') + rock(X(4), F.b1, RW, RH, 'soil', 20);
+  for (let c = 0; c < 5; c++) g += rock(X(c), F.b2, RW, RH, 'stone', c === 1 ? 40 : '?');
+  // mercs: the cook at the hearth, a lounger in the tavern, the miner at the vein
+  g += sprite('easterner-woman/cooking:work', X(0) + RW * .52, F.ground + RH - 8, RH * .55);
+  g += sprite('orc-woman/two-handed-graceful:idle', X(1) + RW * .3, F.ground + RH - 8, RH * .55) + sprite('elf-man/bow:idle', X(1) + RW * .62, F.ground + RH - 8, RH * .55, 1);
+  g += sprite('dragonkin-man/draconic:work', X(1) + RW * .34, F.b1 + RH - 8, RH * .55);
+  // the floor's ladder, in front, from the Mine's floor up to the ground floor
+  g += ladder(X(1) + RW - 30, F.b1 - 30, F.b1 + RH - 6);
+  // the banner and the graves on the surface
+  g += `<rect x="${X(2) + 40}" y="${G - 170}" width="8" height="170" fill="#5e3b1e"/><polygon points="${X(2) + 48},${G - 166} ${X(2) + 96},${G - 152} ${X(2) + 48},${G - 138}" fill="#b02e26" stroke="#2b1d10"/>`;
+  g += label(1180, 22, 'week 6', { a: 'end', s: 16, f: 'Cinzel,serif' });
+  document.getElementById('hold').innerHTML = g;
+})();
+// ---- props before and after
+(() => {
+  const K = SRC['kitchen-above-t2'];
+  document.getElementById('before').innerHTML = `<image href="${A['kitchen-t2-big']}" width="768" height="512"/>` + fx(K.sources, 0, 0, 768, 512, 1.6) + K.free.map(s => `<rect x="${s.x * 768 - s.w * 384}" y="${s.y * 512 - s.h * 256}" width="${s.w * 768}" height="${s.h * 512}" fill="none" stroke="#7fc96f" stroke-width="3" stroke-dasharray="8 5"/>`).join('') + label(384, 30, 'free spots read: wall and floor', { s: 18 });
+  document.getElementById('after').innerHTML = `<image href="${A['kitchen-t2-big']}" width="768" height="512"/>` + prop('prop-2', K.free[0], 0, 0, 768, 512, .3) + prop('prop-3', K.free[1], 0, 0, 768, 512, .42) + fx(K.sources, 0, 0, 768, 512, 1.6) + label(384, 30, '+ Spice Rack, + Brick Oven', { s: 18 });
+  document.getElementById('props').innerHTML = [1, 2, 3, 4].map(i => `<image href="${A['prop-' + i]}" x="${(i - 1) * 190 + 5}" y="5" width="180" height="200" preserveAspectRatio="xMidYMax meet"/>`).join('') + ['Well', 'Spice Rack', 'Brick Oven', 'Smokehouse'].map((t, i) => `<text x="${i * 190 + 95}" y="224" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">${t}</text>`).join('');
+})();
+// ---- room view triptych, with two mercs standing in each
+(() => {
+  const merc = (W, H) => sprite('easterner-woman/cooking:work', W * .45, H * .95, H * .55) + sprite('elf-woman/holy:idle', W * .66, H * .95, H * .53, 1);
+  document.getElementById('v0').innerHTML = `<rect width="768" height="512" fill="#1b1712"/><image href="${A['kitchen-above-t2']}" x="234" y="178" width="300" height="200"/>` + `<g transform="translate(234,178) scale(${300 / 768})">${merc(768, 512)}</g>`;
+  document.getElementById('v1').innerHTML = `<image href="${A['kitchen-t2-big']}" width="768" height="512"/>` + merc(768, 512) + fx(SRC['kitchen-above-t2'].sources, 0, 0, 768, 512, 1.6);
+  document.getElementById('v2').innerHTML = `<image href="${A.view}" width="1152" height="768"/>` + merc(1152, 768) + fx(SRC['kitchen-above-view'].sources, 0, 0, 1152, 768, 2.2);
+})();
+// ---- tier rows
+(() => {
+  const R = [['kitchen-above', 'Kitchen', 'above ground · same room 7/10'], ['tavern-above', 'Tavern', 'above ground · 8/10'], ['mine-below', 'Mine', 'below ground · 8/10']];
+  document.getElementById('tiers').innerHTML = R.map(([k, n, s]) => `<div class="tiers"><div class="lab">${esc(n)}<small>${esc(s)}</small></div>${[1, 2, 3, 4].map(t => `<img src="${A[k + '-t' + t]}" alt="${esc(n)} tier ${t}">`).join('')}</div>`).join('');
+})();
+}
+</script>
