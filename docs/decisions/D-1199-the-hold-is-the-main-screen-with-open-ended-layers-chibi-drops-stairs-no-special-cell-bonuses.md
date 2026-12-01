@@ -3,7 +3,7 @@ id: D-1199
 title: The hold is the game's main screen with open-ended layers (like Civilization's lenses); chibi mode is square icons in 16:9 cells, with corridors but no stairs, decorations or scenery; special cells give no bonuses
 status: accepted
 date: 2026-12-01
-decided-by: designer      # the rulings are the designer's (D-1103 points 826, 827); hiding the scenery in chibi mode is Claude's; the ore vein's removal is point 827
+decided-by: designer      # the rulings are the designer's (D-1103 points 826-828); hiding the scenery in chibi mode is Claude's; the ore vein's removal is point 827
 supersedes: []
 amends: [D-1194, D-1198]
 superseded-by:
@@ -27,4 +27,4 @@ E-0426 round 8 put the jobs board into the hold's Jobs layer and proposed chibi 
 
 ## Consequences
 
-Special cells leave the hold's design entirely; the placement rules are now: Farm and Pasture on the ground floor, Mine and Torture Chamber below ground, everything else anywhere.
+Special cells leave the hold's design entirely; the placement rules are now: Farm and Pasture on the ground floor, the Mine below ground, everything else anywhere (the Torture Chamber too, D-1103 point 828).
