@@ -376,5 +376,83 @@
     "cost": 0.0392,
     "ms": 59013,
     "ok": true
+  },
+  {
+    "at": "2026-12-01T12:33:48.562Z",
+    "sheet": "chibi-sq",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "2048x1536",
+    "quality": "medium",
+    "status": 200,
+    "in": 383,
+    "out": 556,
+    "cost": 0.0186,
+    "ms": 34025,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T12:33:55.264Z",
+    "sheet": "six16b-smithy",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3072x2592",
+    "quality": "medium",
+    "status": 200,
+    "in": 690,
+    "out": 1196,
+    "cost": 0.03933,
+    "ms": 40726,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T12:34:03.338Z",
+    "sheet": "six16b-kitchen",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3072x2592",
+    "quality": "medium",
+    "status": 200,
+    "in": 724,
+    "out": 1196,
+    "cost": 0.0395,
+    "ms": 48800,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T12:35:39.416Z",
+    "sheet": "chibi6-kitchen",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1536x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 380,
+    "out": 343,
+    "cost": 0.01219,
+    "ms": 25389,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T12:35:42.513Z",
+    "sheet": "chibi6-smithy",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "1536x1024",
+    "quality": "medium",
+    "status": 200,
+    "in": 382,
+    "out": 343,
+    "cost": 0.0122,
+    "ms": 28473,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T12:35:56.287Z",
+    "sheet": "six16c-smithy",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3072x2592",
+    "quality": "medium",
+    "status": 200,
+    "in": 688,
+    "out": 1196,
+    "cost": 0.03932,
+    "ms": 42260,
+    "ok": true
   }
 ]

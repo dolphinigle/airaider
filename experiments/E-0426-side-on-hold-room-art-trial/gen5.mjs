@@ -1,4 +1,4 @@
-// E-0426 round 6 (D-1103 point 821): (a) six tiers at the battle rooms' size: a 2x3 grid of 1824x1024 panels (3648x3072), sky left
+// E-0426 round 6 (D-1103 point 822): (a) six tiers at the battle rooms' size: a 2x3 grid of 1824x1024 panels (3648x3072), sky left
 // transparent like the quest stages (E-0398 point 201); (b) eight chibi room tiles for a strategic-view toggle; (c) a vampire company's
 // six tiers, to show the tier look as scenario data.
 //   node gen5.mjs six16-kitchen | chibi8 | six-vcrypt  [--dry]   (SIZE env overrides the size)

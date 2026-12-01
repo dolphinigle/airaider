@@ -82,3 +82,23 @@ The designer's call on the room view; the jobs menu redesign (research running).
   - a six-tier section (Kitchen 16:9, Kitchen 4:3, the vampire Crypt) and a raid stage (Kitchen tier 4 on the 1824x1024 canvas with mercs on its floor).
   - In the browser: drags, walks, layers, art, zoom, no page errors. Haiku checked the screens; the overlapping bottom bar, the hidden dig buttons and the bubble pointing at the wrong merc are fixed.
 - **Spend:** OpenAI $0.43 of $1 (28 calls).
+
+## Round 7 (D-1103 point 824; D-1197)
+
+- **`gen6.mjs`, six calls, $0.161:**
+  - the tuned ladders, one per place, each step a new wall, floor and light, with one line saying so: the Kitchen (above ground) and the Smithy (below ground) at the battle size, 3072x2592, $0.039 each; the Smithy a second time with a brighter tier 2;
+  - square chibi icons, six tiers per building: twelve squares in one 2048x1536 sheet came out as an uneven grid, so one 1536x1024 sheet per building instead, $0.012 each.
+  - `cutgrid.py` and `trimsq.py` cut them; `check8.py` runs on Haiku.
+- **Haiku:**
+  - Kitchen, tuned: tiers 1-5 look good 7, 8, 8, 8, 9 (round 6: 6, 7, 6, 8, 9); steps 8, 8, 8, 9; same room 9.
+  - Smithy below ground: 7, 7, 7, 8, 8; steps 1-2 only 6 (5 before the brighter tier 2), then 7, 7, 9.
+  - Chibi per building: reads as its room 9, the same room across tiers 8, tiers distinct 9, cute 8.
+  - At button size (56 px) square beat wide: 8 and 8 against 6 and 7.
+- **The page, version 5** (same link; source `page/hold7-source.html`, built by `page/build7.py`, driven by `page/zt7.mjs`):
+  - Labels All, Titles or Off, with All showing each layer's own labels.
+  - The Jobs layer shrinks the hold and puts the company's cards on the right (as in E-0427 v5): face, name, where they work, Lv of the cap, top skills, grouped Idle, Walking, Working.
+  - Dragging a card shows every room's fit (level and added work, or "no Cooking"); a drop without the skill is refused.
+  - Clicking a room opens its page: works here (click to bench), who fits (click to place).
+  - The Kitchen and the Smithy use this round's pictures; Chibi mode shows their square icons on the room's colour.
+  - In the browser: every control, drag and click works, with no page errors after one fix (the panel drew before its position was set). Haiku checked the screens.
+- **Spend:** OpenAI $0.59 of $1 (34 calls).

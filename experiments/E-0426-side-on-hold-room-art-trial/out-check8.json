@@ -1,0 +1,123 @@
+{
+ "six16b-kitchen": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   8,
+   8,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 8,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "themed_coherently": 7,
+  "floor_to_bottom": true,
+  "notes": "Layout (hearth, cauldron, table, shelf, windows) stays fixed across tiers. Materials shift from log cabin to timber-frame, stone castle, dark paneled wood, white marble with gold, and glowing teal magic. T1 is slightly muddy. T2 and T3 mix in accent colors (orange drapes, brick, plaster) that dilute each theme a little. Floors reach the bottom edge in all panels."
+ },
+ "six16b-smithy": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   8,
+   8,
+   8,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 5,
+   "2-3": 8,
+   "3-4": 7,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "themed_coherently": 7,
+  "floor_to_bottom": true,
+  "notes": "Same layout in all six tiers (forge, anvil, barrel, weapon rack, shields, lanterns). T1-T2 differ only mildly (dirt to plank, added banners). T2-T3 is a clear shift to stone. T4 mixes wood paneling with stone arches and a carpet, so its theme is less pure. T5 is a clear marble/gold step and T6 a dark crystal/teal step. Floors reach the bottom edge in every panel."
+ },
+ "six16-kitchen": {
+  "same_room": 8,
+  "each_tier_looks_good": [
+   6,
+   7,
+   6,
+   8,
+   9,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 8,
+   "3-4": 8,
+   "4-5": 8,
+   "5-6": 9
+  },
+  "themed_coherently": 6,
+  "floor_to_bottom": true,
+  "notes": "Same layout in all six tiers (fireplace, cauldron, table, shelving). Progression runs log cabin, timber and brick, grey stone, wood with gold, white marble and gold, then dark crystal. T2 mixes timber and brick, and T4 mixes wood, marble and gold, so those two are less single-material. T1 and T3 are dim and muted."
+ },
+ "chibi_sq": {
+  "kitchen_reads": 8,
+  "smithy_reads": 6,
+  "same_room_across_tiers": 5,
+  "tiers_distinct": 6,
+  "weakest_step": "K5 shows no cauldron, only a chimney hood and logs; S1 and S2 show a hearth hood with no anvil",
+  "cute": 7,
+  "clean_cuts": false,
+  "notes": "Kitchen tiers 1-4 and 6 share a consistent hearth-and-cauldron layout with a clear wood-to-gold-to-magic progression. Smithy S3-S6 read well with anvil and forge fire, but S1-S2 are cropped too low to show an anvil. Most tiles bleed neighboring room strips at the edges, so the crops aren't clean."
+ },
+ "icon_size": {
+  "square_kitchen": 5,
+  "wide_kitchen": 8,
+  "square_smithy": 5,
+  "wide_smithy": 7,
+  "better_shape": "wide",
+  "why": "Wider frames show the hearth, pot or anvil, and side props clearly, while the square crops cut off content and look cramped."
+ },
+ "_cost": 0.0061,
+ "six16c-smithy": {
+  "same_room": 9,
+  "each_tier_looks_good": [
+   7,
+   7,
+   7,
+   8,
+   8,
+   7
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 6,
+   "2-3": 7,
+   "3-4": 7,
+   "4-5": 9,
+   "5-6": 9
+  },
+  "themed_coherently": 8,
+  "floor_to_bottom": true,
+  "notes": "All six share the same layout: fireplace, anvil, weapon rack, barrel, shields, lanterns. Progression runs rustic cave to wood hall to grey stone to red-carpet hall to gold marble to teal crystal. T1 and T2 are the least distinct pair, since both use warm wood and a similar floor. T5 and T6 are the most distinct from their neighbours. Floors reach the bottom edge in every panel."
+ },
+ "chibi6": {
+  "kitchen_reads": 9,
+  "smithy_reads": 9,
+  "same_room_across_tiers": 8,
+  "tiers_distinct": 9,
+  "weakest_step": "K3 to K4 and S3 to S4: the palette and decor jump from cool grey stone to rich wood with red and gold banners, while the room layout stays the same",
+  "cute": 8,
+  "whole_and_square": true,
+  "notes": "Kitchen tiers progress from log cabin to stone to fleur-de-lis hall to white marble to magic-blue, with the cauldron and fire as a constant anchor. Smithy tiers follow the same arc with the anvil and forge, and the red-to-blue cloth canopy and banners escalate clearly. Icons are complete, centered, and square; K1 and S1 have slightly darker, muddier palettes than the rest."
+ },
+ "icon_size2": {
+  "square_kitchen": 8,
+  "wide_kitchen": 6,
+  "square_smithy": 8,
+  "wide_smithy": 7,
+  "better_shape": "square",
+  "why": "Square keeps the forge or oven centered as a clear focal point; wide crops push the subject to the edge and add background clutter."
+ }
+}
