@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do one prompt template per art type, filled from scenario and building data and drawn at final quality, give a hold whose rooms, empty slots, icons, decorations, stairs and panorama read as one game?
 verdict: Yes, mostly. One template per type, filled from data, with a finished room attached as a style reference, gives rooms at final quality 8/10 (same room 9), empty slots that read as empty (8-9), icons that read as their room (9-10), clean trophies and stairs, and a panorama in the rooms' cel style after one re-roll (9). The composed hold reads as one game at 9/10; prop sprites against room scenes score 6 side by side. $1.16 for 12 calls at quality high.
-decisions: [D-1201, D-1202, D-1203, D-1204, D-1205, D-1206]
+decisions: [D-1201, D-1202, D-1203, D-1204, D-1205, D-1206, D-1207]
 commit: 28ea09bef         # the commit or tag of the code it ran on, if any
 ---
 
@@ -110,6 +110,31 @@ D-1103 point 844 (verbatim there): 5 columns, the mercenary company only, the fu
 - **Style against ref/style.png** (check16): medium's outline and cel scores were 3, 8, 4, 4, 3, 3; high's were 5, 10, 7, 5, 3, 4. Both drift on tiers 5 and 6, whose tier lines ask for marble and glowing runes.
 - **The style reference attached to room sheets** (`room-kitchen-r`, `room-smithy-r`, $0.0507 each; the cold read's three fixes went into STYLE_REF_ROOM before the call): Kitchen 8, 3, 2, 6, 4, 3 (mean 4.3 against 4.2 without); Smithy 3, 6, 4, 3, 3, 2. Content stayed each room's own (six panels, no Kitchen in the Smithy). It doesn't earn its cost, so room sheets stay unreferenced.
 - **The price** (page section "Round 5"): about $3.15 on Batch for the full mercenary set (D-1206).
+
+## Round 6: end pieces and the dirt walk
+
+D-1103 point 845 (verbatim there): end pieces for the roof and walkways, and a dirt walk outside the ground floor, into the slice first.
+
+- **Templates `edges` and `dirtwalk`.** A zero-context Opus read found 9 problems and all were fixed before the calls:
+  - the ground end stepping down to a path at the same level;
+  - the view;
+  - the bracket's direction;
+  - the scale;
+  - copying the strips;
+  - a naming mismatch;
+  - the dirt path's strip count;
+  - the dirt path turning into wood;
+  - "same height".
+- **Calls:** `edges` cost $0.064 (the three strip sheets attached), `dirtwalk` $0.022. Both came back with their solid parts at alpha 251-253, as the accepted roof and corridor sheets did at medium; `fixalpha.py` snaps them to solid.
+- **Pieces (check18):**
+  - 24 of 24 are end pieces with a straight right edge, not strips;
+  - each piece reads as its kind: roof corners 6-7, upper ends 8-9, ground ends 7-8, below-ground ends 8;
+  - the dirt path reads as dirt 8, 8, 8, 7, with each season clear and no planks.
+- **In the scene (check19, three season and tier settings, plus zooms):**
+  - roof ends 6-8, upper walkway ends 6-7, the ground end meeting the path 6-7, below-ground ends 5-7;
+  - the path is level with the walkway in 5 of 6 reads;
+  - in the full autumn scene the path blended into the grass (3), but it reads 8 when zoomed;
+  - one game 5-8.
 
 ## Verdict
 

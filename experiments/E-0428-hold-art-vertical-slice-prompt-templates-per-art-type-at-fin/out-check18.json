@@ -1,0 +1,167 @@
+{
+ "row1": {
+  "each_reads_as_that_piece": [
+   7,
+   7,
+   6,
+   7,
+   7,
+   6
+  ],
+  "right_side_straight_edge": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "richer_by_tier": 6,
+  "same_shape_family": 8,
+  "a_long_strip_instead_of_an_end_piece": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "notes": "All six share a left pier with a cut-off right edge. T3 reads more as battlement wall than roof pier, and tier richness is not strictly monotonic (T3 is plainer than T2's tiled roof)."
+ },
+ "row2": {
+  "each_reads_as_that_piece": [
+   8,
+   9,
+   9,
+   9,
+   9,
+   9
+  ],
+  "right_side_straight_edge": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "richer_by_tier": 7,
+  "same_shape_family": 9,
+  "a_long_strip_instead_of_an_end_piece": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "notes": "All six share one bracket silhouette with a capped left end and a straight right cut. T1 is slightly less clear as a bracket end because the log cap reads more as a separate log. Richness rises overall, though T3 is plainer than T4, and T6 adds a glowing gem."
+ },
+ "row3": {
+  "each_reads_as_that_piece": [
+   7,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "right_side_straight_edge": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "richer_by_tier": 8,
+  "same_shape_family": 9,
+  "a_long_strip_instead_of_an_end_piece": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "notes": "All six have a left end cap and a straight right edge, so they read as left end pieces. T1 is the weakest end-piece read because its log cap dominates. Richness rises from T1 log/grass to T6 glowing crystal, with T5 and T6 nearly equal. Silhouette and proportions are consistent across tiers."
+ },
+ "row4": {
+  "each_reads_as_that_piece": [
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "right_side_straight_edge": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "richer_by_tier": 9,
+  "same_shape_family": 7,
+  "a_long_strip_instead_of_an_end_piece": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "notes": "Each tile has a distinct left end cap over a strip running to a straight right crop. T1 is a log-end variant, so it departs most from the shared squared-bracket shape. Material and ornament rise steadily from rope-wrapped wood to glowing sci-fi steel."
+ },
+ "ctx-t2": {
+  "end_piece_matches_strip_material": [
+   8,
+   8,
+   7,
+   7
+  ],
+  "looks_finished_not_cut": [
+   7,
+   8,
+   6,
+   5
+  ],
+  "notes": "Panels in order: roof, upper walkway, ground walkway, below walkway. End pieces use the same wood tones as the strips, so material matches well. The upper walkway looks most finished with its bracket. The ground walkway's green edge at the left looks cropped. The below walkway's dirt blob beside the end piece looks awkward and cut off."
+ },
+ "ctx-t5": {
+  "end_piece_matches_strip_material": [
+   8,
+   8,
+   7,
+   4
+  ],
+  "looks_finished_not_cut": [
+   8,
+   8,
+   6,
+   4
+  ],
+  "notes": "Roof, upper, and ground end pieces share the cream stone and gold trim of their strips. Below-walkway end piece adds a brown rubble clump that clashes with the strip material and looks unfinished. Ground end is cropped at the panel edge."
+ },
+ "dirtwalk": {
+  "reads_as_dirt_path": [
+   8,
+   8,
+   8,
+   7
+  ],
+  "season_reads": [
+   8,
+   8,
+   8,
+   7
+  ],
+  "same_view_as_reference": 7,
+  "any_wood_or_stone_planks": false,
+  "same_style_as_reference": 5,
+  "notes": "All four strips read clearly as dirt paths with grass edges and distinct seasonal cues: spring flowers, summer lush green, autumn scattered leaves, winter snow. Same side-view strip layout as the reference, but the reference is a wood plank walkway with a front edge, while the strips show only ground with no plank or front-face detail. Winter reads slightly less cleanly as a path because the snow edging dominates."
+ },
+ "_cost": 0.0046
+}

@@ -1059,6 +1059,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1202](D-1202-the-hold-s-foreground-toggle-has-five-levels-full-solid-fade.md) | The hold's foreground levels - Full, Faded stairs only, Faded, Hidden ("Solid" renamed) | accepted | designer | 2026-12-01 |
 | [D-1203](D-1203-stairs-corridors-and-the-pillars-between-rooms-are-painted-p.md) | Stairs, corridors and the pillars between rooms are painted per tier; image calls at medium only | accepted, amended by D-1204 | designer | 2026-12-01 |
 | [D-1204](D-1204-the-hold-s-stairs-are-steep-railless-flights-pinned-to-the-w.md) | The hold's stairs are steep railless flights pinned to the walkways; corridors deeper; pillars behind; a flat roof per tier | accepted, amended by D-1205 | designer | 2026-12-01 |
-| [D-1205](D-1205-the-hold-s-layers-back-to-front-rooms-workers-pillars-corrid.md) | The hold's layers back to front: rooms, workers, pillars, corridors, roof, stairs, walkers, decorations | accepted | designer | 2026-12-01 |
+| [D-1205](D-1205-the-hold-s-layers-back-to-front-rooms-workers-pillars-corrid.md) | The hold's layers back to front: rooms, workers, pillars, corridors, roof, stairs, walkers, decorations | accepted, amended by D-1207 | designer | 2026-12-01 |
 | [D-1206](D-1206-the-hold-is-five-rooms-wide-the-mercenary-company-only-the-f.md) | The hold is five rooms wide; the mercenary company only; the full art set on Batch at medium | accepted | designer | 2026-12-01 |
+| [D-1207](D-1207-painted-end-pieces-for-the-roof-and-walkways-and-a-dirt-walk.md) | Painted end pieces for the roof and walkways, and a dirt walk outside the ground floor | accepted | designer | 2026-12-01 |
 <!-- index:end -->

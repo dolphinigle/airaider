@@ -28,6 +28,8 @@ for k in range(1, 13):
 for k in range(1, 7): dims[f'roof6-{k}'] = save(f'{C}/roof6-{k}.png', f'roof6-{k}', 2048)
 dims['pano-old-s2'] = save(os.path.join(H, '..', 'E-0426-side-on-hold-room-art-trial', 'cut', 'pano4-s2.webp'), 'pano-old-s2', 1600, 84)
 for t in range(1, 7): dims[f'kitchen-med-t{t}'] = save(f'{C}/room-kitchen-medium-t{t}.jpg', f'kitchen-med-t{t}', 1520)
+for k in range(1, 25): dims[f'edges-{k}'] = save(f'{C}/edges-{k}.png', f'edges-{k}', 240)
+for k in range(1, 5): dims[f'dirtwalk-{k}'] = save(f'{C}/dirtwalk-{k}.png', f'dirtwalk-{k}', 2048)
 dims['dorm-r1-t2'] = save(f'{C}/room-dormitory-r1-t2.png', 'dorm-r1-t2', 900)
 P = {f[:-4]: open(os.path.join(H, 'prompts', f)).read() for f in sorted(os.listdir(os.path.join(H, 'prompts')))}
 json.dump({'dims': dims, 'prompts': P}, open(os.path.join(H, 'page', 'data.json'), 'w'), indent=0)

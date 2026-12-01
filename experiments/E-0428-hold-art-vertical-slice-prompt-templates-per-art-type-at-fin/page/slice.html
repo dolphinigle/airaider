@@ -46,6 +46,7 @@ section{padding-block:26px;border-top:1px solid var(--line)}
 .fg{transition:opacity .25s;pointer-events:none}
 .merc{pointer-events:none;filter:drop-shadow(0 0 1.5px rgba(255,255,255,.9)) drop-shadow(0 0 1px rgba(0,0,0,.6))}
 .pillar{object-fit:cover;object-position:top;pointer-events:none;filter:drop-shadow(0 0 2px rgba(0,0,0,.35))}
+.cap{pointer-events:none;filter:drop-shadow(0 0 2px rgba(0,0,0,.35))}
 .corrseg,.roofseg{background-repeat:no-repeat;background-position:left top;pointer-events:none}
 .corrseg{background-size:auto 60px}.roofseg{background-size:auto 46px}
 .fg img{width:100%;display:block}
@@ -84,10 +85,10 @@ table{border-collapse:collapse;font-size:15px;min-width:420px}td,th{border-botto
   <h1>Hold Art Slice</h1>
   <p class="lede">The prompt templates drawn at final quality: three buildings at six tiers, the two empty slots, their chibi icons, twelve trophy decorations, the stairs and the four-season panorama, put together as one hold.</p>
   <div class="kpis">
-    <div class="kpi"><span>Calls</span><b>28</b></div>
-    <div class="kpi"><span>This slice</span><b id="k-cost">$1.60</b></div>
-    <div class="kpi"><span>Cap used</span><b id="k-cap">$2.22 / $3</b></div>
-    <div class="kpi"><span>Quality</span><b>12 high, 16 medium</b></div>
+    <div class="kpi"><span>Calls</span><b>30</b></div>
+    <div class="kpi"><span>This slice</span><b id="k-cost">$1.69</b></div>
+    <div class="kpi"><span>Cap used</span><b id="k-cap">$2.31 / $3</b></div>
+    <div class="kpi"><span>Quality</span><b>12 high, 18 medium</b></div>
   </div>
 </header>
 
@@ -102,6 +103,18 @@ table{border-collapse:collapse;font-size:15px;min-width:420px}td,th{border-botto
     <div class="stage-outer" id="outer"><div class="stage" id="stage"></div></div>
     <div class="note">Stairs, pillars and corridors follow the tier: a stair and a corridor segment take their room's tier, a pillar the higher of its two rooms (the empty slots count as tier I). Chibi mode drops the stairs and decorations (D-1199). Sky, grass, earth and weather are drawn in code. Click a room for its full picture. Top floor: a second Dormitory slot and an empty foundation. Ground: Kitchen and Dormitory. Cellar: Smithy and a dug, empty room.</div>
   </div>
+</section>
+
+<section class="wrap" id="edges">
+  <h2>Round 6: end pieces and the dirt walk</h2>
+  <p>Your notes: the roof and the walkways now end in painted end pieces instead of a straight cut, and the ground floor's walkway carries on outside as a dirt path on the grass. One call draws the end pieces for all six tiers ($0.064), with the roof and walkway strips attached so each piece matches its strip. The game mirrors each piece for the right end. A second call draws the dirt path in four seasons ($0.022).</p>
+  <p>The four ends: the roof's corner pier, where the roof stops at the hold's side or beside an unroofed slot; an upper floor's walkway end, with a bracket under it; the ground floor's end, level with the dirt path and finished with a threshold; the below-ground end, set into the rock.</p>
+  <div id="edgegal"></div>
+  <div class="scores" id="s-edges"></div>
+  <h3>The dirt walk, four seasons</h3>
+  <div class="g" id="dirtgal"></div>
+  <div class="scores" id="s-dirt"></div>
+  <details><summary>The prompts (edges, dirtwalk)</summary><pre data-p="edges"></pre><pre data-p="dirtwalk"></pre></details>
 </section>
 
 <section class="wrap" id="batch">
@@ -243,6 +256,12 @@ SC('s-xbelow',[['stairs same shape','7'],['stairs richer by tier','7'],['pillars
 
 const pg=document.getElementById('pano');['Spring','Summer','Autumn','Winter'].forEach((n,j)=>{const f=document.createElement('figure');const i=document.createElement('img');i.src=IMG('pano-s'+(j+1));i.alt=n;f.appendChild(i);const c=document.createElement('figcaption');c.textContent=n;f.appendChild(c);pg.appendChild(f);});
 SC('s-pano',[['same land','9','good'],['seasons read','10 10 10 9','good'],['outline + cel','9','good'],['calm','7'],['flat bottom','6','warn']]);
+// round 6: end pieces and the dirt walk
+{const eg=document.getElementById('edgegal');['Roof corner','Upper walkway end','Ground walkway end','Below-ground walkway end'].forEach((n,r)=>{const h=document.createElement('h3');h.textContent=n;eg.appendChild(h);const g=document.createElement('div');g.className='g g6 chk';g.style.cssText='padding:8px;border-radius:8px';
+ for(let t=1;t<=6;t++){const f=document.createElement('figure');f.style.cssText='background:transparent;border:0';const i=document.createElement('img');i.src=IMG('edges-'+(r*6+t));i.alt=n+' tier '+t;i.style.cssText='height:120px;width:100%;object-fit:contain';const c=document.createElement('figcaption');c.textContent='Tier '+t;f.append(i,c);g.appendChild(f);}eg.appendChild(g);});
+ const dg=document.getElementById('dirtgal');['Spring','Summer','Autumn','Winter'].forEach((n,j)=>{const f=document.createElement('figure');const i=document.createElement('img');i.src=IMG('dirtwalk-'+(j+1));i.alt=n;const c=document.createElement('figcaption');c.textContent=n;f.append(i,c);dg.appendChild(f);});}
+SC('s-edges',[['roof corners read','7 7 6 7 7 6'],['upper ends read','8 9 9 9 9 9','good'],['ground ends read','7 8 8 8 8 8'],['below ends read','8 8 8 8 8 8'],['end pieces, not strips','24 of 24','good']]);
+SC('s-dirt',[['reads as a dirt path','8 8 8 7'],['season reads','8 8 8 7'],['no planks or stone','yes','good']]);
 // medium vs high
 {const m=document.getElementById('medcmp');for(let t=1;t<=6;t++){for(const [k,l] of [['kitchen-t'+t,'Tier '+t+', high (accepted)'],['kitchen-med-t'+t,'Tier '+t+', medium']]){const f=document.createElement('figure'),i=document.createElement('img'),c=document.createElement('figcaption');i.src=IMG(k);i.loading='lazy';i.alt=l;c.textContent=l;f.append(i,c);m.append(f);}}}
 // spend
@@ -272,9 +291,19 @@ function draw(){st.innerHTML='';
  if(S.art==='chibi'){el('div','corr wood',{top:'308px'});el('div','corr wood',{top:'578px'});el('div','corr stone',{top:'848px'});}
  else{
   [60,330,600].forEach(y=>{const row=ROOMS.filter(r=>r.y===y);[320,800,1280].forEach(x=>{const nb=row.filter(r=>r.x===x||r.x+480===x);const t=Math.max(...nb.map(TR));const d=el('img','pillar',{left:(x-29)+'px',top:(y-4)+'px',width:'58px',height:'226px'});d.src=IMG('pillars6-'+PL(row[0])+'-'+t);d.alt='';});});
+  // the dirt walk outside the hold on the ground floor, in the season (point 845): from the stage's edges to the hold's sides, behind the walkway's end pieces
+  const gx=ROOMS.filter(r=>r.y===330).map(r=>r.x), g0=Math.min(...gx), g1=Math.max(...gx)+480;
+  [[0,g0],[g1,1600]].forEach(([a,b])=>el('div','corrseg',{left:a+'px',top:(600-48)+'px',width:(b-a)+'px',height:'60px',backgroundImage:'url('+IMG('dirtwalk-'+S.season)+')',backgroundRepeat:'repeat-x',backgroundPosition:(a?'left':'right')+' top'}));
   ROOMS.forEach(r=>{el('div','corrseg',{left:r.x+'px',top:(r.y+270-48)+'px',width:'480px',height:'60px',backgroundImage:'url('+IMG('corridor6-'+PL(r)+'-'+TR(r))+')'});});
   // the flat roof over the top floor's built rooms, each segment in its room's tier (point 838); an open foundation has none
   ROOMS.filter(r=>r.y===60&&!r.o).forEach(r=>{el('div','roofseg',{left:(r.x-29)+'px',top:'18px',width:'538px',height:'46px',backgroundImage:'url('+IMG('roof6-'+TR(r))+')'});});
+  // end pieces (point 845): drawn as left ends, mirrored for the right; [sheet row, height, top offset from the strip's top]
+  const cap=(row,t,x,top,h,right)=>{const A=D.dims['edges-'+(row*6+t)];const w=h*A[0]/A[1];const d=el('img','cap',{left:(right?x-w*.5:x-w*.5)+'px',top:top+'px',height:h+'px',width:w+'px',transform:right?'scaleX(-1)':''});d.src=IMG('edges-'+(row*6+t));d.alt='';};
+  const roofed=ROOMS.filter(r=>r.y===60&&!r.o).sort((a,b)=>a.x-b.x);let run=[];
+  roofed.concat([null]).forEach(r=>{if(r&&run.length&&r.x===run[run.length-1].x+480){run.push(r);return;}
+   if(run.length){cap(0,TR(run[0]),run[0].x-29,6,58,0);const z=run[run.length-1];cap(0,TR(z),z.x+509,6,58,1);}run=r?[r]:[];});
+  [[60,1,104,-4],[330,2,70,-7],[600,3,72,-8]].forEach(([y,row,h,dy])=>{const rw=ROOMS.filter(r=>r.y===y).sort((a,b)=>a.x-b.x),l=rw[0],z=rw[rw.length-1],top=y+270-48+dy;
+   cap(row,TR(l),l.x,top,h,0);cap(row,TR(z),z.x+480,top,h,1);});
  }
  const fg=(k,css,cls)=>{const d=el('div','fg '+(cls||''),Object.assign({opacity:S.art==='chibi'?0:FG[S.fg][k.startsWith('stairs')?0:1]},css));const i=document.createElement('img');i.src=IMG(k);i.alt='';d.appendChild(i);return d;};
  const stair=(k,lowerBottom)=>{const A=D.dims['anchor-'+k];const H=270/(A.bot-A.top);const walk=lowerBottom-32; /* feet stand on the walking line, mid-way across the walking band */const top=walk-270-A.top*H;fg(k,{left:'430px',top:top+'px',width:(H*A.w/A.h)+'px'},'stair');};
@@ -291,10 +320,11 @@ function draw(){st.innerHTML='';
   spr('westerner-woman_fire-magic-walk',1090,600-32,0);
   spr('wolfkin-man_animal-companion-walk',660,870-32,1);
   spr('orc-woman_two-handed-graceful-walk',860,330-32,0);
+  spr('wolfkin-man_animal-companion-walk',1400,600-32,0); /* out on the dirt walk */
   /* on the stairs: feet on the flight, part way up */
   {const A=D.dims['anchor-stairs12-'+S.tier];const H=270/(A.bot-A.top);const W=H*A.w/A.h;const f=.45;spr('catkin-man_alchemy-walk',430+W*f-64,566-270*f,0);}
  }
- [['decor-4',150,'1220px',584],['decor-3',118,'230px',594],['decor-10',128,'340px',314],['decor-8',112,'1190px',314],['decor-1',58,'1200px',854],['decor-5',112,'340px',854],['decor-12',150,'110px',594],['decor-9',92,'880px',854]].forEach(([k,h,x,bot])=>{const d=fg(k,{left:x,height:h+'px',top:(bot-h)+'px'});d.querySelector('img').style.cssText='height:100%;width:auto';});
+ [['decor-4',150,'1220px',584],['decor-3',118,'230px',584],['decor-10',128,'340px',314],['decor-8',112,'1190px',314],['decor-1',58,'1200px',854],['decor-5',112,'340px',854],['decor-12',150,'110px',584],['decor-9',92,'880px',854]].forEach(([k,h,x,bot])=>{const d=fg(k,{left:x,height:h+'px',top:(bot-h)+'px'});d.querySelector('img').style.cssText='height:100%;width:auto';});
  const P={1:'petal',2:'mote',3:'leaf',4:'flake'}[S.season];for(let j=0;j<46;j++){const f=el('div',P+' fall',{left:(Math.random()*1640-40)+'px',top:(Math.random()*120-60)+'px',animationDuration:(7+Math.random()*7)+'s',animationDelay:(-Math.random()*12)+'s',pointerEvents:'none'});}
  fit();}
 function seg(id,key,num){document.querySelectorAll('#'+id+' button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#'+id+' button').forEach(x=>x.classList.toggle('on',x===b));S[key]=num?+b.dataset.v:b.dataset.v;draw();});}

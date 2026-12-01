@@ -418,5 +418,35 @@
     "cost": 0.05072,
     "ms": 44209,
     "ok": true
+  },
+  {
+    "at": "2026-12-01T15:54:43.723Z",
+    "job": "dirtwalk",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3072x1024",
+    "quality": "medium",
+    "ref": true,
+    "status": 200,
+    "in": 1952,
+    "inImg": 1452,
+    "out": 247,
+    "cost": 0.02153,
+    "ms": 31207,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T15:54:58.955Z",
+    "job": "edges",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3072x2048",
+    "quality": "medium",
+    "ref": true,
+    "status": 200,
+    "in": 5491,
+    "inImg": 4362,
+    "out": 796,
+    "cost": 0.06442,
+    "ms": 46439,
+    "ok": true
   }
 ]

@@ -1,0 +1,69 @@
+{
+ "scene-s1-t2": {
+  "roof_ends_finished": 7,
+  "upper_walkway_ends_finished": 6,
+  "ground_walkway_meets_dirt_path": 7,
+  "below_ends_finished": 7,
+  "dirt_path_reads_walkable": 7,
+  "dirt_path_level_with_walkway": true,
+  "any_piece_floating_or_misplaced": "none clearly; upper walkway's right end over Foundation looks slightly detached from the frame",
+  "one_game": 8,
+  "notes": "Ground path lines up with walkway height on both sides. Roof corners and below-ground rock ends look solid. Upper walkway ends are the least resolved."
+ },
+ "scene-s1-t2-zoom": {
+  "roof_ends_finished": 8,
+  "upper_walkway_ends_finished": 7,
+  "ground_walkway_meets_dirt_path": 7,
+  "below_ends_finished": 6,
+  "dirt_path_reads_walkable": 8,
+  "dirt_path_level_with_walkway": true,
+  "any_piece_floating_or_misplaced": "none",
+  "one_game": 7,
+  "notes": "Roof corner pier has a clean cap and beam. Upper walkway end has a bracket. Dirt path sits roughly level with the ground walkway and reads as walkable. Rock at the below-ground left edge looks set in, but the upper left edge of that floor is plain."
+ },
+ "scene-s4-t5": {
+  "roof_ends_finished": 6,
+  "upper_walkway_ends_finished": 6,
+  "ground_walkway_meets_dirt_path": 7,
+  "below_ends_finished": 6,
+  "dirt_path_reads_walkable": 7,
+  "dirt_path_level_with_walkway": true,
+  "any_piece_floating_or_misplaced": "none",
+  "one_game": 6,
+  "notes": "Left roof pier and right wooden roof post read as finished ends. Upper walkway ends have brackets, though the right one is plainer. Ground walkway flows onto the outside dirt path at about the same height. Below-ground ends sit in rock but could use more detail."
+ },
+ "scene-s4-t5-zoom": {
+  "roof_ends_finished": 6,
+  "upper_walkway_ends_finished": 6,
+  "ground_walkway_meets_dirt_path": 6,
+  "below_ends_finished": 5,
+  "dirt_path_reads_walkable": 7,
+  "dirt_path_level_with_walkway": true,
+  "any_piece_floating_or_misplaced": "none",
+  "one_game": 7,
+  "notes": "Roof pier and gold capitals read cleanly. Upper bracket sits well under the walkway end. Ground walkway meets the dirt strip with a slight height mismatch. Below-ground rock edge is rough but seated in the stone. Dirt path is clearly walkable, with snow edging and the skull banner and bust standing on it."
+ },
+ "scene-s3-t1": {
+  "roof_ends_finished": 6,
+  "upper_walkway_ends_finished": 6,
+  "ground_walkway_meets_dirt_path": 3,
+  "below_ends_finished": 6,
+  "dirt_path_reads_walkable": 2,
+  "dirt_path_level_with_walkway": false,
+  "any_piece_floating_or_misplaced": "none clear; left and right ground-level ends sit on grass with no distinct dirt path visible",
+  "one_game": 5,
+  "notes": "Roof and upper/below-ground ends read as finished log terminations. The dirt path outside the ground floor is not visible as a distinct strip; the outside area reads as grass, so the walkway-to-path connection is unresolved."
+ },
+ "scene-s3-t1-zoom": {
+  "roof_ends_finished": 8,
+  "upper_walkway_ends_finished": 7,
+  "ground_walkway_meets_dirt_path": 7,
+  "below_ends_finished": 6,
+  "dirt_path_reads_walkable": 8,
+  "dirt_path_level_with_walkway": true,
+  "any_piece_floating_or_misplaced": "ground-floor walkway left end near x~410-470, y~860-950: bush overlaps the seam with the dirt path",
+  "one_game": 7,
+  "notes": "Roof pier and upper bracket read as finished. Ground seam is slightly cluttered by the bush. Below-ground log end sits a bit loosely against the rock."
+ },
+ "_cost": 0.0056
+}

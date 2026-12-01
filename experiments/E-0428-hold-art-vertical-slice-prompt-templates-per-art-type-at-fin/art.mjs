@@ -159,6 +159,29 @@ export const T = {
     STYLE, 'Background: fully transparent in the gaps between the strips.',
   ].join('\n'),
 
+  // D-1103 point 845: end pieces where the roof and the walkways stop (the game mirrors each for the right end), and the dirt walk outside on the ground floor
+  edges: (s) => [
+    `Use: the end pieces of ${s.owner}'s hold in a 2D side-view base-building game, at its six upgrade tiers. The hold's flat roof and the walkway in front of each floor of rooms are long strips; where a strip stops, at the hold's left and right sides, one of these pieces stands over the strip's cut end so it looks finished. The game mirrors each piece for the right side.`,
+    'The three attached pictures show the strips these pieces finish, each as six strips stacked from the plainest at the top to the richest at the bottom: first the flat roof, second the above-ground walkway, third the below-ground walkway. They are a guide to materials, view and size only: draw only short end pieces, never the long strips. Match each piece to the same tier\'s strip: the same materials, colours and trim, in the same art style.',
+    'Layout: a grid of four rows and six columns of separate pieces, each centred in its own cell with clear empty space around it so none touch. Columns: tiers 1 to 6 from left to right, the plainest on the left. Rows from top to bottom: roof ends, upper walkway ends, ground walkway ends, below-ground walkway ends (the upper and ground ends both finish the above-ground walkway).',
+    'Every piece: seen in the same view as its attached strip (a walkway end shows the same sliver of floor top as the walkway strip), upright, a compact shape that reads at a small size; its right side is a straight upright edge, its left side the finished outer end. All pieces in a row are the same height, and each piece\'s floor and front edge are as tall as its strip\'s, in the attached pictures\' proportions.',
+    'Roof ends (top row): a corner pier of the same tier\'s roof strip: a short square pier as tall as the roof strip from the cornice\'s bottom edge to a little above the parapet\'s top, about as wide as it is tall, with the cornice wrapping round its foot and a small cap or finial on top.',
+    'Upper walkway ends (second row): the outer end of the same tier\'s above-ground walkway on an upper floor, hanging in the air: a sturdy end block of the walkway\'s floor and its front edge, about as wide as it is tall, with a diagonal bracket below it, as tall again, running from low on the piece\'s right edge up to the underside of the block\'s left end.',
+    'Ground walkway ends (third row): the outer end of the same tier\'s above-ground walkway on the ground floor, where it meets a dirt path at the same level: the same end block, its floor flush with the path, finished on its left side with a low, wide threshold sill in the walkway\'s material; nothing below it.',
+    'Below-ground walkway ends (bottom row): the outer end of the same tier\'s below-ground walkway: the same end block set into rough brown rock, the rock showing as a small rough-cut chunk around its left side and below it.',
+    ...s.tierRoof.map((t, k) => `Tier ${k + 1}: roof ${t}; above-ground walkway ${s.tierCorridor.above[k]}; below-ground walkway ${s.tierCorridor.below[k]}.`),
+    STYLE, 'Background: fully transparent everywhere around the pieces, with crisp edges and no haze; the pieces themselves are fully opaque.',
+  ].join('\n'),
+
+  dirtwalk: (s) => [
+    `Use: the dirt path outside ${s.owner}'s hold in a 2D side-view base-building game, in four seasons. The ground floor's walkway runs out of the hold at both sides and carries on as this path along the grass; the game's characters walk along it, decorations stand on it, and the game repeats a strip side by side to any length.`,
+    'The attached picture shows the hold\'s walkway as six strips, one per building tier: take only its view, size and art style; draw only four season strips, and the path and its front edge are all earth and grass, never wood or stone. The path\'s walking surface and front edge sit at the same heights within the strip as the walkway\'s floor and front edge, so the path continues it.',
+    'Layout: exactly four very wide, short horizontal strips stacked from top to bottom, each strip the full width of the picture and the same height, with thin transparent gaps between them. Order from top to bottom: spring, summer, autumn, winter.',
+    'Every strip: seen from the front and a little above, at a gentle downward angle with no vanishing point, like the attached walkway: a wide flat band of packed brown earth across the top two thirds of the strip, trodden smooth with a few small pebbles, deep enough for people and objects to stand on; along the bottom third, its front edge is a low bank of earth with a short grass verge in front; the pattern repeats evenly and its left and right ends match, so strips can sit end to end with no visible join. No fences, no signs, no furniture, no scenery above the path, no people.',
+    'Spring: fresh light green grass with a few small white and yellow flowers on the verge. Summer: deep green grass, the earth dry and light. Autumn: yellow-green grass with orange and red fallen leaves on the path and verge. Winter: clean white snow on the verge and along the path\'s edges, the trodden middle of the path brown and clear.',
+    STYLE, 'Background: fully transparent above each strip and in the gaps between the strips, with crisp edges and no haze; the strips themselves are fully opaque.',
+  ].join('\n'),
+
   // D-1103 point 836: the corridor (the walkway in front of each floor, D-1195) is art too, per tier
   corridor6: (s, place) => [
     `Use: the walkway in front of the rooms of ${s.owner}'s hold in a 2D side-view base-building game ${place === 'above' ? 'above ground' : 'below ground'}, at its six upgrade tiers, matching the rooms' tiers. Each floor of rooms has this walkway running along its front edge; the game's characters walk along it, and the game repeats a strip side by side to any length.`,
@@ -224,6 +247,8 @@ const JOBS = {
   'pillars6-above': { p: () => T.pillars6(MERC, 'above'), size: '1536x1024', bg: 'transparent', ref: [REF_STYLE] },
   'pillars6-below': { p: () => T.pillars6(MERC, 'below'), size: '1536x1024', bg: 'transparent', ref: [REF_STYLE] },
   stairs: { p: () => T.stairs(MERC), size: '1536x1024', bg: 'transparent', ref: [REF_STYLE] },
+  edges: { p: () => T.edges(MERC), size: '3072x2048', bg: 'transparent', ref: [path.join(here, 'raw', 'roof6.png'), path.join(here, 'raw', 'corridor6-above.png'), path.join(here, 'raw', 'corridor6-below.png')] },
+  dirtwalk: { p: () => T.dirtwalk(MERC), size: '3072x1024', bg: 'transparent', ref: [path.join(here, 'raw', 'corridor6-above.png')] },
   pano: { p: () => T.pano(MERC), size: '3840x2048', bg: 'transparent', ref: [REF_STYLE] },
 };
 
