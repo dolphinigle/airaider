@@ -5,7 +5,7 @@ date: 2026-12-01
 status: done              # planned | running | done | abandoned
 type: research            # sim | playtest | lab | judge | research
 question: How should the jobs board, now the main way to move workers (D-1103 point 803), make assigning about 30 mercs and thralls to about 30 buildings in the hold satisfying, not a spreadsheet?
-verdict: Its own one-screen board laid out as the hold's twin (the same floors and places), every slot visible; picking up a face lights every slot with the level it would work at, a star on the best and a ghost of the gauge's change; a quick juicy drop; a loud bench of idle units with one Fill bench button that never moves anyone placed; the board opens on what changed. No priority grids, presets or sliders. Awaiting the designer.
+verdict: v3 (D-1103 point 818) groups the board by function, six districts, with the game's own art; awaiting the designer. v1's verdict, since overruled on the layout - Its own one-screen board laid out as the hold's twin (the same floors and places), every slot visible; picking up a face lights every slot with the level it would work at, a star on the best and a ghost of the gauge's change; a quick juicy drop; a loud bench of idle units with one Fill bench button that never moves anyone placed; the board opens on what changed. No priority grids, presets or sliders. Awaiting the designer.
 decisions: []
 commit: 6d08baa26         # main at the start; nothing in the game changed
 ---
@@ -32,11 +32,28 @@ One Opus research agent (web, about 70 searches and fetches; Reddit, Fandom, the
 
 Proposed: the jobs board as its own screen, the hold's twin; fit shown on every slot when a face is picked up and, without dragging, as pips, ghost candidates and best-job icons; a quick drop with a tick-up; a bench with Fill bench that never moves placed units; open on the week's changes; no grids, presets or sliders. Nothing built.
 
-## Next
-
-The designer's read of the page.
-
 ## v2 (D-1103 point 815)
 
 The designer, verbatim: "jobs board looks terrible: no indication how much WP, tiers, etc. essentially the job screen should be a screen that player spend a LOT of their time so pls imageine what players likely going to put thigns around?" v2 (`page/v2-source.html`, https://claude.ai/artifact/XshkvMZQxdkTR9d9gbmx5c) is built as the screen a player keeps open: the company on the left (filters with the idle count; each merc's best skills with levels, morale, hurt, away, NEW, level-up this week, likes and dislikes, current job), the hold's rooms as job cards in the centre (tier numeral, room picture strip, area colour, work points this week against the tiles it can use with last week's tick, effectiveness, goods a week and stock in weeks, each worker's level and fit pips, empty slots, alerts), the picked room's ledger on the right (how the work adds up, goods made, used, stock and what they wait on, who could work here ranked with the work they would add, the next tier and its price, place and show-in-hold buttons), and the week underneath (each need made against wanted, work points by area, Prestige held, rooms below full effectiveness, goods running out, Fill bench, End week). Picking a merc lights their level on every card, a star on the best. Haiku on the render: readable, dense; rotated floor labels removed (no rotated text).
 
+## v3 (D-1103 point 818)
+
+The designer, verbatim: "its still bad, grouping by LOCATION is incorrect, should instead group by function, e.g., base production, crafting, etc. the icons look bad / small. the informations are not there. pls re--propose."
+
+v3 (`page/v3/index.html`, https://claude.ai/artifact/LjPqbjBW3rdqKxzuAyKXAK) is one 1920 x 1080 screen in the game's own look (ui-language.md tokens), playable by click:
+
+- **Six districts by function:** Gathering and Crafting as two rows of big cards (the buildings with many places), and the one-seat posts as small cards beside them: Needs, Prestige, Company, Thralls. Each district's header carries its total (work and open places, Morale, Prestige held).
+- **The game's own art, no emoji:** the building's picture, the Job's skill icon (the same icon on every face that has the skill), the goods pictures, the unit faces. `page/v3/assets.py <dir>` copies them, downsized, beside the page.
+- **A production card:** skill and Job, work points this week (held face: `-> after`), the tiles the work fills and the spare work past them, each good made with its stock and whether the stock rises or falls after the company's use, the goods a workshop uses (red when short), each worker's face with the level in the Job's skill and the work added, the quest squad greyed with the place held, open places as dashed seats showing the skill, one more place at its price when full.
+- **A one-seat post:** a need's Morale and the goods it serves with their stock (unmet pulses red), a Prestige building's Prestige held, the Company's and Thralls' one number, the seat's skill as a badge and by name, "mercs only".
+- **The unit tray (D-0700):** best skill large, the next two beside it, where they work or Idle / On quest / Hurt / New, filters with counts.
+- **Both directions of fit:** a held face lights every job it can take with the level, the work added and "Best fit"; a picked job lights every face that fits with the same two numbers. A good, clicked anywhere, lights who makes it and who uses it. The top bar leads with what is wrong (an unmet need, a good about to run out, posts the squad left empty, unruly thralls), each chip lighting its chain. Fill the idle seats only the idle.
+- The numbers are examples in the engine's units, shaped on a real week-23 game (work = base x effectiveness, a worker's work from the level they work at, tiles, places, the needs' goods).
+
+Checks: in code, no element clipped or off the screen in four states, every image loaded, the page holds at 400px; two Haiku reads of the render's crops (point 807; `page/v3/read.py`, $0.007): the first found the two production rows 30px too tall (the bottom seats clipped), fixed and measured; the second found a header and one skill name overflowing in the Thralls district, fixed and measured.
+
+Claude's drafts in it, for the designer: the six names (the build menu says Morale, Farmland, Industry, Prestige, Quests, Thralls); two card sizes against one; the top bar leading with what is wrong; a district paging when the late game outgrows one view (eleven workshops, eight Prestige buildings). Not in the mock: dragging, tile painting, upgrades.
+
+## Next
+
+The designer's read of v3.
