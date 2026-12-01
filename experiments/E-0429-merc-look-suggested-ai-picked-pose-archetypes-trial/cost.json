@@ -1,0 +1,674 @@
+[
+ {
+  "at": "2026-12-01T23:47:43",
+  "run": "write",
+  "tag": "gordana",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4248,
+   "completion_tokens": 3143,
+   "total_tokens": 7391,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 4245,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2096,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 30.2,
+  "cost": 0.001996
+ },
+ {
+  "at": "2026-12-01T23:47:50",
+  "run": "write",
+  "tag": "veylan",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4142,
+   "completion_tokens": 4118,
+   "total_tokens": 8260,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 4139,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 3043,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 37.2,
+  "cost": 0.002473
+ },
+ {
+  "at": "2026-12-01T23:48:08",
+  "run": "write",
+  "tag": "nozomi",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4242,
+   "completion_tokens": 2893,
+   "total_tokens": 7135,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 4239,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1789,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 25.1,
+  "cost": 0.001871
+ },
+ {
+  "at": "2026-12-01T23:48:14",
+  "run": "write",
+  "tag": "hedran",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4157,
+   "completion_tokens": 2392,
+   "total_tokens": 6549,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 4154,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1339,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 23.8,
+  "cost": 0.001612
+ },
+ {
+  "at": "2026-12-01T23:48:32",
+  "run": "write",
+  "tag": "arda",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4108,
+   "completion_tokens": 2836,
+   "total_tokens": 6944,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 4105,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1744,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 23.8,
+  "cost": 0.001829
+ },
+ {
+  "at": "2026-12-01T23:48:42",
+  "run": "write",
+  "tag": "firoz",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4292,
+   "completion_tokens": 3669,
+   "total_tokens": 7961,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 4289,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2593,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 28,
+  "cost": 0.002264
+ },
+ {
+  "at": "2026-12-01T23:49:25",
+  "run": "write",
+  "tag": "nozomi-regen",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4277,
+   "completion_tokens": 5131,
+   "total_tokens": 9408,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 4274,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 4053,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 40.3,
+  "cost": 0.002993
+ },
+ {
+  "at": "2026-12-01T16:50:20.342Z",
+  "run": "art",
+  "tag": "splash-veylan",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 942,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 942
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1381
+  },
+  "seconds": 25.566,
+  "cost": 0.01788
+ },
+ {
+  "at": "2026-12-01T16:50:21.853Z",
+  "run": "art",
+  "tag": "splash-hedran",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 949,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 949
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1388
+  },
+  "seconds": 27.052,
+  "cost": 0.01792
+ },
+ {
+  "at": "2026-12-01T16:50:52.935Z",
+  "run": "art",
+  "tag": "sheet-veylan",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3766,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1910
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4144
+  },
+  "seconds": 31.634,
+  "cost": 0.03574
+ },
+ {
+  "at": "2026-12-01T16:50:54.543Z",
+  "run": "art",
+  "tag": "sheet-hedran",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3788,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1932
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4166
+  },
+  "seconds": 32.009,
+  "cost": 0.03585
+ },
+ {
+  "at": "2026-12-01T16:51:18.200Z",
+  "run": "art",
+  "tag": "splash-firoz",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 886,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 886
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1325
+  },
+  "seconds": 25.264,
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-12-01T16:51:26.086Z",
+  "run": "art",
+  "tag": "splash-gordana",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 867,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 867
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1306
+  },
+  "seconds": 31.541,
+  "cost": 0.0175
+ },
+ {
+  "at": "2026-12-01T16:51:47.025Z",
+  "run": "art",
+  "tag": "sheet-firoz",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3727,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1871
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4105
+  },
+  "seconds": 28.15,
+  "cost": 0.03554
+ },
+ {
+  "at": "2026-12-01T16:51:54.708Z",
+  "run": "art",
+  "tag": "sheet-gordana",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3714,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1858
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4092
+  },
+  "seconds": 27.997,
+  "cost": 0.03548
+ },
+ {
+  "at": "2026-12-01T16:52:16.464Z",
+  "run": "art",
+  "tag": "splash-nozomi",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 906,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 906
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1345
+  },
+  "seconds": 29.438,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-12-01T16:52:20.143Z",
+  "run": "art",
+  "tag": "splash-arda",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 900,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 900
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1339
+  },
+  "seconds": 25.433,
+  "cost": 0.01767
+ },
+ {
+  "at": "2026-12-01T16:52:41.488Z",
+  "run": "art",
+  "tag": "sheet-nozomi",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3748,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1892
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4126
+  },
+  "seconds": 24.376,
+  "cost": 0.03565
+ },
+ {
+  "at": "2026-12-01T16:52:49.419Z",
+  "run": "art",
+  "tag": "sheet-arda",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3725,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1869
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4103
+  },
+  "seconds": 28.647,
+  "cost": 0.03553
+ },
+ {
+  "at": "2026-12-01T16:53:04.999Z",
+  "run": "art",
+  "tag": "splash-nozomi-regen",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 896,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 896
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1335
+  },
+  "seconds": 23.51,
+  "cost": 0.01765
+ },
+ {
+  "at": "2026-12-01T16:53:32.110Z",
+  "run": "art",
+  "tag": "sheet-nozomi-regen",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3730,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1874
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4108
+  },
+  "seconds": 27.083,
+  "cost": 0.03556
+ },
+ {
+  "at": "2026-12-01T23:54:05",
+  "run": "read",
+  "tag": "veylan",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4450,
+   "completion_tokens": 2982,
+   "total_tokens": 7432,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2048,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 26.4,
+  "cost": 0.001936
+ },
+ {
+  "at": "2026-12-01T23:54:52",
+  "run": "read",
+  "tag": "hedran",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4475,
+   "completion_tokens": 5219,
+   "total_tokens": 9694,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 3970,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 44.8,
+  "cost": 0.003057
+ },
+ {
+  "at": "2026-12-01T23:55:18",
+  "run": "read",
+  "tag": "firoz",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4400,
+   "completion_tokens": 3075,
+   "total_tokens": 7475,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1846,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 23.8,
+  "cost": 0.001978
+ },
+ {
+  "at": "2026-12-01T23:56:09",
+  "run": "read",
+  "tag": "gordana",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4451,
+   "completion_tokens": 4721,
+   "total_tokens": 9172,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 3276,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 48.5,
+  "cost": 0.002806
+ },
+ {
+  "at": "2026-12-01T23:56:54",
+  "run": "read",
+  "tag": "nozomi",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4371,
+   "completion_tokens": 4923,
+   "total_tokens": 9294,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 3868,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 43.1,
+  "cost": 0.002899
+ },
+ {
+  "at": "2026-12-01T23:57:25",
+  "run": "read",
+  "tag": "arda",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4500,
+   "completion_tokens": 3443,
+   "total_tokens": 7943,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2396,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 29.9,
+  "cost": 0.002171
+ },
+ {
+  "at": "2026-12-01T23:58:07",
+  "run": "read",
+  "tag": "nozomi-regen",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "usage": {
+   "prompt_tokens": 4398,
+   "completion_tokens": 3961,
+   "total_tokens": 8359,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2998,
+    "audio_tokens": 0,
+    "accepted_prediction_tokens": 0,
+    "rejected_prediction_tokens": 0
+   }
+  },
+  "seconds": 39.5,
+  "cost": 0.00242
+ }
+]

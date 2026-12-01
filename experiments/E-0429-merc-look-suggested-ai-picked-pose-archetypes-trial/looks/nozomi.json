@@ -1,0 +1,256 @@
+{
+ "merc": "nozomi",
+ "look": {
+  "look": {
+   "value": "avenger: former militia officer turned hand-cannon-for-hire, keeping a cold tally of every insult and settling accounts at gunpoint",
+   "source": "own"
+  },
+  "clothes": {
+   "value": "A fitted crimson officer's coat with dark-blue sleeves and a high collar, a black sleeveless over-vest cinched by a wide blue sash, fitted dark trousers tucked into polished black boots, leather gloves, brass buttons, and a narrow shoulder strap.",
+   "source": "own"
+  },
+  "gear": {
+   "value": "A scarred, brass-trimmed worn hand cannon, powder flask, and spare-shot pouch.",
+   "source": "own"
+  },
+  "colours": [
+   {
+    "name": "brigandine red",
+    "hex": "#8f2231",
+    "source": 7
+   },
+   {
+    "name": "qipao black",
+    "hex": "#0d0b0e",
+    "source": 3
+   },
+   {
+    "name": "aged brass",
+    "hex": "#b08a48",
+    "source": "own"
+   }
+  ]
+ },
+ "pose_sources": {
+  "splash": {
+   "from": 3,
+   "archetype": "striding across, face to the viewer"
+  },
+  "idle": {
+   "from": 1,
+   "archetype": "slouched, thumb hooked in the belt"
+  },
+  "windup": {
+   "from": 2,
+   "archetype": "short weapon pulled in by the chest"
+  },
+  "attack": {
+   "from": 2,
+   "archetype": "fired with flash and smoke"
+  },
+  "hurt": {
+   "from": 3,
+   "archetype": "jolted back, guard kept, a flat wince"
+  },
+  "victory": {
+   "from": 3,
+   "archetype": "arms folded, one grudging nod"
+  },
+  "serious": {
+   "from": 2,
+   "archetype": "slowly loading the next shot"
+  },
+  "leisure": {
+   "from": "own",
+   "archetype": "own"
+  },
+  "rest": {
+   "from": 1,
+   "archetype": "chin in the hand, a big yawn"
+  },
+  "work": {
+   "from": "own",
+   "archetype": "own"
+  },
+  "face-neutral": {
+   "from": 1,
+   "archetype": "tired, unbothered eyes"
+  },
+  "face-happy": {
+   "from": 2,
+   "archetype": "a wild, toothy grin"
+  },
+  "face-serious": {
+   "from": 2,
+   "archetype": "the heavy lids lifted for once"
+  },
+  "face-shocked": {
+   "from": 3,
+   "archetype": "a nervous, gritted grin"
+  }
+ },
+ "bulge_anchored": null,
+ "spec": {
+  "_sheet": {
+   "body": "curvy",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "avenger: former militia officer turned hand-cannon-for-hire, keeping a cold tally of every insult and settling accounts at gunpoint"
+  },
+  "name": "Easterner hand-cannon avenger",
+  "race": "easterner",
+  "gender": "woman",
+  "skill": "Firearm",
+  "furry": false,
+  "body": "An adult woman, 163 cm tall, with a curvy hourglass build, confident carriage, and warm ivory skin.",
+  "face": "a Japanese face: warm ivory skin, straight black hair tied in a low knot, sharp dark-brown eyes, strong brows, and a fine scar crossing one cheek.",
+  "details": "A small brass score-mark charm at her sash; a fine cheek scar.",
+  "clothes": "A fitted crimson officer's coat with dark-blue sleeves and a high collar, a black sleeveless over-vest cinched by a wide blue sash, fitted dark trousers tucked into polished black boots, leather gloves, brass buttons, and a narrow shoulder strap.",
+  "gear": "A scarred, brass-trimmed worn hand cannon, powder flask, and spare-shot pouch.",
+  "colors": [
+   [
+    "brigandine red",
+    "#8f2231"
+   ],
+   [
+    "qipao black",
+    "#0d0b0e"
+   ],
+   [
+    "aged brass",
+    "#b08a48"
+   ]
+  ],
+  "persona": "Cynic avenger",
+  "personality": "cynical, wrathful; former militia officer turned hand-cannon-for-hire, keeping a cold tally of every insult and settling accounts at gunpoint",
+  "expression": "A thin, knowing smile with a cold edge.",
+  "height_cm": 163,
+  "faces": {
+   "neutral": "Half-lidded, tired eyes and a flat, unbothered mouth; she looks as if unimpressed by the world's excuses.",
+   "happy": "A thin, cruel little smile, eyes narrowed and amused by someone else's misfortune.",
+   "serious": "Heavy lids lifted, sharp eyes fixed, jaw set with quiet, deliberate resolve.",
+   "shocked": "A nervous, gritted grin, one sweat drop, eyes darting aside in disbelieving alarm."
+  },
+  "poses": {
+   "splash": "Striding hard right, right foot forward and left heel lifted; right hand grips the worn hand cannon upright, left hand flares back, face turned to viewer with a cold, knowing smirk.",
+   "idle": "Feet apart, slouched onto her left leg; right hand lets the worn hand cannon hang along her thigh, left thumb hooks her sash, bored eyes squint right.",
+   "windup": "Feet braced apart, right hand on the worn hand cannon's grip and left hand under its barrel, drawing it across her chest, muzzle angled down-right; eyes narrowed.",
+   "attack": "Feet wide, left foot forward; right hand fires the worn hand cannon while the left supports its barrel, muzzle level right, flash and smoke ending inside the box; eyes hard.",
+   "hurt": "Rocked onto her left heel by a blow from the right, right forearm guarding her face, left hand holding the worn hand cannon low; she flatly winces as coat sleeves, coat hem, and trouser legs below the knees tear; her top stays whole.",
+   "victory": "Feet apart, both arms folded and hands tucked in; the worn hand cannon leans upright against her body at the shoulder as she closes her eyes for one grudging nod.",
+   "serious": "Feet apart, right hand holds the worn hand cannon upright before her chest while the left slowly loads a charge; she fixes a flat, focused stare right.",
+   "leisure": "Feet apart, the worn hand cannon slung on her back; left hand holds one small tally book, right finger traces a mark, her mouth curls in faint amusement.",
+   "rest": {
+    "pose": "Seated cross-legged, right elbow on her knee and chin in her right hand, left hand loose on her thigh; the worn hand cannon leans upright against her body, eyes tired.",
+    "a": "A huge, unguarded yawn.",
+    "b": "Mouth shut, eyes half-lidded."
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "Feet planted wide, worn hand cannon slung on her back; right hand raises an iron baton over one dented token in her left palm, staring coldly right.",
+    "a": "Baton poised over the dented token.",
+    "b": "Baton taps the dented token in her palm."
+   }
+  },
+  "_kit": [
+   "hand cannon"
+  ]
+ },
+ "check": {
+  "errors_first": [],
+  "warnings": [
+   "hurt 43 words (15-30)"
+  ],
+  "by_slot": {},
+  "fallback": [],
+  "errors_after": [],
+  "warnings_after": [
+   "hurt 43 words (15-30)"
+  ],
+  "slots_total": 14,
+  "slots_passed_first": 14
+ },
+ "spec_drawn": {
+  "_sheet": {
+   "body": "curvy",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "avenger: former militia officer turned hand-cannon-for-hire, keeping a cold tally of every insult and settling accounts at gunpoint"
+  },
+  "name": "Easterner hand-cannon avenger",
+  "race": "easterner",
+  "gender": "woman",
+  "skill": "Firearm",
+  "furry": false,
+  "body": "An adult woman, 163 cm tall, with a curvy hourglass build, confident carriage, and warm ivory skin.",
+  "face": "a Japanese face: warm ivory skin, straight black hair tied in a low knot, sharp dark-brown eyes, strong brows, and a fine scar crossing one cheek.",
+  "details": "A small brass score-mark charm at her sash; a fine cheek scar.",
+  "clothes": "A fitted crimson officer's coat with dark-blue sleeves and a high collar, a black sleeveless over-vest cinched by a wide blue sash, fitted dark trousers tucked into polished black boots, leather gloves, brass buttons, and a narrow shoulder strap.",
+  "gear": "A scarred, brass-trimmed worn hand cannon, powder flask, and spare-shot pouch.",
+  "colors": [
+   [
+    "brigandine red",
+    "#8f2231"
+   ],
+   [
+    "qipao black",
+    "#0d0b0e"
+   ],
+   [
+    "aged brass",
+    "#b08a48"
+   ]
+  ],
+  "persona": "Cynic avenger",
+  "personality": "cynical, wrathful; former militia officer turned hand-cannon-for-hire, keeping a cold tally of every insult and settling accounts at gunpoint",
+  "expression": "A thin, knowing smile with a cold edge.",
+  "height_cm": 163,
+  "faces": {
+   "neutral": "Half-lidded, tired eyes and a flat, unbothered mouth; she looks as if unimpressed by the world's excuses.",
+   "happy": "A thin, cruel little smile, eyes narrowed and amused by someone else's misfortune.",
+   "serious": "Heavy lids lifted, sharp eyes fixed, jaw set with quiet, deliberate resolve.",
+   "shocked": "A nervous, gritted grin, one sweat drop, eyes darting aside in disbelieving alarm."
+  },
+  "poses": {
+   "splash": "Striding hard right, right foot forward and left heel lifted; right hand grips the worn hand cannon upright, left hand flares back, face turned to viewer with a cold, knowing smirk.",
+   "idle": "Feet apart, slouched onto her left leg; right hand lets the worn hand cannon hang along her thigh, left thumb hooks her sash, bored eyes squint right.",
+   "windup": "Feet braced apart, right hand on the worn hand cannon's grip and left hand under its barrel, drawing it across her chest, muzzle angled down-right; eyes narrowed.",
+   "attack": "Feet wide, left foot forward; right hand fires the worn hand cannon while the left supports its barrel, muzzle level right, flash and smoke ending inside the box; eyes hard.",
+   "hurt": "Rocked onto her left heel by a blow from the right, right forearm guarding her face, left hand holding the worn hand cannon low; she flatly winces as coat sleeves, coat hem, and trouser legs below the knees tear; her top stays whole.",
+   "victory": "Feet apart, both arms folded and hands tucked in; the worn hand cannon leans upright against her body at the shoulder as she closes her eyes for one grudging nod.",
+   "serious": "Feet apart, right hand holds the worn hand cannon upright before her chest while the left slowly loads a charge; she fixes a flat, focused stare right.",
+   "leisure": "Feet apart, the worn hand cannon slung on her back; left hand holds one small tally book, right finger traces a mark, her mouth curls in faint amusement.",
+   "rest": {
+    "pose": "Seated cross-legged, right elbow on her knee and chin in her right hand, left hand loose on her thigh; the worn hand cannon leans upright against her body, eyes tired.",
+    "a": "A huge, unguarded yawn.",
+    "b": "Mouth shut, eyes half-lidded."
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "Feet planted wide, worn hand cannon slung on her back; right hand raises an iron baton over one dented token in her left palm, staring coldly right.",
+    "a": "Baton poised over the dented token.",
+    "b": "Baton taps the dented token in her palm."
+   }
+  },
+  "_kit": [
+   "hand cannon"
+  ]
+ },
+ "cut": {
+  "report": []
+ },
+ "scale": {
+  "height_cm": 163,
+  "template_line_px": 129.8,
+  "skull_top_read_px": 70,
+  "idle_stand_px": 71.7,
+  "kept": true,
+  "why": "read agrees with its coarse read and the line",
+  "read_vs_line_cm": 26.3,
+  "ground_px": 501,
+  "skull_used_px": 70,
+  "scale": 0.8613,
+  "read_usd": 0.002899,
+  "read_seconds": 43.1
+ }
+}

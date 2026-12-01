@@ -1,0 +1,260 @@
+{
+ "merc": "nozomi",
+ "look": {
+  "look": {
+   "value": "ration-cut veteran: sunny noodle cook turned gun-for-hire, keeping a private ledger of every slight and paying comrades in hot bowls",
+   "source": "own"
+  },
+  "clothes": {
+   "value": "A cropped lantern-red militia coat with rolled sleeves over a pearl wrap blouse and black fitted waistcoat, a high-waisted red split-front skirt over knee-length shorts, dark stockings, and sturdy black ankle boots.",
+   "source": "own"
+  },
+  "gear": {
+   "value": "A worn short brass hand cannon, leather holster, powder flask, and cartridge loops.",
+   "source": "own"
+  },
+  "colours": [
+   {
+    "name": "lantern red",
+    "hex": "#a83038",
+    "source": 9
+   },
+   {
+    "name": "pearl",
+    "hex": "#ece6dc",
+    "source": 7
+   },
+   {
+    "name": "silk black",
+    "hex": "#141214",
+    "source": 5
+   }
+  ]
+ },
+ "pose_sources": {
+  "splash": {
+   "from": 1,
+   "archetype": "striding across, face to the viewer"
+  },
+  "idle": {
+   "from": 2,
+   "archetype": "hip cocked, hand on the hip"
+  },
+  "windup": {
+   "from": 3,
+   "archetype": "short weapon pulled in by the chest"
+  },
+  "attack": {
+   "from": 3,
+   "archetype": "fired with flash and smoke"
+  },
+  "hurt": {
+   "from": 3,
+   "archetype": "stumbling back, free arm flailing"
+  },
+  "victory": {
+   "from": 1,
+   "archetype": "coin flicked up from the thumb"
+  },
+  "serious": {
+   "from": 1,
+   "archetype": "slowly loading the next shot"
+  },
+  "leisure": {
+   "from": "own",
+   "archetype": "own"
+  },
+  "rest": {
+   "from": 1,
+   "archetype": "a bun, legs folded to one side"
+  },
+  "work": {
+   "from": 3,
+   "archetype": "a fist smacked into the palm"
+  },
+  "face-neutral": {
+   "from": 1,
+   "archetype": "a cocky, lopsided half-grin"
+  },
+  "face-happy": {
+   "from": 2,
+   "archetype": "a big open-mouthed laugh"
+  },
+  "face-serious": {
+   "from": 2,
+   "archetype": "the grin gone flat"
+  },
+  "face-shocked": {
+   "from": 1,
+   "archetype": "white-circle eyes, squiggle mouth"
+  }
+ },
+ "bulge_anchored": null,
+ "spec": {
+  "_sheet": {
+   "body": "curvy",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "ration-cut veteran: sunny noodle cook turned gun-for-hire, keeping a private ledger of every slight and paying comrades in hot bowls"
+  },
+  "name": "Japanese human gunner",
+  "race": "easterner",
+  "gender": "woman",
+  "skill": "Firearm",
+  "furry": false,
+  "body": "A grown adult with a curvy hourglass build and compact 163 cm stature, standing with the assured balance of a former officer.",
+  "face": "a Japanese face: warm light-ivory skin, sharp dark-brown eyes, and straight black hair tied in a practical high knot, with a few loose wisps framing an angular cheeked face.",
+  "details": "A small notch in one eyebrow and a red cord bracelet.",
+  "clothes": "A cropped lantern-red militia coat with rolled sleeves over a pearl wrap blouse and black fitted waistcoat, a high-waisted red split-front skirt over knee-length shorts, dark stockings, and sturdy black ankle boots.",
+  "gear": "A worn short brass hand cannon, leather holster, powder flask, and cartridge loops.",
+  "colors": [
+   [
+    "lantern red",
+    "#a83038"
+   ],
+   [
+    "pearl",
+    "#ece6dc"
+   ],
+   [
+    "silk black",
+    "#141214"
+   ]
+  ],
+  "persona": "Sunny foodie",
+  "personality": "cynical, wrathful; sunny noodle cook turned gun-for-hire, keeping a private ledger of every slight and paying comrades in hot bowls",
+  "expression": "A bright, sardonic grin that dares anyone to complain.",
+  "height_cm": 163,
+  "faces": {
+   "neutral": "A cocky, lopsided half-grin, one brow cocked as if tallying another slight.",
+   "happy": "A big open-mouthed laugh, eyes squeezed shut, delighted by a steaming bowl.",
+   "serious": "The grin gone flat, a determined frown and bright, hard eyes fixed on danger.",
+   "shocked": "Blank white-circle eyes, a tiny squiggle mouth, and one enormous sweat drop."
+  },
+  "poses": {
+   "splash": "Striding left to right, front foot forward and rear foot lifting; right hand carries the worn hand cannon upright, left arm swings, face turned toward viewer with a sardonic grin.",
+   "idle": "Feet apart, weight cocked on one hip; right hand holds the worn hand cannon upright at her side, left hand rests on hip, chin tilted with a knowing, wary smile.",
+   "windup": "Side-on, feet braced wide; right hand grips the worn hand cannon across her chest, left supports its barrel, muzzle angled down-right, eyes narrowing.",
+   "attack": "Feet braced wide, body side-on; right hand fires the worn hand cannon level right, left supports its barrel, muzzle flash and smoke end inside the box, eyes hard.",
+   "hurt": "Reeling left from right-side blow, feet staggered; right hand grips worn hand cannon, left arm flails, snarling. Coat sleeves and stockings below knee tear; blouse and skirt stay whole.",
+   "victory": "Feet apart, right thumb flicking one coin at chest height, left arm pins the worn hand cannon beneath it; her eyes track the coin, sly relieved grin.",
+   "serious": "Feet planted apart; left hand holds the worn hand cannon upright at her chest while right seats a charge, gaze flat and focused to the right.",
+   "leisure": "Standing feet apart, both hands cradle one steaming noodle bowl at chest height; the worn hand cannon is slung on her back, her face softened by a pleased grin.",
+   "rest": {
+    "pose": "Seated with legs folded to one side, both hands cradle one noodle bowl; the worn hand cannon leans upright against her shoulder, eyes relaxed and content.",
+    "a": "She leans in over the steaming bowl.",
+    "b": "She slurps a mouthful, eyes closing."
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "Feet planted wide, worn hand cannon slung on her back; right fist closes around one cartridge above her open left palm, eyes glaring right.",
+    "a": "Cannon slung back; cartridge in raised fist.",
+    "b": "Cannon slung back; cartridge fist smacks palm."
+   }
+  },
+  "_kit": [
+   "hand cannon"
+  ]
+ },
+ "check": {
+  "errors_first": [
+   "body does not carry the skin colour (from body_note)"
+  ],
+  "warnings": [],
+  "by_slot": {
+   "field": [
+    "body does not carry the skin colour (from body_note)"
+   ]
+  },
+  "fallback": [],
+  "errors_after": [
+   "body does not carry the skin colour (from body_note)"
+  ],
+  "warnings_after": [],
+  "slots_total": 14,
+  "slots_passed_first": 14
+ },
+ "spec_drawn": {
+  "_sheet": {
+   "body": "curvy",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "ration-cut veteran: sunny noodle cook turned gun-for-hire, keeping a private ledger of every slight and paying comrades in hot bowls"
+  },
+  "name": "Japanese human gunner",
+  "race": "easterner",
+  "gender": "woman",
+  "skill": "Firearm",
+  "furry": false,
+  "body": "A grown adult with a curvy hourglass build and compact 163 cm stature, standing with the assured balance of a former officer.",
+  "face": "a Japanese face: warm light-ivory skin, sharp dark-brown eyes, and straight black hair tied in a practical high knot, with a few loose wisps framing an angular cheeked face.",
+  "details": "A small notch in one eyebrow and a red cord bracelet.",
+  "clothes": "A cropped lantern-red militia coat with rolled sleeves over a pearl wrap blouse and black fitted waistcoat, a high-waisted red split-front skirt over knee-length shorts, dark stockings, and sturdy black ankle boots.",
+  "gear": "A worn short brass hand cannon, leather holster, powder flask, and cartridge loops.",
+  "colors": [
+   [
+    "lantern red",
+    "#a83038"
+   ],
+   [
+    "pearl",
+    "#ece6dc"
+   ],
+   [
+    "silk black",
+    "#141214"
+   ]
+  ],
+  "persona": "Sunny foodie",
+  "personality": "cynical, wrathful; sunny noodle cook turned gun-for-hire, keeping a private ledger of every slight and paying comrades in hot bowls",
+  "expression": "A bright, sardonic grin that dares anyone to complain.",
+  "height_cm": 163,
+  "faces": {
+   "neutral": "A cocky, lopsided half-grin, one brow cocked as if tallying another slight.",
+   "happy": "A big open-mouthed laugh, eyes squeezed shut, delighted by a steaming bowl.",
+   "serious": "The grin gone flat, a determined frown and bright, hard eyes fixed on danger.",
+   "shocked": "Blank white-circle eyes, a tiny squiggle mouth, and one enormous sweat drop."
+  },
+  "poses": {
+   "splash": "Striding left to right, front foot forward and rear foot lifting; right hand carries the worn hand cannon upright, left arm swings, face turned toward viewer with a sardonic grin.",
+   "idle": "Feet apart, weight cocked on one hip; right hand holds the worn hand cannon upright at her side, left hand rests on hip, chin tilted with a knowing, wary smile.",
+   "windup": "Side-on, feet braced wide; right hand grips the worn hand cannon across her chest, left supports its barrel, muzzle angled down-right, eyes narrowing.",
+   "attack": "Feet braced wide, body side-on; right hand fires the worn hand cannon level right, left supports its barrel, muzzle flash and smoke end inside the box, eyes hard.",
+   "hurt": "Reeling left from right-side blow, feet staggered; right hand grips worn hand cannon, left arm flails, snarling. Coat sleeves and stockings below knee tear; blouse and skirt stay whole.",
+   "victory": "Feet apart, right thumb flicking one coin at chest height, left arm pins the worn hand cannon beneath it; her eyes track the coin, sly relieved grin.",
+   "serious": "Feet planted apart; left hand holds the worn hand cannon upright at her chest while right seats a charge, gaze flat and focused to the right.",
+   "leisure": "Standing feet apart, both hands cradle one steaming noodle bowl at chest height; the worn hand cannon is slung on her back, her face softened by a pleased grin.",
+   "rest": {
+    "pose": "Seated with legs folded to one side, both hands cradle one noodle bowl; the worn hand cannon leans upright against her shoulder, eyes relaxed and content.",
+    "a": "She leans in over the steaming bowl.",
+    "b": "She slurps a mouthful, eyes closing."
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "Feet planted wide, worn hand cannon slung on her back; right fist closes around one cartridge above her open left palm, eyes glaring right.",
+    "a": "Cannon slung back; cartridge in raised fist.",
+    "b": "Cannon slung back; cartridge fist smacks palm."
+   }
+  },
+  "_kit": [
+   "hand cannon"
+  ]
+ },
+ "cut": {
+  "report": []
+ },
+ "scale": {
+  "height_cm": 163,
+  "template_line_px": 129.8,
+  "skull_top_read_px": 55,
+  "idle_stand_px": 56.3,
+  "kept": false,
+  "why": "more than 30 cm off the line",
+  "read_vs_line_cm": 32.8,
+  "ground_px": 501,
+  "skull_used_px": 129.8,
+  "scale": 1.0,
+  "read_usd": 0.00242,
+  "read_seconds": 39.5
+ }
+}

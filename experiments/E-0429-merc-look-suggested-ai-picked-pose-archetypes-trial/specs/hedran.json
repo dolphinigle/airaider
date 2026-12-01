@@ -1,0 +1,68 @@
+{
+ "hedran": {
+  "_sheet": {
+   "body": "bear",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "dreamy sadist: an indolent former court poisoner who makes cruelty feel like a private joke"
+  },
+  "name": "Dragonkin frost poisoner",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Frost",
+  "furry": "scales",
+  "body": "A tall adult with a broad, soft-muscled chest and belly, heavy arms, dense dragon scales, and a thick tail that lends his relaxed stance weight.",
+  "face": "A long dragon snout, swept-back horns, and small swept-back ridges frame his face; dark violet scales, pale icy-blue eyes, and a lazy, slightly lopsided mouth make him distinctive.",
+  "details": "A tiny gold poison-vial charm at his belt; one horn bears a fine crack.",
+  "clothes": "A fitted deep-violet court jacket with brass frog closures, its high collar framing his scaled chest; a short frost-blue half-cape; a black leather belt, dark fitted breeches, and polished brass-capped boots.",
+  "gear": "a frost-rimed rune staff topped with a jagged ice crystal",
+  "colors": [
+   [
+    "violet",
+    "#6b3fb8"
+   ],
+   [
+    "sky blue",
+    "#7ab8e8"
+   ],
+   [
+    "black",
+    "#121212"
+   ]
+  ],
+  "persona": "Dreamy sadist",
+  "personality": "lazy, cruel; an indolent former court poisoner who makes cruelty feel like a private joke",
+  "expression": "Dreamy amusement, with a hint of cruel delight.",
+  "height_cm": 194,
+  "faces": {
+   "neutral": "A thin, cruel little smile; his half-lidded eyes look amused by an idle thought.",
+   "happy": "A lazy open-mouthed laugh, eyes squeezed shut as if cruelty were a delightful daydream.",
+   "serious": "His smile stays in place, but his pale eyes turn empty, wide, and unblinking.",
+   "shocked": "His smirk sticks as his eyes snap wide; one brow twitches in offended surprise."
+  },
+  "poses": {
+   "splash": "In a sweeping side-lunge, front foot planted and rear foot skidding, both hands grip the icebound rune staff swept behind him; face turned to viewer, sly smile.",
+   "idle": "Feet planted loosely apart, left thumb hooked in his belt, right hand letting the icebound rune staff hang by his thigh; bored squint to the right.",
+   "windup": "Feet apart in the attack stance, both hands hold the icebound rune staff upright across his chest, frost gathering at its tip; eyes narrow right.",
+   "attack": "Standing on the left, feet apart, both hands thrust the icebound rune staff right; a level stream of frost ends inside the box, his eyes cold.",
+   "hurt": "Feet stumbling back from the right-side blow, left hand flung wide, right hand gripping the icebound rune staff; top bursts open on chest, scales beneath, sleeves and trouser legs tear, lower garment whole; he laughs.",
+   "victory": "Feet apart, right hand holds the icebound rune staff low, left hand flourishes a showman's ta-da as frost sparks pop; he wears a broad, cruel grin.",
+   "serious": "Feet apart, left hand behind his back, right hand points the icebound rune staff down toward the foe; his smile vanishes, eyes cold.",
+   "leisure": "Standing with feet apart, left hand raises one iced cordial to his nose, right hand rests at his belt, the icebound rune staff slung on his back; he smiles dreamily.",
+   "rest": {
+    "pose": "Standing feet apart, both hands pressed to his lower back, the icebound rune staff leaning upright against his hip; he looks pleasantly weary.",
+    "a": "He leans back with a long groan.",
+    "b": "He straightens with a satisfied sigh."
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "Feet apart, left arm hugs one sack of ore to his chest, right hand holds a pickaxe head-down, the icebound rune staff slung on his back; he looks mildly put out.",
+    "a": "Pickaxe lifts; sack of ore rises against his chest.",
+    "b": "Pickaxe hangs low; sack of ore settles against his chest."
+   }
+  },
+  "_kit": [
+   "staff"
+  ]
+ }
+}

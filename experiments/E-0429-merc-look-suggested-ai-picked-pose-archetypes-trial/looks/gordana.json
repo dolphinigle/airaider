@@ -1,0 +1,260 @@
+{
+ "merc": "gordana",
+ "look": {
+  "look": {
+   "value": "gentle sage: broad-shouldered road pilgrim who brings a farmer\u2019s patient calm to the uncanny work of fae magic",
+   "source": "own"
+  },
+  "clothes": {
+   "value": "A high-neck ivory linen blouse with long sleeves, a dark moss-green wool coat belted over a long modest skirt and fitted charcoal wool trousers, leather gloves, and fur-lined boots.",
+   "source": "own"
+  },
+  "gear": {
+   "value": "The winter birch charm, wreathed in dancing fairy lights and drifting luminous moths.",
+   "source": "own"
+  },
+  "colours": [
+   {
+    "name": "moss wool",
+    "hex": "#526b4c",
+    "source": "own"
+   },
+   {
+    "name": "linen white",
+    "hex": "#f2ede4",
+    "source": 5
+   },
+   {
+    "name": "copper",
+    "hex": "#b86a3a",
+    "source": 7
+   }
+  ]
+ },
+ "pose_sources": {
+  "splash": {
+   "from": 3,
+   "archetype": "magic curling up from an open palm"
+  },
+  "idle": {
+   "from": "own",
+   "archetype": "own"
+  },
+  "windup": {
+   "from": 2,
+   "archetype": "focus up, power swelling at its tip"
+  },
+  "attack": {
+   "from": 1,
+   "archetype": "focus thrust out, a stream of magic"
+  },
+  "hurt": {
+   "from": 1,
+   "archetype": "weapon hugged to the chest, eyes shut"
+  },
+  "victory": {
+   "from": 3,
+   "archetype": "two fingers raised in blessing"
+  },
+  "serious": {
+   "from": "own",
+   "archetype": "own"
+  },
+  "leisure": {
+   "from": 2,
+   "archetype": "knitting, legs folded to one side"
+  },
+  "rest": {
+   "from": 3,
+   "archetype": "seiza, slow breathing"
+  },
+  "work": {
+   "from": 2,
+   "archetype": "swinging the pickaxe into a rock"
+  },
+  "face-neutral": {
+   "from": 1,
+   "archetype": "a calm, level stare"
+  },
+  "face-happy": {
+   "from": 3,
+   "archetype": "a warm, crinkle-eyed smile"
+  },
+  "face-serious": {
+   "from": 3,
+   "archetype": "a calm, unbreakable stare"
+  },
+  "face-shocked": {
+   "from": 2,
+   "archetype": "a deadpan blink, dot eyes"
+  }
+ },
+ "bulge_anchored": null,
+ "spec": {
+  "_sheet": {
+   "body": "voluptuous",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "gentle sage: broad-shouldered road pilgrim who brings a farmer\u2019s patient calm to the uncanny work of fae magic"
+  },
+  "name": "Northerner fae spiritweaver",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Fae",
+  "furry": false,
+  "body": "A grown adult, voluptuous and softly fat, with a full bust, broad shoulders, and wide hips; 171 cm tall, sturdy and grounded.",
+  "face": "A Nordic face: fair peach skin, ash-blonde hair in a loose braid, pale grey-green eyes, broad soft cheeks, a blunt nose, and fine old scars crossing one cheek.",
+  "details": "A thin scar across one cheek; a tiny carved sheep charm at her belt.",
+  "clothes": "A high-neck ivory linen blouse with long sleeves, a dark moss-green wool coat belted over a long modest skirt and fitted charcoal wool trousers, leather gloves, and fur-lined boots.",
+  "gear": "The winter birch charm, wreathed in dancing fairy lights and drifting luminous moths.",
+  "colors": [
+   [
+    "moss wool",
+    "#526b4c"
+   ],
+   [
+    "linen white",
+    "#f2ede4"
+   ],
+   [
+    "copper",
+    "#b86a3a"
+   ]
+  ],
+  "persona": "Gentle sage",
+  "personality": "chaste, calm; broad-shouldered road pilgrim who brings a farmer\u2019s patient calm to the uncanny work of fae magic",
+  "expression": "A serene, welcoming smile with quiet confidence.",
+  "height_cm": 171,
+  "faces": {
+   "neutral": "A calm, level gaze; her mouth rests in a quiet, gentle line.",
+   "happy": "A warm, crinkle-eyed smile, tender and unhurried.",
+   "serious": "A calm, unbreakable stare, eyes fixed still and jaw softly set.",
+   "shocked": "A deadpan blink, eyes briefly reduced to dots, mouth a small straight line."
+  },
+  "poses": {
+   "splash": "Striding sideways with feet wide, she raises her left palm into curling fae light and grips the winter birch charm in her right, smiling gently at the viewer.",
+   "idle": "Feet comfortably apart, she holds the winter birch charm upright in her right hand at chest height, left hand resting on her belt, calmly watching right.",
+   "windup": "Feet set apart, she cups the winter birch charm upright before her chest in both hands as pale spirit-light swells at its tip, eyes focused right.",
+   "attack": "Standing on the left with feet apart, she thrusts the winter birch charm right in her right hand, left palm bracing her wrist as level fae light streams inside the box.",
+   "hurt": "Stumbling back onto her rear foot, she hugs the winter birch charm to her chest with both hands, wincing; her sleeves, coat, and trouser legs below the knees tear, blouse and skirt intact.",
+   "victory": "Feet together, she cradles the winter birch charm in her left arm and raises two blessing fingers with her right, eyes closed in a serene smile.",
+   "serious": "Feet planted wide, she holds the winter birch charm upright beside her face in her right hand, left palm open in warding, her steady gaze fixed right.",
+   "leisure": "Seated with both feet folded to one side, she knits a short scarf with both hands, the winter birch charm leaning upright against her shoulder, content.",
+   "rest": {
+    "pose": "Kneeling on her heels with knees together, she rests both hands on her thighs, back straight, the winter birch charm leaning upright against her shoulder.",
+    "a": "Eyes closed, breathing in slowly.",
+    "b": "Breathing out, shoulders gently dropping."
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "Standing with feet apart over one small rock, she grips a pickaxe in both hands, winter birch charm slung on her back, jaw set in patient focus.",
+    "a": "Pickaxe drawn back over the rock.",
+    "b": "Pickaxe strikes the rock, chips flying."
+   }
+  },
+  "_kit": [
+   "charm"
+  ]
+ },
+ "check": {
+  "errors_first": [
+   "body does not carry the skin colour (from body_note)"
+  ],
+  "warnings": [],
+  "by_slot": {
+   "field": [
+    "body does not carry the skin colour (from body_note)"
+   ]
+  },
+  "fallback": [],
+  "errors_after": [
+   "body does not carry the skin colour (from body_note)"
+  ],
+  "warnings_after": [],
+  "slots_total": 14,
+  "slots_passed_first": 14
+ },
+ "spec_drawn": {
+  "_sheet": {
+   "body": "voluptuous",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "gentle sage: broad-shouldered road pilgrim who brings a farmer\u2019s patient calm to the uncanny work of fae magic"
+  },
+  "name": "Northerner fae spiritweaver",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Fae",
+  "furry": false,
+  "body": "A grown adult, voluptuous and softly fat, with a full bust, broad shoulders, and wide hips; 171 cm tall, sturdy and grounded.",
+  "face": "A Nordic face: fair peach skin, ash-blonde hair in a loose braid, pale grey-green eyes, broad soft cheeks, a blunt nose, and fine old scars crossing one cheek.",
+  "details": "A thin scar across one cheek; a tiny carved sheep charm at her belt.",
+  "clothes": "A high-neck ivory linen blouse with long sleeves, a dark moss-green wool coat belted over a long modest skirt and fitted charcoal wool trousers, leather gloves, and fur-lined boots.",
+  "gear": "The winter birch charm, wreathed in dancing fairy lights and drifting luminous moths.",
+  "colors": [
+   [
+    "moss wool",
+    "#526b4c"
+   ],
+   [
+    "linen white",
+    "#f2ede4"
+   ],
+   [
+    "copper",
+    "#b86a3a"
+   ]
+  ],
+  "persona": "Gentle sage",
+  "personality": "chaste, calm; broad-shouldered road pilgrim who brings a farmer\u2019s patient calm to the uncanny work of fae magic",
+  "expression": "A serene, welcoming smile with quiet confidence.",
+  "height_cm": 171,
+  "faces": {
+   "neutral": "A calm, level gaze; her mouth rests in a quiet, gentle line.",
+   "happy": "A warm, crinkle-eyed smile, tender and unhurried.",
+   "serious": "A calm, unbreakable stare, eyes fixed still and jaw softly set.",
+   "shocked": "A deadpan blink, eyes briefly reduced to dots, mouth a small straight line."
+  },
+  "poses": {
+   "splash": "Striding sideways with feet wide, she raises her left palm into curling fae light and grips the winter birch charm in her right, smiling gently at the viewer.",
+   "idle": "Feet comfortably apart, she holds the winter birch charm upright in her right hand at chest height, left hand resting on her belt, calmly watching right.",
+   "windup": "Feet set apart, she cups the winter birch charm upright before her chest in both hands as pale spirit-light swells at its tip, eyes focused right.",
+   "attack": "Standing on the left with feet apart, she thrusts the winter birch charm right in her right hand, left palm bracing her wrist as level fae light streams inside the box.",
+   "hurt": "Stumbling back onto her rear foot, she hugs the winter birch charm to her chest with both hands, wincing; her sleeves, coat, and trouser legs below the knees tear, blouse and skirt intact.",
+   "victory": "Feet together, she cradles the winter birch charm in her left arm and raises two blessing fingers with her right, eyes closed in a serene smile.",
+   "serious": "Feet planted wide, she holds the winter birch charm upright beside her face in her right hand, left palm open in warding, her steady gaze fixed right.",
+   "leisure": "Seated with both feet folded to one side, she knits a short scarf with both hands, the winter birch charm leaning upright against her shoulder, content.",
+   "rest": {
+    "pose": "Kneeling on her heels with knees together, she rests both hands on her thighs, back straight, the winter birch charm leaning upright against her shoulder.",
+    "a": "Eyes closed, breathing in slowly.",
+    "b": "Breathing out, shoulders gently dropping."
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "Standing with feet apart over one small rock, she grips a pickaxe in both hands, winter birch charm slung on her back, jaw set in patient focus.",
+    "a": "Pickaxe drawn back over the rock.",
+    "b": "Pickaxe strikes the rock, chips flying."
+   }
+  },
+  "_kit": [
+   "charm"
+  ]
+ },
+ "cut": {
+  "report": []
+ },
+ "scale": {
+  "height_cm": 171,
+  "template_line_px": 111.6,
+  "skull_top_read_px": 60,
+  "idle_stand_px": 56.3,
+  "kept": true,
+  "why": "read agrees with its coarse read and the line",
+  "read_vs_line_cm": 22.7,
+  "ground_px": 502,
+  "skull_used_px": 60,
+  "scale": 0.881,
+  "read_usd": 0.002806,
+  "read_seconds": 48.5
+ }
+}

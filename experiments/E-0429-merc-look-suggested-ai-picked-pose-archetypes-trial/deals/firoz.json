@@ -1,0 +1,362 @@
+{
+ "merc": "firoz",
+ "seed": "e0429:firoz",
+ "temperaments": [
+  "Captured noble",
+  "Dramatic"
+ ],
+ "kit": "caster",
+ "dealt": {
+  "body": "lean",
+  "height_cm": 177,
+  "bulge": "none",
+  "furry": null,
+  "work": "Artistry"
+ },
+ "suggest": {
+  "look": [
+   {
+    "family": "daddy",
+    "twist": "wayfinder who crosses the open sea by stars and swells and teaches every recruit one star a night",
+    "from": "Island star-path wayfinder"
+   },
+   {
+    "family": "cool guy",
+    "twist": "desert guide who crosses the dunes by night without a star or a map, steering by the singing of the sand",
+    "from": "Desert night-walking guide"
+   },
+   {
+    "family": "jaded cynic",
+    "twist": "old rattle-shaker who has outlived everyone he knew, shakes their ghosts loose for company at night and complains about their snoring",
+    "from": "Tribal gourd-rattle elder"
+   },
+   {
+    "family": "stoic warrior",
+    "twist": "crucible-steel smith who keeps his recipe in his head and forges only one blade each new moon",
+    "from": "Indian-style crucible-steel smith"
+   }
+  ],
+  "clothes": [
+   {
+    "family": "military",
+    "subtype": "sleeveless militia jerkin and morion helmet",
+    "line": "a steel morion helmet, a sleeveless sea-green buff-leather militia jerkin laced over a loose white shirt with the sleeves rolled, a leather bolt baldric, fitted dark breeches, buckled shoes",
+    "dress": "western"
+   },
+   {
+    "family": "non-revealing, plain",
+    "subtype": "hooded swan-feather elven cloak",
+    "line": "a long hooded elven cloak of white swan feathers clasped with a silver leaf, over a fitted moss-green wool jerkin, a cream scarf, snug grey trousers, soft felt boots",
+    "dress": "elven"
+   },
+   {
+    "family": "armored",
+    "subtype": "patinated copper breastplate with wave motifs",
+    "line": "a green-patinated copper breastplate embossed with old-empire wave and reed motifs over a long-sleeved white linen tunic, a broad turquoise-and-copper ritual collar, copper scale shoulder guards, fitted sand-coloured trousers, soft leather boots",
+    "dress": "dragonkin"
+   },
+   {
+    "family": "skimpy",
+    "subtype": "ragged",
+    "line": "bare-chested, a lei of yellow flowers, short frayed patterned wrap shorts knotted at the side, faded by years of sun, a woven palm hat, barefoot",
+    "dress": "southern"
+   }
+  ],
+  "colours": [
+   {
+    "name": "bull red",
+    "hex": "#bc4a43"
+   },
+   {
+    "name": "sash turquoise",
+    "hex": "#30c0b8"
+   },
+   {
+    "name": "turmeric",
+    "hex": "#e0d818"
+   },
+   {
+    "name": "tattoo black",
+    "hex": "#16161a"
+   },
+   {
+    "name": "storm violet",
+    "hex": "#6a4ac0"
+   },
+   {
+    "name": "olive bough",
+    "hex": "#6b6b2a"
+   },
+   {
+    "name": "smock white",
+    "hex": "#f4f4ee"
+   },
+   {
+    "name": "ochre",
+    "hex": "#c8842a"
+   },
+   {
+    "name": "sea blue",
+    "hex": "#2a7fb0"
+   }
+  ],
+  "gear": [
+   {
+    "line": "a purse of haunted gold coins, pale coin-ghosts swirling out to seize the foe",
+    "from": "Dragonkin haunted-coin steward"
+   },
+   {
+    "line": "a short miner's pick, and two knee-high glowing knocker spirits: lumpy little mine-goblins of grey light with big ears and tiny hammers",
+    "from": "European knocker-friend tin miner"
+   },
+   {
+    "line": "a beaded gourd rattle that shakes loose pale glowing wisps",
+    "from": "Tribal gourd-rattle elder"
+   },
+   {
+    "line": "a knee-high living clay tanuki statue in a straw hat, with a little plain unmarked sake flask tied at its belly",
+    "from": "Japanese tanuki-statue thief"
+   }
+  ]
+ },
+ "poses": {
+  "splash": [
+   {
+    "id": "mid-spin-wide",
+    "name": "mid-spin, weapon flung out wide",
+    "line": "mid-spin on the ball of one foot, the weapon swung out wide in a gleaming arc, the clothes swirling, a sidelong look at the viewer"
+   },
+   {
+    "id": "floating-orbit",
+    "name": "floating, magic circling the body",
+    "line": "floating a hand's width off the ground, legs together, the focus in one hand, magic circling the body, hair drifting up, eyes on the viewer"
+   },
+   {
+    "id": "showgirl-fan",
+    "name": "on tiptoe, throwing pieces fanned high",
+    "line": "on tiptoe, three throwing pieces fanned in one hand beside the head, the other hand on the hip, a vain smile at the viewer"
+   }
+  ],
+  "idle": [
+   {
+    "id": "pommel-hand",
+    "name": "hand on the planted weapon's top",
+    "line": "feet apart, the weapon planted beside the right boot, one hand resting on its top, the other thumb hooked in the belt, a cool look right"
+   },
+   {
+    "id": "hand-on-hip",
+    "name": "hip cocked, hand on the hip",
+    "line": "weight on one hip, feet apart, the weapon upright in one hand, the other hand on the hip, chin tilted, a knowing smile to the right"
+   },
+   {
+    "id": "upright-at-side",
+    "name": "weapon upright at the side",
+    "line": "feet apart, the weapon held upright at the right side by the grip, the free hand loose at the hip, a level look to the right"
+   }
+  ],
+  "windup": [
+   {
+    "id": "palm-drawn-back",
+    "name": "spell forming over a drawn-back palm",
+    "line": "feet apart, the focus in one hand, the other hand drawn back beside the ear with a spell forming over the palm, eyes narrowed right"
+   },
+   {
+    "id": "cocked-by-the-ear",
+    "name": "throw cocked by the ear",
+    "line": "side-on, front foot forward, the throwing weapon drawn back beside the ear, elbow up, the free arm pointed to the right to aim, eyes narrowed"
+   },
+   {
+    "id": "focus-gathering",
+    "name": "focus up, power swelling at its tip",
+    "line": "feet set apart, the focus held up before the chest in both hands, the magic gathering into a swelling ball at its tip, eyes right"
+   }
+  ],
+  "attack": [
+   {
+    "id": "long-lunge-thrust",
+    "name": "long lunge, thrust out level",
+    "line": "a long lunge to the right, back leg straight, the weapon thrust out level at full reach, a thin gleam ending inside the box, eyes hard"
+   },
+   {
+    "id": "spell-stream",
+    "name": "focus thrust out, a stream of magic",
+    "line": "standing on the left, feet apart, the focus thrust out to the right, a stream of the element pouring out level and ending inside the box"
+   },
+   {
+    "id": "summon-leaps-out",
+    "name": "arm swept out, the companion leaps",
+    "line": "standing on the left, one arm swept out in command, the companion or spirit leaping out to the right at full length, ending inside the box"
+   }
+  ],
+  "hurt": [
+   {
+    "id": "scandalized-gasp",
+    "name": "a scandalized gasp, hand to the chest",
+    "line": "knocked back onto the heels, a hand pressed to the chest, a scandalized gasp, the weapon held up; his top torn open, her outer layer torn"
+   },
+   {
+    "id": "flailing-stumble",
+    "name": "stumbling back, free arm flailing",
+    "line": "stumbling back on one heel, the free arm flailing, the weapon clutched, a cartoon yelp; his top bursts open, her legwear tears below the knee"
+   },
+   {
+    "id": "magic-scatters",
+    "name": "focus raised, its magic scattering",
+    "line": "pushed back onto one heel, the focus raised before the face, its magic scattering, wincing; his robe rips open, her hem tears below the knee"
+   }
+  ],
+  "victory": [
+   {
+    "id": "blown-kiss",
+    "name": "blown kiss and a wink",
+    "line": "hip cocked with the feet crossed, blowing a kiss to the right from the fingertips with a wink, the weapon upright in the other hand"
+   },
+   {
+    "id": "gloves-pulled-tight",
+    "name": "gloves pulled tight, a cruel smile",
+    "line": "heels together, pulling one glove tight finger by finger at chest height, the weapon at the hip, eyes half-lidded, a sweet cruel smile"
+   },
+   {
+    "id": "curtsy-or-bow",
+    "name": "small curtsy or bow",
+    "line": "a small curtsy or bow, one foot slid behind the other, one hand on the chest, the weapon held low at the side, a prim smile"
+   }
+  ],
+  "serious": [
+   {
+    "id": "stacked-on-the-pommel",
+    "name": "weapon planted, hands stacked on it",
+    "line": "feet apart, the weapon planted point-down in front, both hands stacked on its top, chin down, a hard glare to the right"
+   },
+   {
+    "id": "pointed-at-the-foe",
+    "name": "weapon pointed down at the foe",
+    "line": "feet apart, the weapon pointed down toward the right, the free hand behind the back, the smile gone, a cold stare"
+   },
+   {
+    "id": "eye-past-the-blade",
+    "name": "one eye showing past the blade",
+    "line": "side stance, feet apart, the weapon held upright a hand's width from the face, one narrowed eye showing past it to the right"
+   }
+  ],
+  "leisure": [
+   {
+    "id": "juggling-three-apples",
+    "name": "juggling three apples",
+    "line": "Standing, feet apart, juggling three apples in an arc at chest height, the weapon slung on the back, eyes on the apples, a big grin."
+   },
+   {
+    "id": "keepsake-to-the-light",
+    "name": "one keepsake held up to the light",
+    "line": "Standing, weight on one leg, one small keepsake held up to the light between two fingers, the weapon slung on the back, wide-eyed and hushed."
+   },
+   {
+    "id": "book-held-open",
+    "name": "reading one small book",
+    "line": "Standing, ankles crossed, one small book held open in one hand at chest height, the weapon leaning upright against the shoulder, a faint absorbed smile."
+   }
+  ],
+  "rest": [
+   {
+    "id": "cross-legged-sip",
+    "name": "a small cup, sitting cross-legged",
+    "line": "Sitting cross-legged, one small cup held in both hands at the chest, steam curling up, the weapon leaning upright against the shoulder. A: a small sip, eyes closed / B: the cup lowered, a contented sigh"
+   },
+   {
+    "id": "seiza-fanning",
+    "name": "seiza, fanning a flushed face",
+    "line": "Kneeling on the heels, knees together, fanning the flushed face with one open hand, the weapon leaning upright against the shoulder. A: fanning fast, cheeks puffed / B: fanning slow, eyes closed"
+   },
+   {
+    "id": "knee-up-roast-leg",
+    "name": "tearing into a roast leg",
+    "line": "Sitting with one knee up, one roast leg of meat in one fist, the forearm on the knee, the weapon leaning upright against the shoulder. A: tearing off a big bite / B: chewing, a rumbling satisfied grin"
+   }
+  ],
+  "work": [
+   {
+    "id": "hand-drum-rhythm",
+    "name": "a rhythm on a hand drum",
+    "line": "Sitting cross-legged, one small hand drum on the knee, tapping out a beat, the weapon slung on the back, the head bobbing. A: both palms raised over the drum / B: both palms slapped down on the drum"
+   },
+   {
+    "id": "fiddle-for-the-room",
+    "name": "playing a fiddle for the room",
+    "line": "Standing, feet apart, one fiddle tucked under the chin, the bow sweeping the strings, the weapon slung on the back, swaying to the tune. A: the bow drawn down across the fiddle / B: the bow pushed back up the fiddle, the head tipped"
+   },
+   {
+    "id": "juggling-for-the-room",
+    "name": "juggling three balls for the room",
+    "line": "Standing, feet apart, juggling three leather balls in an arc at chest height, the weapon slung on the back, eyes on the balls. A: two balls in the air, one in the hand / B: one ball in the air, one caught in each hand"
+   }
+  ],
+  "face-neutral": [
+   {
+    "id": "stage-poise",
+    "name": "a poised stage look",
+    "line": "a poised stage look, the chin high, a knowing little smirk"
+   },
+   {
+    "id": "cool-down-the-nose",
+    "name": "a cool look down the nose",
+    "line": "a cool look down the nose, one brow faintly raised"
+   },
+   {
+    "id": "cocky-half-grin",
+    "name": "a cocky, lopsided half-grin",
+    "line": "a cocky, lopsided half-grin, one brow cocked up"
+   }
+  ],
+  "face-happy": [
+   {
+    "id": "big-laugh",
+    "name": "a big open-mouthed laugh",
+    "line": "a big open-mouthed laugh, the eyes squeezed shut, the head tipped back"
+   },
+   {
+    "id": "haughty-laugh",
+    "name": "a haughty laugh behind the hand",
+    "line": "a haughty laugh behind the back of one hand, the chin high"
+   },
+   {
+    "id": "proud-blush",
+    "name": "an earnest, proud blush",
+    "line": "an earnest, proud smile, a small blush, the chest puffed out"
+   }
+  ],
+  "face-serious": [
+   {
+    "id": "stern-down-the-nose",
+    "name": "a stern stare down the nose",
+    "line": "a stern stare down the nose, the chin raised, the nostrils flared"
+   },
+   {
+    "id": "cold-narrowed-eyes",
+    "name": "cold, narrowed eyes",
+    "line": "the eyes cold and narrowed, the mouth a thin, still line"
+   },
+   {
+    "id": "blazing-glare",
+    "name": "a fierce, blazing glare",
+    "line": "a fierce, blazing glare, the brows angled high, the teeth showing"
+   }
+  ],
+  "face-shocked": [
+   {
+    "id": "twitching-smile",
+    "name": "a frozen smile, one eye twitching",
+    "line": "a polite smile frozen in place, one eye twitching, a sweat drop sliding down"
+   },
+   {
+    "id": "white-circle-eyes",
+    "name": "white-circle eyes, squiggle mouth",
+    "line": "the eyes turned to big blank white circles, a squiggle mouth, a huge sweat drop"
+   },
+   {
+    "id": "steam-from-the-ears",
+    "name": "red to the ears, steam puffing",
+    "line": "bright red to the ears, steam puffs rising, the eyes squeezed into arcs"
+   }
+  ]
+ }
+}
