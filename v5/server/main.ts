@@ -1,10 +1,13 @@
 // The local AI proxy (stage 6, D-0322; v4's, ARCHITECTURE.md "AI"): holds the OpenAI key so the browser never sees it, and runs the claude CLI for
 // Sonnet (D-0211) and Haiku (D-0275) (queued per provider and machine-wide, src/ai/claude.ts).
-//   GET  /ai/ping  → { ok: some provider can answer, model, providers: { luna: key loaded, sonnet, haiku: claude CLI found } }
+//   GET  /ai/ping  → { ok: some provider can answer, model, providers: { luna: key loaded, sonnet, haiku: claude CLI found }, art }
 //   POST /ai/chat  { prompt, model, provider? } → { text, tokensIn, tokensOut, model?, listUsd? } (one OpenAI call, or one claude call)
 //   POST /ai/log   an AiCallRecord → appended to saves/ai-calls.jsonl
 //   GET  /ai/log?n=N → the last N records (default 200, at most 1000), newest first (the GUI's AI log)
 //   POST /ai/crash a GUI crash report (error, stack, screen, the saves) → appended to saves/crashes.jsonl, for Claude to read
+//   POST /ai/art/start { input: ArtInput } → { job }: one unit art regenerate (D-1215, server/unitart.ts; one at a time, about 2 minutes)
+//   GET  /ai/art/job?id=… → { step, of, label, done, error?, result?: { look, art } } (jobs kept an hour; a reload loses the id, not the run)
+//   /ai/ping's `art` is true when the regenerate can run: the OpenAI key, the claude CLI (Haiku reads) and python3 with numpy and PIL
 // Run: npm run ai-proxy (npm run gui starts it beside Vite). Port 3212 (AI_PROXY_PORT to change); v4's 3211 is never touched.
 
 import { createServer, type IncomingMessage, type ServerResponse } from 'node:http';
@@ -18,9 +21,11 @@ import { loadKey, logToFile, tailLog } from '../src/ai/node';
 import { callCodex, codexBin } from '../src/ai/codex';
 import { PROVIDERS, isClaudeProvider, isCodexProvider, isProvider } from '../src/ai/providers';
 import type { AiCallRecord, AiPrompt } from '../src/ai/types';
+import type { ArtInput } from '../src/unitart/input';
+import { artReady, getJob, regenerate, startJob } from './unitart';
 
 const PORT = Number(process.env.AI_PROXY_PORT ?? 3212);
-const key = loadKey(), claude = claudeBin(), codex = codexBin();
+const key = loadKey(), claude = claudeBin(), codex = codexBin(), art = artReady(key, claude);
 
 const CRASHES = resolve(dirname(fileURLToPath(import.meta.url)), '../saves/crashes.jsonl');
 const body = (req: IncomingMessage, max = 2e6): Promise<string> => new Promise((ok, no) => {
@@ -32,7 +37,7 @@ const send = (res: ServerResponse, code: number, j: unknown): void => { res.writ
 
 createServer(async (req, res) => {
   try {
-    if (req.method === 'GET' && req.url === '/ai/ping') return send(res, 200, { ok: !!key || !!claude || !!codex, model: P.ai.model, providers: { luna: !!key, sonnet: !!claude, haiku: !!claude, 'codex-luna': !!codex, 'codex-sol': !!codex } });
+    if (req.method === 'GET' && req.url === '/ai/ping') return send(res, 200, { ok: !!key || !!claude || !!codex, model: P.ai.model, providers: { luna: !!key, sonnet: !!claude, haiku: !!claude, 'codex-luna': !!codex, 'codex-sol': !!codex }, art });
     if (req.method === 'POST' && req.url === '/ai/chat') {
       const { prompt, model, provider } = JSON.parse(await body(req)) as { prompt: AiPrompt; model?: string; provider?: string };
       if (isCodexProvider(provider)) {
@@ -46,6 +51,16 @@ createServer(async (req, res) => {
       if (provider != null && !isProvider(provider)) return send(res, 400, { error: `unknown provider ${provider}` });
       if (!key) return send(res, 503, { error: 'no OPENAI_API_KEY' });
       return send(res, 200, await callOpenai(key, prompt, model ?? P.ai.model));
+    }
+    if (req.method === 'POST' && req.url === '/ai/art/start') { // D-1215: the unit art regenerate
+      const { input } = JSON.parse(await body(req)) as { input?: ArtInput };
+      if (!art || !key) return send(res, 503, { error: 'The art regenerate needs the OpenAI key, the claude CLI and python3 on the server' });
+      if (!input || typeof input.id !== 'string' || typeof input.heightCm !== 'number' || typeof input.race !== 'string') return send(res, 400, { error: 'no unit given' });
+      return send(res, 200, { job: startJob(onStep => regenerate(input, { key, onStep })) });
+    }
+    if (req.method === 'GET' && req.url?.split('?')[0] === '/ai/art/job') {
+      const job = getJob(new URL(req.url, 'http://x').searchParams.get('id') ?? '');
+      return job ? send(res, 200, job) : send(res, 404, { error: 'no such job (the server restarted, or it is over an hour old)' });
     }
     if (req.method === 'GET' && req.url?.split('?')[0] === '/ai/log') { // designer 2026-10-26: AI query/response log, as v3's AI ledger
       const q = new URL(req.url, 'http://x').searchParams.get('n'), n = q ? Number(q) : 200;
@@ -61,4 +76,4 @@ createServer(async (req, res) => {
     }
     send(res, 404, { error: 'not found' });
   } catch (e) { send(res, 500, { error: e instanceof Error ? e.message : String(e) }); }
-}).listen(PORT, '127.0.0.1', () => console.log(`AI proxy on http://127.0.0.1:${PORT} (Luna: ${key ? 'key loaded' : 'no key'} · Sonnet, Haiku: ${claude ? 'claude CLI found' : 'no claude CLI'} · Codex: ${codex ? 'CLI found; ChatGPT login required' : 'no CLI'}${key || claude || codex ? '' : ': the game uses fallback text'})`));
+}).listen(PORT, '127.0.0.1', () => console.log(`AI proxy on http://127.0.0.1:${PORT} (Luna: ${key ? 'key loaded' : 'no key'} · Sonnet, Haiku: ${claude ? 'claude CLI found' : 'no claude CLI'} · Codex: ${codex ? 'CLI found; ChatGPT login required' : 'no CLI'} · Art regenerate: ${art ? 'ready' : 'off'}${key || claude || codex ? '' : ': the game uses fallback text'})`));

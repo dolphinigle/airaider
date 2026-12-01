@@ -1,0 +1,338 @@
+"""D-1215, D-1214, D-1213 (docs/design/unit-art.md section 4 steps 6-9): one regenerate's cut, code checks and reads, run by
+server/unitart.ts as a subprocess (the prototype only: the real game ports this off Python). A port of E-0429's free.py (cells_of, the
+figure, the ruler and the Haiku idle read, the canvas) and sep3.py (masks, bands, edges, ok, square, splash_gaps without its dead scipy code).
+
+  python3 cut.py <rundir> <heightCm> [--no-ai] [--no-fx] [--hint <text>]
+
+Reads <rundir>/splash.png (the splash and four faces, 1024x1024) and <rundir>/sheet.png (the 14 frames, 1280x1008, drawn on t-v76.png).
+Writes into <rundir>: u-splash.webp, u-face{,-happy,-serious,-shocked}.webp (256x256), u-<frame>.webp (640x512, the attack 1280x512;
+2.2773 px a cm, the lowest figure row on y 501), idle-ruler.jpg, u.fx.json and u-overlay.jpg (tools/fx-read.py), report.json.
+  --no-ai   no claude CLI call: the height read falls back to the idle's alpha box (or UNITART_READ), no image check
+  --no-fx   no effects read (tools/fx-read.py calls Haiku itself)
+  UNITART_READ=<json file>  a canned height read ({"answer_raw": "..."} or {"skull_top", "feet_bottom"}) in place of the Haiku call
+Prints "STEP <n> <label>" (n 1-6) as it goes. Exits 0 with a report; non-zero only when an image is missing or no cells are found."""
+import base64, io, json, os, re, shutil, subprocess, sys, tempfile
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.normpath(os.path.join(HERE, '..', '..', '..'))
+FACES = ['face', 'face-happy', 'face-serious', 'face-shocked']
+NAMES = ['idle', 'idle-b', 'leisure', 'rest', 'rest-b', 'serious', 'hurt', 'celebrate', 'work', 'work-b', 'walk', 'walk-b', 'windup', 'attack']
+STAND = ['idle-b', 'leisure', 'serious', 'celebrate', 'work', 'work-b', 'walk', 'walk-b']  # E-0211's standing cells, the idle's peers
+GROUND, PPC_CANVAS, CW, CH = 501, 2.2773, 640, 512  # the cut canvas: 220 cm on 501 px, feet on row 501 (cut-unit-v3.py, E-0422)
+# t-v76.png's separators at half size (640x504; t-v76.json): row lines, column lines and how far down each column line runs
+T_SIZE = (640, 504)
+T_ROWS = [(166, 168), (335, 337)]
+T_COLS = [((125, 127), 503), ((254, 256), 503), ((382, 384), 503), ((511, 513), 337)]  # the last stops at the bottom row (the wide attack cell)
+MATCH_PX = 40          # a drawn line is the template's when within 40 px (D-1214; the model moves them by up to 26)
+TOUCH_PX = 3           # a side is touched when more than 3 px of figure lie on its outer 2 px (D-1214)
+BORDER_PCT = 10        # a border line: an outer 2 px side more than 10% cyan (the separators that end at an edge give 1-3%)
+STAND_BAND = (90, 110) # a standing frame's height against the idle's, in %
+READ_OFF_PX = 20       # the height read is kept when the feet are within 20 px of the idle's alpha bottom, the head within 20 px above
+HEAD_BELOW = 0.15      # its alpha top and at most 15% of its alpha height below it (horns, ears, a crest lie above the skull; Hedran: 22 px)
+
+ASK = """The image shows one game character sprite (a standing idle pose) on a grey background, with a ruler on both sides: a tick every 5 px and a number every 25 px, the numbers counting px from the top of the sprite's frame.
+Give two ruler readings, each to 5 px:
+- "skull_top": the ruler number at the top of the character's head: the skull with the hair lying on it counted; not ears, horns, a hat's or helmet's crest, a plume, spikes, hair sticking straight up, or anything held up.
+- "feet_bottom": the ruler number at the bottom of the feet (the soles), where the character stands.
+Answer with only JSON: {"skull_top": 0, "feet_bottom": 0}"""
+ASK_SYSTEM = 'You locate points on game character sprites and answer with JSON only.'
+CHECK_SYSTEM = 'You check game art against layout rules and answer plainly.'
+ANSWER = '\nAnswer with only JSON: {"answers": [{"q": 1, "yes": true, "why": "<one short sentence saying what you see>"}, ...]}, one entry per question.'
+# E-0429 raw/haiku-v76-splash.json's five questions, for one image
+SPLASH_Q = ("The image is a character's splash art on the left and four face portraits in a column on the right, on a plain mid-grey background (the grey is where the image is transparent). The layout rules: one vertical cyan line from top to bottom with the faces column on its right about a quarter of the image wide; the four faces stacked with clear empty gaps between them and no lines; each face a square portrait; no border around the image and no box around any part; every face's whole head and hair inside, touching no line or edge except a chest at the bottom; the splash figure touching no line and no edge. Answer each with yes or no and one short sentence:",
+            [('Is there exactly one cyan line (vertical), with no other cyan lines, no border and no boxes?', 'one cyan line only'),
+             ('Are the four faces separated by clear empty gaps (not touching each other)?', 'faces apart'),
+             ('Is each face portrait about square (as wide as it is tall)?', 'faces square'),
+             ("Is every face's whole head and hair inside, clear of the cyan line and the image edges?", 'faces whole'),
+             ('Does the splash figure stay clear of the cyan line and the image edges?', 'splash clear of edges')])
+# E-0429 haiku-free-read.py's six questions, rewritten for one character (its sixth compared two characters' heights)
+SHEET_Q = ("Image 1 is a character's sprite sheet; image 2 is the same character's frames cut out and laid side by side in a strip at one scale. Everything is on a plain mid-grey background, which is where the images are transparent. Answer each with yes or no and one short sentence saying what you see.",
+           [('Image 1: are the cyan lines only separators between cells (no border around the image, no box around any cell), each running all the way to the image edge or to another cyan line?', 'separators only'),
+            ('Image 1: does every figure, weapon and effect stay inside its cell, touching no cyan line and no image edge (feet on the bottom edge allowed)? Name the cells that break this.', 'everything inside its cell'),
+            ("Image 1: does every figure stand with its feet on its cell's bottom edge, not floating above it?", 'feet on the ground'),
+            ('Image 1: is the character drawn at one consistent size in every frame (the standing frames equally tall)?', 'one size throughout'),
+            ('Image 2: in the strip, are the standing frames the same height?', 'standing frames equal'),
+            ('Image 2: is every frame whole, with no part of the figure cut off?', 'nothing cut off')])
+
+
+def step(n, label): print(f'STEP {n} {label}', flush=True)
+
+
+def masks(im):
+    r, g, b, a = [im[..., i].astype(int) for i in range(4)]
+    return (b > 150) & (g > 100) & (b - r > 50) & (a > 40), a > 40
+
+
+def bands(idx):
+    out = []
+    for x in idx:
+        if out and x - out[-1][-1] == 1: out[-1].append(int(x))
+        else: out.append([int(x)])
+    return [(q[0], q[-1]) for q in out]
+
+
+def edges(m): return {'top': int(m[:2].sum()), 'bottom': int(m[-2:].sum()), 'left': int(m[:, :2].sum()), 'right': int(m[:, -2:].sum())}
+def ok(e): return e['top'] <= TOUCH_PX and e['left'] <= TOUCH_PX and e['right'] <= TOUCH_PX
+def border(cy): return {k: round(100 * float(v.mean()), 1) for k, v in {'top': cy[:2], 'bottom': cy[-2:], 'left': cy[:, :2], 'right': cy[:, -2:]}.items()}
+def save(arr, path): Image.fromarray(arr.astype(np.uint8), 'RGBA').save(path, 'WEBP', lossless=True, exact=True)
+
+
+def square(img, m, side_px=256):
+    ys, xs = np.where(m); side = max(ys.max() - ys.min(), xs.max() - xs.min()) + 13; cy, cx = (ys.min() + ys.max()) // 2, (xs.min() + xs.max()) // 2
+    src = img.copy(); src[..., 3] = np.where(m, src[..., 3], 0); sq = np.zeros((side, side, 4), np.uint8); sy, sx = cy - side // 2, cx - side // 2
+    H, W = m.shape; y0, x0, y1, x1 = max(0, sy), max(0, sx), min(H, sy + side), min(W, sx + side)
+    sq[y0 - sy:y1 - sy, x0 - sx:x1 - sx] = src[y0:y1, x0:x1]
+    return np.asarray(Image.fromarray(sq, 'RGBA').resize((side_px, side_px), Image.LANCZOS))
+
+
+def splash_gaps(im, rundir):
+    """D-1213: one vertical separator; the splash left of it (its alpha box), the faces right of it split by empty-row gaps, or at the
+    thinnest row near each quarter when they touch. Not exactly one separator: the band nearest x = W - 256, else a split at x = 768."""
+    H, W = im.shape[:2]; cy, a = masks(im)
+    vb = [b for b in bands(np.where(cy.mean(0) > 0.5)[0]) if 0.55 * W < b[0] < 0.9 * W]
+    res = {'size': [W, H], 'border_cyan_pct': border(cy), 'separators_found': len(vb)}
+    if vb: v0, v1 = min(vb, key=lambda b: abs((b[0] + b[1]) / 2 - (W - 256))); res['separator'] = 'drawn' if len(vb) == 1 else 'nearest of several'
+    else: v0, v1 = 768, 767; res['separator'] = 'none drawn: split at x 768'
+    res['separator_px'] = [int(v0), int(v1)]
+    near = np.zeros_like(cy); near[:, max(0, v0 - 6):v1 + 7] = True; fig = a & ~(cy & near)
+    L = fig[:, :v0]; e = edges(L); ys, xs = np.where(L)
+    if not len(ys): res['splash'] = {'pass': False, 'missing': True}
+    else:
+        res['splash'] = {'edges_px': e, 'pass': ok(e) and e['bottom'] <= TOUCH_PX,
+                         'margins_px': {'top': int(ys.min()), 'bottom': int(H - 1 - ys.max()), 'left': int(xs.min()), 'right_to_separator': int(v0 - 1 - xs.max())}}
+        p = 8; y0, y1, x0, x1 = max(0, ys.min() - p), ys.max() + p + 1, max(0, xs.min() - p), min(v0, xs.max() + p + 1)
+        crop = im[y0:y1, x0:x1].copy(); crop[..., 3] = np.where(fig[y0:y1, x0:x1], crop[..., 3], 0); save(crop, os.path.join(rundir, 'u-splash.webp'))
+    R = fig[:, v1 + 1:]
+    fb = [b for b in bands(np.where(R.any(1))[0]) if b[1] - b[0] > 40]; how = 'empty-row gaps'
+    if len(fb) != 4:
+        prof = R.sum(1); cand = []
+        for k in range(1, 4):  # the thinnest row near each quarter
+            lo, hi = int(H * (k / 4 - 0.08)), int(H * (k / 4 + 0.08)); cand.append(lo + int(np.argmin(prof[lo:hi])))
+        cuts = [0] + cand + [H]; fb = [(cuts[i], cuts[i + 1] - 1) for i in range(4)]; how = 'thinnest rows near the quarters (faces touching)'
+    res['faces_split'] = {'how': how, 'bands': [list(map(int, b)) for b in fb]}
+    res['faces'] = {}
+    for k, (y0, y1) in enumerate(fb[:4]):
+        m = np.zeros_like(R); m[y0:y1 + 1] = R[y0:y1 + 1]; yy, xx = np.where(m)
+        if not len(yy): res['faces'][FACES[k]] = {'pass': False, 'missing': True}; continue
+        e = {'top': int(m[:2].sum()), 'right': int(m[:, -2:].sum()), 'separator': int(m[:, :2].sum()), 'bottom': int(m[-2:].sum())}
+        w, h = int(xx.max() - xx.min() + 1), int(yy.max() - yy.min() + 1)
+        res['faces'][FACES[k]] = {'box_w_h': [w, h], 'edges_px': e, 'rows': [int(y0), int(y1)],
+                                  'pass': e['top'] <= TOUCH_PX and e['right'] <= TOUCH_PX and e['separator'] <= TOUCH_PX and (k == 3 or e['bottom'] <= TOUCH_PX)}
+        save(square(im[:, v1 + 1:], m), os.path.join(rundir, f'u-{FACES[k]}.webp'))
+    return res
+
+
+def cells_of(im):
+    """free.py cells_of on t-v76's geometry: the drawn cyan lines nearest the template's, within 40 px; else the template's own."""
+    H, W = im.shape[:2]; fx, fy = W / T_SIZE[0], H / T_SIZE[1]; cy, a = masks(im)
+    def match(tb, drawn, sc):
+        c = (tb[0] + tb[1] + 1) / 2 * sc; best = min(drawn, key=lambda b: abs((b[0] + b[1]) / 2 - c)) if drawn else None
+        return best if best and abs((best[0] + best[1]) / 2 - c) < MATCH_PX else None
+    d_h = bands(np.where(cy.mean(1) > 0.5)[0]); ry = []; lines = {'horizontal': [], 'vertical': []}
+    for tb in T_ROWS:
+        b = match(tb, d_h, fy); ry.append(b or (round(tb[0] * fy), round((tb[1] + 1) * fy) - 1))
+        lines['horizontal'].append({'template_px': [round(tb[0] * fy), round((tb[1] + 1) * fy) - 1], 'drawn_px': list(b) if b else None})
+    rows = [(0, ry[0][0]), (ry[0][1] + 1, ry[1][0]), (ry[1][1] + 1, H)]; cells = []
+    for ri, (y0, y1) in enumerate(rows):
+        d_v = bands(np.where(cy[y0 + 10:y1 - 10].mean(0) > 0.5)[0]); xs = []
+        for tb, to in T_COLS:
+            if ri == 2 and to < T_SIZE[1] - 10: continue  # the line over the attack cell stops above the bottom row
+            b = match(tb, d_v, fx); xs.append(b or (round(tb[0] * fx), round((tb[1] + 1) * fx) - 1))
+            if ri == 0: lines['vertical'].append({'template_px': [round(tb[0] * fx), round((tb[1] + 1) * fx) - 1], 'drawn_px': list(b) if b else None})
+        ex = [0] + [x for b in xs for x in (b[0], b[1] + 1)] + [W]
+        for c in range(0, len(ex), 2): cells.append((ex[c], y0, ex[c + 1], y1))
+    return cells, rows, lines, d_h, border(cy)
+
+
+def figure(c):
+    ccy, ca = masks(c); near = np.zeros_like(ccy); near[:6] = near[-6:] = True; near[:, :6] = near[:, -6:] = True
+    return ca & ~(ccy & near)
+
+
+def ruler(cell, path):
+    """The idle cell (on mid-grey) with a cell-px ruler on both sides, scaled to 700 px tall: E-0422's ruler_image, the whole cell."""
+    H = cell.shape[0]; bg = Image.new('RGBA', (cell.shape[1], H), (110, 110, 110, 255)); bg.alpha_composite(Image.fromarray(cell, 'RGBA'))
+    sc = 700 / H; M = 70; big = bg.resize((round(cell.shape[1] * sc), 700), Image.LANCZOS).convert('RGB')
+    can = Image.new('RGB', (big.width + 2 * M, 700), (30, 30, 30)); can.paste(big, (M, 0)); d = ImageDraw.Draw(can)
+    F = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 14)
+    for y in range(0, H, 5):
+        yy = round(y * sc); n = y % 25 == 0
+        for xa, xb in ((M - (22 if n else 10), M), (M + big.width, M + big.width + (22 if n else 10))): d.line([(xa, yy), (xb, yy)], fill=(0, 255, 255), width=2 if n else 1)
+        if n:
+            d.text((2, yy - 8), str(y), fill=(255, 255, 0), font=F); d.text((M + big.width + 24, yy - 8), str(y), fill=(255, 255, 0), font=F)
+            d.line([(M, yy), (M + big.width, yy)], fill=(0, 200, 200), width=1)
+    can.save(path, quality=92)
+
+
+def claude_bin():
+    return os.environ.get('CLAUDE_BIN') or (os.path.expanduser('~/.local/bin/claude') if os.path.exists(os.path.expanduser('~/.local/bin/claude')) else shutil.which('claude'))
+
+
+def haiku(images, text, system):
+    """One Haiku call through the claude CLI (stream-json, base64 images, no tools, settings or MCP), on the subscription login.
+    images: [(bytes, media_type)]. Returns (result text, the CLI's list cost)."""
+    msg = {'type': 'user', 'message': {'role': 'user', 'content': [
+        *[{'type': 'image', 'source': {'type': 'base64', 'media_type': mt, 'data': base64.b64encode(b).decode()}} for b, mt in images], {'type': 'text', 'text': text}]}}
+    env = {k: v for k, v in os.environ.items() if k != 'ANTHROPIC_API_KEY'}
+    out = subprocess.run([claude_bin() or 'claude', '-p', '--model', 'haiku', '--input-format', 'stream-json', '--output-format', 'stream-json', '--verbose', '--tools', '',
+                          '--strict-mcp-config', '--disable-slash-commands', '--no-session-persistence', '--system-prompt', system],
+                         input=json.dumps(msg) + '\n', capture_output=True, text=True, cwd=tempfile.mkdtemp(prefix='unitart-'), env=env, timeout=300).stdout
+    res = [o for o in (json.loads(l) for l in out.strip().split('\n') if l.strip().startswith('{')) if o.get('type') == 'result'][-1]
+    if res.get('is_error'): raise RuntimeError(str(res.get('result'))[:200])
+    return str(res.get('result', '')), res.get('total_cost_usd') or 0
+
+
+def on_grey(img):
+    bg = Image.new('RGBA', img.size, (128, 128, 128, 255)); bg.alpha_composite(img.convert('RGBA')); b = io.BytesIO(); bg.convert('RGB').save(b, 'PNG'); return b.getvalue()
+
+
+def first_json(text):
+    m = re.search(r'\{[\s\S]*\}', text or '')
+    if not m: return None
+    try: return json.loads(m.group(0))
+    except ValueError:
+        m = re.search(r'\{[\s\S]*?\}', text)
+        try: return json.loads(m.group(0)) if m else None
+        except ValueError: return None
+
+
+def height_read(idle_rgba, fi, cm, rundir, no_ai):
+    """free.py's idle read, checked against the idle's own alpha box; failing that, the alpha box itself (unit-art.md section 7)."""
+    rp = os.path.join(rundir, 'idle-ruler.jpg'); ruler(idle_rgba, rp)
+    r = {'alpha_top_px': fi['alpha_top'], 'alpha_bottom_px': fi['alpha_bottom'], 'height_cm': cm, 'cli_cost_usd': 0}
+    raw = None; canned = os.environ.get('UNITART_READ')
+    if canned:
+        d = json.load(open(canned)); raw = d['answer_raw'] if 'answer_raw' in d else json.dumps(d); r['from'] = 'fixture'
+    elif not no_ai:
+        try: raw, r['cli_cost_usd'] = haiku([(open(rp, 'rb').read(), 'image/jpeg')], ASK, ASK_SYSTEM)
+        except Exception as e: r['error'] = str(e)[:200]
+    r['answer'] = raw
+    a = first_json(raw) if raw else None
+    head = a.get('skull_top') if isinstance(a, dict) else None; feet = a.get('feet_bottom') if isinstance(a, dict) else None
+    num = lambda v: isinstance(v, (int, float)) and not isinstance(v, bool)
+    if num(head) and num(feet):
+        r['skull_top_read_px'], r['feet_bottom_read_px'] = float(head), float(feet)
+        below = max(READ_OFF_PX, HEAD_BELOW * fi['alpha_height_px'])
+        good = (fi['alpha_top'] - READ_OFF_PX <= head <= fi['alpha_top'] + below) and abs(feet - fi['alpha_bottom']) <= READ_OFF_PX and feet > head
+        if not good: r['why_alpha'] = 'the read is too far from the figure'
+    else:
+        good = False; r['why_alpha'] = 'no read' if not raw else 'no usable numbers in the read'
+    if good: r['source'], r['skull_top_px'], r['feet_bottom_px'] = 'haiku', float(head), float(feet)
+    else: r['source'], r['skull_top_px'], r['feet_bottom_px'] = 'alpha', float(fi['alpha_top']), float(fi['alpha_bottom'])
+    r['px_per_cm'] = round((r['feet_bottom_px'] - r['skull_top_px']) / cm, 4)
+    return r
+
+
+def ask_checks(images, q, no_ai):
+    intro, qs = q
+    if no_ai: return {'skipped': True}
+    text = intro + '\n' + '\n'.join(f'{i + 1}. {t}' for i, (t, _) in enumerate(qs)) + ANSWER
+    try: raw, usd = haiku(images, text, CHECK_SYSTEM)
+    except Exception as e: return {'error': str(e)[:200]}
+    a = first_json(raw); ans = a.get('answers') if isinstance(a, dict) else None
+    out = {'answer': raw, 'cli_cost_usd': usd, 'no': []}
+    if isinstance(ans, list):
+        for x in ans:
+            if not isinstance(x, dict) or x.get('yes') is not False: continue
+            i = x.get('q')
+            if isinstance(i, int) and 1 <= i <= len(qs): out['no'].append({'q': i, 'label': qs[i - 1][1], 'why': str(x.get('why', ''))[:200]})
+    else: out['unparsed'] = True
+    return out
+
+
+def main():
+    args = sys.argv[1:]
+    if len(args) < 2: print(__doc__); sys.exit(2)
+    rundir, cm = args[0], float(args[1]); no_ai, no_fx = '--no-ai' in args, '--no-fx' in args
+    hint = args[args.index('--hint') + 1] if '--hint' in args and args.index('--hint') + 1 < len(args) else ''
+    sp_path, sh_path = os.path.join(rundir, 'splash.png'), os.path.join(rundir, 'sheet.png')
+    for p in (sp_path, sh_path):
+        if not os.path.exists(p): print(f'missing {os.path.basename(p)}', file=sys.stderr); sys.exit(3)
+    flags = []; report = {'height_cm': cm}
+
+    step(1, 'Cutting')
+    sim = np.asarray(Image.open(sp_path).convert('RGBA')); splash = splash_gaps(sim, rundir)
+    im = np.asarray(Image.open(sh_path).convert('RGBA')); H, W = im.shape[:2]
+    cells, rows, lines, d_h, bcy = cells_of(im)
+    if len(cells) != len(NAMES): print(f'{len(cells)} cells found, {len(NAMES)} expected', file=sys.stderr); sys.exit(4)
+    frames, figs = {}, {}
+    for (x0, y0, x1, y1), n in zip(cells, NAMES):
+        c = im[y0:y1, x0:x1]; f = figure(c); ys, xs = np.where(f)
+        if not len(ys): frames[n] = {'cell': [int(x0), int(y0), int(x1), int(y1)], 'empty': True, 'pass': False}; continue
+        e = edges(f); figs[n] = (c, f)
+        frames[n] = {'cell': [int(x0), int(y0), int(x1), int(y1)], 'edges_px': e, 'pass': ok(e), 'feet_gap_px': int(c.shape[0] - 1 - ys.max()),
+                     'alpha_top': int(ys.min()), 'alpha_bottom': int(ys.max()), 'alpha_height_px': int(ys.max() - ys.min() + 1)}
+    if 'idle' not in figs: print('the idle cell is empty', file=sys.stderr); sys.exit(4)
+
+    step(2, 'Checking')
+    fi = frames['idle']
+    stand = {n: round(100 * frames[n]['alpha_height_px'] / fi['alpha_height_px'], 1) for n in STAND if n in figs}
+    checks = {'splash': splash, 'size': [W, H], 'row_heights': [y1 - y0 for y0, y1 in rows], 'lines': lines, 'cells_found': len(cells),
+              'stray': {'row_lines_drawn': [list(map(int, b)) for b in d_h]}, 'border_cyan_pct': bcy, 'frames': frames,
+              'frames_pass': sum(1 for v in frames.values() if v['pass']), 'standing_vs_idle_pct': stand}
+    bad = [n for n in NAMES if not frames[n]['pass']]
+    if bad: flags.append('Some frames touch their edge: ' + ', '.join(bad))
+    if not splash['splash'].get('pass'): flags.append('The splash touches its edge or the line')
+    badf = [k.replace('face-', '') if k != 'face' else 'neutral' for k, v in splash['faces'].items() if not v.get('pass')]
+    if badf: flags.append('Some faces touch an edge: ' + ', '.join(badf))
+    if len(d_h) != 2: flags.append(f'The sheet has {len(d_h)} row lines, 2 expected (a stray line or a missing one)')
+    sb = {**{'sheet ' + k: v for k, v in bcy.items() if v > BORDER_PCT}, **{'splash ' + k: v for k, v in splash['border_cyan_pct'].items() if v > BORDER_PCT}}
+    if sb: flags.append('A cyan line runs along an outer edge: ' + ', '.join(f'{k} {v}%' for k, v in sb.items()))
+    off = {n: v for n, v in stand.items() if not STAND_BAND[0] <= v <= STAND_BAND[1]}
+    if off: flags.append('Standing frames differ in size from the idle: ' + ', '.join(f'{n} {v}%' for n, v in off.items()))
+
+    step(3, 'Reading height')
+    idle = figs['idle'][0].copy(); idle[..., 3] = np.where(figs['idle'][1], idle[..., 3], 0)
+    read = height_read(idle, fi, cm, rundir, no_ai); report['read'] = read
+    ppc = read['px_per_cm']
+    if ppc <= 0: print('the height read gave no scale', file=sys.stderr); sys.exit(5)
+
+    step(4, 'Scaling the frames')
+    s = PPC_CANVAS / ppc; clip = []; canv = {}
+    for n in NAMES:
+        if n not in figs: continue
+        c, f = figs[n]; c = c.copy(); c[..., 3] = np.where(f, c[..., 3], 0); ys, xs = np.where(f); g = int(ys.max()); fh = g - int(ys.min())
+        bandm = f[max(0, int(g - 0.85 * fh)):max(1, int(g - 0.55 * fh))]
+        if n == 'attack': bandm = bandm[:, :bandm.shape[1] // 2]
+        bx = np.where(bandm)[1]; ax = float(np.median(bx)) if len(bx) else c.shape[1] / 2
+        img = Image.fromarray(c, 'RGBA'); img = img.resize((max(1, round(img.width * s)), max(1, round(img.height * s))), Image.LANCZOS)
+        cv = Image.new('RGBA', (2 * CW if n == 'attack' else CW, CH)); cv.paste(img, (round(CW / 2 - ax * s), round(GROUND - g * s)), img)
+        cv.save(os.path.join(rundir, f'u-{n}.webp'), 'WEBP', lossless=True, exact=True); canv[n] = cv
+        ce = edges(np.asarray(cv)[..., 3] > 40); frames[n]['canvas_edges_px'] = ce
+        if any(v > TOUCH_PX for v in ce.values()): clip.append(n)
+    checks['canvas_clip'] = clip; checks['scale'] = round(s, 4)
+    if clip: flags.append('Cut off at the frame edge in the game: ' + ', '.join(clip))
+
+    step(5, 'Checking the images')
+    frs = []
+    for n in NAMES:
+        if n not in canv: continue
+        a = np.asarray(canv[n])[..., 3] > 20; xs = np.where(a.any(0))[0]
+        fim = canv[n].crop((max(0, xs.min() - 12), 0, min(canv[n].width, xs.max() + 13), CH)); frs.append(fim.resize((round(fim.width * 0.75), round(CH * 0.75)), Image.LANCZOS))
+    strip = Image.new('RGBA', (sum(f.width for f in frs) + 16 * (len(frs) - 1), round(CH * 0.75))); x = 0
+    for f in frs: strip.paste(f, (x, 0)); x += f.width + 16
+    hk = {'splash': ask_checks([(on_grey(Image.open(sp_path)), 'image/png')], SPLASH_Q, no_ai),
+          'sheet': ask_checks([(on_grey(Image.open(sh_path)), 'image/png'), (on_grey(strip), 'image/png')], SHEET_Q, no_ai)}
+    for k, v in hk.items():
+        for x in v.get('no', []): flags.append(f'Image check ({k}): not {x["label"]}' + (f': {x["why"]}' if x['why'] else ''))
+    report['haiku'] = hk
+
+    step(6, 'Reading effects')
+    if no_fx or no_ai: report['fx'] = {'skipped': True}
+    else:
+        spec = f'u={os.path.join(rundir, "u")}:merc' + (f'|{hint}' if hint else '')
+        p = subprocess.run(['python3', os.path.join(REPO, 'tools', 'fx-read.py'), rundir, spec], capture_output=True, text=True, cwd=REPO, timeout=900)
+        fxp = os.path.join(rundir, 'u.fx.json')
+        if p.returncode == 0 and os.path.exists(fxp):
+            fx = json.load(open(fxp)); report['fx'] = {'ok': fx['checks']['ok'], 'flags': fx['checks']['flags'], 'cli_cost_usd': fx.get('cost', 0)}
+        else: report['fx'] = {'error': (p.stderr or p.stdout)[-300:]}
+
+    checks['ok'] = not flags; checks['flags'] = flags; report['checks'] = checks
+    report['cost'] = {'haiku_list_usd': round(read.get('cli_cost_usd', 0) + sum(v.get('cli_cost_usd', 0) for v in hk.values()) + (report['fx'].get('cli_cost_usd') or 0), 5)}
+    json.dump(report, open(os.path.join(rundir, 'report.json'), 'w'), indent=1, default=float)
+
+
+if __name__ == '__main__':
+    main()

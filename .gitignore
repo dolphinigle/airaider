@@ -66,6 +66,8 @@ v5/public/loc
 v5/public/sound
 # D-1103 point 850: the hold's painted art (E-0430 full set, E-0428 slice parts), served from /home/irvan/airaider-assets/hold
 v5/public/img/hold
+# D-1215: the in-game unit art regenerate's run folders (v5/server/unitart.ts), served from /home/irvan/airaider-assets/gen
+v5/public/img/gen
 experiments/E-0405-sound-set-for-the-quest-presentation-and-the-ui/board.html
 experiments/E-0405-sound-set-for-the-quest-presentation-and-the-ui/amb-board.html
 experiments/E-0403-enemy-art-table-704-rows-22-faction-types-x-16-archetypes-x-normal-and-boss/sample/samples.html
