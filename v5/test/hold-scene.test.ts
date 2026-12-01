@@ -39,6 +39,17 @@ describe('the hold scene', () => {
     expect(one(items, 'pillar:2,1').tier).toBe(2);
   });
 
+  it('a floor with a gap: the walkway bridges it, but no pillar stands with air both sides', () => {
+    const s = hold();
+    s.base.hold.slots['4,1'] = ''; // floor 1: columns 1, 2 and 4 (air at 3)
+    const { items } = sceneOf(s, O), keys = items.filter(i => i.cls === 'pillar' && i.key.endsWith(',1')).map(i => i.key).sort();
+    expect(keys).toEqual(['pillar:1,1', 'pillar:2,1', 'pillar:3,1', 'pillar:4,1', 'pillar:5,1']);
+    expect(items.filter(i => i.cls === 'corr' && i.key.endsWith(',1'))).toHaveLength(4);
+    delete s.base.hold.slots['2,1']; // columns 1 and 4: air at 2 and 3
+    const gap = sceneOf(s, O).items.filter(i => i.cls === 'pillar' && i.key.endsWith(',1')).map(i => i.key).sort();
+    expect(gap).toEqual(['pillar:1,1', 'pillar:2,1', 'pillar:4,1', 'pillar:5,1']); // none at 3, between two air columns
+  });
+
   it('a roof over a built room with air above, none over an open foundation or under another room; a corner pier at each run end', () => {
     const { items } = scene(), roofs = items.filter(i => i.cls === 'roof').map(i => i.key);
     expect(roofs.sort()).toEqual(['roof:0,0', 'roof:1,1']); // the Work Yard has the War Room above; the lots and the foundation none

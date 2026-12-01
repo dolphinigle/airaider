@@ -25,3 +25,7 @@ export const QUALITY: Record<Quality, QualitySpec> = {
   medium: { res: 0.75, fps: 60, particles: 0.7, maxParts: 800, weather: 0.7, glow: true, shadows: 'cast' },
   high: { res: 1, fps: 0, particles: 1, maxParts: 2000, weather: 1, glow: true, shadows: 'soft' },
 };
+
+/** The player's graphics setting (the quest player's switch; the hold's particles read it too), Medium by default. */
+export const GFX = 'airaider.v5.gfx';
+export const loadGfx = (): Quality => { try { const v = localStorage.getItem(GFX); return v === 'low' || v === 'high' ? v : 'medium'; } catch { return 'medium'; } };

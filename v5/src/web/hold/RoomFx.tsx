@@ -1,11 +1,11 @@
 // Anchored particles (D-1206, P814): one canvas over each painted room (and the panorama) that particles.json gives sources for, all
-// driven by the central particle system (stage/particles.js emitters) in one animation loop. The stage's Medium setting; nothing under
-// reduced motion. particles.json: { "<path under img/hold, no extension>": ParticleSource[] }, written by the Haiku read.
+// driven by the central particle system (stage/particles.js emitters) in one animation loop. The player's graphics setting (Low /
+// Medium / High, stage/quality.ts); nothing under reduced motion. particles.json: { "<path under img/hold, no extension>": ParticleSource[] }, written by the Haiku read.
 
 import { memo, useEffect, useRef } from 'react';
 import { Particles, type ParticleSource } from '../stage/particle-system';
 import { cleanSources } from '../stage/room';
-import { QUALITY } from '../stage/quality';
+import { QUALITY, loadGfx } from '../stage/quality';
 import type { Rect } from './geom';
 
 /** The particles.json key of a picture's path ("img/hold/rooms/smithy-above-t2.webp" -> "rooms/smithy-above-t2"). */
@@ -19,7 +19,7 @@ export const RoomFx = memo(function RoomFx({ boxes, sources }: { boxes: { key: s
   const sig = on.map(b => `${b.key}=${b.src}`).join('|');
   useEffect(() => {
     if (!on.length || reduced()) return;
-    const ems = on.map(b => Particles.emitters(b.ss, { rate: QUALITY.medium.particles, max: QUALITY.medium.maxParts }));
+    const q = QUALITY[loadGfx()], ems = on.map(b => Particles.emitters(b.ss, { rate: q.particles, max: q.maxParts }));
     let raf = 0, last = 0;
     const loop = (now: number): void => {
       const dt = last ? Math.min(0.05, (now - last) / 1000) : 0.016; last = now;

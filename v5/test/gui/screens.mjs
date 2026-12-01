@@ -70,6 +70,10 @@ await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), save);
 await page.reload();
 await click('button:has-text("Continue")');
 await page.waitForSelector('[data-testid="hold"]');
+await page.waitForTimeout(1200); // the week's events modal opens a moment after the hold: Begin
+{ const begin = page.locator('.k-modal-layer button:has-text("Begin")'); if (await begin.count()) { await begin.first().click(); await page.locator('.k-modal-layer').first().waitFor({ state: 'detached' }); } }
+await page.waitForSelector('[data-testid="paper"], [data-testid="hold"] .hroom'); // Begin opens the week's paper (D-1126): put it away
+if (await page.locator('[data-testid="paper"]').count()) await back();
 await shot('base');
 check(await page.locator('[data-testid="tray"] [data-testid="tray-card"]').count() >= 1 && await page.locator('[data-testid="bench"], [data-testid="enddock"]').count() === 0, 'Base: the unit tray, no bench or second bottom bar');
 await page.locator('.hroom[data-building="Work Yard"]').first().dispatchEvent('click'); await popup('[data-testid="room-panel"] .k-pc', 'Hold room panel'); await page.keyboard.press('Escape'); // the flown-in room's faces open the card

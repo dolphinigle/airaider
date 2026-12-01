@@ -68,8 +68,9 @@ export function sceneOf(s: GameState, o: SceneOpts): Scene {
     if (!sp) continue;
     const [lo, hi] = sp, F = floorLine(f, fl), top = rowTop(f, fl), pl = place(fl);
     if (chibi) { items.push({ key: `corr:${fl}`, layer: 4, cls: `corr flat ${fl < 0 ? 'stone' : 'wood'}`, rect: { x: colX(lo), y: F - 22, w: colX(hi + 1) - colX(lo), h: 22 } }); continue; }
-    // 3: pillars over every seam and at the run's ends, each in the higher tier of its two sides
+    // 3: pillars over every seam and at the run's ends (none in a gap, with air or earth both sides), each in the higher tier of its two sides
     for (let c = lo; c <= hi + 1; c++) {
+      if (at(c - 1, fl) === undefined && at(c, fl) === undefined) continue;
       const t = Math.max(c > lo ? tierAt(c - 1, fl) : 1, c <= hi ? tierAt(c, fl) : 1);
       items.push({ key: `pillar:${c},${fl}`, layer: 3, cls: 'pillar', tier: t, rect: { x: colX(c) - PILLAR.w / 2, y: top + PILLAR.top, w: PILLAR.w, h: RH - CORR_TOP - PILLAR.top }, ...pic(`parts/pillar-${pl}-t${t}`) });
     }
