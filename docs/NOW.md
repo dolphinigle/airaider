@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1212, E-0430, FT-063 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1213, E-0430, FT-063 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -10,7 +10,7 @@
 
 - **Names built (D-1186; E-0418). Southern 667/506 (sources dry). FT-058 built (D-1191).**
 - **Hold art: slice done (r6); Batch ~$3.15 awaits OK (D-1206). E-0422 waits.**
-- **Merc art per unit (D-1209, D-1210; E-0429, $0.85 of $2 so far (raised from $1, 2026-12-02)): sep3 sprite template accepted (point 854). Next:** cut and edge-check the round-2 splash+faces images for Firoz and Hedran (`raw/sep/`, separators only), then their sheets on `templates/t-177-sep3.png` / `t-194-sep3.png` (1280 x 1008, untried size), checked in code and by Haiku on the exact display copies before they go on the Unit Art Pipeline page (https://claude.ai/artifact/YUaNiAUBZoFiSqNp8iqJYj; source `experiments/E-0429-*/page/index.html`). Open designer questions there: archetype edit rewrites the bio?; looks as inspiration only. Thrall and enemy pipelines switch to D-1210 when next run.
+- **Merc art per unit (D-1209 to D-1212; E-0429, $1.03 of $2):** the round on the sep3 template, the no-head-line test (D-1103 point 856: Haiku's idle read sets the scale and frames keep one size, but "as large as fits" pushes 15 of 28 frames into their lines) and square faces (still 0 of 8 clear with lines between faces) are on the Unit Art Pipeline page (https://claude.ai/artifact/YUaNiAUBZoFiSqNp8iqJYj; source `experiments/E-0429-*/page/index.html`). **Waiting on the designer:** faces back to gaps; the no-head-line sheet with room above the tallest pose; archetype edit rewrites the bio?; looks as inspiration only. To build (build session): body, height, work job dealt at recruit from the art table (D-1211); Fat/Skinny out, Body type trait, Tall/Short from height (D-1212). Thrall and enemy pipelines switch to D-1210 when next run.
 - **Jobs board (E-0427 v6): being built** (the designer, 2026-12-01), https://claude.ai/artifact/MX6XdHhJUx2897piZhUWPY.
 - **Relics D-1178 to D-1183 and their pictures (E-0417) on main, to playtest.** Parked (D-1103 point 728): BT-022 (remind), R35/R38/R87 until the playtest.
 

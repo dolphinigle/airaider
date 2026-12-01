@@ -38,13 +38,26 @@ const SEP3 = (sp, T) => {
     13: 'Background: transparent in every cell; the image holds only the cyan separator lines, the figures, their tools and small effects, and the yellow head lines where they stay.',
   };
 };
+// free (the designer: "try WITHOUT the yellow line, and just let the ai draw as much as it wants in each cell but ask them to make the scale
+// consistent"): the separators-only template templates/t-free.png; no height, head line, 220 cm, percent or stand-in words anywhere.
+const FREE = {
+  0: "The first input image is the empty sprite sheet at half size: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are and the cells' backgrounds transparent. The second input image is this character's splash art (left of its vertical cyan line) and four face portraits (right of it): draw the sprites as exactly this character, with the same face, hair, fur or skin, build, outfit, colors and gear.",
+  3: 'Layout: the image (1280 by 1008 pixels) is divided into cells by thin cyan (#00FFFF) separator lines between neighbouring cells, each running from edge to edge or to the line it meets; no outline around the image or any cell. Three rows of equal height. Top row: five narrow cells. Middle row: five narrow cells. Bottom row: three narrow cells, then one wide cell as wide as two narrow ones.',
+  8: 'Size: choose one size for the character, as large as possible while every frame, the widest pose included, still fits its cell, and draw every frame at that same size. The feet rest on the bottom edge of the cell; apart from the feet, everything stays inside its cell, touching no line and no image edge; a long weapon is angled to fit and a spell or effect is drawn short.',
+  13: 'Background: transparent in every cell; the image holds only the cyan separator lines, the figures, their tools and small effects.',
+};
 const want = { 0: 'The first input image is the empty sprite sheet', 3: 'Layout: the image (1280 by 1024 pixels)', 8: 'All sprites face right', 13: 'Background: transparent inside every box' };
 for (const tag of process.argv.slice(2)) {
   const out = path.join(here, 'raw', 'art', `${tag}-${V}-sheet.png`); if (fs.existsSync(out)) continue;
   if (total() + 0.04 > STOP) { console.error('BUDGET stop'); process.exit(2); }
   const L = JSON.parse(fs.readFileSync(path.join(here, 'looks', tag + '.json'), 'utf8')), sp = L.spec_drawn ?? L.spec;
   let p = spritePrompt(sp, { template: true, standin: true });
-  if (V === 'sep3') {
+  if (V === 'free') {
+    const lines = p.split('\n');
+    for (const [i, start] of Object.entries(want)) { if (!lines[i].startsWith(start)) { console.error('line', i, 'is not', start); process.exit(1); } lines[i] = FREE[i]; }
+    lines[2] = lines[2].replace(/,?\s*\d{3}\s*cm( tall)?/g, '');  // no height anywhere (the body line carried "177 cm")
+    p = lines.join('\n').replace(/\bboxes\b/g, 'cells').replace(/\bbox\b/g, 'cell');
+  } else if (V === 'sep3') {
     const T = JSON.parse(fs.readFileSync(path.join(here, 'templates', `t-${sp.height_cm}-sep3.json`), 'utf8')), lines = p.split('\n'), NEW = SEP3(sp, T);
     for (const [i, start] of Object.entries(want)) { if (!lines[i].startsWith(start)) { console.error('line', i, 'is not', start); process.exit(1); } lines[i] = NEW[i]; }
     p = lines.join('\n').replace(/\bboxes\b/g, 'cells').replace(/\bbox\b/g, 'cell');  // one word for the parts, so nothing reads as an outlined box
@@ -52,9 +65,9 @@ for (const tag of process.argv.slice(2)) {
   if (process.env.RENDER_ONLY) { fs.mkdirSync(path.join(here, 'raw', 'art'), { recursive: true }); fs.writeFileSync(out.replace('.png', '-prompt.txt'), p); console.log('rendered', out.replace('.png', '-prompt.txt')); continue; }
   fs.writeFileSync(out.replace('.png', '-prompt.txt'), p);
   const fd = new FormData();
-  for (const [k, v] of Object.entries({ model: MODEL, prompt: p, size: V === 'sep3' ? '1280x1008' : '1280x1024', quality: Q, background: 'transparent', output_format: 'png' })) fd.append(k, v);
-  fd.append('image[]', new Blob([fs.readFileSync(path.join(here, 'templates', `t-${sp.height_cm}-${V}.png`))], { type: 'image/png' }), 'template.png');
-  fd.append('image[]', new Blob([fs.readFileSync(path.join(here, 'raw', 'sep', `${tag}-${V === 'sep3' ? 'sep2' : V}.png`))], { type: 'image/png' }), 'splash.png');
+  for (const [k, v] of Object.entries({ model: MODEL, prompt: p, size: V === 'sep3' || V === 'free' ? '1280x1008' : '1280x1024', quality: Q, background: 'transparent', output_format: 'png' })) fd.append(k, v);
+  fd.append('image[]', new Blob([fs.readFileSync(path.join(here, 'templates', V === 'free' ? 't-free.png' : `t-${sp.height_cm}-${V}.png`))], { type: 'image/png' }), 'template.png');
+  fd.append('image[]', new Blob([fs.readFileSync(path.join(here, 'raw', 'sep', `${tag}-${V === 'sep3' || V === 'free' ? 'sep2' : V}.png`))], { type: 'image/png' }), 'splash.png');
   const t0 = Date.now();
   const r = await fetch('https://api.openai.com/v1/images/edits', { method: 'POST', headers: { Authorization: 'Bearer ' + KEY }, body: fd });
   const j = await r.json(); if (!r.ok) { console.log('FAILED', tag, JSON.stringify(j).slice(0, 300)); continue; }

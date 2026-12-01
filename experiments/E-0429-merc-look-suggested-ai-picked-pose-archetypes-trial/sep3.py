@@ -55,8 +55,8 @@ def square(img, m, side_px=256):
     return np.asarray(Image.fromarray(sq, 'RGBA').resize((side_px, side_px), Image.LANCZOS))
 
 
-def splash(merc):
-    tag = merc + '-sep3'; src = os.path.join(HERE, 'raw', 'sep', f'{merc}-sep2.png')
+def splash(merc, src_v='sep2', tag_v='sep3'):
+    tag = f'{merc}-{tag_v}'; src = os.path.join(HERE, 'raw', 'sep', f'{merc}-{src_v}.png')
     im = np.asarray(Image.open(src).convert('RGBA')); H, W = im.shape[:2]; cy, yel, a = masks(im)
     vb = [b for b in bands(np.where(cy.mean(0) > 0.5)[0]) if 0.55 * W < b[0] < 0.9 * W]
     res = {'source': os.path.relpath(src, HERE), 'size': [W, H], 'transparent_pct': round(100 * float((im[..., 3] < 10).mean()), 1)}
@@ -82,7 +82,8 @@ def splash(merc):
     res['faces'] = {}; sq = []
     for k, (y0, y1) in enumerate(cells[:4]):
         m = fig[y0:y1, v1 + 1:]; e = edges(m); yy, xx = np.where(m)
-        res['faces'][FACES[k]] = {'crop': [v1 + 1, y0, W, y1], 'edges_px': e, 'pass': ok(e), 'space_above_px': int(yy.min()) if len(yy) else None}
+        res['faces'][FACES[k]] = {'crop': [v1 + 1, y0, W, y1], 'part_w_h': [W - v1 - 1, y1 - y0], 'squareness_w_over_h': round((W - v1 - 1) / (y1 - y0), 3),
+                                  'edges_px': e, 'pass': ok(e), 'space_above_px': int(yy.min()) if len(yy) else None}
         if len(yy): s = square(im[y0:y1, v1 + 1:], m); sq.append(s); save(s, os.path.join(CUT, f'{tag}-{FACES[k]}.webp'))
     res['faces_found'] = len(cells)
     row_ = np.zeros((256, 256 * 4 + 24, 4), np.uint8)
@@ -219,7 +220,11 @@ def files(merc):
 if __name__ == '__main__':
     mode, mercs = sys.argv[1], sys.argv[2:]
     for merc in mercs:
-        if mode == 'splash':
+        if mode == 'splash-sq':  # the square-faces variant (raw/sep/<merc>-sq.png), its results in looks/<merc>-sq.json
+            r = splash(merc, 'sq', 'sq'); json.dump({'sq': r}, open(os.path.join(HERE, 'looks', f'{merc}-sq.json'), 'w'), indent=1)
+            print(json.dumps({'merc': merc, 'pass': r.get('pass'), 'lines': r.get('lines'), 'splash': {k: v for k, v in r['splash'].items() if k != 'file'},
+                              'faces': {k: (v['part_w_h'], v['squareness_w_over_h'], v['pass'], v['edges_px'], v['space_above_px']) for k, v in r['faces'].items()}}))
+        elif mode == 'splash':
             r = splash(merc); pth, L = look(merc); L['sep3'] = L.get('sep3', {}) | {'splash': r}; json.dump(L, open(pth, 'w'), indent=1)
             print(json.dumps({'merc': merc, 'pass': r.get('pass'), 'lines': r.get('lines'), 'splash': {k: v for k, v in r['splash'].items() if k != 'file'},
                               'faces': {k: (v['pass'], v['edges_px'], v['space_above_px']) for k, v in r['faces'].items()}}))

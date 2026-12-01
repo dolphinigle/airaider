@@ -123,11 +123,12 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
 <section class="band"><div class="wrap top">
   <div>
     <h1>Luna makes every look its own and builds most poses on the dealt ideas</h1>
-    <p class="lede">Six mercs from your games and one regenerate, run end to end: the engine's deal, one Luna call, then the splash, the sheet and the height read. The trial cost $0.93 in all, including a redraw after the first splashes and faces came out clipped, the separator test that fixed it, and a round on the new template. Per merc it comes to about $0.07 and two minutes.</p>
+    <p class="lede">Six mercs from your games and one regenerate, run end to end: the engine's deal, one Luna call, then the splash, the sheet and the height read. The trial cost $1.03 in all, including a redraw after the first splashes and faces came out clipped, the separator test that fixed it, a round on the new template, and the no-head-line and square-faces tests. Per merc it comes to about $0.07 and two minutes.</p>
     <div class="ask">
       <b>For you to decide</b>
       <ol>
-        <li><b>Lines between the faces: drop them again?</b> With gaps between the faces, 8 of 8 had the whole head inside; with lines between them, 0 of 8 did, as each face grew to fill its part. My pick: keep the one line beside the faces and gaps between them. For the sheets, one redraw each on the new template ($0.07) tells whether the attacks off the edge and the moved rows are chance.</li>
+        <li><b>Faces: gaps again, not lines?</b> With gaps between the faces, 8 of 8 were clear. With lines between them, 0 of 8, square parts or not: each face grows to fill its part. My pick: one line beside the faces, gaps between them, square wording kept.</li>
+        <li><b>Sprites without the head line: keep it, with room asked for?</b> Haiku's read of the idle put the feet within 2 px and Firoz's head within 1 px, and the frames held one size, so the scale can come from the read. What failed is "as large as fits". My pick: keep this, and ask for one size that leaves clear space above the tallest pose in every cell, then one more try on Firoz and Hedran ($0.07).</li>
         <li><b>Does an archetype edit rewrite the bio too?</b> In the regenerate, Nozomi became a "Sunny foodie", but her AI-written bio still says "still keeping score of every slight", so her new look kept "a private ledger of every slight". My pick: an archetype edit rewrites the bio the AI wrote, and lore the player typed stays.</li>
         <li><b>Look family and clothes are always Luna's own (0 of 6 taken as dealt).</b> It reads the four suggestions and writes something new from the merc's background and personality, for example the whaler's astrolabe or the armorsmith's pay ledger. My pick: keep it, since the suggestions are doing their job as inspiration.</li>
       </ol>
@@ -139,6 +140,37 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
     <div class="key"><span><span class="sw" style="background:var(--read)"></span>built on a dealt idea</span><span><span class="sw" style="background:var(--line)"></span>Luna's own</span></div>
     <p class="mut" style="font-size:13px;margin-top:8px">When it used a dealt idea, it spread its choices across the options: idea 1 23 times, idea 2 27 times, idea 3 25 times. Its own leisure pose in 5 of 6 mercs. Wind-up, attack, hurt, victory, rest and the four faces were always built on a dealt idea.</p>
   </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>No head line: Haiku's read of the idle sets the scale and the frames keep one size, but "as large as fits" pushes most frames into their lines</h2>
+  <p>Your test. The template has only the separators (no head line, and, my choice, no stand-in figures). The prompt asks for one size in every frame, as large as lets the widest pose fit, feet on the cell bottom. Haiku reads the head top and the feet of the leftmost sprite (the idle) on a pixel ruler, and the sheet is scaled so that the idle is the merc's height.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Check</th><th>Firoz</th><th>Hedran</th></tr></thead><tbody>
+    <tr><td data-l="Check"><b>Haiku's head, against the idle's top pixel</b></td><td data-l="Firoz">1 px (0.5 cm)</td><td data-l="Hedran">18 px: Haiku put the skull under the horns, as asked; horns don't count</td></tr>
+    <tr><td data-l="Check"><b>Haiku's feet, against the idle's bottom pixel</b></td><td data-l="Firoz">2 px (1.0 cm)</td><td data-l="Hedran">2 px (1.3 cm)</td></tr>
+    <tr><td data-l="Check"><b>Standing frames' height against the idle</b></td><td data-l="Firoz">99 to 101% (walk 91%)</td><td data-l="Hedran">95 to 100% (walk 92 to 93%)</td></tr>
+    <tr><td data-l="Check"><b>Idle full height after scaling (horns and ears in)</b></td><td data-l="Firoz">177.0 cm (dealt 177)</td><td data-l="Hedran">204.6 cm (dealt 194, plus horns)</td></tr>
+    <tr><td data-l="Check"><b>Frames clear of their edges</b></td><td data-l="Firoz"><b>4 of 14</b>: 9 frames run into the line above or the image edge; the attack beam off the right edge</td><td data-l="Hedran"><b>9 of 14</b>: three heads on the line above; walk on its side line; the attack off both sides</td></tr>
+    <tr><td data-l="Check"><b>Rows as drawn (template: equal)</b></td><td data-l="Firoz">344 / 343 / 311 px</td><td data-l="Hedran">344 / 324 / 327 px; two bottom-row lines broken under the figures</td></tr>
+    <tr><td data-l="Check"><b>Feet on the cell bottom</b></td><td data-l="Firoz">0 to 2 px</td><td data-l="Hedran">rows 1 and 2 at 0 px; row 3 floating 11 to 14 px</td></tr>
+  </tbody></table></div>
+  <p style="margin-top:10px"><b>What it shows:</b> the reading and the scale work. The model keeps one size across the sheet, and Haiku finds the idle's head and feet. But told to draw as large as it can, it fills the cells, so only 13 of 28 frames are clear, against 21 of 28 on the template with the head line.</p>
+  <div class="rawgrid"><figure><div class="ck0"><img src="e0429/raw/template-free.webp" alt="Template with separators only" loading="lazy"></div><figcaption>Template: separators only (640 x 504, drawn at 1280 x 1008)</figcaption></figure><figure><div class="ck0"><img src="e0429/raw/firoz-free-sheet.webp" alt="Firoz: sheet as drawn with no head line" loading="lazy"></div><figcaption>Firoz, as drawn</figcaption></figure><figure><div class="ck0"><img src="e0429/raw/hedran-free-sheet.webp" alt="Hedran: sheet as drawn with no head line" loading="lazy"></div><figcaption>Hedran, as drawn</figcaption></figure></div>
+  <p class="mut" style="font-size:14px;margin:12px 0 4px">Cut and scaled by Haiku's read, both strips on one scale (Firoz 177 cm, Hedran 194 cm):</p>
+  <div class="plate strip"><img src="e0429/firoz-free-strip.webp" alt="Firoz: frames scaled by the idle read" loading="lazy"></div>
+  <div class="plate strip"><img src="e0429/hedran-free-strip.webp" alt="Hedran: frames scaled by the idle read" loading="lazy"></div>
+
+  <h3 style="margin-top:28px">Square faces: the parts came out square, the faces still overflow</h3>
+  <p>The splash-and-faces prompt now asks for the faces column as four 256 x 256 squares. The parts came out close to square, but every face still grows to fill its part. The gaps-only layout of the separator test (no lines between the faces) had 8 of 8 clear.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Check</th><th>Firoz</th><th>Hedran</th></tr></thead><tbody>
+    <tr><td data-l="Check"><b>Line beside the faces (asked: x 768)</b></td><td data-l="Firoz">x 754 to 759</td><td data-l="Hedran">x 739 to 745</td></tr>
+    <tr><td data-l="Check"><b>Face parts, width x height</b></td><td data-l="Firoz">264 x 250 to 256 (1.03 to 1.06)</td><td data-l="Hedran">278 x 239 to 262 (1.06 to 1.16)</td></tr>
+    <tr><td data-l="Check"><b>Faces with the whole figure inside</b></td><td data-l="Firoz"><b>0 of 4</b>: shoulders on the line beside them, 3 off the right edge</td><td data-l="Hedran"><b>0 of 4</b>: all on the line beside them, 2 on the line above</td></tr>
+    <tr><td data-l="Check"><b>Splash clear of every edge</b></td><td data-l="Firoz">yes</td><td data-l="Hedran">yes</td></tr>
+  </tbody></table></div>
+  <div class="rawgrid"><figure><div class="ck0"><img src="e0429/raw/firoz-sq-raw.webp" alt="Firoz: splash and square faces as drawn" loading="lazy"></div><figcaption>Firoz, as drawn</figcaption></figure><figure><div class="ck0"><img src="e0429/raw/hedran-sq-raw.webp" alt="Hedran: splash and square faces as drawn" loading="lazy"></div><figcaption>Hedran, as drawn</figcaption></figure></div>
+  <div class="mgrid" style="margin-top:12px"><div><div class="faces" style="margin-top:0"><img src="e0429/firoz-sq-faces.webp" alt="Firoz: cut square faces" loading="lazy"></div></div><div><div class="faces" style="margin-top:0"><img src="e0429/hedran-sq-faces.webp" alt="Hedran: cut square faces" loading="lazy"></div></div></div>
+  <p class="mut" style="font-size:14px;margin-top:12px">Haiku again missed most of the touches that code found. My choices, not from a rule: no stand-ins on the free template; the read on the whole idle cell at 700 px tall on a ruler; each frame's lowest pixel set as its ground. Spend so far $1.03 of $2.</p>
 </div></section>
 
 <section class="band"><div class="wrap">

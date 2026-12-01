@@ -1,0 +1,166 @@
+{
+ "sq": {
+  "source": "raw/sep/firoz-sq.png",
+  "size": [
+   1024,
+   1024
+  ],
+  "transparent_pct": 51.3,
+  "lines": {
+   "vertical": {
+    "px": [
+     754,
+     759
+    ],
+    "width": 6,
+    "from_y": 0,
+    "to_y": 1023,
+    "last_y": 1023
+   },
+   "horizontal": [
+    {
+     "px": [
+      252,
+      256
+     ],
+     "width": 5,
+     "from_x": 760,
+     "to_x": 1023,
+     "last_x": 1023
+    },
+    {
+     "px": [
+      507,
+      511
+     ],
+     "width": 5,
+     "from_x": 760,
+     "to_x": 1023,
+     "last_x": 1023
+    },
+    {
+     "px": [
+      763,
+      767
+     ],
+     "width": 5,
+     "from_x": 760,
+     "to_x": 1023,
+     "last_x": 1023
+    }
+   ]
+  },
+  "splash": {
+   "crop": [
+    0,
+    0,
+    754,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "margins_px": {
+    "top": 24,
+    "bottom": 29,
+    "left": 9,
+    "right_to_separator": 23
+   },
+   "file": "out/firoz-sq-splash.webp"
+  },
+  "faces": {
+   "face": {
+    "crop": [
+     760,
+     0,
+     1024,
+     252
+    ],
+    "part_w_h": [
+     264,
+     252
+    ],
+    "squareness_w_over_h": 1.048,
+    "edges_px": {
+     "top": 0,
+     "bottom": 525,
+     "left": 59,
+     "right": 7
+    },
+    "pass": false,
+    "space_above_px": 6
+   },
+   "face-happy": {
+    "crop": [
+     760,
+     257,
+     1024,
+     507
+    ],
+    "part_w_h": [
+     264,
+     250
+    ],
+    "squareness_w_over_h": 1.056,
+    "edges_px": {
+     "top": 0,
+     "bottom": 528,
+     "left": 94,
+     "right": 126
+    },
+    "pass": false,
+    "space_above_px": 6
+   },
+   "face-serious": {
+    "crop": [
+     760,
+     512,
+     1024,
+     763
+    ],
+    "part_w_h": [
+     264,
+     251
+    ],
+    "squareness_w_over_h": 1.052,
+    "edges_px": {
+     "top": 17,
+     "bottom": 511,
+     "left": 88,
+     "right": 0
+    },
+    "pass": false,
+    "space_above_px": 0
+   },
+   "face-shocked": {
+    "crop": [
+     760,
+     768,
+     1024,
+     1024
+    ],
+    "part_w_h": [
+     264,
+     256
+    ],
+    "squareness_w_over_h": 1.031,
+    "edges_px": {
+     "top": 0,
+     "bottom": 528,
+     "left": 107,
+     "right": 15
+    },
+    "pass": false,
+    "space_above_px": 5
+   }
+  },
+  "faces_found": 4,
+  "faces_file": "out/firoz-sq-faces.webp",
+  "raw_file": "out/raw/firoz-sq-raw.webp",
+  "pass": false
+ }
+}

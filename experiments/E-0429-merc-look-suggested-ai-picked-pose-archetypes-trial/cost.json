@@ -1249,7 +1249,7 @@
     "rejected_prediction_tokens": 0
    }
   },
-  "seconds": 36.0,
+  "seconds": 36,
   "cost": 0.002314
  },
  {
@@ -1276,5 +1276,97 @@
   },
   "seconds": 33.8,
   "cost": 0.002207
+ },
+ {
+  "at": "2026-12-01T18:13:32.921Z",
+  "run": "sep",
+  "tag": "firoz-free-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3506,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1650
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 3882
+  },
+  "seconds": 31.647,
+  "cost": 0.03438
+ },
+ {
+  "at": "2026-12-01T18:14:07.504Z",
+  "run": "sep",
+  "tag": "hedran-free-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3571,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1715
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 3947
+  },
+  "seconds": 34.579,
+  "cost": 0.0347
+ },
+ {
+  "at": "2026-12-01T18:17:36.682Z",
+  "run": "sep",
+  "tag": "firoz-sq",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 970,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 970
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1409
+  },
+  "seconds": 23.342,
+  "cost": 0.01802
+ },
+ {
+  "at": "2026-12-01T18:18:09.162Z",
+  "run": "sep",
+  "tag": "hedran-sq",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1033,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1033
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1472
+  },
+  "seconds": 32.477,
+  "cost": 0.01834
  }
 ]
