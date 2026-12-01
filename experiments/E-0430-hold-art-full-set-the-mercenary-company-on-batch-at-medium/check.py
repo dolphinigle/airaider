@@ -14,7 +14,7 @@ res = json.load(open(OUT)) if os.path.exists(OUT) else {}
 ROWS = json.load(open(os.path.join(H, 'rows.json')))   # id -> {room, cloth} (written by full.mjs rows)
 QROOM = 'Six cut panels T1-T6: one game room ({room}) at six upgrade tiers, for a 2D side-view base-building game. Tiers 1-5 matter most. JSON: {{"same_room": 0-10, "each_tier_looks_good": [6 scores 0-10], "neighbour_steps_distinct": {{"1-2": 0-10, "2-3": 0-10, "3-4": 0-10, "4-5": 0-10, "5-6": 0-10}}, "room_colour_kept": 0-10 ({cloth} cloth in every tier), "windows": "what the windows show, if any", "floor_to_bottom": true/false, "any_text_or_people": true/false, "anything_cruel_or_grim": true/false, "final_game_quality": 0-10, "notes": "short"}}'
 QCHIBI = 'Six square icons T1-T6 of one game room ({room}) at six upgrade tiers, for buttons in a cute base-building game. JSON: {{"reads_as_the_room": 0-10, "same_piece_every_tier": 0-10, "tiers_distinct": 0-10, "any_text_badges_or_faces": true/false, "quality": 0-10, "notes": "short"}}'
-QPANO = 'Four strips S1-S4: one distant landscape ({room}) in spring, summer, autumn and winter, drawn behind a side-view game base; the sky is transparent (shown dark). JSON: {{"each_strip_its_season": [4 scores 0-10], "same_land_every_strip": 0-10, "cel_style_dark_outlines": 0-10, "flat_bottom_edge": 0-10, "anything_in_the_sky": "short", "any_text_people_or_animals": true/false, "quality": 0-10, "notes": "short"}}'
+QPANO = 'Four strips S1-S4: one distant landscape ({room}) in spring, summer, autumn and winter, drawn behind a side-view game base; the sky is transparent, shown here as flat pale blue; the yellow S1-S4 labels are ours, not part of the art. JSON: {{"each_strip_its_season": [4 scores 0-10], "same_land_every_strip": 0-10, "cel_style_dark_outlines": 0-10, "flat_bottom_edge": 0-10, "anything_in_the_sky": "short", "any_text_people_or_animals": true/false, "quality": 0-10, "notes": "short"}}'
 QDECOR = 'Twelve cut-out decorations (trophies a player places in a fantasy base), numbered. JSON: {"each_whole_and_clean": [12 scores 0-10], "any_text": true/false, "any_people": true/false, "readable_small": 0-10, "notes": "short: name any broken or merged object by number"}'
 QOPEN = 'Two empty room slots for a side-view base-building game: top, an empty timber frame above ground (sky cut out, shown dark); bottom, an empty dug room below ground. JSON: {"top_reads_empty_frame": 0-10, "bottom_reads_empty_dug_room": 0-10, "not_a_finished_room": 0-10, "floor_to_bottom": true/false, "quality": 0-10, "notes": "short"}'
 
@@ -33,7 +33,9 @@ def read1(n):
         a, c = haiku(jpg(grid(ims, [f'T{t}' for t in range(1, 7)], W=300, cols=3)), QCHIBI.format(**meta))
         a['fail'] = a.get('reads_as_the_room', 0) < 7 or a.get('quality', 0) < 6 or bool(a.get('any_text_badges_or_faces'))
     elif kind == 'pano':
-        ims = [Image.open(f'{C}/{n}-s{k}.jpg') for k in range(1, 5)]
+        ims = []
+        for k in range(1, 5):
+            s = Image.open(f'{HOLD}/pano/{n[5:]}-s{k}.webp').convert('RGBA'); bg = Image.new('RGBA', s.size, (170, 210, 240, 255)); bg.alpha_composite(s); ims.append(bg)
         a, c = haiku(jpg(grid(ims, [f'S{k}' for k in range(1, 5)], W=1400, cols=1)), QPANO.format(**meta))
         a['fail'] = a.get('same_land_every_strip', 0) < 6 or a.get('quality', 0) < 6 or bool(a.get('any_text_people_or_animals'))
     elif kind == 'decor':
