@@ -488,13 +488,13 @@ The designer, verbatim: "for LATER when we design SPRITES in general, both for e
 
 ## FT-055 — Building art shows its tier at a glance
 
-**Status:** open (D-1103 point 778) · **Reported:** 2026-11-30
+**Status:** done (D-1192: the build menu pays a building's Prestige and its build in one purchase; each building's upgrades on its own one-view screen, opened from the menu; D-1103 points 778, 796) · **Reported:** 2026-11-30
 
 The designer, verbatim: "add todo: (1) building images should make it clear at a glance which tier it is, e.g., t1 is wooden, t2 is brick colored, etc." So each tier of a building's picture reads as that tier by its material and colour (T1 wood, T2 brick, then stone, then the grand one), the same ladder across every building.
 
 ## FT-056 — Research becomes a build menu; upgrades live in each building
 
-**Status:** open (D-1103 point 778) · **Reported:** 2026-11-30
+**Status:** done (D-1192: the build menu pays a building's Prestige and its build in one purchase; each building's upgrades on its own one-view screen, opened from the menu; D-1103 points 778, 796) · **Reported:** 2026-11-30
 
 The designer, verbatim: "(2) research menu needs to be reworked completely, specifically the buildings should instead be shown in the build menu, i.e., choosing "which building you want to build?" and it should immediately cost both prestige and the building cost. the upgrades should be found in each individual buildings. best if can be gamified so each building isnt scrolling either, atm its way too scrolley" So: no separate research step; a build menu lists the buildings and one purchase pays both the Prestige and the building's cost; each building's upgrades sit on that building's own screen, gamified and fitting one view (ui-language.md section 11, rule 8).
 

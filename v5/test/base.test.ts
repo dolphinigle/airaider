@@ -896,16 +896,18 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     week(s);
     expect(s.base.prestige.sources['Guild Hall']!).toBeGreaterThan(before);
   });
-  it('P26: the Research screen opens each owned building\'s tree', () => {
+  it('P26, D-1192: the build menu opens each building\'s own upgrade screen, and that screen its card', () => {
     let s = newGame({ seed: 4 });
     s = step(s, choices(s).find(c => c.id === 'skip')!.cmd).state;
     s = step(s, choices(s).find(c => c.cmd.t === 'build' && c.cmd.building === 'Library')!.cmd).state; // the Library
     s.base.prestige.held = 40; // D-0363: a standing base holds no Prestige; the tree's buys need a held level
     s.gold = 1000; // D-0491: its first buy is its next named step now (no ◆1 Effectiveness node)
     s.stock.hides = 5; // D-1103 points 619, 622: the Halls T2 step pays wood + hides (the opening holds no hides)
-    s = step(s, choices(s).find(c => c.id === 'research')!.cmd).state;
+    s = step(s, choices(s).find(c => c.cmd.t === 'open' && c.cmd.screen === 'research' && c.cmd.id === 'Library')!.cmd).state;
+    expect(s.screen).toMatchObject({ name: 'research', id: 'Library' });
+    expect(choices(s).some(c => c.cmd.t === 'buy' && c.cmd.building === 'Library')).toBe(true);
     const open = choices(s).find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'Library')!;
-    expect(open.id).toMatch(/^rsb\d+$/);
+    expect(open.id).toBe('card');
     s = step(s, open.cmd).state;
     expect(s.screen).toMatchObject({ name: 'building', id: 'Library' });
     expect(choices(s).some(c => c.cmd.t === 'buy')).toBe(true);

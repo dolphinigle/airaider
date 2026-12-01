@@ -143,10 +143,11 @@ describe('before and after moves the work (D-0505)', () => {
     expect(lib.work.after!.base).toBeCloseTo(lib.work.before!.base);
     expect(workChange(lib)).not.toMatch(/base/);
   });
-  it('the text Research look prints the same after line', () => {
+  it('the text upgrade screen\'s look prints the same after line', () => {
     const s = rich();
     const n = treeNodes(buildingTree(s, 'Mess Hall')).find(x => x.key === 't2')!;
-    const text = renderScreen(s, textChoices(s), ['look', n.choice ?? 't2']);
+    const own = { ...s, screen: { name: 'research' as const, id: 'Mess Hall', from: 'base' as const } }; // D-1192: the Mess Hall's own screen
+    const text = renderScreen(own, textChoices(own), ['look', n.choice ?? 't2']);
     expect(text).toContain(buyPreviewText(previewBuy(s, n)));
   });
 });

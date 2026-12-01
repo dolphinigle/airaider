@@ -159,17 +159,17 @@ describe('D-0549: Auto tiles, a paid Research node', () => {
     return s;
   }
   it('is offered only once a production building stands at step 2, for gold only (no Prestige entry)', () => {
-    const s = lib(), at = { ...s, screen: { name: 'research' as const } };
+    const s = lib(), at = { ...s, screen: { name: 'research' as const, id: 'Kitchen', from: 'base' as const } }; // D-1192: on a production building's own screen
     expect(choices(at).some(c => c.id === 'rsauto')).toBe(false);
     s.base.buildings.Kitchen!.tier = 2;
-    const c = choices({ ...s, screen: { name: 'research' as const } }).find(x => x.id === 'rsauto')!;
+    const c = choices({ ...at, base: s.base }).find(x => x.id === 'rsauto')!;
     expect(c.preview).toMatchObject({ gold: P.base.tile.autoGold, prestige: 0 });
     const gold = s.gold, entries = s.base.prestige.entries.length;
     expect(failed(run(s, c.cmd as BaseCommand))).toBe(false);
     expect(s.base.autoTiles).toBe(true);
     expect(s.gold).toBe(gold - P.base.tile.autoGold);
     expect(s.base.prestige.entries).toHaveLength(entries);
-    expect(choices({ ...s, screen: { name: 'research' as const } }).some(x => x.id === 'rsauto')).toBe(false); // once
+    expect(choices({ ...at, base: s.base, gold: s.gold }).some(x => x.id === 'rsauto')).toBe(false); // once
   });
   it('gives each production building a Manual/Auto switch; on Auto the planner paints and the paint stays on the tiles', () => {
     const s = lib(), b = s.base.buildings['Work Yard']!;

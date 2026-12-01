@@ -54,20 +54,20 @@ describe('D-0405, D-0409: the office and the research gate', () => {
     expect(node.parents).toEqual([]); // researched from the Library like the Farm and the Inn (D-0409)
   });
 
-  it('research holds Prestige (the Library unlocks the choice); Build costs goods and gold only', () => {
+  it('D-1192: its build holds its research\'s Prestige (the Library opens it) and pays goods and gold, in one purchase', () => {
     const s = newGame({ seed: 5 });
     expect(buildCost(OFFICE).prestige).toBe(0);
     expect(buildCost(OFFICE).gold).toBeGreaterThan(0);
     s.base.buildings.Library = makeBuilding('Library', 9);
     s.base.prestige.held = 50;
-    const r = choices({ ...s, screen: { name: 'research' } }).find(c => c.cmd.t === 'research' && c.cmd.building === OFFICE);
-    expect(r).toBeDefined();
-    expect((r!.preview as { prestige: number }).prestige).toBeGreaterThan(0);
-    let t = step({ ...s, screen: { name: 'research' } }, r!.cmd).state;
+    const base = { ...s, screen: { name: 'base' as const }, gold: 500, stock: { wood: 50, clay: 50 } }; // D-1136: a Halls building pays wood and clay
+    const b = choices(base).find(c => c.cmd.t === 'build' && c.cmd.building === OFFICE);
+    expect(b).toBeDefined();
+    expect((b!.preview as { prestige: number }).prestige).toBeGreaterThan(0);
+    const t = step(base, b!.cmd).state;
     expect(t.base.research).toContain(OFFICE);
+    expect(t.base.buildings[OFFICE]).toBeDefined();
     expect(t.base.prestige.entries.some(e => e.kind === 'research' && e.building === OFFICE && e.cost > 0)).toBe(true);
-    t = { ...t, screen: { name: 'base' }, gold: 500, stock: { wood: 50, clay: 50 } }; // D-1136: a Halls building pays wood and clay
-    expect(choices(t).some(c => c.cmd.t === 'build' && c.cmd.building === OFFICE)).toBe(true);
   });
 
   it('an unbuilt or dark office deals nothing and says why; a lit one deals the board (D-0508)', () => {

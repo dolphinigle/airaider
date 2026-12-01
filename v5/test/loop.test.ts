@@ -6,7 +6,7 @@ import { traitMoraleOf } from '../src/engine/base/week';
 import { unmetPenaltyOf } from '../src/engine/base/week';
 import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, hardGame, openBeds } from './unlock-helpers';
-import { choices, newGame, P, step } from '../src/engine';
+import { buildBuy, choices, newGame, P, step } from '../src/engine';
 import { applyBaseCommand, makeBuilding } from '../src/engine/base';
 import { injure, maxHp, newRelic, wage } from '../src/engine/roster';
 import type { Command, GameEvent, GameState } from '../src/engine/types';
@@ -125,7 +125,7 @@ describe('loop.md checklist: the week', () => {
     expect(s.roster.fallen ?? []).toEqual([]);
   });
 
-  it('L16: below 0 gold no build, upgrade or Market buy is listed or accepted; Prestige research and selling still are', () => {
+  it('L16: below 0 gold no build, upgrade or Market buy is listed or accepted; selling still is (D-1192: no Prestige-only research left)', () => {
     const s0 = newGame({ seed: 5 }), ev: GameEvent[] = [];
     s0.screen = { name: 'base' };
     s0.gold = 1e6;
@@ -137,14 +137,14 @@ describe('loop.md checklist: the week', () => {
     newRelic(s0, 1, 10, 'x'); // a relic to sell
     s0.base.research.push('Garden');
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
-    const screens = (s: GameState): GameState[] => [on(s, 'base'), on(s, 'research'), on(s, 'building', 'Farm'), on(s, 'market'), on(s, 'unknowns')];
+    const screens = (s: GameState): GameState[] => [on(s, 'base'), on(s, 'research', 'Farm'), on(s, 'building', 'Farm'), on(s, 'market'), on(s, 'unknowns')];
     const tags = (s: GameState): Set<string> => new Set(screens(s).flatMap(x => choices(x).map(c => c.cmd.t)));
     const rich = tags(s0);
-    for (const t of ['build', 'buy', 'buyGoods', 'research', 'sell']) expect(rich.has(t), `${t} listed when rich`).toBe(true); // D-1138: the stall's w<n> buys one unit (buyGoods)
+    for (const t of ['build', 'buy', 'buyGoods', 'sell']) expect(rich.has(t), `${t} listed when rich`).toBe(true); // D-1138: the stall's w<n> buys one unit (buyGoods)
     const debt = { ...s0, gold: -1 };
     const poor = tags(debt);
     for (const t of ['build', 'buy', 'buyGoods']) expect(poor.has(t), `${t} listed in debt`).toBe(false);
-    for (const t of ['research', 'sell']) expect(poor.has(t), `${t} listed in debt`).toBe(true);
+    for (const t of ['sell']) expect(poor.has(t), `${t} listed in debt`).toBe(true);
     // and refused if sent anyway
     const sent = (sc: GameState, t: string): boolean => { const c = choices(screens(s0).find(x => x.screen.name === sc.screen.name && x.screen.id === sc.screen.id)!).find(x => x.cmd.t === t)!; return step(sc, c.cmd).events.some(e => e.t === 'error'); };
     expect(sent(on(debt, 'base'), 'build')).toBe(true);
@@ -172,19 +172,17 @@ describe('loop.md "The opening"', () => {
     expect(s.gold - c.gold).toBeGreaterThanOrEqual(4 * w);
     expect(s.stock.wood! * 1).toBeGreaterThanOrEqual(c.wp); // wood is 1 WP a unit
   });
-  it('the staffed Library\'s own Prestige covers the Mess Hall research after the first week (D-0363: a standing base holds none)', () => {
+  it('the staffed Library\'s own Prestige covers the Mess Hall\'s Prestige after the first week (D-0363: a standing base holds none; D-1192: it is part of its build)', () => {
     let s = by(newGame({ seed: 1 }), 'skip');
     expect(s.base.prestige.held).toBe(0);
-    s = by(s, 'research'); // closed before the Library
-    expect(choices(s).some(c => c.cmd.t === 'research')).toBe(false);
-    s = by(s, 'back');
+    expect(buildBuy(s, 'Mess Hall')).toMatchObject({ state: 'locked', choice: null }); // closed before the Library
     s = by(s, choices(s).find(c => c.cmd.t === 'build' && (c.cmd as { building: string }).building === 'Library')!.id);
     const scribe = s.roster.mercs.slice(1).find(m => m.skills.Lore)!; // the starters always include a Scribe who stays home (BT-001)
     expect(scribe).toBeDefined();
     s = step(s, { t: 'open', screen: 'building', id: 'Library' }).state;
     s = step(s, choices(s).find(c => c.cmd.t === 'assign' && c.cmd.unit === scribe.id)!.cmd).state;
     s = by(s, 'back');
-    for (const id of ['end', 'next', 'skip', 'research']) s = by(s, id);
-    expect(choices(s).some(c => c.cmd.t === 'research' && (c.cmd as { building: string }).building === 'Mess Hall')).toBe(true);
+    for (const id of ['end', 'next', 'skip']) s = by(s, id);
+    expect(buildBuy(s, 'Mess Hall').chips.find(c => c.kind === 'prestige')).toMatchObject({ short: false });
   });
 });

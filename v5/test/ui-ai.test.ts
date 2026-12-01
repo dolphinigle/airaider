@@ -59,7 +59,8 @@ describe('the report\'s Result line', () => {
     s.gold += 2000; // D-0574, D-0575 moved seed 7's week-8 gold: the fixture holds enough for a buy, as the test needs
     s.base.prestige.held += 50; for (const g of ['wood', 'clay', 'planks', 'stone']) s.stock[g] = (s.stock[g] ?? 0) + 50; // ... and the Prestige and goods (D-0644 moved seed 7's play again)
     const g0 = s.gold, week = s.week;
-    s = step(s, { t: 'open', screen: 'research' }).state;
+    const at = Object.keys(s.base.buildings).find(b => choices({ ...s, screen: { name: 'research', id: b, from: 'base' } }).some(c => c.cmd.t === 'buy' && Number((c.preview as { gold?: number } | undefined)?.gold) > 0))!; // D-1192: a building's own screen with a gold buy
+    s = step(s, { t: 'open', screen: 'research', id: at }).state;
     const buy = choices(s).find(c => c.cmd.t === 'buy' && Number((c.preview as { gold?: number } | undefined)?.gold) > 0);
     expect(buy, 'a gold buy to make while planning').toBeTruthy();
     s = step(s, buy!.cmd).state;

@@ -47,7 +47,7 @@ describe('E-0039 playtest r2 fixes', () => {
     expect(costText({ ...c, materials: ['iron', 'clay'] })).toContain('iron 0.6 · clay 2'); // D-1136: several, each required: each its share in its units
   });
 
-  it('a research choice names the build it opens', () => {
+  it('a build choice names its one price, its Prestige included (D-1192: no research step of its own)', () => {
     const s = newGame({ seed: 1 });
     s.gold = 1000;
     s.phase = 'plan';
@@ -55,10 +55,11 @@ describe('E-0039 playtest r2 fixes', () => {
     applyBaseCommand(s, { t: 'build', building: 'Library' }, ev);
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
     s.base.prestige.held = 40; // D-0363: a standing base holds no Prestige
-    s.screen = { name: 'research' };
-    const rs = choices(s).filter(c => c.cmd.t === 'research' && c.id !== 'rsrelic');
-    expect(rs.length).toBeGreaterThan(0);
-    expect(rs.every(c => c.label.includes('then build'))).toBe(true);
+    s.screen = { name: 'base' };
+    s.stock.wood = 50;
+    const bd = choices(s).filter(c => c.cmd.t === 'build');
+    expect(bd.length).toBeGreaterThan(0);
+    expect(bd.every(c => /^Build .+ \(◆\d+ · /.test(c.label))).toBe(true);
   });
 });
 

@@ -44,7 +44,7 @@ let n = 0;
 const shot = async (name, full = true) => { const f = join(OUT, `s${String(++n).padStart(2, '0')}-${name}.png`); await page.screenshot({ path: f, fullPage: full }); console.log(f); };
 const click = (sel, opts) => page.locator(sel).first().click(opts);
 const back = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); };
-const DOOR = { 'Job board': 'jobs', Dormitory: 'dorm', 'Prison': 'cells', Pens: 'pens', Roster: 'roster', Unknowns: 'unknowns', Needs: 'needs', Stock: 'stock', Market: 'market', Research: 'research' };
+const DOOR = { 'Job board': 'jobs', Dormitory: 'dorm', 'Prison': 'cells', Pens: 'pens', Roster: 'roster', Unknowns: 'unknowns', Needs: 'needs', Stock: 'stock', Market: 'market' };
 const fails = [];
 const check = (ok, what) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${what}`); if (!ok) fails.push(what); };
 const POP = '[data-testid="unit-popup"]';
@@ -99,9 +99,8 @@ await door('Stock', 'h2:has-text("Stock")'); await shot('stock');
 await click('[role="tab"]:has-text("Relics")'); await shot('stock-relics');
 await click('[role="tab"]:has-text("Materials")'); await shot('stock-materials'); await back();
 await door('Market', 'h2:has-text("Market")'); await shot('market'); await back();
-await door('Research', '.research'); await shot('research'); // research-screen.md: a building's tree, Ready now, the side panel
-await click('.rs-goal[data-goal="Morale"]'); await shot('research-morale'); await click('.rs-goal[data-goal="Morale"]');
-await click('[data-testid="rs-maptoggle"]'); await page.waitForSelector('[data-testid="rs-map"]'); await shot('research-map'); await click('[data-testid="rs-maptoggle"]');
+await click('[data-testid="plot"]'); await page.waitForSelector('.bmenu'); await shot('build-menu'); // D-1192: the build menu (research-screen.md)
+await click('.bm-mini.built'); await page.waitForSelector('.research'); await shot('upgrades'); // a building's own board
 const card = page.locator('[data-testid="rs-card"] button').first();
 if (await card.count()) { await card.click(); await page.waitForSelector('[data-testid="building-card"]'); await shot('research-card'); await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); } else await back();
 
@@ -141,7 +140,7 @@ const pw = await page.locator(`${POP}`).evaluate(el => { const r = el.getBoundin
 check(pw, 'phone: the popup fits the width');
 await click(`${POP} [data-testid="inspect-open"]`); await page.waitForSelector('.mcard'); await shot('phone-merc');
 await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
-await door('Research', '.research'); await shot('phone-research'); await back();
+await click('[data-testid="plot"]'); await page.waitForSelector('.bmenu'); await shot('phone-build-menu'); await page.keyboard.press('Escape'); // D-1192
 
 await browser.close();
 if (fails.length) { console.error(`${fails.length} check(s) failed`); process.exit(1); }

@@ -64,14 +64,13 @@ const phase = (page, b) => page.locator(`.tile[data-building="${b}"] [data-testi
   await page.waitForTimeout(1600);
   check(await page.locator('.tile[data-building="Library"] [data-testid="raise-fx"]').count() === 0, 'then it is gone');
 
-  // 2. a tier step bought on Research plays when the grid shows the tile again
-  await page.locator('[data-door="research"] button').first().click();
-  await page.waitForSelector('.research');
-  await page.locator('[data-rail="Library"]').first().click();
+  // 2. a tier step bought on the Library's own screen (D-1192) plays when the grid shows the tile again
+  await page.locator('[data-testid="plot"]').first().click(); // D-1192: the build menu, then the Library's own screen
+  await page.locator('[data-testid="built-Library"]').first().click();
   await page.waitForSelector('[data-testid="rs-tree"][data-building="Library"]');
   await page.locator('[data-testid="rs-tree"] [data-node="t2"]').first().click();
   const buy = page.locator('[data-testid="rs-side"] .rs-buy').first();
-  check(await buy.count() === 1, 'Research offers the Library\'s Tier 2');
+  check(await buy.count() === 1, 'its screen offers the Library\'s second step');
   if (await buy.count()) {
     await buy.click(); await page.waitForTimeout(200);
     const tier = await page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save')).base.buildings.Library.tier);
@@ -85,7 +84,8 @@ const phase = (page, b) => page.locator(`.tile[data-building="${b}"] [data-testi
     await page.locator('.tile[data-building="Library"]').scrollIntoViewIfNeeded();
     await shot(page, 'tier');
     await page.waitForTimeout(1500);
-    await page.locator('[data-door="research"] button').first().click();
+    await page.locator('[data-testid="plot"]').first().click();
+    await page.locator('[data-testid="built-Library"]').first().click();
     await page.waitForSelector('.research');
     await page.locator('.shead button:has-text("Back"), .shead button:has-text("←")').first().click();
     await page.waitForSelector('.tile[data-building="Library"]');

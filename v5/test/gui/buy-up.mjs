@@ -45,11 +45,10 @@ const load = async () => {
   if (await begin.count()) { await begin.first().click(); await page.locator('.k-modal-layer').first().waitFor({ state: 'detached' }); await page.waitForTimeout(300); }
 };
 
-// 1. Research: the Work Yard's Tier 2, short of wood and stone (both on the stall)
+// 1. the Work Yard's own screen (D-1192): its second step, short of wood and stone (both on the stall)
 await load();
-await page.locator('[data-door="research"] button').first().click();
-await page.waitForSelector('.research');
-await page.locator('[data-rail="Work Yard"]').first().click();
+await page.locator('[data-testid="plot"]').first().click(); // D-1192: the build menu, then the Work Yard's own screen
+await page.locator('[data-testid="built-Work Yard"]').first().click();
 await page.waitForSelector('[data-testid="rs-tree"][data-building="Work Yard"]');
 await page.locator('[data-testid="rs-tree"] [data-node="t2"]').first().click();
 const side = page.locator('[data-testid="rs-side"]');
@@ -84,13 +83,13 @@ if (await pbtn.count()) {
   check(s1.base.buildings['Work Yard'].jobs[0].slots === slots0 + 1 && s1.gold < g0, `a press buys the place (${slots0} → ${s1.base.buildings['Work Yard'].jobs[0].slots} places, gold ${g0} → ${s1.gold})`);
 }
 
-// 3. the Base's Build palette: the researched build short of stall goods has Buy & build; it asks for a plot, then builds there
+// 3. the Base's build menu (D-1192): the researched build short of stall goods has Buy & build; it asks for a plot, then builds there
 await page.locator('.shead button:has-text("←")').first().click();
 await page.waitForSelector('.tile');
 const built0 = Object.keys((await save()).base.buildings).length;
 await page.locator('[data-testid="plot"]').click();
-const bb = page.locator('.bpal-topup [data-testid="topup"] button');
-check((await bb.count()) === 1, 'the Build palette shows Buy & build for the short build');
+const bb = page.locator('[data-testid="build"] .bm-card .topup-btn'); // D-1192: the build menu's 🛒 +N g
+check((await bb.count()) === 1, 'the build menu shows Buy & build for the short build');
 if (await bb.count()) {
   await shot('palette');
   await bb.first().click(); await page.waitForTimeout(200);

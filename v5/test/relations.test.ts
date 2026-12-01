@@ -319,20 +319,20 @@ describe('D-1123 a seeded game: the week step', () => {
     // Vane Ironside and Parisa Bahrami join the ties, a rivalry at week 3 buried at 22, no romance by week 30
     // D-1185 (no Resist star dealt): seed 9, its company whole at week 30: friendships, one drifting apart, good friends at week 29
     // D-1103 points 766-772 (the relic re-paper, the Training Pit and the Broker's Hall at T1 and the paper's purchases after them): seed 9's company moves from week 8; D-1186: the engine's names
+    // D-1192 (a building's research and its build are one purchase): the auto-player opens its buildings with their gold in hand, so seed 9's
+    // buys and company move from week 2: Bruzga Dreadsmasher joins the ties, Asuro Bansag and Bruzga fall in love at week 30
     expect(ties).toEqual([
-      "8 Asuro Bansag and Shurka Tarclub became friends (a good time at the base).",
-      "10 Savka Roslaniec and Kusumo Cabilan became friends (a good time at the base).",
-      "13 Savka Roslaniec and Kusumo Cabilan drifted apart.",
-      "15 Asuro Bansag and Shurka Tarclub became good friends (a good time at the base).",
-      "23 Savka Roslaniec and Kusumo Cabilan became friends (a good time at the base).",
-      "28 Savka Roslaniec and Kusumo Cabilan became good friends (a good time at the base).",
-      "29 Asuro Bansag and Shurka Tarclub drifted apart.",
-      "30 Asuro Bansag and Kusumo Cabilan became friends (a good time at the base).",
+      "6 Asuro Bansag and Bruzga Dreadsmasher became friends (a good time at the base).",
+      "12 Savka Roslaniec and Shurka Tarclub became friends (a good time at the base).",
+      "14 Asuro Bansag and Bruzga Dreadsmasher became good friends (a good time at the base).",
+      "21 Asuro Bansag and Shurka Tarclub became friends (a good time at the base).",
+      "30 Bruzga Dreadsmasher and Asuro Bansag fell in love.",
     ]);
-    expect(s.report!.company ?? []).toEqual(['★★ Asuro Bansag and Kusumo Cabilan became friends (a good time at the base).']);
+    expect(s.report!.company ?? []).toEqual(['★★★ Bruzga Dreadsmasher and Asuro Bansag fell in love.']);
     expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "friend of Kusumo Cabilan \u00b7 26 \u00b7 -2 \u00b7 bad at the base (week 29)", // D-1103 points 766-772: seed 9's m1
-      "just met Azessa Slateglare \u00b7 -6 \u00b7 -4 \u00b7 good at the base (week 30)",
+      "friend of Shurka Tarclub \u00b7 13 \u00b7 -1 \u00b7 bad at the base (week 26)", // D-1192: seed 9's m1
+      "just met Leofweald Shelley \u00b7 -12 \u00b7 -4 \u00b7 bad at the base (week 30)",
+      "on good terms with Asuro Bansag \u00b7 6 \u00b7 1 \u00b7 good on the quest \"Escort through the city of gears\" (week 27)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

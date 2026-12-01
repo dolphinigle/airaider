@@ -23,14 +23,14 @@ The rules are the same in every mode. **🧾** beside the dropdown opens the AI 
 ## A week
 
 1. **Quest board:** three quests: three easy at first; the War Room's Medium Quests (tier 1), Hard Quests (tier 3) and Nightmare Quests (tier 4) upgrades bring the harder, richer cards. Each mod on a card has a star (its chip's stars, in the rarity colour; the text UI writes "★3 Rare"): the higher, the harder it bites. On any card each merc may pack one **battle item** the **Arsenal** has unlocked: its goods come out of this week's stock, and an item you can't cover is greyed with the reason. The win ring counts the pack. The odds line is honest, because it plays the fight out tens of times: wins, the injuries a run costs and the chance someone dies. Pick one and its squad (**Fill the squad** or by hand; order matters, the front merc takes the hits), or skip it so everyone works.
-2. **Base:** set Jobs, build, research, and buy at the Market. Send's label says what the squad leaves unserved at home. Then **End week**.
+2. **Base:** set Jobs, build, buy upgrades, and buy at the Market. The **+** plot opens the build menu ("which building do you want to build?"): one purchase pays a building's Prestige and its build; a card's face opens that building's own upgrade screen, where its upgrades are bought (also from its card's 🌳 and a tile's ▲N). Text UI: the Base screen lists the build menu (`do bd<n>` builds, `do rs<n>` opens a building's screen; `show research <building>`). Send's label says what the squad leaves unserved at home. Then **End week**.
 3. **The run:** fights and checks node by node, with short merc speech before and after selected encounters (always the final fight when reached). A quest sent plays to its end (no Retreat); a wipe or a lost fight keeps what was banked so far.
 4. **Reward and report:** what came home, and each merc's work, Morale and Prestige. Then the next board.
 
 ## What to watch
 
 - **Morale** caps how far a merc can level up. Needs served at home (Food, Drink and the rest) set it.
-- **Prestige** from the Prestige buildings pays for research and upgrades. A shortfall dims the newest upgrades first.
+- **Prestige** from the Prestige buildings is held by every new building and upgrade. A shortfall dims the newest upgrades first.
 - **Unknowns:** Strangers, captives, relics and materials, revealed on a click. Better recruits are the point.
 - **Consumables** (D-0976): the Prestige ladder's small rungs pay one each, rarer ones on later rungs. Build the **Warehouse** (a Prestige-tab root) to open the **Inventory**, pick one and its target there; it also slows decay, and its tier-3 Combinator merges two loose relics. Text UI: `cli inv`, `cli inv <n>`, `cli use <n> on <k>`.
 - **Battle items** (the Arsenal): one a merc on any quest (easy ones rarely need it). Read the card (Weak, the starred mods, a nightmare's red elite mod) and pack what answers it: the picker tags each item **counters** (it switches a card mod off: a Melee poison on the foes its carrier hits, a Spirit blessing for the whole squad) or **helps**, with the odds it would read. Text UI: the board's Pack lines (COUNTERS / helps), `do it<n>k<k>` to pack, `do it<n>x` to clear.

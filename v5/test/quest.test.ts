@@ -202,7 +202,7 @@ describe('the War Room (quests.md "The War Room")', () => {
     let s = t2(newGame({ seed: 11 }));
     const board = JSON.stringify(s.quest.board);
     s = doId(s, 'skip');
-    s = doCmd(s, choices(s).find(c => c.cmd.t === 'open' && c.cmd.id === 'War Room')!.cmd);
+    s = doCmd(s, choices(s).find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'War Room')!.cmd);
     s = doCmd(s, { t: 'target', kind: 'goods', on: true });
     expect(s.quest.target).toEqual({ kinds: ['goods'] });
     expect(JSON.stringify(s.quest.board)).toBe(board);
@@ -214,7 +214,7 @@ describe('the War Room (quests.md "The War Room")', () => {
   it('targeting needs War Room T2: no target choices at T1, and a T1 board ignores the setting', () => {
     let s = newGame({ seed: 13 });
     s = doId(s, 'skip');
-    s = doCmd(s, choices(s).find(c => c.cmd.t === 'open' && c.cmd.id === 'War Room')!.cmd);
+    s = doCmd(s, choices(s).find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'War Room')!.cmd);
     expect(ids(s).filter(i => i.startsWith('tg'))).toEqual([]);
     s.quest.target = { kinds: ['captive'] };
     expect(makeBoard(clone(s)).some(q => q.targeted)).toBe(false);

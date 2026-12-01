@@ -38,7 +38,7 @@ describe('place buys on the building itself', () => {
     expect(pb!.cost).toEqual(st.cost);
     const c = buyOf(textChoices(s), 'Dormitory', room.id);
     expect(c).toBeDefined(); // the text UI keeps the place buy on the card screen
-    const research = buyOf(choices(on(s, 'research')), 'Dormitory', room.id)!;
+    const research = buyOf(choices(on(s, 'research', 'Dormitory')), 'Dormitory', room.id)!; // D-1192: its own upgrade screen
     expect(c!.cmd).toEqual(research.cmd);
     expect(c!.preview).toMatchObject({ gold: st.cost.gold, prestige: st.cost.prestige });
     const text = renderScreen(s, textChoices(s));
@@ -57,7 +57,7 @@ describe('place buys on the building itself', () => {
     const ready = ns.find(n => n.state === 'ready')!;
     expect(ready).toBeDefined();
     const cs = textChoices(s), c = buyOf(cs, 'Farm', ready.key)!;
-    expect(c.cmd).toEqual(buyOf(choices(on(s, 'research')), 'Farm', ready.key)!.cmd);
+    expect(c.cmd).toEqual(buyOf(choices(on(s, 'research', 'Farm')), 'Farm', ready.key)!.cmd);
     expect(cs.filter(x => x.cmd.t === 'buy').every(x => x.cmd.t === 'buy' && isPlaceNode('Farm', x.cmd.node))).toBe(true); // tier steps and extras stay on Research
     const text = renderScreen(s, cs);
     expect(text).toContain(`Buy ${placeBuyName('Farm', ready.key)}: `);

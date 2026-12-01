@@ -5,7 +5,7 @@ The shared look and words every GUI screen is built from: principles, tokens, th
 
 The shared look and wording every GUI screen is built from. It answers the designer's playtest (2026-11-09, verbatim): "i think game is fun just a lot of UI issues.", "pls fix the ui, you have until tmr. it should be more gamified. right now it feels like a spreadsheet", "game ui should be gamified, not a spreadsheet simulator like it is now", "too much text overall", "for example: \"Work Yard: Laborer\" in base. why is the laborer even necessary here?", "the prestige/morale thing is very unclear", "the BUILDING SCREN should be revamped... a grid like in loop hero", "it should increase the PROJECTED prestige", "morale esp need to show the desired morale for next level up".
 
-Sources: D-0467 (facts are data, icons first), D-0491 (no "Tier N", roleplaying step names, gamey wording), D-0492 (one key number per building), D-0485 (drag Jobs ride the Job board's choices), D-0320/D-0322 (one engine, two UIs), ui-ai.md, the memory rules (gamified not spreadsheet, readability, no rotated text, contrast per surface, Steam desktop at full resolution, text-UI parity). The Research screen has its own spec (`docs/design/research-screen.md`) and uses this page's tokens, kit and words.
+Sources: D-0467 (facts are data, icons first), D-0491 (no "Tier N", roleplaying step names, gamey wording), D-0492 (one key number per building), D-0485 (drag Jobs ride the Job board's choices), D-0320/D-0322 (one engine, two UIs), ui-ai.md, the memory rules (gamified not spreadsheet, readability, no rotated text, contrast per surface, Steam desktop at full resolution, text-UI parity). The build menu and each building's upgrade screen have their own spec (`docs/design/research-screen.md`, D-1192) and uses this page's tokens, kit and words.
 
 ## 1. Principles
 
@@ -168,7 +168,7 @@ The unit token. The face crop sits in a frame whose colour is the unit's best st
 A portrait-sized socket. Empty is a dashed `--edge` outline with `+`. Filled holds a PortraitCard or a relic. Locked shows 🔒 with the reason in the tip. Ghost shows the asked thing faintly (a buyer's ask, a slot's wanted Type). `lit` and `dim` are the drag states from `jobdrag.ts` (D-0485). It is used for job, squad, relic, room, seat and trainer slots, which today are native `<select>` menus.
 
 ### NodeCard and NodeChip
-- `<NodeCard art|icon title effect? cost? state="locked|ready|short|owned|current" badge? onClick? size />`: a card with its picture, a name, one effect line of Chips, and a Cost. `short` greys the card and reddens the short chip; `locked` shows 🔒; `owned` shows a ✓ corner. It is used for the Build palette, Research nodes (research-screen.md), contract notices and Market wares.
+- `<NodeCard art|icon title effect? cost? state="locked|ready|short|owned|current" badge? onClick? size />`: a card with its picture, a name, one effect line of Chips, and a Cost. `short` greys the card and reddens the short chip; `locked` shows 🔒; `owned` shows a ✓ corner. It is used for contract notices and Market wares (the build menu and the upgrade boards draw their own compact cards, research-screen.md).
 - `<NodeChip icon state? badge? tip />`: a 28 to 36px round node for paths: the quest track on the board and in the run (⚔ 🌿 ☠, 🎁 corner on a drop node, a Ring when it has odds).
 
 ### Domain parts (built in their stages, on the kit)

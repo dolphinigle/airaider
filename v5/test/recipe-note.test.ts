@@ -2,7 +2,7 @@
 // a recipe says the recipe's materials, in both UIs: the research and Build of a production building name its starting goods' materials,
 // a yield node its good's; a good gathered from nothing says nothing extra. The words are one helper's (base/tree.ts recipeText).
 import { describe, expect, it } from 'vitest';
-import { buildingTree, choices, newGame, researchMap, treeNodes } from '../src/engine';
+import { buildMenu, buildingTree, choices, newGame, treeNodes } from '../src/engine';
 import { nodeRecipes, recipeText, recipeViews, treeOf } from '../src/engine/base/tree';
 import { applyBaseCommand } from '../src/engine/base';
 import { GOODS } from '../src/engine/data';
@@ -14,7 +14,7 @@ function run(s: GameState, cmd: BaseCommand): void {
   applyBaseCommand(s, cmd, ev);
   expect(ev.filter(e => e.t === 'error')).toEqual([]);
 }
-/** Planning on Research with the Library, the Farm and the Kitchen built, the Workshop open to research; plenty of gold, goods and Prestige. */
+/** Planning on the Base screen with the Library, the Farm and the Kitchen built, the Workshop open to research; plenty of gold, goods and Prestige. */
 function base(): GameState {
   const s = newGame({ seed: 2 });
   s.phase = 'plan';
@@ -24,7 +24,7 @@ function base(): GameState {
   s.base.prestige.held = 200;
   for (const b of ['Farm', 'Kitchen']) { run(s, { t: 'build', building: b }); }
   run(s, { t: 'buy', building: 'Kitchen', node: 't2' }); // opens the sugar yield (D-1136)
-  return { ...s, screen: { name: 'research' } };
+  return { ...s, screen: { name: 'base' } };
 }
 
 describe('recipe materials beside the buys that open them (D-1103 point 318)', () => {
@@ -54,23 +54,23 @@ describe('recipe materials beside the buys that open them (D-1103 point 318)', (
     expect(bread.recipeLine).toBe('from grain + eggs');
     expect(kitchen.filter(n => n.branch === 'step').every(n => n.recipeLine === '')).toBe(true);
     const ws = treeNodes(buildingTree(s, 'Workshop'));
-    for (const k of ['research', 'build']) expect(ws.find(n => n.key === k)!.recipeLine, k).toBe('planks from wood');
+    expect(ws.find(n => n.key === 'build')!.recipeLine).toBe('planks from wood'); // D-1192: Build is one purchase (no research node)
     expect(treeNodes(buildingTree(s, 'Farm')).every(n => n.recipeLine === '' || n.key.startsWith('yield:'))).toBe(true);
-    const card = researchMap(s).flatMap(l => l.cards).find(c => c.building === 'Workshop')!;
+    const card = buildMenu(s).flatMap(l => l.cards).find(c => c.building === 'Workshop')!;
     expect(card.recipeLine).toBe('planks from wood');
   });
 
-  it('the text UI says them too: the listed research and buy choices, the tree lines', () => {
-    const s = base(), cs = choices(s);
-    const rs = cs.find(c => c.cmd.t === 'research' && c.cmd.building === 'Workshop');
-    expect(rs?.label).toContain('makes planks from wood');
+  it('the text UI says them too: the listed build and buy choices, the tree lines', () => {
+    const s = base(), k = { ...s, screen: { name: 'research' as const, id: 'Kitchen', from: 'base' as const } }, cs = choices(k);
+    const bd = choices(s).find(c => c.cmd.t === 'build' && c.cmd.building === 'Workshop'); // D-1192: the build menu's one purchase
+    expect(bd?.label).toContain('makes planks from wood');
     const buys = cs.filter(c => c.cmd.t === 'buy' && c.cmd.building === 'Kitchen' && c.cmd.node.startsWith('yield:'));
     expect(buys.length).toBeGreaterThan(0);
     for (const c of buys) {
       const n = treeOf('Kitchen').find(x => c.cmd.t === 'buy' && x.id === c.cmd.node)!;
       expect(c.label).toContain(`Yield: ${n.label} ${recipeText(nodeRecipes('Kitchen', n))}`);
     }
-    const text = renderScreen(s, textChoices(s), ['Kitchen']);
+    const text = renderScreen(k, textChoices(k));
     expect(text).toMatch(/Bread: also cooks bread[^\n]* · from grain \+ eggs · /); // D-1136: the page's recipes
     expect(text).toMatch(/Sugar: also cooks sugar · (Needs Cooking \d+ · )?from vegetables · /); // D-1164: a T2 good shows its gate // (juice moved to the Brewery)
   });

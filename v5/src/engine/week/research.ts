@@ -700,7 +700,9 @@ export function previewBuy(s: GameState, n: RNode): BuyPreview {
   const name = n.building, k = name ? keyInfo(name) : { label: '', icon: '', unit: '', kind: 'service' as const };
   const good = n.key.startsWith('gold:') ? n.key.slice(5) : (n.cmd?.t === 'buy' ? treeOf(name).find(x => x.id === (n.cmd as { node: string }).node)?.good : undefined)
     ?? (name && k.kind === 'goods' ? mainGood(s, name) : undefined);
-  const t = n.state === 'ready' ? s : n.state === 'short' ? lend(s, n.cost) : s;
+  // D-1192: stepped on the node's building's own upgrade screen, where its buy (or its build) is listed, whatever screen is open
+  const at = (x: GameState): GameState => (name && (x.screen.name !== 'research' || x.screen.id !== name) ? { ...x, screen: { name: 'research', id: name, from: 'base' } } : x);
+  const t = at(n.state === 'short' ? lend(s, n.cost) : s);
   let after: GameState | null = null;
   if (n.cmd && (n.state === 'ready' || n.state === 'short') && choices(t).some(c => JSON.stringify(c.cmd) === JSON.stringify(n.cmd))) {
     const r = step(t, n.cmd);
@@ -722,7 +724,7 @@ export function previewBuy(s: GameState, n: RNode): BuyPreview {
     good: g, icon: goodGlyph(g), before: a.goods.find(x => x.good === g)?.units ?? 0, after: z.goods.find(x => x.good === g)?.units ?? 0,
   }));
   const p: BuyPreview = {
-    ok: !!after, topped: !!after && t !== s,
+    ok: !!after, topped: !!after && n.state === 'short',
     key: { label: k.kind === 'goods' && good ? good : k.label, icon: k.kind === 'goods' && good ? goodGlyph(good) : k.icon, unit: k.unit, good: k.kind === 'goods' ? good ?? null : null, before: a.key, after: z.key },
     goods, work: { before: a.work, after: z.work }, morale: { before: a.morale, after: z.morale }, levelling: [...z.lv].filter(id => !a.lv.has(id)).length,
     held: { before: a.held, after: z.held }, free: { before: a.free, after: z.free },
