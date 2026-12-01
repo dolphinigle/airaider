@@ -10,7 +10,7 @@
 
 - **Names built (D-1186; E-0418). Southern 667/506 (sources dry). FT-058 built (D-1191).**
 - **Hold art: slice done (r6); Batch ~$3.15 awaits OK (D-1206). E-0422 waits.**
-- **Jobs board (E-0427 v6): awaits the designer,** https://claude.ai/artifact/MX6XdHhJUx2897piZhUWPY.
+- **Jobs board (E-0427 v6): being built** (the designer, 2026-12-01), https://claude.ai/artifact/MX6XdHhJUx2897piZhUWPY.
 - **Relics D-1178 to D-1183 and their pictures (E-0417) on main, to playtest.** Parked (D-1103 point 728): BT-022 (remind), R35/R38/R87 until the playtest.
 
 
