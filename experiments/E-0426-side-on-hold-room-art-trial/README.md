@@ -60,3 +60,25 @@ The designer's call on the room view; the jobs menu redesign (research running).
 - **Battle rooms are a different picture:** quest stages are 1824x1024 (16:9) RGBA; hold panels are about 1015x759 (4:3) and solid. Proposed: a raid draws its room's stage at 1824x1024 on demand with the hold panel as the reference picture (about $0.02), preloaded like the quest rooms.
 - **The page, version 3** (same link): free zoom (wheel, − / +, drag to pan; click a room to fly in), the graveyard removed (it was filler), outline only (glow dropped), a Labels toggle (all, titles, off), the six-tier rows and the size answer. Driven in a browser by `page/zt.mjs` (wheel, pan, +, back, room click, labels, a tray drag; no page errors); screens checked on Haiku.
 - **Spend:** OpenAI $0.37 of $1 (25 calls).
+
+## Round 6 (D-1103 point 822; D-1196)
+
+- **The ruling:** six tiers (5 and 6 post-game, 6 almost never built), each tier's look themed by the scenario; view layers on the hold with workers moved by drag and drop; try the battle rooms' size; try a chibi mode with a toggle (Civilization's tile views).
+- **Battle rooms checked:** the quest stages are 1824x1024 RGBA drawn with a transparent background, but only the sky is left out (E-0398 point 201); 0-25% of a sampled room is transparent, mostly the top. The battle canvas (`v5/src/web/stage/StageView.tsx`) is 1824/1024 on black.
+- **`gen5.mjs`, three calls, $0.068:**
+  - six 16:9 Kitchen tiers as a 2x3 grid. 3648x3072 was refused ("exceeds the current pixel budget"); 3072x2592 worked: panels about 1525x846, $0.039, windows' sky transparent.
+  - eight chibi tiles, a 4x2 grid at 3072x1152, $0.011.
+  - the vampire company's Crypt at six tiers, 3072x1536, $0.018.
+  - `cutgrid.py` cuts any grid; `check7.py` runs on Haiku.
+- **Haiku:**
+  - 16:9 sheet: same room 9, distinct 8, tiers 5-6 richer 8. Both tier-2 pictures scaled to the battle width: the 16:9 panel 7 against the 4:3 panel 4 for sharpness.
+  - Chibi: all eight read as their room; same room as the painted picture 7-9 of 10; cute 7, readable small 7.
+  - Crypt: same room 9, distinct 8, tiers 5-6 richer only 6; tiers 3 and 4 are close too.
+- **The page, version 4** (same link; source `page/hold6-source.html`, built by `page/build6.py`, driven by `page/zt6.mjs`):
+  - rooms at 16:9 in five columns;
+  - layers Rooms, Jobs and Decorate;
+  - mercs dragged between rooms: free slot, swap (the dropped merc takes the slot and the worker goes idle) or rest, then the merc walks there by corridor and stairs, each stair lighting up in use;
+  - Art Painted or Chibi: chibi tiles, round portrait tokens, decorations hidden;
+  - a six-tier section (Kitchen 16:9, Kitchen 4:3, the vampire Crypt) and a raid stage (Kitchen tier 4 on the 1824x1024 canvas with mercs on its floor).
+  - In the browser: drags, walks, layers, art, zoom, no page errors. Haiku checked the screens; the overlapping bottom bar, the hidden dig buttons and the bubble pointing at the wrong merc are fixed.
+- **Spend:** OpenAI $0.43 of $1 (28 calls).

@@ -323,5 +323,58 @@
     "cost": 0.02345,
     "ms": 48425,
     "ok": true
+  },
+  {
+    "at": "2026-12-01T12:10:43.484Z",
+    "sheet": "six16-kitchen",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3648x3072",
+    "quality": "medium",
+    "status": 400,
+    "in": null,
+    "out": null,
+    "cost": 0,
+    "ms": 1505,
+    "ok": false,
+    "error": "Invalid size '3648x3072'. Requested resolution exceeds the current pixel budget."
+  },
+  {
+    "at": "2026-12-01T12:11:11.360Z",
+    "sheet": "chibi8",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3072x1152",
+    "quality": "medium",
+    "status": 200,
+    "in": 435,
+    "out": 300,
+    "cost": 0.01117,
+    "ms": 29383,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T12:11:14.559Z",
+    "sheet": "six-vcrypt",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3072x1536",
+    "quality": "medium",
+    "status": 200,
+    "in": 596,
+    "out": 484,
+    "cost": 0.0175,
+    "ms": 32584,
+    "ok": true
+  },
+  {
+    "at": "2026-12-01T12:12:21.463Z",
+    "sheet": "six16-kitchen",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3072x2592",
+    "quality": "medium",
+    "status": 200,
+    "in": 664,
+    "out": 1196,
+    "cost": 0.0392,
+    "ms": 59013,
+    "ok": true
   }
 ]

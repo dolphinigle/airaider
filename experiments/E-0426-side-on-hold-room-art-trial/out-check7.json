@@ -1,0 +1,61 @@
+{
+ "six16": {
+  "same_room": 9,
+  "tiers_distinct": 8,
+  "weakest_step": "T1 vs T2",
+  "t5_t6_clearly_better_than_t4": 8,
+  "t5_t6_look_good": 8,
+  "floor_to_bottom": true,
+  "clean_cuts": true,
+  "detail_quality": 7,
+  "notes": "Same fireplace, cauldron, table, shelf and window layout in all six. T1 and T2 share a warm wood palette and differ mainly in plaster walls and brighter floor. T3 steps to grey stone with hanging lanterns, T4 adds red and gold, T5 is white marble with gold and chandeliers, and T6 is dark teal with blue magic glow. T6 is somewhat dark and busy. Floors run to the bottom edge in every panel. Detail is painterly and solid but soft in the background."
+ },
+ "battle_sharpness_t2": {
+  "A": 7,
+  "B": 4,
+  "better": "A",
+  "why": "A keeps crisp brick mortar lines, distinct cauldron and chain edges, and visible surface texture, with only mild upscaling softness. B looks noticeably blurrier, with soft brick edges, muted wood grain, and less fine detail.",
+  "A_is": "six16 (1525 wide)"
+ },
+ "chibi_set": {
+  "recognisable": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "cute_0_10": 7,
+  "readable_small_0_10": 7,
+  "consistent_set_0_10": 8,
+  "notes": "Each tile reads clearly from its key prop: books, banners and long table, bunks and wardrobe, cauldron hearth, barrels and bar, forge and anvil, gold cart, barred cell. Shared outlined style, framing and warm lighting unify the set. Small props (books, pots, mugs) may blur at 190 px, but the main silhouettes hold."
+ },
+ "chibi_vs_full": {
+  "same_room_scores": [
+   8,
+   7,
+   9,
+   9,
+   9,
+   9,
+   8,
+   9
+  ],
+  "notes": "All eight pairs show the same room type with matching key props. Guild Hall is slightly lower because the chibi uses a fleur-de-lis banner where the full version has a winged sword. Mine is slightly lower because the full version's glowing ore wall is only partly reflected in the chibi's gold-crystal rock."
+ },
+ "vcrypt": {
+  "same_room": 9,
+  "tiers_distinct": 8,
+  "weakest_step": "T3 vs T4",
+  "t5_t6_clearly_better_than_t4": 6,
+  "t5_t6_look_good": 7,
+  "floor_to_bottom": true,
+  "clean_cuts": false,
+  "detail_quality": 8,
+  "notes": "Same layout in all six (coffin on dais, red carpet, wardrobe, arch drape). T1 cave and T6 red-glow are most distinct. T3 and T4 share dark gothic walls, red drape and framing. Panel crops and heights are inconsistent (T3 and T6 end higher than T1), so cuts are not uniform."
+ },
+ "_cost": 0.0042
+}
