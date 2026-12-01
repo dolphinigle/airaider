@@ -1,0 +1,1066 @@
+{
+ "merc": "hedran",
+ "look": {
+  "look": {
+   "value": "dreamy sadist: an indolent former court poisoner who makes cruelty feel like a private joke",
+   "source": "own"
+  },
+  "clothes": {
+   "value": "A fitted deep-violet court jacket with brass frog closures, its high collar framing his scaled chest; a short frost-blue half-cape; a black leather belt, dark fitted breeches, and polished brass-capped boots.",
+   "source": "own"
+  },
+  "gear": {
+   "value": "a frost-rimed rune staff topped with a jagged ice crystal",
+   "source": 3
+  },
+  "colours": [
+   {
+    "name": "violet",
+    "hex": "#6b3fb8",
+    "source": 6
+   },
+   {
+    "name": "sky blue",
+    "hex": "#7ab8e8",
+    "source": 9
+   },
+   {
+    "name": "black",
+    "hex": "#121212",
+    "source": 1
+   }
+  ]
+ },
+ "pose_sources": {
+  "splash": {
+   "from": "own",
+   "archetype": "own"
+  },
+  "idle": {
+   "from": 3,
+   "archetype": "slouched, thumb hooked in the belt"
+  },
+  "windup": {
+   "from": 3,
+   "archetype": "focus up, power swelling at its tip"
+  },
+  "attack": {
+   "from": 1,
+   "archetype": "focus thrust out, a stream of magic"
+  },
+  "hurt": {
+   "from": 3,
+   "archetype": "rocked back but laughing"
+  },
+  "victory": {
+   "from": 1,
+   "archetype": "showman's ta-da with sparks"
+  },
+  "serious": {
+   "from": 3,
+   "archetype": "weapon pointed down at the foe"
+  },
+  "leisure": {
+   "from": "own",
+   "archetype": "own"
+  },
+  "rest": {
+   "from": 2,
+   "archetype": "standing, hands on the lower back"
+  },
+  "work": {
+   "from": 2,
+   "archetype": "hauling a sack of ore"
+  },
+  "face-neutral": {
+   "from": 3,
+   "archetype": "a thin, cruel little smile"
+  },
+  "face-happy": {
+   "from": 1,
+   "archetype": "a big open-mouthed laugh"
+  },
+  "face-serious": {
+   "from": 2,
+   "archetype": "the smile stays, the eyes go empty"
+  },
+  "face-shocked": {
+   "from": 3,
+   "archetype": "the smirk stuck, the eyes snapped wide"
+  }
+ },
+ "bulge_anchored": null,
+ "spec": {
+  "_sheet": {
+   "body": "bear",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "dreamy sadist: an indolent former court poisoner who makes cruelty feel like a private joke"
+  },
+  "name": "Dragonkin frost poisoner",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Frost",
+  "furry": "scales",
+  "body": "A tall adult with a broad, soft-muscled chest and belly, heavy arms, dense dragon scales, and a thick tail that lends his relaxed stance weight.",
+  "face": "A long dragon snout, swept-back horns, and small swept-back ridges frame his face; dark violet scales, pale icy-blue eyes, and a lazy, slightly lopsided mouth make him distinctive.",
+  "details": "A tiny gold poison-vial charm at his belt; one horn bears a fine crack.",
+  "clothes": "A fitted deep-violet court jacket with brass frog closures, its high collar framing his scaled chest; a short frost-blue half-cape; a black leather belt, dark fitted breeches, and polished brass-capped boots.",
+  "gear": "a frost-rimed rune staff topped with a jagged ice crystal",
+  "colors": [
+   [
+    "violet",
+    "#6b3fb8"
+   ],
+   [
+    "sky blue",
+    "#7ab8e8"
+   ],
+   [
+    "black",
+    "#121212"
+   ]
+  ],
+  "persona": "Dreamy sadist",
+  "personality": "lazy, cruel; an indolent former court poisoner who makes cruelty feel like a private joke",
+  "expression": "Dreamy amusement, with a hint of cruel delight.",
+  "height_cm": 194,
+  "faces": {
+   "neutral": "A thin, cruel little smile; his half-lidded eyes look amused by an idle thought.",
+   "happy": "A lazy open-mouthed laugh, eyes squeezed shut as if cruelty were a delightful daydream.",
+   "serious": "His smile stays in place, but his pale eyes turn empty, wide, and unblinking.",
+   "shocked": "His smirk sticks as his eyes snap wide; one brow twitches in offended surprise."
+  },
+  "poses": {
+   "splash": "In a sweeping side-lunge, front foot planted and rear foot skidding, both hands grip the icebound rune staff swept behind him; face turned to viewer, sly smile.",
+   "idle": "Feet planted loosely apart, left thumb hooked in his belt, right hand letting the icebound rune staff hang by his thigh; bored squint to the right.",
+   "windup": "Feet apart in the attack stance, both hands hold the icebound rune staff upright across his chest, frost gathering at its tip; eyes narrow right.",
+   "attack": "Standing on the left, feet apart, both hands thrust the icebound rune staff right; a level stream of frost ends inside the box, his eyes cold.",
+   "hurt": "Feet stumbling back from the right-side blow, left hand flung wide, right hand gripping the icebound rune staff; top bursts open on chest, scales beneath, sleeves and trouser legs tear, lower garment whole; he laughs.",
+   "victory": "Feet apart, right hand holds the icebound rune staff low, left hand flourishes a showman's ta-da as frost sparks pop; he wears a broad, cruel grin.",
+   "serious": "Feet apart, left hand behind his back, right hand points the icebound rune staff down toward the foe; his smile vanishes, eyes cold.",
+   "leisure": "Standing with feet apart, left hand raises one iced cordial to his nose, right hand rests at his belt, the icebound rune staff slung on his back; he smiles dreamily.",
+   "rest": {
+    "pose": "Standing feet apart, both hands pressed to his lower back, the icebound rune staff leaning upright against his hip; he looks pleasantly weary.",
+    "a": "He leans back with a long groan.",
+    "b": "He straightens with a satisfied sigh."
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "Feet apart, left arm hugs one sack of ore to his chest, right hand holds a pickaxe head-down, the icebound rune staff slung on his back; he looks mildly put out.",
+    "a": "Pickaxe lifts; sack of ore rises against his chest.",
+    "b": "Pickaxe hangs low; sack of ore settles against his chest."
+   }
+  },
+  "_kit": [
+   "staff"
+  ]
+ },
+ "check": {
+  "errors_first": [],
+  "warnings": [
+   "serious names an enemy figure (\"the foe\"): it can be drawn; say \"to the right\""
+  ],
+  "by_slot": {},
+  "fallback": [],
+  "errors_after": [],
+  "warnings_after": [
+   "serious names an enemy figure (\"the foe\"): it can be drawn; say \"to the right\""
+  ],
+  "slots_total": 14,
+  "slots_passed_first": 14
+ },
+ "spec_drawn": {
+  "_sheet": {
+   "body": "bear",
+   "bulge": "none",
+   "body_hair": "no",
+   "look_family": "dreamy sadist: an indolent former court poisoner who makes cruelty feel like a private joke"
+  },
+  "name": "Dragonkin frost poisoner",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Frost",
+  "furry": "scales",
+  "body": "A tall adult with a broad, soft-muscled chest and belly, heavy arms, dense dragon scales, and a thick tail that lends his relaxed stance weight.",
+  "face": "A long dragon snout, swept-back horns, and small swept-back ridges frame his face; dark violet scales, pale icy-blue eyes, and a lazy, slightly lopsided mouth make him distinctive.",
+  "details": "A tiny gold poison-vial charm at his belt; one horn bears a fine crack.",
+  "clothes": "A fitted deep-violet court jacket with brass frog closures, its high collar framing his scaled chest; a short frost-blue half-cape; a black leather belt, dark fitted breeches, and polished brass-capped boots.",
+  "gear": "a frost-rimed rune staff topped with a jagged ice crystal",
+  "colors": [
+   [
+    "violet",
+    "#6b3fb8"
+   ],
+   [
+    "sky blue",
+    "#7ab8e8"
+   ],
+   [
+    "black",
+    "#121212"
+   ]
+  ],
+  "persona": "Dreamy sadist",
+  "personality": "lazy, cruel; an indolent former court poisoner who makes cruelty feel like a private joke",
+  "expression": "Dreamy amusement, with a hint of cruel delight.",
+  "height_cm": 194,
+  "faces": {
+   "neutral": "A thin, cruel little smile; his half-lidded eyes look amused by an idle thought.",
+   "happy": "A lazy open-mouthed laugh, eyes squeezed shut as if cruelty were a delightful daydream.",
+   "serious": "His smile stays in place, but his pale eyes turn empty, wide, and unblinking.",
+   "shocked": "His smirk sticks as his eyes snap wide; one brow twitches in offended surprise."
+  },
+  "poses": {
+   "splash": "In a sweeping side-lunge, front foot planted and rear foot skidding, both hands grip the icebound rune staff swept behind him; face turned to viewer, sly smile.",
+   "idle": "Feet planted loosely apart, left thumb hooked in his belt, right hand letting the icebound rune staff hang by his thigh; bored squint to the right.",
+   "windup": "Feet apart in the attack stance, both hands hold the icebound rune staff upright across his chest, frost gathering at its tip; eyes narrow right.",
+   "attack": "Standing on the left, feet apart, both hands thrust the icebound rune staff right; a level stream of frost ends inside the box, his eyes cold.",
+   "hurt": "Feet stumbling back from the right-side blow, left hand flung wide, right hand gripping the icebound rune staff; top bursts open on chest, scales beneath, sleeves and trouser legs tear, lower garment whole; he laughs.",
+   "victory": "Feet apart, right hand holds the icebound rune staff low, left hand flourishes a showman's ta-da as frost sparks pop; he wears a broad, cruel grin.",
+   "serious": "Feet apart, left hand behind his back, right hand points the icebound rune staff down toward the foe; his smile vanishes, eyes cold.",
+   "leisure": "Standing with feet apart, left hand raises one iced cordial to his nose, right hand rests at his belt, the icebound rune staff slung on his back; he smiles dreamily.",
+   "rest": {
+    "pose": "Standing feet apart, both hands pressed to his lower back, the icebound rune staff leaning upright against his hip; he looks pleasantly weary.",
+    "a": "He leans back with a long groan.",
+    "b": "He straightens with a satisfied sigh."
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "Feet apart, left arm hugs one sack of ore to his chest, right hand holds a pickaxe head-down, the icebound rune staff slung on his back; he looks mildly put out.",
+    "a": "Pickaxe lifts; sack of ore rises against his chest.",
+    "b": "Pickaxe hangs low; sack of ore settles against his chest."
+   }
+  },
+  "_kit": [
+   "staff"
+  ]
+ },
+ "cut": {
+  "report": []
+ },
+ "scale": {
+  "height_cm": 194,
+  "template_line_px": 59.2,
+  "skull_top_read_px": 55,
+  "idle_stand_px": 92.2,
+  "kept": false,
+  "why": "disagrees with its own coarse read by more than 12 cm",
+  "read_vs_line_cm": 1.8,
+  "ground_px": 501,
+  "skull_used_px": 59.2,
+  "scale": 1.0,
+  "read_usd": 0.003057,
+  "read_seconds": 44.8
+ },
+ "split_check": {
+  "splash": {
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "transparent": 0.51,
+   "size": [
+    1019,
+    1430
+   ]
+  },
+  "faces": {
+   "_split_rows": [
+    502,
+    502
+   ],
+   "face": {
+    "edges_px": {
+     "top": 3,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     4,
+     0,
+     504,
+     503
+    ]
+   },
+   "face-happy": {
+    "edges_px": {
+     "top": 4,
+     "bottom": 0,
+     "left": 0,
+     "right": 216
+    },
+    "pass": false,
+    "crosses_quadrant": 0.0,
+    "box": [
+     524,
+     0,
+     1024,
+     502
+    ]
+   },
+   "face-serious": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 1012,
+     "left": 0,
+     "right": 0
+    },
+    "pass": true,
+    "crosses_quadrant": 0.0,
+    "box": [
+     4,
+     503,
+     510,
+     1024
+    ]
+   },
+   "face-shocked": {
+    "edges_px": {
+     "top": 0,
+     "bottom": 998,
+     "left": 0,
+     "right": 257
+    },
+    "pass": false,
+    "crosses_quadrant": 0.0,
+    "box": [
+     525,
+     503,
+     1024,
+     1024
+    ]
+   }
+  },
+  "pass": false
+ },
+ "sep3": {
+  "splash": {
+   "source": "raw/sep/hedran-sep2.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "transparent_pct": 47.9,
+   "lines": {
+    "vertical": {
+     "px": [
+      706,
+      712
+     ],
+     "width": 7,
+     "from_y": 0,
+     "to_y": 1023,
+     "last_y": 1023
+    },
+    "horizontal": [
+     {
+      "px": [
+       254,
+       256
+      ],
+      "width": 3,
+      "from_x": 713,
+      "to_x": 1023,
+      "last_x": 1023
+     },
+     {
+      "px": [
+       510,
+       512
+      ],
+      "width": 3,
+      "from_x": 713,
+      "to_x": 1023,
+      "last_x": 1023
+     },
+     {
+      "px": [
+       766,
+       768
+      ],
+      "width": 3,
+      "from_x": 713,
+      "to_x": 1023,
+      "last_x": 1023
+     }
+    ]
+   },
+   "splash": {
+    "crop": [
+     0,
+     0,
+     706,
+     1024
+    ],
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 32
+    },
+    "pass": false,
+    "margins_px": {
+     "top": 14,
+     "bottom": 16,
+     "left": 19,
+     "right_to_separator": 0
+    },
+    "file": "out/hedran-sep3-splash.webp"
+   },
+   "faces": {
+    "face": {
+     "crop": [
+      713,
+      0,
+      1024,
+      254
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 461,
+      "left": 13,
+      "right": 0
+     },
+     "pass": false,
+     "space_above_px": 9
+    },
+    "face-happy": {
+     "crop": [
+      713,
+      257,
+      1024,
+      510
+     ],
+     "edges_px": {
+      "top": 26,
+      "bottom": 464,
+      "left": 6,
+      "right": 0
+     },
+     "pass": false,
+     "space_above_px": 0
+    },
+    "face-serious": {
+     "crop": [
+      713,
+      513,
+      1024,
+      766
+     ],
+     "edges_px": {
+      "top": 17,
+      "bottom": 466,
+      "left": 14,
+      "right": 0
+     },
+     "pass": false,
+     "space_above_px": 0
+    },
+    "face-shocked": {
+     "crop": [
+      713,
+      769,
+      1024,
+      1024
+     ],
+     "edges_px": {
+      "top": 10,
+      "bottom": 590,
+      "left": 11,
+      "right": 0
+     },
+     "pass": false,
+     "space_above_px": 0
+    }
+   },
+   "faces_found": 4,
+   "faces_file": "out/hedran-sep3-faces.webp",
+   "raw_file": "out/raw/hedran-sep3-raw.webp",
+   "pass": false
+  },
+  "sheet": {
+   "source": "raw/art/hedran-sep3-sheet.png",
+   "size": [
+    1280,
+    1008
+   ],
+   "transparent_pct": 50.6,
+   "row_heights": [
+    333,
+    327,
+    332
+   ],
+   "lines": {
+    "horizontal": [
+     {
+      "template_px": [
+       332,
+       337
+      ],
+      "drawn_px": [
+       333,
+       340
+      ],
+      "from_x": 0,
+      "to_x": 1279
+     },
+     {
+      "template_px": [
+       670,
+       675
+      ],
+      "drawn_px": [
+       668,
+       675
+      ],
+      "from_x": 0,
+      "to_x": 1279
+     }
+    ],
+    "vertical": [
+     {
+      "template_px": [
+       250,
+       255
+      ],
+      "drawn_px": [
+       252,
+       258
+      ],
+      "from_y": 0,
+      "to_y": 1007
+     },
+     {
+      "template_px": [
+       508,
+       513
+      ],
+      "drawn_px": [
+       509,
+       515
+      ],
+      "from_y": 0,
+      "to_y": 1007
+     },
+     {
+      "template_px": [
+       764,
+       769
+      ],
+      "drawn_px": [
+       766,
+       772
+      ],
+      "from_y": 0,
+      "to_y": 1007
+     },
+     {
+      "template_px": [
+       1022,
+       1027
+      ],
+      "drawn_px": [
+       1023,
+       1030
+      ],
+      "from_y": 0,
+      "to_y": 675
+     }
+    ]
+   },
+   "cells_found": 14,
+   "border_cyan_pct": {
+    "top": 2.3,
+    "bottom": 1.7,
+    "left": 1.6,
+    "right": 5.9
+   },
+   "frames": {
+    "idle": {
+     "cell": [
+      0,
+      0,
+      252,
+      333
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 183,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 31.5,
+     "template_head_line_y": 38.4,
+     "head_line_drift_cm": 4.5,
+     "figure_top_over_template_line_cm": 9.5
+    },
+    "idle-b": {
+     "cell": [
+      259,
+      0,
+      509,
+      333
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 168,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 31.5,
+     "template_head_line_y": 38.4,
+     "head_line_drift_cm": 4.5,
+     "figure_top_over_template_line_cm": 9.5
+    },
+    "leisure": {
+     "cell": [
+      516,
+      0,
+      766,
+      333
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 199,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 31.5,
+     "template_head_line_y": 38.4,
+     "head_line_drift_cm": 4.5,
+     "figure_top_over_template_line_cm": 9.5
+    },
+    "rest": {
+     "cell": [
+      773,
+      0,
+      1023,
+      333
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 162,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 31.5,
+     "template_head_line_y": 38.4,
+     "head_line_drift_cm": 4.5,
+     "figure_top_over_template_line_cm": 6.2
+    },
+    "rest-b": {
+     "cell": [
+      1031,
+      0,
+      1280,
+      333
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 168,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 31.5,
+     "template_head_line_y": 38.4,
+     "head_line_drift_cm": 4.5,
+     "figure_top_over_template_line_cm": 9.5
+    },
+    "serious": {
+     "cell": [
+      0,
+      341,
+      252,
+      668
+     ],
+     "edges_px": {
+      "top": 1,
+      "bottom": 141,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 29.5,
+     "template_head_line_y": 32.4,
+     "head_line_drift_cm": 1.9,
+     "figure_top_over_template_line_cm": 21.4
+    },
+    "hurt": {
+     "cell": [
+      259,
+      341,
+      509,
+      668
+     ],
+     "edges_px": {
+      "top": 23,
+      "bottom": 156,
+      "left": 0,
+      "right": 4
+     },
+     "pass": false,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 29.5,
+     "template_head_line_y": 32.4,
+     "head_line_drift_cm": 1.9,
+     "figure_top_over_template_line_cm": 21.4
+    },
+    "celebrate": {
+     "cell": [
+      516,
+      341,
+      766,
+      668
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 172,
+      "left": 5,
+      "right": 0
+     },
+     "pass": false,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 29.5,
+     "template_head_line_y": 32.4,
+     "head_line_drift_cm": 1.9,
+     "figure_top_over_template_line_cm": 4.9
+    },
+    "work": {
+     "cell": [
+      773,
+      341,
+      1023,
+      668
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 185,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 29.5,
+     "template_head_line_y": 32.4,
+     "head_line_drift_cm": 1.9,
+     "figure_top_over_template_line_cm": 4.2
+    },
+    "work-b": {
+     "cell": [
+      1031,
+      341,
+      1280,
+      668
+     ],
+     "edges_px": {
+      "top": 15,
+      "bottom": 166,
+      "left": 0,
+      "right": 0
+     },
+     "pass": false,
+     "feet_gap_px": 0,
+     "drawn_head_line_y": 29.5,
+     "template_head_line_y": 32.4,
+     "head_line_drift_cm": 1.9,
+     "figure_top_over_template_line_cm": 21.4
+    },
+    "walk": {
+     "cell": [
+      0,
+      676,
+      252,
+      1008
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 35
+     },
+     "pass": false,
+     "feet_gap_px": 14,
+     "drawn_head_line_y": 28.5,
+     "template_head_line_y": 37.4,
+     "head_line_drift_cm": 5.8,
+     "figure_top_over_template_line_cm": 16.1
+    },
+    "walk-b": {
+     "cell": [
+      259,
+      676,
+      509,
+      1008
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 14,
+     "drawn_head_line_y": 28.5,
+     "template_head_line_y": 37.4,
+     "head_line_drift_cm": 5.8,
+     "figure_top_over_template_line_cm": 16.1
+    },
+    "windup": {
+     "cell": [
+      516,
+      676,
+      766,
+      1008
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+     },
+     "pass": true,
+     "feet_gap_px": 14,
+     "drawn_head_line_y": 28.5,
+     "template_head_line_y": 37.4,
+     "head_line_drift_cm": 5.8,
+     "figure_top_over_template_line_cm": 20.7
+    },
+    "attack": {
+     "cell": [
+      773,
+      676,
+      1280,
+      1008
+     ],
+     "edges_px": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 46
+     },
+     "pass": false,
+     "feet_gap_px": 15,
+     "drawn_head_line_y": 28.5,
+     "template_head_line_y": 37.4,
+     "head_line_drift_cm": 5.8,
+     "figure_top_over_template_line_cm": 7.5
+    }
+   },
+   "frames_pass": 9,
+   "canvas_report": [],
+   "head_line_drift_cm": {
+    "mean": 3.9,
+    "max_abs": 5.8,
+    "cells_with_line": 14
+   },
+   "idle_top_over_line_cm": 9.5,
+   "head_line_vs_template": {
+    "idle": {
+     "drawn_y": 31.5,
+     "template_y_x2": 39.0,
+     "drift_vs_template_px": 7.5,
+     "drift_vs_template_cm": 5.0,
+     "line_vs_own_cell_formula_cm": 4.5
+    },
+    "idle-b": {
+     "drawn_y": 31.5,
+     "template_y_x2": 39.0,
+     "drift_vs_template_px": 7.5,
+     "drift_vs_template_cm": 5.0,
+     "line_vs_own_cell_formula_cm": 4.5
+    },
+    "leisure": {
+     "drawn_y": 31.5,
+     "template_y_x2": 39.0,
+     "drift_vs_template_px": 7.5,
+     "drift_vs_template_cm": 5.0,
+     "line_vs_own_cell_formula_cm": 4.5
+    },
+    "rest": {
+     "drawn_y": 31.5,
+     "template_y_x2": 39.0,
+     "drift_vs_template_px": 7.5,
+     "drift_vs_template_cm": 5.0,
+     "line_vs_own_cell_formula_cm": 4.5
+    },
+    "rest-b": {
+     "drawn_y": 31.5,
+     "template_y_x2": 39.0,
+     "drift_vs_template_px": 7.5,
+     "drift_vs_template_cm": 5.0,
+     "line_vs_own_cell_formula_cm": 4.5
+    },
+    "serious": {
+     "drawn_y": 370.5,
+     "template_y_x2": 377.0,
+     "drift_vs_template_px": 6.5,
+     "drift_vs_template_cm": 4.3,
+     "line_vs_own_cell_formula_cm": 5.5
+    },
+    "hurt": {
+     "drawn_y": 370.5,
+     "template_y_x2": 377.0,
+     "drift_vs_template_px": 6.5,
+     "drift_vs_template_cm": 4.3,
+     "line_vs_own_cell_formula_cm": 5.5
+    },
+    "celebrate": {
+     "drawn_y": 370.5,
+     "template_y_x2": 377.0,
+     "drift_vs_template_px": 6.5,
+     "drift_vs_template_cm": 4.3,
+     "line_vs_own_cell_formula_cm": 5.5
+    },
+    "work": {
+     "drawn_y": 370.5,
+     "template_y_x2": 377.0,
+     "drift_vs_template_px": 6.5,
+     "drift_vs_template_cm": 4.3,
+     "line_vs_own_cell_formula_cm": 5.5
+    },
+    "work-b": {
+     "drawn_y": 370.5,
+     "template_y_x2": 377.0,
+     "drift_vs_template_px": 6.5,
+     "drift_vs_template_cm": 4.3,
+     "line_vs_own_cell_formula_cm": 5.5
+    },
+    "walk": {
+     "drawn_y": 704.5,
+     "template_y_x2": 715.0,
+     "drift_vs_template_px": 10.5,
+     "drift_vs_template_cm": 7.0,
+     "line_vs_own_cell_formula_cm": 6.5
+    },
+    "walk-b": {
+     "drawn_y": 704.5,
+     "template_y_x2": 715.0,
+     "drift_vs_template_px": 10.5,
+     "drift_vs_template_cm": 7.0,
+     "line_vs_own_cell_formula_cm": 6.5
+    },
+    "windup": {
+     "drawn_y": 704.5,
+     "template_y_x2": 715.0,
+     "drift_vs_template_px": 10.5,
+     "drift_vs_template_cm": 7.0,
+     "line_vs_own_cell_formula_cm": 6.5
+    },
+    "attack": {
+     "drawn_y": 704.5,
+     "template_y_x2": null,
+     "drift_vs_template_px": null,
+     "drift_vs_template_cm": null,
+     "line_vs_own_cell_formula_cm": 6.5
+    }
+   }
+  },
+  "scale": {
+   "height_cm": 194,
+   "template_line_px": 59.2,
+   "skull_top_read_px": 125,
+   "idle_stand_px": 56.3,
+   "kept": false,
+   "read_vs_line_cm": -28.9,
+   "why": "over 12 cm off its own coarse read",
+   "ground_px": 502,
+   "scale": 0.9977,
+   "usd": 0.002207
+  },
+  "display_files": {
+   "hedran-sep3-splash.webp": {
+    "mode": "RGBA",
+    "size": [
+     695,
+     1010
+    ],
+    "lossless": null,
+    "transparent_pct": 49.8,
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 32
+    }
+   },
+   "hedran-sep3-faces.webp": {
+    "mode": "RGBA",
+    "size": [
+     1048,
+     256
+    ],
+    "lossless": null,
+    "transparent_pct": 57.0,
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "hedran-sep3-strip.webp": {
+    "mode": "RGBA",
+    "size": [
+     4437,
+     383
+    ],
+    "lossless": null,
+    "transparent_pct": 60.5,
+    "edges_px": {
+     "top": 0,
+     "bottom": 0,
+     "left": 0,
+     "right": 0
+    }
+   },
+   "raw/hedran-sep3-raw.webp": {
+    "mode": "RGBA",
+    "size": [
+     1024,
+     1024
+    ],
+    "lossless": null,
+    "transparent_pct": 47.9,
+    "edges_px": {
+     "top": 14,
+     "bottom": 604,
+     "left": 0,
+     "right": 18
+    }
+   },
+   "raw/hedran-sep3-sheet.webp": {
+    "mode": "RGBA",
+    "size": [
+     1280,
+     1008
+    ],
+    "lossless": null,
+    "transparent_pct": 50.6,
+    "edges_px": {
+     "top": 58,
+     "bottom": 44,
+     "left": 32,
+     "right": 164
+    }
+   }
+  }
+ }
+}

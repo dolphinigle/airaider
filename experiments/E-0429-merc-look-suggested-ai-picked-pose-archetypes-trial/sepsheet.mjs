@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spritePrompt } from '../E-0206-sprite-art-style-test-animatable-sprites-walk-frames-work-on/prompt-final.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
-const MODEL = 'gpt-image-2.5-sunburst', Q = 'medium', STOP = 0.95;
+const MODEL = 'gpt-image-2.5-sunburst', Q = 'medium', STOP = 1.95;
 const KEY = fs.readFileSync(path.join(here, '../../.env'), 'utf8').match(/^OPENAI_API_KEY=(.*)$/m)[1].trim().replace(/^"|"$/g, '');
 const costFile = path.join(here, 'cost.json');
 const log = () => JSON.parse(fs.readFileSync(costFile, 'utf8'));
@@ -18,24 +18,43 @@ const V = process.env.VARIANT || 'sep'; // sep2: the round-2 template (full-leng
 const SWAPS = [
   ['keeping its cyan boxes exactly where they are, the inside of every box transparent', 'keeping its thin cyan separator lines exactly where they are, every cell between them transparent; there is no outline around the image and no box around any cell'],
   [/Layout: the image \(1280 by 1024 pixels\) is divided into boxes that fill it edge to edge, each outlined with a thin solid cyan \(#00FFFF\) line, transparent inside, separated by thin empty gaps, in 3 rows/,
-   'Layout: the image (1280 by 1024 pixels) is divided into cells (called boxes below) by thin solid cyan (#00FFFF) separator lines that run only between neighbouring cells: no line along the outer edge of the image and no box drawn around any cell; the cells are transparent, in 3 rows'],
+   'Layout: the image (1280 by 1024 pixels) is divided into cells by thin solid cyan (#00FFFF) separator lines that run only between neighbouring cells: no line along the outer edge of the image and no box drawn around any cell; the cells are transparent, in 3 rows'],
   ['nothing touches or crosses a box line', 'nothing touches or crosses a separator line or the image edge'],
   ["this character's splash art (the large panel) and four face portraits (the column on the right)", "this character's splash art (left of the cyan line) and four face portraits (the column on the right)"],
 ];
 if (V === 'sep2') SWAPS.push(
   ['the standing height about 75% of the box height', 'the standing figure as tall as the stand-in, from the yellow line just under the top of its cell down to the ground line'],
   ["this character's splash art (left of the cyan line) and four face portraits (the column on the right)", "this character's splash art (left of the vertical cyan line) and four face portraits (the column on the right)"]);
+// sep3 (D-1210; the designer accepted the template, D-1103 point 854): the sheet 1280x1008 on templates/t-<cm>-sep3.png, the round-2
+// splash+faces (raw/sep/<merc>-sep2.png) as the look reference. Its numbers come from the template json (half size x 2): rows of 332 px
+// with 6 px separators between them (332 + 6 + 332 + 6 + 332 = 1008), narrow cells about 251 px wide, one cell = a 220 cm box (E-0211).
+// The four lines about the layout (the reference, the layout, the scale, the background) are rewritten whole; the rest is prompt-final's.
+const SEP3 = (sp, T) => {
+  const rows = [...new Set(T.horizontal.map(h => h.at))].sort((a, b) => a - b), cellH = rows[0] * 2;  // the half-size first row line x 2 = 332
+  return {
+    0: `The first input image is the empty sprite sheet at half size: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are and every cell between them transparent; there is no outline around the image and no outline around any cell. Every cell holds a plain stand-in person in a plain stock posture (standing, walking, sitting, kneeling, crouching or lunging), and each narrow cell has a thin yellow dashed line: both are only a size guide for this character, ${sp.height_cm} cm tall, in a cell that stands for 2.2 m from its top edge to its bottom edge. In each cell, replace the stand-in with the character in the pose written for that cell below (the written pose decides the posture; the stand-in only shows the scale): WHEN STANDING the character has the SAME HEIGHT as the stand-in, the top of the head (the hair included, not counting horns or ears) on the yellow line, the soles of the feet on the cell's bottom edge, and the SAME HEAD SIZE as the stand-in's head; crouching, kneeling and sitting poses use the same scale and the same head size, so they are lower, and they too rest on the cell's bottom edge; the wide attack cell has no yellow line and uses the same scale as the narrow cells. No stand-in remains anywhere in the finished sheet; the yellow lines may stay. The second input image is this character's splash art (left of its vertical cyan line) and four face portraits (the column on its right): draw the sprites as exactly this character, with the same face, hair, fur or skin, build, outfit, colors and gear.`,
+    3: `Layout: the image (1280 by 1008 pixels) is divided into cells by thin solid cyan (#00FFFF) separator lines that run only between neighbouring cells, each from one edge of the image to the other or to the separator it meets; there is no line along the outer edge of the image and no outline around any cell. 3 rows of exactly equal height (${cellH} pixels each), with a separator ${(1008 - 3 * cellH) / 2} pixels thick between rows (${cellH} + ${(1008 - 3 * cellH) / 2} + ${cellH} + ${(1008 - 3 * cellH) / 2} + ${cellH} = 1008). Top row: five narrow cells. Middle row: five narrow cells. Bottom row: three narrow cells, then one wide cell as wide as two narrow ones.`,
+    8: 'All sprites face right, toward the enemy side, unless the pose says otherwise, and share one scale: every figure rests on the bottom edge of its cell, and a standing figure is exactly as tall as the stand-in, its head top on the yellow line. Every cell is self-contained: the whole body, head to feet, and everything in the pose fit inside that one cell; nothing touches or crosses a separator line or the image edge; for example, a long weapon held at rest is angled up to fit, and a long spell or weapon effect is drawn short, a burst just leaving the hand or weapon.',
+    13: 'Background: transparent in every cell; the image holds only the cyan separator lines, the figures, their tools and small effects, and the yellow head lines where they stay.',
+  };
+};
+const want = { 0: 'The first input image is the empty sprite sheet', 3: 'Layout: the image (1280 by 1024 pixels)', 8: 'All sprites face right', 13: 'Background: transparent inside every box' };
 for (const tag of process.argv.slice(2)) {
   const out = path.join(here, 'raw', 'art', `${tag}-${V}-sheet.png`); if (fs.existsSync(out)) continue;
   if (total() + 0.04 > STOP) { console.error('BUDGET stop'); process.exit(2); }
   const L = JSON.parse(fs.readFileSync(path.join(here, 'looks', tag + '.json'), 'utf8')), sp = L.spec_drawn ?? L.spec;
   let p = spritePrompt(sp, { template: true, standin: true });
-  for (const [a, b] of SWAPS) { const q = p.replace(a, b); if (q === p) { console.error('swap did not apply:', String(a).slice(0, 60)); process.exit(1); } p = q; }
+  if (V === 'sep3') {
+    const T = JSON.parse(fs.readFileSync(path.join(here, 'templates', `t-${sp.height_cm}-sep3.json`), 'utf8')), lines = p.split('\n'), NEW = SEP3(sp, T);
+    for (const [i, start] of Object.entries(want)) { if (!lines[i].startsWith(start)) { console.error('line', i, 'is not', start); process.exit(1); } lines[i] = NEW[i]; }
+    p = lines.join('\n').replace(/\bboxes\b/g, 'cells').replace(/\bbox\b/g, 'cell');  // one word for the parts, so nothing reads as an outlined box
+  } else for (const [a, b] of SWAPS) { const q = p.replace(a, b); if (q === p) { console.error('swap did not apply:', String(a).slice(0, 60)); process.exit(1); } p = q; }
+  if (process.env.RENDER_ONLY) { fs.mkdirSync(path.join(here, 'raw', 'art'), { recursive: true }); fs.writeFileSync(out.replace('.png', '-prompt.txt'), p); console.log('rendered', out.replace('.png', '-prompt.txt')); continue; }
   fs.writeFileSync(out.replace('.png', '-prompt.txt'), p);
   const fd = new FormData();
-  for (const [k, v] of Object.entries({ model: MODEL, prompt: p, size: '1280x1024', quality: Q, background: 'transparent', output_format: 'png' })) fd.append(k, v);
+  for (const [k, v] of Object.entries({ model: MODEL, prompt: p, size: V === 'sep3' ? '1280x1008' : '1280x1024', quality: Q, background: 'transparent', output_format: 'png' })) fd.append(k, v);
   fd.append('image[]', new Blob([fs.readFileSync(path.join(here, 'templates', `t-${sp.height_cm}-${V}.png`))], { type: 'image/png' }), 'template.png');
-  fd.append('image[]', new Blob([fs.readFileSync(path.join(here, 'raw', 'sep', `${tag}-${V}.png`))], { type: 'image/png' }), 'splash.png');
+  fd.append('image[]', new Blob([fs.readFileSync(path.join(here, 'raw', 'sep', `${tag}-${V === 'sep3' ? 'sep2' : V}.png`))], { type: 'image/png' }), 'splash.png');
   const t0 = Date.now();
   const r = await fetch('https://api.openai.com/v1/images/edits', { method: 'POST', headers: { Authorization: 'Bearer ' + KEY }, body: fd });
   const j = await r.json(); if (!r.ok) { console.log('FAILED', tag, JSON.stringify(j).slice(0, 300)); continue; }

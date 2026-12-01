@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { splashFacesPrompt, DEFAULT_FACES } from '../E-0206-sprite-art-style-test-animatable-sprites-walk-frames-work-on/prompt-final.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
-const MODEL = 'gpt-image-2.5-sunburst', Q = 'medium', STOP = 0.95;
+const MODEL = 'gpt-image-2.5-sunburst', Q = 'medium', STOP = 1.95;
 const KEY = fs.readFileSync(path.join(here, '../../.env'), 'utf8').match(/^OPENAI_API_KEY=(.*)$/m)[1].trim().replace(/^"|"$/g, '');
 const dir = path.join(here, 'raw', 'sep'); fs.mkdirSync(dir, { recursive: true });
 const costFile = path.join(here, 'cost.json');

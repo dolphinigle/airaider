@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { splashFacesPrompt, spritePrompt } from '../E-0206-sprite-art-style-test-animatable-sprites-walk-frames-work-on/prompt-final.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const E13 = path.join(here, '../E-0213-unit-art-full-set-poses-for-all-540-e-0208-rows-variety-pass');
-const MODEL = 'gpt-image-2.5-sunburst', Q = 'medium', STOP = 0.95;
+const MODEL = 'gpt-image-2.5-sunburst', Q = 'medium', STOP = 1.95;
 const KEY = fs.readFileSync(path.join(here, '../../.env'), 'utf8').match(/^OPENAI_API_KEY=(.*)$/m)[1].trim().replace(/^"|"$/g, '');
 const dir = path.join(here, 'raw', 'art'); fs.mkdirSync(dir, { recursive: true });
 const costFile = path.join(here, 'cost.json');

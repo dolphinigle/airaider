@@ -123,10 +123,11 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
 <section class="band"><div class="wrap top">
   <div>
     <h1>Luna makes every look its own and builds most poses on the dealt ideas</h1>
-    <p class="lede">Six mercs from your games and one regenerate, run end to end: the engine's deal, one Luna call, then the splash, the sheet and the height read. The trial cost $0.81 in all, including a redraw after the first splashes and faces came out clipped, and the separator test that fixed it. Per merc it comes to about $0.07 and two minutes.</p>
+    <p class="lede">Six mercs from your games and one regenerate, run end to end: the engine's deal, one Luna call, then the splash, the sheet and the height read. The trial cost $0.93 in all, including a redraw after the first splashes and faces came out clipped, the separator test that fixed it, and a round on the new template. Per merc it comes to about $0.07 and two minutes.</p>
     <div class="ask">
       <b>For you to decide</b>
       <ol>
+        <li><b>Lines between the faces: drop them again?</b> With gaps between the faces, 8 of 8 had the whole head inside; with lines between them, 0 of 8 did, as each face grew to fill its part. My pick: keep the one line beside the faces and gaps between them. For the sheets, one redraw each on the new template ($0.07) tells whether the attacks off the edge and the moved rows are chance.</li>
         <li><b>Does an archetype edit rewrite the bio too?</b> In the regenerate, Nozomi became a "Sunny foodie", but her AI-written bio still says "still keeping score of every slight", so her new look kept "a private ledger of every slight". My pick: an archetype edit rewrites the bio the AI wrote, and lore the player typed stays.</li>
         <li><b>Look family and clothes are always Luna's own (0 of 6 taken as dealt).</b> It reads the four suggestions and writes something new from the merc's background and personality, for example the whaler's astrolabe or the armorsmith's pay ledger. My pick: keep it, since the suggestions are doing their job as inspiration.</li>
       </ol>
@@ -138,6 +139,45 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
     <div class="key"><span><span class="sw" style="background:var(--read)"></span>built on a dealt idea</span><span><span class="sw" style="background:var(--line)"></span>Luna's own</span></div>
     <p class="mut" style="font-size:13px;margin-top:8px">When it used a dealt idea, it spread its choices across the options: idea 1 23 times, idea 2 27 times, idea 3 25 times. Its own leisure pose in 5 of 6 mercs. Wind-up, attack, hurt, victory, rest and the four faces were always built on a dealt idea.</p>
   </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>On the new template: lines between the faces made every face touch one, and the sheets did worse than the separator test</h2>
+  <p>Firoz and Hedran again. The splash and faces are one image drawn from text, with one line beside the faces and three between them. The sheets are drawn on the new template you checked. Each is compared with the separator test below, where the faces had gaps and no lines between them. Every number is measured on the copies shown here.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Check</th><th>Separator test (gaps between faces, first separator template)</th><th>New template (lines between faces)</th></tr></thead><tbody>
+    <tr><td data-l="Check"><b>Splashes clear of every edge</b></td><td data-l="Separator test">2 of 2</td><td data-l="New template">1 of 2: Hedran's touches the line beside him for 32 px</td></tr>
+    <tr><td data-l="Check"><b>Faces with the whole head inside</b></td><td data-l="Separator test">8 of 8</td><td data-l="New template">0 of 8: every face runs into the line beside the faces, and 6 also into the line above</td></tr>
+    <tr><td data-l="Check"><b>Sprite frames clear of their edges</b></td><td data-l="Separator test">28 of 28</td><td data-l="New template">21 of 28: both attacks run off the image's right edge; Firoz's walk and Hedran's walk, hurt, work and victory frames touch their edges</td></tr>
+    <tr><td data-l="Check"><b>Rows as drawn (template: three of 332 px)</b></td><td data-l="Separator test">not measured</td><td data-l="New template">Firoz 345 / 342 / 306 px: the model moved the lines. Hedran 333 / 327 / 332 px</td></tr>
+    <tr><td data-l="Check"><b>Feet on the cell bottom</b></td><td data-l="Separator test">not measured</td><td data-l="New template">Firoz 0 px, except 1 to 6 px in three frames. Hedran rows 1 and 2 at 0 px, row 3 floating 14 to 15 px</td></tr>
+    <tr><td data-l="Check"><b>Head line the model redraws, off the template's</b></td><td data-l="Separator test">0.7 and 1.9 cm</td><td data-l="New template">Firoz up to 5.6 cm, Hedran up to 7.0 cm</td></tr>
+    <tr><td data-l="Check"><b>Idle head over the line</b></td><td data-l="Separator test">7.4 and 7.6 cm</td><td data-l="New template">9.8 and 9.5 cm (hair and horns)</td></tr>
+    <tr><td data-l="Check"><b>Height read (Luna, checked)</b></td><td data-l="Separator test">Hedran's missed, line used</td><td data-l="New template">Firoz's kept (scale 0.95); Hedran's missed by 29 cm again, line used</td></tr>
+    <tr><td data-l="Check"><b>Cost a merc (splash, faces, sheet, read)</b></td><td data-l="Separator test">about $0.056</td><td data-l="New template">about $0.057</td></tr>
+  </tbody></table></div>
+  <ul class="tight" style="margin-top:12px">
+    <li><b>The 1280 x 1008 sheet size works:</b> the image API took it.</li>
+    <li><b>The lines are as asked:</b> separators only, edge to edge, no border. Code and Haiku agree on both images.</li>
+    <li><b>Haiku missed the faces touching their lines.</b> The code check caught it, which is why every image gets both.</li>
+    <li><b>Two mercs is a small run.</b> The same faults on both point to the layout rather than chance; one redraw each would tell.</li>
+  </ul>
+  <article class="merc"><p class="mname">Firoz</p><p class="mut" style="margin:0 0 10px">Splash clear. Every face touches the line beside it. The attack beam runs off the right edge.</p>
+    <div class="rawgrid">
+      <figure><div class="ck0"><img src="e0429/raw/firoz-sep3-raw.webp" alt="Firoz: splash and faces as drawn, with lines between the faces" loading="lazy"></div><figcaption>As drawn: one image, a line beside the faces and three between them</figcaption></figure>
+      <figure><div class="ck0"><img src="e0429/raw/firoz-sep3-sheet.webp" alt="Firoz: sprite sheet as drawn on the new template" loading="lazy"></div><figcaption>Sheet as drawn on the new template (1280 x 1008)</figcaption></figure>
+    </div>
+    <div class="mgrid" style="margin-top:12px"><div><div class="splash"><img src="e0429/firoz-sep3-splash.webp" alt="Firoz: cut splash" loading="lazy"></div></div>
+    <div><div class="faces" style="margin-top:0"><img src="e0429/firoz-sep3-faces.webp" alt="Firoz: cut faces" loading="lazy"></div></div></div>
+    <div class="plate strip"><img src="e0429/firoz-sep3-strip.webp" alt="Firoz: cut sprite frames" loading="lazy"></div></article>
+  <article class="merc"><p class="mname">Hedran</p><p class="mut" style="margin:0 0 10px">Splash touches the line beside it, faces touch their lines, the attack blast runs off the right edge and the bottom row floats.</p>
+    <div class="rawgrid">
+      <figure><div class="ck0"><img src="e0429/raw/hedran-sep3-raw.webp" alt="Hedran: splash and faces as drawn, with lines between the faces" loading="lazy"></div><figcaption>As drawn: one image, a line beside the faces and three between them</figcaption></figure>
+      <figure><div class="ck0"><img src="e0429/raw/hedran-sep3-sheet.webp" alt="Hedran: sprite sheet as drawn on the new template" loading="lazy"></div><figcaption>Sheet as drawn on the new template (1280 x 1008)</figcaption></figure>
+    </div>
+    <div class="mgrid" style="margin-top:12px"><div><div class="splash"><img src="e0429/hedran-sep3-splash.webp" alt="Hedran: cut splash" loading="lazy"></div></div>
+    <div><div class="faces" style="margin-top:0"><img src="e0429/hedran-sep3-faces.webp" alt="Hedran: cut faces" loading="lazy"></div></div></div>
+    <div class="plate strip"><img src="e0429/hedran-sep3-strip.webp" alt="Hedran: cut sprite frames" loading="lazy"></div></article>
+  <p class="mut" style="font-size:14px;margin-top:12px">My choices, not from a rule: a figure touches an edge when more than 3 px of it lie on the crop's outer 2 px; a drawn line is matched to the template's within 40 px; the display crops (splash plus 8 px, faces on 256 px squares, strip at 0.75 of the read scale). Spend so far $0.93 of $2.</p>
 </div></section>
 
 <section class="band alt"><div class="wrap">
@@ -157,6 +197,11 @@ details.poses summary{cursor:pointer;font-weight:600;min-height:32px}
     <li><b>My choices, not from a rule:</b> separators 3 px wide (the original is 2 px) and the canvas 640 x 504, so the rows divide exactly. That makes the sheet 1280 x 1008, a size not yet tried with the image API.</li>
   </ul>
   <div class="rawgrid"><figure><div class="ck0"><img src="e0429/raw/template-sep3-177.webp" alt="177 cm (Firoz)" loading="lazy"></div><figcaption>177 cm (Firoz)</figcaption></figure><figure><div class="ck0"><img src="e0429/raw/template-sep3-194.webp" alt="194 cm (Hedran)" loading="lazy"></div><figcaption>194 cm (Hedran)</figcaption></figure></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Separator test: one line between parts, nothing around them, and every cut is clean</h2>
+  <p>Your idea, tried on Firoz and Hedran. The splash and faces are one image again, and the only line is a thin cyan separator between the splash and the faces. The faces are stacked with gaps and no boxes. The sprite template keeps its lines between frames but loses the border around the outside.</p>
   <div class="scroll"><table class="stack"><thead><tr><th>Check</th><th>Lines around everything (first draw)</th><th>Separator only</th></tr></thead><tbody>
     <tr><td data-l="Check"><b>Splashes clear of every edge</b></td><td data-l="Before">0 of 7</td><td data-l="Separator">2 of 2</td></tr>
     <tr><td data-l="Check"><b>Faces with the whole head inside</b></td><td data-l="Before">2 of 28</td><td data-l="Separator">8 of 8</td></tr>
