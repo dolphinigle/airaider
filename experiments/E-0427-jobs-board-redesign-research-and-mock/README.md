@@ -5,7 +5,7 @@ date: 2026-12-01
 status: done              # planned | running | done | abandoned
 type: research            # sim | playtest | lab | judge | research
 question: How should the jobs board, now the main way to move workers (D-1103 point 803), make assigning about 30 mercs and thralls to about 30 buildings in the hold satisfying, not a spreadsheet?
-verdict: v4 (D-1103 point 819) keeps the grouping by function and the game's own art, shows five things a building with the detail on the one picked, and lists the company on the right; awaiting the designer. v3 (point 818, six dense districts) was overwhelming. v1's verdict, since overruled on the layout - Its own one-screen board laid out as the hold's twin (the same floors and places), every slot visible; picking up a face lights every slot with the level it would work at, a star on the best and a ghost of the gauge's change; a quick juicy drop; a loud bench of idle units with one Fill bench button that never moves anyone placed; the board opens on what changed. No priority grids, presets or sliders. Awaiting the designer.
+verdict: v5 (D-1103 point 820; one artifact, tabs) adds the whole picture, the tier numeral, reordering, every building on one screen (38 at eight across) and the level caps (amber at rest, numbers on the one picked). v4 (D-1103 point 819) keeps the grouping by function and the game's own art, shows five things a building with the detail on the one picked, and lists the company on the right; awaiting the designer. v3 (point 818, six dense districts) was overwhelming. v1's verdict, since overruled on the layout - Its own one-screen board laid out as the hold's twin (the same floors and places), every slot visible; picking up a face lights every slot with the level it would work at, a star on the best and a ghost of the gauge's change; a quick juicy drop; a loud bench of idle units with one Fill bench button that never moves anyone placed; the board opens on what changed. No priority grids, presets or sliders. Awaiting the designer.
 decisions: []
 commit: 6d08baa26         # main at the start; nothing in the game changed
 ---
@@ -71,6 +71,25 @@ Checks: in code, nothing clipped, spilling or off the screen in the rest, held, 
 
 Claude's drafts in it, for the designer: the right list replacing the bottom tray on this screen only or on every screen (D-0700 put the tray at the bottom); what a building shows at rest (the goods pictures are the next to go if it is still too much); the group names.
 
+## v5: tabs, every building, the caps (D-1103 point 820)
+
+The designer, verbatim, on v4: "(1) instead of spamming artifact just make tabs. (2) ok i think it looks fine. player eyes likely going to be locked into the left side (goods) i think. the IMAGE should be adjusted so most fits i think. needs the TIER too on each, eg kitchen [II]. the notices like "squad away" are kinda useless. make sure player can move / change the ordering too. can you try with ALL buildings, how does it fit?" and "i think some info are missing, e.g., the skill level caps, the level caps for the units, etc pls figure out which are deserve dto be placed where".
+
+v5 (`page/v5/index.html`, art by `page/v5/assets.py`) is published to v4's artifact, now named Jobs Board, https://claude.ai/artifact/MX6XdHhJUx2897piZhUWPY, on two tabs; later rounds go there as tabs.
+
+- **The tile:** name with the tier as a numeral ("Kitchen II"); the whole picture, square and uncropped, with the Job's skill icon pinned on it; one number and its label; the goods as pictures; the faces. No notices: an unmet need is a red tile and number, the quest squad is greyed.
+- **Reordering:** a building dragged onto another of its group takes its place. A face dragged onto a building is placed (click still works).
+- **Every building (tab "Everything built"):** the 38 buildings with a Job fit one 1920 x 1080 view at eight across in five rows (Gathering + Thralls; Crafting; Crafting's last three + Company; Needs; Prestige). A tile goes from 203 x 220 to 177 x 169, its picture from 104px to 76px, a face from 54px to 48px. The nine buildings with no Job are not on the board.
+- **32 units do not fit as rows** (56px each, about 1,800px against the panel's 1,000). Draft: the idle stay full rows; the working and the away fold into faces with their level; a click on a face opens its card.
+- **Where the caps live** (the star's cap on a skill: 4 levels a star plus 1, D-0298; Morale's cap on the unit's level; skill XP faster far under the cap, D-1158):
+  - at rest, the exception only, in amber: a unit's row shows "Lv 5 of 7" and turns amber at Morale's cap; a skill on a row and a worker's level badge on a building turn amber at that skill's cap;
+  - a picked unit: every skill with its star, level of cap, the bar to the next level and the weeks on the job, then where the unit fits, best first, with the work added;
+  - a picked building: each candidate's level of cap in the Job's skill and weeks to the next level beside the work added.
+
+Checks: in code on both tabs (rest, a held unit, eight buildings picked, Fill the idle): nothing clipped, spilling, overlapping or off the screen, every image loaded, both drags work, 400px holds; one Haiku read of five crops (`page/v5/read.py`, $0.006): nothing cut off, "mostly calm" and "dense but organized", the working faces grid the most crowded spot of the list.
+
+Claude's drafts in it, for the designer: the working folding into faces late in the game (against two pages of rows); reordering only inside a group; amber with no number for "at its cap" at rest.
+
 ## Next
 
-The designer's read of v4.
+The designer's read of v5.

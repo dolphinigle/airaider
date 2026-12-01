@@ -1,0 +1,559 @@
+<title>Jobs Board</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Source+Sans+3:wght@400;600;700&family=Spectral+SC:wght@600;700&display=swap">
+<style>
+/* LAYOUT one 1920x1080 game screen on tabs (mid game / everything built): buildings on the left in plain rows by function, the company on the right.
+   A building at rest shows its whole picture, name and tier, one number, its goods and its faces. The full detail, caps included, appears for the ONE thing picked.
+   One parchment surface and ink; colour only for state: red needs action, green fits, gold is held, amber is "at its cap". */
+:root{
+  --pg:#ece6d8; --pg-panel:#f8f5ee; --pg-ink:#23201b; --pg-mut:#5f584d; --pg-rule:#cfc6b4;
+  --bg:#efe9dc; --panel:#fbfaf7; --card:#f4efe4; --sunk:#e4ddd0; --edge:#8c8170; --hair:#d8d2c6; --ink:#23201b; --muted:#4f493f;
+  --dark:#2a221a; --dark2:#3a2f24; --dink:#f6eedc; --dmut:#cdbb92; --dtrack:#4a3f33;
+  --ok:#2f7a4f; --oksoft:#e1f0e6; --warn:#a64f15; --capbg:#c96a12; --bad:#a3332b; --badsoft:#f6dcd8; --focus:#e8c25a; --thralls:#6e2f63;
+  --display:"Spectral SC",Georgia,serif; --body:"Source Sans 3",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--pg:#17140f;--pg-panel:#211c16;--pg-ink:#efe6d6;--pg-mut:#b0a28c;--pg-rule:#3d342a;color-scheme:dark}}
+:root[data-theme="dark"]{--pg:#17140f;--pg-panel:#211c16;--pg-ink:#efe6d6;--pg-mut:#b0a28c;--pg-rule:#3d342a;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--pg);color:var(--pg-ink);font:17px/1.55 var(--body);margin:0;overflow-x:clip}
+.band{padding-block:clamp(16px,2.2vw,30px);padding-left:max(16px,2.2vw,env(safe-area-inset-left,0px));padding-right:max(16px,2.2vw,env(safe-area-inset-right,0px))}
+.wrap{max-width:1920px;margin:0 auto}
+.text{max-width:1180px;margin:0 auto}
+h1,h2{font-family:var(--display);line-height:1.1;margin:0 0 10px;text-wrap:balance;letter-spacing:.01em}
+h1{font-size:clamp(26px,3vw,38px)} h2{font-size:clamp(20px,2.2vw,26px)}
+p{margin:0 0 12px;max-width:74ch}
+.mut{color:var(--pg-mut)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tab{font:700 16px var(--body);color:var(--pg-ink);background:transparent;border:1.5px solid var(--pg-rule);border-radius:9px;padding:8px 16px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--pg-ink);color:var(--pg);border-color:var(--pg-ink)}
+.tab small{font-weight:600;opacity:.8;margin-left:6px}
+.pbtn{font:600 15px var(--body);color:var(--pg-ink);background:var(--pg-panel);border:1px solid var(--pg-rule);border-radius:8px;padding:7px 14px;cursor:pointer}
+.pbtn:hover{border-color:var(--pg-ink)} .pbtn:focus-visible,.tab:focus-visible,.stage button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.fit{overflow:auto;border-radius:10px;background:#120f0c;box-shadow:0 10px 34px rgba(0,0,0,.32)}
+.fit.full{max-height:86vh}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.note{background:var(--pg-panel);border:1px solid var(--pg-rule);border-radius:10px;padding:14px 16px}
+.note h3{font:700 17px var(--display);margin:0 0 6px;letter-spacing:.02em}
+.note ul{margin:0;padding-left:19px} .note li{margin:0 0 5px;font-size:16px}
+ol.q{padding-left:22px;max-width:76ch} ol.q li{margin:0 0 8px}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- the screen: fixed 1920x1080, scaled by --k ---------- */
+.stage{width:1920px;height:1080px;transform-origin:0 0;transform:scale(var(--k,1));background:var(--bg);color:var(--ink);font:16px/1.25 var(--body);display:grid;grid-template-columns:minmax(0,1fr) 416px;grid-template-rows:56px minmax(0,1fr);user-select:none;overflow:hidden}
+.stage.sc-mid{--art:104px;--longf:16px;--seat:54px;--namef:18px;--numf:24px;--good:28px;--skb:36px;--toph:24px;--labf:14px}
+.stage.sc-all{--art:76px;--longf:13.5px;--seat:48px;--namef:15.5px;--numf:20px;--good:25px;--skb:30px;--toph:21px;--labf:13px}
+.stage button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;text-align:inherit}
+.stage img{display:block;max-width:none}
+/* top bar */
+.top{grid-column:1/3;background:var(--dark);color:var(--dink);display:flex;align-items:center;gap:14px;padding:0 16px}
+.top h4{font:700 28px var(--display);margin:0 4px 0 0}
+.top .wk{font:600 16px var(--body);color:var(--dmut)}
+.top .sp{flex:1}
+.chip{display:inline-flex!important;align-items:center;gap:7px;height:36px;padding:0 13px 0 5px!important;border-radius:18px;background:var(--dark2)!important;border:2px solid #e0705f!important;font:700 16px var(--body)!important;color:#ffe3dd!important}
+.chip img{width:28px;height:28px} .chip.plain{padding-left:13px!important}
+.say{font:600 17px var(--body);color:#ffe9a8} .say b{color:#fff}
+.tbtn{height:38px;padding:0 16px!important;border-radius:9px;font:700 16px var(--body)!important}
+.tbtn.fill{background:#3d6b34!important;color:#eaf7e4!important} .tbtn.fill[disabled]{opacity:.4;cursor:default}
+.tbtn.end{background:var(--focus)!important;color:#2a221a!important}
+/* the buildings */
+.board{padding:10px 14px 12px;display:grid;grid-template-rows:repeat(var(--lanes),minmax(0,1fr));gap:8px}
+.lane{display:flex;gap:8px;min-height:0}
+.grp{display:flex;flex-direction:column;gap:4px;min-height:0;flex:var(--n) 1 0}
+.grp>h5{margin:0;font:700 16px var(--display);letter-spacing:.06em;color:var(--muted);display:flex;align-items:baseline;gap:10px;height:21px;flex:none;border-bottom:1.5px solid var(--hair);white-space:nowrap}
+.grp>h5 span{font:600 14px var(--body);letter-spacing:0}
+.tiles{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;flex:1;min-height:0}
+.t{background:var(--panel);border:1.5px solid var(--hair);border-radius:10px;box-shadow:0 1px 3px rgba(35,32,27,.13);display:flex;flex-direction:column;gap:5px;padding:5px 6px 7px;position:relative;cursor:grab;transition:opacity .15s,box-shadow .15s,transform .15s;min-height:0}
+.t-top{display:flex;align-items:center;gap:6px;height:var(--toph);flex:none}
+.t-top b{font:700 var(--namef)/1 var(--display);white-space:nowrap;flex:1} .t-top b.long{font-size:var(--longf);letter-spacing:-.02em}
+.tier{font:700 14px/1 var(--display);background:var(--dark);color:var(--focus);border-radius:5px;padding:3px 5px;min-width:22px;text-align:center;flex:none}
+.t-mid{display:flex;gap:7px;flex:1;min-height:0}
+.art{align-self:center;width:var(--art);height:var(--art);border-radius:7px;background-size:cover;background-position:center;position:relative;flex:none;border:1.5px solid var(--hair)}
+.art img{position:absolute;left:-5px;bottom:-5px;width:var(--skb);height:var(--skb);background:var(--panel);border-radius:50%;border:1.5px solid var(--edge)}
+.info{display:flex;flex-direction:column;gap:2px;flex:1}
+.info b.num{font:700 var(--numf)/1 var(--mono)} .info b.zero{color:#6a6155} .info b.bad{color:var(--bad)}
+.info i{font:600 var(--labf)/1.1 var(--body);font-style:normal;color:var(--muted);white-space:nowrap} .info i.to{color:var(--ok);font:700 15px/1.1 var(--mono)}
+.mk{display:flex;flex-wrap:wrap;gap:1px;margin-top:auto} .mk img{width:var(--good);height:var(--good)} .mk img.out{outline:2px solid var(--bad);outline-offset:-2px;border-radius:6px;background:var(--badsoft)}
+.seats{display:flex;gap:5px;flex:none}
+.seat{width:var(--seat);height:var(--seat);border-radius:9px;border:2px solid var(--edge);background:var(--card);position:relative;flex:none;cursor:pointer}
+.seat img{width:100%;height:100%;object-fit:cover;border-radius:7px}
+.seat.thr{border-color:var(--thralls)}
+.seat.open{border:2px dashed #a79d8c;background:transparent} .seat.open::after{content:"+";position:absolute;inset:0;display:grid;place-items:center;font:600 22px var(--body);color:#a79d8c}
+.seat .lv{position:absolute;left:-4px;bottom:-4px;background:var(--dark);color:var(--dink);font:700 13.5px var(--mono);border-radius:7px;padding:1px 5px;z-index:1}
+.seat .lv.mx{background:var(--capbg);color:#fff}
+.seat.gone img{filter:grayscale(1) brightness(.72)}
+.seat.lit{border:3px solid var(--ok);background:var(--oksoft)} .seat.lit img{opacity:.6}
+.seat.lit .plus{position:absolute;right:-5px;top:-9px;background:var(--ok);color:#fff;font:700 14px var(--mono);border-radius:7px;padding:1px 5px;z-index:1}
+.seat.held{border-color:var(--focus);box-shadow:0 0 0 3px var(--focus)}
+.t.bad{border-color:var(--bad);background:#fdf3f1}
+.t.sel{border-color:var(--ink);box-shadow:0 0 0 4px var(--focus)}
+.t.can{border-color:var(--ok);box-shadow:0 0 0 3px rgba(47,122,79,.35)}
+.t.best{border-color:#9c7410;box-shadow:0 0 0 4px var(--focus)}
+.t.dim{opacity:.3}
+.t.drag{opacity:.35}
+.t.ins{box-shadow:-5px 0 0 0 var(--focus)}
+.pop{animation:pop .5s cubic-bezier(.2,.8,.2,1)} @keyframes pop{30%{transform:scale(1.05)}}
+/* the right panel: the company, or the one thing picked */
+.side{background:var(--panel);border-left:2px solid var(--edge);padding:8px 10px;display:flex;flex-direction:column;gap:3px;overflow:hidden}
+.side>header{display:flex;align-items:center;gap:8px;height:34px;flex:none}
+.side>header b{font:700 22px var(--display);white-space:nowrap} .side>header span{font:600 15px var(--body);color:var(--muted)}
+.side>header .x{margin-left:auto;font:700 15px var(--body)!important;border:1.5px solid var(--edge)!important;border-radius:8px;padding:3px 10px!important;white-space:nowrap}
+.side>header .x+.x{margin-left:0}
+.side h5{margin:4px 0 0;font:700 14px var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);height:20px;flex:none}
+.u{display:flex;align-items:center;gap:7px;height:56px;padding:0 5px 0 3px;border-radius:9px;border:1.5px solid transparent;cursor:pointer;flex:none}
+.u:hover{background:var(--card)}
+.u>img{width:50px;height:50px;border-radius:8px;object-fit:cover;border:2px solid var(--rar,#8c8170);flex:none}
+.u.thr>img{border-color:var(--thralls)}
+.u .un{flex:1;display:flex;flex-direction:column;line-height:1.15}
+.u .un b{font:700 17px var(--body);white-space:nowrap} .u .un b small{font:700 12px var(--body);background:var(--focus);color:#2a221a;border-radius:5px;padding:0 5px;margin-left:5px}
+.u .un b .tier{display:inline-block;margin-left:5px;vertical-align:1px}
+.u .un i{font:600 14px var(--body);font-style:normal;color:var(--muted);white-space:nowrap}
+.u .un i.idle{color:#8a4a00;font-weight:700} .u .un i.away{color:var(--bad)}
+.ul{display:flex;flex-direction:column;align-items:center;line-height:1.05;flex:none;width:50px} .ul b{font:700 16px var(--mono);white-space:nowrap} .ul i{font:600 12.5px var(--body);font-style:normal;color:var(--muted)}
+.ul.mx b,.ul.mx i{color:var(--warn)}
+.u .sk{display:flex;gap:5px;flex:none} .u .sk span{display:inline-flex;align-items:center;gap:1px;font:700 16px var(--mono)} .u .sk img{width:28px;height:28px}
+.u .sk span.mx{color:var(--warn)}
+.fs{display:flex;flex-direction:column;align-items:flex-start;line-height:1.1;flex:none;width:112px}
+.fs span{display:inline-flex;align-items:center;gap:3px;font:700 17px var(--mono)} .fs img{width:28px;height:28px} .fs small{font:600 13px var(--body);color:var(--muted)}
+.fs i{font:600 13px var(--body);font-style:normal;color:var(--muted);white-space:nowrap} .fs i.mx{color:var(--warn);font-weight:700}
+.u .gain{font:700 20px/1 var(--mono);color:var(--ok);flex:none;width:54px;text-align:right;display:flex;flex-direction:column;align-items:flex-end} .u .gain small{font:600 12.5px var(--body);color:var(--muted);margin-top:2px}
+.u .gain.now{color:var(--ink)}
+.u.off{cursor:default} .u.off>img{filter:grayscale(1)} .u.off .sk{opacity:.55}
+.u.fit{background:var(--oksoft);border-color:var(--ok)}
+.u.go>img{border-color:var(--hair)}
+.rest{font:600 15px var(--body);color:var(--ink);padding:6px 4px}
+.faces{display:flex;flex-wrap:wrap;gap:5px;padding:2px 3px 4px}
+.fc{width:51px;height:51px;border-radius:8px;border:2px solid var(--rar,#8c8170);position:relative;cursor:pointer;flex:none}
+.fc img{width:100%;height:100%;object-fit:cover;border-radius:6px}
+.fc.thr{border-color:var(--thralls)} .fc.off img{filter:grayscale(1) brightness(.8)}
+.fc .lv{position:absolute;left:-3px;bottom:-3px;background:var(--dark);color:var(--dink);font:700 12.5px var(--mono);border-radius:6px;padding:0 4px} .fc .lv.mx{background:var(--capbg);color:#fff}
+/* the picked thing's details */
+.det{background:var(--card);border:1.5px solid var(--hair);border-radius:10px;padding:9px 10px;display:flex;flex-direction:column;gap:7px;flex:none}
+.d-head{display:flex;gap:10px;align-items:center}
+.d-head>img.art2{width:76px;height:76px;border-radius:8px;object-fit:cover;flex:none}
+.d-head>img.face2{width:76px;height:76px;border-radius:8px;object-fit:cover;flex:none;border:3px solid var(--rar,#8c8170)}
+.d-head .big{font:700 30px/1 var(--mono)} .d-head .big.bad{color:var(--bad)} .d-head .big.mx{color:var(--warn)} .d-head .big small{font:600 17px var(--body);color:var(--muted)}
+.d-head .lab{font:600 15px var(--body);color:var(--muted)}
+.d-head .job{display:flex;align-items:center;gap:5px;font:600 15px var(--body);margin-top:5px} .d-head .job img{width:28px;height:28px}
+.gauge{display:flex;gap:3px;align-items:center} .gauge span{flex:1;height:14px;background:var(--sunk);border:1.5px solid var(--edge);border-radius:3px;overflow:hidden} .gauge span i{display:block;height:100%;background:var(--ok)}
+.gauge em{font:700 14px var(--body);font-style:normal;margin-left:6px;white-space:nowrap} .gauge em.warn{color:var(--warn)}
+.gl{display:grid;grid-template-columns:34px 1fr auto auto;gap:2px 8px;align-items:center;font:600 15px var(--body)}
+.gl img{width:32px;height:32px} .gl .n{font:700 17px var(--mono)} .gl .s{font:600 14px var(--mono);color:var(--ink);text-align:right} .gl .s.dn{color:var(--bad)} .gl .s.up{color:var(--ok)}
+.gl .hd{grid-column:1/-1;font:700 13px var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.gl .short{color:var(--bad)}
+.why{font:600 15px/1.3 var(--body);color:var(--ink)} .why.bad{color:var(--bad)}
+.xp{height:8px;background:var(--sunk);border:1px solid var(--edge);border-radius:4px;overflow:hidden;display:block} .xp i{display:block;height:100%;background:#b08a3a} .xp.mx i{background:var(--capbg)}
+.srs{display:grid;grid-template-columns:30px 1fr auto 78px 66px;gap:5px 7px;align-items:center;font:600 15px var(--body)}
+.srs img{width:30px;height:30px} .srs .st{font:700 13px var(--body);color:#8a6a1f;white-space:nowrap} .srs .lc{font:700 16px var(--mono);white-space:nowrap} .srs .lc small{font:600 13px var(--body);color:var(--muted)} .srs .lc.mx{color:var(--warn)}
+.srs .wk{font:600 12.5px/1.1 var(--body);color:var(--muted);display:block;margin-top:2px} .srs .wk.mx{color:var(--warn);font-weight:700}
+@media (prefers-reduced-motion:reduce){.pop{animation:none}}
+</style>
+
+<section class="band"><div class="wrap">
+  <div class="text">
+    <h1>The jobs board</h1>
+    <div class="bar"><div class="tabs" role="tablist" id="tabs"></div></div>
+    <p id="lede"></p>
+  </div>
+  <div class="bar text"><button class="pbtn" id="zoom" type="button">Show at full size</button><button class="pbtn" id="reset" type="button">Reset this tab</button><span class="mut" style="font-size:15px">Example numbers in the game's own units. Drawn at 1920 × 1080. Click or drag a face onto a building; drag a building to reorder it.</span></div>
+  <div class="fit" id="fit"><div id="box"><div class="stage" id="stage"></div></div></div>
+</div></section>
+
+<section class="band"><div class="text">
+  <h2>How everything fits</h2>
+  <div class="cols">
+    <div class="note"><h3>38 buildings</h3><ul>
+      <li>Every building with a Job fits one screen at eight across, five rows. No scrolling, no pages.</li>
+      <li>The price: a tile shrinks from about 200 × 218 to 177 × 168. The picture goes from about 110px to 75px, faces from 54px to 48px.</li>
+      <li>Crafting's eleven workshops run over two rows; Thralls shares Gathering's row, Company shares Crafting's second.</li>
+      <li>The nine buildings with no Job (Prison, Arsenal, Warehouse and the like) are not on the board.</li>
+    </ul></div>
+    <div class="note"><h3>32 units</h3><ul>
+      <li>Full rows do not fit: 32 rows need about 1,800px, the panel has 1,000.</li>
+      <li>Draft: the idle stay full rows, because they are the ones you place. The working and the away fold into faces with their level.</li>
+      <li>Nothing is lost: click any face for its full card, or pick a building to see everyone who fits it as full rows.</li>
+    </ul></div>
+    <div class="note"><h3>Changed from the last round</h3><ul>
+      <li>The whole picture shows, uncropped, with the Job's skill pinned on it.</li>
+      <li>The tier is a numeral beside the name: Kitchen II.</li>
+      <li>No notices. An unmet need is a red tile and a red number; the quest squad is simply greyed.</li>
+      <li>Drag a building to reorder it within its group.</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="text">
+  <h2>Where the caps live</h2>
+  <p>Two caps exist: Morale caps the unit's level, and each skill's star caps that skill (1★ 5, 2★ 9, 3★ 13, 4★ 17). A skill learns fastest far under its cap and stops at it. At rest the board shows only the exception, in amber; the numbers sit on the one thing you pick.</p>
+  <div class="cols">
+    <div class="note"><h3>Always visible</h3><ul>
+      <li>A unit's row: its level and the level Morale allows ("Lv 5 of 7"), amber when it sits at that cap.</li>
+      <li>A skill on a row or a worker's badge on a building: amber when that skill is at its cap, so you see who has stopped learning there.</li>
+    </ul></div>
+    <div class="note"><h3>When you pick a unit</h3><ul>
+      <li>Every skill: its star, level of cap, the bar to the next level and the weeks it takes on the job.</li>
+      <li>Where they fit, best first, with the work they would add.</li>
+    </ul></div>
+    <div class="note"><h3>When you pick a building</h3><ul>
+      <li>Each candidate: level of cap in this Job's skill and weeks to the next level, beside the work they add.</li>
+      <li>So the choice is in one place: the strong hand now, or the one who still grows.</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="text">
+  <h2>My drafts in this, for your read</h2>
+  <ol class="q">
+    <li><b>Late game, the working fold into faces.</b> The alternative is two pages of full rows.</li>
+    <li><b>Reordering stays inside a group.</b> A building cannot leave Gathering for Crafting; the groups themselves keep their order.</li>
+    <li><b>Amber for "at its cap".</b> One colour, no number, at rest. If you want the cap number always shown on a row, the three skills become "5/9 3/7 2/5" and the row gets busy again.</li>
+  </ol>
+</div></section>
+
+<script>
+{
+const slug = s => s.toLowerCase().replace(/ /g, '-').replace(/'/g, '');
+const f1 = x => (Math.round(x * 10) / 10).toFixed(1);
+const RAR = { c: '#8c8170', u: '#3f8a4f', r: '#3d6fb8', e: '#7d4bb7', l: '#c97a1a' };
+const ROMAN = ['', 'I', 'II', 'III', 'IV'];
+const starCap = s => s >= 5 ? 99 : Math.max(5, 4 * s + 1);
+const starTxt = s => '★'.repeat(Math.floor(s)) + (s % 1 ? '½' : '');
+// every building with a Job. k: p production, n need, r Prestige, c service, t Control. t: [tier mid game, tier with everything built] (0 = not built)
+const DEF = [
+  { id: 'farm', name: 'Farm', d: 'gather', k: 'p', job: 'Farmer', skill: 'Nature', t: [2, 4], places: 3, tiles: [['vegetables', 3], ['grain', 2], ['flax', 1]] },
+  { id: 'pasture', name: 'Pasture', d: 'gather', k: 'p', job: 'Herder', skill: 'Animal Handling', t: [1, 3], places: 2, tiles: [['eggs', 2], ['milk', 1]] },
+  { id: 'hunterslodge', name: "Hunter's Lodge", d: 'gather', k: 'p', job: 'Hunter', skill: 'Survival', t: [1, 3], places: 1, tiles: [['herbs', 2], ['hides', 1]] },
+  { id: 'workyard', name: 'Work Yard', d: 'gather', k: 'p', job: 'Laborer', skill: 'Athletics', t: [2, 4], places: 3, tiles: [['wood', 2], ['water', 2], ['clay', 1]] },
+  { id: 'mine', name: 'Mine', d: 'gather', k: 'p', job: 'Miner', skill: 'Mining', t: [2, 4], places: 3, tiles: [['stone', 2], ['iron ore', 2], ['coal', 1]] },
+  { id: 'kitchen', name: 'Kitchen', d: 'craft', k: 'p', job: 'Cook', skill: 'Cooking', t: [2, 4], places: 2, tiles: [['soup', 3], ['gruel', 1]] },
+  { id: 'tailor', name: 'Tailor', d: 'craft', k: 'p', job: 'Tailor', skill: 'Tailoring', t: [1, 3], places: 2, tiles: [['linen', 2], ['rags', 1]] },
+  { id: 'workshop', name: 'Workshop', d: 'craft', k: 'p', job: 'Carpenter', skill: 'Crafting', t: [2, 3], places: 2, tiles: [['planks', 2], ['furniture', 1]] },
+  { id: 'smithy', name: 'Smithy', d: 'craft', k: 'p', job: 'Smith', skill: 'Smithing', t: [2, 4], places: 2, tiles: [['iron', 2], ['iron tools', 1]] },
+  { id: 'brewery', name: 'Brewery', d: 'craft', k: 'p', job: 'Brewer', skill: 'Roguery', t: [1, 3], places: 1, tiles: [['grog', 2]] },
+  { id: 'apothecary', name: 'Apothecary', d: 'craft', k: 'p', job: 'Apothecary', skill: 'Doctor', t: [1, 2], places: 1, tiles: [['bandages', 2]] },
+  { id: 'alchemylab', name: 'Alchemy Lab', d: 'craft', k: 'p', job: 'Alchemist', skill: 'Alchemy', t: [0, 3], places: 1, tiles: [['oil', 2], ['lye', 1], ['soap', 1]] },
+  { id: 'shrine', name: 'Shrine', d: 'craft', k: 'p', job: 'Priest', skill: 'Spirit', t: [0, 3], places: 1, tiles: [['charms', 2], ['candles', 1], ['incense', 1]] },
+  { id: 'laboratory', name: 'Laboratory', d: 'craft', k: 'p', job: 'Mage', skill: 'Magic', t: [0, 3], places: 1, tiles: [['magic scrolls', 2]] },
+  { id: 'scriptorium', name: 'Scriptorium', d: 'craft', k: 'p', job: 'Scribe', skill: 'Lore', t: [0, 3], places: 1, tiles: [['parchment', 2], ['ink', 1], ['books', 1]] },
+  { id: 'atelier', name: 'Atelier', d: 'craft', k: 'p', job: 'Artist', skill: 'Artistry', t: [0, 3], places: 1, tiles: [['games', 1], ['instruments', 1], ['art', 1]] },
+  { id: 'messhall', name: 'Mess Hall', d: 'needs', k: 'n', job: 'Server', skill: 'Cooking', t: [2, 4], places: 1, need: 'Food', eats: ['vegetables', 'soup'] },
+  { id: 'tavern', name: 'Tavern', d: 'needs', k: 'n', job: 'Barkeep', skill: 'Lore', t: [1, 3], places: 1, need: 'Drink', eats: ['water', 'grog'] },
+  { id: 'bathhouse', name: 'Bathhouse', d: 'needs', k: 'n', job: 'Attendant', skill: 'Doctor', t: [1, 3], places: 1, need: 'Hygiene', eats: ['wood'] },
+  { id: 'laundry', name: 'Laundry', d: 'needs', k: 'n', job: 'Launderer', skill: 'Tailoring', t: [1, 3], places: 1, need: 'Clothing', eats: ['linen'] },
+  { id: 'infirmary', name: 'Infirmary', d: 'needs', k: 'n', job: 'Doctor', skill: 'Doctor', t: [1, 3], places: 1, need: 'Medicine', eats: ['herbs'] },
+  { id: 'commonroom', name: 'Common Room', d: 'needs', k: 'n', job: 'Entertainer', skill: 'Artistry', t: [1, 3], places: 1, need: 'Fun', eats: ['smokeleaf'] },
+  { id: 'dormitory', name: 'Dormitory', d: 'needs', k: 'n', job: 'Maid', skill: 'Athletics', t: [2, 4], places: 1, need: 'Quarters', eats: ['hides'] },
+  { id: 'library', name: 'Library', d: 'prestige', k: 'r', job: 'Librarian', skill: 'Lore', t: [2, 4], places: 1 },
+  { id: 'garden', name: 'Garden', d: 'prestige', k: 'r', job: 'Gardener', skill: 'Nature', t: [1, 3], places: 1 },
+  { id: 'armory', name: 'Armory', d: 'prestige', k: 'r', job: 'Quartermaster', skill: 'Smithing', t: [1, 3], places: 1 },
+  { id: 'colosseum', name: 'Colosseum', d: 'prestige', k: 'r', job: 'Gladiator', skill: 'Melee', t: [0, 3], places: 1, thr: 1 },
+  { id: 'salon', name: 'Salon', d: 'prestige', k: 'r', job: 'Courtier', skill: 'Roguery', t: [0, 3], places: 1 },
+  { id: 'museum', name: 'Museum', d: 'prestige', k: 'r', job: 'Curator', skill: 'Artistry', t: [0, 2], places: 1 },
+  { id: 'zoo', name: 'Zoo', d: 'prestige', k: 'r', job: 'Keeper', skill: 'Animal Handling', t: [0, 2], places: 1 },
+  { id: 'guildhall', name: 'Guild Hall', d: 'prestige', k: 'r', job: 'Steward', skill: 'Leadership', t: [0, 4], places: 1, mercs: 1 },
+  { id: 'inn', name: 'Inn', d: 'company', k: 'c', job: 'Recruiter', skill: 'Leadership', t: [1, 3], places: 1, mercs: 1, lab: 'recruits ★', f: .3, why: 'A Recruiter brings better strangers to the Inn.' },
+  { id: 'trainingground', name: 'Training Ground', d: 'company', k: 'c', job: 'Trainer', skill: 'Leadership', t: [1, 3], places: 2, mercs: 1, lab: 'training', f: .6, why: 'Trainers teach the skill they hold: their students gain XP.' },
+  { id: 'reliquary', name: 'Reliquary', d: 'company', k: 'c', job: 'Artisan', skill: null, t: [1, 2], places: 1, lab: 'relic work', f: 1, why: 'An Artisan works the next relic, at their best skill.' },
+  { id: 'embassy', name: 'Embassy', d: 'company', k: 'c', job: 'Envoy', skill: 'Negotiation', t: [0, 3], places: 1, mercs: 1, lab: 'favour', f: .5, why: 'An Envoy wins the factions\' favour.' },
+  { id: 'torturechamber', name: 'Torture Chamber', d: 'thralls', k: 't', job: 'Thrall master', skill: 'Intimidation', t: [1, 3], places: 1, mercs: 1 },
+  { id: 'captivemarket', name: 'Captive Market', d: 'thralls', k: 'c', job: 'Trafficker', skill: 'Leadership', t: [0, 2], places: 1, mercs: 1, lab: 'captives ★', f: .3, why: 'A Trafficker brings better captives to the market.' },
+  { id: 'trainingpit', name: 'Training Pit', d: 'thralls', k: 'c', job: 'Trainer', skill: 'Intimidation', t: [0, 3], places: 2, mercs: 1, lab: 'training', f: .6, why: 'Trainers break captives in and teach thralls.' },
+];
+const GROUPS = { gather: ['Gathering', 'raw goods'], craft: ['Crafting', 'goods into better goods'], needs: ['Needs', 'what the company lives on'], prestige: ['Prestige', ''], company: ['Company', ''], thralls: ['Thralls', ''] };
+const STOCK0 = { vegetables: 9.2, grain: 4, flax: 3.1, eggs: 2, milk: 0, herbs: 1.7, hides: 2.2, wood: 6.8, water: 5.3, clay: 3.4, stone: 8, 'iron ore': 5, coal: 2, soup: 4, gruel: 1, linen: 0, rags: 2, planks: 3, furniture: 1, iron: 2, 'iron tools': 1, grog: 0, bandages: 0, smokeleaf: 3, oil: 3, lye: 1, soap: 2, charms: 2, candles: 3, incense: 1, 'magic scrolls': 1, parchment: 4, ink: 2, books: 1, games: 2, instruments: 1, art: 1 };
+const DRAW0 = { vegetables: 3, soup: 2, water: 2.5, wood: 1.5, linen: 1.6, herbs: 2.3, hides: 1, smokeleaf: .8, eggs: .5, gruel: .6 };
+const RECIPE = { soup: { vegetables: .5, water: .5 }, gruel: { grain: .5 }, linen: { flax: 1 }, rags: { flax: .5 }, planks: { wood: 1 }, furniture: { wood: 1 }, iron: { 'iron ore': 1, coal: .5 }, 'iron tools': { 'iron ore': 1 }, grog: { grain: 1 }, bandages: { linen: .5 }, soap: { oil: .5, lye: .5 }, books: { parchment: 1, ink: .5 }, instruments: { planks: .5 } };
+// units: [id, name, rarity, [[skill, level, star]...], job, state, new?, thrall?]
+const SC = {
+  mid: { tab: 'Mid game', sub: '25 buildings, 15 units', ti: 0, mc: 7, K: 1, cols: 7, week: 'Week 31 · Autumn',
+    lede: 'Week 31. Clothing is unmet because nobody makes linen, while Eadhun (Tailoring 4, a four-star skill) hauls wood and the new recruit Mirela sits idle. Click the red chip, or a face.',
+    lanes: [[['gather']], [['craft']], [['needs']], [['prestige'], ['company'], ['thralls']]],
+    units: [
+      ['garlak', 'Garlak', 'e', [['Melee', 7, 4.5], ['Smithing', 4, 2], ['Mining', 3, 1]], 'smithy', 'quest'],
+      ['ithilaren', 'Ithilaren', 'r', [['Ranged', 6, 3], ['Survival', 4, 2.5], ['Nature', 3, 1.5]], 'hunterslodge', 'quest'],
+      ['yunqiao', 'Yunqiao', 'r', [['Cooking', 5, 3], ['Doctor', 2, 1.5], ['Artistry', 2, 1]], 'kitchen', 'ok'],
+      ['gust', 'Old Gust', 'u', [['Nature', 4, 2], ['Animal Handling', 4, 2], ['Cooking', 1, 1]], 'farm', 'ok'],
+      ['kael', 'Kael', 'e', [['Leadership', 4, 4], ['Melee', 4, 3], ['Intimidation', 3, 2]], 'inn', 'ok'],
+      ['awaz', 'Awaz', 'u', [['Athletics', 5, 1], ['Cooking', 2, 1.5], ['Nature', 1, 1.5]], 'workyard', 'ok'],
+      ['bruzzog', 'Bruzzog', 'u', [['Lore', 5, 2], ['Leadership', 2, 2.5], ['Mining', 1, 1.5]], 'library', 'ok'],
+      ['lysa', 'Lysa', 'r', [['Doctor', 4, 3], ['Spirit', 3, 2], ['Cooking', 2, 1]], 'infirmary', 'ok'],
+      ['brann', 'Brann', 'u', [['Mining', 4, 2.5], ['Smithing', 3, 2], ['Athletics', 2, 1]], 'mine', 'ok'],
+      ['mahdokht', 'Mahdokht', 'e', [['Spirit', 4, 2], ['Crafting', 3, 4.5], ['Lore', 2, 4.5]], 'workshop', 'ok'],
+      ['eadhun', 'Eadhun', 'e', [['Tailoring', 4, 4], ['Athletics', 3, 1], ['Melee', 1, 1.5]], 'workyard', 'ok'],
+      ['qianyun', 'Qianyun', 'c', [['Roguery', 3, 1.5], ['Animal Handling', 3, 1.5], ['Survival', 2, 1]], null, 'hurt'],
+      ['mirela', 'Mirela', 'r', [['Cooking', 2, 1.5], ['Tailoring', 2, 3.5], ['Artistry', 1, 1]], null, 'ok', 1],
+      ['dorn', 'Dorn', 'c', [['Mining', 2, 1.5], ['Athletics', 2, 1]], 'mine', 'ok', 0, 1],
+      ['pell', 'Pell', 'c', [['Nature', 2, 1.5], ['Animal Handling', 1, 1]], null, 'ok', 0, 1],
+    ] },
+  all: { tab: 'Everything built', sub: '38 buildings, 32 units', ti: 1, mc: 15, K: 2.5, cols: 8, week: 'Week 142 · Spring',
+    lede: 'Late game with every Job building standing. 38 buildings fit one screen at eight across; 32 units do not fit as rows, so the working fold into faces. Click any face for its full card.',
+    lanes: [[['gather'], ['thralls']], [['craft', 0, 8]], [['craft', 8, 11], ['company']], [['needs']], [['prestige']]],
+    units: [
+      ['garlak', 'Garlak', 'e', [['Melee', 15, 4.5], ['Smithing', 9, 2], ['Mining', 5, 1]], 'smithy', 'quest'],
+      ['ithilaren', 'Ithilaren', 'r', [['Ranged', 13, 3], ['Survival', 10, 2.5], ['Nature', 6, 1.5]], 'hunterslodge', 'quest'],
+      ['talia', 'Talia', 'r', [['Roguery', 12, 3.5], ['Negotiation', 7, 2], ['Artistry', 6, 1.5]], 'salon', 'quest'],
+      ['yunqiao', 'Yunqiao', 'r', [['Cooking', 12, 3], ['Doctor', 6, 1.5], ['Artistry', 4, 1]], 'kitchen', 'ok'],
+      ['gust', 'Old Gust', 'u', [['Nature', 9, 2], ['Animal Handling', 8, 2], ['Cooking', 3, 1]], 'farm', 'ok'],
+      ['kael', 'Kael', 'e', [['Leadership', 13, 4], ['Melee', 11, 3], ['Intimidation', 8, 2]], 'guildhall', 'ok'],
+      ['awaz', 'Awaz', 'u', [['Cooking', 6, 1.5], ['Athletics', 5, 1], ['Nature', 5, 1.5]], 'messhall', 'ok'],
+      ['bruzzog', 'Bruzzog', 'u', [['Lore', 9, 2], ['Leadership', 8, 2.5], ['Mining', 3, 1.5]], 'library', 'ok'],
+      ['lysa', 'Lysa', 'r', [['Doctor', 12, 3], ['Spirit', 8, 2], ['Cooking', 4, 1]], 'infirmary', 'ok'],
+      ['brann', 'Brann', 'u', [['Mining', 11, 2.5], ['Smithing', 8, 2], ['Athletics', 4, 1]], 'mine', 'ok'],
+      ['mahdokht', 'Mahdokht', 'e', [['Crafting', 13, 4.5], ['Lore', 10, 4.5], ['Spirit', 9, 2]], 'workshop', 'ok'],
+      ['eadhun', 'Eadhun', 'e', [['Tailoring', 14, 4], ['Athletics', 5, 1], ['Melee', 4, 1.5]], 'tailor', 'ok'],
+      ['mirela', 'Mirela', 'r', [['Tailoring', 11, 3.5], ['Cooking', 7, 1.5], ['Artistry', 4, 1]], 'laundry', 'ok'],
+      ['thessaly', 'Thessaly', 'r', [['Alchemy', 12, 3.5], ['Doctor', 7, 2], ['Lore', 5, 1.5]], 'alchemylab', 'ok'],
+      ['korvin', 'Korvin', 'e', [['Smithing', 13, 4], ['Mining', 7, 2], ['Athletics', 5, 1]], 'smithy', 'ok'],
+      ['nimue', 'Nimue', 'r', [['Lore', 12, 3.5], ['Magic', 8, 3], ['Artistry', 5, 2]], 'scriptorium', 'ok'],
+      ['rashid', 'Rashid', 'r', [['Negotiation', 11, 3], ['Roguery', 8, 2.5], ['Leadership', 6, 2]], 'embassy', 'ok'],
+      ['hana', 'Hana', 'r', [['Artistry', 12, 3.5], ['Tailoring', 6, 2], ['Cooking', 4, 1]], 'atelier', 'ok'],
+      ['ulf', 'Ulf', 'r', [['Intimidation', 12, 3], ['Melee', 10, 3], ['Survival', 6, 1.5]], 'torturechamber', 'ok'],
+      ['seraphine', 'Seraphine', 'e', [['Spirit', 13, 4], ['Doctor', 8, 2], ['Lore', 6, 2]], 'shrine', 'ok'],
+      ['zhou', 'Zhou', 'e', [['Magic', 14, 4.5], ['Lore', 9, 2.5], ['Alchemy', 6, 2]], 'laboratory', 'ok'],
+      ['grisha', 'Grisha', 'r', [['Animal Handling', 11, 3], ['Nature', 8, 2], ['Athletics', 6, 1.5]], 'pasture', 'ok'],
+      ['qianyun', 'Qianyun', 'c', [['Roguery', 7, 1.5], ['Animal Handling', 7, 1.5], ['Survival', 4, 1]], null, 'hurt'],
+      ['drogan', 'Drogan', 'e', [['Melee', 14, 4], ['Leadership', 9, 3], ['Smithing', 6, 2]], null, 'ok'],
+      ['imre', 'Imre', 'r', [['Survival', 11, 3], ['Ranged', 10, 3], ['Nature', 7, 2]], null, 'ok'],
+      ['vesna', 'Vesna', 'u', [['Cooking', 6, 2.5], ['Roguery', 5, 3], ['Tailoring', 3, 1]], null, 'ok', 1],
+      ['dorn', 'Dorn', 'c', [['Mining', 7, 1.5], ['Athletics', 6, 1.5]], 'mine', 'ok', 0, 1],
+      ['pell', 'Pell', 'c', [['Nature', 7, 1.5], ['Animal Handling', 5, 1]], 'farm', 'ok', 0, 1],
+      ['brask', 'Brask', 'c', [['Melee', 9, 2], ['Athletics', 5, 1]], 'colosseum', 'ok', 0, 1],
+      ['wren', 'Wren', 'c', [['Cooking', 6, 1.5], ['Tailoring', 4, 1]], 'kitchen', 'ok', 0, 1],
+      ['odo', 'Odo', 'c', [['Athletics', 7, 1.5], ['Mining', 4, 1]], 'workyard', 'ok', 0, 1],
+      ['sil', 'Sil', 'c', [['Crafting', 6, 2], ['Athletics', 4, 1]], 'workshop', 'ok', 0, 1],
+    ] },
+};
+const live = {}; // each tab keeps its own week
+let cur = 'mid', B, U, S, X;
+function load(sc, fresh) {
+  if (fresh || !live[sc]) { const x = SC[sc];
+    live[sc] = { B: DEF.filter(d => d.t[x.ti]).map(d => ({ ...d, tier: d.t[x.ti], eff: d.t[x.ti] >= 2 ? 1 + .05 * (d.t[x.ti] - 1) : 1, tiles: d.tiles && d.tiles.map(([g, n]) => [g, Math.round(n * (x.K > 1 ? 2 : 1))]) })),
+      U: x.units.map(([id, name, rar, sk, job, st, isNew, thrall]) => ({ id, name, rar, sk: sk.map(s => [...s]).sort((a, b) => b[1] - a[1]), job, st, isNew, thrall })), S: { hold: null, job: null, msg: '' } }; }
+  cur = sc; X = SC[sc]; ({ B, U, S } = live[sc]);
+}
+const STOCK = g => (STOCK0[g] ?? 2) * X.K, DRAWN = () => Object.fromEntries(Object.entries(DRAW0).map(([g, v]) => [g, v * X.K * (cur === 'all' ? 1.6 : 1)]));
+const byId = id => U.find(u => u.id === id), bld = id => B.find(b => b.id === id);
+const MAKER = g => B.find(b => b.k === 'p' && b.tiles.some(t => t[0] === g));
+const skAt = (u, b) => b.skill ? u.sk.find(s => s[0] === b.skill) : u.sk[0];
+const lvAt = (u, b) => (skAt(u, b) || [0, 0])[1];
+const wpAt = (u, b) => .5 + .5 * lvAt(u, b);
+const capOf = e => Math.min(starCap(e[2]), X.mc), atCap = e => e[1] >= capOf(e);
+const weeksOf = e => { const h = capOf(e) - e[1]; return h <= 0 ? 0 : Math.max(1, Math.round((2 + e[1] * .8) / Math.min(2.5, 1 + .5 * (h - 1)))); };
+const xpOf = (u, e) => atCap(e) ? 100 : ([...(u.id + e[0])].reduce((a, c) => a + c.charCodeAt(0), 0) * 37) % 86 + 8;
+const workers = b => U.filter(u => u.job === b.id);
+function refuse(u, b) {
+  if (u.st !== 'ok') return u.st === 'quest' ? `${u.name} is on the quest this week` : `${u.name} is hurt and in a bed`;
+  if (u.job === b.id) return `${u.name} already works here`;
+  if (b.mercs && u.thrall) return `${b.job}: mercs only`;
+  if (b.thr && !u.thrall) return `${b.job}: thralls only`;
+  if (!lvAt(u, b)) return `${u.name} has no ${b.skill}`;
+  const ws = workers(b);
+  if (ws.length >= b.places && !(b.places === 1 && ws[0].st === 'ok')) return `${b.name} is full`;
+  return '';
+}
+function calc() {
+  const made = {}, used = DRAWN(), draw = DRAWN(), bs = {};
+  for (const b of B) {
+    const ws = workers(b), W = ws.filter(u => u.st === 'ok').reduce((a, u) => a + wpAt(u, b), 0), r = { ws, W };
+    if (b.k === 'p') {
+      r.n = b.tiles.reduce((a, t) => a + t[1], 0); r.fill = Math.min(W, r.n); r.spare = Math.max(0, W - r.n);
+      r.out = b.tiles.map(([g, c]) => [g, c / r.n * r.fill * b.eff]);
+      for (const [g, q] of r.out) { made[g] = (made[g] || 0) + q; for (const k in (RECIPE[g] || {})) used[k] = (used[k] || 0) + RECIPE[g][k] * q; }
+    }
+    bs[b.id] = r;
+  }
+  const net = g => (made[g] || 0) - (used[g] || 0), needs = {};
+  for (const b of B.filter(b => b.k === 'n')) {
+    const have = b.eats.reduce((a, g) => a + STOCK(g) + (made[g] || 0), 0), dr = b.eats.reduce((a, g) => a + (draw[g] || 0), 0);
+    needs[b.id] = have < .05 ? -1.9 : 3.8 * Math.min(1, have / dr) + .15 * bs[b.id].W;
+  }
+  const defiance = Math.round(U.filter(u => u.thrall).length * 1.5);
+  return { made, used, draw, bs, net, needs, control: 2 * bs.torturechamber.W, defiance };
+}
+const gi = (g, c = '') => `<img class="${c}" src="a/g-${slug(g)}.webp" alt="${g}" draggable="false">`, si = s => s ? `<img src="a/s-${slug(s)}.webp" alt="${s}" draggable="false">` : '';
+const fi = u => `<img src="a/f-${u.id}.webp" alt="${u.name}" draggable="false">`, tierB = b => `<span class="tier">${ROMAN[b.tier]}</span>`;
+/** a building's one number: [text, label, class] */
+function keyOf(b, C) {
+  const r = C.bs[b.id];
+  if (b.k === 'p') return [f1(r.W), 'work', r.W ? '' : 'zero'];
+  if (b.k === 'n') { const m = C.needs[b.id]; return [(m >= 0 ? '+' : '−') + f1(Math.abs(m)), b.need, m < 0 ? 'bad' : '']; }
+  if (b.k === 'r') return [f1(4 * r.W * b.eff), '◆ Prestige', r.W ? '' : 'zero'];
+  if (b.k === 't') return [Math.round(C.control) + '/' + C.defiance, 'Control', C.control < C.defiance ? 'bad' : ''];
+  return [r.W ? '+' + f1(r.W * b.f) : '–', b.lab, r.W ? '' : 'zero'];
+}
+function tile(b, C, held, best) {
+  const r = C.bs[b.id], [num, lab, kc] = keyOf(b, C), ok = held && !refuse(held, b);
+  let cls = kc === 'bad' ? 'bad' : '';
+  if (held) cls += ok ? (b.id === best ? ' best' : ' can') : ' dim';
+  if (S.job === b.id) cls += ' sel';
+  const goods = b.k === 'p' ? b.tiles.map(t => gi(t[0])).join('') : b.k === 'n' ? b.eats.map(g => gi(g, STOCK(g) + (C.made[g] || 0) < .05 ? 'out' : '')).join('') : '';
+  const after = ok && b.k === 'p' ? `<i class="to">→ ${f1(r.W + wpAt(held, b))}</i>` : `<i>${lab}</i>`;
+  let seats = '', lit = false;
+  for (let i = 0; i < Math.max(b.places, r.ws.length); i++) {
+    const u = r.ws[i], swap = u && ok && b.places === 1 && u.st === 'ok';
+    if ((!u || swap) && ok && !lit) { lit = true; seats += `<span class="seat lit">${fi(held)}<span class="lv">${lvAt(held, b)}</span><span class="plus">+${f1(wpAt(held, b))}</span></span>`; }
+    else if (u) seats += `<span class="seat ${u.st !== 'ok' ? 'gone' : ''} ${u.thrall ? 'thr' : ''} ${S.hold === u.id ? 'held' : ''}" data-u="${u.id}" draggable="${u.st === 'ok'}">${fi(u)}<span class="lv ${atCap(skAt(u, b)) ? 'mx' : ''}">${lvAt(u, b)}</span></span>`;
+    else seats += '<span class="seat open"></span>';
+  }
+  return `<div class="t ${cls}" data-b="${b.id}" draggable="true">
+    <div class="t-top"><b class="${b.name.length > 12 ? 'long' : ''}">${b.name}</b>${tierB(b)}</div>
+    <div class="t-mid"><span class="art" style="background-image:url(a/b-${b.id}.jpg)">${si(b.skill)}</span><span class="info"><b class="num ${kc}">${num}</b>${after}<span class="mk">${goods}</span></span></div>
+    <div class="seats">${seats}</div></div>`;
+}
+const whereOf = u => { const b = u.job && bld(u.job); return u.st === 'quest' ? '<i class="away">On the quest</i>' : u.st === 'hurt' ? '<i class="away">Hurt, in a bed</i>' : b ? `<i>${b.name}</i>` : '<i class="idle">Idle</i>'; };
+const nameOf = u => `<b>${u.name}${u.isNew ? '<small>New</small>' : ''}</b>`;
+const ulOf = u => `<span class="ul ${u.sk[0][1] >= X.mc ? 'mx' : ''}"><b>Lv ${u.sk[0][1]}</b><i>of ${X.mc}</i></span>`;
+function unitRow(u) {
+  return `<div class="u ${u.thrall ? 'thr' : ''} ${u.st !== 'ok' ? 'off' : ''}" data-u="${u.id}" draggable="${u.st === 'ok'}" style="--rar:${RAR[u.rar]}">${fi(u)}<span class="un">${nameOf(u)}${whereOf(u)}</span>${ulOf(u)}
+    <span class="sk">${u.sk.slice(0, 3).map(e => `<span class="${atCap(e) ? 'mx' : ''}">${si(e[0])}${e[1]}</span>`).join('')}</span></div>`;
+}
+const faceChip = u => `<span class="fc ${u.thrall ? 'thr' : ''} ${u.st !== 'ok' ? 'off' : ''}" data-u="${u.id}" draggable="${u.st === 'ok'}" style="--rar:${RAR[u.rar]}">${fi(u)}<span class="lv ${u.sk[0][1] >= X.mc ? 'mx' : ''}">${u.sk[0][1]}</span></span>`;
+const fsOf = (u, b) => { const e = skAt(u, b), w = weeksOf(e); return `<span class="fs"><span>${si(e[0])}${e[1]}<small>of ${capOf(e)}</small></span><i class="${w ? '' : 'mx'}">${w ? `next level ${w} wk` : 'at its cap'}</i></span>`; };
+function fitRow(u, jb, here) {
+  return `<div class="u ${u.thrall ? 'thr' : ''} ${here ? '' : 'fit'}" data-u="${u.id}" style="--rar:${RAR[u.rar]}">${fi(u)}<span class="un">${nameOf(u)}${here ? '<i>click to bench</i>' : whereOf(u)}</span>${fsOf(u, jb)}
+    <span class="gain ${here ? 'now' : ''}">${here ? (u.st === 'ok' ? f1(wpAt(u, jb)) : '–') : '+' + f1(wpAt(u, jb))}<small>work</small></span></div>`;
+}
+function goRow(b, u, C) {
+  const ws = C.bs[b.id].ws, swap = ws.length >= b.places;
+  return `<div class="u go fit" data-go="${b.id}"><img src="a/b-${b.id}.jpg" alt="" draggable="false"><span class="un"><b>${b.name}${tierB(b)}</b><i>${swap ? 'swaps with ' + ws[0].name : ws.length + ' of ' + b.places + ' places'}</i></span>${fsOf(u, b)}<span class="gain">+${f1(wpAt(u, b) - (swap ? wpAt(ws[0], b) : 0))}<small>work</small></span></div>`;
+}
+function buildingDetail(b, C) {
+  const r = C.bs[b.id], [num, lab, kc] = keyOf(b, C);
+  let body = '';
+  const from = g => { const m = MAKER(g); return m ? `from the ${m.name}` : 'bought'; };
+  if (b.k === 'p') {
+    const tl = [...Array(r.n)].map((_, i) => `<span><i style="width:${Math.round(100 * Math.max(0, Math.min(1, r.fill - i)))}%"></i></span>`).join('');
+    body += `<div class="gauge">${tl}<em class="${r.spare > .05 || !r.W ? 'warn' : ''}">${!r.W ? (r.ws.length ? 'the squad is away' : 'nobody works here') : r.spare > .05 ? f1(r.spare) + ' work spare: buy a tile' : f1(r.fill) + ' of ' + r.n + ' tiles'}</em></div>`;
+    body += `<div class="gl"><span class="hd">Makes a week</span>${r.out.map(([g, q]) => { const n = C.net(g); return `${gi(g)}<span>${g}</span><span class="n">+${f1(q)}</span><span class="s ${n < -.05 ? 'dn' : n > .05 ? 'up' : ''}">stock ${f1(STOCK(g))} ${n < -.05 ? '▼' : n > .05 ? '▲' : ''}</span>`; }).join('')}`;
+    const ins = {}; for (const [g] of r.out) for (const k in (RECIPE[g] || {})) ins[k] = 1;
+    if (Object.keys(ins).length) body += `<span class="hd">Uses</span>${Object.keys(ins).map(k => { const short = STOCK(k) + (C.made[k] || 0) < (C.used[k] || 0); return `${gi(k)}<span class="${short ? 'short' : ''}">${k}${short ? ', short' : ''}</span><span class="s" style="grid-column:3/5">${from(k)} · stock ${f1(STOCK(k))}</span>`; }).join('')}`;
+    body += '</div>';
+  } else if (b.k === 'n') {
+    const m = C.needs[b.id];
+    body += `<div class="why ${m < 0 ? 'bad' : ''}">${m < 0 ? 'Nothing to serve, so every merc loses 1.9 Morale.' : `Served this week. A ${b.job} here adds a little.`}</div>`;
+    body += `<div class="gl"><span class="hd">Serves</span>${b.eats.map(g => { const have = STOCK(g) + (C.made[g] || 0); return `${gi(g)}<span class="${have < .05 ? 'short' : ''}">${g}${have < .05 ? ', none' : ''}</span><span class="s" style="grid-column:3/5">${from(g)} · stock ${f1(STOCK(g))}</span>`; }).join('')}</div>`;
+  } else body += `<div class="why ${kc === 'bad' ? 'bad' : ''}">${b.k === 'r' ? `Holds Prestige only while someone works here.${b.eff !== 1 ? ` Its tier gives ×${b.eff.toFixed(2)}.` : ''}` : b.k === 't' ? `Control must reach the thralls' Defiance (${C.defiance}), or they may defy.` : b.why}</div>`;
+  return `<div class="det"><div class="d-head"><img class="art2" src="a/b-${b.id}.jpg" alt="" draggable="false"><div><span class="big ${kc === 'bad' ? 'bad' : ''}">${num}</span> <span class="lab">${lab}${b.k === 'p' && b.eff !== 1 ? ' · tier ×' + b.eff.toFixed(2) : ''}</span>
+      <div class="job">${si(b.skill)}${b.job} · ${b.skill || 'best skill'}${b.mercs ? ' · mercs only' : b.thr ? ' · thralls only' : ''} · ${r.ws.length} of ${b.places}</div></div></div>${body}</div>`;
+}
+function unitDetail(u) {
+  const lv = u.sk[0][1], mx = lv >= X.mc;
+  return `<div class="det"><div class="d-head" style="--rar:${RAR[u.rar]}"><img class="face2" src="a/f-${u.id}.webp" alt="" draggable="false"><div style="flex:1"><span class="big ${mx ? 'mx' : ''}">Lv ${lv} <small>of ${X.mc}</small></span>
+      <div class="lab">${u.thrall ? 'Thrall. ' : ''}${mx ? `Morale allows level ${X.mc}: raise Morale to grow.` : `Morale allows level ${X.mc}.`}</div><div class="lab" style="margin-top:3px">${whereOf(u).replace(/<\/?i[^>]*>/g, '')}</div></div></div>
+    <div class="srs">${u.sk.map(e => { const w = weeksOf(e); return `${si(e[0])}<span>${e[0]}</span><span class="st">${starTxt(e[2])}</span><span class="lc ${w ? '' : 'mx'}">${e[1]} <small>of ${capOf(e)}</small></span><span><span class="xp ${w ? '' : 'mx'}"><i style="width:${xpOf(u, e)}%"></i></span><span class="wk ${w ? '' : 'mx'}">${w ? w + ' wk on the job' : 'at its cap'}</span></span>`; }).join('')}</div></div>`;
+}
+const gainAt = (u, b) => wpAt(u, b) - (workers(b).length >= b.places ? wpAt(workers(b)[0], b) : 0);
+const fitsOf = u => B.filter(b => !refuse(u, b) && gainAt(u, b) > 0).sort((a, b) => gainAt(u, b) - gainAt(u, a));
+const bestFor = (u, only) => { const l = fitsOf(u).filter(b => !only || workers(b).length < b.places); return l[0] ? l[0].id : null; };
+const idleOf = () => U.filter(u => !u.job && u.st === 'ok');
+
+function render(flash) {
+  const C = calc(), held = S.hold && byId(S.hold), best = held ? bestFor(held) : null, jb = S.job && bld(S.job), idle = idleOf();
+  let mid = '';
+  if (S.msg) mid = `<span class="say"><b>${S.msg}</b></span>`;
+  else if (held) mid = `<span class="say">${held.st !== 'ok' ? refuse(held, B[0]) : `Moving <b>${held.name}</b>: click a building that lights up${best ? `. Best: <b>${bld(best).name}</b>` : ''}`}</span>`;
+  else {
+    for (const b of B.filter(b => b.k === 'n')) if (C.needs[b.id] < 0) { const m = MAKER(b.eats[0]); mid += `<button type="button" class="chip" data-fix="${m ? m.id : b.id}">${gi(b.eats[0])}${b.need} unmet</button>`; }
+    let n = 0; for (const g of Object.keys(C.draw)) { const net = C.net(g), have = STOCK(g) + (C.made[g] || 0), m = MAKER(g); if (m && have > .05 && net < 0 && STOCK(g) / -net < 2.5 && n++ < 2) mid += `<button type="button" class="chip" data-fix="${m.id}">${gi(g)}${g}: ${Math.max(1, Math.round(STOCK(g) / -net))} wk left</button>`; }
+    if (C.control < C.defiance) mid += `<button type="button" class="chip plain" data-fix="torturechamber">Thralls unruly</button>`;
+  }
+  const grp = ([d, a, z]) => { const all = B.filter(b => b.d === d), list = a == null ? all : all.slice(a, z); return [list.length, `<div class="grp" style="--n:${list.length}"><h5>${GROUPS[d][0]}<span>${a ? 'more' : GROUPS[d][1]}</span></h5><div class="tiles">${list.map(b => tile(b, C, held, best)).join('')}</div></div>`]; };
+  const lanes = X.lanes.map(l => { const g = l.map(grp), n = g.reduce((a, x) => a + x[0], 0); return `<div class="lane">${g.map(x => x[1]).join('')}${n < X.cols ? `<div style="flex:${X.cols - n} 1 0"></div>` : ''}</div>`; }).join('');
+  let side;
+  if (held) {
+    const fits = fitsOf(held);
+    side = `<header><b>${held.name}</b>${held.job ? '<button type="button" class="x" data-act="bench">To the bench</button>' : ''}<button type="button" class="x" data-act="clear">${held.job ? 'Cancel' : 'Back to the company'}</button></header>${unitDetail(held)}
+      <h5>Where ${held.name} fits · ${fits.length}</h5>${fits.slice(0, 8).map(b => goRow(b, held, C)).join('') || '<div class="rest">No open place wants these skills.</div>'}${fits.length > 8 ? `<div class="rest">and ${fits.length - 8} more, lit on the board.</div>` : ''}`;
+  } else if (jb) {
+    const here = workers(jb), fits = U.filter(u => !refuse(u, jb)).sort((a, b) => wpAt(b, jb) - wpAt(a, jb)), others = U.length - here.length - fits.length, cut = Math.max(3, 9 - here.length - (jb.k === 'p' ? jb.tiles.length : 1));
+    side = `<header><b>${jb.name}</b>${tierB(jb)}<button type="button" class="x" data-act="clear">Back to the company</button></header>${buildingDetail(jb, C)}
+      ${here.length ? `<h5>Works here · ${here.length}</h5>${here.map(u => fitRow(u, jb, true)).join('')}` : ''}
+      <h5>Who fits · ${fits.length}</h5>${fits.slice(0, cut).map(u => fitRow(u, jb)).join('') || '<div class="rest">Nobody free has the skill.</div>'}
+      ${fits.length > cut ? `<div class="rest">and ${fits.length - cut} more who fit less well.</div>` : others > 0 ? `<div class="rest">${others} others ${jb.skill ? 'have no ' + jb.skill : 'cannot come'}${jb.mercs ? ', are thralls' : jb.thr ? ', are mercs' : ''} or are away.</div>` : ''}`;
+  } else {
+    const work = U.filter(u => u.job && u.st === 'ok'), away = U.filter(u => u.st !== 'ok'), rows = U.length <= 16;
+    side = `<header><b>Company</b><span>${U.length} · Morale allows level ${X.mc}</span></header>
+      ${idle.length ? `<h5>Idle · ${idle.length}</h5>${idle.map(unitRow).join('')}` : ''}
+      <h5>Working · ${work.length}</h5>${rows ? work.map(unitRow).join('') : `<div class="faces">${work.map(faceChip).join('')}</div>`}
+      ${away.length ? `<h5>Away · ${away.length}</h5>${rows ? away.map(unitRow).join('') : `<div class="faces">${away.map(faceChip).join('')}</div>`}` : ''}
+      ${rows ? '' : '<div class="rest">Click a face for its skills, caps and where it fits.</div>'}`;
+  }
+  const st = document.getElementById('stage');
+  st.className = 'stage sc-' + cur; st.style.setProperty('--lanes', X.lanes.length);
+  st.innerHTML = `
+  <div class="top"><h4>Jobs</h4><span class="wk">${X.week}</span>${mid}<span class="sp"></span>
+    <button type="button" class="tbtn fill" data-act="fill" ${idle.length ? '' : 'disabled'}>Fill the idle (${idle.length})</button><button type="button" class="tbtn end" data-act="end">End week ▸</button></div>
+  <div class="board">${lanes}</div><aside class="side">${side}</aside>`;
+  if (flash) { const el = st.querySelector(`[data-b="${flash}"]`); if (el) el.classList.add('pop'); }
+}
+function assign(u, b) {
+  const no = refuse(u, b); if (no) { S.msg = no; S.hold = null; return render(); }
+  const ws = workers(b); if (ws.length >= b.places) ws[0].job = null; // a one-seat swap: the other goes to the bench
+  u.job = b.id; u.isNew = 0; S.hold = null; S.msg = ''; render(b.id);
+}
+const stage = document.getElementById('stage');
+stage.addEventListener('click', e => {
+  const t = e.target, a = t.closest('[data-act]'), fx = t.closest('[data-fix]'), go = t.closest('[data-go]'), uEl = t.closest('[data-u]'), bEl = t.closest('[data-b]');
+  S.msg = '';
+  if (a) {
+    const k = a.dataset.act;
+    if (k === 'fill') { let last = null; for (const u of idleOf()) { const id = bestFor(u, true); if (id) { u.job = id; u.isNew = 0; last = id; } } S.hold = null; return render(last); }
+    if (k === 'bench') { byId(S.hold).job = null; S.hold = null; return render(); }
+    if (k === 'clear') { S.hold = S.job = null; return render(); }
+    if (k === 'end') { S.msg = 'The mock stops here: the week report comes next.'; return render(); }
+  }
+  if (fx) { S.job = fx.dataset.fix; S.hold = null; return render(S.job); }
+  if (go && S.hold) return assign(byId(S.hold), bld(go.dataset.go));
+  if (uEl) {
+    const u = byId(uEl.dataset.u), jb = S.job && bld(S.job), onBoard = t.closest('.t');
+    if (jb && !onBoard && !refuse(u, jb)) return assign(u, jb);
+    if (jb && !onBoard && u.job === jb.id && u.st === 'ok') { u.job = null; return render(jb.id); } // "works here": back to the bench
+    S.hold = S.hold === u.id ? null : u.id; S.job = null; return render();
+  }
+  if (bEl) {
+    const b = bld(bEl.dataset.b);
+    if (S.hold) return assign(byId(S.hold), b);
+    S.job = S.job === b.id ? null : b.id; return render();
+  }
+  S.hold = S.job = null; render();
+});
+// drag: a face onto a building places it; a building onto another of its group reorders it
+let drag = null;
+stage.addEventListener('dragstart', e => {
+  const uEl = e.target.closest('[data-u]'), bEl = e.target.closest('[data-b]');
+  if (uEl && byId(uEl.dataset.u).st === 'ok') { drag = { u: uEl.dataset.u }; const u = byId(drag.u); for (const el of stage.querySelectorAll('.t')) el.classList.add(refuse(u, bld(el.dataset.b)) ? 'dim' : 'can'); }
+  else if (bEl) { drag = { b: bEl.dataset.b }; setTimeout(() => bEl.classList.add('drag')); }
+  else return e.preventDefault();
+  e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', drag.u || drag.b);
+});
+stage.addEventListener('dragover', e => {
+  const bEl = e.target.closest('[data-b]'); if (!drag || !bEl) return;
+  for (const el of stage.querySelectorAll('.t.ins')) el.classList.remove('ins');
+  if (drag.u) { if (!refuse(byId(drag.u), bld(bEl.dataset.b))) e.preventDefault(); }
+  else if (bEl.dataset.b !== drag.b && bld(bEl.dataset.b).d === bld(drag.b).d) { e.preventDefault(); bEl.classList.add('ins'); }
+});
+stage.addEventListener('drop', e => {
+  const bEl = e.target.closest('[data-b]'); if (!drag || !bEl) return; e.preventDefault();
+  const d = drag; drag = null;
+  if (d.u) return assign(byId(d.u), bld(bEl.dataset.b));
+  const from = B.findIndex(b => b.id === d.b), moved = B.splice(from, 1)[0]; B.splice(B.findIndex(b => b.id === bEl.dataset.b), 0, moved); render(d.b);
+});
+stage.addEventListener('dragend', () => { if (drag) { drag = null; render(); } });
+addEventListener('keydown', e => { if (e.key === 'Escape') { S.hold = S.job = null; S.msg = ''; render(); } });
+// tabs, and the screen scaled to the page (or shown at full size in a scrolling frame)
+const fit = document.getElementById('fit'), box = document.getElementById('box'), tabs = document.getElementById('tabs');
+let full = false;
+function scale() { const k = full ? 1 : Math.max(.75, Math.min(1, fit.clientWidth / 1920)); stage.style.setProperty('--k', k); box.style.width = 1920 * k + 'px'; box.style.height = 1080 * k + 'px'; fit.classList.toggle('full', full); }
+function show(sc, fresh) {
+  load(sc, fresh);
+  tabs.innerHTML = Object.entries(SC).map(([k, x]) => `<button type="button" class="tab" role="tab" id="tab-${k}" aria-selected="${k === cur}" data-sc="${k}">${x.tab}<small>${x.sub}</small></button>`).join('');
+  document.getElementById('lede').textContent = X.lede; render(); scale();
+}
+tabs.addEventListener('click', e => { const b = e.target.closest('[data-sc]'); if (b) show(b.dataset.sc); });
+addEventListener('resize', scale);
+document.getElementById('zoom').onclick = e => { full = !full; e.target.textContent = full ? 'Fit to the page' : 'Show at full size'; scale(); };
+document.getElementById('reset').onclick = () => show(cur, true);
+show('mid');
+}
+</script>
