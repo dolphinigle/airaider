@@ -44,9 +44,10 @@ section{padding-block:26px;border-top:1px solid var(--line)}
 .corr.stone{background:linear-gradient(#8c8a86,#6d6a66);box-shadow:inset 0 2px 0 #aaa7a1,0 2px 0 #3e3b37}
 .roof{left:312px;width:496px;top:40px;height:22px;background:linear-gradient(#7d3f2a,#5d2c1d);border-radius:6px 6px 0 0;box-shadow:0 3px 0 #3a1a10}
 .fg{transition:opacity .25s;pointer-events:none}
+.merc{pointer-events:none;filter:drop-shadow(0 0 1.5px rgba(255,255,255,.9)) drop-shadow(0 0 1px rgba(0,0,0,.6))}
 .pillar{object-fit:cover;object-position:top;pointer-events:none;filter:drop-shadow(0 0 2px rgba(0,0,0,.35))}
 .corrseg,.roofseg{background-repeat:no-repeat;background-position:left top;pointer-events:none}
-.corrseg{background-size:auto 72px}.roofseg{background-size:auto 40px}
+.corrseg{background-size:auto 60px}.roofseg{background-size:auto 46px}
 .fg img{width:100%;display:block}
 .flake{width:7px;height:7px;border-radius:50%;background:#fff;opacity:.85;box-shadow:0 0 0 1px rgba(120,150,190,.5)}
 .petal{width:9px;height:6px;border-radius:60% 40%;background:#ffc4d8}
@@ -244,20 +245,35 @@ function draw(){st.innerHTML='';
    else{const i=document.createElement('img');i.src=IMG('open-'+r.o);i.alt=r.n;d.appendChild(i);d.onclick=()=>lb(i.src);if(r.o==1)d.style.background='transparent';}
   } else if(S.art==='chibi'){d.className='room chibi';d.style.setProperty('--c',r.c);const i=document.createElement('img');i.src=IMG('chibi-'+r.k+'-t'+S.tier);i.alt=r.n;d.appendChild(i);const t=document.createElement('div');t.innerHTML='<div class="nm"></div><div class="tr"></div>';t.querySelector('.nm').textContent=r.n;t.querySelector('.tr').textContent='Tier '+['I','II','III','IV','V','VI'][S.tier-1];d.appendChild(t);}
   else{const i=document.createElement('img');i.src=IMG(r.k+'-t'+S.tier);i.alt=r.n;d.appendChild(i);d.onclick=()=>lb(i.src);}
-  if(S.art!=='chibi'){const pl=el('div','plate',{left:(r.x+36)+'px',top:(r.y+10)+'px'});pl.innerHTML='<span></span><small></small>';pl.querySelector('span').textContent=r.n;pl.querySelector('small').textContent=r.o?'open':['I','II','III','IV','V','VI'][S.tier-1];}
+  if(S.art!=='chibi'){const pl=el('div','plate',{left:(r.x+36)+'px',top:(r.y+18)+'px'});pl.innerHTML='<span></span><small></small>';pl.querySelector('span').textContent=r.n;pl.querySelector('small').textContent=r.o?'open':['I','II','III','IV','V','VI'][S.tier-1];}
  });
  const TR=r=>r.o?1:S.tier, PL=r=>r.y>=600?'below':'above';
  if(S.art==='chibi'){el('div','corr wood',{top:'308px'});el('div','corr wood',{top:'578px'});el('div','corr stone',{top:'848px'});}
  else{
-  [60,330,600].forEach(y=>{const row=ROOMS.filter(r=>r.y===y);[320,800,1280].forEach(x=>{const nb=row.filter(r=>r.x===x||r.x+480===x);const t=Math.max(...nb.map(TR));const d=el('img','pillar',{left:(x-29)+'px',top:(y-4)+'px',width:'58px',height:'236px'});d.src=IMG('pillars6-'+PL(row[0])+'-'+t);d.alt='';});});
-  ROOMS.forEach(r=>{el('div','corrseg',{left:r.x+'px',top:(r.y+270-52)+'px',width:'480px',height:'72px',backgroundImage:'url('+IMG('corridor6-'+PL(r)+'-'+TR(r))+')'});});
+  [60,330,600].forEach(y=>{const row=ROOMS.filter(r=>r.y===y);[320,800,1280].forEach(x=>{const nb=row.filter(r=>r.x===x||r.x+480===x);const t=Math.max(...nb.map(TR));const d=el('img','pillar',{left:(x-29)+'px',top:(y-4)+'px',width:'58px',height:'226px'});d.src=IMG('pillars6-'+PL(row[0])+'-'+t);d.alt='';});});
+  ROOMS.forEach(r=>{el('div','corrseg',{left:r.x+'px',top:(r.y+270-48)+'px',width:'480px',height:'60px',backgroundImage:'url('+IMG('corridor6-'+PL(r)+'-'+TR(r))+')'});});
   // the flat roof over the top floor's built rooms, each segment in its room's tier (point 838); an open foundation has none
-  ROOMS.filter(r=>r.y===60&&!r.o).forEach(r=>{el('div','roofseg',{left:(r.x-29)+'px',top:'26px',width:'538px',height:'40px',backgroundImage:'url('+IMG('roof6-'+TR(r))+')'});});
+  ROOMS.filter(r=>r.y===60&&!r.o).forEach(r=>{el('div','roofseg',{left:(r.x-29)+'px',top:'18px',width:'538px',height:'46px',backgroundImage:'url('+IMG('roof6-'+TR(r))+')'});});
  }
  const fg=(k,css,cls)=>{const d=el('div','fg '+(cls||''),Object.assign({opacity:S.art==='chibi'?0:FG[S.fg][k.startsWith('stairs')?0:1]},css));const i=document.createElement('img');i.src=IMG(k);i.alt='';d.appendChild(i);return d;};
- const stair=(k,lowerBottom)=>{const A=D.dims['anchor-'+k];const H=270/(A.bot-A.top);const walk=lowerBottom-34; /* feet stand mid-way across the walking band */const top=walk-270-A.top*H;fg(k,{left:'430px',top:top+'px',width:(H*A.w/A.h)+'px'},'stair');};
+ const stair=(k,lowerBottom)=>{const A=D.dims['anchor-'+k];const H=270/(A.bot-A.top);const walk=lowerBottom-32; /* feet stand on the walking line, mid-way across the walking band */const top=walk-270-A.top*H;fg(k,{left:'430px',top:top+'px',width:(H*A.w/A.h)+'px'},'stair');};
  stair('stairs12-'+S.tier,600); stair('stairs12-'+(6+S.tier),870);
- [['decor-4',150,'1150px',568],['decor-3',118,'230px',594],['decor-10',128,'360px',298],['decor-8',112,'1170px',298],['decor-1',58,'1180px',838],['decor-5',112,'340px',838],['decor-12',150,'110px',594],['decor-9',92,'900px',838]].forEach(([k,h,x,bot])=>{const d=fg(k,{left:x,height:h+'px',top:(bot-h)+'px'});d.querySelector('img').style.cssText='height:100%;width:auto';});
+ if(S.art!=='chibi'){
+  const MH=140; /* a merc's frame height against a 270 room (the figure about 135) */
+  const spr=(k,x,feet,flip,cls)=>{const d=el('img','merc '+(cls||''),{left:x+'px',top:(feet-MH*.985)+'px',height:MH+'px',transform:flip?'scaleX(-1)':''});d.src='img/units/'+k+'.webp';d.alt='';if(cls==='work'){const p=st.querySelector('.pillar');if(p)st.insertBefore(d,p);}return d;}; /* workers belong to the room layer: behind pillars, corridors and stairs */
+  /* at work: standing on the room's own floor, just behind the corridor */
+  spr('easterner-woman_cooking-work',520,330+270-50,0,'work');
+  spr('dragonkin-man_draconic-work-b',640,600+270-50,1,'work');
+  spr('elf-woman_holy-rest',1000,330+270-50,0,'work');
+  spr('northerner-man_weapon-and-shield-idle',430,60+270-50,1,'work');
+  /* walking along the corridors' walking line */
+  spr('westerner-woman_fire-magic-walk',1090,600-32,0);
+  spr('wolfkin-man_animal-companion-walk',660,870-32,1);
+  spr('orc-woman_two-handed-graceful-walk',860,330-32,0);
+  /* on the stairs: feet on the flight, part way up */
+  {const A=D.dims['anchor-stairs12-'+S.tier];const H=270/(A.bot-A.top);const W=H*A.w/A.h;const f=.45;spr('catkin-man_alchemy-walk',430+W*f-64,566-270*f,0);}
+ }
+ [['decor-4',150,'1220px',584],['decor-3',118,'230px',594],['decor-10',128,'340px',314],['decor-8',112,'1190px',314],['decor-1',58,'1200px',854],['decor-5',112,'340px',854],['decor-12',150,'110px',594],['decor-9',92,'880px',854]].forEach(([k,h,x,bot])=>{const d=fg(k,{left:x,height:h+'px',top:(bot-h)+'px'});d.querySelector('img').style.cssText='height:100%;width:auto';});
  const P={1:'petal',2:'mote',3:'leaf',4:'flake'}[S.season];for(let j=0;j<46;j++){const f=el('div',P+' fall',{left:(Math.random()*1640-40)+'px',top:(Math.random()*120-60)+'px',animationDuration:(7+Math.random()*7)+'s',animationDelay:(-Math.random()*12)+'s',pointerEvents:'none'});}
  fit();}
 function seg(id,key,num){document.querySelectorAll('#'+id+' button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#'+id+' button').forEach(x=>x.classList.toggle('on',x===b));S[key]=num?+b.dataset.v:b.dataset.v;draw();});}

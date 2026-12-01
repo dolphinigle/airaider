@@ -358,5 +358,20 @@
     "cost": 0.02832,
     "ms": 28145,
     "ok": true
+  },
+  {
+    "at": "2026-12-01T15:36:09.890Z",
+    "job": "roof6",
+    "model": "gpt-image-2.5-sunburst",
+    "size": "3072x1536",
+    "quality": "medium",
+    "ref": true,
+    "status": 200,
+    "in": 1850,
+    "inImg": 1296,
+    "out": 484,
+    "cost": 0.02766,
+    "ms": 39047,
+    "ok": true
   }
 ]

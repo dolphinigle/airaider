@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do one prompt template per art type, filled from scenario and building data and drawn at final quality, give a hold whose rooms, empty slots, icons, decorations, stairs and panorama read as one game?
 verdict: Yes, mostly. One template per type, filled from data, with a finished room attached as a style reference, gives rooms at final quality 8/10 (same room 9), empty slots that read as empty (8-9), icons that read as their room (9-10), clean trophies and stairs, and a panorama in the rooms' cel style after one re-roll (9). The composed hold reads as one game at 9/10; prop sprites against room scenes score 6 side by side. $1.16 for 12 calls at quality high.
-decisions: [D-1201, D-1202, D-1203, D-1204]
+decisions: [D-1201, D-1202, D-1203, D-1204, D-1205]
 commit: 28ea09bef         # the commit or tag of the code it ran on, if any
 ---
 
@@ -92,6 +92,15 @@ D-1103 point 833 (verbatim there): write the prompts with care for the style, sa
   - stairs are pinned to the walkways.
 
   Haiku: one game 7-8, walkway depth 5, decorations sit 6, roof fits 4-7.
+
+## Round 4 (D-1103 points 841-842; D-1205)
+
+- **The roof** is redrawn as a roofline (cornice plus parapet), at 3072x1536, medium, $0.028. A zero-context read first: openings in the parapet must be transparent, no wall below the cornice, no urns above the coping. On its own, Haiku reads it as a roof 3-7 (the stone battlement best); on the building, 6-7.
+- **The game's sprites** (`v5/public/img/units`, eight mercs): workers at their posts, a rest pose in the Dormitory, walkers on the corridors, a climber placed by the stair's anchor.
+- **The layers checked in the DOM:** rooms, workers, pillars, corridors, roof, stairs, walkers, decorations. One bug found and fixed: the Kitchen worker was drawn in front of the stairs.
+- **Lines:** the corridor's overhang is now 12 (it was 20), the name plates move down to 18, and decorations stand at the corridor's front edge.
+- **Haiku (page version 5):** sprites fit the rooms 7, workers on the floor, walkers on the walkway, the climber on the stair, the labels clear, one game 8.
+- **Spend:** with E-0426, $2.08 of $3, all at medium since point 835.
 
 ## Verdict
 

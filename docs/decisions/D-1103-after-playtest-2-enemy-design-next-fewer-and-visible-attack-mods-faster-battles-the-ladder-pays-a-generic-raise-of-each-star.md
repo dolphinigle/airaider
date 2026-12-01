@@ -1932,3 +1932,7 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 839. **The image cap rises to $3; the mistake named.** The designer, verbatim: "its fine you can use 3$" and "your mistake earlier was using HIGH quality". So: E-0426 and E-0428 together may spend up to $3 at medium; the error was running quality high (point 835's rule stands).
 
 840. **No handrails on the stairs.** The designer, verbatim: "dont have handrails i think". So: stair flights are drawn bare, with nothing above the steps (which also lets the game read the top tread from the picture's top edge).
+
+841. **Decorations in front of the walkers, a thinner floor separator, a roof that reads as a roof.** The designer, verbatim: "corridors look good, but the plants, chandelier and decoration is IN FRONT of where the spries is walking right? so they should be more to the front? also, i notice you put a floor separator, its too big, it covers some of the title like the kitchen 1. the roof also doesnt look like roofing. the rest looks fine." So: decorations stand at the corridor's front edge, in front of the walking line; the corridor's overhang into the room below shrinks so it never covers a room's name plate; the roof is redrawn to read as a roof; the rest of the slice stands.
+
+842. **Sprites in the slice.** The designer, verbatim: "i think you need to put sprites in the art slice you know where it is". So: the slice's hold shows the game's merc sprites (`v5/public/img/units`), working at their posts, walking the corridors and climbing a stair.

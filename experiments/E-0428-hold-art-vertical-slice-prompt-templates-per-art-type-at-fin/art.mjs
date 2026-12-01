@@ -55,7 +55,8 @@ const MERC = {
     above: ['rough grey log boards laid on a round log beam', 'honey-coloured planks on a squared timber beam with a red brick course below', 'grey flagstones on a dressed blue-grey stone ledge with black iron bolts', 'dark polished floorboards with a deep red runner on a carved dark wood beam with gold trim', 'white-and-gold marble on a gilded marble ledge', 'dark green-black marble with a softly glowing pale-blue band of simple repeating geometric marks along its front, silver trim'],
     below: ['packed brown earth held by rough timber edge boards', 'pale cream stone flags on a whitewashed ledge framed in honey timber', 'grey flagstones on a dressed blue-grey stone ledge with black iron bolts', 'a carved stone floor with a deep red runner on top, its front edge carved stone with dark wood and gold trim', 'white-and-gold marble on a gilded marble ledge', 'dark green-black marble with a softly glowing pale-blue band of simple repeating geometric marks along its front, silver trim'],
   },
-  tierRoof: ['rough grey logs laid flat under patched canvas and turf, a rough log edge', 'honey-coloured timber boards with a red clay tile edge and a low timber rail', 'grey stone slabs with a low dressed blue-grey stone parapet', 'dark polished wood with a carved wooden balustrade and gold trim', 'white-and-gold marble with a gilded marble balustrade', 'dark green-black marble with a silver balustrade and a softly glowing pale-blue band of simple repeating geometric marks'],
+  // point 841: a roofline (cornice + parapet), not a slab
+  tierRoof: ['a cornice of rough grey logs, and a parapet of rough stakes with turf and moss along its top', 'a cornice of squared honey-coloured timber beams, and a low parapet of planks capped with red clay tiles', 'a cornice of dressed blue-grey stone on corbels, and a crenellated stone parapet', 'a carved dark wood cornice with gold trim, and a turned dark wood balustrade', 'a white marble cornice with gilded mouldings, and a white-and-gold marble balustrade', 'a dark green-black marble cornice with a softly glowing pale-blue inlaid line of small repeating diamonds, and a silver balustrade'],
   tierPillars: {
     above: ['a rough grey log post on a flat stone, a rough log bracket', 'a square honey-coloured timber post on a red brick footing, a timber bracket', 'a blue-grey dressed stone pillar with black iron bands, a round stone capital', 'a dark polished wood column with gold trim on a stone base, a carved bracket', 'a white-and-gold marble column with a gilded capital', 'a dark green-black marble column inlaid with softly glowing pale-blue runes, a silver capital'],
     below: ['a rough timber prop on a brown rock footing, a timber cross-piece', 'a whitewashed pier framed in honey-coloured timber, a timber bracket', 'a blue-grey dressed stone pier, a round stone capital', 'a carved stone pier faced with dark polished wood and gold trim', 'a white-and-gold marble pier with a gilded capital', 'a dark green-black marble pier inlaid with softly glowing pale-blue runes, a silver capital'],
@@ -151,8 +152,8 @@ export const T = {
   roof6: (s) => [
     `Use: the flat roof on top of the rooms of ${s.owner}'s hold in a 2D side-view base-building game, at its six upgrade tiers, matching the rooms' tiers. It sits along the top of the highest floor of rooms; the game repeats a strip side by side to any length.`,
     STYLE_REF,
-    'Layout: six very wide, short horizontal strips stacked from top to bottom, each strip the full width of the picture and the same height, with thin transparent gaps between them. Order: the plainest at the top, each one richer, down to the richest at the bottom.',
-    'Every strip: a flat roof seen exactly from the side, flat on, no perspective: a thick flat roof slab along the bottom of the strip with a low parapet or trim along its top edge, filling the strip from its top to its bottom; the pattern repeats evenly and its left and right ends match, so strips can sit end to end with no visible join. No sloped roof, no chimneys, no towers, no scenery, no people.',
+    'Layout: exactly six very wide horizontal strips of equal height stacked from top to bottom, each strip the full width of the picture, with thin transparent gaps between them. Order: the plainest at the top, each one richer, down to the richest at the bottom.',
+    'Every strip: the top of a flat-roofed building seen exactly from the side, flat on, no perspective, like the roofline of a fortress or a town house: along the bottom, a thick cornice that juts out and forms the strip\'s bottom edge, with no wall below it; above it, a low parapet wall or balustrade with its coping along the top, as tall as the cornice is thick; the roof behind the parapet is flat, so nothing rises above the parapet. It fills the strip from its top to its bottom; the pattern repeats evenly and its left and right ends match, so strips can sit end to end with no visible join. No sloped roof, no chimneys, no towers, no scenery, no people.',
     ...s.tierRoof.map((t, k) => `${['Top', 'Second', 'Third', 'Fourth', 'Fifth', 'Bottom'][k]} strip: ${t}.`),
     STYLE, 'Background: fully transparent in the gaps between the strips.',
   ].join('\n'),
@@ -164,7 +165,7 @@ export const T = {
     'Layout: six very wide, short horizontal strips stacked from top to bottom, each strip the full width of the picture and the same height, with thin transparent gaps between them. Order: the plainest at the top, each one richer, down to the richest at the bottom.',
     'Every strip: seen from the front and a little above, at a gentle downward angle with no vanishing point, so the walking surface shows as a wide flat band across the top two thirds of the strip, deep enough for people and objects to stand on, and the floor\'s front edge fills the bottom third; the pattern repeats evenly and its left and right ends match, so strips can sit end to end with no visible join. No railings, no walls, no furniture, no scenery, no people.',
     ...s.tierCorridor[place].map((t, k) => `${['Top', 'Second', 'Third', 'Fourth', 'Fifth', 'Bottom'][k]} strip: ${t}.`),
-    STYLE, 'Background: fully transparent in the gaps between the strips.',
+    STYLE, 'Background: fully transparent in the gaps between the strips and in every opening of the parapets: between balusters, between merlons and between stakes.',
   ].join('\n'),
 
   pillars6: (s, place) => [
@@ -213,7 +214,7 @@ const JOBS = {
   decor: { p: () => T.decor(MERC, DECOR), size: '1536x1024', bg: 'transparent', ref: [REF_STYLE] },
   // round 1's stairs6 sheets (six a call, about twelve steps) were drawn by the earlier stairs6 template, now replaced
   stairs12: { p: () => T.stairs12(MERC), size: '3072x1536', bg: 'transparent', ref: [REF_STYLE] },
-  roof6: { p: () => T.roof6(MERC), size: '3072x1024', bg: 'transparent', ref: [REF_STYLE] },
+  roof6: { p: () => T.roof6(MERC), size: '3072x1536', bg: 'transparent', ref: [REF_STYLE] },
   'corridor6-above': { p: () => T.corridor6(MERC, 'above'), size: '3072x1024', bg: 'transparent', ref: [REF_STYLE] },
   'corridor6-below': { p: () => T.corridor6(MERC, 'below'), size: '3072x1024', bg: 'transparent', ref: [REF_STYLE] },
   'pillars6-above': { p: () => T.pillars6(MERC, 'above'), size: '1536x1024', bg: 'transparent', ref: [REF_STYLE] },

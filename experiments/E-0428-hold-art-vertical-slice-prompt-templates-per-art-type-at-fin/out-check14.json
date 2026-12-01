@@ -1,0 +1,33 @@
+{
+ "r5-t2": {
+  "sprites_scale_fits_rooms": 7,
+  "workers_stand_on_room_floor": true,
+  "walkers_feet_on_walkway": true,
+  "stair_climber_on_stairs": true,
+  "decorations_in_front_of_walkers": false,
+  "room_name_labels_clear": true,
+  "roof_reads_as_roof": 7,
+  "looks_like_one_game": 8,
+  "layout_faults": [
+   "Top-right foundation walkway is grey stone while other walkways are wood",
+   "No decoration overlaps a walking sprite, so the in-front-of-walkers requirement can't be confirmed"
+  ],
+  "notes": "Painted rooms, stairs, and pillars read consistently. Workers sit on room floors and the stair climber is on the stairs. Roof on the top-left room reads clearly. Walker placement is plausible but the foreground layering is untested in this frame."
+ },
+ "r5-t5": {
+  "sprites_scale_fits_rooms": 7,
+  "workers_stand_on_room_floor": true,
+  "walkers_feet_on_walkway": true,
+  "stair_climber_on_stairs": true,
+  "decorations_in_front_of_walkers": false,
+  "room_name_labels_clear": true,
+  "roof_reads_as_roof": 6,
+  "looks_like_one_game": 8,
+  "layout_faults": [
+   "Ornate candelabra and plant decorations sit behind or beside the walking sprites rather than in front of them",
+   "Roof strip on top-left room is a thin balustrade band and reads more like a ledge than a roof"
+  ],
+  "notes": "Labels are clear and the stair climber is on the stairs. Sprites are slightly large for the room height. Painted style is consistent across rooms and the autumn sky and ground look cohesive."
+ },
+ "_cost": 0.0024
+}
