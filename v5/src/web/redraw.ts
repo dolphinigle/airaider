@@ -9,11 +9,14 @@ import { artInput } from '../unitart/input';
 import { pushToast } from './kit';
 
 export interface Redraw { step: number; of: number; label: string; error?: string }
-interface Job { view: Redraw; week: number; send: (c: Choice) => void }
+interface Job { view: Redraw; week: number; send: (c: Choice) => void; seed: number | null }
 interface JobReply extends Redraw { done: boolean; result?: { look: UnitLook; art: ArtSet } }
 
 const POLL_MS = 1500;
 const jobs = new Map<string, Job>(), subs = new Set<() => void>();
+/** The open game's seed (App sets it): merc ids repeat across games, so a redraw started in one game is not kept in another. */
+let gameSeed: number | null = null;
+export const redrawGame = (seed: number | null): void => { gameSeed = seed; };
 let snap: ReadonlyMap<string, Redraw> = new Map();
 const changed = (): void => { snap = new Map([...jobs].map(([id, j]) => [id, j.view])); for (const f of subs) f(); };
 const fail = (id: string, name: string, text: string): void => {
@@ -24,7 +27,7 @@ const fail = (id: string, name: string, text: string): void => {
 /** Start redrawing a merc (no-op while its redraw runs). `send` and `week` deliver the result; an open card refreshes them (bindRedraw). */
 export async function startRedraw(m: Merc, week: number, send: (c: Choice) => void, base = '/ai'): Promise<void> {
   if (jobs.has(m.id)) return;
-  const job: Job = { view: { step: 0, of: 1, label: 'Starting' }, week, send };
+  const job: Job = { view: { step: 0, of: 1, label: 'Starting' }, week, send, seed: gameSeed };
   jobs.set(m.id, job); changed();
   let id: string;
   try {
@@ -43,6 +46,7 @@ export async function startRedraw(m: Merc, week: number, send: (c: Choice) => vo
     if (j.error) return fail(m.id, m.name, j.error);
     if (j.done && !j.result) return fail(m.id, m.name, 'no art came back');
     if (j.done && j.result) {
+      if (job.seed !== gameSeed) return fail(m.id, m.name, 'another game is open now, so the new art is not kept');
       jobs.delete(m.id); changed();
       const art: ArtSet = { ...j.result.art, week: job.week };
       job.send({ id: 'artDrawn', label: 'New art', cmd: { t: 'artDrawn', merc: m.id, look: j.result.look, art } });

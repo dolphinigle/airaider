@@ -35,8 +35,9 @@ function current(m: Merc, field: Field): string {
  */
 export function Edit({ m, field, send, what, children }: { m: Merc; field: Field; send: Send; what: string; children: ReactNode }) {
   const [open, setOpen] = useState(false), [v, setV] = useState('');
+  const t = field === 'height' ? artTable(traitOf(m, 'race'), traitOf(m, 'gender')) : undefined;
   const start = (): void => { setV(current(m, field)); setOpen(true); };
-  const ok = field === 'archetype' ? !!v.split(',')[0]?.trim() : !!v.trim();
+  const ok = field === 'lore' || (field === 'archetype' ? !!v.split(',')[0]?.trim() : !!v.trim()); // an empty lore clears it
   const save = (): void => {
     if (!ok) return;
     send({ id: 'edit', label: `Change ${what}`, cmd: { t: 'edit', merc: m.id, field, value: v } });
@@ -57,14 +58,13 @@ export function Edit({ m, field, send, what, children }: { m: Merc; field: Field
       </select>
     </>;
   } else {
-    const t = field === 'height' ? artTable(traitOf(m, 'race'), traitOf(m, 'gender')) : undefined;
     input = <input className="txt" autoFocus aria-label={cap(what)} value={v} onKeyDown={keys} onChange={e => setV(e.target.value)}
       {...(field === 'height' ? { type: 'number', min: t?.minCm, max: t?.maxCm, step: 1 } : { maxLength: field === 'name' ? NAME_MAX : LORE_MAX })}
       placeholder={field === 'lore' ? 'a line of your own about them' : undefined} />;
   }
   return (
     <span className="mc-ed open" data-testid={`editing-${field}`}>
-      {input}{field === 'height' && <small className="note">cm</small>}
+      {input}{field === 'height' && <small className="note">{t ? `cm (${t.minCm} to ${t.maxCm})` : 'cm'}</small>}
       <IconBtn icon="✓" size="sm" kind="go" tip={['Save']} onClick={ok ? save : undefined} why="Type something first" />
       <IconBtn icon="✕" size="sm" tip={['Cancel']} onClick={() => setOpen(false)} />
     </span>

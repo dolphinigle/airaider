@@ -6,7 +6,7 @@ import { choices, newGame, step } from '../src/engine';
 import type { ArtSet, Choice, Merc, UnitLook } from '../src/engine/types';
 import { artBase, frameClass, isV3, mercFace, mercImg, mercPlay, sheetCm, shownCm } from '../src/web/look';
 import { mercSheetOf } from '../src/web/stage/assets';
-import { startRedraw } from '../src/web/redraw';
+import { redrawGame, startRedraw } from '../src/web/redraw';
 import { pushToast } from '../src/web/kit';
 
 vi.mock('../src/web/kit', async orig => ({ ...(await orig<typeof import('../src/web/kit')>()), pushToast: vi.fn() }));
@@ -86,6 +86,17 @@ describe('D-1215: the redraw client', () => {
     await startRedraw(m, 1, c => sent.push(c));
     expect(sent).toEqual([]);
     expect(toasts()).toEqual([`${m.name}'s redraw failed: The image call failed`]);
+  });
+  it('a redraw that finishes after another game opened is not kept (merc ids repeat across games)', async () => {
+    const sent: Choice[] = [], m = newGame({ seed: 4 }).roster.mercs[0]!;
+    vi.stubGlobal('fetch', (url: string) => (url.endsWith('/art/start') ? reply({ job: 'j3' }) : reply({ step: 11, of: 11, label: 'Done', done: true, result: { look: LOOK, art: ART } })));
+    redrawGame(4);
+    const run = startRedraw(m, 1, c => sent.push(c));
+    redrawGame(9);
+    await run;
+    redrawGame(null);
+    expect(sent).toEqual([]);
+    expect(toasts()[0]).toMatch(/another game is open now/);
   });
   it('a proxy that cannot draw art stores nothing', async () => {
     const sent: Choice[] = [];

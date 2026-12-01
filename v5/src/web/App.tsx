@@ -4,6 +4,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { speak } from './voice';
+import { redrawGame } from './redraw';
 import { sfx } from './sound';
 import { aiRequests, choices, eventBanner, newGame, prepPending, reportPending, step } from '../engine/index';
 import type { Choice, Command, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
@@ -190,6 +191,7 @@ export function App() {
   // a new screen opens at its top (the page keeps its scroll otherwise: a row clicked low on the Roster opened the card mid-page)
   const screenKey = game ? `${game.phase === 'run' || runHold ? 'run' : game.screen.name}:${game.screen.id ?? ''}` : '';
   useEffect(() => { window.scrollTo(0, 0); }, [screenKey]);
+  useEffect(() => redrawGame(game?.seed ?? null), [game?.seed]); // D-1215: a redraw lands only in the game it started in
   // while the run plays back, the top bar shows the week as it stood at departure: the engine resolves the week with the last
   // node, so the live state's gold, Morale and level cap would show the outcome before the fight on screen has played
   const runBar = useRef<GameState | null>(null);
