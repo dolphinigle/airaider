@@ -521,3 +521,9 @@ The designer, verbatim: "add todo for sound design in real game should have diff
 **Status:** open, the real game (D-1103 point 786) · **Reported:** 2026-12-01
 
 The designer, verbatim: "full game require: save slots pls add to todo" So the real game keeps several saves side by side: the player names, loads, overwrites and deletes a slot, each shown with its company, week and last-played time (v5 keeps one save).
+
+## FT-061 — Build and the building plots, redesigned to engage
+
+**Status:** open, in v5, later (D-1103 point 798) · **Reported:** 2026-12-01
+
+The designer, verbatim: "build and building plot needs to be redesigned later to make them more engaging, pls add todo in v5." So, in v5 and after the build menu's tree (point 797), the act of building and the Base's building plots (picking a plot, placing, moving, what a plot shows) get a redesign to make them more engaging (ui-language.md: gamified, juicy feedback, one screen).
