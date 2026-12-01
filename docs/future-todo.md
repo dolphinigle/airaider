@@ -555,3 +555,5 @@ The shipped game holds no provider keys. Clients send only their inputs (a unit'
 - returns finished assets or text.
 
 Today's v5 proxy (`v5/server`, `src/ai/proxy.ts`) is the seed: it forwards text calls for the prototype.
+
+This builds on D-0247 (every shipped AI call goes through our server; players spend AI tokens, an in-game currency, and can buy more) and D-0248 (a pack sells at about twice its provider cost). Point 857 adds the metering: each call takes tokens in proportion to what the server actually spent at the provider (its measured usage, such as image and text tokens, times our price), never a flat fee per call.
