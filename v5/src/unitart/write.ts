@@ -1,0 +1,135 @@
+// D-1209 (docs/design/unit-art.md section 4 step 2): the one look-writing call, a port of E-0429's write.py render: the merc's game
+// facts, its dealt body, height and trade, the numbered suggestions and pose ideas, the pose rules and the answer's shape. The
+// constants are write.py's, word for word; the Traits line is the merc's own traits (D-1212: Body type, Tall and Short among them).
+
+import type { Deal } from './deal';
+import type { ArtInput } from './input';
+
+/** P3's call: gpt-6-luna, reasoning medium, JSON mode (single-shot: an invalid answer ends the run). */
+export const WRITE_CALL = { model: 'gpt-6-luna', reasoning_effort: 'medium', response_format: { type: 'json_object' } } as const;
+
+export const SYSTEM = 'You design how a character in a fantasy mercenary game looks and poses in its art. You answer with JSON only.';
+const PEOPLE: Record<string, string> = {
+  northerner: '"a Nordic face" or "a Slavic face"', westerner: '"a European face" or "a Roman face"', easterner: '"a Japanese face", "a Chinese face" or "a Korean face"',
+  southerner: '"a Persian face", "an Indian face", "a Bedouin desert face", "a Polynesian islander face" or "a Mediterranean face"',
+};
+const RACE_WORD: Record<string, string> = { catfolk: 'catfolk', northerner: 'Northerner human', westerner: 'Westerner human', easterner: 'Easterner human', southerner: 'Southerner human' };
+/** D-0837: the fixed bulge phrase (build() puts it after the lower garment). */
+export const BULGE = 'whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape';
+const BODY_GLOSS: Record<string, string> = {
+  hunk: 'hunk (tall, broad shoulders, sculpted muscles)', bara: 'bara (huge thick muscles, a massive chest)', musclegut: 'musclegut (big muscles with a big round belly)',
+  bear: 'bear (big and heavy, a broad soft-muscled chest and belly)', lean: 'lean (slim, wiry muscle)', mature: 'mature (an older, solid build)',
+  slender: 'slender (slim and graceful)', curvy: 'curvy (an hourglass figure)', voluptuous: 'voluptuous (a full bust and wide hips)',
+  athletic: 'athletic (toned, sporty muscle)', thick: 'thick (heavy-set, a soft round belly, wide hips and thighs)',
+};
+const art = (w: string) => (/^[aeiou]/i.test(w) ? 'an ' : 'a ') + w;
+/** Python's str.capitalize: the first letter up, the rest down. */
+const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1).toLowerCase();
+export const SLOTS = ['splash', 'idle', 'windup', 'attack', 'hurt', 'victory', 'serious', 'leisure', 'rest', 'work'] as const;
+export const MOODS = ['neutral', 'happy', 'serious', 'shocked'] as const;
+const BOX: Record<string, string> = {
+  splash: 'the big full-body splash art, face turned to the viewer', idle: 'battle stance, facing right', windup: 'the moment before the attack',
+  attack: 'the signature attack to the right, in a box twice as wide', hurt: 'hit by a blow from the right', victory: 'the win pose',
+  serious: 'a hard, held pose', leisure: 'their own off-duty moment, held', rest: 'an off-duty rest, two frames A and B',
+  work: 'their trade, two frames A and B at the two ends of one motion',
+};
+
+function furLine(m: ArtInput): string | null {
+  const kin = m.race === 'wolfkin' ? 'wolf' : 'cat';
+  if (m.fur === 'furry') return `a furry anthro ${kin}: fur all over the body, a ${kin} muzzle, a tail`;
+  if (m.fur === 'ears') return `human-skinned, with ${kin} ears and a tail`;
+  if (m.fur === 'scales') return 'a scaled anthro dragon: scales all over, a dragon snout, horns and a thick tail';
+  if (m.race === 'wolfkin' || m.race === 'catfolk') return `human-skinned, with ${kin} ears and a tail`;
+  if (m.race === 'dragonkin') return 'human-skinned, with horns, a few scales and a dragon tail';
+  return null;
+}
+
+/** The writer's user message (SYSTEM is the system message). */
+export function renderWrite(m: ArtInput, d: Deal): { system: string; user: string } {
+  const g = m.gender, s = d.suggest, [he, his] = g === 'man' ? ['he', 'his'] : ['she', 'her'];
+  const weapon = m.battle.length ? m.weapon : undefined, style = m.styles[0] ?? '';
+  const fight = weapon ? `${m.battle.join(', ')}; style ${style}; game weapon "${weapon}"` : `no combat skill: ${he} fights with ${his} ${m.workSkills[0]} skill and its tool`;
+  const facts = [
+    `Name: ${m.name}. ${capitalize(art(RACE_WORD[m.race] ?? m.race))} ${g}, once ${art(m.background.toLowerCase())}.`,
+    `Traits: ${m.traits.join(', ')}.`,
+    `Archetypes: ${m.archetypes.join(', ')} (persona "${m.persona}").`,
+    `Lore: ${m.bio}` + (m.lore ? ` ${m.lore}` : ''),
+    `Fights with: ${fight}.` + (weapon ? ' Where the lore names another weapon, the game weapon is the one drawn.' : ''),
+    `Work skills: ${m.workSkills.join(', ')}.`,
+  ];
+  const fl = furLine(m);
+  const dealt = [
+    `Body type for the art: ${BODY_GLOSS[m.body] ?? m.body}. Height: ${m.heightCm} cm.` + (fl ? ` Species look: ${fl}.` : ''),
+    `Work trade: ${m.job} (the work pose is this trade's job).`,
+  ];
+  if (PEOPLE[m.race]) dealt.push(`People: the "face" field opens with one of ${PEOPLE[m.race]}, followed by a colon, and names the skin colour; the "body" field names the skin colour too.`);
+  if (g === 'man' && m.bulge) dealt.push('Lower garment: fitted trousers, breeches or a loincloth with nothing hanging over the front.');
+  const sug = [
+    'look (a character concept the art plays up: a short family label, a colon, one line about them):', ...s.look.map((x, i) => `  ${i + 1}. ${x.family}: ${x.twist}`),
+    'clothes (the outfit, top to boots):', ...s.clothes.map((x, i) => `  ${i + 1}. ${x.line}`),
+    'colours (choose three, main colour first; add your own "name #hex" where it fits better):', '  ' + s.colours.map((c, i) => `${i + 1}. ${c.name} ${c.hex}`).join('; '),
+  ];
+  const gw = weapon
+    ? `the full line of what ${he} carries, built around ${his} game weapon "${weapon}": pick a suggestion when it fits that weapon, else write your own around it`
+    : `the ${m.workSkills[0]!.toLowerCase()} tool ${he} carries, since ${he} has no weapon`;
+  sug.push(`gear (${gw}):`, ...s.gear.map((x, i) => `  ${i + 1}. ${x.line}`));
+  const pz: string[] = [];
+  for (const slot of [...SLOTS, ...MOODS.map(x => `face-${x}`)]) {
+    const opts = d.poses[slot] ?? [];
+    pz.push(`${slot} (${BOX[slot] ?? `portrait, ${slot.slice(5)} mood`}):`);
+    // the hurt ideas end with both genders' tears ("; his top bursts open on the chest, her sleeves tear"): the rules give this merc's own
+    pz.push(...opts.map((a, i) => `  ${i + 1}. ${a.name}: ${slot === 'hurt' ? a.line.split(';')[0] : a.line}`));
+  }
+  const hurt = g === 'man'
+    ? 'his top bursts open on the chest' + (m.fur === 'furry' ? ' (fur under it)' : m.fur === 'scales' ? ' (scales under it)' : '') + ' (if he is bare-chested, his straps and cords tear instead), tears on sleeves and trouser legs; the lower garment stays on and whole'
+    : 'tears on her sleeves, outer layer (coat, cloak, sash) and stockings or trouser legs below the knee; her top and skirt stay whole';
+  const bodyWeapon = style === 'Natural weapons' || style === 'Unarmed';
+  const noun = bodyWeapon ? `${his} ${weapon}` : weapon ? `the ${weapon}` : `${his} tool`;
+  const place = bodyWeapon
+    ? `Show ${noun} in every pose, bared, curled or flexed: they are part of ${his} body.`
+    : `Name ${noun} and its place in every pose: in hand, at the hip, slung on the back, or leaning upright against the body.` + (weapon ? '' : ` ${capitalize(his)} tool is both ${his} weapon and ${his} work tool.`);
+  const rules = [
+    `Each pose line is 15 to 30 words and says the stance with the feet, where each hand is, where ${noun} ${bodyWeapon ? 'are' : 'is'}, and the look on the face.`,
+    `The ideas say "the weapon" or "the focus" for whatever is carried: write ${noun} there, and leave out any part of an idea that does not fit ${bodyWeapon ? 'them' : 'it'}.`,
+    `The figure faces right; blows come from the right. ${capitalize(he)} is alone in every box; a companion (an animal or spirit that moves on its own) appears only if the gear names one.`,
+    'The splash is its own big panel. Every other box except the attack is narrow, taller than wide: long weapons stand upright close to the body, and hands, weapons and effects stay at head height or lower.',
+    place,
+    `The same outfit in every pose. Only hurt changes it, and the hurt line says what tears: ${hurt}.`,
+    'splash: a big dynamic full-body pose, moving across or to the side, the face to the viewer, no scenery.',
+    'attack and windup are one pair: choose the attack first (the body on the left, the strike or shot reaching right; any spell or weapon effect only a short burst just leaving the hand or weapon, as the game adds the big effects), then a windup in the same stance with the weapon or spell drawn back upright or across the body.',
+    'rest: a compact sitting, kneeling, leaning or standing rest about as wide as standing; frame A and frame B are one small change each (a sip, then a sigh). In a skirt: seiza or legs folded to one side.',
+    'work: the trade\'s real job with one tool and at most one small object; frame A and frame B are the two ends of one motion, each naming the tool and the object.',
+    'For rest and work, "line" holds the pose, and the two frames go in "a" and "b".',
+    'leisure: one held moment from what they probably like, going by their lore and traits, with the count of what they hold ("one cup").',
+    'faces: one short expression each (8 to 16 words), in their own manner.',
+    'A grown adult, attractive and confident, safe for work. Props carry no readable writing. A tongue out in one pose at most.',
+  ];
+  const carried = !weapon ? `["<the noun of ${his} tool, e.g. pickaxe>"]` : bodyWeapon ? '[]' : '["<the noun of the weapon carried in every pose, e.g. staff>"]';
+  const P = (k: string, extra = '') => `  "${k}": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 15-30 words>"${extra}}`;
+  const ab = ', "a": "<frame A, 3-10 words>", "b": "<frame B, 3-10 words>"';
+  const shape = ['{',
+    ' "look": <number> or "<your own: a family label, a colon, one line about them, 10-25 words>",',
+    ' "clothes": <number> or "<your own outfit, top to boots, 25-45 words>",',
+    ' "colours": [<first>, <second>, <third>]   (each a number or your own "name #hex"),',
+    ' "gear": <number> or "<your own line, 5-15 words>",',
+    ` "carried": ${carried},`,
+    ' "name": "<the art label: race and fighting role in three or four words, e.g. Southerner brass stargazer; not the merc\'s own name>",',
+    ' "body": "<the build, 12-25 words, adult>",',
+    ' "face": "<hair or fur, skin, eyes and the features that make the face theirs, 20-35 words>",',
+    ' "details": "<one or two small marks or trinkets on the body, e.g. a scar, an earring; 5-12 words>",',
+    ' "expression": "<the look on the face in the splash, 5-10 words>",',
+    ' "posture": "" for a standing, leaping or lunging splash, or "kneeling", "crouching" or "sitting" for a low one,',
+    ' "poses": {', ...SLOTS.filter(k => k !== 'rest' && k !== 'work').map(k => P(k) + ','), P('rest', ab) + ',', P('work', ab), ' },',
+    ' "faces": {', ...MOODS.map(k => `  "${k}": {"from": <idea number> or "own", "line": "<8-16 words>"}` + (k !== 'shocked' ? ',' : '')), ' }', '}'].join('\n');
+  const user = [
+    'Design the art of this mercenary. The game already decided who they are. You decide how they look and pose, by their traits, archetypes, lore and fighting.',
+    'For look, clothes, colours and gear: pick a suggestion by its number, or write your own text when your own fits this merc better. For each pose: build it on one of its ideas (say which number in "from") and adapt the words to this merc, or write your own ("from": "own").',
+    '', 'THE MERC', ...facts,
+    '', 'DEALT BY THE GAME (use as given)', ...dealt,
+    '', 'SUGGESTIONS', ...sug,
+    '', 'POSE IDEAS', ...pz,
+    '', 'HOW TO WRITE THE POSES', ...rules.map(r => `- ${r}`),
+    '', 'ANSWER with JSON in this shape. Replace each <...> with your answer. A pick is a bare number without quotes; your own text goes in quotes. Example values: "look": 3; "look": "brawler: one line about them"; "colours": [3, 7, "sea teal #2a8f88"]; "from": 2; "from": "own".', shape,
+  ].join('\n');
+  return { system: SYSTEM, user };
+}

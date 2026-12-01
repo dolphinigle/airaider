@@ -112,15 +112,15 @@ export interface Merc {
 
 /** D-1215: a regenerated unit's art on disk (paths only, never bytes): `base` + '-idle.webp' etc. (e.g. 'img/gen/m12-lx3k/u'). */
 export interface ArtSet { base: string; drawnCm: number; week: number; checks: { ok: boolean; flags: string[] }; costUsd: number }
-/** D-1209, D-1211: the look one regenerate wrote (the unit-art build() fills it); each field's source is a dealt idea number or 'own'. */
+/** D-1209, D-1211: the look one regenerate wrote (src/unitart build() fills it). The pose and face lines live in `spec` (its poses, faces). */
 export interface UnitLook {
-  seed: number;
-  look: { look: string; clothes: string; gear: string; colours: { name: string; hex: string; source: string }[] };
-  carried?: string;
-  poses: Record<string, string>;
-  faces: Record<string, string>;
-  sources: Record<string, string>;
-  spec: Record<string, unknown>;
+  seed: number;            // the suggestion deal's seed
+  look: { look: string; clothes: string; gear: string; colours: { name: string; hex: string; source: number | string }[] };
+  carried?: string;        // the one carried noun every pose names (the spec's _kit)
+  /** look, clothes, gear: the suggestion's number, 'own' or 'missing'; a pose slot or 'face-<mood>': the pose idea's name, or 'own' */
+  sources: Record<string, number | string>;
+  bulgeAnchored?: boolean; // a large bulge: true when the phrase follows a lower garment, false when it was appended (absent: no bulge)
+  spec: Record<string, unknown>; // the E-0206 spec the prompts draw from (src/unitart ArtSpec)
 }
 
 /**

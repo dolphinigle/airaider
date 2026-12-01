@@ -114,7 +114,7 @@ describe('D-1216: edits are stored as typed, no AI call', () => {
 });
 
 describe('D-1215: the new art waits for Keep new / Keep old', () => {
-  const look: UnitLook = { seed: 1, look: { look: 'a', clothes: 'b', gear: 'c', colours: [] }, poses: {}, faces: {}, sources: {}, spec: {} };
+  const look: UnitLook = { seed: 1, look: { look: 'a', clothes: 'b', gear: 'c', colours: [] }, sources: {}, spec: {} };
   const art = (base: string): ArtSet => ({ base, drawnCm: 180, week: 1, checks: { ok: true, flags: [] }, costUsd: 0.06 });
   const drawn = (): GameState => {
     const s0 = newGame({ seed: 4 }), id = s0.roster.mercs[0]!.id, s = step(s0, { t: 'artDrawn', merc: id, look, art: art('img/gen/x/u') }).state;

@@ -1,0 +1,143 @@
+You design how a character in a fantasy mercenary game looks and poses in its art. You answer with JSON only.
+
+Design the art of this mercenary. The game already decided who they are. You decide how they look and pose, by their traits, archetypes, lore and fighting.
+For look, clothes, colours and gear: pick a suggestion by its number, or write your own text when your own fits this merc better. For each pose: build it on one of its ideas (say which number in "from") and adapt the words to this merc, or write your own ("from": "own").
+
+THE MERC
+Name: Firoz. A southerner human man, once a whaler.
+Traits: Lazy, Lustful, Proud, Weak, Scarred.
+Archetypes: braggart, narcissist (persona "Proud showboat").
+Lore: A scarred whaler who sings for his supper and saves his strength for the show.
+Fights with: Spirit, Ranged; style Unorthodox; game weapon "old brass astrolabe". Where the lore names another weapon, the game weapon is the one drawn.
+Work skills: Artistry, Cooking.
+
+DEALT BY THE GAME (use as given)
+Body type for the art: lean (slim, wiry muscle). Height: 177 cm.
+Work trade: Artistry (the work pose is this trade's job).
+People: the "face" field opens with one of "a Persian face", "an Indian face", "a Bedouin desert face", "a Polynesian islander face" or "a Mediterranean face", followed by a colon, and names the skin colour; the "body" field names the skin colour too.
+
+SUGGESTIONS
+look (a character concept the art plays up: a short family label, a colon, one line about them):
+  1. daddy: wayfinder who crosses the open sea by stars and swells and teaches every recruit one star a night
+  2. cool guy: desert guide who crosses the dunes by night without a star or a map, steering by the singing of the sand
+  3. jaded cynic: old rattle-shaker who has outlived everyone he knew, shakes their ghosts loose for company at night and complains about their snoring
+  4. stoic warrior: crucible-steel smith who keeps his recipe in his head and forges only one blade each new moon
+clothes (the outfit, top to boots):
+  1. a steel morion helmet, a sleeveless sea-green buff-leather militia jerkin laced over a loose white shirt with the sleeves rolled, a leather bolt baldric, fitted dark breeches, buckled shoes
+  2. a long hooded elven cloak of white swan feathers clasped with a silver leaf, over a fitted moss-green wool jerkin, a cream scarf, snug grey trousers, soft felt boots
+  3. a green-patinated copper breastplate embossed with old-empire wave and reed motifs over a long-sleeved white linen tunic, a broad turquoise-and-copper ritual collar, copper scale shoulder guards, fitted sand-coloured trousers, soft leather boots
+  4. bare-chested, a lei of yellow flowers, short frayed patterned wrap shorts knotted at the side, faded by years of sun, a woven palm hat, barefoot
+colours (choose three, main colour first; add your own "name #hex" where it fits better):
+  1. bull red #bc4a43; 2. sash turquoise #30c0b8; 3. turmeric #e0d818; 4. tattoo black #16161a; 5. storm violet #6a4ac0; 6. olive bough #6b6b2a; 7. smock white #f4f4ee; 8. ochre #c8842a; 9. sea blue #2a7fb0
+gear (the full line of what he carries, built around his game weapon "old brass astrolabe": pick a suggestion when it fits that weapon, else write your own around it):
+  1. a purse of haunted gold coins, pale coin-ghosts swirling out to seize the foe
+  2. a short miner's pick, and two knee-high glowing knocker spirits: lumpy little mine-goblins of grey light with big ears and tiny hammers
+  3. a beaded gourd rattle that shakes loose pale glowing wisps
+  4. a knee-high living clay tanuki statue in a straw hat, with a little plain unmarked sake flask tied at its belly
+
+POSE IDEAS
+splash (the big full-body splash art, face turned to the viewer):
+  1. mid-spin, weapon flung out wide: mid-spin on the ball of one foot, the weapon swung out wide in a gleaming arc, the clothes swirling, a sidelong look at the viewer
+  2. floating, magic circling the body: floating a hand's width off the ground, legs together, the focus in one hand, magic circling the body, hair drifting up, eyes on the viewer
+  3. on tiptoe, throwing pieces fanned high: on tiptoe, three throwing pieces fanned in one hand beside the head, the other hand on the hip, a vain smile at the viewer
+idle (battle stance, facing right):
+  1. hand on the planted weapon's top: feet apart, the weapon planted beside the right boot, one hand resting on its top, the other thumb hooked in the belt, a cool look right
+  2. hip cocked, hand on the hip: weight on one hip, feet apart, the weapon upright in one hand, the other hand on the hip, chin tilted, a knowing smile to the right
+  3. weapon upright at the side: feet apart, the weapon held upright at the right side by the grip, the free hand loose at the hip, a level look to the right
+windup (the moment before the attack):
+  1. spell forming over a drawn-back palm: feet apart, the focus in one hand, the other hand drawn back beside the ear with a spell forming over the palm, eyes narrowed right
+  2. throw cocked by the ear: side-on, front foot forward, the throwing weapon drawn back beside the ear, elbow up, the free arm pointed to the right to aim, eyes narrowed
+  3. focus up, power swelling at its tip: feet set apart, the focus held up before the chest in both hands, the magic gathering into a swelling ball at its tip, eyes right
+attack (the signature attack to the right, in a box twice as wide):
+  1. long lunge, thrust out level: a long lunge to the right, back leg straight, the weapon thrust out level at full reach, a thin gleam ending inside the box, eyes hard
+  2. focus thrust out, a stream of magic: standing on the left, feet apart, the focus thrust out to the right, a stream of the element pouring out level and ending inside the box
+  3. arm swept out, the companion leaps: standing on the left, one arm swept out in command, the companion or spirit leaping out to the right at full length, ending inside the box
+hurt (hit by a blow from the right):
+  1. a scandalized gasp, hand to the chest: knocked back onto the heels, a hand pressed to the chest, a scandalized gasp, the weapon held up
+  2. stumbling back, free arm flailing: stumbling back on one heel, the free arm flailing, the weapon clutched, a cartoon yelp
+  3. focus raised, its magic scattering: pushed back onto one heel, the focus raised before the face, its magic scattering, wincing
+victory (the win pose):
+  1. blown kiss and a wink: hip cocked with the feet crossed, blowing a kiss to the right from the fingertips with a wink, the weapon upright in the other hand
+  2. gloves pulled tight, a cruel smile: heels together, pulling one glove tight finger by finger at chest height, the weapon at the hip, eyes half-lidded, a sweet cruel smile
+  3. small curtsy or bow: a small curtsy or bow, one foot slid behind the other, one hand on the chest, the weapon held low at the side, a prim smile
+serious (a hard, held pose):
+  1. weapon planted, hands stacked on it: feet apart, the weapon planted point-down in front, both hands stacked on its top, chin down, a hard glare to the right
+  2. weapon pointed down at the foe: feet apart, the weapon pointed down toward the right, the free hand behind the back, the smile gone, a cold stare
+  3. one eye showing past the blade: side stance, feet apart, the weapon held upright a hand's width from the face, one narrowed eye showing past it to the right
+leisure (their own off-duty moment, held):
+  1. juggling three apples: Standing, feet apart, juggling three apples in an arc at chest height, the weapon slung on the back, eyes on the apples, a big grin.
+  2. one keepsake held up to the light: Standing, weight on one leg, one small keepsake held up to the light between two fingers, the weapon slung on the back, wide-eyed and hushed.
+  3. reading one small book: Standing, ankles crossed, one small book held open in one hand at chest height, the weapon leaning upright against the shoulder, a faint absorbed smile.
+rest (an off-duty rest, two frames A and B):
+  1. a small cup, sitting cross-legged: Sitting cross-legged, one small cup held in both hands at the chest, steam curling up, the weapon leaning upright against the shoulder. A: a small sip, eyes closed / B: the cup lowered, a contented sigh
+  2. seiza, fanning a flushed face: Kneeling on the heels, knees together, fanning the flushed face with one open hand, the weapon leaning upright against the shoulder. A: fanning fast, cheeks puffed / B: fanning slow, eyes closed
+  3. tearing into a roast leg: Sitting with one knee up, one roast leg of meat in one fist, the forearm on the knee, the weapon leaning upright against the shoulder. A: tearing off a big bite / B: chewing, a rumbling satisfied grin
+work (their trade, two frames A and B at the two ends of one motion):
+  1. a rhythm on a hand drum: Sitting cross-legged, one small hand drum on the knee, tapping out a beat, the weapon slung on the back, the head bobbing. A: both palms raised over the drum / B: both palms slapped down on the drum
+  2. playing a fiddle for the room: Standing, feet apart, one fiddle tucked under the chin, the bow sweeping the strings, the weapon slung on the back, swaying to the tune. A: the bow drawn down across the fiddle / B: the bow pushed back up the fiddle, the head tipped
+  3. juggling three balls for the room: Standing, feet apart, juggling three leather balls in an arc at chest height, the weapon slung on the back, eyes on the balls. A: two balls in the air, one in the hand / B: one ball in the air, one caught in each hand
+face-neutral (portrait, neutral mood):
+  1. a poised stage look: a poised stage look, the chin high, a knowing little smirk
+  2. a cool look down the nose: a cool look down the nose, one brow faintly raised
+  3. a cocky, lopsided half-grin: a cocky, lopsided half-grin, one brow cocked up
+face-happy (portrait, happy mood):
+  1. a big open-mouthed laugh: a big open-mouthed laugh, the eyes squeezed shut, the head tipped back
+  2. a haughty laugh behind the hand: a haughty laugh behind the back of one hand, the chin high
+  3. an earnest, proud blush: an earnest, proud smile, a small blush, the chest puffed out
+face-serious (portrait, serious mood):
+  1. a stern stare down the nose: a stern stare down the nose, the chin raised, the nostrils flared
+  2. cold, narrowed eyes: the eyes cold and narrowed, the mouth a thin, still line
+  3. a fierce, blazing glare: a fierce, blazing glare, the brows angled high, the teeth showing
+face-shocked (portrait, shocked mood):
+  1. a frozen smile, one eye twitching: a polite smile frozen in place, one eye twitching, a sweat drop sliding down
+  2. white-circle eyes, squiggle mouth: the eyes turned to big blank white circles, a squiggle mouth, a huge sweat drop
+  3. red to the ears, steam puffing: bright red to the ears, steam puffs rising, the eyes squeezed into arcs
+
+HOW TO WRITE THE POSES
+- Each pose line is 15 to 30 words and says the stance with the feet, where each hand is, where the old brass astrolabe is, and the look on the face.
+- The ideas say "the weapon" or "the focus" for whatever is carried: write the old brass astrolabe there, and leave out any part of an idea that does not fit it.
+- The figure faces right; blows come from the right. He is alone in every box; a companion (an animal or spirit that moves on its own) appears only if the gear names one.
+- The splash is its own big panel. Every other box except the attack is narrow, taller than wide: long weapons stand upright close to the body, and hands, weapons and effects stay at head height or lower.
+- Name the old brass astrolabe and its place in every pose: in hand, at the hip, slung on the back, or leaning upright against the body.
+- The same outfit in every pose. Only hurt changes it, and the hurt line says what tears: his top bursts open on the chest (if he is bare-chested, his straps and cords tear instead), tears on sleeves and trouser legs; the lower garment stays on and whole.
+- splash: a big dynamic full-body pose, moving across or to the side, the face to the viewer, no scenery.
+- attack and windup are one pair: choose the attack first (the body on the left, the strike or shot reaching right; any spell or weapon effect only a short burst just leaving the hand or weapon, as the game adds the big effects), then a windup in the same stance with the weapon or spell drawn back upright or across the body.
+- rest: a compact sitting, kneeling, leaning or standing rest about as wide as standing; frame A and frame B are one small change each (a sip, then a sigh). In a skirt: seiza or legs folded to one side.
+- work: the trade's real job with one tool and at most one small object; frame A and frame B are the two ends of one motion, each naming the tool and the object.
+- For rest and work, "line" holds the pose, and the two frames go in "a" and "b".
+- leisure: one held moment from what they probably like, going by their lore and traits, with the count of what they hold ("one cup").
+- faces: one short expression each (8 to 16 words), in their own manner.
+- A grown adult, attractive and confident, safe for work. Props carry no readable writing. A tongue out in one pose at most.
+
+ANSWER with JSON in this shape. Replace each <...> with your answer. A pick is a bare number without quotes; your own text goes in quotes. Example values: "look": 3; "look": "brawler: one line about them"; "colours": [3, 7, "sea teal #2a8f88"]; "from": 2; "from": "own".
+{
+ "look": <number> or "<your own: a family label, a colon, one line about them, 10-25 words>",
+ "clothes": <number> or "<your own outfit, top to boots, 25-45 words>",
+ "colours": [<first>, <second>, <third>]   (each a number or your own "name #hex"),
+ "gear": <number> or "<your own line, 5-15 words>",
+ "carried": ["<the noun of the weapon carried in every pose, e.g. staff>"],
+ "name": "<the art label: race and fighting role in three or four words, e.g. Southerner brass stargazer; not the merc's own name>",
+ "body": "<the build, 12-25 words, adult>",
+ "face": "<hair or fur, skin, eyes and the features that make the face theirs, 20-35 words>",
+ "details": "<one or two small marks or trinkets on the body, e.g. a scar, an earring; 5-12 words>",
+ "expression": "<the look on the face in the splash, 5-10 words>",
+ "posture": "" for a standing, leaping or lunging splash, or "kneeling", "crouching" or "sitting" for a low one,
+ "poses": {
+  "splash": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 15-30 words>"},
+  "idle": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 15-30 words>"},
+  "windup": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 15-30 words>"},
+  "attack": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 15-30 words>"},
+  "hurt": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 15-30 words>"},
+  "victory": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 15-30 words>"},
+  "serious": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 15-30 words>"},
+  "leisure": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 15-30 words>"},
+  "rest": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 15-30 words>", "a": "<frame A, 3-10 words>", "b": "<frame B, 3-10 words>"},
+  "work": {"from": <idea number> or "own", "line": "<your pose for this merc, adapted from the idea, 15-30 words>", "a": "<frame A, 3-10 words>", "b": "<frame B, 3-10 words>"}
+ },
+ "faces": {
+  "neutral": {"from": <idea number> or "own", "line": "<8-16 words>"},
+  "happy": {"from": <idea number> or "own", "line": "<8-16 words>"},
+  "serious": {"from": <idea number> or "own", "line": "<8-16 words>"},
+  "shocked": {"from": <idea number> or "own", "line": "<8-16 words>"}
+ }
+}

@@ -1,0 +1,121 @@
+// D-1214, D-1213 (docs/design/unit-art.md section 4 steps 4-5): the two image prompts of the accepted v76 setup, each written whole:
+// E-0206 prompt-final.mjs's fixed lines with E-0429's v76 changes (sep.mjs VARIANT=v76 for the splash and faces, sepsheet.mjs
+// VARIANT=v76 for the sheet). The text is the accepted one word for word: change it only after a zero-context read (D-1214).
+
+import type { ArtSpec } from './build';
+
+/** Call 1: images/generations, no template. */
+export const SPLASH_SIZE = '1024x1024';
+/** Call 2: images/edits on the template (separators and stand-ins, one file for every unit), with call 1's image as the look reference. */
+export const SHEET_SIZE = '1280x1008';
+export const SHEET_TEMPLATE = 't-v76.png';
+
+/** prompt-final DEFAULT_FACES: a face the writer left out or that failed the check. */
+export const DEFAULT_FACES = {
+  neutral: 'a calm, relaxed resting face, the mouth closed',
+  happy: 'a confident, self-assured grin, the chin up',
+  serious: 'a hard stare, the brows lowered, the jaw set',
+  shocked: 'eyes wide, the mouth open in a gasp, a big sweat drop on the brow, a flush across the cheeks',
+};
+/** prompt-final WINDUP: the wind-up line when the written one failed the check. */
+export const WINDUP = 'the moment before the attack in box 14, the weapon or arm drawn back';
+
+// ── prompt-final's fixed lines ──
+const STYLE = 'Style: modern anime cel-shaded illustration with smooth clean digital coloring. Crisp, sharp, clean lineart with controlled line weight. Flat color blocks with hard-edged cel shadows, glossy highlights and a strong rim light on the splash. Vivid saturated colors.';
+const RENDER = 'Rendering: richly detailed, hand-inked: bold dark outlines, dense ink hatching in the shadows of muscles, cloth and leather, textured strokes on hair and fur, painted shading layered over the cel shadows.';
+const ADULT = 'They are a grown adult in their mid-twenties or older, with a mature adult face and adult proportions.';
+const WHOLE = 'the clothes are whole and neatly tailored, every hem and cloth edge a clean, smooth, unbroken line';
+const NO_TEXT = 'Writing: any lettering on a prop, label, tag, scroll, banner, sign, brand or tattoo is drawn as abstract squiggles or plain marks, so no readable letters, digits or characters appear anywhere.';
+const SCALES = 'Scales: a fully scaled anthro dragon: the same scales cover the whole body, the chest, belly, arms, hands and legs included, with scaled, clawed hands and a thick dragon tail; the skin never shows.';
+const MINI = 'Style: stylized "mini" anime game sprites with compact heroic proportions about 3.5 heads tall: big head, broad body, big hands and feet, clearly a grown adult with a mature adult face and the same build (muscles, curves) as the splash; modern anime cel shading with crisp clean lineart, a thick dark outline of even weight, smooth flat cel colors with one hard shadow tone and one glossy highlight, vivid saturated colors, simple bold shapes that read at small size.';
+const IDLE_A = 'full body in three-quarter view facing right';
+const IDLE_B = 'the same stance breathing in: the chest heaved up, the shoulders raised, the hair, clothes and gear shifted with the breath, a clearly visible change from idle A, like a classic tactics-RPG battle sprite';
+const STEP = 'step: mid-stride walking to the right, the legs spread wide apart, the character\'s left leg in front, reaching forward with the heel down, and the other leg stretched back on its toes, the arms swinging opposite to the legs';
+const PASSING = 'passing: walking to the right, the legs together under the body, the far leg straight and carrying the weight, the near knee lifted and bent as that foot passes forward, the body at its highest, the arms close to the sides';
+const PROPS = 'The leisure, rest and work cells show only the character, what they hold and at most one small object: the game places them on a building tile that brings the furniture and the room.';
+
+// ── the subject, from the spec ──
+const COVERS: [string, RegExp][] = [['bodice', /\bbodice\b/], ['band', /\b(breast|chest)[- ]?band\b|\bbandeau\b/], ['shorts', /\bshorts\b/], ['leggings', /\bleggings\b/], ['underskirt', /\bunderskirt\b|\bunder-kimono\b/], ['hose', /\bhose\b/]];
+/** Every layer the outfit names is drawn, the covering under-layers by name (only the ones this outfit has). */
+const layers = (sp: ArtSpec): string => {
+  const c = (sp.clothes ?? '').toLowerCase(), have = COVERS.filter(([, re]) => re.test(c)).map(([n]) => n);
+  const list = have.length ? `, the ${have.join(have.length > 2 ? ', the ' : ' and the ').replace(/, the ([^,]*)$/, ' and the $1')} included` : '';
+  return `every layer the outfit names is drawn in full and opaque${list}${have.includes('shorts') ? ', the shorts cut with legs over the upper thigh' : ''}.`;
+};
+const kemono = (sp: ArtSpec) => (sp.furry ? ' with kemono (furry) heroes' : '');
+const ANTHRO: Record<string, string> = { wolfkin: 'anthro wolf', catkin: 'anthro cat' };
+const PERSONA_TEXT: Record<string, string> = { 'bishop cynic': 'bad-boy cynic', lecher: 'charming flirt' };
+const colorText = (cs: ArtSpec['colors']) => cs.map(c => (Array.isArray(c) ? c[0] : c)).join(', ').replace(/, ([^,]*)$/, ' and $1');
+const HUMAN_RACES = ['northerner', 'westerner', 'easterner', 'southerner'];
+// a human race says its people in the subject, from the face line's opener ("a Persian face: ..." -> ", a Persian man,")
+const people = (sp: ArtSpec) => { const m = HUMAN_RACES.includes(sp.race) && /^(an? [^:,;]+?) face\b/i.exec(sp.face ?? ''); return m ? `, ${m[1]} ${sp.gender},` : ''; };
+const who = (sp: ArtSpec) => `an attractive ${sp.name.toLowerCase()}${sp.furry === true && ANTHRO[sp.race] ? `, an ${ANTHRO[sp.race]} ${sp.gender},` : people(sp)} with ${sp.body}`;
+const persona = (sp: ArtSpec) => (sp.persona ? (PERSONA_TEXT[sp.persona.toLowerCase()] ?? sp.persona.toLowerCase()) + ' archetype, ' : '');
+const subjectFull = (sp: ArtSpec) => `${who(sp)}; ${sp.face}; ${sp.expression}; personality: ${persona(sp)}${sp.personality}; ${sp.details}; wearing ${sp.clothes}; carrying ${sp.gear}; color scheme: ${colorText(sp.colors)}`;
+/** D-0835: the sprite call leaves the bulge phrase out. */
+export const noBulge = (c: string) => c
+  .replace(/\s*(?:whose crotch area bulges(?: out big and heavy)?|with a huge, heavy bulge at the crotch that strains the cloth|the crotch bulging out huge and heavy),\s*hiding an? (?:large|massive|very large) genital inside it, smooth and rounded, never outlining its shape,?/gi, ',')
+  .replace(/,\s*,/g, ',').replace(/\s+,/g, ',').replace(/,(\s*)$/, '');
+const subjectShort = (sp: ArtSpec) => `${who(sp)}; ${sp.face}; ${persona(sp)}${sp.personality.split(';')[0]}; wearing ${noBulge(sp.clothes)}; carrying ${sp.gear}`;
+// a human-faced man keeps his own facial hair in every cell
+const FACIAL_HAIR = /\b(beard|moustache|mustache|stubble|goatee|sideburns)\b/i;
+const manFace = (sp: ArtSpec) => {
+  if (sp.gender !== 'man' || sp.furry === true || sp.furry === 'scales') return '';
+  const fh = (sp.face ?? '').split(/,\s*/).filter(x => FACIAL_HAIR.test(x) && !/clean-shaven|\bhead\b|\bscalp\b/i.test(x));
+  return fh.length ? ` In every cell, the hurt cell and the walk included, he keeps the splash's face with ${fh.join(' and ')}.` : '';
+};
+// a tail the body line names is said once for all cells
+const tailLine = (sp: ArtSpec) => {
+  const m = /\b(an? [^,;]*?\btail)\b/i.exec(sp.body ?? '');
+  return m && !/pony ?tail|hair/i.test(m[1]!) ? ` ${sp.gender === 'woman' ? 'Her' : 'His'} ${m[1]!.replace(/^an? /i, '')} shows clearly in every cell, out from under any cloak, cape or coat.` : '';
+};
+const ragged = (sp: ArtSpec) => /\b(torn|tattered|ragged|frayed|shredded|scorched|slashed)\b/i.test(sp.clothes);
+const hurtTears = (sp: ArtSpec) => sp.gender === 'man'
+  ? `sexy but safe for work: any garment over his chest bursts and rips open to show his chest${sp.furry === true ? ', covered in the same thick fur as the rest of him (fur under the tears, never bare skin)' : sp.furry === 'scales' ? ', covered in the same scales as the rest of him (scales under the tears, never bare skin)' : ''}; if he is bare-chested, his straps, cords and wraps tear instead, and the belt that holds up his lower garment stays fastened; more tears on sleeves, pant legs and outer layers, and the trousers, shorts or loincloth stay whole and in place from the belt to mid-thigh`
+  : 'sexy but safe for work: a few rips on the sleeves, the outer layer (coat, cloak, cape, sash) and the stockings or trouser legs below the knee, scuffs on the boots; the top stays whole, opaque and in place over the bust, and the skirt or dress, the shorts, leggings or underskirt under it, and any trousers stay whole and opaque from the waist to the knee';
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+
+/** Call 1: the splash on the left of one cyan line, four square faces stacked with gaps on its right (D-1213). */
+export function splashPrompt(sp: ArtSpec): string {
+  const f = { ...DEFAULT_FACES, ...(sp.faces ?? {}) };
+  const muzzle = sp.furry === true ? ', so the muzzle\'s length shows clearly' : sp.furry === 'scales' ? ', so the snout\'s length shows clearly' : '';
+  return [
+    `Use: one character's art for a Japanese anime mobile gacha game${kemono(sp)}: a full-body splash on the left and four face portraits of the same character in a column on the right.`,
+    `Subject: ${subjectFull(sp)}. ${ADULT}`,
+    ...(sp.furry === 'scales' ? [SCALES] : []),
+    'Layout: the only cyan (#00FFFF) line in the image is ONE thin straight vertical separator line running from the top edge to the bottom edge, 256 pixels from the right edge, with the splash on its left (768 pixels wide) and the faces column on its right (256 pixels wide). No outline around the image and no box or frame around the splash or around any face. Nothing touches or crosses the separator line.',
+    `Splash: the whole body from the top of the head (hair, ears and horns included) to the soles of the feet, and everything they hold, fits inside the left part with clear empty space all round: about a tenth of the image height empty above the head and below the feet, and empty space at both sides; nothing touches the image edge or the separator. Seen from a full-body distance with the camera near chest height, the face fully visible and turned toward the viewer. Pose: ${sp.poses.splash.replace(/[.\s]+$/, '')}.`,
+    `Faces: in the right column, four chest-up portraits of the same character stacked top to bottom, each portrait inside an unframed square area about 230 pixels wide, with clear empty gaps between them and no lines. In each, the whole head with its hair${sp.furry ? ', ears' : ''} and anything on it stays inside its square, with clear empty space above it; the portrait ends at the chest. The head is in three-quarter view, turned about 30 degrees to the right${muzzle}, the eyes looking at the viewer; the head and shoulders move with each expression. The same face, hair, outfit and colors as the splash, in the same style. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`,
+    ragged(sp) ? 'In the splash the clothes are worn exactly as described, no further damage.' : 'In the splash the clothes are whole and undamaged.',
+    cap(layers(sp)),
+    NO_TEXT,
+    STYLE,
+    RENDER,
+    'Background: fully transparent everywhere; the image holds only the separator line, the character, what they hold, their effects and the four portraits.',
+  ].join('\n');
+}
+
+/** Call 2: the 14-frame sheet drawn into the template, at the stand-ins' scale (D-1214: no size number). */
+export function sheetPrompt(sp: ArtSpec): string {
+  const p = sp.poses, r = p.rest, w = p.work;
+  // the subject names no height (the template's stand-ins carry the scale)
+  const subject = `Subject: ${subjectShort(sp)}. The same character, identical design, drawn fourteen times. ${ADULT}${manFace(sp)}${tailLine(sp)}`.replace(/,?\s*\d{3}\s*cm( tall)?/g, '');
+  return [
+    `The first input image is the empty sprite sheet at half size: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are and the cells' backgrounds transparent. Each cell holds a plain stand-in figure that shows the size, where the feet go and, in the wide cell, how far the attack's burst reaches: replace it with the character in that cell's pose, and leave no stand-in. The second input image is this character's splash art (left of its vertical cyan line) and four face portraits (right of it): draw the sprites as exactly this character, with the same face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} build, outfit, colors and gear.`,
+    `Use: one character's art sheet for a Japanese anime mobile gacha game${kemono(sp)}: fourteen animation sprites for a side-view auto-battler and a colony base.`,
+    subject,
+    'Layout: the image (1280 by 1008 pixels) is divided into cells by thin cyan (#00FFFF) separator lines between neighbouring cells, each running from edge to edge or to the line it meets; no outline around the image or any cell. Three rows of equal height. Top row: five narrow cells. Middle row: five narrow cells. Bottom row: three narrow cells, then one wide cell as wide as two narrow ones.',
+    `Top row, left to right: 1 idle A, ${IDLE_A}, ${p.idle}; 2 idle B, ${IDLE_B}; 3 leisure, ${p.leisure}; 4 rest A: ${r.pose}, ${r.a}; 5 rest B: the same pose, ${r.b}.`,
+    `Middle row, left to right: 6 serious, ${p.serious}; 7 hurt by a blow from the right, ${p.hurt}, the same face as every other cell (the same age, head shape, ears, skin or fur colour, hair, facial hair, glasses and markings), clothes torn and scuffed in this pose only (${hurtTears(sp)}); 8 victory, ${p.victory}; 9 work A, the work is ${w.trade.toLowerCase()}: ${w.pose}, ${w.a ?? 'the start of the motion'}; 10 work B, the same work with the same tool, object and carried items, at the other end of its motion (the arms, hands and tool clearly moved from work A, not just the face): ${w.b ?? 'the end of the motion'}. ${PROPS}`,
+    `Bottom row, left to right: 11 walk A, the weapon carried as in idle, ${STEP}; 12 walk B, the weapon carried the same way, ${PASSING}; 13 attack wind-up, ${p.windup ?? WINDUP}; 14 (wide) attack to the right, ${p.attack}.`,
+    'Each A and B pair, and the wind-up with the attack, are animation frames: the same character at the same size, the body in the same spot inside its cell (in the wide cell, at its left), only the pose changing. The walk alternates step, passing, step, passing, so its two frames have clearly different leg outlines. In the wide cell the attacker stands in the left half and strikes to the right. The wind-up and the attack show at most a short burst just leaving the hand or weapon, well inside the cell, like the wide cell\'s stand-in burst; the game adds the big effects later.',
+    'Size: in every cell draw the character at the stand-in\'s scale, one consistent size throughout (a sitting or crouching pose keeps that scale and is lower). The feet, the seat when sitting, and anything set on the ground rest on the cell\'s bottom edge; everything else stays inside its cell, clear of every line and every image edge. In the bottom row the cell\'s bottom edge is the image\'s bottom edge: the feet stand on it and no line is drawn there. A long weapon stays inside its cell, its top well below the top of the cell.',
+    ragged(sp)
+      ? 'Every cell wears the splash outfit, nothing taken off, added or changed; outside the hurt cell it looks exactly as in the splash, the same worn edges and no new tears.'
+      : `Every cell wears the splash outfit, nothing taken off, added or changed; outside the hurt cell ${WHOLE}.`,
+    `Outside the hurt cell, ${layers(sp)}`,
+    NO_TEXT,
+    MINI,
+    'Background: transparent in every cell; the image holds only the cyan separator lines, the figures, their tools and small effects.',
+  ].join('\n').replace(/\bboxes\b/g, 'cells').replace(/\bbox\b/g, 'cell'); // one word for the parts, the spec's own words too (as v76 drew)
+}
