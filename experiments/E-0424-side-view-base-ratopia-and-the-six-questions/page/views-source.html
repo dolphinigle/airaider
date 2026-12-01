@@ -1,0 +1,154 @@
+<title>Ratopia or RimWorld Base</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* VOICE everyday-work: one comparison for the designer's pick
+   IDEA the same company's base drawn twice, side-on and top-down, then each zoomed into the same room
+   PICTURE two full mocks of one base (same buildings, same mercs), two zoomed room mocks, a short verdict table
+   COLOUR parchment and wood like the game; mocks in their own terrain colours
+   TYPE Cinzel + Source Sans 3
+   LAYOUT the two big mocks stacked full width with a caption each; zooms side by side; the table last */
+:root{color-scheme:light dark;--bg:light-dark(#f3ece0,#16130f);--panel:light-dark(#fbf7ef,#201b16);--ink:light-dark(#2a2118,#efe6d6);--mut:light-dark(#6e604f,#a99a85);--rule:light-dark(#dccfb9,#3a3128);--gold:light-dark(#9a6b00,#e8b64a);--good:light-dark(#2f6b2a,#7fc96f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,44px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Cinzel,Georgia,serif;letter-spacing:-.01em;line-height:1.08;margin:0 0 10px;text-wrap:balance}
+h1{font-size:clamp(30px,4vw,44px)}
+h2{font-size:clamp(22px,2.5vw,28px)}
+p{margin:0 0 12px;max-width:75ch}
+.mut{color:var(--mut)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,2vw,24px)}
+.mock{background:#1b1712;border-radius:12px;padding:8px}
+.mock svg{display:block;width:100%;height:auto;border-radius:8px}
+.cap{font-size:14px;color:var(--mut);margin-top:6px}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;border:1px solid currentColor;margin:0 0 6px;color:var(--gold)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:700}
+td.w{font-weight:700;white-space:nowrap}
+.alt-band{background:var(--panel)}
+@media(max-width:900px){.pair{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+
+<section class="band"><div class="wrap">
+  <h1>One base, drawn two ways</h1>
+  <p>The same company in its late game, with the same buildings and the same mercs, drawn as Ratopia draws a base and as RimWorld does. The rooms in both are placeholders: the side-on rooms are plain shapes, and the top-down rooms are today's room pictures, which happen to be RimWorld's view already.</p>
+  <span class="tag">Ratopia: side-on cross-section</span>
+  <div class="mock"><svg id="r1" viewBox="0 0 800 600" role="img" aria-label="Ratopia-style side-on base"></svg></div>
+  <p class="cap">The village on the surface, halls dug below, a stair shaft in the middle. Each merc stands full size in the room they work in. Depth carries the land: soil, stone, the deep, and special cells such as the ore vein, spring, hot vent and cave. Undug rock shows its price.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <span class="tag">RimWorld: top-down, roofs off</span>
+  <div class="mock"><svg id="w1" viewBox="0 0 800 600" role="img" aria-label="RimWorld-style top-down base"></svg></div>
+  <p class="cap">Rooms seen from above, sharing walls along corridors, with the mine and prison cut into the mountain (the classic RimWorld mountain base). Fields, a stockpile and a graveyard sit outside the wall, and the river runs down the east side. Mercs are small pawns from above, each with a name.</p>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>Zoomed into the same room: the Kitchen</h2>
+  <div class="pair">
+    <div><div class="mock"><svg id="r2" viewBox="0 0 800 520" role="img" aria-label="Ratopia-style room view"></svg></div><p class="cap">Side-on: the room box drawn big, the cooks full size with their faces and poses, and the upgrades along the bottom.</p></div>
+    <div><div class="mock"><svg id="w2" viewBox="0 0 800 520" role="img" aria-label="RimWorld-style room view"></svg></div><p class="cap">Top-down: the same room seen from above, the cooks as pawns. Their faces and fit have to sit in a side panel, because from above the art shows the tops of their heads.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Side by side</h2>
+  <div class="scroll"><table>
+    <thead><tr><th></th><th>Ratopia (side-on)</th><th>RimWorld (top-down)</th></tr></thead>
+    <tbody>
+      <tr><td class="w">At a glance</td><td>A cutaway hold: who is in which room, at full size</td><td>A compound with a layout: rooms, corridors, fields, the wall</td></tr>
+      <tr><td class="w">Our character art</td><td>Uses our side sprites as they are</td><td>Needs top-down pawn art for every merc, thrall and foe at work, or pawn blobs</td></tr>
+      <tr><td class="w">Room art</td><td>Redrawn side-on (planned anyway)</td><td>Today's pictures already fit; redrawn per tier anyway</td></tr>
+      <tr><td class="w">Room view</td><td>The same box, zoomed; the merc's face and pose show</td><td>The same view, zoomed; faces only in a side panel</td></tr>
+      <tr><td class="w">Location</td><td>Depth: surface, soil, stone, deep, special cells</td><td>Neighbours: mountain, river, fields, forest</td></tr>
+      <tr><td class="w">Your own layout</td><td>Which room sits in which slot</td><td>Stronger: room shapes, corridors and where the wall runs read as yours</td></tr>
+      <tr><td class="w">One screen, about 30 rooms</td><td>Fits, at 7 × 5 slots</td><td>Fits only with small rooms; RimWorld's own bases scroll</td></tr>
+      <tr><td class="w">Matches the battle stage</td><td>Yes, the stage is side-on</td><td>No, a second camera to learn</td></tr>
+    </tbody>
+  </table></div>
+  <p class="mut" style="margin-top:12px">Both mocks use the same buildings and the same seven mercs. The rooms are placeholders in both.</p>
+</div></section>
+
+<script>
+{
+__HOLDLIB__
+__ROOMVIEW__
+hold(document.getElementById('r1'), true);
+roomView(document.getElementById('r2'));
+
+const IMG = __IMG__;
+// RimWorld view: top-down rooms (today's room art), shared walls, corridors, pawns from above
+function pawn(x, y, body, hair, name, o = {}) {
+  let g = `<g transform="translate(${x},${y})${o.r ? ` rotate(${o.r})` : ''}"><ellipse cx="0" cy="3" rx="${o.s || 7}" ry="${(o.s || 7) * 1.15}" fill="${body}" stroke="#1b1712" stroke-width="1.5"/><circle cx="0" cy="-5" r="${(o.s || 7) * .72}" fill="#f1c9a5" stroke="#1b1712" stroke-width="1.3"/><path d="M${-(o.s || 7) * .72},-5 a${(o.s || 7) * .72},${(o.s || 7) * .72} 0 0 1 ${(o.s || 7) * 1.44},0 z" fill="${hair}"/></g>`;
+  if (name) g += `<text x="${x}" y="${y + 20}" text-anchor="middle" font-size="9" font-weight="700" fill="#fff8e8" paint-order="stroke" stroke="#1b1712" stroke-width="2.5">${esc(name)}</text>`;
+  return g;
+}
+function rim(svg) {
+  let g = `<defs><clipPath id="rc"><rect width="1" height="1"/></clipPath><pattern id="rock" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#4d4a46"/><circle cx="4" cy="5" r="2" fill="#5d5a55"/><circle cx="12" cy="11" r="2.5" fill="#3e3b38"/></pattern><pattern id="floor" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#a69a86"/><rect width="12" height="1" fill="#8e8371"/><rect width="1" height="12" fill="#8e8371"/></pattern><pattern id="crop" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#6b4a2e"/><circle cx="5" cy="5" r="3" fill="#7fb24a"/></pattern></defs>`;
+  g += `<rect width="800" height="600" fill="#6e8f48"/>`;
+  seed = 17; for (let i = 0; i < 350; i++) g += `<circle cx="${rnd() * 800}" cy="${rnd() * 600}" r="${1 + rnd() * 2.2}" fill="${rnd() > .5 ? '#7d9e55' : '#5f7f3e'}" opacity=".7"/>`;
+  // the mountain: top-left, with rooms mined into it
+  g += `<path d="M0,0 L330,0 C320,60 300,110 250,150 C200,190 150,200 0,215 Z" fill="url(#rock)" stroke="#2f2d2a" stroke-width="3"/>`;
+  g += `<path d="M0,0 L330,0 C320,60 300,110 250,150 C200,190 150,200 0,215 Z" fill="#000" opacity=".18"/>`;
+  // river east
+  g += `<path d="M690,0 C660,120 735,220 700,330 C670,440 740,520 715,600 L800,600 L800,0 Z" fill="#4f93bd" stroke="#2f6688" stroke-width="2"/><path d="M676,0 C648,120 722,220 686,330 C656,440 726,520 701,600" fill="none" stroke="#d9c58f" stroke-width="10" opacity=".7"/>`;
+  // trees south-west
+  seed = 23; for (let i = 0; i < 30; i++) { const x = rnd() * 150, y = 430 + rnd() * 170, r = 9 + rnd() * 8; g += `<circle cx="${x + 2}" cy="${y + 3}" r="${r}" fill="#1f3a1c" opacity=".5"/><circle cx="${x}" cy="${y}" r="${r}" fill="#2f5a2a"/>`; }
+  // the outer wall
+  g += `<rect x="168" y="168" width="488" height="352" rx="4" fill="none" stroke="#8a8379" stroke-width="9"/><rect x="390" y="512" width="44" height="16" fill="#6e8f48"/><rect x="386" y="508" width="6" height="22" fill="#5e3b1e"/><rect x="432" y="508" width="6" height="22" fill="#5e3b1e"/>`;
+  // corridors
+  g += `<rect x="186" y="330" width="452" height="34" fill="url(#floor)"/><rect x="396" y="186" width="34" height="318" fill="url(#floor)"/>`;
+  // rooms: [x, y, w, h, img, name]
+  const R = [
+    [186, 186, 100, 70, 'messhall', 'Mess Hall'], [286, 186, 110, 70, 'dormitory', 'Dormitory'], [186, 256, 100, 74, 'tavern', 'Tavern'], [286, 256, 110, 74, 'commonroom', 'Common Room'],
+    [430, 186, 104, 72, 'kitchen', 'Kitchen'], [534, 186, 104, 72, 'guildhall', 'Guild Hall'], [430, 258, 104, 72, 'library', 'Library'], [534, 258, 104, 72, 'market', 'Market'],
+    [186, 364, 100, 70, 'workshop', 'Workshop'], [286, 364, 110, 70, 'smithy', 'Smithy'], [186, 434, 100, 70, 'infirmary', 'Infirmary'], [286, 434, 110, 70, 'warroom', 'War Room'],
+    [430, 364, 104, 70, 'reliquary', 'Reliquary'], [534, 364, 104, 70, 'shrine', 'Shrine'], [430, 434, 104, 70, 'warehouse', 'Storeroom'], [534, 434, 104, 70, 'trainingground', 'Training'],
+    // mined into the mountain
+    [40, 60, 96, 74, 'mine', 'Mine'], [150, 40, 96, 74, 'prison', 'Prison'],
+  ];
+  R.forEach(([x, y, w, h, k, n]) => {
+    g += `<svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="0 0 176 176" preserveAspectRatio="xMidYMid slice"><image href="${IMG[k]}" width="176" height="176"/></svg>`;
+    g += `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="#3a3632" stroke-width="5"/>`;
+    g += `<text x="${x + 5}" y="${y + 13}" font-size="9.5" font-weight="700" fill="#fff8e8" paint-order="stroke" stroke="#1b1712" stroke-width="2.5">${esc(n)}</text>`;
+  });
+  // doors onto the corridors
+  [[230, 326], [335, 326], [470, 326], [580, 326], [230, 360], [335, 360], [470, 360], [580, 360], [392, 220], [392, 290], [392, 400], [392, 470], [426, 220], [426, 290], [426, 400], [426, 470]].forEach(([x, y]) => g += `<rect x="${x}" y="${y}" width="${x === 392 || x === 426 ? 8 : 16}" height="${x === 392 || x === 426 ? 16 : 8}" fill="#8b6a42"/>`);
+  // a tunnel from the mountain rooms to the gate side
+  g += `<path d="M136,100 L170,100 M200,114 C220,150 230,170 236,186" stroke="#a69a86" stroke-width="12" fill="none"/>`;
+  // fields, stockpile, graves outside the wall
+  g += `<rect x="190" y="540" width="170" height="52" fill="url(#crop)" stroke="#4a3a28" stroke-width="2"/>` + label(275, 536, 'Farm field', { s: 10 });
+  g += `<rect x="460" y="540" width="120" height="50" fill="#6b5a3a" opacity=".35" stroke="#e0c890" stroke-dasharray="4 3"/>`;
+  for (let i = 0; i < 6; i++) g += `<rect x="${470 + (i % 3) * 34}" y="${548 + Math.floor(i / 3) * 20}" width="22" height="14" fill="#a8743f" stroke="#4a3520"/>`;
+  g += label(520, 536, 'stockpile', { s: 10 });
+  for (let i = 0; i < 3; i++) g += `<rect x="${600 + i * 18}" y="${120 + 0}" width="11" height="18" rx="2" fill="#cfc8bb" stroke="#5d5952"/>`;
+  g += label(625, 112, 'the fallen', { s: 10 });
+  g += label(80, 30, 'the mountain', { s: 12 });
+  // pawns at work and about
+  g += pawn(470, 230, '#c0392b', '#2b2b2b', 'Yunqiao') + pawn(500, 222, '#ecf0f1', '#f1d36b', 'Tavi');
+  g += pawn(570, 225, '#5d6d7e', '#e6e6e6', 'Ithil') + pawn(330, 400, '#7f8c8d', '#a05a2c', 'Riyuu') + pawn(90, 100, '#6c3483', '#3b2a1a', 'Sazros');
+  g += pawn(470, 296, '#f5f5f5', '#f1d36b', 'Sabinella') + pawn(410, 348, '#2e86c1', '#5b3a1e', 'Qianyun', { r: 90 }) + pawn(250, 565, '#8e6b3a', '#6b4b2a', 'Wolf');
+  svg.innerHTML = g;
+}
+rim(document.getElementById('w1'));
+
+function rimRoom(svg) {
+  let g = `<rect width="800" height="520" fill="#1b1712"/><svg x="30" y="30" width="460" height="460" viewBox="0 0 176 176"><image href="${IMG.kitchen}" width="176" height="176"/></svg><rect x="30" y="30" width="460" height="460" fill="none" stroke="#3a3632" stroke-width="10"/>`;
+  g += pawn(200, 260, '#c0392b', '#2b2b2b', '', { s: 20 }) + pawn(330, 330, '#ecf0f1', '#f1d36b', '', { s: 20 });
+  g += `<text x="200" y="300" text-anchor="middle" font-size="14" font-weight="700" fill="#fff8e8" paint-order="stroke" stroke="#1b1712" stroke-width="3">Yunqiao</text><text x="330" y="370" text-anchor="middle" font-size="14" font-weight="700" fill="#fff8e8" paint-order="stroke" stroke="#1b1712" stroke-width="3">Tavi</text>`;
+  g += `<rect x="510" y="30" width="260" height="460" rx="10" fill="#efe6d6"/><text x="530" y="62" font-size="20" font-weight="700" font-family="Cinzel,serif" fill="#2a2118">Kitchen · T2</text>`;
+  const face = (y, k, name, fit, col) => `${sprite(k, 530, y + 70, 70)}<text x="600" y="${y + 30}" font-size="15" font-weight="700" fill="#2a2118">${esc(name)}</text><text x="600" y="${y + 50}" font-size="13" fill="${col}">${esc(fit)}</text>`;
+  g += face(80, 'easterner-woman/cooking:idle', 'Yunqiao', 'Cooking 4 · great fit', '#2f6b2a') + face(170, 'elf-woman/holy:idle', 'Tavi', 'Cooking 1 · weak fit', '#9a6b00');
+  g += `<rect x="530" y="270" width="220" height="40" rx="8" fill="none" stroke="#2a2118" stroke-dasharray="5 4"/><text x="640" y="295" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2118">+ drag a merc</text>`;
+  ['Woodenware ✓', 'Pottery', 'Brick oven ▲'].forEach((t, i) => g += `<rect x="530" y="${330 + i * 48}" width="220" height="38" rx="8" fill="${i === 2 ? '#f2c230' : '#fbf7ef'}" stroke="#2b1d10"/><text x="640" y="${354 + i * 48}" text-anchor="middle" font-size="14" font-weight="700" fill="#2a2118">${esc(t)}</text>`);
+  svg.innerHTML = g;
+}
+rimRoom(document.getElementById('w2'));
+}
+</script>

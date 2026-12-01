@@ -1,0 +1,151 @@
+<title>Hold Access and Placement</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* VOICE everyday-work: answers to the designer's four points on the hold
+   IDEA the same small slice of the hold (two floors up, two dug down) drawn four ways to get between floors
+   PICTURE four slice mocks in a grid, then the placement table as the reference
+   COLOUR parchment and wood like the game; the placement kinds as four colour keys
+   TYPE Cinzel + Source Sans 3
+   LAYOUT the four mocks 2x2 with my pick marked; placement rules table; cost table */
+:root{color-scheme:light dark;--bg:light-dark(#f3ece0,#16130f);--panel:light-dark(#fbf7ef,#201b16);--ink:light-dark(#2a2118,#efe6d6);--mut:light-dark(#6e604f,#a99a85);--rule:light-dark(#dccfb9,#3a3128);--gold:light-dark(#9a6b00,#e8b64a);--good:light-dark(#2f6b2a,#7fc96f);--g:light-dark(#4f7a2c,#8fc96a);--u:light-dark(#7a4a9b,#c49ae8);--a:light-dark(#2f6f9b,#7fbde8);--b:light-dark(#8a5a1c,#e0b37a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,44px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Cinzel,Georgia,serif;letter-spacing:-.01em;line-height:1.08;margin:0 0 10px;text-wrap:balance}
+h1{font-size:clamp(28px,3.8vw,42px)}
+h2{font-size:clamp(22px,2.5vw,28px)}
+h3{font-size:17px;margin:8px 0 4px}
+p{margin:0 0 12px;max-width:75ch}
+.mut{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.opt .mock{background:#1b1712;border-radius:12px;padding:6px}
+.opt svg{display:block;width:100%;height:auto;border-radius:8px}
+.opt p{font-size:15px;margin:6px 0 0}
+.pick{color:var(--good);font-weight:700}
+.kinds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:12px 0 16px}
+.kind{border-top:5px solid;border-radius:8px;background:var(--panel);padding:10px 12px;font-size:14px}
+.kind b{display:block;font-size:15px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:700}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:999px;border:1px solid currentColor;white-space:nowrap}
+.alt-band{background:var(--panel)}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.kinds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+
+<section class="band"><div class="wrap">
+  <h1>Getting between floors without a ladder shaft</h1>
+  <p>Four ways to link the floors of the hold, each drawn on the same slice: two floors above ground and two dug below. In all four, walking stays animation only, so how mercs get between floors changes the look, never a number.</p>
+  <div class="grid">
+    <div class="opt"><div class="mock"><svg id="o1" viewBox="0 0 420 360" role="img" aria-label="Stairs inside the rooms"></svg></div><h3>A. Stairs inside the rooms <span class="pick">· my pick</span></h3><p>Each room has its own short stair in a back corner, up through a hatch, the way This War of Mine's cut-away house joins its floors. It reads like a real building, every room is its own way up, and no column is lost to a shaft. Mercs climb a room's stair as they walk to work.</p></div>
+    <div class="opt"><div class="mock"><svg id="o2" viewBox="0 0 420 360" role="img" aria-label="Built into a hillside"></svg></div><h3>B. Built into a hillside</h3><p>The hold sits against a slope. The floors above step back like a terraced village with stairs outside them, and the halls below open onto a switchback ramp cut in the rock face, like a dwarf hold. The most natural shape, but the slope takes about a column of the screen.</p></div>
+    <div class="opt"><div class="mock"><svg id="o3" viewBox="0 0 420 360" role="img" aria-label="A stair tower"></svg></div><h3>C. The keep's stair tower</h3><p>One stone tower in the middle with a spiral stair, the company's banner on top: the landmark and the way between floors in one. It is still a column, but it reads as a building, not a ladder.</p></div>
+    <div class="opt"><div class="mock"><svg id="o4" viewBox="0 0 420 360" role="img" aria-label="Doll's house, no drawn way"></svg></div><h3>D. Doll's house: no way drawn</h3><p>Rooms simply stack, with doors in their side walls. Mercs fade out of one door and in at the next, as in Darkest Dungeon's hamlet. The cleanest look and the most rooms on screen, but floors with no visible link can read as floating.</p></div>
+  </div>
+</div></section>
+
+<section class="band alt-band"><div class="wrap">
+  <h2>Where each building may stand</h2>
+  <p>Four kinds of place. A building that can stand both above and below ground gets two pictures per tier (point 805). A matching special cell gives one flat bonus; only the Mine needs one.</p>
+  <div class="kinds">
+    <div class="kind" style="border-color:var(--g)"><b>Ground floor</b>Needs open land and sky: fields, yards, places visitors walk into. Nothing stacks on top of the land itself.</div>
+    <div class="kind" style="border-color:var(--a)"><b>Above ground</b>Any floor from the ground up. Needs light or shows the company off: halls, shrine, studios.</div>
+    <div class="kind" style="border-color:var(--u)"><b>Below ground</b>Dug only: the mine, the torture chamber, the relic vault.</div>
+    <div class="kind" style="border-color:var(--b)"><b>Anywhere</b>Above or below; two pictures per tier. The Prison is here, as you said.</div>
+  </div>
+  <div class="scroll"><table id="place"></table></div>
+  <p class="mut" style="margin-top:8px">Count: 14 ground floor, 8 above ground, 3 below ground, 23 anywhere. That is 71 room pictures per tier, against 48 if every building had one.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>What redrawing every building and room costs on the Batch API</h2>
+  <p>Prices are gpt-image-2.5-sunburst's, measured in our own runs: a 1024×1024 sheet at low quality costs $0.004 on Batch (E-0415), and a medium 1024×1024 image costs $0.0087 (E-0213). Four tiers fit one 2×2 sheet, as today. The room view wants one wide picture per room and tier.</p>
+  <div class="scroll"><table id="cost"></table></div>
+  <p class="mut" style="margin-top:8px">Today's set, for comparison: 48 low-quality tier sheets, about $0.19 on Batch. High quality has not been priced in our runs. The newer 2.6 models have not been tried.</p>
+</div></section>
+
+<script>
+{
+__HOLDLIB__
+// a slice: 3 columns; floors: up 1, ground, below 1, below 2
+const SX = [20, 150, 280], SW = 120, RH2 = 70, FY = [24, 104, 194, 274];
+function sky(g) { return g + `<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc7e6"/><stop offset="1" stop-color="#dcecf2"/></linearGradient></defs><rect width="420" height="182" fill="url(#sk)"/><path d="M0,120 L60,70 L120,100 L200,55 L280,95 L360,60 L420,90 L420,182 L0,182 Z" fill="#8e95a3" opacity=".6"/><rect x="0" y="176" width="420" height="10" fill="#5f7f3e"/><rect x="0" y="186" width="420" height="90" fill="#6b4a2e"/><rect x="0" y="270" width="420" height="90" fill="#5b5650"/>`; }
+const ROOMS = [
+  [0, 0, 'Library', 'pres', 'brick', ['elf-woman/holy:idle'], '📚'], [1, 0, 'Guild Hall', 'pres', 'stone', [], '🏛️'], [2, 0, 'Salon', 'pres', 'brick', [], '🎻'],
+  [0, 1, 'Mess Hall', 'morale', 'brick', ['easterner-woman/cooking:idle'], '🍲'], [1, 1, 'Kitchen', 'farm', 'brick', [], '🥘'], [2, 1, 'Market', 'quest', 'wood', ['westerner-woman/fire-magic:idle'], '⚖️'],
+  [0, 2, 'Workshop', 'ind', 'wood', ['catkin-man/alchemy:work'], '🔨'], [1, 2, 'Prison', 'thr', 'stone', [], '⛓️'], [2, 2, 'Brewery', 'farm', 'wood', [], '🍯'],
+  [0, 3, 'Smithy', 'ind', 'stone', ['northerner-man/weapon-and-shield:work'], '⚒️'], [1, 3, 'Mine', 'ind', 'stone', ['dragonkin-man/draconic:work'], '⛏️'],
+];
+function rooms(dx = 0, skip = -1, shift = () => 0) { let g = ''; ROOMS.forEach(([c, f, n, cat, t, w, gl]) => { if (c === skip) return; const x = SX[c] + dx + shift(f, c), y = FY[f]; g += (f === 0 ? roof(x, y, SW, t) : '') + room(x, y, SW, RH2, { name: n, cat, tier: t, w, glyph: gl }); }); return g; }
+function undug(g, c, f) { return g + rock(SX[c], FY[f], SW, RH2, f === 2 ? 'soil' : 'stone', f === 2 ? 20 : 40); }
+// A: stairs inside rooms, in alternating back corners, through hatches
+(() => {
+  let g = sky(''); g += rooms(); g = undug(g, 2, 3);
+  const stair = (x, y, dir) => { let s = ''; const xs = k => dir > 0 ? x + k * 6 : x - k * 6 - 14; for (let k = 0; k < 6; k++) s += `<rect x="${xs(k)}" y="${y + RH2 - 15 - k * 9.5}" width="14" height="5" fill="#3b2614" stroke="#d9b98a" stroke-width="1"/>`; s += `<line x1="${xs(0) + 7}" y1="${y + RH2 - 28}" x2="${xs(5) + 7}" y2="${y + RH2 - 75}" stroke="#2b1d10" stroke-width="2"/>`; return s + `<rect x="${xs(5) - 3}" y="${y - 3}" width="20" height="6" fill="#1b120a"/>`; };
+  ROOMS.forEach(([c, f]) => { if (f === 0) return; g += stair(SX[c] + (f % 2 ? 4 : SW - 4), FY[f], f % 2 ? 1 : -1); });
+  g += label(210, 352, 'each room carries its own stair', { s: 11 });
+  document.getElementById('o1').innerHTML = g;
+})();
+// B: a hillside: rooms step back above ground; below opens onto a switchback ramp at the right
+(() => {
+  let g = sky('');
+  g += `<path d="M330,186 L330,60 C360,40 400,30 420,25 L420,360 L330,360 Z" fill="#7d6a52"/><path d="M330,186 L420,186" stroke="#5f7f3e" stroke-width="6"/>`;
+  ROOMS.forEach(([c, f, n, cat, t, w, gl]) => { if (c === 2 && f >= 2) return; const x = SX[c] - (f === 0 ? 0 : 0) + (f === 0 && c === 0 ? 0 : 0), y = FY[f]; if (f === 0 && c === 2) return; g += (f === 0 ? roof(x, y, SW, t) : '') + room(x, y, SW, RH2, { name: n, cat, tier: t, w, glyph: gl }); });
+  g += `<path d="M335,190 L405,230 L340,262 L405,300 L340,340" stroke="#a98a5c" stroke-width="12" fill="none" stroke-linejoin="round"/>`;
+  g += `<rect x="268" y="214" width="62" height="14" fill="#a98a5c"/><rect x="268" y="294" width="62" height="14" fill="#a98a5c"/>`;
+  for (let i = 0; i < 5; i++) g += `<rect x="${272 + i * 9}" y="${98 - i * 10}" width="14" height="4" fill="#5e3b1e"/>`;
+  g += `<path d="M280,60 L330,60" stroke="#5e3b1e" stroke-width="5"/>`;
+  g += label(370, 352, 'the ramp', { s: 11 }) + label(210, 18, 'terraces step back up the slope', { s: 11 });
+  document.getElementById('o2').innerHTML = g;
+})();
+// C: a central stair tower with the banner
+(() => {
+  let g = sky('');
+  ROOMS.forEach(([c, f, n, cat, t, w, gl]) => { if (c === 1) return; const x = c === 0 ? SX[0] : SX[2] + 10, y = FY[f]; g += (f === 0 ? roof(x, y, SW, t) : '') + room(x, y, SW, RH2, { name: n, cat, tier: t, w, glyph: gl }); });
+  g += rock(SX[2] + 10, FY[3], SW, RH2, 'stone', 40);
+  g += `<rect x="160" y="-10" width="100" height="370" fill="#8d877d" stroke="#2b1d10" stroke-width="3"/>`;
+  for (let r = 0; r < 26; r++) g += `<rect x="${160 + (r % 2) * 10}" y="${r * 14}" width="100" height="1" fill="#5f5a52"/>`;
+  for (let y = 20; y < 350; y += 46) g += `<path d="M175,${y} C215,${y + 6} 235,${y + 16} 245,${y + 23} C235,${y + 30} 215,${y + 40} 175,${y + 46}" stroke="#5e3b1e" stroke-width="7" fill="none"/>`;
+  g += `<rect x="207" y="-10" width="6" height="40" fill="#5e3b1e"/><polygon points="213,-8 248,2 213,12" fill="#b02e26"/>`;
+  g += sprite('elf-man/bow:idle', 196, 178, 46) + label(210, 352, 'the keep: stairs and landmark', { s: 11 });
+  document.getElementById('o3').innerHTML = g;
+})();
+// D: doll's house, doors only
+(() => {
+  let g = sky(''); g += rooms(); g = undug(g, 2, 3);
+  ROOMS.forEach(([c, f]) => { [SX[c] - 2, SX[c] + SW - 6].forEach(x => g += `<rect x="${x}" y="${FY[f] + RH2 - 34}" width="8" height="26" fill="#3b2614"/>`); });
+  g += `<g opacity=".45">${sprite('orc-woman/two-handed-graceful:idle', 262, FY[1] + RH2 - 8, 44)}</g>`;
+  g += label(210, 352, 'mercs fade between doors', { s: 11 });
+  document.getElementById('o4').innerHTML = g;
+})();
+
+const K = { g: ['Ground floor', 'var(--g)'], a: ['Above ground', 'var(--a)'], u: ['Below ground', 'var(--u)'], b: ['Anywhere', 'var(--b)'] };
+const P = [
+  ['Morale', [['Dormitory', 'b', ''], ['Mess Hall', 'b', ''], ['Tavern', 'b', 'a cellar tavern below'], ['Bathhouse', 'b', 'spring +X'], ['Laundry', 'b', ''], ['Infirmary', 'b', ''], ['Common Room', 'b', '']]],
+  ['Thralls', [['Prison', 'b', 'cave +X'], ['Torture Chamber', 'u', 'cave +X'], ['Captive Yard', 'g', ''], ['Thrall Mess', 'b', ''], ['Discipline Yard', 'g', ''], ['Training Pit', 'b', ''], ['Captive Market', 'g', 'buyers come in'], ["Broker's Hall", 'a', '']]],
+  ['Farmland', [['Farm', 'g', ''], ['Pasture', 'g', ''], ['Kitchen', 'b', ''], ['Brewery', 'b', 'spring +X'], ['Tailor', 'b', ''], ['Shrine', 'a', 'open to the sky'], ['Alchemy Lab', 'b', ''], ['Apothecary', 'b', ''], ['Scriptorium', 'a', 'needs daylight'], ['Atelier', 'a', 'needs daylight']]],
+  ['Industry', [['Work Yard', 'g', ''], ["Hunter's Lodge", 'g', 'at the wild edge'], ['Mine', 'u', 'on an ore vein only'], ['Smithy', 'b', 'hot vent +X'], ['Workshop', 'b', ''], ['Laboratory', 'b', '']]],
+  ['Prestige', [['Library', 'b', ''], ['Garden', 'g', ''], ['Guild Hall', 'a', 'shows the company off'], ['Museum', 'a', ''], ['Armory', 'b', ''], ['Salon', 'a', ''], ['Zoo', 'g', ''], ['Colosseum', 'g', ''], ['Warehouse', 'b', '']]],
+  ['Quests', [['War Room', 'b', ''], ['Market', 'g', 'on the street'], ['Arsenal', 'b', ''], ['Inn', 'g', 'travellers come in'], ['Reliquary', 'u', 'the vault, deep'], ['Training Ground', 'g', ''], ['Contracts Office', 'a', ''], ['Embassy', 'g', 'envoys come in']]],
+];
+const esc2 = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('place').innerHTML = '<thead><tr><th>Area</th><th>Building</th><th>Where</th><th>Special cell, or why</th><th class="n">Pictures per tier</th></tr></thead><tbody>' +
+  P.flatMap(([area, bs]) => bs.map(([b, k, note], i) => `<tr><td>${i ? '' : '<b>' + esc2(area) + '</b>'}</td><td>${esc2(b)}</td><td><span class="chip" style="color:${K[k][1]}">${esc2(K[k][0])}</span></td><td class="mut">${esc2(note)}</td><td class="n">${k === 'b' ? 2 : 1}</td></tr>`)).join('') + '</tbody>';
+
+const C = [
+  ['The hold\'s room tiles (2×2 tier sheets)', '71 sheets', 'low $0.28', 'medium $0.62'],
+  ['Roofs and fronts for rooms above ground', '45 sheets', 'low $0.18', 'medium $0.39'],
+  ['The room view, one wide picture per room and tier', '284 pictures', 'low $1.70', 'medium $3.70'],
+  ['Total', '', 'about $2.20', 'about $4.70'],
+  ['With about a quarter redrawn', '', 'about $2.80', 'about $5.90'],
+];
+document.getElementById('cost').innerHTML = '<thead><tr><th>What</th><th class="n">How many</th><th class="n">Low quality</th><th class="n">Medium quality</th></tr></thead><tbody>' + C.map((r, i) => `<tr>${r.map((c, j) => `<td${j ? ' class="n"' : ''}>${i >= 3 ? '<b>' + esc2(c) + '</b>' : esc2(c)}</td>`).join('')}</tr>`).join('') + '</tbody>';
+}
+</script>

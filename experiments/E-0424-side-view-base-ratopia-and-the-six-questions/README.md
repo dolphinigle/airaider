@@ -45,3 +45,12 @@ Proposed option 1, the Hold: a side-on slot grid on one screen (7 columns; a sur
 ## Next
 
 The designer's picks (slots or storeys; the special-cell bonus or gates only; digging by gold or by tier), then a design record and a build plan.
+
+## Follow-ups (2026-12-01)
+
+- **Both views mocked** (point 802-803; `page/views-source.html`): https://claude.ai/artifact/Cx9iUv2u4yNfKAyftYkdEd. The designer picked side-on (point 804, D-1193).
+- **Point 805 answered** (`page/access-source.html`, https://claude.ai/artifact/RwPjaP5ygps6tyHqrBxrTh):
+  - Four ways between floors without the ladder shaft: A, stairs inside each room through a hatch (This War of Mine; Claude's pick); B, built into a hillside with terraces and a ramp; C, a stair tower in the keep with the banner; D, a doll's house with doors only.
+  - Where each building may stand (Claude's proposal): 14 ground floor (fields, yards, places visitors enter), 8 above ground, 3 below ground (Mine on an ore vein only, Torture Chamber, Reliquary), 23 anywhere (the Prison among them, two pictures a tier): 71 room pictures a tier. Special-cell bonuses: spring (Bathhouse, Brewery), hot vent (Smithy), cave (Prison, Torture Chamber).
+  - Redrawing all building and room art on the Batch API (gpt-image-2.5-sunburst, our measured prices: low 1024 sheet $0.004 on Batch, E-0415; medium 1024 $0.0087, E-0213): 71 tier sheets for the hold, 45 roof sheets, 284 wide room-view pictures: about $2.20 at low quality and $4.70 at medium, about $2.80 and $5.90 with a quarter redrawn. High quality and the 2.6 models not priced.
+
