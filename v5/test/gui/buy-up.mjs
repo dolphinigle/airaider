@@ -48,7 +48,7 @@ const load = async () => {
 // 1. the Work Yard's own screen (D-1192): its second step, short of wood and stone (both on the stall)
 await load();
 await page.locator('[data-testid="plot"]').first().click(); // D-1192: the build menu, then the Work Yard's own screen
-await page.locator('[data-testid="built-Work Yard"]').first().click();
+await page.locator('[data-testid="built-Work Yard"]').first().click(); await page.locator('[data-testid="bm-open"]').click();
 await page.waitForSelector('[data-testid="rs-tree"][data-building="Work Yard"]');
 await page.locator('[data-testid="rs-tree"] [data-node="t2"]').first().click();
 const side = page.locator('[data-testid="rs-side"]');
@@ -88,7 +88,8 @@ await page.locator('.shead button:has-text("←")').first().click();
 await page.waitForSelector('.tile');
 const built0 = Object.keys((await save()).base.buildings).length;
 await page.locator('[data-testid="plot"]').click();
-const bb = page.locator('[data-testid="build"] .bm-card .topup-btn'); // D-1192: the build menu's 🛒 +N g
+await page.locator('[data-testid="build"] .bt-node[data-state="short"]').first().click(); // D-1103 point 797: pick the short node in the tree
+const bb = page.locator('[data-testid="build-picked"] .topup-btn'); // D-1192: its bar's 🛒 Buy & build
 check((await bb.count()) === 1, 'the build menu shows Buy & build for the short build');
 if (await bb.count()) {
   await shot('palette');

@@ -200,10 +200,19 @@ describe('no source, and a goods building at its make-until target', () => {
   });
 });
 
-describe('the build menu (D-1192)', () => {
-  it('has the five lanes with every building once; each card\'s build and door are listed on the Base screen', () => {
+describe('the build menu (D-1192; D-1103 point 797: a tree, each sector a specialisation)', () => {
+  it('has six sectors with every building once, each behind the one it needs; each card\'s build and door are listed on the Base screen', () => {
     const s = rich(), m = buildMenu(s), cs = choices(s);
-    expect(m.map(l => l.label)).toEqual(['Morale', 'Captives', 'Production', 'Prestige', 'Quests']);
+    expect(m.map(l => l.label)).toEqual(['Morale', 'Farmland', 'Industry', 'Prestige', 'Quests', 'Thralls']);
+    for (const x of m) x.cards.forEach((c, i) => { // tree order: a parent before its children, a child in its parent's sector
+      if (c.after) expect(x.cards.findIndex(y => y.building === c.after), c.building).toBeLessThan(i);
+      expect(c.depth, c.building).toBe(c.after ? x.cards.find(y => y.building === c.after)!.depth + 1 : 0);
+    });
+    const kitchen = m.flatMap(x => x.cards).find(c => c.building === 'Kitchen')!;
+    expect(kitchen).toMatchObject({ after: 'Farm', depth: 1 });
+    expect(m.find(x => x.name === 'farmland')!.cards.map(c => c.building)).toContain('Kitchen');
+    expect(m.find(x => x.name === 'industry')!.cards.map(c => c.building)).toEqual(['Work Yard', "Hunter's Lodge", 'Workshop', 'Mine', 'Smithy', 'Laboratory']);
+    expect(m.find(x => x.name === 'thralls')!.cards[0]!.building).toBe('Prison');
     expect(m.flatMap(l => l.cards.map(c => c.building)).sort()).toEqual([...LANE_BUILDINGS].sort());
     for (const c of m.flatMap(l => l.cards)) {
       expect(cs.find(x => x.id === c.door)?.cmd, c.building).toEqual({ t: 'open', screen: 'research', id: c.building });

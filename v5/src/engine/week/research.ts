@@ -3,7 +3,7 @@
 // no rule of their own, no s.rng draw, the state never changed. Both UIs draw them line for line:
 // - buildingTree: one building's tree in rows (Build, then each named step, then the repeatable gold row), every node with
 //   its roleplaying name (data/names.ts), one effect line made from the tree and params, its state, its cost chips and its choice id;
-// - buildMenu: the five lanes, each building's card with its one purchase (D-1192: the Prestige and the build together);
+// - buildMenu: the six sectors (a specialisation each), each building's card in tree order with its one purchase (D-1192: the Prestige and the build together; D-1103 point 797: a tree);
 // - previewBuy: a buy's before and after, from the engine itself (the state stepped by the buy's command, then the End-week
 //   projection read on both), so the UI does no maths;
 // - upkeep: the Prestige in use, newest first, with its switch off / on choices.
@@ -629,33 +629,61 @@ export function autoNode(s: GameState, building: string): RNode {
   return n;
 }
 
-// ------------------------------------------------------------ the build menu (D-1192)
+// ------------------------------------------------------------ the build menu (D-1192): a tree from the centre, a sector a specialisation
 
-/** One building in the build menu (D-1192, D-1103 points 778, 796: "which building you want to build?"): its picture and line, the
- *  one purchase (◆ and the build together) with its state, and the door to its own upgrade screen (`door`, rs<n>). */
+/** One building in the build menu (D-1192, D-1103 points 778, 796, 797): its picture and line, the building it waits on (`after`, its
+ *  research parent: the Kitchen behind the Farm), its depth from its sector's root, the one purchase (◆ and the build together) with its
+ *  state, and the door to its own upgrade screen (`door`, rs<n>). */
 export interface BuildCard extends Pick<RNode, 'state' | 'chips' | 'choice' | 'gate' | 'why' | 'topUp' | 'recipes' | 'recipeLine'> {
   building: string; lane: string; icon: string;
+  after: string | null;      // the building it waits on (its research parent; the first of an either-or), null for a root
+  depth: number;             // its research depth (0: a root, nearest the centre)
   built: boolean; tier: number; stepName: string;
   line: string;              // what it opens, makes or serves (built: its key number in words)
   ready: number;             // its upgrades that can be bought now (built)
   door: string;              // the choice id of its own upgrade screen (rs<n>)
 }
-export interface BuildLane extends Lane { cards: BuildCard[] }
+/** A sector of the build tree: one specialisation with its own name, icon and colour key (D-1103 point 797: "each area with tis own
+ *  specializtion, e.g., "thralls", "rpestige""), its cards in tree order (each parent before its children, depth first). */
+export interface BuildSector { name: string; label: string; icon: string; cards: BuildCard[] }
 
-/** The build menu: the five lanes, each building's card (built ones carry their key number and ▲ ready count; the rest their one purchase). */
-export function buildMenu(s: GameState): BuildLane[] {
-  return LANES.map(l => ({
-    ...l,
-    cards: RESEARCH.sections.find(x => x.name === l.name)!.nodes.filter(nd => BUILDINGS[nd.id]).map((nd): BuildCard => {
-      const t = buildingTree(s, nd.id), built = t.state === 'built';
-      const keyLine = built ? `${t.key.kind === 'goods' ? `${t.key.icon} ` : `${t.key.label} `}${n1(t.key.value)}${!t.key.unit ? '' : t.key.unit.startsWith('%') ? t.key.unit : ` ${t.key.unit}`}`.trim() : cardLine(nd.id);
-      const buy = buildBuy(s, nd.id);
-      return {
-        building: nd.id, lane: l.name, icon: t.icon, built, tier: t.tier, stepName: t.stepName, line: keyLine, ready: t.ready, door: researchId(nd.id),
-        state: buy.state, chips: built ? [] : buy.chips, choice: buy.choice, gate: built ? null : buy.gate, why: built ? [] : buy.why, ...(buy.topUp ? { topUp: buy.topUp } : {}), ...(built ? { recipes: [], recipeLine: '' } : recipesOf(nd.id, 'build')),
-      };
-    }),
-  }));
+/**
+ * The sectors (Claude's split from the buildings' roles, D-1103 point 797): the research lanes, the Captives lane named for what it
+ * is for (Thralls), and the Production lane split by its two roots into what they make: Farmland (the Farm's crops, food, cloth and
+ * remedies) and Industry (the Work Yard's wood, stone, metal and tools). Every building sits in the sector of its root, so a parent
+ * and its children share one.
+ */
+export const SECTORS: readonly { name: string; label: string; icon: string; lane: string; root?: string }[] = [
+  { name: 'morale', label: 'Morale', icon: RESOURCE_GLYPH.morale, lane: 'Morale' },
+  { name: 'farmland', label: 'Farmland', icon: '🌾', lane: 'Production', root: 'Farm' },
+  { name: 'industry', label: 'Industry', icon: '⚒️', lane: 'Production', root: 'Work Yard' },
+  { name: 'prestige', label: 'Prestige', icon: RESOURCE_GLYPH.prestige, lane: 'Prestige' },
+  { name: 'quests', label: 'Quests', icon: '🗺️', lane: 'Quest' },
+  { name: 'thralls', label: 'Thralls', icon: '⛓️', lane: 'Captives' },
+];
+/** A building's research root (its parent's parent ..., the first of an either-or). */
+const rootOf = (name: string): string => { let n = name; for (let k = 0; k < 9 && RESEARCH_NODES[n]?.parents[0]; k++) n = RESEARCH_NODES[n]!.parents[0]!; return n; };
+/** A building's sector (SECTORS' name). */
+export const sectorOf = (name: string): string => SECTORS.find(x => x.lane === laneOf(name) && (!x.root || x.root === rootOf(name)))?.name ?? 'quests';
+
+/** The build menu: the sectors, each building's card in tree order (built ones carry their key number and ▲ ready count; the rest their one purchase). */
+export function buildMenu(s: GameState): BuildSector[] {
+  const card = (id: string): BuildCard => {
+    const t = buildingTree(s, id), built = t.state === 'built';
+    const keyLine = built ? `${t.key.kind === 'goods' ? `${t.key.icon} ` : `${t.key.label} `}${n1(t.key.value)}${!t.key.unit ? '' : t.key.unit.startsWith('%') ? t.key.unit : ` ${t.key.unit}`}`.trim() : cardLine(id);
+    const buy = buildBuy(s, id);
+    return {
+      building: id, lane: laneOf(id), icon: t.icon, after: RESEARCH_NODES[id]?.parents[0] ?? null, depth: researchDepth(id), built, tier: t.tier, stepName: t.stepName, line: keyLine, ready: t.ready, door: researchId(id),
+      state: buy.state, chips: built ? [] : buy.chips, choice: buy.choice, gate: built ? null : buy.gate, why: built ? [] : buy.why, ...(buy.topUp ? { topUp: buy.topUp } : {}), ...(built ? { recipes: [], recipeLine: '' } : recipesOf(id, 'build')),
+    };
+  };
+  const all = LANE_BUILDINGS.filter(b => BUILDINGS[b]);
+  return SECTORS.map(x => {
+    const mine = all.filter(b => sectorOf(b) === x.name), out: string[] = [];
+    const walk = (b: string): void => { out.push(b); for (const c of mine) if ((RESEARCH_NODES[c]?.parents[0] ?? null) === b) walk(c); };
+    for (const r of mine.filter(b => !mine.includes(RESEARCH_NODES[b]?.parents[0] ?? ''))) walk(r);
+    return { name: x.name, label: x.label, icon: x.icon, cards: out.map(card) };
+  });
 }
 
 // ------------------------------------------------------------ the preview: a buy's before and after (the engine's own numbers)

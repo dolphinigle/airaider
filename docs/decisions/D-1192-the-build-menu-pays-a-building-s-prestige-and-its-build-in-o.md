@@ -28,6 +28,14 @@ Research was a step of its own: a building's research held its Prestige (D-0307:
 
 **Claude's readings** (engine and layout, recorded here): Build pressed on a building's own screen places it on the next free plot, as the text UI always does (the build menu's Build still asks for a plot, D-0317 show only); a building's entry is labelled with the building's name; the global Prestige upkeep list now reads per building on each screen (the auto-player's switches follow).
 
+## The build menu as a tree (added 2026-12-01, D-1103 point 797)
+
+The designer, verbatim: "the build menu for offering building should be a tree ish, eg kitchen locked behind farm, etc." Then: "best if gamified too, eg it stars in center and spread out". Then: "each area with tis own specializtion, e.g., "thralls", "rpestige", etc".
+
+Built: the build menu is a radial tree. The hub in the middle is the company (its count of buildings standing). Six sectors spread out from it, each one specialisation with its own name (drawn large on the tree), icon and colour: Morale, Farmland, Industry, Prestige, Quests, Thralls. Each building is a node behind the building it needs (its research parent: the Kitchen behind the Farm), joined to it by a line in its sector's colour (dashed while locked), with the roots nearest the centre. A node shows its state at a glance: built (full colour, its ▲N), can build now (a glowing ring and 🔨), short (a red coin; its chips red in the bar), behind its parent (grey, dashed, 🔒). Pressing a node selects it; the bar under the tree carries its facts (what it is for, "after the Farm", its one price or what it lacks) with Build, Buy & build when only stall goods are short, and its own upgrade screen ("Its upgrades", or "What it becomes" while unbuilt). It fits the window at 1280 x 900 and at 1024 x 768 with no node over another. A phone lists the sectors.
+
+**Claude's readings:** the sectors are the research lanes named for what they are for (the Captives lane is Thralls), with the Production lane split by its two roots into Farmland (the Farm's crops, food, cloth and remedies) and Industry (the Work Yard's wood, stone, metal and tools), so every building sits in the sector of its root and a child never leaves its parent's sector. The text UI prints the same tree on the Base screen: each sector, then each building indented under the one it needs (`BuildCard.after`, `depth`).
+
 ## Consequences
 
 - Engine: `buildable` (open or researched, not built), `buildPrice`, `buildGate` and the one-purchase `build` in base/actions.ts; the `research` screen takes a building id; the view models `buildMenu` and `buildBuy` replace `researchMap`, `readyList`, `readyCount`, `defaultBuilding`, `needsBar` and the research node (week/research.ts); `previewBuy` steps on the building's own screen.

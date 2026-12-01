@@ -294,10 +294,11 @@ describe('the text UI\'s build menu and upgrade screens (research-screen.md "Tex
 
   it('D-1192: the Base screen prints the build menu (each build\'s and door\'s id inline, not in the list); a building\'s own screen prints its board with its buys inline', () => {
     const s = late(), text = show(s);
-    expect(text).toMatch(/^BUILD MENU \(one purchase pays its ◆ and its build/m);
-    for (const l of ['Morale', 'Captives', 'Production', 'Prestige', 'Quests']) expect(text).toMatch(new RegExp(`^ {2}\\S+ ${l}:$`, 'm'));
-    expect(text).toMatch(/built: .*Work Yard ▲\d+ \[rs\d+\]/);
-    expect(text).toMatch(/^ {6}\[\^\] .+ ◆\d+ .+ \[bd\d+\] \[rs\d+\]$/m); // a build: its one price, its id and its door
+    expect(text).toMatch(/^BUILD MENU, a tree from the centre \(one purchase pays its ◆ and its build/m);
+    for (const l of ['MORALE', 'FARMLAND', 'INDUSTRY', 'PRESTIGE', 'QUESTS', 'THRALLS']) expect(text).toMatch(new RegExp(`^ {2}\\S+ ${l}$`, 'm'));
+    expect(text).toMatch(/^ {4}\[v\] Work Yard ▲\d+ \[rs\d+\]$/m); // a root, built
+    expect(text).toMatch(/^ {6}└ \[\^\] .+ ◆\d+ .+ \[bd\d+\] \[rs\d+\]$/m); // a build behind its parent: its one price, its id and its door
+    expect(text).toMatch(/^ {8}└ \[#\] Shrine · after the Kitchen \[rs\d+\]$/m); // D-1103 point 797: the Kitchen's child under it
     expect(text).not.toMatch(/^ *\d+\. \[(rs\d|bd)/m); // inline, not in the numbered list
     const own = step(s, textChoices(s).find(c => c.cmd.t === 'open' && c.cmd.screen === 'research' && c.cmd.id === 'Work Yard')!.cmd).state, one = show(own);
     expect(one).toMatch(/^UPGRADES · 🪙 \d+ · ◆ \d+ free of \d+ · next prize at ◆\d+/m);
@@ -314,8 +315,8 @@ describe('the text UI\'s build menu and upgrade screens (research-screen.md "Tex
 
   it('before the Library: the build menu offers the Library and gates the rest on it; a card lists only its place buys and points to its upgrades', () => {
     const shut = show(research(newGame({ seed: 1 })));
-    expect(shut).toMatch(/^ {6}\[\^\] Library .+ \[bd\d+\] \[rs\d+\]$/m);
-    expect(shut).toMatch(/\[#\] build a Prestige building first \(the Library\): Mess Hall \[rs\d+\]/);
+    expect(shut).toMatch(/^ {4}\[\^\] Library .+ \[bd\d+\] \[rs\d+\]$/m);
+    expect(shut).toMatch(/└ \[#\] Mess Hall · build a Prestige building first \(the Library\) \[rs\d+\]/);
     const s = late();
     const card = { ...s, screen: { name: 'building' as const, id: 'Work Yard', from: 'base' as const } };
     // the designer, 2026-11-20 ("buy a room directly from dormitory", "same with job slots"): a card lists its place buys only; the rest are on its own screen

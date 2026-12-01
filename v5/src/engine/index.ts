@@ -101,10 +101,10 @@ export { assignAdd, assignEffect, buildingKey, tileView, tileWaste, tileWastes, 
 export type { AssignEffect, TileCell, TileGood, TilePick, TileView, BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, LevelUpPreview, MoraleBreakdown, MoraleBreakdownRow, MoraleParts, MoraleRow, MoraleSources, NeedScore, PrestigeBar, PrestigeRung, LadderRow, LadderView, GoodsBreakdown, GoodsCard } from './week/views';
 // research-screen.md (week/research.ts): the build menu's and each building's upgrade screen's view models (D-1192: trees, the build menu, buy previews, upkeep)
 export {
-  LANES, LANE_BUILDINGS, buildingTree, buildBuy, buildMenu, cardLine, jobLine, treeJob, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, previewBuy, buyPreviewText, workChange,
+  LANES, LANE_BUILDINGS, SECTORS, sectorOf, buildingTree, buildBuy, buildMenu, cardLine, jobLine, treeJob, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, previewBuy, buyPreviewText, workChange,
   autoNode, sourceOf, stepName, treeNodes, upkeep, upkeepState, placeBuys,
 } from './week/research';
-export type { Branch, BuildCard, BuildLane, BuyPreview, Goal, KeyInfo, KeyKind, Lane, NodeTopUp, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';
+export type { Branch, BuildCard, BuildSector, BuyPreview, Goal, KeyInfo, KeyKind, Lane, NodeTopUp, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';
 // D-0968, D-0970 to D-0976 (engine/inventory): the consumables, the Inventory's rows and targets, the Warehouse's combinator
 export { COMBINE_NODE, RARITY, RARITY_COLOR, combineCost, combineView, combinatorOpen, drawItem, giftItem, inventoryLine, inventoryOpen, inventoryView, itemKey, itemLabel, itemName, itemTargets, itemText, itemTier, itemGold, itemSellGold, rarityColor, rarityWord,  stackOf, starColor, starRarity, starTier, unitOf, xpOf, withSkill } from './inventory';
 export { RARITY as LOOT_RARITY, boxIr, boxText, difficultyOdds, drawTier, dropLabel, easyReward, itemLevel, itemValue, lootTable, revealStars, tierOdds, unitTicketValue, wordOdds, type LootOption, type LootRow, type LootPull } from './loot';

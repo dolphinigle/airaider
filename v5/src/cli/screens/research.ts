@@ -90,16 +90,17 @@ function lookLines(s: GameState, n: RNode, t: RTree): string[] {
 /** D-1192: the build menu on the Base screen, one line a lane: each building to build with its one purchase (◆ and the build) and
  *  its id, or what it lacks; the ones still behind a parent; and every building's own upgrade screen's door (rs<n>). */
 export function buildMenuLines(s: GameState): string[] {
-  const out = ['BUILD MENU (one purchase pays its ◆ and its build · do <bd id> builds · do <rs id> opens a building\'s upgrades, built or not)'];
-  for (const l of buildMenu(s)) {
-    const open = l.cards.filter(c => !c.built && c.state !== 'locked'), later = l.cards.filter(c => !c.built && c.state === 'locked');
-    const built = l.cards.filter(c => c.built), gates = [...new Set(later.map(c => c.gate ?? ''))];
-    const parts = [
-      ...open.map(c => `${MARK[c.state]} ${c.building} ${chipsText(c.chips)}${lineOf(c) ? ` (${lineOf(c)})` : ''}${c.choice ? ` [${c.choice}]` : ` · ${c.why.join('; ')}${c.topUp ? ` · or ${c.topUp.label} [${c.topUp.choice}]` : ''}`} [${c.door}]`),
-      ...gates.map(g => `[#] ${g}: ${later.filter(c => c.gate === g).map(c => `${c.building} [${c.door}]`).join(', ')}`),
-      ...(built.length ? [`built: ${built.map(c => `${c.building}${c.ready ? ` ▲${c.ready}` : ''} [${c.door}]`).join(', ')}`] : []),
-    ];
-    out.push(`  ${l.icon} ${l.label}:`, ...parts.map(p => `      ${p}`));
+  const out = ['BUILD MENU, a tree from the centre (one purchase pays its ◆ and its build · do <bd id> builds · do <rs id> opens a building\'s upgrades, built or not)'];
+  for (const x of buildMenu(s)) {
+    out.push(`  ${x.icon} ${x.label.toUpperCase()}`);
+    // D-1103 point 797: each building under the one it needs (the Kitchen behind the Farm), in tree order
+    for (const c of x.cards) {
+      const pad = '    ' + '  '.repeat(c.depth) + (c.depth ? '└ ' : '');
+      const what = c.built ? `[v] ${c.building}${c.ready ? ` ▲${c.ready}` : ''}`
+        : c.state === 'locked' ? `[#] ${c.building} · ${c.gate}`
+          : `${MARK[c.state]} ${c.building} ${chipsText(c.chips)}${lineOf(c) ? ` (${lineOf(c)})` : ''}${c.choice ? ` [${c.choice}]` : ` · ${c.why.join('; ')}${c.topUp ? ` · or ${c.topUp.label} [${c.topUp.choice}]` : ''}`}`;
+      out.push(`${pad}${what} [${c.door}]`);
+    }
   }
   return out;
 }

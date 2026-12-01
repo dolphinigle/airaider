@@ -1,6 +1,6 @@
 # The build menu and each building's upgrade screen
 
-The build menu asks "which building do you want to build?" and pays its Prestige and its build in one purchase; each building's upgrades sit on its own one-view board, opened from the menu (D-1192).
+The build menu asks "which building do you want to build?" as a tree from the centre, a sector a specialisation, and pays a building's Prestige and its build in one purchase; each building's upgrades sit on its own one-view board, opened from the menu (D-1192, D-1103 point 797).
 
 
 > Status: spec, built (D-1192, which amends D-0307, D-0453 and D-0491; FT-056). It replaces the global Research screen (a rail of every building, a research map, a Ready strip, "I want more" chips and an upkeep drawer) that D-0491 drew here. Sections marked **(Claude's reading)** are choices where no ruling exists. Every number comes from the engine.
@@ -24,14 +24,16 @@ Rulings it follows: D-1192 (one purchase; upgrades on the building's own screen)
 - **Timberborn, Frostpunk:** you unlock a thing where you build it; a locked node still shows its effect.
 - **Songs of Syx, Stronghold:** an effect shown in your own numbers ("12 -> 15"), a "why" list for the key number.
 
-## The build menu (the Base screen's + plot)
+## The build menu (the Base screen's + plot): a tree from the centre
 
-A wide window titled "Which building do you want to build?", one row band a lane (the research tree's five sections: Morale, Captives, Production, Prestige, Quests), fitting one view:
+A wide window titled "Which building do you want to build?", fitting one view (D-1103 point 797: "the build menu for offering building should be a tree ish, eg kitchen locked behind farm, etc."; "best if gamified too, eg it stars in center and spread out"; "each area with tis own specializtion, e.g., "thralls", "rpestige", etc"):
 
-- **A card a building you can build** (its research parents stand, or the start researched it): its picture (grey until built), its name, one chip for what it is for ("serves Food", "makes linen", "Prestige", "cells"), and its **one price**: the Prestige its research holds plus its build's goods and gold, as chips. Can build now: the price sits on a green Build button. Short: the chips are red where short; the tip says what is missing; short only of goods the stall sells, a small "🛒 +N g" Buy & build button (D-1157).
-- **Pressing the card's face** opens that building's own screen (below), its board greyed with Build first: you see what a Bathhouse becomes before paying.
-- **Built buildings** are small faces at the end of the lane with their ▲N (buys ready now); **buildings behind a parent** are small grey faces with a lock and "after the Kitchen" in the tip. Both open their own screens.
+- **The hub** in the middle is the company, with its count of buildings standing.
+- **Six sectors** spread out from it, each one specialisation with its own name (drawn large on the tree), icon and colour: 🙂 Morale (the Dormitory and the six need buildings), 🌾 Farmland (the Farm's crops, food, cloth and remedies), ⚒️ Industry (the Work Yard's wood, stone, metal and tools), ◆ Prestige (the Library's fan and the Warehouse), 🗺️ Quests (the War Room, the Inn, the Reliquary, the Contracts Office and what follows them), ⛓️ Thralls (the Prison and the captive buildings). **(Claude's reading)** These are the research lanes named for what they are for, the Production lane split by its two roots, so a child never leaves its parent's sector.
+- **A node a building**, behind the building it needs (its research parent: the Kitchen behind the Farm) and joined to it by a line in its sector's colour (dashed while locked); the roots sit nearest the hub, their children further out. Its look says its state: built (full colour, its ▲N buys ready), can build now (a glowing ring and 🔨), short (a red coin), behind its parent (grey, dashed, 🔒). The tip names it, what it is for and its gate.
+- **Pressing a node selects it;** the bar under the tree carries its facts in the open: its picture, name, sector and "after the Farm", what it is for (one chip and its line, the materials of what it makes), and its **one price** (the Prestige its research holds plus its build's goods and gold) on the Build button, or the chips red where short with what it lacks; short only of goods the stall sells, "🛒 Buy & build +N g" (D-1157); and "Its upgrades" / "What it becomes", its own screen (below), its board greyed with Build first while unbuilt.
 - **Build asks for a plot** (D-0317 show only); then the building stands and the Base tile plays its construction (FT-057).
+- The layout places each sector's wedge by its leaves, a parent at the middle of its children, and moves nodes apart until none lies over another or over a sector's name, at the board's real size (nodes shrink a little in a 1024 x 768 window). A phone lists the sectors instead.
 
 ## A building's own screen (one board, one view)
 
@@ -75,7 +77,7 @@ Every state is a mark plus an outline plus a colour, the same on every board, re
 ## Engine (read helpers; no number of their own)
 
 - `buildable(s)`: the buildings not built whose research parents stand or that the start researched; `buildPrice(s, b)`: the build's goods and gold plus, until researched, its research's Prestige; `buildGate(s, b)`: why it can't be built before its price. The one `build` command pays both and holds the Prestige in the building's entry (base/actions.ts). The `research` command is left for Auto tiles only.
-- `buildMenu(s)`: the five lanes, each building's card (its one price, its build choice, its gate or reasons, its door). `buildBuy(s, b)`: the Build node's state, chips, choice and reasons (week/research.ts).
+- `buildMenu(s)`: the six sectors (`SECTORS`, `sectorOf`), each building's card in tree order (`after` the building it needs, its `depth`, its one price, its build choice, its gate or reasons, its door). `buildBuy(s, b)`: the Build node's state, chips, choice and reasons (week/research.ts).
 - `buildingTree(s, b)`: one building's board in rows (Build, each named step with its extras, the gold row), every node with its name, effect line, state, chips, choice id and gate; for a building not built too.
 - `previewBuy(s, node)`: the state stepped by the node's command on its building's own screen, the End-week projection read before and after (the UI does no maths).
 - `upkeep(s)`: the Prestige entries newest first with their switches; each building's screen shows its own.
@@ -88,17 +90,22 @@ Every state is a mark plus an outline plus a colour, the same on every board, re
 
 ## Text UI
 
-The Base screen prints the build menu, one block a lane: each building to build with its one price, what it is for and its ids, or what it lacks; the ones behind a parent grouped by their gate; the built ones with their ▲N; every one with its door:
+The Base screen prints the same tree: each sector, then each building indented under the one it needs (built ones with their ▲N; one to build with its one price, what it is for and its ids, or what it lacks; one behind its parent with its gate), every one with its door:
 
 ```
-BUILD MENU (one purchase pays its ◆ and its build · do <bd id> builds · do <rs id> opens a building's upgrades, built or not)
-  🙂 Morale:
-      built: Dormitory [rs1], Mess Hall ▲5 [rs2], Tavern ▲5 [rs3], …
-  ⛓️ Captives:
-      [$] Prison ◆1 · 🪙 16 · 🪵 wood 0.8 (have 0) (Cells for thralls, pens for captives) · Need 0.8 more wood · or Buy 0.8 wood (12 g) and build Prison [bd32buy] [rs8]
-      [#] after the Prison: Torture Chamber [rs9], Thrall Mess [rs11], …
-  ◆ Prestige:
-      [^] Colosseum ◆3 · 🪙 87 · 🪜 planks 2.1 (Earns ◆ when staffed · Gladiator: Melee (thralls only)) [bd2] [rs39]
+BUILD MENU, a tree from the centre (one purchase pays its ◆ and its build · do <bd id> builds · do <rs id> opens a building's upgrades, built or not)
+  🙂 MORALE
+    [v] Dormitory [rs1]
+      └ [v] Mess Hall ▲5 [rs2]
+  🌾 FARMLAND
+    [v] Farm [rs16]
+      └ [$] Kitchen ◆1 · 🪙 16 · 🪵 wood 0.8 (have 0) (Makes gruel · Cook: Cooking · gruel from grain + water or vegetables + water) · Need 0.8 more wood · or Buy 0.8 wood (12 g) and build Kitchen [bd19buy] [rs18]
+        └ [#] Shrine · after the Kitchen [rs20]
+  ⚒️ INDUSTRY
+    [v] Work Yard [rs26]
+      └ [$] Mine ◆1 · 🪙 16 · 🪵 wood 0.8 (have 0) (Makes stone · Miner: Mining) · … [bd13buy] [rs31]
+        └ [#] Smithy · after the Mine [rs28]
+          └ [#] Laboratory · after the Smithy [rs29]
 ```
 
 `show research <building>` opens that building's own screen (`do rs<n>` from the Base screen, `do research` from its card); its lines follow the board: the head, "STEP 1 … STEP 4" each with its extras, "GOLD LEVELS", "PRESTIGE HELD HERE" with `[dis<k>] switch off`, then `show research look <id>` for one node in full (the bar's lines: name and place, flavour, effect, "After: …" from the engine, Needs, Costs, `Build: do bd<n>` / `Buy: do ru…n…` or the reasons, `Or: … do …buy`). Its numbered list keeps only the choices it does not print inline.

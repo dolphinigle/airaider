@@ -66,7 +66,7 @@ const phase = (page, b) => page.locator(`.tile[data-building="${b}"] [data-testi
 
   // 2. a tier step bought on the Library's own screen (D-1192) plays when the grid shows the tile again
   await page.locator('[data-testid="plot"]').first().click(); // D-1192: the build menu, then the Library's own screen
-  await page.locator('[data-testid="built-Library"]').first().click();
+  await page.locator('[data-testid="built-Library"]').first().click(); await page.locator('[data-testid="bm-open"]').click();
   await page.waitForSelector('[data-testid="rs-tree"][data-building="Library"]');
   await page.locator('[data-testid="rs-tree"] [data-node="t2"]').first().click();
   const buy = page.locator('[data-testid="rs-side"] .rs-buy').first();
@@ -85,7 +85,7 @@ const phase = (page, b) => page.locator(`.tile[data-building="${b}"] [data-testi
     await shot(page, 'tier');
     await page.waitForTimeout(1500);
     await page.locator('[data-testid="plot"]').first().click();
-    await page.locator('[data-testid="built-Library"]').first().click();
+    await page.locator('[data-testid="built-Library"]').first().click(); await page.locator('[data-testid="bm-open"]').click();
     await page.waitForSelector('.research');
     await page.locator('.shead button:has-text("Back"), .shead button:has-text("←")').first().click();
     await page.waitForSelector('.tile[data-building="Library"]');
