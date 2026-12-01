@@ -1,0 +1,86 @@
+# Unit art: per-merc looks and the in-game regenerate
+
+The build handover for v5's regenerate button (D-1215) and the spec the real game reuses for offline merc art and the missing enemy and boss images: what a unit stores, what the player edits, how one regenerate draws, cuts, reads and checks its images, and what is still open.
+
+**Start gate:** build only once every pose source follows D-1103 point 864 (attack and wind-up effects at most a short burst at the hand or weapon), point 865. Status: the E-0206 writer rules, E-0429 `write.py` and the 15 attack ideas in `pose-archetypes.json` are fixed; the art tables' stored attack and wind-up lines (E-0354 merc specs, E-0359 thrall table, E-0213 pose chart, E-0359 pose brief) are being fixed by agents. NOW.md says when the gate is open.
+
+## 1. Scope (D-1215)
+
+- **v5:** a unit's image can be regenerated in the game: splash, faces and sprites together, then its particles (D-1103 point 792). Art already in the game stays until a unit is regenerated (FT-063); a unit never regenerated keeps today's shared sheet by race, gender and top skill (`artKey`).
+- **v5 also builds** the edits that feed it (point 792): the player can change a unit's name, height, archetype and lore. The deal at recruit (section 2) and the trait change (D-1212) come with it.
+- **The real game:** the same instructions make the offline merc images ahead of time (Batch API, D-0581; Haiku reads, D-1208) and finish the enemy images, first the bosses that have none (section 8).
+
+## 2. What a merc stores, and when it is filled
+
+| Field | Filled | By | Player edit |
+|---|---|---|---|
+| Name, race, gender, skills, archetype(s), persona, bio | At recruit (today's recruit call) | Engine and the recruit AI (D-0619, D-1186) | Name, archetype, lore: stored at once; archetype and lore steer the next regenerate |
+| **Body** | At recruit | Engine: the art table's body quota for the race and gender (E-0354 `quotas-v4.json`, 45 a table) (D-1211) | No (Claude's reading) |
+| **Height (cm)** | At recruit | Engine: a height from that table's rows with the dealt body; all its rows if none has it (D-1211, Claude's reading flagged there) | Yes: rescales the shown sprite at once, no redraw (Claude's) |
+| **Work job** | At recruit | Engine: the work pose's trade (D-1211) | No |
+| **Body type trait; Tall, Short** | At recruit | Body type = the dealt body; Tall = top fifth of the race and gender's table heights, Short = bottom fifth (D-1212; the fifths are Claude's) | Follows height edits |
+| Look family, clothes, gear, colours, 14 pose lines, 4 face lines | **Only on regenerate** (D-1211) | Engine suggests several, one AI call picks or writes its own (D-1209, point 849) | Stored; each field keeps its source (dealt idea number or own) |
+| Art: splash, 4 faces, 14 frames, scale, effects points | On regenerate | Section 4 | Regenerate again |
+
+- **Fat and Skinny are removed** with their CON and food effects (`content.ts` traits and pairs, `params.ts` traitFood, icons, trait text); Tall and Short stop being dealt traits (D-1212). Body type carries no stat (Claude's, flagged).
+- No save migration (prototype rule): older saves may simply lack the new fields.
+
+## 3. The regenerate: what the player sees
+
+- One button on the merc (card or detail) redraws splash, faces and sprites together (point 792). It takes about a minute (E-0429: 24-32 s a sheet call, about the same for the splash) and costs about $0.06 (section 6).
+- What is kept: who the merc is (race, gender, skills, archetype, persona, bio and lore) and the dealt body, height and work job. What is dealt again: the suggestions and the pose ideas, with a new seed each time (E-0429's Nozomi demo, `regen.py`).
+- **Claude's proposal, flagged (on the Unit Art Pipeline page, not ruled by the designer):** the new art shows beside the old with Keep new / Keep old.
+
+## 4. The pipeline, step by step
+
+Every step has a working reference in E-0429 (`experiments/E-0429-merc-look-suggested-ai-picked-pose-archetypes-trial/`); the setup is D-1214's v76 round.
+
+1. **Deal the suggestions** (`deal.py`, seeded): 4 look families (archetype family and a twist, toward the merc's temperaments), 4 outfits (toward the body; a large-bulge man gets no front flap, apron, kilt or robe), 9 single named colours with hex spread over the table's colours (point 849), 4 gear lines (the fight style's rows, the merc's race first; a non-fighter gets its trade's tool), 3 pose ideas per slot from `pose-archetypes.json` (the merc's temperaments first, spread apart, filtered by kit). The pools are E-0354's art table (`table/<race>-<gender>.json`, 810 rows) and `pose-archetypes.json`; both become game data.
+2. **Write the look** (`write.py`): one gpt-6-luna call, reasoning medium, JSON mode, about 4,200 tokens in. It gets the game facts, the dealt fields, the numbered suggestions and pose ideas, 14 short pose rules and the answer shape; each field comes back as an idea number or its own text, colours as three entries. `build()` turns it into the stored look and an E-0206 spec, puts the bulge phrase (D-0837) after the lower garment, and tidies every field for mid-sentence use (lower-case leading article, no trailing full stop; `tidy.mjs` is the same rule).
+3. **Check the spec** (`check.py`, E-0354's `spec-check.mjs`): a failing pose slot falls back to its first dealt idea's line, the wind-up and faces to the template's own lines.
+4. **Splash and faces** (`sep.mjs`, VARIANT=v76): `images/generations` 1024x1024, no template. The splash prompt as accepted (point 861); one cyan vertical line between the splash and the faces column; four square chest-up faces stacked with clear empty gaps and no lines (D-1213).
+5. **Sprite sheet** (`sepsheet.mjs`, VARIANT=v76): `images/edits` 1280x1008 on the template `templates/t-v76.png`, with the step-4 image as the look reference.
+   - The template is one file for every unit: separators only, edge to edge, no border, equal rows, no head line; E-0211's stand-ins at one scale with a standing one's hair top at 75% of the cell and the feet on the cell bottom; a short burst at the attack stand-in's fist (`make-sep2-template.py 177 v76`; the height argument no longer changes it). Point 852's "built on demand" was for a template that carried the unit's height; this one does not (Claude's reading).
+   - The prompt names no size: the character is drawn at the stand-in's scale, one size throughout. The bottom row's feet stand on the image's bottom edge and no line is drawn there. Attack and wind-up effects are at most a short burst; the game adds the big ones as particles (point 864).
+6. **Cut** (`free.py`): cells by the cyan lines as drawn, matched to the template's within 40 px (the model moves them by up to 26 px); faces by the alpha gaps; the splash by its alpha box.
+7. **Check, in code first** (`sep3.py`, `free.py`): no border or stray line; no part touching its edges (a touch is more than 3 px of alpha on the outer 2 px; feet on the bottom allowed); faces clear; standing frames within a few percent of the idle. Then one cheap vision read of the same images against the same list (`haiku-sep3-read.py`). The thresholds are Claude's (D-1214).
+8. **Height read** (`free.py`, the `ASK` prompt): the idle cell (leftmost, standing) at 700 px tall on a pixel ruler; the model answers the top of the head (hair counted, not horns or ears) and the bottom of the feet. px per cm = (feet - head) / height; one scale for the whole sheet. E-0429: head 0 px off, feet 2-4 px.
+9. **Particles:** the unit effects read on the cut frames (`tools/fx-read.py`, layout `merc`; D-1208: in the same read pass), saved with the art.
+10. **Store and show:** the look, the spec, the frames, faces, splash, scale and effects points on the merc; display strips as `strip-tall.py` does (one shared px-per-cm ground).
+
+**Before any change to a prompt's wording:** a zero-context reader lists every contradiction, unclear and misleading line in the full rendered prompt, and the fix is made at the source by removing words first (D-1214). E-0429's `spec-fixes-v76.json` were hand fixes for two mercs' specs; the game has no hand step, so those classes of fault (spliced articles, effects in attack lines, garments contradicting the hurt line) are fixed in the writer prompt, `build()` and the pose sources.
+
+## 5. Models and where the calls run
+
+- **Images:** `gpt-image-2.5-sunburst`, quality medium, `background: transparent`, called directly in play (D-0581, D-0565). No re-rolls.
+- **The look write:** gpt-6-luna, medium.
+- **The height and effects read:** D-1208 says gpt-6-luna medium for art drawn in play and Haiku for art made ahead for offline play. The v76 read was tested on Haiku only: run it once on Luna on E-0429's two v76 sheets before the online path ships (Claude's flag).
+- v5's AI proxy (`v5/server/main.ts`, `/ai/chat`) has no image route yet; the OpenAI key lives there.
+
+## 6. Cost of one regenerate (E-0429, direct prices)
+
+| Call | Cost |
+|---|---|
+| Look write (Luna) | $0.0016-0.0030 |
+| Splash and faces (1024x1024, medium) | about $0.018 |
+| Sprite sheet (1280x1008 edit, medium) | about $0.036 |
+| Reads (height, effects, checks) | about $0.002-0.003 on Luna; Haiku in the prototype |
+| **Total** | **about $0.06** |
+
+## 7. Still open
+
+For the designer:
+- Does an archetype edit rewrite the bio, or is the writer told the bio predates the edit?
+- Look family, outfit and gear: Luna wrote its own 6 of 6 times from the lore, so the suggestions act as inspiration. Keep it so, or offer shorter parts it can pick?
+- Bulge and fur (D-0838 shares, kin men): E-0429 dealt them with the look. Claude's reading: dealt at recruit with the body, as body facts.
+
+For the builder (Claude's, flagged):
+- A failed height read (no answer, or head or feet off the idle's own alpha box by more than about 20 px): fall back to the idle's alpha box. Untested.
+- Hedran's bottom row stood 10-12 px above the image bottom in all four of his sheets; the cutter and the read tolerate it, the ground comes from the pixels.
+- A frame that fails the edge check is shown anyway (no re-rolls); the player can regenerate.
+
+## 8. Later, in the real game (FT-063)
+
+- **Offline merc art:** the same pipeline, run outside the game on the Batch API at half price (D-0581), Haiku reading (D-1208), shipped as the offline set.
+- **Enemies and bosses:** the same image rules (D-1210, D-1213, D-1214: separators only, the stand-in template, short effects, the idle read). An enemy has no recruit deal or look write: its spec comes from its enemy type (E-0388's sheets, `cut-foe-sheets.py`). Bosses wear their type's sheet today; only bosses get splash art (presentation.md), so a boss needs a splash and a sheet. Its height comes from its type.
+- **All unit art redrawn:** mercs, thralls and enemies on this setup; until then the existing art stays (FT-063).

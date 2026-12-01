@@ -554,3 +554,5 @@ When all unit art is redrawn (mercs, thralls, enemies), every pipeline uses the 
 - attacks draw only a short burst at the hand or weapon, well inside the cell; the big effects are particles (point 864); every pose source (the writer rules and prompt, the dealt pose ideas, the stored table lines) is fixed to it first (point 865);
 - the prompt fixes and contradiction audit from E-0429's last round;
 - body, height and work job dealt from the art table's quota per race and gender (D-1211), and Body type as a trait (D-1212).
+
+v5 builds the in-game regenerate on this setup first (D-1215, spec [design/unit-art.md](design/unit-art.md)); this entry stays for the full redraw, run with the same instructions: the offline merc images, the thralls, and the enemy images, first the bosses with none (D-1103 point 867).
