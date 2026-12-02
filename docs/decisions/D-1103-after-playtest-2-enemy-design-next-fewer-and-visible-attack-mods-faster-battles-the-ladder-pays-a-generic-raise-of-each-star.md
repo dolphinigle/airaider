@@ -2065,3 +2065,7 @@ So E-0434 tries both. (A) is point 889's backdrop: the gate wall edge to edge ov
 - One folder is the play folder (the designer's live game and AI proxy), pulling main only; AGENTS.md's `airaider-fix` rule and two hard-coded `/home/irvan/airaider` paths in `v5/scripts` change with it.
 - Old experiments' untracked raw files stay in folder `1`.
 Open for the designer: the folder names (Claude suggests `1`-`4`, `1` the play folder).
+The designer then asked, verbatim: "this will cause conflicts with the /experimetns folders and the like dosen ti?" and, on Claude's fix, "ok fine, but we have a system for recording decisions right now right? wont they conflict?". The plan gains:
+- **One shared data folder on the machine** (`/home/irvan/airaider-data`): each experiment's gitignored `raw/` is a link into it, so every clone sees every generated image (13 of the 14 GB in `experiments/` is raw); today's raw files move there once.
+- **One shared id counter** there, taken under a lock by `rec.mjs` for decisions, experiments, FT entries and D-1103 points (a new `rec.mjs point`), so two clones never take the same number.
+- **Merges:** the generated indexes are rebuilt after a merge, never merged by hand; the D-1103 log, `findings.md` and `future-todo.md` merge keeping both sides' lines; NOW's In flight lines move to one file per clone (`docs/now/<folder>.md`), printed together by `rec.mjs session`. A design page or an old decision edited in two clones stays a real conflict, fixed by hand.
