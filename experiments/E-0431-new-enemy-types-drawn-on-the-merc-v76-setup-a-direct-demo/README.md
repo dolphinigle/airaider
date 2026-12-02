@@ -2,12 +2,12 @@
 id: E-0431
 title: New enemy types drawn on the merc v76 setup: a direct demo
 date: 2026-12-02
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: How do the new enemy types (D-1218) look drawn on the merc v76 setup (D-1214), and is that the setup for their 208 normal sheets?
-verdict:                  # one line, filled in when done: the answer
-decisions: [D-1218, D-1219]             # decisions it led to or proposed, e.g. [D-0005]
-commit:                   # the commit or tag of the code it ran on, if any
+verdict: "Yes: enemy sheets on the v76 setup as v76c (no painted effects, a curled corpse stand-in) drew 40/40 frames clear in round 3; the cutter follows drawn lines within 60 px"
+decisions: [D-1218, D-1219, D-1222]           # decisions it led to or proposed, e.g. [D-0005]
+commit: ed8545615          # the commit or tag of the code it ran on, if any
 ---
 
 ## Question
@@ -197,10 +197,60 @@ The designer accepted the v76 template for enemies (D-1222) and asked for one mo
 - **The model moves the row lines further when the top row is crowded.** The top row came out 350-374 px against 332, on the two biggest subjects (a 235 cm bloat, and a woman with a cheetah). That was 35-48 px past the template, beyond `cut.py`'s 40 px match window, so the cut fell back to the template's lines and cut through figures. The window is now 60 px (D-1214: the cutter follows the lines as drawn). After the recut every sheet matches 9 of 9 lines. Haiku reads the head and feet of the idle cell after the recut.
 - **The other touches are small.** The hurt and kneel cells are 5-23 px over their right line, all on the two big subjects. The devil and the priestess are 10 of 10 clear.
 
+### Round 3 (D-1103 point 884: the corpse curls up, or becomes a cadaver)
+
+**Setup.**
+- **The template** is `make-foe-template.py v76c`: v76b with a curled corpse stand-in.
+  - Eight candidates were made from E-0211's figures, each turned onto its side at the sheet's scale. They are in `raw/corpse-standin-candidates.png`.
+  - Haiku picked number 8 as the one most curled on its side with the knees drawn up (`raw/reads/corpse-standin-haiku.txt`). It is B6, the knocked-down figure, turned clockwise: 203 x 191 px, 56 px clear of each side.
+- **The prompt** (`ROUND=3`) is round 2 plus a new corpse clause: "a lifeless cadaver, knees drawn up into the stand-in's curled shape, the eyes neither closed nor looking, the whole body and everything lying with it inside its narrow cell".
+  - Each row's corpse line keeps its details. Its leading posture ("sprawled dead on his back", "collapsed dead on its back in a heavy heap" ...) becomes "curled dead on <his/her/its> side" (a regex in `sheet.mjs specOf`).
+- **The rows** are four more from E-0432, picked by Claude to put big bodies, a long weapon and a companion into the narrow corpse cell:
+  - Golems Heavyweight "Flesh hulk" (225 cm)
+  - Wolfkin Tribes Animal Master "Lynx-keeper huntress" (with a lynx)
+  - Western Kingdom Frontline Mage "Sapphire-blade knight" (woman, longsword)
+  - Southern Isles Heavyweight "Capstan-bar brawler" (a bar as long as he is tall)
+- **The audit** was one round of four zero-context Opus readers. Their fixes are in `prompt-fixes.json` `rows3`:
+  - the golem's wind-up loaded the wrong fist
+  - "a body of many men" (it could draw many bodies)
+  - the huntress's "whistling" fingers, and leg-wraps her outfit does not have
+  - the bar lying across the brawler's belly, and the necklace "torn loose"
+  - "sapphire-blade" (it could draw a gem blade)
+  - the shared cadaver clause "like the stand-in", which conflicts with "leave no stand-in"
+  - The rest is the class rounds 1 and 2 left as designer-set.
+
+**Result.** Images $0.1206; the total is $0.3626.
+
+| | Flesh hulk (Golems) | Lynx-keeper (Wolfkin) | Sapphire knight (Western) | Capstan brawler (Southern) |
+|---|---|---|---|---|
+| Frames clear (code) | **10 / 10** | **10 / 10** | **10 / 10** | **10 / 10** |
+| Separators | 9 / 9, plus **a drawn border** (cyan on 100% of the left edge, 91% of the right, 54% of the top) | 9 / 9, no border | 9 / 9, no border | 9 / 9, no border |
+| Row heights | 362 / 324 / 307 | 385 / 295 / 318 | 367 / 320 / 314 | 337 / 314 / 336 |
+| Idle head-to-feet vs the cell | 86% | 71% | 83% | 85% |
+| Effects (Haiku) | none (a wound on the hurt cell) | none | none | none |
+| Corpse (Haiku) | face-down and limp; "its eyes look open": knocked out | face-down and limp: reads dead | collapsed, eyes partly open: not clearly dead | face-down, the face hidden: not clearly dead |
+
+**Findings.**
+- **The curled stand-in fits the cell.** All four corpses stay inside the narrow cell, with the lynx and the longsword included. Round 2's flat corpses ran 82-93 px over.
+- **The model draws the corpse face-down.** Only 1 of 4 reads clearly dead to Haiku: a hidden or half-open face reads as knocked out. The shape is the cadaver heap the designer allowed (point 884). Haiku's "clearly dead" is a strict reading on face-down bodies.
+- **Effects stay off** on all four.
+- **One sheet in twelve drew a border** (the golem). Haiku's layout answer said there was none. The code caught it, and the cutter's figure mask drops cyan at a cell's sides, so the frames are clean. A batch run accepts it (no re-rolls on placeholder runs); the cutter must keep treating edge cyan as line.
+- **The top row is still drawn tall** (337-385 px against 332). The cutter follows the drawn lines.
+- **The cast cell on an Animal Master** can come out as the companion command (the huntress's fingers at her lips), not a second attack. That is the row's own pose.
+
+
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+Yes, with two changes. The enemy sheets carry to the merc v76 setup on the enemy layout (D-1222), as v76c:
+- no painted effects (E-0403's line, no burst on the stand-ins);
+- a curled corpse stand-in (point 884).
+
+Round 3 drew 40 of 40 frames clear, with no effects and every corpse inside its cell.
+
+The cutter must follow the drawn lines within 60 px, since the model draws the top row up to 53 px tall. It must also take a drawn border as line.
+
+The 208 new-type normal sheets go to Batch on this setup. `docs/design/enemy-art.md` is the handover.
 
 ## Next
 
-Optional. The follow-up it suggests.
+The 208-sheet Batch run and the game cut, by the handover `docs/design/enemy-art.md`.

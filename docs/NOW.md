@@ -11,7 +11,7 @@
 - **Names built (D-1186; E-0418). Southern 667/506 (sources dry). FT-058 built (D-1191).**
 - **The hold on main (D-1220; points 850, 880): play it on a NEW company.** The Jobs layer waits for the jobs board (D-1198). Art E-0430: 131 sheets pass, $2.42 of $3.50; 28 icon sheets queued (`full.mjs poll`, then cut, check, particles), then a gallery. E-0422 waits.
 - **Unit art regenerate on main (D-1215, D-1221; point 873):** Redraw art on a merc's card ($0.055 live); needs the AI proxy restarted for `/ai/art`. Open: the Luna height read untested; shared sheets holding a weapon up stand short in battle.
-- **Enemy types: 36 (D-1218, D-1219):** 13 new types' rows and poses written (E-0432); Enemy Concepts page https://claude.ai/artifact/BoHo26HZus33A5KR8j7aUK. Art demo E-0431 ($0.12, https://claude.ai/artifact/FXin3285kRmPitdJ324xnn): proposed v76 layout + no painted effects + a lying corpse stand-in, one more 4-sheet round, then 208 sheets on Batch (~$3.75); awaiting the designer. Build (foes.json, Spirit in Weak/Resist, LOCATIONs) after.
+- **Enemy types: 36 (D-1218, D-1219, D-1222):** 13 new types' rows and poses (E-0432; Enemy Concepts https://claude.ai/artifact/BoHo26HZus33A5KR8j7aUK). Art setup v76c tested (E-0431, 3 rounds, $0.36; https://claude.ai/artifact/FXin3285kRmPitdJ324xnn). **Handover for another session: [design/enemy-art.md](design/enemy-art.md)**: 208 sheets on Batch (~$3.15), the v76 cutter layout, the engine's 36 types.
 - **Jobs board (E-0427 v6): being built** (the designer, 2026-12-01), https://claude.ai/artifact/MX6XdHhJUx2897piZhUWPY.
 - **Relics D-1178 to D-1183 and their pictures (E-0417) on main, to playtest.** Parked (D-1103 point 728): BT-022 (remind), R35/R38/R87 until the playtest.
 

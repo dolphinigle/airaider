@@ -196,6 +196,7 @@ Rules:
 - **A finished room attached as a style reference (images/edits) pulls decorations, stairs, empty slots and the panorama into the rooms' style; at quality high a transparent background fails on full scenes (96% alpha, a painted checkerboard), so scenes are drawn opaque with keyable flat sky and only cut-outs ask for transparency** (E-0428)
 
 - **A finished content table grows cleanly when new writers run its old brief and one checker covers old and new rows together.** E-0432 added 13 enemy types (416 rows and poses) by E-0403's brief with its checkers pointed at the union of 35 tables: three parallel writers cleared every cross-type clash by changing only their own rows, and both checks passed on the first full run. (E-0432)
+- **On a stand-in template the model copies the stand-in's shape more faithfully than the words, so a pose that must fit its cell needs a stand-in in that shape.** E-0431: an upright kneeling stand-in in the corpse cell gave sitting or kneeling corpses (3 of 4 not dead); a flat one gave lying corpses 82-93 px too long for the narrow cell; a curled one put 4 of 4 inside the cell. The stand-in's burst likewise licensed 50-220 px painted effects until it was removed and the no-effects line restored (0 of 4 after).
 
 ## Doesn't work
 

@@ -1,0 +1,425 @@
+{
+ "source": "raw/southern-isles-sheet.png",
+ "size": [
+  1280,
+  1008
+ ],
+ "transparent_pct": 64.3,
+ "alpha_partial_pct": 6.8,
+ "row_heights": [
+  337,
+  314,
+  336
+ ],
+ "lines": {
+  "horizontal": [
+   {
+    "template_px": [
+     332,
+     337
+    ],
+    "drawn_px": [
+     337,
+     347
+    ],
+    "from_x": 0,
+    "to_x": 1279
+   },
+   {
+    "template_px": [
+     670,
+     675
+    ],
+    "drawn_px": [
+     662,
+     671
+    ],
+    "from_x": 0,
+    "to_x": 1279
+   }
+  ],
+  "vertical": [
+   {
+    "row": 0,
+    "template_px": [
+     315,
+     320
+    ],
+    "drawn_px": [
+     312,
+     322
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   },
+   {
+    "row": 0,
+    "template_px": [
+     636,
+     641
+    ],
+    "drawn_px": [
+     634,
+     642
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   },
+   {
+    "row": 0,
+    "template_px": [
+     958,
+     963
+    ],
+    "drawn_px": [
+     958,
+     966
+    ],
+    "from_y": 0,
+    "to_y": 671
+   },
+   {
+    "row": 1,
+    "template_px": [
+     315,
+     320
+    ],
+    "drawn_px": [
+     312,
+     322
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   },
+   {
+    "row": 1,
+    "template_px": [
+     636,
+     641
+    ],
+    "drawn_px": [
+     634,
+     642
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   },
+   {
+    "row": 2,
+    "template_px": [
+     315,
+     320
+    ],
+    "drawn_px": [
+     312,
+     322
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   },
+   {
+    "row": 2,
+    "template_px": [
+     636,
+     641
+    ],
+    "drawn_px": [
+     634,
+     642
+    ],
+    "from_y": 0,
+    "to_y": 1007
+   }
+  ]
+ },
+ "lines_matched": 9,
+ "lines_expected": 9,
+ "border_cyan_pct": {
+  "top": 2.4,
+  "bottom": 1.8,
+  "left": 2.2,
+  "right": 2.2
+ },
+ "height_cm": 182,
+ "frames": {
+  "idle": {
+   "cell": [
+    0,
+    0,
+    312,
+    337
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 199,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 15,
+   "alpha_bottom": 336,
+   "alpha_height_px": 322,
+   "alpha_left": 56,
+   "alpha_right": 243,
+   "clear_right_px": 68
+  },
+  "idle-b": {
+   "cell": [
+    323,
+    0,
+    634,
+    337
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 201,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 15,
+   "alpha_bottom": 336,
+   "alpha_height_px": 322,
+   "alpha_left": 60,
+   "alpha_right": 252,
+   "clear_right_px": 58
+  },
+  "hurt": {
+   "cell": [
+    643,
+    0,
+    958,
+    337
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 202,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 81,
+   "alpha_bottom": 336,
+   "alpha_height_px": 256,
+   "alpha_left": 8,
+   "alpha_right": 289,
+   "clear_right_px": 25
+  },
+  "cry": {
+   "cell": [
+    967,
+    0,
+    1280,
+    337
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 203,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 14,
+   "alpha_bottom": 336,
+   "alpha_height_px": 323,
+   "alpha_left": 57,
+   "alpha_right": 247,
+   "clear_right_px": 65
+  },
+  "kneel": {
+   "cell": [
+    0,
+    348,
+    312,
+    662
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 226,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 81,
+   "alpha_bottom": 313,
+   "alpha_height_px": 233,
+   "alpha_left": 31,
+   "alpha_right": 271,
+   "clear_right_px": 40
+  },
+  "windup": {
+   "cell": [
+    323,
+    348,
+    634,
+    662
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 180,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 44,
+   "alpha_bottom": 313,
+   "alpha_height_px": 270,
+   "alpha_left": 19,
+   "alpha_right": 283,
+   "clear_right_px": 27
+  },
+  "attack": {
+   "cell": [
+    643,
+    348,
+    1280,
+    662
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 167,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 56,
+   "alpha_bottom": 313,
+   "alpha_height_px": 258,
+   "alpha_left": 80,
+   "alpha_right": 618,
+   "clear_right_px": 18
+  },
+  "corpse": {
+   "cell": [
+    0,
+    672,
+    312,
+    1008
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 2,
+   "alpha_top": 187,
+   "alpha_bottom": 333,
+   "alpha_height_px": 147,
+   "alpha_left": 8,
+   "alpha_right": 307,
+   "clear_right_px": 4
+  },
+  "cast-windup": {
+   "cell": [
+    323,
+    672,
+    634,
+    1008
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 14,
+   "alpha_top": 12,
+   "alpha_bottom": 321,
+   "alpha_height_px": 310,
+   "alpha_left": 64,
+   "alpha_right": 277,
+   "clear_right_px": 33
+  },
+  "cast": {
+   "cell": [
+    643,
+    672,
+    1280,
+    1008
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 12,
+   "alpha_top": 23,
+   "alpha_bottom": 323,
+   "alpha_height_px": 301,
+   "alpha_left": 161,
+   "alpha_right": 536,
+   "clear_right_px": 100
+  }
+ },
+ "frames_pass": 10,
+ "stray": {
+  "row_lines_drawn": [
+   [
+    337,
+    347
+   ],
+   [
+    662,
+    671
+   ]
+  ],
+  "bottom_40_rows_max_cyan_pct": 1.8,
+  "top_8_rows_max_cyan_pct": 2.5,
+  "left_8_cols_max_cyan_pct": 2.2,
+  "right_8_cols_max_cyan_pct": 2.2
+ },
+ "standing_frames": [
+  "idle",
+  "idle-b",
+  "cry",
+  "windup",
+  "cast-windup"
+ ],
+ "standing_vs_idle_pct": {
+  "idle": 100.0,
+  "idle-b": 100.0,
+  "cry": 100.3,
+  "windup": 83.9,
+  "cast-windup": 96.3
+ },
+ "alpha_pct_of_cell": {
+  "idle": 95.5,
+  "idle-b": 95.5,
+  "hurt": 76.0,
+  "cry": 95.8,
+  "kneel": 74.2,
+  "windup": 86.0,
+  "attack": 82.2,
+  "corpse": 43.8,
+  "cast-windup": 92.3,
+  "cast": 89.6
+ },
+ "haiku": {
+  "answer": "1. **Yes.** The cyan lines only separate the cells and run to the image edge or to another cyan line.\n2. **No.** The middle row looks about 15 px shorter (roughly 325 px against about 340 px for the top row and 343 px for the bottom).\n3. **Yes.** Every figure's feet or body sits on its cell's bottom edge, give or take a few pixels.\n4. **No.** The raised mace head in the top-right-of-left-half cell (third cell, top row) is about 14 px from the cyan line, and the other weapons and figures stay clear of the lines and edges.\n5. **Yes.** The background is uniform grey in every cell, with no painted backdrop or stand-in figure.\n6. **Yes.** It is the same character at the same scale in every cell; the prone figure is lower only because it is lying down.\n7. **No.** I see no bursts, trails, glows, or beams around any figure.\n8. **No.** The bottom-left figure is face-down and collapsed, but its face is hidden, so it doesn't clearly read as dead rather than unconscious; the two wide cells show a thrust and a lunging strike.\n9. Ruler readings from the standing sprite: the top of the hair sits near ruler 50, and the soles sit near ruler 335.\n\n{\"skull_top\": 50, \"feet_bottom\": 335}",
+  "cli_cost_usd": 0.0022475
+ },
+ "idle_read": {
+  "skull_top_px": 50.0,
+  "feet_bottom_px": 335.0,
+  "alpha_top_px": 15,
+  "alpha_bottom_px": 336,
+  "head_vs_alpha_top_px": 35.0,
+  "feet_vs_alpha_bottom_px": -1.0,
+  "head_to_feet_pct_of_cell": 84.6,
+  "px_per_cm": 1.5659
+ },
+ "cut_scale": 1.4543,
+ "cut_frames_touching_canvas_edge": []
+}

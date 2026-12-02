@@ -64,7 +64,7 @@ export function v76Prompt(slug) {
     // no painted effects (D-1222), and the corpse lies flat like its stand-in (round 1: three of four corpses did not read dead)
     for (const [a, b] of [['the figures, their gear and small effects.', 'the figures and their gear.'],
       ['a limp heap where the figure stood, no wider than the figure standing, the limbs slack, the eyes blank, the whole body inside its narrow cell', R3
-        ? 'a lifeless cadaver like the stand-in, knees drawn up, the eyes rolled back, never closed or looking, the whole body and everything lying with it inside its narrow cell'
+        ? "a lifeless cadaver, knees drawn up into the stand-in's curled shape, the eyes neither closed nor looking, the whole body and everything lying with it inside its narrow cell"
         : "lying flat along the cell's bottom edge like the stand-in, the whole body inside its narrow cell"]]) {
       if (!p.includes(a)) throw new Error(`${slug}: round-2 swap does not apply: ${a.slice(0, 60)}`); p = p.split(a).join(b);
     }
@@ -72,7 +72,7 @@ export function v76Prompt(slug) {
   for (const [a, b] of [...FIXES.all.filter(([a]) => !(R2 && /thrown weapon or rock|figure's own eyes/.test(a) && !p.includes(a))), ...(FIXES.rows[slug] ?? [])]) { if (!p.includes(a)) throw new Error(`${slug}: fix does not apply: ${a.slice(0, 70)}`); p = p.split(a).join(b); }
   if (R2) {
     for (const [a, b] of FIXES.all2 ?? []) p = p.split(a).join(b);
-    for (const [a, b] of FIXES.rows2?.[slug] ?? []) { if (!p.includes(a)) throw new Error(`${slug}: round-2 fix does not apply: ${a.slice(0, 60)}`); p = p.split(a).join(b); }
+    for (const [a, b] of [...(FIXES.rows2?.[slug] ?? []), ...(R3 ? FIXES.rows3?.[slug] ?? [] : [])]) { if (!p.includes(a)) throw new Error(`${slug}: round-2 fix does not apply: ${a.slice(0, 60)}`); p = p.split(a).join(b); }
   }
   if (/slave/i.test(p) || /undefined|null|\[object/.test(p)) throw new Error(`${slug}: a banned word or empty field`);
   if (!p.trimEnd().split('\n').pop().startsWith('Background:')) throw new Error(`${slug}: the Background line is not last`);

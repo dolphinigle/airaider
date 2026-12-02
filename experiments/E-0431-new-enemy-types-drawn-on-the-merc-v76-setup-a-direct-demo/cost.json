@@ -182,5 +182,97 @@
   },
   "seconds": 42.316,
   "cost": 0.03019
+ },
+ {
+  "at": "2026-12-02T03:50:45.488Z",
+  "run": "v76b-round2",
+  "tag": "golems-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2828,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1484
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 3204
+  },
+  "seconds": 40.704,
+  "cost": 0.02945
+ },
+ {
+  "at": "2026-12-02T03:51:24.548Z",
+  "run": "v76b-round2",
+  "tag": "wolfkin-tribes-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3054,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1710
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 3430
+  },
+  "seconds": 39.054,
+  "cost": 0.03058
+ },
+ {
+  "at": "2026-12-02T03:52:00.154Z",
+  "run": "v76b-round2",
+  "tag": "western-kingdom-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2974,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1630
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 3350
+  },
+  "seconds": 35.484,
+  "cost": 0.03018
+ },
+ {
+  "at": "2026-12-02T03:52:36.960Z",
+  "run": "v76b-round2",
+  "tag": "southern-isles-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2999,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1655
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 3375
+  },
+  "seconds": 36.801,
+  "cost": 0.03031
  }
 ]
