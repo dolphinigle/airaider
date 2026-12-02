@@ -13,7 +13,7 @@ import { BATTLE_ITEM, BATTLE_ITEMS, ENEMY_TYPES, ELITE_TEXT, itemGlyph, typeLabe
 import { P, atHome, attackOf, dropWords, effLevel, hazardOf, hazardText, itemLabel, itemMoment, modChips, questLocation, questMaxHp, ruleOf } from '../../engine/index';
 import { abilityOf } from '../../engine/fight';
 import { RARITY_COLOR, wordOf } from '../../engine/loot/table';
-import { foeArchSheet, mercSheetOf } from '../stage/assets';
+import { foeArchSheet, foeBossImage, mercSheetOf } from '../stage/assets';
 import type { ActorSpec, RoomSpec, StageBeat } from '../stage/stage';
 import { holdRoomSpecs } from '../hold/art';
 import type { SheetRef } from '../stage/actor';
@@ -31,7 +31,7 @@ export interface CheckView {
   /** D-1119: the Map the checker carries (its level above already counts it): its glyph, name and the level it adds. */
   map?: { icon: string; name: string; pct: number };
 }
-/** The boss's full-screen intro (point 184): its picture (its archetype's normal sheet's idle frame until boss splash art lands, point 307), name, ability and every mod with its effect. */
+/** The boss's full-screen intro (point 184): its picture, name, ability and every mod with its effect. */
 export interface BossView { id: string; name: string; type: string; img: string; ability: string; rule: string; mods: { name: string; text: string }[] }
 /** Where loot pops from: the fallen (their chests) or the room's curio. */
 export type LootFrom = { kind: 'actors'; ids: string[] } | { kind: 'curio'; curio?: string };
@@ -215,7 +215,7 @@ export function bossView(q: Quest, f: Foe): BossView {
   const own = [...(f.mods ?? []).map(m => ({ name: m, text: '' })), ...(f.starred ?? []).map(x => ({ name: `${x.mod} ${'★'.repeat(Math.max(1, Math.floor(x.star)))}`, text: '' }))];
   const card = modChips(q).map(c => ({ name: c.mod, text: c.text }));
   const elite = q.elite ? [{ name: q.elite, text: ELITE_TEXT[q.elite] }] : [];
-  return { id: f.id, name: q.bossName || f.name, type: q.foeType, img: `${foeArchSheet(q.foeType, f.arch).base}-idle.webp`, ability: ab.name, rule: ab.rule, mods: [...card, ...elite, ...own] };
+  return { id: f.id, name: q.bossName || f.name, type: q.foeType, img: foeBossImage(q.foeType, f.arch), ability: ab.name, rule: ab.rule, mods: [...card, ...elite, ...own] };
 }
 
 /** The squad's look on stage: each merc's sheet, HP, an enchanted attack's item glow (its converted element). */
@@ -294,7 +294,7 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
   if (node.kind === 'fight') {
     if (node.boss) { memo.hoard = hoardOf(q); setup.push({ t: 'curio', curio: memo.hoard, x: 0.9, scale: 0.7 }); } // the hoard behind the boss (point 178)
     if (lineFoes.length) setup.push({ t: 'spawn', enter: 'stand', actors: lineFoes.map((f, j): ActorSpec => ({
-      id: f.id, side: 'foe', sheet: foeArchSheet(q.foeType, f.arch), slot: foeSlot(j, lineFoes.length), hp: round(f.hp), max: round(f.maxHp), boss: f.boss,
+      id: f.id, side: 'foe', sheet: foeArchSheet(q.foeType, f.arch, '', f.boss ? 'boss' : f.ver), slot: foeSlot(j, lineFoes.length), hp: round(f.hp), max: round(f.maxHp), boss: f.boss,
       ...(f.ver === 'elite' ? { status: { aura: 'elite' as const } } : {}),
     })) });
   } else if (node.kind === 'check') setup.push({ t: 'curio', curio: nodeCurio(q, idx) });

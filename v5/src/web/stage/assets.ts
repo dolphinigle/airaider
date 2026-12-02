@@ -1,6 +1,6 @@
 // Where the stage's art lives (D-1114, D-1115): the LOCATION images (gitignored, /home/irvan/airaider-assets/locations, served at
 // loc/ through the v5/public/loc link) and the unit sheets with their effects reads. Paths are relative, like the rest of the GUI's art.
-import type { Location } from '../../engine';
+import type { FoeVersion, Location } from '../../engine';
 import UNIT_ART from '../unit-art.json';
 import FOE_ART from '../foe-art.json';
 import FOE_ARCH from '../foe-arch.json';
@@ -35,17 +35,22 @@ export const foeSheet = (typeOrSlug: string, base = ''): SheetRef => {
   return { base: `${base}img/units/foes/type/${sheet}`, kind: 'foe', cm: FOES[sheet]?.cm ?? 185, material: FOE_MATERIAL[slug] ?? 'flesh' };
 };
 export const hasFoeSheet = (typeOrSlug: string): boolean => foeSheetSlug(foeSlugOf(typeOrSlug)) in FOES;
-/** E-0403 (D-1103 point 307): a foe's own sheet by its type and archetype (`img/units/foes/arch/<type>--<archetype>-<pose>.webp`, its
- *  `.fx.json` beside it; foe-arch.json from the cut). A boss uses its archetype's normal sheet until boss art is drawn; a pair with no
- *  sheet yet falls back to the type's sheet. */
-const ARCH = FOE_ARCH as Record<string, { type: string; cm: number; scale?: number; drawnCm?: number }>;
+/** An archetype sheet and optional boss splash. Fallbacks use the normal archetype or the type sheet. */
+const ARCH = FOE_ARCH as Record<string, { type: string; cm: number; scale?: number; drawnCm?: number; splash?: boolean }>;
 export const foeArchKey = (type: string, arch: string): string => `${foeSlugOf(type)}--${foeSlugOf(arch)}`;
 const ARCH_TYPES = new Set(Object.values(ARCH).map(a => a.type));
 /** D-1218: the type whose archetype sheets a type wears: its own once any are cut, else its stand-in's (data/foes STAND_IN). */
 const archType = (type: string): string => (ARCH_TYPES.has(type) ? type : STAND_IN[type] ?? type);
-export const foeArchSheet = (type: string, arch: string | undefined, base = ''): SheetRef => {
-  const key = arch ? foeArchKey(archType(type), arch) : '', a = key ? ARCH[key] : undefined;
+export const foeArchSheet = (type: string, arch: string | undefined, base = '', version: FoeVersion = 'normal'): SheetRef => {
+  const normal = arch ? foeArchKey(archType(type), arch) : '';
+  const ranked = version === 'normal' ? normal : `${normal}--${version}`;
+  const key = ARCH[ranked] ? ranked : normal, a = ARCH[key];
   if (!a) return foeSheet(type, base);
-  // a v76 sheet (E-0433) is cut at CANVAS_PPC by its Haiku height read: drawnCm makes the actor scale by that read, not the alpha box
   return { base: `${base}img/units/foes/arch/${key}`, kind: 'foe', cm: a.cm, material: FOE_MATERIAL[foeSlugOf(type)] ?? 'flesh', ...(a.drawnCm ? { drawnCm: a.drawnCm } : {}) };
+};
+
+export const foeBossImage = (type: string, arch: string | undefined, base = ''): string => {
+  const sheet = foeArchSheet(type, arch, base, 'boss');
+  const key = arch ? `${foeArchKey(archType(type), arch)}--boss` : '';
+  return `${sheet.base}-${ARCH[key]?.splash ? 'splash' : 'idle'}.webp`;
 };

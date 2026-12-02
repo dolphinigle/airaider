@@ -196,26 +196,43 @@ V76_CW, V76_REACH = 960, 640
 
 def cells_v76(ua, im):
     H, W = im.shape[:2]; cy, LN, AL = ua.masks(im)
-    def match(tb, drawn):
-        c = (tb[0] + tb[1] + 1) / 2; best = min(drawn, key=lambda b: abs((b[0] + b[1]) / 2 - c)) if drawn else None
-        return best if best and abs((best[0] + best[1]) / 2 - c) < V76_MATCH else None
-    d_h = ua.bands(np.where(cy.mean(1) > 0.5)[0]); ry = []; lines = []
+    def match(tb, drawn, coverage):
+        centre = lambda b: (b[0] + b[1]) / 2
+        c = centre(tb)
+        candidates = [b for b in drawn if abs(centre(b) - c) < V76_MATCH]
+        if not candidates: return None
+        near = min(candidates, key=lambda b: abs(centre(b) - c))
+        # A faint parallel rim can be closer to the template than the solid separator.
+        neighbours = [b for b in candidates if abs(centre(b) - centre(near)) <= 12]
+        return max(neighbours, key=lambda b: (coverage[b[0]:b[1] + 1].max(), -abs(centre(b) - c)))
+    horizontal = cy.mean(1)
+    d_h = ua.bands(np.where(horizontal > 0.5)[0]); ry = []; lines = []
     for tb in V76_ROWS:
-        b = match(tb, d_h); ry.append(b or tb); lines.append({'row_line': list(tb), 'drawn': list(map(int, b)) if b else None})
+        b = match(tb, d_h, horizontal); ry.append(b or tb); lines.append({'row_line': list(tb), 'drawn': list(map(int, b)) if b else None})
     rows = [(0, ry[0][0]), (ry[0][1] + 1, ry[1][0]), (ry[1][1] + 1, H)]; cells = []
     for ri, (y0, y1) in enumerate(rows):
-        d_v = ua.bands(np.where(cy[y0 + 10:y1 - 10].mean(0) > 0.5)[0]); xs = []
+        vertical = cy[y0 + 10:y1 - 10].mean(0)
+        d_v = ua.bands(np.where(vertical > 0.5)[0]); xs = []
         for tb in (V76_COLS if ri == 0 else V76_COLS[:2]):
-            b = match(tb, d_v); xs.append(b or tb); lines.append({'row': ri, 'col_line': list(tb), 'drawn': list(map(int, b)) if b else None})
+            b = match(tb, d_v, vertical); xs.append(b or tb); lines.append({'row': ri, 'col_line': list(tb), 'drawn': list(map(int, b)) if b else None})
         ex = [0] + [x for b in xs for x in (b[0], b[1] + 1)] + [W]
         cells += [(ex[c], y0, ex[c + 1], y1) for c in range(0, len(ex), 2)]
     return cells, rows, lines, d_h, ua.border(cy), LN, AL
 
-def cut_v76(slug, sheet, cm, out_dir, reads, pose_lines=None):
+def figure_v76(ua, line, alpha):
+    figure = ua.figure(line, alpha)
+    # Some separators leave a grey strip. Clear it only where an empty row or
+    # column separates it from the art within the narrow separator fringe.
+    for side in (figure, figure.T, figure.T[::-1]):
+        empty = np.flatnonzero(~side[:8].any(1))
+        if len(empty): side[:empty[-1]] = False
+    return figure
+
+def cut_v76(slug, sheet, cm, out_dir, reads, pose_lines=None, no_ai=False):
     ua = load_ua(); im = np.asarray(Image.open(sheet).convert('RGBA')); H, W = im.shape[:2]
     cells, rows, lines, d_h, bcy, LN, AL = cells_v76(ua, im); report, meas, figs = [], {}, {}
     for (x0, y0, x1, y1), n in zip(cells, V76_NAMES):
-        c = im[y0:y1, x0:x1]; f = ua.figure(LN[y0:y1, x0:x1], AL[y0:y1, x0:x1]); ys, xs = np.where(f)
+        c = im[y0:y1, x0:x1]; f = figure_v76(ua, LN[y0:y1, x0:x1], AL[y0:y1, x0:x1]); ys, xs = np.where(f)
         if not len(ys): raise SystemExit(f'{slug}: cell {n} is empty')
         e = ua.edges(f); figs[n] = (c, f)
         meas[n] = {'cell': [int(x0), int(y0), int(x1), int(y1)], 'edges_px': e, 'clear': ua.ok(e), 'feet_gap_px': int(c.shape[0] - 1 - ys.max()),
@@ -226,7 +243,10 @@ def cut_v76(slug, sheet, cm, out_dir, reads, pose_lines=None):
              if not (pose_lines and any(w in (pose_lines.get(n) or '').lower() for w in ('knee', 'kneel', 'crouch')))}
     idle = figs['idle'][0].copy(); idle[..., 3] = np.where(figs['idle'][1], idle[..., 3], 0)
     os.makedirs(reads, exist_ok=True); rp = os.path.join(reads, f'{slug}-read.json')
-    if os.path.exists(rp): read = json.load(open(rp))
+    if no_ai:
+        rd = os.path.join(reads, slug); os.makedirs(rd, exist_ok=True)
+        read = ua.height_read(idle, fi, cm, rd, True)
+    elif os.path.exists(rp): read = json.load(open(rp))
     else:
         rd = os.path.join(reads, slug); os.makedirs(rd, exist_ok=True)
         tries = []   # Haiku's ruler read varies (E-0433's demo: 2 of 4 first reads out of the idle's alpha box): up to three asks, the first good
@@ -235,14 +255,20 @@ def cut_v76(slug, sheet, cm, out_dir, reads, pose_lines=None):
             if read['source'] != 'alpha': break
         read['asks'] = tries; json.dump(read, open(rp, 'w'), indent=1, default=float)
     if read['source'] == 'alpha': report.append(f"scale from the idle's alpha box ({read.get('why_alpha')})")
-    s = PPC / read['px_per_cm']; clip = []
+    s = PPC / read['px_per_cm'] * cm / read.get('height_cm', cm); clip = []; fit = float('inf')
     for n in V76_NAMES:
         c, f = figs[n]; c = c.copy(); c[..., 3] = np.where(f, c[..., 3], 0); ys, xs = np.where(f); g = int(ys.max()); fh = max(1, g - int(ys.min()))
         bnd = f[max(0, int(g - 0.85 * fh)):max(1, int(g - 0.55 * fh))]
         if n in ('attack', 'cast'): bnd = bnd[:, :bnd.shape[1] // 2]   # the body is in the left half; the reach runs right
         bxs = np.where(bnd)[1]; ax = float(np.median(bxs)) if len(bxs) else c.shape[1] / 2
+        width = V76_CW + V76_REACH if n in ('attack', 'cast') else V76_CW
+        # Scale down the whole set if a pose needs more room on the fixed canvas.
+        # A few spare pixels cover resize rounding and the antialiased fringe.
+        distances = (ax - int(xs.min()), int(xs.max()) - ax, g - int(ys.min()))
+        margins = (V76_CW / 2 - 5, width - V76_CW / 2 - 5, GROUND - 5)
+        fit = min([fit, *(m / d for m, d in zip(margins, distances) if d > 0)])
         img = Image.fromarray(c, 'RGBA'); img = img.resize((max(1, round(img.width * s)), max(1, round(img.height * s))), Image.LANCZOS)
-        cv = Image.new('RGBA', (V76_CW + V76_REACH if n in ('attack', 'cast') else V76_CW, CH)); cv.paste(img, (round(V76_CW / 2 - ax * s), round(GROUND - g * s)), img)
+        cv = Image.new('RGBA', (width, CH)); cv.paste(img, (round(V76_CW / 2 - ax * s), round(GROUND - g * s)), img)
         ce = ua.edges(np.asarray(cv)[..., 3] > 40); meas[n]['canvas_edges_px'] = ce
         if any(v > 3 for v in ce.values()): clip.append(n)
         if n == 'idle': idle_cv = np.asarray(cv)
@@ -256,7 +282,7 @@ def cut_v76(slug, sheet, cm, out_dir, reads, pose_lines=None):
     if sb: report.append('a cyan border: ' + ', '.join(f'{k} {v}%' for k, v in sb.items()))
     m = {'layout': 'v76', 'rows': 3, 'boxes': len(cells), 'scale': 1, 'drawn_cm': cm, 'row_heights': [y1 - y0 for y0, y1 in rows], 'lines': lines,
          'lines_matched': sum(l['drawn'] is not None for l in lines), 'border_cyan_pct': bcy, 'read': {k: read.get(k) for k in ('source', 'skull_top_px', 'feet_bottom_px', 'alpha_top_px', 'alpha_bottom_px', 'px_per_cm', 'why_alpha')},
-         'cut_scale': round(s, 4), 'standing_vs_idle_pct': stand, 'canvas_clip': clip, 'frames': meas, 'frames_clear': sum(v['clear'] for v in meas.values())}
+         'cut_scale': round(s, 4), 'fit_scale': min(fit, s), 'standing_vs_idle_pct': stand, 'canvas_clip': clip, 'frames': meas, 'frames_clear': sum(v['clear'] for v in meas.values())}
     return report, m
 
 def opt(args, name, default=None):

@@ -2,7 +2,7 @@
 // ships (its own, else its stand-in's, data/foes STAND_IN), and its hits show its own material (golems stone, the other new types flesh).
 import { describe, expect, it } from 'vitest';
 import { ARCHETYPES, ENEMY_TYPES, STAND_IN } from '../src/engine/data';
-import { FOE_MATERIAL, foeArchSheet, foeSheet, foeSlugOf, hasFoeSheet } from '../src/web/stage/assets';
+import { FOE_MATERIAL, foeArchSheet, foeBossImage, foeSheet, foeSlugOf, hasFoeSheet } from '../src/web/stage/assets';
 import { foeTypeImg } from '../src/web/look';
 import FOE_ART from '../src/web/foe-art.json';
 import FOE_ARCH from '../src/web/foe-arch.json';
@@ -30,5 +30,14 @@ describe('D-1218: every enemy type shows a sheet that ships', () => {
     expect(foeSheet('Zombies').material).toBe('flesh');
     expect(foeArchSheet('Zombies', 'Guardian').material).toBe('flesh');
     expect(foeSheet('Skeletons').material).toBe('bone');
+  });
+  it('uses the installed rank for battle and the installed boss splash for the intro', () => {
+    const pref = 'img/units/foes/arch/';
+    expect(foeArchSheet('Beasts', 'Alchemist', '', 'elite').base).toBe(pref + 'beasts--alchemist--elite');
+    expect(foeArchSheet('Northern Jarldom', 'Guardian', '', 'boss').base).toBe(pref + 'northern-jarldom--guardian--boss');
+    expect(foeBossImage('Northern Jarldom', 'Guardian')).toBe(pref + 'northern-jarldom--guardian--boss-splash.webp');
+    const normal = foeArchSheet('Unknown', 'Guardian').base;
+    expect(foeArchSheet('Unknown', 'Guardian', '', 'elite').base).toBe(normal);
+    expect(foeBossImage('Unknown', 'Guardian')).toBe(normal + '-idle.webp');
   });
 });
