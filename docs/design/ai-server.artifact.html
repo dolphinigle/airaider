@@ -70,17 +70,17 @@ a{color:var(--s1)}
 .kv{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--rule);padding:7px 0;font-size:15px}
 .kv b{font-variant-numeric:tabular-nums;white-space:nowrap}
 @media(max-width:980px){.path4{grid-template-columns:minmax(0,1fr)}.path4 .arrow{transform:rotate(90deg);justify-self:center}}
-@media(max-width:600px){.st thead{display:none}.st tr{display:grid;padding-block:10px}.st td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.st td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:600}.st td:empty{display:none}}
+@media(max-width:600px){.st thead{display:none}.st tr{display:grid;padding-block:10px}.st td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em;text-align:start;white-space:normal}.st td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;font-weight:600;white-space:normal}.st td:empty{display:none}}
 </style>
 
 <nav class="tabs" aria-label="Pages"><a href="#production" data-t="production">Production design</a><a href="#costs" data-t="costs">Round 1: costs per copy</a></nav>
 <div class="tab" id="t-production">
 <section class="band"><div class="wrap">
 <h1>AI Server: the production design</h1>
-<p class="lede">Two small boxes, a managed Postgres and Cloudflare: about <b>$51 a month</b>. That serves about <b>1,000 players with AI on at the same moment</b> (about 55 text calls a second). Past that, add a box for about $7. Text calls are <b>synchronous</b>; a redraw is an <b>async job</b>. At that size hosting is about 0.3% of what the players' AI costs at the provider, and the allowance and token sales pay for that AI.</p>
+<p class="lede">One <b>Google Cloud Run</b> service and a small <b>Cloud SQL</b> Postgres. About <b>$10 a month</b> before launch and in quiet months, about <b>$105</b> when about 1,000 players use AI at the busiest hour. Cloud Run runs one copy of the server and starts a second only under load. Text calls are <b>synchronous</b>; a merc redraw is a <b>queued job</b>. At 1,000 players, hosting is under 1% of what their AI costs at the provider, and the allowance and token sales pay for that AI.</p>
 <div class="figs">
- <div class="fig1"><b>≈ $51</b><span>a month at launch (≈ $99 if only CPX22 boxes can be ordered)</span></div>
- <div class="fig1"><b>≈ 1,000</b><span>players with AI on at once, on the launch setup</span></div>
+ <div class="fig1"><b>≈ $10</b><span>a month with few players (the database; the server time is inside Google's free tier)</span></div>
+ <div class="fig1"><b>≈ $105</b><span>a month at about 1,000 players with AI on at the busiest hour</span></div>
  <div class="fig1"><b>$0.04</b><span>of text an hour of play (measured, the designer's play log)</span></div>
  <div class="fig1"><b>$0.065</b><span>a merc redraw, about 3 minutes (measured, 2 runs)</span></div>
 </div>
@@ -91,25 +91,25 @@ a{color:var(--s1)}
 <div class="path4">
  <div class="node"><h3>The game</h3><ul><li>Steam ticket in, a session token back</li><li>Sends engine requests, never prompts</li><li>Asks ahead (the preload rule, D-0720), so nobody waits on a text call</li><li>Offline when the server says no or is down</li></ul></div>
  <div class="arrow">→</div>
- <div class="node"><h3>Cloudflare</h3><ul><li>DNS, TLS, DDoS shield</li><li>Serves finished art from R2 at the edge</li></ul></div>
+ <div class="node srv"><h3>Cloud Run: one service</h3><ul><li>Our container (Node, plus Python for the cut)</li><li>Its own fixed address, <code>https://…run.app</code>, HTTPS included</li><li>0 copies when nobody plays, 1 normally, 2 at most under load</li></ul></div>
  <div class="arrow">→</div>
- <div class="node srv"><h3>Hetzner: load balancer + 2 boxes</h3><ul><li>Each box runs one image, two roles: <b>api</b> (Node, Fastify) and <b>worker</b> (redraw jobs: the image calls, the cut, the reads)</li><li>Stateless: any box serves any player; a box can die</li><li>Nuremberg, next to the database in Frankfurt</li></ul></div>
+ <div class="node"><h3>Google, same project</h3><ul><li><b>Cloud SQL</b> Postgres (db-f1-micro): accounts, the ledger, jobs, call logs</li><li><b>Cloud Tasks:</b> the redraw queue</li><li><b>Secret Manager:</b> the keys</li></ul></div>
  <div class="arrow">→</div>
- <div class="node"><h3>Data and providers</h3><ul><li><b>Neon Postgres:</b> accounts, the credit ledger, the job queue, call logs</li><li><b>R2:</b> finished art (30 days), nightly backups</li><li><b>OpenAI:</b> text, images, moderation; <b>Anthropic:</b> image reads, text fallback</li><li><b>Steam Web API:</b> login, ownership, payments</li></ul></div>
+ <div class="node"><h3>Outside</h3><ul><li><b>OpenAI:</b> text, images, moderation</li><li><b>Anthropic:</b> image reads, the text fallback</li><li><b>Steam Web API:</b> login, ownership, payments</li><li><b>Cloudflare R2:</b> finished art, 30 days (no download fees)</li></ul></div>
 </div>
+<p class="note" style="margin-top:12px">Region: us-central1 (Iowa), Google's cheapest price tier; OpenAI is in the US too. The server adds a few milliseconds to a call that waits 3–7 s on the provider, so the player's distance doesn't matter.</p>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
 <h2>How far it scales, and what that costs</h2>
 <div class="calc">
  <div class="panel">
-  <div class="ctl"><label for="cc">Players with AI on, at the same moment <output id="cco"></output></label><input id="cc" type="range" min="0" max="100" step="1" value="50"></div>
+  <div class="ctl"><label for="cc">Players with AI on, at the busiest hour <output id="cco"></output></label><input id="cc" type="range" min="0" max="100" step="1" value="50"></div>
   <div class="ctl"><label for="rd">Merc redraws per player per hour <output id="rdo"></output></label><input id="rd" type="range" min="0" max="2" step="0.1" value="0.5"></div>
-  <div class="ctl"><label for="bt">Box type</label><select id="bt"><option value="7">Hetzner CX23, 2 vCPU 4 GB (≈ $7)</option><option value="23">Hetzner CPX22, 2 vCPU 4 GB (≈ $23)</option></select></div>
-  <p class="note">Measured: 195 text calls an hour of AI-on play and $0.0002 a call (1,022 Luna calls, 2026-11-03 to 11-30, about 5.3 active hours); a redraw $0.055 at OpenAI plus about $0.01 of Haiku reads, 167–178 s. Claude's estimates, until the load test: a box serves 200 text calls a second; a redraw takes 8 CPU-seconds; Postgres needs 1 compute unit per 600 writes a second (two a call); the average day holds 35% of the peak.</p>
+  <p class="note">Measured: 195 text calls an hour of AI-on play and $0.0002 a call (1,022 Luna calls, 2026-11-03 to 11-30, about 5.3 active hours); a redraw $0.055 at OpenAI plus about $0.01 of Haiku reads, 167–178 s, 2.4 MB of files. Claude's estimates, until the load test: 4 ms of CPU a text call, 8 CPU-seconds a redraw, a copy (1 vCPU, 2 GB) kept under 70% busy; the average hour holds 35% of the busiest; the database sizes in the note below.</p>
  </div>
  <div class="panel">
-  <div class="note">Hosting, a month</div>
+  <div class="note">Hosting, a month, with players all day</div>
   <div class="total" id="ht"></div>
   <div class="rows" id="sc"></div>
   <p class="note" style="margin-top:12px" id="tier"></p>
@@ -117,10 +117,10 @@ a{color:var(--s1)}
 </div>
 <h3 style="margin-top:22px">What gives out first, in order</h3>
 <ol>
-<li><b>OpenAI's limits.</b> Since 6 October 2026 OpenAI has three tiers: Build, Launch and Grow, reached at $5, $100 and $500 of credits bought, with monthly caps of $500, $5,000 and $200,000 (a secondary source; check the dashboard). Launch's $5,000 cap is about 300 players at peak. So: reach Grow before launch, and read the per-model limits (requests and images a minute) on the org's Limits page.</li>
+<li><b>OpenAI's limits.</b> Since 6 October 2026 OpenAI has three tiers: Build, Launch and Grow, reached at $5, $100 and $500 of credits bought, with monthly caps of $500, $5,000 and $200,000 (a secondary source; check the dashboard). Launch's $5,000 cap is about 300 players at the busiest hour. So reach Grow before launch, and read the per-model limits on the org's Limits page.</li>
+<li><b>The small database.</b> db-f1-micro (shared CPU, 0.6 GB) is fine for a few hundred players at once. Moving to db-g1-small (≈ $26) takes a restart of a few minutes and no code change; past about 1,000 players, a dedicated CPU (≈ $50).</li>
+<li><b>The two-copy cap.</b> Two copies carry about 1,000 players at half a redraw each an hour (the redraws' cut is most of the CPU), or about 6,000 with text alone. Raising the cap is one setting, together with the database size, because each copy holds database connections (f1-micro allows about 25).</li>
 <li><b>OpenAI outages.</b> Text fails over to Anthropic Haiku (the prompts already run on Haiku in the prototype; a quality lab before launch). Redraws have no second provider (the style is gpt-image's), so they pause, and nothing is charged.</li>
-<li><b>Redraw CPU.</b> The cut and checks are the only real CPU work. When jobs wait more than 30 s, add worker boxes.</li>
-<li><b>The database</b>, last: about two short writes a call. Neon scales its compute up on its own (set 0.25 to 2 units).</li>
 </ol>
 </div></section>
 
@@ -129,11 +129,12 @@ a{color:var(--s1)}
 <div class="scroll"><table class="st">
 <thead><tr><th>Request</th><th>How</th><th>Time (measured)</th><th>Why</th></tr></thead>
 <tbody>
-<tr><td>Text: quest board, run lines, recruit, abilities, report, moment, relic, forge</td><td><b>Sync:</b> one POST held open, 60 s timeout, an idempotency key</td><td class="n">p50 2.3–6.6 s, p95 up to 9.8 s</td><td>The server only waits on the provider, and a held request costs a few KB. The game already asks ahead, so the player never waits. A queue would add delay and parts, and buy nothing.</td></tr>
-<tr><td>Merc redraw (art)</td><td><b>Async job:</b> 202 with a job id; the game follows its steps (SSE, or a poll every 2 s); the finished files are signed R2 links</td><td class="n">≈ 170 s, 11 steps</td><td>Too long for one request. The job lives in Postgres, so a deploy or a crash resumes it, and the player's credits are never lost.</td></tr>
+<tr><td>Text: quest board, run lines, recruit, abilities, report, moment, relic, forge</td><td><b>Sync:</b> one POST held open, 60 s timeout, an idempotency key</td><td class="n">p50 2.3–6.6 s, p95 up to 9.8 s</td><td>The server only waits on the provider, and one copy holds hundreds of open calls. The game already asks ahead, so the player never waits. A queue would add delay and parts and buy nothing.</td></tr>
+<tr><td>Merc redraw (art)</td><td><b>Queued job:</b> 202 with a job id at once; Cloud Tasks then calls the service's own job route, which runs the redraw (up to 15 minutes allowed); the game polls the job every 2 s; the files come as one bundle on a signed R2 link</td><td class="n">≈ 170 s, 11 steps</td><td>Too long for one call from the game. Cloud Run gives CPU only while a request is open, and the queued call is that request. Cloud Tasks retries a job a crash cut short, so a paid redraw is never lost.</td></tr>
 <tr><td>Buying tokens</td><td><b>Async, Steam's flow:</b> the server calls InitTxn, the player approves in the Steam overlay, the game reports back, and the server calls FinalizeTxn and adds the tokens</td><td class="n">player-paced</td><td>Valve's rule for in-game purchases. Idempotent by order id, and checked against Steam's report every hour.</td></tr>
 <tr><td>Login, balance</td><td><b>Sync</b></td><td class="n">&lt; 1 s</td><td>Once a session, then a signed token for an hour.</td></tr>
 </tbody></table></div>
+<p class="note" style="margin-top:8px">With no copy running, the first call waits 1–3 s while one starts. The game asks ahead and calls take seconds anyway, so this goes unnoticed.</p>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap two">
@@ -168,8 +169,9 @@ a{color:var(--s1)}
 <tbody>
 <tr><td><code>POST /v1/session</code></td><td>A Steam web API ticket in; checks it and ownership, grants the allowance once</td><td>token (1 h), balance, allowance, contract range</td></tr>
 <tr><td><code>POST /v1/text</code></td><td>One call: a kind and its engine requests (D-1191's groups), an idempotency key</td><td>200 outputs + charge + balance · 402 no credits · 422 bad input · 426 update the game · 429 slow down · 503 AI unavailable</td></tr>
-<tr><td><code>POST /v1/art/jobs</code></td><td>A redraw: the unit's art input</td><td>202 job id, the amount held</td></tr>
-<tr><td><code>GET /v1/art/jobs/:id</code></td><td>Its step (SSE or poll)</td><td>step, of, label; when done: look, art, signed links to 19 webp files and u.fx.json</td></tr>
+<tr><td><code>POST /v1/art/jobs</code></td><td>A redraw: the unit's art input; queues it in Cloud Tasks</td><td>202 job id, the amount held</td></tr>
+<tr><td><code>GET /v1/art/jobs/:id</code></td><td>Its step</td><td>step, of, label; when done: look, art, a signed link to the bundle (19 webp files and u.fx.json)</td></tr>
+<tr><td><code>POST /internal/art/run</code></td><td>Runs one queued redraw; only Cloud Tasks may call it (its signed Google token)</td><td>200 when done; an error makes Cloud Tasks try again</td></tr>
 <tr><td><code>GET /v1/shop/items</code>, <code>POST /v1/shop/orders</code>, <code>POST /v1/shop/orders/:id/finalize</code></td><td>Token packs in the player's Steam currency; InitTxn; FinalizeTxn</td><td>order id; then the new balance</td></tr>
 <tr><td><code>POST /v1/report</code></td><td>A player reports an AI line or picture (Steam's rule for live AI)</td><td>ok; the call log is kept for review</td></tr>
 </tbody></table></div>
@@ -179,15 +181,16 @@ a{color:var(--s1)}
 <section class="band" style="padding-top:0"><div class="wrap">
 <h2>When something breaks</h2>
 <div class="scroll"><table class="st">
-<thead><tr><th>What fails</th><th>What the player sees</th><th>What the server does</th></tr></thead>
+<thead><tr><th>What fails</th><th>What the player sees</th><th>What happens</th></tr></thead>
 <tbody>
-<tr><td>Our server is down</td><td>Offline mode with the authored text; the game pings again every few minutes</td><td>Redraw jobs resume when it is back; uptime alert</td></tr>
-<tr><td>One box dies</td><td>Nothing</td><td>The load balancer drops it; a new box from the scripts in about 15 minutes</td></tr>
+<tr><td>A copy of the server crashes</td><td>A call or two falls back to authored text</td><td>Cloud Run starts a new copy in seconds; Cloud Tasks re-runs a cut-short redraw</td></tr>
+<tr><td>A bad release</td><td>Errors until it is rolled back</td><td>Send traffic back to the previous revision: one command, seconds</td></tr>
+<tr><td>Cloud Run or the region is down</td><td>Offline mode with the authored text; the game pings again every few minutes</td><td>Status alert; nothing to do but wait</td></tr>
 <tr><td>OpenAI is down or rate-limited</td><td>Text: nothing (Haiku answers). Redraw: "try again later", no charge</td><td>Failover, alert</td></tr>
-<tr><td>The database is down</td><td>Offline mode</td><td>503 to everything; Neon fails over; restore by point in time</td></tr>
+<tr><td>The database is down</td><td>Offline mode</td><td>503 to everything; restore from the daily backup or by point in time</td></tr>
 <tr><td>Steam's API is down</td><td>Signed-in players keep AI; buying waits</td><td>Sessions already issued stay valid; orders finish later</td></tr>
-<tr><td>Spend runs away (a bug, a bot)</td><td>Offline mode for affected accounts</td><td>Per-account rate limit and a daily cap; a global hourly ceiling stops all calls and pages</td></tr>
-<tr><td>A provider key leaks</td><td>Nothing</td><td>Keys exist only on the boxes; OpenAI project budget alerts; rotate in minutes</td></tr>
+<tr><td>Spend runs away (a bug, a bot)</td><td>Offline mode for affected accounts</td><td>Per-account rate limit and a daily cap; a global hourly ceiling stops all calls and alerts</td></tr>
+<tr><td>A provider key leaks</td><td>Nothing</td><td>Keys exist only in Secret Manager; OpenAI project budget alerts; rotate in minutes</td></tr>
 </tbody></table></div>
 </div></section>
 
@@ -195,77 +198,76 @@ a{color:var(--s1)}
 <div>
 <h2>Security and abuse</h2>
 <ul>
-<li><b>The game holds no keys.</b> The provider keys and Steam's publisher key live only in the boxes' environment, from CI secrets.</li>
+<li><b>The game holds no keys.</b> The provider keys and Steam's publisher key live in Secret Manager; only the service's own account can read them.</li>
 <li><b>Inputs are data, not text.</b> The server accepts only the engine's request shapes, so it can't be used as a free chatbot. Player-typed text waits on grand plan item 5.</li>
 <li><b>Limits per SteamID</b> (Claude's starting numbers): 30 text calls a minute, 600 an hour, 2 redraws at once, 30 a day, $3 of provider spend a day as a hidden guard against loops.</li>
 <li><b>Banned accounts</b> (Steam's publisher ban, from the ticket) get no AI.</li>
-<li><b>The boxes</b> take traffic only from the load balancer, SSH only by key from the admin address, and have no admin web page: admin is a CLI over SSH.</li>
+<li><b>No machine to break into:</b> no SSH and no admin page. Admin is a small CLI run by us against the database.</li>
 <li><b>Content:</b> moderation on text out; images pass OpenAI's own filter plus the check reads already in the redraw. One more check question, the picture is safe for work, because Steam bars live-generated adult content.</li>
-<li><b>Data kept:</b> SteamIDs, the ledger (kept for tax), call logs 30 days, art 30 days. A privacy policy and terms before launch; deleting an account erases the logs and art and anonymises the ledger.</li>
+<li><b>Data kept:</b> SteamIDs, the ledger (kept for tax), call logs 30 days, art 30 days (an R2 rule deletes it). A privacy policy and terms before launch; deleting an account erases the logs and art and anonymises the ledger.</li>
 </ul>
 </div>
 <div>
 <h2>Deploying and running it</h2>
 <ul>
-<li><b>One container image</b> (Node 22 plus Python with numpy and PIL for the cut), two roles. CI builds it on a <code>server-v*</code> tag after typecheck, tests (providers stubbed) and a contract check: the server must still pass the last two game versions' saved requests.</li>
-<li><b>Staging first:</b> a small box, a Neon branch, Steam's sandbox payments, Haiku as the stand-in model. A smoke test runs there, then production by hand.</li>
-<li><b>Kamal</b> rolls the boxes one at a time with health checks, with no downtime; a rollback is one command. <b>OpenTofu</b> describes the boxes, the load balancer, the firewall and the DNS.</li>
-<li><b>Database changes</b> only add first and remove a release later, so the old code still runs during a roll.</li>
-<li><b>Backups:</b> Neon's point-in-time restore, plus a nightly dump to R2 kept 35 days. A restore is practised every quarter.</li>
-<li><b>Watched:</b> Sentry for errors, Better Stack for uptime and a status page, metrics to Grafana Cloud's free tier. Dashboards: calls a second, p95, failures and fallbacks per kind, spend an hour (allowance or bought), job wait, purchases, and unspent bought credits (money owed to players).</li>
-<li><b>Alerts:</b> provider errors over 5% for 5 minutes, spend an hour over 3 times its usual, OpenAI credit under 7 days, job wait over 60 s, server errors over 1%.</li>
+<li><b>One container image</b> (Node 22 plus Python with numpy and PIL for the cut). GitHub Actions builds it on a <code>server-v*</code> tag after typecheck, tests (providers stubbed) and a contract check: the server must still pass the last two game versions' saved requests. It goes to Artifact Registry.</li>
+<li><b>No staging</b> (the designer). A new revision deploys with no traffic and its own test address; a smoke test runs there, then traffic moves to it. A rollback moves traffic back.</li>
+<li><b>Settings:</b> 1 vCPU, 2 GB, at most 2 copies, 250 calls at once a copy, request-based billing (pay only while calls are open). Once players are on all day, instance-based billing is cheaper: one setting.</li>
+<li><b>Database changes</b> only add first and remove a release later, so the old revision still runs during a switch.</li>
+<li><b>Backups:</b> Cloud SQL's daily backups, 7 kept, and point-in-time restore. A restore is practised before launch.</li>
+<li><b>Watched:</b> Cloud Monitoring (free for Google's own metrics), Sentry for errors, Better Stack for uptime. Dashboards: calls a second, p95, failures and fallbacks per kind, spend an hour (allowance or bought), job wait, purchases, and unspent bought credits (money owed to players).</li>
+<li><b>Alerts:</b> provider errors over 5% for 5 minutes, spend an hour over 3 times its usual, OpenAI credit under 7 days, job wait over 60 s, server errors over 1%, a Google budget alert on the hosting bill.</li>
 <li><b>Targets:</b> 99.5% a month (offline mode covers the rest); server overhead under 100 ms a call; no finished purchase ever lost.</li>
 </ul>
 </div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
-<h2>The monthly bill at launch</h2>
+<h2>The monthly bill</h2>
 <div class="scroll"><table class="st">
-<thead><tr><th>Line</th><th>Choice</th><th>A month</th><th>Notes</th></tr></thead>
+<thead><tr><th>Line</th><th>Few players</th><th>≈ 1,000 at the busiest hour</th><th>Notes</th></tr></thead>
 <tbody>
-<tr><td>Two app boxes</td><td>Hetzner CX23 (2 vCPU, 4 GB) ×2</td><td class="n">≈ $14</td><td>CPX22 ×2 ≈ $46 if CX can't be ordered (round 1's sources)</td></tr>
-<tr><td>Load balancer</td><td>Hetzner LB11</td><td class="n">€7.49 ≈ $9</td><td>After the April 2026 increase; check hetzner.com on the day</td></tr>
-<tr><td>Database</td><td>Neon Launch, 0.25–2 compute units, never asleep</td><td class="n">≈ $20</td><td>$0.106 a unit-hour, $0.35 a GB-month (neon.com); rises with load</td></tr>
-<tr><td>Staging box</td><td>One more CX23</td><td class="n">≈ $7</td><td>Its database is a Neon branch</td></tr>
-<tr><td>Domain</td><td>Cloudflare DNS, free TLS</td><td class="n">≈ $1</td><td></td></tr>
-<tr><td>R2, Sentry, Better Stack, Grafana Cloud</td><td>Free tiers</td><td class="n">$0</td><td>Art is 2.4 MB a redraw: 10,000 redraws a month ≈ 24 GB ≈ $0.36</td></tr>
-<tr><td><b>Total</b></td><td></td><td class="n"><b>≈ $51</b></td><td>≈ $99 on CPX22. Round 1's single box ($8) had no second box, a database on the same disk, and could not grow without a move.</td></tr>
-<tr><td>Provider spend</td><td>Paid by the allowance and token sales</td><td class="n">pass-through</td><td>About $0.04 of text an hour of play; $2 of allowance is about 10,000 text calls (about 50 hours of play), or 30 redraws. <b>Cash:</b> OpenAI is prepaid, and Valve pays out monthly, after the month closes (check in Steamworks), so launch-month AI is paid before the sales money arrives. Up to $2 a copy sold.</td></tr>
+<tr><td>Cloud Run</td><td class="n">≈ $0</td><td class="n">≈ $53</td><td>Free each month: 180,000 vCPU-seconds, 360,000 GB-seconds, 2 million requests. Then $0.000024 a vCPU-second and $0.0000025 a GB-second while calls are open; one copy kept on all day on instance-based billing ≈ $53.</td></tr>
+<tr><td>Requests</td><td class="n">$0</td><td class="n">≈ $20</td><td>$0.40 a million past the free 2 million: about 51 million text calls a month at this size</td></tr>
+<tr><td>Cloud SQL</td><td class="n">≈ $10</td><td class="n">≈ $28</td><td>db-f1-micro ≈ $8 plus 10 GB of SSD; db-g1-small ≈ $26 at this size</td></tr>
+<tr><td>Art files (Cloudflare R2)</td><td class="n">$0</td><td class="n">≈ $5</td><td>One 2.4 MB bundle a redraw: about 300 GB kept at a time, $0.015 a GB, no download fees. On Google's Cloud Storage the downloads alone would cost about $37 (about $0.12 a GB).</td></tr>
+<tr><td>Cloud Tasks, Secret Manager, Artifact Registry, Monitoring, Logging</td><td class="n">≈ $0</td><td class="n">≈ $0–2</td><td>Inside their free tiers at this size (Logging: 50 GB a month free; keep logs lean)</td></tr>
+<tr><td>Sentry, Better Stack</td><td class="n">$0</td><td class="n">$0</td><td>Free plans</td></tr>
+<tr><td><b>Total</b></td><td class="n"><b>≈ $10</b></td><td class="n"><b>≈ $105</b></td><td>Under 1% of the AI spend at that size. For comparison, with the same cuts: one Hetzner box with Postgres ≈ $8 flat; GKE ≈ $41 flat.</td></tr>
+<tr><td>Provider spend</td><td colspan="2">Paid by the allowance and token sales</td><td>About $0.04 of text an hour of play; $2 of allowance is about 10,000 text calls (about 50 hours of play), or 30 redraws. <b>Cash:</b> OpenAI is prepaid, and Valve pays out monthly, after the month closes (check in Steamworks), so launch-month AI is paid before the sales money arrives. Up to $2 a copy sold.</td></tr>
 </tbody></table></div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap two">
 <div>
-<h2>Building it: about four weeks</h2>
+<h2>Building it: about three weeks</h2>
 <ol>
-<li><b>Week 1:</b> the contracts package; the server skeleton; the Postgres schema and ledger; Steam login against the test app; text calls with server-side prompts on a stub provider.</li>
-<li><b>Week 2:</b> redraw jobs (queue, worker, R2), the shop on Steam's sandbox, limits and caps, moderation, the Haiku fallback.</li>
-<li><b>Week 3:</b> OpenTofu, Kamal, CI, staging, the dashboards and alerts; a load test (k6, stubbed provider, 2,000 simulated players); failover and restore drills.</li>
-<li><b>Week 4:</b> the game side: the Steam ticket, the 402 and 503 flows, the buy screen; a sandbox purchase end to end; a security review; the go/no-go list.</li>
+<li><b>Week 1:</b> the contracts package; the server; the Postgres schema and ledger; Steam login against the test app; text calls with server-side prompts on a stub provider.</li>
+<li><b>Week 2:</b> redraw jobs (Cloud Tasks, Cloud Storage), the shop on Steam's test purchases, limits and caps, moderation, the Haiku fallback; the Google project, CI and deploys, dashboards and alerts.</li>
+<li><b>Week 3:</b> a load test (k6, stubbed provider, 2,000 simulated players), a restore drill; the game side: the Steam ticket, the 402 and 503 flows, the buy screen; a test purchase end to end; a security review.</li>
 </ol>
-<p class="note">Needed first, outside the code: the Steamworks account and app id ($100), the publisher Web API key, a legal entity, terms and a privacy policy, OpenAI at the Grow tier, an Anthropic org, a domain. The game side of week 4 waits on the engine choice (FT-031); the server can be done and tested before it.</p>
+<p class="note">Needed first, outside the code: the Steamworks account and app id ($100), the publisher Web API key, a legal entity, terms and a privacy policy, a Google Cloud billing account, OpenAI at the Grow tier, an Anthropic org. The game side of week 3 waits on the engine choice (FT-031); the server can be done and tested before it.</p>
 </div>
 <div>
 <h2>Open, for the designer</h2>
 <ol>
-<li><b>The setup:</b> $51 a month as above (Claude's pick: two boxes, a real database), or round 1's $8 box.</li>
 <li><b>A failed or flagged call costs nothing?</b> Claude: yes.</li>
 <li><b>Do credits expire, and can bought credits be refunded?</b> Claude: they never expire; refunds only through Steam's own refund of the purchase.</li>
 <li><b>A daily spend cap the player sees,</b> or only the hidden $3 guard? Claude: only the guard.</li>
 <li><b>Keep generated art 30 days</b> on our side, for content reports? Claude: yes, it costs cents.</li>
 </ol>
+<p class="note">Settled (D-1227): Cloud Run; one copy, a second only under load; the smallest database to start; no staging; just an endpoint, no load balancer.</p>
 </div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
 <h2>Sources</h2>
-<p class="note">Checked 2026-12-02: <a href="https://developers.openai.com/api/docs/guides/rate-limits/usage-tiers">OpenAI usage tiers</a>, <a href="https://mixed-news.com/en/?p=35944">OpenAI cuts tiers to three (secondary)</a>, <a href="https://www.bitdoze.com/hetzner-cloud-cost-optimized-plans/">Bitdoze, Hetzner 2026 (LB11 €7.49)</a>, <a href="https://agentdeals.dev/hetzner-pricing-2026">Hetzner April 2026 increase</a>, <a href="https://neon.com/pricing">Neon pricing</a>, <a href="https://partner.steamgames.com/doc/features/families">Steam Family Sharing and CheckAppOwnership</a>, <a href="https://partner.steamgames.com/doc/webapi/ISteamUserAuth">ISteamUserAuth</a>, <a href="https://partner.steamgames.com/doc/webapi/ISteamMicroTxn">ISteamMicroTxn</a>. Measured: ~/airaider/1/v5/saves/ai-calls.jsonl and two redraw runs (run.json). Record: D-1227.</p>
+<p class="note">Checked 2026-12-02: <a href="https://cloud.google.com/run/pricing">Cloud Run pricing</a>, <a href="https://cloud.google.com/sql/docs/postgres/pricing">Cloud SQL pricing</a>, <a href="https://www.bytebase.com/dbcost/cloudsql-pricing/">Bytebase Cloud SQL prices</a>, <a href="https://cloud.google.com/kubernetes-engine/pricing">GKE pricing</a>, <a href="https://developers.cloudflare.com/r2/pricing/">Cloudflare R2 pricing</a>, <a href="https://developers.openai.com/api/docs/guides/rate-limits/usage-tiers">OpenAI usage tiers</a>, <a href="https://mixed-news.com/en/?p=35944">OpenAI cuts tiers to three (secondary)</a>, <a href="https://partner.steamgames.com/doc/features/families">Steam Family Sharing and CheckAppOwnership</a>, <a href="https://partner.steamgames.com/doc/webapi/ISteamUserAuth">ISteamUserAuth</a>, <a href="https://partner.steamgames.com/doc/webapi/ISteamMicroTxn">ISteamMicroTxn</a>. From memory, not checked today: Cloud Storage's download price, the free tiers of Cloud Tasks, Secret Manager and Artifact Registry, the 15-minute redraw limit (Cloud Tasks allows up to 30). Measured: ~/airaider/1/v5/saves/ai-calls.jsonl and two redraw runs (run.json). Record: D-1227.</p>
 </div></section>
 </div>
 
 <div class="tab" id="t-costs" hidden>
-<p class="band note" style="padding-bottom:0">Round 1 (points 893–897). The production tab replaces this tab's one-box setup; the per-copy split below still holds.</p>
+<p class="band note" style="padding-bottom:0">Round 1 (points 893–897). The production tab replaces this tab's hosting (now Cloud Run, D-1227); the per-copy split below still holds.</p>
 <section class="band"><div class="wrap">
 <h1>AI Server</h1>
 <p class="lede">Keeping the server running costs about <b>$8 a month</b>, or about $24 if Hetzner's cheapest box can't be ordered. That is the only monthly cost. The <b>free AI allowance</b> comes with each copy, so the game's price pays for it (point 895). AI bought with tokens covers its own cost (D-1217).</p>
@@ -419,19 +421,21 @@ const nice=x=>{const m=Math.pow(10,Math.max(0,Math.floor(Math.log10(x))-1));retu
 const f0=v=>Math.round(v).toLocaleString('en-US');
 const usd=v=>v>=100?'$'+f0(v):'$'+v.toFixed(v<10?2:0);
 const sc=()=>{
- const c=nice(50*Math.pow(400,+$('cc').value/100)),r=+$('rd').value,bp=+$('bt').value;
+ const c=nice(50*Math.pow(400,+$('cc').value/100)),r=+$('rd').value;
  $('cco').textContent=f0(c);$('rdo').textContent=r.toFixed(1);
- const rps=c*200/3600,rds=c*r/3600,cores=rds*8;
- const boxes=Math.max(2,Math.ceil(rps/200)+Math.ceil(cores/1.5));
- const cu=Math.max(.25,Math.ceil((rps*2+rds*20)/600*4)/4),neon=cu*730*.106+1;
- const host=boxes*bp+bp+9+neon+1,ph=c*(.04+r*.065),month=ph*24*30*.35;
+ const rps=c*200/3600,rds=c*r/3600,pv=200/3600*.004+r/3600*8,avg=c*.35;
+ const copies=Math.max(1,Math.ceil(c*pv/.7)),run=Math.max(1,avg*pv/.7)*52.6;
+ const req=Math.max(0,avg*200*730/1e6-2)*.4,w=rps*2;
+ const db=w<=60?[10,'db-f1-micro']:w<=200?[28,'db-g1-small']:[Math.ceil(w/400)*50,Math.ceil(w/400)+' dedicated vCPU'];
+ const r2=Math.max(0,avg*r*730*2.4/1000-10)*.015,host=run+req+db[0]+r2;
+ const ph=c*(.04+r*.065),month=ph*24*30*.35;
  $('ht').textContent='≈ '+usd(host);
- const rows=[['Text calls a second',f0(rps)],['Text calls waiting on the provider at once',f0(rps*5)],['Redraws in progress at once',f0(rds*170)],['App boxes (plus one staging box)',f0(boxes)],['Postgres compute units',cu.toFixed(2)],['OpenAI requests a minute',f0(rps*60+rds*60)],['OpenAI images a minute',f0(rds*120)],['Provider spend an hour, at this peak',usd(ph)]];
+ const rows=[['Text calls a second, busiest hour',f0(rps)],['Redraws in progress at once',f0(rds*170)],['Server copies at the busiest hour',f0(copies)+(copies>2?' (raise the cap)':'')],['Database',db[1]],['OpenAI requests a minute',f0(rps*60+rds*60)],['OpenAI images a minute',f0(rds*120)],['Provider spend an hour, busiest hour',usd(ph)]];
  $('sc').innerHTML=rows.map(([k,v])=>'<div class="kv"><span>'+k+'</span><b>'+v+'</b></div>').join('');
  const t=month>5000?'Grow (Launch stops at $5,000 a month)':month>500?'Launch':'Build';
- $('tier').textContent='Provider spend a month, if the average day holds 35% of this peak: about '+usd(month)+'. OpenAI tier needed: '+t+'. Hosting is '+(host/(month+host)*100).toFixed(1)+'% of the two together.';
+ $('tier').textContent='Provider spend a month, if the average hour holds 35% of the busiest: about '+usd(month)+'. OpenAI tier needed: '+t+'. Hosting is '+(host/(month+host)*100).toFixed(1)+'% of the two together. With few players and quiet hours, hosting drops to about $10 (Cloud Run inside its free tier).';
 };
-['cc','rd','bt'].forEach(id=>$(id).addEventListener('input',sc));sc();
+['cc','rd'].forEach(id=>$(id).addEventListener('input',sc));sc();
 const show=()=>{const h=location.hash.slice(1),t=h==='costs'?'costs':'production';
  for(const d of document.querySelectorAll('.tab'))d.hidden=d.id!=='t-'+t;
  for(const a of document.querySelectorAll('.tabs a'))a.setAttribute('aria-current',a.dataset.t===t?'page':'false');};
