@@ -77,10 +77,10 @@ a{color:var(--s1)}
 <div class="tab" id="t-production">
 <section class="band"><div class="wrap">
 <h1>AI Server: the production design</h1>
-<p class="lede">One <b>Google Cloud Run</b> service and a small <b>Cloud SQL</b> Postgres. About <b>$10 a month</b> before launch and in quiet months, about <b>$105</b> when about 1,000 players use AI at the busiest hour. Cloud Run runs one copy of the server and starts a second only under load. Text calls are <b>synchronous</b>; a merc redraw is a <b>queued job</b>. At 1,000 players, hosting is under 1% of what their AI costs at the provider, and the allowance and token sales pay for that AI.</p>
+<p class="lede">One <b>Google Cloud Run</b> service and a small <b>Cloud SQL</b> Postgres. About <b>$10 a month</b> before launch and in quiet months, about <b>$100</b> when about 1,000 players use AI at the busiest hour. Cloud Run runs one copy of the server and starts a second only under load. Text calls are <b>synchronous</b>; a merc redraw is a <b>queued job</b>. At 1,000 players, hosting is under 1% of what their AI costs at the provider, and the allowance and token sales pay for that AI.</p>
 <div class="figs">
  <div class="fig1"><b>≈ $10</b><span>a month with few players (the database; the server time is inside Google's free tier)</span></div>
- <div class="fig1"><b>≈ $105</b><span>a month at about 1,000 players with AI on at the busiest hour</span></div>
+ <div class="fig1"><b>≈ $100</b><span>a month at about 1,000 players with AI on at the busiest hour</span></div>
  <div class="fig1"><b>$0.04</b><span>of text an hour of play (measured, the designer's play log)</span></div>
  <div class="fig1"><b>$0.065</b><span>a merc redraw, about 3 minutes (measured, 2 runs)</span></div>
 </div>
@@ -95,7 +95,7 @@ a{color:var(--s1)}
  <div class="arrow">→</div>
  <div class="node"><h3>Google, same project</h3><ul><li><b>Cloud SQL</b> Postgres (db-f1-micro): accounts, the ledger, jobs, call logs</li><li><b>Cloud Tasks:</b> the redraw queue</li><li><b>Secret Manager:</b> the keys</li></ul></div>
  <div class="arrow">→</div>
- <div class="node"><h3>Outside</h3><ul><li><b>OpenAI:</b> text, images, moderation</li><li><b>Anthropic:</b> image reads, the text fallback</li><li><b>Steam Web API:</b> login, ownership, payments</li><li><b>Cloudflare R2:</b> finished art, 30 days (no download fees)</li></ul></div>
+ <div class="node"><h3>Outside</h3><ul><li><b>OpenAI:</b> text, images, moderation</li><li><b>Anthropic:</b> image reads, the text fallback</li><li><b>Steam Web API:</b> login, ownership, payments</li><li><b>Cloudflare R2:</b> a finished redraw until the game has downloaded it (no download fees)</li></ul></div>
 </div>
 <p class="note" style="margin-top:12px">Region: us-central1 (Iowa), Google's cheapest price tier; OpenAI is in the US too. The server adds a few milliseconds to a call that waits 3–7 s on the provider, so the player's distance doesn't matter.</p>
 </div></section>
@@ -130,7 +130,7 @@ a{color:var(--s1)}
 <thead><tr><th>Request</th><th>How</th><th>Time (measured)</th><th>Why</th></tr></thead>
 <tbody>
 <tr><td>Text: quest board, run lines, recruit, abilities, report, moment, relic, forge</td><td><b>Sync:</b> one POST held open, 60 s timeout, an idempotency key</td><td class="n">p50 2.3–6.6 s, p95 up to 9.8 s</td><td>The server only waits on the provider, and one copy holds hundreds of open calls. The game already asks ahead, so the player never waits. A queue would add delay and parts and buy nothing.</td></tr>
-<tr><td>Merc redraw (art)</td><td><b>Queued job:</b> 202 with a job id at once; Cloud Tasks then calls the service's own job route, which runs the redraw (up to 15 minutes allowed); the game polls the job every 2 s; the files come as one bundle on a signed R2 link</td><td class="n">≈ 170 s, 11 steps</td><td>Too long for one call from the game. Cloud Run gives CPU only while a request is open, and the queued call is that request. Cloud Tasks retries a job a crash cut short, so a paid redraw is never lost.</td></tr>
+<tr><td>Merc redraw (art)</td><td><b>Queued job:</b> 202 with a job id at once; Cloud Tasks then calls the service's own job route, which runs the redraw (up to 15 minutes allowed); the game polls the job every 2 s; the files come as one bundle on a signed R2 link, deleted once the game confirms it has saved them (or after a day)</td><td class="n">≈ 170 s, 11 steps</td><td>Too long for one call from the game. Cloud Run gives CPU only while a request is open, and the queued call is that request. Cloud Tasks retries a job a crash cut short, so a paid redraw is never lost.</td></tr>
 <tr><td>Buying tokens</td><td><b>Async, Steam's flow:</b> the server calls InitTxn, the player approves in the Steam overlay, the game reports back, and the server calls FinalizeTxn and adds the tokens</td><td class="n">player-paced</td><td>Valve's rule for in-game purchases. Idempotent by order id, and checked against Steam's report every hour.</td></tr>
 <tr><td>Login, balance</td><td><b>Sync</b></td><td class="n">&lt; 1 s</td><td>Once a session, then a signed token for an hour.</td></tr>
 </tbody></table></div>
@@ -157,7 +157,7 @@ a{color:var(--s1)}
 <li><b>Two pots:</b> the allowance is spent before bought tokens, so a Steam refund removes only what was bought and unspent.</li>
 <li><b>The allowance:</b> granted once, at the first login, when Steam says the SteamID owns the game, permanently, as itself (AuthenticateUserTicket, then CheckAppOwnership: <code>permanent</code>, and <code>ownersteamid</code> the same). Family Sharing and free weekends fail that test (point 897). Telling press and giveaway keys apart from purchases needs a separate key package; to check with Steam.</li>
 <li><b>Prices</b> are a versioned table in the repo. Every charge row keeps its version, and a daily job compares our metered total with OpenAI's own cost report. More than 5% apart raises an alert.</li>
-<li><b>Refunds and chargebacks</b> from Steam's report become negative rows; a balance below zero stops paid calls.</li>
+<li><b>Credits never expire, and bought credits are never refunded</b> (the designer). <b>A refunded game takes its allowance back:</b> when Steam no longer shows the SteamID owning the game, a negative row cancels the $2 allowance, so the balance can go below zero; buying the game again grants a new one (point 897), which brings it back up. Chargebacks on token purchases from Steam's report become negative rows the same way. A balance below zero stops calls.</li>
 </ul>
 </div>
 </div></section>
@@ -171,9 +171,10 @@ a{color:var(--s1)}
 <tr><td><code>POST /v1/text</code></td><td>One call: a kind and its engine requests (D-1191's groups), an idempotency key</td><td>200 outputs + charge + balance · 402 no credits · 422 bad input · 426 update the game · 429 slow down · 503 AI unavailable</td></tr>
 <tr><td><code>POST /v1/art/jobs</code></td><td>A redraw: the unit's art input; queues it in Cloud Tasks</td><td>202 job id, the amount held</td></tr>
 <tr><td><code>GET /v1/art/jobs/:id</code></td><td>Its step</td><td>step, of, label; when done: look, art, a signed link to the bundle (19 webp files and u.fx.json)</td></tr>
+<tr><td><code>POST /v1/art/jobs/:id/saved</code></td><td>The game has saved the files</td><td>ok; the server deletes the bundle</td></tr>
 <tr><td><code>POST /internal/art/run</code></td><td>Runs one queued redraw; only Cloud Tasks may call it (its signed Google token)</td><td>200 when done; an error makes Cloud Tasks try again</td></tr>
 <tr><td><code>GET /v1/shop/items</code>, <code>POST /v1/shop/orders</code>, <code>POST /v1/shop/orders/:id/finalize</code></td><td>Token packs in the player's Steam currency; InitTxn; FinalizeTxn</td><td>order id; then the new balance</td></tr>
-<tr><td><code>POST /v1/report</code></td><td>A player reports an AI line or picture (Steam's rule for live AI)</td><td>ok; the call log is kept for review</td></tr>
+<tr><td><code>POST /v1/report</code></td><td>A player reports an AI line or picture (Steam's rule for live AI); the game sends the reported picture from its save, since we keep none</td><td>ok; kept for review</td></tr>
 </tbody></table></div>
 <p class="note" style="margin-top:8px">Every answer carries a call id. The game's AI log shows each call's kind, charge and output; prompts stay on the server (FT-064).</p>
 </div></section>
@@ -189,7 +190,7 @@ a{color:var(--s1)}
 <tr><td>OpenAI is down or rate-limited</td><td>Text: nothing (Haiku answers). Redraw: "try again later", no charge</td><td>Failover, alert</td></tr>
 <tr><td>The database is down</td><td>Offline mode</td><td>503 to everything; restore from the daily backup or by point in time</td></tr>
 <tr><td>Steam's API is down</td><td>Signed-in players keep AI; buying waits</td><td>Sessions already issued stay valid; orders finish later</td></tr>
-<tr><td>Spend runs away (a bug, a bot)</td><td>Offline mode for affected accounts</td><td>Per-account rate limit and a daily cap; a global hourly ceiling stops all calls and alerts</td></tr>
+<tr><td>Spend runs away (a bug, a bot)</td><td>Offline mode for affected accounts</td><td>The per-minute rate limit stops a loop; a global hourly ceiling on our whole bill stops all calls and alerts. No spend cap per player (the designer).</td></tr>
 <tr><td>A provider key leaks</td><td>Nothing</td><td>Keys exist only in Secret Manager; OpenAI project budget alerts; rotate in minutes</td></tr>
 </tbody></table></div>
 </div></section>
@@ -200,11 +201,11 @@ a{color:var(--s1)}
 <ul>
 <li><b>The game holds no keys.</b> The provider keys and Steam's publisher key live in Secret Manager; only the service's own account can read them.</li>
 <li><b>Inputs are data, not text.</b> The server accepts only the engine's request shapes, so it can't be used as a free chatbot. Player-typed text waits on grand plan item 5.</li>
-<li><b>Limits per SteamID</b> (Claude's starting numbers): 30 text calls a minute, 600 an hour, 2 redraws at once, 30 a day, $3 of provider spend a day as a hidden guard against loops.</li>
+<li><b>No spend cap</b> (the designer): players spend their credits as they like. <b>Shown, not capped:</b> the game shows the credit balance at the top right at all times, and each call's charge in its AI log. Rate limits per SteamID only stop bots and loops (Claude's starting numbers): 30 text calls a minute, 2 redraws at once.</li>
 <li><b>Banned accounts</b> (Steam's publisher ban, from the ticket) get no AI.</li>
 <li><b>No machine to break into:</b> no SSH and no admin page. Admin is a small CLI run by us against the database.</li>
 <li><b>Content:</b> moderation on text out; images pass OpenAI's own filter plus the check reads already in the redraw. One more check question, the picture is safe for work, because Steam bars live-generated adult content.</li>
-<li><b>Data kept:</b> SteamIDs, the ledger (kept for tax), call logs 30 days, art 30 days (an R2 rule deletes it). A privacy policy and terms before launch; deleting an account erases the logs and art and anonymises the ledger.</li>
+<li><b>Data kept:</b> SteamIDs, the ledger (kept for tax), call logs 30 days. Generated art is never kept: the bundle is deleted once the game has saved it, or after a day (the designer). A privacy policy and terms before launch; deleting an account erases the logs and anonymises the ledger.</li>
 </ul>
 </div>
 <div>
@@ -230,10 +231,10 @@ a{color:var(--s1)}
 <tr><td>Cloud Run</td><td class="n">≈ $0</td><td class="n">≈ $53</td><td>Free each month: 180,000 vCPU-seconds, 360,000 GB-seconds, 2 million requests. Then $0.000024 a vCPU-second and $0.0000025 a GB-second while calls are open; one copy kept on all day on instance-based billing ≈ $53.</td></tr>
 <tr><td>Requests</td><td class="n">$0</td><td class="n">≈ $20</td><td>$0.40 a million past the free 2 million: about 51 million text calls a month at this size</td></tr>
 <tr><td>Cloud SQL</td><td class="n">≈ $10</td><td class="n">≈ $28</td><td>db-f1-micro ≈ $8 plus 10 GB of SSD; db-g1-small ≈ $26 at this size</td></tr>
-<tr><td>Art files (Cloudflare R2)</td><td class="n">$0</td><td class="n">≈ $5</td><td>One 2.4 MB bundle a redraw: about 300 GB kept at a time, $0.015 a GB, no download fees. On Google's Cloud Storage the downloads alone would cost about $37 (about $0.12 a GB).</td></tr>
+<tr><td>Art files (Cloudflare R2)</td><td class="n">$0</td><td class="n">≈ $0</td><td>One 2.4 MB bundle a redraw, held only until the game has it: inside R2's free 10 GB and 1 million writes a month, no download fees. On Google's Cloud Storage the downloads alone would cost about $37 (about $0.12 a GB).</td></tr>
 <tr><td>Cloud Tasks, Secret Manager, Artifact Registry, Monitoring, Logging</td><td class="n">≈ $0</td><td class="n">≈ $0–2</td><td>Inside their free tiers at this size (Logging: 50 GB a month free; keep logs lean)</td></tr>
 <tr><td>Sentry, Better Stack</td><td class="n">$0</td><td class="n">$0</td><td>Free plans</td></tr>
-<tr><td><b>Total</b></td><td class="n"><b>≈ $10</b></td><td class="n"><b>≈ $105</b></td><td>Under 1% of the AI spend at that size. For comparison, with the same cuts: one Hetzner box with Postgres ≈ $8 flat; GKE ≈ $41 flat.</td></tr>
+<tr><td><b>Total</b></td><td class="n"><b>≈ $10</b></td><td class="n"><b>≈ $100</b></td><td>Under 1% of the AI spend at that size. For comparison, with the same cuts: one Hetzner box with Postgres ≈ $8 flat; GKE ≈ $41 flat.</td></tr>
 <tr><td>Provider spend</td><td colspan="2">Paid by the allowance and token sales</td><td>About $0.04 of text an hour of play; $2 of allowance is about 10,000 text calls (about 50 hours of play), or 30 redraws. <b>Cash:</b> OpenAI is prepaid, and Valve pays out monthly, after the month closes (check in Steamworks), so launch-month AI is paid before the sales money arrives. Up to $2 a copy sold.</td></tr>
 </tbody></table></div>
 </div></section>
@@ -250,13 +251,8 @@ a{color:var(--s1)}
 <p class="note">Needed first, outside the code: the Steamworks account and app id ($100), the publisher Web API key, a legal entity, terms and a privacy policy, a Google Cloud billing account, OpenAI at the Grow tier, an Anthropic org. The game side of week 3 waits on the engine choice (FT-031); the server can be done and tested before it.</p>
 </div>
 <div>
-<h2>Open, for the designer</h2>
-<ol>
-<li><b>Do credits expire, and can bought credits be refunded?</b> Claude: they never expire; refunds only through Steam's own refund of the purchase.</li>
-<li><b>A daily spend cap the player sees,</b> or only the hidden $3 guard? Claude: only the guard.</li>
-<li><b>Keep generated art 30 days</b> on our side, for content reports? Claude: yes, it costs cents.</li>
-</ol>
-<p class="note">Settled (D-1227): a failed or flagged call costs nothing; Cloud Run; one copy, a second only under load; the smallest database to start; no staging; just an endpoint, no load balancer.</p>
+<h2>Settled</h2>
+<p>All by the designer (D-1227): a failed or flagged call costs nothing; credits never expire and bought credits are never refunded, but a refunded game takes its allowance back; no spend cap, the balance always on screen; no generated art kept once the game has it; Cloud Run; one copy, a second only under load; the smallest database to start; no staging; just an endpoint, no load balancer. Nothing is left open on the design.</p>
 <p><b>Verify before building (the designer):</b> it is not yet sure that Cloud Run suits the queued redraw jobs better than GKE. The build starts with a small mock of the job path on Cloud Run: Cloud Tasks calling the job route, a 3-minute redraw with a stubbed provider, a copy stopped mid-job, two copies under load, the database connections. It goes on only if that works; otherwise GKE.</p>
 </div>
 </div></section>
@@ -428,7 +424,7 @@ const sc=()=>{
  const copies=Math.max(1,Math.ceil(c*pv/.7)),run=Math.max(1,avg*pv/.7)*52.6;
  const req=Math.max(0,avg*200*730/1e6-2)*.4,w=rps*2;
  const db=w<=60?[10,'db-f1-micro']:w<=200?[28,'db-g1-small']:[Math.ceil(w/400)*50,Math.ceil(w/400)+' dedicated vCPU'];
- const r2=Math.max(0,avg*r*730*2.4/1000-10)*.015,host=run+req+db[0]+r2;
+ const host=run+req+db[0];
  const ph=c*(.04+r*.065),month=ph*24*30*.35;
  $('ht').textContent='≈ '+usd(host);
  const rows=[['Text calls a second, busiest hour',f0(rps)],['Redraws in progress at once',f0(rds*170)],['Server copies at the busiest hour',f0(copies)+(copies>2?' (raise the cap)':'')],['Database',db[1]],['OpenAI requests a minute',f0(rps*60+rds*60)],['OpenAI images a minute',f0(rds*120)],['Provider spend an hour, busiest hour',usd(ph)]];
