@@ -37,6 +37,8 @@ Asked to compare with Google Cloud (Cloud Run, then GKE with Cloud SQL), the des
 
 Then, on Claude's comparison of Cloud Run and GKE, verbatim: "ok lets do cloud run then seems reasonable. pls repropose with the artifact then check if it looks ok"
 
+Then, verbatim: "ok just put notes that i am unsure if cloud run works better than GKE for our case with async jobs, so when we actually implement they should verify this / mock the implementation first to experiment if it actually works." So the build starts with a mock of the redraw job path on Cloud Run (Cloud Tasks calling the job route, a 3-minute job on a stubbed provider, a copy stopped mid-job, two copies under load, the database connections), recorded as an experiment; Cloud Run stays only if it works, else GKE.
+
 So: Google Cloud Run; one app server, a second only under high load; the smallest database to start (Cloud SQL db-f1-micro, about $10); no staging; no load balancer, just one fixed endpoint. With these cuts, Claude's figures: GKE about $41 a month flat (one e2-medium node, its IP, f1-micro, Cloudflare Tunnel and a domain); Hetzner about $28 with Neon or $8 with Postgres on the box.
 
 ## Consequences

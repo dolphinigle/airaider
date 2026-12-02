@@ -242,6 +242,7 @@ a{color:var(--s1)}
 <div>
 <h2>Building it: about three weeks</h2>
 <ol>
+<li><b>First, a day or two:</b> the mock of the redraw job path on Cloud Run (see the note on the right), to settle Cloud Run or GKE.</li>
 <li><b>Week 1:</b> the contracts package; the server; the Postgres schema and ledger; Steam login against the test app; text calls with server-side prompts on a stub provider.</li>
 <li><b>Week 2:</b> redraw jobs (Cloud Tasks, Cloud Storage), the shop on Steam's test purchases, limits and caps, moderation, the Haiku fallback; the Google project, CI and deploys, dashboards and alerts.</li>
 <li><b>Week 3:</b> a load test (k6, stubbed provider, 2,000 simulated players), a restore drill; the game side: the Steam ticket, the 402 and 503 flows, the buy screen; a test purchase end to end; a security review.</li>
@@ -257,6 +258,7 @@ a{color:var(--s1)}
 <li><b>Keep generated art 30 days</b> on our side, for content reports? Claude: yes, it costs cents.</li>
 </ol>
 <p class="note">Settled (D-1227): Cloud Run; one copy, a second only under load; the smallest database to start; no staging; just an endpoint, no load balancer.</p>
+<p><b>Verify before building (the designer):</b> it is not yet sure that Cloud Run suits the queued redraw jobs better than GKE. The build starts with a small mock of the job path on Cloud Run: Cloud Tasks calling the job route, a 3-minute redraw with a stubbed provider, a copy stopped mid-job, two copies under load, the database connections. It goes on only if that works; otherwise GKE.</p>
 </div>
 </div></section>
 
