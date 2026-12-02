@@ -435,6 +435,53 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     </div>
   </section>
 
+  <section>
+    <h2>How the others treat the avatar <span class="tag mine">proposal, point 912</span></h2>
+    <p>From the survey in <code>docs/reference/avatar-treatment-games.md</code>. Five patterns hold across Battle Brothers, Mount &amp; Blade, Dragon Age, Baldur's Gate 3, Mass Effect, Crusader Kings III and Sultan's Game:</p>
+    <ol>
+      <li>A title is the cheapest strong marker.</li>
+      <li>Reactions come from each follower's own traits, not from the leader merely being there.</li>
+      <li>Comments are tied to events, never constant: the mocked cases are nag loops such as Fallout 4's Preston Garvey.</li>
+      <li>The leader's conduct can move Morale.</li>
+      <li>Any opinion is one number with its reasons shown.</li>
+    </ol>
+    <p>The proposal stays text-only: it adds no new number, since AI text is flavor (D-0467). It rides on systems already built: the title fills the same slot as a name, and the relationships we already have stand in for "approval".</p>
+    <div class="cards">
+      <div class="card"><b>1. The title, one word everyone uses</b><span>The avatar's own field, typed at creation like its name. The scenario gives a default: Captain for the free company, Warden for the prison. It can be renamed on the card. It is a form of address, as in "All good here, Captain." <span class="tag mine">Claude's</span></span></div>
+      <div class="card"><b>2. Stock lines address it</b><span>The merc card's greeting (D-0598: what a unit says to the leader looking in on it) says "boss" 13 times: "All good here, boss." Each becomes the title. The avatar's own card shows no greeting, since it would be talking to itself. In the end-of-quest lines, where a mate speaks about a merc ("{n} made that boss look easy"), {n} is the title when that merc is the avatar. The AI-off game already treats the avatar differently. <span class="tag mine">Claude's</span></span></div>
+      <div class="card"><b>3. One line in every AI call that names it</b><span>"{name} leads the company; the others call them {title}." This goes into the quest dialogue, the end-of-quest talk, the moments, the weekly report and the recruit's lore. Mercs address the avatar by the title. A merc close to it (friend, good friend or lover) may use its first name. A rival says the title flatly. Both come from the ties those calls already carry. <span class="tag mine">Claude's</span></span></div>
+      <div class="card"><b>4. When they speak of it: events only</b><span>On a quest with the avatar along:
+        <ul>
+          <li>the avatar speaks the quest's first line, as the one giving the order;</li>
+          <li>the end-of-quest talk deals the avatar's deeds (the boss, the top hitter, a check passed, a wound) to a mate's line, as it does for any merc.</li>
+        </ul>
+        Each week, one report speaker may address the title. A merc leaving over Food speaks its last line to the title. With the avatar at home, nobody comments. Never the same stock line twice in a row. <span class="tag mine">Claude's</span></span></div>
+      <div class="card"><b>5. "How the company sees you"</b><span>No new approval stat. The avatar's relationships work like any pair (D-1123), and its card's Relations heading reads "How the company sees you". Liking, rivalry and romance with the avatar come from the same shared quests and moments as everyone else's. <span class="tag mine">Claude's</span></span></div>
+    </div>
+    <h3>For the designer</h3>
+    <ul>
+      <li><b>Q1. Does the avatar speak?</b>
+        <ul>
+          <li>(a) Yes, in its own voice from its lore, like any merc, and others address it by title. Claude recommends this: every speaking node today needs a speaker, and a silent avatar leaves its quests a voice short.</li>
+          <li>(b) Silent, the player's own voice: it never speaks, others talk to it, the way Sultan's Game and Baldur's Gate 3 handle the player's character.</li>
+        </ul>
+      </li>
+      <li><b>Q2. Is the title fixed or earned?</b>
+        <ul>
+          <li>(a) The player types it, with the scenario's default. Claude recommends this.</li>
+          <li>(b) Earned: it rises with the Prestige rungs, for example the new captain, then Captain, then an epithet from a boss beaten (the epithet exists since D-1186).</li>
+        </ul>
+      </li>
+      <li><b>Q3. Text only, or a mechanic as well?</b>
+        <ul>
+          <li>(a) Text only. Claude recommends this.</li>
+          <li>(b) A Morale moodlet for squadmates who quest with the avatar ("rode with the Captain"), as Expeditions: Rome and Banner Saga let a leader lift morale. It gives a reason to send the avatar; a balance number to derive.</li>
+          <li>(c) Rejected: Baldur's Gate 3-style approval of each choice by trait. That is a second opinion system, and players learn to game approval.</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
   <section class="pool">
     <h2>Open, and ideas</h2>
     <ul>
