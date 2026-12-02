@@ -43,7 +43,7 @@ const MOD_ICON: Record<string, string> = {
   Strengthening: '💪', Berserking: '😤', Executioner: '🪓', 'Slow Start': '⏳', Lumbering: '🐢',
   Strong: '🏋️', Dexterous: '🤹', Clever: '🧠', Charming: '😊', Hardy: '🪨',
 };
-const WHO = ['race', 'gender', 'background'];
+const WHO = ['avatar', 'race', 'gender', 'background'];
 
 /** A trait's effect lines: its attribute shifts (race or trait data) and its Morale (moraleParts, the engine's projection parts). */
 function traitLines(m: Merc, t: Merc['traits'][number], mor: { name: string; v: number }[]): string[] {

@@ -5,7 +5,8 @@ import { forPick } from './board';
 import { describe, expect, it } from 'vitest';
 import { P, calendarView, choices, isHalt, nextHalt, newGame, step, topBar, weekPlan } from '../src/engine';
 import { makeBuilding, runHomeWork } from '../src/engine/base';
-import { hungerStatus, hungerWeek, leavingMercs } from '../src/engine/roster';
+import { applyRosterCommand, hungerStatus, hungerWeek, isAvatar, leavingMercs, rosterChoices, wage } from '../src/engine/roster';
+import { traitMoraleOf } from '../src/engine/base/week';
 import { stallCost } from '../src/engine/base';
 import type { FedShares } from '../src/engine/base';
 import { fit } from '../src/engine/events/director';
@@ -118,7 +119,7 @@ describe('D-0426: Food is a requirement (the leave ladder)', () => {
     expect(s.roster.mercs).toContain(m);
   });
   it('the 3rd short week in a row the merc leaves: off the roster, its Job freed, gone as hunger (no death), tallied leave', () => {
-    const s = fedBase(), m = s.roster.mercs.find(x => !s.base.buildings['Mess Hall']!.jobs[0]!.workers.includes(x.id))!;
+    const s = fedBase(), m = s.roster.mercs.find(x => !isAvatar(x) && !s.base.buildings['Mess Hall']!.jobs[0]!.workers.includes(x.id))!; // the avatar never leaves (D-1103 point 911)
     s.base.buildings['Work Yard']!.jobs[0]!.workers = [m.id];
     m.hunger = 2;
     const ev: GameEvent[] = [], fed = foodOnly(s, Object.fromEntries(s.roster.mercs.map(x => [x.id, x.id === m.id ? 0 : 1])));
@@ -133,6 +134,7 @@ describe('D-0426: Food is a requirement (the leave ladder)', () => {
   });
   it('leave order: at most P.food.leavePerWeek a week, the longest streak first, ties the lowest level; the rest stay warned', () => {
     const s = fedBase(), [a, b, c] = s.roster.mercs;
+    a!.traits = a!.traits.filter(t => t.kind !== 'avatar'); // the order among ordinary mercs (the avatar never leaves, its own test below)
     a!.level = 3; b!.level = 1; c!.level = 2;
     a!.hunger = 2; b!.hunger = 2; c!.hunger = 3; // c: the longest streak
     const none = foodOnly(s, Object.fromEntries(s.roster.mercs.map(x => [x.id, 0])));
@@ -160,13 +162,32 @@ describe('D-0426: Food is a requirement (the leave ladder)', () => {
     s.events.active = []; // week 3's scripted good event could be Feast Day (Food met free): this test wants a plain short week
     const base = by(s, 'skip'), end = choices(base).find(c => c.id === 'end')!;
     expect(end.label).toMatch(/LEAVING: .* goes if Food is short this week \(2 short weeks in a row; this week looks short\)/);
-    expect((end.preview?.hunger as { leaving: boolean }[]).every(h => h.leaving)).toBe(true);
-    expect(weekPlan(base).warnings.filter(w => /WILL LEAVE/.test(w.text))).toHaveLength(3);
+    expect((end.preview?.hunger as { leaving: boolean }[]).filter(h => h.leaving)).toHaveLength(2); // all but the avatar (D-1103 point 911)
+    expect(weekPlan(base).warnings.filter(w => /WILL LEAVE/.test(w.text))).toHaveLength(2);
     expect(weekPlan(base).warnings.find(w => /WILL LEAVE/.test(w.text))!.fix).toMatchObject({ screen: 'building', id: 'Mess Hall' });
     const r = by(by(base, 'end'), 'next');
     expect(r.roster.mercs).toHaveLength(3 - P.food.leavePerWeek);
     expect(r.roster.fallen.filter(f => f.cause === 'hunger')).toHaveLength(P.food.leavePerWeek);
     expect(r.history.at(-1)!.tally.leave).toBe(P.food.leavePerWeek);
     expect(r.report!.lines.some(l => / LEFT: Food was short 3 weeks in a row/.test(l))).toBe(true);
+  });
+  it('D-1103 point 911: the avatar (the founder) goes Hungry but never leaves, draws no wage, is never dismissed, and has +2 Morale', () => {
+    const s = fedBase(), av = s.roster.mercs[0]!, ev: GameEvent[] = [];
+    expect(isAvatar(av)).toBe(true);
+    expect(s.roster.mercs.filter(isAvatar)).toHaveLength(1);
+    av.hunger = 5;
+    hungerWeek(s, foodOnly(s, Object.fromEntries(s.roster.mercs.map(x => [x.id, x.id === av.id ? 0 : 1]))), ev);
+    expect(s.roster.mercs).toContain(av);
+    expect(hungerStatus(av)).toMatchObject([{ need: 'Food', streak: 6, leaving: false }]);
+    expect(leavingMercs(s)).not.toContain(av);
+    expect(wage(av)).toBe(0);
+    av.level = 10; // a trait's Morale is its points × P.morale.traitShare of the next level's Morale (D-1054): none at Lv 1-2
+    expect(traitMoraleOf(av)).toBeGreaterThan(traitMoraleOf({ ...av, traits: av.traits.filter(t => t.kind !== 'avatar') }));
+    s.phase = 'plan'; s.screen = { name: 'merc', id: av.id };
+    expect(rosterChoices(s).some(c => c.group === 'dismiss')).toBe(false);
+    s.screen = { name: 'merc', id: s.roster.mercs[1]!.id };
+    expect(rosterChoices(s).some(c => c.group === 'dismiss')).toBe(true); // an ordinary merc still can be
+    applyRosterCommand(s, { t: 'dismiss', unit: av.id }, ev);
+    expect(s.roster.mercs).toContain(av);
   });
 });

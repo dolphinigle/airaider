@@ -119,7 +119,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     ...fighterLines(s, m),
     `  Work skills: ${work.map(k => skillRow(m, k)).join(' · ')}`,
     ...starUpLines(s, m), // D-0308, D-0468, D-0474: every skill's next ½★ and its cost (the listed su<k> choices buy it)
-    `  Traits: ${m.traits.map(t => `${t.name} (${traitKindLabel(t.kind).toLowerCase()}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
+    `  Traits: ${m.traits.map(t => t.kind === 'avatar' ? 'Avatar 👑 (you: no wage, never leaves)' : `${t.name} (${traitKindLabel(t.kind).toLowerCase()}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
     `  Injuries: ${m.injuries.map(i => `${injuryLabel(i)} ${i.attr} ${signedTenths(injuryTenths(i))} (${injuryFee(i.star)} gold)`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries}; a down past them stacks on one)${m.injuries.length ? ` · a bed heals the worst first: ${injuryLabel(worstInjury(m)!)}, ${healFeeText(s, m)}` : ''}`,
     ...artLines(s, m),
     ...slotLines(s, m),

@@ -9,7 +9,7 @@ import { LEAVE_NEEDS, type LeaveNeed } from '../data';
 import { P } from '../params';
 import type { GameEvent, GameState, Merc } from '../types';
 import type { FedShares } from '../base';
-import { removeUnit } from './index';
+import { isAvatar, removeUnit } from './index';
 
 /** The Merc field that holds each need's short-week streak. */
 const KEY = { Food: 'hunger', Drink: 'thirst' } as const satisfies Record<LeaveNeed, keyof Merc>;
@@ -26,6 +26,7 @@ export function hungerStatus(m: Merc): HungerStatus[] {
     const n = streakOf(m, need), w = WORD[need];
     if (n <= 0) return [];
     const weeks = `${n} short week${n === 1 ? '' : 's'} in a row`;
+    if (isAvatar(m)) return [{ need, streak: n, leaving: false, text: `${w.thought}: ${need} short (${weeks}; your avatar stays)` }]; // D-1103 point 907
     return [n >= at - 1
       ? { need, streak: n, leaving: true, text: `${w.thought}: will leave next week if ${need} is short again (${weeks}; a ${w.fed} week resets it)` }
       : { need, streak: n, leaving: false, text: `${w.thought}: ${need} short (${weeks}; leaves after ${at})` }];
@@ -54,7 +55,7 @@ export function hungerWeek(s: GameState, fed: FedShares, ev: GameEvent[]): strin
     if ((fed[need][m.id] ?? 0) + 1e-9 >= P.food.fedShare) { if (m[k]) lines.push(`${m.name} is ${WORD[need].fed} again: the ${need} count resets.`); delete m[k]; }
     else m[k] = (m[k] ?? 0) + 1;
   }
-  const due = s.roster.mercs.filter(m => worst(m) >= P.food.leaveAt).sort(leaveOrder);
+  const due = s.roster.mercs.filter(m => !isAvatar(m) && worst(m) >= P.food.leaveAt).sort(leaveOrder);
   for (const m of due.slice(0, P.food.leavePerWeek)) {
     const need = LEAVE_NEEDS.find(n => streakOf(m, n) >= P.food.leaveAt)!, n = streakOf(m, need);
     removeUnit(s, m.id, need === 'Food' ? 'hunger' : 'thirst', ev);

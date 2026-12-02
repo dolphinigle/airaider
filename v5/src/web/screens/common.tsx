@@ -56,7 +56,7 @@ export function WorkDoes({ s, name }: { s: GameState; name: string }) {
  * like personality etc?"): the who-icons (race, gender, body, marks) leave these kinds out, and an icon alone would hide the name in a
  * hover tip (D-0637). Nothing when the unit has none.
  */
-const NAMED_TRAITS = ['personality', 'background', 'style'];
+const NAMED_TRAITS = ['avatar', 'personality', 'background', 'style'];
 export function NamedTraits({ m }: { m: Merc }) {
   const ts = m.traits.filter(t => NAMED_TRAITS.includes(t.kind));
   const cap = (x: string): string => x.charAt(0).toUpperCase() + x.slice(1);

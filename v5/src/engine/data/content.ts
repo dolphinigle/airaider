@@ -50,7 +50,7 @@ export const isWorkSkill = (s: string): s is WorkSkill => (WORK_SKILLS as readon
 
 // ------------------------------------------------------------ traits (mercs.md Traits, D-0298)
 
-export type TraitKind = 'race' | 'gender' | 'background' | 'body' | 'build' | 'mark' | 'personality' | 'mood' | 'injury' | 'style'; // D-0584: a fighter's style is a trait; D-1212: 'build' is the Body type
+export type TraitKind = 'race' | 'gender' | 'background' | 'body' | 'build' | 'mark' | 'personality' | 'mood' | 'injury' | 'style' | 'avatar'; // D-1103 point 911: 'avatar', the player's own merc (the AVATAR trait); D-0584: a fighter's style is a trait; D-1212: 'build' is the Body type
 
 /** D-0818: the four human peoples are races in their own right (Northerner, Westerner, Easterner, Southerner); "human" is no race value. */
 export const HUMAN_RACES = ['northerner', 'westerner', 'easterner', 'southerner'] as const;

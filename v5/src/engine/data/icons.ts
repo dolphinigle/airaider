@@ -27,11 +27,12 @@ export const TRAIT_GLYPH: Record<string, string> = {
   Kind: '🤲', Cruel: '🔪', Stubborn: '🐂', Fickle: '🌪️', Zealous: '🕯️', Cynical: '🙄', Chaste: '🕊️', Lustful: '💋', Honest: '⚖️', Deceitful: '🃏',
   Temperate: '🍵', Greedy: '💰', Diligent: '🐜', Lazy: '🦥',
   Depressive: '🌧️', Pessimist: '☁️', Optimist: '🌈', Sanguine: '😄',
+  Avatar: '👑', // D-1103 point 911
   // D-1212: the Body type (the dealt body; no pictures, the emoji everywhere)
   Hunk: '🦾', Bara: '🦬', Musclegut: '🍺', Bear: '🐻', Lean: '🐆', Mature: '🧔', Slender: '🎋', Curvy: '🍐', Voluptuous: '🍒', Athletic: '🤸', Thick: '🌳',
 };
 /** A trait kind's glyph, for a trait with none of its own (a background, an injury). */
-export const TRAIT_KIND_GLYPH: Record<string, string> = { race: '🧬', gender: '⚥', background: '🎒', body: '🧍', mark: '✳️', personality: '💭', mood: '🌤️', injury: '✚', style: '🤺', build: '🧍' };
+export const TRAIT_KIND_GLYPH: Record<string, string> = { race: '🧬', gender: '⚥', background: '🎒', body: '🧍', mark: '✳️', personality: '💭', mood: '🌤️', injury: '✚', style: '🤺', build: '🧍', avatar: '👑' };
 /** A trait kind in the player's words ("Body type" for D-1212's build; the kind capitalised otherwise). */
 export const traitKindLabel = (kind: string): string => (kind === 'build' ? 'Body type' : kind.charAt(0).toUpperCase() + kind.slice(1));
 export const TYPE_GLYPH: Record<string, string> = { Furniture: '🪑', Clothing: '🧥', Metalwork: '⚒️', Baubles: '🧿', Literature: '📖', Artwork: '🖼️' }; // D-1178: the six relic Types
