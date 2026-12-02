@@ -2195,6 +2195,12 @@
     "cm": 205,
     "scale": 1.025
   },
+  "mermen--animal-master--boss": {
+    "type": "Mermen",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
+  },
   "mermen--area-damage-wizard": {
     "type": "Mermen",
     "cm": 170
@@ -2249,6 +2255,12 @@
     "cm": 205,
     "scale": 1.025
   },
+  "mermen--paladin--boss": {
+    "type": "Mermen",
+    "cm": 290,
+    "drawnCm": 274,
+    "splash": true
+  },
   "mermen--rogue": {
     "type": "Mermen",
     "cm": 130
@@ -2293,6 +2305,12 @@
     "type": "Mermen",
     "cm": 190
   },
+  "mermen--support-mage--boss": {
+    "type": "Mermen",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
+  },
   "mermen--thrower": {
     "type": "Mermen",
     "cm": 190
@@ -2306,6 +2324,12 @@
   "mermen--witch": {
     "type": "Mermen",
     "cm": 172
+  },
+  "mermen--witch--boss": {
+    "type": "Mermen",
+    "cm": 250,
+    "drawnCm": 250,
+    "splash": true
   },
   "northern-jarldom--alchemist": {
     "type": "Northern Jarldom",
@@ -2386,6 +2410,12 @@
     "cm": 183,
     "drawnCm": 183
   },
+  "northern-jarldom--shooter--boss": {
+    "type": "Northern Jarldom",
+    "cm": 232,
+    "drawnCm": 232,
+    "splash": true
+  },
   "northern-jarldom--single-target-wizard": {
     "type": "Northern Jarldom",
     "cm": 185,
@@ -2411,6 +2441,12 @@
     "type": "Northern Jarldom",
     "cm": 186,
     "drawnCm": 186
+  },
+  "northern-jarldom--thrower--boss": {
+    "type": "Northern Jarldom",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
   },
   "northern-jarldom--witch": {
     "type": "Northern Jarldom",
