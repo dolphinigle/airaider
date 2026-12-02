@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codex Boss Art</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a game's boss gate, shown to the designer as a working demo
+   IDEA the battle screen's enemy line-up: bosses standing on one ground at true height, picked to inspect
+   PICTURE the five bosses idling side by side at the game's px-per-cm scale; below, the picked boss's splash and live sprite player
+   COLOUR night arena #14111f, ink #f1ecf8, each boss's cast colour as the stage light
+   TYPE Saira Condensed 700 + Inter
+   LAYOUT laptop: header band with figures, line-up full width, then splash | player + notes; phone: stacked, line-up scrolls */
+:root{color-scheme:dark;--bg:#14111f;--panel:#1e1a2e;--line:#352f4a;--ink:#f1ecf8;--mute:#b6aecb;--cast:#ff8a3c}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Saira Condensed",Impact,sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(34px,5vw,52px);text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:22px}
+p{margin:0}
+.band{padding:clamp(24px,3.5vw,48px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end}
+.lede{color:var(--mute);margin-top:12px;max-width:62ch}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fig1{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.fig1 b{display:block;font:700 30px/1.1 "Saira Condensed",sans-serif;white-space:nowrap}
+.fig1 span{color:var(--mute);font-size:13px}
+.stage{position:relative;background:radial-gradient(120% 90% at 50% 100%,color-mix(in srgb,var(--cast) 30%,#14111f) 0%,#14111f 70%);border-block:1px solid var(--line);transition:background .4s}
+.line{display:flex;justify-content:center;align-items:flex-end;overflow-x:auto;padding:14px max(4vw,16px) 0;scroll-snap-type:x mandatory}
+.who{flex:none;position:relative;width:calc(var(--h) * .42);height:var(--h);--h:clamp(260px,38vw,430px);background:none;border:0;padding:0;cursor:pointer;scroll-snap-align:center;color:inherit;font:inherit}
+.who img{position:absolute;bottom:0;left:50%;height:100%;width:auto;transform:translateX(-50%);pointer-events:none;transition:filter .2s}
+.who:not(.on) img{filter:brightness(.62) saturate(.8)}
+.who:hover img,.who:focus-visible img{filter:none}
+.who:focus-visible{outline:2px solid var(--ink);outline-offset:4px;border-radius:8px}
+.names{display:flex;justify-content:center;gap:0;overflow-x:auto;padding:8px max(4vw,16px) 16px;border-top:2px solid color-mix(in srgb,var(--cast) 70%,#fff 0%)}
+.names button{flex:none;width:calc(clamp(260px,38vw,430px) * .42);background:none;border:0;color:var(--mute);font:600 14px/1.25 Inter,sans-serif;padding:6px 4px;cursor:pointer;min-height:44px}
+.names button.on{color:var(--ink)}
+.names small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.splash{position:relative;display:flex;justify-content:center;background:radial-gradient(70% 60% at 50% 55%,color-mix(in srgb,var(--cast) 22%,transparent),transparent 72%)}
+.splash img{max-width:100%;max-height:min(78vh,760px);height:auto;display:block}
+.cap{color:var(--mute);font-size:13px;margin-top:6px}
+.meta{color:var(--mute);margin-top:6px}
+.twist{margin-top:12px;font-size:17px}
+.player{margin-top:18px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.pv{position:relative;aspect-ratio:2/1;overflow:hidden;border-bottom:2px solid var(--line)}
+.pv img{position:absolute;bottom:calc(-2.5% * 1);left:0;height:100%;width:auto}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btns button{min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:#2a2540;color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.btns button:hover{border-color:var(--cast)}
+.btns button:focus-visible{outline:2px solid var(--cast);outline-offset:2px}
+.btns button[aria-pressed=true]{background:color-mix(in srgb,var(--cast) 35%,#2a2540);border-color:var(--cast)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:8px;margin-top:14px}
+.stats div{border-top:1px solid var(--line);padding-top:6px}
+.stats b{display:block;font-size:18px;white-space:nowrap}
+.stats span{font-size:13px;color:var(--mute)}
+.notes{margin:14px 0 0;padding-left:18px;color:var(--mute)}
+.notes li{margin-top:4px}
+.sheetrow{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.sheet img{width:100%;height:auto;display:block}
+.frames{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 4px}
+.frames figure{margin:0;text-align:center}
+.frames figure.w{grid-column:span 2}
+.frames .fi{position:relative;height:110px;overflow:hidden}
+.frames .fi img{position:absolute;bottom:0;left:50%;height:100%;width:auto;transform:translateX(-50%)}
+.frames figure.w .fi img{left:0;transform:none}
+.frames figcaption{font-size:13px;color:var(--mute)}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.how ul{margin:10px 0 0;padding-left:18px;color:var(--mute)}
+.how li{margin-top:6px}
+.how li b{color:var(--ink);font-weight:600}
+.foot{color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:900px){.head,.detail,.sheetrow,.how{grid-template-columns:minmax(0,1fr)}.line,.names{justify-content:flex-start}}
+@media(max-width:600px){.frames{grid-template-columns:repeat(2,minmax(0,1fr))}.figs b{font-size:26px}}
+@media(prefers-reduced-motion:reduce){.stage,.who img{transition:none}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap head">
+  <div>
+    <h1>Five bosses drawn by Codex: splash and sprites, $0</h1>
+    <p class="lede">Each boss is a splash first, then a ten-frame sheet drawn from that splash. The prompts are the ones our API pipeline uses (E-0401's boss splash, E-0433's sheet). Codex passed every prompt to its image tool word for word. The rows are E-0432's boss rows, never drawn before. Pick a boss below, then play its moves.</p>
+  </div>
+  <div class="figs">
+    <div class="fig1"><b>0.0%</b><span>Pro weekly meter after 14 images</span></div>
+    <div class="fig1"><b>~70 s</b><span>a splash (65-99 s)</span></div>
+    <div class="fig1"><b>~2 min</b><span>a sheet (109-149 s), five at once</span></div>
+    <div class="fig1"><b>49 / 50</b><span>frames clear of their cell lines</span></div>
+  </div>
+</div></header>
+
+<section class="stage" id="stage" aria-label="The five bosses at true height">
+  <div class="line" id="line"></div>
+  <div class="names" id="names"></div>
+</section>
+
+<section class="band"><div class="wrap detail">
+  <div>
+    <div class="splash"><img id="splash" alt=""></div>
+    <p class="cap" id="splashcap"></p>
+  </div>
+  <div>
+    <h2 id="bname"></h2>
+    <p class="meta" id="bmeta"></p>
+    <p class="twist" id="btwist"></p>
+    <div class="player">
+      <div class="pv" id="pv"><img id="frame" alt=""></div>
+      <div class="btns" id="btns">
+        <button data-m="idle" aria-pressed="true">Idle</button>
+        <button data-m="attack">Attack</button>
+        <button data-m="cast">Cast</button>
+        <button data-m="hurt">Hurt</button>
+        <button data-m="cry">Battle cry</button>
+        <button data-m="kneel">Injured</button>
+        <button data-m="corpse">Defeated</button>
+      </div>
+    </div>
+    <div class="stats" id="stats"></div>
+    <ul class="notes" id="notes"></ul>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap sheetrow">
+  <div class="sheet">
+    <h3>The sheet as Codex drew it</h3>
+    <p class="cap" id="sheetcap" style="margin-bottom:8px"></p>
+    <img id="sheet" alt="">
+  </div>
+  <div>
+    <h3>Cut into the game's frames</h3>
+    <p class="cap" style="margin-bottom:8px">E-0431's cutter, unchanged: cells from the drawn cyan lines, the scale from a Haiku read of the idle's head and feet, 2.28 px a cm.</p>
+    <div class="frames" id="frames"></div>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--panel);border-top:1px solid var(--line)"><div class="wrap how">
+  <div>
+    <h3>What works</h3>
+    <ul>
+      <li><b>Real transparency.</b> Splashes 26-43% fully clear, never a key colour; sheets 52-64% clear once drawn well.</li>
+      <li><b>The sheet follows the template.</b> All 9 of 9 cyan lines matched on every sheet, so the cutter needed no change.</li>
+      <li><b>The splash carries over.</b> Haiku saw the same character at the same size in every cell, on all five sheets.</li>
+      <li><b>No painted effects</b> on four sheets; a small dirt puff on the golem's hurt frame.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>What to watch</h3>
+    <ul>
+      <li><b>A pale wash, 2 of 7 sheet draws.</b> The whole image came back about 80-95% opaque pale cyan. One redraw fixed both. A code check catches it (under 10% clear).</li>
+      <li><b>An outline round the image</b> on every sheet, though the prompt says none. The cutter strips it.</li>
+      <li><b>Corpses:</b> two of five read as knocked out (face-down), the open point the normal sheets share.</li>
+      <li><b>No size or quality setting.</b> Codex sizes to the input's shape: splashes 1024×1536 to 1328×1184, sheets 1402×1122.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>How it ran</h3>
+    <ul>
+      <li><b>codex exec</b> on the ChatGPT Pro login, a scratch folder each call, told to pass the prompt verbatim. The rollout's revisedPrompt matched our text every time.</li>
+      <li><b>Sheet inputs:</b> the v76c template, the boss's splash, the style strip (as the API run).</li>
+      <li><b>Checks:</b> code first, then one Haiku read a sheet. Record: E-0436.</li>
+    </ul>
+  </div>
+</div></section>
+<footer class="band foot"><div class="wrap">Images are Codex output as drawn (WebP at full size); nothing was retouched. The line-up and the player show every frame at the game's scale, so the heights are true: the golem is 330 cm and the general 208 cm.</div></footer>
+
+<script>
+{
+const NOTES = {
+  'hammer-deep-forge': ['The corpse lies face-down and reads as knocked out; it sits 15-20 px above the cell bottom.'],
+  'grinning-debt': ['Clean: Haiku found nothing to flag.'],
+  'seo-yeon-iron-wall': ['First draw came back under a pale wash; this is the one redraw.', 'The corpse lies face-down with open eyes, which reads as unconscious.'],
+  'ulfgar': ['The cast frame touches the top of its cell.', 'The corpse lies 25-40 px above the cell bottom.'],
+  'earthwork': ['First draw came back under a pale wash; this is the one redraw.', 'A small dirt puff on the hurt frame.'],
+};
+const FR = ['idle','idle-b','hurt','cry','kneel','windup','attack','corpse','cast-windup','cast'];
+const LABEL = {'idle':'Idle A','idle-b':'Idle B','hurt':'Hurt','cry':'Battle cry','kneel':'Injured','windup':'Wind-up','attack':'Attack','corpse':'Defeated','cast-windup':'Cast wind-up','cast':'Cast'};
+const WIDE = new Set(['attack','cast']);
+const SEQ = {attack:[['windup',420],['attack',650]], cast:[['cast-windup',420],['cast',650]], hurt:[['hurt',700]], cry:[['cry',900]], kneel:[['kneel',0]], corpse:[['corpse',0]]};
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const src = (id, f) => `img/${id}-${f}.webp`;
+const $ = s => document.getElementById(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D = [], cur = null, idleT = null, seqT = [], tick = 0;
+
+function setFrame(f) { const im = $('frame'); im.src = src(cur.id, f); im.style.width = 'auto'; }
+function stopAll() { clearInterval(idleT); seqT.forEach(clearTimeout); seqT = []; }
+function idle() {
+  stopAll(); setFrame('idle');
+  if (!still) idleT = setInterval(() => { tick ^= 1; setFrame(tick ? 'idle-b' : 'idle'); }, 620);
+}
+function play(m) {
+  for (const b of $('btns').children) b.setAttribute('aria-pressed', b.dataset.m === m);
+  if (m === 'idle') return idle();
+  stopAll(); let t = 0;
+  for (const [f, ms] of SEQ[m]) { seqT.push(setTimeout(() => setFrame(f), t)); t += ms; }
+  if (SEQ[m].at(-1)[1]) seqT.push(setTimeout(() => { play('idle'); }, t));
+}
+function pick(id, push) {
+  cur = D.find(b => b.id === id) || D[0];
+  document.documentElement.style.setProperty('--cast', cur.cast);
+  for (const el of document.querySelectorAll('[data-id]')) { el.classList.toggle('on', el.dataset.id === cur.id); el.setAttribute('aria-pressed', el.dataset.id === cur.id); }
+  $('splash').src = src(cur.id, 'splash'); $('splash').alt = `${cur.name}, splash art`;
+  $('splashcap').textContent = `Splash, ${cur.splashSize[0]}×${cur.splashSize[1]}, drawn in ${cur.splashS} s.`;
+  $('bname').textContent = cur.name;
+  $('bmeta').textContent = `${cur.type} · ${cur.arch} boss · ${cur.race}${cur.gender === 'none' ? '' : ' ' + cur.gender} · ${cur.cm} cm`;
+  $('btwist').textContent = cur.twist.charAt(0).toUpperCase() + cur.twist.slice(1) + '.';
+  $('frame').alt = `${cur.name}, sprite`;
+  $('stats').innerHTML = [
+    [`${cur.sheetS} s`, cur.sheetTries > 1 ? `sheet, draw ${cur.sheetTries} of ${cur.sheetTries}` : 'sheet, first draw'],
+    [`${cur.framesPass} / 10`, 'frames clear of lines'],
+    [`${cur.lines} / 9`, 'cell lines matched'],
+  ].map(([b, s]) => `<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+  $('notes').innerHTML = (NOTES[cur.id] || []).map(n => `<li>${esc(n)}</li>`).join('');
+  $('sheet').src = src(cur.id, 'sheet'); $('sheet').alt = `${cur.name}, sprite sheet as drawn`;
+  $('sheetcap').textContent = `${cur.sheetSize[0]}×${cur.sheetSize[1]}, transparent where the page shows through.`;
+  $('frames').innerHTML = FR.map(f => `<figure class="${WIDE.has(f) ? 'w' : ''}"><div class="fi"><img src="${src(cur.id, f)}" alt="${esc(LABEL[f])}" loading="lazy"></div><figcaption>${esc(LABEL[f])}</figcaption></figure>`).join('');
+  for (const f of FR) { const i = new Image(); i.src = src(cur.id, f); }
+  if (push && location.hash !== '#' + cur.id) history.replaceState(null, '', '#' + cur.id);
+  play('idle');
+}
+function lineup() {
+  $('line').innerHTML = D.map(b => `<button class="who" data-id="${esc(b.id)}" aria-label="${esc(b.name)}"><img src="${src(b.id, 'idle')}" alt=""></button>`).join('');
+  $('names').innerHTML = D.map(b => `<button data-id="${esc(b.id)}">${esc(b.name)}<small>${esc(b.type)}, ${b.cm} cm</small></button>`).join('');
+  for (const el of document.querySelectorAll('[data-id]')) el.addEventListener('click', () => pick(el.dataset.id, true));
+  if (!still) { let k = 0; setInterval(() => { k ^= 1; for (const im of document.querySelectorAll('.who img')) im.src = src(im.parentElement.dataset.id, k ? 'idle-b' : 'idle'); }, 700); }
+}
+$('btns').addEventListener('click', e => { const b = e.target.closest('button'); if (b) play(b.dataset.m); });
+addEventListener('hashchange', () => pick(location.hash.slice(1), false));
+fetch('data.json').then(r => r.json()).then(d => { D = d; lineup(); pick(location.hash.slice(1), false); });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+{
+ "hammer-deep-forge": {
+  "height_cm": 252,
+  "poses": {
+   "idle": "feet planted wide, the anvil hammer held upright in his right fist beside him, the anvil head at hip height, a wrathful imperious glare",
+   "hurt": "rocked back on his left foot, the hide coat ripped off his scaled chest, the hammer dragged low, the jaws gaping",
+   "cry": "feet planted wide, the hammer raised upright in both fists to head height, the head thrown back in a roar",
+   "kneel": "down on his left knee, both fists on the hammer planted anvil-down before him, glaring right",
+   "windup": "feet planted wide, the hammer held low across his body in both hands, the anvil by his left knee",
+   "attack": "a huge step to the right, the hammer swung up from low in a rising arc, the anvil head at full stretch",
+   "corpse": "slumped dead on his back, the black mane spread, the eyes blank, the hammer fallen with its anvil on its side",
+   "castWindup": "feet planted wide, the hammer raised upright beside his horns in both hands, the left foot lifted to stamp",
+   "cast": "a stamping jump to the right, both clawed feet landing, the hammer slammed anvil-first into the ground at full reach"
+  },
+  "name": "The Hammer of the Deep Forge",
+  "type": "Dragon Throne",
+  "archetype": "Heavyweight",
+  "race": "dragonkin",
+  "gender": "man",
+  "twist": "forged the Hoardlord's crown and keeps the mould, waiting for a head that pays more",
+  "personality": "proud, loud and ambitious",
+  "gear": "a colossal two-handed hammer whose head is a whole black-iron anvil on a long iron haft"
+ },
+ "grinning-debt": {
+  "height_cm": 228,
+  "poses": {
+   "idle": "feet apart in tall boots, the stilettos held low and loose, one in each hand, the tail curling, a cruel knowing smile turned right",
+   "hurt": "stepping back on her left foot, the stilettos flung wide, the plum coat's sleeve torn, the black lace gloves ripped, a cruel hiss",
+   "cry": "feet apart, both stilettos raised to head height, points crossed, the tail flicking, a cruel smile thrown to the right",
+   "kneel": "down on her right knee, both stilettos crossed over her thigh, the tail curled round her boot, a cruel smile right",
+   "windup": "feet apart, sideways on, both stilettos drawn back across her chest, crossed at the left shoulder, the eyes narrowed",
+   "attack": "a gliding lunge to the right, both stilettos driven forward at full reach in two quick crossing thrusts",
+   "corpse": "sprawled dead on her back, the plum coat spread, the stilettos fallen from her open hands, the tail limp, the crimson eyes blank",
+   "castWindup": "feet together, both stilettos held point-up before her face, the gold chain glinting, a cruel knowing smile",
+   "cast": "a long sliding step to the right, the left stiletto thrust out at full reach, the right drawn in to the hip, the tail flung out"
+  },
+  "name": "The Grinning Debt",
+  "type": "Devils",
+  "archetype": "Rogue",
+  "race": "devil",
+  "gender": "woman",
+  "twist": "collects every debt in person, and the interest in blood",
+  "personality": "drifts in close, smiling, and opens two arteries before the squad can raise a guard",
+  "gear": "two long gold-hilted stilettos, one in each hand"
+ },
+ "seo-yeon-iron-wall": {
+  "height_cm": 208,
+  "poses": {
+   "idle": "feet planted wide, the tall door-shaped shield held upright before her on her left arm, the spear upright in her right hand beside it, an imperious cold stare",
+   "hurt": "rocked back on her left foot, the shield jolted aside, the spear tilted in her right hand, a sleeve torn, a cold snarl",
+   "cry": "feet planted wide, the shield braced before her, the spear raised upright in her right fist to head height, a commanding shout",
+   "kneel": "down on one knee, the shield planted upright on the ground before her, the spear upright beside it, glaring right over the rim",
+   "windup": "feet set wide, the shield held square before her, the spear drawn back upright beside her right ear, its point tilted right",
+   "attack": "a firm step to the right, the shield held to her chest, the spear thrust out past its edge at full reach, the crimson tassel swinging",
+   "corpse": "slumped dead on her knees behind the planted shield, her head hung against its rim, arms limp, the spear fallen beside her",
+   "castWindup": "feet braced wide, the shield lifted a little and turned edge-first to the right, the spear upright in her right hand, eyes narrowed",
+   "cast": "a lunging step to the right, the shield slammed forward edge-first at full reach, her shoulder driving it, the spear held upright at her side"
+  },
+  "name": "General Seo-yeon the Iron Wall",
+  "type": "Eastern Empire",
+  "archetype": "Guardian",
+  "race": "easterner",
+  "gender": "woman",
+  "twist": "has held the palace's north gate through three rebellions and executes her own guards who flinch",
+  "personality": "calm, flawless, without mercy",
+  "gear": "a tall shield of black-lacquered iron shaped like a palace door, studded with brass, on her left arm, and a long spear with a crimson tassel in her right hand"
+ },
+ "ulfgar": {
+  "height_cm": 238,
+  "poses": {
+   "idle": "feet planted wide, the breastbone shield on his left arm, the fang axe held upright in his right hand, antler crown on his brow, a triumphant glare",
+   "hurt": "rocked back on his heels, the shield jolted aside, the axe sagging, the rib breastplate torn loose from his furred chest, roaring",
+   "cry": "feet planted wide, the shield braced, the fang axe raised upright to head height, muzzle wide in a thunderous roar",
+   "kneel": "down on one knee, the breastbone shield planted before him, the axe upright beside it, chest heaving, glaring right",
+   "windup": "feet braced wide, the shield before him, the fang axe drawn back upright beside his head",
+   "attack": "a crushing stride to the right, the shield held to his chest, the fang axe swung down at full reach, the bone head leading",
+   "corpse": "collapsed dead on his back, the breastbone shield on his chest, the fang axe fallen beside him, tail limp, eyes blank",
+   "castWindup": "feet wide, the shield drawn in tight, the fang axe held across the top of its rim",
+   "cast": "a heavy charging step to the right, the breastbone shield slammed out at full reach, the axe raised behind its rim"
+  },
+  "name": "Ulfgar the Chieftain's Champion",
+  "type": "Wolfkin Tribes",
+  "archetype": "Paladin",
+  "race": "wolfkin",
+  "gender": "man",
+  "twist": "breaks every enemy line he is sent at and lets no one behind it live",
+  "personality": "massive, relentless, glad of slaughter",
+  "gear": "a great shield made from the breastbone of a giant elk on his left arm and a huge axe with a fang-shaped bone head in his right hand"
+ },
+ "earthwork": {
+  "height_cm": 330,
+  "poses": {
+   "idle": "huge earthen feet planted wide, the palisade held upright before it on its left arm, the right fist low, the hollow eye-pits turned right",
+   "hurt": "rocked back on its earthen heels, the palisade jolted aside, a stake snapped off its chest, clods falling from its side",
+   "cry": "feet planted wide, the palisade stamped into the ground before it, the right fist raised to head height, the earthen head thrown back",
+   "kneel": "sunk down on one knee, the palisade planted upright before it like a wall, the right fist braced on the ground, turned right",
+   "windup": "feet planted wide, the palisade before it, the right fist drawn back upright beside its head above the stakes",
+   "attack": "a ground-shaking step to the right, the palisade held firm, the earthen fist brought down over its top at full reach",
+   "corpse": "collapsed dead into a long mound of earth where it stood, the palisade fallen flat across it, the stakes still, the word broken",
+   "castWindup": "feet braced wide, the palisade lifted in both arms before it, its sharpened foot a hand above the ground",
+   "cast": "a heavy lurch to the right on its earthen feet, the palisade slammed forward at full reach, stakes first"
+  },
+  "name": "The Earthwork",
+  "type": "Golems",
+  "archetype": "Guardian",
+  "race": "clay golem",
+  "gender": "none",
+  "twist": "was a town wall until its maker woke it, and it still will not let anyone in",
+  "personality": "plants the palisade across the field and lets the squad hack at a wall",
+  "gear": "a section of timber palisade torn from the town wall, held as a shield on its left arm, and a huge earthen right fist"
+ }
+}

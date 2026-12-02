@@ -1,0 +1,226 @@
+{
+ "source": "raw/earthwork-sheet.png",
+ "codex_size": [
+  1402,
+  1122
+ ],
+ "size": [
+  1280,
+  1024
+ ],
+ "transparent_pct": 53.9,
+ "row_heights": [
+  338,
+  321,
+  355
+ ],
+ "lines_matched": 9,
+ "lines_expected": 9,
+ "border_cyan_pct": {
+  "top": 50.7,
+  "bottom": 0.8,
+  "left": 50.6,
+  "right": 50.6
+ },
+ "height_cm": 330,
+ "frames": {
+  "idle": {
+   "cell": [
+    0,
+    0,
+    318,
+    338
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 51,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 1,
+   "alpha_top": 64,
+   "alpha_bottom": 336,
+   "alpha_height_px": 273
+  },
+  "idle-b": {
+   "cell": [
+    322,
+    0,
+    638,
+    338
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 38,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 1,
+   "alpha_top": 47,
+   "alpha_bottom": 336,
+   "alpha_height_px": 290
+  },
+  "hurt": {
+   "cell": [
+    642,
+    0,
+    958,
+    338
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 31,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 1,
+   "alpha_top": 68,
+   "alpha_bottom": 336,
+   "alpha_height_px": 269
+  },
+  "cry": {
+   "cell": [
+    962,
+    0,
+    1280,
+    338
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 117,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 1,
+   "alpha_top": 62,
+   "alpha_bottom": 336,
+   "alpha_height_px": 275
+  },
+  "kneel": {
+   "cell": [
+    0,
+    343,
+    318,
+    664
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 55,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 1,
+   "alpha_top": 82,
+   "alpha_bottom": 319,
+   "alpha_height_px": 238
+  },
+  "windup": {
+   "cell": [
+    322,
+    343,
+    638,
+    664
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 11,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 1,
+   "alpha_top": 50,
+   "alpha_bottom": 319,
+   "alpha_height_px": 270
+  },
+  "attack": {
+   "cell": [
+    642,
+    343,
+    1280,
+    664
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 2,
+   "alpha_top": 37,
+   "alpha_bottom": 318,
+   "alpha_height_px": 282
+  },
+  "corpse": {
+   "cell": [
+    0,
+    669,
+    318,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 18,
+   "alpha_top": 125,
+   "alpha_bottom": 336,
+   "alpha_height_px": 212
+  },
+  "cast-windup": {
+   "cell": [
+    322,
+    669,
+    638,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 17,
+   "alpha_top": 37,
+   "alpha_bottom": 337,
+   "alpha_height_px": 301
+  },
+  "cast": {
+   "cell": [
+    642,
+    669,
+    1280,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 16,
+   "alpha_top": 49,
+   "alpha_bottom": 338,
+   "alpha_height_px": 290
+  }
+ },
+ "frames_pass": 10,
+ "haiku": "1. **Yes.** The cyan lines separate the cells and run to the image edges or to other cyan lines, with no outer border.\n2. **No.** The top row is about 337 px tall, the middle about 329 px, and the bottom about 358 px.\n3. **Yes.** Every figure's feet or body sits on its cell's bottom edge.\n4. **No.** Nothing crosses a cyan line or the image edge, though the top-right cell's bundle and the bottom-left cell's bundle come close to the edges.\n5. **Yes.** Every cell shows the same plain grey background, with no painted backdrop or stand-in figure.\n6. **Yes.** It is the same character at the same size in every cell; the bottom-left collapsed pose is lower only because it is lying down.\n7. **Yes.** The top-row third cell has small dirt or debris particles about 20 px across on the figure's left side, and no other cell has effects.\n8. **Yes.** The bottom-left cell shows a fallen, sprawled figure with its helmet on the ground, and the wide cells show a punch extended to the right and a sweeping swing with the bundle moving right.\n9. The helmet's dome top sits at about the 70 mark, and the soles rest at about the 335 mark.\n\n{\"skull_top\": 70, \"feet_bottom\": 335}",
+ "idle_read": {
+  "skull_top": 70,
+  "feet_bottom": 335,
+  "px_per_cm": 0.803
+ },
+ "cut_scale": 2.8359
+}

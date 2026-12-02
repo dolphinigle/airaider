@@ -1,0 +1,226 @@
+{
+ "source": "raw/ulfgar-sheet.png",
+ "codex_size": [
+  1402,
+  1122
+ ],
+ "size": [
+  1280,
+  1024
+ ],
+ "transparent_pct": 52.1,
+ "row_heights": [
+  337,
+  330,
+  345
+ ],
+ "lines_matched": 9,
+ "lines_expected": 9,
+ "border_cyan_pct": {
+  "top": 50.7,
+  "bottom": 0.9,
+  "left": 50.9,
+  "right": 50.7
+ },
+ "height_cm": 238,
+ "frames": {
+  "idle": {
+   "cell": [
+    0,
+    0,
+    318,
+    337
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 242,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 47,
+   "alpha_bottom": 336,
+   "alpha_height_px": 290
+  },
+  "idle-b": {
+   "cell": [
+    322,
+    0,
+    638,
+    337
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 240,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 47,
+   "alpha_bottom": 336,
+   "alpha_height_px": 290
+  },
+  "hurt": {
+   "cell": [
+    643,
+    0,
+    958,
+    337
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 205,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 72,
+   "alpha_bottom": 336,
+   "alpha_height_px": 265
+  },
+  "cry": {
+   "cell": [
+    963,
+    0,
+    1280,
+    337
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 238,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 38,
+   "alpha_bottom": 336,
+   "alpha_height_px": 299
+  },
+  "kneel": {
+   "cell": [
+    0,
+    343,
+    318,
+    673
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 456,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 82,
+   "alpha_bottom": 329,
+   "alpha_height_px": 248
+  },
+  "windup": {
+   "cell": [
+    322,
+    343,
+    638,
+    673
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 237,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 38,
+   "alpha_bottom": 329,
+   "alpha_height_px": 292
+  },
+  "attack": {
+   "cell": [
+    643,
+    343,
+    1280,
+    673
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 314,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 56,
+   "alpha_bottom": 329,
+   "alpha_height_px": 274
+  },
+  "corpse": {
+   "cell": [
+    0,
+    679,
+    318,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 31,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 131,
+   "alpha_bottom": 344,
+   "alpha_height_px": 214
+  },
+  "cast-windup": {
+   "cell": [
+    322,
+    679,
+    638,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 141,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 44,
+   "alpha_bottom": 344,
+   "alpha_height_px": 301
+  },
+  "cast": {
+   "cell": [
+    643,
+    679,
+    1280,
+    1024
+   ],
+   "edges_px": {
+    "top": 6,
+    "bottom": 238,
+    "left": 0,
+    "right": 0
+   },
+   "pass": false,
+   "feet_gap_px": 0,
+   "alpha_top": 0,
+   "alpha_bottom": 344,
+   "alpha_height_px": 345
+  }
+ },
+ "frames_pass": 9,
+ "haiku": "1. **Yes.** The cyan lines run full width and full height between the cells, with no border or box.\n2. **No.** The top and middle rows are about 338 px tall, but the bottom row is about 349 px.\n3. **No.** The bottom-left dead figure and its axe sit about 25 to 40 px above the cell's bottom edge; the other figures touch it.\n4. **No.** Nothing crosses a cyan line or the image edge; the closest near-misses are the top-row shields near the cell dividers.\n5. **Yes.** The grey background is uniform in every cell, with no painted backdrop or stand-in figure.\n6. **Yes.** It is the same character at the same scale in every cell, and I see no clearly larger or smaller figure.\n7. **No.** I see no bursts, trails, glows, or beams around any figure.\n8. **Yes.** The bottom-left figure lies flat with its axe dropped, which reads as dead rather than asleep; the middle wide cell shows an axe strike and the bottom wide cell a second lunge.\n9. Image 2 readings: the skull top is about 120 px on the ruler, and the soles are at about 335 px.\n\n{\"skull_top\": 120, \"feet_bottom\": 335}",
+ "idle_read": {
+  "skull_top": 120,
+  "feet_bottom": 335,
+  "px_per_cm": 0.9034
+ },
+ "cut_scale": 2.5209
+}

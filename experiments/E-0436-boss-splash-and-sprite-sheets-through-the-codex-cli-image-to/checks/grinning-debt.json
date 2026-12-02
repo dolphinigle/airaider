@@ -1,0 +1,226 @@
+{
+ "source": "raw/grinning-debt-sheet.png",
+ "codex_size": [
+  1402,
+  1122
+ ],
+ "size": [
+  1280,
+  1024
+ ],
+ "transparent_pct": 63.5,
+ "row_heights": [
+  333,
+  323,
+  358
+ ],
+ "lines_matched": 9,
+ "lines_expected": 9,
+ "border_cyan_pct": {
+  "top": 100.0,
+  "bottom": 0.9,
+  "left": 100.0,
+  "right": 100.0
+ },
+ "height_cm": 228,
+ "frames": {
+  "idle": {
+   "cell": [
+    0,
+    0,
+    318,
+    333
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 134,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 37,
+   "alpha_bottom": 332,
+   "alpha_height_px": 296
+  },
+  "idle-b": {
+   "cell": [
+    322,
+    0,
+    637,
+    333
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 138,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 35,
+   "alpha_bottom": 332,
+   "alpha_height_px": 298
+  },
+  "hurt": {
+   "cell": [
+    642,
+    0,
+    958,
+    333
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 141,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 53,
+   "alpha_bottom": 332,
+   "alpha_height_px": 280
+  },
+  "cry": {
+   "cell": [
+    962,
+    0,
+    1280,
+    333
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 138,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 34,
+   "alpha_bottom": 332,
+   "alpha_height_px": 299
+  },
+  "kneel": {
+   "cell": [
+    0,
+    338,
+    318,
+    661
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 321,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 61,
+   "alpha_bottom": 322,
+   "alpha_height_px": 262
+  },
+  "windup": {
+   "cell": [
+    322,
+    338,
+    637,
+    661
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 148,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 49,
+   "alpha_bottom": 322,
+   "alpha_height_px": 274
+  },
+  "attack": {
+   "cell": [
+    642,
+    338,
+    1280,
+    661
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 159,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 47,
+   "alpha_bottom": 322,
+   "alpha_height_px": 276
+  },
+  "corpse": {
+   "cell": [
+    0,
+    666,
+    318,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 1,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 1,
+   "alpha_top": 184,
+   "alpha_bottom": 356,
+   "alpha_height_px": 173
+  },
+  "cast-windup": {
+   "cell": [
+    322,
+    666,
+    637,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 5,
+   "alpha_top": 22,
+   "alpha_bottom": 352,
+   "alpha_height_px": 331
+  },
+  "cast": {
+   "cell": [
+    642,
+    666,
+    1280,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 6,
+   "alpha_top": 46,
+   "alpha_bottom": 351,
+   "alpha_height_px": 306
+  }
+ },
+ "frames_pass": 10,
+ "haiku": "1. **Yes.** The cyan lines run full width and full height, separating the cells, with no outer box.\n2. **No.** The top row is about 333 px tall, the middle about 330 px, and the bottom about 361 px.\n3. **Yes.** Each figure's feet or body sits on its cell's bottom edge or the image's bottom edge.\n4. **No.** No figure, weapon, or effect visibly touches a cyan line or the image edge, though the bottom-left cell's outstretched arm comes close to the left edge.\n5. **Yes.** Every cell shows plain grey background with no painted backdrop or stand-in figure.\n6. **Yes.** The same character appears at roughly the same scale in every cell, with only pose changes.\n7. **No.** There are no bursts, trails, glows, or beams; only the daggers are visible.\n8. **Yes.** The bottom-left figure is sprawled limp with its daggers dropped beside it, and the two wide cells show a lunge to the right.\n9. **Ruler readings:** The skull top, with hair included and horns excluded, is at about 70. The soles of the boots are at about 330.\n\n{\"skull_top\": 70, \"feet_bottom\": 330}",
+ "idle_read": {
+  "skull_top": 70,
+  "feet_bottom": 330,
+  "px_per_cm": 1.1404
+ },
+ "cut_scale": 1.997
+}

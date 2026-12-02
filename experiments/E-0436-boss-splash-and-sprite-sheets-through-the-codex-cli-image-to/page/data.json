@@ -1,0 +1,127 @@
+[
+ {
+  "id": "hammer-deep-forge",
+  "name": "The Hammer of the Deep Forge",
+  "type": "Dragon Throne",
+  "arch": "Heavyweight",
+  "race": "dragonkin",
+  "gender": "man",
+  "cm": 252,
+  "twist": "forged the Hoardlord's crown and keeps the mould, waiting for a head that pays more",
+  "gear": "a colossal two-handed hammer whose head is a whole black-iron anvil on a long iron haft",
+  "cast": "#ff6a2a",
+  "splashSize": [
+   1060,
+   1484
+  ],
+  "sheetSize": [
+   1402,
+   1122
+  ],
+  "splashS": 76,
+  "sheetS": 149,
+  "sheetTries": 1,
+  "framesPass": 10,
+  "lines": 9
+ },
+ {
+  "id": "grinning-debt",
+  "name": "The Grinning Debt",
+  "type": "Devils",
+  "arch": "Rogue",
+  "race": "devil",
+  "gender": "woman",
+  "cm": 228,
+  "twist": "collects every debt in person, and the interest in blood",
+  "gear": "two long gold-hilted stilettos, one in each hand",
+  "cast": "#ff2f6a",
+  "splashSize": [
+   1024,
+   1536
+  ],
+  "sheetSize": [
+   1402,
+   1122
+  ],
+  "splashS": 65,
+  "sheetS": 127,
+  "sheetTries": 1,
+  "framesPass": 10,
+  "lines": 9
+ },
+ {
+  "id": "seo-yeon-iron-wall",
+  "name": "General Seo-yeon the Iron Wall",
+  "type": "Eastern Empire",
+  "arch": "Guardian",
+  "race": "easterner",
+  "gender": "woman",
+  "cm": 208,
+  "twist": "has held the palace's north gate through three rebellions and executes her own guards who flinch",
+  "gear": "a tall shield of black-lacquered iron shaped like a palace door, studded with brass, on her left arm, and a long spear with a crimson tassel in her right hand",
+  "cast": "#4ad884",
+  "splashSize": [
+   1024,
+   1536
+  ],
+  "sheetSize": [
+   1402,
+   1122
+  ],
+  "splashS": 70,
+  "sheetS": 116,
+  "sheetTries": 2,
+  "framesPass": 10,
+  "lines": 9
+ },
+ {
+  "id": "ulfgar",
+  "name": "Ulfgar the Chieftain's Champion",
+  "type": "Wolfkin Tribes",
+  "arch": "Paladin",
+  "race": "wolfkin",
+  "gender": "man",
+  "cm": 238,
+  "twist": "breaks every enemy line he is sent at and lets no one behind it live",
+  "gear": "a great shield made from the breastbone of a giant elk on his left arm and a huge axe with a fang-shaped bone head in his right hand",
+  "cast": "#b8ccff",
+  "splashSize": [
+   1191,
+   1321
+  ],
+  "sheetSize": [
+   1402,
+   1122
+  ],
+  "splashS": 70,
+  "sheetS": 147,
+  "sheetTries": 1,
+  "framesPass": 9,
+  "lines": 9
+ },
+ {
+  "id": "earthwork",
+  "name": "The Earthwork",
+  "type": "Golems",
+  "arch": "Guardian",
+  "race": "clay golem",
+  "gender": "none",
+  "cm": 330,
+  "twist": "was a town wall until its maker woke it, and it still will not let anyone in",
+  "gear": "a section of timber palisade torn from the town wall, held as a shield on its left arm, and a huge earthen right fist",
+  "cast": "#ffc23a",
+  "splashSize": [
+   1328,
+   1184
+  ],
+  "sheetSize": [
+   1402,
+   1122
+  ],
+  "splashS": 99,
+  "sheetS": 109,
+  "sheetTries": 2,
+  "framesPass": 10,
+  "lines": 9
+ }
+]

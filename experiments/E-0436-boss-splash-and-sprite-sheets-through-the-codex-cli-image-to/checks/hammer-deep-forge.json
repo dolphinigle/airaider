@@ -1,0 +1,226 @@
+{
+ "source": "raw/hammer-deep-forge-sheet.png",
+ "codex_size": [
+  1402,
+  1122
+ ],
+ "size": [
+  1280,
+  1024
+ ],
+ "transparent_pct": 56.3,
+ "row_heights": [
+  337,
+  322,
+  352
+ ],
+ "lines_matched": 9,
+ "lines_expected": 9,
+ "border_cyan_pct": {
+  "top": 51.2,
+  "bottom": 40.9,
+  "left": 99.7,
+  "right": 60.4
+ },
+ "height_cm": 252,
+ "frames": {
+  "idle": {
+   "cell": [
+    0,
+    0,
+    317,
+    337
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 330,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 37,
+   "alpha_bottom": 336,
+   "alpha_height_px": 300
+  },
+  "idle-b": {
+   "cell": [
+    323,
+    0,
+    637,
+    337
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 335,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 37,
+   "alpha_bottom": 336,
+   "alpha_height_px": 300
+  },
+  "hurt": {
+   "cell": [
+    643,
+    0,
+    957,
+    337
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 279,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 62,
+   "alpha_bottom": 336,
+   "alpha_height_px": 275
+  },
+  "cry": {
+   "cell": [
+    963,
+    0,
+    1280,
+    337
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 226,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 24,
+   "alpha_bottom": 336,
+   "alpha_height_px": 313
+  },
+  "kneel": {
+   "cell": [
+    0,
+    344,
+    317,
+    666
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 201,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 59,
+   "alpha_bottom": 321,
+   "alpha_height_px": 263
+  },
+  "windup": {
+   "cell": [
+    323,
+    344,
+    637,
+    666
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 125,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 61,
+   "alpha_bottom": 321,
+   "alpha_height_px": 261
+  },
+  "attack": {
+   "cell": [
+    643,
+    344,
+    1280,
+    666
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 144,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 52,
+   "alpha_bottom": 321,
+   "alpha_height_px": 270
+  },
+  "corpse": {
+   "cell": [
+    0,
+    672,
+    317,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 3,
+   "alpha_top": 160,
+   "alpha_bottom": 348,
+   "alpha_height_px": 189
+  },
+  "cast-windup": {
+   "cell": [
+    323,
+    672,
+    637,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 2,
+   "alpha_top": 4,
+   "alpha_bottom": 349,
+   "alpha_height_px": 346
+  },
+  "cast": {
+   "cell": [
+    643,
+    672,
+    1280,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 128,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 61,
+   "alpha_bottom": 351,
+   "alpha_height_px": 291
+  }
+ },
+ "frames_pass": 10,
+ "haiku": "1. **Yes.** The cyan lines separate the cells and run to the image edges or to other cyan lines.\n2. **No.** The top row is about 337 px tall, the middle row about 325 px, and the bottom row about 355 px.\n3. **No.** The bottom-left lying figure ends roughly 15-20 px above the image's bottom edge, while the others sit close to their cell bottoms.\n4. **No.** No figure, weapon, or effect touches or crosses a cyan line or the image edge; the closest reaches (bottom-left hair and hammer) stay inside.\n5. **Yes.** Every cell has the same plain grey background with no painted backdrop or stand-in figure.\n6. **Yes.** It is the same character at a consistent scale in every cell, and the differences come from the poses.\n7. **No.** I see no bursts, trails, glows, or beams in any cell.\n8. **No.** The bottom-left cell shows a limp, face-down collapse that reads as knocked out rather than clearly dead, though the wide cells do show a lunging attack and a follow-up strike to the right.\n9. Skull top: the dark hair over the skull at about horn-base height reads as roughly 75 on the ruler; I excluded the horns and the upright ponytail. Feet bottom: the soles sit at about 335 on the ruler.\n\n{\"skull_top\": 75, \"feet_bottom\": 335}",
+ "idle_read": {
+  "skull_top": 75,
+  "feet_bottom": 335,
+  "px_per_cm": 1.0317
+ },
+ "cut_scale": 2.2072
+}

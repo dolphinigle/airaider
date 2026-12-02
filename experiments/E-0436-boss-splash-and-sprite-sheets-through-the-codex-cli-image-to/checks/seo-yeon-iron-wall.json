@@ -1,0 +1,226 @@
+{
+ "source": "raw/seo-yeon-iron-wall-sheet.png",
+ "codex_size": [
+  1402,
+  1122
+ ],
+ "size": [
+  1280,
+  1024
+ ],
+ "transparent_pct": 62.1,
+ "row_heights": [
+  338,
+  317,
+  357
+ ],
+ "lines_matched": 9,
+ "lines_expected": 9,
+ "border_cyan_pct": {
+  "top": 55.9,
+  "bottom": 1.2,
+  "left": 100.0,
+  "right": 99.5
+ },
+ "height_cm": 208,
+ "frames": {
+  "idle": {
+   "cell": [
+    0,
+    0,
+    317,
+    338
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 246,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 6,
+   "alpha_bottom": 337,
+   "alpha_height_px": 332
+  },
+  "idle-b": {
+   "cell": [
+    323,
+    0,
+    637,
+    338
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 267,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 5,
+   "alpha_bottom": 337,
+   "alpha_height_px": 333
+  },
+  "hurt": {
+   "cell": [
+    643,
+    0,
+    957,
+    338
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 155,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 65,
+   "alpha_bottom": 337,
+   "alpha_height_px": 273
+  },
+  "cry": {
+   "cell": [
+    963,
+    0,
+    1280,
+    338
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 232,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 4,
+   "alpha_bottom": 337,
+   "alpha_height_px": 334
+  },
+  "kneel": {
+   "cell": [
+    0,
+    344,
+    317,
+    661
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 392,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 19,
+   "alpha_bottom": 316,
+   "alpha_height_px": 298
+  },
+  "windup": {
+   "cell": [
+    323,
+    344,
+    637,
+    661
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 229,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 8,
+   "alpha_bottom": 316,
+   "alpha_height_px": 309
+  },
+  "attack": {
+   "cell": [
+    643,
+    344,
+    1280,
+    661
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 162,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 0,
+   "alpha_top": 31,
+   "alpha_bottom": 316,
+   "alpha_height_px": 286
+  },
+  "corpse": {
+   "cell": [
+    0,
+    667,
+    317,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 3,
+   "alpha_top": 150,
+   "alpha_bottom": 353,
+   "alpha_height_px": 204
+  },
+  "cast-windup": {
+   "cell": [
+    323,
+    667,
+    637,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 6,
+   "alpha_top": 16,
+   "alpha_bottom": 350,
+   "alpha_height_px": 335
+  },
+  "cast": {
+   "cell": [
+    643,
+    667,
+    1280,
+    1024
+   ],
+   "edges_px": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "pass": true,
+   "feet_gap_px": 6,
+   "alpha_top": 17,
+   "alpha_bottom": 350,
+   "alpha_height_px": 334
+  }
+ },
+ "frames_pass": 10,
+ "haiku": "1. **Yes.** The cyan lines divide the cells and run to the image edge or to another cyan line.\n2. **No.** The top row is about 340 px tall, the middle row about 320 px, and the bottom row about 360 px.\n3. **Yes.** Every figure's feet or body sits on its cell's bottom edge, with no floating.\n4. **No.** The bottom-left spear comes close to the image's left edge and the divider but does not touch either.\n5. **Yes.** The background is plain transparent grey in every cell, with no painted backdrop or stand-in figure.\n6. **Yes.** It is the same character at about the same scale in every cell, with differences explained by the poses.\n7. **No.** I see no bursts, trails, glows, or beams, only the weapons and shields.\n8. **No.** The bottom-left figure lies face-down with eyes visibly open, so it could be read as unconscious rather than clearly dead, though the two wide cells do show an attack and a move to the right.\n9. Image 2 ruler readings: the helmet dome's top is at about 55, and the soles' bottom is at about 335.\n\n{\"skull_top\": 55, \"feet_bottom\": 335}",
+ "idle_read": {
+  "skull_top": 55,
+  "feet_bottom": 335,
+  "px_per_cm": 1.3462
+ },
+ "cut_scale": 1.6917
+}
