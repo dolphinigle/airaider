@@ -331,9 +331,11 @@ The designer, verbatim: "pls put a todo: add a more common item that raises a me
 
 ## FT-036 — Difficulty settings for release
 
-**Status:** todo, for the release · **Reported:** 2026-11-25
+**Status:** designed (point 906), for the release · **Reported:** 2026-11-25
 
 The designer, verbatim: "add todo for release: difficulty settings: game is balanced on this difficulty (HARD). on lower: increase manpower, reduce overall goods usage." So the balance as it stands is the game's Hard setting; lower settings ease it with two levers: a higher manpower limit (more mercs, P.base's manpower rows) and less goods used overall (the Morale baskets, upkeep and build costs scaled down). To design then: the settings' names and count, each one's two numbers, whether quest difficulty or rewards move too, and that the bench and the paper keep Hard as the reference.
+
+**2026-12-02 (D-1103 point 906), designed:** the designer, verbatim: "difficulty: just have three, four is too much. each step should lower Morale cost only i think. so for exmaple, Hard (default) is 100%, Normal is 75%, Easy is 50%?" / "morale and terror consumption* basically difficultya ffect needs only" / "difficulty can be LOWERED but not INCREASED". So three steps, Hard the default: the Morale and Terror consumption at 100% / 75% / 50%; nothing else moves (the manpower lever above is dropped); it can be lowered mid-game, never raised. The page: docs/design/scenarios-avatar.artifact.html, Difficulty tab.
 
 ## FT-037 — A world map
 

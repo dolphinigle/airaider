@@ -187,7 +187,7 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; font-size: 13.5px
   <p>A modifier is <code>{source, target, stat, op, value, duration}</code>. The target is a selector by id, tag or condition. The stat is a named key from a registry, and the op is add, multiply, set or cap. Traits, relics, events, timed buffs, scenario rules, difficulty, faction standing and relationships all speak this one language.</p>
   <ul>
     <li>"80% of recruits are wolfkin" is one modifier on <code>recruit.race-weight</code>.</li>
-    <li>"Easier: more manpower, fewer goods" is two modifiers: <code>manpower.limit</code> and <code>need.weekly-goods</code>.</li>
+    <li>"Easy: half the need goods" is one modifier: <code>need.weekly-goods</code> × 0.5 on Morale and Terror consumption (point 906).</li>
     <li>Every applied modifier appears in the "why" breakdowns on its own, so the UI's explanations never fall behind the rules.</li>
   </ul>
 
@@ -278,7 +278,7 @@ systems: { captives: on }</pre>
 
   <h3>The same mechanism, three uses</h3>
   <div class="two">
-    <div class="box"><h3>Difficulty settings</h3><p>A small patch of modifiers. The game is balanced on Hard; lower settings get more manpower and use fewer goods (FT-036).</p></div>
+    <div class="box"><h3>Difficulty settings</h3><p>A small patch of modifiers. The game is balanced on Hard (the default); Normal and Easy use 75% and 50% of the Morale and Terror consumption, needs only; lowered mid-game, never raised (FT-036, point 906).</p></div>
     <div class="box"><h3>Mods and the Workshop</h3><p>Later, player-made scenarios and content use this format with no extra engine work.</p></div>
     <div class="box"><h3>Re-theming the company</h3><p>The player can re-theme the company once the system exists (FT-017): a theme patch on its own.</p></div>
   </div>
@@ -291,9 +291,9 @@ systems: { captives: on }</pre>
     <thead><tr><th>Feature</th><th>Note</th><th>Where</th></tr></thead>
     <tbody>
       <tr><td colspan="3"><b>Game</b></td></tr>
-      <tr><td><b>Character creation</b></td><td>The designer, 2026-11-25. Build the starting merc or mercs, including a self-insert, the player's own character (FT-017's note). The customized character is the player's <b>avatar</b>, drawn animated for things: entering the farm, it runs in from the farm's left side (D-1103 point 344). Two ways to make it: free re-rolls, or a budget to spend; achievements raise the budget for good; the AVATAR trait, never dismissed, a title everyone calls it by (point 904). The design: the Scenarios and Avatar page (docs/design/scenarios-avatar.artifact.html).</td><td><span class="tag t-final">final game</span></td></tr>
+      <tr><td><b>Character creation</b></td><td>The designer, 2026-11-25. Build the starting merc or mercs, including a self-insert, the player's own character (FT-017's note). The customized character is the player's <b>avatar</b>, drawn animated for things: entering the farm, it runs in from the farm's left side (D-1103 point 344). Two ways to make it: free re-rolls, or a budget to spend (2 points a half star, 20 at the start); achievements raise the budget for good; the other starters are rolled, as many as the scenario gives; the AVATAR trait: a permanent Morale boost, no wages, never dismissed or leaving, a title everyone calls it by (points 904, 906). The design: the Scenarios and Avatar page (docs/design/scenarios-avatar.artifact.html).</td><td><span class="tag t-final">final game</span></td></tr>
       <tr><td><b>Scenarios</b></td><td>Section 4. Early Access ships the scenario selector with one option, the default (points 904, 905). Setting, theme, rules, needs, game-wide effects, objectives, AI-made ones, re-theming.</td><td><span class="tag t-final">final game</span></td></tr>
-      <tr><td>Difficulty settings</td><td>Balanced on Hard; lower gets more manpower and fewer goods.</td><td><span class="tag t-final">release</span> FT-036</td></tr>
+      <tr><td>Difficulty settings</td><td>Three steps: Hard (default, balanced) 100%, Normal 75%, Easy 50% of the Morale and Terror consumption; needs only; lowered, never raised (point 906).</td><td><span class="tag t-final">release</span> FT-036</td></tr>
       <tr><td>Opening story</td><td>A story that motivates the climb in Prestige.</td><td><span class="tag t-final">final game</span> FT-004</td></tr>
       <tr><td>Objectives and achievements</td><td>Goals with rewards, such as hiring a mercenary; may merge with scenario objectives. Achievements ship in Early Access; each raises the avatar's Build budget for good (points 904, 905).</td><td><span class="tag t-final">early access</span> FT-002</td></tr>
       <tr><td>Mercs comment on the week's event</td><td>Events that involve certain mercs; their comment at the start of the week.</td><td><span class="tag t-final">final game</span> FT-018</td></tr>

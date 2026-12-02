@@ -97,9 +97,17 @@ td b { font-weight: 600; }
 .tag.mine { background: var(--brass-soft); color: var(--brass); }
 .note { font-size: 14px; color: var(--muted); }
 a { color: var(--accent); }
+.pts { display: grid; gap: 4px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); padding: 14px 16px; }
+.pt { display: grid; grid-template-columns: 3.2em minmax(0, 1fr) 2.6em 4.6em; gap: 10px; align-items: center; font-size: 15px; }
+.pt.head { font-size: 13px; color: var(--muted); }
+.pt .st { font-weight: 600; white-space: nowrap; }
+.pbar { height: 16px; background: var(--bg); border-radius: 3px; overflow: hidden; }
+.pbar i { display: block; height: 100%; background: var(--co); }
+.pt .pv { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+.pt .pw { text-align: right; color: var(--muted); font-size: 13.5px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .diff { border: 1px solid var(--line); border-radius: 6px; background: var(--surface); padding: 18px; display: grid; gap: 16px; }
 .diff input[type=range] { width: 100%; height: 44px; accent-color: var(--accent); margin: 0; }
-.diff .ticks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); font-size: 14px; color: var(--muted); text-align: center; margin-top: -6px; }
+.diff .ticks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); font-size: 14px; color: var(--muted); text-align: center; margin-top: -6px; }
 .diff .ticks span:first-child { text-align: left; } .diff .ticks span:last-child { text-align: right; }
 .diff .ticks .on { color: var(--ink); font-weight: 600; }
 .diff .name { font: 800 30px/1.1 var(--display); }
@@ -132,7 +140,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h1>Scenarios and the Avatar</h1>
   <p class="lede">The two core features left for the final game. Both decide how a game begins: the scenario sets the world and its rules, and character creation makes the avatar, the player's own merc who leads the company. This page collects every ruling so far and proposes the goals both features must meet.</p>
   <div class="meta">
-    <span class="chip">Rulings <b>D-1103 points 903-905</b></span>
+    <span class="chip">Rulings <b>D-1103 points 903-906</b></span>
     <span class="chip">To-do <b>FT-017</b></span>
     <span class="chip">Source <b>docs/design/scenarios-avatar.artifact.html</b></span>
     <span class="chip">Status <b>idea pool; goals partly ruled</b></span>
@@ -172,9 +180,9 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <h3>The avatar</h3>
     <div>
       <div class="goal av"><span class="id">A1</span><b>The avatar is the merc you grow all game.</b><span></span><span>It starts strong (today's stand-in: a guaranteed 4★ fighting skill, D-0167) and, like every starter, stays worth keeping to the end (D-0468).</span><span></span><span class="test">the avatar is never the weakest pick for its role at any tier when the player has trained it like the rest.</span></div>
-      <div class="goal av"><span class="id">A2</span><b>A merc under the same rules.</b><span></span><span>Creation fills the merc's own fields (race, skills, traits, looks). The avatar has no stat rules of its own: the AVATAR trait marks it (no effect), it cannot be dismissed, and everyone calls it by its title. <span class="tag">ruled, point 904</span></span><span></span><span class="test">the engine reads the avatar's numbers through the same code as any merc.</span></div>
+      <div class="goal av"><span class="id">A2</span><b>A merc under the same rules.</b><span></span><span>Creation fills the merc's own fields (race, skills, traits, looks). Its only rules sit in the AVATAR trait: a permanent Morale boost, no wages, never dismissed, never leaving; everyone calls it by its title. <span class="tag">ruled, points 904, 906</span></span><span></span><span class="test">the engine reads the avatar through the same code as any merc, with the AVATAR trait's effects as ordinary trait effects.</span></div>
       <div class="goal av"><span class="id">A3</span><b>Yours in look and voice, and seen.</b><span></span><span>Race, gender, body, height, looks, name and lore are drawn into its own splash and sprites by the regenerate pipeline (D-1215). It walks the hold and runs into the building the player opens (point 344).</span><span></span><span class="test">opening any building shows the avatar running in from its left side.</span></div>
-      <div class="goal av"><span class="id">A4</span><b>Two ways to make it, both quick.</b><span></span><span>Roll: free re-rolls of the whole merc, as in RimWorld, with no AI call until the player settles. Build: a budget spread over skills and traits, as in RimWorld's character-creation mod. Either way the name and looks are free input. All of it works in the text UI. <span class="tag">ruled, point 904</span></span><span></span><span class="test">a re-roll makes no AI call; a new game with every default is one click; the budget buys exactly one 4★ and one 2★ skill at the start.</span></div>
+      <div class="goal av"><span class="id">A4</span><b>Two ways to make it, both quick.</b><span></span><span>Roll: free re-rolls of the whole merc, as in RimWorld, with no AI call until the player settles. Build: a budget spread over skills and traits, as in RimWorld's character-creation mod. Either way the name and looks are free input. All of it works in the text UI. <span class="tag">ruled, point 904</span></span><span></span><span class="test">a re-roll makes no AI call; a new game with every default is one click; the 20-point start budget buys exactly one 4★ and one 2★ skill.</span></div>
       <div class="goal av"><span class="id">A6</span><b>Achievements raise the budget for good.</b><span></span><span>A light roguelite thread: each achievement unlocked adds to the Build budget in every later game. Achievements ship in Early Access. <span class="tag">ruled, points 904, 905</span></span><span></span><span class="test">the budget is a save-independent profile number that only grows.</span></div>
       <div class="goal av"><span class="id">A5</span><b>The scenario sets the frame.</b><span></span><span>The scenario says which races and classes are open and what the start must hold, for example the skill its first Prestige building needs (point 557). Creation fills that frame.</span><span></span><span class="test">every scenario's guaranteed start is met whatever the player picks.</span></div>
     </div>
@@ -184,7 +192,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <h3>Difficulty</h3>
     <div>
       <div class="goal"><span class="id">D1</span><b>Hard is the reference; easier is a patch on top.</b><span></span><span>The game is balanced on Hard (FT-036). Every easier step is a small patch of modifiers, so the paper is never derived again (Blueprint, section 4).</span><span></span><span class="test">the paper and the balance rules read Hard only; a difficulty step holds no number but its modifiers.</span></div>
-      <div class="goal"><span class="id">D2</span><b>One slider, two levers.</b><span></span><span>More manpower and less goods used, as ruled. Fights, quests, rewards and the ladder stay the same at every step, so picking the squad stays the skill.</span><span></span><span class="test">a quest's odds and reward are the same on every difficulty.</span></div>
+      <div class="goal"><span class="id">D2</span><b>Three steps, needs only, lowered but never raised.</b><span></span><span>Hard 100%, Normal 75%, Easy 50% of the Morale and Terror consumption. Everything else stays the same, so picking the squad stays the skill. <span class="tag">ruled, point 906</span></span><span></span><span class="test">a quest's odds and reward are the same on every difficulty, and no menu raises it.</span></div>
     </div>
   </section>
 
@@ -202,20 +210,28 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     </ul>
   </section>
 
+  <section class="decided">
+    <h2>Ruled, 2026-12-02 (point 906)</h2>
+    <blockquote>budgeting: pls double it, since we have half stars. so 1* 2 points, 4* maybe 12? pls show the graph but yes derive the point from somewhere. the other two starters are not made, but you get to roll them ala rimworld in starting scenario, depending on number of starting mercs given from the scenario. avatar cannot leave even when short on stuffs, and avatar gets a permament morale boost (as part of the trait), and no wages. -- difficulty: just have three, four is too much. each step should lower Morale cost only i think. so for exmaple, Hard (default) is 100%, Normal is 75%, Easy is 50%? / morale and terror consumption* basically difficultya ffect needs only / difficulty can be LOWERED but not INCREASED<cite>the designer, 2026-12-02</cite></blockquote>
+    <ul>
+      <li><b>The budget: 2 points a half star,</b> derived: points = 4 &times; star &minus; 2 from R67, start budget 20 (the Avatar tab's graph).</li>
+      <li><b>The companions are rolled, not made,</b> as many as the scenario gives (former question 2).</li>
+      <li><b>The AVATAR trait:</b> a permanent Morale boost, no wages; the avatar never leaves (former question 4).</li>
+      <li><b>Difficulty: three steps, needs only,</b> lowered but never raised mid-game (the Difficulty tab).</li>
+    </ul>
+  </section>
+
   <section>
     <h2>Still open</h2>
     <div class="q"><b class="t">1. Is a scenario one pack, or a setting and a company picked separately?</b>
-      <span>With balance fixed by equivalent swaps, any pair is balanced for free, so the split costs only content. It matters after Early Access, since EA ships the default.</span>
+      <span>With balance fixed by equivalent swaps, any pair is balanced for free, so the split costs only content. It matters after Early Access, since EA ships the selector with the default alone.</span>
       <span class="rec">two parts picked separately, each a patch (the Scenarios tab). Not needed before the AI generator.</span></div>
-    <div class="q"><b class="t">2. Do the other starters get made too?</b>
-      <span>The default start has three mercs; the ruling speaks of "starting merc".</span>
-      <span class="rec">the player makes the avatar; the companions are rolled, re-rollable for free in the same Roll screen (no AI until settle). The Build budget is the avatar's alone.</span></div>
-    <div class="q"><b class="t">3. What does the budget buy besides skill stars?</b>
-      <span>The skill stars have a value line already (R67, the Avatar tab). Traits and attributes have none, so their prices would be new numbers.</span>
-      <span class="rec">skills and personality traits only; attributes stay rolled. Good traits cost and bad ones refund, as in RimWorld's mod; their prices are the designer's targets.</span></div>
-    <div class="q"><b class="t">4. Can the avatar leave when short of Food or Drink?</b>
-      <span>"Cannot be dismissed" is ruled; leaving after three short weeks is a separate rule.</span>
-      <span class="rec">it stays and takes the short weeks as Morale loss, so the pressure holds without losing the avatar.</span></div>
+    <div class="q"><b class="t">2. What do traits cost in the Build budget?</b>
+      <span>"Without traits" means traits cost points, but no value line prices them, so their prices would be new numbers.</span>
+      <span class="rec">personality traits only (body traits follow the looks, which are free). A good trait costs and a bad one refunds, as in RimWorld's mod; the prices are the designer's targets.</span></div>
+    <div class="q"><b class="t">3. How big is the AVATAR trait's Morale boost?</b>
+      <span>The largest Morale a trait gives today is Sanguine's +2 (Optimist +1).</span>
+      <span class="rec">+2, Sanguine's size, so it reuses an existing number. Note for the balancer: the avatar's missing wage and its boost change the opening's paper (the starters' wages), a paper-only fix when it is built.</span></div>
   </section>
 </div>
 
@@ -317,7 +333,9 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <li><b>The avatar is drawn animated:</b> entering the farm, it runs in from the farm's left side. <span class="cite">point 344</span></li>
       <li><b>Two ways to make the starting merc.</b> Roll: free re-rolls, as in RimWorld; AI calls start only once the player settles. Build: a budget to spread, as in RimWorld's character-creation mod, enough at first for exactly one 4★ skill and one 2★ skill, with no traits. Either way, name and looks (body type and the rest) are free input. <span class="cite">point 904</span></li>
       <li><b>Achievements raise the budget permanently,</b> a minor roguelite element. Achievements are an Early Access to-do. <span class="cite">points 904, 905; FT-002</span></li>
-      <li><b>What marks the avatar:</b> the AVATAR trait (no effect, a marker), it cannot be dismissed, and it has a title everyone calls it by, probably carried by its lore. <span class="cite">point 904</span></li>
+      <li><b>The AVATAR trait:</b> a permanent Morale boost and no wages. The avatar cannot be dismissed, and never leaves, even when short of Food or Drink. Everyone calls it by its title, carried by its lore. <span class="cite">points 904, 906</span></li>
+      <li><b>The other starters are not made:</b> they are rolled on the start screen, as in RimWorld, as many as the scenario's starting mercs. <span class="cite">point 906</span></li>
+      <li><b>The Build budget is priced 2 points a half star</b> (1★ 2, 4★ about 12 in the designer's guess), derived from an existing value and shown as a graph (below). <span class="cite">point 906</span></li>
       <li><b>No death:</b> injuries stack in stars instead. <span class="cite">D-1112</span></li>
       <li><b>Units are grown, never replaced.</b> <span class="cite">D-0468</span></li>
       <li><b>A merc's name, height, archetype and lore are already player edits,</b> and one regenerate redraws its splash, faces and sprites for about $0.06. <span class="cite">D-1215, D-1216</span></li>
@@ -352,19 +370,18 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   </section>
 
   <section>
-    <h2>The Build budget, in star worth</h2>
-    <p>A skill's star already has a value line on the key table: a star is worth 10 + 22.5 &times; (star &minus; 1) gold (R67, <code>starWorth</code>). A plain 1★ is free, so a half star above it costs one point (11.25 of worth). The start budget is the designer's: one 4★ and one 2★, <b>8 points</b>. <span class="tag mine">Claude's reading of R67</span></p>
-    <div class="scroll">
-      <table>
-        <thead><tr><th>Star</th><th>1&frac12;★</th><th>2★</th><th>2&frac12;★</th><th>3★</th><th>3&frac12;★</th><th>4★</th><th>4&frac12;★</th><th>5★</th></tr></thead>
-        <tbody><tr><td><b>Points</b></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr></tbody>
-      </table>
+    <h2>The Build budget: 20 points, priced on star worth</h2>
+    <p>A skill's star already has a value on the key table: R67's star worth, 10 + 22.5 &times; (star &minus; 1) gold (<code>starWorth</code>). Priced at 2 points a half star, as the designer asked, that line gives <b>points = 4 &times; star &minus; 2</b>: 1★ is 2 points (its 10 gold rounds to 2), each half star above adds 2 (11.25 gold). The start budget is the designer's one 4★ and one 2★: 14 + 6 = <b>20 points</b>. <span class="tag mine">Claude's derivation from R67</span></p>
+    <div class="pts" role="img" aria-label="Points by star: 1 star 2, then 2 more each half star, to 18 at 5 stars">
+      <div class="pt head"><span>Star</span><span>Points, against the 20-point start budget</span><span class="pv">Pts</span><span class="pw">Worth</span></div>
+      <div class="pt"><span class="st">1★</span><span class="pbar"><i style="width:10.0%"></i></span><span class="pv">2</span><span class="pw">10 g</span></div><div class="pt"><span class="st">1½★</span><span class="pbar"><i style="width:20.0%"></i></span><span class="pv">4</span><span class="pw">21.25 g</span></div><div class="pt"><span class="st">2★</span><span class="pbar"><i style="width:30.0%"></i></span><span class="pv">6</span><span class="pw">32.5 g</span></div><div class="pt"><span class="st">2½★</span><span class="pbar"><i style="width:40.0%"></i></span><span class="pv">8</span><span class="pw">43.75 g</span></div><div class="pt"><span class="st">3★</span><span class="pbar"><i style="width:50.0%"></i></span><span class="pv">10</span><span class="pw">55 g</span></div><div class="pt"><span class="st">3½★</span><span class="pbar"><i style="width:60.0%"></i></span><span class="pv">12</span><span class="pw">66.25 g</span></div><div class="pt"><span class="st">4★</span><span class="pbar"><i style="width:70.0%"></i></span><span class="pv">14</span><span class="pw">77.5 g</span></div><div class="pt"><span class="st">4½★</span><span class="pbar"><i style="width:80.0%"></i></span><span class="pv">16</span><span class="pw">88.75 g</span></div><div class="pt"><span class="st">5★</span><span class="pbar"><i style="width:90.0%"></i></span><span class="pv">18</span><span class="pw">100 g</span></div>
     </div>
     <ul>
-      <li>8 points buy 4★ + 2★ (the designer's start), or one 5★, or two 3★, or four 2★. Linear, because R67 is: a 5★ costs the same as 4★ + 2★, though the roll makes it far rarer. A steeper price is the designer's call.</li>
-      <li>The skills' minimum stars still hold (Magic and Spirit 2★, Alchemy 3★).</li>
-      <li>Traits are left out of the start budget. Their prices have no value line yet (open question 3).</li>
-      <li>Each achievement adds points for good. Achievements ship in Early Access (point 905); which ones, and how many points each, are open (FT-002).</li>
+      <li><b>The designer guessed 4★ at about 12;</b> R67 gives 14. The two agree on 1★ = 2; the line is straight because R67 is.</li>
+      <li><b>What 20 buys:</b> 4★ + 2★ (the start); 3★ + 3★; 5★ alone (18, with 2 left over); 3★ + 2★ + 1½★. Every skill pays the 2-point base of its 1★, so spreading thin costs more.</li>
+      <li><b>A 5★ is cheap for its rarity:</b> the roll gives 5★ to about 1 skill in 1,000, the price is linear. If every player then buys a lone 5★, a steeper price is the designer's call.</li>
+      <li>The skills' minimum stars still hold (Magic and Spirit 2★, Alchemy 3★). Attributes stay rolled. Traits cost points too, but have no value line yet (open question 2).</li>
+      <li>Each achievement adds points for good; achievements ship in Early Access (point 905). Which ones, and how many points, are open (FT-002).</li>
     </ul>
     <p class="note">Roll mode re-rolls through the engine alone (the name lists, D-1186, are the engine's too). Settling the merc runs the recruit call (persona, bio, voice, the move's name) and the regenerate (the art) once.</p>
   </section>
@@ -374,7 +391,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <div class="cards">
       <div class="card"><b>A merc on the roster</b><span>Works a Job, goes on quests, levels its skills, takes injuries. No avatar-only stats (goal A2).</span></div>
       <div class="card"><b>Seen in the hold</b><span>Runs into the building the player opens (point 344) and walks the hold's corridors and stairs as workers do (D-1196).</span></div>
-      <div class="card"><b>Marked, never dismissed</b><span>The AVATAR trait marks it; it cannot be dismissed; mercs call it by its title. A natural centre for relationships and the memory ledger. <span class="tag">ruled, point 904</span></span></div>
+      <div class="card"><b>The AVATAR trait</b><span>A permanent Morale boost, no wages, never dismissed, never leaves; mercs call it by its title. A natural centre for relationships and the memory ledger. <span class="tag">ruled, points 904, 906</span></span></div>
       <div class="card"><b>Kept between games</b><span>A saved avatar, art included, can start any scenario whose races allow it, with no new image cost. <span class="tag mine">Claude's idea</span></span></div>
     </div>
   </section>
@@ -397,65 +414,42 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <section class="decided">
     <h2>Settled</h2>
     <ul>
-      <li><b>The game is balanced on Hard.</b> Lower settings raise the manpower limit and lower the goods used overall. <span class="cite">FT-036 (point 323)</span></li>
-      <li><b>A difficulty setting is a small patch of modifiers,</b> the same format as a scenario. <span class="cite">Final Game Blueprint, section 4</span></li>
-      <li><b>The designer asked for a difficulty slider here</b> and a proposal of what it changes; this tab is the proposal. <span class="cite">point 905</span></li>
+      <li><b>The game is balanced on Hard,</b> the default. <span class="cite">FT-036</span></li>
+      <li><b>Three steps, and difficulty changes the needs only:</b> Hard uses 100% of the Morale and Terror consumption, Normal 75%, Easy 50%. FT-036's manpower lever is dropped. <span class="cite">point 906</span></li>
+      <li><b>It can be lowered mid-game, never raised.</b> <span class="cite">point 906</span></li>
+      <li><b>A difficulty is a patch of modifiers,</b> here one modifier; the paper stays on Hard. <span class="cite">Final Game Blueprint, section 4</span></li>
     </ul>
-    <blockquote>add todo for release: difficulty settings: game is balanced on this difficulty (HARD). on lower: increase manpower, reduce overall goods usage.<cite>the designer, 2026-11-25 (FT-036)</cite></blockquote>
+    <blockquote>difficulty: just have three, four is too much. each step should lower Morale cost only i think. so for exmaple, Hard (default) is 100%, Normal is 75%, Easy is 50%? / morale and terror consumption* basically difficultya ffect needs only / difficulty can be LOWERED but not INCREASED<cite>the designer, 2026-12-02 (point 906)</cite></blockquote>
   </section>
 
   <section>
-    <h2>Proposed: one slider, four steps, two levers</h2>
-    <p>Each step below Hard adds 15% to the manpower limit and takes 15% off the goods used. Try the slider. <span class="tag mine">the names, the step count and the 15% are Claude's placeholders: the designer's targets</span></p>
+    <h2>The slider</h2>
     <div class="diff">
       <div>
-        <label for="dif" class="note">Difficulty, set on the new-game screen beside the scenario and the avatar</label>
-        <input type="range" id="dif" min="0" max="3" step="1" value="3" aria-describedby="difname">
+        <label for="dif" class="note">Difficulty, on the new-game screen beside the scenario and the avatar</label>
+        <input type="range" id="dif" min="0" max="2" step="1" value="2" aria-describedby="difname">
         <div class="ticks" id="ticks"></div>
       </div>
       <div class="name" id="difname"></div>
-      <div class="lev"><span>Manpower limit</span><span class="bar"><i id="bm"></i></span><span class="v" id="vm"></span></div>
-      <div class="lev"><span>Goods used</span><span class="bar g"><i id="bg"></i></span><span class="v" id="vg"></span></div>
+      <div class="lev"><span>Need goods eaten</span><span class="bar g"><i id="bg"></i></span><span class="v" id="vg"></span></div>
       <p id="difnote"></p>
     </div>
-    <h3>What each lever touches</h3>
-    <div class="scroll">
-      <table class="stack">
-        <thead><tr><th>Lever</th><th>Applies to</th><th>Leaves alone</th></tr></thead>
-        <tbody>
-          <tr><td><b>Manpower limit</b></td><td>The whole overall limit: the base and every ladder rung's manpower, so it eases late game too (one modifier on the limit)</td><td>Rooms and cells (housing stays a build choice)</td></tr>
-          <tr><td><b>Goods used</b></td><td>Every good consumed: the Morale baskets (need goods), the toggles' goods, and the goods in build and upgrade costs (one modifier on consumption)</td><td>Recipes' inputs, so every production chain keeps its ratios; gold costs</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section>
-    <h2>What else it could change</h2>
-    <p>Other games' sliders move more. Each candidate below with Claude's call. <span class="tag mine">Claude's calls</span></p>
-    <div class="scroll">
-      <table class="stack">
-        <thead><tr><th>Candidate</th><th>Seen in</th><th>Call</th></tr></thead>
-        <tbody>
-          <tr><td><b>Event and raid threat</b></td><td>RimWorld's threat scale</td><td>Not at first. Raids already follow Prestige (D-1153); a third lever if playtests show Easy still feels raided too hard</td></tr>
-          <tr><td><b>Foe strength, quest odds</b></td><td>Most RPG sliders</td><td>No. The board's easy to nightmare quests already let the player pick a week's risk; the squad pick stays the skill</td></tr>
-          <tr><td><b>Rewards and gold</b></td><td>Strategy games' income bonus</td><td>No. Lower difficulty never pays more; the ladder keeps its numbers (point 904)</td></tr>
-          <tr><td><b>Injury healing cost</b></td><td>Darkest Dungeon's radiant mode</td><td>No. Injuries are the high-level deterrent (D-1112)</td></tr>
-          <tr><td><b>The avatar's Build budget</b></td><td>Roguelites' easy modes</td><td>No. The budget grows by achievements only (point 904)</td></tr>
-          <tr><td><b>Ironman (one save)</b></td><td>RimWorld, XCOM</td><td>A separate checkbox, not a step of the slider</td></tr>
-          <tr><td><b>A step above Hard</b></td><td>RimWorld's Losing is Fun</td><td>Later, if players ask: the same two levers the other way (less manpower, more goods)</td></tr>
-        </tbody>
-      </table>
-    </div>
+    <h3>What it touches</h3>
+    <ul>
+      <li><b>Morale consumption:</b> every merc's need goods each week (Food, Drink, Hygiene, Clothing, Medicine, Entertainment, Luxury, in the scenario's needs).</li>
+      <li><b>Terror consumption:</b> every thrall's dread goods each week.</li>
+      <li>The Morale and Terror each good gives stay the same, so Easy feeds the same company on half the goods.</li>
+    </ul>
+    <h3>What it never touches</h3>
+    <p>Fights, quest odds and rewards, the Prestige ladder, manpower, build and upgrade costs, recipes, toggles, wages, injuries, events and raids, the avatar's budget.</p>
   </section>
 
   <section class="pool">
     <h2>Open, and ideas</h2>
     <ul>
-      <li><b>Changed mid-game?</b> Claude's call: yes, any time from the menu, as in RimWorld; the save shows its lowest difficulty used.</li>
-      <li><b>Achievements on lower steps:</b> they raise the avatar's budget for good (point 904). Claude's call: they count on every step; it is a single-player game and the bonus is small. The alternative: only Normal and Hard.</li>
-      <li><b>A Custom setting</b> under the slider, showing the two levers as numbers. Claude's call: later, only if players ask.</li>
-      <li><b>Text UI:</b> the four steps as a numbered list on the new-game screen.</li>
+      <li><b>Achievements on lower steps:</b> they raise the avatar's budget for good (point 904). Claude's call: they count on every step, as a single-player game and a small bonus. The alternative: Hard only.</li>
+      <li><b>The save shows its lowest step,</b> since it can only go down. Claude's idea.</li>
+      <li><b>Text UI:</b> the three steps as a numbered list on the new-game screen; lowering one in the menu asks once to confirm, since it cannot go back up.</li>
     </ul>
   </section>
 </div>
@@ -512,10 +506,9 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     }
   };
   const steps = [
-    { n: "Story", m: 1.45, g: 0.55, d: "For players here for the company and its people: much more room to hire, a much lighter goods load." },
-    { n: "Easy", m: 1.30, g: 0.70, d: "Room for mistakes in the economy; the fights are unchanged." },
-    { n: "Normal", m: 1.15, g: 0.85, d: "A little slack on Hard's numbers." },
-    { n: "Hard", m: 1.00, g: 1.00, d: "The game as balanced: the paper's numbers, the reference for every balance rule." }
+    { n: "Easy", g: 0.50, d: "Half the need goods: the base feeds the company with room to spare. Fights unchanged." },
+    { n: "Normal", g: 0.75, d: "A quarter fewer need goods: slack in the economy. Fights unchanged." },
+    { n: "Hard", g: 1.00, d: "The default and the game as balanced: the reference for every balance rule." }
   ];
   const dif = document.getElementById("dif");
   const ticks = document.getElementById("ticks");
@@ -524,10 +517,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     const i = +dif.value, s = steps[i];
     document.getElementById("difname").textContent = s.n;
     document.getElementById("difnote").textContent = s.d;
-    document.getElementById("vm").textContent = "\u00d7" + s.m.toFixed(2);
-    document.getElementById("vg").textContent = "\u00d7" + s.g.toFixed(2);
-    document.getElementById("bm").style.width = (s.m / 1.5 * 100) + "%";
-    document.getElementById("bg").style.width = (s.g / 1.5 * 100) + "%";
+    document.getElementById("vg").textContent = Math.round(s.g * 100) + "%";
+    document.getElementById("bg").style.width = (s.g * 100) + "%";
     [...ticks.children].forEach((c, k) => c.classList.toggle("on", k === i));
     dif.setAttribute("aria-valuetext", s.n);
   };
