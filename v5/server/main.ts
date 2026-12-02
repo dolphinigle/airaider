@@ -61,7 +61,7 @@ createServer(async (req, res) => {
       if (!input || typeof input.id !== 'string' || typeof input.heightCm !== 'number' || !(input.heightCm > 0 && input.heightCm < 1000) || typeof input.race !== 'string') return send(res, 400, { error: 'no unit given' });
       if (part != null && !(part in STEP_LABELS)) return send(res, 400, { error: `unknown part ${String(part)}` });
       const cur = current?.art && typeof current.art.base === 'string' ? current : undefined, shared = typeof set === 'string' && SET_BASE.test(set) ? set : undefined;
-      return send(res, 200, { job: startJob(onStep => regenerate(input, { key, onStep, log: logToFile, ...(part ? { part } : {}), ...(cur ? { current: cur } : {}), ...(shared ? { set: shared } : {}) }), Date.now(), STEP_LABELS[partFor(part, cur)].length) });
+      return send(res, 200, { job: startJob(onStep => regenerate(input, { key, onStep, log: logToFile, ...(part ? { part } : {}), ...(cur ? { current: cur } : {}), ...(shared ? { set: shared } : {}) }), Date.now(), STEP_LABELS[partFor(part, cur, shared)].length) });
     }
     if (req.method === 'GET' && req.url?.split('?')[0] === '/ai/art/job') {
       const job = getJob(new URL(req.url, 'http://x').searchParams.get('id') ?? '');

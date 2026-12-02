@@ -26,7 +26,7 @@ const fail = (id: string, name: string, text: string): void => {
 
 /**
  * D-1103 point 915: the redraw's two parts. 'look' draws the look and the splash with faces and keeps the current sprites (a merc on
- * shared art gets its sprites drawn too); 'sprites' writes new poses on the current look and draws the sheet from the current splash.
+ * shared art keeps the set's, point 927); 'sprites' writes new poses on the current look and draws the sheet from the current splash.
  */
 export type RedrawPart = 'look' | 'sprites';
 /** Whether a part can run for the merc: 'sprites' needs its own kept look and art, or the shared set it shows (D-1103 point 923). */

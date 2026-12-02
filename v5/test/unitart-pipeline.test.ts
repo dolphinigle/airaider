@@ -9,7 +9,7 @@ import { afterAll, describe, expect, it } from 'vitest';
 import { editImage, generateImage, imageUsd, textUsd, type Fetch } from '../src/ai/images';
 import { EventEmitter } from 'node:events';
 import { PassThrough } from 'node:stream';
-import { getJob, isSplashFlag, pruneJobs, regenerate, setLook, SHEET_FILES, SPLASH_FILES, startJob, STEP_LABELS, STEPS, type RegenResult } from '../server/unitart';
+import { getJob, isSplashFlag, partFor, pruneJobs, regenerate, setLook, setSprites, SHEET_FILES, SPLASH_FILES, startJob, STEP_LABELS, STEPS, type RegenResult } from '../server/unitart';
 import type { AiCallRecord } from '../src/ai/types';
 import type { ArtSpec } from '../src/unitart/build';
 import { e0429Input, json, RAW } from './unitart/helpers';
@@ -244,6 +244,22 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     expect(r.art.drawnCm).toBe(input.heightCm);
     expect(JSON.parse(readFileSync(join(run, 'run.json'), 'utf8'))).toMatchObject({ part: 'sprites', ok: true, kept: SET });
     await expect(regenerate(input, { key: KEY, dir, fetch: f, part: 'sprites', set: 'img/units/catkin-man/no-such-key' })).rejects.toThrow(/^No spec or pictures for the shared art/);
+  }, 180_000);
+
+  it('point 927: look and splash on the shared set art: the splash only, the set\'s sprites and effects copied in at its drawn height', async () => {
+    const SET = 'img/units/easterner-woman/alchemy', units = resolve(__dirname, '../public/img/units/easterner-woman');
+    const { f, asked } = stubFetch(answer(), ...images());
+    const steps: string[] = [];
+    const r = await regenerate(input, { key: KEY, dir, fetch: f, seed: 46, part: 'look', set: SET, onStep: (_n, _of, l) => steps.push(l), ...cut });
+    expect(r.part).toBe('look');
+    expect(steps).toEqual(STEP_LABELS.look);
+    expect(asked.map(a => a.url.split('/').pop())).toEqual(['completions', 'generations']);
+    const run = join(dir, r.run.split('/').pop()!);
+    for (const n of ['idle', 'idle-b', 'walk', 'attack', 'hurt']) expect(readFileSync(join(run, `u-${n}.webp`)).equals(readFileSync(join(units, `alchemy-${n}.webp`)))).toBe(true);
+    expect(readFileSync(join(run, 'u-splash.webp')).equals(readFileSync(join(units, 'alchemy-splash.webp')))).toBe(false);
+    expect(readdirSync(run).filter(x => x.endsWith('.webp'))).toHaveLength(19);
+    expect(r.art.drawnCm).toBe(setSprites(SET)!.cm);
+    expect(partFor('look', undefined, 'img/units/catkin-man/no-such-key')).toBe('full');
   }, 180_000);
 
   it('poses and sprites without a kept look is refused before any call; a failed image call is logged as a fallback', async () => {

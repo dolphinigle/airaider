@@ -97,7 +97,7 @@ function artLines(s: GameState, m: Merc): string[] {
   if (m.artNew) out.push(`  New art waiting: ${m.artNew.art.base}${m.artNew.art.checks.flags.length ? ` (checks: ${m.artNew.art.checks.flags.join('; ')})` : ''}. Keep it with \`art ${ref} new\`, or \`art ${ref} old\``);
   const redraw = a && m.look?.spec
     ? ` · Redraw: \`regen ${ref} look\` (look and splash, about 1 minute, about $0.02) or \`regen ${ref} sprites\` (poses and sprites, about 2 minutes, about $0.04)`
-    : ` · Redraw: \`regen ${ref} look\` (look, splash and sprites the first time, about 2 minutes, about $0.06)${artKey(m) ? ` or \`regen ${ref} sprites\` (poses and sprites on the shared look, about 2 minutes, about $0.04)` : ''}`; // point 923
+    : ` · Redraw: \`regen ${ref} look\` ${artKey(m) ? '(look and splash, the shared sprites stay, about 1 minute, about $0.02)' : '(look, splash and sprites, about 2 minutes, about $0.06)'}${artKey(m) ? ` or \`regen ${ref} sprites\` (poses and sprites on the shared look, about 2 minutes, about $0.04)` : ''}`; // points 923, 927
   out.push(`  Change: \`edit ${ref} name|height|archetype|lore <text>\` (no AI)${m.thrall || m.captive ? '' : redraw}`);
   return out;
 }

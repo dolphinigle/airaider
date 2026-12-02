@@ -66,7 +66,7 @@ check(h1 === want && Math.abs(k1 / k0 - h1 / merc.heightCm) < 1e-6, `the height 
 check(await page.locator('[data-testid="redraw-look"]').isEnabled(), 'Redraw look and splash is on (the stubbed ping says art: true)');
 check(await page.locator('[data-testid="redraw-sprites"]').isEnabled(), 'Redraw poses and sprites is on for the shared art too (point 923)');
 const note = await page.locator('.mc-job .note').first().innerText();
-check(note.includes('Look and splash draws the sprites too the first time') && note.includes('Poses and sprites: about 2 minutes'), `the note gives both parts: "${note}"`);
+check(note.includes('Look and splash: about 1 minute') && note.includes('Poses and sprites: about 2 minutes'), `the note gives both parts: "${note}"`);
 await page.screenshot({ path: join(OUT, 'buttons.png'), fullPage: true });
 await click('[data-testid="redraw-look"]');
 const prog = await page.waitForSelector('[data-testid="redraw-progress"]:has-text("Step 3 of 11")', { timeout: 5000 }).then(e => e.innerText(), () => '');

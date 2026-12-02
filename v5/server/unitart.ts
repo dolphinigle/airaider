@@ -68,9 +68,9 @@ export interface RegenOpts {
   seed?: number;                                 // the suggestion deal's seed (default: a fresh random one)
   cutFlags?: string[];                           // extra cut.py flags (tests: --no-fx, --no-ai)
   env?: NodeJS.ProcessEnv;                       // cut.py's environment (tests: UNITART_READ)
-  part?: RegenPart;                              // default 'full'; 'look' with no current art set runs 'full'
+  part?: RegenPart;                              // default 'full'; 'look' with neither current art nor a v3 set runs 'full'
   current?: { art: ArtSet; look?: UnitLook };    // the merc's kept art and look (the parts keep one half of it)
-  set?: string;                                  // point 923: with no current art, the shared set the merc shows (SET_BASE), for 'sprites'
+  set?: string;                                  // with no current art, the shared set the merc shows (SET_BASE): 'sprites' poses its look (point 923), 'look' keeps its sprites (point 927)
   log?: (r: AiCallRecord) => void;               // the AI log (the proxy and the CLI: logToFile)
 }
 interface Call { step: string; model: string; tokensIn: number; tokensOut: number; usd: number; seconds: number }
@@ -119,10 +119,22 @@ export function regenerate(input: ArtInput, o: RegenOpts): Promise<RegenResult> 
   return queue(() => regenerateNow(input, o));
 }
 
-/** The part that runs: 'look' on a merc with no art of its own draws everything; 'sprites' needs a kept look and art. */
-export function partFor(want: RegenPart | undefined, current: RegenOpts['current']): RegenPart {
+/** The part that runs: 'look' keeps the kept art's sprites, or the shared set's (point 927, the designer: "its fine for spalsh only and
+ *  reuse the stock sprite"); with neither it draws everything. 'sprites' needs a kept look and art, or the set. */
+export function partFor(want: RegenPart | undefined, current: RegenOpts['current'], set?: string): RegenPart {
   if (want === 'sprites') return 'sprites';
-  return want === 'look' && current?.art ? 'look' : 'full';
+  return want === 'look' && (current?.art || (set && setSprites(set))) ? 'look' : 'full';
+}
+/** Point 927: a shared set's sprite files and drawn height, when it is the v3 set (the redraw's canvas and scale) with every frame; else null. */
+const V3_CM = (): Record<string, { cm: number }> => (JSON.parse(readFileSync(resolve(HERE, '../src/web/unit-art.json'), 'utf8')) as { v3?: Record<string, { cm: number }> }).v3 ?? {};
+export function setSprites(base: string): { prefix: string; cm: number } | null {
+  const m = SET_BASE.exec(base), key = m ? `${m[1]}/${m[2]}` : '', cm = key ? V3_CM()[key]?.cm : undefined, prefix = join(UNITS, key);
+  return m && cm && FRAMES.every(n => existsSync(`${prefix}-${n}.webp`)) ? { prefix, cm } : null;
+}
+/** Point 927: the set's frames and effects into the run folder as a kept redraw's sprites. */
+function copySetSprites(prefix: string, run: string): void {
+  for (const n of FRAMES) copyFileSync(`${prefix}-${n}.webp`, join(run, `u-${n}.webp`));
+  if (existsSync(`${prefix}.fx.json`)) copyFileSync(`${prefix}.fx.json`, join(run, 'u.fx.json'));
 }
 
 /** The current set's run folder (its base is img/gen/<run>/u), checked before any paid call to hold `need`. */
@@ -165,10 +177,10 @@ function setSplash(base: string, run: string): void {
 }
 
 async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult> {
-  const f = o.fetch ?? fetch, t0 = Date.now(), dir = o.dir ?? artDir(), part = partFor(o.part, o.current);
-  // point 923: a merc on the shared set art poses the set's look (its spec and pictures), when the GUI names the set
-  const fromSet = part === 'sprites' && !o.current?.art && o.set ? o.set : '';
-  const cur: { art?: ArtSet; look?: UnitLook } | undefined = fromSet ? { look: setLook(fromSet) } : o.current, curSpec = cur?.look?.spec as unknown as ArtSpec | undefined;
+  const f = o.fetch ?? fetch, t0 = Date.now(), dir = o.dir ?? artDir(), part = partFor(o.part, o.current, o.set);
+  // point 923: a merc on the shared set art poses the set's look (its spec and pictures), when the GUI names the set; point 927: or keeps its sprites
+  const fromSet = part !== 'full' && !o.current?.art && o.set ? o.set : '', setSp = part === 'look' && fromSet ? setSprites(fromSet) : null;
+  const cur: { art?: ArtSet; look?: UnitLook } | undefined = fromSet && part === 'sprites' ? { look: setLook(fromSet) } : o.current, curSpec = cur?.look?.spec as unknown as ArtSpec | undefined;
   if (part === 'sprites' && (!(cur?.art || fromSet) || !cur?.look || !curSpec?.poses)) throw new Error('Redraw the look and splash first: there is no drawn look to pose');
   const from = part === 'full' || fromSet ? '' : currentRun(dir, cur!.art!, part === 'look' ? 'u-idle.webp' : 'splash.png');
   try { mkdirSync(dir, { recursive: true }); } catch { /* a link to a folder that is there */ }
@@ -282,7 +294,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
 
     const report = await runCut(run, input, o, step, part === 'full' ? 'all' : part === 'look' ? 'splash' : 'sheet');
     logReads(report);
-    if (part === 'look') { step('Keeping the sprites'); copyRun(from, run, SHEET_FILES); }
+    if (part === 'look') { step('Keeping the sprites'); if (setSp) copySetSprites(setSp.prefix, run); else copyRun(from, run, SHEET_FILES); }
 
     step('Saving');
     const usd = +calls.reduce((s, c) => s + c.usd, 0).toFixed(5);
@@ -291,7 +303,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
     const kept = part === 'full' ? [] : (cur?.art?.checks?.flags ?? []).filter(x => (part === 'look' ? !isSplashFlag(x) : isSplashFlag(x)));
     const flags = [...mine, ...kept];
     const art: ArtSet = {
-      base: `img/gen/${name}/u`, drawnCm: part === 'look' ? cur!.art!.drawnCm : input.heightCm, week: 0,
+      base: `img/gen/${name}/u`, drawnCm: part === 'look' ? setSp?.cm ?? cur!.art!.drawnCm : input.heightCm, week: 0,
       checks: { ok: !flags.length, flags }, costUsd: usd,
     };
     runLog({ ok: true, art, readSource: report.read?.source, haikuListUsd: report.cost?.haiku_list_usd ?? 0, ...(from || fromSet ? { kept: from || fromSet } : {}) });

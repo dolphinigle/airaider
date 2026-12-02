@@ -74,13 +74,13 @@ describe('D-1215: cli regen and art new|old', () => {
     const m = s.roster.mercs[0]!, calls: unknown[] = [];
     const before = card({ ...s, screen: { name: 'merc', id: m.id, from: 'roster' } });
     expect(before).toMatch(/ {2}Art: shared set \S+/);
-    expect(before).toContain('Redraw: `regen m1 look` (look, splash and sprites the first time, about 2 minutes, about $0.06) or `regen m1 sprites` (poses and sprites on the shared look, about 2 minutes, about $0.04)');
+    expect(before).toContain('Redraw: `regen m1 look` (look and splash, the shared sprites stay, about 1 minute, about $0.02) or `regen m1 sprites` (poses and sprites on the shared look, about 2 minutes, about $0.04)');
     const opts: RegenOpts[] = [];
     const o = await runAsync(out => regenCmd(s, ['m1', 'look'], out, stub(calls, opts))); s = o.r;
     expect(calls).toHaveLength(1);
     expect(opts[0]).toMatchObject({ part: 'look' });
     expect(opts[0]!.current).toBeUndefined();
-    expect(o.text).toContain(`Redrawing ${m.name}: a new look, splash and sprites (the first redraw draws them all): about 2 minutes, about $0.06`);
+    expect(o.text).toContain(`Redrawing ${m.name}'s look and splash (the sprites stay): about 1 minute, about $0.02`);
     expect(o.text).toContain('[1/11] Choosing ideas');
     expect(o.text).toContain('[3/11] Drawing splash and faces');
     expect(o.text).toContain('[11/11] Saving');
