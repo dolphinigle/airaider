@@ -3,7 +3,7 @@
 import { describe, expect, it } from 'vitest';
 import { P, newGame } from '../src/engine';
 import type { GameState, Quest } from '../src/engine/types';
-import { ENEMY_TYPES, LOCATION_TYPES, LOCATIONS, locationFoe } from '../src/engine/data';
+import { ENEMY_TYPES, LOCATION_TYPES, LOCATIONS, STAND_IN, locationFoe } from '../src/engine/data';
 import { prizeKind } from '../src/engine/data/checks';
 import { bossShare, makeBoard, questLocation } from '../src/engine/quest/board';
 import { advanceRun, startRun } from '../src/engine/quest/run';
@@ -60,12 +60,27 @@ describe('D-1114: the place and the rooms', () => {
       }
     }
   });
-  it('the data: 230 LOCATIONs, each holding every prize and hazard; each of the 36 enemy types (Slavers dealt since D-1218) is fought at some, its own or its stand-in\'s', () => {
-    expect(LOCATIONS.length).toBe(230);
+  it('preserves the 230 existing LOCATIONs and deals each of the 36 enemies to a site holding every prize and hazard', () => {
+    const newFounders = new Set(Object.keys(STAND_IN).filter(enemy => enemy !== 'Slavers' && enemy !== 'Spirits'));
+    expect(LOCATIONS.filter(l => !newFounders.has(l.enemy))).toHaveLength(230);
     expect(ENEMY_TYPES.length).toBe(36);
     for (const t of ENEMY_TYPES) expect(LOCATIONS.some(l => l.enemies.includes(locationFoe(t.name))), t.name).toBe(true);
     expect(locationFoe('Slavers')).toBe('Slavers');
     for (const l of LOCATIONS) for (const k of ['gold', 'lootbox', 'recruit', 'captive', 'relic', 'goods', 'item', 'healing', 'injure', 'strengthen', 'weaken', 'gate', 'wound']) expect(l.curios.some(c => c.holds.includes(k as never))).toBe(true);
+  });
+  it('deals a new founder to its stand-in until its own sites and leans cover every terrain', () => {
+    const terrains = Object.keys(LOCATION_TYPES);
+    for (const [enemy, fallback] of Object.entries(STAND_IN)) {
+      if (enemy === 'Slavers' || enemy === 'Spirits') continue;
+      const founded = LOCATIONS.filter(l => l.enemy === enemy);
+      expect(locationFoe(enemy), enemy).toBe(founded.length ? enemy : fallback);
+      if (founded.length) expect(founded.map(l => l.type).sort(), enemy).toEqual([...terrains].sort());
+      for (const terrain of terrains) {
+        const lean = LOCATION_TYPES[terrain]!.lean[enemy];
+        if (founded.length) expect(lean, `${terrain}: ${enemy}`).toBeGreaterThan(0);
+        else expect(lean, `${terrain}: ${enemy}`).toBeUndefined();
+      }
+    }
   });
 });
 

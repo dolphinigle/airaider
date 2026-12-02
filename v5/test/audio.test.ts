@@ -28,7 +28,7 @@ describe('the sound table', () => {
   it('finds each LOCATION bed and each weather loop as ambience.json names them', () => {
     for (const [dir, l] of Object.entries(amb.locations)) expect(fileOf(ambOf(dir))).toBe(l.file);
     for (const [kind, w] of Object.entries(amb.weather)) expect(fileOf(wxOf(kind)!)).toBe(w.file);
-    for (const l of LOCATIONS) expect(fileOf(ambOf(l.dir))).toBe(amb.locations[l.dir]!.file);
+    for (const l of LOCATIONS) expect(fileOf(ambOf(l.dir))).toBe(amb.locations[l.ambienceDir ?? l.dir]!.file);
     expect(wxOf('clear')).toBeUndefined();
     expect(fileOf('wx:clear')).toBeNull();
     expect(fileOf('nothing')).toBeNull();

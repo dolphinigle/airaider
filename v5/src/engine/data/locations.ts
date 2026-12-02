@@ -22,7 +22,7 @@ export interface Curio { name: string; slug: string; type: string; holds: HoldKi
 /** A LOCATION: `enemy` the enemy type it was designed and painted for, `enemies` every enemy type that can be fought there (that one first,
  *  then E-0404's, D-1103 point 339), `dir` its image folder (`<type slug>/<enemy slug>`, its id); `biome` its world-map biome and `mapLook`
  *  its plain look on the map (D-1103 point 459, E-0408; the world map reads them, D-1125). */
-export interface Location { type: string; enemy: string; enemies: string[]; name: string; dir: string; biome: string; mapLook: string; rooms: Room[]; curios: Curio[] }
+export interface Location { type: string; enemy: string; enemies: string[]; name: string; dir: string; biome: string; mapLook: string; ambienceDir?: string; rooms: Room[]; curios: Curio[] }
 /** A location type: the weather kinds it allows (clear among them, point 248) and each enemy type's leaning to it (1-3). */
 export interface LocationType { weather: string[]; lean: Record<string, number> }
 

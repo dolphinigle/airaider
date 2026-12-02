@@ -142,60 +142,132 @@
     "cm": 166,
     "drawnCm": 166
   },
+  "catfolk-bazaar--alchemist--boss": {
+    "type": "Catfolk Bazaar",
+    "cm": 232,
+    "drawnCm": 232,
+    "splash": true
+  },
   "catfolk-bazaar--animal-master": {
     "type": "Catfolk Bazaar",
     "cm": 170,
     "drawnCm": 170
+  },
+  "catfolk-bazaar--animal-master--boss": {
+    "type": "Catfolk Bazaar",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
   },
   "catfolk-bazaar--area-damage-wizard": {
     "type": "Catfolk Bazaar",
     "cm": 188,
     "drawnCm": 188
   },
+  "catfolk-bazaar--area-damage-wizard--boss": {
+    "type": "Catfolk Bazaar",
+    "cm": 245,
+    "drawnCm": 245,
+    "splash": true
+  },
   "catfolk-bazaar--balanced-fighter": {
     "type": "Catfolk Bazaar",
     "cm": 188,
     "drawnCm": 188
+  },
+  "catfolk-bazaar--balanced-fighter--boss": {
+    "type": "Catfolk Bazaar",
+    "cm": 220,
+    "drawnCm": 220,
+    "splash": true
   },
   "catfolk-bazaar--frontline-mage": {
     "type": "Catfolk Bazaar",
     "cm": 188,
     "drawnCm": 188
   },
+  "catfolk-bazaar--frontline-mage--boss": {
+    "type": "Catfolk Bazaar",
+    "cm": 235,
+    "drawnCm": 235,
+    "splash": true
+  },
   "catfolk-bazaar--guardian": {
     "type": "Catfolk Bazaar",
     "cm": 194,
     "drawnCm": 194
+  },
+  "catfolk-bazaar--guardian--boss": {
+    "type": "Catfolk Bazaar",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
   },
   "catfolk-bazaar--heavyweight": {
     "type": "Catfolk Bazaar",
     "cm": 190,
     "drawnCm": 190
   },
+  "catfolk-bazaar--heavyweight--boss": {
+    "type": "Catfolk Bazaar",
+    "cm": 250,
+    "drawnCm": 250,
+    "splash": true
+  },
   "catfolk-bazaar--hexer": {
     "type": "Catfolk Bazaar",
     "cm": 170,
     "drawnCm": 170
+  },
+  "catfolk-bazaar--hexer--boss": {
+    "type": "Catfolk Bazaar",
+    "cm": 215,
+    "drawnCm": 215,
+    "splash": true
   },
   "catfolk-bazaar--paladin": {
     "type": "Catfolk Bazaar",
     "cm": 190,
     "drawnCm": 190
   },
+  "catfolk-bazaar--paladin--boss": {
+    "type": "Catfolk Bazaar",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
+  },
   "catfolk-bazaar--rogue": {
     "type": "Catfolk Bazaar",
     "cm": 182,
     "drawnCm": 182
+  },
+  "catfolk-bazaar--rogue--boss": {
+    "type": "Catfolk Bazaar",
+    "cm": 210,
+    "drawnCm": 210,
+    "splash": true
   },
   "catfolk-bazaar--shooter": {
     "type": "Catfolk Bazaar",
     "cm": 186,
     "drawnCm": 186
   },
+  "catfolk-bazaar--shooter--boss": {
+    "type": "Catfolk Bazaar",
+    "cm": 220,
+    "drawnCm": 220,
+    "splash": true
+  },
   "catfolk-bazaar--single-target-wizard": {
     "type": "Catfolk Bazaar",
     "cm": 180,
     "drawnCm": 180
+  },
+  "catfolk-bazaar--single-target-wizard--boss": {
+    "type": "Catfolk Bazaar",
+    "cm": 210,
+    "drawnCm": 210,
+    "splash": true
   },
   "catfolk-bazaar--sniper": {
     "type": "Catfolk Bazaar",
@@ -207,15 +279,33 @@
     "cm": 168,
     "drawnCm": 168
   },
+  "catfolk-bazaar--support-mage--boss": {
+    "type": "Catfolk Bazaar",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
+  },
   "catfolk-bazaar--thrower": {
     "type": "Catfolk Bazaar",
     "cm": 168,
     "drawnCm": 168
   },
+  "catfolk-bazaar--thrower--boss": {
+    "type": "Catfolk Bazaar",
+    "cm": 235,
+    "drawnCm": 235,
+    "splash": true
+  },
   "catfolk-bazaar--witch": {
     "type": "Catfolk Bazaar",
     "cm": 166,
     "drawnCm": 166
+  },
+  "catfolk-bazaar--witch--boss": {
+    "type": "Catfolk Bazaar",
+    "cm": 220,
+    "drawnCm": 220,
+    "splash": true
   },
   "celestials--alchemist": {
     "type": "Celestials",
@@ -708,6 +798,12 @@
     "cm": 194,
     "drawnCm": 194
   },
+  "devils--balanced-fighter--boss": {
+    "type": "Devils",
+    "cm": 232,
+    "drawnCm": 232,
+    "splash": true
+  },
   "devils--frontline-mage": {
     "type": "Devils",
     "cm": 192,
@@ -718,10 +814,22 @@
     "cm": 198,
     "drawnCm": 198
   },
+  "devils--guardian--boss": {
+    "type": "Devils",
+    "cm": 245,
+    "drawnCm": 245,
+    "splash": true
+  },
   "devils--heavyweight": {
     "type": "Devils",
     "cm": 212,
     "drawnCm": 212
+  },
+  "devils--heavyweight--boss": {
+    "type": "Devils",
+    "cm": 265,
+    "drawnCm": 265,
+    "splash": true
   },
   "devils--hexer": {
     "type": "Devils",
@@ -738,6 +846,12 @@
     "cm": 186,
     "drawnCm": 186
   },
+  "devils--rogue--boss": {
+    "type": "Devils",
+    "cm": 228,
+    "drawnCm": 228,
+    "splash": true
+  },
   "devils--shooter": {
     "type": "Devils",
     "cm": 95,
@@ -752,6 +866,12 @@
     "type": "Devils",
     "cm": 182,
     "drawnCm": 182
+  },
+  "devils--sniper--boss": {
+    "type": "Devils",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
   },
   "devils--support-mage": {
     "type": "Devils",
@@ -773,15 +893,33 @@
     "cm": 194,
     "drawnCm": 194
   },
+  "dragon-throne--alchemist--boss": {
+    "type": "Dragon Throne",
+    "cm": 226,
+    "drawnCm": 226,
+    "splash": true
+  },
   "dragon-throne--animal-master": {
     "type": "Dragon Throne",
     "cm": 194,
     "drawnCm": 194
   },
+  "dragon-throne--animal-master--boss": {
+    "type": "Dragon Throne",
+    "cm": 226,
+    "drawnCm": 226,
+    "splash": true
+  },
   "dragon-throne--area-damage-wizard": {
     "type": "Dragon Throne",
     "cm": 178,
     "drawnCm": 178
+  },
+  "dragon-throne--area-damage-wizard--boss": {
+    "type": "Dragon Throne",
+    "cm": 250,
+    "drawnCm": 250,
+    "splash": true
   },
   "dragon-throne--balanced-fighter": {
     "type": "Dragon Throne",
@@ -798,6 +936,12 @@
     "type": "Dragon Throne",
     "cm": 198,
     "drawnCm": 198
+  },
+  "dragon-throne--frontline-mage--boss": {
+    "type": "Dragon Throne",
+    "cm": 252,
+    "drawnCm": 252,
+    "splash": true
   },
   "dragon-throne--guardian": {
     "type": "Dragon Throne",
@@ -826,10 +970,22 @@
     "cm": 174,
     "drawnCm": 174
   },
+  "dragon-throne--hexer--boss": {
+    "type": "Dragon Throne",
+    "cm": 232,
+    "drawnCm": 232,
+    "splash": true
+  },
   "dragon-throne--paladin": {
     "type": "Dragon Throne",
     "cm": 180,
     "drawnCm": 180
+  },
+  "dragon-throne--paladin--boss": {
+    "type": "Dragon Throne",
+    "cm": 250,
+    "drawnCm": 250,
+    "splash": true
   },
   "dragon-throne--rogue": {
     "type": "Dragon Throne",
@@ -847,30 +1003,66 @@
     "cm": 192,
     "drawnCm": 192
   },
+  "dragon-throne--shooter--boss": {
+    "type": "Dragon Throne",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
+  },
   "dragon-throne--single-target-wizard": {
     "type": "Dragon Throne",
     "cm": 192,
     "drawnCm": 192
+  },
+  "dragon-throne--single-target-wizard--boss": {
+    "type": "Dragon Throne",
+    "cm": 224,
+    "drawnCm": 224,
+    "splash": true
   },
   "dragon-throne--sniper": {
     "type": "Dragon Throne",
     "cm": 176,
     "drawnCm": 176
   },
+  "dragon-throne--sniper--boss": {
+    "type": "Dragon Throne",
+    "cm": 228,
+    "drawnCm": 228,
+    "splash": true
+  },
   "dragon-throne--support-mage": {
     "type": "Dragon Throne",
     "cm": 174,
     "drawnCm": 174
+  },
+  "dragon-throne--support-mage--boss": {
+    "type": "Dragon Throne",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
   },
   "dragon-throne--thrower": {
     "type": "Dragon Throne",
     "cm": 178,
     "drawnCm": 178
   },
+  "dragon-throne--thrower--boss": {
+    "type": "Dragon Throne",
+    "cm": 248,
+    "drawnCm": 248,
+    "splash": true
+  },
   "dragon-throne--witch": {
     "type": "Dragon Throne",
     "cm": 172,
     "drawnCm": 172
+  },
+  "dragon-throne--witch--boss": {
+    "type": "Dragon Throne",
+    "cm": 222,
+    "drawnCm": 222,
+    "splash": true
   },
   "dragons--alchemist": {
     "type": "Dragons",
@@ -2888,6 +3080,12 @@
     "type": "Western Kingdom",
     "cm": 172,
     "drawnCm": 172
+  },
+  "western-kingdom--animal-master--boss": {
+    "type": "Western Kingdom",
+    "cm": 226,
+    "drawnCm": 226,
+    "splash": true
   },
   "western-kingdom--area-damage-wizard": {
     "type": "Western Kingdom",

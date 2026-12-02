@@ -1,6 +1,8 @@
 // The stage's sound hook (D-1115): the stage plays nothing itself; it emits named events whose names are E-0405's sounds.json events (loops: ambience.json, `amb:<dir>` and `wx:<kind>`)
 // (files in /home/irvan/airaider-assets/sound/picked/), and whoever owns the audio maps them to takes. Loops come as a start and a stop.
 
+import { locationAt } from '../../engine/data/locations';
+
 export type SoundName =
   | 'hit-flesh' | 'hit-metal' | 'hit-wood' | 'hit-stone' | 'hit-jelly' | 'hit-bone' | 'hit-small' | 'hit-medium' | 'hit-big' | 'crit' | 'miss'
   | 'swing-light' | 'swing-heavy' | 'shot-bow' | 'throw' | 'bomb'
@@ -17,8 +19,8 @@ export type SoundName =
 export interface SoundCue { name: SoundName; kind: 'once' | 'loop-start' | 'loop-stop'; volume?: number; muffled?: boolean }
 export type SoundHook = (cue: SoundCue) => void;
 
-/** The place's ambience loop: ambience.json `locations[<LOCATION dir>]` (one steady bed per LOCATION, point 302). */
-export const ambOf = (dir: string): SoundName => `amb:${dir}`;
+/** The place's steady ambience bed. A painted addition uses its former stand-in's bed in the same terrain. */
+export const ambOf = (dir: string): SoundName => `amb:${locationAt(dir)?.ambienceDir ?? dir}`;
 /** The weather layer's loop: ambience.json `weather[<kind>]` (one take per kind, point 301); clear has none. A storm's thunder is the one-shot 'thunder'. */
 export const wxOf = (weather: string): SoundName | undefined => (weather && weather !== 'clear' ? `wx:${weather}` : undefined);
 /** A footstep by the ground under the room: snow when it snows outside, mud in the rain or by water, wood in a settlement's rooms, stone under a roof and in the stony places, else dirt. */

@@ -39,7 +39,8 @@ describe('D-1125: the ported map', () => {
     }
     // every land cell is owned, no water cell is
     expect(MAP_BIO.every((_, c) => (isWater(c) ? MAP_OWNER[c] === null : MAP_OWNER[c] !== null))).toBe(true);
-    expect([MAP_W, MAP_H, MAP_BIO.filter((_, c) => !isWater(c)).length, new Set(MAP_OWNER.filter(Boolean)).size]).toEqual([30, 20, 370, 239]);
+    expect([MAP_W, MAP_H, MAP_BIO.filter((_, c) => !isWater(c)).length, new Set(MAP_OWNER.filter(Boolean)).size])
+      .toEqual([30, 20, 370, LOCATIONS.length + FACTION_HOMES.length]);
   });
 
   it('the nine homes link to the factions, one each, at their compass spot, and are never board LOCATIONs', () => {

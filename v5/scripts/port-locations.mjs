@@ -48,10 +48,14 @@ function paintedDesign(row) {
 }
 
 const activeDrafts = new Map();
+const terrainTypes = Object.keys(input);
 for (const rows of pending.values()) {
-  if (rows.length !== Object.keys(input).length || new Set(rows.map(row => row.type)).size !== rows.length) continue;
+  if (rows.length !== terrainTypes.length || !terrainTypes.every(type => rows.some(row => row.type === type))) continue;
   const designs = rows.map(paintedDesign);
-  if (designs.every(Boolean)) rows.forEach((row, i) => activeDrafts.set(row.id, designs[i]));
+  if (designs.every(Boolean)) rows.forEach((row, i) => {
+    const ambienceDir = `${slug(row.type)}/${slug(row.fallback)}`;
+    activeDrafts.set(row.id, { ...designs[i], ambienceDir });
+  });
 }
 const activeFounders = new Set([...activeDrafts.values()].map(d => d.enemy));
 // D-1103 points 339, 341: the other enemy types each LOCATION allows, as Sonnet proposed them and then narrowed to 1-4
@@ -97,7 +101,10 @@ for (const [type, legacy] of Object.entries(input)) {
     const lf = join(LOOKS_DIR, `${dir.replace('/', '__')}.json`);
     if (!addition && !existsSync(lf)) problems.push(`${dir}: no E-0408 map look`);
     const map = addition ? { biome: addition.biome, look: addition.mapLook } : existsSync(lf) ? JSON.parse(readFileSync(lf, 'utf8')) : {};
-    locations.push({ type, enemy: c.enemy, enemies: [c.enemy, ...others], name: d.location ?? c.location, dir, biome: map.biome, mapLook: map.look, rooms, curios });
+    locations.push({
+      type, enemy: c.enemy, enemies: [c.enemy, ...others], name: d.location ?? c.location, dir,
+      biome: map.biome, mapLook: map.look, ...(addition && { ambienceDir: addition.ambienceDir }), rooms, curios,
+    });
   }
 }
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }

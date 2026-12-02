@@ -1,5 +1,6 @@
 // Retable the LOCATION image definitions and render the existing room/curio prompts for Codex.
 import assert from 'node:assert/strict';
+import { randomUUID } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -102,7 +103,7 @@ if (preview) {
   writeFileSync(path.join(run, 'concept-preview.html'), page);
 } else {
   writeFileSync(path.join(design, 'location-image-plan.artifact.html'), page);
-  const pending = path.join(run, `jobs-${process.pid}.json`);
+  const pending = path.join(run, `jobs-${randomUUID()}.json`);
   writeFileSync(pending, JSON.stringify(tasks) + '\n');
   renameSync(pending, path.join(run, 'jobs.json'));
 }

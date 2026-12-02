@@ -3,8 +3,9 @@ import { forPick } from './board';
 import { describe, expect, it } from 'vitest';
 import { P, choices, chronicleView, memoriesOf, memoryRows, memoryText, newGame, remember, sharedMemories, step } from '../src/engine';
 import { chronicleStep } from '../src/engine/chronicle';
+import { locationAt } from '../src/engine/data/locations';
 import { sellThing } from '../src/engine/roster';
-import type { Choice, GameEvent, GameState } from '../src/engine/types';
+import type { Choice, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
 import { renderScreen, textChoices } from '../src/cli/screen';
 
@@ -18,10 +19,11 @@ const go = (s: GameState, f: (c: Choice) => boolean): GameState => {
 };
 /** Seed 7, three weeks, each the first easy quest with the squad filled (the real engine and its fights); `atReward`: stop on the
  *  third week's Reward screen (its run still held). */
-function threeWeeks(atReward = false): GameState {
+function threeWeeks(atReward = false, planned?: Quest[]): GameState {
   let s = newGame({ seed: 7 });
   for (let w = 0; w < 3; w++) {
     const q = s.quest.board.find(x => x.difficulty === 'easy')!;
+    planned?.push(q);
     s = go(s, c => c.cmd.t === 'selectQuest' && c.cmd.quest === q.id);
     for (const t of ['fillSquad', 'confirmPlan', 'endWeek', 'goAll', ...(atReward && w === 2 ? [] : ['continue', 'continue'])]) s = go(s, c => c.cmd.t === t);
   }
@@ -37,7 +39,9 @@ function after(s: GameState, change: (t: GameState) => GameEvent[]): GameState {
 
 describe('D-1121 the chronicle: entries written as things happen', () => {
   it('a seeded game: the founders join, each quest is one entry, the first win is a Mythic first naming the whole company', () => {
-    const s = threeWeeks();
+    const planned: Quest[] = [];
+    const s = threeWeeks(false, planned);
+    const weekTwo = planned[1]!;
     expect(texts(s)).toEqual([
       '1 joined 7: Garlak Flintshank joined the company: a 4½★ founder.',
       '1 joined 3: Awaz Matini joined the company: a 2½★ founder.', // D-1179: the RNG stream moved (no room wants): the second founder
@@ -50,7 +54,7 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
       "1 first 10: The company's first quest won: Garlak Flintshank at the farmstead.",
       '2 event 2: An Old Comrade: An old comrade from Orc Horde sends Bruzzog Coalripper word from home.',
       '2 moment 0: Garlak said something that stung Awaz around the fort.',
-      '2 quest_won 0: Garlak Flintshank won the quest "Secure the tar pits" at the tar pits, on easy.',
+      `2 quest_won 0: Garlak Flintshank won the quest "${weekTwo.title}" at ${weekTwo.place.location.replace(/^The /, 'the ')}, on easy.`,
       // D-1153 (D-1103 point 635): no random event before week 10, so week 3's scripted good event (Dry Logs) is gone
       '3 event 2: An Old Comrade: An old comrade from Orc Horde sends Garlak Flintshank word from home.',
       "3 moment 0: Awaz and Bruzzog got in each other's way around the fort.",
@@ -191,7 +195,8 @@ describe('D-1121 the writers read what changed and the events', () => {
     const s = threeWeeks(true), q = s.chronicle!.find(e => e.week === 2 && e.kind === 'quest_won')!;
     const cap = { ...clone(s.roster.mercs[2]!), id: 'm90', name: 'Bera Vos', captive: true, origin: { from: 'quest' as const, week: 2 } };
     const t = after(s, x => { x.roster.pens.push(cap); return [{ t: 'keep', unit: 'm90', text: '' }]; });
-    expect(texts(t).at(-1)).toBe('3 captured 3: Garlak Flintshank captured Bera Vos at the tar pits.');
+    const place = locationAt(q.place!)!.name.replace(/^The /, 'the ');
+    expect(texts(t).at(-1)).toBe(`3 captured 3: Garlak Flintshank captured Bera Vos at ${place}.`);
     expect(t.chronicle!.at(-1)!.place).toBe(q.place);
     const rec = { ...clone(s.roster.mercs[1]!), id: 'm91', name: 'Tomas Reed', origin: { from: 'inn' as const, week: 4 } };
     const u = after(s, x => { x.roster.mercs.push(rec); return [{ t: 'hire', unit: 'm91', text: '' }]; });
