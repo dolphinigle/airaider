@@ -171,6 +171,10 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   const jobsOn = v.layer === 'jobs', d = useTrayDrag();
   useEffect(() => (jobsOn ? openJobsView() : undefined), [jobsOn]);
   useEffect(() => { if (!jobsOn) return; const k = (e: KeyboardEvent): void => { if (e.key === 'Escape') clearPick(); }; window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, [jobsOn]);
+  // point 921, the designer: "if you drag a merc in base menu it should automatically switch to job layer": a unit picked up on the
+  // Rooms or Build layer (a drag, or a click's pick) switches the layer to Jobs, where its places light
+  const picked = d.mode?.kind === 'job' && !!d.hold;
+  useEffect(() => { if (picked && !jobsOn) set('layer', 'jobs'); }, [picked]); // eslint-disable-line react-hooks/exhaustive-deps
   const heldU = jobsOn && d.mode?.kind === 'job' && d.hold ? d.hold.unit : null;
   const fits = useMemo(() => (heldU ? fitsOf(s, d.plans, heldU) : []), [s, d.plans, heldU]);
   const jobFit = new Map(fits.map(f => [f.building, f])), bestB = fits[0] && fits[0].gain > 0 ? fits[0].building : null;

@@ -2,8 +2,8 @@
 // (`npx tsx test/gui/hold-save.ts <dir>` writes hold.json: a 5 x 4 hold, many buildings, workers placed). At 1920 x 1080 it measures
 // the board (cards grouped, every card inside the window, no sideways scroll, the zoom's cards across), picks a unit up from the tray
 // (cards light green, one gold, the rest dim; the best seat shows "+work" and the number "→ total"; the panel on the right shows the
-// unit and where it fits), places it from the panel and checks the save, opens a building's page, then the hold's Jobs layer: a card
-// on each room with a Job, a seat dragged onto another room's card moves the worker. Screenshots for a cheap vision read.
+// unit and where it fits), places it from the panel and checks the save, opens a building's page, then the hold's Jobs layer (a merc dragged on the Rooms layer switches
+// to it, point 921): a card on each room with a Job, a seat dragged onto another room's card moves the worker. Screenshots for a cheap vision read.
 //   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/jobs-board.mjs --dir <dir> [--out <dir>]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a check that failed.
 import { chromium } from 'playwright';
@@ -106,6 +106,14 @@ await page.keyboard.press('Escape'); await page.waitForTimeout(200);
 
 // ------------------------------------------------------------------ the hold's Jobs layer
 await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('[data-testid="hold"] .hroom');
+// point 921: a merc dragged from the company list on the Rooms layer switches the hold to the Jobs layer
+const lay0 = await page.locator('[data-testid="hold"]').getAttribute('data-layer');
+const tcb = await page.locator('[data-testid="tray-card"]').first().boundingBox();
+await page.mouse.move(tcb.x + tcb.width / 2, tcb.y + tcb.height / 2); await page.mouse.down();
+await page.mouse.move(tcb.x + tcb.width / 2 - 40, tcb.y + tcb.height / 2 + 20, { steps: 5 }); await page.waitForTimeout(400);
+const lay1 = await page.locator('[data-testid="hold"]').getAttribute('data-layer');
+await page.mouse.move(960, 8, { steps: 4 }); await page.mouse.up(); await page.waitForTimeout(300); // dropped nowhere: it snaps back
+check(lay0 === 'rooms' && lay1 === 'jobs', `a merc dragged on the Rooms layer switches to the Jobs layer (${lay0} -> ${lay1})`);
 await page.locator('[data-testid="hold-layer"] button[data-v="jobs"]').click(); await page.waitForTimeout(500);
 const hl = await page.evaluate(() => {
   const cards = [...document.querySelectorAll('[data-testid="hold"] .jc.hold')].map(e => { const r = e.getBoundingClientRect(), room = document.querySelector(`.hroom[data-building="${e.dataset.building}"]`)?.getBoundingClientRect(); return { b: e.dataset.building, in: !!room && r.left >= room.left - 1 && r.right <= room.right + 1 && r.top >= room.top - 1 && r.bottom <= room.bottom + 1 }; });
