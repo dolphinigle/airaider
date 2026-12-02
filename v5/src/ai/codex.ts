@@ -65,6 +65,14 @@ export async function callCodex(p: AiPrompt, provider: CodexProvider, model = PR
     child.stdout.on('data', c => {
       out += c;
       if (out.length > 5e6) { child.kill('SIGTERM'); finish(() => no(new Error('codex: answer too big'))); }
+      // codex-cli 0.166 (2026-12-02): the answer lands in ~5 s, then the process lingers ~50 s before it exits, past the timeout:
+      // take the reply at its turn.completed line and stop the process
+      else if (/"type":"turn\.completed".*\n/.test(out)) {
+        let reply: AiReply;
+        try { reply = parseCodexOutput(out); } catch { return; } // not parseable yet: wait for the exit
+        child.kill('SIGTERM');
+        finish(() => ok({ ...reply, model }));
+      }
     });
     child.stderr.on('data', c => { err = (err + c).slice(-2000); });
     child.stdin.on('error', () => undefined);
