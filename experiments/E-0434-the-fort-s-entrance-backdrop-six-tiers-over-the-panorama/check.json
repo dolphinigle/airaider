@@ -1,0 +1,28 @@
+{
+ "question": "Six panels T1-T6: the outer wall and main gate of a fort in a 2D side-view fantasy base-building game, at six upgrade tiers, shown in front of a distant landscape (the landscape is a separate picture behind it); the yellow T1-T6 labels are ours, not part of the art. JSON: {\"same_gate_layout\": 0-10, \"each_tier_looks_good\": [6 scores 0-10], \"neighbour_steps_distinct\": {\"1-2\": 0-10, \"2-3\": 0-10, \"3-4\": 0-10, \"4-5\": 0-10, \"5-6\": 0-10}, \"ground_to_bottom\": true/false, \"sits_well_over_the_landscape\": 0-10, \"any_leftover_sky_or_haze_behind_the_wall\": true/false, \"any_text_or_people\": true/false, \"final_game_quality\": 0-10, \"notes\": \"short\"}",
+ "answer": {
+  "same_gate_layout": 7,
+  "each_tier_looks_good": [
+   7,
+   7,
+   8,
+   8,
+   8,
+   8
+  ],
+  "neighbour_steps_distinct": {
+   "1-2": 7,
+   "2-3": 7,
+   "3-4": 6,
+   "4-5": 7,
+   "5-6": 7
+  },
+  "ground_to_bottom": true,
+  "sits_well_over_the_landscape": 6,
+  "any_leftover_sky_or_haze_behind_the_wall": true,
+  "any_text_or_people": false,
+  "final_game_quality": 7,
+  "notes": "Consistent centred gate across tiers; T1 and T2 use different wall types, and T3 and T4 share a similar stone-and-tower look. Ground runs to the bottom edge in every panel. A thin teal seam line and sky show through above or between the wall and the landscape, which may need masking. No text or people in the art."
+ },
+ "cost": 0.0011946
+}

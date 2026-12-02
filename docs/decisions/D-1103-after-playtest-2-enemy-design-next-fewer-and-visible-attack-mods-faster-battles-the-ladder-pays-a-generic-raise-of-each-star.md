@@ -2034,3 +2034,13 @@ Claude's proposal, for the designer: one pass over the 230 LOCATIONs gives each 
 889. **The homecoming plays at the fort's Entrance, with the panorama behind.** The designer, verbatim: "i think it should be a new building in your fort, e.g., the ENTRANCE to the fort. unsure if we want this to be a bulding or just background with tiers that matches war room tiers." and "but we want the panorama in the back". Claude's recommendation, which the build follows unless the designer picks a building: no building (no slot, cost or upgrade chore; prototype core only). The Entrance is a backdrop: a gate court drawn as a cut-out with a transparent sky, six tiers like a room's, its tier the War Room's (tier 1 with no War Room). It stands over the hold's own panorama, its biome and the current season, the same strips the hold view shows behind the fort.
 
 890. **Only mercs and thralls walk the hold.** The designer, verbatim: "btw for sprites shown around the base, only do sprites for mercs and thralls yea?" Confirmed as built: the hold's life (`web/hold/life.ts`) draws only the roster, the mercs and the thralls (a thrall is a roster member with `thrall: true`). Captives in the Captive Yard, envoys, visitors and foes are never drawn there, and a base raid's foes appear only in its fights (point 887).
+
+891. **The Entrance, two tries: the backdrop, and a decorative building right of the base.** The designer, verbatim: "for the entrance pls try two things: one is like the above, the other as a standalone, DECORATIVE building located to the RIGHT of the base., only viewable when you scroll there, and not shown in chibi mode.  so the base i imageine looks like:" with the sketch
+```
+[ ] [ ] [ ]
+[ ] [ ] [ ]
+[ ] [ ] [ ] [ENTRNACE BUILDING]
+[ ] [ ] [ ]
+[ ] [ ] [ ]
+```
+So E-0434 tries both. (A) is point 889's backdrop: the gate wall edge to edge over the panorama, at the War Room's tier. (B) is a standalone gatehouse cut-out standing right of the hold's grid on the ground row. It is decorative (no slot, job or cost), seen only when the view is scrolled there, and hidden in chibi mode; its tier is the War Room's too (Claude's).

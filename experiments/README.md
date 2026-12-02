@@ -312,4 +312,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0431](E-0431-new-enemy-types-drawn-on-the-merc-v76-setup-a-direct-demo/) | New enemy types drawn on the merc v76 setup: a direct demo | lab | done | "Yes: enemy sheets on the v76 setup as v76c (no painted effects, a curled corpse stand-in) drew 40/40 frames clear in round 3; the cutter follows drawn lines within 60 px" | 2026-12-02 |
 | [E-0432](E-0432-enemy-table-for-the-13-new-types-concepts-and-poses-normal-a/) | Enemy table for the 13 new types: concepts and poses, normal and boss | lab | done | Yes. 416 rows and 416 poses for the 13 new types (32 each), both checks passing over all 35 types; members, palettes and cast colours are Claude's draft for the designer. | 2026-12-02 |
 | [E-0433](E-0433-enemy-sheets-for-the-13-new-types-208-normal-rows-on-batch-v76c/) | Enemy sheets for the 13 new types: 208 normal rows on Batch (v76c) | lab | running |  | 2026-12-02 |
+| [E-0434](E-0434-the-fort-s-entrance-backdrop-six-tiers-over-the-panorama/) | The fort's Entrance: a six-tier backdrop over the panorama | lab | running |  | 2026-12-02 |
 <!-- index:end -->
