@@ -4,6 +4,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { choices, newGame, step } from '../src/engine';
 import type { ArtSet, Choice, Merc, UnitLook } from '../src/engine/types';
+import { artKey } from '../src/engine/roster';
 import { artBase, frameClass, isV3, mercFace, mercImg, mercPlay, sheetCm, shownCm } from '../src/web/look';
 import { mercSheetOf } from '../src/web/stage/assets';
 import { Actor, CANVAS_PPC, type Sheet } from '../src/web/stage/actor';
@@ -117,13 +118,16 @@ describe('D-1215: the redraw client', () => {
     expect(sent).toEqual([]);
     expect(toasts()[0]).toMatch(/another game is open now/);
   });
-  it('D-1103 point 915: poses and sprites need the merc\'s own look; both parts send the kept art and look', async () => {
+  it('D-1103 point 915: poses and sprites on the merc\'s own look, or the shared set it shows (point 923); both parts send the kept art and look', async () => {
     const bodies: Record<string, unknown>[] = [], m = newGame({ seed: 4 }).roster.mercs[0]!;
     vi.stubGlobal('fetch', (url: string, init?: { body?: string }) => { if (init?.body) bodies.push(JSON.parse(init.body)); return reply({ error: 'stop here' }, false); });
     expect(canRedraw(m, 'look')).toBe(true);
-    expect(canRedraw(m, 'sprites')).toBe(false);
+    expect(canRedraw(m, 'sprites')).toBe(true); // the shared set's look
     await startRedraw(m, 1, () => {}, 'sprites');
-    expect(bodies).toEqual([]); // never started
+    expect(bodies[0]).toMatchObject({ part: 'sprites', set: `img/units/${artKey(m)}` });
+    expect(bodies[0]!.current).toBeUndefined();
+    expect(canRedraw({ ...m, traits: m.traits.filter(t => t.kind !== 'race') }, 'sprites')).toBe(false); // no art key: nothing to pose
+    bodies.length = 0;
     const own = { ...m, artSet: ART, look: { ...LOOK, spec: { poses: {} } } };
     expect(canRedraw(own, 'sprites')).toBe(true);
     await startRedraw(own, 1, () => {}, 'sprites');

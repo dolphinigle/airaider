@@ -2,7 +2,7 @@
 // Light on purpose: the web may import this one file of src/unitart (the pools and prompts stay with the server and the CLI).
 
 import { COMMON_SKILLS, isBattleSkill, isWorkSkill, type WorkSkill } from '../engine/data/content';
-import { bestSkill, dealBody } from '../engine/roster';
+import { artKey, bestSkill, dealBody } from '../engine/roster';
 import type { Merc } from '../engine/types';
 
 export type Fur = 'furry' | 'ears' | 'scales';
@@ -28,6 +28,16 @@ export interface ArtInput {
   fur?: Fur;
   job: string;             // the work pose's trade
 }
+
+/** D-1103 point 923: the shared set a merc with no art of its own shows (img/units/<race>-<gender>/<key>, as the GUI's artBase names it),
+ *  which the 'sprites' redraw poses; null for a merc with its own art, a thrall or a captive, or one with no art key. */
+export function setBaseOf(m: Merc): string | null {
+  if (m.artSet || m.thrall || m.captive) return null;
+  const k = artKey(m);
+  return k ? `img/units/${k}` : null;
+}
+/** Whether a merc can take the 'sprites' redraw: its own kept look to pose, or the shared set's (point 923). */
+export const canPose = (m: Merc): boolean => (!!m.artSet && !!m.look?.spec) || !!setBaseOf(m);
 
 /** The art tables' race word (catfolk is "catkin" there). */
 export const artRace = (race: string): string => (race === 'catfolk' ? 'catkin' : race);

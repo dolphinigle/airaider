@@ -153,7 +153,7 @@ function ArtZoom({ m, newM, at, setAt, onClose }: { m: Merc; newM: Merc; at: str
  * beside the old, the check line, Keep new / Keep old (the listed artKeep choices).
  */
 export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send: Send; m: Merc }) {
-  const job = useRedraw(m.id), ready = useArtReady(), can = !m.thrall && !m.captive, own = canRedraw(m, 'sprites');
+  const job = useRedraw(m.id), ready = useArtReady(), can = !m.thrall && !m.captive, own = !!m.artSet && !!m.look?.spec, pose = canRedraw(m, 'sprites');
   useEffect(() => bindRedraw(m.id, s.week, send));
   const nw = m.artNew, newM: Merc | undefined = nw ? { ...m, artSet: nw.art } : undefined;
   const [zoom, setZoom] = useState<string | null>(null);
@@ -194,13 +194,13 @@ export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send:
               <button type="button" className="btn small" data-testid="redraw-look" disabled={ready !== true}
                 {...tip(['Redraw look and splash', own ? 'a new look, outfit and colours: the splash and faces; the sprites stay' : 'a new look: the splash, faces and every sprite (the first redraw draws them all)', 'keeps who they are; you pick the old or the new after'])}
                 onClick={() => void startRedraw(m, s.week, send, 'look')}>🎨 Redraw look and splash</button>
-              <button type="button" className="btn small" data-testid="redraw-sprites" disabled={ready !== true || !own}
+              <button type="button" className="btn small" data-testid="redraw-sprites" disabled={ready !== true || !pose}
                 {...tip(['Redraw poses and sprites', 'new poses on the same look: the sprites are drawn again from the current splash, which stays', 'you pick the old or the new after'])}
                 onClick={() => void startRedraw(m, s.week, send, 'sprites')}>🏃 Redraw poses and sprites</button>
             </span>
             <small className="note">{ready === false ? 'Art drawing is off: no AI key or tools'
               : own ? 'Look and splash: about 1 minute, about $0.02 · Poses and sprites: about 2 minutes, about $0.04'
-                : 'The first redraw draws the sprites too: about 2 minutes, about $0.06. Poses and sprites open after it.'}</small>
+                : 'Look and splash draws the sprites too the first time: about 2 minutes, about $0.06 · Poses and sprites: about 2 minutes, about $0.04'}</small>
           </div>)}
     </div>
   );

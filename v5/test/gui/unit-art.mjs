@@ -62,11 +62,11 @@ await page.waitForFunction(old => parseFloat(document.querySelector('.mc-fig .sp
 const h1 = Number((await page.locator('.mc-who').first().innerText()).match(/(\d+) cm/)?.[1]), k1 = await k();
 check(h1 === want && Math.abs(k1 / k0 - h1 / merc.heightCm) < 1e-6, `the height edit ${merc.heightCm} → ${h1} cm scales the figure ${k0.toFixed(4)} → ${k1.toFixed(4)} (× ${(h1 / merc.heightCm).toFixed(4)})`);
 
-// the two redraw buttons (D-1103 point 915): on shared art only the look and splash one is on (it draws the sprites too the first time)
+// the two redraw buttons (D-1103 point 915): both on for a merc on the shared art (point 923: poses and sprites on the set's look)
 check(await page.locator('[data-testid="redraw-look"]').isEnabled(), 'Redraw look and splash is on (the stubbed ping says art: true)');
-check(!(await page.locator('[data-testid="redraw-sprites"]').isEnabled()), 'Redraw poses and sprites is off on shared art');
+check(await page.locator('[data-testid="redraw-sprites"]').isEnabled(), 'Redraw poses and sprites is on for the shared art too (point 923)');
 const note = await page.locator('.mc-job .note').first().innerText();
-check(note.includes('The first redraw draws the sprites too'), `the note says why: "${note}"`);
+check(note.includes('Look and splash draws the sprites too the first time') && note.includes('Poses and sprites: about 2 minutes'), `the note gives both parts: "${note}"`);
 await page.screenshot({ path: join(OUT, 'buttons.png'), fullPage: true });
 await click('[data-testid="redraw-look"]');
 const prog = await page.waitForSelector('[data-testid="redraw-progress"]:has-text("Step 3 of 11")', { timeout: 5000 }).then(e => e.innerText(), () => '');

@@ -5,7 +5,7 @@
 
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import type { ArtSet, Choice, Merc, UnitLook } from '../engine/types';
-import { artInput } from '../unitart/input';
+import { artInput, canPose, setBaseOf } from '../unitart/input';
 import { pushToast } from './kit';
 
 export interface Redraw { step: number; of: number; label: string; error?: string }
@@ -29,8 +29,8 @@ const fail = (id: string, name: string, text: string): void => {
  * shared art gets its sprites drawn too); 'sprites' writes new poses on the current look and draws the sheet from the current splash.
  */
 export type RedrawPart = 'look' | 'sprites';
-/** Whether a part can run for the merc: 'sprites' needs its own kept look and art. */
-export const canRedraw = (m: Merc, part: RedrawPart): boolean => part === 'look' || (!!m.artSet && !!m.look?.spec);
+/** Whether a part can run for the merc: 'sprites' needs its own kept look and art, or the shared set it shows (D-1103 point 923). */
+export const canRedraw = (m: Merc, part: RedrawPart): boolean => part === 'look' || canPose(m);
 
 /** Start redrawing a merc (no-op while its redraw runs). `send` and `week` deliver the result; an open card refreshes them (bindRedraw). */
 export async function startRedraw(m: Merc, week: number, send: (c: Choice) => void, part: RedrawPart = 'look', base = '/ai'): Promise<void> {
@@ -39,8 +39,8 @@ export async function startRedraw(m: Merc, week: number, send: (c: Choice) => vo
   jobs.set(m.id, job); changed();
   let id: string;
   try {
-    const current = m.artSet ? { art: m.artSet, ...(m.look ? { look: m.look } : {}) } : undefined;
-    const r = await fetch(`${base}/art/start`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ input: artInput(m), part, ...(current ? { current } : {}) }) });
+    const current = m.artSet ? { art: m.artSet, ...(m.look ? { look: m.look } : {}) } : undefined, set = setBaseOf(m);
+    const r = await fetch(`${base}/art/start`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ input: artInput(m), part, ...(current ? { current } : {}), ...(set ? { set } : {}) }) });
     const j = await r.json() as { job?: string; error?: string };
     if (!r.ok || !j.job) return fail(m.id, m.name, j.error ?? `the art server answered ${r.status}`);
     id = j.job;
