@@ -78,12 +78,11 @@ Benches and golden checks are slow (E-0199: `bench --quick` is ~2 min, `--full` 
 ## Git (D-0003)
 `main` is the trunk. Stage files by name. Commit prefixes: `decision:` `exp:` `design:` `docs:` `v5:` `tools:`. Checkpoints are annotated tags `v5-<milestone>`. Never commit secrets, `raw/`, saves or logs. Commit when a change is done and checked; don't push unless asked.
 
-**Several clones (D-1103 point 898; in force once the move is done).** Each coder works in its own clone under `~/airaider/`, never two in one folder. The clones meet at one hub, the bare repo `~/airaider/hub.git` on this machine; GitHub (`origin`) is a backup, pushed only when the designer asks.
-- **"sync" or "update" means: bring this clone up to the hub's latest.** When the designer says either word, and at the start of every session, run `node tools/sync.mjs`. It commits any uncommitted work as a WIP first (never stashes or drops it), fetches the hub, rebases this clone's commits onto the hub's `main`, rebuilds the record indexes, reinstalls packages when a lockfile changed, and prints what came in.
-- **Share each change as soon as it is committed:** commit a finished, checked change, then `node tools/sync.mjs --push` (sync, then push to the hub). Work never sits unshared across a break; every session ends pushed.
-- **Conflicts:** generated indexes are rebuilt, never merged by hand; the list files (the D-1103 log, `findings.md`, `future-todo.md`) keep both sides; anything else is resolved by reading both sides. Never force-push the hub or reset away another clone's work.
-- **Work that would break `main` for others** (a large move, a half-built system) goes on a branch pushed to the hub and merges once it passes its checks.
-- Record ids, D-1103 point numbers included, come only from `rec.mjs`, which takes them from the shared counter.
+**Several clones (D-1103 point 898; in force once the move is done).** Each coder works in its own clone, never two in one folder, all on `main`.
+- **"update" means `git pull --rebase`** (commit your own work first). Do it at the start of every session and whenever the designer says it.
+- **Commit each finished, checked change, then at once `git pull --rebase && git push`.** End every session pushed.
+- **A branch only for work that would break `main` for the others midway** (a large move, a half-built system); merge it when its checks pass.
+- **Conflicts:** the record indexes are rebuilt (`rec.mjs index`), never merged by hand; anything else is resolved by reading both sides. Never force-push.
 
 ## Secrets and AI spend
 - **Game AI default: `gpt-6-luna` via API (D-0124, design/ui-ai.md).** The designer also approved explicitly selected `codex-luna` (`gpt-6-luna`) and `codex-sol` (`gpt-6.1-sol`) through Codex/ChatGPT subscription login (D-0336). `OPENAI_API_KEY` lives in `.env` and `~/.airaider/openai.env` (gitignored). Never print or commit it.
