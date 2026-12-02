@@ -3,7 +3,7 @@
 // `buy` choice Research issues for a place node (a room, a cell, a Job's place) with the engine's price, in both UIs; the hire's
 // label carries manpowerWarn and the GUI asks before it sends (hireWarning). No new rule: the engine still blocks no hire (D-0839).
 import { describe, expect, it } from 'vitest';
-import { buildingTree, choices, newGame, placeBuys, step, treeNodes } from '../src/engine';
+import { P, buildingTree, choices, newGame, placeBuys, step, treeNodes } from '../src/engine';
 import { applyBaseCommand, houseUnit, isPlaceNode, manpowerWarn, nodeState, placeBuyName, treeOf } from '../src/engine/base';
 import { newMerc } from '../src/engine/roster';
 import { renderScreen, textChoices } from '../src/cli/screen';
@@ -24,6 +24,7 @@ function rich(): GameState {
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 500;
   run(s, { t: 'build', building: 'Farm' });
+  run(s, { t: 'openSlot', col: 0, floor: 1 }); // D-1200: an open slot for another room
   return s;
 }
 const on = (s: GameState, name: GameState['screen']['name'], id?: string): GameState => ({ ...s, screen: { name, id, from: 'base' } });
@@ -42,11 +43,11 @@ describe('place buys on the building itself', () => {
     expect(c!.cmd).toEqual(research.cmd);
     expect(c!.preview).toMatchObject({ gold: st.cost.gold, prestige: st.cost.prestige });
     const text = renderScreen(s, textChoices(s));
-    expect(text).toContain(`Buy a room: `);
+    expect(text).toContain(`Buy another room: `);
     expect(text).toContain(` · ${pb!.line}`);
     expect(text).toContain(`[${c!.id}]`);
     const rooms = s.base.buildings.Dormitory!.rooms.length, after = step(s, c!.cmd).state;
-    expect(after.base.buildings.Dormitory!.rooms.length).toBe(rooms + 1);
+    expect(after.base.buildings.Dormitory!.rooms.length).toBe(rooms + P.base.housing.beds); // D-1200: a slot of beds
   });
 
   it('a building card lists its Job places (not its other upgrades) with the engine price; short of gold, the reason instead of an id', () => {

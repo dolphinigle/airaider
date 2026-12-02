@@ -1,6 +1,7 @@
 // The fight (D-0556, D-0561; docs/design/combat.md "Build checklist"): one ability and one timer per unit (R102: the one ability and mod
 // system, D-1109; the abilities' and mods' own effects are test/abilities.test.ts), the clock, the events and result, foes and battle
 // mods, HP and injuries with the quest run, Power and the estimate. Every merc and fight is built explicitly (no auto-played weeks).
+import { forPick } from './board';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { stepHp } from '../src/engine/fight/steps';
@@ -394,6 +395,7 @@ describe('combat.md: HP, injuries, wipes (with the quest run)', () => {
     s.quest.board[at]!.size = size;
     if (twoFights) expect(s.quest.board[at]!.nodes.filter(n => n.kind === 'fight')).toHaveLength(2);
     for (const id of [`q${at + 1}`, 'fill', 'ok', 'end']) {
+      s = forPick(s, x => x.id === id);
       const c = choices(s).find(x => x.id === id);
       expect(c, `${id}: ${choices(s).map(x => x.id).join(' ')}`).toBeDefined();
       s = step(s, c!.cmd).state;

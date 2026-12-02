@@ -66,7 +66,7 @@ describe('report XP (D-0540)', () => {
   it('a Job skill that passes the rest this week levels the unit at once and is about the level-up (D-1094 point 33)', () => {
     const s = clone(s0), m = s.roster.mercs.find(x => { const j = jobOf(s, x.id), k = j && JOBS[j.building]?.[j.job]?.skill; return !!k && !!x.skills[k]; })!;
     const j = jobOf(s, m.id)!, k = JOBS[j.building]![j.job]!.skill!;
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50; // Morale not under 0 (Lv 2 needs no Morale)
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall'); s.stock.vegetables = 50; // Morale not under 0 (Lv 2 needs no Morale)
     for (const v of Object.values(m.skills)) { v!.level = 1; v!.xp = 0; }
     m.level = 1; m.skills[k]!.xp = skillXpNeed(1) - 0.01;
     resolve(s);
@@ -92,7 +92,7 @@ describe('report skill level-ups (D-0543)', () => {
 
   it('a skill one XP short levels up and is in the report, its comment and the text report', () => {
     const s = clone(s0), { m, skill } = worker(s), sk = m.skills[skill]!;
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50; // Morale not under 0: Lv 2 is supported (P.morale.forLevel[2] is 0)
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall'); s.stock.vegetables = 50; // Morale not under 0: Lv 2 is supported (P.morale.forLevel[2] is 0)
     sk.level = 1; sk.star = Math.max(sk.star, 3); sk.xp = skillXpNeed(1) - 0.01;
     const other = (Object.keys(m.skills) as SkillName[]).find(x => x !== skill)!; m.skills[other]!.level = Math.max(4, m.skills[other]!.level); // its top skill stays above: no level-up, only the skill-up (D-1158: 4, as a boosted Lv 1 week can carry to Lv 3)
     m.level = Math.max(...Object.values(m.skills).map(v => v!.level));
@@ -275,7 +275,7 @@ describe('the report\'s talk in topic sections (D-0590, D-0600, D-1180)', () => 
     expect(t.prestige![1]!.text).toMatch(/^Next: ◆ \d+, /);
     r.topics = t; s.phase = 'report'; s.screen = { name: 'report' };
     const text = renderScreen(s, textChoices(s));
-    expect(text).toContain('  ⤒ LEVEL UPS (1)');
+    expect(text).toMatch(/ {2}⤒ LEVEL UPS \(\d+\)/); // D-1200: the fixture's company (the auto-player's week 3) may level more than one
     expect(text).toContain('  ◆ PRESTIGE (1)');
     expect(text).toContain(`    💤 ${b.name} has no Job this week.`);
   });
@@ -358,7 +358,7 @@ describe('skill XP by source (D-1020)', () => {
   it('a quest trains only the fight skill and the check skill, each named with its source', () => {
     const s = clone(s0), m = s.roster.mercs[0]!, fight = m.battle[0]!.skill as SkillName;
     const work = (Object.keys(m.skills) as SkillName[]).find(k => k !== fight)!;
-    m.level = 10; m.morale = 99; s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
+    m.level = 10; m.morale = 99; s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall');
     for (const v of Object.values(m.skills)) { v!.level = 1; v!.xp = 0; }
     s.quest.run = { squad: [m.id], result: 'win', at: 3, quest: { difficulty: 'easy', level: 1, nodes: [{}, {}, {}] }, skillUse: { [m.id]: [fight, fight, work] } } as unknown as typeof s.quest.run;
     const ev: GameEvent[] = [];
@@ -371,7 +371,7 @@ describe('skill XP by source (D-1020)', () => {
   it('the report sums a unit\'s gains per skill, with the sources, and the CLI and the view say it', () => {
     const s = clone(s0);
     for (const m of s.roster.mercs) for (const v of Object.values(m.skills)) v!.xp = 0;
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50;
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall'); s.stock.vegetables = 50;
     resolveWeek(s, [], []);
     const rows = s.report!.skillXp!, worked = s.report!.work.filter(w => rows.some(r => r.unit === w.unit));
     expect(worked.length).toBeGreaterThan(0);
@@ -405,7 +405,7 @@ describe('skill XP by source (D-1020)', () => {
 
   it('past the star cap the gain is slowed, not stopped', () => {
     const s = clone(s0), m = s.roster.mercs[0]!, k = (Object.keys(m.skills) as SkillName[])[0]!, sk = m.skills[k]!;
-    m.level = 20; m.morale = 99; s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4);
+    m.level = 20; m.morale = 99; s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall');
     sk.star = 1; sk.level = 10; sk.xp = 0;
     const ev: GameEvent[] = [];
     gainSkillXp(m, k, 10, ev, 'work');

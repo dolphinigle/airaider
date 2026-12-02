@@ -273,7 +273,7 @@ describe('week/views: a good stopped for want of an input', () => {
   /** s0 with a Kitchen making gruel (grain and water) to 20, worked by the Work Yard's first worker. */
   function kitchen(grain: number): GameState {
     const s = clone(s0), id = takeWorker(s);
-    const b = makeBuilding('Kitchen', 30);
+    const b = makeBuilding('Kitchen');
     b.tiles = ['gruel/grain+water', 'gruel/grain+water', 'gruel/grain+water']; b.targets = { gruel: 20 }; b.jobs[0]!.workers = [id]; // D-0871: the grain recipe's tiles
     s.base.buildings.Kitchen = b;
     s.stock.water = 50; s.stock.grain = grain; s.stock.gruel = 0;
@@ -295,7 +295,7 @@ describe('week/views: a good stopped for want of an input', () => {
     const s = clone(s0), id = takeWorker(s);
     const tw = s.roster.mercs.find(m => m.id === id)!;
     tw.skills.Tailoring = { star: 3, level: 5, xp: 0 }; tw.moraleLevel = 20; // enough work to reach the target (D-1080 re-dealt the skills; E-0383: its Morale no cap on the work)
-    const b = makeBuilding('Tailor', 30);
+    const b = makeBuilding('Tailor');
     b.tiles = ['linen', 'linen', 'linen']; b.targets = { linen: 1 }; b.jobs[0]!.workers = [id];
     s.base.buildings.Tailor = b;
     s.stock.flax = 50; s.stock.linen = 0;
@@ -306,7 +306,7 @@ describe('week/views: a good stopped for want of an input', () => {
   });
   it('names a tile\'s good whose input is missing while another tile takes the work', () => {
     const s = clone(s0), id = takeWorker(s);
-    const b = makeBuilding('Workshop', 30), rope = treeOf('Workshop').find(n => n.kind === 'yield' && n.good === 'woodenware')!; // point 330: woodenware is the recipe upgrade now, rope the starting good
+    const b = makeBuilding('Workshop'), rope = treeOf('Workshop').find(n => n.kind === 'yield' && n.good === 'woodenware')!; // point 330: woodenware is the recipe upgrade now, rope the starting good
     for (let n: typeof rope | undefined = rope; n; n = treeOf('Workshop').find(x => x.id === n!.parent)) b.nodes[n.id] = 1;
     for (let n = treeOf('Workshop').find(x => x.kind === 'yield' && x.good === 'rope'); n; n = treeOf('Workshop').find(x => x.id === n!.parent)) b.nodes[n.id] = 1; // D-1103 point 752: rope is a yield upgrade now
     b.tiles = ['rope', 'woodenware', 'woodenware']; b.targets = { rope: 5 }; b.jobs[0]!.workers = [id];
@@ -363,7 +363,7 @@ describe('views/levelUpPreview and roster/attrEffects: the merc card\'s previews
 describe('week/views: an assign before it is pressed', () => {
   it('names the Job the unit leaves and the projected Prestige before and after, as the top bar reads them after the step', () => {
     const s = clone(s0);
-    s.base.buildings['Training Ground'] = makeBuilding('Training Ground', 99);
+    s.base.buildings['Training Ground'] = makeBuilding('Training Ground');
     // a Library worker: the assign shows the gain before it is pressed, and moving that worker away the loss (D-0492);
     // the Library's slots are emptied first, so the assign has a free slot whatever the auto-played weeks left there
     for (const j of s.base.buildings.Library!.jobs) j.workers = [];

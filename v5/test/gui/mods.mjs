@@ -57,7 +57,7 @@ await shot('picker');
 await page.keyboard.press('Escape');
 // send the squad and watch the tally
 await page.locator('[data-testid="squad-send"]').click();
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await page.locator('button:has-text("End week")').first().click();
 await page.locator('[data-testid="ew-confirm"]').click();
 await page.waitForSelector('[data-testid="run-loot"]', { timeout: 30000 });

@@ -11,7 +11,7 @@
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkillXp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
 import { weekTopics } from './topics';
-import { relicMenuOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
+import { holdOrder, relicMenuOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { supported, convertWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
 import { needItems } from '../base/tree';
@@ -185,9 +185,9 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc !== 'prestige') out.push({ id: 'prestige', label: 'Prestige sources', group: 'open', cmd: { t: 'open', screen: 'prestige' } });
     if (sc === 'base') {
       out.push(endChoice(s));
-      out.push({ id: 'board', label: 'Back to the quest board (change the plan)', group: 'open', cmd: { t: 'open', screen: 'board' } });
+      out.push({ id: 'board', label: s.quest.plan.quest ? 'The quest board (change the plan)' : 'The quest board (pick this week\'s quest)', group: 'open', cmd: { t: 'open', screen: 'board' } });
       for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Prison']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office'] || s.base.buildings[BROKER]) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s)) && (name !== 'relics' || relicMenuOpen(s)) && (name !== 'factions' || factionsOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
-      Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
+      holdOrder(s).map(n => s.base.buildings[n]!).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
     if (sc === 'roster') s.roster.thralls.forEach((m, i) => out.push({ id: `th${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
@@ -215,10 +215,10 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'board') out.push({ id: 'weekplan', label: 'Week plan: who does what this week', group: 'open', cmd: { t: 'open', screen: 'weekplan' } });
     // the Week plan's fix links: one open choice per warning that says where it is fixed (D-0405 slice B)
     if (sc === 'weekplan') weekPlan(s).warnings.forEach((w, i) => { if (w.fix) out.push({ id: `wf${i + 1}`, label: `${w.fix.label}: ${w.text}`, group: 'fix', cmd: { t: 'open', screen: w.fix.screen, ...(w.fix.id ? { id: w.fix.id } : {}) } }); });
-    if (sc !== 'base' && sc !== 'board') out.push({ id: 'back', label: `Back to the ${mainScreen(s) === 'board' ? 'quest board' : 'base'}`, cmd: { t: 'back' } });
+    if (sc !== 'base') out.push({ id: 'back', label: `Back to the ${mainScreen(s) === 'board' ? 'quest board' : 'base'}`, cmd: { t: 'back' } }); // D-1199: the board too (the hold is the main screen)
   }
   if (s.phase === 'reward' && sc === 'reward') out.push({ id: 'next', label: 'On to the base report', cmd: { t: 'continue' } });
-  if (s.phase === 'report' && sc === 'report') out.push({ id: 'next', label: `On to week ${s.week + 1}'s quest board`, cmd: { t: 'continue' } });
+  if (s.phase === 'report' && sc === 'report') out.push({ id: 'next', label: `On to week ${s.week + 1}`, cmd: { t: 'continue' } });
   return out;
 }
 
@@ -434,7 +434,7 @@ export function startNextWeek(s: GameState, ev: GameEvent[]): void {
   if (p?.week === s.week) adoptPrep(s, p, ev); else dealWeek(s, ev);
   rememberStart(s);                               // D-1126: the memories of the events the week's start posted (once, on the real state)
   s.phase = 'plan';
-  s.screen = { name: 'board' };
+  s.screen = { name: 'base' };                    // D-1199: the week opens on the hold
   ev.push({ t: 'week', week: s.week, text: `Week ${s.week} begins.` });
 }
 

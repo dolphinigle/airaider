@@ -1,5 +1,6 @@
 // D-1117: the board's posters and briefing, the send-off, the homecoming and the recap: the engine reads behind them (the run's tally, the
 // target Power, the send-off's shout, the homecoming cards) and the scenes the stage is handed (no canvas).
+import { toBoard } from './board';
 import { describe, expect, it } from 'vitest';
 import { P, homecoming, homeCardText, newGame, recapText, sendOffLine, squadPower, step, targetPower, balancedMerc, power } from '../src/engine';
 import type { GameEvent, GameState, Quest } from '../src/engine/types';
@@ -11,7 +12,7 @@ import { mediumGame } from './unlock-helpers';
 
 /** A game sent on its board's biggest quest with the auto-picked squad; `events` the confirm's. */
 function sent(seed: number, medium = false): { s: GameState; q: Quest; events: GameEvent[] } {
-  let s = medium ? mediumGame(seed) : newGame({ seed });
+  let s = toBoard(medium ? mediumGame(seed) : newGame({ seed }));
   const q = [...s.quest.board].sort((a, b) => b.size - a.size)[0]!;
   s = step(s, { t: 'selectQuest', quest: q.id }).state;
   s = step(s, { t: 'fillSquad' }).state;

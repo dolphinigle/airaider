@@ -1,0 +1,40 @@
+[
+ {
+  "type": "Orc Horde",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Orc maul-bruiser",
+  "member": "warband",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 205,
+  "build": "musclegut",
+  "body": "a musclegut build: a massive chest and shoulders, huge thick arms, a big hard belly, thick legs, grey-green skin",
+  "face": "a brutal orc face: grey-green skin, two long lower tusks capped in iron, a heavy brow, small red eyes, a shaved head with one long black braid at the back",
+  "expression": "a hungry, contemptuous glare",
+  "archetype_family": "butcher",
+  "twist": "fights to fill the traders' cages and weighs every foe by what they will fetch",
+  "personality": "loud, greedy, brutal",
+  "clothing_family": "armored",
+  "clothes": "a single iron pauldron on his left shoulder strapped across his bare chest, a wide studded belt, a short red war kilt over dark leather trousers, iron greaves, heavy boots",
+  "details": "a red tusk painted on his chest, iron rings along both ears, old pale scars across his belly",
+  "gear": "a huge two-handed iron maul with a square head the size of a small barrel",
+  "item": "haft: the maul head",
+  "colors": [
+   [
+    "war red",
+    "#8f2b22"
+   ],
+   [
+    "iron",
+    "#3b3b3b"
+   ],
+   [
+    "grey-green",
+    "#6f7d5e"
+   ]
+  ],
+  "change": ""
+ }
+]

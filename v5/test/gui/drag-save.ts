@@ -1,7 +1,6 @@
-// Writes a game for test/gui/drag.mjs (the Base screen's drag-and-drop Jobs): `npx tsx test/gui/drag-save.ts <dir>` writes
+// Writes a game for test/gui/drag.mjs (drag-and-drop Jobs): `npx tsx test/gui/drag-save.ts <dir>` writes
 //   <dir>/drag.json: the auto-player's base at week 16 (seed 9) on the Base screen, planning, with one worker freed to the bench;
-//   <dir>/drag-board.json: the same game's quest board at the first week from 6 whose board holds a squad of two or more, no quest picked;
-//   <dir>/drag-narrow.json: that week on the Base screen
+//   <dir>/drag-board.json: the same game's quest board at the first week from 6 whose board holds a squad of two or more, no quest picked
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { choices, newGame, step } from '../../src/engine';
@@ -24,6 +23,4 @@ const boardOpen = (g: typeof b): boolean => g.phase === 'plan' && g.screen.name 
 while (!(b.week >= 6 && boardOpen(b)) && guard++ < 20000) b = step(b, autoPick(b, choices(b))!.cmd).state;
 b.events.active = [];
 writeFileSync(join(dir, 'drag-board.json'), JSON.stringify(b));
-// the same week on the Base (its tiles' ▲N badges reach down over the slots in a 900 px window)
-writeFileSync(join(dir, 'drag-narrow.json'), JSON.stringify({ ...b, screen: { name: 'base' } }));
 console.log(join(dir, 'drag-board.json'), `week ${b.week}`, b.screen.name, b.phase, b.quest.board.map(q => q.size).join(','));

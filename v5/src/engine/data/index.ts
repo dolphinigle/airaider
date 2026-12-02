@@ -11,6 +11,7 @@ export * from './battleItems';
 export * from './foes';
 export * from './locations';
 export { HAZARD_FAMILY, HAZARD_WORD, prizeKind } from './checks';
+export { DECOR, decorName } from './decor';
 
 // ------------------------------------------------------------ ledger.json (docs/production-chains.html)
 

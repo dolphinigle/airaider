@@ -1,0 +1,77 @@
+{
+  "northern-jarldom": {
+    "name": "Northern Jarldom",
+    "weak": "Dark",
+    "resist": "Frost",
+    "members": [
+      ["huscarls", "main", "the Jarl's sworn hall-guard: mail, round shields, bearded axes and Dane axes"],
+      ["shieldmaidens", "main", "the women of the shield wall and the longships"],
+      ["sea-raiders", "main", "the longship crews: boarding axes, seaxes, hooks, bows and throwing spears"],
+      ["rune-callers", "main", "skalds, seeresses and rune-carvers with carved staves, drums, bones and horns"],
+      ["beast-wardens", "minor", "keepers of the Jarl's war beasts: a wolverine, a snow bear, an elk, ravens, a boar"]
+    ],
+    "palette": [["slate", "#4a5560"], ["snow white", "#f1f1ec"], ["frost blue", "#8aa8c0"], ["bear brown", "#6a4e36"], ["blood red", "#8e2a22"]],
+    "cast": ["rune-frost silver-white", "#d8f0ff"],
+    "body": {"man": "bara, bear and musclegut huscarls, hunk raiders, a mature rune-caller", "woman": "curvy and voluptuous shieldmaidens, a thick axe-woman, slender seeresses"}
+  },
+  "western-kingdom": {
+    "name": "Western Kingdom",
+    "weak": "Storm",
+    "resist": "Physical",
+    "members": [
+      ["knights of the court", "main", "knights of the noble houses in plate and heraldic surcoats, their captains and champions"],
+      ["men-at-arms", "main", "the levy of the noble houses: longbowmen, halberdiers, pavise-bearers, crossbowmen, sergeants"],
+      ["court mages", "main", "the King's magisters, astrologers and alchemists in velvet and fur"],
+      ["courtiers", "minor", "duellists, poisoners, spies and envoys of the court"],
+      ["royal huntsmen", "minor", "the King's huntsmen and their hunting cats, falcons and aurochs"]
+    ],
+    "palette": [["royal navy", "#1f3a5f"], ["lion gold", "#d9b44a"], ["ermine white", "#f2eee4"], ["crimson velvet", "#8a1e2e"], ["polished steel", "#b4b8be"]],
+    "cast": ["royal sapphire", "#4a7cff"],
+    "body": {"man": "hunk knights, bara men-at-arms, lean and slender courtiers and mages, a mature lord", "woman": "curvy and slender court ladies, voluptuous, an athletic knight"}
+  },
+  "eastern-empire": {
+    "name": "Eastern Empire",
+    "weak": "Storm",
+    "resist": "Dark",
+    "members": [
+      ["palace guard", "main", "the Empress's drilled spearmen, halberdiers and officers in lacquered lamellar"],
+      ["court sorcerers", "main", "scholar-mages of the palace with fans, brushes, mirrors and lanterns"],
+      ["alchemists and physicians", "main", "the imperial alchemists, poisoners and physicians: needles, elixirs, powder rockets and firepots"],
+      ["shadow agents", "minor", "the Empress's masked assassins and spies"],
+      ["fist adepts", "minor", "unarmed fighters and staff fighters of the imperial academy"]
+    ],
+    "palette": [["imperial crimson", "#8e2a2a"], ["lacquer black", "#1b1b1b"], ["jade", "#3a8a6a"], ["imperial gold", "#c8a040"], ["rice-paper ivory", "#ece4d0"]],
+    "cast": ["jade lantern green", "#4ad884"],
+    "body": {"man": "hunk guards, lean and slender sorcerers and agents, a bara guard captain, a mature physician", "woman": "slender and curvy, voluptuous court sorceresses"}
+  },
+  "southern-isles": {
+    "name": "Southern Isles",
+    "weak": "Dark",
+    "resist": "Storm",
+    "members": [
+      ["ship crews", "main", "the Prince's sailors and boarding parties: cutlasses, pistols, hooks, blunderbusses"],
+      ["the Prince's guard", "main", "the harbour palace's sun-gilded guards: curved swords, round shields, spears"],
+      ["tide callers", "main", "sea-witches and storm-singers of the islands"],
+      ["reef hunters", "minor", "harpooners, divers and beast-keepers of the reefs"],
+      ["firepot makers", "minor", "the workshops' powder-crafters: firepots, grenades and fuses"]
+    ],
+    "palette": [["saffron", "#d99a2b"], ["sea teal", "#1f7a73"], ["coral", "#e0705a"], ["sand", "#e4d2a8"], ["deep sea blue", "#1e3a5a"]],
+    "cast": ["sunset coral", "#ff6a70"],
+    "body": {"man": "hunk and bara sailors, a musclegut bosun, lean duellists", "woman": "curvy and voluptuous, slender tide callers"}
+  },
+  "wolfkin-tribes": {
+    "name": "Wolfkin Tribes",
+    "weak": "Physical",
+    "resist": "Frost",
+    "members": [
+      ["hunters", "main", "spears, bows and trackers of the deep forest"],
+      ["pack warriors", "main", "the war band: axes, clubs, claws and shields of hide"],
+      ["bone witches", "main", "the tribes' witches and howl-singers with bones, antlers and drums"],
+      ["hawk-masters", "minor", "trackers with their hunting hawks, owls and a lynx"],
+      ["outcast raiders", "minor", "wolfkin exiles, outlaws and runaways who run with the tribes"]
+    ],
+    "palette": [["wolf grey", "#6b6f72"], ["bone", "#e8e0cc"], ["forest green", "#2e4a32"], ["pelt brown", "#6a5038"], ["ochre", "#b07a3a"]],
+    "cast": ["moonlight silver-blue", "#b8ccff"],
+    "body": {"man": "bara and hunk furry warriors, musclegut and bear elders, a lean tracker", "woman": "curvy, slender and voluptuous wolf-eared women, an athletic huntress"}
+  }
+}

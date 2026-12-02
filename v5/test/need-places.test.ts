@@ -13,7 +13,7 @@ const NEEDS = ['Mess Hall', 'Tavern', 'Bathhouse', 'Laundry', 'Infirmary', 'Comm
 /** a game with `name` standing at `tier` (its tier steps bought; with `place`, its place upgrade too, the place as the engine stores it), its screen open */
 function withBuilding(name: string, tier: number, place = false): GameState {
   const s = newGame({ seed: 12 });
-  const b = makeBuilding(name, 20);
+  const b = makeBuilding(name);
   for (let t = 2; t <= tier; t++) b.nodes[`t${t}`] = 1;
   b.tier = tier as typeof b.tier;
   if (place) { b.nodes[PLACE_NODE] = 1; b.jobs[0]!.slots = 1; }
@@ -27,7 +27,7 @@ const assigns = (s: GameState, name: string, job = 0) => choices(s).filter(c => 
 /** plenty of everything to buy with, the Library standing */
 function rich(s: GameState): GameState {
   s.gold = 1e6; s.base.prestige.held = 1e4;
-  s.base.buildings.Library ??= makeBuilding('Library', 21);
+  s.base.buildings.Library ??= makeBuilding('Library');
   for (const g of Object.keys(s.stock)) s.stock[g] = 1e4;
   for (const g of ['wood', 'stone', 'hides', 'clay', 'planks', 'bricks', 'furniture', 'tools', 'iron']) s.stock[g] = 1e4; // D-1136: every line's T1-T2 materials; hides: the Halls T2 step (D-1103 points 619, 622)
   return s;
@@ -40,7 +40,7 @@ describe('D-1016: a Morale building\'s worker place is an upgrade at its place t
       expect(tier).toBeGreaterThan(1);
       for (const t of [tier - 1, tier]) {
         const s = withBuilding(name, t), b = s.base.buildings[name]!;
-        if (t === 1) expect(makeBuilding(name, 1).jobs[0]!.slots).toBe(0);
+        if (t === 1) expect(makeBuilding(name).jobs[0]!.slots).toBe(0);
         expect(activeSlots(activeNodes(s, b), 0, name)).toBe(0);
         expect(assigns(s, name)).toEqual([]);
         expect(buildingWp(s, name).base).toBeCloseTo(P.base.needStanding, 6);
@@ -102,7 +102,7 @@ describe('D-1016: a Morale building\'s worker place is an upgrade at its place t
 describe('D-1122: the Market has no Trader place (D-1103 point 356; was D-0780)', () => {
   it('no Job, no toggles; the stall sells; its card says it sells goods only, any amount (D-1138)', () => {
     const s = newGame({ seed: 12 });
-    s.base.buildings.Market = makeBuilding('Market', 22);
+    s.base.buildings.Market = makeBuilding('Market');
     expect(s.base.buildings.Market.jobs).toEqual([]);
     expect(P.base.placeTier.Market).toBeUndefined();
     expect(stallSelling(s)).toBe(true);

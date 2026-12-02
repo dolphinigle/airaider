@@ -37,8 +37,10 @@ await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), save);
 await page.reload();
 await click('button:has-text("Continue")');
-await page.waitForSelector('.tile');
-await click('.tile[data-building="Inn"] .pic');
+await page.waitForSelector('[data-testid="paper"], [data-testid="hold"]'); // the week's paper opens by itself (D-1126): put it away
+if (await page.locator('[data-testid="paper"]').count()) await click('.shead button:has-text("←")');
+await page.waitForSelector('[data-testid="hold"]');
+await page.locator('.hroom[data-building="Inn"]').first().dispatchEvent('click'); await click('[data-testid="room-open"]'); // the hold: the room flies in; Open
 await page.waitForSelector('[data-testid="inn-seek"]');
 await page.locator('[data-testid="inn-seek"]').scrollIntoViewIfNeeded();
 await shot('notices-off');

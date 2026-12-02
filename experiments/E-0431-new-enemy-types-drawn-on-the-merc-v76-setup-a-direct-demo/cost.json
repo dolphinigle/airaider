@@ -1,0 +1,94 @@
+[
+ {
+  "at": "2026-12-01T19:32:25.322Z",
+  "run": "v76-demo",
+  "tag": "northern-jarldom-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3077,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1733
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 3453
+  },
+  "seconds": 27.09,
+  "cost": 0.0307
+ },
+ {
+  "at": "2026-12-01T19:32:54.603Z",
+  "run": "v76-demo",
+  "tag": "elven-woods-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3056,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1712
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 3432
+  },
+  "seconds": 29.27,
+  "cost": 0.03059
+ },
+ {
+  "at": "2026-12-01T19:33:24.343Z",
+  "run": "v76-demo",
+  "tag": "orc-horde-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3063,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1719
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 3439
+  },
+  "seconds": 29.733,
+  "cost": 0.03063
+ },
+ {
+  "at": "2026-12-01T19:33:55.991Z",
+  "run": "v76-demo",
+  "tag": "celestials-sheet",
+  "model": "gpt-image-2.5-sunburst",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2873,
+   "input_tokens_details": {
+    "image_tokens": 1344,
+    "text_tokens": 1529
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "image_tokens": 376,
+    "text_tokens": 0
+   },
+   "total_tokens": 3249
+  },
+  "seconds": 31.646,
+  "cost": 0.02968
+ }
+]

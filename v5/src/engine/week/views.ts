@@ -7,7 +7,7 @@
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P } from '../params';
 import { stallFamilies } from '../base/stall';
-import { boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
+import { holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungReward, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialUnits, placeTier, prestigeCovers } from '../base/rules';
 import { goodValue, inputUnits, isPrestigeBuilding, needItems } from '../base/tree';
 import { buildingTicketOdds, ticketIr, moraleNeed, overLost, innLookFor, looksLines, noticeLines, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
@@ -471,7 +471,7 @@ export function tileWaste(s: GameState, name: string): TileWaste | null {
 }
 /** D-1154: every production building wasting work this week, in base order (the week plan's warning, the End week preview). */
 export const tileWastes = (s: GameState): TileWaste[] =>
-  Object.values(s.base.buildings).sort((x, y) => x.pos - y.pos).flatMap(b => { const w = tileWaste(s, b.name); return w ? [w] : []; });
+  holdOrder(s).flatMap(name => { const w = tileWaste(s, name); return w ? [w] : []; });
 
 /** A building's key number for its tile and card: this week's projected output in its own unit, with last week's in the tip. */
 export function buildingKey(s: GameState, name: string): BuildingKey {
@@ -516,7 +516,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
   const why = kind === 'goods' ? biomeWhy(s, name) : null;
   const tip = [
     name,
-    kind === 'housing' ? `${value} of ${b.rooms.length} ${name === 'Dormitory' ? 'rooms' : 'cells'} filled`
+    kind === 'housing' ? `${value} of ${b.rooms.length} ${name === 'Dormitory' ? 'beds' : 'cells'} filled`
       : kind === 'goods' && goods.length > 1 ? `this week ${goods.map(g => `${g.icon} ${n1(g.units)}`).join(' · ')}` : `this week ${icon} ${n1(value)}${unit}`,
     ...(kind === 'housing' ? [] : [kind === 'goods' && goods.length > 1 ? `last week ${goods.map(g => `${g.icon} ${n1(g.last)}`).join(' · ')}` : `last week ${icon} ${n1(last)}${unit}`]),
     ...(kind === 'prestige' ? [`part of ${RESOURCE_GLYPH.prestige} held`] : []),
@@ -556,7 +556,7 @@ export function prestigeBar(s: GameState): PrestigeBar {
   const pp = projectWeek(s).projected.base.prestige, paid = rungsPaid(s), inUse = prestigeInUse(s), rungs: PrestigeRung[] = [];
   for (let k = Math.max(0, paid - 1); k <= paid + 2; k++) {
     const r = rungFor(s, k);
-    rungs.push({ index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, reward: r.note ? `${r.text} (${r.note})` : r.text, prize: r.prize, paid: k < paid, manpower: rungManpower(k), limit: limitAfter(k) });
+    rungs.push({ index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, reward: rungReward(r, true), prize: r.prize, paid: k < paid, manpower: rungManpower(k), limit: limitAfter(k) });
   }
   return {
     open: libraryOpen(s), held: s.base.prestige.held, inUse, free: s.base.prestige.held - inUse, projected: pp.held,
@@ -599,7 +599,7 @@ export function ladderView(s: GameState, ahead = LADDER_AHEAD): LadderView {
     const r = rungFor(s, k), done = k < paid, before = standingAt(k), after = standingAt(k + 1);
     rows.push({
       index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, prize: r.prize,
-      reward: done ? log[k]?.reward ?? r.text : k === paid && r.note ? `${r.text} (${r.note})` : r.text, // a gated prize's note with the next rung only (as nextRung)
+      reward: done ? log[k]?.reward ?? rungReward(r) : rungReward(r, k === paid), // a gated prize's note with the next rung only (as nextRung)
       state: done ? 'paid' : k === paid ? 'next' : 'ahead', week: done ? log[k]?.week ?? firstWeek(r.at) : null,
       left: done ? 0 : Math.max(0, r.at - held), manpower: rungManpower(k), limit: limitAfter(k),
       standing: after.index !== before.index ? after.name : null,

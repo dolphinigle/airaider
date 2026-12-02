@@ -23,9 +23,9 @@ const play = (seed: number, weeks: number): GameState => {
 /** A state rich in screens: the Library, an Infirmary with beds, a Market, a relic Unknown waiting. */
 function rich(seed = 3): GameState {
   const s = newGame({ seed });
-  s.base.buildings.Library = makeBuilding('Library', 4);
-  s.base.buildings.Infirmary = bedsInfirmary(6);
-  s.base.buildings.Market = makeBuilding('Market', 7);
+  s.base.buildings.Library = makeBuilding('Library');
+  s.base.buildings.Infirmary = bedsInfirmary();
+  s.base.buildings.Market = makeBuilding('Market');
   s.gold = 5000; s.base.prestige.held = 500;
   s.roster.tickets.push(newTicket(s, 'relic', 2, 3, 'quest'));
   return s;
@@ -78,7 +78,7 @@ describe('the Relic menu\'s state says what is true now (D-0798 item 3, D-1179)'
     const s = newGame({ seed: 3 });
     expect(relicMenuState(s)).toMatchObject({ open: false });
     expect(relicMenuState(s).state).toMatch(/^Build the Reliquary/);
-    s.base.buildings.Reliquary = makeBuilding('Reliquary', 9);
+    s.base.buildings.Reliquary = makeBuilding('Reliquary');
     expect(relicMenuState(s)).toMatchObject({ open: true, thralls: false });
     expect(relicMenuState(s).state).toMatch(/thralls from the Reliquary's tier 2/);
     s.base.buildings.Reliquary.tier = 2;
@@ -89,8 +89,8 @@ describe('the Relic menu\'s state says what is true now (D-0798 item 3, D-1179)'
 describe('the Infirmary\'s beds (D-0799 item 3)', () => {
   it('before Patient beds the second-bed upgrade reads 1 → 2 (the beds upgrade opens the first); a Patient rests in a bed', () => {
     const s = newGame({ seed: 3 });
-    s.base.buildings.Library = makeBuilding('Library', 4);
-    s.base.buildings.Infirmary = makeBuilding('Infirmary', 6);
+    s.base.buildings.Library = makeBuilding('Library');
+    s.base.buildings.Infirmary = makeBuilding('Infirmary');
     const line = (g: GameState) => treeNodes(buildingTree(g, 'Infirmary')).find(n => n.key === 'slot1')!.line;
     expect(line(s)).toBe('+1 Patient place (1 → 2)');
     s.base.buildings.Infirmary.nodes[BEDS_NODE] = 1; s.base.buildings.Infirmary.jobs[1]!.slots = 1;

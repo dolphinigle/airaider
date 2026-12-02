@@ -16,7 +16,7 @@ const WH = P.inventory.building;
 /** A planning game with the Warehouse built, gold, on the base. */
 function warehouse(seed = 1): GameState {
   const s = newGame({ seed });
-  s.base.buildings[WH] = makeBuilding(WH, 9);
+  s.base.buildings[WH] = makeBuilding(WH);
   s.gold = 5000;
   s.screen = { name: 'base' };
   return s;
@@ -85,7 +85,7 @@ describe('the Warehouse (D-0968)', () => {
     const s = newGame({ seed: 1 });
     s.screen = { name: 'base' };
     expect(choices(s).some(c => c.id === 'inventory')).toBe(false);
-    s.base.buildings[WH] = makeBuilding(WH, 9);
+    s.base.buildings[WH] = makeBuilding(WH);
     expect(choices(s).some(c => c.id === 'inventory')).toBe(true);
   });
   it('divides every decay rate by its effectiveness: 1 + 10% a tier step + 10% a Guild Vaults level', () => {

@@ -12,7 +12,9 @@ import { createGuiAi } from '../ai/browser';
 import { ResourcePanel, TopBar, StartScreen, stepToasts } from './shell';
 import { ToastLayer } from './kit';
 import { Board } from './screens/Board';
-import { BaseGrid } from './screens/Base';
+import { Hold, type HoldView } from './hold/Hold';
+import { beforeEndWeek } from './hold/life';
+import { screenPath } from './screens/common';
 import { Run } from './screens/Run';
 import { Reward } from './screens/Reward';
 import { Report } from './screens/Report';
@@ -54,7 +56,7 @@ import { clearRaised, noteRaised } from './raised';
 export const SAVE = 'airaider.v5.save';
 const PREFS = 'airaider.v5.prefs';
 // speed: the quest player's, 2× by default (D-1116); auto: the quest plays on its own, else a click before each fight and claim (D-1103 point 182)
-export interface Prefs { seed: number; speed: 1 | 2 | 4; auto?: boolean }
+export interface Prefs { seed: number; speed: 1 | 2 | 4; auto?: boolean; hold?: Partial<HoldView> } // hold: the hold's view switches (layer, art, foreground, labels)
 const DEFAULT_PREFS: Prefs = { seed: 7, speed: 2, auto: true };
 /** D-0721: leaving the report waits at most this long for the prepared week's quest cards; then the board opens with what landed, its facts
  *  frozen. D-1191: the board is one call, longer than one card's, asked at the End week click */
@@ -65,14 +67,14 @@ const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, J
 /** The stored save as it was written (D-0449: no save migration; the designer: "ignore OLD SAVES"). */
 export function loadSave(): GameState | null {
   try {
-    const raw = localStorage.getItem(SAVE);
-    return raw ? (JSON.parse(raw) as GameState) : null;
+    const raw = localStorage.getItem(SAVE), g = raw ? (JSON.parse(raw) as GameState) : null;
+    return g?.base?.hold?.chest ? g : null; // a save from before the hold and its decorations (D-1200) starts a new game
   } catch { return null; }
 }
 
 /** The GUI's screen per engine screen (the run is drawn apart: it plays its events out). Stub covers any screen without its own file. */
 const SCREENS: Partial<Record<ScreenName, (p: ScreenProps) => JSX.Element>> = {
-  board: Board, base: BaseGrid, reward: Reward, report: Report,
+  board: Board, base: Hold, reward: Reward, report: Report,
   jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, stock: Stock, market: Market, research: Research, prestige: Prestige, training: Training, contracts: Contracts, weekplan: WeekPlan, pens: Pens, chronicle: Chronicle, inventory: Inventory, relics: Relics, factions: Factions, map: WorldMap, paper: Paper, conditions: Conditions, calendar: CalendarScreen,
 };
 
@@ -131,7 +133,7 @@ export function App() {
     if (!g) return null;
     const r = step(g, cmd);
     gameRef.current = r.state;
-    noteRaised(g, r.state); // FT-057 (D-1190): a build or tier waits for its tile's animation on the Base grid
+    noteRaised(g, r.state); // FT-057 (D-1190): a build or tier waits for its room's animation on the hold
     setGame(r.state);
     const said = r.events.filter(e => e.t === 'bark').at(-1);
     setBarkPop(said?.t === 'bark' ? { unit: said.unit, line: said.line, n: Date.now() } : null);
@@ -171,7 +173,21 @@ export function App() {
     else sendNow(c);
   }, [sendNow, continueNow]);
   const closeAsk = useCallback(() => setAsking(null), []);
-  const confirmEnd = useCallback(() => { const a = asking; setAsking(null); if (a) sendNow(a); }, [asking, sendNow]);
+  // D-1200: the hold's week-end beats (goods to the stock, Morale, level-ups) play first, then the week turns; a second confirm waits
+  const ending = useRef(false);
+  const confirmEnd = useCallback(() => {
+    const a = asking; setAsking(null);
+    if (!a || ending.current) return;
+    ending.current = true;
+    void beforeEndWeek().then(() => {
+      ending.current = false;
+      // a door opened while the beats played: back to the base first, then its End week as it stands now
+      const g = gameRef.current;
+      if (g && g.phase === 'plan' && g.screen.name !== 'base') for (const c of screenPath(g, 'base') ?? []) act(c.cmd);
+      const now = gameRef.current, end = now?.phase === 'plan' ? choices(now).find(c => c.cmd.t === 'endWeek') : undefined;
+      if (end) sendNow(end);
+    });
+  }, [asking, sendNow, act]);
 
   const closePull = useCallback(() => setPull(null), []);
   // D-0547: the week the event card was put away for (the shell's own state, not the save: a reload shows it again)
@@ -218,7 +234,7 @@ export function App() {
       <TopBar week={trayOn && endC ? <EndGroup s={game} end={endC} send={send} wait={aiWait} /> : undefined} s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
         onManpower={!showRun && (prestige || game.screen.name === 'prestige') ? () => { askLadder(); if (prestige) send(prestige); } : undefined}
         onMorale={!showRun && toNeeds ? () => { for (const c of needsPath(gameRef.current ?? game) ?? []) act(c.cmd); } : undefined} />
-      <main className={`stagewrap${showRun ? '' : ' withres'}${trayOn ? ' withtray' : ''}`}>
+      <main className={`stagewrap${showRun ? '' : ' withres'}${trayOn ? ' withtray' : ''}${!showRun && game.screen.name === 'base' ? ' wide' : ''}`}>
         {/* D-0451, D-0452 (E-0123): the resource rail; hidden while the run plays, so the battle takes the full width */}
         {!showRun && <ResourcePanel s={game} cs={cs} act={act} send={send} />}
         <div className="stagecol">

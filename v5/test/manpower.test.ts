@@ -82,9 +82,9 @@ describe('D-0815: the overall manpower limit follows the Prestige ladder', () =>
   });
   it.skip('D-0843: a thrall counts 0.5 (a master and four thralls take three), a captive in the pens counts nothing; the top bar figures in both UIs', () => {
     const s = game();
-    s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 8);
-    s.base.buildings[YARD] = makeBuilding(YARD, 9);
-    s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
+    s.base.buildings[QUARTERS] = makeBuilding(QUARTERS);
+    s.base.buildings[YARD] = makeBuilding(YARD);
+    s.base.buildings.Prison ??= makeBuilding('Prison'); // D-1063: the pens are the Prison's
     mercs(s, 1);                                  // 3 starters + 1
     thralls(s, 3);
     s.roster.pens.push(newMerc(s, { captive: true }), newMerc(s, { captive: true }));
@@ -96,7 +96,7 @@ describe('D-0815: the overall manpower limit follows the Prestige ladder', () =>
     expect(v.breakdown).toBe('mercs 4, thralls 3 x 0.5');
     expect(header(s)).toContain('Manpower 5.5 / 8 (mercs 4, thralls 3 x 0.5)');
     expect(header(s)).toContain('+0.4 manpower limit (to 8.4)');
-    expect(limitLines(s)).toEqual(['Mercs 4 of 5 rooms', 'Thralls 3 of 5 cells', `Manpower 5.5 of 8 (mercs 4, thralls 3 x 0.5); the next Prestige rung (◆${rungAt(0)}) raises it to 8.4`]);
+    expect(limitLines(s)).toEqual(['Mercs 4 of 5 beds', 'Thralls 3 of 5 cells', `Manpower 5.5 of 8 (mercs 4, thralls 3 x 0.5); the next Prestige rung (◆${rungAt(0)}) raises it to 8.4`]);
   });
 });
 
@@ -129,8 +129,8 @@ describe('D-0839: the overall limit blocks nothing; rooms and cells still do', (
   });
   it('D-1188: making a thrall over the limit is listed with its warning (the Pit\'s Obedience lesson, both UIs) and converts; nothing blocks it', () => {
     let s = on(game(), 'pens');
-    s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 8);
-    const y = makeBuilding(PIT, 9); s.base.buildings[PIT] = y;
+    s.base.buildings[QUARTERS] = makeBuilding(QUARTERS);
+    const y = makeBuilding(PIT); s.base.buildings[PIT] = y;
     mercs(s, 5);                                  // 8 mercs: at the limit
     const w = s.roster.mercs[0]!;
     w.skills.Intimidation = { star: 4, level: 12, xp: 0 }; w.level = 12; w.morale = 1e9; w.moraleLevel = 12;
@@ -228,9 +228,9 @@ describe('D-0840: over the limit, Morale (Terror) supports ceil(points over x ov
   });
   it.skip('a thrall\'s Terror supports fewer levels too; a captive in the pens is untouched', () => {
     const s = game();
-    s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 8);
-    s.base.buildings[YARD] = makeBuilding(YARD, 9);
-    s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
+    s.base.buildings[QUARTERS] = makeBuilding(QUARTERS);
+    s.base.buildings[YARD] = makeBuilding(YARD);
+    s.base.buildings.Prison ??= makeBuilding('Prison'); // D-1063: the pens are the Prison's
     mercs(s, 5);
     const [t] = thralls(s, 1);                    // 8.5 of 8: 3 levels
     strong(t!);
@@ -280,20 +280,20 @@ describe('D-0809 point 3: past the top tier the rooms and cells go on, at the st
       expect(w(L + 1) / rise(L + 1)).toBeCloseTo((w(L - 1) / rise(L - 1)) * P.base.extraRoomGrowth ** 2);
       // a top-tier building with every room of the ladder: the next is on sale (no "maxed"), and the screens say how much dearer
       const s = game();
-      s.base.buildings.Library = makeBuilding('Library', 7);
+      s.base.buildings.Library = makeBuilding('Library');
       s.base.prestige.held = 1000; s.gold = 1e7;
       for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e5;
-      const b = s.base.buildings[name] ?? (s.base.buildings[name] = makeBuilding(name, 8));
+      const b = s.base.buildings[name] ?? (s.base.buildings[name] = makeBuilding(name));
       Object.assign(b.nodes, { t2: 1, t3: 1, t4: 1, room: L }); b.tier = 4;
-      const caps = name === 'Dormitory' ? P.base.dormRooms : P.base.cells;
-      while (b.rooms.length < caps[4]!) b.rooms.push({ variant: 0, occupant: null });
+      const top = P.base.housing.beds * P.base.housing.band * 4; // D-1200: T4's band
+      while (b.rooms.length < top) b.rooms.push({ variant: 0, occupant: null });
       const st = nodeState(s, b, n);
       expect(st.blocked).toBeNull();
-      expect(pastCapText(s, name)).toMatch(new RegExp(`past the top tier's ${caps[4]} .* this one x${P.base.extraRoomGrowth} the usual price`));
+      expect(pastCapText(s, name)).toMatch(new RegExp(`past the top tier's ${top} .* this one x${P.base.extraRoomGrowth} the usual price`));
       const ev: GameEvent[] = [];
       applyBaseCommand(s, { t: 'buy', building: name, node: 'room' }, ev);
       expect(ev.filter(e => e.t === 'error')).toEqual([]);
-      expect(b.rooms.length).toBe(caps[4]! + 1);
+      expect(b.rooms.length).toBe(top + P.base.housing.beds);
     });
   }
 });
@@ -301,7 +301,7 @@ describe('D-0809 point 3: past the top tier the rooms and cells go on, at the st
 describe('Thrall masters and the mercs-only Jobs', () => {
   it('a thrall cannot be a Thrall master (canWork, the assign command)', () => {
     const s = game();
-    s.base.buildings[TC] = makeBuilding(TC, 8);
+    s.base.buildings[TC] = makeBuilding(TC);
     const [t] = thralls(s, 1);
     expect(canWork(t!, JOBS[TC]![0]!)).toBe(false);
     const ev: GameEvent[] = [];

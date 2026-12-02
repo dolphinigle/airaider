@@ -9,7 +9,7 @@ import type { GameState } from '../src/engine/types';
  *  them that no one works yet (a new game starts with no Jobs and the Work Yard alone). */
 const base = (): GameState => {
   let s = newGame({ seed: 1 }); s.phase = 'plan'; s.screen = { name: 'jobs', from: 'base' }; // D-1179: the starters moved with the RNG stream (no room wants): seed 1 (was 23); D-1109 moved the starters' deal: a seed whose starters can both swap and be refused
-  for (const n of ['Farm', 'Library', 'Mess Hall']) s.base.buildings[n] = makeBuilding(n, Object.keys(s.base.buildings).length);
+  for (const n of ['Farm', 'Library', 'Mess Hall']) s.base.buildings[n] = makeBuilding(n);
   const used = new Set<string>();
   for (const m of s.roster.mercs) {
     const c = choices(s).find(x => x.cmd.t === 'assign' && x.cmd.unit === m.id && !used.has(x.cmd.building));

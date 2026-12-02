@@ -2,6 +2,7 @@
 // path"; L8 base.test B2/B3; L9 base.test B14, P20; L11 base.test B22/B25; L12, L13, L18, L22 roster.test M1–M4; L17 roster.test
 // M21; L19, L20 engine.test "new game", base.test B21; L21 base.test B8/P2; L25 base.test P26/B32, roster.test, engine.test
 // "every listed choice"; L26 the Stock screen (cli/screens/base.ts) and End week's SHORT line (playtest.test r5).
+import { forCmd, forPick } from './board';
 import { traitMoraleOf } from '../src/engine/base/week';
 import { unmetPenaltyOf } from '../src/engine/base/week';
 import { describe, expect, it } from 'vitest';
@@ -13,6 +14,7 @@ import type { Command, GameEvent, GameState } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
 
 function by(s: GameState, id: string): GameState {
+  s = forPick(s, x => x.id === id);
   const c = choices(s).find(x => x.id === id);
   expect(c, `choice ${id} on ${s.phase}/${s.screen.name}: ${choices(s).map(x => x.id).join(' ')}`).toBeDefined();
   const r = step(s, c!.cmd);
@@ -20,7 +22,7 @@ function by(s: GameState, id: string): GameState {
   return r.state;
 }
 const send = (s: GameState, cmd: Command): GameState => {
-  const r = step(s, cmd);
+  const r = step(forCmd(s, cmd), cmd);
   expect(r.events.filter(e => e.t === 'error')).toEqual([]);
   return r.state;
 };
@@ -30,7 +32,7 @@ const on = (s: GameState, name: 'base' | 'market' | 'unknowns' | 'research' | 'b
 /** A new game whose first two mercs work the Farm and the Work Yard. */
 function staffed(seed = 7): GameState {
   const s = newGame({ seed }), [a, b] = s.roster.mercs;
-  s.base.buildings.Farm = makeBuilding('Farm', 3); // the Farm needs Library research (D-0352), so a new game does not start with it
+  s.base.buildings.Farm = makeBuilding('Farm'); // the Farm needs Library research (D-0352), so a new game does not start with it
   s.base.buildings.Farm.jobs[0]!.workers = [a!.id];
   s.base.buildings['Work Yard']!.jobs[0]!.workers = [b!.id];
   return s;
@@ -132,8 +134,8 @@ describe('loop.md checklist: the week', () => {
     for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s0.stock[g] = 1e4;
     applyBaseCommand(s0, { t: 'build', building: 'Library' }, ev);
     s0.base.prestige.held = 1000;
-    s0.base.buildings.Farm = makeBuilding('Farm', 8); // D-0352: the Farm needs research, so the opening has no Farm and the rich-buyer case builds it
-    s0.base.buildings.Market = makeBuilding('Market', 10);
+    s0.base.buildings.Farm = makeBuilding('Farm'); // D-0352: the Farm needs research, so the opening has no Farm and the rich-buyer case builds it
+    s0.base.buildings.Market = makeBuilding('Market');
     newRelic(s0, 1, 10, 'x'); // a relic to sell
     s0.base.research.push('Garden');
     expect(ev.filter(e => e.t === 'error')).toEqual([]);

@@ -2,12 +2,12 @@
 // room or cell. Each tile is its occupant's PortraitCard over the room's placeholder art (the emoji stripe until the room sheet
 // ships, D-0318), with the level badge, the Morale (Terror) gauge from levelGate with the next level's tick and this week's ghost,
 // and ⤒ when the level-up is listed; a press opens the unit (through listed choices: back, the Roster door, its open). D-1179: each
-// bed shows its unit's relic read only (a press opens the Relic menu on it, once the Reliquary stands; no room or cell relic slot). The "+ Room" / "+ Cell" tile buys the
+// bed shows its unit's relic read only (a press opens the Relic menu on it, once the Reliquary stands; no room or cell relic slot). The "+ room" / "+ cell block" tile buys the
 // next one here (the designer, 2026-11-20: PlaceBuys, the listed buy with its price, or why not now) and links to Research (🌳), which keeps it too. The cells add the thralls' three need chips
 // (dreadStatus), each opening its building, the Control line (the Torture Chamber) and the door to the pens (D-1063: the Prison's). Every press is a listed choice or a walk through listed choices.
 
 import type { Choice, Merc } from '../../engine/types';
-import { NEED_GLYPH, TORTURE, activeNodes, choices, controlView, dreadStatus, housingCap, levelGate, limitLines, nodeState, pastCapText, penCap, treeOf } from '../../engine/index';
+import { NEED_GLYPH, P, TORTURE, activeNodes, choices, controlView, dreadStatus, housingCap, levelGate, limitLines, nodeState, pastCapText, penCap, treeOf } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
 import { byId, findChoice } from '../look';
 import { walkToResearch } from '../researchView';
@@ -44,7 +44,7 @@ function Bed({ s, cs, act, m, index, dorm }: Pick<ScreenProps, 's' | 'cs' | 'sen
       <span className="hs-art" aria-hidden="true">{art}</span>
       {m && g
         ? <PortraitCard m={m} size="md" badges={badges} bars={{ [g.stat === 'Terror' ? 'terror' : 'morale']: g }} />
-        : <Slot state="ghost" size="md" icon={dorm ? '🛏️' : '⛓️'} label={dorm ? 'Free room' : 'Free cell'} tip={[dorm ? 'Free room' : 'Free cell', dorm ? 'a hired merc moves in' : 'an upgraded captive moves in']} />}
+        : <Slot state="ghost" size="md" icon={dorm ? '🛏️' : '⛓️'} label={dorm ? 'Free bed' : 'Free cell'} tip={[dorm ? 'Free bed' : 'Free cell', dorm ? 'a hired merc moves in' : 'an upgraded captive moves in']} />}
       {m && <span className="hs-relic"><UnitRelic s={s} u={m} cs={cs} act={act} compact /></span>}
     </div>
   );
@@ -52,7 +52,7 @@ function Bed({ s, cs, act, m, index, dorm }: Pick<ScreenProps, 's' | 'cs' | 'sen
 
 export function Housing({ s, cs, send, act }: ScreenProps) {
   const dorm = s.screen.name === 'dorm', name = dorm ? 'Dormitory' : 'Prison', h = s.base.buildings[name];
-  const Kind = dorm ? 'Room' : 'Cell', icon = dorm ? '🛏️' : '⛓️';
+  const Kind = dorm ? 'Bed' : 'Cell', Room = dorm ? 'room' : 'cell block', icon = dorm ? '🛏️' : '⛓️'; // D-1200: a slot of the hold holds P.base.housing.beds
   if (!h) return <section className="screen hs"><ScreenHead title={name} cs={cs} send={send} /><p className="note">🔒 Not built yet</p></section>;
   const act0 = activeNodes(s, h), node = treeOf(name).find(n => n.kind === 'room'), st = node ? nodeState(s, h, node, act0) : null;
   const cap = housingCap(s, name);
@@ -64,7 +64,7 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
     <section className="screen hs">
       <ScreenHead title={name} cs={cs} send={send} right={
         <Chip icon={icon} n={`${used}/${h.rooms.length}`} tone={full ? 'warn' : 'plain'}
-          tip={[`${Kind}s`, `${h.rooms.length} built, ${used} taken`, cap > h.rooms.length ? `up to ${cap} at this step` : 'more cost extra past the top step', dorm ? 'Each room holds one merc, so rooms cap the roster.' : 'Each cell holds one thrall.']} />
+          tip={[`${Kind}s`, `${h.rooms.length} built, ${used} taken`, cap > h.rooms.length ? `up to ${cap} at this step` : 'more cost extra past the top step', dorm ? 'Each bed holds one merc, so beds cap the roster.' : 'Each cell holds one thrall.']} />
       } />
       <ul className="hs-limits" data-testid="housing-limits">{limitLines(s).map(l => <li key={l}>{l}</li>)}{pastCapText(s, name) && <li className="warn">{pastCapText(s, name)}</li>}</ul>
       {!dorm && <div className="hs-top">
@@ -83,9 +83,9 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
       <div className="grid rooms hs-grid">
         {h.rooms.map((r, i) => <Bed key={i} s={s} cs={cs} send={send} act={act} m={r.occupant ? unitOf(s, r.occupant) : undefined} index={i} dorm={dorm} />)}
         <div className="hs-bed hs-add" data-testid="room-next">
-          <span className="hs-plus" {...tip([`Next ${Kind.toLowerCase()}`, maxed ? `every ${Kind.toLowerCase()} is built` : st?.blocked ? stepWords(st.blocked) : 'buy it here or on its upgrades (🌳)'])}>+ {Kind}</span>
+          <span className="hs-plus" {...tip([`Another ${Room}`, `${P.base.housing.beds} more ${Kind.toLowerCase()}s in a new slot of the hold`, st?.blocked ? stepWords(st.blocked) : 'buy it here or on its upgrades (🌳)'])}>+ {Room} ({P.base.housing.beds} {Kind.toLowerCase()}s)</span>
           {/* the designer, 2026-11-20: "you should be able to buy a room directly from dormitory, instead of in research" */}
-          {maxed ? <span className="note">every {Kind.toLowerCase()} is built</span> : <PlaceBuys s={s} name={name} cs={cs} send={send} />}
+          {maxed ? <span className="note">every {Room} is built</span> : <PlaceBuys s={s} name={name} cs={cs} send={send} />}
           <span data-testid="room-research"><IconBtn icon="🌳" tip={['Upgrades', `the ${name}'s own upgrades`]} onClick={research} /></span>
         </div>
       </div>

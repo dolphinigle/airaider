@@ -16,7 +16,7 @@ let s = newGame({ seed: Number(process.argv[3] ?? 4) });
 while (!(s.phase === 'plan' && s.screen.name === 'board')) { const c = autoPick(s, choices(s)); if (!c) break; s = step(s, c.cmd).state; }
 const w = s.base.buildings['War Room'];
 if (w) { w.tier = Math.max(w.tier, 3) as typeof w.tier; Object.assign(w.nodes, { t2: 1, t3: 1, 'special:Medium quests': 1, 'special:Hard quests': 1 }); }
-const a = (s.base.buildings.Arsenal ??= makeBuilding('Arsenal', 40));
+const a = (s.base.buildings.Arsenal ??= makeBuilding('Arsenal'));
 a.tier = 3; a.nodes.t2 = 1; a.nodes.t3 = 1;
 for (const d of BATTLE_ITEMS) if (d.tier <= 3) a.nodes[`special:${d.unlock}`] = 1;
 for (const g of new Set(BATTLE_ITEMS.flatMap(d => d.goods))) s.stock[g] = 60;

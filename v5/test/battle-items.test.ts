@@ -1,6 +1,7 @@
 // The quest rework (D-0991, the Quest Rework artifact), the new goods (D-0989, D-0992, D-0993) and consumable drops (D-0996):
 // the goods and their buildings, the Arsenal, packing on the quest screen with the upkeep from the week's stock, the items in the
 // fight, the nightmare's elite mods, the board's ladder, easy quests of two, the drops and the rarity scale.
+import { forCmd } from './board';
 import { describe, expect, it } from 'vitest';
 import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_MODS, P, choices, effLevel, itemGold, itemLabel, itemTier, newGame, starRarity, starTier, step } from '../src/engine/index';
 import type { Command, FightInput, FightMerc, Foe, GameState, Merc, Quest } from '../src/engine/types';
@@ -17,11 +18,11 @@ import { checkChance } from '../src/engine/quest/run';
 import { seedRng } from '../src/engine/rng';
 import { openHard, openMedium, openNightmare } from './unlock-helpers';
 
-const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cmds) { const r = step(s, c); if (r.events.some(e => e.t === 'error')) throw new Error(JSON.stringify(r.events)); s = r.state; } return s; };
+const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cmds) { const r = step(forCmd(s, c), c); if (r.events.some(e => e.t === 'error')) throw new Error(JSON.stringify(r.events)); s = r.state; } return s; };
 const diffs = (s: GameState): string[] => s.quest.board.map(q => q.difficulty);
 /** A built Arsenal at `tier` with every listed upgrade bought. */
 function arsenal(s: GameState, tier: number, unlocks: string[]): GameState {
-  const b = (s.base.buildings[P.items.building] ??= makeBuilding(P.items.building, 90));
+  const b = (s.base.buildings[P.items.building] ??= makeBuilding(P.items.building));
   b.tier = tier as 1 | 2 | 3 | 4;
   for (let t = 2; t <= tier; t++) b.nodes[`t${t}`] = 1;
   for (const u of unlocks) b.nodes[`special:${u}`] = 1;

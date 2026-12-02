@@ -67,7 +67,7 @@ export { ATTR_GLYPH, BASE_GLYPH, BATTLE_GLYPH, ELEMENT_GLYPH, GENDER_GLYPH, ICON
 export type { IconShape } from './data';
 export { HAZARD_FAMILY, HAZARD_KINDS, HAZARD_WORD, LOCATIONS, LOCATION_TYPES, PRIZE_HOLDS, WEATHER_LABEL, locationOf, type Curio, type HazardKind, type Location, type LocationType, type PrizeHold, type Room, type RoomCover, type RoomHost } from './data';
 export { graceLine, graceShort, graceView } from './base'; // D-1103 point 612: the Prestige grace pool
-export { limitAfter, manpowerWords, nextRung, rung, rungAt, rungFor, rungManpower, rungsPaid, standingAt, standingOf } from './base';
+export { limitAfter, manpowerWords, nextRung, rung, rungAt, rungFor, rungReward, rungManpower, rungsPaid, standingAt, standingOf } from './base';
 export { DECAY_NODE, warehouseE, decayFactor, decayLevels, decayRate, decayText, goldDecay, goodDecay } from './base'; // D-0790
 export { CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES } from './base'; // D-1068
 export { RELIQUARY, TYPE_NOTICE, SKILL_NOTICE, canHoldRelic, holderOf, relicChoices, relicHolders, relicMenuOpen, relicMorale, relicOf, relicsInUse, relicWorks, takeOffPreview, thrallRelicsOpen, worksFrom } from './base'; // D-1179
@@ -76,7 +76,8 @@ export type { Rung, RungView } from './base';
 export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, levelsLost, levelsLostAt, manpowerFits, manpowerOver, manpowerWarn, overLine, overWarning, pastCapText, syncOver, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './base'; // D-0813, D-0815, D-0812 point 3
 export type { ControlView, ManKind, ManpowerView } from './base';
 export type { JobWho, AccessView } from './base';
-export { basePlots, buildingOutput, healFee, healFeeText, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse } from './base';
+export { OPEN_SLOT, canOpen, cellKey, firstSlotFor, floorName, frontier, holdOrder, moveWhy, openPrice, parseCell, placeWhy, slotOf, span, stairClamp, walkSpan, type Cell } from './base'; // D-1200: the hold
+export { buildingOutput, healFee, healFeeText, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse } from './base';
 export {
   SHORTAGE_RULE, LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, recipeText, recipeViews, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, goodLevel, levelCap, levelText, accessLock, accessView, goodAccess, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, buildGate, buildPrice, buildId, researchId, canWork, jobWho, whoRefused, whoRefusedText, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, topUpFor, projectDims,
   researchCost, researchOpen, servedItems, shortOf, treeOf, unlockedGoods, NEED_OF, AUTO_NODE, BEDS_NODE, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, workJob, autoNodeCost, autoNodeReady, autoOn,
@@ -142,7 +143,7 @@ export type { EndWeekGood, EndWeekLane, EndWeekSummary } from './week/summary';
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts' | 'inventory' | 'factions'> = {
   open: 'week', back: 'week', endWeek: 'week', continue: 'week',
   build: 'base', buy: 'base', buyAndUpgrade: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', kinTick: 'base', kinScope: 'base', kinStrength: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', assign: 'base', unassign: 'base',
-  lesson: 'base', endLesson: 'base', access: 'base', accessMode: 'base', accessRecruits: 'base', giveRelic: 'base', takeRelic: 'base', relicNotice: 'base', relicMaterial: 'base', theme: 'base', makeUntil: 'base', place: 'base',
+  lesson: 'base', endLesson: 'base', access: 'base', accessMode: 'base', accessRecruits: 'base', giveRelic: 'base', takeRelic: 'base', relicNotice: 'base', relicMaterial: 'base', theme: 'base', makeUntil: 'base', openSlot: 'base', move: 'base', stair: 'base', decor: 'base',
   dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', toPens: 'roster', starUp: 'roster', edit: 'roster', artDrawn: 'roster', artKeep: 'roster',
   selectQuest: 'quest', squad: 'quest', packItem: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',
   target: 'quest', buyGoods: 'quest', sell: 'quest',
@@ -152,12 +153,12 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   raceSearch: 'factions',
 };
 /** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */
-const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'place', 'paint', 'buyGoods', 'edit', 'artDrawn']); // free text (D-1216's edits); the regenerate's art (D-1215); D-0324's make-until target, a base plot and D-0549's tile paint take any number (any tile, any good)
+const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'move', 'stair', 'decor', 'paint', 'buyGoods', 'edit', 'artDrawn']); // free text (D-1216's edits); the regenerate's art (D-1215); D-0324's make-until target, D-1200's room move, stair slide and decoration spot and D-0549's tile paint take any number (any slot, any spot, any tile, any good)
 
 /** loop.md "The opening" (D-0298, D-0307, D-0309): the starting base, 3 starters (2 fighters), gold and goods, the first board. */
 export function newGame(opts: NewGameOpts): GameState {
   const s: GameState = {
-    v: 5, seed: opts.seed, rng: seedRng(opts.seed), week: 1, phase: 'plan', screen: { name: 'board' },
+    v: 5, seed: opts.seed, rng: seedRng(opts.seed), week: 1, phase: 'plan', screen: { name: 'base' }, // D-1199: the hold is the main screen; the quest board is one door away
     gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] }, events: { active: [], past: [], keysDone: [] }, contracts: newContracts(), calendar: { startAt: P.calendar.startAt }, inv: newInventory(),
     report: null, history: [], tally: {}, nextId: 1,
     map: settleBase(opts.seed), // D-1125: the base's random spot on the world map (hashed from the seed, no s.rng draw)

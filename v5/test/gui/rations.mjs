@@ -32,16 +32,20 @@ const shot = async (name, full = true) => { const f = join(OUT, `r${String(++n).
 const click = sel => page.locator(sel).first().click();
 const check = (ok, what) => { if (!ok) { fails.push(what); console.log(`FAIL: ${what}`); } else console.log(`ok: ${what}`); };
 const panel = page.locator('[data-testid="respanel"]');
-const load = async (file, wait = '.tile') => {
+const load = async (file, wait = '[data-testid="hold"]') => {
   await page.goto(URL);
   await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), readFileSync(join(DIR, file), 'utf8'));
   await page.reload();
   await click('button:has-text("Continue")');
+  // D-1126: the week's headline, then its paper, open over the screen first: put them away
+  await page.waitForTimeout(600);
+  if (await page.locator('.k-modal-layer button:has-text("Begin")').count()) { await page.locator('.k-modal-layer button:has-text("Begin")').first().click(); await page.waitForTimeout(400); }
+  if (await page.locator('[data-testid="paper"]').count()) await click('.shead button:has-text("←")');
   await page.waitForSelector(wait);
 };
 /** An element's words: its text and every tip in it (the End-week dock's warnings are icon chips with their sentence in the tip). */
 const tips = loc => loc.first().evaluate(e => [e.innerText, ...[e, ...e.querySelectorAll('[data-tip]')].map(x => x.getAttribute('data-tip') ?? '')].join(' '));
-const toBase = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('.tile'); };
+const toBase = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('[data-testid="hold"]'); };
 
 // 1. a new game: the panel at the top left, collapsed, the five rations and the groups, each with this week's change
 await page.goto(URL);
@@ -51,6 +55,12 @@ await click('[data-testid="options-btn"]'); // the seed is in the ⚙ Options dr
 await page.fill('input.seed', '7');
 await page.keyboard.press('Escape');
 await click('[data-testid="new-game"]');
+// D-1199: a new game opens on the hold (the week's paper over it first); the quest board is the hold's Quests door
+await page.waitForSelector('[data-testid="hold"], [data-testid="paper"]');
+await page.waitForTimeout(400);
+if (await page.locator('.k-modal-layer button:has-text("Begin")').count()) { await page.locator('.k-modal-layer button:has-text("Begin")').first().click(); await page.waitForTimeout(400); }
+if (await page.locator('[data-testid="paper"]').count()) await page.locator('.shead button:has-text("←")').first().click();
+await page.locator('[data-door="board"] button').first().click();
 await page.waitForSelector('[data-testid="poster"]');
 check((await panel.count()) === 1 && await panel.isVisible(), 'the resource panel is on the board');
 const box = await panel.boundingBox(), stage = await page.locator('.stagecol').boundingBox();
@@ -61,7 +71,7 @@ check(/Food/.test(txt) && /Water/.test(txt) && /Herbs/.test(txt) && /Linen/.test
 check(/[−+▲▼]\d/.test(txt) && /wk/.test(txt), "the rows show this week's change and the weeks of stock left");
 await shot('board-panel');
 await click('[data-testid="skip"]');
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await shot('base-panel');
 
 // 2. pressed: each row's details (made, used, after, where it is made) on a second line, the panel's width unchanged; pressed again: hidden
@@ -83,7 +93,7 @@ await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week as
 await page.waitForSelector('button:has-text("Next week ▸")');
 await shot('report-panel');
 await click('button:has-text("Next week ▸")');
-await page.waitForSelector('[data-testid="poster"]');
+await page.waitForSelector('[data-testid="hold"], [data-testid="paper"]'); // D-1199: the next week opens on the hold (its paper over it)
 const after = await page.locator('[data-testid="ration-Drink"]').innerText();
 check(before !== after, `the Drink row moved after a week (${before.replace(/\s+/g, ' ')} → ${after.replace(/\s+/g, ' ')})`);
 

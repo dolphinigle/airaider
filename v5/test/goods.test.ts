@@ -58,7 +58,7 @@ describe('D-0871: one tile, one recipe', () => {
     expect(tileLabel('meal/vegetables+eggs+fish')).toBe('meal ← vegetables + eggs + fish');
   });
   it('a tile draws only its own recipe; short of its inputs it is skipped though another recipe could run', () => {
-    const s = newGame({ seed: 1 }), b = makeBuilding('Alchemy Lab', 20);
+    const s = newGame({ seed: 1 }), b = makeBuilding('Alchemy Lab');
     s.base.buildings['Alchemy Lab'] = b;
     s.stock = { flax: 10, fish: 0 };
     b.tiles = ['oil/fish', 'oil/flax'];
@@ -70,13 +70,13 @@ describe('D-0871: one tile, one recipe', () => {
   it('paint takes a recipe key, and refuses a bare good with several recipes', () => {
     const s = newGame({ seed: 1 });
     s.phase = 'plan';
-    s.base.buildings.Kitchen = makeBuilding('Kitchen', 20);
+    s.base.buildings.Kitchen = makeBuilding('Kitchen');
     expect(run(s, { t: 'paint', building: 'Kitchen', tile: 0, good: 'gruel' }).some(e => e.t === 'error')).toBe(true);
     expect(run(s, { t: 'paint', building: 'Kitchen', tile: 0, good: 'gruel/vegetables+water' }).some(e => e.t === 'error')).toBe(false);
     expect(s.base.buildings.Kitchen!.tiles[0]).toBe('gruel/vegetables+water');
   });
   it('the Auto planner paints the recipe whose inputs are in stock, the cheaper first', () => {
-    const s = newGame({ seed: 1 }), b = makeBuilding('Kitchen', 20);
+    const s = newGame({ seed: 1 }), b = makeBuilding('Kitchen');
     s.base.buildings.Kitchen = b;
     b.tiles = [null];
     s.stock = { grain: 5, vegetables: 5, water: 5 };

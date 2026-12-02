@@ -46,13 +46,19 @@ await click('[data-testid="options-btn"]'); // the seed is in the ⚙ Options dr
 await page.fill('input.seed', SEED);
 await page.keyboard.press('Escape');
 await click('[data-testid="new-game"]'); // New company
+// D-1199: the week opens on the hold (the week's paper or its headline over it first); the quest board is its Quests door
+await page.waitForSelector('[data-testid="hold"], [data-testid="paper"]');
+await page.waitForTimeout(400);
+if (await page.locator('.k-modal-layer button:has-text("Begin")').count()) { await page.locator('.k-modal-layer button:has-text("Begin")').first().click(); await page.waitForTimeout(400); }
+if (await page.locator('[data-testid="paper"]').count()) await page.locator('.shead button:has-text("←")').first().click();
+await page.locator('[data-door="board"] button').first().click();
 await page.waitForSelector('[data-testid="poster"]');
 await shot('board');
 await click('[data-testid="poster"] >> nth=0');
 await click('[data-testid="squad-fill"]');
 await shot('board-squad');
 await click('[data-testid="squad-send"]');
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 // staff two Jobs through the Job board's '+' slots (each opens the picker of the listed assign choices)
 await click('[data-door="jobs"]');
 await page.waitForSelector('[data-testid="job-tile"]');
@@ -64,9 +70,9 @@ for (let i = 0; i < 2; i++) {
   await page.waitForTimeout(150);
 }
 await click('.shead button:has-text("←")'); // ← Back (its destination in the tip)
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await shot('base');
-await click('.tile.add');
+await click('[data-testid="build-open"]');
 await shot('base-build');
 await page.keyboard.press('Escape'); // the Build palette is a drawer
 await click('button:has-text("End week")');
@@ -102,16 +108,22 @@ await shot('report');
   if (upN ? key !== String(upN) : key) errors.push(`report skill level-ups: ${upN} lines, key '${key}'`);
 }
 await click('button:has-text("Next week ▸")');
+// D-1199: the week opens on the hold (the week's paper or its headline over it first); the quest board is its Quests door
+await page.waitForSelector('[data-testid="hold"], [data-testid="paper"]');
+await page.waitForTimeout(400);
+if (await page.locator('.k-modal-layer button:has-text("Begin")').count()) { await page.locator('.k-modal-layer button:has-text("Begin")').first().click(); await page.waitForTimeout(400); }
+if (await page.locator('[data-testid="paper"]').count()) await page.locator('.shead button:has-text("←")').first().click();
+await page.locator('[data-door="board"] button').first().click();
 await page.waitForSelector('[data-testid="poster"]');
 await shot('board-week2');
 await click('[data-testid="skip"]');
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await click('[data-door="jobs"]');
 await page.waitForSelector('[data-testid="job-tile"]');
 await shot('jobs');
 await click('.shead button:has-text("←")'); // ← Back (its destination in the tip)
 await page.setViewportSize({ width: 390, height: 844 });
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await shot('base-phone');
 
 await browser.close();

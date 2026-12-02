@@ -15,9 +15,9 @@ mkdirSync(dir, { recursive: true });
 const make = (): GameState => {
   const s = newGame({ seed: 11 });
   s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 30; s.gold = 900;
-  s.base.buildings.Library = makeBuilding('Library', 4);
-  s.base.buildings.Smithy = makeBuilding('Smithy', 5);
-  s.base.buildings.Market = makeBuilding('Market', 6);
+  s.base.buildings.Library = makeBuilding('Library');
+  s.base.buildings.Smithy = makeBuilding('Smithy');
+  s.base.buildings.Market = makeBuilding('Market');
   s.events.active = [];
   return s;
 };

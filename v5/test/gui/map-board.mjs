@@ -117,7 +117,7 @@ const sameSet = (a, b) => a.length === b.length && [...a].sort().join() === [...
   check(seen.length > 0 && seen.every(w => w.shown), 'the walkers are in view and no card covers them');
   await page.screenshot({ path: join(OUT, 'map-board-walk.png') });
   const t0 = Date.now();
-  await page.waitForSelector('.tile', { timeout: 15000 });
+  await page.waitForSelector('[data-testid="hold"]', { timeout: 15000 });
   check(Date.now() - t0 < 9000, `the base opens after the send-off (${Date.now() - t0 + 1600} ms after Send)`);
   // the week to its reward: the walk home on the map strip
   if (process.argv.includes('--home')) {

@@ -77,7 +77,7 @@ await page.locator('[data-testid="squad-send"]').click();
 await page.waitForTimeout(300);
 h = await heardSince(n);
 check(h.length > 0, `sending the squad sounds (heard: ${h.join(' ')})`);
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await page.locator('button:has-text("End week")').first().click();
 n = (await audio()).heard.length;
 await page.locator('[data-testid="ew-confirm"]').click();

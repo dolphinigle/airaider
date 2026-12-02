@@ -64,7 +64,7 @@ export function calib(seeds: number, weeks: number, opts: { every: number; runs:
   for (let seed = opts.from; seed < opts.from + seeds; seed++) {
     let s = newGame({ seed }), last = 0, guard = 0;
     while (s.history.length < weeks && guard++ < weeks * P.week.maxStepsPerWeek) {
-      if (s.phase === 'plan' && s.screen.name === 'board' && !s.quest.plan.quest && s.week !== last) {
+      if (s.phase === 'plan' && !s.quest.plan.quest && s.week !== last) {
         last = s.week;
         if (s.week % opts.every === 0) for (const q of s.quest.board) {
           if (s.roster.mercs.length < q.size) continue;
@@ -126,7 +126,7 @@ export function curve(seeds: number, weeks: number, opts: { every: number; from:
     let s = newGame({ seed }), last = 0, guard = 0, size = 0;
     const around: { week: number; size: number; odds: string }[] = [];
     while (s.history.length < weeks && guard++ < weeks * P.week.maxStepsPerWeek) {
-      if (s.phase === 'plan' && s.screen.name === 'board' && !s.quest.plan.quest && s.week !== last) {
+      if (s.phase === 'plan' && !s.quest.plan.quest && s.week !== last) {
         last = s.week;
         const sz = s.quest.board[0]?.size ?? 1;
         if (sz !== size) { steps.push(`seed ${seed} week ${s.week}: squad ${size} → ${sz}`); size = sz; }

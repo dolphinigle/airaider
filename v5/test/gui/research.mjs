@@ -1,6 +1,6 @@
 // GUI check, the build menu and a building's own upgrade screen (docs/design/research-screen.md; D-1192, FT-056): a real base (seed 3
 // played by the auto-player; `npx tsx test/gui/research-save.ts <dir> [--weeks 30]` writes it). At 1280 x 900 (the game's window)
-// and 1024 x 768: the + plot opens the build menu ("which building do you want to build?", a tree from the centre, D-1103 point 797), which fits without a scroll, its nodes apart; a node's
+// and 1024 x 768: the hold's New building button opens the build menu ("which building do you want to build?", a tree from the centre, D-1103 point 797), which fits without a scroll, its nodes apart; a node's
 // face opens that building's own screen greyed with Build first; a built building's screen (the one with the most nodes) fits one view;
 // picking a node fills the side panel with the engine's before and after; a buy flips it; no "Tier", no sideways scroll.
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/research.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/]
@@ -46,17 +46,17 @@ for (const [width, height] of [[1280, 900], [1024, 768]]) {
   await page.evaluate(s => { localStorage.setItem('airaider.v5.save', s); }, SAVE);
   await page.reload();
   await click('button:has-text("Continue")');
-  await page.waitForSelector('[data-testid="paper"], .tile');
+  await page.waitForSelector('[data-testid="paper"], [data-testid="hold"]');
   if (await page.locator('[data-testid="paper"]').count()) await page.locator('.shead button:has-text("←")').first().click();
-  await page.waitForSelector('.tile');
+  await page.waitForSelector('[data-testid="hold"]');
   await page.waitForTimeout(1200); // the week's events modal opens a moment after the Base
   const begin = page.locator('.k-modal-layer button:has-text("Begin")');
   if (await begin.count()) { await begin.first().click(); await page.locator('.k-modal-layer').first().waitFor({ state: 'detached' }); await page.waitForTimeout(300); }
-  if (await page.locator('[data-testid="paper"]').count()) { await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('.tile'); }
+  if (await page.locator('[data-testid="paper"]').count()) { await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('[data-testid="hold"]'); }
   check((await page.locator('[data-door="research"]').count()) === 0, 'no Research door on the Base (D-1192: the build menu replaces it)');
 
   // 1. the build menu
-  await click('[data-testid="plot"]');
+  await click('[data-testid="build-open"]');
   await page.waitForSelector('[data-testid="build-tree"]');
   const lanes = await page.locator('[data-testid="build"] .bt-sector').count();
   check(lanes === 6, `the build tree has its six sectors, each named (${lanes})`); // D-1103 point 797
@@ -87,11 +87,11 @@ for (const [width, height] of [[1280, 900], [1024, 768]]) {
   await noTier('unbuilt'); await noSideScroll('unbuilt'); await fits('unbuilt');
   await shot(`unbuilt-${name.replace(/\W+/g, '')}`);
   await click('.shead button:has-text("Back"), .shead button:has-text("←")');
-  await page.waitForSelector('.tile');
+  await page.waitForSelector('[data-testid="hold"]');
 
   // 3. the built building with the most nodes: its board fits one view
-  const big = await page.evaluate(() => [...document.querySelectorAll('.tile[data-building]')].map(t => t.getAttribute('data-building')));
-  await click('[data-testid="plot"]');
+  const big = await page.evaluate(() => [...document.querySelectorAll('.hroom[data-building]')].map(t => t.getAttribute('data-building')));
+  await click('[data-testid="build-open"]');
   await page.waitForSelector('[data-testid="build-tree"]');
   let best = null, most = -1, buyable = null;
   for (const b of big) {
@@ -105,8 +105,8 @@ for (const [width, height] of [[1280, 900], [1024, 768]]) {
     if (k > most) { most = k; best = b; }
     if (!buyable && await page.locator('[data-testid="rs-tree"] [data-state="ready"]:not([data-node^="gold"])').count()) buyable = b;
     await click('.shead button:has-text("Back"), .shead button:has-text("←")');
-    await page.waitForSelector('.tile');
-    await click('[data-testid="plot"]');
+    await page.waitForSelector('[data-testid="hold"]');
+    await click('[data-testid="build-open"]');
     await page.waitForSelector('[data-testid="build-tree"]');
   }
   check(!!best, `a built building opens from the build menu (${best}, ${most} nodes)`);
@@ -117,8 +117,8 @@ for (const [width, height] of [[1280, 900], [1024, 768]]) {
   // a building with a buy ready: pick it, buy it, it flips
   check(!!buyable, `a built building has a buy ready (${buyable})`);
   if (buyable && buyable !== best) {
-    await click('.shead button:has-text("Back"), .shead button:has-text("←")'); await page.waitForSelector('.tile');
-    await click('[data-testid="plot"]'); await page.waitForSelector('[data-testid="build-tree"]');
+    await click('.shead button:has-text("Back"), .shead button:has-text("←")'); await page.waitForSelector('[data-testid="hold"]');
+    await click('[data-testid="build-open"]'); await page.waitForSelector('[data-testid="build-tree"]');
     await page.locator(`[data-testid="built-${buyable}"]`).first().click(); await page.locator('[data-testid="bm-open"]').click(); await page.waitForSelector(`[data-testid="rs-tree"][data-building="${buyable}"]`);
   }
   const ready = page.locator('[data-testid="rs-tree"] [data-state="ready"]:not([data-node^="gold"])');

@@ -26,7 +26,7 @@ const click = sel => page.locator(sel).first().click();
 await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), saveText);
 await page.reload();
-await click('button:has-text("Continue")'); await page.waitForSelector('.tile');
+await click('button:has-text("Continue")'); await page.waitForSelector('[data-testid="hold"]');
 await click('[data-door="board"]'); await page.waitForSelector('[data-testid="poster"]');
 if (await page.locator('[data-testid="squad-fill"]').count() === 0 && await page.locator('button[data-testid="poster"]').count()) await click('button[data-testid="poster"]');
 for (let k = 0; k < 6; k++) { // fill the squad: add tiles until the count stops growing
@@ -37,7 +37,7 @@ for (let k = 0; k < 6; k++) { // fill the squad: add tiles until the count stops
   if ((await page.locator('.qb-tile.on').count()) <= n0) break;
 }
 await page.screenshot({ path: join(OUT, 'squad.png') });
-await click('[data-testid="squad-send"]'); await page.waitForSelector('.tile');
+await click('[data-testid="squad-send"]'); await page.waitForSelector('[data-testid="hold"]');
 await click('button:has-text("End week")');
 await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
 await page.waitForSelector('.qstage .actor', { timeout: 30000 });

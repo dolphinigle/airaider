@@ -1,8 +1,9 @@
 // The base system against the Build checklists of docs/design/base.md (B#) and prestige.md (P#).
+import { toBoard } from './board';
 import balanceJson from '../src/engine/data/balance.json';
 import { describe, expect, it } from 'vitest';
 import { unmetPenaltyOf } from '../src/engine/base/week';
-import { openBeds } from './unlock-helpers';
+import { openBeds, roomyHold } from './unlock-helpers';
 import { makeBuilding as mkBuilding } from '../src/engine/base/actions';
 import { FOOD_GOODS, MAP_BIO, choices, effLevel, newGame, P, rung, rungFor, step, workW } from '../src/engine';
 import {
@@ -16,7 +17,7 @@ import { healFee } from '../src/engine/base/week';
 import { clone } from '../src/engine/util';
 import { applyEff, buildingMods, entryEffs, shortOf } from '../src/engine/base/rules';
 import { toggleShown } from '../src/engine/base/wp';
-import { inputUnits, itemDrawShare, itemPoints, rationDraw, stallGold } from '../src/engine/base/tree';
+import { housingCapAt, inputUnits, itemDrawShare, itemPoints, rationDraw, stallGold } from '../src/engine/base/tree';
 import { servicePoints } from '../src/engine/base/wp';
 import { questBudget, questWp } from '../src/engine/quest/board';
 import type { BaseCommand, GameEvent, GameState, Merc, Relic } from '../src/engine/types';
@@ -29,7 +30,7 @@ P.base.placeTier = {}; P.base.needStanding = 0; // each test file runs in its ow
 const RICH = new WeakSet<GameState>(), PLAIN = new WeakSet<Merc>();
 /** A new game with plenty of gold, building goods and Prestige (kept through weeks), the Library built. */
 function rich(seed = 1): GameState {
-  const s = newGame({ seed });
+  const s = roomyHold(newGame({ seed }));
   s.map = { base: MAP_BIO.indexOf('plains'), moved: null }; // D-1125: a Plains base (no biome effect), so the tile sums read their own formula (the biome's: world-map.test.ts)
   s.gold = 1e6;
   s.phase = 'plan';
@@ -397,7 +398,7 @@ describe('work and production (B9–B14, B28)', () => {
       const s = rich(), [a, b] = s.roster.mercs.map(m => plain(m, { Nature: 3, Athletics: 3 }));
       run(s, { t: 'assign', unit: a!.id, building: 'Farm', job: 0 });
       run(s, { t: 'assign', unit: b!.id, building: 'Work Yard', job: 0 });
-      if (flip) Object.values(s.base.buildings).forEach(x => { x.pos = 100 - x.pos; });
+      if (flip) { const h = s.base.hold.slots, g = [0, 1, 2, 3, 4].map(c => h[`${c},0`]!); g.forEach((v, c) => { h[`${4 - c},0`] = v; }); } // D-1200: the ground floor reversed
       week(s);
       return s;
     };
@@ -568,14 +569,14 @@ describe('Morale and Terror (B21–B26)', () => {
 });
 
 describe('housing, relics, theme (B15–B17, B27)', () => {
-  it('B27: each room adds 1 to max mercs; housing has no Job, consumption or effectiveness node', () => {
+  it('B27: each room adds its beds to max mercs (D-1200); housing has no Job, consumption or effectiveness node', () => {
     const s = rich(), free = freeRooms(s);
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
-    expect(freeRooms(s)).toBe(free + 1);
+    expect(freeRooms(s)).toBe(free + P.base.housing.beds);
     expect(treeOf('Dormitory').some(n => n.id === 'eff')).toBe(false);
     expect(JOBS.Prison).toEqual([]); // D-1136: the Prison is housing only; the Dormitory serves Quarters with its Maid (point 542)
     expect(JOBS.Dormitory!.map(j => j.name)).toEqual(['Maid']);
-    while (s.base.buildings.Dormitory!.rooms.length < P.base.dormRooms[1]!) run(s, { t: 'buy', building: 'Dormitory', node: 'room' }); // the T1 max
+    while (s.base.buildings.Dormitory!.rooms.length < housingCapAt(1)) run(s, { t: 'buy', building: 'Dormitory', node: 'room' }); // the T1 max
     expect(refused(s, { t: 'buy', building: 'Dormitory', node: 'room' })).toBe(true);
     run(s, { t: 'buy', building: 'Dormitory', node: 't2' });
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
@@ -735,7 +736,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
   it.skip('P13: repeatable nodes buy up to max and cost only the next copy (D-0809 point 3: a room has no max, the price past the cap is the cap)', () => {
     const s = rich(), room = treeOf('Dormitory').find(n => n.id === 'room')!;
     expect(room.max).toBeNull();
-    expect(room.copyTiers).toHaveLength(P.base.dormRooms[4]! - P.base.dormRooms[0]!);
+    expect(room.copyTiers).toHaveLength(P.base.housing.band * 4 - 1);
     const c0 = nodeCost('Dormitory', room, 0), c1 = nodeCost('Dormitory', room, 1);
     expect(c1.prestige).toBe(P.prestige.roomPrestige); expect(c0.prestige).toBe(P.prestige.roomPrestige); // E-0357 (D-0854): a room holds a flat P.prestige.roomPrestige (0), not 1 + copies
     expect(c1.gold).toBeGreaterThan(c0.gold);
@@ -897,7 +898,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(s.base.prestige.sources['Guild Hall']!).toBeGreaterThan(before);
   });
   it('P26, D-1192: the build menu opens each building\'s own upgrade screen, and that screen its card', () => {
-    let s = newGame({ seed: 4 });
+    let s = toBoard(newGame({ seed: 4 }));
     s = step(s, choices(s).find(c => c.id === 'skip')!.cmd).state;
     s = step(s, choices(s).find(c => c.cmd.t === 'build' && c.cmd.building === 'Library')!.cmd).state; // the Library
     s.base.prestige.held = 40; // D-0363: a standing base holds no Prestige; the tree's buys need a held level
@@ -913,7 +914,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(choices(s).some(c => c.cmd.t === 'buy')).toBe(true);
   });
   it('P26 / B32: the base screens play as text: every listed base choice steps without an error', () => {
-    let s = newGame({ seed: 4 });
+    let s = toBoard(newGame({ seed: 4 }));
     s = step(s, choices(s).find(c => c.id === 'skip')!.cmd).state;
     expect(s.screen.name).toBe('base');
     s.gold = 5000; s.stock.wood = 500;
@@ -939,7 +940,7 @@ describe('goods (B19, B20, B31)', () => {
     s.stock.vegetables = 500;
     expect(sellables(s).map(x => String(x.kind))).not.toContain('goods');
     expect(sellables(s).some(x => x.name.includes('vegetables') || x.name.includes('wood'))).toBe(false);
-    s.base.buildings.Market ??= mkBuilding('Market', 30);
+    s.base.buildings.Market ??= mkBuilding('Market');
     expect(stallGoods(s)).toContain('wood'); // D-1138: T1 Materials come with the Market
     expect(stallCost(s, 'wood', 5)).toBe(Math.round(P.quest.goodsMarkup[0]! * 5 * goodValue('wood') * P.base.wpToGold)); // D-0800: the one value; D-1085: wood's tier-1 markup
   });
@@ -960,7 +961,7 @@ describe('D-0800: one value for every price, the cheapest recipe, toggles charge
   it('the Market prices every goods ware at the markup over its value, so the stall never sells at or below the making cost', () => {
     const s = rich();
     for (const b of ['Mine', 'Smithy', 'Laboratory', 'Workshop']) if (!s.base.buildings[b]) { run(s, { t: 'build', building: b }); }
-    s.base.buildings.Market ??= mkBuilding('Market', 30); // D-1122: the Market's own tier is the top tier of the goods it sells
+    s.base.buildings.Market ??= mkBuilding('Market'); // D-1122: the Market's own tier is the top tier of the goods it sells
     for (const b of Object.values(s.base.buildings)) b.tier = 4; // every tier's goods on the stall
     const m = s.base.buildings.Market!; // D-1138: every family's upgrade bought
     for (const n of treeOf('Market')) m.nodes[n.id] = 1;

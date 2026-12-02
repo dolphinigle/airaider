@@ -33,7 +33,7 @@ function boardTickets(s: GameState, n: number): { tickets: Ticket[]; slots: numb
 describe('D-0426 item 4: drops are gated by the feature and rare', () => {
   it('no captive without the pens, from the board or a ladder prize; relic Unknowns from the start (D-1178)', () => {
     const s = newGame({ seed: 4 });
-    s.base.buildings.Market = makeBuilding('Market', 9);
+    s.base.buildings.Market = makeBuilding('Market');
     expect(ticketKinds(s)).toEqual(['recruit', 'relic']);
     const { tickets } = boardTickets(s, 60);
     // D-1138: the Market sells goods only, no Unknowns
@@ -47,8 +47,8 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
     let materials = 0, captives = 0, all = 0, slots = 0, gold = 0;
     for (let seed = 1; seed <= 6; seed++) {
       const s = newGame({ seed });
-      s.base.buildings[YARD] = makeBuilding(YARD, 10);
-      s.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
+      s.base.buildings[YARD] = makeBuilding(YARD);
+      s.base.buildings.Prison ??= makeBuilding('Prison'); // D-1063: the pens are the Prison's
       for (const m of s.roster.mercs) { m.level = 9; m.moraleLevel = 9; } // E-0380: T2 boards (T1 deals few Unknowns: its rows need few recruits)
       const r = boardTickets(s, 120);
       materials += r.tickets.filter(t => t.kind === 'relic').length;
@@ -106,8 +106,8 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     expect(rungFor(s, cap)).toMatchObject({ kind: 'recruit', star: rung(cap).star });
     expect(nextRung({ ...s, base: { ...s.base, prestige: { ...s.base.prestige, rungs: cap, boxes: P.prestige.ladder.boxes.length } } }).reward).toMatch(/recruit Unknown \(a captive one once the pens stand\)/);
     const t = clone(s);
-    t.base.buildings[YARD] = makeBuilding(YARD, 10);
-    t.base.buildings.Prison ??= makeBuilding('Prison', 30); // D-1063: the pens are the Prison's
+    t.base.buildings[YARD] = makeBuilding(YARD);
+    t.base.buildings.Prison ??= makeBuilding('Prison'); // D-1063: the pens are the Prison's
     expect(rungFor(t, cap).kind).toBe('captive');
     expect(rung(mat)).toMatchObject({ kind: 'relicUnknown', text: 'a 3½★ relic Unknown' });
     expect(rungFor(s, mat)).toMatchObject({ kind: 'relicUnknown', text: 'a 3½★ relic Unknown' });
@@ -145,7 +145,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     expect(finds(ev)).toEqual([]);
     const g = topBar(s).goal;
     expect(g).toMatchObject({ at: rungAt(2), prize: false, reward: `${rungFor(s, 2).text} (kept until you build a Warehouse)` }); // D-0976, D-0994
-    expect(g.next).toMatchObject({ at: rungAt(4), prize: true, reward: 'a 3★ relic' }); // D-1022 point 5: it opens no slot
+    expect(g.next).toMatchObject({ at: rungAt(4), prize: true, reward: 'a 3★ relic + a decoration: Trophy cup' }); // D-1022 point 5: it opens no slot; D-1200: the first prize's decoration
     expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`next ◆${rungAt(2)} (${rungAt(2) - s.base.prestige.held} to go): ${rungFor(s, 2).text} (kept until you build a Warehouse), +${rungManpower(2)} manpower limit (to ${limitAfter(2)}) · prize at ◆${rungAt(4)}: a 3★ relic`);
     s.base.prestige.rungs = 4;
     expect(topBar(s).goal).toMatchObject({ prize: true, next: null });

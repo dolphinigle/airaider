@@ -69,7 +69,7 @@ export const convertText = (f: ConvertForecast): string => (f.left == null ? f.r
 /** The housing a conversion needs, '' when there is one free: a cell (a thrall) or a Dormitory room (a merc). */
 export function convertShort(s: GameState, to: Convert): string {
   if (to === 'thrall') return !s.base.buildings['Prison'] ? 'no Prison (build it: its cells hold thralls)' : freeCells(s) <= 0 ? 'no free cell (buy one at the Prison, or send a thrall back to the pens)' : '';
-  return freeRooms(s) <= 0 ? 'no free Dormitory room (buy one at the Dormitory)' : '';
+  return freeRooms(s) <= 0 ? 'no free Dormitory bed (add another room at the Dormitory)' : '';
 }
 
 // ------------------------------------------------------------ reads
@@ -137,7 +137,7 @@ function convert(s: GameState, c: Merc, l: Lesson, ev: GameEvent[]): string {
   houseUnit(s, c.id, thrall);
   tally(s, thrall ? 'enthrall' : 'winOver');
   const text = thrall ? `${t?.name ?? 'The Trainer'}'s Obedience lesson made ${c.name} a thrall: in a cell (Lv ${c.level}, under Terror).${over ? ` ${over}` : ''}`
-    : `${t?.name ?? 'The Trainer'} won ${c.name} over: a merc in a Dormitory room (Lv ${c.level}, wage from next week).${over ? ` ${over}` : ''}`;
+    : `${t?.name ?? 'The Trainer'} won ${c.name} over: a merc in a Dormitory bed (Lv ${c.level}, wage from next week).${over ? ` ${over}` : ''}`;
   ev.push({ t: thrall ? 'enthrall' : 'winOver', unit: c.id, text, ...(t ? { by: t.id } : {}) });
   return text;
 }

@@ -1,4 +1,5 @@
 // D-1123: relationships and the Morale moodlets (design/relationships.artifact.html; D-1103 points 431-450, 491-492). Golden values on seed 7.
+import { forPick } from './board';
 import { describe, expect, it } from 'vitest';
 import { P, choices, memoryText, newGame, step } from '../src/engine';
 import {
@@ -11,6 +12,7 @@ import { clone } from '../src/engine/util';
 import { autoPick } from '../src/cli/policy';
 
 const go = (s: GameState, f: (c: Choice) => boolean): GameState => {
+  s = forPick(s, f);
   const c = choices(s).find(f);
   if (!c) throw new Error(`no such choice in ${choices(s).map(x => x.id).join(' ')}`);
   const r = step(s, c.cmd);
@@ -321,22 +323,23 @@ describe('D-1123 a seeded game: the week step', () => {
     // D-1103 points 766-772 (the relic re-paper, the Training Pit and the Broker's Hall at T1 and the paper's purchases after them): seed 9's company moves from week 8; D-1186: the engine's names
     // D-1192 (a building's research and its build are one purchase): the auto-player opens its buildings with their gold in hand, so seed 9's
     // buys and company move from week 2: Bruzga Dreadsmasher joins the ties, Asuro Bansag and Bruzga fall in love at week 30
-    // D-1212 (Fat and Skinny gone, Tall and Short from the height: two fewer body axes, so the RNG stream moved): seed 9's company moves from
-    // its first traits: best friends at 18, a rivalry at 19 buried at 25, Bruzga and Asuro fall in love at week 23
+    // D-1200 (the hold: a building goes only into an open slot, opened for gold): the auto-player pays its slots from week 2, so seed 9's buys
+    // and company move: Sylvar Glimmerbower joins the ties, a friendship drifts apart at week 16, no romance by week 30 (nothing posted then)
+    // D-1200 (housing as hold slots of 4 beds: 4 at the start, another room 4x a room's price): seed 9's room buys and hires move from
+    // week 2: Sylvar Glimmerbower never joins, three ties, a friendship drifts apart at week 17
+    // merged D-1212 (Fat and Skinny gone, Tall and Short from the height: the RNG stream moves) with the hold (2026-12-02): re-pinned on the
+    // merged tree: Rujiwati Tambunan joins the ties, a friendship drifts apart at week 30
     expect(ties).toEqual([
-      "6 Asuro Bansag and Bruzga Dreadsmasher became friends (a good time at the base).",
-      "9 Asuro Bansag and Bruzga Dreadsmasher became good friends (a good time at the base).",
-      "18 Asuro Bansag and Bruzga Dreadsmasher became best friends (a good time at the base).",
-      "19 Asuro Bansag and Shurka Tarclub became rivals (a bad time at the base).",
-      "23 Bruzga Dreadsmasher and Asuro Bansag fell in love.",
-      "23 Savka Roslaniec and Bruzga Dreadsmasher became friends (a good time at the base).",
-      "25 Asuro Bansag and Shurka Tarclub buried the hatchet.",
+      "8 Asuro Bansag and Shurka Tarclub became friends (a good time at the base).",
+      "15 Asuro Bansag and Rujiwati Tambunan became friends (a good time at the base).",
+      "23 Shurka Tarclub and Rujiwati Tambunan became friends (a good time at the base).",
+      "30 Shurka Tarclub and Rujiwati Tambunan drifted apart.",
     ]);
-    expect(s.report!.company ?? []).toEqual([]); // D-1212: no tie posted in week 30 (the romance came at 23)
-    expect(relationsView(s, 'm1').rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
-      "friend of Bruzga Dreadsmasher \u00b7 14 \u00b7 -3 \u00b7 good at the base (week 27)", // D-1212: seed 9's m1
-      "on bad terms with Shurka Tarclub \u00b7 -7 \u00b7 -1 \u00b7 bad at the base (week 20)",
-      "just met Leofweald Shelley \u00b7 -5 \u00b7 -4 \u00b7 good at the base (week 30)",
+    expect(s.report!.company ?? []).toEqual(["★ Shurka Tarclub and Rujiwati Tambunan drifted apart."]); // week 30's tie, posted
+    // the card: m1 holds no tie on the merged tree, so the card read is Shurka Tarclub's (in every tie above)
+    const shurka = s.roster.mercs.find(m => m.name === 'Shurka Tarclub')!;
+    expect(relationsView(s, shurka.id).rows.map(r => `${r.blurb} · ${r.opinion} · ${r.chem} · ${r.last}`)).toEqual([
+      "on good terms with Rujiwati Tambunan \u00b7 10 \u00b7 -1 \u00b7 bad at the base (week 28)",
     ]);
   });
   it('seedPairs is silent: a first impression sets the status with no notice', () => {

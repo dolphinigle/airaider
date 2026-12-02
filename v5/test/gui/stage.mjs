@@ -43,12 +43,18 @@ if (SAVE) { // a written game (test/gui/stage-save.ts: three mercs on a squad of
   await page.fill('input.seed', SEED);
   await page.keyboard.press('Escape');
   await click('[data-testid="new-game"]'); // New company
+  // D-1199: a new game opens on the hold (the week's paper over it first); the quest board is the hold's Quests door
+  await page.waitForSelector('[data-testid="hold"], [data-testid="paper"]');
+  await page.waitForTimeout(400);
+  if (await page.locator('.k-modal-layer button:has-text("Begin")').count()) { await page.locator('.k-modal-layer button:has-text("Begin")').first().click(); await page.waitForTimeout(400); }
+  if (await page.locator('[data-testid="paper"]').count()) await page.locator('.shead button:has-text("←")').first().click();
+  await page.locator('[data-door="board"] button').first().click();
 }
 await page.waitForSelector('[data-testid="poster"]');
 await click(`[data-testid="poster"] >> nth=${POSTER}`);
 await click('[data-testid="squad-fill"]');
 await click('[data-testid="squad-send"]');
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await click('button:has-text("End week")');
 await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
 await page.waitForSelector('.qstage');

@@ -15,7 +15,7 @@ function game(stock: Record<string, number> = {}): GameState {
   s.phase = 'plan';
   s.gold = 1000;
   s.stock = { ...stock };
-  const k = makeBuilding('Kitchen', 20);
+  const k = makeBuilding('Kitchen');
   for (const id of ['t2', 't3', 'yield:sugar', 'yield:bread']) k.nodes[id] = 1; // D-1136: sugar, a Kitchen good (juice moved to the Brewery)
   s.base.buildings.Kitchen = k;
   return s;
@@ -68,7 +68,7 @@ describe('D-0549: the tile plan', () => {
     expect(p.drawn.grain).toBeCloseTo(0.3);
   });
   it('rests a food tile in a halt week (winter); the work moves on to a tile that is not food', () => {
-    const s = game(), b = makeBuilding('Farm', 21);
+    const s = game(), b = makeBuilding('Farm');
     b.nodes['yield:flax'] = 1;
     s.base.buildings.Farm = b;
     b.tiles = ['vegetables', 'flax', 'vegetables'];
@@ -105,7 +105,7 @@ describe('D-0549: prices, paint and buyTile', () => {
     for (let k = 0; k < 4; k++) { prices.push(tilePrice(b)); expect(failed(run(s, { t: 'buyTile', building: 'Work Yard' }))).toBe(false); }
     expect(prices).toEqual([0, 1, 2, 3].map(k => P.base.tile.goldBase + P.base.tile.goldStep * k));
     expect(tileTotals(s)).toEqual({ tiles: 4, gold: prices.reduce((a, x) => a + x, 0) });
-    expect(tilePrice(makeBuilding('Kitchen', 30))).toBe(P.base.tile.goldBase); // D-1066: by index, no Build-tier index
+    expect(tilePrice(makeBuilding('Kitchen'))).toBe(P.base.tile.goldBase); // D-1066: by index, no Build-tier index
     expect(s.gold).toBe(1000 - prices.reduce((a, x) => a + x, 0));
     const slot = treeOf('Work Yard').find(n => n.kind === 'slot')!;
     const c0 = nodeCost('Work Yard', slot, 0), c1 = nodeCost('Work Yard', slot, 1), c2 = nodeCost('Work Yard', slot, 2);

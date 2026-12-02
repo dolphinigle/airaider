@@ -205,13 +205,15 @@ The designer's lead: raise the Prestige prices of most purchases (`P.prestige.pu
 
 ### BT-023 — Housing becomes slots of beds: price bands every 12 beds (designer, 2026-12-01)
 
-**Priority:** medium · **Status:** open, for the hold's build (D-1200; paper only) · **Reported:** 2026-12-01 (D-1103 point 830)
+**Priority:** medium · **Status:** open: the engine is built, the paper is not (D-1200; paper only) · **Reported:** 2026-12-01 (D-1103 point 830)
 
 Designer, verbatim:
 
 > housing: yes good idea. for both prison and dormitory. just make it not annoying: upgrading dormitory UPGRADES ALL dormitories. build cost for extra dorms etc should be roughly the same as the current "build new room" multiplied by 4. currently the price jumps every 10, its fine that it jumps every 12 instead, just "ceiling" it. the main bottleneck is manpower anyways, its fine.
 
 A Dormitory or Prison slot holds 4 beds or cells (Claude's), and an extra slot costs about 4 times the room price of its band. `ROOM_BANDS` [10, 20, 30, 40] become bands of 12 beds (3 slots), rounded up. The tier caps (`base.dormRooms`, `base.cells` [3, 10, 20, 30, 40]) become slot caps by ceiling to 4 beds. Re-derive the manpower table's housing rows (D-1161) on paper. The tier is one per building type.
+
+Built in the engine (the hold build, WP2, 2026-12-02): `P.base.housing` = { beds: 4, band: 3, price: 4 } replaces `base.dormRooms` and `base.cells` (`extraRoomGrowth` 2 kept). A Dormitory or Prison comes with one slot (4 beds or cells: the opening's 3 rooms become 4, an opening change for the paper); slot n costs 4 x `cost.half` of tier ceil(n / 3) (slots 2-3 T1, 4-6 T2, 7-9 T3, 10-12 T4), opens at that tier, and past slot 12 costs x2 per slot more; the cap at a tier is 12 x the tier. Claude's sketch numbers; no bench was run. Left for the paper: `tools/balance` still models one-bed rooms in bands of ten (writes.mjs writes `base.dormRooms` / `base.cells`, which no longer exist; rules.mjs R121, derive.mjs `roomCaps`, tables.mjs, opening.mjs's rooms), so R121 and the manpower table's housing rows need re-deriving for slots of 4 beds and the opening for 4 starting beds. Seen in auto-player runs (not a bench): a second Dormitory slot comes at week 27-38 on seeds 1, 3 and 4 (64 g + 3.2 WP of wood, plus 20-40 g to open its slot), where the one-bed rooms came by week 15.
 
 ## Balance-pass context
 

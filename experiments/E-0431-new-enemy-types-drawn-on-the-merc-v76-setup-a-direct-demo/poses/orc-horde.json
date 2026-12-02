@@ -1,0 +1,21 @@
+[
+ {
+  "name": "Orc maul-bruiser",
+  "rank": "normal",
+  "archetype": "Heavyweight",
+  "held": [
+   "maul"
+  ],
+  "poses": {
+   "idle": "feet planted wide, the maul held upright before him in both fists, its iron head resting on the ground by his feet, the belly thrust out, a hungry glare right",
+   "hurt": "rocked back onto his left heel, the maul tilted in his right fist, the left arm flung out, the tusks bared, the eyes squeezed shut in a snarl",
+   "cry": "feet planted wide, the maul gripped upright in his right fist, the left fist pounding his chest, the head thrust forward in a bellowing roar, the tusks bared",
+   "kneel": "down on his right knee, both hands on the maul planted upright before him, its head on the ground, breathing hard, glaring right",
+   "windup": "feet planted wide, the body twisted back, the maul drawn back upright beside his left shoulder in both fists, its head at head height, the teeth bared",
+   "attack": "a heavy step to the right, the maul swung level at chest height in both fists at full reach to the right",
+   "corpse": "slumped dead in a low heap, the legs folded under him, the arms limp, the eyes blank, the maul fallen against him",
+   "castWindup": "feet planted wide, the maul raised upright beside his head in both fists, its iron head at head height, the knees bent, the tusks bared",
+   "cast": "a stamping step to the right, the maul driven straight down before him at full reach in both fists, its iron head pounding the ground"
+  }
+ }
+]

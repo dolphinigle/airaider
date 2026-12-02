@@ -84,15 +84,15 @@ for (const [w, h, tag] of [[1366, 900, 'desk'], [400, 800, 'phone']]) {
   await page.waitForTimeout(300);
   check((await page.locator('[data-testid="merc-switch-face"].on').getAttribute('data-unit')) === (await page.locator('[data-testid="merc-switch-face"]').first().getAttribute('data-unit')), 'a face press switches to that merc');
   await page.locator('button:has-text("← Back")').first().click();
-  await page.waitForSelector('.tile');
+  await page.waitForSelector('[data-testid="hold"]');
   check(true, 'back returns to the base');
 }
 
 if (existsSync(join(DIR, 'pull-unknowns.json'))) {
   for (const [w, h, tag] of [[1366, 900, 'desk'], [400, 800, 'phone']]) {
     await load('pull-unknowns.json', w, h);
-    await page.waitForSelector('.tile');
-    await page.locator('[data-door="market"]').first().click();
+    await page.waitForSelector('[data-testid="hold"]');
+    await page.locator('.hroom[data-door="market"]').first().dispatchEvent('click'); await page.locator('[data-testid="room-open"]').click();
     await page.waitForSelector('[data-testid="market-pull"]');
     const t = page.locator('[data-testid="ware-ticket"]').first();
     await t.scrollIntoViewIfNeeded();

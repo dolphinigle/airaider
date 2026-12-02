@@ -277,7 +277,7 @@ describe('mercs.md checklist: injuries, dismissal, thralls', () => {
     expect(listed(s, { t: 'hire' })).toBe(false);
     expect(step(s, { t: 'hire', unit: rec.id }).events[0]!.t).toBe('error');
     s.base.buildings.Dormitory!.rooms.push({ variant: 0, occupant: null });
-    s.base.buildings.Prison = makeBuilding('Prison', 9); // D-1063: the pens are the Prison's
+    s.base.buildings.Prison = makeBuilding('Prison'); // D-1063: the pens are the Prison's
     const hireId = choices(s).find(c => c.cmd.t === 'hire')!.id;
     s = by(s, hireId).s;
     expect(s.roster.mercs.map(m => m.id)).toContain(rec.id);
@@ -323,7 +323,7 @@ describe('mercs.md checklist: relics', () => {
   it('D-1094 points 11, 13: a revealed captive is worth its star\'s line + its skills\' XP and sells at half; a thrall the same', async () => {
     const { thrallPrice } = await import('../src/engine/roster');
     let s = onScreen(game(), 'unknowns');
-    s.base.buildings['Captive Market'] = makeBuilding('Captive Market', 31); // D-1068: captives sell once it stands
+    s.base.buildings['Captive Market'] = makeBuilding('Captive Market'); // D-1068: captives sell once it stands
     const tk = newTicket(s, 'captive', 1, 10, 'quest');
     s.roster.tickets.push(tk);
     s = by(s, `rv${tk.id.replace(/^\D+/, '')}`).s;
@@ -389,7 +389,7 @@ describe('quests.md checklist: tickets and the reveal', () => {
 describe('the roster in a played game', () => {
   it('every roster choice on every screen is accepted (unknowns, merc, roster) and the state stays plain JSON', () => {
     let s = onScreen(game(4), 'unknowns');
-    s.base.buildings['Prison'] = makeBuilding('Prison', 10);
+    s.base.buildings['Prison'] = makeBuilding('Prison');
     s.gold = 500;
     for (const k of ['recruit', 'captive', 'relic', 'relic'] as const) s.roster.tickets.push(newTicket(s, k, 1, 6, 'quest'));
     s = by(s, 'rvall').s;
@@ -409,7 +409,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
   it('Q22 (D-1095, D-1099 point 5): the Inn\'s Effectiveness raises its recruit\'s star on the loot odds', async () => {
     const { innTicket, meanTicketStar } = await import('../src/engine/roster');
     const s = game();
-    s.base.buildings.Inn = makeBuilding('Inn', 3);
+    s.base.buildings.Inn = makeBuilding('Inn');
     expect(meanTicketStar('recruit', 2.5)).toBeGreaterThan(meanTicketStar('recruit', 0) + 0.1);
     for (let i = 0; i < 200; i++) { const st = innTicket(s).star; expect(st).toBeGreaterThanOrEqual(1); expect(st).toBeLessThanOrEqual(5); }
   });

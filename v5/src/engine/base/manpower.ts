@@ -14,7 +14,7 @@ import { manpowerAt, rungAt, rungManpower, rungsHeld, rungsPaid } from './ladder
 import { buildingWp, figText, staffOf, wpCtx } from './wp';
 import { awayIds } from '../contracts/read';
 import { housingFull } from './actions';
-import { HOUSING, PRISON, roomsPastCap, treeOf } from './tree';
+import { PRISON, bedWord, housingCapAt, roomsPastCap, treeOf } from './tree';
 
 export type ManKind = 'merc' | 'thrall';
 const EPS = 1e-9;
@@ -126,7 +126,7 @@ export function manpowerView(s: GameState): ManpowerView {
 export function limitLines(s: GameState): string[] {
   const d = s.base.buildings.Dormitory, q = s.base.buildings[PRISON], v = manpowerView(s);
   return [
-    `Mercs ${v.mercs} of ${d ? `${d.rooms.length} rooms` : 'no rooms (build the Dormitory)'}`,
+    `Mercs ${v.mercs} of ${d ? `${d.rooms.length} beds` : 'no beds (build the Dormitory)'}`,
     `Thralls ${v.thralls} of ${q ? `${q.rooms.length} cells` : `no cells (build the ${PRISON})`}`,
     `Manpower ${mpText(v.used)} of ${mpText(v.limit)} (${v.breakdown})${v.next ? `; ${nextManpowerText(v.next)}` : ''}${v.cost ? `; over the limit: ${v.cost}` : ''}`,
   ];
@@ -186,11 +186,11 @@ export function joinBlock(s: GameState, kind: ManKind): string {
   return free <= 0 ? housingFull(s, kind === 'merc' ? 'room' : 'cell') : '';
 }
 
-/** D-0809 point 3: the soft cap in words for the Dormitory (Prison) screens: '' while the next room (cell) is within the top
- *  tier's cap; past it, how much dearer it is ("past the top tier's 17 rooms each costs 2x the last: this one x4"). */
+/** D-0809 point 3: the soft cap in words for the Dormitory (Prison) screens: '' while the next room (cell block) is within the top
+ *  tier's band; past it, how much dearer it is ("past the top tier's 48 beds each room costs 2x more: this one x4 the usual price"). */
 export function pastCapText(s: GameState, name: 'Dormitory' | typeof PRISON): string {
   const h = s.base.buildings[name], n = treeOf(name).find(x => x.kind === 'room');
   if (!h || !n) return '';
-  const past = roomsPastCap(n, h.nodes[n.id] ?? 0), word = name === 'Dormitory' ? 'room' : 'cell', top = HOUSING[name]![4]!;
-  return past > 0 ? `past the top tier's ${top} ${word}s each ${word} costs ${P.base.extraRoomGrowth}x more: this one x${Math.pow(P.base.extraRoomGrowth, past)} the usual price` : '';
+  const past = roomsPastCap(n, h.nodes[n.id] ?? 0), word = name === 'Dormitory' ? 'room' : 'cell block';
+  return past > 0 ? `past the top tier's ${housingCapAt(4)} ${bedWord(name)} each ${word} costs ${P.base.extraRoomGrowth}x more: this one x${Math.pow(P.base.extraRoomGrowth, past)} the usual price` : '';
 }

@@ -41,7 +41,7 @@ const noScroll = async what => check(!(await page.evaluate(() => document.docume
 const grey = async name => { await page.evaluate(() => { document.documentElement.style.filter = 'grayscale(1)'; }); await shot(name, false); await page.evaluate(() => { document.documentElement.style.filter = ''; }); };
 
 // ---- Unknowns: chips, star rows, flavor, tooltip, Icon key
-await load('pull-unknowns.json', '.tile');
+await load('pull-unknowns.json', '[data-testid="hold"]');
 await click('[data-door="unknowns"]');
 await page.waitForSelector('.k-stitle:text-is("Unknowns")'); // the crumb ("8 to reveal") is gone: the title
 const TK = '[data-testid="shelf-ticket"]'; // the UI pass: the Unknowns are standing ticket cards on a shelf
@@ -96,7 +96,7 @@ check((await page.locator('[data-testid="met-card"]').count()) === 6, 'Meet them
 await shot('unknowns-met');
 
 // ---- a merc card's and the Forge's star rows
-await load('pull-unknowns.json', '.tile');
+await load('pull-unknowns.json', '[data-testid="hold"]');
 await click('[data-door="roster"]');
 await page.waitForSelector('[data-testid="roster-card"]');
 await shot('roster');
@@ -107,8 +107,8 @@ check(true, 'the merc card shows the unit star as a star row');
 await shot('merc-card');
 
 // ---- the Market: wares with chips and the pull button
-await load('pull-unknowns.json', '.tile');
-await click('[data-door="market"]');
+await load('pull-unknowns.json', '[data-testid="hold"]');
+await page.locator('.hroom[data-door="market"]').first().dispatchEvent('click'); await click('[data-testid="room-open"]'); // the hold: the room flies in; Open
 await page.waitForSelector('[data-testid="market-pull"]');
 check((await page.locator('[data-testid="ware-ticket"]').count()) > 0, 'the Market lists its Unknown wares as ticket cards');
 await shot('market');
@@ -124,7 +124,7 @@ await click('[data-testid="pull-summary"] [data-testid="pull-close"]');
 await page.waitForSelector('[data-testid="pull"]', { state: 'detached' });
 
 // ---- the careful single reveal
-await load('pull-one.json', '.tile');
+await load('pull-one.json', '[data-testid="hold"]');
 await click('[data-door="unknowns"]');
 await page.waitForSelector('.k-stitle:text-is("Unknowns")'); // the crumb ("8 to reveal") is gone: the title
 await click('[data-testid="shelf"] [data-testid^="rv"] button');
@@ -155,7 +155,7 @@ await shot('reward-pull', false);
 await click('[data-testid="pull-summary"] [data-testid="pull-close"]');
 
 // ---- the Forge
-await load('pull-unknowns.json', '.tile');
+await load('pull-unknowns.json', '[data-testid="hold"]');
 await click('[data-door="unknowns"]');
 await page.waitForSelector('.k-stitle:text-is("Unknowns")'); // the crumb ("8 to reveal") is gone: the title
 await click('[data-testid="rvall"] button');

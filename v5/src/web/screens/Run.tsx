@@ -28,10 +28,9 @@ import { SkillIcon } from '../SkillIcon';
 import { StageView, foeSheet, type Quality, type Stage, type StageBeat } from '../stage';
 import { chimeOf, newMemo, nodeHour, nodeRoom, planNode, questAssets, type BossView, type CheckView, type LootFrom, type LootPiece, type QItem, type UiStep, pieceHtml } from '../quest/beats';
 import { stageSound } from '../quest/sound';
+import { GFX, loadGfx } from '../stage/quality';
 import './run.css';
 
-const GFX = 'airaider.v5.gfx';
-const loadGfx = (): Quality => { try { const v = localStorage.getItem(GFX); return v === 'low' || v === 'high' ? v : 'medium'; } catch { return 'medium'; } };
 const BOSS_MS = 3200, CUTIN_MS = 720, END_MS = 2600;
 /** D-1156: how long the run waits, at most, for its departure call (D-1191: all its lines, before and after each node) before it plays a node; the call took 4-9 s
  *  (the designer's log, 2026-11-28) and a quest's first node is often its check, whose reaction was the stock line every time */

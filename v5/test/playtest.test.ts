@@ -1,7 +1,8 @@
 // Bugs found by playing the text UI (E-0039 playtest rounds): one test per fix.
+import { forCmd, forPick, toBoard } from './board';
 import { itemDrawShare } from '../src/engine/base/tree';
 import { describe, expect, it } from 'vitest';
-import { hardGame, openBeds } from './unlock-helpers';
+import { hardGame, openBeds, roomyHold } from './unlock-helpers';
 import { choices, dealtStar, injuryStarText, newGame, step } from '../src/engine';
 import { newInjury } from '../src/engine/roster';
 import { estimateFight } from '../src/engine/fight';
@@ -87,7 +88,7 @@ describe('E-0039 playtest r3 fixes', () => {
   });
 
   it('build ids (and the upgrade screens\' doors) stay the same after another build (D-1192: one purchase, the Base screen\'s build menu)', () => {
-    let s = planBase(1);
+    let s = roomyHold(planBase(1)); // D-1200: slots for every build (the hold's rules: hold.test.ts)
     s.gold = 1000;
     s.stock.wood = 50;
     s = step(s, { t: 'build', building: 'Library' }).state;
@@ -139,7 +140,7 @@ describe('E-0039 playtest r4 fixes', () => {
 
   it('D-1179: the Relic menu\'s give ids name the relic, so a chain of gives stays on target', () => {
     let s = planBase(4);
-    s.base.buildings.Reliquary = makeBuilding('Reliquary', 30);
+    s.base.buildings.Reliquary = makeBuilding('Reliquary');
     const [a, b] = s.roster.mercs;
     const mk = (id: string, type: string) => ({ id, name: `Relic ${id}`, type, star: 1, value: 0, qualities: [], holder: null, text: '' });
     s.roster.relics.push(mk('r501', a!.relicType) as never, mk('r502', b!.relicType) as never);
@@ -218,7 +219,7 @@ describe('E-0039 playtest r5 fixes', () => {
     expect(squadSize(s)).toBe(2);
     expect(cardSize('easy', s)).toBe(2);
     for (const d of ['medium', 'hard', 'nightmare'] as const) expect(cardSize(d, s)).toBe(3);
-    s.base.buildings['War Room'] = makeBuilding('War Room', 2);
+    s.base.buildings['War Room'] = makeBuilding('War Room');
     Object.assign(s.base.buildings['War Room'].nodes, { t2: 1, 'special:Medium quests': 1 }); // a tier-2 node runs under its tier step
     s.quest.board = makeBoard(s);
     s.phase = 'plan'; s.quest.plan = { quest: null, squad: [] };
@@ -251,7 +252,7 @@ describe('E-0039 playtest r5 fixes', () => {
   });
 
   it('the heal after a won fight is whole HP (the run line read 235.75 HP)', () => {
-    const doId = (st: GameState, id: string): GameState => step(st, choices(st).find(c => c.id === id)!.cmd).state;
+    const doId = (st: GameState, id: string): GameState => { st = forPick(st, c => c.id === id); return step(st, choices(st).find(c => c.id === id)!.cmd).state; };
     // BT-003 (E-0101): the founder alone meets stronger foes, so look for a seed whose first quest wins a fight
     let s = newGame({ seed: 1 });
     for (let seed = 1; seed <= 16; seed++) {
@@ -349,7 +350,7 @@ describe('E-0042 playtest round 6 fixes', () => {
   });
 
   it('D-1112: the Add choice says what a down would cost the merc: a new injury at the dealt star, or a held one stacked', () => {
-    let s = newGame({ seed: 4 });
+    let s = toBoard(newGame({ seed: 4 }));
     const m = s.roster.mercs[0]!, q = s.quest.board[0]!;
     s = step(s, { t: 'selectQuest', quest: q.id } as never).state;
     const add = () => choices(s).find(c => c.cmd.t === 'squad' && (c.cmd as { unit?: string }).unit === m.id && (c.cmd as { op?: string }).op === 'add')!;
@@ -385,7 +386,7 @@ describe('E-0043 playtest round 8 fixes', () => {
     const { renderScreen } = await import('../src/cli/screen');
     const { makeBuilding, SHORTAGE_RULE } = await import('../src/engine/base');
     const s = newGame({ seed: 108 });
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 9);
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall');
     s.base.output['Mess Hall'] = 1; // staffed: serving Food
     s.stock.vegetables = 0.01; // far short of the mercs' draws
     s.screen = { name: 'needs' };
@@ -430,7 +431,7 @@ describe('E-0043 playtest round 9 fixes', () => {
     const s = newGame({ seed: 109 });
     expect(housingFull(s, 'cell')).toMatch(/build the Prison/);
     expect(housingFull(s, 'room')).toMatch(/buy a room at the Dormitory/);
-    const cq = makeBuilding('Prison', 9);
+    const cq = makeBuilding('Prison');
     s.base.buildings['Prison'] = cq;
     // D-0851 (cells as the rooms, E-0357: 5 at build, 10 at tier 1): a cell to buy, then with cells 6-10 bought the tier that opens the next
     expect(housingFull(s, 'cell')).toMatch(/buy a cell at the Prison/);
@@ -465,7 +466,7 @@ describe('E-0043 playtest round 9 fixes', () => {
     const { restOfRun } = await import('../src/engine/fight');
     // D-1102 point 7: an easy quest is a check and its boss, so the run is a medium's: a fight, then its checks before the boss
     let s: GameState = hardGame(109);
-    const go = (c: Parameters<typeof step>[1]): void => { const r = step(s, c); expect(r.events.filter(e => e.t === 'error')).toEqual([]); s = r.state; };
+    const go = (c: Parameters<typeof step>[1]): void => { const r = step(forCmd(s, c), c); expect(r.events.filter(e => e.t === 'error')).toEqual([]); s = r.state; };
     const q = s.quest.board.find(x => x.difficulty === 'medium' && x.nodes[0]?.kind === 'fight' && x.nodes[1]?.kind === 'check')!;
     expect(q).toBeDefined();
     go({ t: 'selectQuest', quest: q.id });

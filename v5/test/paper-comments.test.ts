@@ -77,7 +77,7 @@ describe('D-1187: the paper\'s view data (the gamified screen)', () => {
   /** events.test.ts's fixture: seed 7 at week 9, Shaft Collapse (the Mine staffed by the second merc) and Winter Comes. */
   const paperWeek = (): GameState => {
     const s = newGame({ seed: 7 });
-    s.base.buildings.Mine = makeBuilding('Mine', 10);
+    s.base.buildings.Mine = makeBuilding('Mine');
     s.base.buildings.Mine.jobs[0]!.workers = [s.roster.mercs[1]!.id];
     s.base.output.Mine = 2;
     s.week = 7;

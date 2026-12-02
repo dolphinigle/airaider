@@ -14,8 +14,8 @@ import type { GameState } from '../src/engine/types';
 function base(market = true, work = 1, seed = 21): GameState {
   const s = newGame({ seed });
   s.phase = 'plan';
-  s.base.buildings.Prison = makeBuilding('Prison', 11);
-  if (market) { s.base.buildings[CAPTIVE_MARKET] = makeBuilding(CAPTIVE_MARKET, 12); s.base.output[CAPTIVE_MARKET] = work; }
+  s.base.buildings.Prison = makeBuilding('Prison');
+  if (market) { s.base.buildings[CAPTIVE_MARKET] = makeBuilding(CAPTIVE_MARKET); s.base.output[CAPTIVE_MARKET] = work; }
   s.screen = { name: 'building', id: CAPTIVE_MARKET };
   return s;
 }
@@ -44,7 +44,7 @@ describe('D-1068: the Captive Market', () => {
     s.roster.pens.push(newMerc(s, { captive: true }));
     s.roster.tickets.push(newTicket(s, 'captive', 1, 3, 'quest'));
     expect(sellables(s).filter(x => x.kind === 'captive' || x.kind === 'ticket')).toEqual([]);
-    s.base.buildings[CAPTIVE_MARKET] = makeBuilding(CAPTIVE_MARKET, 12);
+    s.base.buildings[CAPTIVE_MARKET] = makeBuilding(CAPTIVE_MARKET);
     expect(sellables(s).filter(x => x.kind === 'captive').length).toBe(1);
     expect(sellables(s).filter(x => x.kind === 'ticket').length).toBe(1);
   });

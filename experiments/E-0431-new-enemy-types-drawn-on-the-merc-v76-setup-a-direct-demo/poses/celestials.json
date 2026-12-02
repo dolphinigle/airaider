@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Masked heaven-knight",
+  "rank": "normal",
+  "archetype": "Paladin",
+  "held": [
+   "kite shield",
+   "spear"
+  ],
+  "poses": {
+   "idle": "standing tall, feet together, the wings folded close behind its back, the kite shield held before it on its left arm, the spear upright in its right hand",
+   "hurt": "knocked back onto its left foot, the folded wings jolted, the kite shield knocked aside, the spear tilted in its right hand",
+   "cry": "feet planted apart, the wings folded, the kite shield braced before it, the spear held upright in its right fist, the head lifted in challenge",
+   "kneel": "down on its right knee, the wings drooping folded behind it, the kite shield planted upright beside it, the spear upright in its right hand, the mask turned right",
+   "windup": "feet planted apart, the wings folded, the kite shield held before it, the spear drawn back beside its right shoulder, the point tilted up, ready to thrust",
+   "attack": "a long step to the right, the wings folded tight, the kite shield held to its chest, the spear thrust out at full reach, point leading",
+   "corpse": "collapsed dead in a heap, the wings limp and crumpled over its armour, the kite shield fallen beside it, the spear fallen across it",
+   "castWindup": "standing tall, feet together, the wings folded, the spear held upright beside its mask in salute, the kite shield lowered at its side",
+   "cast": "a firm step to the right, the spear swept up and forward to the right at full reach, the point raised high, the kite shield braced beside it"
+  }
+ }
+]

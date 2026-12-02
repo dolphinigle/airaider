@@ -1,5 +1,6 @@
 // Stage 4 (D-0323): the whole week end to end with the auto-player, the bench's helpers, and the seams the integrator fixed.
 
+import { forCmd } from './board';
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step } from '../src/engine/index';
 import type { Command, GameState } from '../src/engine/types';
@@ -77,7 +78,7 @@ describe('seams', () => {
     const q = s.quest.board.find(x => x.difficulty === 'medium')!;
     q.mods = [];
     expect(q.nodes[0]!.kind).toBe('fight');
-    for (const cmd of [{ t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as Command[]) s = step(s, cmd).state;
+    for (const cmd of [{ t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as Command[]) s = step(forCmd(s, cmd), cmd).state;
     s = step(s, choices(s).find(c => c.id === 'go')!.cmd).state;
     expect(s.phase).toBe('run');
     expect(s.quest.run!.at).toBeGreaterThan(0);

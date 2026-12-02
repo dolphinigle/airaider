@@ -24,7 +24,7 @@ const tier = (s: GameState, t: number): void => { const b = s.base.buildings[OFF
 function office(seed = 5, deal = true): { s: GameState; broker: Merc; a: Merc; b: Merc } {
   const s = newGame({ seed });
   s.phase = 'plan'; s.screen = { name: 'base' };
-  s.base.buildings[OFFICE] = makeBuilding(OFFICE, 9);
+  s.base.buildings[OFFICE] = makeBuilding(OFFICE);
   tier(s, 3);
   const [broker, a, b] = s.roster.mercs as [Merc, Merc, Merc];
   for (const m of [broker, a, b]) { m.level = 12; m.morale = 1e9; m.moraleLevel = 12; }
@@ -58,7 +58,7 @@ describe('D-0405, D-0409: the office and the research gate', () => {
     const s = newGame({ seed: 5 });
     expect(buildCost(OFFICE).prestige).toBe(0);
     expect(buildCost(OFFICE).gold).toBeGreaterThan(0);
-    s.base.buildings.Library = makeBuilding('Library', 9);
+    s.base.buildings.Library = makeBuilding('Library');
     s.base.prestige.held = 50;
     const base = { ...s, screen: { name: 'base' as const }, gold: 500, stock: { wood: 50, clay: 50 } }; // D-1136: a Halls building pays wood and clay
     const b = choices(base).find(c => c.cmd.t === 'build' && c.cmd.building === OFFICE);
@@ -113,7 +113,7 @@ describe('D-0405: the weekly board', () => {
     startNextWeek(s, []);
     expect(s.contracts.offers).toHaveLength(3);
     let t = newGame({ seed: 1 });
-    t.base.buildings.Library = makeBuilding('Library', 9);
+    t.base.buildings.Library = makeBuilding('Library');
     t.base.prestige.held = 200; t.base.research.push(OFFICE); t.gold = 900; t.stock = { wood: 50, planks: 30, stone: 30, clay: 30 }; // D-1136: wood and clay (the Halls line)
     t = { ...t, screen: { name: 'base' } };
     const built = step(t, { t: 'build', building: OFFICE });
@@ -261,7 +261,7 @@ describe('D-0405: Merc loan', () => {
   it('accepting sends the merc away for the week: their home Job idles, they cannot join the quest, End week pays the fee and the XP', () => {
     const { s, a } = office();
     a.skills.Cooking = { star: 4, level: 3, xp: 0 };
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 10);
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall');
     s.base.buildings['Mess Hall']!.jobs[0]!.workers = [a.id];
     board(s, loan({ level: 2, fee: 40, xp: 20 }));
     let t = open(s, 'contracts');
@@ -333,7 +333,7 @@ describe('D-0405: Merc loan', () => {
     expect(t.contracts.offers[0]).not.toHaveProperty('unit');
     expect(t.contracts.offers[0]).not.toHaveProperty('over');
     // a Patient is not offered
-    t.base.buildings.Infirmary = bedsInfirmary(11);
+    t.base.buildings.Infirmary = bedsInfirmary();
     t.base.buildings.Infirmary.jobs[1]!.workers = [a.id];
     expect(loanCandidates(t, o1).map(m => m.id)).not.toContain(a.id);
   });
@@ -342,7 +342,7 @@ describe('D-0405: Merc loan', () => {
     const { s, a, b } = office();
     for (const m of [a, b]) m.skills.Cooking = { star: 3, level: 3, xp: 0 };
     b.skills.Cooking!.level = 1;
-    s.base.buildings['Training Ground'] = makeBuilding('Training Ground', 12);
+    s.base.buildings['Training Ground'] = makeBuilding('Training Ground');
     s.base.buildings['Training Ground']!.jobs[0]!.workers = [a.id];
     s.base.lessons = [{ building: 'Training Ground', student: b.id, trainer: a.id, skill: 'Cooking', target: 3 }];
     board(s, loan({ level: 2 }));
@@ -407,7 +407,7 @@ describe('D-0405: the week report, history and screens', () => {
 describe('D-0405: the Week plan', () => {
   it('lists every unit with what it does and the fix links for the warnings', () => {
     const { s, broker, a, b } = office();
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 10);
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall');
     s.base.buildings['Mess Hall']!.jobs[0]!.workers = [a.id];
     a.skills.Cooking = { star: 3, level: 3, xp: 0 };
     const p = weekPlan(s);
@@ -437,7 +437,7 @@ describe('D-0405: the Week plan', () => {
   it('shows the quest squad, a loan, a teacher and a student', () => {
     const { s, a, b, broker } = office();
     for (const m of [a, b, broker]) m.skills.Cooking = { star: 3, level: m === b ? 1 : 3, xp: 0 };
-    s.base.buildings['Training Ground'] = makeBuilding('Training Ground', 12);
+    s.base.buildings['Training Ground'] = makeBuilding('Training Ground');
     s.base.buildings['Training Ground']!.jobs[0]!.workers = [a.id];
     s.base.lessons = [{ building: 'Training Ground', student: b.id, trainer: a.id, skill: 'Cooking', target: 3 }];
     const q = s.quest.board[0]!;
@@ -467,7 +467,7 @@ describe('E-0068: the auto-player values the office', () => {
     P.prestige.perBuilding = 12; // D-0363: a standing base holds no Prestige in the game; this fixture is an established base whose held 200 stays backed (the real one earns it from staffed Prestige buildings)
     let s = newGame({ seed: 4 }); // E-0361 (the goods build, D-0871 to D-0904): seeds 1, 6, 7 leave the Broker unstaffed to week 24, 2, 3, 4, 5, 8 staff it (seed 4 the most). E-0357 (D-0850's decay, the rooms at 5 / 10 / 15 free of Prestige, the forge and master habits): seeds 2, 3, 5, 6 leave the Broker unstaffed to week 24, seed 7 staffs it (seed 3 staffs it at the old decay). D-0790's decay: seeds 1 and 4 leave the Broker unstaffed to week 24, 2, 3, 5, 6, 7, 8 staff it. D-0574, D-0575 (the merged Laboratory, the faster fights): seeds 2, 3, 4 leave the Broker unstaffed, 1, 5, 6, 7, 8 staff it. E-0207's squad-1 factor: seed 1 no longer staffs the Broker, seed 2 does. D-0491 (no Effectiveness node: the auto-player's buys shift) moved it again: seed 8 left the Broker unstaffed, seed 1 staffs it. B2 (D-0475's Drink rationing, D-0477's quest stars) changed the stream again: seeds 3, 4, 6 never staff it, seed 8 staffs it and takes 6 (seeds 1, 2, 5, 7 also pass). D-0427 and D-0431 changed the rng stream (D-0431: seeds 2, 3, 4 left the Broker unstaffed to week 24); D-0426 item 4's drop mix and ladder changed it again (seed 1 staffed the Broker 3 weeks in 24, so seed 2), and D-0443's prize cycle again (seeds 2, 4, 6 never staff it; seed 1 staffs it 17 weeks and takes 2), and T2's ration makers again (D-0449 to D-0452: seed 1 never staffs it; seed 6 staffs it 12 weeks and takes 9); the Broker staffing is BT work, not this test
     // a base that can afford it: the Library built, Prestige to spend, gold and wood in hand
-    s.base.buildings.Library = makeBuilding('Library', 9);
+    s.base.buildings.Library = makeBuilding('Library');
     s.base.prestige.held = 200;
     s.gold = 900;
     s.stock = { wood: 100, planks: 30, stone: 30, vegetables: 100, water: 100, linen: 100, herbs: 100 }; // D-0451: the five rations hold (the test is about the office)

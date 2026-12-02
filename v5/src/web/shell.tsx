@@ -60,7 +60,7 @@ function readSave(file: File, ok: (g: GameState) => void, bad: (m: string) => vo
   void file.text().then(t => {
     try {
       const g = JSON.parse(t) as GameState;
-      if (g?.v !== 5 || !g.roster || !g.quest) throw new Error('not a save');
+      if (g?.v !== 5 || !g.roster || !g.quest || !g.base?.hold) throw new Error('not a save'); // D-1200: a save from before the hold is refused
       ok(g); // D-0449: no save migration (the designer: "ignore OLD SAVES")
     } catch { bad('That file is not an airaider v5 save.'); }
   });

@@ -17,6 +17,7 @@ import { seedRng } from '../rng';
 import type { Item } from '../types';
 import { grantDrops, openBox } from '../loot';
 import { RELIQUARY } from './tree';
+import { DECOR, decorName } from '../data/decor';
 
 /** D-1178: `relic` a finished relic (the first relic prize), `relicUnknown` a relic Unknown (every later one; was a Material). */
 export type RungKind = 'recruit' | 'captive' | 'relic' | 'relicUnknown' | 'item' | 'gold' | 'box';
@@ -29,6 +30,7 @@ export interface Rung {
   prize: boolean;          // D-0426 item 4: a big prize (rung 0 and every `prize` place in the cycle)
   text: string;            // what it pays, for the screens and the report
   note?: string;           // why it pays this now (a gated prize's fallback), shown with the next rung only
+  decor?: number;          // D-1200: a cycle prize also pays the next decoration (data/decor DECOR's number), while the catalogue lasts
 }
 
 /** Rung k's Prestige level, from the table (P.prestige.ladder.rungs); past its last row the last step repeats. */
@@ -52,6 +54,12 @@ function prizesBefore(k: number): number {
 }
 
 const ticketText = (kind: string, star: number): string => `a ${starNum(star)} ${kind} Unknown`;
+/** D-1200: the decoration a prize rung pays too, in words ('' none). */
+const decorText = (r: Rung): string => (r.decor ? ` + a decoration: ${decorName(r.decor)}` : '');
+/** What a rung pays in words, as every screen shows it: its prize, its note (`note`: the next rung only) and its decoration (D-1200). */
+export const rungReward = (r: Rung, note = false): string => `${r.text}${note && r.note ? ` (${r.note})` : ''}${decorText(r)}`;
+/** D-1200 (Claude's): the n-th cycle prize (0-based) also pays decoration n + 1, in catalogue order, while the catalogue lasts: no balance number moves. */
+const withDecor = (r: Rung, n: number): Rung => (n < DECOR.length ? { ...r, decor: n + 1 } : r);
 
 /** Rung k (0 is the first): its Prestige level and its reward, before the base's state decides a gated prize or the consumable. */
 export function rung(k: number): Rung {
@@ -74,11 +82,11 @@ export function rung(k: number): Rung {
   // D-1099 point 25: past the first recruitTickets unit tickets (D-1028) a recruit prize is a lootbox, worth a week of progress where it lands (P.prestige.ladder.prizeBoxes, written by the paper: [rung, star, worth]; past the table its last)
   if (kind0 === 'recruit' && dealt === 'recruit' && tickets >= L.recruitTickets) {
     const bx = L.prizeBoxes.find(x => x[0] === k) ?? L.prizeBoxes.filter(x => x[0] < k).at(-1) ?? [k, 1, 0];
-    return { index, at, kind: 'box', amount: 1, star: bx[1], worth: bx[2], prize: true, text: `a ${starNum(bx[1])} lootbox (worth ${bx[2]} gold)` };
+    return withDecor({ index, at, kind: 'box', amount: 1, star: bx[1], worth: bx[2], prize: true, text: `a ${starNum(bx[1])} lootbox (worth ${bx[2]} gold)` }, n);
   }
   const kind = kind0;
   // D-0799: the first relic prize opens every merc's own relic slot, and says so
-  return { index, at, kind, amount: 1, star, prize: true, text: kind === 'relic' ? `a ${starNum(star)} relic` : ticketText(kind === 'relicUnknown' ? 'relic' : kind, star) };
+  return withDecor({ index, at, kind, amount: 1, star, prize: true, text: kind === 'relic' ? `a ${starNum(star)} relic` : ticketText(kind === 'relicUnknown' ? 'relic' : kind, star) }, n);
 }
 
 /** D-0799: the first ladder rung that pays a relic (the first prize rung whose prize is a relic); -1 if the ladder pays none. */
@@ -180,7 +188,7 @@ export const manpowerWords = (manpower: number): string => `+${Math.round(manpow
  * bar and the header (both UIs) show what each pays.
  */
 export function nextRung(s: GameState): RungView & { held: number; next: RungView | null } {
-  const held = s.base.prestige.held, k = rungsPaid(s), view = (r: Rung): RungView => ({ at: r.at, reward: r.note ? `${r.text} (${r.note})` : r.text, left: Math.max(0, r.at - held), prize: r.prize, manpower: rungManpower(r.index), limit: limitAfter(r.index) });
+  const held = s.base.prestige.held, k = rungsPaid(s), view = (r: Rung): RungView => ({ at: r.at, reward: rungReward(r, true), left: Math.max(0, r.at - held), prize: r.prize, manpower: rungManpower(r.index), limit: limitAfter(r.index) });
   const r = rungFor(s, k);
   let j = k + 1;
   while (!r.prize && !rung(j).prize && j < k + 50) j++;
@@ -200,7 +208,7 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
   while (rungAt(k) <= p.held && k < RUNG_GUARD()) {
     const r = rungFor(s, k);
     let where = '', find: (() => void) | null = null;
-    const paid: RungPaid = { at: r.at, reward: r.text, prize: r.prize, kind: r.kind, star: r.star, limit: limitAfter(k) }; // D-0593: the popup's display; D-0815: the new manpower limit
+    const paid: RungPaid = { at: r.at, reward: rungReward(r), prize: r.prize, kind: r.kind, star: r.star, limit: limitAfter(k) }; // D-0593: the popup's display; D-0815: the new manpower limit
     if (r.kind === 'box') {
       // D-1099 points 8, 25: opened on the spot, its contents to the base, its gold paid
       const box = openBox(s, r.star, r.worth ?? 0, { level: medianLevel(s), from: 'prestige' });
@@ -231,8 +239,9 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
       paid.detail = `Lv ${t.level}: reveal it on Unknowns`;
       if (r.prize) find = () => pushFind(ev, 'prize', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}): reveal it on Unknowns.`);
     }
-    (p.paidLog ??= [])[k] = { week: s.week, reward: r.text }; // the Ladder view's past rungs: the week and what it paid
-    const text = `Prestige ${r.at} reached: ${r.text}${where}. The manpower limit rises to ${Math.round(limitAfter(k) * 100) / 100}.`; // D-0815
+    if (r.decor) { s.base.hold.chest.push(r.decor); paid.decor = r.decor; paid.detail = `${paid.detail}; ${decorName(r.decor)} waits in the chest: place it in the hold`; } // D-1200
+    (p.paidLog ??= [])[k] = { week: s.week, reward: rungReward(r) }; // the Ladder view's past rungs: the week and what it paid
+    const text = `Prestige ${r.at} reached: ${r.text}${where}${decorText(r)}. The manpower limit rises to ${Math.round(limitAfter(k) * 100) / 100}.`; // D-0815
     lines.push(text);
     ev.push({ t: 'prestige', held: p.held, inUse: 0, milestone: true, text, rung: paid });
     find?.();

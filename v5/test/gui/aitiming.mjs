@@ -52,13 +52,19 @@ async function play(aiOn) {
   await page.fill('input.seed', SEED);
   await page.keyboard.press('Escape');
   await page.locator('[data-testid="new-game"]').first().click();
+  // D-1199: the week opens on the hold (the week's paper or its headline over it first); the quest board is its Quests door
+  await page.waitForSelector('[data-testid="hold"], [data-testid="paper"]');
+  await page.waitForTimeout(400);
+  if (await page.locator('.k-modal-layer button:has-text("Begin")').count()) { await page.locator('.k-modal-layer button:has-text("Begin")').first().click(); await page.waitForTimeout(400); }
+  if (await page.locator('[data-testid="paper"]').count()) await page.locator('.shead button:has-text("←")').first().click();
+  await page.locator('[data-door="board"] button').first().click();
   await page.waitForSelector('[data-testid="poster"]');
   await page.locator('[data-testid="poster"]').first().click();
   await page.locator('[data-testid="squad-fill"]').first().click();
   await page.waitForTimeout(400);
   if (aiOn && runCalls.length) fail('the run call started while the squad was still being picked on the Board');
   await page.locator('[data-testid="squad-send"]').first().click();
-  await page.waitForSelector('.tile');
+  await page.waitForSelector('[data-testid="hold"]');
   // staff two Jobs (the week.mjs way), so the week makes goods as well as using them
   await page.locator('[data-door="jobs"]').first().click();
   await page.waitForSelector('[data-testid="job-tile"]');
@@ -71,7 +77,7 @@ async function play(aiOn) {
   }
   await page.screenshot({ path: join(OUT, `aitiming-jobs-${tag}.png`), fullPage: true });
   await page.locator('.shead button:has-text("←")').first().click();
-  await page.waitForSelector('.tile');
+  await page.waitForSelector('[data-testid="hold"]');
   await page.waitForTimeout(300);
   if (aiOn && runCalls.length !== 1) fail(`confirming the plan should start one run call, saw ${runCalls.length}`);
   const tClick = Date.now();

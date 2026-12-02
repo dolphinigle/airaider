@@ -15,7 +15,7 @@ import { nextWeekQuest } from '../src/engine/quest';
 /** A game with an Inn at work 5 (steps 4), the Wanted notice bought or not, on the Inn's screen. */
 function inn(bought: boolean, seek?: string): GameState {
   const s = newGame({ seed: 41 });
-  s.base.buildings.Inn = makeBuilding('Inn', 3);
+  s.base.buildings.Inn = makeBuilding('Inn');
   s.base.output.Inn = 5;
   if (bought) s.base.buildings.Inn.nodes[INN_SEEK_NODE] = 1;
   if (seek) s.base.buildings.Inn.seek = seek;

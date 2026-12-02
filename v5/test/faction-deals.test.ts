@@ -22,7 +22,7 @@ import {
 /** A game with the Embassy built (factions open) and some factions' favour set. */
 function withFavour(fav: Record<string, number>, seed = 5): GameState {
   const s = newGame({ seed });
-  s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20);
+  s.base.buildings[EMBASSY] = makeBuilding(EMBASSY);
   s.factions = { lanes: {}, blueprints: [], searches: [] };
   for (const [id, n] of Object.entries(fav)) s.stock[favourKey(id)] = n;
   return s;
@@ -130,7 +130,7 @@ describe('relation events (D-1103 points 387-393, 488)', () => {
       for (let w = 1; w <= 400; w++) { s.week = w; expect(relationWeek(s, ev), `seed ${seed} week ${w}`).toEqual([]); }
       expect(relationsOf(s)).toEqual([]);
       expect((s.events?.log ?? []).filter(e => e.poster === 'factions')).toEqual([]);
-      s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20);
+      s.base.buildings[EMBASSY] = makeBuilding(EMBASSY);
       let n = 0;
       for (let w = 401; w <= 600; w++) { s.week = w; n += relationWeek(s, ev).length; }
       expect(n, `seed ${seed}`).toBeGreaterThan(0);
@@ -138,7 +138,7 @@ describe('relation events (D-1103 points 387-393, 488)', () => {
   });
   it('a 1-in-24 chance a week while fewer than 2 run; forecast 3 weeks ahead, 8-12 weeks long; a conflict ends with a winner', () => {
     const s = newGame({ seed: 5 }), news: string[] = [], seen: RelationEvent[] = [];
-    s.base.buildings[EMBASSY] = makeBuilding(EMBASSY, 20); // D-1153 (point 645): relation events only once the Embassy stands
+    s.base.buildings[EMBASSY] = makeBuilding(EMBASSY); // D-1153 (point 645): relation events only once the Embassy stands
     for (let w = 1; w <= 400; w++) {
       s.week = w;
       for (const l of relationWeek(s, [])) news.push(`week ${w}: ${l}`);
@@ -232,7 +232,7 @@ describe('the board and the office (D-1103 points 397-402)', () => {
   });
   it('the office: a faction offer leans the faction\'s goods, is sent by its envoy and pays its surplus as a faction pull', () => {
     const s = withFavour({ isles: 1000, empire: 1000 });
-    s.base.buildings[OFFICE] = makeBuilding(OFFICE, 21);
+    s.base.buildings[OFFICE] = makeBuilding(OFFICE);
     const got: unknown[] = [];
     for (let w = 0; w < 30 && got.length < 3; w++) {
       s.rng = seedRng(200 + w);

@@ -16,14 +16,14 @@ mkdirSync(dir, { recursive: true });
 
 const inn = newGame({ seed: 7 });
 inn.week = 5;
-inn.base.buildings.Library = makeBuilding('Library', 4);
-inn.base.buildings.Inn = makeBuilding('Inn', 5);
+inn.base.buildings.Library = makeBuilding('Library');
+inn.base.buildings.Inn = makeBuilding('Inn');
 resolveWeek(inn, [], []); inn.phase = 'report'; startNextWeek(inn, []);
 console.log('inn week', inn.week, 'events', inn.events.active.map(a => a.id));
 writeFileSync(join(dir, 'keys-inn.json'), JSON.stringify(inn));
 const mk = newGame({ seed: 8 });
 mk.week = 9;
-mk.base.buildings.Market = makeBuilding('Market', 5);
+mk.base.buildings.Market = makeBuilding('Market');
 resolveWeek(mk, [], []); mk.phase = 'report'; startNextWeek(mk, []); mk.screen = { name: 'base' }; // on the base, whose Market door is listed
 writeFileSync(join(dir, 'keys-market.json'), JSON.stringify(mk));
 

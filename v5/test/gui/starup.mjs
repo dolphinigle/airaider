@@ -34,7 +34,7 @@ await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), readFileSync(join(DIR, 'starup.json'), 'utf8'));
 await page.reload();
 await page.locator('button:has-text("Continue")').first().click();
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await page.locator('[data-door="roster"]').first().click();
 // D-0542: each Roster tile shows its Morale (Terror) as now → after this week, beside ⚔ Power
 await page.waitForSelector('[data-testid="roster-card"]');

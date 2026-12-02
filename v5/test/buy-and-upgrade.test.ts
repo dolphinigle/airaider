@@ -13,8 +13,8 @@ const T2 = treeOf('Work Yard').find(n => n.id === 't2')!;
 /** The opening with the Library standing (research and upgrades open), ◆ to spare, gold to spare, no stone; `market`: the Market too. */
 function base(market: boolean): GameState {
   const s = newGame({ seed: 3 });
-  s.base.buildings.Library = makeBuilding('Library', 20);
-  if (market) s.base.buildings.Market = makeBuilding('Market', 30);
+  s.base.buildings.Library = makeBuilding('Library');
+  if (market) s.base.buildings.Market = makeBuilding('Market');
   s.base.prestige.held = 20;
   s.phase = 'plan'; s.screen = { name: 'research', id: 'Work Yard', from: 'base' }; s.gold = 1000; // D-1192: the Work Yard's own upgrade screen
   s.stock.stone = 0; s.stock.wood = 50; s.stock.clay = 50; // D-1165: the T2 step is T1.5, the Yard line's clay + stone

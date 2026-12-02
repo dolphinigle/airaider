@@ -30,7 +30,7 @@ describe('D-0603, D-1126: the milestones', () => {
   it('the Inn: the week after it first stands two free recruit Strangers arrive, once; never again (rebuilt, later weeks)', () => {
     const s = newGame({ seed: 3 });
     s.week = 8;
-    s.base.buildings.Inn = makeBuilding('Inn', 20); // built in week 8
+    s.base.buildings.Inn = makeBuilding('Inn'); // built in week 8
     expect(keysIn(s)).toEqual([]);
     const t0 = s.roster.tickets.length, ev: GameEvent[] = [];
     nextWeek(s, ev);
@@ -52,7 +52,7 @@ describe('D-0603, D-1126: the milestones', () => {
     s.phase = 'report'; startNextWeek(s, []);
     expect(keysIn(s)).toEqual([]);
     delete s.base.buildings.Inn; nextWeek(s);
-    s.base.buildings.Inn = makeBuilding('Inn', 21); nextWeek(s);
+    s.base.buildings.Inn = makeBuilding('Inn'); nextWeek(s);
     for (let i = 0; i < 4; i++) { nextWeek(s); expect(keysIn(s)).toEqual([]); }
   });
 
@@ -60,7 +60,7 @@ describe('D-0603, D-1126: the milestones', () => {
     const s = newGame({ seed: 8 }); // D-1179: the RNG stream moved (no room wants); was seed 3's two easterners
     expect(s.roster.mercs.map(m => m.traits.find(t => t.kind === 'race')!.name).sort()).toEqual(['northerner', 'northerner', 'westerner']);
     s.week = 12;
-    s.base.buildings.Embassy = makeBuilding('Embassy', 20);
+    s.base.buildings.Embassy = makeBuilding('Embassy');
     nextWeek(s);
     expect(keysIn(s)).toEqual(['key.embassy']);
     expect(favour(s, 'jarldom')).toBe(P.events.embassyFavour);
@@ -75,8 +75,8 @@ describe('D-0603, D-1126: the milestones', () => {
   it('a milestone fires before week 10 with no random event; from week 10 it comes on top of at most one, never on its target', () => {
     const s = newGame({ seed: 2 });
     s.week = 2;
-    s.base.buildings.Inn = makeBuilding('Inn', 20);
-    s.base.buildings.Warehouse = makeBuilding('Warehouse', 21);
+    s.base.buildings.Inn = makeBuilding('Inn');
+    s.base.buildings.Warehouse = makeBuilding('Warehouse');
     nextWeek(s);
     expect(keysIn(s).sort()).toEqual(['key.inn', 'key.warehouse']);
     expect(ordinary(s)).toEqual([]);
@@ -84,7 +84,7 @@ describe('D-0603, D-1126: the milestones', () => {
     for (let seed = 1; seed <= 30; seed++) {
       const t = newGame({ seed });
       t.week = 11;
-      t.base.buildings.Inn = makeBuilding('Inn', 20);
+      t.base.buildings.Inn = makeBuilding('Inn');
       nextWeek(t);
       expect(keysIn(t)).toEqual(['key.inn']);
       expect(ordinary(t).length).toBeLessThanOrEqual(1);
@@ -96,7 +96,7 @@ describe('D-0603, D-1126: the milestones', () => {
   it('an old save without keysDone, the Inn already standing: it fires at the next week start, once', () => {
     const s = newGame({ seed: 4 });
     s.week = 30;
-    s.base.buildings.Inn = makeBuilding('Inn', 20);
+    s.base.buildings.Inn = makeBuilding('Inn');
     delete s.events.keysDone;
     nextWeek(s);
     expect(keysIn(s)).toEqual(['key.inn']);

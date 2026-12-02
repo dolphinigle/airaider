@@ -36,12 +36,12 @@ await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), saveText);
 await page.reload();
 await click('button:has-text("Continue")');
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 for (const n of NAMES) {
   await click('[data-door="roster"]'); await page.waitForSelector('[data-testid="roster-cards"]');
   await click(`[data-testid="roster-card"]:has-text("${n}") .k-pc.press`); await click('[data-testid="unit-popup"] [data-testid="inspect-open"]'); await page.waitForSelector('.mcard');
   await page.waitForTimeout(800);
-  await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
+  await click('.shead button:has-text("←")'); await page.waitForSelector('[data-testid="hold"]');
 }
 await browser.close();
 for (const c of clips) console.log(c.status, c.type, c.p);

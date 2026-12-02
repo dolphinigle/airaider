@@ -1,0 +1,1294 @@
+[
+ {
+  "type": "Zombies",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Coffin-lid shambler",
+  "member": "the shambling dead",
+  "people": false,
+  "race": "zombie",
+  "gender": "none",
+  "height_cm": 192,
+  "build": "hulking",
+  "body": "a big broad dead man, grey-green mottled flesh, sunken belly, thick dead arms, patches of white shelf fungus on the shoulders",
+  "face": "a slack grey face, milky white eyes, a lipless jaw of yellow teeth, lank black hair stuck to the scalp",
+  "expression": "a dead, unblinking stare",
+  "archetype_family": "relentless sentinel",
+  "twist": "carries the lid of the coffin it climbed out of and has never once set it down",
+  "personality": "plods forward behind its lid and leans its whole dead weight into whoever stands there",
+  "clothing_family": "worn",
+  "clothes": "a mouldering burial shirt and grave-stained wool breeches, bare grey feet",
+  "details": "a rusted coffin nail still through one hand, a grave-dirt crust on the knees",
+  "gear": "a heavy oak coffin lid held before it as a shield, its iron handles gripped in the left hand, and a short rusted grave spade in the right",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "shroud linen",
+    "#b8ae8c"
+   ],
+   [
+    "coffin oak",
+    "#5a4430"
+   ],
+   [
+    "rust orange",
+    "#b0582a"
+   ]
+  ],
+  "look": "A terrifying, broad dead man hunched behind an oak coffin lid",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Bloated Gate",
+  "member": "plague bloats",
+  "people": false,
+  "race": "plague bloat",
+  "gender": "none",
+  "height_cm": 300,
+  "build": "hulking",
+  "body": "a gigantic swollen dead body, a belly wider than a doorway bound in three rusted iron barrel hoops, stubby thick legs, plum-grey flesh hung with taut rot-sacs",
+  "face": "a small sunken head on the vast shoulders, white eyes, a wide drooling mouth, swollen cheeks",
+  "expression": "a vast, mindless menace",
+  "archetype_family": "territorial brute",
+  "twist": "was a plague-pit wall once: the dead were heaped there until the heap stood up",
+  "personality": "plants itself in the narrowest lane and lets the squad wear themselves out on its belly",
+  "clothing_family": "worn",
+  "clothes": "the rags of a giant leather apron hanging from the hoops, no other clothing",
+  "details": "iron hoops sunk deep in the flesh, a broken cart chain hanging from one wrist",
+  "gear": "its own iron-hooped belly turned to the squad as a wall, and two huge grey fists",
+  "item": "shield: the hooped belly · the fists strike",
+  "colors": [
+   [
+    "bruise plum",
+    "#4e3448"
+   ],
+   [
+    "iron hoop",
+    "#44484c"
+   ],
+   [
+    "sick yellow",
+    "#c8b85a"
+   ]
+  ],
+  "look": "A terrifying, gigantic plague bloat bound in iron hoops, barring the way",
+  "tone": "fearsome",
+  "signature": "a belly wider than a doorway bound in three iron barrel hoops",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Anvil-chain bloat",
+  "member": "plague bloats",
+  "people": false,
+  "race": "plague bloat",
+  "gender": "none",
+  "height_cm": 235,
+  "build": "hulking",
+  "body": "a huge swollen dead man, a heavy hanging belly, thick arms, grey-green flesh hung with rot-sacs along the flanks",
+  "face": "a heavy-jowled dead face, one white eye and one shut, a split lower lip, a bald scalp crusted with mould",
+  "expression": "a dull, heavy hunger",
+  "archetype_family": "devourer",
+  "twist": "was the town smith, and still swings the anvil he was chained to when they sealed the forge",
+  "personality": "swings slow and wide and walks through whatever it hits",
+  "clothing_family": "worn",
+  "clothes": "a smith's heavy hide apron, blackened and mouldering, grey wool breeches, bare feet",
+  "details": "a broken iron shackle on the right ankle, old burns on the forearms",
+  "gear": "a blacksmith's anvil on a short heavy chain held in both fists",
+  "item": "flail (anvil on a chain): the anvil",
+  "colors": [
+   [
+    "grave-mould green",
+    "#6b7a52"
+   ],
+   [
+    "hide tan",
+    "#9a7a52"
+   ],
+   [
+    "slate blue",
+    "#4a5a7a"
+   ]
+  ],
+  "look": "A terrifying, huge swollen dead smith with an anvil on a chain",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Mill Giant",
+  "member": "the shambling dead",
+  "people": false,
+  "race": "risen giant",
+  "gender": "none",
+  "height_cm": 360,
+  "build": "towering",
+  "body": "a risen hill giant, long-dead, grey-green flesh sagging on a huge frame, the ribs showing through one side, white shelf fungus growing in plates up the back",
+  "face": "a long grey face, a lantern jaw hanging slack, milky white eyes, a wild mat of grey hair full of straw",
+  "expression": "a slow, colossal hunger",
+  "archetype_family": "territorial brute",
+  "twist": "still grinds the mill it died in each night, and the flour it makes is grave dust",
+  "personality": "wades in, swings the shaft, and grinds the ground under its heel",
+  "clothing_family": "worn",
+  "clothes": "a huge miller's smock, mouldering and flour-grey, belted with rope, bare feet",
+  "details": "a millwright's iron collar pin through one ear, mould in the beard",
+  "gear": "a huge oak mill-shaft bound with iron, its broken millstone still fixed to the end, swung in both hands",
+  "item": "haft: the millstone",
+  "colors": [
+   [
+    "shroud linen",
+    "#b8ae8c"
+   ],
+   [
+    "mill blue",
+    "#3a5a7a"
+   ],
+   [
+    "oak brown",
+    "#6a4a2a"
+   ]
+  ],
+  "look": "A terrifying risen hill giant swinging a mill-shaft with its millstone",
+  "tone": "fearsome",
+  "signature": "a whole mill-shaft with its millstone still fixed to the end",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Ghoul",
+  "member": "ghouls",
+  "people": false,
+  "race": "ghoul",
+  "gender": "none",
+  "height_cm": 178,
+  "build": "lithe",
+  "body": "a lean, hard-muscled grey body, hairless, long arms and long clawed fingers, a narrow waist, the ribs tight under the skin",
+  "face": "a narrow hairless head, pointed ears laid back, sunken white eyes with pin-prick pupils, a wide mouth of needle teeth",
+  "expression": "a starved, predatory stare",
+  "archetype_family": "apex predator",
+  "twist": "can smell a wound through a closed door and a fresh grave through three feet of earth",
+  "personality": "runs low on all fours, rears up to slash, and is gone again",
+  "clothing_family": "worn",
+  "clothes": "a loincloth of grave-cloth on a cord belt, nothing else",
+  "details": "a necklace of knucklebones, grave-dirt to the elbows",
+  "gear": "its own long black claws on both hands",
+  "item": "natural (claws ×2) · the claws strike",
+  "colors": [
+   [
+    "bog peat",
+    "#2e2a22"
+   ],
+   [
+    "ghoul grey",
+    "#8a8c88"
+   ],
+   [
+    "bone white",
+    "#e8e0d0"
+   ]
+  ],
+  "look": "A sleek, deadly ghoul, lean and hard-muscled, built to run down the living",
+  "tone": "attractive",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Hook-Handed Glutton",
+  "member": "ghouls",
+  "people": false,
+  "race": "ghoul",
+  "gender": "none",
+  "height_cm": 230,
+  "build": "lithe",
+  "body": "a tall gaunt elder ghoul, long sinewy limbs, grey skin drawn tight over hard muscle, a swollen throat",
+  "face": "a long hairless skull, a jaw that unhinges down to the chest, rows of needle teeth, small white eyes deep in their sockets",
+  "expression": "a vast, gloating hunger",
+  "archetype_family": "devourer",
+  "twist": "eats the dead of a whole churchyard each winter and keeps the best for last",
+  "personality": "hooks the squad close one by one and does not let go",
+  "clothing_family": "worn",
+  "clothes": "a long mouldering butcher's coat of black wool, open, belted with a chain, bare grey feet",
+  "details": "a bib of stiff old blood, a ring of iron meat hooks hanging from the belt chain",
+  "gear": "two long iron meat hooks, one in each hand",
+  "item": "blade ×2 (hooks)",
+  "colors": [
+   [
+    "dried blood",
+    "#6e2a24"
+   ],
+   [
+    "ghoul grey",
+    "#8a8c88"
+   ],
+   [
+    "hook steel",
+    "#b8bcc0"
+   ]
+  ],
+  "look": "A terrifying, tall gaunt ghoul with an unhinging jaw and two meat hooks",
+  "tone": "fearsome",
+  "signature": "a jaw that unhinges to its chest, and two iron meat hooks",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Plague-town watchman",
+  "member": "the shambling dead",
+  "people": false,
+  "race": "zombie",
+  "gender": "none",
+  "height_cm": 184,
+  "build": "gaunt",
+  "body": "a gaunt dead man, grey-green flesh, a sunken chest, the neck bent at an angle, mould in the creases of the skin",
+  "face": "a sunken grey face under a dented iron kettle hat, milky white eyes, the lips drawn back from the teeth",
+  "expression": "an empty, dutiful stare",
+  "archetype_family": "hive mind",
+  "twist": "still walks the watch round of a town where no one is left alive to watch over",
+  "personality": "steps in, hacks, steps in again, never faster, never slower",
+  "clothing_family": "worn",
+  "clothes": "a padded watchman's jack in faded town blue, mouldering, a dented iron kettle hat, wool hose, cracked boots",
+  "details": "a rusted watch whistle on a cord, a town badge of tin",
+  "gear": "a short broad falchion in its right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "grave-mould green",
+    "#6b7a52"
+   ],
+   [
+    "town blue",
+    "#3a4a6a"
+   ],
+   [
+    "tin",
+    "#a0a4a8"
+   ]
+  ],
+  "look": "A cool, grim dead town watchman still on his round",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Bog King",
+  "member": "the shambling dead",
+  "people": false,
+  "race": "bog body",
+  "gender": "none",
+  "height_cm": 235,
+  "build": "towering",
+  "body": "a tall preserved bog body, skin tanned dark leather-brown and drawn tight over a once-mighty frame, the limbs long and hard",
+  "face": "a dark leathery face, sunken shut eyes that open white, a twisted cord still round the throat, red-brown hair matted flat",
+  "expression": "an ancient, kingly disdain",
+  "archetype_family": "ancient sovereign",
+  "twist": "was sunk in the bog as a gift two thousand years ago and has come back to collect",
+  "personality": "walks out of the mire, raises the bronze blade and judges the squad",
+  "clothing_family": "worn",
+  "clothes": "a peat-stained wool cloak pinned at one shoulder, a short wool kilt, bare dark legs",
+  "details": "a heavy twisted bronze torc at the neck, peat moss in the hair, bronze arm rings",
+  "gear": "a leaf-bladed bronze sword in its right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "bog peat",
+    "#2e2a22"
+   ],
+   [
+    "bog bronze",
+    "#9a7a3a"
+   ],
+   [
+    "torc gold",
+    "#d8b048"
+   ]
+  ],
+  "look": "A cool, kingly preserved bog body risen from the mire, torc and bronze blade",
+  "tone": "cool",
+  "signature": "a twisted bronze torc and the cord it was sunk with still round its throat",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Risen poacher",
+  "member": "the shambling dead",
+  "people": false,
+  "race": "zombie",
+  "gender": "none",
+  "height_cm": 182,
+  "build": "gaunt",
+  "body": "a long-limbed dead man, grey-green flesh, the draw arm still thick with muscle, the other arm wasted",
+  "face": "a sunken face under a mouldering hood, milky eyes narrowed, a split cheek, a grey stubble of mould on the jaw",
+  "expression": "a cold, patient stare",
+  "archetype_family": "cunning stalker",
+  "twist": "was hanged in the lord's wood for poaching and now poaches the lord's men",
+  "personality": "stands still among the dead, picks one target, and does not miss twice",
+  "clothing_family": "worn",
+  "clothes": "a mouldering green hunting hood and cape, a hide jerkin, wool leggings, cracked boots",
+  "details": "a cut length of hanging rope still at the neck, black-fletched arrows",
+  "gear": "a long yew longbow taller than itself and a hip quiver of black-fletched arrows",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "shroud linen",
+    "#b8ae8c"
+   ],
+   [
+    "hood green",
+    "#3e5a36"
+   ],
+   [
+    "arrow red",
+    "#a03a2a"
+   ]
+  ],
+  "look": "A cool, gaunt dead poacher with a yew longbow",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Antlered Ghoul",
+  "member": "ghouls",
+  "people": false,
+  "race": "ghoul",
+  "gender": "none",
+  "height_cm": 250,
+  "build": "lithe",
+  "body": "a tall lean ghoul, hard-muscled and grey, long legs bent like a hunting cat's, long clawed fingers",
+  "face": "a narrow hairless head crowned with a stag's bleached antlers grown through the skull, sunken white eyes, needle teeth",
+  "expression": "a cold, majestic hunter's stare",
+  "archetype_family": "apex predator",
+  "twist": "took the antlers from the hunter who came for it, and the hunter's bow too",
+  "personality": "perches still at the edge of the fight and looses one long arrow at a time",
+  "clothing_family": "worn",
+  "clothes": "a cloak of mouldering deer hide over the shoulders, a hide loincloth, bare grey legs",
+  "details": "antlers grown through the skull, a quiver strap of braided sinew",
+  "gear": "a great black yew warbow as tall as itself and a quiver of long iron-headed arrows",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "bog peat",
+    "#2e2a22"
+   ],
+   [
+    "antler",
+    "#e0d4b8"
+   ],
+   [
+    "deer red-brown",
+    "#9a5a3a"
+   ]
+  ],
+  "look": "A sleek, deadly antlered ghoul with a great warbow, the hunter of hunters",
+  "tone": "attractive",
+  "signature": "a stag's antlers grown through its skull and a warbow as tall as itself",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Bloatling",
+  "member": "plague bloats",
+  "people": false,
+  "race": "plague bloat",
+  "gender": "none",
+  "height_cm": 105,
+  "build": "squat",
+  "body": "a small round swollen dead thing, a belly like a full sack, stubby legs, short arms, plum-grey skin taut and shiny",
+  "face": "a round sunken face, big milky eyes, puffed cheeks, a small wide mouth always half full",
+  "expression": "a spiteful, puffed-up glare",
+  "archetype_family": "hive mind",
+  "twist": "spits at the squad and then waddles off to swell up again",
+  "personality": "waddles forward, puffs up, and spits quick gobs at the nearest face",
+  "clothing_family": "none",
+  "clothes": "none",
+  "details": "tiny rot-sacs along the arms, a rusted ring of iron round the belly",
+  "gear": "its own puffed cheeks and wide mouth, spitting quick gobs",
+  "item": "natural (mouth) · spits from the mouth",
+  "colors": [
+   [
+    "bruise plum",
+    "#4e3448"
+   ],
+   [
+    "sick yellow",
+    "#c8b85a"
+   ],
+   [
+    "mould teal",
+    "#4a8a7a"
+   ]
+  ],
+  "look": "A spiteful little swollen dead thing with puffed cheeks and big milky eyes",
+  "tone": "cute",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Plague Fountain",
+  "member": "plague bloats",
+  "people": false,
+  "race": "plague bloat",
+  "gender": "none",
+  "height_cm": 265,
+  "build": "hulking",
+  "body": "a huge swollen dead body, a vast throat-sac hanging to the chest, the belly and flanks hung with rot-sacs, thick stubby legs",
+  "face": "a wide head with a mouth like a well, a slack jaw, white eyes half sunk in swollen flesh",
+  "expression": "a vast, gurgling menace",
+  "archetype_family": "devourer",
+  "twist": "drank from the plague well until it was the plague well",
+  "personality": "rears back and spits gob after gob in quick volleys across the field",
+  "clothing_family": "worn",
+  "clothes": "a mouldering brown sackcloth smock belted with well rope, bare feet",
+  "details": "a rusted well bucket chained to its belt, mould down the throat-sac",
+  "gear": "its own vast throat-sac and wide mouth, spitting volleys",
+  "item": "natural (mouth) · spits from the mouth",
+  "colors": [
+   [
+    "dried blood",
+    "#6e2a24"
+   ],
+   [
+    "well-water green",
+    "#5a8a5a"
+   ],
+   [
+    "sackcloth",
+    "#8a7a5a"
+   ]
+  ],
+  "look": "A terrifying, huge plague bloat with a vast throat-sac",
+  "tone": "fearsome",
+  "signature": "a vast throat-sac that refills between volleys",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Hatchet dead",
+  "member": "the shambling dead",
+  "people": false,
+  "race": "zombie",
+  "gender": "none",
+  "height_cm": 186,
+  "build": "gaunt",
+  "body": "a broad-shouldered dead woodcutter, grey-green flesh, thick forearms, a chest stitched shut with twine",
+  "face": "a grey bearded dead face, the beard thick with moss, milky eyes, a cut across the brow",
+  "expression": "a blank, relentless stare",
+  "archetype_family": "relentless sentinel",
+  "twist": "cuts a notch in its own arm for every hatchet that finds a mark",
+  "personality": "walks in throwing, one hatchet after another, then keeps walking",
+  "clothing_family": "worn",
+  "clothes": "a mouldering wool tunic in woodsman's brown, a hide belt of hatchet loops, wool breeches, wrapped boots",
+  "details": "notches cut down the left forearm, moss in the beard",
+  "gear": "a belt of short iron hatchets, one raised in its right hand to throw",
+  "item": "thrown (hatchet)",
+  "colors": [
+   [
+    "grave-mould green",
+    "#6b7a52"
+   ],
+   [
+    "axe steel",
+    "#9aa0a8"
+   ],
+   [
+    "woodsman orange-brown",
+    "#a0602a"
+   ]
+  ],
+  "look": "A cool, grim broad dead woodcutter throwing hatchets",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Cleaver Ghoul",
+  "member": "ghouls",
+  "people": false,
+  "race": "ghoul",
+  "gender": "none",
+  "height_cm": 220,
+  "build": "lithe",
+  "body": "a tall lean ghoul, long powerful arms, a lean hard-muscled grey body, long clawed feet",
+  "face": "a narrow hairless head, white eyes ringed in black, needle teeth in a jaw that splits wide, pointed ears",
+  "expression": "a cold, gleeful hunger",
+  "archetype_family": "cunning stalker",
+  "twist": "killed the butcher of Saltmarsh and took over his trade, and his customers",
+  "personality": "circles the squad and flings cleavers from the flank",
+  "clothing_family": "worn",
+  "clothes": "a butcher's long blood-brown apron over a bare grey chest, a wide belt hung with cleavers",
+  "details": "a string of butcher's tally-sticks at the belt, old blood on the apron",
+  "gear": "a wide belt hung with heavy butcher's cleavers, one raised in its right hand to throw",
+  "item": "thrown (cleaver)",
+  "colors": [
+   [
+    "dried blood",
+    "#6e2a24"
+   ],
+   [
+    "cleaver steel",
+    "#c0c4c8"
+   ],
+   [
+    "bruise blue",
+    "#3a4a6a"
+   ]
+  ],
+  "look": "A sleek, deadly ghoul butcher with a belt of throwing cleavers",
+  "tone": "attractive",
+  "signature": "a belt of twelve heavy cleavers, and the arm to throw them through a door",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Slavic rot-brewer",
+  "member": "corpse-callers",
+  "people": true,
+  "race": "northerner",
+  "gender": "woman",
+  "heritage": "slavic",
+  "skin": "pale",
+  "height_cm": 172,
+  "build": "curvy",
+  "body": "a curvy build, a full bust, wide hips, pale skin with grey-green mould stains on the hands",
+  "face": "a Slavic face: pale skin, high wide cheekbones, pale green eyes, a sharp nose, long ash-blond hair in a loose braid stuck with tiny mushrooms",
+  "expression": "a cruel, delighted sneer",
+  "archetype_family": "sadist",
+  "twist": "brews her rot in the bellies of the dead and taps them like casks",
+  "personality": "lobs her jars and leans in to watch what they do",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a laced grey-green bodice over a long-sleeved linen chemise, a long dark wool skirt hemmed with mud, a hooded mossy shawl, boots",
+  "details": "tiny pale mushrooms growing from the shawl's hem, mould under her nails",
+  "gear": "a sash of stoppered clay jars of grave rot, one raised in her right hand to throw",
+  "item": "thrown (jar)",
+  "colors": [
+   [
+    "grave-mould green",
+    "#6b7a52"
+   ],
+   [
+    "ash blond",
+    "#d8ccaa"
+   ],
+   [
+    "mushroom pink",
+    "#c89a9a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Rot-Sac Giant",
+  "member": "plague bloats",
+  "people": false,
+  "race": "plague bloat",
+  "gender": "none",
+  "height_cm": 290,
+  "build": "hulking",
+  "body": "a towering swollen dead body hung all over with ripe rot-sacs like fruit on a vine, thick grey arms, a sagging belly",
+  "face": "a heavy hanging head, white eyes in swollen lids, a slack wide mouth",
+  "expression": "a vast, idle cruelty",
+  "archetype_family": "abomination",
+  "twist": "grows its own bombs and plucks them ripe",
+  "personality": "plods behind the line, plucks a ripe rot-sac from its flank and hurls it",
+  "clothing_family": "worn",
+  "clothes": "a giant mouldering sackcloth tunic split down the sides for the rot-sacs, a rope belt, bare feet",
+  "details": "rot-sacs of every size hanging from shoulders and flanks, rope lashed round one knee",
+  "gear": "the ripe rot-sacs hanging from its own body, one plucked and raised in its right hand to throw",
+  "item": "thrown (rot-sac)",
+  "colors": [
+   [
+    "bruise plum",
+    "#4e3448"
+   ],
+   [
+    "ripe yellow-green",
+    "#a8b04a"
+   ],
+   [
+    "sackcloth",
+    "#8a7a5a"
+   ]
+  ],
+  "look": "A terrifying, towering plague bloat hung with rot-sacs like fruit",
+  "tone": "fearsome",
+  "signature": "rot-sacs grown all over its body, each one a bomb",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "European hand-of-glory caller",
+  "member": "corpse-callers",
+  "people": true,
+  "race": "westerner",
+  "gender": "man",
+  "heritage": "european",
+  "skin": "fair",
+  "height_cm": 182,
+  "build": "lean",
+  "body": "a tall lean build, long wiry arms, fair skin gone sallow, long thin fingers",
+  "face": "a European face: fair sallow skin, a high-bridged nose, deep-set grey eyes ringed in shadow, sunken cheeks, long lank brown hair",
+  "expression": "a cold, covetous stare",
+  "archetype_family": "glutton for power",
+  "twist": "cut the hand of glory from his own hanged master and has not slept since",
+  "personality": "holds the hand out, lights the fingers, and the squad goes slow and stupid",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long grey-green hooded coat stained with bog water, a dark wool doublet buttoned to the throat, dark breeches, high muddy boots",
+  "details": "a cord of dried grave-moss tied round the wrist, mud to the knees",
+  "gear": "a hand of glory: a dried hanged man's hand holding five candle stubs, held out in his left hand",
+  "item": "focus (dried hand) · casts from the fingertips",
+  "colors": [
+   [
+    "shroud linen",
+    "#b8ae8c"
+   ],
+   [
+    "wax yellow",
+    "#e0c870"
+   ],
+   [
+    "coat slate",
+    "#3a4040"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Mould Crown",
+  "member": "the shambling dead",
+  "people": false,
+  "race": "zombie",
+  "gender": "none",
+  "height_cm": 240,
+  "build": "towering",
+  "body": "a tall long-dead body thick with grey and white mould, shelf fungus growing in plates from the shoulders and back, long thin limbs",
+  "face": "a face hidden under a soft grey film of mould, two milky eyes showing through, a crown of great white shelf fungus grown from the skull",
+  "expression": "an ancient, smothering stillness",
+  "archetype_family": "ancient sovereign",
+  "twist": "was buried a queen, grew a crown in the grave, and rose to wear it",
+  "personality": "stands among its court of dead and lets the mould do the work",
+  "clothing_family": "worn",
+  "clothes": "a long mouldering gown of grey velvet grown through with fungus, a train of mould across the ground",
+  "details": "a crown of white shelf fungus, rings of black silver on the grey fingers",
+  "gear": "a long sceptre of black bog-oak sprouting grey shelf fungus, held out in its right hand",
+  "item": "focus (sceptre) · casts from the fungus",
+  "colors": [
+   [
+    "bruise plum",
+    "#4e3448"
+   ],
+   [
+    "mould white",
+    "#d8dcd0"
+   ],
+   [
+    "velvet slate",
+    "#4a4a5a"
+   ]
+  ],
+  "look": "A terrifying, mould-crowned dead queen with a fungus sceptre",
+  "tone": "fearsome",
+  "signature": "a crown of white shelf fungus grown out of its own skull",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Splitting bloat",
+  "member": "plague bloats",
+  "people": false,
+  "race": "plague bloat",
+  "gender": "none",
+  "height_cm": 198,
+  "build": "hulking",
+  "body": "a swollen dead body with a belly split by a long stitched seam down the middle, thick arms, plum-grey skin",
+  "face": "a small sunken head, wide white eyes, a slack mouth, lank wet hair",
+  "expression": "a mindless, swelling menace",
+  "archetype_family": "devourer",
+  "twist": "was sewn shut by a corpse-caller to hold the rot in, and the stitches never hold",
+  "personality": "lumbers into the thick of the squad and opens its belly seam",
+  "clothing_family": "worn",
+  "clothes": "mouldering grey breeches held by a rope, the swollen belly bare",
+  "details": "the black stitches of the seam pulled taut, rot-sacs on the shoulders",
+  "gear": "its own stitched belly seam, pulled open by both hands",
+  "item": "natural (belly) · casts from the split belly seam",
+  "colors": [
+   [
+    "bruise plum",
+    "#4e3448"
+   ],
+   [
+    "stitch black",
+    "#1e1a1a"
+   ],
+   [
+    "raw pink",
+    "#c88a8a"
+   ]
+  ],
+  "look": "A terrifying swollen dead thing with a stitched belly seam",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Lord of the Plague Pits",
+  "member": "corpse-callers",
+  "people": true,
+  "race": "southerner",
+  "gender": "man",
+  "heritage": "indian",
+  "skin": "brown",
+  "height_cm": 228,
+  "build": "musclegut",
+  "body": "a towering musclegut build, a broad heavy chest and belly, thick arms, warm brown skin marked with grey-green rot-scars",
+  "face": "an Indian-style face: warm brown skin, a broad nose, heavy-lidded dark eyes, a thick black beard braided with grey moss, a shaven head",
+  "expression": "an imperious, rotten contempt",
+  "archetype_family": "schemer",
+  "twist": "owns every plague pit from the coast to the hills and charges the dead to lie in them",
+  "personality": "plants his staff and rolls the rot across the squad in waves",
+  "clothing_family": "costume",
+  "clothes": "a heavy mouldering robe of dark green brocade, open over a bare chest, wide grey-green trousers, a sash of rotted gold cloth, sandals",
+  "details": "gold rings in the beard, a necklace of clay rot-pot stoppers, grey-green rot-scars across the chest",
+  "gear": "a tall staff of black bog-oak hung with small clay rot-pots on chains",
+  "item": "focus (staff) · casts from the rot-pots",
+  "colors": [
+   [
+    "dried blood",
+    "#6e2a24"
+   ],
+   [
+    "brocade green",
+    "#2e4a36"
+   ],
+   [
+    "rotted gold",
+    "#a88a3a"
+   ]
+  ],
+  "signature": "a staff hung with the sealed rot-pots of every plague pit he owns",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Elf fungus-staff caller",
+  "member": "corpse-callers",
+  "people": true,
+  "race": "elf",
+  "gender": "woman",
+  "height_cm": 178,
+  "build": "slender",
+  "body": "a tall slender build, long legs, a narrow waist, ash-pale elven skin",
+  "face": "a narrow elven face, long pointed ears, cold pale green eyes, a thin mouth, straight dark green-black hair to the waist",
+  "expression": "a cold, killing calm",
+  "archetype_family": "cold killer",
+  "twist": "tends the mushrooms on the dead like an orchard and picks the living off one at a time",
+  "personality": "points the staff and quietly ends one fighter, then the next",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted moss-green long-sleeved dress to the ankles, a grey hooded half-cape, soft grey boots",
+  "details": "a circlet of tiny grey mushrooms, a ring of black wood",
+  "gear": "a long staff of pale grave-yew topped with a cluster of pale fungus caps",
+  "item": "focus (staff) · casts from the fungus caps",
+  "colors": [
+   [
+    "grave-mould green",
+    "#6b7a52"
+   ],
+   [
+    "elf pale",
+    "#e8e4d4"
+   ],
+   [
+    "plum dark",
+    "#3a2a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Grey Seer",
+  "member": "ghouls",
+  "people": false,
+  "race": "ghoul",
+  "gender": "none",
+  "height_cm": 232,
+  "build": "gaunt",
+  "body": "a tall ancient ghoul, gaunt and sinewy, the grey skin hanging loose at the throat, very long clawed fingers",
+  "face": "a long hairless skull, blind white eyes with no pupils, needle teeth, ears long and pointed",
+  "expression": "a blind, knowing hunger",
+  "archetype_family": "cunning stalker",
+  "twist": "went blind in the dark below the graveyards and sees the living by their heartbeats",
+  "personality": "turns its blind face to one heartbeat and points the staff",
+  "clothing_family": "worn",
+  "clothes": "a long mouldering grey robe of grave-cloth, hood down, a cord belt, bare grey feet",
+  "details": "knucklebones knotted in a cord round the throat, mould on the robe's hem",
+  "gear": "a tall staff of pale grave-yew topped with a great pale fungus cap",
+  "item": "focus (staff) · casts from the fungus cap",
+  "colors": [
+   [
+    "bog peat",
+    "#2e2a22"
+   ],
+   [
+    "blind white",
+    "#f0f0ec"
+   ],
+   [
+    "lichen yellow-green",
+    "#a0b04a"
+   ]
+  ],
+  "look": "A terrifying, blind ancient ghoul with a fungus-capped staff",
+  "tone": "fearsome",
+  "signature": "blind white eyes that find the living by their heartbeats",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Grave-spade dead",
+  "member": "the shambling dead",
+  "people": false,
+  "race": "zombie",
+  "gender": "none",
+  "height_cm": 188,
+  "build": "hulking",
+  "body": "a heavy dead gravedigger, broad shoulders, grey-green flesh, a dirt-crusted barrel chest",
+  "face": "a slack grey face, milky eyes, a broken nose, a stubble of mould on the jaw, a dirt-caked bald scalp",
+  "expression": "a blank, territorial glare",
+  "archetype_family": "territorial brute",
+  "twist": "buried a whole village alone and then dug itself a place among them",
+  "personality": "walks up and chops with the spade edge as if cutting turf",
+  "clothing_family": "worn",
+  "clothes": "a mouldering leather jerkin, a gravedigger's apron caked with earth, wool breeches tied at the knee, bare feet",
+  "details": "earth packed under every nail, a rusted lantern hook on the belt",
+  "gear": "a long iron grave spade with a sharpened edge, held in both hands",
+  "item": "haft: the spade blade glows",
+  "colors": [
+   [
+    "grave-mould green",
+    "#6b7a52"
+   ],
+   [
+    "grave earth",
+    "#5a4a36"
+   ],
+   [
+    "lantern amber",
+    "#d8902a"
+   ]
+  ],
+  "look": "A terrifying, heavy dead gravedigger with a long iron spade",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Swollen Knight",
+  "member": "plague bloats",
+  "people": false,
+  "race": "plague bloat",
+  "gender": "none",
+  "height_cm": 270,
+  "build": "hulking",
+  "body": "a huge swollen dead knight, grey-green flesh bulging out between plates of rusted armour that no longer close, thick arms",
+  "face": "a swollen face behind a cracked open visor, white eyes, a slack mouth",
+  "expression": "a hulking, festering wrath",
+  "archetype_family": "abomination",
+  "twist": "swore to hold the plague gate and swelled until its armour split, still holding",
+  "personality": "wades in and brings the great sword down where the squad is thickest",
+  "clothing_family": "worn",
+  "clothes": "rusted plate armour split open by the swollen flesh, a mouldering grey-green surcoat in strips, iron boots",
+  "details": "a cracked visor hanging open, a rusted knightly chain round the neck",
+  "gear": "a great two-handed sword with a rusted blade, held in both hands",
+  "item": "blade: the rusted blade glows",
+  "colors": [
+   [
+    "dried blood",
+    "#6e2a24"
+   ],
+   [
+    "rust plate",
+    "#7a5a42"
+   ],
+   [
+    "knight blue",
+    "#2a3a5a"
+   ]
+  ],
+  "look": "A terrifying, swollen dead knight bulging out of split plate armour",
+  "tone": "fearsome",
+  "signature": "plate armour split open by the swollen flesh beneath",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Death-cart bell-ringer",
+  "member": "the shambling dead",
+  "people": false,
+  "race": "zombie",
+  "gender": "none",
+  "height_cm": 180,
+  "build": "gaunt",
+  "body": "a thin stooped dead man, grey-green flesh, long thin arms, the head hanging forward",
+  "face": "a hollow grey face, milky eyes, the mouth hanging open, a few long grey hairs",
+  "expression": "an empty, droning stare",
+  "archetype_family": "hive mind",
+  "twist": "still calls \"bring out your dead\", and the dead come",
+  "personality": "walks behind the others ringing, and every ring stands another corpse up straighter",
+  "clothing_family": "worn",
+  "clothes": "a long mouldering black cart-driver's coat, a broad black hat, wool leggings, cracked boots",
+  "details": "a cart whip tucked in the belt, a tally of chalk marks on the coat",
+  "gear": "a heavy brass handbell in its right hand",
+  "item": "focus (handbell) · casts from the bell",
+  "colors": [
+   [
+    "shroud linen",
+    "#b8ae8c"
+   ],
+   [
+    "cart black",
+    "#22201e"
+   ],
+   [
+    "bell brass",
+    "#b08a3c"
+   ]
+  ],
+  "look": "A cool, grim dead plague-cart bell-ringer",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The Plague Herald",
+  "member": "plague bloats",
+  "people": false,
+  "race": "plague bloat",
+  "gender": "none",
+  "height_cm": 255,
+  "build": "hulking",
+  "body": "a huge swollen dead town crier, a vast round belly, thick arms, plum-grey skin hung with rot-sacs across the back",
+  "face": "a wide swollen face, white eyes, a great slack mouth that still shouts",
+  "expression": "a vast, bellowing menace",
+  "archetype_family": "hive mind",
+  "twist": "cries the plague news in a voice that every corpse in the valley obeys",
+  "personality": "stands at the back and rings the great bell until the dead march",
+  "clothing_family": "worn",
+  "clothes": "a giant crier's coat of faded scarlet stretched over the belly, a tricorn hat, grey hose, bare feet",
+  "details": "a crier's staff badge, mould along the coat's seams",
+  "gear": "a great brass crier's bell, held up in both hands",
+  "item": "focus (bell) · casts from the bell",
+  "colors": [
+   [
+    "bruise plum",
+    "#4e3448"
+   ],
+   [
+    "faded scarlet",
+    "#9a3a32"
+   ],
+   [
+    "crier gold",
+    "#d8b040"
+   ]
+  ],
+  "look": "A terrifying, huge swollen dead town crier with a great bell",
+  "tone": "fearsome",
+  "signature": "a great brass crier's bell the whole valley's dead answer to",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Wolfkin poppet-maker",
+  "member": "corpse-callers",
+  "people": true,
+  "race": "wolfkin",
+  "gender": "woman",
+  "height_cm": 174,
+  "build": "curvy",
+  "body": "a curvy build, a full bust, round hips, tanned skin, a long grey wolf tail",
+  "face": "a sharp face, grey wolf ears, narrow amber eyes, a scar through one brow, long shaggy grey hair tied with grave-cloth",
+  "expression": "a fanatic, gloating glare",
+  "archetype_family": "fanatic",
+  "twist": "sews a poppet of grave-cloth for each enemy and pays a dead man to hold it",
+  "personality": "stitches, pricks, and smiles at the screams across the field",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long hooded dress of undyed grey wool, a laced dark hide bodice over it, a mossy shawl, wrapped boots",
+  "details": "a pincushion of iron needles at the belt, grave-cloth strips in the hair",
+  "gear": "a grave-cloth poppet stuck with iron needles, held up in her left hand",
+  "item": "focus (poppet) · casts from the poppet",
+  "colors": [
+   [
+    "grave-mould green",
+    "#6b7a52"
+   ],
+   [
+    "wolf grey",
+    "#7a7a76"
+   ],
+   [
+    "needle red",
+    "#b03030"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Rot Matron",
+  "member": "the shambling dead",
+  "people": false,
+  "race": "zombie",
+  "gender": "none",
+  "height_cm": 230,
+  "build": "towering",
+  "body": "a tall long-dead body, gaunt and grey-green, mould in soft grey fur over the arms and shoulders, long thin hands",
+  "face": "a sunken grey face under a mouldering lace veil, milky eyes, a lipless mouth, long white hair matted with fungus",
+  "expression": "an ancient, smothering malice",
+  "archetype_family": "abomination",
+  "twist": "mothered a whole graveyard back onto its feet and calls each corpse by the pet name she gave it",
+  "personality": "drifts behind her dead, croons, and lifts the great poppet",
+  "clothing_family": "worn",
+  "clothes": "a long black mourning dress mouldering grey, a lace veil and shawl, bare grey feet",
+  "details": "a ring of keys to every vault in the graveyard, black ribbons in the hair",
+  "gear": "a great poppet of grave-cloth as long as her arm, stuck with iron nails, held in both hands",
+  "item": "focus (poppet) · casts from the poppet",
+  "colors": [
+   [
+    "shroud linen",
+    "#b8ae8c"
+   ],
+   [
+    "mourning black",
+    "#1e1c20"
+   ],
+   [
+    "ribbon plum",
+    "#6a3a6a"
+   ]
+  ],
+  "look": "A terrifying, veiled dead matron holding a great nailed poppet",
+  "tone": "fearsome",
+  "signature": "a great poppet of grave-cloth stuck with a hundred iron nails",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Risen sworn knight",
+  "member": "the shambling dead",
+  "people": false,
+  "race": "zombie",
+  "gender": "none",
+  "height_cm": 190,
+  "build": "armoured",
+  "body": "a broad dead knight, grey-green flesh showing at the neck and wrists, a heavy frame inside the armour",
+  "face": "a grey dead face inside an open bascinet, milky eyes, a jaw of yellow teeth, a mouldering grey beard",
+  "expression": "a hollow, unyielding stare",
+  "archetype_family": "relentless sentinel",
+  "twist": "swore to guard the corpse-callers' black hand and keeps the oath with no heart left to keep it",
+  "personality": "stands before the casters, takes the blows, and answers each one",
+  "clothing_family": "worn",
+  "clothes": "mouldering mail under a grey-green surcoat with a black hand on the chest, an open bascinet, iron gauntlets and greaves",
+  "details": "a black hand painted on the shield and the surcoat, mould on the mail",
+  "gear": "a heater shield painted with a black hand on its left arm and a rusted war pick in its right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "shroud linen",
+    "#b8ae8c"
+   ],
+   [
+    "hand black",
+    "#18181a"
+   ],
+   [
+    "surcoat teal",
+    "#2a5a5a"
+   ]
+  ],
+  "look": "A cool, grim dead knight still sworn to the corpse-callers' black hand",
+  "tone": "cool",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Black-Hand Champion",
+  "member": "the shambling dead",
+  "people": false,
+  "race": "zombie",
+  "gender": "none",
+  "height_cm": 250,
+  "build": "armoured",
+  "body": "a towering dead champion, broad and heavy, grey-green flesh sewn with black twine at every wound, armour fused to the skin",
+  "face": "a grey dead face, one eye milky white and one sewn shut with black twine, a heavy jaw, iron-grey hair under the helm",
+  "expression": "a cold, ancient wrath",
+  "archetype_family": "relentless sentinel",
+  "twist": "has been killed nine times and sewn back up by nine corpse-callers",
+  "personality": "plants the tower shield and swings the flail over its rim",
+  "clothing_family": "worn",
+  "clothes": "black-enamelled plate gone grey with mould, a black hand on the breastplate, a long grey-green surcoat, an open great helm",
+  "details": "black twine stitches across the face and throat, a black hand painted on the helm",
+  "gear": "a great tower shield painted with a black hand and a long-hafted iron flail",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "dried blood",
+    "#6e2a24"
+   ],
+   [
+    "enamel black",
+    "#22222a"
+   ],
+   [
+    "steel",
+    "#a8acb0"
+   ]
+  ],
+  "look": "A terrifying, towering dead champion sewn back together nine times",
+  "tone": "fearsome",
+  "signature": "a great tower shield with the black hand, and nine corpse-callers' stitches",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Bear-chain dead",
+  "member": "the shambling dead",
+  "people": false,
+  "race": "zombie",
+  "gender": "none",
+  "height_cm": 190,
+  "build": "hulking",
+  "body": "a heavy dead bear-keeper, broad grey-green shoulders, thick forearms, a rotted chest",
+  "face": "a heavy grey face, milky eyes, a bitten-off ear, a moss-green beard",
+  "expression": "a dull, unflinching stare",
+  "archetype_family": "relentless sentinel",
+  "twist": "kept dancing bears in life and keeps a dead one now",
+  "personality": "lets the chain out and walks in behind the bear",
+  "clothing_family": "worn",
+  "clothes": "a mouldering showman's red waistcoat over a grey shirt, wide wool breeches, cracked boots",
+  "details": "a rusted bear-ring on the belt, claw scars down one arm",
+  "gear": "a heavy iron chain in its left hand and a short iron goad in its right; at its side a risen black bear the size of a tiger on the chain",
+  "item": "companion (risen bear) + point (goad)",
+  "colors": [
+   [
+    "grave-mould green",
+    "#6b7a52"
+   ],
+   [
+    "waistcoat red",
+    "#8a2a24"
+   ],
+   [
+    "brass button",
+    "#c8a040"
+   ]
+  ],
+  "look": "A terrifying dead bear-keeper with a risen black bear on a chain",
+  "tone": "fearsome",
+  "change": ""
+ },
+ {
+  "type": "Zombies",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Rat Piper",
+  "member": "ghouls",
+  "people": false,
+  "race": "ghoul",
+  "gender": "none",
+  "height_cm": 222,
+  "build": "lithe",
+  "body": "a tall lean ghoul, long-legged and hard-muscled, grey skin, long clawed fingers built for the pipe",
+  "face": "a narrow hairless head, white eyes with pin-prick pupils, needle teeth, long pointed ears",
+  "expression": "a cold, piping malice",
+  "archetype_family": "apex predator",
+  "twist": "was never paid for the rats, so it kept them, and they grew",
+  "personality": "pipes the great rat in and follows it with the claws",
+  "clothing_family": "worn",
+  "clothes": "a long mouldering coat of motley rose and grey-green patches, a hide loincloth, bare grey legs",
+  "details": "a ring of rat tails knotted at the belt, a feather in a grave-cloth band",
+  "gear": "a long bone pipe in its left hand; at its side a plague rat the size of a boar",
+  "item": "companion (plague rat) + pipe",
+  "colors": [
+   [
+    "grave-mould green",
+    "#6b7a52"
+   ],
+   [
+    "motley rose",
+    "#c87a8a"
+   ],
+   [
+    "pipe bone",
+    "#e8dcc0"
+   ]
+  ],
+  "look": "A sleek, deadly ghoul piper with a boar-sized plague rat",
+  "tone": "attractive",
+  "signature": "a plague rat grown to the size of a boar",
+  "change": ""
+ }
+]

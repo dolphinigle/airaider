@@ -21,8 +21,7 @@ mkdirSync(dirname(SAVE), { recursive: true });
 if (!existsSync(SAVE)) {
   const cli = (...a) => execFileSync('npx', ['tsx', 'src/cli/main.ts', ...a, '--save', SAVE], { cwd: ROOT, stdio: 'pipe' });
   cli('new', '--seed', SEED);
-  cli('auto', '--weeks', WEEKS);
-  cli('do', 'skip');
+  cli('auto', '--weeks', WEEKS); // D-1199: auto stops on the base at a week's start
 }
 const save = readFileSync(SAVE, 'utf8');
 
@@ -55,16 +54,16 @@ await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), save);
 await page.reload();
 await click('button:has-text("Continue")');
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await click('[data-door="roster"]'); await page.waitForSelector('[data-testid="roster-cards"]');
 await shot('roster');
 await click('[data-testid="roster-card"] .k-pc.press'); await click('[data-testid="unit-popup"] [data-testid="inspect-open"]'); await page.waitForSelector('.mcard');
 await shot('merc');
-await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
+await click('.shead button:has-text("←")'); await page.waitForSelector('[data-testid="hold"]');
 
 await click('[data-door="board"]'); await page.waitForSelector('[data-testid="poster"]');
 await click('[data-testid="poster"][data-diff="hard"], [data-testid="poster"][data-diff="medium"]'); await click('[data-testid="squad-fill"]'); // a longer fight
-await click('[data-testid="squad-send"]'); await page.waitForSelector('.tile');
+await click('[data-testid="squad-send"]'); await page.waitForSelector('[data-testid="hold"]');
 await click('button:has-text("End week")');
 await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
 await page.waitForSelector('.qstage .actor.foe', { timeout: 30000 });

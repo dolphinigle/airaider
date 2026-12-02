@@ -1,21 +1,28 @@
 // D-0799: the Infirmary's beds open with an upgrade; tests that need them build it ready (D-1178: no Forge).
 // D-0804: the War Room's Hard quests and Nightmare quests upgrades.
 import { BEDS_NODE, makeBuilding } from '../src/engine/base';
-import { newGame } from '../src/engine/index';
+import { P, newGame } from '../src/engine/index';
 import { makeBoard } from '../src/engine/quest/board';
-import { JOBS } from '../src/engine/data';
+import { BUILDING_NAMES, JOBS } from '../src/engine/data';
 import type { BuildingState, GameState } from '../src/engine/types';
 
+/** D-1200: room for a test's builds, so none waits on a slot (the hold's own rules: hold.test.ts): the ground as wide as every building
+ *  (P.hold.cols, in the calling test file's module scope) and floor -1 dug under it. */
+export function roomyHold(s: GameState): GameState {
+  P.hold.cols = BUILDING_NAMES.length;
+  for (let col = 0; col < P.hold.cols; col++) { s.base.hold.slots[`${col},0`] ??= ''; s.base.hold.slots[`${col},-1`] ??= ''; }
+  return s;
+}
 /** Mark a built Infirmary's Patient beds upgrade bought, its first bed open (as the buy does). */
 export const openBeds = (b: BuildingState): BuildingState => {
   if (!b.nodes[BEDS_NODE]) { b.nodes[BEDS_NODE] = 1; b.jobs.forEach((j, k) => { if (JOBS[b.name]?.[k]?.kind === 'patient') j.slots += 1; }); }
   return b;
 };
 /** An Infirmary with its Patient beds bought. */
-export const bedsInfirmary = (pos: number): BuildingState => openBeds(makeBuilding('Infirmary', pos));
+export const bedsInfirmary = (): BuildingState => openBeds(makeBuilding('Infirmary'));
 /** D-1179: every unit can hold a relic: the Reliquary built at tier 2 (mercs from its build, thralls from its tier 2). */
 export const openRooms = (s: GameState): GameState => {
-  const b = (s.base.buildings.Reliquary ??= makeBuilding('Reliquary', 40));
+  const b = (s.base.buildings.Reliquary ??= makeBuilding('Reliquary'));
   Object.assign(b.nodes, { t2: 1 }); b.tier = Math.max(b.tier, 2) as BuildingState['tier'];
   return s;
 };

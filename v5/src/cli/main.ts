@@ -35,7 +35,10 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli art <unit> new|old                keep the redrawn art or the old art (a unit: its roster number m1, a thrall's th1, a captive's id, or its name)
        cli target <building> <good> <n|off>  make a good until n in stock (quote a building name with spaces)
        cli buy <good|w<n>> <n>               buy n units of a good on the Market's stall (any amount)
-       cli move <building> <plot>            move a building to a base plot, swapping with the one there (show only)
+       cli open <col> <floor>                open a slot in the hold (dig below ground, frame above; gold by floor; columns 1-5, floor 0 the ground)
+       cli move <col>,<floor> <col>,<floor>  move a room to an open slot, or swap it with the room there (free; Farm and Pasture ground only, Mine below)
+       cli stair <floor> <col>               slide the stair from that floor up to the column (flavour only)
+       cli decor <n> <floor> <col> | chest   place or move decoration n on a floor's walkway (ground: columns 0-6, the dirt walk too), or put it in the chest
        cli tile <building> <n|a-b|all> <good|recipe key|none>   paint tiles (free; a good with several recipes is painted by one key, "oil/fish": the card lists them) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once researched)
        cli inv [n]                           the Inventory (consumables, rarest first); n opens one: its targets, lit or dimmed with the reason, and the odds
        cli use <n> on <k>                    use consumable n of \`inv\` on its target k (as listed by \`inv n\`)
@@ -96,7 +99,7 @@ const settled = (s: GameState, print = true): Promise<GameState> => settleAi(s, 
 async function autoWeeks(s: GameState, weeks: number, quiet: boolean): Promise<GameState> {
   const end = s.week + weeks;
   let picks = 0, guard = 0;
-  while (s.week < end || s.phase !== 'plan' || s.screen.name !== 'board') {
+  while (s.week < end || s.phase !== 'plan' || s.screen.name !== 'base') { // D-1199: a week opens on the hold
     const c = autoPick(s, choices(s));
     if (!c) { console.log(`! STUCK: no choice at week ${s.week} ${s.phase}/${s.screen.name}`); break; }
     if (++guard > P.week.maxStepsPerWeek) { console.log(`! STUCK: week ${s.week} did not end after ${guard - 1} picks (${s.phase}/${s.screen.name})`); break; }
@@ -247,10 +250,16 @@ async function main(): Promise<void> {
       console.log(renderScreen(s, textChoices(s)));
       return;
     }
-    case 'move': { // D-0317: a building to a plot (show only), any plot, outside choices (text parity with the Base map's drag)
+    case 'open': case 'move': case 'stair': case 'decor': { // D-1200: the hold (text parity with Build mode): open a slot (the listed ho choice), move or swap a room, slide a stair, place a decoration
+      if (cmd === 'open' && !Number.isFinite(Number(rest[0]))) { console.log(`! cli open takes a column and a floor (open a slot); a screen opens with cli show ${rest[0] ?? '<screen>'}.`); return; }
       s = load(path);
-      const [building, plot] = rest;
-      const r = step(s, { t: 'place', building: building ?? '', plot: Number(plot) - 1 });
+      const cell = (x?: string): string => { const [c, f] = (x ?? '').split(','); return `${Number(c) - 1},${Number(f)}`; }; // columns 1-5 as shown
+      const c: Command = cmd === 'open' ? { t: 'openSlot', col: Number(rest[0]) - 1, floor: Number(rest[1]) }
+        : cmd === 'move' ? { t: 'move', from: cell(rest[0]), to: cell(rest[1]) }
+        : cmd === 'decor' ? { t: 'decor', n: Number(rest[0]), at: rest[1] === 'chest' ? null : { floor: Number(rest[1]), x: Number(rest[2]) - 0.5 } }
+        : { t: 'stair', floor: Number(rest[0]), x: Number(rest[1]) - 0.5 };
+      if (c.t === 'openSlot' && s.phase === 'plan') s = { ...s, screen: { name: 'base' } }; // a listed choice of the Base screen
+      const r = step(s, c);
       for (const e of r.events) printEvent(e);
       s = await settled(r.state);
       save(path, s);

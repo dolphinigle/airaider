@@ -1,0 +1,1234 @@
+[
+ {
+  "type": "Orc Horde",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Cart-shield sapper",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 196,
+  "build": "bara",
+  "body": "a bara build: a massive chest and shoulders, thick arms, a heavy waist, dark moss-green skin crossed with old white scars",
+  "face": "a heavy orc face: dark moss-green skin, two thick tusks ringed with iron, a flattened nose, small red eyes, a shaved head, a short black beard",
+  "expression": "a brutal, flat-eyed glare",
+  "archetype_family": "butcher",
+  "twist": "digs the warband's tunnels and buries whoever stands in them",
+  "personality": "slow, heavy and tireless",
+  "clothing_family": "armored",
+  "clothes": "a heavy coat of black iron lamellar laced with red cord over a sleeveless hide jerkin, a broad iron-buckled belt, thick dark trousers, iron-shod boots",
+  "details": "the red tusk of the Horde painted on the shield's face, a miner's lamp-hook at his belt",
+  "gear": "a shield beaten from the iron side of a mine cart with its axle stub still bolted on, on his left arm, and a short iron mining pick in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "black iron",
+    "#3b3b3b"
+   ],
+   [
+    "horde red",
+    "#8f2b22"
+   ],
+   [
+    "moss skin",
+    "#3f5a2e"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "The Tusk Wall",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 228,
+  "build": "thick",
+  "body": "a towering thick build: broad shoulders, heavy powerful arms, a full bust, a thick waist, wide hips and heavy thighs, ash-grey green skin",
+  "face": "a fierce orc face: ash-grey green skin, two long ivory tusks capped in iron, narrow yellow eyes, a scar splitting the left brow, thick black hair in a high war-crest",
+  "expression": "a savage, tusked snarl",
+  "archetype_family": "savage",
+  "twist": "bolted the tusks of the mammoth she killed barehanded to her shield and dares anyone to take them back",
+  "personality": "loud and ferocious; laughs at blows",
+  "clothing_family": "armored",
+  "clothes": "a heavy breastplate of black iron over a red quilted war-coat to mid-thigh, iron pauldrons, thick black trousers, iron-shod boots",
+  "details": "iron caps on her tusks, a necklace of bear claws",
+  "gear": "a great round shield of black iron with two real mammoth tusks bolted across its face on her left arm, and a heavy iron war-club in her right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "ivory tusk",
+    "#e8dcc0"
+   ],
+   [
+    "black iron",
+    "#2e2e30"
+   ],
+   [
+    "red war-coat",
+    "#a03024"
+   ]
+  ],
+  "signature": "the shield crossed by two real mammoth tusks",
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Pick-bruiser",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 194,
+  "build": "musclegut",
+  "body": "a musclegut build: a round hard belly over a heavy muscled frame, thick arms, deep olive-green skin streaked with mine dust",
+  "face": "a brutal orc face: deep olive-green skin, two broken tusks, a wide flat nose, small black eyes, a shaved scalp with a black topknot",
+  "expression": "a greedy, brutal sneer",
+  "archetype_family": "glutton for power",
+  "twist": "means to be the Warchief's chief of sappers, and has brought a tunnel roof down on two rivals already",
+  "personality": "ambitious, coarse and tireless",
+  "clothing_family": "revealing",
+  "clothes": "his bare scarred chest under an iron-studded harness of black straps, a broad ochre sash, thick dark trousers bound at the shins, heavy iron-shod boots",
+  "details": "iron rings through both ears, the red tusk painted on his belly",
+  "gear": "a huge two-handed war pick of black iron, its head as long as his forearm",
+  "item": "haft: the pick head",
+  "colors": [
+   [
+    "olive skin",
+    "#5a6a32"
+   ],
+   [
+    "ochre sash",
+    "#c8a030"
+   ],
+   [
+    "black strap",
+    "#222222"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Mountain-Breaker",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 262,
+  "build": "bara",
+  "body": "a colossal bara build: a gigantic chest and shoulders, huge arms, a thick waist, dark grey-green skin cut with a hundred white scars",
+  "face": "a monstrous orc face: dark grey-green skin, two great curved tusks banded in rust-red iron, a crushed nose, burning red eyes, a shaved head, a black beard bound in iron rings",
+  "expression": "a cruel, tusked grin",
+  "archetype_family": "sadist",
+  "twist": "breaks down every gate slowly, so the people behind it can hear him coming",
+  "personality": "slow and deliberate; enjoys a siege",
+  "clothing_family": "armored",
+  "clothes": "massive black iron pauldrons and a lamellar war-skirt to mid-thigh over his bare scarred chest and thick black trousers, iron-shod boots",
+  "details": "a necklace of broken gate-locks, woad-blue war paint across the chest",
+  "gear": "a colossal two-handed war pick of black iron with a head as long as his arm and a hammer back",
+  "item": "haft: the pick head",
+  "colors": [
+   [
+    "rust",
+    "#a0522a"
+   ],
+   [
+    "grey-green skin",
+    "#4a5a48"
+   ],
+   [
+    "woad blue",
+    "#3a5a9a"
+   ]
+  ],
+  "signature": "the war pick with an arm-long head and the necklace of broken gate-locks",
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Twin-hatchet raider",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 178,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, strong arms, jade-green skin with red war-paint stripes on the arms",
+  "face": "a fierce orc face: jade-green skin, two small ivory tusks, narrow amber eyes, a pierced brow, long black hair shaved at one side and braided at the other",
+  "expression": "a savage, bared-tusk snarl",
+  "archetype_family": "savage",
+  "twist": "goes over the palisade first on every raid and counts it a bad day if both hatchets are not red by the gate",
+  "personality": "fast, fierce and never still",
+  "clothing_family": "skimpy",
+  "clothes": "a short black hide top laced across the bust, an iron-studded red war-belt over a short black hide skirt over fitted black shorts to mid-thigh, iron bracers, wrapped shins",
+  "details": "red war-paint stripes on the arms, iron rings in her ears",
+  "gear": "two short-hafted iron hatchets with bearded blades, one in each hand",
+  "item": "blade ×2 (hatchets)",
+  "colors": [
+   [
+    "jade skin",
+    "#4a8a5a"
+   ],
+   [
+    "war-paint red",
+    "#a8302a"
+   ],
+   [
+    "iron grey",
+    "#7a7a7e"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Red Hands",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 238,
+  "build": "hunk",
+  "body": "a towering hunk build: broad shoulders, a powerful chest, a narrow waist, long legs, slate-green skin, both hands and forearms dyed red to the elbow",
+  "face": "a hard orc face: slate-green skin, two straight tusks filed to points, cold green eyes, a scar across the mouth, long black hair in a single war-braid",
+  "expression": "a brutal, contemptuous glare",
+  "archetype_family": "brute",
+  "twist": "dyes his hands red for every village he has taken and has not seen their true colour in years",
+  "personality": "blunt and relentless; wordless in a fight",
+  "clothing_family": "military",
+  "clothes": "a sleeveless coat of black iron lamellar open to the waist, a black sash, thick black trousers, iron greaves, heavy boots",
+  "details": "red-dyed hands and forearms, gold rings in the war-braid",
+  "gear": "two long-bearded war hatchets of black iron, one in each red hand",
+  "item": "blade ×2 (hatchets)",
+  "colors": [
+   [
+    "red dye",
+    "#a8302a"
+   ],
+   [
+    "slate skin",
+    "#4a5a52"
+   ],
+   [
+    "gold rings",
+    "#d8b040"
+   ]
+  ],
+  "signature": "the red-dyed arms and the two long-bearded war hatchets",
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Bearded-axe raider",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 192,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a lean muscled chest, a narrow waist, grey-green skin",
+  "face": "a sharp orc face: grey-green skin, two short tusks, mocking yellow eyes, a split ear, black hair in a tall crest",
+  "expression": "a mocking, tusked sneer",
+  "archetype_family": "mocking duelist",
+  "twist": "challenges the biggest foe on the field and laughs the whole way through the fight",
+  "personality": "boastful, quick and laughing",
+  "clothing_family": "military",
+  "clothes": "a short red war-coat with black iron scales sewn on the chest, a brass-studded belt, fitted black trousers, iron-shod boots",
+  "details": "a red tusk sigil on the coat's back, iron rings in his crest",
+  "gear": "a heavy one-handed bearded axe of black iron in his right hand",
+  "item": "haft: the axe head",
+  "colors": [
+   [
+    "red coat",
+    "#8f2b22"
+   ],
+   [
+    "grey-green",
+    "#6a7a62"
+   ],
+   [
+    "brass",
+    "#b08a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "The Tusk-Breaker",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 226,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full heavy bust, a narrow waist, wide hips and thick thighs, strong arms, dusky green skin",
+  "face": "a striking orc face: dusky green skin, two small gold-capped tusks, heavy-lidded red eyes, a scar along the cheek, black hair in a long braid hung with iron rings",
+  "expression": "a cold, bloodthirsty stare",
+  "archetype_family": "butcher",
+  "twist": "knocks one tusk out of every orc she beats and hangs them on her axe haft",
+  "personality": "calm, heavy-handed and merciless",
+  "clothing_family": "armored",
+  "clothes": "a black iron cuirass over a red war-coat split to mid-thigh over fitted black trousers, iron pauldrons, iron-shod boots",
+  "details": "a haft hung with knocked-out tusks, gold caps on her own tusks",
+  "gear": "a heavy black-iron war-axe with a red tusk pommel, held in her right hand",
+  "item": "haft: the axe head",
+  "colors": [
+   [
+    "dusky green",
+    "#4a6a3a"
+   ],
+   [
+    "black iron",
+    "#2a2a2c"
+   ],
+   [
+    "gold cap",
+    "#c8a040"
+   ]
+  ],
+  "signature": "the war-axe hung with knocked-out orc tusks",
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Hook-arrow archer",
+  "member": "cage-takers",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 180,
+  "build": "voluptuous",
+  "body": "a voluptuous build: a full bust, a narrow waist, wide hips and thick thighs, olive-grey skin",
+  "face": "a cold orc face: olive-grey skin, two short tusks, narrow pale green eyes, a hooked nose, long black hair in many thin braids",
+  "expression": "a cruel, narrow-eyed stare down the shaft",
+  "archetype_family": "sadist",
+  "twist": "shoots hooked arrows into fleeing captives' legs so the takers can reel them in alive",
+  "personality": "patient, cruel and quiet",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted raw-hide coat to mid-thigh laced at the sides, a black sash, fitted dark trousers, wrapped boots, a hide bracer on the left arm",
+  "details": "a coil of thin chain at her hip, iron rings on the braids",
+  "gear": "a big recurve war-bow of black horn and iron as tall as she is, and a quiver of hook-headed arrows at her hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "raw hide",
+    "#8a6a4a"
+   ],
+   [
+    "pale green",
+    "#a8c8a0"
+   ],
+   [
+    "black braid",
+    "#141414"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "The Long Hunt",
+  "member": "cage-takers",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 248,
+  "build": "bear",
+  "body": "a huge bear-built body: massive and broad, a deep barrel chest and belly, enormous arms, dark forest-green skin, thick black hair on the chest",
+  "face": "a heavy orc face: dark forest-green skin, two massive tusks, deep-set amber eyes, a flat broad nose, a shaggy black mane and beard",
+  "expression": "a fanatical, unblinking glare",
+  "archetype_family": "fanatic",
+  "twist": "has hunted down every captive who ever ran from the Horde, and believes the Warchief's luck hangs on it",
+  "personality": "dogged, devout to the hunt and slow to speak",
+  "clothing_family": "military",
+  "clothes": "a heavy coat of black bear hide over iron lamellar, a red sash, thick dark trousers, iron-shod boots",
+  "details": "a necklace of broken shackles, a bone tally on his belt",
+  "gear": "a huge war-bow of black horn and iron as tall as himself, and a quiver of hook-headed arrows on his hip",
+  "item": "launcher (bow)",
+  "colors": [
+   [
+    "bear hide",
+    "#2a2018"
+   ],
+   [
+    "amber",
+    "#d8902a"
+   ],
+   [
+    "horde red",
+    "#8f2b22"
+   ]
+  ],
+  "signature": "the war-bow as tall as himself and the necklace of broken shackles",
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Nail-gun raider",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 190,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest, a narrow waist, ash-green skin pocked with old powder burns",
+  "face": "a scarred orc face: ash-green skin, two chipped tusks, wild red eyes, a burnt left ear, black hair shaved into a crest",
+  "expression": "a savage, wide-eyed snarl",
+  "archetype_family": "savage",
+  "twist": "loads his gun with nails pulled from the last village's doors",
+  "personality": "wild, loud and trigger-quick",
+  "clothing_family": "military",
+  "clothes": "a short black iron-scale vest over a steel-blue shirt, a bandolier of powder horns, fitted black trousers, iron-shod boots",
+  "details": "powder burns on his hands, iron nails stuck through his belt",
+  "gear": "a short black-iron blunderbuss with a bell muzzle painted red, held at the hip",
+  "item": "launcher (blunderbuss)",
+  "colors": [
+   [
+    "ash-green",
+    "#7a8a6a"
+   ],
+   [
+    "powder black",
+    "#2a2a2c"
+   ],
+   [
+    "steel blue",
+    "#4a6a9a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "The Powder Chief",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 224,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full bust, a narrow waist, wide hips and strong thighs, deep jade skin",
+  "face": "a fierce orc face: deep jade skin, two thick tusks capped in brass, burning orange eyes, a soot smear across the eyes, black hair bound under a red head-cloth",
+  "expression": "a brutal, roaring scowl",
+  "archetype_family": "brute",
+  "twist": "fires both guns at once, every time, and has never yet missed the whole of anything",
+  "personality": "loud, reckless and fearless",
+  "clothing_family": "armored",
+  "clothes": "a heavy black iron breastplate over a red quilted coat to mid-thigh, a bandolier of brass powder flasks, fitted black trousers, iron-shod boots",
+  "details": "brass caps on her tusks, a red head-cloth",
+  "gear": "a heavy black-iron blunderbuss in each hand, their bell muzzles painted red",
+  "item": "launcher (blunderbuss ×2)",
+  "colors": [
+   [
+    "jade",
+    "#2f7a5a"
+   ],
+   [
+    "brass",
+    "#b8903a"
+   ],
+   [
+    "red head-cloth",
+    "#9a2a22"
+   ]
+  ],
+  "signature": "two heavy red-mouthed blunderbusses and the brass powder bandolier",
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Francisca thrower",
+  "member": "cage-takers",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 180,
+  "build": "athletic",
+  "body": "an athletic build: strong shoulders, toned arms, a firm flat waist, long powerful legs, a modest bust, olive-green skin",
+  "face": "a lean orc face: olive-green skin, two small tusks, sharp hazel eyes, a scar through the lip, black hair in a short braided crest",
+  "expression": "a cruel, sneering stare",
+  "archetype_family": "sadist",
+  "twist": "throws to cripple and never to kill, because a dead captive fetches nothing",
+  "personality": "quick, calculating and cruel",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted raw-hide jerkin laced up the front, a sky-blue head-scarf, a belt of axe loops, fitted black trousers, wrapped boots, iron bracers",
+  "details": "a coil of chain at her hip, iron rings at her ears",
+  "gear": "a belt of short black-iron throwing axes with curved heads, one raised in her right hand to throw",
+  "item": "thrown (axe)",
+  "colors": [
+   [
+    "raw hide",
+    "#8a6a4a"
+   ],
+   [
+    "olive-green",
+    "#5a6a3a"
+   ],
+   [
+    "sky blue",
+    "#7aa8d8"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "The Cage-Thrower",
+  "member": "cage-takers",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 262,
+  "build": "bara",
+  "body": "a colossal bara build: a gigantic chest and shoulders, huge arms, a thick waist, dark green skin",
+  "face": "a brutal orc face: dark green skin, two long curved tusks, small greedy black eyes, a flat nose, a shaved head, a black beard bound with chain",
+  "expression": "a greedy, brutal glare",
+  "archetype_family": "glutton for power",
+  "twist": "throws empty cages into a fight and counts whatever is inside them afterwards as his",
+  "personality": "greedy, heavy and laughing",
+  "clothing_family": "revealing",
+  "clothes": "his bare chest crossed by two heavy chains, a broad iron belt hung with keys, thick mustard trousers, iron-shod boots",
+  "details": "rings of cage keys at his belt, iron cuffs on his wrists",
+  "gear": "an empty iron cage the size of a barrel held up in both hands to throw",
+  "item": "thrown (cage)",
+  "colors": [
+   [
+    "dark green",
+    "#2f4a28"
+   ],
+   [
+    "chain iron",
+    "#5a5a5e"
+   ],
+   [
+    "mustard",
+    "#c8a030"
+   ]
+  ],
+  "signature": "the barrel-sized iron cage he throws and the rings of cage keys",
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Blasting sapper",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 192,
+  "build": "musclegut",
+  "body": "a musclegut build: a round heavy belly over a strong frame, thick arms, grey-green skin with burn scars on the hands",
+  "face": "a gruff orc face: grey-green skin, two short tusks, squinting yellow eyes, a missing eyebrow, a bald head under a hide cap",
+  "expression": "a savage, gap-toothed snarl",
+  "archetype_family": "brute",
+  "twist": "lights every fuse off the one before and has never let a tunnel stand",
+  "personality": "loud, careless and deaf in one ear",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a heavy hide apron over a red woollen shirt, a bandolier of fuses, thick brown trousers, iron-toed boots, a hide cap",
+  "details": "yellow fuse cord wound round his arms, burn scars on the hands",
+  "gear": "a satchel of small powder kegs with short fuses at his hip, one keg with a lit fuse in his right hand",
+  "item": "thrown (powder keg)",
+  "colors": [
+   [
+    "hide brown",
+    "#8a6a4a"
+   ],
+   [
+    "red wool",
+    "#a8342a"
+   ],
+   [
+    "fuse yellow",
+    "#e0c060"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "The Black Powder Mother",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 228,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a soft narrow waist and full hips, strong arms, deep moss-green skin",
+  "face": "a bold orc face: deep moss-green skin, two tusks capped in brass, laughing orange eyes, soot smudged across the cheeks, thick black hair tied up in a red scarf",
+  "expression": "a mocking, savage laugh",
+  "archetype_family": "mocking duelist",
+  "twist": "sings the count of every fuse out loud and laughs when the squad tries to count along",
+  "personality": "boisterous, reckless and taunting",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted orange quilted coat to mid-thigh, a heavy hide apron, a bandolier of brass fuse-boxes, fitted black trousers, iron-toed boots",
+  "details": "a red scarf in her hair, brass caps on her tusks",
+  "gear": "a big iron-banded powder keg with a lit fuse held up in both hands, more kegs strapped across her back",
+  "item": "thrown (powder keg)",
+  "colors": [
+   [
+    "moss green",
+    "#3f5a2e"
+   ],
+   [
+    "orange coat",
+    "#d87a2a"
+   ],
+   [
+    "hide apron",
+    "#6a4a30"
+   ]
+  ],
+  "signature": "the big lit powder keg and the kegs strapped across her back",
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Scar-ink shaman",
+  "member": "blood-shamans and war-drummers",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 180,
+  "build": "voluptuous",
+  "body": "a voluptuous build: a full bust, a narrow waist, wide hips and thick thighs, pale grey-green skin covered in red ink hex-marks",
+  "face": "an eerie orc face: pale grey-green skin with red ink lines across the cheeks, two small tusks, red-ringed black eyes, black lips, long black hair loose to the waist",
+  "expression": "a cruel, hungry stare",
+  "archetype_family": "sadist",
+  "twist": "inks a hex into the skin of every captive the Horde sells, so they sicken the day they run",
+  "personality": "soft-voiced, cruel and curious about pain",
+  "clothing_family": "revealing",
+  "clothes": "a black hide bodice laced tight, the bust fully covered, a long violet skirt slit to mid-thigh over fitted black shorts, iron arm-rings, bare feet",
+  "details": "red ink hex-marks all over her arms and shoulders, a horn pot of red ink at her belt",
+  "gear": "a long iron tattooing needle held up like a wand in her right hand",
+  "item": "focus (needle) · casts from the needle's tip",
+  "colors": [
+   [
+    "red ink",
+    "#b02a2a"
+   ],
+   [
+    "pale grey-green",
+    "#8a9a82"
+   ],
+   [
+    "violet",
+    "#5a2a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "The Skin-Writer",
+  "member": "blood-shamans and war-drummers",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 240,
+  "build": "bear",
+  "body": "a huge bear-built body: massive and broad, a deep chest and belly, enormous arms, dark olive skin covered head to foot in red hex-tattoos",
+  "face": "a frightening orc face: dark olive skin tattooed red over every inch, two great tusks, white-ringed red eyes, a shaved tattooed scalp, a long black beard in a single braid",
+  "expression": "a fanatical, wide-eyed glare",
+  "archetype_family": "fanatic",
+  "twist": "has written the Warchief's every victory on his own skin and is running out of skin",
+  "personality": "chanting, fervent and terrifying",
+  "clothing_family": "revealing",
+  "clothes": "his bare tattooed chest under a mantle of black bear hide, a broad iron belt, thick black trousers, bare feet",
+  "details": "red hex-tattoos over his whole body, bone rings in his beard",
+  "gear": "a long iron rod tipped with a tattooing comb of iron teeth, held upright in his right hand",
+  "item": "focus (rod) · casts from the iron comb",
+  "colors": [
+   [
+    "tattoo red",
+    "#a82a24"
+   ],
+   [
+    "olive skin",
+    "#5a5a2e"
+   ],
+   [
+    "bone",
+    "#ddd2b8"
+   ]
+  ],
+  "signature": "the iron tattooing rod and a body inked red from scalp to heel",
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Crystal-sapper",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 176,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, strong arms, deep moss-green skin dusted with red crystal grit",
+  "face": "a hard orc face: deep moss-green skin, two short tusks, eyes glowing faint red, a scar across the nose, black hair cropped short",
+  "expression": "a cold, scheming glare",
+  "archetype_family": "schemer",
+  "twist": "found the red crystals in the Horde's mine and has told the Warchief only half of what they do",
+  "personality": "watchful, secretive and ambitious",
+  "clothing_family": "military",
+  "clothes": "a black iron-scale vest over a tan tunic to mid-thigh, a miner's hide belt with pouches, fitted dark trousers, iron-toed boots",
+  "details": "a pouch of red crystal shards, iron rings at her ears",
+  "gear": "a long iron-shod pick-haft staff capped with a raw red crystal dug from the deep mine",
+  "item": "focus (staff) · casts from the red crystal",
+  "colors": [
+   [
+    "crystal red",
+    "#b02a2c"
+   ],
+   [
+    "moss skin",
+    "#3f5a2e"
+   ],
+   [
+    "tan tunic",
+    "#c8a878"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Deep-Vein Shaman",
+  "member": "blood-shamans and war-drummers",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 250,
+  "build": "bara",
+  "body": "a colossal bara build: a huge chest and shoulders, massive arms, a heavy waist, ash-grey skin veined with red crystal grit",
+  "face": "a fearsome orc face: ash-grey skin, two great tusks set with red crystal studs, eyes glowing red, a shaved head ridged with scars, a black beard to the chest",
+  "expression": "a savage, wrathful roar",
+  "archetype_family": "savage",
+  "twist": "swallows a crystal shard before each battle and has not slept since the first one",
+  "personality": "wild, sleepless and raging",
+  "clothing_family": "revealing",
+  "clothes": "his bare scarred chest under a harness of black iron chains, a heavy deep-blue war-skirt to mid-thigh over thick black trousers, iron-shod boots",
+  "details": "red crystal studs in his tusks, iron rings through his ears",
+  "gear": "a huge raw red crystal as big as a head set on a thick iron-shod mine prop, held upright in both hands",
+  "item": "focus (crystal prop) · casts from the red crystal",
+  "colors": [
+   [
+    "ash-grey",
+    "#8a8a84"
+   ],
+   [
+    "crystal red",
+    "#b02a2c"
+   ],
+   [
+    "deep blue",
+    "#2a3a6a"
+   ]
+  ],
+  "signature": "the head-sized red crystal on its mine prop",
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Goad-pointer taker",
+  "member": "cage-takers",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 192,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a lean muscled chest, a narrow waist, olive-green skin",
+  "face": "a sneering orc face: olive-green skin, two thin tusks ringed in brass, narrow black eyes, a hooked nose, long black hair tied back with chain",
+  "expression": "an imperious, contemptuous sneer",
+  "archetype_family": "tyrant",
+  "twist": "picks which captive goes to which buyer by pointing his goad, and the goad has never been argued with",
+  "personality": "cold, commanding and bored",
+  "clothing_family": "military",
+  "clothes": "a long red coat to the knee with black iron buttons over a black shirt, a chain belt hung with keys, fitted black trousers, polished boots",
+  "details": "a brass ring on every finger, rings of keys at his belt",
+  "gear": "a short black-iron goad tipped with a red stone, pointed like a finger in his right hand",
+  "item": "focus (goad) · casts from the red stone",
+  "colors": [
+   [
+    "red coat",
+    "#8f2b22"
+   ],
+   [
+    "black",
+    "#1c1c1e"
+   ],
+   [
+    "key brass",
+    "#b8903a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "The Auctioneer",
+  "member": "cage-takers",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 226,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full heavy bust, a narrow waist, wide hips and thick thighs, deep olive skin",
+  "face": "a cold, handsome orc face: deep olive skin, two small tusks capped in gold, heavy-lidded gold eyes, a beauty mark of red paint, long black hair coiled high and pinned with an iron spike",
+  "expression": "a zealous, cold stare that weighs you for sale",
+  "archetype_family": "zealot",
+  "twist": "believes the Warchief's luck rides on every sale, and opens each auction with a kill",
+  "personality": "ceremonious, loud and merciless",
+  "clothing_family": "costume",
+  "clothes": "a long open coat of red brocade over a black velvet bodice covering the bust, a heavy gold chain belt, a long black skirt slit to mid-thigh over fitted black shorts, iron-heeled boots",
+  "details": "gold caps on her tusks, rings of cage keys at her belt",
+  "gear": "a long iron auction staff tipped with a carved red tusk, pointed in her right hand",
+  "item": "focus (staff) · casts from the tusk tip",
+  "colors": [
+   [
+    "red brocade",
+    "#a02a2a"
+   ],
+   [
+    "gold",
+    "#d0a43a"
+   ],
+   [
+    "black velvet",
+    "#1a1618"
+   ]
+  ],
+  "signature": "the red-tusked auction staff and the gold chain belt of cage keys",
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Barb-spear raider",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 198,
+  "build": "bara",
+  "body": "a bara build: a massive chest and shoulders, thick arms, a solid waist, dark jade skin crossed with ritual scars",
+  "face": "a cold orc face: dark jade skin, two short iron-capped tusks, flat grey eyes, a heavy brow, a shaved head with an orange-dyed scalp lock",
+  "expression": "a cold, dead-eyed stare",
+  "archetype_family": "cold killer",
+  "twist": "never shouts in a raid and never leaves anyone breathing behind him",
+  "personality": "silent, methodical and merciless",
+  "clothing_family": "armored",
+  "clothes": "a heavy coat of black iron lamellar to mid-thigh laced with orange cord and sewn with bone plates, iron vambraces, thick black trousers, iron-shod boots",
+  "details": "ritual scars on the arms, an orange-dyed scalp lock",
+  "gear": "a long iron spear with a cruel barbed head, held in his right hand",
+  "item": "haft: the barbed head glows",
+  "colors": [
+   [
+    "dark jade",
+    "#2a5a4a"
+   ],
+   [
+    "bone",
+    "#ddd2b8"
+   ],
+   [
+    "orange cord",
+    "#d0602a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Red Spear",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 230,
+  "build": "thick",
+  "body": "a towering thick build: broad shoulders, heavy powerful arms, a full bust, a thick waist, wide hips and heavy thighs, grey-green skin",
+  "face": "a fierce orc face: grey-green skin, two long tusks banded in red iron, blazing orange eyes, a scar from ear to chin, thick black hair in two heavy braids",
+  "expression": "a savage, roaring glare",
+  "archetype_family": "savage",
+  "twist": "leads every charge with the red horse-tail on her spear, and the warband follows the tail, not her",
+  "personality": "furious, fearless and loud",
+  "clothing_family": "armored",
+  "clothes": "a heavy black iron breastplate over a red war-coat to mid-thigh, a white fur mantle, iron pauldrons, thick black trousers, iron greaves",
+  "details": "a red horse-tail at the spear's neck, iron bands on her tusks",
+  "gear": "a great iron spear with a barbed head as long as her forearm and a red horse-tail at its neck",
+  "item": "haft: the barbed head glows",
+  "colors": [
+   [
+    "grey-green",
+    "#6a7a62"
+   ],
+   [
+    "red horse-tail",
+    "#b0302a"
+   ],
+   [
+    "white fur",
+    "#ecece6"
+   ]
+  ],
+  "signature": "the great barbed spear with its red horse-tail",
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Kettle-drummer",
+  "member": "blood-shamans and war-drummers",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 182,
+  "build": "thick",
+  "body": "a thick build: broad shoulders, strong heavy arms, a full bust, a thick waist, wide hips and heavy thighs, olive-green skin",
+  "face": "a fierce orc face: olive-green skin, two thick tusks, small hard brown eyes, a broad nose, black hair shaved at the sides with a long top-braid",
+  "expression": "a brutal, pounding glare",
+  "archetype_family": "brute",
+  "twist": "beats the march so hard the warband's feet bleed, and they keep step anyway",
+  "personality": "loud, tireless and bullying",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a sleeveless red hide tunic to mid-thigh, a broad iron-studded belt with drum straps, fitted black trousers, iron-shod boots",
+  "details": "iron rings on the top-braid, red paint on the knuckles",
+  "gear": "two iron kettle-drums slung at both hips, struck with two iron-capped beaters",
+  "item": "focus (drums) · casts from the drumheads",
+  "colors": [
+   [
+    "red hide",
+    "#8f2b22"
+   ],
+   [
+    "olive-green",
+    "#6a7a3a"
+   ],
+   [
+    "drum skin",
+    "#d8c8a0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "The War-Drum of the Horde",
+  "member": "blood-shamans and war-drummers",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 250,
+  "build": "musclegut",
+  "body": "a towering musclegut build: a huge round belly over a massive muscled frame, enormous arms, dark grey-green skin",
+  "face": "a brutal orc face: dark grey-green skin, two great tusks hung with iron bells, wild red eyes, a broken nose, a shaved head and a black beard in two braids",
+  "expression": "a fanatical, roaring glare",
+  "archetype_family": "fanatic",
+  "twist": "has beaten the Horde's war-drum since before the Warchief was born and believes the Horde dies when it stops",
+  "personality": "thundering, devout and unstoppable",
+  "clothing_family": "revealing",
+  "clothes": "his bare belly and chest crossed by the drum's iron harness, a red war-sash, thick black trousers, iron-shod boots",
+  "details": "iron bells on his tusks, red tusk sigils painted on his belly",
+  "gear": "a great iron kettle-drum hung on a harness at his belly, beaten with two short iron maces",
+  "item": "focus (drum) · casts from the drumhead",
+  "colors": [
+   [
+    "grey-green",
+    "#4a5a48"
+   ],
+   [
+    "drum skin",
+    "#d8c8a0"
+   ],
+   [
+    "bell brass",
+    "#b8903a"
+   ]
+  ],
+  "signature": "the great iron war-drum at his belly and the iron bells on his tusks",
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Crow-cage witch",
+  "member": "cage-takers",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 176,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, pale ash-green skin",
+  "face": "a sharp orc face: pale ash-green skin, two small black-lacquered tusks, black eyes ringed with red paint, a hooked nose, long black hair tangled with crow feathers",
+  "expression": "an imperious, contemptuous stare",
+  "archetype_family": "tyrant",
+  "twist": "keeps a crow for every captive who got away, and sends it after them",
+  "personality": "commanding, spiteful and patient",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long raw-hide coat to the knee over a violet-black under-dress, a chain belt hung with keys, iron-heeled boots",
+  "details": "crow feathers in her hair, red paint in lines across the eyes",
+  "gear": "a small iron cage with a black crow inside, held up in her left hand",
+  "item": "focus (cage) · casts from the crow's beak",
+  "colors": [
+   [
+    "raw hide",
+    "#8a6a4a"
+   ],
+   [
+    "ash-green",
+    "#9aa88a"
+   ],
+   [
+    "feather violet-black",
+    "#2a1e30"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "The Mother of Cages",
+  "member": "cage-takers",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 230,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a full heavy bust, a narrow waist, wide hips and thick thighs, deep olive-green skin",
+  "face": "a commanding orc face: deep olive-green skin, two long tusks capped in iron, cold yellow eyes, black paint across the eyes like a band, thick black hair crowned with iron spikes",
+  "expression": "a cold, greedy glare",
+  "archetype_family": "glutton for power",
+  "twist": "owns more cages than the Warchief owns warriors, and has started counting the warriors",
+  "personality": "patient, grasping and imperious",
+  "clothing_family": "costume",
+  "clothes": "a long black coat of iron-studded hide over a red bodice covering the bust, a heavy chain belt, a long red skirt slit to mid-thigh over fitted black shorts, iron-heeled boots",
+  "details": "a crown of iron spikes, keys hanging from every chain",
+  "gear": "a tall iron staff hung with three small iron cages, a black crow in each",
+  "item": "focus (staff) · casts from the crows' cages",
+  "colors": [
+   [
+    "red bodice",
+    "#a02a2a"
+   ],
+   [
+    "iron studs",
+    "#5a5a5e"
+   ],
+   [
+    "crow blue-black",
+    "#1a2030"
+   ]
+  ],
+  "signature": "the staff of three crow cages and the crown of iron spikes",
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Tusk-oath guard",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 192,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a deep chest, a narrow waist, slate-green skin",
+  "face": "a stern orc face: slate-green skin, two straight tusks ringed in red iron, cold grey eyes, a broad nose, black hair in a tight war-knot",
+  "expression": "a cold, unblinking glare",
+  "archetype_family": "cold killer",
+  "twist": "swore his blood to the Warchief's tusk banner and kills anyone who lets it touch the ground",
+  "personality": "grim, loyal and unflinching",
+  "clothing_family": "uniform, plain",
+  "clothes": "a red tabard bearing a black tusk over black iron mail, an iron belt, fitted black trousers, iron greaves",
+  "details": "a red iron ring on each tusk",
+  "gear": "a round black-iron shield painted with a red tusk on his left arm, and a heavy iron war-flail with a spiked ball in his right hand",
+  "item": "shield + haft (flail)",
+  "colors": [
+   [
+    "horde red",
+    "#8f2b22"
+   ],
+   [
+    "mail grey",
+    "#6a6e74"
+   ],
+   [
+    "slate skin",
+    "#4a5a52"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "The Warchief's Shield",
+  "member": "warband raiders",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 258,
+  "build": "bara",
+  "body": "a colossal bara build: a gigantic chest and shoulders, huge arms, a thick waist, deep green-black skin covered in battle scars",
+  "face": "a terrible orc face: deep green-black skin, two great tusks sheathed in red iron, burning yellow eyes, a crushed nose, a shaved head and a short iron-grey beard",
+  "expression": "a brutal, triumphant glare",
+  "archetype_family": "butcher",
+  "twist": "bolts the blade of every champion he kills to his own shield, and it is now almost too heavy to lift",
+  "personality": "heavy, grim and merciless",
+  "clothing_family": "armored",
+  "clothes": "full plate of black iron hung with red cloth, a red tusk on the breastplate, iron sabatons",
+  "details": "red iron sheaths on his tusks, trophy blades bolted to his pauldrons",
+  "gear": "a great black-iron tower shield bearing the red tusk and studded with the broken blades of beaten champions on his left arm, and a heavy iron war-flail with three spiked balls in his right hand",
+  "item": "shield + haft (flail)",
+  "colors": [
+   [
+    "black iron",
+    "#2a2a2c"
+   ],
+   [
+    "horde red",
+    "#8f2b22"
+   ],
+   [
+    "trophy steel",
+    "#a0a6ae"
+   ]
+  ],
+  "signature": "the tower shield studded with beaten champions' blades and the three-ball war-flail",
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Vulture-keeper",
+  "member": "cage-takers",
+  "people": true,
+  "race": "orc",
+  "gender": "woman",
+  "height_cm": 176,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, strong arms, dusky green skin",
+  "face": "a gaunt orc face: dusky green skin, two small tusks, hooded black eyes, a hooked nose, black hair shaved to the scalp but for a long tail",
+  "expression": "a fanatical, hooded stare",
+  "archetype_family": "fanatic",
+  "twist": "feeds her vulture only on runaways, and believes it can smell the one who means to run next",
+  "personality": "silent, uncanny and devout",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted black hide coat to mid-thigh with a high collar, a bone-white sash, fitted dark trousers, a heavy iron-plated gauntlet on her left arm, wrapped boots",
+  "details": "vulture feathers on her collar, a chain at her hip",
+  "gear": "a short hooked iron goad in her right hand; a huge bald vulture perched on her iron gauntlet at shoulder height",
+  "item": "companion (vulture) + point (goad)",
+  "colors": [
+   [
+    "vulture brown",
+    "#5a4030"
+   ],
+   [
+    "bone",
+    "#ddd2b8"
+   ],
+   [
+    "dusky green",
+    "#4a6a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Orc Horde",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Beast-Breaker",
+  "member": "cage-takers",
+  "people": true,
+  "race": "orc",
+  "gender": "man",
+  "height_cm": 258,
+  "build": "bara",
+  "body": "a colossal bara build: a gigantic chest and shoulders, huge arms, a thick waist, grey-green skin crossed with claw scars",
+  "face": "a brutal orc face: grey-green skin, two massive tusks, small furious red eyes, a torn ear, a shaved head and a short black beard",
+  "expression": "a brutal, furious glare",
+  "archetype_family": "brute",
+  "twist": "breaks beasts the way the Horde breaks captives, and the rhino is the only one that never broke",
+  "personality": "roaring, heavy-handed and stubborn",
+  "clothing_family": "armored",
+  "clothes": "heavy black iron pauldrons and gauntlets over his bare scarred chest, a broad orange sash, thick hide trousers, iron-shod boots",
+  "details": "claw scars over the chest, rings of iron chain on his belt",
+  "gear": "a heavy iron-barbed goad in his right hand; at his side a war rhinoceros in black iron plates, its shoulder at his chest",
+  "item": "companion (rhino) + point (goad)",
+  "colors": [
+   [
+    "rhino grey",
+    "#7a7a74"
+   ],
+   [
+    "black iron",
+    "#2a2a2c"
+   ],
+   [
+    "orange sash",
+    "#d0702a"
+   ]
+  ],
+  "signature": "a war rhinoceros armoured in black iron, as tall as his chest",
+  "change": ""
+ }
+]

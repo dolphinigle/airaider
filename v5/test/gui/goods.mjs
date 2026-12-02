@@ -34,7 +34,7 @@ const shot = async (name, full = true) => { const f = join(OUT, `g${String(++n).
 const click = sel => page.locator(sel).first().click();
 const check = (ok, what) => { if (!ok) { fails.push(what); console.log(`FAIL: ${what}`); } else console.log(`ok: ${what}`); };
 const goods = page.locator('[data-testid="goods"]');
-const load = async (file, wait = '.tile') => {
+const load = async (file, wait = '[data-testid="hold"]') => {
   await page.goto(URL);
   await page.evaluate(s => { localStorage.setItem('airaider.v5.save', s); localStorage.removeItem('airaider.v5.goodsgroups'); localStorage.removeItem('airaider.v5.respanel'); }, readFileSync(join(DIR, file), 'utf8'));
   await page.reload();
@@ -96,12 +96,12 @@ await shot('base-all-open-full');
 // 3. remembered: a reload keeps the open and closed groups
 await page.reload();
 await click('button:has-text("Continue")');
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 check((await page.locator(`[data-testid="group-${target}"] .rp-ghead[aria-expanded="true"]`).count()) === 1, 'after a reload the opened group is still open (localStorage)');
 for (let i = 0; i < nHeads; i++) { const h = heads().nth(i); if ((await h.getAttribute('aria-expanded')) === 'true') await h.click(); }
 await page.reload();
 await click('button:has-text("Continue")');
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 check((await page.locator('[data-testid="goods"] .rp-ghead[aria-expanded="true"]').count()) === 0, 'closed again, they stay closed after a reload');
 
 // 4. the keyboard: Enter on a focused header opens it
@@ -137,7 +137,7 @@ await sameWidth(W, 'the Food row pressed');
 await shot('stock-food', false);
 // from a sub-screen (the Roster): back to the base, then the Stock
 await click('.shead button:has-text("←")');
-await page.waitForSelector('.tile');
+await page.waitForSelector('[data-testid="hold"]');
 await click('[data-door="roster"]');
 await page.waitForSelector('[data-testid="roster-card"]');
 await click(`[data-testid="good-${good}"]`);

@@ -1,4 +1,5 @@
 // The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Inn, Market).
+import { forCmd, forPick, toBoard } from './board';
 import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, hardGame, openBeds, openHard, openNightmare } from './unlock-helpers';
 import { attrTenths, choices, effLevel, newGame, P, skillAttr, step, worldView } from '../src/engine';
@@ -18,13 +19,14 @@ import { itemGold } from '../src/engine/inventory';
 
 const ids = (s: GameState): string[] => choices(s).map(c => c.id);
 const doId = (s: GameState, id: string): GameState => {
+  s = forPick(s, x => x.id === id);
   const c = choices(s).find(x => x.id === id);
   expect(c, `choice ${id} in ${ids(s).join(' ')}`).toBeTruthy();
   const r = step(s, c!.cmd);
   expect(r.events.filter(e => e.t === 'error')).toEqual([]);
   return r.state;
 };
-const doCmd = (s: GameState, cmd: Command): GameState => step(s, cmd).state;
+const doCmd = (s: GameState, cmd: Command): GameState => step(forCmd(s, cmd), cmd).state;
 /** Many boards from one state, each from its own rng (a clone with a reseeded stream). */
 function boards(s: GameState, n: number, setup: (x: GameState) => void = () => {}): Quest[][] {
   return Array.from({ length: n }, (_, i) => {
@@ -196,7 +198,7 @@ describe('the value budget (quests.md "The value budget")', () => {
 describe('the War Room (quests.md "The War Room")', () => {
   const t2 = (s: GameState): GameState => { const x = clone(s); x.base.buildings['War Room']!.tier = 2; return x; };
   /** D-0428: captive Unknowns are dealt only once the pens (the Prison, D-1063) stand. */
-  const pens = (s: GameState): GameState => { s.base.buildings.Prison = makeBuilding('Prison', 20); return s; };
+  const pens = (s: GameState): GameState => { s.base.buildings.Prison = makeBuilding('Prison'); return s; };
 
   it('7. targeting set this week changes only next week\'s board, whose quests lean their loot to the ticked kind (D-1099 point 6)', () => {
     let s = t2(newGame({ seed: 11 }));
@@ -409,7 +411,7 @@ describe('a run (quests.md "A run")', () => {
     expect(x.roster.tickets.length - t0).toBe(drops.filter(d => d.kind === 'ticket').length);
     expect(run.payout).toEqual({ cha, omens: q.goldMult ?? 1 });
     // the board lists each card's reward as dealt; the Reward screen the gold paid
-    const text = renderScreen(s, choices(s));
+    const text = renderScreen(toBoard(s), choices(toBoard(s)));
     for (const b of s.quest.board) expect(text).toContain(`REWARD on a win: ${rewardText(b)}`);
     expect(rewardText(q).startsWith(`${questGold(q)} gold + `)).toBe(true);
     x.phase = 'reward'; x.screen = { name: 'reward' };
@@ -421,7 +423,7 @@ describe('a run (quests.md "A run")', () => {
 describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
   it('22. a staffed Inn yields one recruit Stranger at week\'s end, an unstaffed one none, whatever the output', () => {
     const s = newGame({ seed: 31 });
-    s.base.buildings.Inn = makeBuilding('Inn', 3);
+    s.base.buildings.Inn = makeBuilding('Inn');
     for (const [out, n] of [[0, 0], [1, 1], [2.5, 1]] as const) {
       const x = clone(s);
       x.base.output.Inn = out;
@@ -471,7 +473,7 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
   it('17. only a Patient (2 slots at most) loses injuries, the worst first (D-1112); an injured merc at another Job keeps them', () => {
     const s = newGame({ seed: 36 });
     s.gold = 5000; // D-1112: fees by star
-    s.base.buildings.Infirmary = bedsInfirmary(9);
+    s.base.buildings.Infirmary = bedsInfirmary();
     expect(JOBS.Infirmary![1]).toMatchObject({ kind: 'patient', max: 2 });
     expect(JSON.stringify(treeOf('Infirmary')).match(/slot1"/g)).toHaveLength(1); // 1 slot + one copy node
     const [, pat, other] = s.roster.mercs; // no Doctor: a Patient heals a share of an injury a week alone (Open details)

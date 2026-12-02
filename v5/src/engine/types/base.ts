@@ -49,7 +49,14 @@ export interface BuildingState {
   rooms: RoomState[];      // Dormitory rooms or Prison cells; [] for every other building
   theme: BuildingTheme | null;
   eff: number;             // 0..1: its research entry's efficiency, on all its output; upgrades scale their own nodes (rules nodeEffs, D-0292, prestige.md)
-  pos: number;             // base grid plot, show only (D-0317): the place command moves it; it changes no number
+}
+
+/** The hold (D-1193, D-1200, D-1206; base/hold.ts): where each building stands. Placement only: it changes no number (D-0317). */
+export interface HoldState {
+  slots: Record<string, string>;   // `${col},${floor}` -> building name; '' an open empty room; absent: earth (floor < 0) or air (floor > 0)
+  stairs: Record<string, number>;  // `${floor}` -> x in columns (the flight's centre) of the stair from that floor up to the next
+  decor: { n: number; floor: number; x: number }[]; // D-1195, D-1200: the decorations placed on a walkway (n: data/decor DECOR's number, from 1; x in columns)
+  chest: number[];                 // D-1200: the decorations owned and not placed (Prestige prizes pay them, base/ladder.ts)
 }
 
 /** One Prestige-paid thing in the in-use list (prestige.md). Oldest first; Enable moves it to the end. */
@@ -141,6 +148,7 @@ export interface GoodAccess { mode: AccessMode; recruits: boolean }
 
 export interface BaseState {
   buildings: Record<string, BuildingState>; // built buildings by name
+  hold: HoldState;         // D-1193: the slots the buildings stand in
   lessons: Lesson[];       // the Training Ground's programs, one per student (D-0405)
   research: string[];      // buildings unlocked by research, start nodes included (D-0307); the Library is unlocked, unbuilt
   autoTiles?: boolean;     // D-0549: the one Auto tiles research (gold only): each production building gets its Manual/Auto switch
@@ -196,7 +204,10 @@ export type BaseCommand =
   | { t: 'buyTile'; building: string }                          // D-0549: one more tile, gold only, copying the last tile's good
   | { t: 'tileMode'; building: string; auto: boolean }           // D-0549: a building's Manual/Auto switch, once the Auto tiles research is bought
   | { t: 'makeUntil'; building: string; good: string; n: number | null } // D-0324: make until n in stock (null clears); any n: outside choices
-  | { t: 'place'; building: string; plot: number }               // D-0317, the designer 2026-11-09: a building to a base plot (swaps with the one there); any plot: outside choices
+  | { t: 'openSlot'; col: number; floor: number }                // D-1200: dig (below ground) or frame (above) a slot, gold by its floor; a listed choice
+  | { t: 'move'; from: string; to: string }                      // D-1200: a building's slot to another open slot or a building's (they swap); free, outside choices
+  | { t: 'stair'; floor: number; x: number }                     // D-1195: slide the stair from `floor` up along its floor (flavour only); outside choices
+  | { t: 'decor'; n: number; at: { floor: number; x: number } | null } // D-1195, D-1200: place a decoration from the chest, move it, or put it away (null); outside choices
   | { t: 'assign'; unit: string; building: string; job: number }   // Job board (D-0320); job = index into JOBS[building]
   | { t: 'unassign'; unit: string }
   | { t: 'lesson'; building: string; student: string; trainer: string; skill: string; target: number; convert?: Convert } // D-1188: `convert` on a captive's Obedience lesson at the Pit; D-1096 point 40: set (or replace) a Trainer's lesson to the building's one trainee
@@ -212,7 +223,7 @@ export type BaseCommand =
 
 /** D-0593: a Prestige rung paid this week, for the report's popup (display only): its level, what it paid in words, a big prize or not,
  * its kind and star, the good (goods), the relic's Type (relic) and where to find it now in words. */
-export interface RungPaid { at: number; reward: string; prize: boolean; kind: string; star: number; good?: string; type?: string; detail?: string; limit?: number } // limit: the manpower limit after it (D-0815)
+export interface RungPaid { at: number; reward: string; prize: boolean; kind: string; star: number; good?: string; type?: string; detail?: string; limit?: number; decor?: number } // limit: the manpower limit after it (D-0815); decor: the decoration a prize also paid (D-1200)
 
 export type BaseEvent =
   | { t: 'built' | 'upgraded' | 'researched' | 'disabled' | 'enabled'; building: string; node?: string; text: string }

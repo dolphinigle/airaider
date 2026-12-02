@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1218, E-0431, FT-065 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
+**Phase:** prototype v5, feature build and **balance and playtest** (tag `v5-playable`). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Next free ids: D-1223, E-0433, FT-066 (list `docs/decisions` and `experiments` in every worktree first; `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374).
 
 ## In flight
 
@@ -11,6 +11,7 @@
 - **Names built (D-1186; E-0418). Southern 667/506 (sources dry). FT-058 built (D-1191).**
 - **The hold (D-1103 point 850): full art set on Batch (E-0430, $1.10 of the $3.50 cap so far); the hold built on branch `build/hold` (engine grid and housing done, the scene next; not on main: its saves need the hold). E-0422 waits.**
 - **Merc art per unit (D-1209 to D-1216, FT-063; E-0429, $1.21 of $2): v76 accepted (D-1214); v5 builds the in-game regenerate (D-1215). Handover for the build session: [design/unit-art.md](design/unit-art.md); its start gate is open (pose sources fixed, point 868).** Next: the designer points the build session at it. Page: https://claude.ai/artifact/YUaNiAUBZoFiSqNp8iqJYj (v15).
+- **Enemy types: 36 (D-1218, D-1219):** 13 new types' rows and poses written (E-0432); Enemy Concepts page https://claude.ai/artifact/BoHo26HZus33A5KR8j7aUK. Art demo E-0431 ($0.12, https://claude.ai/artifact/FXin3285kRmPitdJ324xnn): proposed v76 layout + no painted effects + a lying corpse stand-in, one more 4-sheet round, then 208 sheets on Batch (~$3.75); awaiting the designer. Build (foes.json, Spirit in Weak/Resist, LOCATIONs) after.
 - **Jobs board (E-0427 v6): being built** (the designer, 2026-12-01), https://claude.ai/artifact/MX6XdHhJUx2897piZhUWPY.
 - **Relics D-1178 to D-1183 and their pictures (E-0417) on main, to playtest.** Parked (D-1103 point 728): BT-022 (remind), R35/R38/R87 until the playtest.
 

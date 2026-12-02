@@ -11,7 +11,7 @@ import { applyRosterCommand } from '../src/engine/roster';
 /** Seed 5 on the Food tab with a tier-2 Mess Hall serving Meat beside vegetables (rations.test's set-up). */
 function food(): GameState {
   const s: GameState = { ...newGame({ seed: 5 }), screen: { name: 'needs', id: 'Food', from: 'base' } };
-  const b = makeBuilding('Mess Hall', 4), t2 = treeOf('Mess Hall').find(n => n.kind === 'tier' && n.tier === 2)!;
+  const b = makeBuilding('Mess Hall'), t2 = treeOf('Mess Hall').find(n => n.kind === 'tier' && n.tier === 2)!;
   b.nodes[t2.id] = 1; b.nodes[needItems('Food').find(i => i.label === 'Meat')!.node!] = 1; b.tier = 2;
   b.jobs[0]!.workers = [s.roster.mercs[0]!.id];
   s.base.buildings['Mess Hall'] = b;

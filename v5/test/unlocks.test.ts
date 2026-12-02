@@ -10,7 +10,7 @@ import type { GameEvent, GameState } from '../src/engine/types';
 /** A game with the Library (upgrades need it) and plenty to pay with. */
 function rich(seed = 3): GameState {
   const s = newGame({ seed });
-  s.base.buildings.Library = makeBuilding('Library', 4);
+  s.base.buildings.Library = makeBuilding('Library');
   s.gold = 5000; for (const g of ['wood', 'planks', 'stone', 'hides', 'clay', 'bricks', 'iron', 'furniture']) s.stock[g] = 500; s.base.prestige.held = 500; // D-1136: every line's T1-T2 materials; hides: the Halls T2 step (D-1103 points 619, 622)
   return s;
 }
@@ -30,7 +30,7 @@ describe('D-1178: the Forge is gone', () => {
 describe('D-0799 item 3: the Infirmary heals only with its Patient beds upgrade', () => {
   it('no bed when built; the upgrade opens the first, the second bed waits on it', () => {
     const s = rich();
-    s.base.buildings.Infirmary = makeBuilding('Infirmary', 6);
+    s.base.buildings.Infirmary = makeBuilding('Infirmary');
     const inf = s.base.buildings.Infirmary, k = 1;
     expect(inf.jobs[k]!.slots).toBe(0);
     expect(activeSlots(activeNodes(s, inf), k, 'Infirmary')).toBe(0);

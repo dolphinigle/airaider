@@ -60,7 +60,7 @@ describe('the pull (loot.md "The pull")', () => {
   it('a unit ticket\'s value is 10 + 22.5 x (star - 1); its rarity its star nudged (recruit +½ tier, captive +1)', () => {
     expect([1, 1.5, 2, 3, 5].map(unitTicketValue)).toEqual([10, 21, 33, 55, 100]);
     const s = newGame({ seed: 6 });
-    s.base.buildings.Prison = makeBuilding('Prison', 20);
+    s.base.buildings.Prison = makeBuilding('Prison');
     for (const ds of pulls(s, 300, 400, { odds: tierOdds(12, 8) })) for (const d of ds) if (d.kind === 'ticket' && d.ticket.kind !== 'relic') {
       expect(d.tier).toBe(Math.round((d.ticket.star - 1) * 2) + (d.ticket.kind === 'recruit' ? 1 : 2));
       expect(d.value).toBe(unitTicketValue(d.ticket.star));
@@ -73,7 +73,7 @@ describe('the pull (loot.md "The pull")', () => {
     const before = kinds(pulls(s, 400, 600, { odds: tierOdds(12, 8) }));
     expect(before.has('captive')).toBe(false); expect(before.has('relic')).toBe(true);
     expect(before.has('item')).toBe(true); expect(before.has('box')).toBe(true);
-    s.base.buildings.Prison = makeBuilding('Prison', 20);
+    s.base.buildings.Prison = makeBuilding('Prison');
     const after = kinds(pulls(s, 400, 600, { odds: tierOdds(12, 8) }));
     expect(after.has('captive')).toBe(true); expect(after.has('relic')).toBe(true);
     P.loot.ticketWeights = tw;
@@ -154,7 +154,7 @@ describe('a lootbox is opened the moment it is won (D-1099 points 1, 8)', () => 
 describe('a request pays half gold, half loot (D-1097 point 14)', () => {
   it('a Contracts Office request stamps its pay when dealt: half its price in gold plus a loot pull on the other half', () => {
     const s = newGame({ seed: 15 });
-    s.base.buildings['Contracts Office'] = makeBuilding('Contracts Office', 22);
+    s.base.buildings['Contracts Office'] = makeBuilding('Contracts Office');
     let seen = 0;
     for (let w = 0; w < 30; w++) {
       dealBoard(s, []);

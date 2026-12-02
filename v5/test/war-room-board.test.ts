@@ -1,6 +1,7 @@
 // D-0804 (design/quests.md "The board", "The War Room"; preload.md): the weekly board is easy and medium; the War Room's Hard quests
 // upgrade adds the hard quest, its Nightmare quests upgrade a standing nightmare quest (dealt once, kept until a squad is sent on it
 // or its weeks end: one try, D-0828).
+import { forCmd } from './board';
 import { describe, expect, it } from 'vitest';
 import { aiRequests, lockedPlaces, newGame, P, questBudget, questWp, step, weeksLeft } from '../src/engine/index';
 import type { Command, GameState, Quest, Run } from '../src/engine/types';
@@ -10,7 +11,7 @@ import { openHard, openMedium, openNightmare } from './unlock-helpers';
 import { nodeCost, nodeDef } from '../src/engine/base/tree';
 import { HARD_NODE, MEDIUM_NODE, NIGHTMARE_NODE } from '../src/engine/quest/board';
 
-const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cmds) { const r = step(s, c); if (r.events.some(e => e.t === 'error')) throw new Error(JSON.stringify(r.events)); s = r.state; } return s; };
+const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cmds) { const r = step(forCmd(s, c), c); if (r.events.some(e => e.t === 'error')) throw new Error(JSON.stringify(r.events)); s = r.state; } return s; };
 const diffs = (s: GameState): string[] => s.quest.board.map(q => q.difficulty);
 const night = (s: GameState): Quest | undefined => s.quest.board.find(q => q.difficulty === 'nightmare');
 /** a week ended with no quest sent, on to the next week's board */

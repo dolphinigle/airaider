@@ -13,7 +13,7 @@ import { autoPick } from '../../src/cli/policy';
 
 let s = newGame({ seed: 7 }), guard = 0;
 while (!(s.week >= 22 && s.phase === 'plan' && s.screen.name === 'base') && guard++ < 60000) s = step(s, autoPick(s, choices(s))!.cmd).state;
-s.base.buildings[EMBASSY] ??= makeBuilding(EMBASSY, 40);
+s.base.buildings[EMBASSY] ??= makeBuilding(EMBASSY);
 s.factions ??= { lanes: {}, blueprints: [], searches: [] };
 for (const [id, n] of Object.entries({ kingdom: 650, woods: 170, horde: 45, empire: -15 })) s.stock[favourKey(id)] = n;
 s.factions.relations = [

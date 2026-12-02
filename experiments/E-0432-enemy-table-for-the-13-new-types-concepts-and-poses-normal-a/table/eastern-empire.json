@@ -1,0 +1,1298 @@
+[
+ {
+  "type": "Eastern Empire",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "name": "Rattan-shield guardsman",
+  "member": "palace guard",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "height_cm": 180,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest, a narrow waist, strong legs, light tan skin",
+  "face": "a Chinese face: light tan skin, a straight nose, narrow dark eyes under straight brows, a firm jaw, black hair in a tight topknot under a lacquered cap",
+  "expression": "a cold, unblinking stare over the shield rim",
+  "archetype_family": "cold killer",
+  "twist": "crouches behind his shield until a foe steps close, then cuts low at the ankles",
+  "personality": "silent, drilled, efficient",
+  "clothing_family": "uniform, plain",
+  "clothes": "a crimson quilted coat studded with brass under black lacquered lamellar plates, wide indigo trousers bound at the shin, black cloth boots",
+  "details": "a small brass lantern badge on the chest, a red cord on the cap",
+  "gear": "a big round rattan shield lacquered crimson with a gold paper lantern painted on it on his left arm, a broad curved saber in his right hand",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "imperial crimson",
+    "#8e2a2a"
+   ],
+   [
+    "rattan",
+    "#c8a060"
+   ],
+   [
+    "indigo",
+    "#2a3a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "name": "General Seo-yeon the Iron Wall",
+  "member": "palace guard",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "korean",
+  "skin": "fair",
+  "height_cm": 208,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a narrow waist, wide hips, strong legs, fair skin",
+  "face": "a Korean face: fair skin, single-lidded dark eyes, a small straight nose, high cheekbones, full lips, black hair in a long braid looped and pinned at the nape",
+  "expression": "a cold, imperious stare",
+  "archetype_family": "cold killer",
+  "twist": "has held the palace's north gate through three rebellions and executes her own guards who flinch",
+  "personality": "calm, flawless, without mercy",
+  "clothing_family": "armored",
+  "clothes": "a long coat of black lacquered scale with teal silk lacing and gold-studded edges, shaped to her bust, armoured sleeves, black boots, a gold-crested helmet",
+  "details": "a teal silk sash, a gold lantern-shaped plaque on the helmet",
+  "gear": "a tall shield of black-lacquered iron shaped like a palace door, studded with brass, on her left arm, and a long spear with a crimson tassel in her right hand",
+  "item": "shield + point",
+  "colors": [
+   [
+    "lacquer black",
+    "#1b1b1b"
+   ],
+   [
+    "teal silk",
+    "#2a7a7a"
+   ],
+   [
+    "imperial gold",
+    "#c8a040"
+   ]
+  ],
+  "signature": "a shield of lacquered iron shaped like the palace's north gate, and a gold-crested helmet",
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "name": "Nodachi palace guard",
+  "member": "palace guard",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 182,
+  "build": "bara",
+  "body": "a bara build: a huge chest and shoulders, thick arms, a heavy waist, fair skin",
+  "face": "a Japanese face: fair skin, narrow dark eyes under heavy brows, a flat nose, a heavy jaw with a short black beard, black hair in a tight topknot",
+  "expression": "a cold, heavy stare",
+  "archetype_family": "cold killer",
+  "twist": "cuts once, never twice, and wipes the blade before the body falls",
+  "personality": "slow, sure, wordless",
+  "clothing_family": "armored",
+  "clothes": "black lacquered plate armour laced with white cord over a moss-green kimono, armoured sleeves, wide armoured thigh guards over black hakama, straw sandals over socks",
+  "details": "a white cord on the armour's back, a lantern crest on the chest plate",
+  "gear": "a nodachi, a great curved sword as tall as he is, held in both hands",
+  "item": "blade: the great sword",
+  "colors": [
+   [
+    "lacquer black",
+    "#1b1b1b"
+   ],
+   [
+    "moss green",
+    "#4a5a2a"
+   ],
+   [
+    "white cord",
+    "#ecebe4"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "name": "The Empress's Headsman",
+  "member": "palace guard",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "korean",
+  "skin": "light tan",
+  "height_cm": 226,
+  "build": "bara",
+  "body": "a towering bara build: a massive chest and shoulders, a thick waist, enormous arms, light tan skin",
+  "face": "a Korean face: light tan skin, single-lidded black eyes, a broad nose, a wide jaw, a long black moustache, a shaved scalp with one thick black braid",
+  "expression": "a wrathful, zealous glare",
+  "archetype_family": "zealot",
+  "twist": "kneels to the palace each dawn before he works, and has never refused a name the Empress gave him",
+  "personality": "devout to the throne, heavy, unhurried",
+  "clothing_family": "skimpy",
+  "clothes": "a crimson silk sash crossed over his bare chest, a wide black belt with gold plates, loose black trousers bound at the shin, black boots",
+  "details": "gold arm bands on both biceps, a crimson headband",
+  "gear": "a huge guandao, a long-hafted glaive with a broad crescent blade, held in both hands",
+  "item": "haft: the glaive blade",
+  "colors": [
+   [
+    "imperial crimson",
+    "#8e2a2a"
+   ],
+   [
+    "imperial gold",
+    "#c8a040"
+   ],
+   [
+    "tan",
+    "#c8a080"
+   ]
+  ],
+  "signature": "the great crescent glaive of the imperial executioner, its haft lacquered crimson and gold",
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "name": "Hook-sword shadow",
+  "member": "shadow agents",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 166,
+  "build": "slender",
+  "body": "a slender build: long limbs, a narrow waist, a small bust, fair skin",
+  "face": "a Chinese face: fair skin, long narrow eyes, a fine straight nose, small red lips, glossy black hair in a high tail, a black half-mask over the nose and mouth",
+  "expression": "a cold, fervent stare above the mask",
+  "archetype_family": "zealot",
+  "twist": "swore her life to the Empress the day she took the mask, and counts nothing else as hers",
+  "personality": "devoted, silent, fast",
+  "clothing_family": "skintight",
+  "clothes": "a close-fitted black bodysuit with full-length legs, a short crimson wrap skirt over it, a black sash, black cloth shoes, black arm wraps",
+  "details": "a gold lantern pin at the collar, crimson cords at the wrists",
+  "gear": "a pair of hook swords, curved hook-tipped blades with crescent guards, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "lacquer black",
+    "#1b1b1b"
+   ],
+   [
+    "imperial crimson",
+    "#8e2a2a"
+   ],
+   [
+    "steel",
+    "#a0a6ae"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "name": "The Empty Lantern",
+  "member": "shadow agents",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "japanese",
+  "skin": "pale",
+  "height_cm": 206,
+  "build": "lean",
+  "body": "a tall lean build: wiry shoulders, a flat hard chest, long limbs, pale skin",
+  "face": "a Japanese face: pale skin, narrow eyes with no light in them, a thin straight nose, a narrow jaw, white hair cut short and ragged at the brow",
+  "expression": "a dead, empty stare",
+  "archetype_family": "hollow puppet",
+  "twist": "was trained from his first memory to kill on a single word, and has forgotten every other word",
+  "personality": "empty, sudden, flawless",
+  "clothing_family": "skintight",
+  "clothes": "a close-fitted charcoal bodysuit with full-length legs, a short black jacket tied with an indigo sash, black arm guards, split-toe black boots",
+  "details": "a white porcelain mask pushed up on his head, painted with a plain lantern",
+  "gear": "two short straight daggers with crimson cords on the hilts, one in each hand",
+  "item": "blade ×2",
+  "colors": [
+   [
+    "charcoal",
+    "#2e3034"
+   ],
+   [
+    "porcelain white",
+    "#ecebe6"
+   ],
+   [
+    "indigo blue",
+    "#2a3a7a"
+   ]
+  ],
+  "signature": "the white porcelain mask of the Empress's first knife, which no other agent may wear",
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "name": "Korean sword officer",
+  "member": "palace guard",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "korean",
+  "skin": "fair",
+  "height_cm": 168,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, fair skin",
+  "face": "a Korean face: fair skin, single-lidded brown eyes, a small nose, full lips, black hair in a long single braid",
+  "expression": "a scheming, contemptuous look",
+  "archetype_family": "schemer",
+  "twist": "reports every brother officer's slip to the court and takes each one's post when he falls",
+  "personality": "polite, watchful, two-faced",
+  "clothing_family": "uniform, body-hugging",
+  "clothes": "a fitted dark-red officer's coat to the knee with a black sash and gold buttons, fitted slate-blue trousers, black boots, a wide-brimmed black hat with a crimson cord",
+  "details": "a jade toggle on the sash, a lantern seal on a cord",
+  "gear": "a straight single-edged sword with a black lacquered grip in her right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "dark red",
+    "#7a2228"
+   ],
+   [
+    "slate blue",
+    "#4a5a7a"
+   ],
+   [
+    "jade",
+    "#3a8a6a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "name": "Lord Takeda of the Lantern Guard",
+  "member": "palace guard",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 212,
+  "build": "hunk",
+  "body": "a tall hunk build: broad shoulders, a hard chest, a narrow waist, strong legs, fair skin",
+  "face": "a Japanese face: fair skin, sharp narrow eyes, a straight nose, a strong jaw, black hair tied in a long tail, a thin scar along the jaw",
+  "expression": "a fanatic, burning glare",
+  "archetype_family": "zealot",
+  "twist": "will cut down any man the Empress frowns at, including his own sons",
+  "personality": "rigid, devoted, merciless",
+  "clothing_family": "armored",
+  "clothes": "crimson lacquered armour laced with gold over a black kimono, a crimson half-cape, armoured sleeves and thigh guards over black hakama, black boots",
+  "details": "a gold lantern crest on the breastplate, a white headband",
+  "gear": "a long curved katana with a crimson-wrapped grip in his right hand",
+  "item": "blade",
+  "colors": [
+   [
+    "imperial crimson",
+    "#8e2a2a"
+   ],
+   [
+    "gold lacing",
+    "#d8b048"
+   ],
+   [
+    "white",
+    "#f0eee8"
+   ]
+  ],
+  "signature": "crimson-and-gold armour of a captain of the Lantern Guard, the Empress's own sword",
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "name": "Matchlock markswoman",
+  "member": "palace guard",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 166,
+  "build": "voluptuous",
+  "body": "a voluptuous build: a large bust, a soft waist, wide hips, fair skin",
+  "face": "a Japanese face: fair skin, almond-shaped dark eyes, a small nose, full lips, black hair cut in a straight bob",
+  "expression": "a cool, greedy look down the barrel",
+  "archetype_family": "glutton for power",
+  "twist": "is paid a gold coin for each officer she drops, and aims only at officers",
+  "personality": "cool, mercenary, patient",
+  "clothing_family": "uniform, body-hugging",
+  "clothes": "a fitted black jacket crossed and tied at the waist, a sky-blue sash, close-fitted black hakama-style trousers, black split-toe socks and sandals, a flat lacquered hat",
+  "details": "a powder flask of lacquered wood, a slow-match coiled round her wrist",
+  "gear": "a long matchlock gun with an ochre-lacquered stock and a brass barrel, held in both hands",
+  "item": "launcher (matchlock) · fires from the muzzle",
+  "colors": [
+   [
+    "lacquer black",
+    "#1b1b1b"
+   ],
+   [
+    "ochre lacquer",
+    "#c08a3a"
+   ],
+   [
+    "sky blue",
+    "#7aa8d0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "name": "Master Liang of the Long Barrel",
+  "member": "shadow agents",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 210,
+  "build": "lean",
+  "body": "a tall lean build: narrow shoulders, a flat chest, long steady arms, fair skin",
+  "face": "a Chinese face: fair skin, long narrow eyes, a thin nose, a long thin black moustache, black hair in a topknot pinned with jade",
+  "expression": "a cold, scheming squint",
+  "archetype_family": "schemer",
+  "twist": "picks his targets from the court's gossip and sells the gossip after the shot",
+  "personality": "quiet, patient, always profiting",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long dark-grey robe with a high collar, a black sash, wide black trousers, cloth boots, a wide straw hat",
+  "details": "a jade hairpin, a small brass spyglass at his sash",
+  "gear": "a matchlock as long as he is tall, with a brass barrel and a jade-inlaid lacquered stock, held braced in both hands",
+  "item": "launcher (matchlock) · fires from the muzzle",
+  "colors": [
+   [
+    "dark grey",
+    "#44464a"
+   ],
+   [
+    "jade",
+    "#3a8a6a"
+   ],
+   [
+    "brass",
+    "#b8903a"
+   ]
+  ],
+  "signature": "a matchlock as long as a man with a jade-inlaid stock, and a brass spyglass",
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "name": "Rocket-tube gunner",
+  "member": "alchemists and physicians",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "korean",
+  "skin": "fair",
+  "height_cm": 176,
+  "build": "slender",
+  "body": "a slender build: narrow shoulders, a slim chest, long legs, fair skin",
+  "face": "a Korean face: fair skin, single-lidded narrow eyes, a straight nose, a sharp chin, black hair tied up under a black cloth cap",
+  "expression": "a mocking, gleeful sneer",
+  "archetype_family": "mocking duelist",
+  "twist": "names each rocket after a rival at court and laughs when it lands",
+  "personality": "flippant, quick, vain about his aim",
+  "clothing_family": "uniform, plain",
+  "clothes": "a short padded crimson coat with black cuffs, a black sash, wide cobalt trousers bound at the shin, black cloth shoes",
+  "details": "a quiver of short rocket arrows at his back, soot on his cheek",
+  "gear": "a long bamboo-and-brass rocket tube held level in both hands, a quiver of short rocket arrows on his back",
+  "item": "launcher (rocket tube) · shoots from the tube's mouth",
+  "colors": [
+   [
+    "imperial crimson",
+    "#8e2a2a"
+   ],
+   [
+    "bamboo",
+    "#b8a860"
+   ],
+   [
+    "cobalt",
+    "#2a4aa0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "name": "Lady Mei of the Hundred Bees",
+  "member": "alchemists and physicians",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 208,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, rounded hips, fair skin",
+  "face": "a Chinese face: fair skin, long eyes lined in red, a fine nose, small red lips, black hair coiled high and pinned with gold",
+  "expression": "a blank, obedient stare",
+  "archetype_family": "hollow puppet",
+  "twist": "was dosed with the alchemists' calming elixir so often she no longer startles at her own rockets",
+  "personality": "empty, steady, unflinching",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a close-fitted peach silk qipao to the ankle with slits to mid-thigh over fitted white silk trousers, crimson lacquered arm guards, soft black shoes",
+  "details": "a gold hairpin of a lantern, a soot-black glove on the trigger hand",
+  "gear": "a lacquered box of thirty rocket arrows, a nest of bees, held at her hip in both hands",
+  "item": "launcher (rocket box) · shoots from the box's mouth",
+  "colors": [
+   [
+    "peach silk",
+    "#e8a888"
+   ],
+   [
+    "white silk",
+    "#f4f2ee"
+   ],
+   [
+    "imperial crimson",
+    "#8e2a2a"
+   ]
+  ],
+  "signature": "the nest of bees, a box of thirty rocket arrows no common is trusted to carry",
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "name": "Star-throwing shadow",
+  "member": "shadow agents",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 174,
+  "build": "lean",
+  "body": "a lean build: wiry shoulders, a flat hard chest, long arms, fair skin",
+  "face": "a Japanese face: fair skin, sharp narrow eyes, a straight nose, a narrow jaw, black hair tied back, a black cloth mask over the lower face",
+  "expression": "a cold, flat stare",
+  "archetype_family": "cold killer",
+  "twist": "throws from the rafters and is gone before the body is found",
+  "personality": "patient, silent, exact",
+  "clothing_family": "skintight",
+  "clothes": "a close-fitted dark-blue bodysuit with full-length legs, a short black wrap jacket, black shin guards, black split-toe boots",
+  "details": "a crimson cord tied on the left arm, a gold lantern stud on the collar",
+  "gear": "a bandolier of iron throwing stars across his chest, one star raised between two fingers of his right hand",
+  "item": "thrown (throwing star)",
+  "colors": [
+   [
+    "night blue",
+    "#1e2a44"
+   ],
+   [
+    "lacquer black",
+    "#1b1b1b"
+   ],
+   [
+    "crimson cord",
+    "#a0302a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "name": "Iron Meteor Bao",
+  "member": "fist adepts",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "height_cm": 212,
+  "build": "hunk",
+  "body": "a tall hunk build: broad shoulders, a hard chest, a narrow waist, powerful legs, light tan skin",
+  "face": "a Chinese face: light tan skin, narrow fierce eyes, a broad nose, a square jaw, a shaved head with a thin black braid at the crown",
+  "expression": "a cold, deadly calm",
+  "archetype_family": "cold killer",
+  "twist": "has never let the rope of his meteor hammer touch the ground in twenty years",
+  "personality": "calm, focused, utterly without pity",
+  "clothing_family": "skimpy",
+  "clothes": "a black sleeveless vest open over his bare chest, a wide saffron sash, loose black trousers bound at the shin, cloth shoes",
+  "details": "iron rings on his wrists, burn scars from the rope on his forearms",
+  "gear": "a meteor hammer, two fist-sized iron weights on a long saffron rope, one weight held in his right hand and the rope coiled at his waist",
+  "item": "thrown (meteor hammer)",
+  "colors": [
+   [
+    "lacquer black",
+    "#1b1b1b"
+   ],
+   [
+    "saffron",
+    "#d8a020"
+   ],
+   [
+    "iron",
+    "#5a5e64"
+   ]
+  ],
+  "signature": "a meteor hammer with weights of black iron as big as a man's head",
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "name": "Powder-gourd alchemist",
+  "member": "alchemists and physicians",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 164,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, fair skin",
+  "face": "a Chinese face: fair skin, wide dark eyes, a small nose, full lips, black hair in two looped buns",
+  "expression": "a fervent, narrow-eyed glare",
+  "archetype_family": "zealot",
+  "twist": "believes the Empress will live forever on her elixirs and tests every new powder on the Empress's enemies",
+  "personality": "devout, careful, cruel in her care",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long jade-green robe with wide sleeves tied back with crimson cords, a black apron, wide black trousers, cloth shoes",
+  "details": "a string of small medicine gourds at her sash, ink-stained fingers",
+  "gear": "a satchel of round paper-wrapped powder bombs at her hip, one bomb held up in her right hand",
+  "item": "thrown (powder bomb)",
+  "colors": [
+   [
+    "jade",
+    "#3a8a6a"
+   ],
+   [
+    "lacquer black",
+    "#1b1b1b"
+   ],
+   [
+    "paper tan",
+    "#d8c8a0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "name": "Grand Elixir Master Huo",
+  "member": "alchemists and physicians",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 208,
+  "build": "mature",
+  "body": "a tall mature build: broad shoulders, a lean chest, long thin arms, fair skin",
+  "face": "a Chinese face: fair skin, long narrow eyes, a long thin nose, a long white beard, white hair in a topknot under a black gauze cap",
+  "expression": "a zealous, imperious glare",
+  "archetype_family": "zealot",
+  "twist": "has fed the Empress his elixir for forty years and burns down any doubter's house",
+  "personality": "grand, devout to the elixir, merciless to doubt",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long black robe embroidered with gold clouds, wide sleeves, a crimson sash, black cloth boots, a black gauze cap",
+  "details": "a gold elixir gourd at his belt, burn marks on both sleeves",
+  "gear": "a belt of white porcelain bombs painted with blue clouds, one large porcelain jar bomb held up in his right hand",
+  "item": "thrown (porcelain bomb)",
+  "colors": [
+   [
+    "lacquer black",
+    "#1b1b1b"
+   ],
+   [
+    "cloud blue",
+    "#3a5aa0"
+   ],
+   [
+    "porcelain white",
+    "#ecebe6"
+   ]
+  ],
+  "signature": "a gold gourd of the Empress's elixir and porcelain jar bombs no common may handle",
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "name": "Ink-brush sorceress",
+  "member": "court sorcerers",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 168,
+  "build": "voluptuous",
+  "body": "a voluptuous build: a large bust, a soft waist, wide hips, full thighs, fair skin",
+  "face": "a Japanese face: fair skin, long-lashed dark eyes, a small nose, red-painted lips, black hair loose to the waist with a jade comb",
+  "expression": "a mocking, haughty look down her nose",
+  "archetype_family": "mocking duelist",
+  "twist": "paints a mocking little picture of each foe before she curses them, and keeps the pictures",
+  "personality": "arch, idle, cutting",
+  "clothing_family": "revealing",
+  "clothes": "a black silk kimono worn off the shoulders with the front closed over the bust, a wide lilac obi, the skirt split to mid-thigh over fitted black silk shorts, black lacquered sandals",
+  "details": "a jade comb in her hair, ink stains on her fingertips",
+  "gear": "an ink brush as long as her forearm held up in her right hand, an ink stone at her obi",
+  "item": "focus (brush) · casts from the brush tip",
+  "colors": [
+   [
+    "lacquer black",
+    "#1b1b1b"
+   ],
+   [
+    "lilac obi",
+    "#b090c8"
+   ],
+   [
+    "jade",
+    "#4a9a7a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "name": "Grand Scribe Jo of the Black Ink",
+  "member": "court sorcerers",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "korean",
+  "skin": "fair",
+  "height_cm": 210,
+  "build": "lean",
+  "body": "a tall lean build: narrow shoulders, a flat chest, long fine hands, fair skin",
+  "face": "a Korean face: fair skin, single-lidded cold eyes, a thin nose, high cheekbones, a long black hair knot under a tall black gauze hat",
+  "expression": "a cold, detached stare",
+  "archetype_family": "cold killer",
+  "twist": "writes a curse in the court's records and the man named dies before the ink is dry",
+  "personality": "precise, quiet, untouchable",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long flowing rice-paper-ivory robe with black-edged sleeves, a crimson belt with a jade plaque, black boots, a tall black gauze hat",
+  "details": "a jade plaque on the belt, ink-black fingertips",
+  "gear": "a giant calligraphy brush as tall as he is, its tip dark with ink, held upright in his right hand",
+  "item": "focus (brush) · casts from the brush tip",
+  "colors": [
+   [
+    "rice-paper ivory",
+    "#ece4d0"
+   ],
+   [
+    "ink black",
+    "#141416"
+   ],
+   [
+    "jade plaque",
+    "#2a7a5a"
+   ]
+  ],
+  "signature": "the great brush of the court records, as tall as a man",
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "name": "Lantern-pole sorcerer",
+  "member": "court sorcerers",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 178,
+  "build": "slender",
+  "body": "a slender build: narrow shoulders, a slim chest, long legs, fair skin",
+  "face": "a Chinese face: fair skin, long narrow eyes, a fine nose, a thin black moustache, black hair in a topknot pinned with a gold pin",
+  "expression": "a scheming, contemptuous look",
+  "archetype_family": "schemer",
+  "twist": "lights a lantern for each rival at court and snuffs them out one by one",
+  "personality": "polite, smiling in court, vicious in the dark",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long crimson robe with wide turquoise-edged sleeves, a cream sash with gold tassels, wide cream trousers, cloth boots",
+  "details": "a gold lantern pin, long lacquered nails on two fingers",
+  "gear": "a tall black pole hung with three crimson paper lanterns, held upright in both hands",
+  "item": "focus (lantern pole) · casts from the lanterns",
+  "colors": [
+   [
+    "imperial crimson",
+    "#8e2a2a"
+   ],
+   [
+    "turquoise",
+    "#3aa0a0"
+   ],
+   [
+    "cream",
+    "#f0e8d0"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "name": "The Lantern Mistress",
+  "member": "court sorcerers",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 210,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a narrow waist, wide hips, fair skin",
+  "face": "a Chinese face: fair skin, long eyes lined with crimson, a fine nose, full red lips, black hair in a towering coil pinned with gold lanterns",
+  "expression": "a triumphant, scheming look down at the viewer",
+  "archetype_family": "schemer",
+  "twist": "lights the palace's great lantern only when someone important is about to die, and chooses who",
+  "personality": "slow, regal, always plotting",
+  "clothing_family": "costume",
+  "clothes": "a long crimson silk gown embroidered with gold clouds, a fitted black bodice over the bust, wide hanging sleeves, a gold sash, the skirt to the floor",
+  "details": "gold lantern-shaped hairpins, a jade bangle on each wrist",
+  "gear": "a great round crimson paper lantern as big as a drum, hung from a gold-lacquered staff held upright",
+  "item": "focus (lantern staff) · casts from the great lantern",
+  "colors": [
+   [
+    "imperial crimson",
+    "#8e2a2a"
+   ],
+   [
+    "cloud gold",
+    "#e0b850"
+   ],
+   [
+    "jade",
+    "#3a8a6a"
+   ]
+  ],
+  "signature": "the palace's great crimson lantern on a gold staff",
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "name": "Needle physician",
+  "member": "alchemists and physicians",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "japanese",
+  "skin": "pale",
+  "height_cm": 164,
+  "build": "slender",
+  "body": "a slender build: long limbs, a narrow waist, a small bust, pale skin",
+  "face": "a Japanese face: pale skin, narrow calm eyes, a straight nose, thin lips, black hair cut blunt at the shoulders",
+  "expression": "a cold, clinical stare",
+  "archetype_family": "butcher",
+  "twist": "knows every point in the body that heals, and uses them in the other direction",
+  "personality": "calm, exact, without warmth",
+  "clothing_family": "uniform, plain",
+  "clothes": "a white physician's coat to the knee over a sage-green robe, a black sash, wide black trousers, white socks and black sandals",
+  "details": "a lacquered needle case at her sash, a jade bead on a cord",
+  "gear": "a fan of long gold needles held between the fingers of her raised right hand",
+  "item": "focus (needles) · casts from the needle tips",
+  "colors": [
+   [
+    "physician white",
+    "#f0eee6"
+   ],
+   [
+    "sage green",
+    "#7a9a7a"
+   ],
+   [
+    "lacquer black",
+    "#1b1b1b"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "name": "Chancellor Kuroda",
+  "member": "court sorcerers",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 212,
+  "build": "lean",
+  "body": "a tall lean build: narrow shoulders, a flat chest, long thin limbs, fair skin",
+  "face": "a Japanese face: fair skin, heavy-lidded cold eyes, a long thin nose, a thin hard mouth, grey-streaked black hair in a neat topknot",
+  "expression": "a sadistic, heavy-lidded stare",
+  "archetype_family": "sadist",
+  "twist": "questions prisoners himself, slowly, with a jade sceptre and a pleasant voice",
+  "personality": "soft-spoken, unhurried, cruel",
+  "clothing_family": "costume",
+  "clothes": "a long black court robe with wide sleeves and a crimson inner layer, a stiff black gauze cap, a gold-embroidered sash, black lacquered clogs",
+  "details": "a jade ring, a gold lantern seal on a cord",
+  "gear": "a long jade ruyi sceptre carved with clouds, held out in his right hand",
+  "item": "focus (sceptre) · casts from the jade head",
+  "colors": [
+   [
+    "lacquer black",
+    "#1b1b1b"
+   ],
+   [
+    "jade",
+    "#3a8a6a"
+   ],
+   [
+    "inner crimson",
+    "#a0283a"
+   ]
+  ],
+  "signature": "the jade ruyi sceptre of the chancellor, the Empress's second voice",
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "name": "Iron-staff adept",
+  "member": "fist adepts",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "korean",
+  "skin": "light tan",
+  "height_cm": 178,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest and belly, a narrow waist, strong legs, light tan skin",
+  "face": "a Korean face: light tan skin, single-lidded blank eyes, a straight nose, a strong jaw, a shaved head",
+  "expression": "an empty, trance-like stare",
+  "archetype_family": "hollow puppet",
+  "twist": "drills the same strike ten thousand times a day and no longer knows anything else",
+  "personality": "mute, tireless, empty",
+  "clothing_family": "revealing",
+  "clothes": "a crimson sleeveless wrap vest open over his bare chest, a wide black sash, loose ash-grey trousers bound at the shin, cloth shoes",
+  "details": "black cloth wraps on both forearms, a jade bead at his throat",
+  "gear": "a long red-lacquered staff with iron caps at both ends, held in both hands",
+  "item": "haft: the iron caps glow jade",
+  "colors": [
+   [
+    "imperial crimson",
+    "#8e2a2a"
+   ],
+   [
+    "ash grey",
+    "#8a8a88"
+   ],
+   [
+    "tan",
+    "#c8a080"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "name": "The Iron Lotus",
+  "member": "fist adepts",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 208,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, rounded hips, strong legs, fair skin",
+  "face": "a Chinese face: fair skin, long fierce eyes, a fine nose, a firm mouth, black hair in a high topknot wrapped in crimson cloth",
+  "expression": "a fanatic, wrathful glare",
+  "archetype_family": "zealot",
+  "twist": "swore to break any school that will not kneel to the Empress, and has broken nine",
+  "personality": "fierce, devoted, proud",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothes": "a fitted black silk jacket with frog buttons over a lotus-pink silk top, a wide gold sash, fitted black trousers bound at the shin, black cloth shoes",
+  "details": "gold cuffs on both wrists, a lotus embroidered on the back",
+  "gear": "a long black iron staff capped with gold lotus heads at both ends, held in both hands",
+  "item": "haft: the gold lotus caps glow jade",
+  "colors": [
+   [
+    "black silk",
+    "#1e1e22"
+   ],
+   [
+    "lotus pink",
+    "#e08aa0"
+   ],
+   [
+    "lotus gold",
+    "#d8b048"
+   ]
+  ],
+  "signature": "the iron staff with gold lotus caps that marks the academy's headmistress",
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "name": "Gong-bearer of the court",
+  "member": "court sorcerers",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "korean",
+  "skin": "fair",
+  "height_cm": 178,
+  "build": "mature",
+  "body": "a mature build: broad bony shoulders, a lean chest, long arms, fair skin",
+  "face": "a Korean face: fair skin, single-lidded narrow eyes, a straight nose, a thin grey goatee, grey hair knotted under a black gauze hat",
+  "expression": "a cold, scheming look",
+  "archetype_family": "schemer",
+  "twist": "strikes the gong for the Empress's men and whispers each one's weakness to her ministers",
+  "personality": "dry, patient, always listening",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long blue-grey court robe with white collar bands, a crimson belt, black boots, a black gauze hat",
+  "details": "a jade plaque at the belt, a small bronze bell on a cord",
+  "gear": "a round bronze gong hung from a frame on a tall pole, held upright in his left hand, and a padded mallet in his right",
+  "item": "focus (gong) · casts from the gong",
+  "colors": [
+   [
+    "blue grey",
+    "#6a7a8a"
+   ],
+   [
+    "bronze",
+    "#a87a3a"
+   ],
+   [
+    "imperial crimson",
+    "#8e2a2a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "name": "Physician-Royal Lady Kaede",
+  "member": "alchemists and physicians",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 208,
+  "build": "voluptuous",
+  "body": "a tall voluptuous build: a large bust, a narrow waist, wide hips, fair skin",
+  "face": "a Japanese face: fair skin, long-lashed calm eyes, a small straight nose, red-painted lips, black hair in a long straight fall with a gold crown pin",
+  "expression": "a cold, sadistic serenity",
+  "archetype_family": "sadist",
+  "twist": "keeps her own wounded alive and in pain so they fight harder for the cure",
+  "personality": "serene, gracious, monstrous",
+  "clothing_family": "costume",
+  "clothes": "a layered white-and-crimson court kimono with long trailing sleeves, a gold obi tied high under the bust, the hem to the floor",
+  "details": "a gold crown pin, gold needles in a case at her obi",
+  "gear": "a great bronze gong as wide as her shoulders in a lacquered frame on a pole, held upright in her left hand, and a gold mallet in her right",
+  "item": "focus (gong) · casts from the gong",
+  "colors": [
+   [
+    "white",
+    "#f2f0ea"
+   ],
+   [
+    "imperial crimson",
+    "#8e2a2a"
+   ],
+   [
+    "gold obi",
+    "#d0a840"
+   ]
+  ],
+  "signature": "the bronze gong of the palace infirmary in a lacquered frame, and the Physician-Royal's gold crown pin",
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Witch",
+  "rank": "normal",
+  "name": "Fox-mask court lady",
+  "member": "court sorcerers",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "korean",
+  "skin": "fair",
+  "height_cm": 166,
+  "build": "curvy",
+  "body": "a curvy build: a full bust, a narrow waist, rounded hips, fair skin",
+  "face": "a Korean face: fair skin, single-lidded long eyes, a small nose, full lips, black hair in a long braid tied with crimson ribbon",
+  "expression": "a mocking, spiteful look over the mask",
+  "archetype_family": "mocking duelist",
+  "twist": "curses every lady who wins the Empress's favour, then mocks her at court for the sudden illness",
+  "personality": "sweet in court, cutting alone",
+  "clothing_family": "costume",
+  "clothes": "a short crimson jacket tied with a long ribbon over the bust, a full high-waisted forest-green skirt to the ankle, embroidered soft shoes",
+  "details": "a jade hairpin, a gold lantern pendant",
+  "gear": "a white lacquered fox mask held up before her face in her left hand, a red cord trailing from it in her right",
+  "item": "focus (fox mask) · casts from the mask's eyes",
+  "colors": [
+   [
+    "imperial crimson",
+    "#8e2a2a"
+   ],
+   [
+    "fox white",
+    "#f0ece4"
+   ],
+   [
+    "forest green",
+    "#2a5a3a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Witch",
+  "rank": "boss",
+  "name": "Old Master Gu of the Poison Jar",
+  "member": "alchemists and physicians",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 206,
+  "build": "mature",
+  "body": "a tall mature build: broad shoulders, a lean hard chest, long arms, fair skin",
+  "face": "a Chinese face: fair skin, deep-set narrow eyes, a hooked nose, a long thin grey beard, long grey hair tied loosely back",
+  "expression": "a cold, gloating stare",
+  "archetype_family": "butcher",
+  "twist": "feeds a hundred venomous creatures to one another in his jar and curses with whatever lives",
+  "personality": "patient, gleeful in private, unhurried",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long dark-green robe with black-edged sleeves, a crimson sash, wide black trousers, cloth boots",
+  "details": "a centipede-shaped jade pendant, long yellowed nails",
+  "gear": "a black lidded jar of glazed clay held open in his right hand, its lid in his left",
+  "item": "focus (jar) · casts from the jar's mouth",
+  "colors": [
+   [
+    "dark green",
+    "#2a4a3a"
+   ],
+   [
+    "lacquer black",
+    "#1b1b1b"
+   ],
+   [
+    "jade",
+    "#4aa07a"
+   ]
+  ],
+  "signature": "the poison jar of the Gu masters, a curse no common could keep alive",
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Paladin",
+  "rank": "normal",
+  "name": "Halberd shield-guard",
+  "member": "palace guard",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "korean",
+  "skin": "fair",
+  "height_cm": 180,
+  "build": "hunk",
+  "body": "a hunk build: broad shoulders, a hard chest, a narrow waist, strong legs, fair skin",
+  "face": "a Korean face: fair skin, single-lidded sharp eyes, a straight nose, a firm jaw, black hair tied up under a black brimmed hat with a crimson tassel",
+  "expression": "a scheming, calculating glare",
+  "archetype_family": "schemer",
+  "twist": "guards the treasury door and has been robbing the treasury for years",
+  "personality": "dutiful in the open, greedy underneath",
+  "clothing_family": "armored",
+  "clothes": "a crimson studded armour coat to the knee with brass rivets and a navy lining, armoured sleeves, navy trousers, black boots",
+  "details": "a lantern badge on the brim, a jade toggle at the belt",
+  "gear": "a rectangular crimson shield with a gold lantern on his left arm and a short halberd with a crescent blade in his right hand",
+  "item": "shield + haft",
+  "colors": [
+   [
+    "imperial crimson",
+    "#8e2a2a"
+   ],
+   [
+    "brass",
+    "#b8903a"
+   ],
+   [
+    "navy",
+    "#1e2a4a"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "name": "Captain Ayame of the Crimson Gate",
+  "member": "palace guard",
+  "people": true,
+  "race": "easterner",
+  "gender": "woman",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 212,
+  "build": "curvy",
+  "body": "a tall curvy build: a full bust, a narrow waist, rounded hips, long strong legs, fair skin",
+  "face": "a Japanese face: fair skin, sharp almond eyes, a straight nose, a firm mouth, black hair in a long high tail tied with a gold cord",
+  "expression": "a fanatic, wrathful stare",
+  "archetype_family": "fanatic",
+  "twist": "will die at the palace gate before she lets one stranger through it, and expects her guards to die first",
+  "personality": "fierce, rigid, unbending",
+  "clothing_family": "armored",
+  "clothes": "crimson lacquered armour laced with gold cord, shaped to her bust, armoured sleeves, an armoured skirt over fitted black hakama trousers, black boots, a horned crimson helmet",
+  "details": "a gold lantern crest on the helmet, a sky-blue silk scarf",
+  "gear": "a great crimson lacquered shield with a gold lantern on her left arm and a long straight double-edged sword in her right hand",
+  "item": "shield + blade",
+  "colors": [
+   [
+    "crimson lacquer",
+    "#a02a2a"
+   ],
+   [
+    "gold cord",
+    "#d8b048"
+   ],
+   [
+    "sky blue",
+    "#8ab8e0"
+   ]
+  ],
+  "signature": "a horned crimson helmet with a gold lantern crest and the Crimson Gate's great lacquered shield",
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "name": "Centipede keeper",
+  "member": "alchemists and physicians",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "chinese",
+  "skin": "fair",
+  "height_cm": 176,
+  "build": "lean",
+  "body": "a lean build: wiry shoulders, a flat chest, long sinewy arms, fair skin",
+  "face": "a Chinese face: fair skin, narrow fervent eyes, a thin nose, a thin black beard, black hair in a topknot",
+  "expression": "a fervent, fixed stare",
+  "archetype_family": "zealot",
+  "twist": "raised the centipede on the Empress's enemies and believes it chooses whom she favours",
+  "personality": "devout, twitchy, protective of the beast",
+  "clothing_family": "non-revealing, plain",
+  "clothes": "a long jade-green robe tied with a black sash, thick leather gloves to the elbow, wide black trousers, cloth boots",
+  "details": "old bite scars on both wrists, a jade pendant",
+  "gear": "a long hooked iron goad in his right hand; at his feet a giant black-and-crimson centipede as long as he is tall, coiled close on a chain",
+  "item": "companion (giant centipede) + point",
+  "colors": [
+   [
+    "jade",
+    "#3a8a6a"
+   ],
+   [
+    "crimson",
+    "#a02a2a"
+   ],
+   [
+    "glove brown",
+    "#6a4a30"
+   ]
+  ],
+  "change": ""
+ },
+ {
+  "type": "Eastern Empire",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "name": "The Tiger General",
+  "member": "palace guard",
+  "people": true,
+  "race": "easterner",
+  "gender": "man",
+  "heritage": "japanese",
+  "skin": "fair",
+  "height_cm": 222,
+  "build": "bara",
+  "body": "a towering bara build: a massive chest and shoulders, a thick waist, heavy arms, fair skin",
+  "face": "a Japanese face: fair skin, fierce narrow eyes, a broad nose, a heavy jaw with a black beard, long black hair tied back",
+  "expression": "a triumphant, brutal glare",
+  "archetype_family": "butcher",
+  "twist": "lets his tiger finish the wounded so his soldiers never have to",
+  "personality": "heavy, grim, proud of the slaughter",
+  "clothing_family": "armored",
+  "clothes": "black lacquered armour laced with gold, a tiger-pelt half cape, armoured sleeves and thigh guards over black trousers, black boots",
+  "details": "a gold tiger-head crest on the breastplate, tiger-claw cords on the shoulders",
+  "gear": "a long spear with a gold tassel in his right hand; standing at his side a huge striped tiger as tall as his chest in lacquered armour plates",
+  "item": "companion (tiger) + point",
+  "colors": [
+   [
+    "lacquer black",
+    "#1b1b1b"
+   ],
+   [
+    "tiger orange",
+    "#d07a2a"
+   ],
+   [
+    "imperial gold",
+    "#c8a040"
+   ]
+  ],
+  "signature": "an armoured war tiger as tall as a man's chest, the beast no common could hold",
+  "change": ""
+ }
+]

@@ -1,6 +1,7 @@
 // D-0406, D-1126: events and conditions (docs/design/events.artifact.html and its Event list tab; D-1103 points 467-497): the tables,
 // the director drawing ahead with its pacing kept, the conditions (one list, stacking and refresh, the "why"), the forecast's rumours
 // coming true, the regional conditions by biome group, the routed posters, the week's paper and the calendar with years.
+import { forPick } from './board';
 import { describe, expect, it } from 'vitest';
 import { choices, eventBanner, makeFoes, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
@@ -31,7 +32,7 @@ function mid(seed = 1, week = 40): GameState {
   const s = newGame({ seed });
   s.week = week;
   ['Farm', 'Pasture', "Hunter's Lodge", 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Apothecary', 'Kitchen', 'Shrine', 'Laboratory',
-    'Bathhouse', 'Mess Hall', 'Tavern', 'Laundry', 'Infirmary', 'Inn', 'Market'].forEach((b, i) => { s.base.buildings[b] = makeBuilding(b, 10 + i); });
+    'Bathhouse', 'Mess Hall', 'Tavern', 'Laundry', 'Infirmary', 'Inn', 'Market'].forEach((b, i) => { s.base.buildings[b] = makeBuilding(b); });
   for (const b of Object.keys(s.base.buildings)) s.base.output[b] = 2;
   s.roster.mercs[0]!.injuries.push({ kind: 'chest' as const, star: 1, name: 'Bruised', attr: 'CON' as const, week: 1 });
   s.events.keysDone = ['key.inn', 'key.warehouse', 'key.embassy']; // a mid-game base's milestones fired long ago
@@ -273,7 +274,7 @@ describe('D-1126: conditions (one list; stacking, refresh, nothing below zero; t
   it('Need Drain draws x2 and Need Met Free uses no stock (the conditions read by the baskets)', () => {
     const feed = (event: string | null, vegetables = 100): number => {
       const s = newGame({ seed: 3 });
-      s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 5);
+      s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall');
       s.base.buildings['Mess Hall']!.jobs[0]!.workers = [s.roster.mercs[0]!.id];
       s.stock.vegetables = vegetables; s.stock.mushrooms = vegetables;
       if (event) force(s, event);
@@ -336,7 +337,7 @@ describe('D-1126: the quest conditions (all quests, and a region\'s by biome gro
   it('Dread Fog: the squad starts a quest at half HP', () => {
     let s = force(newGame({ seed: 8 }), 'danger.fog');
     expect(startHpShare(s)).toBe(0.5);
-    for (const id of ['q1', 'fill', 'ok', 'end']) s = step(s, choices(s).find(c => c.id === id)!.cmd).state;
+    for (const id of ['q1', 'fill', 'ok', 'end']) { s = forPick(s, c => c.id === id); s = step(s, choices(s).find(c => c.id === id)!.cmd).state; }
     for (const id of s.quest.run!.squad) expect(s.quest.run!.hp[id]).toBe(Math.round(s.roster.mercs.find(x => x.id === id)!.hp * 0.5));
   });
 });
@@ -363,7 +364,7 @@ describe('D-1126: the week\'s paper and the calendar', () => {
   /** Seed 7 at week 8: Shaft Collapse drawn for week 9 (rumoured at week 8), Blizzard for week 10, a war forecast; the Mine staffed. */
   const paperWeek = (): GameState => {
     const s = newGame({ seed: 7 });
-    s.base.buildings.Mine = makeBuilding('Mine', 10);
+    s.base.buildings.Mine = makeBuilding('Mine');
     s.base.buildings.Mine.jobs[0]!.workers = [s.roster.mercs[1]!.id];
     s.base.output.Mine = 2;
     s.stock.coal = 12;

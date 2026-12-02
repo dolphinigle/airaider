@@ -47,7 +47,7 @@ const load = async (file, wait) => {
   await page.waitForSelector(wait);
 };
 
-await load('finds-unknowns.json', '.tile');
+await load('finds-unknowns.json', '[data-testid="hold"]');
 const goal = page.locator('[data-testid="prestige"]'); // the Prestige block: the next rung and the prize in its tip, the 🎁 tick on its gauge
 // the rungs as D-0478 (c0cffb89) moved them: rung 1 at 70, the first prize at 98 (this check read 72 and 100 since then)
 check(/◆70: 10 wood/.test(await goal.getAttribute('data-tip')) && (await goal.locator('.k-tick').count()) === 1, 'the top bar names the next rung and what it pays (◆70: 10 wood), its tick on the gauge');

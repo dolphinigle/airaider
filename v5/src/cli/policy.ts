@@ -25,8 +25,9 @@ import type { Stack } from '../engine/types';
 import { MARKET, goodFamily, isDread, isProduction as isProd, stallGold } from '../engine/base/tree';
 import { buyWhy, familyOpen, onStall, stallCost, stallFamilies, stallGoods, stallUnit } from '../engine/base/stall';
 import { coveredWp, materialUnits } from '../engine/base/rules';
+import { OPEN_SLOT, firstSlotFor, frontier, openPrice, parseCell, placeWhy } from '../engine/base/hold';
 import {
-  P, CAPTIVE_MARKET, DECAY_NODE, sellables, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
+  P, CAPTIVE_MARKET, DECAY_NODE, sellables, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, housingCap, topUpFor, jobOf, libraryOpen, nodeState,
   power, prestigeFree, researchOpen, effLevel, worldSquad, treeOf, wage, NEED_OF, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, skillCap, starCap, studentsOf, teachable, trainersOf, traineeOf, teacherSkill, awayIds, OBEDIENCE,
   BROKER, askedLevel, openRequests, requestMatches, requestNear, requestPay, sliderTop, captivePrice,
@@ -658,6 +659,8 @@ export function autoPick(s: GameState, cs: Choice[]): Choice | undefined {
   if (s.phase === 'reward') return rewardPick(s, cs) ?? byId(cs, 'next') ?? cs[0];
   if (s.phase === 'report') return byId(cs, 'next') ?? cs[0];
   if (s.screen.name === 'board') return boardPick(s, cs) ?? cs[0];
+  // D-1199: the week opens on the hold; the quest is picked first, one door away (as before: the board, then the base tasks)
+  if (s.screen.name === 'base' && !s.quest.plan.quest && chooseQuest(s)) { const b = byId(cs, 'board'); if (b) return b; }
   const act = baseAct(s);
   if (!act) return byId(cs, 'end') ?? byId(cs, 'back') ?? cs[0];
   return walk(s, cs, act) ?? byId(cs, 'end') ?? byId(cs, 'back') ?? cs[0];
@@ -672,6 +675,8 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
   if (here.name === at.screen && act.cmd.t === 'buyGoods') return { id: 'buyGoods', label: `Buy ${act.cmd.qty} ${act.cmd.good}`, cmd: act.cmd };
   // D-0549: a tile's paint is free and outside choices (any tile, any good), from any plan screen
   if (act.cmd.t === 'paint') return { id: 'paint', label: `Paint ${act.cmd.building} tile ${act.cmd.tile + 1} ${act.cmd.good ?? 'empty'}`, cmd: act.cmd };
+  // D-1200: a room's move is free and outside choices (any slot), from any plan screen
+  if (act.cmd.t === 'move') return { id: 'move', label: `Move the room at ${act.cmd.from} to ${act.cmd.to}`, cmd: act.cmd };
   if (here.name === at.screen && (here.id ?? '') === (at.id ?? '')) return find(cs, act.cmd);
   if (at.screen === 'merc' && here.name === 'roster') return cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === at.id);
   if (here.name === at.screen) { const tab = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === at.screen && c.cmd.id === at.id); if (tab) return tab; } // a tab (Needs)
@@ -1108,12 +1113,18 @@ function unknownsAct(s: GameState): Act | null {
 /** B5 (E-0150, BT-012): a merc of the starting crew (with the game from week 1, no ticket), never dismissed while HABITS.keepStarters. */
 const keptStarter = (m: Merc): boolean => HABITS.keepStarters && m.joined <= 1 && m.ticket === null;
 
-/** The Dormitory's next room, if it can be bought now (gold reserve kept). */
+/** The Dormitory's next room (a slot of beds), if it can be bought now (gold reserve kept); D-1200: with no open slot, the slot is opened
+ *  first; D-1157: short only of goods the stall sells, they are bought with it (a waiting recruit is worth the stall's price). */
 function roomAct(s: GameState): Act | null {
   const at = upgradesOf('Dormitory'); // D-1192: on its own upgrade screen
-  const c = peek(s, at).find(x => x.cmd.t === 'buy' && x.cmd.building === 'Dormitory' && x.cmd.node === 'room');
-  if (!c || s.gold - Number(c.preview?.gold ?? 0) < goldReserve(s) + rationBaseGold(s)) return null; // D-0440, D-0449: the food and drink base's gold stays put
-  return { at, cmd: c.cmd };
+  const d = s.base.buildings.Dormitory, n = treeOf('Dormitory').find(x => x.kind === 'room')!, st = d ? nodeState(s, d, n) : null;
+  if (!st) return null;
+  const slot = st.blocked === OPEN_SLOT ? roomFor(s, 'Dormitory') : undefined, top = st.blocked?.startsWith('short of') ? topUpFor(s, 'Dormitory', 'room') : null;
+  if (st.blocked && !slot && !top) return null;
+  if (s.gold - st.cost.gold - (slot?.gold ?? 0) - (top?.topUp.gold ?? 0) < goldReserve(s) + rationBaseGold(s)) return null; // D-0440, D-0449: the food and drink base's gold stays put
+  if (slot) return slot.cmd.t === 'move' ? { at: { screen: 'base' }, cmd: slot.cmd } : listed(s, { screen: 'base' }, slot.cmd);
+  const c = peek(s, at).find(x => x.cmd.t === (top ? 'buyAndUpgrade' : 'buy') && x.cmd.building === 'Dormitory' && x.cmd.node === 'room');
+  return c ? { at, cmd: c.cmd } : null;
 }
 
 // ------------------------------------------------------------ Jobs: a priority list of slots, best skill first
@@ -2405,10 +2416,10 @@ function moraleBuy(s: GameState, c: Candidate): boolean {
   return !!n && n.kind === 'toggle' && !!n.item && (n.consumes ?? []).some(g => (s.stock[g] ?? 0) > 0.5 || makes(s, g));
 }
 
-/** Can the Dormitory still add a room at its tier (else only its next tier step makes room)? */
-function roomAtTier(s: GameState, b = 'Dormitory'): boolean {
+/** Can the Dormitory still add a room (slot of beds) at its tier (else only its next tier step makes room)? */
+function roomAtTier(s: GameState, b: 'Dormitory' | 'Prison' = 'Dormitory'): boolean {
   const d = s.base.buildings[b];
-  return !!d && d.rooms.length < ((b === 'Dormitory' ? P.base.dormRooms : P.base.cells)[d.tier] ?? 0);
+  return !!d && d.rooms.length < housingCap(s, b);
 }
 /** E-0355: a thrall company's ('many') housing: cells first, no room or Dormitory step past manyMercs; null: the usual rule. */
 function manyHousingRoom(s: GameState, b: string): number {
@@ -2417,7 +2428,7 @@ function manyHousingRoom(s: GameState, b: string): number {
 }
 function manyHousingTier(s: GameState, b: string): number | null {
   if (b === 'Dormitory') return s.roster.mercs.length >= HABITS.manyMercs ? 30 : null;
-  return freeCells(s) <= 0 && fitsMine(s, 'thrall') && !roomAtTier(s, b) ? 88 : null;
+  return freeCells(s) <= 0 && fitsMine(s, 'thrall') && !roomAtTier(s, 'Prison') ? 88 : null;
 }
 /** Wanted Job slots the baseline staffing leaves empty for want of hands, while no hand sits in a low slot (Jobs waiting for hands). */
 const idleBuildings = (s: GameState): number => (baseline(s).spare <= 0 ? baseline(s).waiting : 0);
@@ -2723,14 +2734,14 @@ function rawCandidates(s: GameState): Candidate[] {
       if (category(r.id) === 'Prestige' && prestigeOpenBlocked(s, r.cost, heldAway)) continue; // D-0794
       // E-0362: the thralls' Discipline (the Torture Chamber with thralls standing) is not held back by "finish what it started" either
       const score = researchScore(s, r.id, wanted, foodBase.has(r.id) || rationMakers(s).has(r.id) || r.id === 'Contracts Office' || (heldBars && moraleFor(r.id)) || (r.id === TORTURE && s.roster.thralls.length) ? 0 : unbuilt) + hands(r.id) + ladderPush(s, r.id);
-      const bc = buildCost(r.id), price = { prestige: r.cost, gold: bc.gold, wp: bc.wp, materials: bc.materials }; // D-1192: the research and the build are one purchase
+      const bc = buildCost(r.id), price = { prestige: r.cost, gold: bc.gold + (roomFor(s, r.id)?.gold ?? 0), wp: bc.wp, materials: bc.materials }; // D-1192: the research and the build are one purchase; D-1200: its slot's gold
       out.push({ kind: 'research', building: r.id, label: `build ${r.id}`, score, ...price, short: lack(price, category(r.id) === 'Prestige', winterSource(s, { kind: 'build', building: r.id })) });
     }
   }
   for (const name of buildable(s).filter(n => s.base.research.includes(n))) { // the start's researched buildings (D-1192: the rest come as one purchase, above)
     if (ignored(name)) continue;
     if (category(name) === 'Prestige' && HABITS.staffBeforePrestige && unstaffedPrestige(s).filter(b => b !== name).length > HABITS.prestigeAhead) continue; // D-0794: its research is paid; build it, but not ahead of staffing another
-    const c = buildCost(name), prod = category(name) === 'Gatherers' || category(name) === 'Workshops';
+    const c0 = buildCost(name), c = { ...c0, gold: c0.gold + (roomFor(s, name)?.gold ?? 0) }, prod = category(name) === 'Gatherers' || category(name) === 'Workshops'; // D-1200: its slot's gold
     out.push({ kind: 'build', building: name, label: `build ${name}`, score: starvesNeed(s, name) ? HABITS.starvedNeed : (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name) + ladderPush(s, name), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c, category(name) === 'Prestige', winterSource(s, { kind: 'build', building: name })) });
   }
   for (const b of Object.values(s.base.buildings)) {
@@ -2738,9 +2749,9 @@ function rawCandidates(s: GameState): Candidate[] {
     const act = activeNodes(s, b);
     for (const n of treeOf(b.name)) {
       const st = nodeState(s, b, n, act);
-      if (st.blocked && !st.blocked.startsWith('short of')) continue;
+      if (st.blocked && !st.blocked.startsWith('short of') && st.blocked !== OPEN_SLOT) continue; // D-1200: a housing slot opens its hold slot first
       const score = nodeScore(s, b.name, n.kind, n, wanted, idle, st.cost.gold, st.cost.gold + st.cost.wp * P.base.wpToGold);
-      out.push({ kind: 'node', building: b.name, node: n.id, label: `${b.name}: ${n.label}`, score, prestige: st.cost.prestige, gold: st.cost.gold + (seedBuy(s, st.cost)?.gold ?? 0), wp: st.cost.wp, materials: st.cost.materials, seed: seedBuy(s, st.cost), short: lack(st.cost, category(b.name) === 'Prestige' && n.kind === 'tier', winterSource(s, { kind: 'node', building: b.name, node: n.id })) });
+      out.push({ kind: 'node', building: b.name, node: n.id, label: `${b.name}: ${n.label}`, score, prestige: st.cost.prestige, gold: st.cost.gold + (seedBuy(s, st.cost)?.gold ?? 0) + (n.kind === 'room' ? roomFor(s, b.name)?.gold ?? 0 : 0), wp: st.cost.wp, materials: st.cost.materials, seed: seedBuy(s, st.cost), short: lack(st.cost, category(b.name) === 'Prestige' && n.kind === 'tier', winterSource(s, { kind: 'node', building: b.name, node: n.id })) });
     }
   }
   // re-enable what a dip made it Disable (no gold: D-0307), before buying more
@@ -2757,6 +2768,26 @@ const goodValueOf = goodValue; // D-0800: materials at the one value the engine 
 /** The goal: the top-scored purchase, affordable or not (the bench's "next wanted purchase"). */
 export function wantedGoal(s: GameState): Candidate | null {
   return candidates(s)[0] ?? null;
+}
+
+/**
+ * D-1200: what a building with no open slot it may stand on needs first (undefined: a slot is open for it; null: nothing helps): a
+ * Farm or Pasture (ground floor only) moves a ground room into an open slot off the ground (free); otherwise the cheapest slot it
+ * may use is opened (nearest the ground, then left to right). The build follows on the next pick.
+ */
+function roomFor(s: GameState, name: string): { cmd: Command; gold: number } | null | undefined {
+  if (firstSlotFor(s, name)) return undefined;
+  const slots = s.base.hold.slots, open = Object.keys(slots).filter(k => slots[k] === '');
+  if (name !== 'Mine' && placeWhy(name, { col: 0, floor: 1 })) {
+    const ground = Object.keys(slots).filter(k => parseCell(k).floor === 0 && slots[k]).reverse();
+    for (const from of ground) {
+      const to = open.find(k => !placeWhy(slots[from]!, parseCell(k)));
+      if (to) return { cmd: { t: 'move', from, to }, gold: 0 };
+    }
+  }
+  const cells = frontier(s).filter(c => !placeWhy(name, c) || name !== 'Mine').sort((a, b) => openPrice(a) - openPrice(b));
+  const c = cells[0];
+  return c ? { cmd: { t: 'openSlot', col: c.col, floor: c.floor }, gold: openPrice(c) } : null;
 }
 
 /** The act for a candidate on its screen. */
@@ -2902,6 +2933,8 @@ function buyAct(s: GameState): Act | null {
   if (fb?.short.includes('Prestige')) reserved.add('Prestige');
   const mat = materialNext(s); // D-1140: an unsourced material's source keeps its Prestige and gold from every other buy (its materials: keepsGoods)
   for (const c of cs) {
+    // D-1200: a wanted Dormitory room (a slot of 4 beds) short only of goods: a player tops them up at the stall (roomAct: its slot first, the reserve kept)
+    if (c.kind === 'node' && c.building === 'Dormitory' && c.node === 'room' && c.score > 0 && c.short.length && c.short.every(x => x === 'goods')) { const a = roomAct(s); if (a) return a; continue; }
     if (c.short.length) continue;
     if ((c.gold > 0 && !keepsGold(s, c, c.gold)) || !keepsGoods(s, c)) continue;
     if (mat && c !== mat && !materialSource(s, c) && ((c.prestige > 0 && c.prestige > prestigeFree(s) - mat.prestige) || (c.gold > 0 && s.gold - c.gold < mat.gold))) continue;
@@ -2911,6 +2944,13 @@ function buyAct(s: GameState): Act | null {
     // saving for the goal holds back other buys of what it lacks, except buys that make its goods (or earn its Prestige)
     if (c !== top && !c.serves && ((reserved.has('gold') && c.gold > 0) || (reserved.has('Prestige') && c.prestige > 0 && category(c.building) !== 'Prestige'))) continue;
     if (c.seed) { const a = stallBuy(s, c.seed.good, c.seed.qty); if (a) return a; continue; } // D-1103 point 617: the seed at the stall first, then the yield
+    const room = c.kind === 'research' || c.kind === 'build' || (c.kind === 'node' && c.node === 'room') ? roomFor(s, c.building) : undefined;
+    if (room) { // D-1200: its slot first (a move is outside the choices, an opening is listed)
+      const a = room.cmd.t === 'move' ? { at: { screen: 'base' as const }, cmd: room.cmd } : listed(s, { screen: 'base' }, room.cmd);
+      if (a) return a;
+      continue;
+    }
+    if (room === null) continue;
     const act = candidateAct(s, c);
     if (find(peek(s, act.at), act.cmd)) return act;
   }
