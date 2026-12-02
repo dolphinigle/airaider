@@ -9,7 +9,7 @@ import { SYSTEM, obj, str } from './common';
 /** a merc as one plain line: name, persona and traits, how they stand to the other, their own sample lines; empty parts left out */
 function who(m: MomentReq['pair'][number]): string {
   const about = [m.persona, m.traits.join(', ')].filter(Boolean).join('; '), says = m.examples.map(x => `"${x}"`).join(' ');
-  return `${m.name}${about ? `: ${about}` : ''}.${m.tie ? ` To the other: ${m.tie}.` : ''}${says ? ` Says things like: ${says}` : ''}`;
+  return `${m.name}${about ? `: ${about}` : ''}.${m.leader ? ` ${m.name.split(' ')[0]} leads the company; the others call ${m.name.split(' ')[0]} ${m.leader}.` : ''}${m.tie ? ` To the other: ${m.tie}.` : ''}${says ? ` Says things like: ${says}` : ''}`;
 }
 
 export function momentPrompt(r: MomentReq): AiPrompt {

@@ -4,7 +4,7 @@ import type { BarkOn, EncounterDialogue, GameEvent, GameState, Merc, NodeFacts, 
 import { findMerc, hash, hashPick, voiceExamples } from '../util';
 import { BATTLE_ITEM, type SkillName } from '../data';
 import { answers } from './items';
-import { bestSkill } from '../roster';
+import { avatarTitle, bestSkill, isAvatar } from '../roster';
 import { injuryWords } from './foresee';
 import { checkChance, checker } from './run';
 
@@ -408,9 +408,10 @@ export function greetingOf(s: Pick<GameState, 'seed'>, m: Merc): string {
 }
 /** D-0598: the card's line to the leader: the first speech example (the recruit call's), else a stock line by its most telling
  *  trait, hashed from the seed and unit. '' for a captive (D-0613). An older merc shows its old first remark. */
-export function mercCardLine(s: Pick<GameState, 'seed'>, m: Merc): string {
-  if (held(m)) return '';
-  return voiceExamples(m)[0] ?? hashPick(`${s.seed}:${m.id}:card`, CARD[tellingOf(m)]);
+export function mercCardLine(s: Pick<GameState, 'seed' | 'roster'>, m: Merc): string {
+  if (held(m) || isAvatar(m)) return ''; // D-1103 point 914: the avatar's own card has no line (it would talk to itself)
+  const t = avatarTitle(s); // D-1103 point 914: the stock lines' "boss" is the avatar's title
+  return voiceExamples(m)[0] ?? hashPick(`${s.seed}:${m.id}:card`, CARD[tellingOf(m)]).replace(/\bboss\b/g, t || 'boss').replace(/\bBoss\b/g, t || 'Boss');
 }
 
 /** D-0625, D-0626: the stock lines a merc says when given a job, sent on a quest or given a relic, by its voice (the greeting's grouping

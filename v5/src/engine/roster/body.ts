@@ -72,9 +72,14 @@ function setSize(m: Merc): void {
 export const NAME_MAX = 24;
 export const LORE_MAX = 300;
 /** D-1216: a player edit, stored as typed (no AI call; the persona and the bio are never rewritten). */
-export function applyEdit(m: Merc, field: 'name' | 'height' | 'archetype' | 'lore', value: string, ev: GameEvent[]): void {
+export function applyEdit(m: Merc, field: 'name' | 'height' | 'archetype' | 'lore' | 'title', value: string, ev: GameEvent[]): void {
   const v = value.trim();
   switch (field) {
+    case 'title': // D-1103 point 914: the avatar's alone
+      if (!m.traits.some(t => t.kind === 'avatar')) return err(ev, 'Only your avatar has a title.');
+      if (!v || v.length > NAME_MAX) return err(ev, `A title is 1 to ${NAME_MAX} letters.`);
+      m.title = v;
+      return info(ev, `${m.name} is now called ${v}.`);
     case 'name':
       if (!v || v.length > NAME_MAX) return err(ev, `A name is 1 to ${NAME_MAX} letters.`);
       m.name = v;

@@ -12,7 +12,7 @@ import { Chip, Gauge, IconBtn, tip } from '../kit';
 import { SkillIcon } from '../SkillIcon';
 import { bindRedraw, startRedraw, useArtReady, useRedraw } from '../redraw';
 
-type Field = 'name' | 'height' | 'archetype' | 'lore';
+type Field = 'name' | 'height' | 'archetype' | 'lore' | 'title';
 const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.name ?? '';
 const cap = (x: string): string => x.charAt(0).toUpperCase() + x.slice(1);
 /** The archetypes a unit may take (its gender's or any), as the unit names them (the gendered word where there is one). */
@@ -26,6 +26,7 @@ function current(m: Merc, field: Field): string {
   if (field === 'name') return m.name;
   if (field === 'height') return m.heightCm != null ? String(m.heightCm) : '';
   if (field === 'lore') return m.lore ?? '';
+  if (field === 'title') return m.title ?? '';
   return (m.archetypes ?? []).map(a => archetypeName(a) ?? '').filter(Boolean).join(', ');
 }
 
@@ -85,6 +86,8 @@ export function SizeChips({ m, send }: { m: Merc; send?: Send }) {
 export function WhoLines({ m, send }: { m: Merc; send: Send }) {
   const arch = (m.archetypes ?? []).map(cap).join(', ');
   return <>
+    {m.traits.some(t => t.kind === 'avatar') && <p className="mc-line" data-testid="merc-title"><span aria-hidden="true">👑</span> <Edit m={m} field="title" send={send} what="title">
+      <span {...tip(['Title', 'your avatar: what the company calls you'])}>Title: {m.title || 'none'}</span></Edit></p>}
     <p className="mc-line" data-testid="merc-archetype"><span aria-hidden="true">🎭</span> <Edit m={m} field="archetype" send={send} what="archetype">
       <span {...tip(['Archetype', 'steers how the next redraw dresses and poses them'])}>Archetype: {arch || 'none'}</span></Edit></p>
     <p className="mc-line" data-testid="merc-lore"><span aria-hidden="true">📜</span> <Edit m={m} field="lore" send={send} what="lore">

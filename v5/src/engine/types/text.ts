@@ -40,7 +40,7 @@ export interface RunReq extends ReqBase {
   // point 154) and its kind (D-1114); room: D-1114, the room of the LOCATION the node plays in; odds: D-1156, the check's pass chance for
   // the merc who faces it as a word band (dialogue's ODDS_WORDS)
   nodes: ({ kind: 'fight'; boss: boolean; foes?: string[]; room?: string } | { kind: 'check'; skill: string; place?: string; prize?: string; endsQuest?: boolean; hazard?: string; room?: string; odds?: string })[];
-  party: { id: string; name: string; persona: string; speech: string; speechExamples?: string[]; speechExample?: string; traits: string[]; ties?: string[]; epithet?: string }[]; // D-1186: `epithet` only on the departure call of a boss beaten // ties: D-1123's blurb for each squadmate with family or a status
+  party: { id: string; name: string; persona: string; speech: string; speechExamples?: string[]; speechExample?: string; traits: string[]; ties?: string[]; epithet?: string; leader?: string }[]; // D-1103 point 914: `leader`, the avatar's title, on the avatar alone; D-1186: `epithet` only on the departure call of a boss beaten // ties: D-1123's blurb for each squadmate with family or a status
   speaking: number[];  // node indices that speak (engine-selected, no gameplay rng): `before` lines; with `after`, the after-lines' nodes
   // D-0599: the after lines, from the run as foreseen: what happened at each speaking node in words (in `speaking` order; D-1191: the
   // words alone, the prompt names the node from `nodes`), the end in words, and the mercs alive at the end (each gets an end line).
@@ -59,6 +59,7 @@ export interface RecruitReq extends ReqBase {
   work: { deal: string[]; n: number };           // non-battle skills: pick n
   battle: { deal: string[]; n: number };         // battle skills: pick n (0: none)
   quarters?: { n: number; pools: Record<string, string[]> }; // D-1145 (D-1103 points 538-540, 594-595, 613): its own Quarters goods, pick n a tier from each tier's pool (keys "2"-"4"); absent for a captive
+  leader?: string;                               // D-1103 point 914: the avatar's title, what the company calls the leader the recruit talks to
   name: string; atom: string;                    // D-1186: the person's dealt name, given whole (the AI never writes or completes it); a dealt word for the backstory
   quirk?: string;                                // D-0548: a rare dealt speech quirk (QUIRKS), stored after the tone words in speech
   archetypes: { name: string; what: string; trait: string; talk: string }[]; // D-0619: the six dealt archetypes (roster/archetypes.ts), each with its meaning, the trait that dealt it and how it talks (E-0215 round 5)
@@ -110,7 +111,7 @@ export interface PaperRef { id: string; week: number; title: string }
 export interface MomentReq extends ReqBase {
   kind: 'moment';
   good: boolean; place: string;
-  pair: { name: string; persona: string; traits: string[]; examples: string[]; tie: string }[];
+  pair: { name: string; persona: string; traits: string[]; examples: string[]; tie: string; leader?: string }[]; // D-1103 point 914: `leader`, the avatar's title
 }
 
 export type AiRequest = QuestReq | RunReq | RecruitReq | AbilitiesReq | RelicReq | ThemeReq | ReportReq | MomentReq;

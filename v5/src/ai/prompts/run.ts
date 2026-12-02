@@ -41,7 +41,7 @@ const CHECK_EX: [desc: string, then: string, before: string, after: string][] = 
 function mercLine(m: RunReq['party'][number]): string {
   const [tone = '', quirk = ''] = m.speech.split(';').map(x => x.trim()), who = [m.persona, m.traits.join(', ')].filter(Boolean).join('; ');
   const says = (m.speechExamples ?? []).map(x => `"${x}"`).join(' ');
-  return `${m.id} ${m.name}${who ? `: ${who}` : ''}.${m.epithet ? ` The company calls them ${m.name.split(' ')[0]} ${m.epithet}; another merc may call them that in one bubble, once in the whole reply.` : ''}${m.ties?.length ? ` Background: ${m.ties.join('; ')}.` : ''}${tone ? ` Talks: ${tone}.` : ''}${quirk ? ` Habit, used in just one of their lines: ${quirk}.` : ''}${says ? ` Says things like: ${says}` : ''}`;
+  return `${m.id} ${m.name}${who ? `: ${who}` : ''}.${m.leader ? ` ${m.name.split(' ')[0]} leads the company; others may call ${m.name.split(' ')[0]} ${m.leader} at times.` : ''}${m.epithet ? ` The company calls them ${m.name.split(' ')[0]} ${m.epithet}; another merc may call them that in one bubble, once in the whole reply.` : ''}${m.ties?.length ? ` Background: ${m.ties.join('; ')}.` : ''}${tone ? ` Talks: ${tone}.` : ''}${quirk ? ` Habit, used in just one of their lines: ${quirk}.` : ''}${says ? ` Says things like: ${says}` : ''}`;
 }
 
 /** D-1114 (D-1103 point 221): a step in words: the room first, then the fight or the curio and what rides on its check; D-1156 (point 640): its odds for whoever tries it */

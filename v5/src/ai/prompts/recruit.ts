@@ -66,6 +66,7 @@ export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
     // D-0785: the voice set they speak with (E-0293: one recorded set per archetype and gender)
     'voice: the one of the archetypes you took that leads how they talk.',
     'speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".',
+    ...(r.leader && !r.captive ? [`The player leads the company. Everyone calls the leader ${r.leader}; this character may too, in some lines.`] : []), // D-1103 point 914
     r.captive
       ? `speechExamples: two plain everyday remarks in their tone, three to eight words each, no numbers, as "Fine. I'll go." or "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`
       : `speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark like the Remark below.${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`,

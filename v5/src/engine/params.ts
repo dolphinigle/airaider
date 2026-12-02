@@ -28,6 +28,7 @@ export const P = {
     // the other starters are plain recruits (no leans). D-0561 item 3: the lean's class is Melee, Ranged or Magic, never Spirit (D-0556 item 12)
     founderLean: { star: 4, strength: 'guaranteed' as const },
     founderClasses: ['Melee', 'Ranged', 'Magic'] as readonly string[],
+    avatarTitle: 'Captain', // D-1103 point 914: the default scenario's title for the avatar (the player may rewrite it on the card)
     // D-1103 points 904, 907, 911: the founder carries the AVATAR trait (roster isAvatar): +2 Morale (P.morale.traitMorale.Avatar), no wage,
     // never dismissed, never leaves over Food or Drink. Stand-in until the creation screen (Roll or Build) replaces the founder's lean
     starterSkills: ['Lore', 'Cooking', 'Leadership'], // loop.md Open details (Claude, D-0309): the starters cover the opening Jobs (Mess Hall Server, Inn Recruiter); D-0363/BT-001: Lore too, the Library's Scribe is the opening's one Prestige source once no building gives it for standing (a roster with no Scribe could earn none)

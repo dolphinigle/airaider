@@ -158,7 +158,7 @@ describe('D-0358 sparse dialogue', () => {
       expect(mercCardLine(a, m)).toBe(mercCardLine(b, twin));
     }
     expect(a.rng).toEqual(rng);
-    const m = clone(a.roster.mercs[0]!);
+    const m = clone(a.roster.mercs[1]!); // D-1103 point 914: not the avatar (its own card has no line)
     m.traits = [...m.traits.filter(t => t.kind !== 'personality'), { kind: 'personality', name: 'Lustful' }];
     delete m.speechExamples; delete m.speechExample;
     expect(['Hey cutie, checking up on me?', "Back again? I don't mind."]).toContain(mercCardLine(a, m));

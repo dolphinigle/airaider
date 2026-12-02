@@ -12,7 +12,7 @@ import { unitRef } from './screens/common';
 
 export type Out = (line: string) => void;
 type Field = Extract<Command, { t: 'edit' }>['field'];
-const FIELDS: readonly Field[] = ['name', 'height', 'archetype', 'lore'];
+const FIELDS: readonly Field[] = ['name', 'height', 'archetype', 'lore', 'title'];
 
 /** A unit named on the command line: its roster number (`m1`, or `1`), a thrall's (`th1`), a captive's id, or its name. */
 export function unitArg(s: GameState, key: string): Merc | undefined {
@@ -33,11 +33,11 @@ function onCard(s: GameState, m: Merc): GameState {
 }
 const show = (s: GameState, out: Out): void => out(renderScreen(s, textChoices(s)));
 
-/** `edit <unit> name|height|archetype|lore <text...>`: one edit (D-1216), then the unit's card (or the engine's reason it was refused). */
+/** `edit <unit> name|height|archetype|lore|title <text...>`: one edit (D-1216), then the unit's card (or the engine's reason it was refused). */
 export function editCmd(s: GameState, args: string[], out: Out): GameState {
   const [who = '', field = '', ...words] = args, m = unitArg(s, who);
   if (!m) { out(NOT_FOUND(who)); return s; }
-  if (!(FIELDS as readonly string[]).includes(field)) { out('! edit <unit> name|height|archetype|lore <text...> (an archetype takes one or two, comma-separated; an empty lore clears it)'); return s; }
+  if (!(FIELDS as readonly string[]).includes(field)) { out('! edit <unit> name|height|archetype|lore|title <text...> (an archetype takes one or two, comma-separated; an empty lore clears it)'); return s; }
   const r = step(s, { t: 'edit', merc: m.id, field: field as Field, value: words.join(' ') });
   for (const e of r.events) out(eventLine(e));
   s = onCard(r.state, m);

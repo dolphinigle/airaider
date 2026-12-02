@@ -170,6 +170,8 @@ export function maxHp(m: Merc): number {
 
 /** D-1103 points 904, 907, 911: the player's own merc (the AVATAR trait, the founder): no wage, +2 Morale (P.morale.traitMorale), never dismissed, never leaves over Food or Drink. */
 export const isAvatar = (m: Pick<Merc, 'traits'>): boolean => m.traits.some(t => t.kind === 'avatar');
+/** D-1103 point 914: the avatar's title ("Captain"), '' with no avatar on the roster; what the company calls its leader. */
+export const avatarTitle = (s: Pick<GameState, 'roster'>): string => s.roster.mercs.find(isAvatar)?.title ?? '';
 
 /** Weekly wage = round(2 × W(level)) (balance.md; D-0291: rises with level), Temperate −20% / Greedy +20% (D-0298). Thralls draw none (mercs.md Open details). */
 export function wage(m: Merc): number {
@@ -700,7 +702,7 @@ export function starters(s: GameState): Merc[] {
     const founder = i === 0, f = P.start.founderLean;
     const leans: Lean[] = founder ? [{ group: 'Skill', name: pick(s.rng, BATTLE_SKILLS.filter(k => P.start.founderClasses.includes(k) && minStar(k) <= f.star)), star: f.star, strength: f.strength }] : [];
     const m = newMerc(s, { leans, battle: founder ? 1 : undefined });
-    if (founder) m.traits.unshift({ kind: 'avatar', name: 'Avatar' }); // D-1103 point 911: the founder is the avatar
+    if (founder) { m.traits.unshift({ kind: 'avatar', name: 'Avatar' }); m.title = P.start.avatarTitle; } // D-1103 points 911, 914: the founder is the avatar, with its title
     m.joined = 1;
     out.push(m);
   }

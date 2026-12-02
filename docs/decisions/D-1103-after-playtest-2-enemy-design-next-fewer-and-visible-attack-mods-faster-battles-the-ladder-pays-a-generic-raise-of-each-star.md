@@ -2125,3 +2125,14 @@ Asked "why not create a branch for every work then merge to main?", Claude recom
     - Q1: does the avatar speak (yes, in its own voice) or stay silent?
     - Q2: is the title typed by the player, or earned through the Prestige rungs?
     - Q3: text only, a squadmates' Morale moodlet for questing with the avatar, or (rejected) approval of each choice by trait?
+
+914. **The avatar's treatment: KISS, the avatar and its title, nothing more.** On point 912's proposal, the designer, verbatim: "ok for avatar i think just KISS, ie just say its the avatar and has a title (eg captain), depending on scenario / what user writes. thats it." So point 912's quest-first-line, deeds, report and leaver rules, and its three questions, are dropped. What was built, with Claude's details (the engine):
+    - **The title:** `Merc.title`, set on the founder from `P.start.avatarTitle` ("Captain", the default scenario's).
+    - **Editing it:** the avatar's card has a 👑 Title line with a pencil (the `edit` command's new `title` field). The text UI takes `edit <unit> title <text>`. Any other unit refuses it.
+    - **The AI calls:** each says it once.
+      - Run: the avatar's own line adds "Gymir leads the company; others may call Gymir Captain at times."
+      - Moment: "Petur leads the company; the others call Petur Captain."
+      - Report: a speaker who is the avatar is named "Gymir Nykvist, the company's leader, called Captain (blunt)".
+      - Recruit: "The player leads the company. Everyone calls the leader Captain; this character may too, in some lines."
+      The first names and the wording follow the zero-context reader check: "They lead..." read as either speaker, and with no "now and then" the title went into every bubble.
+    - **The card's stock greeting** (D-0598, the unit to the leader) says the title in place of "boss". The avatar's own card has no greeting.

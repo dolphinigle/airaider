@@ -27,7 +27,7 @@ import type {
   AbilityMod, AiRequest, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
-import { attackOf, bestSkill, leanedSubtype, handStars, improvisedAttack, rollCombat, styleOf, unitArchetypes } from '../roster';
+import { avatarTitle, isAvatar, attackOf, bestSkill, leanedSubtype, handStars, improvisedAttack, rollCombat, styleOf, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { blurb, tiesAmong } from '../relations';
 import { bossWord, questPlace, ticketPrefix } from './index';
@@ -157,7 +157,7 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
     party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => {
       const speech = quirkSpeech(m.speech ?? '', `${s.seed}:${q.id}:${m.id}:quirk`);
       const ties = tiesAmong(s, m.id, run.squad); // D-1123 (point 442): one phrase for each squadmate with family or a status
-      return { id: m.id, name: m.name, persona: m.persona ?? '', speech: quirk ? speech : speech.split(';')[0]!.trim(), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name), ...(ties.length ? { ties } : {}) };
+      return { id: m.id, name: m.name, persona: m.persona ?? '', speech: quirk ? speech : speech.split(';')[0]!.trim(), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name), ...(isAvatar(m) && m.title ? { leader: m.title } : {}), ...(ties.length ? { ties } : {}) };
     }),
     speaking: Object.keys(run.dialogue ?? {}).map(Number),
     fallback: Object.fromEntries(Object.entries(run.dialogue ?? {}).map(([i, x]) => [`n${Number(i) + 1}`, x])),
@@ -185,7 +185,7 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
   const pool = fixed ? [...new Set([...fights, ...known, ...d.picked.battle, ...d.picked.work])] : [...fights, ...known];
   const does = pool.filter(k => m.skills[k as SkillName]).sort((a, b) => (m.skills[b as SkillName]?.star ?? 0) - (m.skills[a as SkillName]?.star ?? 0))[0];
   put(s, {
-    id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, thrall: m.thrall, fixed, ...(m.captive ? { captive: true as const } : {}),
+    id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, thrall: m.thrall, fixed, ...(avatarTitle(s) && !isAvatar(m) ? { leader: avatarTitle(s) } : {}), ...(m.captive ? { captive: true as const } : {}),
     race: raceForAi(traitOf(m, 'race')), gender: traitOf(m, 'gender'), background: traitOf(m, 'background'),
     traits: m.traits.filter(t => ['body', 'build', 'mark', 'personality'].includes(t.kind)).map(t => t.name), // D-0624: mood traits stay off (mechanics; they drew doom lines); D-1212: the Body type rides along
     found: m.ticket ? foundWords(m.ticket) : '',
@@ -302,7 +302,7 @@ export function reportRequest(s: GameState): void {
   };
   const notes = r.notes ?? [], speakers: Req<'report'>['speakers'] = notes.map(n => {
     const m = findMerc(s, n.unit), ties = tiesAmong(s, n.unit, notes.filter(x => x !== n && names(n, x)).map(x => x.unit)).join('; ');
-    return { unit: n.unit, who: `${m?.name ?? n.unit} (${tone(m) || 'plain'})`, about: n.why, ...(ties ? { ties } : {}) };
+    return { unit: n.unit, who: `${m?.name ?? n.unit}${m && isAvatar(m) && m.title ? `, the company's leader, called ${m.title}` : ''} (${tone(m) || 'plain'})`, about: n.why, ...(ties ? { ties } : {}) }; // D-1103 point 914: the avatar's title in `who`
   });
   // D-1187 (D-1103 points 764, 765): the next paper's headline comments ride on this call (no call of their own): each headline's speaker
   // (post.ts picked it) with the news in words; the request then lives through the paper's week, so a late reply still lands
@@ -347,7 +347,7 @@ export const momentPlace = (i: Pick<Interaction, 'where' | 'at'>): string =>
 export function momentRequest(s: GameState, i: Interaction, fallback: string): void {
   const a = findMerc(s, i.a), b = findMerc(s, i.b);
   if (!a || !b) return;
-  const who = (x: Merc, y: Merc): MomentReq['pair'][number] => ({ name: x.name, persona: x.persona ?? '', traits: x.traits.filter(t => t.kind === 'personality').map(t => t.name), examples: voiceExamples(x), tie: blurb(s, x.id, y.id) });
+  const who = (x: Merc, y: Merc): MomentReq['pair'][number] => ({ name: x.name, persona: x.persona ?? '', traits: x.traits.filter(t => t.kind === 'personality').map(t => t.name), examples: voiceExamples(x), tie: blurb(s, x.id, y.id), ...(isAvatar(x) && x.title ? { leader: x.title } : {}) }); // D-1103 point 914
   put(s, { id: `moment:${s.week}`, kind: 'moment', ref: String(s.week), week: s.week + 1, good: i.good, place: momentPlace(i), pair: [who(a, b), who(b, a)], fallback: { line: fallback } });
 }
 
