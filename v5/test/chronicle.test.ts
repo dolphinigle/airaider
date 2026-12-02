@@ -3,7 +3,6 @@ import { forPick } from './board';
 import { describe, expect, it } from 'vitest';
 import { P, choices, chronicleView, memoriesOf, memoryRows, memoryText, newGame, remember, sharedMemories, step } from '../src/engine';
 import { chronicleStep } from '../src/engine/chronicle';
-import { locationAt } from '../src/engine/data/locations';
 import { sellThing } from '../src/engine/roster';
 import type { Choice, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
@@ -30,6 +29,7 @@ function threeWeeks(atReward = false, planned?: Quest[]): GameState {
   return s;
 }
 const texts = (s: GameState): string[] => (s.chronicle ?? []).map(e => `${e.week} ${e.kind} ${e.rarity}: ${memoryText(s, e)}`);
+const placeText = (q: Quest): string => q.place.location.replace(/^The /, 'the ');
 /** Run the post-step writer on a hand-made change: `change` edits a copy of `s` and returns the step's events. */
 function after(s: GameState, change: (t: GameState) => GameEvent[]): GameState {
   const t = clone(s), ev = change(t);
@@ -41,7 +41,7 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
   it('a seeded game: the founders join, each quest is one entry, the first win is a Mythic first naming the whole company', () => {
     const planned: Quest[] = [];
     const s = threeWeeks(false, planned);
-    const weekTwo = planned[1]!;
+    const [weekOne, weekTwo, weekThree] = planned as [Quest, Quest, Quest];
     expect(texts(s)).toEqual([
       '1 joined 7: Garlak Flintshank joined the company: a 4½★ founder.',
       '1 joined 3: Awaz Matini joined the company: a 2½★ founder.', // D-1179: the RNG stream moved (no room wants): the second founder
@@ -50,36 +50,39 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
       // D-1136: the seed's board moved with the goods rework (the first quest's place)
       '1 moment 0: Garlak said something that stung Awaz around the fort.',
       // D-1219: the enemy deal's weights (the 36 types) moved the seed's quests: week 3 a win at the blank (was lost at the taken temple)
-      '1 quest_won 0: Garlak Flintshank won the quest "Hunt in the farmstead" at the farmstead, on easy.',
-      "1 first 10: The company's first quest won: Garlak Flintshank at the farmstead.",
+      `1 quest_won 0: Garlak Flintshank won the quest "${weekOne.title}" at ${placeText(weekOne)}, on easy.`,
+      `1 first 10: The company's first quest won: Garlak Flintshank at ${placeText(weekOne)}.`,
       '2 event 2: An Old Comrade: An old comrade from Orc Horde sends Bruzzog Coalripper word from home.',
       '2 moment 0: Garlak said something that stung Awaz around the fort.',
-      `2 quest_won 0: Garlak Flintshank won the quest "${weekTwo.title}" at ${weekTwo.place.location.replace(/^The /, 'the ')}, on easy.`,
+      `2 quest_won 0: Garlak Flintshank won the quest "${weekTwo.title}" at ${placeText(weekTwo)}, on easy.`,
       // D-1153 (D-1103 point 635): no random event before week 10, so week 3's scripted good event (Dry Logs) is gone
       '3 event 2: An Old Comrade: An old comrade from Orc Horde sends Garlak Flintshank word from home.',
       "3 moment 0: Awaz and Bruzzog got in each other's way around the fort.",
-      '3 quest_won 0: Garlak Flintshank won the quest "Secure the blank" at the blank, on easy.',
+      `3 quest_won 0: Garlak Flintshank won the quest "${weekThree.title}" at ${placeText(weekThree)}, on easy.`,
     ]);
     const first = s.chronicle![5]!;
-    expect(first).toEqual({ week: 1, kind: 'first', people: [{ id: 'm1', role: 'who' }], all: ['m1', 'm2', 'm3'], place: 'settlement/beasts', about: { ref: 'won', difficulty: 'easy' }, rarity: P.memories.firstTier.won });
+    expect(first).toEqual({ week: 1, kind: 'first', people: [{ id: 'm1', role: 'who' }], all: ['m1', 'm2', 'm3'], place: weekOne.place.dir, about: { ref: 'won', difficulty: 'easy' }, rarity: P.memories.firstTier.won });
     // no text is stored: the entry holds facts and the template writes the sentence
-    expect(s.chronicle![4]).toEqual({ week: 1, kind: 'quest_won', people: [{ id: 'm1', role: 'who' }], place: 'settlement/beasts', about: { ref: 'q4', name: 'Hunt in the farmstead', difficulty: 'easy', foe: 'Plants' }, rarity: 0 }); // D-1186: the enemy type, for the epithet table
+    expect(s.chronicle![4]).toEqual({ week: 1, kind: 'quest_won', people: [{ id: 'm1', role: 'who' }], place: weekOne.place.dir, about: { ref: weekOne.id, name: weekOne.title, difficulty: 'easy', foe: weekOne.foeType }, rarity: 0 }); // D-1186: the enemy type, for the epithet table
   });
 
   it("a merc's memories fold its Common entries by season; the chronicle shows Rare and up by season", () => {
-    const s = threeWeeks();
+    const planned: Quest[] = [];
+    const s = threeWeeks(false, planned);
+    const weekThree = planned[2]!;
+    const firstWin = `The company's first quest won: Garlak Flintshank at ${placeText(planned[0]!)}.`;
     expect(memoryRows(s, 'm1').map(r => `${r.when} | ${r.text} | ${r.word} | ${r.n}`)).toEqual([
       'Y1 Spr | Garlak Flintshank joined the company: a 4½★ founder. | Epic+ | 1',
       'Y1 Spr | Garlak said something that stung Awaz around the fort. | Common | 1', // D-1127: the moments of the week (a moment never folds)
       'Y1 Spr | Won 2 quests. | Common | 2',
-      "Y1 Spr | The company's first quest won: Garlak Flintshank at the farmstead. | Mythic | 1",
+      `Y1 Spr | ${firstWin} | Mythic | 1`,
       'Y1 Spr | Garlak said something that stung Awaz around the fort. | Common | 1',
       // D-1153 (point 635): week 3's Dry Logs gone (no random event before week 10)
       'Y1 Sum | An Old Comrade: An old comrade from Orc Horde sends Garlak Flintshank word from home. | Uncommon | 1', // D-1127: a solo moment
-      'Y1 Sum | Garlak Flintshank won the quest "Secure the blank" at the blank, on easy. | Common | 1', // D-1219: week 3 won (was hurt and lost)
+      `Y1 Sum | Garlak Flintshank won the quest "${weekThree.title}" at ${placeText(weekThree)}, on easy. | Common | 1`, // D-1219: week 3 won (was hurt and lost)
     ]);
     // Awaz Matini never went: only its joining and, as one of the whole company, the first win and (D-1126) the week's event; D-1127: its moments of the week
-    expect(memoryRows(s, 'm2').map(r => r.text)).toEqual(['Awaz Matini joined the company: a 2½★ founder.', 'Garlak said something that stung Awaz around the fort.', "The company's first quest won: Garlak Flintshank at the farmstead.",
+    expect(memoryRows(s, 'm2').map(r => r.text)).toEqual(['Awaz Matini joined the company: a 2½★ founder.', 'Garlak said something that stung Awaz around the fort.', firstWin,
       'Garlak said something that stung Awaz around the fort.', "Awaz and Bruzzog got in each other's way around the fort."]);
     const v = chronicleView(s);
     expect(v.seasons.map(x => [x.when, x.rows.map(r => r.word)])).toEqual([['Y1 Spr', ['Epic+', 'Mythic']]]);
@@ -155,12 +158,13 @@ describe('D-1121 people who are gone keep a card', () => {
 describe('D-1121 the writers read what changed and the events', () => {
   it('a wound on a quest (with its place), a wound healed and a skill star risen; thralls keep memories too', () => {
     const s = threeWeeks(true), run = s.quest.run!;
+    const place = placeText(run.quest);
     s.phase = 'run';
     const t = after(s, x => {
       x.roster.mercs[0]!.injuries.push({ kind: 'arm', star: 2, name: 'Broken Arm', attr: 'STR', week: x.week });
       return [];
     });
-    expect(texts(t).at(-1)).toBe(`3 injured 2: Garlak Flintshank was hurt: Broken Arm (2★) at the blank.`);
+    expect(texts(t).at(-1)).toBe(`3 injured 2: Garlak Flintshank was hurt: Broken Arm (2★) at ${place}.`);
     expect(t.chronicle!.at(-1)!.place).toBe(run.quest.place.dir);
     t.phase = 'plan';
     const k = Object.keys(t.roster.mercs[1]!.skills)[0]!;
@@ -175,29 +179,30 @@ describe('D-1121 the writers read what changed and the events', () => {
 
   it('a hard win: the quest (Rare), its boss one tier up (it reaches the chronicle) and the first hard win (Mythic+)', () => {
     const s = threeWeeks(true), run = s.quest.run!;
+    const title = run.quest.title, place = placeText(run.quest);
     run.quest.difficulty = 'hard';
     run.quest.bossName = 'the Lich Queen';
     const t = after(s, () => [{ t: 'questEnd', result: 'win', gold: 0, text: '' }]);
     expect(texts(t).slice(-3)).toEqual([
-      '3 quest_won 4: Garlak Flintshank won the quest "Secure the blank" at the blank, on hard.',
-      '3 boss_beaten 5: Garlak Flintshank beat the Lich Queen at the blank, on hard.',
-      "3 first 11: The company's first hard quest won: Garlak Flintshank at the blank.",
+      `3 quest_won 4: Garlak Flintshank won the quest "${title}" at ${place}, on hard.`,
+      `3 boss_beaten 5: Garlak Flintshank beat the Lich Queen at ${place}, on hard.`,
+      `3 first 11: The company's first hard quest won: Garlak Flintshank at ${place}.`,
     ]);
     // an easy boss stays out (one entry an easy quest); a second hard win is no first
     const u = after(t, () => [{ t: 'questEnd', result: 'win', gold: 0, text: '' }]);
     expect(u.chronicle!.length - t.chronicle!.length).toBe(2);
     run.quest.difficulty = 'easy';
     const e = after(s, () => [{ t: 'questEnd', result: 'retreat', gold: 0, text: '' }]);
-    expect(texts(e).at(-1)).toBe('3 quest_lost 0: Garlak Flintshank lost the quest "Secure the blank" at the blank, on easy.');
+    expect(texts(e).at(-1)).toBe(`3 quest_lost 0: Garlak Flintshank lost the quest "${title}" at ${place}, on easy.`);
   });
 
   it("a captive kept from a quest names that quest's squad and place; a hire names where the recruit came from", () => {
-    const s = threeWeeks(true), q = s.chronicle!.find(e => e.week === 2 && e.kind === 'quest_won')!;
+    const planned: Quest[] = [];
+    const s = threeWeeks(true, planned), q = planned[1]!;
     const cap = { ...clone(s.roster.mercs[2]!), id: 'm90', name: 'Bera Vos', captive: true, origin: { from: 'quest' as const, week: 2 } };
     const t = after(s, x => { x.roster.pens.push(cap); return [{ t: 'keep', unit: 'm90', text: '' }]; });
-    const place = locationAt(q.place!)!.name.replace(/^The /, 'the ');
-    expect(texts(t).at(-1)).toBe(`3 captured 3: Garlak Flintshank captured Bera Vos at ${place}.`);
-    expect(t.chronicle!.at(-1)!.place).toBe(q.place);
+    expect(texts(t).at(-1)).toBe(`3 captured 3: Garlak Flintshank captured Bera Vos at ${placeText(q)}.`);
+    expect(t.chronicle!.at(-1)!.place).toBe(q.place.dir);
     const rec = { ...clone(s.roster.mercs[1]!), id: 'm91', name: 'Tomas Reed', origin: { from: 'inn' as const, week: 4 } };
     const u = after(s, x => { x.roster.mercs.push(rec); return [{ t: 'hire', unit: 'm91', text: '' }]; });
     expect(texts(u).at(-1)).toBe('3 joined 3: Tomas Reed joined the company: a 2½★ recruit from the Inn.'); // D-1179: a copy of the 2½★ second founder (was 2★)
@@ -206,12 +211,13 @@ describe('D-1121 the writers read what changed and the events', () => {
 
 describe('D-1121 both screens in the text game', () => {
   it('the Chronicle opens from the board and lists the seasons and the memorial; a merc card ends with its Memories', () => {
-    let s = threeWeeks();
+    const planned: Quest[] = [];
+    let s = threeWeeks(false, planned);
     expect(textChoices(s).some(c => c.id === 'chronicle')).toBe(true);
     s = go(s, c => c.id === 'chronicle');
     const chron = renderScreen(s, textChoices(s));
     expect(chron).toContain("Chronicle: the company's story, Rare and up (2 of 12 entries"); // D-1219: week 3 won, no wound
-    expect(chron).toContain("    The company's first quest won: Garlak Flintshank at the farmstead. (Mythic)");
+    expect(chron).toContain(`    The company's first quest won: Garlak Flintshank at ${placeText(planned[0]!)}. (Mythic)`);
     expect(chron).toContain('Memorial (0):');
     s = go(s, c => c.cmd.t === 'back');
     s = go(s, c => c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === 'm1');

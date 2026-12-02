@@ -1529,6 +1529,12 @@
     "cm": 205,
     "scale": 1.025
   },
+  "gargoyles--frontline-mage--boss": {
+    "type": "Gargoyles",
+    "cm": 255,
+    "drawnCm": 255,
+    "splash": true
+  },
   "gargoyles--guardian": {
     "type": "Gargoyles",
     "cm": 220,
@@ -1564,6 +1570,12 @@
   "gargoyles--paladin": {
     "type": "Gargoyles",
     "cm": 200
+  },
+  "gargoyles--paladin--boss": {
+    "type": "Gargoyles",
+    "cm": 400,
+    "drawnCm": 289,
+    "splash": true
   },
   "gargoyles--rogue": {
     "type": "Gargoyles",
@@ -1609,6 +1621,12 @@
     "type": "Gargoyles",
     "cm": 150
   },
+  "gargoyles--support-mage--boss": {
+    "type": "Gargoyles",
+    "cm": 280,
+    "drawnCm": 280,
+    "splash": true
+  },
   "gargoyles--thrower": {
     "type": "Gargoyles",
     "cm": 180
@@ -1622,6 +1640,12 @@
   "gargoyles--witch": {
     "type": "Gargoyles",
     "cm": 185
+  },
+  "gargoyles--witch--boss": {
+    "type": "Gargoyles",
+    "cm": 230,
+    "drawnCm": 230,
+    "splash": true
   },
   "ghosts--alchemist": {
     "type": "Ghosts",
@@ -2291,6 +2315,12 @@
     "type": "Mermen",
     "cm": 200
   },
+  "mermen--frontline-mage--boss": {
+    "type": "Mermen",
+    "cm": 265,
+    "drawnCm": 234,
+    "splash": true
+  },
   "mermen--guardian": {
     "type": "Mermen",
     "cm": 140
@@ -2771,6 +2801,12 @@
     "type": "Plants",
     "cm": 198
   },
+  "plants--balanced-fighter--boss": {
+    "type": "Plants",
+    "cm": 240,
+    "drawnCm": 240,
+    "splash": true
+  },
   "plants--frontline-mage": {
     "type": "Plants",
     "cm": 200
@@ -2779,14 +2815,32 @@
     "type": "Plants",
     "cm": 190
   },
+  "plants--guardian--boss": {
+    "type": "Plants",
+    "cm": 420,
+    "drawnCm": 240,
+    "splash": true
+  },
   "plants--heavyweight": {
     "type": "Plants",
     "cm": 215,
     "scale": 1.075
   },
+  "plants--heavyweight--boss": {
+    "type": "Plants",
+    "cm": 290,
+    "drawnCm": 271,
+    "splash": true
+  },
   "plants--hexer": {
     "type": "Plants",
     "cm": 188
+  },
+  "plants--hexer--boss": {
+    "type": "Plants",
+    "cm": 225,
+    "drawnCm": 225,
+    "splash": true
   },
   "plants--paladin": {
     "type": "Plants",
@@ -2796,9 +2850,21 @@
     "type": "Plants",
     "cm": 160
   },
+  "plants--rogue--boss": {
+    "type": "Plants",
+    "cm": 205,
+    "drawnCm": 205,
+    "splash": true
+  },
   "plants--shooter": {
     "type": "Plants",
     "cm": 175
+  },
+  "plants--shooter--boss": {
+    "type": "Plants",
+    "cm": 210,
+    "drawnCm": 210,
+    "splash": true
   },
   "plants--single-target-wizard": {
     "type": "Plants",
@@ -2808,6 +2874,12 @@
     "type": "Plants",
     "cm": 170
   },
+  "plants--sniper--boss": {
+    "type": "Plants",
+    "cm": 300,
+    "drawnCm": 236,
+    "splash": true
+  },
   "plants--support-mage": {
     "type": "Plants",
     "cm": 166
@@ -2816,6 +2888,12 @@
     "type": "Plants",
     "cm": 205,
     "scale": 1.025
+  },
+  "plants--thrower--boss": {
+    "type": "Plants",
+    "cm": 360,
+    "drawnCm": 297,
+    "splash": true
   },
   "plants--witch": {
     "type": "Plants",
