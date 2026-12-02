@@ -6,7 +6,9 @@ import { memo } from 'react';
 
 /** The sky's two stops per season (spring, summer, autumn, winter; E-0426 H10 SKY). */
 const SKY: Record<number, [string, string]> = { 1: ['#8cc4ea', '#e6f4f7'], 2: ['#5aa6e8', '#d7eef8'], 3: ['#9fb6c9', '#f1dfc0'], 4: ['#a9b8c8', '#eef2f5'] };
-export const skyOf = (season: number): string => { const [a, b] = SKY[season] ?? SKY[1]!; return `linear-gradient(${a}, ${b})`; };
+/** The season's two sky stops, top and bottom (the homecoming's Entrance is drawn over them too). */
+export const skyStops = (season: number): [string, string] => SKY[season] ?? SKY[1]!;
+export const skyOf = (season: number): string => { const [a, b] = skyStops(season); return `linear-gradient(${a}, ${b})`; };
 
 const KIND: Record<number, string> = { 1: 'petal', 2: 'mote', 3: 'leaf', 4: 'flake' };
 

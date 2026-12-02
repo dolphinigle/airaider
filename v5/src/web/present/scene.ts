@@ -1,11 +1,12 @@
 // What the board's posters, the briefing stage and the homecoming put on the stage (D-1117), as data from the engine's quest card (D-1114:
 // Quest.place, the nodes' rooms and curios). Pure: no canvas, so the tests read it.
 import type { GameState, Merc, Quest } from '../../engine/types';
-import { artKey, atHome, locationOf, questLocation, type Location } from '../../engine/index';
-import { foeArchSheet, hasFoeSheet, mercSheetOf } from '../stage/assets';
+import { artKey, atHome, baseBiome, locationOf, questLocation, seasonAt, type Location } from '../../engine/index';
+import { foeArchSheet, hasFoeSheet, mercSheetOf, roomSrc } from '../stage/assets';
 import { ARCHETYPES } from '../../engine/data/foes';
 import type { ActorSpec, RoomSpec } from '../stage/stage';
-import { holdRoomSpecs } from '../hold/art';
+import { artTier, fallbackOf, holdImg, holdRoomSpecs, type EntranceData } from '../hold/art';
+import { skyStops } from '../hold/Backdrop';
 
 export interface Scene { location: Location; room: string; hour: number; weather: string; foes: ActorSpec[]; prize: string | null; rooms?: Record<string, RoomSpec> } // rooms: a raid at home's hold rooms (the stage's setPlace rooms)
 
@@ -35,8 +36,28 @@ export function questScene(q: Quest, s?: GameState): Scene {
 /** Where the prize stands: behind the line, between the squad's side and the foes, smaller than at a check. */
 export const PRIZE_AT = { x: 0.5, scale: 0.75 };
 
-/** The yard the squad walks home into (Claude's pick, D-1117): the fort's training yard at dusk, clear. */
+/** The yard the squad walks home into (Claude's pick, D-1117): the fort's training yard at dusk, clear. Since D-1103 point 889 only the
+ *  fallback for a missing Entrance (homePlace). */
 export const HOME = { location: locationOf('Stronghold', 'Soldiers')!, room: 'training-yard', hour: 18, weather: 'clear' };
+export interface HomePlace { location: Location; room: string; hour: number; weather: string; rooms?: Record<string, RoomSpec> }
+
+/**
+ * D-1103 point 889: the squad comes home to the fort's Entrance (E-0434's backdrop, its tier the War Room's art tier, tier 1 with no War
+ * Room), drawn over the season's sky and the hold's own panorama for its biome and the current season (the strip the hold view shows),
+ * the panorama's bottom 20 px under the tier's wall line (entrance.json). Still HOME's hour and weather; outdoors, footsteps on the dirt
+ * and gravel of tiers 1-2 and on stone above (Claude's). No wall line read (entrance.json missing): HOME's training yard as before; the
+ * Entrance's picture missing: the yard's picture (the stage's own-room fallback).
+ */
+export function homePlace(s: GameState, e: EntranceData): HomePlace {
+  const wr = s.base.buildings['War Room'], t = wr ? artTier(wr) : 1, wall = e.wall_line?.[`t${t}`];
+  if (typeof wall !== 'number') return HOME;
+  const season = seasonAt(s, s.week).index + 1, pano = `pano/${baseBiome(s)}-s${season}`, fb = fallbackOf(pano);
+  const spec: RoomSpec = {
+    src: holdImg(`entrance/entrance-t${t}`), fallback: roomSrc(HOME.location, HOME.room), name: 'The Entrance', cover: 'outdoor', step: t <= 2 ? 'step-dirt' : 'step-stone',
+    under: { sky: skyStops(season), src: holdImg(pano), ...(fb ? { fallback: fb } : {}), bottom: wall + (e.pano_bottom_below_wall_px ?? 20) },
+  };
+  return { ...HOME, room: 'entrance', rooms: { entrance: spec } };
+}
 
 /** A merc on the stage: its own sheet (mercSheetOf), in squad slot `slot` (front 0); null without art. */
 export function mercSpec(m: Merc, slot: number, extra: Partial<ActorSpec> = {}): ActorSpec | null {

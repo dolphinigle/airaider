@@ -12,7 +12,7 @@ import { FightBeat, type AttackSpec, type BeatHost } from './beat';
 import { FX, clamp, easeIO, elementOf, lerp, rnd, type WorkMaterial } from './fx';
 import { Particles } from './particle-system';
 import { QUALITY, type Quality, type QualitySpec } from './quality';
-import { CurioOnStage, FOOT, H, Land, UNIT_H, W, Weather, breathShows, cleanSources, coverLight, drawSky, lightAt, loadImage, loadJson, sunAt, weatherLook, type CurioArt, type RoomArt } from './room';
+import { CurioOnStage, FOOT, H, Land, UNIT_H, W, Weather, breathShows, cleanSources, coverLight, drawSky, lightAt, loadImage, loadJson, sunAt, underlay, weatherLook, type CurioArt, type RoomArt, type RoomUnder } from './room';
 import { ambOf, wxOf, stepSound, type SoundCue, type SoundHook, type SoundName } from './sound';
 
 /** E-0399's world scale: px per cm in world px (a 180 cm unit is 153 world px tall); the stage maps world px onto the room's px by Z. */
@@ -44,7 +44,7 @@ export type StageBeat =
 /** A room the stage shows that is not one of its LOCATION's (D-1103 point 887: a hold room, for a raid fought at home), by slug: its picture
  *  (relative, like the rest of the art), the picture shown when that one is missing, its name and cover, its particle read (a json of reads
  *  by key: img/hold/particles.json) and its footstep. */
-export interface RoomSpec { src: string; fallback?: string; name: string; cover: string; particles?: { url: string; key: string }; step?: SoundName }
+export interface RoomSpec { src: string; fallback?: string; name: string; cover: string; particles?: { url: string; key: string }; step?: SoundName; under?: RoomUnder } // under: what its own picture (never the fallback) stands over
 /** One fetch a particle file for the session (img/hold/particles.json holds every hold room's reads). */
 const sharedJson = new Map<string, Promise<any>>();
 const jsonOnce = (src: string): Promise<any> => { let p = sharedJson.get(src); if (!p) { p = loadJson(src); sharedJson.set(src, p); } return p; };
@@ -108,8 +108,8 @@ export class Stage implements BeatHost {
     const loc = this.loc; if (!loc) return Promise.reject(new Error('setPlace first'));
     const own = this.own?.[slug];
     if (own) { // D-1103 point 887: a room of the place's own (a hold room), its fallback picture when its own is missing
-      const key = `own:${slug}:${own.src}`, hit = this.rooms.get(key); if (hit) return hit;
-      const img = loadImage(this.base + own.src).then((im) => im ?? (own.fallback ? loadImage(this.base + own.fallback) : null));
+      const key = `own:${slug}:${own.src}:${own.under ? JSON.stringify(own.under) : ''}`, hit = this.rooms.get(key); if (hit) return hit;
+      const img = loadImage(this.base + own.src).then((im) => (!im ? (own.fallback ? loadImage(this.base + own.fallback) : null) : own.under ? underlay(im, own.under, this.base) : im));
       const parts = own.particles ? jsonOnce(this.base + own.particles.url).then((j) => ({ sources: j?.[own.particles!.key] })) : Promise.resolve(null);
       const p = Promise.all([img, parts]).then(([im, j]) => ({ slug, name: own.name, cover: own.cover, img: im, sources: cleanSources(j), em: null }));
       this.rooms.set(key, p); return p;

@@ -6,7 +6,7 @@ status: running           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Does one six-tier sheet of the fort's gate, cut out with a transparent sky, sit over the hold's panorama as the homecoming's backdrop?
 verdict:
-decisions: []
+decisions: [D-1225]
 commit:
 ---
 

@@ -16,6 +16,8 @@
 .hworld > .hroom { pointer-events: auto; }
 
 .hpano { transform: translateX(var(--par, 0px)); max-width: none; object-fit: cover; object-position: 50% 100%; } /* its own aspect, bottom on the ground */
+.hpano.hext { transform: translateX(var(--par, 0px)) scaleX(-1); } /* the strip mirrored over the gatehouse's band */
+.hgate { max-width: none; object-fit: contain; object-position: 50% 100%; } /* the decorative gatehouse (D-1103 point 891): base on the ground */
 .hearth { background: linear-gradient(#6b4a2e 0 10px, #5a3d26 10px 40%, #4a321f); overflow: hidden; }
 .hearth::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(circle at 20% 30%, rgba(0,0,0,.18) 0 6px, transparent 7px),
   radial-gradient(circle at 70% 60%, rgba(255,255,255,.05) 0 9px, transparent 10px), radial-gradient(circle at 45% 80%, rgba(0,0,0,.15) 0 5px, transparent 6px);

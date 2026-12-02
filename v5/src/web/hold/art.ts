@@ -1,7 +1,8 @@
 // The hold's pictures (plan section 2): every file sits under img/hold/ by one naming (rooms/<slug>-<above|below>-t<n>, chibi/<slug>-t<n>,
 // parts/..., pano/<biome>-s<season>, decor/decor-<n>, all WebP), with code fallbacks so the screen works before the full set lands: a
 // room or chibi icon falls back to the old square building picture, a biome's panorama to the plains', anything else is hidden.
-// anchors.json (the stairs' reads) and particles.json (the rooms' and panoramas' particle sources) load once.
+// anchors.json (the stairs' reads), particles.json (the rooms' and panoramas' particle sources) and the Entrance's two reads (E-0434:
+// entrance/entrance.json, the backdrop's wall line per tier; entrance/gatehouse.json, the gatehouse's sizes) load once.
 
 import { useEffect, useState } from 'react';
 import type { BuildingState, GameState, Quest } from '../../engine/types';
@@ -48,17 +49,24 @@ export function holdRoomSpecs(s: GameState, q: Quest): Record<string, RoomSpec> 
 const DECOR_H: Record<number, number> = { 1: 58, 3: 118, 4: 150, 5: 112, 8: 112, 9: 92, 10: 128, 12: 150 };
 export const decorH = (n: number): number => DECOR_H[n] ?? 112;
 
-export interface HoldData { anchors: Record<string, Anchor>; particles: Record<string, ParticleSource[]> }
-const EMPTY: HoldData = { anchors: {}, particles: {} };
+/** entrance/entrance.json (E-0434): the backdrop's wall line per tier ("t1": y px of its 1520 x 855) and how far under it the panorama's
+ *  bottom goes. */
+export interface EntranceData { wall_line?: Record<string, number>; pano_bottom_below_wall_px?: number }
+/** gates: entrance/gatehouse.json's sizes ("t1": [w, h]). */
+export interface HoldData { anchors: Record<string, Anchor>; particles: Record<string, ParticleSource[]>; entrance: EntranceData; gates: Record<string, [number, number]> }
+const EMPTY: HoldData = { anchors: {}, particles: {}, entrance: {}, gates: {} };
 let loading: Promise<HoldData> | null = null;
 const json = async (f: string): Promise<Record<string, never>> => { try { const r = await fetch(holdImg(f).replace(/\.webp$/, '.json')); return r.ok ? await r.json() : {}; } catch { return {}; } };
-/** anchors.json and particles.json, fetched once for the session (missing files: empty). */
+/** The hold's reads, fetched once for the session (missing files: empty). */
+export function holdData(): Promise<HoldData> {
+  return (loading ??= Promise.all([json('anchors'), json('particles'), json('entrance/entrance'), json('entrance/gatehouse')])
+    .then(([anchors, particles, entrance, gate]) => ({ anchors, particles, entrance, gates: (gate as { sizes?: HoldData['gates'] }).sizes ?? {} })));
+}
 export function useHoldData(): HoldData {
   const [d, setD] = useState<HoldData>(EMPTY);
   useEffect(() => {
     let live = true;
-    loading ??= Promise.all([json('anchors'), json('particles')]).then(([anchors, particles]) => ({ anchors, particles }));
-    void loading.then(x => { if (live) setD(x); });
+    void holdData().then(x => { if (live) setD(x); });
     return () => { live = false; };
   }, []);
   return d;

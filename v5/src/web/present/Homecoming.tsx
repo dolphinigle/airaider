@@ -1,4 +1,5 @@
-// The homecoming (D-1117; presentation-plan.md "The build" item 3, D-1103 points 182, 186): the squad walks back into the yard; one card
+// The homecoming (D-1117; presentation-plan.md "The build" item 3, D-1103 points 182, 186): the squad walks back to the fort's Entrance
+// (point 889: over the hold's panorama, scene.ts homePlace; the training yard when the Entrance's art is missing); one card
 // a merc comes up after the other (their part, badges, the XP filling, a level-up, their line, said on the stage too). The reward flow
 // mounts it once the run has ended (Reward.tsx); Skip lands it all at once. The quest's full stats show once beneath it (Recap).
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -10,7 +11,8 @@ import { Face } from '../ui';
 import type { Mood } from '../look';
 import { Panel, num, tip, useUnitCard } from '../kit';
 import { faceKey, useSpeakOnShow } from '../voice';
-import { HOME, mercSpec } from './scene';
+import { homePlace, mercSpec } from './scene';
+import { holdData } from '../hold/art';
 import { hold } from './march';
 import { playOnce, presentSound } from './sound';
 import './present.css';
@@ -55,23 +57,29 @@ function HomeCardView({ s, c, shown, win }: { s: GameState; c: HomeCard; shown: 
 export function Homecoming({ s }: { s: GameState }) {
   const run = s.quest.run!, cards = useMemo(() => homecoming(s, run), [s, run]), win = run.result === 'win';
   const [stage, setStage] = useState<Stage | null>(null), [n, setN] = useState(0), [skipped, setSkipped] = useState(false);
-  const live = useRef(true), setUp = useRef<Stage | null>(null);
+  const live = useRef(true), setUp = useRef<Stage | null>(null), skipRef = useRef(false);
   useEffect(() => { live.current = true; return () => { live.current = false; }; }, []); // StrictMode mounts twice
   const mercs = run.squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m);
 
-  // the yard, then the squad walking in from the left; the hurt hold their hurt frame, a win cheers
+  // the Entrance (its wall line read first; the hold loaded it already), then the squad walking in from the left; the hurt hold their
+  // hurt frame, a win cheers
   useEffect(() => {
     if (!stage || setUp.current === stage) return; // once a stage (StrictMode runs effects twice)
     setUp.current = stage;
-    stage.setPlace({ location: HOME.location, hour: HOME.hour, weather: HOME.weather });
-    // D-1103 point 308: spread over the yard, not lumped at the left (the front merc rightmost, as in the squad's line)
-    const spread = (i: number): number => (mercs.length < 2 ? 0.5 : 0.8 - i * (0.6 / (mercs.length - 1)));
-    const specs = mercs.map((m, i) => { const sp = mercSpec(m, i); return sp ? { ...sp, at: spread(i), ...(i === 0 && mercs.length > 1 ? { facing: -1 as const } : {}) } : null; }).filter((x): x is NonNullable<typeof x> => !!x); // point 309: the rightmost turns to the others
     playOnce('homecoming');
-    void stage.play([{ t: 'room', room: HOME.room }, { t: 'spawn', actors: specs, enter: 'walk' }]).then(() => {
+    void holdData().then(d => {
       if (!live.current) return;
-      for (const c of cards) hold(stage, [c.unit], c.badges.some(b => b.kind === 'hurt') ? 'hurt' : win ? 'celebrate' : null);
-      setN(x => Math.max(x, 1));
+      const home = homePlace(s, d.entrance);
+      stage.setPlace({ location: home.location, hour: home.hour, weather: home.weather, ...(home.rooms ? { rooms: home.rooms } : {}) });
+      // D-1103 point 308: spread over the yard, not lumped at the left (the front merc rightmost, as in the squad's line)
+      const spread = (i: number): number => (mercs.length < 2 ? 0.5 : 0.8 - i * (0.6 / (mercs.length - 1)));
+      const specs = mercs.map((m, i) => { const sp = mercSpec(m, i); return sp ? { ...sp, at: spread(i), ...(i === 0 && mercs.length > 1 ? { facing: -1 as const } : {}) } : null; }).filter((x): x is NonNullable<typeof x> => !!x); // point 309: the rightmost turns to the others
+      void stage.play([{ t: 'room', room: home.room }, { t: 'spawn', actors: specs, enter: 'walk' }]).then(() => {
+        if (!live.current) return;
+        for (const c of cards) hold(stage, [c.unit], c.badges.some(b => b.kind === 'hurt') ? 'hurt' : win ? 'celebrate' : null);
+        setN(x => Math.max(x, 1));
+      });
+      if (skipRef.current) stage.skip(); // Skip came before the Entrance's read
     });
   }, [stage]); // eslint-disable-line react-hooks/exhaustive-deps
   // with no stage art (or none at all) the cards still come up
@@ -89,7 +97,7 @@ export function Homecoming({ s }: { s: GameState }) {
   }, [n, skipped]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const done = skipped || n > cards.length;
-  const skip = (): void => { setSkipped(true); setN(cards.length + 1); stage?.skip(); for (const c of cards) if (stage) hold(stage, [c.unit], c.badges.some(b => b.kind === 'hurt') ? 'hurt' : win ? 'celebrate' : null); };
+  const skip = (): void => { skipRef.current = true; setSkipped(true); setN(cards.length + 1); stage?.skip(); for (const c of cards) if (stage) hold(stage, [c.unit], c.badges.some(b => b.kind === 'hurt') ? 'hurt' : win ? 'celebrate' : null); };
   return (
     <section className="hm" data-testid="homecoming">
       <div className="hm-stage">

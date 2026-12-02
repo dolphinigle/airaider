@@ -141,7 +141,7 @@ export function drawSky(ctx: CanvasRenderingContext2D, L: Light, grade: RGB | nu
 export class Land {
   c: HTMLCanvasElement | null = null; key = '';
   /** sky: bake the hour's sky gradient behind the picture (when nothing animates behind it: no stars, no weather through the windows) */
-  draw(ctx: CanvasRenderingContext2D, img: HTMLImageElement, L: Light, grade: RGB | null, scale: number, ox: number, oy: number, roomKey: string, alpha = 1, sky: Light | null = null): void {
+  draw(ctx: CanvasRenderingContext2D, img: RoomPic, L: Light, grade: RGB | null, scale: number, ox: number, oy: number, roomKey: string, alpha = 1, sky: Light | null = null): void {
     const tw = Math.max(1, Math.round(W * scale)), th = Math.max(1, Math.round(H * scale)), key = `${roomKey}|${tw}|${L.tint.map(Math.round).join(',')}|${L.night.toFixed(2)}|${grade ? grade.join(',') : ''}|${sky ? sky.sky.flat().map(Math.round).join(',') : ''}`;
     if (key !== this.key || !this.c) {
       this.c ??= document.createElement('canvas'); if (this.c.width !== tw || this.c.height !== th) { this.c.width = tw; this.c.height = th; }
@@ -159,11 +159,27 @@ export class Land {
 }
 
 // ------------------------------------------------------------------ a room and a curio, loaded
-export interface RoomArt { slug: string; name: string; cover: string; img: HTMLImageElement | null; sources: ParticleSource[]; em: Emitters | null }
+/** A room's picture: its file, or a canvas composed over an underlay (underlay below). */
+export type RoomPic = HTMLImageElement | HTMLCanvasElement;
+export interface RoomArt { slug: string; name: string; cover: string; img: RoomPic | null; sources: ParticleSource[]; em: Emitters | null }
 export interface CurioArt { slug: string; name: string; size: string; form: string; img: { closed: HTMLImageElement | null; open: HTMLImageElement | null }; sources: { closed: ParticleSource[]; open: ParticleSource[] } }
 const HEX = /^#[0-9a-f]{6}$/i;
 export const cleanSources = (j: any): ParticleSource[] => ((j && Array.isArray(j.sources) ? j.sources : []) as ParticleSource[]).filter((s) => Particles.TYPES[s.type]).map((s) => (s.color && HEX.test(s.color) ? s : { ...s, color: undefined }));
 export const loadImage = (src: string): Promise<HTMLImageElement | null> => new Promise((res) => { const im = new Image(); im.decoding = 'async'; im.onload = () => res(im); im.onerror = () => res(null); im.src = src; });
+/** What a cut-out room picture stands over (D-1103 point 889: the fort's Entrance over the hold's panorama): a sky gradient (top to the
+ *  panorama's bottom), then a picture (`src`, else `fallback`) scaled to the room's width with its bottom at `bottom` px of the room
+ *  picture's own height. */
+export interface RoomUnder { sky: [string, string]; src: string; fallback?: string; bottom: number }
+/** The room picture composed over its underlay, at the picture's own size (no 2D context: the picture alone). */
+export async function underlay(im: HTMLImageElement, u: RoomUnder, base = ''): Promise<RoomPic> {
+  const pano = (await loadImage(base + u.src)) ?? (u.fallback ? await loadImage(base + u.fallback) : null);
+  const c = document.createElement('canvas'); c.width = im.naturalWidth; c.height = im.naturalHeight;
+  const g = c.getContext('2d'); if (!g) return im;
+  const gr = g.createLinearGradient(0, 0, 0, Math.max(1, u.bottom)); gr.addColorStop(0, u.sky[0]); gr.addColorStop(1, u.sky[1]); g.fillStyle = gr; g.fillRect(0, 0, c.width, c.height);
+  if (pano && pano.naturalWidth) { const h = (c.width * pano.naturalHeight) / pano.naturalWidth; g.drawImage(pano, 0, u.bottom - h, c.width, h); }
+  g.drawImage(im, 0, 0);
+  return c;
+}
 export const loadJson = async (src: string): Promise<any> => { try { const r = await fetch(src); return r.ok ? await r.json() : null; } catch { return null; } };
 
 /** A curio on the stage (one at a time): its box on the walking line at the squad's right, its state, its aura until opened. */

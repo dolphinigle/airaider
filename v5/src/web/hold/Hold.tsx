@@ -15,7 +15,7 @@ import { Rest } from '../screens/parts';
 import { BuildMenu, SECTOR_TONE } from '../screens/BuildMenu';
 import type { ScreenProps } from '../screens/props';
 import { artTier, useHoldData } from './art';
-import { RH, RW, groundLine, type Rect } from './geom';
+import { RH, RW, fitOf, groundLine, viewAt, type Rect } from './geom';
 import { sceneOf, type Art, type Fg, type Item, type Layer } from './scene';
 import { Weather, skyOf } from './Backdrop';
 import { RoomFx } from './RoomFx';
@@ -86,9 +86,9 @@ const World = memo(function World({ items, ground, w, season, painted, fx, hits,
   items: Item[]; ground: number; w: number; season: number; painted: boolean; fx: Record<string, RaiseFx>; hits: Set<string>; sources: ReturnType<typeof useHoldData>['particles'];
   posts: ReactNode; walkers: ReactNode; // the life layer (Life.tsx): workers after the rooms, walkers after the stairs
 }) {
-  const pano = items.filter(i => i.cls === 'pano'), rest = items.filter(i => i.cls !== 'pano');
+  const pano = items.filter(i => i.cls.startsWith('pano')), rest = items.filter(i => !i.cls.startsWith('pano'));
   const rooms = rest.filter(i => i.layer <= 1), mid = rest.filter(i => i.layer > 1 && i.layer <= 6), front = rest.filter(i => i.layer > 6);
-  const fxBoxes = painted ? [...pano, ...items.filter(i => i.cls === 'room')].flatMap(i => (i.src ? [{ key: i.key, rect: i.rect, src: i.src }] : [])) : [];
+  const fxBoxes = painted ? [...pano.filter(i => !i.flip), ...items.filter(i => i.cls === 'room')].flatMap(i => (i.src ? [{ key: i.key, rect: i.rect, src: i.src }] : [])) : [];
   return <>
     {pano.map(i => <Draw key={i.key} it={i} />)}
     {painted && <Weather season={season} w={w} ground={ground} />}
@@ -155,9 +155,9 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
   const set = <K extends keyof HoldView>(k: K, x: HoldView[K]): void => setPrefs(p => ({ ...p, hold: { ...VIEW, ...p.hold, [k]: x } }));
   const season = dev('season', 4) ?? seasonAt(s, s.week).index + 1, tier = dev('tier', 6), biome = baseBiome(s);
   const data = useHoldData(), painted = v.art === 'painted', building = v.layer === 'build';
-  const world = useRef<BuildWorld>({ fr: { top: 0, bot: 0, w: 0, h: 0 }, items: [], toWorld: () => ({ x: 0, y: 0, inside: false }) });
+  const world = useRef<BuildWorld>({ fr: { top: 0, bot: 0, w: 0, h: 0, hw: 0 }, items: [], toWorld: () => ({ x: 0, y: 0, inside: false }) });
   const bm = useBuild({ s, act, toast, world });
-  const { frame: fr, items } = useMemo(() => sceneOf(bm.view, { art: v.art, fg: v.fg, layer: v.layer, season, biome, tier, anchors: data.anchors }), [bm.view, v.art, v.fg, v.layer, season, biome, tier, data.anchors]);
+  const { frame: fr, items } = useMemo(() => sceneOf(bm.view, { art: v.art, fg: v.fg, layer: v.layer, season, biome, tier, anchors: data.anchors, gates: data.gates }), [bm.view, v.art, v.fg, v.layer, season, biome, tier, data.anchors, data.gates]);
   const rooms = items.filter(i => i.name !== undefined && i.layer === 1);
   const fx = useRaiseFxs(useMemo(() => Object.values(s.base.buildings).map(b => [b.name, b.tier] as [string, number]), [s]));
   const hits = useMemo(() => new Set(eventBanner(s).map(b => b.target.building).filter((x): x is string => !!x)), [s]); // D-0406
@@ -172,17 +172,11 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     ro.observe(el); setSize({ w: el.clientWidth, h: el.clientHeight });
     return () => ro.disconnect();
   }, []);
-  const fit = size.w && size.h ? Math.min(size.w / fr.w, size.h / fr.h) : 0;
+  const fit = fitOf(fr, size.w, size.h); // the hold's own width: the gatehouse's band right of it is panned to, never fitted
   const [cam, setCam] = useState<Cam>({ k: 1, fx: 0, fy: 0 });
   const place = (c: Cam): { S: number; tx: number; ty: number } => {
     const S = fit * c.k;
-    let tx = size.w / 2 - c.fx * S, ty = size.h / 2 - c.fy * S;
-    if (!c.fly) {
-      const ww = fr.w * S, wh = fr.h * S;
-      tx = ww <= size.w ? (size.w - ww) / 2 : Math.min(0, Math.max(size.w - ww, tx));
-      ty = wh <= size.h ? size.h - wh : Math.min(0, Math.max(size.h - wh, ty));
-    }
-    return { S, tx, ty };
+    return { S, ...viewAt(fr, size.w, size.h, S, c.fx, c.fy, !!c.fly) };
   };
   const held = (c: Cam): Cam => { const p = place(c); return { ...c, fx: (size.w / 2 - p.tx) / (p.S || 1), fy: (size.h / 2 - p.ty) / (p.S || 1) }; };
   const geo = useRef({ place, held, fit }); geo.current = { place, held, fit };
@@ -253,7 +247,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs }: ScreenProps) 
     await new Promise(r => setTimeout(r, WEEK_END_MS));
     setBeats(null);
   }), []);
-  const par = Math.max(-fr.w * 0.05, Math.min(fr.w * 0.05, ((size.w / 2 - p.tx) / (p.S || 1) - fr.w / 2) * 0.3));
+  const par = Math.max(-fr.hw * 0.05, Math.min(fr.hw * 0.05, ((size.w / 2 - p.tx) / (p.S || 1) - fr.hw / 2) * 0.3));
   const flown = cam.fly ? s.base.buildings[cam.fly] : undefined;
   const [menu, setMenu] = useState<{ at?: Cell } | null>(null); // the build menu, for an open slot ("+ Build here") or the first that fits
   /** "+ Build here": the listed build (or buy and build), then the move from the slot it landed in to the chosen one (free). */

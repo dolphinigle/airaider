@@ -19,12 +19,32 @@ export const PILLAR = { w: 58, top: -4 } as const;
 export type Rect = { x: number; y: number; w: number; h: number };
 /** A stair picture's read (E-0428 stairanchor.py): the top tread and bottom step as fractions of its height, its pixel size. */
 export type Anchor = { top: number; bot: number; w: number; h: number; steps?: number };
-/** The floors the world shows: the ground always, and every floor a slot stands on. */
-export type Frame = { top: number; bot: number; w: number; h: number };
+/** The floors the world shows: the ground always, and every floor a slot stands on. `hw` is the hold's own width (its columns and the two
+ *  dirt-walk columns), which the view fits and centres; `w` is the world's, wider than hw by the decorative gatehouse's band when it stands
+ *  right of the hold (D-1103 point 891; scene.ts). */
+export type Frame = { top: number; bot: number; w: number; h: number; hw: number };
 
 export function frameOf(floors: number[]): Frame {
-  const top = Math.max(0, ...floors), bot = Math.min(0, ...floors);
-  return { top, bot, w: RW * (P.hold.cols + 2), h: RH * (top - bot + 2) + FOOT };
+  const top = Math.max(0, ...floors), bot = Math.min(0, ...floors), w = RW * (P.hold.cols + 2);
+  return { top, bot, w, h: RH * (top - bot + 2) + FOOT, hw: w };
+}
+/** The decorative gatehouse right of the hold (D-1103 point 891; Claude's numbers): 1.3 room heights tall, its width from its picture's
+ *  aspect (gatehouse.json; 1.8 when unknown), a quarter room's gap of ground on each side of it. */
+export const GATE = { h: 1.3 * RH, aspect: 1.8, gap: RW / 4 } as const;
+
+/** The view's scale at zoom 1: the hold's own width and the floors' height fit the stage (the gatehouse's band never shrinks it). */
+export const fitOf = (f: Frame, vw: number, vh: number): number => (vw && vh ? Math.min(vw / f.hw, vh / f.h) : 0);
+/** The world's offset on the stage for a view centred on world point (fx, fy) at scale S. Held (free false): a world narrower than the stage
+ *  sits centred (bottom-aligned in height), a wider one inside its edges. The gatehouse's band only lets the view pan further right: the
+ *  left bound and the rest position are the hold's own, so the view opens on the hold as before. */
+export function viewAt(f: Frame, vw: number, vh: number, S: number, fx: number, fy: number, free = false): { tx: number; ty: number } {
+  let tx = vw / 2 - fx * S, ty = vh / 2 - fy * S;
+  if (!free) {
+    const ww = f.hw * S, wh = f.h * S, hi = ww <= vw ? (vw - ww) / 2 : 0;
+    tx = Math.min(hi, Math.max(Math.min(hi, vw - f.w * S), tx));
+    ty = wh <= vh ? vh - wh : Math.min(0, Math.max(vh - wh, ty));
+  }
+  return { tx, ty };
 }
 /** A column's left edge (column 0 starts one dirt-walk column in). x in columns (a stair's or a decoration's) maps the same way. */
 export const colX = (col: number): number => RW * (col + 1);

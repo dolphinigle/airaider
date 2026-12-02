@@ -5,7 +5,9 @@ import { describe, expect, it } from 'vitest';
 import { P, homecoming, homeCardText, newGame, recapText, sendOffLine, squadPower, step, targetPower, balancedMerc, power } from '../src/engine';
 import type { GameEvent, GameState, Quest } from '../src/engine/types';
 import { questLocation } from '../src/engine/quest/board';
-import { HOME, questScene, sceneKey } from '../src/web/present/scene';
+import { HOME, homePlace, questScene, sceneKey } from '../src/web/present/scene';
+import { T5_NODE, baseBiome, seasonAt } from '../src/engine';
+import { roomSrc } from '../src/web/stage/assets';
 import { sceneBeats } from '../src/web/present/still';
 import { placeWords } from '../src/web/present/PosterWindow';
 import { mediumGame } from './unlock-helpers';
@@ -102,5 +104,36 @@ describe('D-1117: the scenes', () => {
   });
   it('the yard the squad comes home to is a real room of its LOCATION', () => {
     expect(HOME.location.rooms.some(r => r.slug === HOME.room)).toBe(true);
+  });
+});
+
+describe('D-1103 point 889: the homecoming at the fort\'s Entrance, over the hold\'s panorama', () => {
+  const E = { wall_line: { t1: 444, t2: 429, t3: 284, t4: 286, t5: 306, t6: 326 }, pano_bottom_below_wall_px: 20 };
+  it('the Entrance in the War Room\'s art tier, over the season\'s sky and the panorama of the base\'s biome and season', () => {
+    const s = newGame({ seed: 5 });
+    s.week = 20;
+    s.base.buildings['War Room']!.tier = 3;
+    const h = homePlace(s, E), season = seasonAt(s, s.week).index + 1, biome = baseBiome(s);
+    expect(h).toMatchObject({ location: HOME.location, hour: HOME.hour, weather: HOME.weather, room: 'entrance' });
+    const r = h.rooms!.entrance!;
+    expect(r).toMatchObject({ src: 'img/hold/entrance/entrance-t3.webp', fallback: roomSrc(HOME.location, HOME.room), cover: 'outdoor', step: 'step-stone' });
+    expect(r.under).toMatchObject({ src: `img/hold/pano/${biome}-s${season}.webp`, bottom: 284 + 20 });
+    expect(r.under!.sky).toHaveLength(2);
+    expect(r.under!.fallback).toBe(biome === 'plains' ? undefined : `img/hold/pano/plains-s${season}.webp`);
+    s.base.buildings['War Room']!.tier = 4; s.base.buildings['War Room']!.nodes[T5_NODE] = 1;
+    expect(homePlace(s, E).rooms!.entrance).toMatchObject({ src: 'img/hold/entrance/entrance-t5.webp', under: { bottom: 306 + 20 } });
+  });
+  it('no War Room: tier 1, on dirt; the season follows the week', () => {
+    const s = newGame({ seed: 5 });
+    delete s.base.buildings['War Room'];
+    const r = homePlace(s, E).rooms!.entrance!;
+    expect(r).toMatchObject({ src: 'img/hold/entrance/entrance-t1.webp', step: 'step-dirt', under: { bottom: 464 } });
+    const seasons = new Set([1, 14, 27, 40].map(w => { s.week = w; return homePlace(s, E).rooms!.entrance!.under!.src; }));
+    expect(seasons.size).toBeGreaterThan(1);
+  });
+  it('no wall line read (entrance.json missing): the training yard as before, no rooms of its own', () => {
+    const s = newGame({ seed: 5 });
+    expect(homePlace(s, {})).toEqual(HOME);
+    expect(homePlace(s, { wall_line: { t2: 400 } })).toEqual(HOME); // the War Room's tier not read
   });
 });

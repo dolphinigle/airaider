@@ -1,14 +1,15 @@
 // The hold's scene as draw items (D-1205's order, D-1203, D-1204, D-1207; the E-0428 slice's layout): pure, from the state and the
 // view's switches. Layers back to front: 0 the land (panorama, earth, grass), 1 rooms and open slots, 2 workers at posts (life, later),
 // 3 pillars, 4 corridors with the dirt walk and the walkway ends, 5 the roof and its corner piers, 6 stairs, 7 walkers (later),
-// 8 decorations. Tiers: a room's art tier, an open or missing slot t1, a pillar the higher of its two sides, a corridor its own room's,
+// 8 decorations; right of the hold, past its right dirt-walk column, the decorative gatehouse (D-1103 point 891: painted only, in the War
+// Room's art tier, no slot or click; the world widens by its band, the view still fits the hold). Tiers: a room's art tier, an open or missing slot t1, a pillar the higher of its two sides, a corridor its own room's,
 // a stair the lower floor's room at its x, an end piece its end room's. Chibi (D-1199) keeps the cells and flat corridor strips only.
 
 import type { GameState } from '../../engine/types';
 import { firstSlotFor, frontier, parseCell, walkSpan } from '../../engine/index';
 import { decorName } from '../../engine/data';
 import { artTier, chibiKey, decorH, fallbackOf, holdImg, roomKey } from './art';
-import { CORR_H, CORR_TOP, DECOR, EDGE, PILLAR, RH, ROOF, RW, STAIR_DEFAULT, cellRect, colX, floorLine, frameOf, groundLine, rowTop, stairRect, type Anchor, type Frame, type Rect } from './geom';
+import { CORR_H, CORR_TOP, DECOR, EDGE, GATE, PILLAR, RH, ROOF, RW, STAIR_DEFAULT, cellRect, colX, floorLine, frameOf, groundLine, rowTop, stairRect, type Anchor, type Frame, type Rect } from './geom';
 
 export type Art = 'painted' | 'chibi';
 export type Fg = 'full' | 'stairs' | 'faded' | 'hidden';
@@ -16,7 +17,8 @@ export type Layer = 'rooms' | 'jobs' | 'build';
 /** D-1202 (Claude's opacities): [stairs, decorations] per foreground level. */
 export const FG: Record<Fg, [number, number]> = { full: [1, 1], stairs: [0.2, 1], faded: [0.3, 0.3], hidden: [0, 0] };
 
-export interface SceneOpts { art: Art; fg: Fg; layer: Layer; season: number; biome: string; tier?: number; anchors?: Record<string, Anchor> }
+/** gates: gatehouse.json's picture sizes by tier ("t1": [w, h]), for the gatehouse's aspect. */
+export interface SceneOpts { art: Art; fg: Fg; layer: Layer; season: number; biome: string; tier?: number; anchors?: Record<string, Anchor>; gates?: Record<string, [number, number]> }
 export interface Item {
   key: string; layer: number; rect: Rect; cls: string;
   src?: string; fb?: string;                // a picture (an img), or with `strip` a background image cut from its start or tiled
@@ -44,7 +46,11 @@ function drawnSlots(s: GameState): Record<string, string> {
 export function sceneOf(s: GameState, o: SceneOpts): Scene {
   const slots = drawnSlots(s), cells = Object.keys(slots).map(parseCell);
   // Build mode shows the slots that can be opened too, so a floor not yet begun (dug or framed) is in the world
-  const f = frameOf([...cells, ...(o.layer === 'build' ? frontier(s) : [])].map(c => c.floor)), items: Item[] = [], chibi = o.art === 'chibi';
+  const f0 = frameOf([...cells, ...(o.layer === 'build' ? frontier(s) : [])].map(c => c.floor)), items: Item[] = [], chibi = o.art === 'chibi';
+  // the gatehouse (painted only): its tier the War Room's (tier 1 with none), its band of ground widens the world to the right
+  const wr = s.base.buildings['War Room'], gt = o.tier ?? (wr ? artTier(wr) : 1), gsz = o.gates?.[`t${gt}`];
+  const gh = GATE.h, gw = gh * (gsz && gsz[1] > 0 ? gsz[0] / gsz[1] : GATE.aspect);
+  const f: Frame = chibi ? f0 : { ...f0, w: f0.hw + 2 * GATE.gap + gw };
   const at = (col: number, floor: number): string | undefined => slots[`${col},${floor}`];
   const tierAt = (col: number, floor: number): number => { const n = at(col, floor), b = n ? s.base.buildings[n] : undefined; return b ? o.tier ?? artTier(b) : 1; };
   const floors: number[] = [];
@@ -53,9 +59,16 @@ export function sceneOf(s: GameState, o: SceneOpts): Scene {
   const G = groundLine(f);
 
   // 0: the land (the sky and the season's weather are the backdrop's, behind the world)
-  if (!chibi) { const w = f.w * 1.1, h = w * 0.138; items.push({ key: 'pano', layer: 0, cls: 'pano', rect: { x: -f.w * 0.05, y: G - h, w, h }, ...pic(`pano/${o.biome}-s${o.season}`) }); }
+  // the panorama over the hold's own width; past it, over the gatehouse's band, the same strip mirrored (both crop alike, so they meet clean)
+  if (!chibi) {
+    const w = f.hw * 1.1, h = w * 0.138, x = -f.hw * 0.05, p = pic(`pano/${o.biome}-s${o.season}`);
+    items.push({ key: 'pano', layer: 0, cls: 'pano', rect: { x, y: G - h, w, h }, ...p });
+    items.push({ key: 'pano:ext', layer: 0, cls: 'pano ext', flip: true, rect: { x: x + w, y: G - h, w, h }, ...p });
+  }
   items.push({ key: 'earth', layer: 0, cls: 'earth', rect: { x: 0, y: G, w: f.w, h: f.h - G } });
   items.push({ key: 'grass', layer: 0, cls: `grass s${o.season}`, rect: { x: 0, y: G - 10, w: f.w, h: 14 } });
+  // 1: the gatehouse, its base on the ground line (behind the dirt walk, as the rooms are)
+  if (!chibi) items.push({ key: 'gate', layer: 1, cls: 'gate', tier: gt, rect: { x: f.hw + GATE.gap, y: G - gh, w: gw, h: gh }, ...pic(`entrance/gatehouse-t${gt}`) });
 
   // 1: rooms and open slots
   for (const c of cells.sort((a, b) => b.floor - a.floor || a.col - b.col)) {
